@@ -1,3 +1,10 @@
+wildos-link (0.1.9) trixie; urgency=medium
+
+  * A call answered from the PC on an Android phone says it is on the phone,
+    where the sound is.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 24 Dec 2026 15:20:46 +0000
+
 wildos-link (0.1.8) trixie; urgency=medium
 
   * Shared clipboard works between linked devices: it asked a clipboard

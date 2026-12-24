@@ -195,7 +195,7 @@ T.Dialog {
                         : dialog.pairState === "confirming" ? (dialog.withPhone ? qsTr("Now choose Pair on your phone too")
                                                                                 : qsTr("Now choose Codes match on the other PC too"))
                         : dialog.pairState === "failed" ? PhoneLink.pairingError
-                        : qsTr("On your phone, open Settings > Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.")
+                        : qsTr("On your phone, open Settings > Computer and choose Pair. On Android, open Wild OS Link and choose Link a PC. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.")
                     color: UI.Style.inkMuted
                     wrapMode: Text.Wrap
                     elide: Text.ElideNone

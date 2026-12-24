@@ -173,12 +173,19 @@ void Telephony::onActionInvoked(uint id, const QString &key)
 
 void Telephony::startAudio(const QString &deviceId, const QString &callId, const QString &caller)
 {
-    const uint id = notify(0, caller, tr("On the call, through this computer"), {QStringLiteral("hangup"), tr("Hang up")},
+    // Android keeps a call's sound to itself, so there it is only answered
+    // and hung up from here.
+    const bool onPhone = m_service->Device(deviceId).value(QStringLiteral("formFactor")).toString() == QLatin1String("android");
+    const uint id = notify(0, caller, onPhone ? tr("On the call, on %1").arg(deviceName(deviceId)) : tr("On the call, through this computer"),
+                           {QStringLiteral("hangup"), tr("Hang up")},
                            {{QStringLiteral("resident"), true}, {QStringLiteral("category"), QStringLiteral("call")}});
     if (id) {
         m_shown.insert(id, {deviceId, QStringLiteral("oncall"), {}, {}, callId, caller});
     }
     m_calls.insert(callId, {nullptr, id, deviceId});
+    if (onPhone) {
+        return;
+    }
     m_service->openStream(deviceId, Packet::make(QStringLiteral("wildos.call.audio"), {{QStringLiteral("callId"), callId}}),
                           [this, callId](QSslSocket *socket) {
                               auto it = m_calls.find(callId);

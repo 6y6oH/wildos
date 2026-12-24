@@ -28,6 +28,8 @@ PageScroll {
     }
     readonly property bool hasSelected: selected.id !== undefined
     readonly property bool isPhone: hasSelected && selected.type === "phone"
+    // A phone on Android, through the Wild OS Link app.
+    readonly property bool isAndroid: isPhone && selected.formFactor === "android"
     readonly property bool isComputer: hasSelected && selected.type === "desktop"
     // The phone parts below read these, as they did when the page had one phone.
     readonly property var phone: isPhone ? selected : ({})
@@ -121,7 +123,7 @@ PageScroll {
                     }
                     UI.Label {
                         Layout.fillWidth: true
-                        text: qsTr("Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.")
+                        text: qsTr("Linked devices is experimental. Phones need Wild OS Mobile, or the Wild OS Link app on Android. PCs need to be on a network marked Home.")
                         color: UI.Style.inkMuted
                         size: 12
                         wrapMode: Text.Wrap
@@ -262,7 +264,7 @@ PageScroll {
                     }
 
                     UI.Label {
-                        text: page.isPhone ? qsTr("Wild OS Mobile") : qsTr("Wild OS")
+                        text: page.isAndroid ? qsTr("Android") : page.isPhone ? qsTr("Wild OS Mobile") : qsTr("Wild OS")
                         color: UI.Style.inkMuted
                     }
                 }
@@ -383,14 +385,17 @@ PageScroll {
                         { features: ["notifications"], icon: "bell", title: qsTr("Notifications"),
                           description: qsTr("Phone notifications show here, and you can reply from them") },
                         { features: ["telephony", "sms"], icon: "chat", title: qsTr("Calls and texts"),
-                          description: qsTr("Answer calls with this computer's speakers and mic, and send texts") },
+                          description: page.isAndroid ? qsTr("See who is calling, answer or decline, and reply to texts. The call itself stays on the phone")
+                                                    : qsTr("Answer calls with this computer's speakers and mic, and send texts") },
                         { features: ["clipboard"], icon: "copy", title: qsTr("Shared clipboard"),
-                          description: qsTr("Copy on one, paste on the other. Passwords and codes stay put unless you tap") },
+                          description: page.isAndroid ? qsTr("Copy here, paste on the phone. To send the phone's, tap Send clipboard there")
+                                                    : qsTr("Copy on one, paste on the other. Passwords and codes stay put unless you tap") },
                         { features: ["share"], icon: "folder", title: qsTr("Files and photos"),
                           description: qsTr("New photos and downloads from your phone appear in Files") },
                         { features: ["hotspot"], icon: "hotspot", title: qsTr("Instant hotspot"),
                           description: qsTr("Your phone shows in the network list. No password needed") }
-                    ]
+                    // Android does not let an app turn the hotspot on.
+                    ].filter(row => !page.isAndroid || row.icon !== "hotspot")
 
                     delegate: UI.SettingRow {
                         id: row

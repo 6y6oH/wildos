@@ -175,7 +175,8 @@ void Connection::readLines()
             m_peerProtocol = packet.body.value(QStringLiteral("protocolVersion")).toInt();
             m_peerListenPort = quint16(packet.body.value(QStringLiteral("port")).toInt());
             const QString form = packet.body.value(QStringLiteral("formFactor")).toString();
-            m_peerFormFactor = form == QLatin1String("laptop") || form == QLatin1String("desktop") ? form : QString();
+            static const QStringList known = {QStringLiteral("laptop"), QStringLiteral("desktop"), QStringLiteral("android")};
+            m_peerFormFactor = known.contains(form) ? form : QString();
             m_peerFeatures.clear();
             for (const QJsonValue &feature : packet.body.value(QStringLiteral("features")).toArray()) {
                 m_peerFeatures.append(feature.toString());
