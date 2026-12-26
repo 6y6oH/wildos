@@ -1,3 +1,11 @@
+wildos-base (0.1.54) trixie; urgency=medium
+
+  * ddcutil comes from Debian's backports. 2.2.0 could freeze power
+    management when a screen went off or was unplugged, which took power
+    modes, screen off and brightness with it until the next sign-in (D362).
+
+ -- Wild OS Developers <dev@wildos.io>  Sat, 26 Dec 2026 21:30:00 +0000
+
 wildos-base (0.1.53) trixie; urgency=medium
 
   * Virtual machines start in GNOME Boxes, which wasn't allowed to raise a
