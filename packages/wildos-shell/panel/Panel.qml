@@ -351,10 +351,19 @@ Item {
     // opens it.
     function updateStartCorner(layout): void {
         const v = verticalPanel;
-        const children = Array.from(layout.children).filter(c => c.visible && c.applet && (v ? c.height : c.width) > 0
-            && c.applet.plasmoid?.pluginName !== "org.kde.plasma.panelspacer").sort((a, b) => v ? a.y - b.y : a.x - b.x);
-        const first = children.length > 0 ? children[0] : null;
+        const items = Array.from(layout.children).filter(c => c.visible && c.applet && (v ? c.height : c.width) > 0)
+            .sort((a, b) => v ? a.y - b.y : a.x - b.x);
+        const first = items.find(c => c.applet.plasmoid?.pluginName !== "org.kde.plasma.panelspacer");
         if (!first || first.applet.plasmoid?.pluginName !== "org.wildos.start") {
+            startCorner.start = null;
+            return;
+        }
+        // A centred bar has an expanding spacer before Start; that empty
+        // area is not part of Start. Only a leading Start (aligned left, or
+        // at the top of a rail) gets the corner strip.
+        const before = items.slice(0, items.indexOf(first));
+        if (before.some(c => c.applet.plasmoid?.pluginName === "org.kde.plasma.panelspacer"
+                && c.applet.plasmoid.configuration?.expanding === true)) {
             startCorner.start = null;
             return;
         }
