@@ -222,6 +222,10 @@
             <source>Wild OS could not open this.</source>
             <translation>A Wild OS nem tudta megnyitni ezt.</translation>
         </message>
+        <message>
+            <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
+            <translation>Ez a megosztott mappa nem fogad több kapcsolatot. Ha Windowsos gépen van, növeld a felhasználók számát a mappa speciális megosztási beállításaiban.</translation>
+        </message>
     </context>
     <context>
         <name>DesktopModel</name>

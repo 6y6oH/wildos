@@ -1210,6 +1210,10 @@
             <source>Undo new file</source>
             <translation>新しいファイルを元に戻す</translation>
         </message>
+        <message>
+            <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
+            <translation>この共有フォルダーは、これ以上接続を受け付けていません。Windows PC にある場合は、フォルダーの「詳細な共有」でユーザー数を増やしてください。</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -2272,6 +2276,10 @@
         <message>
             <source>Open it to play or copy the songs</source>
             <translation>開いて曲を再生またはコピーします</translation>
+        </message>
+        <message>
+            <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
+            <translation>この共有フォルダーは、これ以上接続を受け付けていません。Windows PC にある場合は、フォルダーの「詳細な共有」でユーザー数を増やしてください。</translation>
         </message>
     </context>
     <context>

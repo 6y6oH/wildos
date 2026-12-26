@@ -1212,6 +1212,10 @@
             <source>Undo new file</source>
             <translation>I-undo ang bagong file</translation>
         </message>
+        <message>
+            <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
+            <translation>Hindi na tumatanggap ng iba pang koneksyon ang nakabahaging folder na ito. Kung nasa Windows PC ito, taasan ang bilang ng mga user sa Advanced Sharing ng folder.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -2275,6 +2279,10 @@
         <message>
             <source>Open it to play or copy the songs</source>
             <translation>Buksan ito para i-play o kopyahin ang mga kanta</translation>
+        </message>
+        <message>
+            <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
+            <translation>Hindi na tumatanggap ng iba pang koneksyon ang nakabahaging folder na ito. Kung nasa Windows PC ito, taasan ang bilang ng mga user sa Advanced Sharing ng folder.</translation>
         </message>
     </context>
     <context>

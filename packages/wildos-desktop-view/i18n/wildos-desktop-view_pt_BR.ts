@@ -222,6 +222,10 @@
             <source>Wild OS could not open this.</source>
             <translation>O Wild OS não conseguiu abrir isto.</translation>
         </message>
+        <message>
+            <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
+            <translation>Esta pasta compartilhada não aceita mais conexões. Se ela estiver em um PC com Windows, aumente o número de usuários no compartilhamento avançado da pasta.</translation>
+        </message>
     </context>
     <context>
         <name>DesktopModel</name>

@@ -1214,6 +1214,10 @@
             <source>Undo new file</source>
             <translation>Atsaukt jauna faila izveidi</translation>
         </message>
+        <message>
+            <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
+            <translation>Šī koplietotā mape vairs nepieņem savienojumus. Ja tā ir Windows datorā, palieliniet lietotāju skaitu mapes papildu koplietošanas iestatījumos.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -2278,6 +2282,10 @@
         <message>
             <source>Open it to play or copy the songs</source>
             <translation>Atveriet to, lai atskaņotu vai kopētu dziesmas</translation>
+        </message>
+        <message>
+            <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
+            <translation>Šī koplietotā mape vairs nepieņem savienojumus. Ja tā ir Windows datorā, palieliniet lietotāju skaitu mapes papildu koplietošanas iestatījumos.</translation>
         </message>
     </context>
     <context>

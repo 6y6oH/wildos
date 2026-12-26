@@ -1212,6 +1212,10 @@
             <source>Undo new file</source>
             <translation>Võta uus fail tagasi</translation>
         </message>
+        <message>
+            <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
+            <translation>See jagatud kaust ei võta rohkem ühendusi vastu. Kui see on Windowsi arvutis, suurenda kasutajate arvu kausta täpsema ühiskasutuse sätetes.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -2275,6 +2279,10 @@
         <message>
             <source>Open it to play or copy the songs</source>
             <translation>Ava see, et lugusid esitada või kopeerida</translation>
+        </message>
+        <message>
+            <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
+            <translation>See jagatud kaust ei võta rohkem ühendusi vastu. Kui see on Windowsi arvutis, suurenda kasutajate arvu kausta täpsema ühiskasutuse sätetes.</translation>
         </message>
     </context>
     <context>

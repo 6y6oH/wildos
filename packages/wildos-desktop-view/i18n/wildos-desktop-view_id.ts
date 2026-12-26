@@ -222,6 +222,10 @@
             <source>Wild OS could not open this.</source>
             <translation>Wild OS tidak dapat membuka ini.</translation>
         </message>
+        <message>
+            <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
+            <translation>Folder berbagi ini tidak menerima koneksi lagi. Jika berada di PC Windows, naikkan jumlah pengguna di pengaturan Berbagi Lanjutan folder tersebut.</translation>
+        </message>
     </context>
     <context>
         <name>DesktopModel</name>

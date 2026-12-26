@@ -1212,6 +1212,10 @@
             <source>Undo new file</source>
             <translation>Αναίρεση νέου αρχείου</translation>
         </message>
+        <message>
+            <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
+            <translation>Αυτός ο κοινόχρηστος φάκελος δεν δέχεται άλλες συνδέσεις. Αν βρίσκεται σε υπολογιστή με Windows, αυξήστε τον αριθμό των χρηστών στις ρυθμίσεις κοινής χρήσης για προχωρημένους του φακέλου.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -2275,6 +2279,10 @@
         <message>
             <source>Open it to play or copy the songs</source>
             <translation>Ανοίξτε το για να αναπαραγάγετε ή να αντιγράψετε τα τραγούδια</translation>
+        </message>
+        <message>
+            <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
+            <translation>Αυτός ο κοινόχρηστος φάκελος δεν δέχεται άλλες συνδέσεις. Αν βρίσκεται σε υπολογιστή με Windows, αυξήστε τον αριθμό των χρηστών στις ρυθμίσεις κοινής χρήσης για προχωρημένους του φακέλου.</translation>
         </message>
     </context>
     <context>

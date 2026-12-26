@@ -226,48 +226,38 @@ QImage folderPicture(const KFileItem &item, const QSize &size)
     return image;
 }
 
+class ThumbnailResponse;
+
+// What a response and its preview job share. The response lives and dies on
+// the image loader thread and the job on the main one, and a job is deleted
+// as soon as it is done, so neither may be reached from the other's thread.
+struct ThumbnailTask {
+    QMutex mutex;
+    ThumbnailResponse *response = nullptr;
+    // The main thread's alone.
+    QPointer<KIO::PreviewJob> job;
+    QImage image;
+};
+
 class ThumbnailResponse : public QQuickImageResponse
 {
 public:
     ThumbnailResponse(const QUrl &url, const QSize &size)
+        : m_task(std::make_shared<ThumbnailTask>())
     {
+        m_task->response = this;
         // KIO jobs belong to the main thread.
-        QMetaObject::invokeMethod(QCoreApplication::instance(), [this, url, size, guard = QPointer<ThumbnailResponse>(this)] {
-            if (!guard) {
-                return;
-            }
-            const KFileItem item(url);
-            if (item.isDir()) {
-                guard->m_image = folderPicture(item, size.isValid() ? size : QSize(256, 256));
-                Q_EMIT guard->finished();
-                return;
-            }
-            // Without a list KIO only runs its image and folder thumbnailers,
-            // so videos, songs and documents kept their plain icons.
-            static const QStringList plugins = KIO::PreviewJob::defaultPlugins();
-            auto job = KIO::filePreview(KFileItemList{item}, size.isValid() ? size : QSize(256, 256), &plugins);
-            job->setScaleType(KIO::PreviewJob::ScaledAndCached);
-            // Files already leaves out what is too big to draw. KIO's own
-            // limit would also skip every file on a mapped network drive,
-            // which it counts as remote although it is read in place, so
-            // only files reached by a network address keep it (#354).
-            job->setIgnoreMaximumSize(item.isLocalFile());
-            m_job = job;
-            QObject::connect(job, &KIO::PreviewJob::gotPreview, job, [guard](const KFileItem &, const QPixmap &pixmap) {
-                if (guard) {
-                    guard->m_image = pixmap.toImage();
-                }
-            });
-            QObject::connect(job, &KJob::result, job, [guard] {
-                if (guard) {
-                    Q_EMIT guard->finished();
-                }
-            });
+        QMetaObject::invokeMethod(QCoreApplication::instance(), [task = m_task, url, size] {
+            start(task, url, size.isValid() ? size : QSize(256, 256));
         }, Qt::QueuedConnection);
     }
 
     ~ThumbnailResponse() override
     {
+        {
+            const QMutexLocker lock(&m_task->mutex);
+            m_task->response = nullptr;
+        }
         stop();
     }
 
@@ -287,21 +277,71 @@ public:
     }
 
 private:
-    void stop()
+    static void start(const std::shared_ptr<ThumbnailTask> &task, const QUrl &url, const QSize &size)
     {
-        // Responses can die on the image loader thread; the job lives on
-        // the main one.
-        if (KIO::PreviewJob *job = m_job.data()) {
-            QMetaObject::invokeMethod(job, [job = QPointer<KIO::PreviewJob>(job)] {
-                if (job) {
-                    job->kill();
+        const KFileItem item(url);
+        if (item.isDir()) {
+            send(task, folderPicture(item, size));
+            return;
+        }
+        // Without a list KIO only runs its image and folder thumbnailers,
+        // so videos, songs and documents kept their plain icons.
+        static const QStringList plugins = KIO::PreviewJob::defaultPlugins();
+        auto job = KIO::filePreview(KFileItemList{item}, size, &plugins);
+        job->setScaleType(KIO::PreviewJob::ScaledAndCached);
+        // Files already leaves out what is too big to draw. KIO's own
+        // limit would also skip every file on a mapped network drive,
+        // which it counts as remote although it is read in place, so
+        // only files reached by a network address keep it (#354).
+        job->setIgnoreMaximumSize(item.isLocalFile());
+        task->job = job;
+        QObject::connect(job, &KIO::PreviewJob::gotPreview, job, [task](const KFileItem &, const QPixmap &pixmap) {
+            task->image = pixmap.toImage();
+        });
+        QObject::connect(job, &KJob::result, job, [task] {
+            task->job.clear();
+            send(task, task->image);
+        });
+    }
+
+    // Hands the picture over on the response's own thread.
+    static void send(const std::shared_ptr<ThumbnailTask> &task, const QImage &image)
+    {
+        const QMutexLocker lock(&task->mutex);
+        if (ThumbnailResponse *response = task->response) {
+            QMetaObject::invokeMethod(response, [task, image] {
+                if (task->response) {
+                    task->response->deliver(image);
                 }
             }, Qt::QueuedConnection);
         }
     }
 
+    void deliver(const QImage &image)
+    {
+        m_image = image;
+        m_done = true;
+        Q_EMIT finished();
+    }
+
+    void stop()
+    {
+        if (m_done) {
+            return;
+        }
+        QMetaObject::invokeMethod(QCoreApplication::instance(), [task = m_task] {
+            if (KIO::PreviewJob *job = task->job.data()) {
+                task->job.clear();
+                job->kill();
+                // The loader waits for this from a cancelled response, too.
+                send(task, {});
+            }
+        }, Qt::QueuedConnection);
+    }
+
+    std::shared_ptr<ThumbnailTask> m_task;
     QImage m_image;
-    QPointer<KIO::PreviewJob> m_job;
+    bool m_done = false;
 };
 }
 

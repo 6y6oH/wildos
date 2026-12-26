@@ -1212,6 +1212,10 @@
             <source>Undo new file</source>
             <translation>Fortryd ny fil</translation>
         </message>
+        <message>
+            <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
+            <translation>Denne delte mappe tager ikke imod flere forbindelser. Hvis den er på en Windows-pc, kan du hæve antallet af brugere under Avanceret deling for mappen.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -2275,6 +2279,10 @@
         <message>
             <source>Open it to play or copy the songs</source>
             <translation>Åbn den for at afspille eller kopiere sangene</translation>
+        </message>
+        <message>
+            <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
+            <translation>Denne delte mappe tager ikke imod flere forbindelser. Hvis den er på en Windows-pc, kan du hæve antallet af brugere under Avanceret deling for mappen.</translation>
         </message>
     </context>
     <context>

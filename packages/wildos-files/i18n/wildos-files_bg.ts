@@ -1212,6 +1212,10 @@
             <source>Undo new file</source>
             <translation>Отмяна на новия файл</translation>
         </message>
+        <message>
+            <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
+            <translation>Тази споделена папка не приема повече връзки. Ако е на компютър с Windows, увеличете броя на потребителите в настройките за разширено споделяне на папката.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -2275,6 +2279,10 @@
         <message>
             <source>Open it to play or copy the songs</source>
             <translation>Отворете го, за да пуснете или копирате песните</translation>
+        </message>
+        <message>
+            <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
+            <translation>Тази споделена папка не приема повече връзки. Ако е на компютър с Windows, увеличете броя на потребителите в настройките за разширено споделяне на папката.</translation>
         </message>
     </context>
     <context>

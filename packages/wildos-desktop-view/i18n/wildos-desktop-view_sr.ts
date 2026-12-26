@@ -222,6 +222,10 @@
             <source>Wild OS could not open this.</source>
             <translation>Wild OS није могао да отвори ово.</translation>
         </message>
+        <message>
+            <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
+            <translation>Ова дељена фасцикла не прихвата више веза. Ако је на рачунару са системом Windows, повећајте број корисника у подешавањима напредног дељења фасцикле.</translation>
+        </message>
     </context>
     <context>
         <name>DesktopModel</name>

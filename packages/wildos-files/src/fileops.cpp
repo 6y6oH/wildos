@@ -22,6 +22,7 @@
 #include <KIO/ApplicationLauncherJob>
 #include <KIO/CommandLauncherJob>
 #include <KIO/CopyJob>
+#include <KIO/Job>
 #include <KIO/DeleteJob>
 #include <KIO/EmptyTrashJob>
 #include <KIO/JobTracker>
@@ -253,6 +254,25 @@ void Asker::askInWindow(KJob *job, const QString &, const QUrl &src, const QUrl 
     });
 }
 
+namespace
+{
+// The skip window is only given KIO's text, so that is what tells a server
+// that turned the connection away.
+QString copyErrorText(KJob *job, const QString &errorText)
+{
+    const auto copy = qobject_cast<KIO::CopyJob *>(job);
+    if (!copy) {
+        return errorText;
+    }
+    for (const QUrl &url : copy->srcUrls() << copy->destUrl()) {
+        if (url.scheme() == QLatin1String("smb") && errorText == KIO::buildErrorString(KIO::ERR_CANNOT_CONNECT, url.host())) {
+            return QCoreApplication::translate("FileOps", "This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.");
+        }
+    }
+    return errorText;
+}
+}
+
 void Asker::askUserSkip(KJob *job, KIO::SkipDialog_Options options, const QString &errorText)
 {
     if (auto transfer = SafeTransfer::of(job); transfer && transfer->skipsLinkedFolder()) {
@@ -262,7 +282,7 @@ void Asker::askUserSkip(KJob *job, KIO::SkipDialog_Options options, const QStrin
     QVariantMap prompt;
     prompt[QStringLiteral("kind")] = QStringLiteral("skip");
     prompt[QStringLiteral("title")] = QCoreApplication::translate("FileOps", "A file could not be copied");
-    prompt[QStringLiteral("text")] = errorText;
+    prompt[QStringLiteral("text")] = copyErrorText(job, errorText);
     prompt[QStringLiteral("multiple")] = bool(options & KIO::SkipDialog_MultipleItems);
     QPointer<KJob> guard(job);
     FileOps::instance()->ask(prompt, [this, guard](const QString &choice, bool all) {

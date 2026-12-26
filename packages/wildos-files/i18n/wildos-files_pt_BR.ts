@@ -1212,6 +1212,10 @@
             <source>Undo new file</source>
             <translation>Desfazer novo arquivo</translation>
         </message>
+        <message>
+            <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
+            <translation>Esta pasta compartilhada não aceita mais conexões. Se ela estiver em um PC com Windows, aumente o número de usuários no compartilhamento avançado da pasta.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -2275,6 +2279,10 @@
         <message>
             <source>Open it to play or copy the songs</source>
             <translation>Abra para reproduzir ou copiar as músicas</translation>
+        </message>
+        <message>
+            <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
+            <translation>Esta pasta compartilhada não aceita mais conexões. Se ela estiver em um PC com Windows, aumente o número de usuários no compartilhamento avançado da pasta.</translation>
         </message>
     </context>
     <context>

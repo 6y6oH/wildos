@@ -1214,6 +1214,10 @@
             <source>Undo new file</source>
             <translation>Poništi novu datoteku</translation>
         </message>
+        <message>
+            <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
+            <translation>Ova dijeljena mapa ne prihvaća više veza. Ako je na računalu sa sustavom Windows, povećajte broj korisnika u postavkama naprednog dijeljenja mape.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -2278,6 +2282,10 @@
         <message>
             <source>Open it to play or copy the songs</source>
             <translation>Otvorite ga da biste reproducirali ili kopirali pjesme</translation>
+        </message>
+        <message>
+            <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
+            <translation>Ova dijeljena mapa ne prihvaća više veza. Ako je na računalu sa sustavom Windows, povećajte broj korisnika u postavkama naprednog dijeljenja mape.</translation>
         </message>
     </context>
     <context>

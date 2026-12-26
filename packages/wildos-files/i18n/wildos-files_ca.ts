@@ -1212,6 +1212,10 @@
             <source>Undo new file</source>
             <translation>Desfés el fitxer nou</translation>
         </message>
+        <message>
+            <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
+            <translation>Aquesta carpeta compartida no accepta més connexions. Si és en un PC amb Windows, augmenta el nombre d'usuaris a la configuració d'ús compartit avançat de la carpeta.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -2275,6 +2279,10 @@
         <message>
             <source>Open it to play or copy the songs</source>
             <translation>Obre'l per reproduir o copiar les cançons</translation>
+        </message>
+        <message>
+            <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
+            <translation>Aquesta carpeta compartida no accepta més connexions. Si és en un PC amb Windows, augmenta el nombre d'usuaris a la configuració d'ús compartit avançat de la carpeta.</translation>
         </message>
     </context>
     <context>

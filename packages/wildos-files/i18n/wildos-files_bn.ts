@@ -1212,6 +1212,10 @@
             <source>Undo new file</source>
             <translation>নতুন ফাইল পূর্বাবস্থায় ফেরান</translation>
         </message>
+        <message>
+            <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
+            <translation>এই শেয়ার করা ফোল্ডারটি আর কোনো সংযোগ গ্রহণ করছে না। এটি Windows পিসিতে থাকলে ফোল্ডারের উন্নত শেয়ারিং সেটিংসে ব্যবহারকারীর সংখ্যা বাড়ান।</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -2275,6 +2279,10 @@
         <message>
             <source>Open it to play or copy the songs</source>
             <translation>গান চালাতে বা কপি করতে এটি খুলুন</translation>
+        </message>
+        <message>
+            <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
+            <translation>এই শেয়ার করা ফোল্ডারটি আর কোনো সংযোগ গ্রহণ করছে না। এটি Windows পিসিতে থাকলে ফোল্ডারের উন্নত শেয়ারিং সেটিংসে ব্যবহারকারীর সংখ্যা বাড়ান।</translation>
         </message>
     </context>
     <context>

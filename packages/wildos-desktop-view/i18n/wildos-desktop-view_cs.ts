@@ -222,6 +222,10 @@
             <source>Wild OS could not open this.</source>
             <translation>Wild OS toto nedokázal otevřít.</translation>
         </message>
+        <message>
+            <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
+            <translation>Tato sdílená složka už nepřijímá další připojení. Pokud je na počítači s Windows, zvyšte počet uživatelů v nastavení Rozšířené možnosti sdílení dané složky.</translation>
+        </message>
     </context>
     <context>
         <name>DesktopModel</name>

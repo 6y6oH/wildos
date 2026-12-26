@@ -2275,6 +2275,12 @@ void FolderModel::onJobError(KIO::Job *job)
     case KIO::ERR_IS_FILE:
         setError(QCoreApplication::translate("FolderModel", "This is a file, not a folder."));
         break;
+    case KIO::ERR_CANNOT_CONNECT:
+        if (m_url.scheme() == QLatin1String("smb") && job->errorText() == m_url.host()) {
+            setError(QCoreApplication::translate("FolderModel", "This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings."));
+            break;
+        }
+        [[fallthrough]];
     default:
         setError(QCoreApplication::translate("FolderModel", "Wild OS could not open this folder."), job->errorString());
         break;

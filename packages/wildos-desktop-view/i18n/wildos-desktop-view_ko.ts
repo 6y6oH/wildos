@@ -222,6 +222,10 @@
             <source>Wild OS could not open this.</source>
             <translation>Wild OS에서 이 항목을 열 수 없었습니다.</translation>
         </message>
+        <message>
+            <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
+            <translation>이 공유 폴더는 더 이상 연결을 받지 않습니다. Windows PC에 있는 폴더라면 폴더의 고급 공유 설정에서 사용자 수를 늘리세요.</translation>
+        </message>
     </context>
     <context>
         <name>DesktopModel</name>

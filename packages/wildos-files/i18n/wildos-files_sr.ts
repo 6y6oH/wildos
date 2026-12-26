@@ -1214,6 +1214,10 @@
             <source>Undo new file</source>
             <translation>Опозови нову датотеку</translation>
         </message>
+        <message>
+            <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
+            <translation>Ова дељена фасцикла не прихвата више веза. Ако је на рачунару са системом Windows, повећајте број корисника у подешавањима напредног дељења фасцикле.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -2278,6 +2282,10 @@
         <message>
             <source>Open it to play or copy the songs</source>
             <translation>Отворите га да бисте пуштали или копирали песме</translation>
+        </message>
+        <message>
+            <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
+            <translation>Ова дељена фасцикла не прихвата више веза. Ако је на рачунару са системом Windows, повећајте број корисника у подешавањима напредног дељења фасцикле.</translation>
         </message>
     </context>
     <context>

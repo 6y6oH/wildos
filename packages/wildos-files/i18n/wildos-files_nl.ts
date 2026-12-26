@@ -1212,6 +1212,10 @@
             <source>Undo new file</source>
             <translation>Nieuw bestand ongedaan maken</translation>
         </message>
+        <message>
+            <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
+            <translation>Deze gedeelde map accepteert geen verbindingen meer. Staat de map op een Windows-pc, verhoog dan het aantal gebruikers bij Geavanceerd delen van die map.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -2275,6 +2279,10 @@
         <message>
             <source>Open it to play or copy the songs</source>
             <translation>Open de cd om de nummers af te spelen of te kopiëren</translation>
+        </message>
+        <message>
+            <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
+            <translation>Deze gedeelde map accepteert geen verbindingen meer. Staat de map op een Windows-pc, verhoog dan het aantal gebruikers bij Geavanceerd delen van die map.</translation>
         </message>
     </context>
     <context>

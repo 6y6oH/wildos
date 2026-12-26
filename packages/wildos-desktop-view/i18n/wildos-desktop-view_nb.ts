@@ -222,6 +222,10 @@
             <source>Wild OS could not open this.</source>
             <translation>Wild OS kunne ikke åpne dette.</translation>
         </message>
+        <message>
+            <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
+            <translation>Denne delte mappen tar ikke imot flere tilkoblinger. Hvis den er på en Windows-PC, kan du øke antall brukere under Avansert deling for mappen.</translation>
+        </message>
     </context>
     <context>
         <name>DesktopModel</name>

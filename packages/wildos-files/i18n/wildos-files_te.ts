@@ -1212,6 +1212,10 @@
             <source>Undo new file</source>
             <translation>కొత్త ఫైల్‌ను చర్యరద్దు చేయి</translation>
         </message>
+        <message>
+            <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
+            <translation>ఈ షేర్ చేసిన ఫోల్డర్ మరిన్ని కనెక్షన్‌లను అంగీకరించడం లేదు. ఇది Windows PCలో ఉంటే, ఫోల్డర్ అధునాతన షేరింగ్ సెట్టింగ్‌లలో వినియోగదారుల సంఖ్యను పెంచండి.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -2275,6 +2279,10 @@
         <message>
             <source>Open it to play or copy the songs</source>
             <translation>పాటలను ప్లే చేయడానికి లేదా కాపీ చేయడానికి దీన్ని తెరవండి</translation>
+        </message>
+        <message>
+            <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
+            <translation>ఈ షేర్ చేసిన ఫోల్డర్ మరిన్ని కనెక్షన్‌లను అంగీకరించడం లేదు. ఇది Windows PCలో ఉంటే, ఫోల్డర్ అధునాతన షేరింగ్ సెట్టింగ్‌లలో వినియోగదారుల సంఖ్యను పెంచండి.</translation>
         </message>
     </context>
     <context>

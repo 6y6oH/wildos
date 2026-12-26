@@ -1212,6 +1212,10 @@
             <source>Undo new file</source>
             <translation>Erstellen der Datei rückgängig machen</translation>
         </message>
+        <message>
+            <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
+            <translation>Dieser freigegebene Ordner nimmt keine weiteren Verbindungen an. Wenn er auf einem Windows-PC liegt, erhöhe die Anzahl der Benutzer in der erweiterten Freigabe des Ordners.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -2275,6 +2279,10 @@
         <message>
             <source>Open it to play or copy the songs</source>
             <translation>Öffnen Sie sie, um die Titel abzuspielen oder zu kopieren</translation>
+        </message>
+        <message>
+            <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
+            <translation>Dieser freigegebene Ordner nimmt keine weiteren Verbindungen an. Wenn er auf einem Windows-PC liegt, erhöhe die Anzahl der Benutzer in der erweiterten Freigabe des Ordners.</translation>
         </message>
     </context>
     <context>

@@ -1210,6 +1210,10 @@
             <source>Undo new file</source>
             <translation>Új fájl visszavonása</translation>
         </message>
+        <message>
+            <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
+            <translation>Ez a megosztott mappa nem fogad több kapcsolatot. Ha Windowsos gépen van, növeld a felhasználók számát a mappa speciális megosztási beállításaiban.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -2272,6 +2276,10 @@
         <message>
             <source>Open it to play or copy the songs</source>
             <translation>Nyissa meg a dalok lejátszásához vagy másolásához</translation>
+        </message>
+        <message>
+            <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
+            <translation>Ez a megosztott mappa nem fogad több kapcsolatot. Ha Windowsos gépen van, növeld a felhasználók számát a mappa speciális megosztási beállításaiban.</translation>
         </message>
     </context>
     <context>

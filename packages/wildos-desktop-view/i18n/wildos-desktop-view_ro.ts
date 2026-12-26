@@ -222,6 +222,10 @@
             <source>Wild OS could not open this.</source>
             <translation>Wild OS nu a putut deschide acest element.</translation>
         </message>
+        <message>
+            <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
+            <translation>Acest folder partajat nu mai acceptă conexiuni. Dacă este pe un PC cu Windows, mărește numărul de utilizatori din partajarea complexă a folderului.</translation>
+        </message>
     </context>
     <context>
         <name>DesktopModel</name>

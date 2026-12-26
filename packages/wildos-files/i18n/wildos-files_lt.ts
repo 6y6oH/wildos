@@ -1214,6 +1214,10 @@
             <source>Undo new file</source>
             <translation>Anuliuoti naują failą</translation>
         </message>
+        <message>
+            <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
+            <translation>Šis bendrinamas aplankas nebepriima daugiau ryšių. Jei jis yra „Windows“ kompiuteryje, padidinkite naudotojų skaičių aplanko išplėstinio bendrinimo nustatymuose.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -2278,6 +2282,10 @@
         <message>
             <source>Open it to play or copy the songs</source>
             <translation>Atidarykite, jei norite leisti arba kopijuoti dainas</translation>
+        </message>
+        <message>
+            <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
+            <translation>Šis bendrinamas aplankas nebepriima daugiau ryšių. Jei jis yra „Windows“ kompiuteryje, padidinkite naudotojų skaičių aplanko išplėstinio bendrinimo nustatymuose.</translation>
         </message>
     </context>
     <context>

@@ -1210,6 +1210,10 @@
             <source>Undo new file</source>
             <translation>Hoàn tác tệp mới</translation>
         </message>
+        <message>
+            <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
+            <translation>Thư mục chia sẻ này không nhận thêm kết nối. Nếu thư mục nằm trên PC Windows, hãy tăng số người dùng trong phần chia sẻ nâng cao của thư mục.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -2272,6 +2276,10 @@
         <message>
             <source>Open it to play or copy the songs</source>
             <translation>Mở để phát hoặc sao chép các bài hát</translation>
+        </message>
+        <message>
+            <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
+            <translation>Thư mục chia sẻ này không nhận thêm kết nối. Nếu thư mục nằm trên PC Windows, hãy tăng số người dùng trong phần chia sẻ nâng cao của thư mục.</translation>
         </message>
     </context>
     <context>

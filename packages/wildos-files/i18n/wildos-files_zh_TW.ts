@@ -1210,6 +1210,10 @@
             <source>Undo new file</source>
             <translation>復原新增檔案</translation>
         </message>
+        <message>
+            <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
+            <translation>此共用資料夾不再接受更多連線。如果它在 Windows 電腦上，請在該資料夾的進階共用設定中增加使用者人數。</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -2272,6 +2276,10 @@
         <message>
             <source>Open it to play or copy the songs</source>
             <translation>開啟以播放或複製歌曲</translation>
+        </message>
+        <message>
+            <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
+            <translation>此共用資料夾不再接受更多連線。如果它在 Windows 電腦上，請在該資料夾的進階共用設定中增加使用者人數。</translation>
         </message>
     </context>
     <context>

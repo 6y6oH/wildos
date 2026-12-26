@@ -222,6 +222,10 @@
             <source>Wild OS could not open this.</source>
             <translation>Wild OS tega ni mogel odpreti.</translation>
         </message>
+        <message>
+            <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
+            <translation>Ta mapa v skupni rabi ne sprejema več povezav. Če je v računalniku s sistemom Windows, povečajte število uporabnikov v nastavitvah napredne skupne rabe mape.</translation>
+        </message>
     </context>
     <context>
         <name>DesktopModel</name>

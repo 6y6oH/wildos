@@ -1212,6 +1212,10 @@
             <source>Undo new file</source>
             <translation>புதிய கோப்பைச் செயல்தவிர்</translation>
         </message>
+        <message>
+            <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
+            <translation>இந்தப் பகிர்ந்த கோப்புறை மேலும் இணைப்புகளை ஏற்கவில்லை. இது Windows கணினியில் இருந்தால், கோப்புறையின் மேம்பட்ட பகிர்வு அமைப்புகளில் பயனர்களின் எண்ணிக்கையை அதிகரிக்கவும்.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -2275,6 +2279,10 @@
         <message>
             <source>Open it to play or copy the songs</source>
             <translation>பாடல்களை இயக்க அல்லது நகலெடுக்க இதைத் திறக்கவும்</translation>
+        </message>
+        <message>
+            <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
+            <translation>இந்தப் பகிர்ந்த கோப்புறை மேலும் இணைப்புகளை ஏற்கவில்லை. இது Windows கணினியில் இருந்தால், கோப்புறையின் மேம்பட்ட பகிர்வு அமைப்புகளில் பயனர்களின் எண்ணிக்கையை அதிகரிக்கவும்.</translation>
         </message>
     </context>
     <context>

@@ -1210,6 +1210,10 @@
             <source>Undo new file</source>
             <translation>새 파일 실행 취소</translation>
         </message>
+        <message>
+            <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
+            <translation>이 공유 폴더는 더 이상 연결을 받지 않습니다. Windows PC에 있는 폴더라면 폴더의 고급 공유 설정에서 사용자 수를 늘리세요.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -2272,6 +2276,10 @@
         <message>
             <source>Open it to play or copy the songs</source>
             <translation>열어서 노래를 재생하거나 복사하세요</translation>
+        </message>
+        <message>
+            <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
+            <translation>이 공유 폴더는 더 이상 연결을 받지 않습니다. Windows PC에 있는 폴더라면 폴더의 고급 공유 설정에서 사용자 수를 늘리세요.</translation>
         </message>
     </context>
     <context>
