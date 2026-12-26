@@ -893,12 +893,22 @@ PlasmoidItem {
 
     // Called by the shell for Meta+1 to Meta+9.
     function activateTaskAtIndex(index: var): void {
-        if (typeof index !== "number") {
+        if (typeof index !== "number" || index < 0) {
             return;
         }
-        const task = taskRepeater.itemAt(index) as Task;
-        if (task) {
-            task.activate(0);
+        let shown = 0;
+        for (let i = 0; i < taskRepeater.count; ++i) {
+            const task = taskRepeater.itemAt(i) as Task;
+            // Pins of uninstalled apps stay in the model but are hidden
+            // (Task.qml); Meta+1..9 count only the buttons that are shown.
+            if (!task || !task.visible) {
+                continue;
+            }
+            if (shown === index) {
+                task.activate(0);
+                return;
+            }
+            ++shown;
         }
     }
 
