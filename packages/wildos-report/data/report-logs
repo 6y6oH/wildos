@@ -136,4 +136,13 @@ while [ "$last" -gt "$((boot - 3))" ]; do
     printf '%s\n' "$kernel" | grep -v 'audit' \
         | grep -E 'Command line: |amdgpu|radeon|i915|nouveau|nvidia|NVRM| xe |\[drm|simple-framebuffer|simpledrm|iommu: |AMD-Vi|DMAR|IO_PAGE_FAULT' \
         | cut -d' ' -f1,3- | cut -c1-400 | head -n 250 || true
+    # A PC that never woke up is only reported after it was switched off, so
+    # its sleep and its last minutes are in this log, not in today's (#602).
+    echo "Sleep, lid and power button:"
+    timeout 20 journalctl --no-pager -q -b "$last" -o short-iso -n 60 --case-sensitive=no \
+        -g 'PM: suspend|PM: resume|s2idle|suspend (entry|exit)|lid (closed|opened)|power key|will (suspend|hibernate|power off|reboot)|system is (rebooting|powering)|powerdevil.*(suspend|dpms)|flip_done|gpu hang|link training' \
+        "$@" 2>/dev/null | cut -d' ' -f1,3- | cut -c1-300 || true
+    echo "How it ended:"
+    timeout 20 journalctl --no-pager -q -b "$last" -o short-iso -n 80 "$@" 2>/dev/null \
+        | grep -v ' audit' | cut -d' ' -f1,3- | cut -c1-300 || true
 done
