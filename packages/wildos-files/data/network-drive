@@ -470,11 +470,25 @@ def has_cifs():
         return False
 
 
+def check_answers(address):
+    """The kernel tries a computer that is switched off for much longer than
+    anyone waits after a click, with nothing on screen. One that is on
+    answers at once, even while its disks are still waking."""
+    try:
+        socket.create_connection((address, 445), timeout=3).close()
+    except ConnectionRefusedError:
+        # It is on. mount.cifs finds out what it does offer.
+        pass
+    except OSError as error:
+        raise Failure(NO_SERVER, "%s does not answer: %s" % (address, error))
+
+
 def mount(record, credentials, user, folder_fd):
     """mount.cifs onto the folder already opened, through /proc/self/fd:
     it changes into the folder before mounting on ".", so the mount lands
     on that very folder whatever its path says by then."""
     address = resolve(record["server"])
+    check_answers(address)
     options = [
         "uid=%d" % user.pw_uid, "gid=%d" % user.pw_gid, "forceuid", "forcegid",
         # Programs on the share can be run, as on Windows; nosuid and nodev

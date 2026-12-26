@@ -4,6 +4,8 @@ wildos-files (0.1.92) trixie; urgency=medium
     folder in Network does the same instead of failing.
   * Mapping a shared folder with a space in its name no longer stays on
     Connecting (#535).
+  * Opening a network drive whose computer is switched off says so within a
+    few seconds (#535).
 
  -- Wild OS Developers <dev@wildos.io>  Sat, 26 Dec 2026 19:12:11 +0000
 

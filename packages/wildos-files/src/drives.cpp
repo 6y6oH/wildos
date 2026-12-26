@@ -821,6 +821,45 @@ Drive Drives::driveFor(const QString &path) const
     return best;
 }
 
+Drives::Server Drives::serverOf(const QString &path)
+{
+    const QString inside = path + QLatin1Char('/');
+    for (const QUrl &url : instance()->networkDrives()) {
+        if (!isFolderShare(url)) {
+            continue;
+        }
+        const QString folder = shareFolder(url);
+        if (!inside.startsWith(folder + QLatin1Char('/'))) {
+            continue;
+        }
+        QFile file(QStringLiteral("/proc/self/mountinfo"));
+        if (!file.open(QIODevice::ReadOnly)) {
+            return {};
+        }
+        const QList<QByteArray> lines = file.readAll().split('\n');
+        for (const QByteArray &line : lines) {
+            const QList<QByteArray> fields = line.split(' ');
+            if (fields.size() < 5 || QString::fromUtf8(unescapeMount(fields.at(4))) != folder) {
+                continue;
+            }
+            // The address, as the name alone may only be known to the helper.
+            const QList<QByteArray> options = fields.constLast().split(',');
+            for (const QByteArray &option : options) {
+                if (option.startsWith("addr=")) {
+                    return {url.host(), QString::fromLatin1(option.mid(5))};
+                }
+            }
+        }
+        return {};
+    }
+    return {};
+}
+
+QString Drives::notAnswering(const QString &server)
+{
+    return QCoreApplication::translate("Drives", "%1 can't be found or isn't answering. Check that it is switched on and on the same network as this PC.").arg(server);
+}
+
 bool Drives::isFolderShare(const QUrl &url)
 {
     static const bool helper = QFileInfo::exists(shareHelper);
@@ -1039,7 +1078,7 @@ void Drives::shareDone(const QUrl &url, int code, const QString &folder, bool ty
     QString message;
     switch (code) {
     case 11:
-        message = QCoreApplication::translate("Drives", "%1 can't be found or isn't answering. Check that it is switched on and on the same network as this PC.").arg(url.host());
+        message = notAnswering(url.host());
         break;
     case 12:
         message = QCoreApplication::translate("Drives", "%1 has no shared folder called %2. Check the name and try again.").arg(url.host(), sharePath(url).section(QLatin1Char('/'), 0, 0));

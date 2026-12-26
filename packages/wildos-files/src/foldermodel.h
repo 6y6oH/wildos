@@ -305,6 +305,7 @@ private:
     void onRefreshItems(const QList<QPair<KFileItem, KFileItem>> &items);
     void onCompleted();
     void onJobError(KIO::Job *job);
+    void checkServer(const QUrl &url);
     void onSearchFound(const QList<SearchHit> &hits);
 
     // Gallery (foldermodelgallery.cpp).

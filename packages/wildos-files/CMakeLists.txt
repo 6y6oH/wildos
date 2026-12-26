@@ -5,7 +5,7 @@ set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 include(GNUInstallDirs)
 
-find_package(Qt6 6.8 REQUIRED COMPONENTS Core Gui Widgets DBus Qml Quick QuickControls2 Svg Concurrent)
+find_package(Qt6 6.8 REQUIRED COMPONENTS Core Gui Widgets DBus Network Qml Quick QuickControls2 Svg Concurrent)
 find_package(KF6KIO REQUIRED)
 find_package(KF6I18n REQUIRED)
 find_package(KF6Solid REQUIRED)
@@ -77,7 +77,7 @@ qt_add_qml_module(wildos-files
 target_include_directories(wildos-files PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
 
 set(WILDOS_FILES_LIBRARIES
-    Qt6::Widgets Qt6::DBus Qt6::Qml Qt6::Quick Qt6::QuickControls2 Qt6::Svg Qt6::Concurrent
+    Qt6::Widgets Qt6::DBus Qt6::Network Qt6::Qml Qt6::Quick Qt6::QuickControls2 Qt6::Svg Qt6::Concurrent
     KF6::KIOCore KF6::KIOGui KF6::KIOWidgets KF6::Solid KF6::ConfigCore KF6::I18n
     KF6::CoreAddons KF6::Service KF6::WindowSystem KF6::Purpose
     KF6::Archive KF6::FileMetaData LibArchive::LibArchive

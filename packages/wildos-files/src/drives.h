@@ -95,6 +95,14 @@ public:
     // and which folder that is.
     static bool isFolderShare(const QUrl &url);
     static QString shareFolder(const QUrl &url);
+    // For a path on a connected network drive, the drive's server and the
+    // address it was reached at. Empty for any other path.
+    struct Server {
+        QString name;
+        QString address;
+    };
+    static Server serverOf(const QString &path);
+    static QString notAnswering(const QString &server);
     // An smb:// address inside a mapped share, as its folder: KIO never
     // opens a mapped drive, so its password is asked for once, by Files,
     // and not again by KIO each time (#207). Empty when no mapped drive

@@ -33,6 +33,8 @@
 #include <QPointer>
 #include <QStandardPaths>
 #include <QStorageInfo>
+#include <QTcpSocket>
+#include <QTimer>
 #include <QtConcurrentRun>
 
 #include <algorithm>
@@ -1392,6 +1394,39 @@ void FolderModel::navigate(const QUrl &target, bool record, bool hostFound)
     }
     Home::instance()->recordVisit(url);
     m_lister->openUrl(url, KCoreDirLister::NoFlags);
+    checkServer(url);
+}
+
+// A connected network drive whose computer has been switched off since
+// keeps its folder loading for half a minute. Asking that computer directly
+// tells within seconds.
+void FolderModel::checkServer(const QUrl &url)
+{
+    if (!url.isLocalFile()) {
+        return;
+    }
+    const Drives::Server server = Drives::serverOf(url.toLocalFile());
+    if (server.address.isEmpty()) {
+        return;
+    }
+    auto *socket = new QTcpSocket(this);
+    auto failed = [this, socket, url, name = server.name] {
+        socket->disconnect(this);
+        socket->deleteLater();
+        if (m_loading && m_url == url) {
+            m_lister->stop();
+            setLoading(false);
+            setError(Drives::notAnswering(name));
+        }
+    };
+    connect(socket, &QTcpSocket::connected, this, [this, socket] {
+        socket->disconnect(this);
+        socket->abort();
+        socket->deleteLater();
+    });
+    connect(socket, &QTcpSocket::errorOccurred, this, failed);
+    QTimer::singleShot(4000, socket, failed);
+    socket->connectToHost(server.address, 445);
 }
 
 namespace
@@ -2263,6 +2298,14 @@ void FolderModel::onCompleted()
 void FolderModel::onJobError(KIO::Job *job)
 {
     setLoading(false);
+    // KIO calls any other failure to list a folder a matter of permission.
+    if (job->error() == KIO::ERR_CANNOT_ENTER_DIRECTORY && m_url.isLocalFile()) {
+        const Drives::Server server = Drives::serverOf(m_url.toLocalFile());
+        if (!server.address.isEmpty()) {
+            setError(Drives::notAnswering(server.name));
+            return;
+        }
+    }
     switch (job->error()) {
     case KIO::ERR_ACCESS_DENIED:
     case KIO::ERR_CANNOT_ENTER_DIRECTORY:
