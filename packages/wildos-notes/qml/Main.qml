@@ -234,7 +234,9 @@ UI.AppWindow {
                 Layout.preferredWidth: window.navigationShown ? 220 : 0
                 Layout.fillHeight: true
                 clip: true
-                visible: width > 0
+                // Not width: a layout gives a hidden item none, so once folded
+                // it never came back (#591).
+                visible: Layout.preferredWidth > 0
 
                 Behavior on Layout.preferredWidth {
                     NumberAnimation { duration: UI.Style.motionSlow; easing: UI.Style.easeOut }
