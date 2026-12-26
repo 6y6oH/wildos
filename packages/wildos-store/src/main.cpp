@@ -23,6 +23,7 @@
 #include <QScreen>
 #include <QSettings>
 #include <QStandardPaths>
+#include <QThreadPool>
 #include <QTimer>
 
 #include <algorithm>
@@ -243,7 +244,15 @@ int main(int argc, char *argv[])
 
     qCInfo(lcStore) << "timing: options read at" << storeClock() << "ms";
     QDBusConnection bus = QDBusConnection::sessionBus();
-    if (bus.isConnected() && bus.interface()->isServiceRegistered(serviceName)) {
+    StoreNetworkFactory networkFactory;
+    QQmlApplicationEngine engine;
+    // The name is taken before the window is built, which takes seconds on a
+    // slow PC: every click in that time opened one more Store (#593). A
+    // second Store's request waits here until the window is there.
+    if (bus.isConnected()) {
+        bus.registerObject(objectPath, new Remote(&engine), QDBusConnection::ExportScriptableSlots);
+    }
+    if (bus.isConnected() && !bus.registerService(serviceName) && bus.interface()->isServiceRegistered(serviceName)) {
         auto message = QDBusMessage::createMethodCall(serviceName, objectPath, interfaceName, QStringLiteral("show"));
         message << target << search << page;
         bus.call(message, QDBus::Block, 5000);
@@ -253,8 +262,6 @@ int main(int argc, char *argv[])
     QQuickStyle::setStyle(QStringLiteral("Basic"));
     qCInfo(lcStore) << "timing: building the window from" << storeClock() << "ms";
 
-    StoreNetworkFactory networkFactory;
-    QQmlApplicationEngine engine;
     engine.setNetworkAccessManagerFactory(&networkFactory);
     engine.addImageProvider(QStringLiteral("theme"), new ThemeIconProvider);
     engine.setInitialProperties({
@@ -296,12 +303,6 @@ int main(int argc, char *argv[])
         }, Qt::DirectConnection);
     }
 
-    if (bus.isConnected()) {
-        auto remote = new Remote(&engine);
-        bus.registerObject(objectPath, remote, QDBusConnection::ExportScriptableSlots);
-        bus.registerService(serviceName);
-    }
-
     const int code = app.exec();
     // The name is given up before the Store is taken down, which can take a
     // few seconds: a Store opened again in that time then starts as a new
@@ -309,6 +310,10 @@ int main(int argc, char *argv[])
     if (bus.isConnected()) {
         bus.unregisterService(serviceName);
     }
+    // A catalogue being put together reads lists that go with the engine, so
+    // it ends first: closing the Store meanwhile crashed it (#593).
+    QThreadPool::globalInstance()->clear();
+    QThreadPool::globalInstance()->waitForDone();
     return code;
 }
 
