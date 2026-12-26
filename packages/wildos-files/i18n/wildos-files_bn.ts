@@ -464,6 +464,25 @@
         </message>
     </context>
     <context>
+        <name>DriveNameDialog</name>
+        <message>
+            <source>Rename</source>
+            <translation>নাম পরিবর্তন করুন</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>নাম</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>বাতিল</translation>
+        </message>
+        <message>
+            <source>OK</source>
+            <translation>ঠিক আছে</translation>
+        </message>
+    </context>
+    <context>
         <name>Drives</name>
         <message>
             <source>Drive</source>
@@ -1938,6 +1957,10 @@
         <message>
             <source>Create shortcuts here</source>
             <translation>এখানে শর্টকাট তৈরি করুন</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>নাম পরিবর্তন করুন</translation>
         </message>
     </context>
     <context>

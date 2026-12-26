@@ -464,6 +464,25 @@
         </message>
     </context>
     <context>
+        <name>DriveNameDialog</name>
+        <message>
+            <source>Rename</source>
+            <translation>Renommer</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Nom</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Annuler</translation>
+        </message>
+        <message>
+            <source>OK</source>
+            <translation>OK</translation>
+        </message>
+    </context>
+    <context>
         <name>Drives</name>
         <message>
             <source>Drive</source>
@@ -1938,6 +1957,10 @@
         <message>
             <source>Create shortcuts here</source>
             <translation>Créer les raccourcis ici</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>Renommer</translation>
         </message>
     </context>
     <context>

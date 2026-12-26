@@ -464,6 +464,25 @@
         </message>
     </context>
     <context>
+        <name>DriveNameDialog</name>
+        <message>
+            <source>Rename</source>
+            <translation>إعادة التسمية</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>الاسم</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>إلغاء الأمر</translation>
+        </message>
+        <message>
+            <source>OK</source>
+            <translation>موافق</translation>
+        </message>
+    </context>
+    <context>
         <name>Drives</name>
         <message>
             <source>Drive</source>
@@ -1946,6 +1965,10 @@
         <message>
             <source>Create shortcuts here</source>
             <translation>إنشاء اختصارات هنا</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>إعادة التسمية</translation>
         </message>
     </context>
     <context>

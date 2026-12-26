@@ -464,6 +464,25 @@
         </message>
     </context>
     <context>
+        <name>DriveNameDialog</name>
+        <message>
+            <source>Rename</source>
+            <translation>이름 바꾸기</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>이름</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>취소</translation>
+        </message>
+        <message>
+            <source>OK</source>
+            <translation>확인</translation>
+        </message>
+    </context>
+    <context>
         <name>Drives</name>
         <message>
             <source>Drive</source>
@@ -1936,6 +1955,10 @@
         <message>
             <source>Create shortcuts here</source>
             <translation>여기에 바로 가기 만들기</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>이름 바꾸기</translation>
         </message>
     </context>
     <context>

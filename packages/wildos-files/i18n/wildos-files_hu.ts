@@ -464,6 +464,25 @@
         </message>
     </context>
     <context>
+        <name>DriveNameDialog</name>
+        <message>
+            <source>Rename</source>
+            <translation>Átnevezés</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Név</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Mégse</translation>
+        </message>
+        <message>
+            <source>OK</source>
+            <translation>OK</translation>
+        </message>
+    </context>
+    <context>
         <name>Drives</name>
         <message>
             <source>Drive</source>
@@ -1936,6 +1955,10 @@
         <message>
             <source>Create shortcuts here</source>
             <translation>Parancsikonok létrehozása itt</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>Átnevezés</translation>
         </message>
     </context>
     <context>

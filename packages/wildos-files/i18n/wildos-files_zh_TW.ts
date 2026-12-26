@@ -464,6 +464,25 @@
         </message>
     </context>
     <context>
+        <name>DriveNameDialog</name>
+        <message>
+            <source>Rename</source>
+            <translation>重新命名</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>名稱</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>取消</translation>
+        </message>
+        <message>
+            <source>OK</source>
+            <translation>確定</translation>
+        </message>
+    </context>
+    <context>
         <name>Drives</name>
         <message>
             <source>Drive</source>
@@ -1936,6 +1955,10 @@
         <message>
             <source>Create shortcuts here</source>
             <translation>在這裡建立捷徑</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>重新命名</translation>
         </message>
     </context>
     <context>

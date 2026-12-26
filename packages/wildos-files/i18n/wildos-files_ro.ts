@@ -464,6 +464,25 @@
         </message>
     </context>
     <context>
+        <name>DriveNameDialog</name>
+        <message>
+            <source>Rename</source>
+            <translation>Redenumire</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Nume</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Anulare</translation>
+        </message>
+        <message>
+            <source>OK</source>
+            <translation>OK</translation>
+        </message>
+    </context>
+    <context>
         <name>Drives</name>
         <message>
             <source>Drive</source>
@@ -1940,6 +1959,10 @@
         <message>
             <source>Create shortcuts here</source>
             <translation>Creare comenzi rapide aici</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>Redenumire</translation>
         </message>
     </context>
     <context>

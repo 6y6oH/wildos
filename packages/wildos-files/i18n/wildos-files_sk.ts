@@ -464,6 +464,25 @@
         </message>
     </context>
     <context>
+        <name>DriveNameDialog</name>
+        <message>
+            <source>Rename</source>
+            <translation>Premenovať</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Názov</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Zrušiť</translation>
+        </message>
+        <message>
+            <source>OK</source>
+            <translation>OK</translation>
+        </message>
+    </context>
+    <context>
         <name>Drives</name>
         <message>
             <source>Drive</source>
@@ -1940,6 +1959,10 @@
         <message>
             <source>Create shortcuts here</source>
             <translation>Vytvoriť skratky tu</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>Premenovať</translation>
         </message>
     </context>
     <context>

@@ -464,6 +464,25 @@
         </message>
     </context>
     <context>
+        <name>DriveNameDialog</name>
+        <message>
+            <source>Rename</source>
+            <translation>పేరు మార్చు</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>పేరు</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>రద్దు చేయి</translation>
+        </message>
+        <message>
+            <source>OK</source>
+            <translation>సరే</translation>
+        </message>
+    </context>
+    <context>
         <name>Drives</name>
         <message>
             <source>Drive</source>
@@ -1938,6 +1957,10 @@
         <message>
             <source>Create shortcuts here</source>
             <translation>ఇక్కడ షార్ట్‌కట్‌లను సృష్టించు</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>పేరు మార్చు</translation>
         </message>
     </context>
     <context>

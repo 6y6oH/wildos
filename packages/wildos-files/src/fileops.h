@@ -215,6 +215,7 @@ public:
     Q_INVOKABLE QUrl mapNetworkDrive(const QString &text);
     Q_INVOKABLE bool isNetworkDrive(const QString &udi) const;
     Q_INVOKABLE void disconnectNetworkDrive(const QString &udi);
+    Q_INVOKABLE void renameNetworkDrive(const QString &udi, const QString &name);
     // An SMB share, which becomes a folder every app can open: mapping it
     // ends in networkDriveResult. Connecting again with a user name and
     // password after it asked for them.

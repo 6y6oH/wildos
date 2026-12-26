@@ -1,3 +1,12 @@
+wildos-files (0.1.92) trixie; urgency=medium
+
+  * A network drive can be renamed, from its right-click menu. Renaming its
+    folder in Network does the same instead of failing.
+  * Mapping a shared folder with a space in its name no longer stays on
+    Connecting (#535).
+
+ -- Wild OS Developers <dev@wildos.io>  Sat, 26 Dec 2026 19:12:11 +0000
+
 wildos-files (0.1.91) trixie; urgency=medium
 
   * Files no longer closes by itself now and then while previews load. The

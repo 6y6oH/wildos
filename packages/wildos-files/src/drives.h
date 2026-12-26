@@ -88,6 +88,8 @@ public:
     // address is not one.
     QUrl mapNetworkDrive(const QString &text);
     void disconnectNetworkDrive(const QUrl &url);
+    // What the drive is called here; empty for the name it came with.
+    void renameNetworkDrive(const QUrl &url, const QString &name);
     static QString networkUdi(const QUrl &url);
     // Whether a share becomes a real folder (SMB by name or IPv4 address)
     // and which folder that is.

@@ -464,6 +464,25 @@
         </message>
     </context>
     <context>
+        <name>DriveNameDialog</name>
+        <message>
+            <source>Rename</source>
+            <translation>Palitan ang pangalan</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Pangalan</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Kanselahin</translation>
+        </message>
+        <message>
+            <source>OK</source>
+            <translation>OK</translation>
+        </message>
+    </context>
+    <context>
         <name>Drives</name>
         <message>
             <source>Drive</source>
@@ -1938,6 +1957,10 @@
         <message>
             <source>Create shortcuts here</source>
             <translation>Gumawa ng mga shortcut dito</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>Palitan ang pangalan</translation>
         </message>
     </context>
     <context>

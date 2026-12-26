@@ -93,7 +93,8 @@ UI.Dialog {
         target: FileOps
         enabled: dialog.visible && dialog.busy
         function onNetworkDriveResult(share, state, message, folder) {
-            if (share.toString() !== dialog.address.toString()) {
+            // One of the two can write a space as %20 (#535).
+            if (decodeURIComponent(share.toString()) !== decodeURIComponent(dialog.address.toString())) {
                 return;
             }
             dialog.busy = false;

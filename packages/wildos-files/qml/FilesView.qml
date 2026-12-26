@@ -994,6 +994,8 @@ Item {
             entries.push({ text: qsTr("Open"), icon: "open", run: () => f.activate(at) });
             entries.push({ text: qsTr("Open in new tab"), icon: "new-tab", enabled: opened, run: () => root.newTab(driveUrl, false) });
             if (FileOps.isNetworkDrive(udi)) {
+                const driveName = f.nameAt(at);
+                entries.push({ text: qsTr("Rename"), icon: "rename", run: () => driveNameDialog.show(udi, driveName) });
                 entries.push({ text: qsTr("Disconnect"), icon: "eject", run: () => FileOps.disconnectNetworkDrive(udi) });
             }
             if (CloudDrives.isCloudDrive(udi)) {
@@ -1396,7 +1398,9 @@ Item {
         }
         if (place.kind === "drive" && FileOps.isNetworkDrive(place.udi)) {
             const udi = place.udi;
+            const driveName = place.name;
             entries.push({ separator: true });
+            entries.push({ text: qsTr("Rename"), icon: "rename", run: () => driveNameDialog.show(udi, driveName) });
             entries.push({ text: qsTr("Disconnect"), icon: "eject", run: () => FileOps.disconnectNetworkDrive(udi) });
         }
         if (place.kind === "drive" && CloudDrives.isCloudDrive(place.udi)) {
@@ -2415,6 +2419,11 @@ Item {
         id: mapDriveDialog
         onClosed: root.focusContent()
         onMapped: address => root.folder.openUrl(address)
+    }
+
+    DriveNameDialog {
+        id: driveNameDialog
+        onClosed: root.focusContent()
     }
 
     CloudDriveDialog {

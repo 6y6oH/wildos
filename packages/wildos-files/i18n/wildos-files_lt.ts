@@ -464,6 +464,25 @@
         </message>
     </context>
     <context>
+        <name>DriveNameDialog</name>
+        <message>
+            <source>Rename</source>
+            <translation>Pervadinti</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Pavadinimas</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Atšaukti</translation>
+        </message>
+        <message>
+            <source>OK</source>
+            <translation>Gerai</translation>
+        </message>
+    </context>
+    <context>
         <name>Drives</name>
         <message>
             <source>Drive</source>
@@ -1940,6 +1959,10 @@
         <message>
             <source>Create shortcuts here</source>
             <translation>Sukurti nuorodas čia</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>Pervadinti</translation>
         </message>
     </context>
     <context>

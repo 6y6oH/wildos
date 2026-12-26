@@ -1175,6 +1175,17 @@ void FileOps::rename(const QUrl &url, const QString &fileName, bool isDir, const
         Q_EMIT failed(QCoreApplication::translate("FileOps", "A name cannot contain / or be just dots. Try a different name."));
         return;
     }
+    // A mapped drive's own folder is in use as long as it is connected, so
+    // the drive is given the name instead.
+    if (url.isLocalFile()) {
+        const auto drives = Drives::instance();
+        for (const QUrl &share : drives->networkDrives()) {
+            if (Drives::isFolderShare(share) && Drives::shareFolder(share) == url.adjusted(QUrl::StripTrailingSlash).toLocalFile()) {
+                drives->renameNetworkDrive(share, name);
+                return;
+            }
+        }
+    }
     // The extension hidden from view stays on the file.
     name += fileName.mid(visible.size());
     const QUrl folder = KIO::upUrl(url);
@@ -1504,6 +1515,13 @@ bool FileOps::isFolderShare(const QUrl &address) const
 void FileOps::connectNetworkDrive(const QUrl &address, const QString &user, const QString &password)
 {
     Drives::instance()->connectShare(address, user, password);
+}
+
+void FileOps::renameNetworkDrive(const QString &udi, const QString &name)
+{
+    if (isNetworkDrive(udi)) {
+        Drives::instance()->renameNetworkDrive(QUrl(udi.mid(8)), name);
+    }
 }
 
 void FileOps::disconnectNetworkDrive(const QString &udi)

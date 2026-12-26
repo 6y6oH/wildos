@@ -172,6 +172,7 @@ QString shareName(const QUrl &url, const QString &mountPath)
 
 const char networkGroup[] = "Network drives";
 const char networkKey[] = "Addresses";
+const char namesGroup[] = "Network drive names";
 const QString shareHelper = QStringLiteral("/usr/libexec/wildos/network-drive");
 
 QByteArray unescapeMount(const QByteArray &field)
@@ -520,7 +521,10 @@ QList<Drive> Drives::scan() const
             drive.mounted = smb.contains(drive.folder);
             drive.mountPath = drive.mounted ? drive.folder : QString();
         }
-        drive.name = shareName(url, QString());
+        drive.name = KSharedConfig::openConfig(QStringLiteral("wildosfilesrc"))->group(QLatin1String(namesGroup)).readEntry(folderKey(url), QString());
+        if (drive.name.isEmpty()) {
+            drive.name = shareName(url, QString());
+        }
         drive.chip = QCoreApplication::translate("Drives", "Network");
         static const bool networkIcon = QIcon::hasThemeIcon(QStringLiteral("network-server"));
         drive.themeIcon = networkIcon ? QStringLiteral("network-server") : QStringLiteral("drive-harddisk");
@@ -657,7 +661,26 @@ void Drives::forgetNetworkDrive(const QUrl &url)
     saveNetworkDrives(urls);
     KConfigGroup folders = KSharedConfig::openConfig(QStringLiteral("wildosfilesrc"))->group(QLatin1String(foldersGroup));
     folders.deleteEntry(folderKey(url));
-    folders.sync();
+    KConfigGroup names = KSharedConfig::openConfig(QStringLiteral("wildosfilesrc"))->group(QLatin1String(namesGroup));
+    names.deleteEntry(folderKey(url));
+    names.sync();
+    m_dirty = true;
+    Q_EMIT changed();
+}
+
+void Drives::renameNetworkDrive(const QUrl &url, const QString &name)
+{
+    if (!networkDrives().contains(url)) {
+        return;
+    }
+    KConfigGroup names = KSharedConfig::openConfig(QStringLiteral("wildosfilesrc"))->group(QLatin1String(namesGroup));
+    const QString wanted = name.simplified();
+    if (wanted.isEmpty() || wanted == shareName(url, QString())) {
+        names.deleteEntry(folderKey(url));
+    } else {
+        names.writeEntry(folderKey(url), wanted);
+    }
+    names.sync();
     m_dirty = true;
     Q_EMIT changed();
 }
