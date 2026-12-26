@@ -1,6 +1,7 @@
 import QtQuick
 import org.kde.bluezqt as BluezQt
 import org.kde.plasma.private.bluetooth as PlasmaBt
+import WildOS.UI as UI
 
 // Bluetooth through BluezQt and bluedevil's models, as the stock Bluetooth
 // applet does. A machine with no adapter reports unavailable.
@@ -9,9 +10,22 @@ Item {
 
     readonly property bool available: BluezQt.Manager.adapters.length > 0 || BluezQt.Manager.bluetoothBlocked
     readonly property bool enabled: BluezQt.Manager.bluetoothOperational
-    readonly property var connectedDevices: BluezQt.Manager.connectedDevices
+    // BlueZ's own list, then those only their sound shows are connected.
+    readonly property var connectedDevices: {
+        const known = Array.from(BluezQt.Manager.connectedDevices);
+        if (audio.addresses.length === 0) {
+            return known;
+        }
+        return known.concat(Array.from(BluezQt.Manager.devices).filter(device => !device.connected && audio.connected(device)));
+    }
     readonly property var devices: devicesModel
     readonly property bool discovering: BluezQt.Manager.adapters.some(adapter => adapter.discovering)
+
+    function isConnected(device: var): bool {
+        return audio.connected(device);
+    }
+
+    UI.BluetoothAudio { id: audio }
 
     PlasmaBt.DevicesProxyModel {
         id: devicesModel

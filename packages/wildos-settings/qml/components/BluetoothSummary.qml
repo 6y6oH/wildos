@@ -1,6 +1,7 @@
 import QtQuick
 import org.kde.bluezqt as BluezQt
 import org.kde.plasma.private.bluetooth as PlasmaBt
+import WildOS.UI as UI
 
 // Bluetooth state for Home: whether there is an adapter, whether it is on,
 // and the devices this computer knows.
@@ -20,19 +21,24 @@ QtObject {
         const known = [];
         let n = 0;
         for (const device of manager.devices) {
-            if (device.connected) {
+            const connected = audio.connected(device);
+            if (connected) {
                 ++n;
             }
-            if (device.paired || device.connected) {
+            if (device.paired || connected) {
                 known.push(device);
             }
         }
-        known.sort((a, b) => (b.connected - a.connected) || a.name.localeCompare(b.name));
+        known.sort((a, b) => (audio.connected(b) - audio.connected(a)) || a.name.localeCompare(b.name));
         connectedCount = n;
         devices = known;
     }
 
     readonly property BluetoothSwitch power: BluetoothSwitch {}
+
+    readonly property UI.BluetoothAudio audio: UI.BluetoothAudio {
+        onAddressesChanged: summary.recount()
+    }
 
     function setOn(enabled) {
         power.set(enabled);
@@ -52,7 +58,7 @@ QtObject {
     }
 
     function stateOf(device) {
-        if (!device.connected) {
+        if (!audio.connected(device)) {
             return qsTr("Not connected");
         }
         return device.battery ? qsTr("Connected · %1%").arg(device.battery.percentage) : qsTr("Connected");

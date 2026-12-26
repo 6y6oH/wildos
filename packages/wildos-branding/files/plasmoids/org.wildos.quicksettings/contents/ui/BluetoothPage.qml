@@ -69,15 +69,16 @@ FocusScope {
                     id: row
 
                     required property var model
+                    readonly property bool connected: model.Connected || page.bluetooth.isConnected(model.Device)
 
                     width: ListView.view.width - 8
                     title: model.Name
-                    active: model.Connected
+                    active: row.connected
                     subtitle: {
                         if (model.Connecting) {
-                            return model.Connected ? qsTr("Disconnecting") : qsTr("Connecting");
+                            return row.connected ? qsTr("Disconnecting") : qsTr("Connecting");
                         }
-                        if (model.Connected) {
+                        if (row.connected) {
                             return model.Battery ? qsTr("Connected, battery %1%").arg(model.Battery.percentage) : qsTr("Connected");
                         }
                         if (model.ConnectionFailed) {
@@ -95,7 +96,7 @@ FocusScope {
 
                     onClicked: {
                         if (!model.Connecting) {
-                            page.bluetooth.toggleDevice(model.Device, model.Ubi, model.Connected, model.Paired);
+                            page.bluetooth.toggleDevice(model.Device, model.Ubi, row.connected, model.Paired);
                         }
                     }
                 }

@@ -20,6 +20,10 @@ PageScroll {
         id: power
     }
 
+    UI.BluetoothAudio {
+        id: audio
+    }
+
     // BluezQt device types: 2 computer, 3 phone, 4 to 6 audio, 7 keyboard,
     // 8 mouse. Everything else gets the Bluetooth mark.
     function iconFor(type) {
@@ -97,13 +101,14 @@ PageScroll {
                     UI.SettingRow {
                         id: deviceRow
                         required property var model
+                        readonly property bool connected: model.Connected || audio.connected(model.Device)
                         iconName: page.iconFor(model.Type)
                         title: model.Name
                         description: {
                             if (model.Connecting) {
-                                return model.Connected ? qsTr("Disconnecting") : qsTr("Connecting");
+                                return deviceRow.connected ? qsTr("Disconnecting") : qsTr("Connecting");
                             }
-                            if (model.Connected) {
+                            if (deviceRow.connected) {
                                 return model.Battery ? qsTr("Connected, battery %1%").arg(model.Battery.percentage) : qsTr("Connected");
                             }
                             if (model.ConnectionFailed) {
@@ -115,10 +120,10 @@ PageScroll {
                         UI.Button {
                             anchors.verticalCenter: parent.verticalCenter
                             enabled: !deviceRow.model.Connecting
-                            text: deviceRow.model.Connected ? qsTr("Disconnect") : qsTr("Connect")
+                            text: deviceRow.connected ? qsTr("Disconnect") : qsTr("Connect")
                             onClicked: {
                                 const device = deviceRow.model.Device;
-                                const call = deviceRow.model.Connected ? device.disconnectFromDevice() : device.connectToDevice();
+                                const call = deviceRow.connected ? device.disconnectFromDevice() : device.connectToDevice();
                                 PlasmaBt.SharedDevicesStateProxyModel.registerPendingCallForDeviceUbi(call, deviceRow.model.Ubi);
                             }
                         }

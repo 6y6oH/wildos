@@ -1,3 +1,14 @@
+wildos-branding (0.1.309) trixie; urgency=medium
+
+  * Bluetooth headphones that reconnect by themselves show as
+    connected in quick settings, when the kernel didn't tell
+    BlueZ. Thanks to Ulisses (sesliu) for finding it and for the fix
+    (#598).
+  * A long power mode name in quick settings is cut short with dots instead
+    of running under the edit button, and the Dutch one is shorter (D362).
+
+ -- Wild OS Developers <dev@wildos.io>  Sat, 26 Dec 2026 21:30:00 +0000
+
 wildos-branding (0.1.308) trixie; urgency=medium
 
   * Power mode in quick settings marks its one chosen mode with a dot (D362).

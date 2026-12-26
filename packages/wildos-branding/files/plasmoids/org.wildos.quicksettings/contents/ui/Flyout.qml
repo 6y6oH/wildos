@@ -1046,6 +1046,7 @@ FocusScope {
                     id: modeRow
                     readonly property string modeName: flyout.modeLabel(flyout.power ? flyout.power.powerMode : "")
                     x: 8
+                    width: parent.width - 16
                     anchors.verticalCenter: parent.verticalCenter
                     spacing: 10
 
@@ -1059,10 +1060,13 @@ FocusScope {
                     UI.Label {
                         text: qsTr("Power mode")
                         font.weight: UI.Style.weightMedium
+                        Layout.minimumWidth: implicitWidth
                     }
 
                     UI.Label {
+                        Layout.fillWidth: true
                         text: modeRow.modeName
+                        elide: Text.ElideRight
                         size: 12
                         color: UI.Style.inkMuted
                     }

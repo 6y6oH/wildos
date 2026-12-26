@@ -1059,7 +1059,7 @@
         </message>
         <message>
             <source>Best power efficiency</source>
-            <translation>Beste energiezuinigheid</translation>
+            <translation>Energiezuinig</translation>
         </message>
         <message>
             <source>Best performance</source>
