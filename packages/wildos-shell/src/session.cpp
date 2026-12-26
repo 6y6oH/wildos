@@ -135,6 +135,10 @@ bool Session::eventFilter(QObject *watched, QEvent *event)
                 : static_cast<QTouchEvent *>(event)->points().value(0).position();
             Q_EMIT pressed(window, place.x(), place.y());
         }
+    } else if (event->type() == QEvent::MouseButtonRelease || event->type() == QEvent::TouchEnd || event->type() == QEvent::TouchCancel) {
+        if (auto window = qobject_cast<QWindow *>(watched)) {
+            Q_EMIT released(window);
+        }
     }
     return false;
 }

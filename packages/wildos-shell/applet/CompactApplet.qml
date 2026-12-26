@@ -314,8 +314,37 @@ PlasmaCore.ToolTipArea {
             if (window === root.Window.window && root.contains(root.mapFromItem(null, x, y))) {
                 return;
             }
+            if (window === root.Window.window) {
+                // Closed at once, the pop-up takes the press with it: the
+                // button under the pointer never got its click, and over a
+                // full screen game the taskbar went too (#589).
+                closeAfterPress.interval = 1500;
+                closeAfterPress.restart();
+                return;
+            }
             root.plasmoidItem.expanded = false;
         }
+        function onReleased(window) {
+            if (closeAfterPress.running) {
+                // Long enough for a pop-up the click opened to have the
+                // keyboard, which closes this one by itself.
+                closeAfterPress.interval = 200;
+                closeAfterPress.restart();
+            }
+        }
+    }
+    Timer {
+        id: closeAfterPress
+        onTriggered: {
+            if (root.plasmoidItem) {
+                root.plasmoidItem.expanded = false;
+            }
+        }
+    }
+    // Closed meanwhile, and perhaps opened again: that one stays.
+    Connections {
+        target: root.plasmoidItem
+        function onExpandedChanged() { closeAfterPress.stop(); }
     }
 
     PlasmaCore.AppletPopup {

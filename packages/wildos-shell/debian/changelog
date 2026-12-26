@@ -1,3 +1,11 @@
+wildos-shell (0.1.127) trixie; urgency=medium
+
+  * With Start open, a click on the volume, the clock or anything else on the
+    taskbar opens it at once instead of only closing Start. Over a full
+    screen game it never opened at all (#589).
+
+ -- Wild OS Developers <dev@wildos.io>  Sat, 26 Dec 2026 19:11:12 +0000
+
 wildos-shell (0.1.126) trixie; urgency=medium
 
   * The screen saver stays away while an app keeps the screen on, such as
