@@ -77,6 +77,11 @@ ColumnLayout {
                     if (nested) {
                         return qsTr("Wild OS is in a virtual machine, so Windows would run inside a second one and be very slow");
                     }
+                    // In a virtual machine the PC's own firmware and processor
+                    // are fine: the program running it holds this back.
+                    if (Setup.nested && (Setup.virtualisation === "off" || Setup.virtualisation === "unsupported")) {
+                        return qsTr("Wild OS is in a virtual machine without it. Switch on nested virtualisation in the virtual machine's settings, then check again");
+                    }
                     switch (Setup.virtualisation) {
                     case "ok": return qsTr("Switched on in this PC's firmware");
                     case "unsupported": return qsTr("This processor doesn't have it, so Windows mode can't run here");

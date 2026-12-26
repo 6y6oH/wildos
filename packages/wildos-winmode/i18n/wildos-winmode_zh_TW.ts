@@ -187,6 +187,10 @@
             <source>Virtual machine</source>
             <translation>虛擬機器</translation>
         </message>
+        <message>
+            <source>Wild OS is in a virtual machine without it. Switch on nested virtualisation in the virtual machine's settings, then check again</source>
+            <translation>Wild OS 正在不支援虛擬化的虛擬機器中執行。請在虛擬機器的設定中開啟巢狀虛擬化，然後重新檢查</translation>
+        </message>
     </context>
     <context>
         <name>KeyField</name>

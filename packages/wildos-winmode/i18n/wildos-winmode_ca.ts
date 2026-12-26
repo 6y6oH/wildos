@@ -187,6 +187,10 @@
             <source>Virtual machine</source>
             <translation>Màquina virtual</translation>
         </message>
+        <message>
+            <source>Wild OS is in a virtual machine without it. Switch on nested virtualisation in the virtual machine's settings, then check again</source>
+            <translation>Wild OS és en una màquina virtual que no en té. Activa la virtualització imbricada a la configuració de la màquina virtual i torna-ho a comprovar</translation>
+        </message>
     </context>
     <context>
         <name>KeyField</name>

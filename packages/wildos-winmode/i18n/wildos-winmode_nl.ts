@@ -187,6 +187,10 @@
             <source>Virtual machine</source>
             <translation>Virtuele machine</translation>
         </message>
+        <message>
+            <source>Wild OS is in a virtual machine without it. Switch on nested virtualisation in the virtual machine's settings, then check again</source>
+            <translation>Wild OS draait in een virtuele machine zonder virtualisatie. Schakel geneste virtualisatie in bij de instellingen van de virtuele machine en controleer opnieuw</translation>
+        </message>
     </context>
     <context>
         <name>KeyField</name>

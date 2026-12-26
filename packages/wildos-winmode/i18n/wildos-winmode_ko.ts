@@ -187,6 +187,10 @@
             <source>Virtual machine</source>
             <translation>가상 머신</translation>
         </message>
+        <message>
+            <source>Wild OS is in a virtual machine without it. Switch on nested virtualisation in the virtual machine's settings, then check again</source>
+            <translation>Wild OS가 가상화를 사용할 수 없는 가상 머신에서 실행 중입니다. 가상 머신 설정에서 중첩된 가상화를 켠 다음 다시 확인하세요</translation>
+        </message>
     </context>
     <context>
         <name>KeyField</name>

@@ -187,6 +187,10 @@
             <source>Virtual machine</source>
             <translation>Máy ảo</translation>
         </message>
+        <message>
+            <source>Wild OS is in a virtual machine without it. Switch on nested virtualisation in the virtual machine's settings, then check again</source>
+            <translation>Wild OS đang ở trong máy ảo không có tính năng này. Hãy bật ảo hóa lồng nhau trong cài đặt của máy ảo, rồi kiểm tra lại</translation>
+        </message>
     </context>
     <context>
         <name>KeyField</name>

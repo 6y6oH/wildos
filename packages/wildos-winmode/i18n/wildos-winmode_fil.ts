@@ -187,6 +187,10 @@
             <source>Virtual machine</source>
             <translation>Virtual machine</translation>
         </message>
+        <message>
+            <source>Wild OS is in a virtual machine without it. Switch on nested virtualisation in the virtual machine's settings, then check again</source>
+            <translation>Nasa virtual machine na wala nito ang Wild OS. I-on ang nested virtualization sa mga setting ng virtual machine, pagkatapos ay suriin ulit</translation>
+        </message>
     </context>
     <context>
         <name>KeyField</name>

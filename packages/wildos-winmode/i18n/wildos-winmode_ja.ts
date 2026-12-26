@@ -187,6 +187,10 @@
             <source>Virtual machine</source>
             <translation>仮想マシン</translation>
         </message>
+        <message>
+            <source>Wild OS is in a virtual machine without it. Switch on nested virtualisation in the virtual machine's settings, then check again</source>
+            <translation>Wild OS は、仮想化を利用できない仮想マシンで動作しています。仮想マシンの設定で入れ子になった仮想化をオンにしてから、もう一度確認してください</translation>
+        </message>
     </context>
     <context>
         <name>KeyField</name>

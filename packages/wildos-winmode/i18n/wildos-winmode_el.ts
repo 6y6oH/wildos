@@ -187,6 +187,10 @@
             <source>Virtual machine</source>
             <translation>Εικονική μηχανή</translation>
         </message>
+        <message>
+            <source>Wild OS is in a virtual machine without it. Switch on nested virtualisation in the virtual machine's settings, then check again</source>
+            <translation>Το Wild OS βρίσκεται σε εικονική μηχανή που δεν τη διαθέτει. Ενεργοποιήστε την ένθετη εικονικοποίηση στις ρυθμίσεις της εικονικής μηχανής και ελέγξτε ξανά</translation>
+        </message>
     </context>
     <context>
         <name>KeyField</name>

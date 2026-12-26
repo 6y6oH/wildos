@@ -187,6 +187,10 @@
             <source>Virtual machine</source>
             <translation>వర్చువల్ మెషిన్</translation>
         </message>
+        <message>
+            <source>Wild OS is in a virtual machine without it. Switch on nested virtualisation in the virtual machine's settings, then check again</source>
+            <translation>Wild OS ఇది లేని వర్చువల్ మెషీన్‌లో ఉంది. వర్చువల్ మెషీన్ సెట్టింగ్‌లలో నెస్టెడ్ వర్చువలైజేషన్‌ను ఆన్ చేసి, మళ్లీ తనిఖీ చేయండి</translation>
+        </message>
     </context>
     <context>
         <name>KeyField</name>

@@ -187,6 +187,10 @@
             <source>Virtual machine</source>
             <translation>Virtualni stroj</translation>
         </message>
+        <message>
+            <source>Wild OS is in a virtual machine without it. Switch on nested virtualisation in the virtual machine's settings, then check again</source>
+            <translation>Wild OS je u virtualnom računalu koje je nema. Uključite ugniježđenu virtualizaciju u postavkama virtualnog računala, a zatim ponovno provjerite</translation>
+        </message>
     </context>
     <context>
         <name>KeyField</name>

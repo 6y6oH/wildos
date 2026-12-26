@@ -187,6 +187,10 @@
             <source>Virtual machine</source>
             <translation>ভার্চুয়াল মেশিন</translation>
         </message>
+        <message>
+            <source>Wild OS is in a virtual machine without it. Switch on nested virtualisation in the virtual machine's settings, then check again</source>
+            <translation>Wild OS এমন একটি ভার্চুয়াল মেশিনে আছে যেখানে এটি নেই। ভার্চুয়াল মেশিনের সেটিংসে নেস্টেড ভার্চুয়ালাইজেশন চালু করুন, তারপর আবার পরীক্ষা করুন</translation>
+        </message>
     </context>
     <context>
         <name>KeyField</name>

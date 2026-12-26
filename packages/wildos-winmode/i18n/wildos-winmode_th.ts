@@ -187,6 +187,10 @@
             <source>Virtual machine</source>
             <translation>เครื่องเสมือน</translation>
         </message>
+        <message>
+            <source>Wild OS is in a virtual machine without it. Switch on nested virtualisation in the virtual machine's settings, then check again</source>
+            <translation>Wild OS อยู่ในเครื่องเสมือนที่ไม่มีคุณสมบัตินี้ เปิดการจำลองเสมือนแบบซ้อนในการตั้งค่าของเครื่องเสมือน แล้วตรวจสอบอีกครั้ง</translation>
+        </message>
     </context>
     <context>
         <name>KeyField</name>

@@ -187,6 +187,10 @@
             <source>Virtual machine</source>
             <translation>Virtuell dator</translation>
         </message>
+        <message>
+            <source>Wild OS is in a virtual machine without it. Switch on nested virtualisation in the virtual machine's settings, then check again</source>
+            <translation>Wild OS körs i en virtuell dator som saknar det. Slå på kapslad virtualisering i den virtuella datorns inställningar och kontrollera igen</translation>
+        </message>
     </context>
     <context>
         <name>KeyField</name>

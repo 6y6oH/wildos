@@ -187,6 +187,10 @@
             <source>Virtual machine</source>
             <translation>Mesin maya</translation>
         </message>
+        <message>
+            <source>Wild OS is in a virtual machine without it. Switch on nested virtualisation in the virtual machine's settings, then check again</source>
+            <translation>Wild OS berada dalam mesin maya yang tidak memilikinya. Hidupkan pemayaan bersarang dalam tetapan mesin maya, kemudian semak semula</translation>
+        </message>
     </context>
     <context>
         <name>KeyField</name>

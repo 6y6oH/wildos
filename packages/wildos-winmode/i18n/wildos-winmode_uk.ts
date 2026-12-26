@@ -187,6 +187,10 @@
             <source>Virtual machine</source>
             <translation>Віртуальна машина</translation>
         </message>
+        <message>
+            <source>Wild OS is in a virtual machine without it. Switch on nested virtualisation in the virtual machine's settings, then check again</source>
+            <translation>Wild OS працює у віртуальній машині, де її немає. Увімкніть вкладену віртуалізацію в параметрах віртуальної машини й перевірте ще раз</translation>
+        </message>
     </context>
     <context>
         <name>KeyField</name>

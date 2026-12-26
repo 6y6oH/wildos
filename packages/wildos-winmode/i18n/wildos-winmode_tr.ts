@@ -187,6 +187,10 @@
             <source>Virtual machine</source>
             <translation>Sanal makine</translation>
         </message>
+        <message>
+            <source>Wild OS is in a virtual machine without it. Switch on nested virtualisation in the virtual machine's settings, then check again</source>
+            <translation>Wild OS, bunun bulunmadığı bir sanal makinede. Sanal makinenin ayarlarında iç içe sanallaştırmayı açın, ardından yeniden denetleyin</translation>
+        </message>
     </context>
     <context>
         <name>KeyField</name>

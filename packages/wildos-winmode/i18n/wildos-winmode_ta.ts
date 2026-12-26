@@ -187,6 +187,10 @@
             <source>Virtual machine</source>
             <translation>மெய்நிகர் கணினி</translation>
         </message>
+        <message>
+            <source>Wild OS is in a virtual machine without it. Switch on nested virtualisation in the virtual machine's settings, then check again</source>
+            <translation>Wild OS இது இல்லாத மெய்நிகர் கணினியில் உள்ளது. மெய்நிகர் கணினியின் அமைப்புகளில் உள்ளமை மெய்நிகராக்கத்தை இயக்கி, மீண்டும் சரிபார்க்கவும்</translation>
+        </message>
     </context>
     <context>
         <name>KeyField</name>

@@ -187,6 +187,10 @@
             <source>Virtual machine</source>
             <translation>Virtuální počítač</translation>
         </message>
+        <message>
+            <source>Wild OS is in a virtual machine without it. Switch on nested virtualisation in the virtual machine's settings, then check again</source>
+            <translation>Wild OS běží ve virtuálním počítači, který ji nemá. Zapněte v nastavení virtuálního počítače vnořenou virtualizaci a zkontrolujte to znovu</translation>
+        </message>
     </context>
     <context>
         <name>KeyField</name>
