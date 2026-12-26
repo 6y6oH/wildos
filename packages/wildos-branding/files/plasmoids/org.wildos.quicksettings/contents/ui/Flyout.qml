@@ -1073,6 +1073,7 @@ FocusScope {
                 id: powerMenu
                 entries: (flyout.power ? flyout.power.powerModes : []).map(mode => ({
                     text: flyout.modeLabel(mode),
+                    radio: true,
                     checked: flyout.power.powerMode === mode,
                     run: () => flyout.power.setPowerMode(mode)
                 }))

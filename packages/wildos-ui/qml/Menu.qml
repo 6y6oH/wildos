@@ -237,6 +237,12 @@ T.Menu {
                     bold: entry.bold === true,
                     accessKey: entry.accessKey ?? ""
                 });
+                if (item.checkable) {
+                    // A click flips the row's own mark. The mark shows what
+                    // the entry says, so a choice that changes nothing must
+                    // not leave a second one ticked.
+                    item.triggered.connect(() => item.checked = entry.checked === true);
+                }
                 if (entry.run) {
                     item.triggered.connect(() => control.run(entry.run));
                 }
