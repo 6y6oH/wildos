@@ -39,6 +39,33 @@ bool insideHome(const QString &path)
     return !path.isEmpty() && path.startsWith(homePath() + QLatin1Char('/'));
 }
 
+// "Add to desktop" makes a link to the app's own entry (wildos-ui's
+// System::addToDesktop), which leads nowhere once the app is gone. Only
+// links into a folder of app entries go: anything else on the desktop that
+// leads nowhere may be on a drive that isn't plugged in. The Store does the
+// same for the apps it removes (wildos-store's catalog.cpp).
+void removeDeadDesktopLinks()
+{
+    const QString desktop = QStandardPaths::writableLocation(QStandardPaths::DesktopLocation);
+    if (desktop.isEmpty() || QDir::cleanPath(desktop) == QDir::homePath()) {
+        return;
+    }
+    const QStringList folders = QStandardPaths::standardLocations(QStandardPaths::ApplicationsLocation);
+    const QFileInfoList links = QDir(desktop).entryInfoList({QStringLiteral("*.desktop")}, QDir::Files | QDir::System | QDir::Hidden);
+    for (const QFileInfo &link : links) {
+        if (!link.isSymLink() || link.exists()) {
+            continue;
+        }
+        const QString target = QDir::cleanPath(link.symLinkTarget());
+        const bool entry = std::any_of(folders.cbegin(), folders.cend(), [&target](const QString &folder) {
+            return target.startsWith(QDir::cleanPath(folder) + QLatin1Char('/'));
+        });
+        if (entry && !QFile::remove(link.filePath())) {
+            qWarning() << "couldn't remove the desktop link" << link.filePath();
+        }
+    }
+}
+
 // Folders that hold many apps' files. One of them is never removed whole,
 // only the app's own folder or file inside it.
 QStringList sharedRoots()
@@ -831,6 +858,7 @@ void AppsModel::uninstallWindowsApp(const App &app)
 void AppsModel::finishUninstall(const App &app, bool ok, const QString &reason)
 {
     m_busyId.clear();
+    removeDeadDesktopLinks();
     Q_EMIT busyChanged();
     // A failure can come after another copy was removed, so the list is
     // read again either way.
