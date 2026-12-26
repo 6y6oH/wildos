@@ -144,6 +144,7 @@ FolderTree::FolderTree(QObject *parent)
     connect(m_lister, &KCoreDirLister::refreshItems, this, &FolderTree::onRefreshItems);
     connect(m_lister, &KCoreDirLister::listingDirCompleted, this, &FolderTree::onCompleted);
     connect(m_lister, &KCoreDirLister::clearDir, this, &FolderTree::onClearDir);
+    connect(m_lister, &KCoreDirLister::redirection, this, &FolderTree::onRedirection);
     connect(m_lister, &KCoreDirLister::jobError, this, &FolderTree::onJobError);
 
     m_checkTimer.setSingleShot(true);
@@ -500,7 +501,7 @@ int FolderTree::rowFor(const QUrl &url) const
     int any = -1;
     for (int i = 0; i < m_rows.size(); ++i) {
         const Node *node = m_rows.at(i);
-        if (node->url.isEmpty() || !sameUrl(node->url, url)) {
+        if (node->url.isEmpty() || (!sameUrl(node->url, url) && Drives::instance()->landing(node->url) != clean(url))) {
             continue;
         }
         if (!m_revealedKey.isEmpty() && node->key == m_revealedKey) {
@@ -723,7 +724,8 @@ void FolderTree::startListening(Node *node)
         return;
     }
     node->listening = true;
-    const QUrl url = clean(node->url);
+    const QUrl url = Drives::instance()->landing(node->url);
+    node->listedAt = url;
     const bool held = m_open.contains(url);
     m_listening.insert(url, node);
     if (!held) {
@@ -748,7 +750,7 @@ void FolderTree::stopListening(Node *node)
         return;
     }
     node->listening = false;
-    const QUrl url = clean(node->url);
+    const QUrl url = node->listedAt;
     m_listening.remove(url, node);
     if (!m_listening.contains(url)) {
         release(url);
@@ -1036,6 +1038,26 @@ void FolderTree::onClearDir(const QUrl &dir)
     }
 }
 
+// A server asked for without a folder answers from another one, such as the
+// person's home folder over sftp. All it sends from then on has that
+// address, so the row goes by it too.
+void FolderTree::onRedirection(const QUrl &from, const QUrl &to)
+{
+    const QUrl before = clean(from);
+    const QUrl after = clean(to);
+    if (before == after || !m_open.remove(before)) {
+        return;
+    }
+    Drives::instance()->setLanding(before, after);
+    m_open.insert(after);
+    const QList<Node *> nodes = m_listening.values(before);
+    m_listening.remove(before);
+    for (Node *node : nodes) {
+        node->listedAt = after;
+        m_listening.insert(after, node);
+    }
+}
+
 void FolderTree::onJobError(KIO::Job *job)
 {
     // A folder that cannot be read counts as listed with nothing in it.
@@ -1092,7 +1114,7 @@ void FolderTree::continueReveal()
     }
     Node *node = best;
     while (true) {
-        if (!node->url.isEmpty() && sameUrl(node->url, target)) {
+        if (!node->url.isEmpty() && (sameUrl(node->url, target) || Drives::instance()->landing(node->url) == target)) {
             m_reveal.clear();
             m_revealedKey = node->key;
             bump();

@@ -35,6 +35,10 @@
             <source>Nowhere else yet</source>
             <translation>ยังไม่มีที่อื่น</translation>
         </message>
+        <message>
+            <source>Loading…</source>
+            <translation>กำลังโหลด…</translation>
+        </message>
     </context>
     <context>
         <name>CloudBadge</name>
@@ -537,10 +541,6 @@
             <translation>เครือข่าย</translation>
         </message>
         <message>
-            <source>Type the address as \\computer\folder, such as \\nas\Media</source>
-            <translation>พิมพ์ที่อยู่ในรูปแบบ \\computer\folder เช่น \\nas\Media</translation>
-        </message>
-        <message>
             <source>Disc image</source>
             <translation>อิมเมจดิสก์</translation>
         </message>
@@ -615,6 +615,10 @@
         <message>
             <source>Audio CD</source>
             <translation>ซีดีเพลง</translation>
+        </message>
+        <message>
+            <source>Type the address as \\computer\folder, such as \\nas\Media, or in full, such as sftp://nas</source>
+            <translation>พิมพ์ที่อยู่ในรูปแบบ \\computer\folder เช่น \\nas\Media หรือพิมพ์แบบเต็ม เช่น sftp://nas</translation>
         </message>
     </context>
     <context>
@@ -2758,6 +2762,10 @@
         <message>
             <source>Connect</source>
             <translation>เชื่อมต่อ</translation>
+        </message>
+        <message>
+            <source>Name (optional)</source>
+            <translation>ชื่อ (ไม่บังคับ)</translation>
         </message>
     </context>
     <context>

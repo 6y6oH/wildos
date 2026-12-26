@@ -34,10 +34,10 @@ class FolderModel : public QAbstractListModel
     QML_ELEMENT
 
     Q_PROPERTY(QUrl url READ url NOTIFY urlChanged)
-    Q_PROPERTY(QString title READ title NOTIFY urlChanged)
-    Q_PROPERTY(QString iconName READ iconName NOTIFY urlChanged)
+    Q_PROPERTY(QString title READ title NOTIFY placeChanged)
+    Q_PROPERTY(QString iconName READ iconName NOTIFY placeChanged)
     Q_PROPERTY(QString editText READ editText NOTIFY urlChanged)
-    Q_PROPERTY(QVariantList crumbs READ crumbs NOTIFY urlChanged)
+    Q_PROPERTY(QVariantList crumbs READ crumbs NOTIFY placeChanged)
     Q_PROPERTY(QString kind READ kind NOTIFY urlChanged)
     Q_PROPERTY(bool writable READ writable NOTIFY urlChanged)
     Q_PROPERTY(QString scope READ scope NOTIFY urlChanged)
@@ -200,6 +200,10 @@ public:
     // the first one is opened for renaming, as after New folder.
     Q_INVOKABLE void selectWhenListed(const QList<QUrl> &urls, bool rename);
     Q_INVOKABLE QVariantList subfolders(const QUrl &url) const;
+    // The same for a folder that has to be asked for over the network:
+    // ends in subfoldersListed. Asking again drops the last one.
+    Q_INVOKABLE void listSubfolders(const QUrl &url);
+    Q_INVOKABLE bool isLocal(const QUrl &url) const;
     // The column header's menu: { id, title, checked, fixed } for each
     // column Details can show.
     Q_INVOKABLE QVariantList columnChoices() const;
@@ -216,6 +220,10 @@ public:
 
 Q_SIGNALS:
     void urlChanged();
+    // The folder's name or trail: with the address, or a drive renamed.
+    void placeChanged();
+    // problem says why a folder could not be read, else empty.
+    void subfoldersListed(const QUrl &url, const QVariantList &folders, const QString &problem);
     void columnsChanged();
     void loadingChanged();
     void errorChanged();
@@ -358,6 +366,7 @@ private:
     int m_detailsGeneration = 0;
     int m_hostLookup = 0;
     QPointer<GalleryScan> m_gallery;
+    QPointer<KJob> m_subfolders;
     QTimer m_galleryFlush;
     bool m_galleryWatched = false;
     int m_userMetaGeneration = 0;

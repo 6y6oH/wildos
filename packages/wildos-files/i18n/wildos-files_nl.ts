@@ -35,6 +35,10 @@
             <source>Nowhere else yet</source>
             <translation>Nog nergens anders</translation>
         </message>
+        <message>
+            <source>Loading…</source>
+            <translation>Laden…</translation>
+        </message>
     </context>
     <context>
         <name>CloudBadge</name>
@@ -537,10 +541,6 @@
             <translation>Netwerk</translation>
         </message>
         <message>
-            <source>Type the address as \\computer\folder, such as \\nas\Media</source>
-            <translation>Typ het adres als \\computer\folder, bijvoorbeeld \\nas\Media</translation>
-        </message>
-        <message>
             <source>Disc image</source>
             <translation>Schijfimage</translation>
         </message>
@@ -615,6 +615,10 @@
         <message>
             <source>Audio CD</source>
             <translation>Audio-cd</translation>
+        </message>
+        <message>
+            <source>Type the address as \\computer\folder, such as \\nas\Media, or in full, such as sftp://nas</source>
+            <translation>Typ het adres als \\computer\folder, bijvoorbeeld \\nas\Media, of volledig, zoals sftp://nas</translation>
         </message>
     </context>
     <context>
@@ -2764,6 +2768,10 @@
         <message>
             <source>Connect</source>
             <translation>Verbinden</translation>
+        </message>
+        <message>
+            <source>Name (optional)</source>
+            <translation>Naam (optioneel)</translation>
         </message>
     </context>
     <context>

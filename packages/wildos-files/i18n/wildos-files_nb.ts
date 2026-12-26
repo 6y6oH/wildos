@@ -35,6 +35,10 @@
             <source>Nowhere else yet</source>
             <translation>Ingen andre steder ennå</translation>
         </message>
+        <message>
+            <source>Loading…</source>
+            <translation>Laster…</translation>
+        </message>
     </context>
     <context>
         <name>CloudBadge</name>
@@ -537,10 +541,6 @@
             <translation>Nettverk</translation>
         </message>
         <message>
-            <source>Type the address as \\computer\folder, such as \\nas\Media</source>
-            <translation>Skriv adressen som \\computer\folder, for eksempel \\nas\Media</translation>
-        </message>
-        <message>
             <source>Disc image</source>
             <translation>Diskavbilde</translation>
         </message>
@@ -615,6 +615,10 @@
         <message>
             <source>Audio CD</source>
             <translation>Lyd-CD</translation>
+        </message>
+        <message>
+            <source>Type the address as \\computer\folder, such as \\nas\Media, or in full, such as sftp://nas</source>
+            <translation>Skriv adressen som \\computer\folder, for eksempel \\nas\Media, eller i sin helhet, for eksempel sftp://nas</translation>
         </message>
     </context>
     <context>
@@ -2764,6 +2768,10 @@
         <message>
             <source>Connect</source>
             <translation>Koble til</translation>
+        </message>
+        <message>
+            <source>Name (optional)</source>
+            <translation>Navn (valgfritt)</translation>
         </message>
     </context>
     <context>

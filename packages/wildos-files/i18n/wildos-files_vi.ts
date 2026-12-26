@@ -35,6 +35,10 @@
             <source>Nowhere else yet</source>
             <translation>Chưa có nơi nào khác</translation>
         </message>
+        <message>
+            <source>Loading…</source>
+            <translation>Đang tải…</translation>
+        </message>
     </context>
     <context>
         <name>CloudBadge</name>
@@ -537,10 +541,6 @@
             <translation>Mạng</translation>
         </message>
         <message>
-            <source>Type the address as \\computer\folder, such as \\nas\Media</source>
-            <translation>Nhập địa chỉ theo dạng \\computer\folder, ví dụ \\nas\Media</translation>
-        </message>
-        <message>
             <source>Disc image</source>
             <translation>Ảnh đĩa</translation>
         </message>
@@ -615,6 +615,10 @@
         <message>
             <source>Audio CD</source>
             <translation>CD âm thanh</translation>
+        </message>
+        <message>
+            <source>Type the address as \\computer\folder, such as \\nas\Media, or in full, such as sftp://nas</source>
+            <translation>Nhập địa chỉ theo dạng \\computer\folder, ví dụ \\nas\Media, hoặc đầy đủ, chẳng hạn như sftp://nas</translation>
         </message>
     </context>
     <context>
@@ -2758,6 +2762,10 @@
         <message>
             <source>Connect</source>
             <translation>Kết nối</translation>
+        </message>
+        <message>
+            <source>Name (optional)</source>
+            <translation>Tên (tùy chọn)</translation>
         </message>
     </context>
     <context>

@@ -1,5 +1,6 @@
 #pragma once
 
+#include <KFileItem>
 #include <QObject>
 #include <QPointer>
 #include <QQmlEngine>
@@ -87,6 +88,7 @@ Q_SIGNALS:
     void sizeChanged();
 
 private:
+    void fill(const KFileItem &item);
     void count(const QList<QUrl> &folders, qint64 filesBytes, int files);
 
     QList<QUrl> m_urls;

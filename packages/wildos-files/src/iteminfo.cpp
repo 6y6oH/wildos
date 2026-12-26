@@ -9,6 +9,7 @@
 #include <KIO/DirectorySizeJob>
 #include <KIO/PreviewJob>
 #include <KIO/SimpleJob>
+#include <KIO/StatJob>
 #include <QCoreApplication>
 #include <QDir>
 #include <QFile>
@@ -88,13 +89,42 @@ void ItemInfo::reload()
     m_sizeOnDisk.clear();
     m_owner.clear();
 
+    if (m_urls.size() == 1) {
+        const QUrl url = m_urls.constFirst();
+        // An address alone does not say whether it is a folder, nor its
+        // size or date, so the server is asked.
+        static const QStringList servers{QStringLiteral("smb"), QStringLiteral("sftp"), QStringLiteral("fish"), QStringLiteral("webdav"), QStringLiteral("webdavs"),
+                                         QStringLiteral("ftp"), QStringLiteral("nfs")};
+        if (servers.contains(url.scheme())) {
+            m_fileName = url.fileName();
+            m_name = m_fileName;
+            auto job = KIO::stat(url, KIO::HideProgressInfo);
+            m_job = job;
+            connect(job, &KJob::result, this, [this, job, url] {
+                if (m_job != job) {
+                    return;
+                }
+                m_job = nullptr;
+                fill(job->error() ? KFileItem(url) : KFileItem(job->statResult(), url));
+            });
+            Q_EMIT changed();
+            Q_EMIT sizeChanged();
+            return;
+        }
+        fill(KFileItem(url));
+        return;
+    }
+    fill(KFileItem());
+}
+
+void ItemInfo::fill(const KFileItem &item)
+{
     QList<QUrl> folders;
     qint64 bytes = 0;
     int files = 0;
 
     if (m_urls.size() == 1) {
         const QUrl url = m_urls.constFirst();
-        KFileItem item(url);
         const QMimeType mime = item.determineMimeType();
         m_isDir = item.isDir();
         m_fileName = item.text();
@@ -171,7 +201,9 @@ void ItemInfo::count(const QList<QUrl> &folders, qint64 filesBytes, int files)
     m_size = QCoreApplication::translate("ItemInfo", "Working it out");
     KFileItemList items;
     for (const QUrl &url : folders) {
-        items.append(KFileItem(url));
+        // Told it is a folder: on a server the address alone does not say, and
+        // the job would count it as one file.
+        items.append(KFileItem(url, QStringLiteral("inode/directory"), S_IFDIR));
     }
     auto job = KIO::directorySize(items);
     m_job = job;

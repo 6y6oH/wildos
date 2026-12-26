@@ -35,6 +35,10 @@
             <source>Nowhere else yet</source>
             <translation>Zatiaľ nikde inde</translation>
         </message>
+        <message>
+            <source>Loading…</source>
+            <translation>Načítava sa…</translation>
+        </message>
     </context>
     <context>
         <name>CloudBadge</name>
@@ -537,10 +541,6 @@
             <translation>Sieť</translation>
         </message>
         <message>
-            <source>Type the address as \\computer\folder, such as \\nas\Media</source>
-            <translation>Zadajte adresu v tvare \\computer\folder, napríklad \\nas\Media</translation>
-        </message>
-        <message>
             <source>Disc image</source>
             <translation>Obraz disku</translation>
         </message>
@@ -615,6 +615,10 @@
         <message>
             <source>Audio CD</source>
             <translation>Zvukové CD</translation>
+        </message>
+        <message>
+            <source>Type the address as \\computer\folder, such as \\nas\Media, or in full, such as sftp://nas</source>
+            <translation>Zadajte adresu v tvare \\computer\folder, napríklad \\nas\Media, alebo celú, napríklad sftp://nas</translation>
         </message>
     </context>
     <context>
@@ -2770,6 +2774,10 @@
         <message>
             <source>Connect</source>
             <translation>Pripojiť</translation>
+        </message>
+        <message>
+            <source>Name (optional)</source>
+            <translation>Názov (nepovinné)</translation>
         </message>
     </context>
     <context>

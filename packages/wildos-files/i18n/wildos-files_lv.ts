@@ -35,6 +35,10 @@
             <source>Nowhere else yet</source>
             <translation>Citu vēl nav</translation>
         </message>
+        <message>
+            <source>Loading…</source>
+            <translation>Ielādē…</translation>
+        </message>
     </context>
     <context>
         <name>CloudBadge</name>
@@ -537,10 +541,6 @@
             <translation>Tīkls</translation>
         </message>
         <message>
-            <source>Type the address as \\computer\folder, such as \\nas\Media</source>
-            <translation>Ierakstiet adresi formā \\computer\folder, piemēram, \\nas\Media</translation>
-        </message>
-        <message>
             <source>Disc image</source>
             <translation>Diska attēls</translation>
         </message>
@@ -615,6 +615,10 @@
         <message>
             <source>Audio CD</source>
             <translation>Audio CD</translation>
+        </message>
+        <message>
+            <source>Type the address as \\computer\folder, such as \\nas\Media, or in full, such as sftp://nas</source>
+            <translation>Ierakstiet adresi formā \\computer\folder, piemēram, \\nas\Media, vai pilnībā, piemēram, sftp://nas</translation>
         </message>
     </context>
     <context>
@@ -2770,6 +2774,10 @@
         <message>
             <source>Connect</source>
             <translation>Pievienot</translation>
+        </message>
+        <message>
+            <source>Name (optional)</source>
+            <translation>Nosaukums (neobligāti)</translation>
         </message>
     </context>
     <context>

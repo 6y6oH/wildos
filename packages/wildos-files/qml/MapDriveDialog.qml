@@ -35,6 +35,7 @@ UI.Dialog {
         login = false;
         problem = "";
         address = "";
+        nameBox.text = "";
         userBox.text = "";
         passwordBox.text = "";
     }
@@ -55,6 +56,12 @@ UI.Dialog {
         problem = message;
         open();
         userBox.forceActiveFocus();
+    }
+
+    function keepName(share) {
+        if (share.toString().length > 0 && nameBox.text.trim().length > 0) {
+            FileOps.nameNetworkDrive(share, nameBox.text);
+        }
     }
 
     function map() {
@@ -83,6 +90,7 @@ UI.Dialog {
             busy = true;
             return;
         }
+        keepName(share);
         close();
         if (share.toString().length > 0) {
             dialog.mapped(share);
@@ -99,6 +107,7 @@ UI.Dialog {
             }
             dialog.busy = false;
             if (state === "connected") {
+                dialog.keepName(dialog.address);
                 dialog.close();
                 dialog.mapped(folder);
             } else if (state === "password") {
@@ -139,10 +148,29 @@ UI.Dialog {
     UI.Label {
         Layout.fillWidth: true
         visible: !dialog.login
+        text: qsTr("Name (optional)")
+        font.weight: UI.Style.weightMedium
+    }
+
+    UI.TextField {
+        id: nameBox
+        Layout.fillWidth: true
+        visible: !dialog.login
+        enabled: !dialog.busy
+        maximumLength: 64
+        Accessible.name: qsTr("Name (optional)")
+        placeholderText: dialog.check.ok ? dialog.check.name : ""
+        Keys.onReturnPressed: dialog.map()
+        Keys.onEnterPressed: dialog.map()
+    }
+
+    UI.Label {
+        Layout.fillWidth: true
+        visible: !dialog.login
         text: dialog.busy ? qsTr("Connecting to %1…").arg(dialog.shareText)
               : dialog.problem.length > 0 ? dialog.problem
               : dialog.tried && !dialog.check.ok ? (dialog.check.message ?? "")
-              : dialog.check.ok ? qsTr("It will show as %1").arg(dialog.check.name)
+              : dialog.check.ok ? qsTr("It will show as %1").arg(nameBox.text.trim().length > 0 ? nameBox.text.trim() : dialog.check.name)
               : qsTr("The computer's name and the shared folder, such as %1").arg("\\\\nas\\Media")
         font.pixelSize: UI.Style.px(12)
         color: !dialog.busy && (dialog.problem.length > 0 || (dialog.tried && !dialog.check.ok)) ? UI.Style.danger : UI.Style.inkMuted

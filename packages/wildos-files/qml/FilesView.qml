@@ -771,7 +771,17 @@ Item {
     // Each menu has the width File Explorer gives it, wider with larger
     // text or longer names. A menu opened from the keyboard starts on its
     // first row, as Explorer's does.
+    // Which menu is up, for one whose entries arrive after it opens.
+    property int menuSerial: 0
+
+    function refillMenu(serial, entries) {
+        if (serial === menuSerial && menu.visible) {
+            menu.entries = entries;
+        }
+    }
+
     function openMenu(entries, anchorItem, below, x, y, width, quickActions) {
+        ++menuSerial;
         const w = Math.round((width || 248) * Math.max(1, UI.Style.textScale));
         menu.close();
         menu.minimumWidth = w;

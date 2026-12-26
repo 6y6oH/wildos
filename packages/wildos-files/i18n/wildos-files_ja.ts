@@ -35,6 +35,10 @@
             <source>Nowhere else yet</source>
             <translation>ほかにはまだありません</translation>
         </message>
+        <message>
+            <source>Loading…</source>
+            <translation>読み込み中…</translation>
+        </message>
     </context>
     <context>
         <name>CloudBadge</name>
@@ -537,10 +541,6 @@
             <translation>ネットワーク</translation>
         </message>
         <message>
-            <source>Type the address as \\computer\folder, such as \\nas\Media</source>
-            <translation>アドレスは \\computer\folder の形式で入力してください (例: \\nas\Media)</translation>
-        </message>
-        <message>
             <source>Disc image</source>
             <translation>ディスク イメージ</translation>
         </message>
@@ -615,6 +615,10 @@
         <message>
             <source>Audio CD</source>
             <translation>オーディオ CD</translation>
+        </message>
+        <message>
+            <source>Type the address as \\computer\folder, such as \\nas\Media, or in full, such as sftp://nas</source>
+            <translation>アドレスは \\computer\folder の形式で入力してください (例: \\nas\Media)。または sftp://nas のように完全な形で入力することもできます</translation>
         </message>
     </context>
     <context>
@@ -2758,6 +2762,10 @@
         <message>
             <source>Connect</source>
             <translation>接続</translation>
+        </message>
+        <message>
+            <source>Name (optional)</source>
+            <translation>名前 (省略可)</translation>
         </message>
     </context>
     <context>

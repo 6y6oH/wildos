@@ -35,6 +35,10 @@
             <source>Nowhere else yet</source>
             <translation>Wala pang ibang lugar</translation>
         </message>
+        <message>
+            <source>Loading…</source>
+            <translation>Naglo-load…</translation>
+        </message>
     </context>
     <context>
         <name>CloudBadge</name>
@@ -537,10 +541,6 @@
             <translation>Network</translation>
         </message>
         <message>
-            <source>Type the address as \\computer\folder, such as \\nas\Media</source>
-            <translation>I-type ang address bilang \\computer\folder, gaya ng \\nas\Media</translation>
-        </message>
-        <message>
             <source>Disc image</source>
             <translation>Disc image</translation>
         </message>
@@ -615,6 +615,10 @@
         <message>
             <source>Audio CD</source>
             <translation>Audio CD</translation>
+        </message>
+        <message>
+            <source>Type the address as \\computer\folder, such as \\nas\Media, or in full, such as sftp://nas</source>
+            <translation>I-type ang address bilang \\computer\folder, gaya ng \\nas\Media, o nang buo, gaya ng sftp://nas</translation>
         </message>
     </context>
     <context>
@@ -2764,6 +2768,10 @@
         <message>
             <source>Connect</source>
             <translation>Kumonekta</translation>
+        </message>
+        <message>
+            <source>Name (optional)</source>
+            <translation>Pangalan (opsyonal)</translation>
         </message>
     </context>
     <context>

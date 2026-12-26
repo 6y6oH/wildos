@@ -35,6 +35,10 @@
             <source>Nowhere else yet</source>
             <translation>Mujal veel pole</translation>
         </message>
+        <message>
+            <source>Loading…</source>
+            <translation>Laadimine…</translation>
+        </message>
     </context>
     <context>
         <name>CloudBadge</name>
@@ -537,10 +541,6 @@
             <translation>Võrk</translation>
         </message>
         <message>
-            <source>Type the address as \\computer\folder, such as \\nas\Media</source>
-            <translation>Sisesta aadress kujul \\computer\folder, näiteks \\nas\Media</translation>
-        </message>
-        <message>
             <source>Disc image</source>
             <translation>Plaadikujutis</translation>
         </message>
@@ -615,6 +615,10 @@
         <message>
             <source>Audio CD</source>
             <translation>Heli-CD</translation>
+        </message>
+        <message>
+            <source>Type the address as \\computer\folder, such as \\nas\Media, or in full, such as sftp://nas</source>
+            <translation>Sisesta aadress kujul \\computer\folder, näiteks \\nas\Media, või täielikult, näiteks sftp://nas</translation>
         </message>
     </context>
     <context>
@@ -2764,6 +2768,10 @@
         <message>
             <source>Connect</source>
             <translation>Ühenda</translation>
+        </message>
+        <message>
+            <source>Name (optional)</source>
+            <translation>Nimi (valikuline)</translation>
         </message>
     </context>
     <context>

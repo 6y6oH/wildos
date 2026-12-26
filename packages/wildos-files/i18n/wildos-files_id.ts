@@ -35,6 +35,10 @@
             <source>Nowhere else yet</source>
             <translation>Belum ada tempat lain</translation>
         </message>
+        <message>
+            <source>Loading…</source>
+            <translation>Memuat…</translation>
+        </message>
     </context>
     <context>
         <name>CloudBadge</name>
@@ -537,10 +541,6 @@
             <translation>Jaringan</translation>
         </message>
         <message>
-            <source>Type the address as \\computer\folder, such as \\nas\Media</source>
-            <translation>Ketik alamat sebagai \\computer\folder, misalnya \\nas\Media</translation>
-        </message>
-        <message>
             <source>Disc image</source>
             <translation>Image disk</translation>
         </message>
@@ -615,6 +615,10 @@
         <message>
             <source>Audio CD</source>
             <translation>CD Audio</translation>
+        </message>
+        <message>
+            <source>Type the address as \\computer\folder, such as \\nas\Media, or in full, such as sftp://nas</source>
+            <translation>Ketik alamat sebagai \\computer\folder, misalnya \\nas\Media, atau secara lengkap, seperti sftp://nas</translation>
         </message>
     </context>
     <context>
@@ -2758,6 +2762,10 @@
         <message>
             <source>Connect</source>
             <translation>Sambungkan</translation>
+        </message>
+        <message>
+            <source>Name (optional)</source>
+            <translation>Nama (opsional)</translation>
         </message>
     </context>
     <context>

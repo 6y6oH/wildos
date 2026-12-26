@@ -35,6 +35,10 @@
             <source>Nowhere else yet</source>
             <translation>아직 다른 위치 없음</translation>
         </message>
+        <message>
+            <source>Loading…</source>
+            <translation>불러오는 중…</translation>
+        </message>
     </context>
     <context>
         <name>CloudBadge</name>
@@ -537,10 +541,6 @@
             <translation>네트워크</translation>
         </message>
         <message>
-            <source>Type the address as \\computer\folder, such as \\nas\Media</source>
-            <translation>주소를 \\computer\folder 형식으로 입력하세요(예: \\nas\Media)</translation>
-        </message>
-        <message>
             <source>Disc image</source>
             <translation>디스크 이미지</translation>
         </message>
@@ -615,6 +615,10 @@
         <message>
             <source>Audio CD</source>
             <translation>오디오 CD</translation>
+        </message>
+        <message>
+            <source>Type the address as \\computer\folder, such as \\nas\Media, or in full, such as sftp://nas</source>
+            <translation>주소를 \\computer\folder 형식으로 입력하세요(예: \\nas\Media). 또는 sftp://nas처럼 전체 주소를 입력하세요</translation>
         </message>
     </context>
     <context>
@@ -2758,6 +2762,10 @@
         <message>
             <source>Connect</source>
             <translation>연결</translation>
+        </message>
+        <message>
+            <source>Name (optional)</source>
+            <translation>이름(선택 사항)</translation>
         </message>
     </context>
     <context>

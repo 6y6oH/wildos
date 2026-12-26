@@ -35,6 +35,10 @@
             <source>Nowhere else yet</source>
             <translation>இன்னும் வேறு எங்கும் இல்லை</translation>
         </message>
+        <message>
+            <source>Loading…</source>
+            <translation>ஏற்றுகிறது…</translation>
+        </message>
     </context>
     <context>
         <name>CloudBadge</name>
@@ -537,10 +541,6 @@
             <translation>நெட்வொர்க்</translation>
         </message>
         <message>
-            <source>Type the address as \\computer\folder, such as \\nas\Media</source>
-            <translation>முகவரியை \\computer\folder என உள்ளிடவும், எடுத்துக்காட்டாக \\nas\Media</translation>
-        </message>
-        <message>
             <source>Disc image</source>
             <translation>வட்டுப் படிமம்</translation>
         </message>
@@ -615,6 +615,10 @@
         <message>
             <source>Audio CD</source>
             <translation>ஆடியோ CD</translation>
+        </message>
+        <message>
+            <source>Type the address as \\computer\folder, such as \\nas\Media, or in full, such as sftp://nas</source>
+            <translation>முகவரியை \\computer\folder என உள்ளிடவும், எடுத்துக்காட்டாக \\nas\Media, அல்லது முழுமையாக, எடுத்துக்காட்டாக sftp://nas</translation>
         </message>
     </context>
     <context>
@@ -2764,6 +2768,10 @@
         <message>
             <source>Connect</source>
             <translation>இணை</translation>
+        </message>
+        <message>
+            <source>Name (optional)</source>
+            <translation>பெயர் (விருப்பத்தேர்வு)</translation>
         </message>
     </context>
     <context>

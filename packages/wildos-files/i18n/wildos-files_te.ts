@@ -35,6 +35,10 @@
             <source>Nowhere else yet</source>
             <translation>ఇంకా మరెక్కడా లేదు</translation>
         </message>
+        <message>
+            <source>Loading…</source>
+            <translation>లోడ్ అవుతోంది…</translation>
+        </message>
     </context>
     <context>
         <name>CloudBadge</name>
@@ -537,10 +541,6 @@
             <translation>నెట్‌వర్క్</translation>
         </message>
         <message>
-            <source>Type the address as \\computer\folder, such as \\nas\Media</source>
-            <translation>చిరునామాను \\computer\folder లాగా టైప్ చేయండి, ఉదాహరణకు \\nas\Media</translation>
-        </message>
-        <message>
             <source>Disc image</source>
             <translation>డిస్క్ ఇమేజ్</translation>
         </message>
@@ -615,6 +615,10 @@
         <message>
             <source>Audio CD</source>
             <translation>ఆడియో CD</translation>
+        </message>
+        <message>
+            <source>Type the address as \\computer\folder, such as \\nas\Media, or in full, such as sftp://nas</source>
+            <translation>చిరునామాను \\computer\folder లాగా టైప్ చేయండి, ఉదాహరణకు \\nas\Media, లేదా పూర్తిగా, ఉదాహరణకు sftp://nas</translation>
         </message>
     </context>
     <context>
@@ -2764,6 +2768,10 @@
         <message>
             <source>Connect</source>
             <translation>కనెక్ట్ చేయి</translation>
+        </message>
+        <message>
+            <source>Name (optional)</source>
+            <translation>పేరు (ఐచ్ఛికం)</translation>
         </message>
     </context>
     <context>

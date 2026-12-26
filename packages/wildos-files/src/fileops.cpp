@@ -1524,6 +1524,11 @@ void FileOps::renameNetworkDrive(const QString &udi, const QString &name)
     }
 }
 
+void FileOps::nameNetworkDrive(const QUrl &address, const QString &name)
+{
+    Drives::instance()->renameNetworkDrive(address, name);
+}
+
 void FileOps::disconnectNetworkDrive(const QString &udi)
 {
     if (isNetworkDrive(udi)) {

@@ -685,6 +685,45 @@ void Drives::renameNetworkDrive(const QUrl &url, const QString &name)
     Q_EMIT changed();
 }
 
+void Drives::setLanding(const QUrl &from, const QUrl &to)
+{
+    m_landings.insert(from.adjusted(QUrl::StripTrailingSlash), to.adjusted(QUrl::StripTrailingSlash));
+}
+
+QUrl Drives::landing(const QUrl &url) const
+{
+    const QUrl plain = url.adjusted(QUrl::StripTrailingSlash);
+    return m_landings.value(plain, plain);
+}
+
+Drive Drives::networkDriveFor(const QUrl &url, QUrl *root) const
+{
+    Drive best;
+    if (url.isLocalFile() || url.host().isEmpty()) {
+        return best;
+    }
+    const QString path = url.path() + QLatin1Char('/');
+    qsizetype bestLength = -1;
+    const auto all = list();
+    for (const Drive &drive : all) {
+        if (!drive.udi.startsWith(QLatin1String("network:")) || !drive.folder.isEmpty()) {
+            continue;
+        }
+        const QUrl start = landing(drive.url);
+        if (start.scheme() != url.scheme() || start.host().compare(url.host(), Qt::CaseInsensitive) != 0 || start.port() != url.port()
+            || start.userName() != url.userName()) {
+            continue;
+        }
+        const QString inside = start.path().endsWith(QLatin1Char('/')) ? start.path() : start.path() + QLatin1Char('/');
+        if (path.startsWith(inside) && inside.size() > bestLength) {
+            best = drive;
+            bestLength = inside.size();
+            *root = start;
+        }
+    }
+    return best;
+}
+
 QString Drives::networkUdi(const QUrl &url)
 {
     return QStringLiteral("network:") + url.toString();
@@ -712,7 +751,7 @@ QVariantMap Drives::checkNetworkAddress(const QString &text)
     }
     if (!url.isValid() || url.host().isEmpty() || !schemes.contains(url.scheme())) {
         result.insert(QStringLiteral("message"),
-                      QCoreApplication::translate("Drives", "Type the address as \\\\computer\\folder, such as \\\\nas\\Media"));
+                      QCoreApplication::translate("Drives", "Type the address as \\\\computer\\folder, such as \\\\nas\\Media, or in full, such as sftp://nas"));
         return result;
     }
     while (url.path().endsWith(QLatin1Char('/')) && url.path().size() > 1) {
@@ -729,7 +768,15 @@ QVariantMap Drives::checkNetworkAddress(const QString &text)
     }
     result.insert(QStringLiteral("ok"), true);
     result.insert(QStringLiteral("url"), url);
-    result.insert(QStringLiteral("name"), shareName(url, QString()));
+    // Mapping a drive again keeps the name it was given.
+    QString name;
+    for (const QUrl &mapped : instance()->networkDrives()) {
+        if (sameShare(mapped, url)) {
+            name = KSharedConfig::openConfig(QStringLiteral("wildosfilesrc"))->group(QLatin1String(namesGroup)).readEntry(folderKey(mapped), QString());
+            break;
+        }
+    }
+    result.insert(QStringLiteral("name"), name.isEmpty() ? shareName(url, QString()) : name);
     return result;
 }
 

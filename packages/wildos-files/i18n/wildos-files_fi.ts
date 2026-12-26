@@ -35,6 +35,10 @@
             <source>Nowhere else yet</source>
             <translation>Ei vielä muita paikkoja</translation>
         </message>
+        <message>
+            <source>Loading…</source>
+            <translation>Ladataan…</translation>
+        </message>
     </context>
     <context>
         <name>CloudBadge</name>
@@ -537,10 +541,6 @@
             <translation>Verkko</translation>
         </message>
         <message>
-            <source>Type the address as \\computer\folder, such as \\nas\Media</source>
-            <translation>Kirjoita osoite muodossa \\computer\folder, esimerkiksi \\nas\Media</translation>
-        </message>
-        <message>
             <source>Disc image</source>
             <translation>Levykuva</translation>
         </message>
@@ -615,6 +615,10 @@
         <message>
             <source>Audio CD</source>
             <translation>Ääni-CD</translation>
+        </message>
+        <message>
+            <source>Type the address as \\computer\folder, such as \\nas\Media, or in full, such as sftp://nas</source>
+            <translation>Kirjoita osoite muodossa \\computer\folder, esimerkiksi \\nas\Media, tai kokonaisena, esimerkiksi sftp://nas</translation>
         </message>
     </context>
     <context>
@@ -2764,6 +2768,10 @@
         <message>
             <source>Connect</source>
             <translation>Yhdistä</translation>
+        </message>
+        <message>
+            <source>Name (optional)</source>
+            <translation>Nimi (valinnainen)</translation>
         </message>
     </context>
     <context>

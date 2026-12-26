@@ -35,6 +35,10 @@
             <source>Nowhere else yet</source>
             <translation>لا مكان آخر بعد</translation>
         </message>
+        <message>
+            <source>Loading…</source>
+            <translation>جارٍ التحميل…</translation>
+        </message>
     </context>
     <context>
         <name>CloudBadge</name>
@@ -537,10 +541,6 @@
             <translation>شبكة</translation>
         </message>
         <message>
-            <source>Type the address as \\computer\folder, such as \\nas\Media</source>
-            <translation>اكتب العنوان بالشكل \\computer\folder، مثل \\nas\Media</translation>
-        </message>
-        <message>
             <source>Disc image</source>
             <translation>صورة قرص</translation>
         </message>
@@ -615,6 +615,10 @@
         <message>
             <source>Audio CD</source>
             <translation>قرص صوتي مضغوط</translation>
+        </message>
+        <message>
+            <source>Type the address as \\computer\folder, such as \\nas\Media, or in full, such as sftp://nas</source>
+            <translation>اكتب العنوان بالشكل \\computer\folder، مثل \\nas\Media، أو كاملاً، مثل sftp://nas</translation>
         </message>
     </context>
     <context>
@@ -2788,6 +2792,10 @@
         <message>
             <source>Connect</source>
             <translation>اتصال</translation>
+        </message>
+        <message>
+            <source>Name (optional)</source>
+            <translation>الاسم (اختياري)</translation>
         </message>
     </context>
     <context>

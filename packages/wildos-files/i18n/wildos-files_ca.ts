@@ -35,6 +35,10 @@
             <source>Nowhere else yet</source>
             <translation>Encara no hi ha cap altre lloc</translation>
         </message>
+        <message>
+            <source>Loading…</source>
+            <translation>S'està carregant…</translation>
+        </message>
     </context>
     <context>
         <name>CloudBadge</name>
@@ -537,10 +541,6 @@
             <translation>Xarxa</translation>
         </message>
         <message>
-            <source>Type the address as \\computer\folder, such as \\nas\Media</source>
-            <translation>Escriu l'adreça com a \\computer\folder, per exemple \\nas\Media</translation>
-        </message>
-        <message>
             <source>Disc image</source>
             <translation>Imatge de disc</translation>
         </message>
@@ -615,6 +615,10 @@
         <message>
             <source>Audio CD</source>
             <translation>CD d'àudio</translation>
+        </message>
+        <message>
+            <source>Type the address as \\computer\folder, such as \\nas\Media, or in full, such as sftp://nas</source>
+            <translation>Escriu l'adreça com a \\computer\folder, per exemple \\nas\Media, o completa, com ara sftp://nas</translation>
         </message>
     </context>
     <context>
@@ -2764,6 +2768,10 @@
         <message>
             <source>Connect</source>
             <translation>Connecta</translation>
+        </message>
+        <message>
+            <source>Name (optional)</source>
+            <translation>Nom (opcional)</translation>
         </message>
     </context>
     <context>

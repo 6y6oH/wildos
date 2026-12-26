@@ -35,6 +35,10 @@
             <source>Nowhere else yet</source>
             <translation>अजून दुसरीकडे कुठेही नाही</translation>
         </message>
+        <message>
+            <source>Loading…</source>
+            <translation>लोड होत आहे…</translation>
+        </message>
     </context>
     <context>
         <name>CloudBadge</name>
@@ -537,10 +541,6 @@
             <translation>नेटवर्क</translation>
         </message>
         <message>
-            <source>Type the address as \\computer\folder, such as \\nas\Media</source>
-            <translation>पत्ता \\computer\folder असा टाइप करा, उदा. \\nas\Media</translation>
-        </message>
-        <message>
             <source>Disc image</source>
             <translation>डिस्क इमेज</translation>
         </message>
@@ -615,6 +615,10 @@
         <message>
             <source>Audio CD</source>
             <translation>ऑडिओ CD</translation>
+        </message>
+        <message>
+            <source>Type the address as \\computer\folder, such as \\nas\Media, or in full, such as sftp://nas</source>
+            <translation>पत्ता \\computer\folder असा टाइप करा, उदा. \\nas\Media, किंवा पूर्ण पत्ता, जसे की sftp://nas</translation>
         </message>
     </context>
     <context>
@@ -2764,6 +2768,10 @@
         <message>
             <source>Connect</source>
             <translation>कनेक्ट करा</translation>
+        </message>
+        <message>
+            <source>Name (optional)</source>
+            <translation>नाव (ऐच्छिक)</translation>
         </message>
     </context>
     <context>

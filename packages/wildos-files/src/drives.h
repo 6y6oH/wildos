@@ -1,5 +1,6 @@
 #pragma once
 
+#include <QHash>
 #include <QList>
 #include <QObject>
 #include <QSet>
@@ -91,6 +92,15 @@ public:
     // What the drive is called here; empty for the name it came with.
     void renameNetworkDrive(const QUrl &url, const QString &name);
     static QString networkUdi(const QUrl &url);
+    // The network drive an address is on, for one that opens through KIO
+    // (sftp, webdav, ftp) rather than as a folder; no udi when none is.
+    // root is where the drive starts.
+    Drive networkDriveFor(const QUrl &url, QUrl *root) const;
+    // A server asked for without a folder sends the person to one, such as
+    // their home folder over sftp. Kept for as long as Files runs, so the
+    // drive and that folder are known to be the same place.
+    void setLanding(const QUrl &from, const QUrl &to);
+    QUrl landing(const QUrl &url) const;
     // Whether a share becomes a real folder (SMB by name or IPv4 address)
     // and which folder that is.
     static bool isFolderShare(const QUrl &url);
@@ -144,6 +154,7 @@ private:
     void adoptShares();
 
     mutable QList<Drive> m_cache;
+    QHash<QUrl, QUrl> m_landings;
     mutable bool m_dirty = true;
     // Shares being opened from This computer or the sidebar: the folder
     // opens once they are connected.

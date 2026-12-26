@@ -249,16 +249,40 @@ FocusScope {
         } else {
             url = folder.crumbs[crumbIndex].url;
         }
-        const list = folder.subfolders(url);
+        if (folder.isLocal(url)) {
+            view.openMenu(folderEntries(folder.subfolders(url), ""), anchorItem, true, 0, 0, 240);
+            return;
+        }
+        view.openMenu([{ text: qsTr("Loading…"), enabled: false }], anchorItem, true, 0, 0, 240);
+        waiting = { url: url, serial: view.menuSerial };
+        folder.listSubfolders(url);
+    }
+
+    // The menu for a folder on a server, until its folders come.
+    property var waiting: null
+
+    Connections {
+        target: address.folder
+        function onSubfoldersListed(url, folders, problem) {
+            const asked = address.waiting;
+            if (!asked || asked.url.toString() !== url.toString()) {
+                return;
+            }
+            address.waiting = null;
+            address.view.refillMenu(asked.serial, address.folderEntries(folders, problem));
+        }
+    }
+
+    function folderEntries(list, problem) {
         const entries = list.map(item => ({
             text: item.name,
             icon: "folder",
             run: () => address.folder.openUrl(item.url)
         }));
         if (entries.length === 0) {
-            entries.push({ text: qsTr("No folders inside"), enabled: false });
+            entries.push({ text: problem.length > 0 ? problem : qsTr("No folders inside"), enabled: false });
         }
-        view.openMenu(entries, anchorItem, true, 0, 0, 240);
+        return entries;
     }
 
     TextInput {

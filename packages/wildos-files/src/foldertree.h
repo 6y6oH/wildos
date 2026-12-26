@@ -138,6 +138,8 @@ private:
         bool listable = false;
         bool expanded = false;
         bool listening = false;
+        // The address it is listed at, another when the server sent on.
+        QUrl listedAt;
         bool listed = false;
         Subfolders subfolders = Subfolders::Unknown;
         qint64 modified = 0;
@@ -186,6 +188,7 @@ private:
     void onRefreshItems(const QList<QPair<KFileItem, KFileItem>> &items);
     void onCompleted(const QUrl &dir);
     void onClearDir(const QUrl &dir);
+    void onRedirection(const QUrl &from, const QUrl &to);
     void onJobError(KIO::Job *job);
     void continueReveal();
     template<typename F>

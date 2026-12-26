@@ -35,6 +35,10 @@
             <source>Nowhere else yet</source>
             <translation>Kitų vietų dar nėra</translation>
         </message>
+        <message>
+            <source>Loading…</source>
+            <translation>Įkeliama…</translation>
+        </message>
     </context>
     <context>
         <name>CloudBadge</name>
@@ -537,10 +541,6 @@
             <translation>Tinklas</translation>
         </message>
         <message>
-            <source>Type the address as \\computer\folder, such as \\nas\Media</source>
-            <translation>Įveskite adresą kaip \\computer\folder, pavyzdžiui, \\nas\Media</translation>
-        </message>
-        <message>
             <source>Disc image</source>
             <translation>Disko vaizdas</translation>
         </message>
@@ -615,6 +615,10 @@
         <message>
             <source>Audio CD</source>
             <translation>Garso kompaktinis diskas</translation>
+        </message>
+        <message>
+            <source>Type the address as \\computer\folder, such as \\nas\Media, or in full, such as sftp://nas</source>
+            <translation>Įveskite adresą kaip \\computer\folder, pavyzdžiui, \\nas\Media, arba visą, pavyzdžiui, sftp://nas</translation>
         </message>
     </context>
     <context>
@@ -2770,6 +2774,10 @@
         <message>
             <source>Connect</source>
             <translation>Prijungti</translation>
+        </message>
+        <message>
+            <source>Name (optional)</source>
+            <translation>Pavadinimas (neprivaloma)</translation>
         </message>
     </context>
     <context>

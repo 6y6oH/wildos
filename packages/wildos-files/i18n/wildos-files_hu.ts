@@ -35,6 +35,10 @@
             <source>Nowhere else yet</source>
             <translation>Még nincs más hely</translation>
         </message>
+        <message>
+            <source>Loading…</source>
+            <translation>Betöltés…</translation>
+        </message>
     </context>
     <context>
         <name>CloudBadge</name>
@@ -537,10 +541,6 @@
             <translation>Hálózat</translation>
         </message>
         <message>
-            <source>Type the address as \\computer\folder, such as \\nas\Media</source>
-            <translation>A címet így írja be: \\computer\folder, például \\nas\Media</translation>
-        </message>
-        <message>
             <source>Disc image</source>
             <translation>Lemezkép</translation>
         </message>
@@ -615,6 +615,10 @@
         <message>
             <source>Audio CD</source>
             <translation>Hang CD</translation>
+        </message>
+        <message>
+            <source>Type the address as \\computer\folder, such as \\nas\Media, or in full, such as sftp://nas</source>
+            <translation>A címet így írja be: \\computer\folder, például \\nas\Media, vagy teljes egészében, például sftp://nas</translation>
         </message>
     </context>
     <context>
@@ -2758,6 +2762,10 @@
         <message>
             <source>Connect</source>
             <translation>Csatlakozás</translation>
+        </message>
+        <message>
+            <source>Name (optional)</source>
+            <translation>Név (nem kötelező)</translation>
         </message>
     </context>
     <context>

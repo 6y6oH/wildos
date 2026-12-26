@@ -35,6 +35,10 @@
             <source>Nowhere else yet</source>
             <translation>Још нигде другде</translation>
         </message>
+        <message>
+            <source>Loading…</source>
+            <translation>Учитавање…</translation>
+        </message>
     </context>
     <context>
         <name>CloudBadge</name>
@@ -537,10 +541,6 @@
             <translation>Мрежа</translation>
         </message>
         <message>
-            <source>Type the address as \\computer\folder, such as \\nas\Media</source>
-            <translation>Унесите адресу као \\computer\folder, на пример \\nas\Media</translation>
-        </message>
-        <message>
             <source>Disc image</source>
             <translation>Слика диска</translation>
         </message>
@@ -615,6 +615,10 @@
         <message>
             <source>Audio CD</source>
             <translation>Аудио CD</translation>
+        </message>
+        <message>
+            <source>Type the address as \\computer\folder, such as \\nas\Media, or in full, such as sftp://nas</source>
+            <translation>Унесите адресу као \\computer\folder, на пример \\nas\Media, или у целости, на пример sftp://nas</translation>
         </message>
     </context>
     <context>
@@ -2770,6 +2774,10 @@
         <message>
             <source>Connect</source>
             <translation>Повежи</translation>
+        </message>
+        <message>
+            <source>Name (optional)</source>
+            <translation>Назив (опционо)</translation>
         </message>
     </context>
     <context>

@@ -35,6 +35,10 @@
             <source>Nowhere else yet</source>
             <translation>Nicăieri altundeva încă</translation>
         </message>
+        <message>
+            <source>Loading…</source>
+            <translation>Se încarcă…</translation>
+        </message>
     </context>
     <context>
         <name>CloudBadge</name>
@@ -537,10 +541,6 @@
             <translation>Rețea</translation>
         </message>
         <message>
-            <source>Type the address as \\computer\folder, such as \\nas\Media</source>
-            <translation>Scrieți adresa ca \\computer\folder, de exemplu \\nas\Media</translation>
-        </message>
-        <message>
             <source>Disc image</source>
             <translation>Imagine de disc</translation>
         </message>
@@ -615,6 +615,10 @@
         <message>
             <source>Audio CD</source>
             <translation>CD audio</translation>
+        </message>
+        <message>
+            <source>Type the address as \\computer\folder, such as \\nas\Media, or in full, such as sftp://nas</source>
+            <translation>Scrieți adresa ca \\computer\folder, de exemplu \\nas\Media, sau în întregime, de exemplu sftp://nas</translation>
         </message>
     </context>
     <context>
@@ -2770,6 +2774,10 @@
         <message>
             <source>Connect</source>
             <translation>Conectare</translation>
+        </message>
+        <message>
+            <source>Name (optional)</source>
+            <translation>Nume (opțional)</translation>
         </message>
     </context>
     <context>

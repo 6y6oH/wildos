@@ -35,6 +35,10 @@
             <source>Nowhere else yet</source>
             <translation>目前沒有其他位置</translation>
         </message>
+        <message>
+            <source>Loading…</source>
+            <translation>正在載入…</translation>
+        </message>
     </context>
     <context>
         <name>CloudBadge</name>
@@ -537,10 +541,6 @@
             <translation>網路</translation>
         </message>
         <message>
-            <source>Type the address as \\computer\folder, such as \\nas\Media</source>
-            <translation>請以 \\computer\folder 格式輸入位址，例如 \\nas\Media</translation>
-        </message>
-        <message>
             <source>Disc image</source>
             <translation>光碟映像</translation>
         </message>
@@ -615,6 +615,10 @@
         <message>
             <source>Audio CD</source>
             <translation>音訊 CD</translation>
+        </message>
+        <message>
+            <source>Type the address as \\computer\folder, such as \\nas\Media, or in full, such as sftp://nas</source>
+            <translation>請以 \\computer\folder 格式輸入位址，例如 \\nas\Media，或輸入完整位址，例如 sftp://nas</translation>
         </message>
     </context>
     <context>
@@ -2758,6 +2762,10 @@
         <message>
             <source>Connect</source>
             <translation>連線</translation>
+        </message>
+        <message>
+            <source>Name (optional)</source>
+            <translation>名稱（選用）</translation>
         </message>
     </context>
     <context>

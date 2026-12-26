@@ -35,6 +35,10 @@
             <source>Nowhere else yet</source>
             <translation>Henüz başka yer yok</translation>
         </message>
+        <message>
+            <source>Loading…</source>
+            <translation>Yükleniyor…</translation>
+        </message>
     </context>
     <context>
         <name>CloudBadge</name>
@@ -537,10 +541,6 @@
             <translation>Ağ</translation>
         </message>
         <message>
-            <source>Type the address as \\computer\folder, such as \\nas\Media</source>
-            <translation>Adresi \\computer\folder biçiminde yazın, örneğin \\nas\Media</translation>
-        </message>
-        <message>
             <source>Disc image</source>
             <translation>Disk görüntüsü</translation>
         </message>
@@ -615,6 +615,10 @@
         <message>
             <source>Audio CD</source>
             <translation>Ses CD'si</translation>
+        </message>
+        <message>
+            <source>Type the address as \\computer\folder, such as \\nas\Media, or in full, such as sftp://nas</source>
+            <translation>Adresi \\computer\folder biçiminde yazın, örneğin \\nas\Media, ya da tam olarak, örneğin sftp://nas</translation>
         </message>
     </context>
     <context>
@@ -2758,6 +2762,10 @@
         <message>
             <source>Connect</source>
             <translation>Bağlan</translation>
+        </message>
+        <message>
+            <source>Name (optional)</source>
+            <translation>Ad (isteğe bağlı)</translation>
         </message>
     </context>
     <context>

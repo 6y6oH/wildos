@@ -35,6 +35,10 @@
             <source>Nowhere else yet</source>
             <translation>এখনও অন্য কোথাও যাওয়া হয়নি</translation>
         </message>
+        <message>
+            <source>Loading…</source>
+            <translation>লোড হচ্ছে…</translation>
+        </message>
     </context>
     <context>
         <name>CloudBadge</name>
@@ -537,10 +541,6 @@
             <translation>নেটওয়ার্ক</translation>
         </message>
         <message>
-            <source>Type the address as \\computer\folder, such as \\nas\Media</source>
-            <translation>ঠিকানাটি \\computer\folder হিসেবে লিখুন, যেমন \\nas\Media</translation>
-        </message>
-        <message>
             <source>Disc image</source>
             <translation>ডিস্ক ইমেজ</translation>
         </message>
@@ -615,6 +615,10 @@
         <message>
             <source>Audio CD</source>
             <translation>অডিও সিডি</translation>
+        </message>
+        <message>
+            <source>Type the address as \\computer\folder, such as \\nas\Media, or in full, such as sftp://nas</source>
+            <translation>ঠিকানাটি \\computer\folder হিসেবে লিখুন, যেমন \\nas\Media, অথবা সম্পূর্ণভাবে, যেমন sftp://nas</translation>
         </message>
     </context>
     <context>
@@ -2764,6 +2768,10 @@
         <message>
             <source>Connect</source>
             <translation>সংযুক্ত করুন</translation>
+        </message>
+        <message>
+            <source>Name (optional)</source>
+            <translation>নাম (ঐচ্ছিক)</translation>
         </message>
     </context>
     <context>

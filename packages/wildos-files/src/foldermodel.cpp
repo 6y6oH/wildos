@@ -38,6 +38,7 @@
 #include <QtConcurrentRun>
 
 #include <algorithm>
+#include <memory>
 #include <netdb.h>
 #include <sys/socket.h>
 #include <cmath>
@@ -332,7 +333,10 @@ FolderModel::FolderModel(QObject *parent)
         }
     });
     connect(m_lister, &KCoreDirLister::jobError, this, &FolderModel::onJobError);
-    connect(m_lister, &KCoreDirLister::redirection, this, [this](const QUrl &, const QUrl &to) {
+    connect(m_lister, &KCoreDirLister::redirection, this, [this](const QUrl &from, const QUrl &to) {
+        if (Drives::instance()->networkDrives().contains(from)) {
+            Drives::instance()->setLanding(from, to);
+        }
         m_url = to;
         Q_EMIT urlChanged();
         Q_EMIT viewModeChanged();
@@ -373,7 +377,9 @@ FolderModel::FolderModel(QObject *parent)
         if (isComputer(m_url)) {
             rebuild();
         }
+        Q_EMIT placeChanged();
     });
+    connect(this, &FolderModel::urlChanged, this, &FolderModel::placeChanged);
     connect(Drives::instance(), &Drives::mounted, this, [this](const QString &udi, const QString &path) {
         if (udi == m_pendingUdi) {
             m_pendingUdi.clear();
@@ -554,6 +560,11 @@ QString FolderModel::title() const
     if (name.isEmpty() && m_url.scheme() == QLatin1String("audiocd")) {
         return QCoreApplication::translate("Drives", "Audio CD");
     }
+    QUrl root;
+    const Drive network = Drives::instance()->networkDriveFor(m_url, &root);
+    if (!network.udi.isEmpty() && (name.isEmpty() || m_url.adjusted(QUrl::StripTrailingSlash) == root)) {
+        return network.name;
+    }
     return name.isEmpty() ? m_url.host() : name;
 }
 
@@ -579,6 +590,11 @@ QString FolderModel::iconName() const
                 return drive.themeIcon;
             }
         }
+    }
+    QUrl root;
+    const Drive network = Drives::instance()->networkDriveFor(m_url, &root);
+    if (!network.udi.isEmpty() && m_url.adjusted(QUrl::StripTrailingSlash) == root) {
+        return network.themeIcon;
     }
     return QStringLiteral("folder");
 }
@@ -672,7 +688,18 @@ QVariantList FolderModel::crumbs() const
     }
     QUrl url = m_url;
     url.setPath(QStringLiteral("/"));
-    if (isAdmin(m_url)) {
+    QString current;
+    QUrl root;
+    const Drive network = Drives::instance()->networkDriveFor(m_url, &root);
+    if (!network.udi.isEmpty()) {
+        // Below its drive, as a mapped share reads.
+        add(QCoreApplication::translate("FolderModel", "This computer"), computerUrl());
+        add(network.name, root);
+        current = root.path();
+        while (current.endsWith(QLatin1Char('/'))) {
+            current.chop(1);
+        }
+    } else if (isAdmin(m_url)) {
         // The same trail as the folder itself; the root steps out of
         // administrator mode.
         add(QCoreApplication::translate("FolderModel", "This computer"), computerUrl());
@@ -684,8 +711,7 @@ QVariantList FolderModel::crumbs() const
     } else {
         add(m_url.host().isEmpty() ? m_url.scheme() : m_url.host(), url);
     }
-    const QStringList parts = m_url.path().split(QLatin1Char('/'), Qt::SkipEmptyParts);
-    QString current;
+    const QStringList parts = m_url.path().mid(current.size()).split(QLatin1Char('/'), Qt::SkipEmptyParts);
     for (const QString &part : parts) {
         current += QLatin1Char('/') + part;
         url.setPath(current);
@@ -2772,6 +2798,53 @@ QStringList FolderModel::completions(const QString &input) const
     return list;
 }
 
+bool FolderModel::isLocal(const QUrl &url) const
+{
+    return url.isLocalFile() || isComputer(url) || isBin(url);
+}
+
+void FolderModel::listSubfolders(const QUrl &url)
+{
+    if (m_subfolders) {
+        m_subfolders->kill();
+    }
+    // Where the server really keeps it, once it has said.
+    auto base = std::make_shared<QUrl>(url);
+    auto found = std::make_shared<QHash<QString, QUrl>>();
+    KIO::ListJob *job = KIO::listDir(url, KIO::HideProgressInfo, Settings::instance()->showHidden() ? KIO::ListJob::ListFlag::IncludeHidden : KIO::ListJob::ListFlags());
+    m_subfolders = job;
+    connect(job, &KIO::ListJob::redirection, this, [base](KIO::Job *, const QUrl &to) {
+        *base = to;
+    });
+    connect(job, &KIO::ListJob::entries, this, [base, found](KIO::Job *, const KIO::UDSEntryList &entries) {
+        for (const KIO::UDSEntry &entry : entries) {
+            const QString name = entry.stringValue(KIO::UDSEntry::UDS_NAME);
+            if (name == QLatin1String(".") || name == QLatin1String("..") || isSystemItem(name)) {
+                continue;
+            }
+            const KFileItem item(entry, *base, true, true);
+            if (item.isDir()) {
+                found->insert(item.text(), item.url());
+            }
+        }
+    });
+    connect(job, &KJob::result, this, [this, url, found](KJob *done) {
+        QStringList names = found->keys();
+        std::sort(names.begin(), names.end(), [this](const QString &a, const QString &b) {
+            return m_collator.compare(a, b) < 0;
+        });
+        QVariantList list;
+        for (const QString &name : std::as_const(names)) {
+            if (list.size() >= 40) {
+                break;
+            }
+            list.append(QVariantMap{{QStringLiteral("name"), name}, {QStringLiteral("url"), found->value(name)}});
+        }
+        const bool failed = done->error() && list.isEmpty();
+        Q_EMIT subfoldersListed(url, list, failed ? QCoreApplication::translate("FolderModel", "Wild OS could not open this folder.") : QString());
+    });
+}
+
 QVariantList FolderModel::subfolders(const QUrl &url) const
 {
     QVariantList list;
@@ -2779,7 +2852,7 @@ QVariantList FolderModel::subfolders(const QUrl &url) const
         const auto drives = Drives::instance()->list();
         for (const Drive &drive : drives) {
             if (drive.mounted) {
-                list.append(QVariantMap{{QStringLiteral("name"), drive.name}, {QStringLiteral("url"), QUrl::fromLocalFile(drive.mountPath)}});
+                list.append(QVariantMap{{QStringLiteral("name"), drive.name}, {QStringLiteral("url"), drive.target()}});
             }
         }
         return list;

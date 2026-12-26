@@ -35,6 +35,10 @@
             <source>Nowhere else yet</source>
             <translation>Δεν υπάρχει άλλη τοποθεσία ακόμη</translation>
         </message>
+        <message>
+            <source>Loading…</source>
+            <translation>Φόρτωση…</translation>
+        </message>
     </context>
     <context>
         <name>CloudBadge</name>
@@ -537,10 +541,6 @@
             <translation>Δίκτυο</translation>
         </message>
         <message>
-            <source>Type the address as \\computer\folder, such as \\nas\Media</source>
-            <translation>Πληκτρολογήστε τη διεύθυνση ως \\computer\folder, για παράδειγμα \\nas\Media</translation>
-        </message>
-        <message>
             <source>Disc image</source>
             <translation>Εικόνα δίσκου</translation>
         </message>
@@ -615,6 +615,10 @@
         <message>
             <source>Audio CD</source>
             <translation>CD ήχου</translation>
+        </message>
+        <message>
+            <source>Type the address as \\computer\folder, such as \\nas\Media, or in full, such as sftp://nas</source>
+            <translation>Πληκτρολογήστε τη διεύθυνση ως \\computer\folder, για παράδειγμα \\nas\Media, ή ολόκληρη, όπως sftp://nas</translation>
         </message>
     </context>
     <context>
@@ -2764,6 +2768,10 @@
         <message>
             <source>Connect</source>
             <translation>Σύνδεση</translation>
+        </message>
+        <message>
+            <source>Name (optional)</source>
+            <translation>Όνομα (προαιρετικό)</translation>
         </message>
     </context>
     <context>
