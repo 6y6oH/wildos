@@ -1,3 +1,10 @@
+wildos-store (0.1.63) trixie; urgency=medium
+
+  * Opening a .flatpakref file shows the app's own icon before it is
+    installed, when the source it comes from is set up here (#601).
+
+ -- Wild OS Developers <dev@wildos.io>  Sat, 26 Dec 2026 23:20:00 +0000
+
 wildos-store (0.1.62) trixie; urgency=medium
 
   * Clicking the Store several times while it opens no longer opens several

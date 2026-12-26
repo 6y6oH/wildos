@@ -491,6 +491,55 @@ bool isFlathub(const QUrl &url)
         && (path == QLatin1String("/repo") || path.startsWith(QLatin1String("/repo/")));
 }
 
+// The app's picture from the source the file names, when that source is set
+// up here and its list of apps has been fetched. The list keeps each one
+// by the app's ID, however the entry itself is written (#601).
+QString flatpakIcon(const QString &id, const QString &address)
+{
+    if (id.isEmpty() || address.isEmpty() || id.contains(QLatin1Char('/'))) {
+        return {};
+    }
+    auto plain = [](QString url) {
+        while (url.endsWith(QLatin1Char('/'))) {
+            url.chop(1);
+        }
+        return url;
+    };
+    QString found;
+    FlatpakInstallation *installations[2] = {flatpak_installation_new_user(nullptr, nullptr), flatpak_installation_new_system(nullptr, nullptr)};
+    for (FlatpakInstallation *installation : installations) {
+        if (!installation) {
+            continue;
+        }
+        GPtrArray *remotes = found.isEmpty() ? flatpak_installation_list_remotes(installation, nullptr, nullptr) : nullptr;
+        for (guint i = 0; remotes && i < remotes->len && found.isEmpty(); ++i) {
+            auto remote = static_cast<FlatpakRemote *>(g_ptr_array_index(remotes, i));
+            char *url = flatpak_remote_get_url(remote);
+            const bool same = plain(QString::fromUtf8(url)) == plain(address);
+            g_free(url);
+            if (!same) {
+                continue;
+            }
+            GFile *dir = flatpak_remote_get_appstream_dir(remote, nullptr);
+            char *path = dir ? g_file_get_path(dir) : nullptr;
+            for (const char *size : {"128x128@2", "128x128", "64x64@2", "64x64"}) {
+                const QString icon = QStringLiteral("%1/icons/%2/%3.png").arg(QString::fromUtf8(path), QLatin1String(size), id);
+                if (path && QFileInfo::exists(icon)) {
+                    found = QUrl::fromLocalFile(icon).toString();
+                    break;
+                }
+            }
+            g_free(path);
+            g_clear_object(&dir);
+        }
+        if (remotes) {
+            g_ptr_array_unref(remotes);
+        }
+        g_object_unref(installation);
+    }
+    return found;
+}
+
 LocalInfo readFlatpakRef(const QString &path, bool checkInstalled = true)
 {
     LocalInfo info;
@@ -511,7 +560,8 @@ LocalInfo readFlatpakRef(const QString &path, bool checkInstalled = true)
     info.description = keyString(file, "Description");
     info.homepage = keyString(file, "Homepage");
     const QString branch = keyString(file, "Branch");
-    const QUrl url(keyString(file, "Url"));
+    const QString address = keyString(file, "Url");
+    const QUrl url(address);
     info.origin = url.host();
     if (isFlathub(url)) {
         info.flathubId = info.id;
@@ -523,6 +573,7 @@ LocalInfo readFlatpakRef(const QString &path, bool checkInstalled = true)
     g_key_file_free(file);
     if (checkInstalled) {
         flatpakInstalled(info, branch);
+        info.icon = flatpakIcon(info.id, address);
     }
     return info;
 }
