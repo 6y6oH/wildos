@@ -401,6 +401,13 @@ QList<Drive> Drives::scan() const
         if (access->isAccessible() && !userMountPath(path + QLatin1Char('/'))) {
             continue;
         }
+        // Solid lists every overlay mount as a drive. They are how Docker,
+        // Podman, Kiri and others put a container's file system together:
+        // folders of a drive already listed, one more for each container
+        // running (#611).
+        if (!volume && access->isAccessible() && QStorageInfo(path).fileSystemType() == "overlay") {
+            continue;
+        }
 
         Drive drive;
         drive.udi = device.udi();
