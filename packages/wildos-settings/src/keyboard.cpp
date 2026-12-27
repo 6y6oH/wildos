@@ -3,13 +3,16 @@
 #include "typingmethods.h"
 
 #include <KConfigGroup>
+#include <KGlobalAccel>
 #include <KSharedConfig>
 
 #include <QCollator>
 #include <QDBusConnection>
+#include <QDBusInterface>
 #include <QDBusMessage>
 #include <QDBusPendingCallWatcher>
 #include <QDBusPendingReply>
+#include <QDBusReply>
 #include <QFile>
 #include <QFileInfo>
 #include <QLocale>
@@ -69,6 +72,83 @@ const QStringList altGrPrefixes = {QStringLiteral("lv3:")};
 
 // What KWin builds the keymap with when kxkbrc names no model.
 const QString defaultModel = QStringLiteral("pc104");
+
+// Windows switches layouts only when Alt+Shift or Ctrl+Shift is released
+// without another key in between, so combinations that use them as a prefix
+// (Ctrl+Shift+Esc and an app's Ctrl+Shift+letter) still arrive on press.
+// XKB's main shortcut switches on press and turns the second modifier into
+// ISO_Next_Group, leaving KWin with only one of the modifiers. KGlobalAccel
+// triggers modifier-only shortcuts on release and cancels them when another
+// key is pressed, so these two choices are kept there instead of in kxkbrc.
+// The grp: names stay as the values Settings exchanges with QML.
+const QString altShiftOption = QStringLiteral("grp:alt_shift_toggle");
+const QString ctrlShiftOption = QStringLiteral("grp:ctrl_shift_toggle");
+
+QDBusInterface &globalAccel()
+{
+    // KGlobalAccel teaches D-Bus the key and shortcut types on first use.
+    KGlobalAccel::self();
+    static QDBusInterface interface(QStringLiteral("org.kde.kglobalaccel"), QStringLiteral("/kglobalaccel"),
+                                    QStringLiteral("org.kde.KGlobalAccel"));
+    return interface;
+}
+
+QStringList layoutActionId()
+{
+    return {QStringLiteral("KDE Keyboard Layout Switcher"), QStringLiteral("Switch to Next Keyboard Layout"), QString(), QString()};
+}
+
+QList<QKeySequence> layoutShortcut()
+{
+    const QDBusReply<QList<QKeySequence>> reply = globalAccel().call(QStringLiteral("shortcutKeys"), layoutActionId());
+    QList<QKeySequence> keys = reply.isValid() ? reply.value() : QList<QKeySequence>();
+    keys.removeAll(QKeySequence());
+    return keys;
+}
+
+// QKeySequence(Qt::CTRL | Qt::SHIFT) has no key and writes as "Ctrl+Shift+",
+// which QKeySequence::fromString cannot read back, so KGlobalAccel would lose
+// the shortcut at the next sign-in. Write the last modifier as a key, the
+// form KGlobalAccel compares after normalizing: Ctrl+Shift becomes
+// Ctrl+Key_Shift ("Ctrl+Shift").
+QKeySequence layoutShortcutFor(const QString &option)
+{
+    if (option == altShiftOption) {
+        return QKeySequence(Qt::ALT | Qt::Key_Shift);
+    }
+    if (option == ctrlShiftOption) {
+        return QKeySequence(Qt::CTRL | Qt::Key_Shift);
+    }
+    return {};
+}
+
+QString layoutShortcutOption()
+{
+    const QList<QKeySequence> keys = layoutShortcut();
+    if (keys.size() != 1) {
+        return {};
+    }
+    // A running kglobalacceld may still report the old modifier-only form;
+    // accept it alongside the normalized one so the choice is not lost.
+    const QKeySequence key = keys.first();
+    if (key == layoutShortcutFor(altShiftOption) || key == QKeySequence(Qt::ALT | Qt::SHIFT)) {
+        return altShiftOption;
+    }
+    if (key == layoutShortcutFor(ctrlShiftOption) || key == QKeySequence(Qt::CTRL | Qt::SHIFT)) {
+        return ctrlShiftOption;
+    }
+    return {};
+}
+
+void setLayoutShortcut(const QString &option)
+{
+    QList<QKeySequence> keys;
+    const QKeySequence key = layoutShortcutFor(option);
+    if (!key.isEmpty()) {
+        keys.append(key);
+    }
+    globalAccel().call(QStringLiteral("setForeignShortcutKeys"), layoutActionId(), QVariant::fromValue(keys));
+}
 
 // The system layout when the account has none of its own: what the
 // installer wrote for the console and the sign-in screen.
@@ -153,6 +233,19 @@ void Keyboard::reload()
     const KSharedConfigPtr capture = KSharedConfig::openConfig(QStringLiteral("wildosscreenshotrc"), KConfig::NoGlobals);
     capture->reparseConfiguration();
     m_screenshotEditor = capture->group(QStringLiteral("General")).readEntry("OpenEditor", false);
+
+    const QString configuredSwitch = optionWithPrefix(switchPrefixes);
+    if (configuredSwitch == altShiftOption || configuredSwitch == ctrlShiftOption) {
+        // Move an account that chose Alt+Shift or Ctrl+Shift before this
+        // went to KGlobalAccel over once, so its existing choice keeps
+        // working and stops swallowing Ctrl+Shift combinations.
+        setLayoutShortcut(configuredSwitch);
+        m_globalSwitch = configuredSwitch;
+        replaceOptions(switchPrefixes, QString());
+        readCurrent();
+        return;
+    }
+    m_globalSwitch = layoutShortcutOption();
     Q_EMIT changed();
     Q_EMIT methodChanged();
     readCurrent();
@@ -437,7 +530,8 @@ void Keyboard::replaceOptions(const QStringList &prefixes, const QString &option
 
 QString Keyboard::switchKeys() const
 {
-    return optionWithPrefix(switchPrefixes);
+    const QString option = optionWithPrefix(switchPrefixes);
+    return option.isEmpty() ? m_globalSwitch : option;
 }
 
 QString Keyboard::capsLock() const
@@ -697,6 +791,34 @@ void Keyboard::onLayoutChanged(uint index)
 
 void Keyboard::setSwitchKeys(const QString &option)
 {
+    if (option == altShiftOption || option == ctrlShiftOption) {
+        setLayoutShortcut(option);
+        m_globalSwitch = option;
+        const bool hadXkbSwitch = std::any_of(m_options.cbegin(), m_options.cend(), [](const QString &configured) {
+            return std::any_of(switchPrefixes.cbegin(), switchPrefixes.cend(), [&configured](const QString &prefix) {
+                return configured.startsWith(prefix);
+            });
+        });
+        if (hadXkbSwitch) {
+            replaceOptions(switchPrefixes, QString());
+        } else {
+            // Switching between the KGlobalAccel choices leaves kxkbrc alone.
+            // Reloading KWin's keymap emits layoutListChanged, which WaySwitch
+            // takes for a changed layout list and restarts over, briefly
+            // reporting that it stopped. Only the stored shortcut changed.
+            Q_EMIT changed();
+        }
+        return;
+    }
+    if (!m_globalSwitch.isEmpty()) {
+        setLayoutShortcut(QString());
+        m_globalSwitch.clear();
+    }
+    if (optionWithPrefix(switchPrefixes) == option) {
+        // No keys from a KGlobalAccel choice: only the shortcut went away.
+        Q_EMIT changed();
+        return;
+    }
     replaceOptions(switchPrefixes, option);
 }
 

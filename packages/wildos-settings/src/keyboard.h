@@ -144,6 +144,7 @@ private:
 
     QList<Layout> m_layouts;
     QStringList m_options;
+    QString m_globalSwitch; // Alt+Shift/Ctrl+Shift kept by KGlobalAccel instead of kxkbrc's grp:
     QString m_model;
     int m_current = 0;
     int m_numLock = 2;
