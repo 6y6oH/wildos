@@ -1742,5 +1742,9 @@
             <source>This file is a changed copy of Windows 11 with setup answers of its own, which stop Windows mode setting it up. Use the original from Microsoft.</source>
             <translation>このファイルは独自のセットアップ応答を含む、変更された Windows 11 のコピーです。そのため Windows モードで設定できません。Microsoft のオリジナルを使用してください。</translation>
         </message>
+        <message>
+            <source>The PC stopped without warning while Windows was being installed, more than once, so setup is waiting for you. Try again, or start over.</source>
+            <translation>Windows のインストール中に PC が予告なく 2 回以上停止したため、セットアップは操作を待っています。もう一度試すか、最初からやり直してください。</translation>
+        </message>
     </context>
 </TS>

@@ -1742,5 +1742,9 @@
             <source>This file is a changed copy of Windows 11 with setup answers of its own, which stop Windows mode setting it up. Use the original from Microsoft.</source>
             <translation>இந்தக் கோப்பு தனக்கென அமைவுப் பதில்களைக் கொண்ட, மாற்றப்பட்ட Windows 11 நகல்; அவை Windows பயன்முறை இதை அமைப்பதைத் தடுக்கின்றன. Microsoft-இன் அசல் கோப்பைப் பயன்படுத்தவும்.</translation>
         </message>
+        <message>
+            <source>The PC stopped without warning while Windows was being installed, more than once, so setup is waiting for you. Try again, or start over.</source>
+            <translation>Windows நிறுவப்படும்போது PC ஒன்றுக்கும் மேற்பட்ட முறை எச்சரிக்கையின்றி நின்றது, எனவே அமைவு உங்களுக்காகக் காத்திருக்கிறது. மீண்டும் முயலுங்கள், அல்லது முதலிலிருந்து தொடங்குங்கள்.</translation>
+        </message>
     </context>
 </TS>

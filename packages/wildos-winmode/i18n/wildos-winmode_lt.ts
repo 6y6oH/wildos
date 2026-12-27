@@ -1742,5 +1742,9 @@
             <source>This file is a changed copy of Windows 11 with setup answers of its own, which stop Windows mode setting it up. Use the original from Microsoft.</source>
             <translation>Šis failas yra pakeista „Windows 11“ kopija su savais sąrankos atsakymais, kurie neleidžia „Windows“ režimui jos nustatyti. Naudokite „Microsoft“ originalą.</translation>
         </message>
+        <message>
+            <source>The PC stopped without warning while Windows was being installed, more than once, so setup is waiting for you. Try again, or start over.</source>
+            <translation>Diegiant „Windows“ kompiuteris ne kartą netikėtai išsijungė, todėl sąranka laukia jūsų. Bandykite dar kartą arba pradėkite iš pradžių.</translation>
+        </message>
     </context>
 </TS>

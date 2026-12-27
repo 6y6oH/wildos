@@ -1742,5 +1742,9 @@
             <source>This file is a changed copy of Windows 11 with setup answers of its own, which stop Windows mode setting it up. Use the original from Microsoft.</source>
             <translation>هذا الملف نسخة معدّلة من Windows 11 تحتوي على إجابات إعداد خاصة بها، وهي تمنع وضع Windows من إعدادها. استخدم النسخة الأصلية من Microsoft.</translation>
         </message>
+        <message>
+            <source>The PC stopped without warning while Windows was being installed, more than once, so setup is waiting for you. Try again, or start over.</source>
+            <translation>توقف الكمبيوتر دون سابق إنذار أثناء تثبيت Windows أكثر من مرة، لذلك ينتظرك الإعداد. حاول مرة أخرى أو ابدأ من جديد.</translation>
+        </message>
     </context>
 </TS>

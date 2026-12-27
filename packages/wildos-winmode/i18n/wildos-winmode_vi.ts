@@ -1742,5 +1742,9 @@
             <source>This file is a changed copy of Windows 11 with setup answers of its own, which stop Windows mode setting it up. Use the original from Microsoft.</source>
             <translation>Tệp này là bản sao Windows 11 đã bị sửa đổi, có câu trả lời thiết lập riêng khiến Chế độ Windows không thể thiết lập. Hãy dùng bản gốc từ Microsoft.</translation>
         </message>
+        <message>
+            <source>The PC stopped without warning while Windows was being installed, more than once, so setup is waiting for you. Try again, or start over.</source>
+            <translation>PC đã dừng đột ngột hơn một lần trong khi cài đặt Windows, nên quá trình thiết lập đang chờ bạn. Hãy thử lại hoặc bắt đầu lại từ đầu.</translation>
+        </message>
     </context>
 </TS>

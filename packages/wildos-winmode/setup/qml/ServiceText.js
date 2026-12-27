@@ -44,6 +44,7 @@ const known = [
     // Problems setup stops on.
     QT_TRANSLATE_NOOP("WinmodeService", "Waiting for the internet. Setup carries on by itself as soon as you're back online."),
     QT_TRANSLATE_NOOP("WinmodeService", "Windows mode couldn't finish setting up. Try again, and if it happens twice, restart the PC first."),
+    QT_TRANSLATE_NOOP("WinmodeService", "The PC stopped without warning while Windows was being installed, more than once, so setup is waiting for you. Try again, or start over."),
     QT_TRANSLATE_NOOP("WinmodeService", "Your Windows 11 file couldn't be read. Check the drive it's on is connected, then try again."),
     QT_TRANSLATE_NOOP("WinmodeService", "The Windows download didn't match Microsoft's signature twice, so it was deleted."),
     QT_TRANSLATE_NOOP("WinmodeService", "Windows mode couldn't download the parts it runs on."),

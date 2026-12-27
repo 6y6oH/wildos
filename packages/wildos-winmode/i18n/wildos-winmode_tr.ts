@@ -1742,5 +1742,9 @@
             <source>This file is a changed copy of Windows 11 with setup answers of its own, which stop Windows mode setting it up. Use the original from Microsoft.</source>
             <translation>Bu dosya, Windows 11'in kendi kurulum yanıtlarını içeren değiştirilmiş bir kopyası ve bu yanıtlar Windows modunun onu kurmasını engelliyor. Microsoft'un özgün dosyasını kullanın.</translation>
         </message>
+        <message>
+            <source>The PC stopped without warning while Windows was being installed, more than once, so setup is waiting for you. Try again, or start over.</source>
+            <translation>Windows yüklenirken bilgisayar birden fazla kez uyarı vermeden kapandı, bu yüzden kurulum sizi bekliyor. Yeniden deneyin veya baştan başlayın.</translation>
+        </message>
     </context>
 </TS>

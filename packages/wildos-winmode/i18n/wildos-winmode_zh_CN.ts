@@ -1742,5 +1742,9 @@
             <source>This file is a changed copy of Windows 11 with setup answers of its own, which stop Windows mode setting it up. Use the original from Microsoft.</source>
             <translation>此文件是经过修改的 Windows 11 副本，自带安装应答，会妨碍 Windows 模式进行设置。请使用 Microsoft 的原版文件。</translation>
         </message>
+        <message>
+            <source>The PC stopped without warning while Windows was being installed, more than once, so setup is waiting for you. Try again, or start over.</source>
+            <translation>安装 Windows 时电脑不止一次意外停止，因此安装程序正在等待您操作。请重试，或重新开始。</translation>
+        </message>
     </context>
 </TS>

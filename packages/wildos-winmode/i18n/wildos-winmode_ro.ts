@@ -1742,5 +1742,9 @@
             <source>This file is a changed copy of Windows 11 with setup answers of its own, which stop Windows mode setting it up. Use the original from Microsoft.</source>
             <translation>Acest fișier este o copie modificată de Windows 11, cu propriile răspunsuri de instalare, care împiedică modul Windows să o configureze. Folosiți originalul de la Microsoft.</translation>
         </message>
+        <message>
+            <source>The PC stopped without warning while Windows was being installed, more than once, so setup is waiting for you. Try again, or start over.</source>
+            <translation>PC-ul s-a oprit fără avertisment de mai multe ori în timpul instalării Windows, așa că configurarea vă așteaptă. Încercați din nou sau luați-o de la capăt.</translation>
+        </message>
     </context>
 </TS>

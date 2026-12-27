@@ -547,6 +547,8 @@ class Service:
             # on its own before the save came back. Shut down, setup or not;
             # setup carries on from Windows' next start.
             log("the PC is shutting down: shutting Windows down")
+            if (self.state.get("setup") or {}).get("under_way"):
+                self.setup.save(under_way=None, crashes=None)
             self.stop_windows(PC_SHUTDOWN_BUDGET)
             return
         if self.setup.thread and self.setup.thread.is_alive():

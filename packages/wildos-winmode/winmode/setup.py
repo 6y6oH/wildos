@@ -445,6 +445,13 @@ class Redo(Exception):
 # stops and shows the problem with Try again and Start over, as it always
 # did. The person never has to press anything for the first three tries.
 RETRY_NOTICE = "Setup hit a problem and is trying that step again."
+# The PC going down without shutting down while Windows was being installed,
+# this many times at the same step, is taken as Windows' start being what
+# brings it down (a virtual machine that can't run another inside it, say).
+# Carrying on at every start then left a PC nobody could sign in to.
+CRASH_LIMIT = 2
+CRASH_TEXT = ("The PC stopped without warning while Windows was being installed, more than once, "
+              "so setup is waiting for you. Try again, or start over.")
 BACK_NOTICE = "Setup hit the same problem twice, so it's going back a step and doing that again."
 # A short wait before trying again, so a cause that clears up by itself (a
 # busy disk, libvirt restarting after an update) has time to.
@@ -975,7 +982,7 @@ class Setup:
                 self.save(iso=own, done=[d for d in self.rec.get("done") or [] if d != "windows-iso"])
             # Pressed by the person: the automatic tries start again too.
             self.save(failed=None, problem=None, paused=False, options=options, recovery=None, notice=None,
-                      **self.fresh_clocks())
+                      crashes=None, **self.fresh_clocks())
             self.launch()
             return ""
         if virsh.state(self.cfg["domain"]) != "":
@@ -1043,6 +1050,9 @@ class Setup:
     def launch(self):
         with open(MARKER, "w") as f:
             f.write(str(int(time.time())))
+        # The start of the PC this runs in; pc_shutting_down clears it, so one
+        # still here from another start means the PC went down under it.
+        self.save(under_way=boot_id())
         self.stop.clear()
         self.thread = threading.Thread(target=self.run, name="setup", daemon=True)
         self.thread.start()
@@ -1061,6 +1071,10 @@ class Setup:
 
     def resume_after_restart(self):
         if self.rec.get("running") and not (self.thread and self.thread.is_alive()):
+            if self.brought_down():
+                log("the PC keeps going down at this step; waiting for the person to try again")
+                self.fail_with(Problem("failed", CRASH_TEXT, retry=False))
+                return
             log("carrying on with the setup that was under way")
             clocks = self.fresh_clocks()
             if self.rec.get("failed"):
@@ -1070,6 +1084,22 @@ class Setup:
             if clocks:
                 self.save(**clocks)
             self.launch()
+
+    def brought_down(self):
+        """Whether the PC has now gone down CRASH_LIMIT times at this step
+        without shutting down. Counted once per start of the PC. Downloads
+        don't count: Windows isn't running yet."""
+        crashes = self.rec.get("crashes") or {}
+        was = self.rec.get("under_way")
+        stage = self.rec.get("stage")
+        if was and was != boot_id():
+            count = 0
+            if stage not in (None, "media") and not self.rec.get("failed"):
+                count = (crashes.get("count", 0) if crashes.get("stage") == stage else 0) + 1
+                log(f"the PC went down without shutting down during {stage}, {count} in a row")
+            crashes = {"stage": stage, "count": count}
+            self.save(crashes=crashes, under_way=None)
+        return crashes.get("stage") == stage and crashes.get("count", 0) >= CRASH_LIMIT
 
     def pc_shutting_down(self, budget):
         """The PC shuts down or restarts part way through setup, which
@@ -1083,6 +1113,7 @@ class Setup:
         One that can't be saved within `budget` seconds is switched off,
         which costs only the install a restart always redid."""
         deadline = time.monotonic() + budget
+        self.save(under_way=None, crashes=None)
         self.stop.set()
         self.resume_event.set()
         if self.thread and self.thread.is_alive():
@@ -1213,6 +1244,9 @@ class Setup:
         except OSError:
             inhibitor = None
         spare_capacity()
+        # On the disk before Windows starts, or a PC that goes down with it
+        # comes back with no record that setup was under way (brought_down).
+        os.sync()
         log(about_pc())
         try:
             self.work()

@@ -1742,5 +1742,9 @@
             <source>This file is a changed copy of Windows 11 with setup answers of its own, which stop Windows mode setting it up. Use the original from Microsoft.</source>
             <translation>Binagong kopya ng Windows 11 ang file na ito na may sarili nitong mga sagot sa setup, na pumipigil sa Windows mode na i-set up ito. Gamitin ang orihinal mula sa Microsoft.</translation>
         </message>
+        <message>
+            <source>The PC stopped without warning while Windows was being installed, more than once, so setup is waiting for you. Try again, or start over.</source>
+            <translation>Higit sa isang beses na biglang huminto ang PC habang ini-install ang Windows, kaya hinihintay ka ng setup. Subukan ulit, o magsimula ulit.</translation>
+        </message>
     </context>
 </TS>

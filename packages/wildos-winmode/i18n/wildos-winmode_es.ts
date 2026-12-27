@@ -1742,5 +1742,9 @@
             <source>This file is a changed copy of Windows 11 with setup answers of its own, which stop Windows mode setting it up. Use the original from Microsoft.</source>
             <translation>Este archivo es una copia modificada de Windows 11 con sus propias respuestas de instalación, que impiden que el modo Windows la configure. Usa el original de Microsoft.</translation>
         </message>
+        <message>
+            <source>The PC stopped without warning while Windows was being installed, more than once, so setup is waiting for you. Try again, or start over.</source>
+            <translation>El PC se ha detenido sin avisar más de una vez mientras se instalaba Windows, así que la configuración te está esperando. Inténtalo de nuevo o empieza desde el principio.</translation>
+        </message>
     </context>
 </TS>

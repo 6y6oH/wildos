@@ -1742,5 +1742,9 @@
             <source>This file is a changed copy of Windows 11 with setup answers of its own, which stop Windows mode setting it up. Use the original from Microsoft.</source>
             <translation>Fail ini ialah salinan Windows 11 yang diubah dengan jawapan persediaannya sendiri, yang menghalang Mod Windows daripada menyediakannya. Gunakan yang asal daripada Microsoft.</translation>
         </message>
+        <message>
+            <source>The PC stopped without warning while Windows was being installed, more than once, so setup is waiting for you. Try again, or start over.</source>
+            <translation>PC terhenti tanpa amaran lebih daripada sekali semasa Windows sedang dipasang, jadi persediaan sedang menunggu anda. Cuba lagi, atau mulakan semula.</translation>
+        </message>
     </context>
 </TS>

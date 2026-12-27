@@ -1742,5 +1742,9 @@
             <source>This file is a changed copy of Windows 11 with setup answers of its own, which stop Windows mode setting it up. Use the original from Microsoft.</source>
             <translation>এই ফাইলটি Windows 11-এর একটি পরিবর্তিত কপি, যাতে নিজস্ব সেটআপ উত্তর আছে এবং তা Windows মোডকে এটি সেট আপ করতে বাধা দেয়। Microsoft-এর আসল কপি ব্যবহার করুন।</translation>
         </message>
+        <message>
+            <source>The PC stopped without warning while Windows was being installed, more than once, so setup is waiting for you. Try again, or start over.</source>
+            <translation>Windows ইনস্টল হওয়ার সময় PC একাধিকবার কোনো সতর্কতা ছাড়াই বন্ধ হয়ে গেছে, তাই সেটআপ আপনার জন্য অপেক্ষা করছে। আবার চেষ্টা করুন, অথবা নতুন করে শুরু করুন।</translation>
+        </message>
     </context>
 </TS>

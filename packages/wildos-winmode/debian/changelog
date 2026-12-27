@@ -1,3 +1,11 @@
+wildos-winmode (0.3.83) trixie; urgency=medium
+
+  * When the PC goes down twice at the same step of installing Windows,
+    setup waits to be told to try again instead of carrying on at every
+    start, which could leave a PC that never reached the sign-in screen.
+
+ -- Wild OS Developers <dev@wildos.io>  Sun, 27 Dec 2026 06:58:09 +0000
+
 wildos-winmode (0.3.82) trixie; urgency=medium
 
   * In a virtual machine without nested virtualisation, setup says that is

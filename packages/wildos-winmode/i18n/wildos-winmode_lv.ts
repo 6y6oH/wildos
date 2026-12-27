@@ -1742,5 +1742,9 @@
             <source>This file is a changed copy of Windows 11 with setup answers of its own, which stop Windows mode setting it up. Use the original from Microsoft.</source>
             <translation>Šis fails ir mainīta Windows 11 kopija ar savām iestatīšanas atbildēm, kas neļauj Windows režīmam to iestatīt. Izmantojiet Microsoft oriģinālu.</translation>
         </message>
+        <message>
+            <source>The PC stopped without warning while Windows was being installed, more than once, so setup is waiting for you. Try again, or start over.</source>
+            <translation>Windows instalēšanas laikā dators vairāk nekā vienu reizi negaidīti apstājās, tāpēc iestatīšana gaida jūs. Mēģiniet vēlreiz vai sāciet no sākuma.</translation>
+        </message>
     </context>
 </TS>

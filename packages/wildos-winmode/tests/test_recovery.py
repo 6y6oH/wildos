@@ -476,6 +476,40 @@ class ShutdownDuringSetup(StateFolder):
         self.assertEqual(self.s.rec["fast_disk_kept"], "boot-a")
         self.assertTrue(self.s.rec["running"])
 
+    def start_of_the_pc(self, boot):
+        """The PC starts again; whether setup carried on by itself."""
+        self.boot = boot
+        launched = []
+        self.s.launch = lambda: (launched.append(boot), self.s.save(under_way=boot))
+        self.s.resume_after_restart()
+        return bool(launched)
+
+    def test_a_pc_that_keeps_going_down_waits_for_the_person(self):
+        self.s.save(stage="install", under_way="boot-a")
+        self.assertTrue(self.start_of_the_pc("boot-b"))
+        self.assertFalse(self.start_of_the_pc("boot-c"))
+        self.assertEqual(self.s.rec["failed"], setup.CRASH_TEXT)
+        # Every later start too, until Try again.
+        self.assertFalse(self.start_of_the_pc("boot-d"))
+        self.assertEqual(self.s.start({}, 1000), "")
+        self.assertIsNone(self.s.rec.get("crashes"))
+        self.assertTrue(self.start_of_the_pc("boot-e"))
+
+    def test_proper_restarts_and_downloads_never_count(self):
+        self.s.save(stage="install", under_way="boot-a")
+        for boot in ("boot-b", "boot-c", "boot-d"):
+            self.s.pc_shutting_down(50)
+            self.assertTrue(self.start_of_the_pc(boot))
+        self.s.save(stage="media")
+        for boot in ("boot-e", "boot-f", "boot-g"):
+            self.assertTrue(self.start_of_the_pc(boot))
+
+    def test_a_crash_at_another_step_starts_the_count_again(self):
+        self.s.save(stage="install", under_way="boot-a")
+        self.assertTrue(self.start_of_the_pc("boot-b"))
+        self.s.save(stage="tune")
+        self.assertTrue(self.start_of_the_pc("boot-c"))
+
     def test_after_the_restart_the_install_carries_on(self):
         self.downloads()
         self.touch(setup.DISK)

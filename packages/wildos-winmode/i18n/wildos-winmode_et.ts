@@ -1742,5 +1742,9 @@
             <source>This file is a changed copy of Windows 11 with setup answers of its own, which stop Windows mode setting it up. Use the original from Microsoft.</source>
             <translation>See fail on Windows 11 muudetud koopia, millel on oma seadistusvastused, ja need takistavad Windowsi režiimil seda seadistada. Kasuta Microsofti originaali.</translation>
         </message>
+        <message>
+            <source>The PC stopped without warning while Windows was being installed, more than once, so setup is waiting for you. Try again, or start over.</source>
+            <translation>Arvuti seiskus Windowsi installimise ajal ootamatult rohkem kui üks kord, seega ootab häälestus sind. Proovi uuesti või alusta otsast.</translation>
+        </message>
     </context>
 </TS>

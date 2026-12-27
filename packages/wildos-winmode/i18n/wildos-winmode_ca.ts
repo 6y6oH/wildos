@@ -1742,5 +1742,9 @@
             <source>This file is a changed copy of Windows 11 with setup answers of its own, which stop Windows mode setting it up. Use the original from Microsoft.</source>
             <translation>Aquest fitxer és una còpia modificada del Windows 11 amb respostes d'instal·lació pròpies, que impedeixen que el mode Windows la configuri. Fes servir l'original de Microsoft.</translation>
         </message>
+        <message>
+            <source>The PC stopped without warning while Windows was being installed, more than once, so setup is waiting for you. Try again, or start over.</source>
+            <translation>El PC s'ha aturat sense avisar més d'una vegada mentre s'instal·lava Windows, així que la configuració us espera. Torneu-ho a provar o comenceu de nou.</translation>
+        </message>
     </context>
 </TS>

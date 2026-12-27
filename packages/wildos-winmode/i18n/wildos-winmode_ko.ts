@@ -1742,5 +1742,9 @@
             <source>This file is a changed copy of Windows 11 with setup answers of its own, which stop Windows mode setting it up. Use the original from Microsoft.</source>
             <translation>이 파일은 자체 설치 응답이 들어 있는 변경된 Windows 11 사본이라 Windows 모드가 설정할 수 없습니다. Microsoft의 원본을 사용하세요.</translation>
         </message>
+        <message>
+            <source>The PC stopped without warning while Windows was being installed, more than once, so setup is waiting for you. Try again, or start over.</source>
+            <translation>Windows를 설치하는 동안 PC가 경고 없이 두 번 이상 멈춰서 설정이 기다리고 있습니다. 다시 시도하거나 처음부터 다시 시작하세요.</translation>
+        </message>
     </context>
 </TS>
