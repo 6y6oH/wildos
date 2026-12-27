@@ -1,3 +1,10 @@
+wildos-ui (0.1.104) trixie; urgency=medium
+
+  * A desktop shortcut moved to the taskbar can be removed from the desktop
+    without putting it in the Recycle Bin.
+
+ -- Wild OS Developers <dev@wildos.io>  Sun, 27 Dec 2026 16:30:00 +0000
+
 wildos-ui (0.1.103) trixie; urgency=medium
 
   * The taskbar can pin a desktop shortcut as the app itself, keeping the

@@ -223,6 +223,35 @@ private Q_SLOTS:
         QCOMPARE(system.taskbarLauncher(desktopUrl(gone)), QString());
         QCOMPARE(system.taskbarLauncher(gone), QString());
     }
+
+    // Moving a shortcut to the taskbar removes it from the desktop without
+    // sending it to the Recycle Bin; other files and other folders are left
+    // alone.
+    void removesDesktopShortcutDirectly()
+    {
+        System system;
+        const QString desktop = QStandardPaths::writableLocation(QStandardPaths::DesktopLocation);
+        QVERIFY(!desktop.isEmpty());
+        const QString shortcut = writeFile(desktop, QStringLiteral("wildos-taskbar-move.desktop"),
+                                           desktopEntry(QStringLiteral("Move")));
+        QVERIFY(!shortcut.isEmpty());
+        const QString url = desktopUrl(shortcut);
+        QVERIFY(system.removeDesktopShortcut(url));
+        QVERIFY(!QFileInfo::exists(shortcut));
+        QVERIFY(!system.removeDesktopShortcut(url));
+
+        const QString note = writeFile(desktop, QStringLiteral("wildos-taskbar-move.txt"), "not a shortcut");
+        QVERIFY(!note.isEmpty());
+        QVERIFY(!system.removeDesktopShortcut(note));
+        QVERIFY(QFileInfo::exists(note));
+        QFile::remove(note);
+
+        const QString elsewhere = writeFile(m_desktop.path(), QStringLiteral("wildos-taskbar-move.desktop"),
+                                            desktopEntry(QStringLiteral("Elsewhere")));
+        QVERIFY(!elsewhere.isEmpty());
+        QVERIFY(!system.removeDesktopShortcut(desktopUrl(elsewhere)));
+        QVERIFY(QFileInfo::exists(elsewhere));
+    }
 };
 
 QTEST_GUILESS_MAIN(TaskbarLauncherTest)

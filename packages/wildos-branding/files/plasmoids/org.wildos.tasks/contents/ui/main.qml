@@ -733,11 +733,29 @@ PlasmoidItem {
             if (!event.hasUrls) {
                 return;
             }
-            const urls = event.urls;
+            const urls = Array.from(event.urls);
             // Apps dropped on the taskbar are pinned; files dropped on an app
             // open in it.
             if (urls.every(url => backend.isApplication(url))) {
-                urls.forEach(url => tasks.addLauncher(url));
+                const fromDesktop = event.formats.indexOf("application/x-wildos-desktop") >= 0;
+                const moved = [];
+                urls.forEach(url => {
+                    const launcher = tasks.addLauncher(url);
+                    // A shortcut dragged from the desktop moves to the taskbar:
+                    // the pin keeps its own applications entry and the desktop
+                    // shortcut is removed without going to the Recycle Bin.
+                    // Pins that keep a file URL (an AppImage, or a shortcut not
+                    // yet allowed to run) leave their file where it is.
+                    if (fromDesktop && launcher.startsWith("applications:")
+                            && String(url).toLowerCase().endsWith(".desktop")) {
+                        if (UI.System.removeDesktopShortcut(String(url))) {
+                            moved.push(url);
+                        }
+                    }
+                });
+                if (moved.length > 0) {
+                    event.accept(Qt.MoveAction);
+                }
                 return;
             }
             if (hoveredItem) {
@@ -888,13 +906,16 @@ PlasmoidItem {
         return tasksModel.launcherPosition(url) !== -1;
     }
 
-    function addLauncher(url: url): void {
-        if (Plasmoid.immutability !== PlasmaCore.Types.SystemImmutable) {
-            const launcher = UI.System.taskbarLauncher(String(url));
-            if (launcher.length > 0) {
-                tasksModel.requestAddLauncher(launcher);
-            }
+    function addLauncher(url: url): string {
+        if (Plasmoid.immutability === PlasmaCore.Types.SystemImmutable) {
+            return "";
         }
+        const launcher = UI.System.taskbarLauncher(String(url));
+        if (launcher.length === 0) {
+            return "";
+        }
+        tasksModel.requestAddLauncher(launcher);
+        return launcher;
     }
 
     function removeLauncher(url: url): void {

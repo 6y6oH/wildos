@@ -91,4 +91,8 @@ public:
     // way. Other URLs are returned unchanged, as is a shortcut nobody has
     // allowed to run. Without keep nothing is copied, for looking only.
     Q_INVOKABLE QString taskbarLauncher(const QString &target, bool keep = true) const;
+    // Removes a .desktop shortcut from the desktop folder without putting
+    // it in the Recycle Bin, for one just moved to the taskbar. False for
+    // anything else or when the file cannot be removed.
+    Q_INVOKABLE bool removeDesktopShortcut(const QString &target) const;
 };

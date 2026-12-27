@@ -579,3 +579,25 @@ QString System::taskbarLauncher(const QString &target, bool keep) const
     }
     return {};
 }
+
+bool System::removeDesktopShortcut(const QString &target) const
+{
+    const QString path = QDir::cleanPath(localPath(target));
+    if (!path.startsWith(QLatin1Char('/')) || !path.endsWith(desktopSuffix)) {
+        return false;
+    }
+    const QString desktop = QStandardPaths::writableLocation(QStandardPaths::DesktopLocation);
+    if (desktop.isEmpty()) {
+        return false;
+    }
+    const QFileInfo info(path);
+    if (!info.isFile() && !info.isSymLink()) {
+        return false;
+    }
+    const QString parent = QDir(info.absolutePath()).canonicalPath();
+    const QString desktopDir = QDir(desktop).canonicalPath();
+    if (parent.isEmpty() || desktopDir.isEmpty() || parent != desktopDir) {
+        return false;
+    }
+    return QFile::remove(info.absoluteFilePath());
+}

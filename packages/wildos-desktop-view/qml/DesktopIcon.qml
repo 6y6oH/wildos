@@ -42,6 +42,10 @@ Item {
     // never reaches the icon below.
     height: Math.min(column.implicitHeight + 16, view.cellHeight - 2)
     z: selected || renaming ? 2 : hover.containsMouse ? 1 : 0
+    // While dragged, the original tile disappears so only the dragged image
+    // shows; it returns at the new place, or the old one if the drag is
+    // cancelled, when the drag ends.
+    opacity: view.dragging && selected ? 0 : 1
 
     Accessible.role: Accessible.ListItem
     Accessible.name: name
