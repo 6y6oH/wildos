@@ -21,3 +21,8 @@ usr/lib/systemd/system/wildos-memory-mode.path usr/lib/systemd/system/paths.targ
 # version to leave behind.
 usr/lib/systemd/system/wildos-fstab-cifs.service usr/lib/systemd/system/sysinit.target.wants/wildos-fstab-cifs.service
 usr/lib/systemd/system/wildos-fstab-cifs.path usr/lib/systemd/system/paths.target.wants/wildos-fstab-cifs.path
+
+# The pc symbols in /etc/xkb/symbols/pc include the system file under this
+# name and adjust Left Alt there, so options such as lv3:lalt_switch keep
+# working; /etc/xkb comes before /usr/share/X11/xkb in libxkbcommon's path.
+usr/share/X11/xkb/symbols/pc etc/xkb/symbols/wildos_pc
