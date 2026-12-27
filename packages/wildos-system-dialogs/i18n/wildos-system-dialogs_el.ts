@@ -393,6 +393,113 @@
         </message>
     </context>
     <context>
+        <name>FirstSetupCard</name>
+        <message>
+            <source>Your setup is finished</source>
+            <translation>Η ρύθμισή σας ολοκληρώθηκε</translation>
+        </message>
+        <message>
+            <source>Finishing your setup</source>
+            <translation>Ολοκλήρωση της ρύθμισής σας</translation>
+        </message>
+        <message>
+            <source>Browser</source>
+            <translation>Πρόγραμμα περιήγησης</translation>
+        </message>
+        <message>
+            <source>Steam and 32-bit support</source>
+            <translation>Steam και υποστήριξη 32 bit</translation>
+        </message>
+        <message>
+            <source>Heroic, for Epic Games and GOG</source>
+            <translation>Heroic, για Epic Games και GOG</translation>
+        </message>
+        <message>
+            <source>Anti-cheat</source>
+            <translation>Anti-cheat</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Προγράμματα Windows</translation>
+        </message>
+        <message>
+            <source>Didn't finish</source>
+            <translation>Δεν ολοκληρώθηκε</translation>
+        </message>
+        <message>
+            <source>Needs one restart</source>
+            <translation>Απαιτείται επανεκκίνηση</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>Έτοιμο</translation>
+        </message>
+        <message>
+            <source>About %1 min</source>
+            <translation>Περίπου %1 λεπ.</translation>
+        </message>
+        <message>
+            <source>Waiting</source>
+            <translation>Σε αναμονή</translation>
+        </message>
+        <message>
+            <source>Try again, or get it from the Store.</source>
+            <translation>Δοκιμάστε ξανά ή κατεβάστε το από το Store.</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Windows apps.</source>
+            <translation>Δοκιμάστε ξανά ή κάντε τη ρύθμιση στις «Ρυθμίσεις», «Εφαρμογές Windows».</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Gaming.</source>
+            <translation>Δοκιμάστε ξανά ή κάντε τη ρύθμιση στις «Ρυθμίσεις», «Παιχνίδια».</translation>
+        </message>
+        <message>
+            <source>Set it up in Settings, Windows apps.</source>
+            <translation>Κάντε τη ρύθμιση στις «Ρυθμίσεις», «Εφαρμογές Windows».</translation>
+        </message>
+        <message>
+            <source>Some games also need Secure Boot, in Settings, Gaming.</source>
+            <translation>Ορισμένα παιχνίδια χρειάζονται και την Ασφαλή εκκίνηση (Secure Boot), στις «Ρυθμίσεις», «Παιχνίδια».</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Απόκρυψη</translation>
+        </message>
+        <message>
+            <source>Anti-cheat starts working after a restart. Open apps are asked to save first.</source>
+            <translation>Το anti-cheat αρχίζει να λειτουργεί μετά από επανεκκίνηση. Οι ανοιχτές εφαρμογές θα σας ζητήσουν πρώτα να αποθηκεύσετε.</translation>
+        </message>
+        <message>
+            <source>Everything you chose when installing is ready.</source>
+            <translation>Όλα όσα επιλέξατε κατά την εγκατάσταση είναι έτοιμα.</translation>
+        </message>
+        <message>
+            <source>You can use the PC while this runs.</source>
+            <translation>Μπορείτε να χρησιμοποιείτε τον υπολογιστή στο μεταξύ.</translation>
+        </message>
+        <message>
+            <source>Waiting for the internet. You can use the PC while this runs.</source>
+            <translation>Αναμονή για το Internet. Μπορείτε να χρησιμοποιείτε τον υπολογιστή στο μεταξύ.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Αργότερα</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Κλείσιμο</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Επανεκκίνηση τώρα</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Δοκιμάστε ξανά</translation>
+        </message>
+    </context>
+    <context>
         <name>GameReadyCard</name>
         <message>
             <source>Restart to finish</source>

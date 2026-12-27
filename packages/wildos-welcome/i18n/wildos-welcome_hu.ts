@@ -521,6 +521,26 @@
             <source>Continue</source>
             <translation>Folytatás</translation>
         </message>
+        <message>
+            <source>Taskbar style</source>
+            <translation>Tálca stílusa</translation>
+        </message>
+        <message>
+            <source>Docked</source>
+            <translation>Rögzített</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen, like Windows</source>
+            <translation>A képernyő szélén, mint a Windowsban</translation>
+        </message>
+        <message>
+            <source>Floating</source>
+            <translation>Lebegő</translation>
+        </message>
+        <message>
+            <source>Rounded panels just above the edge</source>
+            <translation>Lekerekített panelek közvetlenül a képernyő széle felett</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

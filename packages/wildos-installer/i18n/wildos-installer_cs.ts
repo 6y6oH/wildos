@@ -691,6 +691,62 @@ The installer will quit and all changes will be lost.</source>
             <source>Got it</source>
             <translation>Rozumím</translation>
         </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Vaše nastavení</translation>
+        </message>
+        <message>
+            <source>A few questions about how you will use this PC. Each yes adds a screen with the details. Anything you skip can be set up later in Settings.</source>
+            <translation>Několik otázek k tomu, jak budete tento počítač používat. Každé ano přidá obrazovku s podrobnostmi. Cokoli přeskočíte, můžete nastavit později v Nastavení.</translation>
+        </message>
+        <message>
+            <source>Turning on virtualisation</source>
+            <translation>Zapnutí virtualizace</translation>
+        </message>
+        <message>
+            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
+            <translation>Programy pro Windows běží v kopii Windows, která potřebuje virtualizaci procesoru. Je to nastavení ve firmwaru počítače, tedy v nabídce, která je k dispozici dřív, než se cokoli spustí. Jejím zapnutím se nic jiného nezmění.</translation>
+        </message>
+        <message>
+            <source>What it is called</source>
+            <translation>Jak se jmenuje</translation>
+        </message>
+        <message>
+            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
+            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V nebo SVM Mode. Obvykle je v části Advanced, CPU Configuration nebo Security.</translation>
+        </message>
+        <message>
+            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
+            <translation>Restartujte počítač. Při spouštění stiskněte klávesu, kterou počítač ukáže pro Setup nebo BIOS: často F2, Delete, F10 nebo Esc.</translation>
+        </message>
+        <message>
+            <source>Find the virtualisation setting and set it to Enabled.</source>
+            <translation>Najděte nastavení virtualizace a přepněte ho na Enabled.</translation>
+        </message>
+        <message>
+            <source>Save and exit, usually with F10, and start this installer again.</source>
+            <translation>Uložte změny a odejděte, obvykle klávesou F10, a znovu spusťte tento instalační program.</translation>
+        </message>
+        <message>
+            <source>Starting the installer in UEFI mode</source>
+            <translation>Spuštění instalačního programu v režimu UEFI</translation>
+        </message>
+        <message>
+            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
+            <translation>Tento instalační program byl spuštěn postaru, v režimu legacy BIOS. Wild OS se tak nainstaluje bez problémů, ale hry s anti-cheatem potřebují počítač spuštěný moderním způsobem, přes UEFI, se zapnutým Secure Boot.</translation>
+        </message>
+        <message>
+            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
+            <translation>Restartujte počítač s připojeným USB diskem. Při spouštění stiskněte klávesu pro spouštěcí nabídku: často F12, F11, F8 nebo Esc.</translation>
+        </message>
+        <message>
+            <source>Pick the USB stick's entry that starts with UEFI.</source>
+            <translation>Vyberte položku USB disku, která začíná na UEFI.</translation>
+        </message>
+        <message>
+            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
+            <translation>Pokud tam žádná položka UEFI není, otevřete nastavení firmwaru (často F2 nebo Delete), vypněte CSM nebo podporu Legacy, uložte změny a zkuste to znovu.</translation>
+        </message>
     </context>
     <context>
         <name>Installer</name>
@@ -1000,6 +1056,26 @@ Příkaz neposkytl žádný výstup.</translation>
             <source>Close the installer</source>
             <translation>Zavřít instalační program</translation>
         </message>
+        <message>
+            <source>Accept Microsoft's licence terms to set Windows up straight after install.</source>
+            <translation>Pokud chcete Windows nastavit hned po instalaci, přijměte licenční podmínky společnosti Microsoft.</translation>
+        </message>
+        <message>
+            <source>Later, this is under Settings, Windows apps.</source>
+            <translation>Později to najdete v Nastavení, v části Aplikace pro Windows.</translation>
+        </message>
+        <message>
+            <source>Later, this is under Settings, Gaming.</source>
+            <translation>Později to najdete v Nastavení, v části Hry.</translation>
+        </message>
+        <message>
+            <source>Later, these are in the Store, under Wild OS.</source>
+            <translation>Později je najdete ve Store, v části Wild OS.</translation>
+        </message>
+        <message>
+            <source>Anything you skip can be set up later in Settings.</source>
+            <translation>Cokoli přeskočíte, můžete nastavit později v Nastavení.</translation>
+        </message>
     </context>
     <context>
         <name>calamares-sidebar</name>
@@ -1046,6 +1122,22 @@ Příkaz neposkytl žádný výstup.</translation>
         <message>
             <source>Close the installer</source>
             <translation>Zavřít instalační program</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Vaše nastavení</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Programy pro Windows</translation>
+        </message>
+        <message>
+            <source>Games</source>
+            <translation>Hry</translation>
+        </message>
+        <message>
+            <source>Apps</source>
+            <translation>Aplikace</translation>
         </message>
     </context>
     <context>
@@ -1552,6 +1644,309 @@ Příkaz neposkytl žádný výstup.</translation>
         </message>
     </context>
     <context>
+        <name>setup</name>
+        <message>
+            <source>Write</source>
+            <translation>Write</translation>
+        </message>
+        <message>
+            <source>Tables</source>
+            <translation>Tables</translation>
+        </message>
+        <message>
+            <source>Slides</source>
+            <translation>Slides</translation>
+        </message>
+        <message>
+            <source>Mail and Calendar</source>
+            <translation>Pošta a Kalendář</translation>
+        </message>
+        <message>
+            <source>Notes</source>
+            <translation>Poznámky</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Vaše nastavení</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Programy pro Windows</translation>
+        </message>
+        <message>
+            <source>Games</source>
+            <translation>Hry</translation>
+        </message>
+        <message>
+            <source>Apps</source>
+            <translation>Aplikace</translation>
+        </message>
+        <message>
+            <source>A few questions. Any answer can be changed later in Settings.</source>
+            <translation>Několik otázek. Každou odpověď můžete později změnit v Nastavení.</translation>
+        </message>
+        <message>
+            <source>A real copy of Windows runs out of sight. Its programs appear in Start like any other app.</source>
+            <translation>Skutečná kopie Windows běží skrytě na pozadí. Její programy se objeví v nabídce Start jako každá jiná aplikace.</translation>
+        </message>
+        <message>
+            <source>Pick where your games come from. Wild OS installs those and turns on what they need.</source>
+            <translation>Vyberte, odkud máte své hry. Wild OS tyto obchody nainstaluje a zapne to, co potřebují.</translation>
+        </message>
+        <message>
+            <source>Untick anything you don't want. It all stays in the Store.</source>
+            <translation>Zrušte zaškrtnutí u všeho, co nechcete. Všechno zůstane ve Store.</translation>
+        </message>
+        <message>
+            <source>Do you want to run Windows programs?</source>
+            <translation>Chcete spouštět programy pro Windows?</translation>
+        </message>
+        <message>
+            <source>Microsoft Office and other Windows programs open beside your other apps, using a real copy of Windows kept in the background.</source>
+            <translation>Microsoft Office a další programy pro Windows se otevírají vedle ostatních aplikací díky skutečné kopii Windows, která běží na pozadí.</translation>
+        </message>
+        <message>
+            <source>This PC has %1 GB of memory and this needs 8 GB, so it can't be turned on here.</source>
+            <translation>Tento počítač má %1 GB paměti a je potřeba 8 GB, takže to tady zapnout nejde.</translation>
+        </message>
+        <message>
+            <source>Takes about 45 GB of disk, 8 GB of memory and a Windows 11 Pro licence.</source>
+            <translation>Vyžaduje asi 45 GB místa na disku, 8 GB paměti a licenci Windows 11 Pro.</translation>
+        </message>
+        <message>
+            <source>Do you want to play games?</source>
+            <translation>Chcete hrát hry?</translation>
+        </message>
+        <message>
+            <source>Sets this PC up for Steam. Most Windows games run here without Windows.</source>
+            <translation>Připraví tento počítač na Steam. Většina her pro Windows tu běží bez Windows.</translation>
+        </message>
+        <message>
+            <source>Takes a few minutes after install, plus disk space for the games.</source>
+            <translation>Po instalaci zabere pár minut a hry potřebují místo na disku.</translation>
+        </message>
+        <message>
+            <source>Do you want the Wild OS apps?</source>
+            <translation>Chcete aplikace Wild OS?</translation>
+        </message>
+        <message>
+            <source>Wild OS comes with its own office apps: Write for documents, Tables for spreadsheets and Slides for presentations, plus Mail, Calendar and Notes. Music, Videos, PDF and Capture come either way.</source>
+            <translation>Wild OS má vlastní kancelářské aplikace: Write na dokumenty, Tables na tabulky a Slides na prezentace, a k tomu Poštu, Kalendář a Poznámky. Hudba, Videa, PDF a Capture jsou součástí vždy.</translation>
+        </message>
+        <message>
+            <source>Yes, all of them</source>
+            <translation>Ano, všechny</translation>
+        </message>
+        <message>
+            <source>Let me choose</source>
+            <translation>Chci si vybrat</translation>
+        </message>
+        <message>
+            <source>No, keep it bare</source>
+            <translation>Ne, jen to nejnutnější</translation>
+        </message>
+        <message>
+            <source>Which browser do you want?</source>
+            <translation>Který prohlížeč chcete?</translation>
+        </message>
+        <message>
+            <source>Brave is built in and blocks adverts and trackers. Any other is installed when you first sign in and becomes your default.</source>
+            <translation>Brave je součástí systému a blokuje reklamy a sledovací prvky. Jakýkoli jiný se nainstaluje při prvním přihlášení a stane se výchozím.</translation>
+        </message>
+        <message>
+            <source>How should Wild OS run?</source>
+            <translation>Jak má Wild OS běžet?</translation>
+        </message>
+        <message>
+            <source>Full experience</source>
+            <translation>Plný zážitek</translation>
+        </message>
+        <message>
+            <source>Glass, animations and widgets, tuned for speed. Best with 8 GB of memory or more.</source>
+            <translation>Sklo, animace a widgety, vyladěné na rychlost. Nejlepší s 8 GB paměti nebo více.</translation>
+        </message>
+        <message>
+            <source>Light on memory</source>
+            <translation>Úspora paměti</translation>
+        </message>
+        <message>
+            <source>Less running in the background, and memory compressed when idle. Best on older PCs.</source>
+            <translation>Méně procesů na pozadí a komprese nevyužívané paměti. Nejlepší pro starší počítače.</translation>
+        </message>
+        <message>
+            <source>Can this PC do it?</source>
+            <translation>Zvládne to tento počítač?</translation>
+        </message>
+        <message>
+            <source>Memory</source>
+            <translation>Paměť</translation>
+        </message>
+        <message>
+            <source>%1 GB in this PC. It needs 8 GB.</source>
+            <translation>Tento počítač má %1 GB. Je potřeba 8 GB.</translation>
+        </message>
+        <message>
+            <source>Virtualisation</source>
+            <translation>Virtualizace</translation>
+        </message>
+        <message>
+            <source>Switched on.</source>
+            <translation>Zapnutá.</translation>
+        </message>
+        <message>
+            <source>Switched off in this PC's firmware. It has to be on first, and takes a minute.</source>
+            <translation>Vypnutá ve firmwaru tohoto počítače. Nejdřív ji musíte zapnout, zabere to minutku.</translation>
+        </message>
+        <message>
+            <source>Show me how</source>
+            <translation>Ukázat, jak na to</translation>
+        </message>
+        <message>
+            <source>Windows licence</source>
+            <translation>Licence Windows</translation>
+        </message>
+        <message>
+            <source>This PC came with Windows 11 Pro, so its own licence is used. Nothing to buy.</source>
+            <translation>Tento počítač byl dodán s Windows 11 Pro, takže se použije jeho vlastní licence. Nic nemusíte kupovat.</translation>
+        </message>
+        <message>
+            <source>This PC came with Windows Home. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>Tento počítač byl dodán s Windows Home. Během nastavení budete požádáni o klíč Windows 11 Pro.</translation>
+        </message>
+        <message>
+            <source>This PC came with a Windows licence, so it is used. If it is for Windows Home, you will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>Tento počítač byl dodán s licencí Windows, takže se použije. Pokud je pro Windows Home, budete během nastavení požádáni o klíč Windows 11 Pro.</translation>
+        </message>
+        <message>
+            <source>No Windows licence was found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>V tomto počítači se nenašla žádná licence Windows. Během nastavení budete požádáni o klíč Windows 11 Pro.</translation>
+        </message>
+        <message>
+            <source>Disk space</source>
+            <translation>Místo na disku</translation>
+        </message>
+        <message>
+            <source>About 45 GB, so give Wild OS at least 85 GB when you choose where to install.</source>
+            <translation>Asi 45 GB, takže při výběru místa instalace dejte systému Wild OS aspoň 85 GB.</translation>
+        </message>
+        <message>
+            <source>Your choices</source>
+            <translation>Vaše volby</translation>
+        </message>
+        <message>
+            <source>Memory Windows may use</source>
+            <translation>Paměť, kterou smí Windows použít</translation>
+        </message>
+        <message>
+            <source>Only while a Windows program is open</source>
+            <translation>Jen když je otevřený program pro Windows</translation>
+        </message>
+        <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>When to set it up</source>
+            <translation>Kdy to nastavit</translation>
+        </message>
+        <message>
+            <source>About 35 minutes in the background. You can use the PC meanwhile</source>
+            <translation>Asi 35 minut na pozadí. Počítač můžete mezitím používat</translation>
+        </message>
+        <message>
+            <source>Straight after install</source>
+            <translation>Hned po instalaci</translation>
+        </message>
+        <message>
+            <source>I'll start it later</source>
+            <translation>Spustím to později</translation>
+        </message>
+        <message>
+            <source>I accept Microsoft's licence terms for Windows 11</source>
+            <translation>Přijímám licenční podmínky společnosti Microsoft pro Windows 11</translation>
+        </message>
+        <message>
+            <source>I accept Microsoft's licence terms for %1</source>
+            <translation>Přijímám licenční podmínky společnosti Microsoft pro %1</translation>
+        </message>
+        <message>
+            <source>Where do you get your games?</source>
+            <translation>Odkud máte své hry?</translation>
+        </message>
+        <message>
+            <source>Steam</source>
+            <translation>Steam</translation>
+        </message>
+        <message>
+            <source>The biggest store. Most Windows games on it run here as they are.</source>
+            <translation>Největší obchod. Většina jeho her pro Windows tu běží bez jakýchkoli úprav.</translation>
+        </message>
+        <message>
+            <source>Epic Games and GOG</source>
+            <translation>Epic Games a GOG</translation>
+        </message>
+        <message>
+            <source>Both in one place, through the Heroic app.</source>
+            <translation>Obojí na jednom místě, v aplikaci Heroic.</translation>
+        </message>
+        <message>
+            <source>Do you play online games with anti-cheat?</source>
+            <translation>Hrajete online hry s anti-cheatem?</translation>
+        </message>
+        <message>
+            <source>Some multiplayer games only start on a PC that can prove it hasn't been tampered with. Saying yes gets this PC ready for them.</source>
+            <translation>Některé hry pro více hráčů se spustí jen na počítači, který umí doložit, že s ním nikdo nemanipuloval. Když zvolíte ano, tento počítač se na ně připraví.</translation>
+        </message>
+        <message>
+            <source>Started the modern way</source>
+            <translation>Spuštěno moderním způsobem</translation>
+        </message>
+        <message>
+            <source>Started the old way</source>
+            <translation>Spuštěno postaru</translation>
+        </message>
+        <message>
+            <source>This installer was started in UEFI mode.</source>
+            <translation>Tento instalační program byl spuštěn v režimu UEFI.</translation>
+        </message>
+        <message>
+            <source>This installer was started in legacy mode, where anti-cheat can never work. Restart it in UEFI mode first.</source>
+            <translation>Tento instalační program byl spuštěn v režimu legacy, ve kterém anti-cheat nikdy nemůže fungovat. Nejdřív ho restartujte v režimu UEFI.</translation>
+        </message>
+        <message>
+            <source>Secure Boot</source>
+            <translation>Zabezpečené spuštění</translation>
+        </message>
+        <message>
+            <source>Switched off. Wild OS walks you through turning it on after the install.</source>
+            <translation>Vypnuto. Zapnutím vás Wild OS provede po instalaci.</translation>
+        </message>
+        <message>
+            <source>Security chip</source>
+            <translation>Bezpečnostní čip</translation>
+        </message>
+        <message>
+            <source>This PC has a TPM 2.0 chip.</source>
+            <translation>Tento počítač má čip TPM 2.0.</translation>
+        </message>
+        <message>
+            <source>These games need a TPM 2.0 chip and this PC doesn't have one.</source>
+            <translation>Tyto hry potřebují čip TPM 2.0 a tento počítač ho nemá.</translation>
+        </message>
+        <message>
+            <source>Turned on for you: 32-bit support, which Steam and many games need.</source>
+            <translation>Zapnuto za vás: podpora 32bitových aplikací, kterou potřebuje Steam a mnoho her.</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Ne</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Ano</translation>
+        </message>
+    </context>
+    <context>
         <name>show</name>
         <message>
             <source>Prepare disk</source>
@@ -1828,6 +2223,62 @@ Příkaz neposkytl žádný výstup.</translation>
         <message>
             <source>Takes about 10 minutes. Keep the computer plugged in; you can keep using this trial while it installs.</source>
             <translation>Trvá asi 10 minut. Nechte počítač připojený k napájení; během instalace můžete tuto zkušební verzi dál používat.</translation>
+        </message>
+        <message>
+            <source>Steam</source>
+            <translation>Steam</translation>
+        </message>
+        <message>
+            <source>Heroic</source>
+            <translation>Heroic</translation>
+        </message>
+        <message>
+            <source>Anti-cheat</source>
+            <translation>Anti-cheat</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Programy pro Windows</translation>
+        </message>
+        <message>
+            <source>%1 and Music, Videos, PDF and Capture, without the office apps</source>
+            <translation>%1 a Hudba, Videa, PDF a Capture, bez kancelářských aplikací</translation>
+        </message>
+        <message>
+            <source>%1 and %2 of the 5 office apps</source>
+            <translation>%1 a kancelářské aplikace (%2 z 5)</translation>
+        </message>
+        <message>
+            <source>%1 and all the Wild OS apps</source>
+            <translation>%1 a všechny aplikace Wild OS</translation>
+        </message>
+        <message>
+            <source>Comes with</source>
+            <translation>Obsahuje</translation>
+        </message>
+        <message>
+            <source>Runs</source>
+            <translation>Režim</translation>
+        </message>
+        <message>
+            <source>Light on memory</source>
+            <translation>Úspora paměti</translation>
+        </message>
+        <message>
+            <source>Full experience</source>
+            <translation>Plný zážitek</translation>
+        </message>
+        <message>
+            <source>After you sign in</source>
+            <translation>Po přihlášení</translation>
+        </message>
+        <message>
+            <source>%1, set up in the background</source>
+            <translation>%1, nastaví se na pozadí</translation>
+        </message>
+        <message>
+            <source>Nothing more to set up</source>
+            <translation>Nic dalšího není potřeba nastavit</translation>
         </message>
     </context>
     <context>

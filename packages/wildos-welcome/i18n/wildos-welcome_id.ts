@@ -521,6 +521,26 @@
             <source>Continue</source>
             <translation>Lanjutkan</translation>
         </message>
+        <message>
+            <source>Taskbar style</source>
+            <translation>Gaya bilah tugas</translation>
+        </message>
+        <message>
+            <source>Docked</source>
+            <translation>Menempel</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen, like Windows</source>
+            <translation>Di sepanjang tepi layar, seperti Windows</translation>
+        </message>
+        <message>
+            <source>Floating</source>
+            <translation>Mengambang</translation>
+        </message>
+        <message>
+            <source>Rounded panels just above the edge</source>
+            <translation>Panel bersudut bulat sedikit di atas tepi layar</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

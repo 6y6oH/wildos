@@ -521,6 +521,26 @@
             <source>Continue</source>
             <translation>Jätka</translation>
         </message>
+        <message>
+            <source>Taskbar style</source>
+            <translation>Tegumiriba stiil</translation>
+        </message>
+        <message>
+            <source>Docked</source>
+            <translation>Kinnitatud</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen, like Windows</source>
+            <translation>Ekraani servas, nagu Windowsis</translation>
+        </message>
+        <message>
+            <source>Floating</source>
+            <translation>Hõljuv</translation>
+        </message>
+        <message>
+            <source>Rounded panels just above the edge</source>
+            <translation>Ümarad paneelid veidi serva kohal</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

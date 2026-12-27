@@ -690,6 +690,62 @@ The installer will quit and all changes will be lost.</source>
             <source>Got it</source>
             <translation>Entesos</translation>
         </message>
+        <message>
+            <source>Your setup</source>
+            <translation>La teva configuració</translation>
+        </message>
+        <message>
+            <source>A few questions about how you will use this PC. Each yes adds a screen with the details. Anything you skip can be set up later in Settings.</source>
+            <translation>Unes quantes preguntes sobre com faràs servir aquest PC. Cada sí afegeix una pantalla amb els detalls. Tot el que ometis es pot configurar més tard a Configuració.</translation>
+        </message>
+        <message>
+            <source>Turning on virtualisation</source>
+            <translation>Activar la virtualització</translation>
+        </message>
+        <message>
+            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
+            <translation>Els programes del Windows s'executen en una còpia del Windows que necessita la virtualització del processador. És una opció del microprogramari del PC, el menú que mostra abans que s'iniciï res. Activar-la no canvia res més.</translation>
+        </message>
+        <message>
+            <source>What it is called</source>
+            <translation>Com es diu</translation>
+        </message>
+        <message>
+            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
+            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V o SVM Mode. Sol ser a Advanced, CPU Configuration o Security.</translation>
+        </message>
+        <message>
+            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
+            <translation>Reinicia l'ordinador. Mentre s'inicia, prem la tecla que indiqui per a Setup o BIOS: sovint F2, Supr, F10 o Esc.</translation>
+        </message>
+        <message>
+            <source>Find the virtualisation setting and set it to Enabled.</source>
+            <translation>Busca l'opció de virtualització i posa-la a Enabled.</translation>
+        </message>
+        <message>
+            <source>Save and exit, usually with F10, and start this installer again.</source>
+            <translation>Desa i surt, normalment amb F10, i torna a iniciar aquest instal·lador.</translation>
+        </message>
+        <message>
+            <source>Starting the installer in UEFI mode</source>
+            <translation>Iniciar l'instal·lador en mode UEFI</translation>
+        </message>
+        <message>
+            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
+            <translation>Aquest instal·lador s'ha iniciat a l'antiga, en mode BIOS heretat. Wild OS s'instal·la bé així, però els jocs amb antitrampes necessiten un PC iniciat de la manera moderna, en UEFI, amb l'arrencada segura (Secure Boot).</translation>
+        </message>
+        <message>
+            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
+            <translation>Reinicia l'ordinador amb la memòria USB connectada. Mentre s'inicia, prem la tecla del menú d'arrencada: sovint F12, F11, F8 o Esc.</translation>
+        </message>
+        <message>
+            <source>Pick the USB stick's entry that starts with UEFI.</source>
+            <translation>Tria l'entrada de la memòria USB que comença per UEFI.</translation>
+        </message>
+        <message>
+            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
+            <translation>Si no hi ha cap entrada UEFI, obre la configuració del microprogramari (sovint amb F2 o Supr), desactiva CSM o Legacy support, desa i torna-ho a provar.</translation>
+        </message>
     </context>
     <context>
         <name>Installer</name>
@@ -999,6 +1055,26 @@ No hi ha hagut sortida de l'ordre.</translation>
             <source>Close the installer</source>
             <translation>Tanca l'instal·lador</translation>
         </message>
+        <message>
+            <source>Accept Microsoft's licence terms to set Windows up straight after install.</source>
+            <translation>Accepta les condicions de llicència de Microsoft per configurar el Windows just després de la instal·lació.</translation>
+        </message>
+        <message>
+            <source>Later, this is under Settings, Windows apps.</source>
+            <translation>Més endavant ho trobaràs a Configuració, Aplicacions del Windows.</translation>
+        </message>
+        <message>
+            <source>Later, this is under Settings, Gaming.</source>
+            <translation>Més endavant ho trobaràs a Configuració, Jocs.</translation>
+        </message>
+        <message>
+            <source>Later, these are in the Store, under Wild OS.</source>
+            <translation>Més endavant les trobaràs a la Store, a Wild OS.</translation>
+        </message>
+        <message>
+            <source>Anything you skip can be set up later in Settings.</source>
+            <translation>Tot el que ometis es pot configurar més tard a Configuració.</translation>
+        </message>
     </context>
     <context>
         <name>calamares-sidebar</name>
@@ -1045,6 +1121,22 @@ No hi ha hagut sortida de l'ordre.</translation>
         <message>
             <source>Close the installer</source>
             <translation>Tanca l'instal·lador</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>La teva configuració</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Programes del Windows</translation>
+        </message>
+        <message>
+            <source>Games</source>
+            <translation>Jocs</translation>
+        </message>
+        <message>
+            <source>Apps</source>
+            <translation>Aplicacions</translation>
         </message>
     </context>
     <context>
@@ -1551,6 +1643,309 @@ No hi ha hagut sortida de l'ordre.</translation>
         </message>
     </context>
     <context>
+        <name>setup</name>
+        <message>
+            <source>Write</source>
+            <translation>Write</translation>
+        </message>
+        <message>
+            <source>Tables</source>
+            <translation>Tables</translation>
+        </message>
+        <message>
+            <source>Slides</source>
+            <translation>Slides</translation>
+        </message>
+        <message>
+            <source>Mail and Calendar</source>
+            <translation>Correu i Calendari</translation>
+        </message>
+        <message>
+            <source>Notes</source>
+            <translation>Notes</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>La teva configuració</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Programes del Windows</translation>
+        </message>
+        <message>
+            <source>Games</source>
+            <translation>Jocs</translation>
+        </message>
+        <message>
+            <source>Apps</source>
+            <translation>Aplicacions</translation>
+        </message>
+        <message>
+            <source>A few questions. Any answer can be changed later in Settings.</source>
+            <translation>Unes quantes preguntes. Pots canviar qualsevol resposta més tard a Configuració.</translation>
+        </message>
+        <message>
+            <source>A real copy of Windows runs out of sight. Its programs appear in Start like any other app.</source>
+            <translation>Una còpia real del Windows s'executa sense que la vegis. Els seus programes apareixen a Inici com qualsevol altra aplicació.</translation>
+        </message>
+        <message>
+            <source>Pick where your games come from. Wild OS installs those and turns on what they need.</source>
+            <translation>Tria d'on venen els teus jocs. Wild OS instal·la el que triïs i activa el que calgui.</translation>
+        </message>
+        <message>
+            <source>Untick anything you don't want. It all stays in the Store.</source>
+            <translation>Desmarca el que no vulguis. Tot continua disponible a la Store.</translation>
+        </message>
+        <message>
+            <source>Do you want to run Windows programs?</source>
+            <translation>Vols fer servir programes del Windows?</translation>
+        </message>
+        <message>
+            <source>Microsoft Office and other Windows programs open beside your other apps, using a real copy of Windows kept in the background.</source>
+            <translation>El Microsoft Office i altres programes del Windows s'obren al costat de les altres aplicacions, amb una còpia real del Windows que es manté en segon pla.</translation>
+        </message>
+        <message>
+            <source>This PC has %1 GB of memory and this needs 8 GB, so it can't be turned on here.</source>
+            <translation>Aquest PC té %1 GB de memòria i en calen 8 GB, així que aquí no es pot activar.</translation>
+        </message>
+        <message>
+            <source>Takes about 45 GB of disk, 8 GB of memory and a Windows 11 Pro licence.</source>
+            <translation>Necessita uns 45 GB de disc, 8 GB de memòria i una llicència del Windows 11 Pro.</translation>
+        </message>
+        <message>
+            <source>Do you want to play games?</source>
+            <translation>Vols jugar a videojocs?</translation>
+        </message>
+        <message>
+            <source>Sets this PC up for Steam. Most Windows games run here without Windows.</source>
+            <translation>Prepara aquest PC per a Steam. La majoria dels jocs del Windows funcionen aquí sense el Windows.</translation>
+        </message>
+        <message>
+            <source>Takes a few minutes after install, plus disk space for the games.</source>
+            <translation>Triga uns minuts després de la instal·lació, més l'espai de disc per als jocs.</translation>
+        </message>
+        <message>
+            <source>Do you want the Wild OS apps?</source>
+            <translation>Vols les aplicacions de Wild OS?</translation>
+        </message>
+        <message>
+            <source>Wild OS comes with its own office apps: Write for documents, Tables for spreadsheets and Slides for presentations, plus Mail, Calendar and Notes. Music, Videos, PDF and Capture come either way.</source>
+            <translation>Wild OS porta les seves pròpies aplicacions d'oficina: Write per a documents, Tables per a fulls de càlcul i Slides per a presentacions, a més de Correu, Calendari i Notes. Música, Vídeos, PDF i Capture hi són en qualsevol cas.</translation>
+        </message>
+        <message>
+            <source>Yes, all of them</source>
+            <translation>Sí, totes</translation>
+        </message>
+        <message>
+            <source>Let me choose</source>
+            <translation>Vull triar</translation>
+        </message>
+        <message>
+            <source>No, keep it bare</source>
+            <translation>No, només el bàsic</translation>
+        </message>
+        <message>
+            <source>Which browser do you want?</source>
+            <translation>Quin navegador vols?</translation>
+        </message>
+        <message>
+            <source>Brave is built in and blocks adverts and trackers. Any other is installed when you first sign in and becomes your default.</source>
+            <translation>Brave ve integrat i bloqueja anuncis i rastrejadors. Qualsevol altre s'instal·la el primer cop que iniciïs la sessió i passa a ser el teu navegador predeterminat.</translation>
+        </message>
+        <message>
+            <source>How should Wild OS run?</source>
+            <translation>Com ha de funcionar Wild OS?</translation>
+        </message>
+        <message>
+            <source>Full experience</source>
+            <translation>Experiència completa</translation>
+        </message>
+        <message>
+            <source>Glass, animations and widgets, tuned for speed. Best with 8 GB of memory or more.</source>
+            <translation>Efecte vidre, animacions i ginys, optimitzats per anar ràpid. Ideal amb 8 GB de memòria o més.</translation>
+        </message>
+        <message>
+            <source>Light on memory</source>
+            <translation>Poc ús de memòria</translation>
+        </message>
+        <message>
+            <source>Less running in the background, and memory compressed when idle. Best on older PCs.</source>
+            <translation>Menys activitat en segon pla i memòria comprimida en repòs. Ideal per a PC més antics.</translation>
+        </message>
+        <message>
+            <source>Can this PC do it?</source>
+            <translation>Ho pot fer, aquest PC?</translation>
+        </message>
+        <message>
+            <source>Memory</source>
+            <translation>Memòria</translation>
+        </message>
+        <message>
+            <source>%1 GB in this PC. It needs 8 GB.</source>
+            <translation>%1 GB en aquest PC. En calen 8 GB.</translation>
+        </message>
+        <message>
+            <source>Virtualisation</source>
+            <translation>Virtualització</translation>
+        </message>
+        <message>
+            <source>Switched on.</source>
+            <translation>Funció activada.</translation>
+        </message>
+        <message>
+            <source>Switched off in this PC's firmware. It has to be on first, and takes a minute.</source>
+            <translation>Desactivada al microprogramari d'aquest PC. Primer cal activar-la, i es triga un minut.</translation>
+        </message>
+        <message>
+            <source>Show me how</source>
+            <translation>Mostra'm com</translation>
+        </message>
+        <message>
+            <source>Windows licence</source>
+            <translation>Llicència del Windows</translation>
+        </message>
+        <message>
+            <source>This PC came with Windows 11 Pro, so its own licence is used. Nothing to buy.</source>
+            <translation>Aquest PC venia amb el Windows 11 Pro, així que es fa servir la seva llicència. No cal comprar res.</translation>
+        </message>
+        <message>
+            <source>This PC came with Windows Home. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>Aquest PC venia amb el Windows Home. Se't demanarà una clau del Windows 11 Pro durant la configuració.</translation>
+        </message>
+        <message>
+            <source>This PC came with a Windows licence, so it is used. If it is for Windows Home, you will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>Aquest PC venia amb una llicència del Windows, així que es fa servir aquesta. Si és per al Windows Home, se't demanarà una clau del Windows 11 Pro durant la configuració.</translation>
+        </message>
+        <message>
+            <source>No Windows licence was found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>No s'ha trobat cap llicència del Windows en aquest PC. Se't demanarà una clau del Windows 11 Pro durant la configuració.</translation>
+        </message>
+        <message>
+            <source>Disk space</source>
+            <translation>Espai de disc</translation>
+        </message>
+        <message>
+            <source>About 45 GB, so give Wild OS at least 85 GB when you choose where to install.</source>
+            <translation>Uns 45 GB, així que dona a Wild OS com a mínim 85 GB quan triïs on instal·lar-lo.</translation>
+        </message>
+        <message>
+            <source>Your choices</source>
+            <translation>Les teves opcions</translation>
+        </message>
+        <message>
+            <source>Memory Windows may use</source>
+            <translation>Memòria que pot fer servir el Windows</translation>
+        </message>
+        <message>
+            <source>Only while a Windows program is open</source>
+            <translation>Només mentre hi hagi un programa del Windows obert</translation>
+        </message>
+        <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>When to set it up</source>
+            <translation>Quan configurar-ho</translation>
+        </message>
+        <message>
+            <source>About 35 minutes in the background. You can use the PC meanwhile</source>
+            <translation>Uns 35 minuts en segon pla. Mentrestant pots fer servir el PC</translation>
+        </message>
+        <message>
+            <source>Straight after install</source>
+            <translation>Just després de la instal·lació</translation>
+        </message>
+        <message>
+            <source>I'll start it later</source>
+            <translation>Ho iniciaré més tard</translation>
+        </message>
+        <message>
+            <source>I accept Microsoft's licence terms for Windows 11</source>
+            <translation>Accepto les condicions de llicència de Microsoft per al Windows 11</translation>
+        </message>
+        <message>
+            <source>I accept Microsoft's licence terms for %1</source>
+            <translation>Accepto les condicions de llicència de Microsoft per a %1</translation>
+        </message>
+        <message>
+            <source>Where do you get your games?</source>
+            <translation>D'on treus els teus jocs?</translation>
+        </message>
+        <message>
+            <source>Steam</source>
+            <translation>Steam</translation>
+        </message>
+        <message>
+            <source>The biggest store. Most Windows games on it run here as they are.</source>
+            <translation>La botiga més gran. La majoria dels seus jocs del Windows funcionen aquí tal com són.</translation>
+        </message>
+        <message>
+            <source>Epic Games and GOG</source>
+            <translation>Epic Games i GOG</translation>
+        </message>
+        <message>
+            <source>Both in one place, through the Heroic app.</source>
+            <translation>Tots dos en un sol lloc, amb l'aplicació Heroic.</translation>
+        </message>
+        <message>
+            <source>Do you play online games with anti-cheat?</source>
+            <translation>Jugues en línia a jocs amb antitrampes?</translation>
+        </message>
+        <message>
+            <source>Some multiplayer games only start on a PC that can prove it hasn't been tampered with. Saying yes gets this PC ready for them.</source>
+            <translation>Alguns jocs multijugador només s'inicien en un PC que pugui demostrar que no ha estat manipulat. Si dius que sí, aquest PC quedarà a punt per a aquests jocs.</translation>
+        </message>
+        <message>
+            <source>Started the modern way</source>
+            <translation>Iniciat de la manera moderna</translation>
+        </message>
+        <message>
+            <source>Started the old way</source>
+            <translation>Iniciat a l'antiga</translation>
+        </message>
+        <message>
+            <source>This installer was started in UEFI mode.</source>
+            <translation>Aquest instal·lador s'ha iniciat en mode UEFI.</translation>
+        </message>
+        <message>
+            <source>This installer was started in legacy mode, where anti-cheat can never work. Restart it in UEFI mode first.</source>
+            <translation>Aquest instal·lador s'ha iniciat en mode heretat, on l'antitrampes no pot funcionar mai. Primer reinicia'l en mode UEFI.</translation>
+        </message>
+        <message>
+            <source>Secure Boot</source>
+            <translation>Arrencada segura</translation>
+        </message>
+        <message>
+            <source>Switched off. Wild OS walks you through turning it on after the install.</source>
+            <translation>Desactivada. Wild OS et guia per activar-la després de la instal·lació.</translation>
+        </message>
+        <message>
+            <source>Security chip</source>
+            <translation>Xip de seguretat</translation>
+        </message>
+        <message>
+            <source>This PC has a TPM 2.0 chip.</source>
+            <translation>Aquest PC té un xip TPM 2.0.</translation>
+        </message>
+        <message>
+            <source>These games need a TPM 2.0 chip and this PC doesn't have one.</source>
+            <translation>Aquests jocs necessiten un xip TPM 2.0 i aquest PC no en té cap.</translation>
+        </message>
+        <message>
+            <source>Turned on for you: 32-bit support, which Steam and many games need.</source>
+            <translation>Activada per a tu: la compatibilitat amb 32 bits, que necessiten Steam i molts jocs.</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>No</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Sí</translation>
+        </message>
+    </context>
+    <context>
         <name>show</name>
         <message>
             <source>Prepare disk</source>
@@ -1825,6 +2220,62 @@ No hi ha hagut sortida de l'ordre.</translation>
         <message>
             <source>Takes about 10 minutes. Keep the computer plugged in; you can keep using this trial while it installs.</source>
             <translation>Triga uns 10 minuts. Mantén l'ordinador endollat; pots continuar utilitzant aquesta versió de prova mentre s'instal·la.</translation>
+        </message>
+        <message>
+            <source>Steam</source>
+            <translation>Steam</translation>
+        </message>
+        <message>
+            <source>Heroic</source>
+            <translation>Heroic</translation>
+        </message>
+        <message>
+            <source>Anti-cheat</source>
+            <translation>Antitrampes</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Programes del Windows</translation>
+        </message>
+        <message>
+            <source>%1 and Music, Videos, PDF and Capture, without the office apps</source>
+            <translation>%1 i Música, Vídeos, PDF i Capture, sense les aplicacions d'oficina</translation>
+        </message>
+        <message>
+            <source>%1 and %2 of the 5 office apps</source>
+            <translation>%1 i %2 de les 5 aplicacions d'oficina</translation>
+        </message>
+        <message>
+            <source>%1 and all the Wild OS apps</source>
+            <translation>%1 i totes les aplicacions de Wild OS</translation>
+        </message>
+        <message>
+            <source>Comes with</source>
+            <translation>Inclou</translation>
+        </message>
+        <message>
+            <source>Runs</source>
+            <translation>Mode</translation>
+        </message>
+        <message>
+            <source>Light on memory</source>
+            <translation>Poc ús de memòria</translation>
+        </message>
+        <message>
+            <source>Full experience</source>
+            <translation>Experiència completa</translation>
+        </message>
+        <message>
+            <source>After you sign in</source>
+            <translation>Després d'iniciar la sessió</translation>
+        </message>
+        <message>
+            <source>%1, set up in the background</source>
+            <translation>%1, es configura en segon pla</translation>
+        </message>
+        <message>
+            <source>Nothing more to set up</source>
+            <translation>Res més per configurar</translation>
         </message>
     </context>
     <context>

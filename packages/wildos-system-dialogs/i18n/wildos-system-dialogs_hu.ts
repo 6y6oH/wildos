@@ -393,6 +393,113 @@
         </message>
     </context>
     <context>
+        <name>FirstSetupCard</name>
+        <message>
+            <source>Your setup is finished</source>
+            <translation>A beállítás befejeződött</translation>
+        </message>
+        <message>
+            <source>Finishing your setup</source>
+            <translation>A beállítás befejezése</translation>
+        </message>
+        <message>
+            <source>Browser</source>
+            <translation>Böngésző</translation>
+        </message>
+        <message>
+            <source>Steam and 32-bit support</source>
+            <translation>Steam és a 32 bites alkalmazások támogatása</translation>
+        </message>
+        <message>
+            <source>Heroic, for Epic Games and GOG</source>
+            <translation>Heroic, az Epic Games és a GOG játékaihoz</translation>
+        </message>
+        <message>
+            <source>Anti-cheat</source>
+            <translation>Anti-cheat</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows-programok</translation>
+        </message>
+        <message>
+            <source>Didn't finish</source>
+            <translation>Nem fejeződött be</translation>
+        </message>
+        <message>
+            <source>Needs one restart</source>
+            <translation>Egy újraindítás szükséges</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>Kész</translation>
+        </message>
+        <message>
+            <source>About %1 min</source>
+            <translation>Körülbelül %1 perc</translation>
+        </message>
+        <message>
+            <source>Waiting</source>
+            <translation>Várakozik</translation>
+        </message>
+        <message>
+            <source>Try again, or get it from the Store.</source>
+            <translation>Próbálja újra, vagy töltse le a Store-ból.</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Windows apps.</source>
+            <translation>Próbálja újra, vagy állítsa be a Beállítások Windows-alkalmazások lapján.</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Gaming.</source>
+            <translation>Próbálja újra, vagy állítsa be a Beállítások Játék lapján.</translation>
+        </message>
+        <message>
+            <source>Set it up in Settings, Windows apps.</source>
+            <translation>Állítsa be a Beállítások Windows-alkalmazások lapján.</translation>
+        </message>
+        <message>
+            <source>Some games also need Secure Boot, in Settings, Gaming.</source>
+            <translation>Egyes játékokhoz a Biztonságos rendszerindítás (Secure Boot) is szükséges, ezt a Beállítások Játék lapján találja.</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Elrejtés</translation>
+        </message>
+        <message>
+            <source>Anti-cheat starts working after a restart. Open apps are asked to save first.</source>
+            <translation>Az anti-cheat újraindítás után kezd működni. A megnyitott alkalmazások előbb felkínálják a mentést.</translation>
+        </message>
+        <message>
+            <source>Everything you chose when installing is ready.</source>
+            <translation>Minden készen áll, amit a telepítéskor választott.</translation>
+        </message>
+        <message>
+            <source>You can use the PC while this runs.</source>
+            <translation>Közben használhatja a számítógépet.</translation>
+        </message>
+        <message>
+            <source>Waiting for the internet. You can use the PC while this runs.</source>
+            <translation>Várakozás az internetre. Közben használhatja a számítógépet.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Később</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Bezárás</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Újraindítás most</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Újra</translation>
+        </message>
+    </context>
+    <context>
         <name>GameReadyCard</name>
         <message>
             <source>Restart to finish</source>

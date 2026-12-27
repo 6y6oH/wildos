@@ -521,6 +521,26 @@
             <source>Continue</source>
             <translation>Συνέχεια</translation>
         </message>
+        <message>
+            <source>Taskbar style</source>
+            <translation>Στυλ γραμμής εργασιών</translation>
+        </message>
+        <message>
+            <source>Docked</source>
+            <translation>Προσαρτημένη</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen, like Windows</source>
+            <translation>Κατά μήκος της άκρης της οθόνης, όπως στα Windows</translation>
+        </message>
+        <message>
+            <source>Floating</source>
+            <translation>Πλωτή</translation>
+        </message>
+        <message>
+            <source>Rounded panels just above the edge</source>
+            <translation>Στρογγυλεμένα πλαίσια ακριβώς πάνω από την άκρη</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

@@ -4,12 +4,13 @@ import WildOS.Welcome
 import WildOS.UI as UI
 
 // The little desktop inside each taskbar choice: the person's wallpaper
-// with a sketch of the bar, centred like Windows 11 or along the bottom
-// like Windows 10.
+// with a sketch of the bar, its apps centred or on the left, docked along
+// the edge or floating above it.
 Item {
     id: preview
 
     property bool leftAligned: false
+    property bool floating: false
     // Stand-ins for app icons (Start, Files, Browser, Store, Terminal);
     // app icons look the same in either scheme, so these are drawing, not
     // interface colours.
@@ -54,37 +55,40 @@ Item {
         maskSource: corners
     }
 
-    Rectangle {
-        visible: !preview.leftAligned
-        anchors.horizontalCenter: parent.horizontalCenter
-        anchors.bottom: parent.bottom
-        anchors.bottomMargin: 8
-        width: centredDots.implicitWidth + 12
-        height: 16
-        radius: 6
-        color: UI.Style.glassBar
+    component Dots: Row {
+        spacing: 4
 
-        Row {
-            id: centredDots
-            anchors.centerIn: parent
-            spacing: 4
+        Repeater {
+            model: preview.dots
 
-            Repeater {
-                model: preview.dots
-
-                Rectangle {
-                    required property var modelData
-                    width: 8
-                    height: 8
-                    radius: modelData.round ? 4 : 2
-                    color: modelData.colour
-                }
+            Rectangle {
+                required property var modelData
+                width: 8
+                height: 8
+                radius: modelData.round ? 4 : 2
+                color: modelData.colour
             }
         }
     }
 
     Rectangle {
-        visible: !preview.leftAligned
+        visible: preview.floating
+        x: preview.leftAligned ? 6 : Math.round((parent.width - width) / 2)
+        anchors.bottom: parent.bottom
+        anchors.bottomMargin: 8
+        width: pillDots.implicitWidth + 12
+        height: 16
+        radius: 6
+        color: UI.Style.glassBar
+
+        Dots {
+            id: pillDots
+            anchors.centerIn: parent
+        }
+    }
+
+    Rectangle {
+        visible: preview.floating
         anchors.right: parent.right
         anchors.rightMargin: 6
         anchors.bottom: parent.bottom
@@ -97,7 +101,7 @@ Item {
 
     // A square-cornered strip; the picture's rounding clips its ends.
     Item {
-        visible: preview.leftAligned
+        visible: !preview.floating
         anchors.fill: parent
         layer.enabled: true
         layer.effect: MultiEffect {
@@ -112,23 +116,9 @@ Item {
             height: 18
             color: UI.Style.glassBar
 
-            Row {
-                anchors.left: parent.left
-                anchors.leftMargin: 6
+            Dots {
+                x: preview.leftAligned ? 6 : Math.round((parent.width - width) / 2)
                 anchors.verticalCenter: parent.verticalCenter
-                spacing: 4
-
-                Repeater {
-                    model: preview.dots
-
-                    Rectangle {
-                        required property var modelData
-                        width: 8
-                        height: 8
-                        radius: modelData.round ? 4 : 2
-                        color: modelData.colour
-                    }
-                }
             }
 
             Rectangle {

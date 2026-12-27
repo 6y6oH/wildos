@@ -393,6 +393,113 @@
         </message>
     </context>
     <context>
+        <name>FirstSetupCard</name>
+        <message>
+            <source>Your setup is finished</source>
+            <translation>ตั้งค่าเสร็จเรียบร้อยแล้ว</translation>
+        </message>
+        <message>
+            <source>Finishing your setup</source>
+            <translation>กำลังตั้งค่าขั้นสุดท้าย</translation>
+        </message>
+        <message>
+            <source>Browser</source>
+            <translation>เบราว์เซอร์</translation>
+        </message>
+        <message>
+            <source>Steam and 32-bit support</source>
+            <translation>Steam และการรองรับ 32 บิต</translation>
+        </message>
+        <message>
+            <source>Heroic, for Epic Games and GOG</source>
+            <translation>Heroic สำหรับ Epic Games และ GOG</translation>
+        </message>
+        <message>
+            <source>Anti-cheat</source>
+            <translation>ระบบป้องกันการโกง</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>โปรแกรม Windows</translation>
+        </message>
+        <message>
+            <source>Didn't finish</source>
+            <translation>ไม่เสร็จสิ้น</translation>
+        </message>
+        <message>
+            <source>Needs one restart</source>
+            <translation>ต้องเริ่มระบบใหม่หนึ่งครั้ง</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>เสร็จสิ้น</translation>
+        </message>
+        <message>
+            <source>About %1 min</source>
+            <translation>ประมาณ %1 นาที</translation>
+        </message>
+        <message>
+            <source>Waiting</source>
+            <translation>กำลังรอ</translation>
+        </message>
+        <message>
+            <source>Try again, or get it from the Store.</source>
+            <translation>ลองอีกครั้ง หรือรับจาก Store</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Windows apps.</source>
+            <translation>ลองอีกครั้ง หรือตั้งค่าในการตั้งค่า ที่ “แอป Windows”</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Gaming.</source>
+            <translation>ลองอีกครั้ง หรือตั้งค่าในการตั้งค่า ที่ “เกม”</translation>
+        </message>
+        <message>
+            <source>Set it up in Settings, Windows apps.</source>
+            <translation>ตั้งค่าได้ในการตั้งค่า ที่ “แอป Windows”</translation>
+        </message>
+        <message>
+            <source>Some games also need Secure Boot, in Settings, Gaming.</source>
+            <translation>บางเกมต้องใช้ Secure Boot ด้วย ซึ่งอยู่ในการตั้งค่า ที่ “เกม”</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>ซ่อน</translation>
+        </message>
+        <message>
+            <source>Anti-cheat starts working after a restart. Open apps are asked to save first.</source>
+            <translation>ระบบป้องกันการโกงจะเริ่มทำงานหลังเริ่มระบบใหม่ แอปที่เปิดอยู่จะได้รับแจ้งให้บันทึกก่อน</translation>
+        </message>
+        <message>
+            <source>Everything you chose when installing is ready.</source>
+            <translation>ทุกอย่างที่คุณเลือกตอนติดตั้งพร้อมใช้แล้ว</translation>
+        </message>
+        <message>
+            <source>You can use the PC while this runs.</source>
+            <translation>คุณใช้พีซีได้ในระหว่างนี้</translation>
+        </message>
+        <message>
+            <source>Waiting for the internet. You can use the PC while this runs.</source>
+            <translation>กำลังรออินเทอร์เน็ต คุณใช้พีซีได้ในระหว่างนี้</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>ภายหลัง</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>ปิด</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>เริ่มระบบใหม่เดี๋ยวนี้</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>ลองอีกครั้ง</translation>
+        </message>
+    </context>
+    <context>
         <name>GameReadyCard</name>
         <message>
             <source>Restart to finish</source>

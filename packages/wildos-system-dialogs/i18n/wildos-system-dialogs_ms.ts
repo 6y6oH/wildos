@@ -393,6 +393,113 @@
         </message>
     </context>
     <context>
+        <name>FirstSetupCard</name>
+        <message>
+            <source>Your setup is finished</source>
+            <translation>Persediaan anda selesai</translation>
+        </message>
+        <message>
+            <source>Finishing your setup</source>
+            <translation>Menyelesaikan persediaan anda</translation>
+        </message>
+        <message>
+            <source>Browser</source>
+            <translation>Pelayar</translation>
+        </message>
+        <message>
+            <source>Steam and 32-bit support</source>
+            <translation>Steam dan sokongan 32-bit</translation>
+        </message>
+        <message>
+            <source>Heroic, for Epic Games and GOG</source>
+            <translation>Heroic, untuk Epic Games dan GOG</translation>
+        </message>
+        <message>
+            <source>Anti-cheat</source>
+            <translation>Anti-cheat</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Program Windows</translation>
+        </message>
+        <message>
+            <source>Didn't finish</source>
+            <translation>Tidak selesai</translation>
+        </message>
+        <message>
+            <source>Needs one restart</source>
+            <translation>Perlu dimulakan semula sekali</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>Selesai</translation>
+        </message>
+        <message>
+            <source>About %1 min</source>
+            <translation>Kira-kira %1 min</translation>
+        </message>
+        <message>
+            <source>Waiting</source>
+            <translation>Menunggu</translation>
+        </message>
+        <message>
+            <source>Try again, or get it from the Store.</source>
+            <translation>Cuba lagi, atau dapatkannya daripada Store.</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Windows apps.</source>
+            <translation>Cuba lagi, atau sediakannya dalam Tetapan, Apl Windows.</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Gaming.</source>
+            <translation>Cuba lagi, atau sediakannya dalam Tetapan, Permainan.</translation>
+        </message>
+        <message>
+            <source>Set it up in Settings, Windows apps.</source>
+            <translation>Sediakannya dalam Tetapan, Apl Windows.</translation>
+        </message>
+        <message>
+            <source>Some games also need Secure Boot, in Settings, Gaming.</source>
+            <translation>Sesetengah permainan juga memerlukan Secure Boot, dalam Tetapan, Permainan.</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Sembunyikan</translation>
+        </message>
+        <message>
+            <source>Anti-cheat starts working after a restart. Open apps are asked to save first.</source>
+            <translation>Anti-cheat mula berfungsi selepas dimulakan semula. Apl yang terbuka akan diminta menyimpan dahulu.</translation>
+        </message>
+        <message>
+            <source>Everything you chose when installing is ready.</source>
+            <translation>Semua yang anda pilih semasa memasang sudah sedia.</translation>
+        </message>
+        <message>
+            <source>You can use the PC while this runs.</source>
+            <translation>Anda boleh menggunakan PC semasa ini berjalan.</translation>
+        </message>
+        <message>
+            <source>Waiting for the internet. You can use the PC while this runs.</source>
+            <translation>Menunggu internet. Anda boleh menggunakan PC semasa ini berjalan.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Nanti</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Tutup</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Mulakan semula sekarang</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Cuba lagi</translation>
+        </message>
+    </context>
+    <context>
         <name>GameReadyCard</name>
         <message>
             <source>Restart to finish</source>

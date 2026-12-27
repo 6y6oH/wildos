@@ -521,6 +521,26 @@
             <source>Continue</source>
             <translation>Tiếp tục</translation>
         </message>
+        <message>
+            <source>Taskbar style</source>
+            <translation>Kiểu thanh tác vụ</translation>
+        </message>
+        <message>
+            <source>Docked</source>
+            <translation>Gắn cố định</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen, like Windows</source>
+            <translation>Dọc theo cạnh màn hình, giống Windows</translation>
+        </message>
+        <message>
+            <source>Floating</source>
+            <translation>Nổi</translation>
+        </message>
+        <message>
+            <source>Rounded panels just above the edge</source>
+            <translation>Các bảng bo góc nằm ngay phía trên cạnh màn hình</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

@@ -521,6 +521,26 @@
             <source>Continue</source>
             <translation>继续</translation>
         </message>
+        <message>
+            <source>Taskbar style</source>
+            <translation>任务栏样式</translation>
+        </message>
+        <message>
+            <source>Docked</source>
+            <translation>停靠</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen, like Windows</source>
+            <translation>沿屏幕边缘显示，与 Windows 一样</translation>
+        </message>
+        <message>
+            <source>Floating</source>
+            <translation>浮动</translation>
+        </message>
+        <message>
+            <source>Rounded panels just above the edge</source>
+            <translation>略高于屏幕边缘的圆角面板</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

@@ -521,6 +521,26 @@
             <source>Continue</source>
             <translation>Doorgaan</translation>
         </message>
+        <message>
+            <source>Taskbar style</source>
+            <translation>Stijl van de taakbalk</translation>
+        </message>
+        <message>
+            <source>Docked</source>
+            <translation>Vastgezet</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen, like Windows</source>
+            <translation>Langs de rand van het scherm, zoals in Windows</translation>
+        </message>
+        <message>
+            <source>Floating</source>
+            <translation>Zwevend</translation>
+        </message>
+        <message>
+            <source>Rounded panels just above the edge</source>
+            <translation>Afgeronde panelen net boven de rand</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

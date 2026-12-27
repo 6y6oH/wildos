@@ -393,6 +393,113 @@
         </message>
     </context>
     <context>
+        <name>FirstSetupCard</name>
+        <message>
+            <source>Your setup is finished</source>
+            <translation>మీ సెటప్ పూర్తయింది</translation>
+        </message>
+        <message>
+            <source>Finishing your setup</source>
+            <translation>మీ సెటప్ పూర్తవుతోంది</translation>
+        </message>
+        <message>
+            <source>Browser</source>
+            <translation>బ్రౌజర్</translation>
+        </message>
+        <message>
+            <source>Steam and 32-bit support</source>
+            <translation>Steam మరియు 32-బిట్ సపోర్ట్</translation>
+        </message>
+        <message>
+            <source>Heroic, for Epic Games and GOG</source>
+            <translation>Heroic, Epic Games మరియు GOG కోసం</translation>
+        </message>
+        <message>
+            <source>Anti-cheat</source>
+            <translation>యాంటీ-చీట్</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows ప్రోగ్రామ్‌లు</translation>
+        </message>
+        <message>
+            <source>Didn't finish</source>
+            <translation>పూర్తి కాలేదు</translation>
+        </message>
+        <message>
+            <source>Needs one restart</source>
+            <translation>ఒకసారి పునఃప్రారంభించాలి</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>పూర్తయింది</translation>
+        </message>
+        <message>
+            <source>About %1 min</source>
+            <translation>దాదాపు %1 నిమి</translation>
+        </message>
+        <message>
+            <source>Waiting</source>
+            <translation>వేచి ఉంది</translation>
+        </message>
+        <message>
+            <source>Try again, or get it from the Store.</source>
+            <translation>మళ్లీ ప్రయత్నించండి, లేదా Store నుండి పొందండి.</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Windows apps.</source>
+            <translation>మళ్లీ ప్రయత్నించండి, లేదా సెట్టింగ్‌లు, Windows యాప్‌లలో సెటప్ చేయండి.</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Gaming.</source>
+            <translation>మళ్లీ ప్రయత్నించండి, లేదా సెట్టింగ్‌లు, గేమింగ్‌లో సెటప్ చేయండి.</translation>
+        </message>
+        <message>
+            <source>Set it up in Settings, Windows apps.</source>
+            <translation>దీన్ని సెట్టింగ్‌లు, Windows యాప్‌లలో సెటప్ చేయండి.</translation>
+        </message>
+        <message>
+            <source>Some games also need Secure Boot, in Settings, Gaming.</source>
+            <translation>కొన్ని గేమ్‌లకు సెక్యూర్ బూట్ కూడా అవసరం, అది సెట్టింగ్‌లు, గేమింగ్‌లో ఉంది.</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>దాచు</translation>
+        </message>
+        <message>
+            <source>Anti-cheat starts working after a restart. Open apps are asked to save first.</source>
+            <translation>పునఃప్రారంభించిన తర్వాత యాంటీ-చీట్ పని చేయడం మొదలవుతుంది. తెరిచి ఉన్న యాప్‌లను ముందుగా సేవ్ చేయమని అడుగుతుంది.</translation>
+        </message>
+        <message>
+            <source>Everything you chose when installing is ready.</source>
+            <translation>ఇన్‌స్టాల్ చేసేటప్పుడు మీరు ఎంచుకున్నవన్నీ సిద్ధంగా ఉన్నాయి.</translation>
+        </message>
+        <message>
+            <source>You can use the PC while this runs.</source>
+            <translation>ఇది నడుస్తున్నప్పుడు మీరు PCని ఉపయోగించవచ్చు.</translation>
+        </message>
+        <message>
+            <source>Waiting for the internet. You can use the PC while this runs.</source>
+            <translation>ఇంటర్నెట్ కోసం వేచి ఉంది. ఇది నడుస్తున్నప్పుడు మీరు PCని ఉపయోగించవచ్చు.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>తర్వాత</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>మూసివేయి</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>ఇప్పుడే పునఃప్రారంభించండి</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>మళ్లీ ప్రయత్నించు</translation>
+        </message>
+    </context>
+    <context>
         <name>GameReadyCard</name>
         <message>
             <source>Restart to finish</source>

@@ -393,6 +393,113 @@
         </message>
     </context>
     <context>
+        <name>FirstSetupCard</name>
+        <message>
+            <source>Your setup is finished</source>
+            <translation>Kurulumunuz tamamlandı</translation>
+        </message>
+        <message>
+            <source>Finishing your setup</source>
+            <translation>Kurulumunuz tamamlanıyor</translation>
+        </message>
+        <message>
+            <source>Browser</source>
+            <translation>Tarayıcı</translation>
+        </message>
+        <message>
+            <source>Steam and 32-bit support</source>
+            <translation>Steam ve 32 bit desteği</translation>
+        </message>
+        <message>
+            <source>Heroic, for Epic Games and GOG</source>
+            <translation>Heroic, Epic Games ve GOG için</translation>
+        </message>
+        <message>
+            <source>Anti-cheat</source>
+            <translation>Hile önleme</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows programları</translation>
+        </message>
+        <message>
+            <source>Didn't finish</source>
+            <translation>Tamamlanmadı</translation>
+        </message>
+        <message>
+            <source>Needs one restart</source>
+            <translation>Yeniden başlatma gerekli</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>Bitti</translation>
+        </message>
+        <message>
+            <source>About %1 min</source>
+            <translation>Yaklaşık %1 dk</translation>
+        </message>
+        <message>
+            <source>Waiting</source>
+            <translation>Bekliyor</translation>
+        </message>
+        <message>
+            <source>Try again, or get it from the Store.</source>
+            <translation>Yeniden deneyin veya Store'dan edinin.</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Windows apps.</source>
+            <translation>Yeniden deneyin veya Ayarlar, Windows uygulamaları bölümünden kurun.</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Gaming.</source>
+            <translation>Yeniden deneyin veya Ayarlar, Oyun bölümünden kurun.</translation>
+        </message>
+        <message>
+            <source>Set it up in Settings, Windows apps.</source>
+            <translation>Ayarlar, Windows uygulamaları bölümünden kurun.</translation>
+        </message>
+        <message>
+            <source>Some games also need Secure Boot, in Settings, Gaming.</source>
+            <translation>Bazı oyunlar Ayarlar, Oyun bölümündeki Güvenli Önyükleme'yi (Secure Boot) de gerektirir.</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Gizle</translation>
+        </message>
+        <message>
+            <source>Anti-cheat starts working after a restart. Open apps are asked to save first.</source>
+            <translation>Hile önleme, yeniden başlatmadan sonra çalışmaya başlar. Önce açık uygulamalardan kaydetmeleri istenir.</translation>
+        </message>
+        <message>
+            <source>Everything you chose when installing is ready.</source>
+            <translation>Yükleme sırasında seçtiğiniz her şey hazır.</translation>
+        </message>
+        <message>
+            <source>You can use the PC while this runs.</source>
+            <translation>Bu sırada bilgisayarı kullanabilirsiniz.</translation>
+        </message>
+        <message>
+            <source>Waiting for the internet. You can use the PC while this runs.</source>
+            <translation>İnternet bekleniyor. Bu sırada bilgisayarı kullanabilirsiniz.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Daha sonra</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Kapat</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Şimdi yeniden başlat</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Yeniden dene</translation>
+        </message>
+    </context>
+    <context>
         <name>GameReadyCard</name>
         <message>
             <source>Restart to finish</source>

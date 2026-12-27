@@ -393,6 +393,113 @@
         </message>
     </context>
     <context>
+        <name>FirstSetupCard</name>
+        <message>
+            <source>Your setup is finished</source>
+            <translation>設定已完成</translation>
+        </message>
+        <message>
+            <source>Finishing your setup</source>
+            <translation>正在完成設定</translation>
+        </message>
+        <message>
+            <source>Browser</source>
+            <translation>瀏覽器</translation>
+        </message>
+        <message>
+            <source>Steam and 32-bit support</source>
+            <translation>Steam 和 32 位元支援</translation>
+        </message>
+        <message>
+            <source>Heroic, for Epic Games and GOG</source>
+            <translation>Heroic，用於 Epic Games 和 GOG</translation>
+        </message>
+        <message>
+            <source>Anti-cheat</source>
+            <translation>反作弊</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows 程式</translation>
+        </message>
+        <message>
+            <source>Didn't finish</source>
+            <translation>未完成</translation>
+        </message>
+        <message>
+            <source>Needs one restart</source>
+            <translation>需要重新啟動一次</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>完成</translation>
+        </message>
+        <message>
+            <source>About %1 min</source>
+            <translation>約 %1 分鐘</translation>
+        </message>
+        <message>
+            <source>Waiting</source>
+            <translation>等候中</translation>
+        </message>
+        <message>
+            <source>Try again, or get it from the Store.</source>
+            <translation>請再試一次，或從 Store 取得。</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Windows apps.</source>
+            <translation>請再試一次，或在「設定」的「Windows 應用程式」中設定。</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Gaming.</source>
+            <translation>請再試一次，或在「設定」的「遊戲」中設定。</translation>
+        </message>
+        <message>
+            <source>Set it up in Settings, Windows apps.</source>
+            <translation>請在「設定」的「Windows 應用程式」中設定。</translation>
+        </message>
+        <message>
+            <source>Some games also need Secure Boot, in Settings, Gaming.</source>
+            <translation>有些遊戲還需要 安全開機，可在「設定」的「遊戲」中開啟。</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>隱藏</translation>
+        </message>
+        <message>
+            <source>Anti-cheat starts working after a restart. Open apps are asked to save first.</source>
+            <translation>反作弊會在重新啟動後生效。系統會先提示開啟中的應用程式儲存內容。</translation>
+        </message>
+        <message>
+            <source>Everything you chose when installing is ready.</source>
+            <translation>您在安裝時選擇的所有項目都已準備就緒。</translation>
+        </message>
+        <message>
+            <source>You can use the PC while this runs.</source>
+            <translation>這段期間您可以使用電腦。</translation>
+        </message>
+        <message>
+            <source>Waiting for the internet. You can use the PC while this runs.</source>
+            <translation>正在等候網際網路連線。這段期間您可以使用電腦。</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>稍後</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>關閉</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>立即重新啟動</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>再試一次</translation>
+        </message>
+    </context>
+    <context>
         <name>GameReadyCard</name>
         <message>
             <source>Restart to finish</source>

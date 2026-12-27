@@ -521,6 +521,26 @@
             <source>Continue</source>
             <translation>متابعة</translation>
         </message>
+        <message>
+            <source>Taskbar style</source>
+            <translation>نمط شريط المهام</translation>
+        </message>
+        <message>
+            <source>Docked</source>
+            <translation>مثبّت</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen, like Windows</source>
+            <translation>على امتداد حافة الشاشة، مثل Windows</translation>
+        </message>
+        <message>
+            <source>Floating</source>
+            <translation>عائم</translation>
+        </message>
+        <message>
+            <source>Rounded panels just above the edge</source>
+            <translation>لوحات مستديرة الزوايا فوق الحافة مباشرةً</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

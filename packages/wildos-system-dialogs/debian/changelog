@@ -1,3 +1,11 @@
+wildos-system-dialogs (0.1.62) trixie; urgency=medium
+
+  * New Finishing your setup card in the bottom right corner, showing
+    what is still being set up from the installer's choices, with Try
+    again for anything that didn't finish.
+
+ -- Wild OS Developers <dev@wildos.io>  Sun, 27 Dec 2026 10:28:52 +0000
+
 wildos-system-dialogs (0.1.61) trixie; urgency=medium
 
   * Hovers fade in without passing through grey (#609).

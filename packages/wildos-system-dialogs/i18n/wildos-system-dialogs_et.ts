@@ -393,6 +393,113 @@
         </message>
     </context>
     <context>
+        <name>FirstSetupCard</name>
+        <message>
+            <source>Your setup is finished</source>
+            <translation>Seadistamine on lõpetatud</translation>
+        </message>
+        <message>
+            <source>Finishing your setup</source>
+            <translation>Seadistamise lõpetamine</translation>
+        </message>
+        <message>
+            <source>Browser</source>
+            <translation>Brauser</translation>
+        </message>
+        <message>
+            <source>Steam and 32-bit support</source>
+            <translation>Steam ja 32-bitine tugi</translation>
+        </message>
+        <message>
+            <source>Heroic, for Epic Games and GOG</source>
+            <translation>Heroic, Epic Gamesi ja GOG-i jaoks</translation>
+        </message>
+        <message>
+            <source>Anti-cheat</source>
+            <translation>Petutõrje</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windowsi programmid</translation>
+        </message>
+        <message>
+            <source>Didn't finish</source>
+            <translation>Ei lõppenud</translation>
+        </message>
+        <message>
+            <source>Needs one restart</source>
+            <translation>Vajab üht taaskäivitust</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>Valmis</translation>
+        </message>
+        <message>
+            <source>About %1 min</source>
+            <translation>Umbes %1 min</translation>
+        </message>
+        <message>
+            <source>Waiting</source>
+            <translation>Ootel</translation>
+        </message>
+        <message>
+            <source>Try again, or get it from the Store.</source>
+            <translation>Proovi uuesti või hangi see Store'ist.</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Windows apps.</source>
+            <translation>Proovi uuesti või seadista see Sätetes jaotises Windowsi rakendused.</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Gaming.</source>
+            <translation>Proovi uuesti või seadista see Sätetes jaotises Mängud.</translation>
+        </message>
+        <message>
+            <source>Set it up in Settings, Windows apps.</source>
+            <translation>Seadista see Sätetes jaotises Windowsi rakendused.</translation>
+        </message>
+        <message>
+            <source>Some games also need Secure Boot, in Settings, Gaming.</source>
+            <translation>Mõned mängud vajavad ka Secure Booti, mille leiad Sätetest jaotisest Mängud.</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Peida</translation>
+        </message>
+        <message>
+            <source>Anti-cheat starts working after a restart. Open apps are asked to save first.</source>
+            <translation>Petutõrje hakkab tööle pärast taaskäivitamist. Avatud rakendustel palutakse enne salvestada.</translation>
+        </message>
+        <message>
+            <source>Everything you chose when installing is ready.</source>
+            <translation>Kõik, mille installimisel valisid, on valmis.</translation>
+        </message>
+        <message>
+            <source>You can use the PC while this runs.</source>
+            <translation>Saad arvutit samal ajal kasutada.</translation>
+        </message>
+        <message>
+            <source>Waiting for the internet. You can use the PC while this runs.</source>
+            <translation>Internetiühenduse ootel. Saad arvutit samal ajal kasutada.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Hiljem</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Sule</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Taaskäivita kohe</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Proovi uuesti</translation>
+        </message>
+    </context>
+    <context>
         <name>GameReadyCard</name>
         <message>
             <source>Restart to finish</source>

@@ -521,6 +521,26 @@
             <source>Continue</source>
             <translation>Настави</translation>
         </message>
+        <message>
+            <source>Taskbar style</source>
+            <translation>Стил траке задатака</translation>
+        </message>
+        <message>
+            <source>Docked</source>
+            <translation>Усидрена</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen, like Windows</source>
+            <translation>Уз ивицу екрана, као у систему Windows</translation>
+        </message>
+        <message>
+            <source>Floating</source>
+            <translation>Плутајућа</translation>
+        </message>
+        <message>
+            <source>Rounded panels just above the edge</source>
+            <translation>Заобљени панели тик изнад ивице</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

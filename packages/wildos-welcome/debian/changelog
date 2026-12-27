@@ -1,3 +1,12 @@
+wildos-welcome (0.1.17) trixie; urgency=medium
+
+  * The first start asks whether the taskbar should be docked or
+    floating, and the pictures of it show what you picked. They always
+    showed a floating one before.
+  * It doesn't ask about Windows programs again when the installer has.
+
+ -- Wild OS Developers <dev@wildos.io>  Sun, 27 Dec 2026 10:28:52 +0000
+
 wildos-welcome (0.1.16) trixie; urgency=medium
 
   * First setup waits longer for a language to be prepared on slower PCs.

@@ -521,6 +521,26 @@
             <source>Continue</source>
             <translation>계속</translation>
         </message>
+        <message>
+            <source>Taskbar style</source>
+            <translation>작업 표시줄 스타일</translation>
+        </message>
+        <message>
+            <source>Docked</source>
+            <translation>고정</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen, like Windows</source>
+            <translation>Windows처럼 화면 가장자리를 따라 표시</translation>
+        </message>
+        <message>
+            <source>Floating</source>
+            <translation>떠 있음</translation>
+        </message>
+        <message>
+            <source>Rounded panels just above the edge</source>
+            <translation>가장자리 바로 위에 뜬 둥근 패널</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

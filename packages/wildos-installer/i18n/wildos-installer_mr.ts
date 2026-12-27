@@ -690,6 +690,62 @@ The installer will quit and all changes will be lost.</source>
             <source>Got it</source>
             <translation>समजले</translation>
         </message>
+        <message>
+            <source>Your setup</source>
+            <translation>तुमचा सेटअप</translation>
+        </message>
+        <message>
+            <source>A few questions about how you will use this PC. Each yes adds a screen with the details. Anything you skip can be set up later in Settings.</source>
+            <translation>तुम्ही हा PC कसा वापराल याबद्दल काही प्रश्न. प्रत्येक होय साठी तपशीलांची एक स्क्रीन जोडली जाते. तुम्ही जे वगळाल ते नंतर सेटिंग्जमध्ये सेट अप करता येते.</translation>
+        </message>
+        <message>
+            <source>Turning on virtualisation</source>
+            <translation>व्हर्च्युअलायझेशन चालू करणे</translation>
+        </message>
+        <message>
+            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
+            <translation>Windows प्रोग्राम Windows च्या एका प्रतीमध्ये चालतात, आणि तिला प्रोसेसरचे व्हर्च्युअलायझेशन लागते. ही PC च्या फर्मवेअरमधील एक सेटिंग आहे, म्हणजे काहीही सुरू होण्यापूर्वी दिसणारा मेनू. ती चालू केल्याने इतर काहीही बदलत नाही.</translation>
+        </message>
+        <message>
+            <source>What it is called</source>
+            <translation>त्याचे नाव काय असते</translation>
+        </message>
+        <message>
+            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
+            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V किंवा SVM Mode. ते सहसा Advanced, CPU Configuration किंवा Security मध्ये असते.</translation>
+        </message>
+        <message>
+            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
+            <translation>संगणक रीस्टार्ट करा. तो सुरू होताना Setup किंवा BIOS साठी दाखवलेली की दाबा: बहुतेकदा F2, Delete, F10 किंवा Esc.</translation>
+        </message>
+        <message>
+            <source>Find the virtualisation setting and set it to Enabled.</source>
+            <translation>व्हर्च्युअलायझेशनची सेटिंग शोधा आणि ती Enabled वर सेट करा.</translation>
+        </message>
+        <message>
+            <source>Save and exit, usually with F10, and start this installer again.</source>
+            <translation>जतन करून बाहेर पडा, सहसा F10 ने, आणि हा इंस्टॉलर पुन्हा सुरू करा.</translation>
+        </message>
+        <message>
+            <source>Starting the installer in UEFI mode</source>
+            <translation>इंस्टॉलर UEFI मोडमध्ये सुरू करणे</translation>
+        </message>
+        <message>
+            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
+            <translation>हा इंस्टॉलर जुन्या पद्धतीने, म्हणजे legacy BIOS मोडमध्ये सुरू झाला आहे. Wild OS तसेही व्यवस्थित इंस्टॉल होते, पण अँटी-चीट असलेल्या गेमसाठी PC आधुनिक पद्धतीने, म्हणजे UEFI मध्ये, Secure Boot सह सुरू व्हावा लागतो.</translation>
+        </message>
+        <message>
+            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
+            <translation>USB स्टिक लावलेली ठेवून संगणक रीस्टार्ट करा. तो सुरू होताना बूट मेनूची की दाबा: बहुतेकदा F12, F11, F8 किंवा Esc.</translation>
+        </message>
+        <message>
+            <source>Pick the USB stick's entry that starts with UEFI.</source>
+            <translation>USB स्टिकची UEFI ने सुरू होणारी नोंद निवडा.</translation>
+        </message>
+        <message>
+            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
+            <translation>UEFI नोंद नसेल तर फर्मवेअर सेटिंग्ज उघडा (बहुतेकदा F2 किंवा Delete), CSM किंवा Legacy support बंद करा, जतन करा आणि पुन्हा प्रयत्न करा.</translation>
+        </message>
     </context>
     <context>
         <name>Installer</name>
@@ -999,6 +1055,26 @@ There was no output from the command.</source>
             <source>Close the installer</source>
             <translation>इंस्टॉलर बंद करा</translation>
         </message>
+        <message>
+            <source>Accept Microsoft's licence terms to set Windows up straight after install.</source>
+            <translation>इंस्टॉलनंतर लगेच Windows सेट अप करण्यासाठी Microsoft च्या परवाना अटी स्वीकारा.</translation>
+        </message>
+        <message>
+            <source>Later, this is under Settings, Windows apps.</source>
+            <translation>नंतर हे सेटिंग्ज, Windows ॲप्स मध्ये मिळेल.</translation>
+        </message>
+        <message>
+            <source>Later, this is under Settings, Gaming.</source>
+            <translation>नंतर हे सेटिंग्ज, गेमिंग मध्ये मिळेल.</translation>
+        </message>
+        <message>
+            <source>Later, these are in the Store, under Wild OS.</source>
+            <translation>नंतर ही ॲप्स Store मध्ये, Wild OS अंतर्गत मिळतील.</translation>
+        </message>
+        <message>
+            <source>Anything you skip can be set up later in Settings.</source>
+            <translation>तुम्ही जे वगळाल ते नंतर सेटिंग्जमध्ये सेट अप करता येते.</translation>
+        </message>
     </context>
     <context>
         <name>calamares-sidebar</name>
@@ -1045,6 +1121,22 @@ There was no output from the command.</source>
         <message>
             <source>Close the installer</source>
             <translation>इंस्टॉलर बंद करा</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>तुमचा सेटअप</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows प्रोग्राम</translation>
+        </message>
+        <message>
+            <source>Games</source>
+            <translation>गेम</translation>
+        </message>
+        <message>
+            <source>Apps</source>
+            <translation>ॲप्स</translation>
         </message>
     </context>
     <context>
@@ -1551,6 +1643,309 @@ There was no output from the command.</source>
         </message>
     </context>
     <context>
+        <name>setup</name>
+        <message>
+            <source>Write</source>
+            <translation>Write</translation>
+        </message>
+        <message>
+            <source>Tables</source>
+            <translation>Tables</translation>
+        </message>
+        <message>
+            <source>Slides</source>
+            <translation>Slides</translation>
+        </message>
+        <message>
+            <source>Mail and Calendar</source>
+            <translation>मेल आणि कॅलेंडर</translation>
+        </message>
+        <message>
+            <source>Notes</source>
+            <translation>टिपा</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>तुमचा सेटअप</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows प्रोग्राम</translation>
+        </message>
+        <message>
+            <source>Games</source>
+            <translation>गेम</translation>
+        </message>
+        <message>
+            <source>Apps</source>
+            <translation>ॲप्स</translation>
+        </message>
+        <message>
+            <source>A few questions. Any answer can be changed later in Settings.</source>
+            <translation>काही प्रश्न. कोणतेही उत्तर नंतर सेटिंग्जमध्ये बदलता येते.</translation>
+        </message>
+        <message>
+            <source>A real copy of Windows runs out of sight. Its programs appear in Start like any other app.</source>
+            <translation>Windows ची एक खरी प्रत नजरेआड चालते. तिचे प्रोग्राम इतर कोणत्याही ॲपप्रमाणे प्रारंभ मेनूमध्ये दिसतात.</translation>
+        </message>
+        <message>
+            <source>Pick where your games come from. Wild OS installs those and turns on what they need.</source>
+            <translation>तुमचे गेम कुठून येतात ते निवडा. Wild OS ते इंस्टॉल करते आणि त्यांना लागणाऱ्या गोष्टी चालू करते.</translation>
+        </message>
+        <message>
+            <source>Untick anything you don't want. It all stays in the Store.</source>
+            <translation>जे नको असेल त्यावरील खूण काढा. सर्व काही Store मध्ये उपलब्ध राहते.</translation>
+        </message>
+        <message>
+            <source>Do you want to run Windows programs?</source>
+            <translation>तुम्हाला Windows प्रोग्राम चालवायचे आहेत का?</translation>
+        </message>
+        <message>
+            <source>Microsoft Office and other Windows programs open beside your other apps, using a real copy of Windows kept in the background.</source>
+            <translation>Microsoft Office आणि इतर Windows प्रोग्राम तुमच्या इतर ॲप्सच्या बाजूलाच उघडतात. यासाठी Windows ची एक खरी प्रत बॅकग्राउंडमध्ये असते.</translation>
+        </message>
+        <message>
+            <source>This PC has %1 GB of memory and this needs 8 GB, so it can't be turned on here.</source>
+            <translation>या PC मध्ये %1 GB मेमरी आहे आणि यासाठी 8 GB लागते, त्यामुळे ते इथे चालू करता येत नाही.</translation>
+        </message>
+        <message>
+            <source>Takes about 45 GB of disk, 8 GB of memory and a Windows 11 Pro licence.</source>
+            <translation>सुमारे 45 GB डिस्क, 8 GB मेमरी आणि Windows 11 Pro परवाना लागतो.</translation>
+        </message>
+        <message>
+            <source>Do you want to play games?</source>
+            <translation>तुम्हाला गेम खेळायचे आहेत का?</translation>
+        </message>
+        <message>
+            <source>Sets this PC up for Steam. Most Windows games run here without Windows.</source>
+            <translation>हा PC Steam साठी तयार करते. बहुतेक Windows गेम इथे Windows शिवाय चालतात.</translation>
+        </message>
+        <message>
+            <source>Takes a few minutes after install, plus disk space for the games.</source>
+            <translation>इंस्टॉलनंतर काही मिनिटे लागतात, शिवाय गेमसाठी डिस्कवर जागा लागते.</translation>
+        </message>
+        <message>
+            <source>Do you want the Wild OS apps?</source>
+            <translation>तुम्हाला Wild OS ची ॲप्स हवी आहेत का?</translation>
+        </message>
+        <message>
+            <source>Wild OS comes with its own office apps: Write for documents, Tables for spreadsheets and Slides for presentations, plus Mail, Calendar and Notes. Music, Videos, PDF and Capture come either way.</source>
+            <translation>Wild OS ची स्वतःची ऑफिस ॲप्स आहेत: दस्तऐवजांसाठी Write, स्प्रेडशीट्ससाठी Tables आणि सादरीकरणांसाठी Slides, शिवाय मेल, कॅलेंडर आणि टिपा. संगीत, व्हिडिओ, PDF आणि कॅप्चर कोणत्याही परिस्थितीत मिळतात.</translation>
+        </message>
+        <message>
+            <source>Yes, all of them</source>
+            <translation>होय, सर्व</translation>
+        </message>
+        <message>
+            <source>Let me choose</source>
+            <translation>मला निवडू द्या</translation>
+        </message>
+        <message>
+            <source>No, keep it bare</source>
+            <translation>नाही, फक्त मूलभूत ठेवा</translation>
+        </message>
+        <message>
+            <source>Which browser do you want?</source>
+            <translation>तुम्हाला कोणता ब्राउझर हवा आहे?</translation>
+        </message>
+        <message>
+            <source>Brave is built in and blocks adverts and trackers. Any other is installed when you first sign in and becomes your default.</source>
+            <translation>Brave आधीपासूनच आहे आणि जाहिराती व ट्रॅकर रोखतो. दुसरा कोणताही निवडल्यास तो तुम्ही पहिल्यांदा साइन इन करता तेव्हा इंस्टॉल होतो आणि तुमचा डीफॉल्ट बनतो.</translation>
+        </message>
+        <message>
+            <source>How should Wild OS run?</source>
+            <translation>Wild OS कसे चालावे?</translation>
+        </message>
+        <message>
+            <source>Full experience</source>
+            <translation>संपूर्ण अनुभव</translation>
+        </message>
+        <message>
+            <source>Glass, animations and widgets, tuned for speed. Best with 8 GB of memory or more.</source>
+            <translation>ग्लास, ॲनिमेशन आणि विजेट्स, वेगासाठी तयार केलेले. 8 GB किंवा जास्त मेमरी असल्यास सर्वोत्तम.</translation>
+        </message>
+        <message>
+            <source>Light on memory</source>
+            <translation>कमी मेमरी वापर</translation>
+        </message>
+        <message>
+            <source>Less running in the background, and memory compressed when idle. Best on older PCs.</source>
+            <translation>बॅकग्राउंडमध्ये कमी गोष्टी चालतात, आणि वापर नसताना मेमरी कॉम्प्रेस होते. जुन्या PC साठी सर्वोत्तम.</translation>
+        </message>
+        <message>
+            <source>Can this PC do it?</source>
+            <translation>या PC ला हे जमेल का?</translation>
+        </message>
+        <message>
+            <source>Memory</source>
+            <translation>मेमरी</translation>
+        </message>
+        <message>
+            <source>%1 GB in this PC. It needs 8 GB.</source>
+            <translation>या PC मध्ये %1 GB आहे. 8 GB लागते.</translation>
+        </message>
+        <message>
+            <source>Virtualisation</source>
+            <translation>व्हर्च्युअलायझेशन</translation>
+        </message>
+        <message>
+            <source>Switched on.</source>
+            <translation>चालू आहे.</translation>
+        </message>
+        <message>
+            <source>Switched off in this PC's firmware. It has to be on first, and takes a minute.</source>
+            <translation>या PC च्या फर्मवेअरमध्ये बंद आहे. आधी ते चालू करावे लागेल, त्याला एक मिनिट लागतो.</translation>
+        </message>
+        <message>
+            <source>Show me how</source>
+            <translation>कसे ते दाखवा</translation>
+        </message>
+        <message>
+            <source>Windows licence</source>
+            <translation>Windows परवाना</translation>
+        </message>
+        <message>
+            <source>This PC came with Windows 11 Pro, so its own licence is used. Nothing to buy.</source>
+            <translation>हा PC Windows 11 Pro सह आला होता, त्यामुळे त्याचाच परवाना वापरला जाईल. काहीही विकत घ्यायचे नाही.</translation>
+        </message>
+        <message>
+            <source>This PC came with Windows Home. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>हा PC Windows Home सह आला होता. सेटअपदरम्यान तुमच्याकडे Windows 11 Pro की मागितली जाईल.</translation>
+        </message>
+        <message>
+            <source>This PC came with a Windows licence, so it is used. If it is for Windows Home, you will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>हा PC Windows परवान्यासह आला होता, त्यामुळे तोच वापरला जाईल. तो Windows Home चा असल्यास, सेटअपदरम्यान तुमच्याकडे Windows 11 Pro की मागितली जाईल.</translation>
+        </message>
+        <message>
+            <source>No Windows licence was found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>या PC वर Windows परवाना सापडला नाही. सेटअपदरम्यान तुमच्याकडे Windows 11 Pro की मागितली जाईल.</translation>
+        </message>
+        <message>
+            <source>Disk space</source>
+            <translation>डिस्कवरील जागा</translation>
+        </message>
+        <message>
+            <source>About 45 GB, so give Wild OS at least 85 GB when you choose where to install.</source>
+            <translation>सुमारे 45 GB, त्यामुळे कुठे इंस्टॉल करायचे ते निवडताना Wild OS ला किमान 85 GB द्या.</translation>
+        </message>
+        <message>
+            <source>Your choices</source>
+            <translation>तुमच्या निवडी</translation>
+        </message>
+        <message>
+            <source>Memory Windows may use</source>
+            <translation>Windows किती मेमरी वापरू शकते</translation>
+        </message>
+        <message>
+            <source>Only while a Windows program is open</source>
+            <translation>फक्त Windows प्रोग्राम उघडा असताना</translation>
+        </message>
+        <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>When to set it up</source>
+            <translation>कधी सेट अप करायचे</translation>
+        </message>
+        <message>
+            <source>About 35 minutes in the background. You can use the PC meanwhile</source>
+            <translation>बॅकग्राउंडमध्ये सुमारे 35 मिनिटे. तोपर्यंत तुम्ही PC वापरू शकता</translation>
+        </message>
+        <message>
+            <source>Straight after install</source>
+            <translation>इंस्टॉलनंतर लगेच</translation>
+        </message>
+        <message>
+            <source>I'll start it later</source>
+            <translation>मी ते नंतर सुरू करेन</translation>
+        </message>
+        <message>
+            <source>I accept Microsoft's licence terms for Windows 11</source>
+            <translation>मला Windows 11 साठी Microsoft च्या परवाना अटी मान्य आहेत</translation>
+        </message>
+        <message>
+            <source>I accept Microsoft's licence terms for %1</source>
+            <translation>मला %1 साठी Microsoft च्या परवाना अटी मान्य आहेत</translation>
+        </message>
+        <message>
+            <source>Where do you get your games?</source>
+            <translation>तुम्ही तुमचे गेम कुठून घेता?</translation>
+        </message>
+        <message>
+            <source>Steam</source>
+            <translation>Steam</translation>
+        </message>
+        <message>
+            <source>The biggest store. Most Windows games on it run here as they are.</source>
+            <translation>सर्वात मोठे स्टोअर. त्यावरील बहुतेक Windows गेम इथे जसेच्या तसे चालतात.</translation>
+        </message>
+        <message>
+            <source>Epic Games and GOG</source>
+            <translation>Epic Games आणि GOG</translation>
+        </message>
+        <message>
+            <source>Both in one place, through the Heroic app.</source>
+            <translation>दोन्ही एकाच ठिकाणी, Heroic ॲपद्वारे.</translation>
+        </message>
+        <message>
+            <source>Do you play online games with anti-cheat?</source>
+            <translation>तुम्ही अँटी-चीट असलेले ऑनलाइन गेम खेळता का?</translation>
+        </message>
+        <message>
+            <source>Some multiplayer games only start on a PC that can prove it hasn't been tampered with. Saying yes gets this PC ready for them.</source>
+            <translation>काही मल्टिप्लेअर गेम फक्त अशाच PC वर सुरू होतात जो आपल्यात छेडछाड झालेली नाही हे सिद्ध करू शकतो. होय म्हटल्यास हा PC त्यांच्यासाठी तयार होतो.</translation>
+        </message>
+        <message>
+            <source>Started the modern way</source>
+            <translation>आधुनिक पद्धतीने सुरू झाला</translation>
+        </message>
+        <message>
+            <source>Started the old way</source>
+            <translation>जुन्या पद्धतीने सुरू झाला</translation>
+        </message>
+        <message>
+            <source>This installer was started in UEFI mode.</source>
+            <translation>हा इंस्टॉलर UEFI मोडमध्ये सुरू झाला आहे.</translation>
+        </message>
+        <message>
+            <source>This installer was started in legacy mode, where anti-cheat can never work. Restart it in UEFI mode first.</source>
+            <translation>हा इंस्टॉलर legacy मोडमध्ये सुरू झाला आहे, जिथे अँटी-चीट कधीच काम करू शकत नाही. आधी तो UEFI मोडमध्ये पुन्हा सुरू करा.</translation>
+        </message>
+        <message>
+            <source>Secure Boot</source>
+            <translation>Secure Boot</translation>
+        </message>
+        <message>
+            <source>Switched off. Wild OS walks you through turning it on after the install.</source>
+            <translation>बंद आहे. इंस्टॉलनंतर ते कसे चालू करायचे हे Wild OS तुम्हाला टप्प्याटप्प्याने दाखवेल.</translation>
+        </message>
+        <message>
+            <source>Security chip</source>
+            <translation>सुरक्षा चिप</translation>
+        </message>
+        <message>
+            <source>This PC has a TPM 2.0 chip.</source>
+            <translation>या PC मध्ये TPM 2.0 चिप आहे.</translation>
+        </message>
+        <message>
+            <source>These games need a TPM 2.0 chip and this PC doesn't have one.</source>
+            <translation>या गेमना TPM 2.0 चिप लागते आणि या PC मध्ये ती नाही.</translation>
+        </message>
+        <message>
+            <source>Turned on for you: 32-bit support, which Steam and many games need.</source>
+            <translation>तुमच्यासाठी चालू केले: 32-बिट सपोर्ट, जो Steam आणि अनेक गेमना लागतो.</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>नाही</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>होय</translation>
+        </message>
+    </context>
+    <context>
         <name>show</name>
         <message>
             <source>Prepare disk</source>
@@ -1825,6 +2220,62 @@ There was no output from the command.</source>
         <message>
             <source>Takes about 10 minutes. Keep the computer plugged in; you can keep using this trial while it installs.</source>
             <translation>सुमारे 10 मिनिटे लागतात. संगणक विजेला जोडलेला ठेवा; इंस्टॉल होत असताना तुम्ही ही चाचणी आवृत्ती वापरत राहू शकता.</translation>
+        </message>
+        <message>
+            <source>Steam</source>
+            <translation>Steam</translation>
+        </message>
+        <message>
+            <source>Heroic</source>
+            <translation>Heroic</translation>
+        </message>
+        <message>
+            <source>Anti-cheat</source>
+            <translation>अँटी-चीट</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows प्रोग्राम</translation>
+        </message>
+        <message>
+            <source>%1 and Music, Videos, PDF and Capture, without the office apps</source>
+            <translation>%1 आणि संगीत, व्हिडिओ, PDF व कॅप्चर, ऑफिस ॲप्सशिवाय</translation>
+        </message>
+        <message>
+            <source>%1 and %2 of the 5 office apps</source>
+            <translation>%1 आणि 5 पैकी %2 ऑफिस ॲप्स</translation>
+        </message>
+        <message>
+            <source>%1 and all the Wild OS apps</source>
+            <translation>%1 आणि Wild OS ची सर्व ॲप्स</translation>
+        </message>
+        <message>
+            <source>Comes with</source>
+            <translation>सोबत</translation>
+        </message>
+        <message>
+            <source>Runs</source>
+            <translation>चालण्याची पद्धत</translation>
+        </message>
+        <message>
+            <source>Light on memory</source>
+            <translation>कमी मेमरी वापर</translation>
+        </message>
+        <message>
+            <source>Full experience</source>
+            <translation>संपूर्ण अनुभव</translation>
+        </message>
+        <message>
+            <source>After you sign in</source>
+            <translation>साइन इन केल्यानंतर</translation>
+        </message>
+        <message>
+            <source>%1, set up in the background</source>
+            <translation>%1, बॅकग्राउंडमध्ये सेट अप होईल</translation>
+        </message>
+        <message>
+            <source>Nothing more to set up</source>
+            <translation>आणखी काही सेट अप करायचे नाही</translation>
         </message>
     </context>
     <context>

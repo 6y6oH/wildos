@@ -521,6 +521,26 @@
             <source>Continue</source>
             <translation>Continuer</translation>
         </message>
+        <message>
+            <source>Taskbar style</source>
+            <translation>Style de la barre des tâches</translation>
+        </message>
+        <message>
+            <source>Docked</source>
+            <translation>Ancrée</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen, like Windows</source>
+            <translation>Le long du bord de l'écran, comme dans Windows</translation>
+        </message>
+        <message>
+            <source>Floating</source>
+            <translation>Flottante</translation>
+        </message>
+        <message>
+            <source>Rounded panels just above the edge</source>
+            <translation>Panneaux arrondis juste au-dessus du bord</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

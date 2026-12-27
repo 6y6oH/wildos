@@ -104,7 +104,7 @@ Item {
         case setupStep:
             switch (Installer.setupPage) {
             case "win":
-                return Installer.setupBlocked ? qsTr("Accept Microsoft's licence terms below to set Windows up straight after install.")
+                return Installer.setupBlocked ? qsTr("Accept Microsoft's licence terms to set Windows up straight after install.")
                                               : qsTr("Later, this is under Settings, Windows apps.");
             case "game":
                 return qsTr("Later, this is under Settings, Gaming.");

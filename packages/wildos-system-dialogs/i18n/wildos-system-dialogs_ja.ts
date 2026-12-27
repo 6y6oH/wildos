@@ -393,6 +393,113 @@
         </message>
     </context>
     <context>
+        <name>FirstSetupCard</name>
+        <message>
+            <source>Your setup is finished</source>
+            <translation>セットアップが完了しました</translation>
+        </message>
+        <message>
+            <source>Finishing your setup</source>
+            <translation>セットアップの仕上げをしています</translation>
+        </message>
+        <message>
+            <source>Browser</source>
+            <translation>ブラウザー</translation>
+        </message>
+        <message>
+            <source>Steam and 32-bit support</source>
+            <translation>Steam と 32 ビット サポート</translation>
+        </message>
+        <message>
+            <source>Heroic, for Epic Games and GOG</source>
+            <translation>Heroic (Epic Games と GOG 用)</translation>
+        </message>
+        <message>
+            <source>Anti-cheat</source>
+            <translation>アンチチート</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows プログラム</translation>
+        </message>
+        <message>
+            <source>Didn't finish</source>
+            <translation>完了しませんでした</translation>
+        </message>
+        <message>
+            <source>Needs one restart</source>
+            <translation>再起動が 1 回必要です</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>完了</translation>
+        </message>
+        <message>
+            <source>About %1 min</source>
+            <translation>約 %1 分</translation>
+        </message>
+        <message>
+            <source>Waiting</source>
+            <translation>待機中</translation>
+        </message>
+        <message>
+            <source>Try again, or get it from the Store.</source>
+            <translation>もう一度試すか、Store から入手してください。</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Windows apps.</source>
+            <translation>もう一度試すか、「設定」の「Windows アプリ」でセットアップしてください。</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Gaming.</source>
+            <translation>もう一度試すか、「設定」の「ゲーム」でセットアップしてください。</translation>
+        </message>
+        <message>
+            <source>Set it up in Settings, Windows apps.</source>
+            <translation>「設定」の「Windows アプリ」でセットアップしてください。</translation>
+        </message>
+        <message>
+            <source>Some games also need Secure Boot, in Settings, Gaming.</source>
+            <translation>一部のゲームには セキュア ブート も必要です。「設定」の「ゲーム」で確認できます。</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>非表示</translation>
+        </message>
+        <message>
+            <source>Anti-cheat starts working after a restart. Open apps are asked to save first.</source>
+            <translation>アンチチートは再起動後に使えるようになります。開いているアプリには、先に保存するよう求めます。</translation>
+        </message>
+        <message>
+            <source>Everything you chose when installing is ready.</source>
+            <translation>インストール時に選んだものは、すべて準備できました。</translation>
+        </message>
+        <message>
+            <source>You can use the PC while this runs.</source>
+            <translation>この処理の間も PC を使えます。</translation>
+        </message>
+        <message>
+            <source>Waiting for the internet. You can use the PC while this runs.</source>
+            <translation>インターネット接続を待っています。この処理の間も PC を使えます。</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>後で</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>閉じる</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>今すぐ再起動</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>再試行</translation>
+        </message>
+    </context>
+    <context>
         <name>GameReadyCard</name>
         <message>
             <source>Restart to finish</source>

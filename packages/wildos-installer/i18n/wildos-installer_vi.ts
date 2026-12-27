@@ -689,6 +689,62 @@ The installer will quit and all changes will be lost.</source>
             <source>Got it</source>
             <translation>Đã hiểu</translation>
         </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Thiết lập của bạn</translation>
+        </message>
+        <message>
+            <source>A few questions about how you will use this PC. Each yes adds a screen with the details. Anything you skip can be set up later in Settings.</source>
+            <translation>Vài câu hỏi về cách bạn sẽ dùng PC này. Mỗi câu trả lời "Có" sẽ thêm một màn hình chi tiết. Những gì bạn bỏ qua đều có thể thiết lập sau trong Cài đặt.</translation>
+        </message>
+        <message>
+            <source>Turning on virtualisation</source>
+            <translation>Bật ảo hóa</translation>
+        </message>
+        <message>
+            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
+            <translation>Chương trình Windows chạy trong một bản Windows cần đến tính năng ảo hóa của bộ xử lý. Đây là một mục cài đặt trong firmware của PC, tức menu hiện ra trước khi mọi thứ khác khởi động. Bật lên không làm thay đổi gì khác.</translation>
+        </message>
+        <message>
+            <source>What it is called</source>
+            <translation>Tên của mục này</translation>
+        </message>
+        <message>
+            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
+            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V hoặc SVM Mode. Thường nằm trong Advanced, CPU Configuration hoặc Security.</translation>
+        </message>
+        <message>
+            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
+            <translation>Khởi động lại máy tính. Khi máy khởi động, hãy nhấn phím hiện trên màn hình cho Setup hoặc BIOS, thường là F2, Delete, F10 hoặc Esc.</translation>
+        </message>
+        <message>
+            <source>Find the virtualisation setting and set it to Enabled.</source>
+            <translation>Tìm mục cài đặt ảo hóa và đặt thành Enabled (Bật).</translation>
+        </message>
+        <message>
+            <source>Save and exit, usually with F10, and start this installer again.</source>
+            <translation>Lưu và thoát, thường bằng F10, rồi khởi động lại trình cài đặt này.</translation>
+        </message>
+        <message>
+            <source>Starting the installer in UEFI mode</source>
+            <translation>Khởi động trình cài đặt ở chế độ UEFI</translation>
+        </message>
+        <message>
+            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
+            <translation>Trình cài đặt này đã khởi động theo cách cũ, chế độ BIOS cũ (legacy). Wild OS vẫn cài đặt tốt như vậy, nhưng trò chơi có chống gian lận cần PC khởi động theo cách mới, UEFI, và có Secure Boot.</translation>
+        </message>
+        <message>
+            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
+            <translation>Khởi động lại máy tính khi vẫn cắm USB. Khi máy khởi động, hãy nhấn phím mở menu khởi động, thường là F12, F11, F8 hoặc Esc.</translation>
+        </message>
+        <message>
+            <source>Pick the USB stick's entry that starts with UEFI.</source>
+            <translation>Chọn mục của USB bắt đầu bằng UEFI.</translation>
+        </message>
+        <message>
+            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
+            <translation>Nếu không có mục UEFI, hãy mở cài đặt firmware (thường là F2 hoặc Delete), tắt hỗ trợ CSM hoặc Legacy, lưu rồi thử lại.</translation>
+        </message>
     </context>
     <context>
         <name>Installer</name>
@@ -998,6 +1054,26 @@ Không có đầu ra từ lệnh.</translation>
             <source>Close the installer</source>
             <translation>Đóng trình cài đặt</translation>
         </message>
+        <message>
+            <source>Accept Microsoft's licence terms to set Windows up straight after install.</source>
+            <translation>Hãy chấp nhận điều khoản cấp phép của Microsoft để thiết lập Windows ngay sau khi cài đặt.</translation>
+        </message>
+        <message>
+            <source>Later, this is under Settings, Windows apps.</source>
+            <translation>Sau này, mục này nằm trong Cài đặt, Ứng dụng Windows.</translation>
+        </message>
+        <message>
+            <source>Later, this is under Settings, Gaming.</source>
+            <translation>Sau này, mục này nằm trong Cài đặt, Trò chơi.</translation>
+        </message>
+        <message>
+            <source>Later, these are in the Store, under Wild OS.</source>
+            <translation>Sau này, các ứng dụng này có trong Store, ở mục Wild OS.</translation>
+        </message>
+        <message>
+            <source>Anything you skip can be set up later in Settings.</source>
+            <translation>Những gì bạn bỏ qua đều có thể thiết lập sau trong Cài đặt.</translation>
+        </message>
     </context>
     <context>
         <name>calamares-sidebar</name>
@@ -1044,6 +1120,22 @@ Không có đầu ra từ lệnh.</translation>
         <message>
             <source>Close the installer</source>
             <translation>Đóng trình cài đặt</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Thiết lập của bạn</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Chương trình Windows</translation>
+        </message>
+        <message>
+            <source>Games</source>
+            <translation>Trò chơi</translation>
+        </message>
+        <message>
+            <source>Apps</source>
+            <translation>Ứng dụng</translation>
         </message>
     </context>
     <context>
@@ -1550,6 +1642,309 @@ Không có đầu ra từ lệnh.</translation>
         </message>
     </context>
     <context>
+        <name>setup</name>
+        <message>
+            <source>Write</source>
+            <translation>Write</translation>
+        </message>
+        <message>
+            <source>Tables</source>
+            <translation>Tables</translation>
+        </message>
+        <message>
+            <source>Slides</source>
+            <translation>Slides</translation>
+        </message>
+        <message>
+            <source>Mail and Calendar</source>
+            <translation>Thư và Lịch</translation>
+        </message>
+        <message>
+            <source>Notes</source>
+            <translation>Ghi chú</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Thiết lập của bạn</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Chương trình Windows</translation>
+        </message>
+        <message>
+            <source>Games</source>
+            <translation>Trò chơi</translation>
+        </message>
+        <message>
+            <source>Apps</source>
+            <translation>Ứng dụng</translation>
+        </message>
+        <message>
+            <source>A few questions. Any answer can be changed later in Settings.</source>
+            <translation>Vài câu hỏi. Mọi câu trả lời đều có thể thay đổi sau trong Cài đặt.</translation>
+        </message>
+        <message>
+            <source>A real copy of Windows runs out of sight. Its programs appear in Start like any other app.</source>
+            <translation>Một bản Windows thật chạy ngầm, bạn không nhìn thấy. Các chương trình của nó xuất hiện trong menu Bắt đầu như mọi ứng dụng khác.</translation>
+        </message>
+        <message>
+            <source>Pick where your games come from. Wild OS installs those and turns on what they need.</source>
+            <translation>Chọn nơi bạn lấy trò chơi. Wild OS sẽ cài những ứng dụng đó và bật những gì chúng cần.</translation>
+        </message>
+        <message>
+            <source>Untick anything you don't want. It all stays in the Store.</source>
+            <translation>Bỏ chọn những gì bạn không muốn. Tất cả vẫn có trong Store.</translation>
+        </message>
+        <message>
+            <source>Do you want to run Windows programs?</source>
+            <translation>Bạn có muốn chạy chương trình Windows không?</translation>
+        </message>
+        <message>
+            <source>Microsoft Office and other Windows programs open beside your other apps, using a real copy of Windows kept in the background.</source>
+            <translation>Microsoft Office và các chương trình Windows khác mở bên cạnh những ứng dụng khác của bạn, nhờ một bản Windows thật chạy trong nền.</translation>
+        </message>
+        <message>
+            <source>This PC has %1 GB of memory and this needs 8 GB, so it can't be turned on here.</source>
+            <translation>PC này có %1 GB bộ nhớ, còn tính năng này cần 8 GB, nên không thể bật ở đây.</translation>
+        </message>
+        <message>
+            <source>Takes about 45 GB of disk, 8 GB of memory and a Windows 11 Pro licence.</source>
+            <translation>Cần khoảng 45 GB ổ đĩa, 8 GB bộ nhớ và giấy phép Windows 11 Pro.</translation>
+        </message>
+        <message>
+            <source>Do you want to play games?</source>
+            <translation>Bạn có muốn chơi trò chơi không?</translation>
+        </message>
+        <message>
+            <source>Sets this PC up for Steam. Most Windows games run here without Windows.</source>
+            <translation>Thiết lập PC này để dùng Steam. Hầu hết trò chơi Windows chạy được ở đây mà không cần Windows.</translation>
+        </message>
+        <message>
+            <source>Takes a few minutes after install, plus disk space for the games.</source>
+            <translation>Mất vài phút sau khi cài đặt, cộng thêm dung lượng ổ đĩa cho trò chơi.</translation>
+        </message>
+        <message>
+            <source>Do you want the Wild OS apps?</source>
+            <translation>Bạn có muốn dùng các ứng dụng Wild OS không?</translation>
+        </message>
+        <message>
+            <source>Wild OS comes with its own office apps: Write for documents, Tables for spreadsheets and Slides for presentations, plus Mail, Calendar and Notes. Music, Videos, PDF and Capture come either way.</source>
+            <translation>Wild OS có sẵn các ứng dụng văn phòng riêng: Write cho văn bản, Tables cho bảng tính và Slides cho bản trình bày, cùng với Thư, Lịch và Ghi chú. Nhạc, Video, PDF và Capture luôn có sẵn dù bạn chọn gì.</translation>
+        </message>
+        <message>
+            <source>Yes, all of them</source>
+            <translation>Có, tất cả</translation>
+        </message>
+        <message>
+            <source>Let me choose</source>
+            <translation>Để tôi chọn</translation>
+        </message>
+        <message>
+            <source>No, keep it bare</source>
+            <translation>Không, giữ tối giản</translation>
+        </message>
+        <message>
+            <source>Which browser do you want?</source>
+            <translation>Bạn muốn dùng trình duyệt nào?</translation>
+        </message>
+        <message>
+            <source>Brave is built in and blocks adverts and trackers. Any other is installed when you first sign in and becomes your default.</source>
+            <translation>Brave có sẵn và chặn quảng cáo cùng trình theo dõi. Trình duyệt khác sẽ được cài khi bạn đăng nhập lần đầu và trở thành trình duyệt mặc định.</translation>
+        </message>
+        <message>
+            <source>How should Wild OS run?</source>
+            <translation>Wild OS nên chạy như thế nào?</translation>
+        </message>
+        <message>
+            <source>Full experience</source>
+            <translation>Trải nghiệm đầy đủ</translation>
+        </message>
+        <message>
+            <source>Glass, animations and widgets, tuned for speed. Best with 8 GB of memory or more.</source>
+            <translation>Hiệu ứng kính, hoạt hình và tiện ích, được tinh chỉnh để chạy nhanh. Phù hợp nhất với PC có từ 8 GB bộ nhớ trở lên.</translation>
+        </message>
+        <message>
+            <source>Light on memory</source>
+            <translation>Tiết kiệm bộ nhớ</translation>
+        </message>
+        <message>
+            <source>Less running in the background, and memory compressed when idle. Best on older PCs.</source>
+            <translation>Ít thứ chạy trong nền hơn, và bộ nhớ được nén khi không dùng đến. Phù hợp nhất với PC cũ.</translation>
+        </message>
+        <message>
+            <source>Can this PC do it?</source>
+            <translation>PC này có đáp ứng được không?</translation>
+        </message>
+        <message>
+            <source>Memory</source>
+            <translation>Bộ nhớ</translation>
+        </message>
+        <message>
+            <source>%1 GB in this PC. It needs 8 GB.</source>
+            <translation>PC này có %1 GB. Cần 8 GB.</translation>
+        </message>
+        <message>
+            <source>Virtualisation</source>
+            <translation>Ảo hóa</translation>
+        </message>
+        <message>
+            <source>Switched on.</source>
+            <translation>Đang bật.</translation>
+        </message>
+        <message>
+            <source>Switched off in this PC's firmware. It has to be on first, and takes a minute.</source>
+            <translation>Đang tắt trong firmware của PC này. Cần bật trước, chỉ mất một phút.</translation>
+        </message>
+        <message>
+            <source>Show me how</source>
+            <translation>Chỉ cho tôi cách làm</translation>
+        </message>
+        <message>
+            <source>Windows licence</source>
+            <translation>Giấy phép Windows</translation>
+        </message>
+        <message>
+            <source>This PC came with Windows 11 Pro, so its own licence is used. Nothing to buy.</source>
+            <translation>PC này có sẵn Windows 11 Pro, nên sẽ dùng chính giấy phép đó. Không cần mua gì.</translation>
+        </message>
+        <message>
+            <source>This PC came with Windows Home. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>PC này có sẵn Windows Home. Bạn sẽ được yêu cầu nhập khóa Windows 11 Pro trong lúc thiết lập.</translation>
+        </message>
+        <message>
+            <source>This PC came with a Windows licence, so it is used. If it is for Windows Home, you will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>PC này có sẵn giấy phép Windows, nên sẽ dùng giấy phép đó. Nếu là giấy phép Windows Home, bạn sẽ được yêu cầu nhập khóa Windows 11 Pro trong lúc thiết lập.</translation>
+        </message>
+        <message>
+            <source>No Windows licence was found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>Không tìm thấy giấy phép Windows trên PC này. Bạn sẽ được yêu cầu nhập khóa Windows 11 Pro trong lúc thiết lập.</translation>
+        </message>
+        <message>
+            <source>Disk space</source>
+            <translation>Dung lượng ổ đĩa</translation>
+        </message>
+        <message>
+            <source>About 45 GB, so give Wild OS at least 85 GB when you choose where to install.</source>
+            <translation>Khoảng 45 GB, nên hãy dành cho Wild OS ít nhất 85 GB khi chọn nơi cài đặt.</translation>
+        </message>
+        <message>
+            <source>Your choices</source>
+            <translation>Lựa chọn của bạn</translation>
+        </message>
+        <message>
+            <source>Memory Windows may use</source>
+            <translation>Bộ nhớ Windows được dùng</translation>
+        </message>
+        <message>
+            <source>Only while a Windows program is open</source>
+            <translation>Chỉ khi có chương trình Windows đang mở</translation>
+        </message>
+        <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>When to set it up</source>
+            <translation>Khi nào thiết lập</translation>
+        </message>
+        <message>
+            <source>About 35 minutes in the background. You can use the PC meanwhile</source>
+            <translation>Khoảng 35 phút trong nền. Trong lúc đó bạn vẫn dùng được PC</translation>
+        </message>
+        <message>
+            <source>Straight after install</source>
+            <translation>Ngay sau khi cài đặt</translation>
+        </message>
+        <message>
+            <source>I'll start it later</source>
+            <translation>Tôi sẽ tự bắt đầu sau</translation>
+        </message>
+        <message>
+            <source>I accept Microsoft's licence terms for Windows 11</source>
+            <translation>Tôi chấp nhận điều khoản cấp phép của Microsoft cho Windows 11</translation>
+        </message>
+        <message>
+            <source>I accept Microsoft's licence terms for %1</source>
+            <translation>Tôi chấp nhận điều khoản cấp phép của Microsoft cho %1</translation>
+        </message>
+        <message>
+            <source>Where do you get your games?</source>
+            <translation>Bạn lấy trò chơi từ đâu?</translation>
+        </message>
+        <message>
+            <source>Steam</source>
+            <translation>Steam</translation>
+        </message>
+        <message>
+            <source>The biggest store. Most Windows games on it run here as they are.</source>
+            <translation>Cửa hàng lớn nhất. Hầu hết trò chơi Windows trên đó chạy được ngay ở đây.</translation>
+        </message>
+        <message>
+            <source>Epic Games and GOG</source>
+            <translation>Epic Games và GOG</translation>
+        </message>
+        <message>
+            <source>Both in one place, through the Heroic app.</source>
+            <translation>Cả hai ở cùng một nơi, qua ứng dụng Heroic.</translation>
+        </message>
+        <message>
+            <source>Do you play online games with anti-cheat?</source>
+            <translation>Bạn có chơi trò chơi trực tuyến có chống gian lận không?</translation>
+        </message>
+        <message>
+            <source>Some multiplayer games only start on a PC that can prove it hasn't been tampered with. Saying yes gets this PC ready for them.</source>
+            <translation>Một số trò chơi nhiều người chỉ khởi động trên PC chứng minh được là chưa bị can thiệp. Chọn "Có" để chuẩn bị PC này cho các trò chơi đó.</translation>
+        </message>
+        <message>
+            <source>Started the modern way</source>
+            <translation>Khởi động theo cách mới</translation>
+        </message>
+        <message>
+            <source>Started the old way</source>
+            <translation>Khởi động theo cách cũ</translation>
+        </message>
+        <message>
+            <source>This installer was started in UEFI mode.</source>
+            <translation>Trình cài đặt này đã khởi động ở chế độ UEFI.</translation>
+        </message>
+        <message>
+            <source>This installer was started in legacy mode, where anti-cheat can never work. Restart it in UEFI mode first.</source>
+            <translation>Trình cài đặt này đã khởi động ở chế độ cũ (legacy), nơi chống gian lận không thể hoạt động. Trước tiên hãy khởi động lại ở chế độ UEFI.</translation>
+        </message>
+        <message>
+            <source>Secure Boot</source>
+            <translation>Secure Boot</translation>
+        </message>
+        <message>
+            <source>Switched off. Wild OS walks you through turning it on after the install.</source>
+            <translation>Đang tắt. Wild OS sẽ hướng dẫn bạn từng bước để bật sau khi cài đặt.</translation>
+        </message>
+        <message>
+            <source>Security chip</source>
+            <translation>Chip bảo mật</translation>
+        </message>
+        <message>
+            <source>This PC has a TPM 2.0 chip.</source>
+            <translation>PC này có chip TPM 2.0.</translation>
+        </message>
+        <message>
+            <source>These games need a TPM 2.0 chip and this PC doesn't have one.</source>
+            <translation>Các trò chơi này cần chip TPM 2.0 và PC này không có.</translation>
+        </message>
+        <message>
+            <source>Turned on for you: 32-bit support, which Steam and many games need.</source>
+            <translation>Đã bật sẵn cho bạn: hỗ trợ 32 bit, thứ mà Steam và nhiều trò chơi cần.</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Không</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Có</translation>
+        </message>
+    </context>
+    <context>
         <name>show</name>
         <message>
             <source>Prepare disk</source>
@@ -1822,6 +2217,62 @@ Không có đầu ra từ lệnh.</translation>
         <message>
             <source>Takes about 10 minutes. Keep the computer plugged in; you can keep using this trial while it installs.</source>
             <translation>Mất khoảng 10 phút. Hãy cắm điện cho máy tính; bạn có thể tiếp tục dùng bản dùng thử này trong khi cài đặt.</translation>
+        </message>
+        <message>
+            <source>Steam</source>
+            <translation>Steam</translation>
+        </message>
+        <message>
+            <source>Heroic</source>
+            <translation>Heroic</translation>
+        </message>
+        <message>
+            <source>Anti-cheat</source>
+            <translation>Chống gian lận</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Chương trình Windows</translation>
+        </message>
+        <message>
+            <source>%1 and Music, Videos, PDF and Capture, without the office apps</source>
+            <translation>%1 cùng Nhạc, Video, PDF và Capture, không có ứng dụng văn phòng</translation>
+        </message>
+        <message>
+            <source>%1 and %2 of the 5 office apps</source>
+            <translation>%1 và %2 trong 5 ứng dụng văn phòng</translation>
+        </message>
+        <message>
+            <source>%1 and all the Wild OS apps</source>
+            <translation>%1 và tất cả ứng dụng Wild OS</translation>
+        </message>
+        <message>
+            <source>Comes with</source>
+            <translation>Kèm theo</translation>
+        </message>
+        <message>
+            <source>Runs</source>
+            <translation>Cách chạy</translation>
+        </message>
+        <message>
+            <source>Light on memory</source>
+            <translation>Tiết kiệm bộ nhớ</translation>
+        </message>
+        <message>
+            <source>Full experience</source>
+            <translation>Trải nghiệm đầy đủ</translation>
+        </message>
+        <message>
+            <source>After you sign in</source>
+            <translation>Sau khi đăng nhập</translation>
+        </message>
+        <message>
+            <source>%1, set up in the background</source>
+            <translation>%1, thiết lập trong nền</translation>
+        </message>
+        <message>
+            <source>Nothing more to set up</source>
+            <translation>Không còn gì cần thiết lập</translation>
         </message>
     </context>
     <context>

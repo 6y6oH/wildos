@@ -24,7 +24,12 @@ class Setup : public QObject
     Q_PROPERTY(QString wallpaper READ wallpaper CONSTANT)
     Q_PROPERTY(int taskbarLayout READ taskbarLayout NOTIFY taskbarLayoutChanged)
     Q_PROPERTY(bool taskbarLayoutKnown READ taskbarLayoutKnown NOTIFY taskbarLayoutChanged)
+    // Panels floating above the edge rather than a bar along it, as
+    // Settings > Personalisation > Taskbar style sets it.
+    Q_PROPERTY(bool taskbarFloating READ taskbarFloating NOTIFY taskbarFloatingChanged)
     Q_PROPERTY(QString firstName READ firstName CONSTANT)
+    // The installer's Your setup step already asked about Windows programs.
+    Q_PROPERTY(bool windowsAsked READ windowsAsked CONSTANT)
 
 public:
     explicit Setup(QObject *parent = nullptr);
@@ -38,13 +43,16 @@ public:
     QString wallpaper() const { return m_wallpaper; }
     int taskbarLayout() const { return m_taskbarLayout; }
     bool taskbarLayoutKnown() const { return m_taskbarLayoutKnown; }
+    bool taskbarFloating() const { return m_taskbarFloating; }
     QString firstName() const;
+    static bool windowsAsked();
 
     Q_INVOKABLE void setAccent(const QColor &colour);
     Q_INVOKABLE bool hasColourScheme(const QString &name) const;
     Q_INVOKABLE void setColourScheme(const QString &name);
     Q_INVOKABLE void setAutomaticTheme();
     Q_INVOKABLE void setTaskbarLayout(int layout);
+    Q_INVOKABLE void setTaskbarFloating(bool floating);
     Q_INVOKABLE void finish();
     Q_INVOKABLE void quit();
 
@@ -66,6 +74,7 @@ Q_SIGNALS:
     void accentChanged();
     void colourSchemeChanged();
     void taskbarLayoutChanged();
+    void taskbarFloatingChanged();
 
 private:
     void readAccent();
@@ -82,4 +91,5 @@ private:
     QString m_wallpaper;
     int m_taskbarLayout = Centred;
     bool m_taskbarLayoutKnown = false;
+    bool m_taskbarFloating = false;
 };

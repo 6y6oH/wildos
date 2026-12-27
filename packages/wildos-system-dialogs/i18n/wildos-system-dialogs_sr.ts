@@ -393,6 +393,113 @@
         </message>
     </context>
     <context>
+        <name>FirstSetupCard</name>
+        <message>
+            <source>Your setup is finished</source>
+            <translation>Подешавање је завршено</translation>
+        </message>
+        <message>
+            <source>Finishing your setup</source>
+            <translation>Завршавање подешавања</translation>
+        </message>
+        <message>
+            <source>Browser</source>
+            <translation>Прегледач</translation>
+        </message>
+        <message>
+            <source>Steam and 32-bit support</source>
+            <translation>Steam и подршка за 32-битне апликације</translation>
+        </message>
+        <message>
+            <source>Heroic, for Epic Games and GOG</source>
+            <translation>Heroic, за Epic Games и GOG</translation>
+        </message>
+        <message>
+            <source>Anti-cheat</source>
+            <translation>Анти-чит</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows програми</translation>
+        </message>
+        <message>
+            <source>Didn't finish</source>
+            <translation>Није завршено</translation>
+        </message>
+        <message>
+            <source>Needs one restart</source>
+            <translation>Потребно је једно поновно покретање</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>Готово</translation>
+        </message>
+        <message>
+            <source>About %1 min</source>
+            <translation>Око %1 мин</translation>
+        </message>
+        <message>
+            <source>Waiting</source>
+            <translation>На чекању</translation>
+        </message>
+        <message>
+            <source>Try again, or get it from the Store.</source>
+            <translation>Покушајте поново или преузмите из продавнице Store.</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Windows apps.</source>
+            <translation>Покушајте поново или подесите у Подешавањима, под Windows апликације.</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Gaming.</source>
+            <translation>Покушајте поново или подесите у Подешавањима, под Игре.</translation>
+        </message>
+        <message>
+            <source>Set it up in Settings, Windows apps.</source>
+            <translation>Подесите у Подешавањима, под Windows апликације.</translation>
+        </message>
+        <message>
+            <source>Some games also need Secure Boot, in Settings, Gaming.</source>
+            <translation>Неким играма је потребан и Secure Boot. Налази се у Подешавањима, под Игре.</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Сакриј</translation>
+        </message>
+        <message>
+            <source>Anti-cheat starts working after a restart. Open apps are asked to save first.</source>
+            <translation>Анти-чит почиње да ради после поновног покретања. Отворене апликације ће вас прво питати да ли желите да сачувате измене.</translation>
+        </message>
+        <message>
+            <source>Everything you chose when installing is ready.</source>
+            <translation>Све што сте изабрали при инсталацији је спремно.</translation>
+        </message>
+        <message>
+            <source>You can use the PC while this runs.</source>
+            <translation>За то време можете да користите рачунар.</translation>
+        </message>
+        <message>
+            <source>Waiting for the internet. You can use the PC while this runs.</source>
+            <translation>Чека се интернет. За то време можете да користите рачунар.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Касније</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Затвори</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Поново покрени сада</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Покушај поново</translation>
+        </message>
+    </context>
+    <context>
         <name>GameReadyCard</name>
         <message>
             <source>Restart to finish</source>

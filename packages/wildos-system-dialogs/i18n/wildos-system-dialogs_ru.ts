@@ -393,6 +393,113 @@
         </message>
     </context>
     <context>
+        <name>FirstSetupCard</name>
+        <message>
+            <source>Your setup is finished</source>
+            <translation>Настройка завершена</translation>
+        </message>
+        <message>
+            <source>Finishing your setup</source>
+            <translation>Завершение настройки</translation>
+        </message>
+        <message>
+            <source>Browser</source>
+            <translation>Браузер</translation>
+        </message>
+        <message>
+            <source>Steam and 32-bit support</source>
+            <translation>Steam и поддержка 32-разрядных приложений</translation>
+        </message>
+        <message>
+            <source>Heroic, for Epic Games and GOG</source>
+            <translation>Heroic, для Epic Games и GOG</translation>
+        </message>
+        <message>
+            <source>Anti-cheat</source>
+            <translation>Античит</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Программы Windows</translation>
+        </message>
+        <message>
+            <source>Didn't finish</source>
+            <translation>Не завершено</translation>
+        </message>
+        <message>
+            <source>Needs one restart</source>
+            <translation>Нужна одна перезагрузка</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>Готово</translation>
+        </message>
+        <message>
+            <source>About %1 min</source>
+            <translation>Около %1 мин</translation>
+        </message>
+        <message>
+            <source>Waiting</source>
+            <translation>Ожидание</translation>
+        </message>
+        <message>
+            <source>Try again, or get it from the Store.</source>
+            <translation>Повторите попытку или скачайте из Store.</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Windows apps.</source>
+            <translation>Повторите попытку или настройте в Параметрах, в разделе «Приложения Windows».</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Gaming.</source>
+            <translation>Повторите попытку или настройте в Параметрах, в разделе «Игры».</translation>
+        </message>
+        <message>
+            <source>Set it up in Settings, Windows apps.</source>
+            <translation>Настройте в Параметрах, в разделе «Приложения Windows».</translation>
+        </message>
+        <message>
+            <source>Some games also need Secure Boot, in Settings, Gaming.</source>
+            <translation>Для некоторых игр также нужна Безопасная загрузка (Secure Boot). Она находится в Параметрах, в разделе «Игры».</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Скрыть</translation>
+        </message>
+        <message>
+            <source>Anti-cheat starts working after a restart. Open apps are asked to save first.</source>
+            <translation>Античит заработает после перезагрузки. Открытые приложения сначала предложат сохранить изменения.</translation>
+        </message>
+        <message>
+            <source>Everything you chose when installing is ready.</source>
+            <translation>Всё, что вы выбрали при установке, готово.</translation>
+        </message>
+        <message>
+            <source>You can use the PC while this runs.</source>
+            <translation>В это время компьютером можно пользоваться.</translation>
+        </message>
+        <message>
+            <source>Waiting for the internet. You can use the PC while this runs.</source>
+            <translation>Ожидание подключения к интернету. В это время компьютером можно пользоваться.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Позже</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Закрыть</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Перезагрузить сейчас</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Повторить попытку</translation>
+        </message>
+    </context>
+    <context>
         <name>GameReadyCard</name>
         <message>
             <source>Restart to finish</source>

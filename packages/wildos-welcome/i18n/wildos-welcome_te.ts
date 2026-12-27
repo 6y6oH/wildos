@@ -521,6 +521,26 @@
             <source>Continue</source>
             <translation>కొనసాగించు</translation>
         </message>
+        <message>
+            <source>Taskbar style</source>
+            <translation>టాస్క్‌బార్ శైలి</translation>
+        </message>
+        <message>
+            <source>Docked</source>
+            <translation>డాక్ చేయబడింది</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen, like Windows</source>
+            <translation>స్క్రీన్ అంచు వెంబడి, Windows లాగా</translation>
+        </message>
+        <message>
+            <source>Floating</source>
+            <translation>తేలియాడేది</translation>
+        </message>
+        <message>
+            <source>Rounded panels just above the edge</source>
+            <translation>అంచుకు కాస్త పైన గుండ్రటి ప్యానెల్‌లు</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

@@ -521,6 +521,26 @@
             <source>Continue</source>
             <translation>Continuar</translation>
         </message>
+        <message>
+            <source>Taskbar style</source>
+            <translation>Estilo da barra de tarefas</translation>
+        </message>
+        <message>
+            <source>Docked</source>
+            <translation>Fixa</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen, like Windows</source>
+            <translation>Ao longo da margem do ecrã, como no Windows</translation>
+        </message>
+        <message>
+            <source>Floating</source>
+            <translation>Flutuante</translation>
+        </message>
+        <message>
+            <source>Rounded panels just above the edge</source>
+            <translation>Painéis arredondados logo acima da margem</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

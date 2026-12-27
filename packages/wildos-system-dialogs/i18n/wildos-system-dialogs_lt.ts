@@ -393,6 +393,113 @@
         </message>
     </context>
     <context>
+        <name>FirstSetupCard</name>
+        <message>
+            <source>Your setup is finished</source>
+            <translation>Sąranka baigta</translation>
+        </message>
+        <message>
+            <source>Finishing your setup</source>
+            <translation>Baigiama sąranka</translation>
+        </message>
+        <message>
+            <source>Browser</source>
+            <translation>Naršyklė</translation>
+        </message>
+        <message>
+            <source>Steam and 32-bit support</source>
+            <translation>„Steam“ ir 32 bitų palaikymas</translation>
+        </message>
+        <message>
+            <source>Heroic, for Epic Games and GOG</source>
+            <translation>„Heroic“, skirta „Epic Games“ ir GOG</translation>
+        </message>
+        <message>
+            <source>Anti-cheat</source>
+            <translation>Anti-cheat</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>„Windows“ programos</translation>
+        </message>
+        <message>
+            <source>Didn't finish</source>
+            <translation>Nebaigta</translation>
+        </message>
+        <message>
+            <source>Needs one restart</source>
+            <translation>Reikia paleisti iš naujo</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>Atlikta</translation>
+        </message>
+        <message>
+            <source>About %1 min</source>
+            <translation>Maždaug %1 min.</translation>
+        </message>
+        <message>
+            <source>Waiting</source>
+            <translation>Laukiama</translation>
+        </message>
+        <message>
+            <source>Try again, or get it from the Store.</source>
+            <translation>Bandykite dar kartą arba gaukite iš Store.</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Windows apps.</source>
+            <translation>Bandykite dar kartą arba nustatykite nustatymų skyriuje „Windows“ programos.</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Gaming.</source>
+            <translation>Bandykite dar kartą arba nustatykite nustatymų skyriuje Žaidimai.</translation>
+        </message>
+        <message>
+            <source>Set it up in Settings, Windows apps.</source>
+            <translation>Nustatykite nustatymų skyriuje „Windows“ programos.</translation>
+        </message>
+        <message>
+            <source>Some games also need Secure Boot, in Settings, Gaming.</source>
+            <translation>Kai kuriems žaidimams taip pat reikia saugiojo įkrovimo (Secure Boot), kurį rasite nustatymų skyriuje Žaidimai.</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Slėpti</translation>
+        </message>
+        <message>
+            <source>Anti-cheat starts working after a restart. Open apps are asked to save first.</source>
+            <translation>Anti-cheat pradės veikti paleidus iš naujo. Atidarytų programų pirmiausia bus paprašyta įrašyti pakeitimus.</translation>
+        </message>
+        <message>
+            <source>Everything you chose when installing is ready.</source>
+            <translation>Viskas, ką pasirinkote diegdami, paruošta.</translation>
+        </message>
+        <message>
+            <source>You can use the PC while this runs.</source>
+            <translation>Tuo metu galite naudotis kompiuteriu.</translation>
+        </message>
+        <message>
+            <source>Waiting for the internet. You can use the PC while this runs.</source>
+            <translation>Laukiama interneto ryšio. Tuo metu galite naudotis kompiuteriu.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Vėliau</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Uždaryti</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Paleisti iš naujo dabar</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Bandyti dar kartą</translation>
+        </message>
+    </context>
+    <context>
         <name>GameReadyCard</name>
         <message>
             <source>Restart to finish</source>

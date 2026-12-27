@@ -689,6 +689,62 @@ The installer will quit and all changes will be lost.</source>
             <source>Got it</source>
             <translation>Anladım</translation>
         </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Kurulumunuz</translation>
+        </message>
+        <message>
+            <source>A few questions about how you will use this PC. Each yes adds a screen with the details. Anything you skip can be set up later in Settings.</source>
+            <translation>Bu bilgisayarı nasıl kullanacağınıza dair birkaç soru. Her evet yanıtı, ayrıntıları içeren bir ekran ekler. Atladığınız her şeyi daha sonra Ayarlar'dan kurabilirsiniz.</translation>
+        </message>
+        <message>
+            <source>Turning on virtualisation</source>
+            <translation>Sanallaştırmayı açma</translation>
+        </message>
+        <message>
+            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
+            <translation>Windows programları, işlemcinin sanallaştırma özelliğini gerektiren bir Windows kopyasında çalışır. Bu, bilgisayarın üretici yazılımındaki, yani hiçbir şey başlamadan önce gösterdiği menüdeki bir ayardır. Açmak başka hiçbir şeyi değiştirmez.</translation>
+        </message>
+        <message>
+            <source>What it is called</source>
+            <translation>Adı nedir</translation>
+        </message>
+        <message>
+            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
+            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V veya SVM Mode. Genellikle Advanced, CPU Configuration veya Security altındadır.</translation>
+        </message>
+        <message>
+            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
+            <translation>Bilgisayarı yeniden başlatın. Açılırken Setup veya BIOS için gösterdiği tuşa basın: genellikle F2, Delete, F10 veya Esc.</translation>
+        </message>
+        <message>
+            <source>Find the virtualisation setting and set it to Enabled.</source>
+            <translation>Sanallaştırma ayarını bulun ve Enabled olarak ayarlayın.</translation>
+        </message>
+        <message>
+            <source>Save and exit, usually with F10, and start this installer again.</source>
+            <translation>Genellikle F10 ile kaydedip çıkın ve bu kurulum programını yeniden başlatın.</translation>
+        </message>
+        <message>
+            <source>Starting the installer in UEFI mode</source>
+            <translation>Kurulum programını UEFI modunda başlatma</translation>
+        </message>
+        <message>
+            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
+            <translation>Bu kurulum programı eski yöntemle, eski BIOS modunda başlatıldı. Wild OS bu şekilde de sorunsuz yüklenir, ancak hile önleme kullanan oyunlar modern yöntemle, yani UEFI ile başlatılmış ve Güvenli Önyükleme (Secure Boot) açık bir bilgisayar gerektirir.</translation>
+        </message>
+        <message>
+            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
+            <translation>Bilgisayarı USB bellek takılıyken yeniden başlatın. Açılırken önyükleme menüsü tuşuna basın: genellikle F12, F11, F8 veya Esc.</translation>
+        </message>
+        <message>
+            <source>Pick the USB stick's entry that starts with UEFI.</source>
+            <translation>USB belleğin UEFI ile başlayan girişini seçin.</translation>
+        </message>
+        <message>
+            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
+            <translation>UEFI girişi yoksa üretici yazılımı ayarlarını açın (genellikle F2 veya Delete), CSM veya Legacy support seçeneğini kapatın, kaydedin ve yeniden deneyin.</translation>
+        </message>
     </context>
     <context>
         <name>Installer</name>
@@ -998,6 +1054,26 @@ Komut çıktısı yok.</translation>
             <source>Close the installer</source>
             <translation>Kurulum programını kapat</translation>
         </message>
+        <message>
+            <source>Accept Microsoft's licence terms to set Windows up straight after install.</source>
+            <translation>Windows'u yüklemeden hemen sonra kurmak için Microsoft'un lisans koşullarını kabul edin.</translation>
+        </message>
+        <message>
+            <source>Later, this is under Settings, Windows apps.</source>
+            <translation>Daha sonra bunu Ayarlar, Windows uygulamaları altında bulabilirsiniz.</translation>
+        </message>
+        <message>
+            <source>Later, this is under Settings, Gaming.</source>
+            <translation>Daha sonra bunu Ayarlar, Oyun altında bulabilirsiniz.</translation>
+        </message>
+        <message>
+            <source>Later, these are in the Store, under Wild OS.</source>
+            <translation>Daha sonra bunları Store'da, Wild OS altında bulabilirsiniz.</translation>
+        </message>
+        <message>
+            <source>Anything you skip can be set up later in Settings.</source>
+            <translation>Atladığınız her şeyi daha sonra Ayarlar'dan kurabilirsiniz.</translation>
+        </message>
     </context>
     <context>
         <name>calamares-sidebar</name>
@@ -1044,6 +1120,22 @@ Komut çıktısı yok.</translation>
         <message>
             <source>Close the installer</source>
             <translation>Kurulum programını kapat</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Kurulumunuz</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows programları</translation>
+        </message>
+        <message>
+            <source>Games</source>
+            <translation>Oyunlar</translation>
+        </message>
+        <message>
+            <source>Apps</source>
+            <translation>Uygulamalar</translation>
         </message>
     </context>
     <context>
@@ -1550,6 +1642,309 @@ Komut çıktısı yok.</translation>
         </message>
     </context>
     <context>
+        <name>setup</name>
+        <message>
+            <source>Write</source>
+            <translation>Write</translation>
+        </message>
+        <message>
+            <source>Tables</source>
+            <translation>Tables</translation>
+        </message>
+        <message>
+            <source>Slides</source>
+            <translation>Slides</translation>
+        </message>
+        <message>
+            <source>Mail and Calendar</source>
+            <translation>Posta ve Takvim</translation>
+        </message>
+        <message>
+            <source>Notes</source>
+            <translation>Notlar</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Kurulumunuz</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows programları</translation>
+        </message>
+        <message>
+            <source>Games</source>
+            <translation>Oyunlar</translation>
+        </message>
+        <message>
+            <source>Apps</source>
+            <translation>Uygulamalar</translation>
+        </message>
+        <message>
+            <source>A few questions. Any answer can be changed later in Settings.</source>
+            <translation>Birkaç soru. Her yanıtı daha sonra Ayarlar'dan değiştirebilirsiniz.</translation>
+        </message>
+        <message>
+            <source>A real copy of Windows runs out of sight. Its programs appear in Start like any other app.</source>
+            <translation>Gerçek bir Windows kopyası siz görmeden çalışır. Programları, diğer uygulamalar gibi Başlat'ta görünür.</translation>
+        </message>
+        <message>
+            <source>Pick where your games come from. Wild OS installs those and turns on what they need.</source>
+            <translation>Oyunlarınızın nereden geldiğini seçin. Wild OS seçtiklerinizi yükler ve gerekenleri açar.</translation>
+        </message>
+        <message>
+            <source>Untick anything you don't want. It all stays in the Store.</source>
+            <translation>İstemediklerinizin işaretini kaldırın. Hepsi Store'da kalır.</translation>
+        </message>
+        <message>
+            <source>Do you want to run Windows programs?</source>
+            <translation>Windows programlarını çalıştırmak istiyor musunuz?</translation>
+        </message>
+        <message>
+            <source>Microsoft Office and other Windows programs open beside your other apps, using a real copy of Windows kept in the background.</source>
+            <translation>Microsoft Office ve diğer Windows programları, arka planda tutulan gerçek bir Windows kopyasıyla diğer uygulamalarınızın yanında açılır.</translation>
+        </message>
+        <message>
+            <source>This PC has %1 GB of memory and this needs 8 GB, so it can't be turned on here.</source>
+            <translation>Bu bilgisayarda %1 GB bellek var, bunun için ise 8 GB gerekiyor; bu yüzden burada açılamaz.</translation>
+        </message>
+        <message>
+            <source>Takes about 45 GB of disk, 8 GB of memory and a Windows 11 Pro licence.</source>
+            <translation>Yaklaşık 45 GB disk alanı, 8 GB bellek ve bir Windows 11 Pro lisansı gerektirir.</translation>
+        </message>
+        <message>
+            <source>Do you want to play games?</source>
+            <translation>Oyun oynamak istiyor musunuz?</translation>
+        </message>
+        <message>
+            <source>Sets this PC up for Steam. Most Windows games run here without Windows.</source>
+            <translation>Bu bilgisayarı Steam için hazırlar. Çoğu Windows oyunu burada Windows olmadan çalışır.</translation>
+        </message>
+        <message>
+            <source>Takes a few minutes after install, plus disk space for the games.</source>
+            <translation>Yüklemeden sonra birkaç dakika sürer, ayrıca oyunlar için disk alanı gerekir.</translation>
+        </message>
+        <message>
+            <source>Do you want the Wild OS apps?</source>
+            <translation>Wild OS uygulamalarını istiyor musunuz?</translation>
+        </message>
+        <message>
+            <source>Wild OS comes with its own office apps: Write for documents, Tables for spreadsheets and Slides for presentations, plus Mail, Calendar and Notes. Music, Videos, PDF and Capture come either way.</source>
+            <translation>Wild OS kendi ofis uygulamalarıyla gelir: belgeler için Write, elektronik tablolar için Tables ve sunular için Slides, ayrıca Posta, Takvim ve Notlar. Müzik, Videolar, PDF ve Capture her durumda gelir.</translation>
+        </message>
+        <message>
+            <source>Yes, all of them</source>
+            <translation>Evet, hepsini</translation>
+        </message>
+        <message>
+            <source>Let me choose</source>
+            <translation>Ben seçeyim</translation>
+        </message>
+        <message>
+            <source>No, keep it bare</source>
+            <translation>Hayır, sade kalsın</translation>
+        </message>
+        <message>
+            <source>Which browser do you want?</source>
+            <translation>Hangi tarayıcıyı istiyorsunuz?</translation>
+        </message>
+        <message>
+            <source>Brave is built in and blocks adverts and trackers. Any other is installed when you first sign in and becomes your default.</source>
+            <translation>Brave yerleşik olarak gelir, reklamları ve izleyicileri engeller. Başka bir tarayıcı seçerseniz ilk oturum açışınızda yüklenir ve varsayılan tarayıcınız olur.</translation>
+        </message>
+        <message>
+            <source>How should Wild OS run?</source>
+            <translation>Wild OS nasıl çalışsın?</translation>
+        </message>
+        <message>
+            <source>Full experience</source>
+            <translation>Tam deneyim</translation>
+        </message>
+        <message>
+            <source>Glass, animations and widgets, tuned for speed. Best with 8 GB of memory or more.</source>
+            <translation>Cam efekti, animasyonlar ve pencere öğeleri, hız için ayarlanmış. En iyi 8 GB veya daha fazla bellekle çalışır.</translation>
+        </message>
+        <message>
+            <source>Light on memory</source>
+            <translation>Düşük bellek kullanımı</translation>
+        </message>
+        <message>
+            <source>Less running in the background, and memory compressed when idle. Best on older PCs.</source>
+            <translation>Arka planda daha az şey çalışır, boştayken bellek sıkıştırılır. Eski bilgisayarlar için en iyisi.</translation>
+        </message>
+        <message>
+            <source>Can this PC do it?</source>
+            <translation>Bu bilgisayar bunu yapabilir mi?</translation>
+        </message>
+        <message>
+            <source>Memory</source>
+            <translation>Bellek</translation>
+        </message>
+        <message>
+            <source>%1 GB in this PC. It needs 8 GB.</source>
+            <translation>Bu bilgisayarda %1 GB var. 8 GB gerekiyor.</translation>
+        </message>
+        <message>
+            <source>Virtualisation</source>
+            <translation>Sanallaştırma</translation>
+        </message>
+        <message>
+            <source>Switched on.</source>
+            <translation>Açık.</translation>
+        </message>
+        <message>
+            <source>Switched off in this PC's firmware. It has to be on first, and takes a minute.</source>
+            <translation>Bu bilgisayarın üretici yazılımında kapalı. Önce açılması gerekir, bu da bir dakika sürer.</translation>
+        </message>
+        <message>
+            <source>Show me how</source>
+            <translation>Nasıl yapılacağını göster</translation>
+        </message>
+        <message>
+            <source>Windows licence</source>
+            <translation>Windows lisansı</translation>
+        </message>
+        <message>
+            <source>This PC came with Windows 11 Pro, so its own licence is used. Nothing to buy.</source>
+            <translation>Bu bilgisayar Windows 11 Pro ile geldi, bu yüzden kendi lisansı kullanılır. Satın almanız gereken bir şey yok.</translation>
+        </message>
+        <message>
+            <source>This PC came with Windows Home. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>Bu bilgisayar Windows Home ile geldi. Kurulum sırasında sizden bir Windows 11 Pro anahtarı istenecek.</translation>
+        </message>
+        <message>
+            <source>This PC came with a Windows licence, so it is used. If it is for Windows Home, you will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>Bu bilgisayar bir Windows lisansıyla geldi, bu yüzden o kullanılır. Lisans Windows Home içinse kurulum sırasında sizden bir Windows 11 Pro anahtarı istenecek.</translation>
+        </message>
+        <message>
+            <source>No Windows licence was found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>Bu bilgisayarda Windows lisansı bulunamadı. Kurulum sırasında sizden bir Windows 11 Pro anahtarı istenecek.</translation>
+        </message>
+        <message>
+            <source>Disk space</source>
+            <translation>Disk alanı</translation>
+        </message>
+        <message>
+            <source>About 45 GB, so give Wild OS at least 85 GB when you choose where to install.</source>
+            <translation>Yaklaşık 45 GB; bu yüzden nereye yükleneceğini seçerken Wild OS'a en az 85 GB verin.</translation>
+        </message>
+        <message>
+            <source>Your choices</source>
+            <translation>Seçimleriniz</translation>
+        </message>
+        <message>
+            <source>Memory Windows may use</source>
+            <translation>Windows'un kullanabileceği bellek</translation>
+        </message>
+        <message>
+            <source>Only while a Windows program is open</source>
+            <translation>Yalnızca bir Windows programı açıkken</translation>
+        </message>
+        <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>When to set it up</source>
+            <translation>Ne zaman kurulsun</translation>
+        </message>
+        <message>
+            <source>About 35 minutes in the background. You can use the PC meanwhile</source>
+            <translation>Arka planda yaklaşık 35 dakika. Bu sırada bilgisayarı kullanabilirsiniz</translation>
+        </message>
+        <message>
+            <source>Straight after install</source>
+            <translation>Yüklemeden hemen sonra</translation>
+        </message>
+        <message>
+            <source>I'll start it later</source>
+            <translation>Daha sonra başlatacağım</translation>
+        </message>
+        <message>
+            <source>I accept Microsoft's licence terms for Windows 11</source>
+            <translation>Windows 11 için Microsoft'un lisans koşullarını kabul ediyorum</translation>
+        </message>
+        <message>
+            <source>I accept Microsoft's licence terms for %1</source>
+            <translation>%1 için Microsoft'un lisans koşullarını kabul ediyorum</translation>
+        </message>
+        <message>
+            <source>Where do you get your games?</source>
+            <translation>Oyunlarınızı nereden alıyorsunuz?</translation>
+        </message>
+        <message>
+            <source>Steam</source>
+            <translation>Steam</translation>
+        </message>
+        <message>
+            <source>The biggest store. Most Windows games on it run here as they are.</source>
+            <translation>En büyük mağaza. Oradaki çoğu Windows oyunu burada olduğu gibi çalışır.</translation>
+        </message>
+        <message>
+            <source>Epic Games and GOG</source>
+            <translation>Epic Games ve GOG</translation>
+        </message>
+        <message>
+            <source>Both in one place, through the Heroic app.</source>
+            <translation>Heroic uygulamasıyla ikisi de tek yerde.</translation>
+        </message>
+        <message>
+            <source>Do you play online games with anti-cheat?</source>
+            <translation>Hile önleme kullanan çevrimiçi oyunlar oynuyor musunuz?</translation>
+        </message>
+        <message>
+            <source>Some multiplayer games only start on a PC that can prove it hasn't been tampered with. Saying yes gets this PC ready for them.</source>
+            <translation>Bazı çok oyunculu oyunlar yalnızca kurcalanmadığını kanıtlayabilen bir bilgisayarda başlar. Evet derseniz bu bilgisayar onlara hazırlanır.</translation>
+        </message>
+        <message>
+            <source>Started the modern way</source>
+            <translation>Modern yöntemle başlatıldı</translation>
+        </message>
+        <message>
+            <source>Started the old way</source>
+            <translation>Eski yöntemle başlatıldı</translation>
+        </message>
+        <message>
+            <source>This installer was started in UEFI mode.</source>
+            <translation>Bu kurulum programı UEFI modunda başlatıldı.</translation>
+        </message>
+        <message>
+            <source>This installer was started in legacy mode, where anti-cheat can never work. Restart it in UEFI mode first.</source>
+            <translation>Bu kurulum programı, hile önlemenin hiçbir zaman çalışamadığı eski modda başlatıldı. Önce UEFI modunda yeniden başlatın.</translation>
+        </message>
+        <message>
+            <source>Secure Boot</source>
+            <translation>Güvenli Önyükleme</translation>
+        </message>
+        <message>
+            <source>Switched off. Wild OS walks you through turning it on after the install.</source>
+            <translation>Kapalı. Wild OS, yüklemeden sonra açmanız için size adım adım yol gösterir.</translation>
+        </message>
+        <message>
+            <source>Security chip</source>
+            <translation>Güvenlik yongası</translation>
+        </message>
+        <message>
+            <source>This PC has a TPM 2.0 chip.</source>
+            <translation>Bu bilgisayarda TPM 2.0 yongası var.</translation>
+        </message>
+        <message>
+            <source>These games need a TPM 2.0 chip and this PC doesn't have one.</source>
+            <translation>Bu oyunlar TPM 2.0 yongası gerektirir ve bu bilgisayarda yok.</translation>
+        </message>
+        <message>
+            <source>Turned on for you: 32-bit support, which Steam and many games need.</source>
+            <translation>Sizin için açıldı: Steam'in ve birçok oyunun gerektirdiği 32 bit desteği.</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Hayır</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Evet</translation>
+        </message>
+    </context>
+    <context>
         <name>show</name>
         <message>
             <source>Prepare disk</source>
@@ -1822,6 +2217,62 @@ Komut çıktısı yok.</translation>
         <message>
             <source>Takes about 10 minutes. Keep the computer plugged in; you can keep using this trial while it installs.</source>
             <translation>Yaklaşık 10 dakika sürer. Bilgisayarı prize takılı tutun; yükleme sürerken bu deneme oturumunu kullanmaya devam edebilirsiniz.</translation>
+        </message>
+        <message>
+            <source>Steam</source>
+            <translation>Steam</translation>
+        </message>
+        <message>
+            <source>Heroic</source>
+            <translation>Heroic</translation>
+        </message>
+        <message>
+            <source>Anti-cheat</source>
+            <translation>Hile önleme</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows programları</translation>
+        </message>
+        <message>
+            <source>%1 and Music, Videos, PDF and Capture, without the office apps</source>
+            <translation>%1 ile Müzik, Videolar, PDF ve Capture, ofis uygulamaları olmadan</translation>
+        </message>
+        <message>
+            <source>%1 and %2 of the 5 office apps</source>
+            <translation>%1 ve 5 ofis uygulamasından %2 tanesi</translation>
+        </message>
+        <message>
+            <source>%1 and all the Wild OS apps</source>
+            <translation>%1 ve tüm Wild OS uygulamaları</translation>
+        </message>
+        <message>
+            <source>Comes with</source>
+            <translation>İçerik</translation>
+        </message>
+        <message>
+            <source>Runs</source>
+            <translation>Çalışma biçimi</translation>
+        </message>
+        <message>
+            <source>Light on memory</source>
+            <translation>Düşük bellek kullanımı</translation>
+        </message>
+        <message>
+            <source>Full experience</source>
+            <translation>Tam deneyim</translation>
+        </message>
+        <message>
+            <source>After you sign in</source>
+            <translation>Oturum açınca</translation>
+        </message>
+        <message>
+            <source>%1, set up in the background</source>
+            <translation>%1, arka planda kurulur</translation>
+        </message>
+        <message>
+            <source>Nothing more to set up</source>
+            <translation>Kurulacak başka bir şey yok</translation>
         </message>
     </context>
     <context>

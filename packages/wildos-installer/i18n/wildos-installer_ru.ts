@@ -691,6 +691,62 @@ The installer will quit and all changes will be lost.</source>
             <source>Got it</source>
             <translation>Понятно</translation>
         </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Ваша настройка</translation>
+        </message>
+        <message>
+            <source>A few questions about how you will use this PC. Each yes adds a screen with the details. Anything you skip can be set up later in Settings.</source>
+            <translation>Несколько вопросов о том, как вы будете пользоваться этим компьютером. Каждый ответ «да» добавляет экран с подробностями. Всё, что вы пропустите, можно настроить позже в Параметрах.</translation>
+        </message>
+        <message>
+            <source>Turning on virtualisation</source>
+            <translation>Включение виртуализации</translation>
+        </message>
+        <message>
+            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
+            <translation>Программы Windows работают в копии Windows, которой нужна виртуализация процессора. Это параметр во встроенном ПО компьютера, то есть в меню, доступном до запуска всего остального. Его включение больше ничего не меняет.</translation>
+        </message>
+        <message>
+            <source>What it is called</source>
+            <translation>Как это называется</translation>
+        </message>
+        <message>
+            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
+            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V или SVM Mode. Обычно находится в разделе Advanced, CPU Configuration или Security.</translation>
+        </message>
+        <message>
+            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
+            <translation>Перезагрузите компьютер. Во время запуска нажмите клавишу, которую он показывает для Setup или BIOS: часто это F2, Delete, F10 или Esc.</translation>
+        </message>
+        <message>
+            <source>Find the virtualisation setting and set it to Enabled.</source>
+            <translation>Найдите параметр виртуализации и установите для него значение Enabled.</translation>
+        </message>
+        <message>
+            <source>Save and exit, usually with F10, and start this installer again.</source>
+            <translation>Сохраните изменения и выйдите, обычно клавишей F10, а затем снова запустите эту программу установки.</translation>
+        </message>
+        <message>
+            <source>Starting the installer in UEFI mode</source>
+            <translation>Запуск программы установки в режиме UEFI</translation>
+        </message>
+        <message>
+            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
+            <translation>Эта программа установки запущена по-старому, в режиме legacy BIOS. Wild OS нормально установится и так, но для игр с античитом нужен компьютер, запущенный современным способом, через UEFI, с включённым Secure Boot.</translation>
+        </message>
+        <message>
+            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
+            <translation>Перезагрузите компьютер с подключённым USB-накопителем. Во время запуска нажмите клавишу меню загрузки: часто это F12, F11, F8 или Esc.</translation>
+        </message>
+        <message>
+            <source>Pick the USB stick's entry that starts with UEFI.</source>
+            <translation>Выберите пункт USB-накопителя, который начинается с UEFI.</translation>
+        </message>
+        <message>
+            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
+            <translation>Если пункта UEFI нет, откройте параметры встроенного ПО (часто F2 или Delete), отключите CSM или поддержку Legacy, сохраните изменения и повторите попытку.</translation>
+        </message>
     </context>
     <context>
         <name>Installer</name>
@@ -1000,6 +1056,26 @@ There was no output from the command.</source>
             <source>Close the installer</source>
             <translation>Закрыть программу установки</translation>
         </message>
+        <message>
+            <source>Accept Microsoft's licence terms to set Windows up straight after install.</source>
+            <translation>Примите условия лицензии Майкрософт, чтобы настроить Windows сразу после установки.</translation>
+        </message>
+        <message>
+            <source>Later, this is under Settings, Windows apps.</source>
+            <translation>Позже это можно найти в Параметрах, в разделе «Приложения Windows».</translation>
+        </message>
+        <message>
+            <source>Later, this is under Settings, Gaming.</source>
+            <translation>Позже это можно найти в Параметрах, в разделе «Игры».</translation>
+        </message>
+        <message>
+            <source>Later, these are in the Store, under Wild OS.</source>
+            <translation>Позже их можно найти в Store, в разделе Wild OS.</translation>
+        </message>
+        <message>
+            <source>Anything you skip can be set up later in Settings.</source>
+            <translation>Всё, что вы пропустите, можно настроить позже в Параметрах.</translation>
+        </message>
     </context>
     <context>
         <name>calamares-sidebar</name>
@@ -1046,6 +1122,22 @@ There was no output from the command.</source>
         <message>
             <source>Close the installer</source>
             <translation>Закрыть программу установки</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Ваша настройка</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Программы Windows</translation>
+        </message>
+        <message>
+            <source>Games</source>
+            <translation>Игры</translation>
+        </message>
+        <message>
+            <source>Apps</source>
+            <translation>Приложения</translation>
         </message>
     </context>
     <context>
@@ -1552,6 +1644,309 @@ There was no output from the command.</source>
         </message>
     </context>
     <context>
+        <name>setup</name>
+        <message>
+            <source>Write</source>
+            <translation>Write</translation>
+        </message>
+        <message>
+            <source>Tables</source>
+            <translation>Tables</translation>
+        </message>
+        <message>
+            <source>Slides</source>
+            <translation>Slides</translation>
+        </message>
+        <message>
+            <source>Mail and Calendar</source>
+            <translation>Почта и Календарь</translation>
+        </message>
+        <message>
+            <source>Notes</source>
+            <translation>Заметки</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Ваша настройка</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Программы Windows</translation>
+        </message>
+        <message>
+            <source>Games</source>
+            <translation>Игры</translation>
+        </message>
+        <message>
+            <source>Apps</source>
+            <translation>Приложения</translation>
+        </message>
+        <message>
+            <source>A few questions. Any answer can be changed later in Settings.</source>
+            <translation>Несколько вопросов. Любой ответ можно изменить позже в Параметрах.</translation>
+        </message>
+        <message>
+            <source>A real copy of Windows runs out of sight. Its programs appear in Start like any other app.</source>
+            <translation>Настоящая копия Windows незаметно работает в фоновом режиме. Её программы появляются в меню «Пуск», как любые другие приложения.</translation>
+        </message>
+        <message>
+            <source>Pick where your games come from. Wild OS installs those and turns on what they need.</source>
+            <translation>Выберите, откуда ваши игры. Wild OS установит эти магазины и включит всё, что им нужно.</translation>
+        </message>
+        <message>
+            <source>Untick anything you don't want. It all stays in the Store.</source>
+            <translation>Снимите флажки с того, что вам не нужно. Всё останется доступным в Store.</translation>
+        </message>
+        <message>
+            <source>Do you want to run Windows programs?</source>
+            <translation>Хотите запускать программы Windows?</translation>
+        </message>
+        <message>
+            <source>Microsoft Office and other Windows programs open beside your other apps, using a real copy of Windows kept in the background.</source>
+            <translation>Microsoft Office и другие программы Windows открываются рядом с остальными приложениями благодаря настоящей копии Windows, работающей в фоновом режиме.</translation>
+        </message>
+        <message>
+            <source>This PC has %1 GB of memory and this needs 8 GB, so it can't be turned on here.</source>
+            <translation>На этом компьютере %1 ГБ памяти, а нужно 8 ГБ, поэтому включить это здесь нельзя.</translation>
+        </message>
+        <message>
+            <source>Takes about 45 GB of disk, 8 GB of memory and a Windows 11 Pro licence.</source>
+            <translation>Требуется около 45 ГБ на диске, 8 ГБ памяти и лицензия Windows 11 Pro.</translation>
+        </message>
+        <message>
+            <source>Do you want to play games?</source>
+            <translation>Хотите играть в игры?</translation>
+        </message>
+        <message>
+            <source>Sets this PC up for Steam. Most Windows games run here without Windows.</source>
+            <translation>Подготовит этот компьютер для Steam. Большинство игр для Windows работают здесь без Windows.</translation>
+        </message>
+        <message>
+            <source>Takes a few minutes after install, plus disk space for the games.</source>
+            <translation>Займёт несколько минут после установки. Для самих игр понадобится место на диске.</translation>
+        </message>
+        <message>
+            <source>Do you want the Wild OS apps?</source>
+            <translation>Хотите приложения Wild OS?</translation>
+        </message>
+        <message>
+            <source>Wild OS comes with its own office apps: Write for documents, Tables for spreadsheets and Slides for presentations, plus Mail, Calendar and Notes. Music, Videos, PDF and Capture come either way.</source>
+            <translation>В Wild OS есть собственные офисные приложения: Write для документов, Tables для электронных таблиц и Slides для презентаций, а также Почта, Календарь и Заметки. Музыка, Видео, PDF и Capture входят в систему в любом случае.</translation>
+        </message>
+        <message>
+            <source>Yes, all of them</source>
+            <translation>Да, все</translation>
+        </message>
+        <message>
+            <source>Let me choose</source>
+            <translation>Выбрать самостоятельно</translation>
+        </message>
+        <message>
+            <source>No, keep it bare</source>
+            <translation>Нет, только основное</translation>
+        </message>
+        <message>
+            <source>Which browser do you want?</source>
+            <translation>Какой браузер вы хотите?</translation>
+        </message>
+        <message>
+            <source>Brave is built in and blocks adverts and trackers. Any other is installed when you first sign in and becomes your default.</source>
+            <translation>Brave уже встроен и блокирует рекламу и трекеры. Любой другой будет установлен при первом входе в систему и станет браузером по умолчанию.</translation>
+        </message>
+        <message>
+            <source>How should Wild OS run?</source>
+            <translation>Как должна работать Wild OS?</translation>
+        </message>
+        <message>
+            <source>Full experience</source>
+            <translation>Все возможности</translation>
+        </message>
+        <message>
+            <source>Glass, animations and widgets, tuned for speed. Best with 8 GB of memory or more.</source>
+            <translation>Стекло, анимация и мини-приложения, настроенные на скорость. Лучше всего при 8 ГБ памяти или больше.</translation>
+        </message>
+        <message>
+            <source>Light on memory</source>
+            <translation>Экономия памяти</translation>
+        </message>
+        <message>
+            <source>Less running in the background, and memory compressed when idle. Best on older PCs.</source>
+            <translation>Меньше процессов в фоновом режиме и сжатие неиспользуемой памяти. Лучше всего для старых компьютеров.</translation>
+        </message>
+        <message>
+            <source>Can this PC do it?</source>
+            <translation>Справится ли этот компьютер?</translation>
+        </message>
+        <message>
+            <source>Memory</source>
+            <translation>Память</translation>
+        </message>
+        <message>
+            <source>%1 GB in this PC. It needs 8 GB.</source>
+            <translation>На этом компьютере %1 ГБ. Нужно 8 ГБ.</translation>
+        </message>
+        <message>
+            <source>Virtualisation</source>
+            <translation>Виртуализация</translation>
+        </message>
+        <message>
+            <source>Switched on.</source>
+            <translation>Включена.</translation>
+        </message>
+        <message>
+            <source>Switched off in this PC's firmware. It has to be on first, and takes a minute.</source>
+            <translation>Отключена во встроенном ПО этого компьютера. Сначала её нужно включить, это займёт минуту.</translation>
+        </message>
+        <message>
+            <source>Show me how</source>
+            <translation>Показать, как это сделать</translation>
+        </message>
+        <message>
+            <source>Windows licence</source>
+            <translation>Лицензия Windows</translation>
+        </message>
+        <message>
+            <source>This PC came with Windows 11 Pro, so its own licence is used. Nothing to buy.</source>
+            <translation>Этот компьютер поставлялся с Windows 11 Pro, поэтому используется его собственная лицензия. Покупать ничего не нужно.</translation>
+        </message>
+        <message>
+            <source>This PC came with Windows Home. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>Этот компьютер поставлялся с Windows Home. Во время настройки потребуется ключ Windows 11 Pro.</translation>
+        </message>
+        <message>
+            <source>This PC came with a Windows licence, so it is used. If it is for Windows Home, you will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>Этот компьютер поставлялся с лицензией Windows, поэтому используется она. Если это лицензия Windows Home, во время настройки потребуется ключ Windows 11 Pro.</translation>
+        </message>
+        <message>
+            <source>No Windows licence was found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>На этом компьютере не найдена лицензия Windows. Во время настройки потребуется ключ Windows 11 Pro.</translation>
+        </message>
+        <message>
+            <source>Disk space</source>
+            <translation>Место на диске</translation>
+        </message>
+        <message>
+            <source>About 45 GB, so give Wild OS at least 85 GB when you choose where to install.</source>
+            <translation>Около 45 ГБ, поэтому при выборе места установки выделите для Wild OS не менее 85 ГБ.</translation>
+        </message>
+        <message>
+            <source>Your choices</source>
+            <translation>Ваш выбор</translation>
+        </message>
+        <message>
+            <source>Memory Windows may use</source>
+            <translation>Сколько памяти может занимать Windows</translation>
+        </message>
+        <message>
+            <source>Only while a Windows program is open</source>
+            <translation>Только пока открыта программа Windows</translation>
+        </message>
+        <message>
+            <source>%1 GB</source>
+            <translation>%1 ГБ</translation>
+        </message>
+        <message>
+            <source>When to set it up</source>
+            <translation>Когда настроить</translation>
+        </message>
+        <message>
+            <source>About 35 minutes in the background. You can use the PC meanwhile</source>
+            <translation>Около 35 минут в фоновом режиме. В это время компьютером можно пользоваться</translation>
+        </message>
+        <message>
+            <source>Straight after install</source>
+            <translation>Сразу после установки</translation>
+        </message>
+        <message>
+            <source>I'll start it later</source>
+            <translation>Запущу позже</translation>
+        </message>
+        <message>
+            <source>I accept Microsoft's licence terms for Windows 11</source>
+            <translation>Я принимаю условия лицензии Майкрософт для Windows 11</translation>
+        </message>
+        <message>
+            <source>I accept Microsoft's licence terms for %1</source>
+            <translation>Я принимаю условия лицензии Майкрософт для %1</translation>
+        </message>
+        <message>
+            <source>Where do you get your games?</source>
+            <translation>Откуда ваши игры?</translation>
+        </message>
+        <message>
+            <source>Steam</source>
+            <translation>Steam</translation>
+        </message>
+        <message>
+            <source>The biggest store. Most Windows games on it run here as they are.</source>
+            <translation>Самый большой магазин. Большинство игр для Windows из него работают здесь без изменений.</translation>
+        </message>
+        <message>
+            <source>Epic Games and GOG</source>
+            <translation>Epic Games и GOG</translation>
+        </message>
+        <message>
+            <source>Both in one place, through the Heroic app.</source>
+            <translation>Оба в одном месте, в приложении Heroic.</translation>
+        </message>
+        <message>
+            <source>Do you play online games with anti-cheat?</source>
+            <translation>Вы играете в онлайн-игры с античитом?</translation>
+        </message>
+        <message>
+            <source>Some multiplayer games only start on a PC that can prove it hasn't been tampered with. Saying yes gets this PC ready for them.</source>
+            <translation>Некоторые многопользовательские игры запускаются только на компьютере, который может подтвердить, что в его систему не вмешивались. Если ответить «да», этот компьютер будет подготовлен для них.</translation>
+        </message>
+        <message>
+            <source>Started the modern way</source>
+            <translation>Современный запуск</translation>
+        </message>
+        <message>
+            <source>Started the old way</source>
+            <translation>Запуск по-старому</translation>
+        </message>
+        <message>
+            <source>This installer was started in UEFI mode.</source>
+            <translation>Эта программа установки запущена в режиме UEFI.</translation>
+        </message>
+        <message>
+            <source>This installer was started in legacy mode, where anti-cheat can never work. Restart it in UEFI mode first.</source>
+            <translation>Эта программа установки запущена в режиме legacy, в котором античит работать не может. Сначала перезапустите её в режиме UEFI.</translation>
+        </message>
+        <message>
+            <source>Secure Boot</source>
+            <translation>Безопасная загрузка</translation>
+        </message>
+        <message>
+            <source>Switched off. Wild OS walks you through turning it on after the install.</source>
+            <translation>Отключено. После установки Wild OS поможет шаг за шагом это включить.</translation>
+        </message>
+        <message>
+            <source>Security chip</source>
+            <translation>Чип безопасности</translation>
+        </message>
+        <message>
+            <source>This PC has a TPM 2.0 chip.</source>
+            <translation>На этом компьютере есть чип TPM 2.0.</translation>
+        </message>
+        <message>
+            <source>These games need a TPM 2.0 chip and this PC doesn't have one.</source>
+            <translation>Для этих игр нужен чип TPM 2.0, а на этом компьютере его нет.</translation>
+        </message>
+        <message>
+            <source>Turned on for you: 32-bit support, which Steam and many games need.</source>
+            <translation>Уже включено: поддержка 32-разрядных приложений, которая нужна Steam и многим играм.</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Нет</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Да</translation>
+        </message>
+    </context>
+    <context>
         <name>show</name>
         <message>
             <source>Prepare disk</source>
@@ -1828,6 +2223,62 @@ There was no output from the command.</source>
         <message>
             <source>Takes about 10 minutes. Keep the computer plugged in; you can keep using this trial while it installs.</source>
             <translation>Займёт около 10 минут. Не отключайте компьютер от сети; во время установки можно продолжать пользоваться этой пробной версией.</translation>
+        </message>
+        <message>
+            <source>Steam</source>
+            <translation>Steam</translation>
+        </message>
+        <message>
+            <source>Heroic</source>
+            <translation>Heroic</translation>
+        </message>
+        <message>
+            <source>Anti-cheat</source>
+            <translation>Античит</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Программы Windows</translation>
+        </message>
+        <message>
+            <source>%1 and Music, Videos, PDF and Capture, without the office apps</source>
+            <translation>%1, а также Музыка, Видео, PDF и Capture, без офисных приложений</translation>
+        </message>
+        <message>
+            <source>%1 and %2 of the 5 office apps</source>
+            <translation>%1 и офисные приложения (%2 из 5)</translation>
+        </message>
+        <message>
+            <source>%1 and all the Wild OS apps</source>
+            <translation>%1 и все приложения Wild OS</translation>
+        </message>
+        <message>
+            <source>Comes with</source>
+            <translation>В комплекте</translation>
+        </message>
+        <message>
+            <source>Runs</source>
+            <translation>Режим</translation>
+        </message>
+        <message>
+            <source>Light on memory</source>
+            <translation>Экономия памяти</translation>
+        </message>
+        <message>
+            <source>Full experience</source>
+            <translation>Все возможности</translation>
+        </message>
+        <message>
+            <source>After you sign in</source>
+            <translation>После входа</translation>
+        </message>
+        <message>
+            <source>%1, set up in the background</source>
+            <translation>%1, настройка в фоновом режиме</translation>
+        </message>
+        <message>
+            <source>Nothing more to set up</source>
+            <translation>Больше ничего настраивать не нужно</translation>
         </message>
     </context>
     <context>

@@ -521,6 +521,26 @@
             <source>Continue</source>
             <translation>চালিয়ে যান</translation>
         </message>
+        <message>
+            <source>Taskbar style</source>
+            <translation>টাস্কবারের স্টাইল</translation>
+        </message>
+        <message>
+            <source>Docked</source>
+            <translation>আটকানো</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen, like Windows</source>
+            <translation>স্ক্রিনের কিনারা বরাবর, Windows-এর মতো</translation>
+        </message>
+        <message>
+            <source>Floating</source>
+            <translation>ভাসমান</translation>
+        </message>
+        <message>
+            <source>Rounded panels just above the edge</source>
+            <translation>কিনারার ঠিক উপরে গোলাকার প্যানেল</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

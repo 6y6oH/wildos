@@ -521,6 +521,26 @@
             <source>Continue</source>
             <translation>Продовжити</translation>
         </message>
+        <message>
+            <source>Taskbar style</source>
+            <translation>Стиль панелі завдань</translation>
+        </message>
+        <message>
+            <source>Docked</source>
+            <translation>Закріплена</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen, like Windows</source>
+            <translation>Уздовж краю екрана, як у Windows</translation>
+        </message>
+        <message>
+            <source>Floating</source>
+            <translation>Плаваюча</translation>
+        </message>
+        <message>
+            <source>Rounded panels just above the edge</source>
+            <translation>Заокруглені панелі трохи вище краю</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

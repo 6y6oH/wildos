@@ -690,6 +690,62 @@ The installer will quit and all changes will be lost.</source>
             <source>Got it</source>
             <translation>అర్థమైంది</translation>
         </message>
+        <message>
+            <source>Your setup</source>
+            <translation>మీ సెటప్</translation>
+        </message>
+        <message>
+            <source>A few questions about how you will use this PC. Each yes adds a screen with the details. Anything you skip can be set up later in Settings.</source>
+            <translation>మీరు ఈ PCని ఎలా ఉపయోగిస్తారనే దాని గురించి కొన్ని ప్రశ్నలు. ప్రతి అవునుకు వివరాలతో ఒక స్క్రీన్ జతవుతుంది. మీరు దాటవేసినవి ఏవైనా తర్వాత సెట్టింగ్‌లలో సెటప్ చేసుకోవచ్చు.</translation>
+        </message>
+        <message>
+            <source>Turning on virtualisation</source>
+            <translation>వర్చువలైజేషన్‌ను ఆన్ చేయడం</translation>
+        </message>
+        <message>
+            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
+            <translation>Windows ప్రోగ్రామ్‌లు Windows కాపీలో నడుస్తాయి, దానికి ప్రాసెసర్ వర్చువలైజేషన్ అవసరం. ఇది PC ఫర్మ్‌వేర్‌లోని ఒక సెట్టింగ్, అంటే ఏదీ ప్రారంభం కాకముందే కనిపించే మెనూ. దాన్ని ఆన్ చేయడం వల్ల ఇంకేమీ మారదు.</translation>
+        </message>
+        <message>
+            <source>What it is called</source>
+            <translation>దాని పేరు ఏమిటి</translation>
+        </message>
+        <message>
+            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
+            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V లేదా SVM Mode. ఇది సాధారణంగా Advanced, CPU Configuration లేదా Security కింద ఉంటుంది.</translation>
+        </message>
+        <message>
+            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
+            <translation>కంప్యూటర్‌ను పునఃప్రారంభించండి. అది ప్రారంభమవుతున్నప్పుడు, Setup లేదా BIOS కోసం చూపించే కీని నొక్కండి: తరచుగా F2, Delete, F10 లేదా Esc.</translation>
+        </message>
+        <message>
+            <source>Find the virtualisation setting and set it to Enabled.</source>
+            <translation>వర్చువలైజేషన్ సెట్టింగ్‌ను కనుగొని, దాన్ని Enabledకు సెట్ చేయండి.</translation>
+        </message>
+        <message>
+            <source>Save and exit, usually with F10, and start this installer again.</source>
+            <translation>సేవ్ చేసి బయటకు రండి, సాధారణంగా F10తో, తర్వాత ఈ ఇన్‌స్టాలర్‌ను మళ్లీ ప్రారంభించండి.</translation>
+        </message>
+        <message>
+            <source>Starting the installer in UEFI mode</source>
+            <translation>ఇన్‌స్టాలర్‌ను UEFI మోడ్‌లో ప్రారంభించడం</translation>
+        </message>
+        <message>
+            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
+            <translation>ఈ ఇన్‌స్టాలర్ పాత పద్ధతిలో, అంటే legacy BIOS మోడ్‌లో ప్రారంభమైంది. Wild OS అలా కూడా చక్కగా ఇన్‌స్టాల్ అవుతుంది, కానీ యాంటీ-చీట్ ఉన్న గేమ్‌లకు PC ఆధునిక పద్ధతిలో, అంటే UEFIలో, సెక్యూర్ బూట్‌తో ప్రారంభం కావాలి.</translation>
+        </message>
+        <message>
+            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
+            <translation>USB స్టిక్‌ను ఉంచే కంప్యూటర్‌ను పునఃప్రారంభించండి. అది ప్రారంభమవుతున్నప్పుడు, బూట్ మెనూ కీని నొక్కండి: తరచుగా F12, F11, F8 లేదా Esc.</translation>
+        </message>
+        <message>
+            <source>Pick the USB stick's entry that starts with UEFI.</source>
+            <translation>USB స్టిక్ ఎంట్రీలలో UEFIతో మొదలయ్యేదాన్ని ఎంచుకోండి.</translation>
+        </message>
+        <message>
+            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
+            <translation>UEFI ఎంట్రీ లేకపోతే, ఫర్మ్‌వేర్ సెట్టింగ్‌లను తెరిచి (తరచుగా F2 లేదా Delete), CSM లేదా Legacy supportను ఆఫ్ చేసి, సేవ్ చేసి మళ్లీ ప్రయత్నించండి.</translation>
+        </message>
     </context>
     <context>
         <name>Installer</name>
@@ -999,6 +1055,26 @@ There was no output from the command.</source>
             <source>Close the installer</source>
             <translation>ఇన్‌స్టాలర్‌ను మూసివేయి</translation>
         </message>
+        <message>
+            <source>Accept Microsoft's licence terms to set Windows up straight after install.</source>
+            <translation>ఇన్‌స్టాల్ అయిన వెంటనే Windowsను సెటప్ చేయడానికి Microsoft లైసెన్స్ నిబంధనలను అంగీకరించండి.</translation>
+        </message>
+        <message>
+            <source>Later, this is under Settings, Windows apps.</source>
+            <translation>తర్వాత ఇది సెట్టింగ్‌లు, Windows యాప్‌లు కింద ఉంటుంది.</translation>
+        </message>
+        <message>
+            <source>Later, this is under Settings, Gaming.</source>
+            <translation>తర్వాత ఇది సెట్టింగ్‌లు, గేమింగ్ కింద ఉంటుంది.</translation>
+        </message>
+        <message>
+            <source>Later, these are in the Store, under Wild OS.</source>
+            <translation>తర్వాత ఇవి Storeలో, Wild OS కింద ఉంటాయి.</translation>
+        </message>
+        <message>
+            <source>Anything you skip can be set up later in Settings.</source>
+            <translation>మీరు దాటవేసినవి ఏవైనా తర్వాత సెట్టింగ్‌లలో సెటప్ చేసుకోవచ్చు.</translation>
+        </message>
     </context>
     <context>
         <name>calamares-sidebar</name>
@@ -1045,6 +1121,22 @@ There was no output from the command.</source>
         <message>
             <source>Close the installer</source>
             <translation>ఇన్‌స్టాలర్‌ను మూసివేయి</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>మీ సెటప్</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows ప్రోగ్రామ్‌లు</translation>
+        </message>
+        <message>
+            <source>Games</source>
+            <translation>గేమ్‌లు</translation>
+        </message>
+        <message>
+            <source>Apps</source>
+            <translation>యాప్‌లు</translation>
         </message>
     </context>
     <context>
@@ -1551,6 +1643,309 @@ There was no output from the command.</source>
         </message>
     </context>
     <context>
+        <name>setup</name>
+        <message>
+            <source>Write</source>
+            <translation>Write</translation>
+        </message>
+        <message>
+            <source>Tables</source>
+            <translation>Tables</translation>
+        </message>
+        <message>
+            <source>Slides</source>
+            <translation>Slides</translation>
+        </message>
+        <message>
+            <source>Mail and Calendar</source>
+            <translation>మెయిల్ మరియు క్యాలెండర్</translation>
+        </message>
+        <message>
+            <source>Notes</source>
+            <translation>గమనికలు</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>మీ సెటప్</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows ప్రోగ్రామ్‌లు</translation>
+        </message>
+        <message>
+            <source>Games</source>
+            <translation>గేమ్‌లు</translation>
+        </message>
+        <message>
+            <source>Apps</source>
+            <translation>యాప్‌లు</translation>
+        </message>
+        <message>
+            <source>A few questions. Any answer can be changed later in Settings.</source>
+            <translation>కొన్ని ప్రశ్నలు. ఏ సమాధానాన్నైనా తర్వాత సెట్టింగ్‌లలో మార్చుకోవచ్చు.</translation>
+        </message>
+        <message>
+            <source>A real copy of Windows runs out of sight. Its programs appear in Start like any other app.</source>
+            <translation>Windows యొక్క నిజమైన కాపీ కనిపించకుండా నడుస్తుంది. దాని ప్రోగ్రామ్‌లు ఇతర యాప్‌లలాగే ప్రారంభం మెనూలో కనిపిస్తాయి.</translation>
+        </message>
+        <message>
+            <source>Pick where your games come from. Wild OS installs those and turns on what they need.</source>
+            <translation>మీ గేమ్‌లు ఎక్కడి నుండి వస్తాయో ఎంచుకోండి. Wild OS వాటిని ఇన్‌స్టాల్ చేసి, వాటికి కావలసినవి ఆన్ చేస్తుంది.</translation>
+        </message>
+        <message>
+            <source>Untick anything you don't want. It all stays in the Store.</source>
+            <translation>మీకు వద్దనుకున్న వాటికి టిక్ తీసివేయండి. అన్నీ Storeలో అందుబాటులోనే ఉంటాయి.</translation>
+        </message>
+        <message>
+            <source>Do you want to run Windows programs?</source>
+            <translation>మీరు Windows ప్రోగ్రామ్‌లను నడపాలనుకుంటున్నారా?</translation>
+        </message>
+        <message>
+            <source>Microsoft Office and other Windows programs open beside your other apps, using a real copy of Windows kept in the background.</source>
+            <translation>Microsoft Office మరియు ఇతర Windows ప్రోగ్రామ్‌లు మీ ఇతర యాప్‌ల పక్కనే తెరుచుకుంటాయి. దీని కోసం Windows యొక్క నిజమైన కాపీ బ్యాక్‌గ్రౌండ్‌లో ఉంటుంది.</translation>
+        </message>
+        <message>
+            <source>This PC has %1 GB of memory and this needs 8 GB, so it can't be turned on here.</source>
+            <translation>ఈ PCలో %1 GB మెమరీ ఉంది, దీనికి 8 GB అవసరం, కాబట్టి దీన్ని ఇక్కడ ఆన్ చేయడం కుదరదు.</translation>
+        </message>
+        <message>
+            <source>Takes about 45 GB of disk, 8 GB of memory and a Windows 11 Pro licence.</source>
+            <translation>దాదాపు 45 GB డిస్క్, 8 GB మెమరీ మరియు Windows 11 Pro లైసెన్స్ అవసరం.</translation>
+        </message>
+        <message>
+            <source>Do you want to play games?</source>
+            <translation>మీరు గేమ్‌లు ఆడాలనుకుంటున్నారా?</translation>
+        </message>
+        <message>
+            <source>Sets this PC up for Steam. Most Windows games run here without Windows.</source>
+            <translation>ఈ PCని Steam కోసం సెటప్ చేస్తుంది. చాలా Windows గేమ్‌లు ఇక్కడ Windows లేకుండానే నడుస్తాయి.</translation>
+        </message>
+        <message>
+            <source>Takes a few minutes after install, plus disk space for the games.</source>
+            <translation>ఇన్‌స్టాల్ తర్వాత కొన్ని నిమిషాలు పడుతుంది, గేమ్‌ల కోసం డిస్క్ స్థలం కూడా కావాలి.</translation>
+        </message>
+        <message>
+            <source>Do you want the Wild OS apps?</source>
+            <translation>మీకు Wild OS యాప్‌లు కావాలా?</translation>
+        </message>
+        <message>
+            <source>Wild OS comes with its own office apps: Write for documents, Tables for spreadsheets and Slides for presentations, plus Mail, Calendar and Notes. Music, Videos, PDF and Capture come either way.</source>
+            <translation>Wild OSకు సొంత ఆఫీస్ యాప్‌లు ఉన్నాయి: పత్రాల కోసం Write, స్ప్రెడ్‌షీట్‌ల కోసం Tables, ప్రెజెంటేషన్‌ల కోసం Slides, వాటితో పాటు మెయిల్, క్యాలెండర్ మరియు గమనికలు. సంగీతం, వీడియోలు, PDF మరియు క్యాప్చర్ ఎలాగైనా వస్తాయి.</translation>
+        </message>
+        <message>
+            <source>Yes, all of them</source>
+            <translation>అవును, అన్నీ</translation>
+        </message>
+        <message>
+            <source>Let me choose</source>
+            <translation>నేనే ఎంచుకుంటాను</translation>
+        </message>
+        <message>
+            <source>No, keep it bare</source>
+            <translation>వద్దు, ముఖ్యమైనవే ఉంచు</translation>
+        </message>
+        <message>
+            <source>Which browser do you want?</source>
+            <translation>మీకు ఏ బ్రౌజర్ కావాలి?</translation>
+        </message>
+        <message>
+            <source>Brave is built in and blocks adverts and trackers. Any other is installed when you first sign in and becomes your default.</source>
+            <translation>Brave ముందే ఉంది, ప్రకటనలను మరియు ట్రాకర్‌లను అడ్డుకుంటుంది. వేరేది ఎంచుకుంటే, మీరు మొదటిసారి సైన్ ఇన్ చేసినప్పుడు అది ఇన్‌స్టాల్ అయి మీ డిఫాల్ట్ అవుతుంది.</translation>
+        </message>
+        <message>
+            <source>How should Wild OS run?</source>
+            <translation>Wild OS ఎలా నడవాలి?</translation>
+        </message>
+        <message>
+            <source>Full experience</source>
+            <translation>పూర్తి అనుభవం</translation>
+        </message>
+        <message>
+            <source>Glass, animations and widgets, tuned for speed. Best with 8 GB of memory or more.</source>
+            <translation>గ్లాస్, యానిమేషన్‌లు మరియు విడ్జెట్‌లు, వేగం కోసం తీర్చిదిద్దినవి. 8 GB లేదా అంతకంటే ఎక్కువ మెమరీతో ఉత్తమం.</translation>
+        </message>
+        <message>
+            <source>Light on memory</source>
+            <translation>తక్కువ మెమరీ వినియోగం</translation>
+        </message>
+        <message>
+            <source>Less running in the background, and memory compressed when idle. Best on older PCs.</source>
+            <translation>బ్యాక్‌గ్రౌండ్‌లో తక్కువ పనులు నడుస్తాయి, ఖాళీగా ఉన్నప్పుడు మెమరీ కంప్రెస్ అవుతుంది. పాత PCలకు ఉత్తమం.</translation>
+        </message>
+        <message>
+            <source>Can this PC do it?</source>
+            <translation>ఈ PCకి ఇది సాధ్యమేనా?</translation>
+        </message>
+        <message>
+            <source>Memory</source>
+            <translation>మెమరీ</translation>
+        </message>
+        <message>
+            <source>%1 GB in this PC. It needs 8 GB.</source>
+            <translation>ఈ PCలో %1 GB ఉంది. 8 GB అవసరం.</translation>
+        </message>
+        <message>
+            <source>Virtualisation</source>
+            <translation>వర్చువలైజేషన్</translation>
+        </message>
+        <message>
+            <source>Switched on.</source>
+            <translation>ఆన్‌లో ఉంది.</translation>
+        </message>
+        <message>
+            <source>Switched off in this PC's firmware. It has to be on first, and takes a minute.</source>
+            <translation>ఈ PC ఫర్మ్‌వేర్‌లో ఆఫ్‌లో ఉంది. ముందుగా దాన్ని ఆన్ చేయాలి, ఒక నిమిషం పడుతుంది.</translation>
+        </message>
+        <message>
+            <source>Show me how</source>
+            <translation>ఎలాగో చూపించు</translation>
+        </message>
+        <message>
+            <source>Windows licence</source>
+            <translation>Windows లైసెన్స్</translation>
+        </message>
+        <message>
+            <source>This PC came with Windows 11 Pro, so its own licence is used. Nothing to buy.</source>
+            <translation>ఈ PC Windows 11 Proతో వచ్చింది, కాబట్టి దాని సొంత లైసెన్స్‌నే ఉపయోగిస్తాం. ఏమీ కొనాల్సిన అవసరం లేదు.</translation>
+        </message>
+        <message>
+            <source>This PC came with Windows Home. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>ఈ PC Windows Homeతో వచ్చింది. సెటప్ సమయంలో మిమ్మల్ని Windows 11 Pro కీ అడుగుతుంది.</translation>
+        </message>
+        <message>
+            <source>This PC came with a Windows licence, so it is used. If it is for Windows Home, you will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>ఈ PC Windows లైసెన్స్‌తో వచ్చింది, కాబట్టి దాన్నే ఉపయోగిస్తాం. అది Windows Home కోసం అయితే, సెటప్ సమయంలో మిమ్మల్ని Windows 11 Pro కీ అడుగుతుంది.</translation>
+        </message>
+        <message>
+            <source>No Windows licence was found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>ఈ PCలో Windows లైసెన్స్ ఏదీ కనబడలేదు. సెటప్ సమయంలో మిమ్మల్ని Windows 11 Pro కీ అడుగుతుంది.</translation>
+        </message>
+        <message>
+            <source>Disk space</source>
+            <translation>డిస్క్ స్థలం</translation>
+        </message>
+        <message>
+            <source>About 45 GB, so give Wild OS at least 85 GB when you choose where to install.</source>
+            <translation>దాదాపు 45 GB, కాబట్టి ఎక్కడ ఇన్‌స్టాల్ చేయాలో ఎంచుకునేటప్పుడు Wild OSకు కనీసం 85 GB ఇవ్వండి.</translation>
+        </message>
+        <message>
+            <source>Your choices</source>
+            <translation>మీ ఎంపికలు</translation>
+        </message>
+        <message>
+            <source>Memory Windows may use</source>
+            <translation>Windows ఉపయోగించగల మెమరీ</translation>
+        </message>
+        <message>
+            <source>Only while a Windows program is open</source>
+            <translation>Windows ప్రోగ్రామ్ తెరిచి ఉన్నప్పుడు మాత్రమే</translation>
+        </message>
+        <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>When to set it up</source>
+            <translation>ఎప్పుడు సెటప్ చేయాలి</translation>
+        </message>
+        <message>
+            <source>About 35 minutes in the background. You can use the PC meanwhile</source>
+            <translation>బ్యాక్‌గ్రౌండ్‌లో దాదాపు 35 నిమిషాలు. ఆలోపు మీరు PCని ఉపయోగించవచ్చు</translation>
+        </message>
+        <message>
+            <source>Straight after install</source>
+            <translation>ఇన్‌స్టాల్ అయిన వెంటనే</translation>
+        </message>
+        <message>
+            <source>I'll start it later</source>
+            <translation>నేను తర్వాత ప్రారంభిస్తాను</translation>
+        </message>
+        <message>
+            <source>I accept Microsoft's licence terms for Windows 11</source>
+            <translation>Windows 11 కోసం Microsoft లైసెన్స్ నిబంధనలను నేను అంగీకరిస్తున్నాను</translation>
+        </message>
+        <message>
+            <source>I accept Microsoft's licence terms for %1</source>
+            <translation>%1 కోసం Microsoft లైసెన్స్ నిబంధనలను నేను అంగీకరిస్తున్నాను</translation>
+        </message>
+        <message>
+            <source>Where do you get your games?</source>
+            <translation>మీరు మీ గేమ్‌లను ఎక్కడి నుండి తీసుకుంటారు?</translation>
+        </message>
+        <message>
+            <source>Steam</source>
+            <translation>Steam</translation>
+        </message>
+        <message>
+            <source>The biggest store. Most Windows games on it run here as they are.</source>
+            <translation>అతిపెద్ద స్టోర్. అందులోని చాలా Windows గేమ్‌లు ఇక్కడ ఉన్నవి ఉన్నట్లుగానే నడుస్తాయి.</translation>
+        </message>
+        <message>
+            <source>Epic Games and GOG</source>
+            <translation>Epic Games మరియు GOG</translation>
+        </message>
+        <message>
+            <source>Both in one place, through the Heroic app.</source>
+            <translation>రెండూ ఒకే చోట, Heroic యాప్ ద్వారా.</translation>
+        </message>
+        <message>
+            <source>Do you play online games with anti-cheat?</source>
+            <translation>మీరు యాంటీ-చీట్ ఉన్న ఆన్‌లైన్ గేమ్‌లు ఆడతారా?</translation>
+        </message>
+        <message>
+            <source>Some multiplayer games only start on a PC that can prove it hasn't been tampered with. Saying yes gets this PC ready for them.</source>
+            <translation>కొన్ని మల్టీప్లేయర్ గేమ్‌లు, తనలో ఎలాంటి అక్రమ మార్పులు జరగలేదని నిరూపించగల PCలో మాత్రమే ప్రారంభమవుతాయి. అవును అంటే ఈ PC వాటికి సిద్ధమవుతుంది.</translation>
+        </message>
+        <message>
+            <source>Started the modern way</source>
+            <translation>ఆధునిక పద్ధతిలో ప్రారంభమైంది</translation>
+        </message>
+        <message>
+            <source>Started the old way</source>
+            <translation>పాత పద్ధతిలో ప్రారంభమైంది</translation>
+        </message>
+        <message>
+            <source>This installer was started in UEFI mode.</source>
+            <translation>ఈ ఇన్‌స్టాలర్ UEFI మోడ్‌లో ప్రారంభమైంది.</translation>
+        </message>
+        <message>
+            <source>This installer was started in legacy mode, where anti-cheat can never work. Restart it in UEFI mode first.</source>
+            <translation>ఈ ఇన్‌స్టాలర్ legacy మోడ్‌లో ప్రారంభమైంది, అందులో యాంటీ-చీట్ ఎప్పటికీ పని చేయదు. ముందుగా దాన్ని UEFI మోడ్‌లో పునఃప్రారంభించండి.</translation>
+        </message>
+        <message>
+            <source>Secure Boot</source>
+            <translation>సెక్యూర్ బూట్</translation>
+        </message>
+        <message>
+            <source>Switched off. Wild OS walks you through turning it on after the install.</source>
+            <translation>ఆఫ్‌లో ఉంది. ఇన్‌స్టాల్ తర్వాత దాన్ని ఎలా ఆన్ చేయాలో Wild OS దశలవారీగా చూపిస్తుంది.</translation>
+        </message>
+        <message>
+            <source>Security chip</source>
+            <translation>భద్రతా చిప్</translation>
+        </message>
+        <message>
+            <source>This PC has a TPM 2.0 chip.</source>
+            <translation>ఈ PCలో TPM 2.0 చిప్ ఉంది.</translation>
+        </message>
+        <message>
+            <source>These games need a TPM 2.0 chip and this PC doesn't have one.</source>
+            <translation>ఈ గేమ్‌లకు TPM 2.0 చిప్ అవసరం, ఈ PCలో అది లేదు.</translation>
+        </message>
+        <message>
+            <source>Turned on for you: 32-bit support, which Steam and many games need.</source>
+            <translation>మీ కోసం ఆన్ చేయబడింది: 32-బిట్ సపోర్ట్, Steamకు మరియు చాలా గేమ్‌లకు ఇది అవసరం.</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>లేదు</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>అవును</translation>
+        </message>
+    </context>
+    <context>
         <name>show</name>
         <message>
             <source>Prepare disk</source>
@@ -1825,6 +2220,62 @@ There was no output from the command.</source>
         <message>
             <source>Takes about 10 minutes. Keep the computer plugged in; you can keep using this trial while it installs.</source>
             <translation>సుమారు 10 నిమిషాలు పడుతుంది. కంప్యూటర్‌ను విద్యుత్‌కు కనెక్ట్ చేసి ఉంచండి; ఇన్‌స్టాల్ అవుతున్నప్పుడు మీరు ఈ ట్రయల్‌ను ఉపయోగిస్తూ ఉండవచ్చు.</translation>
+        </message>
+        <message>
+            <source>Steam</source>
+            <translation>Steam</translation>
+        </message>
+        <message>
+            <source>Heroic</source>
+            <translation>Heroic</translation>
+        </message>
+        <message>
+            <source>Anti-cheat</source>
+            <translation>యాంటీ-చీట్</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows ప్రోగ్రామ్‌లు</translation>
+        </message>
+        <message>
+            <source>%1 and Music, Videos, PDF and Capture, without the office apps</source>
+            <translation>%1 మరియు సంగీతం, వీడియోలు, PDF, క్యాప్చర్, ఆఫీస్ యాప్‌లు లేకుండా</translation>
+        </message>
+        <message>
+            <source>%1 and %2 of the 5 office apps</source>
+            <translation>%1 మరియు 5 ఆఫీస్ యాప్‌లలో %2</translation>
+        </message>
+        <message>
+            <source>%1 and all the Wild OS apps</source>
+            <translation>%1 మరియు అన్ని Wild OS యాప్‌లు</translation>
+        </message>
+        <message>
+            <source>Comes with</source>
+            <translation>వీటితో వస్తుంది</translation>
+        </message>
+        <message>
+            <source>Runs</source>
+            <translation>నడిచే విధానం</translation>
+        </message>
+        <message>
+            <source>Light on memory</source>
+            <translation>తక్కువ మెమరీ వినియోగం</translation>
+        </message>
+        <message>
+            <source>Full experience</source>
+            <translation>పూర్తి అనుభవం</translation>
+        </message>
+        <message>
+            <source>After you sign in</source>
+            <translation>సైన్ ఇన్ చేసిన తర్వాత</translation>
+        </message>
+        <message>
+            <source>%1, set up in the background</source>
+            <translation>%1, బ్యాక్‌గ్రౌండ్‌లో సెటప్ అవుతుంది</translation>
+        </message>
+        <message>
+            <source>Nothing more to set up</source>
+            <translation>ఇంకేమీ సెటప్ చేయాల్సిన అవసరం లేదు</translation>
         </message>
     </context>
     <context>

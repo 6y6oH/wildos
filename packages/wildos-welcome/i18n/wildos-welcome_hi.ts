@@ -521,6 +521,26 @@
             <source>Continue</source>
             <translation>जारी रखें</translation>
         </message>
+        <message>
+            <source>Taskbar style</source>
+            <translation>टास्कबार शैली</translation>
+        </message>
+        <message>
+            <source>Docked</source>
+            <translation>डॉक किया हुआ</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen, like Windows</source>
+            <translation>स्क्रीन के किनारे से सटा हुआ, Windows की तरह</translation>
+        </message>
+        <message>
+            <source>Floating</source>
+            <translation>तैरता हुआ</translation>
+        </message>
+        <message>
+            <source>Rounded panels just above the edge</source>
+            <translation>किनारे से ज़रा ऊपर गोल कोनों वाले पैनल</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

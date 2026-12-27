@@ -521,6 +521,26 @@
             <source>Continue</source>
             <translation>Kontynuuj</translation>
         </message>
+        <message>
+            <source>Taskbar style</source>
+            <translation>Styl paska zadań</translation>
+        </message>
+        <message>
+            <source>Docked</source>
+            <translation>Zadokowany</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen, like Windows</source>
+            <translation>Wzdłuż krawędzi ekranu, jak w systemie Windows</translation>
+        </message>
+        <message>
+            <source>Floating</source>
+            <translation>Pływający</translation>
+        </message>
+        <message>
+            <source>Rounded panels just above the edge</source>
+            <translation>Zaokrąglone panele tuż nad krawędzią</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

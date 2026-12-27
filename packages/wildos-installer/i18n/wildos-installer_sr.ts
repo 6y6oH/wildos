@@ -691,6 +691,62 @@ The installer will quit and all changes will be lost.</source>
             <source>Got it</source>
             <translation>Разумем</translation>
         </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Ваше подешавање</translation>
+        </message>
+        <message>
+            <source>A few questions about how you will use this PC. Each yes adds a screen with the details. Anything you skip can be set up later in Settings.</source>
+            <translation>Неколико питања о томе како ћете користити овај рачунар. Свако „да“ додаје екран са детаљима. Све што прескочите можете касније да подесите у Подешавањима.</translation>
+        </message>
+        <message>
+            <source>Turning on virtualisation</source>
+            <translation>Укључивање виртуализације</translation>
+        </message>
+        <message>
+            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
+            <translation>Windows програми раде у копији система Windows којој је потребна виртуализација процесора. То је подешавање у фирмверу рачунара, менију који је доступан пре него што се било шта покрене. Његово укључивање не мења ништа друго.</translation>
+        </message>
+        <message>
+            <source>What it is called</source>
+            <translation>Како се зове</translation>
+        </message>
+        <message>
+            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
+            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V или SVM Mode. Обично је под Advanced, CPU Configuration или Security.</translation>
+        </message>
+        <message>
+            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
+            <translation>Поново покрените рачунар. Док се покреће, притисните тастер који приказује за Setup или BIOS: често F2, Delete, F10 или Esc.</translation>
+        </message>
+        <message>
+            <source>Find the virtualisation setting and set it to Enabled.</source>
+            <translation>Пронађите подешавање виртуализације и поставите га на Enabled.</translation>
+        </message>
+        <message>
+            <source>Save and exit, usually with F10, and start this installer again.</source>
+            <translation>Сачувајте и изађите, обично тастером F10, па поново покрените овај инсталер.</translation>
+        </message>
+        <message>
+            <source>Starting the installer in UEFI mode</source>
+            <translation>Покретање инсталера у UEFI режиму</translation>
+        </message>
+        <message>
+            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
+            <translation>Овај инсталер је покренут на стари начин, у legacy BIOS режиму. Wild OS се и тако инсталира без проблема, али игре са анти-читом траже рачунар покренут на савремен начин, кроз UEFI, са укљученим Secure Boot-ом.</translation>
+        </message>
+        <message>
+            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
+            <translation>Поново покрените рачунар са уметнутом USB меморијом. Док се покреће, притисните тастер за мени за покретање: често F12, F11, F8 или Esc.</translation>
+        </message>
+        <message>
+            <source>Pick the USB stick's entry that starts with UEFI.</source>
+            <translation>Изаберите ставку USB меморије која почиње са UEFI.</translation>
+        </message>
+        <message>
+            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
+            <translation>Ако нема ставке UEFI, отворите подешавања фирмвера (често F2 или Delete), искључите CSM или подршку за Legacy, сачувајте и покушајте поново.</translation>
+        </message>
     </context>
     <context>
         <name>Installer</name>
@@ -1000,6 +1056,26 @@ There was no output from the command.</source>
             <source>Close the installer</source>
             <translation>Затвори инсталер</translation>
         </message>
+        <message>
+            <source>Accept Microsoft's licence terms to set Windows up straight after install.</source>
+            <translation>Прихватите Microsoft-ове услове лиценце да би се Windows подесио одмах после инсталације.</translation>
+        </message>
+        <message>
+            <source>Later, this is under Settings, Windows apps.</source>
+            <translation>Касније је ово у Подешавањима, под Windows апликације.</translation>
+        </message>
+        <message>
+            <source>Later, this is under Settings, Gaming.</source>
+            <translation>Касније је ово у Подешавањима, под Игре.</translation>
+        </message>
+        <message>
+            <source>Later, these are in the Store, under Wild OS.</source>
+            <translation>Касније су у продавници Store, под Wild OS.</translation>
+        </message>
+        <message>
+            <source>Anything you skip can be set up later in Settings.</source>
+            <translation>Све што прескочите можете касније да подесите у Подешавањима.</translation>
+        </message>
     </context>
     <context>
         <name>calamares-sidebar</name>
@@ -1046,6 +1122,22 @@ There was no output from the command.</source>
         <message>
             <source>Close the installer</source>
             <translation>Затвори инсталер</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Ваше подешавање</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows програми</translation>
+        </message>
+        <message>
+            <source>Games</source>
+            <translation>Игре</translation>
+        </message>
+        <message>
+            <source>Apps</source>
+            <translation>Апликације</translation>
         </message>
     </context>
     <context>
@@ -1552,6 +1644,309 @@ There was no output from the command.</source>
         </message>
     </context>
     <context>
+        <name>setup</name>
+        <message>
+            <source>Write</source>
+            <translation>Write</translation>
+        </message>
+        <message>
+            <source>Tables</source>
+            <translation>Tables</translation>
+        </message>
+        <message>
+            <source>Slides</source>
+            <translation>Slides</translation>
+        </message>
+        <message>
+            <source>Mail and Calendar</source>
+            <translation>Пошта и Календар</translation>
+        </message>
+        <message>
+            <source>Notes</source>
+            <translation>Белешке</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Ваше подешавање</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows програми</translation>
+        </message>
+        <message>
+            <source>Games</source>
+            <translation>Игре</translation>
+        </message>
+        <message>
+            <source>Apps</source>
+            <translation>Апликације</translation>
+        </message>
+        <message>
+            <source>A few questions. Any answer can be changed later in Settings.</source>
+            <translation>Неколико питања. Сваки одговор можете касније да промените у Подешавањима.</translation>
+        </message>
+        <message>
+            <source>A real copy of Windows runs out of sight. Its programs appear in Start like any other app.</source>
+            <translation>Права копија система Windows ради скривено у позадини. Њени програми се појављују у менију Старт као и свака друга апликација.</translation>
+        </message>
+        <message>
+            <source>Pick where your games come from. Wild OS installs those and turns on what they need.</source>
+            <translation>Изаберите одакле су ваше игре. Wild OS инсталира те продавнице и укључује оно што им је потребно.</translation>
+        </message>
+        <message>
+            <source>Untick anything you don't want. It all stays in the Store.</source>
+            <translation>Опозовите избор свега што не желите. Све остаје доступно у продавници Store.</translation>
+        </message>
+        <message>
+            <source>Do you want to run Windows programs?</source>
+            <translation>Желите ли да користите Windows програме?</translation>
+        </message>
+        <message>
+            <source>Microsoft Office and other Windows programs open beside your other apps, using a real copy of Windows kept in the background.</source>
+            <translation>Microsoft Office и други Windows програми отварају се поред ваших осталих апликација помоћу праве копије система Windows која ради у позадини.</translation>
+        </message>
+        <message>
+            <source>This PC has %1 GB of memory and this needs 8 GB, so it can't be turned on here.</source>
+            <translation>Овај рачунар има %1 GB меморије, а потребно је 8 GB, па ово овде не може да се укључи.</translation>
+        </message>
+        <message>
+            <source>Takes about 45 GB of disk, 8 GB of memory and a Windows 11 Pro licence.</source>
+            <translation>Заузима око 45 GB на диску и тражи 8 GB меморије и лиценцу за Windows 11 Pro.</translation>
+        </message>
+        <message>
+            <source>Do you want to play games?</source>
+            <translation>Желите ли да играте игре?</translation>
+        </message>
+        <message>
+            <source>Sets this PC up for Steam. Most Windows games run here without Windows.</source>
+            <translation>Припрема овај рачунар за Steam. Већина Windows игара овде ради без система Windows.</translation>
+        </message>
+        <message>
+            <source>Takes a few minutes after install, plus disk space for the games.</source>
+            <translation>Траје неколико минута после инсталације, а потребан је и простор на диску за игре.</translation>
+        </message>
+        <message>
+            <source>Do you want the Wild OS apps?</source>
+            <translation>Желите ли Wild OS апликације?</translation>
+        </message>
+        <message>
+            <source>Wild OS comes with its own office apps: Write for documents, Tables for spreadsheets and Slides for presentations, plus Mail, Calendar and Notes. Music, Videos, PDF and Capture come either way.</source>
+            <translation>Wild OS има сопствене канцеларијске апликације: Write за документе, Tables за табеле и Slides за презентације, а уз њих и Пошту, Календар и Белешке. Музика, Видео снимци, PDF и Capture долазе у сваком случају.</translation>
+        </message>
+        <message>
+            <source>Yes, all of them</source>
+            <translation>Да, све</translation>
+        </message>
+        <message>
+            <source>Let me choose</source>
+            <translation>Желим да изаберем</translation>
+        </message>
+        <message>
+            <source>No, keep it bare</source>
+            <translation>Не, само основно</translation>
+        </message>
+        <message>
+            <source>Which browser do you want?</source>
+            <translation>Који прегледач желите?</translation>
+        </message>
+        <message>
+            <source>Brave is built in and blocks adverts and trackers. Any other is installed when you first sign in and becomes your default.</source>
+            <translation>Brave је уграђен и блокира огласе и праћење. Сваки други се инсталира при првој пријави и постаје подразумевани.</translation>
+        </message>
+        <message>
+            <source>How should Wild OS run?</source>
+            <translation>Како Wild OS треба да ради?</translation>
+        </message>
+        <message>
+            <source>Full experience</source>
+            <translation>Потпун доживљај</translation>
+        </message>
+        <message>
+            <source>Glass, animations and widgets, tuned for speed. Best with 8 GB of memory or more.</source>
+            <translation>Стакло, анимације и виџети, подешени за брзину. Најбоље уз 8 GB меморије или више.</translation>
+        </message>
+        <message>
+            <source>Light on memory</source>
+            <translation>Штедљиво с меморијом</translation>
+        </message>
+        <message>
+            <source>Less running in the background, and memory compressed when idle. Best on older PCs.</source>
+            <translation>Мање процеса у позадини и компресовање меморије која се не користи. Најбоље на старијим рачунарима.</translation>
+        </message>
+        <message>
+            <source>Can this PC do it?</source>
+            <translation>Може ли овај рачунар то?</translation>
+        </message>
+        <message>
+            <source>Memory</source>
+            <translation>Меморија</translation>
+        </message>
+        <message>
+            <source>%1 GB in this PC. It needs 8 GB.</source>
+            <translation>Овај рачунар има %1 GB. Потребно је 8 GB.</translation>
+        </message>
+        <message>
+            <source>Virtualisation</source>
+            <translation>Виртуализација</translation>
+        </message>
+        <message>
+            <source>Switched on.</source>
+            <translation>Укључена.</translation>
+        </message>
+        <message>
+            <source>Switched off in this PC's firmware. It has to be on first, and takes a minute.</source>
+            <translation>Искључена у фирмверу овог рачунара. Прво треба да се укључи, а то траје минут.</translation>
+        </message>
+        <message>
+            <source>Show me how</source>
+            <translation>Покажи ми како</translation>
+        </message>
+        <message>
+            <source>Windows licence</source>
+            <translation>Windows лиценца</translation>
+        </message>
+        <message>
+            <source>This PC came with Windows 11 Pro, so its own licence is used. Nothing to buy.</source>
+            <translation>Овај рачунар је дошао са системом Windows 11 Pro, па се користи његова лиценца. Не морате ништа да купујете.</translation>
+        </message>
+        <message>
+            <source>This PC came with Windows Home. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>Овај рачунар је дошао са системом Windows Home. Током подешавања ћете морати да унесете кључ за Windows 11 Pro.</translation>
+        </message>
+        <message>
+            <source>This PC came with a Windows licence, so it is used. If it is for Windows Home, you will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>Овај рачунар је дошао са лиценцом за Windows, па се користи она. Ако је за Windows Home, током подешавања ћете морати да унесете кључ за Windows 11 Pro.</translation>
+        </message>
+        <message>
+            <source>No Windows licence was found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>На овом рачунару није пронађена лиценца за Windows. Током подешавања ћете морати да унесете кључ за Windows 11 Pro.</translation>
+        </message>
+        <message>
+            <source>Disk space</source>
+            <translation>Простор на диску</translation>
+        </message>
+        <message>
+            <source>About 45 GB, so give Wild OS at least 85 GB when you choose where to install.</source>
+            <translation>Око 45 GB, зато систему Wild OS дајте бар 85 GB када бирате где ћете инсталирати.</translation>
+        </message>
+        <message>
+            <source>Your choices</source>
+            <translation>Ваши избори</translation>
+        </message>
+        <message>
+            <source>Memory Windows may use</source>
+            <translation>Меморија коју Windows сме да користи</translation>
+        </message>
+        <message>
+            <source>Only while a Windows program is open</source>
+            <translation>Само док је отворен Windows програм</translation>
+        </message>
+        <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>When to set it up</source>
+            <translation>Када да се подеси</translation>
+        </message>
+        <message>
+            <source>About 35 minutes in the background. You can use the PC meanwhile</source>
+            <translation>Око 35 минута у позадини. За то време можете да користите рачунар</translation>
+        </message>
+        <message>
+            <source>Straight after install</source>
+            <translation>Одмах после инсталације</translation>
+        </message>
+        <message>
+            <source>I'll start it later</source>
+            <translation>Покренућу то касније</translation>
+        </message>
+        <message>
+            <source>I accept Microsoft's licence terms for Windows 11</source>
+            <translation>Прихватам Microsoft-ове услове лиценце за Windows 11</translation>
+        </message>
+        <message>
+            <source>I accept Microsoft's licence terms for %1</source>
+            <translation>Прихватам Microsoft-ове услове лиценце за %1</translation>
+        </message>
+        <message>
+            <source>Where do you get your games?</source>
+            <translation>Одакле су ваше игре?</translation>
+        </message>
+        <message>
+            <source>Steam</source>
+            <translation>Steam</translation>
+        </message>
+        <message>
+            <source>The biggest store. Most Windows games on it run here as they are.</source>
+            <translation>Највећа продавница. Већина Windows игара из ње овде ради без икаквих измена.</translation>
+        </message>
+        <message>
+            <source>Epic Games and GOG</source>
+            <translation>Epic Games и GOG</translation>
+        </message>
+        <message>
+            <source>Both in one place, through the Heroic app.</source>
+            <translation>Обе на једном месту, кроз апликацију Heroic.</translation>
+        </message>
+        <message>
+            <source>Do you play online games with anti-cheat?</source>
+            <translation>Играте ли онлајн игре са анти-читом?</translation>
+        </message>
+        <message>
+            <source>Some multiplayer games only start on a PC that can prove it hasn't been tampered with. Saying yes gets this PC ready for them.</source>
+            <translation>Неке игре за више играча покрећу се само на рачунару који може да докаже да нико није неовлашћено мењао систем. Ако изаберете „да“, овај рачунар се припрема за њих.</translation>
+        </message>
+        <message>
+            <source>Started the modern way</source>
+            <translation>Покренуто на савремен начин</translation>
+        </message>
+        <message>
+            <source>Started the old way</source>
+            <translation>Покренуто на стари начин</translation>
+        </message>
+        <message>
+            <source>This installer was started in UEFI mode.</source>
+            <translation>Овај инсталер је покренут у UEFI режиму.</translation>
+        </message>
+        <message>
+            <source>This installer was started in legacy mode, where anti-cheat can never work. Restart it in UEFI mode first.</source>
+            <translation>Овај инсталер је покренут у legacy режиму, у коме анти-чит никада не може да ради. Прво га поново покрените у UEFI режиму.</translation>
+        </message>
+        <message>
+            <source>Secure Boot</source>
+            <translation>Secure Boot</translation>
+        </message>
+        <message>
+            <source>Switched off. Wild OS walks you through turning it on after the install.</source>
+            <translation>Искључено. Wild OS вас после инсталације води кроз укључивање.</translation>
+        </message>
+        <message>
+            <source>Security chip</source>
+            <translation>Безбедносни чип</translation>
+        </message>
+        <message>
+            <source>This PC has a TPM 2.0 chip.</source>
+            <translation>Овај рачунар има чип TPM 2.0.</translation>
+        </message>
+        <message>
+            <source>These games need a TPM 2.0 chip and this PC doesn't have one.</source>
+            <translation>Овим играма је потребан чип TPM 2.0, а овај рачунар га нема.</translation>
+        </message>
+        <message>
+            <source>Turned on for you: 32-bit support, which Steam and many games need.</source>
+            <translation>Укључено за вас: подршка за 32-битне апликације, која је потребна за Steam и многе игре.</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Не</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Да</translation>
+        </message>
+    </context>
+    <context>
         <name>show</name>
         <message>
             <source>Prepare disk</source>
@@ -1828,6 +2223,62 @@ There was no output from the command.</source>
         <message>
             <source>Takes about 10 minutes. Keep the computer plugged in; you can keep using this trial while it installs.</source>
             <translation>Траје око 10 минута. Нека рачунар остане прикључен на напајање; током инсталације можете и даље да користите ову пробну верзију.</translation>
+        </message>
+        <message>
+            <source>Steam</source>
+            <translation>Steam</translation>
+        </message>
+        <message>
+            <source>Heroic</source>
+            <translation>Heroic</translation>
+        </message>
+        <message>
+            <source>Anti-cheat</source>
+            <translation>Анти-чит</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows програми</translation>
+        </message>
+        <message>
+            <source>%1 and Music, Videos, PDF and Capture, without the office apps</source>
+            <translation>%1 и Музика, Видео снимци, PDF и Capture, без канцеларијских апликација</translation>
+        </message>
+        <message>
+            <source>%1 and %2 of the 5 office apps</source>
+            <translation>%1 и канцеларијске апликације (%2 од 5)</translation>
+        </message>
+        <message>
+            <source>%1 and all the Wild OS apps</source>
+            <translation>%1 и све Wild OS апликације</translation>
+        </message>
+        <message>
+            <source>Comes with</source>
+            <translation>Садржи</translation>
+        </message>
+        <message>
+            <source>Runs</source>
+            <translation>Режим рада</translation>
+        </message>
+        <message>
+            <source>Light on memory</source>
+            <translation>Штедљиво с меморијом</translation>
+        </message>
+        <message>
+            <source>Full experience</source>
+            <translation>Потпун доживљај</translation>
+        </message>
+        <message>
+            <source>After you sign in</source>
+            <translation>После пријаве</translation>
+        </message>
+        <message>
+            <source>%1, set up in the background</source>
+            <translation>%1, подешава се у позадини</translation>
+        </message>
+        <message>
+            <source>Nothing more to set up</source>
+            <translation>Нема више ничега за подешавање</translation>
         </message>
     </context>
     <context>

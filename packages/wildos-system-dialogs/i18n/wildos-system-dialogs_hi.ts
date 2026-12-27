@@ -393,6 +393,113 @@
         </message>
     </context>
     <context>
+        <name>FirstSetupCard</name>
+        <message>
+            <source>Your setup is finished</source>
+            <translation>आपका सेटअप पूरा हो गया</translation>
+        </message>
+        <message>
+            <source>Finishing your setup</source>
+            <translation>आपका सेटअप पूरा किया जा रहा है</translation>
+        </message>
+        <message>
+            <source>Browser</source>
+            <translation>ब्राउज़र</translation>
+        </message>
+        <message>
+            <source>Steam and 32-bit support</source>
+            <translation>Steam और 32-बिट सपोर्ट</translation>
+        </message>
+        <message>
+            <source>Heroic, for Epic Games and GOG</source>
+            <translation>Heroic, Epic Games और GOG के लिए</translation>
+        </message>
+        <message>
+            <source>Anti-cheat</source>
+            <translation>एंटी-चीट</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows प्रोग्राम</translation>
+        </message>
+        <message>
+            <source>Didn't finish</source>
+            <translation>पूरा नहीं हुआ</translation>
+        </message>
+        <message>
+            <source>Needs one restart</source>
+            <translation>एक बार पुनः आरंभ करना होगा</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>हो गया</translation>
+        </message>
+        <message>
+            <source>About %1 min</source>
+            <translation>लगभग %1 मिनट</translation>
+        </message>
+        <message>
+            <source>Waiting</source>
+            <translation>प्रतीक्षा में</translation>
+        </message>
+        <message>
+            <source>Try again, or get it from the Store.</source>
+            <translation>फिर से प्रयास करें, या इसे Store से लें।</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Windows apps.</source>
+            <translation>फिर से प्रयास करें, या इसे सेटिंग, Windows ऐप्स में सेट अप करें।</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Gaming.</source>
+            <translation>फिर से प्रयास करें, या इसे सेटिंग, गेमिंग में सेट अप करें।</translation>
+        </message>
+        <message>
+            <source>Set it up in Settings, Windows apps.</source>
+            <translation>इसे सेटिंग, Windows ऐप्स में सेट अप करें।</translation>
+        </message>
+        <message>
+            <source>Some games also need Secure Boot, in Settings, Gaming.</source>
+            <translation>कुछ गेम को Secure Boot भी चाहिए, जो सेटिंग, गेमिंग में है।</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>छिपाएँ</translation>
+        </message>
+        <message>
+            <source>Anti-cheat starts working after a restart. Open apps are asked to save first.</source>
+            <translation>एंटी-चीट पुनः आरंभ करने के बाद काम करने लगेगा। खुले ऐप्स से पहले काम सहेजने को कहा जाता है।</translation>
+        </message>
+        <message>
+            <source>Everything you chose when installing is ready.</source>
+            <translation>इंस्टॉल करते समय आपने जो भी चुना था, सब तैयार है।</translation>
+        </message>
+        <message>
+            <source>You can use the PC while this runs.</source>
+            <translation>इसके चलने के दौरान आप PC का उपयोग कर सकते हैं।</translation>
+        </message>
+        <message>
+            <source>Waiting for the internet. You can use the PC while this runs.</source>
+            <translation>इंटरनेट की प्रतीक्षा है। इसके चलने के दौरान आप PC का उपयोग कर सकते हैं।</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>बाद में</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>बंद करें</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>अभी पुनः आरंभ करें</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>फिर से प्रयास करें</translation>
+        </message>
+    </context>
+    <context>
         <name>GameReadyCard</name>
         <message>
             <source>Restart to finish</source>

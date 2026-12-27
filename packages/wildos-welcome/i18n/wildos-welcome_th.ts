@@ -521,6 +521,26 @@
             <source>Continue</source>
             <translation>ดำเนินการต่อ</translation>
         </message>
+        <message>
+            <source>Taskbar style</source>
+            <translation>สไตล์แถบงาน</translation>
+        </message>
+        <message>
+            <source>Docked</source>
+            <translation>ยึดติด</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen, like Windows</source>
+            <translation>ตามขอบหน้าจอ เหมือน Windows</translation>
+        </message>
+        <message>
+            <source>Floating</source>
+            <translation>ลอย</translation>
+        </message>
+        <message>
+            <source>Rounded panels just above the edge</source>
+            <translation>แผงมุมมนที่อยู่เหนือขอบหน้าจอเล็กน้อย</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

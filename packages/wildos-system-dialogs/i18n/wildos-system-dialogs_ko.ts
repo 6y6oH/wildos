@@ -393,6 +393,113 @@
         </message>
     </context>
     <context>
+        <name>FirstSetupCard</name>
+        <message>
+            <source>Your setup is finished</source>
+            <translation>설정이 완료되었습니다</translation>
+        </message>
+        <message>
+            <source>Finishing your setup</source>
+            <translation>설정을 마무리하는 중</translation>
+        </message>
+        <message>
+            <source>Browser</source>
+            <translation>브라우저</translation>
+        </message>
+        <message>
+            <source>Steam and 32-bit support</source>
+            <translation>Steam 및 32비트 지원</translation>
+        </message>
+        <message>
+            <source>Heroic, for Epic Games and GOG</source>
+            <translation>Heroic(Epic Games 및 GOG용)</translation>
+        </message>
+        <message>
+            <source>Anti-cheat</source>
+            <translation>안티치트</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows 프로그램</translation>
+        </message>
+        <message>
+            <source>Didn't finish</source>
+            <translation>완료되지 않음</translation>
+        </message>
+        <message>
+            <source>Needs one restart</source>
+            <translation>한 번 다시 시작해야 함</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>완료</translation>
+        </message>
+        <message>
+            <source>About %1 min</source>
+            <translation>약 %1분</translation>
+        </message>
+        <message>
+            <source>Waiting</source>
+            <translation>대기 중</translation>
+        </message>
+        <message>
+            <source>Try again, or get it from the Store.</source>
+            <translation>다시 시도하거나 Store에서 받으세요.</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Windows apps.</source>
+            <translation>다시 시도하거나 설정의 "Windows 앱"에서 설정하세요.</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Gaming.</source>
+            <translation>다시 시도하거나 설정의 "게임"에서 설정하세요.</translation>
+        </message>
+        <message>
+            <source>Set it up in Settings, Windows apps.</source>
+            <translation>설정의 "Windows 앱"에서 설정하세요.</translation>
+        </message>
+        <message>
+            <source>Some games also need Secure Boot, in Settings, Gaming.</source>
+            <translation>일부 게임에는 보안 부팅도 필요합니다. 설정의 "게임"에서 확인하세요.</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>숨기기</translation>
+        </message>
+        <message>
+            <source>Anti-cheat starts working after a restart. Open apps are asked to save first.</source>
+            <translation>안티치트는 다시 시작한 후에 작동합니다. 열려 있는 앱에는 먼저 저장하라는 메시지가 표시됩니다.</translation>
+        </message>
+        <message>
+            <source>Everything you chose when installing is ready.</source>
+            <translation>설치할 때 선택한 항목이 모두 준비되었습니다.</translation>
+        </message>
+        <message>
+            <source>You can use the PC while this runs.</source>
+            <translation>진행되는 동안 PC를 사용할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Waiting for the internet. You can use the PC while this runs.</source>
+            <translation>인터넷 연결을 기다리는 중입니다. 진행되는 동안 PC를 사용할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>나중에</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>닫기</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>지금 다시 시작</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>다시 시도</translation>
+        </message>
+    </context>
+    <context>
         <name>GameReadyCard</name>
         <message>
             <source>Restart to finish</source>

@@ -393,6 +393,113 @@
         </message>
     </context>
     <context>
+        <name>FirstSetupCard</name>
+        <message>
+            <source>Your setup is finished</source>
+            <translation>Je pc is helemaal ingesteld</translation>
+        </message>
+        <message>
+            <source>Finishing your setup</source>
+            <translation>Het instellen wordt afgerond</translation>
+        </message>
+        <message>
+            <source>Browser</source>
+            <translation>Browser</translation>
+        </message>
+        <message>
+            <source>Steam and 32-bit support</source>
+            <translation>Steam en 32-bits ondersteuning</translation>
+        </message>
+        <message>
+            <source>Heroic, for Epic Games and GOG</source>
+            <translation>Heroic, voor Epic Games en GOG</translation>
+        </message>
+        <message>
+            <source>Anti-cheat</source>
+            <translation>Anti-cheat</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows-programma's</translation>
+        </message>
+        <message>
+            <source>Didn't finish</source>
+            <translation>Niet voltooid</translation>
+        </message>
+        <message>
+            <source>Needs one restart</source>
+            <translation>Eén keer opnieuw opstarten</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>Klaar</translation>
+        </message>
+        <message>
+            <source>About %1 min</source>
+            <translation>Ongeveer %1 min</translation>
+        </message>
+        <message>
+            <source>Waiting</source>
+            <translation>Wachten</translation>
+        </message>
+        <message>
+            <source>Try again, or get it from the Store.</source>
+            <translation>Probeer het opnieuw of haal het uit de Store.</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Windows apps.</source>
+            <translation>Probeer het opnieuw of stel het in via Instellingen, Windows-apps.</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Gaming.</source>
+            <translation>Probeer het opnieuw of stel het in via Instellingen, Gamen.</translation>
+        </message>
+        <message>
+            <source>Set it up in Settings, Windows apps.</source>
+            <translation>Stel het in via Instellingen, Windows-apps.</translation>
+        </message>
+        <message>
+            <source>Some games also need Secure Boot, in Settings, Gaming.</source>
+            <translation>Sommige games hebben ook Secure Boot nodig, te vinden in Instellingen, Gamen.</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Verbergen</translation>
+        </message>
+        <message>
+            <source>Anti-cheat starts working after a restart. Open apps are asked to save first.</source>
+            <translation>Anti-cheat werkt na opnieuw opstarten. Geopende apps wordt eerst gevraagd om op te slaan.</translation>
+        </message>
+        <message>
+            <source>Everything you chose when installing is ready.</source>
+            <translation>Alles wat je bij de installatie hebt gekozen, staat klaar.</translation>
+        </message>
+        <message>
+            <source>You can use the PC while this runs.</source>
+            <translation>Je kunt de pc intussen gebruiken.</translation>
+        </message>
+        <message>
+            <source>Waiting for the internet. You can use the PC while this runs.</source>
+            <translation>Wachten op internet. Je kunt de pc intussen gebruiken.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Later</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Sluiten</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Nu opnieuw opstarten</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Opnieuw proberen</translation>
+        </message>
+    </context>
+    <context>
         <name>GameReadyCard</name>
         <message>
             <source>Restart to finish</source>

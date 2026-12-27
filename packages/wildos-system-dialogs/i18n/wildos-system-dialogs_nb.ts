@@ -393,6 +393,113 @@
         </message>
     </context>
     <context>
+        <name>FirstSetupCard</name>
+        <message>
+            <source>Your setup is finished</source>
+            <translation>Oppsettet er ferdig</translation>
+        </message>
+        <message>
+            <source>Finishing your setup</source>
+            <translation>Fullfører oppsettet</translation>
+        </message>
+        <message>
+            <source>Browser</source>
+            <translation>Nettleser</translation>
+        </message>
+        <message>
+            <source>Steam and 32-bit support</source>
+            <translation>Steam og 32-biters støtte</translation>
+        </message>
+        <message>
+            <source>Heroic, for Epic Games and GOG</source>
+            <translation>Heroic, for Epic Games og GOG</translation>
+        </message>
+        <message>
+            <source>Anti-cheat</source>
+            <translation>Anti-juks</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows-programmer</translation>
+        </message>
+        <message>
+            <source>Didn't finish</source>
+            <translation>Ble ikke ferdig</translation>
+        </message>
+        <message>
+            <source>Needs one restart</source>
+            <translation>Krever én omstart</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>Ferdig</translation>
+        </message>
+        <message>
+            <source>About %1 min</source>
+            <translation>Omtrent %1 min</translation>
+        </message>
+        <message>
+            <source>Waiting</source>
+            <translation>Venter</translation>
+        </message>
+        <message>
+            <source>Try again, or get it from the Store.</source>
+            <translation>Prøv igjen, eller hent det i Store.</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Windows apps.</source>
+            <translation>Prøv igjen, eller konfigurer det i Innstillinger under Windows-apper.</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Gaming.</source>
+            <translation>Prøv igjen, eller konfigurer det i Innstillinger under Spill.</translation>
+        </message>
+        <message>
+            <source>Set it up in Settings, Windows apps.</source>
+            <translation>Konfigurer det i Innstillinger under Windows-apper.</translation>
+        </message>
+        <message>
+            <source>Some games also need Secure Boot, in Settings, Gaming.</source>
+            <translation>Noen spill trenger også Sikker oppstart (Secure Boot), i Innstillinger under Spill.</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Skjul</translation>
+        </message>
+        <message>
+            <source>Anti-cheat starts working after a restart. Open apps are asked to save first.</source>
+            <translation>Anti-juks virker etter en omstart. Åpne apper blir bedt om å lagre først.</translation>
+        </message>
+        <message>
+            <source>Everything you chose when installing is ready.</source>
+            <translation>Alt du valgte under installasjonen, er klart.</translation>
+        </message>
+        <message>
+            <source>You can use the PC while this runs.</source>
+            <translation>Du kan bruke PC-en imens.</translation>
+        </message>
+        <message>
+            <source>Waiting for the internet. You can use the PC while this runs.</source>
+            <translation>Venter på Internett. Du kan bruke PC-en imens.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Senere</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Lukk</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Start på nytt nå</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Prøv igjen</translation>
+        </message>
+    </context>
+    <context>
         <name>GameReadyCard</name>
         <message>
             <source>Restart to finish</source>

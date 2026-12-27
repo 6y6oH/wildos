@@ -10,6 +10,8 @@
 #include <QDir>
 #include <QFile>
 #include <QFileInfo>
+#include <QJsonDocument>
+#include <QJsonObject>
 #include <QProcess>
 #include <QRegularExpression>
 #include <QStandardPaths>
@@ -115,6 +117,15 @@ Setup::Setup(QObject *parent)
     readColourScheme();
     readWallpaper();
     readTaskbarLayout();
+    if (!s_planning) {
+        m_taskbarFloating = KSharedConfig::openConfig(QStringLiteral("wildosrc"))->group(QStringLiteral("Taskbar")).readEntry("Style") == QLatin1String("floating");
+    }
+}
+
+bool Setup::windowsAsked()
+{
+    const QByteArray answers = readFile(QStringLiteral("/etc/wildos/first-setup.json")).toUtf8();
+    return QJsonDocument::fromJson(answers).object().contains(QLatin1String("windows"));
 }
 
 QString Setup::firstName() const
@@ -332,6 +343,21 @@ void Setup::setTaskbarLayout(int layout)
     Q_EMIT taskbarLayoutChanged();
 }
 
+// The taskbar (wildos-shell) watches this key and redraws itself.
+void Setup::setTaskbarFloating(bool floating)
+{
+    if (floating == m_taskbarFloating) {
+        return;
+    }
+    if (!s_planning) {
+        KSharedConfigPtr config = KSharedConfig::openConfig(QStringLiteral("wildosrc"));
+        config->group(QStringLiteral("Taskbar")).writeEntry("Style", floating ? QStringLiteral("floating") : QStringLiteral("docked"), KConfig::Notify);
+        config->sync();
+    }
+    m_taskbarFloating = floating;
+    Q_EMIT taskbarFloatingChanged();
+}
+
 void Setup::finish()
 {
     KSharedConfigPtr config = KSharedConfig::openConfig(flagFile);
@@ -384,6 +410,7 @@ QVariantMap Setup::plan() const
         {QStringLiteral("colourScheme"), m_colourScheme},
         {QStringLiteral("automaticTheme"), m_automaticTheme},
         {QStringLiteral("taskbarLeft"), m_taskbarLayout == LeftAligned},
+        {QStringLiteral("taskbarFloating"), m_taskbarFloating},
     };
 }
 
@@ -403,6 +430,8 @@ void Setup::apply(const QVariantMap &plan, std::function<void()> done)
     if (plan.value(QStringLiteral("automaticTheme")).toBool()) {
         setAutomaticTheme();
     }
+
+    setTaskbarFloating(plan.value(QStringLiteral("taskbarFloating")).toBool());
 
     if (!plan.value(QStringLiteral("taskbarLeft")).toBool()) {
         done();

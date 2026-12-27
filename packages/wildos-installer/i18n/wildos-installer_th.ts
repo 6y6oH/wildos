@@ -689,6 +689,62 @@ The installer will quit and all changes will be lost.</source>
             <source>Got it</source>
             <translation>เข้าใจแล้ว</translation>
         </message>
+        <message>
+            <source>Your setup</source>
+            <translation>การตั้งค่าของคุณ</translation>
+        </message>
+        <message>
+            <source>A few questions about how you will use this PC. Each yes adds a screen with the details. Anything you skip can be set up later in Settings.</source>
+            <translation>คำถามสั้นๆ ว่าคุณจะใช้พีซีเครื่องนี้อย่างไร ทุกครั้งที่ตอบ “ใช่” จะมีหน้าจอรายละเอียดเพิ่มขึ้น สิ่งที่คุณข้ามไปตั้งค่าภายหลังได้ในการตั้งค่า</translation>
+        </message>
+        <message>
+            <source>Turning on virtualisation</source>
+            <translation>การเปิดเวอร์ชวลไลเซชัน</translation>
+        </message>
+        <message>
+            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
+            <translation>โปรแกรม Windows ทำงานใน Windows อีกชุดหนึ่ง ซึ่งต้องใช้เวอร์ชวลไลเซชันของโปรเซสเซอร์ นี่คือการตั้งค่าในเฟิร์มแวร์ของพีซี ซึ่งเป็นเมนูที่แสดงก่อนที่สิ่งอื่นจะเริ่มทำงาน การเปิดใช้ไม่เปลี่ยนแปลงอย่างอื่น</translation>
+        </message>
+        <message>
+            <source>What it is called</source>
+            <translation>ชื่อที่ใช้เรียก</translation>
+        </message>
+        <message>
+            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
+            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V หรือ SVM Mode มักอยู่ใน Advanced, CPU Configuration หรือ Security</translation>
+        </message>
+        <message>
+            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
+            <translation>เริ่มระบบคอมพิวเตอร์ใหม่ ขณะเครื่องเริ่ม ให้กดปุ่มที่แสดงสำหรับ Setup หรือ BIOS มักเป็น F2, Delete, F10 หรือ Esc</translation>
+        </message>
+        <message>
+            <source>Find the virtualisation setting and set it to Enabled.</source>
+            <translation>หาการตั้งค่าเวอร์ชวลไลเซชันแล้วตั้งเป็น Enabled (เปิดใช้งาน)</translation>
+        </message>
+        <message>
+            <source>Save and exit, usually with F10, and start this installer again.</source>
+            <translation>บันทึกแล้วออก มักใช้ปุ่ม F10 แล้วเริ่มตัวติดตั้งนี้อีกครั้ง</translation>
+        </message>
+        <message>
+            <source>Starting the installer in UEFI mode</source>
+            <translation>การเริ่มตัวติดตั้งในโหมด UEFI</translation>
+        </message>
+        <message>
+            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
+            <translation>ตัวติดตั้งนี้เริ่มด้วยวิธีเก่า คือโหมด BIOS แบบเดิม Wild OS ติดตั้งแบบนี้ได้ตามปกติ แต่เกมที่มีระบบป้องกันการโกงต้องใช้พีซีที่เริ่มด้วยวิธีใหม่ คือ UEFI พร้อม Secure Boot</translation>
+        </message>
+        <message>
+            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
+            <translation>เริ่มระบบคอมพิวเตอร์ใหม่โดยเสียบแฟลชไดรฟ์ USB ไว้ ขณะเครื่องเริ่ม ให้กดปุ่มเข้าเมนูบูต มักเป็น F12, F11, F8 หรือ Esc</translation>
+        </message>
+        <message>
+            <source>Pick the USB stick's entry that starts with UEFI.</source>
+            <translation>เลือกรายการของแฟลชไดรฟ์ USB ที่ขึ้นต้นด้วย UEFI</translation>
+        </message>
+        <message>
+            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
+            <translation>หากไม่มีรายการ UEFI ให้เปิดการตั้งค่าเฟิร์มแวร์ (มักเป็น F2 หรือ Delete) ปิดการรองรับ CSM หรือ Legacy บันทึก แล้วลองอีกครั้ง</translation>
+        </message>
     </context>
     <context>
         <name>Installer</name>
@@ -998,6 +1054,26 @@ There was no output from the command.</source>
             <source>Close the installer</source>
             <translation>ปิดตัวติดตั้ง</translation>
         </message>
+        <message>
+            <source>Accept Microsoft's licence terms to set Windows up straight after install.</source>
+            <translation>ยอมรับข้อกำหนดสิทธิ์การใช้งานของ Microsoft เพื่อตั้งค่า Windows ทันทีหลังติดตั้ง</translation>
+        </message>
+        <message>
+            <source>Later, this is under Settings, Windows apps.</source>
+            <translation>ภายหลังจะอยู่ในการตั้งค่า ที่ “แอป Windows”</translation>
+        </message>
+        <message>
+            <source>Later, this is under Settings, Gaming.</source>
+            <translation>ภายหลังจะอยู่ในการตั้งค่า ที่ “เกม”</translation>
+        </message>
+        <message>
+            <source>Later, these are in the Store, under Wild OS.</source>
+            <translation>ภายหลังแอปเหล่านี้จะอยู่ใน Store ที่ “Wild OS”</translation>
+        </message>
+        <message>
+            <source>Anything you skip can be set up later in Settings.</source>
+            <translation>สิ่งที่คุณข้ามไปตั้งค่าภายหลังได้ในการตั้งค่า</translation>
+        </message>
     </context>
     <context>
         <name>calamares-sidebar</name>
@@ -1044,6 +1120,22 @@ There was no output from the command.</source>
         <message>
             <source>Close the installer</source>
             <translation>ปิดตัวติดตั้ง</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>การตั้งค่าของคุณ</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>โปรแกรม Windows</translation>
+        </message>
+        <message>
+            <source>Games</source>
+            <translation>เกม</translation>
+        </message>
+        <message>
+            <source>Apps</source>
+            <translation>แอป</translation>
         </message>
     </context>
     <context>
@@ -1550,6 +1642,309 @@ There was no output from the command.</source>
         </message>
     </context>
     <context>
+        <name>setup</name>
+        <message>
+            <source>Write</source>
+            <translation>Write</translation>
+        </message>
+        <message>
+            <source>Tables</source>
+            <translation>Tables</translation>
+        </message>
+        <message>
+            <source>Slides</source>
+            <translation>Slides</translation>
+        </message>
+        <message>
+            <source>Mail and Calendar</source>
+            <translation>จดหมายและปฏิทิน</translation>
+        </message>
+        <message>
+            <source>Notes</source>
+            <translation>บันทึก</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>การตั้งค่าของคุณ</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>โปรแกรม Windows</translation>
+        </message>
+        <message>
+            <source>Games</source>
+            <translation>เกม</translation>
+        </message>
+        <message>
+            <source>Apps</source>
+            <translation>แอป</translation>
+        </message>
+        <message>
+            <source>A few questions. Any answer can be changed later in Settings.</source>
+            <translation>คำถามไม่กี่ข้อ ทุกคำตอบเปลี่ยนภายหลังได้ในการตั้งค่า</translation>
+        </message>
+        <message>
+            <source>A real copy of Windows runs out of sight. Its programs appear in Start like any other app.</source>
+            <translation>Windows ตัวจริงทำงานอยู่เบื้องหลังโดยที่คุณไม่เห็น โปรแกรมต่างๆ จะแสดงในเมนูเริ่มเหมือนแอปอื่นๆ</translation>
+        </message>
+        <message>
+            <source>Pick where your games come from. Wild OS installs those and turns on what they need.</source>
+            <translation>เลือกว่าคุณได้เกมมาจากที่ใด Wild OS จะติดตั้งแอปเหล่านั้นและเปิดสิ่งที่จำเป็นให้</translation>
+        </message>
+        <message>
+            <source>Untick anything you don't want. It all stays in the Store.</source>
+            <translation>เอาเครื่องหมายออกจากสิ่งที่คุณไม่ต้องการ ทั้งหมดยังมีอยู่ใน Store</translation>
+        </message>
+        <message>
+            <source>Do you want to run Windows programs?</source>
+            <translation>คุณต้องการใช้โปรแกรม Windows หรือไม่</translation>
+        </message>
+        <message>
+            <source>Microsoft Office and other Windows programs open beside your other apps, using a real copy of Windows kept in the background.</source>
+            <translation>Microsoft Office และโปรแกรม Windows อื่นๆ เปิดเคียงข้างแอปอื่นของคุณ โดยใช้ Windows ตัวจริงที่ทำงานอยู่เบื้องหลัง</translation>
+        </message>
+        <message>
+            <source>This PC has %1 GB of memory and this needs 8 GB, so it can't be turned on here.</source>
+            <translation>พีซีเครื่องนี้มีหน่วยความจำ %1 GB แต่ฟีเจอร์นี้ต้องใช้ 8 GB จึงเปิดใช้ที่นี่ไม่ได้</translation>
+        </message>
+        <message>
+            <source>Takes about 45 GB of disk, 8 GB of memory and a Windows 11 Pro licence.</source>
+            <translation>ใช้พื้นที่ดิสก์ประมาณ 45 GB หน่วยความจำ 8 GB และสิทธิ์การใช้งาน Windows 11 Pro</translation>
+        </message>
+        <message>
+            <source>Do you want to play games?</source>
+            <translation>คุณต้องการเล่นเกมหรือไม่</translation>
+        </message>
+        <message>
+            <source>Sets this PC up for Steam. Most Windows games run here without Windows.</source>
+            <translation>ตั้งค่าพีซีเครื่องนี้ให้พร้อมใช้ Steam เกม Windows ส่วนใหญ่เล่นที่นี่ได้โดยไม่ต้องมี Windows</translation>
+        </message>
+        <message>
+            <source>Takes a few minutes after install, plus disk space for the games.</source>
+            <translation>ใช้เวลาไม่กี่นาทีหลังติดตั้ง และต้องมีพื้นที่ดิสก์สำหรับเกม</translation>
+        </message>
+        <message>
+            <source>Do you want the Wild OS apps?</source>
+            <translation>คุณต้องการแอปของ Wild OS หรือไม่</translation>
+        </message>
+        <message>
+            <source>Wild OS comes with its own office apps: Write for documents, Tables for spreadsheets and Slides for presentations, plus Mail, Calendar and Notes. Music, Videos, PDF and Capture come either way.</source>
+            <translation>Wild OS มีแอปสำนักงานของตัวเอง ได้แก่ Write สำหรับเอกสาร Tables สำหรับสเปรดชีต และ Slides สำหรับงานนำเสนอ รวมถึงจดหมาย ปฏิทิน และบันทึก ส่วนเพลง วิดีโอ PDF และ Capture มีมาให้ไม่ว่าคุณจะเลือกแบบใด</translation>
+        </message>
+        <message>
+            <source>Yes, all of them</source>
+            <translation>ใช่ เอาทั้งหมด</translation>
+        </message>
+        <message>
+            <source>Let me choose</source>
+            <translation>ให้ฉันเลือกเอง</translation>
+        </message>
+        <message>
+            <source>No, keep it bare</source>
+            <translation>ไม่ เอาเท่าที่จำเป็น</translation>
+        </message>
+        <message>
+            <source>Which browser do you want?</source>
+            <translation>คุณต้องการใช้เบราว์เซอร์ใด</translation>
+        </message>
+        <message>
+            <source>Brave is built in and blocks adverts and trackers. Any other is installed when you first sign in and becomes your default.</source>
+            <translation>Brave มีมาให้ในตัว และบล็อกโฆษณากับตัวติดตาม เบราว์เซอร์อื่นจะติดตั้งเมื่อคุณลงชื่อเข้าใช้ครั้งแรก และกลายเป็นเบราว์เซอร์เริ่มต้นของคุณ</translation>
+        </message>
+        <message>
+            <source>How should Wild OS run?</source>
+            <translation>ต้องการให้ Wild OS ทำงานแบบใด</translation>
+        </message>
+        <message>
+            <source>Full experience</source>
+            <translation>ประสบการณ์เต็มรูปแบบ</translation>
+        </message>
+        <message>
+            <source>Glass, animations and widgets, tuned for speed. Best with 8 GB of memory or more.</source>
+            <translation>เอฟเฟกต์กระจก ภาพเคลื่อนไหว และวิดเจ็ต ปรับแต่งให้ทำงานเร็ว เหมาะที่สุดกับหน่วยความจำ 8 GB ขึ้นไป</translation>
+        </message>
+        <message>
+            <source>Light on memory</source>
+            <translation>ประหยัดหน่วยความจำ</translation>
+        </message>
+        <message>
+            <source>Less running in the background, and memory compressed when idle. Best on older PCs.</source>
+            <translation>ทำงานเบื้องหลังน้อยลง และบีบอัดหน่วยความจำเมื่อไม่ได้ใช้ เหมาะที่สุดกับพีซีรุ่นเก่า</translation>
+        </message>
+        <message>
+            <source>Can this PC do it?</source>
+            <translation>พีซีเครื่องนี้ทำได้หรือไม่</translation>
+        </message>
+        <message>
+            <source>Memory</source>
+            <translation>หน่วยความจำ</translation>
+        </message>
+        <message>
+            <source>%1 GB in this PC. It needs 8 GB.</source>
+            <translation>พีซีเครื่องนี้มี %1 GB ต้องใช้ 8 GB</translation>
+        </message>
+        <message>
+            <source>Virtualisation</source>
+            <translation>เวอร์ชวลไลเซชัน</translation>
+        </message>
+        <message>
+            <source>Switched on.</source>
+            <translation>เปิดอยู่</translation>
+        </message>
+        <message>
+            <source>Switched off in this PC's firmware. It has to be on first, and takes a minute.</source>
+            <translation>ปิดอยู่ในเฟิร์มแวร์ของพีซีเครื่องนี้ ต้องเปิดก่อน ใช้เวลาเพียงหนึ่งนาที</translation>
+        </message>
+        <message>
+            <source>Show me how</source>
+            <translation>แสดงวิธีทำ</translation>
+        </message>
+        <message>
+            <source>Windows licence</source>
+            <translation>สิทธิ์การใช้งาน Windows</translation>
+        </message>
+        <message>
+            <source>This PC came with Windows 11 Pro, so its own licence is used. Nothing to buy.</source>
+            <translation>พีซีเครื่องนี้มาพร้อมกับ Windows 11 Pro จึงใช้สิทธิ์การใช้งานของเครื่องเอง ไม่ต้องซื้ออะไร</translation>
+        </message>
+        <message>
+            <source>This PC came with Windows Home. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>พีซีเครื่องนี้มาพร้อมกับ Windows Home ระบบจะขอคีย์ Windows 11 Pro ระหว่างการตั้งค่า</translation>
+        </message>
+        <message>
+            <source>This PC came with a Windows licence, so it is used. If it is for Windows Home, you will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>พีซีเครื่องนี้มาพร้อมกับสิทธิ์การใช้งาน Windows จึงใช้สิทธิ์นั้น หากเป็นของ Windows Home ระบบจะขอคีย์ Windows 11 Pro ระหว่างการตั้งค่า</translation>
+        </message>
+        <message>
+            <source>No Windows licence was found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>ไม่พบสิทธิ์การใช้งาน Windows ในพีซีเครื่องนี้ ระบบจะขอคีย์ Windows 11 Pro ระหว่างการตั้งค่า</translation>
+        </message>
+        <message>
+            <source>Disk space</source>
+            <translation>พื้นที่ดิสก์</translation>
+        </message>
+        <message>
+            <source>About 45 GB, so give Wild OS at least 85 GB when you choose where to install.</source>
+            <translation>ประมาณ 45 GB จึงควรให้พื้นที่ Wild OS อย่างน้อย 85 GB เมื่อเลือกตำแหน่งที่จะติดตั้ง</translation>
+        </message>
+        <message>
+            <source>Your choices</source>
+            <translation>ตัวเลือกของคุณ</translation>
+        </message>
+        <message>
+            <source>Memory Windows may use</source>
+            <translation>หน่วยความจำที่ Windows ใช้ได้</translation>
+        </message>
+        <message>
+            <source>Only while a Windows program is open</source>
+            <translation>เฉพาะเมื่อเปิดโปรแกรม Windows อยู่</translation>
+        </message>
+        <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>When to set it up</source>
+            <translation>จะตั้งค่าเมื่อใด</translation>
+        </message>
+        <message>
+            <source>About 35 minutes in the background. You can use the PC meanwhile</source>
+            <translation>ประมาณ 35 นาทีในเบื้องหลัง คุณใช้พีซีได้ในระหว่างนั้น</translation>
+        </message>
+        <message>
+            <source>Straight after install</source>
+            <translation>ทันทีหลังติดตั้ง</translation>
+        </message>
+        <message>
+            <source>I'll start it later</source>
+            <translation>ฉันจะเริ่มเองภายหลัง</translation>
+        </message>
+        <message>
+            <source>I accept Microsoft's licence terms for Windows 11</source>
+            <translation>ฉันยอมรับข้อกำหนดสิทธิ์การใช้งานของ Microsoft สำหรับ Windows 11</translation>
+        </message>
+        <message>
+            <source>I accept Microsoft's licence terms for %1</source>
+            <translation>ฉันยอมรับข้อกำหนดสิทธิ์การใช้งานของ Microsoft สำหรับ %1</translation>
+        </message>
+        <message>
+            <source>Where do you get your games?</source>
+            <translation>คุณได้เกมมาจากที่ใด</translation>
+        </message>
+        <message>
+            <source>Steam</source>
+            <translation>Steam</translation>
+        </message>
+        <message>
+            <source>The biggest store. Most Windows games on it run here as they are.</source>
+            <translation>ร้านค้าที่ใหญ่ที่สุด เกม Windows ส่วนใหญ่ในนั้นเล่นที่นี่ได้ทันที</translation>
+        </message>
+        <message>
+            <source>Epic Games and GOG</source>
+            <translation>Epic Games และ GOG</translation>
+        </message>
+        <message>
+            <source>Both in one place, through the Heroic app.</source>
+            <translation>ทั้งสองอย่างในที่เดียว ผ่านแอป Heroic</translation>
+        </message>
+        <message>
+            <source>Do you play online games with anti-cheat?</source>
+            <translation>คุณเล่นเกมออนไลน์ที่มีระบบป้องกันการโกงหรือไม่</translation>
+        </message>
+        <message>
+            <source>Some multiplayer games only start on a PC that can prove it hasn't been tampered with. Saying yes gets this PC ready for them.</source>
+            <translation>เกมแบบผู้เล่นหลายคนบางเกมจะเริ่มเฉพาะบนพีซีที่พิสูจน์ได้ว่าไม่ถูกดัดแปลง ตอบ “ใช่” เพื่อเตรียมพีซีเครื่องนี้ให้พร้อมสำหรับเกมเหล่านั้น</translation>
+        </message>
+        <message>
+            <source>Started the modern way</source>
+            <translation>เริ่มด้วยวิธีใหม่</translation>
+        </message>
+        <message>
+            <source>Started the old way</source>
+            <translation>เริ่มด้วยวิธีเก่า</translation>
+        </message>
+        <message>
+            <source>This installer was started in UEFI mode.</source>
+            <translation>ตัวติดตั้งนี้เริ่มในโหมด UEFI</translation>
+        </message>
+        <message>
+            <source>This installer was started in legacy mode, where anti-cheat can never work. Restart it in UEFI mode first.</source>
+            <translation>ตัวติดตั้งนี้เริ่มในโหมดแบบเดิม ซึ่งระบบป้องกันการโกงใช้งานไม่ได้เลย ให้เริ่มใหม่ในโหมด UEFI ก่อน</translation>
+        </message>
+        <message>
+            <source>Secure Boot</source>
+            <translation>Secure Boot</translation>
+        </message>
+        <message>
+            <source>Switched off. Wild OS walks you through turning it on after the install.</source>
+            <translation>ปิดอยู่ Wild OS จะแนะนำวิธีเปิดทีละขั้นตอนหลังติดตั้ง</translation>
+        </message>
+        <message>
+            <source>Security chip</source>
+            <translation>ชิปความปลอดภัย</translation>
+        </message>
+        <message>
+            <source>This PC has a TPM 2.0 chip.</source>
+            <translation>พีซีเครื่องนี้มีชิป TPM 2.0</translation>
+        </message>
+        <message>
+            <source>These games need a TPM 2.0 chip and this PC doesn't have one.</source>
+            <translation>เกมเหล่านี้ต้องใช้ชิป TPM 2.0 แต่พีซีเครื่องนี้ไม่มี</translation>
+        </message>
+        <message>
+            <source>Turned on for you: 32-bit support, which Steam and many games need.</source>
+            <translation>เปิดให้คุณแล้ว: การรองรับ 32 บิต ซึ่ง Steam และเกมจำนวนมากต้องใช้</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>ไม่</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>ใช่</translation>
+        </message>
+    </context>
+    <context>
         <name>show</name>
         <message>
             <source>Prepare disk</source>
@@ -1822,6 +2217,62 @@ There was no output from the command.</source>
         <message>
             <source>Takes about 10 minutes. Keep the computer plugged in; you can keep using this trial while it installs.</source>
             <translation>ใช้เวลาประมาณ 10 นาที เสียบปลั๊กคอมพิวเตอร์ไว้ คุณใช้รุ่นทดลองนี้ต่อได้ระหว่างการติดตั้ง</translation>
+        </message>
+        <message>
+            <source>Steam</source>
+            <translation>Steam</translation>
+        </message>
+        <message>
+            <source>Heroic</source>
+            <translation>Heroic</translation>
+        </message>
+        <message>
+            <source>Anti-cheat</source>
+            <translation>ระบบป้องกันการโกง</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>โปรแกรม Windows</translation>
+        </message>
+        <message>
+            <source>%1 and Music, Videos, PDF and Capture, without the office apps</source>
+            <translation>%1 กับเพลง วิดีโอ PDF และ Capture โดยไม่มีแอปสำนักงาน</translation>
+        </message>
+        <message>
+            <source>%1 and %2 of the 5 office apps</source>
+            <translation>%1 และแอปสำนักงาน %2 จาก 5 แอป</translation>
+        </message>
+        <message>
+            <source>%1 and all the Wild OS apps</source>
+            <translation>%1 และแอปทั้งหมดของ Wild OS</translation>
+        </message>
+        <message>
+            <source>Comes with</source>
+            <translation>มาพร้อมกับ</translation>
+        </message>
+        <message>
+            <source>Runs</source>
+            <translation>การทำงาน</translation>
+        </message>
+        <message>
+            <source>Light on memory</source>
+            <translation>ประหยัดหน่วยความจำ</translation>
+        </message>
+        <message>
+            <source>Full experience</source>
+            <translation>ประสบการณ์เต็มรูปแบบ</translation>
+        </message>
+        <message>
+            <source>After you sign in</source>
+            <translation>หลังลงชื่อเข้าใช้</translation>
+        </message>
+        <message>
+            <source>%1, set up in the background</source>
+            <translation>%1, ตั้งค่าในเบื้องหลัง</translation>
+        </message>
+        <message>
+            <source>Nothing more to set up</source>
+            <translation>ไม่มีอะไรต้องตั้งค่าเพิ่ม</translation>
         </message>
     </context>
     <context>

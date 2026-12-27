@@ -393,6 +393,113 @@
         </message>
     </context>
     <context>
+        <name>FirstSetupCard</name>
+        <message>
+            <source>Your setup is finished</source>
+            <translation>Tapos na ang setup mo</translation>
+        </message>
+        <message>
+            <source>Finishing your setup</source>
+            <translation>Tinatapos ang setup mo</translation>
+        </message>
+        <message>
+            <source>Browser</source>
+            <translation>Browser</translation>
+        </message>
+        <message>
+            <source>Steam and 32-bit support</source>
+            <translation>Steam at suporta sa 32-bit</translation>
+        </message>
+        <message>
+            <source>Heroic, for Epic Games and GOG</source>
+            <translation>Heroic, para sa Epic Games at GOG</translation>
+        </message>
+        <message>
+            <source>Anti-cheat</source>
+            <translation>Anti-cheat</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Mga Windows program</translation>
+        </message>
+        <message>
+            <source>Didn't finish</source>
+            <translation>Hindi natapos</translation>
+        </message>
+        <message>
+            <source>Needs one restart</source>
+            <translation>Kailangan ng isang restart</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>Tapos na</translation>
+        </message>
+        <message>
+            <source>About %1 min</source>
+            <translation>Mga %1 min</translation>
+        </message>
+        <message>
+            <source>Waiting</source>
+            <translation>Naghihintay</translation>
+        </message>
+        <message>
+            <source>Try again, or get it from the Store.</source>
+            <translation>Subukang muli, o kunin ito sa Store.</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Windows apps.</source>
+            <translation>Subukang muli, o i-set up ito sa Mga Setting, Mga Windows app.</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Gaming.</source>
+            <translation>Subukang muli, o i-set up ito sa Mga Setting, Paglalaro.</translation>
+        </message>
+        <message>
+            <source>Set it up in Settings, Windows apps.</source>
+            <translation>I-set up ito sa Mga Setting, Mga Windows app.</translation>
+        </message>
+        <message>
+            <source>Some games also need Secure Boot, in Settings, Gaming.</source>
+            <translation>Kailangan din ng ilang laro ang Secure Boot, sa Mga Setting, Paglalaro.</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Itago</translation>
+        </message>
+        <message>
+            <source>Anti-cheat starts working after a restart. Open apps are asked to save first.</source>
+            <translation>Gagana ang anti-cheat pagkatapos ng restart. Hihilingin muna sa mga bukas na app na mag-save.</translation>
+        </message>
+        <message>
+            <source>Everything you chose when installing is ready.</source>
+            <translation>Handa na ang lahat ng pinili mo noong nag-install ka.</translation>
+        </message>
+        <message>
+            <source>You can use the PC while this runs.</source>
+            <translation>Magagamit mo ang PC habang tumatakbo ito.</translation>
+        </message>
+        <message>
+            <source>Waiting for the internet. You can use the PC while this runs.</source>
+            <translation>Naghihintay ng internet. Magagamit mo ang PC habang tumatakbo ito.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Mamaya</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Isara</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>I-restart ngayon</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Subukang muli</translation>
+        </message>
+    </context>
+    <context>
         <name>GameReadyCard</name>
         <message>
             <source>Restart to finish</source>

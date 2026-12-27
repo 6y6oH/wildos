@@ -521,6 +521,26 @@
             <source>Continue</source>
             <translation>Jatka</translation>
         </message>
+        <message>
+            <source>Taskbar style</source>
+            <translation>Tehtäväpalkin tyyli</translation>
+        </message>
+        <message>
+            <source>Docked</source>
+            <translation>Telakoitu</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen, like Windows</source>
+            <translation>Näytön reunassa, kuten Windowsissa</translation>
+        </message>
+        <message>
+            <source>Floating</source>
+            <translation>Kelluva</translation>
+        </message>
+        <message>
+            <source>Rounded panels just above the edge</source>
+            <translation>Pyöristetyt paneelit juuri reunan yläpuolella</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

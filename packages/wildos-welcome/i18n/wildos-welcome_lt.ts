@@ -521,6 +521,26 @@
             <source>Continue</source>
             <translation>Tęsti</translation>
         </message>
+        <message>
+            <source>Taskbar style</source>
+            <translation>Užduočių juostos stilius</translation>
+        </message>
+        <message>
+            <source>Docked</source>
+            <translation>Pritvirtinta</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen, like Windows</source>
+            <translation>Palei ekrano kraštą, kaip „Windows“</translation>
+        </message>
+        <message>
+            <source>Floating</source>
+            <translation>Plūduriuojanti</translation>
+        </message>
+        <message>
+            <source>Rounded panels just above the edge</source>
+            <translation>Suapvalinti skydeliai šiek tiek virš krašto</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

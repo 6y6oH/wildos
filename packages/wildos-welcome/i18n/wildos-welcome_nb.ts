@@ -521,6 +521,26 @@
             <source>Continue</source>
             <translation>Fortsett</translation>
         </message>
+        <message>
+            <source>Taskbar style</source>
+            <translation>Stil på oppgavelinjen</translation>
+        </message>
+        <message>
+            <source>Docked</source>
+            <translation>Forankret</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen, like Windows</source>
+            <translation>Langs kanten av skjermen, som i Windows</translation>
+        </message>
+        <message>
+            <source>Floating</source>
+            <translation>Flytende</translation>
+        </message>
+        <message>
+            <source>Rounded panels just above the edge</source>
+            <translation>Avrundede paneler rett over kanten</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

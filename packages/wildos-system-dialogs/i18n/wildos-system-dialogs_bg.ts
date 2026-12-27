@@ -393,6 +393,113 @@
         </message>
     </context>
     <context>
+        <name>FirstSetupCard</name>
+        <message>
+            <source>Your setup is finished</source>
+            <translation>Настройването завърши</translation>
+        </message>
+        <message>
+            <source>Finishing your setup</source>
+            <translation>Довършване на настройването</translation>
+        </message>
+        <message>
+            <source>Browser</source>
+            <translation>Браузър</translation>
+        </message>
+        <message>
+            <source>Steam and 32-bit support</source>
+            <translation>Steam и поддръжка на 32-битови приложения</translation>
+        </message>
+        <message>
+            <source>Heroic, for Epic Games and GOG</source>
+            <translation>Heroic, за Epic Games и GOG</translation>
+        </message>
+        <message>
+            <source>Anti-cheat</source>
+            <translation>Античийт</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Програми за Windows</translation>
+        </message>
+        <message>
+            <source>Didn't finish</source>
+            <translation>Не завърши</translation>
+        </message>
+        <message>
+            <source>Needs one restart</source>
+            <translation>Нужно е едно рестартиране</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>Готово</translation>
+        </message>
+        <message>
+            <source>About %1 min</source>
+            <translation>Около %1 мин</translation>
+        </message>
+        <message>
+            <source>Waiting</source>
+            <translation>Изчаква</translation>
+        </message>
+        <message>
+            <source>Try again, or get it from the Store.</source>
+            <translation>Опитайте отново или го изтеглете от Store.</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Windows apps.</source>
+            <translation>Опитайте отново или го настройте в Настройки, Приложения за Windows.</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Gaming.</source>
+            <translation>Опитайте отново или го настройте в Настройки, Игри.</translation>
+        </message>
+        <message>
+            <source>Set it up in Settings, Windows apps.</source>
+            <translation>Настройте го в Настройки, Приложения за Windows.</translation>
+        </message>
+        <message>
+            <source>Some games also need Secure Boot, in Settings, Gaming.</source>
+            <translation>Някои игри изискват и Secure Boot, който е в Настройки, Игри.</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Скриване</translation>
+        </message>
+        <message>
+            <source>Anti-cheat starts working after a restart. Open apps are asked to save first.</source>
+            <translation>Античийтът започва да работи след рестартиране. Отворените приложения първо ще ви подканят да запишете промените.</translation>
+        </message>
+        <message>
+            <source>Everything you chose when installing is ready.</source>
+            <translation>Всичко, което избрахте при инсталирането, е готово.</translation>
+        </message>
+        <message>
+            <source>You can use the PC while this runs.</source>
+            <translation>През това време можете да използвате компютъра.</translation>
+        </message>
+        <message>
+            <source>Waiting for the internet. You can use the PC while this runs.</source>
+            <translation>Изчаква се интернет. През това време можете да използвате компютъра.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>По-късно</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Затваряне</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Рестартиране сега</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Повторен опит</translation>
+        </message>
+    </context>
+    <context>
         <name>GameReadyCard</name>
         <message>
             <source>Restart to finish</source>

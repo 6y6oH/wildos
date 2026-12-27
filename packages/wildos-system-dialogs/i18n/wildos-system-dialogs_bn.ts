@@ -393,6 +393,113 @@
         </message>
     </context>
     <context>
+        <name>FirstSetupCard</name>
+        <message>
+            <source>Your setup is finished</source>
+            <translation>আপনার সেটআপ শেষ হয়েছে</translation>
+        </message>
+        <message>
+            <source>Finishing your setup</source>
+            <translation>আপনার সেটআপ শেষ করা হচ্ছে</translation>
+        </message>
+        <message>
+            <source>Browser</source>
+            <translation>ব্রাউজার</translation>
+        </message>
+        <message>
+            <source>Steam and 32-bit support</source>
+            <translation>Steam ও 32-বিট সাপোর্ট</translation>
+        </message>
+        <message>
+            <source>Heroic, for Epic Games and GOG</source>
+            <translation>Heroic, Epic Games ও GOG-এর জন্য</translation>
+        </message>
+        <message>
+            <source>Anti-cheat</source>
+            <translation>অ্যান্টি-চিট</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows প্রোগ্রাম</translation>
+        </message>
+        <message>
+            <source>Didn't finish</source>
+            <translation>শেষ হয়নি</translation>
+        </message>
+        <message>
+            <source>Needs one restart</source>
+            <translation>একবার রিস্টার্ট করতে হবে</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>সম্পন্ন</translation>
+        </message>
+        <message>
+            <source>About %1 min</source>
+            <translation>প্রায় %1 মিনিট</translation>
+        </message>
+        <message>
+            <source>Waiting</source>
+            <translation>অপেক্ষা করছে</translation>
+        </message>
+        <message>
+            <source>Try again, or get it from the Store.</source>
+            <translation>আবার চেষ্টা করুন, অথবা Store থেকে নিন।</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Windows apps.</source>
+            <translation>আবার চেষ্টা করুন, অথবা সেটিংস, Windows অ্যাপ-এ গিয়ে সেট আপ করুন।</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Gaming.</source>
+            <translation>আবার চেষ্টা করুন, অথবা সেটিংস, গেমিং-এ গিয়ে সেট আপ করুন।</translation>
+        </message>
+        <message>
+            <source>Set it up in Settings, Windows apps.</source>
+            <translation>সেটিংস, Windows অ্যাপ-এ গিয়ে এটি সেট আপ করুন।</translation>
+        </message>
+        <message>
+            <source>Some games also need Secure Boot, in Settings, Gaming.</source>
+            <translation>কিছু গেমের জন্য সিকিউর বুটও লাগে, যা সেটিংস, গেমিং-এ আছে।</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>লুকান</translation>
+        </message>
+        <message>
+            <source>Anti-cheat starts working after a restart. Open apps are asked to save first.</source>
+            <translation>রিস্টার্টের পরে অ্যান্টি-চিট কাজ শুরু করে। খোলা অ্যাপগুলোকে আগে কাজ সংরক্ষণ করতে বলা হয়।</translation>
+        </message>
+        <message>
+            <source>Everything you chose when installing is ready.</source>
+            <translation>ইনস্টল করার সময় আপনি যা যা বেছেছিলেন সব প্রস্তুত।</translation>
+        </message>
+        <message>
+            <source>You can use the PC while this runs.</source>
+            <translation>এটি চলার সময় আপনি পিসি ব্যবহার করতে পারেন।</translation>
+        </message>
+        <message>
+            <source>Waiting for the internet. You can use the PC while this runs.</source>
+            <translation>ইন্টারনেটের জন্য অপেক্ষা করছে। এটি চলার সময় আপনি পিসি ব্যবহার করতে পারেন।</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>পরে</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>বন্ধ করুন</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>এখনই রিস্টার্ট করুন</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>আবার চেষ্টা করুন</translation>
+        </message>
+    </context>
+    <context>
         <name>GameReadyCard</name>
         <message>
             <source>Restart to finish</source>

@@ -393,6 +393,113 @@
         </message>
     </context>
     <context>
+        <name>FirstSetupCard</name>
+        <message>
+            <source>Your setup is finished</source>
+            <translation>اكتمل إعدادك</translation>
+        </message>
+        <message>
+            <source>Finishing your setup</source>
+            <translation>جارٍ إكمال إعدادك</translation>
+        </message>
+        <message>
+            <source>Browser</source>
+            <translation>المتصفح</translation>
+        </message>
+        <message>
+            <source>Steam and 32-bit support</source>
+            <translation>Steam ودعم 32 بت</translation>
+        </message>
+        <message>
+            <source>Heroic, for Epic Games and GOG</source>
+            <translation>Heroic، لألعاب Epic Games وGOG</translation>
+        </message>
+        <message>
+            <source>Anti-cheat</source>
+            <translation>مكافحة الغش</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>برامج Windows</translation>
+        </message>
+        <message>
+            <source>Didn't finish</source>
+            <translation>لم يكتمل</translation>
+        </message>
+        <message>
+            <source>Needs one restart</source>
+            <translation>يحتاج إلى إعادة تشغيل واحدة</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>تم</translation>
+        </message>
+        <message>
+            <source>About %1 min</source>
+            <translation>نحو %1 دقيقة</translation>
+        </message>
+        <message>
+            <source>Waiting</source>
+            <translation>قيد الانتظار</translation>
+        </message>
+        <message>
+            <source>Try again, or get it from the Store.</source>
+            <translation>حاول مرة أخرى، أو احصل عليه من Store.</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Windows apps.</source>
+            <translation>حاول مرة أخرى، أو أعدّه من الإعدادات ضمن تطبيقات Windows.</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Gaming.</source>
+            <translation>حاول مرة أخرى، أو أعدّه من الإعدادات ضمن الألعاب.</translation>
+        </message>
+        <message>
+            <source>Set it up in Settings, Windows apps.</source>
+            <translation>أعدّه من الإعدادات ضمن تطبيقات Windows.</translation>
+        </message>
+        <message>
+            <source>Some games also need Secure Boot, in Settings, Gaming.</source>
+            <translation>تحتاج بعض الألعاب أيضًا إلى التمهيد الآمن، وتجده في الإعدادات ضمن الألعاب.</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>إخفاء</translation>
+        </message>
+        <message>
+            <source>Anti-cheat starts working after a restart. Open apps are asked to save first.</source>
+            <translation>تبدأ مكافحة الغش بالعمل بعد إعادة التشغيل. يُطلب من التطبيقات المفتوحة الحفظ أولًا.</translation>
+        </message>
+        <message>
+            <source>Everything you chose when installing is ready.</source>
+            <translation>كل ما اخترته عند التثبيت جاهز.</translation>
+        </message>
+        <message>
+            <source>You can use the PC while this runs.</source>
+            <translation>يمكنك استخدام الكمبيوتر أثناء ذلك.</translation>
+        </message>
+        <message>
+            <source>Waiting for the internet. You can use the PC while this runs.</source>
+            <translation>في انتظار الاتصال بالإنترنت. يمكنك استخدام الكمبيوتر أثناء ذلك.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>لاحقًا</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>إغلاق</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>إعادة التشغيل الآن</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>إعادة المحاولة</translation>
+        </message>
+    </context>
+    <context>
         <name>GameReadyCard</name>
         <message>
             <source>Restart to finish</source>

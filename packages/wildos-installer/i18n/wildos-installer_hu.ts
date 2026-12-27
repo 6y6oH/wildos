@@ -689,6 +689,62 @@ The installer will quit and all changes will be lost.</source>
             <source>Got it</source>
             <translation>Értem</translation>
         </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Az Ön beállításai</translation>
+        </message>
+        <message>
+            <source>A few questions about how you will use this PC. Each yes adds a screen with the details. Anything you skip can be set up later in Settings.</source>
+            <translation>Néhány kérdés arról, hogyan fogja használni ezt a számítógépet. Minden igen válasz egy további képernyőt ad hozzá a részletekkel. Amit kihagy, később beállíthatja a Beállításokban.</translation>
+        </message>
+        <message>
+            <source>Turning on virtualisation</source>
+            <translation>A virtualizáció bekapcsolása</translation>
+        </message>
+        <message>
+            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
+            <translation>A Windows-programok a Windows egy másolatában futnak, amelyhez a processzor virtualizációja szükséges. Ez a számítógép belső vezérlőprogramjának egyik beállítása, abban a menüben, amely minden más elindulása előtt érhető el. A bekapcsolása semmi mást nem módosít.</translation>
+        </message>
+        <message>
+            <source>What it is called</source>
+            <translation>Hogyan hívják</translation>
+        </message>
+        <message>
+            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
+            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V vagy SVM Mode. Általában az Advanced, a CPU Configuration vagy a Security részben található.</translation>
+        </message>
+        <message>
+            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
+            <translation>Indítsa újra a számítógépet. Induláskor nyomja meg azt a billentyűt, amelyet a Setup vagy a BIOS mellett mutat: ez gyakran az F2, a Delete, az F10 vagy az Esc.</translation>
+        </message>
+        <message>
+            <source>Find the virtualisation setting and set it to Enabled.</source>
+            <translation>Keresse meg a virtualizáció beállítását, és állítsa Enabled értékre.</translation>
+        </message>
+        <message>
+            <source>Save and exit, usually with F10, and start this installer again.</source>
+            <translation>Mentsen és lépjen ki, általában az F10 billentyűvel, majd indítsa el újra ezt a telepítőt.</translation>
+        </message>
+        <message>
+            <source>Starting the installer in UEFI mode</source>
+            <translation>A telepítő indítása UEFI módban</translation>
+        </message>
+        <message>
+            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
+            <translation>Ez a telepítő a régi módon, legacy BIOS módban indult. A Wild OS így is gond nélkül települ, de az anti-cheatet használó játékokhoz korszerű módon, UEFI-vel és bekapcsolt Secure Boottal indított számítógép kell.</translation>
+        </message>
+        <message>
+            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
+            <translation>Indítsa újra a számítógépet csatlakoztatott USB-meghajtóval. Induláskor nyomja meg a rendszerindítási menü billentyűjét: ez gyakran az F12, az F11, az F8 vagy az Esc.</translation>
+        </message>
+        <message>
+            <source>Pick the USB stick's entry that starts with UEFI.</source>
+            <translation>Válassza az USB-meghajtó UEFI kezdetű bejegyzését.</translation>
+        </message>
+        <message>
+            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
+            <translation>Ha nincs UEFI bejegyzés, nyissa meg a belső vezérlőprogram beállításait (gyakran F2 vagy Delete), kapcsolja ki a CSM vagy a Legacy támogatást, mentsen, és próbálja újra.</translation>
+        </message>
     </context>
     <context>
         <name>Installer</name>
@@ -998,6 +1054,26 @@ A parancsnak nem volt kimenete.</translation>
             <source>Close the installer</source>
             <translation>A telepítő bezárása</translation>
         </message>
+        <message>
+            <source>Accept Microsoft's licence terms to set Windows up straight after install.</source>
+            <translation>Fogadja el a Microsoft licencfeltételeit, ha a Windowst közvetlenül a telepítés után szeretné beállítani.</translation>
+        </message>
+        <message>
+            <source>Later, this is under Settings, Windows apps.</source>
+            <translation>Később a Beállítások Windows-alkalmazások lapján találja.</translation>
+        </message>
+        <message>
+            <source>Later, this is under Settings, Gaming.</source>
+            <translation>Később a Beállítások Játék lapján találja.</translation>
+        </message>
+        <message>
+            <source>Later, these are in the Store, under Wild OS.</source>
+            <translation>Később a Store Wild OS részében találja őket.</translation>
+        </message>
+        <message>
+            <source>Anything you skip can be set up later in Settings.</source>
+            <translation>Amit kihagy, később beállíthatja a Beállításokban.</translation>
+        </message>
     </context>
     <context>
         <name>calamares-sidebar</name>
@@ -1044,6 +1120,22 @@ A parancsnak nem volt kimenete.</translation>
         <message>
             <source>Close the installer</source>
             <translation>A telepítő bezárása</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Az Ön beállításai</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows-programok</translation>
+        </message>
+        <message>
+            <source>Games</source>
+            <translation>Játékok</translation>
+        </message>
+        <message>
+            <source>Apps</source>
+            <translation>Alkalmazások</translation>
         </message>
     </context>
     <context>
@@ -1550,6 +1642,309 @@ A parancsnak nem volt kimenete.</translation>
         </message>
     </context>
     <context>
+        <name>setup</name>
+        <message>
+            <source>Write</source>
+            <translation>Write</translation>
+        </message>
+        <message>
+            <source>Tables</source>
+            <translation>Tables</translation>
+        </message>
+        <message>
+            <source>Slides</source>
+            <translation>Slides</translation>
+        </message>
+        <message>
+            <source>Mail and Calendar</source>
+            <translation>Levelezés és Naptár</translation>
+        </message>
+        <message>
+            <source>Notes</source>
+            <translation>Jegyzetek</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Az Ön beállításai</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows-programok</translation>
+        </message>
+        <message>
+            <source>Games</source>
+            <translation>Játékok</translation>
+        </message>
+        <message>
+            <source>Apps</source>
+            <translation>Alkalmazások</translation>
+        </message>
+        <message>
+            <source>A few questions. Any answer can be changed later in Settings.</source>
+            <translation>Néhány kérdés. Bármelyik válasz később módosítható a Beállításokban.</translation>
+        </message>
+        <message>
+            <source>A real copy of Windows runs out of sight. Its programs appear in Start like any other app.</source>
+            <translation>A Windows egy valódi másolata fut a háttérben, észrevétlenül. A programjai ugyanúgy megjelennek a Start menüben, mint bármely más alkalmazás.</translation>
+        </message>
+        <message>
+            <source>Pick where your games come from. Wild OS installs those and turns on what they need.</source>
+            <translation>Válassza ki, honnan származnak a játékai. A Wild OS telepíti ezeket az áruházakat, és bekapcsolja, amire szükségük van.</translation>
+        </message>
+        <message>
+            <source>Untick anything you don't want. It all stays in the Store.</source>
+            <translation>Törölje a jelölést arról, amit nem szeretne. A Store-ban minden elérhető marad.</translation>
+        </message>
+        <message>
+            <source>Do you want to run Windows programs?</source>
+            <translation>Szeretne Windows-programokat futtatni?</translation>
+        </message>
+        <message>
+            <source>Microsoft Office and other Windows programs open beside your other apps, using a real copy of Windows kept in the background.</source>
+            <translation>A Microsoft Office és más Windows-programok a többi alkalmazása mellett nyílnak meg, a Windows egy háttérben futó, valódi másolatának segítségével.</translation>
+        </message>
+        <message>
+            <source>This PC has %1 GB of memory and this needs 8 GB, so it can't be turned on here.</source>
+            <translation>Ebben a számítógépben %1 GB memória van, ehhez pedig 8 GB kell, ezért itt nem kapcsolható be.</translation>
+        </message>
+        <message>
+            <source>Takes about 45 GB of disk, 8 GB of memory and a Windows 11 Pro licence.</source>
+            <translation>Körülbelül 45 GB lemezterület, 8 GB memória és egy Windows 11 Pro-licenc szükséges hozzá.</translation>
+        </message>
+        <message>
+            <source>Do you want to play games?</source>
+            <translation>Szeretne játszani?</translation>
+        </message>
+        <message>
+            <source>Sets this PC up for Steam. Most Windows games run here without Windows.</source>
+            <translation>Előkészíti ezt a számítógépet a Steam használatára. A legtöbb windowsos játék itt Windows nélkül is fut.</translation>
+        </message>
+        <message>
+            <source>Takes a few minutes after install, plus disk space for the games.</source>
+            <translation>A telepítés után néhány percet vesz igénybe, a játékokhoz pedig lemezterület is kell.</translation>
+        </message>
+        <message>
+            <source>Do you want the Wild OS apps?</source>
+            <translation>Szeretné a Wild OS alkalmazásait?</translation>
+        </message>
+        <message>
+            <source>Wild OS comes with its own office apps: Write for documents, Tables for spreadsheets and Slides for presentations, plus Mail, Calendar and Notes. Music, Videos, PDF and Capture come either way.</source>
+            <translation>A Wild OS saját irodai alkalmazásokat kínál: Write a dokumentumokhoz, Tables a táblázatokhoz és Slides a prezentációkhoz, valamint Levelezés, Naptár és Jegyzetek. A Zene, a Videók, a PDF és a Capture mindenképpen a rendszer része.</translation>
+        </message>
+        <message>
+            <source>Yes, all of them</source>
+            <translation>Igen, mindet</translation>
+        </message>
+        <message>
+            <source>Let me choose</source>
+            <translation>Én választok</translation>
+        </message>
+        <message>
+            <source>No, keep it bare</source>
+            <translation>Nem, csak az alapokat</translation>
+        </message>
+        <message>
+            <source>Which browser do you want?</source>
+            <translation>Melyik böngészőt szeretné?</translation>
+        </message>
+        <message>
+            <source>Brave is built in and blocks adverts and trackers. Any other is installed when you first sign in and becomes your default.</source>
+            <translation>A Brave be van építve, és blokkolja a hirdetéseket és a nyomkövetőket. Bármely másik az első bejelentkezéskor települ, és az lesz az alapértelmezett.</translation>
+        </message>
+        <message>
+            <source>How should Wild OS run?</source>
+            <translation>Hogyan fusson a Wild OS?</translation>
+        </message>
+        <message>
+            <source>Full experience</source>
+            <translation>Teljes élmény</translation>
+        </message>
+        <message>
+            <source>Glass, animations and widgets, tuned for speed. Best with 8 GB of memory or more.</source>
+            <translation>Üveghatás, animációk és widgetek, sebességre hangolva. Legalább 8 GB memóriával a legjobb.</translation>
+        </message>
+        <message>
+            <source>Light on memory</source>
+            <translation>Memóriatakarékos</translation>
+        </message>
+        <message>
+            <source>Less running in the background, and memory compressed when idle. Best on older PCs.</source>
+            <translation>Kevesebb háttérfolyamat, és a használaton kívüli memória tömörítése. Régebbi számítógépekhez a legjobb.</translation>
+        </message>
+        <message>
+            <source>Can this PC do it?</source>
+            <translation>Alkalmas erre ez a számítógép?</translation>
+        </message>
+        <message>
+            <source>Memory</source>
+            <translation>Memória</translation>
+        </message>
+        <message>
+            <source>%1 GB in this PC. It needs 8 GB.</source>
+            <translation>Ebben a számítógépben %1 GB van. 8 GB szükséges.</translation>
+        </message>
+        <message>
+            <source>Virtualisation</source>
+            <translation>Virtualizáció</translation>
+        </message>
+        <message>
+            <source>Switched on.</source>
+            <translation>Bekapcsolva.</translation>
+        </message>
+        <message>
+            <source>Switched off in this PC's firmware. It has to be on first, and takes a minute.</source>
+            <translation>Ki van kapcsolva a számítógép belső vezérlőprogramjában. Először be kell kapcsolni, ez egy percig tart.</translation>
+        </message>
+        <message>
+            <source>Show me how</source>
+            <translation>Lépések megjelenítése</translation>
+        </message>
+        <message>
+            <source>Windows licence</source>
+            <translation>Windows-licenc</translation>
+        </message>
+        <message>
+            <source>This PC came with Windows 11 Pro, so its own licence is used. Nothing to buy.</source>
+            <translation>Ez a számítógép Windows 11 Pro rendszerrel érkezett, ezért a saját licencét használjuk. Semmit sem kell vásárolnia.</translation>
+        </message>
+        <message>
+            <source>This PC came with Windows Home. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>Ez a számítógép Windows Home rendszerrel érkezett. A beállítás során meg kell adnia egy Windows 11 Pro-kulcsot.</translation>
+        </message>
+        <message>
+            <source>This PC came with a Windows licence, so it is used. If it is for Windows Home, you will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>Ez a számítógép Windows-licenccel érkezett, ezért azt használjuk. Ha az Windows Home rendszerhez való, a beállítás során meg kell adnia egy Windows 11 Pro-kulcsot.</translation>
+        </message>
+        <message>
+            <source>No Windows licence was found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>Ezen a számítógépen nem található Windows-licenc. A beállítás során meg kell adnia egy Windows 11 Pro-kulcsot.</translation>
+        </message>
+        <message>
+            <source>Disk space</source>
+            <translation>Lemezterület</translation>
+        </message>
+        <message>
+            <source>About 45 GB, so give Wild OS at least 85 GB when you choose where to install.</source>
+            <translation>Körülbelül 45 GB, ezért a telepítés helyének kiválasztásakor adjon a Wild OS rendszernek legalább 85 GB helyet.</translation>
+        </message>
+        <message>
+            <source>Your choices</source>
+            <translation>Az Ön választásai</translation>
+        </message>
+        <message>
+            <source>Memory Windows may use</source>
+            <translation>A Windows által használható memória</translation>
+        </message>
+        <message>
+            <source>Only while a Windows program is open</source>
+            <translation>Csak amíg meg van nyitva egy Windows-program</translation>
+        </message>
+        <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>When to set it up</source>
+            <translation>Mikor legyen beállítva</translation>
+        </message>
+        <message>
+            <source>About 35 minutes in the background. You can use the PC meanwhile</source>
+            <translation>Körülbelül 35 perc a háttérben. Közben használhatja a számítógépet</translation>
+        </message>
+        <message>
+            <source>Straight after install</source>
+            <translation>Közvetlenül a telepítés után</translation>
+        </message>
+        <message>
+            <source>I'll start it later</source>
+            <translation>Később indítom el</translation>
+        </message>
+        <message>
+            <source>I accept Microsoft's licence terms for Windows 11</source>
+            <translation>Elfogadom a Microsoft licencfeltételeit a Windows 11-hez</translation>
+        </message>
+        <message>
+            <source>I accept Microsoft's licence terms for %1</source>
+            <translation>Elfogadom a Microsoft licencfeltételeit a következőhöz: %1</translation>
+        </message>
+        <message>
+            <source>Where do you get your games?</source>
+            <translation>Honnan származnak a játékai?</translation>
+        </message>
+        <message>
+            <source>Steam</source>
+            <translation>Steam</translation>
+        </message>
+        <message>
+            <source>The biggest store. Most Windows games on it run here as they are.</source>
+            <translation>A legnagyobb áruház. A legtöbb itt kapható windowsos játék módosítás nélkül fut a Wild OS rendszeren.</translation>
+        </message>
+        <message>
+            <source>Epic Games and GOG</source>
+            <translation>Epic Games és GOG</translation>
+        </message>
+        <message>
+            <source>Both in one place, through the Heroic app.</source>
+            <translation>Mindkettő egy helyen, a Heroic alkalmazásban.</translation>
+        </message>
+        <message>
+            <source>Do you play online games with anti-cheat?</source>
+            <translation>Játszik anti-cheatet használó online játékokkal?</translation>
+        </message>
+        <message>
+            <source>Some multiplayer games only start on a PC that can prove it hasn't been tampered with. Saying yes gets this PC ready for them.</source>
+            <translation>Egyes többjátékos játékok csak olyan számítógépen indulnak el, amely igazolni tudja, hogy nem módosították illetéktelenül. Az igen válasszal ez a számítógép felkészül rájuk.</translation>
+        </message>
+        <message>
+            <source>Started the modern way</source>
+            <translation>Korszerű módon indítva</translation>
+        </message>
+        <message>
+            <source>Started the old way</source>
+            <translation>Régi módon indítva</translation>
+        </message>
+        <message>
+            <source>This installer was started in UEFI mode.</source>
+            <translation>Ez a telepítő UEFI módban indult.</translation>
+        </message>
+        <message>
+            <source>This installer was started in legacy mode, where anti-cheat can never work. Restart it in UEFI mode first.</source>
+            <translation>Ez a telepítő legacy módban indult, amelyben az anti-cheat soha nem működhet. Először indítsa újra UEFI módban.</translation>
+        </message>
+        <message>
+            <source>Secure Boot</source>
+            <translation>Biztonságos rendszerindítás</translation>
+        </message>
+        <message>
+            <source>Switched off. Wild OS walks you through turning it on after the install.</source>
+            <translation>Kikapcsolva. A Wild OS a telepítés után lépésről lépésre segít a bekapcsolásában.</translation>
+        </message>
+        <message>
+            <source>Security chip</source>
+            <translation>Biztonsági chip</translation>
+        </message>
+        <message>
+            <source>This PC has a TPM 2.0 chip.</source>
+            <translation>Ebben a számítógépben van TPM 2.0 chip.</translation>
+        </message>
+        <message>
+            <source>These games need a TPM 2.0 chip and this PC doesn't have one.</source>
+            <translation>Ezekhez a játékokhoz TPM 2.0 chip kell, és ebben a számítógépben nincs ilyen.</translation>
+        </message>
+        <message>
+            <source>Turned on for you: 32-bit support, which Steam and many games need.</source>
+            <translation>Automatikusan bekapcsolva: a 32 bites alkalmazások támogatása, amelyre a Steamnek és sok játéknak szüksége van.</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Nem</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Igen</translation>
+        </message>
+    </context>
+    <context>
         <name>show</name>
         <message>
             <source>Prepare disk</source>
@@ -1822,6 +2217,62 @@ A parancsnak nem volt kimenete.</translation>
         <message>
             <source>Takes about 10 minutes. Keep the computer plugged in; you can keep using this trial while it installs.</source>
             <translation>Körülbelül 10 percig tart. Hagyja a számítógépet hálózati áramon; telepítés közben tovább használhatja ezt a próbaverziót.</translation>
+        </message>
+        <message>
+            <source>Steam</source>
+            <translation>Steam</translation>
+        </message>
+        <message>
+            <source>Heroic</source>
+            <translation>Heroic</translation>
+        </message>
+        <message>
+            <source>Anti-cheat</source>
+            <translation>Anti-cheat</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows-programok</translation>
+        </message>
+        <message>
+            <source>%1 and Music, Videos, PDF and Capture, without the office apps</source>
+            <translation>%1, valamint Zene, Videók, PDF és Capture, irodai alkalmazások nélkül</translation>
+        </message>
+        <message>
+            <source>%1 and %2 of the 5 office apps</source>
+            <translation>%1 és irodai alkalmazások (5-ből %2)</translation>
+        </message>
+        <message>
+            <source>%1 and all the Wild OS apps</source>
+            <translation>%1 és a Wild OS összes alkalmazása</translation>
+        </message>
+        <message>
+            <source>Comes with</source>
+            <translation>Tartalma</translation>
+        </message>
+        <message>
+            <source>Runs</source>
+            <translation>Működés</translation>
+        </message>
+        <message>
+            <source>Light on memory</source>
+            <translation>Memóriatakarékos</translation>
+        </message>
+        <message>
+            <source>Full experience</source>
+            <translation>Teljes élmény</translation>
+        </message>
+        <message>
+            <source>After you sign in</source>
+            <translation>Bejelentkezés után</translation>
+        </message>
+        <message>
+            <source>%1, set up in the background</source>
+            <translation>%1, beállítás a háttérben</translation>
+        </message>
+        <message>
+            <source>Nothing more to set up</source>
+            <translation>Nincs más beállítanivaló</translation>
         </message>
     </context>
     <context>

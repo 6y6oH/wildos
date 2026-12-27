@@ -1,3 +1,13 @@
+wildos-installer (0.1.21) trixie; urgency=medium
+
+  * A new Your setup step asks which browser you want (Brave, Firefox,
+    Vivaldi, Opera or Chrome), whether you'll run Windows programs or play
+    games, which Wild OS apps to keep and how much memory to use. Wild OS
+    is set up to match, and anything skipped can be set up later in
+    Settings.
+
+ -- Wild OS Developers <dev@wildos.io>  Sun, 27 Dec 2026 10:28:52 +0000
+
 wildos-installer (0.1.20) trixie; urgency=medium
 
   * Something else: with Windows on another disk, Wild OS's start-up files

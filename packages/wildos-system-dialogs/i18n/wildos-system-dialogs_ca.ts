@@ -393,6 +393,113 @@
         </message>
     </context>
     <context>
+        <name>FirstSetupCard</name>
+        <message>
+            <source>Your setup is finished</source>
+            <translation>La teva configuració ha acabat</translation>
+        </message>
+        <message>
+            <source>Finishing your setup</source>
+            <translation>S'està acabant la teva configuració</translation>
+        </message>
+        <message>
+            <source>Browser</source>
+            <translation>Navegador</translation>
+        </message>
+        <message>
+            <source>Steam and 32-bit support</source>
+            <translation>Steam i compatibilitat amb 32 bits</translation>
+        </message>
+        <message>
+            <source>Heroic, for Epic Games and GOG</source>
+            <translation>Heroic, per a Epic Games i GOG</translation>
+        </message>
+        <message>
+            <source>Anti-cheat</source>
+            <translation>Antitrampes</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Programes del Windows</translation>
+        </message>
+        <message>
+            <source>Didn't finish</source>
+            <translation>No ha acabat</translation>
+        </message>
+        <message>
+            <source>Needs one restart</source>
+            <translation>Cal un reinici</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>Fet</translation>
+        </message>
+        <message>
+            <source>About %1 min</source>
+            <translation>Uns %1 min</translation>
+        </message>
+        <message>
+            <source>Waiting</source>
+            <translation>En espera</translation>
+        </message>
+        <message>
+            <source>Try again, or get it from the Store.</source>
+            <translation>Torna-ho a provar o aconsegueix-lo a la Store.</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Windows apps.</source>
+            <translation>Torna-ho a provar o fes-ho a Configuració, Aplicacions del Windows.</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Gaming.</source>
+            <translation>Torna-ho a provar o fes-ho a Configuració, Jocs.</translation>
+        </message>
+        <message>
+            <source>Set it up in Settings, Windows apps.</source>
+            <translation>Configura-ho a Configuració, Aplicacions del Windows.</translation>
+        </message>
+        <message>
+            <source>Some games also need Secure Boot, in Settings, Gaming.</source>
+            <translation>Alguns jocs també necessiten l'arrencada segura (Secure Boot), a Configuració, Jocs.</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Amaga</translation>
+        </message>
+        <message>
+            <source>Anti-cheat starts working after a restart. Open apps are asked to save first.</source>
+            <translation>L'antitrampes comença a funcionar després d'un reinici. Abans, les aplicacions obertes et demanaran que desis.</translation>
+        </message>
+        <message>
+            <source>Everything you chose when installing is ready.</source>
+            <translation>Tot el que vas triar en instal·lar està a punt.</translation>
+        </message>
+        <message>
+            <source>You can use the PC while this runs.</source>
+            <translation>Mentrestant pots fer servir el PC.</translation>
+        </message>
+        <message>
+            <source>Waiting for the internet. You can use the PC while this runs.</source>
+            <translation>S'està esperant Internet. Mentrestant pots fer servir el PC.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Més tard</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Tanca</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Reinicia ara</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Torna-ho a provar</translation>
+        </message>
+    </context>
+    <context>
         <name>GameReadyCard</name>
         <message>
             <source>Restart to finish</source>

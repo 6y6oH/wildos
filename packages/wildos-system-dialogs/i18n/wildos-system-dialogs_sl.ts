@@ -393,6 +393,113 @@
         </message>
     </context>
     <context>
+        <name>FirstSetupCard</name>
+        <message>
+            <source>Your setup is finished</source>
+            <translation>Nastavitev je končana</translation>
+        </message>
+        <message>
+            <source>Finishing your setup</source>
+            <translation>Dokončevanje nastavitve</translation>
+        </message>
+        <message>
+            <source>Browser</source>
+            <translation>Brskalnik</translation>
+        </message>
+        <message>
+            <source>Steam and 32-bit support</source>
+            <translation>Steam in podpora za 32-bitne aplikacije</translation>
+        </message>
+        <message>
+            <source>Heroic, for Epic Games and GOG</source>
+            <translation>Heroic, za Epic Games in GOG</translation>
+        </message>
+        <message>
+            <source>Anti-cheat</source>
+            <translation>Anti-cheat</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Programi za Windows</translation>
+        </message>
+        <message>
+            <source>Didn't finish</source>
+            <translation>Ni bilo dokončano</translation>
+        </message>
+        <message>
+            <source>Needs one restart</source>
+            <translation>Potreben je en vnovični zagon</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>Končano</translation>
+        </message>
+        <message>
+            <source>About %1 min</source>
+            <translation>Približno %1 min</translation>
+        </message>
+        <message>
+            <source>Waiting</source>
+            <translation>Čaka</translation>
+        </message>
+        <message>
+            <source>Try again, or get it from the Store.</source>
+            <translation>Poskusite znova ali prenesite iz trgovine Store.</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Windows apps.</source>
+            <translation>Poskusite znova ali nastavite v Nastavitvah, v razdelku Aplikacije za Windows.</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Gaming.</source>
+            <translation>Poskusite znova ali nastavite v Nastavitvah, v razdelku Igre.</translation>
+        </message>
+        <message>
+            <source>Set it up in Settings, Windows apps.</source>
+            <translation>Nastavite v Nastavitvah, v razdelku Aplikacije za Windows.</translation>
+        </message>
+        <message>
+            <source>Some games also need Secure Boot, in Settings, Gaming.</source>
+            <translation>Nekatere igre potrebujejo tudi Varni zagon (Secure Boot). Najdete ga v Nastavitvah, v razdelku Igre.</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Skrij</translation>
+        </message>
+        <message>
+            <source>Anti-cheat starts working after a restart. Open apps are asked to save first.</source>
+            <translation>Anti-cheat začne delovati po vnovičnem zagonu. Odprte aplikacije vas najprej pozovejo k shranjevanju.</translation>
+        </message>
+        <message>
+            <source>Everything you chose when installing is ready.</source>
+            <translation>Vse, kar ste izbrali ob namestitvi, je pripravljeno.</translation>
+        </message>
+        <message>
+            <source>You can use the PC while this runs.</source>
+            <translation>Računalnik lahko medtem uporabljate.</translation>
+        </message>
+        <message>
+            <source>Waiting for the internet. You can use the PC while this runs.</source>
+            <translation>Čakanje na internet. Računalnik lahko medtem uporabljate.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Pozneje</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Zapri</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Znova zaženi zdaj</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Poskusi znova</translation>
+        </message>
+    </context>
+    <context>
         <name>GameReadyCard</name>
         <message>
             <source>Restart to finish</source>

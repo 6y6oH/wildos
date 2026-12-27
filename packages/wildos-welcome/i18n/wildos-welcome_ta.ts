@@ -521,6 +521,26 @@
             <source>Continue</source>
             <translation>தொடர்</translation>
         </message>
+        <message>
+            <source>Taskbar style</source>
+            <translation>பணிப்பட்டி பாணி</translation>
+        </message>
+        <message>
+            <source>Docked</source>
+            <translation>பொருத்தப்பட்டது</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen, like Windows</source>
+            <translation>திரையின் விளிம்பை ஒட்டி, Windows போல</translation>
+        </message>
+        <message>
+            <source>Floating</source>
+            <translation>மிதக்கும்</translation>
+        </message>
+        <message>
+            <source>Rounded panels just above the edge</source>
+            <translation>விளிம்புக்குச் சற்று மேலே வட்ட முனைகள் கொண்ட பலகங்கள்</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

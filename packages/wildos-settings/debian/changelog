@@ -1,3 +1,14 @@
+wildos-settings (0.1.345) trixie; urgency=medium
+
+  * Finishing your setup: after the first sign-in on a new install, what
+    was chosen in the installer is set up in the background: the browser,
+    Steam, Heroic, anti-cheat and Windows mode. The chosen browser becomes
+    the default and takes Brave's pins; Brave stays for other accounts.
+  * The installer's Full experience or Light on memory answer decides
+    Save memory for the new account.
+
+ -- Wild OS Developers <dev@wildos.io>  Sun, 27 Dec 2026 10:28:52 +0000
+
 wildos-settings (0.1.344) trixie; urgency=medium
 
   * A keyboard layout picked in Settings works on the USB stick, where the

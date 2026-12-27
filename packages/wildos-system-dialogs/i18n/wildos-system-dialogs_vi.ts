@@ -393,6 +393,113 @@
         </message>
     </context>
     <context>
+        <name>FirstSetupCard</name>
+        <message>
+            <source>Your setup is finished</source>
+            <translation>Đã thiết lập xong</translation>
+        </message>
+        <message>
+            <source>Finishing your setup</source>
+            <translation>Đang hoàn tất thiết lập</translation>
+        </message>
+        <message>
+            <source>Browser</source>
+            <translation>Trình duyệt</translation>
+        </message>
+        <message>
+            <source>Steam and 32-bit support</source>
+            <translation>Steam và hỗ trợ 32 bit</translation>
+        </message>
+        <message>
+            <source>Heroic, for Epic Games and GOG</source>
+            <translation>Heroic, cho Epic Games và GOG</translation>
+        </message>
+        <message>
+            <source>Anti-cheat</source>
+            <translation>Chống gian lận</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Chương trình Windows</translation>
+        </message>
+        <message>
+            <source>Didn't finish</source>
+            <translation>Chưa hoàn tất</translation>
+        </message>
+        <message>
+            <source>Needs one restart</source>
+            <translation>Cần khởi động lại một lần</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>Xong</translation>
+        </message>
+        <message>
+            <source>About %1 min</source>
+            <translation>Khoảng %1 phút</translation>
+        </message>
+        <message>
+            <source>Waiting</source>
+            <translation>Đang chờ</translation>
+        </message>
+        <message>
+            <source>Try again, or get it from the Store.</source>
+            <translation>Hãy thử lại, hoặc tải từ Store.</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Windows apps.</source>
+            <translation>Hãy thử lại, hoặc thiết lập trong Cài đặt, Ứng dụng Windows.</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Gaming.</source>
+            <translation>Hãy thử lại, hoặc thiết lập trong Cài đặt, Trò chơi.</translation>
+        </message>
+        <message>
+            <source>Set it up in Settings, Windows apps.</source>
+            <translation>Hãy thiết lập trong Cài đặt, Ứng dụng Windows.</translation>
+        </message>
+        <message>
+            <source>Some games also need Secure Boot, in Settings, Gaming.</source>
+            <translation>Một số trò chơi còn cần Secure Boot, trong Cài đặt, Trò chơi.</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Ẩn</translation>
+        </message>
+        <message>
+            <source>Anti-cheat starts working after a restart. Open apps are asked to save first.</source>
+            <translation>Chống gian lận sẽ hoạt động sau khi khởi động lại. Các ứng dụng đang mở sẽ được yêu cầu lưu trước.</translation>
+        </message>
+        <message>
+            <source>Everything you chose when installing is ready.</source>
+            <translation>Mọi thứ bạn đã chọn khi cài đặt đều sẵn sàng.</translation>
+        </message>
+        <message>
+            <source>You can use the PC while this runs.</source>
+            <translation>Bạn vẫn dùng được PC trong lúc này.</translation>
+        </message>
+        <message>
+            <source>Waiting for the internet. You can use the PC while this runs.</source>
+            <translation>Đang chờ kết nối internet. Bạn vẫn dùng được PC trong lúc này.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Để sau</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Đóng</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Khởi động lại ngay</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Thử lại</translation>
+        </message>
+    </context>
+    <context>
         <name>GameReadyCard</name>
         <message>
             <source>Restart to finish</source>

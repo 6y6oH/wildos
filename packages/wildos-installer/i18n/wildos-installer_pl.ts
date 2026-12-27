@@ -691,6 +691,62 @@ The installer will quit and all changes will be lost.</source>
             <source>Got it</source>
             <translation>Rozumiem</translation>
         </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Twoja konfiguracja</translation>
+        </message>
+        <message>
+            <source>A few questions about how you will use this PC. Each yes adds a screen with the details. Anything you skip can be set up later in Settings.</source>
+            <translation>Kilka pytań o to, jak będziesz używać tego komputera. Każda odpowiedź „tak” dodaje ekran ze szczegółami. Wszystko, co pominiesz, możesz skonfigurować później w Ustawieniach.</translation>
+        </message>
+        <message>
+            <source>Turning on virtualisation</source>
+            <translation>Włączanie wirtualizacji</translation>
+        </message>
+        <message>
+            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
+            <translation>Programy Windows działają w kopii systemu Windows, która wymaga wirtualizacji procesora. To ustawienie w oprogramowaniu układowym komputera, czyli w menu dostępnym, zanim cokolwiek się uruchomi. Włączenie go nie zmienia niczego innego.</translation>
+        </message>
+        <message>
+            <source>What it is called</source>
+            <translation>Jak się nazywa</translation>
+        </message>
+        <message>
+            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
+            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V lub SVM Mode. Zwykle znajduje się w sekcji Advanced, CPU Configuration lub Security.</translation>
+        </message>
+        <message>
+            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
+            <translation>Uruchom ponownie komputer. Podczas uruchamiania naciśnij klawisz, który komputer wskazuje jako Setup lub BIOS: często jest to F2, Delete, F10 lub Esc.</translation>
+        </message>
+        <message>
+            <source>Find the virtualisation setting and set it to Enabled.</source>
+            <translation>Znajdź ustawienie wirtualizacji i zmień je na Enabled.</translation>
+        </message>
+        <message>
+            <source>Save and exit, usually with F10, and start this installer again.</source>
+            <translation>Zapisz i wyjdź, zwykle klawiszem F10, a potem ponownie uruchom ten instalator.</translation>
+        </message>
+        <message>
+            <source>Starting the installer in UEFI mode</source>
+            <translation>Uruchamianie instalatora w trybie UEFI</translation>
+        </message>
+        <message>
+            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
+            <translation>Ten instalator uruchomiono po staremu, w trybie legacy BIOS. Wild OS zainstaluje się tak bez problemu, ale gry z systemem anti-cheat wymagają komputera uruchomionego w nowoczesny sposób, przez UEFI, z włączonym Secure Boot.</translation>
+        </message>
+        <message>
+            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
+            <translation>Uruchom ponownie komputer z włożoną pamięcią USB. Podczas uruchamiania naciśnij klawisz menu rozruchu: często jest to F12, F11, F8 lub Esc.</translation>
+        </message>
+        <message>
+            <source>Pick the USB stick's entry that starts with UEFI.</source>
+            <translation>Wybierz pozycję pamięci USB, która zaczyna się od UEFI.</translation>
+        </message>
+        <message>
+            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
+            <translation>Jeśli nie ma pozycji UEFI, otwórz ustawienia oprogramowania układowego (często F2 lub Delete), wyłącz CSM lub obsługę Legacy, zapisz i spróbuj ponownie.</translation>
+        </message>
     </context>
     <context>
         <name>Installer</name>
@@ -1000,6 +1056,26 @@ W wyniku polecenia nie ma żadnego rezultatu.</translation>
             <source>Close the installer</source>
             <translation>Zamknij instalator</translation>
         </message>
+        <message>
+            <source>Accept Microsoft's licence terms to set Windows up straight after install.</source>
+            <translation>Zaakceptuj warunki licencji firmy Microsoft, aby skonfigurować Windows zaraz po instalacji.</translation>
+        </message>
+        <message>
+            <source>Later, this is under Settings, Windows apps.</source>
+            <translation>Później znajdziesz to w Ustawieniach, w sekcji Aplikacje systemu Windows.</translation>
+        </message>
+        <message>
+            <source>Later, this is under Settings, Gaming.</source>
+            <translation>Później znajdziesz to w Ustawieniach, w sekcji Gry.</translation>
+        </message>
+        <message>
+            <source>Later, these are in the Store, under Wild OS.</source>
+            <translation>Później znajdziesz je w Store, w sekcji Wild OS.</translation>
+        </message>
+        <message>
+            <source>Anything you skip can be set up later in Settings.</source>
+            <translation>Wszystko, co pominiesz, możesz skonfigurować później w Ustawieniach.</translation>
+        </message>
     </context>
     <context>
         <name>calamares-sidebar</name>
@@ -1046,6 +1122,22 @@ W wyniku polecenia nie ma żadnego rezultatu.</translation>
         <message>
             <source>Close the installer</source>
             <translation>Zamknij instalator</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Twoja konfiguracja</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Programy Windows</translation>
+        </message>
+        <message>
+            <source>Games</source>
+            <translation>Gry</translation>
+        </message>
+        <message>
+            <source>Apps</source>
+            <translation>Aplikacje</translation>
         </message>
     </context>
     <context>
@@ -1552,6 +1644,309 @@ W wyniku polecenia nie ma żadnego rezultatu.</translation>
         </message>
     </context>
     <context>
+        <name>setup</name>
+        <message>
+            <source>Write</source>
+            <translation>Write</translation>
+        </message>
+        <message>
+            <source>Tables</source>
+            <translation>Tables</translation>
+        </message>
+        <message>
+            <source>Slides</source>
+            <translation>Slides</translation>
+        </message>
+        <message>
+            <source>Mail and Calendar</source>
+            <translation>Poczta i Kalendarz</translation>
+        </message>
+        <message>
+            <source>Notes</source>
+            <translation>Notatki</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Twoja konfiguracja</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Programy Windows</translation>
+        </message>
+        <message>
+            <source>Games</source>
+            <translation>Gry</translation>
+        </message>
+        <message>
+            <source>Apps</source>
+            <translation>Aplikacje</translation>
+        </message>
+        <message>
+            <source>A few questions. Any answer can be changed later in Settings.</source>
+            <translation>Kilka pytań. Każdą odpowiedź możesz później zmienić w Ustawieniach.</translation>
+        </message>
+        <message>
+            <source>A real copy of Windows runs out of sight. Its programs appear in Start like any other app.</source>
+            <translation>Prawdziwa kopia systemu Windows działa niewidocznie w tle. Jej programy pojawiają się w menu Start jak każda inna aplikacja.</translation>
+        </message>
+        <message>
+            <source>Pick where your games come from. Wild OS installs those and turns on what they need.</source>
+            <translation>Wybierz, skąd masz swoje gry. Wild OS zainstaluje te sklepy i włączy to, czego potrzebują.</translation>
+        </message>
+        <message>
+            <source>Untick anything you don't want. It all stays in the Store.</source>
+            <translation>Usuń zaznaczenie tego, czego nie chcesz. Wszystko pozostanie dostępne w Store.</translation>
+        </message>
+        <message>
+            <source>Do you want to run Windows programs?</source>
+            <translation>Chcesz uruchamiać programy Windows?</translation>
+        </message>
+        <message>
+            <source>Microsoft Office and other Windows programs open beside your other apps, using a real copy of Windows kept in the background.</source>
+            <translation>Microsoft Office i inne programy Windows otwierają się obok pozostałych aplikacji dzięki prawdziwej kopii systemu Windows działającej w tle.</translation>
+        </message>
+        <message>
+            <source>This PC has %1 GB of memory and this needs 8 GB, so it can't be turned on here.</source>
+            <translation>Ten komputer ma %1 GB pamięci, a potrzeba 8 GB, więc nie można tego tutaj włączyć.</translation>
+        </message>
+        <message>
+            <source>Takes about 45 GB of disk, 8 GB of memory and a Windows 11 Pro licence.</source>
+            <translation>Wymaga około 45 GB miejsca na dysku, 8 GB pamięci i licencji Windows 11 Pro.</translation>
+        </message>
+        <message>
+            <source>Do you want to play games?</source>
+            <translation>Chcesz grać w gry?</translation>
+        </message>
+        <message>
+            <source>Sets this PC up for Steam. Most Windows games run here without Windows.</source>
+            <translation>Przygotowuje ten komputer do korzystania ze Steam. Większość gier na Windows działa tutaj bez systemu Windows.</translation>
+        </message>
+        <message>
+            <source>Takes a few minutes after install, plus disk space for the games.</source>
+            <translation>Zajmuje kilka minut po instalacji. Potrzebne jest też miejsce na dysku na same gry.</translation>
+        </message>
+        <message>
+            <source>Do you want the Wild OS apps?</source>
+            <translation>Chcesz mieć aplikacje Wild OS?</translation>
+        </message>
+        <message>
+            <source>Wild OS comes with its own office apps: Write for documents, Tables for spreadsheets and Slides for presentations, plus Mail, Calendar and Notes. Music, Videos, PDF and Capture come either way.</source>
+            <translation>Wild OS ma własne aplikacje biurowe: Write do dokumentów, Tables do arkuszy kalkulacyjnych i Slides do prezentacji, a także Pocztę, Kalendarz i Notatki. Muzyka, Wideo, PDF i Capture są dołączone zawsze.</translation>
+        </message>
+        <message>
+            <source>Yes, all of them</source>
+            <translation>Tak, wszystkie</translation>
+        </message>
+        <message>
+            <source>Let me choose</source>
+            <translation>Chcę wybrać</translation>
+        </message>
+        <message>
+            <source>No, keep it bare</source>
+            <translation>Nie, tylko podstawy</translation>
+        </message>
+        <message>
+            <source>Which browser do you want?</source>
+            <translation>Której przeglądarki chcesz używać?</translation>
+        </message>
+        <message>
+            <source>Brave is built in and blocks adverts and trackers. Any other is installed when you first sign in and becomes your default.</source>
+            <translation>Brave jest wbudowana i blokuje reklamy oraz elementy śledzące. Każda inna zostanie zainstalowana przy pierwszym logowaniu i stanie się domyślna.</translation>
+        </message>
+        <message>
+            <source>How should Wild OS run?</source>
+            <translation>Jak ma działać Wild OS?</translation>
+        </message>
+        <message>
+            <source>Full experience</source>
+            <translation>Pełne wrażenia</translation>
+        </message>
+        <message>
+            <source>Glass, animations and widgets, tuned for speed. Best with 8 GB of memory or more.</source>
+            <translation>Szkło, animacje i widżety, dostrojone pod kątem szybkości. Najlepsze przy co najmniej 8 GB pamięci.</translation>
+        </message>
+        <message>
+            <source>Light on memory</source>
+            <translation>Oszczędzanie pamięci</translation>
+        </message>
+        <message>
+            <source>Less running in the background, and memory compressed when idle. Best on older PCs.</source>
+            <translation>Mniej procesów w tle i kompresowanie nieużywanej pamięci. Najlepsze na starszych komputerach.</translation>
+        </message>
+        <message>
+            <source>Can this PC do it?</source>
+            <translation>Czy ten komputer sobie z tym poradzi?</translation>
+        </message>
+        <message>
+            <source>Memory</source>
+            <translation>Pamięć</translation>
+        </message>
+        <message>
+            <source>%1 GB in this PC. It needs 8 GB.</source>
+            <translation>Ten komputer ma %1 GB. Potrzeba 8 GB.</translation>
+        </message>
+        <message>
+            <source>Virtualisation</source>
+            <translation>Wirtualizacja</translation>
+        </message>
+        <message>
+            <source>Switched on.</source>
+            <translation>Włączona.</translation>
+        </message>
+        <message>
+            <source>Switched off in this PC's firmware. It has to be on first, and takes a minute.</source>
+            <translation>Wyłączona w oprogramowaniu układowym tego komputera. Trzeba ją najpierw włączyć, zajmie to minutę.</translation>
+        </message>
+        <message>
+            <source>Show me how</source>
+            <translation>Pokaż, jak to zrobić</translation>
+        </message>
+        <message>
+            <source>Windows licence</source>
+            <translation>Licencja systemu Windows</translation>
+        </message>
+        <message>
+            <source>This PC came with Windows 11 Pro, so its own licence is used. Nothing to buy.</source>
+            <translation>Ten komputer sprzedano z systemem Windows 11 Pro, więc zostanie użyta jego własna licencja. Nie trzeba nic kupować.</translation>
+        </message>
+        <message>
+            <source>This PC came with Windows Home. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>Ten komputer sprzedano z systemem Windows Home. Podczas konfiguracji pojawi się prośba o klucz Windows 11 Pro.</translation>
+        </message>
+        <message>
+            <source>This PC came with a Windows licence, so it is used. If it is for Windows Home, you will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>Ten komputer sprzedano z licencją systemu Windows, więc zostanie ona użyta. Jeśli dotyczy wersji Windows Home, podczas konfiguracji pojawi się prośba o klucz Windows 11 Pro.</translation>
+        </message>
+        <message>
+            <source>No Windows licence was found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>Na tym komputerze nie znaleziono licencji systemu Windows. Podczas konfiguracji pojawi się prośba o klucz Windows 11 Pro.</translation>
+        </message>
+        <message>
+            <source>Disk space</source>
+            <translation>Miejsce na dysku</translation>
+        </message>
+        <message>
+            <source>About 45 GB, so give Wild OS at least 85 GB when you choose where to install.</source>
+            <translation>Około 45 GB, więc przy wyborze miejsca instalacji przydziel systemowi Wild OS co najmniej 85 GB.</translation>
+        </message>
+        <message>
+            <source>Your choices</source>
+            <translation>Twoje wybory</translation>
+        </message>
+        <message>
+            <source>Memory Windows may use</source>
+            <translation>Pamięć dostępna dla Windows</translation>
+        </message>
+        <message>
+            <source>Only while a Windows program is open</source>
+            <translation>Tylko gdy otwarty jest program Windows</translation>
+        </message>
+        <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>When to set it up</source>
+            <translation>Kiedy to skonfigurować</translation>
+        </message>
+        <message>
+            <source>About 35 minutes in the background. You can use the PC meanwhile</source>
+            <translation>Około 35 minut w tle. W tym czasie możesz używać komputera</translation>
+        </message>
+        <message>
+            <source>Straight after install</source>
+            <translation>Zaraz po instalacji</translation>
+        </message>
+        <message>
+            <source>I'll start it later</source>
+            <translation>Uruchomię to później</translation>
+        </message>
+        <message>
+            <source>I accept Microsoft's licence terms for Windows 11</source>
+            <translation>Akceptuję warunki licencji firmy Microsoft dla systemu Windows 11</translation>
+        </message>
+        <message>
+            <source>I accept Microsoft's licence terms for %1</source>
+            <translation>Akceptuję warunki licencji firmy Microsoft dla systemu %1</translation>
+        </message>
+        <message>
+            <source>Where do you get your games?</source>
+            <translation>Skąd masz swoje gry?</translation>
+        </message>
+        <message>
+            <source>Steam</source>
+            <translation>Steam</translation>
+        </message>
+        <message>
+            <source>The biggest store. Most Windows games on it run here as they are.</source>
+            <translation>Największy sklep. Większość dostępnych w nim gier na Windows działa tutaj bez żadnych zmian.</translation>
+        </message>
+        <message>
+            <source>Epic Games and GOG</source>
+            <translation>Epic Games i GOG</translation>
+        </message>
+        <message>
+            <source>Both in one place, through the Heroic app.</source>
+            <translation>Oba w jednym miejscu, w aplikacji Heroic.</translation>
+        </message>
+        <message>
+            <source>Do you play online games with anti-cheat?</source>
+            <translation>Grasz w gry online z systemem anti-cheat?</translation>
+        </message>
+        <message>
+            <source>Some multiplayer games only start on a PC that can prove it hasn't been tampered with. Saying yes gets this PC ready for them.</source>
+            <translation>Niektóre gry wieloosobowe uruchamiają się tylko na komputerze, który może wykazać, że nikt przy nim nie manipulował. Odpowiedź „tak” przygotuje do nich ten komputer.</translation>
+        </message>
+        <message>
+            <source>Started the modern way</source>
+            <translation>Uruchomiono w nowoczesny sposób</translation>
+        </message>
+        <message>
+            <source>Started the old way</source>
+            <translation>Uruchomiono po staremu</translation>
+        </message>
+        <message>
+            <source>This installer was started in UEFI mode.</source>
+            <translation>Ten instalator uruchomiono w trybie UEFI.</translation>
+        </message>
+        <message>
+            <source>This installer was started in legacy mode, where anti-cheat can never work. Restart it in UEFI mode first.</source>
+            <translation>Ten instalator uruchomiono w trybie legacy, w którym anti-cheat nigdy nie zadziała. Najpierw uruchom go ponownie w trybie UEFI.</translation>
+        </message>
+        <message>
+            <source>Secure Boot</source>
+            <translation>Bezpieczny rozruch</translation>
+        </message>
+        <message>
+            <source>Switched off. Wild OS walks you through turning it on after the install.</source>
+            <translation>Wyłączone. Po instalacji Wild OS pokaże Ci krok po kroku, jak to włączyć.</translation>
+        </message>
+        <message>
+            <source>Security chip</source>
+            <translation>Układ zabezpieczeń</translation>
+        </message>
+        <message>
+            <source>This PC has a TPM 2.0 chip.</source>
+            <translation>Ten komputer ma układ TPM 2.0.</translation>
+        </message>
+        <message>
+            <source>These games need a TPM 2.0 chip and this PC doesn't have one.</source>
+            <translation>Te gry wymagają układu TPM 2.0, a ten komputer go nie ma.</translation>
+        </message>
+        <message>
+            <source>Turned on for you: 32-bit support, which Steam and many games need.</source>
+            <translation>Włączono za Ciebie: obsługa aplikacji 32-bitowych, której potrzebuje Steam i wiele gier.</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Nie</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Tak</translation>
+        </message>
+    </context>
+    <context>
         <name>show</name>
         <message>
             <source>Prepare disk</source>
@@ -1828,6 +2223,62 @@ W wyniku polecenia nie ma żadnego rezultatu.</translation>
         <message>
             <source>Takes about 10 minutes. Keep the computer plugged in; you can keep using this trial while it installs.</source>
             <translation>Trwa około 10 minut. Nie odłączaj komputera od zasilania; podczas instalacji możesz dalej korzystać z tej wersji próbnej.</translation>
+        </message>
+        <message>
+            <source>Steam</source>
+            <translation>Steam</translation>
+        </message>
+        <message>
+            <source>Heroic</source>
+            <translation>Heroic</translation>
+        </message>
+        <message>
+            <source>Anti-cheat</source>
+            <translation>Anti-cheat</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Programy Windows</translation>
+        </message>
+        <message>
+            <source>%1 and Music, Videos, PDF and Capture, without the office apps</source>
+            <translation>%1 oraz Muzyka, Wideo, PDF i Capture, bez aplikacji biurowych</translation>
+        </message>
+        <message>
+            <source>%1 and %2 of the 5 office apps</source>
+            <translation>%1 i aplikacje biurowe (%2 z 5)</translation>
+        </message>
+        <message>
+            <source>%1 and all the Wild OS apps</source>
+            <translation>%1 i wszystkie aplikacje Wild OS</translation>
+        </message>
+        <message>
+            <source>Comes with</source>
+            <translation>W zestawie</translation>
+        </message>
+        <message>
+            <source>Runs</source>
+            <translation>Działanie</translation>
+        </message>
+        <message>
+            <source>Light on memory</source>
+            <translation>Oszczędzanie pamięci</translation>
+        </message>
+        <message>
+            <source>Full experience</source>
+            <translation>Pełne wrażenia</translation>
+        </message>
+        <message>
+            <source>After you sign in</source>
+            <translation>Po zalogowaniu</translation>
+        </message>
+        <message>
+            <source>%1, set up in the background</source>
+            <translation>%1, konfiguracja w tle</translation>
+        </message>
+        <message>
+            <source>Nothing more to set up</source>
+            <translation>Nic więcej do skonfigurowania</translation>
         </message>
     </context>
     <context>

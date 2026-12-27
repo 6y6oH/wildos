@@ -690,6 +690,62 @@ The installer will quit and all changes will be lost.</source>
             <source>Got it</source>
             <translation>புரிந்தது</translation>
         </message>
+        <message>
+            <source>Your setup</source>
+            <translation>உங்கள் அமைவு</translation>
+        </message>
+        <message>
+            <source>A few questions about how you will use this PC. Each yes adds a screen with the details. Anything you skip can be set up later in Settings.</source>
+            <translation>இந்தக் கணினியை எப்படிப் பயன்படுத்தப் போகிறீர்கள் என்பது பற்றிய சில கேள்விகள். ஒவ்வொரு ஆம் என்ற பதிலும் விவரங்கள் உள்ள ஒரு திரையைச் சேர்க்கும். நீங்கள் தவிர்க்கும் எதையும் பிறகு அமைப்புகளில் அமைக்கலாம்.</translation>
+        </message>
+        <message>
+            <source>Turning on virtualisation</source>
+            <translation>மெய்நிகராக்கத்தை இயக்குதல்</translation>
+        </message>
+        <message>
+            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
+            <translation>Windows நிரல்கள் Windows இன் ஒரு நகலில் இயங்குகின்றன, அதற்குச் செயலியின் மெய்நிகராக்கம் தேவை. இது கணினியின் நிலைபொருளில் உள்ள ஓர் அமைப்பு, அதாவது எதுவும் தொடங்கும் முன் காட்டப்படும் பட்டி. அதை இயக்குவது வேறு எதையும் மாற்றாது.</translation>
+        </message>
+        <message>
+            <source>What it is called</source>
+            <translation>அதன் பெயர் என்ன</translation>
+        </message>
+        <message>
+            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
+            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V அல்லது SVM Mode. இது வழக்கமாக Advanced, CPU Configuration அல்லது Security என்பதன் கீழ் இருக்கும்.</translation>
+        </message>
+        <message>
+            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
+            <translation>கணினியை மறுதொடக்கம் செய்யவும். அது தொடங்கும்போது, Setup அல்லது BIOS க்காகக் காட்டப்படும் விசையை அழுத்தவும்: பெரும்பாலும் F2, Delete, F10 அல்லது Esc.</translation>
+        </message>
+        <message>
+            <source>Find the virtualisation setting and set it to Enabled.</source>
+            <translation>மெய்நிகராக்க அமைப்பைக் கண்டறிந்து, அதை Enabled என மாற்றவும்.</translation>
+        </message>
+        <message>
+            <source>Save and exit, usually with F10, and start this installer again.</source>
+            <translation>சேமித்து வெளியேறவும், வழக்கமாக F10 மூலம், பிறகு இந்த நிறுவியை மீண்டும் தொடங்கவும்.</translation>
+        </message>
+        <message>
+            <source>Starting the installer in UEFI mode</source>
+            <translation>நிறுவியை UEFI பயன்முறையில் தொடங்குதல்</translation>
+        </message>
+        <message>
+            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
+            <translation>இந்த நிறுவி பழைய முறையில், அதாவது legacy BIOS பயன்முறையில் தொடங்கப்பட்டது. Wild OS அப்படியும் நன்றாக நிறுவப்படும், ஆனால் ஆன்டி-சீட் உள்ள விளையாட்டுகளுக்குக் கணினி நவீன முறையில், அதாவது UEFI இல், Secure Boot உடன் தொடங்க வேண்டும்.</translation>
+        </message>
+        <message>
+            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
+            <translation>USB ஸ்டிக் செருகப்பட்ட நிலையில் கணினியை மறுதொடக்கம் செய்யவும். அது தொடங்கும்போது, பூட் பட்டிக்கான விசையை அழுத்தவும்: பெரும்பாலும் F12, F11, F8 அல்லது Esc.</translation>
+        </message>
+        <message>
+            <source>Pick the USB stick's entry that starts with UEFI.</source>
+            <translation>USB ஸ்டிக்கின் பதிவுகளில் UEFI எனத் தொடங்குவதைத் தேர்ந்தெடுக்கவும்.</translation>
+        </message>
+        <message>
+            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
+            <translation>UEFI பதிவு இல்லை என்றால், நிலைபொருள் அமைப்புகளைத் திறந்து (பெரும்பாலும் F2 அல்லது Delete), CSM அல்லது Legacy support ஐ முடக்கி, சேமித்து மீண்டும் முயலவும்.</translation>
+        </message>
     </context>
     <context>
         <name>Installer</name>
@@ -999,6 +1055,26 @@ There was no output from the command.</source>
             <source>Close the installer</source>
             <translation>நிறுவியை மூடு</translation>
         </message>
+        <message>
+            <source>Accept Microsoft's licence terms to set Windows up straight after install.</source>
+            <translation>நிறுவிய உடனே Windows ஐ அமைக்க, Microsoft இன் உரிம விதிமுறைகளை ஏற்கவும்.</translation>
+        </message>
+        <message>
+            <source>Later, this is under Settings, Windows apps.</source>
+            <translation>பிறகு இது அமைப்புகள், Windows பயன்பாடுகள் என்பதன் கீழ் இருக்கும்.</translation>
+        </message>
+        <message>
+            <source>Later, this is under Settings, Gaming.</source>
+            <translation>பிறகு இது அமைப்புகள், கேமிங் என்பதன் கீழ் இருக்கும்.</translation>
+        </message>
+        <message>
+            <source>Later, these are in the Store, under Wild OS.</source>
+            <translation>பிறகு இவை Store இல், Wild OS என்பதன் கீழ் இருக்கும்.</translation>
+        </message>
+        <message>
+            <source>Anything you skip can be set up later in Settings.</source>
+            <translation>நீங்கள் தவிர்க்கும் எதையும் பிறகு அமைப்புகளில் அமைக்கலாம்.</translation>
+        </message>
     </context>
     <context>
         <name>calamares-sidebar</name>
@@ -1045,6 +1121,22 @@ There was no output from the command.</source>
         <message>
             <source>Close the installer</source>
             <translation>நிறுவியை மூடு</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>உங்கள் அமைவு</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows நிரல்கள்</translation>
+        </message>
+        <message>
+            <source>Games</source>
+            <translation>விளையாட்டுகள்</translation>
+        </message>
+        <message>
+            <source>Apps</source>
+            <translation>பயன்பாடுகள்</translation>
         </message>
     </context>
     <context>
@@ -1551,6 +1643,309 @@ There was no output from the command.</source>
         </message>
     </context>
     <context>
+        <name>setup</name>
+        <message>
+            <source>Write</source>
+            <translation>Write</translation>
+        </message>
+        <message>
+            <source>Tables</source>
+            <translation>Tables</translation>
+        </message>
+        <message>
+            <source>Slides</source>
+            <translation>Slides</translation>
+        </message>
+        <message>
+            <source>Mail and Calendar</source>
+            <translation>அஞ்சல் மற்றும் நாட்காட்டி</translation>
+        </message>
+        <message>
+            <source>Notes</source>
+            <translation>குறிப்புகள்</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>உங்கள் அமைவு</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows நிரல்கள்</translation>
+        </message>
+        <message>
+            <source>Games</source>
+            <translation>விளையாட்டுகள்</translation>
+        </message>
+        <message>
+            <source>Apps</source>
+            <translation>பயன்பாடுகள்</translation>
+        </message>
+        <message>
+            <source>A few questions. Any answer can be changed later in Settings.</source>
+            <translation>சில கேள்விகள். எந்தப் பதிலையும் பிறகு அமைப்புகளில் மாற்றலாம்.</translation>
+        </message>
+        <message>
+            <source>A real copy of Windows runs out of sight. Its programs appear in Start like any other app.</source>
+            <translation>Windows இன் உண்மையான நகல் ஒன்று பின்னணியில் கண்ணுக்குத் தெரியாமல் இயங்கும். அதன் நிரல்கள் மற்ற பயன்பாடுகளைப் போலவே தொடக்க மெனுவில் தோன்றும்.</translation>
+        </message>
+        <message>
+            <source>Pick where your games come from. Wild OS installs those and turns on what they need.</source>
+            <translation>உங்கள் விளையாட்டுகள் எங்கிருந்து வருகின்றன எனத் தேர்ந்தெடுக்கவும். Wild OS அவற்றை நிறுவி, அவற்றுக்குத் தேவையானதை இயக்கும்.</translation>
+        </message>
+        <message>
+            <source>Untick anything you don't want. It all stays in the Store.</source>
+            <translation>வேண்டாதவற்றின் தேர்வை நீக்கவும். அனைத்தும் Store இல் தொடர்ந்து கிடைக்கும்.</translation>
+        </message>
+        <message>
+            <source>Do you want to run Windows programs?</source>
+            <translation>Windows நிரல்களை இயக்க விரும்புகிறீர்களா?</translation>
+        </message>
+        <message>
+            <source>Microsoft Office and other Windows programs open beside your other apps, using a real copy of Windows kept in the background.</source>
+            <translation>Microsoft Office மற்றும் பிற Windows நிரல்கள் உங்கள் மற்ற பயன்பாடுகளுக்கு அருகிலேயே திறக்கும். இதற்காக Windows இன் உண்மையான நகல் ஒன்று பின்னணியில் இருக்கும்.</translation>
+        </message>
+        <message>
+            <source>This PC has %1 GB of memory and this needs 8 GB, so it can't be turned on here.</source>
+            <translation>இந்தக் கணினியில் %1 GB நினைவகம் உள்ளது, இதற்கு 8 GB தேவை, எனவே இதை இங்கே இயக்க முடியாது.</translation>
+        </message>
+        <message>
+            <source>Takes about 45 GB of disk, 8 GB of memory and a Windows 11 Pro licence.</source>
+            <translation>சுமார் 45 GB வட்டு இடம், 8 GB நினைவகம் மற்றும் Windows 11 Pro உரிமம் தேவை.</translation>
+        </message>
+        <message>
+            <source>Do you want to play games?</source>
+            <translation>விளையாட்டுகளை விளையாட விரும்புகிறீர்களா?</translation>
+        </message>
+        <message>
+            <source>Sets this PC up for Steam. Most Windows games run here without Windows.</source>
+            <translation>இந்தக் கணினியை Steam க்காக அமைக்கும். பெரும்பாலான Windows விளையாட்டுகள் இங்கே Windows இல்லாமலே இயங்கும்.</translation>
+        </message>
+        <message>
+            <source>Takes a few minutes after install, plus disk space for the games.</source>
+            <translation>நிறுவிய பிறகு சில நிமிடங்கள் ஆகும், விளையாட்டுகளுக்கு வட்டு இடமும் தேவை.</translation>
+        </message>
+        <message>
+            <source>Do you want the Wild OS apps?</source>
+            <translation>Wild OS பயன்பாடுகள் வேண்டுமா?</translation>
+        </message>
+        <message>
+            <source>Wild OS comes with its own office apps: Write for documents, Tables for spreadsheets and Slides for presentations, plus Mail, Calendar and Notes. Music, Videos, PDF and Capture come either way.</source>
+            <translation>Wild OS க்குச் சொந்த அலுவலகப் பயன்பாடுகள் உள்ளன: ஆவணங்களுக்கு Write, விரிதாள்களுக்கு Tables, விளக்கக்காட்சிகளுக்கு Slides, மேலும் அஞ்சல், நாட்காட்டி மற்றும் குறிப்புகள். இசை, வீடியோக்கள், PDF மற்றும் பிடிப்பு எப்படியும் இருக்கும்.</translation>
+        </message>
+        <message>
+            <source>Yes, all of them</source>
+            <translation>ஆம், அனைத்தும்</translation>
+        </message>
+        <message>
+            <source>Let me choose</source>
+            <translation>நானே தேர்ந்தெடுக்கிறேன்</translation>
+        </message>
+        <message>
+            <source>No, keep it bare</source>
+            <translation>இல்லை, அடிப்படை மட்டும் போதும்</translation>
+        </message>
+        <message>
+            <source>Which browser do you want?</source>
+            <translation>எந்த உலாவி வேண்டும்?</translation>
+        </message>
+        <message>
+            <source>Brave is built in and blocks adverts and trackers. Any other is installed when you first sign in and becomes your default.</source>
+            <translation>Brave ஏற்கனவே உள்ளது, விளம்பரங்களையும் டிராக்கர்களையும் தடுக்கும். வேறு ஒன்றைத் தேர்ந்தெடுத்தால், நீங்கள் முதன்முதலில் உள்நுழையும்போது அது நிறுவப்பட்டு உங்கள் இயல்புநிலை உலாவியாகும்.</translation>
+        </message>
+        <message>
+            <source>How should Wild OS run?</source>
+            <translation>Wild OS எப்படி இயங்க வேண்டும்?</translation>
+        </message>
+        <message>
+            <source>Full experience</source>
+            <translation>முழு அனுபவம்</translation>
+        </message>
+        <message>
+            <source>Glass, animations and widgets, tuned for speed. Best with 8 GB of memory or more.</source>
+            <translation>கண்ணாடி விளைவு, அசைவூட்டங்கள், விட்ஜெட்டுகள், வேகத்துக்கு ஏற்ப அமைக்கப்பட்டவை. 8 GB அல்லது அதற்கு மேல் நினைவகம் இருந்தால் சிறந்தது.</translation>
+        </message>
+        <message>
+            <source>Light on memory</source>
+            <translation>குறைந்த நினைவகப் பயன்பாடு</translation>
+        </message>
+        <message>
+            <source>Less running in the background, and memory compressed when idle. Best on older PCs.</source>
+            <translation>பின்னணியில் குறைவாகவே இயங்கும், பயன்படுத்தாதபோது நினைவகம் சுருக்கப்படும். பழைய கணினிகளுக்குச் சிறந்தது.</translation>
+        </message>
+        <message>
+            <source>Can this PC do it?</source>
+            <translation>இந்தக் கணினியால் முடியுமா?</translation>
+        </message>
+        <message>
+            <source>Memory</source>
+            <translation>நினைவகம்</translation>
+        </message>
+        <message>
+            <source>%1 GB in this PC. It needs 8 GB.</source>
+            <translation>இந்தக் கணினியில் %1 GB உள்ளது. 8 GB தேவை.</translation>
+        </message>
+        <message>
+            <source>Virtualisation</source>
+            <translation>மெய்நிகராக்கம்</translation>
+        </message>
+        <message>
+            <source>Switched on.</source>
+            <translation>இயக்கத்தில் உள்ளது.</translation>
+        </message>
+        <message>
+            <source>Switched off in this PC's firmware. It has to be on first, and takes a minute.</source>
+            <translation>இந்தக் கணினியின் நிலைபொருளில் முடக்கப்பட்டுள்ளது. முதலில் அதை இயக்க வேண்டும், ஒரு நிமிடம் ஆகும்.</translation>
+        </message>
+        <message>
+            <source>Show me how</source>
+            <translation>எப்படி எனக் காட்டு</translation>
+        </message>
+        <message>
+            <source>Windows licence</source>
+            <translation>Windows உரிமம்</translation>
+        </message>
+        <message>
+            <source>This PC came with Windows 11 Pro, so its own licence is used. Nothing to buy.</source>
+            <translation>இந்தக் கணினி Windows 11 Pro உடன் வந்தது, எனவே அதன் சொந்த உரிமமே பயன்படுத்தப்படும். எதுவும் வாங்க வேண்டியதில்லை.</translation>
+        </message>
+        <message>
+            <source>This PC came with Windows Home. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>இந்தக் கணினி Windows Home உடன் வந்தது. அமைவின்போது உங்களிடம் Windows 11 Pro விசை கேட்கப்படும்.</translation>
+        </message>
+        <message>
+            <source>This PC came with a Windows licence, so it is used. If it is for Windows Home, you will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>இந்தக் கணினி Windows உரிமத்துடன் வந்தது, எனவே அது பயன்படுத்தப்படும். அது Windows Home க்கானது என்றால், அமைவின்போது உங்களிடம் Windows 11 Pro விசை கேட்கப்படும்.</translation>
+        </message>
+        <message>
+            <source>No Windows licence was found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>இந்தக் கணினியில் Windows உரிமம் எதுவும் கண்டறியப்படவில்லை. அமைவின்போது உங்களிடம் Windows 11 Pro விசை கேட்கப்படும்.</translation>
+        </message>
+        <message>
+            <source>Disk space</source>
+            <translation>வட்டு இடம்</translation>
+        </message>
+        <message>
+            <source>About 45 GB, so give Wild OS at least 85 GB when you choose where to install.</source>
+            <translation>சுமார் 45 GB, எனவே எங்கே நிறுவுவது எனத் தேர்ந்தெடுக்கும்போது Wild OS க்குக் குறைந்தது 85 GB கொடுக்கவும்.</translation>
+        </message>
+        <message>
+            <source>Your choices</source>
+            <translation>உங்கள் தேர்வுகள்</translation>
+        </message>
+        <message>
+            <source>Memory Windows may use</source>
+            <translation>Windows பயன்படுத்தக்கூடிய நினைவகம்</translation>
+        </message>
+        <message>
+            <source>Only while a Windows program is open</source>
+            <translation>Windows நிரல் திறந்திருக்கும்போது மட்டும்</translation>
+        </message>
+        <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>When to set it up</source>
+            <translation>எப்போது அமைப்பது</translation>
+        </message>
+        <message>
+            <source>About 35 minutes in the background. You can use the PC meanwhile</source>
+            <translation>பின்னணியில் சுமார் 35 நிமிடங்கள். அதுவரை கணினியைப் பயன்படுத்தலாம்</translation>
+        </message>
+        <message>
+            <source>Straight after install</source>
+            <translation>நிறுவிய உடனே</translation>
+        </message>
+        <message>
+            <source>I'll start it later</source>
+            <translation>பிறகு நானே தொடங்குகிறேன்</translation>
+        </message>
+        <message>
+            <source>I accept Microsoft's licence terms for Windows 11</source>
+            <translation>Windows 11 க்கான Microsoft இன் உரிம விதிமுறைகளை ஏற்கிறேன்</translation>
+        </message>
+        <message>
+            <source>I accept Microsoft's licence terms for %1</source>
+            <translation>%1 க்கான Microsoft இன் உரிம விதிமுறைகளை ஏற்கிறேன்</translation>
+        </message>
+        <message>
+            <source>Where do you get your games?</source>
+            <translation>உங்கள் விளையாட்டுகளை எங்கிருந்து பெறுகிறீர்கள்?</translation>
+        </message>
+        <message>
+            <source>Steam</source>
+            <translation>Steam</translation>
+        </message>
+        <message>
+            <source>The biggest store. Most Windows games on it run here as they are.</source>
+            <translation>மிகப்பெரிய ஸ்டோர். அதில் உள்ள பெரும்பாலான Windows விளையாட்டுகள் இங்கே அப்படியே இயங்கும்.</translation>
+        </message>
+        <message>
+            <source>Epic Games and GOG</source>
+            <translation>Epic Games மற்றும் GOG</translation>
+        </message>
+        <message>
+            <source>Both in one place, through the Heroic app.</source>
+            <translation>இரண்டும் ஒரே இடத்தில், Heroic பயன்பாட்டின் மூலம்.</translation>
+        </message>
+        <message>
+            <source>Do you play online games with anti-cheat?</source>
+            <translation>ஆன்டி-சீட் உள்ள ஆன்லைன் விளையாட்டுகளை விளையாடுகிறீர்களா?</translation>
+        </message>
+        <message>
+            <source>Some multiplayer games only start on a PC that can prove it hasn't been tampered with. Saying yes gets this PC ready for them.</source>
+            <translation>சில பலர் ஆடும் விளையாட்டுகள், தன்னில் முறைகேடான மாற்றம் எதுவும் செய்யப்படவில்லை என நிரூபிக்கக்கூடிய கணினியில் மட்டுமே தொடங்கும். ஆம் என்றால் இந்தக் கணினி அவற்றுக்குத் தயாராகும்.</translation>
+        </message>
+        <message>
+            <source>Started the modern way</source>
+            <translation>நவீன முறையில் தொடங்கப்பட்டது</translation>
+        </message>
+        <message>
+            <source>Started the old way</source>
+            <translation>பழைய முறையில் தொடங்கப்பட்டது</translation>
+        </message>
+        <message>
+            <source>This installer was started in UEFI mode.</source>
+            <translation>இந்த நிறுவி UEFI பயன்முறையில் தொடங்கப்பட்டது.</translation>
+        </message>
+        <message>
+            <source>This installer was started in legacy mode, where anti-cheat can never work. Restart it in UEFI mode first.</source>
+            <translation>இந்த நிறுவி legacy பயன்முறையில் தொடங்கப்பட்டது, அதில் ஆன்டி-சீட் ஒருபோதும் வேலை செய்யாது. முதலில் அதை UEFI பயன்முறையில் மறுதொடக்கம் செய்யவும்.</translation>
+        </message>
+        <message>
+            <source>Secure Boot</source>
+            <translation>Secure Boot</translation>
+        </message>
+        <message>
+            <source>Switched off. Wild OS walks you through turning it on after the install.</source>
+            <translation>முடக்கப்பட்டுள்ளது. நிறுவிய பிறகு அதை இயக்கும் வழியை Wild OS படிப்படியாகக் காட்டும்.</translation>
+        </message>
+        <message>
+            <source>Security chip</source>
+            <translation>பாதுகாப்புச் சிப்</translation>
+        </message>
+        <message>
+            <source>This PC has a TPM 2.0 chip.</source>
+            <translation>இந்தக் கணினியில் TPM 2.0 சிப் உள்ளது.</translation>
+        </message>
+        <message>
+            <source>These games need a TPM 2.0 chip and this PC doesn't have one.</source>
+            <translation>இந்த விளையாட்டுகளுக்கு TPM 2.0 சிப் தேவை, இந்தக் கணினியில் அது இல்லை.</translation>
+        </message>
+        <message>
+            <source>Turned on for you: 32-bit support, which Steam and many games need.</source>
+            <translation>உங்களுக்காக இயக்கப்பட்டது: 32-பிட் ஆதரவு, Steam க்கும் பல விளையாட்டுகளுக்கும் இது தேவை.</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>இல்லை</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>ஆம்</translation>
+        </message>
+    </context>
+    <context>
         <name>show</name>
         <message>
             <source>Prepare disk</source>
@@ -1825,6 +2220,62 @@ There was no output from the command.</source>
         <message>
             <source>Takes about 10 minutes. Keep the computer plugged in; you can keep using this trial while it installs.</source>
             <translation>சுமார் 10 நிமிடங்கள் ஆகும். கணினியை மின் இணைப்பிலேயே வைத்திருக்கவும்; நிறுவும்போது இந்தச் சோதனைப் பதிப்பைத் தொடர்ந்து பயன்படுத்தலாம்.</translation>
+        </message>
+        <message>
+            <source>Steam</source>
+            <translation>Steam</translation>
+        </message>
+        <message>
+            <source>Heroic</source>
+            <translation>Heroic</translation>
+        </message>
+        <message>
+            <source>Anti-cheat</source>
+            <translation>ஆன்டி-சீட்</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows நிரல்கள்</translation>
+        </message>
+        <message>
+            <source>%1 and Music, Videos, PDF and Capture, without the office apps</source>
+            <translation>%1 மற்றும் இசை, வீடியோக்கள், PDF, பிடிப்பு, அலுவலகப் பயன்பாடுகள் இல்லாமல்</translation>
+        </message>
+        <message>
+            <source>%1 and %2 of the 5 office apps</source>
+            <translation>%1 மற்றும் 5 அலுவலகப் பயன்பாடுகளில் %2</translation>
+        </message>
+        <message>
+            <source>%1 and all the Wild OS apps</source>
+            <translation>%1 மற்றும் அனைத்து Wild OS பயன்பாடுகளும்</translation>
+        </message>
+        <message>
+            <source>Comes with</source>
+            <translation>உடன் வருபவை</translation>
+        </message>
+        <message>
+            <source>Runs</source>
+            <translation>இயங்கும் விதம்</translation>
+        </message>
+        <message>
+            <source>Light on memory</source>
+            <translation>குறைந்த நினைவகப் பயன்பாடு</translation>
+        </message>
+        <message>
+            <source>Full experience</source>
+            <translation>முழு அனுபவம்</translation>
+        </message>
+        <message>
+            <source>After you sign in</source>
+            <translation>உள்நுழைந்த பிறகு</translation>
+        </message>
+        <message>
+            <source>%1, set up in the background</source>
+            <translation>%1, பின்னணியில் அமைக்கப்படும்</translation>
+        </message>
+        <message>
+            <source>Nothing more to set up</source>
+            <translation>மேலும் அமைக்க எதுவும் இல்லை</translation>
         </message>
     </context>
     <context>

@@ -521,6 +521,26 @@
             <source>Continue</source>
             <translation>Nadaljuj</translation>
         </message>
+        <message>
+            <source>Taskbar style</source>
+            <translation>Slog opravilne vrstice</translation>
+        </message>
+        <message>
+            <source>Docked</source>
+            <translation>Zasidrano</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen, like Windows</source>
+            <translation>Ob robu zaslona, kot v sistemu Windows</translation>
+        </message>
+        <message>
+            <source>Floating</source>
+            <translation>Plavajoče</translation>
+        </message>
+        <message>
+            <source>Rounded panels just above the edge</source>
+            <translation>Zaobljene plošče tik nad robom</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

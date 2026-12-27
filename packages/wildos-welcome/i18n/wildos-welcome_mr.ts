@@ -521,6 +521,26 @@
             <source>Continue</source>
             <translation>पुढे जा</translation>
         </message>
+        <message>
+            <source>Taskbar style</source>
+            <translation>टास्कबार शैली</translation>
+        </message>
+        <message>
+            <source>Docked</source>
+            <translation>डॉक केलेले</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen, like Windows</source>
+            <translation>स्क्रीनच्या कडेला लागून, Windows प्रमाणे</translation>
+        </message>
+        <message>
+            <source>Floating</source>
+            <translation>फ्लोटिंग</translation>
+        </message>
+        <message>
+            <source>Rounded panels just above the edge</source>
+            <translation>कडेच्या थोडे वर गोलाकार पॅनेल</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

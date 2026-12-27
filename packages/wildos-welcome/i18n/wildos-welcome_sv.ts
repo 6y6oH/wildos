@@ -521,6 +521,26 @@
             <source>Continue</source>
             <translation>Fortsätt</translation>
         </message>
+        <message>
+            <source>Taskbar style</source>
+            <translation>Aktivitetsfältets stil</translation>
+        </message>
+        <message>
+            <source>Docked</source>
+            <translation>Förankrat</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen, like Windows</source>
+            <translation>Längs skärmens kant, som i Windows</translation>
+        </message>
+        <message>
+            <source>Floating</source>
+            <translation>Flytande</translation>
+        </message>
+        <message>
+            <source>Rounded panels just above the edge</source>
+            <translation>Rundade paneler strax ovanför kanten</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

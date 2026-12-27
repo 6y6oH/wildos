@@ -689,6 +689,62 @@ The installer will quit and all changes will be lost.</source>
             <source>Got it</source>
             <translation>知道了</translation>
         </message>
+        <message>
+            <source>Your setup</source>
+            <translation>您的設定</translation>
+        </message>
+        <message>
+            <source>A few questions about how you will use this PC. Each yes adds a screen with the details. Anything you skip can be set up later in Settings.</source>
+            <translation>回答幾個問題，說明您會如何使用這部電腦。每選一個「是」，就會多一個設定細節的畫面。略過的項目之後都可以在「設定」中設定。</translation>
+        </message>
+        <message>
+            <source>Turning on virtualisation</source>
+            <translation>開啟虛擬化</translation>
+        </message>
+        <message>
+            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
+            <translation>Windows 程式會在一套 Windows 中執行，這需要處理器的虛擬化功能。它是電腦韌體（也就是其他任何東西啟動之前出現的選單）中的一項設定。開啟它不會變更其他任何內容。</translation>
+        </message>
+        <message>
+            <source>What it is called</source>
+            <translation>它的名稱</translation>
+        </message>
+        <message>
+            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
+            <translation>Intel VT-x、Intel Virtualization Technology、AMD-V 或 SVM Mode。通常位於 Advanced、CPU Configuration 或 Security 底下。</translation>
+        </message>
+        <message>
+            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
+            <translation>重新啟動電腦。開機時，請按畫面上顯示的 Setup 或 BIOS 按鍵，通常是 F2、Delete、F10 或 Esc。</translation>
+        </message>
+        <message>
+            <source>Find the virtualisation setting and set it to Enabled.</source>
+            <translation>找到虛擬化設定，並設為 Enabled（啟用）。</translation>
+        </message>
+        <message>
+            <source>Save and exit, usually with F10, and start this installer again.</source>
+            <translation>儲存並離開（通常按 F10），然後再次啟動這個安裝程式。</translation>
+        </message>
+        <message>
+            <source>Starting the installer in UEFI mode</source>
+            <translation>以 UEFI 模式啟動安裝程式</translation>
+        </message>
+        <message>
+            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
+            <translation>這個安裝程式是以舊方式（傳統 BIOS 模式）啟動的。Wild OS 這樣也能正常安裝，但有反作弊的遊戲需要電腦以新方式（UEFI）開機，並開啟 Secure Boot。</translation>
+        </message>
+        <message>
+            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
+            <translation>插著 USB 隨身碟重新啟動電腦。開機時，請按開機選單的按鍵，通常是 F12、F11、F8 或 Esc。</translation>
+        </message>
+        <message>
+            <source>Pick the USB stick's entry that starts with UEFI.</source>
+            <translation>選擇 USB 隨身碟中以 UEFI 開頭的項目。</translation>
+        </message>
+        <message>
+            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
+            <translation>如果沒有 UEFI 項目，請開啟韌體設定（通常按 F2 或 Delete），關閉 CSM 或 Legacy 支援，儲存後再試一次。</translation>
+        </message>
     </context>
     <context>
         <name>Installer</name>
@@ -998,6 +1054,26 @@ There was no output from the command.</source>
             <source>Close the installer</source>
             <translation>關閉安裝程式</translation>
         </message>
+        <message>
+            <source>Accept Microsoft's licence terms to set Windows up straight after install.</source>
+            <translation>若要在安裝後立即設定 Windows，請接受 Microsoft 的授權條款。</translation>
+        </message>
+        <message>
+            <source>Later, this is under Settings, Windows apps.</source>
+            <translation>之後可以在「設定」的「Windows 應用程式」中找到。</translation>
+        </message>
+        <message>
+            <source>Later, this is under Settings, Gaming.</source>
+            <translation>之後可以在「設定」的「遊戲」中找到。</translation>
+        </message>
+        <message>
+            <source>Later, these are in the Store, under Wild OS.</source>
+            <translation>之後可以在 Store 的「Wild OS」底下找到這些應用程式。</translation>
+        </message>
+        <message>
+            <source>Anything you skip can be set up later in Settings.</source>
+            <translation>略過的項目之後都可以在「設定」中設定。</translation>
+        </message>
     </context>
     <context>
         <name>calamares-sidebar</name>
@@ -1044,6 +1120,22 @@ There was no output from the command.</source>
         <message>
             <source>Close the installer</source>
             <translation>關閉安裝程式</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>您的設定</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows 程式</translation>
+        </message>
+        <message>
+            <source>Games</source>
+            <translation>遊戲</translation>
+        </message>
+        <message>
+            <source>Apps</source>
+            <translation>應用程式</translation>
         </message>
     </context>
     <context>
@@ -1550,6 +1642,309 @@ There was no output from the command.</source>
         </message>
     </context>
     <context>
+        <name>setup</name>
+        <message>
+            <source>Write</source>
+            <translation>Write</translation>
+        </message>
+        <message>
+            <source>Tables</source>
+            <translation>Tables</translation>
+        </message>
+        <message>
+            <source>Slides</source>
+            <translation>Slides</translation>
+        </message>
+        <message>
+            <source>Mail and Calendar</source>
+            <translation>郵件和行事曆</translation>
+        </message>
+        <message>
+            <source>Notes</source>
+            <translation>筆記</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>您的設定</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows 程式</translation>
+        </message>
+        <message>
+            <source>Games</source>
+            <translation>遊戲</translation>
+        </message>
+        <message>
+            <source>Apps</source>
+            <translation>應用程式</translation>
+        </message>
+        <message>
+            <source>A few questions. Any answer can be changed later in Settings.</source>
+            <translation>幾個簡單的問題。所有答案之後都可以在「設定」中變更。</translation>
+        </message>
+        <message>
+            <source>A real copy of Windows runs out of sight. Its programs appear in Start like any other app.</source>
+            <translation>一套真正的 Windows 會在看不見的地方執行。其中的程式會像其他應用程式一樣出現在「開始」功能表。</translation>
+        </message>
+        <message>
+            <source>Pick where your games come from. Wild OS installs those and turns on what they need.</source>
+            <translation>選擇您的遊戲來源。Wild OS 會安裝對應的應用程式，並開啟它們需要的功能。</translation>
+        </message>
+        <message>
+            <source>Untick anything you don't want. It all stays in the Store.</source>
+            <translation>取消勾選不想要的項目。這些應用程式都會留在 Store，隨時可以取得。</translation>
+        </message>
+        <message>
+            <source>Do you want to run Windows programs?</source>
+            <translation>要執行 Windows 程式嗎？</translation>
+        </message>
+        <message>
+            <source>Microsoft Office and other Windows programs open beside your other apps, using a real copy of Windows kept in the background.</source>
+            <translation>Microsoft Office 和其他 Windows 程式會與您的其他應用程式並排開啟，由背景中一套真正的 Windows 來執行。</translation>
+        </message>
+        <message>
+            <source>This PC has %1 GB of memory and this needs 8 GB, so it can't be turned on here.</source>
+            <translation>這部電腦有 %1 GB 記憶體，而這項功能需要 8 GB，因此無法在這裡開啟。</translation>
+        </message>
+        <message>
+            <source>Takes about 45 GB of disk, 8 GB of memory and a Windows 11 Pro licence.</source>
+            <translation>需要約 45 GB 磁碟空間、8 GB 記憶體和 Windows 11 Pro 授權。</translation>
+        </message>
+        <message>
+            <source>Do you want to play games?</source>
+            <translation>要玩遊戲嗎？</translation>
+        </message>
+        <message>
+            <source>Sets this PC up for Steam. Most Windows games run here without Windows.</source>
+            <translation>為這部電腦設定好 Steam。大多數 Windows 遊戲不需要 Windows 就能在這裡執行。</translation>
+        </message>
+        <message>
+            <source>Takes a few minutes after install, plus disk space for the games.</source>
+            <translation>安裝後需要幾分鐘，另外還需要存放遊戲的磁碟空間。</translation>
+        </message>
+        <message>
+            <source>Do you want the Wild OS apps?</source>
+            <translation>要使用 Wild OS 應用程式嗎？</translation>
+        </message>
+        <message>
+            <source>Wild OS comes with its own office apps: Write for documents, Tables for spreadsheets and Slides for presentations, plus Mail, Calendar and Notes. Music, Videos, PDF and Capture come either way.</source>
+            <translation>Wild OS 內建自己的辦公應用程式：處理文件的 Write、處理試算表的 Tables、製作簡報的 Slides，還有郵件、行事曆和筆記。無論怎麼選，都會附上音樂、影片、PDF 和 Capture。</translation>
+        </message>
+        <message>
+            <source>Yes, all of them</source>
+            <translation>是，全部都要</translation>
+        </message>
+        <message>
+            <source>Let me choose</source>
+            <translation>讓我選擇</translation>
+        </message>
+        <message>
+            <source>No, keep it bare</source>
+            <translation>否，保持精簡</translation>
+        </message>
+        <message>
+            <source>Which browser do you want?</source>
+            <translation>您想使用哪個瀏覽器？</translation>
+        </message>
+        <message>
+            <source>Brave is built in and blocks adverts and trackers. Any other is installed when you first sign in and becomes your default.</source>
+            <translation>Brave 已內建，可封鎖廣告和追蹤器。其他瀏覽器會在您首次登入時安裝，並成為預設瀏覽器。</translation>
+        </message>
+        <message>
+            <source>How should Wild OS run?</source>
+            <translation>Wild OS 要如何執行？</translation>
+        </message>
+        <message>
+            <source>Full experience</source>
+            <translation>完整體驗</translation>
+        </message>
+        <message>
+            <source>Glass, animations and widgets, tuned for speed. Best with 8 GB of memory or more.</source>
+            <translation>玻璃效果、動畫和小工具，並針對速度調校。最適合記憶體 8 GB 以上的電腦。</translation>
+        </message>
+        <message>
+            <source>Light on memory</source>
+            <translation>節省記憶體</translation>
+        </message>
+        <message>
+            <source>Less running in the background, and memory compressed when idle. Best on older PCs.</source>
+            <translation>減少背景執行的項目，並壓縮閒置的記憶體。最適合較舊的電腦。</translation>
+        </message>
+        <message>
+            <source>Can this PC do it?</source>
+            <translation>這部電腦可以嗎？</translation>
+        </message>
+        <message>
+            <source>Memory</source>
+            <translation>記憶體</translation>
+        </message>
+        <message>
+            <source>%1 GB in this PC. It needs 8 GB.</source>
+            <translation>這部電腦有 %1 GB。需要 8 GB。</translation>
+        </message>
+        <message>
+            <source>Virtualisation</source>
+            <translation>虛擬化</translation>
+        </message>
+        <message>
+            <source>Switched on.</source>
+            <translation>已開啟。</translation>
+        </message>
+        <message>
+            <source>Switched off in this PC's firmware. It has to be on first, and takes a minute.</source>
+            <translation>已在這部電腦的韌體中關閉。必須先開啟它，只要一分鐘。</translation>
+        </message>
+        <message>
+            <source>Show me how</source>
+            <translation>顯示操作方式</translation>
+        </message>
+        <message>
+            <source>Windows licence</source>
+            <translation>Windows 授權</translation>
+        </message>
+        <message>
+            <source>This PC came with Windows 11 Pro, so its own licence is used. Nothing to buy.</source>
+            <translation>這部電腦出廠時已附 Windows 11 Pro，因此會使用它本身的授權。不需要另外購買。</translation>
+        </message>
+        <message>
+            <source>This PC came with Windows Home. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>這部電腦出廠時附的是 Windows Home。設定過程中會要求您輸入 Windows 11 Pro 金鑰。</translation>
+        </message>
+        <message>
+            <source>This PC came with a Windows licence, so it is used. If it is for Windows Home, you will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>這部電腦出廠時已附 Windows 授權，因此會使用該授權。如果是 Windows Home的授權，設定過程中會要求您輸入 Windows 11 Pro 金鑰。</translation>
+        </message>
+        <message>
+            <source>No Windows licence was found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>在這部電腦上找不到 Windows 授權。設定過程中會要求您輸入 Windows 11 Pro 金鑰。</translation>
+        </message>
+        <message>
+            <source>Disk space</source>
+            <translation>磁碟空間</translation>
+        </message>
+        <message>
+            <source>About 45 GB, so give Wild OS at least 85 GB when you choose where to install.</source>
+            <translation>約 45 GB，因此選擇安裝位置時，請至少分配 85 GB 給 Wild OS。</translation>
+        </message>
+        <message>
+            <source>Your choices</source>
+            <translation>您的選擇</translation>
+        </message>
+        <message>
+            <source>Memory Windows may use</source>
+            <translation>Windows 可使用的記憶體</translation>
+        </message>
+        <message>
+            <source>Only while a Windows program is open</source>
+            <translation>只在 Windows 程式開啟時使用</translation>
+        </message>
+        <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>When to set it up</source>
+            <translation>設定時間</translation>
+        </message>
+        <message>
+            <source>About 35 minutes in the background. You can use the PC meanwhile</source>
+            <translation>在背景進行，約需 35 分鐘。這段期間您可以使用電腦</translation>
+        </message>
+        <message>
+            <source>Straight after install</source>
+            <translation>安裝後立即設定</translation>
+        </message>
+        <message>
+            <source>I'll start it later</source>
+            <translation>我之後再啟動</translation>
+        </message>
+        <message>
+            <source>I accept Microsoft's licence terms for Windows 11</source>
+            <translation>我接受 Microsoft 對 Windows 11 的授權條款</translation>
+        </message>
+        <message>
+            <source>I accept Microsoft's licence terms for %1</source>
+            <translation>我接受 Microsoft 對 %1 的授權條款</translation>
+        </message>
+        <message>
+            <source>Where do you get your games?</source>
+            <translation>您從哪裡取得遊戲？</translation>
+        </message>
+        <message>
+            <source>Steam</source>
+            <translation>Steam</translation>
+        </message>
+        <message>
+            <source>The biggest store. Most Windows games on it run here as they are.</source>
+            <translation>最大的遊戲商店。其中大多數 Windows 遊戲在這裡都能直接執行。</translation>
+        </message>
+        <message>
+            <source>Epic Games and GOG</source>
+            <translation>Epic Games 和 GOG</translation>
+        </message>
+        <message>
+            <source>Both in one place, through the Heroic app.</source>
+            <translation>透過 Heroic 應用程式，在同一個地方使用兩者。</translation>
+        </message>
+        <message>
+            <source>Do you play online games with anti-cheat?</source>
+            <translation>您會玩有反作弊的線上遊戲嗎？</translation>
+        </message>
+        <message>
+            <source>Some multiplayer games only start on a PC that can prove it hasn't been tampered with. Saying yes gets this PC ready for them.</source>
+            <translation>有些多人遊戲只能在可證明未遭竄改的電腦上啟動。選擇「是」會讓這部電腦為這些遊戲做好準備。</translation>
+        </message>
+        <message>
+            <source>Started the modern way</source>
+            <translation>以新方式啟動</translation>
+        </message>
+        <message>
+            <source>Started the old way</source>
+            <translation>以舊方式啟動</translation>
+        </message>
+        <message>
+            <source>This installer was started in UEFI mode.</source>
+            <translation>這個安裝程式是以 UEFI 模式啟動的。</translation>
+        </message>
+        <message>
+            <source>This installer was started in legacy mode, where anti-cheat can never work. Restart it in UEFI mode first.</source>
+            <translation>這個安裝程式是以傳統模式啟動的，反作弊在此模式下無法運作。請先以 UEFI 模式重新啟動它。</translation>
+        </message>
+        <message>
+            <source>Secure Boot</source>
+            <translation>安全開機</translation>
+        </message>
+        <message>
+            <source>Switched off. Wild OS walks you through turning it on after the install.</source>
+            <translation>已關閉。安裝後，Wild OS 會逐步引導您開啟它。</translation>
+        </message>
+        <message>
+            <source>Security chip</source>
+            <translation>安全性晶片</translation>
+        </message>
+        <message>
+            <source>This PC has a TPM 2.0 chip.</source>
+            <translation>這部電腦有 TPM 2.0 晶片。</translation>
+        </message>
+        <message>
+            <source>These games need a TPM 2.0 chip and this PC doesn't have one.</source>
+            <translation>這些遊戲需要 TPM 2.0 晶片，而這部電腦沒有。</translation>
+        </message>
+        <message>
+            <source>Turned on for you: 32-bit support, which Steam and many games need.</source>
+            <translation>已為您開啟：32 位元支援，Steam 和許多遊戲都需要它。</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>否</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>是</translation>
+        </message>
+    </context>
+    <context>
         <name>show</name>
         <message>
             <source>Prepare disk</source>
@@ -1822,6 +2217,62 @@ There was no output from the command.</source>
         <message>
             <source>Takes about 10 minutes. Keep the computer plugged in; you can keep using this trial while it installs.</source>
             <translation>大約需要 10 分鐘。請讓電腦保持接上電源；安裝期間您可以繼續使用這個試用環境。</translation>
+        </message>
+        <message>
+            <source>Steam</source>
+            <translation>Steam</translation>
+        </message>
+        <message>
+            <source>Heroic</source>
+            <translation>Heroic</translation>
+        </message>
+        <message>
+            <source>Anti-cheat</source>
+            <translation>反作弊</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows 程式</translation>
+        </message>
+        <message>
+            <source>%1 and Music, Videos, PDF and Capture, without the office apps</source>
+            <translation>%1 以及音樂、影片、PDF 和 Capture，不含辦公應用程式</translation>
+        </message>
+        <message>
+            <source>%1 and %2 of the 5 office apps</source>
+            <translation>%1 以及 5 個辦公應用程式中的 %2 個</translation>
+        </message>
+        <message>
+            <source>%1 and all the Wild OS apps</source>
+            <translation>%1 以及所有 Wild OS 應用程式</translation>
+        </message>
+        <message>
+            <source>Comes with</source>
+            <translation>隨附項目</translation>
+        </message>
+        <message>
+            <source>Runs</source>
+            <translation>執行方式</translation>
+        </message>
+        <message>
+            <source>Light on memory</source>
+            <translation>節省記憶體</translation>
+        </message>
+        <message>
+            <source>Full experience</source>
+            <translation>完整體驗</translation>
+        </message>
+        <message>
+            <source>After you sign in</source>
+            <translation>登入之後</translation>
+        </message>
+        <message>
+            <source>%1, set up in the background</source>
+            <translation>%1，在背景設定</translation>
+        </message>
+        <message>
+            <source>Nothing more to set up</source>
+            <translation>沒有其他需要設定的項目</translation>
         </message>
     </context>
     <context>

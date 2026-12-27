@@ -521,6 +521,26 @@
             <source>Continue</source>
             <translation>Continuare</translation>
         </message>
+        <message>
+            <source>Taskbar style</source>
+            <translation>Stil bară de activități</translation>
+        </message>
+        <message>
+            <source>Docked</source>
+            <translation>Ancorată</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen, like Windows</source>
+            <translation>De-a lungul marginii ecranului, ca în Windows</translation>
+        </message>
+        <message>
+            <source>Floating</source>
+            <translation>Plutitoare</translation>
+        </message>
+        <message>
+            <source>Rounded panels just above the edge</source>
+            <translation>Panouri rotunjite chiar deasupra marginii</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

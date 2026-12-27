@@ -521,6 +521,26 @@
             <source>Continue</source>
             <translation>Magpatuloy</translation>
         </message>
+        <message>
+            <source>Taskbar style</source>
+            <translation>Estilo ng taskbar</translation>
+        </message>
+        <message>
+            <source>Docked</source>
+            <translation>Naka-dock</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen, like Windows</source>
+            <translation>Sa gilid ng screen, gaya ng Windows</translation>
+        </message>
+        <message>
+            <source>Floating</source>
+            <translation>Lumulutang</translation>
+        </message>
+        <message>
+            <source>Rounded panels just above the edge</source>
+            <translation>Mga bilugang panel na bahagyang nakaangat sa gilid ng screen</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

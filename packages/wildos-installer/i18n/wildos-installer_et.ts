@@ -690,6 +690,62 @@ The installer will quit and all changes will be lost.</source>
             <source>Got it</source>
             <translation>Selge</translation>
         </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Sinu seadistus</translation>
+        </message>
+        <message>
+            <source>A few questions about how you will use this PC. Each yes adds a screen with the details. Anything you skip can be set up later in Settings.</source>
+            <translation>Mõned küsimused selle kohta, kuidas sa seda arvutit kasutad. Iga jah lisab lehe üksikasjadega. Kõike, mille vahele jätad, saad hiljem Sätetes seadistada.</translation>
+        </message>
+        <message>
+            <source>Turning on virtualisation</source>
+            <translation>Virtualiseerimise sisselülitamine</translation>
+        </message>
+        <message>
+            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
+            <translation>Windowsi programmid töötavad Windowsi koopias, mis vajab protsessori virtualiseerimist. See on säte arvuti püsivaras ehk menüüs, mida arvuti näitab enne, kui midagi käivitub. Selle sisselülitamine ei muuda midagi muud.</translation>
+        </message>
+        <message>
+            <source>What it is called</source>
+            <translation>Kuidas seda nimetatakse</translation>
+        </message>
+        <message>
+            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
+            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V või SVM Mode. Tavaliselt leiad selle jaotisest Advanced, CPU Configuration või Security.</translation>
+        </message>
+        <message>
+            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
+            <translation>Taaskäivita arvuti. Vajuta käivitumise ajal klahvi, mida arvuti näitab Setupi või BIOS-i jaoks, sageli F2, Delete, F10 või Esc.</translation>
+        </message>
+        <message>
+            <source>Find the virtualisation setting and set it to Enabled.</source>
+            <translation>Leia virtualiseerimise säte ja määra selle väärtuseks Enabled.</translation>
+        </message>
+        <message>
+            <source>Save and exit, usually with F10, and start this installer again.</source>
+            <translation>Salvesta ja välju, tavaliselt klahviga F10, ning käivita see installiprogramm uuesti.</translation>
+        </message>
+        <message>
+            <source>Starting the installer in UEFI mode</source>
+            <translation>Installiprogrammi käivitamine UEFI-režiimis</translation>
+        </message>
+        <message>
+            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
+            <translation>See installiprogramm käivitati vanal viisil, vanas BIOS-režiimis (legacy). Wild OS-i saab nii küll installida, kuid petutõrjega mängud vajavad arvutit, mis on käivitatud tänapäevasel viisil ehk UEFI-režiimis koos Secure Bootiga.</translation>
+        </message>
+        <message>
+            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
+            <translation>Taaskäivita arvuti nii, et USB-mälupulk on sees. Vajuta käivitumise ajal alglaadimismenüü klahvi, sageli F12, F11, F8 või Esc.</translation>
+        </message>
+        <message>
+            <source>Pick the USB stick's entry that starts with UEFI.</source>
+            <translation>Vali USB-mälupulga kirje, mille alguses on UEFI.</translation>
+        </message>
+        <message>
+            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
+            <translation>Kui UEFI kirjet pole, ava püsivara sätted (sageli F2 või Delete), lülita CSM või Legacy Support välja, salvesta ja proovi uuesti.</translation>
+        </message>
     </context>
     <context>
         <name>Installer</name>
@@ -999,6 +1055,26 @@ Käsul polnud väljundit.</translation>
             <source>Close the installer</source>
             <translation>Sule installer</translation>
         </message>
+        <message>
+            <source>Accept Microsoft's licence terms to set Windows up straight after install.</source>
+            <translation>Windowsi seadistamiseks kohe pärast installimist nõustu Microsofti litsentsitingimustega.</translation>
+        </message>
+        <message>
+            <source>Later, this is under Settings, Windows apps.</source>
+            <translation>Hiljem leiad selle Sätetest jaotisest Windowsi rakendused.</translation>
+        </message>
+        <message>
+            <source>Later, this is under Settings, Gaming.</source>
+            <translation>Hiljem leiad selle Sätetest jaotisest Mängud.</translation>
+        </message>
+        <message>
+            <source>Later, these are in the Store, under Wild OS.</source>
+            <translation>Hiljem leiad need Store'ist jaotisest Wild OS.</translation>
+        </message>
+        <message>
+            <source>Anything you skip can be set up later in Settings.</source>
+            <translation>Kõike, mille vahele jätad, saad hiljem Sätetes seadistada.</translation>
+        </message>
     </context>
     <context>
         <name>calamares-sidebar</name>
@@ -1045,6 +1121,22 @@ Käsul polnud väljundit.</translation>
         <message>
             <source>Close the installer</source>
             <translation>Sule installer</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Sinu seadistus</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windowsi programmid</translation>
+        </message>
+        <message>
+            <source>Games</source>
+            <translation>Mängud</translation>
+        </message>
+        <message>
+            <source>Apps</source>
+            <translation>Rakendused</translation>
         </message>
     </context>
     <context>
@@ -1551,6 +1643,309 @@ Käsul polnud väljundit.</translation>
         </message>
     </context>
     <context>
+        <name>setup</name>
+        <message>
+            <source>Write</source>
+            <translation>Write</translation>
+        </message>
+        <message>
+            <source>Tables</source>
+            <translation>Tables</translation>
+        </message>
+        <message>
+            <source>Slides</source>
+            <translation>Slides</translation>
+        </message>
+        <message>
+            <source>Mail and Calendar</source>
+            <translation>Meil ja Kalender</translation>
+        </message>
+        <message>
+            <source>Notes</source>
+            <translation>Märkmed</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Sinu seadistus</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windowsi programmid</translation>
+        </message>
+        <message>
+            <source>Games</source>
+            <translation>Mängud</translation>
+        </message>
+        <message>
+            <source>Apps</source>
+            <translation>Rakendused</translation>
+        </message>
+        <message>
+            <source>A few questions. Any answer can be changed later in Settings.</source>
+            <translation>Mõned küsimused. Iga vastust saad hiljem Sätetes muuta.</translation>
+        </message>
+        <message>
+            <source>A real copy of Windows runs out of sight. Its programs appear in Start like any other app.</source>
+            <translation>Päris Windowsi koopia töötab silma alt ära. Selle programmid on menüüs Start nagu kõik teised rakendused.</translation>
+        </message>
+        <message>
+            <source>Pick where your games come from. Wild OS installs those and turns on what they need.</source>
+            <translation>Vali, kust su mängud pärinevad. Wild OS installib valitu ja lülitab sisse kõik vajaliku.</translation>
+        </message>
+        <message>
+            <source>Untick anything you don't want. It all stays in the Store.</source>
+            <translation>Eemalda märge kõigelt, mida sa ei soovi. Kõik jääb Store'is saadavale.</translation>
+        </message>
+        <message>
+            <source>Do you want to run Windows programs?</source>
+            <translation>Kas soovid kasutada Windowsi programme?</translation>
+        </message>
+        <message>
+            <source>Microsoft Office and other Windows programs open beside your other apps, using a real copy of Windows kept in the background.</source>
+            <translation>Microsoft Office ja teised Windowsi programmid avanevad sinu muude rakenduste kõrval, kasutades taustal töötavat päris Windowsi koopiat.</translation>
+        </message>
+        <message>
+            <source>This PC has %1 GB of memory and this needs 8 GB, so it can't be turned on here.</source>
+            <translation>Selles arvutis on %1 GB mälu, kuid vaja on 8 GB, seega ei saa seda siin sisse lülitada.</translation>
+        </message>
+        <message>
+            <source>Takes about 45 GB of disk, 8 GB of memory and a Windows 11 Pro licence.</source>
+            <translation>Vajab umbes 45 GB kettaruumi, 8 GB mälu ja Windows 11 Pro litsentsi.</translation>
+        </message>
+        <message>
+            <source>Do you want to play games?</source>
+            <translation>Kas soovid mänge mängida?</translation>
+        </message>
+        <message>
+            <source>Sets this PC up for Steam. Most Windows games run here without Windows.</source>
+            <translation>Seab selle arvuti Steami jaoks valmis. Enamik Windowsi mänge töötab siin ilma Windowsita.</translation>
+        </message>
+        <message>
+            <source>Takes a few minutes after install, plus disk space for the games.</source>
+            <translation>Võtab pärast installimist mõne minuti, lisaks vajavad mängud kettaruumi.</translation>
+        </message>
+        <message>
+            <source>Do you want the Wild OS apps?</source>
+            <translation>Kas soovid Wild OS-i rakendusi?</translation>
+        </message>
+        <message>
+            <source>Wild OS comes with its own office apps: Write for documents, Tables for spreadsheets and Slides for presentations, plus Mail, Calendar and Notes. Music, Videos, PDF and Capture come either way.</source>
+            <translation>Wild OS-il on oma kontorirakendused: Write dokumentide, Tables arvutustabelite ja Slides esitluste jaoks ning lisaks Meil, Kalender ja Märkmed. Muusika, Videod, PDF ja Hõive on igal juhul kaasas.</translation>
+        </message>
+        <message>
+            <source>Yes, all of them</source>
+            <translation>Jah, kõiki</translation>
+        </message>
+        <message>
+            <source>Let me choose</source>
+            <translation>Valin ise</translation>
+        </message>
+        <message>
+            <source>No, keep it bare</source>
+            <translation>Ei, ainult hädavajalik</translation>
+        </message>
+        <message>
+            <source>Which browser do you want?</source>
+            <translation>Millist brauserit soovid?</translation>
+        </message>
+        <message>
+            <source>Brave is built in and blocks adverts and trackers. Any other is installed when you first sign in and becomes your default.</source>
+            <translation>Brave on sisse ehitatud ning blokeerib reklaamid ja jälgijad. Mõni muu brauser installitakse siis, kui esimest korda sisse logid, ja sellest saab sinu vaikebrauser.</translation>
+        </message>
+        <message>
+            <source>How should Wild OS run?</source>
+            <translation>Kuidas peaks Wild OS töötama?</translation>
+        </message>
+        <message>
+            <source>Full experience</source>
+            <translation>Täielik kogemus</translation>
+        </message>
+        <message>
+            <source>Glass, animations and widgets, tuned for speed. Best with 8 GB of memory or more.</source>
+            <translation>Klaasefekt, animatsioonid ja vidinad, häälestatud kiireks. Parim vähemalt 8 GB mäluga.</translation>
+        </message>
+        <message>
+            <source>Light on memory</source>
+            <translation>Mälu säästev</translation>
+        </message>
+        <message>
+            <source>Less running in the background, and memory compressed when idle. Best on older PCs.</source>
+            <translation>Taustal töötab vähem ja jõudeolev mälu tihendatakse. Parim vanematele arvutitele.</translation>
+        </message>
+        <message>
+            <source>Can this PC do it?</source>
+            <translation>Kas see arvuti saab hakkama?</translation>
+        </message>
+        <message>
+            <source>Memory</source>
+            <translation>Mälu</translation>
+        </message>
+        <message>
+            <source>%1 GB in this PC. It needs 8 GB.</source>
+            <translation>Selles arvutis on %1 GB. Vaja on 8 GB.</translation>
+        </message>
+        <message>
+            <source>Virtualisation</source>
+            <translation>Virtualiseerimine</translation>
+        </message>
+        <message>
+            <source>Switched on.</source>
+            <translation>Sisse lülitatud.</translation>
+        </message>
+        <message>
+            <source>Switched off in this PC's firmware. It has to be on first, and takes a minute.</source>
+            <translation>Selle arvuti püsivaras välja lülitatud. See tuleb enne sisse lülitada ja selleks kulub vaid hetk.</translation>
+        </message>
+        <message>
+            <source>Show me how</source>
+            <translation>Näita, kuidas</translation>
+        </message>
+        <message>
+            <source>Windows licence</source>
+            <translation>Windowsi litsents</translation>
+        </message>
+        <message>
+            <source>This PC came with Windows 11 Pro, so its own licence is used. Nothing to buy.</source>
+            <translation>Selle arvutiga tuli kaasa Windows 11 Pro, seega kasutatakse arvuti enda litsentsi. Midagi pole vaja osta.</translation>
+        </message>
+        <message>
+            <source>This PC came with Windows Home. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>Selle arvutiga tuli kaasa Windows Home. Seadistamise ajal küsitakse sinult Windows 11 Pro tootevõtit.</translation>
+        </message>
+        <message>
+            <source>This PC came with a Windows licence, so it is used. If it is for Windows Home, you will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>Selle arvutiga tuli kaasa Windowsi litsents, seega kasutatakse seda. Kui see on Windows Home'i jaoks, küsitakse sinult seadistamise ajal Windows 11 Pro tootevõtit.</translation>
+        </message>
+        <message>
+            <source>No Windows licence was found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>Sellest arvutist ei leitud Windowsi litsentsi. Seadistamise ajal küsitakse sinult Windows 11 Pro tootevõtit.</translation>
+        </message>
+        <message>
+            <source>Disk space</source>
+            <translation>Kettaruum</translation>
+        </message>
+        <message>
+            <source>About 45 GB, so give Wild OS at least 85 GB when you choose where to install.</source>
+            <translation>Umbes 45 GB, seega anna Wild OS-ile installikoha valimisel vähemalt 85 GB.</translation>
+        </message>
+        <message>
+            <source>Your choices</source>
+            <translation>Sinu valikud</translation>
+        </message>
+        <message>
+            <source>Memory Windows may use</source>
+            <translation>Mälu, mida Windows võib kasutada</translation>
+        </message>
+        <message>
+            <source>Only while a Windows program is open</source>
+            <translation>Ainult siis, kui mõni Windowsi programm on avatud</translation>
+        </message>
+        <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>When to set it up</source>
+            <translation>Millal seadistada</translation>
+        </message>
+        <message>
+            <source>About 35 minutes in the background. You can use the PC meanwhile</source>
+            <translation>Umbes 35 minutit taustal. Saad arvutit samal ajal kasutada</translation>
+        </message>
+        <message>
+            <source>Straight after install</source>
+            <translation>Kohe pärast installimist</translation>
+        </message>
+        <message>
+            <source>I'll start it later</source>
+            <translation>Alustan seda hiljem ise</translation>
+        </message>
+        <message>
+            <source>I accept Microsoft's licence terms for Windows 11</source>
+            <translation>Nõustun Microsofti litsentsitingimustega Windows 11 kohta</translation>
+        </message>
+        <message>
+            <source>I accept Microsoft's licence terms for %1</source>
+            <translation>Nõustun Microsofti litsentsitingimustega: %1</translation>
+        </message>
+        <message>
+            <source>Where do you get your games?</source>
+            <translation>Kust sa oma mängud hangid?</translation>
+        </message>
+        <message>
+            <source>Steam</source>
+            <translation>Steam</translation>
+        </message>
+        <message>
+            <source>The biggest store. Most Windows games on it run here as they are.</source>
+            <translation>Suurim pood. Enamik sealseid Windowsi mänge töötab siin muutmata kujul.</translation>
+        </message>
+        <message>
+            <source>Epic Games and GOG</source>
+            <translation>Epic Games ja GOG</translation>
+        </message>
+        <message>
+            <source>Both in one place, through the Heroic app.</source>
+            <translation>Mõlemad ühes kohas, rakenduse Heroic kaudu.</translation>
+        </message>
+        <message>
+            <source>Do you play online games with anti-cheat?</source>
+            <translation>Kas mängid petutõrjega võrgumänge?</translation>
+        </message>
+        <message>
+            <source>Some multiplayer games only start on a PC that can prove it hasn't been tampered with. Saying yes gets this PC ready for them.</source>
+            <translation>Mõned mitmikmängud käivituvad ainult arvutis, mis suudab tõendada, et seda pole manipuleeritud. Kui vastad jah, seatakse see arvuti nende jaoks valmis.</translation>
+        </message>
+        <message>
+            <source>Started the modern way</source>
+            <translation>Käivitatud tänapäevasel viisil</translation>
+        </message>
+        <message>
+            <source>Started the old way</source>
+            <translation>Käivitatud vanal viisil</translation>
+        </message>
+        <message>
+            <source>This installer was started in UEFI mode.</source>
+            <translation>See installiprogramm käivitati UEFI-režiimis.</translation>
+        </message>
+        <message>
+            <source>This installer was started in legacy mode, where anti-cheat can never work. Restart it in UEFI mode first.</source>
+            <translation>See installiprogramm käivitati vanas režiimis (legacy), kus petutõrje ei saa kunagi töötada. Taaskäivita see esmalt UEFI-režiimis.</translation>
+        </message>
+        <message>
+            <source>Secure Boot</source>
+            <translation>Secure Boot</translation>
+        </message>
+        <message>
+            <source>Switched off. Wild OS walks you through turning it on after the install.</source>
+            <translation>Välja lülitatud. Wild OS juhendab sind pärast installimist selle sisselülitamisel.</translation>
+        </message>
+        <message>
+            <source>Security chip</source>
+            <translation>Turvakiip</translation>
+        </message>
+        <message>
+            <source>This PC has a TPM 2.0 chip.</source>
+            <translation>Sellel arvutil on TPM 2.0 kiip.</translation>
+        </message>
+        <message>
+            <source>These games need a TPM 2.0 chip and this PC doesn't have one.</source>
+            <translation>Need mängud vajavad TPM 2.0 kiipi, kuid sellel arvutil seda pole.</translation>
+        </message>
+        <message>
+            <source>Turned on for you: 32-bit support, which Steam and many games need.</source>
+            <translation>Sinu eest sisse lülitatud: 32-bitine tugi, mida Steam ja paljud mängud vajavad.</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Ei</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Jah</translation>
+        </message>
+    </context>
+    <context>
         <name>show</name>
         <message>
             <source>Prepare disk</source>
@@ -1825,6 +2220,62 @@ Käsul polnud väljundit.</translation>
         <message>
             <source>Takes about 10 minutes. Keep the computer plugged in; you can keep using this trial while it installs.</source>
             <translation>Võtab umbes 10 minutit. Hoia arvuti vooluvõrgus. Installimise ajal saad seda prooviversiooni edasi kasutada.</translation>
+        </message>
+        <message>
+            <source>Steam</source>
+            <translation>Steam</translation>
+        </message>
+        <message>
+            <source>Heroic</source>
+            <translation>Heroic</translation>
+        </message>
+        <message>
+            <source>Anti-cheat</source>
+            <translation>Petutõrje</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windowsi programmid</translation>
+        </message>
+        <message>
+            <source>%1 and Music, Videos, PDF and Capture, without the office apps</source>
+            <translation>%1 ning Muusika, Videod, PDF ja Hõive, ilma kontorirakendusteta</translation>
+        </message>
+        <message>
+            <source>%1 and %2 of the 5 office apps</source>
+            <translation>%1 ja %2 kontorirakendust 5-st</translation>
+        </message>
+        <message>
+            <source>%1 and all the Wild OS apps</source>
+            <translation>%1 ja kõik Wild OS-i rakendused</translation>
+        </message>
+        <message>
+            <source>Comes with</source>
+            <translation>Kaasas</translation>
+        </message>
+        <message>
+            <source>Runs</source>
+            <translation>Režiim</translation>
+        </message>
+        <message>
+            <source>Light on memory</source>
+            <translation>Mälu säästev</translation>
+        </message>
+        <message>
+            <source>Full experience</source>
+            <translation>Täielik kogemus</translation>
+        </message>
+        <message>
+            <source>After you sign in</source>
+            <translation>Pärast sisselogimist</translation>
+        </message>
+        <message>
+            <source>%1, set up in the background</source>
+            <translation>%1, seadistatakse taustal</translation>
+        </message>
+        <message>
+            <source>Nothing more to set up</source>
+            <translation>Rohkem pole midagi seadistada</translation>
         </message>
     </context>
     <context>

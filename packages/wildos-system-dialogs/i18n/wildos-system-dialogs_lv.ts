@@ -393,6 +393,113 @@
         </message>
     </context>
     <context>
+        <name>FirstSetupCard</name>
+        <message>
+            <source>Your setup is finished</source>
+            <translation>Iestatīšana ir pabeigta</translation>
+        </message>
+        <message>
+            <source>Finishing your setup</source>
+            <translation>Notiek iestatīšanas pabeigšana</translation>
+        </message>
+        <message>
+            <source>Browser</source>
+            <translation>Pārlūks</translation>
+        </message>
+        <message>
+            <source>Steam and 32-bit support</source>
+            <translation>Steam un 32 bitu atbalsts</translation>
+        </message>
+        <message>
+            <source>Heroic, for Epic Games and GOG</source>
+            <translation>Heroic, spēlēm no Epic Games un GOG</translation>
+        </message>
+        <message>
+            <source>Anti-cheat</source>
+            <translation>Anti-cheat</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows programmas</translation>
+        </message>
+        <message>
+            <source>Didn't finish</source>
+            <translation>Nepabeigts</translation>
+        </message>
+        <message>
+            <source>Needs one restart</source>
+            <translation>Vajadzīga restartēšana</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>Gatavs</translation>
+        </message>
+        <message>
+            <source>About %1 min</source>
+            <translation>Aptuveni %1 min</translation>
+        </message>
+        <message>
+            <source>Waiting</source>
+            <translation>Gaida</translation>
+        </message>
+        <message>
+            <source>Try again, or get it from the Store.</source>
+            <translation>Mēģiniet vēlreiz vai iegūstiet to no Store.</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Windows apps.</source>
+            <translation>Mēģiniet vēlreiz vai iestatiet to sadaļā Iestatījumi, Windows lietotnes.</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Gaming.</source>
+            <translation>Mēģiniet vēlreiz vai iestatiet to sadaļā Iestatījumi, Spēles.</translation>
+        </message>
+        <message>
+            <source>Set it up in Settings, Windows apps.</source>
+            <translation>Iestatiet to sadaļā Iestatījumi, Windows lietotnes.</translation>
+        </message>
+        <message>
+            <source>Some games also need Secure Boot, in Settings, Gaming.</source>
+            <translation>Dažām spēlēm vajadzīgs arī Secure Boot, kas atrodams sadaļā Iestatījumi, Spēles.</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Paslēpt</translation>
+        </message>
+        <message>
+            <source>Anti-cheat starts working after a restart. Open apps are asked to save first.</source>
+            <translation>Anti-cheat sāks darboties pēc restartēšanas. Atvērtajām lietotnēm vispirms tiks lūgts saglabāt darbu.</translation>
+        </message>
+        <message>
+            <source>Everything you chose when installing is ready.</source>
+            <translation>Viss, ko izvēlējāties instalēšanas laikā, ir gatavs.</translation>
+        </message>
+        <message>
+            <source>You can use the PC while this runs.</source>
+            <translation>Tikmēr varat lietot datoru.</translation>
+        </message>
+        <message>
+            <source>Waiting for the internet. You can use the PC while this runs.</source>
+            <translation>Gaida interneta savienojumu. Tikmēr varat lietot datoru.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Vēlāk</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Aizvērt</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Restartēt tagad</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Mēģināt vēlreiz</translation>
+        </message>
+    </context>
+    <context>
         <name>GameReadyCard</name>
         <message>
             <source>Restart to finish</source>

@@ -691,6 +691,62 @@ The installer will quit and all changes will be lost.</source>
             <source>Got it</source>
             <translation>Sapratu</translation>
         </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Iestatīšana</translation>
+        </message>
+        <message>
+            <source>A few questions about how you will use this PC. Each yes adds a screen with the details. Anything you skip can be set up later in Settings.</source>
+            <translation>Daži jautājumi par to, kā izmantosiet šo datoru. Katra atbilde “jā” pievieno lapu ar papildinformāciju. Visu, ko izlaidīsiet, varēsiet iestatīt vēlāk sadaļā Iestatījumi.</translation>
+        </message>
+        <message>
+            <source>Turning on virtualisation</source>
+            <translation>Virtualizācijas ieslēgšana</translation>
+        </message>
+        <message>
+            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
+            <translation>Windows programmas darbojas Windows kopijā, kurai vajadzīga procesora virtualizācija. Tas ir iestatījums datora programmaparatūrā, proti, izvēlnē, ko dators parāda, pirms kaut kas startē. Tā ieslēgšana neko citu nemaina.</translation>
+        </message>
+        <message>
+            <source>What it is called</source>
+            <translation>Kā to sauc</translation>
+        </message>
+        <message>
+            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
+            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V vai SVM Mode. Parasti tas atrodams sadaļā Advanced, CPU Configuration vai Security.</translation>
+        </message>
+        <message>
+            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
+            <translation>Restartējiet datoru. Kamēr tas startējas, nospiediet taustiņu, ko dators rāda pie Setup vai BIOS, bieži F2, Delete, F10 vai Esc.</translation>
+        </message>
+        <message>
+            <source>Find the virtualisation setting and set it to Enabled.</source>
+            <translation>Atrodiet virtualizācijas iestatījumu un iestatiet to uz Enabled.</translation>
+        </message>
+        <message>
+            <source>Save and exit, usually with F10, and start this installer again.</source>
+            <translation>Saglabājiet un izejiet, parasti ar F10, un vēlreiz startējiet šo instalēšanas programmu.</translation>
+        </message>
+        <message>
+            <source>Starting the installer in UEFI mode</source>
+            <translation>Instalēšanas programmas startēšana UEFI režīmā</translation>
+        </message>
+        <message>
+            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
+            <translation>Šī instalēšanas programma tika startēta vecajā veidā, mantotajā BIOS režīmā (legacy). Wild OS tā var instalēt bez problēmām, taču spēlēm ar anti-cheat vajadzīgs dators, kas startēts mūsdienīgajā veidā, proti, UEFI režīmā ar Secure Boot.</translation>
+        </message>
+        <message>
+            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
+            <translation>Restartējiet datoru ar pievienotu USB zibatmiņu. Kamēr tas startējas, nospiediet sāknēšanas izvēlnes taustiņu, bieži F12, F11, F8 vai Esc.</translation>
+        </message>
+        <message>
+            <source>Pick the USB stick's entry that starts with UEFI.</source>
+            <translation>Izvēlieties USB zibatmiņas ierakstu, kas sākas ar UEFI.</translation>
+        </message>
+        <message>
+            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
+            <translation>Ja UEFI ieraksta nav, atveriet programmaparatūras iestatījumus (bieži F2 vai Delete), izslēdziet CSM vai Legacy Support, saglabājiet un mēģiniet vēlreiz.</translation>
+        </message>
     </context>
     <context>
         <name>Installer</name>
@@ -1000,6 +1056,26 @@ Komanda neko neizvadīja.</translation>
             <source>Close the installer</source>
             <translation>Aizvērt instalētāju</translation>
         </message>
+        <message>
+            <source>Accept Microsoft's licence terms to set Windows up straight after install.</source>
+            <translation>Lai iestatītu Windows uzreiz pēc instalēšanas, piekrītiet Microsoft licences noteikumiem.</translation>
+        </message>
+        <message>
+            <source>Later, this is under Settings, Windows apps.</source>
+            <translation>Vēlāk tas būs atrodams sadaļā Iestatījumi, Windows lietotnes.</translation>
+        </message>
+        <message>
+            <source>Later, this is under Settings, Gaming.</source>
+            <translation>Vēlāk tas būs atrodams sadaļā Iestatījumi, Spēles.</translation>
+        </message>
+        <message>
+            <source>Later, these are in the Store, under Wild OS.</source>
+            <translation>Vēlāk tās būs atrodamas Store sadaļā Wild OS.</translation>
+        </message>
+        <message>
+            <source>Anything you skip can be set up later in Settings.</source>
+            <translation>Visu, ko izlaidīsiet, varēsiet iestatīt vēlāk sadaļā Iestatījumi.</translation>
+        </message>
     </context>
     <context>
         <name>calamares-sidebar</name>
@@ -1046,6 +1122,22 @@ Komanda neko neizvadīja.</translation>
         <message>
             <source>Close the installer</source>
             <translation>Aizvērt instalētāju</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Iestatīšana</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows programmas</translation>
+        </message>
+        <message>
+            <source>Games</source>
+            <translation>Spēles</translation>
+        </message>
+        <message>
+            <source>Apps</source>
+            <translation>Lietotnes</translation>
         </message>
     </context>
     <context>
@@ -1552,6 +1644,309 @@ Komanda neko neizvadīja.</translation>
         </message>
     </context>
     <context>
+        <name>setup</name>
+        <message>
+            <source>Write</source>
+            <translation>Write</translation>
+        </message>
+        <message>
+            <source>Tables</source>
+            <translation>Tables</translation>
+        </message>
+        <message>
+            <source>Slides</source>
+            <translation>Slides</translation>
+        </message>
+        <message>
+            <source>Mail and Calendar</source>
+            <translation>Pasts un Kalendārs</translation>
+        </message>
+        <message>
+            <source>Notes</source>
+            <translation>Piezīmes</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Iestatīšana</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows programmas</translation>
+        </message>
+        <message>
+            <source>Games</source>
+            <translation>Spēles</translation>
+        </message>
+        <message>
+            <source>Apps</source>
+            <translation>Lietotnes</translation>
+        </message>
+        <message>
+            <source>A few questions. Any answer can be changed later in Settings.</source>
+            <translation>Daži jautājumi. Jebkuru atbildi vēlāk varēsiet mainīt sadaļā Iestatījumi.</translation>
+        </message>
+        <message>
+            <source>A real copy of Windows runs out of sight. Its programs appear in Start like any other app.</source>
+            <translation>Īsta Windows kopija darbojas neredzami. Tās programmas ir redzamas izvēlnē Sākums tāpat kā jebkura cita lietotne.</translation>
+        </message>
+        <message>
+            <source>Pick where your games come from. Wild OS installs those and turns on what they need.</source>
+            <translation>Izvēlieties, no kurienes ir jūsu spēles. Wild OS instalēs izvēlēto un ieslēgs visu, kas tam vajadzīgs.</translation>
+        </message>
+        <message>
+            <source>Untick anything you don't want. It all stays in the Store.</source>
+            <translation>Noņemiet atzīmi visam, ko nevēlaties. Viss joprojām būs pieejams Store.</translation>
+        </message>
+        <message>
+            <source>Do you want to run Windows programs?</source>
+            <translation>Vai vēlaties lietot Windows programmas?</translation>
+        </message>
+        <message>
+            <source>Microsoft Office and other Windows programs open beside your other apps, using a real copy of Windows kept in the background.</source>
+            <translation>Microsoft Office un citas Windows programmas tiek atvērtas līdzās pārējām lietotnēm, izmantojot īstu Windows kopiju, kas darbojas fonā.</translation>
+        </message>
+        <message>
+            <source>This PC has %1 GB of memory and this needs 8 GB, so it can't be turned on here.</source>
+            <translation>Šajā datorā ir %1 GB atmiņas, bet vajadzīgi 8 GB, tāpēc šeit to nevar ieslēgt.</translation>
+        </message>
+        <message>
+            <source>Takes about 45 GB of disk, 8 GB of memory and a Windows 11 Pro licence.</source>
+            <translation>Vajadzīgi aptuveni 45 GB vietas diskā, 8 GB atmiņas un Windows 11 Pro licence.</translation>
+        </message>
+        <message>
+            <source>Do you want to play games?</source>
+            <translation>Vai vēlaties spēlēt spēles?</translation>
+        </message>
+        <message>
+            <source>Sets this PC up for Steam. Most Windows games run here without Windows.</source>
+            <translation>Sagatavo šo datoru darbam ar Steam. Lielākā daļa Windows spēļu šeit darbojas bez Windows.</translation>
+        </message>
+        <message>
+            <source>Takes a few minutes after install, plus disk space for the games.</source>
+            <translation>Pēc instalēšanas aizņem dažas minūtes, un spēlēm vajadzīga vieta diskā.</translation>
+        </message>
+        <message>
+            <source>Do you want the Wild OS apps?</source>
+            <translation>Vai vēlaties Wild OS lietotnes?</translation>
+        </message>
+        <message>
+            <source>Wild OS comes with its own office apps: Write for documents, Tables for spreadsheets and Slides for presentations, plus Mail, Calendar and Notes. Music, Videos, PDF and Capture come either way.</source>
+            <translation>Wild OS ir savas biroja lietotnes: Write dokumentiem, Tables izklājlapām un Slides prezentācijām, kā arī Pasts, Kalendārs un Piezīmes. Mūzika, Video, PDF un Tveršana ir iekļautas jebkurā gadījumā.</translation>
+        </message>
+        <message>
+            <source>Yes, all of them</source>
+            <translation>Jā, visas</translation>
+        </message>
+        <message>
+            <source>Let me choose</source>
+            <translation>Izvēlēšos pats</translation>
+        </message>
+        <message>
+            <source>No, keep it bare</source>
+            <translation>Nē, tikai pamata lietotnes</translation>
+        </message>
+        <message>
+            <source>Which browser do you want?</source>
+            <translation>Kuru pārlūku vēlaties?</translation>
+        </message>
+        <message>
+            <source>Brave is built in and blocks adverts and trackers. Any other is installed when you first sign in and becomes your default.</source>
+            <translation>Brave jau ir iebūvēts un bloķē reklāmas un izsekotājus. Cits pārlūks tiks instalēts, kad pirmo reizi pierakstīsieties, un kļūs par noklusējuma pārlūku.</translation>
+        </message>
+        <message>
+            <source>How should Wild OS run?</source>
+            <translation>Kā Wild OS jādarbojas?</translation>
+        </message>
+        <message>
+            <source>Full experience</source>
+            <translation>Pilna pieredze</translation>
+        </message>
+        <message>
+            <source>Glass, animations and widgets, tuned for speed. Best with 8 GB of memory or more.</source>
+            <translation>Stikla efekti, animācijas un logrīki, pielāgoti ātrumam. Vislabāk ar vismaz 8 GB atmiņas.</translation>
+        </message>
+        <message>
+            <source>Light on memory</source>
+            <translation>Taupa atmiņu</translation>
+        </message>
+        <message>
+            <source>Less running in the background, and memory compressed when idle. Best on older PCs.</source>
+            <translation>Fonā darbojas mazāk procesu, un neizmantotā atmiņa tiek saspiesta. Vislabāk vecākiem datoriem.</translation>
+        </message>
+        <message>
+            <source>Can this PC do it?</source>
+            <translation>Vai šis dators to spēj?</translation>
+        </message>
+        <message>
+            <source>Memory</source>
+            <translation>Atmiņa</translation>
+        </message>
+        <message>
+            <source>%1 GB in this PC. It needs 8 GB.</source>
+            <translation>Šajā datorā ir %1 GB. Vajadzīgi 8 GB.</translation>
+        </message>
+        <message>
+            <source>Virtualisation</source>
+            <translation>Virtualizācija</translation>
+        </message>
+        <message>
+            <source>Switched on.</source>
+            <translation>Ieslēgta.</translation>
+        </message>
+        <message>
+            <source>Switched off in this PC's firmware. It has to be on first, and takes a minute.</source>
+            <translation>Izslēgta šī datora programmaparatūrā. Vispirms tā jāieslēdz, un tas aizņem tikai minūti.</translation>
+        </message>
+        <message>
+            <source>Show me how</source>
+            <translation>Parādīt, kā</translation>
+        </message>
+        <message>
+            <source>Windows licence</source>
+            <translation>Windows licence</translation>
+        </message>
+        <message>
+            <source>This PC came with Windows 11 Pro, so its own licence is used. Nothing to buy.</source>
+            <translation>Šis dators tika piegādāts ar Windows 11 Pro, tāpēc tiek izmantota tā licence. Nekas nav jāpērk.</translation>
+        </message>
+        <message>
+            <source>This PC came with Windows Home. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>Šis dators tika piegādāts ar Windows Home. Iestatīšanas laikā jums tiks prasīta Windows 11 Pro produkta atslēga.</translation>
+        </message>
+        <message>
+            <source>This PC came with a Windows licence, so it is used. If it is for Windows Home, you will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>Šis dators tika piegādāts ar Windows licenci, tāpēc tā tiek izmantota. Ja tā ir paredzēta Windows Home, iestatīšanas laikā jums tiks prasīta Windows 11 Pro produkta atslēga.</translation>
+        </message>
+        <message>
+            <source>No Windows licence was found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>Šajā datorā netika atrasta Windows licence. Iestatīšanas laikā jums tiks prasīta Windows 11 Pro produkta atslēga.</translation>
+        </message>
+        <message>
+            <source>Disk space</source>
+            <translation>Vieta diskā</translation>
+        </message>
+        <message>
+            <source>About 45 GB, so give Wild OS at least 85 GB when you choose where to install.</source>
+            <translation>Aptuveni 45 GB, tāpēc, izvēloties instalēšanas vietu, atvēliet Wild OS vismaz 85 GB.</translation>
+        </message>
+        <message>
+            <source>Your choices</source>
+            <translation>Jūsu izvēles</translation>
+        </message>
+        <message>
+            <source>Memory Windows may use</source>
+            <translation>Atmiņa, ko Windows drīkst izmantot</translation>
+        </message>
+        <message>
+            <source>Only while a Windows program is open</source>
+            <translation>Tikai tad, kad ir atvērta kāda Windows programma</translation>
+        </message>
+        <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>When to set it up</source>
+            <translation>Kad iestatīt</translation>
+        </message>
+        <message>
+            <source>About 35 minutes in the background. You can use the PC meanwhile</source>
+            <translation>Aptuveni 35 minūtes fonā. Tikmēr varat lietot datoru</translation>
+        </message>
+        <message>
+            <source>Straight after install</source>
+            <translation>Uzreiz pēc instalēšanas</translation>
+        </message>
+        <message>
+            <source>I'll start it later</source>
+            <translation>Sākšu vēlāk</translation>
+        </message>
+        <message>
+            <source>I accept Microsoft's licence terms for Windows 11</source>
+            <translation>Es piekrītu Microsoft licences noteikumiem Windows 11</translation>
+        </message>
+        <message>
+            <source>I accept Microsoft's licence terms for %1</source>
+            <translation>Es piekrītu Microsoft licences noteikumiem %1</translation>
+        </message>
+        <message>
+            <source>Where do you get your games?</source>
+            <translation>Kur iegūstat savas spēles?</translation>
+        </message>
+        <message>
+            <source>Steam</source>
+            <translation>Steam</translation>
+        </message>
+        <message>
+            <source>The biggest store. Most Windows games on it run here as they are.</source>
+            <translation>Lielākais veikals. Lielākā daļa tā Windows spēļu šeit darbojas bez izmaiņām.</translation>
+        </message>
+        <message>
+            <source>Epic Games and GOG</source>
+            <translation>Epic Games un GOG</translation>
+        </message>
+        <message>
+            <source>Both in one place, through the Heroic app.</source>
+            <translation>Abi vienuviet, izmantojot lietotni Heroic.</translation>
+        </message>
+        <message>
+            <source>Do you play online games with anti-cheat?</source>
+            <translation>Vai spēlējat tiešsaistes spēles ar anti-cheat?</translation>
+        </message>
+        <message>
+            <source>Some multiplayer games only start on a PC that can prove it hasn't been tampered with. Saying yes gets this PC ready for them.</source>
+            <translation>Dažas vairākspēlētāju spēles startē tikai datorā, kas var pierādīt, ka tas nav neatļauti mainīts. Ja atbildēsiet “jā”, šis dators tiks tām sagatavots.</translation>
+        </message>
+        <message>
+            <source>Started the modern way</source>
+            <translation>Startēts mūsdienīgajā veidā</translation>
+        </message>
+        <message>
+            <source>Started the old way</source>
+            <translation>Startēts vecajā veidā</translation>
+        </message>
+        <message>
+            <source>This installer was started in UEFI mode.</source>
+            <translation>Šī instalēšanas programma tika startēta UEFI režīmā.</translation>
+        </message>
+        <message>
+            <source>This installer was started in legacy mode, where anti-cheat can never work. Restart it in UEFI mode first.</source>
+            <translation>Šī instalēšanas programma tika startēta mantotajā režīmā (legacy), kurā anti-cheat nekad nevar darboties. Vispirms restartējiet to UEFI režīmā.</translation>
+        </message>
+        <message>
+            <source>Secure Boot</source>
+            <translation>Secure Boot</translation>
+        </message>
+        <message>
+            <source>Switched off. Wild OS walks you through turning it on after the install.</source>
+            <translation>Izslēgts. Pēc instalēšanas Wild OS soli pa solim palīdzēs to ieslēgt.</translation>
+        </message>
+        <message>
+            <source>Security chip</source>
+            <translation>Drošības mikroshēma</translation>
+        </message>
+        <message>
+            <source>This PC has a TPM 2.0 chip.</source>
+            <translation>Šajā datorā ir TPM 2.0 mikroshēma.</translation>
+        </message>
+        <message>
+            <source>These games need a TPM 2.0 chip and this PC doesn't have one.</source>
+            <translation>Šīm spēlēm vajadzīga TPM 2.0 mikroshēma, bet šajā datorā tās nav.</translation>
+        </message>
+        <message>
+            <source>Turned on for you: 32-bit support, which Steam and many games need.</source>
+            <translation>Ieslēgts jūsu vietā: 32 bitu atbalsts, kas vajadzīgs Steam un daudzām spēlēm.</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Nē</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Jā</translation>
+        </message>
+    </context>
+    <context>
         <name>show</name>
         <message>
             <source>Prepare disk</source>
@@ -1828,6 +2223,62 @@ Komanda neko neizvadīja.</translation>
         <message>
             <source>Takes about 10 minutes. Keep the computer plugged in; you can keep using this trial while it installs.</source>
             <translation>Ilgst aptuveni 10 minūtes. Neatvienojiet datoru no strāvas; instalēšanas laikā varat turpināt lietot šo izmēģinājuma versiju.</translation>
+        </message>
+        <message>
+            <source>Steam</source>
+            <translation>Steam</translation>
+        </message>
+        <message>
+            <source>Heroic</source>
+            <translation>Heroic</translation>
+        </message>
+        <message>
+            <source>Anti-cheat</source>
+            <translation>Anti-cheat</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows programmas</translation>
+        </message>
+        <message>
+            <source>%1 and Music, Videos, PDF and Capture, without the office apps</source>
+            <translation>%1, kā arī Mūzika, Video, PDF un Tveršana, bez biroja lietotnēm</translation>
+        </message>
+        <message>
+            <source>%1 and %2 of the 5 office apps</source>
+            <translation>%1 un %2 no 5 biroja lietotnēm</translation>
+        </message>
+        <message>
+            <source>%1 and all the Wild OS apps</source>
+            <translation>%1 un visas Wild OS lietotnes</translation>
+        </message>
+        <message>
+            <source>Comes with</source>
+            <translation>Iekļauts</translation>
+        </message>
+        <message>
+            <source>Runs</source>
+            <translation>Režīms</translation>
+        </message>
+        <message>
+            <source>Light on memory</source>
+            <translation>Taupa atmiņu</translation>
+        </message>
+        <message>
+            <source>Full experience</source>
+            <translation>Pilna pieredze</translation>
+        </message>
+        <message>
+            <source>After you sign in</source>
+            <translation>Pēc pierakstīšanās</translation>
+        </message>
+        <message>
+            <source>%1, set up in the background</source>
+            <translation>%1, iestatīšana notiek fonā</translation>
+        </message>
+        <message>
+            <source>Nothing more to set up</source>
+            <translation>Vairāk nekas nav jāiestata</translation>
         </message>
     </context>
     <context>

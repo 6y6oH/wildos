@@ -689,6 +689,62 @@ The installer will quit and all changes will be lost.</source>
             <source>Got it</source>
             <translation>Mengerti</translation>
         </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Penyiapan Anda</translation>
+        </message>
+        <message>
+            <source>A few questions about how you will use this PC. Each yes adds a screen with the details. Anything you skip can be set up later in Settings.</source>
+            <translation>Beberapa pertanyaan tentang cara Anda akan menggunakan PC ini. Setiap jawaban Ya menambahkan satu layar berisi detailnya. Apa pun yang Anda lewati dapat disiapkan nanti di Pengaturan.</translation>
+        </message>
+        <message>
+            <source>Turning on virtualisation</source>
+            <translation>Mengaktifkan virtualisasi</translation>
+        </message>
+        <message>
+            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
+            <translation>Program Windows berjalan di dalam salinan Windows yang memerlukan virtualisasi prosesor. Ini adalah pengaturan di firmware PC, menu yang muncul sebelum apa pun dimulai. Mengaktifkannya tidak mengubah hal lain.</translation>
+        </message>
+        <message>
+            <source>What it is called</source>
+            <translation>Namanya</translation>
+        </message>
+        <message>
+            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
+            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V, atau SVM Mode. Biasanya ada di Advanced, CPU Configuration, atau Security.</translation>
+        </message>
+        <message>
+            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
+            <translation>Mulai ulang komputer. Saat menyala, tekan tombol yang ditampilkan untuk Setup atau BIOS, biasanya F2, Delete, F10, atau Esc.</translation>
+        </message>
+        <message>
+            <source>Find the virtualisation setting and set it to Enabled.</source>
+            <translation>Temukan pengaturan virtualisasi dan ubah menjadi Enabled (aktif).</translation>
+        </message>
+        <message>
+            <source>Save and exit, usually with F10, and start this installer again.</source>
+            <translation>Simpan dan keluar, biasanya dengan F10, lalu mulai lagi penginstal ini.</translation>
+        </message>
+        <message>
+            <source>Starting the installer in UEFI mode</source>
+            <translation>Memulai penginstal dalam mode UEFI</translation>
+        </message>
+        <message>
+            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
+            <translation>Penginstal ini dimulai dengan cara lama, yaitu mode BIOS lama (legacy). Wild OS tetap dapat diinstal dengan baik seperti itu, tetapi game dengan anti-cheat memerlukan PC yang dimulai dengan cara modern, yaitu UEFI, dengan Secure Boot.</translation>
+        </message>
+        <message>
+            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
+            <translation>Mulai ulang komputer dengan flash disk USB terpasang. Saat menyala, tekan tombol untuk menu boot, biasanya F12, F11, F8, atau Esc.</translation>
+        </message>
+        <message>
+            <source>Pick the USB stick's entry that starts with UEFI.</source>
+            <translation>Pilih entri flash disk USB yang diawali dengan UEFI.</translation>
+        </message>
+        <message>
+            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
+            <translation>Jika tidak ada entri UEFI, buka pengaturan firmware (biasanya F2 atau Delete), nonaktifkan dukungan CSM atau Legacy, simpan, dan coba lagi.</translation>
+        </message>
     </context>
     <context>
         <name>Installer</name>
@@ -998,6 +1054,26 @@ Tidak ada keluaran dari perintah.</translation>
             <source>Close the installer</source>
             <translation>Tutup penginstal</translation>
         </message>
+        <message>
+            <source>Accept Microsoft's licence terms to set Windows up straight after install.</source>
+            <translation>Terima ketentuan lisensi Microsoft untuk menyiapkan Windows langsung setelah instalasi.</translation>
+        </message>
+        <message>
+            <source>Later, this is under Settings, Windows apps.</source>
+            <translation>Nanti, ini ada di Pengaturan, Aplikasi Windows.</translation>
+        </message>
+        <message>
+            <source>Later, this is under Settings, Gaming.</source>
+            <translation>Nanti, ini ada di Pengaturan, Game.</translation>
+        </message>
+        <message>
+            <source>Later, these are in the Store, under Wild OS.</source>
+            <translation>Nanti, semua ini ada di Store, di bagian Wild OS.</translation>
+        </message>
+        <message>
+            <source>Anything you skip can be set up later in Settings.</source>
+            <translation>Apa pun yang Anda lewati dapat disiapkan nanti di Pengaturan.</translation>
+        </message>
     </context>
     <context>
         <name>calamares-sidebar</name>
@@ -1044,6 +1120,22 @@ Tidak ada keluaran dari perintah.</translation>
         <message>
             <source>Close the installer</source>
             <translation>Tutup penginstal</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Penyiapan Anda</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Program Windows</translation>
+        </message>
+        <message>
+            <source>Games</source>
+            <translation>Game</translation>
+        </message>
+        <message>
+            <source>Apps</source>
+            <translation>Aplikasi</translation>
         </message>
     </context>
     <context>
@@ -1550,6 +1642,309 @@ Tidak ada keluaran dari perintah.</translation>
         </message>
     </context>
     <context>
+        <name>setup</name>
+        <message>
+            <source>Write</source>
+            <translation>Write</translation>
+        </message>
+        <message>
+            <source>Tables</source>
+            <translation>Tables</translation>
+        </message>
+        <message>
+            <source>Slides</source>
+            <translation>Slides</translation>
+        </message>
+        <message>
+            <source>Mail and Calendar</source>
+            <translation>Surat dan Kalender</translation>
+        </message>
+        <message>
+            <source>Notes</source>
+            <translation>Catatan</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Penyiapan Anda</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Program Windows</translation>
+        </message>
+        <message>
+            <source>Games</source>
+            <translation>Game</translation>
+        </message>
+        <message>
+            <source>Apps</source>
+            <translation>Aplikasi</translation>
+        </message>
+        <message>
+            <source>A few questions. Any answer can be changed later in Settings.</source>
+            <translation>Beberapa pertanyaan. Semua jawaban dapat diubah nanti di Pengaturan.</translation>
+        </message>
+        <message>
+            <source>A real copy of Windows runs out of sight. Its programs appear in Start like any other app.</source>
+            <translation>Salinan Windows asli berjalan tanpa terlihat. Programnya muncul di Mulai seperti aplikasi lainnya.</translation>
+        </message>
+        <message>
+            <source>Pick where your games come from. Wild OS installs those and turns on what they need.</source>
+            <translation>Pilih asal game Anda. Wild OS akan menginstalnya dan mengaktifkan yang diperlukan.</translation>
+        </message>
+        <message>
+            <source>Untick anything you don't want. It all stays in the Store.</source>
+            <translation>Hapus centang pada apa pun yang tidak Anda inginkan. Semuanya tetap ada di Store.</translation>
+        </message>
+        <message>
+            <source>Do you want to run Windows programs?</source>
+            <translation>Apakah Anda ingin menjalankan program Windows?</translation>
+        </message>
+        <message>
+            <source>Microsoft Office and other Windows programs open beside your other apps, using a real copy of Windows kept in the background.</source>
+            <translation>Microsoft Office dan program Windows lainnya terbuka berdampingan dengan aplikasi Anda yang lain, menggunakan salinan Windows asli yang berjalan di latar belakang.</translation>
+        </message>
+        <message>
+            <source>This PC has %1 GB of memory and this needs 8 GB, so it can't be turned on here.</source>
+            <translation>PC ini memiliki memori %1 GB, sedangkan fitur ini memerlukan 8 GB, jadi tidak dapat diaktifkan di sini.</translation>
+        </message>
+        <message>
+            <source>Takes about 45 GB of disk, 8 GB of memory and a Windows 11 Pro licence.</source>
+            <translation>Memerlukan sekitar 45 GB ruang disk, memori 8 GB, dan lisensi Windows 11 Pro.</translation>
+        </message>
+        <message>
+            <source>Do you want to play games?</source>
+            <translation>Apakah Anda ingin bermain game?</translation>
+        </message>
+        <message>
+            <source>Sets this PC up for Steam. Most Windows games run here without Windows.</source>
+            <translation>Menyiapkan PC ini untuk Steam. Sebagian besar game Windows berjalan di sini tanpa Windows.</translation>
+        </message>
+        <message>
+            <source>Takes a few minutes after install, plus disk space for the games.</source>
+            <translation>Perlu beberapa menit setelah instalasi, ditambah ruang disk untuk game.</translation>
+        </message>
+        <message>
+            <source>Do you want the Wild OS apps?</source>
+            <translation>Apakah Anda menginginkan aplikasi Wild OS?</translation>
+        </message>
+        <message>
+            <source>Wild OS comes with its own office apps: Write for documents, Tables for spreadsheets and Slides for presentations, plus Mail, Calendar and Notes. Music, Videos, PDF and Capture come either way.</source>
+            <translation>Wild OS dilengkapi aplikasi kantornya sendiri: Write untuk dokumen, Tables untuk spreadsheet, dan Slides untuk presentasi, ditambah Surat, Kalender, dan Catatan. Musik, Video, PDF, dan Capture tetap disertakan apa pun pilihan Anda.</translation>
+        </message>
+        <message>
+            <source>Yes, all of them</source>
+            <translation>Ya, semuanya</translation>
+        </message>
+        <message>
+            <source>Let me choose</source>
+            <translation>Saya pilih sendiri</translation>
+        </message>
+        <message>
+            <source>No, keep it bare</source>
+            <translation>Tidak, seperlunya saja</translation>
+        </message>
+        <message>
+            <source>Which browser do you want?</source>
+            <translation>Browser mana yang Anda inginkan?</translation>
+        </message>
+        <message>
+            <source>Brave is built in and blocks adverts and trackers. Any other is installed when you first sign in and becomes your default.</source>
+            <translation>Brave sudah tersedia dan memblokir iklan serta pelacak. Browser lain diinstal saat Anda pertama kali masuk dan menjadi browser default Anda.</translation>
+        </message>
+        <message>
+            <source>How should Wild OS run?</source>
+            <translation>Bagaimana sebaiknya Wild OS berjalan?</translation>
+        </message>
+        <message>
+            <source>Full experience</source>
+            <translation>Pengalaman penuh</translation>
+        </message>
+        <message>
+            <source>Glass, animations and widgets, tuned for speed. Best with 8 GB of memory or more.</source>
+            <translation>Efek kaca, animasi, dan widget, disetel agar cepat. Paling cocok dengan memori 8 GB atau lebih.</translation>
+        </message>
+        <message>
+            <source>Light on memory</source>
+            <translation>Hemat memori</translation>
+        </message>
+        <message>
+            <source>Less running in the background, and memory compressed when idle. Best on older PCs.</source>
+            <translation>Lebih sedikit yang berjalan di latar belakang, dan memori dikompresi saat tidak digunakan. Paling cocok untuk PC lama.</translation>
+        </message>
+        <message>
+            <source>Can this PC do it?</source>
+            <translation>Apakah PC ini mampu?</translation>
+        </message>
+        <message>
+            <source>Memory</source>
+            <translation>Memori</translation>
+        </message>
+        <message>
+            <source>%1 GB in this PC. It needs 8 GB.</source>
+            <translation>PC ini memiliki %1 GB. Diperlukan 8 GB.</translation>
+        </message>
+        <message>
+            <source>Virtualisation</source>
+            <translation>Virtualisasi</translation>
+        </message>
+        <message>
+            <source>Switched on.</source>
+            <translation>Aktif.</translation>
+        </message>
+        <message>
+            <source>Switched off in this PC's firmware. It has to be on first, and takes a minute.</source>
+            <translation>Dinonaktifkan di firmware PC ini. Harus diaktifkan dahulu, dan hanya perlu semenit.</translation>
+        </message>
+        <message>
+            <source>Show me how</source>
+            <translation>Tunjukkan caranya</translation>
+        </message>
+        <message>
+            <source>Windows licence</source>
+            <translation>Lisensi Windows</translation>
+        </message>
+        <message>
+            <source>This PC came with Windows 11 Pro, so its own licence is used. Nothing to buy.</source>
+            <translation>PC ini dilengkapi Windows 11 Pro, jadi lisensinya sendiri yang digunakan. Tidak perlu membeli apa pun.</translation>
+        </message>
+        <message>
+            <source>This PC came with Windows Home. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>PC ini dilengkapi Windows Home. Anda akan diminta memasukkan kunci Windows 11 Pro selama penyiapan.</translation>
+        </message>
+        <message>
+            <source>This PC came with a Windows licence, so it is used. If it is for Windows Home, you will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>PC ini dilengkapi lisensi Windows, jadi lisensi itu yang digunakan. Jika lisensinya untuk Windows Home, Anda akan diminta memasukkan kunci Windows 11 Pro selama penyiapan.</translation>
+        </message>
+        <message>
+            <source>No Windows licence was found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>Lisensi Windows tidak ditemukan di PC ini. Anda akan diminta memasukkan kunci Windows 11 Pro selama penyiapan.</translation>
+        </message>
+        <message>
+            <source>Disk space</source>
+            <translation>Ruang disk</translation>
+        </message>
+        <message>
+            <source>About 45 GB, so give Wild OS at least 85 GB when you choose where to install.</source>
+            <translation>Sekitar 45 GB, jadi beri Wild OS setidaknya 85 GB saat memilih lokasi instalasi.</translation>
+        </message>
+        <message>
+            <source>Your choices</source>
+            <translation>Pilihan Anda</translation>
+        </message>
+        <message>
+            <source>Memory Windows may use</source>
+            <translation>Memori yang boleh dipakai Windows</translation>
+        </message>
+        <message>
+            <source>Only while a Windows program is open</source>
+            <translation>Hanya saat program Windows terbuka</translation>
+        </message>
+        <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>When to set it up</source>
+            <translation>Kapan disiapkan</translation>
+        </message>
+        <message>
+            <source>About 35 minutes in the background. You can use the PC meanwhile</source>
+            <translation>Sekitar 35 menit di latar belakang. Sementara itu, Anda dapat menggunakan PC</translation>
+        </message>
+        <message>
+            <source>Straight after install</source>
+            <translation>Langsung setelah instalasi</translation>
+        </message>
+        <message>
+            <source>I'll start it later</source>
+            <translation>Saya mulai sendiri nanti</translation>
+        </message>
+        <message>
+            <source>I accept Microsoft's licence terms for Windows 11</source>
+            <translation>Saya menerima ketentuan lisensi Microsoft untuk Windows 11</translation>
+        </message>
+        <message>
+            <source>I accept Microsoft's licence terms for %1</source>
+            <translation>Saya menerima ketentuan lisensi Microsoft untuk %1</translation>
+        </message>
+        <message>
+            <source>Where do you get your games?</source>
+            <translation>Dari mana Anda mendapatkan game?</translation>
+        </message>
+        <message>
+            <source>Steam</source>
+            <translation>Steam</translation>
+        </message>
+        <message>
+            <source>The biggest store. Most Windows games on it run here as they are.</source>
+            <translation>Toko terbesar. Sebagian besar game Windows di sana langsung berjalan di sini.</translation>
+        </message>
+        <message>
+            <source>Epic Games and GOG</source>
+            <translation>Epic Games dan GOG</translation>
+        </message>
+        <message>
+            <source>Both in one place, through the Heroic app.</source>
+            <translation>Keduanya di satu tempat, lewat aplikasi Heroic.</translation>
+        </message>
+        <message>
+            <source>Do you play online games with anti-cheat?</source>
+            <translation>Apakah Anda memainkan game online dengan anti-cheat?</translation>
+        </message>
+        <message>
+            <source>Some multiplayer games only start on a PC that can prove it hasn't been tampered with. Saying yes gets this PC ready for them.</source>
+            <translation>Beberapa game multipemain hanya bisa dimulai di PC yang dapat membuktikan bahwa sistemnya tidak diutak-atik. Jawab Ya untuk menyiapkan PC ini bagi game tersebut.</translation>
+        </message>
+        <message>
+            <source>Started the modern way</source>
+            <translation>Dimulai dengan cara modern</translation>
+        </message>
+        <message>
+            <source>Started the old way</source>
+            <translation>Dimulai dengan cara lama</translation>
+        </message>
+        <message>
+            <source>This installer was started in UEFI mode.</source>
+            <translation>Penginstal ini dimulai dalam mode UEFI.</translation>
+        </message>
+        <message>
+            <source>This installer was started in legacy mode, where anti-cheat can never work. Restart it in UEFI mode first.</source>
+            <translation>Penginstal ini dimulai dalam mode lama (legacy), dan anti-cheat tidak akan pernah berfungsi di mode ini. Mulai ulang dalam mode UEFI dahulu.</translation>
+        </message>
+        <message>
+            <source>Secure Boot</source>
+            <translation>Secure Boot</translation>
+        </message>
+        <message>
+            <source>Switched off. Wild OS walks you through turning it on after the install.</source>
+            <translation>Nonaktif. Wild OS akan memandu Anda mengaktifkannya setelah instalasi.</translation>
+        </message>
+        <message>
+            <source>Security chip</source>
+            <translation>Chip keamanan</translation>
+        </message>
+        <message>
+            <source>This PC has a TPM 2.0 chip.</source>
+            <translation>PC ini memiliki chip TPM 2.0.</translation>
+        </message>
+        <message>
+            <source>These games need a TPM 2.0 chip and this PC doesn't have one.</source>
+            <translation>Game ini memerlukan chip TPM 2.0 dan PC ini tidak memilikinya.</translation>
+        </message>
+        <message>
+            <source>Turned on for you: 32-bit support, which Steam and many games need.</source>
+            <translation>Diaktifkan untuk Anda: dukungan 32-bit, yang diperlukan Steam dan banyak game.</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Tidak</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Ya</translation>
+        </message>
+    </context>
+    <context>
         <name>show</name>
         <message>
             <source>Prepare disk</source>
@@ -1822,6 +2217,62 @@ Tidak ada keluaran dari perintah.</translation>
         <message>
             <source>Takes about 10 minutes. Keep the computer plugged in; you can keep using this trial while it installs.</source>
             <translation>Memerlukan waktu sekitar 10 menit. Biarkan komputer tetap tersambung ke listrik; Anda dapat terus menggunakan sesi uji coba ini selama instalasi.</translation>
+        </message>
+        <message>
+            <source>Steam</source>
+            <translation>Steam</translation>
+        </message>
+        <message>
+            <source>Heroic</source>
+            <translation>Heroic</translation>
+        </message>
+        <message>
+            <source>Anti-cheat</source>
+            <translation>Anti-cheat</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Program Windows</translation>
+        </message>
+        <message>
+            <source>%1 and Music, Videos, PDF and Capture, without the office apps</source>
+            <translation>%1 serta Musik, Video, PDF, dan Capture, tanpa aplikasi kantor</translation>
+        </message>
+        <message>
+            <source>%1 and %2 of the 5 office apps</source>
+            <translation>%1 dan %2 dari 5 aplikasi kantor</translation>
+        </message>
+        <message>
+            <source>%1 and all the Wild OS apps</source>
+            <translation>%1 dan semua aplikasi Wild OS</translation>
+        </message>
+        <message>
+            <source>Comes with</source>
+            <translation>Disertai</translation>
+        </message>
+        <message>
+            <source>Runs</source>
+            <translation>Berjalan</translation>
+        </message>
+        <message>
+            <source>Light on memory</source>
+            <translation>Hemat memori</translation>
+        </message>
+        <message>
+            <source>Full experience</source>
+            <translation>Pengalaman penuh</translation>
+        </message>
+        <message>
+            <source>After you sign in</source>
+            <translation>Setelah Anda masuk</translation>
+        </message>
+        <message>
+            <source>%1, set up in the background</source>
+            <translation>%1, disiapkan di latar belakang</translation>
+        </message>
+        <message>
+            <source>Nothing more to set up</source>
+            <translation>Tidak ada lagi yang perlu disiapkan</translation>
         </message>
     </context>
     <context>

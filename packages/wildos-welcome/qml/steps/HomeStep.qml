@@ -66,7 +66,39 @@ StepPage {
                         Layout.fillWidth: true
                         Layout.preferredHeight: 112
                         leftAligned: card.modelData.layout === 1
+                        floating: Setup.taskbarFloating
                     }
+                }
+            }
+        }
+
+        // The pictures above follow this choice, so what is picked is what
+        // the desktop has.
+        RowLayout {
+            Layout.fillWidth: true
+            spacing: 12
+            Accessible.role: Accessible.Grouping
+            Accessible.name: qsTr("Taskbar style")
+
+            Repeater {
+                model: [
+                    { floating: false, name: qsTr("Docked"), hint: qsTr("Along the edge of the screen, like Windows") },
+                    { floating: true, name: qsTr("Floating"), hint: qsTr("Rounded panels just above the edge") }
+                ]
+
+                UI.ChoiceCard {
+                    required property var modelData
+
+                    Layout.fillWidth: true
+                    Layout.preferredWidth: 1
+                    Layout.fillHeight: true
+                    padding: 14
+                    radius: UI.Style.radiusMd
+                    title: modelData.name
+                    description: modelData.hint
+                    checkable: false
+                    checked: Setup.taskbarFloating === modelData.floating
+                    onClicked: Setup.setTaskbarFloating(modelData.floating)
                 }
             }
         }

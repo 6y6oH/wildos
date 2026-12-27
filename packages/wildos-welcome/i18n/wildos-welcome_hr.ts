@@ -521,6 +521,26 @@
             <source>Continue</source>
             <translation>Nastavi</translation>
         </message>
+        <message>
+            <source>Taskbar style</source>
+            <translation>Stil programske trake</translation>
+        </message>
+        <message>
+            <source>Docked</source>
+            <translation>Usidreno</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen, like Windows</source>
+            <translation>Uz rub zaslona, kao u sustavu Windows</translation>
+        </message>
+        <message>
+            <source>Floating</source>
+            <translation>Plutajuće</translation>
+        </message>
+        <message>
+            <source>Rounded panels just above the edge</source>
+            <translation>Zaobljene ploče tik iznad ruba</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

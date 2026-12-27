@@ -393,6 +393,113 @@
         </message>
     </context>
     <context>
+        <name>FirstSetupCard</name>
+        <message>
+            <source>Your setup is finished</source>
+            <translation>设置已完成</translation>
+        </message>
+        <message>
+            <source>Finishing your setup</source>
+            <translation>正在完成设置</translation>
+        </message>
+        <message>
+            <source>Browser</source>
+            <translation>浏览器</translation>
+        </message>
+        <message>
+            <source>Steam and 32-bit support</source>
+            <translation>Steam 和 32 位支持</translation>
+        </message>
+        <message>
+            <source>Heroic, for Epic Games and GOG</source>
+            <translation>Heroic，用于 Epic Games 和 GOG</translation>
+        </message>
+        <message>
+            <source>Anti-cheat</source>
+            <translation>反作弊</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows 程序</translation>
+        </message>
+        <message>
+            <source>Didn't finish</source>
+            <translation>未完成</translation>
+        </message>
+        <message>
+            <source>Needs one restart</source>
+            <translation>需要重启一次</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>完成</translation>
+        </message>
+        <message>
+            <source>About %1 min</source>
+            <translation>约 %1 分钟</translation>
+        </message>
+        <message>
+            <source>Waiting</source>
+            <translation>等待中</translation>
+        </message>
+        <message>
+            <source>Try again, or get it from the Store.</source>
+            <translation>请重试，或从 Store 获取。</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Windows apps.</source>
+            <translation>请重试，或在“设置”的“Windows 应用”中进行设置。</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Gaming.</source>
+            <translation>请重试，或在“设置”的“游戏”中进行设置。</translation>
+        </message>
+        <message>
+            <source>Set it up in Settings, Windows apps.</source>
+            <translation>请在“设置”的“Windows 应用”中进行设置。</translation>
+        </message>
+        <message>
+            <source>Some games also need Secure Boot, in Settings, Gaming.</source>
+            <translation>有些游戏还需要 安全启动，可在“设置”的“游戏”中开启。</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>隐藏</translation>
+        </message>
+        <message>
+            <source>Anti-cheat starts working after a restart. Open apps are asked to save first.</source>
+            <translation>反作弊在重启后生效。系统会先提示打开的应用保存内容。</translation>
+        </message>
+        <message>
+            <source>Everything you chose when installing is ready.</source>
+            <translation>你在安装时选择的所有内容都已准备就绪。</translation>
+        </message>
+        <message>
+            <source>You can use the PC while this runs.</source>
+            <translation>在此期间，你可以使用电脑。</translation>
+        </message>
+        <message>
+            <source>Waiting for the internet. You can use the PC while this runs.</source>
+            <translation>正在等待网络连接。在此期间，你可以使用电脑。</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>稍后</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>关闭</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>立即重启</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>重试</translation>
+        </message>
+    </context>
+    <context>
         <name>GameReadyCard</name>
         <message>
             <source>Restart to finish</source>

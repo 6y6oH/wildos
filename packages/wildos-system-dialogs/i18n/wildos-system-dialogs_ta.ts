@@ -393,6 +393,113 @@
         </message>
     </context>
     <context>
+        <name>FirstSetupCard</name>
+        <message>
+            <source>Your setup is finished</source>
+            <translation>உங்கள் அமைவு முடிந்தது</translation>
+        </message>
+        <message>
+            <source>Finishing your setup</source>
+            <translation>உங்கள் அமைவு நிறைவுசெய்யப்படுகிறது</translation>
+        </message>
+        <message>
+            <source>Browser</source>
+            <translation>உலாவி</translation>
+        </message>
+        <message>
+            <source>Steam and 32-bit support</source>
+            <translation>Steam மற்றும் 32-பிட் ஆதரவு</translation>
+        </message>
+        <message>
+            <source>Heroic, for Epic Games and GOG</source>
+            <translation>Heroic, Epic Games மற்றும் GOG க்காக</translation>
+        </message>
+        <message>
+            <source>Anti-cheat</source>
+            <translation>ஆன்டி-சீட்</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows நிரல்கள்</translation>
+        </message>
+        <message>
+            <source>Didn't finish</source>
+            <translation>முடிவடையவில்லை</translation>
+        </message>
+        <message>
+            <source>Needs one restart</source>
+            <translation>ஒரு மறுதொடக்கம் தேவை</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>முடிந்தது</translation>
+        </message>
+        <message>
+            <source>About %1 min</source>
+            <translation>சுமார் %1 நிமி</translation>
+        </message>
+        <message>
+            <source>Waiting</source>
+            <translation>காத்திருக்கிறது</translation>
+        </message>
+        <message>
+            <source>Try again, or get it from the Store.</source>
+            <translation>மீண்டும் முயலவும், அல்லது Store இலிருந்து பெறவும்.</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Windows apps.</source>
+            <translation>மீண்டும் முயலவும், அல்லது அமைப்புகள், Windows பயன்பாடுகள் என்பதில் அமைக்கவும்.</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Gaming.</source>
+            <translation>மீண்டும் முயலவும், அல்லது அமைப்புகள், கேமிங் என்பதில் அமைக்கவும்.</translation>
+        </message>
+        <message>
+            <source>Set it up in Settings, Windows apps.</source>
+            <translation>அமைப்புகள், Windows பயன்பாடுகள் என்பதில் இதை அமைக்கவும்.</translation>
+        </message>
+        <message>
+            <source>Some games also need Secure Boot, in Settings, Gaming.</source>
+            <translation>சில விளையாட்டுகளுக்கு Secure Boot உம் தேவை, அது அமைப்புகள், கேமிங் என்பதில் உள்ளது.</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>மறை</translation>
+        </message>
+        <message>
+            <source>Anti-cheat starts working after a restart. Open apps are asked to save first.</source>
+            <translation>மறுதொடக்கத்துக்குப் பிறகு ஆன்டி-சீட் வேலை செய்யத் தொடங்கும். திறந்திருக்கும் பயன்பாடுகளிடம் முதலில் சேமிக்கும்படி கேட்கப்படும்.</translation>
+        </message>
+        <message>
+            <source>Everything you chose when installing is ready.</source>
+            <translation>நிறுவும்போது நீங்கள் தேர்ந்தெடுத்த அனைத்தும் தயார்.</translation>
+        </message>
+        <message>
+            <source>You can use the PC while this runs.</source>
+            <translation>இது இயங்கும்போது கணினியைப் பயன்படுத்தலாம்.</translation>
+        </message>
+        <message>
+            <source>Waiting for the internet. You can use the PC while this runs.</source>
+            <translation>இணையத்துக்காகக் காத்திருக்கிறது. இது இயங்கும்போது கணினியைப் பயன்படுத்தலாம்.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>பிறகு</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>மூடு</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>இப்போது மறுதொடக்கம் செய்</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>மீண்டும் முயல்</translation>
+        </message>
+    </context>
+    <context>
         <name>GameReadyCard</name>
         <message>
             <source>Restart to finish</source>

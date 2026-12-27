@@ -521,6 +521,26 @@
             <source>Continue</source>
             <translation>Fortfahren</translation>
         </message>
+        <message>
+            <source>Taskbar style</source>
+            <translation>Taskleistenstil</translation>
+        </message>
+        <message>
+            <source>Docked</source>
+            <translation>Angedockt</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen, like Windows</source>
+            <translation>Am Bildschirmrand, wie unter Windows</translation>
+        </message>
+        <message>
+            <source>Floating</source>
+            <translation>Schwebend</translation>
+        </message>
+        <message>
+            <source>Rounded panels just above the edge</source>
+            <translation>Abgerundete Leisten knapp über dem Rand</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

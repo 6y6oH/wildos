@@ -690,6 +690,62 @@ The installer will quit and all changes will be lost.</source>
             <source>Got it</source>
             <translation>Selvä</translation>
         </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Käyttöönotto</translation>
+        </message>
+        <message>
+            <source>A few questions about how you will use this PC. Each yes adds a screen with the details. Anything you skip can be set up later in Settings.</source>
+            <translation>Muutama kysymys siitä, miten aiot käyttää tätä tietokonetta. Jokainen kyllä-vastaus lisää sivun, jolla on lisätiedot. Voit määrittää ohittamasi kohdat myöhemmin Asetuksissa.</translation>
+        </message>
+        <message>
+            <source>Turning on virtualisation</source>
+            <translation>Virtualisoinnin ottaminen käyttöön</translation>
+        </message>
+        <message>
+            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
+            <translation>Windows-ohjelmat toimivat Windowsin kopiossa, joka tarvitsee suorittimen virtualisointia. Se on asetus tietokoneen laiteohjelmistossa eli valikossa, jonka tietokone näyttää ennen kuin mitään käynnistyy. Sen ottaminen käyttöön ei muuta mitään muuta.</translation>
+        </message>
+        <message>
+            <source>What it is called</source>
+            <translation>Asetuksen nimi</translation>
+        </message>
+        <message>
+            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
+            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V tai SVM Mode. Se on yleensä kohdassa Advanced, CPU Configuration tai Security.</translation>
+        </message>
+        <message>
+            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
+            <translation>Käynnistä tietokone uudelleen. Paina käynnistyksen aikana näppäintä, jonka tietokone näyttää kohdalle Setup tai BIOS. Se on usein F2, Delete, F10 tai Esc.</translation>
+        </message>
+        <message>
+            <source>Find the virtualisation setting and set it to Enabled.</source>
+            <translation>Etsi virtualisointiasetus ja aseta sen arvoksi Enabled.</translation>
+        </message>
+        <message>
+            <source>Save and exit, usually with F10, and start this installer again.</source>
+            <translation>Tallenna ja poistu, yleensä F10-näppäimellä, ja käynnistä tämä asennusohjelma uudelleen.</translation>
+        </message>
+        <message>
+            <source>Starting the installer in UEFI mode</source>
+            <translation>Asennusohjelman käynnistäminen UEFI-tilassa</translation>
+        </message>
+        <message>
+            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
+            <translation>Tämä asennusohjelma käynnistettiin vanhalla tavalla, vanhassa BIOS-tilassa (legacy). Wild OS asentuu niinkin hyvin, mutta huijauksenestoa käyttävät pelit tarvitsevat tietokoneen, joka on käynnistetty nykyaikaisella tavalla eli UEFI-tilassa, ja Secure Bootin.</translation>
+        </message>
+        <message>
+            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
+            <translation>Käynnistä tietokone uudelleen USB-muistitikku paikallaan. Paina käynnistyksen aikana käynnistysvalikon näppäintä. Se on usein F12, F11, F8 tai Esc.</translation>
+        </message>
+        <message>
+            <source>Pick the USB stick's entry that starts with UEFI.</source>
+            <translation>Valitse USB-muistitikun kohta, jonka alussa on UEFI.</translation>
+        </message>
+        <message>
+            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
+            <translation>Jos UEFI-kohtaa ei ole, avaa laiteohjelmiston asetukset (usein F2 tai Delete), poista CSM tai Legacy Support käytöstä, tallenna ja yritä uudelleen.</translation>
+        </message>
     </context>
     <context>
         <name>Installer</name>
@@ -999,6 +1055,26 @@ Komento ei tuottanut tulostetta.</translation>
             <source>Close the installer</source>
             <translation>Sulje asennusohjelma</translation>
         </message>
+        <message>
+            <source>Accept Microsoft's licence terms to set Windows up straight after install.</source>
+            <translation>Hyväksy Microsoftin lisenssiehdot, jos haluat ottaa Windowsin käyttöön heti asennuksen jälkeen.</translation>
+        </message>
+        <message>
+            <source>Later, this is under Settings, Windows apps.</source>
+            <translation>Löydät tämän myöhemmin Asetuksista kohdasta Windows-sovellukset.</translation>
+        </message>
+        <message>
+            <source>Later, this is under Settings, Gaming.</source>
+            <translation>Löydät tämän myöhemmin Asetuksista kohdasta Pelaaminen.</translation>
+        </message>
+        <message>
+            <source>Later, these are in the Store, under Wild OS.</source>
+            <translation>Löydät nämä myöhemmin Storesta kohdasta Wild OS.</translation>
+        </message>
+        <message>
+            <source>Anything you skip can be set up later in Settings.</source>
+            <translation>Voit määrittää ohittamasi kohdat myöhemmin Asetuksissa.</translation>
+        </message>
     </context>
     <context>
         <name>calamares-sidebar</name>
@@ -1045,6 +1121,22 @@ Komento ei tuottanut tulostetta.</translation>
         <message>
             <source>Close the installer</source>
             <translation>Sulje asennusohjelma</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Käyttöönotto</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows-ohjelmat</translation>
+        </message>
+        <message>
+            <source>Games</source>
+            <translation>Pelit</translation>
+        </message>
+        <message>
+            <source>Apps</source>
+            <translation>Sovellukset</translation>
         </message>
     </context>
     <context>
@@ -1551,6 +1643,309 @@ Komento ei tuottanut tulostetta.</translation>
         </message>
     </context>
     <context>
+        <name>setup</name>
+        <message>
+            <source>Write</source>
+            <translation>Write</translation>
+        </message>
+        <message>
+            <source>Tables</source>
+            <translation>Tables</translation>
+        </message>
+        <message>
+            <source>Slides</source>
+            <translation>Slides</translation>
+        </message>
+        <message>
+            <source>Mail and Calendar</source>
+            <translation>Sähköposti ja Kalenteri</translation>
+        </message>
+        <message>
+            <source>Notes</source>
+            <translation>Muistiinpanot</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Käyttöönotto</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows-ohjelmat</translation>
+        </message>
+        <message>
+            <source>Games</source>
+            <translation>Pelit</translation>
+        </message>
+        <message>
+            <source>Apps</source>
+            <translation>Sovellukset</translation>
+        </message>
+        <message>
+            <source>A few questions. Any answer can be changed later in Settings.</source>
+            <translation>Muutama kysymys. Voit muuttaa vastauksia myöhemmin Asetuksissa.</translation>
+        </message>
+        <message>
+            <source>A real copy of Windows runs out of sight. Its programs appear in Start like any other app.</source>
+            <translation>Aito Windowsin kopio toimii poissa näkyvistä. Sen ohjelmat näkyvät Käynnistä-valikossa kuten muutkin sovellukset.</translation>
+        </message>
+        <message>
+            <source>Pick where your games come from. Wild OS installs those and turns on what they need.</source>
+            <translation>Valitse, mistä hankit pelisi. Wild OS asentaa valitsemasi ja ottaa käyttöön kaiken, mitä ne tarvitsevat.</translation>
+        </message>
+        <message>
+            <source>Untick anything you don't want. It all stays in the Store.</source>
+            <translation>Poista valinta kohdista, joita et halua. Kaikki on edelleen saatavilla Storessa.</translation>
+        </message>
+        <message>
+            <source>Do you want to run Windows programs?</source>
+            <translation>Haluatko käyttää Windows-ohjelmia?</translation>
+        </message>
+        <message>
+            <source>Microsoft Office and other Windows programs open beside your other apps, using a real copy of Windows kept in the background.</source>
+            <translation>Microsoft Office ja muut Windows-ohjelmat avautuvat muiden sovellustesi rinnalle. Taustalla toimii aito Windowsin kopio.</translation>
+        </message>
+        <message>
+            <source>This PC has %1 GB of memory and this needs 8 GB, so it can't be turned on here.</source>
+            <translation>Tässä tietokoneessa on %1 Gt muistia ja tähän tarvitaan 8 Gt, joten tätä ei voi ottaa käyttöön tällä tietokoneella.</translation>
+        </message>
+        <message>
+            <source>Takes about 45 GB of disk, 8 GB of memory and a Windows 11 Pro licence.</source>
+            <translation>Vaatii noin 45 Gt levytilaa, 8 Gt muistia ja Windows 11 Pro -lisenssin.</translation>
+        </message>
+        <message>
+            <source>Do you want to play games?</source>
+            <translation>Haluatko pelata pelejä?</translation>
+        </message>
+        <message>
+            <source>Sets this PC up for Steam. Most Windows games run here without Windows.</source>
+            <translation>Valmistelee tämän tietokoneen Steamia varten. Useimmat Windows-pelit toimivat täällä ilman Windowsia.</translation>
+        </message>
+        <message>
+            <source>Takes a few minutes after install, plus disk space for the games.</source>
+            <translation>Kestää muutaman minuutin asennuksen jälkeen. Lisäksi pelit tarvitsevat levytilaa.</translation>
+        </message>
+        <message>
+            <source>Do you want the Wild OS apps?</source>
+            <translation>Haluatko Wild OS:n sovellukset?</translation>
+        </message>
+        <message>
+            <source>Wild OS comes with its own office apps: Write for documents, Tables for spreadsheets and Slides for presentations, plus Mail, Calendar and Notes. Music, Videos, PDF and Capture come either way.</source>
+            <translation>Wild OS:ssä on omat toimistosovellukset: Write asiakirjoille, Tables taulukoille ja Slides esityksille sekä Sähköposti, Kalenteri ja Muistiinpanot. Musiikki, Videot, PDF ja Kaappaus tulevat mukana joka tapauksessa.</translation>
+        </message>
+        <message>
+            <source>Yes, all of them</source>
+            <translation>Kyllä, kaikki</translation>
+        </message>
+        <message>
+            <source>Let me choose</source>
+            <translation>Valitsen itse</translation>
+        </message>
+        <message>
+            <source>No, keep it bare</source>
+            <translation>Ei, vain välttämättömät</translation>
+        </message>
+        <message>
+            <source>Which browser do you want?</source>
+            <translation>Minkä selaimen haluat?</translation>
+        </message>
+        <message>
+            <source>Brave is built in and blocks adverts and trackers. Any other is installed when you first sign in and becomes your default.</source>
+            <translation>Brave on valmiina ja estää mainokset ja seurannan. Muu selain asennetaan, kun kirjaudut sisään ensimmäisen kerran, ja siitä tulee oletusselaimesi.</translation>
+        </message>
+        <message>
+            <source>How should Wild OS run?</source>
+            <translation>Miten Wild OS:n pitäisi toimia?</translation>
+        </message>
+        <message>
+            <source>Full experience</source>
+            <translation>Täysi kokemus</translation>
+        </message>
+        <message>
+            <source>Glass, animations and widgets, tuned for speed. Best with 8 GB of memory or more.</source>
+            <translation>Lasitehosteet, animaatiot ja pienoisohjelmat, viritetty nopeiksi. Paras, kun muistia on vähintään 8 Gt.</translation>
+        </message>
+        <message>
+            <source>Light on memory</source>
+            <translation>Muistia säästävä</translation>
+        </message>
+        <message>
+            <source>Less running in the background, and memory compressed when idle. Best on older PCs.</source>
+            <translation>Vähemmän toimintaa taustalla, ja käyttämätön muisti pakataan. Paras vanhemmille tietokoneille.</translation>
+        </message>
+        <message>
+            <source>Can this PC do it?</source>
+            <translation>Pystyykö tämä tietokone siihen?</translation>
+        </message>
+        <message>
+            <source>Memory</source>
+            <translation>Muisti</translation>
+        </message>
+        <message>
+            <source>%1 GB in this PC. It needs 8 GB.</source>
+            <translation>%1 Gt tässä tietokoneessa. Tarvitaan 8 Gt.</translation>
+        </message>
+        <message>
+            <source>Virtualisation</source>
+            <translation>Virtualisointi</translation>
+        </message>
+        <message>
+            <source>Switched on.</source>
+            <translation>Käytössä.</translation>
+        </message>
+        <message>
+            <source>Switched off in this PC's firmware. It has to be on first, and takes a minute.</source>
+            <translation>Poistettu käytöstä tämän tietokoneen laiteohjelmistossa. Se on otettava ensin käyttöön, mihin menee vain hetki.</translation>
+        </message>
+        <message>
+            <source>Show me how</source>
+            <translation>Näytä miten</translation>
+        </message>
+        <message>
+            <source>Windows licence</source>
+            <translation>Windows-lisenssi</translation>
+        </message>
+        <message>
+            <source>This PC came with Windows 11 Pro, so its own licence is used. Nothing to buy.</source>
+            <translation>Tämän tietokoneen mukana tuli Windows 11 Pro, joten sen omaa lisenssiä käytetään. Sinun ei tarvitse ostaa mitään.</translation>
+        </message>
+        <message>
+            <source>This PC came with Windows Home. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>Tämän tietokoneen mukana tuli Windows Home. Sinulta pyydetään Windows 11 Pro -tuoteavainta käyttöönoton aikana.</translation>
+        </message>
+        <message>
+            <source>This PC came with a Windows licence, so it is used. If it is for Windows Home, you will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>Tämän tietokoneen mukana tuli Windows-lisenssi, joten sitä käytetään. Jos se on Windows Home -lisenssi, sinulta pyydetään Windows 11 Pro -tuoteavainta käyttöönoton aikana.</translation>
+        </message>
+        <message>
+            <source>No Windows licence was found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>Tästä tietokoneesta ei löytynyt Windows-lisenssiä. Sinulta pyydetään Windows 11 Pro -tuoteavainta käyttöönoton aikana.</translation>
+        </message>
+        <message>
+            <source>Disk space</source>
+            <translation>Levytila</translation>
+        </message>
+        <message>
+            <source>About 45 GB, so give Wild OS at least 85 GB when you choose where to install.</source>
+            <translation>Noin 45 Gt, joten anna Wild OS:lle vähintään 85 Gt, kun valitset asennuspaikan.</translation>
+        </message>
+        <message>
+            <source>Your choices</source>
+            <translation>Valintasi</translation>
+        </message>
+        <message>
+            <source>Memory Windows may use</source>
+            <translation>Windowsin käytettävissä oleva muisti</translation>
+        </message>
+        <message>
+            <source>Only while a Windows program is open</source>
+            <translation>Vain kun jokin Windows-ohjelma on auki</translation>
+        </message>
+        <message>
+            <source>%1 GB</source>
+            <translation>%1 Gt</translation>
+        </message>
+        <message>
+            <source>When to set it up</source>
+            <translation>Käyttöönoton ajankohta</translation>
+        </message>
+        <message>
+            <source>About 35 minutes in the background. You can use the PC meanwhile</source>
+            <translation>Noin 35 minuuttia taustalla. Voit käyttää tietokonetta sillä aikaa</translation>
+        </message>
+        <message>
+            <source>Straight after install</source>
+            <translation>Heti asennuksen jälkeen</translation>
+        </message>
+        <message>
+            <source>I'll start it later</source>
+            <translation>Aloitan sen myöhemmin</translation>
+        </message>
+        <message>
+            <source>I accept Microsoft's licence terms for Windows 11</source>
+            <translation>Hyväksyn Microsoftin lisenssiehdot Windows 11:lle</translation>
+        </message>
+        <message>
+            <source>I accept Microsoft's licence terms for %1</source>
+            <translation>Hyväksyn Microsoftin lisenssiehdot: %1</translation>
+        </message>
+        <message>
+            <source>Where do you get your games?</source>
+            <translation>Mistä hankit pelisi?</translation>
+        </message>
+        <message>
+            <source>Steam</source>
+            <translation>Steam</translation>
+        </message>
+        <message>
+            <source>The biggest store. Most Windows games on it run here as they are.</source>
+            <translation>Suurin kauppa. Useimmat sen Windows-pelit toimivat täällä sellaisinaan.</translation>
+        </message>
+        <message>
+            <source>Epic Games and GOG</source>
+            <translation>Epic Games ja GOG</translation>
+        </message>
+        <message>
+            <source>Both in one place, through the Heroic app.</source>
+            <translation>Molemmat yhdessä paikassa Heroic-sovelluksen kautta.</translation>
+        </message>
+        <message>
+            <source>Do you play online games with anti-cheat?</source>
+            <translation>Pelaatko verkkopelejä, joissa on huijauksenesto?</translation>
+        </message>
+        <message>
+            <source>Some multiplayer games only start on a PC that can prove it hasn't been tampered with. Saying yes gets this PC ready for them.</source>
+            <translation>Jotkin moninpelit käynnistyvät vain tietokoneessa, joka voi todistaa, ettei sitä ole peukaloitu. Jos vastaat kyllä, tämä tietokone valmistellaan niitä varten.</translation>
+        </message>
+        <message>
+            <source>Started the modern way</source>
+            <translation>Käynnistetty nykyaikaisella tavalla</translation>
+        </message>
+        <message>
+            <source>Started the old way</source>
+            <translation>Käynnistetty vanhalla tavalla</translation>
+        </message>
+        <message>
+            <source>This installer was started in UEFI mode.</source>
+            <translation>Tämä asennusohjelma käynnistettiin UEFI-tilassa.</translation>
+        </message>
+        <message>
+            <source>This installer was started in legacy mode, where anti-cheat can never work. Restart it in UEFI mode first.</source>
+            <translation>Tämä asennusohjelma käynnistettiin vanhassa tilassa (legacy), jossa huijauksenesto ei voi koskaan toimia. Käynnistä se ensin uudelleen UEFI-tilassa.</translation>
+        </message>
+        <message>
+            <source>Secure Boot</source>
+            <translation>Suojattu käynnistys</translation>
+        </message>
+        <message>
+            <source>Switched off. Wild OS walks you through turning it on after the install.</source>
+            <translation>Poissa käytöstä. Wild OS opastaa sinua sen käyttöönotossa asennuksen jälkeen.</translation>
+        </message>
+        <message>
+            <source>Security chip</source>
+            <translation>Turvasiru</translation>
+        </message>
+        <message>
+            <source>This PC has a TPM 2.0 chip.</source>
+            <translation>Tässä tietokoneessa on TPM 2.0 -siru.</translation>
+        </message>
+        <message>
+            <source>These games need a TPM 2.0 chip and this PC doesn't have one.</source>
+            <translation>Nämä pelit tarvitsevat TPM 2.0 -sirun, eikä tässä tietokoneessa ole sellaista.</translation>
+        </message>
+        <message>
+            <source>Turned on for you: 32-bit support, which Steam and many games need.</source>
+            <translation>Otettu käyttöön puolestasi: 32-bittinen tuki, jota Steam ja monet pelit tarvitsevat.</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Ei</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Kyllä</translation>
+        </message>
+    </context>
+    <context>
         <name>show</name>
         <message>
             <source>Prepare disk</source>
@@ -1825,6 +2220,62 @@ Komento ei tuottanut tulostetta.</translation>
         <message>
             <source>Takes about 10 minutes. Keep the computer plugged in; you can keep using this trial while it installs.</source>
             <translation>Kestää noin 10 minuuttia. Pidä tietokone kytkettynä verkkovirtaan. Voit jatkaa tämän kokeiluversion käyttöä asennuksen aikana.</translation>
+        </message>
+        <message>
+            <source>Steam</source>
+            <translation>Steam</translation>
+        </message>
+        <message>
+            <source>Heroic</source>
+            <translation>Heroic</translation>
+        </message>
+        <message>
+            <source>Anti-cheat</source>
+            <translation>Huijauksenesto</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows-ohjelmat</translation>
+        </message>
+        <message>
+            <source>%1 and Music, Videos, PDF and Capture, without the office apps</source>
+            <translation>%1 sekä Musiikki, Videot, PDF ja Kaappaus, ilman toimistosovelluksia</translation>
+        </message>
+        <message>
+            <source>%1 and %2 of the 5 office apps</source>
+            <translation>%1 ja %2 viidestä toimistosovelluksesta</translation>
+        </message>
+        <message>
+            <source>%1 and all the Wild OS apps</source>
+            <translation>%1 ja kaikki Wild OS:n sovellukset</translation>
+        </message>
+        <message>
+            <source>Comes with</source>
+            <translation>Mukana</translation>
+        </message>
+        <message>
+            <source>Runs</source>
+            <translation>Tila</translation>
+        </message>
+        <message>
+            <source>Light on memory</source>
+            <translation>Muistia säästävä</translation>
+        </message>
+        <message>
+            <source>Full experience</source>
+            <translation>Täysi kokemus</translation>
+        </message>
+        <message>
+            <source>After you sign in</source>
+            <translation>Kirjautumisen jälkeen</translation>
+        </message>
+        <message>
+            <source>%1, set up in the background</source>
+            <translation>%1, määritetään taustalla</translation>
+        </message>
+        <message>
+            <source>Nothing more to set up</source>
+            <translation>Ei muuta määritettävää</translation>
         </message>
     </context>
     <context>

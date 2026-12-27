@@ -521,6 +521,26 @@
             <source>Continue</source>
             <translation>Fortsæt</translation>
         </message>
+        <message>
+            <source>Taskbar style</source>
+            <translation>Typografi for proceslinjen</translation>
+        </message>
+        <message>
+            <source>Docked</source>
+            <translation>Forankret</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen, like Windows</source>
+            <translation>Langs skærmens kant, som i Windows</translation>
+        </message>
+        <message>
+            <source>Floating</source>
+            <translation>Flydende</translation>
+        </message>
+        <message>
+            <source>Rounded panels just above the edge</source>
+            <translation>Afrundede paneler lige over kanten</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

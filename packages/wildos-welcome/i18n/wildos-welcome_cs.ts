@@ -521,6 +521,26 @@
             <source>Continue</source>
             <translation>Pokračovat</translation>
         </message>
+        <message>
+            <source>Taskbar style</source>
+            <translation>Styl hlavního panelu</translation>
+        </message>
+        <message>
+            <source>Docked</source>
+            <translation>Ukotvený</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen, like Windows</source>
+            <translation>Podél okraje obrazovky, jako ve Windows</translation>
+        </message>
+        <message>
+            <source>Floating</source>
+            <translation>Plovoucí</translation>
+        </message>
+        <message>
+            <source>Rounded panels just above the edge</source>
+            <translation>Zaoblené panely těsně nad okrajem</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

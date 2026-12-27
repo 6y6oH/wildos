@@ -393,6 +393,113 @@
         </message>
     </context>
     <context>
+        <name>FirstSetupCard</name>
+        <message>
+            <source>Your setup is finished</source>
+            <translation>Käyttöönotto on valmis</translation>
+        </message>
+        <message>
+            <source>Finishing your setup</source>
+            <translation>Viimeistellään käyttöönottoa</translation>
+        </message>
+        <message>
+            <source>Browser</source>
+            <translation>Selain</translation>
+        </message>
+        <message>
+            <source>Steam and 32-bit support</source>
+            <translation>Steam ja 32-bittinen tuki</translation>
+        </message>
+        <message>
+            <source>Heroic, for Epic Games and GOG</source>
+            <translation>Heroic, Epic Gamesia ja GOGia varten</translation>
+        </message>
+        <message>
+            <source>Anti-cheat</source>
+            <translation>Huijauksenesto</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows-ohjelmat</translation>
+        </message>
+        <message>
+            <source>Didn't finish</source>
+            <translation>Ei valmistunut</translation>
+        </message>
+        <message>
+            <source>Needs one restart</source>
+            <translation>Vaatii uudelleenkäynnistyksen</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>Valmis</translation>
+        </message>
+        <message>
+            <source>About %1 min</source>
+            <translation>Noin %1 min</translation>
+        </message>
+        <message>
+            <source>Waiting</source>
+            <translation>Odottaa</translation>
+        </message>
+        <message>
+            <source>Try again, or get it from the Store.</source>
+            <translation>Yritä uudelleen tai hanki se Storesta.</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Windows apps.</source>
+            <translation>Yritä uudelleen tai määritä se Asetuksissa kohdassa Windows-sovellukset.</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Gaming.</source>
+            <translation>Yritä uudelleen tai määritä se Asetuksissa kohdassa Pelaaminen.</translation>
+        </message>
+        <message>
+            <source>Set it up in Settings, Windows apps.</source>
+            <translation>Määritä se Asetuksissa kohdassa Windows-sovellukset.</translation>
+        </message>
+        <message>
+            <source>Some games also need Secure Boot, in Settings, Gaming.</source>
+            <translation>Jotkin pelit tarvitsevat myös suojatun käynnistyksen (Secure Boot). Se on Asetuksissa kohdassa Pelaaminen.</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Piilota</translation>
+        </message>
+        <message>
+            <source>Anti-cheat starts working after a restart. Open apps are asked to save first.</source>
+            <translation>Huijauksenesto alkaa toimia uudelleenkäynnistyksen jälkeen. Avoimia sovelluksia pyydetään ensin tallentamaan.</translation>
+        </message>
+        <message>
+            <source>Everything you chose when installing is ready.</source>
+            <translation>Kaikki asennuksen aikana valitsemasi on valmiina.</translation>
+        </message>
+        <message>
+            <source>You can use the PC while this runs.</source>
+            <translation>Voit käyttää tietokonetta sillä aikaa.</translation>
+        </message>
+        <message>
+            <source>Waiting for the internet. You can use the PC while this runs.</source>
+            <translation>Odotetaan internetyhteyttä. Voit käyttää tietokonetta sillä aikaa.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Myöhemmin</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Sulje</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Käynnistä uudelleen nyt</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Yritä uudelleen</translation>
+        </message>
+    </context>
+    <context>
         <name>GameReadyCard</name>
         <message>
             <source>Restart to finish</source>

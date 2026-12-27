@@ -393,6 +393,113 @@
         </message>
     </context>
     <context>
+        <name>FirstSetupCard</name>
+        <message>
+            <source>Your setup is finished</source>
+            <translation>Configurarea dvs. s-a încheiat</translation>
+        </message>
+        <message>
+            <source>Finishing your setup</source>
+            <translation>Se finalizează configurarea</translation>
+        </message>
+        <message>
+            <source>Browser</source>
+            <translation>Browser</translation>
+        </message>
+        <message>
+            <source>Steam and 32-bit support</source>
+            <translation>Steam și suport pe 32 de biți</translation>
+        </message>
+        <message>
+            <source>Heroic, for Epic Games and GOG</source>
+            <translation>Heroic, pentru Epic Games și GOG</translation>
+        </message>
+        <message>
+            <source>Anti-cheat</source>
+            <translation>Anti-cheat</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Programe Windows</translation>
+        </message>
+        <message>
+            <source>Didn't finish</source>
+            <translation>Nu s-a terminat</translation>
+        </message>
+        <message>
+            <source>Needs one restart</source>
+            <translation>Necesită o repornire</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>Gata</translation>
+        </message>
+        <message>
+            <source>About %1 min</source>
+            <translation>Aproximativ %1 min</translation>
+        </message>
+        <message>
+            <source>Waiting</source>
+            <translation>În așteptare</translation>
+        </message>
+        <message>
+            <source>Try again, or get it from the Store.</source>
+            <translation>Încercați din nou sau instalați din Store.</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Windows apps.</source>
+            <translation>Încercați din nou sau configurați din Setări, Aplicații Windows.</translation>
+        </message>
+        <message>
+            <source>Try again, or set it up in Settings, Gaming.</source>
+            <translation>Încercați din nou sau configurați din Setări, Jocuri.</translation>
+        </message>
+        <message>
+            <source>Set it up in Settings, Windows apps.</source>
+            <translation>Configurați din Setări, Aplicații Windows.</translation>
+        </message>
+        <message>
+            <source>Some games also need Secure Boot, in Settings, Gaming.</source>
+            <translation>Unele jocuri au nevoie și de Boot securizat (Secure Boot), în Setări, Jocuri.</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Ascundere</translation>
+        </message>
+        <message>
+            <source>Anti-cheat starts working after a restart. Open apps are asked to save first.</source>
+            <translation>Anti-cheat începe să funcționeze după o repornire. Aplicațiile deschise vă vor cere mai întâi să salvați.</translation>
+        </message>
+        <message>
+            <source>Everything you chose when installing is ready.</source>
+            <translation>Tot ce ați ales la instalare este gata.</translation>
+        </message>
+        <message>
+            <source>You can use the PC while this runs.</source>
+            <translation>Puteți folosi PC-ul între timp.</translation>
+        </message>
+        <message>
+            <source>Waiting for the internet. You can use the PC while this runs.</source>
+            <translation>Se așteaptă conexiunea la internet. Puteți folosi PC-ul între timp.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Mai târziu</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Închidere</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Repornire acum</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Reîncercare</translation>
+        </message>
+    </context>
+    <context>
         <name>GameReadyCard</name>
         <message>
             <source>Restart to finish</source>

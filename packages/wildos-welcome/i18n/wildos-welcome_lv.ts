@@ -521,6 +521,26 @@
             <source>Continue</source>
             <translation>Turpināt</translation>
         </message>
+        <message>
+            <source>Taskbar style</source>
+            <translation>Uzdevumjoslas stils</translation>
+        </message>
+        <message>
+            <source>Docked</source>
+            <translation>Piestiprināta</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen, like Windows</source>
+            <translation>Gar ekrāna malu, kā Windows</translation>
+        </message>
+        <message>
+            <source>Floating</source>
+            <translation>Peldoša</translation>
+        </message>
+        <message>
+            <source>Rounded panels just above the edge</source>
+            <translation>Noapaļoti paneļi tieši virs malas</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

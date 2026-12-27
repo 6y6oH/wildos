@@ -23,7 +23,9 @@ Window {
 
     // Step 7 is Windows mode (3.9 and 3.10), only when Windows is on this
     // PC and Windows mode is installed.
+    // Not at the first start when the installer has already asked.
     readonly property bool windowsStep: windowsMode.item !== null && windowsMode.item.windowsFound
+                                        && !(setupMode && Setup.windowsAsked)
     // Its two pages: 1 asks (3.9), 2 has the options (3.10).
     property int windowsPage: 1
     // Set up Windows mode was chosen on page 1.

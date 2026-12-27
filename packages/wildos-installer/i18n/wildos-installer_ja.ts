@@ -689,6 +689,62 @@ The installer will quit and all changes will be lost.</source>
             <source>Got it</source>
             <translation>OK</translation>
         </message>
+        <message>
+            <source>Your setup</source>
+            <translation>使い方の設定</translation>
+        </message>
+        <message>
+            <source>A few questions about how you will use this PC. Each yes adds a screen with the details. Anything you skip can be set up later in Settings.</source>
+            <translation>この PC の使い方について、いくつか質問します。「はい」を選ぶたびに、詳しく設定する画面が追加されます。スキップした項目は、後で「設定」からセットアップできます。</translation>
+        </message>
+        <message>
+            <source>Turning on virtualisation</source>
+            <translation>仮想化をオンにする</translation>
+        </message>
+        <message>
+            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
+            <translation>Windows プログラムは、プロセッサの仮想化機能を必要とする Windows の中で動きます。これは PC のファームウェア (ほかの何よりも先に表示されるメニュー) にある設定です。オンにしても、ほかは何も変わりません。</translation>
+        </message>
+        <message>
+            <source>What it is called</source>
+            <translation>設定の名前</translation>
+        </message>
+        <message>
+            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
+            <translation>Intel VT-x、Intel Virtualization Technology、AMD-V、SVM Mode のいずれかです。通常は Advanced、CPU Configuration、Security の下にあります。</translation>
+        </message>
+        <message>
+            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
+            <translation>コンピューターを再起動します。起動中に、Setup または BIOS 用として表示されるキーを押します。多くは F2、Delete、F10、Esc です。</translation>
+        </message>
+        <message>
+            <source>Find the virtualisation setting and set it to Enabled.</source>
+            <translation>仮想化の設定を見つけて、Enabled (有効) にします。</translation>
+        </message>
+        <message>
+            <source>Save and exit, usually with F10, and start this installer again.</source>
+            <translation>保存して終了し (通常は F10)、このインストーラーをもう一度起動します。</translation>
+        </message>
+        <message>
+            <source>Starting the installer in UEFI mode</source>
+            <translation>インストーラーを UEFI モードで起動する</translation>
+        </message>
+        <message>
+            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
+            <translation>このインストーラーは、従来の方式 (レガシ BIOS モード) で起動されました。Wild OS はこのままでも問題なくインストールできますが、アンチチートを使うゲームには、新しい方式の UEFI で起動し、Secure Boot を使う PC が必要です。</translation>
+        </message>
+        <message>
+            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
+            <translation>USB メモリを挿したままコンピューターを再起動します。起動中に、ブート メニューのキーを押します。多くは F12、F11、F8、Esc です。</translation>
+        </message>
+        <message>
+            <source>Pick the USB stick's entry that starts with UEFI.</source>
+            <translation>USB メモリの項目のうち、UEFI で始まるものを選びます。</translation>
+        </message>
+        <message>
+            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
+            <translation>UEFI の項目がない場合は、ファームウェア設定を開き (多くは F2 か Delete)、CSM または Legacy サポートをオフにして保存し、もう一度試してください。</translation>
+        </message>
     </context>
     <context>
         <name>Installer</name>
@@ -998,6 +1054,26 @@ There was no output from the command.</source>
             <source>Close the installer</source>
             <translation>インストーラーを閉じる</translation>
         </message>
+        <message>
+            <source>Accept Microsoft's licence terms to set Windows up straight after install.</source>
+            <translation>インストール後すぐに Windows をセットアップするには、Microsoft のライセンス条項に同意してください。</translation>
+        </message>
+        <message>
+            <source>Later, this is under Settings, Windows apps.</source>
+            <translation>後で「設定」の「Windows アプリ」から設定できます。</translation>
+        </message>
+        <message>
+            <source>Later, this is under Settings, Gaming.</source>
+            <translation>後で「設定」の「ゲーム」から設定できます。</translation>
+        </message>
+        <message>
+            <source>Later, these are in the Store, under Wild OS.</source>
+            <translation>後で Store の「Wild OS」から入手できます。</translation>
+        </message>
+        <message>
+            <source>Anything you skip can be set up later in Settings.</source>
+            <translation>スキップした項目は、後で「設定」からセットアップできます。</translation>
+        </message>
     </context>
     <context>
         <name>calamares-sidebar</name>
@@ -1044,6 +1120,22 @@ There was no output from the command.</source>
         <message>
             <source>Close the installer</source>
             <translation>インストーラーを閉じる</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>使い方の設定</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows プログラム</translation>
+        </message>
+        <message>
+            <source>Games</source>
+            <translation>ゲーム</translation>
+        </message>
+        <message>
+            <source>Apps</source>
+            <translation>アプリ</translation>
         </message>
     </context>
     <context>
@@ -1550,6 +1642,309 @@ There was no output from the command.</source>
         </message>
     </context>
     <context>
+        <name>setup</name>
+        <message>
+            <source>Write</source>
+            <translation>Write</translation>
+        </message>
+        <message>
+            <source>Tables</source>
+            <translation>Tables</translation>
+        </message>
+        <message>
+            <source>Slides</source>
+            <translation>Slides</translation>
+        </message>
+        <message>
+            <source>Mail and Calendar</source>
+            <translation>メールとカレンダー</translation>
+        </message>
+        <message>
+            <source>Notes</source>
+            <translation>メモ</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>使い方の設定</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows プログラム</translation>
+        </message>
+        <message>
+            <source>Games</source>
+            <translation>ゲーム</translation>
+        </message>
+        <message>
+            <source>Apps</source>
+            <translation>アプリ</translation>
+        </message>
+        <message>
+            <source>A few questions. Any answer can be changed later in Settings.</source>
+            <translation>いくつか質問します。どの答えも、後で「設定」から変更できます。</translation>
+        </message>
+        <message>
+            <source>A real copy of Windows runs out of sight. Its programs appear in Start like any other app.</source>
+            <translation>本物の Windows が見えないところで動きます。Windows のプログラムは、ほかのアプリと同じようにスタートに表示されます。</translation>
+        </message>
+        <message>
+            <source>Pick where your games come from. Wild OS installs those and turns on what they need.</source>
+            <translation>ゲームの入手先を選んでください。Wild OS がそれらをインストールし、必要な機能をオンにします。</translation>
+        </message>
+        <message>
+            <source>Untick anything you don't want. It all stays in the Store.</source>
+            <translation>不要なものはチェックを外してください。どれも後で Store から入手できます。</translation>
+        </message>
+        <message>
+            <source>Do you want to run Windows programs?</source>
+            <translation>Windows プログラムを使いますか?</translation>
+        </message>
+        <message>
+            <source>Microsoft Office and other Windows programs open beside your other apps, using a real copy of Windows kept in the background.</source>
+            <translation>Microsoft Office などの Windows プログラムを、ほかのアプリと並べて開けます。バックグラウンドで動く本物の Windows を使います。</translation>
+        </message>
+        <message>
+            <source>This PC has %1 GB of memory and this needs 8 GB, so it can't be turned on here.</source>
+            <translation>この PC のメモリは %1 GB です。この機能には 8 GB 必要なため、ここではオンにできません。</translation>
+        </message>
+        <message>
+            <source>Takes about 45 GB of disk, 8 GB of memory and a Windows 11 Pro licence.</source>
+            <translation>約 45 GB のディスク、8 GB のメモリ、Windows 11 Pro のライセンスが必要です。</translation>
+        </message>
+        <message>
+            <source>Do you want to play games?</source>
+            <translation>ゲームをしますか?</translation>
+        </message>
+        <message>
+            <source>Sets this PC up for Steam. Most Windows games run here without Windows.</source>
+            <translation>この PC で Steam を使えるようにします。ほとんどの Windows ゲームは、Windows がなくてもここで動きます。</translation>
+        </message>
+        <message>
+            <source>Takes a few minutes after install, plus disk space for the games.</source>
+            <translation>インストール後に数分かかります。ゲーム用のディスク領域も必要です。</translation>
+        </message>
+        <message>
+            <source>Do you want the Wild OS apps?</source>
+            <translation>Wild OS のアプリを使いますか?</translation>
+        </message>
+        <message>
+            <source>Wild OS comes with its own office apps: Write for documents, Tables for spreadsheets and Slides for presentations, plus Mail, Calendar and Notes. Music, Videos, PDF and Capture come either way.</source>
+            <translation>Wild OS には独自のオフィス アプリがあります。文書用の Write、表計算用の Tables、プレゼンテーション用の Slides、それにメール、カレンダー、メモです。ミュージック、ビデオ、PDF、Capture は、どちらを選んでも付属します。</translation>
+        </message>
+        <message>
+            <source>Yes, all of them</source>
+            <translation>はい、すべて使います</translation>
+        </message>
+        <message>
+            <source>Let me choose</source>
+            <translation>自分で選びます</translation>
+        </message>
+        <message>
+            <source>No, keep it bare</source>
+            <translation>いいえ、最小限にします</translation>
+        </message>
+        <message>
+            <source>Which browser do you want?</source>
+            <translation>どのブラウザーを使いますか?</translation>
+        </message>
+        <message>
+            <source>Brave is built in and blocks adverts and trackers. Any other is installed when you first sign in and becomes your default.</source>
+            <translation>Brave は最初から入っていて、広告とトラッカーをブロックします。ほかのブラウザーは最初のサインイン時にインストールされ、既定のブラウザーになります。</translation>
+        </message>
+        <message>
+            <source>How should Wild OS run?</source>
+            <translation>Wild OS をどのように動かしますか?</translation>
+        </message>
+        <message>
+            <source>Full experience</source>
+            <translation>フル機能</translation>
+        </message>
+        <message>
+            <source>Glass, animations and widgets, tuned for speed. Best with 8 GB of memory or more.</source>
+            <translation>ガラス効果、アニメーション、ウィジェットを、速さを保ちながら使えます。メモリが 8 GB 以上の PC に最適です。</translation>
+        </message>
+        <message>
+            <source>Light on memory</source>
+            <translation>メモリ節約</translation>
+        </message>
+        <message>
+            <source>Less running in the background, and memory compressed when idle. Best on older PCs.</source>
+            <translation>バックグラウンドの動作を減らし、使っていないメモリを圧縮します。古い PC に最適です。</translation>
+        </message>
+        <message>
+            <source>Can this PC do it?</source>
+            <translation>この PC で使えますか?</translation>
+        </message>
+        <message>
+            <source>Memory</source>
+            <translation>メモリ</translation>
+        </message>
+        <message>
+            <source>%1 GB in this PC. It needs 8 GB.</source>
+            <translation>この PC は %1 GB です。8 GB 必要です。</translation>
+        </message>
+        <message>
+            <source>Virtualisation</source>
+            <translation>仮想化</translation>
+        </message>
+        <message>
+            <source>Switched on.</source>
+            <translation>オンになっています。</translation>
+        </message>
+        <message>
+            <source>Switched off in this PC's firmware. It has to be on first, and takes a minute.</source>
+            <translation>この PC のファームウェアでオフになっています。先にオンにする必要があります。1 分ほどで済みます。</translation>
+        </message>
+        <message>
+            <source>Show me how</source>
+            <translation>手順を見る</translation>
+        </message>
+        <message>
+            <source>Windows licence</source>
+            <translation>Windows ライセンス</translation>
+        </message>
+        <message>
+            <source>This PC came with Windows 11 Pro, so its own licence is used. Nothing to buy.</source>
+            <translation>この PC には Windows 11 Pro が付属していたため、そのライセンスを使います。何も購入する必要はありません。</translation>
+        </message>
+        <message>
+            <source>This PC came with Windows Home. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>この PC には Windows Home が付属していました。セットアップ中に Windows 11 Pro のキーの入力を求められます。</translation>
+        </message>
+        <message>
+            <source>This PC came with a Windows licence, so it is used. If it is for Windows Home, you will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>この PC には Windows ライセンスが付属していたため、それを使います。Windows Home のライセンスの場合は、セットアップ中に Windows 11 Pro のキーの入力を求められます。</translation>
+        </message>
+        <message>
+            <source>No Windows licence was found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>この PC には Windows ライセンスが見つかりませんでした。セットアップ中に Windows 11 Pro のキーの入力を求められます。</translation>
+        </message>
+        <message>
+            <source>Disk space</source>
+            <translation>ディスク領域</translation>
+        </message>
+        <message>
+            <source>About 45 GB, so give Wild OS at least 85 GB when you choose where to install.</source>
+            <translation>約 45 GB 使うため、インストール先を選ぶときは Wild OS に 85 GB 以上を割り当ててください。</translation>
+        </message>
+        <message>
+            <source>Your choices</source>
+            <translation>選択内容</translation>
+        </message>
+        <message>
+            <source>Memory Windows may use</source>
+            <translation>Windows が使えるメモリ</translation>
+        </message>
+        <message>
+            <source>Only while a Windows program is open</source>
+            <translation>Windows プログラムを開いている間だけ使います</translation>
+        </message>
+        <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>When to set it up</source>
+            <translation>セットアップする時期</translation>
+        </message>
+        <message>
+            <source>About 35 minutes in the background. You can use the PC meanwhile</source>
+            <translation>バックグラウンドで約 35 分かかります。その間も PC を使えます</translation>
+        </message>
+        <message>
+            <source>Straight after install</source>
+            <translation>インストール後すぐ</translation>
+        </message>
+        <message>
+            <source>I'll start it later</source>
+            <translation>後で自分で始める</translation>
+        </message>
+        <message>
+            <source>I accept Microsoft's licence terms for Windows 11</source>
+            <translation>Windows 11 に関する Microsoft のライセンス条項に同意します</translation>
+        </message>
+        <message>
+            <source>I accept Microsoft's licence terms for %1</source>
+            <translation>%1 に関する Microsoft のライセンス条項に同意します</translation>
+        </message>
+        <message>
+            <source>Where do you get your games?</source>
+            <translation>ゲームはどこで入手しますか?</translation>
+        </message>
+        <message>
+            <source>Steam</source>
+            <translation>Steam</translation>
+        </message>
+        <message>
+            <source>The biggest store. Most Windows games on it run here as they are.</source>
+            <translation>最大のストアです。ここにあるほとんどの Windows ゲームは、そのまま動きます。</translation>
+        </message>
+        <message>
+            <source>Epic Games and GOG</source>
+            <translation>Epic Games と GOG</translation>
+        </message>
+        <message>
+            <source>Both in one place, through the Heroic app.</source>
+            <translation>Heroic アプリで、両方を 1 か所から使えます。</translation>
+        </message>
+        <message>
+            <source>Do you play online games with anti-cheat?</source>
+            <translation>アンチチートを使うオンライン ゲームをしますか?</translation>
+        </message>
+        <message>
+            <source>Some multiplayer games only start on a PC that can prove it hasn't been tampered with. Saying yes gets this PC ready for them.</source>
+            <translation>一部のマルチプレイヤー ゲームは、改ざんされていないことを証明できる PC でしか起動しません。「はい」を選ぶと、この PC をそうしたゲームに対応させます。</translation>
+        </message>
+        <message>
+            <source>Started the modern way</source>
+            <translation>新しい方式で起動</translation>
+        </message>
+        <message>
+            <source>Started the old way</source>
+            <translation>従来の方式で起動</translation>
+        </message>
+        <message>
+            <source>This installer was started in UEFI mode.</source>
+            <translation>このインストーラーは UEFI モードで起動されました。</translation>
+        </message>
+        <message>
+            <source>This installer was started in legacy mode, where anti-cheat can never work. Restart it in UEFI mode first.</source>
+            <translation>このインストーラーはレガシ モードで起動されました。このモードではアンチチートは動きません。先に UEFI モードで起動し直してください。</translation>
+        </message>
+        <message>
+            <source>Secure Boot</source>
+            <translation>セキュア ブート</translation>
+        </message>
+        <message>
+            <source>Switched off. Wild OS walks you through turning it on after the install.</source>
+            <translation>オフになっています。インストール後に、オンにする手順を Wild OS が案内します。</translation>
+        </message>
+        <message>
+            <source>Security chip</source>
+            <translation>セキュリティ チップ</translation>
+        </message>
+        <message>
+            <source>This PC has a TPM 2.0 chip.</source>
+            <translation>この PC には TPM 2.0 チップがあります。</translation>
+        </message>
+        <message>
+            <source>These games need a TPM 2.0 chip and this PC doesn't have one.</source>
+            <translation>これらのゲームには TPM 2.0 チップが必要ですが、この PC にはありません。</translation>
+        </message>
+        <message>
+            <source>Turned on for you: 32-bit support, which Steam and many games need.</source>
+            <translation>自動でオンになる機能: 32 ビット サポート。Steam と多くのゲームに必要です。</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>いいえ</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>はい</translation>
+        </message>
+    </context>
+    <context>
         <name>show</name>
         <message>
             <source>Prepare disk</source>
@@ -1822,6 +2217,62 @@ There was no output from the command.</source>
         <message>
             <source>Takes about 10 minutes. Keep the computer plugged in; you can keep using this trial while it installs.</source>
             <translation>約 10 分かかります。コンピューターを電源に接続したままにしてください。インストール中も、このお試し環境を使い続けられます。</translation>
+        </message>
+        <message>
+            <source>Steam</source>
+            <translation>Steam</translation>
+        </message>
+        <message>
+            <source>Heroic</source>
+            <translation>Heroic</translation>
+        </message>
+        <message>
+            <source>Anti-cheat</source>
+            <translation>アンチチート</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows プログラム</translation>
+        </message>
+        <message>
+            <source>%1 and Music, Videos, PDF and Capture, without the office apps</source>
+            <translation>%1、ミュージック、ビデオ、PDF、Capture (オフィス アプリなし)</translation>
+        </message>
+        <message>
+            <source>%1 and %2 of the 5 office apps</source>
+            <translation>%1 と、5 つのオフィス アプリのうち %2 個</translation>
+        </message>
+        <message>
+            <source>%1 and all the Wild OS apps</source>
+            <translation>%1 と Wild OS のすべてのアプリ</translation>
+        </message>
+        <message>
+            <source>Comes with</source>
+            <translation>付属アプリ</translation>
+        </message>
+        <message>
+            <source>Runs</source>
+            <translation>動作</translation>
+        </message>
+        <message>
+            <source>Light on memory</source>
+            <translation>メモリ節約</translation>
+        </message>
+        <message>
+            <source>Full experience</source>
+            <translation>フル機能</translation>
+        </message>
+        <message>
+            <source>After you sign in</source>
+            <translation>サインイン後</translation>
+        </message>
+        <message>
+            <source>%1, set up in the background</source>
+            <translation>%1 (バックグラウンドでセットアップ)</translation>
+        </message>
+        <message>
+            <source>Nothing more to set up</source>
+            <translation>ほかにセットアップするものはありません</translation>
         </message>
     </context>
     <context>

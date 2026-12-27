@@ -690,6 +690,62 @@ The installer will quit and all changes will be lost.</source>
             <source>Got it</source>
             <translation>Nakuha ko</translation>
         </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Ang setup mo</translation>
+        </message>
+        <message>
+            <source>A few questions about how you will use this PC. Each yes adds a screen with the details. Anything you skip can be set up later in Settings.</source>
+            <translation>Ilang tanong tungkol sa kung paano mo gagamitin ang PC na ito. Bawat Oo ay may idinaragdag na screen para sa mga detalye. Puwedeng i-set up mamaya sa Mga Setting ang anumang lalaktawan mo.</translation>
+        </message>
+        <message>
+            <source>Turning on virtualisation</source>
+            <translation>Pag-on ng virtualization</translation>
+        </message>
+        <message>
+            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
+            <translation>Tumatakbo ang mga Windows program sa isang kopya ng Windows na nangangailangan ng virtualization ng processor. Setting ito sa firmware ng PC, ang menu na ipinapakita nito bago magsimula ang anuman. Walang ibang nababago kapag in-on ito.</translation>
+        </message>
+        <message>
+            <source>What it is called</source>
+            <translation>Ano ang tawag dito</translation>
+        </message>
+        <message>
+            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
+            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V o SVM Mode. Karaniwang nasa ilalim ito ng Advanced, CPU Configuration o Security.</translation>
+        </message>
+        <message>
+            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
+            <translation>I-restart ang computer. Habang nagsisimula ito, pindutin ang key na ipinapakita nito para sa Setup o BIOS, kadalasan F2, Delete, F10 o Esc.</translation>
+        </message>
+        <message>
+            <source>Find the virtualisation setting and set it to Enabled.</source>
+            <translation>Hanapin ang setting ng virtualization at itakda ito sa Enabled.</translation>
+        </message>
+        <message>
+            <source>Save and exit, usually with F10, and start this installer again.</source>
+            <translation>I-save at lumabas, karaniwang gamit ang F10, at simulan muli ang installer na ito.</translation>
+        </message>
+        <message>
+            <source>Starting the installer in UEFI mode</source>
+            <translation>Pagsisimula ng installer sa UEFI mode</translation>
+        </message>
+        <message>
+            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
+            <translation>Sinimulan ang installer na ito sa lumang paraan, ang legacy BIOS mode. Maayos na nai-install ang Wild OS nang ganoon, pero kailangan ng mga larong may anti-cheat ng PC na sinimulan sa makabagong paraan, ang UEFI, na may Secure Boot.</translation>
+        </message>
+        <message>
+            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
+            <translation>I-restart ang computer nang nakasaksak ang USB stick. Habang nagsisimula ito, pindutin ang key para sa boot menu, kadalasan F12, F11, F8 o Esc.</translation>
+        </message>
+        <message>
+            <source>Pick the USB stick's entry that starts with UEFI.</source>
+            <translation>Piliin ang entry ng USB stick na nagsisimula sa UEFI.</translation>
+        </message>
+        <message>
+            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
+            <translation>Kung walang UEFI entry, buksan ang mga setting ng firmware (kadalasan F2 o Delete), i-off ang suporta sa CSM o Legacy, i-save at subukang muli.</translation>
+        </message>
     </context>
     <context>
         <name>Installer</name>
@@ -999,6 +1055,26 @@ Walang output mula sa command.</translation>
             <source>Close the installer</source>
             <translation>Isara ang installer</translation>
         </message>
+        <message>
+            <source>Accept Microsoft's licence terms to set Windows up straight after install.</source>
+            <translation>Tanggapin ang mga tuntunin sa lisensya ng Microsoft para ma-set up ang Windows pagkatapos mismo ng pag-install.</translation>
+        </message>
+        <message>
+            <source>Later, this is under Settings, Windows apps.</source>
+            <translation>Sa susunod, nasa Mga Setting ito, sa Mga Windows app.</translation>
+        </message>
+        <message>
+            <source>Later, this is under Settings, Gaming.</source>
+            <translation>Sa susunod, nasa Mga Setting ito, sa Paglalaro.</translation>
+        </message>
+        <message>
+            <source>Later, these are in the Store, under Wild OS.</source>
+            <translation>Sa susunod, nasa Store ang mga ito, sa ilalim ng Wild OS.</translation>
+        </message>
+        <message>
+            <source>Anything you skip can be set up later in Settings.</source>
+            <translation>Puwedeng i-set up mamaya sa Mga Setting ang anumang lalaktawan mo.</translation>
+        </message>
     </context>
     <context>
         <name>calamares-sidebar</name>
@@ -1045,6 +1121,22 @@ Walang output mula sa command.</translation>
         <message>
             <source>Close the installer</source>
             <translation>Isara ang installer</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Ang setup mo</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Mga Windows program</translation>
+        </message>
+        <message>
+            <source>Games</source>
+            <translation>Mga Laro</translation>
+        </message>
+        <message>
+            <source>Apps</source>
+            <translation>Mga App</translation>
         </message>
     </context>
     <context>
@@ -1551,6 +1643,309 @@ Walang output mula sa command.</translation>
         </message>
     </context>
     <context>
+        <name>setup</name>
+        <message>
+            <source>Write</source>
+            <translation>Write</translation>
+        </message>
+        <message>
+            <source>Tables</source>
+            <translation>Tables</translation>
+        </message>
+        <message>
+            <source>Slides</source>
+            <translation>Slides</translation>
+        </message>
+        <message>
+            <source>Mail and Calendar</source>
+            <translation>Mail at Kalendaryo</translation>
+        </message>
+        <message>
+            <source>Notes</source>
+            <translation>Mga Tala</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Ang setup mo</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Mga Windows program</translation>
+        </message>
+        <message>
+            <source>Games</source>
+            <translation>Mga Laro</translation>
+        </message>
+        <message>
+            <source>Apps</source>
+            <translation>Mga App</translation>
+        </message>
+        <message>
+            <source>A few questions. Any answer can be changed later in Settings.</source>
+            <translation>Ilang tanong lang. Puwedeng baguhin mamaya sa Mga Setting ang anumang sagot.</translation>
+        </message>
+        <message>
+            <source>A real copy of Windows runs out of sight. Its programs appear in Start like any other app.</source>
+            <translation>Tumatakbo nang hindi nakikita ang isang totoong kopya ng Windows. Lumalabas sa Start ang mga program nito gaya ng ibang app.</translation>
+        </message>
+        <message>
+            <source>Pick where your games come from. Wild OS installs those and turns on what they need.</source>
+            <translation>Piliin kung saan galing ang mga laro mo. Ini-install ng Wild OS ang mga iyon at ino-on ang mga kailangan nila.</translation>
+        </message>
+        <message>
+            <source>Untick anything you don't want. It all stays in the Store.</source>
+            <translation>Alisan ng check ang anumang ayaw mo. Mananatili ang lahat ng ito sa Store.</translation>
+        </message>
+        <message>
+            <source>Do you want to run Windows programs?</source>
+            <translation>Gusto mo bang magpatakbo ng mga Windows program?</translation>
+        </message>
+        <message>
+            <source>Microsoft Office and other Windows programs open beside your other apps, using a real copy of Windows kept in the background.</source>
+            <translation>Bumubukas ang Microsoft Office at iba pang Windows program sa tabi ng iba mong app, gamit ang isang totoong kopya ng Windows na nasa background.</translation>
+        </message>
+        <message>
+            <source>This PC has %1 GB of memory and this needs 8 GB, so it can't be turned on here.</source>
+            <translation>May %1 GB na memory ang PC na ito at 8 GB ang kailangan nito, kaya hindi ito ma-o-on dito.</translation>
+        </message>
+        <message>
+            <source>Takes about 45 GB of disk, 8 GB of memory and a Windows 11 Pro licence.</source>
+            <translation>Kailangan ng humigit-kumulang 45 GB sa disk, 8 GB na memory at lisensya ng Windows 11 Pro.</translation>
+        </message>
+        <message>
+            <source>Do you want to play games?</source>
+            <translation>Gusto mo bang maglaro?</translation>
+        </message>
+        <message>
+            <source>Sets this PC up for Steam. Most Windows games run here without Windows.</source>
+            <translation>Inihahanda ang PC na ito para sa Steam. Tumatakbo rito ang karamihan ng mga laro sa Windows kahit walang Windows.</translation>
+        </message>
+        <message>
+            <source>Takes a few minutes after install, plus disk space for the games.</source>
+            <translation>Tumatagal nang ilang minuto pagkatapos ng pag-install, at kailangan din ng espasyo sa disk para sa mga laro.</translation>
+        </message>
+        <message>
+            <source>Do you want the Wild OS apps?</source>
+            <translation>Gusto mo ba ang mga app ng Wild OS?</translation>
+        </message>
+        <message>
+            <source>Wild OS comes with its own office apps: Write for documents, Tables for spreadsheets and Slides for presentations, plus Mail, Calendar and Notes. Music, Videos, PDF and Capture come either way.</source>
+            <translation>May sariling mga office app ang Wild OS: Write para sa mga dokumento, Tables para sa mga spreadsheet at Slides para sa mga presentasyon, at mayroon ding Mail, Kalendaryo at Mga Tala. Kasama ang Musika, Mga Video, PDF at Capture anuman ang piliin mo.</translation>
+        </message>
+        <message>
+            <source>Yes, all of them</source>
+            <translation>Oo, lahat</translation>
+        </message>
+        <message>
+            <source>Let me choose</source>
+            <translation>Ako ang pipili</translation>
+        </message>
+        <message>
+            <source>No, keep it bare</source>
+            <translation>Hindi, simple lang</translation>
+        </message>
+        <message>
+            <source>Which browser do you want?</source>
+            <translation>Aling browser ang gusto mo?</translation>
+        </message>
+        <message>
+            <source>Brave is built in and blocks adverts and trackers. Any other is installed when you first sign in and becomes your default.</source>
+            <translation>Built-in ang Brave at bina-block nito ang mga ad at tracker. Ini-install ang ibang browser sa una mong pag-sign in at iyon ang magiging default mo.</translation>
+        </message>
+        <message>
+            <source>How should Wild OS run?</source>
+            <translation>Paano dapat tumakbo ang Wild OS?</translation>
+        </message>
+        <message>
+            <source>Full experience</source>
+            <translation>Buong karanasan</translation>
+        </message>
+        <message>
+            <source>Glass, animations and widgets, tuned for speed. Best with 8 GB of memory or more.</source>
+            <translation>Glass effect, mga animation at mga widget, na inayos para maging mabilis. Pinakamainam kung 8 GB o higit pa ang memory.</translation>
+        </message>
+        <message>
+            <source>Light on memory</source>
+            <translation>Tipid sa memory</translation>
+        </message>
+        <message>
+            <source>Less running in the background, and memory compressed when idle. Best on older PCs.</source>
+            <translation>Mas kaunti ang tumatakbo sa background, at kino-compress ang memory kapag hindi ginagamit. Pinakamainam sa mga lumang PC.</translation>
+        </message>
+        <message>
+            <source>Can this PC do it?</source>
+            <translation>Kaya ba ito ng PC na ito?</translation>
+        </message>
+        <message>
+            <source>Memory</source>
+            <translation>Memory</translation>
+        </message>
+        <message>
+            <source>%1 GB in this PC. It needs 8 GB.</source>
+            <translation>%1 GB ang nasa PC na ito. 8 GB ang kailangan.</translation>
+        </message>
+        <message>
+            <source>Virtualisation</source>
+            <translation>Virtualization</translation>
+        </message>
+        <message>
+            <source>Switched on.</source>
+            <translation>Naka-on.</translation>
+        </message>
+        <message>
+            <source>Switched off in this PC's firmware. It has to be on first, and takes a minute.</source>
+            <translation>Naka-off sa firmware ng PC na ito. Kailangan muna itong i-on, at isang minuto lang ito.</translation>
+        </message>
+        <message>
+            <source>Show me how</source>
+            <translation>Ipakita kung paano</translation>
+        </message>
+        <message>
+            <source>Windows licence</source>
+            <translation>Lisensya ng Windows</translation>
+        </message>
+        <message>
+            <source>This PC came with Windows 11 Pro, so its own licence is used. Nothing to buy.</source>
+            <translation>May kasamang Windows 11 Pro ang PC na ito, kaya ang sarili nitong lisensya ang gagamitin. Walang kailangang bilhin.</translation>
+        </message>
+        <message>
+            <source>This PC came with Windows Home. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>May kasamang Windows Home ang PC na ito. Hihingan ka ng key ng Windows 11 Pro habang nagse-set up.</translation>
+        </message>
+        <message>
+            <source>This PC came with a Windows licence, so it is used. If it is for Windows Home, you will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>May kasamang lisensya ng Windows ang PC na ito, kaya iyon ang gagamitin. Kung para sa Windows Home ito, hihingan ka ng key ng Windows 11 Pro habang nagse-set up.</translation>
+        </message>
+        <message>
+            <source>No Windows licence was found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>Walang nakitang lisensya ng Windows sa PC na ito. Hihingan ka ng key ng Windows 11 Pro habang nagse-set up.</translation>
+        </message>
+        <message>
+            <source>Disk space</source>
+            <translation>Espasyo sa disk</translation>
+        </message>
+        <message>
+            <source>About 45 GB, so give Wild OS at least 85 GB when you choose where to install.</source>
+            <translation>Mga 45 GB, kaya bigyan ang Wild OS ng hindi bababa sa 85 GB kapag pinili mo kung saan ito i-install.</translation>
+        </message>
+        <message>
+            <source>Your choices</source>
+            <translation>Mga pinili mo</translation>
+        </message>
+        <message>
+            <source>Memory Windows may use</source>
+            <translation>Memory na magagamit ng Windows</translation>
+        </message>
+        <message>
+            <source>Only while a Windows program is open</source>
+            <translation>Habang may nakabukas na Windows program lang</translation>
+        </message>
+        <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>When to set it up</source>
+            <translation>Kailan ito ise-set up</translation>
+        </message>
+        <message>
+            <source>About 35 minutes in the background. You can use the PC meanwhile</source>
+            <translation>Mga 35 minuto sa background. Magagamit mo ang PC habang ginagawa ito</translation>
+        </message>
+        <message>
+            <source>Straight after install</source>
+            <translation>Pagkatapos mismo ng pag-install</translation>
+        </message>
+        <message>
+            <source>I'll start it later</source>
+            <translation>Sisimulan ko ito mamaya</translation>
+        </message>
+        <message>
+            <source>I accept Microsoft's licence terms for Windows 11</source>
+            <translation>Tinatanggap ko ang mga tuntunin sa lisensya ng Microsoft para sa Windows 11</translation>
+        </message>
+        <message>
+            <source>I accept Microsoft's licence terms for %1</source>
+            <translation>Tinatanggap ko ang mga tuntunin sa lisensya ng Microsoft para sa %1</translation>
+        </message>
+        <message>
+            <source>Where do you get your games?</source>
+            <translation>Saan mo kinukuha ang mga laro mo?</translation>
+        </message>
+        <message>
+            <source>Steam</source>
+            <translation>Steam</translation>
+        </message>
+        <message>
+            <source>The biggest store. Most Windows games on it run here as they are.</source>
+            <translation>Ang pinakamalaking store. Tumatakbo agad dito ang karamihan ng mga laro sa Windows na naroon.</translation>
+        </message>
+        <message>
+            <source>Epic Games and GOG</source>
+            <translation>Epic Games at GOG</translation>
+        </message>
+        <message>
+            <source>Both in one place, through the Heroic app.</source>
+            <translation>Parehong nasa iisang lugar, sa pamamagitan ng Heroic app.</translation>
+        </message>
+        <message>
+            <source>Do you play online games with anti-cheat?</source>
+            <translation>Naglalaro ka ba ng mga online game na may anti-cheat?</translation>
+        </message>
+        <message>
+            <source>Some multiplayer games only start on a PC that can prove it hasn't been tampered with. Saying yes gets this PC ready for them.</source>
+            <translation>May mga multiplayer na laro na nagsisimula lang sa PC na kayang patunayang hindi ito pinakialaman. Kapag Oo ang sagot mo, ihahanda ang PC na ito para sa mga iyon.</translation>
+        </message>
+        <message>
+            <source>Started the modern way</source>
+            <translation>Sinimulan sa makabagong paraan</translation>
+        </message>
+        <message>
+            <source>Started the old way</source>
+            <translation>Sinimulan sa lumang paraan</translation>
+        </message>
+        <message>
+            <source>This installer was started in UEFI mode.</source>
+            <translation>Sinimulan ang installer na ito sa UEFI mode.</translation>
+        </message>
+        <message>
+            <source>This installer was started in legacy mode, where anti-cheat can never work. Restart it in UEFI mode first.</source>
+            <translation>Sinimulan ang installer na ito sa legacy mode, kung saan hindi kailanman gagana ang anti-cheat. I-restart muna ito sa UEFI mode.</translation>
+        </message>
+        <message>
+            <source>Secure Boot</source>
+            <translation>Secure Boot</translation>
+        </message>
+        <message>
+            <source>Switched off. Wild OS walks you through turning it on after the install.</source>
+            <translation>Naka-off. Gagabayan ka ng Wild OS sa pag-on nito pagkatapos ng pag-install.</translation>
+        </message>
+        <message>
+            <source>Security chip</source>
+            <translation>Security chip</translation>
+        </message>
+        <message>
+            <source>This PC has a TPM 2.0 chip.</source>
+            <translation>May TPM 2.0 chip ang PC na ito.</translation>
+        </message>
+        <message>
+            <source>These games need a TPM 2.0 chip and this PC doesn't have one.</source>
+            <translation>Kailangan ng mga larong ito ng TPM 2.0 chip at wala nito ang PC na ito.</translation>
+        </message>
+        <message>
+            <source>Turned on for you: 32-bit support, which Steam and many games need.</source>
+            <translation>In-on para sa iyo: suporta sa 32-bit, na kailangan ng Steam at ng maraming laro.</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Hindi</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Oo</translation>
+        </message>
+    </context>
+    <context>
         <name>show</name>
         <message>
             <source>Prepare disk</source>
@@ -1825,6 +2220,62 @@ Walang output mula sa command.</translation>
         <message>
             <source>Takes about 10 minutes. Keep the computer plugged in; you can keep using this trial while it installs.</source>
             <translation>Mga 10 minuto ito. Panatilihing nakasaksak ang computer; puwede mong patuloy na gamitin ang trial na ito habang nag-i-install.</translation>
+        </message>
+        <message>
+            <source>Steam</source>
+            <translation>Steam</translation>
+        </message>
+        <message>
+            <source>Heroic</source>
+            <translation>Heroic</translation>
+        </message>
+        <message>
+            <source>Anti-cheat</source>
+            <translation>Anti-cheat</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Mga Windows program</translation>
+        </message>
+        <message>
+            <source>%1 and Music, Videos, PDF and Capture, without the office apps</source>
+            <translation>%1 at Musika, Mga Video, PDF at Capture, nang walang mga office app</translation>
+        </message>
+        <message>
+            <source>%1 and %2 of the 5 office apps</source>
+            <translation>%1 at %2 sa 5 office app</translation>
+        </message>
+        <message>
+            <source>%1 and all the Wild OS apps</source>
+            <translation>%1 at lahat ng app ng Wild OS</translation>
+        </message>
+        <message>
+            <source>Comes with</source>
+            <translation>Kasama</translation>
+        </message>
+        <message>
+            <source>Runs</source>
+            <translation>Pagtakbo</translation>
+        </message>
+        <message>
+            <source>Light on memory</source>
+            <translation>Tipid sa memory</translation>
+        </message>
+        <message>
+            <source>Full experience</source>
+            <translation>Buong karanasan</translation>
+        </message>
+        <message>
+            <source>After you sign in</source>
+            <translation>Pagka-sign in mo</translation>
+        </message>
+        <message>
+            <source>%1, set up in the background</source>
+            <translation>%1, ise-set up sa background</translation>
+        </message>
+        <message>
+            <source>Nothing more to set up</source>
+            <translation>Wala nang kailangang i-set up</translation>
         </message>
     </context>
     <context>

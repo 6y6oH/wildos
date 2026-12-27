@@ -521,6 +521,26 @@
             <source>Continue</source>
             <translation>続行</translation>
         </message>
+        <message>
+            <source>Taskbar style</source>
+            <translation>タスクバーのスタイル</translation>
+        </message>
+        <message>
+            <source>Docked</source>
+            <translation>固定</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen, like Windows</source>
+            <translation>Windows のように画面の端に沿って表示</translation>
+        </message>
+        <message>
+            <source>Floating</source>
+            <translation>フローティング</translation>
+        </message>
+        <message>
+            <source>Rounded panels just above the edge</source>
+            <translation>画面の端から少し浮いた角丸のパネル</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

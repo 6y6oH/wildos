@@ -689,6 +689,62 @@ The installer will quit and all changes will be lost.</source>
             <source>Got it</source>
             <translation>확인</translation>
         </message>
+        <message>
+            <source>Your setup</source>
+            <translation>내 설정</translation>
+        </message>
+        <message>
+            <source>A few questions about how you will use this PC. Each yes adds a screen with the details. Anything you skip can be set up later in Settings.</source>
+            <translation>이 PC를 어떻게 사용할지 몇 가지 질문합니다. "예"를 선택할 때마다 자세한 내용을 정하는 화면이 추가됩니다. 건너뛴 항목은 나중에 설정에서 설정할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Turning on virtualisation</source>
+            <translation>가상화 켜기</translation>
+        </message>
+        <message>
+            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
+            <translation>Windows 프로그램은 프로세서의 가상화 기능이 필요한 별도의 Windows에서 실행됩니다. 가상화는 다른 것이 시작되기 전에 나오는 메뉴인 PC 펌웨어에 있는 설정입니다. 켜도 다른 것은 바뀌지 않습니다.</translation>
+        </message>
+        <message>
+            <source>What it is called</source>
+            <translation>설정 이름</translation>
+        </message>
+        <message>
+            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
+            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V 또는 SVM Mode입니다. 보통 Advanced, CPU Configuration 또는 Security 아래에 있습니다.</translation>
+        </message>
+        <message>
+            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
+            <translation>컴퓨터를 다시 시작하세요. 시작될 때 화면에 표시되는 Setup 또는 BIOS 키를 누르세요. 보통 F2, Delete, F10 또는 Esc입니다.</translation>
+        </message>
+        <message>
+            <source>Find the virtualisation setting and set it to Enabled.</source>
+            <translation>가상화 설정을 찾아 Enabled(사용)로 바꾸세요.</translation>
+        </message>
+        <message>
+            <source>Save and exit, usually with F10, and start this installer again.</source>
+            <translation>저장하고 종료한 다음(보통 F10) 이 설치 관리자를 다시 시작하세요.</translation>
+        </message>
+        <message>
+            <source>Starting the installer in UEFI mode</source>
+            <translation>UEFI 모드로 설치 관리자 시작하기</translation>
+        </message>
+        <message>
+            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
+            <translation>이 설치 관리자는 예전 방식인 레거시 BIOS 모드로 시작되었습니다. Wild OS는 이대로도 잘 설치되지만, 안티치트를 쓰는 게임에는 최신 방식인 UEFI로 시작하고 Secure Boot를 사용하는 PC가 필요합니다.</translation>
+        </message>
+        <message>
+            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
+            <translation>USB 메모리를 꽂은 채로 컴퓨터를 다시 시작하세요. 시작될 때 부팅 메뉴 키를 누르세요. 보통 F12, F11, F8 또는 Esc입니다.</translation>
+        </message>
+        <message>
+            <source>Pick the USB stick's entry that starts with UEFI.</source>
+            <translation>USB 메모리 항목 중 UEFI로 시작하는 것을 선택하세요.</translation>
+        </message>
+        <message>
+            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
+            <translation>UEFI 항목이 없으면 펌웨어 설정을 열고(보통 F2 또는 Delete) CSM 또는 Legacy 지원을 끈 다음 저장하고 다시 시도하세요.</translation>
+        </message>
     </context>
     <context>
         <name>Installer</name>
@@ -998,6 +1054,26 @@ There was no output from the command.</source>
             <source>Close the installer</source>
             <translation>설치 관리자 닫기</translation>
         </message>
+        <message>
+            <source>Accept Microsoft's licence terms to set Windows up straight after install.</source>
+            <translation>설치 후 바로 Windows를 설정하려면 Microsoft 라이선스 약관에 동의하세요.</translation>
+        </message>
+        <message>
+            <source>Later, this is under Settings, Windows apps.</source>
+            <translation>나중에 설정의 "Windows 앱"에서 할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Later, this is under Settings, Gaming.</source>
+            <translation>나중에 설정의 "게임"에서 할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Later, these are in the Store, under Wild OS.</source>
+            <translation>나중에 Store의 "Wild OS"에서 받을 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Anything you skip can be set up later in Settings.</source>
+            <translation>건너뛴 항목은 나중에 설정에서 설정할 수 있습니다.</translation>
+        </message>
     </context>
     <context>
         <name>calamares-sidebar</name>
@@ -1044,6 +1120,22 @@ There was no output from the command.</source>
         <message>
             <source>Close the installer</source>
             <translation>설치 관리자 닫기</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>내 설정</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows 프로그램</translation>
+        </message>
+        <message>
+            <source>Games</source>
+            <translation>게임</translation>
+        </message>
+        <message>
+            <source>Apps</source>
+            <translation>앱</translation>
         </message>
     </context>
     <context>
@@ -1550,6 +1642,309 @@ There was no output from the command.</source>
         </message>
     </context>
     <context>
+        <name>setup</name>
+        <message>
+            <source>Write</source>
+            <translation>Write</translation>
+        </message>
+        <message>
+            <source>Tables</source>
+            <translation>Tables</translation>
+        </message>
+        <message>
+            <source>Slides</source>
+            <translation>Slides</translation>
+        </message>
+        <message>
+            <source>Mail and Calendar</source>
+            <translation>메일 및 일정</translation>
+        </message>
+        <message>
+            <source>Notes</source>
+            <translation>메모</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>내 설정</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows 프로그램</translation>
+        </message>
+        <message>
+            <source>Games</source>
+            <translation>게임</translation>
+        </message>
+        <message>
+            <source>Apps</source>
+            <translation>앱</translation>
+        </message>
+        <message>
+            <source>A few questions. Any answer can be changed later in Settings.</source>
+            <translation>몇 가지 질문입니다. 모든 답은 나중에 설정에서 바꿀 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>A real copy of Windows runs out of sight. Its programs appear in Start like any other app.</source>
+            <translation>실제 Windows가 보이지 않는 곳에서 실행됩니다. Windows 프로그램은 다른 앱처럼 시작 메뉴에 나타납니다.</translation>
+        </message>
+        <message>
+            <source>Pick where your games come from. Wild OS installs those and turns on what they need.</source>
+            <translation>게임을 어디에서 받는지 선택하세요. Wild OS가 해당 앱을 설치하고 필요한 기능을 켭니다.</translation>
+        </message>
+        <message>
+            <source>Untick anything you don't want. It all stays in the Store.</source>
+            <translation>원하지 않는 항목은 선택을 해제하세요. 모두 Store에서 언제든지 받을 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Do you want to run Windows programs?</source>
+            <translation>Windows 프로그램을 실행하시겠습니까?</translation>
+        </message>
+        <message>
+            <source>Microsoft Office and other Windows programs open beside your other apps, using a real copy of Windows kept in the background.</source>
+            <translation>Microsoft Office와 다른 Windows 프로그램이 다른 앱과 나란히 열립니다. 백그라운드에 있는 실제 Windows를 사용합니다.</translation>
+        </message>
+        <message>
+            <source>This PC has %1 GB of memory and this needs 8 GB, so it can't be turned on here.</source>
+            <translation>이 PC의 메모리는 %1GB인데 이 기능에는 8GB가 필요하므로 여기서는 켤 수 없습니다.</translation>
+        </message>
+        <message>
+            <source>Takes about 45 GB of disk, 8 GB of memory and a Windows 11 Pro licence.</source>
+            <translation>디스크 약 45GB, 메모리 8GB, Windows 11 Pro 라이선스가 필요합니다.</translation>
+        </message>
+        <message>
+            <source>Do you want to play games?</source>
+            <translation>게임을 하시겠습니까?</translation>
+        </message>
+        <message>
+            <source>Sets this PC up for Steam. Most Windows games run here without Windows.</source>
+            <translation>이 PC에서 Steam을 쓸 수 있게 설정합니다. 대부분의 Windows 게임은 Windows 없이도 여기서 실행됩니다.</translation>
+        </message>
+        <message>
+            <source>Takes a few minutes after install, plus disk space for the games.</source>
+            <translation>설치 후 몇 분이 걸리며, 게임을 저장할 디스크 공간도 필요합니다.</translation>
+        </message>
+        <message>
+            <source>Do you want the Wild OS apps?</source>
+            <translation>Wild OS 앱을 사용하시겠습니까?</translation>
+        </message>
+        <message>
+            <source>Wild OS comes with its own office apps: Write for documents, Tables for spreadsheets and Slides for presentations, plus Mail, Calendar and Notes. Music, Videos, PDF and Capture come either way.</source>
+            <translation>Wild OS에는 자체 오피스 앱이 있습니다. 문서용 Write, 스프레드시트용 Tables, 프레젠테이션용 Slides와 메일, 일정, 메모입니다. 음악, 비디오, PDF, Capture는 어느 쪽을 선택해도 포함됩니다.</translation>
+        </message>
+        <message>
+            <source>Yes, all of them</source>
+            <translation>예, 모두 사용</translation>
+        </message>
+        <message>
+            <source>Let me choose</source>
+            <translation>직접 선택</translation>
+        </message>
+        <message>
+            <source>No, keep it bare</source>
+            <translation>아니요, 최소한으로</translation>
+        </message>
+        <message>
+            <source>Which browser do you want?</source>
+            <translation>어떤 브라우저를 사용하시겠습니까?</translation>
+        </message>
+        <message>
+            <source>Brave is built in and blocks adverts and trackers. Any other is installed when you first sign in and becomes your default.</source>
+            <translation>Brave가 기본으로 들어 있으며 광고와 추적기를 차단합니다. 다른 브라우저는 처음 로그인할 때 설치되고 기본 브라우저가 됩니다.</translation>
+        </message>
+        <message>
+            <source>How should Wild OS run?</source>
+            <translation>Wild OS를 어떻게 실행할까요?</translation>
+        </message>
+        <message>
+            <source>Full experience</source>
+            <translation>전체 기능</translation>
+        </message>
+        <message>
+            <source>Glass, animations and widgets, tuned for speed. Best with 8 GB of memory or more.</source>
+            <translation>유리 효과, 애니메이션, 위젯을 빠르게 작동하도록 조정했습니다. 메모리가 8GB 이상인 PC에 적합합니다.</translation>
+        </message>
+        <message>
+            <source>Light on memory</source>
+            <translation>메모리 절약</translation>
+        </message>
+        <message>
+            <source>Less running in the background, and memory compressed when idle. Best on older PCs.</source>
+            <translation>백그라운드 작업을 줄이고 쓰지 않는 메모리를 압축합니다. 오래된 PC에 적합합니다.</translation>
+        </message>
+        <message>
+            <source>Can this PC do it?</source>
+            <translation>이 PC에서 가능한가요?</translation>
+        </message>
+        <message>
+            <source>Memory</source>
+            <translation>메모리</translation>
+        </message>
+        <message>
+            <source>%1 GB in this PC. It needs 8 GB.</source>
+            <translation>이 PC의 메모리는 %1GB입니다. 8GB가 필요합니다.</translation>
+        </message>
+        <message>
+            <source>Virtualisation</source>
+            <translation>가상화</translation>
+        </message>
+        <message>
+            <source>Switched on.</source>
+            <translation>켜져 있습니다.</translation>
+        </message>
+        <message>
+            <source>Switched off in this PC's firmware. It has to be on first, and takes a minute.</source>
+            <translation>이 PC의 펌웨어에서 꺼져 있습니다. 먼저 켜야 하며 1분이면 됩니다.</translation>
+        </message>
+        <message>
+            <source>Show me how</source>
+            <translation>방법 보기</translation>
+        </message>
+        <message>
+            <source>Windows licence</source>
+            <translation>Windows 라이선스</translation>
+        </message>
+        <message>
+            <source>This PC came with Windows 11 Pro, so its own licence is used. Nothing to buy.</source>
+            <translation>이 PC는 Windows 11 Pro와 함께 제공되었으므로 해당 라이선스를 사용합니다. 따로 구입할 것이 없습니다.</translation>
+        </message>
+        <message>
+            <source>This PC came with Windows Home. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>이 PC는 Windows Home과 함께 제공되었습니다. 설정 중에 Windows 11 Pro 키를 입력하라는 메시지가 표시됩니다.</translation>
+        </message>
+        <message>
+            <source>This PC came with a Windows licence, so it is used. If it is for Windows Home, you will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>이 PC는 Windows 라이선스와 함께 제공되었으므로 그 라이선스를 사용합니다. Windows Home용이면 설정 중에 Windows 11 Pro 키를 입력하라는 메시지가 표시됩니다.</translation>
+        </message>
+        <message>
+            <source>No Windows licence was found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>이 PC에서 Windows 라이선스를 찾지 못했습니다. 설정 중에 Windows 11 Pro 키를 입력하라는 메시지가 표시됩니다.</translation>
+        </message>
+        <message>
+            <source>Disk space</source>
+            <translation>디스크 공간</translation>
+        </message>
+        <message>
+            <source>About 45 GB, so give Wild OS at least 85 GB when you choose where to install.</source>
+            <translation>약 45GB가 필요하므로 설치 위치를 선택할 때 Wild OS에 85GB 이상을 할당하세요.</translation>
+        </message>
+        <message>
+            <source>Your choices</source>
+            <translation>선택 사항</translation>
+        </message>
+        <message>
+            <source>Memory Windows may use</source>
+            <translation>Windows가 사용할 수 있는 메모리</translation>
+        </message>
+        <message>
+            <source>Only while a Windows program is open</source>
+            <translation>Windows 프로그램이 열려 있는 동안에만 사용</translation>
+        </message>
+        <message>
+            <source>%1 GB</source>
+            <translation>%1GB</translation>
+        </message>
+        <message>
+            <source>When to set it up</source>
+            <translation>설정할 시기</translation>
+        </message>
+        <message>
+            <source>About 35 minutes in the background. You can use the PC meanwhile</source>
+            <translation>백그라운드에서 약 35분이 걸립니다. 그동안 PC를 사용할 수 있습니다</translation>
+        </message>
+        <message>
+            <source>Straight after install</source>
+            <translation>설치 후 바로</translation>
+        </message>
+        <message>
+            <source>I'll start it later</source>
+            <translation>나중에 직접 시작</translation>
+        </message>
+        <message>
+            <source>I accept Microsoft's licence terms for Windows 11</source>
+            <translation>Windows 11에 대한 Microsoft 라이선스 약관에 동의합니다</translation>
+        </message>
+        <message>
+            <source>I accept Microsoft's licence terms for %1</source>
+            <translation>%1에 대한 Microsoft 라이선스 약관에 동의합니다</translation>
+        </message>
+        <message>
+            <source>Where do you get your games?</source>
+            <translation>게임을 어디에서 받으시나요?</translation>
+        </message>
+        <message>
+            <source>Steam</source>
+            <translation>Steam</translation>
+        </message>
+        <message>
+            <source>The biggest store. Most Windows games on it run here as they are.</source>
+            <translation>가장 큰 스토어입니다. 이곳의 Windows 게임은 대부분 그대로 실행됩니다.</translation>
+        </message>
+        <message>
+            <source>Epic Games and GOG</source>
+            <translation>Epic Games 및 GOG</translation>
+        </message>
+        <message>
+            <source>Both in one place, through the Heroic app.</source>
+            <translation>Heroic 앱으로 둘 다 한곳에서 이용합니다.</translation>
+        </message>
+        <message>
+            <source>Do you play online games with anti-cheat?</source>
+            <translation>안티치트를 쓰는 온라인 게임을 하시나요?</translation>
+        </message>
+        <message>
+            <source>Some multiplayer games only start on a PC that can prove it hasn't been tampered with. Saying yes gets this PC ready for them.</source>
+            <translation>일부 멀티플레이어 게임은 변조되지 않았음을 증명할 수 있는 PC에서만 시작됩니다. "예"를 선택하면 이 PC를 그런 게임에 맞게 준비합니다.</translation>
+        </message>
+        <message>
+            <source>Started the modern way</source>
+            <translation>최신 방식으로 시작됨</translation>
+        </message>
+        <message>
+            <source>Started the old way</source>
+            <translation>예전 방식으로 시작됨</translation>
+        </message>
+        <message>
+            <source>This installer was started in UEFI mode.</source>
+            <translation>이 설치 관리자는 UEFI 모드로 시작되었습니다.</translation>
+        </message>
+        <message>
+            <source>This installer was started in legacy mode, where anti-cheat can never work. Restart it in UEFI mode first.</source>
+            <translation>이 설치 관리자는 레거시 모드로 시작되었으며, 이 모드에서는 안티치트가 작동할 수 없습니다. 먼저 UEFI 모드로 다시 시작하세요.</translation>
+        </message>
+        <message>
+            <source>Secure Boot</source>
+            <translation>보안 부팅</translation>
+        </message>
+        <message>
+            <source>Switched off. Wild OS walks you through turning it on after the install.</source>
+            <translation>꺼져 있습니다. 설치 후 Wild OS가 켜는 방법을 단계별로 안내합니다.</translation>
+        </message>
+        <message>
+            <source>Security chip</source>
+            <translation>보안 칩</translation>
+        </message>
+        <message>
+            <source>This PC has a TPM 2.0 chip.</source>
+            <translation>이 PC에는 TPM 2.0 칩이 있습니다.</translation>
+        </message>
+        <message>
+            <source>These games need a TPM 2.0 chip and this PC doesn't have one.</source>
+            <translation>이런 게임에는 TPM 2.0 칩이 필요하지만 이 PC에는 없습니다.</translation>
+        </message>
+        <message>
+            <source>Turned on for you: 32-bit support, which Steam and many games need.</source>
+            <translation>자동으로 켜짐: Steam과 많은 게임에 필요한 32비트 지원.</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>아니요</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>예</translation>
+        </message>
+    </context>
+    <context>
         <name>show</name>
         <message>
             <source>Prepare disk</source>
@@ -1822,6 +2217,62 @@ There was no output from the command.</source>
         <message>
             <source>Takes about 10 minutes. Keep the computer plugged in; you can keep using this trial while it installs.</source>
             <translation>약 10분이 걸립니다. 컴퓨터를 전원에 연결해 두세요. 설치하는 동안에도 이 체험판을 계속 사용할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Steam</source>
+            <translation>Steam</translation>
+        </message>
+        <message>
+            <source>Heroic</source>
+            <translation>Heroic</translation>
+        </message>
+        <message>
+            <source>Anti-cheat</source>
+            <translation>안티치트</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows 프로그램</translation>
+        </message>
+        <message>
+            <source>%1 and Music, Videos, PDF and Capture, without the office apps</source>
+            <translation>%1, 음악, 비디오, PDF, Capture(오피스 앱 제외)</translation>
+        </message>
+        <message>
+            <source>%1 and %2 of the 5 office apps</source>
+            <translation>%1 및 오피스 앱 5개 중 %2개</translation>
+        </message>
+        <message>
+            <source>%1 and all the Wild OS apps</source>
+            <translation>%1 및 모든 Wild OS 앱</translation>
+        </message>
+        <message>
+            <source>Comes with</source>
+            <translation>포함된 앱</translation>
+        </message>
+        <message>
+            <source>Runs</source>
+            <translation>실행 방식</translation>
+        </message>
+        <message>
+            <source>Light on memory</source>
+            <translation>메모리 절약</translation>
+        </message>
+        <message>
+            <source>Full experience</source>
+            <translation>전체 기능</translation>
+        </message>
+        <message>
+            <source>After you sign in</source>
+            <translation>로그인한 후</translation>
+        </message>
+        <message>
+            <source>%1, set up in the background</source>
+            <translation>%1, 백그라운드에서 설정</translation>
+        </message>
+        <message>
+            <source>Nothing more to set up</source>
+            <translation>더 설정할 것이 없습니다</translation>
         </message>
     </context>
     <context>

@@ -5,10 +5,9 @@
  * as a step and the footer's Continue and Back move between them first.
  *
  * The answers live in Installer.setup, shared with the sidebar, footer and
- * Ready to install. They go to global storage as wildosSetup for the disk
- * page (how much room Wild OS needs) and for the wildossetup job, which
- * removes unwanted apps, turns on 32-bit support and leaves the rest for
- * the first sign-in (docs/installer-setup-contract.md).
+ * Ready to install. They go to global storage as wildosSetup for the
+ * wildossetup job, which removes unwanted apps, turns on 32-bit support and
+ * leaves the rest for the first sign-in (docs/installer-setup-contract.md).
  *
  * The PC's own facts (memory, virtualisation, licence, how it was started)
  * come from check-computer through Installer.machine.
@@ -188,7 +187,7 @@ WPage {
 
                 Question {
                     heading: qsTr("Which browser do you want?")
-                    detail: qsTr("Brave blocks adverts and trackers out of the box. Others can be added from the Store later.")
+                    detail: qsTr("Brave is built in and blocks adverts and trackers. Any other is installed when you first sign in and becomes your default.")
                     below: Pills {
                         model: [{ v: "Brave", t: "Brave" }, { v: "Firefox", t: "Firefox" }, { v: "Vivaldi", t: "Vivaldi" },
                                 { v: "Opera", t: "Opera" }, { v: "Chrome", t: "Chrome" }]
@@ -251,7 +250,7 @@ WPage {
                     Check {
                         ok: true
                         heading: qsTr("Disk space")
-                        detail: qsTr("About 45 GB. Where to install sets it aside.")
+                        detail: qsTr("About 45 GB, so give Wild OS at least 85 GB when you choose where to install.")
                     }
                 }
 
@@ -322,7 +321,7 @@ WPage {
                     }
                     Tick {
                         heading: qsTr("Epic Games and GOG")
-                        detail: qsTr("Through the Heroic app, as neither store has one for Linux.")
+                        detail: qsTr("Both in one place, through the Heroic app.")
                         checked: !!page.s.heroic
                         onToggled: on => page.set("heroic", on)
                     }

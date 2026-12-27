@@ -521,6 +521,26 @@
             <source>Continue</source>
             <translation>Devam</translation>
         </message>
+        <message>
+            <source>Taskbar style</source>
+            <translation>Görev çubuğu stili</translation>
+        </message>
+        <message>
+            <source>Docked</source>
+            <translation>Sabit</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen, like Windows</source>
+            <translation>Windows'taki gibi ekranın kenarı boyunca</translation>
+        </message>
+        <message>
+            <source>Floating</source>
+            <translation>Yüzen</translation>
+        </message>
+        <message>
+            <source>Rounded panels just above the edge</source>
+            <translation>Kenarın hemen üstünde yuvarlatılmış paneller</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

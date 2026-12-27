@@ -521,6 +521,26 @@
             <source>Continue</source>
             <translation>Continua</translation>
         </message>
+        <message>
+            <source>Taskbar style</source>
+            <translation>Estil de la barra de tasques</translation>
+        </message>
+        <message>
+            <source>Docked</source>
+            <translation>Acoblada</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen, like Windows</source>
+            <translation>Al llarg de la vora de la pantalla, com al Windows</translation>
+        </message>
+        <message>
+            <source>Floating</source>
+            <translation>Flotant</translation>
+        </message>
+        <message>
+            <source>Rounded panels just above the edge</source>
+            <translation>Taulers arrodonits just per sobre de la vora</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

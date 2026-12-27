@@ -690,6 +690,62 @@ The installer will quit and all changes will be lost.</source>
             <source>Got it</source>
             <translation>Begrepen</translation>
         </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Jouw installatie</translation>
+        </message>
+        <message>
+            <source>A few questions about how you will use this PC. Each yes adds a screen with the details. Anything you skip can be set up later in Settings.</source>
+            <translation>Een paar vragen over hoe je deze pc gaat gebruiken. Elke ja voegt een scherm met de details toe. Alles wat je overslaat, kun je later instellen in Instellingen.</translation>
+        </message>
+        <message>
+            <source>Turning on virtualisation</source>
+            <translation>Virtualisatie inschakelen</translation>
+        </message>
+        <message>
+            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
+            <translation>Windows-programma's draaien in een kopie van Windows die de virtualisatie van de processor nodig heeft. Dat is een instelling in de firmware van de pc, het menu dat verschijnt voordat er iets start. Als je dit inschakelt, verandert er verder niets.</translation>
+        </message>
+        <message>
+            <source>What it is called</source>
+            <translation>Hoe het heet</translation>
+        </message>
+        <message>
+            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
+            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V of SVM Mode. Je vindt het meestal onder Advanced, CPU Configuration of Security.</translation>
+        </message>
+        <message>
+            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
+            <translation>Start de computer opnieuw op. Druk tijdens het opstarten op de toets die voor Setup of BIOS wordt getoond, vaak F2, Delete, F10 of Esc.</translation>
+        </message>
+        <message>
+            <source>Find the virtualisation setting and set it to Enabled.</source>
+            <translation>Zoek de instelling voor virtualisatie en zet die op Enabled.</translation>
+        </message>
+        <message>
+            <source>Save and exit, usually with F10, and start this installer again.</source>
+            <translation>Sla op en sluit af, meestal met F10, en start dit installatieprogramma opnieuw.</translation>
+        </message>
+        <message>
+            <source>Starting the installer in UEFI mode</source>
+            <translation>Het installatieprogramma starten in UEFI-modus</translation>
+        </message>
+        <message>
+            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
+            <translation>Dit installatieprogramma is op de oude manier gestart, in de oude BIOS-modus (legacy). Wild OS kun je zo prima installeren, maar games met anti-cheat hebben een pc nodig die op de moderne manier start: UEFI, met Secure Boot.</translation>
+        </message>
+        <message>
+            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
+            <translation>Start de computer opnieuw op met de USB-stick erin. Druk tijdens het opstarten op de toets voor het opstartmenu, vaak F12, F11, F8 of Esc.</translation>
+        </message>
+        <message>
+            <source>Pick the USB stick's entry that starts with UEFI.</source>
+            <translation>Kies de vermelding van de USB-stick die met UEFI begint.</translation>
+        </message>
+        <message>
+            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
+            <translation>Is er geen UEFI-vermelding, open dan de firmware-instellingen (vaak F2 of Delete), schakel CSM of Legacy Support uit, sla op en probeer het opnieuw.</translation>
+        </message>
     </context>
     <context>
         <name>Installer</name>
@@ -999,6 +1055,26 @@ Er was geen uitvoer van de opdracht.</translation>
             <source>Close the installer</source>
             <translation>Installatieprogramma sluiten</translation>
         </message>
+        <message>
+            <source>Accept Microsoft's licence terms to set Windows up straight after install.</source>
+            <translation>Accepteer de licentievoorwaarden van Microsoft om Windows direct na de installatie in te stellen.</translation>
+        </message>
+        <message>
+            <source>Later, this is under Settings, Windows apps.</source>
+            <translation>Je vindt dit later in Instellingen, onder Windows-apps.</translation>
+        </message>
+        <message>
+            <source>Later, this is under Settings, Gaming.</source>
+            <translation>Je vindt dit later in Instellingen, onder Gamen.</translation>
+        </message>
+        <message>
+            <source>Later, these are in the Store, under Wild OS.</source>
+            <translation>Je vindt deze later in de Store, onder Wild OS.</translation>
+        </message>
+        <message>
+            <source>Anything you skip can be set up later in Settings.</source>
+            <translation>Alles wat je overslaat, kun je later instellen in Instellingen.</translation>
+        </message>
     </context>
     <context>
         <name>calamares-sidebar</name>
@@ -1045,6 +1121,22 @@ Er was geen uitvoer van de opdracht.</translation>
         <message>
             <source>Close the installer</source>
             <translation>Installatieprogramma sluiten</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Jouw installatie</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows-programma's</translation>
+        </message>
+        <message>
+            <source>Games</source>
+            <translation>Games</translation>
+        </message>
+        <message>
+            <source>Apps</source>
+            <translation>Apps</translation>
         </message>
     </context>
     <context>
@@ -1551,6 +1643,309 @@ Er was geen uitvoer van de opdracht.</translation>
         </message>
     </context>
     <context>
+        <name>setup</name>
+        <message>
+            <source>Write</source>
+            <translation>Write</translation>
+        </message>
+        <message>
+            <source>Tables</source>
+            <translation>Tables</translation>
+        </message>
+        <message>
+            <source>Slides</source>
+            <translation>Slides</translation>
+        </message>
+        <message>
+            <source>Mail and Calendar</source>
+            <translation>E-mail en Agenda</translation>
+        </message>
+        <message>
+            <source>Notes</source>
+            <translation>Notities</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Jouw installatie</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows-programma's</translation>
+        </message>
+        <message>
+            <source>Games</source>
+            <translation>Games</translation>
+        </message>
+        <message>
+            <source>Apps</source>
+            <translation>Apps</translation>
+        </message>
+        <message>
+            <source>A few questions. Any answer can be changed later in Settings.</source>
+            <translation>Een paar vragen. Je kunt elk antwoord later wijzigen in Instellingen.</translation>
+        </message>
+        <message>
+            <source>A real copy of Windows runs out of sight. Its programs appear in Start like any other app.</source>
+            <translation>Een echte kopie van Windows draait uit het zicht. De programma's staan gewoon in Start, net als elke andere app.</translation>
+        </message>
+        <message>
+            <source>Pick where your games come from. Wild OS installs those and turns on what they need.</source>
+            <translation>Kies waar je games vandaan komen. Wild OS installeert wat je kiest en schakelt in wat daarvoor nodig is.</translation>
+        </message>
+        <message>
+            <source>Untick anything you don't want. It all stays in the Store.</source>
+            <translation>Haal het vinkje weg bij alles wat je niet wilt. Het blijft allemaal beschikbaar in de Store.</translation>
+        </message>
+        <message>
+            <source>Do you want to run Windows programs?</source>
+            <translation>Wil je Windows-programma's gebruiken?</translation>
+        </message>
+        <message>
+            <source>Microsoft Office and other Windows programs open beside your other apps, using a real copy of Windows kept in the background.</source>
+            <translation>Microsoft Office en andere Windows-programma's openen naast je andere apps, met een echte kopie van Windows op de achtergrond.</translation>
+        </message>
+        <message>
+            <source>This PC has %1 GB of memory and this needs 8 GB, so it can't be turned on here.</source>
+            <translation>Deze pc heeft %1 GB geheugen en hiervoor is 8 GB nodig, dus het kan hier niet worden ingeschakeld.</translation>
+        </message>
+        <message>
+            <source>Takes about 45 GB of disk, 8 GB of memory and a Windows 11 Pro licence.</source>
+            <translation>Hiervoor is ongeveer 45 GB schijfruimte, 8 GB geheugen en een licentie voor Windows 11 Pro nodig.</translation>
+        </message>
+        <message>
+            <source>Do you want to play games?</source>
+            <translation>Wil je games spelen?</translation>
+        </message>
+        <message>
+            <source>Sets this PC up for Steam. Most Windows games run here without Windows.</source>
+            <translation>Maakt deze pc klaar voor Steam. De meeste Windows-games werken hier zonder Windows.</translation>
+        </message>
+        <message>
+            <source>Takes a few minutes after install, plus disk space for the games.</source>
+            <translation>Duurt na de installatie een paar minuten, en de games hebben schijfruimte nodig.</translation>
+        </message>
+        <message>
+            <source>Do you want the Wild OS apps?</source>
+            <translation>Wil je de Wild OS-apps?</translation>
+        </message>
+        <message>
+            <source>Wild OS comes with its own office apps: Write for documents, Tables for spreadsheets and Slides for presentations, plus Mail, Calendar and Notes. Music, Videos, PDF and Capture come either way.</source>
+            <translation>Wild OS heeft eigen kantoorapps: Write voor documenten, Tables voor spreadsheets en Slides voor presentaties, plus E-mail, Agenda en Notities. Muziek, Video's, PDF en Vastleggen krijg je hoe dan ook.</translation>
+        </message>
+        <message>
+            <source>Yes, all of them</source>
+            <translation>Ja, allemaal</translation>
+        </message>
+        <message>
+            <source>Let me choose</source>
+            <translation>Zelf kiezen</translation>
+        </message>
+        <message>
+            <source>No, keep it bare</source>
+            <translation>Nee, alleen de basis</translation>
+        </message>
+        <message>
+            <source>Which browser do you want?</source>
+            <translation>Welke browser wil je?</translation>
+        </message>
+        <message>
+            <source>Brave is built in and blocks adverts and trackers. Any other is installed when you first sign in and becomes your default.</source>
+            <translation>Brave is ingebouwd en blokkeert advertenties en trackers. Een andere browser wordt geïnstalleerd wanneer je je voor het eerst aanmeldt en wordt je standaardbrowser.</translation>
+        </message>
+        <message>
+            <source>How should Wild OS run?</source>
+            <translation>Hoe moet Wild OS draaien?</translation>
+        </message>
+        <message>
+            <source>Full experience</source>
+            <translation>Volledige ervaring</translation>
+        </message>
+        <message>
+            <source>Glass, animations and widgets, tuned for speed. Best with 8 GB of memory or more.</source>
+            <translation>Glas, animaties en widgets, afgestemd op snelheid. Het beste met 8 GB geheugen of meer.</translation>
+        </message>
+        <message>
+            <source>Light on memory</source>
+            <translation>Zuinig met geheugen</translation>
+        </message>
+        <message>
+            <source>Less running in the background, and memory compressed when idle. Best on older PCs.</source>
+            <translation>Minder activiteit op de achtergrond, en geheugen wordt gecomprimeerd als het niet wordt gebruikt. Het beste voor oudere pc's.</translation>
+        </message>
+        <message>
+            <source>Can this PC do it?</source>
+            <translation>Kan deze pc dit aan?</translation>
+        </message>
+        <message>
+            <source>Memory</source>
+            <translation>Geheugen</translation>
+        </message>
+        <message>
+            <source>%1 GB in this PC. It needs 8 GB.</source>
+            <translation>%1 GB in deze pc. Er is 8 GB nodig.</translation>
+        </message>
+        <message>
+            <source>Virtualisation</source>
+            <translation>Virtualisatie</translation>
+        </message>
+        <message>
+            <source>Switched on.</source>
+            <translation>Ingeschakeld.</translation>
+        </message>
+        <message>
+            <source>Switched off in this PC's firmware. It has to be on first, and takes a minute.</source>
+            <translation>Uitgeschakeld in de firmware van deze pc. Het moet eerst aan staan, en dat is zo gebeurd.</translation>
+        </message>
+        <message>
+            <source>Show me how</source>
+            <translation>Laat zien hoe</translation>
+        </message>
+        <message>
+            <source>Windows licence</source>
+            <translation>Windows-licentie</translation>
+        </message>
+        <message>
+            <source>This PC came with Windows 11 Pro, so its own licence is used. Nothing to buy.</source>
+            <translation>Deze pc is geleverd met Windows 11 Pro, dus de eigen licentie wordt gebruikt. Je hoeft niets te kopen.</translation>
+        </message>
+        <message>
+            <source>This PC came with Windows Home. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>Deze pc is geleverd met Windows Home. Tijdens het instellen wordt om een productsleutel voor Windows 11 Pro gevraagd.</translation>
+        </message>
+        <message>
+            <source>This PC came with a Windows licence, so it is used. If it is for Windows Home, you will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>Deze pc is geleverd met een Windows-licentie, dus die wordt gebruikt. Als die voor Windows Home is, wordt tijdens het instellen om een productsleutel voor Windows 11 Pro gevraagd.</translation>
+        </message>
+        <message>
+            <source>No Windows licence was found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>Er is geen Windows-licentie gevonden op deze pc. Tijdens het instellen wordt om een productsleutel voor Windows 11 Pro gevraagd.</translation>
+        </message>
+        <message>
+            <source>Disk space</source>
+            <translation>Schijfruimte</translation>
+        </message>
+        <message>
+            <source>About 45 GB, so give Wild OS at least 85 GB when you choose where to install.</source>
+            <translation>Ongeveer 45 GB, dus geef Wild OS minstens 85 GB als je kiest waar je het installeert.</translation>
+        </message>
+        <message>
+            <source>Your choices</source>
+            <translation>Jouw keuzes</translation>
+        </message>
+        <message>
+            <source>Memory Windows may use</source>
+            <translation>Geheugen dat Windows mag gebruiken</translation>
+        </message>
+        <message>
+            <source>Only while a Windows program is open</source>
+            <translation>Alleen zolang er een Windows-programma open is</translation>
+        </message>
+        <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>When to set it up</source>
+            <translation>Wanneer instellen</translation>
+        </message>
+        <message>
+            <source>About 35 minutes in the background. You can use the PC meanwhile</source>
+            <translation>Ongeveer 35 minuten op de achtergrond. Je kunt de pc intussen gebruiken</translation>
+        </message>
+        <message>
+            <source>Straight after install</source>
+            <translation>Direct na de installatie</translation>
+        </message>
+        <message>
+            <source>I'll start it later</source>
+            <translation>Ik start het later zelf</translation>
+        </message>
+        <message>
+            <source>I accept Microsoft's licence terms for Windows 11</source>
+            <translation>Ik accepteer de licentievoorwaarden van Microsoft voor Windows 11</translation>
+        </message>
+        <message>
+            <source>I accept Microsoft's licence terms for %1</source>
+            <translation>Ik accepteer de licentievoorwaarden van Microsoft voor %1</translation>
+        </message>
+        <message>
+            <source>Where do you get your games?</source>
+            <translation>Waar haal je je games vandaan?</translation>
+        </message>
+        <message>
+            <source>Steam</source>
+            <translation>Steam</translation>
+        </message>
+        <message>
+            <source>The biggest store. Most Windows games on it run here as they are.</source>
+            <translation>De grootste winkel. De meeste Windows-games uit deze winkel werken hier meteen.</translation>
+        </message>
+        <message>
+            <source>Epic Games and GOG</source>
+            <translation>Epic Games en GOG</translation>
+        </message>
+        <message>
+            <source>Both in one place, through the Heroic app.</source>
+            <translation>Allebei op één plek, via de app Heroic.</translation>
+        </message>
+        <message>
+            <source>Do you play online games with anti-cheat?</source>
+            <translation>Speel je online games met anti-cheat?</translation>
+        </message>
+        <message>
+            <source>Some multiplayer games only start on a PC that can prove it hasn't been tampered with. Saying yes gets this PC ready for them.</source>
+            <translation>Sommige multiplayergames starten alleen op een pc die kan bewijzen dat er niet mee is geknoeid. Als je ja kiest, wordt deze pc daarvoor klaargemaakt.</translation>
+        </message>
+        <message>
+            <source>Started the modern way</source>
+            <translation>Op de moderne manier gestart</translation>
+        </message>
+        <message>
+            <source>Started the old way</source>
+            <translation>Op de oude manier gestart</translation>
+        </message>
+        <message>
+            <source>This installer was started in UEFI mode.</source>
+            <translation>Dit installatieprogramma is gestart in UEFI-modus.</translation>
+        </message>
+        <message>
+            <source>This installer was started in legacy mode, where anti-cheat can never work. Restart it in UEFI mode first.</source>
+            <translation>Dit installatieprogramma is gestart in de oude modus (legacy), waarin anti-cheat nooit kan werken. Start het eerst opnieuw in UEFI-modus.</translation>
+        </message>
+        <message>
+            <source>Secure Boot</source>
+            <translation>Secure Boot</translation>
+        </message>
+        <message>
+            <source>Switched off. Wild OS walks you through turning it on after the install.</source>
+            <translation>Uitgeschakeld. Wild OS helpt je na de installatie stap voor stap om het in te schakelen.</translation>
+        </message>
+        <message>
+            <source>Security chip</source>
+            <translation>Beveiligingschip</translation>
+        </message>
+        <message>
+            <source>This PC has a TPM 2.0 chip.</source>
+            <translation>Deze pc heeft een TPM 2.0-chip.</translation>
+        </message>
+        <message>
+            <source>These games need a TPM 2.0 chip and this PC doesn't have one.</source>
+            <translation>Deze games hebben een TPM 2.0-chip nodig en die heeft deze pc niet.</translation>
+        </message>
+        <message>
+            <source>Turned on for you: 32-bit support, which Steam and many games need.</source>
+            <translation>Voor je ingeschakeld: 32-bits ondersteuning, die Steam en veel games nodig hebben.</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Nee</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Ja</translation>
+        </message>
+    </context>
+    <context>
         <name>show</name>
         <message>
             <source>Prepare disk</source>
@@ -1825,6 +2220,62 @@ Er was geen uitvoer van de opdracht.</translation>
         <message>
             <source>Takes about 10 minutes. Keep the computer plugged in; you can keep using this trial while it installs.</source>
             <translation>Duurt ongeveer 10 minuten. Houd de computer aangesloten op netstroom. Je kunt deze proefversie blijven gebruiken tijdens het installeren.</translation>
+        </message>
+        <message>
+            <source>Steam</source>
+            <translation>Steam</translation>
+        </message>
+        <message>
+            <source>Heroic</source>
+            <translation>Heroic</translation>
+        </message>
+        <message>
+            <source>Anti-cheat</source>
+            <translation>Anti-cheat</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows-programma's</translation>
+        </message>
+        <message>
+            <source>%1 and Music, Videos, PDF and Capture, without the office apps</source>
+            <translation>%1 en Muziek, Video's, PDF en Vastleggen, zonder de kantoorapps</translation>
+        </message>
+        <message>
+            <source>%1 and %2 of the 5 office apps</source>
+            <translation>%1 en %2 van de 5 kantoorapps</translation>
+        </message>
+        <message>
+            <source>%1 and all the Wild OS apps</source>
+            <translation>%1 en alle Wild OS-apps</translation>
+        </message>
+        <message>
+            <source>Comes with</source>
+            <translation>Inclusief</translation>
+        </message>
+        <message>
+            <source>Runs</source>
+            <translation>Modus</translation>
+        </message>
+        <message>
+            <source>Light on memory</source>
+            <translation>Zuinig met geheugen</translation>
+        </message>
+        <message>
+            <source>Full experience</source>
+            <translation>Volledige ervaring</translation>
+        </message>
+        <message>
+            <source>After you sign in</source>
+            <translation>Na het aanmelden</translation>
+        </message>
+        <message>
+            <source>%1, set up in the background</source>
+            <translation>%1, op de achtergrond ingesteld</translation>
+        </message>
+        <message>
+            <source>Nothing more to set up</source>
+            <translation>Niets meer in te stellen</translation>
         </message>
     </context>
     <context>

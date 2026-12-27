@@ -690,6 +690,62 @@ The installer will quit and all changes will be lost.</source>
             <source>Got it</source>
             <translation>Forstået</translation>
         </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Din opsætning</translation>
+        </message>
+        <message>
+            <source>A few questions about how you will use this PC. Each yes adds a screen with the details. Anything you skip can be set up later in Settings.</source>
+            <translation>Et par spørgsmål om, hvordan du vil bruge denne pc. Hvert ja tilføjer en side med detaljerne. Alt, hvad du springer over, kan konfigureres senere i Indstillinger.</translation>
+        </message>
+        <message>
+            <source>Turning on virtualisation</source>
+            <translation>Slå virtualisering til</translation>
+        </message>
+        <message>
+            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
+            <translation>Windows-programmer kører i en kopi af Windows, der kræver processorens virtualisering. Det er en indstilling i pc'ens firmware, altså den menu, den viser, før noget starter. Det ændrer ikke andet at slå den til.</translation>
+        </message>
+        <message>
+            <source>What it is called</source>
+            <translation>Det hedder den</translation>
+        </message>
+        <message>
+            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
+            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V eller SVM Mode. Den findes som regel under Advanced, CPU Configuration eller Security.</translation>
+        </message>
+        <message>
+            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
+            <translation>Genstart computeren. Mens den starter, skal du trykke på den tast, den viser for Setup eller BIOS, ofte F2, Delete, F10 eller Esc.</translation>
+        </message>
+        <message>
+            <source>Find the virtualisation setting and set it to Enabled.</source>
+            <translation>Find indstillingen for virtualisering, og sæt den til Enabled.</translation>
+        </message>
+        <message>
+            <source>Save and exit, usually with F10, and start this installer again.</source>
+            <translation>Gem og afslut, som regel med F10, og start dette installationsprogram igen.</translation>
+        </message>
+        <message>
+            <source>Starting the installer in UEFI mode</source>
+            <translation>Start installationsprogrammet i UEFI-tilstand</translation>
+        </message>
+        <message>
+            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
+            <translation>Dette installationsprogram blev startet på den gamle måde, i ældre BIOS-tilstand (legacy). Wild OS kan sagtens installeres sådan, men spil med anti-snyd kræver en pc, der er startet på den moderne måde, UEFI, med Secure Boot.</translation>
+        </message>
+        <message>
+            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
+            <translation>Genstart computeren med USB-nøglen sat i. Mens den starter, skal du trykke på tasten til bootmenuen, ofte F12, F11, F8 eller Esc.</translation>
+        </message>
+        <message>
+            <source>Pick the USB stick's entry that starts with UEFI.</source>
+            <translation>Vælg den linje for USB-nøglen, der begynder med UEFI.</translation>
+        </message>
+        <message>
+            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
+            <translation>Hvis der ikke er en linje med UEFI, skal du åbne firmwareindstillingerne (ofte F2 eller Delete), slå CSM eller Legacy Support fra, gemme og prøve igen.</translation>
+        </message>
     </context>
     <context>
         <name>Installer</name>
@@ -999,6 +1055,26 @@ Kommandoen gav ingen uddata.</translation>
             <source>Close the installer</source>
             <translation>Luk installationsprogrammet</translation>
         </message>
+        <message>
+            <source>Accept Microsoft's licence terms to set Windows up straight after install.</source>
+            <translation>Accepter Microsofts licensvilkår for at konfigurere Windows lige efter installationen.</translation>
+        </message>
+        <message>
+            <source>Later, this is under Settings, Windows apps.</source>
+            <translation>Senere finder du det i Indstillinger under Windows-apps.</translation>
+        </message>
+        <message>
+            <source>Later, this is under Settings, Gaming.</source>
+            <translation>Senere finder du det i Indstillinger under Spil.</translation>
+        </message>
+        <message>
+            <source>Later, these are in the Store, under Wild OS.</source>
+            <translation>Senere finder du dem i Store under Wild OS.</translation>
+        </message>
+        <message>
+            <source>Anything you skip can be set up later in Settings.</source>
+            <translation>Alt, hvad du springer over, kan konfigureres senere i Indstillinger.</translation>
+        </message>
     </context>
     <context>
         <name>calamares-sidebar</name>
@@ -1045,6 +1121,22 @@ Kommandoen gav ingen uddata.</translation>
         <message>
             <source>Close the installer</source>
             <translation>Luk installationsprogrammet</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Din opsætning</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows-programmer</translation>
+        </message>
+        <message>
+            <source>Games</source>
+            <translation>Spil</translation>
+        </message>
+        <message>
+            <source>Apps</source>
+            <translation>Apps</translation>
         </message>
     </context>
     <context>
@@ -1551,6 +1643,309 @@ Kommandoen gav ingen uddata.</translation>
         </message>
     </context>
     <context>
+        <name>setup</name>
+        <message>
+            <source>Write</source>
+            <translation>Write</translation>
+        </message>
+        <message>
+            <source>Tables</source>
+            <translation>Tables</translation>
+        </message>
+        <message>
+            <source>Slides</source>
+            <translation>Slides</translation>
+        </message>
+        <message>
+            <source>Mail and Calendar</source>
+            <translation>Mail og Kalender</translation>
+        </message>
+        <message>
+            <source>Notes</source>
+            <translation>Noter</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Din opsætning</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows-programmer</translation>
+        </message>
+        <message>
+            <source>Games</source>
+            <translation>Spil</translation>
+        </message>
+        <message>
+            <source>Apps</source>
+            <translation>Apps</translation>
+        </message>
+        <message>
+            <source>A few questions. Any answer can be changed later in Settings.</source>
+            <translation>Et par spørgsmål. Alle svar kan ændres senere i Indstillinger.</translation>
+        </message>
+        <message>
+            <source>A real copy of Windows runs out of sight. Its programs appear in Start like any other app.</source>
+            <translation>En rigtig kopi af Windows kører uden for syne. Dens programmer vises i Start som alle andre apps.</translation>
+        </message>
+        <message>
+            <source>Pick where your games come from. Wild OS installs those and turns on what they need.</source>
+            <translation>Vælg, hvor dine spil kommer fra. Wild OS installerer det, du vælger, og slår det til, der er brug for.</translation>
+        </message>
+        <message>
+            <source>Untick anything you don't want. It all stays in the Store.</source>
+            <translation>Fjern markeringen ud for det, du ikke vil have. Det hele kan stadig hentes i Store.</translation>
+        </message>
+        <message>
+            <source>Do you want to run Windows programs?</source>
+            <translation>Vil du bruge Windows-programmer?</translation>
+        </message>
+        <message>
+            <source>Microsoft Office and other Windows programs open beside your other apps, using a real copy of Windows kept in the background.</source>
+            <translation>Microsoft Office og andre Windows-programmer åbner ved siden af dine andre apps ved hjælp af en rigtig kopi af Windows i baggrunden.</translation>
+        </message>
+        <message>
+            <source>This PC has %1 GB of memory and this needs 8 GB, so it can't be turned on here.</source>
+            <translation>Denne pc har %1 GB hukommelse, og dette kræver 8 GB, så det kan ikke slås til her.</translation>
+        </message>
+        <message>
+            <source>Takes about 45 GB of disk, 8 GB of memory and a Windows 11 Pro licence.</source>
+            <translation>Kræver ca. 45 GB diskplads, 8 GB hukommelse og en licens til Windows 11 Pro.</translation>
+        </message>
+        <message>
+            <source>Do you want to play games?</source>
+            <translation>Vil du spille spil?</translation>
+        </message>
+        <message>
+            <source>Sets this PC up for Steam. Most Windows games run here without Windows.</source>
+            <translation>Gør denne pc klar til Steam. De fleste Windows-spil kører her uden Windows.</translation>
+        </message>
+        <message>
+            <source>Takes a few minutes after install, plus disk space for the games.</source>
+            <translation>Tager et par minutter efter installationen, og spillene skal bruge diskplads.</translation>
+        </message>
+        <message>
+            <source>Do you want the Wild OS apps?</source>
+            <translation>Vil du have Wild OS-apps?</translation>
+        </message>
+        <message>
+            <source>Wild OS comes with its own office apps: Write for documents, Tables for spreadsheets and Slides for presentations, plus Mail, Calendar and Notes. Music, Videos, PDF and Capture come either way.</source>
+            <translation>Wild OS har sine egne kontorapps: Write til dokumenter, Tables til regneark og Slides til præsentationer samt Mail, Kalender og Noter. Musik, Videoer, PDF og Capture følger med under alle omstændigheder.</translation>
+        </message>
+        <message>
+            <source>Yes, all of them</source>
+            <translation>Ja, dem alle</translation>
+        </message>
+        <message>
+            <source>Let me choose</source>
+            <translation>Lad mig vælge</translation>
+        </message>
+        <message>
+            <source>No, keep it bare</source>
+            <translation>Nej, kun det nødvendige</translation>
+        </message>
+        <message>
+            <source>Which browser do you want?</source>
+            <translation>Hvilken browser vil du have?</translation>
+        </message>
+        <message>
+            <source>Brave is built in and blocks adverts and trackers. Any other is installed when you first sign in and becomes your default.</source>
+            <translation>Brave er indbygget og blokerer annoncer og sporing. En anden browser installeres, første gang du logger på, og bliver din standardbrowser.</translation>
+        </message>
+        <message>
+            <source>How should Wild OS run?</source>
+            <translation>Hvordan skal Wild OS køre?</translation>
+        </message>
+        <message>
+            <source>Full experience</source>
+            <translation>Fuld oplevelse</translation>
+        </message>
+        <message>
+            <source>Glass, animations and widgets, tuned for speed. Best with 8 GB of memory or more.</source>
+            <translation>Glas, animationer og widgets, tilpasset til fart. Bedst med 8 GB hukommelse eller mere.</translation>
+        </message>
+        <message>
+            <source>Light on memory</source>
+            <translation>Skånsom mod hukommelsen</translation>
+        </message>
+        <message>
+            <source>Less running in the background, and memory compressed when idle. Best on older PCs.</source>
+            <translation>Mindre kører i baggrunden, og hukommelse, der ikke er i brug, komprimeres. Bedst til ældre pc'er.</translation>
+        </message>
+        <message>
+            <source>Can this PC do it?</source>
+            <translation>Kan denne pc klare det?</translation>
+        </message>
+        <message>
+            <source>Memory</source>
+            <translation>Hukommelse</translation>
+        </message>
+        <message>
+            <source>%1 GB in this PC. It needs 8 GB.</source>
+            <translation>%1 GB i denne pc. Der kræves 8 GB.</translation>
+        </message>
+        <message>
+            <source>Virtualisation</source>
+            <translation>Virtualisering</translation>
+        </message>
+        <message>
+            <source>Switched on.</source>
+            <translation>Slået til.</translation>
+        </message>
+        <message>
+            <source>Switched off in this PC's firmware. It has to be on first, and takes a minute.</source>
+            <translation>Slået fra i denne pc's firmware. Det skal slås til først og tager kun et øjeblik.</translation>
+        </message>
+        <message>
+            <source>Show me how</source>
+            <translation>Vis mig hvordan</translation>
+        </message>
+        <message>
+            <source>Windows licence</source>
+            <translation>Windows-licens</translation>
+        </message>
+        <message>
+            <source>This PC came with Windows 11 Pro, so its own licence is used. Nothing to buy.</source>
+            <translation>Denne pc blev leveret med Windows 11 Pro, så dens egen licens bruges. Du skal ikke købe noget.</translation>
+        </message>
+        <message>
+            <source>This PC came with Windows Home. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>Denne pc blev leveret med Windows Home. Du bliver bedt om en produktnøgle til Windows 11 Pro under konfigurationen.</translation>
+        </message>
+        <message>
+            <source>This PC came with a Windows licence, so it is used. If it is for Windows Home, you will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>Denne pc blev leveret med en Windows-licens, så den bruges. Hvis den er til Windows Home, bliver du bedt om en produktnøgle til Windows 11 Pro under konfigurationen.</translation>
+        </message>
+        <message>
+            <source>No Windows licence was found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>Der blev ikke fundet en Windows-licens på denne pc. Du bliver bedt om en produktnøgle til Windows 11 Pro under konfigurationen.</translation>
+        </message>
+        <message>
+            <source>Disk space</source>
+            <translation>Diskplads</translation>
+        </message>
+        <message>
+            <source>About 45 GB, so give Wild OS at least 85 GB when you choose where to install.</source>
+            <translation>Ca. 45 GB, så giv Wild OS mindst 85 GB, når du vælger, hvor det skal installeres.</translation>
+        </message>
+        <message>
+            <source>Your choices</source>
+            <translation>Dine valg</translation>
+        </message>
+        <message>
+            <source>Memory Windows may use</source>
+            <translation>Hukommelse, Windows må bruge</translation>
+        </message>
+        <message>
+            <source>Only while a Windows program is open</source>
+            <translation>Kun mens et Windows-program er åbent</translation>
+        </message>
+        <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>When to set it up</source>
+            <translation>Hvornår det skal konfigureres</translation>
+        </message>
+        <message>
+            <source>About 35 minutes in the background. You can use the PC meanwhile</source>
+            <translation>Ca. 35 minutter i baggrunden. Du kan bruge pc'en imens</translation>
+        </message>
+        <message>
+            <source>Straight after install</source>
+            <translation>Lige efter installationen</translation>
+        </message>
+        <message>
+            <source>I'll start it later</source>
+            <translation>Jeg starter det senere</translation>
+        </message>
+        <message>
+            <source>I accept Microsoft's licence terms for Windows 11</source>
+            <translation>Jeg accepterer Microsofts licensvilkår for Windows 11</translation>
+        </message>
+        <message>
+            <source>I accept Microsoft's licence terms for %1</source>
+            <translation>Jeg accepterer Microsofts licensvilkår for %1</translation>
+        </message>
+        <message>
+            <source>Where do you get your games?</source>
+            <translation>Hvor får du dine spil fra?</translation>
+        </message>
+        <message>
+            <source>Steam</source>
+            <translation>Steam</translation>
+        </message>
+        <message>
+            <source>The biggest store. Most Windows games on it run here as they are.</source>
+            <translation>Den største butik. De fleste af dens Windows-spil kører her, som de er.</translation>
+        </message>
+        <message>
+            <source>Epic Games and GOG</source>
+            <translation>Epic Games og GOG</translation>
+        </message>
+        <message>
+            <source>Both in one place, through the Heroic app.</source>
+            <translation>Begge på ét sted via appen Heroic.</translation>
+        </message>
+        <message>
+            <source>Do you play online games with anti-cheat?</source>
+            <translation>Spiller du onlinespil med anti-snyd?</translation>
+        </message>
+        <message>
+            <source>Some multiplayer games only start on a PC that can prove it hasn't been tampered with. Saying yes gets this PC ready for them.</source>
+            <translation>Nogle multiplayerspil starter kun på en pc, der kan bevise, at ingen har pillet ved den. Hvis du svarer ja, gøres denne pc klar til dem.</translation>
+        </message>
+        <message>
+            <source>Started the modern way</source>
+            <translation>Startet på den moderne måde</translation>
+        </message>
+        <message>
+            <source>Started the old way</source>
+            <translation>Startet på den gamle måde</translation>
+        </message>
+        <message>
+            <source>This installer was started in UEFI mode.</source>
+            <translation>Dette installationsprogram blev startet i UEFI-tilstand.</translation>
+        </message>
+        <message>
+            <source>This installer was started in legacy mode, where anti-cheat can never work. Restart it in UEFI mode first.</source>
+            <translation>Dette installationsprogram blev startet i ældre tilstand (legacy), hvor anti-snyd aldrig kan fungere. Genstart det først i UEFI-tilstand.</translation>
+        </message>
+        <message>
+            <source>Secure Boot</source>
+            <translation>Secure Boot</translation>
+        </message>
+        <message>
+            <source>Switched off. Wild OS walks you through turning it on after the install.</source>
+            <translation>Slået fra. Wild OS hjælper dig trin for trin med at slå det til efter installationen.</translation>
+        </message>
+        <message>
+            <source>Security chip</source>
+            <translation>Sikkerhedschip</translation>
+        </message>
+        <message>
+            <source>This PC has a TPM 2.0 chip.</source>
+            <translation>Denne pc har en TPM 2.0-chip.</translation>
+        </message>
+        <message>
+            <source>These games need a TPM 2.0 chip and this PC doesn't have one.</source>
+            <translation>Disse spil kræver en TPM 2.0-chip, og det har denne pc ikke.</translation>
+        </message>
+        <message>
+            <source>Turned on for you: 32-bit support, which Steam and many games need.</source>
+            <translation>Slået til for dig: 32-bit-understøttelse, som Steam og mange spil kræver.</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Nej</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Ja</translation>
+        </message>
+    </context>
+    <context>
         <name>show</name>
         <message>
             <source>Prepare disk</source>
@@ -1825,6 +2220,62 @@ Kommandoen gav ingen uddata.</translation>
         <message>
             <source>Takes about 10 minutes. Keep the computer plugged in; you can keep using this trial while it installs.</source>
             <translation>Tager cirka 10 minutter. Lad computeren være tilsluttet strøm. Du kan blive ved med at bruge denne prøveversion, mens den installeres.</translation>
+        </message>
+        <message>
+            <source>Steam</source>
+            <translation>Steam</translation>
+        </message>
+        <message>
+            <source>Heroic</source>
+            <translation>Heroic</translation>
+        </message>
+        <message>
+            <source>Anti-cheat</source>
+            <translation>Anti-snyd</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows-programmer</translation>
+        </message>
+        <message>
+            <source>%1 and Music, Videos, PDF and Capture, without the office apps</source>
+            <translation>%1 samt Musik, Videoer, PDF og Capture, uden kontorapps</translation>
+        </message>
+        <message>
+            <source>%1 and %2 of the 5 office apps</source>
+            <translation>%1 og %2 af de 5 kontorapps</translation>
+        </message>
+        <message>
+            <source>%1 and all the Wild OS apps</source>
+            <translation>%1 og alle Wild OS-apps</translation>
+        </message>
+        <message>
+            <source>Comes with</source>
+            <translation>Følger med</translation>
+        </message>
+        <message>
+            <source>Runs</source>
+            <translation>Tilstand</translation>
+        </message>
+        <message>
+            <source>Light on memory</source>
+            <translation>Skånsom mod hukommelsen</translation>
+        </message>
+        <message>
+            <source>Full experience</source>
+            <translation>Fuld oplevelse</translation>
+        </message>
+        <message>
+            <source>After you sign in</source>
+            <translation>Når du er logget på</translation>
+        </message>
+        <message>
+            <source>%1, set up in the background</source>
+            <translation>%1, konfigureres i baggrunden</translation>
+        </message>
+        <message>
+            <source>Nothing more to set up</source>
+            <translation>Ikke mere at konfigurere</translation>
         </message>
     </context>
     <context>
