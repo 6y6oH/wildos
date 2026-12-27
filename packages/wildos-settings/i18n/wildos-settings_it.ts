@@ -20172,6 +20172,10 @@
             <source>Open the Run box</source>
             <translation>Apri la finestra Esegui</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>Cerca</translation>
+        </message>
     </context>
     <context>
         <name>ShortcutsPage</name>

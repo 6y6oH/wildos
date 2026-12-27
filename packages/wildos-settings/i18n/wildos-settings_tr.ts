@@ -20157,6 +20157,10 @@
             <source>Open the Run box</source>
             <translation>Çalıştır kutusunu aç</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>Ara</translation>
+        </message>
     </context>
     <context>
         <name>ShortcutsPage</name>

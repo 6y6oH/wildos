@@ -20157,6 +20157,10 @@
             <source>Open the Run box</source>
             <translation>打开“运行”框</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>搜索</translation>
+        </message>
     </context>
     <context>
         <name>ShortcutsPage</name>

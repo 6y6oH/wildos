@@ -2,11 +2,11 @@
 # only the account's own file, so these cannot live in /etc/xdg. People can
 # change any of them in Settings.
 #
-# Win+S opens Start, where typing searches apps, files and settings; the
+# Win+S opens Search, the Start menu's search box ready to type in; the
 # activity shortcuts that held Win+A, Win+Q and Win+S are cleared because
 # Wild OS does not use activities. Win+R is the Run box (below).
 [plasmashell]
-activate application launcher=Meta\tMeta+S\tAlt+F1,Meta\tAlt+F1,Activate Application Launcher
+activate application launcher=Meta\tAlt+F1,Meta\tAlt+F1,Activate Application Launcher
 next activity=none,none,Walk through activities
 previous activity=none,none,Walk through activities (Reverse)
 stop current activity=none,Meta+S,Stop Current Activity
@@ -41,9 +41,10 @@ Wild OS close window=Alt+F4,Alt+F4,Close the window, or shut down from the deskt
 # Win+Up maximises and Win+Down restores or minimises, stepping through the
 # snapped halves and quarters as Windows does (the org.wildos.windowkeys
 # KWin script, with Win+Shift+Up and Down, Win+Home, Win+M, Win+Ctrl+D,
-# Win+Ctrl+F4, Win+X, Win+A, Win+N and Win+Alt+D). KWin's quick tile top and
-# bottom move to Win+Alt+Up and Down, which snap to the top and bottom half
-# on Windows 11. Accounts made before this get the change once from
+# Win+Ctrl+F4, Win+S, Win+X, Win+A, Win+N and Win+Alt+D). Win+S opens
+# Search instead of toggling Start. KWin's quick tile top and bottom move to
+# Win+Alt+Up and Down, which snap to the top and bottom half on Windows 11.
+# Accounts made before this get the changes once from
 # /usr/libexec/wildos/window-keys.
 Window Quick Tile Top=Meta+Alt+Up,Meta+Up,Quick Tile Window to the Top
 Window Quick Tile Bottom=Meta+Alt+Down,Meta+Down,Quick Tile Window to the Bottom

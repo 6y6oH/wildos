@@ -51,8 +51,8 @@ until names org_wildos_rundialog_desktop | grep -q '"_launch"'; do
     sleep 1
 done
 
-# Start keeps its other keys (Win, Win+S, Alt+F1); someone who gave Win+R
-# to something else keeps that.
+# Start keeps its other keys (Win, Alt+F1); someone who gave Win+R to
+# something else keeps that.
 if combos plasmashell "activate application launcher" | grep -q "^$meta_r "; then
     combos plasmashell "activate application launcher" | grep -v "^$meta_r " |
         set_combos plasmashell "activate application launcher" || exit 0

@@ -20172,6 +20172,10 @@
             <source>Open the Run box</source>
             <translation>Öppna rutan Kör</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>Sök</translation>
+        </message>
     </context>
     <context>
         <name>ShortcutsPage</name>

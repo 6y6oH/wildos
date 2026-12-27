@@ -20172,6 +20172,10 @@
             <source>Open the Run box</source>
             <translation>রান বক্স খুলুন</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>অনুসন্ধান</translation>
+        </message>
     </context>
     <context>
         <name>ShortcutsPage</name>

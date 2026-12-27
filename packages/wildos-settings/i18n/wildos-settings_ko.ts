@@ -20157,6 +20157,10 @@
             <source>Open the Run box</source>
             <translation>실행 창 열기</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>검색</translation>
+        </message>
     </context>
     <context>
         <name>ShortcutsPage</name>

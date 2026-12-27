@@ -209,8 +209,9 @@ PlasmoidItem {
 
     readonly property QtObject host: QtObject {
         function openSearch(): void {
-            root.invokeShortcut("plasmashell", "activate application launcher",
-                "dbus-send --session --type=method_call --dest=org.kde.plasmashell /PlasmaShell org.kde.PlasmaShell.activateLauncherMenu");
+            root.invokeShortcut("kwin", "Wild OS search",
+                "dbus-send --session --type=method_call --dest=org.kde.plasmashell /org/wildos/Shell"
+                + " org.wildos.Shell.Open string:'search' string:'" + root.screenName + "'");
         }
         function openClipboard(): void {
             root.invokeShortcut("org_wildos_clipboard_desktop", "_launch", "kstart --application org.wildos.clipboard");

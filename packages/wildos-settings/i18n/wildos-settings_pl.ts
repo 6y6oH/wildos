@@ -20187,6 +20187,10 @@
             <source>Open the Run box</source>
             <translation>Otwórz okno Uruchamianie</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>Szukaj</translation>
+        </message>
     </context>
     <context>
         <name>ShortcutsPage</name>

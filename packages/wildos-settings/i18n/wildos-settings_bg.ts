@@ -20172,6 +20172,10 @@
             <source>Open the Run box</source>
             <translation>Отваряне на прозореца за изпълнение</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>Търсене</translation>
+        </message>
     </context>
     <context>
         <name>ShortcutsPage</name>

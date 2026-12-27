@@ -9,7 +9,9 @@
 # Win+Alt+N), Win+Alt+Up and Down snap to the top and bottom half,
 # Win+Alt+K mutes the microphone, Win+Ctrl+Enter the screen reader and
 # Win+Esc ends magnifying, and KDE gives up the keys Windows apps use
-# (Ctrl+F1 to F4, F7, F9, F10 and F12) and Win+G, Win+T and Win+B.
+# (Ctrl+F1 to F4, F7, F9, F10 and F12) and Win+G, Win+T and Win+B. The
+# fourth round (window-keys-4) moves Win+S from Start to Search, the Start
+# menu's search box (org.wildos.windowkeys' "Wild OS search").
 # New accounts get all this from their shortcut file; this runs once per
 # round, from the session's autostart. The shortcut service holds its
 # settings in memory and writes them back, so the change goes through it
@@ -21,7 +23,8 @@ state=${XDG_STATE_HOME:-$HOME/.local/state}/wildos
 # A second name so accounts that ran the first version also get Win+A.
 marker=$state/window-keys-2
 marker3=$state/window-keys-3
-[ -e "$marker" ] && [ -e "$marker3" ] && exit 0
+marker4=$state/window-keys-4
+[ -e "$marker" ] && [ -e "$marker3" ] && [ -e "$marker4" ] && exit 0
 
 # As Qt writes them: Qt::META | Qt::Key_Up, Key_Down, Key_Print, Key_A.
 meta_up=285212691
@@ -48,6 +51,8 @@ ctrl_f7=83886134
 ctrl_f9=83886136
 ctrl_f10=83886137
 ctrl_f12=83886139
+# Round four: Meta 0x10000000, Key_S.
+meta_s=268435539
 
 accel() {
     busctl --user call org.kde.kglobalaccel /kglobalaccel org.kde.KGlobalAccel "$@"
@@ -158,3 +163,25 @@ drop "$meta_t" kwin "Edit Tiles"
 drop "$meta_b" org_kde_powerdevil powerProfile
 
 mkdir -p "$state" && : > "$marker3"
+
+# Round four needs the search shortcut from the script.
+i=0
+until names kwin | grep -q '"Wild OS search"'; do
+    i=$((i + 1))
+    [ "$i" -ge 60 ] && exit 0
+    sleep 1
+done
+
+drop "$meta_s" plasmashell "activate application launcher"
+# Win+S goes to Search once nothing else holds it; someone who gave it to
+# another action keeps that. KGlobalAccel can leave an empty combination
+# beside the key when the action takes its default, so write the keys back.
+if combos kwin "Wild OS search" | grep -q "^$meta_s "; then
+    combos kwin "Wild OS search" | grep -v '^0 0 0 0$' |
+        set_combos kwin "Wild OS search" || exit 0
+elif accel actionList '(ai)' 4 "$meta_s" 0 0 0 | grep -q '^as 0'; then
+    { combos kwin "Wild OS search" | grep -v '^0 0 0 0$'; echo "$meta_s 0 0 0"; } |
+        set_combos kwin "Wild OS search" || exit 0
+fi
+
+mkdir -p "$state" && : > "$marker4"

@@ -20172,6 +20172,10 @@
             <source>Open the Run box</source>
             <translation>இயக்கு பெட்டியைத் திற</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>தேடு</translation>
+        </message>
     </context>
     <context>
         <name>ShortcutsPage</name>

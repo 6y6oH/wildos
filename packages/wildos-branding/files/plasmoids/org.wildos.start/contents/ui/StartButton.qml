@@ -70,14 +70,18 @@ MouseArea {
             // The Search button on this screen's taskbar (org.wildos.search):
             // Start opens with its search box ready to type in.
             if (what === "searchpressed" || what === "search") {
-                if (screen !== button.screenName) {
+                const searchContainment = Plasmoid.containment;
+                if (screen ? screen !== button.screenName : !searchContainment || searchContainment.screen !== 0) {
                     return;
                 }
+                WildOS.ShellRequests.answer();
                 if (what === "searchpressed") {
                     button.searchCloses = button.launcher.expanded || Date.now() - button.closedAt < 250;
-                } else {
-                    button.launcher.expanded = !button.searchCloses;
+                } else if (button.searchCloses) {
                     button.searchCloses = false;
+                    button.launcher.expanded = false;
+                } else {
+                    button.launcher.openSearch();
                 }
                 return;
             }
@@ -140,8 +144,8 @@ MouseArea {
         if (entries.length > 0) {
             entries.push({ separator: true });
         }
-        // Win+S opens Start, where typing searches; Win+R the Run box.
-        entries.push({ text: qsTr("Search"), icon: "search", accessKey: "S", shortcut: "Win+S", run: () => start.expanded = true });
+        // Win+S opens Search; Win+R the Run box.
+        entries.push({ text: qsTr("Search"), icon: "search", accessKey: "S", shortcut: "Win+S", run: () => start.openSearch() });
         entries.push({ text: qsTr("Run"), icon: "menu-run", accessKey: "R", shortcut: "Win+R", run: () => start.openRun() });
         entries.push({ separator: true });
         const power = [

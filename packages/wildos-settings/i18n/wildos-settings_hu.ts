@@ -20157,6 +20157,10 @@
             <source>Open the Run box</source>
             <translation>A Futtatás ablak megnyitása</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>Keresés</translation>
+        </message>
     </context>
     <context>
         <name>ShortcutsPage</name>

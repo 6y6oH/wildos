@@ -237,8 +237,13 @@ FocusScope {
         }
     }
 
-    // A hot corner or gesture opened Start for its app list.
+    // Start opened by a hot corner, gesture, Win+S or a Search button: put
+    // it on the page and in the field that was asked for.
     function openRequestedView(): void {
+        if (launcher.openAtSearch) {
+            launcher.openAtSearch = false;
+            searchBox.focusWithCaret();
+        }
         if (launcher.openAtAllApps) {
             launcher.openAtAllApps = false;
             showAllApps();
@@ -299,8 +304,14 @@ FocusScope {
         }
     }
 
+    // Win+S or a Search button with Start already open, or the keyboard
+    // moving back up to the field, puts the caret in the search box.
     function focusSearch(): void {
-        searchBox.input.forceActiveFocus(Qt.BacktabFocusReason);
+        powerMenu.close();
+        contextMenu.close();
+        home.closeFolder();
+        allApps.picking = false;
+        searchBox.focusWithCaret();
     }
 
     // Context menus follow Windows: Open first, then the app or file commands
@@ -446,6 +457,11 @@ FocusScope {
                 }
                 powerMenu.close();
                 contextMenu.close();
+            }
+        }
+        function onSearchRequested() {
+            if (menu.launcher.expanded) {
+                menu.focusSearch();
             }
         }
     }

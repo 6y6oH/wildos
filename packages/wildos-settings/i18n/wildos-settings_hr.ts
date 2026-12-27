@@ -20187,6 +20187,10 @@
             <source>Open the Run box</source>
             <translation>Otvori okvir Pokreni</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>Traži</translation>
+        </message>
     </context>
     <context>
         <name>ShortcutsPage</name>
