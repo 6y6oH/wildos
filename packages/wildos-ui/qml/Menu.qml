@@ -50,6 +50,9 @@ T.Menu {
     // Off where shader effects cannot be drawn: KWin's own windows, which
     // the window menu opens in, render MultiEffect as nothing at all.
     property bool shadow: true
+    // A menu in a window of its own is exactly as big as that window, so its
+    // shadow has no room and only the corners filled in, square (#639).
+    readonly property bool shadowDrawn: shadow && popupType !== T.Popup.Window
     // An item in the same window to show blurred through the glass, for a
     // menu over something the compositor's blur cannot reach because it is
     // in the menu's own window (the desktop's wallpaper and icons).
@@ -424,7 +427,7 @@ T.Menu {
 
         Rectangle {
             anchors.fill: parent
-            visible: !control.shadow
+            visible: !control.shadowDrawn
             radius: control.panelRadius
             color: control.panelColor
             border.width: 1
@@ -433,7 +436,7 @@ T.Menu {
 
         BoxShadow {
             anchors.fill: parent
-            visible: control.shadow
+            visible: control.shadowDrawn
             radius: control.panelRadius
             surfaceColor: control.panelColor
             borderWidth: 1
