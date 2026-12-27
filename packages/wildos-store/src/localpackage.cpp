@@ -44,6 +44,10 @@ struct LocalInfo {
     QString description;
     QString version;
     QString installedVersion;
+    // Where a .flatpakref installs from, and the source here to ask again for
+    // its icon.
+    QString address;
+    QString staleSource;
     bool installed = false;
     // The file's version against the installed one: 1 newer, 0 the same,
     // -1 older.
@@ -494,7 +498,9 @@ bool isFlathub(const QUrl &url)
 // The app's picture from the source the file names, when that source is set
 // up here and its list of apps has been fetched. The list keeps each one
 // by the app's ID, however the entry itself is written (#601).
-QString flatpakIcon(const QString &id, const QString &address)
+// stale names a source of this account's own that is set up but whose list
+// has no such picture, so the copy here may be an old one.
+QString flatpakIcon(const QString &id, const QString &address, QString *stale = nullptr)
 {
     if (id.isEmpty() || address.isEmpty() || id.contains(QLatin1Char('/'))) {
         return {};
@@ -531,6 +537,9 @@ QString flatpakIcon(const QString &id, const QString &address)
             }
             g_free(path);
             g_clear_object(&dir);
+            if (stale && found.isEmpty() && installation == installations[0]) {
+                *stale = QString::fromUtf8(flatpak_remote_get_name(remote));
+            }
         }
         if (remotes) {
             g_ptr_array_unref(remotes);
@@ -573,7 +582,8 @@ LocalInfo readFlatpakRef(const QString &path, bool checkInstalled = true)
     g_key_file_free(file);
     if (checkInstalled) {
         flatpakInstalled(info, branch);
-        info.icon = flatpakIcon(info.id, address);
+        info.address = address;
+        info.icon = flatpakIcon(info.id, address, &info.staleSource);
     }
     return info;
 }
@@ -1025,11 +1035,39 @@ void LocalPackage::adopt(const LocalInfo &info)
         m_state = info.compare > 0 ? QStringLiteral("update") : info.compare == 0 ? QStringLiteral("installed") : QStringLiteral("newer");
     }
     Q_EMIT changed();
+    if (info.icon.isEmpty() && !info.staleSource.isEmpty()) {
+        refreshIcon();
+    }
     // Valve's Steam brings far more than its file says (its 32-bit half
     // comes from Valve's repository), and the helper works that out.
     if (info.kind == QLatin1String("deb") && (m_state == QLatin1String("get") || m_state == QLatin1String("update")) && !isValveSteam()) {
         checkDepends();
     }
+}
+
+// An app renamed or added since the list was last fetched has no picture in
+// it. The source is one the person set up, so its list is fetched again.
+void LocalPackage::refreshIcon()
+{
+    QPointer<LocalPackage> self(this);
+    QThreadPool::globalInstance()->start([self, generation = m_generation, id = m_info->id, address = m_info->address, source = m_info->staleSource] {
+        FlatpakInstallation *installation = flatpak_installation_new_user(nullptr, nullptr);
+        if (!installation) {
+            return;
+        }
+        flatpak_installation_update_appstream_sync(installation, source.toUtf8().constData(), nullptr, nullptr, nullptr, nullptr);
+        g_object_unref(installation);
+        const QString icon = flatpakIcon(id, address);
+        if (icon.isEmpty()) {
+            return;
+        }
+        QMetaObject::invokeMethod(qApp, [self, generation, icon] {
+            if (self && self->m_generation == generation && self->m_info) {
+                self->m_info->icon = icon;
+                Q_EMIT self->changed();
+            }
+        }, Qt::QueuedConnection);
+    });
 }
 
 // PackageKit works out what the package would bring with it, or that it

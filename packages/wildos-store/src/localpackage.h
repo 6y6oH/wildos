@@ -138,6 +138,7 @@ private:
     void fetch();
     void adopt(const LocalInfo &info);
     void checkDepends();
+    void refreshIcon();
     void installDeb();
     void installFlatpak();
     // Valve's steam_latest.deb: Settings' Steam helper installs it with
