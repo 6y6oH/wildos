@@ -1,3 +1,10 @@
+wildos-report (0.1.39) trixie; urgency=medium
+
+  * A report says how setting up Broadcom's Wi-Fi driver went and whether a
+    kernel driver crashed at start-up (#617).
+
+ -- Wild OS Developers <dev@wildos.io>  Sun, 27 Dec 2026 14:20:00 +0000
+
 wildos-report (0.1.38) trixie; urgency=medium
 
   * A report carries how the start-ups before ended, with their sleep, lid

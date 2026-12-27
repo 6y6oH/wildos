@@ -126,6 +126,11 @@ dpkg-query -W -f '${Package} ${Version}\n' amd64-microcode firmware-amd-graphics
 current=$(efibootmgr 2>/dev/null | sed -n 's/^BootCurrent: //p')
 [ -n "$current" ] && { efibootmgr -v 2>/dev/null | grep "^Boot$current" | tr -dc '[:print:]\n' | cut -c1-200 || true; }
 grep -aE '^[0-9-]{10} [0-9:]{8} (key|fallback|sign|kernel-check|install|remove): ' /var/log/wildos/graphics-driver.log 2>/dev/null | tail -n 40 | cut -c1-300 || true
+# Broadcom's Wi-Fi driver and its firmware, which Settings sets up.
+tail -n 200 /var/log/wildos/wifi-driver.log 2>/dev/null | grep -aE '^[0-9-]{10} [0-9:]{8} (install|remove): ' | tail -n 20 | cut -c1-300 || true
+# It loads long before the minutes a report covers, and so does its crash.
+journalctl --no-pager -q -k -b 0 -o short-iso 2>/dev/null | grep -v 'audit' \
+    | grep -E '[ \[]wl[]: ]|bcma|b43|BUG: |Oops|ENDBR|RIP: ' | cut -d' ' -f1,3- | cut -c1-300 | head -n 40 || true
 last=$boot
 while [ "$last" -gt "$((boot - 3))" ]; do
     last=$((last - 1))
@@ -134,7 +139,7 @@ while [ "$last" -gt "$((boot - 3))" ]; do
     echo
     echo "Start-up $last:"
     printf '%s\n' "$kernel" | grep -v 'audit' \
-        | grep -E 'Command line: |amdgpu|radeon|i915|nouveau|nvidia|NVRM| xe |\[drm|simple-framebuffer|simpledrm|iommu: |AMD-Vi|DMAR|IO_PAGE_FAULT' \
+        | grep -E 'Command line: |amdgpu|radeon|i915|nouveau|nvidia|NVRM| xe |\[drm|simple-framebuffer|simpledrm|iommu: |AMD-Vi|DMAR|IO_PAGE_FAULT|[ \[]wl[]: ]|bcma|b43|BUG: |Oops|ENDBR|Kernel panic|RIP: ' \
         | cut -d' ' -f1,3- | cut -c1-400 | head -n 250 || true
     # A PC that never woke up is only reported after it was switched off, so
     # its sleep and its last minutes are in this log, not in today's (#602).
