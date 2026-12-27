@@ -1686,6 +1686,10 @@ Păstrați tot ce faceți.</translation>
             <source>This app came from a file that names no place for updates, so there's nothing to switch on.</source>
             <translation>Această aplicație provine dintr-un fișier care nu indică de unde vin actualizările, deci nu ai ce activa.</translation>
         </message>
+        <message>
+            <source>This app isn't where the file says any more. Download a new copy of the file.</source>
+            <translation>Această aplicație nu mai este acolo unde indică fișierul. Descărcați o copie nouă a fișierului.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>

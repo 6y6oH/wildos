@@ -1686,6 +1686,10 @@ Keep everything you do.</source>
             <source>This app came from a file that names no place for updates, so there's nothing to switch on.</source>
             <translation>此應用程式來自未指明更新位置的檔案，因此沒有可開啟的項目。</translation>
         </message>
+        <message>
+            <source>This app isn't where the file says any more. Download a new copy of the file.</source>
+            <translation>此應用程式已不在檔案所指的位置。請重新下載該檔案。</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>

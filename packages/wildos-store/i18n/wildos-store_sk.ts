@@ -1686,6 +1686,10 @@ Zachovajte všetko, čo robíte.</translation>
             <source>This app came from a file that names no place for updates, so there's nothing to switch on.</source>
             <translation>Táto aplikácia pochádza zo súboru, ktorý neuvádza, odkiaľ brať aktualizácie, takže nie je čo zapnúť.</translation>
         </message>
+        <message>
+            <source>This app isn't where the file says any more. Download a new copy of the file.</source>
+            <translation>Táto aplikácia už nie je tam, kam súbor odkazuje. Stiahnite si novú kópiu súboru.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>

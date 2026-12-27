@@ -1686,6 +1686,10 @@ Mantieni tutto ciò che fai.</translation>
             <source>This app came from a file that names no place for updates, so there's nothing to switch on.</source>
             <translation>Questa app proviene da un file che non indica dove trovare gli aggiornamenti, quindi non c'è niente da attivare.</translation>
         </message>
+        <message>
+            <source>This app isn't where the file says any more. Download a new copy of the file.</source>
+            <translation>Questa app non si trova più dove indica il file. Scarica una nuova copia del file.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>

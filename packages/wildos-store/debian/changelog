@@ -1,3 +1,10 @@
+wildos-store (0.1.66) trixie; urgency=medium
+
+  * Installing from an old .flatpakref file whose app has been renamed or
+    taken down says so, and to download the file again (#601).
+
+ -- Wild OS Developers <dev@wildos.io>  Sun, 27 Dec 2026 02:15:00 +0000
+
 wildos-store (0.1.65) trixie; urgency=medium
 
   * Opening a .flatpakref file shows the app's icon even when its source has

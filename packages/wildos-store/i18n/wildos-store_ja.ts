@@ -1686,6 +1686,10 @@ Keep everything you do.</source>
             <source>This app came from a file that names no place for updates, so there's nothing to switch on.</source>
             <translation>このアプリは更新の入手先が指定されていないファイルからインストールされたため、オンにできるものはありません。</translation>
         </message>
+        <message>
+            <source>This app isn't where the file says any more. Download a new copy of the file.</source>
+            <translation>このアプリは、ファイルが示す場所にはもうありません。ファイルをもう一度ダウンロードしてください。</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>

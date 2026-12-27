@@ -1686,6 +1686,10 @@ Säilytä kaikki, mitä teet.</translation>
             <source>This app came from a file that names no place for updates, so there's nothing to switch on.</source>
             <translation>Tämä sovellus on peräisin tiedostosta, joka ei kerro päivitysten lähdettä, joten käyttöön otettavaa ei ole.</translation>
         </message>
+        <message>
+            <source>This app isn't where the file says any more. Download a new copy of the file.</source>
+            <translation>Tämä sovellus ei ole enää siellä, minne tiedosto viittaa. Lataa tiedostosta uusi kopio.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>

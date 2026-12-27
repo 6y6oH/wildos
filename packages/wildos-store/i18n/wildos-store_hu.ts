@@ -1686,6 +1686,10 @@ Tartsa meg mindent, amit csinál.</translation>
             <source>This app came from a file that names no place for updates, so there's nothing to switch on.</source>
             <translation>Ez az alkalmazás olyan fájlból származik, amely nem ad meg helyet a frissítésekhez, így nincs mit bekapcsolni.</translation>
         </message>
+        <message>
+            <source>This app isn't where the file says any more. Download a new copy of the file.</source>
+            <translation>Ez az alkalmazás már nincs ott, ahová a fájl mutat. Töltse le a fájl új példányát.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>

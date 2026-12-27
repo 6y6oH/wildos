@@ -1686,6 +1686,10 @@ Panatilihin ang lahat ng ginagawa mo.</translation>
             <source>This app came from a file that names no place for updates, so there's nothing to switch on.</source>
             <translation>Galing ang app na ito sa file na walang tinutukoy na pagkukunan ng update, kaya walang mao-on.</translation>
         </message>
+        <message>
+            <source>This app isn't where the file says any more. Download a new copy of the file.</source>
+            <translation>Wala na ang app na ito sa lugar na itinuturo ng file. Mag-download ng bagong kopya ng file.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>

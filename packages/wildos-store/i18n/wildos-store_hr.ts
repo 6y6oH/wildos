@@ -1686,6 +1686,10 @@ Zadržite sve što radite.</translation>
             <source>This app came from a file that names no place for updates, so there's nothing to switch on.</source>
             <translation>Ova aplikacija dolazi iz datoteke koja ne navodi izvor ažuriranja, pa nema što uključiti.</translation>
         </message>
+        <message>
+            <source>This app isn't where the file says any more. Download a new copy of the file.</source>
+            <translation>Ova aplikacija više nije na mjestu na koje datoteka upućuje. Preuzmite novu kopiju datoteke.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>

@@ -95,6 +95,10 @@ QString plainError(const QString &message)
 QString plainFileError(const QString &message)
 {
     const QString m = message.toLower();
+    // Renamed or taken down since the file was made.
+    if (m.contains(QLatin1String("no such ref 'app/"))) {
+        return QCoreApplication::translate("FlatpakBackend", "This app isn't where the file says any more. Download a new copy of the file.");
+    }
     if (m.contains(QLatin1String("resolve")) || m.contains(QLatin1String("connect")) || m.contains(QLatin1String("network"))
         || m.contains(QLatin1String("timeout")) || m.contains(QLatin1String("timed out")) || m.contains(QLatin1String("curl"))) {
         return QCoreApplication::translate("FlatpakBackend", "Couldn't reach the place this app downloads from. Check you're online.");

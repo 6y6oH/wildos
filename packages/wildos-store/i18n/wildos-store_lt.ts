@@ -1686,6 +1686,10 @@ Pasilaikykite viską, ką darote.</translation>
             <source>This app came from a file that names no place for updates, so there's nothing to switch on.</source>
             <translation>Ši programa gauta iš failo, kuriame nenurodyta, iš kur gauti naujinimus, todėl nėra ką įjungti.</translation>
         </message>
+        <message>
+            <source>This app isn't where the file says any more. Download a new copy of the file.</source>
+            <translation>Šios programos nebėra ten, kur nurodo failas. Atsisiųskite naują failo kopiją.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>

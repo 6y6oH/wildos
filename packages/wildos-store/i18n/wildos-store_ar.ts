@@ -1686,6 +1686,10 @@ Keep everything you do.</source>
             <source>This app came from a file that names no place for updates, so there's nothing to switch on.</source>
             <translation>جاء هذا التطبيق من ملف لا يحدد مكانًا للتحديثات، لذا لا يوجد ما يمكن تشغيله.</translation>
         </message>
+        <message>
+            <source>This app isn't where the file says any more. Download a new copy of the file.</source>
+            <translation>لم يعد هذا التطبيق في المكان الذي يشير إليه الملف. نزّل نسخة جديدة من الملف.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>

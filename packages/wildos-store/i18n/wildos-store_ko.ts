@@ -1686,6 +1686,10 @@ Keep everything you do.</source>
             <source>This app came from a file that names no place for updates, so there's nothing to switch on.</source>
             <translation>이 앱은 업데이트를 받을 곳이 지정되지 않은 파일에서 설치되어 켤 항목이 없습니다.</translation>
         </message>
+        <message>
+            <source>This app isn't where the file says any more. Download a new copy of the file.</source>
+            <translation>이 앱은 파일이 가리키는 위치에 더 이상 없습니다. 파일을 새로 다운로드하세요.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>

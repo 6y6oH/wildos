@@ -1686,6 +1686,10 @@ Keep everything you do.</source>
             <source>This app came from a file that names no place for updates, so there's nothing to switch on.</source>
             <translation>இந்தப் பயன்பாடு புதுப்பிப்புகளுக்கான இடத்தைக் குறிப்பிடாத கோப்பிலிருந்து வந்தது, எனவே இயக்க எதுவும் இல்லை.</translation>
         </message>
+        <message>
+            <source>This app isn't where the file says any more. Download a new copy of the file.</source>
+            <translation>கோப்பு குறிப்பிடும் இடத்தில் இந்தச் செயலி இப்போது இல்லை. கோப்பின் புதிய நகலைப் பதிவிறக்கவும்.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>

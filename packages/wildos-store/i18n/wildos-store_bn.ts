@@ -1686,6 +1686,10 @@ Keep everything you do.</source>
             <source>This app came from a file that names no place for updates, so there's nothing to switch on.</source>
             <translation>এই অ্যাপটি এমন একটি ফাইল থেকে এসেছে যাতে আপডেটের কোনো জায়গা দেওয়া নেই, তাই চালু করার কিছু নেই।</translation>
         </message>
+        <message>
+            <source>This app isn't where the file says any more. Download a new copy of the file.</source>
+            <translation>ফাইলে দেওয়া জায়গায় এই অ্যাপটি আর নেই। ফাইলটির একটি নতুন কপি ডাউনলোড করুন।</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>

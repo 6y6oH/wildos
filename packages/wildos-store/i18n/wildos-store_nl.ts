@@ -1686,6 +1686,10 @@ Houd alles wat je doet.</translation>
             <source>This app came from a file that names no place for updates, so there's nothing to switch on.</source>
             <translation>Deze app komt uit een bestand dat geen plek voor updates noemt, dus er valt niets in te schakelen.</translation>
         </message>
+        <message>
+            <source>This app isn't where the file says any more. Download a new copy of the file.</source>
+            <translation>Deze app staat niet meer op de plek waar het bestand naar verwijst. Download het bestand opnieuw.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>

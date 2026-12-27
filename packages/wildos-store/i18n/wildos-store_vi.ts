@@ -1686,6 +1686,10 @@ Giữ nguyên mọi thứ bạn làm.</translation>
             <source>This app came from a file that names no place for updates, so there's nothing to switch on.</source>
             <translation>Ứng dụng này đến từ một tệp không ghi nơi nhận bản cập nhật, nên không có gì để bật.</translation>
         </message>
+        <message>
+            <source>This app isn't where the file says any more. Download a new copy of the file.</source>
+            <translation>Ứng dụng này không còn ở nơi tệp trỏ tới. Hãy tải xuống bản sao mới của tệp.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>

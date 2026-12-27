@@ -1686,6 +1686,10 @@ Yaptığınız her şeyi koruyun.</translation>
             <source>This app came from a file that names no place for updates, so there's nothing to switch on.</source>
             <translation>Bu uygulama, güncelleştirmeler için bir yer belirtmeyen bir dosyadan geldi, bu yüzden açılacak bir şey yok.</translation>
         </message>
+        <message>
+            <source>This app isn't where the file says any more. Download a new copy of the file.</source>
+            <translation>Bu uygulama artık dosyanın gösterdiği yerde değil. Dosyanın yeni bir kopyasını indirin.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>

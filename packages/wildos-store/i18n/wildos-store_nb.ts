@@ -1686,6 +1686,10 @@ Behold alt du gjør.</translation>
             <source>This app came from a file that names no place for updates, so there's nothing to switch on.</source>
             <translation>Denne appen kom fra en fil som ikke oppgir noe sted for oppdateringer, så det er ingenting å slå på.</translation>
         </message>
+        <message>
+            <source>This app isn't where the file says any more. Download a new copy of the file.</source>
+            <translation>Denne appen finnes ikke lenger der filen peker. Last ned en ny kopi av filen.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>

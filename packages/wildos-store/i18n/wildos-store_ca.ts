@@ -1686,6 +1686,10 @@ Conserva tot el que fas.</translation>
             <source>This app came from a file that names no place for updates, so there's nothing to switch on.</source>
             <translation>Aquesta aplicació prové d'un fitxer que no indica cap lloc per a les actualitzacions, així que no hi ha res per activar.</translation>
         </message>
+        <message>
+            <source>This app isn't where the file says any more. Download a new copy of the file.</source>
+            <translation>Aquesta aplicació ja no és on indica el fitxer. Baixeu una còpia nova del fitxer.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>

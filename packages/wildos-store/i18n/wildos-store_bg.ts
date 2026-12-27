@@ -1686,6 +1686,10 @@ Keep everything you do.</source>
             <source>This app came from a file that names no place for updates, so there's nothing to switch on.</source>
             <translation>Това приложение е от файл, който не посочва откъде да идват актуализациите, така че няма какво да се включи.</translation>
         </message>
+        <message>
+            <source>This app isn't where the file says any more. Download a new copy of the file.</source>
+            <translation>Това приложение вече не е на мястото, което файлът посочва. Изтеглете ново копие на файла.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>

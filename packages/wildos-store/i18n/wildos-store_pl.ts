@@ -1686,6 +1686,10 @@ Zachowaj wszystko, co robisz.</translation>
             <source>This app came from a file that names no place for updates, so there's nothing to switch on.</source>
             <translation>Ta aplikacja pochodzi z pliku, który nie wskazuje źródła aktualizacji, więc nie ma czego włączyć.</translation>
         </message>
+        <message>
+            <source>This app isn't where the file says any more. Download a new copy of the file.</source>
+            <translation>Tej aplikacji nie ma już w miejscu, na które wskazuje plik. Pobierz nową kopię pliku.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>

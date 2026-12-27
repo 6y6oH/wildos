@@ -1686,6 +1686,10 @@ Keep everything you do.</source>
             <source>This app came from a file that names no place for updates, so there's nothing to switch on.</source>
             <translation>ఈ యాప్ నవీకరణల కోసం ఏ స్థలాన్నీ పేర్కొనని ఫైల్ నుండి వచ్చింది, కాబట్టి ఆన్ చేయడానికి ఏమీ లేదు.</translation>
         </message>
+        <message>
+            <source>This app isn't where the file says any more. Download a new copy of the file.</source>
+            <translation>ఫైల్ సూచించే చోట ఈ యాప్ ఇప్పుడు లేదు. ఫైల్ కొత్త కాపీని డౌన్‌లోడ్ చేయండి.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>

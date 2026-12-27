@@ -1686,6 +1686,10 @@ Gardez tout ce que vous faites.</translation>
             <source>This app came from a file that names no place for updates, so there's nothing to switch on.</source>
             <translation>Cette application provient d'un fichier qui n'indique aucune source de mises à jour, il n'y a donc rien à activer.</translation>
         </message>
+        <message>
+            <source>This app isn't where the file says any more. Download a new copy of the file.</source>
+            <translation>Cette application n'est plus à l'endroit indiqué par le fichier. Téléchargez une nouvelle copie du fichier.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>

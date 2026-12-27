@@ -1686,6 +1686,10 @@ Kekalkan semua yang anda lakukan.</translation>
             <source>This app came from a file that names no place for updates, so there's nothing to switch on.</source>
             <translation>Apl ini datang daripada fail yang tidak menyatakan tempat untuk kemas kini, jadi tiada apa yang boleh dihidupkan.</translation>
         </message>
+        <message>
+            <source>This app isn't where the file says any more. Download a new copy of the file.</source>
+            <translation>Aplikasi ini tiada lagi di tempat yang ditunjukkan oleh fail. Muat turun salinan baharu fail ini.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>

@@ -1686,6 +1686,10 @@ Pertahankan semua yang Anda lakukan.</translation>
             <source>This app came from a file that names no place for updates, so there's nothing to switch on.</source>
             <translation>Aplikasi ini berasal dari file yang tidak menyebutkan tempat pembaruan, jadi tidak ada yang bisa diaktifkan.</translation>
         </message>
+        <message>
+            <source>This app isn't where the file says any more. Download a new copy of the file.</source>
+            <translation>Aplikasi ini sudah tidak ada di tempat yang ditunjuk file. Unduh salinan baru file ini.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>
