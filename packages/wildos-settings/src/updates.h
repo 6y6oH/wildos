@@ -251,6 +251,8 @@ private:
     QString m_keptBack;
     bool m_partialRefresh = false;
     bool m_restartNeeded = false;
+    QFileSystemWatcher *m_restartWatch = nullptr;
+    void readRestartNeeded();
     // An install that failed because the update lists were out of date
     // (a package file the lists name is gone) checks again and retries
     // once by itself.

@@ -498,6 +498,10 @@ Updates::Updates(QObject *parent)
         m_followTimer = new QTimer(this);
         m_followTimer->setInterval(3000);
         connect(m_followTimer, &QTimer::timeout, this, &Updates::applyShared);
+        // An update that installs by itself asks for the restart here, which
+        // is news to a window that was already open.
+        m_restartWatch = new QFileSystemWatcher({QStringLiteral("/run")}, this);
+        connect(m_restartWatch, &QFileSystemWatcher::directoryChanged, this, &Updates::readRestartNeeded);
         readLastChecked();
         listUpdates();
         // The record is written in one go every few minutes, and as an
@@ -554,6 +558,14 @@ void Updates::setState(const QString &state, const QString &error, bool checkFai
     }
     m_clockProblem = checkFailed && state == QLatin1String("error") && clockProblemIn(m_errorDetails);
     Q_EMIT stateChanged();
+}
+
+void Updates::readRestartNeeded()
+{
+    if (!m_restartNeeded && (QFileInfo::exists(QStringLiteral("/run/reboot-required")) || QFileInfo::exists(restartMarker()))) {
+        m_restartNeeded = true;
+        Q_EMIT restartNeededChanged();
+    }
 }
 
 void Updates::readLastChecked()

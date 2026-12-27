@@ -1,3 +1,11 @@
+wildos-settings (0.1.350) trixie; urgency=medium
+
+  * Updates says Restart to finish updating, instead of You're up to date,
+    when an update that installed by itself is waiting for a restart. It
+    notices one that finishes while Settings is open, too (#638).
+
+ -- Wild OS Developers <dev@wildos.io>  Sun, 27 Dec 2026 18:43:20 +0000
+
 wildos-settings (0.1.349) trixie; urgency=medium
 
   * Last check, in Updates and on the taskbar, gives the time this PC last

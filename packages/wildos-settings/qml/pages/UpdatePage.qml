@@ -313,7 +313,9 @@ PageScroll {
                     ? (Updates.securityCount === 1 ? qsTr("1 security fix is ready to install") : qsTr("%1 security fixes are ready to install").arg(Updates.securityCount))
                     : (Updates.count === 1 ? qsTr("1 update is ready to install") : qsTr("%1 updates are ready to install").arg(Updates.count));
             case "installed": return Updates.restartNeeded ? qsTr("Restart to finish updating") : qsTr("Updates installed");
-            case "uptodate": return unchecked ? qsTr("Not checked for updates yet") : qsTr("You're up to date");
+            case "uptodate":
+                return Updates.restartNeeded ? qsTr("Restart to finish updating")
+                    : unchecked ? qsTr("Not checked for updates yet") : qsTr("You're up to date");
             case "error":
                 if (Updates.cutOff) {
                     return qsTranslate("UpdatesTopic", "An earlier install was cut off");
@@ -341,6 +343,10 @@ PageScroll {
             case "available":
                 return (Updates.securityCount > 0 ? qsTr("Install them now to stay protected.") + " " : "") + page.version + " " + page.lastChecked;
             case "installed":
+            case "uptodate":
+                if (unchecked && !Updates.restartNeeded) {
+                    return page.version + " " + qsTr("Check now to see what's new.");
+                }
                 return Updates.restartNeeded
                     ? (page.restartAt.length > 0 ? qsTr("Wild OS will restart %1, as you chose.").arg(page.restartAt.charAt(0).toLowerCase() + page.restartAt.slice(1)) : qsTr("Some updates only take effect after a restart."))
                     : page.version + " " + page.lastChecked;
@@ -348,7 +354,6 @@ PageScroll {
                 return Updates.cutOff
                     ? qsTranslate("UpdatesTopic", "Nothing else can install until this is fixed. Fix asks for your password and makes a restore point first. It can take a few minutes.")
                     : Updates.error;
-            case "uptodate": return unchecked ? page.version + " " + qsTr("Check now to see what's new.") : page.version + " " + page.lastChecked;
             default:
                 return Updates.available ? page.version + " " + page.lastChecked : qsTr("The update service is not installed on this computer.");
             }
