@@ -72,6 +72,10 @@ class StoreApp : public QObject
     Q_PROPERTY(QString action READ action NOTIFY stateChanged)
     Q_PROPERTY(QString error READ error NOTIFY stateChanged)
     Q_PROPERTY(QString version READ version NOTIFY stateChanged)
+    // The Store's version of an installed app, only when it isn't the one
+    // installed: an update is waiting, or a file or another source put a
+    // different version here.
+    Q_PROPERTY(QString storeVersion READ storeVersion NOTIFY stateChanged)
     Q_PROPERTY(QString sizeText READ sizeText NOTIFY stateChanged)
     Q_PROPERTY(bool canOpen READ canOpen NOTIFY stateChanged)
     Q_PROPERTY(bool inStart READ inStart NOTIFY stateChanged)
@@ -166,6 +170,7 @@ public:
     QString action() const;
     QString error() const;
     QString version() const;
+    QString storeVersion() const;
     QString sizeText() const;
     bool canOpen() const;
     bool inStart() const;

@@ -329,6 +329,10 @@
             <source>What the app can reach shows here once it's installed.</source>
             <translation>Se, mihin sovellus pääsee käsiksi, näkyy tässä asennuksen jälkeen.</translation>
         </message>
+        <message>
+            <source>Version %1 installed, %2 in the Store</source>
+            <translation>Versio %1 asennettu, Storessa %2</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>

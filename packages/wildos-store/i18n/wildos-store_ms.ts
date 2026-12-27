@@ -329,6 +329,10 @@
             <source>What the app can reach shows here once it's installed.</source>
             <translation>Perkara yang boleh dicapai oleh aplikasi akan dipaparkan di sini selepas dipasang.</translation>
         </message>
+        <message>
+            <source>Version %1 installed, %2 in the Store</source>
+            <translation>Versi %1 dipasang, %2 dalam Store</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>

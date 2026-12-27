@@ -329,6 +329,10 @@
             <source>What the app can reach shows here once it's installed.</source>
             <translation>Millele rakendus ligi pääseb, on siin näha pärast paigaldamist.</translation>
         </message>
+        <message>
+            <source>Version %1 installed, %2 in the Store</source>
+            <translation>Paigaldatud versioon %1, Store'is %2</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>

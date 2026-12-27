@@ -329,6 +329,10 @@
             <source>What the app can reach shows here once it's installed.</source>
             <translation>Makikita rito kung ano ang naaabot ng app kapag na-install na ito.</translation>
         </message>
+        <message>
+            <source>Version %1 installed, %2 in the Store</source>
+            <translation>Naka-install ang bersyon %1, %2 sa Store</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>

@@ -329,6 +329,10 @@
             <source>What the app can reach shows here once it's installed.</source>
             <translation>K čomu má aplikácia prístup, sa tu zobrazí po inštalácii.</translation>
         </message>
+        <message>
+            <source>Version %1 installed, %2 in the Store</source>
+            <translation>Nainštalovaná verzia %1, v obchode Store %2</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>

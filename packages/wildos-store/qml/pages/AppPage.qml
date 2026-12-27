@@ -610,7 +610,9 @@ PageFlick {
         UI.Label {
             visible: page.app && page.app.version.length > 0
             height: 26
-            text: page.app ? qsTr("Version %1").arg(page.app.version) : ""
+            text: !page.app ? ""
+                : page.app.storeVersion.length > 0 ? qsTr("Version %1 installed, %2 in the Store").arg(page.app.version).arg(page.app.storeVersion)
+                : qsTr("Version %1").arg(page.app.version)
             size: 13
             color: Metrics.inkTertiary
         }

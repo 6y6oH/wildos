@@ -1,8 +1,11 @@
 wildos-store (0.1.72) trixie; urgency=medium
 
   * Vivaldi, Opera and Google Chrome have their own pages in the Store.
+  * An app's page shows both versions when the one installed isn't the one
+    in the Store, such as a newer copy installed from a file or an update
+    that is waiting. Thanks to tonystorcke for the idea (#590).
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 27 Dec 2026 10:28:52 +0000
+ -- Wild OS Developers <dev@wildos.io>  Sun, 27 Dec 2026 10:26:39 +0000
 
 wildos-store (0.1.71) trixie; urgency=medium
 

@@ -329,6 +329,10 @@
             <source>What the app can reach shows here once it's installed.</source>
             <translation>La ce are acces aplicația va apărea aici după instalare.</translation>
         </message>
+        <message>
+            <source>Version %1 installed, %2 in the Store</source>
+            <translation>Versiunea %1 instalată, %2 în Store</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>

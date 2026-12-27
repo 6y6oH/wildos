@@ -329,6 +329,10 @@
             <source>What the app can reach shows here once it's installed.</source>
             <translation>Un cop instal·lada, aquí es mostrarà a què pot accedir l'aplicació.</translation>
         </message>
+        <message>
+            <source>Version %1 installed, %2 in the Store</source>
+            <translation>Versió %1 instal·lada, %2 a Store</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>

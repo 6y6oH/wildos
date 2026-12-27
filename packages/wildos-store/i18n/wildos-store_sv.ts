@@ -329,6 +329,10 @@
             <source>What the app can reach shows here once it's installed.</source>
             <translation>Vad appen kommer åt visas här när den är installerad.</translation>
         </message>
+        <message>
+            <source>Version %1 installed, %2 in the Store</source>
+            <translation>Version %1 installerad, %2 i Store</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>

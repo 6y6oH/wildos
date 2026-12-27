@@ -329,6 +329,10 @@
             <source>What the app can reach shows here once it's installed.</source>
             <translation>Kam lietotne var piekļūt, šeit būs redzams pēc instalēšanas.</translation>
         </message>
+        <message>
+            <source>Version %1 installed, %2 in the Store</source>
+            <translation>Instalēta versija %1, Store %2</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>

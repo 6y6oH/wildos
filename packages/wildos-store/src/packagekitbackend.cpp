@@ -398,6 +398,59 @@ void PackageKitBackend::fetchDetails(const QString &key, const QStringList &pack
     });
 }
 
+// PackageKit names no version from the sources once a newer one was installed
+// from a file, so apt is asked. Its table has every version with its priority
+// and, under each, where it comes from:
+//
+//  *** 3.9.9-1 100
+//         100 /var/lib/dpkg/status
+//      3.0.0-1 500
+//         500 https://deb.debian.org/debian trixie/main amd64 Packages
+void PackageKitBackend::fetchOfferedVersion(const QString &key, const QString &package)
+{
+    if (package.isEmpty()) {
+        return;
+    }
+    auto *apt = new QProcess(this);
+    QProcessEnvironment env = QProcessEnvironment::systemEnvironment();
+    env.insert(QStringLiteral("LC_ALL"), QStringLiteral("C"));
+    apt->setProcessEnvironment(env);
+    connect(apt, &QProcess::errorOccurred, apt, [apt](QProcess::ProcessError error) {
+        if (error == QProcess::FailedToStart) {
+            apt->deleteLater();
+        }
+    });
+    connect(apt, &QProcess::finished, this, [this, apt, key] {
+        apt->deleteLater();
+        Q_EMIT offeredVersionReady(key, offeredVersion(QString::fromUtf8(apt->readAllStandardOutput())));
+    });
+    apt->start(QStringLiteral("apt-cache"), {QStringLiteral("policy"), QStringLiteral("--"), package});
+}
+
+QString PackageKitBackend::offeredVersion(const QString &policy)
+{
+    static const QRegularExpression versionLine(QStringLiteral("^ (?:\\*\\*\\*|   ) (\\S+) (-?\\d+)$"));
+    static const QRegularExpression sourceLine(QStringLiteral("^ {6,}-?\\d+ (\\S+)"));
+    QString best;
+    QString version;
+    int bestPriority = 0;
+    int priority = 0;
+    const QStringList lines = policy.split(QLatin1Char('\n'));
+    for (const QString &line : lines) {
+        if (const auto v = versionLine.match(line); v.hasMatch()) {
+            version = v.captured(1);
+            priority = v.captured(2).toInt();
+        } else if (const auto s = sourceLine.match(line); s.hasMatch() && !version.isEmpty()) {
+            // Newest first, so only a higher priority beats what is found.
+            if (s.captured(1) != QLatin1String("/var/lib/dpkg/status") && priority > bestPriority) {
+                best = version;
+                bestPriority = priority;
+            }
+        }
+    }
+    return best;
+}
+
 QStringList PackageKitBackend::withTransitional(const QStringList &packages, const QString &statusFile)
 {
     struct Installed {

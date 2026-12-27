@@ -142,6 +142,9 @@ struct AppState {
     QString removedRef;
     qint64 downloadSize = -1;
     QString candidateVersion;
+    // What the sources offer for an installed package, which may be older
+    // than a copy installed from a file.
+    QString offeredVersion;
     QString flatpakMetadata;
     bool metadataFailed = false;
     // The step a download is on when it is worth naming (a shared runtime),

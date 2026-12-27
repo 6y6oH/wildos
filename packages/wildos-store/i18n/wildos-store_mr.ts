@@ -329,6 +329,10 @@
             <source>What the app can reach shows here once it's installed.</source>
             <translation>अ‍ॅप कशापर्यंत पोहोचू शकते हे इंस्टॉल झाल्यावर येथे दिसेल.</translation>
         </message>
+        <message>
+            <source>Version %1 installed, %2 in the Store</source>
+            <translation>आवृत्ती %1 इंस्टॉल आहे, Store मध्ये %2 आहे</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>

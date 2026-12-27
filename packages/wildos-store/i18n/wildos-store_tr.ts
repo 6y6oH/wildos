@@ -329,6 +329,10 @@
             <source>What the app can reach shows here once it's installed.</source>
             <translation>Uygulamanın nelere erişebildiği, yüklendikten sonra burada görünür.</translation>
         </message>
+        <message>
+            <source>Version %1 installed, %2 in the Store</source>
+            <translation>%1 sürümü yüklü, Store'da %2 var</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>

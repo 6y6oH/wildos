@@ -329,6 +329,10 @@
             <source>What the app can reach shows here once it's installed.</source>
             <translation>Το πού έχει πρόσβαση η εφαρμογή θα εμφανιστεί εδώ μόλις εγκατασταθεί.</translation>
         </message>
+        <message>
+            <source>Version %1 installed, %2 in the Store</source>
+            <translation>Εγκατεστημένη έκδοση %1, στο Store %2</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>

@@ -329,6 +329,10 @@
             <source>What the app can reach shows here once it's installed.</source>
             <translation>Hogy az alkalmazás mihez fér hozzá, itt látható majd a telepítés után.</translation>
         </message>
+        <message>
+            <source>Version %1 installed, %2 in the Store</source>
+            <translation>Telepített verzió: %1, a Store-ban: %2</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>

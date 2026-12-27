@@ -625,6 +625,11 @@ Catalog::Catalog(QObject *parent)
         stateChangedFor(key);
     });
 
+    connect(m_packagekit, &PackageKitBackend::offeredVersionReady, this, [this](const QString &key, const QString &version) {
+        m_states[key].offeredVersion = version;
+        stateChangedFor(key);
+    });
+
     connect(m_flatpak, &FlatpakBackend::appstreamChanged, this, &Catalog::loadFlatpakPool);
     auto installsRead = [this] {
         if (!m_installsKnown) {
@@ -2249,6 +2254,9 @@ void Catalog::fetchDetails(const QString &key)
     }
     if (from == QLatin1String("apt")) {
         m_packagekit->fetchDetails(key, r->packages);
+        if (installedSource(key) == QLatin1String("apt")) {
+            m_packagekit->fetchOfferedVersion(key, aptPackage(*r));
+        }
     } else if (from == QLatin1String("flatpak") && !r->flatpakId.isEmpty()) {
         const QString remote = flatRemote(key);
         AppState &s = m_states[key];

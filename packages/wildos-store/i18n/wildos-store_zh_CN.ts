@@ -329,6 +329,10 @@
             <source>What the app can reach shows here once it's installed.</source>
             <translation>安装后，此处会显示该应用可以访问的内容。</translation>
         </message>
+        <message>
+            <source>Version %1 installed, %2 in the Store</source>
+            <translation>已安装版本 %1，Store 中为 %2</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>

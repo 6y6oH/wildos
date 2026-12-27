@@ -87,6 +87,12 @@ const AppStream::Component *primary(const Record *r, const QString &source)
     return r->flat ? &*r->flat : nullptr;
 }
 
+// A package's version without Debian's epoch and revision.
+QString shortVersion(const QString &version)
+{
+    return version.section(QLatin1Char(':'), -1).section(QLatin1Char('-'), 0, 0).section(QLatin1Char('+'), 0, 0);
+}
+
 QString themeIcon(const QString &name)
 {
     return QStringLiteral("image://theme/") + QString::fromUtf8(QUrl::toPercentEncoding(name));
@@ -654,7 +660,7 @@ QString StoreApp::version() const
 {
     const QString installed = m_catalog->installedVersion(m_key);
     if (!installed.isEmpty()) {
-        return installed.section(QLatin1Char(':'), -1).section(QLatin1Char('-'), 0, 0).section(QLatin1Char('+'), 0, 0);
+        return shortVersion(installed);
     }
     const Record *r = m_catalog->record(m_key);
     const auto c = primary(r, source());
@@ -665,7 +671,21 @@ QString StoreApp::version() const
         }
     }
     const QString candidate = m_catalog->state(m_key).candidateVersion;
-    return candidate.section(QLatin1Char(':'), -1).section(QLatin1Char('-'), 0, 0).section(QLatin1Char('+'), 0, 0);
+    return shortVersion(candidate);
+}
+
+QString StoreApp::storeVersion() const
+{
+    if (!isInstalled()) {
+        return {};
+    }
+    // Flatpak names each version as its maker wrote it, in two places that
+    // don't always agree, so only a waiting update counts as a difference.
+    const QString from = m_catalog->installedSource(m_key);
+    const QString offered = from == QLatin1String("apt") ? shortVersion(m_catalog->state(m_key).offeredVersion)
+        : m_catalog->hasUpdate(m_key) ? newVersion()
+                                      : QString();
+    return offered == version() ? QString() : offered;
 }
 
 QString StoreApp::sizeText() const

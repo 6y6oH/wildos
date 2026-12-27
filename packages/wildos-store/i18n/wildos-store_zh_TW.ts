@@ -329,6 +329,10 @@
             <source>What the app can reach shows here once it's installed.</source>
             <translation>安裝後，這裡會顯示該應用程式可以存取的內容。</translation>
         </message>
+        <message>
+            <source>Version %1 installed, %2 in the Store</source>
+            <translation>已安裝版本 %1，Store 中為 %2</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>

@@ -33,6 +33,7 @@ public:
     void remove(int job, const QStringList &packages);
     void update(int job, const QStringList &packages);
     void fetchDetails(const QString &key, const QStringList &packages);
+    void fetchOfferedVersion(const QString &key, const QString &package);
     void cancel(int job);
     // Seeds the installed list from the last run until the real one is in.
     void seedInstalled(const QSet<QString> &packages);
@@ -40,6 +41,8 @@ public:
     QSet<QString> installed() const { return m_installed; }
     QSet<QString> updates() const { return QSet<QString>(m_updateNames.begin(), m_updateNames.end()); }
     QString installedVersion(const QString &package) const { return m_versions.value(package); }
+    // The version a source offers, from what apt-cache policy printed.
+    static QString offeredVersion(const QString &policy);
 
     // What a failed transaction tells people, in plain words.
     static QString errorText(PackageKit::Transaction::Error error, bool removing);
@@ -62,6 +65,8 @@ Q_SIGNALS:
     void progress(int job, int percent, const QString &status, const QString &detail, qint64 done, qint64 total);
     void finished(int job, bool ok, const QString &error);
     void detailsReady(const QString &key, qint64 downloadSize, qint64 installedSize, const QString &version);
+    // The version Get would install, for a package that is installed.
+    void offeredVersionReady(const QString &key, const QString &version);
 
 private:
     static qint64 secondsSinceSourcesChanged();
