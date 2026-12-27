@@ -999,11 +999,14 @@ void onDevice(const char *deviceClass, const char *deviceId, const char *info, c
     if (makeAndModel.compare(QLatin1String("Unknown"), Qt::CaseInsensitive) == 0) {
         makeAndModel.clear();
     }
+    // CUPS lists every serial and parallel port the PC has, whether or not
+    // anything is plugged into it, and says nothing about what is there.
+    const bool port = makeAndModel.isEmpty() && (address.startsWith(QLatin1String("serial:")) || address.startsWith(QLatin1String("parallel:")));
     list->devices << QVariantMap{{QStringLiteral("uri"), address},
                                  {QStringLiteral("name"), QString::fromUtf8(info)},
                                  {QStringLiteral("model"), makeAndModel},
                                  {QStringLiteral("deviceId"), QString::fromUtf8(deviceId ? deviceId : "")},
-                                 {QStringLiteral("kind"), qstrcmp(deviceClass, "direct") == 0 ? QStringLiteral("usb") : QStringLiteral("network")}};
+                                 {QStringLiteral("kind"), port ? QStringLiteral("port") : qstrcmp(deviceClass, "direct") == 0 ? QStringLiteral("usb") : QStringLiteral("network")}};
 }
 
 // The same list from "lpinfo -l -v", for when only an administrator may see

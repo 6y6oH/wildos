@@ -296,12 +296,15 @@ PageScroll {
         visible: page.adding && Printers.available
         spacing: Metrics.sectionGap
 
-        // The device list plus a last choice for typing an address.
-        readonly property var connections: Printers.devices.map(d => ({
+        // The printers found, then typing an address, then the bare ports,
+        // which are there with nothing plugged in and so must never be the
+        // choice already made (#622).
+        readonly property var connections: Printers.devices.filter(d => d.kind !== "port").map(d => ({
             value: d.uri,
             text: (d.kind === "usb" ? qsTr("USB: %1") : qsTr("Network: %1")).arg(d.name.length > 0 ? d.name : d.uri),
             device: d
-        })).concat([{ value: "", text: qsTr("A network printer by its address"), device: null }])
+        })).concat([{ value: "", text: qsTr("A network printer by its address"), device: null }],
+            Printers.devices.filter(d => d.kind === "port").map(d => ({ value: d.uri, text: d.name.length > 0 ? d.name : d.uri, device: d })))
         readonly property var connection: connectionBox.currentIndex >= 0 && connectionBox.currentIndex < connections.length
             ? connections[connectionBox.currentIndex] : null
         readonly property bool byAddress: connection !== null && connection.device === null

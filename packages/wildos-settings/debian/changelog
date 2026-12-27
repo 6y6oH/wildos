@@ -1,3 +1,12 @@
+wildos-settings (0.1.351) trixie; urgency=medium
+
+  * Adding a printer that needs a driver no longer picks the PC's empty serial
+    port as the printer. Ports come last in the list, after typing in the
+    printer's address, and are not called USB. Thanks to Big-jeremy for
+    reporting it (#622).
+
+ -- Wild OS Developers <dev@wildos.io>  Sun, 27 Dec 2026 19:12:17 +0000
+
 wildos-settings (0.1.350) trixie; urgency=medium
 
   * Updates says Restart to finish updating, instead of You're up to date,
