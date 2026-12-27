@@ -1,3 +1,11 @@
+wildos-branding (0.1.315) trixie; urgency=medium
+
+  * "Security updates are waiting" and "Wild OS blocked a USB device" stay
+    in the notification list when their pop-up goes, instead of
+    disappearing with it.
+
+ -- Wild OS Developers <dev@wildos.io>  Sun, 27 Dec 2026 13:15:00 +0000
+
 wildos-branding (0.1.314) trixie; urgency=medium
 
   * A browser chosen in the installer takes Brave's place among the
