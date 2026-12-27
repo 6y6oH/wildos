@@ -2381,6 +2381,14 @@ Paturiet visu, ko darāt.</translation>
             <source>Left behind by an app installed from a file, which is no longer on this PC. Nothing uses it now.</source>
             <translation>Palicis no lietotnes, kas instalēta no faila un vairs nav šajā datorā. Tagad nekas to neizmanto.</translation>
         </message>
+        <message>
+            <source>Apps installed from files</source>
+            <translation>No failiem instalētas lietotnes</translation>
+        </message>
+        <message>
+            <source>Flatpak can't update these by itself. Opening a newer file from an app's maker updates it.</source>
+            <translation>Flatpak nevar tās atjaunināt pati. Lietotni atjaunina jaunāka tās izstrādātāja faila atvēršana.</translation>
+        </message>
     </context>
     <context>
         <name>SteamInstaller</name>

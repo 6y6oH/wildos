@@ -2381,6 +2381,14 @@ Yaptığınız her şeyi koruyun.</translation>
             <source>Left behind by an app installed from a file, which is no longer on this PC. Nothing uses it now.</source>
             <translation>Dosyadan yüklenen ve artık bu bilgisayarda olmayan bir uygulamadan kaldı. Şu anda hiçbir şey onu kullanmıyor.</translation>
         </message>
+        <message>
+            <source>Apps installed from files</source>
+            <translation>Dosyalardan yüklenen uygulamalar</translation>
+        </message>
+        <message>
+            <source>Flatpak can't update these by itself. Opening a newer file from an app's maker updates it.</source>
+            <translation>Flatpak bunları kendiliğinden güncelleştiremez. Bir uygulamanın yapımcısından daha yeni bir dosya açmak onu günceller.</translation>
+        </message>
     </context>
     <context>
         <name>SteamInstaller</name>

@@ -196,7 +196,7 @@ PageFlick {
                                         return qsTr("Working on it");
                                     }
                                     if (row.noUpdates || row.leftover) {
-                                        return "";
+                                        return s.names || "";
                                     }
                                     if (!s.enabled) {
                                         return s.installed > 0 ? qsTr("Off. Apps installed from here don't get updates.") : qsTr("Off");
@@ -222,6 +222,8 @@ PageFlick {
                                 size: 12.5
                                 color: Metrics.inkTertiary
                                 font.features: { "tnum": 1 }
+                                wrapMode: Text.Wrap
+                                elide: Text.ElideNone
                             }
                         }
 

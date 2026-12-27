@@ -2381,6 +2381,14 @@ Pasilaikykite viską, ką darote.</translation>
             <source>Left behind by an app installed from a file, which is no longer on this PC. Nothing uses it now.</source>
             <translation>Liko po programos, įdiegtos iš failo, kurios šiame kompiuteryje nebėra. Dabar niekas jo nenaudoja.</translation>
         </message>
+        <message>
+            <source>Apps installed from files</source>
+            <translation>Iš failų įdiegtos programos</translation>
+        </message>
+        <message>
+            <source>Flatpak can't update these by itself. Opening a newer file from an app's maker updates it.</source>
+            <translation>Flatpak negali pati jų atnaujinti. Programą atnaujina naujesnio jos kūrėjo failo atidarymas.</translation>
+        </message>
     </context>
     <context>
         <name>SteamInstaller</name>

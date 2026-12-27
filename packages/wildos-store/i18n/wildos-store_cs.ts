@@ -2381,6 +2381,14 @@ Zachovejte vše, co děláte.</translation>
             <source>Left behind by an app installed from a file, which is no longer on this PC. Nothing uses it now.</source>
             <translation>Zůstal po aplikaci nainstalované ze souboru, která už v tomto počítači není. Nic ho teď nepoužívá.</translation>
         </message>
+        <message>
+            <source>Apps installed from files</source>
+            <translation>Aplikace nainstalované ze souborů</translation>
+        </message>
+        <message>
+            <source>Flatpak can't update these by itself. Opening a newer file from an app's maker updates it.</source>
+            <translation>Flatpak je nemůže aktualizovat sám. Aplikaci aktualizuje otevření novějšího souboru od jejího autora.</translation>
+        </message>
     </context>
     <context>
         <name>SteamInstaller</name>

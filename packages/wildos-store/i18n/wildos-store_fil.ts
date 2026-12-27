@@ -2381,6 +2381,14 @@ Panatilihin ang lahat ng ginagawa mo.</translation>
             <source>Left behind by an app installed from a file, which is no longer on this PC. Nothing uses it now.</source>
             <translation>Naiwan ng isang app na na-install mula sa isang file, na wala na sa PC na ito. Wala nang gumagamit nito.</translation>
         </message>
+        <message>
+            <source>Apps installed from files</source>
+            <translation>Mga app na na-install mula sa mga file</translation>
+        </message>
+        <message>
+            <source>Flatpak can't update these by itself. Opening a newer file from an app's maker updates it.</source>
+            <translation>Hindi ito kusang ma-update ng Flatpak. Naa-update ang isang app kapag binuksan mo ang mas bagong file mula sa gumawa nito.</translation>
+        </message>
     </context>
     <context>
         <name>SteamInstaller</name>

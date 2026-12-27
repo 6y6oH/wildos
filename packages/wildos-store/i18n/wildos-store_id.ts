@@ -2381,6 +2381,14 @@ Pertahankan semua yang Anda lakukan.</translation>
             <source>Left behind by an app installed from a file, which is no longer on this PC. Nothing uses it now.</source>
             <translation>Ditinggalkan oleh aplikasi yang dipasang dari file, yang sudah tidak ada di PC ini. Sekarang tidak ada yang memakainya.</translation>
         </message>
+        <message>
+            <source>Apps installed from files</source>
+            <translation>Aplikasi yang diinstal dari file</translation>
+        </message>
+        <message>
+            <source>Flatpak can't update these by itself. Opening a newer file from an app's maker updates it.</source>
+            <translation>Flatpak tidak bisa memperbaruinya sendiri. Membuka file yang lebih baru dari pembuat aplikasi akan memperbaruinya.</translation>
+        </message>
     </context>
     <context>
         <name>SteamInstaller</name>

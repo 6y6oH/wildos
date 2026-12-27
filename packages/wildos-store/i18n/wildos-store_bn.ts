@@ -2381,6 +2381,14 @@ Keep everything you do.</source>
             <source>Left behind by an app installed from a file, which is no longer on this PC. Nothing uses it now.</source>
             <translation>ফাইল থেকে ইনস্টল করা একটি অ্যাপ এটি রেখে গেছে, যে অ্যাপটি আর এই পিসিতে নেই। এখন কিছুই এটি ব্যবহার করে না।</translation>
         </message>
+        <message>
+            <source>Apps installed from files</source>
+            <translation>ফাইল থেকে ইনস্টল করা অ্যাপ</translation>
+        </message>
+        <message>
+            <source>Flatpak can't update these by itself. Opening a newer file from an app's maker updates it.</source>
+            <translation>Flatpak নিজে থেকে এগুলো আপডেট করতে পারে না। অ্যাপের নির্মাতার কাছ থেকে নতুন ফাইল খুললে সেটি আপডেট হয়।</translation>
+        </message>
     </context>
     <context>
         <name>SteamInstaller</name>

@@ -2381,6 +2381,14 @@ Tartsa meg mindent, amit csinál.</translation>
             <source>Left behind by an app installed from a file, which is no longer on this PC. Nothing uses it now.</source>
             <translation>Egy fájlból telepített alkalmazás hagyta itt, amely már nincs ezen a gépen. Most semmi nem használja.</translation>
         </message>
+        <message>
+            <source>Apps installed from files</source>
+            <translation>Fájlokból telepített alkalmazások</translation>
+        </message>
+        <message>
+            <source>Flatpak can't update these by itself. Opening a newer file from an app's maker updates it.</source>
+            <translation>A Flatpak ezeket nem tudja magától frissíteni. Egy alkalmazást a készítőjétől származó újabb fájl megnyitása frissít.</translation>
+        </message>
     </context>
     <context>
         <name>SteamInstaller</name>

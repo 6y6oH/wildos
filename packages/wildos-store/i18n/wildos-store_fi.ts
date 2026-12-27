@@ -2381,6 +2381,14 @@ Säilytä kaikki, mitä teet.</translation>
             <source>Left behind by an app installed from a file, which is no longer on this PC. Nothing uses it now.</source>
             <translation>Jäi jäljelle tiedostosta asennetusta sovelluksesta, jota ei enää ole tässä tietokoneessa. Mikään ei käytä sitä nyt.</translation>
         </message>
+        <message>
+            <source>Apps installed from files</source>
+            <translation>Tiedostoista asennetut sovellukset</translation>
+        </message>
+        <message>
+            <source>Flatpak can't update these by itself. Opening a newer file from an app's maker updates it.</source>
+            <translation>Flatpak ei voi päivittää näitä itse. Sovellus päivittyy, kun avaat sen tekijän uudemman tiedoston.</translation>
+        </message>
     </context>
     <context>
         <name>SteamInstaller</name>

@@ -2381,6 +2381,14 @@ Conserva tot el que fas.</translation>
             <source>Left behind by an app installed from a file, which is no longer on this PC. Nothing uses it now.</source>
             <translation>La va deixar una app instal·lada des d'un fitxer que ja no és en aquest PC. Ara no la fa servir res.</translation>
         </message>
+        <message>
+            <source>Apps installed from files</source>
+            <translation>Aplicacions instal·lades des de fitxers</translation>
+        </message>
+        <message>
+            <source>Flatpak can't update these by itself. Opening a newer file from an app's maker updates it.</source>
+            <translation>Flatpak no pot actualitzar-les tot sol. Obrir un fitxer més nou del creador d'una aplicació l'actualitza.</translation>
+        </message>
     </context>
     <context>
         <name>SteamInstaller</name>

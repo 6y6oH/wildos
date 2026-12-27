@@ -29,7 +29,8 @@ class Sources : public QObject
     // "file" for a source made for one app's file, or "system"), everyone
     // (in the installation everyone shares), updatable, enabled, locked,
     // removable, apps, only, installed, leftover (a file's source whose
-    // app has gone, which only offers Remove)}.
+    // app has gone, which only offers Remove), names (the apps of the one
+    // row that several files with no address share)}.
     Q_PROPERTY(QVariantList list READ list NOTIFY changed)
     // The key of the source being switched or removed, so its row can show it.
     Q_PROPERTY(QString busyKey READ busyKey NOTIFY changed)

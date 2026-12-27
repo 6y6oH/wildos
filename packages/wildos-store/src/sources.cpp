@@ -127,6 +127,9 @@ QVariantList Sources::list() const
     });
     QVariantList listed;
     QVariantList fromFiles;
+    // Apps from .flatpak files that name no address.
+    QVariantList noUpdates;
+    QStringList noUpdateApps;
     for (const FlatpakSource &s : sources) {
         if (s.flathub && s.system && userFlathub) {
             continue;
@@ -173,7 +176,12 @@ QVariantList Sources::list() const
             row.insert(QStringLiteral("removable"), false);
             row.insert(QStringLiteral("apps"), -1);
             row.insert(QStringLiteral("only"), -1);
-            fromFiles << row;
+            if (updatable) {
+                fromFiles << row;
+            } else {
+                noUpdates << row;
+                noUpdateApps << (s.apps.isEmpty() ? QStringList{s.title} : s.apps);
+            }
             continue;
         }
         row.insert(QStringLiteral("kind"), QStringLiteral("flatpak"));
@@ -188,7 +196,25 @@ QVariantList Sources::list() const
         row.insert(QStringLiteral("only"), counted ? catalog->remoteOnlyCount(s.name) : -1);
         listed << row;
     }
-    QVariantList out = listed + fromFiles;
+    // Flatpak makes a source for every such file, with nothing in it to
+    // switch or remove, so several share a row that names their apps.
+    if (noUpdates.size() > 1) {
+        const bool everyone = std::all_of(noUpdates.cbegin(), noUpdates.cend(), [](const QVariant &row) {
+            return row.toMap().value(QStringLiteral("everyone")).toBool();
+        });
+        noUpdateApps.removeDuplicates();
+        noUpdateApps.sort(Qt::CaseInsensitive);
+        QVariantMap row = noUpdates.constFirst().toMap();
+        row.insert(QStringLiteral("key"), QStringLiteral("@files"));
+        row.insert(QStringLiteral("name"), QStringLiteral("@files"));
+        row.insert(QStringLiteral("title"), tr("Apps installed from files"));
+        row.insert(QStringLiteral("comment"), tr("Flatpak can't update these by itself. Opening a newer file from an app's maker updates it."));
+        row.insert(QStringLiteral("names"), namesText(noUpdateApps));
+        row.insert(QStringLiteral("everyone"), everyone);
+        row.insert(QStringLiteral("installed"), int(noUpdateApps.size()));
+        noUpdates = {row};
+    }
+    QVariantList out = listed + fromFiles + noUpdates;
     // Wild OS's own repositories, which Wild OS keeps and updates itself.
     out << QVariantMap{
         {QStringLiteral("key"), QStringLiteral("@wildos")},
