@@ -415,6 +415,10 @@ class Runner:
             rc, _ = run(["busctl", "--user", "call", "org.kde.plasmashell", "/PlasmaShell", "org.kde.PlasmaShell",
                          "evaluateScript", "s", script])
             if rc == 0:
+                # The shell can miss the first change to the app list after it
+                # starts, and Start waits for the new app to be in it.
+                time.sleep(3)
+                run(["kbuildsycoca6", "--noincremental"], timeout=300)
                 return
             time.sleep(5)
         log("pins: the desktop shell didn't answer; Brave's pins stay")
