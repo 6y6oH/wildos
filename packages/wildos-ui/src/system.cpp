@@ -13,6 +13,7 @@
 #include <QProcess>
 #include <QSaveFile>
 #include <QStandardPaths>
+#include <QTimer>
 #include <QUrl>
 
 #include <KConfigGroup>
@@ -202,6 +203,12 @@ QString keepDesktopShortcut(const QString &path, bool make)
         QFile::setPermissions(destination, QFileDevice::ReadOwner | QFileDevice::WriteOwner | QFileDevice::ReadGroup | QFileDevice::ReadOther);
         // KService and Plasma read the new entry straight after this.
         KSycoca::self()->ensureCacheValid();
+        // KSycoca looks no more than once every 1.5 seconds, so a copy made
+        // as the taskbar loads would go unseen, and its pin undrawn, until
+        // the next sign-in.
+        QTimer::singleShot(2000, KSycoca::self(), [] {
+            KSycoca::self()->ensureCacheValid();
+        });
         return name;
     }
 }
