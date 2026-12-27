@@ -1,3 +1,10 @@
+wildos-base (0.1.56) trixie; urgency=medium
+
+  * Shift + Alt switches the keyboard layout as Alt + Shift does, whichever
+    is pressed first. Thanks to 6y6oH (#615).
+
+ -- Wild OS Developers <dev@wildos.io>  Sun, 27 Dec 2026 12:28:00 +0000
+
 wildos-base (0.1.55) trixie; urgency=medium
 
   * Room for eight times as many file watchers, so the desktop keeps noticing

@@ -286,6 +286,9 @@ qt_add_executable(wildos-brave-spelling src/bravespelling/main.cpp)
 target_link_libraries(wildos-brave-spelling PRIVATE Qt6::Core KF6::SonnetCore)
 install(TARGETS wildos-brave-spelling RUNTIME DESTINATION ${CMAKE_INSTALL_PREFIX}/libexec/wildos)
 install(FILES data/org.wildos.brave-spelling.desktop DESTINATION ${CMAKE_INSTALL_SYSCONFDIR}/xdg/autostart)
+# Moves Alt+Shift and Ctrl+Shift layout switching to KGlobalAccel at sign-in.
+install(PROGRAMS data/layout-keys DESTINATION ${CMAKE_INSTALL_PREFIX}/libexec/wildos)
+install(FILES data/org.wildos.layout-keys.desktop DESTINATION ${CMAKE_INSTALL_SYSCONFDIR}/xdg/autostart)
 # Turns a Windows pointer, pointer pack or picture into the "Your own"
 # pointer theme, and copies it to the sign-in screen for greeter-access. A
 # process of its own, so an untrusted file can never take Settings down.

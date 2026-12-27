@@ -1,3 +1,12 @@
+wildos-settings (0.1.346) trixie; urgency=medium
+
+  * Alt + Shift and Ctrl + Shift switch the keyboard layout when the keys are
+    let go, so Ctrl + Shift + Esc and other shortcuts that start with them
+    work. Anyone already using them is moved over at sign-in. Thanks to
+    6y6oH for the fix (#615).
+
+ -- Wild OS Developers <dev@wildos.io>  Sun, 27 Dec 2026 12:28:00 +0000
+
 wildos-settings (0.1.345) trixie; urgency=medium
 
   * Finishing your setup: after the first sign-in on a new install, what
