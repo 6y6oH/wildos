@@ -1,4 +1,5 @@
 #include "sysinfo.h"
+#include "screens.h"
 
 #include <QDBusArgument>
 #include <QDBusConnection>
@@ -271,8 +272,9 @@ QString aboutPc(const QString &package, bool screens)
         lines << QStringLiteral("Session: %1").arg(session);
     }
     if (screens && qobject_cast<QGuiApplication *>(QCoreApplication::instance())) {
-        QStringList shown;
-        for (QScreen *screen : QGuiApplication::screens()) {
+        QStringList shown = Screens::fromKscreen(run(QStringLiteral("kscreen-doctor"), {QStringLiteral("-j")}).toUtf8());
+        const QList<QScreen *> fallback = shown.isEmpty() ? QGuiApplication::screens() : QList<QScreen *>();
+        for (QScreen *screen : fallback) {
             const QSize size = screen->size() * screen->devicePixelRatio();
             shown << QStringLiteral("%1 x %2 at %3%, %4 Hz")
                          .arg(size.width())
