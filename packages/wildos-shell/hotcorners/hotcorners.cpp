@@ -561,6 +561,11 @@ void HotCorners::fire()
 
 void HotCorners::run(const QString &action, const Spot &spot)
 {
+    // These leave the screen dark or locked, which looks like a fault when
+    // the mouse was only resting there.
+    if (action == QLatin1String("lock") || action == QLatin1String("screensaver") || action == QLatin1String("screenoff")) {
+        qInfo().noquote() << "Wild OS hot corner:" << action;
+    }
     if (action == QLatin1String("taskview")) {
         invokeShortcut(QStringLiteral("kwin"), QStringLiteral("Overview"));
     } else if (action == QLatin1String("appwindows")) {

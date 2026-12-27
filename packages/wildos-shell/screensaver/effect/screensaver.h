@@ -104,7 +104,7 @@ private:
     void askApps();
     // grace: input in the first moment doesn't stop it (the click on
     // Preview, the hand leaving the keyboard after Win+L).
-    void start(bool grace = false);
+    void start(const QString &why, bool grace = false);
     void wake();
     void finish();
     void showPointer();

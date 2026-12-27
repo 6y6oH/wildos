@@ -133,7 +133,7 @@ ScreenSaverEffect::ScreenSaverEffect()
             return;
         }
         if (!askedFor && m_enabled && m_onLock && !blocked()) {
-            start(true);
+            start(QStringLiteral("the screen locked"), true);
         }
     });
 
@@ -230,7 +230,7 @@ void ScreenSaverEffect::watchLockedIdle()
     m_lockedIdle = std::make_unique<KWin::IdleDetector>(1min);
     connect(m_lockedIdle.get(), &KWin::IdleDetector::idle, this, [this]() {
         if (!isRunning() && m_screensOn && !blocked()) {
-            start();
+            start(QStringLiteral("the lock screen was left alone for 1 minute"));
         }
     });
     KWin::input()->addIdleDetector(m_lockedIdle.get());
@@ -277,7 +277,7 @@ void ScreenSaverEffect::tryStart()
     }
     if (KWin::effects->isScreenLocked()) {
         m_retry.stop();
-        start();
+        start(QStringLiteral("nobody used the locked PC for %1 min").arg(m_minutes));
         return;
     }
     askApps();
@@ -311,12 +311,14 @@ void ScreenSaverEffect::askApps()
             return;
         }
         m_retry.stop();
-        start();
+        start(QStringLiteral("nobody used the PC for %1 min").arg(m_minutes));
     });
 }
 
-void ScreenSaverEffect::start(bool grace)
+void ScreenSaverEffect::start(const QString &why, bool grace)
 {
+    // In the journal, for whoever asks why it came on (#607).
+    qInfo().noquote() << "Wild OS screen saver started:" << why;
     m_since.start();
     m_grace = grace;
     m_graceMoved = {};
@@ -348,7 +350,7 @@ void ScreenSaverEffect::Preview(const QString &saver)
     }
     m_previewSaver = saver.isEmpty() ? QStringLiteral("blank") : saver;
     Q_EMIT previewSaverChanged();
-    start(true);
+    start(QStringLiteral("Preview in Settings"), true);
 }
 
 // The shortcut and the hot corner both come here from inside KWin's input
@@ -363,7 +365,7 @@ void ScreenSaverEffect::Start()
             if (isRunning() || KWin::effects->hasActiveFullScreenEffect()) {
                 return;
             }
-            start(true);
+            start(QStringLiteral("a shortcut or a hot corner"), true);
         },
         Qt::QueuedConnection);
 }

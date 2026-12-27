@@ -1,3 +1,10 @@
+wildos-shell (0.1.130) trixie; urgency=medium
+
+  * The system log says why the screen saver came on, and when a hot corner
+    locked the PC or turned the screen off (#607).
+
+ -- Wild OS Developers <dev@wildos.io>  Sun, 27 Dec 2026 07:30:00 +0000
+
 wildos-shell (0.1.129) trixie; urgency=medium
 
   * The clock can tell when the app that sent a notification has closed
