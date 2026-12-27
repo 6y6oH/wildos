@@ -73,6 +73,26 @@ private Q_SLOTS:
         QVERIFY(!PcState::locked(table, {77, 904, 812}));
     }
 
+    // Cut off, or still going: only the lock tells them apart.
+    void cutOff()
+    {
+        QTemporaryDir dpkg;
+        const auto put = [&dpkg](const QString &name, const QByteArray &text) {
+            QFile file(dpkg.filePath(name));
+            QVERIFY(file.open(QIODevice::WriteOnly));
+            file.write(text);
+        };
+        QVERIFY(QDir(dpkg.path()).mkdir(QStringLiteral("updates")));
+        put(QStringLiteral("status"), "Package: a\nStatus: install ok installed\n");
+        put(QStringLiteral("lock"), "");
+        QVERIFY(!PcState::cutOff(dpkg.path(), QString()));
+        put(QStringLiteral("updates/0003"), "");
+        QVERIFY(PcState::cutOff(dpkg.path(), QString()));
+        const QList<quint64> inodes = PcState::lockFiles(dpkg.path());
+        QCOMPARE(inodes.size(), 1);
+        QVERIFY(!PcState::cutOff(dpkg.path(), QStringLiteral("1: POSIX  ADVISORY  WRITE 812 00:1b:%1 0 EOF\n").arg(inodes.first())));
+    }
+
     void hosts()
     {
         const QString flatpak = QStringLiteral("[remote \"flathub\"]\nurl=https://dl.flathub.org/repo/\n");

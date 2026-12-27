@@ -4667,6 +4667,10 @@
             <source>In use by Windows</source>
             <translation>Σε χρήση από τα Windows</translation>
         </message>
+        <message>
+            <source>Show steps</source>
+            <translation>Εμφάνιση βημάτων</translation>
+        </message>
     </context>
     <context>
         <name>DevicesPage</name>

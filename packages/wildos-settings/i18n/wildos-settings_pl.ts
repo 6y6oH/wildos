@@ -4670,6 +4670,10 @@
             <source>In use by Windows</source>
             <translation>Używane przez system Windows</translation>
         </message>
+        <message>
+            <source>Show steps</source>
+            <translation>Pokaż kroki</translation>
+        </message>
     </context>
     <context>
         <name>DevicesPage</name>

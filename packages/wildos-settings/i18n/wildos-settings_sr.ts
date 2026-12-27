@@ -4670,6 +4670,10 @@
             <source>In use by Windows</source>
             <translation>Користи га Windows</translation>
         </message>
+        <message>
+            <source>Show steps</source>
+            <translation>Прикажи кораке</translation>
+        </message>
     </context>
     <context>
         <name>DevicesPage</name>

@@ -91,6 +91,8 @@ PageScroll {
             if (!Devices.openBackup()) {
                 notice.show(qsTr("Backup isn't installed"), qsTr("Install it from the Store to copy your files to another drive."), true);
             }
+        } else if (row.action === "wifidriver") {
+            Navigator.open("network");
         } else if (row.action === "cameradriver") {
             FaceTimeCamera.install();
         } else if (row.action === "restart") {

@@ -11,9 +11,9 @@ say() {
 /usr/libexec/wildos/live-wallpaper set "$1" >/dev/null 2>&1
 case $? in
 0) exit 0 ;;
-4) notify-send --app-name="Wild OS" --icon=dialog-warning \
+4) notify-send --app-name="Wild OS" --hint=string:desktop-entry:org.wildos.settings --icon=dialog-warning \
     "$(say "This video is in a network folder")" "$(say "Copy it to this PC first, then choose it again.")" ;;
-*) notify-send --app-name="Wild OS" --icon=dialog-warning \
+*) notify-send --app-name="Wild OS" --hint=string:desktop-entry:org.wildos.settings --icon=dialog-warning \
     "$(say "This video can't be played")" "$(say "Your background stays as it was. An MP4 or WebM video usually works.")" ;;
 esac
 exit 1

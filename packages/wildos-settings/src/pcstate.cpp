@@ -7,6 +7,7 @@
 #include <QUrl>
 
 #include <algorithm>
+#include <sys/stat.h>
 
 namespace PcState
 {
@@ -59,6 +60,24 @@ bool locked(const QString &procLocks, const QList<quint64> &inodes)
         }
     }
     return false;
+}
+
+QList<quint64> lockFiles(const QString &dpkgDir)
+{
+    QList<quint64> inodes;
+    for (const QString &name : {QStringLiteral("lock-frontend"), QStringLiteral("lock")}) {
+        struct stat info;
+        if (stat(QFile::encodeName(QDir(dpkgDir).filePath(name)).constData(), &info) == 0) {
+            inodes.append(info.st_ino);
+        }
+    }
+    return inodes;
+}
+
+bool cutOff(const QString &dpkgDir, const QString &procLocks)
+{
+    const QDir dpkg(dpkgDir);
+    return !locked(procLocks, lockFiles(dpkgDir)) && packages(dpkg.filePath(QStringLiteral("status")), dpkg.filePath(QStringLiteral("updates"))).journal;
 }
 
 QStringList updateHosts(const QString &sources, const QString &flatpakConfig)

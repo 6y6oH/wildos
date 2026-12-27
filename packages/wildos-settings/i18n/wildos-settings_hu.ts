@@ -4664,6 +4664,10 @@
             <source>In use by Windows</source>
             <translation>A Windows használja</translation>
         </message>
+        <message>
+            <source>Show steps</source>
+            <translation>Lépések megjelenítése</translation>
+        </message>
     </context>
     <context>
         <name>DevicesPage</name>

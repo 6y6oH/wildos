@@ -4667,6 +4667,10 @@
             <source>In use by Windows</source>
             <translation>Används av Windows</translation>
         </message>
+        <message>
+            <source>Show steps</source>
+            <translation>Visa stegen</translation>
+        </message>
     </context>
     <context>
         <name>DevicesPage</name>

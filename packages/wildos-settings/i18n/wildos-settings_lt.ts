@@ -4670,6 +4670,10 @@
             <source>In use by Windows</source>
             <translation>Naudoja „Windows“</translation>
         </message>
+        <message>
+            <source>Show steps</source>
+            <translation>Rodyti veiksmus</translation>
+        </message>
     </context>
     <context>
         <name>DevicesPage</name>

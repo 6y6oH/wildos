@@ -1,3 +1,16 @@
+wildos-settings (0.1.347) trixie; urgency=medium
+
+  * Devices offers Install the driver for Broadcom Wi-Fi that needs
+    Broadcom's own, instead of only a report (#617).
+  * An automatic update that includes Settings no longer stops itself before
+    it has noted how it went and asked for the restart (#616).
+  * Updates says when an earlier install was cut off, and leads to the fix,
+    instead of waiting for it as if it were still running.
+  * Notices about drivers, printers and free space stay in the notification
+    list when their pop-up goes.
+
+ -- Wild OS Developers <dev@wildos.io>  Sun, 27 Dec 2026 13:05:00 +0000
+
 wildos-settings (0.1.346) trixie; urgency=medium
 
   * Alt + Shift and Ctrl + Shift switch the keyboard layout when the keys are

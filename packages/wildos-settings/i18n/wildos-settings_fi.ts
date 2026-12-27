@@ -4667,6 +4667,10 @@
             <source>In use by Windows</source>
             <translation>Windowsin käytössä</translation>
         </message>
+        <message>
+            <source>Show steps</source>
+            <translation>Näytä vaiheet</translation>
+        </message>
     </context>
     <context>
         <name>DevicesPage</name>

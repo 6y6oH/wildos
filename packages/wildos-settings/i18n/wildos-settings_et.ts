@@ -4667,6 +4667,10 @@
             <source>In use by Windows</source>
             <translation>Windows kasutab</translation>
         </message>
+        <message>
+            <source>Show steps</source>
+            <translation>Kuva sammud</translation>
+        </message>
     </context>
     <context>
         <name>DevicesPage</name>

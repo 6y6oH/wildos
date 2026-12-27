@@ -4670,6 +4670,10 @@
             <source>In use by Windows</source>
             <translation>Izmanto Windows</translation>
         </message>
+        <message>
+            <source>Show steps</source>
+            <translation>Rādīt soļus</translation>
+        </message>
     </context>
     <context>
         <name>DevicesPage</name>

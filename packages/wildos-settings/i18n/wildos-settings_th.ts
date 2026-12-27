@@ -4664,6 +4664,10 @@
             <source>In use by Windows</source>
             <translation>Windows ใช้อยู่</translation>
         </message>
+        <message>
+            <source>Show steps</source>
+            <translation>แสดงขั้นตอน</translation>
+        </message>
     </context>
     <context>
         <name>DevicesPage</name>

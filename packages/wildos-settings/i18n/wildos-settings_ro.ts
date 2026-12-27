@@ -4670,6 +4670,10 @@
             <source>In use by Windows</source>
             <translation>Folosit de Windows</translation>
         </message>
+        <message>
+            <source>Show steps</source>
+            <translation>Afișare pași</translation>
+        </message>
     </context>
     <context>
         <name>DevicesPage</name>

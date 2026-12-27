@@ -4667,6 +4667,10 @@
             <source>In use by Windows</source>
             <translation>Windows பயன்படுத்துகிறது</translation>
         </message>
+        <message>
+            <source>Show steps</source>
+            <translation>படிகளைக் காட்டு</translation>
+        </message>
     </context>
     <context>
         <name>DevicesPage</name>

@@ -4664,6 +4664,10 @@
             <source>In use by Windows</source>
             <translation>Đang được Windows sử dụng</translation>
         </message>
+        <message>
+            <source>Show steps</source>
+            <translation>Hiện các bước</translation>
+        </message>
     </context>
     <context>
         <name>DevicesPage</name>

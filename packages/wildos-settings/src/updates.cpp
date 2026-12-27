@@ -1,6 +1,7 @@
 #include "updates.h"
 #include "flatpakupdates.h"
 #include "osbuild.h"
+#include "pcstate.h"
 #include "securetime.h"
 #include "updateschedule.h"
 
@@ -545,6 +546,9 @@ void Updates::setState(const QString &state, const QString &error, bool checkFai
     m_state = state;
     m_error = error;
     m_checkFailed = checkFailed;
+    if (state != QLatin1String("error")) {
+        m_cutOff = false;
+    }
     if (!checkFailed) {
         m_errorDetails.clear();
     }
@@ -643,6 +647,13 @@ void Updates::setWaiting(bool waiting)
 bool Updates::lockHeld(Transaction::Error error)
 {
     if (error != Transaction::ErrorCannotGetLock && error != Transaction::ErrorLockRequired) {
+        return false;
+    }
+    // Waiting is no use when it isn't another install: one that was cut off
+    // looks the same from here, even after a restart (discussion 619).
+    QFile locks(QStringLiteral("/proc/locks"));
+    if (locks.open(QIODevice::ReadOnly) && PcState::cutOff(QStringLiteral("/var/lib/dpkg"), QString::fromLatin1(locks.readAll()))) {
+        m_cutOff = true;
         return false;
     }
     if (!m_lockWait.isValid()) {

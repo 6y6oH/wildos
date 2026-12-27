@@ -4664,6 +4664,10 @@
             <source>In use by Windows</source>
             <translation>Windows が使用中</translation>
         </message>
+        <message>
+            <source>Show steps</source>
+            <translation>手順を表示</translation>
+        </message>
     </context>
     <context>
         <name>DevicesPage</name>

@@ -145,7 +145,7 @@ firmware() {
     stop_if_asked
     trap - TERM
     people | while read -r uid user; do
-        as_person "$uid" "$user" notify-send --app-name="Wild OS" --icon=system-reboot \
+        as_person "$uid" "$user" notify-send --app-name="Wild OS" --hint=string:desktop-entry:org.wildos.settings --icon=system-reboot \
             "$(say_to "$uid" "$user" "Drivers installed")" \
             "$(say_to "$uid" "$user" "Wild OS installed drivers for hardware in this PC. Restart to start using them.")" || true
     done
@@ -302,7 +302,7 @@ sound() {
 options snd_intel_dspcfg dsp_driver=1
 EOF
     people | while read -r uid user; do
-        as_person "$uid" "$user" notify-send --app-name="Wild OS" --icon=audio-speakers \
+        as_person "$uid" "$user" notify-send --app-name="Wild OS" --hint=string:desktop-entry:org.wildos.settings --icon=audio-speakers \
             "$(say_to "$uid" "$user" "Restart to get sound")" \
             "$(say_to "$uid" "$user" "This PC's sound chip didn't start with its usual driver. Wild OS switched it to another one, which works after a restart.")" || true
     done
@@ -490,7 +490,7 @@ EOF
             return 0
         fi
         people | while read -r uid user; do
-            as_person "$uid" "$user" notify-send --app-name="Wild OS" --icon=system-reboot \
+            as_person "$uid" "$user" notify-send --app-name="Wild OS" --hint=string:desktop-entry:org.wildos.settings --icon=system-reboot \
                 "$(say_to "$uid" "$user" "Restart to fix your graphics")" \
                 "$(say_to "$uid" "$user" "Your graphics card didn't start properly, so the screen is being drawn by the processor and videos and websites will be slow. Wild OS changed a setting that this PC doesn't get on with. Restart to use the card.")" || true
         done
@@ -503,7 +503,7 @@ EOF
     log "graphics: $slot still not working"
     shown=
     while read -r uid user; do
-        as_person "$uid" "$user" notify-send --app-name="Wild OS" --icon=video-display \
+        as_person "$uid" "$user" notify-send --app-name="Wild OS" --hint=string:desktop-entry:org.wildos.settings --icon=video-display \
             "$(say_to "$uid" "$user" "Your graphics card isn't working")" \
             "$(say_to "$uid" "$user" "Wild OS couldn't start this PC's graphics card, so the screen is drawn by the processor. Videos, games and some websites will be slower than they should be.")" && shown=1
     done <<EOF

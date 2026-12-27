@@ -4664,6 +4664,10 @@
             <source>In use by Windows</source>
             <translation>Digunakan oleh Windows</translation>
         </message>
+        <message>
+            <source>Show steps</source>
+            <translation>Tampilkan langkah</translation>
+        </message>
     </context>
     <context>
         <name>DevicesPage</name>

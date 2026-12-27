@@ -308,7 +308,11 @@ PageScroll {
                     : (Updates.count === 1 ? qsTr("1 update is ready to install") : qsTr("%1 updates are ready to install").arg(Updates.count));
             case "installed": return Updates.restartNeeded ? qsTr("Restart to finish updating") : qsTr("Updates installed");
             case "uptodate": return unchecked ? qsTr("Not checked for updates yet") : qsTr("You're up to date");
-            case "error": return Updates.count > 0 && !Updates.checkFailed ? qsTr("The updates were not installed") : qsTr("Wild OS could not check for updates");
+            case "error":
+                if (Updates.cutOff) {
+                    return qsTranslate("UpdatesTopic", "An earlier install was cut off");
+                }
+                return Updates.count > 0 && !Updates.checkFailed ? qsTr("The updates were not installed") : qsTr("Wild OS could not check for updates");
             default: return Updates.available ? qsTr("Updates") : qsTr("Updates are not available");
             }
         }
@@ -334,7 +338,10 @@ PageScroll {
                 return Updates.restartNeeded
                     ? (page.restartAt.length > 0 ? qsTr("Wild OS will restart %1, as you chose.").arg(page.restartAt.charAt(0).toLowerCase() + page.restartAt.slice(1)) : qsTr("Some updates only take effect after a restart."))
                     : page.version + " " + page.lastChecked;
-            case "error": return Updates.error;
+            case "error":
+                return Updates.cutOff
+                    ? qsTranslate("UpdatesTopic", "Nothing else can install until this is fixed. Fix asks for your password and makes a restore point first. It can take a few minutes.")
+                    : Updates.error;
             case "uptodate": return unchecked ? page.version + " " + qsTr("Check now to see what's new.") : page.version + " " + page.lastChecked;
             default:
                 return Updates.available ? page.version + " " + page.lastChecked : qsTr("The update service is not installed on this computer.");
@@ -361,6 +368,13 @@ PageScroll {
             text: qsTr("Install now")
             kind: !Updates.restartNeeded ? "primary" : "secondary"
             onClicked: Updates.install()
+        }
+
+        UI.Button {
+            visible: Updates.state === "error" && Updates.cutOff && !statusBanner.showPaused
+            text: qsTranslate("FixRow", "Fix a problem")
+            kind: !Updates.restartNeeded ? "primary" : "secondary"
+            onClicked: Navigator.open("fix:updates")
         }
 
         // Stays beside Install now, so a list found a while ago can be

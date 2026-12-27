@@ -1286,6 +1286,25 @@ QVariantList scanAll(const QJsonObject &root, bool rootAnswered)
                 d.action = QStringLiteral("report");
                 d.actionLabel = QCoreApplication::translate("Devices", "Report it");
             }
+        } else if (d.bus == QLatin1String("pci") && d.vendorId == QLatin1String("14e4") && d.kind == QLatin1String("wifi")
+                   && (!bound || QStringList{QStringLiteral("bcma-pci-bridge"), QStringLiteral("b43-pci-bridge"), QStringLiteral("ssb")}.contains(d.driver))
+                   && QDir(QStringLiteral("/sys/class/ieee80211")).entryList(QDir::Dirs | QDir::NoDotAndDotDot).isEmpty()) {
+            // A Broadcom chip with no driver, or only the open ones' bus
+            // driver, which makes no Wi-Fi: Network and internet offers
+            // Broadcom's own, by the same rule (WifiDriver::needed).
+            d.state = QStringLiteral("attention");
+            d.action = QStringLiteral("wifidriver");
+            if (QFile::exists(QStringLiteral("/var/lib/dpkg/info/broadcom-sta-dkms.list"))) {
+                // With Secure Boot on, that page has the code the restart
+                // asks for, so it comes before any Restart button (#617).
+                d.badge = QCoreApplication::translate("Devices", "Restart needed");
+                d.problem = QCoreApplication::translate("Devices", "Its driver is installed and starts after a restart.");
+                d.actionLabel = QCoreApplication::translate("Devices", "Show steps");
+            } else {
+                d.badge = QCoreApplication::translate("Devices", "Needs a driver");
+                d.problem = QCoreApplication::translate("Devices", "No driver is running it.");
+                d.actionLabel = QCoreApplication::translate("Devices", "Install the driver");
+            }
         } else if (d.kind == QLatin1String("graphics") && !bound && safeGraphics()) {
             d.state = QStringLiteral("off");
             d.line = QCoreApplication::translate("Devices", "Off in safe graphics");

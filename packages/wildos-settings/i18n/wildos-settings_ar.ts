@@ -4679,6 +4679,10 @@
             <source>In use by Windows</source>
             <translation>قيد الاستخدام من Windows</translation>
         </message>
+        <message>
+            <source>Show steps</source>
+            <translation>عرض الخطوات</translation>
+        </message>
     </context>
     <context>
         <name>DevicesPage</name>

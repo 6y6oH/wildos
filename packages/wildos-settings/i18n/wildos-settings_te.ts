@@ -4667,6 +4667,10 @@
             <source>In use by Windows</source>
             <translation>Windows ఉపయోగిస్తోంది</translation>
         </message>
+        <message>
+            <source>Show steps</source>
+            <translation>దశలను చూపించు</translation>
+        </message>
     </context>
     <context>
         <name>DevicesPage</name>

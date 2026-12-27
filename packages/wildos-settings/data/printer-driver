@@ -228,7 +228,7 @@ notify() {
         idfile="$STATE/notice-$uid-$tag"
         id=$(cat "$idfile" 2>/dev/null)
         case $id in '' | *[!0-9]*) id=0 ;; esac
-        new=$(timeout 10 runuser -u "$user" -- env DBUS_SESSION_BUS_ADDRESS="unix:path=/run/user/$uid/bus"             notify-send --app-name="Wild OS" --icon=printer --print-id --replace-id="$id" "$title" "$body" 2>/dev/null)
+        new=$(timeout 10 runuser -u "$user" -- env DBUS_SESSION_BUS_ADDRESS="unix:path=/run/user/$uid/bus"             notify-send --app-name="Wild OS" --hint=string:desktop-entry:org.wildos.settings --icon=printer --print-id --replace-id="$id" "$title" "$body" 2>/dev/null)
         case $new in '' | *[!0-9]*) ;; *) echo "$new" > "$idfile" ;; esac
     done
 }

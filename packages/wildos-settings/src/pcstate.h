@@ -25,6 +25,11 @@ Packages packages(const QString &statusFile, const QString &updatesDir);
 // open dpkg's lock files, but anyone can see that one is held. The device
 // numbers are left out: Btrfs gives stat() others than the kernel lists.
 bool locked(const QString &procLocks, const QList<quint64> &inodes);
+// dpkg's own lock files, in its folder.
+QList<quint64> lockFiles(const QString &dpkgDir);
+// An install was cut off half way and none is running now. PackageKit calls
+// this a lock it can't get, as it does an install that is still going.
+bool cutOff(const QString &dpkgDir, const QString &procLocks);
 
 // The servers updates come from that are reached directly. A source that
 // goes through Tor is left out, or testing it would give away what Tor hides.

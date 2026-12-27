@@ -22,7 +22,6 @@
 #include <QTcpSocket>
 #include <QTimer>
 
-#include <sys/stat.h>
 
 #include <algorithm>
 #include <memory>
@@ -443,15 +442,8 @@ QVariantMap PcCheck::packages() const
 {
     const QString dpkg = QStringLiteral("/var/lib/dpkg/");
     const auto found = PcState::packages(dpkg + QStringLiteral("status"), dpkg + QStringLiteral("updates"));
-    QList<quint64> inodes;
-    for (const QString &name : {QStringLiteral("lock-frontend"), QStringLiteral("lock")}) {
-        struct stat info;
-        if (stat(QFile::encodeName(dpkg + name).constData(), &info) == 0) {
-            inodes.append(info.st_ino);
-        }
-    }
     return {
-        {QStringLiteral("locked"), PcState::locked(readAll(QStringLiteral("/proc/locks")), inodes)},
+        {QStringLiteral("locked"), PcState::locked(readAll(QStringLiteral("/proc/locks")), PcState::lockFiles(dpkg))},
         {QStringLiteral("interrupted"), found.interrupted()},
         {QStringLiteral("held"), found.held},
         {QStringLiteral("keptAway"), QFile::exists(goBackHold)},

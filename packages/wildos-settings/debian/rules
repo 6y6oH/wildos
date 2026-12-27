@@ -16,6 +16,8 @@ override_dh_installsystemduser:
 # Advanced protection, whose hook enables the service; every other system
 # unit is on from install. The graphics driver trial counts start-ups, so an
 # update must never start it: only a start-up does.
+# wildos-auto-update is what installs this package on most PCs: stopped by its
+# own upgrade, it never noted the result or asked for the restart.
 override_dh_installsystemd:
 	dh_installsystemd --no-enable --no-start wildos-radios-idle.service
 	dh_installsystemd --no-start wildos-graphics-driver-trial.service
@@ -27,7 +29,7 @@ override_dh_installsystemd:
 	dh_installsystemd wildos-driver-check.timer
 	dh_installsystemd wildos-language.path
 	dh_installsystemd wildos-language-packs.timer
-	dh_installsystemd --no-start wildos-auto-update.service wildos-active-hours.service wildos-update-restart.service wildos-away-update.service
+	dh_installsystemd --no-start --no-stop-on-upgrade wildos-auto-update.service wildos-active-hours.service wildos-update-restart.service wildos-away-update.service
 	dh_installsystemd wildos-auto-update.timer wildos-active-hours.timer wildos-update-restart.timer
 	dh_installsystemd wildos-protection.service wildos-network.service wildos-usb-lock.service \
 		wildos-history.socket wildos-history@.service wildos-history.service wildos-history.timer \
