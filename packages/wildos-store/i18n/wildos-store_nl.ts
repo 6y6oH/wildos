@@ -2066,6 +2066,10 @@ Houd alles wat je doet.</translation>
             <translation>Er is niet genoeg vrije ruimte voor deze app.</translation>
         </message>
         <message>
+            <source>An earlier install was cut off. To fix it, open Settings &gt; System &gt; Fix a problem.</source>
+            <translation>Een eerdere installatie is afgebroken. Instellingen &gt; Systeem &gt; Een probleem oplossen</translation>
+        </message>
+        <message>
             <source>Another app is installing software. Try again when it has finished.</source>
             <translation>Een andere app installeert software. Probeer het opnieuw wanneer die klaar is.</translation>
         </message>

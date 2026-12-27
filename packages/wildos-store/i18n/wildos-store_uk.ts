@@ -2066,6 +2066,10 @@ Keep everything you do.</source>
             <translation>Для цієї програми недостатньо вільного місця.</translation>
         </message>
         <message>
+            <source>An earlier install was cut off. To fix it, open Settings &gt; System &gt; Fix a problem.</source>
+            <translation>Попереднє встановлення було перервано. Параметри &gt; Система &gt; Усунути проблему</translation>
+        </message>
+        <message>
             <source>Another app is installing software. Try again when it has finished.</source>
             <translation>Інша програма встановлює програмне забезпечення. Повторіть спробу, коли вона завершить.</translation>
         </message>

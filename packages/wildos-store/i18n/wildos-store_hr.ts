@@ -2066,6 +2066,10 @@ Zadržite sve što radite.</translation>
             <translation>Nema dovoljno slobodnog prostora za ovu aplikaciju.</translation>
         </message>
         <message>
+            <source>An earlier install was cut off. To fix it, open Settings &gt; System &gt; Fix a problem.</source>
+            <translation>Ranija instalacija je prekinuta. Postavke &gt; Sustav &gt; Riješi problem</translation>
+        </message>
+        <message>
             <source>Another app is installing software. Try again when it has finished.</source>
             <translation>Druga aplikacija instalira softver. Pokušajte ponovno kada završi.</translation>
         </message>

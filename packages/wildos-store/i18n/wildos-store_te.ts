@@ -2066,6 +2066,10 @@ Keep everything you do.</source>
             <translation>ఈ యాప్ కోసం తగినంత ఖాళీ స్థలం లేదు.</translation>
         </message>
         <message>
+            <source>An earlier install was cut off. To fix it, open Settings &gt; System &gt; Fix a problem.</source>
+            <translation>మునుపటి ఇన్‌స్టాలేషన్ మధ్యలో ఆగిపోయింది. సెట్టింగ్‌లు &gt; సిస్టమ్ &gt; సమస్యను పరిష్కరించండి</translation>
+        </message>
+        <message>
             <source>Another app is installing software. Try again when it has finished.</source>
             <translation>మరో యాప్ సాఫ్ట్‌వేర్‌ను ఇన్‌స్టాల్ చేస్తోంది. అది పూర్తయినప్పుడు మళ్లీ ప్రయత్నించండి.</translation>
         </message>

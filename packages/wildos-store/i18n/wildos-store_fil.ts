@@ -2066,6 +2066,10 @@ Panatilihin ang lahat ng ginagawa mo.</translation>
             <translation>Walang sapat na libreng espasyo para sa app na ito.</translation>
         </message>
         <message>
+            <source>An earlier install was cut off. To fix it, open Settings &gt; System &gt; Fix a problem.</source>
+            <translation>Naputol ang isang naunang pag-install. Mga Setting &gt; System &gt; Ayusin ang problema</translation>
+        </message>
+        <message>
             <source>Another app is installing software. Try again when it has finished.</source>
             <translation>May ibang app na nag-i-install ng software. Subukan ulit kapag tapos na ito.</translation>
         </message>

@@ -2066,6 +2066,10 @@ Keep everything you do.</source>
             <translation>এই অ্যাপের জন্য যথেষ্ট খালি জায়গা নেই।</translation>
         </message>
         <message>
+            <source>An earlier install was cut off. To fix it, open Settings &gt; System &gt; Fix a problem.</source>
+            <translation>আগের একটি ইনস্টল মাঝপথে থেমে গেছে। সেটিংস &gt; সিস্টেম &gt; সমস্যার সমাধান করুন</translation>
+        </message>
+        <message>
             <source>Another app is installing software. Try again when it has finished.</source>
             <translation>আরেকটি অ্যাপ সফটওয়্যার ইনস্টল করছে। শেষ হলে আবার চেষ্টা করুন।</translation>
         </message>

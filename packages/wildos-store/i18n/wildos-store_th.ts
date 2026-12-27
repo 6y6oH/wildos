@@ -2066,6 +2066,10 @@ Keep everything you do.</source>
             <translation>พื้นที่ว่างไม่พอสำหรับแอปนี้</translation>
         </message>
         <message>
+            <source>An earlier install was cut off. To fix it, open Settings &gt; System &gt; Fix a problem.</source>
+            <translation>การติดตั้งก่อนหน้านี้ถูกขัดจังหวะ การตั้งค่า &gt; ระบบ &gt; แก้ปัญหา</translation>
+        </message>
+        <message>
             <source>Another app is installing software. Try again when it has finished.</source>
             <translation>แอปอื่นกำลังติดตั้งซอฟต์แวร์ ลองอีกครั้งเมื่อเสร็จแล้ว</translation>
         </message>

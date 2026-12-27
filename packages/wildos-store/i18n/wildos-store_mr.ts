@@ -2066,6 +2066,10 @@ Keep everything you do.</source>
             <translation>या ॲपसाठी पुरेशी मोकळी जागा नाही.</translation>
         </message>
         <message>
+            <source>An earlier install was cut off. To fix it, open Settings &gt; System &gt; Fix a problem.</source>
+            <translation>आधीचे एक इंस्टॉलेशन अर्धवट थांबले. सेटिंग्ज &gt; सिस्टम &gt; समस्या सोडवा</translation>
+        </message>
+        <message>
             <source>Another app is installing software. Try again when it has finished.</source>
             <translation>दुसरे ॲप सॉफ्टवेअर इंस्टॉल करत आहे. ते संपल्यावर पुन्हा प्रयत्न करा.</translation>
         </message>

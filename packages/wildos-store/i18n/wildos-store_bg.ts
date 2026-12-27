@@ -2066,6 +2066,10 @@ Keep everything you do.</source>
             <translation>Няма достатъчно свободно място за това приложение.</translation>
         </message>
         <message>
+            <source>An earlier install was cut off. To fix it, open Settings &gt; System &gt; Fix a problem.</source>
+            <translation>Предишна инсталация беше прекъсната. Настройки &gt; Система &gt; Решаване на проблем</translation>
+        </message>
+        <message>
             <source>Another app is installing software. Try again when it has finished.</source>
             <translation>Друго приложение инсталира софтуер. Опитайте отново, когато приключи.</translation>
         </message>

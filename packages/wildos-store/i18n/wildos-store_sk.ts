@@ -2066,6 +2066,10 @@ Zachovajte všetko, čo robíte.</translation>
             <translation>Pre túto aplikáciu nie je dostatok voľného miesta.</translation>
         </message>
         <message>
+            <source>An earlier install was cut off. To fix it, open Settings &gt; System &gt; Fix a problem.</source>
+            <translation>Predchádzajúca inštalácia bola prerušená. Nastavenia &gt; Systém &gt; Vyriešiť problém</translation>
+        </message>
+        <message>
             <source>Another app is installing software. Try again when it has finished.</source>
             <translation>Iná aplikácia inštaluje softvér. Skúste to znova po dokončení.</translation>
         </message>

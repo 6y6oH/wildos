@@ -2066,6 +2066,10 @@ Keep everything you do.</source>
             <translation>لا توجد مساحة خالية كافية لهذا التطبيق.</translation>
         </message>
         <message>
+            <source>An earlier install was cut off. To fix it, open Settings &gt; System &gt; Fix a problem.</source>
+            <translation>انقطعت عملية تثبيت سابقة. الإعدادات &gt; النظام &gt; حل مشكلة</translation>
+        </message>
+        <message>
             <source>Another app is installing software. Try again when it has finished.</source>
             <translation>هناك تطبيق آخر يثبّت برنامجًا. حاول مرة أخرى بعد انتهائه.</translation>
         </message>

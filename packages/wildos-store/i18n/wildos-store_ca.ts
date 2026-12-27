@@ -2066,6 +2066,10 @@ Conserva tot el que fas.</translation>
             <translation>No hi ha prou espai lliure per a aquesta aplicació.</translation>
         </message>
         <message>
+            <source>An earlier install was cut off. To fix it, open Settings &gt; System &gt; Fix a problem.</source>
+            <translation>Una instal·lació anterior es va interrompre. Configuració &gt; Sistema &gt; Soluciona un problema</translation>
+        </message>
+        <message>
             <source>Another app is installing software. Try again when it has finished.</source>
             <translation>Una altra aplicació està instal·lant programari. Torna-ho a provar quan hagi acabat.</translation>
         </message>

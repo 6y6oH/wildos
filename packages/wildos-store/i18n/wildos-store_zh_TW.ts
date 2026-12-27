@@ -2066,6 +2066,10 @@ Keep everything you do.</source>
             <translation>沒有足夠的可用空間容納這個應用程式。</translation>
         </message>
         <message>
+            <source>An earlier install was cut off. To fix it, open Settings &gt; System &gt; Fix a problem.</source>
+            <translation>先前的安裝已中斷。設定 &gt; 系統 &gt; 解決問題</translation>
+        </message>
+        <message>
             <source>Another app is installing software. Try again when it has finished.</source>
             <translation>另一個應用程式正在安裝軟體。請在它完成後再試一次。</translation>
         </message>

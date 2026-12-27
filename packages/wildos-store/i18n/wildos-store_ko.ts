@@ -2066,6 +2066,10 @@ Keep everything you do.</source>
             <translation>이 앱을 설치할 여유 공간이 부족합니다.</translation>
         </message>
         <message>
+            <source>An earlier install was cut off. To fix it, open Settings &gt; System &gt; Fix a problem.</source>
+            <translation>이전 설치가 중단되었습니다. 설정 &gt; 시스템 &gt; 문제 해결</translation>
+        </message>
+        <message>
             <source>Another app is installing software. Try again when it has finished.</source>
             <translation>다른 앱에서 소프트웨어를 설치하고 있습니다. 끝난 후 다시 시도하세요.</translation>
         </message>

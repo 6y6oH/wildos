@@ -2066,6 +2066,10 @@ Pasilaikykite viską, ką darote.</translation>
             <translation>Šiai programai nepakanka laisvos vietos.</translation>
         </message>
         <message>
+            <source>An earlier install was cut off. To fix it, open Settings &gt; System &gt; Fix a problem.</source>
+            <translation>Ankstesnis diegimas nutrūko. Nustatymai &gt; Sistema &gt; Išspręsti problemą</translation>
+        </message>
+        <message>
             <source>Another app is installing software. Try again when it has finished.</source>
             <translation>Kita programa diegia programinę įrangą. Pabandykite dar kartą, kai ji baigs.</translation>
         </message>

@@ -2066,6 +2066,10 @@ Keep everything you do.</source>
             <translation>इस ऐप के लिए पर्याप्त खाली जगह नहीं है।</translation>
         </message>
         <message>
+            <source>An earlier install was cut off. To fix it, open Settings &gt; System &gt; Fix a problem.</source>
+            <translation>पहले का एक इंस्टॉल बीच में रुक गया। सेटिंग &gt; सिस्टम &gt; समस्या ठीक करें</translation>
+        </message>
+        <message>
             <source>Another app is installing software. Try again when it has finished.</source>
             <translation>कोई दूसरा ऐप सॉफ़्टवेयर इंस्टॉल कर रहा है। उसके खत्म होने पर फिर कोशिश करें।</translation>
         </message>

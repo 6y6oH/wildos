@@ -2066,6 +2066,10 @@ Säilytä kaikki, mitä teet.</translation>
             <translation>Tälle sovellukselle ei ole tarpeeksi vapaata tilaa.</translation>
         </message>
         <message>
+            <source>An earlier install was cut off. To fix it, open Settings &gt; System &gt; Fix a problem.</source>
+            <translation>Aiempi asennus keskeytyi. Asetukset &gt; Järjestelmä &gt; Korjaa ongelma</translation>
+        </message>
+        <message>
             <source>Another app is installing software. Try again when it has finished.</source>
             <translation>Toinen sovellus asentaa ohjelmistoa. Yritä uudelleen, kun se on valmis.</translation>
         </message>

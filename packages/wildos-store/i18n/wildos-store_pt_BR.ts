@@ -2066,6 +2066,10 @@ Mantenha tudo o que você faz.</translation>
             <translation>Não há espaço livre suficiente para este aplicativo.</translation>
         </message>
         <message>
+            <source>An earlier install was cut off. To fix it, open Settings &gt; System &gt; Fix a problem.</source>
+            <translation>Uma instalação anterior foi interrompida. Configurações &gt; Sistema &gt; Resolver um problema</translation>
+        </message>
+        <message>
             <source>Another app is installing software. Try again when it has finished.</source>
             <translation>Outro aplicativo está instalando software. Tente novamente quando ele terminar.</translation>
         </message>

@@ -2066,6 +2066,10 @@ Säilita kõik, mida teed.</translation>
             <translation>Selle rakenduse jaoks pole piisavalt vaba ruumi.</translation>
         </message>
         <message>
+            <source>An earlier install was cut off. To fix it, open Settings &gt; System &gt; Fix a problem.</source>
+            <translation>Varasem paigaldus katkes. Sätted &gt; Süsteem &gt; Lahenda probleem</translation>
+        </message>
+        <message>
             <source>Another app is installing software. Try again when it has finished.</source>
             <translation>Teine rakendus installib tarkvara. Proovi uuesti, kui see on lõppenud.</translation>
         </message>

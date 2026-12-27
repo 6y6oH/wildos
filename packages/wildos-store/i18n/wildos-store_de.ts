@@ -2066,6 +2066,10 @@ Behalten Sie alles, was Sie tun.</translation>
             <translation>Für diese App ist nicht genügend freier Speicherplatz vorhanden.</translation>
         </message>
         <message>
+            <source>An earlier install was cut off. To fix it, open Settings &gt; System &gt; Fix a problem.</source>
+            <translation>Eine frühere Installation wurde unterbrochen. Einstellungen &gt; System &gt; Problem beheben</translation>
+        </message>
+        <message>
             <source>Another app is installing software. Try again when it has finished.</source>
             <translation>Eine andere App installiert gerade Software. Versuchen Sie es erneut, wenn sie fertig ist.</translation>
         </message>

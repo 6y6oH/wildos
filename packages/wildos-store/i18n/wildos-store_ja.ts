@@ -2066,6 +2066,10 @@ Keep everything you do.</source>
             <translation>このアプリに必要な空き容量が足りません。</translation>
         </message>
         <message>
+            <source>An earlier install was cut off. To fix it, open Settings &gt; System &gt; Fix a problem.</source>
+            <translation>以前のインストールが中断されました。設定 &gt; システム &gt; 問題を解決</translation>
+        </message>
+        <message>
             <source>Another app is installing software. Try again when it has finished.</source>
             <translation>別のアプリがソフトウェアをインストールしています。完了してからもう一度お試しください。</translation>
         </message>

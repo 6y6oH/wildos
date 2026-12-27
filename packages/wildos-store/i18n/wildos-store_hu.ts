@@ -2066,6 +2066,10 @@ Tartsa meg mindent, amit csinál.</translation>
             <translation>Nincs elég szabad hely ehhez az alkalmazáshoz.</translation>
         </message>
         <message>
+            <source>An earlier install was cut off. To fix it, open Settings &gt; System &gt; Fix a problem.</source>
+            <translation>Egy korábbi telepítés megszakadt. Beállítások &gt; Rendszer &gt; Probléma megoldása</translation>
+        </message>
+        <message>
             <source>Another app is installing software. Try again when it has finished.</source>
             <translation>Egy másik alkalmazás szoftvert telepít. Próbálja újra, ha befejeződött.</translation>
         </message>

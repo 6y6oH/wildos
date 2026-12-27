@@ -2066,6 +2066,10 @@ Yaptığınız her şeyi koruyun.</translation>
             <translation>Bu uygulama için yeterli boş alan yok.</translation>
         </message>
         <message>
+            <source>An earlier install was cut off. To fix it, open Settings &gt; System &gt; Fix a problem.</source>
+            <translation>Önceki bir yükleme yarıda kesildi. Ayarlar &gt; Sistem &gt; Sorun gider</translation>
+        </message>
+        <message>
             <source>Another app is installing software. Try again when it has finished.</source>
             <translation>Başka bir uygulama yazılım yüklüyor. Bittiğinde yeniden deneyin.</translation>
         </message>

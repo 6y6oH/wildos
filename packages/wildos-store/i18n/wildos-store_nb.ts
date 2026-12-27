@@ -2066,6 +2066,10 @@ Behold alt du gjør.</translation>
             <translation>Det er ikke nok ledig plass til denne appen.</translation>
         </message>
         <message>
+            <source>An earlier install was cut off. To fix it, open Settings &gt; System &gt; Fix a problem.</source>
+            <translation>En tidligere installasjon ble avbrutt. Innstillinger &gt; System &gt; Løs et problem</translation>
+        </message>
+        <message>
             <source>Another app is installing software. Try again when it has finished.</source>
             <translation>En annen app installerer programvare. Prøv på nytt når den er ferdig.</translation>
         </message>

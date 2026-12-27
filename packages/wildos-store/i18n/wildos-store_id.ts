@@ -2066,6 +2066,10 @@ Pertahankan semua yang Anda lakukan.</translation>
             <translation>Ruang kosong tidak cukup untuk aplikasi ini.</translation>
         </message>
         <message>
+            <source>An earlier install was cut off. To fix it, open Settings &gt; System &gt; Fix a problem.</source>
+            <translation>Pemasangan sebelumnya terputus. Pengaturan &gt; Sistem &gt; Atasi masalah</translation>
+        </message>
+        <message>
             <source>Another app is installing software. Try again when it has finished.</source>
             <translation>Aplikasi lain sedang menginstal perangkat lunak. Coba lagi setelah selesai.</translation>
         </message>

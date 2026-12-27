@@ -2066,6 +2066,10 @@ Giữ nguyên mọi thứ bạn làm.</translation>
             <translation>Không đủ dung lượng trống cho ứng dụng này.</translation>
         </message>
         <message>
+            <source>An earlier install was cut off. To fix it, open Settings &gt; System &gt; Fix a problem.</source>
+            <translation>Một lần cài đặt trước đã bị gián đoạn. Cài đặt &gt; Hệ thống &gt; Khắc phục sự cố</translation>
+        </message>
+        <message>
             <source>Another app is installing software. Try again when it has finished.</source>
             <translation>Một ứng dụng khác đang cài đặt phần mềm. Hãy thử lại khi nó hoàn tất.</translation>
         </message>

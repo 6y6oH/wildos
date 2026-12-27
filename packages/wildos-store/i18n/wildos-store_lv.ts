@@ -2066,6 +2066,10 @@ Paturiet visu, ko darāt.</translation>
             <translation>Šai lietotnei nav pietiekami daudz brīvas vietas.</translation>
         </message>
         <message>
+            <source>An earlier install was cut off. To fix it, open Settings &gt; System &gt; Fix a problem.</source>
+            <translation>Iepriekšēja instalēšana tika pārtraukta. Iestatījumi &gt; Sistēma &gt; Novērst problēmu</translation>
+        </message>
+        <message>
             <source>Another app is installing software. Try again when it has finished.</source>
             <translation>Cita lietotne instalē programmatūru. Mēģiniet vēlreiz, kad tā būs pabeigta.</translation>
         </message>

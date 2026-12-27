@@ -2066,6 +2066,10 @@ Kekalkan semua yang anda lakukan.</translation>
             <translation>Tiada ruang kosong yang mencukupi untuk apl ini.</translation>
         </message>
         <message>
+            <source>An earlier install was cut off. To fix it, open Settings &gt; System &gt; Fix a problem.</source>
+            <translation>Pemasangan terdahulu terputus. Tetapan &gt; Sistem &gt; Selesaikan masalah</translation>
+        </message>
+        <message>
             <source>Another app is installing software. Try again when it has finished.</source>
             <translation>Apl lain sedang memasang perisian. Cuba lagi apabila ia selesai.</translation>
         </message>

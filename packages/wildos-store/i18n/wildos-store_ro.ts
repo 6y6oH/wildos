@@ -2066,6 +2066,10 @@ Păstrați tot ce faceți.</translation>
             <translation>Nu există suficient spațiu liber pentru această aplicație.</translation>
         </message>
         <message>
+            <source>An earlier install was cut off. To fix it, open Settings &gt; System &gt; Fix a problem.</source>
+            <translation>O instalare anterioară a fost întreruptă. Setări &gt; Sistem &gt; Rezolvă o problemă</translation>
+        </message>
+        <message>
             <source>Another app is installing software. Try again when it has finished.</source>
             <translation>O altă aplicație instalează software. Încercați din nou când a terminat.</translation>
         </message>

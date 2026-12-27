@@ -2066,6 +2066,10 @@ Keep everything you do.</source>
             <translation>இந்தப் பயன்பாட்டுக்குப் போதுமான இலவச இடம் இல்லை.</translation>
         </message>
         <message>
+            <source>An earlier install was cut off. To fix it, open Settings &gt; System &gt; Fix a problem.</source>
+            <translation>முந்தைய நிறுவல் ஒன்று பாதியில் நின்றது. அமைப்புகள் &gt; கணினி &gt; சிக்கலைத் தீர்</translation>
+        </message>
+        <message>
             <source>Another app is installing software. Try again when it has finished.</source>
             <translation>மற்றொரு பயன்பாடு மென்பொருளை நிறுவுகிறது. அது முடிந்ததும் மீண்டும் முயலவும்.</translation>
         </message>

@@ -2066,6 +2066,10 @@ Zachovejte vše, co děláte.</translation>
             <translation>Pro tuto aplikaci není dost volného místa.</translation>
         </message>
         <message>
+            <source>An earlier install was cut off. To fix it, open Settings &gt; System &gt; Fix a problem.</source>
+            <translation>Dřívější instalace byla přerušena. Nastavení &gt; Systém &gt; Vyřešit problém</translation>
+        </message>
+        <message>
             <source>Another app is installing software. Try again when it has finished.</source>
             <translation>Jiná aplikace instaluje software. Zkuste to znovu, až skončí.</translation>
         </message>

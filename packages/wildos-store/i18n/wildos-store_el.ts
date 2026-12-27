@@ -2066,6 +2066,10 @@ Keep everything you do.</source>
             <translation>Δεν υπάρχει αρκετός ελεύθερος χώρος για αυτή την εφαρμογή.</translation>
         </message>
         <message>
+            <source>An earlier install was cut off. To fix it, open Settings &gt; System &gt; Fix a problem.</source>
+            <translation>Μια προηγούμενη εγκατάσταση διακόπηκε. Ρυθμίσεις &gt; Σύστημα &gt; Επίλυση προβλήματος</translation>
+        </message>
+        <message>
             <source>Another app is installing software. Try again when it has finished.</source>
             <translation>Μια άλλη εφαρμογή εγκαθιστά λογισμικό. Δοκιμάστε ξανά όταν ολοκληρωθεί.</translation>
         </message>
