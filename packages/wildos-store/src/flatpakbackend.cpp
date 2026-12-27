@@ -73,6 +73,10 @@ QString platformLabel(const QString &name)
 QString plainError(const QString &message)
 {
     const QString m = message.toLower();
+    // The app is there, but the runtime it needs isn't.
+    if (m.contains(QLatin1String("requires the runtime"))) {
+        return QCoreApplication::translate("FlatpakBackend", "This app needs a part Wild OS can't find on Flathub, so it can't be installed.");
+    }
     // Flatpak's system helper, when the password prompt was closed or the
     // account may not change software.
     if (m.contains(QLatin1String("not allowed")) || m.contains(QLatin1String("authoriz")) || m.contains(QLatin1String("polkit"))) {
@@ -85,7 +89,7 @@ QString plainError(const QString &message)
     if (m.contains(QLatin1String("space"))) {
         return QCoreApplication::translate("FlatpakBackend", "There isn't enough free space for this app.");
     }
-    if (m.contains(QLatin1String("not found")) || m.contains(QLatin1String("nothing matches"))) {
+    if (m.contains(QLatin1String("not found")) || m.contains(QLatin1String("nothing matches")) || m.contains(QLatin1String("no such ref 'app/"))) {
         return QCoreApplication::translate("FlatpakBackend", "Flathub doesn't have this app any more.");
     }
     return QCoreApplication::translate("FlatpakBackend", "Flathub stopped part way through. Try again in a few minutes.");
@@ -116,6 +120,27 @@ QString plainFileError(const QString &message)
         return QCoreApplication::translate("FlatpakBackend", "This file can't be read. It may be damaged or only partly downloaded.");
     }
     return QCoreApplication::translate("FlatpakBackend", "The install stopped part way through. Try again, or download the file again.");
+}
+
+// The same for an app from a source someone added, or that came with a file.
+QString plainSourceError(const QString &message)
+{
+    const QString m = message.toLower();
+    // The app is there, but the runtime it needs isn't.
+    if (m.contains(QLatin1String("requires the runtime"))) {
+        return QCoreApplication::translate("FlatpakBackend", "This app needs a part Wild OS can't find on Flathub, so it can't be installed.");
+    }
+    if (m.contains(QLatin1String("no such ref 'app/")) || m.contains(QLatin1String("not found")) || m.contains(QLatin1String("nothing matches"))) {
+        return QCoreApplication::translate("FlatpakBackend", "The place this app comes from doesn't have it any more. It may have been moved or renamed.");
+    }
+    if (m.contains(QLatin1String("resolve")) || m.contains(QLatin1String("connect")) || m.contains(QLatin1String("network"))
+        || m.contains(QLatin1String("timeout")) || m.contains(QLatin1String("timed out")) || m.contains(QLatin1String("curl"))) {
+        return QCoreApplication::translate("FlatpakBackend", "Couldn't reach the place this app downloads from. Check you're online.");
+    }
+    const QString other = plainError(message);
+    return other == QCoreApplication::translate("FlatpakBackend", "Flathub stopped part way through. Try again in a few minutes.")
+        ? QCoreApplication::translate("FlatpakBackend", "Something went wrong. Try again in a few minutes.")
+        : other;
 }
 
 QString refName(const char *ref)
@@ -407,7 +432,8 @@ FlatpakBackend::FlatpakBackend(QObject *parent)
             qCWarning(lcStore) << "Flathub job" << job << "failed:" << error;
         }
         const bool plain = ok || error == QLatin1String(cancelledMarker);
-        Q_EMIT finished(job, ok, plain ? error : job < 0 ? plainFileError(error) : plainError(error));
+        const bool elsewhere = m_elsewhere.remove(job);
+        Q_EMIT finished(job, ok, plain ? error : job < 0 ? plainFileError(error) : elsewhere ? plainSourceError(error) : plainError(error));
         checkUpdatesSoon();
     });
     connect(m_details, &FlatpakWorker::metadataReady, this, &FlatpakBackend::metadataReady);
@@ -489,6 +515,11 @@ void FlatpakBackend::start()
 
 void FlatpakBackend::install(const FlatpakBatch &jobs)
 {
+    for (const FlatpakInstallJob &job : jobs) {
+        if (!job.remote.isEmpty() && job.remote != QLatin1String(remoteName)) {
+            m_elsewhere.insert(job.job);
+        }
+    }
     Q_EMIT requestInstall(jobs);
 }
 
@@ -499,6 +530,14 @@ void FlatpakBackend::uninstall(int job, const QString &ref)
 
 void FlatpakBackend::update(int job, const QStringList &refs, bool system)
 {
+    const bool elsewhere = !refs.isEmpty() && std::all_of(refs.cbegin(), refs.cend(), [this, system](const QString &ref) {
+        return std::any_of(m_pending.cbegin(), m_pending.cend(), [&](const FlatpakUpdate &u) {
+            return u.ref == ref && u.system == system && u.origin != QLatin1String(remoteName);
+        });
+    });
+    if (elsewhere) {
+        m_elsewhere.insert(job);
+    }
     Q_EMIT requestUpdate(job, refs, system);
 }
 

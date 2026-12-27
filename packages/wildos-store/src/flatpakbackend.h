@@ -229,6 +229,9 @@ private:
     QHash<QString, qint64> m_updated;
     FlatpakDeployedList m_deployed;
     QHash<QString, qint64> m_updateSizes;
+    // Jobs whose app comes from a source other than Flathub, so what went
+    // wrong isn't put down to Flathub.
+    QSet<int> m_elsewhere;
     bool m_ready = false;
     bool m_updateCheckQueued = false;
     // Apps and sources change outside the Store too: Terminal, Discover,

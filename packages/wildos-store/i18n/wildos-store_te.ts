@@ -1690,6 +1690,14 @@ Keep everything you do.</source>
             <source>This app isn't where the file says any more. Download a new copy of the file.</source>
             <translation>ఫైల్ సూచించే చోట ఈ యాప్ ఇప్పుడు లేదు. ఫైల్ కొత్త కాపీని డౌన్‌లోడ్ చేయండి.</translation>
         </message>
+        <message>
+            <source>The place this app comes from doesn't have it any more. It may have been moved or renamed.</source>
+            <translation>ఈ యాప్ వచ్చే చోట ఇది ఇప్పుడు లేదు. దీన్ని వేరే చోటికి మార్చి ఉండవచ్చు లేదా పేరు మార్చి ఉండవచ్చు.</translation>
+        </message>
+        <message>
+            <source>Something went wrong. Try again in a few minutes.</source>
+            <translation>ఏదో తప్పు జరిగింది. కొన్ని నిమిషాల్లో మళ్లీ ప్రయత్నించండి.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>

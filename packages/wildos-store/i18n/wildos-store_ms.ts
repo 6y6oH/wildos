@@ -1690,6 +1690,14 @@ Kekalkan semua yang anda lakukan.</translation>
             <source>This app isn't where the file says any more. Download a new copy of the file.</source>
             <translation>Aplikasi ini tiada lagi di tempat yang ditunjukkan oleh fail. Muat turun salinan baharu fail ini.</translation>
         </message>
+        <message>
+            <source>The place this app comes from doesn't have it any more. It may have been moved or renamed.</source>
+            <translation>Tempat asal aplikasi ini tidak lagi memilikinya. Aplikasi ini mungkin telah dialihkan atau dinamakan semula.</translation>
+        </message>
+        <message>
+            <source>Something went wrong. Try again in a few minutes.</source>
+            <translation>Sesuatu tidak kena. Cuba lagi dalam beberapa minit.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>

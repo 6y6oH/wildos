@@ -1690,6 +1690,14 @@ Behold alt, hvad du gør.</translation>
             <source>This app isn't where the file says any more. Download a new copy of the file.</source>
             <translation>Denne app findes ikke længere der, hvor filen peger hen. Hent en ny kopi af filen.</translation>
         </message>
+        <message>
+            <source>The place this app comes from doesn't have it any more. It may have been moved or renamed.</source>
+            <translation>Stedet, som denne app kommer fra, har den ikke længere. Den er måske blevet flyttet eller omdøbt.</translation>
+        </message>
+        <message>
+            <source>Something went wrong. Try again in a few minutes.</source>
+            <translation>Noget gik galt. Prøv igen om et par minutter.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>

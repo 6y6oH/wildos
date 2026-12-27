@@ -1690,6 +1690,14 @@ Keep everything you do.</source>
             <source>This app isn't where the file says any more. Download a new copy of the file.</source>
             <translation>此应用已不在文件所指的位置。请重新下载该文件。</translation>
         </message>
+        <message>
+            <source>The place this app comes from doesn't have it any more. It may have been moved or renamed.</source>
+            <translation>此应用的来源处已不再提供它。它可能已被移动或重命名。</translation>
+        </message>
+        <message>
+            <source>Something went wrong. Try again in a few minutes.</source>
+            <translation>出错了。请几分钟后重试。</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>

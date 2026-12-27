@@ -1690,6 +1690,14 @@ Säilita kõik, mida teed.</translation>
             <source>This app isn't where the file says any more. Download a new copy of the file.</source>
             <translation>Seda rakendust pole enam seal, kuhu fail viitab. Laadi alla faili uus koopia.</translation>
         </message>
+        <message>
+            <source>The place this app comes from doesn't have it any more. It may have been moved or renamed.</source>
+            <translation>Kohas, kust see rakendus pärineb, seda enam pole. See võib olla teisaldatud või ümber nimetatud.</translation>
+        </message>
+        <message>
+            <source>Something went wrong. Try again in a few minutes.</source>
+            <translation>Midagi läks valesti. Proovi mõne minuti pärast uuesti.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>

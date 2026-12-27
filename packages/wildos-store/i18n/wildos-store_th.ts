@@ -1690,6 +1690,14 @@ Keep everything you do.</source>
             <source>This app isn't where the file says any more. Download a new copy of the file.</source>
             <translation>แอปนี้ไม่อยู่ในตำแหน่งที่ไฟล์ระบุแล้ว ดาวน์โหลดไฟล์ชุดใหม่</translation>
         </message>
+        <message>
+            <source>The place this app comes from doesn't have it any more. It may have been moved or renamed.</source>
+            <translation>แหล่งที่มาของแอปนี้ไม่มีแอปนี้แล้ว อาจถูกย้ายหรือเปลี่ยนชื่อ</translation>
+        </message>
+        <message>
+            <source>Something went wrong. Try again in a few minutes.</source>
+            <translation>เกิดข้อผิดพลาด ลองอีกครั้งในอีกสองสามนาที</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>

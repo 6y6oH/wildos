@@ -1690,6 +1690,14 @@ Zachovajte všetko, čo robíte.</translation>
             <source>This app isn't where the file says any more. Download a new copy of the file.</source>
             <translation>Táto aplikácia už nie je tam, kam súbor odkazuje. Stiahnite si novú kópiu súboru.</translation>
         </message>
+        <message>
+            <source>The place this app comes from doesn't have it any more. It may have been moved or renamed.</source>
+            <translation>Miesto, odkiaľ táto aplikácia pochádza, ju už nemá. Možno bola presunutá alebo premenovaná.</translation>
+        </message>
+        <message>
+            <source>Something went wrong. Try again in a few minutes.</source>
+            <translation>Niečo sa pokazilo. Skúste to znova o niekoľko minút.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>

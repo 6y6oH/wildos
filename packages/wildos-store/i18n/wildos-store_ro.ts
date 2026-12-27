@@ -1690,6 +1690,14 @@ Păstrați tot ce faceți.</translation>
             <source>This app isn't where the file says any more. Download a new copy of the file.</source>
             <translation>Această aplicație nu mai este acolo unde indică fișierul. Descărcați o copie nouă a fișierului.</translation>
         </message>
+        <message>
+            <source>The place this app comes from doesn't have it any more. It may have been moved or renamed.</source>
+            <translation>Locul de unde provine această aplicație nu o mai are. Este posibil să fi fost mutată sau redenumită.</translation>
+        </message>
+        <message>
+            <source>Something went wrong. Try again in a few minutes.</source>
+            <translation>Ceva nu a mers bine. Încercați din nou peste câteva minute.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>

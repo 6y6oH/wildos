@@ -1690,6 +1690,14 @@ Mantenha tudo o que você faz.</translation>
             <source>This app isn't where the file says any more. Download a new copy of the file.</source>
             <translation>Este aplicativo não está mais onde o arquivo indica. Baixe uma nova cópia do arquivo.</translation>
         </message>
+        <message>
+            <source>The place this app comes from doesn't have it any more. It may have been moved or renamed.</source>
+            <translation>O lugar de onde vem este aplicativo não o tem mais. Ele pode ter sido movido ou renomeado.</translation>
+        </message>
+        <message>
+            <source>Something went wrong. Try again in a few minutes.</source>
+            <translation>Algo deu errado. Tente novamente em alguns minutos.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>

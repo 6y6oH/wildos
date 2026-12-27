@@ -1690,6 +1690,14 @@ Keep everything you do.</source>
             <source>This app isn't where the file says any more. Download a new copy of the file.</source>
             <translation>Това приложение вече не е на мястото, което файлът посочва. Изтеглете ново копие на файла.</translation>
         </message>
+        <message>
+            <source>The place this app comes from doesn't have it any more. It may have been moved or renamed.</source>
+            <translation>Мястото, от което идва това приложение, вече не го предлага. Може да е преместено или преименувано.</translation>
+        </message>
+        <message>
+            <source>Something went wrong. Try again in a few minutes.</source>
+            <translation>Нещо се обърка. Опитайте отново след няколко минути.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>

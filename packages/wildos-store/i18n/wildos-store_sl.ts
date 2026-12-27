@@ -1690,6 +1690,14 @@ Obdržite vse, kar počnete.</translation>
             <source>This app isn't where the file says any more. Download a new copy of the file.</source>
             <translation>Te aplikacije ni več tam, kamor kaže datoteka. Prenesite novo kopijo datoteke.</translation>
         </message>
+        <message>
+            <source>The place this app comes from doesn't have it any more. It may have been moved or renamed.</source>
+            <translation>Mesto, od koder prihaja ta aplikacija, je nima več. Morda je bila premaknjena ali preimenovana.</translation>
+        </message>
+        <message>
+            <source>Something went wrong. Try again in a few minutes.</source>
+            <translation>Nekaj je šlo narobe. Poskusite znova čez nekaj minut.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>

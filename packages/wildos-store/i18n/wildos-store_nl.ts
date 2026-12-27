@@ -1690,6 +1690,14 @@ Houd alles wat je doet.</translation>
             <source>This app isn't where the file says any more. Download a new copy of the file.</source>
             <translation>Deze app staat niet meer op de plek waar het bestand naar verwijst. Download het bestand opnieuw.</translation>
         </message>
+        <message>
+            <source>The place this app comes from doesn't have it any more. It may have been moved or renamed.</source>
+            <translation>De plek waar deze app vandaan komt, heeft hem niet meer. Misschien is de app verplaatst of hernoemd.</translation>
+        </message>
+        <message>
+            <source>Something went wrong. Try again in a few minutes.</source>
+            <translation>Er is iets misgegaan. Probeer het over een paar minuten opnieuw.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>

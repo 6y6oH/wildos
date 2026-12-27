@@ -1690,6 +1690,14 @@ Keep everything you do.</source>
             <source>This app isn't where the file says any more. Download a new copy of the file.</source>
             <translation>لم يعد هذا التطبيق في المكان الذي يشير إليه الملف. نزّل نسخة جديدة من الملف.</translation>
         </message>
+        <message>
+            <source>The place this app comes from doesn't have it any more. It may have been moved or renamed.</source>
+            <translation>لم يعد هذا التطبيق متوفرًا في المكان الذي يأتي منه. ربما نُقل أو تغيّر اسمه.</translation>
+        </message>
+        <message>
+            <source>Something went wrong. Try again in a few minutes.</source>
+            <translation>حدث خطأ ما. حاول مرة أخرى بعد بضع دقائق.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>

@@ -1690,6 +1690,14 @@ Keep everything you do.</source>
             <source>This app isn't where the file says any more. Download a new copy of the file.</source>
             <translation>このアプリは、ファイルが示す場所にはもうありません。ファイルをもう一度ダウンロードしてください。</translation>
         </message>
+        <message>
+            <source>The place this app comes from doesn't have it any more. It may have been moved or renamed.</source>
+            <translation>このアプリの提供元には、もうこのアプリがありません。移動されたか、名前が変わった可能性があります。</translation>
+        </message>
+        <message>
+            <source>Something went wrong. Try again in a few minutes.</source>
+            <translation>問題が発生しました。数分後にもう一度お試しください。</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>

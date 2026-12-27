@@ -1690,6 +1690,14 @@ Keep everything you do.</source>
             <source>This app isn't where the file says any more. Download a new copy of the file.</source>
             <translation>கோப்பு குறிப்பிடும் இடத்தில் இந்தச் செயலி இப்போது இல்லை. கோப்பின் புதிய நகலைப் பதிவிறக்கவும்.</translation>
         </message>
+        <message>
+            <source>The place this app comes from doesn't have it any more. It may have been moved or renamed.</source>
+            <translation>இந்தச் செயலி வரும் இடத்தில் இது இப்போது இல்லை. இது நகர்த்தப்பட்டிருக்கலாம் அல்லது பெயர் மாற்றப்பட்டிருக்கலாம்.</translation>
+        </message>
+        <message>
+            <source>Something went wrong. Try again in a few minutes.</source>
+            <translation>ஏதோ தவறு நடந்தது. சில நிமிடங்களில் மீண்டும் முயலவும்.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>

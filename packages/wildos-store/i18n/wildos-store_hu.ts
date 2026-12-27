@@ -1690,6 +1690,14 @@ Tartsa meg mindent, amit csinál.</translation>
             <source>This app isn't where the file says any more. Download a new copy of the file.</source>
             <translation>Ez az alkalmazás már nincs ott, ahová a fájl mutat. Töltse le a fájl új példányát.</translation>
         </message>
+        <message>
+            <source>The place this app comes from doesn't have it any more. It may have been moved or renamed.</source>
+            <translation>Ez az alkalmazás már nem érhető el ott, ahonnan származik. Lehet, hogy áthelyezték vagy átnevezték.</translation>
+        </message>
+        <message>
+            <source>Something went wrong. Try again in a few minutes.</source>
+            <translation>Hiba történt. Próbálja újra néhány perc múlva.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>

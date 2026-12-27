@@ -1690,6 +1690,14 @@ Giữ nguyên mọi thứ bạn làm.</translation>
             <source>This app isn't where the file says any more. Download a new copy of the file.</source>
             <translation>Ứng dụng này không còn ở nơi tệp trỏ tới. Hãy tải xuống bản sao mới của tệp.</translation>
         </message>
+        <message>
+            <source>The place this app comes from doesn't have it any more. It may have been moved or renamed.</source>
+            <translation>Nơi cung cấp ứng dụng này không còn ứng dụng nữa. Có thể nó đã được chuyển đi hoặc đổi tên.</translation>
+        </message>
+        <message>
+            <source>Something went wrong. Try again in a few minutes.</source>
+            <translation>Đã xảy ra sự cố. Hãy thử lại sau vài phút.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>

@@ -1690,6 +1690,14 @@ Panatilihin ang lahat ng ginagawa mo.</translation>
             <source>This app isn't where the file says any more. Download a new copy of the file.</source>
             <translation>Wala na ang app na ito sa lugar na itinuturo ng file. Mag-download ng bagong kopya ng file.</translation>
         </message>
+        <message>
+            <source>The place this app comes from doesn't have it any more. It may have been moved or renamed.</source>
+            <translation>Wala na ang app na ito sa pinanggalingan nito. Maaaring inilipat o pinalitan ang pangalan nito.</translation>
+        </message>
+        <message>
+            <source>Something went wrong. Try again in a few minutes.</source>
+            <translation>May nagkamali. Subukan ulit pagkalipas ng ilang minuto.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>

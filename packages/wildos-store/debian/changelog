@@ -1,3 +1,14 @@
+wildos-store (0.1.67) trixie; urgency=medium
+
+  * When an app from a source other than Flathub can't be installed or
+    updated, the message no longer blames Flathub, and says so when the app
+    has been moved or renamed there (#605).
+  * An app that no source lists any more can be installed again from where
+    it came from, straight after uninstalling it (#605).
+  * Long messages beside Get wrap instead of being cut off.
+
+ -- Wild OS Developers <dev@wildos.io>  Sun, 27 Dec 2026 03:50:00 +0000
+
 wildos-store (0.1.66) trixie; urgency=medium
 
   * Installing from an old .flatpakref file whose app has been renamed or

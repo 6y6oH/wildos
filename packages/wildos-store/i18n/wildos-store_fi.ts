@@ -1690,6 +1690,14 @@ Säilytä kaikki, mitä teet.</translation>
             <source>This app isn't where the file says any more. Download a new copy of the file.</source>
             <translation>Tämä sovellus ei ole enää siellä, minne tiedosto viittaa. Lataa tiedostosta uusi kopio.</translation>
         </message>
+        <message>
+            <source>The place this app comes from doesn't have it any more. It may have been moved or renamed.</source>
+            <translation>Tätä sovellusta ei ole enää siellä, mistä se tulee. Se on ehkä siirretty tai nimetty uudelleen.</translation>
+        </message>
+        <message>
+            <source>Something went wrong. Try again in a few minutes.</source>
+            <translation>Jokin meni pieleen. Yritä uudelleen muutaman minuutin kuluttua.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>

@@ -136,6 +136,10 @@ struct AppState {
     // and the one the permissions and sizes in hand came from.
     QString chosenRemote;
     QString detailsRemote;
+    // Where a removed app was from and its ref there. One that no source
+    // lists any more would otherwise be looked for on Flathub.
+    QString removedRemote;
+    QString removedRef;
     qint64 downloadSize = -1;
     QString candidateVersion;
     QString flatpakMetadata;

@@ -1690,6 +1690,14 @@ Keep everything you do.</source>
             <source>This app isn't where the file says any more. Download a new copy of the file.</source>
             <translation>फाइलमध्ये दिलेल्या ठिकाणी हे अ‍ॅप आता नाही. फाइलची नवीन प्रत डाउनलोड करा.</translation>
         </message>
+        <message>
+            <source>The place this app comes from doesn't have it any more. It may have been moved or renamed.</source>
+            <translation>हे अ‍ॅप जिथून येते तिथे ते आता नाही. ते हलवले गेले असेल किंवा त्याचे नाव बदलले असेल.</translation>
+        </message>
+        <message>
+            <source>Something went wrong. Try again in a few minutes.</source>
+            <translation>काहीतरी चुकले. काही मिनिटांनी पुन्हा प्रयत्न करा.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>

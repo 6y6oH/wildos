@@ -1690,6 +1690,14 @@ Keep everything you do.</source>
             <source>This app isn't where the file says any more. Download a new copy of the file.</source>
             <translation>Αυτή η εφαρμογή δεν βρίσκεται πια εκεί που δείχνει το αρχείο. Κατεβάστε ένα νέο αντίγραφο του αρχείου.</translation>
         </message>
+        <message>
+            <source>The place this app comes from doesn't have it any more. It may have been moved or renamed.</source>
+            <translation>Η πηγή από την οποία προέρχεται αυτή η εφαρμογή δεν την έχει πια. Ίσως μετακινήθηκε ή μετονομάστηκε.</translation>
+        </message>
+        <message>
+            <source>Something went wrong. Try again in a few minutes.</source>
+            <translation>Κάτι πήγε στραβά. Δοκιμάστε ξανά σε μερικά λεπτά.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>

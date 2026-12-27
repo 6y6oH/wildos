@@ -1690,6 +1690,14 @@ Pasilaikykite viską, ką darote.</translation>
             <source>This app isn't where the file says any more. Download a new copy of the file.</source>
             <translation>Šios programos nebėra ten, kur nurodo failas. Atsisiųskite naują failo kopiją.</translation>
         </message>
+        <message>
+            <source>The place this app comes from doesn't have it any more. It may have been moved or renamed.</source>
+            <translation>Vietoje, iš kurios ši programa gaunama, jos nebėra. Galbūt ji perkelta arba pervadinta.</translation>
+        </message>
+        <message>
+            <source>Something went wrong. Try again in a few minutes.</source>
+            <translation>Kažkas nepavyko. Bandykite dar kartą po kelių minučių.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>

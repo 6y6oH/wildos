@@ -245,6 +245,8 @@ PageFlick {
                     }
                     size: 12.5
                     color: page.app && page.app.error.length > 0 ? Metrics.danger : Metrics.inkTertiary
+                    wrapMode: Text.Wrap
+                    maximumLineCount: 3
                 }
 
                 UI.IconButton {

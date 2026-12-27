@@ -1690,6 +1690,14 @@ Conserva tot el que fas.</translation>
             <source>This app isn't where the file says any more. Download a new copy of the file.</source>
             <translation>Aquesta aplicació ja no és on indica el fitxer. Baixeu una còpia nova del fitxer.</translation>
         </message>
+        <message>
+            <source>The place this app comes from doesn't have it any more. It may have been moved or renamed.</source>
+            <translation>El lloc d'on ve aquesta aplicació ja no la té. Potser s'ha mogut o ha canviat de nom.</translation>
+        </message>
+        <message>
+            <source>Something went wrong. Try again in a few minutes.</source>
+            <translation>Alguna cosa ha anat malament. Torna-ho a provar d'aquí a uns minuts.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>

@@ -1404,6 +1404,10 @@ QString Catalog::flatRemote(const QString &key) const
     if (r->flatRemotes.isEmpty() && r->curated && !r->curated->source.isEmpty()) {
         return ownSource(*r->curated);
     }
+    const QString before = m_states.value(key).removedRemote;
+    if (r->flatRemotes.isEmpty() && !before.isEmpty()) {
+        return before;
+    }
     return r->flatRemotes.value(0, QString::fromLatin1(flathubRemote));
 }
 
@@ -1418,6 +1422,10 @@ QString Catalog::flatRef(const QString &key) const
         if (!installed.isEmpty()) {
             return installed;
         }
+    }
+    const QString before = m_states.value(key).removedRef;
+    if (r->flatRemotes.isEmpty() && !before.isEmpty()) {
+        return before;
     }
     const qsizetype at = r->flatRemotes.indexOf(flatRemote(key));
     return at >= 0 ? r->flatRefs.value(at, r->flatpakRef) : r->flatpakRef;
@@ -2390,7 +2398,11 @@ void Catalog::remove(const QString &key, const QStringList &copies)
     }
     const QStringList present = installedCopies(key);
     if (copies.contains(QLatin1String("flatpak")) && present.contains(QLatin1String("flatpak"))) {
-        enqueue(JobKind::Remove, QStringLiteral("flatpak"), {key}, {flatRef(key)});
+        const QString ref = flatRef(key);
+        const QString remote = flatRemote(key);
+        enqueue(JobKind::Remove, QStringLiteral("flatpak"), {key}, {ref});
+        m_states[key].removedRemote = remote;
+        m_states[key].removedRef = ref;
     }
     if (copies.contains(QLatin1String("system")) && present.contains(QLatin1String("system"))) {
         enqueue(JobKind::Remove, QStringLiteral("flatpak-system"), {key}, {r->flatpakId});

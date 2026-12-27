@@ -1690,6 +1690,14 @@ Paturiet visu, ko darāt.</translation>
             <source>This app isn't where the file says any more. Download a new copy of the file.</source>
             <translation>Šīs lietotnes vairs nav tur, kur norāda fails. Lejupielādējiet jaunu faila kopiju.</translation>
         </message>
+        <message>
+            <source>The place this app comes from doesn't have it any more. It may have been moved or renamed.</source>
+            <translation>Vietā, no kuras nāk šī lietotne, tās vairs nav. Iespējams, tā ir pārvietota vai pārdēvēta.</translation>
+        </message>
+        <message>
+            <source>Something went wrong. Try again in a few minutes.</source>
+            <translation>Kaut kas nogāja greizi. Mēģiniet vēlreiz pēc dažām minūtēm.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>
