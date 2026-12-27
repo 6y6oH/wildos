@@ -223,7 +223,8 @@ PageFlick {
                                 color: Metrics.inkTertiary
                                 font.features: { "tnum": 1 }
                                 wrapMode: Text.Wrap
-                                elide: Text.ElideNone
+                                elide: Text.ElideRight
+                                maximumLineCount: 2
                             }
                         }
 
