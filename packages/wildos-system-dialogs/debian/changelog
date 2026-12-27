@@ -1,3 +1,11 @@
+wildos-system-dialogs (0.1.63) trixie; urgency=medium
+
+  * Unlocking the PC always calls off an automatic restart for updates, as
+    its notice says. It only did after the PC had been left alone for ten
+    minutes. Thanks to tonystorcke for watching it happen (#638).
+
+ -- Wild OS Developers <dev@wildos.io>  Sun, 27 Dec 2026 19:44:10 +0000
+
 wildos-system-dialogs (0.1.62) trixie; urgency=medium
 
   * New Finishing your setup card in the bottom right corner, showing

@@ -444,18 +444,7 @@ void Prompts::watch()
     connect(idle, &KIdleTime::resumingFromIdle, this, [this] {
         m_idle = false;
         m_heldBy.clear();
-        if (m_autoCountdown && m_countdownTimer.isActive()) {
-            // Someone is back: no restart under their hands. The usual
-            // question takes the countdown's place.
-            m_countdownTimer.stop();
-            m_countdown = 0;
-            m_autoCountdown = false;
-            Q_EMIT countdownChanged();
-            dropAutoRestart();
-            showRestart();
-            return;
-        }
-        dropAutoRestart();
+        backAtPc();
     });
     QDBusConnection::sessionBus().connect(notifications, notificationsPath, notifications, QStringLiteral("ActionInvoked"), this,
                                           SLOT(restartNoticeAction(uint, QString)));
@@ -1130,6 +1119,9 @@ void Prompts::screenLocked(bool locked)
         m_lockLine.stop();
         m_heldBy.clear();
         LockUpdates::write({});
+        // KIdleTime only speaks up after a long spell away, and a PC locked
+        // a few minutes ago can have a restart planned already (#638).
+        backAtPc();
         return;
     }
     LockUpdates::check();
@@ -1158,6 +1150,23 @@ void Prompts::tellLockScreen()
             && (!m_autoHeldUntil.isValid() || now >= m_autoHeldUntil) && !busy(true) && aloneOnPc();
     }
     LockUpdates::write(LockUpdates::line(state));
+}
+
+// Someone is back: no restart under their hands. Where the countdown was
+// running, the usual question takes its place.
+void Prompts::backAtPc()
+{
+    const bool counting = m_autoCountdown && m_countdownTimer.isActive();
+    if (counting) {
+        m_countdownTimer.stop();
+        m_countdown = 0;
+        m_autoCountdown = false;
+        Q_EMIT countdownChanged();
+    }
+    dropAutoRestart();
+    if (counting) {
+        showRestart();
+    }
 }
 
 void Prompts::dropAutoRestart()

@@ -178,6 +178,7 @@ private:
     void setScheduled(const QDateTime &when);
     bool restartPending() const;
     bool checkAutoRestart(const QDateTime &now);
+    void backAtPc();
     void dropAutoRestart();
     void tellLockScreen();
     void startCountdown(bool automatic);
