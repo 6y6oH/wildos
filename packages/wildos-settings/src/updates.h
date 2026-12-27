@@ -176,6 +176,7 @@ private:
     void waitForClock(qint64 behind);
     void readInstalledBuild();
     bool readNotes(const QByteArray &json);
+    void wantNotes();
     void startOwnCheck();
     void finishOwnCheck(const QStringList &reasons = {}, const QString &details = {});
     void applyShared();
@@ -259,5 +260,8 @@ private:
     int m_installedBuild = 0;
     int m_pendingBuild = 0;
     QVariantList m_notes;
+    // The waiting build the notes were last fetched for, and how often.
+    int m_notesFor = 0;
+    int m_notesTries = 0;
     QNetworkAccessManager *m_network = nullptr;
 };

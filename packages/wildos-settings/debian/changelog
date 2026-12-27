@@ -1,3 +1,10 @@
+wildos-settings (0.1.342) trixie; urgency=medium
+
+  * Updates lists what a new build changes when the build was found in the
+    background while Settings was open. It only gave its number (D579).
+
+ -- Wild OS Developers <dev@wildos.io>  Sun, 27 Dec 2026 04:10:00 +0000
+
 wildos-settings (0.1.341) trixie; urgency=medium
 
   * Bluetooth headphones that reconnect by themselves show as

@@ -243,9 +243,9 @@ PageScroll {
     // every build since the one installed, or just the waiting one when the
     // installed build is not known. Empty when the notes could not be
     // fetched, and the page reads as it did before there were notes.
-    readonly property var pendingNotes: Updates.notes, Updates.pendingBuild > 0
+    readonly property var pendingNotes: Updates.notes.length > 0 && Updates.pendingBuild > 0
         ? Updates.notesBetween(Updates.installedBuild > 0 ? Updates.installedBuild : Updates.pendingBuild - 1, Updates.pendingBuild) : []
-    readonly property string pendingSummary: Updates.notes, Updates.pendingBuild > 0
+    readonly property string pendingSummary: Updates.notes.length > 0 && Updates.pendingBuild > 0
         ? Updates.summary(Updates.installedBuild > 0 ? Updates.installedBuild : Updates.pendingBuild - 1, Updates.pendingBuild) : ""
     readonly property int newestRelease: Updates.history.findIndex(e => e.kind === "update" && e.succeeded && e.packages.some(n => n.startsWith("wildos")))
 

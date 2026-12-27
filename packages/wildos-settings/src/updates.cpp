@@ -1191,6 +1191,7 @@ void Updates::readUpdates(bool quiet)
                 m_pendingBuild = std::max(m_pendingBuild, OsBuild::ofVersion(map.value(QStringLiteral("version")).toString()));
             }
         }
+        wantNotes();
         Q_EMIT updatesChanged();
         if (quiet) {
             if (count() == 0 && m_state == QLatin1String("error")) {
@@ -1905,6 +1906,40 @@ void Updates::fetchNotes()
             }
         }
     });
+}
+
+// A build found by the taskbar's Updates icon or in the background while
+// Settings is open has no notes here yet. The update site can also hand out
+// the notes from before it for ten minutes, so this asks a few times.
+void Updates::wantNotes()
+{
+    if (m_pendingBuild <= m_installedBuild) {
+        return;
+    }
+    const bool known = std::any_of(m_notes.cbegin(), m_notes.cend(), [this](const QVariant &build) {
+        return build.toMap().value(QStringLiteral("build")).toInt() == m_pendingBuild;
+    });
+    if (known) {
+        return;
+    }
+    if (m_notesFor == m_pendingBuild && m_notesTries > 0) {
+        return;
+    }
+    m_notesFor = m_pendingBuild;
+    m_notesTries = 1;
+    fetchNotes();
+    auto *again = new QTimer(this);
+    again->setInterval(120000);
+    connect(again, &QTimer::timeout, this, [this, again, build = m_pendingBuild] {
+        const bool here = !notesBetween(build - 1, build).isEmpty();
+        if (here || build != m_pendingBuild || ++m_notesTries > 7) {
+            again->deleteLater();
+            again->stop();
+            return;
+        }
+        fetchNotes();
+    });
+    again->start();
 }
 
 bool Updates::readNotes(const QByteArray &json)
