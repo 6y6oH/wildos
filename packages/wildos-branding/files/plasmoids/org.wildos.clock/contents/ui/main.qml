@@ -118,6 +118,23 @@ PlasmoidItem {
             | (settings.lowPriorityHistory ? NotificationManager.Notifications.LowUrgency : 0)
     }
 
+    // Once its app has closed, a timed out notification's buttons do
+    // nothing, so they go.
+    Connections {
+        target: WildOS.NotificationSenders
+        function onGone(id: int): void {
+            for (let row = 0; row < historyModel.count; row++) {
+                const index = historyModel.index(row, 0);
+                if (historyModel.data(index, NotificationManager.Notifications.IdRole) === id) {
+                    if (historyModel.data(index, NotificationManager.Notifications.ExpiredRole)) {
+                        historyModel.expire(index);
+                    }
+                    return;
+                }
+            }
+        }
+    }
+
     // The right-click menu of a notification, in the list and on a pop-up.
     function notificationMenu(n: var): var {
         const desktopEntry = String(n?.desktopEntry || "");
@@ -202,7 +219,8 @@ PlasmoidItem {
     // has an action to run (it timed out, or the app that sent it has
     // closed since) opens its app instead, as Windows does.
     function invokeDefault(model: var, index: var, resident: bool): void {
-        if (model.data(index, NotificationManager.Notifications.HasDefaultActionRole)) {
+        if (model.data(index, NotificationManager.Notifications.HasDefaultActionRole)
+                && !WildOS.NotificationSenders.isGone(model.data(index, NotificationManager.Notifications.IdRole))) {
             model.invokeDefaultAction(index,
                 resident ? NotificationManager.Notifications.None : NotificationManager.Notifications.Close);
             return;

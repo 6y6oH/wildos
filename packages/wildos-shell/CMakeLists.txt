@@ -30,6 +30,7 @@ qt_add_qml_module(wildosshell
             src/dockedtrail.cpp src/dockedtrail.h src/pixelratio.cpp src/pixelratio.h
             src/arrangedwindows.cpp src/arrangedwindows.h
             src/existingfiles.cpp src/existingfiles.h
+            src/notificationsenders.cpp src/notificationsenders.h
 )
 target_include_directories(wildosshell PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
 target_link_libraries(wildosshell PRIVATE Qt6::Core Qt6::Gui Qt6::Qml Qt6::Quick Qt6::DBus KF6::ConfigCore KF6::ScreenDpms KF6::WindowSystem KF6::KIOGui KF6::KIOWidgets)

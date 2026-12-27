@@ -270,8 +270,12 @@ Item {
             // As on Windows, a swiped toast goes to the notification list
             // rather than being deleted, the same as when its time is up.
             function dismissToList(): void {
-                // Resident ones keep their buttons working from the list.
-                if (toast.model.resident) {
+                // Expiring one closes it for its app and takes its actions
+                // away, so one that has any is only marked as timed out and
+                // still opens the right thing from the list. Transient ones
+                // aren't kept there.
+                const actionable = toast.model.hasDefaultAction || toast.model.actionNames?.length > 0 || toast.model.hasReplyAction;
+                if (toast.model.resident || (actionable && !toast.model.transient && !WildOS.NotificationSenders.isGone(toast.notificationId))) {
                     toast.model.expired = true;
                 } else {
                     popups.expire(popups.index(toast.index, 0));
