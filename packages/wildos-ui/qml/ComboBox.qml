@@ -60,6 +60,27 @@ T.ComboBox {
     // above; the description keeps it readable to screen readers and Nora
     Accessible.description: displayText
 
+    // Letting go of Enter chooses from the open list and closes it. When the
+    // press went somewhere else (a search box above, which then opened the
+    // list), its release came here and the list was gone at once.
+    property bool enterPressedHere: false
+    Keys.onPressed: event => {
+        if (event.key === Qt.Key_Return || event.key === Qt.Key_Enter) {
+            enterPressedHere = true;
+        }
+        event.accepted = false;
+    }
+    Keys.onReleased: event => {
+        if (event.key !== Qt.Key_Return && event.key !== Qt.Key_Enter) {
+            event.accepted = false;
+            return;
+        }
+        event.accepted = !enterPressedHere;
+        if (!event.isAutoRepeat) {
+            enterPressedHere = false;
+        }
+    }
+
     FontMetrics {
         id: metrics
         font.family: Style.fontFamily
