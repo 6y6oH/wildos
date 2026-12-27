@@ -13,6 +13,15 @@ PageScroll {
 
     property bool showAll: false
     property string policyError
+    // Which of the choices below policyError is about.
+    property string policyAsked: ""
+
+    // The page reads the choices again after a refusal, so the reason stays
+    // until the next change is asked for.
+    function asking(what) {
+        policyError = "";
+        policyAsked = what;
+    }
     property date now: new Date()
     // The restart picked in the Wild OS restart prompt (wildos-dialogs), read
     // again each time the clock above ticks.
@@ -79,9 +88,6 @@ PageScroll {
             page.policyError = reason;
             autoToggle.checked = Qt.binding(() => page.policy.auto === true);
             installToggle.checked = Qt.binding(() => page.policy.autoInstall === true);
-        }
-        function onUpdatePolicyChanged() {
-            page.policyError = "";
         }
     }
 
@@ -360,7 +366,10 @@ PageScroll {
             enabled: page.scheduleAvailable
             text: qsTr("Resume updates")
             kind: "primary"
-            onClicked: System.setUpdateSchedule(["resume"])
+            onClicked: {
+                page.asking("");
+                System.setUpdateSchedule(["resume"]);
+            }
         }
 
         UI.Button {
@@ -539,13 +548,17 @@ PageScroll {
                     model: [1, 2, 3, 4, 5].map(n => ({ value: n, text: Format.count(n, qsTr("Pause for 1 week"), qsTr("Pause for %n weeks", "", n)) }))
                     readonly property int weeksLeft: page.paused ? Math.round((page.policy.pausedUntil - page.now) / (7 * 86400000)) : 1
                     currentIndex: Math.max(0, Math.min(4, weeksLeft - 1))
-                    onActivated: index => System.setUpdateSchedule(["pause", String(model[index].value)])
+                    onActivated: index => {
+                        page.asking("");
+                        System.setUpdateSchedule(["pause", String(model[index].value)]);
+                    }
                 }
             }
 
             UI.SettingRow {
                 title: qsTr("Install updates automatically")
-                description: page.policy.autoInstall === true ? qsTr("Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.") + page.lastInstallText()
+                description: page.policyAsked === "install" && page.policyError.length > 0 ? page.policyError
+                    : page.policy.autoInstall === true ? qsTr("Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.") + page.lastInstallText()
                     : qsTr("Wild OS finds updates and waits for you to install them.")
                 enabled: page.policy.available === true
                 status: page.policy.autoInstall === true ? qsTr("On") : qsTr("Off")
@@ -555,13 +568,16 @@ PageScroll {
                     anchors.verticalCenter: parent.verticalCenter
                     checked: page.policy.autoInstall === true
                     Accessible.name: qsTr("Install updates automatically")
-                    onToggled: System.setUpdatePolicy("install", checked ? "auto" : "manual")
+                    onToggled: {
+                        page.asking("install");
+                        System.setUpdatePolicy("install", checked ? "auto" : "manual");
+                    }
                 }
             }
 
             UI.SettingRow {
                 title: qsTr("Install security updates automatically")
-                description: page.policyError.length > 0 ? page.policyError
+                description: page.policyAsked !== "install" && page.policyError.length > 0 ? page.policyError
                     : page.policy.available === false ? qsTr("The automatic updates service is not installed on this computer.")
                     : qsTr("Small fixes install quietly in the background.")
                 enabled: page.policy.available === true
@@ -572,7 +588,10 @@ PageScroll {
                     anchors.verticalCenter: parent.verticalCenter
                     checked: page.policy.auto === true
                     Accessible.name: qsTr("Install security updates automatically")
-                    onToggled: System.setUpdatePolicy("auto", checked ? "on" : "off")
+                    onToggled: {
+                        page.asking("auto");
+                        System.setUpdatePolicy("auto", checked ? "on" : "off");
+                    }
                 }
             }
 
@@ -595,7 +614,10 @@ PageScroll {
                     ]
                     readonly property var choice: page.policy.restart || "ask"
                     currentIndex: model ? model.findIndex(o => o.value === choice) : -1
-                    onActivated: index => System.setUpdatePolicy("restart", model[index].value)
+                    onActivated: index => {
+                        page.asking("");
+                        System.setUpdatePolicy("restart", model[index].value);
+                    }
                 }
             }
 
@@ -630,6 +652,7 @@ PageScroll {
                         if (model[index].value === choice) {
                             return;
                         }
+                        page.asking("");
                         System.setUpdateSchedule(model[index].value !== "manual" ? ["active", model[index].value]
                             : ["active", String(page.activeStart), String(page.activeEnd)]);
                     }
@@ -654,6 +677,7 @@ PageScroll {
                     onActivated: index => {
                         const span = page.hourSpan(index, hoursRow.endHour);
                         const end = span === 0 || span > 18 ? (index + 9) % 24 : hoursRow.endHour;
+                        page.asking("");
                         System.setUpdateSchedule(["active", String(index), String(end)]);
                     }
                 }
@@ -671,7 +695,10 @@ PageScroll {
                     // Up to 18 hours after the start, as Windows allows.
                     model: hoursRow.hourChoices.filter(o => page.hourSpan(hoursRow.startHour, o.value) > 0 && page.hourSpan(hoursRow.startHour, o.value) <= 18)
                     currentIndex: model.findIndex(o => o.value === hoursRow.endHour)
-                    onActivated: index => System.setUpdateSchedule(["active", String(hoursRow.startHour), String(model[index].value)])
+                    onActivated: index => {
+                        page.asking("");
+                        System.setUpdateSchedule(["active", String(hoursRow.startHour), String(model[index].value)]);
+                    }
                 }
             }
 
@@ -691,7 +718,10 @@ PageScroll {
                     ]
                     readonly property var choice: page.policy.channel || "stable"
                     currentIndex: model ? model.findIndex(o => o.value === choice) : -1
-                    onActivated: index => System.setUpdatePolicy("channel", model[index].value)
+                    onActivated: index => {
+                        page.asking("");
+                        System.setUpdatePolicy("channel", model[index].value);
+                    }
                 }
             }
         }

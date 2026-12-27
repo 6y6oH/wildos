@@ -13,7 +13,7 @@
 #            1 when not
 #   install  install the driver. Exit 4 when it installed but this chip
 #            isn't one it supports (it is taken away again), 5 when it did
-#            not build, 6 when the download failed. With Secure Boot on, the
+#            not build or can't run on this processor, 6 when the download failed. With Secure Boot on, the
 #            module is signed with this PC's own key (the one dkms signs with) and the
 #            key queued for enrolment, as for NVIDIA's driver: the firmware
 #            asks for the code printed here at the next restart, and Wi-Fi
@@ -131,6 +131,15 @@ install)
             exit 0
         fi
         log "install: $driver still has no Wi-Fi, trying Broadcom's driver"
+    fi
+
+    # Broadcom's closed part has none of the marks Intel's IBT (11th
+    # generation processors and newer) looks for, so wl crashes the moment it
+    # loads there, and a crashed kernel driver restarts the PC. The flag is
+    # gone from cpuinfo when IBT is off (#617).
+    if grep -qw ibt /proc/cpuinfo; then
+        log "install: this processor has IBT on, which Broadcom's driver can't run with, so it was not installed"
+        exit 5
     fi
 
     step "Downloading Broadcom's driver"

@@ -1,3 +1,16 @@
+wildos-settings (0.1.348) trixie; urgency=medium
+
+  * When "Install updates automatically" can't be changed, such as when the
+    password isn't given, the reason shows under that switch and stays there. It was
+    wiped before anyone could read it.
+  * Installing Broadcom's Wi-Fi driver no longer crashes and restarts PCs
+    with an Intel processor from the 11th generation on, which the driver
+    can't run on. Settings says it can't be set up instead (#617).
+  * What a Wi-Fi, Xbox Wireless Adapter or camera driver install is doing
+    shows in your language.
+
+ -- Wild OS Developers <dev@wildos.io>  Sun, 27 Dec 2026 14:10:00 +0000
+
 wildos-settings (0.1.347) trixie; urgency=medium
 
   * Devices offers Install the driver for Broadcom Wi-Fi that needs

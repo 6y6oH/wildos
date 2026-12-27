@@ -1,5 +1,7 @@
 #include "xboxadapter.h"
 
+#include "driverstep.h"
+
 #include <QDBusConnection>
 #include <QDBusMessage>
 #include <QDBusPendingCall>
@@ -101,7 +103,7 @@ void XboxAdapter::run(const QString &what)
         while (m_process->canReadLine()) {
             const QString line = QString::fromUtf8(m_process->readLine()).trimmed();
             if (line.startsWith(QLatin1String("step "))) {
-                m_step = line.mid(5);
+                m_step = driverStep(line.mid(5));
             }
             Q_EMIT changed();
         }
