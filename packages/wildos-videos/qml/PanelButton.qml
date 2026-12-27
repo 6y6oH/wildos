@@ -29,7 +29,7 @@ T.Button {
             enabled: control.hovered
             ColorAnimation { duration: UI.Style.hoverDuration }
         }
-        color: control.down ? UI.Style.surfacePressed : control.hovered && control.enabled ? VideosStyle.rowHover : "transparent"
+        color: control.down ? UI.Style.surfacePressed : control.hovered && control.enabled ? VideosStyle.rowHover : Qt.alpha(VideosStyle.rowHover, 0)
 
         UI.FocusRing {
             visible: control.visualFocus

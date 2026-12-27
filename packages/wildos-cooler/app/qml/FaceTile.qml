@@ -37,7 +37,7 @@ T.AbstractButton {
             enabled: tile.hovered
             ColorAnimation { duration: UI.Style.hoverDuration }
         }
-        color: tile.current ? UI.Style.surfaceSelected : tile.down ? UI.Style.surfacePressed : tile.hovered ? UI.Style.surfaceControl : "transparent"
+        color: tile.current ? UI.Style.surfaceSelected : tile.down ? UI.Style.surfacePressed : tile.hovered ? UI.Style.surfaceControl : Qt.alpha(UI.Style.surfaceControl, 0)
         border.width: tile.current ? 2 : 0
         border.color: UI.Style.accent
 

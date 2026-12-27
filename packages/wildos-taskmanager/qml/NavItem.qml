@@ -30,7 +30,7 @@ T.AbstractButton {
             enabled: item.hovered
             ColorAnimation { duration: UI.Style.hoverDuration }
         }
-        color: item.down ? UI.Style.surfacePressed : item.current ? UI.Style.surfaceHover : item.hovered ? UI.Style.surfaceControl : "transparent"
+        color: item.down ? UI.Style.surfaceControlPressed : item.current ? UI.Style.surfaceHover : item.hovered ? UI.Style.surfaceControl : Qt.alpha(UI.Style.surfaceControl, 0)
 
         UI.FocusRing {
             visible: item.visualFocus

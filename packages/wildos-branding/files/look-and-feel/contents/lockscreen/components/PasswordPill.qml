@@ -149,7 +149,7 @@ FocusScope {
 
         background: Rectangle {
             radius: height / 2
-            color: reveal.down ? UI.Style.glassOnWallpaperPressed : reveal.hovered ? UI.Style.glassOnWallpaperHover : "transparent"
+            color: reveal.down ? UI.Style.glassOnWallpaperPressed : reveal.hovered ? UI.Style.glassOnWallpaperHover : Qt.alpha(UI.Style.glassOnWallpaperHover, 0)
             Behavior on color { ColorAnimation { duration: UI.Style.quickDuration } }
         }
 

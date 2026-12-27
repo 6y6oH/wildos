@@ -53,7 +53,7 @@ Item {
         radius: 10
         color: tile.selected || tile.dragHover ? UI.Style.fillSelected(0.28, 0.28)
             : hover.containsMouse ? UI.Style.fillSubtle(0.14, 0.14)
-            : "transparent"
+            : Qt.alpha(UI.Style.fillSubtle(0.14, 0.14), 0)
         border.width: 1
         border.color: tile.selected || tile.dragHover ? Qt.rgba(tile.accentText.r, tile.accentText.g, tile.accentText.b, 0.55)
             : hover.containsMouse || (tile.current && tile.view.keyboardUsed) ? Qt.rgba(tile.accentText.r, tile.accentText.g, tile.accentText.b, 0.30)

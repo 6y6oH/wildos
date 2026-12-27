@@ -1,3 +1,11 @@
+wildos-branding (0.1.312) trixie; urgency=medium
+
+  * The Orchard theme uses white text on its blue (#609).
+  * Hovers on the top bar, Quick Settings and the password box fade in
+    without passing through grey (#609).
+
+ -- Wild OS Developers <dev@wildos.io>  Sun, 27 Dec 2026 08:40:00 +0000
+
 wildos-branding (0.1.311) trixie; urgency=medium
 
   * Older apps built on GTK 2, such as Lazarus, use the Wild OS look in

@@ -46,7 +46,7 @@ T.AbstractButton {
                 enabled: row.hovered
                 ColorAnimation { duration: UI.Style.hoverDuration }
             }
-            color: row.down ? Metrics.pill : row.hovered ? Metrics.rowHover : "transparent"
+            color: row.down ? Metrics.pill : row.hovered ? Metrics.rowHover : Qt.alpha(Metrics.rowHover, 0)
 
             UI.FocusRing {
                 visible: row.visualFocus

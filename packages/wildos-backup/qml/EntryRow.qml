@@ -29,7 +29,7 @@ Rectangle {
         enabled: over.hovered
         ColorAnimation { duration: UI.Style.hoverDuration }
     }
-    color: picked ? BackupStyle.rowSelected : over.hovered ? BackupStyle.rowHover : "transparent"
+    color: picked ? BackupStyle.rowSelected : over.hovered ? BackupStyle.rowHover : Qt.alpha(BackupStyle.rowHover, 0)
     Accessible.role: Accessible.ListItem
     Accessible.name: entry.name
     Accessible.selected: picked

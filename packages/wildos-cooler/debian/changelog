@@ -1,3 +1,9 @@
+wildos-cooler (0.1.26) trixie; urgency=medium
+
+  * Hovers fade in without passing through grey (#609).
+
+ -- Wild OS Developers <dev@wildos.io>  Sun, 27 Dec 2026 08:40:00 +0000
+
 wildos-cooler (0.1.25) trixie; urgency=medium
 
   * The graphics card shrinks each frame for the cooler's screen, so drawing

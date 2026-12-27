@@ -1,3 +1,10 @@
+wildos-taskmanager (0.1.21) trixie; urgency=medium
+
+  * The page list no longer flashes grey as the pointer moves over it or
+    a page is clicked in light mode (#609).
+
+ -- Wild OS Developers <dev@wildos.io>  Sun, 27 Dec 2026 08:40:00 +0000
+
 wildos-taskmanager (0.1.20) trixie; urgency=medium
 
   * A PC with more than one graphics card shows each one on the Performance

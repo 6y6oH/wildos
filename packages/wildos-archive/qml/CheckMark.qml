@@ -30,7 +30,7 @@ T.CheckBox {
             enabled: control.lit
             ColorAnimation { duration: UI.Style.hoverDuration }
         }
-        color: control.checked ? (control.lit ? UI.Style.accentHover : UI.Style.accent) : control.lit ? ArchiveStyle.rowHover : "transparent"
+        color: control.checked ? (control.lit ? UI.Style.accentHover : UI.Style.accent) : control.lit ? ArchiveStyle.rowHover : Qt.alpha(ArchiveStyle.rowHover, 0)
         border.width: control.checked ? 0 : 1.5
         border.color: ArchiveStyle.checkEdge
 

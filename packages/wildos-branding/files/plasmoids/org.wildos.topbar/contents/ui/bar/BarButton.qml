@@ -57,7 +57,7 @@ Item {
         anchors.fill: parent
         radius: 6
         color: button.pressed || button.open ? Qt.alpha(barInk, 0.13)
-            : button.hovered ? Qt.alpha(barInk, 0.09) : "transparent"
+            : button.hovered ? Qt.alpha(barInk, 0.09) : Qt.alpha(barInk, 0)
         Behavior on color {
             enabled: button.hovered
             ColorAnimation { duration: UI.Style.hoverDuration }

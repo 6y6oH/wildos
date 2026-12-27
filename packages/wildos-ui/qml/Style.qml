@@ -232,9 +232,10 @@ QtObject {
     }
     readonly property bool glacier: Qt.colorEqual(systemAccent, "#8fb4ff")
     // A theme's own accent in its own mode is used as the theme gives it,
-    // with the text colours the theme was checked with (WCAG AA).
+    // with the text colours the theme was checked with (WCAG AA). With white
+    // text it goes only as much deeper as that text needs (Orchard, #609).
     readonly property bool themeAccent: !contrast && Theme.themeAccent
-    readonly property color accent: contrast ? "#75e9fc" : themeAccent ? systemAccent : dark ? lift(systemAccent, 4.5) : glacier ? "#3563d8" : deepen(systemAccent, 0.676, 0.527, 4.5)
+    readonly property color accent: contrast ? "#75e9fc" : themeAccent ? (luminance(Theme.textOnAccent) > 0.5 ? deepen(systemAccent, 1, systemAccent.hslLightness, 4.5) : systemAccent) : dark ? lift(systemAccent, 4.5) : glacier ? "#3563d8" : deepen(systemAccent, 0.676, 0.527, 4.5)
     readonly property color textOnAccent: contrast ? "#000000" : themeAccent ? Theme.textOnAccent : dark ? "#0f1530" : "#ffffff"
     // A small fill on the accent (a checked radio's centre, an on switch's
     // knob) is a neutral dark, not the ink, so it never reads as navy.

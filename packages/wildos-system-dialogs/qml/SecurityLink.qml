@@ -29,7 +29,7 @@ T.AbstractButton {
         radius: 10
         color: control.down ? UI.Style.controlOnWallpaperPressed
              : control.hovered || control.activeFocus || control.previewHover ? UI.Style.controlOnWallpaperSelected
-             : "transparent"
+             : Qt.alpha(UI.Style.controlOnWallpaperSelected, 0)
         Behavior on color {
             ColorAnimation { duration: UI.Style.hoverDuration }
         }

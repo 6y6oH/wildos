@@ -47,7 +47,7 @@ T.AbstractButton {
                 enabled: row.hovered
                 ColorAnimation { duration: UI.Style.hoverDuration }
             }
-            color: row.down ? UI.Style.surfacePressed : row.current ? UI.Style.surfaceSelected : row.hovered ? UI.Style.surfaceControl : "transparent"
+            color: row.down ? UI.Style.surfacePressed : row.current ? UI.Style.surfaceSelected : row.hovered ? UI.Style.surfaceControl : Qt.alpha(UI.Style.surfaceControl, 0)
 
             Rectangle {
                 visible: row.current

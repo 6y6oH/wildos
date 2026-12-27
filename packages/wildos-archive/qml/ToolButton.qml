@@ -29,7 +29,7 @@ T.Button {
         radius: control.text.length > 0 ? 6 : UI.Style.radiusSm
         color: control.accent
             ? (control.down ? UI.Style.accentPressed : control.hovered && control.enabled ? UI.Style.accentHover : UI.Style.accent)
-            : control.down ? ArchiveStyle.rowPressed : control.hovered && control.enabled ? ArchiveStyle.rowHover : "transparent"
+            : control.down ? ArchiveStyle.rowPressed : control.hovered && control.enabled ? ArchiveStyle.rowHover : Qt.alpha(ArchiveStyle.rowHover, 0)
         Behavior on color {
             ColorAnimation { duration: UI.Style.hoverDuration }
         }

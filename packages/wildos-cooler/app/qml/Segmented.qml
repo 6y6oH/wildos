@@ -67,7 +67,7 @@ Rectangle {
                         enabled: option.hovered
                         ColorAnimation { duration: UI.Style.hoverDuration }
                     }
-                    color: option.current ? UI.Style.surfacePressed : option.down ? UI.Style.surfaceHover : option.hovered ? UI.Style.surfaceControl : "transparent"
+                    color: option.current ? UI.Style.surfacePressed : option.down ? UI.Style.surfaceHover : option.hovered ? UI.Style.surfaceControl : Qt.alpha(UI.Style.surfaceControl, 0)
                 }
 
                 contentItem: Words {
