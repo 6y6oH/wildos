@@ -25,6 +25,7 @@
 #include <QRegularExpression>
 #include <QStandardPaths>
 #include <QThreadPool>
+#include <QTimer>
 #include <QUrl>
 #include <QXmlStreamReader>
 
@@ -48,6 +49,7 @@ struct LocalInfo {
     // its icon.
     QString address;
     QString staleSource;
+    QByteArray signingKey;
     bool installed = false;
     // The file's version against the installed one: 1 newer, 0 the same,
     // -1 older.
@@ -496,11 +498,10 @@ bool isFlathub(const QUrl &url)
 }
 
 // The app's picture from the source the file names, when that source is set
-// up here and its list of apps has been fetched. The list keeps each one
-// by the app's ID, however the entry itself is written (#601).
-// stale names a source of this account's own that is set up but whose list
-// has no such picture, so the copy here may be an old one.
-QString flatpakIcon(const QString &id, const QString &address, QString *stale = nullptr)
+// up in this installation and its list of apps has been fetched. The list
+// keeps each one by the app's ID, however the entry itself is written (#601).
+// known names the source when it is there, with or without the picture.
+QString flatpakIconIn(FlatpakInstallation *installation, const QString &id, const QString &address, QString *known = nullptr)
 {
     if (id.isEmpty() || address.isEmpty() || id.contains(QLatin1Char('/'))) {
         return {};
@@ -512,37 +513,48 @@ QString flatpakIcon(const QString &id, const QString &address, QString *stale = 
         return url;
     };
     QString found;
+    GPtrArray *remotes = flatpak_installation_list_remotes(installation, nullptr, nullptr);
+    for (guint i = 0; remotes && i < remotes->len && found.isEmpty(); ++i) {
+        auto remote = static_cast<FlatpakRemote *>(g_ptr_array_index(remotes, i));
+        char *url = flatpak_remote_get_url(remote);
+        const bool same = plain(QString::fromUtf8(url)) == plain(address);
+        g_free(url);
+        if (!same) {
+            continue;
+        }
+        if (known) {
+            *known = QString::fromUtf8(flatpak_remote_get_name(remote));
+        }
+        GFile *dir = flatpak_remote_get_appstream_dir(remote, nullptr);
+        char *path = dir ? g_file_get_path(dir) : nullptr;
+        for (const char *size : {"128x128@2", "128x128", "64x64@2", "64x64"}) {
+            const QString icon = QStringLiteral("%1/icons/%2/%3.png").arg(QString::fromUtf8(path), QLatin1String(size), id);
+            if (path && QFileInfo::exists(icon)) {
+                found = QUrl::fromLocalFile(icon).toString();
+                break;
+            }
+        }
+        g_free(path);
+        g_clear_object(&dir);
+    }
+    if (remotes) {
+        g_ptr_array_unref(remotes);
+    }
+    return found;
+}
+
+// stale names a source of this account's own whose list has no picture of
+// the app, so the copy here may be an old one.
+QString flatpakIcon(const QString &id, const QString &address, QString *stale)
+{
+    QString found;
     FlatpakInstallation *installations[2] = {flatpak_installation_new_user(nullptr, nullptr), flatpak_installation_new_system(nullptr, nullptr)};
     for (FlatpakInstallation *installation : installations) {
         if (!installation) {
             continue;
         }
-        GPtrArray *remotes = found.isEmpty() ? flatpak_installation_list_remotes(installation, nullptr, nullptr) : nullptr;
-        for (guint i = 0; remotes && i < remotes->len && found.isEmpty(); ++i) {
-            auto remote = static_cast<FlatpakRemote *>(g_ptr_array_index(remotes, i));
-            char *url = flatpak_remote_get_url(remote);
-            const bool same = plain(QString::fromUtf8(url)) == plain(address);
-            g_free(url);
-            if (!same) {
-                continue;
-            }
-            GFile *dir = flatpak_remote_get_appstream_dir(remote, nullptr);
-            char *path = dir ? g_file_get_path(dir) : nullptr;
-            for (const char *size : {"128x128@2", "128x128", "64x64@2", "64x64"}) {
-                const QString icon = QStringLiteral("%1/icons/%2/%3.png").arg(QString::fromUtf8(path), QLatin1String(size), id);
-                if (path && QFileInfo::exists(icon)) {
-                    found = QUrl::fromLocalFile(icon).toString();
-                    break;
-                }
-            }
-            g_free(path);
-            g_clear_object(&dir);
-            if (stale && found.isEmpty() && installation == installations[0]) {
-                *stale = QString::fromUtf8(flatpak_remote_get_name(remote));
-            }
-        }
-        if (remotes) {
-            g_ptr_array_unref(remotes);
+        if (found.isEmpty()) {
+            found = flatpakIconIn(installation, id, address, installation == installations[0] ? stale : nullptr);
         }
         g_object_unref(installation);
     }
@@ -570,6 +582,7 @@ LocalInfo readFlatpakRef(const QString &path, bool checkInstalled = true)
     info.homepage = keyString(file, "Homepage");
     const QString branch = keyString(file, "Branch");
     const QString address = keyString(file, "Url");
+    const QByteArray signingKey = QByteArray::fromBase64(keyString(file, "GPGKey").toLatin1());
     const QUrl url(address);
     info.origin = url.host();
     if (isFlathub(url)) {
@@ -583,6 +596,7 @@ LocalInfo readFlatpakRef(const QString &path, bool checkInstalled = true)
     if (checkInstalled) {
         flatpakInstalled(info, branch);
         info.address = address;
+        info.signingKey = signingKey;
         info.icon = flatpakIcon(info.id, address, &info.staleSource);
     }
     return info;
@@ -1035,7 +1049,8 @@ void LocalPackage::adopt(const LocalInfo &info)
         m_state = info.compare > 0 ? QStringLiteral("update") : info.compare == 0 ? QStringLiteral("installed") : QStringLiteral("newer");
     }
     Q_EMIT changed();
-    if (info.icon.isEmpty() && !info.staleSource.isEmpty()) {
+    if (info.icon.isEmpty() && m_state == QLatin1String("get") && info.kind == QLatin1String("flatpakref")
+        && (!info.staleSource.isEmpty() || QUrl(info.address).scheme() == QLatin1String("https"))) {
         refreshIcon();
     }
     // Valve's Steam brings far more than its file says (its 32-bit half
@@ -1045,23 +1060,65 @@ void LocalPackage::adopt(const LocalInfo &info)
     }
 }
 
+// The app's picture from a source that isn't set up here: its list is
+// fetched into a folder that goes with the page, so no source is added
+// before the person chooses Get.
+QString visitedIcon(const QString &id, const QString &address, const QByteArray &signingKey, const QString &scratch, GCancellable *cancel)
+{
+    GFile *dir = g_file_new_for_path(QFile::encodeName(scratch + QStringLiteral("/source")).constData());
+    FlatpakInstallation *installation = flatpak_installation_new_for_path(dir, TRUE, cancel, nullptr);
+    g_object_unref(dir);
+    if (!installation) {
+        return {};
+    }
+    FlatpakRemote *remote = flatpak_remote_new("visited");
+    flatpak_remote_set_url(remote, address.toUtf8().constData());
+    flatpak_remote_set_gpg_verify(remote, !signingKey.isEmpty());
+    if (!signingKey.isEmpty()) {
+        GBytes *key = g_bytes_new(signingKey.constData(), signingKey.size());
+        flatpak_remote_set_gpg_key(remote, key);
+        g_bytes_unref(key);
+    }
+    QString found;
+    if (flatpak_installation_add_remote(installation, remote, FALSE, cancel, nullptr)
+        && flatpak_installation_update_appstream_sync(installation, "visited", nullptr, nullptr, cancel, nullptr)) {
+        found = flatpakIconIn(installation, id, address);
+    }
+    g_object_unref(remote);
+    g_object_unref(installation);
+    return found;
+}
+
 // An app renamed or added since the list was last fetched has no picture in
-// it. The source is one the person set up, so its list is fetched again.
+// it, and a source the PC has never seen has no list here at all.
 void LocalPackage::refreshIcon()
 {
     QPointer<LocalPackage> self(this);
-    QThreadPool::globalInstance()->start([self, generation = m_generation, id = m_info->id, address = m_info->address, source = m_info->staleSource] {
-        FlatpakInstallation *installation = flatpak_installation_new_user(nullptr, nullptr);
-        if (!installation) {
-            return;
+    std::shared_ptr<QTemporaryDir> keep = m_scratch;
+    // A slow or endless answer isn't worth holding a thread for.
+    GCancellable *cancel = g_cancellable_new();
+    QTimer::singleShot(30000, qApp, [cancel] {
+        g_cancellable_cancel(cancel);
+        g_object_unref(cancel);
+    });
+    g_object_ref(cancel);
+    QThreadPool::globalInstance()->start([self, keep, cancel, generation = m_generation, id = m_info->id, address = m_info->address,
+                                          source = m_info->staleSource, signingKey = m_info->signingKey] {
+        QString icon;
+        if (!source.isEmpty()) {
+            if (FlatpakInstallation *installation = flatpak_installation_new_user(nullptr, nullptr)) {
+                flatpak_installation_update_appstream_sync(installation, source.toUtf8().constData(), nullptr, nullptr, cancel, nullptr);
+                icon = flatpakIconIn(installation, id, address);
+                g_object_unref(installation);
+            }
+        } else if (keep && keep->isValid()) {
+            icon = visitedIcon(id, address, signingKey, keep->path(), cancel);
         }
-        flatpak_installation_update_appstream_sync(installation, source.toUtf8().constData(), nullptr, nullptr, nullptr, nullptr);
-        g_object_unref(installation);
-        const QString icon = flatpakIcon(id, address);
+        g_object_unref(cancel);
         if (icon.isEmpty()) {
             return;
         }
-        QMetaObject::invokeMethod(qApp, [self, generation, icon] {
+        QMetaObject::invokeMethod(qApp, [self, generation, icon, keep] {
             if (self && self->m_generation == generation && self->m_info) {
                 self->m_info->icon = icon;
                 Q_EMIT self->changed();
