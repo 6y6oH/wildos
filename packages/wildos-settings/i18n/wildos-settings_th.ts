@@ -20161,6 +20161,10 @@
             <source>Open the Run box</source>
             <translation>เปิดกล่องเรียกใช้</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>ค้นหา</translation>
+        </message>
     </context>
     <context>
         <name>ShortcutsPage</name>

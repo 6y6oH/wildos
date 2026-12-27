@@ -20161,6 +20161,10 @@
             <source>Open the Run box</source>
             <translation>Buka kotak Jalankan</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>Pencarian</translation>
+        </message>
     </context>
     <context>
         <name>ShortcutsPage</name>

@@ -20191,6 +20191,10 @@
             <source>Open the Run box</source>
             <translation>Atvērt izpildes lodziņu</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>Meklēt</translation>
+        </message>
     </context>
     <context>
         <name>ShortcutsPage</name>

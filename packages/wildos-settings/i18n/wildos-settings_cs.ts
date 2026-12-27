@@ -20191,6 +20191,10 @@
             <source>Open the Run box</source>
             <translation>Otevřít okno Spustit</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>Hledat</translation>
+        </message>
     </context>
     <context>
         <name>ShortcutsPage</name>

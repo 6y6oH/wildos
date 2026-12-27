@@ -13,6 +13,7 @@
 //   Win+Shift+Down undo that, or minimise
 //   Win+Ctrl+D     add a desktop and go to it
 //   Win+Ctrl+F4    close the desktop in use; its windows move to the next
+//   Win+S          search, the Start menu's search box ready to type in
 //   Win+X          the Start button's menu
 //   Win+A          quick settings
 //   Win+N          notifications and the calendar (Win+Alt+D too)
@@ -209,6 +210,7 @@ registerShortcut("Wild OS stretch", "Stretch the window to the full height of th
 registerShortcut("Wild OS unstretch", "Undo stretching the window, or minimise it", "Meta+Shift+Down", unstretch);
 registerShortcut("Wild OS new desktop", "Add a desktop and go to it", "Meta+Ctrl+D", addDesktop);
 registerShortcut("Wild OS close desktop", "Close the desktop in use", "Meta+Ctrl+F4", closeDesktop);
+registerShortcut("Wild OS search", "Open the Start menu's search box", "Meta+S", () => askShell("search"));
 registerShortcut("Wild OS start menu", "Open the Start button's menu", "Meta+X", () => askShell("startmenu"));
 registerShortcut("Wild OS quick settings", "Open quick settings", "Meta+A", () => askShell("quicksettings"));
 registerShortcut("Wild OS calendar", "Open the calendar and notifications", "Meta+Alt+D", () => askShell("calendar"));

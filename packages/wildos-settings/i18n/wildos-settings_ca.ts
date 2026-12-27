@@ -20176,6 +20176,10 @@
             <source>Open the Run box</source>
             <translation>Obre el quadre Executa</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>Cerca</translation>
+        </message>
     </context>
     <context>
         <name>ShortcutsPage</name>

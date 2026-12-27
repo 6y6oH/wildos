@@ -15,7 +15,8 @@ FocusScope {
     property alias text: field.text
     property alias input: field
     readonly property bool active: field.text.length > 0
-    // A click into the empty field asks for the caret, as in Windows.
+    // A click into the empty field asks for the caret, as in Windows, and
+    // so does a request for Search (Win+S or a Search button).
     property bool clicked: false
 
     signal accepted()
@@ -35,6 +36,11 @@ FocusScope {
     function clear(): void {
         field.clear();
         clicked = false;
+    }
+
+    function focusWithCaret(): void {
+        clicked = true;
+        field.forceActiveFocus();
     }
 
     Rectangle {

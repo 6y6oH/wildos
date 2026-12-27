@@ -20176,6 +20176,10 @@
             <source>Open the Run box</source>
             <translation>Άνοιγμα του πλαισίου Εκτέλεση</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>Αναζήτηση</translation>
+        </message>
     </context>
     <context>
         <name>ShortcutsPage</name>

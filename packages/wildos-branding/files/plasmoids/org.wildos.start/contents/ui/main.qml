@@ -20,6 +20,13 @@ PlasmoidItem {
     // Set before opening to start at All apps rather than the pinned apps.
     property bool openAtAllApps: false
 
+    // Set before opening when Search is asked for: Start opens with the caret
+    // in its search box.
+    property bool openAtSearch: false
+    // Emitted when a Search button or Win+S asks for the search box while
+    // Start is already open, so it takes the keyboard again.
+    signal searchRequested()
+
     // KWin's hot corners and touchpad gestures ask for the app list through
     // plasmashell. Each screen's taskbar may have a Start; only the one on
     // the screen they name answers.
@@ -337,6 +344,17 @@ PlasmoidItem {
 
     function close(): void {
         start.expanded = false;
+    }
+
+    // Win+S (KWin's org.wildos.windowkeys) and the Search buttons open
+    // Start's search box with the caret in it, ready to type in.
+    function openSearch(): void {
+        if (start.expanded) {
+            start.searchRequested();
+        } else {
+            start.openAtSearch = true;
+            start.expanded = true;
+        }
     }
 
     function appRow(desktopId: string): int {

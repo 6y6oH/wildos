@@ -20176,6 +20176,10 @@
             <source>Open the Run box</source>
             <translation>Buksan ang Run box</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>Maghanap</translation>
+        </message>
     </context>
     <context>
         <name>ShortcutsPage</name>

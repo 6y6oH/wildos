@@ -20161,6 +20161,10 @@
             <source>Open the Run box</source>
             <translation>開啟「執行」方塊</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>搜尋</translation>
+        </message>
     </context>
     <context>
         <name>ShortcutsPage</name>

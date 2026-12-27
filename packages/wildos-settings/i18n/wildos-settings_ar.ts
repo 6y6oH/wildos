@@ -20236,6 +20236,10 @@
             <source>Open the Run box</source>
             <translation>فتح مربع التشغيل</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>بحث</translation>
+        </message>
     </context>
     <context>
         <name>ShortcutsPage</name>

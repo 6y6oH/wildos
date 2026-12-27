@@ -20191,6 +20191,10 @@
             <source>Open the Run box</source>
             <translation>Deschide caseta Executare</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>Căutare</translation>
+        </message>
     </context>
     <context>
         <name>ShortcutsPage</name>

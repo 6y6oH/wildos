@@ -20206,6 +20206,10 @@
             <source>Open the Run box</source>
             <translation>Odpri okno Zaženi</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>Iskanje</translation>
+        </message>
     </context>
     <context>
         <name>ShortcutsPage</name>

@@ -20191,6 +20191,10 @@
             <source>Open the Run box</source>
             <translation>Открыть окно «Выполнить»</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>Поиск</translation>
+        </message>
     </context>
     <context>
         <name>ShortcutsPage</name>

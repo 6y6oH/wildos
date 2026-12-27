@@ -18,11 +18,12 @@
 //                                      auto-hiding taskbar slid out (true)
 //                                      or in (false)
 //   Open(QString what, QString screen) KWin's org.wildos.windowkeys: the
-//                                      Windows key shortcuts for the Start
-//                                      button's menu ("startmenu"), quick
-//                                      settings ("quicksettings") and the
-//                                      clock ("calendar"), on the screen of
-//                                      that name
+//                                      Windows key shortcuts for Search
+//                                      ("search"), the Start button's menu
+//                                      ("startmenu"), quick settings
+//                                      ("quicksettings") and the clock
+//                                      ("calendar"), on the screen of that
+//                                      name
 //
 // x and y are a point in global (logical) coordinates; only the taskbar on
 // the screen holding that point answers, so each screen's Start and clock do

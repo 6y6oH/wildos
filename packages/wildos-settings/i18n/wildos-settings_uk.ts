@@ -20191,6 +20191,10 @@
             <source>Open the Run box</source>
             <translation>Відкрити вікно «Виконати»</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>Пошук</translation>
+        </message>
     </context>
     <context>
         <name>ShortcutsPage</name>

@@ -20176,6 +20176,10 @@
             <source>Open the Run box</source>
             <translation>Ava käivitamise kast</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>Otsing</translation>
+        </message>
     </context>
     <context>
         <name>ShortcutsPage</name>

@@ -20191,6 +20191,10 @@
             <source>Open the Run box</source>
             <translation>Atidaryti vykdymo langą</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>Ieškoti</translation>
+        </message>
     </context>
     <context>
         <name>ShortcutsPage</name>

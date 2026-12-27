@@ -20176,6 +20176,10 @@
             <source>Open the Run box</source>
             <translation>రన్ బాక్స్‌ను తెరవండి</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>శోధన</translation>
+        </message>
     </context>
     <context>
         <name>ShortcutsPage</name>

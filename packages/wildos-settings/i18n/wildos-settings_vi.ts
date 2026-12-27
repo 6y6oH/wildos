@@ -20161,6 +20161,10 @@
             <source>Open the Run box</source>
             <translation>Mở hộp Chạy</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>Tìm kiếm</translation>
+        </message>
     </context>
     <context>
         <name>ShortcutsPage</name>

@@ -20161,6 +20161,10 @@
             <source>Open the Run box</source>
             <translation>「ファイル名を指定して実行」を開く</translation>
         </message>
+        <message>
+            <source>Search</source>
+            <translation>検索</translation>
+        </message>
     </context>
     <context>
         <name>ShortcutsPage</name>
