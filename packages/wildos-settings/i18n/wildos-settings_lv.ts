@@ -7836,6 +7836,14 @@
             <source>That folder can't be written to. Choose another one.</source>
             <translation>Šajā mapē nevar rakstīt. Izvēlieties citu.</translation>
         </message>
+        <message>
+            <source>No sleep, screen saver or lock %1.</source>
+            <translation>Nav miega, ekrānsaudzētāja vai bloķēšanas %1.</translation>
+        </message>
+        <message>
+            <source>Sleep and lock</source>
+            <translation>Miegs un bloķēšana</translation>
+        </message>
     </context>
     <context>
         <name>HistoryWords</name>
@@ -9518,6 +9526,142 @@
         <message>
             <source>%1 was turned off for work networks</source>
             <translation>%1 tika izslēgts darba tīkliem</translation>
+        </message>
+        <message>
+            <source>Nobody had used the PC for a while.</source>
+            <translation>Kādu laiku neviens nebija izmantojis datoru.</translation>
+        </message>
+        <message>
+            <source>The screen saver ended, and it is set to ask for the password.</source>
+            <translation>Ekrānsaudzētājs beidzās, un tas ir iestatīts prasīt paroli.</translation>
+        </message>
+        <message>
+            <source>The screen was locked, and the screen saver is set to show then.</source>
+            <translation>Ekrāns bija bloķēts, un ekrānsaudzētājs ir iestatīts tad parādīties.</translation>
+        </message>
+        <message>
+            <source>The PC was going to sleep.</source>
+            <translation>Dators pārslēdzās miega režīmā.</translation>
+        </message>
+        <message>
+            <source>The lid was closed.</source>
+            <translation>Vāks tika aizvērts.</translation>
+        </message>
+        <message>
+            <source>The power button was pressed.</source>
+            <translation>Tika nospiesta barošanas poga.</translation>
+        </message>
+        <message>
+            <source>The pointer was moved to a hot corner.</source>
+            <translation>Rādītājs tika pārvietots uz aktīvo stūri.</translation>
+        </message>
+        <message>
+            <source>Someone at the PC, or an app, asked for it.</source>
+            <translation>To lūdza kāds pie datora vai lietotne.</translation>
+        </message>
+        <message>
+            <source>System</source>
+            <translation>Sistēma</translation>
+        </message>
+        <message>
+            <source>Multitasking</source>
+            <translation>Vairākuzdevumu režīms</translation>
+        </message>
+        <message>
+            <source>Hot corners</source>
+            <translation>Aktīvie stūri</translation>
+        </message>
+        <message>
+            <source>To change this, open %1.</source>
+            <translation>Lai to mainītu, atveriet %1.</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Iestatījumi</translation>
+        </message>
+        <message>
+            <source>when nobody had used it for a while</source>
+            <translation>kad kādu laiku neviens to nebija izmantojis</translation>
+        </message>
+        <message>
+            <source>when %1 asked it to</source>
+            <translation>kad %1 to lūdza</translation>
+        </message>
+        <message>
+            <source>The lid had been opened.</source>
+            <translation>Pirms tam tika atvērts vāks.</translation>
+        </message>
+        <message>
+            <source>Power and battery</source>
+            <translation>Barošana un akumulators</translation>
+        </message>
+        <message>
+            <source>More power settings</source>
+            <translation>Papildu barošanas iestatījumi</translation>
+        </message>
+        <message>
+            <source>The screen saver came on</source>
+            <translation>Ieslēdzās ekrānsaudzētājs</translation>
+        </message>
+        <message>
+            <source>The screen saver came on at %1.</source>
+            <translation>Ekrānsaudzētājs ieslēdzās plkst. %1.</translation>
+        </message>
+        <message>
+            <source>It stopped %1.</source>
+            <translation>Tas apstājās %1.</translation>
+        </message>
+        <message>
+            <source>Showed the screen saver until someone came back.</source>
+            <translation>Rādīja ekrānsaudzētāju, līdz kāds atgriezās.</translation>
+        </message>
+        <message>
+            <source>Privacy and security</source>
+            <translation>Konfidencialitāte un drošība</translation>
+        </message>
+        <message>
+            <source>Screen lock</source>
+            <translation>Ekrāna bloķēšana</translation>
+        </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>Kad dators netiek lietots</translation>
+        </message>
+        <message>
+            <source>Personalisation</source>
+            <translation>Personalizēšana</translation>
+        </message>
+        <message>
+            <source>Screen saver</source>
+            <translation>Ekrānsaudzētājs</translation>
+        </message>
+        <message>
+            <source>It was unlocked %1.</source>
+            <translation>Tas tika atbloķēts %1.</translation>
+        </message>
+        <message>
+            <source>The screen was locked</source>
+            <translation>Ekrāns tika bloķēts</translation>
+        </message>
+        <message>
+            <source>The screen locked at %1.</source>
+            <translation>Ekrāns tika bloķēts plkst. %1.</translation>
+        </message>
+        <message>
+            <source>Kept everything open behind the lock screen.</source>
+            <translation>Paturēja visu atvērtu aiz bloķēšanas ekrāna.</translation>
+        </message>
+        <message>
+            <source>Lock the screen after</source>
+            <translation>Bloķēt ekrānu pēc</translation>
+        </message>
+        <message>
+            <source>Lock after waking from sleep</source>
+            <translation>Bloķēt pēc pamošanās no miega</translation>
+        </message>
+        <message>
+            <source>Ask for my password when I come back</source>
+            <translation>Prasīt manu paroli, kad atgriežos</translation>
         </message>
     </context>
     <context>
@@ -24107,6 +24251,14 @@
         <message>
             <source>Options for %1</source>
             <translation>%1 opcijas</translation>
+        </message>
+        <message>
+            <source>No hours are kept free of restarts. At any time of day, Wild OS can ask you to restart, or restart while no one is using the PC.</source>
+            <translation>Nav stundu, kas būtu brīvas no restartēšanas. Wild OS jebkurā diennakts laikā var lūgt restartēt vai restartēt, kamēr datoru neviens neizmanto.</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>Nekad</translation>
         </message>
     </context>
     <context>

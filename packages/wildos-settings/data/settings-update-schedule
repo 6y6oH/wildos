@@ -9,6 +9,7 @@
 #   resume             updates run again now
 #   active START END   active hours, whole hours 0 to 23, at most 18 apart
 #   active auto        active hours learned from when the PC is in use
+#   active never       no active hours: a restart may come at any time of day
 
 set -eu
 
@@ -22,7 +23,7 @@ paused=$(current PausedUntil)
 active=$(current ActiveHours)
 
 usage() {
-    echo "usage: settings-update-schedule pause 1..5 | resume | active START END | active auto" >&2
+    echo "usage: settings-update-schedule pause 1..5 | resume | active START END | active auto | active never" >&2
     exit 2
 }
 
@@ -37,8 +38,8 @@ case "${1:-}" in
         paused=""
         ;;
     active)
-        if [ "${2:-}" = "auto" ]; then
-            active=auto
+        if [ "${2:-}" = "auto" ] || [ "${2:-}" = "never" ]; then
+            active=$2
         else
             start=${2:-x}
             end=${3:-x}

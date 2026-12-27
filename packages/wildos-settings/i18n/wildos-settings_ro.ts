@@ -7836,6 +7836,14 @@
             <source>That folder can't be written to. Choose another one.</source>
             <translation>În acel folder nu se poate scrie. Alegeți altul.</translation>
         </message>
+        <message>
+            <source>No sleep, screen saver or lock %1.</source>
+            <translation>Niciun repaus, economizor de ecran sau blocare %1.</translation>
+        </message>
+        <message>
+            <source>Sleep and lock</source>
+            <translation>Repaus și blocare</translation>
+        </message>
     </context>
     <context>
         <name>HistoryWords</name>
@@ -9518,6 +9526,142 @@
         <message>
             <source>%1 was turned off for work networks</source>
             <translation>%1 a fost dezactivat pentru rețelele de serviciu</translation>
+        </message>
+        <message>
+            <source>Nobody had used the PC for a while.</source>
+            <translation>Nimeni nu folosise PC-ul de ceva timp.</translation>
+        </message>
+        <message>
+            <source>The screen saver ended, and it is set to ask for the password.</source>
+            <translation>Economizorul de ecran s-a încheiat și este setat să ceară parola.</translation>
+        </message>
+        <message>
+            <source>The screen was locked, and the screen saver is set to show then.</source>
+            <translation>Ecranul era blocat, iar economizorul de ecran este setat să apară atunci.</translation>
+        </message>
+        <message>
+            <source>The PC was going to sleep.</source>
+            <translation>PC-ul intra în repaus.</translation>
+        </message>
+        <message>
+            <source>The lid was closed.</source>
+            <translation>Capacul a fost închis.</translation>
+        </message>
+        <message>
+            <source>The power button was pressed.</source>
+            <translation>A fost apăsat butonul de pornire.</translation>
+        </message>
+        <message>
+            <source>The pointer was moved to a hot corner.</source>
+            <translation>Indicatorul a fost mutat într-un colț activ.</translation>
+        </message>
+        <message>
+            <source>Someone at the PC, or an app, asked for it.</source>
+            <translation>A cerut-o cineva la PC sau o aplicație.</translation>
+        </message>
+        <message>
+            <source>System</source>
+            <translation>Sistem</translation>
+        </message>
+        <message>
+            <source>Multitasking</source>
+            <translation>Multitasking</translation>
+        </message>
+        <message>
+            <source>Hot corners</source>
+            <translation>Colțuri active</translation>
+        </message>
+        <message>
+            <source>To change this, open %1.</source>
+            <translation>Pentru a schimba acest lucru, deschideți %1.</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Setări</translation>
+        </message>
+        <message>
+            <source>when nobody had used it for a while</source>
+            <translation>când nimeni nu îl folosise de ceva timp</translation>
+        </message>
+        <message>
+            <source>when %1 asked it to</source>
+            <translation>când %1 a cerut acest lucru</translation>
+        </message>
+        <message>
+            <source>The lid had been opened.</source>
+            <translation>Capacul fusese deschis.</translation>
+        </message>
+        <message>
+            <source>Power and battery</source>
+            <translation>Alimentare și baterie</translation>
+        </message>
+        <message>
+            <source>More power settings</source>
+            <translation>Mai multe setări de alimentare</translation>
+        </message>
+        <message>
+            <source>The screen saver came on</source>
+            <translation>A apărut economizorul de ecran</translation>
+        </message>
+        <message>
+            <source>The screen saver came on at %1.</source>
+            <translation>Economizorul de ecran a apărut la %1.</translation>
+        </message>
+        <message>
+            <source>It stopped %1.</source>
+            <translation>S-a oprit %1.</translation>
+        </message>
+        <message>
+            <source>Showed the screen saver until someone came back.</source>
+            <translation>A afișat economizorul de ecran până când s-a întors cineva.</translation>
+        </message>
+        <message>
+            <source>Privacy and security</source>
+            <translation>Confidențialitate și securitate</translation>
+        </message>
+        <message>
+            <source>Screen lock</source>
+            <translation>Blocare ecran</translation>
+        </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>Când PC-ul nu este folosit</translation>
+        </message>
+        <message>
+            <source>Personalisation</source>
+            <translation>Personalizare</translation>
+        </message>
+        <message>
+            <source>Screen saver</source>
+            <translation>Economizor de ecran</translation>
+        </message>
+        <message>
+            <source>It was unlocked %1.</source>
+            <translation>A fost deblocat %1.</translation>
+        </message>
+        <message>
+            <source>The screen was locked</source>
+            <translation>Ecranul a fost blocat</translation>
+        </message>
+        <message>
+            <source>The screen locked at %1.</source>
+            <translation>Ecranul s-a blocat la %1.</translation>
+        </message>
+        <message>
+            <source>Kept everything open behind the lock screen.</source>
+            <translation>A păstrat totul deschis în spatele ecranului de blocare.</translation>
+        </message>
+        <message>
+            <source>Lock the screen after</source>
+            <translation>Blocare ecran după</translation>
+        </message>
+        <message>
+            <source>Lock after waking from sleep</source>
+            <translation>Blocare după reactivarea din repaus</translation>
+        </message>
+        <message>
+            <source>Ask for my password when I come back</source>
+            <translation>Cere-mi parola când revin</translation>
         </message>
     </context>
     <context>
@@ -24107,6 +24251,14 @@
         <message>
             <source>Options for %1</source>
             <translation>Opțiuni pentru %1</translation>
+        </message>
+        <message>
+            <source>No hours are kept free of restarts. At any time of day, Wild OS can ask you to restart, or restart while no one is using the PC.</source>
+            <translation>Nicio oră nu este ferită de reporniri. La orice oră din zi, Wild OS vă poate cere să reporniți sau poate reporni cât timp nimeni nu folosește PC-ul.</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>Niciodată</translation>
         </message>
     </context>
     <context>

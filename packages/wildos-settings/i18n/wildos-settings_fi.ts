@@ -7832,6 +7832,14 @@
             <source>That folder can't be written to. Choose another one.</source>
             <translation>Tähän kansioon ei voi kirjoittaa. Valitse toinen.</translation>
         </message>
+        <message>
+            <source>No sleep, screen saver or lock %1.</source>
+            <translation>Ei lepotilaa, näytönsäästäjää tai lukitusta %1.</translation>
+        </message>
+        <message>
+            <source>Sleep and lock</source>
+            <translation>Lepotila ja lukitus</translation>
+        </message>
     </context>
     <context>
         <name>HistoryWords</name>
@@ -9510,6 +9518,142 @@
         <message>
             <source>%1 was turned off for work networks</source>
             <translation>%1 poistettiin käytöstä työverkoissa</translation>
+        </message>
+        <message>
+            <source>Nobody had used the PC for a while.</source>
+            <translation>Kukaan ei ollut käyttänyt tietokonetta hetkeen.</translation>
+        </message>
+        <message>
+            <source>The screen saver ended, and it is set to ask for the password.</source>
+            <translation>Näytönsäästäjä päättyi, ja se on asetettu kysymään salasanaa.</translation>
+        </message>
+        <message>
+            <source>The screen was locked, and the screen saver is set to show then.</source>
+            <translation>Näyttö oli lukittu, ja näytönsäästäjä on asetettu näkymään silloin.</translation>
+        </message>
+        <message>
+            <source>The PC was going to sleep.</source>
+            <translation>Tietokone oli siirtymässä lepotilaan.</translation>
+        </message>
+        <message>
+            <source>The lid was closed.</source>
+            <translation>Kansi suljettiin.</translation>
+        </message>
+        <message>
+            <source>The power button was pressed.</source>
+            <translation>Virtapainiketta painettiin.</translation>
+        </message>
+        <message>
+            <source>The pointer was moved to a hot corner.</source>
+            <translation>Osoitin siirrettiin aktiiviseen kulmaan.</translation>
+        </message>
+        <message>
+            <source>Someone at the PC, or an app, asked for it.</source>
+            <translation>Joku tietokoneen käyttäjä tai sovellus pyysi sitä.</translation>
+        </message>
+        <message>
+            <source>System</source>
+            <translation>Järjestelmä</translation>
+        </message>
+        <message>
+            <source>Multitasking</source>
+            <translation>Moniajo</translation>
+        </message>
+        <message>
+            <source>Hot corners</source>
+            <translation>Aktiiviset kulmat</translation>
+        </message>
+        <message>
+            <source>To change this, open %1.</source>
+            <translation>Voit muuttaa tätä avaamalla %1.</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Asetukset</translation>
+        </message>
+        <message>
+            <source>when nobody had used it for a while</source>
+            <translation>kun kukaan ei ollut käyttänyt sitä hetkeen</translation>
+        </message>
+        <message>
+            <source>when %1 asked it to</source>
+            <translation>kun %1 pyysi sitä</translation>
+        </message>
+        <message>
+            <source>The lid had been opened.</source>
+            <translation>Kansi oli avattu.</translation>
+        </message>
+        <message>
+            <source>Power and battery</source>
+            <translation>Virta ja akku</translation>
+        </message>
+        <message>
+            <source>More power settings</source>
+            <translation>Lisää virta-asetuksia</translation>
+        </message>
+        <message>
+            <source>The screen saver came on</source>
+            <translation>Näytönsäästäjä käynnistyi</translation>
+        </message>
+        <message>
+            <source>The screen saver came on at %1.</source>
+            <translation>Näytönsäästäjä käynnistyi klo %1.</translation>
+        </message>
+        <message>
+            <source>It stopped %1.</source>
+            <translation>Se päättyi %1.</translation>
+        </message>
+        <message>
+            <source>Showed the screen saver until someone came back.</source>
+            <translation>Näytti näytönsäästäjää, kunnes joku palasi.</translation>
+        </message>
+        <message>
+            <source>Privacy and security</source>
+            <translation>Tietosuoja ja suojaus</translation>
+        </message>
+        <message>
+            <source>Screen lock</source>
+            <translation>Näytön lukitus</translation>
+        </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>Kun tietokonetta ei käytetä</translation>
+        </message>
+        <message>
+            <source>Personalisation</source>
+            <translation>Mukauttaminen</translation>
+        </message>
+        <message>
+            <source>Screen saver</source>
+            <translation>Näytönsäästäjä</translation>
+        </message>
+        <message>
+            <source>It was unlocked %1.</source>
+            <translation>Lukitus avattiin %1.</translation>
+        </message>
+        <message>
+            <source>The screen was locked</source>
+            <translation>Näyttö lukittiin</translation>
+        </message>
+        <message>
+            <source>The screen locked at %1.</source>
+            <translation>Näyttö lukittui klo %1.</translation>
+        </message>
+        <message>
+            <source>Kept everything open behind the lock screen.</source>
+            <translation>Piti kaiken auki lukitusnäytön takana.</translation>
+        </message>
+        <message>
+            <source>Lock the screen after</source>
+            <translation>Lukitse näyttö, kun on kulunut</translation>
+        </message>
+        <message>
+            <source>Lock after waking from sleep</source>
+            <translation>Lukitse lepotilasta heräämisen jälkeen</translation>
+        </message>
+        <message>
+            <source>Ask for my password when I come back</source>
+            <translation>Kysy salasanaani, kun palaan</translation>
         </message>
     </context>
     <context>
@@ -24091,6 +24235,14 @@
         <message>
             <source>Options for %1</source>
             <translation>Asetukset: %1</translation>
+        </message>
+        <message>
+            <source>No hours are kept free of restarts. At any time of day, Wild OS can ask you to restart, or restart while no one is using the PC.</source>
+            <translation>Mikään tunti ei ole vapaa uudelleenkäynnistyksistä. Wild OS voi mihin aikaan päivästä tahansa pyytää käynnistämään uudelleen tai käynnistyä uudelleen, kun kukaan ei käytä tietokonetta.</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>Ei koskaan</translation>
         </message>
     </context>
     <context>

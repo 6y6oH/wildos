@@ -7832,6 +7832,14 @@
             <source>That folder can't be written to. Choose another one.</source>
             <translation>In die map kan niet worden geschreven. Kies een andere map.</translation>
         </message>
+        <message>
+            <source>No sleep, screen saver or lock %1.</source>
+            <translation>Geen slaapstand, schermbeveiliging of vergrendeling %1.</translation>
+        </message>
+        <message>
+            <source>Sleep and lock</source>
+            <translation>Slaapstand en vergrendeling</translation>
+        </message>
     </context>
     <context>
         <name>HistoryWords</name>
@@ -9510,6 +9518,142 @@
         <message>
             <source>%1 was turned off for work networks</source>
             <translation>%1 is uitgeschakeld voor werknetwerken</translation>
+        </message>
+        <message>
+            <source>Nobody had used the PC for a while.</source>
+            <translation>Niemand had de pc een tijdje gebruikt.</translation>
+        </message>
+        <message>
+            <source>The screen saver ended, and it is set to ask for the password.</source>
+            <translation>De schermbeveiliging is gestopt en is ingesteld om het wachtwoord te vragen.</translation>
+        </message>
+        <message>
+            <source>The screen was locked, and the screen saver is set to show then.</source>
+            <translation>Het scherm was vergrendeld en de schermbeveiliging is ingesteld om dan te verschijnen.</translation>
+        </message>
+        <message>
+            <source>The PC was going to sleep.</source>
+            <translation>De pc ging in de slaapstand.</translation>
+        </message>
+        <message>
+            <source>The lid was closed.</source>
+            <translation>Het deksel is gesloten.</translation>
+        </message>
+        <message>
+            <source>The power button was pressed.</source>
+            <translation>Er is op de aan/uit-knop gedrukt.</translation>
+        </message>
+        <message>
+            <source>The pointer was moved to a hot corner.</source>
+            <translation>De aanwijzer is naar een actieve hoek verplaatst.</translation>
+        </message>
+        <message>
+            <source>Someone at the PC, or an app, asked for it.</source>
+            <translation>Iemand aan de pc of een app vroeg erom.</translation>
+        </message>
+        <message>
+            <source>System</source>
+            <translation>Systeem</translation>
+        </message>
+        <message>
+            <source>Multitasking</source>
+            <translation>Multitasken</translation>
+        </message>
+        <message>
+            <source>Hot corners</source>
+            <translation>Actieve hoeken</translation>
+        </message>
+        <message>
+            <source>To change this, open %1.</source>
+            <translation>Open %1 om dit te wijzigen.</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Instellingen</translation>
+        </message>
+        <message>
+            <source>when nobody had used it for a while</source>
+            <translation>toen niemand hem een tijdje had gebruikt</translation>
+        </message>
+        <message>
+            <source>when %1 asked it to</source>
+            <translation>toen %1 erom vroeg</translation>
+        </message>
+        <message>
+            <source>The lid had been opened.</source>
+            <translation>Het deksel was geopend.</translation>
+        </message>
+        <message>
+            <source>Power and battery</source>
+            <translation>Energie en batterij</translation>
+        </message>
+        <message>
+            <source>More power settings</source>
+            <translation>Meer energie-instellingen</translation>
+        </message>
+        <message>
+            <source>The screen saver came on</source>
+            <translation>De schermbeveiliging ging aan</translation>
+        </message>
+        <message>
+            <source>The screen saver came on at %1.</source>
+            <translation>De schermbeveiliging ging aan om %1.</translation>
+        </message>
+        <message>
+            <source>It stopped %1.</source>
+            <translation>Hij stopte %1.</translation>
+        </message>
+        <message>
+            <source>Showed the screen saver until someone came back.</source>
+            <translation>Toonde de schermbeveiliging tot er iemand terugkwam.</translation>
+        </message>
+        <message>
+            <source>Privacy and security</source>
+            <translation>Privacy en beveiliging</translation>
+        </message>
+        <message>
+            <source>Screen lock</source>
+            <translation>Schermvergrendeling</translation>
+        </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>Als de pc niet wordt gebruikt</translation>
+        </message>
+        <message>
+            <source>Personalisation</source>
+            <translation>Persoonlijke instellingen</translation>
+        </message>
+        <message>
+            <source>Screen saver</source>
+            <translation>Schermbeveiliging</translation>
+        </message>
+        <message>
+            <source>It was unlocked %1.</source>
+            <translation>Het is %1 ontgrendeld.</translation>
+        </message>
+        <message>
+            <source>The screen was locked</source>
+            <translation>Het scherm is vergrendeld</translation>
+        </message>
+        <message>
+            <source>The screen locked at %1.</source>
+            <translation>Het scherm is vergrendeld om %1.</translation>
+        </message>
+        <message>
+            <source>Kept everything open behind the lock screen.</source>
+            <translation>Hield alles open achter het vergrendelscherm.</translation>
+        </message>
+        <message>
+            <source>Lock the screen after</source>
+            <translation>Het scherm vergrendelen na</translation>
+        </message>
+        <message>
+            <source>Lock after waking from sleep</source>
+            <translation>Vergrendelen na ontwaken uit de slaapstand</translation>
+        </message>
+        <message>
+            <source>Ask for my password when I come back</source>
+            <translation>Om mijn wachtwoord vragen als ik terugkom</translation>
         </message>
     </context>
     <context>
@@ -24091,6 +24235,14 @@
         <message>
             <source>Options for %1</source>
             <translation>Opties voor %1</translation>
+        </message>
+        <message>
+            <source>No hours are kept free of restarts. At any time of day, Wild OS can ask you to restart, or restart while no one is using the PC.</source>
+            <translation>Er zijn geen uren zonder herstarts. Wild OS kan je op elk moment van de dag vragen om opnieuw op te starten, of opnieuw opstarten terwijl niemand de pc gebruikt.</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>Nooit</translation>
         </message>
     </context>
     <context>

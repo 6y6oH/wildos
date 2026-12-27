@@ -7832,6 +7832,14 @@
             <source>That folder can't be written to. Choose another one.</source>
             <translation>ఆ ఫోల్డర్‌లో రాయలేము. మరొకదాన్ని ఎంచుకోండి.</translation>
         </message>
+        <message>
+            <source>No sleep, screen saver or lock %1.</source>
+            <translation>%1 నిద్ర, స్క్రీన్ సేవర్ లేదా లాక్ లేవు.</translation>
+        </message>
+        <message>
+            <source>Sleep and lock</source>
+            <translation>నిద్ర మరియు లాక్</translation>
+        </message>
     </context>
     <context>
         <name>HistoryWords</name>
@@ -9510,6 +9518,142 @@
         <message>
             <source>%1 was turned off for work networks</source>
             <translation>పని నెట్‌వర్క్‌ల కోసం %1 ఆఫ్ చేయబడింది</translation>
+        </message>
+        <message>
+            <source>Nobody had used the PC for a while.</source>
+            <translation>కొంతసేపటిగా ఎవరూ PCని ఉపయోగించలేదు.</translation>
+        </message>
+        <message>
+            <source>The screen saver ended, and it is set to ask for the password.</source>
+            <translation>స్క్రీన్ సేవర్ ముగిసింది, అది పాస్‌వర్డ్ అడిగేలా సెట్ చేయబడింది.</translation>
+        </message>
+        <message>
+            <source>The screen was locked, and the screen saver is set to show then.</source>
+            <translation>స్క్రీన్ లాక్ అయి ఉంది, అప్పుడు స్క్రీన్ సేవర్ కనిపించేలా సెట్ చేయబడింది.</translation>
+        </message>
+        <message>
+            <source>The PC was going to sleep.</source>
+            <translation>PC నిద్రలోకి వెళ్తోంది.</translation>
+        </message>
+        <message>
+            <source>The lid was closed.</source>
+            <translation>మూత మూయబడింది.</translation>
+        </message>
+        <message>
+            <source>The power button was pressed.</source>
+            <translation>పవర్ బటన్ నొక్కబడింది.</translation>
+        </message>
+        <message>
+            <source>The pointer was moved to a hot corner.</source>
+            <translation>పాయింటర్ హాట్ కార్నర్‌కు తరలించబడింది.</translation>
+        </message>
+        <message>
+            <source>Someone at the PC, or an app, asked for it.</source>
+            <translation>PC వద్ద ఉన్నవారు లేదా ఒక యాప్ దీన్ని అడిగారు.</translation>
+        </message>
+        <message>
+            <source>System</source>
+            <translation>సిస్టమ్</translation>
+        </message>
+        <message>
+            <source>Multitasking</source>
+            <translation>మల్టీటాస్కింగ్</translation>
+        </message>
+        <message>
+            <source>Hot corners</source>
+            <translation>హాట్ కార్నర్‌లు</translation>
+        </message>
+        <message>
+            <source>To change this, open %1.</source>
+            <translation>దీన్ని మార్చడానికి, %1 తెరవండి.</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>సెట్టింగ్‌లు</translation>
+        </message>
+        <message>
+            <source>when nobody had used it for a while</source>
+            <translation>కొంతసేపటిగా ఎవరూ ఉపయోగించనప్పుడు</translation>
+        </message>
+        <message>
+            <source>when %1 asked it to</source>
+            <translation>%1 అడిగినప్పుడు</translation>
+        </message>
+        <message>
+            <source>The lid had been opened.</source>
+            <translation>అంతకుముందు మూత తెరవబడింది.</translation>
+        </message>
+        <message>
+            <source>Power and battery</source>
+            <translation>పవర్ మరియు బ్యాటరీ</translation>
+        </message>
+        <message>
+            <source>More power settings</source>
+            <translation>మరిన్ని పవర్ సెట్టింగ్‌లు</translation>
+        </message>
+        <message>
+            <source>The screen saver came on</source>
+            <translation>స్క్రీన్ సేవర్ వచ్చింది</translation>
+        </message>
+        <message>
+            <source>The screen saver came on at %1.</source>
+            <translation>%1కి స్క్రీన్ సేవర్ వచ్చింది.</translation>
+        </message>
+        <message>
+            <source>It stopped %1.</source>
+            <translation>అది %1 ఆగింది.</translation>
+        </message>
+        <message>
+            <source>Showed the screen saver until someone came back.</source>
+            <translation>ఎవరైనా తిరిగి వచ్చే వరకు స్క్రీన్ సేవర్‌ను చూపింది.</translation>
+        </message>
+        <message>
+            <source>Privacy and security</source>
+            <translation>గోప్యత మరియు భద్రత</translation>
+        </message>
+        <message>
+            <source>Screen lock</source>
+            <translation>స్క్రీన్ లాక్</translation>
+        </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>పీసీ ఉపయోగంలో లేనప్పుడు</translation>
+        </message>
+        <message>
+            <source>Personalisation</source>
+            <translation>వ్యక్తిగతీకరణ</translation>
+        </message>
+        <message>
+            <source>Screen saver</source>
+            <translation>స్క్రీన్ సేవర్</translation>
+        </message>
+        <message>
+            <source>It was unlocked %1.</source>
+            <translation>అది %1 అన్‌లాక్ చేయబడింది.</translation>
+        </message>
+        <message>
+            <source>The screen was locked</source>
+            <translation>స్క్రీన్ లాక్ అయింది</translation>
+        </message>
+        <message>
+            <source>The screen locked at %1.</source>
+            <translation>%1కి స్క్రీన్ లాక్ అయింది.</translation>
+        </message>
+        <message>
+            <source>Kept everything open behind the lock screen.</source>
+            <translation>లాక్ స్క్రీన్ వెనుక అన్నీ తెరిచే ఉంచింది.</translation>
+        </message>
+        <message>
+            <source>Lock the screen after</source>
+            <translation>ఆ తర్వాత స్క్రీన్‌ను లాక్ చేయి</translation>
+        </message>
+        <message>
+            <source>Lock after waking from sleep</source>
+            <translation>నిద్ర నుండి లేచిన తర్వాత లాక్ చేయి</translation>
+        </message>
+        <message>
+            <source>Ask for my password when I come back</source>
+            <translation>నేను తిరిగి వచ్చినప్పుడు నా పాస్‌వర్డ్ అడుగు</translation>
         </message>
     </context>
     <context>
@@ -24091,6 +24235,14 @@
         <message>
             <source>Options for %1</source>
             <translation>%1 కోసం ఎంపికలు</translation>
+        </message>
+        <message>
+            <source>No hours are kept free of restarts. At any time of day, Wild OS can ask you to restart, or restart while no one is using the PC.</source>
+            <translation>పునఃప్రారంభాలు లేని సమయం ఏదీ లేదు. రోజులో ఎప్పుడైనా Wild OS మిమ్మల్ని పునఃప్రారంభించమని అడగవచ్చు, లేదా PCని ఎవరూ ఉపయోగించనప్పుడు పునఃప్రారంభించవచ్చు.</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>ఎప్పుడూ కాదు</translation>
         </message>
     </context>
     <context>

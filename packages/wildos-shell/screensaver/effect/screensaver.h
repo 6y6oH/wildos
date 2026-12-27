@@ -94,6 +94,7 @@ protected:
     QVariantMap initialProperties(KWin::Output *screen) override;
 
 private Q_SLOTS:
+    void preparingForSleep(bool start);
     void batteryPropertiesChanged(const QString &interface, const QVariantMap &changed, const QStringList &invalidated);
 
 private:
@@ -104,7 +105,9 @@ private:
     void askApps();
     // grace: input in the first moment doesn't stop it (the click on
     // Preview, the hand leaving the keyboard after Win+L).
-    void start(const QString &why, bool grace = false);
+    // reason is what History shows ("idle", "locked", "corner", "asked");
+    // empty for a preview, which it leaves out.
+    void start(const QString &why, const QString &reason, bool grace = false);
     void wake();
     void finish();
     void showPointer();
@@ -113,6 +116,8 @@ private:
     void updateScreensOn();
     void watchBattery();
     void setOnBattery(bool on);
+    void noteLock(bool locked, bool afterSaver);
+    void noteSaverEnd();
 
     KConfigWatcher::Ptr m_configWatcher;
     std::unique_ptr<KWin::IdleDetector> m_idle;
@@ -124,6 +129,14 @@ private:
     // Starts as soon as the screen locks.
     bool m_onLock = false;
     bool m_idleNow = false;
+    // Nobody has touched the PC for most of a minute, so a lock or a sleep
+    // that comes now was not asked for at the keyboard.
+    std::unique_ptr<KWin::IdleDetector> m_away;
+    bool m_awayNow = false;
+    // When the lock and the saver in progress began, for History.
+    qint64 m_lockedAt = 0;
+    qint64 m_saverAt = 0;
+    QString m_saverReason;
     // Waiting for PowerDevil to say whether an app holds the screen.
     bool m_asking = false;
     // While idle but kept from starting (a full screen game), it looks

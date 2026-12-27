@@ -7832,6 +7832,14 @@
             <source>That folder can't be written to. Choose another one.</source>
             <translation>No es pot escriure en aquesta carpeta. Tria'n una altra.</translation>
         </message>
+        <message>
+            <source>No sleep, screen saver or lock %1.</source>
+            <translation>Cap suspensió, estalvi de pantalla ni bloqueig %1.</translation>
+        </message>
+        <message>
+            <source>Sleep and lock</source>
+            <translation>Suspensió i bloqueig</translation>
+        </message>
     </context>
     <context>
         <name>HistoryWords</name>
@@ -9510,6 +9518,142 @@
         <message>
             <source>%1 was turned off for work networks</source>
             <translation>S'ha desactivat %1 per a les xarxes de la feina</translation>
+        </message>
+        <message>
+            <source>Nobody had used the PC for a while.</source>
+            <translation>Feia una estona que ningú no feia servir el PC.</translation>
+        </message>
+        <message>
+            <source>The screen saver ended, and it is set to ask for the password.</source>
+            <translation>L'estalvi de pantalla ha acabat i està configurat per demanar la contrasenya.</translation>
+        </message>
+        <message>
+            <source>The screen was locked, and the screen saver is set to show then.</source>
+            <translation>La pantalla estava bloquejada i l'estalvi de pantalla està configurat per mostrar-se llavors.</translation>
+        </message>
+        <message>
+            <source>The PC was going to sleep.</source>
+            <translation>El PC s'estava suspenent.</translation>
+        </message>
+        <message>
+            <source>The lid was closed.</source>
+            <translation>S'ha tancat la tapa.</translation>
+        </message>
+        <message>
+            <source>The power button was pressed.</source>
+            <translation>S'ha premut el botó d'engegada.</translation>
+        </message>
+        <message>
+            <source>The pointer was moved to a hot corner.</source>
+            <translation>S'ha mogut el punter a una cantonada activa.</translation>
+        </message>
+        <message>
+            <source>Someone at the PC, or an app, asked for it.</source>
+            <translation>Ho ha demanat algú al PC o una aplicació.</translation>
+        </message>
+        <message>
+            <source>System</source>
+            <translation>Sistema</translation>
+        </message>
+        <message>
+            <source>Multitasking</source>
+            <translation>Multitasca</translation>
+        </message>
+        <message>
+            <source>Hot corners</source>
+            <translation>Cantonades actives</translation>
+        </message>
+        <message>
+            <source>To change this, open %1.</source>
+            <translation>Per canviar-ho, obriu %1.</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Configuració</translation>
+        </message>
+        <message>
+            <source>when nobody had used it for a while</source>
+            <translation>quan feia una estona que ningú no el feia servir</translation>
+        </message>
+        <message>
+            <source>when %1 asked it to</source>
+            <translation>quan %1 ho ha demanat</translation>
+        </message>
+        <message>
+            <source>The lid had been opened.</source>
+            <translation>S'havia obert la tapa.</translation>
+        </message>
+        <message>
+            <source>Power and battery</source>
+            <translation>Energia i bateria</translation>
+        </message>
+        <message>
+            <source>More power settings</source>
+            <translation>Més configuració d'energia</translation>
+        </message>
+        <message>
+            <source>The screen saver came on</source>
+            <translation>S'ha activat l'estalvi de pantalla</translation>
+        </message>
+        <message>
+            <source>The screen saver came on at %1.</source>
+            <translation>L'estalvi de pantalla s'ha activat a les %1.</translation>
+        </message>
+        <message>
+            <source>It stopped %1.</source>
+            <translation>S'ha aturat %1.</translation>
+        </message>
+        <message>
+            <source>Showed the screen saver until someone came back.</source>
+            <translation>Ha mostrat l'estalvi de pantalla fins que ha tornat algú.</translation>
+        </message>
+        <message>
+            <source>Privacy and security</source>
+            <translation>Privadesa i seguretat</translation>
+        </message>
+        <message>
+            <source>Screen lock</source>
+            <translation>Bloqueig de pantalla</translation>
+        </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>Quan l'ordinador està inactiu</translation>
+        </message>
+        <message>
+            <source>Personalisation</source>
+            <translation>Personalització</translation>
+        </message>
+        <message>
+            <source>Screen saver</source>
+            <translation>Estalvi de pantalla</translation>
+        </message>
+        <message>
+            <source>It was unlocked %1.</source>
+            <translation>S'ha desbloquejat %1.</translation>
+        </message>
+        <message>
+            <source>The screen was locked</source>
+            <translation>S'ha bloquejat la pantalla</translation>
+        </message>
+        <message>
+            <source>The screen locked at %1.</source>
+            <translation>La pantalla s'ha bloquejat a les %1.</translation>
+        </message>
+        <message>
+            <source>Kept everything open behind the lock screen.</source>
+            <translation>Ho ha mantingut tot obert darrere la pantalla de bloqueig.</translation>
+        </message>
+        <message>
+            <source>Lock the screen after</source>
+            <translation>Bloqueja la pantalla després de</translation>
+        </message>
+        <message>
+            <source>Lock after waking from sleep</source>
+            <translation>Bloqueja en reactivar-se després de la suspensió</translation>
+        </message>
+        <message>
+            <source>Ask for my password when I come back</source>
+            <translation>Demana la contrasenya quan torni</translation>
         </message>
     </context>
     <context>
@@ -24091,6 +24235,14 @@
         <message>
             <source>Options for %1</source>
             <translation>Opcions de %1</translation>
+        </message>
+        <message>
+            <source>No hours are kept free of restarts. At any time of day, Wild OS can ask you to restart, or restart while no one is using the PC.</source>
+            <translation>No hi ha cap hora lliure de reinicis. A qualsevol hora del dia, Wild OS us pot demanar que reinicieu o pot reiniciar mentre ningú no fa servir el PC.</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>Mai</translation>
         </message>
     </context>
     <context>

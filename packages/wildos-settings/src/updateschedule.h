@@ -46,6 +46,13 @@ inline bool automatic()
     return group(scheduleFile, QStringLiteral("Updates")).readEntry("ActiveHours", QString()).trimmed() == QLatin1String("auto");
 }
 
+// "Never": no hours are kept free of restarts (D606).
+inline bool never()
+{
+    KSharedConfig::openConfig(scheduleFile, KConfig::SimpleConfig)->reparseConfiguration();
+    return group(scheduleFile, QStringLiteral("Updates")).readEntry("ActiveHours", QString()).trimmed() == QLatin1String("never");
+}
+
 struct Hours {
     int start = defaultStart;
     int end = defaultEnd;

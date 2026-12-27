@@ -28,7 +28,9 @@ PageScroll {
     // "camera" is the camera and microphone lights' This week link, not one
     // of the filters on the page.
     readonly property var shown: unreadable ? [] : inPeriod.filter(x => filter === "all" ? true : filter === "problems" ? x.words.problem
-        : filter === "camera" ? x.event.kind === "device-use" : x.words.group === filter)
+        : filter === "camera" ? x.event.kind === "device-use" : filter === "screen" ? screenKinds.includes(x.event.kind) : x.words.group === filter)
+    // Sleep and lock: what a person sees as the screen going away.
+    readonly property var screenKinds: ["sleep", "lid-on", "saver", "lock", "unlock"]
     readonly property bool unreadable: History.problem === "unreadable"
 
     // [{ label, rows: [{event, words}] }], newest day first.
@@ -59,6 +61,9 @@ PageScroll {
         if (page.filter === "camera") {
             return qsTr("No app used the camera or microphone %1.").arg(page.periodSpan);
         }
+        if (page.filter === "screen") {
+            return qsTr("No sleep, screen saver or lock %1.").arg(page.periodSpan);
+        }
         if (page.filter === "apps") {
             return qsTr("No apps installed, removed or closed unexpectedly %1.").arg(page.periodSpan);
         }
@@ -66,7 +71,7 @@ PageScroll {
     }
 
     function filterName() {
-        return ({ all: qsTr("Everything"), problems: qsTr("Problems"), security: qsTr("Security"), updates: qsTr("Updates"), apps: qsTr("Apps"), camera: qsTr("Camera and microphone") })[page.filter];
+        return ({ all: qsTr("Everything"), problems: qsTr("Problems"), security: qsTr("Security"), updates: qsTr("Updates"), apps: qsTr("Apps"), screen: qsTr("Sleep and lock"), camera: qsTr("Camera and microphone") })[page.filter];
     }
 
     function exportText() {
@@ -181,26 +186,46 @@ PageScroll {
             }
         }
 
-        RowLayout {
+        // The period goes under the filters where they leave it no room: a
+        // narrow window, or a language with long words.
+        GridLayout {
+            id: filters
             Layout.fillWidth: true
-            spacing: 12
+            columns: width >= filterBar.implicitWidth + periodBox.Layout.preferredWidth + 2 * columnSpacing ? 3 : 1
+            columnSpacing: 12
+            rowSpacing: 10
 
-            Segmented {
-                enabled: !page.unreadable
-                options: [{ value: "all", text: qsTr("Everything") }, { value: "problems", text: qsTr("Problems") }, { value: "security", text: qsTr("Security") },
-                    { value: "updates", text: qsTr("Updates") }, { value: "apps", text: qsTr("Apps") }]
-                value: page.filter
-                onPicked: v => {
-                    page.filter = v;
-                    page.limit = 120;
+            // Scrolls sideways in a window too narrow for it.
+            Flickable {
+                Layout.fillWidth: filters.columns === 1
+                Layout.preferredWidth: filterBar.implicitWidth
+                implicitHeight: filterBar.implicitHeight
+                contentWidth: filterBar.implicitWidth
+                interactive: contentWidth > width
+                clip: interactive
+                boundsBehavior: Flickable.StopAtBounds
+
+                Segmented {
+                    id: filterBar
+                    enabled: !page.unreadable
+                    options: [{ value: "all", text: qsTr("Everything") }, { value: "problems", text: qsTr("Problems") }, { value: "security", text: qsTr("Security") },
+                        { value: "updates", text: qsTr("Updates") }, { value: "apps", text: qsTr("Apps") },
+                        { value: "screen", text: qsTr("Sleep and lock") }]
+                    value: page.filter
+                    onPicked: v => {
+                        page.filter = v;
+                        page.limit = 120;
+                    }
                 }
             }
 
             Item {
+                visible: filters.columns > 1
                 Layout.fillWidth: true
             }
 
             UI.ComboBox {
+                id: periodBox
                 Layout.preferredWidth: 150
                 enabled: !page.unreadable
                 Accessible.name: qsTr("Period")

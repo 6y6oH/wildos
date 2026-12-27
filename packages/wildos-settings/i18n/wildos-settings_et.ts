@@ -7832,6 +7832,14 @@
             <source>That folder can't be written to. Choose another one.</source>
             <translation>Sellesse kausta ei saa kirjutada. Vali mõni muu.</translation>
         </message>
+        <message>
+            <source>No sleep, screen saver or lock %1.</source>
+            <translation>Unerežiimi, ekraanisäästjat ega lukustamist pole %1.</translation>
+        </message>
+        <message>
+            <source>Sleep and lock</source>
+            <translation>Unerežiim ja lukustus</translation>
+        </message>
     </context>
     <context>
         <name>HistoryWords</name>
@@ -9510,6 +9518,142 @@
         <message>
             <source>%1 was turned off for work networks</source>
             <translation>%1 lülitati töövõrkude jaoks välja</translation>
+        </message>
+        <message>
+            <source>Nobody had used the PC for a while.</source>
+            <translation>Keegi polnud arvutit mõnda aega kasutanud.</translation>
+        </message>
+        <message>
+            <source>The screen saver ended, and it is set to ask for the password.</source>
+            <translation>Ekraanisäästja lõppes ja see on seatud parooli küsima.</translation>
+        </message>
+        <message>
+            <source>The screen was locked, and the screen saver is set to show then.</source>
+            <translation>Ekraan oli lukus ja ekraanisäästja on seatud siis ilmuma.</translation>
+        </message>
+        <message>
+            <source>The PC was going to sleep.</source>
+            <translation>Arvuti oli minemas unerežiimi.</translation>
+        </message>
+        <message>
+            <source>The lid was closed.</source>
+            <translation>Kaas suleti.</translation>
+        </message>
+        <message>
+            <source>The power button was pressed.</source>
+            <translation>Vajutati toitenuppu.</translation>
+        </message>
+        <message>
+            <source>The pointer was moved to a hot corner.</source>
+            <translation>Kursor viidi aktiivsesse nurka.</translation>
+        </message>
+        <message>
+            <source>Someone at the PC, or an app, asked for it.</source>
+            <translation>Seda soovis keegi arvuti taga või mõni rakendus.</translation>
+        </message>
+        <message>
+            <source>System</source>
+            <translation>Süsteem</translation>
+        </message>
+        <message>
+            <source>Multitasking</source>
+            <translation>Multitegumtöö</translation>
+        </message>
+        <message>
+            <source>Hot corners</source>
+            <translation>Aktiivsed nurgad</translation>
+        </message>
+        <message>
+            <source>To change this, open %1.</source>
+            <translation>Selle muutmiseks avage %1.</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Sätted</translation>
+        </message>
+        <message>
+            <source>when nobody had used it for a while</source>
+            <translation>kui keegi polnud seda mõnda aega kasutanud</translation>
+        </message>
+        <message>
+            <source>when %1 asked it to</source>
+            <translation>kui %1 seda soovis</translation>
+        </message>
+        <message>
+            <source>The lid had been opened.</source>
+            <translation>Kaas oli avatud.</translation>
+        </message>
+        <message>
+            <source>Power and battery</source>
+            <translation>Toide ja aku</translation>
+        </message>
+        <message>
+            <source>More power settings</source>
+            <translation>Täpsemad toitesätted</translation>
+        </message>
+        <message>
+            <source>The screen saver came on</source>
+            <translation>Ekraanisäästja käivitus</translation>
+        </message>
+        <message>
+            <source>The screen saver came on at %1.</source>
+            <translation>Ekraanisäästja käivitus kell %1.</translation>
+        </message>
+        <message>
+            <source>It stopped %1.</source>
+            <translation>See lõppes %1.</translation>
+        </message>
+        <message>
+            <source>Showed the screen saver until someone came back.</source>
+            <translation>Näitas ekraanisäästjat, kuni keegi tagasi tuli.</translation>
+        </message>
+        <message>
+            <source>Privacy and security</source>
+            <translation>Privaatsus ja turvalisus</translation>
+        </message>
+        <message>
+            <source>Screen lock</source>
+            <translation>Ekraani lukustus</translation>
+        </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>Kui arvutit ei kasutata</translation>
+        </message>
+        <message>
+            <source>Personalisation</source>
+            <translation>Isikupärastamine</translation>
+        </message>
+        <message>
+            <source>Screen saver</source>
+            <translation>Ekraanisäästja</translation>
+        </message>
+        <message>
+            <source>It was unlocked %1.</source>
+            <translation>See avati lukust %1.</translation>
+        </message>
+        <message>
+            <source>The screen was locked</source>
+            <translation>Ekraan lukustati</translation>
+        </message>
+        <message>
+            <source>The screen locked at %1.</source>
+            <translation>Ekraan lukustus kell %1.</translation>
+        </message>
+        <message>
+            <source>Kept everything open behind the lock screen.</source>
+            <translation>Hoidis lukustuskuva taga kõik avatuna.</translation>
+        </message>
+        <message>
+            <source>Lock the screen after</source>
+            <translation>Lukusta ekraan pärast</translation>
+        </message>
+        <message>
+            <source>Lock after waking from sleep</source>
+            <translation>Lukusta pärast unerežiimist ärkamist</translation>
+        </message>
+        <message>
+            <source>Ask for my password when I come back</source>
+            <translation>Küsi tagasi tulles mu parooli</translation>
         </message>
     </context>
     <context>
@@ -24091,6 +24235,14 @@
         <message>
             <source>Options for %1</source>
             <translation>Valikud: %1</translation>
+        </message>
+        <message>
+            <source>No hours are kept free of restarts. At any time of day, Wild OS can ask you to restart, or restart while no one is using the PC.</source>
+            <translation>Ükski tund pole taaskäivitustest vaba. Wild OS võib igal kellaajal paluda teil taaskäivitada või taaskäivitada siis, kui keegi arvutit ei kasuta.</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>Mitte kunagi</translation>
         </message>
     </context>
     <context>

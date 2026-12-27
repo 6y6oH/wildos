@@ -7828,6 +7828,14 @@
             <source>That folder can't be written to. Choose another one.</source>
             <translation>無法寫入該資料夾。請選擇其他資料夾。</translation>
         </message>
+        <message>
+            <source>No sleep, screen saver or lock %1.</source>
+            <translation>%1沒有睡眠、螢幕保護程式或鎖定。</translation>
+        </message>
+        <message>
+            <source>Sleep and lock</source>
+            <translation>睡眠與鎖定</translation>
+        </message>
     </context>
     <context>
         <name>HistoryWords</name>
@@ -9502,6 +9510,142 @@
         <message>
             <source>%1 was turned off for work networks</source>
             <translation>%1 已為工作網路關閉</translation>
+        </message>
+        <message>
+            <source>Nobody had used the PC for a while.</source>
+            <translation>已有一段時間沒有人使用電腦。</translation>
+        </message>
+        <message>
+            <source>The screen saver ended, and it is set to ask for the password.</source>
+            <translation>螢幕保護程式已結束，並設定為要求輸入密碼。</translation>
+        </message>
+        <message>
+            <source>The screen was locked, and the screen saver is set to show then.</source>
+            <translation>螢幕已鎖定，並設定為此時顯示螢幕保護程式。</translation>
+        </message>
+        <message>
+            <source>The PC was going to sleep.</source>
+            <translation>電腦正要進入睡眠。</translation>
+        </message>
+        <message>
+            <source>The lid was closed.</source>
+            <translation>上蓋已闔上。</translation>
+        </message>
+        <message>
+            <source>The power button was pressed.</source>
+            <translation>按下了電源按鈕。</translation>
+        </message>
+        <message>
+            <source>The pointer was moved to a hot corner.</source>
+            <translation>指標移到了熱角。</translation>
+        </message>
+        <message>
+            <source>Someone at the PC, or an app, asked for it.</source>
+            <translation>使用電腦的人或某個應用程式提出了要求。</translation>
+        </message>
+        <message>
+            <source>System</source>
+            <translation>系統</translation>
+        </message>
+        <message>
+            <source>Multitasking</source>
+            <translation>多工</translation>
+        </message>
+        <message>
+            <source>Hot corners</source>
+            <translation>熱角</translation>
+        </message>
+        <message>
+            <source>To change this, open %1.</source>
+            <translation>若要變更，請開啟 %1。</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>設定</translation>
+        </message>
+        <message>
+            <source>when nobody had used it for a while</source>
+            <translation>在已有一段時間沒有人使用時</translation>
+        </message>
+        <message>
+            <source>when %1 asked it to</source>
+            <translation>在 %1 要求時</translation>
+        </message>
+        <message>
+            <source>The lid had been opened.</source>
+            <translation>在此之前上蓋已打開。</translation>
+        </message>
+        <message>
+            <source>Power and battery</source>
+            <translation>電源與電池</translation>
+        </message>
+        <message>
+            <source>More power settings</source>
+            <translation>更多電源設定</translation>
+        </message>
+        <message>
+            <source>The screen saver came on</source>
+            <translation>螢幕保護程式已啟動</translation>
+        </message>
+        <message>
+            <source>The screen saver came on at %1.</source>
+            <translation>螢幕保護程式於 %1 啟動。</translation>
+        </message>
+        <message>
+            <source>It stopped %1.</source>
+            <translation>它於 %1 停止。</translation>
+        </message>
+        <message>
+            <source>Showed the screen saver until someone came back.</source>
+            <translation>顯示螢幕保護程式，直到有人回來。</translation>
+        </message>
+        <message>
+            <source>Privacy and security</source>
+            <translation>隱私權與安全性</translation>
+        </message>
+        <message>
+            <source>Screen lock</source>
+            <translation>螢幕鎖定</translation>
+        </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>電腦閒置時</translation>
+        </message>
+        <message>
+            <source>Personalisation</source>
+            <translation>個人化</translation>
+        </message>
+        <message>
+            <source>Screen saver</source>
+            <translation>螢幕保護程式</translation>
+        </message>
+        <message>
+            <source>It was unlocked %1.</source>
+            <translation>它於 %1 解鎖。</translation>
+        </message>
+        <message>
+            <source>The screen was locked</source>
+            <translation>螢幕已鎖定</translation>
+        </message>
+        <message>
+            <source>The screen locked at %1.</source>
+            <translation>螢幕於 %1 鎖定。</translation>
+        </message>
+        <message>
+            <source>Kept everything open behind the lock screen.</source>
+            <translation>在鎖定畫面後方讓所有內容保持開啟。</translation>
+        </message>
+        <message>
+            <source>Lock the screen after</source>
+            <translation>鎖定螢幕的時間</translation>
+        </message>
+        <message>
+            <source>Lock after waking from sleep</source>
+            <translation>從睡眠喚醒後鎖定</translation>
+        </message>
+        <message>
+            <source>Ask for my password when I come back</source>
+            <translation>回來時要求輸入我的密碼</translation>
         </message>
     </context>
     <context>
@@ -24075,6 +24219,14 @@
         <message>
             <source>Options for %1</source>
             <translation>%1 的選項</translation>
+        </message>
+        <message>
+            <source>No hours are kept free of restarts. At any time of day, Wild OS can ask you to restart, or restart while no one is using the PC.</source>
+            <translation>沒有不允許重新啟動的時段。Wild OS 可以在一天中的任何時間請您重新啟動，或在沒有人使用電腦時重新啟動。</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>永不</translation>
         </message>
     </context>
     <context>

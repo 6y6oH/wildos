@@ -7836,6 +7836,14 @@
             <source>That folder can't be written to. Choose another one.</source>
             <translation>U tu mapu nije moguće pisati. Odaberite drugu.</translation>
         </message>
+        <message>
+            <source>No sleep, screen saver or lock %1.</source>
+            <translation>Nema mirovanja, čuvara zaslona ni zaključavanja %1.</translation>
+        </message>
+        <message>
+            <source>Sleep and lock</source>
+            <translation>Mirovanje i zaključavanje</translation>
+        </message>
     </context>
     <context>
         <name>HistoryWords</name>
@@ -9518,6 +9526,142 @@
         <message>
             <source>%1 was turned off for work networks</source>
             <translation>Isključeno za poslovne mreže: %1</translation>
+        </message>
+        <message>
+            <source>Nobody had used the PC for a while.</source>
+            <translation>Nitko neko vrijeme nije koristio PC.</translation>
+        </message>
+        <message>
+            <source>The screen saver ended, and it is set to ask for the password.</source>
+            <translation>Čuvar zaslona je završio, a postavljen je da traži lozinku.</translation>
+        </message>
+        <message>
+            <source>The screen was locked, and the screen saver is set to show then.</source>
+            <translation>Zaslon je bio zaključan, a čuvar zaslona je postavljen da se tada prikaže.</translation>
+        </message>
+        <message>
+            <source>The PC was going to sleep.</source>
+            <translation>PC je prelazio u stanje mirovanja.</translation>
+        </message>
+        <message>
+            <source>The lid was closed.</source>
+            <translation>Poklopac je zatvoren.</translation>
+        </message>
+        <message>
+            <source>The power button was pressed.</source>
+            <translation>Pritisnuta je tipka za uključivanje.</translation>
+        </message>
+        <message>
+            <source>The pointer was moved to a hot corner.</source>
+            <translation>Pokazivač je pomaknut u vrući kut.</translation>
+        </message>
+        <message>
+            <source>Someone at the PC, or an app, asked for it.</source>
+            <translation>Zatražio je to netko za računalom ili aplikacija.</translation>
+        </message>
+        <message>
+            <source>System</source>
+            <translation>Sustav</translation>
+        </message>
+        <message>
+            <source>Multitasking</source>
+            <translation>Višezadaćnost</translation>
+        </message>
+        <message>
+            <source>Hot corners</source>
+            <translation>Vrući kutovi</translation>
+        </message>
+        <message>
+            <source>To change this, open %1.</source>
+            <translation>Da biste to promijenili, otvorite %1.</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Postavke</translation>
+        </message>
+        <message>
+            <source>when nobody had used it for a while</source>
+            <translation>kad ga neko vrijeme nitko nije koristio</translation>
+        </message>
+        <message>
+            <source>when %1 asked it to</source>
+            <translation>kad je %1 to zatražio</translation>
+        </message>
+        <message>
+            <source>The lid had been opened.</source>
+            <translation>Poklopac je bio otvoren.</translation>
+        </message>
+        <message>
+            <source>Power and battery</source>
+            <translation>Napajanje i baterija</translation>
+        </message>
+        <message>
+            <source>More power settings</source>
+            <translation>Više postavki napajanja</translation>
+        </message>
+        <message>
+            <source>The screen saver came on</source>
+            <translation>Uključio se čuvar zaslona</translation>
+        </message>
+        <message>
+            <source>The screen saver came on at %1.</source>
+            <translation>Čuvar zaslona uključio se u %1.</translation>
+        </message>
+        <message>
+            <source>It stopped %1.</source>
+            <translation>Zaustavio se %1.</translation>
+        </message>
+        <message>
+            <source>Showed the screen saver until someone came back.</source>
+            <translation>Prikazivao je čuvar zaslona dok se netko nije vratio.</translation>
+        </message>
+        <message>
+            <source>Privacy and security</source>
+            <translation>Privatnost i sigurnost</translation>
+        </message>
+        <message>
+            <source>Screen lock</source>
+            <translation>Zaključavanje zaslona</translation>
+        </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>Kad se računalo ne koristi</translation>
+        </message>
+        <message>
+            <source>Personalisation</source>
+            <translation>Personalizacija</translation>
+        </message>
+        <message>
+            <source>Screen saver</source>
+            <translation>Čuvar zaslona</translation>
+        </message>
+        <message>
+            <source>It was unlocked %1.</source>
+            <translation>Otključan je %1.</translation>
+        </message>
+        <message>
+            <source>The screen was locked</source>
+            <translation>Zaslon je zaključan</translation>
+        </message>
+        <message>
+            <source>The screen locked at %1.</source>
+            <translation>Zaslon se zaključao u %1.</translation>
+        </message>
+        <message>
+            <source>Kept everything open behind the lock screen.</source>
+            <translation>Zadržao je sve otvoreno iza zaključanog zaslona.</translation>
+        </message>
+        <message>
+            <source>Lock the screen after</source>
+            <translation>Zaključaj zaslon nakon</translation>
+        </message>
+        <message>
+            <source>Lock after waking from sleep</source>
+            <translation>Zaključaj nakon buđenja iz stanja mirovanja</translation>
+        </message>
+        <message>
+            <source>Ask for my password when I come back</source>
+            <translation>Traži moju zaporku kad se vratim</translation>
         </message>
     </context>
     <context>
@@ -24107,6 +24251,14 @@
         <message>
             <source>Options for %1</source>
             <translation>Mogućnosti za %1</translation>
+        </message>
+        <message>
+            <source>No hours are kept free of restarts. At any time of day, Wild OS can ask you to restart, or restart while no one is using the PC.</source>
+            <translation>Nijedan sat nije bez ponovnog pokretanja. Wild OS može u bilo koje doba dana zatražiti da ponovno pokrenete računalo ili ga ponovno pokrenuti dok ga nitko ne koristi.</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>Nikad</translation>
         </message>
     </context>
     <context>

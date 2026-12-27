@@ -7828,6 +7828,14 @@
             <source>That folder can't be written to. Choose another one.</source>
             <translation>Bu klasöre yazılamıyor. Başka birini seçin.</translation>
         </message>
+        <message>
+            <source>No sleep, screen saver or lock %1.</source>
+            <translation>Uyku, ekran koruyucu veya kilit yok, %1.</translation>
+        </message>
+        <message>
+            <source>Sleep and lock</source>
+            <translation>Uyku ve kilit</translation>
+        </message>
     </context>
     <context>
         <name>HistoryWords</name>
@@ -9502,6 +9510,142 @@
         <message>
             <source>%1 was turned off for work networks</source>
             <translation>%1 iş ağları için kapatıldı</translation>
+        </message>
+        <message>
+            <source>Nobody had used the PC for a while.</source>
+            <translation>Bir süredir bilgisayarı kimse kullanmamıştı.</translation>
+        </message>
+        <message>
+            <source>The screen saver ended, and it is set to ask for the password.</source>
+            <translation>Ekran koruyucu sona erdi ve parola soracak şekilde ayarlı.</translation>
+        </message>
+        <message>
+            <source>The screen was locked, and the screen saver is set to show then.</source>
+            <translation>Ekran kilitliydi ve ekran koruyucu o zaman görünecek şekilde ayarlı.</translation>
+        </message>
+        <message>
+            <source>The PC was going to sleep.</source>
+            <translation>Bilgisayar uykuya geçiyordu.</translation>
+        </message>
+        <message>
+            <source>The lid was closed.</source>
+            <translation>Kapak kapatıldı.</translation>
+        </message>
+        <message>
+            <source>The power button was pressed.</source>
+            <translation>Güç düğmesine basıldı.</translation>
+        </message>
+        <message>
+            <source>The pointer was moved to a hot corner.</source>
+            <translation>İşaretçi etkin bir köşeye götürüldü.</translation>
+        </message>
+        <message>
+            <source>Someone at the PC, or an app, asked for it.</source>
+            <translation>Bilgisayarın başındaki biri veya bir uygulama istedi.</translation>
+        </message>
+        <message>
+            <source>System</source>
+            <translation>Sistem</translation>
+        </message>
+        <message>
+            <source>Multitasking</source>
+            <translation>Çoklu görev</translation>
+        </message>
+        <message>
+            <source>Hot corners</source>
+            <translation>Etkin köşeler</translation>
+        </message>
+        <message>
+            <source>To change this, open %1.</source>
+            <translation>Bunu değiştirmek için %1 bölümünü açın.</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Ayarlar</translation>
+        </message>
+        <message>
+            <source>when nobody had used it for a while</source>
+            <translation>bir süredir kimse kullanmadığında</translation>
+        </message>
+        <message>
+            <source>when %1 asked it to</source>
+            <translation>%1 istediğinde</translation>
+        </message>
+        <message>
+            <source>The lid had been opened.</source>
+            <translation>Öncesinde kapak açılmıştı.</translation>
+        </message>
+        <message>
+            <source>Power and battery</source>
+            <translation>Güç ve pil</translation>
+        </message>
+        <message>
+            <source>More power settings</source>
+            <translation>Daha fazla güç ayarı</translation>
+        </message>
+        <message>
+            <source>The screen saver came on</source>
+            <translation>Ekran koruyucu açıldı</translation>
+        </message>
+        <message>
+            <source>The screen saver came on at %1.</source>
+            <translation>Ekran koruyucu %1 saatinde açıldı.</translation>
+        </message>
+        <message>
+            <source>It stopped %1.</source>
+            <translation>%1 durdu.</translation>
+        </message>
+        <message>
+            <source>Showed the screen saver until someone came back.</source>
+            <translation>Biri dönene kadar ekran koruyucuyu gösterdi.</translation>
+        </message>
+        <message>
+            <source>Privacy and security</source>
+            <translation>Gizlilik ve güvenlik</translation>
+        </message>
+        <message>
+            <source>Screen lock</source>
+            <translation>Ekran kilidi</translation>
+        </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>Bilgisayar boştayken</translation>
+        </message>
+        <message>
+            <source>Personalisation</source>
+            <translation>Kişiselleştirme</translation>
+        </message>
+        <message>
+            <source>Screen saver</source>
+            <translation>Ekran koruyucu</translation>
+        </message>
+        <message>
+            <source>It was unlocked %1.</source>
+            <translation>Kilidi %1 açıldı.</translation>
+        </message>
+        <message>
+            <source>The screen was locked</source>
+            <translation>Ekran kilitlendi</translation>
+        </message>
+        <message>
+            <source>The screen locked at %1.</source>
+            <translation>Ekran %1 saatinde kilitlendi.</translation>
+        </message>
+        <message>
+            <source>Kept everything open behind the lock screen.</source>
+            <translation>Kilit ekranının arkasında her şeyi açık tuttu.</translation>
+        </message>
+        <message>
+            <source>Lock the screen after</source>
+            <translation>Ekranı şu süreden sonra kilitle</translation>
+        </message>
+        <message>
+            <source>Lock after waking from sleep</source>
+            <translation>Uykudan uyandıktan sonra kilitle</translation>
+        </message>
+        <message>
+            <source>Ask for my password when I come back</source>
+            <translation>Döndüğümde parolamı sor</translation>
         </message>
     </context>
     <context>
@@ -24075,6 +24219,14 @@
         <message>
             <source>Options for %1</source>
             <translation>%1 seçenekleri</translation>
+        </message>
+        <message>
+            <source>No hours are kept free of restarts. At any time of day, Wild OS can ask you to restart, or restart while no one is using the PC.</source>
+            <translation>Yeniden başlatmalardan muaf saat yok. Wild OS günün herhangi bir saatinde yeniden başlatmanızı isteyebilir veya bilgisayarı kimse kullanmıyorken yeniden başlatabilir.</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>Hiçbir zaman</translation>
         </message>
     </context>
     <context>

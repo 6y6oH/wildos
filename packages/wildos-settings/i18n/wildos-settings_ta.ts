@@ -7832,6 +7832,14 @@
             <source>That folder can't be written to. Choose another one.</source>
             <translation>அந்தக் கோப்புறையில் எழுத முடியாது. வேறொன்றைத் தேர்ந்தெடுக்கவும்.</translation>
         </message>
+        <message>
+            <source>No sleep, screen saver or lock %1.</source>
+            <translation>%1 உறக்கம், திரைக் காப்பான் அல்லது பூட்டு இல்லை.</translation>
+        </message>
+        <message>
+            <source>Sleep and lock</source>
+            <translation>உறக்கமும் பூட்டும்</translation>
+        </message>
     </context>
     <context>
         <name>HistoryWords</name>
@@ -9510,6 +9518,142 @@
         <message>
             <source>%1 was turned off for work networks</source>
             <translation>பணியிட நெட்வொர்க்குகளுக்கு %1 முடக்கப்பட்டது</translation>
+        </message>
+        <message>
+            <source>Nobody had used the PC for a while.</source>
+            <translation>சிறிது நேரமாக யாரும் கணினியைப் பயன்படுத்தவில்லை.</translation>
+        </message>
+        <message>
+            <source>The screen saver ended, and it is set to ask for the password.</source>
+            <translation>திரைக் காப்பான் முடிந்தது, அது கடவுச்சொல்லைக் கேட்கும்படி அமைக்கப்பட்டுள்ளது.</translation>
+        </message>
+        <message>
+            <source>The screen was locked, and the screen saver is set to show then.</source>
+            <translation>திரை பூட்டப்பட்டிருந்தது, அப்போது திரைக் காப்பான் தோன்றும்படி அமைக்கப்பட்டுள்ளது.</translation>
+        </message>
+        <message>
+            <source>The PC was going to sleep.</source>
+            <translation>கணினி உறக்கத்துக்குச் சென்றுகொண்டிருந்தது.</translation>
+        </message>
+        <message>
+            <source>The lid was closed.</source>
+            <translation>மூடி மூடப்பட்டது.</translation>
+        </message>
+        <message>
+            <source>The power button was pressed.</source>
+            <translation>ஆற்றல் பொத்தான் அழுத்தப்பட்டது.</translation>
+        </message>
+        <message>
+            <source>The pointer was moved to a hot corner.</source>
+            <translation>சுட்டி ஒரு சூடான மூலைக்கு நகர்த்தப்பட்டது.</translation>
+        </message>
+        <message>
+            <source>Someone at the PC, or an app, asked for it.</source>
+            <translation>கணினியில் இருந்த ஒருவர் அல்லது ஒரு செயலி இதைக் கேட்டது.</translation>
+        </message>
+        <message>
+            <source>System</source>
+            <translation>கணினி</translation>
+        </message>
+        <message>
+            <source>Multitasking</source>
+            <translation>பல்பணி</translation>
+        </message>
+        <message>
+            <source>Hot corners</source>
+            <translation>சூடான மூலைகள்</translation>
+        </message>
+        <message>
+            <source>To change this, open %1.</source>
+            <translation>இதை மாற்ற, %1 என்பதைத் திறக்கவும்.</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>அமைப்புகள்</translation>
+        </message>
+        <message>
+            <source>when nobody had used it for a while</source>
+            <translation>சிறிது நேரமாக யாரும் பயன்படுத்தாதபோது</translation>
+        </message>
+        <message>
+            <source>when %1 asked it to</source>
+            <translation>%1 கேட்டபோது</translation>
+        </message>
+        <message>
+            <source>The lid had been opened.</source>
+            <translation>அதற்கு முன் மூடி திறக்கப்பட்டது.</translation>
+        </message>
+        <message>
+            <source>Power and battery</source>
+            <translation>ஆற்றல் மற்றும் பேட்டரி</translation>
+        </message>
+        <message>
+            <source>More power settings</source>
+            <translation>மேலும் ஆற்றல் அமைப்புகள்</translation>
+        </message>
+        <message>
+            <source>The screen saver came on</source>
+            <translation>திரைக் காப்பான் தோன்றியது</translation>
+        </message>
+        <message>
+            <source>The screen saver came on at %1.</source>
+            <translation>திரைக் காப்பான் %1 மணிக்குத் தோன்றியது.</translation>
+        </message>
+        <message>
+            <source>It stopped %1.</source>
+            <translation>அது %1 நின்றது.</translation>
+        </message>
+        <message>
+            <source>Showed the screen saver until someone came back.</source>
+            <translation>யாராவது திரும்பி வரும் வரை திரைக் காப்பானைக் காட்டியது.</translation>
+        </message>
+        <message>
+            <source>Privacy and security</source>
+            <translation>தனியுரிமை மற்றும் பாதுகாப்பு</translation>
+        </message>
+        <message>
+            <source>Screen lock</source>
+            <translation>திரைப் பூட்டு</translation>
+        </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>கணினி பயன்பாட்டில் இல்லாதபோது</translation>
+        </message>
+        <message>
+            <source>Personalisation</source>
+            <translation>தனிப்பயனாக்கம்</translation>
+        </message>
+        <message>
+            <source>Screen saver</source>
+            <translation>திரைக் காப்பான்</translation>
+        </message>
+        <message>
+            <source>It was unlocked %1.</source>
+            <translation>அது %1 திறக்கப்பட்டது.</translation>
+        </message>
+        <message>
+            <source>The screen was locked</source>
+            <translation>திரை பூட்டப்பட்டது</translation>
+        </message>
+        <message>
+            <source>The screen locked at %1.</source>
+            <translation>திரை %1 மணிக்குப் பூட்டப்பட்டது.</translation>
+        </message>
+        <message>
+            <source>Kept everything open behind the lock screen.</source>
+            <translation>பூட்டுத் திரைக்குப் பின்னால் எல்லாவற்றையும் திறந்தே வைத்தது.</translation>
+        </message>
+        <message>
+            <source>Lock the screen after</source>
+            <translation>இதற்குப் பிறகு திரையைப் பூட்டு</translation>
+        </message>
+        <message>
+            <source>Lock after waking from sleep</source>
+            <translation>உறக்கத்திலிருந்து எழுந்ததும் பூட்டு</translation>
+        </message>
+        <message>
+            <source>Ask for my password when I come back</source>
+            <translation>நான் திரும்பும்போது என் கடவுச்சொல்லைக் கேள்</translation>
         </message>
     </context>
     <context>
@@ -24091,6 +24235,14 @@
         <message>
             <source>Options for %1</source>
             <translation>%1 க்கான விருப்பங்கள்</translation>
+        </message>
+        <message>
+            <source>No hours are kept free of restarts. At any time of day, Wild OS can ask you to restart, or restart while no one is using the PC.</source>
+            <translation>மறுதொடக்கம் இல்லாத நேரம் எதுவும் ஒதுக்கப்படவில்லை. நாளின் எந்த நேரத்திலும் Wild OS உங்களை மறுதொடக்கம் செய்யக் கேட்கலாம், அல்லது கணினியை யாரும் பயன்படுத்தாதபோது மறுதொடக்கம் செய்யலாம்.</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>ஒருபோதும் இல்லை</translation>
         </message>
     </context>
     <context>

@@ -7828,6 +7828,14 @@
             <source>That folder can't be written to. Choose another one.</source>
             <translation>Ebbe a mappába nem lehet írni. Válasszon másikat.</translation>
         </message>
+        <message>
+            <source>No sleep, screen saver or lock %1.</source>
+            <translation>Nincs alvás, képernyővédő vagy zárolás %1.</translation>
+        </message>
+        <message>
+            <source>Sleep and lock</source>
+            <translation>Alvás és zárolás</translation>
+        </message>
     </context>
     <context>
         <name>HistoryWords</name>
@@ -9502,6 +9510,142 @@
         <message>
             <source>%1 was turned off for work networks</source>
             <translation>A(z) %1 ki lett kapcsolva a munkahelyi hálózatokhoz</translation>
+        </message>
+        <message>
+            <source>Nobody had used the PC for a while.</source>
+            <translation>Egy ideje senki sem használta a gépet.</translation>
+        </message>
+        <message>
+            <source>The screen saver ended, and it is set to ask for the password.</source>
+            <translation>A képernyővédő véget ért, és úgy van beállítva, hogy kérje a jelszót.</translation>
+        </message>
+        <message>
+            <source>The screen was locked, and the screen saver is set to show then.</source>
+            <translation>A képernyő zárolva volt, és a képernyővédő úgy van beállítva, hogy ilyenkor megjelenjen.</translation>
+        </message>
+        <message>
+            <source>The PC was going to sleep.</source>
+            <translation>A gép éppen alvó állapotba lépett.</translation>
+        </message>
+        <message>
+            <source>The lid was closed.</source>
+            <translation>Lecsukták a fedelet.</translation>
+        </message>
+        <message>
+            <source>The power button was pressed.</source>
+            <translation>Megnyomták a bekapcsológombot.</translation>
+        </message>
+        <message>
+            <source>The pointer was moved to a hot corner.</source>
+            <translation>Az egérmutató egy aktív sarokba került.</translation>
+        </message>
+        <message>
+            <source>Someone at the PC, or an app, asked for it.</source>
+            <translation>Valaki a gépnél vagy egy alkalmazás kérte.</translation>
+        </message>
+        <message>
+            <source>System</source>
+            <translation>Rendszer</translation>
+        </message>
+        <message>
+            <source>Multitasking</source>
+            <translation>Többfeladatos működés</translation>
+        </message>
+        <message>
+            <source>Hot corners</source>
+            <translation>Aktív sarkok</translation>
+        </message>
+        <message>
+            <source>To change this, open %1.</source>
+            <translation>A módosításhoz nyissa meg ezt: %1.</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Beállítások</translation>
+        </message>
+        <message>
+            <source>when nobody had used it for a while</source>
+            <translation>amikor egy ideje senki sem használta</translation>
+        </message>
+        <message>
+            <source>when %1 asked it to</source>
+            <translation>amikor %1 kérte</translation>
+        </message>
+        <message>
+            <source>The lid had been opened.</source>
+            <translation>Előtte felnyitották a fedelet.</translation>
+        </message>
+        <message>
+            <source>Power and battery</source>
+            <translation>Energiagazdálkodás és akkumulátor</translation>
+        </message>
+        <message>
+            <source>More power settings</source>
+            <translation>További energiabeállítások</translation>
+        </message>
+        <message>
+            <source>The screen saver came on</source>
+            <translation>Elindult a képernyővédő</translation>
+        </message>
+        <message>
+            <source>The screen saver came on at %1.</source>
+            <translation>A képernyővédő elindult ekkor: %1.</translation>
+        </message>
+        <message>
+            <source>It stopped %1.</source>
+            <translation>Leállt: %1.</translation>
+        </message>
+        <message>
+            <source>Showed the screen saver until someone came back.</source>
+            <translation>A képernyővédőt mutatta, amíg valaki vissza nem tért.</translation>
+        </message>
+        <message>
+            <source>Privacy and security</source>
+            <translation>Adatvédelem és biztonság</translation>
+        </message>
+        <message>
+            <source>Screen lock</source>
+            <translation>Képernyőzár</translation>
+        </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>Amikor a gép tétlen</translation>
+        </message>
+        <message>
+            <source>Personalisation</source>
+            <translation>Testreszabás</translation>
+        </message>
+        <message>
+            <source>Screen saver</source>
+            <translation>Képernyővédő</translation>
+        </message>
+        <message>
+            <source>It was unlocked %1.</source>
+            <translation>Feloldva: %1.</translation>
+        </message>
+        <message>
+            <source>The screen was locked</source>
+            <translation>A képernyő zárolva lett</translation>
+        </message>
+        <message>
+            <source>The screen locked at %1.</source>
+            <translation>A képernyő zárolva lett ekkor: %1.</translation>
+        </message>
+        <message>
+            <source>Kept everything open behind the lock screen.</source>
+            <translation>Mindent nyitva tartott a zárolási képernyő mögött.</translation>
+        </message>
+        <message>
+            <source>Lock the screen after</source>
+            <translation>A képernyő zárolása ennyi idő után</translation>
+        </message>
+        <message>
+            <source>Lock after waking from sleep</source>
+            <translation>Zárolás alvó állapotból felébredés után</translation>
+        </message>
+        <message>
+            <source>Ask for my password when I come back</source>
+            <translation>Jelszó kérése, amikor visszatérek</translation>
         </message>
     </context>
     <context>
@@ -24075,6 +24219,14 @@
         <message>
             <source>Options for %1</source>
             <translation>%1 beállításai</translation>
+        </message>
+        <message>
+            <source>No hours are kept free of restarts. At any time of day, Wild OS can ask you to restart, or restart while no one is using the PC.</source>
+            <translation>Nincsenek újraindítástól mentes órák. A Wild OS a nap bármely szakában kérheti az újraindítást, vagy újraindíthat, amíg senki sem használja a gépet.</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>Soha</translation>
         </message>
     </context>
     <context>

@@ -7832,6 +7832,14 @@
             <source>That folder can't be written to. Choose another one.</source>
             <translation>No se puede escribir en esa carpeta. Elige otra.</translation>
         </message>
+        <message>
+            <source>No sleep, screen saver or lock %1.</source>
+            <translation>Sin suspensión, protector de pantalla ni bloqueo %1.</translation>
+        </message>
+        <message>
+            <source>Sleep and lock</source>
+            <translation>Suspensión y bloqueo</translation>
+        </message>
     </context>
     <context>
         <name>HistoryWords</name>
@@ -9510,6 +9518,142 @@
         <message>
             <source>%1 was turned off for work networks</source>
             <translation>Se desactivó %1 para redes de trabajo</translation>
+        </message>
+        <message>
+            <source>Nobody had used the PC for a while.</source>
+            <translation>Nadie había usado el equipo durante un rato.</translation>
+        </message>
+        <message>
+            <source>The screen saver ended, and it is set to ask for the password.</source>
+            <translation>El protector de pantalla terminó y está configurado para pedir la contraseña.</translation>
+        </message>
+        <message>
+            <source>The screen was locked, and the screen saver is set to show then.</source>
+            <translation>La pantalla estaba bloqueada y el protector de pantalla está configurado para mostrarse entonces.</translation>
+        </message>
+        <message>
+            <source>The PC was going to sleep.</source>
+            <translation>El equipo se estaba suspendiendo.</translation>
+        </message>
+        <message>
+            <source>The lid was closed.</source>
+            <translation>Se cerró la tapa.</translation>
+        </message>
+        <message>
+            <source>The power button was pressed.</source>
+            <translation>Se pulsó el botón de encendido.</translation>
+        </message>
+        <message>
+            <source>The pointer was moved to a hot corner.</source>
+            <translation>Se movió el puntero a una esquina activa.</translation>
+        </message>
+        <message>
+            <source>Someone at the PC, or an app, asked for it.</source>
+            <translation>Lo pidió alguien en el equipo o una aplicación.</translation>
+        </message>
+        <message>
+            <source>System</source>
+            <translation>Sistema</translation>
+        </message>
+        <message>
+            <source>Multitasking</source>
+            <translation>Multitarea</translation>
+        </message>
+        <message>
+            <source>Hot corners</source>
+            <translation>Esquinas activas</translation>
+        </message>
+        <message>
+            <source>To change this, open %1.</source>
+            <translation>Para cambiarlo, abre %1.</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Configuración</translation>
+        </message>
+        <message>
+            <source>when nobody had used it for a while</source>
+            <translation>cuando nadie lo había usado durante un rato</translation>
+        </message>
+        <message>
+            <source>when %1 asked it to</source>
+            <translation>cuando %1 lo pidió</translation>
+        </message>
+        <message>
+            <source>The lid had been opened.</source>
+            <translation>Se había abierto la tapa.</translation>
+        </message>
+        <message>
+            <source>Power and battery</source>
+            <translation>Energía y batería</translation>
+        </message>
+        <message>
+            <source>More power settings</source>
+            <translation>Más opciones de energía</translation>
+        </message>
+        <message>
+            <source>The screen saver came on</source>
+            <translation>Se activó el protector de pantalla</translation>
+        </message>
+        <message>
+            <source>The screen saver came on at %1.</source>
+            <translation>El protector de pantalla se activó a las %1.</translation>
+        </message>
+        <message>
+            <source>It stopped %1.</source>
+            <translation>Se detuvo %1.</translation>
+        </message>
+        <message>
+            <source>Showed the screen saver until someone came back.</source>
+            <translation>Mostró el protector de pantalla hasta que alguien volvió.</translation>
+        </message>
+        <message>
+            <source>Privacy and security</source>
+            <translation>Privacidad y seguridad</translation>
+        </message>
+        <message>
+            <source>Screen lock</source>
+            <translation>Bloqueo de pantalla</translation>
+        </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>Cuando el PC está inactivo</translation>
+        </message>
+        <message>
+            <source>Personalisation</source>
+            <translation>Personalización</translation>
+        </message>
+        <message>
+            <source>Screen saver</source>
+            <translation>Protector de pantalla</translation>
+        </message>
+        <message>
+            <source>It was unlocked %1.</source>
+            <translation>Se desbloqueó %1.</translation>
+        </message>
+        <message>
+            <source>The screen was locked</source>
+            <translation>Se bloqueó la pantalla</translation>
+        </message>
+        <message>
+            <source>The screen locked at %1.</source>
+            <translation>La pantalla se bloqueó a las %1.</translation>
+        </message>
+        <message>
+            <source>Kept everything open behind the lock screen.</source>
+            <translation>Mantuvo todo abierto detrás de la pantalla de bloqueo.</translation>
+        </message>
+        <message>
+            <source>Lock the screen after</source>
+            <translation>Bloquear la pantalla tras</translation>
+        </message>
+        <message>
+            <source>Lock after waking from sleep</source>
+            <translation>Bloquear al reactivar tras la suspensión</translation>
+        </message>
+        <message>
+            <source>Ask for my password when I come back</source>
+            <translation>Pedir mi contraseña al volver</translation>
         </message>
     </context>
     <context>
@@ -24091,6 +24235,14 @@
         <message>
             <source>Options for %1</source>
             <translation>Opciones de %1</translation>
+        </message>
+        <message>
+            <source>No hours are kept free of restarts. At any time of day, Wild OS can ask you to restart, or restart while no one is using the PC.</source>
+            <translation>No hay horas libres de reinicios. A cualquier hora del día, Wild OS puede pedirte que reinicies o reiniciar mientras nadie usa el equipo.</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>Nunca</translation>
         </message>
     </context>
     <context>

@@ -7828,6 +7828,14 @@
             <source>That folder can't be written to. Choose another one.</source>
             <translation>해당 폴더에는 쓸 수 없습니다. 다른 폴더를 선택하세요.</translation>
         </message>
+        <message>
+            <source>No sleep, screen saver or lock %1.</source>
+            <translation>%1 절전, 화면 보호기, 잠금이 없습니다.</translation>
+        </message>
+        <message>
+            <source>Sleep and lock</source>
+            <translation>절전 및 잠금</translation>
+        </message>
     </context>
     <context>
         <name>HistoryWords</name>
@@ -9502,6 +9510,142 @@
         <message>
             <source>%1 was turned off for work networks</source>
             <translation>직장 네트워크에서 %1을(를) 껐습니다</translation>
+        </message>
+        <message>
+            <source>Nobody had used the PC for a while.</source>
+            <translation>한동안 아무도 PC를 사용하지 않았습니다.</translation>
+        </message>
+        <message>
+            <source>The screen saver ended, and it is set to ask for the password.</source>
+            <translation>화면 보호기가 끝났으며, 암호를 묻도록 설정되어 있습니다.</translation>
+        </message>
+        <message>
+            <source>The screen was locked, and the screen saver is set to show then.</source>
+            <translation>화면이 잠겨 있었고, 그때 화면 보호기를 표시하도록 설정되어 있습니다.</translation>
+        </message>
+        <message>
+            <source>The PC was going to sleep.</source>
+            <translation>PC가 절전 모드로 전환되는 중이었습니다.</translation>
+        </message>
+        <message>
+            <source>The lid was closed.</source>
+            <translation>덮개를 닫았습니다.</translation>
+        </message>
+        <message>
+            <source>The power button was pressed.</source>
+            <translation>전원 단추를 눌렀습니다.</translation>
+        </message>
+        <message>
+            <source>The pointer was moved to a hot corner.</source>
+            <translation>포인터를 핫 코너로 옮겼습니다.</translation>
+        </message>
+        <message>
+            <source>Someone at the PC, or an app, asked for it.</source>
+            <translation>PC를 사용하는 사람이나 앱이 요청했습니다.</translation>
+        </message>
+        <message>
+            <source>System</source>
+            <translation>시스템</translation>
+        </message>
+        <message>
+            <source>Multitasking</source>
+            <translation>멀티태스킹</translation>
+        </message>
+        <message>
+            <source>Hot corners</source>
+            <translation>핫 코너</translation>
+        </message>
+        <message>
+            <source>To change this, open %1.</source>
+            <translation>변경하려면 %1을(를) 여세요.</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>설정</translation>
+        </message>
+        <message>
+            <source>when nobody had used it for a while</source>
+            <translation>한동안 아무도 사용하지 않았을 때</translation>
+        </message>
+        <message>
+            <source>when %1 asked it to</source>
+            <translation>%1이(가) 요청했을 때</translation>
+        </message>
+        <message>
+            <source>The lid had been opened.</source>
+            <translation>그 전에 덮개를 열었습니다.</translation>
+        </message>
+        <message>
+            <source>Power and battery</source>
+            <translation>전원 및 배터리</translation>
+        </message>
+        <message>
+            <source>More power settings</source>
+            <translation>추가 전원 설정</translation>
+        </message>
+        <message>
+            <source>The screen saver came on</source>
+            <translation>화면 보호기가 켜졌습니다</translation>
+        </message>
+        <message>
+            <source>The screen saver came on at %1.</source>
+            <translation>%1에 화면 보호기가 켜졌습니다.</translation>
+        </message>
+        <message>
+            <source>It stopped %1.</source>
+            <translation>%1 멈췄습니다.</translation>
+        </message>
+        <message>
+            <source>Showed the screen saver until someone came back.</source>
+            <translation>누군가 돌아올 때까지 화면 보호기를 표시했습니다.</translation>
+        </message>
+        <message>
+            <source>Privacy and security</source>
+            <translation>개인 정보 및 보안</translation>
+        </message>
+        <message>
+            <source>Screen lock</source>
+            <translation>화면 잠금</translation>
+        </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>PC를 사용하지 않을 때</translation>
+        </message>
+        <message>
+            <source>Personalisation</source>
+            <translation>개인 설정</translation>
+        </message>
+        <message>
+            <source>Screen saver</source>
+            <translation>화면 보호기</translation>
+        </message>
+        <message>
+            <source>It was unlocked %1.</source>
+            <translation>%1 잠금이 해제되었습니다.</translation>
+        </message>
+        <message>
+            <source>The screen was locked</source>
+            <translation>화면이 잠겼습니다</translation>
+        </message>
+        <message>
+            <source>The screen locked at %1.</source>
+            <translation>%1에 화면이 잠겼습니다.</translation>
+        </message>
+        <message>
+            <source>Kept everything open behind the lock screen.</source>
+            <translation>잠금 화면 뒤에 모든 것을 열어 두었습니다.</translation>
+        </message>
+        <message>
+            <source>Lock the screen after</source>
+            <translation>다음 시간 후 화면 잠금</translation>
+        </message>
+        <message>
+            <source>Lock after waking from sleep</source>
+            <translation>절전 모드에서 깨어난 후 잠금</translation>
+        </message>
+        <message>
+            <source>Ask for my password when I come back</source>
+            <translation>돌아올 때 암호 요구</translation>
         </message>
     </context>
     <context>
@@ -24075,6 +24219,14 @@
         <message>
             <source>Options for %1</source>
             <translation>%1 옵션</translation>
+        </message>
+        <message>
+            <source>No hours are kept free of restarts. At any time of day, Wild OS can ask you to restart, or restart while no one is using the PC.</source>
+            <translation>다시 시작을 피하는 시간이 없습니다. Wild OS는 하루 중 언제든지 다시 시작하도록 요청하거나, 아무도 PC를 사용하지 않을 때 다시 시작할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>안 함</translation>
         </message>
     </context>
     <context>

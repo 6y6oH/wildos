@@ -2267,6 +2267,7 @@ void System::readUpdateSchedule()
     m_updatePolicy.insert(QStringLiteral("pausedUntil"), paused);
     m_updatePolicy.insert(QStringLiteral("paused"), paused.isValid());
     m_updatePolicy.insert(QStringLiteral("activeAuto"), UpdateSchedule::automatic());
+    m_updatePolicy.insert(QStringLiteral("activeNever"), UpdateSchedule::never());
     m_updatePolicy.insert(QStringLiteral("activeLearned"), hours.learned);
     m_updatePolicy.insert(QStringLiteral("activeStart"), hours.start);
     m_updatePolicy.insert(QStringLiteral("activeEnd"), hours.end);

@@ -7828,6 +7828,14 @@
             <source>That folder can't be written to. Choose another one.</source>
             <translation>Không thể ghi vào thư mục đó. Hãy chọn thư mục khác.</translation>
         </message>
+        <message>
+            <source>No sleep, screen saver or lock %1.</source>
+            <translation>Không có lần ngủ, trình bảo vệ màn hình hay khóa nào %1.</translation>
+        </message>
+        <message>
+            <source>Sleep and lock</source>
+            <translation>Ngủ và khóa</translation>
+        </message>
     </context>
     <context>
         <name>HistoryWords</name>
@@ -9502,6 +9510,142 @@
         <message>
             <source>%1 was turned off for work networks</source>
             <translation>%1 đã được tắt cho mạng nơi làm việc</translation>
+        </message>
+        <message>
+            <source>Nobody had used the PC for a while.</source>
+            <translation>Đã một lúc không có ai dùng PC.</translation>
+        </message>
+        <message>
+            <source>The screen saver ended, and it is set to ask for the password.</source>
+            <translation>Trình bảo vệ màn hình đã kết thúc và được đặt để hỏi mật khẩu.</translation>
+        </message>
+        <message>
+            <source>The screen was locked, and the screen saver is set to show then.</source>
+            <translation>Màn hình đã khóa và trình bảo vệ màn hình được đặt để hiện lúc đó.</translation>
+        </message>
+        <message>
+            <source>The PC was going to sleep.</source>
+            <translation>PC đang chuyển sang chế độ ngủ.</translation>
+        </message>
+        <message>
+            <source>The lid was closed.</source>
+            <translation>Nắp máy đã được đóng.</translation>
+        </message>
+        <message>
+            <source>The power button was pressed.</source>
+            <translation>Nút nguồn đã được nhấn.</translation>
+        </message>
+        <message>
+            <source>The pointer was moved to a hot corner.</source>
+            <translation>Con trỏ đã được đưa vào góc nóng.</translation>
+        </message>
+        <message>
+            <source>Someone at the PC, or an app, asked for it.</source>
+            <translation>Ai đó tại PC hoặc một ứng dụng đã yêu cầu.</translation>
+        </message>
+        <message>
+            <source>System</source>
+            <translation>Hệ thống</translation>
+        </message>
+        <message>
+            <source>Multitasking</source>
+            <translation>Đa nhiệm</translation>
+        </message>
+        <message>
+            <source>Hot corners</source>
+            <translation>Góc nóng</translation>
+        </message>
+        <message>
+            <source>To change this, open %1.</source>
+            <translation>Để thay đổi, hãy mở %1.</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Cài đặt</translation>
+        </message>
+        <message>
+            <source>when nobody had used it for a while</source>
+            <translation>khi đã một lúc không có ai dùng</translation>
+        </message>
+        <message>
+            <source>when %1 asked it to</source>
+            <translation>khi %1 yêu cầu</translation>
+        </message>
+        <message>
+            <source>The lid had been opened.</source>
+            <translation>Trước đó nắp máy đã được mở.</translation>
+        </message>
+        <message>
+            <source>Power and battery</source>
+            <translation>Nguồn và pin</translation>
+        </message>
+        <message>
+            <source>More power settings</source>
+            <translation>Thêm cài đặt nguồn</translation>
+        </message>
+        <message>
+            <source>The screen saver came on</source>
+            <translation>Trình bảo vệ màn hình đã bật</translation>
+        </message>
+        <message>
+            <source>The screen saver came on at %1.</source>
+            <translation>Trình bảo vệ màn hình đã bật lúc %1.</translation>
+        </message>
+        <message>
+            <source>It stopped %1.</source>
+            <translation>Nó đã dừng %1.</translation>
+        </message>
+        <message>
+            <source>Showed the screen saver until someone came back.</source>
+            <translation>Đã hiện trình bảo vệ màn hình cho đến khi có người quay lại.</translation>
+        </message>
+        <message>
+            <source>Privacy and security</source>
+            <translation>Quyền riêng tư và bảo mật</translation>
+        </message>
+        <message>
+            <source>Screen lock</source>
+            <translation>Khóa màn hình</translation>
+        </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>Khi không dùng PC</translation>
+        </message>
+        <message>
+            <source>Personalisation</source>
+            <translation>Cá nhân hóa</translation>
+        </message>
+        <message>
+            <source>Screen saver</source>
+            <translation>Trình bảo vệ màn hình</translation>
+        </message>
+        <message>
+            <source>It was unlocked %1.</source>
+            <translation>Màn hình được mở khóa %1.</translation>
+        </message>
+        <message>
+            <source>The screen was locked</source>
+            <translation>Màn hình đã bị khóa</translation>
+        </message>
+        <message>
+            <source>The screen locked at %1.</source>
+            <translation>Màn hình đã khóa lúc %1.</translation>
+        </message>
+        <message>
+            <source>Kept everything open behind the lock screen.</source>
+            <translation>Giữ mọi thứ mở phía sau màn hình khóa.</translation>
+        </message>
+        <message>
+            <source>Lock the screen after</source>
+            <translation>Khóa màn hình sau</translation>
+        </message>
+        <message>
+            <source>Lock after waking from sleep</source>
+            <translation>Khóa sau khi thoát chế độ ngủ</translation>
+        </message>
+        <message>
+            <source>Ask for my password when I come back</source>
+            <translation>Hỏi mật khẩu khi tôi quay lại</translation>
         </message>
     </context>
     <context>
@@ -24075,6 +24219,14 @@
         <message>
             <source>Options for %1</source>
             <translation>Tùy chọn cho %1</translation>
+        </message>
+        <message>
+            <source>No hours are kept free of restarts. At any time of day, Wild OS can ask you to restart, or restart while no one is using the PC.</source>
+            <translation>Không có giờ nào tránh khởi động lại. Vào bất kỳ lúc nào trong ngày, Wild OS có thể yêu cầu bạn khởi động lại, hoặc khởi động lại khi không ai dùng PC.</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>Không bao giờ</translation>
         </message>
     </context>
     <context>

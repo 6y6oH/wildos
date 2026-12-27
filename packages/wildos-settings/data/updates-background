@@ -32,7 +32,7 @@ systemd; changes only the files named below.
                                   with someone at work by then (#232).
 
 Settings writes /etc/wildos/updates-schedule ([Updates] PausedUntil, the
-epoch the pause ends; ActiveHours, "8-17" or "auto") through
+epoch the pause ends; ActiveHours, "8-17", "auto" or "never") through
 settings-update-schedule, and /etc/wildos/updates-auto-install and the
 restart choice (52wildos-restart, there only for "Restart when no one is
 using the PC") through settings-update-policy. What learn finds is kept in
@@ -124,8 +124,11 @@ def parse_hours(text):
 
 
 def active_hours():
-    """The hours restarts stay out of, as (start, end) on the hour."""
+    """The hours restarts stay out of, as (start, end) on the hour, or None
+    for no such hours."""
     chosen = read_ini(SCHEDULE).get("Updates", "ActiveHours", fallback="")
+    if chosen.strip() == "never":
+        return None
     if chosen.strip() == "auto":
         learned = read_ini(LEARNED)
         if number(learned.get("Learned", "Samples", fallback="0")) >= ENOUGH_SAMPLES:
@@ -137,6 +140,8 @@ def active_hours():
 
 
 def inside(hour, hours):
+    if hours is None:
+        return False
     start, end = hours
     return start <= hour < end if start < end else hour >= start or hour < end
 

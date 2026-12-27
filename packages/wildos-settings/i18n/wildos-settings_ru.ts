@@ -7836,6 +7836,14 @@
             <source>That folder can't be written to. Choose another one.</source>
             <translation>В эту папку нельзя записывать. Выберите другую.</translation>
         </message>
+        <message>
+            <source>No sleep, screen saver or lock %1.</source>
+            <translation>Не было сна, заставки или блокировки %1.</translation>
+        </message>
+        <message>
+            <source>Sleep and lock</source>
+            <translation>Сон и блокировка</translation>
+        </message>
     </context>
     <context>
         <name>HistoryWords</name>
@@ -9518,6 +9526,142 @@
         <message>
             <source>%1 was turned off for work networks</source>
             <translation>Выключено для рабочих сетей: %1</translation>
+        </message>
+        <message>
+            <source>Nobody had used the PC for a while.</source>
+            <translation>Компьютером некоторое время никто не пользовался.</translation>
+        </message>
+        <message>
+            <source>The screen saver ended, and it is set to ask for the password.</source>
+            <translation>Заставка завершилась, и для неё включён запрос пароля.</translation>
+        </message>
+        <message>
+            <source>The screen was locked, and the screen saver is set to show then.</source>
+            <translation>Экран был заблокирован, а заставка настроена появляться в этом случае.</translation>
+        </message>
+        <message>
+            <source>The PC was going to sleep.</source>
+            <translation>Компьютер переходил в спящий режим.</translation>
+        </message>
+        <message>
+            <source>The lid was closed.</source>
+            <translation>Крышка была закрыта.</translation>
+        </message>
+        <message>
+            <source>The power button was pressed.</source>
+            <translation>Была нажата кнопка питания.</translation>
+        </message>
+        <message>
+            <source>The pointer was moved to a hot corner.</source>
+            <translation>Указатель переместили в активный угол.</translation>
+        </message>
+        <message>
+            <source>Someone at the PC, or an app, asked for it.</source>
+            <translation>Об этом попросил кто-то за компьютером или приложение.</translation>
+        </message>
+        <message>
+            <source>System</source>
+            <translation>Система</translation>
+        </message>
+        <message>
+            <source>Multitasking</source>
+            <translation>Многозадачность</translation>
+        </message>
+        <message>
+            <source>Hot corners</source>
+            <translation>Активные углы</translation>
+        </message>
+        <message>
+            <source>To change this, open %1.</source>
+            <translation>Чтобы изменить это, откройте %1.</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Параметры</translation>
+        </message>
+        <message>
+            <source>when nobody had used it for a while</source>
+            <translation>когда им некоторое время никто не пользовался</translation>
+        </message>
+        <message>
+            <source>when %1 asked it to</source>
+            <translation>по запросу пользователя %1</translation>
+        </message>
+        <message>
+            <source>The lid had been opened.</source>
+            <translation>Перед этим открыли крышку.</translation>
+        </message>
+        <message>
+            <source>Power and battery</source>
+            <translation>Питание и батарея</translation>
+        </message>
+        <message>
+            <source>More power settings</source>
+            <translation>Дополнительные параметры питания</translation>
+        </message>
+        <message>
+            <source>The screen saver came on</source>
+            <translation>Включилась заставка</translation>
+        </message>
+        <message>
+            <source>The screen saver came on at %1.</source>
+            <translation>Заставка включилась в %1.</translation>
+        </message>
+        <message>
+            <source>It stopped %1.</source>
+            <translation>Она остановилась %1.</translation>
+        </message>
+        <message>
+            <source>Showed the screen saver until someone came back.</source>
+            <translation>Показывала заставку, пока кто-то не вернулся.</translation>
+        </message>
+        <message>
+            <source>Privacy and security</source>
+            <translation>Конфиденциальность и защита</translation>
+        </message>
+        <message>
+            <source>Screen lock</source>
+            <translation>Блокировка экрана</translation>
+        </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>Когда компьютер не используется</translation>
+        </message>
+        <message>
+            <source>Personalisation</source>
+            <translation>Персонализация</translation>
+        </message>
+        <message>
+            <source>Screen saver</source>
+            <translation>Заставка</translation>
+        </message>
+        <message>
+            <source>It was unlocked %1.</source>
+            <translation>Он был разблокирован %1.</translation>
+        </message>
+        <message>
+            <source>The screen was locked</source>
+            <translation>Экран был заблокирован</translation>
+        </message>
+        <message>
+            <source>The screen locked at %1.</source>
+            <translation>Экран заблокировался в %1.</translation>
+        </message>
+        <message>
+            <source>Kept everything open behind the lock screen.</source>
+            <translation>Оставила всё открытым за экраном блокировки.</translation>
+        </message>
+        <message>
+            <source>Lock the screen after</source>
+            <translation>Блокировать экран через</translation>
+        </message>
+        <message>
+            <source>Lock after waking from sleep</source>
+            <translation>Блокировать после выхода из спящего режима</translation>
+        </message>
+        <message>
+            <source>Ask for my password when I come back</source>
+            <translation>Запрашивать пароль при возвращении</translation>
         </message>
     </context>
     <context>
@@ -24107,6 +24251,14 @@
         <message>
             <source>Options for %1</source>
             <translation>Параметры для «%1»</translation>
+        </message>
+        <message>
+            <source>No hours are kept free of restarts. At any time of day, Wild OS can ask you to restart, or restart while no one is using the PC.</source>
+            <translation>Часов без перезагрузки нет. В любое время суток Wild OS может попросить вас перезагрузить компьютер или перезагрузить его, пока им никто не пользуется.</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>Никогда</translation>
         </message>
     </context>
     <context>

@@ -14,16 +14,22 @@
 #include <input_event.h>
 #include <input_event_spy.h>
 
+#include <systemd/sd-journal.h>
+
 #include <KConfigGroup>
 #include <KGlobalAccel>
 #include <KSharedConfig>
 
 #include <QAction>
+#include <QCoreApplication>
 #include <QDBusConnection>
 #include <QDBusMessage>
 #include <QDBusPendingCallWatcher>
 #include <QDBusPendingReply>
 #include <QDBusVariant>
+#include <QDateTime>
+#include <QJsonDocument>
+#include <QJsonObject>
 
 #include <cmath>
 #include <utility>
@@ -46,6 +52,30 @@ constexpr int lockWaitMs = 3000;
 // A lock the saver's own wake asked for that is slower than lockWaitMs is
 // still known as such for this long, so it doesn't bring the saver back.
 constexpr qint64 lockAskedMs = 15000;
+// Shorter than the shortest wait Settings offers for locking, a minute.
+constexpr auto awayAfter = 50s;
+// A hot corner's lock or saver follows within this long.
+constexpr qint64 cornerMs = 3000;
+
+// For Settings > System > History, which reads the journal
+// (settings-history): one line as a lock or the saver begins and one as it
+// ends, under the same key.
+void note(const QString &what, const QString &reason, qint64 start, qint64 end = 0)
+{
+    QJsonObject line{{QStringLiteral("what"), what}, {QStringLiteral("reason"), reason}, {QStringLiteral("start"), start / 1000.0}};
+    if (end > 0) {
+        line.insert(QStringLiteral("end"), end / 1000.0);
+    }
+    const QByteArray text = QJsonDocument(line).toJson(QJsonDocument::Compact);
+    sd_journal_send("MESSAGE=SCREEN %s", text.constData(), "PRIORITY=6", "SYSLOG_IDENTIFIER=wildos-screen", nullptr);
+}
+
+// The hot corners, another plugin in KWin, leave the time one last acted.
+bool fromCorner()
+{
+    const qint64 at = QCoreApplication::instance()->property("wildosHotCornerAt").toLongLong();
+    return at > 0 && QDateTime::currentMSecsSinceEpoch() - at < cornerMs;
+}
 }
 
 // Watches all input while the saver runs. KWin hands it every event before
@@ -121,10 +151,11 @@ ScreenSaverEffect::ScreenSaverEffect()
     // shows the lock screen, which still wants the password.
     connect(KWin::effects, &KWin::EffectsHandler::screenLockingChanged, this, [this](bool locked) {
         watchLockedIdle();
+        const bool askedFor = locked && m_lockAsked.isValid() && m_lockAsked.elapsed() < lockAskedMs;
+        noteLock(locked, askedFor);
         if (!locked) {
             return;
         }
-        const bool askedFor = m_lockAsked.isValid() && m_lockAsked.elapsed() < lockAskedMs;
         m_lockAsked.invalidate();
         if (isRunning()) {
             if (m_locking) {
@@ -133,12 +164,24 @@ ScreenSaverEffect::ScreenSaverEffect()
             return;
         }
         if (!askedFor && m_enabled && m_onLock && !blocked()) {
-            start(QStringLiteral("the screen locked"), true);
+            start(QStringLiteral("the screen locked"), QStringLiteral("locked"), true);
         }
     });
 
     watchScreens();
     watchBattery();
+
+    m_away = std::make_unique<KWin::IdleDetector>(awayAfter);
+    connect(m_away.get(), &KWin::IdleDetector::idle, this, [this]() {
+        m_awayNow = true;
+    });
+    connect(m_away.get(), &KWin::IdleDetector::resumed, this, [this]() {
+        m_awayNow = false;
+    });
+    KWin::input()->addIdleDetector(m_away.get());
+    QDBusConnection::systemBus().connect(QStringLiteral("org.freedesktop.login1"), QStringLiteral("/org/freedesktop/login1"),
+                                         QStringLiteral("org.freedesktop.login1.Manager"), QStringLiteral("PrepareForSleep"), this,
+                                         SLOT(preparingForSleep(bool)));
 
     // No key of its own until one is chosen in Settings > Keyboard >
     // Keyboard shortcuts.
@@ -157,6 +200,7 @@ ScreenSaverEffect::~ScreenSaverEffect()
 {
     showPointer();
     QDBusConnection::sessionBus().unregisterObject(QStringLiteral("/WildOS/ScreenSaver"));
+    KWin::input()->removeIdleDetector(m_away.get());
     if (m_idle) {
         KWin::input()->removeIdleDetector(m_idle.get());
     }
@@ -230,7 +274,7 @@ void ScreenSaverEffect::watchLockedIdle()
     m_lockedIdle = std::make_unique<KWin::IdleDetector>(1min);
     connect(m_lockedIdle.get(), &KWin::IdleDetector::idle, this, [this]() {
         if (!isRunning() && m_screensOn && !blocked()) {
-            start(QStringLiteral("the lock screen was left alone for 1 minute"));
+            start(QStringLiteral("the lock screen was left alone for 1 minute"), QStringLiteral("locked"));
         }
     });
     KWin::input()->addIdleDetector(m_lockedIdle.get());
@@ -277,7 +321,7 @@ void ScreenSaverEffect::tryStart()
     }
     if (KWin::effects->isScreenLocked()) {
         m_retry.stop();
-        start(QStringLiteral("nobody used the locked PC for %1 min").arg(m_minutes));
+        start(QStringLiteral("nobody used the locked PC for %1 min").arg(m_minutes), QStringLiteral("idle"));
         return;
     }
     askApps();
@@ -311,11 +355,11 @@ void ScreenSaverEffect::askApps()
             return;
         }
         m_retry.stop();
-        start(QStringLiteral("nobody used the PC for %1 min").arg(m_minutes));
+        start(QStringLiteral("nobody used the PC for %1 min").arg(m_minutes), QStringLiteral("idle"));
     });
 }
 
-void ScreenSaverEffect::start(const QString &why, bool grace)
+void ScreenSaverEffect::start(const QString &why, const QString &reason, bool grace)
 {
     // In the journal, for whoever asks why it came on (#607).
     qInfo().noquote() << "Wild OS screen saver started:" << why;
@@ -328,6 +372,11 @@ void ScreenSaverEffect::start(const QString &why, bool grace)
         KWin::input()->installInputEventSpy(m_spy.get());
     }
     setRunning(true);
+    if (isRunning() && !reason.isEmpty()) {
+        m_saverAt = QDateTime::currentMSecsSinceEpoch();
+        m_saverReason = reason;
+        note(QStringLiteral("saver"), reason, m_saverAt);
+    }
     // KWin counts these, so each one is matched in showPointer.
     if (isRunning() && !m_pointerHidden) {
         m_pointerHidden = true;
@@ -350,7 +399,7 @@ void ScreenSaverEffect::Preview(const QString &saver)
     }
     m_previewSaver = saver.isEmpty() ? QStringLiteral("blank") : saver;
     Q_EMIT previewSaverChanged();
-    start(QStringLiteral("Preview in Settings"), true);
+    start(QStringLiteral("Preview in Settings"), {}, true);
 }
 
 // The shortcut and the hot corner both come here from inside KWin's input
@@ -365,7 +414,9 @@ void ScreenSaverEffect::Start()
             if (isRunning() || KWin::effects->hasActiveFullScreenEffect()) {
                 return;
             }
-            start(QStringLiteral("a shortcut or a hot corner"), true);
+            const bool corner = fromCorner();
+            start(corner ? QStringLiteral("a hot corner") : QStringLiteral("a shortcut"),
+                  corner ? QStringLiteral("corner") : QStringLiteral("asked"), true);
         },
         Qt::QueuedConnection);
 }
@@ -428,10 +479,47 @@ void ScreenSaverEffect::finish()
         m_spy.reset();
     }
     setRunning(false);
+    noteSaverEnd();
     showPointer();
     if (!m_previewSaver.isEmpty()) {
         m_previewSaver.clear();
         Q_EMIT previewSaverChanged();
+    }
+}
+
+void ScreenSaverEffect::noteSaverEnd()
+{
+    if (m_saverAt > 0) {
+        note(QStringLiteral("saver"), m_saverReason, m_saverAt, QDateTime::currentMSecsSinceEpoch());
+        m_saverAt = 0;
+    }
+}
+
+void ScreenSaverEffect::noteLock(bool locked, bool afterSaver)
+{
+    if (locked == (m_lockedAt > 0)) {
+        return;
+    }
+    const qint64 now = QDateTime::currentMSecsSinceEpoch();
+    if (!locked) {
+        note(QStringLiteral("lock"), {}, std::exchange(m_lockedAt, 0), now);
+        return;
+    }
+    m_lockedAt = now;
+    note(QStringLiteral("lock"),
+         afterSaver ? QStringLiteral("saver")
+             : fromCorner() ? QStringLiteral("corner")
+             : m_awayNow ? QStringLiteral("idle")
+             : QStringLiteral("asked"),
+         now);
+}
+
+// The journal says who asked for a sleep, and being left idle counts as the
+// person signed in, the same as choosing Sleep. This tells them apart.
+void ScreenSaverEffect::preparingForSleep(bool start)
+{
+    if (start) {
+        note(QStringLiteral("sleep"), m_awayNow ? QStringLiteral("idle") : QStringLiteral("asked"), QDateTime::currentMSecsSinceEpoch());
     }
 }
 

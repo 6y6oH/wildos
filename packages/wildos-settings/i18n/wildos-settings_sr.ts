@@ -7836,6 +7836,14 @@
             <source>That folder can't be written to. Choose another one.</source>
             <translation>У ту фасциклу не може да се пише. Изаберите другу.</translation>
         </message>
+        <message>
+            <source>No sleep, screen saver or lock %1.</source>
+            <translation>Нема спавања, чувара екрана ни закључавања %1.</translation>
+        </message>
+        <message>
+            <source>Sleep and lock</source>
+            <translation>Спавање и закључавање</translation>
+        </message>
     </context>
     <context>
         <name>HistoryWords</name>
@@ -9518,6 +9526,142 @@
         <message>
             <source>%1 was turned off for work networks</source>
             <translation>Искључено за пословне мреже: %1</translation>
+        </message>
+        <message>
+            <source>Nobody had used the PC for a while.</source>
+            <translation>Нико неко време није користио рачунар.</translation>
+        </message>
+        <message>
+            <source>The screen saver ended, and it is set to ask for the password.</source>
+            <translation>Чувар екрана се завршио, а подешен је да тражи лозинку.</translation>
+        </message>
+        <message>
+            <source>The screen was locked, and the screen saver is set to show then.</source>
+            <translation>Екран је био закључан, а чувар екрана је подешен да се тада прикаже.</translation>
+        </message>
+        <message>
+            <source>The PC was going to sleep.</source>
+            <translation>Рачунар је одлазио на спавање.</translation>
+        </message>
+        <message>
+            <source>The lid was closed.</source>
+            <translation>Поклопац је затворен.</translation>
+        </message>
+        <message>
+            <source>The power button was pressed.</source>
+            <translation>Притиснуто је дугме за напајање.</translation>
+        </message>
+        <message>
+            <source>The pointer was moved to a hot corner.</source>
+            <translation>Показивач је померен у активни угао.</translation>
+        </message>
+        <message>
+            <source>Someone at the PC, or an app, asked for it.</source>
+            <translation>То је затражио неко за рачунаром или апликација.</translation>
+        </message>
+        <message>
+            <source>System</source>
+            <translation>Систем</translation>
+        </message>
+        <message>
+            <source>Multitasking</source>
+            <translation>Мултитаскинг</translation>
+        </message>
+        <message>
+            <source>Hot corners</source>
+            <translation>Активни углови</translation>
+        </message>
+        <message>
+            <source>To change this, open %1.</source>
+            <translation>Да бисте ово променили, отворите %1.</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Подешавања</translation>
+        </message>
+        <message>
+            <source>when nobody had used it for a while</source>
+            <translation>када га неко време нико није користио</translation>
+        </message>
+        <message>
+            <source>when %1 asked it to</source>
+            <translation>када је %1 то затражио</translation>
+        </message>
+        <message>
+            <source>The lid had been opened.</source>
+            <translation>Поклопац је претходно отворен.</translation>
+        </message>
+        <message>
+            <source>Power and battery</source>
+            <translation>Напајање и батерија</translation>
+        </message>
+        <message>
+            <source>More power settings</source>
+            <translation>Још подешавања напајања</translation>
+        </message>
+        <message>
+            <source>The screen saver came on</source>
+            <translation>Укључио се чувар екрана</translation>
+        </message>
+        <message>
+            <source>The screen saver came on at %1.</source>
+            <translation>Чувар екрана се укључио у %1.</translation>
+        </message>
+        <message>
+            <source>It stopped %1.</source>
+            <translation>Зауставио се %1.</translation>
+        </message>
+        <message>
+            <source>Showed the screen saver until someone came back.</source>
+            <translation>Приказивао је чувар екрана док се неко није вратио.</translation>
+        </message>
+        <message>
+            <source>Privacy and security</source>
+            <translation>Приватност и безбедност</translation>
+        </message>
+        <message>
+            <source>Screen lock</source>
+            <translation>Закључавање екрана</translation>
+        </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>Када се рачунар не користи</translation>
+        </message>
+        <message>
+            <source>Personalisation</source>
+            <translation>Персонализација</translation>
+        </message>
+        <message>
+            <source>Screen saver</source>
+            <translation>Чувар екрана</translation>
+        </message>
+        <message>
+            <source>It was unlocked %1.</source>
+            <translation>Откључан је %1.</translation>
+        </message>
+        <message>
+            <source>The screen was locked</source>
+            <translation>Екран је закључан</translation>
+        </message>
+        <message>
+            <source>The screen locked at %1.</source>
+            <translation>Екран се закључао у %1.</translation>
+        </message>
+        <message>
+            <source>Kept everything open behind the lock screen.</source>
+            <translation>Оставио је све отворено иза закључаног екрана.</translation>
+        </message>
+        <message>
+            <source>Lock the screen after</source>
+            <translation>Закључај екран после</translation>
+        </message>
+        <message>
+            <source>Lock after waking from sleep</source>
+            <translation>Закључај након буђења из спавања</translation>
+        </message>
+        <message>
+            <source>Ask for my password when I come back</source>
+            <translation>Тражи моју лозинку када се вратим</translation>
         </message>
     </context>
     <context>
@@ -24107,6 +24251,14 @@
         <message>
             <source>Options for %1</source>
             <translation>Опције за %1</translation>
+        </message>
+        <message>
+            <source>No hours are kept free of restarts. At any time of day, Wild OS can ask you to restart, or restart while no one is using the PC.</source>
+            <translation>Ниједан сат није поштеђен поновног покретања. Wild OS у било које доба дана може да затражи да поново покренете рачунар или да га поново покрене док га нико не користи.</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>Никада</translation>
         </message>
     </context>
     <context>

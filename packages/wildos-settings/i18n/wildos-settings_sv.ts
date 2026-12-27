@@ -7832,6 +7832,14 @@
             <source>That folder can't be written to. Choose another one.</source>
             <translation>Det går inte att skriva till mappen. Välj en annan.</translation>
         </message>
+        <message>
+            <source>No sleep, screen saver or lock %1.</source>
+            <translation>Inget viloläge, ingen skärmsläckare eller låsning %1.</translation>
+        </message>
+        <message>
+            <source>Sleep and lock</source>
+            <translation>Viloläge och låsning</translation>
+        </message>
     </context>
     <context>
         <name>HistoryWords</name>
@@ -9510,6 +9518,142 @@
         <message>
             <source>%1 was turned off for work networks</source>
             <translation>%1 inaktiverades för arbetsnätverk</translation>
+        </message>
+        <message>
+            <source>Nobody had used the PC for a while.</source>
+            <translation>Ingen hade använt datorn på ett tag.</translation>
+        </message>
+        <message>
+            <source>The screen saver ended, and it is set to ask for the password.</source>
+            <translation>Skärmsläckaren avslutades, och den är inställd på att fråga efter lösenordet.</translation>
+        </message>
+        <message>
+            <source>The screen was locked, and the screen saver is set to show then.</source>
+            <translation>Skärmen var låst, och skärmsläckaren är inställd på att visas då.</translation>
+        </message>
+        <message>
+            <source>The PC was going to sleep.</source>
+            <translation>Datorn var på väg in i viloläge.</translation>
+        </message>
+        <message>
+            <source>The lid was closed.</source>
+            <translation>Locket stängdes.</translation>
+        </message>
+        <message>
+            <source>The power button was pressed.</source>
+            <translation>Strömknappen trycktes in.</translation>
+        </message>
+        <message>
+            <source>The pointer was moved to a hot corner.</source>
+            <translation>Pekaren flyttades till ett aktivt hörn.</translation>
+        </message>
+        <message>
+            <source>Someone at the PC, or an app, asked for it.</source>
+            <translation>Någon vid datorn eller en app bad om det.</translation>
+        </message>
+        <message>
+            <source>System</source>
+            <translation>System</translation>
+        </message>
+        <message>
+            <source>Multitasking</source>
+            <translation>Multitasking</translation>
+        </message>
+        <message>
+            <source>Hot corners</source>
+            <translation>Aktiva hörn</translation>
+        </message>
+        <message>
+            <source>To change this, open %1.</source>
+            <translation>Öppna %1 för att ändra detta.</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Inställningar</translation>
+        </message>
+        <message>
+            <source>when nobody had used it for a while</source>
+            <translation>när ingen hade använt den på ett tag</translation>
+        </message>
+        <message>
+            <source>when %1 asked it to</source>
+            <translation>när %1 bad om det</translation>
+        </message>
+        <message>
+            <source>The lid had been opened.</source>
+            <translation>Locket hade öppnats.</translation>
+        </message>
+        <message>
+            <source>Power and battery</source>
+            <translation>Ström och batteri</translation>
+        </message>
+        <message>
+            <source>More power settings</source>
+            <translation>Fler strömalternativ</translation>
+        </message>
+        <message>
+            <source>The screen saver came on</source>
+            <translation>Skärmsläckaren sattes på</translation>
+        </message>
+        <message>
+            <source>The screen saver came on at %1.</source>
+            <translation>Skärmsläckaren sattes på kl. %1.</translation>
+        </message>
+        <message>
+            <source>It stopped %1.</source>
+            <translation>Den stoppades %1.</translation>
+        </message>
+        <message>
+            <source>Showed the screen saver until someone came back.</source>
+            <translation>Visade skärmsläckaren tills någon kom tillbaka.</translation>
+        </message>
+        <message>
+            <source>Privacy and security</source>
+            <translation>Sekretess och säkerhet</translation>
+        </message>
+        <message>
+            <source>Screen lock</source>
+            <translation>Skärmlås</translation>
+        </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>När datorn inte används</translation>
+        </message>
+        <message>
+            <source>Personalisation</source>
+            <translation>Anpassning</translation>
+        </message>
+        <message>
+            <source>Screen saver</source>
+            <translation>Skärmsläckare</translation>
+        </message>
+        <message>
+            <source>It was unlocked %1.</source>
+            <translation>Den låstes upp %1.</translation>
+        </message>
+        <message>
+            <source>The screen was locked</source>
+            <translation>Skärmen låstes</translation>
+        </message>
+        <message>
+            <source>The screen locked at %1.</source>
+            <translation>Skärmen låstes kl. %1.</translation>
+        </message>
+        <message>
+            <source>Kept everything open behind the lock screen.</source>
+            <translation>Behöll allt öppet bakom låsskärmen.</translation>
+        </message>
+        <message>
+            <source>Lock the screen after</source>
+            <translation>Lås skärmen efter</translation>
+        </message>
+        <message>
+            <source>Lock after waking from sleep</source>
+            <translation>Lås efter att datorn vaknat från viloläge</translation>
+        </message>
+        <message>
+            <source>Ask for my password when I come back</source>
+            <translation>Fråga efter mitt lösenord när jag kommer tillbaka</translation>
         </message>
     </context>
     <context>
@@ -24091,6 +24235,14 @@
         <message>
             <source>Options for %1</source>
             <translation>Alternativ för %1</translation>
+        </message>
+        <message>
+            <source>No hours are kept free of restarts. At any time of day, Wild OS can ask you to restart, or restart while no one is using the PC.</source>
+            <translation>Inga timmar hålls fria från omstarter. När som helst på dygnet kan Wild OS be dig starta om, eller starta om medan ingen använder datorn.</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>Aldrig</translation>
         </message>
     </context>
     <context>

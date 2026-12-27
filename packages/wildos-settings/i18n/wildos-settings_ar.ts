@@ -7848,6 +7848,14 @@
             <source>That folder can't be written to. Choose another one.</source>
             <translation>لا يمكن الكتابة في هذا المجلد. اختر مجلدًا آخر.</translation>
         </message>
+        <message>
+            <source>No sleep, screen saver or lock %1.</source>
+            <translation>لا سكون ولا شاشة توقف ولا قفل %1.</translation>
+        </message>
+        <message>
+            <source>Sleep and lock</source>
+            <translation>السكون والقفل</translation>
+        </message>
     </context>
     <context>
         <name>HistoryWords</name>
@@ -9542,6 +9550,142 @@
         <message>
             <source>%1 was turned off for work networks</source>
             <translation>تم إيقاف %1 لشبكات العمل</translation>
+        </message>
+        <message>
+            <source>Nobody had used the PC for a while.</source>
+            <translation>لم يستخدم أحد الكمبيوتر منذ مدة.</translation>
+        </message>
+        <message>
+            <source>The screen saver ended, and it is set to ask for the password.</source>
+            <translation>انتهت شاشة التوقف، وهي مضبوطة على طلب كلمة المرور.</translation>
+        </message>
+        <message>
+            <source>The screen was locked, and the screen saver is set to show then.</source>
+            <translation>كانت الشاشة مقفلة، وشاشة التوقف مضبوطة على الظهور عندئذ.</translation>
+        </message>
+        <message>
+            <source>The PC was going to sleep.</source>
+            <translation>كان الكمبيوتر على وشك الدخول في السكون.</translation>
+        </message>
+        <message>
+            <source>The lid was closed.</source>
+            <translation>أُغلق الغطاء.</translation>
+        </message>
+        <message>
+            <source>The power button was pressed.</source>
+            <translation>ضُغط زر الطاقة.</translation>
+        </message>
+        <message>
+            <source>The pointer was moved to a hot corner.</source>
+            <translation>نُقل المؤشر إلى زاوية نشطة.</translation>
+        </message>
+        <message>
+            <source>Someone at the PC, or an app, asked for it.</source>
+            <translation>طلب ذلك شخص يستخدم الكمبيوتر أو أحد التطبيقات.</translation>
+        </message>
+        <message>
+            <source>System</source>
+            <translation>النظام</translation>
+        </message>
+        <message>
+            <source>Multitasking</source>
+            <translation>تعدد المهام</translation>
+        </message>
+        <message>
+            <source>Hot corners</source>
+            <translation>الزوايا النشطة</translation>
+        </message>
+        <message>
+            <source>To change this, open %1.</source>
+            <translation>لتغيير ذلك، افتح %1.</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>الإعدادات</translation>
+        </message>
+        <message>
+            <source>when nobody had used it for a while</source>
+            <translation>عندما لم يستخدمه أحد منذ مدة</translation>
+        </message>
+        <message>
+            <source>when %1 asked it to</source>
+            <translation>عندما طلب %1 ذلك</translation>
+        </message>
+        <message>
+            <source>The lid had been opened.</source>
+            <translation>كان الغطاء قد فُتح.</translation>
+        </message>
+        <message>
+            <source>Power and battery</source>
+            <translation>الطاقة والبطارية</translation>
+        </message>
+        <message>
+            <source>More power settings</source>
+            <translation>إعدادات طاقة إضافية</translation>
+        </message>
+        <message>
+            <source>The screen saver came on</source>
+            <translation>ظهرت شاشة التوقف</translation>
+        </message>
+        <message>
+            <source>The screen saver came on at %1.</source>
+            <translation>ظهرت شاشة التوقف في %1.</translation>
+        </message>
+        <message>
+            <source>It stopped %1.</source>
+            <translation>توقفت %1.</translation>
+        </message>
+        <message>
+            <source>Showed the screen saver until someone came back.</source>
+            <translation>عرض شاشة التوقف حتى عاد أحدهم.</translation>
+        </message>
+        <message>
+            <source>Privacy and security</source>
+            <translation>الخصوصية والأمان</translation>
+        </message>
+        <message>
+            <source>Screen lock</source>
+            <translation>قفل الشاشة</translation>
+        </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>عندما يكون الكمبيوتر خاملًا</translation>
+        </message>
+        <message>
+            <source>Personalisation</source>
+            <translation>التخصيص</translation>
+        </message>
+        <message>
+            <source>Screen saver</source>
+            <translation>شاشة التوقف</translation>
+        </message>
+        <message>
+            <source>It was unlocked %1.</source>
+            <translation>أُلغي قفلها %1.</translation>
+        </message>
+        <message>
+            <source>The screen was locked</source>
+            <translation>قُفلت الشاشة</translation>
+        </message>
+        <message>
+            <source>The screen locked at %1.</source>
+            <translation>قُفلت الشاشة في %1.</translation>
+        </message>
+        <message>
+            <source>Kept everything open behind the lock screen.</source>
+            <translation>أبقى كل شيء مفتوحًا خلف شاشة القفل.</translation>
+        </message>
+        <message>
+            <source>Lock the screen after</source>
+            <translation>قفل الشاشة بعد</translation>
+        </message>
+        <message>
+            <source>Lock after waking from sleep</source>
+            <translation>القفل بعد الاستيقاظ من السكون</translation>
+        </message>
+        <message>
+            <source>Ask for my password when I come back</source>
+            <translation>طلب كلمة المرور عند عودتي</translation>
         </message>
     </context>
     <context>
@@ -24155,6 +24299,14 @@
         <message>
             <source>Options for %1</source>
             <translation>خيارات %1</translation>
+        </message>
+        <message>
+            <source>No hours are kept free of restarts. At any time of day, Wild OS can ask you to restart, or restart while no one is using the PC.</source>
+            <translation>لا توجد ساعات خالية من إعادة التشغيل. يمكن لـ Wild OS في أي وقت من اليوم أن يطلب منك إعادة التشغيل، أو أن يعيد التشغيل عندما لا يستخدم أحد الكمبيوتر.</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>أبدًا</translation>
         </message>
     </context>
     <context>

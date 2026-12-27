@@ -7832,6 +7832,14 @@
             <source>That folder can't be written to. Choose another one.</source>
             <translation>Impossible d'écrire dans ce dossier. Choisissez-en un autre.</translation>
         </message>
+        <message>
+            <source>No sleep, screen saver or lock %1.</source>
+            <translation>Aucune mise en veille, aucun économiseur d'écran ni verrouillage %1.</translation>
+        </message>
+        <message>
+            <source>Sleep and lock</source>
+            <translation>Veille et verrouillage</translation>
+        </message>
     </context>
     <context>
         <name>HistoryWords</name>
@@ -9510,6 +9518,142 @@
         <message>
             <source>%1 was turned off for work networks</source>
             <translation>%1 a été désactivé pour les réseaux de travail</translation>
+        </message>
+        <message>
+            <source>Nobody had used the PC for a while.</source>
+            <translation>Personne n'avait utilisé le PC depuis un moment.</translation>
+        </message>
+        <message>
+            <source>The screen saver ended, and it is set to ask for the password.</source>
+            <translation>L'économiseur d'écran s'est arrêté, et il est réglé pour demander le mot de passe.</translation>
+        </message>
+        <message>
+            <source>The screen was locked, and the screen saver is set to show then.</source>
+            <translation>L'écran était verrouillé, et l'économiseur d'écran est réglé pour s'afficher à ce moment-là.</translation>
+        </message>
+        <message>
+            <source>The PC was going to sleep.</source>
+            <translation>Le PC se mettait en veille.</translation>
+        </message>
+        <message>
+            <source>The lid was closed.</source>
+            <translation>Le capot a été fermé.</translation>
+        </message>
+        <message>
+            <source>The power button was pressed.</source>
+            <translation>Le bouton d'alimentation a été pressé.</translation>
+        </message>
+        <message>
+            <source>The pointer was moved to a hot corner.</source>
+            <translation>Le pointeur a été placé dans un coin actif.</translation>
+        </message>
+        <message>
+            <source>Someone at the PC, or an app, asked for it.</source>
+            <translation>Quelqu'un devant le PC, ou une application, l'a demandé.</translation>
+        </message>
+        <message>
+            <source>System</source>
+            <translation>Système</translation>
+        </message>
+        <message>
+            <source>Multitasking</source>
+            <translation>Multitâche</translation>
+        </message>
+        <message>
+            <source>Hot corners</source>
+            <translation>Coins actifs</translation>
+        </message>
+        <message>
+            <source>To change this, open %1.</source>
+            <translation>Pour changer cela, ouvrez %1.</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Paramètres</translation>
+        </message>
+        <message>
+            <source>when nobody had used it for a while</source>
+            <translation>quand personne ne l'avait utilisé depuis un moment</translation>
+        </message>
+        <message>
+            <source>when %1 asked it to</source>
+            <translation>quand %1 l'a demandé</translation>
+        </message>
+        <message>
+            <source>The lid had been opened.</source>
+            <translation>Le capot avait été ouvert.</translation>
+        </message>
+        <message>
+            <source>Power and battery</source>
+            <translation>Alimentation et batterie</translation>
+        </message>
+        <message>
+            <source>More power settings</source>
+            <translation>Plus de paramètres d'alimentation</translation>
+        </message>
+        <message>
+            <source>The screen saver came on</source>
+            <translation>L'économiseur d'écran s'est affiché</translation>
+        </message>
+        <message>
+            <source>The screen saver came on at %1.</source>
+            <translation>L'économiseur d'écran s'est affiché à %1.</translation>
+        </message>
+        <message>
+            <source>It stopped %1.</source>
+            <translation>Il s'est arrêté %1.</translation>
+        </message>
+        <message>
+            <source>Showed the screen saver until someone came back.</source>
+            <translation>A affiché l'économiseur d'écran jusqu'à ce que quelqu'un revienne.</translation>
+        </message>
+        <message>
+            <source>Privacy and security</source>
+            <translation>Confidentialité et sécurité</translation>
+        </message>
+        <message>
+            <source>Screen lock</source>
+            <translation>Verrouillage de l'écran</translation>
+        </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>Quand le PC est inactif</translation>
+        </message>
+        <message>
+            <source>Personalisation</source>
+            <translation>Personnalisation</translation>
+        </message>
+        <message>
+            <source>Screen saver</source>
+            <translation>Économiseur d'écran</translation>
+        </message>
+        <message>
+            <source>It was unlocked %1.</source>
+            <translation>Il a été déverrouillé %1.</translation>
+        </message>
+        <message>
+            <source>The screen was locked</source>
+            <translation>L'écran a été verrouillé</translation>
+        </message>
+        <message>
+            <source>The screen locked at %1.</source>
+            <translation>L'écran s'est verrouillé à %1.</translation>
+        </message>
+        <message>
+            <source>Kept everything open behind the lock screen.</source>
+            <translation>A tout gardé ouvert derrière l'écran de verrouillage.</translation>
+        </message>
+        <message>
+            <source>Lock the screen after</source>
+            <translation>Verrouiller l'écran après</translation>
+        </message>
+        <message>
+            <source>Lock after waking from sleep</source>
+            <translation>Verrouiller à la sortie de veille</translation>
+        </message>
+        <message>
+            <source>Ask for my password when I come back</source>
+            <translation>Demander mon mot de passe à mon retour</translation>
         </message>
     </context>
     <context>
@@ -24091,6 +24235,14 @@
         <message>
             <source>Options for %1</source>
             <translation>Options pour %1</translation>
+        </message>
+        <message>
+            <source>No hours are kept free of restarts. At any time of day, Wild OS can ask you to restart, or restart while no one is using the PC.</source>
+            <translation>Aucune heure n'est à l'abri des redémarrages. À tout moment de la journée, Wild OS peut vous demander de redémarrer, ou redémarrer quand personne n'utilise le PC.</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>Jamais</translation>
         </message>
     </context>
     <context>

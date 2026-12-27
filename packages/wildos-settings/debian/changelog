@@ -8,8 +8,13 @@ wildos-settings (0.1.345) trixie; urgency=medium
     Save memory for the new account.
   * The sign-in screen shows the lock screen picture you chose, or your
     desktop background (#613).
+  * Active hours can be set to Never, for people who want updates finished
+    at any time of day. Thanks to tonystorcke for asking (D606).
+  * History has a Sleep and lock tab: when this PC slept and woke, when the
+    screen locked and when the screen saver came on, why each one happened
+    and where to change it. Thanks to tonystorcke for asking (D610).
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 27 Dec 2026 10:28:52 +0000
+ -- Wild OS Developers <dev@wildos.io>  Sun, 27 Dec 2026 10:58:00 +0000
 
 wildos-settings (0.1.344) trixie; urgency=medium
 

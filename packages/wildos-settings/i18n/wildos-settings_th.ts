@@ -7828,6 +7828,14 @@
             <source>That folder can't be written to. Choose another one.</source>
             <translation>เขียนลงในโฟลเดอร์นั้นไม่ได้ เลือกโฟลเดอร์อื่น</translation>
         </message>
+        <message>
+            <source>No sleep, screen saver or lock %1.</source>
+            <translation>ไม่มีการสลีป โปรแกรมรักษาหน้าจอ หรือการล็อก%1</translation>
+        </message>
+        <message>
+            <source>Sleep and lock</source>
+            <translation>สลีปและล็อก</translation>
+        </message>
     </context>
     <context>
         <name>HistoryWords</name>
@@ -9502,6 +9510,142 @@
         <message>
             <source>%1 was turned off for work networks</source>
             <translation>ปิด %1 สำหรับเครือข่ายที่ทำงานแล้ว</translation>
+        </message>
+        <message>
+            <source>Nobody had used the PC for a while.</source>
+            <translation>ไม่มีใครใช้พีซีมาสักพักแล้ว</translation>
+        </message>
+        <message>
+            <source>The screen saver ended, and it is set to ask for the password.</source>
+            <translation>โปรแกรมรักษาหน้าจอสิ้นสุดลง และตั้งค่าให้ถามรหัสผ่านไว้</translation>
+        </message>
+        <message>
+            <source>The screen was locked, and the screen saver is set to show then.</source>
+            <translation>หน้าจอล็อกอยู่ และตั้งค่าให้แสดงโปรแกรมรักษาหน้าจอในตอนนั้นไว้</translation>
+        </message>
+        <message>
+            <source>The PC was going to sleep.</source>
+            <translation>พีซีกำลังเข้าสู่โหมดสลีป</translation>
+        </message>
+        <message>
+            <source>The lid was closed.</source>
+            <translation>ฝาถูกปิด</translation>
+        </message>
+        <message>
+            <source>The power button was pressed.</source>
+            <translation>มีการกดปุ่มเปิด/ปิดเครื่อง</translation>
+        </message>
+        <message>
+            <source>The pointer was moved to a hot corner.</source>
+            <translation>ตัวชี้ถูกเลื่อนไปที่มุมร้อน</translation>
+        </message>
+        <message>
+            <source>Someone at the PC, or an app, asked for it.</source>
+            <translation>มีคนที่ใช้พีซีหรือแอปสั่งไว้</translation>
+        </message>
+        <message>
+            <source>System</source>
+            <translation>ระบบ</translation>
+        </message>
+        <message>
+            <source>Multitasking</source>
+            <translation>การทำงานหลายอย่างพร้อมกัน</translation>
+        </message>
+        <message>
+            <source>Hot corners</source>
+            <translation>มุมร้อน</translation>
+        </message>
+        <message>
+            <source>To change this, open %1.</source>
+            <translation>หากต้องการเปลี่ยน ให้เปิด %1</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>การตั้งค่า</translation>
+        </message>
+        <message>
+            <source>when nobody had used it for a while</source>
+            <translation>เมื่อไม่มีใครใช้มาสักพัก</translation>
+        </message>
+        <message>
+            <source>when %1 asked it to</source>
+            <translation>เมื่อ %1 สั่ง</translation>
+        </message>
+        <message>
+            <source>The lid had been opened.</source>
+            <translation>ก่อนหน้านั้นมีการเปิดฝา</translation>
+        </message>
+        <message>
+            <source>Power and battery</source>
+            <translation>พลังงานและแบตเตอรี่</translation>
+        </message>
+        <message>
+            <source>More power settings</source>
+            <translation>การตั้งค่าพลังงานเพิ่มเติม</translation>
+        </message>
+        <message>
+            <source>The screen saver came on</source>
+            <translation>โปรแกรมรักษาหน้าจอเริ่มทำงาน</translation>
+        </message>
+        <message>
+            <source>The screen saver came on at %1.</source>
+            <translation>โปรแกรมรักษาหน้าจอเริ่มทำงานเมื่อ %1</translation>
+        </message>
+        <message>
+            <source>It stopped %1.</source>
+            <translation>หยุด%1</translation>
+        </message>
+        <message>
+            <source>Showed the screen saver until someone came back.</source>
+            <translation>แสดงโปรแกรมรักษาหน้าจอจนกว่าจะมีคนกลับมา</translation>
+        </message>
+        <message>
+            <source>Privacy and security</source>
+            <translation>ความเป็นส่วนตัวและความปลอดภัย</translation>
+        </message>
+        <message>
+            <source>Screen lock</source>
+            <translation>การล็อกหน้าจอ</translation>
+        </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>เมื่อไม่ได้ใช้พีซี</translation>
+        </message>
+        <message>
+            <source>Personalisation</source>
+            <translation>การปรับแต่งในแบบของคุณ</translation>
+        </message>
+        <message>
+            <source>Screen saver</source>
+            <translation>โปรแกรมรักษาหน้าจอ</translation>
+        </message>
+        <message>
+            <source>It was unlocked %1.</source>
+            <translation>ปลดล็อก%1</translation>
+        </message>
+        <message>
+            <source>The screen was locked</source>
+            <translation>หน้าจอถูกล็อก</translation>
+        </message>
+        <message>
+            <source>The screen locked at %1.</source>
+            <translation>หน้าจอล็อกเมื่อ %1</translation>
+        </message>
+        <message>
+            <source>Kept everything open behind the lock screen.</source>
+            <translation>เปิดทุกอย่างค้างไว้หลังหน้าจอล็อก</translation>
+        </message>
+        <message>
+            <source>Lock the screen after</source>
+            <translation>ล็อกหน้าจอหลังจาก</translation>
+        </message>
+        <message>
+            <source>Lock after waking from sleep</source>
+            <translation>ล็อกหลังจากตื่นจากสลีป</translation>
+        </message>
+        <message>
+            <source>Ask for my password when I come back</source>
+            <translation>ขอรหัสผ่านเมื่อฉันกลับมา</translation>
         </message>
     </context>
     <context>
@@ -24075,6 +24219,14 @@
         <message>
             <source>Options for %1</source>
             <translation>ตัวเลือกสำหรับ %1</translation>
+        </message>
+        <message>
+            <source>No hours are kept free of restarts. At any time of day, Wild OS can ask you to restart, or restart while no one is using the PC.</source>
+            <translation>ไม่มีช่วงเวลาที่งดการเริ่มระบบใหม่ Wild OS อาจขอให้คุณเริ่มระบบใหม่ หรือเริ่มระบบใหม่ขณะไม่มีใครใช้พีซี ได้ทุกเวลาของวัน</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>ไม่เลย</translation>
         </message>
     </context>
     <context>

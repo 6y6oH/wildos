@@ -7832,6 +7832,14 @@
             <source>That folder can't be written to. Choose another one.</source>
             <translation>त्या फोल्डरमध्ये लिहिता येत नाही. दुसरा निवडा.</translation>
         </message>
+        <message>
+            <source>No sleep, screen saver or lock %1.</source>
+            <translation>%1 स्लीप, स्क्रीन सेव्हर किंवा लॉक नाही.</translation>
+        </message>
+        <message>
+            <source>Sleep and lock</source>
+            <translation>स्लीप आणि लॉक</translation>
+        </message>
     </context>
     <context>
         <name>HistoryWords</name>
@@ -9510,6 +9518,142 @@
         <message>
             <source>%1 was turned off for work networks</source>
             <translation>कामाच्या नेटवर्कसाठी %1 बंद केले गेले</translation>
+        </message>
+        <message>
+            <source>Nobody had used the PC for a while.</source>
+            <translation>काही वेळ कोणीही PC वापरला नव्हता.</translation>
+        </message>
+        <message>
+            <source>The screen saver ended, and it is set to ask for the password.</source>
+            <translation>स्क्रीन सेव्हर संपला, आणि तो पासवर्ड विचारण्यासाठी सेट आहे.</translation>
+        </message>
+        <message>
+            <source>The screen was locked, and the screen saver is set to show then.</source>
+            <translation>स्क्रीन लॉक होती, आणि तेव्हा स्क्रीन सेव्हर दिसण्यासाठी सेट आहे.</translation>
+        </message>
+        <message>
+            <source>The PC was going to sleep.</source>
+            <translation>PC स्लीपमध्ये जात होता.</translation>
+        </message>
+        <message>
+            <source>The lid was closed.</source>
+            <translation>झाकण बंद केले गेले.</translation>
+        </message>
+        <message>
+            <source>The power button was pressed.</source>
+            <translation>पॉवर बटण दाबले गेले.</translation>
+        </message>
+        <message>
+            <source>The pointer was moved to a hot corner.</source>
+            <translation>पॉइंटर हॉट कॉर्नरवर नेला गेला.</translation>
+        </message>
+        <message>
+            <source>Someone at the PC, or an app, asked for it.</source>
+            <translation>PC वर असलेल्या कोणीतरी किंवा एखाद्या ॲपने तसे सांगितले.</translation>
+        </message>
+        <message>
+            <source>System</source>
+            <translation>सिस्टम</translation>
+        </message>
+        <message>
+            <source>Multitasking</source>
+            <translation>मल्टीटास्किंग</translation>
+        </message>
+        <message>
+            <source>Hot corners</source>
+            <translation>हॉट कॉर्नर्स</translation>
+        </message>
+        <message>
+            <source>To change this, open %1.</source>
+            <translation>हे बदलण्यासाठी %1 उघडा.</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>सेटिंग्ज</translation>
+        </message>
+        <message>
+            <source>when nobody had used it for a while</source>
+            <translation>काही वेळ कोणीही तो वापरला नसताना</translation>
+        </message>
+        <message>
+            <source>when %1 asked it to</source>
+            <translation>%1 ने तसे सांगितल्यावर</translation>
+        </message>
+        <message>
+            <source>The lid had been opened.</source>
+            <translation>त्याआधी झाकण उघडले होते.</translation>
+        </message>
+        <message>
+            <source>Power and battery</source>
+            <translation>पॉवर आणि बॅटरी</translation>
+        </message>
+        <message>
+            <source>More power settings</source>
+            <translation>आणखी पॉवर सेटिंग्ज</translation>
+        </message>
+        <message>
+            <source>The screen saver came on</source>
+            <translation>स्क्रीन सेव्हर सुरू झाला</translation>
+        </message>
+        <message>
+            <source>The screen saver came on at %1.</source>
+            <translation>%1 वाजता स्क्रीन सेव्हर सुरू झाला.</translation>
+        </message>
+        <message>
+            <source>It stopped %1.</source>
+            <translation>तो %1 थांबला.</translation>
+        </message>
+        <message>
+            <source>Showed the screen saver until someone came back.</source>
+            <translation>कोणीतरी परत येईपर्यंत स्क्रीन सेव्हर दाखवला.</translation>
+        </message>
+        <message>
+            <source>Privacy and security</source>
+            <translation>गोपनीयता आणि सुरक्षितता</translation>
+        </message>
+        <message>
+            <source>Screen lock</source>
+            <translation>स्क्रीन लॉक</translation>
+        </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>पीसी वापरात नसताना</translation>
+        </message>
+        <message>
+            <source>Personalisation</source>
+            <translation>वैयक्तिकरण</translation>
+        </message>
+        <message>
+            <source>Screen saver</source>
+            <translation>स्क्रीन सेव्हर</translation>
+        </message>
+        <message>
+            <source>It was unlocked %1.</source>
+            <translation>ती %1 अनलॉक केली गेली.</translation>
+        </message>
+        <message>
+            <source>The screen was locked</source>
+            <translation>स्क्रीन लॉक झाली</translation>
+        </message>
+        <message>
+            <source>The screen locked at %1.</source>
+            <translation>%1 वाजता स्क्रीन लॉक झाली.</translation>
+        </message>
+        <message>
+            <source>Kept everything open behind the lock screen.</source>
+            <translation>लॉक स्क्रीनच्या मागे सर्व काही उघडे ठेवले.</translation>
+        </message>
+        <message>
+            <source>Lock the screen after</source>
+            <translation>यानंतर स्क्रीन लॉक करा</translation>
+        </message>
+        <message>
+            <source>Lock after waking from sleep</source>
+            <translation>स्लीपमधून उठल्यावर लॉक करा</translation>
+        </message>
+        <message>
+            <source>Ask for my password when I come back</source>
+            <translation>मी परत आल्यावर माझा पासवर्ड विचारा</translation>
         </message>
     </context>
     <context>
@@ -24091,6 +24235,14 @@
         <message>
             <source>Options for %1</source>
             <translation>%1 साठी पर्याय</translation>
+        </message>
+        <message>
+            <source>No hours are kept free of restarts. At any time of day, Wild OS can ask you to restart, or restart while no one is using the PC.</source>
+            <translation>कोणतेही तास रीस्टार्टपासून मुक्त ठेवलेले नाहीत. दिवसाच्या कोणत्याही वेळी Wild OS तुम्हाला रीस्टार्ट करण्यास सांगू शकते, किंवा PC कोणीही वापरत नसताना रीस्टार्ट करू शकते.</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>कधीही नाही</translation>
         </message>
     </context>
     <context>

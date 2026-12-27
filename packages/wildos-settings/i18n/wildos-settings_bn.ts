@@ -7832,6 +7832,14 @@
             <source>That folder can't be written to. Choose another one.</source>
             <translation>ওই ফোল্ডারে লেখা যায় না। অন্য একটি বেছে নিন।</translation>
         </message>
+        <message>
+            <source>No sleep, screen saver or lock %1.</source>
+            <translation>%1 কোনো স্লিপ, স্ক্রিন সেভার বা লক নেই।</translation>
+        </message>
+        <message>
+            <source>Sleep and lock</source>
+            <translation>স্লিপ ও লক</translation>
+        </message>
     </context>
     <context>
         <name>HistoryWords</name>
@@ -9510,6 +9518,142 @@
         <message>
             <source>%1 was turned off for work networks</source>
             <translation>কাজের নেটওয়ার্কের জন্য %1 বন্ধ করা হয়েছে</translation>
+        </message>
+        <message>
+            <source>Nobody had used the PC for a while.</source>
+            <translation>কিছুক্ষণ ধরে কেউ পিসি ব্যবহার করেননি।</translation>
+        </message>
+        <message>
+            <source>The screen saver ended, and it is set to ask for the password.</source>
+            <translation>স্ক্রিন সেভার শেষ হয়েছে, আর এটি পাসওয়ার্ড চাইতে সেট করা আছে।</translation>
+        </message>
+        <message>
+            <source>The screen was locked, and the screen saver is set to show then.</source>
+            <translation>স্ক্রিন লক ছিল, আর তখন স্ক্রিন সেভার দেখানোর জন্য সেট করা আছে।</translation>
+        </message>
+        <message>
+            <source>The PC was going to sleep.</source>
+            <translation>পিসি স্লিপে যাচ্ছিল।</translation>
+        </message>
+        <message>
+            <source>The lid was closed.</source>
+            <translation>ঢাকনা বন্ধ করা হয়েছিল।</translation>
+        </message>
+        <message>
+            <source>The power button was pressed.</source>
+            <translation>পাওয়ার বোতাম চাপা হয়েছিল।</translation>
+        </message>
+        <message>
+            <source>The pointer was moved to a hot corner.</source>
+            <translation>পয়েন্টার একটি হট কর্নারে নেওয়া হয়েছিল।</translation>
+        </message>
+        <message>
+            <source>Someone at the PC, or an app, asked for it.</source>
+            <translation>পিসিতে থাকা কেউ বা কোনো অ্যাপ এটি চেয়েছিল।</translation>
+        </message>
+        <message>
+            <source>System</source>
+            <translation>সিস্টেম</translation>
+        </message>
+        <message>
+            <source>Multitasking</source>
+            <translation>মাল্টিটাস্কিং</translation>
+        </message>
+        <message>
+            <source>Hot corners</source>
+            <translation>হট কর্নার</translation>
+        </message>
+        <message>
+            <source>To change this, open %1.</source>
+            <translation>এটি বদলাতে %1 খুলুন।</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>সেটিংস</translation>
+        </message>
+        <message>
+            <source>when nobody had used it for a while</source>
+            <translation>কিছুক্ষণ কেউ ব্যবহার না করায়</translation>
+        </message>
+        <message>
+            <source>when %1 asked it to</source>
+            <translation>%1 তা চাওয়ায়</translation>
+        </message>
+        <message>
+            <source>The lid had been opened.</source>
+            <translation>ঢাকনা খোলা হয়েছিল।</translation>
+        </message>
+        <message>
+            <source>Power and battery</source>
+            <translation>পাওয়ার ও ব্যাটারি</translation>
+        </message>
+        <message>
+            <source>More power settings</source>
+            <translation>আরও পাওয়ার সেটিংস</translation>
+        </message>
+        <message>
+            <source>The screen saver came on</source>
+            <translation>স্ক্রিন সেভার চালু হয়েছে</translation>
+        </message>
+        <message>
+            <source>The screen saver came on at %1.</source>
+            <translation>%1-এ স্ক্রিন সেভার চালু হয়েছে।</translation>
+        </message>
+        <message>
+            <source>It stopped %1.</source>
+            <translation>এটি %1 থেমেছে।</translation>
+        </message>
+        <message>
+            <source>Showed the screen saver until someone came back.</source>
+            <translation>কেউ ফিরে না আসা পর্যন্ত স্ক্রিন সেভার দেখিয়েছে।</translation>
+        </message>
+        <message>
+            <source>Privacy and security</source>
+            <translation>গোপনীয়তা ও নিরাপত্তা</translation>
+        </message>
+        <message>
+            <source>Screen lock</source>
+            <translation>স্ক্রিন লক</translation>
+        </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>পিসি যখন অলস থাকে</translation>
+        </message>
+        <message>
+            <source>Personalisation</source>
+            <translation>ব্যক্তিগতকরণ</translation>
+        </message>
+        <message>
+            <source>Screen saver</source>
+            <translation>স্ক্রিন সেভার</translation>
+        </message>
+        <message>
+            <source>It was unlocked %1.</source>
+            <translation>এটি %1 আনলক করা হয়েছে।</translation>
+        </message>
+        <message>
+            <source>The screen was locked</source>
+            <translation>স্ক্রিন লক হয়েছে</translation>
+        </message>
+        <message>
+            <source>The screen locked at %1.</source>
+            <translation>%1-এ স্ক্রিন লক হয়েছে।</translation>
+        </message>
+        <message>
+            <source>Kept everything open behind the lock screen.</source>
+            <translation>লক স্ক্রিনের পেছনে সবকিছু খোলা রেখেছে।</translation>
+        </message>
+        <message>
+            <source>Lock the screen after</source>
+            <translation>স্ক্রিন লক করুন এরপর</translation>
+        </message>
+        <message>
+            <source>Lock after waking from sleep</source>
+            <translation>স্লিপ থেকে জাগার পর লক করুন</translation>
+        </message>
+        <message>
+            <source>Ask for my password when I come back</source>
+            <translation>ফিরে এলে আমার পাসওয়ার্ড চান</translation>
         </message>
     </context>
     <context>
@@ -24091,6 +24235,14 @@
         <message>
             <source>Options for %1</source>
             <translation>%1-এর বিকল্প</translation>
+        </message>
+        <message>
+            <source>No hours are kept free of restarts. At any time of day, Wild OS can ask you to restart, or restart while no one is using the PC.</source>
+            <translation>রিস্টার্ট থেকে মুক্ত কোনো সময় রাখা নেই। দিনের যেকোনো সময় Wild OS আপনাকে রিস্টার্ট করতে বলতে পারে, অথবা কেউ পিসি ব্যবহার না করলে রিস্টার্ট করতে পারে।</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>কখনও না</translation>
         </message>
     </context>
     <context>

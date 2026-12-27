@@ -112,6 +112,27 @@ QtObject {
             : qsTr("when an app asked for the admin password");
     }
 
+    // Why the PC slept, the screen locked or the screen saver came on, as a
+    // sentence that fits all three.
+    function screenReason(reason) {
+        return reason === "idle" ? qsTr("Nobody had used the PC for a while.")
+            : reason === "saver" ? qsTr("The screen saver ended, and it is set to ask for the password.")
+            : reason === "locked" ? qsTr("The screen was locked, and the screen saver is set to show then.")
+            : reason === "sleep" ? qsTr("The PC was going to sleep.")
+            : reason === "lid" ? qsTr("The lid was closed.")
+            : reason === "power" ? qsTr("The power button was pressed.")
+            : reason === "corner" ? qsTr("The pointer was moved to a hot corner.")
+            : reason === "asked" ? qsTr("Someone at the PC, or an app, asked for it.")
+            : "";
+    }
+
+    readonly property var cornerPlace: [qsTr("System"), qsTr("Multitasking"), qsTr("Hot corners")]
+
+    // Where to change it, as the page names Settings itself uses.
+    function changeAt(place) {
+        return qsTr("To change this, open %1.").arg([qsTr("Settings")].concat(place).join(" > "));
+    }
+
     // {title, detail, icon, tone, problem, group, happened, did, todo}.
     // group is what the filters pick from: security, updates, apps or
     // other.
@@ -490,6 +511,8 @@ QtObject {
             const hib = d.kind === "hibernate";
             const why = d.reason === "lid" ? qsTr("when the lid was closed")
                 : d.reason === "power" ? qsTr("with the power button")
+                : d.reason === "idle" ? qsTr("when nobody had used it for a while")
+                : d.reason === "asked" ? qsTr("when %1 asked it to").arg(d.user || qsTr("someone"))
                 : d.reason === "person" ? qsTr("when %1 chose Sleep or left it idle").arg(d.user || qsTr("someone"))
                 : d.reason === "system" ? qsTr("when Wild OS asked it to") : "";
             const woke = d.woke ? new Date(d.woke * 1000) : null;
@@ -498,12 +521,45 @@ QtObject {
                 : (why.length > 0 ? qsTr("This PC went to sleep %1 at %2.").arg(why).arg(at(when)) : qsTr("This PC went to sleep at %1.").arg(at(when)));
             return {
                 title: hib ? qsTr("This PC hibernated") : qsTr("This PC went to sleep"),
-                detail: woke ? qsTr("Woke up at %1, after %2.").arg(Format.time(woke)).arg(duration(0, new Date(d.slept * 1000))) : qsTr("It didn't wake up from this."),
+                detail: sentences([d.reason === "asked" && d.user ? qsTr("By %1.").arg(d.user) : screenReason(d.reason === "asked" ? "" : d.reason),
+                    woke ? qsTr("Woke up at %1, after %2.").arg(Format.time(woke)).arg(duration(0, new Date(d.slept * 1000))) : qsTr("It didn't wake up from this.")]),
                 icon: "moon", tone: plain, problem: false, group: "other",
-                happened: sentences([went, woke ? qsTr("It woke up %1.").arg(dayAndTime(woke))
+                happened: sentences([went, woke ? qsTr("It woke up %1.").arg(dayAndTime(woke)) + (d.woke_by === "lid" ? " " + qsTr("The lid had been opened.") : "")
                     : qsTr("There is no record of it waking up: it ran out of battery or was switched off while asleep.")]),
                 did: hib ? qsTr("Saved everything open to the disk and switched off.") : qsTr("Kept everything open in memory and used as little power as it could."),
-                todo: qsTr("Nothing.")
+                todo: d.reason === "idle" || d.reason === "person" ? changeAt([qsTr("System"), qsTr("Power and battery")])
+                    : d.reason === "lid" || d.reason === "power" ? changeAt([qsTr("System"), qsTr("Power and battery"), qsTr("More power settings")])
+                    : qsTr("Nothing.")
+            };
+        }
+        case "saver": {
+            const ended = d.end ? new Date(d.end * 1000) : null;
+            return {
+                title: qsTr("The screen saver came on"),
+                detail: screenReason(d.reason),
+                icon: "monitor", tone: plain, problem: false, group: "other",
+                happened: sentences([qsTr("The screen saver came on at %1.").arg(at(when)), screenReason(d.reason), ended ? qsTr("It stopped %1.").arg(dayAndTime(ended)) : ""]),
+                did: qsTr("Showed the screen saver until someone came back."),
+                todo: d.reason === "locked" ? changeAt([qsTr("Privacy and security"), qsTr("Screen lock"), qsTr("When the PC is idle")])
+                    : d.reason === "corner" ? changeAt(cornerPlace)
+                    : changeAt([qsTr("Personalisation"), qsTr("Screen saver")])
+            };
+        }
+        case "lock": {
+            const ended = d.end ? new Date(d.end * 1000) : null;
+            const unlocked = ended ? qsTr("It was unlocked %1.").arg(dayAndTime(ended)) : "";
+            return {
+                title: qsTr("The screen was locked"),
+                detail: sentences([screenReason(d.reason), unlocked]),
+                icon: "lock", tone: plain, problem: false, group: "other",
+                happened: sentences([qsTr("The screen locked at %1.").arg(at(when)), screenReason(d.reason), unlocked]),
+                did: qsTr("Kept everything open behind the lock screen."),
+                todo: d.reason === "idle" ? changeAt([qsTr("Privacy and security"), qsTr("Screen lock"), qsTr("Lock the screen after")])
+                    : d.reason === "sleep" ? changeAt([qsTr("Privacy and security"), qsTr("Screen lock"), qsTr("Lock after waking from sleep")])
+                    : d.reason === "saver" ? changeAt([qsTr("Personalisation"), qsTr("Screen saver"), qsTr("Ask for my password when I come back")])
+                    : d.reason === "corner" ? changeAt(cornerPlace)
+                    : d.reason === "lid" ? changeAt([qsTr("System"), qsTr("Power and battery"), qsTr("More power settings")])
+                    : qsTr("Nothing.")
             };
         }
         case "lid-on": {

@@ -565,6 +565,9 @@ void HotCorners::run(const QString &action, const Spot &spot)
     // the mouse was only resting there.
     if (action == QLatin1String("lock") || action == QLatin1String("screensaver") || action == QLatin1String("screenoff")) {
         qInfo().noquote() << "Wild OS hot corner:" << action;
+        // For the screen saver effect, which tells History what locked the
+        // screen or started the saver.
+        QCoreApplication::instance()->setProperty("wildosHotCornerAt", QDateTime::currentMSecsSinceEpoch());
     }
     if (action == QLatin1String("taskview")) {
         invokeShortcut(QStringLiteral("kwin"), QStringLiteral("Overview"));

@@ -7832,6 +7832,14 @@
             <source>That folder can't be written to. Choose another one.</source>
             <translation>Der kan ikke skrives til den mappe. Vælg en anden.</translation>
         </message>
+        <message>
+            <source>No sleep, screen saver or lock %1.</source>
+            <translation>Ingen slumre, pauseskærm eller låsning %1.</translation>
+        </message>
+        <message>
+            <source>Sleep and lock</source>
+            <translation>Slumre og låsning</translation>
+        </message>
     </context>
     <context>
         <name>HistoryWords</name>
@@ -9510,6 +9518,142 @@
         <message>
             <source>%1 was turned off for work networks</source>
             <translation>%1 blev slået fra for arbejdsnetværk</translation>
+        </message>
+        <message>
+            <source>Nobody had used the PC for a while.</source>
+            <translation>Ingen havde brugt pc'en i et stykke tid.</translation>
+        </message>
+        <message>
+            <source>The screen saver ended, and it is set to ask for the password.</source>
+            <translation>Pauseskærmen sluttede, og den er indstillet til at bede om adgangskoden.</translation>
+        </message>
+        <message>
+            <source>The screen was locked, and the screen saver is set to show then.</source>
+            <translation>Skærmen var låst, og pauseskærmen er indstillet til at blive vist dér.</translation>
+        </message>
+        <message>
+            <source>The PC was going to sleep.</source>
+            <translation>Pc'en var på vej i slumretilstand.</translation>
+        </message>
+        <message>
+            <source>The lid was closed.</source>
+            <translation>Låget blev lukket.</translation>
+        </message>
+        <message>
+            <source>The power button was pressed.</source>
+            <translation>Der blev trykket på tænd/sluk-knappen.</translation>
+        </message>
+        <message>
+            <source>The pointer was moved to a hot corner.</source>
+            <translation>Markøren blev flyttet til et hjørne med en handling.</translation>
+        </message>
+        <message>
+            <source>Someone at the PC, or an app, asked for it.</source>
+            <translation>Nogen ved pc'en eller en app bad om det.</translation>
+        </message>
+        <message>
+            <source>System</source>
+            <translation>System</translation>
+        </message>
+        <message>
+            <source>Multitasking</source>
+            <translation>Multitasking</translation>
+        </message>
+        <message>
+            <source>Hot corners</source>
+            <translation>Hjørner med handlinger</translation>
+        </message>
+        <message>
+            <source>To change this, open %1.</source>
+            <translation>Åbn %1 for at ændre det.</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Indstillinger</translation>
+        </message>
+        <message>
+            <source>when nobody had used it for a while</source>
+            <translation>da ingen havde brugt den i et stykke tid</translation>
+        </message>
+        <message>
+            <source>when %1 asked it to</source>
+            <translation>da %1 bad om det</translation>
+        </message>
+        <message>
+            <source>The lid had been opened.</source>
+            <translation>Låget var blevet åbnet.</translation>
+        </message>
+        <message>
+            <source>Power and battery</source>
+            <translation>Strøm og batteri</translation>
+        </message>
+        <message>
+            <source>More power settings</source>
+            <translation>Flere strømindstillinger</translation>
+        </message>
+        <message>
+            <source>The screen saver came on</source>
+            <translation>Pauseskærmen gik i gang</translation>
+        </message>
+        <message>
+            <source>The screen saver came on at %1.</source>
+            <translation>Pauseskærmen gik i gang kl. %1.</translation>
+        </message>
+        <message>
+            <source>It stopped %1.</source>
+            <translation>Den stoppede %1.</translation>
+        </message>
+        <message>
+            <source>Showed the screen saver until someone came back.</source>
+            <translation>Viste pauseskærmen, indtil nogen kom tilbage.</translation>
+        </message>
+        <message>
+            <source>Privacy and security</source>
+            <translation>Anonymitet og sikkerhed</translation>
+        </message>
+        <message>
+            <source>Screen lock</source>
+            <translation>Skærmlås</translation>
+        </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>Når pc'en ikke bruges</translation>
+        </message>
+        <message>
+            <source>Personalisation</source>
+            <translation>Tilpasning</translation>
+        </message>
+        <message>
+            <source>Screen saver</source>
+            <translation>Pauseskærm</translation>
+        </message>
+        <message>
+            <source>It was unlocked %1.</source>
+            <translation>Den blev låst op %1.</translation>
+        </message>
+        <message>
+            <source>The screen was locked</source>
+            <translation>Skærmen blev låst</translation>
+        </message>
+        <message>
+            <source>The screen locked at %1.</source>
+            <translation>Skærmen blev låst kl. %1.</translation>
+        </message>
+        <message>
+            <source>Kept everything open behind the lock screen.</source>
+            <translation>Holdt alt åbent bag låseskærmen.</translation>
+        </message>
+        <message>
+            <source>Lock the screen after</source>
+            <translation>Lås skærmen efter</translation>
+        </message>
+        <message>
+            <source>Lock after waking from sleep</source>
+            <translation>Lås efter opvågning fra slumre</translation>
+        </message>
+        <message>
+            <source>Ask for my password when I come back</source>
+            <translation>Bed om min adgangskode, når jeg kommer tilbage</translation>
         </message>
     </context>
     <context>
@@ -24091,6 +24235,14 @@
         <message>
             <source>Options for %1</source>
             <translation>Indstillinger for %1</translation>
+        </message>
+        <message>
+            <source>No hours are kept free of restarts. At any time of day, Wild OS can ask you to restart, or restart while no one is using the PC.</source>
+            <translation>Ingen timer holdes fri for genstart. Wild OS kan når som helst på dagen bede dig om at genstarte eller genstarte, mens ingen bruger pc'en.</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>Aldrig</translation>
         </message>
     </context>
     <context>

@@ -7832,6 +7832,14 @@
             <source>That folder can't be written to. Choose another one.</source>
             <translation>Hindi masusulatan ang folder na iyon. Pumili ng iba.</translation>
         </message>
+        <message>
+            <source>No sleep, screen saver or lock %1.</source>
+            <translation>Walang sleep, screen saver o lock %1.</translation>
+        </message>
+        <message>
+            <source>Sleep and lock</source>
+            <translation>Sleep at lock</translation>
+        </message>
     </context>
     <context>
         <name>HistoryWords</name>
@@ -9510,6 +9518,142 @@
         <message>
             <source>%1 was turned off for work networks</source>
             <translation>Na-off ang %1 para sa mga network sa trabaho</translation>
+        </message>
+        <message>
+            <source>Nobody had used the PC for a while.</source>
+            <translation>Matagal nang walang gumagamit ng PC.</translation>
+        </message>
+        <message>
+            <source>The screen saver ended, and it is set to ask for the password.</source>
+            <translation>Natapos ang screen saver, at nakatakda itong humingi ng password.</translation>
+        </message>
+        <message>
+            <source>The screen was locked, and the screen saver is set to show then.</source>
+            <translation>Naka-lock ang screen, at nakatakdang lumabas ang screen saver kapag ganoon.</translation>
+        </message>
+        <message>
+            <source>The PC was going to sleep.</source>
+            <translation>Papunta na sa sleep ang PC.</translation>
+        </message>
+        <message>
+            <source>The lid was closed.</source>
+            <translation>Isinara ang takip.</translation>
+        </message>
+        <message>
+            <source>The power button was pressed.</source>
+            <translation>Pinindot ang power button.</translation>
+        </message>
+        <message>
+            <source>The pointer was moved to a hot corner.</source>
+            <translation>Inilipat ang pointer sa isang hot corner.</translation>
+        </message>
+        <message>
+            <source>Someone at the PC, or an app, asked for it.</source>
+            <translation>Hiniling ito ng isang tao sa PC o ng isang app.</translation>
+        </message>
+        <message>
+            <source>System</source>
+            <translation>System</translation>
+        </message>
+        <message>
+            <source>Multitasking</source>
+            <translation>Multitasking</translation>
+        </message>
+        <message>
+            <source>Hot corners</source>
+            <translation>Mga hot corner</translation>
+        </message>
+        <message>
+            <source>To change this, open %1.</source>
+            <translation>Para baguhin ito, buksan ang %1.</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Mga Setting</translation>
+        </message>
+        <message>
+            <source>when nobody had used it for a while</source>
+            <translation>nang matagal nang walang gumagamit nito</translation>
+        </message>
+        <message>
+            <source>when %1 asked it to</source>
+            <translation>nang hilingin ito ni %1</translation>
+        </message>
+        <message>
+            <source>The lid had been opened.</source>
+            <translation>Binuksan ang takip.</translation>
+        </message>
+        <message>
+            <source>Power and battery</source>
+            <translation>Power at baterya</translation>
+        </message>
+        <message>
+            <source>More power settings</source>
+            <translation>Higit pang power setting</translation>
+        </message>
+        <message>
+            <source>The screen saver came on</source>
+            <translation>Lumabas ang screen saver</translation>
+        </message>
+        <message>
+            <source>The screen saver came on at %1.</source>
+            <translation>Lumabas ang screen saver nang %1.</translation>
+        </message>
+        <message>
+            <source>It stopped %1.</source>
+            <translation>Huminto ito %1.</translation>
+        </message>
+        <message>
+            <source>Showed the screen saver until someone came back.</source>
+            <translation>Ipinakita ang screen saver hanggang may bumalik.</translation>
+        </message>
+        <message>
+            <source>Privacy and security</source>
+            <translation>Privacy at seguridad</translation>
+        </message>
+        <message>
+            <source>Screen lock</source>
+            <translation>Screen lock</translation>
+        </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>Kapag hindi ginagamit ang PC</translation>
+        </message>
+        <message>
+            <source>Personalisation</source>
+            <translation>Pag-personalize</translation>
+        </message>
+        <message>
+            <source>Screen saver</source>
+            <translation>Screen saver</translation>
+        </message>
+        <message>
+            <source>It was unlocked %1.</source>
+            <translation>Na-unlock ito %1.</translation>
+        </message>
+        <message>
+            <source>The screen was locked</source>
+            <translation>Na-lock ang screen</translation>
+        </message>
+        <message>
+            <source>The screen locked at %1.</source>
+            <translation>Na-lock ang screen nang %1.</translation>
+        </message>
+        <message>
+            <source>Kept everything open behind the lock screen.</source>
+            <translation>Pinanatiling bukas ang lahat sa likod ng lock screen.</translation>
+        </message>
+        <message>
+            <source>Lock the screen after</source>
+            <translation>I-lock ang screen pagkatapos ng</translation>
+        </message>
+        <message>
+            <source>Lock after waking from sleep</source>
+            <translation>I-lock pagkatapos magising mula sa sleep</translation>
+        </message>
+        <message>
+            <source>Ask for my password when I come back</source>
+            <translation>Hingin ang password ko pagbalik ko</translation>
         </message>
     </context>
     <context>
@@ -24091,6 +24235,14 @@
         <message>
             <source>Options for %1</source>
             <translation>Mga opsyon para sa %1</translation>
+        </message>
+        <message>
+            <source>No hours are kept free of restarts. At any time of day, Wild OS can ask you to restart, or restart while no one is using the PC.</source>
+            <translation>Walang oras na ligtas sa pag-restart. Anumang oras ng araw, puwedeng hilingin ng Wild OS na mag-restart ka, o mag-restart ito habang walang gumagamit ng PC.</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>Hindi kailanman</translation>
         </message>
     </context>
     <context>

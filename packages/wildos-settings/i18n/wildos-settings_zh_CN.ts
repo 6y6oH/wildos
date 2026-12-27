@@ -7828,6 +7828,14 @@
             <source>That folder can't be written to. Choose another one.</source>
             <translation>无法写入该文件夹。请选择另一个。</translation>
         </message>
+        <message>
+            <source>No sleep, screen saver or lock %1.</source>
+            <translation>%1没有睡眠、屏幕保护程序或锁定。</translation>
+        </message>
+        <message>
+            <source>Sleep and lock</source>
+            <translation>睡眠和锁定</translation>
+        </message>
     </context>
     <context>
         <name>HistoryWords</name>
@@ -9502,6 +9510,142 @@
         <message>
             <source>%1 was turned off for work networks</source>
             <translation>%1 已为工作网络关闭</translation>
+        </message>
+        <message>
+            <source>Nobody had used the PC for a while.</source>
+            <translation>已有一段时间无人使用电脑。</translation>
+        </message>
+        <message>
+            <source>The screen saver ended, and it is set to ask for the password.</source>
+            <translation>屏幕保护程序已结束，并设置为要求输入密码。</translation>
+        </message>
+        <message>
+            <source>The screen was locked, and the screen saver is set to show then.</source>
+            <translation>屏幕已锁定，并设置为此时显示屏幕保护程序。</translation>
+        </message>
+        <message>
+            <source>The PC was going to sleep.</source>
+            <translation>电脑正要进入睡眠。</translation>
+        </message>
+        <message>
+            <source>The lid was closed.</source>
+            <translation>盖子已合上。</translation>
+        </message>
+        <message>
+            <source>The power button was pressed.</source>
+            <translation>按下了电源按钮。</translation>
+        </message>
+        <message>
+            <source>The pointer was moved to a hot corner.</source>
+            <translation>指针移到了热角。</translation>
+        </message>
+        <message>
+            <source>Someone at the PC, or an app, asked for it.</source>
+            <translation>使用电脑的人或某个应用提出了要求。</translation>
+        </message>
+        <message>
+            <source>System</source>
+            <translation>系统</translation>
+        </message>
+        <message>
+            <source>Multitasking</source>
+            <translation>多任务处理</translation>
+        </message>
+        <message>
+            <source>Hot corners</source>
+            <translation>热角</translation>
+        </message>
+        <message>
+            <source>To change this, open %1.</source>
+            <translation>要更改此项，请打开%1。</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>设置</translation>
+        </message>
+        <message>
+            <source>when nobody had used it for a while</source>
+            <translation>已有一段时间无人使用时</translation>
+        </message>
+        <message>
+            <source>when %1 asked it to</source>
+            <translation>当%1要求时</translation>
+        </message>
+        <message>
+            <source>The lid had been opened.</source>
+            <translation>在此之前盖子已打开。</translation>
+        </message>
+        <message>
+            <source>Power and battery</source>
+            <translation>电源和电池</translation>
+        </message>
+        <message>
+            <source>More power settings</source>
+            <translation>更多电源设置</translation>
+        </message>
+        <message>
+            <source>The screen saver came on</source>
+            <translation>屏幕保护程序已启动</translation>
+        </message>
+        <message>
+            <source>The screen saver came on at %1.</source>
+            <translation>屏幕保护程序于 %1 启动。</translation>
+        </message>
+        <message>
+            <source>It stopped %1.</source>
+            <translation>它在 %1 停止。</translation>
+        </message>
+        <message>
+            <source>Showed the screen saver until someone came back.</source>
+            <translation>显示屏幕保护程序，直到有人回来。</translation>
+        </message>
+        <message>
+            <source>Privacy and security</source>
+            <translation>隐私和安全性</translation>
+        </message>
+        <message>
+            <source>Screen lock</source>
+            <translation>屏幕锁定</translation>
+        </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>电脑空闲时</translation>
+        </message>
+        <message>
+            <source>Personalisation</source>
+            <translation>个性化</translation>
+        </message>
+        <message>
+            <source>Screen saver</source>
+            <translation>屏幕保护程序</translation>
+        </message>
+        <message>
+            <source>It was unlocked %1.</source>
+            <translation>它在 %1 解锁。</translation>
+        </message>
+        <message>
+            <source>The screen was locked</source>
+            <translation>屏幕已锁定</translation>
+        </message>
+        <message>
+            <source>The screen locked at %1.</source>
+            <translation>屏幕于 %1 锁定。</translation>
+        </message>
+        <message>
+            <source>Kept everything open behind the lock screen.</source>
+            <translation>在锁屏后面保持所有内容打开。</translation>
+        </message>
+        <message>
+            <source>Lock the screen after</source>
+            <translation>多长时间后锁定屏幕</translation>
+        </message>
+        <message>
+            <source>Lock after waking from sleep</source>
+            <translation>从睡眠中唤醒后锁定</translation>
+        </message>
+        <message>
+            <source>Ask for my password when I come back</source>
+            <translation>返回时要求输入密码</translation>
         </message>
     </context>
     <context>
@@ -24075,6 +24219,14 @@
         <message>
             <source>Options for %1</source>
             <translation>%1 的选项</translation>
+        </message>
+        <message>
+            <source>No hours are kept free of restarts. At any time of day, Wild OS can ask you to restart, or restart while no one is using the PC.</source>
+            <translation>没有不允许重启的时段。Wild OS 可以在一天中的任何时间请你重启，或在无人使用电脑时重启。</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>从不</translation>
         </message>
     </context>
     <context>

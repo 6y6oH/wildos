@@ -7836,6 +7836,14 @@
             <source>That folder can't be written to. Choose another one.</source>
             <translation>Į tą aplanką rašyti negalima. Pasirinkite kitą.</translation>
         </message>
+        <message>
+            <source>No sleep, screen saver or lock %1.</source>
+            <translation>Miego, ekrano užsklandos ar užrakinimo nėra: %1.</translation>
+        </message>
+        <message>
+            <source>Sleep and lock</source>
+            <translation>Miegas ir užraktas</translation>
+        </message>
     </context>
     <context>
         <name>HistoryWords</name>
@@ -9518,6 +9526,142 @@
         <message>
             <source>%1 was turned off for work networks</source>
             <translation>„%1“ buvo išjungta darbo tinklams</translation>
+        </message>
+        <message>
+            <source>Nobody had used the PC for a while.</source>
+            <translation>Kurį laiką niekas nenaudojo kompiuterio.</translation>
+        </message>
+        <message>
+            <source>The screen saver ended, and it is set to ask for the password.</source>
+            <translation>Ekrano užsklanda baigėsi, ir ji nustatyta prašyti slaptažodžio.</translation>
+        </message>
+        <message>
+            <source>The screen was locked, and the screen saver is set to show then.</source>
+            <translation>Ekranas buvo užrakintas, ir ekrano užsklanda nustatyta tada pasirodyti.</translation>
+        </message>
+        <message>
+            <source>The PC was going to sleep.</source>
+            <translation>Kompiuteris ėjo miegoti.</translation>
+        </message>
+        <message>
+            <source>The lid was closed.</source>
+            <translation>Dangtis buvo uždarytas.</translation>
+        </message>
+        <message>
+            <source>The power button was pressed.</source>
+            <translation>Buvo paspaustas maitinimo mygtukas.</translation>
+        </message>
+        <message>
+            <source>The pointer was moved to a hot corner.</source>
+            <translation>Žymeklis buvo perkeltas į aktyvųjį kampą.</translation>
+        </message>
+        <message>
+            <source>Someone at the PC, or an app, asked for it.</source>
+            <translation>To paprašė kažkas prie kompiuterio arba programa.</translation>
+        </message>
+        <message>
+            <source>System</source>
+            <translation>Sistema</translation>
+        </message>
+        <message>
+            <source>Multitasking</source>
+            <translation>Kelių užduočių atlikimas</translation>
+        </message>
+        <message>
+            <source>Hot corners</source>
+            <translation>Aktyvieji kampai</translation>
+        </message>
+        <message>
+            <source>To change this, open %1.</source>
+            <translation>Norėdami tai pakeisti, atverkite %1.</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Nustatymai</translation>
+        </message>
+        <message>
+            <source>when nobody had used it for a while</source>
+            <translation>kai kurį laiką niekas jo nenaudojo</translation>
+        </message>
+        <message>
+            <source>when %1 asked it to</source>
+            <translation>kai %1 to paprašė</translation>
+        </message>
+        <message>
+            <source>The lid had been opened.</source>
+            <translation>Prieš tai buvo atidarytas dangtis.</translation>
+        </message>
+        <message>
+            <source>Power and battery</source>
+            <translation>Energija ir baterija</translation>
+        </message>
+        <message>
+            <source>More power settings</source>
+            <translation>Daugiau maitinimo nustatymų</translation>
+        </message>
+        <message>
+            <source>The screen saver came on</source>
+            <translation>Įsijungė ekrano užsklanda</translation>
+        </message>
+        <message>
+            <source>The screen saver came on at %1.</source>
+            <translation>Ekrano užsklanda įsijungė %1.</translation>
+        </message>
+        <message>
+            <source>It stopped %1.</source>
+            <translation>Ji sustojo %1.</translation>
+        </message>
+        <message>
+            <source>Showed the screen saver until someone came back.</source>
+            <translation>Rodė ekrano užsklandą, kol kas nors grįžo.</translation>
+        </message>
+        <message>
+            <source>Privacy and security</source>
+            <translation>Privatumas ir sauga</translation>
+        </message>
+        <message>
+            <source>Screen lock</source>
+            <translation>Ekrano užraktas</translation>
+        </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>Kai kompiuteris nenaudojamas</translation>
+        </message>
+        <message>
+            <source>Personalisation</source>
+            <translation>Suasmeninimas</translation>
+        </message>
+        <message>
+            <source>Screen saver</source>
+            <translation>Ekrano užsklanda</translation>
+        </message>
+        <message>
+            <source>It was unlocked %1.</source>
+            <translation>Atrakintas %1.</translation>
+        </message>
+        <message>
+            <source>The screen was locked</source>
+            <translation>Ekranas buvo užrakintas</translation>
+        </message>
+        <message>
+            <source>The screen locked at %1.</source>
+            <translation>Ekranas užsirakino %1.</translation>
+        </message>
+        <message>
+            <source>Kept everything open behind the lock screen.</source>
+            <translation>Paliko viską atvertą už užrakto ekrano.</translation>
+        </message>
+        <message>
+            <source>Lock the screen after</source>
+            <translation>Užrakinti ekraną po</translation>
+        </message>
+        <message>
+            <source>Lock after waking from sleep</source>
+            <translation>Užrakinti pažadinus iš miego</translation>
+        </message>
+        <message>
+            <source>Ask for my password when I come back</source>
+            <translation>Grįžus prašyti mano slaptažodžio</translation>
         </message>
     </context>
     <context>
@@ -24107,6 +24251,14 @@
         <message>
             <source>Options for %1</source>
             <translation>„%1“ parinktys</translation>
+        </message>
+        <message>
+            <source>No hours are kept free of restarts. At any time of day, Wild OS can ask you to restart, or restart while no one is using the PC.</source>
+            <translation>Nėra valandų be paleidimo iš naujo. Wild OS bet kuriuo paros metu gali paprašyti paleisti iš naujo arba tai padaryti, kol niekas nenaudoja kompiuterio.</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>Niekada</translation>
         </message>
     </context>
     <context>

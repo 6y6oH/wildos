@@ -176,7 +176,8 @@ bool parseHours(const QString &text, int *start, int *end)
 // The restart prompt does not come up by itself while updates are paused,
 // nor inside active hours (08:00 to 17:00 unless changed, or the hours
 // learned from when the PC is used); it waits for them to end, as Windows
-// waits to restart. A time the person picked still stands.
+// waits to restart. With active hours set to Never there are none to wait
+// for. A time the person picked still stands.
 bool quietForUpdates(const QDateTime &now)
 {
     const KConfigGroup schedule = systemGroup(QStringLiteral("/etc/wildos/updates-schedule"), QStringLiteral("Updates"));
@@ -186,6 +187,9 @@ bool quietForUpdates(const QDateTime &now)
     int start = 8;
     int end = 17;
     const QString chosen = schedule.readEntry("ActiveHours", QString()).trimmed();
+    if (chosen == QLatin1String("never")) {
+        return false;
+    }
     if (chosen == QLatin1String("auto")) {
         const KConfigGroup learned = systemGroup(QStringLiteral("/var/lib/wildos/active-hours"), QStringLiteral("Learned"));
         if (learned.readEntry("Samples", 0) >= 48) {

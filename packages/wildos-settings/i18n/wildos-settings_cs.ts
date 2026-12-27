@@ -7836,6 +7836,14 @@
             <source>That folder can't be written to. Choose another one.</source>
             <translation>Do této složky nelze zapisovat. Zvolte jinou.</translation>
         </message>
+        <message>
+            <source>No sleep, screen saver or lock %1.</source>
+            <translation>Žádný spánek, spořič obrazovky ani zamknutí: %1.</translation>
+        </message>
+        <message>
+            <source>Sleep and lock</source>
+            <translation>Spánek a zamknutí</translation>
+        </message>
     </context>
     <context>
         <name>HistoryWords</name>
@@ -9518,6 +9526,142 @@
         <message>
             <source>%1 was turned off for work networks</source>
             <translation>%1 bylo vypnuto pro pracovní sítě</translation>
+        </message>
+        <message>
+            <source>Nobody had used the PC for a while.</source>
+            <translation>Počítač už nějakou dobu nikdo nepoužíval.</translation>
+        </message>
+        <message>
+            <source>The screen saver ended, and it is set to ask for the password.</source>
+            <translation>Spořič obrazovky skončil a je nastavený tak, aby se ptal na heslo.</translation>
+        </message>
+        <message>
+            <source>The screen was locked, and the screen saver is set to show then.</source>
+            <translation>Obrazovka byla zamknutá a spořič obrazovky je nastavený tak, aby se pak zobrazil.</translation>
+        </message>
+        <message>
+            <source>The PC was going to sleep.</source>
+            <translation>Počítač přecházel do režimu spánku.</translation>
+        </message>
+        <message>
+            <source>The lid was closed.</source>
+            <translation>Víko bylo zavřeno.</translation>
+        </message>
+        <message>
+            <source>The power button was pressed.</source>
+            <translation>Bylo stisknuto tlačítko napájení.</translation>
+        </message>
+        <message>
+            <source>The pointer was moved to a hot corner.</source>
+            <translation>Ukazatel byl přesunut do aktivního rohu.</translation>
+        </message>
+        <message>
+            <source>Someone at the PC, or an app, asked for it.</source>
+            <translation>Vyžádal si to někdo u počítače nebo aplikace.</translation>
+        </message>
+        <message>
+            <source>System</source>
+            <translation>Systém</translation>
+        </message>
+        <message>
+            <source>Multitasking</source>
+            <translation>Multitasking</translation>
+        </message>
+        <message>
+            <source>Hot corners</source>
+            <translation>Aktivní rohy</translation>
+        </message>
+        <message>
+            <source>To change this, open %1.</source>
+            <translation>Chcete-li to změnit, otevřete %1.</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Nastavení</translation>
+        </message>
+        <message>
+            <source>when nobody had used it for a while</source>
+            <translation>když ho nějakou dobu nikdo nepoužíval</translation>
+        </message>
+        <message>
+            <source>when %1 asked it to</source>
+            <translation>na žádost uživatele %1</translation>
+        </message>
+        <message>
+            <source>The lid had been opened.</source>
+            <translation>Předtím bylo otevřeno víko.</translation>
+        </message>
+        <message>
+            <source>Power and battery</source>
+            <translation>Napájení a baterie</translation>
+        </message>
+        <message>
+            <source>More power settings</source>
+            <translation>Další nastavení napájení</translation>
+        </message>
+        <message>
+            <source>The screen saver came on</source>
+            <translation>Zapnul se spořič obrazovky</translation>
+        </message>
+        <message>
+            <source>The screen saver came on at %1.</source>
+            <translation>Spořič obrazovky se zapnul v %1.</translation>
+        </message>
+        <message>
+            <source>It stopped %1.</source>
+            <translation>Skončil %1.</translation>
+        </message>
+        <message>
+            <source>Showed the screen saver until someone came back.</source>
+            <translation>Zobrazoval spořič obrazovky, dokud se někdo nevrátil.</translation>
+        </message>
+        <message>
+            <source>Privacy and security</source>
+            <translation>Ochrana osobních údajů a zabezpečení</translation>
+        </message>
+        <message>
+            <source>Screen lock</source>
+            <translation>Zamykání obrazovky</translation>
+        </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>Když se počítač nepoužívá</translation>
+        </message>
+        <message>
+            <source>Personalisation</source>
+            <translation>Přizpůsobení</translation>
+        </message>
+        <message>
+            <source>Screen saver</source>
+            <translation>Spořič obrazovky</translation>
+        </message>
+        <message>
+            <source>It was unlocked %1.</source>
+            <translation>Odemknuta byla %1.</translation>
+        </message>
+        <message>
+            <source>The screen was locked</source>
+            <translation>Obrazovka byla zamknuta</translation>
+        </message>
+        <message>
+            <source>The screen locked at %1.</source>
+            <translation>Obrazovka se zamkla v %1.</translation>
+        </message>
+        <message>
+            <source>Kept everything open behind the lock screen.</source>
+            <translation>Nechal vše otevřené za zamykací obrazovkou.</translation>
+        </message>
+        <message>
+            <source>Lock the screen after</source>
+            <translation>Zamknout obrazovku po</translation>
+        </message>
+        <message>
+            <source>Lock after waking from sleep</source>
+            <translation>Zamknout po probuzení ze spánku</translation>
+        </message>
+        <message>
+            <source>Ask for my password when I come back</source>
+            <translation>Po návratu požadovat heslo</translation>
         </message>
     </context>
     <context>
@@ -24107,6 +24251,14 @@
         <message>
             <source>Options for %1</source>
             <translation>Možnosti pro %1</translation>
+        </message>
+        <message>
+            <source>No hours are kept free of restarts. At any time of day, Wild OS can ask you to restart, or restart while no one is using the PC.</source>
+            <translation>Žádné hodiny nejsou bez restartů. Wild OS vás může kdykoli během dne požádat o restart nebo restartovat, když počítač nikdo nepoužívá.</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>Nikdy</translation>
         </message>
     </context>
     <context>

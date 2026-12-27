@@ -7828,6 +7828,14 @@
             <source>That folder can't be written to. Choose another one.</source>
             <translation>Folder itu tidak dapat ditulisi. Pilih folder lain.</translation>
         </message>
+        <message>
+            <source>No sleep, screen saver or lock %1.</source>
+            <translation>Tidak ada tidur, screen saver, atau kunci %1.</translation>
+        </message>
+        <message>
+            <source>Sleep and lock</source>
+            <translation>Tidur dan kunci</translation>
+        </message>
     </context>
     <context>
         <name>HistoryWords</name>
@@ -9502,6 +9510,142 @@
         <message>
             <source>%1 was turned off for work networks</source>
             <translation>%1 dinonaktifkan untuk jaringan kantor</translation>
+        </message>
+        <message>
+            <source>Nobody had used the PC for a while.</source>
+            <translation>Sudah beberapa lama tidak ada yang memakai PC.</translation>
+        </message>
+        <message>
+            <source>The screen saver ended, and it is set to ask for the password.</source>
+            <translation>Screen saver berakhir, dan diatur untuk meminta kata sandi.</translation>
+        </message>
+        <message>
+            <source>The screen was locked, and the screen saver is set to show then.</source>
+            <translation>Layar terkunci, dan screen saver diatur untuk tampil saat itu.</translation>
+        </message>
+        <message>
+            <source>The PC was going to sleep.</source>
+            <translation>PC sedang akan tidur.</translation>
+        </message>
+        <message>
+            <source>The lid was closed.</source>
+            <translation>Penutup ditutup.</translation>
+        </message>
+        <message>
+            <source>The power button was pressed.</source>
+            <translation>Tombol daya ditekan.</translation>
+        </message>
+        <message>
+            <source>The pointer was moved to a hot corner.</source>
+            <translation>Penunjuk dipindahkan ke sudut aktif.</translation>
+        </message>
+        <message>
+            <source>Someone at the PC, or an app, asked for it.</source>
+            <translation>Seseorang di PC atau sebuah aplikasi memintanya.</translation>
+        </message>
+        <message>
+            <source>System</source>
+            <translation>Sistem</translation>
+        </message>
+        <message>
+            <source>Multitasking</source>
+            <translation>Multitasking</translation>
+        </message>
+        <message>
+            <source>Hot corners</source>
+            <translation>Sudut aktif</translation>
+        </message>
+        <message>
+            <source>To change this, open %1.</source>
+            <translation>Untuk mengubahnya, buka %1.</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Pengaturan</translation>
+        </message>
+        <message>
+            <source>when nobody had used it for a while</source>
+            <translation>saat sudah beberapa lama tidak ada yang memakainya</translation>
+        </message>
+        <message>
+            <source>when %1 asked it to</source>
+            <translation>saat %1 memintanya</translation>
+        </message>
+        <message>
+            <source>The lid had been opened.</source>
+            <translation>Penutup telah dibuka.</translation>
+        </message>
+        <message>
+            <source>Power and battery</source>
+            <translation>Daya dan baterai</translation>
+        </message>
+        <message>
+            <source>More power settings</source>
+            <translation>Pengaturan daya lainnya</translation>
+        </message>
+        <message>
+            <source>The screen saver came on</source>
+            <translation>Screen saver muncul</translation>
+        </message>
+        <message>
+            <source>The screen saver came on at %1.</source>
+            <translation>Screen saver muncul pada %1.</translation>
+        </message>
+        <message>
+            <source>It stopped %1.</source>
+            <translation>Berhenti %1.</translation>
+        </message>
+        <message>
+            <source>Showed the screen saver until someone came back.</source>
+            <translation>Menampilkan screen saver sampai seseorang kembali.</translation>
+        </message>
+        <message>
+            <source>Privacy and security</source>
+            <translation>Privasi dan keamanan</translation>
+        </message>
+        <message>
+            <source>Screen lock</source>
+            <translation>Kunci layar</translation>
+        </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>Saat PC tidak digunakan</translation>
+        </message>
+        <message>
+            <source>Personalisation</source>
+            <translation>Personalisasi</translation>
+        </message>
+        <message>
+            <source>Screen saver</source>
+            <translation>Screen saver</translation>
+        </message>
+        <message>
+            <source>It was unlocked %1.</source>
+            <translation>Kuncinya dibuka %1.</translation>
+        </message>
+        <message>
+            <source>The screen was locked</source>
+            <translation>Layar dikunci</translation>
+        </message>
+        <message>
+            <source>The screen locked at %1.</source>
+            <translation>Layar terkunci pada %1.</translation>
+        </message>
+        <message>
+            <source>Kept everything open behind the lock screen.</source>
+            <translation>Membiarkan semuanya terbuka di balik layar kunci.</translation>
+        </message>
+        <message>
+            <source>Lock the screen after</source>
+            <translation>Kunci layar setelah</translation>
+        </message>
+        <message>
+            <source>Lock after waking from sleep</source>
+            <translation>Kunci setelah bangun dari tidur</translation>
+        </message>
+        <message>
+            <source>Ask for my password when I come back</source>
+            <translation>Minta kata sandi saat saya kembali</translation>
         </message>
     </context>
     <context>
@@ -24075,6 +24219,14 @@
         <message>
             <source>Options for %1</source>
             <translation>Opsi untuk %1</translation>
+        </message>
+        <message>
+            <source>No hours are kept free of restarts. At any time of day, Wild OS can ask you to restart, or restart while no one is using the PC.</source>
+            <translation>Tidak ada jam yang bebas dari mulai ulang. Kapan saja sepanjang hari, Wild OS dapat meminta Anda memulai ulang, atau memulai ulang saat tidak ada yang memakai PC.</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>Tidak pernah</translation>
         </message>
     </context>
     <context>

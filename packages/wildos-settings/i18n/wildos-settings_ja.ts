@@ -7828,6 +7828,14 @@
             <source>That folder can't be written to. Choose another one.</source>
             <translation>そのフォルダーには書き込めません。別のフォルダーを選んでください。</translation>
         </message>
+        <message>
+            <source>No sleep, screen saver or lock %1.</source>
+            <translation>%1、スリープ、スクリーン セーバー、ロックはありません。</translation>
+        </message>
+        <message>
+            <source>Sleep and lock</source>
+            <translation>スリープとロック</translation>
+        </message>
     </context>
     <context>
         <name>HistoryWords</name>
@@ -9502,6 +9510,142 @@
         <message>
             <source>%1 was turned off for work networks</source>
             <translation>職場のネットワークで %1 がオフになりました</translation>
+        </message>
+        <message>
+            <source>Nobody had used the PC for a while.</source>
+            <translation>しばらく誰も PC を使っていませんでした。</translation>
+        </message>
+        <message>
+            <source>The screen saver ended, and it is set to ask for the password.</source>
+            <translation>スクリーン セーバーが終了し、パスワードを求める設定になっています。</translation>
+        </message>
+        <message>
+            <source>The screen was locked, and the screen saver is set to show then.</source>
+            <translation>画面がロックされていて、そのときにスクリーン セーバーを表示する設定になっています。</translation>
+        </message>
+        <message>
+            <source>The PC was going to sleep.</source>
+            <translation>PC がスリープするところでした。</translation>
+        </message>
+        <message>
+            <source>The lid was closed.</source>
+            <translation>蓋が閉じられました。</translation>
+        </message>
+        <message>
+            <source>The power button was pressed.</source>
+            <translation>電源ボタンが押されました。</translation>
+        </message>
+        <message>
+            <source>The pointer was moved to a hot corner.</source>
+            <translation>ポインターがホット コーナーに移動しました。</translation>
+        </message>
+        <message>
+            <source>Someone at the PC, or an app, asked for it.</source>
+            <translation>PC を使っている人かアプリが求めました。</translation>
+        </message>
+        <message>
+            <source>System</source>
+            <translation>システム</translation>
+        </message>
+        <message>
+            <source>Multitasking</source>
+            <translation>マルチタスク</translation>
+        </message>
+        <message>
+            <source>Hot corners</source>
+            <translation>ホット コーナー</translation>
+        </message>
+        <message>
+            <source>To change this, open %1.</source>
+            <translation>変更するには、%1 を開いてください。</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>設定</translation>
+        </message>
+        <message>
+            <source>when nobody had used it for a while</source>
+            <translation>しばらく誰も使っていなかったときに</translation>
+        </message>
+        <message>
+            <source>when %1 asked it to</source>
+            <translation>%1 が求めたときに</translation>
+        </message>
+        <message>
+            <source>The lid had been opened.</source>
+            <translation>その前に蓋が開けられました。</translation>
+        </message>
+        <message>
+            <source>Power and battery</source>
+            <translation>電源とバッテリー</translation>
+        </message>
+        <message>
+            <source>More power settings</source>
+            <translation>電源の追加設定</translation>
+        </message>
+        <message>
+            <source>The screen saver came on</source>
+            <translation>スクリーン セーバーが始まりました</translation>
+        </message>
+        <message>
+            <source>The screen saver came on at %1.</source>
+            <translation>%1 にスクリーン セーバーが始まりました。</translation>
+        </message>
+        <message>
+            <source>It stopped %1.</source>
+            <translation>%1、止まりました。</translation>
+        </message>
+        <message>
+            <source>Showed the screen saver until someone came back.</source>
+            <translation>誰かが戻るまでスクリーン セーバーを表示しました。</translation>
+        </message>
+        <message>
+            <source>Privacy and security</source>
+            <translation>プライバシーとセキュリティ</translation>
+        </message>
+        <message>
+            <source>Screen lock</source>
+            <translation>画面ロック</translation>
+        </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>PC を使っていないとき</translation>
+        </message>
+        <message>
+            <source>Personalisation</source>
+            <translation>個人用設定</translation>
+        </message>
+        <message>
+            <source>Screen saver</source>
+            <translation>スクリーン セーバー</translation>
+        </message>
+        <message>
+            <source>It was unlocked %1.</source>
+            <translation>%1、ロックが解除されました。</translation>
+        </message>
+        <message>
+            <source>The screen was locked</source>
+            <translation>画面がロックされました</translation>
+        </message>
+        <message>
+            <source>The screen locked at %1.</source>
+            <translation>%1 に画面がロックされました。</translation>
+        </message>
+        <message>
+            <source>Kept everything open behind the lock screen.</source>
+            <translation>ロック画面の後ろですべてを開いたままにしました。</translation>
+        </message>
+        <message>
+            <source>Lock the screen after</source>
+            <translation>画面をロックするまでの時間</translation>
+        </message>
+        <message>
+            <source>Lock after waking from sleep</source>
+            <translation>スリープ解除後にロック</translation>
+        </message>
+        <message>
+            <source>Ask for my password when I come back</source>
+            <translation>再開時にパスワードを求める</translation>
         </message>
     </context>
     <context>
@@ -24075,6 +24219,14 @@
         <message>
             <source>Options for %1</source>
             <translation>%1 のオプション</translation>
+        </message>
+        <message>
+            <source>No hours are kept free of restarts. At any time of day, Wild OS can ask you to restart, or restart while no one is using the PC.</source>
+            <translation>再起動を避ける時間帯はありません。Wild OS は一日のいつでも再起動をお願いするか、誰も PC を使っていないときに再起動することがあります。</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>なし</translation>
         </message>
     </context>
     <context>

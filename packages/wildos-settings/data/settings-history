@@ -83,6 +83,13 @@ FREE_SPACE = "settings-free-space"
 # The camera and microphone lights note each use, as "USE {json}", from the
 # person's own session (wildos-branding's camera-mic).
 CAMERA_MIC = "wildos-camera-mic"
+# The screen saver effect in KWin notes each lock and each run of the saver
+# with what caused it, and whether a sleep came from being left idle, as
+# "SCREEN {json}", from the person's own session.
+SCREEN = "wildos-screen"
+# The screen locks this shortly before a sleep that locks it, and this
+# shortly after a lid that does; a lid that woke the PC opened by then.
+SCREEN_LINK = 15
 
 # Where a password is typed, by PAM service.
 PAM_PLACES = {"sddm": "signin", "sddm-autologin": "signin", "login": "signin", "kde": "lock",
@@ -420,7 +427,7 @@ def journal_entries(state):
              "SYSLOG_IDENTIFIER=sddm-helper", "SYSLOG_IDENTIFIER=kscreenlocker_greet",
              "SYSLOG_IDENTIFIER=polkit-agent-helper-1", "SYSLOG_IDENTIFIER=sshd", "SYSLOG_IDENTIFIER=sshd-session",
              "SYSLOG_IDENTIFIER=sudo", "SYSLOG_IDENTIFIER=login", "SYSLOG_IDENTIFIER=su"]
-    args += [x for name in CHANGE_HELPERS + (FREE_SPACE, CAMERA_MIC) for x in ("+", "SYSLOG_IDENTIFIER=" + name)]
+    args += [x for name in CHANGE_HELPERS + (FREE_SPACE, CAMERA_MIC, SCREEN) for x in ("+", "SYSLOG_IDENTIFIER=" + name)]
     env = dict(os.environ, LC_ALL="C.UTF-8", SYSTEMD_COLORS="0")
     p = subprocess.Popen(args, stdout=subprocess.PIPE, stderr=subprocess.PIPE, env=env)
     for line in p.stdout:
@@ -523,6 +530,8 @@ class Journal:
                     self.freed(t, e)
                 elif e.get("SYSLOG_IDENTIFIER") == CAMERA_MIC:
                     self.device_use(t, e)
+                elif e.get("SYSLOG_IDENTIFIER") == SCREEN:
+                    self.screen(t, e)
                 elif comm == "udisksd":
                     self.udisks(t, e)
                 elif e.get("_TRANSPORT") == "kernel":
@@ -793,6 +802,11 @@ class Journal:
             self.recent["lid_open"] = t
             for lid in self.lids:
                 lid.setdefault("opened", t)
+            woke = self.recent.get("woke") or {}
+            ev = self.store.get(woke.get("id")) if abs(t - woke.get("t", 0)) <= SCREEN_LINK else None
+            if ev:
+                ev["data"]["woke_by"] = "lid"
+                self.store.touch(ev)
         self.state["lid_switch_done"] = max(self.state.get("lid_switch_done", 0), t)
 
     def lid_acted(self, t, what):
@@ -832,6 +846,13 @@ class Journal:
             data = {"kind": kind, "reason": reason}
             if reason == "person":
                 data["user"] = real_name(ask.get("operator", ""))
+            noted = self.recent.get("sleep_note") or {}
+            if reason == "person" and 0 <= t - noted.get("t", 0) <= LID_WAIT:
+                data["reason"] = "idle" if noted.get("reason") == "idle" else "asked"
+            for lock in self.store.events.values():
+                if lock["kind"] == "lock" and 0 <= t - lock["t"] <= SCREEN_LINK and lock["data"].get("reason") in ("asked", "lid"):
+                    lock["data"]["reason"] = "sleep"
+                    self.store.touch(lock)
             added = self.store.add("sleep", t, data, [tech_line(t, "systemd-sleep", e["MESSAGE"])], None,
                                    event_id("sleep", boot, t))
             self.sleeping = added["id"] if added else None
@@ -842,6 +863,9 @@ class Journal:
             return
         ev["data"]["woke"] = round(t, 3)
         ev["data"]["slept"] = round(t - ev["t"])
+        self.recent["woke"] = {"id": ev["id"], "t": t}
+        if 0 <= t - (self.recent.get("lid_open") or 0) <= SCREEN_LINK and (self.recent.get("lid_open") or 0) > ev["t"]:
+            ev["data"]["woke_by"] = "lid"
         ev["tech"] = (ev["tech"] + [tech_line(t, "systemd-sleep", e["MESSAGE"])])[-12:]
         self.store.touch(ev)
 
@@ -942,6 +966,38 @@ class Journal:
                                                         "id": str(data.get("id", ""))[:120], "how": str(data.get("how", ""))[:16],
                                                         "end": round(end, 3) if isinstance(end, (int, float)) else None},
                            tech, uid, eid)
+        elif isinstance(end, (int, float)):
+            existing["data"]["end"] = round(end, 3)
+            existing["tech"] = (existing["tech"] + tech)[-12:]
+            self.store.touch(existing)
+
+    def screen(self, t, e):
+        """The screen locking or the screen saver, noted as it begins, with
+        its end filled in as it ends; or why a sleep is about to start."""
+        msg = e["MESSAGE"]
+        uid = num(e.get("_UID"))
+        if not msg.startswith("SCREEN ") or not is_person(uid):
+            return
+        data = json.loads(msg[7:])
+        if not isinstance(data, dict) or not isinstance(data.get("start"), (int, float)):
+            return
+        what, start, end = data.get("what"), float(data["start"]), data.get("end")
+        reason = data.get("reason") if data.get("reason") in ("idle", "saver", "corner", "asked", "locked") else ""
+        if what == "sleep":
+            self.recent["sleep_note"] = {"t": t, "reason": reason}
+            return
+        if what not in ("lock", "saver"):
+            return
+        eid = event_id(what, uid, "%.3f" % start)
+        tech = [tech_line(t, SCREEN, msg[7:])]
+        existing = self.store.get(eid)
+        if existing is None:
+            lid = self.recent.get("lid") or 0
+            if what == "lock" and reason == "asked" and lid > (self.recent.get("lid_open") or 0) and 0 <= t - lid <= SCREEN_LINK:
+                reason = "lid"
+            # The clock can be set wrong in a session; the journal's own time
+            # is the one every other event has.
+            self.store.add(what, t if end is None else start, {"reason": reason, "end": end if isinstance(end, (int, float)) else None}, tech, uid, eid)
         elif isinstance(end, (int, float)):
             existing["data"]["end"] = round(end, 3)
             existing["tech"] = (existing["tech"] + tech)[-12:]

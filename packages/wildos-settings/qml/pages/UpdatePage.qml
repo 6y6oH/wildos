@@ -590,6 +590,9 @@ PageScroll {
             UI.SettingRow {
                 title: qsTr("Active hours")
                 description: {
+                    if (page.policy.activeNever === true) {
+                        return qsTr("No hours are kept free of restarts. At any time of day, Wild OS can ask you to restart, or restart while no one is using the PC.");
+                    }
                     const span = qsTr("Updates still install, but Wild OS won't restart for them between %1 and %2.").arg(page.hourText(page.activeStart)).arg(page.hourText(page.activeEnd));
                     if (page.policy.activeAuto !== true) {
                         return span;
@@ -604,15 +607,16 @@ PageScroll {
                     Accessible.name: qsTr("Adjust active hours")
                     model: [
                         { value: "auto", text: qsTr("Automatically") },
-                        { value: "manual", text: qsTr("Manually") }
+                        { value: "manual", text: qsTr("Manually") },
+                        { value: "never", text: qsTr("Never") }
                     ]
-                    readonly property string choice: page.policy.activeAuto === true ? "auto" : "manual"
+                    readonly property string choice: page.policy.activeNever === true ? "never" : page.policy.activeAuto === true ? "auto" : "manual"
                     currentIndex: model.findIndex(o => o.value === choice)
                     onActivated: index => {
                         if (model[index].value === choice) {
                             return;
                         }
-                        System.setUpdateSchedule(model[index].value === "auto" ? ["active", "auto"]
+                        System.setUpdateSchedule(model[index].value !== "manual" ? ["active", model[index].value]
                             : ["active", String(page.activeStart), String(page.activeEnd)]);
                     }
                 }
@@ -620,7 +624,7 @@ PageScroll {
 
             UI.SettingRow {
                 id: hoursRow
-                visible: page.policy.activeAuto !== true
+                visible: page.policy.activeAuto !== true && page.policy.activeNever !== true
                 title: qsTr("Start and end time")
                 enabled: page.scheduleAvailable
 

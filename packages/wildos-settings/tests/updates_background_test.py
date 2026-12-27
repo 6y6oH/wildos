@@ -189,5 +189,21 @@ class SignedIn(unittest.TestCase):
         self.assertTrue(self.ask(''))
 
 
+
+class ActiveHours(Base):
+    def chosen(self, value):
+        with open(self.schedule, 'w', encoding='utf-8') as f:
+            f.write('[Updates]\nActiveHours=%s\n' % value)
+        return [hour for hour in range(24) if ub.inside(hour, ub.active_hours())]
+
+    def test_never_keeps_no_hour_free_of_restarts(self):
+        self.assertEqual(self.chosen('never'), [])
+
+    def test_the_others_still_do(self):
+        self.assertEqual(self.chosen('8-17'), list(range(8, 17)))
+        self.assertEqual(self.chosen('22-6'), [0, 1, 2, 3, 4, 5, 22, 23])
+        self.assertEqual(self.chosen('nonsense'), list(range(8, 17)))
+
+
 if __name__ == '__main__':
     unittest.main()
