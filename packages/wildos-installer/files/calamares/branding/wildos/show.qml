@@ -46,7 +46,7 @@ Item {
           modules: ["unpackfs", "machineid", "removeuser", "fstab"] },
         //: A step of the install, not the Settings app: the keyboard, language and time zone.
         { label: qsTr("Settings"), doing: qsTr("Applying your keyboard, language and time zone"),
-          modules: ["localeq", "keyboardq", "localecfg", "networkcfg", "hwclock", "packages"] },
+          modules: ["localeq", "keyboardq", "localecfg", "networkcfg", "hwclock", "wildossetup", "packages"] },
         { label: qsTr("Start-up menu"), doing: qsTr("Setting up the start-up menu"),
           modules: ["bootloader-packages", "bootloader", "finalize", "umount"] }
     ]

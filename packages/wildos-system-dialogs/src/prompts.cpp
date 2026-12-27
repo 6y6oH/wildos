@@ -1,6 +1,7 @@
 #include "prompts.h"
 
 #include "clockformat.h"
+#include "firstsetup.h"
 #include "lockupdates.h"
 #include "updaterestart.h"
 
@@ -617,6 +618,10 @@ void Prompts::askGameReady(const QString &launcher, const QString &desktopId, co
     QString answer;
     if (!QFileInfo::exists(gameReadyHelper)) {
         answer = QStringLiteral("unavailable");
+    } else if (FirstSetup::handlesLauncher(launcher)) {
+        // Chosen in the installer, with its anti-cheat answer, and being
+        // set up by Finishing your setup: nothing to ask.
+        answer = QStringLiteral("ready");
     } else {
         const QString compat = gameState32bit();
         const bool compatDone = compat == QLatin1String("on") || compat == QLatin1String("pending");

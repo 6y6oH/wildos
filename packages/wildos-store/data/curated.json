@@ -264,6 +264,57 @@
             "category": "internet"
         },
         {
+            "key": "vivaldi",
+            "name": "Vivaldi",
+            "ids": [
+                "com.vivaldi.Vivaldi",
+                "vivaldi-stable.desktop"
+            ],
+            "flatpak": "com.vivaldi.Vivaldi",
+            "prefer": "flatpak",
+            "tagline": "A browser you can set up your way",
+            "aliases": [
+                "vivaldi browser"
+            ],
+            "description": "Vivaldi is a web browser built on the same engine as Chrome, with tabs that stack and tile, a built-in mail client and calendar, and almost everything in it can be moved or turned off. It can import your bookmarks and passwords from Edge or Chrome.",
+            "category": "internet"
+        },
+        {
+            "key": "opera",
+            "name": "Opera",
+            "ids": [
+                "com.opera.Opera",
+                "opera.desktop"
+            ],
+            "flatpak": "com.opera.Opera",
+            "prefer": "flatpak",
+            "tagline": "A browser with a built-in VPN",
+            "aliases": [
+                "opera browser",
+                "opera gx"
+            ],
+            "description": "Opera is a web browser built on the same engine as Chrome, with a free browser VPN, an ad blocker and messengers in its sidebar. It can import your bookmarks and passwords from Edge or Chrome.",
+            "category": "internet"
+        },
+        {
+            "key": "chrome",
+            "name": "Google Chrome",
+            "ids": [
+                "com.google.Chrome",
+                "google-chrome.desktop"
+            ],
+            "flatpak": "com.google.Chrome",
+            "prefer": "flatpak",
+            "tagline": "Google's web browser",
+            "aliases": [
+                "chrome",
+                "google chrome",
+                "google"
+            ],
+            "description": "Google Chrome is Google's web browser. Sign in with your Google account and your bookmarks, passwords and extensions come with you.",
+            "category": "internet"
+        },
+        {
             "key": "thunderbird",
             "name": "Thunderbird",
             "ids": [

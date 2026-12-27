@@ -28,6 +28,7 @@ Window {
             sections: [
                 { t: qsTr("Before we start"), b: qsTr("Checks this computer. Amber cards are Windows settings to change in Windows before Wild OS can sit beside it. Replacing Windows needs none of them.") },
                 { t: qsTr("Keyboard"), b: qsTr("Pick the layout printed on your keys and try it in the box. It matters for the disk password, which you type before anything else loads.") },
+                { t: qsTr("Your setup"), b: qsTr("A few questions about how you will use this PC. Each yes adds a screen with the details. Anything you skip can be set up later in Settings.") },
                 { t: qsTr("Where to install"), b: qsTr("Keep Windows and share the disk, replace it, or set up partitions yourself.") },
                 { t: qsTr("Encryption"), b: qsTr("Your disk password locks everything when the computer is off. The recovery key is a spare way in, in case you forget the password.") },
                 { t: qsTr("Afterwards"), b: qsTr("When the computer restarts, Wild OS asks for your name and account, Wi-Fi and where you are, and can bring your files across from Windows.") }
@@ -43,6 +44,28 @@ Window {
                 { t: qsTr("Something else"), b: qsTr("For people who know partitions: decide what each part of the disk is for, its size and whether it is encrypted.") }
             ],
             steps: []
+        },
+        "virtualisation": {
+            title: qsTr("Turning on virtualisation"),
+            intro: qsTr("Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else."),
+            sections: [
+                { t: qsTr("What it is called"), b: qsTr("Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.") }
+            ],
+            steps: [
+                qsTr("Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc."),
+                qsTr("Find the virtualisation setting and set it to Enabled."),
+                qsTr("Save and exit, usually with F10, and start this installer again.")
+            ]
+        },
+        "uefi": {
+            title: qsTr("Starting the installer in UEFI mode"),
+            intro: qsTr("This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot."),
+            sections: [],
+            steps: [
+                qsTr("Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc."),
+                qsTr("Pick the USB stick's entry that starts with UEFI."),
+                qsTr("If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.")
+            ]
         },
         "bitlocker": {
             title: qsTr("Pausing BitLocker in Windows"),

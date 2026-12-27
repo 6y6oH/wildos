@@ -11,7 +11,7 @@ import WildOS.SystemDialogs.Backend
 // permission-admins, permission-wrong), security, prompts, restart-countdown
 // (at a picked time and automatic, side by side), and Windows mode's
 // winmode-shutdown (9.9) and winmode-devices (9.10), network (asked, and
-// with the password on its way), and installs.
+// with the password on its way), installs and firstsetup.
 Window {
     id: window
 
@@ -41,7 +41,7 @@ Window {
     MultiEffect {
         anchors.fill: parent
         source: picture
-        visible: window.board !== "installs"
+        visible: window.board !== "installs" && !window.board.startsWith("firstsetup")
         blurEnabled: window.board !== "prompts"
         blur: 1.0
         blurMax: window.board === "security" ? 60 : 16
@@ -50,7 +50,7 @@ Window {
 
     Rectangle {
         anchors.fill: parent
-        visible: window.board !== "installs"
+        visible: window.board !== "installs" && !window.board.startsWith("firstsetup")
         color: window.permission || window.countdown ? Qt.rgba(UI.Style.scrim.r, UI.Style.scrim.g, UI.Style.scrim.b, 0.55)
              : window.winmode ? UI.Style.scrim
              : window.board === "security" ? Qt.rgba(UI.Style.wallpaperDim.r, UI.Style.wallpaperDim.g, UI.Style.wallpaperDim.b, 0.5)
@@ -161,6 +161,31 @@ Window {
             log: Installs.log
             onHideRequested: Installs.hide()
             onDetailsToggled: open => Installs.details = open
+        }
+    }
+
+    // Finishing your setup in its corner (firstsetup, firstsetup-failed,
+    // firstsetup-offline, firstsetup-finished, firstsetup-terms), from
+    // FirstSetup.demo.
+    Rectangle {
+        anchors.fill: parent
+        visible: window.board.startsWith("firstsetup")
+        gradient: Gradient {
+            GradientStop { position: 0; color: UI.Style.dark ? "#2a3350" : "#c9d6f2" }
+            GradientStop { position: 1; color: UI.Style.dark ? "#1b2030" : "#e6e9f2" }
+        }
+
+        FirstSetupCard {
+            x: parent.width - width - 28
+            y: parent.height - height - 76
+            width: implicitWidth
+            height: implicitHeight
+            items: FirstSetup.items
+            online: FirstSetup.online
+            finished: FirstSetup.finished
+            failed: FirstSetup.failed
+            restartDue: FirstSetup.restartDue
+            progress: FirstSetup.progress
         }
     }
 

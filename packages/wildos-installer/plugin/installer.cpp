@@ -103,8 +103,11 @@ void Installer::runChecks()
         p->deleteLater();
         m_checks = result.value(QStringLiteral("checks")).toArray().toVariantList();
         m_alongsideBlocked = result.value(QStringLiteral("alongsideBlocked")).toString();
+        m_machine = result.value(QStringLiteral("machine")).toObject().toVariantMap();
         m_checking = false;
         Q_EMIT checksChanged();
+        // Which screens Your setup shows depends on the memory found.
+        Q_EMIT setupChanged();
     });
     connect(p, &QProcess::errorOccurred, this, [this, p](QProcess::ProcessError e) {
         if (e == QProcess::FailedToStart) {
@@ -114,6 +117,19 @@ void Installer::runChecks()
         }
     });
     p->start(qEnvironmentVariable("WILDOS_CHECK_COMPUTER", checker), {});
+}
+
+QStringList Installer::setupPages() const
+{
+    QStringList pages{QStringLiteral("ask")};
+    const int memory = m_machine.value(QStringLiteral("memoryGB")).toInt();
+    if (m_setup.value(QStringLiteral("wm")).toBool() && !(memory > 0 && memory < 8))
+        pages << QStringLiteral("win");
+    if (m_setup.value(QStringLiteral("gm")).toBool())
+        pages << QStringLiteral("game");
+    if (m_setup.value(QStringLiteral("apps")).toString() == QLatin1String("pick"))
+        pages << QStringLiteral("apps");
+    return pages;
 }
 
 QString Installer::obscure(const QString &text) const
@@ -333,6 +349,19 @@ QString Installer::saveLicence(QObject *window)
         (void)::chown(QFile::encodeName(target).constData(), uid, gid);
     run(QStringLiteral("sync"), {});
     return QString();
+}
+
+void Installer::openLink(const QString &url)
+{
+    if (!url.startsWith(QLatin1String("https://")))
+        return;
+    const QByteArray user = qgetenv("SUDO_USER");
+    if (user.isEmpty()) {
+        QProcess::startDetached(QStringLiteral("xdg-open"), {url});
+        return;
+    }
+    QProcess::startDetached(QStringLiteral("runuser"), {QStringLiteral("-u"), QString::fromLocal8Bit(user), QStringLiteral("--"),
+                                                        QStringLiteral("xdg-open"), url});
 }
 
 void Installer::quitNow()

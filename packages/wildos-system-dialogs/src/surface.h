@@ -18,6 +18,8 @@
 //   question a prompt that holds the keyboard until answered, for one the
 //            keyboard itself raised (sticky keys, from Shift pressed five
 //            times), so Enter and Esc answer it as on Windows
+//   corner   in the bottom right corner, beside the taskbar's end, above
+//            windows but leaving them the keyboard (Finishing your setup)
 //   backdrop the same dimmed, blurred cover for the other screens, without
 //            the keyboard
 //   dialog   an ordinary window attached to another app's window (not

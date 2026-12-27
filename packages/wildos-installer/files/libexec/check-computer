@@ -3,7 +3,11 @@
 "Before we start" page. Prints one JSON object:
 
   {"checks": [{"id", "status", "title", "detail", "args", "steps", "help"}...],
-   "alongsideBlocked": "", "windowsFound": bool}
+   "alongsideBlocked": "", "windowsFound": bool, "machine": {...}}
+
+"machine" is what the Your setup step needs to know about this PC: memory,
+virtualisation, the Windows licence it came with, and how the installer was
+started (UEFI, Secure Boot, TPM), for Windows programs and anti-cheat.
 
 The texts are English; the page shows them translated, with "args" in place
 of %1, %2 in the detail (Language.text; tools/collect-strings.py hands them to
@@ -125,6 +129,71 @@ def secure_boot():
         return False
 
 
+def memory_gb():
+    """Installed memory in whole GB. Firmware and graphics keep a share, so a
+    16 GB PC reports about 15.5 GiB; rounding up to the even number puts it
+    back where people expect it."""
+    try:
+        with open("/proc/meminfo") as f:
+            kb = int(next(l for l in f if l.startswith("MemTotal:")).split()[1])
+    except (OSError, StopIteration, ValueError):
+        return 0
+    gib = kb / 1024 / 1024
+    return int(-(-gib // 2) * 2) if gib > 2 else round(gib)
+
+
+def virtualisation():
+    """True when the processor can run Windows mode's virtual machine now.
+    The flag alone is not enough: firmware can switch it off and leave the
+    flag showing, and then KVM refuses to load."""
+    try:
+        flags = open("/proc/cpuinfo").read()
+    except OSError:
+        return False
+    if not re.search(r"\b(vmx|svm)\b", flags):
+        return False
+    if not os.path.exists("/dev/kvm"):
+        run("modprobe", "kvm_intel" if re.search(r"\bvmx\b", flags) else "kvm_amd")
+    return os.path.exists("/dev/kvm")
+
+
+def tpm2():
+    try:
+        return open("/sys/class/tpm/tpm0/tpm_version_major").read().strip() == "2"
+    except OSError:
+        return False
+
+
+def windows_licence(ntfs):
+    """"pro", "home" or "" for the Windows this PC came with. The edition
+    comes from the registry of the Windows on the disk, read through a
+    read-only mount, as Windows mode reads it; without one, a key in the
+    firmware says only that there is a licence, not which."""
+    where = "/run/wildos-installer/windows-probe"
+    try:
+        os.makedirs(where, exist_ok=True)
+    except OSError:
+        return ""
+    for part in ntfs:
+        r = run("mount", "-t", "ntfs3", "-o", "ro,nodev,nosuid,noexec", part["name"], where)
+        if not r or r.returncode != 0:
+            continue
+        try:
+            hive = os.path.join(where, "Windows/System32/config/SOFTWARE")
+            if os.path.isfile(hive):
+                r = run("hivexget", hive, r"\Microsoft\Windows NT\CurrentVersion", "EditionID")
+                edition = (r.stdout.strip() if r else "").lower()
+                if edition:
+                    return "home" if edition.startswith("core") or edition == "home" else "pro"
+        finally:
+            run("umount", where)
+    return ""
+
+
+def has_firmware_key():
+    return os.path.exists("/sys/firmware/acpi/tables/MSDM")
+
+
 def power():
     """"mains", "battery" or "unknown"."""
     base = "/sys/class/power_supply"
@@ -243,8 +312,19 @@ def main():
         checks.append({"id": "power", "status": "ok", "title": "Plugged in",
                        "detail": "Keep it plugged in until setup finishes."})
 
+    sorted_ntfs = sorted(ntfs, key=lambda p: -int(p.get("size") or 0))
+    machine = {
+        "memoryGB": memory_gb(),
+        "virtualisation": virtualisation(),
+        "licence": windows_licence(sorted_ntfs) or ("firmware" if has_firmware_key() else ""),
+        "uefi": sb is not None,
+        "secureBoot": sb is True,
+        "tpm2": tpm2(),
+    }
+    if os.environ.get("WILDOS_CHECK_MACHINE"):
+        machine.update(json.loads(os.environ["WILDOS_CHECK_MACHINE"]))
     print(json.dumps({"checks": checks, "alongsideBlocked": blocked,
-                      "windowsFound": windows is not None}))
+                      "windowsFound": windows is not None, "machine": machine}))
 
 
 if __name__ == "__main__":

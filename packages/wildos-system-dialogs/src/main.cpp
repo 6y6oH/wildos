@@ -1,5 +1,6 @@
 #include "agent.h"
 #include "devices.h"
+#include "firstsetup.h"
 #include "installs.h"
 #include "networknotice.h"
 #include "networkquestion.h"
@@ -199,10 +200,12 @@ int main(int argc, char *argv[])
     auto *security = new Security(&app);
     auto *prompts = new Prompts(&app);
     auto *installs = new Installs(&app);
+    auto *firstSetup = new FirstSetup(&app);
     qmlRegisterSingletonInstance("WildOS.SystemDialogs.Backend", 1, 0, "Agent", agent);
     qmlRegisterSingletonInstance("WildOS.SystemDialogs.Backend", 1, 0, "Security", security);
     qmlRegisterSingletonInstance("WildOS.SystemDialogs.Backend", 1, 0, "Prompts", prompts);
     qmlRegisterSingletonInstance("WildOS.SystemDialogs.Backend", 1, 0, "Installs", installs);
+    qmlRegisterSingletonInstance("WildOS.SystemDialogs.Backend", 1, 0, "FirstSetup", firstSetup);
 
     QQuickStyle::setStyle(QStringLiteral("Basic"));
     QQmlApplicationEngine engine;
@@ -232,6 +235,9 @@ int main(int argc, char *argv[])
                     installs->setDetails(demo == QLatin1String("details"));
                 });
             }
+        }
+        if (preview.startsWith(QLatin1String("firstsetup"))) {
+            firstSetup->demo(preview.section(QLatin1Char('-'), 1));
         }
         engine.loadFromModule("WildOS.SystemDialogs", "Preview");
         app.setQuitOnLastWindowClosed(true);
@@ -312,6 +318,12 @@ int main(int argc, char *argv[])
         auto *installsWindow = new OnDemand(&engine, "InstallsWindow", [installs] { return installs->shown(); }, &app);
         QObject::connect(installs, &Installs::shownChanged, installsWindow, &OnDemand::update);
         installs->watch();
+        // Finishing your setup: made while the card shows.
+        auto *firstSetupWindow = new OnDemand(&engine, "FirstSetupWindow", [firstSetup] { return firstSetup->shown(); }, &app);
+        QObject::connect(firstSetup, &FirstSetup::shownChanged, firstSetupWindow, &OnDemand::update);
+        QObject::connect(firstSetup, &FirstSetup::restartRequested, prompts, &Prompts::showRestart);
+        firstSetup->watch();
+        firstSetupWindow->update();
         auto *devices = new Devices(prompts, &app);
         QObject::connect(service, &DialogsService::printerNoticeRequested, devices, &Devices::printerNotice);
         agent->start();

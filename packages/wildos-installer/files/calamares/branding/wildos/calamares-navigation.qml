@@ -2,6 +2,8 @@
  * right. Leaving is in the sidebar ("Close the installer").
  *
  * Step indexes follow the sequence in settings.conf, as in the sidebar.
+ * Your setup's screens are one Calamares step, so Continue and Back move
+ * between them before leaving it (Installer.setupPages).
  */
 import io.calamares.ui 1.0
 import io.calamares.core 1.0
@@ -20,10 +22,11 @@ Item {
     readonly property int licenceStep: 0
     readonly property int checksStep: 1
     readonly property int keyboardStep: 3
-    readonly property int diskStep: 4
-    readonly property int encryptionStep: 5
-    readonly property int summaryStep: 6
-    readonly property int installStep: 7
+    readonly property int setupStep: 4
+    readonly property int diskStep: 5
+    readonly property int encryptionStep: 6
+    readonly property int summaryStep: 7
+    readonly property int installStep: 8
     readonly property bool installing: current === installStep
     readonly property bool atEnd: current > installStep
 
@@ -53,6 +56,43 @@ Item {
         keyNeeded = !!Global.value("wildosRecoveryAdded");
     }
 
+    function goNext() {
+        if (current === setupStep) {
+            var pages = Installer.setupPages, i = pages.indexOf(Installer.setupPage);
+            if (i >= 0 && i < pages.length - 1) {
+                Installer.setupPage = pages[i + 1];
+                return;
+            }
+        }
+        if (current === keyboardStep)
+            Installer.setupPage = "ask";
+        ViewManager.next();
+    }
+    function goBack() {
+        if (current === setupStep) {
+            var pages = Installer.setupPages, i = pages.indexOf(Installer.setupPage);
+            if (i > 0) {
+                Installer.setupPage = pages[i - 1];
+                return;
+            }
+        }
+        // Back from Where to install lands on the last Your setup screen.
+        if (current === diskStep) {
+            var all = Installer.setupPages;
+            Installer.setupPage = all[all.length - 1];
+        }
+        ViewManager.back();
+    }
+    // An answer changed on the first screen can take away the screen that
+    // was showing; never leave a screen that is no longer in the list.
+    Connections {
+        target: Installer
+        function onSetupChanged() {
+            if (Installer.setupPages.indexOf(Installer.setupPage) < 0)
+                Installer.setupPage = "ask";
+        }
+    }
+
     readonly property string note: {
         switch (current) {
         case licenceStep:
@@ -61,6 +101,17 @@ Item {
             return Installer.alongsideBlocked !== "" ? qsTr("You can still replace Windows completely without changing anything.") : "";
         case keyboardStep:
             return qsTr("You can add more layouts later in Settings.");
+        case setupStep:
+            switch (Installer.setupPage) {
+            case "win":
+                return Installer.setupBlocked ? qsTr("Accept Microsoft's licence terms below to set Windows up straight after install.")
+                                              : qsTr("Later, this is under Settings, Windows apps.");
+            case "game":
+                return qsTr("Later, this is under Settings, Gaming.");
+            case "apps":
+                return qsTr("Later, these are in the Store, under Wild OS.");
+            }
+            return qsTr("Anything you skip can be set up later in Settings.");
         case diskStep:
             return manual ? qsTr("Every partition must have a role before you can continue.")
                           : qsTr("Nothing changes on your disk until you press Install on the last step.");
@@ -126,7 +177,7 @@ Item {
             // Calamares' welcome step always refuses Back, because it expects
             // to be first; here the licence comes before it.
             enabled: ViewManager.backEnabled || footer.current === footer.checksStep
-            onClicked: ViewManager.back()
+            onClicked: footer.goBack()
         }
 
         WButton {
@@ -137,7 +188,8 @@ Item {
                      && (footer.current !== footer.licenceStep || Installer.licenceAccepted)
                      && (footer.current !== footer.encryptionStep || Installer.encryptionReady)
                      && (footer.current !== footer.checksStep || !Installer.checking)
-            onClicked: ViewManager.next()
+                     && (footer.current !== footer.setupStep || Installer.setupPage !== "win" || !Installer.setupBlocked)
+            onClicked: footer.goNext()
         }
 
         // Greyed out while installing so people can see what comes next.

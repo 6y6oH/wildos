@@ -4,6 +4,8 @@
 #include <QPointer>
 #include <QQmlEngine>
 #include <QVariantList>
+#include <QVariantMap>
+#include <QStringList>
 
 /* What the installer pages share.
  *
@@ -17,7 +19,10 @@
  *    leaves this process except into the LUKS key slot and onto the USB
  *    stick or paper the person chooses,
  *  - whether the licence page's box is ticked, and the licence text it
- *    shows. The answer lives here, not in the page, so it starts unticked
+ *    shows,
+ *  - the Your setup answers and which of its screens is showing, because
+ *    the sidebar and footer list and move between those screens as if
+ *    each were a step of its own (Calamares cannot add steps as it runs). The answer lives here, not in the page, so it starts unticked
  *    on every run and stays ticked when someone comes Back to the page.
  */
 class Installer : public QObject
@@ -34,6 +39,20 @@ class Installer : public QObject
     Q_PROPERTY(bool checking READ checking NOTIFY checksChanged)
     Q_PROPERTY(QVariantList checks READ checks NOTIFY checksChanged)
     Q_PROPERTY(QString alongsideBlocked READ alongsideBlocked NOTIFY checksChanged)
+    /// What Your setup needs to know about this PC (check-computer's
+    /// "machine"): memoryGB, virtualisation, licence, uefi, secureBoot, tpm2.
+    Q_PROPERTY(QVariantMap machine READ machine NOTIFY checksChanged)
+
+    /// The Your setup answers, set by that page; see setup.qml.
+    Q_PROPERTY(QVariantMap setup MEMBER m_setup NOTIFY setupChanged)
+    /// The Your setup screen showing: "ask", "win", "game" or "apps".
+    Q_PROPERTY(QString setupPage MEMBER m_setupPage NOTIFY setupPageChanged)
+    /// The Your setup screens the answers call for, in order: "ask", then
+    /// "win", "game" and "apps" for each yes that needs details.
+    Q_PROPERTY(QStringList setupPages READ setupPages NOTIFY setupChanged)
+    /// True while the showing Your setup screen needs an answer before
+    /// Continue (Microsoft's terms, for Windows set up straight after install).
+    Q_PROPERTY(bool setupBlocked MEMBER m_setupBlocked NOTIFY setupChanged)
 
     Q_PROPERTY(bool licenceAccepted MEMBER m_licenceAccepted NOTIFY licenceAcceptedChanged)
     /// True until the install step: the footer keeps it up to date. While
@@ -63,6 +82,8 @@ public:
     bool checking() const { return m_checking; }
     QVariantList checks() const { return m_checks; }
     QString alongsideBlocked() const { return m_alongsideBlocked; }
+    QVariantMap machine() const { return m_machine; }
+    QStringList setupPages() const;
     /// Runs check-computer again; checksChanged when it is done.
     Q_INVOKABLE void runChecks();
 
@@ -76,6 +97,9 @@ public:
     /// @p window is the licence window, so the file dialog opens above it.
     /// Returns "" when saved or cancelled, else what went wrong.
     Q_INVOKABLE QString saveLicence(QObject *window);
+    /// Opens a web page in the live session's browser, as the person
+    /// signed in there rather than as root, which browsers refuse.
+    Q_INVOKABLE void openLink(const QString &url);
     /// Closes the installer without asking: used before anything has been
     /// chosen, when there is nothing to lose.
     Q_INVOKABLE void quitNow();
@@ -100,6 +124,8 @@ Q_SIGNALS:
     void keyboardChanged();
     void finishedChanged();
     void checksChanged();
+    void setupChanged();
+    void setupPageChanged();
     void licenceAcceptedChanged();
     void encryptionReadyChanged();
     void keySavedChanged();
@@ -115,6 +141,10 @@ private:
     bool m_checking = false;
     QVariantList m_checks;
     QString m_alongsideBlocked;
+    QVariantMap m_machine;
+    QVariantMap m_setup;
+    QString m_setupPage = QStringLiteral("ask");
+    bool m_setupBlocked = false;
     bool m_licenceAccepted = false;
     bool m_exitQuickly = true;
     bool m_encryptionReady = false;

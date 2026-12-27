@@ -1,7 +1,8 @@
 /* Ready to install (InstallerSummary.dc): the disk as it will be, then what
  * happens to it, each with a way back to the step that decides it. The
  * partition module stores the plan in global storage (wildosPlan, from
- * wildos-disk-page.patch); the encryption page stores wildosEncrypt.
+ * wildos-disk-page.patch); the encryption page stores wildosEncrypt; Your
+ * setup's answers are Installer.setup (setup.qml).
  * Nothing touches the disk until Install in the footer.
  */
 import io.calamares.core 1.0
@@ -32,7 +33,8 @@ WPage {
 
     // The step indexes in settings.conf, for the Change links.
     readonly property int keyboardStep: 3
-    readonly property int diskStep: 4
+    readonly property int setupStep: 4
+    readonly property int diskStep: 5
 
     title: qsTr("Ready to install")
     subtitle: qsTr("Check everything below. This is the last step before anything on your disk changes.")
@@ -66,8 +68,42 @@ WPage {
     }
 
     function goBackTo(step) {
+        if (step === setupStep)
+            Installer.setupPage = "ask";
         for (var i = 0; i < 12 && ViewManager.currentStepIndex > step; ++i)
             ViewManager.back();
+    }
+
+    // Your setup, as on the design's Ready to install: what it comes with,
+    // how it runs, and what is finished after the first sign-in.
+    readonly property var answers: Installer.setup || {}
+    readonly property bool windowsWanted: !!answers.wm && Installer.setupPages.indexOf("win") >= 0
+    readonly property var later: {
+        var a = answers, out = [];
+        if (a.br && a.br !== "Brave")
+            out.push(a.br);
+        if (a.gm && a.steam)
+            out.push(qsTr("Steam"));
+        if (a.gm && a.heroic)
+            out.push(qsTr("Heroic"));
+        if (a.gm && a.ac)
+            out.push(qsTr("Anti-cheat"));
+        if (windowsWanted && a.wmWhen === "now")
+            out.push(qsTr("Windows programs"));
+        return out;
+    }
+    readonly property string comesWith: {
+        var a = answers, br = a.br || "Brave";
+        if (a.apps === "none")
+            return qsTr("%1 and Music, Videos, PDF and Capture, without the office apps").arg(br);
+        if (a.apps === "pick") {
+            var pick = a.pick || {}, n = 0;
+            for (var k in pick)
+                if (pick[k])
+                    ++n;
+            return qsTr("%1 and %2 of the 5 office apps").arg(br).arg(n);
+        }
+        return qsTr("%1 and all the Wild OS apps").arg(br);
     }
 
     readonly property var rows: {
@@ -97,6 +133,11 @@ WPage {
             out.push({ label: qsTr("Will erase"), value: "<b>" + (erase.length ? erase.join(", ") : qsTr("Nothing")) + "</b>", step: diskStep });
         }
         out.push({ label: qsTr("Keyboard"), value: keyboardName, step: keyboardStep });
+        out.push({ label: qsTr("Comes with"), value: comesWith, step: setupStep });
+        out.push({ label: qsTr("Runs"), value: answers.feel === "light" ? qsTr("Light on memory") : qsTr("Full experience"), step: setupStep });
+        out.push({ label: qsTr("After you sign in"),
+                   value: later.length ? qsTr("%1, set up in the background").arg(later.join(", ")) : qsTr("Nothing more to set up"),
+                   step: setupStep });
         return out;
     }
 

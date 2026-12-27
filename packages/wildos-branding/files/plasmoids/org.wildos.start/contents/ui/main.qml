@@ -104,7 +104,7 @@ PlasmoidItem {
                 for (const id of defaults) {
                     if (!offered.includes(id) && !Helpers.newAccountPins.includes(id) && !kickerRoot.favoritesModel.isFavorite(id)) {
                         const old = Helpers.replacesPin[id];
-                        const pins = Array.from(kickerRoot.favoritesModel.favorites ?? []);
+                        const pins = start.pinIds();
                         let place = old ? pins.indexOf(old) : -1;
                         if (old && place < 0) {
                             place = pins.indexOf("applications:" + old);
@@ -122,6 +122,46 @@ PlasmoidItem {
             kickerRoot.refresh();
         }
     }
+
+    // A swap waits until its new app is in the list: a launcher Flatpak has
+    // only just put in place reaches the app list a moment later.
+    function applyPinSwaps(): void {
+        const swaps = Array.from(Plasmoid.configuration.pinSwaps ?? []);
+        if (swaps.length === 0) {
+            return;
+        }
+        const favourites = kickerRoot.favoritesModel;
+        const waiting = [];
+        for (const swap of swaps) {
+            const parts = swap.split("=");
+            const from = parts[0] ?? "";
+            const to = parts[1] ?? "";
+            if (from.length === 0 || to.length === 0 || favourites.isFavorite(to)) {
+                continue;
+            }
+            // The pins load a moment after Start; until then the swap waits.
+            if (start.pinIndex.count === 0) {
+                waiting.push(swap);
+                continue;
+            }
+            const place = favouriteIndex(from);
+            if (place < 0) {
+                continue;
+            }
+            if (appRow(to) < 0) {
+                waiting.push(swap);
+                continue;
+            }
+            favourites.removeFavorite(start.pinIds()[place]);
+            favourites.addFavorite(to, place);
+        }
+        if (waiting.length !== swaps.length) {
+            Plasmoid.configuration.pinSwaps = waiting;
+        }
+    }
+
+    readonly property var pinSwaps: Plasmoid.configuration.pinSwaps
+    onPinSwapsChanged: Qt.callLater(applyPinSwaps)
 
     // Folders of pinned apps, made by dropping one app on another as on
     // Windows 11. Each is { id, name, apps }; the apps stay pinned, so the
@@ -204,9 +244,38 @@ PlasmoidItem {
         onObjectRemoved: start.appsRevision++
     }
 
+    // Each pin's id, row by row. The favourites model's own list of ids
+    // (favorites) comes back empty in this Plasma, so a pin's place is read
+    // from its rows instead.
+    readonly property Instantiator pinIndex: Instantiator {
+        model: start.rootModel.favoritesModel
+        delegate: QtObject {
+            required property var model
+            readonly property string favoriteId: model.favoriteId ?? ""
+        }
+        onObjectAdded: {
+            if (start.pinSwaps.length > 0) {
+                Qt.callLater(start.applyPinSwaps);
+            }
+        }
+    }
+    function pinIds(): var {
+        const ids = [];
+        for (let i = 0; i < start.pinIndex.count; i++) {
+            const entry = start.pinIndex.objectAt(i);
+            ids.push(entry ? entry.favoriteId : "");
+        }
+        return ids;
+    }
+
     // Bumped whenever the installed apps change, so bindings that ask "is
     // this app installed" re-evaluate.
     property int appsRevision: 0
+    onAppsRevisionChanged: {
+        if (pinSwaps.length > 0) {
+            Qt.callLater(applyPinSwaps);
+        }
+    }
     readonly property bool hasWildSettings: appsRevision >= 0 && appRow("org.wildos.settings.desktop") >= 0
     readonly property bool hasStore: appsRevision >= 0 && (appRow("org.wildos.store.desktop") >= 0 || appRow("org.kde.discover.desktop") >= 0)
 
@@ -401,7 +470,7 @@ PlasmoidItem {
     }
 
     function favouriteIndex(favoriteId: string): int {
-        const pins = Array.from(start.rootModel.favoritesModel.favorites ?? []);
+        const pins = pinIds();
         const found = pins.indexOf(favoriteId);
         return found >= 0 ? found : pins.indexOf("applications:" + favoriteId);
     }

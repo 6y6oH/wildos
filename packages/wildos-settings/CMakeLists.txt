@@ -315,6 +315,14 @@ install(PROGRAMS data/wildos-save-memory DESTINATION ${CMAKE_INSTALL_PREFIX}/lib
 install(PROGRAMS data/wildos-save-memory-first-run DESTINATION ${CMAKE_INSTALL_PREFIX}/libexec/wildos)
 install(FILES data/wildos-save-memory-first-run.service DESTINATION ${CMAKE_INSTALL_PREFIX}/lib/systemd/user)
 install(FILES data/save-memory-auto DESTINATION /etc/skel/.config/wildos)
+# Finishing what was chosen in the installer (/etc/wildos/first-setup.json)
+# after the first sign-in: the account's side runs at sign-in until it is
+# all done, and starts root's side for each item, which polkit allows
+# without a password.
+install(PROGRAMS data/first-setup DESTINATION ${CMAKE_INSTALL_PREFIX}/libexec/wildos)
+install(FILES data/wildos-first-setup.service DESTINATION ${CMAKE_INSTALL_PREFIX}/lib/systemd/user)
+install(FILES data/wildos-first-setup-system@.service DESTINATION ${CMAKE_INSTALL_PREFIX}/lib/systemd/system)
+install(FILES data/50-wildos-first-setup.rules DESTINATION ${CMAKE_INSTALL_DATADIR}/polkit-1/rules.d)
 # The first start-up after NVIDIA's driver is installed: back to the open
 # driver when no desktop appears (graphics-driver-trial).
 install(FILES data/wildos-graphics-driver-trial.service DESTINATION ${CMAKE_INSTALL_PREFIX}/lib/systemd/system)

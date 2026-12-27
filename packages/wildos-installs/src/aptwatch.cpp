@@ -21,9 +21,11 @@ const QString dpkgLog = QStringLiteral("/var/log/dpkg.log");
 const QString termLog = QStringLiteral("/var/log/apt/term.log");
 const QString listDir = QStringLiteral("/run/wildos-installs");
 
-// Runs that are updates, not installs: the automatic security updates and
-// Wild OS's own background updates.
-const QStringList updaters = {QStringLiteral("unattended-upgr"), QStringLiteral("apt.systemd.dai"), QStringLiteral("updates-backgro")};
+// Runs that get no install card: the automatic security updates, Wild OS's
+// own background updates, and what the installer's choices bring in after
+// the first sign-in (first-setup), which has a card of its own.
+const QStringList updaters = {QStringLiteral("unattended-upgr"), QStringLiteral("apt.systemd.dai"), QStringLiteral("updates-backgro"),
+                              QStringLiteral("first-setup")};
 const QStringList aptFrontends = {QStringLiteral("apt"), QStringLiteral("apt-get"), QStringLiteral("aptitude"), QStringLiteral("nala")};
 
 QByteArray readFrom(const QString &path, qint64 &pos)

@@ -39,6 +39,10 @@
             <default>0</default>
             <min>0</min>
         </entry>
+        <entry name="pinSwaps" type="StringList">
+            <label>Pins to swap, each "old.desktop=new.desktop": the new app takes the old one's place among the pins once it is installed, then the entry goes. Written from outside Start (first-setup, for the browser chosen in the installer), as the pins themselves live in the activity manager.</label>
+            <default></default>
+        </entry>
         <entry name="favoritesPortedToKAstats" type="Bool">
             <label>Whether the default pins have been copied into the activity manager.</label>
             <default>false</default>

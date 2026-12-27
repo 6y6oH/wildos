@@ -43,6 +43,7 @@ qt_add_qml_module(wildos-dialogs
         src/devices.cpp src/devices.h
         src/installs.cpp src/installs.h
         src/networknotice.cpp src/networknotice.h
+        src/firstsetup.cpp src/firstsetup.h
 )
 
 target_include_directories(wildos-dialogs PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)

@@ -166,7 +166,9 @@ void Surface::prepare()
                                                                         : LayerShellQt::Window::KeyboardInteractivityNone);
     } else {
         layer->setLayer(LayerShellQt::Window::LayerTop);
-        layer->setAnchors(LayerShellQt::Window::AnchorNone);
+        layer->setAnchors(m_role == QLatin1String("corner")
+                              ? LayerShellQt::Window::Anchors(LayerShellQt::Window::AnchorBottom | LayerShellQt::Window::AnchorRight)
+                              : LayerShellQt::Window::Anchors(LayerShellQt::Window::AnchorNone));
         layer->setExclusiveZone(0);
         layer->setKeyboardInteractivity(m_role == QLatin1String("question") ? LayerShellQt::Window::KeyboardInteractivityExclusive
                                          : m_activates                      ? LayerShellQt::Window::KeyboardInteractivityOnDemand
