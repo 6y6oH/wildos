@@ -88,6 +88,7 @@ public:
     // user's applications folder so deleting it there does not break the
     // pin. An old file: URL whose shortcut is already gone still resolves
     // by name to the installed app; empty when nothing can be pinned this
-    // way. Other URLs are returned unchanged.
-    Q_INVOKABLE QString taskbarLauncher(const QString &target) const;
+    // way. Other URLs are returned unchanged, as is a shortcut nobody has
+    // allowed to run. Without keep nothing is copied, for looking only.
+    Q_INVOKABLE QString taskbarLauncher(const QString &target, bool keep = true) const;
 };

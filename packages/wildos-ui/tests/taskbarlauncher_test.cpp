@@ -36,6 +36,7 @@ private:
         if (file.write(contents) != contents.size()) {
             return {};
         }
+        file.setPermissions(file.permissions() | QFileDevice::ExeOwner);
         return path;
     }
 
@@ -159,17 +160,37 @@ private Q_SLOTS:
         QVERIFY(QFileInfo::exists(kept));
         // KService, which Plasma looks the pin up with, sees it straight away.
         QVERIFY(KService::serviceByStorageId(QStringLiteral("wildos-taskbar-custom-pinned.desktop")));
-        QFile original(shortcut);
         QFile copy(kept);
-        QVERIFY(original.open(QIODevice::ReadOnly));
         QVERIFY(copy.open(QIODevice::ReadOnly));
-        QCOMPARE(copy.readAll(), original.readAll());
+        QCOMPARE(copy.readAll(), desktopEntry(QStringLiteral("Custom")).replace("[Desktop Entry]\n", "[Desktop Entry]\nNoDisplay=true\n"));
 
         QCOMPARE(system.taskbarLauncher(url), launcher);
         QVERIFY(!QFileInfo::exists(m_apps + QStringLiteral("/wildos-taskbar-custom-pinned-2.desktop")));
 
         QVERIFY(QFile::remove(shortcut));
         QVERIFY(QFileInfo::exists(kept));
+    }
+
+    // Looking whether a shortcut is pinned leaves nothing behind.
+    void lookingCopiesNothing()
+    {
+        System system;
+        const QString shortcut = writeFile(m_desktop.path(), QStringLiteral("wildos-taskbar-look.desktop"), desktopEntry(QStringLiteral("Look")));
+        QCOMPARE(system.taskbarLauncher(shortcut, false), desktopUrl(shortcut));
+        QVERIFY(QDir(m_apps).entryList(QDir::Files).isEmpty());
+        QCOMPARE(system.taskbarLauncher(shortcut), QStringLiteral("applications:wildos-taskbar-look-pinned.desktop"));
+        QCOMPARE(system.taskbarLauncher(shortcut, false), QStringLiteral("applications:wildos-taskbar-look-pinned.desktop"));
+    }
+
+    // A shortcut that would be asked about before it runs is not put where
+    // it would start without a question.
+    void unapprovedShortcutIsNotCopied()
+    {
+        System system;
+        const QString shortcut = writeFile(m_desktop.path(), QStringLiteral("wildos-taskbar-new.desktop"), desktopEntry(QStringLiteral("New")));
+        QVERIFY(QFile::setPermissions(shortcut, QFileDevice::ReadOwner | QFileDevice::WriteOwner));
+        QCOMPARE(system.taskbarLauncher(shortcut), desktopUrl(shortcut));
+        QVERIFY(QDir(m_apps).entryList(QDir::Files).isEmpty());
     }
 
     // Shortcuts with the same file name but different contents each keep

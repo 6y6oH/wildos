@@ -11,6 +11,7 @@
 #include <QFileInfo>
 #include <QMimeDatabase>
 #include <QProcess>
+#include <QSaveFile>
 #include <QStandardPaths>
 #include <QUrl>
 
@@ -147,8 +148,10 @@ QString sameInstalledDesktop(const QString &path)
 // Keeps a shortcut that exists only outside the applications folders, such
 // as one on the desktop, in the user's applications folder so the taskbar
 // does not depend on the original file staying there. A copy already made
-// from an unchanged shortcut is used again instead of adding another.
-QString keepDesktopShortcut(const QString &path)
+// from an unchanged shortcut is used again instead of adding another. The
+// copy stays out of Start, where it would be the same app a second time.
+// Without make, only a copy that is already there counts.
+QString keepDesktopShortcut(const QString &path, bool make)
 {
     const QString dir = QStandardPaths::writableLocation(QStandardPaths::ApplicationsLocation);
     if (dir.isEmpty() || !QDir().mkpath(dir)) {
@@ -158,8 +161,13 @@ QString keepDesktopShortcut(const QString &path)
     if (!source.open(QIODevice::ReadOnly)) {
         return {};
     }
-    const QByteArray contents = source.readAll();
+    QByteArray contents = source.readAll();
     source.close();
+    const QByteArray group("[Desktop Entry]\n");
+    const qsizetype start = contents.startsWith(group) ? 0 : contents.indexOf("\n" + group) + 1;
+    if (contents.mid(start).startsWith(group) && !contents.contains("\nNoDisplay=")) {
+        contents.insert(start + group.size(), "NoDisplay=true\n");
+    }
     QString base;
     for (const QChar c : QFileInfo(path).completeBaseName()) {
         if (c.isLetterOrNumber() || c == QLatin1Char('.') || c == QLatin1Char('-') || c == QLatin1Char('_')) {
@@ -184,7 +192,11 @@ QString keepDesktopShortcut(const QString &path)
             }
             continue;
         }
-        if (!QFile::copy(path, destination)) {
+        if (!make) {
+            return {};
+        }
+        QSaveFile copy(destination);
+        if (!copy.open(QIODevice::WriteOnly) || copy.write(contents) != contents.size() || !copy.commit()) {
             return {};
         }
         QFile::setPermissions(destination, QFileDevice::ReadOwner | QFileDevice::WriteOwner | QFileDevice::ReadGroup | QFileDevice::ReadOther);
@@ -517,7 +529,7 @@ bool System::showInFolder(const QString &path) const
     return QDBusConnection::sessionBus().send(call);
 }
 
-QString System::taskbarLauncher(const QString &target) const
+QString System::taskbarLauncher(const QString &target, bool keep) const
 {
     // applications: ids are resolved through KService by Plasma itself; only
     // files outside the applications folders need to be made independent.
@@ -539,11 +551,11 @@ QString System::taskbarLauncher(const QString &target) const
         if (!installed.isEmpty()) {
             return QStringLiteral("applications:") + installed;
         }
-        const QString kept = keepDesktopShortcut(path);
-        if (!kept.isEmpty()) {
-            return QStringLiteral("applications:") + kept;
-        }
-        return {};
+        // Anything in the applications folder starts without a question, so
+        // a shortcut nobody has allowed to run yet keeps its own address,
+        // and is asked about when it is opened.
+        const QString kept = KDesktopFile::isAuthorizedDesktopFile(path) ? keepDesktopShortcut(path, keep) : QString();
+        return kept.isEmpty() ? QUrl::fromLocalFile(path).toString() : QStringLiteral("applications:") + kept;
     }
     // A pin from before this kept file: URLs may point at a shortcut that
     // has since been deleted, while the app itself is installed under the
