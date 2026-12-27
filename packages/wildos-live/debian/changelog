@@ -1,3 +1,11 @@
+wildos-live (0.1.5) trixie; urgency=medium
+
+  * A keyboard layout picked in Settings works on the USB stick: Settings
+    may change the system's keyboard there, which the live desktop follows
+    (#475).
+
+ -- Wild OS Developers <dev@wildos.io>  Sun, 27 Dec 2026 07:52:47 +0000
+
 wildos-live (0.1.4) trixie; urgency=medium
 
   * "Show start-up messages" on the USB menu stops at a kernel panic, so

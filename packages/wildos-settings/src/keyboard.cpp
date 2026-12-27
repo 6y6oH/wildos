@@ -11,6 +11,7 @@
 #include <QDBusPendingCallWatcher>
 #include <QDBusPendingReply>
 #include <QFile>
+#include <QFileInfo>
 #include <QLocale>
 #include <QProcess>
 #include <QRegularExpression>
@@ -488,6 +489,24 @@ void Keyboard::saveLayouts()
     // switch key once chosen could never be taken away again.
     group.writeEntry("ResetOldOptions", true);
     group.sync();
+
+    // On the USB stick KWin follows the system's keyboard, so that the layout
+    // picked in the installer reaches the whole desktop, and never reads
+    // kxkbrc: a layout chosen here did nothing (#475). wildos-live is only
+    // on the stick, and lets its account change this without a password.
+    if (QFileInfo::exists(QStringLiteral("/usr/share/wildos-live"))) {
+        QDBusMessage call = QDBusMessage::createMethodCall(QStringLiteral("org.freedesktop.locale1"), QStringLiteral("/org/freedesktop/locale1"),
+                                                           QStringLiteral("org.freedesktop.locale1"), QStringLiteral("SetX11Keyboard"));
+        call << layouts.join(QLatin1Char(',')) << m_model << variants.join(QLatin1Char(',')) << m_options.join(QLatin1Char(',')) << true << false;
+        auto *watcher = new QDBusPendingCallWatcher(QDBusConnection::systemBus().asyncCall(call), this);
+        connect(watcher, &QDBusPendingCallWatcher::finished, this, [watcher] {
+            watcher->deleteLater();
+            const QDBusPendingReply<> reply = *watcher;
+            if (reply.isError()) {
+                qWarning("could not change the USB stick's keyboard: %s", qPrintable(reply.error().message()));
+            }
+        });
+    }
 
     QDBusConnection::sessionBus().send(QDBusMessage::createSignal(path, QStringLiteral("org.kde.keyboard"), QStringLiteral("reloadConfig")));
     QDBusConnection::sessionBus().send(
