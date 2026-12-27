@@ -184,14 +184,23 @@ def memory_and_swap(meminfo: str = "/proc/meminfo", swaps: str = "/proc/swaps") 
             "swap_fits_ram": disk_swap_kib >= total_kib > 0}
 
 
-def power(cmdline_path: str = "/proc/cmdline") -> dict:
+def can_hibernate(runner: Runner = run) -> bool:
+    """logind's answer, which knows the swap's size, whether Wild OS allows
+    it here (sleep.conf.d) and Secure Boot's lockdown. The kernel alone says
+    yes on PCs whose memory would never fit."""
+    code, out = runner(["busctl", "call", "org.freedesktop.login1", "/org/freedesktop/login1",
+                        "org.freedesktop.login1.Manager", "CanHibernate"])
+    return code == 0 and out.strip() in ('s "yes"', 's "challenge"')
+
+
+def power(cmdline_path: str = "/proc/cmdline", runner: Runner = run) -> dict:
     disk = read("/sys/power/disk")
     cmdline = read(cmdline_path)
     lockdown = re.search(r"\[(\w+)\]", read("/sys/kernel/security/lockdown"))
     return {
         # Debian's signed kernel locks itself down under Secure Boot, and
         # lockdown switches hibernation off: "[disabled]".
-        "hibernate": bool(disk) and "[disabled]" not in disk,
+        "hibernate": bool(disk) and "[disabled]" not in disk and can_hibernate(runner),
         "sleep_states": read("/sys/power/mem_sleep").split(),
         "lockdown": lockdown.group(1) if lockdown else "unknown",
         "resume_set": "resume=" in cmdline,

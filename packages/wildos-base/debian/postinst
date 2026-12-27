@@ -34,6 +34,17 @@ disarm_hidden_scripts() {
     done
 }
 
+# Somebody who set hibernation up themselves before Wild OS stopped offering
+# it (sleep.conf.d/30-wildos.conf) keeps it: they gave the kernel the place to
+# wake from. Only asked on the update that brings the file.
+keep_own_hibernation() {
+    if grep -qE '(^| )resume=[^ ]' /proc/cmdline && [ ! -e /etc/systemd/sleep.conf.d/30-wildos.conf ]; then
+        mkdir -p /etc/systemd/sleep.conf.d
+        printf '%s\n' '# This PC was set up to hibernate before Wild OS stopped offering it.' \
+            '[Sleep]' 'AllowHibernation=yes' > /etc/systemd/sleep.conf.d/30-wildos.conf
+    fi
+}
+
 # wildos-base's brave.sources is the one source for Brave's repository. A
 # second one with another key file (Brave's install guide adds
 # brave-browser-release.sources) makes apt refuse every source with
@@ -110,6 +121,9 @@ if [ "$1" = "configure" ]; then
     widen_wifi_that_never_joined
     retire_other_brave_sources
     retire_orphaned_brave_sources
+    if [ -n "$2" ] && dpkg --compare-versions "$2" lt 0.1.58~; then
+        keep_own_hibernation
+    fi
     # The update repository has i386 packages too: the 32-bit halves of what
     # 32-bit games load, such as MangoHud, which apt installs only beside a
     # 64-bit copy of the same version. Only the Architectures line changes,

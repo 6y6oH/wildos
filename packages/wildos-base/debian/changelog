@@ -1,3 +1,12 @@
+wildos-base (0.1.58) trixie; urgency=medium
+
+  * Hibernate is no longer offered on PCs that aren't set up for it. The PC
+    couldn't save its memory to so small a swap file or bring it back, and
+    trying could leave the screen black. A PC you set up to hibernate
+    yourself keeps it. Thanks to adamczak76-lang for the full log (#644).
+
+ -- Wild OS Developers <dev@wildos.io>  Sun, 27 Dec 2026 21:59:31 +0000
+
 wildos-base (0.1.57) trixie; urgency=medium
 
   * Wild OS starts with a picture on PCs with Ryzen 3000G, 3200G or 3400G
