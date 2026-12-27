@@ -1,3 +1,11 @@
+wildos-branding (0.1.313) trixie; urgency=medium
+
+  * The mouse works in the Alt+Tab switcher: click a window to go straight
+    to it, close one with its close button, or click outside to cancel.
+    Thanks to reven-erlangga for asking (#612).
+
+ -- Wild OS Developers <dev@wildos.io>  Sun, 27 Dec 2026 09:22:01 +0000
+
 wildos-branding (0.1.312) trixie; urgency=medium
 
   * The Orchard theme uses white text on its blue (#609).

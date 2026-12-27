@@ -22,9 +22,8 @@ KWin.TabBoxSwitcher {
     readonly property int gap: 10
     readonly property int framePadding: 6
 
-    // The card panel, for the arrow keys. KWin hands the switcher's keys to
-    // the first window it finds, which is the dimming window whenever the
-    // desktop has effects, so both windows pass them here.
+    // The card panel, for the arrow keys. Both windows pass their keys here,
+    // whichever of them KWin hands the switcher's keys to.
     property Item panel: null
 
     function keyPressed(event): void {
@@ -56,44 +55,11 @@ KWin.TabBoxSwitcher {
         event.accepted = true;
     }
 
-    // The design dims the desktop by 30% while switching. Without a
-    // compositor a translucent window would paint solid, so it is skipped.
-    // Created before the panel so the panel maps above it.
+    // Listed first, so it is the window KWin finds and takes to be the
+    // switcher: a click outside it cancels. Made second, so it maps above
+    // the dimming.
     Instantiator {
-        active: tabBox.visible && tabBox.compositing
-
-        delegate: Window {
-            id: dim
-
-            // Rises from clear with the panel's fade.
-            property real strength: 0
-
-            flags: Qt.Popup | Qt.X11BypassWindowManagerHint | Qt.FramelessWindowHint
-                   | Qt.WindowTransparentForInput | Qt.WindowDoesNotAcceptFocus
-            color: Qt.rgba(UI.Style.scrim.r, UI.Style.scrim.g, UI.Style.scrim.b, (UI.Style.dark ? 0.30 : 0.18) * strength)
-            x: tabBox.screenGeometry.x
-            y: tabBox.screenGeometry.y
-            width: tabBox.screenGeometry.width
-            height: tabBox.screenGeometry.height
-            visible: true
-
-            Item {
-                anchors.fill: parent
-                focus: true
-                Keys.onPressed: event => tabBox.keyPressed(event)
-            }
-
-            NumberAnimation on strength {
-                from: 0
-                to: 1
-                duration: UI.Style.motionFast
-                easing: UI.Style.easeOut
-            }
-        }
-    }
-
-    Instantiator {
-        active: tabBox.visible
+        active: tabBox.visible && (!tabBox.compositing || dimmer.object !== null)
 
         delegate: PlasmaCore.Dialog {
             id: dialog
@@ -273,6 +239,48 @@ KWin.TabBoxSwitcher {
                     color: UI.Style.inkMuted
                     size: 12
                 }
+            }
+        }
+    }
+
+    // The design dims the desktop by 30% while switching. Without a
+    // compositor a translucent window would paint solid, so it is skipped.
+    Instantiator {
+        id: dimmer
+
+        active: tabBox.visible && tabBox.compositing
+
+        delegate: Window {
+            id: dim
+
+            // Rises from clear with the panel's fade.
+            property real strength: 0
+
+            // KWin's own mark for a window that is only looked at. It gives
+            // WindowTransparentForInput no notice, so without this the dimming
+            // took every hover and click meant for the cards (#612).
+            readonly property bool outputOnly: true
+
+            flags: Qt.Popup | Qt.X11BypassWindowManagerHint | Qt.FramelessWindowHint
+                   | Qt.WindowTransparentForInput | Qt.WindowDoesNotAcceptFocus
+            color: Qt.rgba(UI.Style.scrim.r, UI.Style.scrim.g, UI.Style.scrim.b, (UI.Style.dark ? 0.30 : 0.18) * strength)
+            x: tabBox.screenGeometry.x
+            y: tabBox.screenGeometry.y
+            width: tabBox.screenGeometry.width
+            height: tabBox.screenGeometry.height
+            visible: true
+
+            Item {
+                anchors.fill: parent
+                focus: true
+                Keys.onPressed: event => tabBox.keyPressed(event)
+            }
+
+            NumberAnimation on strength {
+                from: 0
+                to: 1
+                duration: UI.Style.motionFast
+                easing: UI.Style.easeOut
             }
         }
     }
