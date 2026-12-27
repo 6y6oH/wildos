@@ -2386,8 +2386,8 @@ Mantieni tutto ciò che fai.</translation>
             <translation>App installate da file</translation>
         </message>
         <message>
-            <source>Flatpak can't update these by itself. Opening a newer file from an app's maker updates it.</source>
-            <translation>Flatpak non può aggiornarle da solo. Aprire un file più recente dell'autore di un'app la aggiorna.</translation>
+            <source>From .flatpak files that don't say where to get updates. The app that installed them may update them, or you can open a newer file.</source>
+            <translation>Da file .flatpak che non indicano dove trovare gli aggiornamenti. Potrebbe aggiornarle l'app che le ha installate, oppure puoi aprire un file più recente.</translation>
         </message>
     </context>
     <context>

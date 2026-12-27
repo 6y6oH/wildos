@@ -2386,8 +2386,8 @@ Paturiet visu, ko darāt.</translation>
             <translation>No failiem instalētas lietotnes</translation>
         </message>
         <message>
-            <source>Flatpak can't update these by itself. Opening a newer file from an app's maker updates it.</source>
-            <translation>Flatpak nevar tās atjaunināt pati. Lietotni atjaunina jaunāka tās izstrādātāja faila atvēršana.</translation>
+            <source>From .flatpak files that don't say where to get updates. The app that installed them may update them, or you can open a newer file.</source>
+            <translation>No .flatpak failiem, kuros nav norādīts, kur iegūt atjauninājumus. Tās var atjaunināt lietotne, kas tās instalēja, vai arī varat atvērt jaunāku failu.</translation>
         </message>
     </context>
     <context>

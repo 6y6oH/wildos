@@ -2386,8 +2386,8 @@ Conserva tot el que fas.</translation>
             <translation>Aplicacions instal·lades des de fitxers</translation>
         </message>
         <message>
-            <source>Flatpak can't update these by itself. Opening a newer file from an app's maker updates it.</source>
-            <translation>Flatpak no pot actualitzar-les tot sol. Obrir un fitxer més nou del creador d'una aplicació l'actualitza.</translation>
+            <source>From .flatpak files that don't say where to get updates. The app that installed them may update them, or you can open a newer file.</source>
+            <translation>De fitxers .flatpak que no indiquen d'on obtenir les actualitzacions. Potser les actualitza l'aplicació que les va instal·lar, o podeu obrir un fitxer més nou.</translation>
         </message>
     </context>
     <context>

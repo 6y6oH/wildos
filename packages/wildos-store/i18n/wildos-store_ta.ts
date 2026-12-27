@@ -2386,8 +2386,8 @@ Keep everything you do.</source>
             <translation>கோப்புகளிலிருந்து நிறுவப்பட்ட பயன்பாடுகள்</translation>
         </message>
         <message>
-            <source>Flatpak can't update these by itself. Opening a newer file from an app's maker updates it.</source>
-            <translation>Flatpak இவற்றைத் தானாகப் புதுப்பிக்க முடியாது. ஒரு பயன்பாட்டின் உருவாக்குநரின் புதிய கோப்பைத் திறந்தால் அது புதுப்பிக்கப்படும்.</translation>
+            <source>From .flatpak files that don't say where to get updates. The app that installed them may update them, or you can open a newer file.</source>
+            <translation>புதுப்பிப்புகளை எங்கே பெறுவது என்று குறிப்பிடாத .flatpak கோப்புகளிலிருந்து. இவற்றை நிறுவிய பயன்பாடு இவற்றைப் புதுப்பிக்கலாம், அல்லது நீங்கள் புதிய கோப்பைத் திறக்கலாம்.</translation>
         </message>
     </context>
     <context>

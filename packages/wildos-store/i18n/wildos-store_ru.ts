@@ -2386,8 +2386,8 @@ Keep everything you do.</source>
             <translation>Приложения, установленные из файлов</translation>
         </message>
         <message>
-            <source>Flatpak can't update these by itself. Opening a newer file from an app's maker updates it.</source>
-            <translation>Flatpak не может обновить их сам. Приложение обновится, если открыть более новый файл от его разработчика.</translation>
+            <source>From .flatpak files that don't say where to get updates. The app that installed them may update them, or you can open a newer file.</source>
+            <translation>Из файлов .flatpak, в которых не указано, откуда брать обновления. Их может обновлять приложение, которое их установило, или можно открыть более новый файл.</translation>
         </message>
     </context>
     <context>

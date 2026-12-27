@@ -2386,8 +2386,8 @@ Säilytä kaikki, mitä teet.</translation>
             <translation>Tiedostoista asennetut sovellukset</translation>
         </message>
         <message>
-            <source>Flatpak can't update these by itself. Opening a newer file from an app's maker updates it.</source>
-            <translation>Flatpak ei voi päivittää näitä itse. Sovellus päivittyy, kun avaat sen tekijän uudemman tiedoston.</translation>
+            <source>From .flatpak files that don't say where to get updates. The app that installed them may update them, or you can open a newer file.</source>
+            <translation>.flatpak-tiedostoista, jotka eivät kerro päivitysten lähdettä. Ne asentanut sovellus voi päivittää ne, tai voit avata uudemman tiedoston.</translation>
         </message>
     </context>
     <context>

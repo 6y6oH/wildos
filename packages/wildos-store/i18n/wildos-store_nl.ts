@@ -2386,8 +2386,8 @@ Houd alles wat je doet.</translation>
             <translation>Apps geïnstalleerd uit bestanden</translation>
         </message>
         <message>
-            <source>Flatpak can't update these by itself. Opening a newer file from an app's maker updates it.</source>
-            <translation>Flatpak kan deze apps niet zelf bijwerken. Een nieuwer bestand van de maker van een app openen werkt die app bij.</translation>
+            <source>From .flatpak files that don't say where to get updates. The app that installed them may update them, or you can open a newer file.</source>
+            <translation>Uit .flatpak-bestanden die niet zeggen waar updates vandaan komen. De app die ze heeft geïnstalleerd, kan ze mogelijk bijwerken, of u kunt een nieuwer bestand openen.</translation>
         </message>
     </context>
     <context>

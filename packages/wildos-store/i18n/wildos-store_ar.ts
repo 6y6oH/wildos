@@ -2386,8 +2386,8 @@ Keep everything you do.</source>
             <translation>تطبيقات مثبّتة من ملفات</translation>
         </message>
         <message>
-            <source>Flatpak can't update these by itself. Opening a newer file from an app's maker updates it.</source>
-            <translation>لا يستطيع Flatpak تحديث هذه التطبيقات بنفسه. فتح ملف أحدث من الشركة المصنعة للتطبيق يحدّثه.</translation>
+            <source>From .flatpak files that don't say where to get updates. The app that installed them may update them, or you can open a newer file.</source>
+            <translation>من ملفات ‎.flatpak لا تحدد مكان الحصول على التحديثات. قد يحدّثها التطبيق الذي ثبّتها، أو يمكنك فتح ملف أحدث.</translation>
         </message>
     </context>
     <context>

@@ -2386,8 +2386,8 @@ Keep everything you do.</source>
             <translation>Εφαρμογές εγκατεστημένες από αρχεία</translation>
         </message>
         <message>
-            <source>Flatpak can't update these by itself. Opening a newer file from an app's maker updates it.</source>
-            <translation>Το Flatpak δεν μπορεί να τις ενημερώσει μόνο του. Μια εφαρμογή ενημερώνεται αν ανοίξετε νεότερο αρχείο από τον δημιουργό της.</translation>
+            <source>From .flatpak files that don't say where to get updates. The app that installed them may update them, or you can open a newer file.</source>
+            <translation>Από αρχεία .flatpak που δεν ορίζουν πηγή για ενημερώσεις. Μπορεί να τις ενημερώνει η εφαρμογή που τις εγκατέστησε ή μπορείτε να ανοίξετε νεότερο αρχείο.</translation>
         </message>
     </context>
     <context>

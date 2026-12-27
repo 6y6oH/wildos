@@ -2386,8 +2386,8 @@ Pasilaikykite viską, ką darote.</translation>
             <translation>Iš failų įdiegtos programos</translation>
         </message>
         <message>
-            <source>Flatpak can't update these by itself. Opening a newer file from an app's maker updates it.</source>
-            <translation>Flatpak negali pati jų atnaujinti. Programą atnaujina naujesnio jos kūrėjo failo atidarymas.</translation>
+            <source>From .flatpak files that don't say where to get updates. The app that installed them may update them, or you can open a newer file.</source>
+            <translation>Iš .flatpak failų, kuriuose nenurodyta, iš kur gauti naujinimus. Jas gali atnaujinti jas įdiegusi programa arba galite atidaryti naujesnį failą.</translation>
         </message>
     </context>
     <context>

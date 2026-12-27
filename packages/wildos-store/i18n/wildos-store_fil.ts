@@ -2386,8 +2386,8 @@ Panatilihin ang lahat ng ginagawa mo.</translation>
             <translation>Mga app na na-install mula sa mga file</translation>
         </message>
         <message>
-            <source>Flatpak can't update these by itself. Opening a newer file from an app's maker updates it.</source>
-            <translation>Hindi ito kusang ma-update ng Flatpak. Naa-update ang isang app kapag binuksan mo ang mas bagong file mula sa gumawa nito.</translation>
+            <source>From .flatpak files that don't say where to get updates. The app that installed them may update them, or you can open a newer file.</source>
+            <translation>Mula sa mga .flatpak file na walang sinasabing pagkukunan ng update. Maaaring i-update ang mga ito ng app na nag-install sa kanila, o puwede kang magbukas ng mas bagong file.</translation>
         </message>
     </context>
     <context>

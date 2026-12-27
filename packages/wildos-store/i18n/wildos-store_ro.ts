@@ -2386,8 +2386,8 @@ Păstrați tot ce faceți.</translation>
             <translation>Aplicații instalate din fișiere</translation>
         </message>
         <message>
-            <source>Flatpak can't update these by itself. Opening a newer file from an app's maker updates it.</source>
-            <translation>Flatpak nu le poate actualiza singur. Deschiderea unui fișier mai nou de la creatorul unei aplicații o actualizează.</translation>
+            <source>From .flatpak files that don't say where to get updates. The app that installed them may update them, or you can open a newer file.</source>
+            <translation>Din fișiere .flatpak care nu indică de unde se obțin actualizările. Le poate actualiza aplicația care le-a instalat sau poți deschide un fișier mai nou.</translation>
         </message>
     </context>
     <context>

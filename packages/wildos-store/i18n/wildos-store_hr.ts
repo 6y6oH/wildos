@@ -2386,8 +2386,8 @@ Zadržite sve što radite.</translation>
             <translation>Aplikacije instalirane iz datoteka</translation>
         </message>
         <message>
-            <source>Flatpak can't update these by itself. Opening a newer file from an app's maker updates it.</source>
-            <translation>Flatpak ih ne može sam ažurirati. Aplikacija se ažurira kad otvorite noviju datoteku od njezina autora.</translation>
+            <source>From .flatpak files that don't say where to get updates. The app that installed them may update them, or you can open a newer file.</source>
+            <translation>Iz .flatpak datoteka koje ne navode odakle preuzeti ažuriranja. Možda ih ažurira aplikacija koja ih je instalirala, a možete i otvoriti noviju datoteku.</translation>
         </message>
     </context>
     <context>

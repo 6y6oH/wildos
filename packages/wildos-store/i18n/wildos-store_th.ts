@@ -2386,8 +2386,8 @@ Keep everything you do.</source>
             <translation>แอปที่ติดตั้งจากไฟล์</translation>
         </message>
         <message>
-            <source>Flatpak can't update these by itself. Opening a newer file from an app's maker updates it.</source>
-            <translation>Flatpak อัปเดตแอปเหล่านี้เองไม่ได้ การเปิดไฟล์เวอร์ชันใหม่กว่าจากผู้สร้างแอปจะอัปเดตแอปนั้น</translation>
+            <source>From .flatpak files that don't say where to get updates. The app that installed them may update them, or you can open a newer file.</source>
+            <translation>มาจากไฟล์ .flatpak ที่ไม่ได้ระบุว่ารับการอัปเดตจากที่ใด แอปที่ติดตั้งแอปเหล่านี้อาจอัปเดตให้ หรือคุณเปิดไฟล์เวอร์ชันใหม่กว่าได้</translation>
         </message>
     </context>
     <context>

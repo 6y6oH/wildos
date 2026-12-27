@@ -2386,8 +2386,8 @@ Säilita kõik, mida teed.</translation>
             <translation>Failidest installitud rakendused</translation>
         </message>
         <message>
-            <source>Flatpak can't update these by itself. Opening a newer file from an app's maker updates it.</source>
-            <translation>Flatpak ei saa neid ise värskendada. Rakendust värskendab selle tegija uuema faili avamine.</translation>
+            <source>From .flatpak files that don't say where to get updates. The app that installed them may update them, or you can open a newer file.</source>
+            <translation>.flatpak-failidest, mis ei ütle, kust värskendusi saada. Neid võib värskendada rakendus, mis need installis, või saad avada uuema faili.</translation>
         </message>
     </context>
     <context>

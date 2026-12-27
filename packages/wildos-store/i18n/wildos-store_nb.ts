@@ -2386,8 +2386,8 @@ Behold alt du gjør.</translation>
             <translation>Apper installert fra filer</translation>
         </message>
         <message>
-            <source>Flatpak can't update these by itself. Opening a newer file from an app's maker updates it.</source>
-            <translation>Flatpak kan ikke oppdatere disse selv. En app oppdateres når du åpner en nyere fil fra utvikleren.</translation>
+            <source>From .flatpak files that don't say where to get updates. The app that installed them may update them, or you can open a newer file.</source>
+            <translation>Fra .flatpak-filer som ikke oppgir hvor oppdateringer hentes. Appen som installerte dem, kan kanskje oppdatere dem, eller du kan åpne en nyere fil.</translation>
         </message>
     </context>
     <context>

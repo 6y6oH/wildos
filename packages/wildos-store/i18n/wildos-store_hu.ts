@@ -2386,8 +2386,8 @@ Tartsa meg mindent, amit csinál.</translation>
             <translation>Fájlokból telepített alkalmazások</translation>
         </message>
         <message>
-            <source>Flatpak can't update these by itself. Opening a newer file from an app's maker updates it.</source>
-            <translation>A Flatpak ezeket nem tudja magától frissíteni. Egy alkalmazást a készítőjétől származó újabb fájl megnyitása frissít.</translation>
+            <source>From .flatpak files that don't say where to get updates. The app that installed them may update them, or you can open a newer file.</source>
+            <translation>Olyan .flatpak fájlokból, amelyek nem adják meg, honnan szerezhetők be a frissítések. Az őket telepítő alkalmazás frissítheti őket, vagy megnyithat egy újabb fájlt.</translation>
         </message>
     </context>
     <context>

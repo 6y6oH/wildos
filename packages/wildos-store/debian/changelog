@@ -1,3 +1,11 @@
+wildos-store (0.1.69) trixie; urgency=medium
+
+  * Settings > Sources: the row for apps installed from files says they came
+    from .flatpak files, and that the app that installed them may update
+    them. It read as if no Flatpak app from a file gets updates (#608).
+
+ -- Wild OS Developers <dev@wildos.io>  Sun, 27 Dec 2026 07:00:00 +0000
+
 wildos-store (0.1.68) trixie; urgency=medium
 
   * Settings > Sources: apps installed from files that name no place for

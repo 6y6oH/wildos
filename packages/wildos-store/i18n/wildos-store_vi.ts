@@ -2386,8 +2386,8 @@ Giữ nguyên mọi thứ bạn làm.</translation>
             <translation>Ứng dụng được cài đặt từ tệp</translation>
         </message>
         <message>
-            <source>Flatpak can't update these by itself. Opening a newer file from an app's maker updates it.</source>
-            <translation>Flatpak không thể tự cập nhật các ứng dụng này. Mở một tệp mới hơn từ nhà phát triển của ứng dụng sẽ cập nhật ứng dụng đó.</translation>
+            <source>From .flatpak files that don't say where to get updates. The app that installed them may update them, or you can open a newer file.</source>
+            <translation>Từ các tệp .flatpak không ghi nơi nhận bản cập nhật. Ứng dụng đã cài đặt chúng có thể cập nhật chúng, hoặc bạn có thể mở một tệp mới hơn.</translation>
         </message>
     </context>
     <context>

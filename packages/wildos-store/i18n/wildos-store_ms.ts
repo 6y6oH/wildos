@@ -2386,8 +2386,8 @@ Kekalkan semua yang anda lakukan.</translation>
             <translation>Apl yang dipasang daripada fail</translation>
         </message>
         <message>
-            <source>Flatpak can't update these by itself. Opening a newer file from an app's maker updates it.</source>
-            <translation>Flatpak tidak dapat mengemas kininya sendiri. Membuka fail yang lebih baharu daripada pembuat apl akan mengemas kininya.</translation>
+            <source>From .flatpak files that don't say where to get updates. The app that installed them may update them, or you can open a newer file.</source>
+            <translation>Daripada fail .flatpak yang tidak menyatakan tempat mendapatkan kemas kini. Apl yang memasangnya mungkin mengemas kininya, atau anda boleh membuka fail yang lebih baharu.</translation>
         </message>
     </context>
     <context>

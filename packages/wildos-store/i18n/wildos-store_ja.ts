@@ -2386,8 +2386,8 @@ Keep everything you do.</source>
             <translation>ファイルからインストールしたアプリ</translation>
         </message>
         <message>
-            <source>Flatpak can't update these by itself. Opening a newer file from an app's maker updates it.</source>
-            <translation>Flatpak ではこれらを自動で更新できません。アプリの作成元の新しいファイルを開くと更新されます。</translation>
+            <source>From .flatpak files that don't say where to get updates. The app that installed them may update them, or you can open a newer file.</source>
+            <translation>更新の入手先が指定されていない .flatpak ファイルからインストールされています。インストールに使ったアプリが更新する場合があります。新しいファイルを開いて更新することもできます。</translation>
         </message>
     </context>
     <context>

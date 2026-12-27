@@ -2386,8 +2386,8 @@ Keep everything you do.</source>
             <translation>ఫైల్‌ల నుండి ఇన్‌స్టాల్ చేసిన యాప్‌లు</translation>
         </message>
         <message>
-            <source>Flatpak can't update these by itself. Opening a newer file from an app's maker updates it.</source>
-            <translation>Flatpak వీటిని తనంతట తాను నవీకరించలేదు. యాప్ తయారీదారు నుండి కొత్త ఫైల్‌ను తెరిస్తే అది నవీకరించబడుతుంది.</translation>
+            <source>From .flatpak files that don't say where to get updates. The app that installed them may update them, or you can open a newer file.</source>
+            <translation>నవీకరణలు ఎక్కడ పొందాలో చెప్పని .flatpak ఫైల్‌ల నుండి. వీటిని ఇన్‌స్టాల్ చేసిన యాప్ వీటిని నవీకరించవచ్చు, లేదా మీరు కొత్త ఫైల్‌ను తెరవవచ్చు.</translation>
         </message>
     </context>
     <context>

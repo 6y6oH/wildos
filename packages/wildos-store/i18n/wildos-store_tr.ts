@@ -2386,8 +2386,8 @@ Yaptığınız her şeyi koruyun.</translation>
             <translation>Dosyalardan yüklenen uygulamalar</translation>
         </message>
         <message>
-            <source>Flatpak can't update these by itself. Opening a newer file from an app's maker updates it.</source>
-            <translation>Flatpak bunları kendiliğinden güncelleştiremez. Bir uygulamanın yapımcısından daha yeni bir dosya açmak onu günceller.</translation>
+            <source>From .flatpak files that don't say where to get updates. The app that installed them may update them, or you can open a newer file.</source>
+            <translation>Güncelleştirmelerin nereden alınacağını belirtmeyen .flatpak dosyalarından. Onları yükleyen uygulama güncelleştirebilir ya da daha yeni bir dosya açabilirsiniz.</translation>
         </message>
     </context>
     <context>

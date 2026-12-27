@@ -235,7 +235,8 @@ PageFlick {
                             spacing: 14
 
                             UI.Label {
-                                visible: row.system || row.noUpdates
+                                // The shared row's apps may be updated by a launcher.
+                                visible: row.system || (row.noUpdates && !row.modelData.names)
                                 anchors.verticalCenter: parent.verticalCenter
                                 text: row.system ? qsTr("Managed by Wild OS") : qsTr("No updates")
                                 size: 12.5

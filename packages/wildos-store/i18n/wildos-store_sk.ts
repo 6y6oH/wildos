@@ -2386,8 +2386,8 @@ Zachovajte všetko, čo robíte.</translation>
             <translation>Aplikácie nainštalované zo súborov</translation>
         </message>
         <message>
-            <source>Flatpak can't update these by itself. Opening a newer file from an app's maker updates it.</source>
-            <translation>Flatpak ich nemôže aktualizovať sám. Aplikáciu aktualizuje otvorenie novšieho súboru od jej autora.</translation>
+            <source>From .flatpak files that don't say where to get updates. The app that installed them may update them, or you can open a newer file.</source>
+            <translation>Zo súborov .flatpak, ktoré neuvádzajú, odkiaľ brať aktualizácie. Môže ich aktualizovať aplikácia, ktorá ich nainštalovala, alebo môžete otvoriť novší súbor.</translation>
         </message>
     </context>
     <context>

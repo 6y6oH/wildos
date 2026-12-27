@@ -2386,8 +2386,8 @@ Keep everything you do.</source>
             <translation>从文件安装的应用</translation>
         </message>
         <message>
-            <source>Flatpak can't update these by itself. Opening a newer file from an app's maker updates it.</source>
-            <translation>Flatpak 无法自行更新这些应用。打开应用开发者提供的更新文件即可更新该应用。</translation>
+            <source>From .flatpak files that don't say where to get updates. The app that installed them may update them, or you can open a newer file.</source>
+            <translation>来自未指明更新位置的 .flatpak 文件。安装它们的应用可能会更新它们，您也可以打开更新的文件。</translation>
         </message>
     </context>
     <context>

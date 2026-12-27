@@ -208,7 +208,7 @@ QVariantList Sources::list() const
         row.insert(QStringLiteral("key"), QStringLiteral("@files"));
         row.insert(QStringLiteral("name"), QStringLiteral("@files"));
         row.insert(QStringLiteral("title"), tr("Apps installed from files"));
-        row.insert(QStringLiteral("comment"), tr("Flatpak can't update these by itself. Opening a newer file from an app's maker updates it."));
+        row.insert(QStringLiteral("comment"), tr("From .flatpak files that don't say where to get updates. The app that installed them may update them, or you can open a newer file."));
         row.insert(QStringLiteral("names"), namesText(noUpdateApps));
         row.insert(QStringLiteral("everyone"), everyone);
         row.insert(QStringLiteral("installed"), int(noUpdateApps.size()));
