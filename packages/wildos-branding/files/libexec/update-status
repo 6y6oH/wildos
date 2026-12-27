@@ -161,6 +161,9 @@ state_dir = os.path.join(os.environ.get("XDG_STATE_HOME") or os.path.expanduser(
 # The counts, kept until dpkg or the lists change, because asking PackageKit
 # starts it and reads every package.
 counts_file = os.path.join(runtime, "wildos-update-counts.%d" % os.getuid())
+# The last question put to PackageKit that has had no answer yet, and when.
+asked_file = os.path.join(runtime, "wildos-update-asked.%d" % os.getuid())
+ASK_AGAIN = 120
 # When this first found PackageKit running with nothing to do (see
 # let_packagekit_rest()).
 idle_file = os.path.join(runtime, "wildos-update-pk-idle.%d" % os.getuid())
@@ -404,7 +407,7 @@ class PackageKit:
             if info in (INFO_SECURITY, INFO_IMPORTANT):
                 found["security"] += 1
 
-        result, _, _ = self.transaction("GetUpdates", GLib.Variant("(t)", (FILTER_NONE,)), package, timeout=45)
+        result, _, _ = self.transaction("GetUpdates", GLib.Variant("(t)", (FILTER_NONE,)), package, timeout=100)
         return (found["all"], found["security"]) if result == EXIT_SUCCESS else None
 
 
@@ -983,6 +986,18 @@ def last_checked(pk):
     return max(checked, known)
 
 
+def may_ask(key):
+    """Whether to ask PackageKit for the updates now. Reading them can take
+    most of a minute on a slow PC, and this runs every few seconds while
+    PackageKit is up, so the same question waits while an earlier one is
+    still being answered, or for a while after one that failed (#619)."""
+    asked = read_lines(asked_file)
+    if len(asked) == 2 and asked[0] == key and 0 <= time.time() - number(asked[1]) < ASK_AGAIN:
+        return False
+    write_lines(asked_file, [key, int(time.time())])
+    return True
+
+
 def main():
     if live():
         print("state=na")
@@ -1041,12 +1056,13 @@ def main():
     updates, security = (number(x) for x in (cached[1].split() + ["0", "0"])[:2]) if known else (0, 0)
     # While something installs or checks, PackageKit would queue the question
     # behind it, so the last answer stands until it is done.
-    if (not known or cached[0] != key) and not busy:
+    if (not known or cached[0] != key) and not busy and may_ask(key):
         answer = pk.updates()
         if answer is not None:
             updates, security = answer
             known = True
             write_lines(counts_file, [key, "%d %d" % answer])
+            remove(asked_file)
 
     apps = count_apps()
     # Not while anything installs or checks: updating the apps for this

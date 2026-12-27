@@ -202,7 +202,32 @@ PlasmoidItem {
         // a source it already has its last output.
         property string current: command
         connectedSources: [current]
-        onNewData: (source, data) => updates.receiveStatus(data.stdout)
+        onNewData: (source, data) => {
+            updates.reading = false;
+            updates.receiveStatus(data.stdout);
+            if (updates.readAgain) {
+                updates.readAgain = false;
+                updates.refreshStatus();
+            }
+        }
+    }
+
+    // Letting go of a source ends its program. On a slow PC reading the
+    // updates takes longer than the wait between two reads, so each read
+    // ended the one before it could keep its answer, and PackageKit was
+    // asked again and again for as long as it ran (#619).
+    property bool reading: true
+    property bool readAgain: false
+
+    Timer {
+        // Longer than update-status waits for PackageKit, in case an answer
+        // never comes.
+        running: updates.reading
+        interval: 120000
+        onTriggered: {
+            updates.reading = false;
+            updates.readAgain = false;
+        }
     }
 
     // After a fresh install (wildosrc [Updates] OfferAfterInstall, which new
@@ -260,6 +285,10 @@ PlasmoidItem {
     property int readCount: 0
 
     function refreshStatus(): void {
+        if (reading) {
+            return;
+        }
+        reading = true;
         checker.disconnectSource(checker.current);
         readCount = (readCount + 1) % 20;
         checker.current = checker.command + " #" + readCount;
@@ -297,7 +326,7 @@ PlasmoidItem {
     // however it was started, without asking PackageKit (which would start
     // it) every few seconds.
     property string sharedStamp: ""
-    readonly property bool packageKitUp: / (active|activating)/.test(sharedStamp)
+    readonly property bool packageKitUp: / (active|activating)\b/.test(sharedStamp)
     // The numbers go round: a DataSource keeps every name it was ever given,
     // and each new one costs more than the last, so counting up for ever made
     // the taskbar slower the longer somebody stayed signed in.
@@ -313,6 +342,7 @@ PlasmoidItem {
                 const first = updates.sharedStamp === "";
                 updates.sharedStamp = next;
                 if (!first) {
+                    updates.readAgain = updates.reading;
                     updates.refreshStatus();
                 }
             }
