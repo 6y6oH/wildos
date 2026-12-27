@@ -1075,6 +1075,10 @@ There was no output from the command.</source>
             <source>Anything you skip can be set up later in Settings.</source>
             <translation>Ό,τι παραλείψετε μπορεί να ρυθμιστεί αργότερα στις Ρυθμίσεις.</translation>
         </message>
+        <message>
+            <source>Choose how Wild OS should run to continue.</source>
+            <translation>Επιλέξτε πώς να λειτουργεί το Wild OS για να συνεχίσετε.</translation>
+        </message>
     </context>
     <context>
         <name>calamares-sidebar</name>

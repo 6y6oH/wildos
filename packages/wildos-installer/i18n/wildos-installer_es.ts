@@ -1075,6 +1075,10 @@ La orden no ha proporcionado información de salida.</translation>
             <source>Anything you skip can be set up later in Settings.</source>
             <translation>Lo que omitas se puede configurar más tarde en Configuración.</translation>
         </message>
+        <message>
+            <source>Choose how Wild OS should run to continue.</source>
+            <translation>Elige cómo debe funcionar Wild OS para continuar.</translation>
+        </message>
     </context>
     <context>
         <name>calamares-sidebar</name>

@@ -1076,6 +1076,10 @@ Příkaz neposkytl žádný výstup.</translation>
             <source>Anything you skip can be set up later in Settings.</source>
             <translation>Cokoli přeskočíte, můžete nastavit později v Nastavení.</translation>
         </message>
+        <message>
+            <source>Choose how Wild OS should run to continue.</source>
+            <translation>Než budete pokračovat, vyberte, jak má Wild OS běžet.</translation>
+        </message>
     </context>
     <context>
         <name>calamares-sidebar</name>

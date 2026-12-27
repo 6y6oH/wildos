@@ -111,6 +111,8 @@ Item {
             case "apps":
                 return qsTr("Later, these are in the Store, under Wild OS.");
             }
+            if (!Installer.setup.feel)
+                return qsTr("Choose how Wild OS should run to continue.");
             return qsTr("Anything you skip can be set up later in Settings.");
         case diskStep:
             return manual ? qsTr("Every partition must have a role before you can continue.")
@@ -189,6 +191,7 @@ Item {
                      && (footer.current !== footer.encryptionStep || Installer.encryptionReady)
                      && (footer.current !== footer.checksStep || !Installer.checking)
                      && (footer.current !== footer.setupStep || Installer.setupPage !== "win" || !Installer.setupBlocked)
+                     && (footer.current !== footer.setupStep || !!Installer.setup.feel)
             onClicked: footer.goNext()
         }
 

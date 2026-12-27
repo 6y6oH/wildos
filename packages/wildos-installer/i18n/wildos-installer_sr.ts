@@ -1076,6 +1076,10 @@ There was no output from the command.</source>
             <source>Anything you skip can be set up later in Settings.</source>
             <translation>Све што прескочите можете касније да подесите у Подешавањима.</translation>
         </message>
+        <message>
+            <source>Choose how Wild OS should run to continue.</source>
+            <translation>Да бисте наставили, изаберите како Wild OS треба да ради.</translation>
+        </message>
     </context>
     <context>
         <name>calamares-sidebar</name>

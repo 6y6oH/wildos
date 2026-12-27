@@ -1075,6 +1075,10 @@ Er was geen uitvoer van de opdracht.</translation>
             <source>Anything you skip can be set up later in Settings.</source>
             <translation>Alles wat je overslaat, kun je later instellen in Instellingen.</translation>
         </message>
+        <message>
+            <source>Choose how Wild OS should run to continue.</source>
+            <translation>Kies hoe Wild OS moet draaien om door te gaan.</translation>
+        </message>
     </context>
     <context>
         <name>calamares-sidebar</name>

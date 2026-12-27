@@ -1077,6 +1077,10 @@ Ukaz ni vrnil nobenega izhoda.</translation>
             <source>Anything you skip can be set up later in Settings.</source>
             <translation>Vse, kar preskočite, lahko pozneje nastavite v Nastavitvah.</translation>
         </message>
+        <message>
+            <source>Choose how Wild OS should run to continue.</source>
+            <translation>Za nadaljevanje izberite, kako naj deluje Wild OS.</translation>
+        </message>
     </context>
     <context>
         <name>calamares-sidebar</name>

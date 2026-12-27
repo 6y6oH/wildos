@@ -1075,6 +1075,10 @@ Komento ei tuottanut tulostetta.</translation>
             <source>Anything you skip can be set up later in Settings.</source>
             <translation>Voit määrittää ohittamasi kohdat myöhemmin Asetuksissa.</translation>
         </message>
+        <message>
+            <source>Choose how Wild OS should run to continue.</source>
+            <translation>Valitse, miten Wild OS:n pitäisi toimia, niin voit jatkaa.</translation>
+        </message>
     </context>
     <context>
         <name>calamares-sidebar</name>

@@ -1074,6 +1074,10 @@ Tiada output daripada arahan.</translation>
             <source>Anything you skip can be set up later in Settings.</source>
             <translation>Apa-apa yang anda langkau boleh disediakan kemudian dalam Tetapan.</translation>
         </message>
+        <message>
+            <source>Choose how Wild OS should run to continue.</source>
+            <translation>Pilih cara Wild OS patut berjalan untuk meneruskan.</translation>
+        </message>
     </context>
     <context>
         <name>calamares-sidebar</name>

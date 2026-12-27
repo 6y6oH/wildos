@@ -1076,6 +1076,10 @@ Komanda neko neizvadīja.</translation>
             <source>Anything you skip can be set up later in Settings.</source>
             <translation>Visu, ko izlaidīsiet, varēsiet iestatīt vēlāk sadaļā Iestatījumi.</translation>
         </message>
+        <message>
+            <source>Choose how Wild OS should run to continue.</source>
+            <translation>Lai turpinātu, izvēlieties, kā Wild OS jādarbojas.</translation>
+        </message>
     </context>
     <context>
         <name>calamares-sidebar</name>

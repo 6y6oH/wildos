@@ -1075,6 +1075,10 @@ O comando não produziu saída de dados.</translation>
             <source>Anything you skip can be set up later in Settings.</source>
             <translation>Tudo o que ignorar pode ser configurado mais tarde nas Definições.</translation>
         </message>
+        <message>
+            <source>Choose how Wild OS should run to continue.</source>
+            <translation>Escolha como deve funcionar o Wild OS para continuar.</translation>
+        </message>
     </context>
     <context>
         <name>calamares-sidebar</name>

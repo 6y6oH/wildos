@@ -1075,6 +1075,10 @@ Il y a eu aucune sortie de la commande</translation>
             <source>Accept Microsoft's licence terms to set Windows up straight after install.</source>
             <translation>Acceptez les termes du contrat de licence Microsoft pour configurer Windows juste après l'installation.</translation>
         </message>
+        <message>
+            <source>Choose how Wild OS should run to continue.</source>
+            <translation>Choisissez comment Wild OS doit fonctionner pour continuer.</translation>
+        </message>
     </context>
     <context>
         <name>calamares-sidebar</name>

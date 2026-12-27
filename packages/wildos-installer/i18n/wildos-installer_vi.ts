@@ -1074,6 +1074,10 @@ Không có đầu ra từ lệnh.</translation>
             <source>Anything you skip can be set up later in Settings.</source>
             <translation>Những gì bạn bỏ qua đều có thể thiết lập sau trong Cài đặt.</translation>
         </message>
+        <message>
+            <source>Choose how Wild OS should run to continue.</source>
+            <translation>Hãy chọn cách Wild OS nên chạy để tiếp tục.</translation>
+        </message>
     </context>
     <context>
         <name>calamares-sidebar</name>

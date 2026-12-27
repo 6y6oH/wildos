@@ -1075,6 +1075,10 @@ There was no output from the command.</source>
             <source>Anything you skip can be set up later in Settings.</source>
             <translation>நீங்கள் தவிர்க்கும் எதையும் பிறகு அமைப்புகளில் அமைக்கலாம்.</translation>
         </message>
+        <message>
+            <source>Choose how Wild OS should run to continue.</source>
+            <translation>தொடர, Wild OS எப்படி இயங்க வேண்டும் என்பதைத் தேர்ந்தெடுக்கவும்.</translation>
+        </message>
     </context>
     <context>
         <name>calamares-sidebar</name>

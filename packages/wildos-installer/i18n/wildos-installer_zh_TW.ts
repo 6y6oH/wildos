@@ -1074,6 +1074,10 @@ There was no output from the command.</source>
             <source>Anything you skip can be set up later in Settings.</source>
             <translation>略過的項目之後都可以在「設定」中設定。</translation>
         </message>
+        <message>
+            <source>Choose how Wild OS should run to continue.</source>
+            <translation>請選擇 Wild OS 的執行方式以繼續。</translation>
+        </message>
     </context>
     <context>
         <name>calamares-sidebar</name>

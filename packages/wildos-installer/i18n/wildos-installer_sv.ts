@@ -1075,6 +1075,10 @@ Det kom ingen utdata från kommandot.</translation>
             <source>Anything you skip can be set up later in Settings.</source>
             <translation>Allt du hoppar över kan konfigureras senare i Inställningar.</translation>
         </message>
+        <message>
+            <source>Choose how Wild OS should run to continue.</source>
+            <translation>Välj hur Wild OS ska köras för att fortsätta.</translation>
+        </message>
     </context>
     <context>
         <name>calamares-sidebar</name>

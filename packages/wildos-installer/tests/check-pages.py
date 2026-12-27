@@ -154,6 +154,9 @@ def main(language, out):
           'and the keyboard', app.js('keyboardq', 'detectedKey + " " + detectedVariant'))
     advance(4)
     look('4-setup')
+    # Nothing is picked for how Wild OS runs, and Continue waits for it.
+    print('Your setup waits for how Wild OS runs:', app.js(nav, 'String(!Installer.setup.feel) + " " + note'))
+    app.js('setup', 'set("feel", "full")')
     for key, value in (('wm', 'true'), ('gm', 'true'), ('ac', 'true'), ('apps', '"pick"'), ('br', '"Firefox"')):
         app.js('setup', f'set("{key}", {value})')
     # With no terms ticked the Windows programs screen must hold Continue.

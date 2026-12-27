@@ -1076,6 +1076,10 @@ Nema izlazne informacije od naredbe.</translation>
             <source>Anything you skip can be set up later in Settings.</source>
             <translation>Sve što preskočite možete kasnije postaviti u Postavkama.</translation>
         </message>
+        <message>
+            <source>Choose how Wild OS should run to continue.</source>
+            <translation>Za nastavak odaberite kako Wild OS treba raditi.</translation>
+        </message>
     </context>
     <context>
         <name>calamares-sidebar</name>

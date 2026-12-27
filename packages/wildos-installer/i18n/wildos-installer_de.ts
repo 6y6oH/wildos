@@ -1075,6 +1075,10 @@ Dieser Befehl hat keine Ausgabe erzeugt.</translation>
             <source>Anything you skip can be set up later in Settings.</source>
             <translation>Was Sie überspringen, können Sie später in den Einstellungen einrichten.</translation>
         </message>
+        <message>
+            <source>Choose how Wild OS should run to continue.</source>
+            <translation>Wählen Sie, wie Wild OS laufen soll, um fortzufahren.</translation>
+        </message>
     </context>
     <context>
         <name>calamares-sidebar</name>

@@ -1076,6 +1076,10 @@ W wyniku polecenia nie ma żadnego rezultatu.</translation>
             <source>Anything you skip can be set up later in Settings.</source>
             <translation>Wszystko, co pominiesz, możesz skonfigurować później w Ustawieniach.</translation>
         </message>
+        <message>
+            <source>Choose how Wild OS should run to continue.</source>
+            <translation>Aby przejść dalej, wybierz, jak ma działać Wild OS.</translation>
+        </message>
     </context>
     <context>
         <name>calamares-sidebar</name>

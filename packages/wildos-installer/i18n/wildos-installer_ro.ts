@@ -1076,6 +1076,10 @@ Comanda nu a afișat niciun rezultat.</translation>
             <source>Anything you skip can be set up later in Settings.</source>
             <translation>Tot ce omiteți poate fi configurat mai târziu în Setări.</translation>
         </message>
+        <message>
+            <source>Choose how Wild OS should run to continue.</source>
+            <translation>Alegeți cum să ruleze Wild OS pentru a continua.</translation>
+        </message>
     </context>
     <context>
         <name>calamares-sidebar</name>

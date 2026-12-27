@@ -71,8 +71,10 @@ WPage {
         var pick = {};
         for (var i = 0; i < apps.length; ++i)
             pick[apps[i].id] = true;
+        // How Wild OS runs is left for the person to pick: it trades speed for
+        // memory, so nothing is chosen for them and Continue waits.
         Installer.setup = { ready: true, wm: false, gm: false, apps: "all", br: "Brave",
-                            feel: lowMemory ? "light" : "full", steam: true, heroic: false, ac: false,
+                            feel: "", steam: true, heroic: false, ac: false,
                             wmMem: 4, wmWhen: "now", pick: pick };
     }
 

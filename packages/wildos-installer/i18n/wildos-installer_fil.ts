@@ -1075,6 +1075,10 @@ Walang output mula sa command.</translation>
             <source>Anything you skip can be set up later in Settings.</source>
             <translation>Puwedeng i-set up mamaya sa Mga Setting ang anumang lalaktawan mo.</translation>
         </message>
+        <message>
+            <source>Choose how Wild OS should run to continue.</source>
+            <translation>Piliin kung paano dapat tumakbo ang Wild OS para makapagpatuloy.</translation>
+        </message>
     </context>
     <context>
         <name>calamares-sidebar</name>

@@ -1074,6 +1074,10 @@ Komut çıktısı yok.</translation>
             <source>Anything you skip can be set up later in Settings.</source>
             <translation>Atladığınız her şeyi daha sonra Ayarlar'dan kurabilirsiniz.</translation>
         </message>
+        <message>
+            <source>Choose how Wild OS should run to continue.</source>
+            <translation>Devam etmek için Wild OS'in nasıl çalışacağını seçin.</translation>
+        </message>
     </context>
     <context>
         <name>calamares-sidebar</name>

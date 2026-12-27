@@ -1075,6 +1075,10 @@ Kommandoen gav ingen uddata.</translation>
             <source>Anything you skip can be set up later in Settings.</source>
             <translation>Alt, hvad du springer over, kan konfigureres senere i Indstillinger.</translation>
         </message>
+        <message>
+            <source>Choose how Wild OS should run to continue.</source>
+            <translation>Vælg, hvordan Wild OS skal køre, for at fortsætte.</translation>
+        </message>
     </context>
     <context>
         <name>calamares-sidebar</name>

@@ -1075,6 +1075,10 @@ No hi ha hagut sortida de l'ordre.</translation>
             <source>Anything you skip can be set up later in Settings.</source>
             <translation>Tot el que ometis es pot configurar més tard a Configuració.</translation>
         </message>
+        <message>
+            <source>Choose how Wild OS should run to continue.</source>
+            <translation>Tria com ha de funcionar Wild OS per continuar.</translation>
+        </message>
     </context>
     <context>
         <name>calamares-sidebar</name>

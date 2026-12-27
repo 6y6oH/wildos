@@ -1075,6 +1075,10 @@ Käsul polnud väljundit.</translation>
             <source>Anything you skip can be set up later in Settings.</source>
             <translation>Kõike, mille vahele jätad, saad hiljem Sätetes seadistada.</translation>
         </message>
+        <message>
+            <source>Choose how Wild OS should run to continue.</source>
+            <translation>Jätkamiseks valige, kuidas Wild OS peaks töötama.</translation>
+        </message>
     </context>
     <context>
         <name>calamares-sidebar</name>
