@@ -1,3 +1,10 @@
+wildos-base (0.1.55) trixie; urgency=medium
+
+  * Room for eight times as many file watchers, so the desktop keeps noticing
+    changes with several code editors or containers open.
+
+ -- Wild OS Developers <dev@wildos.io>  Sun, 27 Dec 2026 03:25:00 +0000
+
 wildos-base (0.1.54) trixie; urgency=medium
 
   * ddcutil comes from Debian's backports. 2.2.0 could freeze power
