@@ -1,3 +1,10 @@
+wildos-settings (0.1.343) trixie; urgency=medium
+
+  * Searching Settings for the screen saver also finds Screen lock and
+    Hot corners, which can start it (#607).
+
+ -- Wild OS Developers <dev@wildos.io>  Sun, 27 Dec 2026 08:10:00 +0000
+
 wildos-settings (0.1.342) trixie; urgency=medium
 
   * Updates lists what a new build changes when the build was found in the
