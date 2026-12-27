@@ -162,6 +162,12 @@ FocusScope {
     }
     onHeightChanged: {
         if (!dragging()) {
+            // The content grows as the pins and recents load while the
+            // popup first opens; Plasma then puts back the height it opened
+            // with once, so apply the wanted height again.
+            if (launcher.expanded && !holding && sizedHeight > 0 && Math.abs(height - sizedHeight) > 1) {
+                applySize();
+            }
             return;
         }
         const rows = Math.max(0, Math.min(maxExtraRows, Math.round((height - minHeight) / rowStep)));
