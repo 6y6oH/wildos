@@ -292,6 +292,10 @@ install(FILES data/org.wildos.brave-spelling.desktop DESTINATION ${CMAKE_INSTALL
 qt_add_executable(pointer-import src/pointerimport/main.cpp src/pointerimport/wincursor.cpp src/pointerimport/xcursor.cpp src/pointerimport/cursor.h)
 target_link_libraries(pointer-import PRIVATE Qt6::Gui Qt6::Svg KF6::Archive)
 install(TARGETS pointer-import RUNTIME DESTINATION ${CMAKE_INSTALL_PREFIX}/libexec/wildos)
+# Copies the account's picture to the sign-in screen for greeter-access.
+qt_add_executable(signin-picture src/signinpicture/main.cpp)
+target_link_libraries(signin-picture PRIVATE Qt6::Gui KF6::ConfigCore)
+install(TARGETS signin-picture RUNTIME DESTINATION ${CMAKE_INSTALL_PREFIX}/libexec/wildos)
 # Mono audio: a PipeWire filter run as its own user service.
 install(FILES data/wildos-mono-audio.conf DESTINATION ${CMAKE_INSTALL_DATADIR}/pipewire)
 install(FILES data/wildos-mono-audio.service DESTINATION ${CMAKE_INSTALL_PREFIX}/lib/systemd/user)

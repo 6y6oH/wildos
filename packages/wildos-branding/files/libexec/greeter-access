@@ -238,6 +238,33 @@ if [ -e /boot/grub/grubenv ] && command -v grub-editenv >/dev/null 2>&1; then
     fi
 fi
 
+# The picture behind the sign-in screen: the lock screen's if they chose one,
+# their desktop background otherwise (#613). signin-picture opens it as the
+# person and hands across plain pixels, which the sddm user makes a new file
+# from. Only as a session ends, so a big photo never holds up signing in, and
+# an unchanged one is not copied again.
+copy_picture() {
+    picture=/usr/libexec/wildos/signin-picture
+    folder="$greeter_home/.local/share/wildos"
+    [ -x "$picture" ] || return 0
+    have=$(as_greeter head -c 40 "$folder/signin.stamp" 2>/dev/null)
+    case $have in
+        '' | *[!0-9a-f]*) have=none ;;
+    esac
+    # The stream goes to the importer; export's own answer comes back on
+    # descriptor 3.
+    answer=$({ { timeout -k 1 8 setpriv --reuid="$user" --regid="$(id -g "$user")" --init-groups -- \
+        env -i HOME="$home" PATH="$PATH" "$picture" export "$have" 2>/dev/null </dev/null; echo $? >&3; } |
+        timeout -k 1 8 setpriv --reuid=sddm --regid="$(id -g sddm)" --init-groups -- \
+        env -i HOME="$greeter_home" PATH="$PATH" "$picture" import "$folder" >/dev/null 2>&1; } 3>&1)
+    if [ "$answer" = 4 ]; then
+        as_greeter rm -f "$folder/signin.jpg" "$folder/signin.stamp"
+    fi
+}
+if [ "$PAM_TYPE" = close_session ]; then
+    copy_picture
+fi
+
 # High contrast: the sign-in screen has no other colour settings, so its
 # kdeglobals is the scheme itself, or nothing.
 scheme=$(read_key kdeglobals General ColorScheme "")

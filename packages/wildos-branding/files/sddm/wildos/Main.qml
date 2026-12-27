@@ -1,3 +1,4 @@
+import QtCore
 import QtQuick
 import QtQuick.Effects
 import WildOS.UI as UI
@@ -230,7 +231,14 @@ Item {
             height: implicitHeight * coverScale
             x: (scenery.width - width) / 2
             y: (scenery.height - height) * 0.45
+            // The picture of whoever signed out last, which greeter-access
+            // leaves in this account's own folder; the Wild OS one when there
+            // is none or it can't be shown.
+            property bool ownPicture: true
+            onStatusChanged: if (status === Image.Error && ownPicture) ownPicture = false
             source: {
+                if (ownPicture)
+                    return StandardPaths.writableLocation(StandardPaths.GenericDataLocation) + "/wildos/signin.jpg";
                 const configured = config.background ? String(config.background) : "";
                 if (configured.length === 0)
                     return "";

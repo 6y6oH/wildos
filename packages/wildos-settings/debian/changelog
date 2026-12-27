@@ -6,6 +6,8 @@ wildos-settings (0.1.345) trixie; urgency=medium
     the default and takes Brave's pins; Brave stays for other accounts.
   * The installer's Full experience or Light on memory answer decides
     Save memory for the new account.
+  * The sign-in screen shows the lock screen picture you chose, or your
+    desktop background (#613).
 
  -- Wild OS Developers <dev@wildos.io>  Sun, 27 Dec 2026 10:28:52 +0000
 
