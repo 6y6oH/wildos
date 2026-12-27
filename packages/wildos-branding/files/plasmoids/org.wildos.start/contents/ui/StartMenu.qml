@@ -110,6 +110,13 @@ FocusScope {
     // window, which in the middle of a drag would fight the pointer.
     property real sizedWidth: 0
     property real sizedHeight: 0
+    property int heightRetries: 0
+    Connections {
+        target: menu.launcher
+        function onExpandedChanged(): void {
+            menu.heightRetries = 0;
+        }
+    }
 
     Layout.minimumWidth: minWidth
     Layout.preferredWidth: sizedWidth
@@ -164,9 +171,13 @@ FocusScope {
         if (!dragging()) {
             // The content grows as the pins and recents load while the
             // popup first opens; Plasma then puts back the height it opened
-            // with once, so apply the wanted height again.
-            if (launcher.expanded && !holding && sizedHeight > 0 && Math.abs(height - sizedHeight) > 1) {
-                applySize();
+            // with once, so apply the wanted height again. Not on a screen too
+            // short for it, where Start would run off the top, and only a few
+            // times each opening so the two never argue for ever.
+            if (launcher.expanded && !holding && sizedHeight > 0 && sizedHeight <= screenRoom.height
+                    && Math.abs(height - sizedHeight) > 1 && heightRetries < 3) {
+                ++heightRetries;
+                Qt.callLater(menu.applySize);
             }
             return;
         }
