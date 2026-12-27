@@ -372,7 +372,7 @@ WPage {
                     padded: true
                     GridLayout {
                         Layout.fillWidth: true
-                        columns: 3
+                        columns: 2
                         columnSpacing: 18
                         rowSpacing: 4
                         Repeater {
