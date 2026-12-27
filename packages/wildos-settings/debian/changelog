@@ -1,3 +1,12 @@
+wildos-settings (0.1.349) trixie; urgency=medium
+
+  * Last check, in Updates and on the taskbar, gives the time this PC last
+    looked for updates by itself. It showed when the newest update came out,
+    which could be hours earlier. Thanks to tonystorcke for spotting it
+    (#623).
+
+ -- Wild OS Developers <dev@wildos.io>  Sun, 27 Dec 2026 18:24:11 +0000
+
 wildos-settings (0.1.348) trixie; urgency=medium
 
   * When "Install updates automatically" can't be changed, such as when the

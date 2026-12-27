@@ -58,6 +58,8 @@ REBOOT_REQUIRED = "/run/reboot-required"
 LAST_INSTALL = "/var/lib/wildos/updates-last-install"
 UPGRADE_LOG = "/var/log/unattended-upgrades/unattended-upgrades.log"
 AWAY_STAMP = os.path.join(RUN_DIR, "away-checked")
+# Read by update-status and Settings (updates.cpp).
+CHECKED_STAMP = "/var/lib/apt/periodic/update-success-stamp"
 
 DEFAULT_HOURS = (8, 17)
 # Windows' longest span of active hours.
@@ -248,8 +250,20 @@ def checks_on():
 
 
 def refresh():
-    return subprocess.run(["apt-get", "update", "-q", "-o", "DPkg::Lock::Timeout=600"],
-                          stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL).returncode
+    """Fetches the lists, and notes when: apt gives them the server's times,
+    so without this the taskbar and Settings show when the last build came
+    out as the last check."""
+    done = subprocess.run(["apt-get", "update", "-q", "-o", "DPkg::Lock::Timeout=600"], env=dict(os.environ, LC_ALL="C.UTF-8"),
+                          stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, text=True, errors="replace")
+    # apt ends well even when a source could not be reached, and only warns.
+    if done.returncode == 0 and "Failed to fetch" not in done.stderr:
+        try:
+            os.makedirs(os.path.dirname(CHECKED_STAMP), exist_ok=True)
+            with open(CHECKED_STAMP, "a", encoding="utf-8"):
+                os.utime(CHECKED_STAMP)
+        except OSError:
+            pass
+    return done.returncode
 
 
 def on_battery():
@@ -293,7 +307,7 @@ def stamp(path):
 def last_check():
     """When the lists were last fetched, by anyone. apt gives the lists the
     server's times, so the folder it downloads them into tells."""
-    return max(stamp(path) for path in (AWAY_STAMP, "/var/lib/apt/periodic/update-success-stamp",
+    return max(stamp(path) for path in (AWAY_STAMP, CHECKED_STAMP,
                                         "/var/lib/apt/periodic/update-stamp", "/var/lib/apt/lists/partial"))
 
 

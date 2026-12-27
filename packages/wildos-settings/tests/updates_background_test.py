@@ -32,10 +32,13 @@ class Base(unittest.TestCase):
         self.auto = os.path.join(self.dir, 'auto')
         self.schedule = os.path.join(self.dir, 'schedule')
         self.stamp = os.path.join(self.dir, 'run', 'stamp')
+        self.checked = os.path.join(self.dir, 'periodic', 'checked')
+        self.apt = (0, '')
         self.last = 0
         real = os.stat
         self.answers = {'enabled': 0, 'ac': 0, 'Metered': 4, 'State': 70}
-        for name, value in (('AUTO_INSTALL', self.auto), ('SCHEDULE', self.schedule), ('AWAY_STAMP', self.stamp)):
+        for name, value in (('AUTO_INSTALL', self.auto), ('SCHEDULE', self.schedule), ('AWAY_STAMP', self.stamp),
+                            ('CHECKED_STAMP', self.checked)):
             self.patch(ub, name, value)
         # The PC running the test has checks of its own.
         self.patch(ub.os, 'stat', lambda p, *a, **k: real(p, *a, **k) if not str(p).startswith('/var/lib/apt')
@@ -56,7 +59,7 @@ class Base(unittest.TestCase):
         if command[0] == 'busctl':
             return mock.Mock(returncode=0, stdout='u %d\n' % self.answers[command[-1]])
         self.ran.append(command)
-        return mock.Mock(returncode=0)
+        return mock.Mock(returncode=self.apt[0], stderr=self.apt[1])
 
     def write(self, path, text=''):
         with open(path, 'w', encoding='utf-8') as f:
@@ -69,7 +72,7 @@ class Away(Base):
                 (True, False), (True, False), (True, False), (True, False), (0, 1, 2, 3, 4), (20, 70), (True, False)):
             with self.subTest(auto=auto, paused=paused, enabled=enabled, battery=battery, metered=metered, state=state, recent=recent):
                 self.ran = []
-                for path in (self.auto, self.stamp):
+                for path in (self.auto, self.stamp, self.checked):
                     if os.path.exists(path):
                         os.remove(path)
                 if auto:
@@ -105,6 +108,23 @@ class Away(Base):
         self.last = time.time() + 90000
         ub.away()
         self.assertEqual(len(self.ran), 1)
+
+
+class LastCheck(Base):
+    """The time the taskbar and Settings show as the last check."""
+
+    def test_noted_even_when_nothing_was_new(self):
+        ub.refresh()
+        os.utime(self.checked, (1000, 1000))
+        ub.refresh()
+        self.assertLess(abs(time.time() - os.path.getmtime(self.checked)), 60)
+
+    def test_not_noted_when_it_failed(self):
+        for apt in ((100, 'E: Could not get lock'), (0, 'W: Failed to fetch http://nowhere.invalid/ x')):
+            with self.subTest(apt):
+                self.apt = apt
+                self.assertEqual(ub.refresh(), apt[0])
+                self.assertFalse(os.path.exists(self.checked))
 
 
 class Install(Base):
