@@ -170,7 +170,7 @@ PageFlick {
                         property real shown: Math.max(0, pkg.progress)
                         Behavior on shown {
                             enabled: !UI.Style.reducedMotion
-                            NumberAnimation { duration: 600; easing: UI.Style.easeOut }
+                            NumberAnimation { duration: 250; easing: UI.Style.easeOut }
                         }
 
                         Rectangle {
@@ -188,13 +188,12 @@ PageFlick {
                             width: parent.width * 0.3
                             radius: 3
                             color: UI.Style.accent
-                            NumberAnimation on x {
+                            readonly property real eased: drift.phase < 0.5 ? 2 * drift.phase * drift.phase : 1 - Math.pow(-2 * drift.phase + 2, 2) / 2
+                            x: -width + (track.width + width) * eased
+                            Beat {
+                                id: drift
                                 running: sweep.visible && page.working
-                                loops: Animation.Infinite
-                                from: -sweep.width
-                                to: track.width
                                 duration: UI.Style.reducedMotion ? 4000 : 1400
-                                easing.type: Easing.InOutQuad
                             }
                         }
                     }

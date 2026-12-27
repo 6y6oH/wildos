@@ -26,19 +26,16 @@ Item {
     property real shown: progress
     Behavior on shown {
         enabled: !UI.Style.reducedMotion
-        NumberAnimation { duration: 600; easing: UI.Style.easeOut }
+        NumberAnimation { duration: 250; easing: UI.Style.easeOut }
     }
 
     implicitWidth: size
     implicitHeight: size
 
-    // A filling ring always starts from the top, wherever the arc had
-    // turned to.
-    onTurningChanged: if (!turning) turner.rotation = 0
-
     Item {
-        id: turner
         anchors.fill: parent
+        // A filling ring always starts from the top.
+        rotation: 360 * turn.phase
 
         // The queue's dotted ring: the board's 2.2 on, 3.2 off around the
         // 72.3 circumference, as thirteen short dashes.
@@ -58,11 +55,9 @@ Item {
             }
         }
 
-        RotationAnimator on rotation {
+        Beat {
+            id: turn
             running: ring.turning
-            loops: Animation.Infinite
-            from: 0
-            to: 360
             // The queue ring drifts; the working arc turns about once a
             // second. Reduced motion slows both to a crawl rather than
             // freezing them, so the button still reads as busy.

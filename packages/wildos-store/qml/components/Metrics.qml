@@ -8,6 +8,19 @@ import WildOS.UI as UI
 // accent, the text size and light mode reach the Store with the rest of
 // the system.
 QtObject {
+    id: metrics
+
+    // The tick the busy rings and bars share (Beat.qml), and how many of
+    // them there are.
+    property int beating: 0
+    property real beat: 0
+    property Timer beatTimer: Timer {
+        interval: 33
+        repeat: true
+        running: metrics.beating > 0
+        onTriggered: metrics.beat = Date.now()
+    }
+
     readonly property int navWidth: 248
     readonly property int topBarHeight: 46
     readonly property int sidePadding: 44
