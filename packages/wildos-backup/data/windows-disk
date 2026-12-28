@@ -21,10 +21,14 @@ shut_down() {
         "shut off"*) ;;
         *) return 1 ;;
     esac
-    # A managed save keeps Windows' memory on disk; it hasn't shut down.
+    # Its memory saved to disk means it hasn't shut down: by libvirt itself,
+    # or beside its disk when Windows is kept on a drive of its own.
+    [ ! -e "$(dirname "$disk")/memory.save.json" ] || return 1
     ! LC_ALL=C virsh -q -c qemu:///system dominfo "$domain" 2>/dev/null | grep -qi '^managed save: *yes'
 }
 
+# A link when Windows is kept on another drive (wildos-winmode, place.py).
+disk=$(readlink -f "$disk" || true)
 if [ ! -f "$disk" ]; then
     echo "windows-disk: Windows mode isn't set up" >&2
     exit 2
