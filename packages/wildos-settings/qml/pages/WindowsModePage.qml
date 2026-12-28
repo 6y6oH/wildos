@@ -488,10 +488,9 @@ PageScroll {
 
             UI.ListRow {
                 minHeight: 54
-                title: qsTr("Windows and Office updates")
-                description: qsTr("Monthly updates install a week after Microsoft releases them.")
-                    + (page.status.officeVersion ? " Microsoft 365 " + page.status.officeVersion + "." : "")
-
+                visible: !!page.status.officeVersion
+                title: "Microsoft 365"
+                description: page.status.officeVersion || ""
             }
         }
     }

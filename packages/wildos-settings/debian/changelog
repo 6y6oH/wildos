@@ -2,6 +2,8 @@ wildos-settings (0.1.356) trixie; urgency=medium
 
   * Windows mode has a Windows updates choice: install them yourself, or every
     week.
+  * Windows mode no longer says Windows and Office updates install by
+    themselves.
 
  -- Wild OS Developers <dev@wildos.io>  Mon, 28 Dec 2026 17:32:25 +0000
 
