@@ -14381,6 +14381,10 @@
             <source>On your phone, open Settings &gt; Computer and choose Pair. On Android, open Wild OS Link and choose Link a PC. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
             <translation>Telefone atidarykite Parametrai &gt; Kompiuteris ir pasirinkite Susieti. „Android“ telefone atidarykite Wild OS Link ir pasirinkite Susieti kompiuterį. Neišjunkite „Bluetooth“ ir abu įrenginius laikykite tame pačiame Wi-Fi tinkle arba sujunkite juos laidu.</translation>
         </message>
+        <message>
+            <source>Get the Android app</source>
+            <translation>Gauti „Android“ programą</translation>
+        </message>
     </context>
     <context>
         <name>PasswordCheck</name>
@@ -14901,6 +14905,10 @@
         <message>
             <source>Copy here, paste on the phone. To send the phone's, tap Send clipboard there</source>
             <translation>Kopijuokite čia, įklijuokite telefone. Norėdami siųsti telefono iškarpinę, jame bakstelėkite Siųsti iškarpinę</translation>
+        </message>
+        <message>
+            <source>Get the Android app</source>
+            <translation>Gauti „Android“ programą</translation>
         </message>
     </context>
     <context>

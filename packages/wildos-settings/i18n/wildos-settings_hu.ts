@@ -14365,6 +14365,10 @@
             <source>On your phone, open Settings &gt; Computer and choose Pair. On Android, open Wild OS Link and choose Link a PC. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
             <translation>A telefonon nyissa meg a Beállítások &gt; Számítógép részt, és válassza a Párosítás lehetőséget. Androidon nyissa meg a Wild OS Link alkalmazást, és válassza a Számítógép társítása lehetőséget. A Bluetooth maradjon bekapcsolva, és mindkét eszköz legyen ugyanazon a Wi-Fi-n, vagy kösse össze őket kábellel.</translation>
         </message>
+        <message>
+            <source>Get the Android app</source>
+            <translation>Az Android-alkalmazás letöltése</translation>
+        </message>
     </context>
     <context>
         <name>PasswordCheck</name>
@@ -14885,6 +14889,10 @@
         <message>
             <source>Copy here, paste on the phone. To send the phone's, tap Send clipboard there</source>
             <translation>Másolja itt, illessze be a telefonon. A telefon vágólapjának küldéséhez koppintson ott a Vágólap küldése gombra</translation>
+        </message>
+        <message>
+            <source>Get the Android app</source>
+            <translation>Az Android-alkalmazás letöltése</translation>
         </message>
     </context>
     <context>

@@ -14373,6 +14373,10 @@
             <source>On your phone, open Settings &gt; Computer and choose Pair. On Android, open Wild OS Link and choose Link a PC. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
             <translation>Ava telefonis Sätted &gt; Arvuti ja vali Seo. Androidis ava Wild OS Link ja vali Lingi arvuti. Hoia Bluetooth sees ja mõlemad samas Wi-Fi-võrgus või ühenda need kaabliga.</translation>
         </message>
+        <message>
+            <source>Get the Android app</source>
+            <translation>Hangi Androidi rakendus</translation>
+        </message>
     </context>
     <context>
         <name>PasswordCheck</name>
@@ -14893,6 +14897,10 @@
         <message>
             <source>Copy here, paste on the phone. To send the phone's, tap Send clipboard there</source>
             <translation>Kopeeri siin, kleebi telefonis. Telefoni lõikelaua saatmiseks puuduta seal valikut Saada lõikelaud</translation>
+        </message>
+        <message>
+            <source>Get the Android app</source>
+            <translation>Hangi Androidi rakendus</translation>
         </message>
     </context>
     <context>

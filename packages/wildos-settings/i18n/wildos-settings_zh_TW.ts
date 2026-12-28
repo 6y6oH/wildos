@@ -14365,6 +14365,10 @@
             <source>On your phone, open Settings &gt; Computer and choose Pair. On Android, open Wild OS Link and choose Link a PC. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
             <translation>在手機上開啟「設定」&gt;「電腦」，然後選擇「配對」。在 Android 上，開啟 Wild OS Link，然後選擇「連結電腦」。請保持藍牙 (Bluetooth) 開啟，並讓兩者連上同一個 Wi-Fi，或用傳輸線連接。</translation>
         </message>
+        <message>
+            <source>Get the Android app</source>
+            <translation>取得 Android 應用程式</translation>
+        </message>
     </context>
     <context>
         <name>PasswordCheck</name>
@@ -14885,6 +14889,10 @@
         <message>
             <source>Copy here, paste on the phone. To send the phone's, tap Send clipboard there</source>
             <translation>在這裡複製，在手機上貼上。若要傳送手機的剪貼簿，請在手機上點選「傳送剪貼簿」</translation>
+        </message>
+        <message>
+            <source>Get the Android app</source>
+            <translation>取得 Android 應用程式</translation>
         </message>
     </context>
     <context>

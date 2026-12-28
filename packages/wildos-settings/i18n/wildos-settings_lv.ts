@@ -14381,6 +14381,10 @@
             <source>On your phone, open Settings &gt; Computer and choose Pair. On Android, open Wild OS Link and choose Link a PC. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
             <translation>Tālrunī atveriet Iestatījumi &gt; Dators un izvēlieties Savienot pārī. Android tālrunī atveriet Wild OS Link un izvēlieties Saistīt datoru. Turiet Bluetooth ieslēgtu un abas ierīces vienā Wi-Fi tīklā vai savienojiet tās ar kabeli.</translation>
         </message>
+        <message>
+            <source>Get the Android app</source>
+            <translation>Iegūt Android lietotni</translation>
+        </message>
     </context>
     <context>
         <name>PasswordCheck</name>
@@ -14901,6 +14905,10 @@
         <message>
             <source>Copy here, paste on the phone. To send the phone's, tap Send clipboard there</source>
             <translation>Kopējiet šeit, ielīmējiet tālrunī. Lai nosūtītu tālruņa starpliktuvi, pieskarieties tajā Sūtīt starpliktuvi</translation>
+        </message>
+        <message>
+            <source>Get the Android app</source>
+            <translation>Iegūt Android lietotni</translation>
         </message>
     </context>
     <context>

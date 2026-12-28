@@ -14365,6 +14365,10 @@
             <source>On your phone, open Settings &gt; Computer and choose Pair. On Android, open Wild OS Link and choose Link a PC. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
             <translation>スマートフォンで [設定] &gt; [コンピューター] を開き、[ペアリング] を選んでください。Android の場合は、Wild OS Link を開いて [PC をリンク] を選びます。Bluetooth をオンにしたまま両方を同じ Wi-Fi に接続するか、ケーブルでつないでください。</translation>
         </message>
+        <message>
+            <source>Get the Android app</source>
+            <translation>Android アプリを入手</translation>
+        </message>
     </context>
     <context>
         <name>PasswordCheck</name>
@@ -14885,6 +14889,10 @@
         <message>
             <source>Copy here, paste on the phone. To send the phone's, tap Send clipboard there</source>
             <translation>ここでコピーして、スマートフォンで貼り付けられます。スマートフォンのクリップボードを送るには、スマートフォンで [クリップボードを送信] をタップします</translation>
+        </message>
+        <message>
+            <source>Get the Android app</source>
+            <translation>Android アプリを入手</translation>
         </message>
     </context>
     <context>

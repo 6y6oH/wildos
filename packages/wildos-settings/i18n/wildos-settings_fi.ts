@@ -14373,6 +14373,10 @@
             <source>On your phone, open Settings &gt; Computer and choose Pair. On Android, open Wild OS Link and choose Link a PC. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
             <translation>Avaa puhelimessasi Asetukset &gt; Tietokone ja valitse Muodosta laitepari. Avaa Androidissa Wild OS Link ja valitse Linkitä tietokone. Pidä Bluetooth käytössä ja molemmat samassa Wi-Fi-verkossa, tai yhdistä ne kaapelilla.</translation>
         </message>
+        <message>
+            <source>Get the Android app</source>
+            <translation>Hanki Android-sovellus</translation>
+        </message>
     </context>
     <context>
         <name>PasswordCheck</name>
@@ -14893,6 +14897,10 @@
         <message>
             <source>Copy here, paste on the phone. To send the phone's, tap Send clipboard there</source>
             <translation>Kopioi täällä, liitä puhelimessa. Lähetä puhelimen leikepöytä tänne napauttamalla puhelimessa Lähetä leikepöytä</translation>
+        </message>
+        <message>
+            <source>Get the Android app</source>
+            <translation>Hanki Android-sovellus</translation>
         </message>
     </context>
     <context>

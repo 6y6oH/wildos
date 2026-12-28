@@ -200,6 +200,13 @@ T.Dialog {
                     wrapMode: Text.Wrap
                     elide: Text.ElideNone
                 }
+
+                UI.LinkButton {
+                    Layout.alignment: Qt.AlignHCenter
+                    visible: dialog.pairState === "waiting"
+                    text: qsTr("Get the Android app")
+                    onClicked: Qt.openUrlExternally("https://wildos.io/android/")
+                }
             }
         }
 

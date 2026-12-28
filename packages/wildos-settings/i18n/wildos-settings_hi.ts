@@ -14373,6 +14373,10 @@
             <source>On your phone, open Settings &gt; Computer and choose Pair. On Android, open Wild OS Link and choose Link a PC. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
             <translation>अपने फ़ोन पर सेटिंग &gt; कंप्यूटर खोलें और पेयर करें चुनें। Android पर Wild OS Link खोलें और PC लिंक करें चुनें। Bluetooth चालू रखें और दोनों को एक ही Wi-Fi पर रखें, या उन्हें केबल से जोड़ें।</translation>
         </message>
+        <message>
+            <source>Get the Android app</source>
+            <translation>Android ऐप पाएँ</translation>
+        </message>
     </context>
     <context>
         <name>PasswordCheck</name>
@@ -14893,6 +14897,10 @@
         <message>
             <source>Copy here, paste on the phone. To send the phone's, tap Send clipboard there</source>
             <translation>यहाँ कॉपी करें, फ़ोन पर चिपकाएँ। फ़ोन का क्लिपबोर्ड भेजने के लिए वहाँ क्लिपबोर्ड भेजें पर टैप करें</translation>
+        </message>
+        <message>
+            <source>Get the Android app</source>
+            <translation>Android ऐप पाएँ</translation>
         </message>
     </context>
     <context>

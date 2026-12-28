@@ -129,6 +129,12 @@ PageScroll {
                         wrapMode: Text.Wrap
                         elide: Text.ElideNone
                     }
+                    UI.LinkButton {
+                        // Its words in line with the text above.
+                        Layout.leftMargin: -4
+                        text: qsTr("Get the Android app")
+                        onClicked: Qt.openUrlExternally("https://wildos.io/android/")
+                    }
                 }
 
                 UI.Button {

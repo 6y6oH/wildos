@@ -14381,6 +14381,10 @@
             <source>On your phone, open Settings &gt; Computer and choose Pair. On Android, open Wild OS Link and choose Link a PC. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
             <translation>Pe telefon, deschideți Setări &gt; Computer și alegeți Asociere. Pe Android, deschideți Wild OS Link și alegeți Legare PC. Țineți Bluetooth activat și ambele dispozitive în aceeași rețea Wi-Fi sau conectați-le printr-un cablu.</translation>
         </message>
+        <message>
+            <source>Get the Android app</source>
+            <translation>Obține aplicația Android</translation>
+        </message>
     </context>
     <context>
         <name>PasswordCheck</name>
@@ -14901,6 +14905,10 @@
         <message>
             <source>Copy here, paste on the phone. To send the phone's, tap Send clipboard there</source>
             <translation>Copiați aici, lipiți pe telefon. Pentru a trimite ce ați copiat pe telefon, atingeți acolo Trimitere clipboard</translation>
+        </message>
+        <message>
+            <source>Get the Android app</source>
+            <translation>Obține aplicația Android</translation>
         </message>
     </context>
     <context>

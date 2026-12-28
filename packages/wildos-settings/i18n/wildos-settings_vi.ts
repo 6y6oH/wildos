@@ -14365,6 +14365,10 @@
             <source>On your phone, open Settings &gt; Computer and choose Pair. On Android, open Wild OS Link and choose Link a PC. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
             <translation>Trên điện thoại, mở Cài đặt &gt; Máy tính và chọn Ghép nối. Trên Android, mở Wild OS Link và chọn Liên kết PC. Hãy bật Bluetooth và để cả hai dùng chung một mạng Wi-Fi, hoặc nối chúng bằng cáp.</translation>
         </message>
+        <message>
+            <source>Get the Android app</source>
+            <translation>Tải ứng dụng Android</translation>
+        </message>
     </context>
     <context>
         <name>PasswordCheck</name>
@@ -14885,6 +14889,10 @@
         <message>
             <source>Copy here, paste on the phone. To send the phone's, tap Send clipboard there</source>
             <translation>Sao chép ở đây, dán trên điện thoại. Để gửi bảng nhớ tạm của điện thoại, hãy nhấn Gửi bảng nhớ tạm trên đó</translation>
+        </message>
+        <message>
+            <source>Get the Android app</source>
+            <translation>Tải ứng dụng Android</translation>
         </message>
     </context>
     <context>

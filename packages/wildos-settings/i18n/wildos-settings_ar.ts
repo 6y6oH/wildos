@@ -14405,6 +14405,10 @@
             <source>On your phone, open Settings &gt; Computer and choose Pair. On Android, open Wild OS Link and choose Link a PC. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
             <translation>على هاتفك، افتح الإعدادات &gt; الكمبيوتر واختر إقران. على Android، افتح Wild OS Link واختر ربط كمبيوتر. أبقِ Bluetooth قيد التشغيل والجهازين على شبكة Wi-Fi نفسها، أو صِلهما بكابل.</translation>
         </message>
+        <message>
+            <source>Get the Android app</source>
+            <translation>الحصول على تطبيق Android</translation>
+        </message>
     </context>
     <context>
         <name>PasswordCheck</name>
@@ -14925,6 +14929,10 @@
         <message>
             <source>Copy here, paste on the phone. To send the phone's, tap Send clipboard there</source>
             <translation>انسخ هنا والصق على الهاتف. لإرسال حافظة الهاتف، اضغط على إرسال الحافظة هناك</translation>
+        </message>
+        <message>
+            <source>Get the Android app</source>
+            <translation>الحصول على تطبيق Android</translation>
         </message>
     </context>
     <context>

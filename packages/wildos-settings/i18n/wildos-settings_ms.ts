@@ -14365,6 +14365,10 @@
             <source>On your phone, open Settings &gt; Computer and choose Pair. On Android, open Wild OS Link and choose Link a PC. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
             <translation>Pada telefon anda, buka Tetapan &gt; Komputer dan pilih Pasangkan. Pada Android, buka Wild OS Link dan pilih Pautkan PC. Pastikan Bluetooth hidup dan kedua-duanya pada Wi-Fi yang sama, atau sambungkan dengan kabel.</translation>
         </message>
+        <message>
+            <source>Get the Android app</source>
+            <translation>Dapatkan aplikasi Android</translation>
+        </message>
     </context>
     <context>
         <name>PasswordCheck</name>
@@ -14885,6 +14889,10 @@
         <message>
             <source>Copy here, paste on the phone. To send the phone's, tap Send clipboard there</source>
             <translation>Salin di sini, tampal pada telefon. Untuk menghantar papan keratan telefon, ketik Hantar papan keratan pada telefon</translation>
+        </message>
+        <message>
+            <source>Get the Android app</source>
+            <translation>Dapatkan aplikasi Android</translation>
         </message>
     </context>
     <context>

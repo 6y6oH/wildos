@@ -14373,6 +14373,10 @@
             <source>On your phone, open Settings &gt; Computer and choose Pair. On Android, open Wild OS Link and choose Link a PC. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
             <translation>На телефона отворете Настройки &gt; Компютър и изберете „Сдвояване“. На Android отворете Wild OS Link и изберете „Link a PC“. Оставете Bluetooth включен и двете устройства в една и съща Wi-Fi мрежа или ги свържете с кабел.</translation>
         </message>
+        <message>
+            <source>Get the Android app</source>
+            <translation>Изтегляне на приложението за Android</translation>
+        </message>
     </context>
     <context>
         <name>PasswordCheck</name>
@@ -14893,6 +14897,10 @@
         <message>
             <source>Copy here, paste on the phone. To send the phone's, tap Send clipboard there</source>
             <translation>Копирайте тук, поставете на телефона. За да изпратите копираното на телефона, докоснете „Send clipboard“ на него</translation>
+        </message>
+        <message>
+            <source>Get the Android app</source>
+            <translation>Изтегляне на приложението за Android</translation>
         </message>
     </context>
     <context>

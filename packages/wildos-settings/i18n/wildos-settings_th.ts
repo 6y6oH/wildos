@@ -14365,6 +14365,10 @@
             <source>On your phone, open Settings &gt; Computer and choose Pair. On Android, open Wild OS Link and choose Link a PC. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
             <translation>บนโทรศัพท์ เปิดการตั้งค่า &gt; คอมพิวเตอร์ แล้วเลือกจับคู่ บน Android เปิด Wild OS Link แล้วเลือกเชื่อมโยงพีซี เปิด Bluetooth ไว้และให้ทั้งสองเครื่องอยู่ใน Wi-Fi เดียวกัน หรือเชื่อมต่อกันด้วยสาย</translation>
         </message>
+        <message>
+            <source>Get the Android app</source>
+            <translation>รับแอป Android</translation>
+        </message>
     </context>
     <context>
         <name>PasswordCheck</name>
@@ -14885,6 +14889,10 @@
         <message>
             <source>Copy here, paste on the phone. To send the phone's, tap Send clipboard there</source>
             <translation>คัดลอกที่นี่ แล้ววางบนโทรศัพท์ หากต้องการส่งคลิปบอร์ดของโทรศัพท์ ให้แตะส่งคลิปบอร์ดบนโทรศัพท์</translation>
+        </message>
+        <message>
+            <source>Get the Android app</source>
+            <translation>รับแอป Android</translation>
         </message>
     </context>
     <context>
