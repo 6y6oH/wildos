@@ -146,6 +146,7 @@ void KeyboardName::update()
         {QStringLiteral("japanese"), {QT_TR_NOOP("Japanese"), "JPN", "JP"}},
         {QStringLiteral("korean"), {QT_TR_NOOP("Korean"), "KOR", "KR"}},
         {QStringLiteral("bangla-avro"), {QT_TR_NOOP("Bangla (Avro Phonetic)"), "BEN", "BD"}},
+        {QStringLiteral("bangla-jatiya"), {QT_TR_NOOP("Bangla (Jatiya 2018)"), "BEN", "BD"}},
         {QStringLiteral("hindi"), {QT_TR_NOOP("Hindi (phonetic)"), "HIN", "IN"}},
         {QStringLiteral("marathi"), {QT_TR_NOOP("Marathi (phonetic)"), "MAR", "IN"}},
         {QStringLiteral("tamil"), {QT_TR_NOOP("Tamil (phonetic)"), "TAM", "IN"}},

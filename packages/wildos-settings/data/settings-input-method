@@ -12,8 +12,8 @@
 #                    chinese (Pinyin), chewing (Zhuyin), mozc (Japanese),
 #                    hangul (Korean), openbangla (Bangla, Wild OS's own
 #                    build), phonetic (Hindi and Marathi with word
-#                    suggestions) or m17n (Tamil and Telugu). Exit 6 when
-#                    the download failed.
+#                    suggestions) or m17n (Tamil, Telugu and Bangla's
+#                    national keyboard). Exit 6 when the download failed.
 #   move             PCs where someone has Telex or VNI get Lotus (they
 #                    had Bamboo before) and its server for each of them.
 #                    Run by wildos-settings' postinst once its update has

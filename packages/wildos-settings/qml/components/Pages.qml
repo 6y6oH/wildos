@@ -273,7 +273,7 @@ QtObject {
         // the keyboard layouts so neither list buries the other.
         "typingmethods": { title: QT_TR_NOOP("Typing methods"), parent: "time", icon: "language", component: "TypingMethodsPage",
             description: QT_TR_NOOP("Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more"),
-            keywords: "typing method input method ime fcitx chinese pinyin simplified traditional zhuyin bopomofo chewing japanese romaji hiragana kanji mozc korean hangul bangla bengali avro phonetic openbangla hindi marathi tamil telugu indian devanagari transliteration itrans vietnamese telex vni tieng viet" },
+            keywords: "typing method input method ime fcitx chinese pinyin simplified traditional zhuyin bopomofo chewing japanese romaji hiragana kanji mozc korean hangul bangla bengali avro phonetic openbangla jatiya national bds 1738 bsti hindi marathi tamil telugu indian devanagari transliteration itrans vietnamese telex vni tieng viet" },
         "typing": { title: QT_TR_NOOP("Typing"), parent: "time", icon: "pencil", component: "TypingPage",
             description: QT_TR_NOOP("Spell checking and your dictionary"),
             keywords: "typing spelling spell check spellcheck spelling language dictionary misspelt misspelled words" },

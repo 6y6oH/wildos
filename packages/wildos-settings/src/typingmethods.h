@@ -48,6 +48,10 @@ inline const QList<Method> &all()
         // Avro Phonetic, how most of Bangladesh types Bangla: a word typed
         // in English letters as it sounds.
         {"bangla-avro", "openbangla", "openbangla", "bn"},
+        // The national keyboard as revised in 2018 (BDS 1738:2018), from
+        // Wild OS's own m17n table (data/m17n): its keys can type more than
+        // one character, which the "Bangla" keyboard layout can't.
+        {"bangla-jatiya", "m17n_bn_jatiya-2018", "m17n", "bn"},
         // The same for Hindi and Marathi through Varnam, with Wild OS's own
         // word lists (wildos-phonetic).
         {"hindi", "hi", "phonetic", "hi"},

@@ -373,6 +373,9 @@ QString Keyboard::methodName(const QString &method)
     if (method == QLatin1String("bangla-avro")) {
         return tr("Bangla (Avro Phonetic)");
     }
+    if (method == QLatin1String("bangla-jatiya")) {
+        return tr("Bangla (Jatiya 2018)");
+    }
     if (method == QLatin1String("hindi")) {
         return tr("Hindi (phonetic)");
     }
@@ -411,6 +414,9 @@ static QString methodDetail(const QString &method)
     }
     if (method == QLatin1String("bangla-avro")) {
         return Keyboard::tr("Type Bangla in English letters as it sounds: ami becomes আমি");
+    }
+    if (method == QLatin1String("bangla-jatiya")) {
+        return Keyboard::tr("The national keyboard, BDS 1738:2018. Press G before a vowel sign for the full vowel: G then F for আ");
     }
     if (method == QLatin1String("hindi")) {
         return Keyboard::tr("Type Hindi in English letters as it sounds: namaste becomes नमस्ते");

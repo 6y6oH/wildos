@@ -284,6 +284,8 @@ install(FILES data/fcitx5/config DESTINATION ${CMAKE_INSTALL_DATADIR}/wildos/fci
 install(FILES data/fcitx5/conf/wayland.conf data/fcitx5/conf/classicui.conf DESTINATION ${CMAKE_INSTALL_SYSCONFDIR}/xdg/fcitx5/conf)
 install(DIRECTORY data/fcitx5/themes/wildos-light data/fcitx5/themes/wildos-dark
     DESTINATION ${CMAKE_INSTALL_DATADIR}/fcitx5/themes)
+# Where m17n (settings-input-method m17n) looks for its typing methods.
+install(FILES data/m17n/bn-jatiya-2018.mim DESTINATION ${CMAKE_INSTALL_DATADIR}/m17n)
 # Lotus's own unit stays as upstream wrote it; Wild OS's limits go beside it.
 install(FILES data/fcitx5-lotus-server-hardening.conf DESTINATION ${CMAKE_INSTALL_PREFIX}/lib/systemd/system/fcitx5-lotus-server@.service.d
     RENAME 50-wildos-hardening.conf)
