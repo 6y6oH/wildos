@@ -138,6 +138,8 @@ public:
     bool hyperThreadingAvailable() const;
     bool hyperThreadingNeedsRestart() const;
     bool spaceOk() const;
+    qint64 neededBytes(int memoryGb) const;
+    int memoryThatFits() const;
     QString internet() const { return m_internet; }
     QString licence() const { return m_licence; }
     QString edition() const { return m_edition; }

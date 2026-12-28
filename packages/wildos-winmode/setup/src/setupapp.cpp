@@ -329,14 +329,34 @@ void SetupApp::checkLicence()
     });
 }
 
+qint64 SetupApp::neededBytes(int memoryGb) const
+{
+    const qint64 iso = m_isoState == QLatin1String("ok") ? QFileInfo(m_isoPath).size() : 0;
+    return PcCheck::neededBytes(memoryGb, iso, m_windowsSource == QLatin1String("existing"));
+}
+
+// Windows' memory is saved to disk too, so a PC with a lot of memory and a
+// fairly full disk gives Windows less of it rather than no Windows at all.
+int SetupApp::memoryThatFits() const
+{
+    int best = 4;
+    for (const QVariant &c : memoryChoices()) {
+        const int gb = c.toMap().value(QStringLiteral("value")).toInt();
+        if (gb <= m_memoryGb && (m_free < 0 || m_free >= neededBytes(gb))) {
+            best = qMax(best, gb);
+        }
+    }
+    return best;
+}
+
 QString SetupApp::needLabel() const
 {
-    return PcCheck::sizeLabel(PcCheck::neededBytes(m_office));
+    return PcCheck::sizeLabel(neededBytes(memoryThatFits()));
 }
 
 bool SetupApp::spaceOk() const
 {
-    return m_free < 0 || m_free >= PcCheck::neededBytes(m_office);
+    return m_free < 0 || m_free >= neededBytes(memoryThatFits());
 }
 
 int SetupApp::setupMinutes() const
@@ -511,7 +531,7 @@ QString SetupApp::setupRequest(bool background) const
     o.officePlan = m_officePlan;
     o.openFiles = m_openFiles;
     o.whenIdle = m_whenIdle;
-    o.memoryGb = m_memoryGb;
+    o.memoryGb = memoryThatFits();
     // The firmware's key stays with the system service, which reads it
     // itself; only a key typed here travels with the request.
     QJsonObject lic{{QStringLiteral("source"), m_licenceChoice}, {QStringLiteral("edition"), m_edition}};

@@ -1,3 +1,11 @@
+wildos-winmode (0.3.84) trixie; urgency=medium
+
+  * Setting up Windows mode says at the start how much space it really needs,
+    instead of stopping part way through. On a PC with a lot of memory and a
+    fairly full disk, Windows gets less memory so that it fits.
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 28 Dec 2026 08:20:00 +0000
+
 wildos-winmode (0.3.83) trixie; urgency=medium
 
   * When the PC goes down twice at the same step of installing Windows,

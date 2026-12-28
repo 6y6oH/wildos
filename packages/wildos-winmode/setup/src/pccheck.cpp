@@ -154,11 +154,16 @@ qint64 folderBytes(const QString &path)
     return total;
 }
 
-qint64 neededBytes(bool office)
+qint64 neededBytes(int memoryGb, qint64 isoBytes, bool existing)
 {
-    // Windows takes about 20 GB once set up, Microsoft 365 another 4, and
-    // the download needs 6 more until it is deleted after setup.
-    return office ? qint64(30) * 1000 * 1000 * 1000 : qint64(26) * 1000 * 1000 * 1000;
+    constexpr qint64 gb = 1000 * 1000 * 1000;
+    if (existing) {
+        // Windows is already on the PC, so only its drivers are fetched.
+        return 3 * gb;
+    }
+    // Windows and its apps, its memory, which is saved to disk while no
+    // Windows app is open, and the download, deleted after setup.
+    return (30 + memoryGb) * gb + qMax(9 * gb, isoBytes);
 }
 
 Firmware parseFirmware(const QByteArray &output)
