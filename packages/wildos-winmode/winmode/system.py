@@ -1753,7 +1753,9 @@ class Service:
 
         def work():
             t0 = time.monotonic()
-            if (virsh.state(self.domain) == "running" and not self.power.on_battery
+            # Never when it was asked for: apps can be open then, and a
+            # restart would close them with their work.
+            if (done is None and virsh.state(self.domain) == "running" and not self.power.on_battery
                     and time.monotonic() - self.update_checked >= UPDATE_CHECK_EVERY):
                 self.update_checked = time.monotonic()
                 why = self.windows_needs_restart()
@@ -1771,8 +1773,6 @@ class Service:
             self.busy_action = None
             if isinstance(result, tuple):
                 self.restart_windows(result[1])
-                if done:
-                    done(result)
                 return
             if isinstance(result, Exception):
                 self.error = str(result)

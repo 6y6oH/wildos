@@ -951,6 +951,25 @@ class PcShutdown(unittest.TestCase):
     def test_a_new_memory_limit_still_shuts_down(self):
         self.assertEqual(self.run_with("paused", restart=True)[0], ["shutdown"])
 
+    def test_a_save_asked_for_never_restarts_windows(self):
+        from types import SimpleNamespace
+        from unittest import mock
+        from winmode import lifecycle, system
+        for asked in (True, False):
+            calls = []
+            s = SimpleNamespace(domain="w", update_checked=-system.UPDATE_CHECK_EVERY, busy_action=None, error=None, state={},
+                                power=SimpleNamespace(on_battery=False), save_ok=lambda: True, changed=lambda: None,
+                                refresh=lambda: None, save_state=lambda: None, settle_trim=lambda: None,
+                                do_save=lambda: calls.append("save"),
+                                windows_needs_restart=lambda: "an update is waiting for a restart",
+                                restart_windows=lambda why: calls.append("restart"))
+            answers = []
+            with mock.patch.object(system.virsh, "state", lambda d: "running"), \
+                    mock.patch.object(system.dbusutil, "in_thread", lambda work, done: done(work())):
+                system.Service.run_idle(s, lifecycle.SAVE, done=answers.append if asked else None)
+            self.assertEqual(calls, ["save"] if asked else ["restart"])
+            self.assertEqual(len(answers), 1 if asked else 0)
+
     def test_needs_restart(self):
         from types import SimpleNamespace
         from unittest import mock

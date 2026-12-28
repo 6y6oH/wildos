@@ -1,3 +1,10 @@
+wildos-winmode (0.3.88) trixie; urgency=medium
+
+  * Save to disk always saves. It could restart Windows instead when an update
+    was waiting, which closed the apps that were open.
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 28 Dec 2026 19:37:53 +0000
+
 wildos-winmode (0.3.87) trixie; urgency=medium
 
   * A Windows app that opens slowly because Windows, Edge, Office, OneDrive or
