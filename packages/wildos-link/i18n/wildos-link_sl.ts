@@ -374,5 +374,9 @@
             <source>Hang up</source>
             <translation>Prekini klic</translation>
         </message>
+        <message>
+            <source>On the call, on %1</source>
+            <translation>Klic poteka v napravi %1</translation>
+        </message>
     </context>
 </TS>

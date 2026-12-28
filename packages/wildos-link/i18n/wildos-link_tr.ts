@@ -374,5 +374,9 @@
             <source>Hang up</source>
             <translation>Kapat</translation>
         </message>
+        <message>
+            <source>On the call, on %1</source>
+            <translation>Görüşmede, cihaz: %1</translation>
+        </message>
     </context>
 </TS>

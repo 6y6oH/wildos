@@ -10627,6 +10627,14 @@
             <source>Type Telugu in English letters as it sounds</source>
             <translation>Rašykite telugų kalba angliškomis raidėmis, kaip skamba</translation>
         </message>
+        <message>
+            <source>Bangla (Jatiya 2018)</source>
+            <translation>Bengalų (Jatiya 2018)</translation>
+        </message>
+        <message>
+            <source>The national keyboard, BDS 1738:2018. Press G before a vowel sign for the full vowel: G then F for আ</source>
+            <translation>Nacionalinė klaviatūra, BDS 1738:2018. Norėdami įvesti savarankišką balsę, prieš balsės ženklą paspauskite G: G, tada F, kad gautumėte আ</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardAdvancedPage</name>
@@ -11305,6 +11313,14 @@
             <source>Battery</source>
             <translation>Akumuliatorius</translation>
         </message>
+        <message>
+            <source>Restart countdown</source>
+            <translation>Atgalinis skaičiavimas iki paleidimo iš naujo</translation>
+        </message>
+        <message>
+            <source>Before an update restarts this PC, also over the screen saver</source>
+            <translation>Prieš naujinimui paleidžiant šį kompiuterį iš naujo, taip pat virš ekrano užsklandos</translation>
+        </message>
     </context>
     <context>
         <name>LockScreenPage</name>
@@ -11658,6 +11674,169 @@
         <message>
             <source>Cancel</source>
             <translation>Atšaukti</translation>
+        </message>
+    </context>
+    <context>
+        <name>MobileHotspotPage</name>
+        <message>
+            <source>2.4 GHz</source>
+            <translation>2,4 GHz</translation>
+        </message>
+        <message>
+            <source>5 GHz</source>
+            <translation>5 GHz</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Try again.</source>
+            <translation>Niekas nepakeista. Bandykite dar kartą.</translation>
+        </message>
+        <message>
+            <source>That didn't work</source>
+            <translation>Nepavyko</translation>
+        </message>
+        <message>
+            <source>The hotspot can't be turned on yet</source>
+            <translation>Prieigos taško dar negalima įjungti</translation>
+        </message>
+        <message>
+            <source>This PC can't make a hotspot</source>
+            <translation>Šis kompiuteris negali sukurti prieigos taško</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Mobilusis prieigos taškas</translation>
+        </message>
+        <message>
+            <source>%1. Sharing %2.</source>
+            <translation>%1. Bendrinama: %2.</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi with phones, tablets and other PCs.</source>
+            <translation>Bendrinkite šio kompiuterio internetą per Wi-Fi su telefonais, planšetėmis ir kitais kompiuteriais.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Įjungta</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Išjungta</translation>
+        </message>
+        <message>
+            <source>Joining the hotspot</source>
+            <translation>Prisijungimas prie prieigos taško</translation>
+        </message>
+        <message>
+            <source>Network name</source>
+            <translation>Tinklo pavadinimas</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Slaptažodis</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Slėpti</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Rodyti</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Keisti</translation>
+        </message>
+        <message>
+            <source>QR code to join the hotspot</source>
+            <translation>QR kodas prisijungti prie prieigos taško</translation>
+        </message>
+        <message>
+            <source>Point a phone's camera here to join</source>
+            <translation>Norėdami prisijungti, nukreipkite čia telefono kamerą</translation>
+        </message>
+        <message>
+            <source>Options</source>
+            <translation>Parinktys</translation>
+        </message>
+        <message>
+            <source>Band</source>
+            <translation>Dažnių juosta</translation>
+        </message>
+        <message>
+            <source>The hotspot has to use the same band as the Wi-Fi network this PC is on.</source>
+            <translation>Prieigos taškas turi naudoti tą pačią dažnių juostą kaip Wi-Fi tinklas, prie kurio prijungtas šis kompiuteris.</translation>
+        </message>
+        <message>
+            <source>5 GHz is faster nearby. 2.4 GHz reaches further and works with every device.</source>
+            <translation>5 GHz greitesnė arti. 2,4 GHz siekia toliau ir veikia su visais įrenginiais.</translation>
+        </message>
+        <message>
+            <source>Any available</source>
+            <translation>Bet kuri galima</translation>
+        </message>
+        <message>
+            <source>Turn off when no devices are connected</source>
+            <translation>Išjungti, kai nėra prisijungusių įrenginių</translation>
+        </message>
+        <message>
+            <source>Saves power. The hotspot never turns on by itself.</source>
+            <translation>Taupo energiją. Prieigos taškas niekada neįsijungia pats.</translation>
+        </message>
+        <message>
+            <source>After 5 minutes</source>
+            <translation>Po 5 minučių</translation>
+        </message>
+        <message>
+            <source>After 15 minutes</source>
+            <translation>Po 15 minučių</translation>
+        </message>
+        <message>
+            <source>After 1 hour</source>
+            <translation>Po 1 valandos</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>Niekada</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall keeps them out of this PC's shared files and everything else on it.</source>
+            <translation>Prisijungę įrenginiai naudoja šio kompiuterio internetą, taip pat ir jo VPN, kai jis įjungtas. Užkarda neleidžia jiems pasiekti bendrinamų failų ir viso kito šiame kompiuteryje.</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall is off, so they can also reach anything this PC shares.</source>
+            <translation>Prisijungę įrenginiai naudoja šio kompiuterio internetą, taip pat ir jo VPN, kai jis įjungtas. Užkarda išjungta, todėl jie gali pasiekti ir viską, ką šis kompiuteris bendrina.</translation>
+        </message>
+        <message>
+            <source>Disconnect from %1?</source>
+            <translation>Atsijungti nuo %1?</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can't stay on a network while it makes a hotspot. The PC leaves %1 while the hotspot is on and keeps using %2 for its internet. It joins %1 again when you turn the hotspot off.</source>
+            <translation>Šio kompiuterio Wi-Fi plokštė negali likti tinkle, kol kuria prieigos tašką. Kol prieigos taškas įjungtas, kompiuteris atsijungs nuo %1 ir internetui naudos %2. Kai prieigos tašką išjungsite, jis vėl prisijungs prie %1.</translation>
+        </message>
+        <message>
+            <source>Turn on hotspot</source>
+            <translation>Įjungti prieigos tašką</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Atšaukti</translation>
+        </message>
+        <message>
+            <source>Hotspot name and password</source>
+            <translation>Prieigos taško pavadinimas ir slaptažodis</translation>
+        </message>
+        <message>
+            <source>Devices that are connected now have to join again with the new details.</source>
+            <translation>Dabar prisijungę įrenginiai turės prisijungti iš naujo su naujais duomenimis.</translation>
+        </message>
+        <message>
+            <source>Anyone with the password can use this PC's internet.</source>
+            <translation>Kiekvienas, žinantis slaptažodį, gali naudotis šio kompiuterio internetu.</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Įrašyti</translation>
         </message>
     </context>
     <context>
@@ -12522,6 +12701,14 @@
             <source>Needs the password to be remembered</source>
             <translation>Slaptažodis turi būti įsimintas</translation>
         </message>
+        <message>
+            <source>Notice sign-in pages</source>
+            <translation>Aptikti prisijungimo puslapius</translation>
+        </message>
+        <message>
+            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
+            <translation>Viešbučių ir kavinių Wi-Fi. Kaskart jungiantis prie Wi-Fi tinklo kreipiamasi į wildos.io, bet nieko apie jus nesiunčiama.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12628,6 +12815,22 @@
         <message>
             <source>Use this one first</source>
             <translation>Pirmiausia naudoti šį</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>Šiame tinkle reikia prisijungti.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Atidaryti prisijungimo puslapį</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Mobilusis prieigos taškas</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>Bendrinti šio kompiuterio internetą per Wi-Fi</translation>
         </message>
     </context>
     <context>
@@ -12776,6 +12979,10 @@
             <source>The VPN was not changed</source>
             <translation>VPN nebuvo pakeistas</translation>
         </message>
+        <message>
+            <source>The sign-in page choice was not changed</source>
+            <translation>Prisijungimo puslapių parinktis nepakeista</translation>
+        </message>
     </context>
     <context>
         <name>NetworkSummary</name>
@@ -12810,6 +13017,10 @@
         <message>
             <source>Wired connection</source>
             <translation>Laidinis ryšys</translation>
+        </message>
+        <message>
+            <source>Sign-in needed</source>
+            <translation>Reikia prisijungti</translation>
         </message>
     </context>
     <context>
@@ -14067,6 +14278,14 @@
             <source>Find out why the internet, sound or updates don't work</source>
             <translation>Sužinokite, kodėl neveikia internetas, garsas ar naujinimai</translation>
         </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Mobilusis prieigos taškas</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>Bendrinti šio kompiuterio internetą per Wi-Fi</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -14105,10 +14324,6 @@
         <message>
             <source>Connected</source>
             <translation>Prisijungta</translation>
-        </message>
-        <message>
-            <source>On your phone, open Settings &gt; Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
-            <translation>Telefone atidarykite Nustatymai &gt; Kompiuteris ir pasirinkite Susieti. Laikykite įjungtą Bluetooth ir abu tame pačiame Wi-Fi tinkle arba sujunkite juos laidu.</translation>
         </message>
         <message>
             <source>Link with %1?</source>
@@ -14161,6 +14376,10 @@
         <message>
             <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>Tas tinklas ir jame pažymėtas kaip Namų, Nustatymai &gt; Privatumas ir sauga &gt; Užkarda.</translation>
+        </message>
+        <message>
+            <source>On your phone, open Settings &gt; Computer and choose Pair. On Android, open Wild OS Link and choose Link a PC. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
+            <translation>Telefone atidarykite Parametrai &gt; Kompiuteris ir pasirinkite Susieti. „Android“ telefone atidarykite Wild OS Link ir pasirinkite Susieti kompiuterį. Neišjunkite „Bluetooth“ ir abu įrenginius laikykite tame pačiame Wi-Fi tinkle arba sujunkite juos laidu.</translation>
         </message>
     </context>
     <context>
@@ -14616,10 +14835,6 @@
             <translation>Matykite čia telefono pranešimus, žinutes ir skambučius, bendrinkite iškarpinę ir failus, naudokite jį kaip prieigos tašką. Susiekite kitą Wild OS kompiuterį, kad kopijuotumėte viename ir įklijuotumėte kitame bei siųstumėte failus tarp jų. Tai veikia tiesiogiai tarp dviejų įrenginių, be jokios paskyros.</translation>
         </message>
         <message>
-            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
-            <translation>Susieti įrenginiai yra eksperimentinė funkcija. Telefonams reikia Wild OS Mobile, o kompiuteriai turi būti tinkle, pažymėtame kaip Namų.</translation>
-        </message>
-        <message>
             <source>Link a device</source>
             <translation>Susieti įrenginį</translation>
         </message>
@@ -14670,6 +14885,22 @@
         <message>
             <source>The two PCs forget each other, on both sides. You can link them again at any time.</source>
             <translation>Abu kompiuteriai pamiršta vienas kitą, abiejose pusėse. Susieti juos vėl galite bet kada.</translation>
+        </message>
+        <message>
+            <source>Linked devices is experimental. Phones need Wild OS Mobile, or the Wild OS Link app on Android. PCs need to be on a network marked Home.</source>
+            <translation>Funkcija „Susieti įrenginiai“ yra eksperimentinė. Telefonuose reikia Wild OS Mobile arba „Android“ skirtos programos Wild OS Link. Kompiuteriai turi būti tinkle, pažymėtame kaip Namų.</translation>
+        </message>
+        <message>
+            <source>Android</source>
+            <translation>Android</translation>
+        </message>
+        <message>
+            <source>See who is calling, answer or decline, and reply to texts. The call itself stays on the phone</source>
+            <translation>Matykite, kas skambina, atsiliepkite arba atmeskite ir atsakykite į žinutes. Pats pokalbis lieka telefone</translation>
+        </message>
+        <message>
+            <source>Copy here, paste on the phone. To send the phone's, tap Send clipboard there</source>
+            <translation>Kopijuokite čia, įklijuokite telefone. Norėdami siųsti telefono iškarpinę, jame bakstelėkite Siųsti iškarpinę</translation>
         </message>
     </context>
     <context>
@@ -26266,6 +26497,10 @@
         <message>
             <source>Border colour</source>
             <translation>Rėmelio spalva</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on wasn't there</source>
+            <translation>„Windows“ nepavyko paleisti, nes nebuvo disko, kuriame ji laikoma</translation>
         </message>
     </context>
     <context>

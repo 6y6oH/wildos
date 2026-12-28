@@ -191,6 +191,25 @@
             <source>Wild OS is in a virtual machine without it. Switch on nested virtualisation in the virtual machine's settings, then check again</source>
             <translation>Wild OS je u virtualnom računalu koje je nema. Uključite ugniježđenu virtualizaciju u postavkama virtualnog računala, a zatim ponovno provjerite</translation>
         </message>
+        <message>
+            <source>About %1 needed. Windows goes on %2</source>
+            <translation>Potrebno je oko %1. Mjesto za Windows: %2</translation>
+        </message>
+        <message>
+            <source>About %1 needed. The system drive is too full, so Windows goes on %2</source>
+            <translation>Potrebno je oko %1. Pogon sustava je prepun. Mjesto za Windows: %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveName</name>
+        <message>
+            <source>System drive</source>
+            <translation>Pogon sustava</translation>
+        </message>
+        <message>
+            <source>Home drive</source>
+            <translation>Pogon s osobnim mapama</translation>
+        </message>
     </context>
     <context>
         <name>KeyField</name>
@@ -604,6 +623,22 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>Automatski ne daje ništa sustavu Windows na ovom računalu. Umjesto toga odaberite „%1”.</translation>
         </message>
+        <message>
+            <source>Keep Windows on</source>
+            <translation>Gdje čuvati Windows</translation>
+        </message>
+        <message>
+            <source>The system drive has only %1 free. Windows needs about %2, and can't move later.</source>
+            <translation>Na pogonu sustava slobodno je samo %1. Windows treba oko %2 i ne može se kasnije premjestiti.</translation>
+        </message>
+        <message>
+            <source>Windows needs about %1, and can't move to another drive later.</source>
+            <translation>Windows treba oko %1 i ne može se kasnije premjestiti na drugi pogon.</translation>
+        </message>
+        <message>
+            <source>%1, %2 free</source>
+            <translation>%1, slobodno %2</translation>
+        </message>
     </context>
     <context>
         <name>PcCheck</name>
@@ -911,6 +946,10 @@
         <message>
             <source>%1 may still be able to go online. See Windows apps in Settings.</source>
             <translation>%1 možda i dalje može pristupiti internetu. Pogledajte Windows aplikacije u Postavkama.</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on isn't there. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>Windows se nije mogao pokrenuti jer nema pogona na kojem se nalazi. Provjerite je li pogon priključen i ponovno pokrenite računalo, a zatim pokušajte opet.</translation>
         </message>
     </context>
     <context>
@@ -1745,6 +1784,30 @@
         <message>
             <source>The PC stopped without warning while Windows was being installed, more than once, so setup is waiting for you. Try again, or start over.</source>
             <translation>Računalo se više puta zaustavilo bez upozorenja tijekom instalacije Windowsa, pa postavljanje čeka na vas. Pokušajte ponovno ili počnite ispočetka.</translation>
+        </message>
+        <message>
+            <source>Windows is kept on another drive in this PC, and Wild OS can't find it. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>Windows se nalazi na drugom pogonu u ovom računalu, a Wild OS ga ne može pronaći. Provjerite je li pogon priključen i ponovno pokrenite računalo, a zatim pokušajte opet.</translation>
+        </message>
+        <message>
+            <source>That drive can't be used for Windows mode any more. Choose another one.</source>
+            <translation>Taj se pogon više ne može koristiti za Windows način rada. Odaberite drugi.</translation>
+        </message>
+        <message>
+            <source>That drive has a folder called wildos-winmode that Windows mode didn't make. Rename the folder, or choose another drive.</source>
+            <translation>Na tom pogonu postoji mapa wildos-winmode koju nije stvorio Windows način rada. Preimenujte mapu ili odaberite drugi pogon.</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't make its folder on that drive. Choose another one.</source>
+            <translation>Windows način rada nije mogao stvoriti svoju mapu na tom pogonu. Odaberite drugi.</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the drive it's kept on, which has %2.</source>
+            <translation>Windows načinu rada potrebno je %1 slobodno na pogonu na kojem se nalazi, a on ima %2.</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the system drive too, which has %2.</source>
+            <translation>Windows načinu rada potrebno je %1 slobodno i na pogonu sustava, a on ima %2.</translation>
         </message>
     </context>
 </TS>

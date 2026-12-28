@@ -1303,6 +1303,38 @@
             <source>Right-click a game to play, hide or uninstall it</source>
             <translation>Щракнете с десния бутон върху игра, за да я пуснете, скриете или деинсталирате</translation>
         </message>
+        <message>
+            <source>A browser you can set up your way</source>
+            <translation>Браузър, който настройвате по свой вкус</translation>
+        </message>
+        <message>
+            <source>Vivaldi is a web browser built on the same engine as Chrome, with tabs that stack and tile, a built-in mail client and calendar, and almost everything in it can be moved or turned off. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Vivaldi е уеб браузър със същия енджин като Chrome. Разделите могат да се групират и да се подреждат един до друг, има вградена поща и календар, а почти всичко в него може да се премести или изключи. Може да импортира отметките и паролите ви от Edge или Chrome.</translation>
+        </message>
+        <message>
+            <source>A browser with a built-in VPN</source>
+            <translation>Браузър с вграден VPN</translation>
+        </message>
+        <message>
+            <source>Opera is a web browser built on the same engine as Chrome, with a free browser VPN, an ad blocker and messengers in its sidebar. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Opera е уеб браузър със същия енджин като Chrome, с безплатен VPN за браузъра, блокиране на реклами и месинджъри в страничната лента. Може да импортира отметките и паролите ви от Edge или Chrome.</translation>
+        </message>
+        <message>
+            <source>Google's web browser</source>
+            <translation>Уеб браузърът на Google</translation>
+        </message>
+        <message>
+            <source>Google Chrome is Google's web browser. Sign in with your Google account and your bookmarks, passwords and extensions come with you.</source>
+            <translation>Google Chrome е уеб браузърът на Google. Влезте с акаунта си в Google и ще имате своите отметки, пароли и разширения.</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>Камера</translation>
+        </message>
+        <message>
+            <source>Photos and videos.</source>
+            <translation>Снимки и видеоклипове.</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

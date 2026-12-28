@@ -10619,6 +10619,14 @@
             <source>Type Telugu in English letters as it sounds</source>
             <translation>Skriv telugu med latinske bokstaver slik det uttales</translation>
         </message>
+        <message>
+            <source>Bangla (Jatiya 2018)</source>
+            <translation>Bengali (Jatiya 2018)</translation>
+        </message>
+        <message>
+            <source>The national keyboard, BDS 1738:2018. Press G before a vowel sign for the full vowel: G then F for আ</source>
+            <translation>Det nasjonale tastaturet, BDS 1738:2018. Trykk på G før et vokaltegn for å få hele vokalen: G og deretter F for আ</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardAdvancedPage</name>
@@ -11297,6 +11305,14 @@
             <source>Battery</source>
             <translation>Batteri</translation>
         </message>
+        <message>
+            <source>Restart countdown</source>
+            <translation>Nedtelling til omstart</translation>
+        </message>
+        <message>
+            <source>Before an update restarts this PC, also over the screen saver</source>
+            <translation>Før en oppdatering starter denne PC-en på nytt, også over skjermspareren</translation>
+        </message>
     </context>
     <context>
         <name>LockScreenPage</name>
@@ -11650,6 +11666,169 @@
         <message>
             <source>Cancel</source>
             <translation>Avbryt</translation>
+        </message>
+    </context>
+    <context>
+        <name>MobileHotspotPage</name>
+        <message>
+            <source>2.4 GHz</source>
+            <translation>2,4 GHz</translation>
+        </message>
+        <message>
+            <source>5 GHz</source>
+            <translation>5 GHz</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Try again.</source>
+            <translation>Ingenting ble endret. Prøv igjen.</translation>
+        </message>
+        <message>
+            <source>That didn't work</source>
+            <translation>Det fungerte ikke</translation>
+        </message>
+        <message>
+            <source>The hotspot can't be turned on yet</source>
+            <translation>Wi-Fi-sonen kan ikke slås på ennå</translation>
+        </message>
+        <message>
+            <source>This PC can't make a hotspot</source>
+            <translation>Denne PC-en kan ikke opprette en Wi-Fi-sone</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Mobil Wi-Fi-sone</translation>
+        </message>
+        <message>
+            <source>%1. Sharing %2.</source>
+            <translation>%1. Deler %2.</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi with phones, tablets and other PCs.</source>
+            <translation>Del internettet på denne PC-en over Wi-Fi med telefoner, nettbrett og andre PC-er.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>På</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Av</translation>
+        </message>
+        <message>
+            <source>Joining the hotspot</source>
+            <translation>Koble til Wi-Fi-sonen</translation>
+        </message>
+        <message>
+            <source>Network name</source>
+            <translation>Nettverksnavn</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Passord</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Skjul</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Vis</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Endre</translation>
+        </message>
+        <message>
+            <source>QR code to join the hotspot</source>
+            <translation>QR-kode for å koble til Wi-Fi-sonen</translation>
+        </message>
+        <message>
+            <source>Point a phone's camera here to join</source>
+            <translation>Rett kameraet på en telefon hit for å koble til</translation>
+        </message>
+        <message>
+            <source>Options</source>
+            <translation>Alternativer</translation>
+        </message>
+        <message>
+            <source>Band</source>
+            <translation>Frekvensbånd</translation>
+        </message>
+        <message>
+            <source>The hotspot has to use the same band as the Wi-Fi network this PC is on.</source>
+            <translation>Wi-Fi-sonen må bruke samme frekvensbånd som Wi-Fi-nettverket denne PC-en er på.</translation>
+        </message>
+        <message>
+            <source>5 GHz is faster nearby. 2.4 GHz reaches further and works with every device.</source>
+            <translation>5 GHz er raskere på kort avstand. 2,4 GHz rekker lenger og fungerer med alle enheter.</translation>
+        </message>
+        <message>
+            <source>Any available</source>
+            <translation>Et hvilket som helst</translation>
+        </message>
+        <message>
+            <source>Turn off when no devices are connected</source>
+            <translation>Slå av når ingen enheter er tilkoblet</translation>
+        </message>
+        <message>
+            <source>Saves power. The hotspot never turns on by itself.</source>
+            <translation>Sparer strøm. Wi-Fi-sonen slår seg aldri på av seg selv.</translation>
+        </message>
+        <message>
+            <source>After 5 minutes</source>
+            <translation>Etter 5 minutter</translation>
+        </message>
+        <message>
+            <source>After 15 minutes</source>
+            <translation>Etter 15 minutter</translation>
+        </message>
+        <message>
+            <source>After 1 hour</source>
+            <translation>Etter 1 time</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>Aldri</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall keeps them out of this PC's shared files and everything else on it.</source>
+            <translation>Enheter som kobler til, bruker internettet på denne PC-en, også VPN når det er på. Brannmuren holder dem unna de delte filene og alt annet på PC-en.</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall is off, so they can also reach anything this PC shares.</source>
+            <translation>Enheter som kobler til, bruker internettet på denne PC-en, også VPN når det er på. Brannmuren er av, så de får også tilgang til alt denne PC-en deler.</translation>
+        </message>
+        <message>
+            <source>Disconnect from %1?</source>
+            <translation>Koble fra %1?</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can't stay on a network while it makes a hotspot. The PC leaves %1 while the hotspot is on and keeps using %2 for its internet. It joins %1 again when you turn the hotspot off.</source>
+            <translation>Wi-Fi-kortet i denne PC-en kan ikke være på et nettverk mens det oppretter en Wi-Fi-sone. PC-en forlater %1 mens Wi-Fi-sonen er på, og fortsetter å bruke %2 til internett. Den kobler til %1 igjen når du slår av Wi-Fi-sonen.</translation>
+        </message>
+        <message>
+            <source>Turn on hotspot</source>
+            <translation>Slå på Wi-Fi-sone</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Avbryt</translation>
+        </message>
+        <message>
+            <source>Hotspot name and password</source>
+            <translation>Navn og passord for Wi-Fi-sonen</translation>
+        </message>
+        <message>
+            <source>Devices that are connected now have to join again with the new details.</source>
+            <translation>Enheter som er tilkoblet nå, må koble til på nytt med de nye opplysningene.</translation>
+        </message>
+        <message>
+            <source>Anyone with the password can use this PC's internet.</source>
+            <translation>Alle som har passordet, kan bruke internettet på denne PC-en.</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Lagre</translation>
         </message>
     </context>
     <context>
@@ -12514,6 +12693,14 @@
             <source>Needs the password to be remembered</source>
             <translation>Passordet må huskes</translation>
         </message>
+        <message>
+            <source>Notice sign-in pages</source>
+            <translation>Oppdag påloggingssider</translation>
+        </message>
+        <message>
+            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
+            <translation>For Wi-Fi på hoteller og kafeer. Spør wildos.io hver gang du kobler til et Wi-Fi-nettverk, og sender ingenting om deg.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12620,6 +12807,22 @@
         <message>
             <source>Use this one first</source>
             <translation>Bruk denne først</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>Dette nettverket krever at du logger på.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Åpne påloggingssiden</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Mobil Wi-Fi-sone</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>Del internettet på denne PC-en over Wi-Fi</translation>
         </message>
     </context>
     <context>
@@ -12768,6 +12971,10 @@
             <source>The VPN was not changed</source>
             <translation>VPN-et ble ikke endret</translation>
         </message>
+        <message>
+            <source>The sign-in page choice was not changed</source>
+            <translation>Valget for påloggingssider ble ikke endret</translation>
+        </message>
     </context>
     <context>
         <name>NetworkSummary</name>
@@ -12802,6 +13009,10 @@
         <message>
             <source>Wired connection</source>
             <translation>Kablet tilkobling</translation>
+        </message>
+        <message>
+            <source>Sign-in needed</source>
+            <translation>Pålogging kreves</translation>
         </message>
     </context>
     <context>
@@ -14059,6 +14270,14 @@
             <source>Find out why the internet, sound or updates don't work</source>
             <translation>Finn ut hvorfor internett, lyd eller oppdateringer ikke virker</translation>
         </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Mobil Wi-Fi-sone</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>Del internettet på denne PC-en over Wi-Fi</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -14097,10 +14316,6 @@
         <message>
             <source>Connected</source>
             <translation>Tilkoblet</translation>
-        </message>
-        <message>
-            <source>On your phone, open Settings &gt; Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
-            <translation>Åpne Innstillinger &gt; Datamaskin på telefonen og velg Par. Ha Bluetooth på og begge på samme Wi-Fi, eller koble dem sammen med en kabel.</translation>
         </message>
         <message>
             <source>Link with %1?</source>
@@ -14153,6 +14368,10 @@
         <message>
             <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>Nettverket er merket som Hjem der også, i Innstillinger &gt; Personvern og sikkerhet &gt; Brannmur.</translation>
+        </message>
+        <message>
+            <source>On your phone, open Settings &gt; Computer and choose Pair. On Android, open Wild OS Link and choose Link a PC. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
+            <translation>Åpne Innstillinger &gt; Datamaskin på telefonen og velg Par. På Android åpner du Wild OS Link og velger Koble til en PC. Ha Bluetooth på og begge på samme Wi-Fi, eller koble dem sammen med en kabel.</translation>
         </message>
     </context>
     <context>
@@ -14608,10 +14827,6 @@
             <translation>Se varslene, meldingene og anropene fra telefonen her, del utklippstavlen og filer, og bruk den som Wi-Fi-sone. Koble sammen med en annen Wild OS-PC for å kopiere på den ene og lime inn på den andre, og sende filer mellom dem. Det går rett mellom de to, uten konto.</translation>
         </message>
         <message>
-            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
-            <translation>Koblede enheter er eksperimentelt. Telefoner trenger Wild OS Mobile, og PC-er må være på et nettverk merket som Hjem.</translation>
-        </message>
-        <message>
             <source>Link a device</source>
             <translation>Koble sammen en enhet</translation>
         </message>
@@ -14662,6 +14877,22 @@
         <message>
             <source>The two PCs forget each other, on both sides. You can link them again at any time.</source>
             <translation>De to PC-ene glemmer hverandre, på begge sider. Du kan koble dem sammen igjen når som helst.</translation>
+        </message>
+        <message>
+            <source>Linked devices is experimental. Phones need Wild OS Mobile, or the Wild OS Link app on Android. PCs need to be on a network marked Home.</source>
+            <translation>Koblede enheter er eksperimentelt. Telefoner trenger Wild OS Mobile, eller appen Wild OS Link på Android. PC-er må være på et nettverk merket som Hjem.</translation>
+        </message>
+        <message>
+            <source>Android</source>
+            <translation>Android</translation>
+        </message>
+        <message>
+            <source>See who is calling, answer or decline, and reply to texts. The call itself stays on the phone</source>
+            <translation>Se hvem som ringer, svar eller avvis, og svar på meldinger. Selve samtalen blir på telefonen</translation>
+        </message>
+        <message>
+            <source>Copy here, paste on the phone. To send the phone's, tap Send clipboard there</source>
+            <translation>Kopier her, lim inn på telefonen. Trykk på Send utklippstavlen på telefonen for å sende det som er kopiert der</translation>
         </message>
     </context>
     <context>
@@ -26248,6 +26479,10 @@
         <message>
             <source>Border colour</source>
             <translation>Rammefarge</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on wasn't there</source>
+            <translation>Windows kunne ikke starte fordi stasjonen det ligger på, ikke var der</translation>
         </message>
     </context>
     <context>

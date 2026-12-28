@@ -374,5 +374,9 @@
             <source>Hang up</source>
             <translation>전화 끊기</translation>
         </message>
+        <message>
+            <source>On the call, on %1</source>
+            <translation>%1에서 통화 중</translation>
+        </message>
     </context>
 </TS>

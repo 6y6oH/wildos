@@ -1127,6 +1127,10 @@
             <source>Finish an install that was cut off?</source>
             <translation>Dokončit přerušenou instalaci?</translation>
         </message>
+        <message>
+            <source>Change whether Wild OS looks for a sign-in page when it joins Wi-Fi?</source>
+            <translation>Změnit, jestli má Wild OS při připojení k Wi-Fi hledat přihlašovací stránku?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>
@@ -1433,6 +1437,25 @@
         <message>
             <source>Security options</source>
             <translation>Možnosti zabezpečení</translation>
+        </message>
+    </context>
+    <context>
+        <name>SignInNotice</name>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Otevřít přihlašovací stránku</translation>
+        </message>
+        <message>
+            <source>The internet won't work until you sign in on its page.</source>
+            <translation>Internet nebude fungovat, dokud se nepřihlásíte na stránce této sítě.</translation>
+        </message>
+        <message>
+            <source>The internet won't work on “%1” until you sign in on its page.</source>
+            <translation>Internet v síti „%1“ nebude fungovat, dokud se nepřihlásíte na její stránce.</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in</source>
+            <translation>Tato síť vyžaduje přihlášení</translation>
         </message>
     </context>
     <context>

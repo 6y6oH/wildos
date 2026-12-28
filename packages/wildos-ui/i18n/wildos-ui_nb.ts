@@ -146,6 +146,92 @@
         </message>
     </context>
     <context>
+        <name>MobileHotspot</name>
+        <message>
+            <source>This PC has no Wi-Fi card, so it can't make a hotspot.</source>
+            <translation>Denne PC-en har ikke noe Wi-Fi-kort, så den kan ikke opprette en Wi-Fi-sone.</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can join networks but can't make a hotspot.</source>
+            <translation>Wi-Fi-kortet i denne PC-en kan koble til nettverk, men ikke opprette en Wi-Fi-sone.</translation>
+        </message>
+        <message>
+            <source>Turn on Wi-Fi first. The hotspot uses it.</source>
+            <translation>Slå på Wi-Fi først. Wi-Fi-sonen bruker det.</translation>
+        </message>
+        <message>
+            <source>This PC isn't connected to anything yet, so there is no internet to share.</source>
+            <translation>Denne PC-en er ikke koblet til noe ennå, så det er ikke noe internett å dele.</translation>
+        </message>
+        <message>
+            <source>This Wi-Fi card can't share the Wi-Fi network it is connected to. Connect this PC with a network cable or a phone's USB cable, then turn the hotspot on.</source>
+            <translation>Dette Wi-Fi-kortet kan ikke dele Wi-Fi-nettverket det er koblet til. Koble til denne PC-en med en nettverkskabel eller USB-kabelen til en telefon, og slå deretter på Wi-Fi-sonen.</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>Slår på</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>Slår av</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>På</translation>
+        </message>
+        <message>
+            <source>On, no devices connected</source>
+            <translation>På, ingen enheter tilkoblet</translation>
+        </message>
+        <message>
+            <source>On, 1 device connected</source>
+            <translation>På, 1 enhet tilkoblet</translation>
+        </message>
+        <message numerus="yes">
+            <source>On, %n devices connected</source>
+            <translation>
+                <numerusform>På, %n enhet tilkoblet</numerusform>
+                <numerusform>På, %n enheter tilkoblet</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Off. It turned itself off because no devices were connected.</source>
+            <translation>Av. Wi-Fi-sonen slo seg av fordi ingen enheter var tilkoblet.</translation>
+        </message>
+        <message>
+            <source>The hotspot didn't start. Try again, or choose another band.</source>
+            <translation>Wi-Fi-sonen startet ikke. Prøv igjen, eller velg et annet frekvensbånd.</translation>
+        </message>
+        <message>
+            <source>Off. Wi-Fi was turned off, used for something else, or the PC went to sleep.</source>
+            <translation>Av. Wi-Fi ble slått av eller brukt til noe annet, eller PC-en gikk i hvilemodus.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Av</translation>
+        </message>
+        <message>
+            <source>Give the hotspot a name.</source>
+            <translation>Gi Wi-Fi-sonen et navn.</translation>
+        </message>
+        <message>
+            <source>That name is too long.</source>
+            <translation>Navnet er for langt.</translation>
+        </message>
+        <message>
+            <source>Use at least 8 characters.</source>
+            <translation>Bruk minst 8 tegn.</translation>
+        </message>
+        <message>
+            <source>Use 63 characters at most.</source>
+            <translation>Bruk maksimalt 63 tegn.</translation>
+        </message>
+        <message>
+            <source>Use letters without accents, digits and signs only.</source>
+            <translation>Bruk bare bokstaver uten aksenter (heller ikke æ, ø og å), sifre og tegn.</translation>
+        </message>
+    </context>
+    <context>
         <name>NetworkAddress</name>
         <message>
             <source>This network isn't giving your PC an address</source>
@@ -372,6 +458,17 @@
         <message>
             <source>Change</source>
             <translation>Endre</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestartCountdown</name>
+        <message>
+            <source>Restarting to finish updating</source>
+            <translation>Starter på nytt for å fullføre oppdateringen</translation>
+        </message>
+        <message>
+            <source>Restarting to finish updating in %1</source>
+            <translation>Starter på nytt om %1 for å fullføre oppdateringen</translation>
         </message>
     </context>
     <context>

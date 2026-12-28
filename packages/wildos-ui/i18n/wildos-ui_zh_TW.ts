@@ -146,6 +146,91 @@
         </message>
     </context>
     <context>
+        <name>MobileHotspot</name>
+        <message>
+            <source>This PC has no Wi-Fi card, so it can't make a hotspot.</source>
+            <translation>這台電腦沒有 Wi-Fi 網路卡，因此無法建立熱點。</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can join networks but can't make a hotspot.</source>
+            <translation>這台電腦的 Wi-Fi 網路卡可以加入網路，但無法建立熱點。</translation>
+        </message>
+        <message>
+            <source>Turn on Wi-Fi first. The hotspot uses it.</source>
+            <translation>請先開啟 Wi-Fi。熱點需要使用它。</translation>
+        </message>
+        <message>
+            <source>This PC isn't connected to anything yet, so there is no internet to share.</source>
+            <translation>這台電腦尚未連上任何網路，因此沒有可分享的網際網路連線。</translation>
+        </message>
+        <message>
+            <source>This Wi-Fi card can't share the Wi-Fi network it is connected to. Connect this PC with a network cable or a phone's USB cable, then turn the hotspot on.</source>
+            <translation>這張 Wi-Fi 網路卡無法分享它所連線的 Wi-Fi 網路。請用網路線或手機的 USB 傳輸線連接這台電腦，然後開啟熱點。</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>正在開啟</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>正在關閉</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>開啟</translation>
+        </message>
+        <message>
+            <source>On, no devices connected</source>
+            <translation>開啟，沒有裝置連線</translation>
+        </message>
+        <message>
+            <source>On, 1 device connected</source>
+            <translation>開啟，已連線 1 部裝置</translation>
+        </message>
+        <message numerus="yes">
+            <source>On, %n devices connected</source>
+            <translation>
+                <numerusform>開啟，已連線 %n 部裝置</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Off. It turned itself off because no devices were connected.</source>
+            <translation>關閉。由於沒有裝置連線，熱點已自動關閉。</translation>
+        </message>
+        <message>
+            <source>The hotspot didn't start. Try again, or choose another band.</source>
+            <translation>熱點未能啟動。請再試一次，或選擇其他頻帶。</translation>
+        </message>
+        <message>
+            <source>Off. Wi-Fi was turned off, used for something else, or the PC went to sleep.</source>
+            <translation>關閉。Wi-Fi 已關閉、被用於其他用途，或電腦進入了睡眠狀態。</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>關閉</translation>
+        </message>
+        <message>
+            <source>Give the hotspot a name.</source>
+            <translation>請為熱點命名。</translation>
+        </message>
+        <message>
+            <source>That name is too long.</source>
+            <translation>該名稱太長。</translation>
+        </message>
+        <message>
+            <source>Use at least 8 characters.</source>
+            <translation>請至少使用 8 個字元。</translation>
+        </message>
+        <message>
+            <source>Use 63 characters at most.</source>
+            <translation>最多使用 63 個字元。</translation>
+        </message>
+        <message>
+            <source>Use letters without accents, digits and signs only.</source>
+            <translation>只能使用不帶重音符號的字母、數字和符號。</translation>
+        </message>
+    </context>
+    <context>
         <name>NetworkAddress</name>
         <message>
             <source>This network isn't giving your PC an address</source>
@@ -370,6 +455,17 @@
         <message>
             <source>Change</source>
             <translation>變更</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestartCountdown</name>
+        <message>
+            <source>Restarting to finish updating</source>
+            <translation>正在重新啟動以完成更新</translation>
+        </message>
+        <message>
+            <source>Restarting to finish updating in %1</source>
+            <translation>將在 %1 後重新啟動以完成更新</translation>
         </message>
     </context>
     <context>

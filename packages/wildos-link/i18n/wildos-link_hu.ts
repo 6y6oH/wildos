@@ -374,5 +374,9 @@
             <source>Hang up</source>
             <translation>Hívás befejezése</translation>
         </message>
+        <message>
+            <source>On the call, on %1</source>
+            <translation>Hívásban, ezen az eszközön: %1</translation>
+        </message>
     </context>
 </TS>

@@ -191,6 +191,25 @@
             <source>Wild OS is in a virtual machine without it. Switch on nested virtualisation in the virtual machine's settings, then check again</source>
             <translation>Wild OS veikia virtualiojoje mašinoje, kurioje jos nėra. Virtualiosios mašinos nustatymuose įjunkite įdėtąją virtualizaciją ir patikrinkite dar kartą</translation>
         </message>
+        <message>
+            <source>About %1 needed. Windows goes on %2</source>
+            <translation>Reikia apie %1. „Windows“ vieta: %2</translation>
+        </message>
+        <message>
+            <source>About %1 needed. The system drive is too full, so Windows goes on %2</source>
+            <translation>Reikia apie %1. Sistemos diske per mažai vietos, todėl „Windows“ bus čia: %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveName</name>
+        <message>
+            <source>System drive</source>
+            <translation>Sistemos diskas</translation>
+        </message>
+        <message>
+            <source>Home drive</source>
+            <translation>Asmeninių aplankų diskas</translation>
+        </message>
     </context>
     <context>
         <name>KeyField</name>
@@ -604,6 +623,22 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>Automatinis šiame kompiuteryje Windows nieko neskiria. Vietoj to pasirinkite „%1“.</translation>
         </message>
+        <message>
+            <source>Keep Windows on</source>
+            <translation>Kur laikyti „Windows“</translation>
+        </message>
+        <message>
+            <source>The system drive has only %1 free. Windows needs about %2, and can't move later.</source>
+            <translation>Sistemos diske laisva tik %1. „Windows“ reikia apie %2, o vėliau jos perkelti negalima.</translation>
+        </message>
+        <message>
+            <source>Windows needs about %1, and can't move to another drive later.</source>
+            <translation>„Windows“ reikia apie %1, o vėliau jos perkelti į kitą diską negalima.</translation>
+        </message>
+        <message>
+            <source>%1, %2 free</source>
+            <translation>%1, laisva %2</translation>
+        </message>
     </context>
     <context>
         <name>PcCheck</name>
@@ -911,6 +946,10 @@
         <message>
             <source>%1 may still be able to go online. See Windows apps in Settings.</source>
             <translation>%1 galbūt vis dar gali prisijungti prie interneto. Žr. „Windows“ programas nustatymuose.</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on isn't there. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>Nepavyko paleisti „Windows“, nes nėra disko, kuriame ji laikoma. Patikrinkite, ar diskas prijungtas, paleiskite kompiuterį iš naujo, tada bandykite dar kartą.</translation>
         </message>
     </context>
     <context>
@@ -1745,6 +1784,30 @@
         <message>
             <source>The PC stopped without warning while Windows was being installed, more than once, so setup is waiting for you. Try again, or start over.</source>
             <translation>Diegiant „Windows“ kompiuteris ne kartą netikėtai išsijungė, todėl sąranka laukia jūsų. Bandykite dar kartą arba pradėkite iš pradžių.</translation>
+        </message>
+        <message>
+            <source>Windows is kept on another drive in this PC, and Wild OS can't find it. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>„Windows“ laikoma kitame šio kompiuterio diske, bet Wild OS jo neranda. Patikrinkite, ar diskas prijungtas, paleiskite kompiuterį iš naujo, tada bandykite dar kartą.</translation>
+        </message>
+        <message>
+            <source>That drive can't be used for Windows mode any more. Choose another one.</source>
+            <translation>Šio disko nebegalima naudoti „Windows“ režimui. Pasirinkite kitą.</translation>
+        </message>
+        <message>
+            <source>That drive has a folder called wildos-winmode that Windows mode didn't make. Rename the folder, or choose another drive.</source>
+            <translation>Šiame diske yra aplankas wildos-winmode, kurį sukūrė ne „Windows“ režimas. Pervardykite aplanką arba pasirinkite kitą diską.</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't make its folder on that drive. Choose another one.</source>
+            <translation>„Windows“ režimui nepavyko sukurti savo aplanko šiame diske. Pasirinkite kitą.</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the drive it's kept on, which has %2.</source>
+            <translation>„Windows“ režimui reikia %1 laisvos vietos diske, kuriame jis laikomas, o ten yra %2.</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the system drive too, which has %2.</source>
+            <translation>„Windows“ režimui reikia %1 laisvos vietos ir sistemos diske, o ten yra %2.</translation>
         </message>
     </context>
 </TS>

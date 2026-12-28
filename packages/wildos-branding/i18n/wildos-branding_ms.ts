@@ -1293,6 +1293,14 @@
             <source>Dark mode</source>
             <translation>Mod gelap</translation>
         </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Titik panas mudah alih</translation>
+        </message>
+        <message>
+            <source>Hotspot settings</source>
+            <translation>Tetapan titik panas</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>

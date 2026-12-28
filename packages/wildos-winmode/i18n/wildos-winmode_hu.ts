@@ -191,6 +191,25 @@
             <source>Wild OS is in a virtual machine without it. Switch on nested virtualisation in the virtual machine's settings, then check again</source>
             <translation>A Wild OS olyan virtuális gépben fut, amelyben ez nincs meg. Kapcsolja be a beágyazott virtualizálást a virtuális gép beállításaiban, majd ellenőrizze újra</translation>
         </message>
+        <message>
+            <source>About %1 needed. Windows goes on %2</source>
+            <translation>Körülbelül %1 kell. A Windows helye: %2</translation>
+        </message>
+        <message>
+            <source>About %1 needed. The system drive is too full, so Windows goes on %2</source>
+            <translation>Körülbelül %1 kell. A rendszermeghajtó túlságosan tele van, ezért a Windows ide kerül: %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveName</name>
+        <message>
+            <source>System drive</source>
+            <translation>Rendszermeghajtó</translation>
+        </message>
+        <message>
+            <source>Home drive</source>
+            <translation>Személyes mappák meghajtója</translation>
+        </message>
     </context>
     <context>
         <name>KeyField</name>
@@ -604,6 +623,22 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>Az Automatikus ezen a gépen semmit sem ad a Windowsnak. Válassza helyette ezt: „%1”.</translation>
         </message>
+        <message>
+            <source>Keep Windows on</source>
+            <translation>A Windows helye</translation>
+        </message>
+        <message>
+            <source>The system drive has only %1 free. Windows needs about %2, and can't move later.</source>
+            <translation>A rendszermeghajtón csak %1 szabad. A Windowsnak körülbelül %2 kell, és később nem helyezhető át.</translation>
+        </message>
+        <message>
+            <source>Windows needs about %1, and can't move to another drive later.</source>
+            <translation>A Windowsnak körülbelül %1 kell, és később nem helyezhető át másik meghajtóra.</translation>
+        </message>
+        <message>
+            <source>%1, %2 free</source>
+            <translation>%1, %2 szabad</translation>
+        </message>
     </context>
     <context>
         <name>PcCheck</name>
@@ -911,6 +946,10 @@
         <message>
             <source>%1 may still be able to go online. See Windows apps in Settings.</source>
             <translation>Előfordulhat, hogy a(z) %1 továbbra is csatlakozhat az internethez. Lásd a Windows-alkalmazások részt a Beállításokban.</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on isn't there. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>A Windows nem tudott elindulni, mert hiányzik a meghajtó, amelyen található. Ellenőrizze, hogy a meghajtó csatlakoztatva van-e, indítsa újra a számítógépet, majd próbálja újra.</translation>
         </message>
     </context>
     <context>
@@ -1745,6 +1784,30 @@
         <message>
             <source>The PC stopped without warning while Windows was being installed, more than once, so setup is waiting for you. Try again, or start over.</source>
             <translation>A számítógép a Windows telepítése közben többször is figyelmeztetés nélkül leállt, ezért a beállítás Önre vár. Próbálja újra, vagy kezdje elölről.</translation>
+        </message>
+        <message>
+            <source>Windows is kept on another drive in this PC, and Wild OS can't find it. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>A Windows a számítógép egy másik meghajtóján található, és a Wild OS nem találja azt. Ellenőrizze, hogy a meghajtó csatlakoztatva van-e, indítsa újra a számítógépet, majd próbálja újra.</translation>
+        </message>
+        <message>
+            <source>That drive can't be used for Windows mode any more. Choose another one.</source>
+            <translation>Ez a meghajtó már nem használható a Windows-módhoz. Válasszon másikat.</translation>
+        </message>
+        <message>
+            <source>That drive has a folder called wildos-winmode that Windows mode didn't make. Rename the folder, or choose another drive.</source>
+            <translation>Ezen a meghajtón van egy wildos-winmode nevű mappa, amelyet nem a Windows-mód hozott létre. Nevezze át a mappát, vagy válasszon másik meghajtót.</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't make its folder on that drive. Choose another one.</source>
+            <translation>A Windows-mód nem tudta létrehozni a mappáját ezen a meghajtón. Válasszon másikat.</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the drive it's kept on, which has %2.</source>
+            <translation>A Windows-módhoz %1 szabad hely kell azon a meghajtón, amelyen található, de ott csak %2 van.</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the system drive too, which has %2.</source>
+            <translation>A Windows-módhoz a rendszermeghajtón is %1 szabad hely kell, de ott csak %2 van.</translation>
         </message>
     </context>
 </TS>

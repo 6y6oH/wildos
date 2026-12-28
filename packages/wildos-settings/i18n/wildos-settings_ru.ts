@@ -10627,6 +10627,14 @@
             <source>Type Telugu in English letters as it sounds</source>
             <translation>Вводите телугу английскими буквами так, как он звучит</translation>
         </message>
+        <message>
+            <source>Bangla (Jatiya 2018)</source>
+            <translation>Бенгальский (Jatiya 2018)</translation>
+        </message>
+        <message>
+            <source>The national keyboard, BDS 1738:2018. Press G before a vowel sign for the full vowel: G then F for আ</source>
+            <translation>Национальная раскладка, BDS 1738:2018. Чтобы ввести самостоятельную гласную, нажмите G перед знаком гласной: G, затем F для আ</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardAdvancedPage</name>
@@ -11305,6 +11313,14 @@
             <source>Battery</source>
             <translation>Батарея</translation>
         </message>
+        <message>
+            <source>Restart countdown</source>
+            <translation>Обратный отсчёт до перезагрузки</translation>
+        </message>
+        <message>
+            <source>Before an update restarts this PC, also over the screen saver</source>
+            <translation>Перед перезагрузкой этого компьютера для обновления, в том числе поверх заставки</translation>
+        </message>
     </context>
     <context>
         <name>LockScreenPage</name>
@@ -11658,6 +11674,169 @@
         <message>
             <source>Cancel</source>
             <translation>Отмена</translation>
+        </message>
+    </context>
+    <context>
+        <name>MobileHotspotPage</name>
+        <message>
+            <source>2.4 GHz</source>
+            <translation>2,4 ГГц</translation>
+        </message>
+        <message>
+            <source>5 GHz</source>
+            <translation>5 ГГц</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Try again.</source>
+            <translation>Ничего не изменено. Повторите попытку.</translation>
+        </message>
+        <message>
+            <source>That didn't work</source>
+            <translation>Не получилось</translation>
+        </message>
+        <message>
+            <source>The hotspot can't be turned on yet</source>
+            <translation>Точку доступа пока нельзя включить</translation>
+        </message>
+        <message>
+            <source>This PC can't make a hotspot</source>
+            <translation>Этот компьютер не может создать точку доступа</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Мобильная точка доступа</translation>
+        </message>
+        <message>
+            <source>%1. Sharing %2.</source>
+            <translation>%1. Источник интернета: %2.</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi with phones, tablets and other PCs.</source>
+            <translation>Раздавайте интернет этого компьютера по Wi-Fi на телефоны, планшеты и другие компьютеры.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Вкл.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Выкл.</translation>
+        </message>
+        <message>
+            <source>Joining the hotspot</source>
+            <translation>Подключение к точке доступа</translation>
+        </message>
+        <message>
+            <source>Network name</source>
+            <translation>Имя сети</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Пароль</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Скрыть</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Показать</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Изменить</translation>
+        </message>
+        <message>
+            <source>QR code to join the hotspot</source>
+            <translation>QR-код для подключения к точке доступа</translation>
+        </message>
+        <message>
+            <source>Point a phone's camera here to join</source>
+            <translation>Чтобы подключиться, наведите сюда камеру телефона</translation>
+        </message>
+        <message>
+            <source>Options</source>
+            <translation>Параметры</translation>
+        </message>
+        <message>
+            <source>Band</source>
+            <translation>Диапазон</translation>
+        </message>
+        <message>
+            <source>The hotspot has to use the same band as the Wi-Fi network this PC is on.</source>
+            <translation>Точка доступа должна работать в том же диапазоне, что и сеть Wi-Fi, к которой подключён этот компьютер.</translation>
+        </message>
+        <message>
+            <source>5 GHz is faster nearby. 2.4 GHz reaches further and works with every device.</source>
+            <translation>5 ГГц быстрее на близком расстоянии. 2,4 ГГц действует дальше и подходит для любых устройств.</translation>
+        </message>
+        <message>
+            <source>Any available</source>
+            <translation>Любой доступный</translation>
+        </message>
+        <message>
+            <source>Turn off when no devices are connected</source>
+            <translation>Выключать, когда нет подключённых устройств</translation>
+        </message>
+        <message>
+            <source>Saves power. The hotspot never turns on by itself.</source>
+            <translation>Экономит энергию. Точка доступа никогда не включается сама.</translation>
+        </message>
+        <message>
+            <source>After 5 minutes</source>
+            <translation>Через 5 минут</translation>
+        </message>
+        <message>
+            <source>After 15 minutes</source>
+            <translation>Через 15 минут</translation>
+        </message>
+        <message>
+            <source>After 1 hour</source>
+            <translation>Через 1 час</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>Никогда</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall keeps them out of this PC's shared files and everything else on it.</source>
+            <translation>Подключённые устройства используют интернет этого компьютера, в том числе его VPN, если он включён. Брандмауэр не пускает их к общим файлам и ко всему остальному на этом компьютере.</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall is off, so they can also reach anything this PC shares.</source>
+            <translation>Подключённые устройства используют интернет этого компьютера, в том числе его VPN, если он включён. Брандмауэр отключён, поэтому им доступно и всё, к чему этот компьютер открыл общий доступ.</translation>
+        </message>
+        <message>
+            <source>Disconnect from %1?</source>
+            <translation>Отключиться от %1?</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can't stay on a network while it makes a hotspot. The PC leaves %1 while the hotspot is on and keeps using %2 for its internet. It joins %1 again when you turn the hotspot off.</source>
+            <translation>Карта Wi-Fi этого компьютера не может оставаться в сети, пока раздаёт интернет. Пока точка доступа включена, компьютер отключится от %1 и будет получать интернет через %2. Когда вы выключите точку доступа, он снова подключится к %1.</translation>
+        </message>
+        <message>
+            <source>Turn on hotspot</source>
+            <translation>Включить точку доступа</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Отмена</translation>
+        </message>
+        <message>
+            <source>Hotspot name and password</source>
+            <translation>Имя и пароль точки доступа</translation>
+        </message>
+        <message>
+            <source>Devices that are connected now have to join again with the new details.</source>
+            <translation>Подключённые сейчас устройства нужно будет подключить заново с новыми данными.</translation>
+        </message>
+        <message>
+            <source>Anyone with the password can use this PC's internet.</source>
+            <translation>Любой, кто знает пароль, может пользоваться интернетом этого компьютера.</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Сохранить</translation>
         </message>
     </context>
     <context>
@@ -12522,6 +12701,14 @@
             <source>Needs the password to be remembered</source>
             <translation>Нужно запомнить пароль</translation>
         </message>
+        <message>
+            <source>Notice sign-in pages</source>
+            <translation>Обнаруживать страницы входа</translation>
+        </message>
+        <message>
+            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
+            <translation>Для Wi-Fi в отелях и кафе. При каждом подключении к сети Wi-Fi отправляет запрос на wildos.io и ничего не сообщает о вас.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12628,6 +12815,22 @@
         <message>
             <source>Use this one first</source>
             <translation>Использовать первым</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>Для этой сети нужно выполнить вход.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Открыть страницу входа</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Мобильная точка доступа</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>Раздавать интернет этого компьютера по Wi-Fi</translation>
         </message>
     </context>
     <context>
@@ -12776,6 +12979,10 @@
             <source>The VPN was not changed</source>
             <translation>VPN не изменён</translation>
         </message>
+        <message>
+            <source>The sign-in page choice was not changed</source>
+            <translation>Параметр страниц входа не изменён</translation>
+        </message>
     </context>
     <context>
         <name>NetworkSummary</name>
@@ -12810,6 +13017,10 @@
         <message>
             <source>Wired connection</source>
             <translation>Проводное подключение</translation>
+        </message>
+        <message>
+            <source>Sign-in needed</source>
+            <translation>Требуется вход</translation>
         </message>
     </context>
     <context>
@@ -14067,6 +14278,14 @@
             <source>Find out why the internet, sound or updates don't work</source>
             <translation>Узнайте, почему не работает интернет, звук или обновления</translation>
         </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Мобильная точка доступа</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>Раздавать интернет этого компьютера по Wi-Fi</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -14105,10 +14324,6 @@
         <message>
             <source>Connected</source>
             <translation>Подключено</translation>
-        </message>
-        <message>
-            <source>On your phone, open Settings &gt; Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
-            <translation>На телефоне откройте «Настройки &gt; Компьютер» и выберите «Связать». Не выключайте Bluetooth и держите оба устройства в одной сети Wi-Fi или соедините их кабелем.</translation>
         </message>
         <message>
             <source>Link with %1?</source>
@@ -14161,6 +14376,10 @@
         <message>
             <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>Эта сеть и на нём отмечена как домашняя в разделе «Параметры &gt; Конфиденциальность и защита &gt; Брандмауэр».</translation>
+        </message>
+        <message>
+            <source>On your phone, open Settings &gt; Computer and choose Pair. On Android, open Wild OS Link and choose Link a PC. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
+            <translation>На телефоне откройте «Параметры &gt; Компьютер» и выберите «Выполнить сопряжение». На Android откройте Wild OS Link и выберите «Связать компьютер». Не выключайте Bluetooth и подключите оба устройства к одной сети Wi-Fi или соедините их кабелем.</translation>
         </message>
     </context>
     <context>
@@ -14616,10 +14835,6 @@
             <translation>Просматривайте здесь уведомления, сообщения и звонки телефона, используйте общий буфер обмена и файлы, а телефон как точку доступа. Свяжите другой компьютер с Wild OS, чтобы копировать на одном и вставлять на другом и отправлять файлы между ними. Всё работает напрямую между двумя устройствами, без учётной записи.</translation>
         </message>
         <message>
-            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
-            <translation>Связанные устройства экспериментальная функция. Телефонам нужна Wild OS Mobile, а компьютеры должны быть в сети, отмеченной как домашняя.</translation>
-        </message>
-        <message>
             <source>Link a device</source>
             <translation>Связать устройство</translation>
         </message>
@@ -14670,6 +14885,22 @@
         <message>
             <source>The two PCs forget each other, on both sides. You can link them again at any time.</source>
             <translation>Два компьютера забудут друг друга с обеих сторон. Связать их снова можно в любое время.</translation>
+        </message>
+        <message>
+            <source>Linked devices is experimental. Phones need Wild OS Mobile, or the Wild OS Link app on Android. PCs need to be on a network marked Home.</source>
+            <translation>Связанные устройства пока работают в экспериментальном режиме. На телефоне нужна Wild OS Mobile или приложение Wild OS Link для Android. Компьютеры должны быть в сети, отмеченной как домашняя.</translation>
+        </message>
+        <message>
+            <source>Android</source>
+            <translation>Android</translation>
+        </message>
+        <message>
+            <source>See who is calling, answer or decline, and reply to texts. The call itself stays on the phone</source>
+            <translation>Смотрите, кто звонит, принимайте и отклоняйте вызовы, отвечайте на сообщения. Сам разговор идёт на телефоне</translation>
+        </message>
+        <message>
+            <source>Copy here, paste on the phone. To send the phone's, tap Send clipboard there</source>
+            <translation>Скопируйте здесь и вставьте на телефоне. Чтобы отправить буфер обмена телефона, нажмите на нём «Отправить буфер обмена»</translation>
         </message>
     </context>
     <context>
@@ -26266,6 +26497,10 @@
         <message>
             <source>Border colour</source>
             <translation>Цвет рамки</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on wasn't there</source>
+            <translation>Windows не удалось запустить, так как диск, на котором она хранится, отсутствовал</translation>
         </message>
     </context>
     <context>

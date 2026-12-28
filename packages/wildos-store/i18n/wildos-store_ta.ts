@@ -1303,6 +1303,38 @@
             <source>Right-click a game to play, hide or uninstall it</source>
             <translation>விளையாட, மறைக்க அல்லது நிறுவல் நீக்க விளையாட்டின் மீது வலது கிளிக் செய்யவும்</translation>
         </message>
+        <message>
+            <source>A browser you can set up your way</source>
+            <translation>உங்கள் விருப்பப்படி அமைக்கக்கூடிய உலாவி</translation>
+        </message>
+        <message>
+            <source>Vivaldi is a web browser built on the same engine as Chrome, with tabs that stack and tile, a built-in mail client and calendar, and almost everything in it can be moved or turned off. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Vivaldi என்பது Chrome இன் அதே இன்ஜினில் உருவாக்கப்பட்ட இணைய உலாவி. இதில் தாவல்களை அடுக்கியும் அருகருகேயும் வைக்கலாம், மின்னஞ்சலும் நாட்காட்டியும் உள்ளமைந்துள்ளன, கிட்டத்தட்ட அனைத்தையும் நகர்த்தலாம் அல்லது முடக்கலாம். Edge அல்லது Chrome இலிருந்து உங்கள் புத்தகக்குறிகளையும் கடவுச்சொற்களையும் இறக்குமதி செய்யும்.</translation>
+        </message>
+        <message>
+            <source>A browser with a built-in VPN</source>
+            <translation>உள்ளமைந்த VPN கொண்ட உலாவி</translation>
+        </message>
+        <message>
+            <source>Opera is a web browser built on the same engine as Chrome, with a free browser VPN, an ad blocker and messengers in its sidebar. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Opera என்பது Chrome இன் அதே இன்ஜினில் உருவாக்கப்பட்ட இணைய உலாவி. இதில் இலவச உலாவி VPN, விளம்பரத் தடுப்பான், பக்கப்பட்டியில் மெசஞ்சர்கள் ஆகியவை உள்ளன. Edge அல்லது Chrome இலிருந்து உங்கள் புத்தகக்குறிகளையும் கடவுச்சொற்களையும் இறக்குமதி செய்யும்.</translation>
+        </message>
+        <message>
+            <source>Google's web browser</source>
+            <translation>Google இன் இணைய உலாவி</translation>
+        </message>
+        <message>
+            <source>Google Chrome is Google's web browser. Sign in with your Google account and your bookmarks, passwords and extensions come with you.</source>
+            <translation>Google Chrome என்பது Google இன் இணைய உலாவி. உங்கள் Google கணக்கில் உள்நுழைந்தால், உங்கள் புத்தகக்குறிகள், கடவுச்சொற்கள், நீட்டிப்புகள் உங்களுடன் வரும்.</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>கேமரா</translation>
+        </message>
+        <message>
+            <source>Photos and videos.</source>
+            <translation>புகைப்படங்களும் வீடியோக்களும்.</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

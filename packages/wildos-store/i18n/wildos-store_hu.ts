@@ -1303,6 +1303,38 @@
             <source>Right-click a game to play, hide or uninstall it</source>
             <translation>Jobb gombbal a játékra kattintva elindítható, elrejthető vagy eltávolítható</translation>
         </message>
+        <message>
+            <source>A browser you can set up your way</source>
+            <translation>Böngésző, amelyet a saját ízlésére szabhat</translation>
+        </message>
+        <message>
+            <source>Vivaldi is a web browser built on the same engine as Chrome, with tabs that stack and tile, a built-in mail client and calendar, and almost everything in it can be moved or turned off. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>A Vivaldi webböngésző ugyanarra a motorra épül, mint a Chrome. A lapok csoportosíthatók és egymás mellé rendezhetők, van beépített levelezője és naptára, és szinte minden áthelyezhető vagy kikapcsolható benne. Importálni tudja a könyvjelzőit és jelszavait az Edge-ből vagy a Chrome-ból.</translation>
+        </message>
+        <message>
+            <source>A browser with a built-in VPN</source>
+            <translation>Böngésző beépített VPN-nel</translation>
+        </message>
+        <message>
+            <source>Opera is a web browser built on the same engine as Chrome, with a free browser VPN, an ad blocker and messengers in its sidebar. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Az Opera webböngésző ugyanarra a motorra épül, mint a Chrome, ingyenes böngésző-VPN-nel, hirdetésblokkolóval és az oldalsávon üzenetküldőkkel. Importálni tudja a könyvjelzőit és jelszavait az Edge-ből vagy a Chrome-ból.</translation>
+        </message>
+        <message>
+            <source>Google's web browser</source>
+            <translation>A Google webböngészője</translation>
+        </message>
+        <message>
+            <source>Google Chrome is Google's web browser. Sign in with your Google account and your bookmarks, passwords and extensions come with you.</source>
+            <translation>A Google Chrome a Google webböngészője. Jelentkezzen be a Google-fiókjával, és könyvjelzői, jelszavai és bővítményei Önnel tartanak.</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>Kamera</translation>
+        </message>
+        <message>
+            <source>Photos and videos.</source>
+            <translation>Fényképek és videók.</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

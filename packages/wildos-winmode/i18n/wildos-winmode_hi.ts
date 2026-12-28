@@ -191,6 +191,25 @@
             <source>Wild OS is in a virtual machine without it. Switch on nested virtualisation in the virtual machine's settings, then check again</source>
             <translation>Wild OS ऐसी वर्चुअल मशीन में है जिसमें यह नहीं है। वर्चुअल मशीन की सेटिंग में नेस्टेड वर्चुअलाइज़ेशन चालू करें, फिर दोबारा जाँचें</translation>
         </message>
+        <message>
+            <source>About %1 needed. Windows goes on %2</source>
+            <translation>लगभग %1 चाहिए। Windows यहाँ रखा जाएगा: %2</translation>
+        </message>
+        <message>
+            <source>About %1 needed. The system drive is too full, so Windows goes on %2</source>
+            <translation>लगभग %1 चाहिए। सिस्टम ड्राइव बहुत भरी हुई है, इसलिए Windows यहाँ रखा जाएगा: %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveName</name>
+        <message>
+            <source>System drive</source>
+            <translation>सिस्टम ड्राइव</translation>
+        </message>
+        <message>
+            <source>Home drive</source>
+            <translation>होम ड्राइव</translation>
+        </message>
     </context>
     <context>
         <name>KeyField</name>
@@ -604,6 +623,22 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>स्वचालित इस पीसी पर Windows को कुछ नहीं देता। इसके बजाय "%1" चुनें।</translation>
         </message>
+        <message>
+            <source>Keep Windows on</source>
+            <translation>Windows यहाँ रखें</translation>
+        </message>
+        <message>
+            <source>The system drive has only %1 free. Windows needs about %2, and can't move later.</source>
+            <translation>सिस्टम ड्राइव पर केवल %1 खाली है। Windows को लगभग %2 चाहिए, और इसे बाद में दूसरी जगह नहीं ले जाया जा सकता।</translation>
+        </message>
+        <message>
+            <source>Windows needs about %1, and can't move to another drive later.</source>
+            <translation>Windows को लगभग %1 चाहिए, और इसे बाद में दूसरी ड्राइव पर नहीं ले जाया जा सकता।</translation>
+        </message>
+        <message>
+            <source>%1, %2 free</source>
+            <translation>%1, %2 खाली</translation>
+        </message>
     </context>
     <context>
         <name>PcCheck</name>
@@ -911,6 +946,10 @@
         <message>
             <source>%1 may still be able to go online. See Windows apps in Settings.</source>
             <translation>हो सकता है कि %1 अब भी ऑनलाइन जा सके। सेटिंग में Windows ऐप्स देखें।</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on isn't there. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>Windows शुरू नहीं हो सका क्योंकि जिस ड्राइव पर वह रखा है, वह मौजूद नहीं है। देखें कि ड्राइव कनेक्ट है और PC को पुनः आरंभ करें, फिर दोबारा कोशिश करें।</translation>
         </message>
     </context>
     <context>
@@ -1745,6 +1784,30 @@
         <message>
             <source>The PC stopped without warning while Windows was being installed, more than once, so setup is waiting for you. Try again, or start over.</source>
             <translation>Windows इंस्टॉल होते समय PC एक से ज़्यादा बार बिना चेतावनी के बंद हो गया, इसलिए सेटअप आपका इंतज़ार कर रहा है। फिर से कोशिश करें, या नए सिरे से शुरू करें।</translation>
+        </message>
+        <message>
+            <source>Windows is kept on another drive in this PC, and Wild OS can't find it. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>Windows इस PC की किसी दूसरी ड्राइव पर रखा है, और Wild OS को वह नहीं मिल रही है। देखें कि ड्राइव कनेक्ट है और PC को पुनः आरंभ करें, फिर दोबारा कोशिश करें।</translation>
+        </message>
+        <message>
+            <source>That drive can't be used for Windows mode any more. Choose another one.</source>
+            <translation>उस ड्राइव का उपयोग अब Windows मोड के लिए नहीं किया जा सकता। कोई दूसरी चुनें।</translation>
+        </message>
+        <message>
+            <source>That drive has a folder called wildos-winmode that Windows mode didn't make. Rename the folder, or choose another drive.</source>
+            <translation>उस ड्राइव पर wildos-winmode नाम का एक फ़ोल्डर है जिसे Windows मोड ने नहीं बनाया। फ़ोल्डर का नाम बदलें, या दूसरी ड्राइव चुनें।</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't make its folder on that drive. Choose another one.</source>
+            <translation>Windows मोड उस ड्राइव पर अपना फ़ोल्डर नहीं बना सका। कोई दूसरी चुनें।</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the drive it's kept on, which has %2.</source>
+            <translation>Windows मोड जिस ड्राइव पर रखा है, उस पर %1 खाली चाहिए, जबकि %2 है।</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the system drive too, which has %2.</source>
+            <translation>Windows मोड को सिस्टम ड्राइव पर भी %1 खाली चाहिए, जबकि %2 है।</translation>
         </message>
     </context>
 </TS>

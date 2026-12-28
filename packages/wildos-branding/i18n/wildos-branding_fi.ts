@@ -1293,6 +1293,14 @@
             <source>Dark mode</source>
             <translation>Tumma tila</translation>
         </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Mobiiliyhteyspiste</translation>
+        </message>
+        <message>
+            <source>Hotspot settings</source>
+            <translation>Yhteyspisteen asetukset</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>

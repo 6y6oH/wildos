@@ -115,6 +115,10 @@
             <source>Telugu (phonetic)</source>
             <translation>Tiếng Telugu (ngữ âm)</translation>
         </message>
+        <message>
+            <source>Bangla (Jatiya 2018)</source>
+            <translation>Tiếng Bengal (Jatiya 2018)</translation>
+        </message>
     </context>
     <context>
         <name>Panel</name>

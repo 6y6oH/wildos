@@ -374,5 +374,9 @@
             <source>Hang up</source>
             <translation>Închidere apel</translation>
         </message>
+        <message>
+            <source>On the call, on %1</source>
+            <translation>În apel, pe %1</translation>
+        </message>
     </context>
 </TS>

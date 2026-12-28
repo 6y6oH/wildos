@@ -10619,6 +10619,14 @@
             <source>Type Telugu in English letters as it sounds</source>
             <translation>Typ Telugu in Latijnse letters zoals het klinkt</translation>
         </message>
+        <message>
+            <source>Bangla (Jatiya 2018)</source>
+            <translation>Bengaals (Jatiya 2018)</translation>
+        </message>
+        <message>
+            <source>The national keyboard, BDS 1738:2018. Press G before a vowel sign for the full vowel: G then F for আ</source>
+            <translation>De nationale toetsenbordindeling, BDS 1738:2018. Druk op G vóór een klinkerteken voor de volledige klinker: G en dan F voor আ</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardAdvancedPage</name>
@@ -11297,6 +11305,14 @@
             <source>Battery</source>
             <translation>Batterij</translation>
         </message>
+        <message>
+            <source>Restart countdown</source>
+            <translation>Aftellen tot opnieuw opstarten</translation>
+        </message>
+        <message>
+            <source>Before an update restarts this PC, also over the screen saver</source>
+            <translation>Voordat een update deze pc opnieuw opstart, ook over de schermbeveiliging heen</translation>
+        </message>
     </context>
     <context>
         <name>LockScreenPage</name>
@@ -11650,6 +11666,169 @@
         <message>
             <source>Cancel</source>
             <translation>Annuleren</translation>
+        </message>
+    </context>
+    <context>
+        <name>MobileHotspotPage</name>
+        <message>
+            <source>2.4 GHz</source>
+            <translation>2,4 GHz</translation>
+        </message>
+        <message>
+            <source>5 GHz</source>
+            <translation>5 GHz</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Try again.</source>
+            <translation>Er is niets gewijzigd. Probeer het opnieuw.</translation>
+        </message>
+        <message>
+            <source>That didn't work</source>
+            <translation>Dat is niet gelukt</translation>
+        </message>
+        <message>
+            <source>The hotspot can't be turned on yet</source>
+            <translation>De hotspot kan nog niet worden ingeschakeld</translation>
+        </message>
+        <message>
+            <source>This PC can't make a hotspot</source>
+            <translation>Deze pc kan geen hotspot maken</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Mobiele hotspot</translation>
+        </message>
+        <message>
+            <source>%1. Sharing %2.</source>
+            <translation>%1. Gedeelde verbinding: %2.</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi with phones, tablets and other PCs.</source>
+            <translation>Deel de internetverbinding van deze pc via Wi-Fi met telefoons, tablets en andere pc's.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Aan</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Uit</translation>
+        </message>
+        <message>
+            <source>Joining the hotspot</source>
+            <translation>Verbinding maken met de hotspot</translation>
+        </message>
+        <message>
+            <source>Network name</source>
+            <translation>Netwerknaam</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Wachtwoord</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Verbergen</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Weergeven</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Wijzigen</translation>
+        </message>
+        <message>
+            <source>QR code to join the hotspot</source>
+            <translation>QR-code om verbinding te maken met de hotspot</translation>
+        </message>
+        <message>
+            <source>Point a phone's camera here to join</source>
+            <translation>Richt de camera van een telefoon hierop om verbinding te maken</translation>
+        </message>
+        <message>
+            <source>Options</source>
+            <translation>Opties</translation>
+        </message>
+        <message>
+            <source>Band</source>
+            <translation>Frequentieband</translation>
+        </message>
+        <message>
+            <source>The hotspot has to use the same band as the Wi-Fi network this PC is on.</source>
+            <translation>De hotspot moet dezelfde frequentieband gebruiken als het Wi-Fi-netwerk waarmee deze pc is verbonden.</translation>
+        </message>
+        <message>
+            <source>5 GHz is faster nearby. 2.4 GHz reaches further and works with every device.</source>
+            <translation>5 GHz is sneller dichtbij. 2,4 GHz reikt verder en werkt met elk apparaat.</translation>
+        </message>
+        <message>
+            <source>Any available</source>
+            <translation>Elke beschikbare</translation>
+        </message>
+        <message>
+            <source>Turn off when no devices are connected</source>
+            <translation>Uitschakelen als er geen apparaten zijn verbonden</translation>
+        </message>
+        <message>
+            <source>Saves power. The hotspot never turns on by itself.</source>
+            <translation>Bespaart energie. De hotspot gaat nooit vanzelf aan.</translation>
+        </message>
+        <message>
+            <source>After 5 minutes</source>
+            <translation>Na 5 minuten</translation>
+        </message>
+        <message>
+            <source>After 15 minutes</source>
+            <translation>Na 15 minuten</translation>
+        </message>
+        <message>
+            <source>After 1 hour</source>
+            <translation>Na 1 uur</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>Nooit</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall keeps them out of this PC's shared files and everything else on it.</source>
+            <translation>Verbonden apparaten gebruiken de internetverbinding van deze pc, inclusief de VPN als die aanstaat. De firewall zorgt dat ze niet bij gedeelde bestanden en al het andere op deze pc kunnen.</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall is off, so they can also reach anything this PC shares.</source>
+            <translation>Verbonden apparaten gebruiken de internetverbinding van deze pc, inclusief de VPN als die aanstaat. De firewall staat uit, dus ze kunnen ook bij alles wat deze pc deelt.</translation>
+        </message>
+        <message>
+            <source>Disconnect from %1?</source>
+            <translation>Verbinding met %1 verbreken?</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can't stay on a network while it makes a hotspot. The PC leaves %1 while the hotspot is on and keeps using %2 for its internet. It joins %1 again when you turn the hotspot off.</source>
+            <translation>De Wi-Fi-kaart van deze pc kan niet met een netwerk verbonden blijven terwijl die een hotspot maakt. De pc verbreekt de verbinding met %1 zolang de hotspot aanstaat en blijft %2 gebruiken voor internet. Als je de hotspot uitschakelt, maakt de pc weer verbinding met %1.</translation>
+        </message>
+        <message>
+            <source>Turn on hotspot</source>
+            <translation>Hotspot inschakelen</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Annuleren</translation>
+        </message>
+        <message>
+            <source>Hotspot name and password</source>
+            <translation>Naam en wachtwoord van de hotspot</translation>
+        </message>
+        <message>
+            <source>Devices that are connected now have to join again with the new details.</source>
+            <translation>Apparaten die nu zijn verbonden, moeten opnieuw verbinding maken met de nieuwe gegevens.</translation>
+        </message>
+        <message>
+            <source>Anyone with the password can use this PC's internet.</source>
+            <translation>Iedereen met het wachtwoord kan de internetverbinding van deze pc gebruiken.</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Opslaan</translation>
         </message>
     </context>
     <context>
@@ -12514,6 +12693,14 @@
             <source>Needs the password to be remembered</source>
             <translation>Het wachtwoord moet onthouden worden</translation>
         </message>
+        <message>
+            <source>Notice sign-in pages</source>
+            <translation>Aanmeldpagina's herkennen</translation>
+        </message>
+        <message>
+            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
+            <translation>Voor Wi-Fi in hotels en cafés. Vraagt het aan wildos.io telkens als je verbinding maakt met een Wi-Fi-netwerk en verstuurt niets over jou.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12620,6 +12807,22 @@
         <message>
             <source>Use this one first</source>
             <translation>Deze eerst gebruiken</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>Je moet je aanmelden bij dit netwerk.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Aanmeldpagina openen</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Mobiele hotspot</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>De internetverbinding van deze pc delen via Wi-Fi</translation>
         </message>
     </context>
     <context>
@@ -12768,6 +12971,10 @@
             <source>The VPN was not changed</source>
             <translation>De VPN is niet gewijzigd</translation>
         </message>
+        <message>
+            <source>The sign-in page choice was not changed</source>
+            <translation>De keuze voor aanmeldpagina's is niet gewijzigd</translation>
+        </message>
     </context>
     <context>
         <name>NetworkSummary</name>
@@ -12802,6 +13009,10 @@
         <message>
             <source>Wired connection</source>
             <translation>Bekabelde verbinding</translation>
+        </message>
+        <message>
+            <source>Sign-in needed</source>
+            <translation>Aanmelden vereist</translation>
         </message>
     </context>
     <context>
@@ -14059,6 +14270,14 @@
             <source>Find out why the internet, sound or updates don't work</source>
             <translation>Ontdek waarom internet, geluid of updates niet werken</translation>
         </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Mobiele hotspot</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>De internetverbinding van deze pc delen via Wi-Fi</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -14097,10 +14316,6 @@
         <message>
             <source>Connected</source>
             <translation>Verbonden</translation>
-        </message>
-        <message>
-            <source>On your phone, open Settings &gt; Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
-            <translation>Open op je telefoon Instellingen &gt; Computer en kies Koppelen. Laat Bluetooth aan en zet beide op hetzelfde wifi-netwerk, of verbind ze met een kabel.</translation>
         </message>
         <message>
             <source>Link with %1?</source>
@@ -14153,6 +14368,10 @@
         <message>
             <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>Dat netwerk is daar ook als Thuis gemarkeerd, in Instellingen &gt; Privacy en beveiliging &gt; Firewall.</translation>
+        </message>
+        <message>
+            <source>On your phone, open Settings &gt; Computer and choose Pair. On Android, open Wild OS Link and choose Link a PC. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
+            <translation>Open op je telefoon Instellingen &gt; Computer en kies Koppelen. Open op Android Wild OS Link en kies Een pc koppelen. Laat Bluetooth aan en zet beide op hetzelfde Wi-Fi-netwerk, of verbind ze met een kabel.</translation>
         </message>
     </context>
     <context>
@@ -14608,10 +14827,6 @@
             <translation>Zie hier de meldingen, sms'jes en gesprekken van je telefoon, deel het klembord en bestanden, en gebruik hem als hotspot. Koppel een andere Wild OS-pc om op de ene te kopiëren en op de andere te plakken, en om bestanden tussen beide te versturen. Het werkt rechtstreeks tussen de twee, zonder account.</translation>
         </message>
         <message>
-            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
-            <translation>Gekoppelde apparaten is experimenteel. Telefoons hebben Wild OS Mobile nodig en pc's moeten op een netwerk zijn dat als Thuis is gemarkeerd.</translation>
-        </message>
-        <message>
             <source>Link a device</source>
             <translation>Een apparaat koppelen</translation>
         </message>
@@ -14662,6 +14877,22 @@
         <message>
             <source>The two PCs forget each other, on both sides. You can link them again at any time.</source>
             <translation>De twee pc's vergeten elkaar, aan beide kanten. Je kunt ze altijd opnieuw koppelen.</translation>
+        </message>
+        <message>
+            <source>Linked devices is experimental. Phones need Wild OS Mobile, or the Wild OS Link app on Android. PCs need to be on a network marked Home.</source>
+            <translation>Gekoppelde apparaten is experimenteel. Telefoons hebben Wild OS Mobile nodig, of de app Wild OS Link op Android. Pc's moeten op een netwerk zijn dat als Thuis is gemarkeerd.</translation>
+        </message>
+        <message>
+            <source>Android</source>
+            <translation>Android</translation>
+        </message>
+        <message>
+            <source>See who is calling, answer or decline, and reply to texts. The call itself stays on the phone</source>
+            <translation>Zie wie er belt, neem op of weiger, en beantwoord sms'jes. Het gesprek zelf blijft op de telefoon</translation>
+        </message>
+        <message>
+            <source>Copy here, paste on the phone. To send the phone's, tap Send clipboard there</source>
+            <translation>Kopieer hier, plak op de telefoon. Tik op de telefoon op Klembord verzenden om het klembord daarvan te sturen</translation>
         </message>
     </context>
     <context>
@@ -26248,6 +26479,10 @@
         <message>
             <source>Border colour</source>
             <translation>Randkleur</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on wasn't there</source>
+            <translation>Windows kan niet starten omdat de schijf waarop het staat er niet was</translation>
         </message>
     </context>
     <context>

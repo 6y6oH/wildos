@@ -1293,6 +1293,14 @@
             <source>Dark mode</source>
             <translation>Temni način</translation>
         </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Mobilna dostopna točka</translation>
+        </message>
+        <message>
+            <source>Hotspot settings</source>
+            <translation>Nastavitve dostopne točke</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>

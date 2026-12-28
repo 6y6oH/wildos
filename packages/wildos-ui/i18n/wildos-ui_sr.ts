@@ -146,6 +146,93 @@
         </message>
     </context>
     <context>
+        <name>MobileHotspot</name>
+        <message>
+            <source>This PC has no Wi-Fi card, so it can't make a hotspot.</source>
+            <translation>Овај рачунар нема Wi-Fi картицу, па не може да направи хотспот.</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can join networks but can't make a hotspot.</source>
+            <translation>Wi-Fi картица овог рачунара може да се повеже на мреже, али не може да направи хотспот.</translation>
+        </message>
+        <message>
+            <source>Turn on Wi-Fi first. The hotspot uses it.</source>
+            <translation>Прво укључите Wi-Fi. Хотспот га користи.</translation>
+        </message>
+        <message>
+            <source>This PC isn't connected to anything yet, so there is no internet to share.</source>
+            <translation>Овај рачунар још није ни на шта повезан, па нема интернета за дељење.</translation>
+        </message>
+        <message>
+            <source>This Wi-Fi card can't share the Wi-Fi network it is connected to. Connect this PC with a network cable or a phone's USB cable, then turn the hotspot on.</source>
+            <translation>Ова Wi-Fi картица не може да дели Wi-Fi мрежу на коју је повезана. Повежите рачунар мрежним каблом или USB каблом телефона, па укључите хотспот.</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>Укључивање</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>Искључивање</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Укључено</translation>
+        </message>
+        <message>
+            <source>On, no devices connected</source>
+            <translation>Укључено, нема повезаних уређаја</translation>
+        </message>
+        <message>
+            <source>On, 1 device connected</source>
+            <translation>Укључено, 1 повезан уређај</translation>
+        </message>
+        <message numerus="yes">
+            <source>On, %n devices connected</source>
+            <translation>
+                <numerusform>Укључено, %n повезан уређај</numerusform>
+                <numerusform>Укључено, %n повезана уређаја</numerusform>
+                <numerusform>Укључено, %n повезаних уређаја</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Off. It turned itself off because no devices were connected.</source>
+            <translation>Искључено. Хотспот се сам искључио јер није било повезаних уређаја.</translation>
+        </message>
+        <message>
+            <source>The hotspot didn't start. Try again, or choose another band.</source>
+            <translation>Хотспот се није покренуо. Покушајте поново или изаберите други опсег.</translation>
+        </message>
+        <message>
+            <source>Off. Wi-Fi was turned off, used for something else, or the PC went to sleep.</source>
+            <translation>Искључено. Wi-Fi је искључен или употребљен за нешто друго, или је рачунар прешао у стање спавања.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Искључено</translation>
+        </message>
+        <message>
+            <source>Give the hotspot a name.</source>
+            <translation>Унесите име хотспота.</translation>
+        </message>
+        <message>
+            <source>That name is too long.</source>
+            <translation>То име је предугачко.</translation>
+        </message>
+        <message>
+            <source>Use at least 8 characters.</source>
+            <translation>Користите најмање 8 знакова.</translation>
+        </message>
+        <message>
+            <source>Use 63 characters at most.</source>
+            <translation>Користите највише 63 знака.</translation>
+        </message>
+        <message>
+            <source>Use letters without accents, digits and signs only.</source>
+            <translation>Користите само латинична слова без дијакритичких знакова, цифре и симболе.</translation>
+        </message>
+    </context>
+    <context>
         <name>NetworkAddress</name>
         <message>
             <source>This network isn't giving your PC an address</source>
@@ -374,6 +461,17 @@
         <message>
             <source>Change</source>
             <translation>Промени</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestartCountdown</name>
+        <message>
+            <source>Restarting to finish updating</source>
+            <translation>Поновно покретање ради завршетка ажурирања</translation>
+        </message>
+        <message>
+            <source>Restarting to finish updating in %1</source>
+            <translation>Поновно покретање ради завршетка ажурирања за %1</translation>
         </message>
     </context>
     <context>

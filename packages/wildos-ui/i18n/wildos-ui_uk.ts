@@ -146,6 +146,93 @@
         </message>
     </context>
     <context>
+        <name>MobileHotspot</name>
+        <message>
+            <source>This PC has no Wi-Fi card, so it can't make a hotspot.</source>
+            <translation>На цьому ПК немає карти Wi-Fi, тому він не може створити точку доступу.</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can join networks but can't make a hotspot.</source>
+            <translation>Карта Wi-Fi цього ПК може підключатися до мереж, але не може створити точку доступу.</translation>
+        </message>
+        <message>
+            <source>Turn on Wi-Fi first. The hotspot uses it.</source>
+            <translation>Спочатку ввімкніть Wi-Fi. Він потрібен для точки доступу.</translation>
+        </message>
+        <message>
+            <source>This PC isn't connected to anything yet, so there is no internet to share.</source>
+            <translation>Цей ПК ще ні до чого не підключено, тому ділитися нічим.</translation>
+        </message>
+        <message>
+            <source>This Wi-Fi card can't share the Wi-Fi network it is connected to. Connect this PC with a network cable or a phone's USB cable, then turn the hotspot on.</source>
+            <translation>Ця карта Wi-Fi не може ділитися мережею Wi-Fi, до якої її підключено. Підключіть ПК мережевим кабелем або до телефона через USB, а потім увімкніть точку доступу.</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>Вмикається</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>Вимикається</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Увімк.</translation>
+        </message>
+        <message>
+            <source>On, no devices connected</source>
+            <translation>Увімк., немає підключених пристроїв</translation>
+        </message>
+        <message>
+            <source>On, 1 device connected</source>
+            <translation>Увімк., підключено 1 пристрій</translation>
+        </message>
+        <message numerus="yes">
+            <source>On, %n devices connected</source>
+            <translation>
+                <numerusform>Увімк., підключено %n пристрій</numerusform>
+                <numerusform>Увімк., підключено %n пристрої</numerusform>
+                <numerusform>Увімк., підключено %n пристроїв</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Off. It turned itself off because no devices were connected.</source>
+            <translation>Вимк. Точка доступу вимкнулася сама, бо не було підключених пристроїв.</translation>
+        </message>
+        <message>
+            <source>The hotspot didn't start. Try again, or choose another band.</source>
+            <translation>Точка доступу не запустилася. Повторіть спробу або виберіть інший діапазон.</translation>
+        </message>
+        <message>
+            <source>Off. Wi-Fi was turned off, used for something else, or the PC went to sleep.</source>
+            <translation>Вимк. Wi-Fi було вимкнено чи зайнято іншим завданням, або ПК перейшов у режим сну.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Вимк.</translation>
+        </message>
+        <message>
+            <source>Give the hotspot a name.</source>
+            <translation>Введіть назву точки доступу.</translation>
+        </message>
+        <message>
+            <source>That name is too long.</source>
+            <translation>Ця назва задовга.</translation>
+        </message>
+        <message>
+            <source>Use at least 8 characters.</source>
+            <translation>Використайте принаймні 8 символів.</translation>
+        </message>
+        <message>
+            <source>Use 63 characters at most.</source>
+            <translation>Використайте не більше 63 символів.</translation>
+        </message>
+        <message>
+            <source>Use letters without accents, digits and signs only.</source>
+            <translation>Використовуйте лише латинські літери без діакритичних знаків, цифри та символи.</translation>
+        </message>
+    </context>
+    <context>
         <name>NetworkAddress</name>
         <message>
             <source>This network isn't giving your PC an address</source>
@@ -374,6 +461,17 @@
         <message>
             <source>Change</source>
             <translation>Змінити</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestartCountdown</name>
+        <message>
+            <source>Restarting to finish updating</source>
+            <translation>Перезавантаження для завершення оновлення</translation>
+        </message>
+        <message>
+            <source>Restarting to finish updating in %1</source>
+            <translation>Перезавантаження для завершення оновлення через %1</translation>
         </message>
     </context>
     <context>

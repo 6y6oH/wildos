@@ -1293,6 +1293,14 @@
             <source>Dark mode</source>
             <translation>இருள் பயன்முறை</translation>
         </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>மொபைல் ஹாட்ஸ்பாட்</translation>
+        </message>
+        <message>
+            <source>Hotspot settings</source>
+            <translation>ஹாட்ஸ்பாட் அமைப்புகள்</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>

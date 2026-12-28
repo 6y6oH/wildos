@@ -10627,6 +10627,14 @@
             <source>Type Telugu in English letters as it sounds</source>
             <translation>Rakstiet telugu valodā ar latīņu burtiem tā, kā tas izklausās</translation>
         </message>
+        <message>
+            <source>Bangla (Jatiya 2018)</source>
+            <translation>Bengāļu (Jatiya 2018)</translation>
+        </message>
+        <message>
+            <source>The national keyboard, BDS 1738:2018. Press G before a vowel sign for the full vowel: G then F for আ</source>
+            <translation>Nacionālā tastatūra, BDS 1738:2018. Lai ievadītu patstāvīgo patskani, pirms patskaņa zīmes nospiediet G: G, pēc tam F, lai iegūtu আ</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardAdvancedPage</name>
@@ -11305,6 +11313,14 @@
             <source>Battery</source>
             <translation>Akumulators</translation>
         </message>
+        <message>
+            <source>Restart countdown</source>
+            <translation>Laika atskaite līdz restartēšanai</translation>
+        </message>
+        <message>
+            <source>Before an update restarts this PC, also over the screen saver</source>
+            <translation>Pirms atjauninājums restartē šo datoru, arī virs ekrānsaudzētāja</translation>
+        </message>
     </context>
     <context>
         <name>LockScreenPage</name>
@@ -11658,6 +11674,169 @@
         <message>
             <source>Cancel</source>
             <translation>Atcelt</translation>
+        </message>
+    </context>
+    <context>
+        <name>MobileHotspotPage</name>
+        <message>
+            <source>2.4 GHz</source>
+            <translation>2,4 GHz</translation>
+        </message>
+        <message>
+            <source>5 GHz</source>
+            <translation>5 GHz</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Try again.</source>
+            <translation>Nekas netika mainīts. Mēģiniet vēlreiz.</translation>
+        </message>
+        <message>
+            <source>That didn't work</source>
+            <translation>Tas neizdevās</translation>
+        </message>
+        <message>
+            <source>The hotspot can't be turned on yet</source>
+            <translation>Tīklāju vēl nevar ieslēgt</translation>
+        </message>
+        <message>
+            <source>This PC can't make a hotspot</source>
+            <translation>Šis dators nevar izveidot tīklāju</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Mobilais tīklājs</translation>
+        </message>
+        <message>
+            <source>%1. Sharing %2.</source>
+            <translation>%1. Tiek koplietots: %2.</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi with phones, tablets and other PCs.</source>
+            <translation>Koplietojiet šī datora internetu, izmantojot Wi-Fi, ar tālruņiem, planšetdatoriem un citiem datoriem.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Ieslēgts</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Izslēgts</translation>
+        </message>
+        <message>
+            <source>Joining the hotspot</source>
+            <translation>Pievienošanās tīklājam</translation>
+        </message>
+        <message>
+            <source>Network name</source>
+            <translation>Tīkla nosaukums</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Parole</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Paslēpt</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Rādīt</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Mainīt</translation>
+        </message>
+        <message>
+            <source>QR code to join the hotspot</source>
+            <translation>QR kods, lai pievienotos tīklājam</translation>
+        </message>
+        <message>
+            <source>Point a phone's camera here to join</source>
+            <translation>Lai pievienotos, pavērsiet šurp tālruņa kameru</translation>
+        </message>
+        <message>
+            <source>Options</source>
+            <translation>Opcijas</translation>
+        </message>
+        <message>
+            <source>Band</source>
+            <translation>Frekvenču josla</translation>
+        </message>
+        <message>
+            <source>The hotspot has to use the same band as the Wi-Fi network this PC is on.</source>
+            <translation>Tīklājam jāizmanto tā pati frekvenču josla, ko izmanto Wi-Fi tīkls, ar kuru savienots šis dators.</translation>
+        </message>
+        <message>
+            <source>5 GHz is faster nearby. 2.4 GHz reaches further and works with every device.</source>
+            <translation>5 GHz ir ātrāka tuvumā. 2,4 GHz sniedzas tālāk un darbojas ar visām ierīcēm.</translation>
+        </message>
+        <message>
+            <source>Any available</source>
+            <translation>Jebkura pieejamā</translation>
+        </message>
+        <message>
+            <source>Turn off when no devices are connected</source>
+            <translation>Izslēgt, kad nav pievienotu ierīču</translation>
+        </message>
+        <message>
+            <source>Saves power. The hotspot never turns on by itself.</source>
+            <translation>Taupa enerģiju. Tīklājs nekad neieslēdzas pats.</translation>
+        </message>
+        <message>
+            <source>After 5 minutes</source>
+            <translation>Pēc 5 minūtēm</translation>
+        </message>
+        <message>
+            <source>After 15 minutes</source>
+            <translation>Pēc 15 minūtēm</translation>
+        </message>
+        <message>
+            <source>After 1 hour</source>
+            <translation>Pēc 1 stundas</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>Nekad</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall keeps them out of this PC's shared files and everything else on it.</source>
+            <translation>Pievienotās ierīces izmanto šī datora internetu, arī tā VPN, ja tas ir ieslēgts. Ugunsmūris neļauj tām piekļūt šī datora koplietotajiem failiem un visam pārējam tajā.</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall is off, so they can also reach anything this PC shares.</source>
+            <translation>Pievienotās ierīces izmanto šī datora internetu, arī tā VPN, ja tas ir ieslēgts. Ugunsmūris ir izslēgts, tāpēc tās var piekļūt arī visam, ko šis dators koplieto.</translation>
+        </message>
+        <message>
+            <source>Disconnect from %1?</source>
+            <translation>Vai atvienoties no %1?</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can't stay on a network while it makes a hotspot. The PC leaves %1 while the hotspot is on and keeps using %2 for its internet. It joins %1 again when you turn the hotspot off.</source>
+            <translation>Šī datora Wi-Fi karte nevar palikt tīklā, kamēr tā veido tīklāju. Kamēr tīklājs ir ieslēgts, dators atvienojas no %1 un internetam izmanto %2. Kad tīklāju izslēgsiet, tas atkal pievienosies %1.</translation>
+        </message>
+        <message>
+            <source>Turn on hotspot</source>
+            <translation>Ieslēgt tīklāju</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Atcelt</translation>
+        </message>
+        <message>
+            <source>Hotspot name and password</source>
+            <translation>Tīklāja nosaukums un parole</translation>
+        </message>
+        <message>
+            <source>Devices that are connected now have to join again with the new details.</source>
+            <translation>Pašlaik pievienotajām ierīcēm būs jāpievienojas vēlreiz ar jaunajiem datiem.</translation>
+        </message>
+        <message>
+            <source>Anyone with the password can use this PC's internet.</source>
+            <translation>Ikviens, kurš zina paroli, var izmantot šī datora internetu.</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Saglabāt</translation>
         </message>
     </context>
     <context>
@@ -12522,6 +12701,14 @@
             <source>Needs the password to be remembered</source>
             <translation>Parolei jābūt saglabātai</translation>
         </message>
+        <message>
+            <source>Notice sign-in pages</source>
+            <translation>Pamanīt pierakstīšanās lapas</translation>
+        </message>
+        <message>
+            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
+            <translation>Viesnīcu un kafejnīcu Wi-Fi tīkliem. Katru reizi, kad pievienojaties Wi-Fi tīklam, tiek nosūtīts vaicājums uz wildos.io, bet nekas par jums netiek sūtīts.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12628,6 +12815,22 @@
         <message>
             <source>Use this one first</source>
             <translation>Izmantot šo vispirms</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>Šim tīklam nepieciešama pierakstīšanās.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Atvērt pierakstīšanās lapu</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Mobilais tīklājs</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>Koplietot šī datora internetu, izmantojot Wi-Fi</translation>
         </message>
     </context>
     <context>
@@ -12776,6 +12979,10 @@
             <source>The VPN was not changed</source>
             <translation>VPN netika mainīts</translation>
         </message>
+        <message>
+            <source>The sign-in page choice was not changed</source>
+            <translation>Pierakstīšanās lapu izvēle netika mainīta</translation>
+        </message>
     </context>
     <context>
         <name>NetworkSummary</name>
@@ -12810,6 +13017,10 @@
         <message>
             <source>Wired connection</source>
             <translation>Vadu savienojums</translation>
+        </message>
+        <message>
+            <source>Sign-in needed</source>
+            <translation>Nepieciešama pierakstīšanās</translation>
         </message>
     </context>
     <context>
@@ -14067,6 +14278,14 @@
             <source>Find out why the internet, sound or updates don't work</source>
             <translation>Uzziniet, kāpēc nedarbojas internets, skaņa vai atjauninājumi</translation>
         </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Mobilais tīklājs</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>Koplietot šī datora internetu, izmantojot Wi-Fi</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -14105,10 +14324,6 @@
         <message>
             <source>Connected</source>
             <translation>Savienots</translation>
-        </message>
-        <message>
-            <source>On your phone, open Settings &gt; Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
-            <translation>Tālrunī atveriet Iestatījumi &gt; Dators un izvēlieties Savienot pārī. Turiet Bluetooth ieslēgtu un abas ierīces vienā Wi-Fi tīklā vai savienojiet tās ar kabeli.</translation>
         </message>
         <message>
             <source>Link with %1?</source>
@@ -14161,6 +14376,10 @@
         <message>
             <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>Arī tur šis tīkls ir atzīmēts kā Mājas: Iestatījumi &gt; Konfidencialitāte un drošība &gt; Ugunsmūris.</translation>
+        </message>
+        <message>
+            <source>On your phone, open Settings &gt; Computer and choose Pair. On Android, open Wild OS Link and choose Link a PC. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
+            <translation>Tālrunī atveriet Iestatījumi &gt; Dators un izvēlieties Savienot pārī. Android tālrunī atveriet Wild OS Link un izvēlieties Saistīt datoru. Turiet Bluetooth ieslēgtu un abas ierīces vienā Wi-Fi tīklā vai savienojiet tās ar kabeli.</translation>
         </message>
     </context>
     <context>
@@ -14616,10 +14835,6 @@
             <translation>Skatiet tālruņa paziņojumus, īsziņas un zvanus šeit, koplietojiet starpliktuvi un failus un izmantojiet tālruni kā tīklāju. Saistiet citu Wild OS datoru, lai kopētu vienā un ielīmētu otrā un sūtītu failus starp tiem. Tas darbojas tieši starp abām ierīcēm, bez konta.</translation>
         </message>
         <message>
-            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
-            <translation>Saistītās ierīces ir eksperimentāla funkcija. Tālruņiem vajag Wild OS Mobile, un datoriem jābūt tīklā, kas atzīmēts kā Mājas.</translation>
-        </message>
-        <message>
             <source>Link a device</source>
             <translation>Saistīt ierīci</translation>
         </message>
@@ -14670,6 +14885,22 @@
         <message>
             <source>The two PCs forget each other, on both sides. You can link them again at any time.</source>
             <translation>Abi datori aizmirst viens otru abās pusēs. Jebkurā laikā varat tos atkal saistīt.</translation>
+        </message>
+        <message>
+            <source>Linked devices is experimental. Phones need Wild OS Mobile, or the Wild OS Link app on Android. PCs need to be on a network marked Home.</source>
+            <translation>Saistītās ierīces ir eksperimentāla funkcija. Tālruņos nepieciešama Wild OS Mobile vai Android lietotne Wild OS Link. Datoriem jābūt tīklā, kas atzīmēts kā Mājas.</translation>
+        </message>
+        <message>
+            <source>Android</source>
+            <translation>Android</translation>
+        </message>
+        <message>
+            <source>See who is calling, answer or decline, and reply to texts. The call itself stays on the phone</source>
+            <translation>Skatiet, kas zvana, atbildiet vai noraidiet zvanu un atbildiet uz īsziņām. Pati saruna paliek tālrunī</translation>
+        </message>
+        <message>
+            <source>Copy here, paste on the phone. To send the phone's, tap Send clipboard there</source>
+            <translation>Kopējiet šeit, ielīmējiet tālrunī. Lai nosūtītu tālruņa starpliktuvi, pieskarieties tajā Sūtīt starpliktuvi</translation>
         </message>
     </context>
     <context>
@@ -26266,6 +26497,10 @@
         <message>
             <source>Border colour</source>
             <translation>Apmales krāsa</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on wasn't there</source>
+            <translation>Windows nevarēja startēt, jo nebija diska, kurā tā tiek glabāta</translation>
         </message>
     </context>
     <context>

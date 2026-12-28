@@ -146,6 +146,92 @@
         </message>
     </context>
     <context>
+        <name>MobileHotspot</name>
+        <message>
+            <source>This PC has no Wi-Fi card, so it can't make a hotspot.</source>
+            <translation>Den här datorn har inget Wi-Fi-kort, så den kan inte skapa en surfzon.</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can join networks but can't make a hotspot.</source>
+            <translation>Datorns Wi-Fi-kort kan ansluta till nätverk men inte skapa en surfzon.</translation>
+        </message>
+        <message>
+            <source>Turn on Wi-Fi first. The hotspot uses it.</source>
+            <translation>Aktivera Wi-Fi först. Surfzonen använder det.</translation>
+        </message>
+        <message>
+            <source>This PC isn't connected to anything yet, so there is no internet to share.</source>
+            <translation>Den här datorn är inte ansluten till något än, så det finns inget internet att dela.</translation>
+        </message>
+        <message>
+            <source>This Wi-Fi card can't share the Wi-Fi network it is connected to. Connect this PC with a network cable or a phone's USB cable, then turn the hotspot on.</source>
+            <translation>Det här Wi-Fi-kortet kan inte dela Wi-Fi-nätverket som det är anslutet till. Anslut datorn med en nätverkskabel eller en telefons USB-kabel och aktivera sedan surfzonen.</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>Aktiverar</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>Inaktiverar</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>På</translation>
+        </message>
+        <message>
+            <source>On, no devices connected</source>
+            <translation>På, inga enheter anslutna</translation>
+        </message>
+        <message>
+            <source>On, 1 device connected</source>
+            <translation>På, 1 enhet ansluten</translation>
+        </message>
+        <message numerus="yes">
+            <source>On, %n devices connected</source>
+            <translation>
+                <numerusform>På, %n enhet ansluten</numerusform>
+                <numerusform>På, %n enheter anslutna</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Off. It turned itself off because no devices were connected.</source>
+            <translation>Av. Surfzonen stängdes av automatiskt eftersom inga enheter var anslutna.</translation>
+        </message>
+        <message>
+            <source>The hotspot didn't start. Try again, or choose another band.</source>
+            <translation>Surfzonen startade inte. Försök igen eller välj ett annat frekvensband.</translation>
+        </message>
+        <message>
+            <source>Off. Wi-Fi was turned off, used for something else, or the PC went to sleep.</source>
+            <translation>Av. Wi-Fi stängdes av eller användes till något annat, eller så gick datorn i viloläge.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Av</translation>
+        </message>
+        <message>
+            <source>Give the hotspot a name.</source>
+            <translation>Ge surfzonen ett namn.</translation>
+        </message>
+        <message>
+            <source>That name is too long.</source>
+            <translation>Namnet är för långt.</translation>
+        </message>
+        <message>
+            <source>Use at least 8 characters.</source>
+            <translation>Använd minst 8 tecken.</translation>
+        </message>
+        <message>
+            <source>Use 63 characters at most.</source>
+            <translation>Använd högst 63 tecken.</translation>
+        </message>
+        <message>
+            <source>Use letters without accents, digits and signs only.</source>
+            <translation>Använd bara bokstäver utan accenter (inte heller å, ä och ö), siffror och tecken.</translation>
+        </message>
+    </context>
+    <context>
         <name>NetworkAddress</name>
         <message>
             <source>This network isn't giving your PC an address</source>
@@ -372,6 +458,17 @@
         <message>
             <source>Change</source>
             <translation>Ändra</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestartCountdown</name>
+        <message>
+            <source>Restarting to finish updating</source>
+            <translation>Startar om för att slutföra uppdateringen</translation>
+        </message>
+        <message>
+            <source>Restarting to finish updating in %1</source>
+            <translation>Omstart om %1 för att slutföra uppdateringen</translation>
         </message>
     </context>
     <context>

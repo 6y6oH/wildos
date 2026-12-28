@@ -10611,6 +10611,14 @@
             <source>Type Telugu in English letters as it sounds</source>
             <translation>Ketik Telugu dengan huruf Latin sesuai bunyinya</translation>
         </message>
+        <message>
+            <source>Bangla (Jatiya 2018)</source>
+            <translation>Bangla (Jatiya 2018)</translation>
+        </message>
+        <message>
+            <source>The national keyboard, BDS 1738:2018. Press G before a vowel sign for the full vowel: G then F for আ</source>
+            <translation>Keyboard nasional Bangladesh, BDS 1738:2018. Tekan G sebelum tanda vokal untuk vokal penuh: G lalu F untuk আ</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardAdvancedPage</name>
@@ -11289,6 +11297,14 @@
             <source>Battery</source>
             <translation>Baterai</translation>
         </message>
+        <message>
+            <source>Restart countdown</source>
+            <translation>Hitung mundur mulai ulang</translation>
+        </message>
+        <message>
+            <source>Before an update restarts this PC, also over the screen saver</source>
+            <translation>Sebelum pembaruan memulai ulang PC ini, juga di atas screen saver</translation>
+        </message>
     </context>
     <context>
         <name>LockScreenPage</name>
@@ -11642,6 +11658,169 @@
         <message>
             <source>Cancel</source>
             <translation>Batal</translation>
+        </message>
+    </context>
+    <context>
+        <name>MobileHotspotPage</name>
+        <message>
+            <source>2.4 GHz</source>
+            <translation>2,4 GHz</translation>
+        </message>
+        <message>
+            <source>5 GHz</source>
+            <translation>5 GHz</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Try again.</source>
+            <translation>Tidak ada yang diubah. Coba lagi.</translation>
+        </message>
+        <message>
+            <source>That didn't work</source>
+            <translation>Tidak berhasil</translation>
+        </message>
+        <message>
+            <source>The hotspot can't be turned on yet</source>
+            <translation>Hotspot belum dapat diaktifkan</translation>
+        </message>
+        <message>
+            <source>This PC can't make a hotspot</source>
+            <translation>PC ini tidak dapat membuat hotspot</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Hotspot seluler</translation>
+        </message>
+        <message>
+            <source>%1. Sharing %2.</source>
+            <translation>%1. Membagikan %2.</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi with phones, tablets and other PCs.</source>
+            <translation>Bagikan internet PC ini melalui Wi-Fi ke ponsel, tablet, dan PC lain.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Aktif</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Nonaktif</translation>
+        </message>
+        <message>
+            <source>Joining the hotspot</source>
+            <translation>Bergabung ke hotspot</translation>
+        </message>
+        <message>
+            <source>Network name</source>
+            <translation>Nama jaringan</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Kata sandi</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Sembunyikan</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Tampilkan</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Ubah</translation>
+        </message>
+        <message>
+            <source>QR code to join the hotspot</source>
+            <translation>Kode QR untuk bergabung ke hotspot</translation>
+        </message>
+        <message>
+            <source>Point a phone's camera here to join</source>
+            <translation>Arahkan kamera ponsel ke sini untuk bergabung</translation>
+        </message>
+        <message>
+            <source>Options</source>
+            <translation>Opsi</translation>
+        </message>
+        <message>
+            <source>Band</source>
+            <translation>Pita frekuensi</translation>
+        </message>
+        <message>
+            <source>The hotspot has to use the same band as the Wi-Fi network this PC is on.</source>
+            <translation>Hotspot harus menggunakan pita frekuensi yang sama dengan jaringan Wi-Fi yang tersambung ke PC ini.</translation>
+        </message>
+        <message>
+            <source>5 GHz is faster nearby. 2.4 GHz reaches further and works with every device.</source>
+            <translation>5 GHz lebih cepat di jarak dekat. 2,4 GHz menjangkau lebih jauh dan berfungsi dengan semua perangkat.</translation>
+        </message>
+        <message>
+            <source>Any available</source>
+            <translation>Apa saja yang tersedia</translation>
+        </message>
+        <message>
+            <source>Turn off when no devices are connected</source>
+            <translation>Nonaktifkan saat tidak ada perangkat yang tersambung</translation>
+        </message>
+        <message>
+            <source>Saves power. The hotspot never turns on by itself.</source>
+            <translation>Menghemat daya. Hotspot tidak pernah aktif sendiri.</translation>
+        </message>
+        <message>
+            <source>After 5 minutes</source>
+            <translation>Setelah 5 menit</translation>
+        </message>
+        <message>
+            <source>After 15 minutes</source>
+            <translation>Setelah 15 menit</translation>
+        </message>
+        <message>
+            <source>After 1 hour</source>
+            <translation>Setelah 1 jam</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>Tidak pernah</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall keeps them out of this PC's shared files and everything else on it.</source>
+            <translation>Perangkat yang bergabung menggunakan internet PC ini, termasuk VPN-nya saat aktif. Firewall mencegah perangkat tersebut mengakses berkas bersama dan semua hal lain di PC ini.</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall is off, so they can also reach anything this PC shares.</source>
+            <translation>Perangkat yang bergabung menggunakan internet PC ini, termasuk VPN-nya saat aktif. Firewall nonaktif, jadi perangkat tersebut juga dapat mengakses apa pun yang dibagikan PC ini.</translation>
+        </message>
+        <message>
+            <source>Disconnect from %1?</source>
+            <translation>Putuskan sambungan dari %1?</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can't stay on a network while it makes a hotspot. The PC leaves %1 while the hotspot is on and keeps using %2 for its internet. It joins %1 again when you turn the hotspot off.</source>
+            <translation>Kartu Wi-Fi PC ini tidak dapat tetap tersambung ke jaringan saat membuat hotspot. PC akan keluar dari %1 selama hotspot aktif dan tetap menggunakan %2 untuk internet. PC akan bergabung lagi ke %1 saat Anda menonaktifkan hotspot.</translation>
+        </message>
+        <message>
+            <source>Turn on hotspot</source>
+            <translation>Aktifkan hotspot</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Batal</translation>
+        </message>
+        <message>
+            <source>Hotspot name and password</source>
+            <translation>Nama dan kata sandi hotspot</translation>
+        </message>
+        <message>
+            <source>Devices that are connected now have to join again with the new details.</source>
+            <translation>Perangkat yang sekarang tersambung harus bergabung lagi dengan nama dan kata sandi yang baru.</translation>
+        </message>
+        <message>
+            <source>Anyone with the password can use this PC's internet.</source>
+            <translation>Siapa pun yang memiliki kata sandi dapat menggunakan internet PC ini.</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Simpan</translation>
         </message>
     </context>
     <context>
@@ -12506,6 +12685,14 @@
             <source>Needs the password to be remembered</source>
             <translation>Kata sandi perlu diingat</translation>
         </message>
+        <message>
+            <source>Notice sign-in pages</source>
+            <translation>Deteksi halaman masuk</translation>
+        </message>
+        <message>
+            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
+            <translation>Untuk Wi-Fi hotel dan kafe. Menghubungi wildos.io setiap kali Anda bergabung ke jaringan Wi-Fi, dan tidak mengirim apa pun tentang Anda.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12612,6 +12799,22 @@
         <message>
             <source>Use this one first</source>
             <translation>Gunakan ini lebih dulu</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>Jaringan ini mengharuskan Anda masuk.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Buka halaman masuk</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Hotspot seluler</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>Bagikan internet PC ini melalui Wi-Fi</translation>
         </message>
     </context>
     <context>
@@ -12760,6 +12963,10 @@
             <source>The VPN was not changed</source>
             <translation>VPN tidak diubah</translation>
         </message>
+        <message>
+            <source>The sign-in page choice was not changed</source>
+            <translation>Pilihan halaman masuk tidak diubah</translation>
+        </message>
     </context>
     <context>
         <name>NetworkSummary</name>
@@ -12794,6 +13001,10 @@
         <message>
             <source>Wired connection</source>
             <translation>Koneksi kabel</translation>
+        </message>
+        <message>
+            <source>Sign-in needed</source>
+            <translation>Perlu masuk</translation>
         </message>
     </context>
     <context>
@@ -14051,6 +14262,14 @@
             <source>Find out why the internet, sound or updates don't work</source>
             <translation>Cari tahu mengapa internet, suara, atau pembaruan tidak berfungsi</translation>
         </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Hotspot seluler</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>Bagikan internet PC ini melalui Wi-Fi</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -14089,10 +14308,6 @@
         <message>
             <source>Connected</source>
             <translation>Tersambung</translation>
-        </message>
-        <message>
-            <source>On your phone, open Settings &gt; Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
-            <translation>Di ponsel Anda, buka Pengaturan &gt; Komputer dan pilih Pasangkan. Biarkan Bluetooth aktif dan keduanya di Wi-Fi yang sama, atau sambungkan dengan kabel.</translation>
         </message>
         <message>
             <source>Link with %1?</source>
@@ -14145,6 +14360,10 @@
         <message>
             <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>Jaringan itu juga ditandai sebagai Rumah di sana, di Pengaturan &gt; Privasi dan keamanan &gt; Firewall.</translation>
+        </message>
+        <message>
+            <source>On your phone, open Settings &gt; Computer and choose Pair. On Android, open Wild OS Link and choose Link a PC. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
+            <translation>Di ponsel Anda, buka Pengaturan &gt; Komputer dan pilih Pasangkan. Di Android, buka Wild OS Link dan pilih Tautkan PC. Biarkan Bluetooth aktif dan pastikan keduanya di Wi-Fi yang sama, atau hubungkan dengan kabel.</translation>
         </message>
     </context>
     <context>
@@ -14600,10 +14819,6 @@
             <translation>Lihat notifikasi, pesan, dan panggilan ponsel Anda di sini, bagikan papan klip dan berkas, dan gunakan sebagai hotspot. Tautkan PC Wild OS lain untuk menyalin di satu PC dan menempel di PC lain, serta mengirim berkas di antara keduanya. Semuanya langsung antara keduanya, tanpa akun.</translation>
         </message>
         <message>
-            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
-            <translation>Perangkat tertaut masih eksperimental. Ponsel memerlukan Wild OS Mobile, dan PC harus berada di jaringan yang ditandai Rumah.</translation>
-        </message>
-        <message>
             <source>Link a device</source>
             <translation>Tautkan perangkat</translation>
         </message>
@@ -14654,6 +14869,22 @@
         <message>
             <source>The two PCs forget each other, on both sides. You can link them again at any time.</source>
             <translation>Kedua PC saling melupakan, di kedua sisi. Anda dapat menautkannya lagi kapan saja.</translation>
+        </message>
+        <message>
+            <source>Linked devices is experimental. Phones need Wild OS Mobile, or the Wild OS Link app on Android. PCs need to be on a network marked Home.</source>
+            <translation>Perangkat tertaut masih eksperimental. Ponsel memerlukan Wild OS Mobile, atau aplikasi Wild OS Link di Android. PC harus berada di jaringan yang ditandai Rumah.</translation>
+        </message>
+        <message>
+            <source>Android</source>
+            <translation>Android</translation>
+        </message>
+        <message>
+            <source>See who is calling, answer or decline, and reply to texts. The call itself stays on the phone</source>
+            <translation>Lihat siapa yang menelepon, jawab atau tolak, dan balas pesan. Panggilannya sendiri tetap di ponsel</translation>
+        </message>
+        <message>
+            <source>Copy here, paste on the phone. To send the phone's, tap Send clipboard there</source>
+            <translation>Salin di sini, tempel di ponsel. Untuk mengirim papan klip ponsel, ketuk Kirim papan klip di ponsel</translation>
         </message>
     </context>
     <context>
@@ -26230,6 +26461,10 @@
         <message>
             <source>Border colour</source>
             <translation>Warna bingkai</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on wasn't there</source>
+            <translation>Windows tidak dapat dimulai karena drive tempatnya disimpan tidak ada</translation>
         </message>
     </context>
     <context>

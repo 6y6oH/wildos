@@ -191,6 +191,25 @@
             <source>Wild OS is in a virtual machine without it. Switch on nested virtualisation in the virtual machine's settings, then check again</source>
             <translation>Wild OS は、仮想化を利用できない仮想マシンで動作しています。仮想マシンの設定で入れ子になった仮想化をオンにしてから、もう一度確認してください</translation>
         </message>
+        <message>
+            <source>About %1 needed. Windows goes on %2</source>
+            <translation>約 %1 必要です。Windows は %2 に保存されます</translation>
+        </message>
+        <message>
+            <source>About %1 needed. The system drive is too full, so Windows goes on %2</source>
+            <translation>約 %1 必要です。システム ドライブの空きが足りないため、Windows は %2 に保存されます</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveName</name>
+        <message>
+            <source>System drive</source>
+            <translation>システム ドライブ</translation>
+        </message>
+        <message>
+            <source>Home drive</source>
+            <translation>ホーム ドライブ</translation>
+        </message>
     </context>
     <context>
         <name>KeyField</name>
@@ -604,6 +623,22 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>自動ではこの PC で Windows に何も割り当てません。代わりに「%1」を選んでください。</translation>
         </message>
+        <message>
+            <source>Keep Windows on</source>
+            <translation>Windows の保存先</translation>
+        </message>
+        <message>
+            <source>The system drive has only %1 free. Windows needs about %2, and can't move later.</source>
+            <translation>システム ドライブの空きは %1 しかありません。Windows には約 %2 が必要で、後から移動することはできません。</translation>
+        </message>
+        <message>
+            <source>Windows needs about %1, and can't move to another drive later.</source>
+            <translation>Windows には約 %1 が必要で、後から別のドライブに移動することはできません。</translation>
+        </message>
+        <message>
+            <source>%1, %2 free</source>
+            <translation>%1、空き %2</translation>
+        </message>
     </context>
     <context>
         <name>PcCheck</name>
@@ -911,6 +946,10 @@
         <message>
             <source>%1 may still be able to go online. See Windows apps in Settings.</source>
             <translation>%1 はまだオンラインになれる可能性があります。設定の [Windows アプリ] を確認してください。</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on isn't there. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>保存先のドライブが見つからないため、Windows を起動できませんでした。ドライブが接続されていることを確認し、PC を再起動してから、もう一度お試しください。</translation>
         </message>
     </context>
     <context>
@@ -1745,6 +1784,30 @@
         <message>
             <source>The PC stopped without warning while Windows was being installed, more than once, so setup is waiting for you. Try again, or start over.</source>
             <translation>Windows のインストール中に PC が予告なく 2 回以上停止したため、セットアップは操作を待っています。もう一度試すか、最初からやり直してください。</translation>
+        </message>
+        <message>
+            <source>Windows is kept on another drive in this PC, and Wild OS can't find it. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>Windows はこの PC の別のドライブに保存されていますが、Wild OS がそのドライブを見つけられません。ドライブが接続されていることを確認し、PC を再起動してから、もう一度お試しください。</translation>
+        </message>
+        <message>
+            <source>That drive can't be used for Windows mode any more. Choose another one.</source>
+            <translation>そのドライブは Windows モードで使えなくなりました。別のドライブを選んでください。</translation>
+        </message>
+        <message>
+            <source>That drive has a folder called wildos-winmode that Windows mode didn't make. Rename the folder, or choose another drive.</source>
+            <translation>そのドライブには、Windows モードが作成したものではない wildos-winmode という名前のフォルダーがあります。フォルダーの名前を変更するか、別のドライブを選んでください。</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't make its folder on that drive. Choose another one.</source>
+            <translation>Windows モードは、そのドライブにフォルダーを作成できませんでした。別のドライブを選んでください。</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the drive it's kept on, which has %2.</source>
+            <translation>Windows モードの保存先のドライブには %1 の空きが必要ですが、現在の空きは %2 です。</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the system drive too, which has %2.</source>
+            <translation>Windows モードにはシステム ドライブにも %1 の空きが必要ですが、現在の空きは %2 です。</translation>
         </message>
     </context>
 </TS>

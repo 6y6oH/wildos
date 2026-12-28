@@ -191,6 +191,25 @@
             <source>Wild OS is in a virtual machine without it. Switch on nested virtualisation in the virtual machine's settings, then check again</source>
             <translation>Wild OS работает в виртуальной машине, где её нет. Включите вложенную виртуализацию в параметрах виртуальной машины и проверьте снова</translation>
         </message>
+        <message>
+            <source>About %1 needed. Windows goes on %2</source>
+            <translation>Нужно около %1. Место для Windows: %2</translation>
+        </message>
+        <message>
+            <source>About %1 needed. The system drive is too full, so Windows goes on %2</source>
+            <translation>Нужно около %1. На системном диске слишком мало места, поэтому Windows будет здесь: %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveName</name>
+        <message>
+            <source>System drive</source>
+            <translation>Системный диск</translation>
+        </message>
+        <message>
+            <source>Home drive</source>
+            <translation>Диск с личными папками</translation>
+        </message>
     </context>
     <context>
         <name>KeyField</name>
@@ -604,6 +623,22 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>Автоматически Windows на этом ПК ничего не получает. Выберите «%1».</translation>
         </message>
+        <message>
+            <source>Keep Windows on</source>
+            <translation>Где хранить Windows</translation>
+        </message>
+        <message>
+            <source>The system drive has only %1 free. Windows needs about %2, and can't move later.</source>
+            <translation>На системном диске свободно только %1. Windows нужно около %2, и позже перенести её нельзя.</translation>
+        </message>
+        <message>
+            <source>Windows needs about %1, and can't move to another drive later.</source>
+            <translation>Windows нужно около %1, и позже перенести её на другой диск нельзя.</translation>
+        </message>
+        <message>
+            <source>%1, %2 free</source>
+            <translation>%1, свободно %2</translation>
+        </message>
     </context>
     <context>
         <name>PcCheck</name>
@@ -911,6 +946,10 @@
         <message>
             <source>%1 may still be able to go online. See Windows apps in Settings.</source>
             <translation>Возможно, %1 по-прежнему может выходить в Интернет. Откройте «Приложения Windows» в Параметрах.</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on isn't there. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>Не удалось запустить Windows, так как диск, на котором она хранится, отсутствует. Проверьте, подключён ли диск, перезагрузите компьютер и повторите попытку.</translation>
         </message>
     </context>
     <context>
@@ -1745,6 +1784,30 @@
         <message>
             <source>The PC stopped without warning while Windows was being installed, more than once, so setup is waiting for you. Try again, or start over.</source>
             <translation>Во время установки Windows компьютер несколько раз неожиданно выключился, поэтому настройка ждёт вас. Попробуйте ещё раз или начните заново.</translation>
+        </message>
+        <message>
+            <source>Windows is kept on another drive in this PC, and Wild OS can't find it. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>Windows хранится на другом диске этого компьютера, и Wild OS не может его найти. Проверьте, подключён ли диск, перезагрузите компьютер и повторите попытку.</translation>
+        </message>
+        <message>
+            <source>That drive can't be used for Windows mode any more. Choose another one.</source>
+            <translation>Этот диск больше нельзя использовать для режима Windows. Выберите другой.</translation>
+        </message>
+        <message>
+            <source>That drive has a folder called wildos-winmode that Windows mode didn't make. Rename the folder, or choose another drive.</source>
+            <translation>На этом диске есть папка wildos-winmode, созданная не режимом Windows. Переименуйте её или выберите другой диск.</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't make its folder on that drive. Choose another one.</source>
+            <translation>Режиму Windows не удалось создать свою папку на этом диске. Выберите другой.</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the drive it's kept on, which has %2.</source>
+            <translation>Режиму Windows нужно %1 свободного места на диске, где он хранится, а там %2.</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the system drive too, which has %2.</source>
+            <translation>Режиму Windows нужно %1 свободного места и на системном диске, а там %2.</translation>
         </message>
     </context>
 </TS>

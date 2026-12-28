@@ -1126,6 +1126,10 @@
             <source>Finish an install that was cut off?</source>
             <translation>Kas viia katkenud paigaldus lõpule?</translation>
         </message>
+        <message>
+            <source>Change whether Wild OS looks for a sign-in page when it joins Wi-Fi?</source>
+            <translation>Kas muuta seda, kas Wild OS otsib Wi-Fi-ga ühendumisel sisselogimislehte?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>
@@ -1432,6 +1436,25 @@
         <message>
             <source>Security options</source>
             <translation>Turvavalikud</translation>
+        </message>
+    </context>
+    <context>
+        <name>SignInNotice</name>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Ava sisselogimisleht</translation>
+        </message>
+        <message>
+            <source>The internet won't work until you sign in on its page.</source>
+            <translation>Internet ei tööta enne, kui logid võrgu lehel sisse.</translation>
+        </message>
+        <message>
+            <source>The internet won't work on “%1” until you sign in on its page.</source>
+            <translation>Internet ei tööta võrgus „%1“ enne, kui logid võrgu lehel sisse.</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in</source>
+            <translation>See võrk nõuab sisselogimist</translation>
         </message>
     </context>
     <context>

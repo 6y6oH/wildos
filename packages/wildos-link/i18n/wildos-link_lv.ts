@@ -374,5 +374,9 @@
             <source>Hang up</source>
             <translation>Beigt zvanu</translation>
         </message>
+        <message>
+            <source>On the call, on %1</source>
+            <translation>Notiek zvans ierīcē %1</translation>
+        </message>
     </context>
 </TS>

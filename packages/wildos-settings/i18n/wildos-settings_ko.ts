@@ -10611,6 +10611,14 @@
             <source>Type Telugu in English letters as it sounds</source>
             <translation>텔루구어를 소리 나는 대로 영문자로 입력</translation>
         </message>
+        <message>
+            <source>Bangla (Jatiya 2018)</source>
+            <translation>벵골어(Jatiya 2018)</translation>
+        </message>
+        <message>
+            <source>The national keyboard, BDS 1738:2018. Press G before a vowel sign for the full vowel: G then F for আ</source>
+            <translation>방글라데시 표준 키보드, BDS 1738:2018. 모음 기호 앞에 G를 누르면 독립 모음이 입력됩니다. G 다음에 F를 누르면 আ</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardAdvancedPage</name>
@@ -11289,6 +11297,14 @@
             <source>Battery</source>
             <translation>배터리</translation>
         </message>
+        <message>
+            <source>Restart countdown</source>
+            <translation>다시 시작 카운트다운</translation>
+        </message>
+        <message>
+            <source>Before an update restarts this PC, also over the screen saver</source>
+            <translation>업데이트를 위해 이 PC가 다시 시작되기 전에 표시, 화면 보호기 위에도 표시</translation>
+        </message>
     </context>
     <context>
         <name>LockScreenPage</name>
@@ -11642,6 +11658,169 @@
         <message>
             <source>Cancel</source>
             <translation>취소</translation>
+        </message>
+    </context>
+    <context>
+        <name>MobileHotspotPage</name>
+        <message>
+            <source>2.4 GHz</source>
+            <translation>2.4GHz</translation>
+        </message>
+        <message>
+            <source>5 GHz</source>
+            <translation>5GHz</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Try again.</source>
+            <translation>변경된 내용이 없습니다. 다시 시도하세요.</translation>
+        </message>
+        <message>
+            <source>That didn't work</source>
+            <translation>작업을 완료하지 못했습니다</translation>
+        </message>
+        <message>
+            <source>The hotspot can't be turned on yet</source>
+            <translation>아직 핫스팟을 켤 수 없습니다</translation>
+        </message>
+        <message>
+            <source>This PC can't make a hotspot</source>
+            <translation>이 PC에서는 핫스팟을 만들 수 없습니다</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>모바일 핫스팟</translation>
+        </message>
+        <message>
+            <source>%1. Sharing %2.</source>
+            <translation>%1. %2 공유 중.</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi with phones, tablets and other PCs.</source>
+            <translation>이 PC의 인터넷을 Wi-Fi로 휴대폰, 태블릿 및 다른 PC와 공유합니다.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>켜짐</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>꺼짐</translation>
+        </message>
+        <message>
+            <source>Joining the hotspot</source>
+            <translation>핫스팟 연결</translation>
+        </message>
+        <message>
+            <source>Network name</source>
+            <translation>네트워크 이름</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>암호</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>숨기기</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>표시</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>변경</translation>
+        </message>
+        <message>
+            <source>QR code to join the hotspot</source>
+            <translation>핫스팟 연결용 QR 코드</translation>
+        </message>
+        <message>
+            <source>Point a phone's camera here to join</source>
+            <translation>휴대폰 카메라로 여기를 비추면 연결됩니다</translation>
+        </message>
+        <message>
+            <source>Options</source>
+            <translation>옵션</translation>
+        </message>
+        <message>
+            <source>Band</source>
+            <translation>대역</translation>
+        </message>
+        <message>
+            <source>The hotspot has to use the same band as the Wi-Fi network this PC is on.</source>
+            <translation>핫스팟은 이 PC가 연결된 Wi-Fi 네트워크와 같은 대역을 사용해야 합니다.</translation>
+        </message>
+        <message>
+            <source>5 GHz is faster nearby. 2.4 GHz reaches further and works with every device.</source>
+            <translation>5GHz는 가까운 거리에서 더 빠릅니다. 2.4GHz는 더 멀리까지 닿고 모든 장치에서 작동합니다.</translation>
+        </message>
+        <message>
+            <source>Any available</source>
+            <translation>사용 가능한 대역</translation>
+        </message>
+        <message>
+            <source>Turn off when no devices are connected</source>
+            <translation>연결된 장치가 없으면 끄기</translation>
+        </message>
+        <message>
+            <source>Saves power. The hotspot never turns on by itself.</source>
+            <translation>전원을 절약합니다. 핫스팟이 저절로 켜지는 일은 없습니다.</translation>
+        </message>
+        <message>
+            <source>After 5 minutes</source>
+            <translation>5분 후</translation>
+        </message>
+        <message>
+            <source>After 15 minutes</source>
+            <translation>15분 후</translation>
+        </message>
+        <message>
+            <source>After 1 hour</source>
+            <translation>1시간 후</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>안 함</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall keeps them out of this PC's shared files and everything else on it.</source>
+            <translation>연결한 장치는 이 PC의 인터넷을 사용하며, VPN이 켜져 있으면 VPN도 함께 사용합니다. 방화벽이 이 PC의 공유 파일과 다른 모든 항목에 대한 접근을 막습니다.</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall is off, so they can also reach anything this PC shares.</source>
+            <translation>연결한 장치는 이 PC의 인터넷을 사용하며, VPN이 켜져 있으면 VPN도 함께 사용합니다. 방화벽이 꺼져 있어 이 PC가 공유하는 모든 항목에도 접근할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Disconnect from %1?</source>
+            <translation>%1에서 연결을 끊을까요?</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can't stay on a network while it makes a hotspot. The PC leaves %1 while the hotspot is on and keeps using %2 for its internet. It joins %1 again when you turn the hotspot off.</source>
+            <translation>이 PC의 Wi-Fi 카드는 핫스팟을 사용하는 동안 네트워크 연결을 유지할 수 없습니다. 핫스팟이 켜져 있는 동안 %1 연결이 끊어지고 인터넷에는 계속 %2 연결을 사용합니다. 핫스팟을 끄면 %1에 다시 연결됩니다.</translation>
+        </message>
+        <message>
+            <source>Turn on hotspot</source>
+            <translation>핫스팟 켜기</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>취소</translation>
+        </message>
+        <message>
+            <source>Hotspot name and password</source>
+            <translation>핫스팟 이름 및 암호</translation>
+        </message>
+        <message>
+            <source>Devices that are connected now have to join again with the new details.</source>
+            <translation>지금 연결된 장치는 새 이름과 암호로 다시 연결해야 합니다.</translation>
+        </message>
+        <message>
+            <source>Anyone with the password can use this PC's internet.</source>
+            <translation>암호를 아는 사람은 누구나 이 PC의 인터넷을 사용할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>저장</translation>
         </message>
     </context>
     <context>
@@ -12506,6 +12685,14 @@
             <source>Needs the password to be remembered</source>
             <translation>암호를 기억해야 합니다</translation>
         </message>
+        <message>
+            <source>Notice sign-in pages</source>
+            <translation>로그인 페이지 감지</translation>
+        </message>
+        <message>
+            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
+            <translation>호텔 및 카페 Wi-Fi용입니다. Wi-Fi 네트워크에 연결할 때마다 wildos.io에 확인하며, 사용자에 대한 정보는 보내지 않습니다.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12612,6 +12799,22 @@
         <message>
             <source>Use this one first</source>
             <translation>이것을 먼저 사용</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>이 네트워크는 로그인이 필요합니다.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>로그인 페이지 열기</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>모바일 핫스팟</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>이 PC의 인터넷을 Wi-Fi로 공유</translation>
         </message>
     </context>
     <context>
@@ -12760,6 +12963,10 @@
             <source>The VPN was not changed</source>
             <translation>VPN이 변경되지 않았습니다</translation>
         </message>
+        <message>
+            <source>The sign-in page choice was not changed</source>
+            <translation>로그인 페이지 설정이 변경되지 않았습니다</translation>
+        </message>
     </context>
     <context>
         <name>NetworkSummary</name>
@@ -12794,6 +13001,10 @@
         <message>
             <source>Wired connection</source>
             <translation>유선 연결</translation>
+        </message>
+        <message>
+            <source>Sign-in needed</source>
+            <translation>로그인 필요</translation>
         </message>
     </context>
     <context>
@@ -14051,6 +14262,14 @@
             <source>Find out why the internet, sound or updates don't work</source>
             <translation>인터넷, 소리 또는 업데이트가 작동하지 않는 이유를 알아봅니다</translation>
         </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>모바일 핫스팟</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>이 PC의 인터넷을 Wi-Fi로 공유</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -14089,10 +14308,6 @@
         <message>
             <source>Connected</source>
             <translation>연결됨</translation>
-        </message>
-        <message>
-            <source>On your phone, open Settings &gt; Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
-            <translation>휴대폰에서 설정 &gt; 컴퓨터를 열고 페어링을 선택하세요. Bluetooth를 켜고 두 장치를 같은 Wi-Fi에 연결하거나 케이블로 연결하세요.</translation>
         </message>
         <message>
             <source>Link with %1?</source>
@@ -14145,6 +14360,10 @@
         <message>
             <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>그 PC에서도 설정 &gt; 개인 정보 및 보안 &gt; 방화벽에서 해당 네트워크가 홈으로 설정되어 있습니다.</translation>
+        </message>
+        <message>
+            <source>On your phone, open Settings &gt; Computer and choose Pair. On Android, open Wild OS Link and choose Link a PC. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
+            <translation>휴대폰에서 설정 &gt; 컴퓨터를 열고 페어링을 선택하세요. Android에서는 Wild OS Link를 열고 PC 연결을 선택하세요. Bluetooth를 켜 둔 채 두 장치를 같은 Wi-Fi에 연결하거나 케이블로 연결하세요.</translation>
         </message>
     </context>
     <context>
@@ -14600,10 +14819,6 @@
             <translation>휴대폰의 알림, 문자, 전화를 여기에서 확인하고, 클립보드와 파일을 공유하고, 핫스팟으로 사용하세요. 다른 Wild OS PC를 연결하면 한쪽에서 복사하고 다른 쪽에서 붙여넣거나 서로 파일을 보낼 수 있습니다. 계정 없이 두 장치 간에 직접 작동합니다.</translation>
         </message>
         <message>
-            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
-            <translation>연결된 장치는 실험적인 기능입니다. 휴대폰에는 Wild OS Mobile이 필요하고, PC는 홈으로 설정된 네트워크에 있어야 합니다.</translation>
-        </message>
-        <message>
             <source>Link a device</source>
             <translation>장치 연결</translation>
         </message>
@@ -14654,6 +14869,22 @@
         <message>
             <source>The two PCs forget each other, on both sides. You can link them again at any time.</source>
             <translation>두 PC가 양쪽에서 서로를 잊습니다. 언제든지 다시 연결할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Linked devices is experimental. Phones need Wild OS Mobile, or the Wild OS Link app on Android. PCs need to be on a network marked Home.</source>
+            <translation>연결된 장치는 실험적 기능입니다. 휴대폰에는 Wild OS Mobile 또는 Android용 Wild OS Link 앱이 필요합니다. PC는 홈으로 설정된 네트워크에 연결되어 있어야 합니다.</translation>
+        </message>
+        <message>
+            <source>Android</source>
+            <translation>Android</translation>
+        </message>
+        <message>
+            <source>See who is calling, answer or decline, and reply to texts. The call itself stays on the phone</source>
+            <translation>누가 전화했는지 확인하고, 받거나 거절하고, 문자에 답장하세요. 통화 자체는 휴대폰에서 이루어집니다</translation>
+        </message>
+        <message>
+            <source>Copy here, paste on the phone. To send the phone's, tap Send clipboard there</source>
+            <translation>여기에서 복사하고 휴대폰에서 붙여넣으세요. 휴대폰의 클립보드를 보내려면 휴대폰에서 클립보드 보내기를 탭하세요</translation>
         </message>
     </context>
     <context>
@@ -26230,6 +26461,10 @@
         <message>
             <source>Border colour</source>
             <translation>테두리 색</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on wasn't there</source>
+            <translation>Windows가 저장된 드라이브가 없어 Windows를 시작할 수 없었습니다</translation>
         </message>
     </context>
     <context>

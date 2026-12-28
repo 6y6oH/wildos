@@ -191,6 +191,25 @@
             <source>Wild OS is in a virtual machine without it. Switch on nested virtualisation in the virtual machine's settings, then check again</source>
             <translation>Wild OS darbojas virtuālajā mašīnā, kurā tās nav. Virtuālās mašīnas iestatījumos ieslēdziet ligzdoto virtualizāciju un pārbaudiet vēlreiz</translation>
         </message>
+        <message>
+            <source>About %1 needed. Windows goes on %2</source>
+            <translation>Nepieciešams aptuveni %1. Windows vieta: %2</translation>
+        </message>
+        <message>
+            <source>About %1 needed. The system drive is too full, so Windows goes on %2</source>
+            <translation>Nepieciešams aptuveni %1. Sistēmas diskā ir pārāk maz vietas, tāpēc Windows atradīsies šeit: %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveName</name>
+        <message>
+            <source>System drive</source>
+            <translation>Sistēmas disks</translation>
+        </message>
+        <message>
+            <source>Home drive</source>
+            <translation>Personīgo mapju disks</translation>
+        </message>
     </context>
     <context>
         <name>KeyField</name>
@@ -604,6 +623,22 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>Automātiski šajā datorā Windows neko nepiešķir. Tā vietā izvēlieties “%1”.</translation>
         </message>
+        <message>
+            <source>Keep Windows on</source>
+            <translation>Kur glabāt Windows</translation>
+        </message>
+        <message>
+            <source>The system drive has only %1 free. Windows needs about %2, and can't move later.</source>
+            <translation>Sistēmas diskā brīvi ir tikai %1. Windows nepieciešams aptuveni %2, un vēlāk to nevar pārvietot.</translation>
+        </message>
+        <message>
+            <source>Windows needs about %1, and can't move to another drive later.</source>
+            <translation>Windows nepieciešams aptuveni %1, un vēlāk to nevar pārvietot uz citu disku.</translation>
+        </message>
+        <message>
+            <source>%1, %2 free</source>
+            <translation>%1, brīvi %2</translation>
+        </message>
     </context>
     <context>
         <name>PcCheck</name>
@@ -911,6 +946,10 @@
         <message>
             <source>%1 may still be able to go online. See Windows apps in Settings.</source>
             <translation>%1, iespējams, joprojām var piekļūt internetam. Skatiet sadaļu Windows lietotnes iestatījumos.</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on isn't there. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>Windows neizdevās startēt, jo nav diska, kurā tā tiek glabāta. Pārbaudiet, vai disks ir pievienots, restartējiet datoru un mēģiniet vēlreiz.</translation>
         </message>
     </context>
     <context>
@@ -1745,6 +1784,30 @@
         <message>
             <source>The PC stopped without warning while Windows was being installed, more than once, so setup is waiting for you. Try again, or start over.</source>
             <translation>Windows instalēšanas laikā dators vairāk nekā vienu reizi negaidīti apstājās, tāpēc iestatīšana gaida jūs. Mēģiniet vēlreiz vai sāciet no sākuma.</translation>
+        </message>
+        <message>
+            <source>Windows is kept on another drive in this PC, and Wild OS can't find it. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>Windows tiek glabāta citā šī datora diskā, un Wild OS to nevar atrast. Pārbaudiet, vai disks ir pievienots, restartējiet datoru un mēģiniet vēlreiz.</translation>
+        </message>
+        <message>
+            <source>That drive can't be used for Windows mode any more. Choose another one.</source>
+            <translation>Šo disku vairs nevar izmantot Windows režīmam. Izvēlieties citu.</translation>
+        </message>
+        <message>
+            <source>That drive has a folder called wildos-winmode that Windows mode didn't make. Rename the folder, or choose another drive.</source>
+            <translation>Šajā diskā ir mape wildos-winmode, ko nav izveidojis Windows režīms. Pārdēvējiet mapi vai izvēlieties citu disku.</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't make its folder on that drive. Choose another one.</source>
+            <translation>Windows režīmam neizdevās izveidot savu mapi šajā diskā. Izvēlieties citu.</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the drive it's kept on, which has %2.</source>
+            <translation>Windows režīmam nepieciešams %1 brīvas vietas diskā, kurā tas tiek glabāts, bet tajā ir %2.</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the system drive too, which has %2.</source>
+            <translation>Windows režīmam nepieciešams %1 brīvas vietas arī sistēmas diskā, bet tajā ir %2.</translation>
         </message>
     </context>
 </TS>

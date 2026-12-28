@@ -1303,6 +1303,38 @@
             <source>Right-click a game to play, hide or uninstall it</source>
             <translation>انقر بزر الماوس الأيمن فوق لعبة لتشغيلها أو إخفائها أو إلغاء تثبيتها</translation>
         </message>
+        <message>
+            <source>A browser you can set up your way</source>
+            <translation>متصفح تضبطه على طريقتك</translation>
+        </message>
+        <message>
+            <source>Vivaldi is a web browser built on the same engine as Chrome, with tabs that stack and tile, a built-in mail client and calendar, and almost everything in it can be moved or turned off. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>‏Vivaldi متصفح ويب مبني على المحرك نفسه الذي يستخدمه Chrome، بعلامات تبويب يمكن تجميعها وعرضها جنبًا إلى جنب، وبريد وتقويم مدمجين، ويمكن نقل كل شيء فيه تقريبًا أو إيقافه. ويمكنه استيراد الإشارات المرجعية وكلمات المرور من Edge أو Chrome.</translation>
+        </message>
+        <message>
+            <source>A browser with a built-in VPN</source>
+            <translation>متصفح مزوّد بـ VPN مدمج</translation>
+        </message>
+        <message>
+            <source>Opera is a web browser built on the same engine as Chrome, with a free browser VPN, an ad blocker and messengers in its sidebar. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>‏Opera متصفح ويب مبني على المحرك نفسه الذي يستخدمه Chrome، مع VPN مجاني للمتصفح ومانع إعلانات وتطبيقات مراسلة في شريطه الجانبي. ويمكنه استيراد الإشارات المرجعية وكلمات المرور من Edge أو Chrome.</translation>
+        </message>
+        <message>
+            <source>Google's web browser</source>
+            <translation>متصفح الويب من Google</translation>
+        </message>
+        <message>
+            <source>Google Chrome is Google's web browser. Sign in with your Google account and your bookmarks, passwords and extensions come with you.</source>
+            <translation>‏Google Chrome هو متصفح الويب من Google. سجّل الدخول بحسابك على Google لتنتقل معك إشاراتك المرجعية وكلمات مرورك وإضافاتك.</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>الكاميرا</translation>
+        </message>
+        <message>
+            <source>Photos and videos.</source>
+            <translation>صور ومقاطع فيديو.</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

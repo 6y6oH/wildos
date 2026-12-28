@@ -1303,6 +1303,38 @@
             <source>Right-click a game to play, hide or uninstall it</source>
             <translation>Spustelėkite žaidimą dešiniuoju pelės mygtuku, kad jį žaistumėte, paslėptumėte ar pašalintumėte</translation>
         </message>
+        <message>
+            <source>A browser you can set up your way</source>
+            <translation>Naršyklė, kurią galite susitvarkyti savaip</translation>
+        </message>
+        <message>
+            <source>Vivaldi is a web browser built on the same engine as Chrome, with tabs that stack and tile, a built-in mail client and calendar, and almost everything in it can be moved or turned off. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Vivaldi yra žiniatinklio naršyklė, sukurta naudojant tą patį variklį kaip Chrome. Korteles joje galima grupuoti ir išdėstyti greta, yra įtaisytas paštas ir kalendorius, o beveik viską galima perkelti arba išjungti. Ji gali importuoti jūsų žymes ir slaptažodžius iš Edge arba Chrome.</translation>
+        </message>
+        <message>
+            <source>A browser with a built-in VPN</source>
+            <translation>Naršyklė su įtaisytu VPN</translation>
+        </message>
+        <message>
+            <source>Opera is a web browser built on the same engine as Chrome, with a free browser VPN, an ad blocker and messengers in its sidebar. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Opera yra žiniatinklio naršyklė, sukurta naudojant tą patį variklį kaip Chrome, su nemokamu naršyklės VPN, reklamų blokavimo priemone ir pokalbių programomis šoninėje juostoje. Ji gali importuoti jūsų žymes ir slaptažodžius iš Edge arba Chrome.</translation>
+        </message>
+        <message>
+            <source>Google's web browser</source>
+            <translation>Google žiniatinklio naršyklė</translation>
+        </message>
+        <message>
+            <source>Google Chrome is Google's web browser. Sign in with your Google account and your bookmarks, passwords and extensions come with you.</source>
+            <translation>Google Chrome yra Google žiniatinklio naršyklė. Prisijunkite su savo Google paskyra, ir jūsų žymės, slaptažodžiai bei plėtiniai bus kartu su jumis.</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>Kamera</translation>
+        </message>
+        <message>
+            <source>Photos and videos.</source>
+            <translation>Nuotraukos ir vaizdo įrašai.</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

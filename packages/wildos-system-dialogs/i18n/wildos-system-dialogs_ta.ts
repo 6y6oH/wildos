@@ -1126,6 +1126,10 @@
             <source>Finish an install that was cut off?</source>
             <translation>பாதியில் நின்ற நிறுவலை முடிக்கவா?</translation>
         </message>
+        <message>
+            <source>Change whether Wild OS looks for a sign-in page when it joins Wi-Fi?</source>
+            <translation>Wi-Fi இல் இணையும்போது Wild OS உள்நுழைவுப் பக்கத்தைத் தேடுமா என்பதை மாற்றவா?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>
@@ -1432,6 +1436,25 @@
         <message>
             <source>Security options</source>
             <translation>பாதுகாப்பு விருப்பங்கள்</translation>
+        </message>
+    </context>
+    <context>
+        <name>SignInNotice</name>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>உள்நுழைவுப் பக்கத்தைத் திற</translation>
+        </message>
+        <message>
+            <source>The internet won't work until you sign in on its page.</source>
+            <translation>நெட்வொர்க்கின் பக்கத்தில் நீங்கள் உள்நுழையும் வரை இணையம் வேலை செய்யாது.</translation>
+        </message>
+        <message>
+            <source>The internet won't work on “%1” until you sign in on its page.</source>
+            <translation>“%1” இன் பக்கத்தில் நீங்கள் உள்நுழையும் வரை அதில் இணையம் வேலை செய்யாது.</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in</source>
+            <translation>இந்த நெட்வொர்க்கில் நீங்கள் உள்நுழைய வேண்டும்</translation>
         </message>
     </context>
     <context>

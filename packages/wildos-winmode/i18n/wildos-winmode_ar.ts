@@ -191,6 +191,25 @@
             <source>Wild OS is in a virtual machine without it. Switch on nested virtualisation in the virtual machine's settings, then check again</source>
             <translation>يعمل Wild OS داخل جهاز افتراضي لا يوفرها. شغّل المحاكاة الافتراضية المتداخلة في إعدادات الجهاز الافتراضي، ثم تحقق مرة أخرى</translation>
         </message>
+        <message>
+            <source>About %1 needed. Windows goes on %2</source>
+            <translation>يلزم نحو %1. سيوضع Windows على %2</translation>
+        </message>
+        <message>
+            <source>About %1 needed. The system drive is too full, so Windows goes on %2</source>
+            <translation>يلزم نحو %1. محرك أقراص النظام ممتلئ أكثر من اللازم، لذا سيوضع Windows على %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveName</name>
+        <message>
+            <source>System drive</source>
+            <translation>محرك أقراص النظام</translation>
+        </message>
+        <message>
+            <source>Home drive</source>
+            <translation>محرك أقراص المجلدات الشخصية</translation>
+        </message>
     </context>
     <context>
         <name>KeyField</name>
@@ -604,6 +623,22 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>لا يمنح الوضع التلقائي Windows أي شيء على هذا الكمبيوتر. اختر "%1" بدلاً من ذلك.</translation>
         </message>
+        <message>
+            <source>Keep Windows on</source>
+            <translation>مكان حفظ Windows</translation>
+        </message>
+        <message>
+            <source>The system drive has only %1 free. Windows needs about %2, and can't move later.</source>
+            <translation>لم يتبقَّ على محرك أقراص النظام سوى %1. يحتاج Windows إلى نحو %2، ولا يمكن نقله لاحقًا.</translation>
+        </message>
+        <message>
+            <source>Windows needs about %1, and can't move to another drive later.</source>
+            <translation>يحتاج Windows إلى نحو %1، ولا يمكن نقله إلى محرك أقراص آخر لاحقًا.</translation>
+        </message>
+        <message>
+            <source>%1, %2 free</source>
+            <translation>%1، %2 متاحة</translation>
+        </message>
     </context>
     <context>
         <name>PcCheck</name>
@@ -911,6 +946,10 @@
         <message>
             <source>%1 may still be able to go online. See Windows apps in Settings.</source>
             <translation>قد يظل %1 قادرًا على الاتصال بالإنترنت. راجع تطبيقات Windows في الإعدادات.</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on isn't there. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>تعذّر بدء Windows لأن محرك الأقراص المحفوظ عليه غير موجود. تأكد من توصيل محرك الأقراص وأعد تشغيل الكمبيوتر، ثم حاول مرة أخرى.</translation>
         </message>
     </context>
     <context>
@@ -1745,6 +1784,30 @@
         <message>
             <source>The PC stopped without warning while Windows was being installed, more than once, so setup is waiting for you. Try again, or start over.</source>
             <translation>توقف الكمبيوتر دون سابق إنذار أثناء تثبيت Windows أكثر من مرة، لذلك ينتظرك الإعداد. حاول مرة أخرى أو ابدأ من جديد.</translation>
+        </message>
+        <message>
+            <source>Windows is kept on another drive in this PC, and Wild OS can't find it. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>‏Windows محفوظ على محرك أقراص آخر في هذا الكمبيوتر، ولا يستطيع Wild OS العثور عليه. تأكد من توصيل محرك الأقراص وأعد تشغيل الكمبيوتر، ثم حاول مرة أخرى.</translation>
+        </message>
+        <message>
+            <source>That drive can't be used for Windows mode any more. Choose another one.</source>
+            <translation>لم يعد من الممكن استخدام محرك الأقراص هذا لوضع Windows. اختر محركًا آخر.</translation>
+        </message>
+        <message>
+            <source>That drive has a folder called wildos-winmode that Windows mode didn't make. Rename the folder, or choose another drive.</source>
+            <translation>يوجد على محرك الأقراص هذا مجلد باسم wildos-winmode لم ينشئه وضع Windows. أعد تسمية المجلد، أو اختر محرك أقراص آخر.</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't make its folder on that drive. Choose another one.</source>
+            <translation>تعذّر على وضع Windows إنشاء مجلده على محرك الأقراص هذا. اختر محركًا آخر.</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the drive it's kept on, which has %2.</source>
+            <translation>يحتاج وضع Windows إلى مساحة متاحة قدرها %1 على محرك الأقراص المحفوظ عليه، والمتاح فيه %2.</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the system drive too, which has %2.</source>
+            <translation>يحتاج وضع Windows أيضًا إلى مساحة متاحة قدرها %1 على محرك أقراص النظام، والمتاح فيه %2.</translation>
         </message>
     </context>
 </TS>

@@ -10611,6 +10611,14 @@
             <source>Type Telugu in English letters as it sounds</source>
             <translation>Írjon teluguul latin betűkkel, ahogy hangzik</translation>
         </message>
+        <message>
+            <source>Bangla (Jatiya 2018)</source>
+            <translation>Bangla (Jatiya 2018)</translation>
+        </message>
+        <message>
+            <source>The national keyboard, BDS 1738:2018. Press G before a vowel sign for the full vowel: G then F for আ</source>
+            <translation>A nemzeti billentyűzetkiosztás, BDS 1738:2018. Önálló magánhangzóhoz nyomja le a G billentyűt a magánhangzójel előtt: az আ betűhöz G, majd F</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardAdvancedPage</name>
@@ -11289,6 +11297,14 @@
             <source>Battery</source>
             <translation>Akkumulátor</translation>
         </message>
+        <message>
+            <source>Restart countdown</source>
+            <translation>Visszaszámlálás újraindítás előtt</translation>
+        </message>
+        <message>
+            <source>Before an update restarts this PC, also over the screen saver</source>
+            <translation>Mielőtt egy frissítés újraindítja a számítógépet, a képernyővédő felett is</translation>
+        </message>
     </context>
     <context>
         <name>LockScreenPage</name>
@@ -11642,6 +11658,169 @@
         <message>
             <source>Cancel</source>
             <translation>Mégse</translation>
+        </message>
+    </context>
+    <context>
+        <name>MobileHotspotPage</name>
+        <message>
+            <source>2.4 GHz</source>
+            <translation>2,4 GHz</translation>
+        </message>
+        <message>
+            <source>5 GHz</source>
+            <translation>5 GHz</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Try again.</source>
+            <translation>Semmi sem változott. Próbálja újra.</translation>
+        </message>
+        <message>
+            <source>That didn't work</source>
+            <translation>Ez nem sikerült</translation>
+        </message>
+        <message>
+            <source>The hotspot can't be turned on yet</source>
+            <translation>A hotspot még nem kapcsolható be</translation>
+        </message>
+        <message>
+            <source>This PC can't make a hotspot</source>
+            <translation>Ez a számítógép nem tud hotspotot létrehozni</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Mobil hotspot</translation>
+        </message>
+        <message>
+            <source>%1. Sharing %2.</source>
+            <translation>%1. Megosztva: %2.</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi with phones, tablets and other PCs.</source>
+            <translation>Ossza meg a számítógép internetkapcsolatát Wi-Fi-n telefonokkal, táblagépekkel és más számítógépekkel.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Be</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Ki</translation>
+        </message>
+        <message>
+            <source>Joining the hotspot</source>
+            <translation>Csatlakozás a hotspothoz</translation>
+        </message>
+        <message>
+            <source>Network name</source>
+            <translation>Hálózat neve</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Jelszó</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Elrejtés</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Megjelenítés</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Módosítás</translation>
+        </message>
+        <message>
+            <source>QR code to join the hotspot</source>
+            <translation>QR-kód a hotspothoz való csatlakozáshoz</translation>
+        </message>
+        <message>
+            <source>Point a phone's camera here to join</source>
+            <translation>A csatlakozáshoz irányítsa ide a telefon kameráját</translation>
+        </message>
+        <message>
+            <source>Options</source>
+            <translation>Beállítások</translation>
+        </message>
+        <message>
+            <source>Band</source>
+            <translation>Frekvenciasáv</translation>
+        </message>
+        <message>
+            <source>The hotspot has to use the same band as the Wi-Fi network this PC is on.</source>
+            <translation>A hotspotnak ugyanazt a sávot kell használnia, mint annak a Wi-Fi-hálózatnak, amelyhez a számítógép csatlakozik.</translation>
+        </message>
+        <message>
+            <source>5 GHz is faster nearby. 2.4 GHz reaches further and works with every device.</source>
+            <translation>Az 5 GHz közelről gyorsabb. A 2,4 GHz messzebbre elér, és minden eszközzel működik.</translation>
+        </message>
+        <message>
+            <source>Any available</source>
+            <translation>Bármelyik elérhető</translation>
+        </message>
+        <message>
+            <source>Turn off when no devices are connected</source>
+            <translation>Kikapcsolás, ha nincs csatlakoztatott eszköz</translation>
+        </message>
+        <message>
+            <source>Saves power. The hotspot never turns on by itself.</source>
+            <translation>Energiát takarít meg. A hotspot soha nem kapcsol be magától.</translation>
+        </message>
+        <message>
+            <source>After 5 minutes</source>
+            <translation>5 perc után</translation>
+        </message>
+        <message>
+            <source>After 15 minutes</source>
+            <translation>15 perc után</translation>
+        </message>
+        <message>
+            <source>After 1 hour</source>
+            <translation>1 óra után</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>Soha</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall keeps them out of this PC's shared files and everything else on it.</source>
+            <translation>A csatlakozó eszközök a számítógép internetkapcsolatát használják, a VPN-t is, ha be van kapcsolva. A tűzfal nem engedi őket a számítógép megosztott fájljaihoz és semmi máshoz rajta.</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall is off, so they can also reach anything this PC shares.</source>
+            <translation>A csatlakozó eszközök a számítógép internetkapcsolatát használják, a VPN-t is, ha be van kapcsolva. A tűzfal ki van kapcsolva, ezért mindent elérnek, amit a számítógép megoszt.</translation>
+        </message>
+        <message>
+            <source>Disconnect from %1?</source>
+            <translation>Leválasztja a következőről: %1?</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can't stay on a network while it makes a hotspot. The PC leaves %1 while the hotspot is on and keeps using %2 for its internet. It joins %1 again when you turn the hotspot off.</source>
+            <translation>A számítógép Wi-Fi-kártyája nem tud hálózaton maradni, amíg hotspotot működtet. Amíg a hotspot be van kapcsolva, a számítógép lecsatlakozik erről: %1, és ezen keresztül éri el az internetet: %2. A hotspot kikapcsolása után újra csatlakozik ehhez: %1.</translation>
+        </message>
+        <message>
+            <source>Turn on hotspot</source>
+            <translation>Hotspot bekapcsolása</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Mégse</translation>
+        </message>
+        <message>
+            <source>Hotspot name and password</source>
+            <translation>A hotspot neve és jelszava</translation>
+        </message>
+        <message>
+            <source>Devices that are connected now have to join again with the new details.</source>
+            <translation>A most csatlakoztatott eszközöknek az új adatokkal újra csatlakozniuk kell.</translation>
+        </message>
+        <message>
+            <source>Anyone with the password can use this PC's internet.</source>
+            <translation>A jelszó birtokában bárki használhatja a számítógép internetkapcsolatát.</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Mentés</translation>
         </message>
     </context>
     <context>
@@ -12506,6 +12685,14 @@
             <source>Needs the password to be remembered</source>
             <translation>Ehhez meg kell jegyezni a jelszót</translation>
         </message>
+        <message>
+            <source>Notice sign-in pages</source>
+            <translation>Bejelentkezési oldalak észlelése</translation>
+        </message>
+        <message>
+            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
+            <translation>Szállodai és kávézói Wi-Fi-hez. Minden Wi-Fi-csatlakozáskor lekérdezi a wildos.io címet, és semmit sem küld Önről.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12612,6 +12799,22 @@
         <message>
             <source>Use this one first</source>
             <translation>Ezt használja elsőként</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>Ehhez a hálózathoz be kell jelentkeznie.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Bejelentkezési oldal megnyitása</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Mobil hotspot</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>A számítógép internetkapcsolatának megosztása Wi-Fi-n</translation>
         </message>
     </context>
     <context>
@@ -12760,6 +12963,10 @@
             <source>The VPN was not changed</source>
             <translation>A VPN nem módosult</translation>
         </message>
+        <message>
+            <source>The sign-in page choice was not changed</source>
+            <translation>A bejelentkezési oldalak beállítása nem változott</translation>
+        </message>
     </context>
     <context>
         <name>NetworkSummary</name>
@@ -12794,6 +13001,10 @@
         <message>
             <source>Wired connection</source>
             <translation>Vezetékes kapcsolat</translation>
+        </message>
+        <message>
+            <source>Sign-in needed</source>
+            <translation>Bejelentkezés szükséges</translation>
         </message>
     </context>
     <context>
@@ -14051,6 +14262,14 @@
             <source>Find out why the internet, sound or updates don't work</source>
             <translation>Derítse ki, miért nem működik az internet, a hang vagy a frissítés</translation>
         </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Mobil hotspot</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>A számítógép internetkapcsolatának megosztása Wi-Fi-n</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -14089,10 +14308,6 @@
         <message>
             <source>Connected</source>
             <translation>Csatlakoztatva</translation>
-        </message>
-        <message>
-            <source>On your phone, open Settings &gt; Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
-            <translation>A telefonon nyissa meg a Beállítások &gt; Számítógép részt, és válassza a Párosítás lehetőséget. Tartsa bekapcsolva a Bluetootht, és legyen mindkettő ugyanazon a Wi-Fi-n, vagy kösse össze őket kábellel.</translation>
         </message>
         <message>
             <source>Link with %1?</source>
@@ -14145,6 +14360,10 @@
         <message>
             <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>Ez a hálózat ott is Otthoni jelölésű, itt: Beállítások &gt; Adatvédelem és biztonság &gt; Tűzfal.</translation>
+        </message>
+        <message>
+            <source>On your phone, open Settings &gt; Computer and choose Pair. On Android, open Wild OS Link and choose Link a PC. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
+            <translation>A telefonon nyissa meg a Beállítások &gt; Számítógép részt, és válassza a Párosítás lehetőséget. Androidon nyissa meg a Wild OS Link alkalmazást, és válassza a Számítógép társítása lehetőséget. A Bluetooth maradjon bekapcsolva, és mindkét eszköz legyen ugyanazon a Wi-Fi-n, vagy kösse össze őket kábellel.</translation>
         </message>
     </context>
     <context>
@@ -14600,10 +14819,6 @@
             <translation>Itt láthatja telefonja értesítéseit, üzeneteit és hívásait, megoszthatja a vágólapot és a fájlokat, és hotspotként használhatja. Társítson egy másik Wild OS-es számítógépet, hogy az egyiken másoljon és a másikon illesszen be, és fájlokat küldjön közöttük. Közvetlenül a kettő között működik, fiók nélkül.</translation>
         </message>
         <message>
-            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
-            <translation>A Társított eszközök kísérleti funkció. A telefonokhoz Wild OS Mobile kell, a számítógépeknek pedig Otthoni jelölésű hálózaton kell lenniük.</translation>
-        </message>
-        <message>
             <source>Link a device</source>
             <translation>Eszköz társítása</translation>
         </message>
@@ -14654,6 +14869,22 @@
         <message>
             <source>The two PCs forget each other, on both sides. You can link them again at any time.</source>
             <translation>A két számítógép mindkét oldalon elfelejti egymást. Bármikor újra társíthatja őket.</translation>
+        </message>
+        <message>
+            <source>Linked devices is experimental. Phones need Wild OS Mobile, or the Wild OS Link app on Android. PCs need to be on a network marked Home.</source>
+            <translation>A Társított eszközök kísérleti funkció. A telefonokon Wild OS Mobile vagy Androidon a Wild OS Link alkalmazás kell. A számítógépeknek Otthoni jelölésű hálózaton kell lenniük.</translation>
+        </message>
+        <message>
+            <source>Android</source>
+            <translation>Android</translation>
+        </message>
+        <message>
+            <source>See who is calling, answer or decline, and reply to texts. The call itself stays on the phone</source>
+            <translation>Láthatja, ki hívja, fogadhatja vagy elutasíthatja a hívást, és válaszolhat az üzenetekre. Maga a hívás a telefonon marad</translation>
+        </message>
+        <message>
+            <source>Copy here, paste on the phone. To send the phone's, tap Send clipboard there</source>
+            <translation>Másolja itt, illessze be a telefonon. A telefon vágólapjának küldéséhez koppintson ott a Vágólap küldése gombra</translation>
         </message>
     </context>
     <context>
@@ -26230,6 +26461,10 @@
         <message>
             <source>Border colour</source>
             <translation>Szegély színe</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on wasn't there</source>
+            <translation>A Windows nem tudott elindulni, mert hiányzott a meghajtó, amelyen található</translation>
         </message>
     </context>
     <context>

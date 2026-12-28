@@ -374,5 +374,9 @@
             <source>Hang up</source>
             <translation>วางสาย</translation>
         </message>
+        <message>
+            <source>On the call, on %1</source>
+            <translation>กำลังคุยสายบน %1</translation>
+        </message>
     </context>
 </TS>

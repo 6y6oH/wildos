@@ -374,5 +374,9 @@
             <source>Hang up</source>
             <translation>Baigti skambutį</translation>
         </message>
+        <message>
+            <source>On the call, on %1</source>
+            <translation>Kalbama įrenginyje %1</translation>
+        </message>
     </context>
 </TS>

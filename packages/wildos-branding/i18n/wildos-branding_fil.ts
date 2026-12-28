@@ -1293,6 +1293,14 @@
             <source>Dark mode</source>
             <translation>Dark mode</translation>
         </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Mobile hotspot</translation>
+        </message>
+        <message>
+            <source>Hotspot settings</source>
+            <translation>Mga setting ng hotspot</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>

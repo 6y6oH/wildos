@@ -374,5 +374,9 @@
             <source>Hang up</source>
             <translation>Завершити виклик</translation>
         </message>
+        <message>
+            <source>On the call, on %1</source>
+            <translation>Триває виклик на пристрої %1</translation>
+        </message>
     </context>
 </TS>

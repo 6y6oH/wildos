@@ -1303,6 +1303,38 @@
             <source>Right-click a game to play, hide or uninstall it</source>
             <translation>คลิกขวาที่เกมเพื่อเล่น ซ่อน หรือถอนการติดตั้ง</translation>
         </message>
+        <message>
+            <source>A browser you can set up your way</source>
+            <translation>เบราว์เซอร์ที่ปรับแต่งได้ตามใจคุณ</translation>
+        </message>
+        <message>
+            <source>Vivaldi is a web browser built on the same engine as Chrome, with tabs that stack and tile, a built-in mail client and calendar, and almost everything in it can be moved or turned off. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Vivaldi เป็นเว็บเบราว์เซอร์ที่สร้างบนเอนจินเดียวกับ Chrome มีแท็บที่ซ้อนและเรียงต่อกันได้ มีโปรแกรมอีเมลและปฏิทินในตัว และย้ายหรือปิดแทบทุกอย่างได้ นำเข้าบุ๊กมาร์กและรหัสผ่านของคุณจาก Edge หรือ Chrome ได้</translation>
+        </message>
+        <message>
+            <source>A browser with a built-in VPN</source>
+            <translation>เบราว์เซอร์ที่มี VPN ในตัว</translation>
+        </message>
+        <message>
+            <source>Opera is a web browser built on the same engine as Chrome, with a free browser VPN, an ad blocker and messengers in its sidebar. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Opera เป็นเว็บเบราว์เซอร์ที่สร้างบนเอนจินเดียวกับ Chrome มี VPN ฟรีสำหรับเบราว์เซอร์ ตัวบล็อกโฆษณา และแอปแชตในแถบด้านข้าง นำเข้าบุ๊กมาร์กและรหัสผ่านของคุณจาก Edge หรือ Chrome ได้</translation>
+        </message>
+        <message>
+            <source>Google's web browser</source>
+            <translation>เว็บเบราว์เซอร์ของ Google</translation>
+        </message>
+        <message>
+            <source>Google Chrome is Google's web browser. Sign in with your Google account and your bookmarks, passwords and extensions come with you.</source>
+            <translation>Google Chrome เป็นเว็บเบราว์เซอร์ของ Google ลงชื่อเข้าใช้ด้วยบัญชี Google แล้วบุ๊กมาร์ก รหัสผ่าน และส่วนขยายจะตามคุณมาด้วย</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>กล้อง</translation>
+        </message>
+        <message>
+            <source>Photos and videos.</source>
+            <translation>ภาพถ่ายและวิดีโอ</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

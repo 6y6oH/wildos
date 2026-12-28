@@ -10627,6 +10627,14 @@
             <source>Type Telugu in English letters as it sounds</source>
             <translation>Píšte telugsky latinkou tak, ako to znie</translation>
         </message>
+        <message>
+            <source>Bangla (Jatiya 2018)</source>
+            <translation>Bengálčina (Jatiya 2018)</translation>
+        </message>
+        <message>
+            <source>The national keyboard, BDS 1738:2018. Press G before a vowel sign for the full vowel: G then F for আ</source>
+            <translation>Národná klávesnica, BDS 1738:2018. Stlačením G pred znakom samohlásky napíšete celú samohlásku: G a potom F dá আ</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardAdvancedPage</name>
@@ -11305,6 +11313,14 @@
             <source>Battery</source>
             <translation>Batéria</translation>
         </message>
+        <message>
+            <source>Restart countdown</source>
+            <translation>Odpočítavanie do reštartu</translation>
+        </message>
+        <message>
+            <source>Before an update restarts this PC, also over the screen saver</source>
+            <translation>Skôr než aktualizácia reštartuje tento počítač, aj cez šetrič obrazovky</translation>
+        </message>
     </context>
     <context>
         <name>LockScreenPage</name>
@@ -11658,6 +11674,169 @@
         <message>
             <source>Cancel</source>
             <translation>Zrušiť</translation>
+        </message>
+    </context>
+    <context>
+        <name>MobileHotspotPage</name>
+        <message>
+            <source>2.4 GHz</source>
+            <translation>2,4 GHz</translation>
+        </message>
+        <message>
+            <source>5 GHz</source>
+            <translation>5 GHz</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Try again.</source>
+            <translation>Nič sa nezmenilo. Skúste to znova.</translation>
+        </message>
+        <message>
+            <source>That didn't work</source>
+            <translation>Nepodarilo sa to</translation>
+        </message>
+        <message>
+            <source>The hotspot can't be turned on yet</source>
+            <translation>Hotspot sa zatiaľ nedá zapnúť</translation>
+        </message>
+        <message>
+            <source>This PC can't make a hotspot</source>
+            <translation>Tento počítač nedokáže vytvoriť hotspot</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Mobilný hotspot</translation>
+        </message>
+        <message>
+            <source>%1. Sharing %2.</source>
+            <translation>%1. Zdieľa sa %2.</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi with phones, tablets and other PCs.</source>
+            <translation>Zdieľajte internet z tohto počítača cez Wi-Fi s telefónmi, tabletmi a ďalšími počítačmi.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Zapnuté</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Vypnuté</translation>
+        </message>
+        <message>
+            <source>Joining the hotspot</source>
+            <translation>Pripojenie k hotspotu</translation>
+        </message>
+        <message>
+            <source>Network name</source>
+            <translation>Názov siete</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Heslo</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Skryť</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Zobraziť</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Zmeniť</translation>
+        </message>
+        <message>
+            <source>QR code to join the hotspot</source>
+            <translation>QR kód na pripojenie k hotspotu</translation>
+        </message>
+        <message>
+            <source>Point a phone's camera here to join</source>
+            <translation>Pripojte sa namierením fotoaparátu telefónu sem</translation>
+        </message>
+        <message>
+            <source>Options</source>
+            <translation>Možnosti</translation>
+        </message>
+        <message>
+            <source>Band</source>
+            <translation>Pásmo</translation>
+        </message>
+        <message>
+            <source>The hotspot has to use the same band as the Wi-Fi network this PC is on.</source>
+            <translation>Hotspot musí používať rovnaké pásmo ako sieť Wi-Fi, ku ktorej je tento počítač pripojený.</translation>
+        </message>
+        <message>
+            <source>5 GHz is faster nearby. 2.4 GHz reaches further and works with every device.</source>
+            <translation>5 GHz je rýchlejšie na krátku vzdialenosť. 2,4 GHz má väčší dosah a funguje so všetkými zariadeniami.</translation>
+        </message>
+        <message>
+            <source>Any available</source>
+            <translation>Akékoľvek dostupné</translation>
+        </message>
+        <message>
+            <source>Turn off when no devices are connected</source>
+            <translation>Vypnúť, keď nie je pripojené žiadne zariadenie</translation>
+        </message>
+        <message>
+            <source>Saves power. The hotspot never turns on by itself.</source>
+            <translation>Šetrí energiu. Hotspot sa nikdy nezapne sám.</translation>
+        </message>
+        <message>
+            <source>After 5 minutes</source>
+            <translation>Po 5 minútach</translation>
+        </message>
+        <message>
+            <source>After 15 minutes</source>
+            <translation>Po 15 minútach</translation>
+        </message>
+        <message>
+            <source>After 1 hour</source>
+            <translation>Po 1 hodine</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>Nikdy</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall keeps them out of this PC's shared files and everything else on it.</source>
+            <translation>Pripojené zariadenia používajú internet tohto počítača vrátane jeho VPN, ak je zapnutá. Brána firewall ich nepustí k zdieľaným súborom ani k ničomu inému v tomto počítači.</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall is off, so they can also reach anything this PC shares.</source>
+            <translation>Pripojené zariadenia používajú internet tohto počítača vrátane jeho VPN, ak je zapnutá. Brána firewall je vypnutá, takže sa dostanú aj ku všetkému, čo tento počítač zdieľa.</translation>
+        </message>
+        <message>
+            <source>Disconnect from %1?</source>
+            <translation>Odpojiť od siete %1?</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can't stay on a network while it makes a hotspot. The PC leaves %1 while the hotspot is on and keeps using %2 for its internet. It joins %1 again when you turn the hotspot off.</source>
+            <translation>Karta Wi-Fi v tomto počítači nemôže zostať pripojená k sieti, keď vytvára hotspot. Kým je hotspot zapnutý, počítač sa odpojí od siete %1 a na internet bude ďalej používať %2. Keď hotspot vypnete, znova sa k sieti %1 pripojí.</translation>
+        </message>
+        <message>
+            <source>Turn on hotspot</source>
+            <translation>Zapnúť hotspot</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Zrušiť</translation>
+        </message>
+        <message>
+            <source>Hotspot name and password</source>
+            <translation>Názov a heslo hotspotu</translation>
+        </message>
+        <message>
+            <source>Devices that are connected now have to join again with the new details.</source>
+            <translation>Zariadenia, ktoré sú teraz pripojené, sa musia pripojiť znova s novými údajmi.</translation>
+        </message>
+        <message>
+            <source>Anyone with the password can use this PC's internet.</source>
+            <translation>Internet tohto počítača môže používať každý, kto pozná heslo.</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Uložiť</translation>
         </message>
     </context>
     <context>
@@ -12522,6 +12701,14 @@
             <source>Needs the password to be remembered</source>
             <translation>Heslo musí byť zapamätané</translation>
         </message>
+        <message>
+            <source>Notice sign-in pages</source>
+            <translation>Rozpoznávať prihlasovacie stránky</translation>
+        </message>
+        <message>
+            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
+            <translation>Pre Wi-Fi v hoteloch a kaviarňach. Pri každom pripojení k sieti Wi-Fi sa opýta wildos.io a neposiela o vás žiadne údaje.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12628,6 +12815,22 @@
         <message>
             <source>Use this one first</source>
             <translation>Používať ako prvé</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>Táto sieť vyžaduje prihlásenie.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Otvoriť prihlasovaciu stránku</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Mobilný hotspot</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>Zdieľať internet z tohto počítača cez Wi-Fi</translation>
         </message>
     </context>
     <context>
@@ -12776,6 +12979,10 @@
             <source>The VPN was not changed</source>
             <translation>VPN sa nezmenila</translation>
         </message>
+        <message>
+            <source>The sign-in page choice was not changed</source>
+            <translation>Nastavenie prihlasovacích stránok sa nezmenilo</translation>
+        </message>
     </context>
     <context>
         <name>NetworkSummary</name>
@@ -12810,6 +13017,10 @@
         <message>
             <source>Wired connection</source>
             <translation>Káblové pripojenie</translation>
+        </message>
+        <message>
+            <source>Sign-in needed</source>
+            <translation>Vyžaduje sa prihlásenie</translation>
         </message>
     </context>
     <context>
@@ -14067,6 +14278,14 @@
             <source>Find out why the internet, sound or updates don't work</source>
             <translation>Zistite, prečo nefunguje internet, zvuk alebo aktualizácie</translation>
         </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Mobilný hotspot</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>Zdieľať internet z tohto počítača cez Wi-Fi</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -14105,10 +14324,6 @@
         <message>
             <source>Connected</source>
             <translation>Pripojené</translation>
-        </message>
-        <message>
-            <source>On your phone, open Settings &gt; Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
-            <translation>Na telefóne otvorte Nastavenia &gt; Počítač a vyberte Spárovať. Nechajte zapnutý Bluetooth a obe zariadenia v rovnakej sieti Wi-Fi, alebo ich prepojte káblom.</translation>
         </message>
         <message>
             <source>Link with %1?</source>
@@ -14161,6 +14376,10 @@
         <message>
             <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>Táto sieť je aj na ňom označená ako Domov, v Nastavenia &gt; Ochrana osobných údajov a zabezpečenie &gt; Brána firewall.</translation>
+        </message>
+        <message>
+            <source>On your phone, open Settings &gt; Computer and choose Pair. On Android, open Wild OS Link and choose Link a PC. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
+            <translation>V telefóne otvorte Nastavenia &gt; Počítač a vyberte Spárovať. V Androide otvorte Wild OS Link a vyberte „Link a PC“. Nechajte zapnutý Bluetooth a obe zariadenia na rovnakej sieti Wi-Fi alebo ich prepojte káblom.</translation>
         </message>
     </context>
     <context>
@@ -14616,10 +14835,6 @@
             <translation>Pozerajte si tu oznámenia, správy a hovory z telefónu, zdieľajte schránku a súbory a používajte ho ako hotspot. Prepojte ďalší počítač s Wild OS, aby ste mohli kopírovať na jednom a vkladať na druhom a posielať medzi nimi súbory. Funguje to priamo medzi nimi, bez účtu.</translation>
         </message>
         <message>
-            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
-            <translation>Prepojené zariadenia sú experimentálne. Telefóny potrebujú Wild OS Mobile a počítače musia byť v sieti označenej ako Domov.</translation>
-        </message>
-        <message>
             <source>Link a device</source>
             <translation>Prepojiť zariadenie</translation>
         </message>
@@ -14670,6 +14885,22 @@
         <message>
             <source>The two PCs forget each other, on both sides. You can link them again at any time.</source>
             <translation>Oba počítače na seba zabudnú, na oboch stranách. Kedykoľvek ich môžete znova prepojiť.</translation>
+        </message>
+        <message>
+            <source>Linked devices is experimental. Phones need Wild OS Mobile, or the Wild OS Link app on Android. PCs need to be on a network marked Home.</source>
+            <translation>Prepojené zariadenia sú experimentálna funkcia. Telefóny potrebujú Wild OS Mobile alebo v Androide aplikáciu Wild OS Link. Počítače musia byť v sieti označenej ako Domov.</translation>
+        </message>
+        <message>
+            <source>Android</source>
+            <translation>Android</translation>
+        </message>
+        <message>
+            <source>See who is calling, answer or decline, and reply to texts. The call itself stays on the phone</source>
+            <translation>Uvidíte, kto volá, môžete hovor prijať alebo odmietnuť a odpovedať na správy. Samotný hovor zostáva v telefóne</translation>
+        </message>
+        <message>
+            <source>Copy here, paste on the phone. To send the phone's, tap Send clipboard there</source>
+            <translation>Kopírujte tu, prilepte v telefóne. Schránku telefónu odošlete tak, že v ňom ťuknete na „Send clipboard“</translation>
         </message>
     </context>
     <context>
@@ -26266,6 +26497,10 @@
         <message>
             <source>Border colour</source>
             <translation>Farba orámovania</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on wasn't there</source>
+            <translation>Windows sa nepodarilo spustiť, pretože chýbala jednotka, na ktorej je uložený</translation>
         </message>
     </context>
     <context>

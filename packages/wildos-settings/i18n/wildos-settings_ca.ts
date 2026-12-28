@@ -10619,6 +10619,14 @@
             <source>Type Telugu in English letters as it sounds</source>
             <translation>Escriu telugu amb lletres llatines tal com sona</translation>
         </message>
+        <message>
+            <source>Bangla (Jatiya 2018)</source>
+            <translation>Bengalí (Jatiya 2018)</translation>
+        </message>
+        <message>
+            <source>The national keyboard, BDS 1738:2018. Press G before a vowel sign for the full vowel: G then F for আ</source>
+            <translation>El teclat nacional, BDS 1738:2018. Prem G abans d'un signe vocàlic per obtenir la vocal completa: G i després F per a আ</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardAdvancedPage</name>
@@ -11297,6 +11305,14 @@
             <source>Battery</source>
             <translation>Bateria</translation>
         </message>
+        <message>
+            <source>Restart countdown</source>
+            <translation>Compte enrere del reinici</translation>
+        </message>
+        <message>
+            <source>Before an update restarts this PC, also over the screen saver</source>
+            <translation>Abans que una actualització reiniciï aquest PC, també sobre l'estalvi de pantalla</translation>
+        </message>
     </context>
     <context>
         <name>LockScreenPage</name>
@@ -11650,6 +11666,169 @@
         <message>
             <source>Cancel</source>
             <translation>Cancel·la</translation>
+        </message>
+    </context>
+    <context>
+        <name>MobileHotspotPage</name>
+        <message>
+            <source>2.4 GHz</source>
+            <translation>2,4 GHz</translation>
+        </message>
+        <message>
+            <source>5 GHz</source>
+            <translation>5 GHz</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Try again.</source>
+            <translation>No s'ha canviat res. Torna-ho a provar.</translation>
+        </message>
+        <message>
+            <source>That didn't work</source>
+            <translation>No ha funcionat</translation>
+        </message>
+        <message>
+            <source>The hotspot can't be turned on yet</source>
+            <translation>Encara no es pot activar el punt d'accés</translation>
+        </message>
+        <message>
+            <source>This PC can't make a hotspot</source>
+            <translation>Aquest PC no pot crear un punt d'accés</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Punt d'accés mòbil</translation>
+        </message>
+        <message>
+            <source>%1. Sharing %2.</source>
+            <translation>%1. Es comparteix %2.</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi with phones, tablets and other PCs.</source>
+            <translation>Comparteix la connexió a Internet d'aquest PC per Wi-Fi amb telèfons, tauletes i altres PC.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Activat</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Desactivat</translation>
+        </message>
+        <message>
+            <source>Joining the hotspot</source>
+            <translation>Connexió al punt d'accés</translation>
+        </message>
+        <message>
+            <source>Network name</source>
+            <translation>Nom de la xarxa</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Contrasenya</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Amaga</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Mostra</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Canvia</translation>
+        </message>
+        <message>
+            <source>QR code to join the hotspot</source>
+            <translation>Codi QR per connectar-se al punt d'accés</translation>
+        </message>
+        <message>
+            <source>Point a phone's camera here to join</source>
+            <translation>Apunta aquí amb la càmera d'un telèfon per connectar-t'hi</translation>
+        </message>
+        <message>
+            <source>Options</source>
+            <translation>Opcions</translation>
+        </message>
+        <message>
+            <source>Band</source>
+            <translation>Banda</translation>
+        </message>
+        <message>
+            <source>The hotspot has to use the same band as the Wi-Fi network this PC is on.</source>
+            <translation>El punt d'accés ha de fer servir la mateixa banda que la xarxa Wi-Fi on està connectat aquest PC.</translation>
+        </message>
+        <message>
+            <source>5 GHz is faster nearby. 2.4 GHz reaches further and works with every device.</source>
+            <translation>La de 5 GHz és més ràpida de prop. La de 2,4 GHz arriba més lluny i funciona amb tots els dispositius.</translation>
+        </message>
+        <message>
+            <source>Any available</source>
+            <translation>Qualsevol disponible</translation>
+        </message>
+        <message>
+            <source>Turn off when no devices are connected</source>
+            <translation>Desactiva quan no hi hagi cap dispositiu connectat</translation>
+        </message>
+        <message>
+            <source>Saves power. The hotspot never turns on by itself.</source>
+            <translation>Estalvia energia. El punt d'accés no s'activa mai sol.</translation>
+        </message>
+        <message>
+            <source>After 5 minutes</source>
+            <translation>Al cap de 5 minuts</translation>
+        </message>
+        <message>
+            <source>After 15 minutes</source>
+            <translation>Al cap de 15 minuts</translation>
+        </message>
+        <message>
+            <source>After 1 hour</source>
+            <translation>Al cap d'1 hora</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>Mai</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall keeps them out of this PC's shared files and everything else on it.</source>
+            <translation>Els dispositius que s'hi connecten fan servir la connexió a Internet d'aquest PC, inclosa la VPN quan està activada. El tallafoc els impedeix accedir als fitxers compartits d'aquest PC i a tota la resta que hi ha.</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall is off, so they can also reach anything this PC shares.</source>
+            <translation>Els dispositius que s'hi connecten fan servir la connexió a Internet d'aquest PC, inclosa la VPN quan està activada. El tallafoc està desactivat, així que també poden accedir a tot el que comparteix aquest PC.</translation>
+        </message>
+        <message>
+            <source>Disconnect from %1?</source>
+            <translation>Vols desconnectar-te de %1?</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can't stay on a network while it makes a hotspot. The PC leaves %1 while the hotspot is on and keeps using %2 for its internet. It joins %1 again when you turn the hotspot off.</source>
+            <translation>La targeta Wi-Fi d'aquest PC no pot continuar en una xarxa mentre crea un punt d'accés. El PC es desconnecta de %1 mentre el punt d'accés està activat i continua fent servir %2 per a Internet. Es torna a connectar a %1 quan desactives el punt d'accés.</translation>
+        </message>
+        <message>
+            <source>Turn on hotspot</source>
+            <translation>Activa el punt d'accés</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Cancel·la</translation>
+        </message>
+        <message>
+            <source>Hotspot name and password</source>
+            <translation>Nom i contrasenya del punt d'accés</translation>
+        </message>
+        <message>
+            <source>Devices that are connected now have to join again with the new details.</source>
+            <translation>Els dispositius que ara estan connectats s'hauran de tornar a connectar amb les dades noves.</translation>
+        </message>
+        <message>
+            <source>Anyone with the password can use this PC's internet.</source>
+            <translation>Qualsevol persona que tingui la contrasenya pot fer servir la connexió a Internet d'aquest PC.</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Desa</translation>
         </message>
     </context>
     <context>
@@ -12514,6 +12693,14 @@
             <source>Needs the password to be remembered</source>
             <translation>Cal que es recordi la contrasenya</translation>
         </message>
+        <message>
+            <source>Notice sign-in pages</source>
+            <translation>Detecta les pàgines d'inici de sessió</translation>
+        </message>
+        <message>
+            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
+            <translation>Per al Wi-Fi d'hotels i cafeteries. Consulta wildos.io cada vegada que et connectes a una xarxa Wi-Fi i no envia res sobre tu.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12620,6 +12807,22 @@
         <message>
             <source>Use this one first</source>
             <translation>Utilitza aquesta primer</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>Aquesta xarxa requereix que hi iniciïs la sessió.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Obre la pàgina d'inici de sessió</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Punt d'accés mòbil</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>Comparteix la connexió a Internet d'aquest PC per Wi-Fi</translation>
         </message>
     </context>
     <context>
@@ -12768,6 +12971,10 @@
             <source>The VPN was not changed</source>
             <translation>No s'ha canviat la VPN</translation>
         </message>
+        <message>
+            <source>The sign-in page choice was not changed</source>
+            <translation>No s'ha canviat l'opció de les pàgines d'inici de sessió</translation>
+        </message>
     </context>
     <context>
         <name>NetworkSummary</name>
@@ -12802,6 +13009,10 @@
         <message>
             <source>Wired connection</source>
             <translation>Connexió per cable</translation>
+        </message>
+        <message>
+            <source>Sign-in needed</source>
+            <translation>Cal iniciar la sessió</translation>
         </message>
     </context>
     <context>
@@ -14059,6 +14270,14 @@
             <source>Find out why the internet, sound or updates don't work</source>
             <translation>Esbrina per què no funcionen Internet, el so o les actualitzacions</translation>
         </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Punt d'accés mòbil</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>Comparteix la connexió a Internet d'aquest PC per Wi-Fi</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -14097,10 +14316,6 @@
         <message>
             <source>Connected</source>
             <translation>Connectat</translation>
-        </message>
-        <message>
-            <source>On your phone, open Settings &gt; Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
-            <translation>Al telèfon, obre Configuració &gt; Ordinador i tria Aparella. Mantén el Bluetooth activat i tots dos a la mateixa Wi-Fi, o connecta'ls amb un cable.</translation>
         </message>
         <message>
             <source>Link with %1?</source>
@@ -14153,6 +14368,10 @@
         <message>
             <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>Aquesta xarxa també hi està marcada com a Casa, a Configuració &gt; Privadesa i seguretat &gt; Tallafoc.</translation>
+        </message>
+        <message>
+            <source>On your phone, open Settings &gt; Computer and choose Pair. On Android, open Wild OS Link and choose Link a PC. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
+            <translation>Al telèfon, obre Configuració &gt; Ordinador i tria Emparella. A Android, obre Wild OS Link i tria Vincula un PC. Mantén el Bluetooth activat i tots dos a la mateixa xarxa Wi-Fi, o connecta'ls amb un cable.</translation>
         </message>
     </context>
     <context>
@@ -14608,10 +14827,6 @@
             <translation>Consulta aquí les notificacions, els missatges i les trucades del telèfon, comparteix el porta-retalls i els fitxers, i fes-lo servir com a punt d'accés. Vincula un altre PC amb Wild OS per copiar en un i enganxar a l'altre, i enviar fitxers entre ells. Funciona directament entre tots dos, sense cap compte.</translation>
         </message>
         <message>
-            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
-            <translation>Dispositius vinculats és experimental. Els telèfons necessiten Wild OS Mobile i els PC han de ser en una xarxa marcada com a Casa.</translation>
-        </message>
-        <message>
             <source>Link a device</source>
             <translation>Vincula un dispositiu</translation>
         </message>
@@ -14662,6 +14877,22 @@
         <message>
             <source>The two PCs forget each other, on both sides. You can link them again at any time.</source>
             <translation>Els dos PC s'obliden l'un de l'altre, als dos costats. Els pots tornar a vincular en qualsevol moment.</translation>
+        </message>
+        <message>
+            <source>Linked devices is experimental. Phones need Wild OS Mobile, or the Wild OS Link app on Android. PCs need to be on a network marked Home.</source>
+            <translation>Dispositius vinculats és una funció experimental. Els telèfons necessiten Wild OS Mobile o, a Android, l'aplicació Wild OS Link. Els PC han d'estar en una xarxa marcada com a Casa.</translation>
+        </message>
+        <message>
+            <source>Android</source>
+            <translation>Android</translation>
+        </message>
+        <message>
+            <source>See who is calling, answer or decline, and reply to texts. The call itself stays on the phone</source>
+            <translation>Mira qui truca, respon o rebutja, i contesta els missatges. La trucada en si es queda al telèfon</translation>
+        </message>
+        <message>
+            <source>Copy here, paste on the phone. To send the phone's, tap Send clipboard there</source>
+            <translation>Copia aquí i enganxa al telèfon. Per enviar el que has copiat al telèfon, toca-hi Envia el porta-retalls</translation>
         </message>
     </context>
     <context>
@@ -26248,6 +26479,10 @@
         <message>
             <source>Border colour</source>
             <translation>Color de la vora</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on wasn't there</source>
+            <translation>El Windows no s'ha pogut iniciar perquè la unitat on es desa no hi era</translation>
         </message>
     </context>
     <context>

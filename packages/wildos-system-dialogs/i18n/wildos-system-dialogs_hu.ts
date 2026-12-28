@@ -1125,6 +1125,10 @@
             <source>Finish an install that was cut off?</source>
             <translation>Befejezi a megszakadt telepítést?</translation>
         </message>
+        <message>
+            <source>Change whether Wild OS looks for a sign-in page when it joins Wi-Fi?</source>
+            <translation>Módosítja, hogy a Wild OS keressen-e bejelentkezési oldalt, amikor Wi-Fi-hez csatlakozik?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>
@@ -1431,6 +1435,25 @@
         <message>
             <source>Security options</source>
             <translation>Biztonsági beállítások</translation>
+        </message>
+    </context>
+    <context>
+        <name>SignInNotice</name>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Bejelentkezési oldal megnyitása</translation>
+        </message>
+        <message>
+            <source>The internet won't work until you sign in on its page.</source>
+            <translation>Az internet nem fog működni, amíg be nem jelentkezik a hálózat oldalán.</translation>
+        </message>
+        <message>
+            <source>The internet won't work on “%1” until you sign in on its page.</source>
+            <translation>Az internet nem fog működni a(z) „%1” hálózaton, amíg be nem jelentkezik az oldalán.</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in</source>
+            <translation>Ehhez a hálózathoz be kell jelentkeznie</translation>
         </message>
     </context>
     <context>

@@ -1127,6 +1127,10 @@
             <source>Finish an install that was cut off?</source>
             <translation>Užbaigti nutrūkusį diegimą?</translation>
         </message>
+        <message>
+            <source>Change whether Wild OS looks for a sign-in page when it joins Wi-Fi?</source>
+            <translation>Pakeisti, ar Wild OS, jungdamasi prie Wi-Fi, ieško prisijungimo puslapio?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>
@@ -1433,6 +1437,25 @@
         <message>
             <source>Security options</source>
             <translation>Saugos parinktys</translation>
+        </message>
+    </context>
+    <context>
+        <name>SignInNotice</name>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Atidaryti prisijungimo puslapį</translation>
+        </message>
+        <message>
+            <source>The internet won't work until you sign in on its page.</source>
+            <translation>Internetas neveiks, kol neprisijungsite tinklo puslapyje.</translation>
+        </message>
+        <message>
+            <source>The internet won't work on “%1” until you sign in on its page.</source>
+            <translation>Internetas tinkle „%1“ neveiks, kol neprisijungsite jo puslapyje.</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in</source>
+            <translation>Šiame tinkle reikia prisijungti</translation>
         </message>
     </context>
     <context>

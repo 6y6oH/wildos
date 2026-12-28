@@ -146,6 +146,92 @@
         </message>
     </context>
     <context>
+        <name>MobileHotspot</name>
+        <message>
+            <source>This PC has no Wi-Fi card, so it can't make a hotspot.</source>
+            <translation>Този компютър няма Wi-Fi карта, затова не може да създаде точка за достъп.</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can join networks but can't make a hotspot.</source>
+            <translation>Wi-Fi картата на този компютър може да се свързва с мрежи, но не може да създаде точка за достъп.</translation>
+        </message>
+        <message>
+            <source>Turn on Wi-Fi first. The hotspot uses it.</source>
+            <translation>Първо включете Wi-Fi. Точката за достъп го използва.</translation>
+        </message>
+        <message>
+            <source>This PC isn't connected to anything yet, so there is no internet to share.</source>
+            <translation>Този компютър още не е свързан с нищо, затова няма интернет за споделяне.</translation>
+        </message>
+        <message>
+            <source>This Wi-Fi card can't share the Wi-Fi network it is connected to. Connect this PC with a network cable or a phone's USB cable, then turn the hotspot on.</source>
+            <translation>Тази Wi-Fi карта не може да споделя Wi-Fi мрежата, към която е свързана. Свържете компютъра с мрежов кабел или с USB кабела на телефон, след което включете точката за достъп.</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>Включване</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>Изключване</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Включено</translation>
+        </message>
+        <message>
+            <source>On, no devices connected</source>
+            <translation>Включено, няма свързани устройства</translation>
+        </message>
+        <message>
+            <source>On, 1 device connected</source>
+            <translation>Включено, 1 свързано устройство</translation>
+        </message>
+        <message numerus="yes">
+            <source>On, %n devices connected</source>
+            <translation>
+                <numerusform>Включено, %n свързано устройство</numerusform>
+                <numerusform>Включено, %n свързани устройства</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Off. It turned itself off because no devices were connected.</source>
+            <translation>Изключено. Точката за достъп се изключи сама, защото нямаше свързани устройства.</translation>
+        </message>
+        <message>
+            <source>The hotspot didn't start. Try again, or choose another band.</source>
+            <translation>Точката за достъп не се стартира. Опитайте отново или изберете друга честотна лента.</translation>
+        </message>
+        <message>
+            <source>Off. Wi-Fi was turned off, used for something else, or the PC went to sleep.</source>
+            <translation>Изключено. Wi-Fi беше изключен или използван за нещо друго, или компютърът премина в режим на заспиване.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Изключено</translation>
+        </message>
+        <message>
+            <source>Give the hotspot a name.</source>
+            <translation>Въведете име на точката за достъп.</translation>
+        </message>
+        <message>
+            <source>That name is too long.</source>
+            <translation>Това име е твърде дълго.</translation>
+        </message>
+        <message>
+            <source>Use at least 8 characters.</source>
+            <translation>Използвайте поне 8 знака.</translation>
+        </message>
+        <message>
+            <source>Use 63 characters at most.</source>
+            <translation>Използвайте най-много 63 знака.</translation>
+        </message>
+        <message>
+            <source>Use letters without accents, digits and signs only.</source>
+            <translation>Използвайте само латински букви без ударения, цифри и символи.</translation>
+        </message>
+    </context>
+    <context>
         <name>NetworkAddress</name>
         <message>
             <source>This network isn't giving your PC an address</source>
@@ -372,6 +458,17 @@
         <message>
             <source>Change</source>
             <translation>Промяна</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestartCountdown</name>
+        <message>
+            <source>Restarting to finish updating</source>
+            <translation>Рестартиране за завършване на актуализацията</translation>
+        </message>
+        <message>
+            <source>Restarting to finish updating in %1</source>
+            <translation>Рестартиране за завършване на актуализацията след %1</translation>
         </message>
     </context>
     <context>

@@ -374,5 +374,9 @@
             <source>Hang up</source>
             <translation>Lõpeta kõne</translation>
         </message>
+        <message>
+            <source>On the call, on %1</source>
+            <translation>Kõne käib, seade: %1</translation>
+        </message>
     </context>
 </TS>

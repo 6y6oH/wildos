@@ -10619,6 +10619,14 @@
             <source>Type Telugu in English letters as it sounds</source>
             <translation>Kirjoita telugua englannin kirjaimin niin kuin se kuulostaa</translation>
         </message>
+        <message>
+            <source>Bangla (Jatiya 2018)</source>
+            <translation>Bengali (Jatiya 2018)</translation>
+        </message>
+        <message>
+            <source>The national keyboard, BDS 1738:2018. Press G before a vowel sign for the full vowel: G then F for আ</source>
+            <translation>Kansallinen näppäimistö, BDS 1738:2018. Paina G ennen vokaalimerkkiä, niin saat täyden vokaalin: G ja sitten F tuottaa merkin আ</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardAdvancedPage</name>
@@ -11297,6 +11305,14 @@
             <source>Battery</source>
             <translation>Akku</translation>
         </message>
+        <message>
+            <source>Restart countdown</source>
+            <translation>Uudelleenkäynnistyksen lähtölaskenta</translation>
+        </message>
+        <message>
+            <source>Before an update restarts this PC, also over the screen saver</source>
+            <translation>Ennen kuin päivitys käynnistää tämän tietokoneen uudelleen, myös näytönsäästäjän päällä</translation>
+        </message>
     </context>
     <context>
         <name>LockScreenPage</name>
@@ -11650,6 +11666,169 @@
         <message>
             <source>Cancel</source>
             <translation>Peruuta</translation>
+        </message>
+    </context>
+    <context>
+        <name>MobileHotspotPage</name>
+        <message>
+            <source>2.4 GHz</source>
+            <translation>2,4 GHz</translation>
+        </message>
+        <message>
+            <source>5 GHz</source>
+            <translation>5 GHz</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Try again.</source>
+            <translation>Mitään ei muutettu. Yritä uudelleen.</translation>
+        </message>
+        <message>
+            <source>That didn't work</source>
+            <translation>Se ei onnistunut</translation>
+        </message>
+        <message>
+            <source>The hotspot can't be turned on yet</source>
+            <translation>Yhteyspistettä ei voi vielä ottaa käyttöön</translation>
+        </message>
+        <message>
+            <source>This PC can't make a hotspot</source>
+            <translation>Tämä tietokone ei voi luoda yhteyspistettä</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Mobiiliyhteyspiste</translation>
+        </message>
+        <message>
+            <source>%1. Sharing %2.</source>
+            <translation>%1. Jaettu yhteys: %2.</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi with phones, tablets and other PCs.</source>
+            <translation>Jaa tämän tietokoneen internetyhteys Wi-Fin kautta puhelimille, tableteille ja muille tietokoneille.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Käytössä</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Ei käytössä</translation>
+        </message>
+        <message>
+            <source>Joining the hotspot</source>
+            <translation>Yhteyspisteeseen liittyminen</translation>
+        </message>
+        <message>
+            <source>Network name</source>
+            <translation>Verkon nimi</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Salasana</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Piilota</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Näytä</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Muuta</translation>
+        </message>
+        <message>
+            <source>QR code to join the hotspot</source>
+            <translation>QR-koodi yhteyspisteeseen liittymiseen</translation>
+        </message>
+        <message>
+            <source>Point a phone's camera here to join</source>
+            <translation>Liity osoittamalla puhelimen kameralla tähän</translation>
+        </message>
+        <message>
+            <source>Options</source>
+            <translation>Asetukset</translation>
+        </message>
+        <message>
+            <source>Band</source>
+            <translation>Taajuusalue</translation>
+        </message>
+        <message>
+            <source>The hotspot has to use the same band as the Wi-Fi network this PC is on.</source>
+            <translation>Yhteyspisteen on käytettävä samaa taajuusaluetta kuin Wi-Fi-verkko, johon tämä tietokone on yhdistetty.</translation>
+        </message>
+        <message>
+            <source>5 GHz is faster nearby. 2.4 GHz reaches further and works with every device.</source>
+            <translation>5 GHz on nopeampi lähellä. 2,4 GHz kantaa kauemmas ja toimii kaikilla laitteilla.</translation>
+        </message>
+        <message>
+            <source>Any available</source>
+            <translation>Mikä tahansa saatavilla oleva</translation>
+        </message>
+        <message>
+            <source>Turn off when no devices are connected</source>
+            <translation>Poista käytöstä, kun laitteita ei ole yhdistettynä</translation>
+        </message>
+        <message>
+            <source>Saves power. The hotspot never turns on by itself.</source>
+            <translation>Säästää virtaa. Yhteyspiste ei koskaan käynnisty itsestään.</translation>
+        </message>
+        <message>
+            <source>After 5 minutes</source>
+            <translation>5 minuutin kuluttua</translation>
+        </message>
+        <message>
+            <source>After 15 minutes</source>
+            <translation>15 minuutin kuluttua</translation>
+        </message>
+        <message>
+            <source>After 1 hour</source>
+            <translation>1 tunnin kuluttua</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>Ei koskaan</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall keeps them out of this PC's shared files and everything else on it.</source>
+            <translation>Liittyvät laitteet käyttävät tämän tietokoneen internetyhteyttä, myös sen VPN-yhteyttä, kun se on käytössä. Palomuuri estää niiltä pääsyn tietokoneen jaettuihin tiedostoihin ja kaikkeen muuhun siinä.</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall is off, so they can also reach anything this PC shares.</source>
+            <translation>Liittyvät laitteet käyttävät tämän tietokoneen internetyhteyttä, myös sen VPN-yhteyttä, kun se on käytössä. Palomuuri ei ole käytössä, joten ne pääsevät myös kaikkeen, mitä tämä tietokone jakaa.</translation>
+        </message>
+        <message>
+            <source>Disconnect from %1?</source>
+            <translation>Katkaistaanko yhteys verkkoon %1?</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can't stay on a network while it makes a hotspot. The PC leaves %1 while the hotspot is on and keeps using %2 for its internet. It joins %1 again when you turn the hotspot off.</source>
+            <translation>Tämän tietokoneen Wi-Fi-kortti ei voi pysyä verkossa, kun se luo yhteyspisteen. Tietokone poistuu verkosta %1 yhteyspisteen käytön ajaksi, ja sen internetyhteytenä on edelleen %2. Se liittyy taas verkkoon %1, kun poistat yhteyspisteen käytöstä.</translation>
+        </message>
+        <message>
+            <source>Turn on hotspot</source>
+            <translation>Ota yhteyspiste käyttöön</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Peruuta</translation>
+        </message>
+        <message>
+            <source>Hotspot name and password</source>
+            <translation>Yhteyspisteen nimi ja salasana</translation>
+        </message>
+        <message>
+            <source>Devices that are connected now have to join again with the new details.</source>
+            <translation>Nyt yhdistettyjen laitteiden on liityttävä uudelleen uusilla tiedoilla.</translation>
+        </message>
+        <message>
+            <source>Anyone with the password can use this PC's internet.</source>
+            <translation>Kuka tahansa, jolla on salasana, voi käyttää tämän tietokoneen internetyhteyttä.</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Tallenna</translation>
         </message>
     </context>
     <context>
@@ -12514,6 +12693,14 @@
             <source>Needs the password to be remembered</source>
             <translation>Salasanan on oltava muistissa</translation>
         </message>
+        <message>
+            <source>Notice sign-in pages</source>
+            <translation>Tunnista kirjautumissivut</translation>
+        </message>
+        <message>
+            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
+            <translation>Hotellien ja kahviloiden Wi-Fi-verkkoja varten. Kysyy osoitteesta wildos.io aina, kun liityt Wi-Fi-verkkoon, eikä lähetä mitään tietoja sinusta.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12620,6 +12807,22 @@
         <message>
             <source>Use this one first</source>
             <translation>Käytä tätä ensin</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>Tämä verkko edellyttää kirjautumista.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Avaa kirjautumissivu</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Mobiiliyhteyspiste</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>Jaa tämän tietokoneen internetyhteys Wi-Fin kautta</translation>
         </message>
     </context>
     <context>
@@ -12768,6 +12971,10 @@
             <source>The VPN was not changed</source>
             <translation>VPN-yhteyttä ei muutettu</translation>
         </message>
+        <message>
+            <source>The sign-in page choice was not changed</source>
+            <translation>Kirjautumissivujen valintaa ei muutettu</translation>
+        </message>
     </context>
     <context>
         <name>NetworkSummary</name>
@@ -12802,6 +13009,10 @@
         <message>
             <source>Wired connection</source>
             <translation>Langallinen yhteys</translation>
+        </message>
+        <message>
+            <source>Sign-in needed</source>
+            <translation>Kirjautuminen vaaditaan</translation>
         </message>
     </context>
     <context>
@@ -14059,6 +14270,14 @@
             <source>Find out why the internet, sound or updates don't work</source>
             <translation>Selvitä, miksi internet, ääni tai päivitykset eivät toimi</translation>
         </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Mobiiliyhteyspiste</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>Jaa tämän tietokoneen internetyhteys Wi-Fin kautta</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -14097,10 +14316,6 @@
         <message>
             <source>Connected</source>
             <translation>Yhdistetty</translation>
-        </message>
-        <message>
-            <source>On your phone, open Settings &gt; Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
-            <translation>Avaa puhelimessasi Asetukset &gt; Tietokone ja valitse Muodosta laitepari. Pidä Bluetooth käytössä ja molemmat samassa Wi-Fi-verkossa, tai yhdistä ne kaapelilla.</translation>
         </message>
         <message>
             <source>Link with %1?</source>
@@ -14153,6 +14368,10 @@
         <message>
             <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>Verkko on merkitty Kodiksi sielläkin: Asetukset &gt; Tietosuoja ja suojaus &gt; Palomuuri.</translation>
+        </message>
+        <message>
+            <source>On your phone, open Settings &gt; Computer and choose Pair. On Android, open Wild OS Link and choose Link a PC. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
+            <translation>Avaa puhelimessasi Asetukset &gt; Tietokone ja valitse Muodosta laitepari. Avaa Androidissa Wild OS Link ja valitse Linkitä tietokone. Pidä Bluetooth käytössä ja molemmat samassa Wi-Fi-verkossa, tai yhdistä ne kaapelilla.</translation>
         </message>
     </context>
     <context>
@@ -14608,10 +14827,6 @@
             <translation>Näe puhelimesi ilmoitukset, tekstiviestit ja puhelut täällä, jaa leikepöytä ja tiedostoja ja käytä puhelinta yhteyspisteenä. Linkitä toinen Wild OS -tietokone, niin voit kopioida toisessa ja liittää toisessa sekä lähettää tiedostoja niiden välillä. Se toimii suoraan laitteiden välillä ilman tiliä.</translation>
         </message>
         <message>
-            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
-            <translation>Linkitetyt laitteet on kokeellinen. Puhelimissa on oltava Wild OS Mobile, ja tietokoneiden on oltava Kodiksi merkityssä verkossa.</translation>
-        </message>
-        <message>
             <source>Link a device</source>
             <translation>Linkitä laite</translation>
         </message>
@@ -14662,6 +14877,22 @@
         <message>
             <source>The two PCs forget each other, on both sides. You can link them again at any time.</source>
             <translation>Tietokoneet unohtavat toisensa molemmin puolin. Voit linkittää ne uudelleen milloin tahansa.</translation>
+        </message>
+        <message>
+            <source>Linked devices is experimental. Phones need Wild OS Mobile, or the Wild OS Link app on Android. PCs need to be on a network marked Home.</source>
+            <translation>Linkitetyt laitteet on kokeellinen. Puhelimissa on oltava Wild OS Mobile tai Androidissa Wild OS Link -sovellus. Tietokoneiden on oltava Kodiksi merkityssä verkossa.</translation>
+        </message>
+        <message>
+            <source>Android</source>
+            <translation>Android</translation>
+        </message>
+        <message>
+            <source>See who is calling, answer or decline, and reply to texts. The call itself stays on the phone</source>
+            <translation>Näe, kuka soittaa, vastaa tai hylkää ja vastaa tekstiviesteihin. Itse puhelu pysyy puhelimessa</translation>
+        </message>
+        <message>
+            <source>Copy here, paste on the phone. To send the phone's, tap Send clipboard there</source>
+            <translation>Kopioi täällä, liitä puhelimessa. Lähetä puhelimen leikepöytä tänne napauttamalla puhelimessa Lähetä leikepöytä</translation>
         </message>
     </context>
     <context>
@@ -26248,6 +26479,10 @@
         <message>
             <source>Border colour</source>
             <translation>Reunuksen väri</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on wasn't there</source>
+            <translation>Windowsia ei voitu käynnistää, koska asema, jolla se on, ei ollut paikalla</translation>
         </message>
     </context>
     <context>

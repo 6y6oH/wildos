@@ -374,5 +374,9 @@
             <source>Hang up</source>
             <translation>Raccrocher</translation>
         </message>
+        <message>
+            <source>On the call, on %1</source>
+            <translation>En communication, sur %1</translation>
+        </message>
     </context>
 </TS>

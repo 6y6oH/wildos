@@ -1126,6 +1126,10 @@
             <source>Finish an install that was cut off?</source>
             <translation>Να ολοκληρωθεί μια εγκατάσταση που διακόπηκε;</translation>
         </message>
+        <message>
+            <source>Change whether Wild OS looks for a sign-in page when it joins Wi-Fi?</source>
+            <translation>Να αλλάξει το αν το Wild OS αναζητά σελίδα εισόδου όταν συνδέεται σε Wi-Fi;</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>
@@ -1432,6 +1436,25 @@
         <message>
             <source>Security options</source>
             <translation>Επιλογές ασφαλείας</translation>
+        </message>
+    </context>
+    <context>
+        <name>SignInNotice</name>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Άνοιγμα σελίδας εισόδου</translation>
+        </message>
+        <message>
+            <source>The internet won't work until you sign in on its page.</source>
+            <translation>Το ίντερνετ δεν θα λειτουργεί μέχρι να συνδεθείτε στη σελίδα του δικτύου.</translation>
+        </message>
+        <message>
+            <source>The internet won't work on “%1” until you sign in on its page.</source>
+            <translation>Το ίντερνετ στο «%1» δεν θα λειτουργεί μέχρι να συνδεθείτε στη σελίδα του.</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in</source>
+            <translation>Αυτό το δίκτυο απαιτεί να συνδεθείτε</translation>
         </message>
     </context>
     <context>

@@ -146,6 +146,91 @@
         </message>
     </context>
     <context>
+        <name>MobileHotspot</name>
+        <message>
+            <source>This PC has no Wi-Fi card, so it can't make a hotspot.</source>
+            <translation>Bu bilgisayarda Wi-Fi kartı olmadığından erişim noktası oluşturulamaz.</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can join networks but can't make a hotspot.</source>
+            <translation>Bu bilgisayarın Wi-Fi kartı ağlara katılabilir ancak erişim noktası oluşturamaz.</translation>
+        </message>
+        <message>
+            <source>Turn on Wi-Fi first. The hotspot uses it.</source>
+            <translation>Önce Wi-Fi'yi açın. Erişim noktası onu kullanır.</translation>
+        </message>
+        <message>
+            <source>This PC isn't connected to anything yet, so there is no internet to share.</source>
+            <translation>Bu bilgisayar henüz hiçbir şeye bağlı değil, bu yüzden paylaşılacak internet yok.</translation>
+        </message>
+        <message>
+            <source>This Wi-Fi card can't share the Wi-Fi network it is connected to. Connect this PC with a network cable or a phone's USB cable, then turn the hotspot on.</source>
+            <translation>Bu Wi-Fi kartı, bağlı olduğu Wi-Fi ağını paylaşamaz. Bu bilgisayarı bir ağ kablosuyla veya bir telefonun USB kablosuyla bağlayın, ardından erişim noktasını açın.</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>Açılıyor</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>Kapatılıyor</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Açık</translation>
+        </message>
+        <message>
+            <source>On, no devices connected</source>
+            <translation>Açık, bağlı cihaz yok</translation>
+        </message>
+        <message>
+            <source>On, 1 device connected</source>
+            <translation>Açık, 1 cihaz bağlı</translation>
+        </message>
+        <message numerus="yes">
+            <source>On, %n devices connected</source>
+            <translation>
+                <numerusform>Açık, %n cihaz bağlı</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Off. It turned itself off because no devices were connected.</source>
+            <translation>Kapalı. Bağlı cihaz olmadığı için kendiliğinden kapandı.</translation>
+        </message>
+        <message>
+            <source>The hotspot didn't start. Try again, or choose another band.</source>
+            <translation>Erişim noktası başlatılamadı. Yeniden deneyin veya başka bir bant seçin.</translation>
+        </message>
+        <message>
+            <source>Off. Wi-Fi was turned off, used for something else, or the PC went to sleep.</source>
+            <translation>Kapalı. Wi-Fi kapatıldı, başka bir şey için kullanıldı veya bilgisayar uyku moduna geçti.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Kapalı</translation>
+        </message>
+        <message>
+            <source>Give the hotspot a name.</source>
+            <translation>Erişim noktasına bir ad verin.</translation>
+        </message>
+        <message>
+            <source>That name is too long.</source>
+            <translation>Bu ad çok uzun.</translation>
+        </message>
+        <message>
+            <source>Use at least 8 characters.</source>
+            <translation>En az 8 karakter kullanın.</translation>
+        </message>
+        <message>
+            <source>Use 63 characters at most.</source>
+            <translation>En fazla 63 karakter kullanın.</translation>
+        </message>
+        <message>
+            <source>Use letters without accents, digits and signs only.</source>
+            <translation>Yalnızca aksansız harfler, rakamlar ve simgeler kullanın.</translation>
+        </message>
+    </context>
+    <context>
         <name>NetworkAddress</name>
         <message>
             <source>This network isn't giving your PC an address</source>
@@ -370,6 +455,17 @@
         <message>
             <source>Change</source>
             <translation>Değiştir</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestartCountdown</name>
+        <message>
+            <source>Restarting to finish updating</source>
+            <translation>Güncelleştirmeyi bitirmek için yeniden başlatılıyor</translation>
+        </message>
+        <message>
+            <source>Restarting to finish updating in %1</source>
+            <translation>Güncelleştirmeyi bitirmek için yeniden başlatmaya kalan süre: %1</translation>
         </message>
     </context>
     <context>

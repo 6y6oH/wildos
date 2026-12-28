@@ -1293,6 +1293,14 @@
             <source>Dark mode</source>
             <translation>Mod întunecat</translation>
         </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Hotspot mobil</translation>
+        </message>
+        <message>
+            <source>Hotspot settings</source>
+            <translation>Setări hotspot</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>

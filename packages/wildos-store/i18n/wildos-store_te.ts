@@ -1303,6 +1303,38 @@
             <source>Right-click a game to play, hide or uninstall it</source>
             <translation>ఆడటానికి, దాచడానికి లేదా అన్‌ఇన్‌స్టాల్ చేయడానికి గేమ్‌పై కుడి-క్లిక్ చేయండి</translation>
         </message>
+        <message>
+            <source>A browser you can set up your way</source>
+            <translation>మీకు నచ్చినట్లు సెట్ చేసుకోగల బ్రౌజర్</translation>
+        </message>
+        <message>
+            <source>Vivaldi is a web browser built on the same engine as Chrome, with tabs that stack and tile, a built-in mail client and calendar, and almost everything in it can be moved or turned off. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Vivaldi అనేది Chrome ఇంజిన్‌పైనే నిర్మించిన వెబ్ బ్రౌజర్. ఇందులో ట్యాబ్‌లను ఒకదానిపై ఒకటిగా, పక్కపక్కనే అమర్చవచ్చు, మెయిల్, క్యాలెండర్ ఇందులోనే ఉంటాయి, దాదాపు అన్నింటినీ తరలించవచ్చు లేదా ఆఫ్ చేయవచ్చు. ఇది Edge లేదా Chrome నుండి మీ బుక్‌మార్క్‌లు, పాస్‌వర్డ్‌లను దిగుమతి చేయగలదు.</translation>
+        </message>
+        <message>
+            <source>A browser with a built-in VPN</source>
+            <translation>అంతర్నిర్మిత VPN ఉన్న బ్రౌజర్</translation>
+        </message>
+        <message>
+            <source>Opera is a web browser built on the same engine as Chrome, with a free browser VPN, an ad blocker and messengers in its sidebar. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Opera అనేది Chrome ఇంజిన్‌పైనే నిర్మించిన వెబ్ బ్రౌజర్. ఇందులో బ్రౌజర్ కోసం ఉచిత VPN, ప్రకటన బ్లాకర్, సైడ్‌బార్‌లో మెసెంజర్‌లు ఉన్నాయి. ఇది Edge లేదా Chrome నుండి మీ బుక్‌మార్క్‌లు, పాస్‌వర్డ్‌లను దిగుమతి చేయగలదు.</translation>
+        </message>
+        <message>
+            <source>Google's web browser</source>
+            <translation>Google వెబ్ బ్రౌజర్</translation>
+        </message>
+        <message>
+            <source>Google Chrome is Google's web browser. Sign in with your Google account and your bookmarks, passwords and extensions come with you.</source>
+            <translation>Google Chrome అనేది Google వెబ్ బ్రౌజర్. మీ Google ఖాతాతో సైన్ ఇన్ చేస్తే మీ బుక్‌మార్క్‌లు, పాస్‌వర్డ్‌లు, ఎక్స్‌టెన్షన్‌లు మీతో వస్తాయి.</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>కెమెరా</translation>
+        </message>
+        <message>
+            <source>Photos and videos.</source>
+            <translation>ఫోటోలు, వీడియోలు.</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

@@ -1126,6 +1126,10 @@
             <source>Finish an install that was cut off?</source>
             <translation>మధ్యలో ఆగిన ఇన్‌స్టాలేషన్‌ను పూర్తి చేయాలా?</translation>
         </message>
+        <message>
+            <source>Change whether Wild OS looks for a sign-in page when it joins Wi-Fi?</source>
+            <translation>Wi-Fiలో చేరినప్పుడు Wild OS సైన్ ఇన్ పేజీ కోసం చూడాలా వద్దా అనేది మార్చాలా?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>
@@ -1432,6 +1436,25 @@
         <message>
             <source>Security options</source>
             <translation>భద్రతా ఎంపికలు</translation>
+        </message>
+    </context>
+    <context>
+        <name>SignInNotice</name>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>సైన్ ఇన్ పేజీని తెరువు</translation>
+        </message>
+        <message>
+            <source>The internet won't work until you sign in on its page.</source>
+            <translation>మీరు నెట్‌వర్క్ పేజీలో సైన్ ఇన్ చేసే వరకు ఇంటర్నెట్ పని చేయదు.</translation>
+        </message>
+        <message>
+            <source>The internet won't work on “%1” until you sign in on its page.</source>
+            <translation>మీరు “%1” పేజీలో సైన్ ఇన్ చేసే వరకు దానిలో ఇంటర్నెట్ పని చేయదు.</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in</source>
+            <translation>ఈ నెట్‌వర్క్‌కు మీరు సైన్ ఇన్ చేయాలి</translation>
         </message>
     </context>
     <context>

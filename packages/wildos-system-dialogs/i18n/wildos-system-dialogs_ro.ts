@@ -1127,6 +1127,10 @@
             <source>Finish an install that was cut off?</source>
             <translation>Finalizați o instalare întreruptă?</translation>
         </message>
+        <message>
+            <source>Change whether Wild OS looks for a sign-in page when it joins Wi-Fi?</source>
+            <translation>Modificați dacă Wild OS caută o pagină de conectare când se conectează la o rețea Wi-Fi?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>
@@ -1433,6 +1437,25 @@
         <message>
             <source>Security options</source>
             <translation>Opțiuni de securitate</translation>
+        </message>
+    </context>
+    <context>
+        <name>SignInNotice</name>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Deschidere pagină de conectare</translation>
+        </message>
+        <message>
+            <source>The internet won't work until you sign in on its page.</source>
+            <translation>Internetul nu va funcționa până când nu vă conectați pe pagina rețelei.</translation>
+        </message>
+        <message>
+            <source>The internet won't work on “%1” until you sign in on its page.</source>
+            <translation>Internetul nu va funcționa în „%1” până când nu vă conectați pe pagina rețelei.</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in</source>
+            <translation>Această rețea necesită conectare</translation>
         </message>
     </context>
     <context>

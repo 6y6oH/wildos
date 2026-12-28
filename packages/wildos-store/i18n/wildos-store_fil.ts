@@ -1303,6 +1303,38 @@
             <source>Right-click a game to play, hide or uninstall it</source>
             <translation>Mag-right-click sa isang laro para laruin, itago, o i-uninstall ito</translation>
         </message>
+        <message>
+            <source>A browser you can set up your way</source>
+            <translation>Browser na maiaayos mo ayon sa gusto mo</translation>
+        </message>
+        <message>
+            <source>Vivaldi is a web browser built on the same engine as Chrome, with tabs that stack and tile, a built-in mail client and calendar, and almost everything in it can be moved or turned off. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Web browser ang Vivaldi na gumagamit ng parehong engine ng Chrome, may mga tab na puwedeng pagpatungin at pagtabihin, may built-in na mail at kalendaryo, at halos lahat dito ay puwedeng ilipat o i-off. Maaari nitong i-import ang mga bookmark at password mo mula sa Edge o Chrome.</translation>
+        </message>
+        <message>
+            <source>A browser with a built-in VPN</source>
+            <translation>Browser na may built-in na VPN</translation>
+        </message>
+        <message>
+            <source>Opera is a web browser built on the same engine as Chrome, with a free browser VPN, an ad blocker and messengers in its sidebar. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Web browser ang Opera na gumagamit ng parehong engine ng Chrome, may libreng VPN para sa browser, ad blocker at mga messenger sa sidebar nito. Maaari nitong i-import ang mga bookmark at password mo mula sa Edge o Chrome.</translation>
+        </message>
+        <message>
+            <source>Google's web browser</source>
+            <translation>Ang web browser ng Google</translation>
+        </message>
+        <message>
+            <source>Google Chrome is Google's web browser. Sign in with your Google account and your bookmarks, passwords and extensions come with you.</source>
+            <translation>Ang Google Chrome ang web browser ng Google. Mag-sign in gamit ang Google account mo at kasama mo na ang iyong mga bookmark, password at extension.</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>Camera</translation>
+        </message>
+        <message>
+            <source>Photos and videos.</source>
+            <translation>Mga larawan at video.</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

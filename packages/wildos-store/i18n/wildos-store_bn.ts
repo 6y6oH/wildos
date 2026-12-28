@@ -1303,6 +1303,38 @@
             <source>Right-click a game to play, hide or uninstall it</source>
             <translation>খেলতে, লুকাতে বা আনইনস্টল করতে গেমে রাইট-ক্লিক করুন</translation>
         </message>
+        <message>
+            <source>A browser you can set up your way</source>
+            <translation>নিজের মতো সাজিয়ে নেওয়ার ব্রাউজার</translation>
+        </message>
+        <message>
+            <source>Vivaldi is a web browser built on the same engine as Chrome, with tabs that stack and tile, a built-in mail client and calendar, and almost everything in it can be moved or turned off. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Vivaldi একটি ওয়েব ব্রাউজার, যা Chrome-এর একই ইঞ্জিনে তৈরি। এতে ট্যাব একত্রে গুছিয়ে বা পাশাপাশি রাখা যায়, মেইল ও ক্যালেন্ডার ভেতরেই আছে, আর প্রায় সবকিছুই সরানো বা বন্ধ করা যায়। এটি Edge বা Chrome থেকে আপনার বুকমার্ক ও পাসওয়ার্ড আনতে পারে।</translation>
+        </message>
+        <message>
+            <source>A browser with a built-in VPN</source>
+            <translation>বিল্ট-ইন VPN সহ ব্রাউজার</translation>
+        </message>
+        <message>
+            <source>Opera is a web browser built on the same engine as Chrome, with a free browser VPN, an ad blocker and messengers in its sidebar. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Opera একটি ওয়েব ব্রাউজার, যা Chrome-এর একই ইঞ্জিনে তৈরি। এতে আছে ব্রাউজারের জন্য বিনামূল্যের VPN, বিজ্ঞাপন ব্লকার এবং সাইডবারে মেসেঞ্জার। এটি Edge বা Chrome থেকে আপনার বুকমার্ক ও পাসওয়ার্ড আনতে পারে।</translation>
+        </message>
+        <message>
+            <source>Google's web browser</source>
+            <translation>Google-এর ওয়েব ব্রাউজার</translation>
+        </message>
+        <message>
+            <source>Google Chrome is Google's web browser. Sign in with your Google account and your bookmarks, passwords and extensions come with you.</source>
+            <translation>Google Chrome হলো Google-এর ওয়েব ব্রাউজার। আপনার Google অ্যাকাউন্ট দিয়ে সাইন ইন করলেই বুকমার্ক, পাসওয়ার্ড ও এক্সটেনশন সঙ্গে চলে আসবে।</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>ক্যামেরা</translation>
+        </message>
+        <message>
+            <source>Photos and videos.</source>
+            <translation>ছবি ও ভিডিও।</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

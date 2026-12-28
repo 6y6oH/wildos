@@ -10619,6 +10619,14 @@
             <source>Type Telugu in English letters as it sounds</source>
             <translation>Πληκτρολογήστε Τελούγκου με λατινικά γράμματα όπως ακούγεται</translation>
         </message>
+        <message>
+            <source>Bangla (Jatiya 2018)</source>
+            <translation>Μπενγκάλι (Jatiya 2018)</translation>
+        </message>
+        <message>
+            <source>The national keyboard, BDS 1738:2018. Press G before a vowel sign for the full vowel: G then F for আ</source>
+            <translation>Το εθνικό πληκτρολόγιο, BDS 1738:2018. Πατήστε G πριν από ένα σημάδι φωνήεντος για το αυτοτελές φωνήεν: G και μετά F για το আ</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardAdvancedPage</name>
@@ -11297,6 +11305,14 @@
             <source>Battery</source>
             <translation>Μπαταρία</translation>
         </message>
+        <message>
+            <source>Restart countdown</source>
+            <translation>Αντίστροφη μέτρηση επανεκκίνησης</translation>
+        </message>
+        <message>
+            <source>Before an update restarts this PC, also over the screen saver</source>
+            <translation>Πριν από την επανεκκίνηση του υπολογιστή για ενημέρωση, ακόμη και πάνω από την προφύλαξη οθόνης</translation>
+        </message>
     </context>
     <context>
         <name>LockScreenPage</name>
@@ -11650,6 +11666,169 @@
         <message>
             <source>Cancel</source>
             <translation>Ακύρωση</translation>
+        </message>
+    </context>
+    <context>
+        <name>MobileHotspotPage</name>
+        <message>
+            <source>2.4 GHz</source>
+            <translation>2,4 GHz</translation>
+        </message>
+        <message>
+            <source>5 GHz</source>
+            <translation>5 GHz</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Try again.</source>
+            <translation>Δεν άλλαξε τίποτα. Δοκιμάστε ξανά.</translation>
+        </message>
+        <message>
+            <source>That didn't work</source>
+            <translation>Η ενέργεια απέτυχε</translation>
+        </message>
+        <message>
+            <source>The hotspot can't be turned on yet</source>
+            <translation>Το σημείο πρόσβασης δεν μπορεί να ενεργοποιηθεί ακόμη</translation>
+        </message>
+        <message>
+            <source>This PC can't make a hotspot</source>
+            <translation>Αυτός ο υπολογιστής δεν μπορεί να δημιουργήσει σημείο πρόσβασης</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Φορητό σημείο πρόσβασης</translation>
+        </message>
+        <message>
+            <source>%1. Sharing %2.</source>
+            <translation>%1. Κοινή χρήση: %2.</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi with phones, tablets and other PCs.</source>
+            <translation>Μοιραστείτε το ίντερνετ αυτού του υπολογιστή μέσω Wi-Fi με τηλέφωνα, tablet και άλλους υπολογιστές.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Ενεργό</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Ανενεργό</translation>
+        </message>
+        <message>
+            <source>Joining the hotspot</source>
+            <translation>Σύνδεση στο σημείο πρόσβασης</translation>
+        </message>
+        <message>
+            <source>Network name</source>
+            <translation>Όνομα δικτύου</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Κωδικός πρόσβασης</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Απόκρυψη</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Εμφάνιση</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Αλλαγή</translation>
+        </message>
+        <message>
+            <source>QR code to join the hotspot</source>
+            <translation>Κωδικός QR για σύνδεση στο σημείο πρόσβασης</translation>
+        </message>
+        <message>
+            <source>Point a phone's camera here to join</source>
+            <translation>Στρέψτε εδώ την κάμερα ενός τηλεφώνου για σύνδεση</translation>
+        </message>
+        <message>
+            <source>Options</source>
+            <translation>Επιλογές</translation>
+        </message>
+        <message>
+            <source>Band</source>
+            <translation>Ζώνη συχνοτήτων</translation>
+        </message>
+        <message>
+            <source>The hotspot has to use the same band as the Wi-Fi network this PC is on.</source>
+            <translation>Το σημείο πρόσβασης πρέπει να χρησιμοποιεί την ίδια ζώνη με το δίκτυο Wi-Fi στο οποίο είναι συνδεδεμένος αυτός ο υπολογιστής.</translation>
+        </message>
+        <message>
+            <source>5 GHz is faster nearby. 2.4 GHz reaches further and works with every device.</source>
+            <translation>Τα 5 GHz είναι πιο γρήγορα σε κοντινή απόσταση. Τα 2,4 GHz φτάνουν πιο μακριά και λειτουργούν με όλες τις συσκευές.</translation>
+        </message>
+        <message>
+            <source>Any available</source>
+            <translation>Οποιαδήποτε διαθέσιμη</translation>
+        </message>
+        <message>
+            <source>Turn off when no devices are connected</source>
+            <translation>Απενεργοποίηση όταν δεν υπάρχουν συνδεδεμένες συσκευές</translation>
+        </message>
+        <message>
+            <source>Saves power. The hotspot never turns on by itself.</source>
+            <translation>Εξοικονομεί ενέργεια. Το σημείο πρόσβασης δεν ενεργοποιείται ποτέ από μόνο του.</translation>
+        </message>
+        <message>
+            <source>After 5 minutes</source>
+            <translation>Μετά από 5 λεπτά</translation>
+        </message>
+        <message>
+            <source>After 15 minutes</source>
+            <translation>Μετά από 15 λεπτά</translation>
+        </message>
+        <message>
+            <source>After 1 hour</source>
+            <translation>Μετά από 1 ώρα</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>Ποτέ</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall keeps them out of this PC's shared files and everything else on it.</source>
+            <translation>Οι συσκευές που συνδέονται χρησιμοποιούν το ίντερνετ αυτού του υπολογιστή, μαζί με το VPN του όταν είναι ενεργό. Το τείχος προστασίας δεν τους επιτρέπει πρόσβαση στα κοινόχρηστα αρχεία και σε οτιδήποτε άλλο υπάρχει στον υπολογιστή.</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall is off, so they can also reach anything this PC shares.</source>
+            <translation>Οι συσκευές που συνδέονται χρησιμοποιούν το ίντερνετ αυτού του υπολογιστή, μαζί με το VPN του όταν είναι ενεργό. Το τείχος προστασίας είναι απενεργοποιημένο, οπότε έχουν πρόσβαση και σε ό,τι μοιράζεται ο υπολογιστής.</translation>
+        </message>
+        <message>
+            <source>Disconnect from %1?</source>
+            <translation>Αποσύνδεση από το %1;</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can't stay on a network while it makes a hotspot. The PC leaves %1 while the hotspot is on and keeps using %2 for its internet. It joins %1 again when you turn the hotspot off.</source>
+            <translation>Η κάρτα Wi-Fi αυτού του υπολογιστή δεν μπορεί να μείνει σε δίκτυο ενώ δημιουργεί σημείο πρόσβασης. Ο υπολογιστής αποσυνδέεται από το %1 όσο το σημείο πρόσβασης είναι ενεργό και συνεχίζει στο ίντερνετ μέσω %2. Συνδέεται ξανά στο %1 όταν απενεργοποιήσετε το σημείο πρόσβασης.</translation>
+        </message>
+        <message>
+            <source>Turn on hotspot</source>
+            <translation>Ενεργοποίηση σημείου πρόσβασης</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Άκυρο</translation>
+        </message>
+        <message>
+            <source>Hotspot name and password</source>
+            <translation>Όνομα και κωδικός πρόσβασης του σημείου πρόσβασης</translation>
+        </message>
+        <message>
+            <source>Devices that are connected now have to join again with the new details.</source>
+            <translation>Οι συσκευές που είναι συνδεδεμένες τώρα πρέπει να συνδεθούν ξανά με τα νέα στοιχεία.</translation>
+        </message>
+        <message>
+            <source>Anyone with the password can use this PC's internet.</source>
+            <translation>Όποιος έχει τον κωδικό πρόσβασης μπορεί να χρησιμοποιεί το ίντερνετ αυτού του υπολογιστή.</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Αποθήκευση</translation>
         </message>
     </context>
     <context>
@@ -12514,6 +12693,14 @@
             <source>Needs the password to be remembered</source>
             <translation>Πρέπει να απομνημονεύεται ο κωδικός πρόσβασης</translation>
         </message>
+        <message>
+            <source>Notice sign-in pages</source>
+            <translation>Εντοπισμός σελίδων εισόδου</translation>
+        </message>
+        <message>
+            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
+            <translation>Για Wi-Fi σε ξενοδοχεία και καφετέριες. Ρωτά το wildos.io κάθε φορά που συνδέεστε σε δίκτυο Wi-Fi και δεν στέλνει τίποτα για εσάς.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12620,6 +12807,22 @@
         <message>
             <source>Use this one first</source>
             <translation>Χρήση αυτού πρώτα</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>Αυτό το δίκτυο απαιτεί να συνδεθείτε.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Άνοιγμα σελίδας εισόδου</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Φορητό σημείο πρόσβασης</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>Κοινή χρήση του ίντερνετ αυτού του υπολογιστή μέσω Wi-Fi</translation>
         </message>
     </context>
     <context>
@@ -12768,6 +12971,10 @@
             <source>The VPN was not changed</source>
             <translation>Το VPN δεν άλλαξε</translation>
         </message>
+        <message>
+            <source>The sign-in page choice was not changed</source>
+            <translation>Η επιλογή για τις σελίδες εισόδου δεν άλλαξε</translation>
+        </message>
     </context>
     <context>
         <name>NetworkSummary</name>
@@ -12802,6 +13009,10 @@
         <message>
             <source>Wired connection</source>
             <translation>Ενσύρματη σύνδεση</translation>
+        </message>
+        <message>
+            <source>Sign-in needed</source>
+            <translation>Απαιτείται είσοδος</translation>
         </message>
     </context>
     <context>
@@ -14059,6 +14270,14 @@
             <source>Find out why the internet, sound or updates don't work</source>
             <translation>Μάθετε γιατί δεν λειτουργούν το internet, ο ήχος ή οι ενημερώσεις</translation>
         </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Φορητό σημείο πρόσβασης</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>Κοινή χρήση του ίντερνετ αυτού του υπολογιστή μέσω Wi-Fi</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -14097,10 +14316,6 @@
         <message>
             <source>Connected</source>
             <translation>Συνδεδεμένο</translation>
-        </message>
-        <message>
-            <source>On your phone, open Settings &gt; Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
-            <translation>Στο τηλέφωνό σας, ανοίξτε Ρυθμίσεις &gt; Υπολογιστής και επιλέξτε Ζεύξη. Αφήστε το Bluetooth ενεργό και τις δύο συσκευές στο ίδιο Wi-Fi ή συνδέστε τις με καλώδιο.</translation>
         </message>
         <message>
             <source>Link with %1?</source>
@@ -14153,6 +14368,10 @@
         <message>
             <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>Το δίκτυο έχει οριστεί ως Οικιακό και εκεί, στις Ρυθμίσεις &gt; Απόρρητο και ασφάλεια &gt; Τείχος προστασίας.</translation>
+        </message>
+        <message>
+            <source>On your phone, open Settings &gt; Computer and choose Pair. On Android, open Wild OS Link and choose Link a PC. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
+            <translation>Στο τηλέφωνό σας, ανοίξτε Ρυθμίσεις &gt; Υπολογιστής και επιλέξτε Σύζευξη. Στο Android, ανοίξτε το Wild OS Link και επιλέξτε Σύνδεση υπολογιστή. Κρατήστε το Bluetooth ενεργό και τις δύο συσκευές στο ίδιο Wi-Fi ή συνδέστε τις με καλώδιο.</translation>
         </message>
     </context>
     <context>
@@ -14608,10 +14827,6 @@
             <translation>Δείτε εδώ τις ειδοποιήσεις, τα μηνύματα και τις κλήσεις του τηλεφώνου σας, μοιραστείτε το πρόχειρο και αρχεία και χρησιμοποιήστε το ως σημείο πρόσβασης. Συνδέστε άλλον υπολογιστή με Wild OS για να αντιγράφετε στον έναν και να επικολλάτε στον άλλον και να στέλνετε αρχεία μεταξύ τους. Λειτουργεί απευθείας μεταξύ των δύο, χωρίς λογαριασμό.</translation>
         </message>
         <message>
-            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
-            <translation>Οι Συνδεδεμένες συσκευές είναι πειραματικές. Τα τηλέφωνα χρειάζονται το Wild OS Mobile και οι υπολογιστές πρέπει να βρίσκονται σε δίκτυο που έχει οριστεί ως Οικιακό.</translation>
-        </message>
-        <message>
             <source>Link a device</source>
             <translation>Σύνδεση συσκευής</translation>
         </message>
@@ -14662,6 +14877,22 @@
         <message>
             <source>The two PCs forget each other, on both sides. You can link them again at any time.</source>
             <translation>Οι δύο υπολογιστές ξεχνούν ο ένας τον άλλον, και από τις δύο πλευρές. Μπορείτε να τους συνδέσετε ξανά οποιαδήποτε στιγμή.</translation>
+        </message>
+        <message>
+            <source>Linked devices is experimental. Phones need Wild OS Mobile, or the Wild OS Link app on Android. PCs need to be on a network marked Home.</source>
+            <translation>Οι Συνδεδεμένες συσκευές είναι σε πειραματικό στάδιο. Τα τηλέφωνα χρειάζονται το Wild OS Mobile ή την εφαρμογή Wild OS Link στο Android. Οι υπολογιστές πρέπει να είναι σε δίκτυο που έχει οριστεί ως Οικιακό.</translation>
+        </message>
+        <message>
+            <source>Android</source>
+            <translation>Android</translation>
+        </message>
+        <message>
+            <source>See who is calling, answer or decline, and reply to texts. The call itself stays on the phone</source>
+            <translation>Δείτε ποιος καλεί, απαντήστε ή απορρίψτε την κλήση και απαντήστε σε μηνύματα. Η ίδια η κλήση μένει στο τηλέφωνο</translation>
+        </message>
+        <message>
+            <source>Copy here, paste on the phone. To send the phone's, tap Send clipboard there</source>
+            <translation>Αντιγράψτε εδώ, επικολλήστε στο τηλέφωνο. Για να στείλετε το πρόχειρο του τηλεφώνου, πατήστε εκεί Αποστολή προχείρου</translation>
         </message>
     </context>
     <context>
@@ -26248,6 +26479,10 @@
         <message>
             <source>Border colour</source>
             <translation>Χρώμα περιγράμματος</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on wasn't there</source>
+            <translation>Δεν ήταν δυνατή η εκκίνηση των Windows επειδή έλειπε η μονάδα δίσκου όπου βρίσκονται</translation>
         </message>
     </context>
     <context>

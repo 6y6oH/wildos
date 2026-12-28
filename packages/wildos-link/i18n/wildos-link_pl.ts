@@ -374,5 +374,9 @@
             <source>Hang up</source>
             <translation>Rozłącz</translation>
         </message>
+        <message>
+            <source>On the call, on %1</source>
+            <translation>Trwa połączenie na urządzeniu %1</translation>
+        </message>
     </context>
 </TS>

@@ -146,6 +146,92 @@
         </message>
     </context>
     <context>
+        <name>MobileHotspot</name>
+        <message>
+            <source>This PC has no Wi-Fi card, so it can't make a hotspot.</source>
+            <translation>Deze pc heeft geen Wi-Fi-kaart en kan dus geen hotspot maken.</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can join networks but can't make a hotspot.</source>
+            <translation>De Wi-Fi-kaart van deze pc kan verbinding maken met netwerken, maar geen hotspot maken.</translation>
+        </message>
+        <message>
+            <source>Turn on Wi-Fi first. The hotspot uses it.</source>
+            <translation>Schakel eerst Wi-Fi in. De hotspot heeft dat nodig.</translation>
+        </message>
+        <message>
+            <source>This PC isn't connected to anything yet, so there is no internet to share.</source>
+            <translation>Deze pc is nog nergens mee verbonden, dus er is geen internet om te delen.</translation>
+        </message>
+        <message>
+            <source>This Wi-Fi card can't share the Wi-Fi network it is connected to. Connect this PC with a network cable or a phone's USB cable, then turn the hotspot on.</source>
+            <translation>Deze Wi-Fi-kaart kan het Wi-Fi-netwerk waarmee die is verbonden niet delen. Verbind deze pc via een netwerkkabel of de USB-kabel van een telefoon en schakel daarna de hotspot in.</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>Wordt ingeschakeld</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>Wordt uitgeschakeld</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Aan</translation>
+        </message>
+        <message>
+            <source>On, no devices connected</source>
+            <translation>Aan, geen apparaten verbonden</translation>
+        </message>
+        <message>
+            <source>On, 1 device connected</source>
+            <translation>Aan, 1 apparaat verbonden</translation>
+        </message>
+        <message numerus="yes">
+            <source>On, %n devices connected</source>
+            <translation>
+                <numerusform>Aan, %n apparaat verbonden</numerusform>
+                <numerusform>Aan, %n apparaten verbonden</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Off. It turned itself off because no devices were connected.</source>
+            <translation>Uit. De hotspot is vanzelf uitgeschakeld omdat er geen apparaten waren verbonden.</translation>
+        </message>
+        <message>
+            <source>The hotspot didn't start. Try again, or choose another band.</source>
+            <translation>De hotspot is niet gestart. Probeer het opnieuw of kies een andere frequentieband.</translation>
+        </message>
+        <message>
+            <source>Off. Wi-Fi was turned off, used for something else, or the PC went to sleep.</source>
+            <translation>Uit. Wi-Fi is uitgeschakeld of voor iets anders gebruikt, of de pc is in de slaapstand gegaan.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Uit</translation>
+        </message>
+        <message>
+            <source>Give the hotspot a name.</source>
+            <translation>Geef de hotspot een naam.</translation>
+        </message>
+        <message>
+            <source>That name is too long.</source>
+            <translation>Die naam is te lang.</translation>
+        </message>
+        <message>
+            <source>Use at least 8 characters.</source>
+            <translation>Gebruik minstens 8 tekens.</translation>
+        </message>
+        <message>
+            <source>Use 63 characters at most.</source>
+            <translation>Gebruik maximaal 63 tekens.</translation>
+        </message>
+        <message>
+            <source>Use letters without accents, digits and signs only.</source>
+            <translation>Gebruik alleen letters zonder accenten, cijfers en leestekens.</translation>
+        </message>
+    </context>
+    <context>
         <name>NetworkAddress</name>
         <message>
             <source>This network isn't giving your PC an address</source>
@@ -372,6 +458,17 @@
         <message>
             <source>Change</source>
             <translation>Wijzigen</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestartCountdown</name>
+        <message>
+            <source>Restarting to finish updating</source>
+            <translation>Opnieuw opstarten om het bijwerken af te ronden</translation>
+        </message>
+        <message>
+            <source>Restarting to finish updating in %1</source>
+            <translation>Opnieuw opstarten over %1 om het bijwerken af te ronden</translation>
         </message>
     </context>
     <context>

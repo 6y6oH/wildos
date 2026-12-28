@@ -191,6 +191,25 @@
             <source>Wild OS is in a virtual machine without it. Switch on nested virtualisation in the virtual machine's settings, then check again</source>
             <translation>Wild OS działa w maszynie wirtualnej, która jej nie ma. Włącz wirtualizację zagnieżdżoną w ustawieniach maszyny wirtualnej, a następnie sprawdź ponownie</translation>
         </message>
+        <message>
+            <source>About %1 needed. Windows goes on %2</source>
+            <translation>Potrzeba około %1. System Windows trafi na: %2</translation>
+        </message>
+        <message>
+            <source>About %1 needed. The system drive is too full, so Windows goes on %2</source>
+            <translation>Potrzeba około %1. Dysk systemowy jest zbyt pełny, więc system Windows trafi na: %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveName</name>
+        <message>
+            <source>System drive</source>
+            <translation>Dysk systemowy</translation>
+        </message>
+        <message>
+            <source>Home drive</source>
+            <translation>Dysk z folderami osobistymi</translation>
+        </message>
     </context>
     <context>
         <name>KeyField</name>
@@ -604,6 +623,22 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>Automatycznie nie daje systemowi Windows niczego na tym komputerze. Wybierz zamiast tego „%1”.</translation>
         </message>
+        <message>
+            <source>Keep Windows on</source>
+            <translation>Przechowuj system Windows na</translation>
+        </message>
+        <message>
+            <source>The system drive has only %1 free. Windows needs about %2, and can't move later.</source>
+            <translation>Na dysku systemowym jest tylko %1 wolnego miejsca. System Windows potrzebuje około %2 i nie można go później przenieść.</translation>
+        </message>
+        <message>
+            <source>Windows needs about %1, and can't move to another drive later.</source>
+            <translation>System Windows potrzebuje około %1 i nie można go później przenieść na inny dysk.</translation>
+        </message>
+        <message>
+            <source>%1, %2 free</source>
+            <translation>%1, wolne: %2</translation>
+        </message>
     </context>
     <context>
         <name>PcCheck</name>
@@ -911,6 +946,10 @@
         <message>
             <source>%1 may still be able to go online. See Windows apps in Settings.</source>
             <translation>%1 może nadal łączyć się z Internetem. Zobacz Aplikacje systemu Windows w Ustawieniach.</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on isn't there. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>System Windows nie mógł się uruchomić, ponieważ brakuje dysku, na którym się znajduje. Sprawdź, czy dysk jest podłączony, uruchom ponownie komputer i spróbuj jeszcze raz.</translation>
         </message>
     </context>
     <context>
@@ -1745,6 +1784,30 @@
         <message>
             <source>The PC stopped without warning while Windows was being installed, more than once, so setup is waiting for you. Try again, or start over.</source>
             <translation>Komputer więcej niż raz zatrzymał się bez ostrzeżenia podczas instalowania systemu Windows, więc konfiguracja czeka na Ciebie. Spróbuj ponownie lub zacznij od nowa.</translation>
+        </message>
+        <message>
+            <source>Windows is kept on another drive in this PC, and Wild OS can't find it. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>System Windows znajduje się na innym dysku tego komputera, a Wild OS nie może go znaleźć. Sprawdź, czy dysk jest podłączony, uruchom ponownie komputer i spróbuj jeszcze raz.</translation>
+        </message>
+        <message>
+            <source>That drive can't be used for Windows mode any more. Choose another one.</source>
+            <translation>Tego dysku nie można już używać w trybie Windows. Wybierz inny.</translation>
+        </message>
+        <message>
+            <source>That drive has a folder called wildos-winmode that Windows mode didn't make. Rename the folder, or choose another drive.</source>
+            <translation>Na tym dysku jest folder o nazwie wildos-winmode, którego nie utworzył tryb Windows. Zmień nazwę folderu lub wybierz inny dysk.</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't make its folder on that drive. Choose another one.</source>
+            <translation>Tryb Windows nie mógł utworzyć swojego folderu na tym dysku. Wybierz inny.</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the drive it's kept on, which has %2.</source>
+            <translation>Tryb Windows wymaga %1 wolnego miejsca na dysku, na którym się znajduje, a jest tam %2.</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the system drive too, which has %2.</source>
+            <translation>Tryb Windows wymaga też %1 wolnego miejsca na dysku systemowym, a jest tam %2.</translation>
         </message>
     </context>
 </TS>

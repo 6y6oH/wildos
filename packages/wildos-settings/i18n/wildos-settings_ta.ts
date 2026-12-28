@@ -10619,6 +10619,14 @@
             <source>Type Telugu in English letters as it sounds</source>
             <translation>தெலுங்கை ஒலிப்பது போலவே ஆங்கில எழுத்துகளில் தட்டச்சு செய்யவும்</translation>
         </message>
+        <message>
+            <source>Bangla (Jatiya 2018)</source>
+            <translation>வங்காளம் (Jatiya 2018)</translation>
+        </message>
+        <message>
+            <source>The national keyboard, BDS 1738:2018. Press G before a vowel sign for the full vowel: G then F for আ</source>
+            <translation>தேசிய விசைப்பலகை, BDS 1738:2018. முழு உயிரெழுத்துக்கு, உயிர்க்குறிக்கு முன் G ஐ அழுத்தவும்: আ க்கு G, பிறகு F</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardAdvancedPage</name>
@@ -11297,6 +11305,14 @@
             <source>Battery</source>
             <translation>பேட்டரி</translation>
         </message>
+        <message>
+            <source>Restart countdown</source>
+            <translation>மறுதொடக்கக் கவுண்ட்டவுன்</translation>
+        </message>
+        <message>
+            <source>Before an update restarts this PC, also over the screen saver</source>
+            <translation>புதுப்பிப்புக்காக இந்தக் கணினி மறுதொடக்கம் ஆவதற்கு முன், திரைக் காப்பானின் மேலும் காட்டும்</translation>
+        </message>
     </context>
     <context>
         <name>LockScreenPage</name>
@@ -11650,6 +11666,169 @@
         <message>
             <source>Cancel</source>
             <translation>ரத்துசெய்</translation>
+        </message>
+    </context>
+    <context>
+        <name>MobileHotspotPage</name>
+        <message>
+            <source>2.4 GHz</source>
+            <translation>2.4 GHz</translation>
+        </message>
+        <message>
+            <source>5 GHz</source>
+            <translation>5 GHz</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Try again.</source>
+            <translation>எதுவும் மாற்றப்படவில்லை. மீண்டும் முயலவும்.</translation>
+        </message>
+        <message>
+            <source>That didn't work</source>
+            <translation>அது வேலை செய்யவில்லை</translation>
+        </message>
+        <message>
+            <source>The hotspot can't be turned on yet</source>
+            <translation>ஹாட்ஸ்பாட்டை இன்னும் இயக்க முடியாது</translation>
+        </message>
+        <message>
+            <source>This PC can't make a hotspot</source>
+            <translation>இந்தக் கணினியால் ஹாட்ஸ்பாட்டை உருவாக்க முடியாது</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>மொபைல் ஹாட்ஸ்பாட்</translation>
+        </message>
+        <message>
+            <source>%1. Sharing %2.</source>
+            <translation>%1. %2 பகிரப்படுகிறது.</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi with phones, tablets and other PCs.</source>
+            <translation>இந்தக் கணினியின் இணையத்தை Wi-Fi மூலம் ஃபோன்கள், டேப்லெட்கள் மற்றும் பிற கணினிகளுடன் பகிரவும்.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>இயக்கத்தில்</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>முடக்கத்தில்</translation>
+        </message>
+        <message>
+            <source>Joining the hotspot</source>
+            <translation>ஹாட்ஸ்பாட்டில் இணைதல்</translation>
+        </message>
+        <message>
+            <source>Network name</source>
+            <translation>நெட்வொர்க் பெயர்</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>கடவுச்சொல்</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>மறை</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>காட்டு</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>மாற்று</translation>
+        </message>
+        <message>
+            <source>QR code to join the hotspot</source>
+            <translation>ஹாட்ஸ்பாட்டில் இணைவதற்கான QR குறியீடு</translation>
+        </message>
+        <message>
+            <source>Point a phone's camera here to join</source>
+            <translation>இணைய, ஃபோனின் கேமராவை இங்கே காட்டவும்</translation>
+        </message>
+        <message>
+            <source>Options</source>
+            <translation>விருப்பங்கள்</translation>
+        </message>
+        <message>
+            <source>Band</source>
+            <translation>அலைவரிசை</translation>
+        </message>
+        <message>
+            <source>The hotspot has to use the same band as the Wi-Fi network this PC is on.</source>
+            <translation>இந்தக் கணினி இணைந்துள்ள Wi-Fi நெட்வொர்க்கின் அதே அலைவரிசையையே ஹாட்ஸ்பாட்டும் பயன்படுத்த வேண்டும்.</translation>
+        </message>
+        <message>
+            <source>5 GHz is faster nearby. 2.4 GHz reaches further and works with every device.</source>
+            <translation>அருகில் இருக்கும்போது 5 GHz வேகமானது. 2.4 GHz அதிக தூரம் எட்டும், எல்லாச் சாதனங்களிலும் வேலை செய்யும்.</translation>
+        </message>
+        <message>
+            <source>Any available</source>
+            <translation>கிடைக்கும் ஏதேனும்</translation>
+        </message>
+        <message>
+            <source>Turn off when no devices are connected</source>
+            <translation>சாதனங்கள் எதுவும் இணைக்கப்படாதபோது முடக்கு</translation>
+        </message>
+        <message>
+            <source>Saves power. The hotspot never turns on by itself.</source>
+            <translation>மின்சக்தியைச் சேமிக்கும். ஹாட்ஸ்பாட் ஒருபோதும் தானாக இயங்காது.</translation>
+        </message>
+        <message>
+            <source>After 5 minutes</source>
+            <translation>5 நிமிடங்களுக்குப் பிறகு</translation>
+        </message>
+        <message>
+            <source>After 15 minutes</source>
+            <translation>15 நிமிடங்களுக்குப் பிறகு</translation>
+        </message>
+        <message>
+            <source>After 1 hour</source>
+            <translation>1 மணி நேரத்துக்குப் பிறகு</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>ஒருபோதும் இல்லை</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall keeps them out of this PC's shared files and everything else on it.</source>
+            <translation>இணையும் சாதனங்கள் இந்தக் கணினியின் இணையத்தைப் பயன்படுத்தும், VPN இயக்கத்தில் இருந்தால் அதையும் பயன்படுத்தும். இந்தக் கணினியின் பகிர்ந்த கோப்புகளையும் மற்ற அனைத்தையும் அவை அணுகாமல் ஃபயர்வால் தடுக்கும்.</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall is off, so they can also reach anything this PC shares.</source>
+            <translation>இணையும் சாதனங்கள் இந்தக் கணினியின் இணையத்தைப் பயன்படுத்தும், VPN இயக்கத்தில் இருந்தால் அதையும் பயன்படுத்தும். ஃபயர்வால் முடக்கத்தில் உள்ளதால், இந்தக் கணினி பகிரும் எதையும் அவை அணுக முடியும்.</translation>
+        </message>
+        <message>
+            <source>Disconnect from %1?</source>
+            <translation>%1 இலிருந்து துண்டிக்கவா?</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can't stay on a network while it makes a hotspot. The PC leaves %1 while the hotspot is on and keeps using %2 for its internet. It joins %1 again when you turn the hotspot off.</source>
+            <translation>ஹாட்ஸ்பாட்டை உருவாக்கும்போது இந்தக் கணினியின் Wi-Fi கார்டால் ஒரு நெட்வொர்க்கில் இணைந்திருக்க முடியாது. ஹாட்ஸ்பாட் இயக்கத்தில் இருக்கும் வரை கணினி %1 இலிருந்து விலகி, இணையத்துக்கு %2 ஐத் தொடர்ந்து பயன்படுத்தும். ஹாட்ஸ்பாட்டை முடக்கியதும் மீண்டும் %1 இல் இணையும்.</translation>
+        </message>
+        <message>
+            <source>Turn on hotspot</source>
+            <translation>ஹாட்ஸ்பாட்டை இயக்கு</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ரத்துசெய்</translation>
+        </message>
+        <message>
+            <source>Hotspot name and password</source>
+            <translation>ஹாட்ஸ்பாட் பெயரும் கடவுச்சொல்லும்</translation>
+        </message>
+        <message>
+            <source>Devices that are connected now have to join again with the new details.</source>
+            <translation>இப்போது இணைந்துள்ள சாதனங்கள் புதிய விவரங்களுடன் மீண்டும் இணைய வேண்டும்.</translation>
+        </message>
+        <message>
+            <source>Anyone with the password can use this PC's internet.</source>
+            <translation>கடவுச்சொல் உள்ள எவரும் இந்தக் கணினியின் இணையத்தைப் பயன்படுத்தலாம்.</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>சேமி</translation>
         </message>
     </context>
     <context>
@@ -12514,6 +12693,14 @@
             <source>Needs the password to be remembered</source>
             <translation>கடவுச்சொல் நினைவில் இருக்க வேண்டும்</translation>
         </message>
+        <message>
+            <source>Notice sign-in pages</source>
+            <translation>உள்நுழைவுப் பக்கங்களைக் கண்டறி</translation>
+        </message>
+        <message>
+            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
+            <translation>ஹோட்டல் மற்றும் கஃபே Wi-Fi க்கு. நீங்கள் Wi-Fi நெட்வொர்க்கில் இணையும் ஒவ்வொரு முறையும் wildos.io ஐக் கேட்கும், உங்களைப் பற்றி எதையும் அனுப்பாது.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12620,6 +12807,22 @@
         <message>
             <source>Use this one first</source>
             <translation>இதை முதலில் பயன்படுத்து</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>இந்த நெட்வொர்க்கில் நீங்கள் உள்நுழைய வேண்டும்.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>உள்நுழைவுப் பக்கத்தைத் திற</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>மொபைல் ஹாட்ஸ்பாட்</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>இந்தக் கணினியின் இணையத்தை Wi-Fi மூலம் பகிர்</translation>
         </message>
     </context>
     <context>
@@ -12768,6 +12971,10 @@
             <source>The VPN was not changed</source>
             <translation>VPN மாற்றப்படவில்லை</translation>
         </message>
+        <message>
+            <source>The sign-in page choice was not changed</source>
+            <translation>உள்நுழைவுப் பக்கத் தேர்வு மாற்றப்படவில்லை</translation>
+        </message>
     </context>
     <context>
         <name>NetworkSummary</name>
@@ -12802,6 +13009,10 @@
         <message>
             <source>Wired connection</source>
             <translation>வயர்டு இணைப்பு</translation>
+        </message>
+        <message>
+            <source>Sign-in needed</source>
+            <translation>உள்நுழைவு தேவை</translation>
         </message>
     </context>
     <context>
@@ -14059,6 +14270,14 @@
             <source>Find out why the internet, sound or updates don't work</source>
             <translation>இணையம், ஒலி அல்லது புதுப்பிப்புகள் ஏன் வேலை செய்யவில்லை எனக் கண்டறியவும்</translation>
         </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>மொபைல் ஹாட்ஸ்பாட்</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>இந்தக் கணினியின் இணையத்தை Wi-Fi மூலம் பகிர்</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -14097,10 +14316,6 @@
         <message>
             <source>Connected</source>
             <translation>இணைக்கப்பட்டது</translation>
-        </message>
-        <message>
-            <source>On your phone, open Settings &gt; Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
-            <translation>உங்கள் ஃபோனில் Settings &gt; Computer ஐத் திறந்து Pair ஐத் தேர்ந்தெடுக்கவும். Bluetooth ஐ இயக்கத்தில் வைத்து, இரண்டையும் ஒரே Wi-Fi இல் வைக்கவும், அல்லது கேபிளால் இணைக்கவும்.</translation>
         </message>
         <message>
             <source>Link with %1?</source>
@@ -14153,6 +14368,10 @@
         <message>
             <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>அங்கும் அமைப்புகள் &gt; தனியுரிமை மற்றும் பாதுகாப்பு &gt; ஃபயர்வால் இல் அந்த நெட்வொர்க் வீடு எனக் குறிக்கப்பட்டுள்ளது.</translation>
+        </message>
+        <message>
+            <source>On your phone, open Settings &gt; Computer and choose Pair. On Android, open Wild OS Link and choose Link a PC. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
+            <translation>உங்கள் ஃபோனில் அமைப்புகள் &gt; கணினி என்பதைத் திறந்து, இணை என்பதைத் தேர்ந்தெடுக்கவும். Android இல் Wild OS Link ஐத் திறந்து, கணினியை இணை என்பதைத் தேர்ந்தெடுக்கவும். Bluetooth ஐ இயக்கத்தில் வைத்து, இரண்டையும் ஒரே Wi-Fi இல் வைக்கவும், அல்லது கேபிள் மூலம் இணைக்கவும்.</translation>
         </message>
     </context>
     <context>
@@ -14608,10 +14827,6 @@
             <translation>உங்கள் ஃபோனின் அறிவிப்புகள், குறுஞ்செய்திகள் மற்றும் அழைப்புகளை இங்கே பார்க்கவும், கிளிப்போர்டையும் கோப்புகளையும் பகிரவும், அதை ஹாட்ஸ்பாட்டாகப் பயன்படுத்தவும். ஒன்றில் நகலெடுத்து மற்றொன்றில் ஒட்டவும், அவற்றுக்கிடையே கோப்புகளை அனுப்பவும் வேறொரு Wild OS கணினியை இணைக்கவும். இது கணக்கு இல்லாமல், இரண்டுக்கும் இடையே நேரடியாகச் செயல்படும்.</translation>
         </message>
         <message>
-            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
-            <translation>இணைக்கப்பட்ட சாதனங்கள் சோதனை நிலையில் உள்ளது. ஃபோன்களுக்கு Wild OS Mobile தேவை, கணினிகள் வீடு எனக் குறிக்கப்பட்ட நெட்வொர்க்கில் இருக்க வேண்டும்.</translation>
-        </message>
-        <message>
             <source>Link a device</source>
             <translation>சாதனத்தை இணை</translation>
         </message>
@@ -14662,6 +14877,22 @@
         <message>
             <source>The two PCs forget each other, on both sides. You can link them again at any time.</source>
             <translation>இரண்டு கணினிகளும் இரு பக்கங்களிலும் ஒன்றையொன்று மறந்துவிடும். எப்போது வேண்டுமானாலும் அவற்றை மீண்டும் இணைக்கலாம்.</translation>
+        </message>
+        <message>
+            <source>Linked devices is experimental. Phones need Wild OS Mobile, or the Wild OS Link app on Android. PCs need to be on a network marked Home.</source>
+            <translation>இணைக்கப்பட்ட சாதனங்கள் அம்சம் சோதனை நிலையில் உள்ளது. ஃபோன்களுக்கு Wild OS Mobile, அல்லது Android இல் Wild OS Link ஆப் தேவை. கணினிகள் வீடு எனக் குறிக்கப்பட்ட நெட்வொர்க்கில் இருக்க வேண்டும்.</translation>
+        </message>
+        <message>
+            <source>Android</source>
+            <translation>Android</translation>
+        </message>
+        <message>
+            <source>See who is calling, answer or decline, and reply to texts. The call itself stays on the phone</source>
+            <translation>யார் அழைக்கிறார் என்று பார்க்கலாம், பதிலளிக்கலாம் அல்லது நிராகரிக்கலாம், குறுஞ்செய்திகளுக்குப் பதில் அனுப்பலாம். அழைப்பு ஃபோனிலேயே இருக்கும்</translation>
+        </message>
+        <message>
+            <source>Copy here, paste on the phone. To send the phone's, tap Send clipboard there</source>
+            <translation>இங்கே நகலெடுத்து, ஃபோனில் ஒட்டவும். ஃபோனின் கிளிப்போர்டை அனுப்ப, அங்கே கிளிப்போர்டை அனுப்பு என்பதைத் தட்டவும்</translation>
         </message>
     </context>
     <context>
@@ -26248,6 +26479,10 @@
         <message>
             <source>Border colour</source>
             <translation>எல்லைக்கோட்டின் நிறம்</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on wasn't there</source>
+            <translation>Windows வைக்கப்பட்டுள்ள டிரைவ் இல்லாததால் அதைத் தொடங்க முடியவில்லை</translation>
         </message>
     </context>
     <context>

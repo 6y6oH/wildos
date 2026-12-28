@@ -1303,6 +1303,38 @@
             <source>Right-click a game to play, hide or uninstall it</source>
             <translation>Кликните десним тастером на игру да бисте је покренули, сакрили или деинсталирали</translation>
         </message>
+        <message>
+            <source>A browser you can set up your way</source>
+            <translation>Прегледач који подешавате по својој мери</translation>
+        </message>
+        <message>
+            <source>Vivaldi is a web browser built on the same engine as Chrome, with tabs that stack and tile, a built-in mail client and calendar, and almost everything in it can be moved or turned off. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Vivaldi је веб-прегледач са истим погоном као Chrome. Картице могу да се слажу у групе и једна поред друге, има уграђену пошту и календар, а скоро све у њему може да се премести или искључи. Може да увезе обележиваче и лозинке из прегледача Edge или Chrome.</translation>
+        </message>
+        <message>
+            <source>A browser with a built-in VPN</source>
+            <translation>Прегледач са уграђеним VPN-ом</translation>
+        </message>
+        <message>
+            <source>Opera is a web browser built on the same engine as Chrome, with a free browser VPN, an ad blocker and messengers in its sidebar. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Opera је веб-прегледач са истим погоном као Chrome, са бесплатним VPN-ом за прегледач, блокирањем огласа и апликацијама за ћаскање на бочној траци. Може да увезе обележиваче и лозинке из прегледача Edge или Chrome.</translation>
+        </message>
+        <message>
+            <source>Google's web browser</source>
+            <translation>Google-ов веб-прегледач</translation>
+        </message>
+        <message>
+            <source>Google Chrome is Google's web browser. Sign in with your Google account and your bookmarks, passwords and extensions come with you.</source>
+            <translation>Google Chrome је Google-ов веб-прегледач. Пријавите се Google налогом и имаћете своје обележиваче, лозинке и додатке.</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>Камера</translation>
+        </message>
+        <message>
+            <source>Photos and videos.</source>
+            <translation>Фотографије и видео снимци.</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

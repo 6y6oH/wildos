@@ -146,6 +146,91 @@
         </message>
     </context>
     <context>
+        <name>MobileHotspot</name>
+        <message>
+            <source>This PC has no Wi-Fi card, so it can't make a hotspot.</source>
+            <translation>PC này không có card Wi-Fi nên không thể tạo điểm phát sóng.</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can join networks but can't make a hotspot.</source>
+            <translation>Card Wi-Fi của PC này có thể kết nối mạng nhưng không thể tạo điểm phát sóng.</translation>
+        </message>
+        <message>
+            <source>Turn on Wi-Fi first. The hotspot uses it.</source>
+            <translation>Hãy bật Wi-Fi trước. Điểm phát sóng cần dùng Wi-Fi.</translation>
+        </message>
+        <message>
+            <source>This PC isn't connected to anything yet, so there is no internet to share.</source>
+            <translation>PC này chưa kết nối mạng nào nên không có internet để chia sẻ.</translation>
+        </message>
+        <message>
+            <source>This Wi-Fi card can't share the Wi-Fi network it is connected to. Connect this PC with a network cable or a phone's USB cable, then turn the hotspot on.</source>
+            <translation>Card Wi-Fi này không thể chia sẻ mạng Wi-Fi mà nó đang kết nối. Hãy kết nối PC này bằng cáp mạng hoặc cáp USB của điện thoại, rồi bật điểm phát sóng.</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>Đang bật</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>Đang tắt</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Bật</translation>
+        </message>
+        <message>
+            <source>On, no devices connected</source>
+            <translation>Bật, không có thiết bị nào kết nối</translation>
+        </message>
+        <message>
+            <source>On, 1 device connected</source>
+            <translation>Bật, 1 thiết bị đã kết nối</translation>
+        </message>
+        <message numerus="yes">
+            <source>On, %n devices connected</source>
+            <translation>
+                <numerusform>Bật, %n thiết bị đã kết nối</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Off. It turned itself off because no devices were connected.</source>
+            <translation>Tắt. Điểm phát sóng đã tự tắt vì không có thiết bị nào kết nối.</translation>
+        </message>
+        <message>
+            <source>The hotspot didn't start. Try again, or choose another band.</source>
+            <translation>Điểm phát sóng không khởi động được. Hãy thử lại hoặc chọn băng tần khác.</translation>
+        </message>
+        <message>
+            <source>Off. Wi-Fi was turned off, used for something else, or the PC went to sleep.</source>
+            <translation>Tắt. Wi-Fi đã bị tắt, được dùng cho việc khác hoặc PC đã chuyển sang chế độ ngủ.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Tắt</translation>
+        </message>
+        <message>
+            <source>Give the hotspot a name.</source>
+            <translation>Hãy đặt tên cho điểm phát sóng.</translation>
+        </message>
+        <message>
+            <source>That name is too long.</source>
+            <translation>Tên đó quá dài.</translation>
+        </message>
+        <message>
+            <source>Use at least 8 characters.</source>
+            <translation>Hãy dùng ít nhất 8 ký tự.</translation>
+        </message>
+        <message>
+            <source>Use 63 characters at most.</source>
+            <translation>Chỉ dùng tối đa 63 ký tự.</translation>
+        </message>
+        <message>
+            <source>Use letters without accents, digits and signs only.</source>
+            <translation>Chỉ dùng chữ cái không dấu, chữ số và ký hiệu.</translation>
+        </message>
+    </context>
+    <context>
         <name>NetworkAddress</name>
         <message>
             <source>This network isn't giving your PC an address</source>
@@ -370,6 +455,17 @@
         <message>
             <source>Change</source>
             <translation>Thay đổi</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestartCountdown</name>
+        <message>
+            <source>Restarting to finish updating</source>
+            <translation>Đang khởi động lại để hoàn tất cập nhật</translation>
+        </message>
+        <message>
+            <source>Restarting to finish updating in %1</source>
+            <translation>Khởi động lại để hoàn tất cập nhật sau %1</translation>
         </message>
     </context>
     <context>

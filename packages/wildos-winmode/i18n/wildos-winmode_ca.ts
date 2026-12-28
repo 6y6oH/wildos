@@ -191,6 +191,25 @@
             <source>Wild OS is in a virtual machine without it. Switch on nested virtualisation in the virtual machine's settings, then check again</source>
             <translation>Wild OS és en una màquina virtual que no en té. Activa la virtualització imbricada a la configuració de la màquina virtual i torna-ho a comprovar</translation>
         </message>
+        <message>
+            <source>About %1 needed. Windows goes on %2</source>
+            <translation>Calen uns %1. Ubicació del Windows: %2</translation>
+        </message>
+        <message>
+            <source>About %1 needed. The system drive is too full, so Windows goes on %2</source>
+            <translation>Calen uns %1. La unitat del sistema és massa plena. Ubicació del Windows: %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveName</name>
+        <message>
+            <source>System drive</source>
+            <translation>Unitat del sistema</translation>
+        </message>
+        <message>
+            <source>Home drive</source>
+            <translation>Unitat de carpetes personals</translation>
+        </message>
     </context>
     <context>
         <name>KeyField</name>
@@ -604,6 +623,22 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>Automàtic no dona res a Windows en aquest PC. Trieu «%1» en el seu lloc.</translation>
         </message>
+        <message>
+            <source>Keep Windows on</source>
+            <translation>Ubicació del Windows</translation>
+        </message>
+        <message>
+            <source>The system drive has only %1 free. Windows needs about %2, and can't move later.</source>
+            <translation>La unitat del sistema només té %1 lliures. El Windows necessita uns %2 i no es podrà moure més endavant.</translation>
+        </message>
+        <message>
+            <source>Windows needs about %1, and can't move to another drive later.</source>
+            <translation>El Windows necessita uns %1 i no es podrà moure a una altra unitat més endavant.</translation>
+        </message>
+        <message>
+            <source>%1, %2 free</source>
+            <translation>%1, %2 lliures</translation>
+        </message>
     </context>
     <context>
         <name>PcCheck</name>
@@ -911,6 +946,10 @@
         <message>
             <source>%1 may still be able to go online. See Windows apps in Settings.</source>
             <translation>És possible que %1 encara es pugui connectar. Consulteu Aplicacions del Windows a Configuració.</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on isn't there. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>El Windows no s'ha pogut iniciar perquè la unitat on es desa no hi és. Comprova que la unitat estigui connectada, reinicia el PC i torna-ho a provar.</translation>
         </message>
     </context>
     <context>
@@ -1745,6 +1784,30 @@
         <message>
             <source>The PC stopped without warning while Windows was being installed, more than once, so setup is waiting for you. Try again, or start over.</source>
             <translation>El PC s'ha aturat sense avisar més d'una vegada mentre s'instal·lava Windows, així que la configuració us espera. Torneu-ho a provar o comenceu de nou.</translation>
+        </message>
+        <message>
+            <source>Windows is kept on another drive in this PC, and Wild OS can't find it. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>El Windows es desa en una altra unitat d'aquest PC i Wild OS no la troba. Comprova que la unitat estigui connectada, reinicia el PC i torna-ho a provar.</translation>
+        </message>
+        <message>
+            <source>That drive can't be used for Windows mode any more. Choose another one.</source>
+            <translation>Aquesta unitat ja no es pot fer servir per al mode Windows. Tria'n una altra.</translation>
+        </message>
+        <message>
+            <source>That drive has a folder called wildos-winmode that Windows mode didn't make. Rename the folder, or choose another drive.</source>
+            <translation>Aquesta unitat té una carpeta anomenada wildos-winmode que no ha creat el mode Windows. Canvia el nom de la carpeta o tria una altra unitat.</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't make its folder on that drive. Choose another one.</source>
+            <translation>El mode Windows no ha pogut crear la seva carpeta en aquesta unitat. Tria'n una altra.</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the drive it's kept on, which has %2.</source>
+            <translation>El mode Windows necessita %1 lliures a la unitat on es desa, que en té %2.</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the system drive too, which has %2.</source>
+            <translation>El mode Windows també necessita %1 lliures a la unitat del sistema, que en té %2.</translation>
         </message>
     </context>
 </TS>

@@ -10619,6 +10619,14 @@
             <source>Type Telugu in English letters as it sounds</source>
             <translation>తెలుగును ఉచ్చారణ ప్రకారం ఇంగ్లీష్ అక్షరాలలో టైప్ చేయండి</translation>
         </message>
+        <message>
+            <source>Bangla (Jatiya 2018)</source>
+            <translation>బంగ్లా (Jatiya 2018)</translation>
+        </message>
+        <message>
+            <source>The national keyboard, BDS 1738:2018. Press G before a vowel sign for the full vowel: G then F for আ</source>
+            <translation>జాతీయ కీబోర్డ్, BDS 1738:2018. పూర్తి అచ్చు కోసం అచ్చు గుర్తుకు ముందు G నొక్కండి: আ కోసం G, తర్వాత F</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardAdvancedPage</name>
@@ -11297,6 +11305,14 @@
             <source>Battery</source>
             <translation>బ్యాటరీ</translation>
         </message>
+        <message>
+            <source>Restart countdown</source>
+            <translation>పునఃప్రారంభ కౌంట్‌డౌన్</translation>
+        </message>
+        <message>
+            <source>Before an update restarts this PC, also over the screen saver</source>
+            <translation>నవీకరణ కోసం ఈ PC పునఃప్రారంభమయ్యే ముందు, స్క్రీన్ సేవర్‌పై కూడా</translation>
+        </message>
     </context>
     <context>
         <name>LockScreenPage</name>
@@ -11650,6 +11666,169 @@
         <message>
             <source>Cancel</source>
             <translation>రద్దు చేయి</translation>
+        </message>
+    </context>
+    <context>
+        <name>MobileHotspotPage</name>
+        <message>
+            <source>2.4 GHz</source>
+            <translation>2.4 GHz</translation>
+        </message>
+        <message>
+            <source>5 GHz</source>
+            <translation>5 GHz</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Try again.</source>
+            <translation>ఏదీ మార్చబడలేదు. మళ్లీ ప్రయత్నించండి.</translation>
+        </message>
+        <message>
+            <source>That didn't work</source>
+            <translation>అది పని చేయలేదు</translation>
+        </message>
+        <message>
+            <source>The hotspot can't be turned on yet</source>
+            <translation>హాట్‌స్పాట్‌ను ఇంకా ఆన్ చేయడం కుదరదు</translation>
+        </message>
+        <message>
+            <source>This PC can't make a hotspot</source>
+            <translation>ఈ PCలో హాట్‌స్పాట్‌ను సృష్టించడం సాధ్యం కాదు</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>మొబైల్ హాట్‌స్పాట్</translation>
+        </message>
+        <message>
+            <source>%1. Sharing %2.</source>
+            <translation>%1. %2 షేర్ అవుతోంది.</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi with phones, tablets and other PCs.</source>
+            <translation>ఈ PC ఇంటర్నెట్‌ను Wi-Fi ద్వారా ఫోన్‌లు, టాబ్లెట్‌లు, ఇతర PCలతో షేర్ చేయండి.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>ఆన్</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>ఆఫ్</translation>
+        </message>
+        <message>
+            <source>Joining the hotspot</source>
+            <translation>హాట్‌స్పాట్‌లో చేరడం</translation>
+        </message>
+        <message>
+            <source>Network name</source>
+            <translation>నెట్‌వర్క్ పేరు</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>పాస్‌వర్డ్</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>దాచు</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>చూపించు</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>మార్చు</translation>
+        </message>
+        <message>
+            <source>QR code to join the hotspot</source>
+            <translation>హాట్‌స్పాట్‌లో చేరడానికి QR కోడ్</translation>
+        </message>
+        <message>
+            <source>Point a phone's camera here to join</source>
+            <translation>చేరడానికి ఫోన్ కెమెరాను ఇక్కడ చూపండి</translation>
+        </message>
+        <message>
+            <source>Options</source>
+            <translation>ఎంపికలు</translation>
+        </message>
+        <message>
+            <source>Band</source>
+            <translation>బ్యాండ్</translation>
+        </message>
+        <message>
+            <source>The hotspot has to use the same band as the Wi-Fi network this PC is on.</source>
+            <translation>ఈ PC ఉన్న Wi-Fi నెట్‌వర్క్ బ్యాండ్‌నే హాట్‌స్పాట్ కూడా ఉపయోగించాలి.</translation>
+        </message>
+        <message>
+            <source>5 GHz is faster nearby. 2.4 GHz reaches further and works with every device.</source>
+            <translation>దగ్గరలో 5 GHz వేగంగా ఉంటుంది. 2.4 GHz ఎక్కువ దూరం చేరుతుంది, ప్రతి పరికరంతోనూ పని చేస్తుంది.</translation>
+        </message>
+        <message>
+            <source>Any available</source>
+            <translation>అందుబాటులో ఉన్న ఏదైనా</translation>
+        </message>
+        <message>
+            <source>Turn off when no devices are connected</source>
+            <translation>పరికరాలేవీ కనెక్ట్ కానప్పుడు ఆఫ్ చేయి</translation>
+        </message>
+        <message>
+            <source>Saves power. The hotspot never turns on by itself.</source>
+            <translation>పవర్‌ను ఆదా చేస్తుంది. హాట్‌స్పాట్ ఎప్పుడూ దానంతట అదే ఆన్ కాదు.</translation>
+        </message>
+        <message>
+            <source>After 5 minutes</source>
+            <translation>5 నిమిషాల తర్వాత</translation>
+        </message>
+        <message>
+            <source>After 15 minutes</source>
+            <translation>15 నిమిషాల తర్వాత</translation>
+        </message>
+        <message>
+            <source>After 1 hour</source>
+            <translation>1 గంట తర్వాత</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>ఎప్పుడూ వద్దు</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall keeps them out of this PC's shared files and everything else on it.</source>
+            <translation>చేరే పరికరాలు ఈ PC ఇంటర్నెట్‌ను ఉపయోగిస్తాయి, VPN ఆన్‌లో ఉంటే దాన్ని కూడా. ఈ PCలోని షేర్ చేసిన ఫైల్‌లు, మిగతా వాటన్నిటికీ ఫైర్‌వాల్ వాటిని దూరంగా ఉంచుతుంది.</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall is off, so they can also reach anything this PC shares.</source>
+            <translation>చేరే పరికరాలు ఈ PC ఇంటర్నెట్‌ను ఉపయోగిస్తాయి, VPN ఆన్‌లో ఉంటే దాన్ని కూడా. ఫైర్‌వాల్ ఆఫ్‌లో ఉంది, కాబట్టి ఈ PC షేర్ చేసే వేటినైనా అవి యాక్సెస్ చేయగలవు.</translation>
+        </message>
+        <message>
+            <source>Disconnect from %1?</source>
+            <translation>%1 నుండి డిస్‌కనెక్ట్ చేయాలా?</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can't stay on a network while it makes a hotspot. The PC leaves %1 while the hotspot is on and keeps using %2 for its internet. It joins %1 again when you turn the hotspot off.</source>
+            <translation>హాట్‌స్పాట్ నడుస్తున్నప్పుడు ఈ PC Wi-Fi కార్డ్‌కు నెట్‌వర్క్‌లో ఉండటం సాధ్యం కాదు. హాట్‌స్పాట్ ఆన్‌లో ఉన్నంత వరకు PC %1 నుండి బయటకు వచ్చి, ఇంటర్నెట్ కోసం %2 ఉపయోగిస్తూ ఉంటుంది. మీరు హాట్‌స్పాట్‌ను ఆఫ్ చేసినప్పుడు మళ్లీ %1లో చేరుతుంది.</translation>
+        </message>
+        <message>
+            <source>Turn on hotspot</source>
+            <translation>హాట్‌స్పాట్‌ను ఆన్ చేయి</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>రద్దు చేయి</translation>
+        </message>
+        <message>
+            <source>Hotspot name and password</source>
+            <translation>హాట్‌స్పాట్ పేరు, పాస్‌వర్డ్</translation>
+        </message>
+        <message>
+            <source>Devices that are connected now have to join again with the new details.</source>
+            <translation>ఇప్పుడు కనెక్ట్ అయి ఉన్న పరికరాలు కొత్త వివరాలతో మళ్లీ చేరాలి.</translation>
+        </message>
+        <message>
+            <source>Anyone with the password can use this PC's internet.</source>
+            <translation>పాస్‌వర్డ్ ఉన్న ఎవరైనా ఈ PC ఇంటర్నెట్‌ను ఉపయోగించవచ్చు.</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>సేవ్ చేయి</translation>
         </message>
     </context>
     <context>
@@ -12514,6 +12693,14 @@
             <source>Needs the password to be remembered</source>
             <translation>పాస్‌వర్డ్‌ను గుర్తుంచుకోవాలి</translation>
         </message>
+        <message>
+            <source>Notice sign-in pages</source>
+            <translation>సైన్ ఇన్ పేజీలను గుర్తించు</translation>
+        </message>
+        <message>
+            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
+            <translation>హోటల్, కేఫ్ Wi-Fi కోసం. మీరు Wi-Fi నెట్‌వర్క్‌లో చేరిన ప్రతిసారీ wildos.ioని అడుగుతుంది, మీ గురించి ఏమీ పంపదు.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12620,6 +12807,22 @@
         <message>
             <source>Use this one first</source>
             <translation>దీన్ని ముందుగా ఉపయోగించు</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>ఈ నెట్‌వర్క్‌కు మీరు సైన్ ఇన్ చేయాలి.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>సైన్ ఇన్ పేజీని తెరువు</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>మొబైల్ హాట్‌స్పాట్</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>ఈ PC ఇంటర్నెట్‌ను Wi-Fi ద్వారా షేర్ చేయి</translation>
         </message>
     </context>
     <context>
@@ -12768,6 +12971,10 @@
             <source>The VPN was not changed</source>
             <translation>VPN మార్చబడలేదు</translation>
         </message>
+        <message>
+            <source>The sign-in page choice was not changed</source>
+            <translation>సైన్ ఇన్ పేజీ ఎంపిక మార్చబడలేదు</translation>
+        </message>
     </context>
     <context>
         <name>NetworkSummary</name>
@@ -12802,6 +13009,10 @@
         <message>
             <source>Wired connection</source>
             <translation>వైర్డ్ కనెక్షన్</translation>
+        </message>
+        <message>
+            <source>Sign-in needed</source>
+            <translation>సైన్ ఇన్ అవసరం</translation>
         </message>
     </context>
     <context>
@@ -14059,6 +14270,14 @@
             <source>Find out why the internet, sound or updates don't work</source>
             <translation>ఇంటర్నెట్, ధ్వని లేదా నవీకరణలు ఎందుకు పని చేయడం లేదో తెలుసుకోండి</translation>
         </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>మొబైల్ హాట్‌స్పాట్</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>ఈ PC ఇంటర్నెట్‌ను Wi-Fi ద్వారా షేర్ చేయి</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -14097,10 +14316,6 @@
         <message>
             <source>Connected</source>
             <translation>కనెక్ట్ చేయబడింది</translation>
-        </message>
-        <message>
-            <source>On your phone, open Settings &gt; Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
-            <translation>మీ ఫోన్‌లో, సెట్టింగ్‌లు &gt; కంప్యూటర్ తెరిచి పెయిర్ ఎంచుకోండి. బ్లూటూత్‌ను ఆన్‌లో ఉంచి, రెండింటినీ ఒకే Wi-Fiలో ఉంచండి, లేదా వాటిని కేబుల్‌తో కనెక్ట్ చేయండి.</translation>
         </message>
         <message>
             <source>Link with %1?</source>
@@ -14153,6 +14368,10 @@
         <message>
             <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>అక్కడ కూడా సెట్టింగ్‌లు &gt; గోప్యత మరియు భద్రత &gt; ఫైర్‌వాల్లో ఆ నెట్‌వర్క్ హోమ్‌గా గుర్తించబడి ఉంది.</translation>
+        </message>
+        <message>
+            <source>On your phone, open Settings &gt; Computer and choose Pair. On Android, open Wild OS Link and choose Link a PC. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
+            <translation>మీ ఫోన్‌లో సెట్టింగ్‌లు &gt; కంప్యూటర్ తెరిచి, పెయిర్ చేయి ఎంచుకోండి. Androidలో Wild OS Link తెరిచి, PCని లింక్ చేయి ఎంచుకోండి. Bluetooth ఆన్‌లో ఉంచి, రెండింటినీ ఒకే Wi-Fiలో ఉంచండి, లేదా వాటిని కేబుల్‌తో కనెక్ట్ చేయండి.</translation>
         </message>
     </context>
     <context>
@@ -14608,10 +14827,6 @@
             <translation>మీ ఫోన్ నోటిఫికేషన్‌లు, సందేశాలు మరియు కాల్స్‌ను ఇక్కడ చూడండి, క్లిప్‌బోర్డ్ మరియు ఫైళ్లను షేర్ చేయండి, మరియు దాన్ని హాట్‌స్పాట్‌గా ఉపయోగించండి. ఒకదానిలో కాపీ చేసి మరోదానిలో పేస్ట్ చేయడానికి, వాటి మధ్య ఫైళ్లను పంపడానికి మరో Wild OS PCని లింక్ చేయండి. ఇది ఖాతా లేకుండా, నేరుగా రెండింటి మధ్య పని చేస్తుంది.</translation>
         </message>
         <message>
-            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
-            <translation>లింక్ చేసిన పరికరాలు ప్రయోగాత్మకం. ఫోన్‌లకు Wild OS Mobile అవసరం, మరియు PCలు హోమ్‌గా గుర్తించిన నెట్‌వర్క్‌లో ఉండాలి.</translation>
-        </message>
-        <message>
             <source>Link a device</source>
             <translation>పరికరాన్ని లింక్ చేయి</translation>
         </message>
@@ -14662,6 +14877,22 @@
         <message>
             <source>The two PCs forget each other, on both sides. You can link them again at any time.</source>
             <translation>రెండు PCలు రెండు వైపులా ఒకదాన్నొకటి మర్చిపోతాయి. మీరు ఎప్పుడైనా వాటిని మళ్లీ లింక్ చేయవచ్చు.</translation>
+        </message>
+        <message>
+            <source>Linked devices is experimental. Phones need Wild OS Mobile, or the Wild OS Link app on Android. PCs need to be on a network marked Home.</source>
+            <translation>లింక్ చేసిన పరికరాలు ఫీచర్ ప్రయోగాత్మకం. ఫోన్‌లకు Wild OS Mobile, లేదా Androidలో Wild OS Link యాప్ అవసరం. PCలు హోమ్‌గా గుర్తించిన నెట్‌వర్క్‌లో ఉండాలి.</translation>
+        </message>
+        <message>
+            <source>Android</source>
+            <translation>Android</translation>
+        </message>
+        <message>
+            <source>See who is calling, answer or decline, and reply to texts. The call itself stays on the phone</source>
+            <translation>ఎవరు కాల్ చేస్తున్నారో చూడండి, సమాధానం ఇవ్వండి లేదా తిరస్కరించండి, సందేశాలకు జవాబివ్వండి. కాల్ మాత్రం ఫోన్‌లోనే ఉంటుంది</translation>
+        </message>
+        <message>
+            <source>Copy here, paste on the phone. To send the phone's, tap Send clipboard there</source>
+            <translation>ఇక్కడ కాపీ చేసి, ఫోన్‌లో అతికించండి. ఫోన్ క్లిప్‌బోర్డ్‌ను పంపడానికి, అక్కడ క్లిప్‌బోర్డ్‌ను పంపు నొక్కండి</translation>
         </message>
     </context>
     <context>
@@ -26248,6 +26479,10 @@
         <message>
             <source>Border colour</source>
             <translation>బార్డర్ రంగు</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on wasn't there</source>
+            <translation>Windows ఉన్న డ్రైవ్ అక్కడ లేకపోవడంతో అది ప్రారంభం కాలేదు</translation>
         </message>
     </context>
     <context>

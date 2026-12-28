@@ -1126,6 +1126,10 @@
             <source>Finish an install that was cut off?</source>
             <translation>Unterbrochene Installation abschließen?</translation>
         </message>
+        <message>
+            <source>Change whether Wild OS looks for a sign-in page when it joins Wi-Fi?</source>
+            <translation>Ändern, ob Wild OS beim Verbinden mit einem WLAN nach einer Anmeldeseite sucht?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>
@@ -1432,6 +1436,25 @@
         <message>
             <source>Security options</source>
             <translation>Sicherheitsoptionen</translation>
+        </message>
+    </context>
+    <context>
+        <name>SignInNotice</name>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Anmeldeseite öffnen</translation>
+        </message>
+        <message>
+            <source>The internet won't work until you sign in on its page.</source>
+            <translation>Das Internet funktioniert erst, wenn Sie sich auf der Anmeldeseite des Netzwerks anmelden.</translation>
+        </message>
+        <message>
+            <source>The internet won't work on “%1” until you sign in on its page.</source>
+            <translation>Das Internet funktioniert über „%1“ erst, wenn Sie sich auf der Anmeldeseite des Netzwerks anmelden.</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in</source>
+            <translation>Bei diesem Netzwerk müssen Sie sich anmelden</translation>
         </message>
     </context>
     <context>

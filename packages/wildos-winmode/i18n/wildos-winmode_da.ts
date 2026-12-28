@@ -191,6 +191,25 @@
             <source>Wild OS is in a virtual machine without it. Switch on nested virtualisation in the virtual machine's settings, then check again</source>
             <translation>Wild OS kører i en virtuel maskine uden den. Slå indlejret virtualisering til i den virtuelle maskines indstillinger, og kontrollér igen</translation>
         </message>
+        <message>
+            <source>About %1 needed. Windows goes on %2</source>
+            <translation>Kræver ca. %1. Windows placeres på: %2</translation>
+        </message>
+        <message>
+            <source>About %1 needed. The system drive is too full, so Windows goes on %2</source>
+            <translation>Kræver ca. %1. Systemdrevet er for fyldt, så Windows placeres på: %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveName</name>
+        <message>
+            <source>System drive</source>
+            <translation>Systemdrev</translation>
+        </message>
+        <message>
+            <source>Home drive</source>
+            <translation>Hjemmedrev</translation>
+        </message>
     </context>
     <context>
         <name>KeyField</name>
@@ -604,6 +623,22 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>Automatisk giver ikke Windows noget på denne pc. Vælg "%1" i stedet.</translation>
         </message>
+        <message>
+            <source>Keep Windows on</source>
+            <translation>Placer Windows på</translation>
+        </message>
+        <message>
+            <source>The system drive has only %1 free. Windows needs about %2, and can't move later.</source>
+            <translation>Systemdrevet har kun %1 ledig. Windows kræver ca. %2 og kan ikke flyttes senere.</translation>
+        </message>
+        <message>
+            <source>Windows needs about %1, and can't move to another drive later.</source>
+            <translation>Windows kræver ca. %1 og kan ikke flyttes til et andet drev senere.</translation>
+        </message>
+        <message>
+            <source>%1, %2 free</source>
+            <translation>%1, %2 ledig</translation>
+        </message>
     </context>
     <context>
         <name>PcCheck</name>
@@ -911,6 +946,10 @@
         <message>
             <source>%1 may still be able to go online. See Windows apps in Settings.</source>
             <translation>%1 kan muligvis stadig gå online. Se Windows-apps i Indstillinger.</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on isn't there. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>Windows kunne ikke starte, fordi drevet, det ligger på, ikke er der. Tjek, at drevet er tilsluttet, genstart pc'en, og prøv igen.</translation>
         </message>
     </context>
     <context>
@@ -1745,6 +1784,30 @@
         <message>
             <source>The PC stopped without warning while Windows was being installed, more than once, so setup is waiting for you. Try again, or start over.</source>
             <translation>Pc'en stoppede uden varsel mere end én gang, mens Windows blev installeret, så konfigurationen venter på dig. Prøv igen, eller start forfra.</translation>
+        </message>
+        <message>
+            <source>Windows is kept on another drive in this PC, and Wild OS can't find it. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>Windows ligger på et andet drev i denne pc, og Wild OS kan ikke finde det. Tjek, at drevet er tilsluttet, genstart pc'en, og prøv igen.</translation>
+        </message>
+        <message>
+            <source>That drive can't be used for Windows mode any more. Choose another one.</source>
+            <translation>Det drev kan ikke længere bruges til Windows-tilstand. Vælg et andet.</translation>
+        </message>
+        <message>
+            <source>That drive has a folder called wildos-winmode that Windows mode didn't make. Rename the folder, or choose another drive.</source>
+            <translation>Drevet har en mappe med navnet wildos-winmode, som Windows-tilstand ikke har oprettet. Omdøb mappen, eller vælg et andet drev.</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't make its folder on that drive. Choose another one.</source>
+            <translation>Windows-tilstand kunne ikke oprette sin mappe på det drev. Vælg et andet.</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the drive it's kept on, which has %2.</source>
+            <translation>Windows-tilstand kræver %1 ledig plads på det drev, den ligger på. Der er %2 ledig.</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the system drive too, which has %2.</source>
+            <translation>Windows-tilstand kræver også %1 ledig plads på systemdrevet. Der er %2 ledig.</translation>
         </message>
     </context>
 </TS>

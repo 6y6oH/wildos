@@ -146,6 +146,91 @@
         </message>
     </context>
     <context>
+        <name>MobileHotspot</name>
+        <message>
+            <source>This PC has no Wi-Fi card, so it can't make a hotspot.</source>
+            <translation>Ebben a számítógépben nincs Wi-Fi-kártya, ezért nem tud hotspotot létrehozni.</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can join networks but can't make a hotspot.</source>
+            <translation>A számítógép Wi-Fi-kártyája tud hálózatokhoz csatlakozni, de hotspotot nem tud létrehozni.</translation>
+        </message>
+        <message>
+            <source>Turn on Wi-Fi first. The hotspot uses it.</source>
+            <translation>Először kapcsolja be a Wi-Fi-t. A hotspot ezt használja.</translation>
+        </message>
+        <message>
+            <source>This PC isn't connected to anything yet, so there is no internet to share.</source>
+            <translation>Ez a számítógép még semmihez sem csatlakozik, ezért nincs megosztható internet.</translation>
+        </message>
+        <message>
+            <source>This Wi-Fi card can't share the Wi-Fi network it is connected to. Connect this PC with a network cable or a phone's USB cable, then turn the hotspot on.</source>
+            <translation>Ez a Wi-Fi-kártya nem tudja megosztani azt a Wi-Fi-hálózatot, amelyhez csatlakozik. Csatlakoztassa a számítógépet hálózati kábellel vagy egy telefon USB-kábelével, majd kapcsolja be a hotspotot.</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>Bekapcsolás</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>Kikapcsolás</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Be</translation>
+        </message>
+        <message>
+            <source>On, no devices connected</source>
+            <translation>Be, nincs csatlakoztatott eszköz</translation>
+        </message>
+        <message>
+            <source>On, 1 device connected</source>
+            <translation>Be, 1 eszköz csatlakozik</translation>
+        </message>
+        <message numerus="yes">
+            <source>On, %n devices connected</source>
+            <translation>
+                <numerusform>Be, %n eszköz csatlakozik</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Off. It turned itself off because no devices were connected.</source>
+            <translation>Ki. Magától kikapcsolt, mert nem volt csatlakoztatott eszköz.</translation>
+        </message>
+        <message>
+            <source>The hotspot didn't start. Try again, or choose another band.</source>
+            <translation>A hotspot nem indult el. Próbálja újra, vagy válasszon másik sávot.</translation>
+        </message>
+        <message>
+            <source>Off. Wi-Fi was turned off, used for something else, or the PC went to sleep.</source>
+            <translation>Ki. A Wi-Fi-t kikapcsolták vagy másra használták, vagy a számítógép alvó állapotba lépett.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Ki</translation>
+        </message>
+        <message>
+            <source>Give the hotspot a name.</source>
+            <translation>Adjon nevet a hotspotnak.</translation>
+        </message>
+        <message>
+            <source>That name is too long.</source>
+            <translation>Ez a név túl hosszú.</translation>
+        </message>
+        <message>
+            <source>Use at least 8 characters.</source>
+            <translation>Legalább 8 karaktert használjon.</translation>
+        </message>
+        <message>
+            <source>Use 63 characters at most.</source>
+            <translation>Legfeljebb 63 karaktert használjon.</translation>
+        </message>
+        <message>
+            <source>Use letters without accents, digits and signs only.</source>
+            <translation>Csak ékezet nélküli betűket, számjegyeket és írásjeleket használjon.</translation>
+        </message>
+    </context>
+    <context>
         <name>NetworkAddress</name>
         <message>
             <source>This network isn't giving your PC an address</source>
@@ -370,6 +455,17 @@
         <message>
             <source>Change</source>
             <translation>Módosítás</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestartCountdown</name>
+        <message>
+            <source>Restarting to finish updating</source>
+            <translation>Újraindítás a frissítés befejezéséhez</translation>
+        </message>
+        <message>
+            <source>Restarting to finish updating in %1</source>
+            <translation>Újraindítás a frissítés befejezéséhez, hátralévő idő: %1</translation>
         </message>
     </context>
     <context>

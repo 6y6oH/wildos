@@ -191,6 +191,25 @@
             <source>Wild OS is in a virtual machine without it. Switch on nested virtualisation in the virtual machine's settings, then check again</source>
             <translation>Wild OS rulează într-o mașină virtuală care nu o are. Activați virtualizarea imbricată în setările mașinii virtuale, apoi verificați din nou</translation>
         </message>
+        <message>
+            <source>About %1 needed. Windows goes on %2</source>
+            <translation>Necesită aproximativ %1. Locația Windows: %2</translation>
+        </message>
+        <message>
+            <source>About %1 needed. The system drive is too full, so Windows goes on %2</source>
+            <translation>Necesită aproximativ %1. Unitatea de sistem este prea plină. Locația Windows: %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveName</name>
+        <message>
+            <source>System drive</source>
+            <translation>Unitate de sistem</translation>
+        </message>
+        <message>
+            <source>Home drive</source>
+            <translation>Unitatea folderelor personale</translation>
+        </message>
     </context>
     <context>
         <name>KeyField</name>
@@ -604,6 +623,22 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>Automat nu oferă nimic pentru Windows pe acest PC. Alegeți „%1”.</translation>
         </message>
+        <message>
+            <source>Keep Windows on</source>
+            <translation>Locația Windows</translation>
+        </message>
+        <message>
+            <source>The system drive has only %1 free. Windows needs about %2, and can't move later.</source>
+            <translation>Unitatea de sistem are doar %1 liberi. Windows are nevoie de aproximativ %2 și nu poate fi mutat ulterior.</translation>
+        </message>
+        <message>
+            <source>Windows needs about %1, and can't move to another drive later.</source>
+            <translation>Windows are nevoie de aproximativ %1 și nu poate fi mutat ulterior pe altă unitate.</translation>
+        </message>
+        <message>
+            <source>%1, %2 free</source>
+            <translation>%1, %2 liber</translation>
+        </message>
     </context>
     <context>
         <name>PcCheck</name>
@@ -911,6 +946,10 @@
         <message>
             <source>%1 may still be able to go online. See Windows apps in Settings.</source>
             <translation>Este posibil ca %1 să se poată conecta în continuare. Consultați Aplicații Windows în Setări.</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on isn't there. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>Windows nu a putut porni deoarece unitatea pe care este păstrat nu este disponibilă. Verificați dacă unitatea este conectată, reporniți PC-ul, apoi încercați din nou.</translation>
         </message>
     </context>
     <context>
@@ -1745,6 +1784,30 @@
         <message>
             <source>The PC stopped without warning while Windows was being installed, more than once, so setup is waiting for you. Try again, or start over.</source>
             <translation>PC-ul s-a oprit fără avertisment de mai multe ori în timpul instalării Windows, așa că configurarea vă așteaptă. Încercați din nou sau luați-o de la capăt.</translation>
+        </message>
+        <message>
+            <source>Windows is kept on another drive in this PC, and Wild OS can't find it. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>Windows este păstrat pe altă unitate din acest PC, iar Wild OS nu o găsește. Verificați dacă unitatea este conectată, reporniți PC-ul, apoi încercați din nou.</translation>
+        </message>
+        <message>
+            <source>That drive can't be used for Windows mode any more. Choose another one.</source>
+            <translation>Unitatea respectivă nu mai poate fi folosită pentru modul Windows. Alegeți alta.</translation>
+        </message>
+        <message>
+            <source>That drive has a folder called wildos-winmode that Windows mode didn't make. Rename the folder, or choose another drive.</source>
+            <translation>Unitatea respectivă are un folder numit wildos-winmode care nu a fost creat de modul Windows. Redenumiți folderul sau alegeți altă unitate.</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't make its folder on that drive. Choose another one.</source>
+            <translation>Modul Windows nu și-a putut crea folderul pe unitatea respectivă. Alegeți alta.</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the drive it's kept on, which has %2.</source>
+            <translation>Modul Windows are nevoie de %1 liberi pe unitatea pe care este păstrat, care are %2.</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the system drive too, which has %2.</source>
+            <translation>Modul Windows are nevoie de %1 liberi și pe unitatea de sistem, care are %2.</translation>
         </message>
     </context>
 </TS>

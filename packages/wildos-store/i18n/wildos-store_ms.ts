@@ -1303,6 +1303,38 @@
             <source>Right-click a game to play, hide or uninstall it</source>
             <translation>Klik kanan permainan untuk memainkan, menyembunyikan atau menyahpasangnya</translation>
         </message>
+        <message>
+            <source>A browser you can set up your way</source>
+            <translation>Pelayar yang boleh diatur mengikut cara anda</translation>
+        </message>
+        <message>
+            <source>Vivaldi is a web browser built on the same engine as Chrome, with tabs that stack and tile, a built-in mail client and calendar, and almost everything in it can be moved or turned off. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Vivaldi ialah pelayar web yang dibina pada enjin yang sama seperti Chrome, dengan tab yang boleh disusun bertindan dan bersebelahan, klien mel dan kalendar terbina dalam, dan hampir semua bahagiannya boleh dialihkan atau dimatikan. Ia boleh mengimport penanda halaman dan kata laluan anda daripada Edge atau Chrome.</translation>
+        </message>
+        <message>
+            <source>A browser with a built-in VPN</source>
+            <translation>Pelayar dengan VPN terbina dalam</translation>
+        </message>
+        <message>
+            <source>Opera is a web browser built on the same engine as Chrome, with a free browser VPN, an ad blocker and messengers in its sidebar. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Opera ialah pelayar web yang dibina pada enjin yang sama seperti Chrome, dengan VPN pelayar percuma, penyekat iklan dan apl pemesejan dalam bar sisinya. Ia boleh mengimport penanda halaman dan kata laluan anda daripada Edge atau Chrome.</translation>
+        </message>
+        <message>
+            <source>Google's web browser</source>
+            <translation>Pelayar web Google</translation>
+        </message>
+        <message>
+            <source>Google Chrome is Google's web browser. Sign in with your Google account and your bookmarks, passwords and extensions come with you.</source>
+            <translation>Google Chrome ialah pelayar web Google. Daftar masuk dengan akaun Google anda, dan penanda halaman, kata laluan serta sambungan anda akan turut tersedia.</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>Kamera</translation>
+        </message>
+        <message>
+            <source>Photos and videos.</source>
+            <translation>Foto dan video.</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

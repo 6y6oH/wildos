@@ -1130,6 +1130,10 @@
             <source>Finish an install that was cut off?</source>
             <translation>هل تريد إكمال عملية تثبيت انقطعت؟</translation>
         </message>
+        <message>
+            <source>Change whether Wild OS looks for a sign-in page when it joins Wi-Fi?</source>
+            <translation>هل تريد تغيير ما إذا كان Wild OS يبحث عن صفحة تسجيل دخول عند الانضمام إلى Wi-Fi؟</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>
@@ -1436,6 +1440,25 @@
         <message>
             <source>Security options</source>
             <translation>خيارات الأمان</translation>
+        </message>
+    </context>
+    <context>
+        <name>SignInNotice</name>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>فتح صفحة تسجيل الدخول</translation>
+        </message>
+        <message>
+            <source>The internet won't work until you sign in on its page.</source>
+            <translation>لن يعمل الإنترنت حتى تسجّل الدخول في صفحة الشبكة.</translation>
+        </message>
+        <message>
+            <source>The internet won't work on “%1” until you sign in on its page.</source>
+            <translation>لن يعمل الإنترنت على “%1” حتى تسجّل الدخول في صفحة الشبكة.</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in</source>
+            <translation>تتطلب هذه الشبكة تسجيل الدخول</translation>
         </message>
     </context>
     <context>

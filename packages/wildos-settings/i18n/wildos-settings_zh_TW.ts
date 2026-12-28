@@ -10611,6 +10611,14 @@
             <source>Type Telugu in English letters as it sounds</source>
             <translation>以英文字母依發音輸入泰盧固文</translation>
         </message>
+        <message>
+            <source>Bangla (Jatiya 2018)</source>
+            <translation>孟加拉文（Jatiya 2018）</translation>
+        </message>
+        <message>
+            <source>The national keyboard, BDS 1738:2018. Press G before a vowel sign for the full vowel: G then F for আ</source>
+            <translation>孟加拉國家標準鍵盤，BDS 1738:2018。在母音符號前按 G 可輸入完整母音：先按 G 再按 F 會得到 আ</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardAdvancedPage</name>
@@ -11289,6 +11297,14 @@
             <source>Battery</source>
             <translation>電池</translation>
         </message>
+        <message>
+            <source>Restart countdown</source>
+            <translation>重新啟動倒數計時</translation>
+        </message>
+        <message>
+            <source>Before an update restarts this PC, also over the screen saver</source>
+            <translation>在更新重新啟動這台電腦之前顯示，也會顯示在螢幕保護程式上方</translation>
+        </message>
     </context>
     <context>
         <name>LockScreenPage</name>
@@ -11642,6 +11658,169 @@
         <message>
             <source>Cancel</source>
             <translation>取消</translation>
+        </message>
+    </context>
+    <context>
+        <name>MobileHotspotPage</name>
+        <message>
+            <source>2.4 GHz</source>
+            <translation>2.4 GHz</translation>
+        </message>
+        <message>
+            <source>5 GHz</source>
+            <translation>5 GHz</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Try again.</source>
+            <translation>未進行任何變更。請再試一次。</translation>
+        </message>
+        <message>
+            <source>That didn't work</source>
+            <translation>操作失敗</translation>
+        </message>
+        <message>
+            <source>The hotspot can't be turned on yet</source>
+            <translation>目前還無法開啟熱點</translation>
+        </message>
+        <message>
+            <source>This PC can't make a hotspot</source>
+            <translation>這台電腦無法建立熱點</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>行動熱點</translation>
+        </message>
+        <message>
+            <source>%1. Sharing %2.</source>
+            <translation>%1。正在分享 %2。</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi with phones, tablets and other PCs.</source>
+            <translation>透過 Wi-Fi 與手機、平板電腦和其他電腦分享這台電腦的網際網路連線。</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>開啟</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>關閉</translation>
+        </message>
+        <message>
+            <source>Joining the hotspot</source>
+            <translation>加入熱點</translation>
+        </message>
+        <message>
+            <source>Network name</source>
+            <translation>網路名稱</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>密碼</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>隱藏</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>顯示</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>變更</translation>
+        </message>
+        <message>
+            <source>QR code to join the hotspot</source>
+            <translation>用來加入熱點的 QR 碼</translation>
+        </message>
+        <message>
+            <source>Point a phone's camera here to join</source>
+            <translation>將手機相機對準這裡即可加入</translation>
+        </message>
+        <message>
+            <source>Options</source>
+            <translation>選項</translation>
+        </message>
+        <message>
+            <source>Band</source>
+            <translation>頻帶</translation>
+        </message>
+        <message>
+            <source>The hotspot has to use the same band as the Wi-Fi network this PC is on.</source>
+            <translation>熱點必須與這台電腦所連線的 Wi-Fi 網路使用相同的頻帶。</translation>
+        </message>
+        <message>
+            <source>5 GHz is faster nearby. 2.4 GHz reaches further and works with every device.</source>
+            <translation>5 GHz 在近距離內速度較快。2.4 GHz 涵蓋範圍較廣，且適用於所有裝置。</translation>
+        </message>
+        <message>
+            <source>Any available</source>
+            <translation>任何可用頻帶</translation>
+        </message>
+        <message>
+            <source>Turn off when no devices are connected</source>
+            <translation>沒有裝置連線時關閉</translation>
+        </message>
+        <message>
+            <source>Saves power. The hotspot never turns on by itself.</source>
+            <translation>節省電力。熱點絕不會自行開啟。</translation>
+        </message>
+        <message>
+            <source>After 5 minutes</source>
+            <translation>5 分鐘後</translation>
+        </message>
+        <message>
+            <source>After 15 minutes</source>
+            <translation>15 分鐘後</translation>
+        </message>
+        <message>
+            <source>After 1 hour</source>
+            <translation>1 小時後</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>永不</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall keeps them out of this PC's shared files and everything else on it.</source>
+            <translation>加入的裝置會使用這台電腦的網際網路連線，VPN 開啟時也包括 VPN。防火牆會阻止它們存取這台電腦的共用檔案和其他所有內容。</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall is off, so they can also reach anything this PC shares.</source>
+            <translation>加入的裝置會使用這台電腦的網際網路連線，VPN 開啟時也包括 VPN。防火牆已關閉，因此它們也能存取這台電腦共用的任何內容。</translation>
+        </message>
+        <message>
+            <source>Disconnect from %1?</source>
+            <translation>要中斷與 %1 的連線嗎？</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can't stay on a network while it makes a hotspot. The PC leaves %1 while the hotspot is on and keeps using %2 for its internet. It joins %1 again when you turn the hotspot off.</source>
+            <translation>這台電腦的 Wi-Fi 網路卡在建立熱點時無法保持網路連線。熱點開啟期間，電腦會離開 %1，並繼續使用 %2 上網。關閉熱點後，電腦會重新加入 %1。</translation>
+        </message>
+        <message>
+            <source>Turn on hotspot</source>
+            <translation>開啟熱點</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>取消</translation>
+        </message>
+        <message>
+            <source>Hotspot name and password</source>
+            <translation>熱點名稱和密碼</translation>
+        </message>
+        <message>
+            <source>Devices that are connected now have to join again with the new details.</source>
+            <translation>目前已連線的裝置必須使用新的名稱和密碼重新加入。</translation>
+        </message>
+        <message>
+            <source>Anyone with the password can use this PC's internet.</source>
+            <translation>任何知道密碼的人都可以使用這台電腦的網際網路連線。</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>儲存</translation>
         </message>
     </context>
     <context>
@@ -12506,6 +12685,14 @@
             <source>Needs the password to be remembered</source>
             <translation>需要記住密碼</translation>
         </message>
+        <message>
+            <source>Notice sign-in pages</source>
+            <translation>偵測登入頁面</translation>
+        </message>
+        <message>
+            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
+            <translation>適用於飯店和咖啡廳的 Wi-Fi。每次加入 Wi-Fi 網路時都會詢問 wildos.io，不會傳送任何關於您的資訊。</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12612,6 +12799,22 @@
         <message>
             <source>Use this one first</source>
             <translation>優先使用這個</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>此網路需要您登入。</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>開啟登入頁面</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>行動熱點</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>透過 Wi-Fi 分享這台電腦的網際網路連線</translation>
         </message>
     </context>
     <context>
@@ -12760,6 +12963,10 @@
             <source>The VPN was not changed</source>
             <translation>VPN 未變更</translation>
         </message>
+        <message>
+            <source>The sign-in page choice was not changed</source>
+            <translation>登入頁面的選項未變更</translation>
+        </message>
     </context>
     <context>
         <name>NetworkSummary</name>
@@ -12794,6 +13001,10 @@
         <message>
             <source>Wired connection</source>
             <translation>有線連線</translation>
+        </message>
+        <message>
+            <source>Sign-in needed</source>
+            <translation>需要登入</translation>
         </message>
     </context>
     <context>
@@ -14051,6 +14262,14 @@
             <source>Find out why the internet, sound or updates don't work</source>
             <translation>了解網際網路、音效或更新無法運作的原因</translation>
         </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>行動熱點</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>透過 Wi-Fi 分享這台電腦的網際網路連線</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -14089,10 +14308,6 @@
         <message>
             <source>Connected</source>
             <translation>已連線</translation>
-        </message>
-        <message>
-            <source>On your phone, open Settings &gt; Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
-            <translation>在您的手機上開啟「設定」&gt;「電腦」，然後選擇「配對」。請保持 Bluetooth 開啟並連上同一個 Wi-Fi，或用傳輸線連接兩者。</translation>
         </message>
         <message>
             <source>Link with %1?</source>
@@ -14145,6 +14360,10 @@
         <message>
             <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>該電腦上也已將該網路標示為「家用」，位於「設定」&gt;「隱私權與安全性」&gt;「防火牆」。</translation>
+        </message>
+        <message>
+            <source>On your phone, open Settings &gt; Computer and choose Pair. On Android, open Wild OS Link and choose Link a PC. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
+            <translation>在手機上開啟「設定」&gt;「電腦」，然後選擇「配對」。在 Android 上，開啟 Wild OS Link，然後選擇「連結電腦」。請保持藍牙 (Bluetooth) 開啟，並讓兩者連上同一個 Wi-Fi，或用傳輸線連接。</translation>
         </message>
     </context>
     <context>
@@ -14600,10 +14819,6 @@
             <translation>在這裡查看手機的通知、簡訊和通話，共用剪貼簿和檔案，並將手機當作熱點使用。連結另一部 Wild OS 電腦，即可在一部上複製、在另一部上貼上，並在兩者之間傳送檔案。兩者直接連線，不需要帳戶。</translation>
         </message>
         <message>
-            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
-            <translation>已連結的裝置為實驗性功能。手機需要 Wild OS Mobile，電腦需要連上標示為「家用」的網路。</translation>
-        </message>
-        <message>
             <source>Link a device</source>
             <translation>連結裝置</translation>
         </message>
@@ -14654,6 +14869,22 @@
         <message>
             <source>The two PCs forget each other, on both sides. You can link them again at any time.</source>
             <translation>兩部電腦會在雙方都忘記彼此。您隨時可以重新連結。</translation>
+        </message>
+        <message>
+            <source>Linked devices is experimental. Phones need Wild OS Mobile, or the Wild OS Link app on Android. PCs need to be on a network marked Home.</source>
+            <translation>「已連結的裝置」是實驗性功能。手機需要 Wild OS Mobile，或 Android 上的 Wild OS Link 應用程式。電腦需要連上標示為「家用」的網路。</translation>
+        </message>
+        <message>
+            <source>Android</source>
+            <translation>Android</translation>
+        </message>
+        <message>
+            <source>See who is calling, answer or decline, and reply to texts. The call itself stays on the phone</source>
+            <translation>查看來電者、接聽或拒接，以及回覆簡訊。通話本身仍在手機上進行</translation>
+        </message>
+        <message>
+            <source>Copy here, paste on the phone. To send the phone's, tap Send clipboard there</source>
+            <translation>在這裡複製，在手機上貼上。若要傳送手機的剪貼簿，請在手機上點選「傳送剪貼簿」</translation>
         </message>
     </context>
     <context>
@@ -26230,6 +26461,10 @@
         <message>
             <source>Border colour</source>
             <translation>邊框色彩</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on wasn't there</source>
+            <translation>存放 Windows 的磁碟機不存在，因此 Windows 無法啟動</translation>
         </message>
     </context>
     <context>

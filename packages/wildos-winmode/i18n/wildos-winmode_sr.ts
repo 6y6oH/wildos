@@ -191,6 +191,25 @@
             <source>Wild OS is in a virtual machine without it. Switch on nested virtualisation in the virtual machine's settings, then check again</source>
             <translation>Wild OS је у виртуелној машини која је нема. Укључите угнежђену виртуелизацију у подешавањима виртуелне машине, па проверите поново</translation>
         </message>
+        <message>
+            <source>About %1 needed. Windows goes on %2</source>
+            <translation>Потребно је око %1. Место за Windows: %2</translation>
+        </message>
+        <message>
+            <source>About %1 needed. The system drive is too full, so Windows goes on %2</source>
+            <translation>Потребно је око %1. Системски диск је превише пун. Место за Windows: %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveName</name>
+        <message>
+            <source>System drive</source>
+            <translation>Системски диск</translation>
+        </message>
+        <message>
+            <source>Home drive</source>
+            <translation>Диск са личним фасциклама</translation>
+        </message>
     </context>
     <context>
         <name>KeyField</name>
@@ -604,6 +623,22 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>Аутоматски не даје ништа Windows-у на овом рачунару. Уместо тога изаберите „%1”.</translation>
         </message>
+        <message>
+            <source>Keep Windows on</source>
+            <translation>Где чувати Windows</translation>
+        </message>
+        <message>
+            <source>The system drive has only %1 free. Windows needs about %2, and can't move later.</source>
+            <translation>На системском диску је слободно само %1. Windows-у је потребно око %2 и касније не може да се премести.</translation>
+        </message>
+        <message>
+            <source>Windows needs about %1, and can't move to another drive later.</source>
+            <translation>Windows-у је потребно око %1 и касније не може да се премести на други диск.</translation>
+        </message>
+        <message>
+            <source>%1, %2 free</source>
+            <translation>%1, слободно %2</translation>
+        </message>
     </context>
     <context>
         <name>PcCheck</name>
@@ -911,6 +946,10 @@
         <message>
             <source>%1 may still be able to go online. See Windows apps in Settings.</source>
             <translation>%1 можда и даље може да приступи интернету. Погледајте „Windows апликације“ у Подешавањима.</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on isn't there. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>Windows није могао да се покрене јер нема диска на ком се налази. Проверите да ли је диск прикључен и поново покрените рачунар, па покушајте опет.</translation>
         </message>
     </context>
     <context>
@@ -1745,6 +1784,30 @@
         <message>
             <source>The PC stopped without warning while Windows was being installed, more than once, so setup is waiting for you. Try again, or start over.</source>
             <translation>Рачунар се више пута зауставио без упозорења током инсталирања Windows-а, па подешавање чека на вас. Покушајте поново или почните из почетка.</translation>
+        </message>
+        <message>
+            <source>Windows is kept on another drive in this PC, and Wild OS can't find it. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>Windows се налази на другом диску у овом рачунару, а Wild OS не може да га пронађе. Проверите да ли је диск прикључен и поново покрените рачунар, па покушајте опет.</translation>
+        </message>
+        <message>
+            <source>That drive can't be used for Windows mode any more. Choose another one.</source>
+            <translation>Тај диск више не може да се користи за Windows режим. Изаберите други.</translation>
+        </message>
+        <message>
+            <source>That drive has a folder called wildos-winmode that Windows mode didn't make. Rename the folder, or choose another drive.</source>
+            <translation>На том диску постоји фасцикла wildos-winmode коју није направио Windows режим. Преименујте фасциклу или изаберите други диск.</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't make its folder on that drive. Choose another one.</source>
+            <translation>Windows режим није могао да направи своју фасциклу на том диску. Изаберите други.</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the drive it's kept on, which has %2.</source>
+            <translation>Windows режиму је потребно %1 слободно на диску на ком се налази, а он има %2.</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the system drive too, which has %2.</source>
+            <translation>Windows режиму је потребно %1 слободно и на системском диску, а он има %2.</translation>
         </message>
     </context>
 </TS>

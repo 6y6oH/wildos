@@ -191,6 +191,25 @@
             <source>Wild OS is in a virtual machine without it. Switch on nested virtualisation in the virtual machine's settings, then check again</source>
             <translation>Wild OS এমন একটি ভার্চুয়াল মেশিনে আছে যেখানে এটি নেই। ভার্চুয়াল মেশিনের সেটিংসে নেস্টেড ভার্চুয়ালাইজেশন চালু করুন, তারপর আবার পরীক্ষা করুন</translation>
         </message>
+        <message>
+            <source>About %1 needed. Windows goes on %2</source>
+            <translation>প্রায় %1 প্রয়োজন। Windows থাকবে এখানে: %2</translation>
+        </message>
+        <message>
+            <source>About %1 needed. The system drive is too full, so Windows goes on %2</source>
+            <translation>প্রায় %1 প্রয়োজন। সিস্টেম ড্রাইভ প্রায় ভর্তি, তাই Windows থাকবে এখানে: %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveName</name>
+        <message>
+            <source>System drive</source>
+            <translation>সিস্টেম ড্রাইভ</translation>
+        </message>
+        <message>
+            <source>Home drive</source>
+            <translation>হোম ড্রাইভ</translation>
+        </message>
     </context>
     <context>
         <name>KeyField</name>
@@ -604,6 +623,22 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>স্বয়ংক্রিয় এই পিসিতে Windows-কে কিছুই দেয় না। এর বদলে "%1" বেছে নিন।</translation>
         </message>
+        <message>
+            <source>Keep Windows on</source>
+            <translation>Windows যেখানে থাকবে</translation>
+        </message>
+        <message>
+            <source>The system drive has only %1 free. Windows needs about %2, and can't move later.</source>
+            <translation>সিস্টেম ড্রাইভে মাত্র %1 খালি আছে। Windows-এর প্রায় %2 প্রয়োজন, আর পরে এটি সরানো যাবে না।</translation>
+        </message>
+        <message>
+            <source>Windows needs about %1, and can't move to another drive later.</source>
+            <translation>Windows-এর প্রায় %1 প্রয়োজন, আর পরে এটি অন্য ড্রাইভে সরানো যাবে না।</translation>
+        </message>
+        <message>
+            <source>%1, %2 free</source>
+            <translation>%1, %2 খালি</translation>
+        </message>
     </context>
     <context>
         <name>PcCheck</name>
@@ -911,6 +946,10 @@
         <message>
             <source>%1 may still be able to go online. See Windows apps in Settings.</source>
             <translation>%1 হয়তো এখনও অনলাইনে যেতে পারে। সেটিংসে Windows অ্যাপ দেখুন।</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on isn't there. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>Windows শুরু হতে পারেনি, কারণ যে ড্রাইভে এটি রাখা আছে সেটি নেই। ড্রাইভটি সংযুক্ত আছে কি না দেখে পিসি রিস্টার্ট করুন, তারপর আবার চেষ্টা করুন।</translation>
         </message>
     </context>
     <context>
@@ -1745,6 +1784,30 @@
         <message>
             <source>The PC stopped without warning while Windows was being installed, more than once, so setup is waiting for you. Try again, or start over.</source>
             <translation>Windows ইনস্টল হওয়ার সময় PC একাধিকবার কোনো সতর্কতা ছাড়াই বন্ধ হয়ে গেছে, তাই সেটআপ আপনার জন্য অপেক্ষা করছে। আবার চেষ্টা করুন, অথবা নতুন করে শুরু করুন।</translation>
+        </message>
+        <message>
+            <source>Windows is kept on another drive in this PC, and Wild OS can't find it. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>Windows এই পিসির অন্য একটি ড্রাইভে রাখা আছে, আর Wild OS সেটি খুঁজে পাচ্ছে না। ড্রাইভটি সংযুক্ত আছে কি না দেখে পিসি রিস্টার্ট করুন, তারপর আবার চেষ্টা করুন।</translation>
+        </message>
+        <message>
+            <source>That drive can't be used for Windows mode any more. Choose another one.</source>
+            <translation>ওই ড্রাইভ আর Windows মোডের জন্য ব্যবহার করা যাবে না। অন্য একটি বেছে নিন।</translation>
+        </message>
+        <message>
+            <source>That drive has a folder called wildos-winmode that Windows mode didn't make. Rename the folder, or choose another drive.</source>
+            <translation>ওই ড্রাইভে wildos-winmode নামে একটি ফোল্ডার আছে যা Windows মোড তৈরি করেনি। ফোল্ডারটির নাম বদলান, অথবা অন্য ড্রাইভ বেছে নিন।</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't make its folder on that drive. Choose another one.</source>
+            <translation>Windows মোড ওই ড্রাইভে তার ফোল্ডার তৈরি করতে পারেনি। অন্য একটি বেছে নিন।</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the drive it's kept on, which has %2.</source>
+            <translation>Windows মোড যে ড্রাইভে রাখা আছে সেখানে %1 খালি জায়গা লাগবে, কিন্তু আছে %2।</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the system drive too, which has %2.</source>
+            <translation>Windows মোডের জন্য সিস্টেম ড্রাইভেও %1 খালি জায়গা লাগবে, কিন্তু আছে %2।</translation>
         </message>
     </context>
 </TS>

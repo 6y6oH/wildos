@@ -191,6 +191,25 @@
             <source>Wild OS is in a virtual machine without it. Switch on nested virtualisation in the virtual machine's settings, then check again</source>
             <translation>Wild OS 正在不支持虚拟化的虚拟机中运行。请在虚拟机的设置中打开嵌套虚拟化，然后重新检查</translation>
         </message>
+        <message>
+            <source>About %1 needed. Windows goes on %2</source>
+            <translation>大约需要 %1。Windows 将存放在 %2</translation>
+        </message>
+        <message>
+            <source>About %1 needed. The system drive is too full, so Windows goes on %2</source>
+            <translation>大约需要 %1。系统驱动器空间不足，因此 Windows 将存放在 %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveName</name>
+        <message>
+            <source>System drive</source>
+            <translation>系统驱动器</translation>
+        </message>
+        <message>
+            <source>Home drive</source>
+            <translation>主文件夹驱动器</translation>
+        </message>
     </context>
     <context>
         <name>KeyField</name>
@@ -604,6 +623,22 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>“自动”不会在这台电脑上为 Windows 分配任何设备。请改选“%1”。</translation>
         </message>
+        <message>
+            <source>Keep Windows on</source>
+            <translation>Windows 存放位置</translation>
+        </message>
+        <message>
+            <source>The system drive has only %1 free. Windows needs about %2, and can't move later.</source>
+            <translation>系统驱动器仅剩 %1 可用空间。Windows 大约需要 %2，并且以后无法移动。</translation>
+        </message>
+        <message>
+            <source>Windows needs about %1, and can't move to another drive later.</source>
+            <translation>Windows 大约需要 %1，并且以后无法移动到其他驱动器。</translation>
+        </message>
+        <message>
+            <source>%1, %2 free</source>
+            <translation>%1，可用 %2</translation>
+        </message>
     </context>
     <context>
         <name>PcCheck</name>
@@ -911,6 +946,10 @@
         <message>
             <source>%1 may still be able to go online. See Windows apps in Settings.</source>
             <translation>%1 可能仍能联网。请查看“设置”中的“Windows 应用”。</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on isn't there. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>存放 Windows 的驱动器不存在，因此 Windows 无法启动。请检查驱动器是否已连接，重启电脑，然后重试。</translation>
         </message>
     </context>
     <context>
@@ -1745,6 +1784,30 @@
         <message>
             <source>The PC stopped without warning while Windows was being installed, more than once, so setup is waiting for you. Try again, or start over.</source>
             <translation>安装 Windows 时电脑不止一次意外停止，因此安装程序正在等待您操作。请重试，或重新开始。</translation>
+        </message>
+        <message>
+            <source>Windows is kept on another drive in this PC, and Wild OS can't find it. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>Windows 存放在这台电脑的另一个驱动器上，但 Wild OS 找不到它。请检查驱动器是否已连接，重启电脑，然后重试。</translation>
+        </message>
+        <message>
+            <source>That drive can't be used for Windows mode any more. Choose another one.</source>
+            <translation>该驱动器已无法再用于 Windows 模式。请选择其他驱动器。</translation>
+        </message>
+        <message>
+            <source>That drive has a folder called wildos-winmode that Windows mode didn't make. Rename the folder, or choose another drive.</source>
+            <translation>该驱动器上有一个名为 wildos-winmode 的文件夹，但它不是由 Windows 模式创建的。请重命名该文件夹，或选择其他驱动器。</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't make its folder on that drive. Choose another one.</source>
+            <translation>Windows 模式无法在该驱动器上创建文件夹。请选择其他驱动器。</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the drive it's kept on, which has %2.</source>
+            <translation>Windows 模式所在的驱动器需要 %1 可用空间，目前只有 %2。</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the system drive too, which has %2.</source>
+            <translation>Windows 模式还需要系统驱动器有 %1 可用空间，目前只有 %2。</translation>
         </message>
     </context>
 </TS>

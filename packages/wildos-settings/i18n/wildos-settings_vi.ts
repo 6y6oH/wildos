@@ -10611,6 +10611,14 @@
             <source>Type Telugu in English letters as it sounds</source>
             <translation>Gõ tiếng Telugu bằng chữ Latinh theo cách đọc</translation>
         </message>
+        <message>
+            <source>Bangla (Jatiya 2018)</source>
+            <translation>Tiếng Bengal (Jatiya 2018)</translation>
+        </message>
+        <message>
+            <source>The national keyboard, BDS 1738:2018. Press G before a vowel sign for the full vowel: G then F for আ</source>
+            <translation>Bàn phím chuẩn quốc gia của Bangladesh, BDS 1738:2018. Nhấn G trước dấu nguyên âm để có nguyên âm đầy đủ: G rồi F cho আ</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardAdvancedPage</name>
@@ -11289,6 +11297,14 @@
             <source>Battery</source>
             <translation>Pin</translation>
         </message>
+        <message>
+            <source>Restart countdown</source>
+            <translation>Đếm ngược khởi động lại</translation>
+        </message>
+        <message>
+            <source>Before an update restarts this PC, also over the screen saver</source>
+            <translation>Trước khi bản cập nhật khởi động lại PC này, hiện cả trên trình bảo vệ màn hình</translation>
+        </message>
     </context>
     <context>
         <name>LockScreenPage</name>
@@ -11642,6 +11658,169 @@
         <message>
             <source>Cancel</source>
             <translation>Hủy</translation>
+        </message>
+    </context>
+    <context>
+        <name>MobileHotspotPage</name>
+        <message>
+            <source>2.4 GHz</source>
+            <translation>2,4 GHz</translation>
+        </message>
+        <message>
+            <source>5 GHz</source>
+            <translation>5 GHz</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Try again.</source>
+            <translation>Chưa có gì thay đổi. Hãy thử lại.</translation>
+        </message>
+        <message>
+            <source>That didn't work</source>
+            <translation>Không thành công</translation>
+        </message>
+        <message>
+            <source>The hotspot can't be turned on yet</source>
+            <translation>Chưa thể bật điểm phát sóng</translation>
+        </message>
+        <message>
+            <source>This PC can't make a hotspot</source>
+            <translation>PC này không thể tạo điểm phát sóng</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Điểm phát sóng di động</translation>
+        </message>
+        <message>
+            <source>%1. Sharing %2.</source>
+            <translation>%1. Đang chia sẻ %2.</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi with phones, tablets and other PCs.</source>
+            <translation>Chia sẻ internet của PC này qua Wi-Fi với điện thoại, máy tính bảng và các PC khác.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Bật</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Tắt</translation>
+        </message>
+        <message>
+            <source>Joining the hotspot</source>
+            <translation>Kết nối vào điểm phát sóng</translation>
+        </message>
+        <message>
+            <source>Network name</source>
+            <translation>Tên mạng</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Mật khẩu</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Ẩn</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Hiện</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Thay đổi</translation>
+        </message>
+        <message>
+            <source>QR code to join the hotspot</source>
+            <translation>Mã QR để kết nối vào điểm phát sóng</translation>
+        </message>
+        <message>
+            <source>Point a phone's camera here to join</source>
+            <translation>Hướng camera điện thoại vào đây để kết nối</translation>
+        </message>
+        <message>
+            <source>Options</source>
+            <translation>Tùy chọn</translation>
+        </message>
+        <message>
+            <source>Band</source>
+            <translation>Băng tần</translation>
+        </message>
+        <message>
+            <source>The hotspot has to use the same band as the Wi-Fi network this PC is on.</source>
+            <translation>Điểm phát sóng phải dùng cùng băng tần với mạng Wi-Fi mà PC này đang kết nối.</translation>
+        </message>
+        <message>
+            <source>5 GHz is faster nearby. 2.4 GHz reaches further and works with every device.</source>
+            <translation>5 GHz nhanh hơn khi ở gần. 2,4 GHz phủ sóng xa hơn và dùng được với mọi thiết bị.</translation>
+        </message>
+        <message>
+            <source>Any available</source>
+            <translation>Bất kỳ băng tần nào có sẵn</translation>
+        </message>
+        <message>
+            <source>Turn off when no devices are connected</source>
+            <translation>Tắt khi không có thiết bị nào kết nối</translation>
+        </message>
+        <message>
+            <source>Saves power. The hotspot never turns on by itself.</source>
+            <translation>Tiết kiệm điện. Điểm phát sóng không bao giờ tự bật.</translation>
+        </message>
+        <message>
+            <source>After 5 minutes</source>
+            <translation>Sau 5 phút</translation>
+        </message>
+        <message>
+            <source>After 15 minutes</source>
+            <translation>Sau 15 phút</translation>
+        </message>
+        <message>
+            <source>After 1 hour</source>
+            <translation>Sau 1 giờ</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>Không bao giờ</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall keeps them out of this PC's shared files and everything else on it.</source>
+            <translation>Các thiết bị kết nối sẽ dùng internet của PC này, kể cả VPN khi đang bật. Tường lửa ngăn chúng truy cập các tệp chia sẻ và mọi thứ khác trên PC này.</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall is off, so they can also reach anything this PC shares.</source>
+            <translation>Các thiết bị kết nối sẽ dùng internet của PC này, kể cả VPN khi đang bật. Tường lửa đang tắt nên chúng cũng truy cập được mọi thứ PC này chia sẻ.</translation>
+        </message>
+        <message>
+            <source>Disconnect from %1?</source>
+            <translation>Ngắt kết nối khỏi %1?</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can't stay on a network while it makes a hotspot. The PC leaves %1 while the hotspot is on and keeps using %2 for its internet. It joins %1 again when you turn the hotspot off.</source>
+            <translation>Card Wi-Fi của PC này không thể giữ kết nối mạng trong khi tạo điểm phát sóng. PC sẽ rời %1 khi điểm phát sóng đang bật và tiếp tục dùng %2 để vào internet. PC sẽ kết nối lại %1 khi bạn tắt điểm phát sóng.</translation>
+        </message>
+        <message>
+            <source>Turn on hotspot</source>
+            <translation>Bật điểm phát sóng</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Hủy</translation>
+        </message>
+        <message>
+            <source>Hotspot name and password</source>
+            <translation>Tên và mật khẩu điểm phát sóng</translation>
+        </message>
+        <message>
+            <source>Devices that are connected now have to join again with the new details.</source>
+            <translation>Các thiết bị đang kết nối sẽ phải kết nối lại bằng thông tin mới.</translation>
+        </message>
+        <message>
+            <source>Anyone with the password can use this PC's internet.</source>
+            <translation>Bất kỳ ai có mật khẩu đều dùng được internet của PC này.</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Lưu</translation>
         </message>
     </context>
     <context>
@@ -12506,6 +12685,14 @@
             <source>Needs the password to be remembered</source>
             <translation>Cần nhớ mật khẩu</translation>
         </message>
+        <message>
+            <source>Notice sign-in pages</source>
+            <translation>Phát hiện trang đăng nhập</translation>
+        </message>
+        <message>
+            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
+            <translation>Dành cho Wi-Fi ở khách sạn và quán cà phê. Hỏi wildos.io mỗi khi bạn kết nối mạng Wi-Fi và không gửi thông tin nào về bạn.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12612,6 +12799,22 @@
         <message>
             <source>Use this one first</source>
             <translation>Dùng cổng này trước</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>Mạng này yêu cầu bạn đăng nhập.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Mở trang đăng nhập</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Điểm phát sóng di động</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>Chia sẻ internet của PC này qua Wi-Fi</translation>
         </message>
     </context>
     <context>
@@ -12760,6 +12963,10 @@
             <source>The VPN was not changed</source>
             <translation>VPN chưa được thay đổi</translation>
         </message>
+        <message>
+            <source>The sign-in page choice was not changed</source>
+            <translation>Lựa chọn về trang đăng nhập chưa được thay đổi</translation>
+        </message>
     </context>
     <context>
         <name>NetworkSummary</name>
@@ -12794,6 +13001,10 @@
         <message>
             <source>Wired connection</source>
             <translation>Kết nối có dây</translation>
+        </message>
+        <message>
+            <source>Sign-in needed</source>
+            <translation>Cần đăng nhập</translation>
         </message>
     </context>
     <context>
@@ -14051,6 +14262,14 @@
             <source>Find out why the internet, sound or updates don't work</source>
             <translation>Tìm hiểu vì sao internet, âm thanh hoặc bản cập nhật không hoạt động</translation>
         </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Điểm phát sóng di động</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>Chia sẻ internet của PC này qua Wi-Fi</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -14089,10 +14308,6 @@
         <message>
             <source>Connected</source>
             <translation>Đã kết nối</translation>
-        </message>
-        <message>
-            <source>On your phone, open Settings &gt; Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
-            <translation>Trên điện thoại, mở Cài đặt &gt; Máy tính và chọn Ghép nối. Giữ Bluetooth bật và cả hai dùng cùng Wi-Fi, hoặc nối chúng bằng cáp.</translation>
         </message>
         <message>
             <source>Link with %1?</source>
@@ -14145,6 +14360,10 @@
         <message>
             <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>Mạng đó cũng được đánh dấu là Nhà trên đó, trong Cài đặt &gt; Quyền riêng tư và bảo mật &gt; Tường lửa.</translation>
+        </message>
+        <message>
+            <source>On your phone, open Settings &gt; Computer and choose Pair. On Android, open Wild OS Link and choose Link a PC. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
+            <translation>Trên điện thoại, mở Cài đặt &gt; Máy tính và chọn Ghép nối. Trên Android, mở Wild OS Link và chọn Liên kết PC. Hãy bật Bluetooth và để cả hai dùng chung một mạng Wi-Fi, hoặc nối chúng bằng cáp.</translation>
         </message>
     </context>
     <context>
@@ -14600,10 +14819,6 @@
             <translation>Xem thông báo, tin nhắn và cuộc gọi của điện thoại ở đây, chia sẻ bảng nhớ tạm và tệp, và dùng điện thoại làm điểm phát sóng. Liên kết một PC Wild OS khác để sao chép trên máy này và dán trên máy kia, và gửi tệp giữa hai máy. Hoạt động trực tiếp giữa hai thiết bị, không cần tài khoản.</translation>
         </message>
         <message>
-            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
-            <translation>Thiết bị đã liên kết đang ở giai đoạn thử nghiệm. Điện thoại cần Wild OS Mobile, còn PC cần ở trên mạng được đánh dấu Nhà.</translation>
-        </message>
-        <message>
             <source>Link a device</source>
             <translation>Liên kết thiết bị</translation>
         </message>
@@ -14654,6 +14869,22 @@
         <message>
             <source>The two PCs forget each other, on both sides. You can link them again at any time.</source>
             <translation>Hai PC sẽ quên nhau, ở cả hai bên. Bạn có thể liên kết lại bất cứ lúc nào.</translation>
+        </message>
+        <message>
+            <source>Linked devices is experimental. Phones need Wild OS Mobile, or the Wild OS Link app on Android. PCs need to be on a network marked Home.</source>
+            <translation>Thiết bị đã liên kết là tính năng thử nghiệm. Điện thoại cần có Wild OS Mobile hoặc ứng dụng Wild OS Link trên Android. PC cần ở trên mạng được đánh dấu Nhà.</translation>
+        </message>
+        <message>
+            <source>Android</source>
+            <translation>Android</translation>
+        </message>
+        <message>
+            <source>See who is calling, answer or decline, and reply to texts. The call itself stays on the phone</source>
+            <translation>Xem ai đang gọi, trả lời hoặc từ chối, và trả lời tin nhắn. Cuộc gọi vẫn diễn ra trên điện thoại</translation>
+        </message>
+        <message>
+            <source>Copy here, paste on the phone. To send the phone's, tap Send clipboard there</source>
+            <translation>Sao chép ở đây, dán trên điện thoại. Để gửi bảng nhớ tạm của điện thoại, hãy nhấn Gửi bảng nhớ tạm trên đó</translation>
         </message>
     </context>
     <context>
@@ -26230,6 +26461,10 @@
         <message>
             <source>Border colour</source>
             <translation>Màu viền</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on wasn't there</source>
+            <translation>Windows không thể khởi động vì không tìm thấy ổ đĩa chứa nó</translation>
         </message>
     </context>
     <context>

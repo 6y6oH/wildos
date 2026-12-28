@@ -146,6 +146,93 @@
         </message>
     </context>
     <context>
+        <name>MobileHotspot</name>
+        <message>
+            <source>This PC has no Wi-Fi card, so it can't make a hotspot.</source>
+            <translation>Šiame kompiuteryje nėra Wi-Fi plokštės, todėl jis negali sukurti prieigos taško.</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can join networks but can't make a hotspot.</source>
+            <translation>Šio kompiuterio Wi-Fi plokštė gali prisijungti prie tinklų, bet negali sukurti prieigos taško.</translation>
+        </message>
+        <message>
+            <source>Turn on Wi-Fi first. The hotspot uses it.</source>
+            <translation>Pirmiausia įjunkite Wi-Fi. Jo reikia prieigos taškui.</translation>
+        </message>
+        <message>
+            <source>This PC isn't connected to anything yet, so there is no internet to share.</source>
+            <translation>Šis kompiuteris dar prie nieko neprijungtas, todėl nėra interneto, kurį būtų galima bendrinti.</translation>
+        </message>
+        <message>
+            <source>This Wi-Fi card can't share the Wi-Fi network it is connected to. Connect this PC with a network cable or a phone's USB cable, then turn the hotspot on.</source>
+            <translation>Ši Wi-Fi plokštė negali bendrinti Wi-Fi tinklo, prie kurio yra prijungta. Prijunkite šį kompiuterį tinklo laidu arba telefono USB laidu, tada įjunkite prieigos tašką.</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>Įjungiama</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>Išjungiama</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Įjungta</translation>
+        </message>
+        <message>
+            <source>On, no devices connected</source>
+            <translation>Įjungta, nėra prisijungusių įrenginių</translation>
+        </message>
+        <message>
+            <source>On, 1 device connected</source>
+            <translation>Įjungta, prisijungęs 1 įrenginys</translation>
+        </message>
+        <message numerus="yes">
+            <source>On, %n devices connected</source>
+            <translation>
+                <numerusform>Įjungta, prisijungęs %n įrenginys</numerusform>
+                <numerusform>Įjungta, prisijungę %n įrenginiai</numerusform>
+                <numerusform>Įjungta, prisijungusių įrenginių: %n</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Off. It turned itself off because no devices were connected.</source>
+            <translation>Išjungta. Prieigos taškas išsijungė pats, nes nebuvo prisijungusių įrenginių.</translation>
+        </message>
+        <message>
+            <source>The hotspot didn't start. Try again, or choose another band.</source>
+            <translation>Prieigos taškas nepasileido. Bandykite dar kartą arba pasirinkite kitą dažnių juostą.</translation>
+        </message>
+        <message>
+            <source>Off. Wi-Fi was turned off, used for something else, or the PC went to sleep.</source>
+            <translation>Išjungta. Wi-Fi buvo išjungtas ar naudojamas kitam tikslui arba kompiuteris užmigo.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Išjungta</translation>
+        </message>
+        <message>
+            <source>Give the hotspot a name.</source>
+            <translation>Suteikite prieigos taškui pavadinimą.</translation>
+        </message>
+        <message>
+            <source>That name is too long.</source>
+            <translation>Šis pavadinimas per ilgas.</translation>
+        </message>
+        <message>
+            <source>Use at least 8 characters.</source>
+            <translation>Naudokite bent 8 simbolius.</translation>
+        </message>
+        <message>
+            <source>Use 63 characters at most.</source>
+            <translation>Naudokite ne daugiau kaip 63 simbolius.</translation>
+        </message>
+        <message>
+            <source>Use letters without accents, digits and signs only.</source>
+            <translation>Naudokite tik raides be diakritinių ženklų, skaitmenis ir simbolius.</translation>
+        </message>
+    </context>
+    <context>
         <name>NetworkAddress</name>
         <message>
             <source>This network isn't giving your PC an address</source>
@@ -374,6 +461,17 @@
         <message>
             <source>Change</source>
             <translation>Keisti</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestartCountdown</name>
+        <message>
+            <source>Restarting to finish updating</source>
+            <translation>Paleidžiama iš naujo naujinimui baigti</translation>
+        </message>
+        <message>
+            <source>Restarting to finish updating in %1</source>
+            <translation>Paleidžiama iš naujo naujinimui baigti po %1</translation>
         </message>
     </context>
     <context>

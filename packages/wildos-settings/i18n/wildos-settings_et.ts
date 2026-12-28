@@ -10619,6 +10619,14 @@
             <source>Type Telugu in English letters as it sounds</source>
             <translation>Kirjuta telugu keelt ladina tähtedega nii, nagu see kõlab</translation>
         </message>
+        <message>
+            <source>Bangla (Jatiya 2018)</source>
+            <translation>Bengali (Jatiya 2018)</translation>
+        </message>
+        <message>
+            <source>The national keyboard, BDS 1738:2018. Press G before a vowel sign for the full vowel: G then F for আ</source>
+            <translation>Riiklik klaviatuur, BDS 1738:2018. Täisvokaali saamiseks vajuta enne vokaalimärki G: G ja seejärel F annab আ</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardAdvancedPage</name>
@@ -11297,6 +11305,14 @@
             <source>Battery</source>
             <translation>Aku</translation>
         </message>
+        <message>
+            <source>Restart countdown</source>
+            <translation>Taaskäivituse loendus</translation>
+        </message>
+        <message>
+            <source>Before an update restarts this PC, also over the screen saver</source>
+            <translation>Enne kui värskendus selle arvuti taaskäivitab, ka ekraanisäästja peal</translation>
+        </message>
     </context>
     <context>
         <name>LockScreenPage</name>
@@ -11650,6 +11666,169 @@
         <message>
             <source>Cancel</source>
             <translation>Loobu</translation>
+        </message>
+    </context>
+    <context>
+        <name>MobileHotspotPage</name>
+        <message>
+            <source>2.4 GHz</source>
+            <translation>2,4 GHz</translation>
+        </message>
+        <message>
+            <source>5 GHz</source>
+            <translation>5 GHz</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Try again.</source>
+            <translation>Midagi ei muudetud. Proovi uuesti.</translation>
+        </message>
+        <message>
+            <source>That didn't work</source>
+            <translation>See ei õnnestunud</translation>
+        </message>
+        <message>
+            <source>The hotspot can't be turned on yet</source>
+            <translation>Kuumkohta ei saa veel sisse lülitada</translation>
+        </message>
+        <message>
+            <source>This PC can't make a hotspot</source>
+            <translation>See arvuti ei saa kuumkohta luua</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Mobiilne kuumkoht</translation>
+        </message>
+        <message>
+            <source>%1. Sharing %2.</source>
+            <translation>%1. Jagatav ühendus: %2.</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi with phones, tablets and other PCs.</source>
+            <translation>Jaga selle arvuti internetti Wi-Fi kaudu telefonide, tahvelarvutite ja teiste arvutitega.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Sees</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Väljas</translation>
+        </message>
+        <message>
+            <source>Joining the hotspot</source>
+            <translation>Kuumkohaga ühendumine</translation>
+        </message>
+        <message>
+            <source>Network name</source>
+            <translation>Võrgu nimi</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Parool</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Peida</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Näita</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Muuda</translation>
+        </message>
+        <message>
+            <source>QR code to join the hotspot</source>
+            <translation>QR-kood kuumkohaga ühendumiseks</translation>
+        </message>
+        <message>
+            <source>Point a phone's camera here to join</source>
+            <translation>Ühendumiseks suuna telefoni kaamera siia</translation>
+        </message>
+        <message>
+            <source>Options</source>
+            <translation>Valikud</translation>
+        </message>
+        <message>
+            <source>Band</source>
+            <translation>Sagedusriba</translation>
+        </message>
+        <message>
+            <source>The hotspot has to use the same band as the Wi-Fi network this PC is on.</source>
+            <translation>Kuumkoht peab kasutama sama sagedusriba nagu Wi-Fi võrk, milles see arvuti on.</translation>
+        </message>
+        <message>
+            <source>5 GHz is faster nearby. 2.4 GHz reaches further and works with every device.</source>
+            <translation>5 GHz on lähedal kiirem. 2,4 GHz ulatub kaugemale ja töötab iga seadmega.</translation>
+        </message>
+        <message>
+            <source>Any available</source>
+            <translation>Mis tahes saadaolev</translation>
+        </message>
+        <message>
+            <source>Turn off when no devices are connected</source>
+            <translation>Lülita välja, kui ühtegi seadet pole ühendatud</translation>
+        </message>
+        <message>
+            <source>Saves power. The hotspot never turns on by itself.</source>
+            <translation>Säästab energiat. Kuumkoht ei lülitu kunagi ise sisse.</translation>
+        </message>
+        <message>
+            <source>After 5 minutes</source>
+            <translation>5 minuti pärast</translation>
+        </message>
+        <message>
+            <source>After 15 minutes</source>
+            <translation>15 minuti pärast</translation>
+        </message>
+        <message>
+            <source>After 1 hour</source>
+            <translation>1 tunni pärast</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>Mitte kunagi</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall keeps them out of this PC's shared files and everything else on it.</source>
+            <translation>Ühendunud seadmed kasutavad selle arvuti internetti, sealhulgas VPN-i, kui see on sees. Tulemüür ei lase neid arvuti jagatud failide ega millegi muu juurde.</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall is off, so they can also reach anything this PC shares.</source>
+            <translation>Ühendunud seadmed kasutavad selle arvuti internetti, sealhulgas VPN-i, kui see on sees. Tulemüür on väljas, seega pääsevad need ligi ka kõigele, mida see arvuti jagab.</translation>
+        </message>
+        <message>
+            <source>Disconnect from %1?</source>
+            <translation>Kas katkestada ühendus võrguga %1?</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can't stay on a network while it makes a hotspot. The PC leaves %1 while the hotspot is on and keeps using %2 for its internet. It joins %1 again when you turn the hotspot off.</source>
+            <translation>Selle arvuti Wi-Fi-kaart ei saa kuumkoha loomise ajal võrku jääda. Arvuti lahkub võrgust %1, kuni kuumkoht on sees, ja selle internetiühendus on endiselt %2. Kui lülitad kuumkoha välja, ühendub arvuti uuesti võrguga %1.</translation>
+        </message>
+        <message>
+            <source>Turn on hotspot</source>
+            <translation>Lülita kuumkoht sisse</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Loobu</translation>
+        </message>
+        <message>
+            <source>Hotspot name and password</source>
+            <translation>Kuumkoha nimi ja parool</translation>
+        </message>
+        <message>
+            <source>Devices that are connected now have to join again with the new details.</source>
+            <translation>Praegu ühendatud seadmed peavad uute andmetega uuesti ühenduma.</translation>
+        </message>
+        <message>
+            <source>Anyone with the password can use this PC's internet.</source>
+            <translation>Igaüks, kes teab parooli, saab selle arvuti internetti kasutada.</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Salvesta</translation>
         </message>
     </context>
     <context>
@@ -12514,6 +12693,14 @@
             <source>Needs the password to be remembered</source>
             <translation>Parool peab olema meelde jäetud</translation>
         </message>
+        <message>
+            <source>Notice sign-in pages</source>
+            <translation>Tuvasta sisselogimislehed</translation>
+        </message>
+        <message>
+            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
+            <translation>Hotellide ja kohvikute Wi-Fi jaoks. Küsib aadressilt wildos.io iga kord, kui ühendud Wi-Fi võrguga, ega saada sinu kohta midagi.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12620,6 +12807,22 @@
         <message>
             <source>Use this one first</source>
             <translation>Kasuta seda esimesena</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>See võrk nõuab sisselogimist.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Ava sisselogimisleht</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Mobiilne kuumkoht</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>Jaga selle arvuti internetti Wi-Fi kaudu</translation>
         </message>
     </context>
     <context>
@@ -12768,6 +12971,10 @@
             <source>The VPN was not changed</source>
             <translation>VPN-i ei muudetud</translation>
         </message>
+        <message>
+            <source>The sign-in page choice was not changed</source>
+            <translation>Sisselogimislehtede valikut ei muudetud</translation>
+        </message>
     </context>
     <context>
         <name>NetworkSummary</name>
@@ -12802,6 +13009,10 @@
         <message>
             <source>Wired connection</source>
             <translation>Juhtmega ühendus</translation>
+        </message>
+        <message>
+            <source>Sign-in needed</source>
+            <translation>Vajalik on sisselogimine</translation>
         </message>
     </context>
     <context>
@@ -14059,6 +14270,14 @@
             <source>Find out why the internet, sound or updates don't work</source>
             <translation>Uuri välja, miks internet, heli või uuendused ei tööta</translation>
         </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Mobiilne kuumkoht</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>Jaga selle arvuti internetti Wi-Fi kaudu</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -14097,10 +14316,6 @@
         <message>
             <source>Connected</source>
             <translation>Ühendatud</translation>
-        </message>
-        <message>
-            <source>On your phone, open Settings &gt; Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
-            <translation>Ava telefonis Sätted &gt; Arvuti ja vali Seo. Hoia Bluetooth sees ja mõlemad samas Wi-Fi-võrgus või ühenda need kaabliga.</translation>
         </message>
         <message>
             <source>Link with %1?</source>
@@ -14153,6 +14368,10 @@
         <message>
             <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>See võrk on ka seal märgitud Koduks: Sätted &gt; Privaatsus ja turvalisus &gt; Tulemüür.</translation>
+        </message>
+        <message>
+            <source>On your phone, open Settings &gt; Computer and choose Pair. On Android, open Wild OS Link and choose Link a PC. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
+            <translation>Ava telefonis Sätted &gt; Arvuti ja vali Seo. Androidis ava Wild OS Link ja vali Lingi arvuti. Hoia Bluetooth sees ja mõlemad samas Wi-Fi-võrgus või ühenda need kaabliga.</translation>
         </message>
     </context>
     <context>
@@ -14608,10 +14827,6 @@
             <translation>Näe siin oma telefoni teatisi, sõnumeid ja kõnesid, jaga lõikelauda ja faile ning kasuta seda kuumkohana. Lingi teine Wild OS-iga arvuti, et kopeerida ühes ja kleepida teises ning saata faile nende vahel. See töötab otse kahe vahel, ilma kontota.</translation>
         </message>
         <message>
-            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
-            <translation>Lingitud seadmed on katseline funktsioon. Telefonid vajavad Wild OS Mobile'i ja arvutid peavad olema Koduks märgitud võrgus.</translation>
-        </message>
-        <message>
             <source>Link a device</source>
             <translation>Lingi seade</translation>
         </message>
@@ -14662,6 +14877,22 @@
         <message>
             <source>The two PCs forget each other, on both sides. You can link them again at any time.</source>
             <translation>Kaks arvutit unustavad teineteist mõlemal poolel. Saad need igal ajal uuesti linkida.</translation>
+        </message>
+        <message>
+            <source>Linked devices is experimental. Phones need Wild OS Mobile, or the Wild OS Link app on Android. PCs need to be on a network marked Home.</source>
+            <translation>Lingitud seadmed on katseline funktsioon. Telefonid vajavad Wild OS Mobile'i või Androidis rakendust Wild OS Link. Arvutid peavad olema Koduks märgitud võrgus.</translation>
+        </message>
+        <message>
+            <source>Android</source>
+            <translation>Android</translation>
+        </message>
+        <message>
+            <source>See who is calling, answer or decline, and reply to texts. The call itself stays on the phone</source>
+            <translation>Vaata, kes helistab, vasta või keeldu ning vasta sõnumitele. Kõne ise jääb telefoni</translation>
+        </message>
+        <message>
+            <source>Copy here, paste on the phone. To send the phone's, tap Send clipboard there</source>
+            <translation>Kopeeri siin, kleebi telefonis. Telefoni lõikelaua saatmiseks puuduta seal valikut Saada lõikelaud</translation>
         </message>
     </context>
     <context>
@@ -26248,6 +26479,10 @@
         <message>
             <source>Border colour</source>
             <translation>Äärise värv</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on wasn't there</source>
+            <translation>Windows ei saanud käivituda, sest draivi, millel see asub, polnud</translation>
         </message>
     </context>
     <context>

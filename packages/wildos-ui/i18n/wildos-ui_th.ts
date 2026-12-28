@@ -146,6 +146,91 @@
         </message>
     </context>
     <context>
+        <name>MobileHotspot</name>
+        <message>
+            <source>This PC has no Wi-Fi card, so it can't make a hotspot.</source>
+            <translation>พีซีเครื่องนี้ไม่มีการ์ด Wi-Fi จึงสร้างฮอตสปอตไม่ได้</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can join networks but can't make a hotspot.</source>
+            <translation>การ์ด Wi-Fi ของพีซีเครื่องนี้เข้าร่วมเครือข่ายได้ แต่สร้างฮอตสปอตไม่ได้</translation>
+        </message>
+        <message>
+            <source>Turn on Wi-Fi first. The hotspot uses it.</source>
+            <translation>เปิด Wi-Fi ก่อน ฮอตสปอตต้องใช้ Wi-Fi</translation>
+        </message>
+        <message>
+            <source>This PC isn't connected to anything yet, so there is no internet to share.</source>
+            <translation>พีซีเครื่องนี้ยังไม่ได้เชื่อมต่อกับอะไรเลย จึงไม่มีอินเทอร์เน็ตให้แชร์</translation>
+        </message>
+        <message>
+            <source>This Wi-Fi card can't share the Wi-Fi network it is connected to. Connect this PC with a network cable or a phone's USB cable, then turn the hotspot on.</source>
+            <translation>การ์ด Wi-Fi นี้แชร์เครือข่าย Wi-Fi ที่เชื่อมต่ออยู่ไม่ได้ เชื่อมต่อพีซีเครื่องนี้ด้วยสายเครือข่ายหรือสาย USB ของโทรศัพท์ แล้วเปิดฮอตสปอต</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>กำลังเปิด</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>กำลังปิด</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>เปิด</translation>
+        </message>
+        <message>
+            <source>On, no devices connected</source>
+            <translation>เปิด ไม่มีอุปกรณ์เชื่อมต่อ</translation>
+        </message>
+        <message>
+            <source>On, 1 device connected</source>
+            <translation>เปิด มีอุปกรณ์เชื่อมต่อ 1 เครื่อง</translation>
+        </message>
+        <message numerus="yes">
+            <source>On, %n devices connected</source>
+            <translation>
+                <numerusform>เปิด มีอุปกรณ์เชื่อมต่อ %n เครื่อง</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Off. It turned itself off because no devices were connected.</source>
+            <translation>ปิด ฮอตสปอตปิดเองเพราะไม่มีอุปกรณ์เชื่อมต่อ</translation>
+        </message>
+        <message>
+            <source>The hotspot didn't start. Try again, or choose another band.</source>
+            <translation>ฮอตสปอตไม่เริ่มทำงาน ลองอีกครั้ง หรือเลือกย่านความถี่อื่น</translation>
+        </message>
+        <message>
+            <source>Off. Wi-Fi was turned off, used for something else, or the PC went to sleep.</source>
+            <translation>ปิด Wi-Fi ถูกปิด ถูกใช้ทำอย่างอื่น หรือพีซีเข้าสู่โหมดสลีป</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>ปิด</translation>
+        </message>
+        <message>
+            <source>Give the hotspot a name.</source>
+            <translation>ตั้งชื่อให้ฮอตสปอต</translation>
+        </message>
+        <message>
+            <source>That name is too long.</source>
+            <translation>ชื่อนั้นยาวเกินไป</translation>
+        </message>
+        <message>
+            <source>Use at least 8 characters.</source>
+            <translation>ใช้อย่างน้อย 8 ตัวอักษร</translation>
+        </message>
+        <message>
+            <source>Use 63 characters at most.</source>
+            <translation>ใช้ไม่เกิน 63 ตัวอักษร</translation>
+        </message>
+        <message>
+            <source>Use letters without accents, digits and signs only.</source>
+            <translation>ใช้เฉพาะตัวอักษรอังกฤษ ตัวเลข และเครื่องหมายเท่านั้น</translation>
+        </message>
+    </context>
+    <context>
         <name>NetworkAddress</name>
         <message>
             <source>This network isn't giving your PC an address</source>
@@ -370,6 +455,17 @@
         <message>
             <source>Change</source>
             <translation>เปลี่ยน</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestartCountdown</name>
+        <message>
+            <source>Restarting to finish updating</source>
+            <translation>กำลังเริ่มระบบใหม่เพื่ออัปเดตให้เสร็จ</translation>
+        </message>
+        <message>
+            <source>Restarting to finish updating in %1</source>
+            <translation>จะเริ่มระบบใหม่เพื่ออัปเดตให้เสร็จในอีก %1</translation>
         </message>
     </context>
     <context>

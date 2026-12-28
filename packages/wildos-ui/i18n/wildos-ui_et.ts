@@ -146,6 +146,92 @@
         </message>
     </context>
     <context>
+        <name>MobileHotspot</name>
+        <message>
+            <source>This PC has no Wi-Fi card, so it can't make a hotspot.</source>
+            <translation>Sellel arvutil pole Wi-Fi-kaarti, seega ei saa see kuumkohta luua.</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can join networks but can't make a hotspot.</source>
+            <translation>Selle arvuti Wi-Fi-kaart saab võrkudega ühenduda, kuid ei saa kuumkohta luua.</translation>
+        </message>
+        <message>
+            <source>Turn on Wi-Fi first. The hotspot uses it.</source>
+            <translation>Lülita kõigepealt Wi-Fi sisse. Kuumkoht kasutab seda.</translation>
+        </message>
+        <message>
+            <source>This PC isn't connected to anything yet, so there is no internet to share.</source>
+            <translation>See arvuti pole veel millegagi ühendatud, seega pole internetti, mida jagada.</translation>
+        </message>
+        <message>
+            <source>This Wi-Fi card can't share the Wi-Fi network it is connected to. Connect this PC with a network cable or a phone's USB cable, then turn the hotspot on.</source>
+            <translation>See Wi-Fi-kaart ei saa jagada Wi-Fi võrku, millega see on ühendatud. Ühenda arvuti võrgukaabli või telefoni USB-kaabliga ja lülita siis kuumkoht sisse.</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>Sisselülitamine</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>Väljalülitamine</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Sees</translation>
+        </message>
+        <message>
+            <source>On, no devices connected</source>
+            <translation>Sees, ühtegi seadet pole ühendatud</translation>
+        </message>
+        <message>
+            <source>On, 1 device connected</source>
+            <translation>Sees, 1 seade ühendatud</translation>
+        </message>
+        <message numerus="yes">
+            <source>On, %n devices connected</source>
+            <translation>
+                <numerusform>Sees, %n seade ühendatud</numerusform>
+                <numerusform>Sees, %n seadet ühendatud</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Off. It turned itself off because no devices were connected.</source>
+            <translation>Väljas. Kuumkoht lülitus ise välja, sest ühtegi seadet polnud ühendatud.</translation>
+        </message>
+        <message>
+            <source>The hotspot didn't start. Try again, or choose another band.</source>
+            <translation>Kuumkoht ei käivitunud. Proovi uuesti või vali muu sagedusriba.</translation>
+        </message>
+        <message>
+            <source>Off. Wi-Fi was turned off, used for something else, or the PC went to sleep.</source>
+            <translation>Väljas. Wi-Fi lülitati välja või võeti muuks kasutusele või läks arvuti unerežiimi.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Väljas</translation>
+        </message>
+        <message>
+            <source>Give the hotspot a name.</source>
+            <translation>Anna kuumkohale nimi.</translation>
+        </message>
+        <message>
+            <source>That name is too long.</source>
+            <translation>See nimi on liiga pikk.</translation>
+        </message>
+        <message>
+            <source>Use at least 8 characters.</source>
+            <translation>Kasuta vähemalt 8 märki.</translation>
+        </message>
+        <message>
+            <source>Use 63 characters at most.</source>
+            <translation>Kasuta kuni 63 märki.</translation>
+        </message>
+        <message>
+            <source>Use letters without accents, digits and signs only.</source>
+            <translation>Kasuta ainult rõhumärkide ja täppideta tähti (ka mitte õ, ä, ö ja ü), numbreid ja kirjavahemärke.</translation>
+        </message>
+    </context>
+    <context>
         <name>NetworkAddress</name>
         <message>
             <source>This network isn't giving your PC an address</source>
@@ -372,6 +458,17 @@
         <message>
             <source>Change</source>
             <translation>Muuda</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestartCountdown</name>
+        <message>
+            <source>Restarting to finish updating</source>
+            <translation>Taaskäivitamine värskendamise lõpetamiseks</translation>
+        </message>
+        <message>
+            <source>Restarting to finish updating in %1</source>
+            <translation>Taaskäivitamine värskendamise lõpetamiseks, aega jäänud %1</translation>
         </message>
     </context>
     <context>

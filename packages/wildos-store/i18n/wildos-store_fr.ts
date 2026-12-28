@@ -1303,6 +1303,38 @@
             <source>Right-click a game to play, hide or uninstall it</source>
             <translation>Cliquez avec le bouton droit sur un jeu pour y jouer, le masquer ou le désinstaller</translation>
         </message>
+        <message>
+            <source>A browser you can set up your way</source>
+            <translation>Un navigateur à configurer à votre façon</translation>
+        </message>
+        <message>
+            <source>Vivaldi is a web browser built on the same engine as Chrome, with tabs that stack and tile, a built-in mail client and calendar, and almost everything in it can be moved or turned off. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Vivaldi est un navigateur web basé sur le même moteur que Chrome, avec des onglets à empiler ou à afficher en mosaïque, une messagerie et un calendrier intégrés. Presque tout peut y être déplacé ou désactivé. Il peut importer vos favoris et vos mots de passe depuis Edge ou Chrome.</translation>
+        </message>
+        <message>
+            <source>A browser with a built-in VPN</source>
+            <translation>Un navigateur avec VPN intégré</translation>
+        </message>
+        <message>
+            <source>Opera is a web browser built on the same engine as Chrome, with a free browser VPN, an ad blocker and messengers in its sidebar. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Opera est un navigateur web basé sur le même moteur que Chrome, avec un VPN de navigateur gratuit, un bloqueur de publicités et des messageries dans sa barre latérale. Il peut importer vos favoris et vos mots de passe depuis Edge ou Chrome.</translation>
+        </message>
+        <message>
+            <source>Google's web browser</source>
+            <translation>Le navigateur web de Google</translation>
+        </message>
+        <message>
+            <source>Google Chrome is Google's web browser. Sign in with your Google account and your bookmarks, passwords and extensions come with you.</source>
+            <translation>Google Chrome est le navigateur web de Google. Connectez-vous avec votre compte Google pour retrouver vos favoris, vos mots de passe et vos extensions.</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>Caméra</translation>
+        </message>
+        <message>
+            <source>Photos and videos.</source>
+            <translation>Photos et vidéos.</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

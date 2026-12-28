@@ -1126,6 +1126,10 @@
             <source>Finish an install that was cut off?</source>
             <translation>अर्धवट थांबलेले इंस्टॉलेशन पूर्ण करायचे?</translation>
         </message>
+        <message>
+            <source>Change whether Wild OS looks for a sign-in page when it joins Wi-Fi?</source>
+            <translation>Wi-Fi शी जोडताना Wild OS ने साइन-इन पेज शोधावे की नाही, हे बदलायचे?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>
@@ -1432,6 +1436,25 @@
         <message>
             <source>Security options</source>
             <translation>सुरक्षा पर्याय</translation>
+        </message>
+    </context>
+    <context>
+        <name>SignInNotice</name>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>साइन-इन पेज उघडा</translation>
+        </message>
+        <message>
+            <source>The internet won't work until you sign in on its page.</source>
+            <translation>नेटवर्कच्या पेजवर साइन इन करेपर्यंत इंटरनेट चालणार नाही.</translation>
+        </message>
+        <message>
+            <source>The internet won't work on “%1” until you sign in on its page.</source>
+            <translation>“%1” च्या पेजवर साइन इन करेपर्यंत त्यावर इंटरनेट चालणार नाही.</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in</source>
+            <translation>या नेटवर्कसाठी तुम्हाला साइन इन करावे लागेल</translation>
         </message>
     </context>
     <context>

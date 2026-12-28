@@ -146,6 +146,96 @@
         </message>
     </context>
     <context>
+        <name>MobileHotspot</name>
+        <message>
+            <source>This PC has no Wi-Fi card, so it can't make a hotspot.</source>
+            <translation>لا توجد بطاقة Wi-Fi في هذا الكمبيوتر، لذا لا يمكنه إنشاء نقطة اتصال.</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can join networks but can't make a hotspot.</source>
+            <translation>يمكن لبطاقة Wi-Fi في هذا الكمبيوتر الانضمام إلى الشبكات، لكن لا يمكنها إنشاء نقطة اتصال.</translation>
+        </message>
+        <message>
+            <source>Turn on Wi-Fi first. The hotspot uses it.</source>
+            <translation>شغّل Wi-Fi أولاً، فنقطة الاتصال تستخدمه.</translation>
+        </message>
+        <message>
+            <source>This PC isn't connected to anything yet, so there is no internet to share.</source>
+            <translation>هذا الكمبيوتر غير متصل بأي شيء بعد، لذا لا يوجد إنترنت لمشاركته.</translation>
+        </message>
+        <message>
+            <source>This Wi-Fi card can't share the Wi-Fi network it is connected to. Connect this PC with a network cable or a phone's USB cable, then turn the hotspot on.</source>
+            <translation>لا يمكن لبطاقة Wi-Fi هذه مشاركة شبكة Wi-Fi المتصلة بها. صِل هذا الكمبيوتر بكابل شبكة أو بكابل USB من هاتف، ثم شغّل نقطة الاتصال.</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>جارٍ التشغيل</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>جارٍ إيقاف التشغيل</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>قيد التشغيل</translation>
+        </message>
+        <message>
+            <source>On, no devices connected</source>
+            <translation>قيد التشغيل، لا توجد أجهزة متصلة</translation>
+        </message>
+        <message>
+            <source>On, 1 device connected</source>
+            <translation>قيد التشغيل، جهاز واحد متصل</translation>
+        </message>
+        <message numerus="yes">
+            <source>On, %n devices connected</source>
+            <translation>
+                <numerusform>قيد التشغيل، الأجهزة المتصلة: %n</numerusform>
+                <numerusform>قيد التشغيل، الأجهزة المتصلة: %n</numerusform>
+                <numerusform>قيد التشغيل، الأجهزة المتصلة: %n</numerusform>
+                <numerusform>قيد التشغيل، %n أجهزة متصلة</numerusform>
+                <numerusform>قيد التشغيل، %n جهازًا متصلاً</numerusform>
+                <numerusform>قيد التشغيل، %n جهاز متصل</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Off. It turned itself off because no devices were connected.</source>
+            <translation>متوقفة. توقفت من تلقاء نفسها لعدم اتصال أي جهاز.</translation>
+        </message>
+        <message>
+            <source>The hotspot didn't start. Try again, or choose another band.</source>
+            <translation>لم تبدأ نقطة الاتصال. حاول مرة أخرى، أو اختر نطاق تردد آخر.</translation>
+        </message>
+        <message>
+            <source>Off. Wi-Fi was turned off, used for something else, or the PC went to sleep.</source>
+            <translation>متوقفة. تم إيقاف Wi-Fi، أو استُخدم لشيء آخر، أو دخل الكمبيوتر في وضع السكون.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>متوقفة</translation>
+        </message>
+        <message>
+            <source>Give the hotspot a name.</source>
+            <translation>أدخل اسمًا لنقطة الاتصال.</translation>
+        </message>
+        <message>
+            <source>That name is too long.</source>
+            <translation>هذا الاسم طويل جدًا.</translation>
+        </message>
+        <message>
+            <source>Use at least 8 characters.</source>
+            <translation>استخدم 8 أحرف على الأقل.</translation>
+        </message>
+        <message>
+            <source>Use 63 characters at most.</source>
+            <translation>استخدم 63 حرفًا على الأكثر.</translation>
+        </message>
+        <message>
+            <source>Use letters without accents, digits and signs only.</source>
+            <translation>استخدم الأحرف الإنجليزية والأرقام والرموز فقط.</translation>
+        </message>
+    </context>
+    <context>
         <name>NetworkAddress</name>
         <message>
             <source>This network isn't giving your PC an address</source>
@@ -380,6 +470,17 @@
         <message>
             <source>Change</source>
             <translation>تغيير</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestartCountdown</name>
+        <message>
+            <source>Restarting to finish updating</source>
+            <translation>جارٍ إعادة التشغيل لإكمال التحديث</translation>
+        </message>
+        <message>
+            <source>Restarting to finish updating in %1</source>
+            <translation>ستتم إعادة التشغيل لإكمال التحديث خلال %1</translation>
         </message>
     </context>
     <context>

@@ -374,5 +374,9 @@
             <source>Hang up</source>
             <translation>அழைப்பைத் துண்டி</translation>
         </message>
+        <message>
+            <source>On the call, on %1</source>
+            <translation>அழைப்பில், %1 இல்</translation>
+        </message>
     </context>
 </TS>

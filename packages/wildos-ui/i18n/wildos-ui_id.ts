@@ -146,6 +146,91 @@
         </message>
     </context>
     <context>
+        <name>MobileHotspot</name>
+        <message>
+            <source>This PC has no Wi-Fi card, so it can't make a hotspot.</source>
+            <translation>PC ini tidak memiliki kartu Wi-Fi, jadi tidak dapat membuat hotspot.</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can join networks but can't make a hotspot.</source>
+            <translation>Kartu Wi-Fi PC ini dapat bergabung ke jaringan, tetapi tidak dapat membuat hotspot.</translation>
+        </message>
+        <message>
+            <source>Turn on Wi-Fi first. The hotspot uses it.</source>
+            <translation>Aktifkan Wi-Fi terlebih dahulu. Hotspot menggunakannya.</translation>
+        </message>
+        <message>
+            <source>This PC isn't connected to anything yet, so there is no internet to share.</source>
+            <translation>PC ini belum tersambung ke mana pun, jadi tidak ada internet untuk dibagikan.</translation>
+        </message>
+        <message>
+            <source>This Wi-Fi card can't share the Wi-Fi network it is connected to. Connect this PC with a network cable or a phone's USB cable, then turn the hotspot on.</source>
+            <translation>Kartu Wi-Fi ini tidak dapat membagikan jaringan Wi-Fi yang tersambung dengannya. Sambungkan PC ini dengan kabel jaringan atau kabel USB ponsel, lalu aktifkan hotspot.</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>Mengaktifkan</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>Menonaktifkan</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Aktif</translation>
+        </message>
+        <message>
+            <source>On, no devices connected</source>
+            <translation>Aktif, tidak ada perangkat tersambung</translation>
+        </message>
+        <message>
+            <source>On, 1 device connected</source>
+            <translation>Aktif, 1 perangkat tersambung</translation>
+        </message>
+        <message numerus="yes">
+            <source>On, %n devices connected</source>
+            <translation>
+                <numerusform>Aktif, %n perangkat tersambung</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Off. It turned itself off because no devices were connected.</source>
+            <translation>Nonaktif. Hotspot nonaktif sendiri karena tidak ada perangkat yang tersambung.</translation>
+        </message>
+        <message>
+            <source>The hotspot didn't start. Try again, or choose another band.</source>
+            <translation>Hotspot tidak dapat dimulai. Coba lagi, atau pilih pita frekuensi lain.</translation>
+        </message>
+        <message>
+            <source>Off. Wi-Fi was turned off, used for something else, or the PC went to sleep.</source>
+            <translation>Nonaktif. Wi-Fi dinonaktifkan, digunakan untuk hal lain, atau PC masuk ke mode tidur.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Nonaktif</translation>
+        </message>
+        <message>
+            <source>Give the hotspot a name.</source>
+            <translation>Beri nama hotspot.</translation>
+        </message>
+        <message>
+            <source>That name is too long.</source>
+            <translation>Nama itu terlalu panjang.</translation>
+        </message>
+        <message>
+            <source>Use at least 8 characters.</source>
+            <translation>Gunakan minimal 8 karakter.</translation>
+        </message>
+        <message>
+            <source>Use 63 characters at most.</source>
+            <translation>Gunakan maksimal 63 karakter.</translation>
+        </message>
+        <message>
+            <source>Use letters without accents, digits and signs only.</source>
+            <translation>Gunakan hanya huruf tanpa aksen, angka, dan simbol.</translation>
+        </message>
+    </context>
+    <context>
         <name>NetworkAddress</name>
         <message>
             <source>This network isn't giving your PC an address</source>
@@ -370,6 +455,17 @@
         <message>
             <source>Change</source>
             <translation>Ubah</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestartCountdown</name>
+        <message>
+            <source>Restarting to finish updating</source>
+            <translation>Memulai ulang untuk menyelesaikan pembaruan</translation>
+        </message>
+        <message>
+            <source>Restarting to finish updating in %1</source>
+            <translation>Memulai ulang untuk menyelesaikan pembaruan dalam %1</translation>
         </message>
     </context>
     <context>

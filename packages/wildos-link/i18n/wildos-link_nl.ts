@@ -374,5 +374,9 @@
             <source>Hang up</source>
             <translation>Ophangen</translation>
         </message>
+        <message>
+            <source>On the call, on %1</source>
+            <translation>In gesprek, op %1</translation>
+        </message>
     </context>
 </TS>

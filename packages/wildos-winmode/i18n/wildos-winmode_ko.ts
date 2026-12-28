@@ -191,6 +191,25 @@
             <source>Wild OS is in a virtual machine without it. Switch on nested virtualisation in the virtual machine's settings, then check again</source>
             <translation>Wild OS가 가상화를 사용할 수 없는 가상 머신에서 실행 중입니다. 가상 머신 설정에서 중첩된 가상화를 켠 다음 다시 확인하세요</translation>
         </message>
+        <message>
+            <source>About %1 needed. Windows goes on %2</source>
+            <translation>약 %1 필요. Windows 저장 위치: %2</translation>
+        </message>
+        <message>
+            <source>About %1 needed. The system drive is too full, so Windows goes on %2</source>
+            <translation>약 %1 필요. 시스템 드라이브에 공간이 부족하여 Windows를 다음 위치에 저장합니다: %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveName</name>
+        <message>
+            <source>System drive</source>
+            <translation>시스템 드라이브</translation>
+        </message>
+        <message>
+            <source>Home drive</source>
+            <translation>홈 드라이브</translation>
+        </message>
     </context>
     <context>
         <name>KeyField</name>
@@ -604,6 +623,22 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>자동은 이 PC에서 Windows에 아무것도 주지 않습니다. 대신 "%1"을(를) 선택하세요.</translation>
         </message>
+        <message>
+            <source>Keep Windows on</source>
+            <translation>Windows 저장 위치</translation>
+        </message>
+        <message>
+            <source>The system drive has only %1 free. Windows needs about %2, and can't move later.</source>
+            <translation>시스템 드라이브의 여유 공간이 %1뿐입니다. Windows에는 약 %2 필요하며 나중에 옮길 수 없습니다.</translation>
+        </message>
+        <message>
+            <source>Windows needs about %1, and can't move to another drive later.</source>
+            <translation>Windows에는 약 %1 필요하며 나중에 다른 드라이브로 옮길 수 없습니다.</translation>
+        </message>
+        <message>
+            <source>%1, %2 free</source>
+            <translation>%1, %2 사용 가능</translation>
+        </message>
     </context>
     <context>
         <name>PcCheck</name>
@@ -911,6 +946,10 @@
         <message>
             <source>%1 may still be able to go online. See Windows apps in Settings.</source>
             <translation>%1 앱이 아직 인터넷에 연결할 수 있습니다. 설정의 Windows 앱을 확인하세요.</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on isn't there. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>Windows가 저장된 드라이브가 없어 Windows를 시작할 수 없습니다. 드라이브가 연결되어 있는지 확인하고 PC를 다시 시작한 후 다시 시도하세요.</translation>
         </message>
     </context>
     <context>
@@ -1745,6 +1784,30 @@
         <message>
             <source>The PC stopped without warning while Windows was being installed, more than once, so setup is waiting for you. Try again, or start over.</source>
             <translation>Windows를 설치하는 동안 PC가 경고 없이 두 번 이상 멈춰서 설정이 기다리고 있습니다. 다시 시도하거나 처음부터 다시 시작하세요.</translation>
+        </message>
+        <message>
+            <source>Windows is kept on another drive in this PC, and Wild OS can't find it. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>Windows가 이 PC의 다른 드라이브에 저장되어 있는데 Wild OS가 그 드라이브를 찾을 수 없습니다. 드라이브가 연결되어 있는지 확인하고 PC를 다시 시작한 후 다시 시도하세요.</translation>
+        </message>
+        <message>
+            <source>That drive can't be used for Windows mode any more. Choose another one.</source>
+            <translation>해당 드라이브는 더 이상 Windows 모드에 사용할 수 없습니다. 다른 드라이브를 선택하세요.</translation>
+        </message>
+        <message>
+            <source>That drive has a folder called wildos-winmode that Windows mode didn't make. Rename the folder, or choose another drive.</source>
+            <translation>해당 드라이브에 Windows 모드가 만들지 않은 wildos-winmode 폴더가 있습니다. 폴더 이름을 바꾸거나 다른 드라이브를 선택하세요.</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't make its folder on that drive. Choose another one.</source>
+            <translation>Windows 모드가 해당 드라이브에 폴더를 만들 수 없습니다. 다른 드라이브를 선택하세요.</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the drive it's kept on, which has %2.</source>
+            <translation>Windows 모드가 저장된 드라이브에 %1의 여유 공간이 필요하지만 현재 %2만 남아 있습니다.</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the system drive too, which has %2.</source>
+            <translation>Windows 모드를 사용하려면 시스템 드라이브에도 %1의 여유 공간이 필요하지만 현재 %2만 남아 있습니다.</translation>
         </message>
     </context>
 </TS>

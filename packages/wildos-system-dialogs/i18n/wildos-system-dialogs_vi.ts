@@ -1125,6 +1125,10 @@
             <source>Finish an install that was cut off?</source>
             <translation>Hoàn tất lần cài đặt bị gián đoạn?</translation>
         </message>
+        <message>
+            <source>Change whether Wild OS looks for a sign-in page when it joins Wi-Fi?</source>
+            <translation>Thay đổi việc Wild OS có tìm trang đăng nhập khi kết nối Wi-Fi hay không?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>
@@ -1431,6 +1435,25 @@
         <message>
             <source>Security options</source>
             <translation>Tùy chọn bảo mật</translation>
+        </message>
+    </context>
+    <context>
+        <name>SignInNotice</name>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Mở trang đăng nhập</translation>
+        </message>
+        <message>
+            <source>The internet won't work until you sign in on its page.</source>
+            <translation>Bạn chỉ dùng được internet sau khi đăng nhập trên trang của mạng này.</translation>
+        </message>
+        <message>
+            <source>The internet won't work on “%1” until you sign in on its page.</source>
+            <translation>Bạn chỉ dùng được internet trên “%1” sau khi đăng nhập trên trang của mạng.</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in</source>
+            <translation>Mạng này yêu cầu bạn đăng nhập</translation>
         </message>
     </context>
     <context>

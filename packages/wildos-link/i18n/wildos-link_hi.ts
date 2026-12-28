@@ -374,5 +374,9 @@
             <source>Hang up</source>
             <translation>कॉल काटें</translation>
         </message>
+        <message>
+            <source>On the call, on %1</source>
+            <translation>कॉल जारी है, %1 पर</translation>
+        </message>
     </context>
 </TS>

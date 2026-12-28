@@ -146,6 +146,92 @@
         </message>
     </context>
     <context>
+        <name>MobileHotspot</name>
+        <message>
+            <source>This PC has no Wi-Fi card, so it can't make a hotspot.</source>
+            <translation>ఈ PCలో Wi-Fi కార్డ్ లేదు, కాబట్టి ఇందులో హాట్‌స్పాట్‌ను సృష్టించడం సాధ్యం కాదు.</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can join networks but can't make a hotspot.</source>
+            <translation>ఈ PC Wi-Fi కార్డ్ నెట్‌వర్క్‌లలో చేరగలదు, కానీ దానితో హాట్‌స్పాట్‌ను సృష్టించడం సాధ్యం కాదు.</translation>
+        </message>
+        <message>
+            <source>Turn on Wi-Fi first. The hotspot uses it.</source>
+            <translation>ముందుగా Wi-Fiని ఆన్ చేయండి. హాట్‌స్పాట్ దాన్ని ఉపయోగిస్తుంది.</translation>
+        </message>
+        <message>
+            <source>This PC isn't connected to anything yet, so there is no internet to share.</source>
+            <translation>ఈ PC ఇంకా దేనికీ కనెక్ట్ కాలేదు, కాబట్టి షేర్ చేయడానికి ఇంటర్నెట్ లేదు.</translation>
+        </message>
+        <message>
+            <source>This Wi-Fi card can't share the Wi-Fi network it is connected to. Connect this PC with a network cable or a phone's USB cable, then turn the hotspot on.</source>
+            <translation>ఈ Wi-Fi కార్డ్ కనెక్ట్ అయి ఉన్న Wi-Fi నెట్‌వర్క్‌ను షేర్ చేయడం సాధ్యం కాదు. ఈ PCని నెట్‌వర్క్ కేబుల్ లేదా ఫోన్ USB కేబుల్‌తో కనెక్ట్ చేసి, ఆపై హాట్‌స్పాట్‌ను ఆన్ చేయండి.</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>ఆన్ చేస్తోంది</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>ఆఫ్ చేస్తోంది</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>ఆన్</translation>
+        </message>
+        <message>
+            <source>On, no devices connected</source>
+            <translation>ఆన్, పరికరాలేవీ కనెక్ట్ కాలేదు</translation>
+        </message>
+        <message>
+            <source>On, 1 device connected</source>
+            <translation>ఆన్, 1 పరికరం కనెక్ట్ అయింది</translation>
+        </message>
+        <message numerus="yes">
+            <source>On, %n devices connected</source>
+            <translation>
+                <numerusform>ఆన్, %n పరికరం కనెక్ట్ అయింది</numerusform>
+                <numerusform>ఆన్, %n పరికరాలు కనెక్ట్ అయ్యాయి</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Off. It turned itself off because no devices were connected.</source>
+            <translation>ఆఫ్. పరికరాలేవీ కనెక్ట్ కానందున దానంతట అదే ఆఫ్ అయింది.</translation>
+        </message>
+        <message>
+            <source>The hotspot didn't start. Try again, or choose another band.</source>
+            <translation>హాట్‌స్పాట్ ప్రారంభం కాలేదు. మళ్లీ ప్రయత్నించండి, లేదా మరొక బ్యాండ్‌ను ఎంచుకోండి.</translation>
+        </message>
+        <message>
+            <source>Off. Wi-Fi was turned off, used for something else, or the PC went to sleep.</source>
+            <translation>ఆఫ్. Wi-Fi ఆఫ్ చేయబడింది, వేరే పనికి ఉపయోగించబడింది, లేదా PC నిద్రలోకి వెళ్లింది.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>ఆఫ్</translation>
+        </message>
+        <message>
+            <source>Give the hotspot a name.</source>
+            <translation>హాట్‌స్పాట్‌కు ఒక పేరు ఇవ్వండి.</translation>
+        </message>
+        <message>
+            <source>That name is too long.</source>
+            <translation>ఆ పేరు చాలా పొడవుగా ఉంది.</translation>
+        </message>
+        <message>
+            <source>Use at least 8 characters.</source>
+            <translation>కనీసం 8 అక్షరాలను ఉపయోగించండి.</translation>
+        </message>
+        <message>
+            <source>Use 63 characters at most.</source>
+            <translation>గరిష్ఠంగా 63 అక్షరాలను ఉపయోగించండి.</translation>
+        </message>
+        <message>
+            <source>Use letters without accents, digits and signs only.</source>
+            <translation>ఆంగ్ల అక్షరాలు, అంకెలు, గుర్తులను మాత్రమే ఉపయోగించండి.</translation>
+        </message>
+    </context>
+    <context>
         <name>NetworkAddress</name>
         <message>
             <source>This network isn't giving your PC an address</source>
@@ -372,6 +458,17 @@
         <message>
             <source>Change</source>
             <translation>మార్చండి</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestartCountdown</name>
+        <message>
+            <source>Restarting to finish updating</source>
+            <translation>నవీకరణను ముగించడానికి పునఃప్రారంభిస్తోంది</translation>
+        </message>
+        <message>
+            <source>Restarting to finish updating in %1</source>
+            <translation>నవీకరణను ముగించడానికి %1లో పునఃప్రారంభమవుతుంది</translation>
         </message>
     </context>
     <context>

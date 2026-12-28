@@ -10627,6 +10627,14 @@
             <source>Type Telugu in English letters as it sounds</source>
             <translation>Tipkajte teluški latiničnim slovima kako zvuči</translation>
         </message>
+        <message>
+            <source>Bangla (Jatiya 2018)</source>
+            <translation>bengalski (Jatiya 2018)</translation>
+        </message>
+        <message>
+            <source>The national keyboard, BDS 1738:2018. Press G before a vowel sign for the full vowel: G then F for আ</source>
+            <translation>Nacionalna tipkovnica, BDS 1738:2018. Pritisnite G ispred znaka samoglasnika za puni samoglasnik: G pa F za আ</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardAdvancedPage</name>
@@ -11305,6 +11313,14 @@
             <source>Battery</source>
             <translation>Baterija</translation>
         </message>
+        <message>
+            <source>Restart countdown</source>
+            <translation>Odbrojavanje do ponovnog pokretanja</translation>
+        </message>
+        <message>
+            <source>Before an update restarts this PC, also over the screen saver</source>
+            <translation>Prije nego što ažuriranje ponovno pokrene ovo računalo, i preko čuvara zaslona</translation>
+        </message>
     </context>
     <context>
         <name>LockScreenPage</name>
@@ -11658,6 +11674,169 @@
         <message>
             <source>Cancel</source>
             <translation>Odustani</translation>
+        </message>
+    </context>
+    <context>
+        <name>MobileHotspotPage</name>
+        <message>
+            <source>2.4 GHz</source>
+            <translation>2,4 GHz</translation>
+        </message>
+        <message>
+            <source>5 GHz</source>
+            <translation>5 GHz</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Try again.</source>
+            <translation>Ništa nije promijenjeno. Pokušajte ponovno.</translation>
+        </message>
+        <message>
+            <source>That didn't work</source>
+            <translation>To nije uspjelo</translation>
+        </message>
+        <message>
+            <source>The hotspot can't be turned on yet</source>
+            <translation>Žarišna točka još se ne može uključiti</translation>
+        </message>
+        <message>
+            <source>This PC can't make a hotspot</source>
+            <translation>Ovo računalo ne može stvoriti žarišnu točku</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Mobilna žarišna točka</translation>
+        </message>
+        <message>
+            <source>%1. Sharing %2.</source>
+            <translation>%1. Dijeli se %2.</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi with phones, tablets and other PCs.</source>
+            <translation>Dijelite internet ovog računala putem Wi-Fi mreže s telefonima, tabletima i drugim računalima.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Uključeno</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Isključeno</translation>
+        </message>
+        <message>
+            <source>Joining the hotspot</source>
+            <translation>Povezivanje sa žarišnom točkom</translation>
+        </message>
+        <message>
+            <source>Network name</source>
+            <translation>Naziv mreže</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Zaporka</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Sakrij</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Prikaži</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Promijeni</translation>
+        </message>
+        <message>
+            <source>QR code to join the hotspot</source>
+            <translation>QR kod za povezivanje sa žarišnom točkom</translation>
+        </message>
+        <message>
+            <source>Point a phone's camera here to join</source>
+            <translation>Usmjerite kameru telefona ovamo za povezivanje</translation>
+        </message>
+        <message>
+            <source>Options</source>
+            <translation>Mogućnosti</translation>
+        </message>
+        <message>
+            <source>Band</source>
+            <translation>Pojas</translation>
+        </message>
+        <message>
+            <source>The hotspot has to use the same band as the Wi-Fi network this PC is on.</source>
+            <translation>Žarišna točka mora koristiti isti pojas kao Wi-Fi mreža na koju je povezano ovo računalo.</translation>
+        </message>
+        <message>
+            <source>5 GHz is faster nearby. 2.4 GHz reaches further and works with every device.</source>
+            <translation>5 GHz je brži u blizini. 2,4 GHz ima veći domet i radi sa svim uređajima.</translation>
+        </message>
+        <message>
+            <source>Any available</source>
+            <translation>Bilo koji dostupan</translation>
+        </message>
+        <message>
+            <source>Turn off when no devices are connected</source>
+            <translation>Isključi kad nema povezanih uređaja</translation>
+        </message>
+        <message>
+            <source>Saves power. The hotspot never turns on by itself.</source>
+            <translation>Štedi energiju. Žarišna točka nikad se ne uključuje sama.</translation>
+        </message>
+        <message>
+            <source>After 5 minutes</source>
+            <translation>Nakon 5 minuta</translation>
+        </message>
+        <message>
+            <source>After 15 minutes</source>
+            <translation>Nakon 15 minuta</translation>
+        </message>
+        <message>
+            <source>After 1 hour</source>
+            <translation>Nakon 1 sata</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>Nikad</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall keeps them out of this PC's shared files and everything else on it.</source>
+            <translation>Povezani uređaji koriste internet ovog računala, uključujući njegov VPN kad je uključen. Vatrozid im ne dopušta pristup dijeljenim datotekama ni bilo čemu drugom na ovom računalu.</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall is off, so they can also reach anything this PC shares.</source>
+            <translation>Povezani uređaji koriste internet ovog računala, uključujući njegov VPN kad je uključen. Vatrozid je isključen pa mogu pristupiti i svemu što ovo računalo dijeli.</translation>
+        </message>
+        <message>
+            <source>Disconnect from %1?</source>
+            <translation>Prekinuti vezu s mrežom %1?</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can't stay on a network while it makes a hotspot. The PC leaves %1 while the hotspot is on and keeps using %2 for its internet. It joins %1 again when you turn the hotspot off.</source>
+            <translation>Wi-Fi kartica ovog računala ne može ostati na mreži dok stvara žarišnu točku. Dok je žarišna točka uključena, računalo napušta mrežu %1 i za internet i dalje koristi %2. Kad isključite žarišnu točku, ponovno se povezuje s mrežom %1.</translation>
+        </message>
+        <message>
+            <source>Turn on hotspot</source>
+            <translation>Uključi žarišnu točku</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Odustani</translation>
+        </message>
+        <message>
+            <source>Hotspot name and password</source>
+            <translation>Naziv i zaporka žarišne točke</translation>
+        </message>
+        <message>
+            <source>Devices that are connected now have to join again with the new details.</source>
+            <translation>Uređaji koji su sada povezani moraju se ponovno povezati s novim podacima.</translation>
+        </message>
+        <message>
+            <source>Anyone with the password can use this PC's internet.</source>
+            <translation>Svatko tko zna zaporku može koristiti internet ovog računala.</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Spremi</translation>
         </message>
     </context>
     <context>
@@ -12522,6 +12701,14 @@
             <source>Needs the password to be remembered</source>
             <translation>Lozinka mora biti zapamćena</translation>
         </message>
+        <message>
+            <source>Notice sign-in pages</source>
+            <translation>Prepoznaj stranice za prijavu</translation>
+        </message>
+        <message>
+            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
+            <translation>Za Wi-Fi u hotelima i kafićima. Šalje upit na wildos.io pri svakom povezivanju s Wi-Fi mrežom i ne šalje ništa o vama.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12628,6 +12815,22 @@
         <message>
             <source>Use this one first</source>
             <translation>Koristi prvo ovaj</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>Ova mreža traži da se prijavite.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Otvori stranicu za prijavu</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Mobilna žarišna točka</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>Dijeli internet ovog računala putem Wi-Fi mreže</translation>
         </message>
     </context>
     <context>
@@ -12776,6 +12979,10 @@
             <source>The VPN was not changed</source>
             <translation>VPN nije promijenjen</translation>
         </message>
+        <message>
+            <source>The sign-in page choice was not changed</source>
+            <translation>Postavka za stranice za prijavu nije promijenjena</translation>
+        </message>
     </context>
     <context>
         <name>NetworkSummary</name>
@@ -12810,6 +13017,10 @@
         <message>
             <source>Wired connection</source>
             <translation>Žična veza</translation>
+        </message>
+        <message>
+            <source>Sign-in needed</source>
+            <translation>Potrebna je prijava</translation>
         </message>
     </context>
     <context>
@@ -14067,6 +14278,14 @@
             <source>Find out why the internet, sound or updates don't work</source>
             <translation>Saznajte zašto internet, zvuk ili ažuriranja ne rade</translation>
         </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Mobilna žarišna točka</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>Dijeli internet ovog računala putem Wi-Fi mreže</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -14105,10 +14324,6 @@
         <message>
             <source>Connected</source>
             <translation>Povezano</translation>
-        </message>
-        <message>
-            <source>On your phone, open Settings &gt; Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
-            <translation>Na telefonu otvorite Postavke &gt; Računalo i odaberite Upari. Neka Bluetooth bude uključen i oba uređaja na istoj Wi-Fi mreži ili ih povežite kabelom.</translation>
         </message>
         <message>
             <source>Link with %1?</source>
@@ -14161,6 +14376,10 @@
         <message>
             <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>Ta je mreža i ondje označena kao Kućna, u Postavke &gt; Privatnost i sigurnost &gt; Vatrozid.</translation>
+        </message>
+        <message>
+            <source>On your phone, open Settings &gt; Computer and choose Pair. On Android, open Wild OS Link and choose Link a PC. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
+            <translation>Na telefonu otvorite Postavke &gt; Računalo i odaberite Upari. Na Androidu otvorite Wild OS Link i odaberite „Link a PC”. Ostavite Bluetooth uključen i oba uređaja na istoj Wi-Fi mreži ili ih povežite kabelom.</translation>
         </message>
     </context>
     <context>
@@ -14616,10 +14835,6 @@
             <translation>Ovdje gledajte obavijesti, poruke i pozive s telefona, dijelite međuspremnik i datoteke te ga koristite kao žarišnu točku. Povežite drugo Wild OS računalo da kopirate na jednom i zalijepite na drugom te šaljete datoteke između njih. Radi izravno između njih dvaju, bez računa.</translation>
         </message>
         <message>
-            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
-            <translation>Povezani uređaji su eksperimentalni. Telefoni trebaju Wild OS Mobile, a računala moraju biti na mreži označenoj kao Kućna.</translation>
-        </message>
-        <message>
             <source>Link a device</source>
             <translation>Poveži uređaj</translation>
         </message>
@@ -14670,6 +14885,22 @@
         <message>
             <source>The two PCs forget each other, on both sides. You can link them again at any time.</source>
             <translation>Dva računala zaboravljaju jedno drugo, na obje strane. Možete ih ponovno povezati u bilo kojem trenutku.</translation>
+        </message>
+        <message>
+            <source>Linked devices is experimental. Phones need Wild OS Mobile, or the Wild OS Link app on Android. PCs need to be on a network marked Home.</source>
+            <translation>Povezani uređaji su eksperimentalna značajka. Telefoni trebaju Wild OS Mobile ili aplikaciju Wild OS Link na Androidu. Računala moraju biti na mreži označenoj kao Kućna.</translation>
+        </message>
+        <message>
+            <source>Android</source>
+            <translation>Android</translation>
+        </message>
+        <message>
+            <source>See who is calling, answer or decline, and reply to texts. The call itself stays on the phone</source>
+            <translation>Pogledajte tko zove, prihvatite ili odbijte poziv i odgovarajte na poruke. Sam poziv ostaje na telefonu</translation>
+        </message>
+        <message>
+            <source>Copy here, paste on the phone. To send the phone's, tap Send clipboard there</source>
+            <translation>Kopirajte ovdje, zalijepite na telefonu. Da biste poslali međuspremnik telefona, na njemu dodirnite „Send clipboard”</translation>
         </message>
     </context>
     <context>
@@ -26266,6 +26497,10 @@
         <message>
             <source>Border colour</source>
             <translation>Boja obruba</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on wasn't there</source>
+            <translation>Windows se nije mogao pokrenuti jer nije bilo pogona na kojem se nalazi</translation>
         </message>
     </context>
     <context>

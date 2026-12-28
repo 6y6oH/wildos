@@ -1303,6 +1303,38 @@
             <source>Right-click a game to play, hide or uninstall it</source>
             <translation>ゲームを右クリックして、プレイ、非表示、アンインストール</translation>
         </message>
+        <message>
+            <source>A browser you can set up your way</source>
+            <translation>自分好みに設定できるブラウザー</translation>
+        </message>
+        <message>
+            <source>Vivaldi is a web browser built on the same engine as Chrome, with tabs that stack and tile, a built-in mail client and calendar, and almost everything in it can be moved or turned off. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Vivaldi は Chrome と同じエンジンで作られた Web ブラウザーです。タブを重ねたり並べたりでき、メール クライアントとカレンダーを内蔵し、ほぼすべての要素を移動したりオフにしたりできます。Edge や Chrome からブックマークとパスワードをインポートできます。</translation>
+        </message>
+        <message>
+            <source>A browser with a built-in VPN</source>
+            <translation>VPN を内蔵したブラウザー</translation>
+        </message>
+        <message>
+            <source>Opera is a web browser built on the same engine as Chrome, with a free browser VPN, an ad blocker and messengers in its sidebar. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Opera は Chrome と同じエンジンで作られた Web ブラウザーです。無料のブラウザー VPN と広告ブロッカーを備え、サイドバーでメッセンジャーを使えます。Edge や Chrome からブックマークとパスワードをインポートできます。</translation>
+        </message>
+        <message>
+            <source>Google's web browser</source>
+            <translation>Google の Web ブラウザー</translation>
+        </message>
+        <message>
+            <source>Google Chrome is Google's web browser. Sign in with your Google account and your bookmarks, passwords and extensions come with you.</source>
+            <translation>Google Chrome は Google の Web ブラウザーです。Google アカウントでサインインすると、ブックマーク、パスワード、拡張機能をそのまま使えます。</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>カメラ</translation>
+        </message>
+        <message>
+            <source>Photos and videos.</source>
+            <translation>写真と動画。</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

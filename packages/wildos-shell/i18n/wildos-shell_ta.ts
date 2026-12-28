@@ -115,6 +115,10 @@
             <source>Telugu (phonetic)</source>
             <translation>தெலுங்கு (ஒலிப்பு)</translation>
         </message>
+        <message>
+            <source>Bangla (Jatiya 2018)</source>
+            <translation>வங்காளம் (Jatiya 2018)</translation>
+        </message>
     </context>
     <context>
         <name>Panel</name>

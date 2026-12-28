@@ -146,6 +146,93 @@
         </message>
     </context>
     <context>
+        <name>MobileHotspot</name>
+        <message>
+            <source>This PC has no Wi-Fi card, so it can't make a hotspot.</source>
+            <translation>Tento počítač nemá kartu Wi-Fi, takže nedokáže vytvoriť hotspot.</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can join networks but can't make a hotspot.</source>
+            <translation>Karta Wi-Fi v tomto počítači sa dokáže pripojiť k sieťam, ale nedokáže vytvoriť hotspot.</translation>
+        </message>
+        <message>
+            <source>Turn on Wi-Fi first. The hotspot uses it.</source>
+            <translation>Najprv zapnite Wi-Fi. Hotspot ju používa.</translation>
+        </message>
+        <message>
+            <source>This PC isn't connected to anything yet, so there is no internet to share.</source>
+            <translation>Tento počítač zatiaľ nie je k ničomu pripojený, takže nie je aký internet zdieľať.</translation>
+        </message>
+        <message>
+            <source>This Wi-Fi card can't share the Wi-Fi network it is connected to. Connect this PC with a network cable or a phone's USB cable, then turn the hotspot on.</source>
+            <translation>Táto karta Wi-Fi nemôže zdieľať sieť Wi-Fi, ku ktorej je pripojená. Pripojte počítač sieťovým káblom alebo káblom USB telefónu a potom hotspot zapnite.</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>Zapína sa</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>Vypína sa</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Zapnuté</translation>
+        </message>
+        <message>
+            <source>On, no devices connected</source>
+            <translation>Zapnuté, žiadne pripojené zariadenia</translation>
+        </message>
+        <message>
+            <source>On, 1 device connected</source>
+            <translation>Zapnuté, 1 pripojené zariadenie</translation>
+        </message>
+        <message numerus="yes">
+            <source>On, %n devices connected</source>
+            <translation>
+                <numerusform>Zapnuté, %n pripojené zariadenie</numerusform>
+                <numerusform>Zapnuté, %n pripojené zariadenia</numerusform>
+                <numerusform>Zapnuté, %n pripojených zariadení</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Off. It turned itself off because no devices were connected.</source>
+            <translation>Vypnuté. Hotspot sa vypol sám, pretože nebolo pripojené žiadne zariadenie.</translation>
+        </message>
+        <message>
+            <source>The hotspot didn't start. Try again, or choose another band.</source>
+            <translation>Hotspot sa nespustil. Skúste to znova alebo vyberte iné pásmo.</translation>
+        </message>
+        <message>
+            <source>Off. Wi-Fi was turned off, used for something else, or the PC went to sleep.</source>
+            <translation>Vypnuté. Wi-Fi sa vypla alebo sa použila na niečo iné, prípadne počítač prešiel do režimu spánku.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Vypnuté</translation>
+        </message>
+        <message>
+            <source>Give the hotspot a name.</source>
+            <translation>Zadajte názov hotspotu.</translation>
+        </message>
+        <message>
+            <source>That name is too long.</source>
+            <translation>Tento názov je príliš dlhý.</translation>
+        </message>
+        <message>
+            <source>Use at least 8 characters.</source>
+            <translation>Použite aspoň 8 znakov.</translation>
+        </message>
+        <message>
+            <source>Use 63 characters at most.</source>
+            <translation>Použite najviac 63 znakov.</translation>
+        </message>
+        <message>
+            <source>Use letters without accents, digits and signs only.</source>
+            <translation>Použite len písmená bez diakritiky, číslice a symboly.</translation>
+        </message>
+    </context>
+    <context>
         <name>NetworkAddress</name>
         <message>
             <source>This network isn't giving your PC an address</source>
@@ -374,6 +461,17 @@
         <message>
             <source>Change</source>
             <translation>Zmeniť</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestartCountdown</name>
+        <message>
+            <source>Restarting to finish updating</source>
+            <translation>Reštartuje sa na dokončenie aktualizácie</translation>
+        </message>
+        <message>
+            <source>Restarting to finish updating in %1</source>
+            <translation>Reštart na dokončenie aktualizácie o %1</translation>
         </message>
     </context>
     <context>

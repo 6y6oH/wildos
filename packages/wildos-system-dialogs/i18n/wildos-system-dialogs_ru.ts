@@ -1127,6 +1127,10 @@
             <source>Finish an install that was cut off?</source>
             <translation>Завершить прерванную установку?</translation>
         </message>
+        <message>
+            <source>Change whether Wild OS looks for a sign-in page when it joins Wi-Fi?</source>
+            <translation>Изменить, должна ли Wild OS искать страницу входа при подключении к Wi-Fi?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>
@@ -1433,6 +1437,25 @@
         <message>
             <source>Security options</source>
             <translation>Параметры безопасности</translation>
+        </message>
+    </context>
+    <context>
+        <name>SignInNotice</name>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Открыть страницу входа</translation>
+        </message>
+        <message>
+            <source>The internet won't work until you sign in on its page.</source>
+            <translation>Интернет не будет работать, пока вы не выполните вход на странице сети.</translation>
+        </message>
+        <message>
+            <source>The internet won't work on “%1” until you sign in on its page.</source>
+            <translation>Интернет в сети «%1» не будет работать, пока вы не выполните вход на её странице.</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in</source>
+            <translation>Для этой сети нужно выполнить вход</translation>
         </message>
     </context>
     <context>

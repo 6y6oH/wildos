@@ -1303,6 +1303,38 @@
             <source>Right-click a game to play, hide or uninstall it</source>
             <translation>게임을 마우스 오른쪽 단추로 클릭해 플레이하거나 숨기거나 제거할 수 있습니다</translation>
         </message>
+        <message>
+            <source>A browser you can set up your way</source>
+            <translation>내 방식대로 설정하는 브라우저</translation>
+        </message>
+        <message>
+            <source>Vivaldi is a web browser built on the same engine as Chrome, with tabs that stack and tile, a built-in mail client and calendar, and almost everything in it can be moved or turned off. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Vivaldi는 Chrome과 같은 엔진으로 만든 웹 브라우저입니다. 탭을 쌓거나 나란히 배열할 수 있고, 메일 클라이언트와 일정이 내장되어 있으며, 거의 모든 요소를 옮기거나 끌 수 있습니다. Edge나 Chrome에서 책갈피와 암호를 가져올 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>A browser with a built-in VPN</source>
+            <translation>VPN이 내장된 브라우저</translation>
+        </message>
+        <message>
+            <source>Opera is a web browser built on the same engine as Chrome, with a free browser VPN, an ad blocker and messengers in its sidebar. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Opera는 Chrome과 같은 엔진으로 만든 웹 브라우저로, 무료 브라우저 VPN과 광고 차단기, 사이드바 메신저를 갖추고 있습니다. Edge나 Chrome에서 책갈피와 암호를 가져올 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Google's web browser</source>
+            <translation>Google의 웹 브라우저</translation>
+        </message>
+        <message>
+            <source>Google Chrome is Google's web browser. Sign in with your Google account and your bookmarks, passwords and extensions come with you.</source>
+            <translation>Google Chrome은 Google의 웹 브라우저입니다. Google 계정으로 로그인하면 책갈피, 암호, 확장 프로그램을 그대로 사용할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>카메라</translation>
+        </message>
+        <message>
+            <source>Photos and videos.</source>
+            <translation>사진과 동영상.</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

@@ -1303,6 +1303,38 @@
             <source>Right-click a game to play, hide or uninstall it</source>
             <translation>Bấm chuột phải vào trò chơi để chơi, ẩn hoặc gỡ cài đặt</translation>
         </message>
+        <message>
+            <source>A browser you can set up your way</source>
+            <translation>Trình duyệt tùy chỉnh theo ý bạn</translation>
+        </message>
+        <message>
+            <source>Vivaldi is a web browser built on the same engine as Chrome, with tabs that stack and tile, a built-in mail client and calendar, and almost everything in it can be moved or turned off. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Vivaldi là trình duyệt web xây dựng trên cùng công cụ với Chrome, có thẻ xếp chồng và xếp cạnh nhau, ứng dụng thư và lịch tích hợp sẵn, và gần như mọi thứ đều có thể di chuyển hoặc tắt đi. Vivaldi có thể nhập dấu trang và mật khẩu của bạn từ Edge hoặc Chrome.</translation>
+        </message>
+        <message>
+            <source>A browser with a built-in VPN</source>
+            <translation>Trình duyệt tích hợp sẵn VPN</translation>
+        </message>
+        <message>
+            <source>Opera is a web browser built on the same engine as Chrome, with a free browser VPN, an ad blocker and messengers in its sidebar. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Opera là trình duyệt web xây dựng trên cùng công cụ với Chrome, có VPN miễn phí cho trình duyệt, trình chặn quảng cáo và các ứng dụng nhắn tin ở thanh bên. Opera có thể nhập dấu trang và mật khẩu của bạn từ Edge hoặc Chrome.</translation>
+        </message>
+        <message>
+            <source>Google's web browser</source>
+            <translation>Trình duyệt web của Google</translation>
+        </message>
+        <message>
+            <source>Google Chrome is Google's web browser. Sign in with your Google account and your bookmarks, passwords and extensions come with you.</source>
+            <translation>Google Chrome là trình duyệt web của Google. Đăng nhập bằng tài khoản Google để mang theo dấu trang, mật khẩu và tiện ích mở rộng của bạn.</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>Camera</translation>
+        </message>
+        <message>
+            <source>Photos and videos.</source>
+            <translation>Ảnh và video.</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

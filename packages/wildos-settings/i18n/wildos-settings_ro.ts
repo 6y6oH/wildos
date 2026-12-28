@@ -10627,6 +10627,14 @@
             <source>Type Telugu in English letters as it sounds</source>
             <translation>Tastați telugu cu litere latine, așa cum sună</translation>
         </message>
+        <message>
+            <source>Bangla (Jatiya 2018)</source>
+            <translation>Bengaleză (Jatiya 2018)</translation>
+        </message>
+        <message>
+            <source>The national keyboard, BDS 1738:2018. Press G before a vowel sign for the full vowel: G then F for আ</source>
+            <translation>Tastatura națională, BDS 1738:2018. Apăsați G înaintea unui semn vocalic pentru vocala întreagă: G, apoi F pentru আ</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardAdvancedPage</name>
@@ -11305,6 +11313,14 @@
             <source>Battery</source>
             <translation>Baterie</translation>
         </message>
+        <message>
+            <source>Restart countdown</source>
+            <translation>Numărătoare inversă până la repornire</translation>
+        </message>
+        <message>
+            <source>Before an update restarts this PC, also over the screen saver</source>
+            <translation>Înainte ca o actualizare să repornească acest PC, inclusiv peste economizorul de ecran</translation>
+        </message>
     </context>
     <context>
         <name>LockScreenPage</name>
@@ -11658,6 +11674,169 @@
         <message>
             <source>Cancel</source>
             <translation>Anulare</translation>
+        </message>
+    </context>
+    <context>
+        <name>MobileHotspotPage</name>
+        <message>
+            <source>2.4 GHz</source>
+            <translation>2,4 GHz</translation>
+        </message>
+        <message>
+            <source>5 GHz</source>
+            <translation>5 GHz</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Try again.</source>
+            <translation>Nu s-a modificat nimic. Încercați din nou.</translation>
+        </message>
+        <message>
+            <source>That didn't work</source>
+            <translation>Nu a funcționat</translation>
+        </message>
+        <message>
+            <source>The hotspot can't be turned on yet</source>
+            <translation>Hotspotul nu poate fi activat încă</translation>
+        </message>
+        <message>
+            <source>This PC can't make a hotspot</source>
+            <translation>Acest PC nu poate crea un hotspot</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Hotspot mobil</translation>
+        </message>
+        <message>
+            <source>%1. Sharing %2.</source>
+            <translation>%1. Se partajează %2.</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi with phones, tablets and other PCs.</source>
+            <translation>Partajați internetul acestui PC prin Wi-Fi cu telefoane, tablete și alte PC-uri.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Activat</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Dezactivat</translation>
+        </message>
+        <message>
+            <source>Joining the hotspot</source>
+            <translation>Conectare la hotspot</translation>
+        </message>
+        <message>
+            <source>Network name</source>
+            <translation>Nume rețea</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Parolă</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Ascundere</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Afișare</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Modificare</translation>
+        </message>
+        <message>
+            <source>QR code to join the hotspot</source>
+            <translation>Cod QR pentru conectarea la hotspot</translation>
+        </message>
+        <message>
+            <source>Point a phone's camera here to join</source>
+            <translation>Îndreptați camera unui telefon aici pentru conectare</translation>
+        </message>
+        <message>
+            <source>Options</source>
+            <translation>Opțiuni</translation>
+        </message>
+        <message>
+            <source>Band</source>
+            <translation>Bandă</translation>
+        </message>
+        <message>
+            <source>The hotspot has to use the same band as the Wi-Fi network this PC is on.</source>
+            <translation>Hotspotul trebuie să folosească aceeași bandă ca rețeaua Wi-Fi la care este conectat acest PC.</translation>
+        </message>
+        <message>
+            <source>5 GHz is faster nearby. 2.4 GHz reaches further and works with every device.</source>
+            <translation>Banda de 5 GHz este mai rapidă în apropiere. Banda de 2,4 GHz ajunge mai departe și funcționează cu orice dispozitiv.</translation>
+        </message>
+        <message>
+            <source>Any available</source>
+            <translation>Oricare disponibilă</translation>
+        </message>
+        <message>
+            <source>Turn off when no devices are connected</source>
+            <translation>Dezactivare când nu este conectat niciun dispozitiv</translation>
+        </message>
+        <message>
+            <source>Saves power. The hotspot never turns on by itself.</source>
+            <translation>Economisește energie. Hotspotul nu se activează niciodată singur.</translation>
+        </message>
+        <message>
+            <source>After 5 minutes</source>
+            <translation>După 5 minute</translation>
+        </message>
+        <message>
+            <source>After 15 minutes</source>
+            <translation>După 15 minute</translation>
+        </message>
+        <message>
+            <source>After 1 hour</source>
+            <translation>După 1 oră</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>Niciodată</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall keeps them out of this PC's shared files and everything else on it.</source>
+            <translation>Dispozitivele conectate folosesc internetul acestui PC, inclusiv VPN-ul când este activat. Firewallul le împiedică să acceseze fișierele partajate și orice altceva de pe acest PC.</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall is off, so they can also reach anything this PC shares.</source>
+            <translation>Dispozitivele conectate folosesc internetul acestui PC, inclusiv VPN-ul când este activat. Firewallul este dezactivat, așa că pot accesa și tot ce partajează acest PC.</translation>
+        </message>
+        <message>
+            <source>Disconnect from %1?</source>
+            <translation>Vă deconectați de la %1?</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can't stay on a network while it makes a hotspot. The PC leaves %1 while the hotspot is on and keeps using %2 for its internet. It joins %1 again when you turn the hotspot off.</source>
+            <translation>Placa Wi-Fi a acestui PC nu poate rămâne conectată la o rețea cât timp creează un hotspot. PC-ul se deconectează de la %1 cât timp hotspotul este activat și folosește în continuare %2 pentru internet. Se reconectează la %1 când dezactivați hotspotul.</translation>
+        </message>
+        <message>
+            <source>Turn on hotspot</source>
+            <translation>Activare hotspot</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Anulare</translation>
+        </message>
+        <message>
+            <source>Hotspot name and password</source>
+            <translation>Numele și parola hotspotului</translation>
+        </message>
+        <message>
+            <source>Devices that are connected now have to join again with the new details.</source>
+            <translation>Dispozitivele conectate acum vor trebui să se conecteze din nou cu noile date.</translation>
+        </message>
+        <message>
+            <source>Anyone with the password can use this PC's internet.</source>
+            <translation>Oricine are parola poate folosi internetul acestui PC.</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Salvare</translation>
         </message>
     </context>
     <context>
@@ -12522,6 +12701,14 @@
             <source>Needs the password to be remembered</source>
             <translation>Parola trebuie memorată</translation>
         </message>
+        <message>
+            <source>Notice sign-in pages</source>
+            <translation>Detectare pagini de conectare</translation>
+        </message>
+        <message>
+            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
+            <translation>Pentru rețelele Wi-Fi din hoteluri și cafenele. Întreabă wildos.io de fiecare dată când vă conectați la o rețea Wi-Fi și nu trimite nimic despre dvs.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12628,6 +12815,22 @@
         <message>
             <source>Use this one first</source>
             <translation>Se folosește primul</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>Această rețea necesită conectare.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Deschidere pagină de conectare</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Hotspot mobil</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>Partajați internetul acestui PC prin Wi-Fi</translation>
         </message>
     </context>
     <context>
@@ -12776,6 +12979,10 @@
             <source>The VPN was not changed</source>
             <translation>VPN-ul nu a fost modificat</translation>
         </message>
+        <message>
+            <source>The sign-in page choice was not changed</source>
+            <translation>Opțiunea pentru paginile de conectare nu a fost modificată</translation>
+        </message>
     </context>
     <context>
         <name>NetworkSummary</name>
@@ -12810,6 +13017,10 @@
         <message>
             <source>Wired connection</source>
             <translation>Conexiune prin cablu</translation>
+        </message>
+        <message>
+            <source>Sign-in needed</source>
+            <translation>Este necesară conectarea</translation>
         </message>
     </context>
     <context>
@@ -14067,6 +14278,14 @@
             <source>Find out why the internet, sound or updates don't work</source>
             <translation>Aflați de ce nu funcționează internetul, sunetul sau actualizările</translation>
         </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Hotspot mobil</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>Partajați internetul acestui PC prin Wi-Fi</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -14105,10 +14324,6 @@
         <message>
             <source>Connected</source>
             <translation>Conectat</translation>
-        </message>
-        <message>
-            <source>On your phone, open Settings &gt; Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
-            <translation>Pe telefon, deschideți Setări &gt; Computer și alegeți Asociere. Păstrați Bluetooth activat și ambele în aceeași rețea Wi-Fi sau conectați-le cu un cablu.</translation>
         </message>
         <message>
             <source>Link with %1?</source>
@@ -14161,6 +14376,10 @@
         <message>
             <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>Rețeaua este marcată ca Acasă și acolo, în Setări &gt; Confidențialitate și securitate &gt; Firewall.</translation>
+        </message>
+        <message>
+            <source>On your phone, open Settings &gt; Computer and choose Pair. On Android, open Wild OS Link and choose Link a PC. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
+            <translation>Pe telefon, deschideți Setări &gt; Computer și alegeți Asociere. Pe Android, deschideți Wild OS Link și alegeți Legare PC. Țineți Bluetooth activat și ambele dispozitive în aceeași rețea Wi-Fi sau conectați-le printr-un cablu.</translation>
         </message>
     </context>
     <context>
@@ -14616,10 +14835,6 @@
             <translation>Vedeți aici notificările, mesajele și apelurile telefonului, partajați clipboard-ul și fișierele și folosiți-l ca hotspot. Legați alt PC cu Wild OS pentru a copia pe unul și a lipi pe celălalt și pentru a trimite fișiere între ele. Funcționează direct între cele două, fără cont.</translation>
         </message>
         <message>
-            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
-            <translation>Dispozitive legate este experimental. Telefoanele au nevoie de Wild OS Mobile, iar PC-urile trebuie să fie într-o rețea marcată ca Acasă.</translation>
-        </message>
-        <message>
             <source>Link a device</source>
             <translation>Legare dispozitiv</translation>
         </message>
@@ -14670,6 +14885,22 @@
         <message>
             <source>The two PCs forget each other, on both sides. You can link them again at any time.</source>
             <translation>Cele două PC-uri se uită reciproc, pe ambele părți. Le puteți lega din nou oricând.</translation>
+        </message>
+        <message>
+            <source>Linked devices is experimental. Phones need Wild OS Mobile, or the Wild OS Link app on Android. PCs need to be on a network marked Home.</source>
+            <translation>Dispozitive legate este o funcție experimentală. Telefoanele au nevoie de Wild OS Mobile sau, pe Android, de aplicația Wild OS Link. PC-urile trebuie să fie într-o rețea marcată ca Acasă.</translation>
+        </message>
+        <message>
+            <source>Android</source>
+            <translation>Android</translation>
+        </message>
+        <message>
+            <source>See who is calling, answer or decline, and reply to texts. The call itself stays on the phone</source>
+            <translation>Vedeți cine sună, răspundeți sau refuzați și răspundeți la mesaje. Apelul în sine rămâne pe telefon</translation>
+        </message>
+        <message>
+            <source>Copy here, paste on the phone. To send the phone's, tap Send clipboard there</source>
+            <translation>Copiați aici, lipiți pe telefon. Pentru a trimite ce ați copiat pe telefon, atingeți acolo Trimitere clipboard</translation>
         </message>
     </context>
     <context>
@@ -26266,6 +26497,10 @@
         <message>
             <source>Border colour</source>
             <translation>Culoarea chenarului</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on wasn't there</source>
+            <translation>Windows nu a putut porni deoarece unitatea pe care este păstrat nu era conectată</translation>
         </message>
     </context>
     <context>

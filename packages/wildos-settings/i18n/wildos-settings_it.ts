@@ -10619,6 +10619,14 @@
             <source>Type Telugu in English letters as it sounds</source>
             <translation>Scrivi il telugu con lettere latine come si pronuncia</translation>
         </message>
+        <message>
+            <source>Bangla (Jatiya 2018)</source>
+            <translation>Bengalese (Jatiya 2018)</translation>
+        </message>
+        <message>
+            <source>The national keyboard, BDS 1738:2018. Press G before a vowel sign for the full vowel: G then F for আ</source>
+            <translation>La tastiera nazionale, BDS 1738:2018. Premi G prima di un segno vocalico per ottenere la vocale intera: G e poi F per আ</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardAdvancedPage</name>
@@ -11297,6 +11305,14 @@
             <source>Battery</source>
             <translation>Batteria</translation>
         </message>
+        <message>
+            <source>Restart countdown</source>
+            <translation>Conto alla rovescia per il riavvio</translation>
+        </message>
+        <message>
+            <source>Before an update restarts this PC, also over the screen saver</source>
+            <translation>Prima che un aggiornamento riavvii questo PC, anche sopra il salvaschermo</translation>
+        </message>
     </context>
     <context>
         <name>LockScreenPage</name>
@@ -11650,6 +11666,169 @@
         <message>
             <source>Cancel</source>
             <translation>Annulla</translation>
+        </message>
+    </context>
+    <context>
+        <name>MobileHotspotPage</name>
+        <message>
+            <source>2.4 GHz</source>
+            <translation>2,4 GHz</translation>
+        </message>
+        <message>
+            <source>5 GHz</source>
+            <translation>5 GHz</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Try again.</source>
+            <translation>Non è stato modificato nulla. Riprova.</translation>
+        </message>
+        <message>
+            <source>That didn't work</source>
+            <translation>Non ha funzionato</translation>
+        </message>
+        <message>
+            <source>The hotspot can't be turned on yet</source>
+            <translation>Non è ancora possibile attivare l'hotspot</translation>
+        </message>
+        <message>
+            <source>This PC can't make a hotspot</source>
+            <translation>Questo PC non può creare un hotspot</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Hotspot mobile</translation>
+        </message>
+        <message>
+            <source>%1. Sharing %2.</source>
+            <translation>%1. Condivisione di %2.</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi with phones, tablets and other PCs.</source>
+            <translation>Condividi la connessione Internet di questo PC tramite Wi-Fi con telefoni, tablet e altri PC.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Attivo</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Disattivato</translation>
+        </message>
+        <message>
+            <source>Joining the hotspot</source>
+            <translation>Connessione all'hotspot</translation>
+        </message>
+        <message>
+            <source>Network name</source>
+            <translation>Nome della rete</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Password</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Nascondi</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Mostra</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Cambia</translation>
+        </message>
+        <message>
+            <source>QR code to join the hotspot</source>
+            <translation>Codice QR per connettersi all'hotspot</translation>
+        </message>
+        <message>
+            <source>Point a phone's camera here to join</source>
+            <translation>Inquadra qui con la fotocamera di un telefono per connetterti</translation>
+        </message>
+        <message>
+            <source>Options</source>
+            <translation>Opzioni</translation>
+        </message>
+        <message>
+            <source>Band</source>
+            <translation>Banda</translation>
+        </message>
+        <message>
+            <source>The hotspot has to use the same band as the Wi-Fi network this PC is on.</source>
+            <translation>L'hotspot deve usare la stessa banda della rete Wi-Fi a cui è connesso questo PC.</translation>
+        </message>
+        <message>
+            <source>5 GHz is faster nearby. 2.4 GHz reaches further and works with every device.</source>
+            <translation>La banda a 5 GHz è più veloce da vicino. Quella a 2,4 GHz arriva più lontano e funziona con tutti i dispositivi.</translation>
+        </message>
+        <message>
+            <source>Any available</source>
+            <translation>Qualsiasi disponibile</translation>
+        </message>
+        <message>
+            <source>Turn off when no devices are connected</source>
+            <translation>Disattiva quando non ci sono dispositivi connessi</translation>
+        </message>
+        <message>
+            <source>Saves power. The hotspot never turns on by itself.</source>
+            <translation>Fa risparmiare energia. L'hotspot non si attiva mai da solo.</translation>
+        </message>
+        <message>
+            <source>After 5 minutes</source>
+            <translation>Dopo 5 minuti</translation>
+        </message>
+        <message>
+            <source>After 15 minutes</source>
+            <translation>Dopo 15 minuti</translation>
+        </message>
+        <message>
+            <source>After 1 hour</source>
+            <translation>Dopo 1 ora</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>Mai</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall keeps them out of this PC's shared files and everything else on it.</source>
+            <translation>I dispositivi che si connettono usano la connessione Internet di questo PC, compresa la VPN quando è attiva. Il firewall impedisce loro di accedere ai file condivisi e a tutto il resto su questo PC.</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall is off, so they can also reach anything this PC shares.</source>
+            <translation>I dispositivi che si connettono usano la connessione Internet di questo PC, compresa la VPN quando è attiva. Il firewall è disattivato, quindi possono accedere anche a tutto ciò che questo PC condivide.</translation>
+        </message>
+        <message>
+            <source>Disconnect from %1?</source>
+            <translation>Disconnettersi da %1?</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can't stay on a network while it makes a hotspot. The PC leaves %1 while the hotspot is on and keeps using %2 for its internet. It joins %1 again when you turn the hotspot off.</source>
+            <translation>La scheda Wi-Fi di questo PC non può restare connessa a una rete mentre crea un hotspot. Il PC si disconnette da %1 finché l'hotspot è attivo e continua a usare %2 per Internet. Si riconnette a %1 quando disattivi l'hotspot.</translation>
+        </message>
+        <message>
+            <source>Turn on hotspot</source>
+            <translation>Attiva hotspot</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Annulla</translation>
+        </message>
+        <message>
+            <source>Hotspot name and password</source>
+            <translation>Nome e password dell'hotspot</translation>
+        </message>
+        <message>
+            <source>Devices that are connected now have to join again with the new details.</source>
+            <translation>I dispositivi connessi ora dovranno riconnettersi con i nuovi dati.</translation>
+        </message>
+        <message>
+            <source>Anyone with the password can use this PC's internet.</source>
+            <translation>Chiunque abbia la password può usare la connessione Internet di questo PC.</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Salva</translation>
         </message>
     </context>
     <context>
@@ -12514,6 +12693,14 @@
             <source>Needs the password to be remembered</source>
             <translation>La password deve essere ricordata</translation>
         </message>
+        <message>
+            <source>Notice sign-in pages</source>
+            <translation>Rileva le pagine di accesso</translation>
+        </message>
+        <message>
+            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
+            <translation>Per il Wi-Fi di hotel e bar. Contatta wildos.io ogni volta che ti connetti a una rete Wi-Fi e non invia nulla su di te.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12620,6 +12807,22 @@
         <message>
             <source>Use this one first</source>
             <translation>Usa questo per primo</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>Questa rete richiede di accedere.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Apri la pagina di accesso</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Hotspot mobile</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>Condividi la connessione Internet di questo PC tramite Wi-Fi</translation>
         </message>
     </context>
     <context>
@@ -12768,6 +12971,10 @@
             <source>The VPN was not changed</source>
             <translation>La VPN non è stata modificata</translation>
         </message>
+        <message>
+            <source>The sign-in page choice was not changed</source>
+            <translation>L'opzione per le pagine di accesso non è stata modificata</translation>
+        </message>
     </context>
     <context>
         <name>NetworkSummary</name>
@@ -12802,6 +13009,10 @@
         <message>
             <source>Wired connection</source>
             <translation>Connessione cablata</translation>
+        </message>
+        <message>
+            <source>Sign-in needed</source>
+            <translation>Accesso necessario</translation>
         </message>
     </context>
     <context>
@@ -14059,6 +14270,14 @@
             <source>Find out why the internet, sound or updates don't work</source>
             <translation>Scopri perché Internet, l'audio o gli aggiornamenti non funzionano</translation>
         </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Hotspot mobile</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>Condividi la connessione Internet di questo PC tramite Wi-Fi</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -14097,10 +14316,6 @@
         <message>
             <source>Connected</source>
             <translation>Connesso</translation>
-        </message>
-        <message>
-            <source>On your phone, open Settings &gt; Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
-            <translation>Sul telefono, apri Impostazioni &gt; Computer e scegli Associa. Tieni attivo il Bluetooth e collega entrambi alla stessa rete Wi-Fi, oppure collegali con un cavo.</translation>
         </message>
         <message>
             <source>Link with %1?</source>
@@ -14153,6 +14368,10 @@
         <message>
             <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>Quella rete è impostata come Casa anche lì, in Impostazioni &gt; Privacy e sicurezza &gt; Firewall.</translation>
+        </message>
+        <message>
+            <source>On your phone, open Settings &gt; Computer and choose Pair. On Android, open Wild OS Link and choose Link a PC. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
+            <translation>Sul telefono, apri Impostazioni &gt; Computer e scegli Associa. Su Android, apri Wild OS Link e scegli Collega un PC. Tieni attivo il Bluetooth ed entrambi sulla stessa rete Wi-Fi, oppure collegali con un cavo.</translation>
         </message>
     </context>
     <context>
@@ -14608,10 +14827,6 @@
             <translation>Vedi qui notifiche, SMS e chiamate del telefono, condividi appunti e file e usalo come hotspot. Collega un altro PC con Wild OS per copiare su uno e incollare sull'altro e scambiare file. Funziona direttamente tra i due, senza account.</translation>
         </message>
         <message>
-            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
-            <translation>Dispositivi collegati è sperimentale. I telefoni richiedono Wild OS Mobile e i PC devono essere su una rete impostata come Casa.</translation>
-        </message>
-        <message>
             <source>Link a device</source>
             <translation>Collega un dispositivo</translation>
         </message>
@@ -14662,6 +14877,22 @@
         <message>
             <source>The two PCs forget each other, on both sides. You can link them again at any time.</source>
             <translation>I due PC si dimenticano a vicenda, su entrambi i lati. Puoi collegarli di nuovo in qualsiasi momento.</translation>
+        </message>
+        <message>
+            <source>Linked devices is experimental. Phones need Wild OS Mobile, or the Wild OS Link app on Android. PCs need to be on a network marked Home.</source>
+            <translation>Dispositivi collegati è una funzione sperimentale. Sui telefoni serve Wild OS Mobile oppure, su Android, l'app Wild OS Link. I PC devono essere su una rete impostata come Casa.</translation>
+        </message>
+        <message>
+            <source>Android</source>
+            <translation>Android</translation>
+        </message>
+        <message>
+            <source>See who is calling, answer or decline, and reply to texts. The call itself stays on the phone</source>
+            <translation>Vedi chi chiama, rispondi o rifiuta, e rispondi ai messaggi. La chiamata vera e propria resta sul telefono</translation>
+        </message>
+        <message>
+            <source>Copy here, paste on the phone. To send the phone's, tap Send clipboard there</source>
+            <translation>Copia qui, incolla sul telefono. Per inviare gli appunti del telefono, tocca lì Invia appunti</translation>
         </message>
     </context>
     <context>
@@ -26248,6 +26479,10 @@
         <message>
             <source>Border colour</source>
             <translation>Colore del bordo</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on wasn't there</source>
+            <translation>Impossibile avviare Windows perché l'unità su cui si trova non era collegata</translation>
         </message>
     </context>
     <context>

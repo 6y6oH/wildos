@@ -374,5 +374,9 @@
             <source>Hang up</source>
             <translation>Prekini poziv</translation>
         </message>
+        <message>
+            <source>On the call, on %1</source>
+            <translation>Poziv u tijeku, na uređaju %1</translation>
+        </message>
     </context>
 </TS>

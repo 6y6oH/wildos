@@ -146,6 +146,92 @@
         </message>
     </context>
     <context>
+        <name>MobileHotspot</name>
+        <message>
+            <source>This PC has no Wi-Fi card, so it can't make a hotspot.</source>
+            <translation>Walang Wi-Fi card ang PC na ito, kaya hindi ito makakagawa ng hotspot.</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can join networks but can't make a hotspot.</source>
+            <translation>Nakakasali sa mga network ang Wi-Fi card ng PC na ito pero hindi nakakagawa ng hotspot.</translation>
+        </message>
+        <message>
+            <source>Turn on Wi-Fi first. The hotspot uses it.</source>
+            <translation>I-on muna ang Wi-Fi. Ginagamit ito ng hotspot.</translation>
+        </message>
+        <message>
+            <source>This PC isn't connected to anything yet, so there is no internet to share.</source>
+            <translation>Hindi pa nakakonekta sa anuman ang PC na ito, kaya walang internet na maibabahagi.</translation>
+        </message>
+        <message>
+            <source>This Wi-Fi card can't share the Wi-Fi network it is connected to. Connect this PC with a network cable or a phone's USB cable, then turn the hotspot on.</source>
+            <translation>Hindi maibabahagi ng Wi-Fi card na ito ang Wi-Fi network na kinokonektahan nito. Ikonekta ang PC na ito gamit ang network cable o USB cable ng telepono, saka i-on ang hotspot.</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>Ino-on</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>Ino-off</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Naka-on</translation>
+        </message>
+        <message>
+            <source>On, no devices connected</source>
+            <translation>Naka-on, walang nakakonektang device</translation>
+        </message>
+        <message>
+            <source>On, 1 device connected</source>
+            <translation>Naka-on, 1 device ang nakakonekta</translation>
+        </message>
+        <message numerus="yes">
+            <source>On, %n devices connected</source>
+            <translation>
+                <numerusform>Naka-on, %n device ang nakakonekta</numerusform>
+                <numerusform>Naka-on, %n na device ang nakakonekta</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Off. It turned itself off because no devices were connected.</source>
+            <translation>Naka-off. Kusa itong nag-off dahil walang nakakonektang device.</translation>
+        </message>
+        <message>
+            <source>The hotspot didn't start. Try again, or choose another band.</source>
+            <translation>Hindi nagsimula ang hotspot. Subukan ulit, o pumili ng ibang band.</translation>
+        </message>
+        <message>
+            <source>Off. Wi-Fi was turned off, used for something else, or the PC went to sleep.</source>
+            <translation>Naka-off. In-off ang Wi-Fi, ginamit sa iba, o nag-sleep ang PC.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Naka-off</translation>
+        </message>
+        <message>
+            <source>Give the hotspot a name.</source>
+            <translation>Bigyan ng pangalan ang hotspot.</translation>
+        </message>
+        <message>
+            <source>That name is too long.</source>
+            <translation>Masyadong mahaba ang pangalang iyon.</translation>
+        </message>
+        <message>
+            <source>Use at least 8 characters.</source>
+            <translation>Gumamit ng kahit 8 character.</translation>
+        </message>
+        <message>
+            <source>Use 63 characters at most.</source>
+            <translation>Gumamit ng hanggang 63 character lang.</translation>
+        </message>
+        <message>
+            <source>Use letters without accents, digits and signs only.</source>
+            <translation>Gumamit lang ng mga letrang walang tuldik, numero at simbolo.</translation>
+        </message>
+    </context>
+    <context>
         <name>NetworkAddress</name>
         <message>
             <source>This network isn't giving your PC an address</source>
@@ -372,6 +458,17 @@
         <message>
             <source>Change</source>
             <translation>Baguhin</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestartCountdown</name>
+        <message>
+            <source>Restarting to finish updating</source>
+            <translation>Nagre-restart para tapusin ang pag-update</translation>
+        </message>
+        <message>
+            <source>Restarting to finish updating in %1</source>
+            <translation>Magre-restart para tapusin ang pag-update sa loob ng %1</translation>
         </message>
     </context>
     <context>

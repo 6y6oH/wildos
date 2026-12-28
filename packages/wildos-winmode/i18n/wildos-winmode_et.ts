@@ -191,6 +191,25 @@
             <source>Wild OS is in a virtual machine without it. Switch on nested virtualisation in the virtual machine's settings, then check again</source>
             <translation>Wild OS töötab virtuaalmasinas, milles seda pole. Lülitage virtuaalmasina sätetes sisse pesastatud virtualiseerimine ja kontrollige uuesti</translation>
         </message>
+        <message>
+            <source>About %1 needed. Windows goes on %2</source>
+            <translation>Vaja on umbes %1. Windowsi asukoht: %2</translation>
+        </message>
+        <message>
+            <source>About %1 needed. The system drive is too full, so Windows goes on %2</source>
+            <translation>Vaja on umbes %1. Süsteemidraiv on liiga täis, seega on Windowsi asukoht: %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveName</name>
+        <message>
+            <source>System drive</source>
+            <translation>Süsteemidraiv</translation>
+        </message>
+        <message>
+            <source>Home drive</source>
+            <translation>Kodudraiv</translation>
+        </message>
     </context>
     <context>
         <name>KeyField</name>
@@ -604,6 +623,22 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>Automaatne ei anna selles arvutis Windowsile midagi. Valige selle asemel „%1“.</translation>
         </message>
+        <message>
+            <source>Keep Windows on</source>
+            <translation>Windowsi asukoht</translation>
+        </message>
+        <message>
+            <source>The system drive has only %1 free. Windows needs about %2, and can't move later.</source>
+            <translation>Süsteemidraivil on ainult %1 vaba. Windows vajab umbes %2 ja seda ei saa hiljem teisaldada.</translation>
+        </message>
+        <message>
+            <source>Windows needs about %1, and can't move to another drive later.</source>
+            <translation>Windows vajab umbes %1 ja seda ei saa hiljem teisele draivile teisaldada.</translation>
+        </message>
+        <message>
+            <source>%1, %2 free</source>
+            <translation>%1, %2 vaba</translation>
+        </message>
     </context>
     <context>
         <name>PcCheck</name>
@@ -911,6 +946,10 @@
         <message>
             <source>%1 may still be able to go online. See Windows apps in Settings.</source>
             <translation>%1 võib endiselt võrku pääseda. Vaadake seadetes jaotist Windowsi rakendused.</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on isn't there. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>Windows ei saanud käivituda, sest draivi, millel see asub, pole. Kontrolli, et draiv on ühendatud, taaskäivita arvuti ja proovi siis uuesti.</translation>
         </message>
     </context>
     <context>
@@ -1745,6 +1784,30 @@
         <message>
             <source>The PC stopped without warning while Windows was being installed, more than once, so setup is waiting for you. Try again, or start over.</source>
             <translation>Arvuti seiskus Windowsi installimise ajal ootamatult rohkem kui üks kord, seega ootab häälestus sind. Proovi uuesti või alusta otsast.</translation>
+        </message>
+        <message>
+            <source>Windows is kept on another drive in this PC, and Wild OS can't find it. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>Windows asub selle arvuti teisel draivil ja Wild OS ei leia seda. Kontrolli, et draiv on ühendatud, taaskäivita arvuti ja proovi siis uuesti.</translation>
+        </message>
+        <message>
+            <source>That drive can't be used for Windows mode any more. Choose another one.</source>
+            <translation>Seda draivi ei saa enam Windowsi režiimi jaoks kasutada. Vali mõni muu.</translation>
+        </message>
+        <message>
+            <source>That drive has a folder called wildos-winmode that Windows mode didn't make. Rename the folder, or choose another drive.</source>
+            <translation>Sellel draivil on kaust nimega wildos-winmode, mida Windowsi režiim ei loonud. Nimeta kaust ümber või vali muu draiv.</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't make its folder on that drive. Choose another one.</source>
+            <translation>Windowsi režiim ei saanud sellele draivile oma kausta luua. Vali mõni muu.</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the drive it's kept on, which has %2.</source>
+            <translation>Windowsi režiim vajab draivil, millel see asub, %1 vaba ruumi. Praegu on vaba %2.</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the system drive too, which has %2.</source>
+            <translation>Windowsi režiim vajab ka süsteemidraivil %1 vaba ruumi. Praegu on vaba %2.</translation>
         </message>
     </context>
 </TS>

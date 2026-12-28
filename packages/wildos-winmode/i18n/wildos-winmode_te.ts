@@ -191,6 +191,25 @@
             <source>Wild OS is in a virtual machine without it. Switch on nested virtualisation in the virtual machine's settings, then check again</source>
             <translation>Wild OS ఇది లేని వర్చువల్ మెషీన్‌లో ఉంది. వర్చువల్ మెషీన్ సెట్టింగ్‌లలో నెస్టెడ్ వర్చువలైజేషన్‌ను ఆన్ చేసి, మళ్లీ తనిఖీ చేయండి</translation>
         </message>
+        <message>
+            <source>About %1 needed. Windows goes on %2</source>
+            <translation>సుమారు %1 అవసరం. Windows ఉండే చోటు: %2</translation>
+        </message>
+        <message>
+            <source>About %1 needed. The system drive is too full, so Windows goes on %2</source>
+            <translation>సుమారు %1 అవసరం. సిస్టమ్ డ్రైవ్ బాగా నిండిపోయింది, కాబట్టి Windows ఉండే చోటు: %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveName</name>
+        <message>
+            <source>System drive</source>
+            <translation>సిస్టమ్ డ్రైవ్</translation>
+        </message>
+        <message>
+            <source>Home drive</source>
+            <translation>హోమ్ డ్రైవ్</translation>
+        </message>
     </context>
     <context>
         <name>KeyField</name>
@@ -604,6 +623,22 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>ఆటోమేటిక్ ఈ PCలో Windowsకు ఏమీ ఇవ్వదు. బదులుగా "%1" ఎంచుకోండి.</translation>
         </message>
+        <message>
+            <source>Keep Windows on</source>
+            <translation>Windows ఉండాల్సిన చోటు</translation>
+        </message>
+        <message>
+            <source>The system drive has only %1 free. Windows needs about %2, and can't move later.</source>
+            <translation>సిస్టమ్ డ్రైవ్‌లో %1 మాత్రమే ఖాళీ ఉంది. Windowsకు సుమారు %2 అవసరం, తర్వాత దాన్ని తరలించలేరు.</translation>
+        </message>
+        <message>
+            <source>Windows needs about %1, and can't move to another drive later.</source>
+            <translation>Windowsకు సుమారు %1 అవసరం, తర్వాత దాన్ని మరొక డ్రైవ్‌కు తరలించలేరు.</translation>
+        </message>
+        <message>
+            <source>%1, %2 free</source>
+            <translation>%1, %2 ఖాళీ</translation>
+        </message>
     </context>
     <context>
         <name>PcCheck</name>
@@ -911,6 +946,10 @@
         <message>
             <source>%1 may still be able to go online. See Windows apps in Settings.</source>
             <translation>%1 ఇప్పటికీ ఆన్‌లైన్‌కు వెళ్లవచ్చు. సెట్టింగ్‌లలో Windows యాప్‌లను చూడండి.</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on isn't there. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>Windows ఉన్న డ్రైవ్ అక్కడ లేకపోవడంతో అది ప్రారంభం కాలేదు. డ్రైవ్ కనెక్ట్ అయి ఉందో లేదో చూసి, PCని పునఃప్రారంభించి, మళ్లీ ప్రయత్నించండి.</translation>
         </message>
     </context>
     <context>
@@ -1745,6 +1784,30 @@
         <message>
             <source>The PC stopped without warning while Windows was being installed, more than once, so setup is waiting for you. Try again, or start over.</source>
             <translation>Windows ఇన్‌స్టాల్ అవుతున్నప్పుడు PC ఒకటి కంటే ఎక్కువసార్లు హెచ్చరిక లేకుండా ఆగిపోయింది, కాబట్టి సెటప్ మీ కోసం వేచి ఉంది. మళ్లీ ప్రయత్నించండి, లేదా మొదటి నుండి ప్రారంభించండి.</translation>
+        </message>
+        <message>
+            <source>Windows is kept on another drive in this PC, and Wild OS can't find it. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>Windows ఈ PCలోని మరొక డ్రైవ్‌లో ఉంది, Wild OSకు అది కనబడటం లేదు. డ్రైవ్ కనెక్ట్ అయి ఉందో లేదో చూసి, PCని పునఃప్రారంభించి, మళ్లీ ప్రయత్నించండి.</translation>
+        </message>
+        <message>
+            <source>That drive can't be used for Windows mode any more. Choose another one.</source>
+            <translation>ఆ డ్రైవ్‌ను ఇకపై Windows మోడ్ కోసం ఉపయోగించలేరు. మరొకదాన్ని ఎంచుకోండి.</translation>
+        </message>
+        <message>
+            <source>That drive has a folder called wildos-winmode that Windows mode didn't make. Rename the folder, or choose another drive.</source>
+            <translation>ఆ డ్రైవ్‌లో Windows మోడ్ సృష్టించని wildos-winmode అనే ఫోల్డర్ ఉంది. ఫోల్డర్ పేరు మార్చండి, లేదా మరొక డ్రైవ్‌ను ఎంచుకోండి.</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't make its folder on that drive. Choose another one.</source>
+            <translation>Windows మోడ్ ఆ డ్రైవ్‌లో తన ఫోల్డర్‌ను సృష్టించలేకపోయింది. మరొకదాన్ని ఎంచుకోండి.</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the drive it's kept on, which has %2.</source>
+            <translation>Windows మోడ్ ఉన్న డ్రైవ్‌లో %1 ఖాళీ అవసరం, కానీ %2 ఉంది.</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the system drive too, which has %2.</source>
+            <translation>Windows మోడ్‌కు సిస్టమ్ డ్రైవ్‌లో కూడా %1 ఖాళీ అవసరం, కానీ %2 ఉంది.</translation>
         </message>
     </context>
 </TS>

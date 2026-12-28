@@ -1293,6 +1293,14 @@
             <source>Dark mode</source>
             <translation>Mørk modus</translation>
         </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Mobil Wi-Fi-sone</translation>
+        </message>
+        <message>
+            <source>Hotspot settings</source>
+            <translation>Innstillinger for Wi-Fi-sone</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>

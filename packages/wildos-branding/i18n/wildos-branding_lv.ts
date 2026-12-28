@@ -1293,6 +1293,14 @@
             <source>Dark mode</source>
             <translation>Tumšais režīms</translation>
         </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Mobilais tīklājs</translation>
+        </message>
+        <message>
+            <source>Hotspot settings</source>
+            <translation>Tīklāja iestatījumi</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>

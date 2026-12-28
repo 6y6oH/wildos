@@ -10611,6 +10611,14 @@
             <source>Type Telugu in English letters as it sounds</source>
             <translation>พิมพ์ภาษาเตลูกูด้วยตัวอักษรอังกฤษตามเสียง</translation>
         </message>
+        <message>
+            <source>Bangla (Jatiya 2018)</source>
+            <translation>บังกลา (Jatiya 2018)</translation>
+        </message>
+        <message>
+            <source>The national keyboard, BDS 1738:2018. Press G before a vowel sign for the full vowel: G then F for আ</source>
+            <translation>แป้นพิมพ์มาตรฐานแห่งชาติของบังกลาเทศ BDS 1738:2018 กด G ก่อนเครื่องหมายสระเพื่อพิมพ์สระเต็มรูป: กด G แล้วกด F จะได้ আ</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardAdvancedPage</name>
@@ -11289,6 +11297,14 @@
             <source>Battery</source>
             <translation>แบตเตอรี่</translation>
         </message>
+        <message>
+            <source>Restart countdown</source>
+            <translation>นับถอยหลังก่อนเริ่มระบบใหม่</translation>
+        </message>
+        <message>
+            <source>Before an update restarts this PC, also over the screen saver</source>
+            <translation>แสดงก่อนที่การอัปเดตจะเริ่มระบบพีซีเครื่องนี้ใหม่ รวมถึงบนโปรแกรมรักษาหน้าจอ</translation>
+        </message>
     </context>
     <context>
         <name>LockScreenPage</name>
@@ -11642,6 +11658,169 @@
         <message>
             <source>Cancel</source>
             <translation>ยกเลิก</translation>
+        </message>
+    </context>
+    <context>
+        <name>MobileHotspotPage</name>
+        <message>
+            <source>2.4 GHz</source>
+            <translation>2.4 GHz</translation>
+        </message>
+        <message>
+            <source>5 GHz</source>
+            <translation>5 GHz</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Try again.</source>
+            <translation>ไม่มีการเปลี่ยนแปลงใดๆ ลองอีกครั้ง</translation>
+        </message>
+        <message>
+            <source>That didn't work</source>
+            <translation>ไม่สำเร็จ</translation>
+        </message>
+        <message>
+            <source>The hotspot can't be turned on yet</source>
+            <translation>ยังเปิดฮอตสปอตไม่ได้</translation>
+        </message>
+        <message>
+            <source>This PC can't make a hotspot</source>
+            <translation>พีซีเครื่องนี้สร้างฮอตสปอตไม่ได้</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>ฮอตสปอตเคลื่อนที่</translation>
+        </message>
+        <message>
+            <source>%1. Sharing %2.</source>
+            <translation>%1 กำลังแชร์ %2</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi with phones, tablets and other PCs.</source>
+            <translation>แชร์อินเทอร์เน็ตของพีซีเครื่องนี้ผ่าน Wi-Fi ให้โทรศัพท์ แท็บเล็ต และพีซีเครื่องอื่น</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>เปิด</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>ปิด</translation>
+        </message>
+        <message>
+            <source>Joining the hotspot</source>
+            <translation>การเข้าร่วมฮอตสปอต</translation>
+        </message>
+        <message>
+            <source>Network name</source>
+            <translation>ชื่อเครือข่าย</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>รหัสผ่าน</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>ซ่อน</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>แสดง</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>เปลี่ยน</translation>
+        </message>
+        <message>
+            <source>QR code to join the hotspot</source>
+            <translation>คิวอาร์โค้ด (QR) สำหรับเข้าร่วมฮอตสปอต</translation>
+        </message>
+        <message>
+            <source>Point a phone's camera here to join</source>
+            <translation>ส่องกล้องโทรศัพท์มาที่นี่เพื่อเข้าร่วม</translation>
+        </message>
+        <message>
+            <source>Options</source>
+            <translation>ตัวเลือก</translation>
+        </message>
+        <message>
+            <source>Band</source>
+            <translation>ย่านความถี่</translation>
+        </message>
+        <message>
+            <source>The hotspot has to use the same band as the Wi-Fi network this PC is on.</source>
+            <translation>ฮอตสปอตต้องใช้ย่านความถี่เดียวกับเครือข่าย Wi-Fi ที่พีซีเครื่องนี้เชื่อมต่ออยู่</translation>
+        </message>
+        <message>
+            <source>5 GHz is faster nearby. 2.4 GHz reaches further and works with every device.</source>
+            <translation>5 GHz เร็วกว่าเมื่ออยู่ใกล้ ส่วน 2.4 GHz ไปได้ไกลกว่าและใช้ได้กับทุกอุปกรณ์</translation>
+        </message>
+        <message>
+            <source>Any available</source>
+            <translation>ย่านใดก็ได้ที่ใช้ได้</translation>
+        </message>
+        <message>
+            <source>Turn off when no devices are connected</source>
+            <translation>ปิดเมื่อไม่มีอุปกรณ์เชื่อมต่อ</translation>
+        </message>
+        <message>
+            <source>Saves power. The hotspot never turns on by itself.</source>
+            <translation>ช่วยประหยัดพลังงาน ฮอตสปอตจะไม่เปิดเองเด็ดขาด</translation>
+        </message>
+        <message>
+            <source>After 5 minutes</source>
+            <translation>หลังจาก 5 นาที</translation>
+        </message>
+        <message>
+            <source>After 15 minutes</source>
+            <translation>หลังจาก 15 นาที</translation>
+        </message>
+        <message>
+            <source>After 1 hour</source>
+            <translation>หลังจาก 1 ชั่วโมง</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>ไม่เลย</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall keeps them out of this PC's shared files and everything else on it.</source>
+            <translation>อุปกรณ์ที่เข้าร่วมจะใช้อินเทอร์เน็ตของพีซีเครื่องนี้ รวมถึง VPN เมื่อเปิดอยู่ ไฟร์วอลล์จะกันไม่ให้อุปกรณ์เหล่านั้นเข้าถึงไฟล์ที่แชร์และทุกอย่างในพีซีเครื่องนี้</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall is off, so they can also reach anything this PC shares.</source>
+            <translation>อุปกรณ์ที่เข้าร่วมจะใช้อินเทอร์เน็ตของพีซีเครื่องนี้ รวมถึง VPN เมื่อเปิดอยู่ ไฟร์วอลล์ปิดอยู่ อุปกรณ์เหล่านั้นจึงเข้าถึงทุกอย่างที่พีซีเครื่องนี้แชร์ได้ด้วย</translation>
+        </message>
+        <message>
+            <source>Disconnect from %1?</source>
+            <translation>ยกเลิกการเชื่อมต่อจาก %1 หรือไม่</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can't stay on a network while it makes a hotspot. The PC leaves %1 while the hotspot is on and keeps using %2 for its internet. It joins %1 again when you turn the hotspot off.</source>
+            <translation>การ์ด Wi-Fi ของพีซีเครื่องนี้เชื่อมต่อเครือข่ายไปพร้อมกับสร้างฮอตสปอตไม่ได้ พีซีจะออกจาก %1 ขณะที่ฮอตสปอตเปิดอยู่ และใช้ %2 สำหรับอินเทอร์เน็ตต่อไป เมื่อคุณปิดฮอตสปอต พีซีจะเข้าร่วม %1 อีกครั้ง</translation>
+        </message>
+        <message>
+            <source>Turn on hotspot</source>
+            <translation>เปิดฮอตสปอต</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ยกเลิก</translation>
+        </message>
+        <message>
+            <source>Hotspot name and password</source>
+            <translation>ชื่อและรหัสผ่านของฮอตสปอต</translation>
+        </message>
+        <message>
+            <source>Devices that are connected now have to join again with the new details.</source>
+            <translation>อุปกรณ์ที่เชื่อมต่ออยู่ตอนนี้ต้องเข้าร่วมใหม่ด้วยชื่อและรหัสผ่านใหม่</translation>
+        </message>
+        <message>
+            <source>Anyone with the password can use this PC's internet.</source>
+            <translation>ทุกคนที่มีรหัสผ่านใช้อินเทอร์เน็ตของพีซีเครื่องนี้ได้</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>บันทึก</translation>
         </message>
     </context>
     <context>
@@ -12506,6 +12685,14 @@
             <source>Needs the password to be remembered</source>
             <translation>ต้องจำรหัสผ่านไว้</translation>
         </message>
+        <message>
+            <source>Notice sign-in pages</source>
+            <translation>ตรวจหาหน้าลงชื่อเข้าใช้</translation>
+        </message>
+        <message>
+            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
+            <translation>สำหรับ Wi-Fi ของโรงแรมและคาเฟ่ จะสอบถาม wildos.io ทุกครั้งที่คุณเข้าร่วมเครือข่าย Wi-Fi และไม่ส่งข้อมูลใดๆ เกี่ยวกับคุณ</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12612,6 +12799,22 @@
         <message>
             <source>Use this one first</source>
             <translation>ใช้อันนี้ก่อน</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>เครือข่ายนี้ต้องให้คุณลงชื่อเข้าใช้</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>เปิดหน้าลงชื่อเข้าใช้</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>ฮอตสปอตเคลื่อนที่</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>แชร์อินเทอร์เน็ตของพีซีเครื่องนี้ผ่าน Wi-Fi</translation>
         </message>
     </context>
     <context>
@@ -12760,6 +12963,10 @@
             <source>The VPN was not changed</source>
             <translation>ไม่ได้เปลี่ยน VPN</translation>
         </message>
+        <message>
+            <source>The sign-in page choice was not changed</source>
+            <translation>ตัวเลือกหน้าลงชื่อเข้าใช้ไม่ได้ถูกเปลี่ยน</translation>
+        </message>
     </context>
     <context>
         <name>NetworkSummary</name>
@@ -12794,6 +13001,10 @@
         <message>
             <source>Wired connection</source>
             <translation>การเชื่อมต่อแบบใช้สาย</translation>
+        </message>
+        <message>
+            <source>Sign-in needed</source>
+            <translation>ต้องลงชื่อเข้าใช้</translation>
         </message>
     </context>
     <context>
@@ -14051,6 +14262,14 @@
             <source>Find out why the internet, sound or updates don't work</source>
             <translation>ค้นหาว่าทำไมอินเทอร์เน็ต เสียง หรือการอัปเดตจึงใช้งานไม่ได้</translation>
         </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>ฮอตสปอตเคลื่อนที่</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>แชร์อินเทอร์เน็ตของพีซีเครื่องนี้ผ่าน Wi-Fi</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -14089,10 +14308,6 @@
         <message>
             <source>Connected</source>
             <translation>เชื่อมต่อแล้ว</translation>
-        </message>
-        <message>
-            <source>On your phone, open Settings &gt; Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
-            <translation>บนโทรศัพท์ของคุณ เปิดการตั้งค่า &gt; คอมพิวเตอร์ แล้วเลือกจับคู่ เปิด Bluetooth ไว้และให้ทั้งสองเครื่องอยู่ใน Wi-Fi เดียวกัน หรือเชื่อมต่อด้วยสาย</translation>
         </message>
         <message>
             <source>Link with %1?</source>
@@ -14145,6 +14360,10 @@
         <message>
             <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>เครือข่ายนั้นตั้งเป็นบ้านบนเครื่องนั้นด้วย ในการตั้งค่า &gt; ความเป็นส่วนตัวและความปลอดภัย &gt; ไฟร์วอลล์</translation>
+        </message>
+        <message>
+            <source>On your phone, open Settings &gt; Computer and choose Pair. On Android, open Wild OS Link and choose Link a PC. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
+            <translation>บนโทรศัพท์ เปิดการตั้งค่า &gt; คอมพิวเตอร์ แล้วเลือกจับคู่ บน Android เปิด Wild OS Link แล้วเลือกเชื่อมโยงพีซี เปิด Bluetooth ไว้และให้ทั้งสองเครื่องอยู่ใน Wi-Fi เดียวกัน หรือเชื่อมต่อกันด้วยสาย</translation>
         </message>
     </context>
     <context>
@@ -14600,10 +14819,6 @@
             <translation>ดูการแจ้งเตือน ข้อความ และการโทรของโทรศัพท์ได้ที่นี่ แชร์คลิปบอร์ดและไฟล์ และใช้เป็นฮอตสปอต เชื่อมโยงพีซี Wild OS อีกเครื่องเพื่อคัดลอกบนเครื่องหนึ่งแล้ววางบนอีกเครื่อง และส่งไฟล์ระหว่างกัน ทำงานตรงระหว่างสองเครื่องโดยไม่ต้องใช้บัญชี</translation>
         </message>
         <message>
-            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
-            <translation>อุปกรณ์ที่เชื่อมโยงยังอยู่ในขั้นทดลอง โทรศัพท์ต้องใช้ Wild OS Mobile และพีซีต้องอยู่ในเครือข่ายที่ตั้งเป็นบ้าน</translation>
-        </message>
-        <message>
             <source>Link a device</source>
             <translation>เชื่อมโยงอุปกรณ์</translation>
         </message>
@@ -14654,6 +14869,22 @@
         <message>
             <source>The two PCs forget each other, on both sides. You can link them again at any time.</source>
             <translation>พีซีทั้งสองเครื่องจะลืมกันและกันทั้งสองฝั่ง คุณเชื่อมโยงใหม่ได้ทุกเมื่อ</translation>
+        </message>
+        <message>
+            <source>Linked devices is experimental. Phones need Wild OS Mobile, or the Wild OS Link app on Android. PCs need to be on a network marked Home.</source>
+            <translation>อุปกรณ์ที่เชื่อมโยงเป็นฟีเจอร์ทดลอง โทรศัพท์ต้องใช้ Wild OS Mobile หรือแอป Wild OS Link บน Android ส่วนพีซีต้องอยู่ในเครือข่ายที่ตั้งเป็นบ้าน</translation>
+        </message>
+        <message>
+            <source>Android</source>
+            <translation>Android</translation>
+        </message>
+        <message>
+            <source>See who is calling, answer or decline, and reply to texts. The call itself stays on the phone</source>
+            <translation>ดูว่าใครโทรมา รับสายหรือปฏิเสธ และตอบกลับข้อความ การคุยสายยังอยู่บนโทรศัพท์</translation>
+        </message>
+        <message>
+            <source>Copy here, paste on the phone. To send the phone's, tap Send clipboard there</source>
+            <translation>คัดลอกที่นี่ แล้ววางบนโทรศัพท์ หากต้องการส่งคลิปบอร์ดของโทรศัพท์ ให้แตะส่งคลิปบอร์ดบนโทรศัพท์</translation>
         </message>
     </context>
     <context>
@@ -26230,6 +26461,10 @@
         <message>
             <source>Border colour</source>
             <translation>สีเส้นขอบ</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on wasn't there</source>
+            <translation>Windows เริ่มทำงานไม่ได้เพราะไม่พบไดรฟ์ที่เก็บ Windows ไว้</translation>
         </message>
     </context>
     <context>

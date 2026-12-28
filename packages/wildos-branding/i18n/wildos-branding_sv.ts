@@ -1293,6 +1293,14 @@
             <source>Dark mode</source>
             <translation>Mörkt läge</translation>
         </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Mobil surfzon</translation>
+        </message>
+        <message>
+            <source>Hotspot settings</source>
+            <translation>Inställningar för surfzon</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>

@@ -146,6 +146,92 @@
         </message>
     </context>
     <context>
+        <name>MobileHotspot</name>
+        <message>
+            <source>This PC has no Wi-Fi card, so it can't make a hotspot.</source>
+            <translation>Aquest PC no té targeta Wi-Fi, així que no pot crear un punt d'accés.</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can join networks but can't make a hotspot.</source>
+            <translation>La targeta Wi-Fi d'aquest PC es pot connectar a xarxes, però no pot crear un punt d'accés.</translation>
+        </message>
+        <message>
+            <source>Turn on Wi-Fi first. The hotspot uses it.</source>
+            <translation>Primer activa el Wi-Fi. El punt d'accés el necessita.</translation>
+        </message>
+        <message>
+            <source>This PC isn't connected to anything yet, so there is no internet to share.</source>
+            <translation>Aquest PC encara no està connectat enlloc, així que no hi ha cap connexió a Internet per compartir.</translation>
+        </message>
+        <message>
+            <source>This Wi-Fi card can't share the Wi-Fi network it is connected to. Connect this PC with a network cable or a phone's USB cable, then turn the hotspot on.</source>
+            <translation>Aquesta targeta Wi-Fi no pot compartir la xarxa Wi-Fi a la qual està connectada. Connecta aquest PC amb un cable de xarxa o amb el cable USB d'un telèfon i després activa el punt d'accés.</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>S'està activant</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>S'està desactivant</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Activat</translation>
+        </message>
+        <message>
+            <source>On, no devices connected</source>
+            <translation>Activat, cap dispositiu connectat</translation>
+        </message>
+        <message>
+            <source>On, 1 device connected</source>
+            <translation>Activat, 1 dispositiu connectat</translation>
+        </message>
+        <message numerus="yes">
+            <source>On, %n devices connected</source>
+            <translation>
+                <numerusform>Activat, %n dispositiu connectat</numerusform>
+                <numerusform>Activat, %n dispositius connectats</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Off. It turned itself off because no devices were connected.</source>
+            <translation>Desactivat. S'ha desactivat sol perquè no hi havia cap dispositiu connectat.</translation>
+        </message>
+        <message>
+            <source>The hotspot didn't start. Try again, or choose another band.</source>
+            <translation>El punt d'accés no s'ha iniciat. Torna-ho a provar o tria una altra banda.</translation>
+        </message>
+        <message>
+            <source>Off. Wi-Fi was turned off, used for something else, or the PC went to sleep.</source>
+            <translation>Desactivat. El Wi-Fi s'ha desactivat o s'ha fet servir per a una altra cosa, o el PC ha entrat en suspensió.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Desactivat</translation>
+        </message>
+        <message>
+            <source>Give the hotspot a name.</source>
+            <translation>Posa un nom al punt d'accés.</translation>
+        </message>
+        <message>
+            <source>That name is too long.</source>
+            <translation>Aquest nom és massa llarg.</translation>
+        </message>
+        <message>
+            <source>Use at least 8 characters.</source>
+            <translation>Fes servir almenys 8 caràcters.</translation>
+        </message>
+        <message>
+            <source>Use 63 characters at most.</source>
+            <translation>Fes servir 63 caràcters com a màxim.</translation>
+        </message>
+        <message>
+            <source>Use letters without accents, digits and signs only.</source>
+            <translation>Fes servir només lletres sense accents, xifres i símbols.</translation>
+        </message>
+    </context>
+    <context>
         <name>NetworkAddress</name>
         <message>
             <source>This network isn't giving your PC an address</source>
@@ -372,6 +458,17 @@
         <message>
             <source>Change</source>
             <translation>Canvia</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestartCountdown</name>
+        <message>
+            <source>Restarting to finish updating</source>
+            <translation>S'està reiniciant per acabar d'actualitzar</translation>
+        </message>
+        <message>
+            <source>Restarting to finish updating in %1</source>
+            <translation>Es reiniciarà d'aquí a %1 per acabar d'actualitzar</translation>
         </message>
     </context>
     <context>

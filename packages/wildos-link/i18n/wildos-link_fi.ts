@@ -374,5 +374,9 @@
             <source>Hang up</source>
             <translation>Lopeta puhelu</translation>
         </message>
+        <message>
+            <source>On the call, on %1</source>
+            <translation>Puhelu käynnissä, laite: %1</translation>
+        </message>
     </context>
 </TS>

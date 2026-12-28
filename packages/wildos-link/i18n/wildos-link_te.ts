@@ -374,5 +374,9 @@
             <source>Hang up</source>
             <translation>కాల్ ముగించు</translation>
         </message>
+        <message>
+            <source>On the call, on %1</source>
+            <translation>కాల్‌లో ఉన్నారు, %1లో</translation>
+        </message>
     </context>
 </TS>

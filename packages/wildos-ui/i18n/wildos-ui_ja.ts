@@ -146,6 +146,91 @@
         </message>
     </context>
     <context>
+        <name>MobileHotspot</name>
+        <message>
+            <source>This PC has no Wi-Fi card, so it can't make a hotspot.</source>
+            <translation>この PC には Wi-Fi カードがないため、ホットスポットを作成できません。</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can join networks but can't make a hotspot.</source>
+            <translation>この PC の Wi-Fi カードはネットワークに接続できますが、ホットスポットは作成できません。</translation>
+        </message>
+        <message>
+            <source>Turn on Wi-Fi first. The hotspot uses it.</source>
+            <translation>先に Wi-Fi をオンにしてください。ホットスポットは Wi-Fi を使います。</translation>
+        </message>
+        <message>
+            <source>This PC isn't connected to anything yet, so there is no internet to share.</source>
+            <translation>この PC はまだどこにも接続されていないため、共有できるインターネット接続がありません。</translation>
+        </message>
+        <message>
+            <source>This Wi-Fi card can't share the Wi-Fi network it is connected to. Connect this PC with a network cable or a phone's USB cable, then turn the hotspot on.</source>
+            <translation>この Wi-Fi カードでは、接続中の Wi-Fi ネットワークを共有できません。この PC をネットワーク ケーブルかスマートフォンの USB ケーブルで接続してから、ホットスポットをオンにしてください。</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>オンにしています</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>オフにしています</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>オン</translation>
+        </message>
+        <message>
+            <source>On, no devices connected</source>
+            <translation>オン、接続中のデバイスなし</translation>
+        </message>
+        <message>
+            <source>On, 1 device connected</source>
+            <translation>オン、1 台のデバイスが接続中</translation>
+        </message>
+        <message numerus="yes">
+            <source>On, %n devices connected</source>
+            <translation>
+                <numerusform>オン、%n 台のデバイスが接続中</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Off. It turned itself off because no devices were connected.</source>
+            <translation>オフ。接続中のデバイスがなかったため、自動的にオフになりました。</translation>
+        </message>
+        <message>
+            <source>The hotspot didn't start. Try again, or choose another band.</source>
+            <translation>ホットスポットを開始できませんでした。もう一度試すか、別の周波数帯を選んでください。</translation>
+        </message>
+        <message>
+            <source>Off. Wi-Fi was turned off, used for something else, or the PC went to sleep.</source>
+            <translation>オフ。Wi-Fi がオフになったか、ほかの用途に使われたか、PC がスリープ状態になりました。</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>オフ</translation>
+        </message>
+        <message>
+            <source>Give the hotspot a name.</source>
+            <translation>ホットスポットの名前を入力してください。</translation>
+        </message>
+        <message>
+            <source>That name is too long.</source>
+            <translation>名前が長すぎます。</translation>
+        </message>
+        <message>
+            <source>Use at least 8 characters.</source>
+            <translation>8 文字以上にしてください。</translation>
+        </message>
+        <message>
+            <source>Use 63 characters at most.</source>
+            <translation>63 文字以内にしてください。</translation>
+        </message>
+        <message>
+            <source>Use letters without accents, digits and signs only.</source>
+            <translation>半角の英字、数字、記号だけを使ってください。</translation>
+        </message>
+    </context>
+    <context>
         <name>NetworkAddress</name>
         <message>
             <source>This network isn't giving your PC an address</source>
@@ -370,6 +455,17 @@
         <message>
             <source>Change</source>
             <translation>変更</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestartCountdown</name>
+        <message>
+            <source>Restarting to finish updating</source>
+            <translation>再起動して更新を完了します</translation>
+        </message>
+        <message>
+            <source>Restarting to finish updating in %1</source>
+            <translation>あと %1 で再起動して更新を完了します</translation>
         </message>
     </context>
     <context>

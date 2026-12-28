@@ -1126,6 +1126,10 @@
             <source>Finish an install that was cut off?</source>
             <translation>Tapusin ang naputol na pag-install?</translation>
         </message>
+        <message>
+            <source>Change whether Wild OS looks for a sign-in page when it joins Wi-Fi?</source>
+            <translation>Baguhin kung maghahanap ang Wild OS ng sign-in page kapag sumasali sa Wi-Fi?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>
@@ -1432,6 +1436,25 @@
         <message>
             <source>Security options</source>
             <translation>Mga opsyon sa seguridad</translation>
+        </message>
+    </context>
+    <context>
+        <name>SignInNotice</name>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Buksan ang sign-in page</translation>
+        </message>
+        <message>
+            <source>The internet won't work until you sign in on its page.</source>
+            <translation>Hindi gagana ang internet hangga't hindi ka nagsa-sign in sa page nito.</translation>
+        </message>
+        <message>
+            <source>The internet won't work on “%1” until you sign in on its page.</source>
+            <translation>Hindi gagana ang internet sa “%1” hangga't hindi ka nagsa-sign in sa page nito.</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in</source>
+            <translation>Kailangan mong mag-sign in sa network na ito</translation>
         </message>
     </context>
     <context>

@@ -1293,6 +1293,14 @@
             <source>Dark mode</source>
             <translation>الوضع الداكن</translation>
         </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>نقطة اتصال محمولة</translation>
+        </message>
+        <message>
+            <source>Hotspot settings</source>
+            <translation>إعدادات نقطة الاتصال</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>

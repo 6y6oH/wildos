@@ -191,6 +191,25 @@
             <source>Wild OS is in a virtual machine without it. Switch on nested virtualisation in the virtual machine's settings, then check again</source>
             <translation>Wild OS berada dalam mesin maya yang tidak memilikinya. Hidupkan pemayaan bersarang dalam tetapan mesin maya, kemudian semak semula</translation>
         </message>
+        <message>
+            <source>About %1 needed. Windows goes on %2</source>
+            <translation>Kira-kira %1 diperlukan. Windows akan disimpan pada %2</translation>
+        </message>
+        <message>
+            <source>About %1 needed. The system drive is too full, so Windows goes on %2</source>
+            <translation>Kira-kira %1 diperlukan. Pemacu sistem terlalu penuh, jadi Windows akan disimpan pada %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveName</name>
+        <message>
+            <source>System drive</source>
+            <translation>Pemacu sistem</translation>
+        </message>
+        <message>
+            <source>Home drive</source>
+            <translation>Pemacu folder peribadi</translation>
+        </message>
     </context>
     <context>
         <name>KeyField</name>
@@ -604,6 +623,22 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>Automatik tidak memberi Windows apa-apa pada PC ini. Pilih "%1" sebaliknya.</translation>
         </message>
+        <message>
+            <source>Keep Windows on</source>
+            <translation>Simpan Windows pada</translation>
+        </message>
+        <message>
+            <source>The system drive has only %1 free. Windows needs about %2, and can't move later.</source>
+            <translation>Pemacu sistem hanya mempunyai %1 kosong. Windows memerlukan kira-kira %2 dan tidak boleh dipindahkan kemudian.</translation>
+        </message>
+        <message>
+            <source>Windows needs about %1, and can't move to another drive later.</source>
+            <translation>Windows memerlukan kira-kira %1 dan tidak boleh dipindahkan ke pemacu lain kemudian.</translation>
+        </message>
+        <message>
+            <source>%1, %2 free</source>
+            <translation>%1, %2 kosong</translation>
+        </message>
     </context>
     <context>
         <name>PcCheck</name>
@@ -911,6 +946,10 @@
         <message>
             <source>%1 may still be able to go online. See Windows apps in Settings.</source>
             <translation>%1 mungkin masih boleh masuk ke Internet. Lihat Apl Windows dalam Tetapan.</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on isn't there. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>Windows tidak dapat dimulakan kerana pemacu tempat ia disimpan tiada. Pastikan pemacu disambungkan dan mulakan semula PC, kemudian cuba lagi.</translation>
         </message>
     </context>
     <context>
@@ -1745,6 +1784,30 @@
         <message>
             <source>The PC stopped without warning while Windows was being installed, more than once, so setup is waiting for you. Try again, or start over.</source>
             <translation>PC terhenti tanpa amaran lebih daripada sekali semasa Windows sedang dipasang, jadi persediaan sedang menunggu anda. Cuba lagi, atau mulakan semula.</translation>
+        </message>
+        <message>
+            <source>Windows is kept on another drive in this PC, and Wild OS can't find it. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>Windows disimpan pada pemacu lain dalam PC ini, dan Wild OS tidak menemuinya. Pastikan pemacu disambungkan dan mulakan semula PC, kemudian cuba lagi.</translation>
+        </message>
+        <message>
+            <source>That drive can't be used for Windows mode any more. Choose another one.</source>
+            <translation>Pemacu itu tidak boleh digunakan lagi untuk Mod Windows. Pilih pemacu lain.</translation>
+        </message>
+        <message>
+            <source>That drive has a folder called wildos-winmode that Windows mode didn't make. Rename the folder, or choose another drive.</source>
+            <translation>Pemacu itu mempunyai folder bernama wildos-winmode yang tidak dibuat oleh Mod Windows. Namakan semula folder itu, atau pilih pemacu lain.</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't make its folder on that drive. Choose another one.</source>
+            <translation>Mod Windows tidak dapat membuat foldernya pada pemacu itu. Pilih pemacu lain.</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the drive it's kept on, which has %2.</source>
+            <translation>Mod Windows memerlukan %1 kosong pada pemacu tempat ia disimpan, yang kini mempunyai %2.</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the system drive too, which has %2.</source>
+            <translation>Mod Windows juga memerlukan %1 kosong pada pemacu sistem, yang kini mempunyai %2.</translation>
         </message>
     </context>
 </TS>

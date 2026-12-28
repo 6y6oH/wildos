@@ -1127,6 +1127,10 @@
             <source>Finish an install that was cut off?</source>
             <translation>Довршити прекинуту инсталацију?</translation>
         </message>
+        <message>
+            <source>Change whether Wild OS looks for a sign-in page when it joins Wi-Fi?</source>
+            <translation>Променити да ли Wild OS тражи страницу за пријаву када се повеже на Wi-Fi?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>
@@ -1433,6 +1437,25 @@
         <message>
             <source>Security options</source>
             <translation>Безбедносне опције</translation>
+        </message>
+    </context>
+    <context>
+        <name>SignInNotice</name>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Отвори страницу за пријаву</translation>
+        </message>
+        <message>
+            <source>The internet won't work until you sign in on its page.</source>
+            <translation>Интернет неће радити док се не пријавите на страници ове мреже.</translation>
+        </message>
+        <message>
+            <source>The internet won't work on “%1” until you sign in on its page.</source>
+            <translation>Интернет на мрежи „%1“ неће радити док се не пријавите на њеној страници.</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in</source>
+            <translation>Ова мрежа тражи да се пријавите</translation>
         </message>
     </context>
     <context>

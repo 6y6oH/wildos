@@ -1303,6 +1303,38 @@
             <source>Right-click a game to play, hide or uninstall it</source>
             <translation>Κάντε δεξί κλικ σε ένα παιχνίδι για να το παίξετε, να το αποκρύψετε ή να καταργήσετε την εγκατάστασή του</translation>
         </message>
+        <message>
+            <source>A browser you can set up your way</source>
+            <translation>Ένα πρόγραμμα περιήγησης στα μέτρα σας</translation>
+        </message>
+        <message>
+            <source>Vivaldi is a web browser built on the same engine as Chrome, with tabs that stack and tile, a built-in mail client and calendar, and almost everything in it can be moved or turned off. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Το Vivaldi είναι ένα πρόγραμμα περιήγησης που βασίζεται στην ίδια μηχανή με το Chrome, με καρτέλες που ομαδοποιούνται και μπαίνουν η μία δίπλα στην άλλη, ενσωματωμένο email και ημερολόγιο, και σχεδόν τα πάντα μπορούν να μετακινηθούν ή να απενεργοποιηθούν. Μπορεί να εισαγάγει τους σελιδοδείκτες και τους κωδικούς πρόσβασής σας από το Edge ή το Chrome.</translation>
+        </message>
+        <message>
+            <source>A browser with a built-in VPN</source>
+            <translation>Ένα πρόγραμμα περιήγησης με ενσωματωμένο VPN</translation>
+        </message>
+        <message>
+            <source>Opera is a web browser built on the same engine as Chrome, with a free browser VPN, an ad blocker and messengers in its sidebar. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Το Opera είναι ένα πρόγραμμα περιήγησης που βασίζεται στην ίδια μηχανή με το Chrome, με δωρεάν VPN για την περιήγηση, αποκλεισμό διαφημίσεων και εφαρμογές μηνυμάτων στην πλαϊνή γραμμή. Μπορεί να εισαγάγει τους σελιδοδείκτες και τους κωδικούς πρόσβασής σας από το Edge ή το Chrome.</translation>
+        </message>
+        <message>
+            <source>Google's web browser</source>
+            <translation>Το πρόγραμμα περιήγησης της Google</translation>
+        </message>
+        <message>
+            <source>Google Chrome is Google's web browser. Sign in with your Google account and your bookmarks, passwords and extensions come with you.</source>
+            <translation>Το Google Chrome είναι το πρόγραμμα περιήγησης της Google. Συνδεθείτε με τον λογαριασμό σας Google και οι σελιδοδείκτες, οι κωδικοί πρόσβασης και οι επεκτάσεις σας έρχονται μαζί σας.</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>Κάμερα</translation>
+        </message>
+        <message>
+            <source>Photos and videos.</source>
+            <translation>Φωτογραφίες και βίντεο.</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

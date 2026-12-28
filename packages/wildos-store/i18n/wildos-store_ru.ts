@@ -1303,6 +1303,38 @@
             <source>Right-click a game to play, hide or uninstall it</source>
             <translation>Щёлкните игру правой кнопкой мыши, чтобы запустить, скрыть или удалить её</translation>
         </message>
+        <message>
+            <source>A browser you can set up your way</source>
+            <translation>Браузер, который можно настроить под себя</translation>
+        </message>
+        <message>
+            <source>Vivaldi is a web browser built on the same engine as Chrome, with tabs that stack and tile, a built-in mail client and calendar, and almost everything in it can be moved or turned off. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Браузер Vivaldi работает на том же движке, что и Chrome. Вкладки можно собирать в группы и размещать рядом, есть встроенные почта и календарь, и почти всё можно переместить или отключить. Он может импортировать закладки и пароли из Edge или Chrome.</translation>
+        </message>
+        <message>
+            <source>A browser with a built-in VPN</source>
+            <translation>Браузер со встроенным VPN</translation>
+        </message>
+        <message>
+            <source>Opera is a web browser built on the same engine as Chrome, with a free browser VPN, an ad blocker and messengers in its sidebar. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Браузер Opera работает на том же движке, что и Chrome. В нём есть бесплатный VPN для браузера, блокировщик рекламы и мессенджеры на боковой панели. Он может импортировать закладки и пароли из Edge или Chrome.</translation>
+        </message>
+        <message>
+            <source>Google's web browser</source>
+            <translation>Браузер от Google</translation>
+        </message>
+        <message>
+            <source>Google Chrome is Google's web browser. Sign in with your Google account and your bookmarks, passwords and extensions come with you.</source>
+            <translation>Google Chrome создан компанией Google. Войдите в свой аккаунт Google, и ваши закладки, пароли и расширения будут с вами.</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>Камера</translation>
+        </message>
+        <message>
+            <source>Photos and videos.</source>
+            <translation>Фото и видео.</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

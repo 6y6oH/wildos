@@ -374,5 +374,9 @@
             <source>Hang up</source>
             <translation>Gác máy</translation>
         </message>
+        <message>
+            <source>On the call, on %1</source>
+            <translation>Đang gọi trên %1</translation>
+        </message>
     </context>
 </TS>

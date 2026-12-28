@@ -1303,6 +1303,38 @@
             <source>Right-click a game to play, hide or uninstall it</source>
             <translation>Høyreklikk på et spill for å spille, skjule eller avinstallere det</translation>
         </message>
+        <message>
+            <source>A browser you can set up your way</source>
+            <translation>En nettleser du kan sette opp slik du vil</translation>
+        </message>
+        <message>
+            <source>Vivaldi is a web browser built on the same engine as Chrome, with tabs that stack and tile, a built-in mail client and calendar, and almost everything in it can be moved or turned off. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Vivaldi er en nettleser bygd på samme motor som Chrome, med faner som kan stables og vises side om side, og innebygd e-postprogram og kalender. Nesten alt i den kan flyttes eller slås av. Den kan importere bokmerker og passord fra Edge eller Chrome.</translation>
+        </message>
+        <message>
+            <source>A browser with a built-in VPN</source>
+            <translation>En nettleser med innebygd VPN</translation>
+        </message>
+        <message>
+            <source>Opera is a web browser built on the same engine as Chrome, with a free browser VPN, an ad blocker and messengers in its sidebar. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Opera er en nettleser bygd på samme motor som Chrome, med gratis nettleser-VPN, annonseblokkering og meldingsapper i sidefeltet. Den kan importere bokmerker og passord fra Edge eller Chrome.</translation>
+        </message>
+        <message>
+            <source>Google's web browser</source>
+            <translation>Nettleseren fra Google</translation>
+        </message>
+        <message>
+            <source>Google Chrome is Google's web browser. Sign in with your Google account and your bookmarks, passwords and extensions come with you.</source>
+            <translation>Google Chrome er nettleseren fra Google. Logg på med Google-kontoen din, så følger bokmerker, passord og utvidelser med.</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>Kamera</translation>
+        </message>
+        <message>
+            <source>Photos and videos.</source>
+            <translation>Bilder og videoer.</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

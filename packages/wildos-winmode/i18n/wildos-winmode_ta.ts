@@ -191,6 +191,25 @@
             <source>Wild OS is in a virtual machine without it. Switch on nested virtualisation in the virtual machine's settings, then check again</source>
             <translation>Wild OS இது இல்லாத மெய்நிகர் கணினியில் உள்ளது. மெய்நிகர் கணினியின் அமைப்புகளில் உள்ளமை மெய்நிகராக்கத்தை இயக்கி, மீண்டும் சரிபார்க்கவும்</translation>
         </message>
+        <message>
+            <source>About %1 needed. Windows goes on %2</source>
+            <translation>சுமார் %1 தேவை. Windows வைக்கப்படும் இடம்: %2</translation>
+        </message>
+        <message>
+            <source>About %1 needed. The system drive is too full, so Windows goes on %2</source>
+            <translation>சுமார் %1 தேவை. சிஸ்டம் டிரைவ் மிகவும் நிரம்பியுள்ளது, எனவே Windows வைக்கப்படும் இடம்: %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveName</name>
+        <message>
+            <source>System drive</source>
+            <translation>சிஸ்டம் டிரைவ்</translation>
+        </message>
+        <message>
+            <source>Home drive</source>
+            <translation>முகப்பு டிரைவ்</translation>
+        </message>
     </context>
     <context>
         <name>KeyField</name>
@@ -604,6 +623,22 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>தானியங்கி இந்த கணினியில் Windows-க்கு எதையும் தராது. அதற்குப் பதிலாக "%1" என்பதைத் தேர்வுசெய்யவும்.</translation>
         </message>
+        <message>
+            <source>Keep Windows on</source>
+            <translation>Windows ஐ வைக்கும் இடம்</translation>
+        </message>
+        <message>
+            <source>The system drive has only %1 free. Windows needs about %2, and can't move later.</source>
+            <translation>சிஸ்டம் டிரைவில் %1 மட்டுமே காலியாக உள்ளது. Windows க்குச் சுமார் %2 தேவை, பின்னர் அதை நகர்த்த முடியாது.</translation>
+        </message>
+        <message>
+            <source>Windows needs about %1, and can't move to another drive later.</source>
+            <translation>Windows க்குச் சுமார் %1 தேவை, பின்னர் அதை வேறு டிரைவுக்கு நகர்த்த முடியாது.</translation>
+        </message>
+        <message>
+            <source>%1, %2 free</source>
+            <translation>%1, %2 காலி</translation>
+        </message>
     </context>
     <context>
         <name>PcCheck</name>
@@ -911,6 +946,10 @@
         <message>
             <source>%1 may still be able to go online. See Windows apps in Settings.</source>
             <translation>%1 இன்னும் ஆன்லைனில் செல்லக்கூடும். அமைப்புகளில் Windows பயன்பாடுகளைப் பார்க்கவும்.</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on isn't there. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>Windows வைக்கப்பட்டுள்ள டிரைவ் இல்லாததால் அதைத் தொடங்க முடியவில்லை. டிரைவ் இணைக்கப்பட்டுள்ளதா எனப் பார்த்து, கணினியை மறுதொடக்கம் செய்து, மீண்டும் முயலவும்.</translation>
         </message>
     </context>
     <context>
@@ -1745,6 +1784,30 @@
         <message>
             <source>The PC stopped without warning while Windows was being installed, more than once, so setup is waiting for you. Try again, or start over.</source>
             <translation>Windows நிறுவப்படும்போது PC ஒன்றுக்கும் மேற்பட்ட முறை எச்சரிக்கையின்றி நின்றது, எனவே அமைவு உங்களுக்காகக் காத்திருக்கிறது. மீண்டும் முயலுங்கள், அல்லது முதலிலிருந்து தொடங்குங்கள்.</translation>
+        </message>
+        <message>
+            <source>Windows is kept on another drive in this PC, and Wild OS can't find it. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>Windows இந்தக் கணினியின் வேறொரு டிரைவில் உள்ளது, Wild OS ஆல் அதைக் கண்டறிய முடியவில்லை. டிரைவ் இணைக்கப்பட்டுள்ளதா எனப் பார்த்து, கணினியை மறுதொடக்கம் செய்து, மீண்டும் முயலவும்.</translation>
+        </message>
+        <message>
+            <source>That drive can't be used for Windows mode any more. Choose another one.</source>
+            <translation>அந்த டிரைவை இனி Windows பயன்முறைக்குப் பயன்படுத்த முடியாது. வேறொன்றைத் தேர்ந்தெடுக்கவும்.</translation>
+        </message>
+        <message>
+            <source>That drive has a folder called wildos-winmode that Windows mode didn't make. Rename the folder, or choose another drive.</source>
+            <translation>அந்த டிரைவில் Windows பயன்முறை உருவாக்காத wildos-winmode என்ற கோப்புறை உள்ளது. கோப்புறையின் பெயரை மாற்றவும், அல்லது வேறு டிரைவைத் தேர்ந்தெடுக்கவும்.</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't make its folder on that drive. Choose another one.</source>
+            <translation>Windows பயன்முறையால் அந்த டிரைவில் அதன் கோப்புறையை உருவாக்க முடியவில்லை. வேறொன்றைத் தேர்ந்தெடுக்கவும்.</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the drive it's kept on, which has %2.</source>
+            <translation>Windows பயன்முறை வைக்கப்பட்டுள்ள டிரைவில் %1 காலி இடம் தேவை, ஆனால் %2 உள்ளது.</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the system drive too, which has %2.</source>
+            <translation>Windows பயன்முறைக்கு சிஸ்டம் டிரைவிலும் %1 காலி இடம் தேவை, ஆனால் %2 உள்ளது.</translation>
         </message>
     </context>
 </TS>

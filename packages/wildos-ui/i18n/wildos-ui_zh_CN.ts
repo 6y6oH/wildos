@@ -146,6 +146,91 @@
         </message>
     </context>
     <context>
+        <name>MobileHotspot</name>
+        <message>
+            <source>This PC has no Wi-Fi card, so it can't make a hotspot.</source>
+            <translation>这台电脑没有 Wi-Fi 网卡，因此无法创建热点。</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can join networks but can't make a hotspot.</source>
+            <translation>这台电脑的 Wi-Fi 网卡可以加入网络，但无法创建热点。</translation>
+        </message>
+        <message>
+            <source>Turn on Wi-Fi first. The hotspot uses it.</source>
+            <translation>请先打开 Wi-Fi。热点需要使用它。</translation>
+        </message>
+        <message>
+            <source>This PC isn't connected to anything yet, so there is no internet to share.</source>
+            <translation>这台电脑尚未连接到任何网络，因此没有可共享的互联网连接。</translation>
+        </message>
+        <message>
+            <source>This Wi-Fi card can't share the Wi-Fi network it is connected to. Connect this PC with a network cable or a phone's USB cable, then turn the hotspot on.</source>
+            <translation>此 Wi-Fi 网卡无法共享它所连接的 Wi-Fi 网络。请用网线或手机的 USB 数据线连接这台电脑，然后打开热点。</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>正在打开</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>正在关闭</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>已开启</translation>
+        </message>
+        <message>
+            <source>On, no devices connected</source>
+            <translation>已开启，没有设备连接</translation>
+        </message>
+        <message>
+            <source>On, 1 device connected</source>
+            <translation>已开启，已连接 1 台设备</translation>
+        </message>
+        <message numerus="yes">
+            <source>On, %n devices connected</source>
+            <translation>
+                <numerusform>已开启，已连接 %n 台设备</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Off. It turned itself off because no devices were connected.</source>
+            <translation>已关闭。由于没有设备连接，热点已自动关闭。</translation>
+        </message>
+        <message>
+            <source>The hotspot didn't start. Try again, or choose another band.</source>
+            <translation>热点未能启动。请重试，或选择其他频段。</translation>
+        </message>
+        <message>
+            <source>Off. Wi-Fi was turned off, used for something else, or the PC went to sleep.</source>
+            <translation>已关闭。Wi-Fi 被关闭、被用于其他用途，或电脑进入了睡眠状态。</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>已关闭</translation>
+        </message>
+        <message>
+            <source>Give the hotspot a name.</source>
+            <translation>请为热点命名。</translation>
+        </message>
+        <message>
+            <source>That name is too long.</source>
+            <translation>该名称太长。</translation>
+        </message>
+        <message>
+            <source>Use at least 8 characters.</source>
+            <translation>请至少使用 8 个字符。</translation>
+        </message>
+        <message>
+            <source>Use 63 characters at most.</source>
+            <translation>最多使用 63 个字符。</translation>
+        </message>
+        <message>
+            <source>Use letters without accents, digits and signs only.</source>
+            <translation>只能使用不带重音符号的字母、数字和符号。</translation>
+        </message>
+    </context>
+    <context>
         <name>NetworkAddress</name>
         <message>
             <source>This network isn't giving your PC an address</source>
@@ -370,6 +455,17 @@
         <message>
             <source>Change</source>
             <translation>更改</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestartCountdown</name>
+        <message>
+            <source>Restarting to finish updating</source>
+            <translation>正在重启以完成更新</translation>
+        </message>
+        <message>
+            <source>Restarting to finish updating in %1</source>
+            <translation>将在 %1 后重启以完成更新</translation>
         </message>
     </context>
     <context>

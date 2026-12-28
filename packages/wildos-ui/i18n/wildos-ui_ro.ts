@@ -146,6 +146,93 @@
         </message>
     </context>
     <context>
+        <name>MobileHotspot</name>
+        <message>
+            <source>This PC has no Wi-Fi card, so it can't make a hotspot.</source>
+            <translation>Acest PC nu are placă Wi-Fi, așa că nu poate crea un hotspot.</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can join networks but can't make a hotspot.</source>
+            <translation>Placa Wi-Fi a acestui PC se poate conecta la rețele, dar nu poate crea un hotspot.</translation>
+        </message>
+        <message>
+            <source>Turn on Wi-Fi first. The hotspot uses it.</source>
+            <translation>Activați mai întâi Wi-Fi. Hotspotul îl folosește.</translation>
+        </message>
+        <message>
+            <source>This PC isn't connected to anything yet, so there is no internet to share.</source>
+            <translation>Acest PC nu este conectat încă la nimic, așa că nu există internet de partajat.</translation>
+        </message>
+        <message>
+            <source>This Wi-Fi card can't share the Wi-Fi network it is connected to. Connect this PC with a network cable or a phone's USB cable, then turn the hotspot on.</source>
+            <translation>Această placă Wi-Fi nu poate partaja rețeaua Wi-Fi la care este conectată. Conectați acest PC cu un cablu de rețea sau cu cablul USB al unui telefon, apoi activați hotspotul.</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>Se activează</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>Se dezactivează</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Activat</translation>
+        </message>
+        <message>
+            <source>On, no devices connected</source>
+            <translation>Activat, niciun dispozitiv conectat</translation>
+        </message>
+        <message>
+            <source>On, 1 device connected</source>
+            <translation>Activat, 1 dispozitiv conectat</translation>
+        </message>
+        <message numerus="yes">
+            <source>On, %n devices connected</source>
+            <translation>
+                <numerusform>Activat, %n dispozitiv conectat</numerusform>
+                <numerusform>Activat, %n dispozitive conectate</numerusform>
+                <numerusform>Activat, %n de dispozitive conectate</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Off. It turned itself off because no devices were connected.</source>
+            <translation>Dezactivat. S-a dezactivat singur deoarece nu era conectat niciun dispozitiv.</translation>
+        </message>
+        <message>
+            <source>The hotspot didn't start. Try again, or choose another band.</source>
+            <translation>Hotspotul nu a pornit. Încercați din nou sau alegeți altă bandă.</translation>
+        </message>
+        <message>
+            <source>Off. Wi-Fi was turned off, used for something else, or the PC went to sleep.</source>
+            <translation>Dezactivat. Wi-Fi a fost dezactivat sau folosit pentru altceva ori PC-ul a intrat în repaus.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Dezactivat</translation>
+        </message>
+        <message>
+            <source>Give the hotspot a name.</source>
+            <translation>Dați un nume hotspotului.</translation>
+        </message>
+        <message>
+            <source>That name is too long.</source>
+            <translation>Numele este prea lung.</translation>
+        </message>
+        <message>
+            <source>Use at least 8 characters.</source>
+            <translation>Folosiți cel puțin 8 caractere.</translation>
+        </message>
+        <message>
+            <source>Use 63 characters at most.</source>
+            <translation>Folosiți cel mult 63 de caractere.</translation>
+        </message>
+        <message>
+            <source>Use letters without accents, digits and signs only.</source>
+            <translation>Folosiți doar litere fără diacritice, cifre și simboluri.</translation>
+        </message>
+    </context>
+    <context>
         <name>NetworkAddress</name>
         <message>
             <source>This network isn't giving your PC an address</source>
@@ -374,6 +461,17 @@
         <message>
             <source>Change</source>
             <translation>Modificați</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestartCountdown</name>
+        <message>
+            <source>Restarting to finish updating</source>
+            <translation>Se repornește pentru a finaliza actualizarea</translation>
+        </message>
+        <message>
+            <source>Restarting to finish updating in %1</source>
+            <translation>Se repornește în %1 pentru a finaliza actualizarea</translation>
         </message>
     </context>
     <context>

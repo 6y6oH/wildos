@@ -1303,6 +1303,38 @@
             <source>Right-click a game to play, hide or uninstall it</source>
             <translation>Ar peles labo pogu noklikšķiniet uz spēles, lai to spēlētu, paslēptu vai atinstalētu</translation>
         </message>
+        <message>
+            <source>A browser you can set up your way</source>
+            <translation>Pārlūkprogramma, ko varat iekārtot pa savam</translation>
+        </message>
+        <message>
+            <source>Vivaldi is a web browser built on the same engine as Chrome, with tabs that stack and tile, a built-in mail client and calendar, and almost everything in it can be moved or turned off. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Vivaldi ir tīmekļa pārlūkprogramma, kas veidota uz tā paša dzinēja kā Chrome. Cilnes tajā var grupēt un izkārtot blakus, ir iebūvēts pasts un kalendārs, un gandrīz visu var pārvietot vai izslēgt. Tā var importēt jūsu grāmatzīmes un paroles no Edge vai Chrome.</translation>
+        </message>
+        <message>
+            <source>A browser with a built-in VPN</source>
+            <translation>Pārlūkprogramma ar iebūvētu VPN</translation>
+        </message>
+        <message>
+            <source>Opera is a web browser built on the same engine as Chrome, with a free browser VPN, an ad blocker and messengers in its sidebar. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Opera ir tīmekļa pārlūkprogramma, kas veidota uz tā paša dzinēja kā Chrome, ar bezmaksas pārlūka VPN, reklāmu bloķētāju un ziņojumapmaiņas lietotnēm sānjoslā. Tā var importēt jūsu grāmatzīmes un paroles no Edge vai Chrome.</translation>
+        </message>
+        <message>
+            <source>Google's web browser</source>
+            <translation>Google tīmekļa pārlūkprogramma</translation>
+        </message>
+        <message>
+            <source>Google Chrome is Google's web browser. Sign in with your Google account and your bookmarks, passwords and extensions come with you.</source>
+            <translation>Google Chrome ir Google tīmekļa pārlūkprogramma. Pierakstieties ar savu Google kontu, un jūsu grāmatzīmes, paroles un paplašinājumi būs līdzi.</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>Kamera</translation>
+        </message>
+        <message>
+            <source>Photos and videos.</source>
+            <translation>Fotoattēli un video.</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

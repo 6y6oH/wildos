@@ -10619,6 +10619,14 @@
             <source>Type Telugu in English letters as it sounds</source>
             <translation>Пишете на телугу с латински букви, както звучи</translation>
         </message>
+        <message>
+            <source>Bangla (Jatiya 2018)</source>
+            <translation>Бенгалски (Jatiya 2018)</translation>
+        </message>
+        <message>
+            <source>The national keyboard, BDS 1738:2018. Press G before a vowel sign for the full vowel: G then F for আ</source>
+            <translation>Националната клавиатура, BDS 1738:2018. Натиснете G преди знак за гласна, за да получите пълната гласна: G и след това F за আ</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardAdvancedPage</name>
@@ -11297,6 +11305,14 @@
             <source>Battery</source>
             <translation>Батерия</translation>
         </message>
+        <message>
+            <source>Restart countdown</source>
+            <translation>Отброяване до рестартиране</translation>
+        </message>
+        <message>
+            <source>Before an update restarts this PC, also over the screen saver</source>
+            <translation>Преди актуализация да рестартира този компютър, също и върху скрийнсейвъра</translation>
+        </message>
     </context>
     <context>
         <name>LockScreenPage</name>
@@ -11650,6 +11666,169 @@
         <message>
             <source>Cancel</source>
             <translation>Отказ</translation>
+        </message>
+    </context>
+    <context>
+        <name>MobileHotspotPage</name>
+        <message>
+            <source>2.4 GHz</source>
+            <translation>2,4 GHz</translation>
+        </message>
+        <message>
+            <source>5 GHz</source>
+            <translation>5 GHz</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Try again.</source>
+            <translation>Нищо не беше променено. Опитайте отново.</translation>
+        </message>
+        <message>
+            <source>That didn't work</source>
+            <translation>Не се получи</translation>
+        </message>
+        <message>
+            <source>The hotspot can't be turned on yet</source>
+            <translation>Точката за достъп още не може да се включи</translation>
+        </message>
+        <message>
+            <source>This PC can't make a hotspot</source>
+            <translation>Този компютър не може да създаде точка за достъп</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Мобилна точка за достъп</translation>
+        </message>
+        <message>
+            <source>%1. Sharing %2.</source>
+            <translation>%1. Споделя се %2.</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi with phones, tablets and other PCs.</source>
+            <translation>Споделяйте интернета на този компютър през Wi-Fi с телефони, таблети и други компютри.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Включено</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Изключено</translation>
+        </message>
+        <message>
+            <source>Joining the hotspot</source>
+            <translation>Свързване с точката за достъп</translation>
+        </message>
+        <message>
+            <source>Network name</source>
+            <translation>Име на мрежата</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Парола</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Скриване</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Показване</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Промяна</translation>
+        </message>
+        <message>
+            <source>QR code to join the hotspot</source>
+            <translation>QR код за свързване с точката за достъп</translation>
+        </message>
+        <message>
+            <source>Point a phone's camera here to join</source>
+            <translation>Насочете камерата на телефон тук, за да се свържете</translation>
+        </message>
+        <message>
+            <source>Options</source>
+            <translation>Опции</translation>
+        </message>
+        <message>
+            <source>Band</source>
+            <translation>Честотна лента</translation>
+        </message>
+        <message>
+            <source>The hotspot has to use the same band as the Wi-Fi network this PC is on.</source>
+            <translation>Точката за достъп трябва да използва същата честотна лента като Wi-Fi мрежата, към която е свързан този компютър.</translation>
+        </message>
+        <message>
+            <source>5 GHz is faster nearby. 2.4 GHz reaches further and works with every device.</source>
+            <translation>5 GHz е по-бърза наблизо. 2,4 GHz има по-голям обхват и работи с всички устройства.</translation>
+        </message>
+        <message>
+            <source>Any available</source>
+            <translation>Която и да е налична</translation>
+        </message>
+        <message>
+            <source>Turn off when no devices are connected</source>
+            <translation>Изключване, когато няма свързани устройства</translation>
+        </message>
+        <message>
+            <source>Saves power. The hotspot never turns on by itself.</source>
+            <translation>Пести енергия. Точката за достъп никога не се включва сама.</translation>
+        </message>
+        <message>
+            <source>After 5 minutes</source>
+            <translation>След 5 минути</translation>
+        </message>
+        <message>
+            <source>After 15 minutes</source>
+            <translation>След 15 минути</translation>
+        </message>
+        <message>
+            <source>After 1 hour</source>
+            <translation>След 1 час</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>Никога</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall keeps them out of this PC's shared files and everything else on it.</source>
+            <translation>Свързаните устройства използват интернета на този компютър, включително неговия VPN, когато е включен. Защитната стена не ги допуска до споделените файлове и до всичко останало на компютъра.</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall is off, so they can also reach anything this PC shares.</source>
+            <translation>Свързаните устройства използват интернета на този компютър, включително неговия VPN, когато е включен. Защитната стена е изключена, така че имат достъп и до всичко, което този компютър споделя.</translation>
+        </message>
+        <message>
+            <source>Disconnect from %1?</source>
+            <translation>Прекъсване на връзката с %1?</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can't stay on a network while it makes a hotspot. The PC leaves %1 while the hotspot is on and keeps using %2 for its internet. It joins %1 again when you turn the hotspot off.</source>
+            <translation>Wi-Fi картата на този компютър не може да остане в мрежа, докато създава точка за достъп. Докато точката за достъп е включена, компютърът напуска %1 и продължава да използва %2 за интернет. Когато я изключите, той отново се свързва с %1.</translation>
+        </message>
+        <message>
+            <source>Turn on hotspot</source>
+            <translation>Включване на точката за достъп</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Отказ</translation>
+        </message>
+        <message>
+            <source>Hotspot name and password</source>
+            <translation>Име и парола на точката за достъп</translation>
+        </message>
+        <message>
+            <source>Devices that are connected now have to join again with the new details.</source>
+            <translation>Устройствата, които са свързани сега, трябва да се свържат отново с новите данни.</translation>
+        </message>
+        <message>
+            <source>Anyone with the password can use this PC's internet.</source>
+            <translation>Всеки, който знае паролата, може да използва интернета на този компютър.</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Запазване</translation>
         </message>
     </context>
     <context>
@@ -12514,6 +12693,14 @@
             <source>Needs the password to be remembered</source>
             <translation>Паролата трябва да бъде запомнена</translation>
         </message>
+        <message>
+            <source>Notice sign-in pages</source>
+            <translation>Откриване на страници за влизане</translation>
+        </message>
+        <message>
+            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
+            <translation>За Wi-Fi в хотели и кафенета. Прави запитване до wildos.io при всяко свързване с Wi-Fi мрежа и не изпраща нищо за вас.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12620,6 +12807,22 @@
         <message>
             <source>Use this one first</source>
             <translation>Използване първо на този</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>Тази мрежа изисква да влезете.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Отваряне на страницата за влизане</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Мобилна точка за достъп</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>Споделяне на интернета на този компютър през Wi-Fi</translation>
         </message>
     </context>
     <context>
@@ -12768,6 +12971,10 @@
             <source>The VPN was not changed</source>
             <translation>VPN не беше променен</translation>
         </message>
+        <message>
+            <source>The sign-in page choice was not changed</source>
+            <translation>Настройката за страниците за влизане не беше променена</translation>
+        </message>
     </context>
     <context>
         <name>NetworkSummary</name>
@@ -12802,6 +13009,10 @@
         <message>
             <source>Wired connection</source>
             <translation>Кабелна връзка</translation>
+        </message>
+        <message>
+            <source>Sign-in needed</source>
+            <translation>Нужно е влизане</translation>
         </message>
     </context>
     <context>
@@ -14059,6 +14270,14 @@
             <source>Find out why the internet, sound or updates don't work</source>
             <translation>Разберете защо интернет, звукът или актуализациите не работят</translation>
         </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Мобилна точка за достъп</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>Споделяне на интернета на този компютър през Wi-Fi</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -14097,10 +14316,6 @@
         <message>
             <source>Connected</source>
             <translation>Свързано</translation>
-        </message>
-        <message>
-            <source>On your phone, open Settings &gt; Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
-            <translation>На телефона си отворете Настройки &gt; Компютър и изберете Сдвояване. Дръжте Bluetooth включен и двете устройства в една и съща Wi-Fi мрежа или ги свържете с кабел.</translation>
         </message>
         <message>
             <source>Link with %1?</source>
@@ -14153,6 +14368,10 @@
         <message>
             <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>Тази мрежа е отбелязана като Домашна и там, в Настройки &gt; Поверителност и защита &gt; Защитна стена.</translation>
+        </message>
+        <message>
+            <source>On your phone, open Settings &gt; Computer and choose Pair. On Android, open Wild OS Link and choose Link a PC. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
+            <translation>На телефона отворете Настройки &gt; Компютър и изберете „Сдвояване“. На Android отворете Wild OS Link и изберете „Link a PC“. Оставете Bluetooth включен и двете устройства в една и съща Wi-Fi мрежа или ги свържете с кабел.</translation>
         </message>
     </context>
     <context>
@@ -14608,10 +14827,6 @@
             <translation>Виждайте тук известията, съобщенията и обажданията от телефона си, споделяйте клипборда и файлове и го използвайте като точка за достъп. Свържете друг компютър с Wild OS, за да копирате на единия и поставяте на другия и да изпращате файлове между тях. Работи директно между двете устройства, без акаунт.</translation>
         </message>
         <message>
-            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
-            <translation>Свързани устройства е експериментална функция. Телефоните се нуждаят от Wild OS Mobile, а компютрите трябва да са в мрежа, отбелязана като Домашна.</translation>
-        </message>
-        <message>
             <source>Link a device</source>
             <translation>Свързване на устройство</translation>
         </message>
@@ -14662,6 +14877,22 @@
         <message>
             <source>The two PCs forget each other, on both sides. You can link them again at any time.</source>
             <translation>Двата компютъра се забравят взаимно, от двете страни. Можете да ги свържете отново по всяко време.</translation>
+        </message>
+        <message>
+            <source>Linked devices is experimental. Phones need Wild OS Mobile, or the Wild OS Link app on Android. PCs need to be on a network marked Home.</source>
+            <translation>„Свързани устройства“ е експериментална функция. На телефоните е нужен Wild OS Mobile или приложението Wild OS Link за Android. Компютрите трябва да са в мрежа, отбелязана като Домашна.</translation>
+        </message>
+        <message>
+            <source>Android</source>
+            <translation>Android</translation>
+        </message>
+        <message>
+            <source>See who is calling, answer or decline, and reply to texts. The call itself stays on the phone</source>
+            <translation>Вижте кой се обажда, приемете или откажете обаждането и отговаряйте на съобщения. Самият разговор остава на телефона</translation>
+        </message>
+        <message>
+            <source>Copy here, paste on the phone. To send the phone's, tap Send clipboard there</source>
+            <translation>Копирайте тук, поставете на телефона. За да изпратите копираното на телефона, докоснете „Send clipboard“ на него</translation>
         </message>
     </context>
     <context>
@@ -26248,6 +26479,10 @@
         <message>
             <source>Border colour</source>
             <translation>Цвят на рамката</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on wasn't there</source>
+            <translation>Windows не можа да стартира, защото устройството, на което се намира, липсваше</translation>
         </message>
     </context>
     <context>

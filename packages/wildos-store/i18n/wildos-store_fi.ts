@@ -1303,6 +1303,38 @@
             <source>Right-click a game to play, hide or uninstall it</source>
             <translation>Napsauta peliä hiiren kakkospainikkeella, niin voit pelata sitä, piilottaa sen tai poistaa sen asennuksen</translation>
         </message>
+        <message>
+            <source>A browser you can set up your way</source>
+            <translation>Selain, jonka voit muokata mieleiseksesi</translation>
+        </message>
+        <message>
+            <source>Vivaldi is a web browser built on the same engine as Chrome, with tabs that stack and tile, a built-in mail client and calendar, and almost everything in it can be moved or turned off. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Vivaldi on verkkoselain, joka perustuu samaan moottoriin kuin Chrome. Siinä on pinottavat ja vierekkäin aseteltavat välilehdet sekä sisäänrakennettu sähköpostiohjelma ja kalenteri, ja lähes kaiken voi siirtää tai poistaa käytöstä. Se voi tuoda kirjanmerkkisi ja salasanasi Edgestä tai Chromesta.</translation>
+        </message>
+        <message>
+            <source>A browser with a built-in VPN</source>
+            <translation>Selain, jossa on sisäänrakennettu VPN</translation>
+        </message>
+        <message>
+            <source>Opera is a web browser built on the same engine as Chrome, with a free browser VPN, an ad blocker and messengers in its sidebar. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Opera on verkkoselain, joka perustuu samaan moottoriin kuin Chrome. Siinä on ilmainen selain-VPN, mainosten esto ja pikaviestimet sivupalkissa. Se voi tuoda kirjanmerkkisi ja salasanasi Edgestä tai Chromesta.</translation>
+        </message>
+        <message>
+            <source>Google's web browser</source>
+            <translation>Googlen selain</translation>
+        </message>
+        <message>
+            <source>Google Chrome is Google's web browser. Sign in with your Google account and your bookmarks, passwords and extensions come with you.</source>
+            <translation>Google Chrome on Googlen verkkoselain. Kirjaudu sisään Google-tililläsi, niin kirjanmerkkisi, salasanasi ja laajennuksesi tulevat mukanasi.</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>Kamera</translation>
+        </message>
+        <message>
+            <source>Photos and videos.</source>
+            <translation>Valokuvat ja videot.</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

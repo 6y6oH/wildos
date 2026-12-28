@@ -10611,6 +10611,14 @@
             <source>Type Telugu in English letters as it sounds</source>
             <translation>テルグ語を発音どおりに英字で入力します</translation>
         </message>
+        <message>
+            <source>Bangla (Jatiya 2018)</source>
+            <translation>ベンガル語 (Jatiya 2018)</translation>
+        </message>
+        <message>
+            <source>The national keyboard, BDS 1738:2018. Press G before a vowel sign for the full vowel: G then F for আ</source>
+            <translation>バングラデシュの標準キーボード、BDS 1738:2018。母音記号の前に G を押すと独立母音になります。G、F の順に押すと আ になります</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardAdvancedPage</name>
@@ -11289,6 +11297,14 @@
             <source>Battery</source>
             <translation>バッテリー</translation>
         </message>
+        <message>
+            <source>Restart countdown</source>
+            <translation>再起動のカウントダウン</translation>
+        </message>
+        <message>
+            <source>Before an update restarts this PC, also over the screen saver</source>
+            <translation>更新のためにこの PC が再起動する前に表示します。スクリーン セーバーの上にも表示されます</translation>
+        </message>
     </context>
     <context>
         <name>LockScreenPage</name>
@@ -11642,6 +11658,169 @@
         <message>
             <source>Cancel</source>
             <translation>キャンセル</translation>
+        </message>
+    </context>
+    <context>
+        <name>MobileHotspotPage</name>
+        <message>
+            <source>2.4 GHz</source>
+            <translation>2.4 GHz</translation>
+        </message>
+        <message>
+            <source>5 GHz</source>
+            <translation>5 GHz</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Try again.</source>
+            <translation>何も変更されていません。もう一度お試しください。</translation>
+        </message>
+        <message>
+            <source>That didn't work</source>
+            <translation>うまくいきませんでした</translation>
+        </message>
+        <message>
+            <source>The hotspot can't be turned on yet</source>
+            <translation>ホットスポットはまだオンにできません</translation>
+        </message>
+        <message>
+            <source>This PC can't make a hotspot</source>
+            <translation>この PC ではホットスポットを作成できません</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>モバイル ホットスポット</translation>
+        </message>
+        <message>
+            <source>%1. Sharing %2.</source>
+            <translation>%1。%2 を共有しています。</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi with phones, tablets and other PCs.</source>
+            <translation>この PC のインターネット接続を、Wi-Fi でスマートフォン、タブレット、ほかの PC と共有します。</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>オン</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>オフ</translation>
+        </message>
+        <message>
+            <source>Joining the hotspot</source>
+            <translation>ホットスポットへの接続</translation>
+        </message>
+        <message>
+            <source>Network name</source>
+            <translation>ネットワーク名</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>パスワード</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>非表示</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>表示</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>変更</translation>
+        </message>
+        <message>
+            <source>QR code to join the hotspot</source>
+            <translation>ホットスポットに接続するための QR コード</translation>
+        </message>
+        <message>
+            <source>Point a phone's camera here to join</source>
+            <translation>スマートフォンのカメラをここに向けると接続できます</translation>
+        </message>
+        <message>
+            <source>Options</source>
+            <translation>オプション</translation>
+        </message>
+        <message>
+            <source>Band</source>
+            <translation>周波数帯</translation>
+        </message>
+        <message>
+            <source>The hotspot has to use the same band as the Wi-Fi network this PC is on.</source>
+            <translation>ホットスポットでは、この PC が接続している Wi-Fi ネットワークと同じ周波数帯を使う必要があります。</translation>
+        </message>
+        <message>
+            <source>5 GHz is faster nearby. 2.4 GHz reaches further and works with every device.</source>
+            <translation>5 GHz は近くで使うと高速です。2.4 GHz はより遠くまで届き、すべてのデバイスで使えます。</translation>
+        </message>
+        <message>
+            <source>Any available</source>
+            <translation>利用可能なもの</translation>
+        </message>
+        <message>
+            <source>Turn off when no devices are connected</source>
+            <translation>接続中のデバイスがないときにオフにする</translation>
+        </message>
+        <message>
+            <source>Saves power. The hotspot never turns on by itself.</source>
+            <translation>電力を節約します。ホットスポットが自動的にオンになることはありません。</translation>
+        </message>
+        <message>
+            <source>After 5 minutes</source>
+            <translation>5 分後</translation>
+        </message>
+        <message>
+            <source>After 15 minutes</source>
+            <translation>15 分後</translation>
+        </message>
+        <message>
+            <source>After 1 hour</source>
+            <translation>1 時間後</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>なし</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall keeps them out of this PC's shared files and everything else on it.</source>
+            <translation>接続したデバイスは、この PC のインターネット接続を使います。VPN がオンのときは VPN も経由します。この PC の共有ファイルやその他のデータには、ファイアウォールによってアクセスできません。</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall is off, so they can also reach anything this PC shares.</source>
+            <translation>接続したデバイスは、この PC のインターネット接続を使います。VPN がオンのときは VPN も経由します。ファイアウォールがオフのため、この PC が共有しているものにもアクセスできます。</translation>
+        </message>
+        <message>
+            <source>Disconnect from %1?</source>
+            <translation>%1 から切断しますか?</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can't stay on a network while it makes a hotspot. The PC leaves %1 while the hotspot is on and keeps using %2 for its internet. It joins %1 again when you turn the hotspot off.</source>
+            <translation>この PC の Wi-Fi カードは、ホットスポットの使用中にネットワークへの接続を維持できません。ホットスポットがオンの間は %1 から切断され、インターネットには引き続き %2 を使います。ホットスポットをオフにすると、%1 に再び接続します。</translation>
+        </message>
+        <message>
+            <source>Turn on hotspot</source>
+            <translation>ホットスポットをオンにする</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>キャンセル</translation>
+        </message>
+        <message>
+            <source>Hotspot name and password</source>
+            <translation>ホットスポットの名前とパスワード</translation>
+        </message>
+        <message>
+            <source>Devices that are connected now have to join again with the new details.</source>
+            <translation>現在接続中のデバイスは、新しい名前とパスワードで接続し直す必要があります。</translation>
+        </message>
+        <message>
+            <source>Anyone with the password can use this PC's internet.</source>
+            <translation>パスワードを知っている人は誰でも、この PC のインターネット接続を使えます。</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>保存</translation>
         </message>
     </context>
     <context>
@@ -12506,6 +12685,14 @@
             <source>Needs the password to be remembered</source>
             <translation>パスワードの記憶が必要です</translation>
         </message>
+        <message>
+            <source>Notice sign-in pages</source>
+            <translation>サインイン ページを検出する</translation>
+        </message>
+        <message>
+            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
+            <translation>ホテルやカフェの Wi-Fi 向けです。Wi-Fi ネットワークに接続するたびに wildos.io に問い合わせます。お客様に関する情報は送信しません。</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12612,6 +12799,22 @@
         <message>
             <source>Use this one first</source>
             <translation>これを優先して使用</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>このネットワークではサインインが必要です。</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>サインイン ページを開く</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>モバイル ホットスポット</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>この PC のインターネット接続を Wi-Fi で共有します</translation>
         </message>
     </context>
     <context>
@@ -12760,6 +12963,10 @@
             <source>The VPN was not changed</source>
             <translation>VPN は変更されませんでした</translation>
         </message>
+        <message>
+            <source>The sign-in page choice was not changed</source>
+            <translation>サインイン ページの設定は変更されませんでした</translation>
+        </message>
     </context>
     <context>
         <name>NetworkSummary</name>
@@ -12794,6 +13001,10 @@
         <message>
             <source>Wired connection</source>
             <translation>有線接続</translation>
+        </message>
+        <message>
+            <source>Sign-in needed</source>
+            <translation>サインインが必要です</translation>
         </message>
     </context>
     <context>
@@ -14051,6 +14262,14 @@
             <source>Find out why the internet, sound or updates don't work</source>
             <translation>インターネット、サウンド、更新が動作しない理由を調べます</translation>
         </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>モバイル ホットスポット</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>この PC のインターネット接続を Wi-Fi で共有します</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -14089,10 +14308,6 @@
         <message>
             <source>Connected</source>
             <translation>接続済み</translation>
-        </message>
-        <message>
-            <source>On your phone, open Settings &gt; Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
-            <translation>スマートフォンで [設定] &gt; [コンピューター] を開き、[ペアリング] を選んでください。Bluetooth をオンにして両方を同じ Wi-Fi に接続するか、ケーブルで接続してください。</translation>
         </message>
         <message>
             <source>Link with %1?</source>
@@ -14145,6 +14360,10 @@
         <message>
             <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>その PC でも [設定] &gt; [プライバシーとセキュリティ] &gt; [ファイアウォール] でそのネットワークがホームに設定されている。</translation>
+        </message>
+        <message>
+            <source>On your phone, open Settings &gt; Computer and choose Pair. On Android, open Wild OS Link and choose Link a PC. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
+            <translation>スマートフォンで [設定] &gt; [コンピューター] を開き、[ペアリング] を選んでください。Android の場合は、Wild OS Link を開いて [PC をリンク] を選びます。Bluetooth をオンにしたまま両方を同じ Wi-Fi に接続するか、ケーブルでつないでください。</translation>
         </message>
     </context>
     <context>
@@ -14600,10 +14819,6 @@
             <translation>スマートフォンの通知、メッセージ、通話をここで確認し、クリップボードとファイルを共有し、ホットスポットとして使えます。別の Wild OS PC をリンクすると、一方でコピーしてもう一方で貼り付けたり、ファイルを送り合ったりできます。アカウントは不要で、2 台の間で直接やり取りします。</translation>
         </message>
         <message>
-            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
-            <translation>リンクされたデバイスは試験的な機能です。スマートフォンには Wild OS Mobile が必要で、PC はホームに設定されたネットワークに接続している必要があります。</translation>
-        </message>
-        <message>
             <source>Link a device</source>
             <translation>デバイスをリンク</translation>
         </message>
@@ -14654,6 +14869,22 @@
         <message>
             <source>The two PCs forget each other, on both sides. You can link them again at any time.</source>
             <translation>2 台の PC の両方で、互いの登録が消去されます。いつでも再度リンクできます。</translation>
+        </message>
+        <message>
+            <source>Linked devices is experimental. Phones need Wild OS Mobile, or the Wild OS Link app on Android. PCs need to be on a network marked Home.</source>
+            <translation>リンクされたデバイスは試験的な機能です。スマートフォンには Wild OS Mobile、または Android の Wild OS Link アプリが必要です。PC は、ホームに設定されたネットワークに接続している必要があります。</translation>
+        </message>
+        <message>
+            <source>Android</source>
+            <translation>Android</translation>
+        </message>
+        <message>
+            <source>See who is calling, answer or decline, and reply to texts. The call itself stays on the phone</source>
+            <translation>誰からの着信かを確認し、応答または拒否したり、メッセージに返信したりできます。通話自体はスマートフォンで行います</translation>
+        </message>
+        <message>
+            <source>Copy here, paste on the phone. To send the phone's, tap Send clipboard there</source>
+            <translation>ここでコピーして、スマートフォンで貼り付けられます。スマートフォンのクリップボードを送るには、スマートフォンで [クリップボードを送信] をタップします</translation>
         </message>
     </context>
     <context>
@@ -26230,6 +26461,10 @@
         <message>
             <source>Border colour</source>
             <translation>枠線の色</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on wasn't there</source>
+            <translation>保存先のドライブが見つからなかったため、Windows を起動できませんでした</translation>
         </message>
     </context>
     <context>

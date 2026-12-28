@@ -1303,6 +1303,38 @@
             <source>Right-click a game to play, hide or uninstall it</source>
             <translation>Oynamak, gizlemek veya kaldırmak için oyuna sağ tıklayın</translation>
         </message>
+        <message>
+            <source>A browser you can set up your way</source>
+            <translation>Dilediğiniz gibi düzenleyebileceğiniz bir tarayıcı</translation>
+        </message>
+        <message>
+            <source>Vivaldi is a web browser built on the same engine as Chrome, with tabs that stack and tile, a built-in mail client and calendar, and almost everything in it can be moved or turned off. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Vivaldi, Chrome ile aynı altyapıyı kullanan bir web tarayıcısıdır. Sekmeleri gruplanıp yan yana döşenebilir, yerleşik e-posta istemcisi ve takvimi vardır, içindeki neredeyse her şey taşınabilir veya kapatılabilir. Yer işaretlerinizi ve parolalarınızı Edge veya Chrome'dan içeri aktarabilir.</translation>
+        </message>
+        <message>
+            <source>A browser with a built-in VPN</source>
+            <translation>Yerleşik VPN'i olan bir tarayıcı</translation>
+        </message>
+        <message>
+            <source>Opera is a web browser built on the same engine as Chrome, with a free browser VPN, an ad blocker and messengers in its sidebar. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Opera, Chrome ile aynı altyapıyı kullanan bir web tarayıcısıdır. Ücretsiz tarayıcı VPN'i, reklam engelleyicisi ve kenar çubuğunda mesajlaşma uygulamaları vardır. Yer işaretlerinizi ve parolalarınızı Edge veya Chrome'dan içeri aktarabilir.</translation>
+        </message>
+        <message>
+            <source>Google's web browser</source>
+            <translation>Google'ın web tarayıcısı</translation>
+        </message>
+        <message>
+            <source>Google Chrome is Google's web browser. Sign in with your Google account and your bookmarks, passwords and extensions come with you.</source>
+            <translation>Google Chrome, Google'ın web tarayıcısıdır. Google hesabınızla oturum açın; yer işaretleriniz, parolalarınız ve uzantılarınız sizinle gelsin.</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>Kamera</translation>
+        </message>
+        <message>
+            <source>Photos and videos.</source>
+            <translation>Fotoğraflar ve videolar.</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

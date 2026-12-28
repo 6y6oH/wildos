@@ -1293,6 +1293,14 @@
             <source>Dark mode</source>
             <translation>Modalità scura</translation>
         </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Hotspot mobile</translation>
+        </message>
+        <message>
+            <source>Hotspot settings</source>
+            <translation>Impostazioni dell'hotspot</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>

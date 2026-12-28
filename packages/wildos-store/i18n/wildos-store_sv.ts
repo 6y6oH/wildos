@@ -1303,6 +1303,38 @@
             <source>Right-click a game to play, hide or uninstall it</source>
             <translation>Högerklicka på ett spel för att spela, dölja eller avinstallera det</translation>
         </message>
+        <message>
+            <source>A browser you can set up your way</source>
+            <translation>En webbläsare du kan anpassa som du vill</translation>
+        </message>
+        <message>
+            <source>Vivaldi is a web browser built on the same engine as Chrome, with tabs that stack and tile, a built-in mail client and calendar, and almost everything in it can be moved or turned off. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Vivaldi är en webbläsare som bygger på samma motor som Chrome, med flikar som kan staplas och visas sida vid sida och ett inbyggt e-postprogram och en kalender. Nästan allt i den kan flyttas eller stängas av. Den kan importera dina bokmärken och lösenord från Edge eller Chrome.</translation>
+        </message>
+        <message>
+            <source>A browser with a built-in VPN</source>
+            <translation>En webbläsare med inbyggt VPN</translation>
+        </message>
+        <message>
+            <source>Opera is a web browser built on the same engine as Chrome, with a free browser VPN, an ad blocker and messengers in its sidebar. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Opera är en webbläsare som bygger på samma motor som Chrome, med ett gratis webbläsar-VPN, en annonsblockerare och meddelandeappar i sidofältet. Den kan importera dina bokmärken och lösenord från Edge eller Chrome.</translation>
+        </message>
+        <message>
+            <source>Google's web browser</source>
+            <translation>Googles webbläsare</translation>
+        </message>
+        <message>
+            <source>Google Chrome is Google's web browser. Sign in with your Google account and your bookmarks, passwords and extensions come with you.</source>
+            <translation>Google Chrome är Googles webbläsare. Logga in med ditt Google-konto så följer dina bokmärken, lösenord och tillägg med.</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>Kamera</translation>
+        </message>
+        <message>
+            <source>Photos and videos.</source>
+            <translation>Foton och videor.</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

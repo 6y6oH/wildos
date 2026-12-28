@@ -374,5 +374,9 @@
             <source>Hang up</source>
             <translation>Penja</translation>
         </message>
+        <message>
+            <source>On the call, on %1</source>
+            <translation>En una trucada, a %1</translation>
+        </message>
     </context>
 </TS>

@@ -1293,6 +1293,14 @@
             <source>Dark mode</source>
             <translation>Chế độ tối</translation>
         </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Điểm phát sóng di động</translation>
+        </message>
+        <message>
+            <source>Hotspot settings</source>
+            <translation>Cài đặt điểm phát sóng</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>

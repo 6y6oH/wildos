@@ -1125,6 +1125,10 @@
             <source>Finish an install that was cut off?</source>
             <translation>要完成被中断的安装吗？</translation>
         </message>
+        <message>
+            <source>Change whether Wild OS looks for a sign-in page when it joins Wi-Fi?</source>
+            <translation>要更改 Wild OS 在加入 Wi-Fi 时是否检测登录页面吗？</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>
@@ -1431,6 +1435,25 @@
         <message>
             <source>Security options</source>
             <translation>安全选项</translation>
+        </message>
+    </context>
+    <context>
+        <name>SignInNotice</name>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>打开登录页面</translation>
+        </message>
+        <message>
+            <source>The internet won't work until you sign in on its page.</source>
+            <translation>在网络的登录页面上登录后，才能使用互联网。</translation>
+        </message>
+        <message>
+            <source>The internet won't work on “%1” until you sign in on its page.</source>
+            <translation>在“%1”的登录页面上登录后，才能使用互联网。</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in</source>
+            <translation>此网络需要你登录</translation>
         </message>
     </context>
     <context>

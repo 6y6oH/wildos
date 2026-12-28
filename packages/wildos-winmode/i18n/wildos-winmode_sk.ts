@@ -191,6 +191,25 @@
             <source>Wild OS is in a virtual machine without it. Switch on nested virtualisation in the virtual machine's settings, then check again</source>
             <translation>Wild OS beží vo virtuálnom počítači, ktorý ju nemá. Zapnite v nastaveniach virtuálneho počítača vnorenú virtualizáciu a skontrolujte to znova</translation>
         </message>
+        <message>
+            <source>About %1 needed. Windows goes on %2</source>
+            <translation>Potrebných je približne %1. Umiestnenie Windows: %2</translation>
+        </message>
+        <message>
+            <source>About %1 needed. The system drive is too full, so Windows goes on %2</source>
+            <translation>Potrebných je približne %1. Systémová jednotka je príliš plná. Umiestnenie Windows: %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveName</name>
+        <message>
+            <source>System drive</source>
+            <translation>Systémová jednotka</translation>
+        </message>
+        <message>
+            <source>Home drive</source>
+            <translation>Jednotka s domovskými priečinkami</translation>
+        </message>
     </context>
     <context>
         <name>KeyField</name>
@@ -604,6 +623,22 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>Automaticky nedá Windowsu na tomto počítači nič. Vyberte namiesto toho „%1“.</translation>
         </message>
+        <message>
+            <source>Keep Windows on</source>
+            <translation>Kam uložiť Windows</translation>
+        </message>
+        <message>
+            <source>The system drive has only %1 free. Windows needs about %2, and can't move later.</source>
+            <translation>Na systémovej jednotke je voľných len %1. Windows potrebuje približne %2 a neskôr sa nedá presunúť.</translation>
+        </message>
+        <message>
+            <source>Windows needs about %1, and can't move to another drive later.</source>
+            <translation>Windows potrebuje približne %1 a neskôr sa nedá presunúť na inú jednotku.</translation>
+        </message>
+        <message>
+            <source>%1, %2 free</source>
+            <translation>%1, voľné %2</translation>
+        </message>
     </context>
     <context>
         <name>PcCheck</name>
@@ -911,6 +946,10 @@
         <message>
             <source>%1 may still be able to go online. See Windows apps in Settings.</source>
             <translation>%1 sa možno môže naďalej pripájať na internet. Pozrite si Aplikácie Windows v Nastaveniach.</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on isn't there. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>Systém Windows sa nedal spustiť, pretože chýba jednotka, na ktorej je uložený. Skontrolujte, či je pripojená, reštartujte počítač a skúste to znova.</translation>
         </message>
     </context>
     <context>
@@ -1745,6 +1784,30 @@
         <message>
             <source>The PC stopped without warning while Windows was being installed, more than once, so setup is waiting for you. Try again, or start over.</source>
             <translation>Počítač sa počas inštalácie Windows viackrát bez varovania vypol, takže nastavenie čaká na vás. Skúste to znova alebo začnite odznova.</translation>
+        </message>
+        <message>
+            <source>Windows is kept on another drive in this PC, and Wild OS can't find it. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>Systém Windows je uložený na inej jednotke v tomto počítači a Wild OS ju nevie nájsť. Skontrolujte, či je pripojená, reštartujte počítač a skúste to znova.</translation>
+        </message>
+        <message>
+            <source>That drive can't be used for Windows mode any more. Choose another one.</source>
+            <translation>Túto jednotku už nemožno použiť pre režim Windows. Vyberte inú.</translation>
+        </message>
+        <message>
+            <source>That drive has a folder called wildos-winmode that Windows mode didn't make. Rename the folder, or choose another drive.</source>
+            <translation>Na tejto jednotke je priečinok wildos-winmode, ktorý nevytvoril režim Windows. Premenujte ho alebo vyberte inú jednotku.</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't make its folder on that drive. Choose another one.</source>
+            <translation>Režim Windows nemohol na tejto jednotke vytvoriť svoj priečinok. Vyberte inú.</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the drive it's kept on, which has %2.</source>
+            <translation>Režim Windows potrebuje %1 voľného miesta na jednotke, na ktorej je uložený, a tá má %2.</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the system drive too, which has %2.</source>
+            <translation>Režim Windows potrebuje %1 voľného miesta aj na systémovej jednotke a tá má %2.</translation>
         </message>
     </context>
 </TS>

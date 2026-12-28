@@ -374,5 +374,9 @@
             <source>Hang up</source>
             <translation>Ibaba ang tawag</translation>
         </message>
+        <message>
+            <source>On the call, on %1</source>
+            <translation>Nasa tawag, sa %1</translation>
+        </message>
     </context>
 </TS>

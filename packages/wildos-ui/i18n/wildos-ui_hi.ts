@@ -146,6 +146,92 @@
         </message>
     </context>
     <context>
+        <name>MobileHotspot</name>
+        <message>
+            <source>This PC has no Wi-Fi card, so it can't make a hotspot.</source>
+            <translation>इस PC में Wi-Fi कार्ड नहीं है, इसलिए यह हॉटस्पॉट नहीं बना सकता।</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can join networks but can't make a hotspot.</source>
+            <translation>इस PC का Wi-Fi कार्ड नेटवर्क से जुड़ सकता है, लेकिन हॉटस्पॉट नहीं बना सकता।</translation>
+        </message>
+        <message>
+            <source>Turn on Wi-Fi first. The hotspot uses it.</source>
+            <translation>पहले Wi-Fi चालू करें। हॉटस्पॉट इसी का उपयोग करता है।</translation>
+        </message>
+        <message>
+            <source>This PC isn't connected to anything yet, so there is no internet to share.</source>
+            <translation>यह PC अभी किसी से कनेक्ट नहीं है, इसलिए साझा करने के लिए इंटरनेट नहीं है।</translation>
+        </message>
+        <message>
+            <source>This Wi-Fi card can't share the Wi-Fi network it is connected to. Connect this PC with a network cable or a phone's USB cable, then turn the hotspot on.</source>
+            <translation>यह Wi-Fi कार्ड उस Wi-Fi नेटवर्क को साझा नहीं कर सकता जिससे यह कनेक्ट है। इस PC को नेटवर्क केबल या फ़ोन की USB केबल से कनेक्ट करें, फिर हॉटस्पॉट चालू करें।</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>चालू हो रहा है</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>बंद हो रहा है</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>चालू</translation>
+        </message>
+        <message>
+            <source>On, no devices connected</source>
+            <translation>चालू, कोई डिवाइस कनेक्ट नहीं</translation>
+        </message>
+        <message>
+            <source>On, 1 device connected</source>
+            <translation>चालू, 1 डिवाइस कनेक्ट है</translation>
+        </message>
+        <message numerus="yes">
+            <source>On, %n devices connected</source>
+            <translation>
+                <numerusform>चालू, %n डिवाइस कनेक्ट है</numerusform>
+                <numerusform>चालू, %n डिवाइस कनेक्ट हैं</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Off. It turned itself off because no devices were connected.</source>
+            <translation>बंद। कोई डिवाइस कनेक्ट न होने से यह अपने आप बंद हो गया।</translation>
+        </message>
+        <message>
+            <source>The hotspot didn't start. Try again, or choose another band.</source>
+            <translation>हॉटस्पॉट शुरू नहीं हुआ। फिर से कोशिश करें, या दूसरा बैंड चुनें।</translation>
+        </message>
+        <message>
+            <source>Off. Wi-Fi was turned off, used for something else, or the PC went to sleep.</source>
+            <translation>बंद। Wi-Fi बंद किया गया, किसी और काम में लिया गया, या PC स्लीप में चला गया।</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>बंद</translation>
+        </message>
+        <message>
+            <source>Give the hotspot a name.</source>
+            <translation>हॉटस्पॉट को कोई नाम दें।</translation>
+        </message>
+        <message>
+            <source>That name is too long.</source>
+            <translation>वह नाम बहुत लंबा है।</translation>
+        </message>
+        <message>
+            <source>Use at least 8 characters.</source>
+            <translation>कम से कम 8 अक्षर उपयोग करें।</translation>
+        </message>
+        <message>
+            <source>Use 63 characters at most.</source>
+            <translation>ज़्यादा से ज़्यादा 63 अक्षर उपयोग करें।</translation>
+        </message>
+        <message>
+            <source>Use letters without accents, digits and signs only.</source>
+            <translation>केवल अंग्रेज़ी अक्षर, अंक और चिह्न उपयोग करें।</translation>
+        </message>
+    </context>
+    <context>
         <name>NetworkAddress</name>
         <message>
             <source>This network isn't giving your PC an address</source>
@@ -372,6 +458,17 @@
         <message>
             <source>Change</source>
             <translation>बदलें</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestartCountdown</name>
+        <message>
+            <source>Restarting to finish updating</source>
+            <translation>अपडेट पूरा करने के लिए पुनः आरंभ हो रहा है</translation>
+        </message>
+        <message>
+            <source>Restarting to finish updating in %1</source>
+            <translation>अपडेट पूरा करने के लिए %1 में पुनः आरंभ होगा</translation>
         </message>
     </context>
     <context>

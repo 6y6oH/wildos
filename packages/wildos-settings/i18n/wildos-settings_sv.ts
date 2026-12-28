@@ -10619,6 +10619,14 @@
             <source>Type Telugu in English letters as it sounds</source>
             <translation>Skriv telugu med engelska bokstäver som det låter</translation>
         </message>
+        <message>
+            <source>Bangla (Jatiya 2018)</source>
+            <translation>Bengali (Jatiya 2018)</translation>
+        </message>
+        <message>
+            <source>The national keyboard, BDS 1738:2018. Press G before a vowel sign for the full vowel: G then F for আ</source>
+            <translation>Det nationella tangentbordet, BDS 1738:2018. Tryck på G före ett vokaltecken för att få hela vokalen: G och sedan F för আ</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardAdvancedPage</name>
@@ -11297,6 +11305,14 @@
             <source>Battery</source>
             <translation>Batteri</translation>
         </message>
+        <message>
+            <source>Restart countdown</source>
+            <translation>Nedräkning till omstart</translation>
+        </message>
+        <message>
+            <source>Before an update restarts this PC, also over the screen saver</source>
+            <translation>Innan en uppdatering startar om datorn, även ovanpå skärmsläckaren</translation>
+        </message>
     </context>
     <context>
         <name>LockScreenPage</name>
@@ -11650,6 +11666,169 @@
         <message>
             <source>Cancel</source>
             <translation>Avbryt</translation>
+        </message>
+    </context>
+    <context>
+        <name>MobileHotspotPage</name>
+        <message>
+            <source>2.4 GHz</source>
+            <translation>2,4 GHz</translation>
+        </message>
+        <message>
+            <source>5 GHz</source>
+            <translation>5 GHz</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Try again.</source>
+            <translation>Ingenting ändrades. Försök igen.</translation>
+        </message>
+        <message>
+            <source>That didn't work</source>
+            <translation>Det fungerade inte</translation>
+        </message>
+        <message>
+            <source>The hotspot can't be turned on yet</source>
+            <translation>Surfzonen kan inte aktiveras än</translation>
+        </message>
+        <message>
+            <source>This PC can't make a hotspot</source>
+            <translation>Den här datorn kan inte skapa en surfzon</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Mobil surfzon</translation>
+        </message>
+        <message>
+            <source>%1. Sharing %2.</source>
+            <translation>%1. Delar %2.</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi with phones, tablets and other PCs.</source>
+            <translation>Dela datorns internet via Wi-Fi med telefoner, surfplattor och andra datorer.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>På</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Av</translation>
+        </message>
+        <message>
+            <source>Joining the hotspot</source>
+            <translation>Anslut till surfzonen</translation>
+        </message>
+        <message>
+            <source>Network name</source>
+            <translation>Nätverksnamn</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Lösenord</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Dölj</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Visa</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Ändra</translation>
+        </message>
+        <message>
+            <source>QR code to join the hotspot</source>
+            <translation>QR-kod för att ansluta till surfzonen</translation>
+        </message>
+        <message>
+            <source>Point a phone's camera here to join</source>
+            <translation>Rikta en telefons kamera hit för att ansluta</translation>
+        </message>
+        <message>
+            <source>Options</source>
+            <translation>Alternativ</translation>
+        </message>
+        <message>
+            <source>Band</source>
+            <translation>Frekvensband</translation>
+        </message>
+        <message>
+            <source>The hotspot has to use the same band as the Wi-Fi network this PC is on.</source>
+            <translation>Surfzonen måste använda samma frekvensband som Wi-Fi-nätverket som datorn är ansluten till.</translation>
+        </message>
+        <message>
+            <source>5 GHz is faster nearby. 2.4 GHz reaches further and works with every device.</source>
+            <translation>5 GHz är snabbare på nära håll. 2,4 GHz når längre och fungerar med alla enheter.</translation>
+        </message>
+        <message>
+            <source>Any available</source>
+            <translation>Valfritt tillgängligt</translation>
+        </message>
+        <message>
+            <source>Turn off when no devices are connected</source>
+            <translation>Stäng av när inga enheter är anslutna</translation>
+        </message>
+        <message>
+            <source>Saves power. The hotspot never turns on by itself.</source>
+            <translation>Sparar ström. Surfzonen slås aldrig på av sig själv.</translation>
+        </message>
+        <message>
+            <source>After 5 minutes</source>
+            <translation>Efter 5 minuter</translation>
+        </message>
+        <message>
+            <source>After 15 minutes</source>
+            <translation>Efter 15 minuter</translation>
+        </message>
+        <message>
+            <source>After 1 hour</source>
+            <translation>Efter 1 timme</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>Aldrig</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall keeps them out of this PC's shared files and everything else on it.</source>
+            <translation>Enheter som ansluter använder datorns internet, även dess VPN när det är på. Brandväggen hindrar dem från att komma åt datorns delade filer och allt annat på den.</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall is off, so they can also reach anything this PC shares.</source>
+            <translation>Enheter som ansluter använder datorns internet, även dess VPN när det är på. Brandväggen är av, så de kan också komma åt allt som datorn delar.</translation>
+        </message>
+        <message>
+            <source>Disconnect from %1?</source>
+            <translation>Koppla från %1?</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can't stay on a network while it makes a hotspot. The PC leaves %1 while the hotspot is on and keeps using %2 for its internet. It joins %1 again when you turn the hotspot off.</source>
+            <translation>Datorns Wi-Fi-kort kan inte vara kvar på ett nätverk medan det skapar en surfzon. Datorn lämnar %1 medan surfzonen är på och fortsätter använda %2 för internet. Den ansluter till %1 igen när du stänger av surfzonen.</translation>
+        </message>
+        <message>
+            <source>Turn on hotspot</source>
+            <translation>Aktivera surfzon</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Avbryt</translation>
+        </message>
+        <message>
+            <source>Hotspot name and password</source>
+            <translation>Surfzonens namn och lösenord</translation>
+        </message>
+        <message>
+            <source>Devices that are connected now have to join again with the new details.</source>
+            <translation>Enheter som är anslutna nu måste ansluta igen med de nya uppgifterna.</translation>
+        </message>
+        <message>
+            <source>Anyone with the password can use this PC's internet.</source>
+            <translation>Alla som har lösenordet kan använda datorns internet.</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Spara</translation>
         </message>
     </context>
     <context>
@@ -12514,6 +12693,14 @@
             <source>Needs the password to be remembered</source>
             <translation>Lösenordet måste sparas</translation>
         </message>
+        <message>
+            <source>Notice sign-in pages</source>
+            <translation>Upptäck inloggningssidor</translation>
+        </message>
+        <message>
+            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
+            <translation>För Wi-Fi på hotell och kaféer. Frågar wildos.io varje gång du ansluter till ett Wi-Fi-nätverk och skickar ingenting om dig.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12620,6 +12807,22 @@
         <message>
             <source>Use this one first</source>
             <translation>Använd den här först</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>Det här nätverket kräver att du loggar in.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Öppna inloggningssidan</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Mobil surfzon</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>Dela datorns internet via Wi-Fi</translation>
         </message>
     </context>
     <context>
@@ -12768,6 +12971,10 @@
             <source>The VPN was not changed</source>
             <translation>VPN-anslutningen ändrades inte</translation>
         </message>
+        <message>
+            <source>The sign-in page choice was not changed</source>
+            <translation>Valet för inloggningssidor ändrades inte</translation>
+        </message>
     </context>
     <context>
         <name>NetworkSummary</name>
@@ -12802,6 +13009,10 @@
         <message>
             <source>Wired connection</source>
             <translation>Trådbunden anslutning</translation>
+        </message>
+        <message>
+            <source>Sign-in needed</source>
+            <translation>Inloggning krävs</translation>
         </message>
     </context>
     <context>
@@ -14059,6 +14270,14 @@
             <source>Find out why the internet, sound or updates don't work</source>
             <translation>Ta reda på varför internet, ljud eller uppdateringar inte fungerar</translation>
         </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Mobil surfzon</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>Dela datorns internet via Wi-Fi</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -14097,10 +14316,6 @@
         <message>
             <source>Connected</source>
             <translation>Ansluten</translation>
-        </message>
-        <message>
-            <source>On your phone, open Settings &gt; Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
-            <translation>Öppna Inställningar &gt; Dator på din telefon och välj Parkoppla. Ha Bluetooth på och båda på samma Wi-Fi, eller anslut dem med en kabel.</translation>
         </message>
         <message>
             <source>Link with %1?</source>
@@ -14153,6 +14368,10 @@
         <message>
             <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>Nätverket är markerat som Hem där också, i Inställningar &gt; Sekretess och säkerhet &gt; Brandvägg.</translation>
+        </message>
+        <message>
+            <source>On your phone, open Settings &gt; Computer and choose Pair. On Android, open Wild OS Link and choose Link a PC. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
+            <translation>Öppna Inställningar &gt; Dator på din telefon och välj Parkoppla. På Android öppnar du Wild OS Link och väljer Länka en dator. Ha Bluetooth på och båda på samma Wi-Fi, eller anslut dem med en kabel.</translation>
         </message>
     </context>
     <context>
@@ -14608,10 +14827,6 @@
             <translation>Se telefonens aviseringar, sms och samtal här, dela Urklipp och filer, och använd den som surfzon. Länka en annan Wild OS-dator för att kopiera på den ena och klistra in på den andra, och skicka filer mellan dem. Det fungerar direkt mellan de två, utan konto.</translation>
         </message>
         <message>
-            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
-            <translation>Länkade enheter är experimentellt. Telefoner behöver Wild OS Mobile, och datorer måste vara på ett nätverk markerat som Hem.</translation>
-        </message>
-        <message>
             <source>Link a device</source>
             <translation>Länka en enhet</translation>
         </message>
@@ -14662,6 +14877,22 @@
         <message>
             <source>The two PCs forget each other, on both sides. You can link them again at any time.</source>
             <translation>De två datorerna glömmer varandra, på båda sidor. Du kan länka dem igen när som helst.</translation>
+        </message>
+        <message>
+            <source>Linked devices is experimental. Phones need Wild OS Mobile, or the Wild OS Link app on Android. PCs need to be on a network marked Home.</source>
+            <translation>Länkade enheter är experimentellt. Telefoner behöver Wild OS Mobile, eller appen Wild OS Link på Android. Datorer måste vara på ett nätverk markerat som Hem.</translation>
+        </message>
+        <message>
+            <source>Android</source>
+            <translation>Android</translation>
+        </message>
+        <message>
+            <source>See who is calling, answer or decline, and reply to texts. The call itself stays on the phone</source>
+            <translation>Se vem som ringer, svara eller avvisa, och svara på sms. Själva samtalet stannar på telefonen</translation>
+        </message>
+        <message>
+            <source>Copy here, paste on the phone. To send the phone's, tap Send clipboard there</source>
+            <translation>Kopiera här, klistra in på telefonen. Tryck på Skicka urklipp på telefonen för att skicka det som finns där</translation>
         </message>
     </context>
     <context>
@@ -26248,6 +26479,10 @@
         <message>
             <source>Border colour</source>
             <translation>Ramfärg</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on wasn't there</source>
+            <translation>Windows kunde inte starta eftersom enheten det finns på saknades</translation>
         </message>
     </context>
     <context>

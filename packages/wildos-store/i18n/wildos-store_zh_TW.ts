@@ -1303,6 +1303,38 @@
             <source>Right-click a game to play, hide or uninstall it</source>
             <translation>以滑鼠右鍵按一下遊戲，即可開始、隱藏或解除安裝</translation>
         </message>
+        <message>
+            <source>A browser you can set up your way</source>
+            <translation>可依您的喜好設定的瀏覽器</translation>
+        </message>
+        <message>
+            <source>Vivaldi is a web browser built on the same engine as Chrome, with tabs that stack and tile, a built-in mail client and calendar, and almost everything in it can be moved or turned off. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Vivaldi 是一款網頁瀏覽器，採用與 Chrome 相同的引擎，分頁可以堆疊和並排，內建郵件用戶端和行事曆，幾乎所有項目都可以移動或關閉。它可以從 Edge 或 Chrome 匯入您的書籤和密碼。</translation>
+        </message>
+        <message>
+            <source>A browser with a built-in VPN</source>
+            <translation>內建 VPN 的瀏覽器</translation>
+        </message>
+        <message>
+            <source>Opera is a web browser built on the same engine as Chrome, with a free browser VPN, an ad blocker and messengers in its sidebar. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Opera 是一款網頁瀏覽器，採用與 Chrome 相同的引擎，提供免費的瀏覽器 VPN、廣告封鎖工具，並在側邊欄中整合了即時通訊工具。它可以從 Edge 或 Chrome 匯入您的書籤和密碼。</translation>
+        </message>
+        <message>
+            <source>Google's web browser</source>
+            <translation>Google 的網頁瀏覽器</translation>
+        </message>
+        <message>
+            <source>Google Chrome is Google's web browser. Sign in with your Google account and your bookmarks, passwords and extensions come with you.</source>
+            <translation>Google Chrome 是 Google 的網頁瀏覽器。使用您的 Google 帳戶登入後，書籤、密碼和擴充功能都會隨之同步。</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>相機</translation>
+        </message>
+        <message>
+            <source>Photos and videos.</source>
+            <translation>相片和影片。</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

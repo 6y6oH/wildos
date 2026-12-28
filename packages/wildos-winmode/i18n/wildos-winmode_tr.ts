@@ -191,6 +191,25 @@
             <source>Wild OS is in a virtual machine without it. Switch on nested virtualisation in the virtual machine's settings, then check again</source>
             <translation>Wild OS, bunun bulunmadığı bir sanal makinede. Sanal makinenin ayarlarında iç içe sanallaştırmayı açın, ardından yeniden denetleyin</translation>
         </message>
+        <message>
+            <source>About %1 needed. Windows goes on %2</source>
+            <translation>Yaklaşık %1 gerekir. Windows'un konumu: %2</translation>
+        </message>
+        <message>
+            <source>About %1 needed. The system drive is too full, so Windows goes on %2</source>
+            <translation>Yaklaşık %1 gerekir. Sistem sürücüsü çok dolu olduğundan Windows şuraya kurulur: %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveName</name>
+        <message>
+            <source>System drive</source>
+            <translation>Sistem sürücüsü</translation>
+        </message>
+        <message>
+            <source>Home drive</source>
+            <translation>Kişisel klasörler sürücüsü</translation>
+        </message>
     </context>
     <context>
         <name>KeyField</name>
@@ -604,6 +623,22 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>Otomatik, bu bilgisayarda Windows'a hiçbir şey vermez. Bunun yerine "%1" seçeneğini seçin.</translation>
         </message>
+        <message>
+            <source>Keep Windows on</source>
+            <translation>Windows'un konumu</translation>
+        </message>
+        <message>
+            <source>The system drive has only %1 free. Windows needs about %2, and can't move later.</source>
+            <translation>Sistem sürücüsünde yalnızca %1 boş. Windows için yaklaşık %2 gerekir ve daha sonra taşınamaz.</translation>
+        </message>
+        <message>
+            <source>Windows needs about %1, and can't move to another drive later.</source>
+            <translation>Windows için yaklaşık %1 gerekir ve daha sonra başka bir sürücüye taşınamaz.</translation>
+        </message>
+        <message>
+            <source>%1, %2 free</source>
+            <translation>%1, %2 boş</translation>
+        </message>
     </context>
     <context>
         <name>PcCheck</name>
@@ -911,6 +946,10 @@
         <message>
             <source>%1 may still be able to go online. See Windows apps in Settings.</source>
             <translation>%1 hâlâ internete bağlanabiliyor olabilir. Ayarlar'da Windows uygulamaları bölümüne bakın.</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on isn't there. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>Bulunduğu sürücü yerinde olmadığı için Windows başlatılamadı. Sürücünün bağlı olduğunu kontrol edin, bilgisayarı yeniden başlatın ve yeniden deneyin.</translation>
         </message>
     </context>
     <context>
@@ -1745,6 +1784,30 @@
         <message>
             <source>The PC stopped without warning while Windows was being installed, more than once, so setup is waiting for you. Try again, or start over.</source>
             <translation>Windows yüklenirken bilgisayar birden fazla kez uyarı vermeden kapandı, bu yüzden kurulum sizi bekliyor. Yeniden deneyin veya baştan başlayın.</translation>
+        </message>
+        <message>
+            <source>Windows is kept on another drive in this PC, and Wild OS can't find it. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>Windows bu bilgisayardaki başka bir sürücüde bulunuyor ve Wild OS o sürücüyü bulamıyor. Sürücünün bağlı olduğunu kontrol edin, bilgisayarı yeniden başlatın ve yeniden deneyin.</translation>
+        </message>
+        <message>
+            <source>That drive can't be used for Windows mode any more. Choose another one.</source>
+            <translation>Bu sürücü artık Windows modu için kullanılamaz. Başka bir sürücü seçin.</translation>
+        </message>
+        <message>
+            <source>That drive has a folder called wildos-winmode that Windows mode didn't make. Rename the folder, or choose another drive.</source>
+            <translation>Bu sürücüde Windows modunun oluşturmadığı wildos-winmode adlı bir klasör var. Klasörü yeniden adlandırın veya başka bir sürücü seçin.</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't make its folder on that drive. Choose another one.</source>
+            <translation>Windows modu bu sürücüde klasörünü oluşturamadı. Başka bir sürücü seçin.</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the drive it's kept on, which has %2.</source>
+            <translation>Windows modu, bulunduğu sürücüde %1 boş alan gerektirir, ancak orada %2 var.</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the system drive too, which has %2.</source>
+            <translation>Windows modu sistem sürücüsünde de %1 boş alan gerektirir, ancak orada %2 var.</translation>
         </message>
     </context>
 </TS>

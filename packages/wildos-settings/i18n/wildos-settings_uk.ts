@@ -10627,6 +10627,14 @@
             <source>Type Telugu in English letters as it sounds</source>
             <translation>Вводьте телугу англійськими літерами так, як звучить</translation>
         </message>
+        <message>
+            <source>Bangla (Jatiya 2018)</source>
+            <translation>Бенгальська (Jatiya 2018)</translation>
+        </message>
+        <message>
+            <source>The national keyboard, BDS 1738:2018. Press G before a vowel sign for the full vowel: G then F for আ</source>
+            <translation>Національна розкладка, BDS 1738:2018. Щоб увести самостійну голосну, натисніть G перед знаком голосної: G, потім F для আ</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardAdvancedPage</name>
@@ -11305,6 +11313,14 @@
             <source>Battery</source>
             <translation>Акумулятор</translation>
         </message>
+        <message>
+            <source>Restart countdown</source>
+            <translation>Зворотний відлік до перезавантаження</translation>
+        </message>
+        <message>
+            <source>Before an update restarts this PC, also over the screen saver</source>
+            <translation>Перед перезавантаженням цього ПК для оновлення, зокрема поверх заставки</translation>
+        </message>
     </context>
     <context>
         <name>LockScreenPage</name>
@@ -11658,6 +11674,169 @@
         <message>
             <source>Cancel</source>
             <translation>Скасувати</translation>
+        </message>
+    </context>
+    <context>
+        <name>MobileHotspotPage</name>
+        <message>
+            <source>2.4 GHz</source>
+            <translation>2,4 ГГц</translation>
+        </message>
+        <message>
+            <source>5 GHz</source>
+            <translation>5 ГГц</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Try again.</source>
+            <translation>Нічого не змінено. Повторіть спробу.</translation>
+        </message>
+        <message>
+            <source>That didn't work</source>
+            <translation>Не вдалося</translation>
+        </message>
+        <message>
+            <source>The hotspot can't be turned on yet</source>
+            <translation>Точку доступу поки не можна ввімкнути</translation>
+        </message>
+        <message>
+            <source>This PC can't make a hotspot</source>
+            <translation>Цей ПК не може створити точку доступу</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Мобільна точка доступу</translation>
+        </message>
+        <message>
+            <source>%1. Sharing %2.</source>
+            <translation>%1. Джерело інтернету: %2.</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi with phones, tablets and other PCs.</source>
+            <translation>Діліться інтернетом цього ПК через Wi-Fi з телефонами, планшетами та іншими ПК.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Увімк.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Вимк.</translation>
+        </message>
+        <message>
+            <source>Joining the hotspot</source>
+            <translation>Підключення до точки доступу</translation>
+        </message>
+        <message>
+            <source>Network name</source>
+            <translation>Назва мережі</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Пароль</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Сховати</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Показати</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Змінити</translation>
+        </message>
+        <message>
+            <source>QR code to join the hotspot</source>
+            <translation>QR-код для підключення до точки доступу</translation>
+        </message>
+        <message>
+            <source>Point a phone's camera here to join</source>
+            <translation>Щоб підключитися, наведіть сюди камеру телефона</translation>
+        </message>
+        <message>
+            <source>Options</source>
+            <translation>Параметри</translation>
+        </message>
+        <message>
+            <source>Band</source>
+            <translation>Діапазон</translation>
+        </message>
+        <message>
+            <source>The hotspot has to use the same band as the Wi-Fi network this PC is on.</source>
+            <translation>Точка доступу має працювати в тому самому діапазоні, що й мережа Wi-Fi, до якої підключено цей ПК.</translation>
+        </message>
+        <message>
+            <source>5 GHz is faster nearby. 2.4 GHz reaches further and works with every device.</source>
+            <translation>5 ГГц швидше на близькій відстані. 2,4 ГГц сягає далі й підходить для всіх пристроїв.</translation>
+        </message>
+        <message>
+            <source>Any available</source>
+            <translation>Будь-який доступний</translation>
+        </message>
+        <message>
+            <source>Turn off when no devices are connected</source>
+            <translation>Вимикати, коли немає підключених пристроїв</translation>
+        </message>
+        <message>
+            <source>Saves power. The hotspot never turns on by itself.</source>
+            <translation>Заощаджує енергію. Точка доступу ніколи не вмикається сама.</translation>
+        </message>
+        <message>
+            <source>After 5 minutes</source>
+            <translation>Через 5 хвилин</translation>
+        </message>
+        <message>
+            <source>After 15 minutes</source>
+            <translation>Через 15 хвилин</translation>
+        </message>
+        <message>
+            <source>After 1 hour</source>
+            <translation>Через 1 годину</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>Ніколи</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall keeps them out of this PC's shared files and everything else on it.</source>
+            <translation>Підключені пристрої використовують інтернет цього ПК, зокрема його VPN, якщо він увімкнений. Брандмауер не пускає їх до спільних файлів і всього іншого на цьому ПК.</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall is off, so they can also reach anything this PC shares.</source>
+            <translation>Підключені пристрої використовують інтернет цього ПК, зокрема його VPN, якщо він увімкнений. Брандмауер вимкнено, тому їм доступне й усе, до чого цей ПК надав спільний доступ.</translation>
+        </message>
+        <message>
+            <source>Disconnect from %1?</source>
+            <translation>Відключитися від %1?</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can't stay on a network while it makes a hotspot. The PC leaves %1 while the hotspot is on and keeps using %2 for its internet. It joins %1 again when you turn the hotspot off.</source>
+            <translation>Карта Wi-Fi цього ПК не може залишатися в мережі, поки створює точку доступу. Поки точку доступу ввімкнено, ПК відключиться від %1 й отримуватиме інтернет через %2. Коли ви вимкнете точку доступу, він знову підключиться до %1.</translation>
+        </message>
+        <message>
+            <source>Turn on hotspot</source>
+            <translation>Увімкнути точку доступу</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Скасувати</translation>
+        </message>
+        <message>
+            <source>Hotspot name and password</source>
+            <translation>Назва й пароль точки доступу</translation>
+        </message>
+        <message>
+            <source>Devices that are connected now have to join again with the new details.</source>
+            <translation>Підключені зараз пристрої доведеться підключити знову з новими даними.</translation>
+        </message>
+        <message>
+            <source>Anyone with the password can use this PC's internet.</source>
+            <translation>Кожен, хто знає пароль, може користуватися інтернетом цього ПК.</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Зберегти</translation>
         </message>
     </context>
     <context>
@@ -12522,6 +12701,14 @@
             <source>Needs the password to be remembered</source>
             <translation>Потрібно запам'ятати пароль</translation>
         </message>
+        <message>
+            <source>Notice sign-in pages</source>
+            <translation>Виявляти сторінки входу</translation>
+        </message>
+        <message>
+            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
+            <translation>Для Wi-Fi у готелях і кафе. Під час кожного підключення до мережі Wi-Fi надсилає запит до wildos.io і нічого не повідомляє про вас.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12628,6 +12815,22 @@
         <message>
             <source>Use this one first</source>
             <translation>Використовувати першим</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>Ця мережа вимагає входу.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Відкрити сторінку входу</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Мобільна точка доступу</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>Ділитися інтернетом цього ПК через Wi-Fi</translation>
         </message>
     </context>
     <context>
@@ -12776,6 +12979,10 @@
             <source>The VPN was not changed</source>
             <translation>VPN не змінено</translation>
         </message>
+        <message>
+            <source>The sign-in page choice was not changed</source>
+            <translation>Параметр сторінок входу не змінено</translation>
+        </message>
     </context>
     <context>
         <name>NetworkSummary</name>
@@ -12810,6 +13017,10 @@
         <message>
             <source>Wired connection</source>
             <translation>Дротове підключення</translation>
+        </message>
+        <message>
+            <source>Sign-in needed</source>
+            <translation>Потрібен вхід</translation>
         </message>
     </context>
     <context>
@@ -14067,6 +14278,14 @@
             <source>Find out why the internet, sound or updates don't work</source>
             <translation>Дізнайтеся, чому не працює інтернет, звук або оновлення</translation>
         </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Мобільна точка доступу</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>Ділитися інтернетом цього ПК через Wi-Fi</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -14105,10 +14324,6 @@
         <message>
             <source>Connected</source>
             <translation>Підключено</translation>
-        </message>
-        <message>
-            <source>On your phone, open Settings &gt; Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
-            <translation>На телефоні відкрийте «Параметри &gt; Комп'ютер» і виберіть «З'єднати». Тримайте Bluetooth увімкненим і обидва пристрої в одній мережі Wi-Fi або з'єднайте їх кабелем.</translation>
         </message>
         <message>
             <source>Link with %1?</source>
@@ -14161,6 +14376,10 @@
         <message>
             <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>Цю мережу й на ньому позначено як «Домашня» у розділі «Параметри &gt; Конфіденційність і захист &gt; Брандмауер».</translation>
+        </message>
+        <message>
+            <source>On your phone, open Settings &gt; Computer and choose Pair. On Android, open Wild OS Link and choose Link a PC. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
+            <translation>На телефоні відкрийте «Параметри &gt; Комп'ютер» і виберіть «Створити пару». На Android відкрийте Wild OS Link і виберіть «Пов'язати ПК». Не вимикайте Bluetooth і підключіть обидва пристрої до однієї мережі Wi-Fi або з'єднайте їх кабелем.</translation>
         </message>
     </context>
     <context>
@@ -14616,10 +14835,6 @@
             <translation>Переглядайте тут сповіщення, повідомлення й дзвінки телефона, діліться буфером обміну й файлами та використовуйте його як точку доступу. Пов'яжіть інший ПК з Wild OS, щоб копіювати на одному й вставляти на іншому та надсилати файли між ними. Усе працює безпосередньо між двома пристроями, без облікового запису.</translation>
         </message>
         <message>
-            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
-            <translation>Пов'язані пристрої експериментальні. Телефонам потрібна Wild OS Mobile, а ПК мають бути в мережі, позначеній як «Домашня».</translation>
-        </message>
-        <message>
             <source>Link a device</source>
             <translation>Пов'язати пристрій</translation>
         </message>
@@ -14670,6 +14885,22 @@
         <message>
             <source>The two PCs forget each other, on both sides. You can link them again at any time.</source>
             <translation>Обидва ПК забудуть одне одного з обох боків. Ви можете знову пов'язати їх будь-коли.</translation>
+        </message>
+        <message>
+            <source>Linked devices is experimental. Phones need Wild OS Mobile, or the Wild OS Link app on Android. PCs need to be on a network marked Home.</source>
+            <translation>Функція «Пов'язані пристрої» експериментальна. На телефоні потрібна Wild OS Mobile або програма Wild OS Link для Android. ПК мають бути в мережі, позначеній як «Домашня».</translation>
+        </message>
+        <message>
+            <source>Android</source>
+            <translation>Android</translation>
+        </message>
+        <message>
+            <source>See who is calling, answer or decline, and reply to texts. The call itself stays on the phone</source>
+            <translation>Дивіться, хто телефонує, приймайте й відхиляйте виклики, відповідайте на повідомлення. Сама розмова триває на телефоні</translation>
+        </message>
+        <message>
+            <source>Copy here, paste on the phone. To send the phone's, tap Send clipboard there</source>
+            <translation>Скопіюйте тут і вставте на телефоні. Щоб надіслати буфер обміну телефона, торкніться на ньому «Надіслати буфер обміну»</translation>
         </message>
     </context>
     <context>
@@ -26266,6 +26497,10 @@
         <message>
             <source>Border colour</source>
             <translation>Колір рамки</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on wasn't there</source>
+            <translation>Windows не вдалося запустити, бо диск, на якому вона зберігається, був відсутній</translation>
         </message>
     </context>
     <context>

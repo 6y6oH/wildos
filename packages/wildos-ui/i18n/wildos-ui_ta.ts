@@ -146,6 +146,92 @@
         </message>
     </context>
     <context>
+        <name>MobileHotspot</name>
+        <message>
+            <source>This PC has no Wi-Fi card, so it can't make a hotspot.</source>
+            <translation>இந்தக் கணினியில் Wi-Fi கார்டு இல்லை, எனவே இதனால் ஹாட்ஸ்பாட்டை உருவாக்க முடியாது.</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can join networks but can't make a hotspot.</source>
+            <translation>இந்தக் கணினியின் Wi-Fi கார்டால் நெட்வொர்க்குகளில் இணைய முடியும், ஆனால் ஹாட்ஸ்பாட்டை உருவாக்க முடியாது.</translation>
+        </message>
+        <message>
+            <source>Turn on Wi-Fi first. The hotspot uses it.</source>
+            <translation>முதலில் Wi-Fi ஐ இயக்கவும். ஹாட்ஸ்பாட் அதைப் பயன்படுத்துகிறது.</translation>
+        </message>
+        <message>
+            <source>This PC isn't connected to anything yet, so there is no internet to share.</source>
+            <translation>இந்தக் கணினி இன்னும் எதனுடனும் இணைக்கப்படவில்லை, எனவே பகிர இணையம் இல்லை.</translation>
+        </message>
+        <message>
+            <source>This Wi-Fi card can't share the Wi-Fi network it is connected to. Connect this PC with a network cable or a phone's USB cable, then turn the hotspot on.</source>
+            <translation>இந்த Wi-Fi கார்டால் தான் இணைந்துள்ள Wi-Fi நெட்வொர்க்கைப் பகிர முடியாது. நெட்வொர்க் கேபிள் அல்லது ஃபோனின் USB கேபிள் மூலம் இந்தக் கணினியை இணைத்து, பிறகு ஹாட்ஸ்பாட்டை இயக்கவும்.</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>இயக்குகிறது</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>முடக்குகிறது</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>இயக்கத்தில்</translation>
+        </message>
+        <message>
+            <source>On, no devices connected</source>
+            <translation>இயக்கத்தில், சாதனங்கள் எதுவும் இணைக்கப்படவில்லை</translation>
+        </message>
+        <message>
+            <source>On, 1 device connected</source>
+            <translation>இயக்கத்தில், 1 சாதனம் இணைக்கப்பட்டுள்ளது</translation>
+        </message>
+        <message numerus="yes">
+            <source>On, %n devices connected</source>
+            <translation>
+                <numerusform>இயக்கத்தில், %n சாதனம் இணைக்கப்பட்டுள்ளது</numerusform>
+                <numerusform>இயக்கத்தில், %n சாதனங்கள் இணைக்கப்பட்டுள்ளன</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Off. It turned itself off because no devices were connected.</source>
+            <translation>முடக்கத்தில். சாதனங்கள் எதுவும் இணைக்கப்படாததால் தானாக முடங்கியது.</translation>
+        </message>
+        <message>
+            <source>The hotspot didn't start. Try again, or choose another band.</source>
+            <translation>ஹாட்ஸ்பாட் தொடங்கவில்லை. மீண்டும் முயலவும், அல்லது வேறு அலைவரிசையைத் தேர்ந்தெடுக்கவும்.</translation>
+        </message>
+        <message>
+            <source>Off. Wi-Fi was turned off, used for something else, or the PC went to sleep.</source>
+            <translation>முடக்கத்தில். Wi-Fi முடக்கப்பட்டது, வேறொன்றுக்குப் பயன்படுத்தப்பட்டது, அல்லது கணினி உறக்கத்துக்குச் சென்றது.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>முடக்கத்தில்</translation>
+        </message>
+        <message>
+            <source>Give the hotspot a name.</source>
+            <translation>ஹாட்ஸ்பாட்டுக்கு ஒரு பெயரிடவும்.</translation>
+        </message>
+        <message>
+            <source>That name is too long.</source>
+            <translation>அந்தப் பெயர் மிக நீளமாக உள்ளது.</translation>
+        </message>
+        <message>
+            <source>Use at least 8 characters.</source>
+            <translation>குறைந்தது 8 எழுத்துகளைப் பயன்படுத்தவும்.</translation>
+        </message>
+        <message>
+            <source>Use 63 characters at most.</source>
+            <translation>அதிகபட்சம் 63 எழுத்துகளைப் பயன்படுத்தவும்.</translation>
+        </message>
+        <message>
+            <source>Use letters without accents, digits and signs only.</source>
+            <translation>ஆங்கில எழுத்துகள், எண்கள், குறிகளை மட்டும் பயன்படுத்தவும்.</translation>
+        </message>
+    </context>
+    <context>
         <name>NetworkAddress</name>
         <message>
             <source>This network isn't giving your PC an address</source>
@@ -372,6 +458,17 @@
         <message>
             <source>Change</source>
             <translation>மாற்று</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestartCountdown</name>
+        <message>
+            <source>Restarting to finish updating</source>
+            <translation>புதுப்பிப்பை முடிக்க மறுதொடக்கம் செய்கிறது</translation>
+        </message>
+        <message>
+            <source>Restarting to finish updating in %1</source>
+            <translation>புதுப்பிப்பை முடிக்க %1 இல் மறுதொடக்கம் ஆகும்</translation>
         </message>
     </context>
     <context>

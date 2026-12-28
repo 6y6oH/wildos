@@ -191,6 +191,25 @@
             <source>Wild OS is in a virtual machine without it. Switch on nested virtualisation in the virtual machine's settings, then check again</source>
             <translation>Wild OS on virtuaalikoneessa, jossa sitä ei ole. Ota sisäkkäinen virtualisointi käyttöön virtuaalikoneen asetuksissa ja tarkista uudelleen</translation>
         </message>
+        <message>
+            <source>About %1 needed. Windows goes on %2</source>
+            <translation>Tarvitaan noin %1. Windowsin sijainti: %2</translation>
+        </message>
+        <message>
+            <source>About %1 needed. The system drive is too full, so Windows goes on %2</source>
+            <translation>Tarvitaan noin %1. Järjestelmäasema on liian täynnä, joten Windowsin sijainti on: %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveName</name>
+        <message>
+            <source>System drive</source>
+            <translation>Järjestelmäasema</translation>
+        </message>
+        <message>
+            <source>Home drive</source>
+            <translation>Kotiasema</translation>
+        </message>
     </context>
     <context>
         <name>KeyField</name>
@@ -604,6 +623,22 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>Automaattinen ei anna Windowsille mitään tässä tietokoneessa. Valitse sen sijaan ”%1”.</translation>
         </message>
+        <message>
+            <source>Keep Windows on</source>
+            <translation>Windowsin sijainti</translation>
+        </message>
+        <message>
+            <source>The system drive has only %1 free. Windows needs about %2, and can't move later.</source>
+            <translation>Järjestelmäasemalla on vain %1 vapaana. Windows tarvitsee noin %2, eikä sitä voi siirtää myöhemmin.</translation>
+        </message>
+        <message>
+            <source>Windows needs about %1, and can't move to another drive later.</source>
+            <translation>Windows tarvitsee noin %1, eikä sitä voi siirtää myöhemmin toiselle asemalle.</translation>
+        </message>
+        <message>
+            <source>%1, %2 free</source>
+            <translation>%1, %2 vapaana</translation>
+        </message>
     </context>
     <context>
         <name>PcCheck</name>
@@ -911,6 +946,10 @@
         <message>
             <source>%1 may still be able to go online. See Windows apps in Settings.</source>
             <translation>%1 voi ehkä yhä päästä verkkoon. Katso Windows-sovellukset asetuksista.</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on isn't there. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>Windowsia ei voitu käynnistää, koska asema, jolla se on, ei ole paikalla. Tarkista, että asema on yhdistetty, käynnistä tietokone uudelleen ja yritä sitten uudelleen.</translation>
         </message>
     </context>
     <context>
@@ -1745,6 +1784,30 @@
         <message>
             <source>The PC stopped without warning while Windows was being installed, more than once, so setup is waiting for you. Try again, or start over.</source>
             <translation>Tietokone sammui varoittamatta useammin kuin kerran Windowsin asennuksen aikana, joten asennus odottaa sinua. Yritä uudelleen tai aloita alusta.</translation>
+        </message>
+        <message>
+            <source>Windows is kept on another drive in this PC, and Wild OS can't find it. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>Windows on tämän tietokoneen toisella asemalla, eikä Wild OS löydä sitä. Tarkista, että asema on yhdistetty, käynnistä tietokone uudelleen ja yritä sitten uudelleen.</translation>
+        </message>
+        <message>
+            <source>That drive can't be used for Windows mode any more. Choose another one.</source>
+            <translation>Tätä asemaa ei voi enää käyttää Windows-tilaan. Valitse toinen.</translation>
+        </message>
+        <message>
+            <source>That drive has a folder called wildos-winmode that Windows mode didn't make. Rename the folder, or choose another drive.</source>
+            <translation>Asemalla on wildos-winmode-niminen kansio, jota Windows-tila ei ole luonut. Nimeä kansio uudelleen tai valitse toinen asema.</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't make its folder on that drive. Choose another one.</source>
+            <translation>Windows-tila ei voinut luoda kansiotaan tälle asemalle. Valitse toinen.</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the drive it's kept on, which has %2.</source>
+            <translation>Windows-tila tarvitsee %1 vapaata tilaa asemalla, jolla se on. Vapaana on %2.</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the system drive too, which has %2.</source>
+            <translation>Windows-tila tarvitsee %1 vapaata tilaa myös järjestelmäasemalla. Vapaana on %2.</translation>
         </message>
     </context>
 </TS>

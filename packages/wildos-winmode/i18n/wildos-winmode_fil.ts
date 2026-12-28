@@ -191,6 +191,25 @@
             <source>Wild OS is in a virtual machine without it. Switch on nested virtualisation in the virtual machine's settings, then check again</source>
             <translation>Nasa virtual machine na wala nito ang Wild OS. I-on ang nested virtualization sa mga setting ng virtual machine, pagkatapos ay suriin ulit</translation>
         </message>
+        <message>
+            <source>About %1 needed. Windows goes on %2</source>
+            <translation>Mga %1 ang kailangan. Ilalagay ang Windows sa %2</translation>
+        </message>
+        <message>
+            <source>About %1 needed. The system drive is too full, so Windows goes on %2</source>
+            <translation>Mga %1 ang kailangan. Masyadong puno ang system drive, kaya ilalagay ang Windows sa %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveName</name>
+        <message>
+            <source>System drive</source>
+            <translation>System drive</translation>
+        </message>
+        <message>
+            <source>Home drive</source>
+            <translation>Home drive</translation>
+        </message>
     </context>
     <context>
         <name>KeyField</name>
@@ -604,6 +623,22 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>Walang ibinibigay ang Awtomatiko sa Windows sa PC na ito. Piliin ang "%1" sa halip.</translation>
         </message>
+        <message>
+            <source>Keep Windows on</source>
+            <translation>Ilagay ang Windows sa</translation>
+        </message>
+        <message>
+            <source>The system drive has only %1 free. Windows needs about %2, and can't move later.</source>
+            <translation>%1 na lang ang libre sa system drive. Mga %2 ang kailangan ng Windows, at hindi na ito maililipat.</translation>
+        </message>
+        <message>
+            <source>Windows needs about %1, and can't move to another drive later.</source>
+            <translation>Mga %1 ang kailangan ng Windows, at hindi na ito maililipat sa ibang drive.</translation>
+        </message>
+        <message>
+            <source>%1, %2 free</source>
+            <translation>%1, %2 ang bakante</translation>
+        </message>
     </context>
     <context>
         <name>PcCheck</name>
@@ -911,6 +946,10 @@
         <message>
             <source>%1 may still be able to go online. See Windows apps in Settings.</source>
             <translation>Maaaring makapag-online pa rin ang %1. Tingnan ang Mga Windows app sa Mga Setting.</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on isn't there. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>Hindi nakapagsimula ang Windows dahil wala ang drive na kinalalagyan nito. Tiyaking nakakonekta ang drive at i-restart ang PC, saka subukan ulit.</translation>
         </message>
     </context>
     <context>
@@ -1745,6 +1784,30 @@
         <message>
             <source>The PC stopped without warning while Windows was being installed, more than once, so setup is waiting for you. Try again, or start over.</source>
             <translation>Higit sa isang beses na biglang huminto ang PC habang ini-install ang Windows, kaya hinihintay ka ng setup. Subukan ulit, o magsimula ulit.</translation>
+        </message>
+        <message>
+            <source>Windows is kept on another drive in this PC, and Wild OS can't find it. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>Nasa ibang drive sa PC na ito ang Windows, at hindi iyon mahanap ng Wild OS. Tiyaking nakakonekta ang drive at i-restart ang PC, saka subukan ulit.</translation>
+        </message>
+        <message>
+            <source>That drive can't be used for Windows mode any more. Choose another one.</source>
+            <translation>Hindi na magagamit ang drive na iyon para sa Windows mode. Pumili ng iba.</translation>
+        </message>
+        <message>
+            <source>That drive has a folder called wildos-winmode that Windows mode didn't make. Rename the folder, or choose another drive.</source>
+            <translation>May folder sa drive na iyon na pinangalanang wildos-winmode na hindi ginawa ng Windows mode. Palitan ang pangalan ng folder, o pumili ng ibang drive.</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't make its folder on that drive. Choose another one.</source>
+            <translation>Hindi nagawa ng Windows mode ang folder nito sa drive na iyon. Pumili ng iba.</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the drive it's kept on, which has %2.</source>
+            <translation>Kailangan ng Windows mode ng %1 na libre sa drive na kinalalagyan nito, na may %2.</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the system drive too, which has %2.</source>
+            <translation>Kailangan din ng Windows mode ng %1 na libre sa system drive, na may %2.</translation>
         </message>
     </context>
 </TS>

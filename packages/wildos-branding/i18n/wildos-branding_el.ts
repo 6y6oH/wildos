@@ -1293,6 +1293,14 @@
             <source>Dark mode</source>
             <translation>Σκούρα λειτουργία</translation>
         </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Φορητό σημείο πρόσβασης</translation>
+        </message>
+        <message>
+            <source>Hotspot settings</source>
+            <translation>Ρυθμίσεις σημείου πρόσβασης</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>

@@ -10651,6 +10651,14 @@
             <source>Type Telugu in English letters as it sounds</source>
             <translation>اكتب التيلوغوية بحروف إنجليزية كما تُنطق</translation>
         </message>
+        <message>
+            <source>Bangla (Jatiya 2018)</source>
+            <translation>البنغالية (Jatiya 2018)</translation>
+        </message>
+        <message>
+            <source>The national keyboard, BDS 1738:2018. Press G before a vowel sign for the full vowel: G then F for আ</source>
+            <translation>لوحة المفاتيح الوطنية، BDS 1738:2018. اضغط G قبل علامة الحركة للحصول على حرف العلة الكامل: G ثم F لكتابة আ</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardAdvancedPage</name>
@@ -11329,6 +11337,14 @@
             <source>Battery</source>
             <translation>البطارية</translation>
         </message>
+        <message>
+            <source>Restart countdown</source>
+            <translation>العد التنازلي لإعادة التشغيل</translation>
+        </message>
+        <message>
+            <source>Before an update restarts this PC, also over the screen saver</source>
+            <translation>قبل أن يعيد تحديثٌ تشغيل هذا الكمبيوتر، ويظهر أيضًا فوق شاشة التوقف</translation>
+        </message>
     </context>
     <context>
         <name>LockScreenPage</name>
@@ -11682,6 +11698,169 @@
         <message>
             <source>Cancel</source>
             <translation>إلغاء</translation>
+        </message>
+    </context>
+    <context>
+        <name>MobileHotspotPage</name>
+        <message>
+            <source>2.4 GHz</source>
+            <translation>2.4 GHz</translation>
+        </message>
+        <message>
+            <source>5 GHz</source>
+            <translation>5 GHz</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Try again.</source>
+            <translation>لم يتغير شيء. حاول مرة أخرى.</translation>
+        </message>
+        <message>
+            <source>That didn't work</source>
+            <translation>لم ينجح ذلك</translation>
+        </message>
+        <message>
+            <source>The hotspot can't be turned on yet</source>
+            <translation>لا يمكن تشغيل نقطة الاتصال بعد</translation>
+        </message>
+        <message>
+            <source>This PC can't make a hotspot</source>
+            <translation>لا يمكن لهذا الكمبيوتر إنشاء نقطة اتصال</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>نقطة اتصال محمولة</translation>
+        </message>
+        <message>
+            <source>%1. Sharing %2.</source>
+            <translation>%1. تجري مشاركة %2.</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi with phones, tablets and other PCs.</source>
+            <translation>شارك إنترنت هذا الكمبيوتر عبر Wi-Fi مع الهواتف والأجهزة اللوحية وأجهزة الكمبيوتر الأخرى.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>قيد التشغيل</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>متوقفة</translation>
+        </message>
+        <message>
+            <source>Joining the hotspot</source>
+            <translation>الانضمام إلى نقطة الاتصال</translation>
+        </message>
+        <message>
+            <source>Network name</source>
+            <translation>اسم الشبكة</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>كلمة المرور</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>إخفاء</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>إظهار</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>تغيير</translation>
+        </message>
+        <message>
+            <source>QR code to join the hotspot</source>
+            <translation>رمز QR للانضمام إلى نقطة الاتصال</translation>
+        </message>
+        <message>
+            <source>Point a phone's camera here to join</source>
+            <translation>وجّه كاميرا الهاتف إلى هنا للانضمام</translation>
+        </message>
+        <message>
+            <source>Options</source>
+            <translation>الخيارات</translation>
+        </message>
+        <message>
+            <source>Band</source>
+            <translation>نطاق التردد</translation>
+        </message>
+        <message>
+            <source>The hotspot has to use the same band as the Wi-Fi network this PC is on.</source>
+            <translation>يجب أن تستخدم نقطة الاتصال نطاق التردد نفسه الذي تستخدمه شبكة Wi-Fi المتصل بها هذا الكمبيوتر.</translation>
+        </message>
+        <message>
+            <source>5 GHz is faster nearby. 2.4 GHz reaches further and works with every device.</source>
+            <translation>‏5 GHz أسرع من قرب. 2.4 GHz يصل إلى مسافة أبعد ويعمل مع كل الأجهزة.</translation>
+        </message>
+        <message>
+            <source>Any available</source>
+            <translation>أي نطاق متاح</translation>
+        </message>
+        <message>
+            <source>Turn off when no devices are connected</source>
+            <translation>إيقاف التشغيل عند عدم اتصال أي جهاز</translation>
+        </message>
+        <message>
+            <source>Saves power. The hotspot never turns on by itself.</source>
+            <translation>يوفّر الطاقة. لا تعمل نقطة الاتصال من تلقاء نفسها أبدًا.</translation>
+        </message>
+        <message>
+            <source>After 5 minutes</source>
+            <translation>بعد 5 دقائق</translation>
+        </message>
+        <message>
+            <source>After 15 minutes</source>
+            <translation>بعد 15 دقيقة</translation>
+        </message>
+        <message>
+            <source>After 1 hour</source>
+            <translation>بعد ساعة واحدة</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>أبدًا</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall keeps them out of this PC's shared files and everything else on it.</source>
+            <translation>تستخدم الأجهزة المنضمة إنترنت هذا الكمبيوتر، بما في ذلك VPN عند تشغيله. ويمنعها جدار الحماية من الوصول إلى الملفات المشتركة وكل شيء آخر على هذا الكمبيوتر.</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall is off, so they can also reach anything this PC shares.</source>
+            <translation>تستخدم الأجهزة المنضمة إنترنت هذا الكمبيوتر، بما في ذلك VPN عند تشغيله. جدار الحماية متوقف، لذا يمكنها أيضًا الوصول إلى كل ما يشاركه هذا الكمبيوتر.</translation>
+        </message>
+        <message>
+            <source>Disconnect from %1?</source>
+            <translation>هل تريد قطع الاتصال بشبكة %1؟</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can't stay on a network while it makes a hotspot. The PC leaves %1 while the hotspot is on and keeps using %2 for its internet. It joins %1 again when you turn the hotspot off.</source>
+            <translation>لا يمكن لبطاقة Wi-Fi في هذا الكمبيوتر البقاء على شبكة أثناء إنشاء نقطة اتصال. سيغادر الكمبيوتر %1 ما دامت نقطة الاتصال قيد التشغيل، ويواصل استخدام %2 للإنترنت. وسينضم إلى %1 مجددًا عند إيقاف نقطة الاتصال.</translation>
+        </message>
+        <message>
+            <source>Turn on hotspot</source>
+            <translation>تشغيل نقطة الاتصال</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>إلغاء الأمر</translation>
+        </message>
+        <message>
+            <source>Hotspot name and password</source>
+            <translation>اسم نقطة الاتصال وكلمة مرورها</translation>
+        </message>
+        <message>
+            <source>Devices that are connected now have to join again with the new details.</source>
+            <translation>على الأجهزة المتصلة الآن الانضمام مجددًا بالبيانات الجديدة.</translation>
+        </message>
+        <message>
+            <source>Anyone with the password can use this PC's internet.</source>
+            <translation>يمكن لأي شخص لديه كلمة المرور استخدام إنترنت هذا الكمبيوتر.</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>حفظ</translation>
         </message>
     </context>
     <context>
@@ -12546,6 +12725,14 @@
             <source>Needs the password to be remembered</source>
             <translation>يتطلب تذكّر كلمة المرور</translation>
         </message>
+        <message>
+            <source>Notice sign-in pages</source>
+            <translation>اكتشاف صفحات تسجيل الدخول</translation>
+        </message>
+        <message>
+            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
+            <translation>لشبكات Wi-Fi في الفنادق والمقاهي. يسأل wildos.io في كل مرة تنضم فيها إلى شبكة Wi-Fi، ولا يرسل أي شيء عنك.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12652,6 +12839,22 @@
         <message>
             <source>Use this one first</source>
             <translation>استخدام هذا أولاً</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>تتطلب هذه الشبكة تسجيل الدخول.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>فتح صفحة تسجيل الدخول</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>نقطة اتصال محمولة</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>مشاركة إنترنت هذا الكمبيوتر عبر Wi-Fi</translation>
         </message>
     </context>
     <context>
@@ -12800,6 +13003,10 @@
             <source>The VPN was not changed</source>
             <translation>لم يتم تغيير VPN</translation>
         </message>
+        <message>
+            <source>The sign-in page choice was not changed</source>
+            <translation>لم يتغير خيار صفحة تسجيل الدخول</translation>
+        </message>
     </context>
     <context>
         <name>NetworkSummary</name>
@@ -12834,6 +13041,10 @@
         <message>
             <source>Wired connection</source>
             <translation>اتصال سلكي</translation>
+        </message>
+        <message>
+            <source>Sign-in needed</source>
+            <translation>يلزم تسجيل الدخول</translation>
         </message>
     </context>
     <context>
@@ -14091,6 +14302,14 @@
             <source>Find out why the internet, sound or updates don't work</source>
             <translation>اكتشف سبب عدم عمل الإنترنت أو الصوت أو التحديثات</translation>
         </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>نقطة اتصال محمولة</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>مشاركة إنترنت هذا الكمبيوتر عبر Wi-Fi</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -14129,10 +14348,6 @@
         <message>
             <source>Connected</source>
             <translation>متصل</translation>
-        </message>
-        <message>
-            <source>On your phone, open Settings &gt; Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
-            <translation>على هاتفك، افتح الإعدادات &gt; الكمبيوتر واختر الاقتران. أبقِ Bluetooth قيد التشغيل والجهازين على شبكة Wi-Fi نفسها، أو صِلهما بكابل.</translation>
         </message>
         <message>
             <source>Link with %1?</source>
@@ -14185,6 +14400,10 @@
         <message>
             <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>تلك الشبكة معيّنة كشبكة منزلية عليه أيضًا، في الإعدادات &gt; الخصوصية والأمان &gt; جدار الحماية.</translation>
+        </message>
+        <message>
+            <source>On your phone, open Settings &gt; Computer and choose Pair. On Android, open Wild OS Link and choose Link a PC. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
+            <translation>على هاتفك، افتح الإعدادات &gt; الكمبيوتر واختر إقران. على Android، افتح Wild OS Link واختر ربط كمبيوتر. أبقِ Bluetooth قيد التشغيل والجهازين على شبكة Wi-Fi نفسها، أو صِلهما بكابل.</translation>
         </message>
     </context>
     <context>
@@ -14640,10 +14859,6 @@
             <translation>اطّلع على إشعارات هاتفك ورسائله ومكالماته هنا، وشارك الحافظة والملفات، واستخدمه كنقطة اتصال. اربط كمبيوترًا آخر يعمل بنظام Wild OS لتنسخ على أحدهما وتلصق على الآخر، وترسل الملفات بينهما. يعمل الاتصال مباشرة بين الجهازين، بلا حساب.</translation>
         </message>
         <message>
-            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
-            <translation>الأجهزة المرتبطة ميزة تجريبية. تحتاج الهواتف إلى Wild OS Mobile، وتحتاج أجهزة الكمبيوتر إلى شبكة معيّنة كشبكة منزلية.</translation>
-        </message>
-        <message>
             <source>Link a device</source>
             <translation>ربط جهاز</translation>
         </message>
@@ -14694,6 +14909,22 @@
         <message>
             <source>The two PCs forget each other, on both sides. You can link them again at any time.</source>
             <translation>ينسى الكمبيوتران أحدهما الآخر، على الطرفين. يمكنك ربطهما مجددًا في أي وقت.</translation>
+        </message>
+        <message>
+            <source>Linked devices is experimental. Phones need Wild OS Mobile, or the Wild OS Link app on Android. PCs need to be on a network marked Home.</source>
+            <translation>ميزة الأجهزة المرتبطة تجريبية. تحتاج الهواتف إلى Wild OS Mobile، أو إلى تطبيق Wild OS Link على Android. ويجب أن تكون أجهزة الكمبيوتر على شبكة معيّنة كشبكة منزلية.</translation>
+        </message>
+        <message>
+            <source>Android</source>
+            <translation>Android</translation>
+        </message>
+        <message>
+            <source>See who is calling, answer or decline, and reply to texts. The call itself stays on the phone</source>
+            <translation>اعرف من يتصل، وأجب أو ارفض، ورُدّ على الرسائل النصية. تبقى المكالمة نفسها على الهاتف</translation>
+        </message>
+        <message>
+            <source>Copy here, paste on the phone. To send the phone's, tap Send clipboard there</source>
+            <translation>انسخ هنا والصق على الهاتف. لإرسال حافظة الهاتف، اضغط على إرسال الحافظة هناك</translation>
         </message>
     </context>
     <context>
@@ -26320,6 +26551,10 @@
         <message>
             <source>Border colour</source>
             <translation>لون الإطار</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on wasn't there</source>
+            <translation>تعذّر بدء Windows لأن محرك الأقراص المحفوظ عليه لم يكن موجودًا</translation>
         </message>
     </context>
     <context>

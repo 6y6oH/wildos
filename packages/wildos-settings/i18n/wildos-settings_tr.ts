@@ -10611,6 +10611,14 @@
             <source>Type Telugu in English letters as it sounds</source>
             <translation>Telugucayı okunduğu gibi Latin harfleriyle yazın</translation>
         </message>
+        <message>
+            <source>Bangla (Jatiya 2018)</source>
+            <translation>Bengalce (Jatiya 2018)</translation>
+        </message>
+        <message>
+            <source>The national keyboard, BDS 1738:2018. Press G before a vowel sign for the full vowel: G then F for আ</source>
+            <translation>Ulusal klavye, BDS 1738:2018. Bağımsız ünlü için ünlü işaretinden önce G tuşuna basın: আ için önce G, sonra F</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardAdvancedPage</name>
@@ -11289,6 +11297,14 @@
             <source>Battery</source>
             <translation>Pil</translation>
         </message>
+        <message>
+            <source>Restart countdown</source>
+            <translation>Yeniden başlatma geri sayımı</translation>
+        </message>
+        <message>
+            <source>Before an update restarts this PC, also over the screen saver</source>
+            <translation>Bir güncelleştirme bu bilgisayarı yeniden başlatmadan önce, ekran koruyucunun üzerinde de görünür</translation>
+        </message>
     </context>
     <context>
         <name>LockScreenPage</name>
@@ -11642,6 +11658,169 @@
         <message>
             <source>Cancel</source>
             <translation>İptal</translation>
+        </message>
+    </context>
+    <context>
+        <name>MobileHotspotPage</name>
+        <message>
+            <source>2.4 GHz</source>
+            <translation>2,4 GHz</translation>
+        </message>
+        <message>
+            <source>5 GHz</source>
+            <translation>5 GHz</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Try again.</source>
+            <translation>Hiçbir şey değiştirilmedi. Yeniden deneyin.</translation>
+        </message>
+        <message>
+            <source>That didn't work</source>
+            <translation>Bu işe yaramadı</translation>
+        </message>
+        <message>
+            <source>The hotspot can't be turned on yet</source>
+            <translation>Erişim noktası henüz açılamıyor</translation>
+        </message>
+        <message>
+            <source>This PC can't make a hotspot</source>
+            <translation>Bu bilgisayar erişim noktası oluşturamıyor</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Mobil erişim noktası</translation>
+        </message>
+        <message>
+            <source>%1. Sharing %2.</source>
+            <translation>%1. Paylaşılan: %2.</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi with phones, tablets and other PCs.</source>
+            <translation>Bu bilgisayarın internetini Wi-Fi üzerinden telefonlarla, tabletlerle ve diğer bilgisayarlarla paylaşın.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Açık</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Kapalı</translation>
+        </message>
+        <message>
+            <source>Joining the hotspot</source>
+            <translation>Erişim noktasına katılma</translation>
+        </message>
+        <message>
+            <source>Network name</source>
+            <translation>Ağ adı</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Parola</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Gizle</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Göster</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Değiştir</translation>
+        </message>
+        <message>
+            <source>QR code to join the hotspot</source>
+            <translation>Erişim noktasına katılmak için QR kodu</translation>
+        </message>
+        <message>
+            <source>Point a phone's camera here to join</source>
+            <translation>Katılmak için telefonun kamerasını buraya tutun</translation>
+        </message>
+        <message>
+            <source>Options</source>
+            <translation>Seçenekler</translation>
+        </message>
+        <message>
+            <source>Band</source>
+            <translation>Bant</translation>
+        </message>
+        <message>
+            <source>The hotspot has to use the same band as the Wi-Fi network this PC is on.</source>
+            <translation>Erişim noktası, bu bilgisayarın bağlı olduğu Wi-Fi ağıyla aynı bandı kullanmak zorundadır.</translation>
+        </message>
+        <message>
+            <source>5 GHz is faster nearby. 2.4 GHz reaches further and works with every device.</source>
+            <translation>5 GHz yakında daha hızlıdır. 2,4 GHz daha uzağa ulaşır ve her cihazla çalışır.</translation>
+        </message>
+        <message>
+            <source>Any available</source>
+            <translation>Kullanılabilen herhangi biri</translation>
+        </message>
+        <message>
+            <source>Turn off when no devices are connected</source>
+            <translation>Bağlı cihaz olmadığında kapat</translation>
+        </message>
+        <message>
+            <source>Saves power. The hotspot never turns on by itself.</source>
+            <translation>Güç tasarrufu sağlar. Erişim noktası hiçbir zaman kendiliğinden açılmaz.</translation>
+        </message>
+        <message>
+            <source>After 5 minutes</source>
+            <translation>5 dakika sonra</translation>
+        </message>
+        <message>
+            <source>After 15 minutes</source>
+            <translation>15 dakika sonra</translation>
+        </message>
+        <message>
+            <source>After 1 hour</source>
+            <translation>1 saat sonra</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>Hiçbir zaman</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall keeps them out of this PC's shared files and everything else on it.</source>
+            <translation>Katılan cihazlar bu bilgisayarın internetini, açıksa VPN'ini de kullanır. Güvenlik duvarı, bu bilgisayardaki paylaşılan dosyalara ve diğer her şeye erişmelerini engeller.</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall is off, so they can also reach anything this PC shares.</source>
+            <translation>Katılan cihazlar bu bilgisayarın internetini, açıksa VPN'ini de kullanır. Güvenlik duvarı kapalı olduğundan bu bilgisayarın paylaştığı her şeye de erişebilirler.</translation>
+        </message>
+        <message>
+            <source>Disconnect from %1?</source>
+            <translation>%1 bağlantısı kesilsin mi?</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can't stay on a network while it makes a hotspot. The PC leaves %1 while the hotspot is on and keeps using %2 for its internet. It joins %1 again when you turn the hotspot off.</source>
+            <translation>Bu bilgisayarın Wi-Fi kartı, erişim noktası oluştururken bir ağa bağlı kalamaz. Erişim noktası açıkken bilgisayar %1 ağından ayrılır ve internet için %2 bağlantısını kullanmayı sürdürür. Erişim noktasını kapattığınızda %1 ağına yeniden katılır.</translation>
+        </message>
+        <message>
+            <source>Turn on hotspot</source>
+            <translation>Erişim noktasını aç</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>İptal</translation>
+        </message>
+        <message>
+            <source>Hotspot name and password</source>
+            <translation>Erişim noktasının adı ve parolası</translation>
+        </message>
+        <message>
+            <source>Devices that are connected now have to join again with the new details.</source>
+            <translation>Şu anda bağlı olan cihazların yeni bilgilerle yeniden katılması gerekir.</translation>
+        </message>
+        <message>
+            <source>Anyone with the password can use this PC's internet.</source>
+            <translation>Parolayı bilen herkes bu bilgisayarın internetini kullanabilir.</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Kaydet</translation>
         </message>
     </context>
     <context>
@@ -12506,6 +12685,14 @@
             <source>Needs the password to be remembered</source>
             <translation>Parolanın hatırlanması gerekir</translation>
         </message>
+        <message>
+            <source>Notice sign-in pages</source>
+            <translation>Oturum açma sayfalarını algıla</translation>
+        </message>
+        <message>
+            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
+            <translation>Otel ve kafe Wi-Fi ağları için. Bir Wi-Fi ağına her katıldığınızda wildos.io adresine sorar ve sizinle ilgili hiçbir şey göndermez.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12612,6 +12799,22 @@
         <message>
             <source>Use this one first</source>
             <translation>Önce bunu kullan</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>Bu ağ oturum açmanızı gerektiriyor.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Oturum açma sayfasını aç</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Mobil erişim noktası</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>Bu bilgisayarın internetini Wi-Fi üzerinden paylaşın</translation>
         </message>
     </context>
     <context>
@@ -12760,6 +12963,10 @@
             <source>The VPN was not changed</source>
             <translation>VPN değiştirilmedi</translation>
         </message>
+        <message>
+            <source>The sign-in page choice was not changed</source>
+            <translation>Oturum açma sayfası seçimi değiştirilmedi</translation>
+        </message>
     </context>
     <context>
         <name>NetworkSummary</name>
@@ -12794,6 +13001,10 @@
         <message>
             <source>Wired connection</source>
             <translation>Kablolu bağlantı</translation>
+        </message>
+        <message>
+            <source>Sign-in needed</source>
+            <translation>Oturum açma gerekli</translation>
         </message>
     </context>
     <context>
@@ -14051,6 +14262,14 @@
             <source>Find out why the internet, sound or updates don't work</source>
             <translation>İnternetin, sesin veya güncellemelerin neden çalışmadığını öğrenin</translation>
         </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Mobil erişim noktası</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>Bu bilgisayarın internetini Wi-Fi üzerinden paylaşın</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -14089,10 +14308,6 @@
         <message>
             <source>Connected</source>
             <translation>Bağlı</translation>
-        </message>
-        <message>
-            <source>On your phone, open Settings &gt; Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
-            <translation>Telefonunuzda Ayarlar &gt; Bilgisayar'ı açın ve Eşleştir'i seçin. Bluetooth'u açık tutun ve ikisini aynı Wi-Fi ağında tutun ya da bir kabloyla bağlayın.</translation>
         </message>
         <message>
             <source>Link with %1?</source>
@@ -14145,6 +14360,10 @@
         <message>
             <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>Bu ağ orada da Ayarlar &gt; Gizlilik ve güvenlik &gt; Güvenlik duvarı içinde Ev olarak işaretli.</translation>
+        </message>
+        <message>
+            <source>On your phone, open Settings &gt; Computer and choose Pair. On Android, open Wild OS Link and choose Link a PC. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
+            <translation>Telefonunuzda Ayarlar &gt; Bilgisayar'ı açın ve Eşleştir'i seçin. Android'de Wild OS Link'i açın ve Bilgisayar bağla'yı seçin. Bluetooth'u açık, iki cihazı da aynı Wi-Fi ağında tutun veya bir kabloyla bağlayın.</translation>
         </message>
     </context>
     <context>
@@ -14600,10 +14819,6 @@
             <translation>Telefonunuzun bildirimlerini, mesajlarını ve aramalarını burada görün, panoyu ve dosyaları paylaşın ve onu erişim noktası olarak kullanın. Birinde kopyalayıp diğerinde yapıştırmak ve aralarında dosya göndermek için başka bir Wild OS bilgisayarı bağlayın. Hesap gerekmeden doğrudan ikisi arasında çalışır.</translation>
         </message>
         <message>
-            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
-            <translation>Bağlantılı cihazlar deneyseldir. Telefonlarda Wild OS Mobile gerekir, bilgisayarların ise Ev olarak işaretlenmiş bir ağda olması gerekir.</translation>
-        </message>
-        <message>
             <source>Link a device</source>
             <translation>Cihaz bağla</translation>
         </message>
@@ -14654,6 +14869,22 @@
         <message>
             <source>The two PCs forget each other, on both sides. You can link them again at any time.</source>
             <translation>İki bilgisayar, iki tarafta da birbirini unutur. Onları istediğiniz zaman yeniden bağlayabilirsiniz.</translation>
+        </message>
+        <message>
+            <source>Linked devices is experimental. Phones need Wild OS Mobile, or the Wild OS Link app on Android. PCs need to be on a network marked Home.</source>
+            <translation>Bağlantılı cihazlar deneyseldir. Telefonlarda Wild OS Mobile veya Android'de Wild OS Link uygulaması gerekir. Bilgisayarların Ev olarak işaretlenmiş bir ağda olması gerekir.</translation>
+        </message>
+        <message>
+            <source>Android</source>
+            <translation>Android</translation>
+        </message>
+        <message>
+            <source>See who is calling, answer or decline, and reply to texts. The call itself stays on the phone</source>
+            <translation>Kimin aradığını görün, aramayı yanıtlayın veya reddedin, mesajlara yanıt verin. Görüşmenin kendisi telefonda kalır</translation>
+        </message>
+        <message>
+            <source>Copy here, paste on the phone. To send the phone's, tap Send clipboard there</source>
+            <translation>Burada kopyalayın, telefonda yapıştırın. Telefonun panosunu göndermek için orada Panoyu gönder'e dokunun</translation>
         </message>
     </context>
     <context>
@@ -26230,6 +26461,10 @@
         <message>
             <source>Border colour</source>
             <translation>Kenarlık rengi</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on wasn't there</source>
+            <translation>Bulunduğu sürücü yerinde olmadığı için Windows başlatılamadı</translation>
         </message>
     </context>
     <context>

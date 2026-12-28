@@ -1125,6 +1125,10 @@
             <source>Finish an install that was cut off?</source>
             <translation>중단된 설치를 완료할까요?</translation>
         </message>
+        <message>
+            <source>Change whether Wild OS looks for a sign-in page when it joins Wi-Fi?</source>
+            <translation>Wi-Fi에 연결할 때 Wild OS가 로그인 페이지를 확인할지 여부를 변경할까요?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>
@@ -1431,6 +1435,25 @@
         <message>
             <source>Security options</source>
             <translation>보안 옵션</translation>
+        </message>
+    </context>
+    <context>
+        <name>SignInNotice</name>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>로그인 페이지 열기</translation>
+        </message>
+        <message>
+            <source>The internet won't work until you sign in on its page.</source>
+            <translation>네트워크의 로그인 페이지에서 로그인해야 인터넷을 사용할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>The internet won't work on “%1” until you sign in on its page.</source>
+            <translation>“%1” 네트워크의 로그인 페이지에서 로그인해야 인터넷을 사용할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in</source>
+            <translation>이 네트워크는 로그인이 필요합니다</translation>
         </message>
     </context>
     <context>

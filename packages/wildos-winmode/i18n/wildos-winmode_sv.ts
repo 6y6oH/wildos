@@ -191,6 +191,25 @@
             <source>Wild OS is in a virtual machine without it. Switch on nested virtualisation in the virtual machine's settings, then check again</source>
             <translation>Wild OS körs i en virtuell dator som saknar det. Slå på kapslad virtualisering i den virtuella datorns inställningar och kontrollera igen</translation>
         </message>
+        <message>
+            <source>About %1 needed. Windows goes on %2</source>
+            <translation>Cirka %1 behövs. Windows placeras på: %2</translation>
+        </message>
+        <message>
+            <source>About %1 needed. The system drive is too full, so Windows goes on %2</source>
+            <translation>Cirka %1 behövs. Systemenheten är för full, så Windows placeras på: %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveName</name>
+        <message>
+            <source>System drive</source>
+            <translation>Systemenhet</translation>
+        </message>
+        <message>
+            <source>Home drive</source>
+            <translation>Hemenhet</translation>
+        </message>
     </context>
     <context>
         <name>KeyField</name>
@@ -604,6 +623,22 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>Automatiskt ger inte Windows något på den här datorn. Välj ”%1” i stället.</translation>
         </message>
+        <message>
+            <source>Keep Windows on</source>
+            <translation>Placera Windows på</translation>
+        </message>
+        <message>
+            <source>The system drive has only %1 free. Windows needs about %2, and can't move later.</source>
+            <translation>Systemenheten har bara %1 ledigt. Windows behöver cirka %2 och kan inte flyttas senare.</translation>
+        </message>
+        <message>
+            <source>Windows needs about %1, and can't move to another drive later.</source>
+            <translation>Windows behöver cirka %1 och kan inte flyttas till en annan enhet senare.</translation>
+        </message>
+        <message>
+            <source>%1, %2 free</source>
+            <translation>%1, %2 ledigt</translation>
+        </message>
     </context>
     <context>
         <name>PcCheck</name>
@@ -911,6 +946,10 @@
         <message>
             <source>%1 may still be able to go online. See Windows apps in Settings.</source>
             <translation>%1 kan kanske fortfarande gå online. Se Windows-appar i Inställningar.</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on isn't there. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>Windows kunde inte starta eftersom enheten det finns på saknas. Kontrollera att enheten är ansluten, starta om datorn och försök sedan igen.</translation>
         </message>
     </context>
     <context>
@@ -1745,6 +1784,30 @@
         <message>
             <source>The PC stopped without warning while Windows was being installed, more than once, so setup is waiting for you. Try again, or start over.</source>
             <translation>Datorn stannade utan förvarning mer än en gång medan Windows installerades, så konfigurationen väntar på dig. Försök igen eller börja om.</translation>
+        </message>
+        <message>
+            <source>Windows is kept on another drive in this PC, and Wild OS can't find it. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>Windows finns på en annan enhet i den här datorn och Wild OS hittar den inte. Kontrollera att enheten är ansluten, starta om datorn och försök sedan igen.</translation>
+        </message>
+        <message>
+            <source>That drive can't be used for Windows mode any more. Choose another one.</source>
+            <translation>Enheten kan inte längre användas för Windows-läge. Välj en annan.</translation>
+        </message>
+        <message>
+            <source>That drive has a folder called wildos-winmode that Windows mode didn't make. Rename the folder, or choose another drive.</source>
+            <translation>Enheten har en mapp som heter wildos-winmode som inte har skapats av Windows-läge. Byt namn på mappen eller välj en annan enhet.</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't make its folder on that drive. Choose another one.</source>
+            <translation>Windows-läge kunde inte skapa sin mapp på enheten. Välj en annan.</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the drive it's kept on, which has %2.</source>
+            <translation>Windows-läge behöver %1 ledigt på enheten det finns på, som har %2.</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the system drive too, which has %2.</source>
+            <translation>Windows-läge behöver %1 ledigt även på systemenheten, som har %2.</translation>
         </message>
     </context>
 </TS>

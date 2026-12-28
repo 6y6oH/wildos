@@ -146,6 +146,93 @@
         </message>
     </context>
     <context>
+        <name>MobileHotspot</name>
+        <message>
+            <source>This PC has no Wi-Fi card, so it can't make a hotspot.</source>
+            <translation>Šajā datorā nav Wi-Fi kartes, tāpēc tas nevar izveidot tīklāju.</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can join networks but can't make a hotspot.</source>
+            <translation>Šī datora Wi-Fi karte var pievienoties tīkliem, bet nevar izveidot tīklāju.</translation>
+        </message>
+        <message>
+            <source>Turn on Wi-Fi first. The hotspot uses it.</source>
+            <translation>Vispirms ieslēdziet Wi-Fi. Tīklājs to izmanto.</translation>
+        </message>
+        <message>
+            <source>This PC isn't connected to anything yet, so there is no internet to share.</source>
+            <translation>Šis dators vēl nekam nav pievienots, tāpēc nav interneta, ko koplietot.</translation>
+        </message>
+        <message>
+            <source>This Wi-Fi card can't share the Wi-Fi network it is connected to. Connect this PC with a network cable or a phone's USB cable, then turn the hotspot on.</source>
+            <translation>Šī Wi-Fi karte nevar koplietot Wi-Fi tīklu, ar kuru tā ir savienota. Savienojiet šo datoru ar tīkla kabeli vai tālruņa USB kabeli un pēc tam ieslēdziet tīklāju.</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>Notiek ieslēgšana</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>Notiek izslēgšana</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Ieslēgts</translation>
+        </message>
+        <message>
+            <source>On, no devices connected</source>
+            <translation>Ieslēgts, nav pievienotu ierīču</translation>
+        </message>
+        <message>
+            <source>On, 1 device connected</source>
+            <translation>Ieslēgts, pievienota 1 ierīce</translation>
+        </message>
+        <message numerus="yes">
+            <source>On, %n devices connected</source>
+            <translation>
+                <numerusform>Ieslēgts, pievienota %n ierīce</numerusform>
+                <numerusform>Ieslēgts, pievienotas %n ierīces</numerusform>
+                <numerusform>Ieslēgts, pievienoto ierīču: %n</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Off. It turned itself off because no devices were connected.</source>
+            <translation>Izslēgts. Tīklājs izslēdzās pats, jo nebija pievienotu ierīču.</translation>
+        </message>
+        <message>
+            <source>The hotspot didn't start. Try again, or choose another band.</source>
+            <translation>Tīklājs netika palaists. Mēģiniet vēlreiz vai izvēlieties citu frekvenču joslu.</translation>
+        </message>
+        <message>
+            <source>Off. Wi-Fi was turned off, used for something else, or the PC went to sleep.</source>
+            <translation>Izslēgts. Wi-Fi tika izslēgts vai izmantots citam nolūkam, vai arī dators pārgāja miega režīmā.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Izslēgts</translation>
+        </message>
+        <message>
+            <source>Give the hotspot a name.</source>
+            <translation>Piešķiriet tīklājam nosaukumu.</translation>
+        </message>
+        <message>
+            <source>That name is too long.</source>
+            <translation>Šis nosaukums ir pārāk garš.</translation>
+        </message>
+        <message>
+            <source>Use at least 8 characters.</source>
+            <translation>Izmantojiet vismaz 8 rakstzīmes.</translation>
+        </message>
+        <message>
+            <source>Use 63 characters at most.</source>
+            <translation>Izmantojiet ne vairāk kā 63 rakstzīmes.</translation>
+        </message>
+        <message>
+            <source>Use letters without accents, digits and signs only.</source>
+            <translation>Izmantojiet tikai burtus bez diakritiskajām zīmēm, ciparus un simbolus.</translation>
+        </message>
+    </context>
+    <context>
         <name>NetworkAddress</name>
         <message>
             <source>This network isn't giving your PC an address</source>
@@ -374,6 +461,17 @@
         <message>
             <source>Change</source>
             <translation>Mainīt</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestartCountdown</name>
+        <message>
+            <source>Restarting to finish updating</source>
+            <translation>Notiek restartēšana, lai pabeigtu atjaunināšanu</translation>
+        </message>
+        <message>
+            <source>Restarting to finish updating in %1</source>
+            <translation>Restartēšana, lai pabeigtu atjaunināšanu, pēc %1</translation>
         </message>
     </context>
     <context>

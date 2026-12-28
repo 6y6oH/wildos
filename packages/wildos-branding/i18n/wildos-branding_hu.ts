@@ -1293,6 +1293,14 @@
             <source>Dark mode</source>
             <translation>Sötét mód</translation>
         </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Mobil hotspot</translation>
+        </message>
+        <message>
+            <source>Hotspot settings</source>
+            <translation>Hotspot beállításai</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>

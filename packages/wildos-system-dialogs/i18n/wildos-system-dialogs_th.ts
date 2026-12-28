@@ -1125,6 +1125,10 @@
             <source>Finish an install that was cut off?</source>
             <translation>ทำการติดตั้งที่ถูกขัดจังหวะให้เสร็จหรือไม่</translation>
         </message>
+        <message>
+            <source>Change whether Wild OS looks for a sign-in page when it joins Wi-Fi?</source>
+            <translation>เปลี่ยนการตรวจหาหน้าลงชื่อเข้าใช้ของ Wild OS เมื่อเข้าร่วม Wi-Fi หรือไม่</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>
@@ -1431,6 +1435,25 @@
         <message>
             <source>Security options</source>
             <translation>ตัวเลือกความปลอดภัย</translation>
+        </message>
+    </context>
+    <context>
+        <name>SignInNotice</name>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>เปิดหน้าลงชื่อเข้าใช้</translation>
+        </message>
+        <message>
+            <source>The internet won't work until you sign in on its page.</source>
+            <translation>อินเทอร์เน็ตจะใช้ไม่ได้จนกว่าคุณจะลงชื่อเข้าใช้ในหน้าของเครือข่าย</translation>
+        </message>
+        <message>
+            <source>The internet won't work on “%1” until you sign in on its page.</source>
+            <translation>อินเทอร์เน็ตบน “%1” จะใช้ไม่ได้จนกว่าคุณจะลงชื่อเข้าใช้ในหน้าของเครือข่าย</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in</source>
+            <translation>เครือข่ายนี้ต้องให้คุณลงชื่อเข้าใช้</translation>
         </message>
     </context>
     <context>

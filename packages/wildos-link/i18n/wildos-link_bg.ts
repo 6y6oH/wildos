@@ -374,5 +374,9 @@
             <source>Hang up</source>
             <translation>Затваряне</translation>
         </message>
+        <message>
+            <source>On the call, on %1</source>
+            <translation>В разговор на %1</translation>
+        </message>
     </context>
 </TS>

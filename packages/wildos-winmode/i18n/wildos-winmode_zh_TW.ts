@@ -191,6 +191,25 @@
             <source>Wild OS is in a virtual machine without it. Switch on nested virtualisation in the virtual machine's settings, then check again</source>
             <translation>Wild OS 正在不支援虛擬化的虛擬機器中執行。請在虛擬機器的設定中開啟巢狀虛擬化，然後重新檢查</translation>
         </message>
+        <message>
+            <source>About %1 needed. Windows goes on %2</source>
+            <translation>大約需要 %1。Windows 將存放在 %2</translation>
+        </message>
+        <message>
+            <source>About %1 needed. The system drive is too full, so Windows goes on %2</source>
+            <translation>大約需要 %1。系統磁碟機空間不足，因此 Windows 將存放在 %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveName</name>
+        <message>
+            <source>System drive</source>
+            <translation>系統磁碟機</translation>
+        </message>
+        <message>
+            <source>Home drive</source>
+            <translation>個人資料夾磁碟機</translation>
+        </message>
     </context>
     <context>
         <name>KeyField</name>
@@ -604,6 +623,22 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>「自動」不會在這台電腦上為 Windows 分配任何裝置。請改選「%1」。</translation>
         </message>
+        <message>
+            <source>Keep Windows on</source>
+            <translation>Windows 存放位置</translation>
+        </message>
+        <message>
+            <source>The system drive has only %1 free. Windows needs about %2, and can't move later.</source>
+            <translation>系統磁碟機僅剩 %1 可用空間。Windows 大約需要 %2，而且之後無法移動。</translation>
+        </message>
+        <message>
+            <source>Windows needs about %1, and can't move to another drive later.</source>
+            <translation>Windows 大約需要 %1，而且之後無法移動到其他磁碟機。</translation>
+        </message>
+        <message>
+            <source>%1, %2 free</source>
+            <translation>%1，可用 %2</translation>
+        </message>
     </context>
     <context>
         <name>PcCheck</name>
@@ -911,6 +946,10 @@
         <message>
             <source>%1 may still be able to go online. See Windows apps in Settings.</source>
             <translation>%1 可能仍能連線。請查看 [設定] 中的 [Windows 應用程式]。</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on isn't there. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>存放 Windows 的磁碟機不存在，因此 Windows 無法啟動。請檢查磁碟機是否已連接，重新啟動電腦，然後再試一次。</translation>
         </message>
     </context>
     <context>
@@ -1745,6 +1784,30 @@
         <message>
             <source>The PC stopped without warning while Windows was being installed, more than once, so setup is waiting for you. Try again, or start over.</source>
             <translation>安裝 Windows 時電腦不只一次意外停止，因此設定程式正在等待您操作。請再試一次，或重新開始。</translation>
+        </message>
+        <message>
+            <source>Windows is kept on another drive in this PC, and Wild OS can't find it. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>Windows 存放在這台電腦的另一部磁碟機上，但 Wild OS 找不到它。請檢查磁碟機是否已連接，重新啟動電腦，然後再試一次。</translation>
+        </message>
+        <message>
+            <source>That drive can't be used for Windows mode any more. Choose another one.</source>
+            <translation>該磁碟機已無法再用於 Windows 模式。請選擇其他磁碟機。</translation>
+        </message>
+        <message>
+            <source>That drive has a folder called wildos-winmode that Windows mode didn't make. Rename the folder, or choose another drive.</source>
+            <translation>該磁碟機上有一個名為 wildos-winmode 的資料夾，但不是由 Windows 模式建立的。請重新命名該資料夾，或選擇其他磁碟機。</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't make its folder on that drive. Choose another one.</source>
+            <translation>Windows 模式無法在該磁碟機上建立資料夾。請選擇其他磁碟機。</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the drive it's kept on, which has %2.</source>
+            <translation>Windows 模式所在的磁碟機需要 %1 可用空間，目前只有 %2。</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the system drive too, which has %2.</source>
+            <translation>Windows 模式也需要系統磁碟機有 %1 可用空間，目前只有 %2。</translation>
         </message>
     </context>
 </TS>

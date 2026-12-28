@@ -374,5 +374,9 @@
             <source>Hang up</source>
             <translation>Legg på</translation>
         </message>
+        <message>
+            <source>On the call, on %1</source>
+            <translation>I samtale, på %1</translation>
+        </message>
     </context>
 </TS>

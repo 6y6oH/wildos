@@ -1303,6 +1303,38 @@
             <source>Right-click a game to play, hide or uninstall it</source>
             <translation>गेम को खेलने, छिपाने या अनइंस्टॉल करने के लिए उस पर राइट-क्लिक करें</translation>
         </message>
+        <message>
+            <source>A browser you can set up your way</source>
+            <translation>अपने हिसाब से सेट किया जा सकने वाला ब्राउज़र</translation>
+        </message>
+        <message>
+            <source>Vivaldi is a web browser built on the same engine as Chrome, with tabs that stack and tile, a built-in mail client and calendar, and almost everything in it can be moved or turned off. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Vivaldi एक वेब ब्राउज़र है जो Chrome वाले इंजन पर ही बना है। इसमें टैब के समूह बनाए जा सकते हैं और उन्हें साथ-साथ देखा जा सकता है, मेल और कैलेंडर इसी में मिलते हैं, और लगभग हर चीज़ को दूसरी जगह रखा या बंद किया जा सकता है। यह Edge या Chrome से आपके बुकमार्क और पासवर्ड आयात कर सकता है।</translation>
+        </message>
+        <message>
+            <source>A browser with a built-in VPN</source>
+            <translation>बिल्ट-इन VPN वाला ब्राउज़र</translation>
+        </message>
+        <message>
+            <source>Opera is a web browser built on the same engine as Chrome, with a free browser VPN, an ad blocker and messengers in its sidebar. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Opera एक वेब ब्राउज़र है जो Chrome वाले इंजन पर ही बना है। इसमें ब्राउज़र के लिए मुफ़्त VPN, विज्ञापन अवरोधक और साइडबार में मैसेंजर हैं। यह Edge या Chrome से आपके बुकमार्क और पासवर्ड आयात कर सकता है।</translation>
+        </message>
+        <message>
+            <source>Google's web browser</source>
+            <translation>Google का वेब ब्राउज़र</translation>
+        </message>
+        <message>
+            <source>Google Chrome is Google's web browser. Sign in with your Google account and your bookmarks, passwords and extensions come with you.</source>
+            <translation>Google Chrome, Google का वेब ब्राउज़र है। अपने Google खाते से साइन इन करें और आपके बुकमार्क, पासवर्ड और एक्सटेंशन साथ आ जाएँगे।</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>कैमरा</translation>
+        </message>
+        <message>
+            <source>Photos and videos.</source>
+            <translation>फ़ोटो और वीडियो।</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

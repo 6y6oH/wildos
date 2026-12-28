@@ -1293,6 +1293,14 @@
             <source>Dark mode</source>
             <translation>Donkere modus</translation>
         </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Mobiele hotspot</translation>
+        </message>
+        <message>
+            <source>Hotspot settings</source>
+            <translation>Hotspotinstellingen</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>

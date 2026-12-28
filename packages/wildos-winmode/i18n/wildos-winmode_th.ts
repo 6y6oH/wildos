@@ -191,6 +191,25 @@
             <source>Wild OS is in a virtual machine without it. Switch on nested virtualisation in the virtual machine's settings, then check again</source>
             <translation>Wild OS อยู่ในเครื่องเสมือนที่ไม่มีคุณสมบัตินี้ เปิดการจำลองเสมือนแบบซ้อนในการตั้งค่าของเครื่องเสมือน แล้วตรวจสอบอีกครั้ง</translation>
         </message>
+        <message>
+            <source>About %1 needed. Windows goes on %2</source>
+            <translation>ต้องใช้ประมาณ %1 Windows จะอยู่บน %2</translation>
+        </message>
+        <message>
+            <source>About %1 needed. The system drive is too full, so Windows goes on %2</source>
+            <translation>ต้องใช้ประมาณ %1 ไดรฟ์ระบบเหลือพื้นที่ไม่พอ Windows จึงจะอยู่บน %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveName</name>
+        <message>
+            <source>System drive</source>
+            <translation>ไดรฟ์ระบบ</translation>
+        </message>
+        <message>
+            <source>Home drive</source>
+            <translation>ไดรฟ์โฟลเดอร์ส่วนตัว</translation>
+        </message>
     </context>
     <context>
         <name>KeyField</name>
@@ -604,6 +623,22 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>อัตโนมัติจะไม่ให้อะไรกับ Windows บนพีซีเครื่องนี้ ให้เลือก "%1" แทน</translation>
         </message>
+        <message>
+            <source>Keep Windows on</source>
+            <translation>เก็บ Windows ไว้บน</translation>
+        </message>
+        <message>
+            <source>The system drive has only %1 free. Windows needs about %2, and can't move later.</source>
+            <translation>ไดรฟ์ระบบมีพื้นที่ว่างเพียง %1 Windows ต้องใช้ประมาณ %2 และย้ายภายหลังไม่ได้</translation>
+        </message>
+        <message>
+            <source>Windows needs about %1, and can't move to another drive later.</source>
+            <translation>Windows ต้องใช้ประมาณ %1 และย้ายไปไดรฟ์อื่นภายหลังไม่ได้</translation>
+        </message>
+        <message>
+            <source>%1, %2 free</source>
+            <translation>%1 ว่าง %2</translation>
+        </message>
     </context>
     <context>
         <name>PcCheck</name>
@@ -911,6 +946,10 @@
         <message>
             <source>%1 may still be able to go online. See Windows apps in Settings.</source>
             <translation>%1 อาจยังออนไลน์ได้ ดูที่แอป Windows ในการตั้งค่า</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on isn't there. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>Windows เริ่มทำงานไม่ได้เพราะไม่พบไดรฟ์ที่เก็บ Windows ไว้ ตรวจสอบว่าไดรฟ์เชื่อมต่ออยู่ รีสตาร์ตพีซี แล้วลองอีกครั้ง</translation>
         </message>
     </context>
     <context>
@@ -1745,6 +1784,30 @@
         <message>
             <source>The PC stopped without warning while Windows was being installed, more than once, so setup is waiting for you. Try again, or start over.</source>
             <translation>พีซีหยุดทำงานโดยไม่มีการเตือนมากกว่าหนึ่งครั้งขณะติดตั้ง Windows การตั้งค่าจึงกำลังรอคุณอยู่ ลองอีกครั้ง หรือเริ่มใหม่ตั้งแต่ต้น</translation>
+        </message>
+        <message>
+            <source>Windows is kept on another drive in this PC, and Wild OS can't find it. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>Windows เก็บอยู่บนไดรฟ์อื่นในพีซีเครื่องนี้ และ Wild OS หาไดรฟ์นั้นไม่พบ ตรวจสอบว่าไดรฟ์เชื่อมต่ออยู่ รีสตาร์ตพีซี แล้วลองอีกครั้ง</translation>
+        </message>
+        <message>
+            <source>That drive can't be used for Windows mode any more. Choose another one.</source>
+            <translation>ใช้ไดรฟ์นั้นกับโหมด Windows ไม่ได้อีกต่อไป เลือกไดรฟ์อื่น</translation>
+        </message>
+        <message>
+            <source>That drive has a folder called wildos-winmode that Windows mode didn't make. Rename the folder, or choose another drive.</source>
+            <translation>ไดรฟ์นั้นมีโฟลเดอร์ชื่อ wildos-winmode ที่โหมด Windows ไม่ได้สร้าง เปลี่ยนชื่อโฟลเดอร์ หรือเลือกไดรฟ์อื่น</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't make its folder on that drive. Choose another one.</source>
+            <translation>โหมด Windows สร้างโฟลเดอร์บนไดรฟ์นั้นไม่ได้ เลือกไดรฟ์อื่น</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the drive it's kept on, which has %2.</source>
+            <translation>โหมด Windows ต้องมีพื้นที่ว่าง %1 บนไดรฟ์ที่เก็บไว้ ซึ่งตอนนี้มี %2</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the system drive too, which has %2.</source>
+            <translation>โหมด Windows ต้องมีพื้นที่ว่าง %1 บนไดรฟ์ระบบด้วย ซึ่งตอนนี้มี %2</translation>
         </message>
     </context>
 </TS>

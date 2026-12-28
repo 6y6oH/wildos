@@ -1303,6 +1303,38 @@
             <source>Right-click a game to play, hide or uninstall it</source>
             <translation>Klik kanan game untuk memainkan, menyembunyikan, atau menghapus instalasinya</translation>
         </message>
+        <message>
+            <source>A browser you can set up your way</source>
+            <translation>Browser yang bisa diatur sesuai keinginan Anda</translation>
+        </message>
+        <message>
+            <source>Vivaldi is a web browser built on the same engine as Chrome, with tabs that stack and tile, a built-in mail client and calendar, and almost everything in it can be moved or turned off. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Vivaldi adalah browser web yang dibuat dengan mesin yang sama seperti Chrome, dengan tab yang bisa ditumpuk dan disusun berdampingan, klien email dan kalender bawaan, dan hampir semua bagiannya bisa dipindahkan atau dinonaktifkan. Vivaldi bisa mengimpor bookmark dan kata sandi Anda dari Edge atau Chrome.</translation>
+        </message>
+        <message>
+            <source>A browser with a built-in VPN</source>
+            <translation>Browser dengan VPN bawaan</translation>
+        </message>
+        <message>
+            <source>Opera is a web browser built on the same engine as Chrome, with a free browser VPN, an ad blocker and messengers in its sidebar. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Opera adalah browser web yang dibuat dengan mesin yang sama seperti Chrome, dengan VPN browser gratis, pemblokir iklan, dan aplikasi perpesanan di bilah sampingnya. Opera bisa mengimpor bookmark dan kata sandi Anda dari Edge atau Chrome.</translation>
+        </message>
+        <message>
+            <source>Google's web browser</source>
+            <translation>Browser web dari Google</translation>
+        </message>
+        <message>
+            <source>Google Chrome is Google's web browser. Sign in with your Google account and your bookmarks, passwords and extensions come with you.</source>
+            <translation>Google Chrome adalah browser web dari Google. Masuk dengan akun Google Anda, dan bookmark, kata sandi, serta ekstensi Anda akan ikut tersedia.</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>Kamera</translation>
+        </message>
+        <message>
+            <source>Photos and videos.</source>
+            <translation>Foto dan video.</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

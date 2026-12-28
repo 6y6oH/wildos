@@ -10627,6 +10627,14 @@
             <source>Type Telugu in English letters as it sounds</source>
             <translation>Куцајте телугу енглеским словима онако како звучи</translation>
         </message>
+        <message>
+            <source>Bangla (Jatiya 2018)</source>
+            <translation>бенгалски (Jatiya 2018)</translation>
+        </message>
+        <message>
+            <source>The national keyboard, BDS 1738:2018. Press G before a vowel sign for the full vowel: G then F for আ</source>
+            <translation>Национална тастатура, BDS 1738:2018. Притисните G испред знака за самогласник да бисте добили пун самогласник: G, па F за আ</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardAdvancedPage</name>
@@ -11305,6 +11313,14 @@
             <source>Battery</source>
             <translation>Батерија</translation>
         </message>
+        <message>
+            <source>Restart countdown</source>
+            <translation>Одбројавање до поновног покретања</translation>
+        </message>
+        <message>
+            <source>Before an update restarts this PC, also over the screen saver</source>
+            <translation>Пре него што ажурирање поново покрене овај рачунар, и преко чувара екрана</translation>
+        </message>
     </context>
     <context>
         <name>LockScreenPage</name>
@@ -11658,6 +11674,169 @@
         <message>
             <source>Cancel</source>
             <translation>Откажи</translation>
+        </message>
+    </context>
+    <context>
+        <name>MobileHotspotPage</name>
+        <message>
+            <source>2.4 GHz</source>
+            <translation>2,4 GHz</translation>
+        </message>
+        <message>
+            <source>5 GHz</source>
+            <translation>5 GHz</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Try again.</source>
+            <translation>Ништа није промењено. Покушајте поново.</translation>
+        </message>
+        <message>
+            <source>That didn't work</source>
+            <translation>То није успело</translation>
+        </message>
+        <message>
+            <source>The hotspot can't be turned on yet</source>
+            <translation>Хотспот још не може да се укључи</translation>
+        </message>
+        <message>
+            <source>This PC can't make a hotspot</source>
+            <translation>Овај рачунар не може да направи хотспот</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Мобилни хотспот</translation>
+        </message>
+        <message>
+            <source>%1. Sharing %2.</source>
+            <translation>%1. Дели се %2.</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi with phones, tablets and other PCs.</source>
+            <translation>Делите интернет овог рачунара преко Wi-Fi мреже са телефонима, таблетима и другим рачунарима.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Укључено</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Искључено</translation>
+        </message>
+        <message>
+            <source>Joining the hotspot</source>
+            <translation>Повезивање на хотспот</translation>
+        </message>
+        <message>
+            <source>Network name</source>
+            <translation>Име мреже</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Лозинка</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Сакриј</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Прикажи</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Промени</translation>
+        </message>
+        <message>
+            <source>QR code to join the hotspot</source>
+            <translation>QR кôд за повезивање на хотспот</translation>
+        </message>
+        <message>
+            <source>Point a phone's camera here to join</source>
+            <translation>Усмерите камеру телефона овде да бисте се повезали</translation>
+        </message>
+        <message>
+            <source>Options</source>
+            <translation>Опције</translation>
+        </message>
+        <message>
+            <source>Band</source>
+            <translation>Опсег</translation>
+        </message>
+        <message>
+            <source>The hotspot has to use the same band as the Wi-Fi network this PC is on.</source>
+            <translation>Хотспот мора да користи исти опсег као Wi-Fi мрежа на коју је овај рачунар повезан.</translation>
+        </message>
+        <message>
+            <source>5 GHz is faster nearby. 2.4 GHz reaches further and works with every device.</source>
+            <translation>5 GHz је бржи у близини. 2,4 GHz има већи домет и ради са свим уређајима.</translation>
+        </message>
+        <message>
+            <source>Any available</source>
+            <translation>Било који доступан</translation>
+        </message>
+        <message>
+            <source>Turn off when no devices are connected</source>
+            <translation>Искључи када нема повезаних уређаја</translation>
+        </message>
+        <message>
+            <source>Saves power. The hotspot never turns on by itself.</source>
+            <translation>Штеди енергију. Хотспот се никада не укључује сам.</translation>
+        </message>
+        <message>
+            <source>After 5 minutes</source>
+            <translation>После 5 минута</translation>
+        </message>
+        <message>
+            <source>After 15 minutes</source>
+            <translation>После 15 минута</translation>
+        </message>
+        <message>
+            <source>After 1 hour</source>
+            <translation>После 1 сата</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>Никада</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall keeps them out of this PC's shared files and everything else on it.</source>
+            <translation>Повезани уређаји користе интернет овог рачунара, укључујући и његов VPN када је укључен. Заштитни зид им не дозвољава приступ дељеним датотекама ни било чему другом на овом рачунару.</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall is off, so they can also reach anything this PC shares.</source>
+            <translation>Повезани уређаји користе интернет овог рачунара, укључујући и његов VPN када је укључен. Заштитни зид је искључен, па могу да приступе и свему што овај рачунар дели.</translation>
+        </message>
+        <message>
+            <source>Disconnect from %1?</source>
+            <translation>Прекинути везу са мрежом %1?</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can't stay on a network while it makes a hotspot. The PC leaves %1 while the hotspot is on and keeps using %2 for its internet. It joins %1 again when you turn the hotspot off.</source>
+            <translation>Wi-Fi картица овог рачунара не може да остане на мрежи док прави хотспот. Док је хотспот укључен, рачунар напушта мрежу %1 и за интернет и даље користи %2. Када искључите хотспот, поново се повезује на мрежу %1.</translation>
+        </message>
+        <message>
+            <source>Turn on hotspot</source>
+            <translation>Укључи хотспот</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Откажи</translation>
+        </message>
+        <message>
+            <source>Hotspot name and password</source>
+            <translation>Име и лозинка хотспота</translation>
+        </message>
+        <message>
+            <source>Devices that are connected now have to join again with the new details.</source>
+            <translation>Уређаји који су сада повезани морају поново да се повежу са новим подацима.</translation>
+        </message>
+        <message>
+            <source>Anyone with the password can use this PC's internet.</source>
+            <translation>Свако ко зна лозинку може да користи интернет овог рачунара.</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Сачувај</translation>
         </message>
     </context>
     <context>
@@ -12522,6 +12701,14 @@
             <source>Needs the password to be remembered</source>
             <translation>Лозинка мора бити запамћена</translation>
         </message>
+        <message>
+            <source>Notice sign-in pages</source>
+            <translation>Препознај странице за пријаву</translation>
+        </message>
+        <message>
+            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
+            <translation>За Wi-Fi у хотелима и кафићима. Шаље упит на wildos.io при сваком повезивању на Wi-Fi мрежу и не шаље ништа о вама.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12628,6 +12815,22 @@
         <message>
             <source>Use this one first</source>
             <translation>Прво користи овај</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>Ова мрежа тражи да се пријавите.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Отвори страницу за пријаву</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Мобилни хотспот</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>Дели интернет овог рачунара преко Wi-Fi мреже</translation>
         </message>
     </context>
     <context>
@@ -12776,6 +12979,10 @@
             <source>The VPN was not changed</source>
             <translation>VPN није промењен</translation>
         </message>
+        <message>
+            <source>The sign-in page choice was not changed</source>
+            <translation>Подешавање за странице за пријаву није промењено</translation>
+        </message>
     </context>
     <context>
         <name>NetworkSummary</name>
@@ -12810,6 +13017,10 @@
         <message>
             <source>Wired connection</source>
             <translation>Жичана веза</translation>
+        </message>
+        <message>
+            <source>Sign-in needed</source>
+            <translation>Потребна је пријава</translation>
         </message>
     </context>
     <context>
@@ -14067,6 +14278,14 @@
             <source>Find out why the internet, sound or updates don't work</source>
             <translation>Сазнајте зашто интернет, звук или ажурирања не раде</translation>
         </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Мобилни хотспот</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>Дели интернет овог рачунара преко Wi-Fi мреже</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -14105,10 +14324,6 @@
         <message>
             <source>Connected</source>
             <translation>Повезано</translation>
-        </message>
-        <message>
-            <source>On your phone, open Settings &gt; Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
-            <translation>На телефону отворите Подешавања &gt; Рачунар и изаберите Упари. Држите Bluetooth укључен и оба уређаја на истој Wi-Fi мрежи, или их повежите каблом.</translation>
         </message>
         <message>
             <source>Link with %1?</source>
@@ -14161,6 +14376,10 @@
         <message>
             <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>Та мрежа је и тамо означена као Кућна, у Подешавања &gt; Приватност и безбедност &gt; Заштитни зид.</translation>
+        </message>
+        <message>
+            <source>On your phone, open Settings &gt; Computer and choose Pair. On Android, open Wild OS Link and choose Link a PC. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
+            <translation>На телефону отворите Подешавања &gt; Рачунар и изаберите Упари. На Android-у отворите Wild OS Link и изаберите „Link a PC“. Нека Bluetooth буде укључен, а оба уређаја на истој Wi-Fi мрежи, или их повежите каблом.</translation>
         </message>
     </context>
     <context>
@@ -14616,10 +14835,6 @@
             <translation>Овде видите обавештења, поруке и позиве са телефона, делите привремену меморију и датотеке и користите га као хотспот. Повежите други Wild OS рачунар да бисте копирали на једном и налепили на другом и слали датотеке између њих. Ради директно између њих двоје, без налога.</translation>
         </message>
         <message>
-            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
-            <translation>Повезани уређаји су експериментална функција. Телефонима је потребан Wild OS Mobile, а рачунари морају да буду на мрежи означеној као Кућна.</translation>
-        </message>
-        <message>
             <source>Link a device</source>
             <translation>Повежи уређај</translation>
         </message>
@@ -14670,6 +14885,22 @@
         <message>
             <source>The two PCs forget each other, on both sides. You can link them again at any time.</source>
             <translation>Два рачунара заборављају један другог, на обе стране. Можете поново да их повежете у било ком тренутку.</translation>
+        </message>
+        <message>
+            <source>Linked devices is experimental. Phones need Wild OS Mobile, or the Wild OS Link app on Android. PCs need to be on a network marked Home.</source>
+            <translation>Повезани уређаји су експериментална функција. Телефонима је потребан Wild OS Mobile или апликација Wild OS Link на Android-у. Рачунари морају бити на мрежи означеној као Кућна.</translation>
+        </message>
+        <message>
+            <source>Android</source>
+            <translation>Android</translation>
+        </message>
+        <message>
+            <source>See who is calling, answer or decline, and reply to texts. The call itself stays on the phone</source>
+            <translation>Погледајте ко зове, прихватите или одбијте позив и одговарајте на поруке. Сам позив остаје на телефону</translation>
+        </message>
+        <message>
+            <source>Copy here, paste on the phone. To send the phone's, tap Send clipboard there</source>
+            <translation>Копирајте овде, налепите на телефону. Да бисте послали садржај са телефона, на њему додирните „Send clipboard“</translation>
         </message>
     </context>
     <context>
@@ -26266,6 +26497,10 @@
         <message>
             <source>Border colour</source>
             <translation>Боја оквира</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on wasn't there</source>
+            <translation>Windows није могао да се покрене јер није било диска на ком се налази</translation>
         </message>
     </context>
     <context>

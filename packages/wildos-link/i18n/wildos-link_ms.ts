@@ -374,5 +374,9 @@
             <source>Hang up</source>
             <translation>Tamatkan panggilan</translation>
         </message>
+        <message>
+            <source>On the call, on %1</source>
+            <translation>Dalam panggilan pada %1</translation>
+        </message>
     </context>
 </TS>

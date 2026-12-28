@@ -374,5 +374,9 @@
             <source>Hang up</source>
             <translation>Zavěsit</translation>
         </message>
+        <message>
+            <source>On the call, on %1</source>
+            <translation>Probíhá hovor na zařízení %1</translation>
+        </message>
     </context>
 </TS>

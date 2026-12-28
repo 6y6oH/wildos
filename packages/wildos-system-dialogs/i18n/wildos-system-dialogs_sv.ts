@@ -1126,6 +1126,10 @@
             <source>Finish an install that was cut off?</source>
             <translation>Slutföra en avbruten installation?</translation>
         </message>
+        <message>
+            <source>Change whether Wild OS looks for a sign-in page when it joins Wi-Fi?</source>
+            <translation>Vill du ändra om Wild OS letar efter en inloggningssida när det ansluter till Wi-Fi?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>
@@ -1432,6 +1436,25 @@
         <message>
             <source>Security options</source>
             <translation>Säkerhetsalternativ</translation>
+        </message>
+    </context>
+    <context>
+        <name>SignInNotice</name>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Öppna inloggningssidan</translation>
+        </message>
+        <message>
+            <source>The internet won't work until you sign in on its page.</source>
+            <translation>Internet fungerar inte förrän du loggar in på nätverkets sida.</translation>
+        </message>
+        <message>
+            <source>The internet won't work on “%1” until you sign in on its page.</source>
+            <translation>Internet fungerar inte på ”%1” förrän du loggar in på nätverkets sida.</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in</source>
+            <translation>Det här nätverket kräver att du loggar in</translation>
         </message>
     </context>
     <context>

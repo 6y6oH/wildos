@@ -1126,6 +1126,10 @@
             <source>Finish an install that was cut off?</source>
             <translation>Completare un'installazione interrotta?</translation>
         </message>
+        <message>
+            <source>Change whether Wild OS looks for a sign-in page when it joins Wi-Fi?</source>
+            <translation>Modificare la ricerca di una pagina di accesso da parte di Wild OS quando si connette a una rete Wi-Fi?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>
@@ -1432,6 +1436,25 @@
         <message>
             <source>Security options</source>
             <translation>Opzioni di sicurezza</translation>
+        </message>
+    </context>
+    <context>
+        <name>SignInNotice</name>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Apri la pagina di accesso</translation>
+        </message>
+        <message>
+            <source>The internet won't work until you sign in on its page.</source>
+            <translation>Internet non funzionerà finché non accedi dalla pagina della rete.</translation>
+        </message>
+        <message>
+            <source>The internet won't work on “%1” until you sign in on its page.</source>
+            <translation>Internet non funzionerà su “%1” finché non accedi dalla pagina della rete.</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in</source>
+            <translation>Questa rete richiede di accedere</translation>
         </message>
     </context>
     <context>

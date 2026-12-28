@@ -1303,6 +1303,38 @@
             <source>Right-click a game to play, hide or uninstall it</source>
             <translation>Klik met de rechtermuisknop op een game om hem te spelen, te verbergen of te verwijderen</translation>
         </message>
+        <message>
+            <source>A browser you can set up your way</source>
+            <translation>Een browser die je helemaal naar wens instelt</translation>
+        </message>
+        <message>
+            <source>Vivaldi is a web browser built on the same engine as Chrome, with tabs that stack and tile, a built-in mail client and calendar, and almost everything in it can be moved or turned off. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Vivaldi is een webbrowser die is gebouwd op dezelfde engine als Chrome, met tabbladen die je kunt stapelen en naast elkaar zetten en een ingebouwd e-mailprogramma en agenda. Bijna alles kun je verplaatsen of uitschakelen. Vivaldi kan je bladwijzers en wachtwoorden importeren uit Edge of Chrome.</translation>
+        </message>
+        <message>
+            <source>A browser with a built-in VPN</source>
+            <translation>Een browser met ingebouwde VPN</translation>
+        </message>
+        <message>
+            <source>Opera is a web browser built on the same engine as Chrome, with a free browser VPN, an ad blocker and messengers in its sidebar. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Opera is een webbrowser die is gebouwd op dezelfde engine als Chrome, met een gratis browser-VPN, een adblocker en chatapps in de zijbalk. Opera kan je bladwijzers en wachtwoorden importeren uit Edge of Chrome.</translation>
+        </message>
+        <message>
+            <source>Google's web browser</source>
+            <translation>De webbrowser van Google</translation>
+        </message>
+        <message>
+            <source>Google Chrome is Google's web browser. Sign in with your Google account and your bookmarks, passwords and extensions come with you.</source>
+            <translation>Google Chrome is de webbrowser van Google. Meld je aan met je Google-account en je bladwijzers, wachtwoorden en extensies komen met je mee.</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>Camera</translation>
+        </message>
+        <message>
+            <source>Photos and videos.</source>
+            <translation>Foto's en video's.</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

@@ -146,6 +146,92 @@
         </message>
     </context>
     <context>
+        <name>MobileHotspot</name>
+        <message>
+            <source>This PC has no Wi-Fi card, so it can't make a hotspot.</source>
+            <translation>Este PC no tiene tarjeta Wi-Fi, así que no puede crear un punto de acceso.</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can join networks but can't make a hotspot.</source>
+            <translation>La tarjeta Wi-Fi de este PC puede conectarse a redes, pero no crear un punto de acceso.</translation>
+        </message>
+        <message>
+            <source>Turn on Wi-Fi first. The hotspot uses it.</source>
+            <translation>Activa primero el Wi-Fi. El punto de acceso lo necesita.</translation>
+        </message>
+        <message>
+            <source>This PC isn't connected to anything yet, so there is no internet to share.</source>
+            <translation>Este PC todavía no está conectado a nada, así que no hay conexión a Internet que compartir.</translation>
+        </message>
+        <message>
+            <source>This Wi-Fi card can't share the Wi-Fi network it is connected to. Connect this PC with a network cable or a phone's USB cable, then turn the hotspot on.</source>
+            <translation>Esta tarjeta Wi-Fi no puede compartir la red Wi-Fi a la que está conectada. Conecta este PC con un cable de red o con el cable USB de un teléfono y luego activa el punto de acceso.</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>Activando</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>Desactivando</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Activado</translation>
+        </message>
+        <message>
+            <source>On, no devices connected</source>
+            <translation>Activado, ningún dispositivo conectado</translation>
+        </message>
+        <message>
+            <source>On, 1 device connected</source>
+            <translation>Activado, 1 dispositivo conectado</translation>
+        </message>
+        <message numerus="yes">
+            <source>On, %n devices connected</source>
+            <translation>
+                <numerusform>Activado, %n dispositivo conectado</numerusform>
+                <numerusform>Activado, %n dispositivos conectados</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Off. It turned itself off because no devices were connected.</source>
+            <translation>Desactivado. Se desactivó solo porque no había dispositivos conectados.</translation>
+        </message>
+        <message>
+            <source>The hotspot didn't start. Try again, or choose another band.</source>
+            <translation>El punto de acceso no se ha iniciado. Inténtalo de nuevo o elige otra banda.</translation>
+        </message>
+        <message>
+            <source>Off. Wi-Fi was turned off, used for something else, or the PC went to sleep.</source>
+            <translation>Desactivado. El Wi-Fi se desactivó o se usó para otra cosa, o el PC entró en suspensión.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Desactivado</translation>
+        </message>
+        <message>
+            <source>Give the hotspot a name.</source>
+            <translation>Ponle un nombre al punto de acceso.</translation>
+        </message>
+        <message>
+            <source>That name is too long.</source>
+            <translation>Ese nombre es demasiado largo.</translation>
+        </message>
+        <message>
+            <source>Use at least 8 characters.</source>
+            <translation>Usa al menos 8 caracteres.</translation>
+        </message>
+        <message>
+            <source>Use 63 characters at most.</source>
+            <translation>Usa 63 caracteres como máximo.</translation>
+        </message>
+        <message>
+            <source>Use letters without accents, digits and signs only.</source>
+            <translation>Usa solo letras sin acentos, números y símbolos.</translation>
+        </message>
+    </context>
+    <context>
         <name>NetworkAddress</name>
         <message>
             <source>This network isn't giving your PC an address</source>
@@ -372,6 +458,17 @@
         <message>
             <source>Change</source>
             <translation>Cambiar</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestartCountdown</name>
+        <message>
+            <source>Restarting to finish updating</source>
+            <translation>Reiniciando para terminar de actualizar</translation>
+        </message>
+        <message>
+            <source>Restarting to finish updating in %1</source>
+            <translation>Reinicio en %1 para terminar de actualizar</translation>
         </message>
     </context>
     <context>

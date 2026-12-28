@@ -1303,6 +1303,38 @@
             <source>Right-click a game to play, hide or uninstall it</source>
             <translation>Kliknij grę prawym przyciskiem myszy, aby zagrać, ukryć ją lub odinstalować</translation>
         </message>
+        <message>
+            <source>A browser you can set up your way</source>
+            <translation>Przeglądarka, którą urządzisz po swojemu</translation>
+        </message>
+        <message>
+            <source>Vivaldi is a web browser built on the same engine as Chrome, with tabs that stack and tile, a built-in mail client and calendar, and almost everything in it can be moved or turned off. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Vivaldi to przeglądarka internetowa oparta na tym samym silniku co Chrome. Karty można grupować w stosy i układać obok siebie, jest wbudowana poczta i kalendarz, a prawie wszystko da się przenieść lub wyłączyć. Może zaimportować zakładki i hasła z przeglądarki Edge lub Chrome.</translation>
+        </message>
+        <message>
+            <source>A browser with a built-in VPN</source>
+            <translation>Przeglądarka z wbudowanym VPN</translation>
+        </message>
+        <message>
+            <source>Opera is a web browser built on the same engine as Chrome, with a free browser VPN, an ad blocker and messengers in its sidebar. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Opera to przeglądarka internetowa oparta na tym samym silniku co Chrome, z bezpłatnym VPN w przeglądarce, blokowaniem reklam i komunikatorami na pasku bocznym. Może zaimportować zakładki i hasła z przeglądarki Edge lub Chrome.</translation>
+        </message>
+        <message>
+            <source>Google's web browser</source>
+            <translation>Przeglądarka internetowa Google</translation>
+        </message>
+        <message>
+            <source>Google Chrome is Google's web browser. Sign in with your Google account and your bookmarks, passwords and extensions come with you.</source>
+            <translation>Google Chrome to przeglądarka internetowa firmy Google. Zaloguj się na konto Google, a Twoje zakładki, hasła i rozszerzenia będą od razu pod ręką.</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>Aparat</translation>
+        </message>
+        <message>
+            <source>Photos and videos.</source>
+            <translation>Zdjęcia i filmy.</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

@@ -115,6 +115,10 @@
             <source>Telugu (phonetic)</source>
             <translation>泰盧固文（拼音）</translation>
         </message>
+        <message>
+            <source>Bangla (Jatiya 2018)</source>
+            <translation>孟加拉文（Jatiya 2018）</translation>
+        </message>
     </context>
     <context>
         <name>Panel</name>

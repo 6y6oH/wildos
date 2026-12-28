@@ -191,6 +191,25 @@
             <source>Wild OS is in a virtual machine without it. Switch on nested virtualisation in the virtual machine's settings, then check again</source>
             <translation>Wild OS draait in een virtuele machine zonder virtualisatie. Schakel geneste virtualisatie in bij de instellingen van de virtuele machine en controleer opnieuw</translation>
         </message>
+        <message>
+            <source>About %1 needed. Windows goes on %2</source>
+            <translation>Ongeveer %1 nodig. Windows komt op: %2</translation>
+        </message>
+        <message>
+            <source>About %1 needed. The system drive is too full, so Windows goes on %2</source>
+            <translation>Ongeveer %1 nodig. De systeemschijf is te vol, dus Windows komt op: %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveName</name>
+        <message>
+            <source>System drive</source>
+            <translation>Systeemschijf</translation>
+        </message>
+        <message>
+            <source>Home drive</source>
+            <translation>Home-schijf</translation>
+        </message>
     </context>
     <context>
         <name>KeyField</name>
@@ -604,6 +623,22 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>Automatisch geeft Windows niets op deze pc. Kies in plaats daarvan "%1".</translation>
         </message>
+        <message>
+            <source>Keep Windows on</source>
+            <translation>Windows bewaren op</translation>
+        </message>
+        <message>
+            <source>The system drive has only %1 free. Windows needs about %2, and can't move later.</source>
+            <translation>De systeemschijf heeft maar %1 vrij. Windows heeft ongeveer %2 nodig en kan later niet worden verplaatst.</translation>
+        </message>
+        <message>
+            <source>Windows needs about %1, and can't move to another drive later.</source>
+            <translation>Windows heeft ongeveer %1 nodig en kan later niet naar een andere schijf worden verplaatst.</translation>
+        </message>
+        <message>
+            <source>%1, %2 free</source>
+            <translation>%1, %2 vrij</translation>
+        </message>
     </context>
     <context>
         <name>PcCheck</name>
@@ -911,6 +946,10 @@
         <message>
             <source>%1 may still be able to go online. See Windows apps in Settings.</source>
             <translation>%1 kan mogelijk nog online gaan. Zie Windows-apps in Instellingen.</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on isn't there. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>Windows kan niet starten omdat de schijf waarop het staat er niet is. Controleer of de schijf is aangesloten, start de pc opnieuw op en probeer het opnieuw.</translation>
         </message>
     </context>
     <context>
@@ -1745,6 +1784,30 @@
         <message>
             <source>The PC stopped without warning while Windows was being installed, more than once, so setup is waiting for you. Try again, or start over.</source>
             <translation>De pc is tijdens het installeren van Windows meer dan eens zonder waarschuwing uitgevallen, dus de installatie wacht op u. Probeer het opnieuw of begin opnieuw.</translation>
+        </message>
+        <message>
+            <source>Windows is kept on another drive in this PC, and Wild OS can't find it. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>Windows staat op een andere schijf in deze pc en Wild OS kan die niet vinden. Controleer of de schijf is aangesloten, start de pc opnieuw op en probeer het opnieuw.</translation>
+        </message>
+        <message>
+            <source>That drive can't be used for Windows mode any more. Choose another one.</source>
+            <translation>Die schijf kan niet meer worden gebruikt voor Windows-modus. Kies een andere.</translation>
+        </message>
+        <message>
+            <source>That drive has a folder called wildos-winmode that Windows mode didn't make. Rename the folder, or choose another drive.</source>
+            <translation>Op die schijf staat een map met de naam wildos-winmode die niet door Windows-modus is gemaakt. Wijzig de naam van de map of kies een andere schijf.</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't make its folder on that drive. Choose another one.</source>
+            <translation>Windows-modus kan de eigen map niet maken op die schijf. Kies een andere.</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the drive it's kept on, which has %2.</source>
+            <translation>Windows-modus heeft %1 vrije ruimte nodig op de schijf waarop het staat. Daar is %2 vrij.</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the system drive too, which has %2.</source>
+            <translation>Windows-modus heeft ook %1 vrije ruimte nodig op de systeemschijf. Daar is %2 vrij.</translation>
         </message>
     </context>
 </TS>

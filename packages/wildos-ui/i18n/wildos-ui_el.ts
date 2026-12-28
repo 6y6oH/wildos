@@ -146,6 +146,92 @@
         </message>
     </context>
     <context>
+        <name>MobileHotspot</name>
+        <message>
+            <source>This PC has no Wi-Fi card, so it can't make a hotspot.</source>
+            <translation>Αυτός ο υπολογιστής δεν έχει κάρτα Wi-Fi, οπότε δεν μπορεί να δημιουργήσει σημείο πρόσβασης.</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can join networks but can't make a hotspot.</source>
+            <translation>Η κάρτα Wi-Fi αυτού του υπολογιστή μπορεί να συνδεθεί σε δίκτυα, αλλά δεν μπορεί να δημιουργήσει σημείο πρόσβασης.</translation>
+        </message>
+        <message>
+            <source>Turn on Wi-Fi first. The hotspot uses it.</source>
+            <translation>Ενεργοποιήστε πρώτα το Wi-Fi. Το χρησιμοποιεί το σημείο πρόσβασης.</translation>
+        </message>
+        <message>
+            <source>This PC isn't connected to anything yet, so there is no internet to share.</source>
+            <translation>Αυτός ο υπολογιστής δεν είναι ακόμη συνδεδεμένος πουθενά, οπότε δεν υπάρχει ίντερνετ για κοινή χρήση.</translation>
+        </message>
+        <message>
+            <source>This Wi-Fi card can't share the Wi-Fi network it is connected to. Connect this PC with a network cable or a phone's USB cable, then turn the hotspot on.</source>
+            <translation>Αυτή η κάρτα Wi-Fi δεν μπορεί να μοιραστεί το δίκτυο Wi-Fi στο οποίο είναι συνδεδεμένη. Συνδέστε τον υπολογιστή με καλώδιο δικτύου ή με το καλώδιο USB ενός τηλεφώνου και μετά ενεργοποιήστε το σημείο πρόσβασης.</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>Ενεργοποίηση</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>Απενεργοποίηση</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Ενεργό</translation>
+        </message>
+        <message>
+            <source>On, no devices connected</source>
+            <translation>Ενεργό, καμία συνδεδεμένη συσκευή</translation>
+        </message>
+        <message>
+            <source>On, 1 device connected</source>
+            <translation>Ενεργό, 1 συνδεδεμένη συσκευή</translation>
+        </message>
+        <message numerus="yes">
+            <source>On, %n devices connected</source>
+            <translation>
+                <numerusform>Ενεργό, %n συνδεδεμένη συσκευή</numerusform>
+                <numerusform>Ενεργό, %n συνδεδεμένες συσκευές</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Off. It turned itself off because no devices were connected.</source>
+            <translation>Ανενεργό. Απενεργοποιήθηκε από μόνο του επειδή δεν υπήρχαν συνδεδεμένες συσκευές.</translation>
+        </message>
+        <message>
+            <source>The hotspot didn't start. Try again, or choose another band.</source>
+            <translation>Το σημείο πρόσβασης δεν ξεκίνησε. Δοκιμάστε ξανά ή επιλέξτε άλλη ζώνη.</translation>
+        </message>
+        <message>
+            <source>Off. Wi-Fi was turned off, used for something else, or the PC went to sleep.</source>
+            <translation>Ανενεργό. Το Wi-Fi απενεργοποιήθηκε ή χρησιμοποιήθηκε για κάτι άλλο ή ο υπολογιστής μπήκε σε αναστολή λειτουργίας.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Ανενεργό</translation>
+        </message>
+        <message>
+            <source>Give the hotspot a name.</source>
+            <translation>Δώστε ένα όνομα στο σημείο πρόσβασης.</translation>
+        </message>
+        <message>
+            <source>That name is too long.</source>
+            <translation>Αυτό το όνομα είναι πολύ μεγάλο.</translation>
+        </message>
+        <message>
+            <source>Use at least 8 characters.</source>
+            <translation>Χρησιμοποιήστε τουλάχιστον 8 χαρακτήρες.</translation>
+        </message>
+        <message>
+            <source>Use 63 characters at most.</source>
+            <translation>Χρησιμοποιήστε έως 63 χαρακτήρες.</translation>
+        </message>
+        <message>
+            <source>Use letters without accents, digits and signs only.</source>
+            <translation>Χρησιμοποιήστε μόνο λατινικά γράμματα χωρίς τόνους, ψηφία και σύμβολα.</translation>
+        </message>
+    </context>
+    <context>
         <name>NetworkAddress</name>
         <message>
             <source>This network isn't giving your PC an address</source>
@@ -372,6 +458,17 @@
         <message>
             <source>Change</source>
             <translation>Αλλαγή</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestartCountdown</name>
+        <message>
+            <source>Restarting to finish updating</source>
+            <translation>Επανεκκίνηση για ολοκλήρωση της ενημέρωσης</translation>
+        </message>
+        <message>
+            <source>Restarting to finish updating in %1</source>
+            <translation>Επανεκκίνηση για ολοκλήρωση της ενημέρωσης σε %1</translation>
         </message>
     </context>
     <context>

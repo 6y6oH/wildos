@@ -191,6 +191,25 @@
             <source>Wild OS is in a virtual machine without it. Switch on nested virtualisation in the virtual machine's settings, then check again</source>
             <translation>Το Wild OS βρίσκεται σε εικονική μηχανή που δεν τη διαθέτει. Ενεργοποιήστε την ένθετη εικονικοποίηση στις ρυθμίσεις της εικονικής μηχανής και ελέγξτε ξανά</translation>
         </message>
+        <message>
+            <source>About %1 needed. Windows goes on %2</source>
+            <translation>Απαιτούνται περίπου %1. Θέση των Windows: %2</translation>
+        </message>
+        <message>
+            <source>About %1 needed. The system drive is too full, so Windows goes on %2</source>
+            <translation>Απαιτούνται περίπου %1. Η μονάδα συστήματος είναι πολύ γεμάτη, οπότε τα Windows θα μπουν εδώ: %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveName</name>
+        <message>
+            <source>System drive</source>
+            <translation>Μονάδα συστήματος</translation>
+        </message>
+        <message>
+            <source>Home drive</source>
+            <translation>Μονάδα προσωπικών φακέλων</translation>
+        </message>
     </context>
     <context>
         <name>KeyField</name>
@@ -604,6 +623,22 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>Η Αυτόματη επιλογή δεν δίνει τίποτα στα Windows σε αυτόν τον υπολογιστή. Επιλέξτε «%1».</translation>
         </message>
+        <message>
+            <source>Keep Windows on</source>
+            <translation>Θέση των Windows</translation>
+        </message>
+        <message>
+            <source>The system drive has only %1 free. Windows needs about %2, and can't move later.</source>
+            <translation>Η μονάδα συστήματος έχει μόνο %1 ελεύθερα. Τα Windows χρειάζονται περίπου %2 και δεν μπορούν να μετακινηθούν αργότερα.</translation>
+        </message>
+        <message>
+            <source>Windows needs about %1, and can't move to another drive later.</source>
+            <translation>Τα Windows χρειάζονται περίπου %1 και δεν μπορούν να μετακινηθούν σε άλλη μονάδα αργότερα.</translation>
+        </message>
+        <message>
+            <source>%1, %2 free</source>
+            <translation>%1, %2 ελεύθερα</translation>
+        </message>
     </context>
     <context>
         <name>PcCheck</name>
@@ -911,6 +946,10 @@
         <message>
             <source>%1 may still be able to go online. See Windows apps in Settings.</source>
             <translation>Η εφαρμογή %1 ίσως μπορεί ακόμη να συνδεθεί στο διαδίκτυο. Δείτε τις Εφαρμογές Windows στις Ρυθμίσεις.</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on isn't there. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>Δεν ήταν δυνατή η εκκίνηση των Windows, επειδή λείπει η μονάδα δίσκου όπου βρίσκονται. Ελέγξτε ότι η μονάδα είναι συνδεδεμένη, κάντε επανεκκίνηση του υπολογιστή και δοκιμάστε ξανά.</translation>
         </message>
     </context>
     <context>
@@ -1745,6 +1784,30 @@
         <message>
             <source>The PC stopped without warning while Windows was being installed, more than once, so setup is waiting for you. Try again, or start over.</source>
             <translation>Ο υπολογιστής σταμάτησε χωρίς προειδοποίηση πάνω από μία φορά κατά την εγκατάσταση των Windows, γι' αυτό η ρύθμιση σας περιμένει. Δοκιμάστε ξανά ή ξεκινήστε από την αρχή.</translation>
+        </message>
+        <message>
+            <source>Windows is kept on another drive in this PC, and Wild OS can't find it. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>Τα Windows βρίσκονται σε άλλη μονάδα δίσκου αυτού του υπολογιστή και το Wild OS δεν μπορεί να τη βρει. Ελέγξτε ότι η μονάδα είναι συνδεδεμένη, κάντε επανεκκίνηση του υπολογιστή και δοκιμάστε ξανά.</translation>
+        </message>
+        <message>
+            <source>That drive can't be used for Windows mode any more. Choose another one.</source>
+            <translation>Αυτή η μονάδα δεν μπορεί πλέον να χρησιμοποιηθεί για τη λειτουργία Windows. Επιλέξτε άλλη.</translation>
+        </message>
+        <message>
+            <source>That drive has a folder called wildos-winmode that Windows mode didn't make. Rename the folder, or choose another drive.</source>
+            <translation>Αυτή η μονάδα έχει έναν φάκελο με όνομα wildos-winmode που δεν τον δημιούργησε η λειτουργία Windows. Μετονομάστε τον φάκελο ή επιλέξτε άλλη μονάδα.</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't make its folder on that drive. Choose another one.</source>
+            <translation>Η λειτουργία Windows δεν μπόρεσε να δημιουργήσει τον φάκελό της σε αυτή τη μονάδα. Επιλέξτε άλλη.</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the drive it's kept on, which has %2.</source>
+            <translation>Η λειτουργία Windows χρειάζεται %1 ελεύθερα στη μονάδα όπου βρίσκεται, η οποία έχει %2.</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the system drive too, which has %2.</source>
+            <translation>Η λειτουργία Windows χρειάζεται %1 ελεύθερα και στη μονάδα συστήματος, η οποία έχει %2.</translation>
         </message>
     </context>
 </TS>

@@ -10619,6 +10619,14 @@
             <source>Type Telugu in English letters as it sounds</source>
             <translation>I-type ang Telugu sa mga titik na English ayon sa tunog</translation>
         </message>
+        <message>
+            <source>Bangla (Jatiya 2018)</source>
+            <translation>Bangla (Jatiya 2018)</translation>
+        </message>
+        <message>
+            <source>The national keyboard, BDS 1738:2018. Press G before a vowel sign for the full vowel: G then F for আ</source>
+            <translation>Ang pambansang keyboard, BDS 1738:2018. Pindutin ang G bago ang tanda ng patinig para sa buong patinig: G at saka F para sa আ</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardAdvancedPage</name>
@@ -11297,6 +11305,14 @@
             <source>Battery</source>
             <translation>Baterya</translation>
         </message>
+        <message>
+            <source>Restart countdown</source>
+            <translation>Countdown sa pag-restart</translation>
+        </message>
+        <message>
+            <source>Before an update restarts this PC, also over the screen saver</source>
+            <translation>Bago i-restart ng update ang PC na ito, pati sa ibabaw ng screen saver</translation>
+        </message>
     </context>
     <context>
         <name>LockScreenPage</name>
@@ -11650,6 +11666,169 @@
         <message>
             <source>Cancel</source>
             <translation>Kanselahin</translation>
+        </message>
+    </context>
+    <context>
+        <name>MobileHotspotPage</name>
+        <message>
+            <source>2.4 GHz</source>
+            <translation>2.4 GHz</translation>
+        </message>
+        <message>
+            <source>5 GHz</source>
+            <translation>5 GHz</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Try again.</source>
+            <translation>Walang nabago. Subukan ulit.</translation>
+        </message>
+        <message>
+            <source>That didn't work</source>
+            <translation>Hindi iyon gumana</translation>
+        </message>
+        <message>
+            <source>The hotspot can't be turned on yet</source>
+            <translation>Hindi pa mao-on ang hotspot</translation>
+        </message>
+        <message>
+            <source>This PC can't make a hotspot</source>
+            <translation>Hindi makakagawa ng hotspot ang PC na ito</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Mobile hotspot</translation>
+        </message>
+        <message>
+            <source>%1. Sharing %2.</source>
+            <translation>%1. Ibinabahagi ang %2.</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi with phones, tablets and other PCs.</source>
+            <translation>Ibahagi ang internet ng PC na ito sa Wi-Fi sa mga telepono, tablet at iba pang PC.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Naka-on</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Naka-off</translation>
+        </message>
+        <message>
+            <source>Joining the hotspot</source>
+            <translation>Pagsali sa hotspot</translation>
+        </message>
+        <message>
+            <source>Network name</source>
+            <translation>Pangalan ng network</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Password</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Itago</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Ipakita</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Baguhin</translation>
+        </message>
+        <message>
+            <source>QR code to join the hotspot</source>
+            <translation>QR code para sumali sa hotspot</translation>
+        </message>
+        <message>
+            <source>Point a phone's camera here to join</source>
+            <translation>Itutok dito ang camera ng telepono para sumali</translation>
+        </message>
+        <message>
+            <source>Options</source>
+            <translation>Mga opsyon</translation>
+        </message>
+        <message>
+            <source>Band</source>
+            <translation>Band</translation>
+        </message>
+        <message>
+            <source>The hotspot has to use the same band as the Wi-Fi network this PC is on.</source>
+            <translation>Kailangang pareho ang band ng hotspot at ng Wi-Fi network na kinokonektahan ng PC na ito.</translation>
+        </message>
+        <message>
+            <source>5 GHz is faster nearby. 2.4 GHz reaches further and works with every device.</source>
+            <translation>Mas mabilis ang 5 GHz sa malapit. Mas malayo ang abot ng 2.4 GHz at gumagana ito sa lahat ng device.</translation>
+        </message>
+        <message>
+            <source>Any available</source>
+            <translation>Anumang available</translation>
+        </message>
+        <message>
+            <source>Turn off when no devices are connected</source>
+            <translation>I-off kapag walang nakakonektang device</translation>
+        </message>
+        <message>
+            <source>Saves power. The hotspot never turns on by itself.</source>
+            <translation>Nakakatipid ng kuryente. Hindi kailanman kusang nag-o-on ang hotspot.</translation>
+        </message>
+        <message>
+            <source>After 5 minutes</source>
+            <translation>Pagkalipas ng 5 minuto</translation>
+        </message>
+        <message>
+            <source>After 15 minutes</source>
+            <translation>Pagkalipas ng 15 minuto</translation>
+        </message>
+        <message>
+            <source>After 1 hour</source>
+            <translation>Pagkalipas ng 1 oras</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>Hindi kailanman</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall keeps them out of this PC's shared files and everything else on it.</source>
+            <translation>Ginagamit ng mga sumasaling device ang internet ng PC na ito, pati ang VPN nito kapag naka-on. Hinaharangan sila ng firewall sa mga nakabahaging file at sa lahat ng iba pang nasa PC na ito.</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall is off, so they can also reach anything this PC shares.</source>
+            <translation>Ginagamit ng mga sumasaling device ang internet ng PC na ito, pati ang VPN nito kapag naka-on. Naka-off ang firewall, kaya maa-access din nila ang anumang ibinabahagi ng PC na ito.</translation>
+        </message>
+        <message>
+            <source>Disconnect from %1?</source>
+            <translation>Idiskonekta sa %1?</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can't stay on a network while it makes a hotspot. The PC leaves %1 while the hotspot is on and keeps using %2 for its internet. It joins %1 again when you turn the hotspot off.</source>
+            <translation>Hindi maaaring manatili sa isang network ang Wi-Fi card ng PC na ito habang gumagawa ng hotspot. Aalis ang PC sa %1 habang naka-on ang hotspot at patuloy na gagamitin ang %2 para sa internet. Sasali ulit ito sa %1 kapag in-off mo ang hotspot.</translation>
+        </message>
+        <message>
+            <source>Turn on hotspot</source>
+            <translation>I-on ang hotspot</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Kanselahin</translation>
+        </message>
+        <message>
+            <source>Hotspot name and password</source>
+            <translation>Pangalan at password ng hotspot</translation>
+        </message>
+        <message>
+            <source>Devices that are connected now have to join again with the new details.</source>
+            <translation>Kailangang sumali ulit gamit ang mga bagong detalye ang mga device na nakakonekta ngayon.</translation>
+        </message>
+        <message>
+            <source>Anyone with the password can use this PC's internet.</source>
+            <translation>Magagamit ng sinumang may password ang internet ng PC na ito.</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>I-save</translation>
         </message>
     </context>
     <context>
@@ -12514,6 +12693,14 @@
             <source>Needs the password to be remembered</source>
             <translation>Kailangang natatandaan ang password</translation>
         </message>
+        <message>
+            <source>Notice sign-in pages</source>
+            <translation>Pansinin ang mga sign-in page</translation>
+        </message>
+        <message>
+            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
+            <translation>Para sa Wi-Fi ng mga hotel at café. Nagtatanong sa wildos.io tuwing sasali ka sa Wi-Fi network, at walang ipinapadalang tungkol sa iyo.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12620,6 +12807,22 @@
         <message>
             <source>Use this one first</source>
             <translation>Unahin itong gamitin</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>Kailangan mong mag-sign in sa network na ito.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Buksan ang sign-in page</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Mobile hotspot</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>Ibahagi ang internet ng PC na ito sa Wi-Fi</translation>
         </message>
     </context>
     <context>
@@ -12768,6 +12971,10 @@
             <source>The VPN was not changed</source>
             <translation>Hindi nabago ang VPN</translation>
         </message>
+        <message>
+            <source>The sign-in page choice was not changed</source>
+            <translation>Hindi nabago ang pagpipilian sa sign-in page</translation>
+        </message>
     </context>
     <context>
         <name>NetworkSummary</name>
@@ -12802,6 +13009,10 @@
         <message>
             <source>Wired connection</source>
             <translation>Wired na koneksyon</translation>
+        </message>
+        <message>
+            <source>Sign-in needed</source>
+            <translation>Kailangang mag-sign in</translation>
         </message>
     </context>
     <context>
@@ -14059,6 +14270,14 @@
             <source>Find out why the internet, sound or updates don't work</source>
             <translation>Alamin kung bakit hindi gumagana ang internet, tunog o mga update</translation>
         </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Mobile hotspot</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>Ibahagi ang internet ng PC na ito sa Wi-Fi</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -14097,10 +14316,6 @@
         <message>
             <source>Connected</source>
             <translation>Nakakonekta</translation>
-        </message>
-        <message>
-            <source>On your phone, open Settings &gt; Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
-            <translation>Sa telepono mo, buksan ang Settings &gt; Computer at piliin ang Pair. Panatilihing naka-on ang Bluetooth at nasa parehong Wi-Fi ang dalawa, o ikonekta sila gamit ang cable.</translation>
         </message>
         <message>
             <source>Link with %1?</source>
@@ -14153,6 +14368,10 @@
         <message>
             <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>Naka-mark din na Home ang network na iyon doon, sa Mga Setting &gt; Privacy at seguridad &gt; Firewall.</translation>
+        </message>
+        <message>
+            <source>On your phone, open Settings &gt; Computer and choose Pair. On Android, open Wild OS Link and choose Link a PC. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
+            <translation>Sa telepono mo, buksan ang Mga Setting &gt; Computer at piliin ang Ipares. Sa Android, buksan ang Wild OS Link at piliin ang Mag-link ng PC. Panatilihing naka-on ang Bluetooth at nasa iisang Wi-Fi ang dalawa, o ikonekta ang mga ito gamit ang cable.</translation>
         </message>
     </context>
     <context>
@@ -14608,10 +14827,6 @@
             <translation>Makita rito ang mga notification, text at tawag ng telepono mo, magbahagi ng clipboard at mga file, at gamitin ito bilang hotspot. Mag-link ng isa pang Wild OS PC para kumopya sa isa at mag-paste sa kabila, at magpadala ng mga file sa pagitan nila. Diretso itong gumagana sa pagitan ng dalawa, walang account.</translation>
         </message>
         <message>
-            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
-            <translation>Experimental pa ang Mga naka-link na device. Kailangan ng mga telepono ang Wild OS Mobile, at kailangang nasa network na naka-mark na Home ang mga PC.</translation>
-        </message>
-        <message>
             <source>Link a device</source>
             <translation>Mag-link ng device</translation>
         </message>
@@ -14662,6 +14877,22 @@
         <message>
             <source>The two PCs forget each other, on both sides. You can link them again at any time.</source>
             <translation>Kakalimutan ng dalawang PC ang isa't isa, sa magkabilang panig. Puwede mo silang i-link ulit anumang oras.</translation>
+        </message>
+        <message>
+            <source>Linked devices is experimental. Phones need Wild OS Mobile, or the Wild OS Link app on Android. PCs need to be on a network marked Home.</source>
+            <translation>Eksperimental ang Mga naka-link na device. Kailangan ng mga telepono ang Wild OS Mobile, o ang Wild OS Link app sa Android. Kailangang nasa network na naka-mark na Home ang mga PC.</translation>
+        </message>
+        <message>
+            <source>Android</source>
+            <translation>Android</translation>
+        </message>
+        <message>
+            <source>See who is calling, answer or decline, and reply to texts. The call itself stays on the phone</source>
+            <translation>Tingnan kung sino ang tumatawag, sumagot o tumanggi, at mag-reply sa mga text. Nananatili sa telepono ang mismong tawag</translation>
+        </message>
+        <message>
+            <source>Copy here, paste on the phone. To send the phone's, tap Send clipboard there</source>
+            <translation>Kopyahin dito, i-paste sa telepono. Para ipadala ang nasa telepono, i-tap doon ang Ipadala ang clipboard</translation>
         </message>
     </context>
     <context>
@@ -26248,6 +26479,10 @@
         <message>
             <source>Border colour</source>
             <translation>Kulay ng border</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on wasn't there</source>
+            <translation>Hindi nakapagsimula ang Windows dahil wala ang drive na kinalalagyan nito</translation>
         </message>
     </context>
     <context>

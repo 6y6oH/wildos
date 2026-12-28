@@ -146,6 +146,92 @@
         </message>
     </context>
     <context>
+        <name>MobileHotspot</name>
+        <message>
+            <source>This PC has no Wi-Fi card, so it can't make a hotspot.</source>
+            <translation>Tässä tietokoneessa ei ole Wi-Fi-korttia, joten se ei voi luoda yhteyspistettä.</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can join networks but can't make a hotspot.</source>
+            <translation>Tämän tietokoneen Wi-Fi-kortti voi liittyä verkkoihin, mutta ei voi luoda yhteyspistettä.</translation>
+        </message>
+        <message>
+            <source>Turn on Wi-Fi first. The hotspot uses it.</source>
+            <translation>Ota ensin Wi-Fi käyttöön. Yhteyspiste tarvitsee sitä.</translation>
+        </message>
+        <message>
+            <source>This PC isn't connected to anything yet, so there is no internet to share.</source>
+            <translation>Tätä tietokonetta ei ole vielä yhdistetty mihinkään, joten jaettavaa internetyhteyttä ei ole.</translation>
+        </message>
+        <message>
+            <source>This Wi-Fi card can't share the Wi-Fi network it is connected to. Connect this PC with a network cable or a phone's USB cable, then turn the hotspot on.</source>
+            <translation>Tämä Wi-Fi-kortti ei voi jakaa Wi-Fi-verkkoa, johon se on yhdistetty. Yhdistä tämä tietokone verkkokaapelilla tai puhelimen USB-kaapelilla ja ota sitten yhteyspiste käyttöön.</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>Otetaan käyttöön</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>Poistetaan käytöstä</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Käytössä</translation>
+        </message>
+        <message>
+            <source>On, no devices connected</source>
+            <translation>Käytössä, ei yhdistettyjä laitteita</translation>
+        </message>
+        <message>
+            <source>On, 1 device connected</source>
+            <translation>Käytössä, 1 laite yhdistetty</translation>
+        </message>
+        <message numerus="yes">
+            <source>On, %n devices connected</source>
+            <translation>
+                <numerusform>Käytössä, %n laite yhdistetty</numerusform>
+                <numerusform>Käytössä, %n laitetta yhdistetty</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Off. It turned itself off because no devices were connected.</source>
+            <translation>Ei käytössä. Yhteyspiste poistui käytöstä itsestään, koska laitteita ei ollut yhdistettynä.</translation>
+        </message>
+        <message>
+            <source>The hotspot didn't start. Try again, or choose another band.</source>
+            <translation>Yhteyspiste ei käynnistynyt. Yritä uudelleen tai valitse toinen taajuusalue.</translation>
+        </message>
+        <message>
+            <source>Off. Wi-Fi was turned off, used for something else, or the PC went to sleep.</source>
+            <translation>Ei käytössä. Wi-Fi poistettiin käytöstä tai sitä käytettiin muuhun, tai tietokone siirtyi lepotilaan.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Ei käytössä</translation>
+        </message>
+        <message>
+            <source>Give the hotspot a name.</source>
+            <translation>Anna yhteyspisteelle nimi.</translation>
+        </message>
+        <message>
+            <source>That name is too long.</source>
+            <translation>Nimi on liian pitkä.</translation>
+        </message>
+        <message>
+            <source>Use at least 8 characters.</source>
+            <translation>Käytä vähintään 8 merkkiä.</translation>
+        </message>
+        <message>
+            <source>Use 63 characters at most.</source>
+            <translation>Käytä enintään 63 merkkiä.</translation>
+        </message>
+        <message>
+            <source>Use letters without accents, digits and signs only.</source>
+            <translation>Käytä vain kirjaimia ilman tarkkeita (ei myöskään å, ä tai ö), numeroita ja erikoismerkkejä.</translation>
+        </message>
+    </context>
+    <context>
         <name>NetworkAddress</name>
         <message>
             <source>This network isn't giving your PC an address</source>
@@ -372,6 +458,17 @@
         <message>
             <source>Change</source>
             <translation>Muuta</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestartCountdown</name>
+        <message>
+            <source>Restarting to finish updating</source>
+            <translation>Käynnistetään uudelleen päivityksen viimeistelemiseksi</translation>
+        </message>
+        <message>
+            <source>Restarting to finish updating in %1</source>
+            <translation>Käynnistetään uudelleen päivityksen viimeistelemiseksi, aikaa jäljellä %1</translation>
         </message>
     </context>
     <context>

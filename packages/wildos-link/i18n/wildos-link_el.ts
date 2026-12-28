@@ -374,5 +374,9 @@
             <source>Hang up</source>
             <translation>Τερματισμός κλήσης</translation>
         </message>
+        <message>
+            <source>On the call, on %1</source>
+            <translation>Σε κλήση, στη συσκευή %1</translation>
+        </message>
     </context>
 </TS>

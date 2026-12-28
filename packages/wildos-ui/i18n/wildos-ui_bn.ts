@@ -146,6 +146,92 @@
         </message>
     </context>
     <context>
+        <name>MobileHotspot</name>
+        <message>
+            <source>This PC has no Wi-Fi card, so it can't make a hotspot.</source>
+            <translation>এই পিসিতে Wi-Fi কার্ড নেই, তাই এটি হটস্পট তৈরি করতে পারে না।</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can join networks but can't make a hotspot.</source>
+            <translation>এই পিসির Wi-Fi কার্ড নেটওয়ার্কে যোগ দিতে পারে, কিন্তু হটস্পট তৈরি করতে পারে না।</translation>
+        </message>
+        <message>
+            <source>Turn on Wi-Fi first. The hotspot uses it.</source>
+            <translation>আগে Wi-Fi চালু করুন। হটস্পট এটি ব্যবহার করে।</translation>
+        </message>
+        <message>
+            <source>This PC isn't connected to anything yet, so there is no internet to share.</source>
+            <translation>এই পিসি এখনও কিছুর সঙ্গে সংযুক্ত নয়, তাই শেয়ার করার মতো ইন্টারনেট নেই।</translation>
+        </message>
+        <message>
+            <source>This Wi-Fi card can't share the Wi-Fi network it is connected to. Connect this PC with a network cable or a phone's USB cable, then turn the hotspot on.</source>
+            <translation>এই Wi-Fi কার্ড যে Wi-Fi নেটওয়ার্কে সংযুক্ত, সেটি শেয়ার করতে পারে না। নেটওয়ার্ক কেবল বা ফোনের USB কেবল দিয়ে এই পিসি সংযুক্ত করুন, তারপর হটস্পট চালু করুন।</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>চালু হচ্ছে</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>বন্ধ হচ্ছে</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>চালু</translation>
+        </message>
+        <message>
+            <source>On, no devices connected</source>
+            <translation>চালু, কোনো ডিভাইস সংযুক্ত নেই</translation>
+        </message>
+        <message>
+            <source>On, 1 device connected</source>
+            <translation>চালু, 1টি ডিভাইস সংযুক্ত</translation>
+        </message>
+        <message numerus="yes">
+            <source>On, %n devices connected</source>
+            <translation>
+                <numerusform>চালু, %nটি ডিভাইস সংযুক্ত</numerusform>
+                <numerusform>চালু, %nটি ডিভাইস সংযুক্ত</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Off. It turned itself off because no devices were connected.</source>
+            <translation>বন্ধ। কোনো ডিভাইস সংযুক্ত না থাকায় এটি নিজে থেকে বন্ধ হয়েছে।</translation>
+        </message>
+        <message>
+            <source>The hotspot didn't start. Try again, or choose another band.</source>
+            <translation>হটস্পট শুরু হয়নি। আবার চেষ্টা করুন, অথবা অন্য ব্যান্ড বেছে নিন।</translation>
+        </message>
+        <message>
+            <source>Off. Wi-Fi was turned off, used for something else, or the PC went to sleep.</source>
+            <translation>বন্ধ। Wi-Fi বন্ধ করা হয়েছে, অন্য কাজে ব্যবহার হয়েছে, অথবা পিসি স্লিপে গেছে।</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>বন্ধ</translation>
+        </message>
+        <message>
+            <source>Give the hotspot a name.</source>
+            <translation>হটস্পটের একটি নাম দিন।</translation>
+        </message>
+        <message>
+            <source>That name is too long.</source>
+            <translation>নামটি খুব লম্বা।</translation>
+        </message>
+        <message>
+            <source>Use at least 8 characters.</source>
+            <translation>কমপক্ষে 8টি অক্ষর ব্যবহার করুন।</translation>
+        </message>
+        <message>
+            <source>Use 63 characters at most.</source>
+            <translation>সর্বোচ্চ 63টি অক্ষর ব্যবহার করুন।</translation>
+        </message>
+        <message>
+            <source>Use letters without accents, digits and signs only.</source>
+            <translation>শুধু ইংরেজি অক্ষর, সংখ্যা ও চিহ্ন ব্যবহার করুন।</translation>
+        </message>
+    </context>
+    <context>
         <name>NetworkAddress</name>
         <message>
             <source>This network isn't giving your PC an address</source>
@@ -372,6 +458,17 @@
         <message>
             <source>Change</source>
             <translation>পরিবর্তন করুন</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestartCountdown</name>
+        <message>
+            <source>Restarting to finish updating</source>
+            <translation>আপডেট শেষ করতে রিস্টার্ট হচ্ছে</translation>
+        </message>
+        <message>
+            <source>Restarting to finish updating in %1</source>
+            <translation>আপডেট শেষ করতে %1 পরে রিস্টার্ট হবে</translation>
         </message>
     </context>
     <context>

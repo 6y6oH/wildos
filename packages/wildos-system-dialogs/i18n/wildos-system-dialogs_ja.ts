@@ -1125,6 +1125,10 @@
             <source>Finish an install that was cut off?</source>
             <translation>中断されたインストールを完了しますか?</translation>
         </message>
+        <message>
+            <source>Change whether Wild OS looks for a sign-in page when it joins Wi-Fi?</source>
+            <translation>Wi-Fi への接続時に Wild OS がサインイン ページを確認するかどうかを変更しますか?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>
@@ -1431,6 +1435,25 @@
         <message>
             <source>Security options</source>
             <translation>セキュリティ オプション</translation>
+        </message>
+    </context>
+    <context>
+        <name>SignInNotice</name>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>サインイン ページを開く</translation>
+        </message>
+        <message>
+            <source>The internet won't work until you sign in on its page.</source>
+            <translation>このネットワークのページでサインインするまで、インターネットは使えません。</translation>
+        </message>
+        <message>
+            <source>The internet won't work on “%1” until you sign in on its page.</source>
+            <translation>「%1」のページでサインインするまで、インターネットは使えません。</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in</source>
+            <translation>このネットワークではサインインが必要です</translation>
         </message>
     </context>
     <context>

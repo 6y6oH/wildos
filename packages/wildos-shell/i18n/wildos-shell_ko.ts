@@ -115,6 +115,10 @@
             <source>Telugu (phonetic)</source>
             <translation>텔루구어(음성)</translation>
         </message>
+        <message>
+            <source>Bangla (Jatiya 2018)</source>
+            <translation>벵골어(Jatiya 2018)</translation>
+        </message>
     </context>
     <context>
         <name>Panel</name>

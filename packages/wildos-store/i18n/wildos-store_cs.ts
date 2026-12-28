@@ -1303,6 +1303,38 @@
             <source>Right-click a game to play, hide or uninstall it</source>
             <translation>Kliknutím pravým tlačítkem hru spustíte, skryjete nebo odinstalujete</translation>
         </message>
+        <message>
+            <source>A browser you can set up your way</source>
+            <translation>Prohlížeč, který si nastavíte po svém</translation>
+        </message>
+        <message>
+            <source>Vivaldi is a web browser built on the same engine as Chrome, with tabs that stack and tile, a built-in mail client and calendar, and almost everything in it can be moved or turned off. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Vivaldi je webový prohlížeč se stejným jádrem jako Chrome. Panely umí skládat na sebe i vedle sebe, má vestavěnou poštu a kalendář a skoro všechno v něm jde přesunout nebo vypnout. Umí importovat vaše záložky a hesla z Edge nebo Chromu.</translation>
+        </message>
+        <message>
+            <source>A browser with a built-in VPN</source>
+            <translation>Prohlížeč s vestavěnou VPN</translation>
+        </message>
+        <message>
+            <source>Opera is a web browser built on the same engine as Chrome, with a free browser VPN, an ad blocker and messengers in its sidebar. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Opera je webový prohlížeč se stejným jádrem jako Chrome. Má bezplatnou VPN pro prohlížeč, blokování reklam a chatovací aplikace v postranním panelu. Umí importovat vaše záložky a hesla z Edge nebo Chromu.</translation>
+        </message>
+        <message>
+            <source>Google's web browser</source>
+            <translation>Webový prohlížeč od Googlu</translation>
+        </message>
+        <message>
+            <source>Google Chrome is Google's web browser. Sign in with your Google account and your bookmarks, passwords and extensions come with you.</source>
+            <translation>Google Chrome je webový prohlížeč od Googlu. Přihlaste se účtem Google a budete v něm mít své záložky, hesla i rozšíření.</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>Kamera</translation>
+        </message>
+        <message>
+            <source>Photos and videos.</source>
+            <translation>Fotky a videa.</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

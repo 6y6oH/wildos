@@ -1126,6 +1126,10 @@
             <source>Finish an install that was cut off?</source>
             <translation>Vols acabar una instal·lació interrompuda?</translation>
         </message>
+        <message>
+            <source>Change whether Wild OS looks for a sign-in page when it joins Wi-Fi?</source>
+            <translation>Vols canviar si Wild OS busca una pàgina d'inici de sessió quan es connecta a una xarxa Wi-Fi?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>
@@ -1432,6 +1436,25 @@
         <message>
             <source>Security options</source>
             <translation>Opcions de seguretat</translation>
+        </message>
+    </context>
+    <context>
+        <name>SignInNotice</name>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Obre la pàgina d'inici de sessió</translation>
+        </message>
+        <message>
+            <source>The internet won't work until you sign in on its page.</source>
+            <translation>Internet no funcionarà fins que iniciïs la sessió a la pàgina de la xarxa.</translation>
+        </message>
+        <message>
+            <source>The internet won't work on “%1” until you sign in on its page.</source>
+            <translation>Internet no funcionarà a «%1» fins que iniciïs la sessió a la pàgina de la xarxa.</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in</source>
+            <translation>Aquesta xarxa requereix que hi iniciïs la sessió</translation>
         </message>
     </context>
     <context>

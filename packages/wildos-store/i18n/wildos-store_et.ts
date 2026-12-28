@@ -1303,6 +1303,38 @@
             <source>Right-click a game to play, hide or uninstall it</source>
             <translation>Paremklõpsa mängul, et seda mängida, peita või desinstallida</translation>
         </message>
+        <message>
+            <source>A browser you can set up your way</source>
+            <translation>Brauser, mille saad enda järgi seadistada</translation>
+        </message>
+        <message>
+            <source>Vivaldi is a web browser built on the same engine as Chrome, with tabs that stack and tile, a built-in mail client and calendar, and almost everything in it can be moved or turned off. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Vivaldi on veebibrauser, mis põhineb samal mootoril nagu Chrome. Selles on virnastatavad ja kõrvuti paigutatavad vahekaardid ning sisseehitatud meiliprogramm ja kalender ning peaaegu kõike saab teisaldada või välja lülitada. See saab importida sinu järjehoidjad ja paroolid Edge'ist või Chrome'ist.</translation>
+        </message>
+        <message>
+            <source>A browser with a built-in VPN</source>
+            <translation>Sisseehitatud VPN-iga brauser</translation>
+        </message>
+        <message>
+            <source>Opera is a web browser built on the same engine as Chrome, with a free browser VPN, an ad blocker and messengers in its sidebar. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Opera on veebibrauser, mis põhineb samal mootoril nagu Chrome. Sellel on tasuta brauseri-VPN, reklaamiblokeerija ja sõnumirakendused külgribal. See saab importida sinu järjehoidjad ja paroolid Edge'ist või Chrome'ist.</translation>
+        </message>
+        <message>
+            <source>Google's web browser</source>
+            <translation>Google'i veebibrauser</translation>
+        </message>
+        <message>
+            <source>Google Chrome is Google's web browser. Sign in with your Google account and your bookmarks, passwords and extensions come with you.</source>
+            <translation>Google Chrome on Google'i veebibrauser. Logi sisse oma Google'i kontoga ning sinu järjehoidjad, paroolid ja laiendused tulevad kaasa.</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>Kaamera</translation>
+        </message>
+        <message>
+            <source>Photos and videos.</source>
+            <translation>Fotod ja videod.</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

@@ -1293,6 +1293,14 @@
             <source>Dark mode</source>
             <translation>Tamsusis režimas</translation>
         </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Mobilusis prieigos taškas</translation>
+        </message>
+        <message>
+            <source>Hotspot settings</source>
+            <translation>Prieigos taško nustatymai</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>

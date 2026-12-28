@@ -146,6 +146,93 @@
         </message>
     </context>
     <context>
+        <name>MobileHotspot</name>
+        <message>
+            <source>This PC has no Wi-Fi card, so it can't make a hotspot.</source>
+            <translation>Ovo računalo nema Wi-Fi karticu pa ne može stvoriti žarišnu točku.</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can join networks but can't make a hotspot.</source>
+            <translation>Wi-Fi kartica ovog računala može se povezati s mrežama, ali ne može stvoriti žarišnu točku.</translation>
+        </message>
+        <message>
+            <source>Turn on Wi-Fi first. The hotspot uses it.</source>
+            <translation>Najprije uključite Wi-Fi. Žarišna točka ga koristi.</translation>
+        </message>
+        <message>
+            <source>This PC isn't connected to anything yet, so there is no internet to share.</source>
+            <translation>Ovo računalo još nije povezano ni s čim pa nema interneta za dijeljenje.</translation>
+        </message>
+        <message>
+            <source>This Wi-Fi card can't share the Wi-Fi network it is connected to. Connect this PC with a network cable or a phone's USB cable, then turn the hotspot on.</source>
+            <translation>Ova Wi-Fi kartica ne može dijeliti Wi-Fi mrežu na koju je povezana. Povežite računalo mrežnim kabelom ili USB kabelom telefona, a zatim uključite žarišnu točku.</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>Uključivanje</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>Isključivanje</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Uključeno</translation>
+        </message>
+        <message>
+            <source>On, no devices connected</source>
+            <translation>Uključeno, nema povezanih uređaja</translation>
+        </message>
+        <message>
+            <source>On, 1 device connected</source>
+            <translation>Uključeno, 1 povezan uređaj</translation>
+        </message>
+        <message numerus="yes">
+            <source>On, %n devices connected</source>
+            <translation>
+                <numerusform>Uključeno, %n povezan uređaj</numerusform>
+                <numerusform>Uključeno, %n povezana uređaja</numerusform>
+                <numerusform>Uključeno, %n povezanih uređaja</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Off. It turned itself off because no devices were connected.</source>
+            <translation>Isključeno. Žarišna točka isključila se sama jer nije bilo povezanih uređaja.</translation>
+        </message>
+        <message>
+            <source>The hotspot didn't start. Try again, or choose another band.</source>
+            <translation>Žarišna točka nije se pokrenula. Pokušajte ponovno ili odaberite drugi pojas.</translation>
+        </message>
+        <message>
+            <source>Off. Wi-Fi was turned off, used for something else, or the PC went to sleep.</source>
+            <translation>Isključeno. Wi-Fi je isključen ili upotrijebljen za nešto drugo ili je računalo prešlo u stanje mirovanja.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Isključeno</translation>
+        </message>
+        <message>
+            <source>Give the hotspot a name.</source>
+            <translation>Unesite naziv žarišne točke.</translation>
+        </message>
+        <message>
+            <source>That name is too long.</source>
+            <translation>Taj je naziv predug.</translation>
+        </message>
+        <message>
+            <source>Use at least 8 characters.</source>
+            <translation>Upotrijebite najmanje 8 znakova.</translation>
+        </message>
+        <message>
+            <source>Use 63 characters at most.</source>
+            <translation>Upotrijebite najviše 63 znaka.</translation>
+        </message>
+        <message>
+            <source>Use letters without accents, digits and signs only.</source>
+            <translation>Koristite samo slova bez dijakritičkih znakova, znamenke i simbole.</translation>
+        </message>
+    </context>
+    <context>
         <name>NetworkAddress</name>
         <message>
             <source>This network isn't giving your PC an address</source>
@@ -374,6 +461,17 @@
         <message>
             <source>Change</source>
             <translation>Promijeni</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestartCountdown</name>
+        <message>
+            <source>Restarting to finish updating</source>
+            <translation>Ponovno pokretanje radi dovršetka ažuriranja</translation>
+        </message>
+        <message>
+            <source>Restarting to finish updating in %1</source>
+            <translation>Ponovno pokretanje radi dovršetka ažuriranja za %1</translation>
         </message>
     </context>
     <context>

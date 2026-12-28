@@ -1303,6 +1303,38 @@
             <source>Right-click a game to play, hide or uninstall it</source>
             <translation>Faceți clic dreapta pe un joc pentru a-l porni, ascunde sau dezinstala</translation>
         </message>
+        <message>
+            <source>A browser you can set up your way</source>
+            <translation>Un browser pe care îl configurați cum doriți</translation>
+        </message>
+        <message>
+            <source>Vivaldi is a web browser built on the same engine as Chrome, with tabs that stack and tile, a built-in mail client and calendar, and almost everything in it can be moved or turned off. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Vivaldi este un browser web bazat pe același motor ca Chrome, cu file care se pot grupa și alătura, plus e-mail și calendar integrate. Aproape totul poate fi mutat sau dezactivat. Poate importa marcajele și parolele din Edge sau Chrome.</translation>
+        </message>
+        <message>
+            <source>A browser with a built-in VPN</source>
+            <translation>Un browser cu VPN integrat</translation>
+        </message>
+        <message>
+            <source>Opera is a web browser built on the same engine as Chrome, with a free browser VPN, an ad blocker and messengers in its sidebar. It can import your bookmarks and passwords from Edge or Chrome.</source>
+            <translation>Opera este un browser web bazat pe același motor ca Chrome, cu un VPN gratuit pentru browser, un instrument de blocare a reclamelor și aplicații de mesagerie în bara laterală. Poate importa marcajele și parolele din Edge sau Chrome.</translation>
+        </message>
+        <message>
+            <source>Google's web browser</source>
+            <translation>Browserul web de la Google</translation>
+        </message>
+        <message>
+            <source>Google Chrome is Google's web browser. Sign in with your Google account and your bookmarks, passwords and extensions come with you.</source>
+            <translation>Google Chrome este browserul web de la Google. Conectați-vă cu contul Google și veți avea la îndemână marcajele, parolele și extensiile.</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>Cameră</translation>
+        </message>
+        <message>
+            <source>Photos and videos.</source>
+            <translation>Fotografii și videoclipuri.</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

@@ -10619,6 +10619,14 @@
             <source>Type Telugu in English letters as it sounds</source>
             <translation>তেলুগু যেমন শোনায় তেমন ইংরেজি অক্ষরে টাইপ করুন</translation>
         </message>
+        <message>
+            <source>Bangla (Jatiya 2018)</source>
+            <translation>বাংলা (Jatiya 2018)</translation>
+        </message>
+        <message>
+            <source>The national keyboard, BDS 1738:2018. Press G before a vowel sign for the full vowel: G then F for আ</source>
+            <translation>জাতীয় কীবোর্ড, BDS 1738:2018। পূর্ণ স্বরবর্ণের জন্য কার চিহ্নের আগে G চাপুন: আ লিখতে G, তারপর F</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardAdvancedPage</name>
@@ -11297,6 +11305,14 @@
             <source>Battery</source>
             <translation>ব্যাটারি</translation>
         </message>
+        <message>
+            <source>Restart countdown</source>
+            <translation>রিস্টার্টের কাউন্টডাউন</translation>
+        </message>
+        <message>
+            <source>Before an update restarts this PC, also over the screen saver</source>
+            <translation>আপডেটের জন্য এই পিসি রিস্টার্ট হওয়ার আগে, স্ক্রিন সেভারের উপরেও</translation>
+        </message>
     </context>
     <context>
         <name>LockScreenPage</name>
@@ -11650,6 +11666,169 @@
         <message>
             <source>Cancel</source>
             <translation>বাতিল করুন</translation>
+        </message>
+    </context>
+    <context>
+        <name>MobileHotspotPage</name>
+        <message>
+            <source>2.4 GHz</source>
+            <translation>2.4 GHz</translation>
+        </message>
+        <message>
+            <source>5 GHz</source>
+            <translation>5 GHz</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Try again.</source>
+            <translation>কিছুই বদলানো হয়নি। আবার চেষ্টা করুন।</translation>
+        </message>
+        <message>
+            <source>That didn't work</source>
+            <translation>কাজ হয়নি</translation>
+        </message>
+        <message>
+            <source>The hotspot can't be turned on yet</source>
+            <translation>হটস্পট এখনও চালু করা যাচ্ছে না</translation>
+        </message>
+        <message>
+            <source>This PC can't make a hotspot</source>
+            <translation>এই পিসি হটস্পট তৈরি করতে পারে না</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>মোবাইল হটস্পট</translation>
+        </message>
+        <message>
+            <source>%1. Sharing %2.</source>
+            <translation>%1। %2 শেয়ার করা হচ্ছে।</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi with phones, tablets and other PCs.</source>
+            <translation>ফোন, ট্যাবলেট ও অন্য পিসির সঙ্গে Wi-Fi দিয়ে এই পিসির ইন্টারনেট শেয়ার করুন।</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>চালু</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>বন্ধ</translation>
+        </message>
+        <message>
+            <source>Joining the hotspot</source>
+            <translation>হটস্পটে যোগ দেওয়া</translation>
+        </message>
+        <message>
+            <source>Network name</source>
+            <translation>নেটওয়ার্কের নাম</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>পাসওয়ার্ড</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>লুকান</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>দেখান</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>পরিবর্তন করুন</translation>
+        </message>
+        <message>
+            <source>QR code to join the hotspot</source>
+            <translation>হটস্পটে যোগ দেওয়ার QR কোড</translation>
+        </message>
+        <message>
+            <source>Point a phone's camera here to join</source>
+            <translation>যোগ দিতে ফোনের ক্যামেরা এখানে ধরুন</translation>
+        </message>
+        <message>
+            <source>Options</source>
+            <translation>বিকল্প</translation>
+        </message>
+        <message>
+            <source>Band</source>
+            <translation>ব্যান্ড</translation>
+        </message>
+        <message>
+            <source>The hotspot has to use the same band as the Wi-Fi network this PC is on.</source>
+            <translation>এই পিসি যে Wi-Fi নেটওয়ার্কে আছে, হটস্পটকে সেটির ব্যান্ডই ব্যবহার করতে হবে।</translation>
+        </message>
+        <message>
+            <source>5 GHz is faster nearby. 2.4 GHz reaches further and works with every device.</source>
+            <translation>কাছাকাছি থাকলে 5 GHz দ্রুততর। 2.4 GHz বেশি দূরে পৌঁছায় এবং সব ডিভাইসে কাজ করে।</translation>
+        </message>
+        <message>
+            <source>Any available</source>
+            <translation>উপলভ্য যেকোনোটি</translation>
+        </message>
+        <message>
+            <source>Turn off when no devices are connected</source>
+            <translation>কোনো ডিভাইস সংযুক্ত না থাকলে বন্ধ করুন</translation>
+        </message>
+        <message>
+            <source>Saves power. The hotspot never turns on by itself.</source>
+            <translation>বিদ্যুৎ বাঁচায়। হটস্পট কখনও নিজে থেকে চালু হয় না।</translation>
+        </message>
+        <message>
+            <source>After 5 minutes</source>
+            <translation>5 মিনিট পরে</translation>
+        </message>
+        <message>
+            <source>After 15 minutes</source>
+            <translation>15 মিনিট পরে</translation>
+        </message>
+        <message>
+            <source>After 1 hour</source>
+            <translation>1 ঘণ্টা পরে</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>কখনও না</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall keeps them out of this PC's shared files and everything else on it.</source>
+            <translation>যোগ দেওয়া ডিভাইসগুলো এই পিসির ইন্টারনেট ব্যবহার করে, VPN চালু থাকলে সেটিও। ফায়ারওয়াল সেগুলোকে এই পিসির শেয়ার করা ফাইল ও বাকি সবকিছু থেকে দূরে রাখে।</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall is off, so they can also reach anything this PC shares.</source>
+            <translation>যোগ দেওয়া ডিভাইসগুলো এই পিসির ইন্টারনেট ব্যবহার করে, VPN চালু থাকলে সেটিও। ফায়ারওয়াল বন্ধ, তাই এই পিসি যা কিছু শেয়ার করে সেগুলোও তারা খুলতে পারবে।</translation>
+        </message>
+        <message>
+            <source>Disconnect from %1?</source>
+            <translation>%1 থেকে সংযোগ বিচ্ছিন্ন করবেন?</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can't stay on a network while it makes a hotspot. The PC leaves %1 while the hotspot is on and keeps using %2 for its internet. It joins %1 again when you turn the hotspot off.</source>
+            <translation>হটস্পট চালানোর সময় এই পিসির Wi-Fi কার্ড কোনো নেটওয়ার্কে থাকতে পারে না। হটস্পট চালু থাকা পর্যন্ত পিসি %1 ছেড়ে দেবে এবং ইন্টারনেটের জন্য %2 ব্যবহার করতে থাকবে। হটস্পট বন্ধ করলে এটি আবার %1-এ যোগ দেবে।</translation>
+        </message>
+        <message>
+            <source>Turn on hotspot</source>
+            <translation>হটস্পট চালু করুন</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>বাতিল</translation>
+        </message>
+        <message>
+            <source>Hotspot name and password</source>
+            <translation>হটস্পটের নাম ও পাসওয়ার্ড</translation>
+        </message>
+        <message>
+            <source>Devices that are connected now have to join again with the new details.</source>
+            <translation>এখন সংযুক্ত ডিভাইসগুলোকে নতুন তথ্য দিয়ে আবার যোগ দিতে হবে।</translation>
+        </message>
+        <message>
+            <source>Anyone with the password can use this PC's internet.</source>
+            <translation>যার কাছে পাসওয়ার্ড আছে সে-ই এই পিসির ইন্টারনেট ব্যবহার করতে পারবে।</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>সংরক্ষণ করুন</translation>
         </message>
     </context>
     <context>
@@ -12514,6 +12693,14 @@
             <source>Needs the password to be remembered</source>
             <translation>পাসওয়ার্ড মনে রাখা দরকার</translation>
         </message>
+        <message>
+            <source>Notice sign-in pages</source>
+            <translation>সাইন-ইন পেজ শনাক্ত করুন</translation>
+        </message>
+        <message>
+            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
+            <translation>হোটেল ও ক্যাফের Wi-Fi-এর জন্য। প্রতিবার Wi-Fi নেটওয়ার্কে যোগ দিলে wildos.io-কে জিজ্ঞাসা করে, আর আপনার সম্পর্কে কিছুই পাঠায় না।</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12620,6 +12807,22 @@
         <message>
             <source>Use this one first</source>
             <translation>এটি আগে ব্যবহার করুন</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>এই নেটওয়ার্কে আপনাকে সাইন ইন করতে হবে।</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>সাইন-ইন পেজ খুলুন</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>মোবাইল হটস্পট</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>Wi-Fi দিয়ে এই পিসির ইন্টারনেট শেয়ার করুন</translation>
         </message>
     </context>
     <context>
@@ -12768,6 +12971,10 @@
             <source>The VPN was not changed</source>
             <translation>VPN পরিবর্তন করা হয়নি</translation>
         </message>
+        <message>
+            <source>The sign-in page choice was not changed</source>
+            <translation>সাইন-ইন পেজের পছন্দটি বদলানো হয়নি</translation>
+        </message>
     </context>
     <context>
         <name>NetworkSummary</name>
@@ -12802,6 +13009,10 @@
         <message>
             <source>Wired connection</source>
             <translation>তারযুক্ত সংযোগ</translation>
+        </message>
+        <message>
+            <source>Sign-in needed</source>
+            <translation>সাইন ইন প্রয়োজন</translation>
         </message>
     </context>
     <context>
@@ -14059,6 +14270,14 @@
             <source>Find out why the internet, sound or updates don't work</source>
             <translation>ইন্টারনেট, শব্দ বা আপডেট কেন কাজ করছে না জানুন</translation>
         </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>মোবাইল হটস্পট</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>Wi-Fi দিয়ে এই পিসির ইন্টারনেট শেয়ার করুন</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -14097,10 +14316,6 @@
         <message>
             <source>Connected</source>
             <translation>সংযুক্ত</translation>
-        </message>
-        <message>
-            <source>On your phone, open Settings &gt; Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
-            <translation>আপনার ফোনে সেটিংস &gt; কম্পিউটার খুলে পেয়ার বেছে নিন। ব্লুটুথ চালু রাখুন এবং দুটিকেই একই Wi-Fi-তে রাখুন, অথবা কেবল দিয়ে সংযুক্ত করুন।</translation>
         </message>
         <message>
             <source>Link with %1?</source>
@@ -14153,6 +14368,10 @@
         <message>
             <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>সেখানেও সেটিংস &gt; গোপনীয়তা ও নিরাপত্তা &gt; ফায়ারওয়াল-এ ওই নেটওয়ার্ক বাড়ি হিসেবে চিহ্নিত আছে।</translation>
+        </message>
+        <message>
+            <source>On your phone, open Settings &gt; Computer and choose Pair. On Android, open Wild OS Link and choose Link a PC. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
+            <translation>আপনার ফোনে সেটিংস &gt; কম্পিউটার খুলে পেয়ার করুন বেছে নিন। Android-এ Wild OS Link খুলে পিসি লিঙ্ক করুন বেছে নিন। Bluetooth চালু রাখুন ও দুটিকে একই Wi-Fi-তে রাখুন, অথবা কেবল দিয়ে সংযুক্ত করুন।</translation>
         </message>
     </context>
     <context>
@@ -14608,10 +14827,6 @@
             <translation>আপনার ফোনের বিজ্ঞপ্তি, টেক্সট ও কল এখানে দেখুন, ক্লিপবোর্ড ও ফাইল শেয়ার করুন, এবং এটিকে হটস্পট হিসেবে ব্যবহার করুন। আরেকটি Wild OS পিসি লিঙ্ক করলে একটিতে কপি করে অন্যটিতে পেস্ট করতে এবং দুটির মধ্যে ফাইল পাঠাতে পারবেন। এটি কোনো অ্যাকাউন্ট ছাড়াই সরাসরি দুটির মধ্যে কাজ করে।</translation>
         </message>
         <message>
-            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
-            <translation>লিঙ্ক করা ডিভাইস পরীক্ষামূলক। ফোনে Wild OS Mobile লাগে, আর পিসিগুলোকে বাড়ি হিসেবে চিহ্নিত নেটওয়ার্কে থাকতে হয়।</translation>
-        </message>
-        <message>
             <source>Link a device</source>
             <translation>একটি ডিভাইস লিঙ্ক করুন</translation>
         </message>
@@ -14662,6 +14877,22 @@
         <message>
             <source>The two PCs forget each other, on both sides. You can link them again at any time.</source>
             <translation>দুটি পিসি দুই দিকেই একে অপরকে ভুলে যাবে। যেকোনো সময় আবার লিঙ্ক করতে পারবেন।</translation>
+        </message>
+        <message>
+            <source>Linked devices is experimental. Phones need Wild OS Mobile, or the Wild OS Link app on Android. PCs need to be on a network marked Home.</source>
+            <translation>লিঙ্ক করা ডিভাইস সুবিধাটি পরীক্ষামূলক। ফোনে Wild OS Mobile, অথবা Android-এ Wild OS Link অ্যাপ লাগবে। পিসিগুলোকে বাড়ি হিসেবে চিহ্নিত নেটওয়ার্কে থাকতে হবে।</translation>
+        </message>
+        <message>
+            <source>Android</source>
+            <translation>Android</translation>
+        </message>
+        <message>
+            <source>See who is calling, answer or decline, and reply to texts. The call itself stays on the phone</source>
+            <translation>কে কল করছে দেখুন, উত্তর দিন বা প্রত্যাখ্যান করুন, আর মেসেজের জবাব দিন। কলটি ফোনেই থাকে</translation>
+        </message>
+        <message>
+            <source>Copy here, paste on the phone. To send the phone's, tap Send clipboard there</source>
+            <translation>এখানে কপি করুন, ফোনে পেস্ট করুন। ফোনের ক্লিপবোর্ড পাঠাতে সেখানে ক্লিপবোর্ড পাঠান-এ ট্যাপ করুন</translation>
         </message>
     </context>
     <context>
@@ -26248,6 +26479,10 @@
         <message>
             <source>Border colour</source>
             <translation>বর্ডারের রং</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on wasn't there</source>
+            <translation>Windows শুরু হতে পারেনি, কারণ যে ড্রাইভে এটি রাখা আছে সেটি ছিল না</translation>
         </message>
     </context>
     <context>

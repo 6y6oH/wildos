@@ -10619,6 +10619,14 @@
             <source>Type Telugu in English letters as it sounds</source>
             <translation>तेलुगू इंग्रजी अक्षरांत उच्चारानुसार टाइप करा</translation>
         </message>
+        <message>
+            <source>Bangla (Jatiya 2018)</source>
+            <translation>बांगला (Jatiya 2018)</translation>
+        </message>
+        <message>
+            <source>The national keyboard, BDS 1738:2018. Press G before a vowel sign for the full vowel: G then F for আ</source>
+            <translation>राष्ट्रीय कीबोर्ड, BDS 1738:2018. पूर्ण स्वरासाठी स्वरचिन्हाआधी G दाबा: আ साठी G, मग F</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardAdvancedPage</name>
@@ -11297,6 +11305,14 @@
             <source>Battery</source>
             <translation>बॅटरी</translation>
         </message>
+        <message>
+            <source>Restart countdown</source>
+            <translation>रीस्टार्टची उलटी गणना</translation>
+        </message>
+        <message>
+            <source>Before an update restarts this PC, also over the screen saver</source>
+            <translation>अपडेटसाठी हा PC रीस्टार्ट होण्यापूर्वी, स्क्रीन सेव्हरवरही</translation>
+        </message>
     </context>
     <context>
         <name>LockScreenPage</name>
@@ -11650,6 +11666,169 @@
         <message>
             <source>Cancel</source>
             <translation>रद्द करा</translation>
+        </message>
+    </context>
+    <context>
+        <name>MobileHotspotPage</name>
+        <message>
+            <source>2.4 GHz</source>
+            <translation>2.4 GHz</translation>
+        </message>
+        <message>
+            <source>5 GHz</source>
+            <translation>5 GHz</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Try again.</source>
+            <translation>काहीही बदलले नाही. पुन्हा प्रयत्न करा.</translation>
+        </message>
+        <message>
+            <source>That didn't work</source>
+            <translation>ते जमले नाही</translation>
+        </message>
+        <message>
+            <source>The hotspot can't be turned on yet</source>
+            <translation>हॉटस्पॉट अजून चालू करता येत नाही</translation>
+        </message>
+        <message>
+            <source>This PC can't make a hotspot</source>
+            <translation>हा PC हॉटस्पॉट तयार करू शकत नाही</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>मोबाइल हॉटस्पॉट</translation>
+        </message>
+        <message>
+            <source>%1. Sharing %2.</source>
+            <translation>%1. %2 शेअर होत आहे.</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi with phones, tablets and other PCs.</source>
+            <translation>या PC चे इंटरनेट Wi-Fi वरून फोन, टॅबलेट आणि इतर PC सोबत शेअर करा.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>चालू</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>बंद</translation>
+        </message>
+        <message>
+            <source>Joining the hotspot</source>
+            <translation>हॉटस्पॉटशी जोडणे</translation>
+        </message>
+        <message>
+            <source>Network name</source>
+            <translation>नेटवर्कचे नाव</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>पासवर्ड</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>लपवा</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>दाखवा</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>बदला</translation>
+        </message>
+        <message>
+            <source>QR code to join the hotspot</source>
+            <translation>हॉटस्पॉटशी जोडण्यासाठी QR कोड</translation>
+        </message>
+        <message>
+            <source>Point a phone's camera here to join</source>
+            <translation>जोडण्यासाठी फोनचा कॅमेरा इथे धरा</translation>
+        </message>
+        <message>
+            <source>Options</source>
+            <translation>पर्याय</translation>
+        </message>
+        <message>
+            <source>Band</source>
+            <translation>बँड</translation>
+        </message>
+        <message>
+            <source>The hotspot has to use the same band as the Wi-Fi network this PC is on.</source>
+            <translation>हा PC ज्या Wi-Fi नेटवर्कवर आहे, त्याचाच बँड हॉटस्पॉटला वापरावा लागतो.</translation>
+        </message>
+        <message>
+            <source>5 GHz is faster nearby. 2.4 GHz reaches further and works with every device.</source>
+            <translation>जवळ असताना 5 GHz अधिक वेगवान आहे. 2.4 GHz अधिक दूर पोहोचतो आणि प्रत्येक डिव्हाइससोबत चालतो.</translation>
+        </message>
+        <message>
+            <source>Any available</source>
+            <translation>कोणताही उपलब्ध</translation>
+        </message>
+        <message>
+            <source>Turn off when no devices are connected</source>
+            <translation>कोणतेही डिव्हाइस कनेक्ट नसताना बंद करा</translation>
+        </message>
+        <message>
+            <source>Saves power. The hotspot never turns on by itself.</source>
+            <translation>वीज वाचवते. हॉटस्पॉट कधीही आपोआप चालू होत नाही.</translation>
+        </message>
+        <message>
+            <source>After 5 minutes</source>
+            <translation>5 मिनिटांनंतर</translation>
+        </message>
+        <message>
+            <source>After 15 minutes</source>
+            <translation>15 मिनिटांनंतर</translation>
+        </message>
+        <message>
+            <source>After 1 hour</source>
+            <translation>1 तासानंतर</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>कधीही नाही</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall keeps them out of this PC's shared files and everything else on it.</source>
+            <translation>जोडलेली डिव्हाइसेस या PC चे इंटरनेट वापरतात, आणि VPN चालू असल्यास तेही. फायरवॉल त्यांना या PC च्या शेअर केलेल्या फाइल्स आणि इतर सर्व गोष्टींपासून दूर ठेवते.</translation>
+        </message>
+        <message>
+            <source>Devices that join use this PC's internet, including its VPN when one is on. The firewall is off, so they can also reach anything this PC shares.</source>
+            <translation>जोडलेली डिव्हाइसेस या PC चे इंटरनेट वापरतात, आणि VPN चालू असल्यास तेही. फायरवॉल बंद आहे, त्यामुळे हा PC जे काही शेअर करतो तेही त्यांना उघडता येते.</translation>
+        </message>
+        <message>
+            <source>Disconnect from %1?</source>
+            <translation>%1 पासून डिस्कनेक्ट करायचे?</translation>
+        </message>
+        <message>
+            <source>This PC's Wi-Fi card can't stay on a network while it makes a hotspot. The PC leaves %1 while the hotspot is on and keeps using %2 for its internet. It joins %1 again when you turn the hotspot off.</source>
+            <translation>हॉटस्पॉट चालवताना या PC चे Wi-Fi कार्ड नेटवर्कवर राहू शकत नाही. हॉटस्पॉट चालू असेपर्यंत PC %1 सोडेल आणि इंटरनेटसाठी %2 वापरत राहील. तुम्ही हॉटस्पॉट बंद केल्यावर तो पुन्हा %1 शी जोडला जाईल.</translation>
+        </message>
+        <message>
+            <source>Turn on hotspot</source>
+            <translation>हॉटस्पॉट चालू करा</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>रद्द करा</translation>
+        </message>
+        <message>
+            <source>Hotspot name and password</source>
+            <translation>हॉटस्पॉटचे नाव आणि पासवर्ड</translation>
+        </message>
+        <message>
+            <source>Devices that are connected now have to join again with the new details.</source>
+            <translation>आता कनेक्ट असलेल्या डिव्हाइसेसना नवीन तपशिलांसह पुन्हा जोडावे लागेल.</translation>
+        </message>
+        <message>
+            <source>Anyone with the password can use this PC's internet.</source>
+            <translation>ज्याच्याकडे पासवर्ड आहे ते कोणीही या PC चे इंटरनेट वापरू शकतात.</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>जतन करा</translation>
         </message>
     </context>
     <context>
@@ -12514,6 +12693,14 @@
             <source>Needs the password to be remembered</source>
             <translation>पासवर्ड लक्षात ठेवणे आवश्यक आहे</translation>
         </message>
+        <message>
+            <source>Notice sign-in pages</source>
+            <translation>साइन-इन पेज ओळखा</translation>
+        </message>
+        <message>
+            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
+            <translation>हॉटेल आणि कॅफेमधील Wi-Fi साठी. तुम्ही Wi-Fi नेटवर्कशी जोडता तेव्हा प्रत्येक वेळी wildos.io ला विचारते, आणि तुमच्याबद्दल काहीही पाठवत नाही.</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -12620,6 +12807,22 @@
         <message>
             <source>Use this one first</source>
             <translation>आधी हे वापरा</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in.</source>
+            <translation>या नेटवर्कसाठी तुम्हाला साइन इन करावे लागेल.</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>साइन-इन पेज उघडा</translation>
+        </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>मोबाइल हॉटस्पॉट</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>या PC चे इंटरनेट Wi-Fi वरून शेअर करा</translation>
         </message>
     </context>
     <context>
@@ -12768,6 +12971,10 @@
             <source>The VPN was not changed</source>
             <translation>VPN बदलले नाही</translation>
         </message>
+        <message>
+            <source>The sign-in page choice was not changed</source>
+            <translation>साइन-इन पेजचा पर्याय बदलला नाही</translation>
+        </message>
     </context>
     <context>
         <name>NetworkSummary</name>
@@ -12802,6 +13009,10 @@
         <message>
             <source>Wired connection</source>
             <translation>वायर्ड कनेक्शन</translation>
+        </message>
+        <message>
+            <source>Sign-in needed</source>
+            <translation>साइन इन आवश्यक</translation>
         </message>
     </context>
     <context>
@@ -14059,6 +14270,14 @@
             <source>Find out why the internet, sound or updates don't work</source>
             <translation>इंटरनेट, ध्वनी किंवा अपडेट का काम करत नाहीत ते शोधा</translation>
         </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>मोबाइल हॉटस्पॉट</translation>
+        </message>
+        <message>
+            <source>Share this PC's internet over Wi-Fi</source>
+            <translation>या PC चे इंटरनेट Wi-Fi वरून शेअर करा</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -14097,10 +14316,6 @@
         <message>
             <source>Connected</source>
             <translation>कनेक्ट केले</translation>
-        </message>
-        <message>
-            <source>On your phone, open Settings &gt; Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
-            <translation>तुमच्या फोनवर, सेटिंग्ज &gt; संगणक उघडा आणि पेअर करा निवडा. ब्लूटूथ चालू ठेवा आणि दोन्ही एकाच Wi-Fi वर ठेवा, किंवा त्यांना केबलने जोडा.</translation>
         </message>
         <message>
             <source>Link with %1?</source>
@@ -14153,6 +14368,10 @@
         <message>
             <source>That network is marked as Home there too, in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>ते नेटवर्क तिथेही सेटिंग्ज &gt; गोपनीयता आणि सुरक्षितता &gt; फायरवॉल मध्ये होम म्हणून चिन्हांकित आहे.</translation>
+        </message>
+        <message>
+            <source>On your phone, open Settings &gt; Computer and choose Pair. On Android, open Wild OS Link and choose Link a PC. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
+            <translation>तुमच्या फोनवर सेटिंग्ज &gt; संगणक उघडा आणि पेअर करा निवडा. Android वर Wild OS Link उघडा आणि PC लिंक करा निवडा. Bluetooth चालू ठेवा आणि दोन्ही एकाच Wi-Fi वर ठेवा, किंवा ते केबलने जोडा.</translation>
         </message>
     </context>
     <context>
@@ -14608,10 +14827,6 @@
             <translation>तुमच्या फोनच्या सूचना, मेसेजेस आणि कॉल्स इथे पाहा, क्लिपबोर्ड आणि फाइल्स शेअर करा, आणि तो हॉटस्पॉट म्हणून वापरा. एकावर कॉपी करून दुसऱ्यावर पेस्ट करण्यासाठी आणि त्यांच्यात फाइल्स पाठवण्यासाठी दुसरा Wild OS PC लिंक करा. हे खात्याशिवाय थेट दोघांमध्ये चालते.</translation>
         </message>
         <message>
-            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
-            <translation>लिंक केलेली डिव्हाइसेस प्रायोगिक आहे. फोनना Wild OS Mobile हवे, आणि PC होम म्हणून चिन्हांकित नेटवर्कवर असावेत.</translation>
-        </message>
-        <message>
             <source>Link a device</source>
             <translation>डिव्हाइस लिंक करा</translation>
         </message>
@@ -14662,6 +14877,22 @@
         <message>
             <source>The two PCs forget each other, on both sides. You can link them again at any time.</source>
             <translation>दोन्ही PC दोन्ही बाजूंनी एकमेकांना विसरतात. तुम्ही त्यांना कधीही पुन्हा लिंक करू शकता.</translation>
+        </message>
+        <message>
+            <source>Linked devices is experimental. Phones need Wild OS Mobile, or the Wild OS Link app on Android. PCs need to be on a network marked Home.</source>
+            <translation>लिंक केलेली डिव्हाइसेस ही सुविधा प्रायोगिक आहे. फोनवर Wild OS Mobile, किंवा Android वर Wild OS Link ॲप हवे. PC होम म्हणून चिन्हांकित नेटवर्कवर असावेत.</translation>
+        </message>
+        <message>
+            <source>Android</source>
+            <translation>Android</translation>
+        </message>
+        <message>
+            <source>See who is calling, answer or decline, and reply to texts. The call itself stays on the phone</source>
+            <translation>कोण कॉल करत आहे ते पाहा, उत्तर द्या किंवा नाकारा, आणि मेसेजना उत्तर द्या. कॉल फोनवरच राहतो</translation>
+        </message>
+        <message>
+            <source>Copy here, paste on the phone. To send the phone's, tap Send clipboard there</source>
+            <translation>इथे कॉपी करा, फोनवर पेस्ट करा. फोनचा क्लिपबोर्ड पाठवण्यासाठी तिथे क्लिपबोर्ड पाठवा वर टॅप करा</translation>
         </message>
     </context>
     <context>
@@ -26248,6 +26479,10 @@
         <message>
             <source>Border colour</source>
             <translation>बॉर्डरचा रंग</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on wasn't there</source>
+            <translation>Windows सुरू होऊ शकले नाही कारण ते ज्या ड्राइव्हवर ठेवले आहे तो तिथे नव्हता</translation>
         </message>
     </context>
     <context>

@@ -191,6 +191,25 @@
             <source>Wild OS is in a virtual machine without it. Switch on nested virtualisation in the virtual machine's settings, then check again</source>
             <translation>Wild OS đang ở trong máy ảo không có tính năng này. Hãy bật ảo hóa lồng nhau trong cài đặt của máy ảo, rồi kiểm tra lại</translation>
         </message>
+        <message>
+            <source>About %1 needed. Windows goes on %2</source>
+            <translation>Cần khoảng %1. Windows sẽ nằm trên %2</translation>
+        </message>
+        <message>
+            <source>About %1 needed. The system drive is too full, so Windows goes on %2</source>
+            <translation>Cần khoảng %1. Ổ đĩa hệ thống quá đầy nên Windows sẽ nằm trên %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveName</name>
+        <message>
+            <source>System drive</source>
+            <translation>Ổ đĩa hệ thống</translation>
+        </message>
+        <message>
+            <source>Home drive</source>
+            <translation>Ổ đĩa thư mục cá nhân</translation>
+        </message>
     </context>
     <context>
         <name>KeyField</name>
@@ -604,6 +623,22 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>Tự động không cấp gì cho Windows trên PC này. Hãy chọn "%1".</translation>
         </message>
+        <message>
+            <source>Keep Windows on</source>
+            <translation>Lưu Windows trên</translation>
+        </message>
+        <message>
+            <source>The system drive has only %1 free. Windows needs about %2, and can't move later.</source>
+            <translation>Ổ đĩa hệ thống chỉ còn trống %1. Windows cần khoảng %2 và không thể chuyển đi sau này.</translation>
+        </message>
+        <message>
+            <source>Windows needs about %1, and can't move to another drive later.</source>
+            <translation>Windows cần khoảng %1 và không thể chuyển sang ổ đĩa khác sau này.</translation>
+        </message>
+        <message>
+            <source>%1, %2 free</source>
+            <translation>%1, còn trống %2</translation>
+        </message>
     </context>
     <context>
         <name>PcCheck</name>
@@ -911,6 +946,10 @@
         <message>
             <source>%1 may still be able to go online. See Windows apps in Settings.</source>
             <translation>%1 có thể vẫn truy cập được Internet. Xem Ứng dụng Windows trong Cài đặt.</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because the drive it's kept on isn't there. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>Windows không thể khởi động vì không tìm thấy ổ đĩa chứa nó. Hãy kiểm tra xem ổ đĩa đã được kết nối chưa, khởi động lại PC rồi thử lại.</translation>
         </message>
     </context>
     <context>
@@ -1745,6 +1784,30 @@
         <message>
             <source>The PC stopped without warning while Windows was being installed, more than once, so setup is waiting for you. Try again, or start over.</source>
             <translation>PC đã dừng đột ngột hơn một lần trong khi cài đặt Windows, nên quá trình thiết lập đang chờ bạn. Hãy thử lại hoặc bắt đầu lại từ đầu.</translation>
+        </message>
+        <message>
+            <source>Windows is kept on another drive in this PC, and Wild OS can't find it. Check the drive is connected and restart the PC, then try again.</source>
+            <translation>Windows được lưu trên một ổ đĩa khác trong PC này và Wild OS không tìm thấy ổ đĩa đó. Hãy kiểm tra xem ổ đĩa đã được kết nối chưa, khởi động lại PC rồi thử lại.</translation>
+        </message>
+        <message>
+            <source>That drive can't be used for Windows mode any more. Choose another one.</source>
+            <translation>Không thể dùng ổ đĩa đó cho chế độ Windows nữa. Hãy chọn ổ đĩa khác.</translation>
+        </message>
+        <message>
+            <source>That drive has a folder called wildos-winmode that Windows mode didn't make. Rename the folder, or choose another drive.</source>
+            <translation>Ổ đĩa đó có một thư mục tên là wildos-winmode không phải do chế độ Windows tạo. Hãy đổi tên thư mục đó hoặc chọn ổ đĩa khác.</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't make its folder on that drive. Choose another one.</source>
+            <translation>Chế độ Windows không thể tạo thư mục của mình trên ổ đĩa đó. Hãy chọn ổ đĩa khác.</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the drive it's kept on, which has %2.</source>
+            <translation>Chế độ Windows cần %1 trống trên ổ đĩa chứa nó, hiện chỉ còn %2.</translation>
+        </message>
+        <message>
+            <source>Windows mode needs %1 free on the system drive too, which has %2.</source>
+            <translation>Chế độ Windows cũng cần %1 trống trên ổ đĩa hệ thống, hiện chỉ còn %2.</translation>
         </message>
     </context>
 </TS>

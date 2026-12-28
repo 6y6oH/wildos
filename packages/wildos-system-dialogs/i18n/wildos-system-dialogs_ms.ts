@@ -1125,6 +1125,10 @@
             <source>Finish an install that was cut off?</source>
             <translation>Selesaikan pemasangan yang terputus?</translation>
         </message>
+        <message>
+            <source>Change whether Wild OS looks for a sign-in page when it joins Wi-Fi?</source>
+            <translation>Tukar sama ada Wild OS mencari halaman daftar masuk apabila menyertai Wi-Fi?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>
@@ -1431,6 +1435,25 @@
         <message>
             <source>Security options</source>
             <translation>Pilihan keselamatan</translation>
+        </message>
+    </context>
+    <context>
+        <name>SignInNotice</name>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Buka halaman daftar masuk</translation>
+        </message>
+        <message>
+            <source>The internet won't work until you sign in on its page.</source>
+            <translation>Internet tidak akan berfungsi sehingga anda mendaftar masuk pada halaman rangkaian ini.</translation>
+        </message>
+        <message>
+            <source>The internet won't work on “%1” until you sign in on its page.</source>
+            <translation>Internet pada “%1” tidak akan berfungsi sehingga anda mendaftar masuk pada halamannya.</translation>
+        </message>
+        <message>
+            <source>This network needs you to sign in</source>
+            <translation>Rangkaian ini memerlukan anda mendaftar masuk</translation>
         </message>
     </context>
     <context>

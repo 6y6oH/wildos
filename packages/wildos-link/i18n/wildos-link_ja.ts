@@ -374,5 +374,9 @@
             <source>Hang up</source>
             <translation>通話を終了</translation>
         </message>
+        <message>
+            <source>On the call, on %1</source>
+            <translation>%1 で通話中</translation>
+        </message>
     </context>
 </TS>

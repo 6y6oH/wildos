@@ -1293,6 +1293,14 @@
             <source>Dark mode</source>
             <translation>Koyu mod</translation>
         </message>
+        <message>
+            <source>Mobile hotspot</source>
+            <translation>Mobil erişim noktası</translation>
+        </message>
+        <message>
+            <source>Hotspot settings</source>
+            <translation>Erişim noktası ayarları</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>
