@@ -12693,6 +12693,10 @@
             <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
             <translation>適用於飯店和咖啡廳的 Wi-Fi。每次加入 Wi-Fi 網路時都會詢問 wildos.io，不會傳送任何關於您的資訊。</translation>
         </message>
+        <message>
+            <source>Encrypted wherever the network allows it. Choose it again to never use plain DNS</source>
+            <translation>只要網路允許就會加密。再次選擇即可永不使用未加密的 DNS</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>

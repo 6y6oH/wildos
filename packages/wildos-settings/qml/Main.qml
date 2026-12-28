@@ -50,9 +50,19 @@ UI.AppWindow {
     deep: true
     transparency: System.transparency
 
-    // For the D-Bus call from a second "wildos-settings --page x".
+    // For --page, here and from a second "wildos-settings --page x". Start
+    // adds what was typed ("multitasking?hot corners"), and the setting is
+    // shown as it is for a result of the search in Settings.
     function showPage(id) {
-        openPage(id, false);
+        const cut = id.indexOf("?");
+        const key = cut < 0 ? id : id.slice(0, cut);
+        openPage(key, false);
+        const page = Pages.page(key);
+        if (cut >= 0 && page && !page.choices) {
+            revealQuery = id.slice(cut + 1);
+            revealTries = 0;
+            revealTimer.restart();
+        }
     }
 
     // The steps to a page opened from a row on the current one. A section
@@ -377,7 +387,7 @@ UI.AppWindow {
 
     Component.onCompleted: {
         Navigator.window = window;
-        openPage(startPage);
+        showPage(startPage);
         // Opened straight onto an inner page (from Start, a notification or
         // --page), Back climbs the way the page title reads, one level at a
         // time, and ends on Home.

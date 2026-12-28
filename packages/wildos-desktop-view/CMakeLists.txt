@@ -37,6 +37,7 @@ qt_add_qml_module(wildosdesktop
         src/format.cpp src/format.h
         src/iteminfo.cpp src/iteminfo.h
         src/thumbnail.cpp src/thumbnail.h
+        src/wallpapertone.cpp src/wallpapertone.h
         src/siteicon.h
 )
 

@@ -1,3 +1,11 @@
+wildos-desktop-view (0.1.48) trixie; urgency=medium
+
+  * The names under the icons are dark where the wallpaper is pale, so they
+    can be read with the Orchard theme.
+  * A file such as invoice.pdf.exe is shown with its whole name.
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 28 Dec 2026 19:17:46 +0000
+
 wildos-desktop-view (0.1.47) trixie; urgency=medium
 
   * An app dragged out of Start gets a shortcut where it is let go (D683).

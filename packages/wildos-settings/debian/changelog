@@ -1,3 +1,15 @@
+wildos-settings (0.1.357) trixie; urgency=medium
+
+  * Start finds every page of Settings, with the same search Settings itself
+    uses.
+  * Searching Settings works in every alphabet, with or without accents, and
+    answers faster.
+  * Encrypted DNS comes back by itself after the internet was gone for a
+    while, instead of staying in plain text, and Advanced network settings
+    says when it can fall back. Choosing Quad9 again makes it encrypted only.
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 28 Dec 2026 19:17:46 +0000
+
 wildos-settings (0.1.356) trixie; urgency=medium
 
   * Windows mode has a Windows updates choice: install them yourself, or every

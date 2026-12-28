@@ -1,3 +1,11 @@
+wildos-files (0.1.96) trixie; urgency=medium
+
+  * Folders change to a newly chosen folder colour at once, instead of being
+    one choice behind.
+  * A file such as invoice.pdf.exe is shown with its whole name.
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 28 Dec 2026 19:17:46 +0000
+
 wildos-files (0.1.95) trixie; urgency=medium
 
   * Convert to, in the menu of a picture: makes a JPG, PNG or WebP copy

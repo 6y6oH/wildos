@@ -12701,6 +12701,10 @@
             <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
             <translation>Hotellien ja kahviloiden Wi-Fi-verkkoja varten. Kysyy osoitteesta wildos.io aina, kun liityt Wi-Fi-verkkoon, eikä lähetä mitään tietoja sinusta.</translation>
         </message>
+        <message>
+            <source>Encrypted wherever the network allows it. Choose it again to never use plain DNS</source>
+            <translation>Salattu aina, kun verkko sallii sen. Valitse se uudelleen, niin salaamatonta DNS:ää ei käytetä koskaan</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>

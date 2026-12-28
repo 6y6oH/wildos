@@ -258,7 +258,10 @@ function withoutExtension(name) {
     if (dot <= 0 || text.length - dot > 6) {
         return text;
     }
-    return text.substring(0, dot);
+    // "invoice.pdf.exe" is shown whole: without its end it would pass for a
+    // PDF.
+    const shown = text.substring(0, dot);
+    return /\.(pdf|docx?|xlsx?|pptx?|od[tsp]|rtf|txt|csv|html?|jpe?g|png|gif|webp|heic|mp[34]|mov|mkv|avi|wav|zip|rar|7z)$/i.test(shown) ? text : shown;
 }
 
 function localPath(url) {

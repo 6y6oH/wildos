@@ -34,6 +34,14 @@ Item {
     readonly property bool renaming: index >= 0 && view.renameRow === index
     readonly property bool dragHover: drops.containsDrag && drops.accepting
     readonly property color accentText: UI.Style.accentText
+    readonly property bool onPale: {
+        view.tone.revision;
+        if (!tile.parent || !view.tone.wallpaper) {
+            return false;
+        }
+        const at = tile.parent.mapToItem(view.tone.wallpaper, posX, posY + 15 + view.iconSize);
+        return view.tone.pale(Qt.rect(at.x, at.y, width, view.lineHeight * 2));
+    }
 
     x: posX
     y: posY
@@ -88,13 +96,15 @@ Item {
             height: tile.renaming ? editor.height : label.height
 
             // The design's two text shadows: a 10px glow at 0.35 and a 3px
-            // shadow 1px down at 0.75, both under the white label.
+            // shadow 1px down at 0.75, both under the white label. On a
+            // pale wallpaper (Orchard's) white cannot be read, so the label
+            // is dark there and the shadows light.
             MultiEffect {
                 visible: !tile.renaming
                 anchors.fill: label
                 source: label
                 colorization: 1
-                colorizationColor: "black"
+                colorizationColor: tile.onPale ? "white" : "black"
                 blurEnabled: true
                 blur: 1
                 blurMax: 10
@@ -110,7 +120,7 @@ Item {
                 height: label.height
                 source: label
                 colorization: 1
-                colorizationColor: "black"
+                colorizationColor: tile.onPale ? "white" : "black"
                 blurEnabled: true
                 blur: 1
                 blurMax: 3
@@ -123,7 +133,7 @@ Item {
                 visible: !tile.renaming
                 width: parent.width
                 text: tile.name
-                color: UI.Style.inkOnWallpaper
+                color: tile.onPale ? "#121418" : UI.Style.inkOnWallpaper
                 font.family: UI.Style.fontFamily
                 font.letterSpacing: UI.Style.tracking(UI.Style.px(12))
                 font.pixelSize: UI.Style.px(12)

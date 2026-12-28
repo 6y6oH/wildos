@@ -33,7 +33,10 @@ QString visibleName(const QString &fileName, bool isDir, bool showExtensions)
     if (suffix.isEmpty() || fileName.size() <= suffix.size() + 1) {
         return fileName;
     }
-    return fileName.left(fileName.size() - suffix.size() - 1);
+    const QString shown = fileName.left(fileName.size() - suffix.size() - 1);
+    // "invoice.pdf.exe" would pass for a PDF as "invoice.pdf", so a name
+    // that still ends like a file of some kind is shown whole.
+    return db.suffixForFileName(shown).isEmpty() ? shown : fileName;
 }
 
 QString typeName(const QMimeType &mime, bool isDir)

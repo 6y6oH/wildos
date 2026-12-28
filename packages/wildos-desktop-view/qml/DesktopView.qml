@@ -31,6 +31,10 @@ FocusScope {
     // What the menus blur behind their glass: the containment, wallpaper
     // and icons included.
     property Item backdrop: null
+    // The wallpaper itself, whose lightness decides the colour of the names.
+    property alias wallpaper: tone.wallpaper
+    property alias wallpaperChanges: tone.changing
+    readonly property WallpaperTone tone: WallpaperTone { id: tone }
     // Plasma widgets on the desktop, allowed in Settings > Personalisation.
     property bool widgetsAllowed: false
     // Given by the containment: the widget (its Plasma applet) under a point

@@ -5,6 +5,7 @@
 #include <QObject>
 #include <QPointer>
 #include <QQmlEngine>
+#include <QTimer>
 #include <QUrl>
 
 class QQmlApplicationEngine;
@@ -60,6 +61,8 @@ private:
     QPointer<QQuickWindow> m_choices;
     KConfigWatcher::Ptr m_globals;
     int m_iconRevision = 0;
+    QTimer m_iconSettle;
+    int m_iconTries = 0;
 };
 
 // org.freedesktop.FileManager1, so "Show in folder" in browsers and other

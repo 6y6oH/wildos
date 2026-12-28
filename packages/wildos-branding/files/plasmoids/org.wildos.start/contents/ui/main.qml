@@ -225,6 +225,24 @@ PlasmoidItem {
         onRequestUpdateQuery: newQuery => start.query = newQuery
     }
 
+    // The search of Settings itself, which knows every page. It comes with
+    // Settings and is loaded at the first search; without it, search has
+    // the pages in helpers.js.
+    property var pageSearch: null
+    property bool pageSearchTried: false
+    function settingsPages(text: string): var {
+        if (!pageSearchTried) {
+            pageSearchTried = true;
+            const component = Qt.createComponent("file:///usr/share/wildos/settings/PageSearch.qml");
+            if (component.status === Component.Ready) {
+                pageSearch = component.createObject(start);
+            } else {
+                console.warn(component.errorString());
+            }
+        }
+        return pageSearch ? pageSearch.find(text) : [];
+    }
+
     readonly property Kicker.RecentUsageModel recentModel: Kicker.RecentUsageModel {
         shownItems: Kicker.RecentUsageModel.OnlyDocs
         favoritesModel: start.rootModel.favoritesModel

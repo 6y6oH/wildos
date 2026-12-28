@@ -46,9 +46,11 @@ set_source_files_properties(qml/components/SoundNames.qml PROPERTIES QT_QML_SING
 set_source_files_properties(qml/troubleshoot/Problems.qml PROPERTIES QT_QML_SINGLETON_TYPE TRUE)
 set_source_files_properties(qml/protect/ProtectSetup.qml PROPERTIES QT_QML_SINGLETON_TYPE TRUE)
 
+set_source_files_properties(qml/components/Pages.js PROPERTIES QT_QML_SKIP_QMLDIR_ENTRY TRUE)
+
 qt_add_qml_module(wildos-settings
     URI WildOS.Settings
-    QML_FILES ${QML_SOURCES}
+    QML_FILES ${QML_SOURCES} qml/components/Pages.js
     SOURCES
         src/kcmhost.cpp src/kcmhost.h
         src/system.cpp src/system.h
@@ -226,6 +228,8 @@ if(WILDOS_SETTINGS_TESTS)
 endif()
 
 install(TARGETS wildos-settings RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR})
+# Start searches the pages of Settings with these.
+install(FILES data/search/PageSearch.qml qml/components/Pages.js DESTINATION ${CMAKE_INSTALL_DATADIR}/wildos/settings)
 install(FILES data/org.wildos.settings.desktop DESTINATION ${CMAKE_INSTALL_DATADIR}/applications)
 # The helpers are looked up by these exact paths (polkit pins the update
 # helper to it), so they do not follow the distribution's libexec layout.
@@ -390,7 +394,7 @@ install(FILES data/72-wildos-driver-check.rules DESTINATION ${CMAKE_INSTALL_PREF
 # service, so it carries none of the Settings app's QML or KDE dependencies.
 qt_add_executable(wildos-network src/networkd/main.cpp src/networkd/blocked.cpp src/networkd/blocked.h
     src/networkd/addresswatch.cpp src/networkd/addresswatch.h src/networkd/noaddress.cpp src/networkd/noaddress.h
-    src/networkd/signinpage.cpp src/networkd/signinpage.h src/netshared.h
+    src/networkd/signinpage.cpp src/networkd/signinpage.h src/netshared.h src/networkd/dnskeeper.cpp src/networkd/dnskeeper.h
     src/networkd/hotspot.cpp src/networkd/hotspot.h src/networkd/hotspotplan.cpp src/networkd/hotspotplan.h)
 target_include_directories(wildos-network PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
 target_link_libraries(wildos-network PRIVATE Qt6::Core Qt6::DBus Qt6::Network PolkitQt6-1::Core)

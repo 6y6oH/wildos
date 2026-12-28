@@ -12733,6 +12733,10 @@
             <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
             <translation>لشبكات Wi-Fi في الفنادق والمقاهي. يسأل wildos.io في كل مرة تنضم فيها إلى شبكة Wi-Fi، ولا يرسل أي شيء عنك.</translation>
         </message>
+        <message>
+            <source>Encrypted wherever the network allows it. Choose it again to never use plain DNS</source>
+            <translation>مشفّر حيثما تسمح الشبكة. اختره مرة أخرى لعدم استخدام DNS غير المشفّر أبدًا</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>

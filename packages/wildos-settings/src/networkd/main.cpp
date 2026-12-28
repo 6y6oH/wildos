@@ -62,7 +62,8 @@
 // question a new network brings up answers here for Public (KeepPublic).
 //
 // Wi-Fi that wants the person to sign in on a page first is noticed by
-// SignInPage (signinpage.h).
+// SignInPage (signinpage.h), and DNS that fell back to plain text is brought
+// back to encrypted by DnsKeeper (dnskeeper.h).
 //
 // Settings > System > History: as the lid closes, settings-history notes
 // what decides whether anything happens next (KDE's lid setting, other
@@ -75,6 +76,7 @@
 #include "hotspot.h"
 #include "netshared.h"
 #include "noaddress.h"
+#include "dnskeeper.h"
 #include "signinpage.h"
 
 #include <QCoreApplication>
@@ -1271,6 +1273,7 @@ int main(int argc, char *argv[])
     NetworkService service;
     NoAddress noAddress;
     SignInPage signInPage;
+    DnsKeeper dnsKeeper;
     Hotspot hotspot;
     QObject::connect(&hotspot, &Hotspot::aboutToShare, &service, &NetworkService::sharing);
     return app.exec();

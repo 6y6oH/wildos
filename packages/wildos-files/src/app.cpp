@@ -7,8 +7,10 @@
 #include <KConfigGroup>
 #include <KSharedConfig>
 #include <KWindowSystem>
+#include <QDBusConnection>
 #include <QDir>
 #include <QFileInfo>
+#include <QIcon>
 #include <QQmlApplicationEngine>
 #include <QQmlComponent>
 #include <QQuickWindow>
@@ -118,10 +120,27 @@ App::App(QObject *parent)
 {
     connect(m_globals.data(), &KConfigWatcher::configChanged, this, [this](const KConfigGroup &group) {
         if (group.name() == QLatin1String("Icons")) {
-            ++m_iconRevision;
-            Q_EMIT iconRevisionChanged();
+            m_iconTries = 0;
+            m_iconSettle.start();
         }
     });
+    // The setting changes before the icons do: KDE switches this app's icon
+    // theme a moment later, on a signal of its own. Icons drawn in between
+    // came from the old theme and stayed, so folders were always one colour
+    // behind the one chosen.
+    m_iconSettle.setSingleShot(true);
+    m_iconSettle.setInterval(100);
+    connect(&m_iconSettle, &QTimer::timeout, this, [this] {
+        const QString chosen = m_globals->config()->group(QStringLiteral("Icons")).readEntry("Theme", QString());
+        if (!chosen.isEmpty() && QIcon::themeName() != chosen && ++m_iconTries < 50) {
+            m_iconSettle.start();
+            return;
+        }
+        ++m_iconRevision;
+        Q_EMIT iconRevisionChanged();
+    });
+    QDBusConnection::sessionBus().connect(QString(), QStringLiteral("/KIconLoader"), QStringLiteral("org.kde.KIconLoader"), QStringLiteral("iconChanged"),
+                                          &m_iconSettle, SLOT(start()));
 }
 
 void App::Open(const QStringList &urls)

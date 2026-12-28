@@ -129,14 +129,6 @@ FocusScope {
                 source: source,
             };
         }
-        case "settings": {
-            const page = Helpers.settingsPage(url);
-            return {
-                title: page.title,
-                subtitle: page.category,
-                detail: page.category,
-            };
-        }
         case "folders": {
             const trail = Helpers.folderTrail(url, launcher.homePath);
             return {
@@ -156,6 +148,47 @@ FocusScope {
         }
     }
 
+    // The pages of Settings for the query. Settings' own search finds them;
+    // the KDE modules KRunner found (modules) and helpers.js add pages known
+    // by a word in the display language, as keywords there are English.
+    // A page leads the results when its name was typed, unless an app
+    // (among others) goes by it too.
+    function settingsRows(modules: var, others: var): var {
+        const query = launcher.query.trim();
+        if ((filter !== "all" && filter !== "settings") || query.length < 2 || !launcher.hasWildSettings) {
+            return [];
+        }
+        // KRunner takes a moment. Until it has answered, a page could be the
+        // best match for an instant and open in place of the app meant.
+        if (filter === "all" && matches.count === 0 && !finished) {
+            return [];
+        }
+        const pages = launcher.settingsPages(query).map(p => Object.assign({ reveal: true }, p));
+        const add = (page, title, category, titled) => {
+            if (!pages.some(p => p.page === page)) {
+                pages.push({ page: page, title: title, place: category, titled: titled, exact: false, slip: false, reveal: false });
+            }
+        };
+        for (const p of Helpers.wildosPageMatches(query)) {
+            add(p.page, p.title, p.category, p.named);
+        }
+        const typed = query.toLowerCase();
+        for (const p of modules) {
+            add(p.page, p.title, p.category, p.title.toLowerCase().startsWith(typed));
+        }
+        const appNamed = others.some(o => o.kind === "apps" && (" " + o.title.toLowerCase()).includes(" " + typed));
+        // Two letters are in the keywords of half the pages, and a guess at
+        // a misspelt word is only worth showing when there is nothing else.
+        const right = pages.some(p => !p.slip) || others.length > 0;
+        return pages.filter(p => filter === "settings" || ((query.length > 2 || p.titled) && !(p.slip && right)))
+            .slice(0, filter === "settings" ? 20 : 6)
+            .map(p => {
+                const place = p.place.length > 0 ? p.place : qsTr("Settings");
+                return { header: false, kind: "settings", src: -1, page: p.page, reveal: p.reveal, title: p.title, subtitle: place, detail: place,
+                         icon: "preferences-system", plain: "", titled: p.titled, leads: !appNamed && (p.exact || (p.titled && query.length > 3)) };
+            });
+    }
+
     function rebuild(): void {
         const items = [];
         const calc = filter === "all" ? Helpers.calculate(launcher.query) : null;
@@ -168,14 +201,8 @@ FocusScope {
         for (const t of tools.filter(t => t.leads)) {
             items.push(t);
         }
-        // Wild OS's own Settings pages, which KRunner doesn't know: first
-        // when the name was typed, after the rest when only a keyword was.
-        const pages = (filter === "all" || filter === "settings" ? Helpers.wildosPageMatches(launcher.query) : [])
-            .map(p => ({ header: false, kind: "settings", src: -1, page: p.page, title: p.title, subtitle: p.category, detail: p.category,
-                         icon: "preferences-system", plain: "", named: p.named }));
-        for (const p of pages.filter(p => p.named)) {
-            items.push(p);
-        }
+        const found = [];
+        const modules = [];
         for (let i = 0; i < matches.count; i++) {
             const entry = matches.objectAt(i);
             if (!entry) {
@@ -185,28 +212,35 @@ FocusScope {
             if (!matchesFilter(kind)) {
                 continue;
             }
+            if (kind === "settings") {
+                modules.push(Helpers.settingsPage(entry.model.url));
+                continue;
+            }
             const text = describe(entry.model, kind);
             // The icon is copied now, not read from the match later: the
             // runner model resets as results arrive, which replaces every
             // match object, and a row still holding the old one would fall
             // back to the generic app icon.
             const icon = entry.model.decoration || (kind === "folders" ? "folder" : "unknown");
-            items.push({ header: false, kind: kind, src: i, title: text.title, subtitle: text.subtitle, detail: text.detail, source: text.source ?? "", icon: icon, plain: "",
+            found.push({ header: false, kind: kind, src: i, title: text.title, subtitle: text.subtitle, detail: text.detail, source: text.source ?? "", icon: icon, plain: "",
                          capture: kind === "apps" && Helpers.storageId(entry.model.favoriteId) === "org.wildos.screenshot" });
         }
+        const pages = settingsRows(modules, found);
+        items.push(...pages.filter(p => p.leads));
+        const firstFile = found.findIndex(i => i.kind !== "apps");
+        const apps = firstFile < 0 ? found.length : firstFile;
+        items.push(...found.slice(0, apps), ...pages.filter(p => p.titled && !p.leads), ...found.slice(apps));
         if ((filter === "all" || filter === "apps") && Helpers.captureLeads(launcher.query)) {
             const at = items.findIndex(i => i.capture);
-            const found = at >= 0 ? items.splice(at, 1)[0]
+            const capture = at >= 0 ? items.splice(at, 1)[0]
                 : { header: false, kind: "apps", src: -1, tool: "capture", title: qsTr("Capture"), subtitle: qsTr("App"), detail: qsTr("App"),
                     source: "", icon: "wildos-capture", plain: "" };
-            items.splice(calc ? 1 : 0, 0, found);
+            items.splice(calc ? 1 : 0, 0, capture);
         }
         for (const t of tools.filter(t => !t.leads)) {
             items.push(t);
         }
-        for (const p of pages.filter(p => !p.named)) {
-            items.push(p);
-        }
+        items.push(...pages.filter(p => !p.titled && !p.leads));
 
         const out = [];
         if (items.length > 0) {
@@ -221,6 +255,12 @@ FocusScope {
                     order.push(key);
                 }
                 groups[key].push(Object.assign({ best: false }, items[i]));
+            }
+            // Settings before files, which can be many.
+            const settingsAt = order.indexOf(sectionTitles.settings);
+            const filesAt = order.indexOf(sectionTitles.files);
+            if (filesAt >= 0 && settingsAt > filesAt) {
+                order.splice(filesAt, 0, order.splice(settingsAt, 1)[0]);
             }
             for (const key of order) {
                 out.push({ header: true, title: key, first: false });
@@ -275,8 +315,7 @@ FocusScope {
             return;
         }
         if (entry.kind === "settings") {
-            const page = entry.page ? { page: entry.page } : Helpers.settingsPage(modelOf(entry).model.url);
-            if (!page || !launcher.openSettingsPage(page.page)) {
+            if (!launcher.openSettingsPage(entry.reveal ? entry.page + "?" + launcher.query.trim() : entry.page)) {
                 launcher.settingsMissing();
             }
             return;

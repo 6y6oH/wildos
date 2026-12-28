@@ -12709,6 +12709,10 @@
             <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
             <translation>Pre Wi-Fi v hoteloch a kaviarňach. Pri každom pripojení k sieti Wi-Fi sa opýta wildos.io a neposiela o vás žiadne údaje.</translation>
         </message>
+        <message>
+            <source>Encrypted wherever the network allows it. Choose it again to never use plain DNS</source>
+            <translation>Šifrované všade, kde to sieť dovolí. Vyberte znova, aby sa nešifrované DNS nikdy nepoužilo</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>

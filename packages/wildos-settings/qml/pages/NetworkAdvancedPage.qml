@@ -156,6 +156,10 @@ PageScroll {
         if (dnsShown === "custom" && !current.dnsEncrypted) {
             return qsTr("Not encrypted unless each server has its name after #");
         }
+        // Wild OS's default. A provider picked here has nothing behind it.
+        if (dnsShown === current.dns && !current.dnsOnly) {
+            return qsTr("Encrypted wherever the network allows it. Choose it again to never use plain DNS");
+        }
         return qsTr("Encrypted, so your provider can't see the sites you visit");
     }
 
@@ -454,7 +458,7 @@ PageScroll {
                                         customDnsField.forceActiveFocus();
                                     } else {
                                         page.customDnsOpen = false;
-                                        if (choice !== page.current.dns) {
+                                        if (choice !== page.current.dns || (choice !== "automatic" && !page.current.dnsOnly)) {
                                             NetworkSettings.setDns(choice);
                                         }
                                     }

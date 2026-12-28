@@ -12693,6 +12693,10 @@
             <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
             <translation>Szállodai és kávézói Wi-Fi-hez. Minden Wi-Fi-csatlakozáskor lekérdezi a wildos.io címet, és semmit sem küld Önről.</translation>
         </message>
+        <message>
+            <source>Encrypted wherever the network allows it. Choose it again to never use plain DNS</source>
+            <translation>Titkosított, ahol a hálózat engedi. Válassza ki újra, hogy soha ne használjon titkosítatlan DNS-t</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>

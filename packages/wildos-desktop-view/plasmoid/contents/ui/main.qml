@@ -102,6 +102,8 @@ ContainmentItem {
             config: Plasmoid.configuration
             primary: Plasmoid.screen === 0
             backdrop: root
+            wallpaper: root.wallpaper
+            wallpaperChanges: Plasmoid.wallpaperPlugin !== "org.kde.image"
             widgetsAllowed: root.widgetsAllowed
             widgetAt: root.widgetAt
             onAddWidgetsRequested: root.addWidgets()
@@ -119,6 +121,13 @@ ContainmentItem {
         text: qsTr("Personalise")
         icon.name: "preferences-desktop-wallpaper"
         onTriggered: Desktop.DeskOps.openSettings("personalisation")
+    }
+
+    Connections {
+        target: root.wallpaper?.configuration ?? null
+        function onValueChanged() {
+            desktop.tone.refresh();
+        }
     }
 
     Component.onCompleted: Plasmoid.setInternalAction("configure", configureAction)
