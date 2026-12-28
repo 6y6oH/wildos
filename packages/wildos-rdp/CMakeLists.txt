@@ -40,8 +40,7 @@ qt_add_library(wildos-rdp-core STATIC
     src/railwindow.cpp src/railwindow.h
     src/desktopwindow.cpp src/desktopwindow.h
     src/rail.cpp src/rail.h
-    src/loading.cpp src/loading.h
-    src/style.cpp src/style.h
+    src/opening.cpp src/opening.h
     src/pointer.cpp src/pointer.h
     src/service.cpp src/service.h
     src/tray.cpp src/tray.h

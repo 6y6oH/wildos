@@ -26510,6 +26510,30 @@
             <source>Windows couldn't start because the drive it's kept on wasn't there</source>
             <translation>Windows se nepodařilo spustit, protože chyběla jednotka, na které jsou uložené</translation>
         </message>
+        <message>
+            <source>Windows updates</source>
+            <translation>Aktualizace Windows</translation>
+        </message>
+        <message>
+            <source>Installing updates now. Your Windows apps still open, a little slower.</source>
+            <translation>Právě se instalují aktualizace. Aplikace pro Windows se dál otevírají, jen o něco pomaleji.</translation>
+        </message>
+        <message>
+            <source>Installed once a week while no Windows app is open and your PC is plugged in</source>
+            <translation>Instalují se jednou týdně, když není otevřená žádná aplikace pro Windows a počítač je připojený k napájení</translation>
+        </message>
+        <message>
+            <source>Installed only when you do it in the Windows desktop, under Settings &gt; Windows Update</source>
+            <translation>Instalují se jen tehdy, když to uděláte na ploše Windows v Settings &gt; Windows Update</translation>
+        </message>
+        <message>
+            <source>I'll install them</source>
+            <translation>Nainstaluji je ručně</translation>
+        </message>
+        <message>
+            <source>Every week</source>
+            <translation>Každý týden</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

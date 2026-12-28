@@ -13,49 +13,6 @@
         </message>
     </context>
     <context>
-        <name>LoadingView</name>
-        <message>
-            <source>Still opening %1</source>
-            <translation>Avataan yhä: %1</translation>
-        </message>
-        <message>
-            <source>Opening %1</source>
-            <translation>Avataan %1</translation>
-        </message>
-        <message>
-            <source>%1 · %2</source>
-            <translation>%1 · %2</translation>
-        </message>
-        <message>
-            <source>%1% done</source>
-            <translation>%1% valmis</translation>
-        </message>
-        <message>
-            <source>Try again</source>
-            <translation>Yritä uudelleen</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <translation>Sulje</translation>
-        </message>
-        <message>
-            <source>Cancel</source>
-            <translation>Peruuta</translation>
-        </message>
-        <message>
-            <source>Show details</source>
-            <translation>Näytä tiedot</translation>
-        </message>
-        <message>
-            <source>End it and open again</source>
-            <translation>Lopeta ja avaa uudelleen</translation>
-        </message>
-        <message>
-            <source>Keep waiting</source>
-            <translation>Odota vielä</translation>
-        </message>
-    </context>
-    <context>
         <name>Rail</name>
         <message>
             <source>%1 closed before it opened</source>
@@ -84,10 +41,6 @@
         <message>
             <source>Show it</source>
             <translation>Näytä se</translation>
-        </message>
-        <message>
-            <source>about %1 s left</source>
-            <translation>noin %1 s jäljellä</translation>
         </message>
         <message>
             <source>%1 hasn't shown its window</source>
@@ -130,60 +83,8 @@
             <translation>Käynnistetään Windowsia</translation>
         </message>
         <message>
-            <source>Getting Windows ready</source>
-            <translation>Valmistellaan Windowsia</translation>
-        </message>
-        <message>
             <source>Reconnecting to Windows</source>
             <translation>Yhdistetään uudelleen Windowsiin</translation>
-        </message>
-        <message>
-            <source>Signing in to Windows</source>
-            <translation>Kirjaudutaan Windowsiin</translation>
-        </message>
-        <message>
-            <source>Starting %1 in Windows</source>
-            <translation>Käynnistetään %1 Windowsissa</translation>
-        </message>
-        <message>
-            <source>Almost ready</source>
-            <translation>Melkein valmis</translation>
-        </message>
-        <message>
-            <source>Starting Windows mode</source>
-            <translation>Käynnistetään Windows-tilaa</translation>
-        </message>
-        <message>
-            <source>Windows is taking longer than usual to start.</source>
-            <translation>Windowsin käynnistyminen kestää tavallista kauemmin.</translation>
-        </message>
-        <message>
-            <source>Windows has started and is taking longer than usual to get ready.</source>
-            <translation>Windows on käynnistynyt, ja sen valmistautuminen kestää tavallista kauemmin.</translation>
-        </message>
-        <message>
-            <source>Signing in to Windows is taking longer than usual.</source>
-            <translation>Windowsiin kirjautuminen kestää tavallista kauemmin.</translation>
-        </message>
-        <message>
-            <source>Windows is running, and %1 is taking longer than usual to start.</source>
-            <translation>Windows on käynnissä, ja %1 käynnistyy tavallista hitaammin.</translation>
-        </message>
-        <message>
-            <source>%1 has started and is taking longer than usual to show its window.</source>
-            <translation>%1 on käynnistynyt, ja sen ikkunan näkyminen kestää tavallista kauemmin.</translation>
-        </message>
-        <message>
-            <source>%1 is taking longer than usual to open.</source>
-            <translation>%1 avautuu tavallista hitaammin.</translation>
-        </message>
-        <message>
-            <source>This usually takes about %1 s on this PC.</source>
-            <translation>Tämä kestää tällä tietokoneella yleensä noin %1 s.</translation>
-        </message>
-        <message>
-            <source>%1 will open as soon as it's ready.</source>
-            <translation>%1 avautuu heti, kun se on valmis.</translation>
         </message>
         <message>
             <source>If it starts, it will still open here. You can also try again.</source>
@@ -216,6 +117,66 @@
         <message>
             <source>%1 is already running in Windows</source>
             <translation>%1 on jo käynnissä Windowsissa</translation>
+        </message>
+        <message>
+            <source>Signing in</source>
+            <translation>Kirjaudutaan sisään</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>Avataan %1</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Peruuta</translation>
+        </message>
+        <message>
+            <source>End it and open again</source>
+            <translation>Lopeta ja avaa uudelleen</translation>
+        </message>
+        <message>
+            <source>Keep waiting</source>
+            <translation>Odota vielä</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Yritä uudelleen</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Sulje</translation>
+        </message>
+        <message>
+            <source>Wait on the taskbar</source>
+            <translation>Odota tehtäväpalkissa</translation>
+        </message>
+        <message>
+            <source>Windows is finishing its updates</source>
+            <translation>Windows viimeistelee päivityksiään</translation>
+        </message>
+        <message>
+            <source>%1 will open when they are done</source>
+            <translation>%1 avautuu, kun ne ovat valmiit</translation>
+        </message>
+        <message>
+            <source>%1 is taking longer than usual</source>
+            <translation>%1 vie tavallista kauemmin</translation>
+        </message>
+        <message>
+            <source>Windows is installing updates</source>
+            <translation>Windows asentaa päivityksiä</translation>
+        </message>
+        <message>
+            <source>Windows is updating %1</source>
+            <translation>Windows päivittää: %1</translation>
+        </message>
+        <message>
+            <source>Windows is still installing updates.</source>
+            <translation>Windows asentaa yhä päivityksiä.</translation>
+        </message>
+        <message>
+            <source>Windows is still updating %1.</source>
+            <translation>Windows päivittää yhä: %1.</translation>
         </message>
     </context>
     <context>

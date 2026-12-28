@@ -13,49 +13,6 @@
         </message>
     </context>
     <context>
-        <name>LoadingView</name>
-        <message>
-            <source>Still opening %1</source>
-            <translation>%1 இன்னும் திறக்கப்படுகிறது</translation>
-        </message>
-        <message>
-            <source>Opening %1</source>
-            <translation>%1 திறக்கப்படுகிறது</translation>
-        </message>
-        <message>
-            <source>%1 · %2</source>
-            <translation>%1 · %2</translation>
-        </message>
-        <message>
-            <source>%1% done</source>
-            <translation>%1% முடிந்தது</translation>
-        </message>
-        <message>
-            <source>Try again</source>
-            <translation>மீண்டும் முயல்</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <translation>மூடு</translation>
-        </message>
-        <message>
-            <source>Cancel</source>
-            <translation>ரத்துசெய்</translation>
-        </message>
-        <message>
-            <source>Show details</source>
-            <translation>விவரங்களைக் காட்டு</translation>
-        </message>
-        <message>
-            <source>End it and open again</source>
-            <translation>முடித்துவிட்டு மீண்டும் திற</translation>
-        </message>
-        <message>
-            <source>Keep waiting</source>
-            <translation>தொடர்ந்து காத்திரு</translation>
-        </message>
-    </context>
-    <context>
         <name>Rail</name>
         <message>
             <source>%1 closed before it opened</source>
@@ -84,10 +41,6 @@
         <message>
             <source>Show it</source>
             <translation>காட்டு</translation>
-        </message>
-        <message>
-            <source>about %1 s left</source>
-            <translation>சுமார் %1 வி மீதமுள்ளது</translation>
         </message>
         <message>
             <source>%1 hasn't shown its window</source>
@@ -130,60 +83,8 @@
             <translation>Windows தொடங்குகிறது</translation>
         </message>
         <message>
-            <source>Getting Windows ready</source>
-            <translation>Windows தயாராகிறது</translation>
-        </message>
-        <message>
             <source>Reconnecting to Windows</source>
             <translation>Windows உடன் மீண்டும் இணைக்கிறது</translation>
-        </message>
-        <message>
-            <source>Signing in to Windows</source>
-            <translation>Windows-இல் உள்நுழைகிறது</translation>
-        </message>
-        <message>
-            <source>Starting %1 in Windows</source>
-            <translation>Windows-இல் %1 தொடங்குகிறது</translation>
-        </message>
-        <message>
-            <source>Almost ready</source>
-            <translation>கிட்டத்தட்ட தயார்</translation>
-        </message>
-        <message>
-            <source>Starting Windows mode</source>
-            <translation>Windows பயன்முறை தொடங்குகிறது</translation>
-        </message>
-        <message>
-            <source>Windows is taking longer than usual to start.</source>
-            <translation>Windows தொடங்க வழக்கத்தைவிட அதிக நேரம் ஆகிறது.</translation>
-        </message>
-        <message>
-            <source>Windows has started and is taking longer than usual to get ready.</source>
-            <translation>Windows தொடங்கிவிட்டது, தயாராக வழக்கத்தைவிட அதிக நேரம் ஆகிறது.</translation>
-        </message>
-        <message>
-            <source>Signing in to Windows is taking longer than usual.</source>
-            <translation>Windows-இல் உள்நுழைய வழக்கத்தைவிட அதிக நேரம் ஆகிறது.</translation>
-        </message>
-        <message>
-            <source>Windows is running, and %1 is taking longer than usual to start.</source>
-            <translation>Windows இயங்குகிறது, %1 தொடங்க வழக்கத்தைவிட அதிக நேரம் ஆகிறது.</translation>
-        </message>
-        <message>
-            <source>%1 has started and is taking longer than usual to show its window.</source>
-            <translation>%1 தொடங்கிவிட்டது, அதன் சாளரத்தைக் காட்ட வழக்கத்தைவிட அதிக நேரம் ஆகிறது.</translation>
-        </message>
-        <message>
-            <source>%1 is taking longer than usual to open.</source>
-            <translation>%1 திறக்க வழக்கத்தைவிட அதிக நேரம் ஆகிறது.</translation>
-        </message>
-        <message>
-            <source>This usually takes about %1 s on this PC.</source>
-            <translation>இந்த PC-இல் இது வழக்கமாக சுமார் %1 வி ஆகும்.</translation>
-        </message>
-        <message>
-            <source>%1 will open as soon as it's ready.</source>
-            <translation>%1 தயாரானதும் திறக்கும்.</translation>
         </message>
         <message>
             <source>If it starts, it will still open here. You can also try again.</source>
@@ -216,6 +117,66 @@
         <message>
             <source>%1 is already running in Windows</source>
             <translation>%1 ஏற்கெனவே Windows-இல் இயங்குகிறது</translation>
+        </message>
+        <message>
+            <source>Signing in</source>
+            <translation>உள்நுழைகிறது</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>%1 திறக்கப்படுகிறது</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ரத்துசெய்</translation>
+        </message>
+        <message>
+            <source>End it and open again</source>
+            <translation>முடித்துவிட்டு மீண்டும் திற</translation>
+        </message>
+        <message>
+            <source>Keep waiting</source>
+            <translation>தொடர்ந்து காத்திரு</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>மீண்டும் முயல்</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>மூடு</translation>
+        </message>
+        <message>
+            <source>Wait on the taskbar</source>
+            <translation>பணிப்பட்டியில் காத்திரு</translation>
+        </message>
+        <message>
+            <source>Windows is finishing its updates</source>
+            <translation>Windows தன் புதுப்பிப்புகளை முடிக்கிறது</translation>
+        </message>
+        <message>
+            <source>%1 will open when they are done</source>
+            <translation>அவை முடிந்ததும் %1 திறக்கும்</translation>
+        </message>
+        <message>
+            <source>%1 is taking longer than usual</source>
+            <translation>%1 வழக்கத்தை விட அதிக நேரம் எடுக்கிறது</translation>
+        </message>
+        <message>
+            <source>Windows is installing updates</source>
+            <translation>Windows புதுப்பிப்புகளை நிறுவுகிறது</translation>
+        </message>
+        <message>
+            <source>Windows is updating %1</source>
+            <translation>Windows %1 ஐப் புதுப்பிக்கிறது</translation>
+        </message>
+        <message>
+            <source>Windows is still installing updates.</source>
+            <translation>Windows இன்னும் புதுப்பிப்புகளை நிறுவுகிறது.</translation>
+        </message>
+        <message>
+            <source>Windows is still updating %1.</source>
+            <translation>Windows இன்னும் %1 ஐப் புதுப்பிக்கிறது.</translation>
         </message>
     </context>
     <context>

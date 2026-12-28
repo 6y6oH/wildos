@@ -150,6 +150,10 @@ LAUNCH_KEEP_MAX_S = 5 * 60
 DESKTOP_RENEW_S = 60
 # A waiting launch's stage goes to its loading window again this often.
 STAGE_RESEND_MS = 5000
+# What wildos-rdp is told while Windows finishes its updates as it starts, in
+# place of the name of what is updating: it is said at once, where another
+# update is only the reason under an app that is slow.
+FINISHING_UPDATES = "finishing"
 # A launch wildos-rdp never answered for is let go after this long (its
 # own loading window gives up after ten minutes).
 LAUNCH_FORGET_S = 15 * 60
@@ -785,7 +789,9 @@ class Agent:
                 continue
             if info.get("from") in ("running", "paused", "saved", "stopped"):
                 launch["from"] = info["from"]
-            launch["updating"] = "Windows" if info.get("updates") else ""
+            launch["updating"] = FINISHING_UPDATES if info.get("updates") else ""
+            if launch["updating"]:
+                launch["info"].setdefault("updating", "Windows")
             self.set_stage(launch, info.get("stage"), now)
 
     def windows_state(self):
@@ -934,7 +940,8 @@ class Agent:
             if launch["result"] or not isinstance(busy, list):
                 return
             product = next((b for b in busy if isinstance(b, str) and b), "")
-            if product == (launch.get("updating") or ""):
+            told = launch.get("updating") or ""
+            if product == told or (told == FINISHING_UPDATES and product == "Windows"):
                 return
             launch["updating"] = product
             if product:

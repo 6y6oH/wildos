@@ -26474,6 +26474,30 @@
             <source>Windows couldn't start because the drive it's kept on wasn't there</source>
             <translation>存放 Windows 的磁碟機不存在，因此 Windows 無法啟動</translation>
         </message>
+        <message>
+            <source>Windows updates</source>
+            <translation>Windows 更新</translation>
+        </message>
+        <message>
+            <source>Installing updates now. Your Windows apps still open, a little slower.</source>
+            <translation>正在安裝更新。您的 Windows 應用程式仍可開啟，只是會稍慢一些。</translation>
+        </message>
+        <message>
+            <source>Installed once a week while no Windows app is open and your PC is plugged in</source>
+            <translation>每週安裝一次，在沒有開啟 Windows 應用程式且電腦已接上電源時進行</translation>
+        </message>
+        <message>
+            <source>Installed only when you do it in the Windows desktop, under Settings &gt; Windows Update</source>
+            <translation>只有當您在 Windows 桌面的 Settings &gt; Windows Update 中操作時才會安裝</translation>
+        </message>
+        <message>
+            <source>I'll install them</source>
+            <translation>我自己安裝</translation>
+        </message>
+        <message>
+            <source>Every week</source>
+            <translation>每週</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

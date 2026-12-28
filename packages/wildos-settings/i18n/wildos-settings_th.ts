@@ -26474,6 +26474,30 @@
             <source>Windows couldn't start because the drive it's kept on wasn't there</source>
             <translation>Windows เริ่มทำงานไม่ได้เพราะไม่พบไดรฟ์ที่เก็บ Windows ไว้</translation>
         </message>
+        <message>
+            <source>Windows updates</source>
+            <translation>การอัปเดต Windows</translation>
+        </message>
+        <message>
+            <source>Installing updates now. Your Windows apps still open, a little slower.</source>
+            <translation>กำลังติดตั้งการอัปเดต แอป Windows ของคุณยังเปิดได้ แต่ช้าลงเล็กน้อย</translation>
+        </message>
+        <message>
+            <source>Installed once a week while no Windows app is open and your PC is plugged in</source>
+            <translation>ติดตั้งสัปดาห์ละครั้งเมื่อไม่มีแอป Windows เปิดอยู่และพีซีเสียบปลั๊กอยู่</translation>
+        </message>
+        <message>
+            <source>Installed only when you do it in the Windows desktop, under Settings &gt; Windows Update</source>
+            <translation>ติดตั้งเฉพาะเมื่อคุณทำเองในเดสก์ท็อป Windows ที่ Settings &gt; Windows Update</translation>
+        </message>
+        <message>
+            <source>I'll install them</source>
+            <translation>ฉันจะติดตั้งเอง</translation>
+        </message>
+        <message>
+            <source>Every week</source>
+            <translation>ทุกสัปดาห์</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

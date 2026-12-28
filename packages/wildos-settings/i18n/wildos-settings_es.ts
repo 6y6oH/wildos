@@ -26492,6 +26492,30 @@
             <source>Windows couldn't start because the drive it's kept on wasn't there</source>
             <translation>Windows no pudo iniciarse porque la unidad en la que está guardado no estaba conectada</translation>
         </message>
+        <message>
+            <source>Windows updates</source>
+            <translation>Actualizaciones de Windows</translation>
+        </message>
+        <message>
+            <source>Installing updates now. Your Windows apps still open, a little slower.</source>
+            <translation>Se están instalando actualizaciones. Tus aplicaciones de Windows se siguen abriendo, un poco más despacio.</translation>
+        </message>
+        <message>
+            <source>Installed once a week while no Windows app is open and your PC is plugged in</source>
+            <translation>Se instalan una vez por semana cuando no hay ninguna aplicación de Windows abierta y el PC está enchufado</translation>
+        </message>
+        <message>
+            <source>Installed only when you do it in the Windows desktop, under Settings &gt; Windows Update</source>
+            <translation>Solo se instalan cuando lo haces en el escritorio de Windows, en Settings &gt; Windows Update</translation>
+        </message>
+        <message>
+            <source>I'll install them</source>
+            <translation>Las instalaré yo</translation>
+        </message>
+        <message>
+            <source>Every week</source>
+            <translation>Cada semana</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

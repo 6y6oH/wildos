@@ -1,7 +1,6 @@
 #include "railwindow.h"
 
 #include "sharplayer.h"
-#include "style.h"
 #include "wayland.h"
 #include "client.h"
 #include "input.h"
@@ -10,7 +9,6 @@
 
 #include <KConfig>
 #include <KConfigGroup>
-#include <KWindowEffects>
 
 #include <QCoreApplication>
 #include <QGuiApplication>
@@ -54,23 +52,15 @@ constexpr quint32 stateMaximized = 0x03;
 // The largest size a window can have, Qt's own limit for "none".
 constexpr int sizeLimit = (1 << 24) - 1;
 constexpr quint32 stateHidden = 0x00;
-constexpr qreal cornerRadius = 12;
-// Once the app has drawn, how long it may take to come to the loading
-// window's size before it is shown at the size Windows gave it.
-constexpr int handoffResizeMs = 400;
-// An app window that has drawn nothing by then is shown anyway: Windows
-// says it is open, so the loading window has nothing left to wait for.
-constexpr int handoffBlankMs = 4000;
+// A window that has drawn nothing by then is shown as it is: an app that
+// never draws must still be reachable, to be closed.
+constexpr int handoffBlankMs = 10000;
 // An edge drag paused this long is taken as done: the compositor never says
 // when it lets go, and the pointer often ends off the window.
 constexpr int sizeSettleMs = 200;
 // How long Windows has to leave a window's size alone before the window
 // here is made to match it.
 constexpr int frameSettleMs = 800;
-// How long the loading window takes to fade into the app. The app is on
-// screen and takes input from the first of these frames; the fade only
-// softens the change.
-constexpr int fadeMs = 250;
 
 QRect deviceRect(const QRect &logical, qreal dpr, const QSize &bounds)
 {
@@ -79,13 +69,6 @@ QRect deviceRect(const QRect &logical, qreal dpr, const QSize &bounds)
     const int x1 = int(std::ceil((logical.left() + logical.width()) * dpr));
     const int y1 = int(std::ceil((logical.top() + logical.height()) * dpr));
     return QRect(x0, y0, x1 - x0, y1 - y0).intersected(QRect(QPoint(0, 0), bounds));
-}
-
-QPainterPath roundedPath(const QSizeF &size)
-{
-    QPainterPath path;
-    path.addRoundedRect(QRectF(QPointF(0, 0), size).adjusted(0.5, 0.5, -0.5, -0.5), cornerRadius, cornerRadius);
-    return path;
 }
 
 Qt::Edges edgesFor(quint16 type)
@@ -120,15 +103,7 @@ RailWindow::RailWindow(Rail *rail, Client *client, const QString &appId)
     m_sharp = std::make_unique<SharpLayer>(this);
     setCursor(rail->cursor());
     m_handoffTimer.setSingleShot(true);
-    connect(&m_handoffTimer, &QTimer::timeout, this, [this] {
-        if (m_handoffResizing && !m_hasSurface && !m_primary) {
-            // Nothing drawn yet: whatever comes first is shown, at any size.
-            m_handoffResizing = false;
-            m_handoffTimer.start(handoffBlankMs);
-            return;
-        }
-        appReady();
-    });
+    connect(&m_handoffTimer, &QTimer::timeout, this, &RailWindow::appReady);
     m_followSettle.setSingleShot(true);
     connect(&m_followSettle, &QTimer::timeout, this, &RailWindow::followSettled);
     // A window dragged across screens can change screen more than once on
@@ -206,10 +181,6 @@ void RailWindow::moveToMonitor(int to, const QSize &logical)
     if (maximized) {
         // Maximised on the screen here: it fills the same space there.
         rect = QRect(target.rect.topLeft(), wanted).intersected(target.rect);
-    } else if (m_loading && (m_style & WS_THICKFRAME)) {
-        // The app is still being handed its loading window: it is asked for
-        // the loading window's size as well.
-        rect = placeOn(from, to, wanted);
     } else {
         // Moved at its own size, which Windows rescales for the monitor's
         // scale as it arrives, as it does when a window is dragged across.
@@ -300,13 +271,10 @@ bool RailWindow::remoteVisible() const
     return m_id != 0 && m_showState != stateHidden && m_frame.width() > 0 && m_frame.height() > 0;
 }
 
-void RailWindow::startLoading(const QString &title, const QIcon &icon, const QSize &size)
+void RailWindow::startLoading(const QString &title)
 {
     m_loading = true;
     setTitle(title);
-    resize(size);
-    m_view.start(title, icon, Style::read().reducedMotion);
-    KWindowEffects::enableBlurBehind(this, true, QRegion(roundedPath(size).toFillPolygon().toPolygon()));
 }
 
 void RailWindow::stopLoading()
@@ -315,26 +283,16 @@ void RailWindow::stopLoading()
         return;
     }
     m_loading = false;
-    if (QGuiApplication::focusObject() == this) {
-        QGuiApplication::inputMethod()->update(Qt::ImQueryAll);
-    }
     m_handoffTimer.stop();
-    KWindowEffects::enableBlurBehind(this, false);
     const QString title = property("remoteTitle").toString();
     if (!title.isEmpty()) {
         setTitle(title);
     }
-    if (m_frame.isValid() && logicalSize(m_frame.size()) != intendedSize()) {
-        resizeAroundCentre(logicalSize(m_frame.size()));
+    if (m_frame.isValid()) {
+        resize(logicalSize(m_frame.size()));
     }
     m_damage = QRect(QPoint(0, 0), m_hasSurface ? m_surfaceSize : m_frame.size());
-    m_fullRepaint = true;
-    requestUpdate();
-    // The app is where its loading window was: Windows hears so, and the
-    // app saves that place as its own.
-    m_rail->syncPosition(this);
     m_frameSettle.start();
-    m_rail->handedOver(this);
 }
 
 QSize RailWindow::intendedSize() const
@@ -368,135 +326,21 @@ void RailWindow::resizeAroundCentre(const QSize &to)
     });
 }
 
-void RailWindow::setLoadingStatus(const QString &words, const QString &extra)
-{
-    m_view.setStatus(words, extra);
-}
-
-void RailWindow::setLoadingSlow(bool slow)
-{
-    if (slow != m_view.slow()) {
-        m_view.setSlow(slow);
-        m_fullRepaint = true;
-        requestUpdate();
-    } else {
-        m_view.setSlow(slow);
-    }
-}
-
-void RailWindow::setLoadingEnded(const QString &heading, const QString &reason)
-{
-    m_view.setEnded(heading, reason);
-    m_fullRepaint = true;
-    requestUpdate();
-}
-
-void RailWindow::setLoadingAsking(const QString &heading, const QString &question)
-{
-    m_view.setAsking(heading, question);
-    m_fullRepaint = true;
-    requestUpdate();
-}
-
-void RailWindow::clearLoadingAsking()
-{
-    if (!m_view.asking()) {
-        return;
-    }
-    m_view.clearAsking();
-    m_fullRepaint = true;
-    requestUpdate();
-}
-
-void RailWindow::setLoadingReason(const QString &reason, int percent, const QString &progress)
-{
-    m_view.setReason(reason, percent, progress);
-    m_fullRepaint = true;
-}
-
 void RailWindow::beginHandoff()
 {
-    if (m_view.ended() || m_view.asking()) {
-        // The app came after the loading window had given up on it, or
-        // while it asked about a copy that showed nothing.
-        m_view.clearEnded();
-        m_view.clearAsking();
-        m_fullRepaint = true;
-    }
-    m_view.arrive();
-    // Nothing moves or resizes once the app shows. A resizable app is asked
-    // to take this window's size; one Windows will not resize (a fixed
-    // dialog such as Character Map) gives this window its own size now,
-    // before its picture comes. The app is shown as soon as it has drawn,
-    // whether or not it took the size: the handoff never waits on the app
-    // agreeing to it.
-    const QSize wanted(int(std::lround(width() * scale())), int(std::lround(height() * scale())));
-    m_handoffSize = m_frame.size();
-    m_handoffResizing = false;
-    const QList<Monitor> &layout = m_rail->layout();
-    const int to = layout.size() > 1 ? m_rail->monitorFor(screen()) : -1;
-    const int from = monitors::at(layout, m_frame);
-    if (to >= 0 && from >= 0 && to != from && m_frame.isValid() && !(m_style & WS_MAXIMIZE)) {
-        // The app opened on another of Windows' monitors than the screen its
-        // loading window is on: it moves to this screen's, and is drawn at
-        // its scale.
-        const double target = layout[to].scale;
-        const QSize logical = (m_style & WS_THICKFRAME) ? size() : logicalSize(m_frame.size());
-        m_handoffSize = QSize(int(std::lround(logical.width() * target)), int(std::lround(logical.height() * target)));
-        m_handoffResizing = true;
-        if (logical != intendedSize()) {
-            resizeAroundCentre(logical);
-            m_fullRepaint = true;
-            requestUpdate();
-        }
-        moveToMonitor(to, logical);
-    } else if ((m_style & WS_THICKFRAME) && m_frame.isValid() && m_frame.size() != wanted && !(m_style & WS_MAXIMIZE)) {
-        m_handoffSize = wanted;
-        m_handoffResizing = true;
-        m_client->moveWindow(m_id, QRect(m_frame.topLeft(), wanted));
-    } else if (m_frame.isValid() && !(m_style & WS_MAXIMIZE) && logicalSize(m_frame.size()) != intendedSize()) {
-        resizeAroundCentre(logicalSize(m_frame.size()));
-        m_fullRepaint = true;
-        requestUpdate();
-    }
-    // A move to another monitor takes Windows longer: the app rescales too.
-    m_handoffTimer.start(m_handoffResizing ? handoffResizeMs * (m_follow.monitor >= 0 ? 6 : 3) : handoffBlankMs);
-    if (m_hasSurface || m_primary) {
-        handoffContent(m_hasSurface ? m_surfaceSize : m_frame.size());
-    }
-}
-
-void RailWindow::handoffContent(const QSize &drawn)
-{
-    if (!m_loading || !m_id || !m_handoffSize.isValid()) {
-        return;
-    }
-    // A pixel or two either way is rounding in Windows' rescaling.
-    if (!m_handoffResizing || (std::abs(drawn.width() - m_handoffSize.width()) <= 2 && std::abs(drawn.height() - m_handoffSize.height()) <= 2)) {
+    if (hasPicture()) {
         appReady();
-        return;
-    }
-    // Drawn, but not at the size asked for yet: it is given a moment.
-    if (m_follow.monitor < 0 && (!m_handoffTimer.isActive() || m_handoffTimer.remainingTime() > handoffResizeMs)) {
-        m_handoffTimer.start(handoffResizeMs);
+    } else {
+        m_handoffTimer.start(handoffBlankMs);
     }
 }
 
 void RailWindow::appReady()
 {
-    if (!m_loading) {
-        return;
+    if (m_loading && m_id) {
+        m_handoffTimer.stop();
+        m_rail->appReady(this);
     }
-    m_handoffTimer.stop();
-    // The app is shown and takes input now, whether or not this window is
-    // on screen: a loading window that is minimised or on another desktop
-    // must not leave the app half handed over until it is next looked at.
-    // What the loading window showed fades out over it.
-    if (isExposed()) {
-        m_fade = loadingSnapshot(devicePixelRatio());
-        m_fadeClock.start();
-    }
-    stopLoading();
 }
 
 void RailWindow::adopt(quint32 id)
@@ -525,11 +369,6 @@ void RailWindow::unadopt()
     m_frame = QRect();
     m_damage = QRegion();
     m_handoffTimer.stop();
-    m_handoffSize = QSize();
-    m_handoffResizing = false;
-    m_view.unarrive();
-    m_fullRepaint = true;
-    requestUpdate();
 }
 
 void RailWindow::setRemoteState(quint32 id, quint32 style, quint32 exStyle, bool popup)
@@ -782,7 +621,7 @@ void RailWindow::surfaceDamaged(quint16 surfaceId, const QRegion &damage, const 
     } else {
         m_damage += damage;
     }
-    handoffContent(size);
+    appReady();
     scheduleRender();
 }
 
@@ -798,7 +637,7 @@ void RailWindow::primaryDamaged(const QRegion &desktopDamage)
     }
     m_primary = true;
     m_damage += mine;
-    handoffContent(m_frame.size());
+    appReady();
     scheduleRender();
 }
 
@@ -857,9 +696,7 @@ bool RailWindow::event(QEvent *event)
     case QEvent::Close:
         event->ignore();
         if (m_id) {
-            // The app's window, or the loading window that has taken it and
-            // is handing over: either way the app is what is being closed.
-            if (!m_loading && (m_keysDown.contains(0x38) || m_keysDown.contains(0x38 | 0x100))) {
+            if ((m_keysDown.contains(0x38) || m_keysDown.contains(0x38 | 0x100))) {
                 // Alt+F4 is the compositor's: Windows saw Alt go down and will
                 // see it come up with nothing between, which opens the app's
                 // menu or its key tips. A Ctrl tap in between stops that.
@@ -867,8 +704,6 @@ bool RailWindow::event(QEvent *event)
                 m_client->sendKey(false, false, 0x1D);
             }
             m_rail->closeRequested(this);
-        } else if (m_loading) {
-            m_rail->cancelledHere(property("token").toUInt());
         }
         return true;
     case QEvent::Enter:
@@ -917,12 +752,8 @@ void RailWindow::exposeEvent(QExposeEvent *)
     if (!isExposed()) {
         return;
     }
-    m_loadingPainted = false;
     if (!m_iconSent) {
         sendIcon();
-    }
-    if (m_loading) {
-        m_rail->loadingShown(property("token").toUInt());
     }
     m_damage = QRect(QPoint(0, 0), m_hasSurface ? m_surfaceSize : m_frame.size());
     render();
@@ -934,12 +765,8 @@ void RailWindow::exposeEvent(QExposeEvent *)
 void RailWindow::resizeEvent(QResizeEvent *event)
 {
     m_store->resize(event->size());
-    m_loadingPainted = false;
     if (event->size() == m_targetSize) {
         m_targetSize = QSize();
-    }
-    if (m_loading) {
-        KWindowEffects::enableBlurBehind(this, true, QRegion(roundedPath(event->size()).toFillPolygon().toPolygon()));
     }
     if (m_hasSurface) {
         m_damage = QRect(QPoint(0, 0), m_surfaceSize);
@@ -967,66 +794,12 @@ void RailWindow::render()
     if (!isExposed()) {
         return;
     }
-    if (m_loading) {
-        m_sharp->hide();
-        renderLoading();
-        return;
-    }
     renderRemote();
-}
-
-void RailWindow::renderLoading()
-{
-    const QRect all(QPoint(0, 0), size());
-    // While the light runs its laps only the mark and the line under it
-    // change; everything else is painted when it does.
-    const bool slow = m_view.slow();
-    QRegion region = all;
-    bool steady = false;
-    if (!m_fullRepaint && slow == m_wasSlow && m_loadingPainted && m_view.settled()) {
-        region = m_view.steadyArea(QSizeF(size())).toAlignedRect();
-        steady = true;
-    }
-    m_fullRepaint = false;
-    m_wasSlow = slow;
-    m_store->beginPaint(region);
-    {
-        QPainter p(m_store->paintDevice());
-        p.setClipRegion(region);
-        const qreal dpr = devicePixelRatio();
-        if (steady && m_loadingBackground.size() == (QSizeF(size()) * dpr).toSize()) {
-            // The frame and title bar do not change between frames: kept from
-            // the last full paint, only the W and its words are drawn.
-            p.setCompositionMode(QPainter::CompositionMode_Source);
-            p.drawImage(QPointF(0, 0), m_loadingBackground);
-            p.setCompositionMode(QPainter::CompositionMode_SourceOver);
-            m_view.paint(p, QSizeF(size()), false, true);
-        } else {
-            paintLoading(p);
-            if (m_view.settled()) {
-                m_loadingBackground = QImage((QSizeF(size()) * dpr).toSize(), QImage::Format_ARGB32_Premultiplied);
-                m_loadingBackground.setDevicePixelRatio(dpr);
-                m_loadingBackground.fill(Qt::transparent);
-                QPainter bg(&m_loadingBackground);
-                m_view.paint(bg, QSizeF(size()), true, false);
-            }
-        }
-    }
-    m_store->endPaint();
-    sendOpaque(QRect());
-    m_store->flush(region);
-    m_loadingPainted = true;
-    if (m_view.animating()) {
-        // Paced by the compositor's frames, and stopped while hidden.
-        requestUpdate();
-    }
 }
 
 void RailWindow::renderRemote()
 {
-    const bool fading = m_fadeClock.isValid();
-    if (fading || m_unresponsive) {
-        // The loading window's picture covers all of it while it fades.
+    if (m_unresponsive) {
         m_damage = QRect(QPoint(0, 0), m_hasSurface ? m_surfaceSize : m_frame.size());
     }
     if (m_damage.isEmpty()) {
@@ -1114,14 +887,9 @@ void RailWindow::renderRemote()
         return false;
     };
     ok = withPixels(copy);
-    if (ok && (fading || m_unresponsive)) {
+    if (ok && m_unresponsive) {
         QPainter p(m_store->paintDevice());
-        if (fading) {
-            paintFade(p);
-        }
-        if (m_unresponsive) {
-            paintUnresponsive(p);
-        }
+        paintUnresponsive(p);
     }
     m_store->endPaint();
     // Where the window's own picture had to be scaled, Windows' pixels go
@@ -1131,7 +899,7 @@ void RailWindow::renderRemote()
     // its alpha (a see-through popup, a shaped splash screen): what shows
     // through would be drawn twice. Such a window is shown as before.
     bool sharp = false;
-    if (ok && !exact && opaque && !m_fadeClock.isValid() && !m_unresponsive && SharpLayer::available()) {
+    if (ok && !exact && opaque && !m_unresponsive && SharpLayer::available()) {
         withPixels([&](const uchar *data, int stride, QSize size) {
             sharp = m_sharp->show(data, stride, size, opaque, damage, drawn, logical);
         });
@@ -1154,9 +922,6 @@ void RailWindow::renderRemote()
         }
         sendOpaque(solid);
         m_store->flush(logicalDamage);
-        if (m_fadeClock.isValid()) {
-            scheduleRender();
-        }
         if (!m_hasContent) {
             m_hasContent = true;
             m_rail->windowDrawn(this);
@@ -1198,26 +963,6 @@ void RailWindow::paintUnresponsive(QPainter &p) const
                QCoreApplication::translate("RailWindow", "Windows isn't responding. Reconnecting..."));
 }
 
-void RailWindow::paintFade(QPainter &p)
-{
-    const double t = m_fadeClock.elapsed() / double(fadeMs);
-    if (t >= 1 || m_fade.isNull()) {
-        // The last frame of the fade is the app alone.
-        m_fadeClock.invalidate();
-        m_fade = QImage();
-        return;
-    }
-    // Eased out, and growing a little as it goes, as the board's loader did.
-    const double eased = 1 - (1 - t) * (1 - t);
-    const QSizeF logical = QSizeF(m_fade.size()) / m_fade.devicePixelRatio();
-    const double grow = 1 + 0.03 * eased;
-    const QSizeF drawn = logical * grow;
-    const QPointF centre(width() / 2.0, height() / 2.0);
-    p.setRenderHint(QPainter::SmoothPixmapTransform);
-    p.setOpacity(1 - eased);
-    p.drawImage(QRectF(centre - QPointF(drawn.width() / 2, drawn.height() / 2), drawn), m_fade);
-}
-
 QPoint RailWindow::toRemote(const QPointF &local) const
 {
     return QPoint(m_frame.x() + int(std::lround(local.x() * scale())), m_frame.y() + int(std::lround(local.y() * scale())));
@@ -1230,10 +975,6 @@ void RailWindow::sendButton(QMouseEvent *event, bool down)
 
 void RailWindow::mousePressEvent(QMouseEvent *event)
 {
-    if (m_loading) {
-        loadingPress(event);
-        return;
-    }
     if (!m_id) {
         return;
     }
@@ -1254,7 +995,7 @@ void RailWindow::mousePressEvent(QMouseEvent *event)
 
 void RailWindow::mouseReleaseEvent(QMouseEvent *event)
 {
-    if (!m_id || m_loading) {
+    if (!m_id) {
         return;
     }
     sendButton(event, false);
@@ -1262,16 +1003,6 @@ void RailWindow::mouseReleaseEvent(QMouseEvent *event)
 
 void RailWindow::mouseMoveEvent(QMouseEvent *event)
 {
-    if (m_loading) {
-        const LoadingView::Hit hit = m_view.hitTest(event->position(), QSizeF(size()));
-        const LoadingView::Hit hover = hit == LoadingView::Hit::Drag ? LoadingView::Hit::None : hit;
-        if (hover != m_view.hover()) {
-            m_view.setHover(hover);
-            m_fullRepaint = true;
-            requestUpdate();
-        }
-        return;
-    }
     if (!m_id) {
         return;
     }
@@ -1285,41 +1016,15 @@ void RailWindow::mouseMoveEvent(QMouseEvent *event)
     rdpinput::move(m_client, toRemote(event->position()));
 }
 
-void RailWindow::mouseDoubleClickEvent(QMouseEvent *event)
+void RailWindow::mouseDoubleClickEvent(QMouseEvent *)
 {
-    if (m_loading) {
-        if (m_view.hitTest(event->position(), QSizeF(size())) == LoadingView::Hit::Drag) {
-            windowStates() & Qt::WindowMaximized ? showNormal() : showMaximized();
-        }
-        return;
-    }
     // Qt sends the second press of a double click as well; Windows works out
     // double clicks from those itself.
 }
 
-void RailWindow::loadingPress(QMouseEvent *event)
-{
-    if (event->button() != Qt::LeftButton) {
-        return;
-    }
-    const quint32 token = property("token").toUInt();
-    switch (m_view.hitTest(event->position(), QSizeF(size()))) {
-    case LoadingView::Hit::Drag: startSystemMove(); break;
-    case LoadingView::Hit::Minimise: showMinimized(); break;
-    case LoadingView::Hit::Maximise: windowStates() & Qt::WindowMaximized ? showNormal() : showMaximized(); break;
-    case LoadingView::Hit::Close:
-    case LoadingView::Hit::Cancel: m_rail->cancelledHere(token); break;
-    case LoadingView::Hit::Details: m_rail->detailsRequested(token); break;
-    case LoadingView::Hit::Retry: m_rail->retryRequested(token); break;
-    case LoadingView::Hit::EndAndReopen: m_rail->stuckChoice(token, QStringLiteral("end_and_reopen")); break;
-    case LoadingView::Hit::KeepWaiting: m_rail->stuckChoice(token, QStringLiteral("keep_waiting")); break;
-    case LoadingView::Hit::None: break;
-    }
-}
-
 void RailWindow::wheelEvent(QWheelEvent *event)
 {
-    if (!m_id || m_loading) {
+    if (!m_id) {
         return;
     }
     rdpinput::wheel(m_client, event->angleDelta(), toRemote(event->position()), m_wheelX, m_wheelY);
@@ -1327,7 +1032,7 @@ void RailWindow::wheelEvent(QWheelEvent *event)
 
 void RailWindow::keyPressEvent(QKeyEvent *event)
 {
-    if (!m_id || m_loading) {
+    if (!m_id) {
         return;
     }
     rdpinput::key(m_client, event, true, m_keysDown);
@@ -1335,7 +1040,7 @@ void RailWindow::keyPressEvent(QKeyEvent *event)
 
 void RailWindow::keyReleaseEvent(QKeyEvent *event)
 {
-    if (!m_id || m_loading) {
+    if (!m_id) {
         return;
     }
     rdpinput::key(m_client, event, false, m_keysDown);
@@ -1536,7 +1241,6 @@ void RailWindow::frameSettled()
         resizeAroundCentre(wanted);
     }
     m_damage = QRect(QPoint(0, 0), m_hasSurface ? m_surfaceSize : m_frame.size());
-    m_fullRepaint = true;
     requestUpdate();
 }
 
@@ -1557,22 +1261,4 @@ QImage RailWindow::snapshot() const
         });
     }
     return out;
-}
-
-void RailWindow::paintLoading(QPainter &p) const
-{
-    p.setCompositionMode(QPainter::CompositionMode_Source);
-    p.fillRect(QRect(QPoint(0, 0), size()), Qt::transparent);
-    p.setCompositionMode(QPainter::CompositionMode_SourceOver);
-    m_view.paint(p, QSizeF(size()));
-}
-
-QImage RailWindow::loadingSnapshot(qreal dpr) const
-{
-    QImage image((QSizeF(size()) * dpr).toSize(), QImage::Format_ARGB32_Premultiplied);
-    image.setDevicePixelRatio(dpr);
-    image.fill(Qt::transparent);
-    QPainter p(&image);
-    paintLoading(p);
-    return image;
 }

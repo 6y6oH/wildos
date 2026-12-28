@@ -26510,6 +26510,30 @@
             <source>Windows couldn't start because the drive it's kept on wasn't there</source>
             <translation>Windows није могао да се покрене јер није било диска на ком се налази</translation>
         </message>
+        <message>
+            <source>Windows updates</source>
+            <translation>Windows ажурирања</translation>
+        </message>
+        <message>
+            <source>Installing updates now. Your Windows apps still open, a little slower.</source>
+            <translation>Ажурирања се управо инсталирају. Ваше Windows апликације се и даље отварају, мало спорије.</translation>
+        </message>
+        <message>
+            <source>Installed once a week while no Windows app is open and your PC is plugged in</source>
+            <translation>Инсталирају се једном недељно када ниједна Windows апликација није отворена, а рачунар је прикључен на струју</translation>
+        </message>
+        <message>
+            <source>Installed only when you do it in the Windows desktop, under Settings &gt; Windows Update</source>
+            <translation>Инсталирају се само када то урадите на Windows радној површини, у Settings &gt; Windows Update</translation>
+        </message>
+        <message>
+            <source>I'll install them</source>
+            <translation>Инсталираћу их ручно</translation>
+        </message>
+        <message>
+            <source>Every week</source>
+            <translation>Сваке недеље</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

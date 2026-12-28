@@ -13,49 +13,6 @@
         </message>
     </context>
     <context>
-        <name>LoadingView</name>
-        <message>
-            <source>Still opening %1</source>
-            <translation>Binubuksan pa rin ang %1</translation>
-        </message>
-        <message>
-            <source>Opening %1</source>
-            <translation>Binubuksan ang %1</translation>
-        </message>
-        <message>
-            <source>%1 · %2</source>
-            <translation>%1 · %2</translation>
-        </message>
-        <message>
-            <source>%1% done</source>
-            <translation>%1% tapos na</translation>
-        </message>
-        <message>
-            <source>Try again</source>
-            <translation>Subukan ulit</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <translation>Isara</translation>
-        </message>
-        <message>
-            <source>Cancel</source>
-            <translation>Kanselahin</translation>
-        </message>
-        <message>
-            <source>Show details</source>
-            <translation>Ipakita ang mga detalye</translation>
-        </message>
-        <message>
-            <source>End it and open again</source>
-            <translation>Tapusin at buksan ulit</translation>
-        </message>
-        <message>
-            <source>Keep waiting</source>
-            <translation>Maghintay pa</translation>
-        </message>
-    </context>
-    <context>
         <name>Rail</name>
         <message>
             <source>%1 closed before it opened</source>
@@ -84,10 +41,6 @@
         <message>
             <source>Show it</source>
             <translation>Ipakita</translation>
-        </message>
-        <message>
-            <source>about %1 s left</source>
-            <translation>mga %1 s na lang</translation>
         </message>
         <message>
             <source>%1 hasn't shown its window</source>
@@ -130,60 +83,8 @@
             <translation>Sinisimulan ang Windows</translation>
         </message>
         <message>
-            <source>Getting Windows ready</source>
-            <translation>Inihahanda ang Windows</translation>
-        </message>
-        <message>
             <source>Reconnecting to Windows</source>
             <translation>Muling kumokonekta sa Windows</translation>
-        </message>
-        <message>
-            <source>Signing in to Windows</source>
-            <translation>Nagsa-sign in sa Windows</translation>
-        </message>
-        <message>
-            <source>Starting %1 in Windows</source>
-            <translation>Sinisimulan ang %1 sa Windows</translation>
-        </message>
-        <message>
-            <source>Almost ready</source>
-            <translation>Halos handa na</translation>
-        </message>
-        <message>
-            <source>Starting Windows mode</source>
-            <translation>Sinisimulan ang Windows mode</translation>
-        </message>
-        <message>
-            <source>Windows is taking longer than usual to start.</source>
-            <translation>Medyo matagal kaysa karaniwan ang pagsisimula ng Windows.</translation>
-        </message>
-        <message>
-            <source>Windows has started and is taking longer than usual to get ready.</source>
-            <translation>Nagsimula na ang Windows at medyo matagal kaysa karaniwan bago ito maging handa.</translation>
-        </message>
-        <message>
-            <source>Signing in to Windows is taking longer than usual.</source>
-            <translation>Medyo matagal kaysa karaniwan ang pag-sign in sa Windows.</translation>
-        </message>
-        <message>
-            <source>Windows is running, and %1 is taking longer than usual to start.</source>
-            <translation>Tumatakbo ang Windows, at medyo matagal kaysa karaniwan ang pagsisimula ng %1.</translation>
-        </message>
-        <message>
-            <source>%1 has started and is taking longer than usual to show its window.</source>
-            <translation>Nagsimula na ang %1 at medyo matagal kaysa karaniwan bago nito ipakita ang window.</translation>
-        </message>
-        <message>
-            <source>%1 is taking longer than usual to open.</source>
-            <translation>Medyo matagal kaysa karaniwan ang pagbukas ng %1.</translation>
-        </message>
-        <message>
-            <source>This usually takes about %1 s on this PC.</source>
-            <translation>Karaniwang mga %1 s ito sa PC na ito.</translation>
-        </message>
-        <message>
-            <source>%1 will open as soon as it's ready.</source>
-            <translation>Bubukas ang %1 kapag handa na ito.</translation>
         </message>
         <message>
             <source>If it starts, it will still open here. You can also try again.</source>
@@ -216,6 +117,66 @@
         <message>
             <source>%1 is already running in Windows</source>
             <translation>Tumatakbo na ang %1 sa Windows</translation>
+        </message>
+        <message>
+            <source>Signing in</source>
+            <translation>Nagsa-sign in</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>Binubuksan ang %1</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Kanselahin</translation>
+        </message>
+        <message>
+            <source>End it and open again</source>
+            <translation>Tapusin at buksan ulit</translation>
+        </message>
+        <message>
+            <source>Keep waiting</source>
+            <translation>Maghintay pa</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Subukan ulit</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Isara</translation>
+        </message>
+        <message>
+            <source>Wait on the taskbar</source>
+            <translation>Maghintay sa taskbar</translation>
+        </message>
+        <message>
+            <source>Windows is finishing its updates</source>
+            <translation>Tinatapos ng Windows ang mga update nito</translation>
+        </message>
+        <message>
+            <source>%1 will open when they are done</source>
+            <translation>Magbubukas ang %1 kapag tapos na ang mga ito</translation>
+        </message>
+        <message>
+            <source>%1 is taking longer than usual</source>
+            <translation>Mas matagal kaysa karaniwan ang %1</translation>
+        </message>
+        <message>
+            <source>Windows is installing updates</source>
+            <translation>Nag-i-install ng mga update ang Windows</translation>
+        </message>
+        <message>
+            <source>Windows is updating %1</source>
+            <translation>Ina-update ng Windows ang %1</translation>
+        </message>
+        <message>
+            <source>Windows is still installing updates.</source>
+            <translation>Nag-i-install pa rin ng mga update ang Windows.</translation>
+        </message>
+        <message>
+            <source>Windows is still updating %1.</source>
+            <translation>Ina-update pa rin ng Windows ang %1.</translation>
         </message>
     </context>
     <context>

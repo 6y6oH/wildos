@@ -13,49 +13,6 @@
         </message>
     </context>
     <context>
-        <name>LoadingView</name>
-        <message>
-            <source>Still opening %1</source>
-            <translation>%1 se stále otevírá</translation>
-        </message>
-        <message>
-            <source>Opening %1</source>
-            <translation>Otevírá se %1</translation>
-        </message>
-        <message>
-            <source>%1 · %2</source>
-            <translation>%1 · %2</translation>
-        </message>
-        <message>
-            <source>%1% done</source>
-            <translation>Hotovo %1%</translation>
-        </message>
-        <message>
-            <source>Try again</source>
-            <translation>Zkusit znovu</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <translation>Zavřít</translation>
-        </message>
-        <message>
-            <source>Cancel</source>
-            <translation>Zrušit</translation>
-        </message>
-        <message>
-            <source>Show details</source>
-            <translation>Zobrazit podrobnosti</translation>
-        </message>
-        <message>
-            <source>End it and open again</source>
-            <translation>Ukončit a otevřít znovu</translation>
-        </message>
-        <message>
-            <source>Keep waiting</source>
-            <translation>Čekat dál</translation>
-        </message>
-    </context>
-    <context>
         <name>Rail</name>
         <message>
             <source>%1 closed before it opened</source>
@@ -84,10 +41,6 @@
         <message>
             <source>Show it</source>
             <translation>Zobrazit</translation>
-        </message>
-        <message>
-            <source>about %1 s left</source>
-            <translation>zbývá asi %1 s</translation>
         </message>
         <message>
             <source>%1 hasn't shown its window</source>
@@ -130,60 +83,8 @@
             <translation>Spouštění Windows</translation>
         </message>
         <message>
-            <source>Getting Windows ready</source>
-            <translation>Příprava Windows</translation>
-        </message>
-        <message>
             <source>Reconnecting to Windows</source>
             <translation>Opětovné připojování k Windows</translation>
-        </message>
-        <message>
-            <source>Signing in to Windows</source>
-            <translation>Přihlašování do Windows</translation>
-        </message>
-        <message>
-            <source>Starting %1 in Windows</source>
-            <translation>Spouštění aplikace %1 ve Windows</translation>
-        </message>
-        <message>
-            <source>Almost ready</source>
-            <translation>Skoro hotovo</translation>
-        </message>
-        <message>
-            <source>Starting Windows mode</source>
-            <translation>Spouštění režimu Windows</translation>
-        </message>
-        <message>
-            <source>Windows is taking longer than usual to start.</source>
-            <translation>Spouštění Windows trvá déle než obvykle.</translation>
-        </message>
-        <message>
-            <source>Windows has started and is taking longer than usual to get ready.</source>
-            <translation>Windows se spustily a příprava trvá déle než obvykle.</translation>
-        </message>
-        <message>
-            <source>Signing in to Windows is taking longer than usual.</source>
-            <translation>Přihlašování do Windows trvá déle než obvykle.</translation>
-        </message>
-        <message>
-            <source>Windows is running, and %1 is taking longer than usual to start.</source>
-            <translation>Windows běží a spouštění aplikace %1 trvá déle než obvykle.</translation>
-        </message>
-        <message>
-            <source>%1 has started and is taking longer than usual to show its window.</source>
-            <translation>%1 se spustila a zobrazení jejího okna trvá déle než obvykle.</translation>
-        </message>
-        <message>
-            <source>%1 is taking longer than usual to open.</source>
-            <translation>Otevírání aplikace %1 trvá déle než obvykle.</translation>
-        </message>
-        <message>
-            <source>This usually takes about %1 s on this PC.</source>
-            <translation>Na tomto počítači to obvykle trvá asi %1 s.</translation>
-        </message>
-        <message>
-            <source>%1 will open as soon as it's ready.</source>
-            <translation>%1 se otevře, jakmile bude připravená.</translation>
         </message>
         <message>
             <source>If it starts, it will still open here. You can also try again.</source>
@@ -216,6 +117,66 @@
         <message>
             <source>%1 is already running in Windows</source>
             <translation>%1 už ve Windows běží</translation>
+        </message>
+        <message>
+            <source>Signing in</source>
+            <translation>Přihlašování</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>Otevírá se %1</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Zrušit</translation>
+        </message>
+        <message>
+            <source>End it and open again</source>
+            <translation>Ukončit a otevřít znovu</translation>
+        </message>
+        <message>
+            <source>Keep waiting</source>
+            <translation>Čekat dál</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Zkusit znovu</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Zavřít</translation>
+        </message>
+        <message>
+            <source>Wait on the taskbar</source>
+            <translation>Počkat na hlavním panelu</translation>
+        </message>
+        <message>
+            <source>Windows is finishing its updates</source>
+            <translation>Windows dokončuje aktualizace</translation>
+        </message>
+        <message>
+            <source>%1 will open when they are done</source>
+            <translation>%1 se otevře, až budou hotové</translation>
+        </message>
+        <message>
+            <source>%1 is taking longer than usual</source>
+            <translation>%1 trvá déle než obvykle</translation>
+        </message>
+        <message>
+            <source>Windows is installing updates</source>
+            <translation>Windows instaluje aktualizace</translation>
+        </message>
+        <message>
+            <source>Windows is updating %1</source>
+            <translation>Windows aktualizuje %1</translation>
+        </message>
+        <message>
+            <source>Windows is still installing updates.</source>
+            <translation>Windows stále instaluje aktualizace.</translation>
+        </message>
+        <message>
+            <source>Windows is still updating %1.</source>
+            <translation>Windows stále aktualizuje %1.</translation>
         </message>
     </context>
     <context>

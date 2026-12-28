@@ -13,7 +13,7 @@ class Rail;
 class Client;
 
 // org.wildos.RemoteApp on the session bus, for the Windows mode agent:
-// it shows a loading window the moment an app is asked for, tells the
+// it shows an app on its way the moment it is asked for, tells the
 // windows which app they belong to, and hears what happened to both.
 class Service : public QObject
 {
@@ -27,9 +27,9 @@ public:
     void setConnected(bool connected) { m_connected = connected; }
 
 public Q_SLOTS:
-    // Shows the loading window for an app; returns a token for it. With a
-    // delay it only shows if the app has not opened by then (board 9.12:
-    // no loader for an app that opens in under half a second).
+    // Shows an app on its way (KWin's opening screen); returns a token for
+    // the window it waits for. delayMs is an older agent's and does nothing:
+    // an app that opens quickly shows no words anyway.
     // `program` is the app's program as Windows names it (a path or file
     // name), which tells its windows from every other.
     uint Prepare(const QString &appId, const QString &title, const QString &icon, const QString &program, uint delayMs);
@@ -43,10 +43,10 @@ public Q_SLOTS:
     bool CancelLaunch(const QString &launchId);
     // "running", "paused" or "stopping".
     void SetWindowsState(const QString &state);
-    // Stage "almost" once the app's process is up; a reason in plain words
-    // for board 9.13, with percent -1 when there is nothing to measure.
+    // Stage "almost" once the app's process is up. The reason, percent and
+    // progress are an older agent's and are not shown.
     bool Update(uint token, const QString &stage, const QString &reason, int percent, const QString &progress);
-    // Closes a loading window that is still waiting; false if it is not.
+    // Gives up on an app that is still on its way; false if it is not.
     bool Cancel(uint token);
     // The app a Windows window belongs to (its taskbar group).
     void SetWindowApp(qulonglong windowId, const QString &appId);
@@ -83,29 +83,21 @@ public Q_SLOTS:
     // The key is a string: a whole number from the script's JSON goes out
     // as an int, which a double argument would not take.
     void Placed(const QString &key, double x, double y);
-    // For the arranged desktops plugin in KWin: whether the window KWin has
-    // just mapped for this app at this size is a loading window. Its key,
-    // or 0 when it is not; LoadingWindowDone says when it is the app's.
-    qulonglong LoadingWindow(const QString &appId, int width, int height);
 
 Q_SIGNALS:
     void WindowAdded(qulonglong windowId, const QString &title);
     void WindowRemoved(qulonglong windowId);
-    void LoadingShown(uint token, uint milliseconds);
     void LoadingFinished(uint token, const QString &reason, qulonglong windowId);
-    // "Show details" on a loading window that is taking longer.
-    void DetailsRequested(uint token);
-    // Try again on a loading window whose app ended before it opened.
+    // Try again, for an app that ended before it opened.
     void RetryRequested(uint token);
     // A window closed here that Windows did not close, with nothing unsaved
     // in it: the agent ends its program (`pid`, image `program`).
     void CloseStalled(qulonglong windowId, uint pid, const QString &program);
     // How a launch ended; see Rail::launchResult.
     void LaunchResult(const QString &launchId, const QString &result, const QString &reason, qulonglong windowId, double seconds);
-    // "retry" or "details" on a launch's loading window, or the answer to
+    // "retry" for a launch that failed, or the answer to
     // LaunchStuck's question: "end_and_reopen" or "keep_waiting".
     void LaunchAction(const QString &launchId, const QString &action);
-    void LoadingWindowDone(qulonglong key);
     // A tray icon was clicked while Windows is paused: the agent wakes it.
     void WakeWanted();
     void Connected();

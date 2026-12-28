@@ -26474,6 +26474,30 @@
             <source>Windows couldn't start because the drive it's kept on wasn't there</source>
             <translation>Windows không thể khởi động vì không tìm thấy ổ đĩa chứa nó</translation>
         </message>
+        <message>
+            <source>Windows updates</source>
+            <translation>Bản cập nhật Windows</translation>
+        </message>
+        <message>
+            <source>Installing updates now. Your Windows apps still open, a little slower.</source>
+            <translation>Đang cài đặt bản cập nhật. Các ứng dụng Windows của bạn vẫn mở được, chỉ chậm hơn một chút.</translation>
+        </message>
+        <message>
+            <source>Installed once a week while no Windows app is open and your PC is plugged in</source>
+            <translation>Được cài đặt mỗi tuần một lần khi không có ứng dụng Windows nào đang mở và PC đang cắm điện</translation>
+        </message>
+        <message>
+            <source>Installed only when you do it in the Windows desktop, under Settings &gt; Windows Update</source>
+            <translation>Chỉ được cài đặt khi bạn tự làm trong màn hình Windows, tại Settings &gt; Windows Update</translation>
+        </message>
+        <message>
+            <source>I'll install them</source>
+            <translation>Tôi sẽ tự cài đặt</translation>
+        </message>
+        <message>
+            <source>Every week</source>
+            <translation>Hằng tuần</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

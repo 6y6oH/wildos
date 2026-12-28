@@ -26474,6 +26474,30 @@
             <source>Windows couldn't start because the drive it's kept on wasn't there</source>
             <translation>A Windows nem tudott elindulni, mert hiányzott a meghajtó, amelyen található</translation>
         </message>
+        <message>
+            <source>Windows updates</source>
+            <translation>Windows-frissítések</translation>
+        </message>
+        <message>
+            <source>Installing updates now. Your Windows apps still open, a little slower.</source>
+            <translation>Frissítések telepítése folyamatban. A Windows-alkalmazások továbbra is megnyílnak, kicsit lassabban.</translation>
+        </message>
+        <message>
+            <source>Installed once a week while no Windows app is open and your PC is plugged in</source>
+            <translation>Hetente egyszer települnek, amikor egyetlen Windows-alkalmazás sincs nyitva, és a számítógép áramra van kötve</translation>
+        </message>
+        <message>
+            <source>Installed only when you do it in the Windows desktop, under Settings &gt; Windows Update</source>
+            <translation>Csak akkor települnek, ha Ön elvégzi a Windows asztalán, a Settings &gt; Windows Update részen</translation>
+        </message>
+        <message>
+            <source>I'll install them</source>
+            <translation>Majd én telepítem</translation>
+        </message>
+        <message>
+            <source>Every week</source>
+            <translation>Minden héten</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

@@ -26564,6 +26564,30 @@
             <source>Windows couldn't start because the drive it's kept on wasn't there</source>
             <translation>تعذّر بدء Windows لأن محرك الأقراص المحفوظ عليه لم يكن موجودًا</translation>
         </message>
+        <message>
+            <source>Windows updates</source>
+            <translation>تحديثات Windows</translation>
+        </message>
+        <message>
+            <source>Installing updates now. Your Windows apps still open, a little slower.</source>
+            <translation>يجري تثبيت التحديثات الآن. ستظل تطبيقات Windows تُفتح، ولكن ببطء قليلًا.</translation>
+        </message>
+        <message>
+            <source>Installed once a week while no Windows app is open and your PC is plugged in</source>
+            <translation>تُثبَّت مرة في الأسبوع عندما لا يكون أي تطبيق Windows مفتوحًا ويكون الكمبيوتر موصولًا بالكهرباء</translation>
+        </message>
+        <message>
+            <source>Installed only when you do it in the Windows desktop, under Settings &gt; Windows Update</source>
+            <translation>تُثبَّت فقط عندما تفعل ذلك في سطح مكتب Windows، ضمن Settings &gt; Windows Update</translation>
+        </message>
+        <message>
+            <source>I'll install them</source>
+            <translation>سأثبّتها بنفسي</translation>
+        </message>
+        <message>
+            <source>Every week</source>
+            <translation>كل أسبوع</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

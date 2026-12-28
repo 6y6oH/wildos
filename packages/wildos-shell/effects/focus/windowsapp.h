@@ -23,8 +23,7 @@ inline bool isWindowsApp(const Window *window)
 }
 
 // wildos-rdp marks a window solid (its opaque region) only while it shows a
-// Windows app's own rectangular picture: never while it is a loading window,
-// a layered window such as a splash screen with its own shape and see-through
+// Windows app's own rectangular picture: never while it is a layered window such as a splash screen with its own shape and see-through
 // pixels, or a menu.
 inline bool isSolid(const Window *window)
 {

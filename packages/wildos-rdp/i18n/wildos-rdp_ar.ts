@@ -13,49 +13,6 @@
         </message>
     </context>
     <context>
-        <name>LoadingView</name>
-        <message>
-            <source>Still opening %1</source>
-            <translation>لا يزال %1 قيد الفتح</translation>
-        </message>
-        <message>
-            <source>Opening %1</source>
-            <translation>جارٍ فتح %1</translation>
-        </message>
-        <message>
-            <source>%1 · %2</source>
-            <translation>%1 · %2</translation>
-        </message>
-        <message>
-            <source>%1% done</source>
-            <translation>اكتمل %1%</translation>
-        </message>
-        <message>
-            <source>Try again</source>
-            <translation>حاول مرة أخرى</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <translation>إغلاق</translation>
-        </message>
-        <message>
-            <source>Cancel</source>
-            <translation>إلغاء الأمر</translation>
-        </message>
-        <message>
-            <source>Show details</source>
-            <translation>إظهار التفاصيل</translation>
-        </message>
-        <message>
-            <source>End it and open again</source>
-            <translation>إنهاؤه وفتحه مرة أخرى</translation>
-        </message>
-        <message>
-            <source>Keep waiting</source>
-            <translation>متابعة الانتظار</translation>
-        </message>
-    </context>
-    <context>
         <name>Rail</name>
         <message>
             <source>%1 closed before it opened</source>
@@ -84,10 +41,6 @@
         <message>
             <source>Show it</source>
             <translation>إظهاره</translation>
-        </message>
-        <message>
-            <source>about %1 s left</source>
-            <translation>بقي %1 ث تقريبًا</translation>
         </message>
         <message>
             <source>%1 hasn't shown its window</source>
@@ -130,60 +83,8 @@
             <translation>جارٍ بدء تشغيل Windows</translation>
         </message>
         <message>
-            <source>Getting Windows ready</source>
-            <translation>جارٍ تجهيز Windows</translation>
-        </message>
-        <message>
             <source>Reconnecting to Windows</source>
             <translation>جارٍ إعادة الاتصال بـ Windows</translation>
-        </message>
-        <message>
-            <source>Signing in to Windows</source>
-            <translation>جارٍ تسجيل الدخول إلى Windows</translation>
-        </message>
-        <message>
-            <source>Starting %1 in Windows</source>
-            <translation>جارٍ بدء %1 في Windows</translation>
-        </message>
-        <message>
-            <source>Almost ready</source>
-            <translation>على وشك الانتهاء</translation>
-        </message>
-        <message>
-            <source>Starting Windows mode</source>
-            <translation>جارٍ بدء وضع Windows</translation>
-        </message>
-        <message>
-            <source>Windows is taking longer than usual to start.</source>
-            <translation>يستغرق بدء تشغيل Windows وقتًا أطول من المعتاد.</translation>
-        </message>
-        <message>
-            <source>Windows has started and is taking longer than usual to get ready.</source>
-            <translation>بدأ تشغيل Windows ويستغرق وقتًا أطول من المعتاد ليصبح جاهزًا.</translation>
-        </message>
-        <message>
-            <source>Signing in to Windows is taking longer than usual.</source>
-            <translation>يستغرق تسجيل الدخول إلى Windows وقتًا أطول من المعتاد.</translation>
-        </message>
-        <message>
-            <source>Windows is running, and %1 is taking longer than usual to start.</source>
-            <translation>يعمل Windows، ويستغرق بدء %1 وقتًا أطول من المعتاد.</translation>
-        </message>
-        <message>
-            <source>%1 has started and is taking longer than usual to show its window.</source>
-            <translation>بدأ %1 ويستغرق وقتًا أطول من المعتاد لعرض نافذته.</translation>
-        </message>
-        <message>
-            <source>%1 is taking longer than usual to open.</source>
-            <translation>يستغرق فتح %1 وقتًا أطول من المعتاد.</translation>
-        </message>
-        <message>
-            <source>This usually takes about %1 s on this PC.</source>
-            <translation>يستغرق هذا عادةً حوالي %1 ث على هذا الكمبيوتر.</translation>
-        </message>
-        <message>
-            <source>%1 will open as soon as it's ready.</source>
-            <translation>سيُفتح %1 بمجرد أن يصبح جاهزًا.</translation>
         </message>
         <message>
             <source>If it starts, it will still open here. You can also try again.</source>
@@ -216,6 +117,66 @@
         <message>
             <source>%1 is already running in Windows</source>
             <translation>%1 يعمل بالفعل في Windows</translation>
+        </message>
+        <message>
+            <source>Signing in</source>
+            <translation>جارٍ تسجيل الدخول</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>جارٍ فتح %1</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>إلغاء الأمر</translation>
+        </message>
+        <message>
+            <source>End it and open again</source>
+            <translation>إنهاؤه وفتحه مرة أخرى</translation>
+        </message>
+        <message>
+            <source>Keep waiting</source>
+            <translation>متابعة الانتظار</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>حاول مرة أخرى</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>إغلاق</translation>
+        </message>
+        <message>
+            <source>Wait on the taskbar</source>
+            <translation>الانتظار على شريط المهام</translation>
+        </message>
+        <message>
+            <source>Windows is finishing its updates</source>
+            <translation>يُنهي Windows تحديثاته</translation>
+        </message>
+        <message>
+            <source>%1 will open when they are done</source>
+            <translation>سيُفتح %1 عند اكتمالها</translation>
+        </message>
+        <message>
+            <source>%1 is taking longer than usual</source>
+            <translation>يستغرق %1 وقتًا أطول من المعتاد</translation>
+        </message>
+        <message>
+            <source>Windows is installing updates</source>
+            <translation>يثبّت Windows التحديثات</translation>
+        </message>
+        <message>
+            <source>Windows is updating %1</source>
+            <translation>يحدّث Windows %1</translation>
+        </message>
+        <message>
+            <source>Windows is still installing updates.</source>
+            <translation>لا يزال Windows يثبّت التحديثات.</translation>
+        </message>
+        <message>
+            <source>Windows is still updating %1.</source>
+            <translation>لا يزال Windows يحدّث %1.</translation>
         </message>
     </context>
     <context>

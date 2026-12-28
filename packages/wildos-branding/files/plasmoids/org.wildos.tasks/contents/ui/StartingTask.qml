@@ -30,9 +30,36 @@ Item {
 
     readonly property bool reducedMotion: Kirigami.Units.longDuration <= 1
 
+    readonly property string desktopKey: modelData.desktopId
+    // The Windows app on its way that this button stands for.
+    readonly property var opening: tasksRoot.openingByKey[desktopKey] ?? null
+    readonly property bool parked: opening !== null && opening.parked
+
+    onParkedChanged: if (parked) arrived.restart()
+    Component.onCompleted: {
+        if (parked) {
+            arrived.restart();
+        }
+        tasksRoot.reportOpenings();
+    }
+
+    // The label shows by itself once the icon has landed.
+    Timer {
+        id: arrived
+        interval: 430
+        onTriggered: if (starting.parked) nameTip.present(2200)
+    }
+
+    TapHandler {
+        acceptedButtons: Qt.LeftButton
+        gesturePolicy: TapHandler.ReleaseWithinBounds
+        onTapped: starting.tasksRoot.raiseOpening(starting.desktopKey)
+    }
+
     Accessible.role: Accessible.Button
+    Accessible.onPressAction: tasksRoot.raiseOpening(desktopKey)
     Accessible.name: modelData.name || modelData.desktopId
-    Accessible.description: qsTr("Starting")
+    Accessible.description: opening !== null ? opening.line : qsTr("Starting")
 
     HoverHandler {
         id: hover
@@ -75,7 +102,8 @@ Item {
     }
 
     TaskbarTip {
-        text: starting.modelData.name || ""
+        id: nameTip
+        text: starting.parked ? starting.opening.line : starting.modelData.name || ""
     }
 
     Loader {

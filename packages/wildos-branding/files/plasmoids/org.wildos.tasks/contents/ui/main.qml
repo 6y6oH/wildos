@@ -265,7 +265,73 @@ PlasmoidItem {
     readonly property var daemonStarting: {
         const ids = {};
         daemonLaunches.forEach(launch => ids[launch.desktopId] = true);
+        openings.forEach(opening => ids[opening.desktopId] = true);
         return ids;
+    }
+
+    // The Windows apps on their way, which KWin shows in the middle of the
+    // screen or, once sent there, waits with on the taskbar.
+    readonly property QtObject openingWatcher: {
+        const component = Qt.createComponent("org.wildos.shell", "OpeningWatcher");
+        if (component.status !== Component.Ready) {
+            return null;
+        }
+        const watcher = component.createObject(tasks);
+        component.destroy();
+        return watcher;
+    }
+    readonly property var openings: openingWatcher ? openingWatcher.openings : []
+    // By desktop id; of two starts of one app, the one that waits here.
+    readonly property var openingByKey: {
+        const byKey = {};
+        openings.forEach(opening => {
+            if (byKey[opening.desktopId] === undefined || opening.parked) {
+                byKey[opening.desktopId] = opening;
+            }
+        });
+        return byKey;
+    }
+    onOpeningsChanged: reportOpenings()
+
+    function raiseOpening(key: string): void {
+        const opening = openingByKey[key];
+        if (opening && opening.parked) {
+            openingWatcher.raise(opening.launch);
+        }
+    }
+
+    // Tells KWin where each one's button is, once the row has settled. A
+    // button that stands for the app's open windows is not where it waits.
+    function reportOpenings(): void {
+        if (openings.length > 0) {
+            openingPlaces.restart();
+        }
+    }
+
+    Timer {
+        id: openingPlaces
+        interval: 60
+        onTriggered: {
+            const buttons = {};
+            for (let i = 0; i < taskRepeater.count; ++i) {
+                const task = taskRepeater.itemAt(i) as Task;
+                if (task && task.visible && !task.isWindow) {
+                    buttons[task.desktopKey] = task;
+                }
+            }
+            for (let i = 0; i < orphanRepeater.count; ++i) {
+                const task = orphanRepeater.itemAt(i) as StartingTask;
+                if (task) {
+                    buttons[task.desktopKey] = task;
+                }
+            }
+            tasks.openings.forEach(opening => {
+                const button = buttons[opening.desktopId];
+                if (button) {
+                    tasks.openingWatcher.button(opening.launch, tasks.backend.globalRect(button));
+                }
+            });
+        }
     }
 
     // Launches no button stands for any more; they get a starting button of
@@ -275,11 +341,28 @@ PlasmoidItem {
         for (let i = 0; i < taskRepeater.count; ++i) {
             const task = taskRepeater.itemAt(i) as Task;
             if (task) {
-                shown[task.desktopKey] = true;
+                shown[task.desktopKey] = task.isWindow ? "window" : "button";
             }
         }
-        return daemonLaunches.filter(launch => !shown[launch.desktopId]);
+        const found = daemonLaunches.filter(launch => !shown[launch.desktopId]);
+        openings.forEach(opening => {
+            // One that waits here while the app has another window open gets
+            // a button of its own to wait on.
+            const button = shown[opening.desktopId];
+            if ((!button || (button === "window" && opening.parked)) && !found.some(launch => launch.desktopId === opening.desktopId)) {
+                found.push({ desktopId: opening.desktopId, name: opening.name, icon: opening.icon });
+            }
+        });
+        // The same list again would make every button anew, in the middle
+        // of its animation.
+        const same = found.length === orphanCache.list.length
+            && found.every((launch, i) => launch.desktopId === orphanCache.list[i].desktopId);
+        if (!same) {
+            orphanCache.list = found;
+        }
+        return orphanCache.list;
     }
+    readonly property var orphanCache: ({ list: [] })
 
     // When each launch still on its way began, by lower-case desktop id,
     // for the Starting card's wait and for learning how long each app
@@ -829,6 +912,7 @@ PlasmoidItem {
         }
 
         Repeater {
+            id: orphanRepeater
             model: tasks.orphanLaunches
 
             delegate: StartingTask {

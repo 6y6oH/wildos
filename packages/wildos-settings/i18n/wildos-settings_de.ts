@@ -26492,6 +26492,30 @@
             <source>Windows couldn't start because the drive it's kept on wasn't there</source>
             <translation>Windows konnte nicht gestartet werden, weil das Laufwerk, auf dem es liegt, nicht vorhanden war</translation>
         </message>
+        <message>
+            <source>Windows updates</source>
+            <translation>Windows-Updates</translation>
+        </message>
+        <message>
+            <source>Installing updates now. Your Windows apps still open, a little slower.</source>
+            <translation>Updates werden gerade installiert. Ihre Windows-Apps lassen sich weiterhin öffnen, nur etwas langsamer.</translation>
+        </message>
+        <message>
+            <source>Installed once a week while no Windows app is open and your PC is plugged in</source>
+            <translation>Werden einmal pro Woche installiert, wenn keine Windows-App geöffnet und Ihr PC am Stromnetz ist</translation>
+        </message>
+        <message>
+            <source>Installed only when you do it in the Windows desktop, under Settings &gt; Windows Update</source>
+            <translation>Werden nur installiert, wenn Sie es auf dem Windows-Desktop unter Settings &gt; Windows Update tun</translation>
+        </message>
+        <message>
+            <source>I'll install them</source>
+            <translation>Ich installiere sie selbst</translation>
+        </message>
+        <message>
+            <source>Every week</source>
+            <translation>Jede Woche</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

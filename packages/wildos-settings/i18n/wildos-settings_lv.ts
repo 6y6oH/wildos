@@ -26510,6 +26510,30 @@
             <source>Windows couldn't start because the drive it's kept on wasn't there</source>
             <translation>Windows nevarēja startēt, jo nebija diska, kurā tā tiek glabāta</translation>
         </message>
+        <message>
+            <source>Windows updates</source>
+            <translation>Windows atjauninājumi</translation>
+        </message>
+        <message>
+            <source>Installing updates now. Your Windows apps still open, a little slower.</source>
+            <translation>Pašlaik tiek instalēti atjauninājumi. Jūsu Windows lietotnes joprojām atveras, nedaudz lēnāk.</translation>
+        </message>
+        <message>
+            <source>Installed once a week while no Windows app is open and your PC is plugged in</source>
+            <translation>Tiek instalēti reizi nedēļā, kad nav atvērta neviena Windows lietotne un dators ir pievienots strāvai</translation>
+        </message>
+        <message>
+            <source>Installed only when you do it in the Windows desktop, under Settings &gt; Windows Update</source>
+            <translation>Tiek instalēti tikai tad, kad to izdarāt Windows darbvirsmā, sadaļā Settings &gt; Windows Update</translation>
+        </message>
+        <message>
+            <source>I'll install them</source>
+            <translation>Instalēšu manuāli</translation>
+        </message>
+        <message>
+            <source>Every week</source>
+            <translation>Katru nedēļu</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

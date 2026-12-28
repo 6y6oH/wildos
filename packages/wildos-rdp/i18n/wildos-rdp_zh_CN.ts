@@ -13,49 +13,6 @@
         </message>
     </context>
     <context>
-        <name>LoadingView</name>
-        <message>
-            <source>Still opening %1</source>
-            <translation>仍在打开 %1</translation>
-        </message>
-        <message>
-            <source>Opening %1</source>
-            <translation>正在打开 %1</translation>
-        </message>
-        <message>
-            <source>%1 · %2</source>
-            <translation>%1 · %2</translation>
-        </message>
-        <message>
-            <source>%1% done</source>
-            <translation>已完成 %1%</translation>
-        </message>
-        <message>
-            <source>Try again</source>
-            <translation>重试</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <translation>关闭</translation>
-        </message>
-        <message>
-            <source>Cancel</source>
-            <translation>取消</translation>
-        </message>
-        <message>
-            <source>Show details</source>
-            <translation>显示详细信息</translation>
-        </message>
-        <message>
-            <source>End it and open again</source>
-            <translation>结束并重新打开</translation>
-        </message>
-        <message>
-            <source>Keep waiting</source>
-            <translation>继续等待</translation>
-        </message>
-    </context>
-    <context>
         <name>Rail</name>
         <message>
             <source>%1 closed before it opened</source>
@@ -84,10 +41,6 @@
         <message>
             <source>Show it</source>
             <translation>显示</translation>
-        </message>
-        <message>
-            <source>about %1 s left</source>
-            <translation>剩余约 %1 秒</translation>
         </message>
         <message>
             <source>%1 hasn't shown its window</source>
@@ -130,60 +83,8 @@
             <translation>正在启动 Windows</translation>
         </message>
         <message>
-            <source>Getting Windows ready</source>
-            <translation>正在准备 Windows</translation>
-        </message>
-        <message>
             <source>Reconnecting to Windows</source>
             <translation>正在重新连接 Windows</translation>
-        </message>
-        <message>
-            <source>Signing in to Windows</source>
-            <translation>正在登录 Windows</translation>
-        </message>
-        <message>
-            <source>Starting %1 in Windows</source>
-            <translation>正在 Windows 中启动 %1</translation>
-        </message>
-        <message>
-            <source>Almost ready</source>
-            <translation>即将就绪</translation>
-        </message>
-        <message>
-            <source>Starting Windows mode</source>
-            <translation>正在启动 Windows 模式</translation>
-        </message>
-        <message>
-            <source>Windows is taking longer than usual to start.</source>
-            <translation>Windows 启动所需时间比平常长。</translation>
-        </message>
-        <message>
-            <source>Windows has started and is taking longer than usual to get ready.</source>
-            <translation>Windows 已启动，准备就绪所需时间比平常长。</translation>
-        </message>
-        <message>
-            <source>Signing in to Windows is taking longer than usual.</source>
-            <translation>登录 Windows 所需时间比平常长。</translation>
-        </message>
-        <message>
-            <source>Windows is running, and %1 is taking longer than usual to start.</source>
-            <translation>Windows 正在运行，%1 启动所需时间比平常长。</translation>
-        </message>
-        <message>
-            <source>%1 has started and is taking longer than usual to show its window.</source>
-            <translation>%1 已启动，显示窗口所需时间比平常长。</translation>
-        </message>
-        <message>
-            <source>%1 is taking longer than usual to open.</source>
-            <translation>%1 打开所需时间比平常长。</translation>
-        </message>
-        <message>
-            <source>This usually takes about %1 s on this PC.</source>
-            <translation>在这台电脑上通常需要约 %1 秒。</translation>
-        </message>
-        <message>
-            <source>%1 will open as soon as it's ready.</source>
-            <translation>%1 准备就绪后会立即打开。</translation>
         </message>
         <message>
             <source>If it starts, it will still open here. You can also try again.</source>
@@ -216,6 +117,66 @@
         <message>
             <source>%1 is already running in Windows</source>
             <translation>%1 已在 Windows 中运行</translation>
+        </message>
+        <message>
+            <source>Signing in</source>
+            <translation>正在登录</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>正在打开 %1</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>取消</translation>
+        </message>
+        <message>
+            <source>End it and open again</source>
+            <translation>结束并重新打开</translation>
+        </message>
+        <message>
+            <source>Keep waiting</source>
+            <translation>继续等待</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>重试</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>关闭</translation>
+        </message>
+        <message>
+            <source>Wait on the taskbar</source>
+            <translation>在任务栏上等待</translation>
+        </message>
+        <message>
+            <source>Windows is finishing its updates</source>
+            <translation>Windows 正在完成更新</translation>
+        </message>
+        <message>
+            <source>%1 will open when they are done</source>
+            <translation>更新完成后将打开 %1</translation>
+        </message>
+        <message>
+            <source>%1 is taking longer than usual</source>
+            <translation>%1 花费的时间比平时长</translation>
+        </message>
+        <message>
+            <source>Windows is installing updates</source>
+            <translation>Windows 正在安装更新</translation>
+        </message>
+        <message>
+            <source>Windows is updating %1</source>
+            <translation>Windows 正在更新 %1</translation>
+        </message>
+        <message>
+            <source>Windows is still installing updates.</source>
+            <translation>Windows 仍在安装更新。</translation>
+        </message>
+        <message>
+            <source>Windows is still updating %1.</source>
+            <translation>Windows 仍在更新 %1。</translation>
         </message>
     </context>
     <context>

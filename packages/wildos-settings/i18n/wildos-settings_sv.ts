@@ -26492,6 +26492,30 @@
             <source>Windows couldn't start because the drive it's kept on wasn't there</source>
             <translation>Windows kunde inte starta eftersom enheten det finns på saknades</translation>
         </message>
+        <message>
+            <source>Windows updates</source>
+            <translation>Windows-uppdateringar</translation>
+        </message>
+        <message>
+            <source>Installing updates now. Your Windows apps still open, a little slower.</source>
+            <translation>Uppdateringar installeras nu. Dina Windows-appar öppnas fortfarande, lite långsammare.</translation>
+        </message>
+        <message>
+            <source>Installed once a week while no Windows app is open and your PC is plugged in</source>
+            <translation>Installeras en gång i veckan när ingen Windows-app är öppen och datorn är ansluten till ström</translation>
+        </message>
+        <message>
+            <source>Installed only when you do it in the Windows desktop, under Settings &gt; Windows Update</source>
+            <translation>Installeras bara när du gör det på Windows-skrivbordet, under Settings &gt; Windows Update</translation>
+        </message>
+        <message>
+            <source>I'll install them</source>
+            <translation>Jag installerar dem själv</translation>
+        </message>
+        <message>
+            <source>Every week</source>
+            <translation>Varje vecka</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

@@ -463,7 +463,8 @@ class RemoteApp:
 
     def launch_updating(self, launch_id, product):
         """What is updating itself in Windows while a launch waits, by its
-        name ("Windows", "Microsoft Edge"), or "" once nothing is. An older
+        name ("Windows", "Microsoft Edge"), "finishing" while Windows
+        finishes its updates as it starts, or "" once nothing is. An older
         wildos-rdp doesn't have it and says nothing."""
         self.call("LaunchUpdating", "(ss)", (launch_id, product), failed=lambda e: None)
 

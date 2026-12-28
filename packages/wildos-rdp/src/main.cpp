@@ -1,13 +1,13 @@
 // wildos-rdp: Windows mode's RemoteApp client. Each Windows app window is a
 // window of its own on the desktop, drawn at the screen's own scale.
 //
-//   wildos-rdp [--app-id ID --title TITLE --icon ICON --reason TEXT --program EXE
+//   wildos-rdp [--app-id ID --title TITLE --icon ICON --program EXE
 //               --launch-id ID --stage STAGE [--reconnecting]] /args-from:stdin
 //   wildos-rdp --desktop /args-from:stdin
 //
 // The FreeRDP arguments are the ones xfreerdp3 takes, one per line on
 // standard input with the password last, so nothing secret is ever on a
-// command line. With --app-id the loading window for that app is on screen
+// command line. With --app-id that app shows as on its way
 // before they arrive: the agent starts this the moment an app is opened
 // and writes them once Windows is awake. --launch-id is the agent's id for
 // that launch, and --stage where Windows is with it (LaunchProgress).
@@ -252,14 +252,7 @@ int main(int argc, char **argv)
         if (options.reconnecting) {
             rail.setReconnecting(coldToken);
         }
-        if (!options.reason.isEmpty()) {
-            rail.update(coldToken, QString(), options.reason, -1, QString());
-        }
     }
-    QObject::connect(&rail, &Rail::loadingVisible, &app, [&clock](quint32 token, qint64 ms) {
-        qInfo("wildos-rdp: loading window %u on screen %lld ms after it was asked for (%lld ms after start)", token, ms, qint64(clock.elapsed()));
-    });
-
     QElapsedTimer connecting;
     bool firstFrame = false;
     QObject::connect(&rail, &Rail::windowShown, &app, [&](quint32 id, const QString &title) {

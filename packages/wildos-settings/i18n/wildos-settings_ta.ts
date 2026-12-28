@@ -26492,6 +26492,30 @@
             <source>Windows couldn't start because the drive it's kept on wasn't there</source>
             <translation>Windows வைக்கப்பட்டுள்ள டிரைவ் இல்லாததால் அதைத் தொடங்க முடியவில்லை</translation>
         </message>
+        <message>
+            <source>Windows updates</source>
+            <translation>Windows புதுப்பிப்புகள்</translation>
+        </message>
+        <message>
+            <source>Installing updates now. Your Windows apps still open, a little slower.</source>
+            <translation>இப்போது புதுப்பிப்புகள் நிறுவப்படுகின்றன. உங்கள் Windows செயலிகள் சற்று மெதுவாகத் திறக்கும்.</translation>
+        </message>
+        <message>
+            <source>Installed once a week while no Windows app is open and your PC is plugged in</source>
+            <translation>எந்த Windows செயலியும் திறந்திராமல், உங்கள் கணினி மின் இணைப்பில் இருக்கும்போது வாரம் ஒருமுறை நிறுவப்படும்</translation>
+        </message>
+        <message>
+            <source>Installed only when you do it in the Windows desktop, under Settings &gt; Windows Update</source>
+            <translation>Windows டெஸ்க்டாப்பில் Settings &gt; Windows Update இல் நீங்கள் செய்யும்போது மட்டுமே நிறுவப்படும்</translation>
+        </message>
+        <message>
+            <source>I'll install them</source>
+            <translation>நானே நிறுவுகிறேன்</translation>
+        </message>
+        <message>
+            <source>Every week</source>
+            <translation>ஒவ்வொரு வாரமும்</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

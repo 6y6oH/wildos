@@ -26492,6 +26492,30 @@
             <source>Windows couldn't start because the drive it's kept on wasn't there</source>
             <translation>Windows ఉన్న డ్రైవ్ అక్కడ లేకపోవడంతో అది ప్రారంభం కాలేదు</translation>
         </message>
+        <message>
+            <source>Windows updates</source>
+            <translation>Windows అప్‌డేట్‌లు</translation>
+        </message>
+        <message>
+            <source>Installing updates now. Your Windows apps still open, a little slower.</source>
+            <translation>ఇప్పుడు అప్‌డేట్‌లు ఇన్‌స్టాల్ అవుతున్నాయి. మీ Windows యాప్‌లు కొంచెం నెమ్మదిగా అయినా తెరుచుకుంటాయి.</translation>
+        </message>
+        <message>
+            <source>Installed once a week while no Windows app is open and your PC is plugged in</source>
+            <translation>ఏ Windows యాప్ తెరిచి లేనప్పుడు, మీ PC విద్యుత్‌కు కనెక్ట్ అయి ఉన్నప్పుడు వారానికి ఒకసారి ఇన్‌స్టాల్ అవుతాయి</translation>
+        </message>
+        <message>
+            <source>Installed only when you do it in the Windows desktop, under Settings &gt; Windows Update</source>
+            <translation>మీరు Windows డెస్క్‌టాప్‌లో Settings &gt; Windows Update లో చేసినప్పుడు మాత్రమే ఇన్‌స్టాల్ అవుతాయి</translation>
+        </message>
+        <message>
+            <source>I'll install them</source>
+            <translation>నేనే ఇన్‌స్టాల్ చేస్తాను</translation>
+        </message>
+        <message>
+            <source>Every week</source>
+            <translation>ప్రతి వారం</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

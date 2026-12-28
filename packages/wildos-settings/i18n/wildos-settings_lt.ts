@@ -26510,6 +26510,30 @@
             <source>Windows couldn't start because the drive it's kept on wasn't there</source>
             <translation>„Windows“ nepavyko paleisti, nes nebuvo disko, kuriame ji laikoma</translation>
         </message>
+        <message>
+            <source>Windows updates</source>
+            <translation>„Windows“ naujinimai</translation>
+        </message>
+        <message>
+            <source>Installing updates now. Your Windows apps still open, a little slower.</source>
+            <translation>Dabar diegiami naujinimai. „Windows“ programos vis tiek atsidaro, tik šiek tiek lėčiau.</translation>
+        </message>
+        <message>
+            <source>Installed once a week while no Windows app is open and your PC is plugged in</source>
+            <translation>Diegiami kartą per savaitę, kai neatidaryta jokia „Windows“ programa ir kompiuteris prijungtas prie maitinimo</translation>
+        </message>
+        <message>
+            <source>Installed only when you do it in the Windows desktop, under Settings &gt; Windows Update</source>
+            <translation>Diegiami tik tada, kai tai padarote „Windows“ darbalaukyje, skiltyje Settings &gt; Windows Update</translation>
+        </message>
+        <message>
+            <source>I'll install them</source>
+            <translation>Įdiegsiu rankiniu būdu</translation>
+        </message>
+        <message>
+            <source>Every week</source>
+            <translation>Kas savaitę</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

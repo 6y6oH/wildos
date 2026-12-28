@@ -26492,6 +26492,30 @@
             <source>Windows couldn't start because the drive it's kept on wasn't there</source>
             <translation>Windows n'a pas pu démarrer, car le lecteur où il est installé était absent</translation>
         </message>
+        <message>
+            <source>Windows updates</source>
+            <translation>Mises à jour de Windows</translation>
+        </message>
+        <message>
+            <source>Installing updates now. Your Windows apps still open, a little slower.</source>
+            <translation>Installation des mises à jour en cours. Vos applications Windows s'ouvrent toujours, un peu plus lentement.</translation>
+        </message>
+        <message>
+            <source>Installed once a week while no Windows app is open and your PC is plugged in</source>
+            <translation>Installées une fois par semaine quand aucune application Windows n'est ouverte et que votre PC est branché</translation>
+        </message>
+        <message>
+            <source>Installed only when you do it in the Windows desktop, under Settings &gt; Windows Update</source>
+            <translation>Installées uniquement quand vous le faites dans le bureau Windows, sous Settings &gt; Windows Update</translation>
+        </message>
+        <message>
+            <source>I'll install them</source>
+            <translation>Je les installerai</translation>
+        </message>
+        <message>
+            <source>Every week</source>
+            <translation>Chaque semaine</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

@@ -5,7 +5,6 @@
 */
 
 #include "tiling.h"
-#include "loadingwindows.h"
 #include "tilingbus.h"
 
 #include <core/output.h>
@@ -112,9 +111,6 @@ Tiling::Tiling()
     }
 
     loadConfig();
-
-    m_loading = new LoadingWindows(QDBusConnection::sessionBus(), this);
-    connect(m_loading, &LoadingWindows::changed, this, &Tiling::scheduleSync);
 
     KWin::Workspace *ws = KWin::workspace();
     connect(ws, &KWin::Workspace::windowAdded, this, [this](KWin::Window *window) {
@@ -346,7 +342,6 @@ void Tiling::watch(KWin::Window *window)
     c << connect(window, &KWin::Window::transientChanged, this, changed);
     c << connect(window, &KWin::Window::modalChanged, this, changed);
     c << connect(window, &KWin::Window::desktopFileNameChanged, this, [this, window] {
-        askLoading(window);
         scheduleSync();
     });
     c << connect(window, &KWin::Window::windowClassChanged, this, changed);
@@ -390,20 +385,6 @@ void Tiling::watch(KWin::Window *window)
             scheduleSync();
         }
     });
-    askLoading(window);
-}
-
-// Asked once, as soon as the window shows as a Windows app: asking again
-// later would take a window out of its layout while the answer comes.
-void Tiling::askLoading(KWin::Window *window)
-{
-    const auto it = m_tracked.find(window);
-    if (it == m_tracked.end() || it->askedLoading || !it->area.isEmpty() || !LoadingWindows::windowsApp(appIdOf(window))) {
-        return;
-    }
-    it->askedLoading = true;
-    const QRectF g = window->frameGeometry();
-    m_loading->ask(window, appIdOf(window), QSize(qRound(g.width()), qRound(g.height())));
 }
 
 void Tiling::resumeEdgeSnap()
@@ -427,7 +408,6 @@ void Tiling::forget(KWin::Window *window)
     for (const auto &c : std::as_const(it->connections)) {
         disconnect(c);
     }
-    m_loading->forget(window);
     const QString key = it->area;
     m_tracked.erase(it);
     if (!key.isEmpty()) {
@@ -448,14 +428,10 @@ void Tiling::forget(KWin::Window *window)
 // the taskbar, the desktop's own surfaces and the apps chosen to float in
 // Settings. Windows mode's apps join too: wildos-rdp hands the size KWin
 // gives them on to Windows, as it does for a snap, and one whose size
-// Windows keeps fixed just keeps it in its place. Their loading windows
-// join once the app has them (LoadingWindows).
+// Windows keeps fixed just keeps it in its place.
 bool Tiling::tileable(KWin::Window *window) const
 {
     if (!window || window->isDeleted() || window->isInternal() || window->isUnmanaged() || !window->isClient()) {
-        return false;
-    }
-    if (m_loading->holds(window)) {
         return false;
     }
     if (!window->isNormalWindow() || window->isTransient() || window->isModal() || window->isSpecialWindow() || window->isPopupWindow()) {

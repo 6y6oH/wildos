@@ -26474,6 +26474,30 @@
             <source>Windows couldn't start because the drive it's kept on wasn't there</source>
             <translation>保存先のドライブが見つからなかったため、Windows を起動できませんでした</translation>
         </message>
+        <message>
+            <source>Windows updates</source>
+            <translation>Windows の更新</translation>
+        </message>
+        <message>
+            <source>Installing updates now. Your Windows apps still open, a little slower.</source>
+            <translation>更新をインストールしています。Windows アプリは少し遅くなりますが、そのまま開けます。</translation>
+        </message>
+        <message>
+            <source>Installed once a week while no Windows app is open and your PC is plugged in</source>
+            <translation>Windows アプリが開いておらず、PC が電源に接続されているときに週に 1 回インストールします</translation>
+        </message>
+        <message>
+            <source>Installed only when you do it in the Windows desktop, under Settings &gt; Windows Update</source>
+            <translation>Windows デスクトップの Settings &gt; Windows Update で自分で行ったときだけインストールします</translation>
+        </message>
+        <message>
+            <source>I'll install them</source>
+            <translation>自分でインストールする</translation>
+        </message>
+        <message>
+            <source>Every week</source>
+            <translation>毎週</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

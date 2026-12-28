@@ -4,6 +4,9 @@ wildos-shell (0.1.134) trixie; urgency=medium
     own icon in the middle of the screen it was opened on, over a softened
     desktop, with one line saying what Windows is doing. It can wait on the
     taskbar, and the app's window opens out of the icon.
+  * The taskbar hears which Windows apps are on their way.
+  * Auto-arranged desktops no longer hold a place for a Windows app that is
+    still opening; the other windows make room when it appears.
 
  -- Wild OS Developers <dev@wildos.io>  Mon, 28 Dec 2026 19:00:00 +0000
 

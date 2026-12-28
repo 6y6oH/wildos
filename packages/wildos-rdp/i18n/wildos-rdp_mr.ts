@@ -13,49 +13,6 @@
         </message>
     </context>
     <context>
-        <name>LoadingView</name>
-        <message>
-            <source>Still opening %1</source>
-            <translation>%1 अजून उघडत आहे</translation>
-        </message>
-        <message>
-            <source>Opening %1</source>
-            <translation>%1 उघडत आहे</translation>
-        </message>
-        <message>
-            <source>%1 · %2</source>
-            <translation>%1 · %2</translation>
-        </message>
-        <message>
-            <source>%1% done</source>
-            <translation>%1% पूर्ण</translation>
-        </message>
-        <message>
-            <source>Try again</source>
-            <translation>पुन्हा प्रयत्न करा</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <translation>बंद करा</translation>
-        </message>
-        <message>
-            <source>Cancel</source>
-            <translation>रद्द करा</translation>
-        </message>
-        <message>
-            <source>Show details</source>
-            <translation>तपशील दाखवा</translation>
-        </message>
-        <message>
-            <source>End it and open again</source>
-            <translation>बंद करा आणि पुन्हा उघडा</translation>
-        </message>
-        <message>
-            <source>Keep waiting</source>
-            <translation>वाट पाहत राहा</translation>
-        </message>
-    </context>
-    <context>
         <name>Rail</name>
         <message>
             <source>%1 closed before it opened</source>
@@ -84,10 +41,6 @@
         <message>
             <source>Show it</source>
             <translation>दाखवा</translation>
-        </message>
-        <message>
-            <source>about %1 s left</source>
-            <translation>सुमारे %1 से. बाकी</translation>
         </message>
         <message>
             <source>%1 hasn't shown its window</source>
@@ -130,60 +83,8 @@
             <translation>Windows सुरू होत आहे</translation>
         </message>
         <message>
-            <source>Getting Windows ready</source>
-            <translation>Windows तयार होत आहे</translation>
-        </message>
-        <message>
             <source>Reconnecting to Windows</source>
             <translation>Windows शी पुन्हा कनेक्ट होत आहे</translation>
-        </message>
-        <message>
-            <source>Signing in to Windows</source>
-            <translation>Windows मध्ये साइन इन होत आहे</translation>
-        </message>
-        <message>
-            <source>Starting %1 in Windows</source>
-            <translation>Windows मध्ये %1 सुरू होत आहे</translation>
-        </message>
-        <message>
-            <source>Almost ready</source>
-            <translation>जवळजवळ तयार</translation>
-        </message>
-        <message>
-            <source>Starting Windows mode</source>
-            <translation>Windows मोड सुरू होत आहे</translation>
-        </message>
-        <message>
-            <source>Windows is taking longer than usual to start.</source>
-            <translation>Windows सुरू होण्यास नेहमीपेक्षा जास्त वेळ लागत आहे.</translation>
-        </message>
-        <message>
-            <source>Windows has started and is taking longer than usual to get ready.</source>
-            <translation>Windows सुरू झाले आहे आणि तयार होण्यास नेहमीपेक्षा जास्त वेळ लागत आहे.</translation>
-        </message>
-        <message>
-            <source>Signing in to Windows is taking longer than usual.</source>
-            <translation>Windows मध्ये साइन इन होण्यास नेहमीपेक्षा जास्त वेळ लागत आहे.</translation>
-        </message>
-        <message>
-            <source>Windows is running, and %1 is taking longer than usual to start.</source>
-            <translation>Windows चालू आहे, आणि %1 सुरू होण्यास नेहमीपेक्षा जास्त वेळ लागत आहे.</translation>
-        </message>
-        <message>
-            <source>%1 has started and is taking longer than usual to show its window.</source>
-            <translation>%1 सुरू झाले आहे आणि त्याची विंडो दाखवण्यास नेहमीपेक्षा जास्त वेळ लागत आहे.</translation>
-        </message>
-        <message>
-            <source>%1 is taking longer than usual to open.</source>
-            <translation>%1 उघडण्यास नेहमीपेक्षा जास्त वेळ लागत आहे.</translation>
-        </message>
-        <message>
-            <source>This usually takes about %1 s on this PC.</source>
-            <translation>या PC वर याला साधारणपणे सुमारे %1 से. लागतात.</translation>
-        </message>
-        <message>
-            <source>%1 will open as soon as it's ready.</source>
-            <translation>%1 तयार होताच उघडेल.</translation>
         </message>
         <message>
             <source>If it starts, it will still open here. You can also try again.</source>
@@ -216,6 +117,66 @@
         <message>
             <source>%1 is already running in Windows</source>
             <translation>%1 आधीच Windows मध्ये चालू आहे</translation>
+        </message>
+        <message>
+            <source>Signing in</source>
+            <translation>साइन इन होत आहे</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>%1 उघडत आहे</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>रद्द करा</translation>
+        </message>
+        <message>
+            <source>End it and open again</source>
+            <translation>बंद करा आणि पुन्हा उघडा</translation>
+        </message>
+        <message>
+            <source>Keep waiting</source>
+            <translation>वाट पाहत राहा</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>पुन्हा प्रयत्न करा</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>बंद करा</translation>
+        </message>
+        <message>
+            <source>Wait on the taskbar</source>
+            <translation>टास्कबारवर थांबा</translation>
+        </message>
+        <message>
+            <source>Windows is finishing its updates</source>
+            <translation>Windows त्याची अपडेट पूर्ण करत आहे</translation>
+        </message>
+        <message>
+            <source>%1 will open when they are done</source>
+            <translation>ती पूर्ण झाल्यावर %1 उघडेल</translation>
+        </message>
+        <message>
+            <source>%1 is taking longer than usual</source>
+            <translation>%1 ला नेहमीपेक्षा जास्त वेळ लागत आहे</translation>
+        </message>
+        <message>
+            <source>Windows is installing updates</source>
+            <translation>Windows अपडेट इंस्टॉल करत आहे</translation>
+        </message>
+        <message>
+            <source>Windows is updating %1</source>
+            <translation>Windows %1 अपडेट करत आहे</translation>
+        </message>
+        <message>
+            <source>Windows is still installing updates.</source>
+            <translation>Windows अजूनही अपडेट इंस्टॉल करत आहे.</translation>
+        </message>
+        <message>
+            <source>Windows is still updating %1.</source>
+            <translation>Windows अजूनही %1 अपडेट करत आहे.</translation>
         </message>
     </context>
     <context>

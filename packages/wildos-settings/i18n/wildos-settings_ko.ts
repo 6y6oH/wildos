@@ -26474,6 +26474,30 @@
             <source>Windows couldn't start because the drive it's kept on wasn't there</source>
             <translation>Windows가 저장된 드라이브가 없어 Windows를 시작할 수 없었습니다</translation>
         </message>
+        <message>
+            <source>Windows updates</source>
+            <translation>Windows 업데이트</translation>
+        </message>
+        <message>
+            <source>Installing updates now. Your Windows apps still open, a little slower.</source>
+            <translation>지금 업데이트를 설치하고 있습니다. Windows 앱은 조금 느리지만 계속 열 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Installed once a week while no Windows app is open and your PC is plugged in</source>
+            <translation>열려 있는 Windows 앱이 없고 PC가 전원에 연결되어 있을 때 일주일에 한 번 설치합니다</translation>
+        </message>
+        <message>
+            <source>Installed only when you do it in the Windows desktop, under Settings &gt; Windows Update</source>
+            <translation>Windows 바탕 화면의 Settings &gt; Windows Update에서 직접 할 때만 설치합니다</translation>
+        </message>
+        <message>
+            <source>I'll install them</source>
+            <translation>직접 설치하기</translation>
+        </message>
+        <message>
+            <source>Every week</source>
+            <translation>매주</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

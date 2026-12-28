@@ -26492,6 +26492,30 @@
             <source>Windows couldn't start because the drive it's kept on wasn't there</source>
             <translation>El Windows no s'ha pogut iniciar perquè la unitat on es desa no hi era</translation>
         </message>
+        <message>
+            <source>Windows updates</source>
+            <translation>Actualitzacions del Windows</translation>
+        </message>
+        <message>
+            <source>Installing updates now. Your Windows apps still open, a little slower.</source>
+            <translation>S'estan instal·lant actualitzacions. Les aplicacions del Windows continuen obrint-se, una mica més a poc a poc.</translation>
+        </message>
+        <message>
+            <source>Installed once a week while no Windows app is open and your PC is plugged in</source>
+            <translation>S'instal·len un cop per setmana quan no hi ha cap aplicació del Windows oberta i el PC està endollat</translation>
+        </message>
+        <message>
+            <source>Installed only when you do it in the Windows desktop, under Settings &gt; Windows Update</source>
+            <translation>Només s'instal·len quan ho feu a l'escriptori del Windows, a Settings &gt; Windows Update</translation>
+        </message>
+        <message>
+            <source>I'll install them</source>
+            <translation>Les instal·laré jo</translation>
+        </message>
+        <message>
+            <source>Every week</source>
+            <translation>Cada setmana</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

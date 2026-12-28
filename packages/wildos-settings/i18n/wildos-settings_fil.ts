@@ -26492,6 +26492,30 @@
             <source>Windows couldn't start because the drive it's kept on wasn't there</source>
             <translation>Hindi nakapagsimula ang Windows dahil wala ang drive na kinalalagyan nito</translation>
         </message>
+        <message>
+            <source>Windows updates</source>
+            <translation>Mga update ng Windows</translation>
+        </message>
+        <message>
+            <source>Installing updates now. Your Windows apps still open, a little slower.</source>
+            <translation>Nag-i-install ng mga update ngayon. Bumubukas pa rin ang mga Windows app mo, medyo mas mabagal.</translation>
+        </message>
+        <message>
+            <source>Installed once a week while no Windows app is open and your PC is plugged in</source>
+            <translation>Ini-install minsan sa isang linggo habang walang bukas na Windows app at nakasaksak ang PC mo</translation>
+        </message>
+        <message>
+            <source>Installed only when you do it in the Windows desktop, under Settings &gt; Windows Update</source>
+            <translation>Ini-install lang kapag ginawa mo ito sa Windows desktop, sa Settings &gt; Windows Update</translation>
+        </message>
+        <message>
+            <source>I'll install them</source>
+            <translation>Ako ang mag-i-install</translation>
+        </message>
+        <message>
+            <source>Every week</source>
+            <translation>Bawat linggo</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

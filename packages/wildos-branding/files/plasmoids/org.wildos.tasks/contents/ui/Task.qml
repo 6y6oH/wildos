@@ -86,6 +86,18 @@ Item {
     // feedback when another window is clicked meanwhile.
     readonly property bool daemonStarting: !isWindow && tasksRoot.daemonStarting[desktopKey] === true
 
+    // The Windows app on its way that this button stands for.
+    readonly property var opening: isWindow ? null : tasksRoot.openingByKey[desktopKey] ?? null
+    readonly property bool parked: opening !== null && opening.parked
+    onParkedChanged: if (parked) arrived.restart()
+
+    // The label shows by itself once the icon has landed.
+    Timer {
+        id: arrived
+        interval: 430
+        onTriggered: if (task.parked) nameTip.present(2200)
+    }
+
     readonly property bool starting: isStartup || awaitingWindow || daemonStarting
 
     function startWaiting(): void {
@@ -135,6 +147,12 @@ Item {
     // Left click, as on Windows: open a pinned app, bring a window forward,
     // or put the one in front away. Several windows take turns.
     function activate(modifiers: int): void {
+        if (opening !== null) {
+            // It is on its way already: a click brings it back up from
+            // here, and never opens it twice.
+            tasksRoot.raiseOpening(desktopKey);
+            return;
+        }
         const index = modelIndex();
         if (modifiers & Qt.ShiftModifier) {
             newInstance();
@@ -559,7 +577,8 @@ Item {
     TaskbarTip {
         id: nameTip
         z: 1
-        text: !task.isWindow && !task.menuOpen && task.tasksRoot.dragSource === null ? task.model.display || "" : ""
+        text: !task.isWindow && !task.menuOpen && task.tasksRoot.dragSource === null
+            ? task.parked ? task.opening.line : task.model.display || "" : ""
     }
 
     FocusRing {

@@ -26492,6 +26492,30 @@
             <source>Windows couldn't start because the drive it's kept on wasn't there</source>
             <translation>Windowsia ei voitu käynnistää, koska asema, jolla se on, ei ollut paikalla</translation>
         </message>
+        <message>
+            <source>Windows updates</source>
+            <translation>Windows-päivitykset</translation>
+        </message>
+        <message>
+            <source>Installing updates now. Your Windows apps still open, a little slower.</source>
+            <translation>Päivityksiä asennetaan nyt. Windows-sovelluksesi avautuvat silti, hieman hitaammin.</translation>
+        </message>
+        <message>
+            <source>Installed once a week while no Windows app is open and your PC is plugged in</source>
+            <translation>Asennetaan kerran viikossa, kun mikään Windows-sovellus ei ole auki ja tietokone on kytketty virtaan</translation>
+        </message>
+        <message>
+            <source>Installed only when you do it in the Windows desktop, under Settings &gt; Windows Update</source>
+            <translation>Asennetaan vain, kun teet sen Windowsin työpöydällä kohdassa Settings &gt; Windows Update</translation>
+        </message>
+        <message>
+            <source>I'll install them</source>
+            <translation>Asennan ne itse</translation>
+        </message>
+        <message>
+            <source>Every week</source>
+            <translation>Joka viikko</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

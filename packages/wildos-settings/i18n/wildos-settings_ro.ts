@@ -26510,6 +26510,30 @@
             <source>Windows couldn't start because the drive it's kept on wasn't there</source>
             <translation>Windows nu a putut porni deoarece unitatea pe care este păstrat nu era conectată</translation>
         </message>
+        <message>
+            <source>Windows updates</source>
+            <translation>Actualizări Windows</translation>
+        </message>
+        <message>
+            <source>Installing updates now. Your Windows apps still open, a little slower.</source>
+            <translation>Se instalează actualizări acum. Aplicațiile Windows se deschid în continuare, puțin mai lent.</translation>
+        </message>
+        <message>
+            <source>Installed once a week while no Windows app is open and your PC is plugged in</source>
+            <translation>Instalate o dată pe săptămână când nicio aplicație Windows nu este deschisă și PC-ul este conectat la priză</translation>
+        </message>
+        <message>
+            <source>Installed only when you do it in the Windows desktop, under Settings &gt; Windows Update</source>
+            <translation>Instalate doar când faci asta în desktopul Windows, la Settings &gt; Windows Update</translation>
+        </message>
+        <message>
+            <source>I'll install them</source>
+            <translation>Le instalez eu</translation>
+        </message>
+        <message>
+            <source>Every week</source>
+            <translation>În fiecare săptămână</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

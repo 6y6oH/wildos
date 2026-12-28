@@ -26474,6 +26474,30 @@
             <source>Windows couldn't start because the drive it's kept on wasn't there</source>
             <translation>Windows tidak dapat dimulakan kerana pemacu tempat ia disimpan tiada</translation>
         </message>
+        <message>
+            <source>Windows updates</source>
+            <translation>Kemas kini Windows</translation>
+        </message>
+        <message>
+            <source>Installing updates now. Your Windows apps still open, a little slower.</source>
+            <translation>Kemas kini sedang dipasang. Apl Windows anda masih boleh dibuka, sedikit lebih perlahan.</translation>
+        </message>
+        <message>
+            <source>Installed once a week while no Windows app is open and your PC is plugged in</source>
+            <translation>Dipasang seminggu sekali semasa tiada apl Windows terbuka dan PC anda disambungkan ke kuasa</translation>
+        </message>
+        <message>
+            <source>Installed only when you do it in the Windows desktop, under Settings &gt; Windows Update</source>
+            <translation>Dipasang hanya apabila anda melakukannya di desktop Windows, di bawah Settings &gt; Windows Update</translation>
+        </message>
+        <message>
+            <source>I'll install them</source>
+            <translation>Saya akan memasangnya</translation>
+        </message>
+        <message>
+            <source>Every week</source>
+            <translation>Setiap minggu</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

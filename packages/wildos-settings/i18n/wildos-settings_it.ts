@@ -26492,6 +26492,30 @@
             <source>Windows couldn't start because the drive it's kept on wasn't there</source>
             <translation>Impossibile avviare Windows perché l'unità su cui si trova non era collegata</translation>
         </message>
+        <message>
+            <source>Windows updates</source>
+            <translation>Aggiornamenti di Windows</translation>
+        </message>
+        <message>
+            <source>Installing updates now. Your Windows apps still open, a little slower.</source>
+            <translation>Installazione degli aggiornamenti in corso. Le app Windows si aprono comunque, un po' più lentamente.</translation>
+        </message>
+        <message>
+            <source>Installed once a week while no Windows app is open and your PC is plugged in</source>
+            <translation>Installati una volta alla settimana quando nessuna app Windows è aperta e il PC è collegato alla corrente</translation>
+        </message>
+        <message>
+            <source>Installed only when you do it in the Windows desktop, under Settings &gt; Windows Update</source>
+            <translation>Installati solo quando lo fai tu nel desktop di Windows, in Settings &gt; Windows Update</translation>
+        </message>
+        <message>
+            <source>I'll install them</source>
+            <translation>Li installo io</translation>
+        </message>
+        <message>
+            <source>Every week</source>
+            <translation>Ogni settimana</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

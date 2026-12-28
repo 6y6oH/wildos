@@ -13,49 +13,6 @@
         </message>
     </context>
     <context>
-        <name>LoadingView</name>
-        <message>
-            <source>Still opening %1</source>
-            <translation>%1 ఇంకా తెరుచుకుంటోంది</translation>
-        </message>
-        <message>
-            <source>Opening %1</source>
-            <translation>%1 తెరుచుకుంటోంది</translation>
-        </message>
-        <message>
-            <source>%1 · %2</source>
-            <translation>%1 · %2</translation>
-        </message>
-        <message>
-            <source>%1% done</source>
-            <translation>%1% పూర్తయింది</translation>
-        </message>
-        <message>
-            <source>Try again</source>
-            <translation>మళ్లీ ప్రయత్నించు</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <translation>మూసివేయి</translation>
-        </message>
-        <message>
-            <source>Cancel</source>
-            <translation>రద్దు చేయి</translation>
-        </message>
-        <message>
-            <source>Show details</source>
-            <translation>వివరాలను చూపించు</translation>
-        </message>
-        <message>
-            <source>End it and open again</source>
-            <translation>ముగించి మళ్లీ తెరువు</translation>
-        </message>
-        <message>
-            <source>Keep waiting</source>
-            <translation>వేచి ఉండు</translation>
-        </message>
-    </context>
-    <context>
         <name>Rail</name>
         <message>
             <source>%1 closed before it opened</source>
@@ -84,10 +41,6 @@
         <message>
             <source>Show it</source>
             <translation>చూపించు</translation>
-        </message>
-        <message>
-            <source>about %1 s left</source>
-            <translation>సుమారు %1 సె మిగిలి ఉంది</translation>
         </message>
         <message>
             <source>%1 hasn't shown its window</source>
@@ -130,60 +83,8 @@
             <translation>Windows ప్రారంభమవుతోంది</translation>
         </message>
         <message>
-            <source>Getting Windows ready</source>
-            <translation>Windows సిద్ధమవుతోంది</translation>
-        </message>
-        <message>
             <source>Reconnecting to Windows</source>
             <translation>Windowsకి మళ్లీ కనెక్ట్ అవుతోంది</translation>
-        </message>
-        <message>
-            <source>Signing in to Windows</source>
-            <translation>Windowsకి సైన్ ఇన్ అవుతోంది</translation>
-        </message>
-        <message>
-            <source>Starting %1 in Windows</source>
-            <translation>Windowsలో %1 ప్రారంభమవుతోంది</translation>
-        </message>
-        <message>
-            <source>Almost ready</source>
-            <translation>దాదాపు సిద్ధం</translation>
-        </message>
-        <message>
-            <source>Starting Windows mode</source>
-            <translation>Windows మోడ్ ప్రారంభమవుతోంది</translation>
-        </message>
-        <message>
-            <source>Windows is taking longer than usual to start.</source>
-            <translation>Windows ప్రారంభం కావడానికి సాధారణం కంటే ఎక్కువ సమయం పడుతోంది.</translation>
-        </message>
-        <message>
-            <source>Windows has started and is taking longer than usual to get ready.</source>
-            <translation>Windows ప్రారంభమైంది, సిద్ధం కావడానికి సాధారణం కంటే ఎక్కువ సమయం పడుతోంది.</translation>
-        </message>
-        <message>
-            <source>Signing in to Windows is taking longer than usual.</source>
-            <translation>Windowsకి సైన్ ఇన్ చేయడానికి సాధారణం కంటే ఎక్కువ సమయం పడుతోంది.</translation>
-        </message>
-        <message>
-            <source>Windows is running, and %1 is taking longer than usual to start.</source>
-            <translation>Windows రన్ అవుతోంది, %1 ప్రారంభం కావడానికి సాధారణం కంటే ఎక్కువ సమయం పడుతోంది.</translation>
-        </message>
-        <message>
-            <source>%1 has started and is taking longer than usual to show its window.</source>
-            <translation>%1 ప్రారంభమైంది, దాని విండోను చూపించడానికి సాధారణం కంటే ఎక్కువ సమయం పడుతోంది.</translation>
-        </message>
-        <message>
-            <source>%1 is taking longer than usual to open.</source>
-            <translation>%1 తెరుచుకోవడానికి సాధారణం కంటే ఎక్కువ సమయం పడుతోంది.</translation>
-        </message>
-        <message>
-            <source>This usually takes about %1 s on this PC.</source>
-            <translation>ఈ PCలో దీనికి సాధారణంగా సుమారు %1 సె పడుతుంది.</translation>
-        </message>
-        <message>
-            <source>%1 will open as soon as it's ready.</source>
-            <translation>%1 సిద్ధం కాగానే తెరుచుకుంటుంది.</translation>
         </message>
         <message>
             <source>If it starts, it will still open here. You can also try again.</source>
@@ -216,6 +117,66 @@
         <message>
             <source>%1 is already running in Windows</source>
             <translation>%1 ఇప్పటికే Windowsలో రన్ అవుతోంది</translation>
+        </message>
+        <message>
+            <source>Signing in</source>
+            <translation>సైన్ ఇన్ అవుతోంది</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>%1 తెరుచుకుంటోంది</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>రద్దు చేయి</translation>
+        </message>
+        <message>
+            <source>End it and open again</source>
+            <translation>ముగించి మళ్లీ తెరువు</translation>
+        </message>
+        <message>
+            <source>Keep waiting</source>
+            <translation>వేచి ఉండు</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>మళ్లీ ప్రయత్నించు</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>మూసివేయి</translation>
+        </message>
+        <message>
+            <source>Wait on the taskbar</source>
+            <translation>టాస్క్‌బార్‌లో వేచి ఉండు</translation>
+        </message>
+        <message>
+            <source>Windows is finishing its updates</source>
+            <translation>Windows తన అప్‌డేట్‌లను పూర్తి చేస్తోంది</translation>
+        </message>
+        <message>
+            <source>%1 will open when they are done</source>
+            <translation>అవి పూర్తయ్యాక %1 తెరుచుకుంటుంది</translation>
+        </message>
+        <message>
+            <source>%1 is taking longer than usual</source>
+            <translation>%1 కు సాధారణం కంటే ఎక్కువ సమయం పడుతోంది</translation>
+        </message>
+        <message>
+            <source>Windows is installing updates</source>
+            <translation>Windows అప్‌డేట్‌లను ఇన్‌స్టాల్ చేస్తోంది</translation>
+        </message>
+        <message>
+            <source>Windows is updating %1</source>
+            <translation>Windows %1 ను అప్‌డేట్ చేస్తోంది</translation>
+        </message>
+        <message>
+            <source>Windows is still installing updates.</source>
+            <translation>Windows ఇంకా అప్‌డేట్‌లను ఇన్‌స్టాల్ చేస్తోంది.</translation>
+        </message>
+        <message>
+            <source>Windows is still updating %1.</source>
+            <translation>Windows ఇంకా %1 ను అప్‌డేట్ చేస్తోంది.</translation>
         </message>
     </context>
     <context>

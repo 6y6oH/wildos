@@ -26492,6 +26492,30 @@
             <source>Windows couldn't start because the drive it's kept on wasn't there</source>
             <translation>Windows ei saanud käivituda, sest draivi, millel see asub, polnud</translation>
         </message>
+        <message>
+            <source>Windows updates</source>
+            <translation>Windowsi uuendused</translation>
+        </message>
+        <message>
+            <source>Installing updates now. Your Windows apps still open, a little slower.</source>
+            <translation>Uuendusi paigaldatakse praegu. Sinu Windowsi rakendused avanevad ikka, veidi aeglasemalt.</translation>
+        </message>
+        <message>
+            <source>Installed once a week while no Windows app is open and your PC is plugged in</source>
+            <translation>Paigaldatakse kord nädalas, kui ükski Windowsi rakendus pole avatud ja arvuti on vooluvõrgus</translation>
+        </message>
+        <message>
+            <source>Installed only when you do it in the Windows desktop, under Settings &gt; Windows Update</source>
+            <translation>Paigaldatakse ainult siis, kui teed seda Windowsi töölaual jaotises Settings &gt; Windows Update</translation>
+        </message>
+        <message>
+            <source>I'll install them</source>
+            <translation>Paigaldan need ise</translation>
+        </message>
+        <message>
+            <source>Every week</source>
+            <translation>Iga nädal</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

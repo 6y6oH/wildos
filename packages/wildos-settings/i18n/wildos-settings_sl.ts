@@ -26528,6 +26528,30 @@
             <source>Windows couldn't start because the drive it's kept on wasn't there</source>
             <translation>Windows se ni mogel zagnati, ker ni bilo pogona, na katerem je shranjen</translation>
         </message>
+        <message>
+            <source>Windows updates</source>
+            <translation>Posodobitve sistema Windows</translation>
+        </message>
+        <message>
+            <source>Installing updates now. Your Windows apps still open, a little slower.</source>
+            <translation>Posodobitve se nameščajo. Aplikacije Windows se še vedno odpirajo, le malo počasneje.</translation>
+        </message>
+        <message>
+            <source>Installed once a week while no Windows app is open and your PC is plugged in</source>
+            <translation>Nameščene enkrat na teden, ko ni odprta nobena aplikacija Windows in je računalnik priključen na napajanje</translation>
+        </message>
+        <message>
+            <source>Installed only when you do it in the Windows desktop, under Settings &gt; Windows Update</source>
+            <translation>Nameščene samo, ko to storite na namizju Windows v razdelku Settings &gt; Windows Update</translation>
+        </message>
+        <message>
+            <source>I'll install them</source>
+            <translation>Ročna namestitev</translation>
+        </message>
+        <message>
+            <source>Every week</source>
+            <translation>Vsak teden</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

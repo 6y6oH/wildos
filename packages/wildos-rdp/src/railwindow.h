@@ -1,7 +1,6 @@
 #pragma once
 
 #include "input.h"
-#include "loading.h"
 
 #include <QBackingStore>
 #include <QElapsedTimer>
@@ -19,9 +18,10 @@ class QPainter;
 class Rail;
 class SharpLayer;
 
-// One window on the desktop. It starts either as a Windows app's window
-// (RemoteApp) or as the loading window shown the moment an app is asked
-// for, which becomes that app's window when Windows shows it.
+// One window on the desktop: a Windows app's (RemoteApp). The first window
+// of an app being opened is made when the app is asked for and stays off
+// the screen until Windows has drawn the app in it; the opening screen
+// (Opening) shows meanwhile.
 class RailWindow : public QWindow
 {
     Q_OBJECT
@@ -30,9 +30,10 @@ public:
     RailWindow(Rail *rail, Client *client, const QString &appId);
     ~RailWindow() override;
 
-    // The Windows window this shows; 0 while it is still loading.
+    // The Windows window this shows; 0 while it still waits for one.
     quint32 remoteId() const { return m_id; }
     QString appId() const { return m_appId; }
+    // Not on screen yet: waiting for the app's window, or for its picture.
     bool loading() const { return m_loading; }
     bool isPopup() const { return m_popup; }
     // Covers a whole monitor in Windows with no frame: full screen here too.
@@ -70,31 +71,20 @@ public:
     enum class Alpha { Shaped, Unsure };
     static Alpha alphaIn(const uchar *data, int stride, const QRegion &area, bool layered);
 
-    // A loading window (boards 9.11 to 9.13).
-    void startLoading(const QString &title, const QIcon &icon, const QSize &size);
+    // Waits off the screen for the app's window.
+    void startLoading(const QString &title);
+    // The app has drawn: this is its window from now on, to be shown.
     void stopLoading();
-    void setLoadingStatus(const QString &words, const QString &extra);
-    void setLoadingSlow(bool slow);
-    bool loadingSlow() const { return m_view.slow(); }
-    void setLoadingEnded(const QString &heading, const QString &reason);
-    // Asks whether to end the app's copy that is stuck in Windows and open
-    // it again (#253); cleared when the person answers or the app comes.
-    void setLoadingAsking(const QString &heading, const QString &question);
-    void clearLoadingAsking();
-    bool loadingAsking() const { return m_view.asking(); }
-    void setLoadingReason(const QString &reason, int percent, const QString &progress);
     // Windows has sent a picture of the window.
     bool hasPicture() const { return m_hasSurface || m_primary; }
     // Windows stopped answering: the window says so over the app until the
     // connection is back.
     void setUnresponsive(bool unresponsive);
-    // Hands the window over to Windows window `id`. It keeps showing the
-    // loading mark until the first picture of the app arrives.
+    // The app's window came: Windows window `id`.
     void adopt(quint32 id);
     // The window it took turned out not to be the app's: back to waiting.
     void unadopt();
-    // Once adopted and placed: asks Windows for the app at this window's
-    // size, and starts the closing sequence when it arrives.
+    // Once adopted: tells Rail when the app has drawn (Rail::appReady).
     void beginHandoff();
 
     void setRemoteState(quint32 id, quint32 style, quint32 exStyle, bool popup);
@@ -130,8 +120,6 @@ public:
     void followScreen();
     // The window's pixels as Windows last sent them.
     QImage snapshot() const;
-    // The loading window as it looks now.
-    QImage loadingSnapshot(qreal dpr) const;
 
 protected:
     bool event(QEvent *event) override;
@@ -151,17 +139,10 @@ private:
     void fixSize();
     void applyMinMax();
     void render();
-    void renderLoading();
-    void paintLoading(QPainter &p) const;
-    void loadingPress(QMouseEvent *event);
     void appReady();
-    // The loading window's last picture over the app, fading out.
-    void paintFade(QPainter &p);
     void paintUnresponsive(QPainter &p) const;
     bool m_unresponsive = false;
-    // The app's window has drawn (at this size, in Windows' pixels).
-    void handoffContent(const QSize &drawn);
-    // The loading window's size changes about its centre, through KWin.
+    // The window's size changes about its centre, through KWin.
     void resizeAroundCentre(const QSize &to);
     // The size the window is on its way to, or has.
     QSize intendedSize() const;
@@ -241,20 +222,8 @@ private:
     quint64 m_placeKey;
     QPoint m_localPosition;
     bool m_hasLocalPosition = false;
-    bool m_loadingPainted = false;
-    bool m_fullRepaint = true;
-    bool m_wasSlow = false;
-    LoadingView m_view;
     QTimer m_handoffTimer;
-    QSize m_handoffSize;
-    // Windows was asked to resize the app to this window.
-    bool m_handoffResizing = false;
     QSize m_targetSize;
-    QImage m_loadingBackground;
-    // The crossfade into the app: what the loading window last showed, and
-    // when the app took over.
-    QImage m_fade;
-    QElapsedTimer m_fadeClock;
     QImage m_remoteIcon;
     bool m_iconSent = false;
 

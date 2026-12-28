@@ -12,6 +12,18 @@ PlasmaCore.ToolTipArea {
 
     property string text
 
+    // Shows the label by itself for a moment, with nobody pointing at it.
+    function present(ms: int): void {
+        showToolTip();
+        presented.interval = ms;
+        presented.restart();
+    }
+
+    Timer {
+        id: presented
+        onTriggered: if (!tip.containsMouse) tip.hideToolTip()
+    }
+
     anchors.fill: parent
     active: text.length > 0
     mainText: text

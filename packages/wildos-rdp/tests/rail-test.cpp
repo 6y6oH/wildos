@@ -57,6 +57,15 @@ RailOrder shown(quint32 id, quint32 show)
     o.showState = show;
     return o;
 }
+
+QStringList buttons(const Opening::State &state)
+{
+    QStringList out;
+    for (const Opening::Button &b : state.buttons) {
+        out << b.id;
+    }
+    return out;
+}
 }
 
 class RailTest : public QObject
@@ -165,7 +174,7 @@ private Q_SLOTS:
         rail.prepare(QStringLiteral("wildos-winmode-notepad"), QStringLiteral("Notepad"), QString(), notepad, 500, QStringLiteral("n2"), LaunchProgress::Opening);
         Q_EMIT client.windowChanged(created(0x200fc, 5, QSize(900, 700), QStringLiteral("Untitled - Notepad")));
         Q_EMIT client.windowProcess(0x200fc, notepad, QString(), 8380);
-        QVERIFY(logged(QStringLiteral("opened before loading window")));
+        QVERIFY(logged(QStringLiteral("takes over loading window")));
         QVERIFY(!logged(QStringLiteral("closed without being shown")));
         QVERIFY(rail.window(0x200fc));
     }
@@ -211,7 +220,9 @@ private Q_SLOTS:
         QVERIFY(rail.update(token, QStringLiteral("ended"), QString(), -1, QString()));
         QCOMPARE(results.size(), 1);
         QCOMPARE(results[0][2].toString(), QStringLiteral("closed"));
-        QVERIFY(rail.loadingWindow(token)->loadingSlow());
+        QCOMPARE(rail.opening(token).line, QStringLiteral("Paint closed before it opened"));
+        QCOMPARE(buttons(rail.opening(token)), (QStringList{QStringLiteral("retry"), QStringLiteral("cancel")}));
+        QVERIFY(!rail.opening(token).ring);
         rail.retryRequested(token);
         QCOMPARE(actions.size(), 1);
         QCOMPARE(actions[0][1].toString(), QStringLiteral("retry"));
@@ -236,7 +247,7 @@ private Q_SLOTS:
         QVERIFY(rail.update(token, QStringLiteral("handed"), QString(), -1, QString()));
         QVERIFY(results.isEmpty());
         QVERIFY(rail.loadingWindow(token));
-        QVERIFY(!rail.loadingWindow(token)->loadingSlow());
+        QCOMPARE(rail.opening(token).line, QStringLiteral("OneDrive is already running in Windows"));
         QVERIFY(logged(QStringLiteral("handed the start to its copy already running")));
 
         Q_EMIT client.windowChanged(created(0x40040, 5, QSize(1100, 700), QStringLiteral("Personal - File Explorer")));
@@ -319,9 +330,9 @@ private Q_SLOTS:
                                            LaunchProgress::Opening);
         QVERIFY(!rail.launchStuck(QStringLiteral("nobody"), QStringLiteral("asking")));
         QVERIFY(rail.launchStuck(QStringLiteral("af1"), QStringLiteral("asking")));
-        RailWindow *w = rail.loadingWindow(token);
-        QVERIFY(w->loadingAsking());
-        QVERIFY(w->loadingSlow());
+        QCOMPARE(rail.opening(token).line, QStringLiteral("Affinity is already running"));
+        QCOMPARE(buttons(rail.opening(token)), (QStringList{QStringLiteral("end_and_reopen"), QStringLiteral("keep_waiting")}));
+        QCOMPARE(rail.opening(token).escape, QStringLiteral("cancel"));
         QVERIFY(logged(QStringLiteral("launch=af1 asks whether to end the copy of Affinity")));
         QCOMPARE(rail.launchesJson()[0].toObject().value(QStringLiteral("stuck")).toString(), QStringLiteral("asking"));
 
@@ -329,8 +340,8 @@ private Q_SLOTS:
         QCOMPARE(actions.size(), 1);
         QCOMPARE(actions[0][0].toString(), QStringLiteral("af1"));
         QCOMPARE(actions[0][1].toString(), QStringLiteral("end_and_reopen"));
-        QVERIFY(!w->loadingAsking());
-        QVERIFY(!w->loadingSlow());
+        QCOMPARE(rail.opening(token).line, QStringLiteral("Ending Affinity in Windows"));
+        QVERIFY(rail.opening(token).buttons.isEmpty());
         QCOMPARE(rail.launchesJson()[0].toObject().value(QStringLiteral("stuck")).toString(), QStringLiteral("ending"));
         // Only once.
         rail.stuckChoice(token, QStringLiteral("end_and_reopen"));
@@ -345,7 +356,7 @@ private Q_SLOTS:
         rail.stuckChoice(token, QStringLiteral("keep_waiting"));
         QCOMPARE(actions.size(), 2);
         QCOMPARE(actions[1][1].toString(), QStringLiteral("keep_waiting"));
-        QVERIFY(!w->loadingAsking());
+        QCOMPARE(rail.opening(token).line, QStringLiteral("Opening Affinity"));
 
         // The app's window comes: it takes the loading window as any would.
         Q_EMIT client.desktopSynced();
@@ -366,9 +377,8 @@ private Q_SLOTS:
         QVERIFY(rail.launchStuck(QStringLiteral("af2"), QStringLiteral("asking")));
         rail.stuckChoice(token, QStringLiteral("end_and_reopen"));
         QVERIFY(rail.launchStuck(QStringLiteral("af2"), QStringLiteral("not_ended")));
-        RailWindow *w = rail.loadingWindow(token);
-        QVERIFY(!w->loadingAsking());
-        QVERIFY(w->loadingSlow());
+        QCOMPARE(rail.opening(token).line, QStringLiteral("Affinity couldn't be ended"));
+        QCOMPARE(buttons(rail.opening(token)), (QStringList{QStringLiteral("retry"), QStringLiteral("cancel")}));
         QVERIFY(results.isEmpty());
         // Over: it isn't asked again.
         QVERIFY(!rail.launchStuck(QStringLiteral("af2"), QStringLiteral("asking")));
@@ -393,19 +403,105 @@ private Q_SLOTS:
         QVERIFY(!rail.launchStage(QStringLiteral("unknown"), LaunchProgress::Almost, 1, -1, {}));
     }
 
-    // An update inside Windows is said at once, and taken back when it ends.
+    // Windows finishing its updates is said at once, with a way out. Another
+    // program updating itself is only the reason under an app that is slow.
     void updatesAreSaid()
     {
         Client client;
         Rail rail(&client, 1.0);
+        const quint32 cold = rail.prepare(QStringLiteral("wildos-winmode-excel"), QStringLiteral("Excel"), QString(), QStringLiteral("excel.exe"), 0,
+                                          QStringLiteral("u0"), LaunchProgress::Starting);
+        QCOMPARE(rail.opening(cold).line, QStringLiteral("Starting Windows"));
+        QVERIFY(rail.opening(cold).words);
+        QVERIFY(rail.launchUpdating(QStringLiteral("u0"), QStringLiteral("finishing")));
+        QCOMPARE(rail.opening(cold).line, QStringLiteral("Windows is finishing its updates"));
+        QCOMPARE(rail.opening(cold).detail, QStringLiteral("Excel will open when they are done"));
+        QCOMPARE(buttons(rail.opening(cold)), (QStringList{QStringLiteral("park"), QStringLiteral("cancel")}));
+        QVERIFY(rail.launchUpdating(QStringLiteral("u0"), QString()));
+        rail.launchStage(QStringLiteral("u0"), LaunchProgress::SigningIn, 9, -1, {});
+        QCOMPARE(rail.opening(cold).line, QStringLiteral("Signing in"));
+
         const quint32 token = rail.prepare(QStringLiteral("wildos-winmode-word"), QStringLiteral("Word"), QString(), QStringLiteral("winword.exe"), 0,
                                            QStringLiteral("u1"), LaunchProgress::Opening);
         QVERIFY(rail.launchUpdating(QStringLiteral("u1"), QStringLiteral("Microsoft Edge")));
-        QVERIFY(rail.loadingWindow(token)->loadingSlow());
+        QCOMPARE(rail.opening(token).line, QStringLiteral("Opening Word"));
+        QVERIFY(rail.opening(token).detail.isEmpty());
         QVERIFY(logged(QStringLiteral("launch=u1 updating in Windows: Microsoft Edge")));
+        // Its usual time on this PC is short, and it has passed.
+        QVERIFY(rail.launchStage(QStringLiteral("u1"), LaunchProgress::Opening, 1, -1, {{QStringLiteral("opening"), 0.5}}));
+        QTRY_COMPARE_WITH_TIMEOUT(rail.opening(token).line, QStringLiteral("Word is taking longer than usual"), 15000);
+        QCOMPARE(rail.opening(token).detail, QStringLiteral("Windows is updating Microsoft Edge"));
+        QCOMPARE(buttons(rail.opening(token)), (QStringList{QStringLiteral("park"), QStringLiteral("cancel")}));
         QVERIFY(rail.launchUpdating(QStringLiteral("u1"), QString()));
-        QVERIFY(!rail.loadingWindow(token)->loadingSlow());
+        QVERIFY(rail.opening(token).detail.isEmpty());
         QVERIFY(!rail.launchUpdating(QStringLiteral("unknown"), QStringLiteral("Windows")));
+    }
+
+    // An app that opens quickly shows only its icon; the words come for one
+    // that has not opened after a moment.
+    void wordsWaitWhenWindowsIsReady()
+    {
+        Client client;
+        Rail rail(&client, 1.0);
+        const quint32 token = rail.prepare(QStringLiteral("wildos-winmode-word"), QStringLiteral("Word"), QString(), QStringLiteral("winword.exe"), 500,
+                                           QStringLiteral("q1"), LaunchProgress::Opening);
+        QVERIFY(!rail.opening(token).words);
+        QTest::qWait(1500);
+        QVERIFY(!rail.opening(token).words);
+        QTRY_VERIFY_WITH_TIMEOUT(rail.opening(token).words, 2000);
+        QVERIFY(!rail.loadingWindow(token)->isVisible());
+    }
+
+    // Nothing of the app is on screen before it has drawn, and then it is at
+    // Windows' own size.
+    void shownOnlyOnceDrawn()
+    {
+        Client client;
+        Rail rail(&client, 1.0);
+        Q_EMIT client.desktopSynced();
+        QSignalSpy results(&rail, &Rail::launchResult);
+        const QString notepad = QStringLiteral("C:\\Windows\\notepad.exe");
+        const quint32 token = rail.prepare(QStringLiteral("wildos-winmode-notepad"), QStringLiteral("Notepad"), QString(), notepad, 0, QStringLiteral("d1"),
+                                           LaunchProgress::Opening);
+        Q_EMIT client.windowChanged(created(0x200fd, 5, QSize(730, 410), QStringLiteral("Untitled - Notepad")));
+        Q_EMIT client.windowProcess(0x200fd, notepad, QString(), 8381);
+        RailWindow *w = rail.window(0x200fd);
+        QVERIFY(w && w->loading());
+        rail.setWindowApp(0x200fd, QStringLiteral("wildos-winmode-notepad"));
+        QTest::qWait(600);
+        QVERIFY(!w->isVisible());
+        Q_EMIT client.surfaceDamaged(0x200fd, 3, QRect(0, 0, 730, 410), QSize(730, 410));
+        QTRY_VERIFY_WITH_TIMEOUT(w->isVisible(), 1000);
+        QVERIFY(!w->loading());
+        QCOMPARE(w->size(), QSize(730, 410));
+        QCOMPARE(w->title(), QStringLiteral("Untitled - Notepad"));
+        QTRY_COMPARE_WITH_TIMEOUT(results.size(), 1, 5000);
+        QCOMPARE(results[0][1].toString(), QStringLiteral("visible"));
+        QVERIFY(!rail.loadingWindow(token));
+    }
+
+    // Cancelled once its window had come but not drawn: Windows is asked to
+    // close it and it never shows.
+    void cancelledBeforeItDraws()
+    {
+        Client client;
+        Rail rail(&client, 1.0);
+        Q_EMIT client.desktopSynced();
+        QSignalSpy results(&rail, &Rail::launchResult);
+        const QString notepad = QStringLiteral("C:\\Windows\\notepad.exe");
+        const quint32 token = rail.prepare(QStringLiteral("wildos-winmode-notepad"), QStringLiteral("Notepad"), QString(), notepad, 0, QStringLiteral("c1"),
+                                           LaunchProgress::Opening);
+        Q_EMIT client.windowChanged(created(0x200fe, 5, QSize(730, 410), QStringLiteral("Untitled - Notepad")));
+        Q_EMIT client.windowProcess(0x200fe, notepad, QString(), 8382);
+        rail.cancelledHere(token);
+        QVERIFY(rail.opening(token).line.isEmpty());
+        QTest::qWait(700);
+        Q_EMIT client.surfaceDamaged(0x200fe, 3, QRect(0, 0, 730, 410), QSize(730, 410));
+        QTest::qWait(500);
+        QVERIFY(!rail.window(0x200fe)->isVisible());
+        Q_EMIT client.windowDeleted(0x200fe);
+        QCOMPARE(results.size(), 1);
+        QCOMPARE(results[0][2].toString(), QStringLiteral("cancelled"));
     }
 
     // Exiting with a launch under way says so.
@@ -481,44 +577,6 @@ private Q_SLOTS:
         QVERIFY(logged(QStringLiteral("launch=a1 the connection to Windows ended while it was waiting: Windows ended it (ERRINFO_DISCONNECTED_BY_OTHERCONNECTION)")));
         QCOMPARE(results.size(), 1);
         QCOMPARE(results[0][2].toString(), QStringLiteral("connection_lost"));
-    }
-
-    // Arranged desktops ask whether a window KWin maps is a loading window
-    // and leave it out of the layout until it is the app's: each loading
-    // window is named once, by app and size, and is done once handed over.
-    void loadingWindowsNamedForLayouts()
-    {
-        Client client;
-        Rail rail(&client, 1.0);
-        Q_EMIT client.desktopSynced();
-        QSignalSpy done(&rail, &Rail::loadingDone);
-        const QString notepad = QStringLiteral("C:\\Windows\\notepad.exe");
-        const QString app = QStringLiteral("wildos-winmode-notepad");
-        const quint32 first = rail.prepare(app, QStringLiteral("Notepad"), QString(), notepad, 0, QStringLiteral("n1"), LaunchProgress::Opening);
-        const quint32 second = rail.prepare(app, QStringLiteral("Notepad"), QString(), notepad, 0, QStringLiteral("n2"), LaunchProgress::Opening);
-        RailWindow *a = rail.loadingWindow(first);
-        RailWindow *b = rail.loadingWindow(second);
-        QVERIFY(a && b && a->isVisible() && b->isVisible());
-
-        QCOMPARE(rail.loadingKey(QStringLiteral("wildos-winmode-paint"), a->width(), a->height()), quint64(0));
-        const quint64 one = rail.loadingKey(app, a->width(), a->height());
-        const quint64 two = rail.loadingKey(app, b->width(), b->height());
-        QVERIFY(one && two && one != two);
-        QVERIFY((one == a->placeKey() && two == b->placeKey()) || (one == b->placeKey() && two == a->placeKey()));
-
-        // The second launch ends without its app: its window goes, and the
-        // one left is named whatever size KWin gave it.
-        QVERIFY(rail.cancel(second, QStringLiteral("cancelled")));
-        QCOMPARE(rail.loadingKey(app, a->width() + 40, a->height() + 40), a->placeKey());
-
-        // Notepad's window takes the first loading window over.
-        Q_EMIT client.windowChanged(created(0x200fd, 5, a->size(), QStringLiteral("Untitled - Notepad")));
-        Q_EMIT client.windowProcess(0x200fd, notepad, QString(), 8381);
-        Q_EMIT client.surfaceDamaged(0x200fd, 3, QRect(QPoint(0, 0), a->size()), a->size());
-        QTRY_COMPARE_WITH_TIMEOUT(done.size(), 1, 3000);
-        QCOMPARE(done[0][0].toULongLong(), a->placeKey());
-        QVERIFY(!a->loading());
-        QCOMPARE(rail.loadingKey(app, a->width(), a->height()), quint64(0));
     }
 
     // Issue 202, 16 Dec: Affinity closed here, but Windows never closed it,

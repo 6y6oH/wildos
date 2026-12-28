@@ -3,7 +3,13 @@ wildos-rdp (0.1.55) trixie; urgency=medium
   * Windows apps open without a 2.5 second wait on a Windows with the
     November 2026 update (KB5132057), which sends nothing until Wild OS has
     said what it is (#391).
-  * A loading window says when an update inside Windows is slowing it down.
+  * A Windows app on its way shows as its own icon in the middle of the
+    screen, with one line saying what Windows is doing, and its window opens
+    out of the icon once it has something to show. This replaces the loading
+    window.
+  * It says when Windows is finishing its updates, or when an update inside
+    Windows is slowing the app down.
+  * An app that is slow can wait on the taskbar and opens by itself.
   * Switching your keyboard layout switches it in open Windows apps too.
 
  -- Wild OS Developers <dev@wildos.io>  Mon, 28 Dec 2026 18:00:00 +0000

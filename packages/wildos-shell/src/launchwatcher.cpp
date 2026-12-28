@@ -107,6 +107,11 @@ LaunchWatcher::LaunchWatcher(QObject *parent)
     loadState();
 }
 
+QString LaunchWatcher::iconOf(const QString &desktopId)
+{
+    return readDesktopEntry(desktopId).icon;
+}
+
 QString LaunchWatcher::normalise(const QString &key)
 {
     QString id = key;

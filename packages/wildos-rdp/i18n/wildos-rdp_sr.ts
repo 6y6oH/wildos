@@ -13,49 +13,6 @@
         </message>
     </context>
     <context>
-        <name>LoadingView</name>
-        <message>
-            <source>Still opening %1</source>
-            <translation>%1 се још отвара</translation>
-        </message>
-        <message>
-            <source>Opening %1</source>
-            <translation>Отвара се %1</translation>
-        </message>
-        <message>
-            <source>%1 · %2</source>
-            <translation>%1 · %2</translation>
-        </message>
-        <message>
-            <source>%1% done</source>
-            <translation>%1% готово</translation>
-        </message>
-        <message>
-            <source>Try again</source>
-            <translation>Покушај поново</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <translation>Затвори</translation>
-        </message>
-        <message>
-            <source>Cancel</source>
-            <translation>Откажи</translation>
-        </message>
-        <message>
-            <source>Show details</source>
-            <translation>Прикажи детаље</translation>
-        </message>
-        <message>
-            <source>End it and open again</source>
-            <translation>Заврши и поново отвори</translation>
-        </message>
-        <message>
-            <source>Keep waiting</source>
-            <translation>Настави да чекаш</translation>
-        </message>
-    </context>
-    <context>
         <name>Rail</name>
         <message>
             <source>%1 closed before it opened</source>
@@ -84,10 +41,6 @@
         <message>
             <source>Show it</source>
             <translation>Прикажи</translation>
-        </message>
-        <message>
-            <source>about %1 s left</source>
-            <translation>још око %1 с</translation>
         </message>
         <message>
             <source>%1 hasn't shown its window</source>
@@ -130,60 +83,8 @@
             <translation>Покретање Windows-а</translation>
         </message>
         <message>
-            <source>Getting Windows ready</source>
-            <translation>Припрема Windows-а</translation>
-        </message>
-        <message>
             <source>Reconnecting to Windows</source>
             <translation>Поновно повезивање са Windows-ом</translation>
-        </message>
-        <message>
-            <source>Signing in to Windows</source>
-            <translation>Пријављивање у Windows</translation>
-        </message>
-        <message>
-            <source>Starting %1 in Windows</source>
-            <translation>Покретање програма %1 у Windows-у</translation>
-        </message>
-        <message>
-            <source>Almost ready</source>
-            <translation>Скоро готово</translation>
-        </message>
-        <message>
-            <source>Starting Windows mode</source>
-            <translation>Покретање Windows режима</translation>
-        </message>
-        <message>
-            <source>Windows is taking longer than usual to start.</source>
-            <translation>Покретање Windows-а траје дуже него обично.</translation>
-        </message>
-        <message>
-            <source>Windows has started and is taking longer than usual to get ready.</source>
-            <translation>Windows је покренут и припрема траје дуже него обично.</translation>
-        </message>
-        <message>
-            <source>Signing in to Windows is taking longer than usual.</source>
-            <translation>Пријављивање у Windows траје дуже него обично.</translation>
-        </message>
-        <message>
-            <source>Windows is running, and %1 is taking longer than usual to start.</source>
-            <translation>Windows ради, а покретање програма %1 траје дуже него обично.</translation>
-        </message>
-        <message>
-            <source>%1 has started and is taking longer than usual to show its window.</source>
-            <translation>%1 се покренуо, а приказивање прозора траје дуже него обично.</translation>
-        </message>
-        <message>
-            <source>%1 is taking longer than usual to open.</source>
-            <translation>Отварање програма %1 траје дуже него обично.</translation>
-        </message>
-        <message>
-            <source>This usually takes about %1 s on this PC.</source>
-            <translation>На овом рачунару ово обично траје око %1 с.</translation>
-        </message>
-        <message>
-            <source>%1 will open as soon as it's ready.</source>
-            <translation>%1 ће се отворити чим буде спреман.</translation>
         </message>
         <message>
             <source>If it starts, it will still open here. You can also try again.</source>
@@ -216,6 +117,66 @@
         <message>
             <source>%1 is already running in Windows</source>
             <translation>%1 већ ради у Windows-у</translation>
+        </message>
+        <message>
+            <source>Signing in</source>
+            <translation>Пријављивање</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>Отвара се %1</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Откажи</translation>
+        </message>
+        <message>
+            <source>End it and open again</source>
+            <translation>Заврши и поново отвори</translation>
+        </message>
+        <message>
+            <source>Keep waiting</source>
+            <translation>Настави да чекаш</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Покушај поново</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Затвори</translation>
+        </message>
+        <message>
+            <source>Wait on the taskbar</source>
+            <translation>Чекај на траци задатака</translation>
+        </message>
+        <message>
+            <source>Windows is finishing its updates</source>
+            <translation>Windows завршава ажурирања</translation>
+        </message>
+        <message>
+            <source>%1 will open when they are done</source>
+            <translation>%1 ће се отворити када буду готова</translation>
+        </message>
+        <message>
+            <source>%1 is taking longer than usual</source>
+            <translation>%1 траје дуже него обично</translation>
+        </message>
+        <message>
+            <source>Windows is installing updates</source>
+            <translation>Windows инсталира ажурирања</translation>
+        </message>
+        <message>
+            <source>Windows is updating %1</source>
+            <translation>Windows ажурира %1</translation>
+        </message>
+        <message>
+            <source>Windows is still installing updates.</source>
+            <translation>Windows још инсталира ажурирања.</translation>
+        </message>
+        <message>
+            <source>Windows is still updating %1.</source>
+            <translation>Windows још ажурира %1.</translation>
         </message>
     </context>
     <context>

@@ -1,4 +1,5 @@
 #include "rail.h"
+#include "opening.h"
 #include "pointer.h"
 #include "railwindow.h"
 
@@ -67,6 +68,14 @@ constexpr int cancelledForMs = 120 * 1000;
 // A start handed to a copy of the app already running in the background
 // waits this long for that copy to show something.
 constexpr int handedWaitMs = 8000;
+// An app that opens within this shows only its icon, with no words.
+constexpr int quickMs = 2500;
+// After an app's window is shown, how long until it counts as open even
+// though nothing has asked it to draw.
+constexpr int shownWaitMs = 3000;
+// What the agent calls Windows finishing its updates as it starts, in place
+// of a product's name.
+const QString finishingUpdates = QStringLiteral("finishing");
 // How long after Windows first sends windows the client waits to hear that
 // its desktop sync is over.
 constexpr int syncWaitMs = 4000;
@@ -160,70 +169,20 @@ QString tr(const char *text)
     return QCoreApplication::translate("Rail", text);
 }
 
-// The line under the app's name while it opens.
+// The line under the icon.
 QString stageWords(LaunchProgress::Stage stage, const QString &app)
 {
     switch (stage) {
-    case LaunchProgress::Starting: return QCoreApplication::translate("Rail", "Starting Windows");
-    case LaunchProgress::Preparing: return QCoreApplication::translate("Rail", "Getting Windows ready");
-    case LaunchProgress::SigningIn: return QCoreApplication::translate("Rail", "Signing in to Windows");
-    case LaunchProgress::Opening: return QCoreApplication::translate("Rail", "Starting %1 in Windows").arg(app);
-    case LaunchProgress::Almost: return QCoreApplication::translate("Rail", "Almost ready");
-    case LaunchProgress::Unknown: break;
+    case LaunchProgress::Starting:
+    case LaunchProgress::Preparing: return QCoreApplication::translate("Rail", "Starting Windows");
+    case LaunchProgress::SigningIn: return QCoreApplication::translate("Rail", "Signing in");
+    default: return QCoreApplication::translate("Rail", "Opening %1").arg(app);
     }
-    return QCoreApplication::translate("Rail", "Starting Windows mode");
-}
-
-// Why a stage is taking longer, saying only what is known to be true.
-QString slowWords(LaunchProgress::Stage stage, const QString &app, double usual)
-{
-    QString why;
-    switch (stage) {
-    case LaunchProgress::Starting: why = QCoreApplication::translate("Rail", "Windows is taking longer than usual to start."); break;
-    case LaunchProgress::Preparing: why = QCoreApplication::translate("Rail", "Windows has started and is taking longer than usual to get ready."); break;
-    case LaunchProgress::SigningIn: why = QCoreApplication::translate("Rail", "Signing in to Windows is taking longer than usual."); break;
-    case LaunchProgress::Opening: why = QCoreApplication::translate("Rail", "Windows is running, and %1 is taking longer than usual to start.").arg(app); break;
-    case LaunchProgress::Almost: why = QCoreApplication::translate("Rail", "%1 has started and is taking longer than usual to show its window.").arg(app); break;
-    case LaunchProgress::Unknown: why = QCoreApplication::translate("Rail", "%1 is taking longer than usual to open.").arg(app); break;
-    }
-    if (usual >= 1) {
-        why += u' ' + QCoreApplication::translate("Rail", "This usually takes about %1 s on this PC.").arg(qRound(usual));
-    }
-    return why + u' ' + QCoreApplication::translate("Rail", "%1 will open as soon as it's ready.").arg(app);
-}
-
-QString updatingWords(const QString &product, const QString &app)
-{
-    const QString why = product == QLatin1String("Windows")
-        ? QCoreApplication::translate("Rail", "Windows is installing updates, which slows everything else down.")
-        : QCoreApplication::translate("Rail", "Windows is updating %1, which slows everything else down.").arg(product);
-    return why + u' ' + QCoreApplication::translate("Rail", "%1 will open as soon as it's ready.").arg(app);
 }
 
 QString settingsPath()
 {
     return QStandardPaths::writableLocation(QStandardPaths::GenericStateLocation) + QStringLiteral("/wildos/windows-mode-windows.ini");
-}
-
-QSize rememberedSize(const QString &appId)
-{
-    QSettings s(settingsPath(), QSettings::IniFormat);
-    const QSize size = s.value(appId + QStringLiteral("/size")).toSize();
-    if (size.isValid() && size.width() >= 200 && size.height() >= 150) {
-        return size;
-    }
-    const QScreen *screen = QGuiApplication::primaryScreen();
-    const QSize avail = screen ? screen->availableGeometry().size() : QSize(1280, 800);
-    return QSize(std::min(1100, avail.width() * 7 / 10), std::min(720, avail.height() * 7 / 10));
-}
-
-void rememberSize(const QString &appId, const QSize &size)
-{
-    if (appId.isEmpty() || appId == genericAppId || !size.isValid()) {
-        return;
-    }
-    QSettings s(settingsPath(), QSettings::IniFormat);
-    s.setValue(appId + QStringLiteral("/size"), size);
 }
 
 // Shows a window with the app id it belongs to; Qt reads the id from the
@@ -251,7 +210,9 @@ Rail::Rail(Client *client, double scale, QObject *parent)
     , m_client(client)
     , m_scale(scale)
     , m_cursor(Qt::ArrowCursor)
+    , m_opening(new Opening(this))
 {
+    connect(m_opening, &Opening::action, this, &Rail::openingAction);
     m_clock.start();
     m_tick.setInterval(1000);
     connect(&m_tick, &QTimer::timeout, this, &Rail::tick);
@@ -435,6 +396,9 @@ void Rail::setCursorAll(const QCursor &cursor)
 quint32 Rail::prepare(const QString &appId, const QString &title, const QString &icon, const QString &program, int delayMs, const QString &launchId,
                       LaunchProgress::Stage stage)
 {
+    // An app that may open at once still lifts its icon straight away: the
+    // words are what wait (openingState).
+    Q_UNUSED(delayMs)
     const quint32 token = m_nextToken++;
     auto *window = new RailWindow(this, m_client, appId.isEmpty() ? genericAppId : appId);
     window->setProperty("token", token);
@@ -443,7 +407,7 @@ quint32 Rail::prepare(const QString &appId, const QString &title, const QString 
     if (!themed.isNull()) {
         window->QWindow::setIcon(themed);
     }
-    window->startLoading(title, themed, rememberedSize(appId));
+    window->startLoading(title);
     Placeholder p;
     p.window = window;
     p.title = title;
@@ -476,20 +440,10 @@ quint32 Rail::prepare(const QString &appId, const QString &title, const QString 
     qInfo("wildos-rdp: launch=%s %s (%s) asked for as loading window %u, stage %s", qPrintable(l.id), qPrintable(title),
           qPrintable(p.program.isEmpty() ? QStringLiteral("program not named") : p.program), token,
           qPrintable(stage == LaunchProgress::Unknown ? QStringLiteral("unknown") : LaunchProgress::idOf(stage)));
-    refreshLaunch(token);
-
-    if (delayMs <= 0) {
-        showAs(window, 0x05);
-    } else {
-        // Board 9.12: an app that opens this quickly opens without the
-        // loader at all.
-        QPointer<RailWindow> guard(window);
-        QTimer::singleShot(delayMs, this, [guard] {
-            if (guard && guard->loading() && !guard->isVisible()) {
-                showAs(guard, 0x05);
-            }
-        });
-    }
+    m_opening->show(token, p.appId, title, themed, openingState(m_launches[token]));
+    // When words are due for one that did not open at once, and before the
+    // next tick.
+    QTimer::singleShot(quickMs, this, [this, token] { refreshLaunch(token); });
     return token;
 }
 
@@ -565,7 +519,7 @@ void Rail::reopenUnclosed(const QString &program)
     }
 }
 
-bool Rail::update(quint32 token, const QString &stage, const QString &reason, int percent, const QString &progress)
+bool Rail::update(quint32 token, const QString &stage, const QString &, int, const QString &)
 {
     if (token == 0) {
         // The connection's own loading window, which its caller has no
@@ -606,19 +560,14 @@ bool Rail::update(quint32 token, const QString &stage, const QString &reason, in
         if (toOpenWindow(token)) {
             return true;
         }
-        const QString title = l != m_launches.end() ? l->title : w->title();
-        w->setLoadingEnded(tr("%1 closed before it opened").arg(title), tr("It may have run into a problem. You can try opening it again."));
         if (l != m_launches.end()) {
+            l->heading = tr("%1 closed before it opened").arg(l->title);
+            l->why = tr("It may have run into a problem. You can try opening it again.");
             l->ended = true;
+            refreshLaunch(token);
             reportResult(token, QStringLiteral("failed"), QStringLiteral("closed"), 0);
         }
         return true;
-    }
-    if (!reason.isEmpty() && l != m_launches.end()) {
-        l->agentReason = reason;
-        l->agentPercent = percent;
-        l->agentProgress = progress;
-        refreshLaunch(token);
     }
     return true;
 }
@@ -697,14 +646,13 @@ bool Rail::launchStuck(const QString &launchId, const QString &state)
             return false;
         }
         l->stuck = state;
-        w->setLoadingAsking(tr("%1 is already running").arg(l->title),
-                            tr("%1 is already running in Windows but isn't showing a window.").arg(l->title) + u' '
-                                + tr("Ending it loses anything it hasn't saved."));
+        l->heading = tr("%1 is already running").arg(l->title);
+        l->why = tr("%1 is already running in Windows but isn't showing a window.").arg(l->title) + u' ' + tr("Ending it loses anything it hasn't saved.");
         qInfo("wildos-rdp: launch=%s asks whether to end the copy of %s already running in Windows with no window", qPrintable(l->id),
               qPrintable(l->title));
     } else if (state == QLatin1String("waiting") || state == QLatin1String("reopening")) {
         l->stuck.clear();
-        w->clearLoadingAsking();
+        l->heading.clear();
         if (state == QLatin1String("reopening")) {
             // Opening starts again: its usual time counts from now.
             l->progress.startAgain(m_clock.elapsed());
@@ -714,8 +662,8 @@ bool Rail::launchStuck(const QString &launchId, const QString &state)
     } else if (state == QLatin1String("not_ended")) {
         l->stuck.clear();
         l->ended = true;
-        w->setLoadingEnded(tr("%1 couldn't be ended").arg(l->title),
-                           tr("Windows didn't end it. Shut Windows down in Settings, then try again."));
+        l->heading = tr("%1 couldn't be ended").arg(l->title);
+        l->why = tr("Windows didn't end it. Shut Windows down in Settings, then try again.");
         qInfo("wildos-rdp: launch=%s the stuck copy of %s couldn't be ended", qPrintable(l->id), qPrintable(l->title));
     } else {
         return false;
@@ -732,9 +680,7 @@ void Rail::stuckChoice(quint32 token, const QString &action)
     }
     const bool end = action == QLatin1String("end_and_reopen");
     qInfo("wildos-rdp: launch=%s %s", qPrintable(l->id), end ? "End it and open again" : "Keep waiting");
-    if (RailWindow *w = loadingWindow(token)) {
-        w->clearLoadingAsking();
-    }
+    l->heading.clear();
     if (end) {
         l->stuck = QStringLiteral("ending");
     } else {
@@ -768,15 +714,6 @@ QString Rail::launchTag(quint32 token) const
     return l == m_launches.cend() ? QStringLiteral("launch=none") : QStringLiteral("launch=") + l->id;
 }
 
-void Rail::loadingShown(quint32 token)
-{
-    auto it = m_placeholders.find(token);
-    if (it != m_placeholders.end() && it->age.isValid()) {
-        Q_EMIT loadingVisible(token, it->age.elapsed());
-        it->age.invalidate();
-    }
-}
-
 bool Rail::cancel(quint32 token, const QString &reason, quint32 shown)
 {
     auto it = m_placeholders.find(token);
@@ -786,9 +723,9 @@ bool Rail::cancel(quint32 token, const QString &reason, quint32 shown)
     Placeholder p = *it;
     m_placeholders.erase(it);
     if (p.window) {
-        p.window->hide();
         p.window->deleteLater();
     }
+    m_opening->finish(token, reason == QLatin1String("cancelled"));
     qInfo("wildos-rdp: %s loading window %u closes: %s", qPrintable(launchTag(token)), token, qPrintable(reason));
     if (reason == QLatin1String("window")) {
         reportResult(token, QStringLiteral("visible"), QString(), shown);
@@ -805,15 +742,33 @@ bool Rail::cancel(quint32 token, const QString &reason, quint32 shown)
     // given) ends with its window.
     if (const auto l = m_launches.constFind(token); l != m_launches.cend()) {
         m_launchTokens.remove(l->id);
-        taskbar(l->appId, -1, false);
+        taskbar(l->appId, false);
         m_launches.erase(l);
     }
     Q_EMIT loadingFinished(token, reason == QLatin1String("retry") ? QStringLiteral("cancelled") : reason, shown);
     return true;
 }
 
+void Rail::openingAction(quint32 token, const QString &action)
+{
+    if (action == QLatin1String("cancel")) {
+        cancelledHere(token);
+    } else if (action == QLatin1String("retry")) {
+        retryRequested(token);
+    } else {
+        stuckChoice(token, action);
+    }
+}
+
 void Rail::cancelledHere(quint32 token)
 {
+    if (RailWindow *w = m_loadingByToken.value(token); w && w->loading()) {
+        // Its window came and has not drawn yet: that window is closed,
+        // never having been shown.
+        m_opening->finish(token, true);
+        closeUnseen(w->remoteId(), w->title());
+        return;
+    }
     const auto it = m_placeholders.constFind(token);
     const QString program = it != m_placeholders.cend() ? it->program : QString();
     if (cancel(token, QStringLiteral("cancelled")) && !program.isEmpty()) {
@@ -821,14 +776,6 @@ void Rail::cancelledHere(quint32 token)
         // comes rather than appear after the person said no.
         m_cancelled[program].append(QDateTime::currentMSecsSinceEpoch() + cancelledForMs);
     }
-}
-
-void Rail::detailsRequested(quint32 token)
-{
-    if (const auto l = m_launches.constFind(token); l != m_launches.cend()) {
-        Q_EMIT launchAction(l->id, QStringLiteral("details"));
-    }
-    Q_EMIT loadingDetails(token);
 }
 
 void Rail::retryRequested(quint32 token)
@@ -1266,8 +1213,7 @@ void Rail::realize(quint32 id)
     }
     RailWindow *w = nullptr;
     bool adopted = false;
-    // The window of a launch (taken by its loading window, or opened before
-    // the loading window was due): never the window of a cancelled one.
+    // The launch this window is the answer to: never a cancelled one.
     quint32 launch = 0;
     const bool early = m_preexisting.contains(id);
     if (topLevel && appSized && shown && !closingOwner && fullMonitor < 0 && (!m_placeholders.isEmpty() || !m_cancelled.isEmpty())) {
@@ -1288,23 +1234,6 @@ void Rail::realize(quint32 id)
             return;
         }
         w = takePlaceholder(id, s.title, early);
-        if (w && !w->isVisible()) {
-            // The app opened before its loading window was due (board 9.12):
-            // it opens on its own, with the loading window's app id.
-            const quint32 token = w->property("token").toUInt();
-            QString app = w->appId();
-            if (app == genericAppId && m_processes.contains(id)) {
-                // A loading window that did not know its app: the program's.
-                app = QStringLiteral("windows-") + m_processes.value(id).section(u'.', 0, 0);
-            }
-            m_adopted.remove(token);
-            w->deleteLater();
-            w = nullptr;
-            m_apps.insert(id, app);
-            launch = token;
-            log(id, QStringLiteral("opened before loading window %1 was due; %2").arg(token).arg(launchTag(token)));
-            Q_EMIT loadingFinished(token, QStringLiteral("window"), id);
-        }
         if (w) {
             adopted = true;
             w->adopt(id);
@@ -1318,6 +1247,14 @@ void Rail::realize(quint32 id)
                 m_apps.insert(id, w->appId());
             }
             launch = w->property("token").toUInt();
+            if (auto l = m_launches.find(launch); l != m_launches.end()) {
+                // It came after the launch was given up on, or while the
+                // question about a stuck copy was up.
+                l->heading.clear();
+                l->stuck.clear();
+                l->ended = false;
+                refreshLaunch(launch);
+            }
             log(id, QStringLiteral("takes over loading window %1 (%2); %3").arg(launch).arg(w->appId(), launchTag(launch)));
             if (auto l = m_launches.find(launch); l != m_launches.end() && l->progress.advance(LaunchProgress::Almost, m_clock.elapsed())) {
                 refreshLaunch(launch);
@@ -1365,10 +1302,6 @@ void Rail::realize(quint32 id)
     }
     if (adopted) {
         m_loadingByToken.insert(w->property("token").toUInt(), w);
-        if (!(s.style & WS_THICKFRAME) && !(s.style & WS_MAXIMIZE)) {
-            // Its own size, next time, from the start.
-            rememberSize(w->appId(), w->logicalSize(s.size));
-        }
         w->beginHandoff();
         return;
     }
@@ -1378,15 +1311,7 @@ void Rail::realize(quint32 id)
     if (topLevel && appSized && shown && !closingOwner && !launch && takeCancelled(m_processes.value(id))) {
         log(id, QStringLiteral("belongs to a launch cancelled on its loading window; closed without being shown"));
         m_notShown.insert(id, QStringLiteral("closed on sight: its launch was cancelled on its loading window"));
-        Closing c;
-        c.since.start();
-        c.title = s.title;
-        c.pid = m_pids.value(id);
-        c.hidden = true;
-        c.unwanted = true;
-        m_closing.insert(id, c);
-        m_client->sysCommand(id, SC_CLOSE);
-        QTimer::singleShot(closeEndMs, this, [this, id] { closeUnanswered(id, true); });
+        closeUnseen(id, s.title);
         return;
     }
     log(id, QStringLiteral("shown as %1 (%2)")
@@ -1501,7 +1426,7 @@ void Rail::offerPlace(RailWindow *w, quint32 state)
     o.window = w;
     o.appId = w->appId();
     o.size = w->size();
-    // A loading window, or one Windows shows maximised or full screen, has
+    // One Windows shows maximised or full screen, has
     // no place of Windows' own to go to; it is still offered, so moves to
     // it are heard.
     if (w->remoteId() && !w->loading() && w->frame().isValid() && state != 0x03 && !w->remoteFullScreen()) {
@@ -1539,11 +1464,6 @@ QString Rail::takePlace(const QString &appId, int width, int height)
     } else {
         out.insert(QStringLiteral("key"), QString::number(o.window->placeKey()));
     }
-    if (o.window->loading()) {
-        // Centred on the screen the person is using, never at a place kept
-        // from an earlier window.
-        out.insert(QStringLiteral("loading"), true);
-    }
     if (o.hasPlace) {
         out.insert(QStringLiteral("x"), o.at.x());
         out.insert(QStringLiteral("y"), o.at.y());
@@ -1552,48 +1472,6 @@ QString Rail::takePlace(const QString &appId, int width, int height)
         }
     }
     return QString::fromUtf8(QJsonDocument(out).toJson(QJsonDocument::Compact));
-}
-
-quint64 Rail::loadingKey(const QString &appId, int width, int height)
-{
-    QList<RailWindow *> candidates;
-    for (const Placeholder &p : std::as_const(m_placeholders)) {
-        if (p.window && p.window->loading()) {
-            candidates.append(p.window);
-        }
-    }
-    for (const QPointer<RailWindow> &w : std::as_const(m_loadingByToken)) {
-        if (w && w->loading() && !candidates.contains(w)) {
-            candidates.append(w);
-        }
-    }
-    m_loadingNamed.removeIf([&candidates](quint64 key) {
-        return std::none_of(candidates.cbegin(), candidates.cend(), [key](RailWindow *w) { return w->placeKey() == key; });
-    });
-    RailWindow *best = nullptr;
-    int bestOff = 0;
-    int count = 0;
-    for (RailWindow *w : std::as_const(candidates)) {
-        if (!w->isVisible() || w->appId() != appId) {
-            continue;
-        }
-        ++count;
-        int off = std::abs(w->width() - width) + std::abs(w->height() - height);
-        if (m_loadingNamed.contains(w->placeKey())) {
-            off += 100000;
-        }
-        if (!best || off < bestOff) {
-            best = w;
-            bestOff = off;
-        }
-    }
-    // With two of the app's loading windows up, the size tells them apart;
-    // with one, it is that one even if KWin gave it another size.
-    if (!best || (count > 1 && bestOff % 100000 > 8)) {
-        return 0;
-    }
-    m_loadingNamed.insert(best->placeKey());
-    return best->placeKey();
 }
 
 void Rail::placed(quint64 key, const QPoint &at)
@@ -1877,9 +1755,6 @@ void Rail::giveBack(RailWindow *w)
     p.window = w;
     m_placeholders.insert(token, p);
     w->unadopt();
-    if (w->windowStates() & Qt::WindowMinimized) {
-        w->showNormal();
-    }
     if (auto l = m_launches.find(token); l != m_launches.end()) {
         l->progress.reopen(m_clock.elapsed());
         l->hiddenChecked = false;
@@ -1973,19 +1848,41 @@ void Rail::windowDrawn(RailWindow *w)
     }
 }
 
-void Rail::handedOver(RailWindow *w)
+void Rail::appReady(RailWindow *w)
 {
     const quint32 token = w->property("token").toUInt();
-    log(w->remoteId(), QStringLiteral("handed over from loading window %1; %2").arg(token).arg(launchTag(token)));
+    const quint32 id = w->remoteId();
+    QPointer<RailWindow> guard(w);
+    m_opening->open(token, [this, guard, id] {
+        // It may have gone or been hidden in the moment KWin took.
+        if (guard && guard->loading() && guard->remoteId() == id && !m_closing.contains(id)) {
+            putOnScreen(guard);
+        }
+    });
+}
+
+void Rail::putOnScreen(RailWindow *w)
+{
+    const quint32 token = w->property("token").toUInt();
+    const quint32 id = w->remoteId();
+    log(id, QStringLiteral("has drawn; on screen in place of loading window %1; %2").arg(token).arg(launchTag(token)));
     m_adopted.remove(token);
     m_loadingByToken.remove(token);
-    m_loadingNamed.remove(w->placeKey());
-    Q_EMIT loadingDone(w->placeKey());
-    // On screen with a picture, it is open now; one not drawn yet is open
-    // when it has drawn (windowDrawn).
-    if (w->hasPicture() && m_launches.contains(token)) {
-        reportResult(token, QStringLiteral("visible"), QString(), w->remoteId());
+    w->stopLoading();
+    const RailOrder s = m_pending.value(id).state;
+    if (RailWindow *owner = m_windows.value(s.owner); owner && owner->isVisible()) {
+        w->setTransientParent(owner);
     }
+    showAs(w, s.showState);
+    m_opening->opened(token);
+    // Open once it has drawn on screen (windowDrawn); one that opens
+    // minimised or on another desktop is never asked to draw.
+    QPointer<RailWindow> guard(w);
+    QTimer::singleShot(shownWaitMs, this, [this, guard, token, id] {
+        if (guard && guard->isVisible() && guard->remoteId() == id && m_launches.contains(token) && !m_placeholders.contains(token)) {
+            reportResult(token, QStringLiteral("visible"), QString(), id);
+        }
+    });
 }
 
 void Rail::setWindowApp(quint32 id, const QString &appId)
@@ -2000,6 +1897,11 @@ void Rail::setWindowApp(quint32 id, const QString &appId)
         return;
     }
     if (!w->isVisible()) {
+        if (w->loading()) {
+            // Shown once it has drawn.
+            w->setAppId(appId);
+            return;
+        }
         w->setProperty("appIdPending", false);
         const QString saved = w->appId();
         if (saved != appId) {
@@ -2070,9 +1972,6 @@ void Rail::deleted(quint32 id)
     RailWindow *w = m_windows.take(id);
     if (!w) {
         return;
-    }
-    if (!w->isPopup() && w->isVisible() && !m_trayWindows.contains(id)) {
-        rememberSize(w->appId(), w->size());
     }
     // Popups of this window go with it.
     for (RailWindow *other : std::as_const(m_windows)) {
@@ -2256,6 +2155,19 @@ void Rail::savePlacement(const QString &appId, const QPoint &at)
     s.setValue(appId + QStringLiteral("/place"), at);
 }
 
+void Rail::closeUnseen(quint32 id, const QString &title)
+{
+    Closing c;
+    c.since.start();
+    c.title = title;
+    c.pid = m_pids.value(id);
+    c.hidden = true;
+    c.unwanted = true;
+    m_closing.insert(id, c);
+    m_client->sysCommand(id, SC_CLOSE);
+    QTimer::singleShot(closeEndMs, this, [this, id] { closeUnanswered(id, true); });
+}
+
 void Rail::closeRequested(RailWindow *w)
 {
     // Windows is told at once and the window stays exactly as it is for the
@@ -2412,6 +2324,12 @@ void Rail::reopen(quint32 id)
     RailWindow *w = m_windows.value(id);
     const RailOrder s = m_pending.value(id).state;
     if (w && s.showState != stateHidden && !m_cloaked.contains(id)) {
+        if (w->loading()) {
+            // Cancelled before it was shown, and now asking: it is an
+            // ordinary window from here.
+            putOnScreen(w);
+            return;
+        }
         log(id, QStringLiteral("still open after its close; shown again"));
         showAs(w, s.showState);
         w->requestActivate();
@@ -2493,7 +2411,8 @@ void Rail::reportResult(quint32 token, const QString &result, const QString &rea
         l->overdue = true;
         return;
     }
-    taskbar(l->appId, -1, false);
+    m_opening->finish(token, false);
+    taskbar(l->appId, false);
     m_launchTokens.remove(l->id);
     m_launches.erase(l);
 }
@@ -2537,6 +2456,60 @@ void Rail::tick()
     }
 }
 
+Opening::State Rail::openingState(const Launch &l) const
+{
+    const qint64 now = m_clock.elapsed();
+    const LaunchProgress::Stage stage = l.progress.stage();
+    const Opening::Button cancel{QStringLiteral("cancel"), tr("Cancel")};
+    Opening::State s;
+    s.escape = cancel.id;
+    s.words = true;
+    if (!l.heading.isEmpty()) {
+        s.line = l.heading;
+        s.detail = l.why;
+        s.ring = false;
+        if (l.stuck == QLatin1String("asking")) {
+            s.buttons = {{QStringLiteral("end_and_reopen"), tr("End it and open again")}, {QStringLiteral("keep_waiting"), tr("Keep waiting")}};
+        } else {
+            s.buttons = {{QStringLiteral("retry"), tr("Try again")}, {cancel.id, tr("Close")}};
+        }
+        return s;
+    }
+    if (l.stuck == QLatin1String("ending")) {
+        s.line = tr("Ending %1 in Windows").arg(l.title);
+        return s;
+    }
+    if (l.reconnecting || m_lostAt.isValid()) {
+        s.line = tr("Reconnecting to Windows");
+        return s;
+    }
+    if (l.handedAt >= 0) {
+        s.line = tr("%1 is already running in Windows").arg(l.title);
+        return s;
+    }
+    const Opening::Button park{QStringLiteral("park"), tr("Wait on the taskbar")};
+    if (l.updating == finishingUpdates) {
+        s.line = tr("Windows is finishing its updates");
+        s.detail = tr("%1 will open when they are done").arg(l.title);
+        s.buttons = {park, cancel};
+    } else if (l.progress.slow(now)) {
+        s.line = tr("%1 is taking longer than usual").arg(l.title);
+        if (l.updating == QLatin1String("Windows")) {
+            s.detail = tr("Windows is installing updates");
+        } else if (!l.updating.isEmpty()) {
+            s.detail = tr("Windows is updating %1").arg(l.updating);
+        }
+        s.buttons = {park, cancel};
+    } else {
+        s.line = stageWords(stage, l.title);
+        // With Windows awake most apps are open before the words would be
+        // read.
+        const bool windowsReady = stage == LaunchProgress::Unknown || stage >= LaunchProgress::Opening;
+        s.words = !windowsReady || l.worded || now - l.begunAt >= quickMs;
+    }
+    return s;
+}
+
 void Rail::refreshLaunch(quint32 token)
 {
     auto l = m_launches.find(token);
@@ -2545,58 +2518,26 @@ void Rail::refreshLaunch(quint32 token)
     }
     const qint64 now = m_clock.elapsed();
     const LaunchProgress::Stage stage = l->progress.stage();
-    const int left = l->progress.remaining(now);
-    const bool ending = l->stuck == QLatin1String("ending");
-    const bool handed = l->handedAt >= 0;
-    const QString words = ending                                  ? tr("Ending %1 in Windows").arg(l->title)
-                          : l->reconnecting || m_lostAt.isValid() ? tr("Reconnecting to Windows")
-                          : handed                                ? tr("%1 is already running in Windows").arg(l->title)
-                                                                  : stageWords(stage, l->title);
-    const QString extra = left >= 2 && !ending ? tr("about %1 s left").arg(left) : QString();
-    const int percent = l->agentPercent >= 0 ? l->agentPercent : l->progress.percent(now);
-    RailWindow *w = loadingWindow(token);
-    // The question about a stuck copy stays as it is until it is answered.
-    if (w && w->loading() && l->stuck != QLatin1String("asking")) {
-        if (words != l->words || extra != l->extra) {
-            l->words = words;
-            l->extra = extra;
-            w->setLoadingStatus(words, extra);
+    if (l->heading.isEmpty() && l->stuck.isEmpty()) {
+        const bool slow = l->progress.slow(now);
+        if (slow && !l->slowChecked && stage >= LaunchProgress::Opening) {
+            // Opening is slow: the app may already have a window that
+            // Windows keeps hidden.
+            l->slowChecked = true;
+            checkHidden(token, false);
         }
-        if (!l->overdue && !l->ended) {
-            // An update is said as soon as it is known, not only once the
-            // stage has run past its usual time.
-            const bool updating = !l->updating.isEmpty();
-            const bool slow = !ending && (updating || l->progress.slow(now));
-            if (slow && !l->slowChecked && stage >= LaunchProgress::Opening) {
-                // Opening is slow: the app may already have a window that
-                // Windows keeps hidden.
-                l->slowChecked = true;
-                checkHidden(token, false);
-            }
+        if (slow != l->slow) {
+            l->slow = slow;
             if (slow) {
-                const QString reason = updating ? updatingWords(l->updating, l->title)
-                                       : stage == LaunchProgress::Unknown && !l->agentReason.isEmpty()
-                                           ? l->agentReason
-                                           : slowWords(stage, l->title, l->progress.expected(stage));
-                // Past its usual time the estimate says nothing: only a
-                // measure the agent has (a download) gets a bar.
-                if (reason != l->reason || l->agentPercent != l->percent) {
-                    l->reason = reason;
-                    l->percent = l->agentPercent;
-                    w->setLoadingReason(reason, l->agentPercent, l->agentProgress);
-                }
-            }
-            if (slow != l->slow) {
-                l->slow = slow;
-                if (slow) {
-                    qInfo("wildos-rdp: launch=%s %s is taking longer than usual (%.1f s in it)", qPrintable(l->id),
-                          qPrintable(stage == LaunchProgress::Unknown ? QStringLiteral("opening") : LaunchProgress::idOf(stage)), l->progress.inStage(now));
-                }
-                w->setLoadingSlow(slow);
+                qInfo("wildos-rdp: launch=%s %s is taking longer than usual (%.1f s in it)", qPrintable(l->id),
+                      qPrintable(stage == LaunchProgress::Unknown ? QStringLiteral("opening") : LaunchProgress::idOf(stage)), l->progress.inStage(now));
             }
         }
     }
-    taskbar(l->appId, l->overdue || l->ended ? -1 : percent, l->overdue || l->ended);
+    const Opening::State state = openingState(*l);
+    l->worded |= state.words;
+    m_opening->update(token, state);
+    taskbar(l->appId, l->overdue || l->ended);
 }
 
 void Rail::overdue(quint32 token)
@@ -2629,15 +2570,14 @@ void Rail::overdue(quint32 token)
         }
     }
     if (!running && !l->updating.isEmpty()) {
-        why = l->updating == QLatin1String("Windows") ? tr("Windows is still installing updates.") : tr("Windows is still updating %1.").arg(l->updating);
+        why = l->updating == QLatin1String("Windows") || l->updating == finishingUpdates ? tr("Windows is still installing updates.") : tr("Windows is still updating %1.").arg(l->updating);
     }
     why += u' ' + tr("If it starts, it will still open here. You can also try again.");
     qInfo("wildos-rdp: launch=%s overdue at %.1f s since the click, stage %s: %s", qPrintable(l->id), l->progress.sinceClick(m_clock.elapsed()),
           qPrintable(stage == LaunchProgress::Unknown ? QStringLiteral("unknown") : LaunchProgress::idOf(stage)),
           running ? "the app is running in Windows with nothing shown" : "nothing from the app");
-    if (RailWindow *w = loadingWindow(token); w && w->loading()) {
-        w->setLoadingEnded(heading, why);
-    }
+    l->heading = heading;
+    l->why = why;
     l->overdue = true;
     refreshLaunch(token);
     reportResult(token, QStringLiteral("failed"), running ? QStringLiteral("hidden") : QStringLiteral("no_window"), hidden);
@@ -2702,30 +2642,21 @@ quint32 Rail::checkHidden(quint32 token, bool retry)
     return best;
 }
 
-void Rail::taskbar(const QString &appId, int percent, bool urgent)
+void Rail::taskbar(const QString &appId, bool urgent)
 {
-    if (appId.isEmpty() || appId == genericAppId) {
+    if (appId.isEmpty() || appId == genericAppId || urgent == m_taskbar.contains(appId)) {
         return;
     }
-    const QPair<int, bool> now(percent, urgent);
-    const auto before = m_taskbar.constFind(appId);
-    if ((before == m_taskbar.cend() && percent < 0 && !urgent) || (before != m_taskbar.cend() && *before == now)) {
-        return;
-    }
-    if (percent < 0 && !urgent) {
-        m_taskbar.remove(appId);
+    if (urgent) {
+        m_taskbar.insert(appId);
     } else {
-        m_taskbar.insert(appId, now);
+        m_taskbar.remove(appId);
     }
-    // The Unity launcher API, which the taskbar's buttons follow: progress
-    // across the app's button while it opens, and attention when it needs
-    // the person.
+    // The Unity launcher API, which the taskbar's buttons follow: attention
+    // when a launch needs the person.
     QDBusMessage update = QDBusMessage::createSignal(QStringLiteral("/org/wildos/RemoteApp/LauncherEntry"), QStringLiteral("com.canonical.Unity.LauncherEntry"),
                                                      QStringLiteral("Update"));
-    QVariantMap properties{{QStringLiteral("progress"), std::clamp(percent, 0, 100) / 100.0},
-                           {QStringLiteral("progress-visible"), percent >= 0},
-                           {QStringLiteral("urgent"), urgent}};
-    update << QStringLiteral("application://%1.desktop").arg(appId) << properties;
+    update << QStringLiteral("application://%1.desktop").arg(appId) << QVariantMap{{QStringLiteral("urgent"), urgent}};
     QDBusConnection::sessionBus().send(update);
 }
 

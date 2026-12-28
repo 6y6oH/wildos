@@ -27,8 +27,8 @@ namespace KWin
 static constexpr qreal s_width = 3.0;
 static constexpr qreal s_edgeWidth = 1.0;
 static constexpr qreal s_edgeAlpha = 0.35;
-// wildos-rdp's loading window draws its own corners at this.
-static constexpr qreal s_loadingRadius = 12.0;
+// For a window with a shape of its own, such as a splash screen.
+static constexpr qreal s_shapedRadius = 12.0;
 // The accent called Dusk, and Settings' default too (accesscore.cpp).
 static constexpr QRgb s_defaultColour = 0xfff2a08a;
 
@@ -144,7 +144,7 @@ qreal WindowsBorderEffect::radiusFor(EffectWindow *w) const
     if (cut.isValid()) {
         return cut.toReal();
     }
-    return WildOS::isSolid(w->window()) ? 0.0 : s_loadingRadius;
+    return WildOS::isSolid(w->window()) ? 0.0 : s_shapedRadius;
 }
 
 QRectF WindowsBorderEffect::ringRect(EffectWindow *w, const QRectF &frame) const

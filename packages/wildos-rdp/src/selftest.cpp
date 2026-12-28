@@ -60,24 +60,6 @@ void startSelfTest(Rail *rail, Client *client)
     if (text.isEmpty() && click.isEmpty() && dump.isEmpty()) {
         return;
     }
-    if (!dump.isEmpty()) {
-        // The loading window every quarter of a second while it is up, at
-        // a 4K laptop's 2.25 scale.
-        QObject::connect(rail, &Rail::loadingVisible, rail, [=](quint32 token) {
-            QDir().mkpath(dump);
-            auto *frames = new QTimer(rail);
-            auto count = std::make_shared<int>(0);
-            QObject::connect(frames, &QTimer::timeout, rail, [=] {
-                RailWindow *w = rail->loadingWindow(token);
-                if (!w || !w->loading() || ++*count > 120) {
-                    frames->deleteLater();
-                    return;
-                }
-                w->loadingSnapshot(1.5).save(dump + QStringLiteral("/loading-%1-%2.png").arg(token).arg(*count, 3, 10, QLatin1Char('0')));
-            });
-            frames->start(250);
-        });
-    }
     QObject::connect(rail, &Rail::windowShown, rail, [=](quint32 id) {
         static bool started = false;
         if (started) {

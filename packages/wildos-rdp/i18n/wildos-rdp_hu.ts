@@ -13,49 +13,6 @@
         </message>
     </context>
     <context>
-        <name>LoadingView</name>
-        <message>
-            <source>Still opening %1</source>
-            <translation>Még nyílik: %1</translation>
-        </message>
-        <message>
-            <source>Opening %1</source>
-            <translation>Megnyitás: %1</translation>
-        </message>
-        <message>
-            <source>%1 · %2</source>
-            <translation>%1 · %2</translation>
-        </message>
-        <message>
-            <source>%1% done</source>
-            <translation>%1% kész</translation>
-        </message>
-        <message>
-            <source>Try again</source>
-            <translation>Próbálja újra</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <translation>Bezárás</translation>
-        </message>
-        <message>
-            <source>Cancel</source>
-            <translation>Mégse</translation>
-        </message>
-        <message>
-            <source>Show details</source>
-            <translation>Részletek megjelenítése</translation>
-        </message>
-        <message>
-            <source>End it and open again</source>
-            <translation>Leállítás és újbóli megnyitás</translation>
-        </message>
-        <message>
-            <source>Keep waiting</source>
-            <translation>Várakozás tovább</translation>
-        </message>
-    </context>
-    <context>
         <name>Rail</name>
         <message>
             <source>%1 closed before it opened</source>
@@ -84,10 +41,6 @@
         <message>
             <source>Show it</source>
             <translation>Megjelenítés</translation>
-        </message>
-        <message>
-            <source>about %1 s left</source>
-            <translation>kb. %1 mp van hátra</translation>
         </message>
         <message>
             <source>%1 hasn't shown its window</source>
@@ -130,60 +83,8 @@
             <translation>Windows indítása</translation>
         </message>
         <message>
-            <source>Getting Windows ready</source>
-            <translation>Windows előkészítése</translation>
-        </message>
-        <message>
             <source>Reconnecting to Windows</source>
             <translation>Újracsatlakozás a Windowshoz</translation>
-        </message>
-        <message>
-            <source>Signing in to Windows</source>
-            <translation>Bejelentkezés a Windowsba</translation>
-        </message>
-        <message>
-            <source>Starting %1 in Windows</source>
-            <translation>%1 indítása a Windowsban</translation>
-        </message>
-        <message>
-            <source>Almost ready</source>
-            <translation>Mindjárt kész</translation>
-        </message>
-        <message>
-            <source>Starting Windows mode</source>
-            <translation>Windows-mód indítása</translation>
-        </message>
-        <message>
-            <source>Windows is taking longer than usual to start.</source>
-            <translation>A Windows indítása a szokásosnál tovább tart.</translation>
-        </message>
-        <message>
-            <source>Windows has started and is taking longer than usual to get ready.</source>
-            <translation>A Windows elindult, és az előkészítése a szokásosnál tovább tart.</translation>
-        </message>
-        <message>
-            <source>Signing in to Windows is taking longer than usual.</source>
-            <translation>A Windowsba való bejelentkezés a szokásosnál tovább tart.</translation>
-        </message>
-        <message>
-            <source>Windows is running, and %1 is taking longer than usual to start.</source>
-            <translation>A Windows fut, és %1 indítása a szokásosnál tovább tart.</translation>
-        </message>
-        <message>
-            <source>%1 has started and is taking longer than usual to show its window.</source>
-            <translation>%1 elindult, és az ablaka megjelenítése a szokásosnál tovább tart.</translation>
-        </message>
-        <message>
-            <source>%1 is taking longer than usual to open.</source>
-            <translation>%1 megnyitása a szokásosnál tovább tart.</translation>
-        </message>
-        <message>
-            <source>This usually takes about %1 s on this PC.</source>
-            <translation>Ezen a gépen ez általában kb. %1 mp.</translation>
-        </message>
-        <message>
-            <source>%1 will open as soon as it's ready.</source>
-            <translation>%1 megnyílik, amint elkészült.</translation>
         </message>
         <message>
             <source>If it starts, it will still open here. You can also try again.</source>
@@ -216,6 +117,66 @@
         <message>
             <source>%1 is already running in Windows</source>
             <translation>A(z) %1 már fut a Windowsban</translation>
+        </message>
+        <message>
+            <source>Signing in</source>
+            <translation>Bejelentkezés</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>Megnyitás: %1</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Mégse</translation>
+        </message>
+        <message>
+            <source>End it and open again</source>
+            <translation>Leállítás és újbóli megnyitás</translation>
+        </message>
+        <message>
+            <source>Keep waiting</source>
+            <translation>Várakozás tovább</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Próbálja újra</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Bezárás</translation>
+        </message>
+        <message>
+            <source>Wait on the taskbar</source>
+            <translation>Várakozás a tálcán</translation>
+        </message>
+        <message>
+            <source>Windows is finishing its updates</source>
+            <translation>A Windows befejezi a frissítéseit</translation>
+        </message>
+        <message>
+            <source>%1 will open when they are done</source>
+            <translation>A(z) %1 megnyílik, amint elkészültek</translation>
+        </message>
+        <message>
+            <source>%1 is taking longer than usual</source>
+            <translation>A(z) %1 a szokásosnál tovább tart</translation>
+        </message>
+        <message>
+            <source>Windows is installing updates</source>
+            <translation>A Windows frissítéseket telepít</translation>
+        </message>
+        <message>
+            <source>Windows is updating %1</source>
+            <translation>A Windows frissíti: %1</translation>
+        </message>
+        <message>
+            <source>Windows is still installing updates.</source>
+            <translation>A Windows még mindig frissítéseket telepít.</translation>
+        </message>
+        <message>
+            <source>Windows is still updating %1.</source>
+            <translation>A Windows még mindig frissíti: %1.</translation>
         </message>
     </context>
     <context>

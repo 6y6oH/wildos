@@ -225,6 +225,24 @@ class AgentLaunches(unittest.TestCase):
         self.assertEqual(told()[-1], (lid, ""))
         self.assertEqual(launch["info"]["updating"], "Microsoft Edge")
 
+    def test_windows_finishing_its_updates_is_told_apart_from_a_busy_update(self):
+        a = self.agent()
+        a.launch(r"C:\firefox.exe", [], "Firefox", "firefox", lambda m: None)
+        (lid, launch), = a.pending.items()
+        told = lambda: [s[1] for s in a.remote.sent if s[0] == "launch_updating"]
+        a.host_signal(None, None, None, None, "WakeStage", GLib_tuple(json.dumps({"stage": "preparing", "updates": True})))
+        self.assertEqual(told()[-1], (lid, "finishing"))
+        a.host["vm"] = "running"
+        a.asked.clear()
+        # Its installer still at work is the same news.
+        a.ask_updates(launch)
+        a.asked.pop()[2]({"type": "updates", "busy": ["Windows"]})
+        self.assertEqual(told()[-1], (lid, "finishing"))
+        a.ask_updates(launch)
+        a.asked.pop()[2]({"type": "updates", "busy": []})
+        self.assertEqual(told()[-1], (lid, ""))
+        self.assertEqual(launch["info"]["updating"], "Windows")
+
     def test_only_wildos_rdp_says_the_app_opened(self):
         a = self.agent("Running", Conn(True, True))
         a.host["vm"] = "running"

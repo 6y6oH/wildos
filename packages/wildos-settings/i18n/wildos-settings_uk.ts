@@ -26510,6 +26510,30 @@
             <source>Windows couldn't start because the drive it's kept on wasn't there</source>
             <translation>Windows не вдалося запустити, бо диск, на якому вона зберігається, був відсутній</translation>
         </message>
+        <message>
+            <source>Windows updates</source>
+            <translation>Оновлення Windows</translation>
+        </message>
+        <message>
+            <source>Installing updates now. Your Windows apps still open, a little slower.</source>
+            <translation>Зараз встановлюються оновлення. Програми Windows усе одно відкриваються, трохи повільніше.</translation>
+        </message>
+        <message>
+            <source>Installed once a week while no Windows app is open and your PC is plugged in</source>
+            <translation>Встановлюються раз на тиждень, коли не відкрито жодної програми Windows і комп'ютер підключено до мережі</translation>
+        </message>
+        <message>
+            <source>Installed only when you do it in the Windows desktop, under Settings &gt; Windows Update</source>
+            <translation>Встановлюються, лише коли ви робите це на робочому столі Windows, у Settings &gt; Windows Update</translation>
+        </message>
+        <message>
+            <source>I'll install them</source>
+            <translation>Встановлю самостійно</translation>
+        </message>
+        <message>
+            <source>Every week</source>
+            <translation>Щотижня</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

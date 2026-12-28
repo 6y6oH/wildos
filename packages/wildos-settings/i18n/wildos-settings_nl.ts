@@ -26492,6 +26492,30 @@
             <source>Windows couldn't start because the drive it's kept on wasn't there</source>
             <translation>Windows kan niet starten omdat de schijf waarop het staat er niet was</translation>
         </message>
+        <message>
+            <source>Windows updates</source>
+            <translation>Windows-updates</translation>
+        </message>
+        <message>
+            <source>Installing updates now. Your Windows apps still open, a little slower.</source>
+            <translation>Er worden nu updates geïnstalleerd. Je Windows-apps openen nog steeds, iets langzamer.</translation>
+        </message>
+        <message>
+            <source>Installed once a week while no Windows app is open and your PC is plugged in</source>
+            <translation>Eén keer per week geïnstalleerd als er geen Windows-app open is en je pc op netstroom is aangesloten</translation>
+        </message>
+        <message>
+            <source>Installed only when you do it in the Windows desktop, under Settings &gt; Windows Update</source>
+            <translation>Alleen geïnstalleerd als je het zelf doet op het Windows-bureaublad, onder Settings &gt; Windows Update</translation>
+        </message>
+        <message>
+            <source>I'll install them</source>
+            <translation>Ik installeer ze zelf</translation>
+        </message>
+        <message>
+            <source>Every week</source>
+            <translation>Elke week</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

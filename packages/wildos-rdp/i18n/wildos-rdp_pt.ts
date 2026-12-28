@@ -13,49 +13,6 @@
         </message>
     </context>
     <context>
-        <name>LoadingView</name>
-        <message>
-            <source>Still opening %1</source>
-            <translation>Ainda a abrir %1</translation>
-        </message>
-        <message>
-            <source>Opening %1</source>
-            <translation>A abrir %1</translation>
-        </message>
-        <message>
-            <source>%1 · %2</source>
-            <translation>%1 · %2</translation>
-        </message>
-        <message>
-            <source>%1% done</source>
-            <translation>%1% concluído</translation>
-        </message>
-        <message>
-            <source>Try again</source>
-            <translation>Tentar novamente</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <translation>Fechar</translation>
-        </message>
-        <message>
-            <source>Cancel</source>
-            <translation>Cancelar</translation>
-        </message>
-        <message>
-            <source>Show details</source>
-            <translation>Mostrar detalhes</translation>
-        </message>
-        <message>
-            <source>End it and open again</source>
-            <translation>Terminar e abrir novamente</translation>
-        </message>
-        <message>
-            <source>Keep waiting</source>
-            <translation>Continuar a aguardar</translation>
-        </message>
-    </context>
-    <context>
         <name>Rail</name>
         <message>
             <source>%1 closed before it opened</source>
@@ -84,10 +41,6 @@
         <message>
             <source>Show it</source>
             <translation>Mostrar</translation>
-        </message>
-        <message>
-            <source>about %1 s left</source>
-            <translation>cerca de %1 s restantes</translation>
         </message>
         <message>
             <source>%1 hasn't shown its window</source>
@@ -130,60 +83,8 @@
             <translation>A iniciar o Windows</translation>
         </message>
         <message>
-            <source>Getting Windows ready</source>
-            <translation>A preparar o Windows</translation>
-        </message>
-        <message>
             <source>Reconnecting to Windows</source>
             <translation>A ligar novamente ao Windows</translation>
-        </message>
-        <message>
-            <source>Signing in to Windows</source>
-            <translation>A iniciar sessão no Windows</translation>
-        </message>
-        <message>
-            <source>Starting %1 in Windows</source>
-            <translation>A iniciar %1 no Windows</translation>
-        </message>
-        <message>
-            <source>Almost ready</source>
-            <translation>Quase pronto</translation>
-        </message>
-        <message>
-            <source>Starting Windows mode</source>
-            <translation>A iniciar o Modo Windows</translation>
-        </message>
-        <message>
-            <source>Windows is taking longer than usual to start.</source>
-            <translation>O Windows está a demorar mais do que o habitual a iniciar.</translation>
-        </message>
-        <message>
-            <source>Windows has started and is taking longer than usual to get ready.</source>
-            <translation>O Windows já iniciou e está a demorar mais do que o habitual a ficar pronto.</translation>
-        </message>
-        <message>
-            <source>Signing in to Windows is taking longer than usual.</source>
-            <translation>Iniciar sessão no Windows está a demorar mais do que o habitual.</translation>
-        </message>
-        <message>
-            <source>Windows is running, and %1 is taking longer than usual to start.</source>
-            <translation>O Windows está em execução, e %1 está a demorar mais do que o habitual a iniciar.</translation>
-        </message>
-        <message>
-            <source>%1 has started and is taking longer than usual to show its window.</source>
-            <translation>%1 já iniciou e está a demorar mais do que o habitual a mostrar a janela.</translation>
-        </message>
-        <message>
-            <source>%1 is taking longer than usual to open.</source>
-            <translation>%1 está a demorar mais do que o habitual a abrir.</translation>
-        </message>
-        <message>
-            <source>This usually takes about %1 s on this PC.</source>
-            <translation>Neste PC, isto costuma demorar cerca de %1 s.</translation>
-        </message>
-        <message>
-            <source>%1 will open as soon as it's ready.</source>
-            <translation>%1 vai abrir assim que estiver pronto.</translation>
         </message>
         <message>
             <source>If it starts, it will still open here. You can also try again.</source>
@@ -216,6 +117,66 @@
         <message>
             <source>%1 is already running in Windows</source>
             <translation>%1 já está em execução no Windows</translation>
+        </message>
+        <message>
+            <source>Signing in</source>
+            <translation>A iniciar sessão</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>A abrir %1</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Cancelar</translation>
+        </message>
+        <message>
+            <source>End it and open again</source>
+            <translation>Terminar e abrir novamente</translation>
+        </message>
+        <message>
+            <source>Keep waiting</source>
+            <translation>Continuar a aguardar</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Tentar novamente</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Fechar</translation>
+        </message>
+        <message>
+            <source>Wait on the taskbar</source>
+            <translation>Esperar na barra de tarefas</translation>
+        </message>
+        <message>
+            <source>Windows is finishing its updates</source>
+            <translation>O Windows está a terminar as atualizações</translation>
+        </message>
+        <message>
+            <source>%1 will open when they are done</source>
+            <translation>%1 abrirá quando terminarem</translation>
+        </message>
+        <message>
+            <source>%1 is taking longer than usual</source>
+            <translation>%1 está a demorar mais do que o habitual</translation>
+        </message>
+        <message>
+            <source>Windows is installing updates</source>
+            <translation>O Windows está a instalar atualizações</translation>
+        </message>
+        <message>
+            <source>Windows is updating %1</source>
+            <translation>O Windows está a atualizar %1</translation>
+        </message>
+        <message>
+            <source>Windows is still installing updates.</source>
+            <translation>O Windows ainda está a instalar atualizações.</translation>
+        </message>
+        <message>
+            <source>Windows is still updating %1.</source>
+            <translation>O Windows ainda está a atualizar %1.</translation>
         </message>
     </context>
     <context>

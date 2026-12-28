@@ -13,49 +13,6 @@
         </message>
     </context>
     <context>
-        <name>LoadingView</name>
-        <message>
-            <source>Still opening %1</source>
-            <translation>%1 wordt nog geopend</translation>
-        </message>
-        <message>
-            <source>Opening %1</source>
-            <translation>%1 openen</translation>
-        </message>
-        <message>
-            <source>%1 · %2</source>
-            <translation>%1 · %2</translation>
-        </message>
-        <message>
-            <source>%1% done</source>
-            <translation>%1% klaar</translation>
-        </message>
-        <message>
-            <source>Try again</source>
-            <translation>Opnieuw proberen</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <translation>Sluiten</translation>
-        </message>
-        <message>
-            <source>Cancel</source>
-            <translation>Annuleren</translation>
-        </message>
-        <message>
-            <source>Show details</source>
-            <translation>Details tonen</translation>
-        </message>
-        <message>
-            <source>End it and open again</source>
-            <translation>Beëindigen en opnieuw openen</translation>
-        </message>
-        <message>
-            <source>Keep waiting</source>
-            <translation>Blijven wachten</translation>
-        </message>
-    </context>
-    <context>
         <name>Rail</name>
         <message>
             <source>%1 closed before it opened</source>
@@ -84,10 +41,6 @@
         <message>
             <source>Show it</source>
             <translation>Tonen</translation>
-        </message>
-        <message>
-            <source>about %1 s left</source>
-            <translation>nog ongeveer %1 s</translation>
         </message>
         <message>
             <source>%1 hasn't shown its window</source>
@@ -130,60 +83,8 @@
             <translation>Windows opstarten</translation>
         </message>
         <message>
-            <source>Getting Windows ready</source>
-            <translation>Windows klaarmaken</translation>
-        </message>
-        <message>
             <source>Reconnecting to Windows</source>
             <translation>Opnieuw verbinden met Windows</translation>
-        </message>
-        <message>
-            <source>Signing in to Windows</source>
-            <translation>Aanmelden bij Windows</translation>
-        </message>
-        <message>
-            <source>Starting %1 in Windows</source>
-            <translation>%1 starten in Windows</translation>
-        </message>
-        <message>
-            <source>Almost ready</source>
-            <translation>Bijna klaar</translation>
-        </message>
-        <message>
-            <source>Starting Windows mode</source>
-            <translation>Windows-modus starten</translation>
-        </message>
-        <message>
-            <source>Windows is taking longer than usual to start.</source>
-            <translation>Windows doet er langer dan normaal over om op te starten.</translation>
-        </message>
-        <message>
-            <source>Windows has started and is taking longer than usual to get ready.</source>
-            <translation>Windows is opgestart en doet er langer dan normaal over om klaar te zijn.</translation>
-        </message>
-        <message>
-            <source>Signing in to Windows is taking longer than usual.</source>
-            <translation>Aanmelden bij Windows duurt langer dan normaal.</translation>
-        </message>
-        <message>
-            <source>Windows is running, and %1 is taking longer than usual to start.</source>
-            <translation>Windows draait en %1 doet er langer dan normaal over om te starten.</translation>
-        </message>
-        <message>
-            <source>%1 has started and is taking longer than usual to show its window.</source>
-            <translation>%1 is gestart en doet er langer dan normaal over om het venster te tonen.</translation>
-        </message>
-        <message>
-            <source>%1 is taking longer than usual to open.</source>
-            <translation>%1 doet er langer dan normaal over om te openen.</translation>
-        </message>
-        <message>
-            <source>This usually takes about %1 s on this PC.</source>
-            <translation>Op deze pc duurt dit meestal ongeveer %1 s.</translation>
-        </message>
-        <message>
-            <source>%1 will open as soon as it's ready.</source>
-            <translation>%1 wordt geopend zodra het klaar is.</translation>
         </message>
         <message>
             <source>If it starts, it will still open here. You can also try again.</source>
@@ -216,6 +117,66 @@
         <message>
             <source>%1 is already running in Windows</source>
             <translation>%1 is al geopend in Windows</translation>
+        </message>
+        <message>
+            <source>Signing in</source>
+            <translation>Aanmelden</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>%1 openen</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Annuleren</translation>
+        </message>
+        <message>
+            <source>End it and open again</source>
+            <translation>Beëindigen en opnieuw openen</translation>
+        </message>
+        <message>
+            <source>Keep waiting</source>
+            <translation>Blijven wachten</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Opnieuw proberen</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Sluiten</translation>
+        </message>
+        <message>
+            <source>Wait on the taskbar</source>
+            <translation>Wachten op de taakbalk</translation>
+        </message>
+        <message>
+            <source>Windows is finishing its updates</source>
+            <translation>Windows rondt zijn updates af</translation>
+        </message>
+        <message>
+            <source>%1 will open when they are done</source>
+            <translation>%1 wordt geopend zodra ze klaar zijn</translation>
+        </message>
+        <message>
+            <source>%1 is taking longer than usual</source>
+            <translation>%1 duurt langer dan normaal</translation>
+        </message>
+        <message>
+            <source>Windows is installing updates</source>
+            <translation>Windows installeert updates</translation>
+        </message>
+        <message>
+            <source>Windows is updating %1</source>
+            <translation>Windows werkt %1 bij</translation>
+        </message>
+        <message>
+            <source>Windows is still installing updates.</source>
+            <translation>Windows installeert nog steeds updates.</translation>
+        </message>
+        <message>
+            <source>Windows is still updating %1.</source>
+            <translation>Windows werkt %1 nog steeds bij.</translation>
         </message>
     </context>
     <context>

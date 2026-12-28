@@ -32,7 +32,6 @@ class Window;
 namespace WildOS
 {
 
-class LoadingWindows;
 class TilingBus;
 
 // Arrange windows automatically (Settings > Multitasking): each desktop on
@@ -107,8 +106,6 @@ private:
         bool moving = false;
         // Off the view of a scrolling strip, parked below every screen.
         bool parked = false;
-        // wildos-rdp has been asked whether it is a loading window.
-        bool askedLoading = false;
         QList<QMetaObject::Connection> connections;
     };
 
@@ -118,7 +115,6 @@ private:
     void saveLayouts();
     void watch(KWin::Window *window);
     void forget(KWin::Window *window);
-    void askLoading(KWin::Window *window);
     bool tileable(KWin::Window *window) const;
     bool takesPart(KWin::Window *window) const;
     QString areaKey(const KWin::VirtualDesktop *desktop, const KWin::Output *output) const;
@@ -173,7 +169,6 @@ private:
     QString m_lastActive;
     QTimer m_syncTimer;
     std::unique_ptr<TilingBus> m_bus;
-    LoadingWindows *m_loading = nullptr;
     std::vector<std::unique_ptr<QAction>> m_actions;
 };
 

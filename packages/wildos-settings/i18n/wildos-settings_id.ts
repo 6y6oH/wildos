@@ -26474,6 +26474,30 @@
             <source>Windows couldn't start because the drive it's kept on wasn't there</source>
             <translation>Windows tidak dapat dimulai karena drive tempatnya disimpan tidak ada</translation>
         </message>
+        <message>
+            <source>Windows updates</source>
+            <translation>Pembaruan Windows</translation>
+        </message>
+        <message>
+            <source>Installing updates now. Your Windows apps still open, a little slower.</source>
+            <translation>Pembaruan sedang dipasang. Aplikasi Windows Anda tetap bisa dibuka, sedikit lebih lambat.</translation>
+        </message>
+        <message>
+            <source>Installed once a week while no Windows app is open and your PC is plugged in</source>
+            <translation>Dipasang seminggu sekali saat tidak ada aplikasi Windows yang terbuka dan PC Anda tersambung ke listrik</translation>
+        </message>
+        <message>
+            <source>Installed only when you do it in the Windows desktop, under Settings &gt; Windows Update</source>
+            <translation>Hanya dipasang saat Anda melakukannya di desktop Windows, di Settings &gt; Windows Update</translation>
+        </message>
+        <message>
+            <source>I'll install them</source>
+            <translation>Saya pasang sendiri</translation>
+        </message>
+        <message>
+            <source>Every week</source>
+            <translation>Setiap minggu</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

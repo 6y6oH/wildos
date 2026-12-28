@@ -41,6 +41,9 @@ public:
     // or without ".desktop"), or with this launcher URL.
     Q_INVOKABLE bool isStarting(const QString &key) const;
 
+    // The icon in an app's desktop entry.
+    static QString iconOf(const QString &desktopId);
+
 Q_SIGNALS:
     void launchesChanged();
 

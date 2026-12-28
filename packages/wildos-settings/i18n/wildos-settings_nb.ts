@@ -26492,6 +26492,30 @@
             <source>Windows couldn't start because the drive it's kept on wasn't there</source>
             <translation>Windows kunne ikke starte fordi stasjonen det ligger på, ikke var der</translation>
         </message>
+        <message>
+            <source>Windows updates</source>
+            <translation>Windows-oppdateringer</translation>
+        </message>
+        <message>
+            <source>Installing updates now. Your Windows apps still open, a little slower.</source>
+            <translation>Oppdateringer installeres nå. Windows-appene dine åpnes fortsatt, bare litt tregere.</translation>
+        </message>
+        <message>
+            <source>Installed once a week while no Windows app is open and your PC is plugged in</source>
+            <translation>Installeres én gang i uken når ingen Windows-app er åpen og PC-en er koblet til strøm</translation>
+        </message>
+        <message>
+            <source>Installed only when you do it in the Windows desktop, under Settings &gt; Windows Update</source>
+            <translation>Installeres bare når du gjør det på Windows-skrivebordet, under Settings &gt; Windows Update</translation>
+        </message>
+        <message>
+            <source>I'll install them</source>
+            <translation>Jeg installerer dem selv</translation>
+        </message>
+        <message>
+            <source>Every week</source>
+            <translation>Hver uke</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

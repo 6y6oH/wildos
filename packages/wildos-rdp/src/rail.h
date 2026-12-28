@@ -2,6 +2,7 @@
 
 #include "client.h"
 #include "launchprogress.h"
+#include "opening.h"
 
 #include <QCursor>
 #include <QElapsedTimer>
@@ -18,8 +19,9 @@ class QScreen;
 class RailWindow;
 
 // The windows of the one RemoteApp session: one RailWindow per Windows
-// window, the loading windows waiting for their app, and which Windows
-// window each loading window turns into.
+// window, the ones waiting off the screen for their app (each called a
+// loading window here, by its token) with the opening screen shown for
+// them, and which Windows window each turns into.
 class Rail : public QObject
 {
     Q_OBJECT
@@ -61,11 +63,11 @@ public:
     // pictures of the pointer are at that scale too.
     void pointerOver(double scale);
 
-    // Shows a loading window for an app, at once or after `delayMs` if the
-    // app has not opened by then. `program` is the app's program (a Windows
-    // path or file name): the first app window from it takes the loading
-    // window over, and every window from it gets the app's id. Returns the
-    // loading window's token.
+    // An app is on its way: its opening screen shows and a loading window
+    // waits for it. `program` is the app's program (a Windows path or file
+    // name): the first app window from it takes the loading window over, and
+    // every window from it gets the app's id. Returns the loading window's
+    // token. `delayMs` is no longer used.
     // `launchId` is the agent's id for the launch (every log line and the
     // result carry it); `stage` where the launch is when it comes.
     quint32 prepare(const QString &appId, const QString &title, const QString &icon, const QString &program = {}, int delayMs = 0,
@@ -103,7 +105,7 @@ public:
     // Closes a loading window that is still waiting. `shown` is the window
     // the app showed instead, when that is why.
     bool cancel(quint32 token, const QString &reason, quint32 shown = 0);
-    // Cancel or Close on the loading window: the person no longer wants
+    // Cancel or Close on the opening screen: the person no longer wants
     // the app, so a window it opens in the next while is closed unseen.
     void cancelledHere(quint32 token);
     // Whether Windows is running or paused, from the agent: a connection
@@ -135,6 +137,8 @@ public:
         RailWindow *w = m_placeholders.value(token).window;
         return w ? w : m_loadingByToken.value(token).data();
     }
+    // What the opening screen says for a loading window.
+    Opening::State opening(quint32 token) const { return m_opening->state(token); }
     QList<quint32> windowIds() const { return m_windows.keys(); }
     const QCursor &cursor() const { return m_cursor; }
 
@@ -157,11 +161,6 @@ public:
     // it; empty when nothing waits for that app and size.
     QString takePlace(const QString &appId, int width, int height);
     void placed(quint64 key, const QPoint &at);
-    // The key (RailWindow::placeKey) of the loading window KWin has just
-    // mapped for this app at about this size, or 0 when it is not one.
-    // Arranged desktops leave a loading window out of their layout until
-    // loadingDone.
-    quint64 loadingKey(const QString &appId, int width, int height);
     // Tells Windows where the window is here, if it thinks otherwise.
     void syncPosition(RailWindow *window);
 
@@ -169,16 +168,14 @@ public:
     void windowActivated(RailWindow *window, bool active);
     // Our close (taskbar, Alt+F4): off the screen now, Windows told after.
     void closeRequested(RailWindow *window);
-    void loadingShown(quint32 token);
-    void detailsRequested(quint32 token);
     void retryRequested(quint32 token);
     // The answer to launchStuck's question: "end_and_reopen" or
     // "keep_waiting", passed on to the agent as a launch action.
     void stuckChoice(quint32 token, const QString &action);
     // A window's first picture is on screen.
     void windowDrawn(RailWindow *window);
-    // A loading window has become its app's window and takes input.
-    void handedOver(RailWindow *window);
+    // The app's window has drawn and can go on screen.
+    void appReady(RailWindow *window);
 
     // A line in the connection log about one window.
     void log(quint32 id, const QString &what) const;
@@ -200,9 +197,6 @@ Q_SIGNALS:
     // A loading window finished: "window" when its app's window took it
     // over, "timeout", "cancelled" or "ended" otherwise.
     void loadingFinished(quint32 token, const QString &reason, quint32 id);
-    void loadingVisible(quint32 token, qint64 milliseconds);
-    // "Show details" on a loading window that is taking longer.
-    void loadingDetails(quint32 token);
     void loadingRetry(quint32 token);
     // A window closed here that Windows has not closed, with nothing unsaved
     // in it, and its program has no other window: it can be ended.
@@ -211,12 +205,10 @@ Q_SIGNALS:
     // with why ("hidden", "no_window", "closed", "connection_lost",
     // "cancelled"); seconds since the click.
     void launchResult(const QString &launchId, const QString &result, const QString &reason, quint32 window, double seconds);
-    // Try again ("retry"), Show details ("details"), or the answer to the
+    // Try again ("retry"), or the answer to the
     // question about a stuck copy ("end_and_reopen", "keep_waiting").
     void launchAction(const QString &launchId, const QString &action);
     void windowsStateChanged();
-    // The loading window with this key is its app's window now.
-    void loadingDone(quint64 key);
 
 public Q_SLOTS:
     void notificationAction(uint notification, const QString &action);
@@ -233,6 +225,8 @@ private:
     void stepAsideFor(quint32 id);
     void desktopSynced();
     void hideClosing(quint32 id);
+    // Closes the window of a launch the person cancelled, never shown.
+    void closeUnseen(quint32 id, const QString &title);
     void setCursorAll(const QCursor &cursor);
     void sendWorkAreas();
 
@@ -268,12 +262,14 @@ private:
         QString program;
         QString title;
         QString appId;
-        // What the agent said in words, for a launch whose stage is unknown.
-        QString agentReason;
-        int agentPercent = -1;
-        // What is updating itself in Windows meanwhile ("Microsoft Edge").
+        // What is updating itself in Windows meanwhile ("Microsoft Edge",
+        // or "Windows"), or "finishing" while Windows finishes its own
+        // updates as it starts.
         QString updating;
-        QString agentProgress;
+        // A message that needs the person, in place of the stage: why the
+        // app didn't open, or the question about a stuck copy.
+        QString heading;
+        QString why;
         // The program ended before it showed anything (the agent said so).
         bool ended = false;
         // When the program handed the start to a copy of itself already
@@ -291,11 +287,8 @@ private:
         quint32 hidden = 0;
         bool hiddenChecked = false;
         bool slowChecked = false;
-        // What the loading window and the taskbar were last given.
-        QString words;
-        QString extra;
-        QString reason;
-        int percent = -2;
+        // Its words have been shown, so they stay.
+        bool worded = false;
         bool slow = false;
     };
     QHash<quint32, Launch> m_launches;
@@ -304,16 +297,19 @@ private:
     QTimer m_tick;
     void tick();
     void refreshLaunch(quint32 token);
+    // What the opening screen says for a launch now.
+    Opening::State openingState(const Launch &launch) const;
+    void openingAction(quint32 token, const QString &action);
+    void putOnScreen(RailWindow *window);
     void overdue(quint32 token);
     // Looks for a window of the launch's app that Windows keeps hidden and
     // asks Windows to show it; returns it, or 0.
     quint32 checkHidden(quint32 token, bool retry);
     void reportResult(quint32 token, const QString &result, const QString &reason, quint32 window);
     QString launchTag(quint32 token) const;
-    // The app's taskbar button: progress while it opens, attention when it
-    // needs the person.
-    void taskbar(const QString &appId, int percent, bool urgent);
-    QHash<QString, QPair<int, bool>> m_taskbar;
+    // Attention on the app's taskbar button, when it needs the person.
+    void taskbar(const QString &appId, bool urgent);
+    QSet<QString> m_taskbar;
     QHash<quint32, qint64> m_createdAt;
     qint64 m_idleSince = -1;
 
@@ -354,6 +350,7 @@ private:
     QList<quint32> m_zOrder;
     quint32 m_active = 0;
     QCursor m_cursor;
+    Opening *m_opening;
 
     struct Placeholder {
         QPointer<RailWindow> window;
@@ -391,9 +388,6 @@ private:
     };
     QList<PlaceOffer> m_offers;
     QHash<quint64, QPointer<RailWindow>> m_placeKeys;
-    // Loading windows loadingKey has named, so two of one app at one size
-    // are each named once.
-    QSet<quint64> m_loadingNamed;
     QPoint toLocal(const QRect &frame, bool *ok) const;
     QPoint toRemote(const QPoint &local, const QScreen *screen, bool *ok) const;
     QHash<quint32, Placeholder> m_adopted;

@@ -26492,6 +26492,30 @@
             <source>Windows couldn't start because the drive it's kept on wasn't there</source>
             <translation>Windows शुरू नहीं हो सका क्योंकि जिस ड्राइव पर वह रखा है, वह मौजूद नहीं थी</translation>
         </message>
+        <message>
+            <source>Windows updates</source>
+            <translation>Windows अपडेट</translation>
+        </message>
+        <message>
+            <source>Installing updates now. Your Windows apps still open, a little slower.</source>
+            <translation>अभी अपडेट इंस्टॉल हो रहे हैं। आपके Windows ऐप फिर भी खुलेंगे, थोड़ा धीरे।</translation>
+        </message>
+        <message>
+            <source>Installed once a week while no Windows app is open and your PC is plugged in</source>
+            <translation>हफ़्ते में एक बार इंस्टॉल होते हैं, जब कोई Windows ऐप खुला न हो और आपका पीसी बिजली से जुड़ा हो</translation>
+        </message>
+        <message>
+            <source>Installed only when you do it in the Windows desktop, under Settings &gt; Windows Update</source>
+            <translation>केवल तभी इंस्टॉल होते हैं जब आप Windows डेस्कटॉप में Settings &gt; Windows Update से ऐसा करें</translation>
+        </message>
+        <message>
+            <source>I'll install them</source>
+            <translation>खुद इंस्टॉल करना है</translation>
+        </message>
+        <message>
+            <source>Every week</source>
+            <translation>हर हफ़्ते</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

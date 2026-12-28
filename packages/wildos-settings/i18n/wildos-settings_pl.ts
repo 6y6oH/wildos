@@ -26510,6 +26510,30 @@
             <source>Windows couldn't start because the drive it's kept on wasn't there</source>
             <translation>System Windows nie mógł się uruchomić, bo brakowało dysku, na którym się znajduje</translation>
         </message>
+        <message>
+            <source>Windows updates</source>
+            <translation>Aktualizacje systemu Windows</translation>
+        </message>
+        <message>
+            <source>Installing updates now. Your Windows apps still open, a little slower.</source>
+            <translation>Trwa instalowanie aktualizacji. Aplikacje Windows nadal się otwierają, tylko trochę wolniej.</translation>
+        </message>
+        <message>
+            <source>Installed once a week while no Windows app is open and your PC is plugged in</source>
+            <translation>Instalowane raz w tygodniu, gdy żadna aplikacja Windows nie jest otwarta, a komputer jest podłączony do zasilania</translation>
+        </message>
+        <message>
+            <source>Installed only when you do it in the Windows desktop, under Settings &gt; Windows Update</source>
+            <translation>Instalowane tylko wtedy, gdy zrobisz to na pulpicie Windows, w Settings &gt; Windows Update</translation>
+        </message>
+        <message>
+            <source>I'll install them</source>
+            <translation>Zainstaluję je samodzielnie</translation>
+        </message>
+        <message>
+            <source>Every week</source>
+            <translation>Co tydzień</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

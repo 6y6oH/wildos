@@ -13,49 +13,6 @@
         </message>
     </context>
     <context>
-        <name>LoadingView</name>
-        <message>
-            <source>Still opening %1</source>
-            <translation>Se deschide încă %1</translation>
-        </message>
-        <message>
-            <source>Opening %1</source>
-            <translation>Se deschide %1</translation>
-        </message>
-        <message>
-            <source>%1 · %2</source>
-            <translation>%1 · %2</translation>
-        </message>
-        <message>
-            <source>%1% done</source>
-            <translation>%1% gata</translation>
-        </message>
-        <message>
-            <source>Try again</source>
-            <translation>Încercați din nou</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <translation>Închidere</translation>
-        </message>
-        <message>
-            <source>Cancel</source>
-            <translation>Anulare</translation>
-        </message>
-        <message>
-            <source>Show details</source>
-            <translation>Afișare detalii</translation>
-        </message>
-        <message>
-            <source>End it and open again</source>
-            <translation>Închide și deschide din nou</translation>
-        </message>
-        <message>
-            <source>Keep waiting</source>
-            <translation>Așteaptă în continuare</translation>
-        </message>
-    </context>
-    <context>
         <name>Rail</name>
         <message>
             <source>%1 closed before it opened</source>
@@ -84,10 +41,6 @@
         <message>
             <source>Show it</source>
             <translation>Afișați-o</translation>
-        </message>
-        <message>
-            <source>about %1 s left</source>
-            <translation>mai durează aproximativ %1 s</translation>
         </message>
         <message>
             <source>%1 hasn't shown its window</source>
@@ -130,60 +83,8 @@
             <translation>Se pornește Windows</translation>
         </message>
         <message>
-            <source>Getting Windows ready</source>
-            <translation>Se pregătește Windows</translation>
-        </message>
-        <message>
             <source>Reconnecting to Windows</source>
             <translation>Reconectare la Windows</translation>
-        </message>
-        <message>
-            <source>Signing in to Windows</source>
-            <translation>Conectare la Windows</translation>
-        </message>
-        <message>
-            <source>Starting %1 in Windows</source>
-            <translation>Se pornește %1 în Windows</translation>
-        </message>
-        <message>
-            <source>Almost ready</source>
-            <translation>Aproape gata</translation>
-        </message>
-        <message>
-            <source>Starting Windows mode</source>
-            <translation>Se pornește Modul Windows</translation>
-        </message>
-        <message>
-            <source>Windows is taking longer than usual to start.</source>
-            <translation>Pornirea Windows durează mai mult decât de obicei.</translation>
-        </message>
-        <message>
-            <source>Windows has started and is taking longer than usual to get ready.</source>
-            <translation>Windows a pornit, iar pregătirea durează mai mult decât de obicei.</translation>
-        </message>
-        <message>
-            <source>Signing in to Windows is taking longer than usual.</source>
-            <translation>Conectarea la Windows durează mai mult decât de obicei.</translation>
-        </message>
-        <message>
-            <source>Windows is running, and %1 is taking longer than usual to start.</source>
-            <translation>Windows rulează, iar pornirea %1 durează mai mult decât de obicei.</translation>
-        </message>
-        <message>
-            <source>%1 has started and is taking longer than usual to show its window.</source>
-            <translation>%1 a pornit, iar afișarea ferestrei durează mai mult decât de obicei.</translation>
-        </message>
-        <message>
-            <source>%1 is taking longer than usual to open.</source>
-            <translation>Deschiderea %1 durează mai mult decât de obicei.</translation>
-        </message>
-        <message>
-            <source>This usually takes about %1 s on this PC.</source>
-            <translation>Pe acest PC, de obicei durează aproximativ %1 s.</translation>
-        </message>
-        <message>
-            <source>%1 will open as soon as it's ready.</source>
-            <translation>%1 se va deschide imediat ce este gata.</translation>
         </message>
         <message>
             <source>If it starts, it will still open here. You can also try again.</source>
@@ -216,6 +117,66 @@
         <message>
             <source>%1 is already running in Windows</source>
             <translation>%1 rulează deja în Windows</translation>
+        </message>
+        <message>
+            <source>Signing in</source>
+            <translation>Se conectează</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>Se deschide %1</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Anulare</translation>
+        </message>
+        <message>
+            <source>End it and open again</source>
+            <translation>Închide și deschide din nou</translation>
+        </message>
+        <message>
+            <source>Keep waiting</source>
+            <translation>Așteaptă în continuare</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Încercați din nou</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Închidere</translation>
+        </message>
+        <message>
+            <source>Wait on the taskbar</source>
+            <translation>Așteaptă în bara de activități</translation>
+        </message>
+        <message>
+            <source>Windows is finishing its updates</source>
+            <translation>Windows își finalizează actualizările</translation>
+        </message>
+        <message>
+            <source>%1 will open when they are done</source>
+            <translation>%1 se va deschide când sunt gata</translation>
+        </message>
+        <message>
+            <source>%1 is taking longer than usual</source>
+            <translation>%1 durează mai mult decât de obicei</translation>
+        </message>
+        <message>
+            <source>Windows is installing updates</source>
+            <translation>Windows instalează actualizări</translation>
+        </message>
+        <message>
+            <source>Windows is updating %1</source>
+            <translation>Windows actualizează %1</translation>
+        </message>
+        <message>
+            <source>Windows is still installing updates.</source>
+            <translation>Windows încă instalează actualizări.</translation>
+        </message>
+        <message>
+            <source>Windows is still updating %1.</source>
+            <translation>Windows încă actualizează %1.</translation>
         </message>
     </context>
     <context>

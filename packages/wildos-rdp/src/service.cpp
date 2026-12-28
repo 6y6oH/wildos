@@ -19,15 +19,12 @@ Service::Service(Rail *rail, Client *client, QObject *parent)
 {
     connect(rail, &Rail::windowShown, this, [this](quint32 id, const QString &title) { Q_EMIT WindowAdded(id, title); });
     connect(rail, &Rail::windowGone, this, [this](quint32 id) { Q_EMIT WindowRemoved(id); });
-    connect(rail, &Rail::loadingVisible, this, [this](quint32 token, qint64 ms) { Q_EMIT LoadingShown(token, uint(ms)); });
     connect(rail, &Rail::closeStalled, this, [this](quint32 id, quint32 pid, const QString &program) { Q_EMIT CloseStalled(id, pid, program); });
-    connect(rail, &Rail::loadingDetails, this, [this](quint32 token) { Q_EMIT DetailsRequested(token); });
     connect(rail, &Rail::loadingRetry, this, [this](quint32 token) { Q_EMIT RetryRequested(token); });
     connect(rail, &Rail::loadingFinished, this, [this](quint32 token, const QString &reason, quint32 id) { Q_EMIT LoadingFinished(token, reason, id); });
     connect(rail, &Rail::launchResult, this, [this](const QString &launch, const QString &result, const QString &reason, quint32 id, double seconds) {
         Q_EMIT LaunchResult(launch, result, reason, id, seconds);
     });
-    connect(rail, &Rail::loadingDone, this, [this](quint64 key) { Q_EMIT LoadingWindowDone(key); });
     connect(rail, &Rail::launchAction, this, [this](const QString &launch, const QString &action) { Q_EMIT LaunchAction(launch, action); });
     connect(client, &Client::connected, this, [this] {
         m_connected = true;
@@ -156,11 +153,6 @@ void Service::SavePlacement(const QString &appId, double x, double y)
 QString Service::TakePlacement(const QString &appId, double width, double height)
 {
     return m_rail->takePlace(appId, qRound(width), qRound(height));
-}
-
-qulonglong Service::LoadingWindow(const QString &appId, int width, int height)
-{
-    return m_rail->loadingKey(appId, width, height);
 }
 
 void Service::Placed(const QString &key, double x, double y)
