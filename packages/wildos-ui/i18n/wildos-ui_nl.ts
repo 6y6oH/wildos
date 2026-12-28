@@ -107,6 +107,30 @@
             <source>In use</source>
             <translation>In gebruik</translation>
         </message>
+        <message>
+            <source>Shutting down</source>
+            <translation>Afsluiten</translation>
+        </message>
+        <message>
+            <source>Restarting</source>
+            <translation>Opnieuw opstarten</translation>
+        </message>
+        <message>
+            <source>Restarting to firmware settings</source>
+            <translation>Opnieuw opstarten naar firmware-instellingen</translation>
+        </message>
+        <message>
+            <source>Restarting to the boot menu</source>
+            <translation>Opnieuw opstarten naar het opstartmenu</translation>
+        </message>
+        <message>
+            <source>Waiting for a program to close</source>
+            <translation>Wachten tot een programma is gesloten</translation>
+        </message>
+        <message>
+            <source>This is taking longer than usual</source>
+            <translation>Dit duurt langer dan normaal</translation>
+        </message>
     </context>
     <context>
         <name>ColourPickerDialog</name>

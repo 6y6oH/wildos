@@ -107,6 +107,30 @@
             <source>In use</source>
             <translation>I bruk</translation>
         </message>
+        <message>
+            <source>Shutting down</source>
+            <translation>Slår av</translation>
+        </message>
+        <message>
+            <source>Restarting</source>
+            <translation>Starter på nytt</translation>
+        </message>
+        <message>
+            <source>Restarting to firmware settings</source>
+            <translation>Starter på nytt til fastvareinnstillingene</translation>
+        </message>
+        <message>
+            <source>Restarting to the boot menu</source>
+            <translation>Starter på nytt til oppstartsmenyen</translation>
+        </message>
+        <message>
+            <source>Waiting for a program to close</source>
+            <translation>Venter på at et program skal lukkes</translation>
+        </message>
+        <message>
+            <source>This is taking longer than usual</source>
+            <translation>Dette tar lengre tid enn vanlig</translation>
+        </message>
     </context>
     <context>
         <name>ColourPickerDialog</name>

@@ -107,6 +107,30 @@
             <source>In use</source>
             <translation>Đang dùng</translation>
         </message>
+        <message>
+            <source>Shutting down</source>
+            <translation>Đang tắt</translation>
+        </message>
+        <message>
+            <source>Restarting</source>
+            <translation>Đang khởi động lại</translation>
+        </message>
+        <message>
+            <source>Restarting to firmware settings</source>
+            <translation>Đang khởi động lại vào cài đặt chương trình cơ sở</translation>
+        </message>
+        <message>
+            <source>Restarting to the boot menu</source>
+            <translation>Đang khởi động lại vào menu khởi động</translation>
+        </message>
+        <message>
+            <source>Waiting for a program to close</source>
+            <translation>Đang chờ một chương trình đóng</translation>
+        </message>
+        <message>
+            <source>This is taking longer than usual</source>
+            <translation>Việc này lâu hơn bình thường</translation>
+        </message>
     </context>
     <context>
         <name>ColourPickerDialog</name>

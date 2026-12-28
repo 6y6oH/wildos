@@ -81,7 +81,7 @@
         </message>
         <message>
             <source>Forgotten it? Press Esc to use your recovery key</source>
-            <translation>Unuttunuz mu? Kurtarma anahtarınızı kullanmak için Esc&apos;ye basın</translation>
+            <translation>Unuttunuz mu? Kurtarma anahtarınızı kullanmak için Esc'ye basın</translation>
         </message>
         <message>
             <source>Caps Lock</source>
@@ -106,6 +106,30 @@
         <message>
             <source>In use</source>
             <translation>Kullanımda</translation>
+        </message>
+        <message>
+            <source>Shutting down</source>
+            <translation>Kapanıyor</translation>
+        </message>
+        <message>
+            <source>Restarting</source>
+            <translation>Yeniden başlatılıyor</translation>
+        </message>
+        <message>
+            <source>Restarting to firmware settings</source>
+            <translation>Bellenim ayarlarına yeniden başlatılıyor</translation>
+        </message>
+        <message>
+            <source>Restarting to the boot menu</source>
+            <translation>Önyükleme menüsüne yeniden başlatılıyor</translation>
+        </message>
+        <message>
+            <source>Waiting for a program to close</source>
+            <translation>Bir programın kapanması bekleniyor</translation>
+        </message>
+        <message>
+            <source>This is taking longer than usual</source>
+            <translation>Bu, normalden uzun sürüyor</translation>
         </message>
     </context>
     <context>

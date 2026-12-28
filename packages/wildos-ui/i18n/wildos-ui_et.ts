@@ -107,6 +107,30 @@
             <source>In use</source>
             <translation>Kasutusel</translation>
         </message>
+        <message>
+            <source>Shutting down</source>
+            <translation>Väljalülitamine</translation>
+        </message>
+        <message>
+            <source>Restarting</source>
+            <translation>Taaskäivitamine</translation>
+        </message>
+        <message>
+            <source>Restarting to firmware settings</source>
+            <translation>Taaskäivitamine püsivara sätetesse</translation>
+        </message>
+        <message>
+            <source>Restarting to the boot menu</source>
+            <translation>Taaskäivitamine käivitusmenüüsse</translation>
+        </message>
+        <message>
+            <source>Waiting for a program to close</source>
+            <translation>Programmi sulgumise ootel</translation>
+        </message>
+        <message>
+            <source>This is taking longer than usual</source>
+            <translation>See võtab tavalisest kauem aega</translation>
+        </message>
     </context>
     <context>
         <name>ColourPickerDialog</name>

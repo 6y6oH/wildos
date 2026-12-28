@@ -107,6 +107,30 @@
             <source>In use</source>
             <translation>Використовується</translation>
         </message>
+        <message>
+            <source>Shutting down</source>
+            <translation>Завершення роботи</translation>
+        </message>
+        <message>
+            <source>Restarting</source>
+            <translation>Перезавантаження</translation>
+        </message>
+        <message>
+            <source>Restarting to firmware settings</source>
+            <translation>Перезавантаження в параметри мікропрограми</translation>
+        </message>
+        <message>
+            <source>Restarting to the boot menu</source>
+            <translation>Перезавантаження в меню завантаження</translation>
+        </message>
+        <message>
+            <source>Waiting for a program to close</source>
+            <translation>Очікування закриття програми</translation>
+        </message>
+        <message>
+            <source>This is taking longer than usual</source>
+            <translation>Це триває довше, ніж зазвичай</translation>
+        </message>
     </context>
     <context>
         <name>ColourPickerDialog</name>

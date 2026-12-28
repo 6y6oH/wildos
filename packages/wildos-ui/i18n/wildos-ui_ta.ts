@@ -107,6 +107,30 @@
             <source>In use</source>
             <translation>பயன்பாட்டில்</translation>
         </message>
+        <message>
+            <source>Shutting down</source>
+            <translation>நிறுத்துகிறது</translation>
+        </message>
+        <message>
+            <source>Restarting</source>
+            <translation>மறுதொடக்கம் செய்கிறது</translation>
+        </message>
+        <message>
+            <source>Restarting to firmware settings</source>
+            <translation>ஃபெர்ம்வேர் அமைப்புகளுக்கு மறுதொடக்கம் செய்கிறது</translation>
+        </message>
+        <message>
+            <source>Restarting to the boot menu</source>
+            <translation>துவக்க மெனுவுக்கு மறுதொடக்கம் செய்கிறது</translation>
+        </message>
+        <message>
+            <source>Waiting for a program to close</source>
+            <translation>ஒரு நிரல் மூடக் காத்திருக்கிறது</translation>
+        </message>
+        <message>
+            <source>This is taking longer than usual</source>
+            <translation>இதற்கு வழக்கத்தைவிட அதிக நேரம் ஆகிறது</translation>
+        </message>
     </context>
     <context>
         <name>ColourPickerDialog</name>

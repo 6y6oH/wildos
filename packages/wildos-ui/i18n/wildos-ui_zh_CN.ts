@@ -107,6 +107,30 @@
             <source>In use</source>
             <translation>使用中</translation>
         </message>
+        <message>
+            <source>Shutting down</source>
+            <translation>正在关机</translation>
+        </message>
+        <message>
+            <source>Restarting</source>
+            <translation>正在重启</translation>
+        </message>
+        <message>
+            <source>Restarting to firmware settings</source>
+            <translation>正在重启到固件设置</translation>
+        </message>
+        <message>
+            <source>Restarting to the boot menu</source>
+            <translation>正在重启到启动菜单</translation>
+        </message>
+        <message>
+            <source>Waiting for a program to close</source>
+            <translation>正在等待程序关闭</translation>
+        </message>
+        <message>
+            <source>This is taking longer than usual</source>
+            <translation>所需时间比平常长</translation>
+        </message>
     </context>
     <context>
         <name>ColourPickerDialog</name>

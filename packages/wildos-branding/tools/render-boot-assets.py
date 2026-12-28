@@ -12,11 +12,12 @@ one set of pixels.
 Needs python3 and librsvg2-bin; the font is the copy in files/fonts. The
 package build runs it:
 
-    python3 tools/render-boot-assets.py DEST HANDOFF
+    python3 tools/render-boot-assets.py DEST HANDOFF SHUTDOWN
 
 DEST (the Plymouth theme) receives one folder per screen scale (s080 ...
 s240); HANDOFF receives the same folders with the frames only the sign-in
-screen plays (the final trace), kept out of the initramfs. Every number below
+screen plays (the final trace), and SHUTDOWN those of the shutdown screen,
+both kept out of the initramfs. Every number below
 is in the artboards' 1440x900 CSS pixels, measured from the centre of the
 screen, and every canvas edge is a multiple of 5 so it lands on a whole device
 pixel at every scale; wildos.script and BootHandoff.qml use the same canvases.
@@ -260,6 +261,25 @@ LABELS = (
 )
 LABEL_H = 20
 
+# The shutdown screen: a 44px ring centred 37px below the middle, 3 s of its
+# motion at 50 frames a second, and the words under it. boot-words (wildos-ui)
+# draws the same ones in other languages.
+RING_CANVAS = (-25, 10, 50, 55)
+RING_Y, RING_R, RING_WIDTH = 37, 16.72, 4.05
+RING_FRAMES = 150
+ENDING_CANVAS = (-200, 90, 400, 30)
+REASON_CANVAS = (-200, 120, 400, 25)
+ENDINGS = (
+    ("ending-shutdown", "Shutting down"),
+    ("ending-restart", "Restarting"),
+    ("ending-firmware", "Restarting to firmware settings"),
+    ("ending-menu", "Restarting to the boot menu"),
+)
+REASONS = (
+    ("ending-program", "Waiting for a program to close"),
+    ("ending-slow", "This is taking longer than usual"),
+)
+
 
 def svg_doc(canvas, scale, body, defs=""):
     x, y, w, h = canvas
@@ -490,6 +510,37 @@ def text_width(text, size, weight):
     return _widths[key]
 
 
+def shutdown_jobs_for_scale(scale, dest):
+    """The shutdown screen: the ring under the W, and what it says. The W is
+    the unlock prompt's, from the theme."""
+    out = os.path.join(dest, f"s{round(scale * 100):03d}")
+    os.makedirs(out, exist_ok=True)
+    jobs = []
+
+    def add(name, canvas, body):
+        jobs.append((svg_doc(canvas, scale, body), os.path.join(out, name + ".png")))
+
+    # The Updates ring's motion before it has any progress (wildos-ui's
+    # UpdateOrbit.qml), turned 5% slower so that one breath of the arcs is
+    # three half turns and the frames repeat without a jump.
+    for k in range(RING_FRAMES):
+        a = 2 * math.pi * k / RING_FRAMES
+        span = 0.5 + 0.22 * math.sin(a + 1.2)
+        start = 1.5 * a + 0.6 * math.sin(a) - math.pi / 2 - span / 2
+        arcs = "".join(
+            f"M{RING_R * math.cos(b):.4f} {RING_Y + RING_R * math.sin(b):.4f}"
+            f"A{RING_R} {RING_R} 0 0 1 {RING_R * math.cos(b + span):.4f} {RING_Y + RING_R * math.sin(b + span):.4f}"
+            for b in (start, start + math.pi))
+        add(f"ring-{k}", RING_CANVAS,
+            f'<g fill="none" stroke="#ffffff" stroke-width="{RING_WIDTH}" stroke-linecap="round">'
+            f'<circle cx="0" cy="{RING_Y}" r="{RING_R}" stroke-opacity="0.16"/><path d="{arcs}"/></g>')
+    for name, words in ENDINGS:
+        add(name, ENDING_CANVAS, text_el(words, 17, 400, INK, 93))
+    for name, words in REASONS:
+        add(name, REASON_CANVAS, text_el(words, 13, 400, "rgba(255,255,255,0.72)", 126))
+    return jobs
+
+
 def handoff_jobs_for_scale(scale, dest):
     """Frames only the sign-in screen and the session splash play. The
     finish needs none of its own, so the folders stay empty."""
@@ -498,14 +549,15 @@ def handoff_jobs_for_scale(scale, dest):
 
 
 def main():
-    if len(sys.argv) != 3:
+    if len(sys.argv) != 4:
         print(__doc__, file=sys.stderr)
         return 2
-    dest, handoff = sys.argv[1], sys.argv[2]
+    dest, handoff, shutdown = sys.argv[1:]
     jobs = []
     for scale in SCALES:
         jobs += jobs_for_scale(scale, dest)
         jobs += handoff_jobs_for_scale(scale, handoff)
+        jobs += shutdown_jobs_for_scale(scale, shutdown)
     with concurrent.futures.ThreadPoolExecutor(os.cpu_count() or 2) as pool:
         for future in [pool.submit(rsvg, svg, path) for svg, path in jobs]:
             future.result()

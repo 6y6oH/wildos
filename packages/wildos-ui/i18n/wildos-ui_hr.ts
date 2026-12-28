@@ -107,6 +107,30 @@
             <source>In use</source>
             <translation>U upotrebi</translation>
         </message>
+        <message>
+            <source>Shutting down</source>
+            <translation>Isključivanje</translation>
+        </message>
+        <message>
+            <source>Restarting</source>
+            <translation>Ponovno pokretanje</translation>
+        </message>
+        <message>
+            <source>Restarting to firmware settings</source>
+            <translation>Ponovno pokretanje u postavke firmvera</translation>
+        </message>
+        <message>
+            <source>Restarting to the boot menu</source>
+            <translation>Ponovno pokretanje u izbornik pokretanja</translation>
+        </message>
+        <message>
+            <source>Waiting for a program to close</source>
+            <translation>Čeka se zatvaranje programa</translation>
+        </message>
+        <message>
+            <source>This is taking longer than usual</source>
+            <translation>Ovo traje dulje nego inače</translation>
+        </message>
     </context>
     <context>
         <name>ColourPickerDialog</name>

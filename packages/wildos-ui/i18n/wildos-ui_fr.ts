@@ -73,7 +73,7 @@
         </message>
         <message>
             <source>That key did not work. Try again.</source>
-            <translation>Cette clé n&apos;a pas fonctionné. Réessayez.</translation>
+            <translation>Cette clé n'a pas fonctionné. Réessayez.</translation>
         </message>
         <message>
             <source>The long key you saved when you protected this PC</source>
@@ -105,7 +105,31 @@
         </message>
         <message>
             <source>In use</source>
-            <translation>En cours d&apos;utilisation</translation>
+            <translation>En cours d'utilisation</translation>
+        </message>
+        <message>
+            <source>Shutting down</source>
+            <translation>Arrêt en cours</translation>
+        </message>
+        <message>
+            <source>Restarting</source>
+            <translation>Redémarrage en cours</translation>
+        </message>
+        <message>
+            <source>Restarting to firmware settings</source>
+            <translation>Redémarrage dans les paramètres du microprogramme</translation>
+        </message>
+        <message>
+            <source>Restarting to the boot menu</source>
+            <translation>Redémarrage dans le menu de démarrage</translation>
+        </message>
+        <message>
+            <source>Waiting for a program to close</source>
+            <translation>En attente de la fermeture d'un programme</translation>
+        </message>
+        <message>
+            <source>This is taking longer than usual</source>
+            <translation>Cela prend plus de temps que d'habitude</translation>
         </message>
     </context>
     <context>

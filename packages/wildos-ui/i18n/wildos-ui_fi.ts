@@ -107,6 +107,30 @@
             <source>In use</source>
             <translation>Käytössä</translation>
         </message>
+        <message>
+            <source>Shutting down</source>
+            <translation>Sammutetaan</translation>
+        </message>
+        <message>
+            <source>Restarting</source>
+            <translation>Käynnistetään uudelleen</translation>
+        </message>
+        <message>
+            <source>Restarting to firmware settings</source>
+            <translation>Käynnistetään uudelleen laiteohjelmiston asetuksiin</translation>
+        </message>
+        <message>
+            <source>Restarting to the boot menu</source>
+            <translation>Käynnistetään uudelleen käynnistysvalikkoon</translation>
+        </message>
+        <message>
+            <source>Waiting for a program to close</source>
+            <translation>Odotetaan ohjelman sulkeutumista</translation>
+        </message>
+        <message>
+            <source>This is taking longer than usual</source>
+            <translation>Tämä kestää tavallista kauemmin</translation>
+        </message>
     </context>
     <context>
         <name>ColourPickerDialog</name>

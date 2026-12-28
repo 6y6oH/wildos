@@ -107,6 +107,30 @@
             <source>In use</source>
             <translation>उपयोग में</translation>
         </message>
+        <message>
+            <source>Shutting down</source>
+            <translation>बंद हो रहा है</translation>
+        </message>
+        <message>
+            <source>Restarting</source>
+            <translation>पुनः आरंभ हो रहा है</translation>
+        </message>
+        <message>
+            <source>Restarting to firmware settings</source>
+            <translation>फ़र्मवेयर सेटिंग में पुनः आरंभ हो रहा है</translation>
+        </message>
+        <message>
+            <source>Restarting to the boot menu</source>
+            <translation>बूट मेनू में पुनः आरंभ हो रहा है</translation>
+        </message>
+        <message>
+            <source>Waiting for a program to close</source>
+            <translation>किसी प्रोग्राम के बंद होने का इंतज़ार है</translation>
+        </message>
+        <message>
+            <source>This is taking longer than usual</source>
+            <translation>इसमें सामान्य से ज़्यादा समय लग रहा है</translation>
+        </message>
     </context>
     <context>
         <name>ColourPickerDialog</name>

@@ -19,6 +19,9 @@ display_busy() {
 }
 
 show() {
+    # shutdown-status counts from here.
+    read -r now _ </proc/uptime
+    echo "${now%.*}$(printf %.1s "${now#*.}")" >/run/wildos-shutdown-began
     kind=$(busctl get-property org.freedesktop.login1 /org/freedesktop/login1 \
         org.freedesktop.login1.Manager PreparingForShutdownWithMetadata 2>/dev/null |
         sed -n 's/.*"type" s "\([^"]*\)".*/\1/p')
@@ -40,7 +43,7 @@ show() {
         sleep 0.1
         i=$((i + 1))
     done
-    plymouth --ping 2>/dev/null || systemctl start --no-block "$unit"
+    plymouth --ping 2>/dev/null || systemctl start --no-block "$unit" wildos-shutdown-status.service
 }
 
 # logind writes "The system will reboot now!" across every console as the

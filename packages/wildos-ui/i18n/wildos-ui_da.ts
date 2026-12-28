@@ -107,6 +107,30 @@
             <source>In use</source>
             <translation>I brug</translation>
         </message>
+        <message>
+            <source>Shutting down</source>
+            <translation>Lukker ned</translation>
+        </message>
+        <message>
+            <source>Restarting</source>
+            <translation>Genstarter</translation>
+        </message>
+        <message>
+            <source>Restarting to firmware settings</source>
+            <translation>Genstarter til firmwareindstillinger</translation>
+        </message>
+        <message>
+            <source>Restarting to the boot menu</source>
+            <translation>Genstarter til startmenuen</translation>
+        </message>
+        <message>
+            <source>Waiting for a program to close</source>
+            <translation>Venter på, at et program lukker</translation>
+        </message>
+        <message>
+            <source>This is taking longer than usual</source>
+            <translation>Det tager længere tid end normalt</translation>
+        </message>
     </context>
     <context>
         <name>ColourPickerDialog</name>

@@ -107,6 +107,30 @@
             <source>In use</source>
             <translation>قيد الاستخدام</translation>
         </message>
+        <message>
+            <source>Shutting down</source>
+            <translation>جارٍ إيقاف التشغيل</translation>
+        </message>
+        <message>
+            <source>Restarting</source>
+            <translation>جارٍ إعادة التشغيل</translation>
+        </message>
+        <message>
+            <source>Restarting to firmware settings</source>
+            <translation>جارٍ إعادة التشغيل إلى إعدادات البرنامج الثابت</translation>
+        </message>
+        <message>
+            <source>Restarting to the boot menu</source>
+            <translation>جارٍ إعادة التشغيل إلى قائمة الإقلاع</translation>
+        </message>
+        <message>
+            <source>Waiting for a program to close</source>
+            <translation>في انتظار إغلاق أحد البرامج</translation>
+        </message>
+        <message>
+            <source>This is taking longer than usual</source>
+            <translation>يستغرق هذا وقتًا أطول من المعتاد</translation>
+        </message>
     </context>
     <context>
         <name>ColourPickerDialog</name>

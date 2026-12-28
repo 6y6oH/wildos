@@ -107,6 +107,30 @@
             <source>In use</source>
             <translation>Naudojamas</translation>
         </message>
+        <message>
+            <source>Shutting down</source>
+            <translation>Išjungiama</translation>
+        </message>
+        <message>
+            <source>Restarting</source>
+            <translation>Paleidžiama iš naujo</translation>
+        </message>
+        <message>
+            <source>Restarting to firmware settings</source>
+            <translation>Paleidžiama iš naujo į programinės aparatinės įrangos nustatymus</translation>
+        </message>
+        <message>
+            <source>Restarting to the boot menu</source>
+            <translation>Paleidžiama iš naujo į paleidimo meniu</translation>
+        </message>
+        <message>
+            <source>Waiting for a program to close</source>
+            <translation>Laukiama, kol užsidarys programa</translation>
+        </message>
+        <message>
+            <source>This is taking longer than usual</source>
+            <translation>Tai užtrunka ilgiau nei įprastai</translation>
+        </message>
     </context>
     <context>
         <name>ColourPickerDialog</name>

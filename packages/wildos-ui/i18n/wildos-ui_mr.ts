@@ -107,6 +107,30 @@
             <source>In use</source>
             <translation>वापरात</translation>
         </message>
+        <message>
+            <source>Shutting down</source>
+            <translation>शट डाउन होत आहे</translation>
+        </message>
+        <message>
+            <source>Restarting</source>
+            <translation>रीस्टार्ट होत आहे</translation>
+        </message>
+        <message>
+            <source>Restarting to firmware settings</source>
+            <translation>फर्मवेअर सेटिंग्जमध्ये रीस्टार्ट होत आहे</translation>
+        </message>
+        <message>
+            <source>Restarting to the boot menu</source>
+            <translation>बूट मेनूमध्ये रीस्टार्ट होत आहे</translation>
+        </message>
+        <message>
+            <source>Waiting for a program to close</source>
+            <translation>एक प्रोग्राम बंद होण्याची वाट पाहत आहे</translation>
+        </message>
+        <message>
+            <source>This is taking longer than usual</source>
+            <translation>याला नेहमीपेक्षा जास्त वेळ लागत आहे</translation>
+        </message>
     </context>
     <context>
         <name>ColourPickerDialog</name>

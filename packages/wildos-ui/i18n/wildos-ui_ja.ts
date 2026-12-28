@@ -107,6 +107,30 @@
             <source>In use</source>
             <translation>使用中</translation>
         </message>
+        <message>
+            <source>Shutting down</source>
+            <translation>シャットダウンしています</translation>
+        </message>
+        <message>
+            <source>Restarting</source>
+            <translation>再起動しています</translation>
+        </message>
+        <message>
+            <source>Restarting to firmware settings</source>
+            <translation>ファームウェア設定に再起動しています</translation>
+        </message>
+        <message>
+            <source>Restarting to the boot menu</source>
+            <translation>ブート メニューに再起動しています</translation>
+        </message>
+        <message>
+            <source>Waiting for a program to close</source>
+            <translation>プログラムが閉じるのを待っています</translation>
+        </message>
+        <message>
+            <source>This is taking longer than usual</source>
+            <translation>いつもより時間がかかっています</translation>
+        </message>
     </context>
     <context>
         <name>ColourPickerDialog</name>

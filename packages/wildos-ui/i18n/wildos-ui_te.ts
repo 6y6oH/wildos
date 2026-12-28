@@ -107,6 +107,30 @@
             <source>In use</source>
             <translation>వాడుకలో ఉంది</translation>
         </message>
+        <message>
+            <source>Shutting down</source>
+            <translation>షట్ డౌన్ అవుతోంది</translation>
+        </message>
+        <message>
+            <source>Restarting</source>
+            <translation>పునఃప్రారంభమవుతోంది</translation>
+        </message>
+        <message>
+            <source>Restarting to firmware settings</source>
+            <translation>ఫర్మ్‌వేర్ సెట్టింగ్‌లకు పునఃప్రారంభమవుతోంది</translation>
+        </message>
+        <message>
+            <source>Restarting to the boot menu</source>
+            <translation>బూట్ మెనూకు పునఃప్రారంభమవుతోంది</translation>
+        </message>
+        <message>
+            <source>Waiting for a program to close</source>
+            <translation>ఒక ప్రోగ్రామ్ మూసుకోవడం కోసం వేచి ఉంది</translation>
+        </message>
+        <message>
+            <source>This is taking longer than usual</source>
+            <translation>దీనికి సాధారణం కంటే ఎక్కువ సమయం పడుతోంది</translation>
+        </message>
     </context>
     <context>
         <name>ColourPickerDialog</name>

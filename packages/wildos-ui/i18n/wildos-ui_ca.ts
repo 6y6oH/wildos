@@ -45,7 +45,7 @@
         </message>
         <message>
             <source>Other ways to start</source>
-            <translation>Altres maneres d&apos;iniciar</translation>
+            <translation>Altres maneres d'iniciar</translation>
         </message>
         <message>
             <source>Show what you typed</source>
@@ -81,7 +81,7 @@
         </message>
         <message>
             <source>Forgotten it? Press Esc to use your recovery key</source>
-            <translation>L&apos;has oblidada? Prem Esc per utilitzar la clau de recuperació</translation>
+            <translation>L'has oblidada? Prem Esc per utilitzar la clau de recuperació</translation>
         </message>
         <message>
             <source>Caps Lock</source>
@@ -106,6 +106,30 @@
         <message>
             <source>In use</source>
             <translation>En ús</translation>
+        </message>
+        <message>
+            <source>Shutting down</source>
+            <translation>S'està apagant</translation>
+        </message>
+        <message>
+            <source>Restarting</source>
+            <translation>S'està reiniciant</translation>
+        </message>
+        <message>
+            <source>Restarting to firmware settings</source>
+            <translation>S'està reiniciant a la configuració del microprogramari</translation>
+        </message>
+        <message>
+            <source>Restarting to the boot menu</source>
+            <translation>S'està reiniciant al menú d'arrencada</translation>
+        </message>
+        <message>
+            <source>Waiting for a program to close</source>
+            <translation>S'està esperant que es tanqui un programa</translation>
+        </message>
+        <message>
+            <source>This is taking longer than usual</source>
+            <translation>Això triga més del normal</translation>
         </message>
     </context>
     <context>

@@ -107,6 +107,30 @@
             <source>In use</source>
             <translation>Σε χρήση</translation>
         </message>
+        <message>
+            <source>Shutting down</source>
+            <translation>Τερματισμός</translation>
+        </message>
+        <message>
+            <source>Restarting</source>
+            <translation>Επανεκκίνηση</translation>
+        </message>
+        <message>
+            <source>Restarting to firmware settings</source>
+            <translation>Επανεκκίνηση στις ρυθμίσεις υλικολογισμικού</translation>
+        </message>
+        <message>
+            <source>Restarting to the boot menu</source>
+            <translation>Επανεκκίνηση στο μενού εκκίνησης</translation>
+        </message>
+        <message>
+            <source>Waiting for a program to close</source>
+            <translation>Αναμονή για το κλείσιμο ενός προγράμματος</translation>
+        </message>
+        <message>
+            <source>This is taking longer than usual</source>
+            <translation>Αυτό διαρκεί περισσότερο από το συνηθισμένο</translation>
+        </message>
     </context>
     <context>
         <name>ColourPickerDialog</name>

@@ -107,6 +107,30 @@
             <source>In use</source>
             <translation>În uz</translation>
         </message>
+        <message>
+            <source>Shutting down</source>
+            <translation>Se închide</translation>
+        </message>
+        <message>
+            <source>Restarting</source>
+            <translation>Se repornește</translation>
+        </message>
+        <message>
+            <source>Restarting to firmware settings</source>
+            <translation>Se repornește în setările firmware</translation>
+        </message>
+        <message>
+            <source>Restarting to the boot menu</source>
+            <translation>Se repornește în meniul de pornire</translation>
+        </message>
+        <message>
+            <source>Waiting for a program to close</source>
+            <translation>Se așteaptă închiderea unui program</translation>
+        </message>
+        <message>
+            <source>This is taking longer than usual</source>
+            <translation>Durează mai mult decât de obicei</translation>
+        </message>
     </context>
     <context>
         <name>ColourPickerDialog</name>

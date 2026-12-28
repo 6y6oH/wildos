@@ -25,6 +25,12 @@
 # lights up, the spark flashes and the screen flies through the W
 # (sddm/wildos/components/BootHandoff.qml).
 #
+# Shutting down and restarting show the W alone, still, and after half a
+# second a ring turning under it with a line that says what is happening. The
+# light round the W means starting up, the ring means finishing. The
+# shutdown-status helper adds what only it can know: a restart into the
+# firmware's settings, and what a slow shutdown is waiting for.
+#
 # Every image is pre-rendered by tools/render-boot-assets.py, one folder per
 # screen scale. Positions are in the design's 1440x900 CSS pixels, measured
 # from the centre of the screen, and must stay in step with that script and
@@ -392,6 +398,8 @@ fun relayout() {
     }
     edges();
     load_labels();
+    if (!global.booting)
+        load_ending();
     draw_plain();
     global.flash_size = -1;
     global.spark_k = -1;
@@ -409,9 +417,6 @@ t = 0;
 rate = FPS;
 wall = -1;
 wall_origin = -1;
-brand = 0;
-if (booting)
-    brand = 1;
 unlock_alpha = 0;
 unlock_bg = -1;
 want_unlock = 0;
@@ -482,12 +487,8 @@ fun draw_flash(grow, glow) {
     flash.SetOpacity(glow);
 }
 
-# The start-up animation's W, t seconds after it began. On shutdown and other
-# modes only the finished logo and name show, without the wait.
+# The start-up animation's W, t seconds after it began.
 fun draw_intro(t, alpha) {
-    if (!global.booting)
-        t = OPEN;
-
     # The spark: in from nothing, past full size, settled by 0.26 s.
     k = Math.Int(t * FPS + 0.5);
     if (k >= SPARK_FRAMES)
@@ -495,7 +496,7 @@ fun draw_intro(t, alpha) {
     global.spark_k = show_frame(spark, "spark", k, global.spark_k);
     spark.SetOpacity(alpha);
 
-    if (t < 0.42 && global.booting) {
+    if (t < 0.42) {
         if (t < 0.12) {
             e = segment(t, 0, 0.12);
             draw_flash(0.2 + 0.8 * e, 0.9 * e * alpha);
@@ -509,7 +510,7 @@ fun draw_intro(t, alpha) {
     }
 
     # The W drawing itself, then its line giving way to the fill.
-    if (t >= 0.12 && t < 0.9 && global.booting) {
+    if (t >= 0.12 && t < 0.9) {
         global.stroke_k = show_frame(stroke, "stroke", progress_frame(segment(t, 0.12, 0.66), STROKE_FRAMES), global.stroke_k);
         stroke.SetOpacity((1 - segment(t, 0.66, 0.9)) * alpha);
     } else {
@@ -517,7 +518,7 @@ fun draw_intro(t, alpha) {
     }
 
     # Filled, then dimmed to glass for the wait.
-    if (t < 0.9 || !global.booting)
+    if (t < 0.9)
         fill.SetOpacity(segment(t, 0.4, 0.85) * alpha);
     else
         fill.SetOpacity((1 - 0.86 * segment(t, 0.9, 1.2)) * alpha);
@@ -528,13 +529,6 @@ fun draw_intro(t, alpha) {
         word.SetOpacity(0);
     else
         word.SetOpacity(alpha);
-
-    if (!global.booting) {
-        base_i.SetOpacity(0);
-        light_i.SetOpacity(0);
-        status_i.SetOpacity(0);
-        return;
-    }
 
     # The wait: the glass outline, the light lapping it, the status line.
     base_i.SetOpacity(segment(t, 0.9, 1.2) * alpha);
@@ -548,6 +542,90 @@ fun draw_intro(t, alpha) {
         light_i.SetOpacity(segment(t, 0.95, 1.15) * alpha);
     }
     status_i.SetOpacity(0.75 * segment(t, 1.0, 1.3) * alpha);
+}
+
+# The shutdown screen. Its pictures are never needed at start-up, so they are
+# kept out of the theme's folder, which goes into the start-up files whole.
+ENDING_DIR = "../../../wildos/shutdown/";
+RING_FRAMES = 150; RING_TIME = 3;
+
+fun ending_words(file) {
+    drawn = Image("words/" + dir + file);
+    if (drawn)
+        return drawn;
+    return Image(ENDING_DIR + dir + file);
+}
+
+fun load_ending() {
+    # Everything at once: Plymouth moves into the start-up files before the
+    # disk goes, and none of this is there.
+    for (i = 0; i < RING_FRAMES; i++)
+        global.ring_images[i] = Image(ENDING_DIR + dir + "ring-" + i + ".png");
+    if (global.ending == "")
+        return;
+    global.ending_images[global.ending] = ending_words("ending-" + global.ending + ".png");
+    if (global.mode == "reboot") {
+        global.ending_images["firmware"] = ending_words("ending-firmware.png");
+        global.ending_images["menu"] = ending_words("ending-menu.png");
+    }
+    global.ending_images["program"] = ending_words("ending-program.png");
+    global.ending_images["slow"] = ending_words("ending-slow.png");
+    global.ending_line.SetImage(global.ending_images[global.ending]);
+    if (global.reason != "")
+        global.reason_line.SetImage(global.ending_images[global.reason]);
+}
+
+ending = "";
+reason = "";
+reason_at = 0;
+ended_at = -1;
+if (!booting) {
+    # Any other mode (a firmware update) keeps to the W.
+    if (mode == "reboot")
+        ending = "restart";
+    else if (mode == "shutdown")
+        ending = "shutdown";
+    mark_e = place("mark.png", -70, -141, 20);
+    ring = place("", -25, 10, 20);
+    ending_line = place("", -200, 90, 20);
+    reason_line = place("", -200, 120, 20);
+    load_ending();
+}
+
+fun draw_ending(t, alpha) {
+    # The ring and the words wait half a second, so a quick shutdown shows the
+    # W and nothing that comes and goes.
+    if (global.ended_at >= 0)
+        alpha *= 1 - segment(t - global.ended_at, 0, 0.18);
+    mark_e.SetOpacity(alpha);
+    if (global.ending == "")
+        return;
+    alpha *= segment(t, 0.5, 0.85);
+    k = Math.Int(cycle(t, RING_TIME) * RING_FRAMES);
+    if (k >= RING_FRAMES)
+        k = 0;
+    ring.SetImage(global.ring_images[k]);
+    ring.SetOpacity(alpha);
+    ending_line.SetOpacity(alpha);
+    if (global.reason != "")
+        reason_line.SetOpacity(alpha * segment(t - global.reason_at, 0, 0.35));
+}
+
+fun ending_message(what) {
+    if (what == "end") {
+        if (global.ended_at < 0)
+            global.ended_at = global.t;
+    } else if (what == "firmware" || what == "menu") {
+        if (global.mode != "reboot")
+            return;
+        global.ending = what;
+        global.ending_line.SetImage(global.ending_images[what]);
+    } else if (global.ending != "" && (what == "program" || what == "slow")) {
+        if (global.reason == "")
+            global.reason_at = global.t;
+        global.reason = what;
+        global.reason_line.SetImage(global.ending_images[what]);
+    }
 }
 
 # A wrong answer: the field and its prompt shake side to side, as on a Mac,
@@ -826,9 +904,6 @@ fun refresh_callback() {
     step = 1 / global.rate;
     global.t = Math.Max(global.t + step, global.wall);
 
-    if (!global.booting)
-        global.brand = approach(global.brand, 1, step / 0.4);
-
     # No word from the start-up after a while: glide anyway rather than
     # hold the prompt for ever.
     if (global.checking && global.t - global.checking_at > 60)
@@ -853,8 +928,10 @@ fun refresh_callback() {
     else
         global.unlock_alpha = approach(global.unlock_alpha, 0, step / 0.25);
 
-    shown = global.brand * (1 - global.unlock_alpha);
-    draw_intro(global.t, shown);
+    if (global.booting)
+        draw_intro(global.t, 1 - global.unlock_alpha);
+    else
+        draw_ending(global.t, 1 - global.unlock_alpha);
     if (global.unlock_alpha > 0 || global.unlock_bg > 0)
         draw_unlock(global.unlock_alpha);
 }
@@ -1285,6 +1362,9 @@ fun message_callback(text) {
     } else if (text.SubString(0, 15) == "wildos:battery:") {
         global.battery = text.SubString(15, 18);
         load_battery();
+    } else if (text.SubString(0, 14) == "wildos:ending:") {
+        if (!global.booting)
+            ending_message(text.SubString(14, 30));
     } else if (text == "wildos:caps:1") {
         global.capitals = 1;
     } else if (text == "wildos:caps:0") {
@@ -1328,7 +1408,7 @@ fun quit_callback() {
     clear_question();
     if (!global.booting) {
         draw_unlock(0);
-        draw_intro(OPEN, 1);
+        draw_ending(global.t, 1);
     }
     global.quitting = 1;
 }

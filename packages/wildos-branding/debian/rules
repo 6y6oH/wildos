@@ -94,7 +94,8 @@ execute_after_dh_install:
 	# script, which an editor can turn into spaces without a trace.
 	grep -qP '^TAB = "\t";$$' files/plymouth/wildos/wildos.script
 	python3 tools/render-boot-assets.py debian/wildos-branding/usr/share/plymouth/themes/wildos \
-		debian/wildos-branding/usr/share/wildos/boot-handoff
+		debian/wildos-branding/usr/share/wildos/boot-handoff \
+		debian/wildos-branding/usr/share/wildos/shutdown
 	# The start-up menu, drawn by the same generator as the USB stick's so
 	# the two cannot drift apart. GRUB reads it from /boot: the installer
 	# leaves /boot unencrypted, and the root file system may not be.

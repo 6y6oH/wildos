@@ -107,6 +107,30 @@
             <source>In use</source>
             <translation>사용 중</translation>
         </message>
+        <message>
+            <source>Shutting down</source>
+            <translation>종료하는 중</translation>
+        </message>
+        <message>
+            <source>Restarting</source>
+            <translation>다시 시작하는 중</translation>
+        </message>
+        <message>
+            <source>Restarting to firmware settings</source>
+            <translation>다시 시작하여 펌웨어 설정을 여는 중</translation>
+        </message>
+        <message>
+            <source>Restarting to the boot menu</source>
+            <translation>다시 시작하여 부팅 메뉴를 여는 중</translation>
+        </message>
+        <message>
+            <source>Waiting for a program to close</source>
+            <translation>프로그램이 닫히기를 기다리는 중</translation>
+        </message>
+        <message>
+            <source>This is taking longer than usual</source>
+            <translation>평소보다 오래 걸리고 있습니다</translation>
+        </message>
     </context>
     <context>
         <name>ColourPickerDialog</name>

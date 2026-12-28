@@ -107,6 +107,30 @@
             <source>In use</source>
             <translation>Használatban</translation>
         </message>
+        <message>
+            <source>Shutting down</source>
+            <translation>Leállítás</translation>
+        </message>
+        <message>
+            <source>Restarting</source>
+            <translation>Újraindítás</translation>
+        </message>
+        <message>
+            <source>Restarting to firmware settings</source>
+            <translation>Újraindítás a firmware-beállításokhoz</translation>
+        </message>
+        <message>
+            <source>Restarting to the boot menu</source>
+            <translation>Újraindítás a rendszerindítási menühöz</translation>
+        </message>
+        <message>
+            <source>Waiting for a program to close</source>
+            <translation>Várakozás egy program bezárására</translation>
+        </message>
+        <message>
+            <source>This is taking longer than usual</source>
+            <translation>Ez a szokásosnál tovább tart</translation>
+        </message>
     </context>
     <context>
         <name>ColourPickerDialog</name>

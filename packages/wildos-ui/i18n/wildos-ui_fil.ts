@@ -107,6 +107,30 @@
             <source>In use</source>
             <translation>Ginagamit</translation>
         </message>
+        <message>
+            <source>Shutting down</source>
+            <translation>Nagsa-shut down</translation>
+        </message>
+        <message>
+            <source>Restarting</source>
+            <translation>Nagre-restart</translation>
+        </message>
+        <message>
+            <source>Restarting to firmware settings</source>
+            <translation>Nagre-restart papunta sa mga setting ng firmware</translation>
+        </message>
+        <message>
+            <source>Restarting to the boot menu</source>
+            <translation>Nagre-restart papunta sa boot menu</translation>
+        </message>
+        <message>
+            <source>Waiting for a program to close</source>
+            <translation>Hinihintay na magsara ang isang program</translation>
+        </message>
+        <message>
+            <source>This is taking longer than usual</source>
+            <translation>Mas matagal ito kaysa karaniwan</translation>
+        </message>
     </context>
     <context>
         <name>ColourPickerDialog</name>

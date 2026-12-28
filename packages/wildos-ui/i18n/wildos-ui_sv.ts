@@ -107,6 +107,30 @@
             <source>In use</source>
             <translation>Används</translation>
         </message>
+        <message>
+            <source>Shutting down</source>
+            <translation>Stänger av</translation>
+        </message>
+        <message>
+            <source>Restarting</source>
+            <translation>Startar om</translation>
+        </message>
+        <message>
+            <source>Restarting to firmware settings</source>
+            <translation>Startar om till inställningar för inbyggd programvara</translation>
+        </message>
+        <message>
+            <source>Restarting to the boot menu</source>
+            <translation>Startar om till startmenyn</translation>
+        </message>
+        <message>
+            <source>Waiting for a program to close</source>
+            <translation>Väntar på att ett program ska stängas</translation>
+        </message>
+        <message>
+            <source>This is taking longer than usual</source>
+            <translation>Det här tar längre tid än vanligt</translation>
+        </message>
     </context>
     <context>
         <name>ColourPickerDialog</name>

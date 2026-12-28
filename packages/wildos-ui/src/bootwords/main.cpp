@@ -1,5 +1,5 @@
-// boot-words FOLDER: the sentences of the start-up screen and the disk
-// unlock prompt in the computer's language, as pictures.
+// boot-words FOLDER: the sentences of the start-up screen, the disk unlock
+// prompt and the shutdown screen in the computer's language, as pictures.
 //
 // Plymouth draws neither text nor most of the world's scripts inside the
 // initramfs, so wildos-branding ships its words drawn at package build
@@ -47,6 +47,10 @@ struct Words {
 
 const QRectF prompt(-200, -35, 400, 25);
 
+// The shutdown screen's line and the quieter one under it.
+const QRectF ending(-200, 90, 400, 30);
+const QRectF reason(-200, 120, 400, 25);
+
 const Words sentences[] = {
     {"status-i", QT_TRANSLATE_NOOP("BootScreen", "Starting securely"), {-100, 100, 200, 25}, 14, 102, 0.85, false},
     {"status-u", QT_TRANSLATE_NOOP("BootScreen", "Starting securely"), {-100, 95, 200, 25}, 14, 98, 0.85, false},
@@ -66,6 +70,12 @@ const Words sentences[] = {
     {"prompt-layout", QT_TRANSLATE_NOOP("BootScreen", "Keyboard layout"), prompt, 14, -31, 0.85, false},
     {"prompt-recovery", QT_TRANSLATE_NOOP("BootScreen", "Enter your recovery key"), prompt, 14, -31, 0.85, false},
     {"prompt-recovery-retry", QT_TRANSLATE_NOOP("BootScreen", "That key did not work. Try again."), prompt, 14, -31, 0.85, false},
+    {"ending-shutdown", QT_TRANSLATE_NOOP("BootScreen", "Shutting down"), ending, 17, 93, 1, false},
+    {"ending-restart", QT_TRANSLATE_NOOP("BootScreen", "Restarting"), ending, 17, 93, 1, false},
+    {"ending-firmware", QT_TRANSLATE_NOOP("BootScreen", "Restarting to firmware settings"), ending, 17, 93, 1, false},
+    {"ending-menu", QT_TRANSLATE_NOOP("BootScreen", "Restarting to the boot menu"), ending, 17, 93, 1, false},
+    {"ending-program", QT_TRANSLATE_NOOP("BootScreen", "Waiting for a program to close"), reason, 13, 126, 0.72, false},
+    {"ending-slow", QT_TRANSLATE_NOOP("BootScreen", "This is taking longer than usual"), reason, 13, 126, 0.72, false},
 };
 
 // The labels beside the keys, in the corner and in the list: each picture is

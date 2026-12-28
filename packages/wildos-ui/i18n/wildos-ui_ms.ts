@@ -107,6 +107,30 @@
             <source>In use</source>
             <translation>Sedang digunakan</translation>
         </message>
+        <message>
+            <source>Shutting down</source>
+            <translation>Mematikan</translation>
+        </message>
+        <message>
+            <source>Restarting</source>
+            <translation>Memulakan semula</translation>
+        </message>
+        <message>
+            <source>Restarting to firmware settings</source>
+            <translation>Memulakan semula ke tetapan perisian tegar</translation>
+        </message>
+        <message>
+            <source>Restarting to the boot menu</source>
+            <translation>Memulakan semula ke menu but</translation>
+        </message>
+        <message>
+            <source>Waiting for a program to close</source>
+            <translation>Menunggu program ditutup</translation>
+        </message>
+        <message>
+            <source>This is taking longer than usual</source>
+            <translation>Ini mengambil masa lebih lama daripada biasa</translation>
+        </message>
     </context>
     <context>
         <name>ColourPickerDialog</name>

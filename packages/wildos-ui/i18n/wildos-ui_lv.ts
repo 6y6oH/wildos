@@ -107,6 +107,30 @@
             <source>In use</source>
             <translation>Tiek izmantota</translation>
         </message>
+        <message>
+            <source>Shutting down</source>
+            <translation>Izslēdzas</translation>
+        </message>
+        <message>
+            <source>Restarting</source>
+            <translation>Notiek restartēšana</translation>
+        </message>
+        <message>
+            <source>Restarting to firmware settings</source>
+            <translation>Notiek restartēšana uz programmaparatūras iestatījumiem</translation>
+        </message>
+        <message>
+            <source>Restarting to the boot menu</source>
+            <translation>Notiek restartēšana uz sāknēšanas izvēlni</translation>
+        </message>
+        <message>
+            <source>Waiting for a program to close</source>
+            <translation>Gaida, līdz aizvērsies programma</translation>
+        </message>
+        <message>
+            <source>This is taking longer than usual</source>
+            <translation>Tas aizņem ilgāk nekā parasti</translation>
+        </message>
     </context>
     <context>
         <name>ColourPickerDialog</name>

@@ -81,7 +81,7 @@
         </message>
         <message>
             <source>Forgotten it? Press Esc to use your recovery key</source>
-            <translation>L&apos;hai dimenticata? Premi Esc per usare la chiave di ripristino</translation>
+            <translation>L'hai dimenticata? Premi Esc per usare la chiave di ripristino</translation>
         </message>
         <message>
             <source>Caps Lock</source>
@@ -106,6 +106,30 @@
         <message>
             <source>In use</source>
             <translation>In uso</translation>
+        </message>
+        <message>
+            <source>Shutting down</source>
+            <translation>Arresto in corso</translation>
+        </message>
+        <message>
+            <source>Restarting</source>
+            <translation>Riavvio in corso</translation>
+        </message>
+        <message>
+            <source>Restarting to firmware settings</source>
+            <translation>Riavvio nelle impostazioni del firmware</translation>
+        </message>
+        <message>
+            <source>Restarting to the boot menu</source>
+            <translation>Riavvio nel menu di avvio</translation>
+        </message>
+        <message>
+            <source>Waiting for a program to close</source>
+            <translation>In attesa della chiusura di un programma</translation>
+        </message>
+        <message>
+            <source>This is taking longer than usual</source>
+            <translation>L'operazione sta richiedendo più del solito</translation>
         </message>
     </context>
     <context>

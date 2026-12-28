@@ -107,6 +107,30 @@
             <source>In use</source>
             <translation>กำลังใช้งาน</translation>
         </message>
+        <message>
+            <source>Shutting down</source>
+            <translation>กำลังปิดเครื่อง</translation>
+        </message>
+        <message>
+            <source>Restarting</source>
+            <translation>กำลังเริ่มระบบใหม่</translation>
+        </message>
+        <message>
+            <source>Restarting to firmware settings</source>
+            <translation>กำลังเริ่มระบบใหม่เพื่อเข้าการตั้งค่าเฟิร์มแวร์</translation>
+        </message>
+        <message>
+            <source>Restarting to the boot menu</source>
+            <translation>กำลังเริ่มระบบใหม่เพื่อเข้าเมนูบูต</translation>
+        </message>
+        <message>
+            <source>Waiting for a program to close</source>
+            <translation>กำลังรอให้โปรแกรมปิด</translation>
+        </message>
+        <message>
+            <source>This is taking longer than usual</source>
+            <translation>ใช้เวลานานกว่าปกติ</translation>
+        </message>
     </context>
     <context>
         <name>ColourPickerDialog</name>
