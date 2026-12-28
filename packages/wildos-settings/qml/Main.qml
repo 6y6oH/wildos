@@ -114,6 +114,15 @@ UI.AppWindow {
         }
         id = Pages.resolve(id);
         let p = Pages.page(id);
+        // A setting search lists by name, such as Memory: its page, scrolled
+        // to the row.
+        if (p && p.choices && Pages.exists(id)) {
+            revealQuery = p.title;
+            revealTries = 0;
+            revealTimer.restart();
+            id = p.parent;
+            p = Pages.page(id);
+        }
         if (!p || !Pages.exists(id)) {
             id = "home";
             p = Pages.page(id);
@@ -218,10 +227,14 @@ UI.AppWindow {
         const ids = searchFound.ids;
         if (ids.length > 0) {
             const query = search.text;
-            openPage(ids[Math.max(0, Math.min(index, ids.length - 1))]);
-            revealQuery = query;
-            revealTries = 0;
-            revealTimer.restart();
+            const id = ids[Math.max(0, Math.min(index, ids.length - 1))];
+            openPage(id);
+            // One that is a setting has said which row to show.
+            if (!Pages.page(id).choices) {
+                revealQuery = query;
+                revealTries = 0;
+                revealTimer.restart();
+            }
         }
         // Picking the page already showing changes nothing else, and the
         // list would otherwise stay open over it.

@@ -80,6 +80,11 @@ QtObject {
         "appnotifications": { title: QT_TR_NOOP("Notifications from apps"), parent: "notifications", icon: "bell", component: "AppNotificationsPage",
             description: QT_TR_NOOP("Choose which apps can notify you"),
             keywords: "app notifications notify sounds popups pop ups banners history notification list per app senders turn off mute" },
+        // One setting rather than a page: search lists it by its own name and
+        // opens its page there. Its words are the row's own on that page, so
+        // they come translated from there.
+        "memory": { title: "Memory", choices: ["Speed first", "Save memory"], parent: "power", icon: "memory", component: "PowerPage",
+            keywords: "memory ram save memory saver speed first performance best performance faster slow low memory free up memory memory usage high memory usage compress compression zram swap 4 gb 8 gb" },
         "poweradvanced": { title: QT_TR_NOOP("More power settings"), parent: "power", icon: "battery", component: "PowerAdvancedPage",
             description: QT_TR_NOOP("Lid, power button and dimming"),
             keywords: "lid close closing laptop power button press power options dim dimming screen brightness battery critical low level critical battery hibernate shut down external monitor" },
@@ -350,7 +355,10 @@ QtObject {
         const out = {};
         for (const id in all) {
             const p = all[id];
-            out[id] = Object.assign({}, p, {
+            out[id] = Object.assign({}, p, p.choices ? {
+                title: qsTranslate(p.component, p.title),
+                description: p.choices.map(choice => qsTranslate(p.component, choice)).join(", ")
+            } : {
                 title: qsTr(p.title),
                 description: p.description ? qsTr(p.description) : p.description
             });
@@ -483,6 +491,9 @@ QtObject {
         }
         if (id === "phone") {
             return PhoneLink.installed;
+        }
+        if (id === "memory") {
+            return SaveMemory.available;
         }
         if (id === "mirroredfolders") {
             return MirroredFolders.installed;
