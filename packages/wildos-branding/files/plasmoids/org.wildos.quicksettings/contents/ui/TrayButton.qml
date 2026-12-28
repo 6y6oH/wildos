@@ -242,9 +242,10 @@ MouseArea {
 
             readonly property bool vpn: button.quick.network !== null && button.quick.network.vpnConnected
                 && button.quick.networkKind !== "offline" && button.quick.networkKind !== "flight" && !alert
-            // Connected, but the network gave no address: an exclamation
-            // mark takes the shield's place, as Windows marks it.
-            readonly property bool alert: button.quick.network !== null && button.quick.network.address.missing
+            // Connected, but the network gave no address or wants a sign-in
+            // first: an exclamation mark takes the shield's place, as
+            // Windows marks it.
+            readonly property bool alert: button.quick.network !== null && (button.quick.network.address.missing || button.quick.network.portal)
                 && (button.quick.networkKind === "wifi" || button.quick.networkKind === "wired")
             readonly property string badge: alert ? Icons.alertBadge : Icons.vpnBadge
 
