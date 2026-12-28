@@ -288,44 +288,60 @@ for name in "${built[@]:-}"; do
     ls "$WORK/repo/${name}_"*.deb >/dev/null 2>&1 || { echo "ERROR: no package came out of $name" >&2; exit 1; }
 done
 
-# Debian's plymouth declares "Conflicts: console-common", which Kicksecure's
-# core layer depends on. The two share no files: the conflict dates from
+# Plymouth, the start-up screen, with the patches from build/patches/plymouth:
+# the disk unlock screen's "Other ways to start" list needs them. Debian's
+# also declares "Conflicts: console-common", which Kicksecure's core layer
+# depends on. The two share no files: the conflict dates from
 # console-common's old init script loading keymaps while the boot splash held
-# the console, and systemd systems no longer run that script. Republish
-# plymouth with only that line removed and a +wildos1 version so apt prefers
-# it. When Debian updates plymouth, this picks up the new version on the next
-# build, and installed systems get it from the Wild OS update repository.
+# the console, and systemd systems no longer run that script, so that line
+# goes. All of Plymouth's packages are republished with the same +wildosN,
+# since plymouth-label (the start-up screen's text) wants exactly its
+# plymouth. Cached like Calamares.
 (
     cd "$WORK"
-    # The builder image drops its package lists to stay small.
-    apt-get update -qq
-    apt-get download -qq plymouth
-    deb=$(ls plymouth_*.deb)
-    rm -rf plymouth-repack && dpkg-deb -R "$deb" plymouth-repack
-    control=plymouth-repack/DEBIAN/control
-    sed -i '/^Conflicts: console-common$/d' "$control"
-    sed -i 's/^Version: \(.*\)$/Version: \1+wildos1/' "$control"
-    if grep -q "console-common" "$control"; then
-        echo "ERROR: plymouth's control file changed shape; update the repack" >&2
-        exit 1
+    version=$(apt-cache policy plymouth | sed -n 's/^  Candidate: //p')
+    if [ -z "$version" ] || [ "$version" = "(none)" ]; then
+        apt-get update -qq
+        version=$(apt-cache policy plymouth | sed -n 's/^  Candidate: //p')
     fi
-    dpkg-deb -b plymouth-repack "$WORK/repo/" >/dev/null
-    rm -rf plymouth-repack "$deb"
-    # plymouth-label holds the boot splash's text plugins and wants exactly
-    # Debian's plymouth version, so it needs the same +wildos1. Without it
-    # the start-up screen has no way to draw text and shows boxes instead.
-    apt-get download -qq plymouth-label
-    deb=$(ls plymouth-label_*.deb)
-    rm -rf label-repack && dpkg-deb -R "$deb" label-repack
-    control=label-repack/DEBIAN/control
-    sed -i 's/^Version: \(.*\)$/Version: \1+wildos1/' "$control"
-    sed -i 's/plymouth (= \([^)]*\))/plymouth (= \1+wildos1)/' "$control"
-    if ! grep -q "plymouth (= .*+wildos1)" "$control"; then
-        echo "ERROR: plymouth-label's control file changed shape; update the repack" >&2
-        exit 1
+    stamp=$(cat "$SRC"/build/patches/plymouth/*.patch | sha256sum | cut -c1-12)
+    cached="$REBUILDS/plymouth/$version$(wildos_suffix plymouth)-$stamp"
+    if [ ! -d "$cached" ]; then
+        log "Building patched Plymouth $version"
+        echo "deb-src http://deb.debian.org/debian $SUITE main" > /etc/apt/sources.list.d/wildos-src.list
+        apt-get update -qq
+        DEBIAN_FRONTEND=noninteractive apt-get build-dep -y -qq "plymouth=$version" >/dev/null
+        rm -rf plymouth-src && mkdir plymouth-src && cd plymouth-src
+        apt-get source -qq "plymouth=$version" >/dev/null
+        cd plymouth-*/
+        sed -i 's/console-common,\? *//; /^Conflicts:[[:space:]]*$/d' debian/control
+        if grep -q "console-common" debian/control; then
+            echo "ERROR: plymouth's control file changed shape; update the rebuild" >&2
+            exit 1
+        fi
+        mkdir -p debian/patches
+        for patch in "$SRC"/build/patches/plymouth/*.patch; do
+            cp "$patch" debian/patches/
+            basename "$patch" >> debian/patches/series
+        done
+        {
+            printf 'plymouth (%s%s) %s; urgency=medium\n\n' "$version" "$(wildos_suffix plymouth)" "$SUITE"
+            printf '  * No conflict with console-common.\n'
+            printf '  * Wild OS patches: %s\n\n' "$(cd "$SRC/build/patches/plymouth" && ls *.patch | tr '\n' ' ')"
+            printf ' -- Wild OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
+            cat debian/changelog
+        } > debian/changelog.new
+        mv debian/changelog.new debian/changelog
+        DEB_BUILD_OPTIONS="nocheck parallel=$BUILD_THREADS" dpkg-buildpackage -us -uc -b >/dev/null
+        fill="$cached.part.$BASHPID"
+        rm -rf "$fill" && mkdir -p "$fill"
+        cp ../plymouth_*+wildos[0-9]*_*.deb ../plymouth-label_*+wildos[0-9]*_*.deb "$fill/"
+        rm -f "$fill"/*dbgsym*
+        cd "$WORK" && rm -rf plymouth-src
+        # Another build may have made the same one meanwhile; either copy is good.
+        mv -T "$fill" "$cached" 2>/dev/null || rm -rf "$fill"
     fi
-    dpkg-deb -b label-repack "$WORK/repo/" >/dev/null
-    rm -rf label-repack "$deb"
+    cp "$cached"/*.deb "$WORK/repo/"
 )
 # Calamares with Wild OS's patches from build/patches/calamares, versioned
 # +wildos1 so apt prefers it. Building Calamares takes several minutes, so
