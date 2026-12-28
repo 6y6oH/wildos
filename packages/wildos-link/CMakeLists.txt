@@ -27,6 +27,7 @@ add_library(linkcore STATIC
     src/mirror.cpp src/mirror.h
     src/notifications.cpp src/notifications.h
     src/offers.cpp src/offers.h
+    src/onetimecode.cpp src/onetimecode.h
     src/packet.cpp src/packet.h
     src/pairing.cpp src/pairing.h
     src/payload.cpp src/payload.h

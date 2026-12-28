@@ -2,6 +2,7 @@
 
 #include "callaudio.h"
 #include "clipboard.h"
+#include "onetimecode.h"
 #include "packet.h"
 #include "service.h"
 
@@ -17,6 +18,8 @@ namespace
 {
 const QString Server = QStringLiteral("org.freedesktop.Notifications");
 const QString ServerPath = QStringLiteral("/org/freedesktop/Notifications");
+// Long enough to go from the sign-in page to the button.
+constexpr int CodeStays = 30000;
 }
 
 Telephony::Telephony(Service *service, Clipboard *clipboard)
@@ -39,12 +42,12 @@ QString Telephony::deviceName(const QString &deviceId) const
     return device ? device->name : tr("your phone");
 }
 
-uint Telephony::notify(uint replaces, const QString &title, const QString &body, const QStringList &actions, const QVariantMap &hints)
+uint Telephony::notify(uint replaces, const QString &title, const QString &body, const QStringList &actions, const QVariantMap &hints, int stays)
 {
     QVariantMap all = hints;
     all.insert(QStringLiteral("desktop-entry"), QStringLiteral("org.wildos.Settings"));
     QDBusInterface server(Server, ServerPath, Server);
-    const QDBusReply<uint> reply = server.call(QStringLiteral("Notify"), tr("Phone"), replaces, QStringLiteral("phone"), title, body, actions, all, -1);
+    const QDBusReply<uint> reply = server.call(QStringLiteral("Notify"), tr("Phone"), replaces, QStringLiteral("phone"), title, body, actions, all, stays);
     return reply.isValid() ? reply.value() : 0;
 }
 
@@ -65,7 +68,9 @@ void Telephony::onPacket(const QString &type, const QString &deviceId, const QSt
         if (event == QLatin1String("ringing") && !object.value(QStringLiteral("isCancel")).toBool()) {
             showCall(deviceId, object);
         } else {
-            endCall(deviceId, callId);
+            // Answered: it stops ringing here, and one answered here keeps
+            // its Hang up until the call is over.
+            endCall(deviceId, callId, event == QLatin1String("talking") && !object.value(QStringLiteral("isCancel")).toBool());
         }
     }
 }
@@ -83,7 +88,7 @@ void Telephony::showText(const QString &deviceId, const QJsonObject &message)
     if (message.value(QStringLiteral("sensitive")).toBool()) {
         const uint id = notify(0, tr("Verification code"), tr("Hidden here. Copying it keeps it on this computer for 30 seconds."),
                                {QStringLiteral("copy"), tr("Copy code"), QStringLiteral("show"), tr("Show")},
-                               {{QStringLiteral("x-kde-origin-name"), origin}});
+                               {{QStringLiteral("x-kde-origin-name"), origin}, {QStringLiteral("resident"), true}}, CodeStays);
         if (id) {
             m_shown.insert(id, {deviceId, QStringLiteral("code"), address, text, {}});
         }
@@ -118,9 +123,11 @@ void Telephony::showCall(const QString &deviceId, const QJsonObject &event)
     }
 }
 
-void Telephony::endCall(const QString &deviceId, const QString &callId)
+void Telephony::endCall(const QString &deviceId, const QString &callId, bool answered)
 {
-    stopAudio(callId);
+    if (!answered) {
+        stopAudio(callId);
+    }
     for (auto it = m_shown.begin(); it != m_shown.end(); ++it) {
         if (it->kind == QLatin1String("call") && it->deviceId == deviceId && (callId.isEmpty() || it->callId == callId)) {
             const uint id = it.key();
@@ -140,10 +147,12 @@ void Telephony::onActionInvoked(uint id, const QString &key)
     const Shown shown = it.value();
     if (shown.kind == QLatin1String("code")) {
         if (key == QLatin1String("copy")) {
-            m_clipboard->copyHere(shown.text, true);
+            const QString code = OneTimeCode::find(shown.text);
+            m_clipboard->copyHere(code.isEmpty() ? shown.text : code, true);
+            QDBusInterface(Server, ServerPath, Server).call(QDBus::NoBlock, QStringLiteral("CloseNotification"), id);
         } else if (key == QLatin1String("show")) {
             // The same notification, now with the text and only Copy.
-            notify(id, tr("Verification code"), shown.text.toHtmlEscaped(), {QStringLiteral("copy"), tr("Copy code")}, {});
+            notify(id, tr("Verification code"), shown.text.toHtmlEscaped(), {QStringLiteral("copy"), tr("Copy code")}, {{QStringLiteral("resident"), true}}, CodeStays);
         }
         return;
     }

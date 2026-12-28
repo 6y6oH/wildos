@@ -1,8 +1,11 @@
 #include "notifications.h"
 
+#include "clipboard.h"
+#include "onetimecode.h"
 #include "packet.h"
 #include "service.h"
 
+#include <QCoreApplication>
 #include <QDBusConnection>
 #include <QDBusInterface>
 #include <QDBusReply>
@@ -17,11 +20,22 @@ const QString ServerPath = QStringLiteral("/org/freedesktop/Notifications");
 const QString Reply = QStringLiteral("inline-reply");
 // The freedesktop reason for "dismissed by the user".
 constexpr uint DismissedByUser = 2;
+// Long enough to go from the sign-in page to the button.
+constexpr int CodeStays = 30000;
+const QString CopyCode = QStringLiteral("wildos:copy");
+const QString ShowCode = QStringLiteral("wildos:show");
+
+// The words a code that came as a text has (telephony.cpp).
+QString said(const char *text)
+{
+    return QCoreApplication::translate("Telephony", text);
+}
 }
 
-Notifications::Notifications(Service *service)
+Notifications::Notifications(Service *service, Clipboard *clipboard)
     : QObject(service)
     , m_service(service)
+    , m_clipboard(clipboard)
 {
     connect(service, &Service::PacketReceived, this, [this](const QString &type, const QString &id, const QString &body) {
         onPacket(type, id, body);
@@ -64,7 +78,7 @@ uint Notifications::localFor(const QString &deviceId, const QString &phoneId) co
     return 0;
 }
 
-void Notifications::show(const QString &deviceId, const QJsonObject &body)
+void Notifications::show(const QString &deviceId, const QJsonObject &body, bool reveal)
 {
     const QString phoneId = body.value(QStringLiteral("id")).toString();
     const QString app = body.value(QStringLiteral("appName")).toString().left(64);
@@ -75,20 +89,34 @@ void Notifications::show(const QString &deviceId, const QJsonObject &body)
     }
     const QString replyId = body.value(QStringLiteral("requestReplyId")).toString();
 
-    QStringList actions;
-    for (const QJsonValue &action : body.value(QStringLiteral("actions")).toArray()) {
-        const QString name = action.toString().left(40);
-        if (!name.isEmpty() && actions.size() < 6) {
-            actions << QStringLiteral("phone:") + name << name;
-        }
-    }
     QVariantMap hints{
         {QStringLiteral("desktop-entry"), QStringLiteral("org.wildos.Settings")},
         {QStringLiteral("x-kde-origin-name"), app},
         // Never sent on to another linked PC (forward.h).
         {QStringLiteral("x-wildos-link"), true},
     };
-    if (!replyId.isEmpty()) {
+    QStringList actions;
+    const QString code = body.value(QStringLiteral("sensitive")).toBool() ? OneTimeCode::find(title + QLatin1Char('\n') + text) : QString();
+    if (!code.isEmpty()) {
+        // Stays after Show, so the code can still be copied.
+        hints.insert(QStringLiteral("resident"), true);
+        actions << CopyCode << said("Copy code");
+        if (!reveal) {
+            actions << ShowCode << said("Show");
+            title = said("Verification code");
+            text = said("Hidden here. Copying it keeps it on this computer for 30 seconds.");
+        }
+    }
+    for (const QJsonValue &action : body.value(QStringLiteral("actions")).toArray()) {
+        if (!code.isEmpty()) {
+            break;
+        }
+        const QString name = action.toString().left(40);
+        if (!name.isEmpty() && actions.size() < 6) {
+            actions << QStringLiteral("phone:") + name << name;
+        }
+    }
+    if (!replyId.isEmpty() && code.isEmpty()) {
         actions << Reply << tr("Reply");
         hints.insert(QStringLiteral("x-kde-reply-placeholder-text"), tr("Reply on your phone"));
         hints.insert(QStringLiteral("x-kde-reply-submit-button-text"), tr("Send"));
@@ -99,11 +127,11 @@ void Notifications::show(const QString &deviceId, const QJsonObject &body)
     // replaces the one already shown.
     const uint previous = localFor(deviceId, phoneId);
     const QDBusReply<uint> reply = server.call(QStringLiteral("Notify"), app, previous, QStringLiteral("phone"), title,
-                                               text.toHtmlEscaped(), actions, hints, -1);
+                                               text.toHtmlEscaped(), actions, hints, code.isEmpty() ? -1 : CodeStays);
     if (!reply.isValid()) {
         return;
     }
-    m_shown.insert(reply.value(), {deviceId, phoneId, replyId});
+    m_shown.insert(reply.value(), {deviceId, phoneId, replyId, code, code.isEmpty() ? QJsonObject() : body});
 }
 
 void Notifications::close(const QString &deviceId, const QString &phoneId)
@@ -120,6 +148,16 @@ void Notifications::close(const QString &deviceId, const QString &phoneId)
 void Notifications::onActionInvoked(uint id, const QString &key)
 {
     const auto it = m_shown.constFind(id);
+    if (it != m_shown.cend() && !it->code.isEmpty()) {
+        if (key == CopyCode) {
+            m_clipboard->copyHere(it->code, true);
+            QDBusInterface(Server, ServerPath, Server).call(QDBus::NoBlock, QStringLiteral("CloseNotification"), id);
+        } else if (key == ShowCode) {
+            const Shown shown = it.value();
+            show(shown.deviceId, shown.body, true);
+        }
+        return;
+    }
     if (it == m_shown.cend() || !key.startsWith(QLatin1String("phone:"))) {
         return;
     }

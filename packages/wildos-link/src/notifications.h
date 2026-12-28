@@ -5,6 +5,7 @@
 #include <QSet>
 #include <QObject>
 
+class Clipboard;
 class Service;
 struct Packet;
 
@@ -18,7 +19,7 @@ class Notifications : public QObject
     Q_OBJECT
 
 public:
-    explicit Notifications(Service *service);
+    Notifications(Service *service, Clipboard *clipboard);
 
 private Q_SLOTS:
     void onPacket(const QString &type, const QString &deviceId, const QString &body);
@@ -31,13 +32,17 @@ private:
         QString deviceId;
         QString phoneId;
         QString replyId;
+        // Of a one-time code, whose words stay hidden until asked for.
+        QString code;
+        QJsonObject body;
     };
 
-    void show(const QString &deviceId, const QJsonObject &body);
+    void show(const QString &deviceId, const QJsonObject &body, bool reveal = false);
     void close(const QString &deviceId, const QString &phoneId);
     uint localFor(const QString &deviceId, const QString &phoneId) const;
 
     Service *m_service;
+    Clipboard *m_clipboard;
     QHash<uint, Shown> m_shown;
     // Notifications this side closed itself, so their NotificationClosed is
     // not sent back to the phone as a dismissal.

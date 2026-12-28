@@ -41,8 +41,8 @@ private:
     void onPacket(const QString &type, const QString &deviceId, const QString &body);
     void showText(const QString &deviceId, const class QJsonObject &message);
     void showCall(const QString &deviceId, const class QJsonObject &event);
-    void endCall(const QString &deviceId, const QString &callId);
-    uint notify(uint replaces, const QString &title, const QString &body, const QStringList &actions, const QVariantMap &hints);
+    void endCall(const QString &deviceId, const QString &callId, bool answered = false);
+    uint notify(uint replaces, const QString &title, const QString &body, const QStringList &actions, const QVariantMap &hints, int stays = -1);
     QString deviceName(const QString &deviceId) const;
     // Answered here: the call's sound through this computer, and a
     // notification to hang up while it lasts.

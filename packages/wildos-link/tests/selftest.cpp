@@ -1,6 +1,7 @@
 // Checks the protocol pieces a working pairing alone does not prove.
 #include "../src/crypto.h"
 #include "../src/discovery.h"
+#include "../src/onetimecode.h"
 #include "../src/packet.h"
 #include "../src/pairing.h"
 
@@ -75,6 +76,16 @@ int main()
     check(inside("docker0") && inside("virbr0") && inside("wildos-win0") && inside("br-0123456789ab") && inside("br-empty"),
           "bridges to containers and virtual machines are not");
     check(!inside("br0") && !inside("br1"), "a bridge with a network card or a bond in it is asked");
+
+    const auto codeIn = [](const char *text) {
+        return OneTimeCode::find(QString::fromUtf8(text));
+    };
+    check(codeIn("Your login code is 482913") == QLatin1String("482913"), "the code is found in a text");
+    check(codeIn("G-123456 is your Google verification code.") == QLatin1String("123456"), "with a letter in front");
+    check(codeIn("Use 123 456 to sign in") == QLatin1String("123456"), "written in two halves, without the gap");
+    check(codeIn("482913 is your code for the 2026 sale. Call 08001234567") == QLatin1String("482913"), "not a year or a phone number");
+    check(codeIn("Your payment of £1250.00 needs code 7731. Expires 10:45") == QLatin1String("7731"), "not a price");
+    check(codeIn("Your one-time code is on its way").isEmpty(), "and nothing when there is no number");
 
     return failures == 0 ? 0 : 1;
 }
