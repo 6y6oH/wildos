@@ -262,6 +262,33 @@ class Service(unittest.TestCase):
         self.assertEqual(s.state["gpu"]["watch"], ["0000:00:02.0", "0000:00:02.1"])
         self.assertEqual(defined[0][0], "define")
 
+    def early(self, state, vm="shut off", found=TOWER, times=1):
+        import threading
+        from unittest import mock
+        from winmode import system
+        s, _ = self.svc(state)
+        s.graphics_lock = threading.Lock()
+        bound = []
+        with mock.patch.object(system, "GRAPHICS_EARLY", os.path.join(tempfile.mkdtemp(), "once")), \
+                mock.patch.object(system.virsh, "state", lambda d: vm), \
+                mock.patch.object(system.gpu, "adapters", lambda: found), \
+                mock.patch.object(system.gpu, "iommu_on", lambda: True), \
+                mock.patch.object(system.gpu, "igfx_translated", lambda: True), \
+                mock.patch.object(system.gpu, "bind_vfio", bound.append), \
+                mock.patch.object(system.hostinfo, "meminfo", lambda: (8 * GB, 62 * GB)):
+            for _ in range(times):
+                system.Service.hand_over_early(s)
+        return bound
+
+    def test_a_chosen_device_is_handed_over_before_apps_open(self):
+        chosen = {"graphics": {"mode": "spare", "device": "0000:00:02.0"}, "gpu": {"route": "spare"}}
+        self.assertEqual(self.early(chosen, times=2), ["0000:00:02.0"])
+        self.assertEqual(self.early(chosen, vm="running"), [])
+        self.assertEqual(self.early(dict(chosen, gpu={"route": "none"})), [])
+        self.assertEqual(self.early(dict(chosen, graphics={"mode": "auto"})), [])
+        on_screen = [dict(TOWER[0], screens=True), TOWER[1]]
+        self.assertEqual(self.early(chosen, found=on_screen), [])
+
     def test_fault_blocks_the_device(self):
         from unittest import mock
         from winmode import system

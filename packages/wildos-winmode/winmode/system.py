@@ -338,6 +338,8 @@ while ((Get-Date) -lt $deadline) {
 """
 NOT_ACTIVATED_CHECK_EVERY = 600
 ACTIVATED_CHECK_EVERY = 6 * 3600
+# There once hand_over_early has run since the PC started.
+GRAPHICS_EARLY = "/run/wildos-winmode-graphics"
 # Windows mode's own addition to the start-up line (prepare_graphics), sorting
 # after Standard's 40_wildos.cfg.
 GPU_BOOT_FILE = "/etc/default/grub.d/91_wildos_winmode_graphics.cfg"
@@ -441,6 +443,9 @@ class Service:
         self.auth_cache = {}
         # Taken from the main loop (claim) and from wake's worker thread.
         self.bind_lock = threading.Lock()
+        # Graphics devices change hands one at a time (hand_over_early beside
+        # a cold start).
+        self.graphics_lock = threading.Lock()
         self.link = guestlink.GuestLink(self.guest_event, self.guest_state)
         self.usb = usb.UsbManager(self)
         self.internet = reach.InternetAccess(self, log)
@@ -494,6 +499,7 @@ class Service:
         self.setup_changed()
         self.setup.resume_after_restart()
         self.usb.start()
+        threading.Thread(target=self.hand_over_early, name="graphics", daemon=True).start()
         GLib.timeout_add_seconds(30, self.slow_check)
         bus.signal_subscribe("org.freedesktop.login1", "org.freedesktop.login1.Manager", "PrepareForShutdown",
                              "/org/freedesktop/login1", None, Gio.DBusSignalFlags.NONE, self.preparing_shutdown)
@@ -1034,7 +1040,8 @@ class Service:
         from starting: anything unexpected means no graphics device this
         time, and is logged."""
         try:
-            self.prepare_graphics()
+            with self.graphics_lock:
+                self.prepare_graphics()
         except Exception as e:
             log("graphics for Windows: left out this time:", repr(e))
             self.state["gpu"] = {"route": "none", "devices": [], "why": f"something went wrong ({e})"}
@@ -1047,6 +1054,33 @@ class Service:
                     virsh.run("define", path)
             except (OSError, virsh.VirshError) as e2:
                 log("graphics for Windows:", e2)
+
+    def hand_over_early(self):
+        """A whole device the person gave Windows, which it held last time,
+        leaves Wild OS as this service first starts after the PC does, at
+        sign-in. Taken at Windows' own start instead, it went from under
+        apps already open, and Brave crashed each time. Once per start of
+        the PC: later there may be apps to upset."""
+        try:
+            with open(GRAPHICS_EARLY, "x"):
+                pass
+        except OSError:
+            return
+        try:
+            with self.graphics_lock:
+                if (self.state.get("gpu") or {}).get("route") != "spare" or virsh.state(self.domain) not in ("shut off", "saved"):
+                    return
+                found = gpu.adapters()
+                route = gpu.choose(found, self.state.get("graphics"), hostinfo.meminfo()[1], gpu.iommu_on(),
+                                   gpu.igfx_translated(), set(self.state.get("gpu_blocked") or {}))
+                if route["route"] != "spare" or route["restart"]:
+                    return
+                for dev in gpu.handed(route, found)[0]:
+                    gpu.bind_vfio(dev)
+                log("graphics for Windows: handed over at sign-in, before apps open")
+        except Exception as e:
+            # Windows' own start tries again and says what went wrong.
+            log("graphics for Windows: not handed over early:", repr(e))
 
     def prepare_graphics(self):
         """At every cold start: which graphics route Windows gets (gpu.choose

@@ -2,6 +2,9 @@ wildos-winmode (0.3.86) trixie; urgency=medium
 
   * Opening a Windows app while Windows is still starting waits for it, instead
     of giving up after half a minute (#666).
+  * A graphics device you chose to give to Windows is handed over at sign-in,
+    not at the first start of Windows. Brave crashed when it was taken away
+    while Brave was open.
 
  -- Wild OS Developers <dev@wildos.io>  Mon, 28 Dec 2026 12:05:00 +0000
 
