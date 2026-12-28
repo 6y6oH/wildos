@@ -216,16 +216,62 @@ if [ -n "${WILDOS_REVISION:-}" ]; then
             -e "0,/^ -- /s/^\( -- .*>\)  .*/\1  $stamp/" "$changelog"
     done
 fi
+# KWin with the patches from build/patches/kwin, before anything is built
+# against it. All of its packages are republished with the same +wildosN, as
+# they want exactly each other. Cached like Calamares.
+(
+    cd "$WORK"
+    version=$(apt-cache policy kwin-wayland | sed -n 's/^  Candidate: //p')
+    if [ -z "$version" ] || [ "$version" = "(none)" ]; then
+        apt-get update -qq
+        version=$(apt-cache policy kwin-wayland | sed -n 's/^  Candidate: //p')
+    fi
+    stamp=$(cat "$SRC"/build/patches/kwin/*.patch | sha256sum | cut -c1-12)
+    cached="$REBUILDS/kwin/$version$(wildos_suffix kwin)-$stamp"
+    if [ ! -d "$cached" ]; then
+        log "Building patched KWin $version"
+        echo "deb-src http://deb.debian.org/debian $SUITE main" > /etc/apt/sources.list.d/wildos-src.list
+        apt-get update -qq
+        DEBIAN_FRONTEND=noninteractive apt-get build-dep -y -qq "kwin=$version" >/dev/null
+        rm -rf kwin-src && mkdir kwin-src && cd kwin-src
+        apt-get source -qq "kwin=$version" >/dev/null
+        cd kwin-*/
+        mkdir -p debian/patches
+        for patch in "$SRC"/build/patches/kwin/*.patch; do
+            cp "$patch" debian/patches/
+            basename "$patch" >> debian/patches/series
+        done
+        {
+            printf 'kwin (%s%s) %s; urgency=medium\n\n' "$version" "$(wildos_suffix kwin)" "$SUITE"
+            printf '  * Wild OS patches: %s\n\n' "$(cd "$SRC/build/patches/kwin" && ls *.patch | tr '\n' ' ')"
+            printf ' -- Wild OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
+            cat debian/changelog
+        } > debian/changelog.new
+        mv debian/changelog.new debian/changelog
+        DEB_BUILD_OPTIONS="nocheck parallel=$BUILD_THREADS" dpkg-buildpackage -us -uc -b >/dev/null
+        fill="$cached.part.$BASHPID"
+        rm -rf "$fill" && mkdir -p "$fill"
+        cp ../*+wildos[0-9]*_*.deb "$fill/"
+        rm -f "$fill"/*dbgsym*
+        cd "$WORK" && rm -rf kwin-src
+        # Another build may have made the same one meanwhile; either copy is good.
+        mv -T "$fill" "$cached" 2>/dev/null || rm -rf "$fill"
+    fi
+    cp "$cached"/*.deb "$WORK/repo/"
+    echo "$cached" > "$WORK/kwin-rebuild"
+)
 # wildos-shell's KWin effects load only into the exact KWin they were built
 # against, and the builder image keeps the KWin it was made with. So KWin
-# is brought up to Debian's current version first: otherwise a Debian KWin
-# update left wildos-shell depending on the old one, which held KWin back on
-# every PC and stopped the image from installing.
+# is brought up to the rebuild above first: otherwise a KWin update left
+# wildos-shell depending on the old one, which held KWin back on every PC and
+# stopped the image from installing.
 if [ ! -e "$WORK/pkgsrc/wildos-shell/PUBLISHED" ]; then
     apt-get update -qq
-    kwin_bins=$(dpkg-query -W -f='${binary:Package} ${source:Package}\n' | awk '$2 == "kwin" { print $1 }')
-    # shellcheck disable=SC2086
-    [ -z "$kwin_bins" ] || DEBIAN_FRONTEND=noninteractive apt-get install -y -qq --only-upgrade $kwin_bins >/dev/null
+    kwin_debs=()
+    for name in $(dpkg-query -W -f='${Package} ${source:Package}\n' | awk '$2 == "kwin" { print $1 }'); do
+        kwin_debs+=("$(cat "$WORK/kwin-rebuild")/${name}_"*.deb)
+    done
+    [ ${#kwin_debs[@]} -eq 0 ] || DEBIAN_FRONTEND=noninteractive apt-get install -y -qq "${kwin_debs[@]}" >/dev/null
     log "KWin for wildos-shell: $(dpkg-query -W -f='${Version}' libkwin6 2>/dev/null)"
 fi
 if [ "$INCREMENTAL" = 1 ]; then
