@@ -38,24 +38,10 @@ The installer will quit and all changes will be lost.</source>
             <translation>%1 är redan installerat på den här disken. Om du installerar det igen ersätts både det och allt annat på disken.</translation>
         </message>
         <message>
-            <source>%1 is using %2 of its space</source>
-            <extracomment>%1 is the other system (Windows), %2 a size such as 120 GB.</extracomment>
-            <translation>%1 använder %2 av sitt utrymme</translation>
-        </message>
-        <message>
-            <source>%1, %2</source>
-            <extracomment>%1 is the name of a disk, %2 its size.</extracomment>
-            <translation>%1, %2</translation>
-        </message>
-        <message>
             <source>Bootloader location:</source>
             <comment>@label</comment>
             <extracomment>Wild OS says "Install the boot loader on:" instead. Translate that, not the text above.</extracomment>
             <translation>Installera starthanteraren på:</translation>
-        </message>
-        <message>
-            <source>Choose disks and partitions yourself. For experienced users.</source>
-            <translation>Välj diskar och partitioner själv. För erfarna användare.</translation>
         </message>
         <message>
             <source>EFI system partition:</source>
@@ -64,57 +50,9 @@ The installer will quit and all changes will be lost.</source>
             <translation>Startpartition:</translation>
         </message>
         <message>
-            <source>Erases the whole disk, %1 and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>Raderar hela disken, även %1 och dina filer. Kopiera först allt du vill behålla till ett säkert ställe.</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk, the %1 already on it and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>Raderar hela disken, även det %1 som redan finns där och dina filer. Kopiera först allt du vill behålla till ett säkert ställe.</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk, the other systems and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>Raderar hela disken, även de andra systemen och dina filer. Kopiera först allt du vill behålla till ett säkert ställe.</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk. Copy anything you want to keep somewhere safe first.</source>
-            <translation>Raderar hela disken. Kopiera först allt du vill behålla till ett säkert ställe.</translation>
-        </message>
-        <message>
-            <source>Install alongside %1</source>
-            <translation>Installera bredvid %1</translation>
-        </message>
-        <message>
-            <source>Install alongside the other systems</source>
-            <translation>Installera bredvid de andra systemen</translation>
-        </message>
-        <message>
-            <source>Keeps %1 and all your files. Drag the divider to share the space.</source>
-            <translation>Behåller %1 och alla dina filer. Dra i avdelaren för att fördela utrymmet.</translation>
-        </message>
-        <message>
-            <source>Keeps them and all your files. Drag the divider to share the space.</source>
-            <translation>Behåller dem och alla dina filer. Dra i avdelaren för att fördela utrymmet.</translation>
-        </message>
-        <message>
             <source>No swap</source>
             <comment>@label</comment>
             <translation>Inget växlingsutrymme</translation>
-        </message>
-        <message>
-            <source>Not available until Windows is shut down fully. See Before we start.</source>
-            <translation>Inte tillgängligt förrän Windows är helt avstängt. Se Innan vi börjar.</translation>
-        </message>
-        <message>
-            <source>Not available while BitLocker is on in Windows. See Before we start.</source>
-            <translation>Inte tillgängligt medan BitLocker är på i Windows. Se Innan vi börjar.</translation>
-        </message>
-        <message>
-            <source>Not available while Windows Fast Startup is on. See Before we start.</source>
-            <translation>Inte tillgängligt medan Snabbstart är på i Windows. Se Innan vi börjar.</translation>
-        </message>
-        <message>
-            <source>Planning to use Windows mode? Give %1 100 GB or more.</source>
-            <translation>Tänker du använda Windows-läge? Ge %1 100 GB eller mer.</translation>
         </message>
         <message>
             <source>Replace %1 with %2</source>
@@ -124,10 +62,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Replace a partition</source>
             <translation>Ersätt en partition</translation>
-        </message>
-        <message>
-            <source>Replace everything on this disk</source>
-            <translation>Ersätt allt på den här disken</translation>
         </message>
         <message>
             <source>Replaces a partition with %1.</source>
@@ -140,18 +74,10 @@ The installer will quit and all changes will be lost.</source>
             <translation>&amp;Disk</translation>
         </message>
         <message>
-            <source>Something else</source>
-            <translation>Något annat</translation>
-        </message>
-        <message>
             <source>Swap to file</source>
             <comment>@label</comment>
             <extracomment>Wild OS says "Swap file" instead. Translate that, not the text above.</extracomment>
             <translation>Växlingsfil</translation>
-        </message>
-        <message>
-            <source>There is no other system on this disk, so %1 can use all of it.</source>
-            <translation>Det finns inget annat system på den här disken, så %1 kan använda hela.</translation>
         </message>
         <message>
             <source>This storage device already has an operating system on it, but the partition table &lt;strong&gt;%1&lt;/strong&gt; is different from the needed &lt;strong&gt;%2&lt;/strong&gt;.&lt;br/&gt;</source>
@@ -174,33 +100,155 @@ The installer will quit and all changes will be lost.</source>
             <translation>Vi hittade %1 på den här datorn, men %2 kan inte göra plats bredvid. Det kan bero på för lite ledigt utrymme eller på att det är låst med BitLocker.</translation>
         </message>
         <message>
-            <source>We found %1 on this computer. To keep it, first change the Windows settings listed in Before we start.</source>
-            <translation>Vi hittade %1 på den här datorn. Om du vill behålla det ändrar du först de Windows-inställningar som står i Innan vi börjar.</translation>
-        </message>
-        <message>
-            <source>We found %1 on this computer. You can keep it and choose which one to use each time you start up.</source>
-            <translation>Vi hittade %1 på den här datorn. Du kan behålla det och välja vilket system du vill använda varje gång du startar.</translation>
-        </message>
-        <message>
             <source>We found other systems on this computer, but %1 cannot make room beside them.</source>
             <translation>Vi hittade andra system på den här datorn, men %1 kan inte göra plats bredvid dem.</translation>
-        </message>
-        <message>
-            <source>We found other systems on this computer. You can keep them and choose which one to use each time you start up.</source>
-            <translation>Vi hittade andra system på den här datorn. Du kan behålla dem och välja vilket system du vill använda varje gång du startar.</translation>
         </message>
         <message>
             <source>Where should %1 go?</source>
             <translation>Var ska %1 installeras?</translation>
         </message>
         <message>
-            <source>Windows needs 40 GB free for this. See Before we start.</source>
-            <translation>Windows behöver ha 40 GB ledigt för det här. Se Innan vi börjar.</translation>
+            <source>another system</source>
+            <extracomment>Takes the place of a name such as Windows in "Keep %1 and add %2", "Replace %1 with %2" and "We found %1 on this computer".</extracomment>
+            <translation>ett annat system</translation>
         </message>
         <message>
-            <source>another system</source>
-            <extracomment>Takes the place of a name such as Windows in "Install alongside %1", "Replace %1 with %2" and "We found %1 on this computer".</extracomment>
-            <translation>ett annat system</translation>
+            <source>%1 and Windows programs need %2. Give %1 more room, or turn Windows programs off in Your setup.</source>
+            <translation>%1 och Windows-program behöver %2. Ge %1 mer plats eller stäng av Windows-program i Din konfiguration.</translation>
+        </message>
+        <message>
+            <source>%1 gets %2 for itself and Windows programs, and %3 for your files.</source>
+            <extracomment>%1 is Wild OS, %2 and %3 are sizes.</extracomment>
+            <translation>%1 får %2 för sig självt och Windows-program, och %3 för dina filer.</translation>
+        </message>
+        <message>
+            <source>%1 gets %2 for itself, and %3 for your files.</source>
+            <extracomment>%1 is Wild OS, %2 and %3 are sizes.</extracomment>
+            <translation>%1 får %2 för sig självt och %3 för dina filer.</translation>
+        </message>
+        <message>
+            <source>%1 gets the whole disk. %2 and every file on it are erased.</source>
+            <extracomment>%1 is Wild OS, %2 the other system (Windows).</extracomment>
+            <translation>%1 får hela disken. %2 och alla filer i det systemet raderas.</translation>
+        </message>
+        <message>
+            <source>%1 gets the whole disk. The other systems and every file on them are erased.</source>
+            <translation>%1 får hela disken. De andra systemen och alla filer i dem raderas.</translation>
+        </message>
+        <message>
+            <source>%1 keeps %2 and uses %3 today.</source>
+            <extracomment>%1 is the other system (Windows), %2 and %3 are sizes.</extracomment>
+            <translation>%1 behåller %2 och använder %3 i dag.</translation>
+        </message>
+        <message>
+            <source>%1 needs %2. Give it more room.</source>
+            <translation>%1 behöver %2. Ge det mer plats.</translation>
+        </message>
+        <message>
+            <source>Choose partitions and what each is for. For experienced users.</source>
+            <translation>Välj partitioner och vad var och en är till för. För erfarna användare.</translation>
+        </message>
+        <message>
+            <source>Everything on the disk is erased, the %1 already on it and your files included.</source>
+            <translation>Allt på disken raderas, även %1 som redan finns där och dina filer.</translation>
+        </message>
+        <message>
+            <source>Everything on the disk is erased.</source>
+            <translation>Allt på disken raderas.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased, including %1 and every file and program on it. Copy anything you want to keep first.</source>
+            <translation>Allt på den här disken raderas, även %1 och alla filer och program där. Kopiera först allt du vill behålla.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased, including %1 and the %2 of files and programs on it. Copy anything you want to keep first.</source>
+            <translation>Allt på den här disken raderas, även %1 och de %2 filer och program som finns där. Kopiera först allt du vill behålla.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased.</source>
+            <translation>Allt på den här disken raderas.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased. Copy anything you want to keep first.</source>
+            <translation>Allt på den här disken raderas. Kopiera först allt du vill behålla.</translation>
+        </message>
+        <message>
+            <source>Half each</source>
+            <extracomment>Both systems get half of the disk. One of three choices side by side, so keep it short.</extracomment>
+            <translation>Hälften var</translation>
+        </message>
+        <message>
+            <source>How much should %1 get?</source>
+            <translation>Hur mycket ska %1 få?</translation>
+        </message>
+        <message>
+            <source>Keep %1 and add %2</source>
+            <extracomment>%1 is the other system (Windows), %2 is Wild OS.</extracomment>
+            <translation>Behåll %1 och lägg till %2</translation>
+        </message>
+        <message>
+            <source>Keep the other systems and add %1</source>
+            <translation>Behåll de andra systemen och lägg till %1</translation>
+        </message>
+        <message>
+            <source>Not available until Windows has 40 GB free. See This PC.</source>
+            <translation>Inte tillgängligt förrän Windows har 40 GB ledigt. Se Den här datorn.</translation>
+        </message>
+        <message>
+            <source>Not available until the Windows settings on This PC are changed.</source>
+            <translation>Inte tillgängligt förrän Windows-inställningarna under Den här datorn har ändrats.</translation>
+        </message>
+        <message>
+            <source>Nothing is erased.</source>
+            <translation>Ingenting raderas.</translation>
+        </message>
+        <message>
+            <source>Recommended, %1</source>
+            <extracomment>%1 is a size. One of three choices side by side, so keep it short.</extracomment>
+            <translation>Rekommenderas, %1</translation>
+        </message>
+        <message>
+            <source>Set up disks yourself</source>
+            <translation>Ställ in diskar själv</translation>
+        </message>
+        <message>
+            <source>Smallest, %1</source>
+            <extracomment>%1 is a size. One of three choices side by side, so keep it short.</extracomment>
+            <translation>Minst, %1</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with %2 on it.</source>
+            <extracomment>%1 is a size, %2 the other system (Windows).</extracomment>
+            <translation>Den här datorn har en disk på %1 med %2 på.</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with no other system on it.</source>
+            <translation>Den här datorn har en disk på %1 utan något annat system.</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with other systems on it.</source>
+            <translation>Den här datorn har en disk på %1 med andra system på.</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with %2 on it.</source>
+            <extracomment>%1 is a size, %2 the other system (Windows).</extracomment>
+            <translation>Det här är en disk på %1 med %2 på.</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with no other system on it.</source>
+            <translation>Det här är en disk på %1 utan något annat system.</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with other systems on it.</source>
+            <translation>Det här är en disk på %1 med andra system på.</translation>
+        </message>
+        <message>
+            <source>Use the whole disk</source>
+            <translation>Använd hela disken</translation>
+        </message>
+        <message>
+            <source>You pick which to use each time the PC starts. Nothing is erased.</source>
+            <translation>Du väljer vilket du vill använda varje gång datorn startar. Ingenting raderas.</translation>
         </message>
     </context>
     <context>
@@ -245,11 +293,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>%1 MB</translation>
         </message>
         <message>
-            <source>%1, %2. Nothing changes until you press Install.</source>
-            <extracomment>%1 is the name of a disk, %2 its size. Install is the button's word, as in the footer.</extracomment>
-            <translation>%1, %2. Inget ändras förrän du trycker på Installera.</translation>
-        </message>
-        <message>
             <source>%1, encrypted</source>
             <extracomment>%1 is a file system such as Btrfs.</extracomment>
             <translation>%1, krypterad</translation>
@@ -264,10 +307,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>&lt;b&gt;Raderas: %1.&lt;/b&gt;</translation>
         </message>
         <message>
-            <source>&lt;b&gt;Will erase: nothing.&lt;/b&gt;</source>
-            <translation>&lt;b&gt;Raderas: ingenting.&lt;/b&gt;</translation>
-        </message>
-        <message>
             <source>Add partition</source>
             <translation>Lägg till partition</translation>
         </message>
@@ -278,10 +317,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Choose what it is for</source>
             <translation>Välj vad den är till för</translation>
-        </message>
-        <message>
-            <source>Choose what this partition is for.</source>
-            <translation>Välj vad den här partitionen är till för.</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -327,17 +362,9 @@ The installer will quit and all changes will be lost.</source>
             <translation>Ny partition</translation>
         </message>
         <message>
-            <source>No partition picked</source>
-            <translation>Ingen partition vald</translation>
-        </message>
-        <message>
             <source>Other partition (%1)</source>
             <extracomment>%1 is a file system such as ext4.</extracomment>
             <translation>Annan partition (%1)</translation>
-        </message>
-        <message>
-            <source>Pick a partition in the list or on the map, or add one in free space.</source>
-            <translation>Välj en partition i listan eller på kartan, eller lägg till en i ledigt utrymme.</translation>
         </message>
         <message>
             <source>Set up disks yourself</source>
@@ -359,11 +386,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Undo all changes</source>
             <translation>Ångra alla ändringar</translation>
-        </message>
-        <message>
-            <source>Use for</source>
-            <extracomment>The heading over a partition's roles: Wild OS system, Your files, Swap and so on.</extracomment>
-            <translation>Använd till</translation>
         </message>
         <message>
             <source>Uses the same password as the system</source>
@@ -397,10 +419,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>Windows och dess filer förblir som de är.</translation>
         </message>
         <message>
-            <source>Windows and its files. To make room beside it, go back and choose Install alongside Windows, or delete it here to erase it.</source>
-            <translation>Windows och dess filer. Om du vill göra plats bredvid går du tillbaka och väljer Installera bredvid Windows. Du kan också ta bort partitionen här för att radera den.</translation>
-        </message>
-        <message>
             <source>Windows data</source>
             <translation>Windows-data</translation>
         </message>
@@ -419,10 +437,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Wipes what is on it and starts afresh</source>
             <translation>Raderar det som finns där och börjar om från början</translation>
-        </message>
-        <message>
-            <source>Your files</source>
-            <translation>Dina filer</translation>
         </message>
         <message>
             <source>Your files (Home)</source>
@@ -454,12 +468,69 @@ The installer will quit and all changes will be lost.</source>
             <source>used when memory is full, encrypted</source>
             <translation>används när minnet är fullt, krypterad</translation>
         </message>
-    </context>
-    <context>
-        <name>DiskMapView</name>
+        <message>
+            <source>%1 used</source>
+            <extracomment>%1 is a size. How full a part of the disk is.</extracomment>
+            <translation>%1 används</translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <extracomment>%1 is the size of a part of the disk, %2 what is on it, such as "NTFS, encrypted" or "148 GB used".</extracomment>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>Choose what each part of the disk is for.</source>
+            <translation>Välj vad varje del av disken är till för.</translation>
+        </message>
+        <message>
+            <source>Choose what the new partition is for.</source>
+            <translation>Välj vad den nya partitionen är till för.</translation>
+        </message>
         <message>
             <source>Free space</source>
             <translation>Ledigt utrymme</translation>
+        </message>
+        <message>
+            <source>Keep as it is</source>
+            <extracomment>On a part of the disk this install leaves alone.</extracomment>
+            <translation>Behåll som den är</translation>
+        </message>
+        <message>
+            <source>New</source>
+            <extracomment>On a partition that this install will make.</extracomment>
+            <translation>Ny</translation>
+        </message>
+        <message>
+            <source>Pick one part of the disk for the Wild OS system.</source>
+            <translation>Välj en del av disken för Wild OS-systemet.</translation>
+        </message>
+        <message>
+            <source>Size in GB</source>
+            <translation>Storlek i GB</translation>
+        </message>
+        <message>
+            <source>Use %1 for</source>
+            <extracomment>The name of a menu, for a screen reader. %1 is a part of the disk such as Free space.</extracomment>
+            <translation>Använd %1 till</translation>
+        </message>
+        <message>
+            <source>Wild OS wants %1 for its system. This works, but it may fill up.</source>
+            <translation>Wild OS vill ha %1 till sitt system. Det här fungerar, men det kan bli fullt.</translation>
+        </message>
+        <message numerus="yes">
+            <source>Will erase nothing, and create %n new partition(s).</source>
+            <translation>
+                <numerusform>Ingenting raderas och %n ny partition skapas.</numerusform>
+                <numerusform>Ingenting raderas och %n nya partitioner skapas.</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Will erase nothing.</source>
+            <translation>Ingenting raderas.</translation>
+        </message>
+        <message>
+            <source>Windows and its files. To make room beside it, go back and choose Keep Windows and add Wild OS, or delete it here to erase it.</source>
+            <translation>Windows och dess filer. Om du vill göra plats bredvid går du tillbaka och väljer Behåll Windows och lägg till Wild OS. Du kan också ta bort partitionen här för att radera den.</translation>
         </message>
     </context>
     <context>
@@ -485,7 +556,7 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>HelpWindow</name>
+        <name>HelpPanel</name>
         <message>
             <source>Help with installing</source>
             <translation>Hjälp med installationen</translation>
@@ -495,20 +566,28 @@ The installer will quit and all changes will be lost.</source>
             <translation>Installationen tar ungefär 10 minuter. Inget på din disk ändras förrän du trycker på Installera i det sista steget, så du kan se dig omkring först.</translation>
         </message>
         <message>
-            <source>Before we start</source>
-            <translation>Innan vi börjar</translation>
-        </message>
-        <message>
-            <source>Checks this computer. Amber cards are Windows settings to change in Windows before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
-            <translation>Kontrollerar den här datorn. Orange kort är Windows-inställningar som behöver ändras i Windows innan Wild OS kan finnas bredvid. Inget av det behövs om du ersätter Windows.</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>Tangentbord</translation>
+            <source>Language and keyboard</source>
+            <translation>Språk och tangentbord</translation>
         </message>
         <message>
             <source>Pick the layout printed on your keys and try it in the box. It matters for the disk password, which you type before anything else loads.</source>
             <translation>Välj den layout som är tryckt på dina tangenter och prova den i rutan. Det är viktigt för disklösenordet, som du skriver innan något annat läses in.</translation>
+        </message>
+        <message>
+            <source>This PC</source>
+            <translation>Den här datorn</translation>
+        </message>
+        <message>
+            <source>Checks this computer. An amber mark is a setting to change in Windows before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
+            <translation>Kontrollerar den här datorn. En orange markering är en inställning som behöver ändras i Windows innan Wild OS kan ligga bredvid. Om du ersätter Windows behövs inget av det.</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Din konfiguration</translation>
+        </message>
+        <message>
+            <source>A few questions about how you will use this PC. Anything you skip can be set up later in Settings.</source>
+            <translation>Några frågor om hur du ska använda datorn. Det du hoppar över kan du ställa in senare i Inställningar.</translation>
         </message>
         <message>
             <source>Where to install</source>
@@ -519,48 +598,96 @@ The installer will quit and all changes will be lost.</source>
             <translation>Behåll Windows och dela på disken, ersätt Windows eller ställ in partitioner själv.</translation>
         </message>
         <message>
-            <source>Encryption</source>
-            <translation>Kryptering</translation>
+            <source>Disk password</source>
+            <translation>Disklösenord</translation>
         </message>
         <message>
-            <source>Your disk password locks everything when the computer is off. The recovery key is a spare way in, in case you forget the password.</source>
-            <translation>Disklösenordet låser allt när datorn är avstängd. Återställningsnyckeln är en extra väg in, om du skulle glömma lösenordet.</translation>
+            <source>Locks everything when the computer is off. The recovery key is a spare way in, in case you forget it.</source>
+            <translation>Låser allt när datorn är avstängd. Återställningsnyckeln är en extra väg in om du glömmer lösenordet.</translation>
         </message>
         <message>
             <source>Afterwards</source>
             <translation>Efteråt</translation>
         </message>
         <message>
-            <source>When the computer restarts, Wild OS asks for your name and account, Wi-Fi and where you are, and can bring your files across from Windows.</source>
-            <translation>När datorn startar om frågar Wild OS efter ditt namn och konto, Wi-Fi och var du befinner dig, och kan föra över dina filer från Windows.</translation>
+            <source>When the computer restarts, Wild OS asks for your region, Wi-Fi and account, and can bring your files across from Windows.</source>
+            <translation>När datorn startar om frågar Wild OS efter region, Wi-Fi och konto, och kan ta med dina filer från Windows.</translation>
         </message>
         <message>
             <source>Which one is right for me?</source>
             <translation>Vilket alternativ passar mig?</translation>
         </message>
         <message>
-            <source>Install alongside Windows</source>
-            <translation>Installera bredvid Windows</translation>
+            <source>Keep Windows and add Wild OS</source>
+            <translation>Behåll Windows och lägg till Wild OS</translation>
         </message>
         <message>
             <source>Best if you still need Windows now and then. Both stay on the disk, and each time you switch on you pick which one starts. Windows keeps its files, and the space you give Wild OS comes from Windows' free space.</source>
             <translation>Bäst om du fortfarande behöver Windows ibland. Båda finns kvar på disken, och varje gång du slår på datorn väljer du vilket som ska starta. Windows behåller sina filer, och utrymmet du ger Wild OS tas från det lediga utrymmet i Windows.</translation>
         </message>
         <message>
-            <source>Replace Windows</source>
-            <translation>Ersätt Windows</translation>
+            <source>Replace Windows with Wild OS</source>
+            <translation>Ersätt Windows med Wild OS</translation>
         </message>
         <message>
             <source>Best if you are done with Windows. Everything on the disk is erased, so copy your files to a USB drive or online storage first. Wild OS gets the whole disk.</source>
             <translation>Bäst om du är klar med Windows. Allt på disken raderas, så kopiera först dina filer till ett USB-minne eller lagring online. Wild OS får hela disken.</translation>
         </message>
         <message>
-            <source>Something else</source>
-            <translation>Något annat</translation>
+            <source>Set up disks yourself</source>
+            <translation>Ställ in diskar själv</translation>
         </message>
         <message>
             <source>For people who know partitions: decide what each part of the disk is for, its size and whether it is encrypted.</source>
             <translation>För den som kan partitioner: bestäm vad varje del av disken är till för, hur stor den är och om den är krypterad.</translation>
+        </message>
+        <message>
+            <source>Turning on virtualisation</source>
+            <translation>Slå på virtualisering</translation>
+        </message>
+        <message>
+            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
+            <translation>Windows-program körs i en kopia av Windows som behöver processorns virtualisering. Det är en inställning i datorns inbyggda programvara, alltså menyn som den visar innan något startar. Inget annat ändras när du slår på den.</translation>
+        </message>
+        <message>
+            <source>What it is called</source>
+            <translation>Vad den heter</translation>
+        </message>
+        <message>
+            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
+            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V eller SVM Mode. Den finns oftast under Advanced, CPU Configuration eller Security.</translation>
+        </message>
+        <message>
+            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
+            <translation>Starta om datorn. När den startar trycker du på tangenten som visas för Setup eller BIOS, ofta F2, Delete, F10 eller Esc.</translation>
+        </message>
+        <message>
+            <source>Find the virtualisation setting and set it to Enabled.</source>
+            <translation>Leta upp inställningen för virtualisering och ställ in den på Enabled.</translation>
+        </message>
+        <message>
+            <source>Save and exit, usually with F10, and start this installer again.</source>
+            <translation>Spara och avsluta, oftast med F10, och starta det här installationsprogrammet igen.</translation>
+        </message>
+        <message>
+            <source>Starting the installer in UEFI mode</source>
+            <translation>Starta installationsprogrammet i UEFI-läge</translation>
+        </message>
+        <message>
+            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
+            <translation>Det här installationsprogrammet startades på det gamla sättet, i äldre BIOS-läge (legacy). Det går bra att installera Wild OS så, men spel med anti-fusk kräver en dator som startas på det moderna sättet, UEFI, med Secure Boot.</translation>
+        </message>
+        <message>
+            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
+            <translation>Starta om datorn med USB-minnet isatt. När den startar trycker du på tangenten för bootmenyn, ofta F12, F11, F8 eller Esc.</translation>
+        </message>
+        <message>
+            <source>Pick the USB stick's entry that starts with UEFI.</source>
+            <translation>Välj posten för USB-minnet som börjar med UEFI.</translation>
+        </message>
+        <message>
+            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
+            <translation>Om det inte finns någon UEFI-post öppnar du inställningarna för inbyggd programvara (ofta F2 eller Delete), stänger av CSM eller Legacy Support, sparar och försöker igen.</translation>
         </message>
         <message>
             <source>Pausing BitLocker in Windows</source>
@@ -687,64 +814,12 @@ The installer will quit and all changes will be lost.</source>
             <translation>Startar lite snabbare, men alla som har din dator kan läsa dina filer.</translation>
         </message>
         <message>
-            <source>Got it</source>
-            <translation>Jag förstår</translation>
+            <source>The installer's log</source>
+            <translation>Installationsloggen</translation>
         </message>
         <message>
-            <source>Your setup</source>
-            <translation>Din konfiguration</translation>
-        </message>
-        <message>
-            <source>A few questions about how you will use this PC. Each yes adds a screen with the details. Anything you skip can be set up later in Settings.</source>
-            <translation>Några frågor om hur du ska använda den här datorn. Varje ja lägger till en sida med detaljerna. Allt du hoppar över kan konfigureras senare i Inställningar.</translation>
-        </message>
-        <message>
-            <source>Turning on virtualisation</source>
-            <translation>Slå på virtualisering</translation>
-        </message>
-        <message>
-            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
-            <translation>Windows-program körs i en kopia av Windows som behöver processorns virtualisering. Det är en inställning i datorns inbyggda programvara, alltså menyn som den visar innan något startar. Inget annat ändras när du slår på den.</translation>
-        </message>
-        <message>
-            <source>What it is called</source>
-            <translation>Vad den heter</translation>
-        </message>
-        <message>
-            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
-            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V eller SVM Mode. Den finns oftast under Advanced, CPU Configuration eller Security.</translation>
-        </message>
-        <message>
-            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
-            <translation>Starta om datorn. När den startar trycker du på tangenten som visas för Setup eller BIOS, ofta F2, Delete, F10 eller Esc.</translation>
-        </message>
-        <message>
-            <source>Find the virtualisation setting and set it to Enabled.</source>
-            <translation>Leta upp inställningen för virtualisering och ställ in den på Enabled.</translation>
-        </message>
-        <message>
-            <source>Save and exit, usually with F10, and start this installer again.</source>
-            <translation>Spara och avsluta, oftast med F10, och starta det här installationsprogrammet igen.</translation>
-        </message>
-        <message>
-            <source>Starting the installer in UEFI mode</source>
-            <translation>Starta installationsprogrammet i UEFI-läge</translation>
-        </message>
-        <message>
-            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
-            <translation>Det här installationsprogrammet startades på det gamla sättet, i äldre BIOS-läge (legacy). Det går bra att installera Wild OS så, men spel med anti-fusk kräver en dator som startas på det moderna sättet, UEFI, med Secure Boot.</translation>
-        </message>
-        <message>
-            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
-            <translation>Starta om datorn med USB-minnet isatt. När den startar trycker du på tangenten för bootmenyn, ofta F12, F11, F8 eller Esc.</translation>
-        </message>
-        <message>
-            <source>Pick the USB stick's entry that starts with UEFI.</source>
-            <translation>Välj posten för USB-minnet som börjar med UEFI.</translation>
-        </message>
-        <message>
-            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
-            <translation>Om det inte finns någon UEFI-post öppnar du inställningarna för inbyggd programvara (ofta F2 eller Delete), stänger av CSM eller Legacy Support, sparar och försöker igen.</translation>
+            <source>Close</source>
+            <translation>Stäng</translation>
         </message>
     </context>
     <context>
@@ -792,25 +867,6 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>LanguageWindow</name>
-        <message>
-            <source>Choose your language</source>
-            <translation>Välj ditt språk</translation>
-        </message>
-        <message>
-            <source>Search languages</source>
-            <translation>Sök språk</translation>
-        </message>
-        <message>
-            <source>No language matches "%1"</source>
-            <translation>Inget språk matchar ”%1”</translation>
-        </message>
-        <message>
-            <source>Done</source>
-            <translation>Klar</translation>
-        </message>
-    </context>
-    <context>
         <name>LicenceWindow</name>
         <message>
             <source>GNU General Public License</source>
@@ -846,24 +902,16 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>PartitionRowsView</name>
-        <message>
-            <source>Keep as is</source>
-            <extracomment>On a partition this install leaves alone.</extracomment>
-            <translation>Behåll som den är</translation>
-        </message>
-        <message>
-            <source>New</source>
-            <extracomment>On a partition that this install will make.</extracomment>
-            <translation>Ny</translation>
-        </message>
-    </context>
-    <context>
         <name>PartitionSplitterWidget</name>
         <message>
             <source>%1 GB</source>
             <extracomment>A size. GB as people write it: Go in French, for instance.</extracomment>
             <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>Space kept for %1</source>
+            <extracomment>The name of a slider, for a screen reader. %1 is the other system (Windows).</extracomment>
+            <translation>Utrymme som behålls för %1</translation>
         </message>
     </context>
     <context>
@@ -969,15 +1017,10 @@ Det kom ingen utdata från kommandot.</translation>
         </message>
     </context>
     <context>
-        <name>WSwitch</name>
+        <name>WCheck</name>
         <message>
-            <source>On</source>
-            <extracomment>The state of a switch.</extracomment>
-            <translation>På</translation>
-        </message>
-        <message>
-            <source>Off</source>
-            <translation>Av</translation>
+            <source>Show me how</source>
+            <translation>Visa mig hur</translation>
         </message>
     </context>
     <context>
@@ -987,40 +1030,8 @@ Det kom ingen utdata från kommandot.</translation>
             <translation>Inget på den här datorn har ändrats än.</translation>
         </message>
         <message>
-            <source>You can still replace Windows completely without changing anything.</source>
-            <translation>Du kan fortfarande ersätta Windows helt utan att ändra något.</translation>
-        </message>
-        <message>
-            <source>You can add more layouts later in Settings.</source>
-            <translation>Du kan lägga till fler layouter senare i Inställningar.</translation>
-        </message>
-        <message>
-            <source>Every partition must have a role before you can continue.</source>
-            <translation>Alla partitioner måste ha en roll innan du kan fortsätta.</translation>
-        </message>
-        <message>
-            <source>Nothing changes on your disk until you press Install on the last step.</source>
-            <translation>Inget ändras på din disk förrän du trycker på Installera i det sista steget.</translation>
-        </message>
-        <message>
-            <source>You will create your account after the restart.</source>
-            <translation>Du skapar ditt konto efter omstarten.</translation>
-        </message>
-        <message>
             <source>Nothing has changed yet.</source>
             <translation>Inget har ändrats än.</translation>
-        </message>
-        <message>
-            <source>Windows stays exactly as it was. You will choose which to start each time you switch on.</source>
-            <translation>Windows förblir precis som det var. Du väljer vilket system som ska starta varje gång du slår på datorn.</translation>
-        </message>
-        <message>
-            <source>Your other system stays exactly as it was. You will choose which to start each time you switch on.</source>
-            <translation>Ditt andra system förblir precis som det var. Du väljer vilket system som ska starta varje gång du slår på datorn.</translation>
-        </message>
-        <message>
-            <source>Keep this computer switched on until the install finishes.</source>
-            <translation>Låt datorn vara på tills installationen är klar.</translation>
         </message>
         <message>
             <source>Checking</source>
@@ -1030,10 +1041,6 @@ Det kom ingen utdata från kommandot.</translation>
         <message>
             <source>Check again</source>
             <translation>Kontrollera igen</translation>
-        </message>
-        <message>
-            <source>Quit</source>
-            <translation>Avsluta</translation>
         </message>
         <message>
             <source>Back</source>
@@ -1056,51 +1063,51 @@ Det kom ingen utdata från kommandot.</translation>
             <translation>Stäng installationsprogrammet</translation>
         </message>
         <message>
-            <source>Accept Microsoft's licence terms to set Windows up straight after install.</source>
-            <translation>Godkänn Microsofts licensvillkor för att konfigurera Windows direkt efter installationen.</translation>
+            <source>You can still replace Windows without changing these.</source>
+            <translation>Du kan fortfarande ersätta Windows utan att ändra de här.</translation>
         </message>
         <message>
-            <source>Later, this is under Settings, Windows apps.</source>
-            <translation>Senare hittar du det här i Inställningar under Windows-appar.</translation>
+            <source>Accept Microsoft's terms to set Windows up straight after install.</source>
+            <translation>Godkänn Microsofts villkor för att konfigurera Windows direkt efter installationen.</translation>
         </message>
         <message>
-            <source>Later, this is under Settings, Gaming.</source>
-            <translation>Senare hittar du det här i Inställningar under Spel.</translation>
+            <source>Later, this is in Settings under Windows apps.</source>
+            <translation>Senare finns det här i Inställningar under Windows-appar.</translation>
         </message>
         <message>
-            <source>Later, these are in the Store, under Wild OS.</source>
-            <translation>Senare hittar du de här i Store under Wild OS.</translation>
+            <source>Later, this is in Settings under Gaming.</source>
+            <translation>Senare finns det här i Inställningar under Spel.</translation>
         </message>
         <message>
-            <source>Anything you skip can be set up later in Settings.</source>
-            <translation>Allt du hoppar över kan konfigureras senare i Inställningar.</translation>
+            <source>Later, these are in the Store.</source>
+            <translation>Senare finns de här i Store.</translation>
         </message>
         <message>
-            <source>Choose how Wild OS should run to continue.</source>
-            <translation>Välj hur Wild OS ska köras för att fortsätta.</translation>
+            <source>Nothing changes on your disk until the last step.</source>
+            <translation>Ingenting ändras på disken förrän i sista steget.</translation>
+        </message>
+        <message>
+            <source>You create your account after the restart.</source>
+            <translation>Du skapar ditt konto efter omstarten.</translation>
+        </message>
+        <message>
+            <source>You can leave it running and come back.</source>
+            <translation>Du kan låta det köra och komma tillbaka.</translation>
+        </message>
+        <message>
+            <source>Save the key or write it down to carry on.</source>
+            <translation>Spara nyckeln eller skriv ned den för att fortsätta.</translation>
+        </message>
+        <message>
+            <source>Start over</source>
+            <translation>Börja om</translation>
         </message>
     </context>
     <context>
         <name>calamares-sidebar</name>
         <message>
-            <source>Licence</source>
-            <translation>Licens</translation>
-        </message>
-        <message>
-            <source>Before we start</source>
-            <translation>Innan vi börjar</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>Tangentbord</translation>
-        </message>
-        <message>
             <source>Where to install</source>
             <translation>Var du installerar</translation>
-        </message>
-        <message>
-            <source>Encryption</source>
-            <translation>Kryptering</translation>
         </message>
         <message>
             <source>Install</source>
@@ -1142,183 +1149,143 @@ Det kom ingen utdata från kommandot.</translation>
             <source>Apps</source>
             <translation>Appar</translation>
         </message>
+        <message>
+            <source>Questions</source>
+            <translation>Frågor</translation>
+        </message>
+        <message>
+            <source>Language and keyboard</source>
+            <translation>Språk och tangentbord</translation>
+        </message>
+        <message>
+            <source>Terms</source>
+            <translation>Villkor</translation>
+        </message>
+        <message>
+            <source>This PC</source>
+            <translation>Den här datorn</translation>
+        </message>
+        <message>
+            <source>Disk password</source>
+            <translation>Disklösenord</translation>
+        </message>
     </context>
     <context>
         <name>check-computer</name>
         <message>
             <source>Windows is using BitLocker</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Windows använder BitLocker</translation>
         </message>
         <message>
-            <source>BitLocker is Windows' own drive encryption. To make room for Wild OS we need to resize the Windows drive, which BitLocker blocks. Pause it in Windows for one restart; Windows switches it back on afterwards.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>BitLocker är Windows egen enhetskryptering. För att göra plats för Wild OS behöver vi ändra storlek på Windows-enheten, vilket BitLocker blockerar. Pausa det i Windows under en omstart. Windows slår på det igen efteråt.</translation>
-        </message>
-        <message>
-            <source>Restart into Windows and open Settings</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Starta om till Windows och öppna Inställningar</translation>
-        </message>
-        <message>
-            <source>Go to Privacy and security, then Device encryption (or search "Manage BitLocker")</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Gå till Sekretess och säkerhet och sedan Enhetskryptering (eller sök efter ”Hantera BitLocker”)</translation>
-        </message>
-        <message>
-            <source>Choose Suspend protection, then restart back into this installer</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Välj Pausa skyddet och starta sedan om till det här installationsprogrammet</translation>
-        </message>
-        <message>
             <source>Windows Fast Startup is on</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Snabbstart är på i Windows</translation>
         </message>
         <message>
-            <source>This Windows setting keeps Windows half-asleep, which can damage files you open from both systems. Turning it off makes Windows start a few seconds slower.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Den här Windows-inställningen håller Windows halvsovande, vilket kan skada filer som du öppnar från båda systemen. Om du stänger av den startar Windows några sekunder långsammare.</translation>
-        </message>
-        <message>
-            <source>In Windows, open Control Panel, then Power Options</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Öppna Kontrollpanelen i Windows och sedan Energialternativ</translation>
-        </message>
-        <message>
-            <source>Choose "Choose what the power buttons do"</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Välj ”Välj vad strömknapparna gör”</translation>
-        </message>
-        <message>
-            <source>Untick "Turn on fast startup" and save</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Avmarkera ”Aktivera snabbstart” och spara</translation>
-        </message>
-        <message>
             <source>Secure Boot is on</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Säker start är på</translation>
         </message>
         <message>
-            <source>Wild OS works with Secure Boot, so you can leave it on.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Wild OS fungerar med Säker start, så du kan låta det vara på.</translation>
-        </message>
-        <message>
             <source>Running on battery</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Körs på batteri</translation>
         </message>
         <message>
             <source>Plug the computer in before you install. If the battery runs out halfway, Wild OS will not start.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>Anslut datorn till elnätet innan du installerar. Om batteriet tar slut halvvägs startar inte Wild OS.</translation>
         </message>
         <message>
             <source>Plugged in</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Ansluten</translation>
         </message>
         <message>
-            <source>Keep it plugged in until setup finishes.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Låt datorn vara ansluten tills installationen är klar.</translation>
-        </message>
-        <message>
             <source>Windows did not shut down fully</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Windows stängdes inte av helt</translation>
         </message>
         <message>
-            <source>The Windows drive was left in the middle of something, so it is not safe to resize it yet. Shutting Windows down properly sorts this out.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Windows-enheten lämnades mitt i något, så det är inte säkert att ändra dess storlek än. Det löser sig om du stänger av Windows ordentligt.</translation>
-        </message>
-        <message>
-            <source>Start Windows and sign in</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Starta Windows och logga in</translation>
-        </message>
-        <message>
-            <source>Hold Shift while you choose Shut down</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Håll ned Skift medan du väljer Stäng av</translation>
-        </message>
-        <message>
-            <source>Start this installer again</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Starta det här installationsprogrammet igen</translation>
-        </message>
-        <message>
             <source>Enough space</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Tillräckligt med utrymme</translation>
         </message>
         <message>
             <source>%1 GB free on Windows (C:). Wild OS needs 40 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>%1 GB ledigt på Windows (C:). Wild OS behöver 40 GB.</translation>
         </message>
         <message>
             <source>Secure Boot is off</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Säker start är av</translation>
         </message>
         <message>
             <source>Wild OS works either way. You don't need to change it.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>Wild OS fungerar oavsett. Du behöver inte ändra det.</translation>
         </message>
         <message>
-            <source>This computer starts in legacy BIOS mode</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
-            <translation>Den här datorn startar i äldre BIOS-läge</translation>
-        </message>
-        <message>
             <source>Wild OS installs this way too. There is nothing to change.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>Wild OS kan installeras så också. Du behöver inte ändra något.</translation>
         </message>
         <message>
             <source>Windows (C:) is nearly full</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Windows (C:) är nästan fullt</translation>
         </message>
         <message>
             <source>Windows has %1 GB free. Wild OS needs 40 GB of it to sit alongside Windows.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>Windows har %1 GB ledigt. Wild OS behöver 40 GB av det för att kunna finnas bredvid Windows.</translation>
         </message>
         <message>
-            <source>In Windows, open Settings, then System, then Storage</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Öppna Inställningar i Windows, sedan System och sedan Lagring</translation>
-        </message>
-        <message>
-            <source>Use Cleanup recommendations, or move big files to another drive</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Använd Rensningsrekommendationer eller flytta stora filer till en annan enhet</translation>
-        </message>
-        <message>
-            <source>Restart into this installer when there is 45 GB free</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Starta om till det här installationsprogrammet när 45 GB är ledigt</translation>
-        </message>
-        <message>
             <source>Your %1 GB disk has room. Wild OS needs 40 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>Din disk på %1 GB har plats. Wild OS behöver 40 GB.</translation>
         </message>
         <message>
             <source>Not enough space</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Inte tillräckligt med utrymme</translation>
         </message>
         <message>
             <source>Wild OS needs a disk of at least 40 GB. The biggest one here has %1 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>Wild OS behöver en disk på minst 40 GB. Den största här har %1 GB.</translation>
+        </message>
+        <message>
+            <source>Windows' own drive encryption. Suspend it in Windows so its drive can be made smaller.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Windows egen enhetskryptering. Pausa den i Windows så att enheten kan göras mindre.</translation>
+        </message>
+        <message>
+            <source>It keeps Windows half asleep, which can damage files opened from another system.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Den håller Windows halvt i viloläge, vilket kan skada filer som öppnas från ett annat system.</translation>
+        </message>
+        <message>
+            <source>Wild OS works with it, so leave it on.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Wild OS fungerar med det, så låt det vara på.</translation>
+        </message>
+        <message>
+            <source>Keep it plugged in until the install finishes.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Låt den vara ansluten tills installationen är klar.</translation>
+        </message>
+        <message>
+            <source>Its drive is still marked as in use, so it can't be made smaller yet. Shut Windows down properly first.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Enheten är fortfarande markerad som använd, så den kan inte göras mindre än. Stäng av Windows ordentligt först.</translation>
+        </message>
+        <message>
+            <source>This PC starts in legacy BIOS mode</source>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
+            <translation>Den här datorn startar i äldre BIOS-läge</translation>
         </message>
     </context>
     <context>
@@ -1328,16 +1295,8 @@ Det kom ingen utdata från kommandot.</translation>
             <translation>Skydda dina filer</translation>
         </message>
         <message>
-            <source>Wild OS encrypts the whole of its disk space. You will type this password each time the computer starts, before anything else loads.</source>
-            <translation>Wild OS krypterar hela sitt diskutrymme. Du skriver det här lösenordet varje gång datorn startar, innan något annat läses in.</translation>
-        </message>
-        <message>
             <source>Disk password</source>
             <translation>Disklösenord</translation>
-        </message>
-        <message>
-            <source>Use at least 8 characters</source>
-            <translation>Använd minst 8 tecken</translation>
         </message>
         <message>
             <source>Too short</source>
@@ -1381,24 +1340,40 @@ Det kom ingen utdata från kommandot.</translation>
             <translation>Skapa en återställningsnyckel</translation>
         </message>
         <message>
-            <source>A one-off code to save or write down, in case you ever forget the password. Recommended.</source>
-            <translation>En engångskod att spara eller skriva ner, om du någon gång skulle glömma lösenordet. Rekommenderas.</translation>
+            <source>Wild OS locks its part of the disk with a password you type each time the PC starts.</source>
+            <translation>Wild OS låser sin del av disken med ett lösenord som du skriver varje gång datorn startar.</translation>
         </message>
         <message>
-            <source>Don't encrypt</source>
-            <translation>Kryptera inte</translation>
+            <source>Encrypt this disk</source>
+            <translation>Kryptera den här disken</translation>
         </message>
         <message>
-            <source>Faster to start, but anyone who gets hold of this computer or its disk can read your files. Not recommended.</source>
-            <translation>Startar snabbare, men alla som får tag på den här datorn eller dess disk kan läsa dina filer. Rekommenderas inte.</translation>
+            <source>Recommended. Without the password, nobody can read what is on it.</source>
+            <translation>Rekommenderas. Utan lösenordet kan ingen läsa det som finns på den.</translation>
         </message>
         <message>
-            <source>Your files will not be encrypted. Anyone who has this computer, or takes its disk out, can read them.</source>
-            <translation>Dina filer krypteras inte. Alla som har den här datorn, eller tar ut dess disk, kan läsa dem.</translation>
+            <source>Anyone who has this PC, or takes its disk out, can read your files.</source>
+            <translation>Alla som har den här datorn, eller tar ut disken, kan läsa dina filer.</translation>
         </message>
         <message>
-            <source>If you lose both the password and the recovery key, nobody can get your files back, not even us. That's what keeps them safe.</source>
-            <translation>Om du förlorar både lösenordet och återställningsnyckeln kan ingen få tillbaka dina filer, inte ens vi. Det är det som håller dem säkra.</translation>
+            <source>Use at least 8 characters.</source>
+            <translation>Använd minst 8 tecken.</translation>
+        </message>
+        <message>
+            <source>A spare way in if you forget the password. You save it or write it down at the end.</source>
+            <translation>En extra väg in om du glömmer lösenordet. Du sparar den eller skriver ned den i slutet.</translation>
+        </message>
+        <message>
+            <source>If you lose both the password and the recovery key, nobody can get your files back, not even us.</source>
+            <translation>Om du förlorar både lösenordet och återställningsnyckeln kan ingen få tillbaka dina filer, inte ens vi.</translation>
+        </message>
+        <message>
+            <source>If you lose the password, nobody can get your files back, not even us.</source>
+            <translation>Om du förlorar lösenordet kan ingen få tillbaka dina filer, inte ens vi.</translation>
+        </message>
+        <message>
+            <source>You can't turn encryption on later without installing again.</source>
+            <translation>Du kan inte aktivera kryptering senare utan att installera om.</translation>
         </message>
     </context>
     <context>
@@ -1408,24 +1383,8 @@ Det kom ingen utdata från kommandot.</translation>
             <translation>Wild OS är installerat</translation>
         </message>
         <message>
-            <source>Restart now. Next you'll create your account and join Wi-Fi.</source>
-            <translation>Starta om nu. Sedan skapar du ditt konto och ansluter till Wi-Fi.</translation>
-        </message>
-        <message>
-            <source>Remove the USB stick, then restart. Next you'll create your account, join Wi-Fi and bring your files across.</source>
-            <translation>Ta bort USB-minnet och starta om. Sedan skapar du ditt konto, ansluter till Wi-Fi och för över dina filer.</translation>
-        </message>
-        <message>
-            <source>Remove the USB stick, then restart. Next you'll create your account and join Wi-Fi.</source>
-            <translation>Ta bort USB-minnet och starta om. Sedan skapar du ditt konto och ansluter till Wi-Fi.</translation>
-        </message>
-        <message>
             <source>Your recovery key</source>
             <translation>Din återställningsnyckel</translation>
-        </message>
-        <message>
-            <source>It unlocks the disk if you forget your disk password. This is the only time it is shown, and it is not kept on this computer.</source>
-            <translation>Den låser upp disken om du glömmer ditt disklösenord. Det här är enda gången den visas, och den sparas inte på den här datorn.</translation>
         </message>
         <message>
             <source>Save to a USB stick</source>
@@ -1436,42 +1395,8 @@ Det kom ingen utdata från kommandot.</translation>
             <translation>Jag har skrivit ner den</translation>
         </message>
         <message>
-            <source>Plug in a USB stick, then press Look again.</source>
-            <translation>Anslut ett USB-minne och tryck sedan på Sök igen.</translation>
-        </message>
-        <message>
-            <source>Save it on:</source>
-            <extracomment>Followed by a button for each USB drive.</extracomment>
-            <translation>Spara på:</translation>
-        </message>
-        <message>
-            <source>%1 (%2)</source>
-            <extracomment>The name of a USB drive and its size.</extracomment>
-            <translation>%1 (%2)</translation>
-        </message>
-        <message>
             <source>Look again</source>
             <translation>Sök igen</translation>
-        </message>
-        <message>
-            <source>Cancel</source>
-            <translation>Avbryt</translation>
-        </message>
-        <message>
-            <source>When the computer starts you'll see a menu to choose Wild OS or Windows.</source>
-            <translation>När datorn startar visas en meny där du väljer Wild OS eller Windows.</translation>
-        </message>
-        <message>
-            <source>When the computer starts you'll see a menu to choose Wild OS or your other system.</source>
-            <translation>När datorn startar visas en meny där du väljer Wild OS eller ditt andra system.</translation>
-        </message>
-        <message>
-            <source>You wrote down your recovery key. Keep it somewhere other than this computer.</source>
-            <translation>Du skrev ner din återställningsnyckel. Förvara den någon annanstans än vid den här datorn.</translation>
-        </message>
-        <message>
-            <source>Your recovery key was saved. Keep it somewhere other than this computer.</source>
-            <translation>Din återställningsnyckel har sparats. Förvara den någon annanstans än vid den här datorn.</translation>
         </message>
         <message>
             <source>The recovery key could not be added, so only your disk password unlocks the disk.</source>
@@ -1482,12 +1407,109 @@ Det kom ingen utdata från kommandot.</translation>
             <translation>Installationen slutfördes inte</translation>
         </message>
         <message>
-            <source>Something went wrong partway through. The details below show where it stopped.</source>
-            <translation>Något gick fel på vägen. Informationen nedan visar var det stannade.</translation>
+            <source>One thing before you restart. Keep this key somewhere other than this PC.</source>
+            <translation>En sak innan du startar om. Förvara nyckeln någon annanstans än på den här datorn.</translation>
         </message>
         <message>
-            <source>A full log is saved as installation.log in the live session's Home folder.</source>
-            <translation>En fullständig logg har sparats som installation.log i livesessionens personliga mapp.</translation>
+            <source>Restart now. Next you create your account and join Wi-Fi.</source>
+            <translation>Starta om nu. Sedan skapar du ditt konto och ansluter till Wi-Fi.</translation>
+        </message>
+        <message>
+            <source>Take the USB stick out, then restart. Next you create your account, join Wi-Fi and bring your files across.</source>
+            <translation>Ta ut USB-minnet och starta sedan om. Därefter skapar du ditt konto, ansluter till Wi-Fi och tar med dina filer.</translation>
+        </message>
+        <message>
+            <source>Take the USB stick out, then restart. Next you create your account and join Wi-Fi.</source>
+            <translation>Ta ut USB-minnet och starta sedan om. Därefter skapar du ditt konto och ansluter till Wi-Fi.</translation>
+        </message>
+        <message>
+            <source>It unlocks the disk if you forget your password. This is the only time it is shown.</source>
+            <translation>Den låser upp disken om du glömmer lösenordet. Det här är enda gången den visas.</translation>
+        </message>
+        <message>
+            <source>%1, plugged in</source>
+            <extracomment>Beside the name of a USB stick. %1 is its size.</extracomment>
+            <translation>%1, ansluten</translation>
+        </message>
+        <message>
+            <source>Save here</source>
+            <translation>Spara här</translation>
+        </message>
+        <message>
+            <source>No USB stick found</source>
+            <translation>Inget USB-minne hittades</translation>
+        </message>
+        <message>
+            <source>Plug one in, other than the one Wild OS is on, then press Look again.</source>
+            <translation>Anslut ett annat USB-minne än det som Wild OS finns på och tryck sedan på Sök igen.</translation>
+        </message>
+        <message>
+            <source>You wrote down your recovery key.</source>
+            <translation>Du har skrivit ned din återställningsnyckel.</translation>
+        </message>
+        <message>
+            <source>Your recovery key was saved to the USB stick.</source>
+            <translation>Din återställningsnyckel har sparats på USB-minnet.</translation>
+        </message>
+        <message>
+            <source>When the PC starts, a menu lets you choose Wild OS or Windows.</source>
+            <translation>När datorn startar kan du välja Wild OS eller Windows i en meny.</translation>
+        </message>
+        <message>
+            <source>When the PC starts, a menu lets you choose Wild OS or your other system.</source>
+            <translation>När datorn startar kan du välja Wild OS eller ditt andra system i en meny.</translation>
+        </message>
+        <message>
+            <source>It stopped while preparing the disk. Nothing was added to the start-up menu.</source>
+            <translation>Installationen stoppades när disken förbereddes. Ingenting lades till i uppstartsmenyn.</translation>
+        </message>
+        <message>
+            <source>It stopped while locking the disk with your password. Nothing was added to the start-up menu.</source>
+            <translation>Installationen stoppades när disken låstes med ditt lösenord. Ingenting lades till i uppstartsmenyn.</translation>
+        </message>
+        <message>
+            <source>It stopped while copying system files. Nothing was added to the start-up menu.</source>
+            <translation>Installationen stoppades när systemfilerna kopierades. Ingenting lades till i uppstartsmenyn.</translation>
+        </message>
+        <message>
+            <source>It stopped while applying your choices. Nothing was added to the start-up menu.</source>
+            <translation>Installationen stoppades när dina val tillämpades. Ingenting lades till i uppstartsmenyn.</translation>
+        </message>
+        <message>
+            <source>It stopped while setting up the start-up menu.</source>
+            <translation>Installationen stoppades när uppstartsmenyn ställdes in.</translation>
+        </message>
+        <message>
+            <source>What went wrong</source>
+            <translation>Vad som gick fel</translation>
+        </message>
+        <message>
+            <source>What to try</source>
+            <translation>Vad du kan prova</translation>
+        </message>
+        <message>
+            <source>Use a different USB port, or make the stick again on another computer, then start over.</source>
+            <translation>Använd en annan USB-port, eller skapa USB-minnet på nytt på en annan dator, och börja sedan om.</translation>
+        </message>
+        <message>
+            <source>Start over. If it stops in the same place, ask for help at wildos.io and send the log.</source>
+            <translation>Börja om. Om det stoppar på samma ställe kan du be om hjälp på wildos.io och skicka med loggen.</translation>
+        </message>
+        <message>
+            <source>Full details</source>
+            <translation>Alla detaljer</translation>
+        </message>
+        <message>
+            <source>Saved as installation.log in the Home folder of this session.</source>
+            <translation>Sparad som installation.log i den personliga mappen för den här sessionen.</translation>
+        </message>
+        <message>
+            <source>The log says what the installer did, step by step.</source>
+            <translation>Loggen visar steg för steg vad installationsprogrammet gjorde.</translation>
+        </message>
+        <message>
+            <source>Open the log</source>
+            <translation>Öppna loggen</translation>
         </message>
     </context>
     <context>
@@ -1549,41 +1571,49 @@ Det kom ingen utdata från kommandot.</translation>
     <context>
         <name>keyboardq</name>
         <message>
-            <source>Choose your keyboard</source>
-            <translation>Välj ditt tangentbord</translation>
-        </message>
-        <message>
-            <source>We picked this from your language. Try typing below to check it matches the keys on your keyboard.</source>
-            <translation>Vi valde det här utifrån ditt språk. Prova att skriva nedan för att kontrollera att det stämmer med tangenterna på ditt tangentbord.</translation>
-        </message>
-        <message>
-            <source>Detected from your language</source>
-            <translation>Valt utifrån ditt språk</translation>
-        </message>
-        <message>
-            <source>For Apple keyboards</source>
-            <translation>För tangentbord från Apple</translation>
-        </message>
-        <message>
             <source>Search layouts</source>
             <translation>Sök layouter</translation>
-        </message>
-        <message>
-            <source>Search keyboard layouts</source>
-            <translation>Sök tangentbordslayouter</translation>
         </message>
         <message>
             <source>No layout matches "%1"</source>
             <translation>Ingen layout matchar ”%1”</translation>
         </message>
         <message>
-            <source>Try it</source>
-            <translation>Prova</translation>
+            <source>Choose your language and keyboard</source>
+            <translation>Välj språk och tangentbord</translation>
         </message>
         <message>
-            <source>Type here, for example %1</source>
+            <source>Wild OS uses these from now on, and after it is installed.</source>
+            <translation>Wild OS använder dem från och med nu, även efter installationen.</translation>
+        </message>
+        <message>
+            <source>Language</source>
+            <translation>Språk</translation>
+        </message>
+        <message>
+            <source>Search languages</source>
+            <translation>Sök språk</translation>
+        </message>
+        <message>
+            <source>No language matches "%1"</source>
+            <translation>Inget språk matchar ”%1”</translation>
+        </message>
+        <message>
+            <source>Keyboard</source>
+            <translation>Tangentbord</translation>
+        </message>
+        <message>
+            <source>Try your keys</source>
+            <translation>Prova tangenterna</translation>
+        </message>
+        <message>
+            <source>Type a few letters and symbols, for example %1</source>
             <extracomment>%1 is a few characters whose keys differ between layouts.</extracomment>
-            <translation>Skriv här, till exempel %1</translation>
+            <translation>Skriv några bokstäver och symboler, till exempel %1</translation>
+        </message>
+        <message>
+            <source>Your disk password is typed with this keyboard, so check the symbols you use in it.</source>
+            <translation>Du skriver disklösenordet med det här tangentbordet, så kontrollera symbolerna du använder i det.</translation>
         </message>
     </context>
     <context>
@@ -1593,21 +1623,8 @@ Det kom ingen utdata från kommandot.</translation>
             <translation>Fri programvara, utan garanti</translation>
         </message>
         <message>
-            <source>Wild OS is free and open source. Please read what that means before you install it.</source>
-            <translation>Wild OS är gratis och har öppen källkod. Läs vad det innebär innan du installerar det.</translation>
-        </message>
-        <message>
-            <source>Language, %1</source>
-            <extracomment>Read out by a screen reader for the button that changes the language; %1 is the one in use.</extracomment>
-            <translation>Språk, %1</translation>
-        </message>
-        <message>
             <source>Yours to use, copy, change and share</source>
             <translation>Ditt att använda, kopiera, ändra och dela</translation>
-        </message>
-        <message>
-            <source>Wild OS is released under the GNU General Public License, version 3 or later. There is no fee and no account.</source>
-            <translation>Wild OS släpps under GNU General Public License, version 3 eller senare. Det kostar inget och kräver inget konto.</translation>
         </message>
         <message>
             <source>It comes as it is, with no warranty</source>
@@ -1622,10 +1639,6 @@ Det kom ingen utdata från kommandot.</translation>
             <translation>De som gör det är inte ansvariga</translation>
         </message>
         <message>
-            <source>If something goes wrong, including lost files, lost work or a PC that will not start, the Wild OS project and its contributors are not responsible, as far as the law allows.</source>
-            <translation>Om något går fel, till exempel förlorade filer, förlorat arbete eller en dator som inte startar, ansvarar Wild OS-projektet och dess bidragsgivare inte för det, så långt lagen tillåter.</translation>
-        </message>
-        <message>
             <source>Back up before you carry on</source>
             <translation>Säkerhetskopiera innan du fortsätter</translation>
         </message>
@@ -1638,12 +1651,24 @@ Det kom ingen utdata från kommandot.</translation>
             <translation>Läs hela licensen</translation>
         </message>
         <message>
-            <source>Other software keeps its own terms: Brave, hardware drivers and anything you add from the Store. Windows mode needs your own Windows licence and Microsoft's terms.</source>
-            <translation>Annan programvara har egna villkor: Brave, drivrutiner för maskinvara och allt du lägger till från Store. För Windows-läge krävs en egen Windows-licens, och Microsofts villkor gäller.</translation>
+            <source>Wild OS is free and open source. Here is what that means before you install it.</source>
+            <translation>Wild OS är gratis och har öppen källkod. Här är vad det innebär innan du installerar.</translation>
         </message>
         <message>
-            <source>I have read this. I accept that Wild OS comes with no warranty and that I install it at my own risk.</source>
-            <translation>Jag har läst det här. Jag godkänner att Wild OS levereras utan garanti och att jag installerar det på egen risk.</translation>
+            <source>Released under the GNU General Public License, version 3 or later. No fee and no account.</source>
+            <translation>Utgivet under GNU General Public License, version 3 eller senare. Ingen avgift och inget konto.</translation>
+        </message>
+        <message>
+            <source>If files or work are lost or a PC will not start, the project and its contributors are not responsible, as far as the law allows.</source>
+            <translation>Om filer eller arbete går förlorat eller om en dator inte startar ansvarar inte projektet eller dess medverkande, så långt lagen tillåter.</translation>
+        </message>
+        <message>
+            <source>I accept that Wild OS comes with no warranty and that I install it at my own risk.</source>
+            <translation>Jag godkänner att Wild OS levereras utan garanti och att jag installerar det på egen risk.</translation>
+        </message>
+        <message>
+            <source>Other software keeps its own terms: Brave, hardware drivers and anything you add from the Store. Windows programs need your own Windows licence and Microsoft's terms.</source>
+            <translation>Annan programvara har egna villkor: Brave, drivrutiner och allt du lägger till från Store. Windows-program kräver en egen Windows-licens, och Microsofts villkor gäller.</translation>
         </message>
     </context>
     <context>
@@ -1685,10 +1710,6 @@ Det kom ingen utdata från kommandot.</translation>
             <translation>Appar</translation>
         </message>
         <message>
-            <source>A few questions. Any answer can be changed later in Settings.</source>
-            <translation>Några frågor. Alla svar kan ändras senare i Inställningar.</translation>
-        </message>
-        <message>
             <source>A real copy of Windows runs out of sight. Its programs appear in Start like any other app.</source>
             <translation>En riktig kopia av Windows körs utom synhåll. Programmen visas i Start precis som andra appar.</translation>
         </message>
@@ -1697,24 +1718,12 @@ Det kom ingen utdata från kommandot.</translation>
             <translation>Välj var dina spel kommer ifrån. Wild OS installerar det du väljer och slår på det som behövs.</translation>
         </message>
         <message>
-            <source>Untick anything you don't want. It all stays in the Store.</source>
-            <translation>Avmarkera det du inte vill ha. Allt finns kvar i Store.</translation>
-        </message>
-        <message>
             <source>Do you want to run Windows programs?</source>
             <translation>Vill du köra Windows-program?</translation>
         </message>
         <message>
-            <source>Microsoft Office and other Windows programs open beside your other apps, using a real copy of Windows kept in the background.</source>
-            <translation>Microsoft Office och andra Windows-program öppnas bredvid dina andra appar, med hjälp av en riktig kopia av Windows i bakgrunden.</translation>
-        </message>
-        <message>
             <source>This PC has %1 GB of memory and this needs 8 GB, so it can't be turned on here.</source>
             <translation>Den här datorn har %1 GB minne och det här kräver 8 GB, så det går inte att slå på här.</translation>
-        </message>
-        <message>
-            <source>Takes about 45 GB of disk, 8 GB of memory and a Windows 11 Pro licence.</source>
-            <translation>Kräver ungefär 45 GB diskutrymme, 8 GB minne och en licens för Windows 11 Pro.</translation>
         </message>
         <message>
             <source>Do you want to play games?</source>
@@ -1725,36 +1734,12 @@ Det kom ingen utdata från kommandot.</translation>
             <translation>Gör datorn redo för Steam. De flesta Windows-spel fungerar här utan Windows.</translation>
         </message>
         <message>
-            <source>Takes a few minutes after install, plus disk space for the games.</source>
-            <translation>Tar några minuter efter installationen, och spelen behöver diskutrymme.</translation>
-        </message>
-        <message>
-            <source>Do you want the Wild OS apps?</source>
-            <translation>Vill du ha Wild OS-apparna?</translation>
-        </message>
-        <message>
-            <source>Wild OS comes with its own office apps: Write for documents, Tables for spreadsheets and Slides for presentations, plus Mail, Calendar and Notes. Music, Videos, PDF and Capture come either way.</source>
-            <translation>Wild OS har egna kontorsappar: Write för dokument, Tables för kalkylblad och Slides för presentationer, plus E-post, Kalender och Anteckningar. Musik, Videoklipp, PDF och Capture ingår i vilket fall som helst.</translation>
-        </message>
-        <message>
-            <source>Yes, all of them</source>
-            <translation>Ja, allihop</translation>
-        </message>
-        <message>
             <source>Let me choose</source>
             <translation>Låt mig välja</translation>
         </message>
         <message>
-            <source>No, keep it bare</source>
-            <translation>Nej, bara det nödvändigaste</translation>
-        </message>
-        <message>
             <source>Which browser do you want?</source>
             <translation>Vilken webbläsare vill du ha?</translation>
-        </message>
-        <message>
-            <source>Brave is built in and blocks adverts and trackers. Any other is installed when you first sign in and becomes your default.</source>
-            <translation>Brave är inbyggd och blockerar annonser och spårare. En annan webbläsare installeras första gången du loggar in och blir din standardwebbläsare.</translation>
         </message>
         <message>
             <source>How should Wild OS run?</source>
@@ -1801,10 +1786,6 @@ Det kom ingen utdata från kommandot.</translation>
             <translation>Avstängd i datorns inbyggda programvara. Den måste slås på först, och det tar bara en minut.</translation>
         </message>
         <message>
-            <source>Show me how</source>
-            <translation>Visa mig hur</translation>
-        </message>
-        <message>
             <source>Windows licence</source>
             <translation>Windows-licens</translation>
         </message>
@@ -1819,18 +1800,6 @@ Det kom ingen utdata från kommandot.</translation>
         <message>
             <source>This PC came with a Windows licence, so it is used. If it is for Windows Home, you will be asked for a Windows 11 Pro key during setup.</source>
             <translation>Den här datorn levererades med en Windows-licens, så den används. Om den gäller Windows Home får du ange en produktnyckel för Windows 11 Pro under konfigurationen.</translation>
-        </message>
-        <message>
-            <source>No Windows licence was found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
-            <translation>Ingen Windows-licens hittades på den här datorn. Du får ange en produktnyckel för Windows 11 Pro under konfigurationen.</translation>
-        </message>
-        <message>
-            <source>Disk space</source>
-            <translation>Diskutrymme</translation>
-        </message>
-        <message>
-            <source>About 45 GB, so give Wild OS at least 85 GB when you choose where to install.</source>
-            <translation>Ungefär 45 GB, så ge Wild OS minst 85 GB när du väljer var det ska installeras.</translation>
         </message>
         <message>
             <source>Your choices</source>
@@ -1865,20 +1834,8 @@ Det kom ingen utdata från kommandot.</translation>
             <translation>Jag startar det senare</translation>
         </message>
         <message>
-            <source>I accept Microsoft's licence terms for Windows 11</source>
-            <translation>Jag godkänner Microsofts licensvillkor för Windows 11</translation>
-        </message>
-        <message>
             <source>I accept Microsoft's licence terms for %1</source>
             <translation>Jag godkänner Microsofts licensvillkor för %1</translation>
-        </message>
-        <message>
-            <source>Where do you get your games?</source>
-            <translation>Var skaffar du dina spel?</translation>
-        </message>
-        <message>
-            <source>Steam</source>
-            <translation>Steam</translation>
         </message>
         <message>
             <source>The biggest store. Most Windows games on it run here as they are.</source>
@@ -1893,14 +1850,6 @@ Det kom ingen utdata från kommandot.</translation>
             <translation>Båda på ett ställe, via appen Heroic.</translation>
         </message>
         <message>
-            <source>Do you play online games with anti-cheat?</source>
-            <translation>Spelar du onlinespel med anti-fusk?</translation>
-        </message>
-        <message>
-            <source>Some multiplayer games only start on a PC that can prove it hasn't been tampered with. Saying yes gets this PC ready for them.</source>
-            <translation>Vissa flerspelarspel startar bara på en dator som kan bevisa att ingen har manipulerat den. Om du svarar ja görs den här datorn redo för dem.</translation>
-        </message>
-        <message>
             <source>Started the modern way</source>
             <translation>Startad på det moderna sättet</translation>
         </message>
@@ -1911,10 +1860,6 @@ Det kom ingen utdata från kommandot.</translation>
         <message>
             <source>This installer was started in UEFI mode.</source>
             <translation>Det här installationsprogrammet startades i UEFI-läge.</translation>
-        </message>
-        <message>
-            <source>This installer was started in legacy mode, where anti-cheat can never work. Restart it in UEFI mode first.</source>
-            <translation>Det här installationsprogrammet startades i äldre läge (legacy), där anti-fusk aldrig kan fungera. Starta om det i UEFI-läge först.</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -1937,16 +1882,98 @@ Det kom ingen utdata från kommandot.</translation>
             <translation>De här spelen kräver ett TPM 2.0-chip och det har inte den här datorn.</translation>
         </message>
         <message>
-            <source>Turned on for you: 32-bit support, which Steam and many games need.</source>
-            <translation>Påslaget åt dig: 32-bitarsstöd, som Steam och många spel behöver.</translation>
-        </message>
-        <message>
             <source>No</source>
             <translation>Nej</translation>
         </message>
         <message>
             <source>Yes</source>
             <translation>Ja</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Dokument</translation>
+        </message>
+        <message>
+            <source>Spreadsheets</source>
+            <translation>Kalkylblad</translation>
+        </message>
+        <message>
+            <source>Presentations</source>
+            <translation>Presentationer</translation>
+        </message>
+        <message>
+            <source>Email, events, people and tasks</source>
+            <translation>E-post, händelser, personer och uppgifter</translation>
+        </message>
+        <message>
+            <source>Quick notes and lists</source>
+            <translation>Snabba anteckningar och listor</translation>
+        </message>
+        <message>
+            <source>Five questions. Any answer can be changed later in Settings.</source>
+            <translation>Fem frågor. Alla svar kan ändras senare i Inställningar.</translation>
+        </message>
+        <message>
+            <source>Turn off anything you don't want. It all stays in the Store.</source>
+            <translation>Stäng av det du inte vill ha. Allt finns kvar i Store.</translation>
+        </message>
+        <message>
+            <source>Such as Microsoft Office, using a real copy of Windows in the background. Takes 45 GB of disk and a Windows 11 Pro licence.</source>
+            <translation>Till exempel Microsoft Office, med en riktig kopia av Windows i bakgrunden. Kräver 45 GB diskutrymme och en licens för Windows 11 Pro.</translation>
+        </message>
+        <message>
+            <source>Do you want the Wild OS office apps?</source>
+            <translation>Vill du ha kontorsapparna i Wild OS?</translation>
+        </message>
+        <message>
+            <source>Write, Tables, Slides, Mail and Calendar, and Notes. Music, Videos, PDF and Capture come either way.</source>
+            <translation>Write, Tables, Slides, E-post och Kalender samt Anteckningar. Musik, Videor, PDF och Capture ingår oavsett.</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <extracomment>The choices beside "Do you want the Wild OS office apps?"</extracomment>
+            <translation>Alla</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <extracomment>One of the choices beside "Do you want the Wild OS office apps?"</extracomment>
+            <translation>Ingen</translation>
+        </message>
+        <message>
+            <source>Brave is built in and blocks adverts and trackers.</source>
+            <translation>Brave är inbyggt och blockerar annonser och spårare.</translation>
+        </message>
+        <message>
+            <source>%1 is installed when you first sign in and becomes your default.</source>
+            <translation>%1 installeras när du loggar in första gången och blir din standardwebbläsare.</translation>
+        </message>
+        <message>
+            <source>None found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>Ingen hittades på den här datorn. Du får ange en produktnyckel för Windows 11 Pro under konfigurationen.</translation>
+        </message>
+        <message>
+            <source>Read Microsoft's terms</source>
+            <translation>Läs Microsofts villkor</translation>
+        </message>
+        <message>
+            <source>Online games with anti-cheat</source>
+            <translation>Onlinespel med anti-fusk</translation>
+        </message>
+        <message>
+            <source>Some only start on a PC that can prove it hasn't been tampered with. This gets it ready for them.</source>
+            <translation>Vissa startar bara på en dator som kan bevisa att den inte har manipulerats. Det här gör datorn redo för dem.</translation>
+        </message>
+        <message>
+            <source>Can this PC do anti-cheat?</source>
+            <translation>Klarar den här datorn anti-fusk?</translation>
+        </message>
+        <message>
+            <source>Anti-cheat can never work in legacy mode. Restart the installer in UEFI mode first.</source>
+            <translation>Anti-fusk fungerar aldrig i äldre BIOS-läge. Starta om installationsprogrammet i UEFI-läge först.</translation>
+        </message>
+        <message>
+            <source>32-bit support, which Steam and many games need, is turned on for you.</source>
+            <translation>32-bitarsstöd, som Steam och många spel behöver, aktiveras åt dig.</translation>
         </message>
     </context>
     <context>
@@ -1977,12 +2004,8 @@ Det kom ingen utdata från kommandot.</translation>
         </message>
         <message>
             <source>Settings</source>
-            <extracomment>A step of the install, not the Settings app: the keyboard, language and time zone.</extracomment>
+            <extracomment>A step of the install, not the Settings app: the language, keyboard and the answers given.</extracomment>
             <translation>Inställningar</translation>
-        </message>
-        <message>
-            <source>Applying your keyboard, language and time zone</source>
-            <translation>Använder ditt tangentbord, språk och din tidszon</translation>
         </message>
         <message>
             <source>Start-up menu</source>
@@ -2035,46 +2058,6 @@ Det kom ingen utdata från kommandot.</translation>
             <translation>Installationsförlopp</translation>
         </message>
         <message>
-            <source>While you wait</source>
-            <translation>Medan du väntar</translation>
-        </message>
-        <message>
-            <source>Secure by default</source>
-            <translation>Säkert som standard</translation>
-        </message>
-        <message>
-            <source>Your disk is encrypted, and app confinement and kernel hardening are on before you ever sign in.</source>
-            <translation>Din disk är krypterad, och appisolering och kärnhärdning är på redan innan du loggar in första gången.</translation>
-        </message>
-        <message>
-            <source>App confinement and kernel hardening are on before you ever sign in. There is nothing to set up.</source>
-            <translation>Appisolering och kärnhärdning är på redan innan du loggar in första gången. Du behöver inte ställa in något.</translation>
-        </message>
-        <message>
-            <source>Runs Windows apps</source>
-            <translation>Kör Windows-appar</translation>
-        </message>
-        <message>
-            <source>Double-click a Windows installer and Wild OS builds a sandbox for it.</source>
-            <translation>Dubbelklicka på ett Windows-installationsprogram så bygger Wild OS en sandlåda åt det.</translation>
-        </message>
-        <message>
-            <source>Your files come too</source>
-            <translation>Dina filer följer med</translation>
-        </message>
-        <message>
-            <source>After the restart you can copy documents, photos and bookmarks across from Windows.</source>
-            <translation>Efter omstarten kan du kopiera dokument, foton och bokmärken från Windows.</translation>
-        </message>
-        <message>
-            <source>After the restart you can bring documents, photos and bookmarks across from a USB drive or your old computer.</source>
-            <translation>Efter omstarten kan du föra över dokument, foton och bokmärken från ett USB-minne eller din gamla dator.</translation>
-        </message>
-        <message>
-            <source>What's happening</source>
-            <translation>Vad som händer</translation>
-        </message>
-        <message>
             <source>Off</source>
             <extracomment>Under the "Encryption" step of the install: it was skipped.</extracomment>
             <translation>Av</translation>
@@ -2099,17 +2082,40 @@ Det kom ingen utdata från kommandot.</translation>
             <extracomment>Under the step that comes after the one the install is at.</extracomment>
             <translation>Nästa</translation>
         </message>
+        <message>
+            <source>Applying your language, keyboard and choices</source>
+            <translation>Tillämpar ditt språk, tangentbord och dina val</translation>
+        </message>
+        <message>
+            <source>Everything starts here</source>
+            <translation>Allt börjar här</translation>
+        </message>
+        <message>
+            <source>Press the Windows key and type. Start finds apps, files and settings on this PC, and nothing you type leaves it.</source>
+            <translation>Tryck på Windows-tangenten och skriv. Start hittar appar, filer och inställningar på den här datorn, och inget du skriver lämnar den.</translation>
+        </message>
+        <message>
+            <source>Mail and calendar, built in</source>
+            <translation>E-post och kalender, inbyggt</translation>
+        </message>
+        <message>
+            <source>Add your email accounts once and your messages, events and people are together.</source>
+            <translation>Lägg till dina e-postkonton en gång, så har du meddelanden, händelser och personer samlade.</translation>
+        </message>
+        <message>
+            <source>Open the files you have</source>
+            <translation>Öppna filerna du redan har</translation>
+        </message>
+        <message>
+            <source>Tables, Write and Slides open and save Excel, Word and PowerPoint files.</source>
+            <translation>Tables, Write och Slides öppnar och sparar filer från Excel, Word och PowerPoint.</translation>
+        </message>
     </context>
     <context>
         <name>summaryq</name>
         <message>
-            <source>this disk, %1</source>
-            <extracomment>Takes the place of %1 in "Alongside Windows on %1", "In place of Windows on %1", "The whole of %1" and "Partitions you set up on %1". Its own %1 is a size such as 500 GB.</extracomment>
-            <translation>den här disken, %1</translation>
-        </message>
-        <message>
             <source>%1, %2</source>
-            <extracomment>The name of a disk and its size. It takes the place of %1 in "Alongside Windows on %1" and the like.</extracomment>
+            <extracomment>The name of a disk and its size.</extracomment>
             <translation>%1, %2</translation>
         </message>
         <message>
@@ -2117,17 +2123,9 @@ Det kom ingen utdata från kommandot.</translation>
             <translation>Redo att installera</translation>
         </message>
         <message>
-            <source>Check everything below. This is the last step before anything on your disk changes.</source>
-            <translation>Kontrollera allt nedan. Det här är det sista steget innan något på din disk ändras.</translation>
-        </message>
-        <message>
             <source>%1 GB</source>
             <extracomment>A size. GB as people write it: Go in French, for instance.</extracomment>
             <translation>%1 GB</translation>
-        </message>
-        <message>
-            <source>%1, encrypted with your disk password</source>
-            <translation>%1, krypterat med ditt disklösenord</translation>
         </message>
         <message>
             <source>%1, not encrypted</source>
@@ -2139,28 +2137,8 @@ Det kom ingen utdata från kommandot.</translation>
             <translation>Var</translation>
         </message>
         <message>
-            <source>Alongside Windows on %1</source>
-            <translation>Bredvid Windows på %1</translation>
-        </message>
-        <message>
-            <source>Alongside the other system on %1</source>
-            <translation>Bredvid det andra systemet på %1</translation>
-        </message>
-        <message>
-            <source>Windows</source>
-            <translation>Windows</translation>
-        </message>
-        <message>
             <source>Other system</source>
             <translation>Annat system</translation>
-        </message>
-        <message>
-            <source>Shrinks to %1. Its files and programs stay exactly as they are.</source>
-            <translation>Krymper till %1. Filerna och programmen förblir precis som de är.</translation>
-        </message>
-        <message>
-            <source>Wild OS</source>
-            <translation>Wild OS</translation>
         </message>
         <message>
             <source>Will erase</source>
@@ -2172,66 +2150,13 @@ Det kom ingen utdata från kommandot.</translation>
             <translation>Ingenting</translation>
         </message>
         <message>
-            <source>In place of Windows on %1</source>
-            <translation>I stället för Windows på %1</translation>
-        </message>
-        <message>
-            <source>The whole of %1</source>
-            <translation>Allt utrymme på %1</translation>
-        </message>
-        <message>
-            <source>Erased, with all its files and programs.</source>
-            <translation>Raderas, med alla filer och program.</translation>
-        </message>
-        <message>
             <source>Everything on this disk</source>
             <translation>Allt på den här disken</translation>
-        </message>
-        <message>
-            <source>Partitions you set up on %1</source>
-            <translation>Partitioner som du har ställt in på %1</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>Tangentbord</translation>
-        </message>
-        <message>
-            <source>Windows %1</source>
-            <extracomment>%1 is a size. Shown in a bar that draws how the disk is shared.</extracomment>
-            <translation>Windows %1</translation>
-        </message>
-        <message>
-            <source>Other system %1</source>
-            <translation>Annat system %1</translation>
-        </message>
-        <message>
-            <source>Wild OS %1, encrypted</source>
-            <translation>Wild OS %1, krypterat</translation>
-        </message>
-        <message>
-            <source>Wild OS %1</source>
-            <translation>Wild OS %1</translation>
         </message>
         <message>
             <source>Change</source>
             <extracomment>A link beside a row of the summary, back to where it was chosen.</extracomment>
             <translation>Ändra</translation>
-        </message>
-        <message>
-            <source>Takes about 10 minutes. Keep the computer plugged in.</source>
-            <translation>Tar ungefär 10 minuter. Låt datorn vara ansluten till elnätet.</translation>
-        </message>
-        <message>
-            <source>Takes about 10 minutes. Keep the computer plugged in; you can keep using this trial while it installs.</source>
-            <translation>Tar ungefär 10 minuter. Låt datorn vara ansluten till elnätet. Du kan fortsätta använda den här testversionen medan den installeras.</translation>
-        </message>
-        <message>
-            <source>Steam</source>
-            <translation>Steam</translation>
-        </message>
-        <message>
-            <source>Heroic</source>
-            <translation>Heroic</translation>
         </message>
         <message>
             <source>Anti-cheat</source>
@@ -2242,32 +2167,12 @@ Det kom ingen utdata från kommandot.</translation>
             <translation>Windows-program</translation>
         </message>
         <message>
-            <source>%1 and Music, Videos, PDF and Capture, without the office apps</source>
-            <translation>%1 samt Musik, Videoklipp, PDF och Capture, utan kontorsapparna</translation>
-        </message>
-        <message>
             <source>%1 and %2 of the 5 office apps</source>
             <translation>%1 och %2 av de 5 kontorsapparna</translation>
         </message>
         <message>
-            <source>%1 and all the Wild OS apps</source>
-            <translation>%1 och alla Wild OS-appar</translation>
-        </message>
-        <message>
             <source>Comes with</source>
             <translation>Ingår</translation>
-        </message>
-        <message>
-            <source>Runs</source>
-            <translation>Läge</translation>
-        </message>
-        <message>
-            <source>Light on memory</source>
-            <translation>Minnessnålt</translation>
-        </message>
-        <message>
-            <source>Full experience</source>
-            <translation>Full upplevelse</translation>
         </message>
         <message>
             <source>After you sign in</source>
@@ -2281,44 +2186,107 @@ Det kom ingen utdata från kommandot.</translation>
             <source>Nothing more to set up</source>
             <translation>Inget mer att konfigurera</translation>
         </message>
+        <message>
+            <source>This is the last step before anything on your disk changes.</source>
+            <translation>Det här är sista steget innan något ändras på disken.</translation>
+        </message>
+        <message>
+            <source>%1, without the office apps</source>
+            <translation>%1, utan kontorsapparna</translation>
+        </message>
+        <message>
+            <source>%1 and all the office apps</source>
+            <translation>%1 och alla kontorsappar</translation>
+        </message>
+        <message>
+            <source>%1, light on memory</source>
+            <extracomment>%1 is what is installed, such as "Brave and all the office apps". "full experience" is how Wild OS runs.</extracomment>
+            <translation>%1, minnessnålt</translation>
+        </message>
+        <message>
+            <source>%1, full experience</source>
+            <translation>%1, full upplevelse</translation>
+        </message>
+        <message>
+            <source>Beside Windows, which shrinks to %1</source>
+            <translation>Bredvid Windows, som krymps till %1</translation>
+        </message>
+        <message>
+            <source>Beside the other system, which shrinks to %1</source>
+            <translation>Bredvid det andra systemet, som krymps till %1</translation>
+        </message>
+        <message>
+            <source>In place of Windows</source>
+            <translation>I stället för Windows</translation>
+        </message>
+        <message>
+            <source>The whole disk</source>
+            <translation>Hela disken</translation>
+        </message>
+        <message>
+            <source>The partitions you set up</source>
+            <translation>Partitionerna du har ställt in</translation>
+        </message>
+        <message>
+            <source>%1, encrypted</source>
+            <extracomment>%1 is where Wild OS goes, such as "In place of Windows".</extracomment>
+            <translation>%1, krypterad</translation>
+        </message>
+        <message>
+            <source>Including Windows and all its files and programs.</source>
+            <translation>Inklusive Windows och alla dess filer och program.</translation>
+        </message>
+        <message>
+            <source>Including the other system and all its files.</source>
+            <translation>Inklusive det andra systemet och alla dess filer.</translation>
+        </message>
+        <message>
+            <source>Language</source>
+            <translation>Språk</translation>
+        </message>
+        <message>
+            <source>%1, %2 keyboard</source>
+            <extracomment>The language, then the name of a keyboard layout.</extracomment>
+            <translation>%1, tangentbord: %2</translation>
+        </message>
+        <message>
+            <source>Takes about 10 minutes. Keep the PC plugged in.</source>
+            <translation>Tar ungefär 10 minuter. Låt datorn vara ansluten till elnätet.</translation>
+        </message>
     </context>
     <context>
         <name>welcomeq</name>
         <message>
-            <source>Before we start</source>
-            <translation>Innan vi börjar</translation>
-        </message>
-        <message>
             <source>Checking this computer.</source>
             <translation>Kontrollerar den här datorn.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. One thing in Windows needs changing before Wild OS can safely sit alongside it.</source>
-            <translation>Vi har kontrollerat den här datorn. En sak i Windows behöver ändras innan Wild OS säkert kan finnas bredvid.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Two things in Windows need changing before Wild OS can safely sit alongside it.</source>
-            <translation>Vi har kontrollerat den här datorn. Två saker i Windows behöver ändras innan Wild OS säkert kan finnas bredvid.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Three things in Windows need changing before Wild OS can safely sit alongside it.</source>
-            <translation>Vi har kontrollerat den här datorn. Tre saker i Windows behöver ändras innan Wild OS säkert kan finnas bredvid.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. One thing needs your attention.</source>
-            <translation>Vi har kontrollerat den här datorn. En sak behöver din uppmärksamhet.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Everything is ready for Wild OS.</source>
-            <translation>Vi har kontrollerat den här datorn. Allt är klart för Wild OS.</translation>
         </message>
         <message>
             <source>Wild OS cannot be installed on this computer</source>
             <translation>Wild OS kan inte installeras på den här datorn</translation>
         </message>
         <message>
-            <source>Show me how</source>
-            <translation>Visa mig hur</translation>
+            <source>This PC</source>
+            <translation>Den här datorn</translation>
+        </message>
+        <message>
+            <source>One thing in Windows needs changing before Wild OS can sit beside it. Replacing Windows needs no change.</source>
+            <translation>En sak i Windows behöver ändras innan Wild OS kan ligga bredvid. Om du ersätter Windows behöver inget ändras.</translation>
+        </message>
+        <message>
+            <source>Two things in Windows need changing before Wild OS can sit beside it. Replacing Windows needs neither.</source>
+            <translation>Två saker i Windows behöver ändras innan Wild OS kan ligga bredvid. Om du ersätter Windows behövs ingen av dem.</translation>
+        </message>
+        <message>
+            <source>Three things in Windows need changing before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
+            <translation>Tre saker i Windows behöver ändras innan Wild OS kan ligga bredvid. Om du ersätter Windows behövs ingen av dem.</translation>
+        </message>
+        <message>
+            <source>One thing needs your attention.</source>
+            <translation>En sak kräver din uppmärksamhet.</translation>
+        </message>
+        <message>
+            <source>Everything is ready for Wild OS.</source>
+            <translation>Allt är klart för Wild OS.</translation>
         </message>
     </context>
 </TS>

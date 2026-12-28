@@ -17,7 +17,8 @@ if [ ! -e $disk ]; then
     # The container's /dev is too small a memory disk for them.
     for n in '' 1 2 3 4; do touch /var/tmp/vdz$n; ln -s /var/tmp/vdz$n $disk$n; done
     truncate -s 500G $disk
-    sfdisk -q $disk <<EOF
+    # WILDOS_CHECK_EMPTY=1 is a PC with nothing on its disk.
+    [ -n "${WILDOS_CHECK_EMPTY:-}" ] || sfdisk -q $disk <<EOF
 label: gpt
 size=100M, type=C12A7328-F81F-11D2-BA4B-00A0C93EC93B, name="EFI system partition"
 size=16M, type=E3C9E316-0B5C-4DB8-817D-F92DF00215AE, name="Microsoft reserved partition"
@@ -54,7 +55,12 @@ elif 'model' in a:
 elif 'tran' in a:
     print("nvme")
 EOF
-    printf '#!/bin/sh\necho /dev/vdz3:Windows 11:Windows:chain\n' > /usr/bin/os-prober
+    if [ -n "${WILDOS_CHECK_EMPTY:-}" ]; then
+        sed -i 's/"children": \[part/"children": [] and [part/' /usr/bin/lsblk
+        printf '#!/bin/sh\n' > /usr/bin/os-prober
+    else
+        printf '#!/bin/sh\necho /dev/vdz3:Windows 11:Windows:chain\n' > /usr/bin/os-prober
+    fi
     chmod +x /usr/sbin/blockdev /usr/bin/lsblk /usr/bin/os-prober
 fi
 

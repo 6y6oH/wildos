@@ -37,10 +37,11 @@ QRadioButton:disabled {
     color: rgba(232, 236, 248, 0.58);
 }
 
-/* The page area gets the design's inner padding once, here, so module pages
- * built with widgets and with QML line up the same way. */
+/* The page area gets the design's inner padding once, here. The sides are 4px
+ * short of its 40: QML pages keep that much to themselves (WPage), because a
+ * focus ring outside its page would be cut off. */
 QStackedWidget#viewManagerStack {
-    padding: 36px 40px 0px 40px;
+    padding: 34px 36px 16px 36px;
     border: none;
 }
 
@@ -463,15 +464,18 @@ QLabel#exec-message,
     border: none;
 }
 
-/* Partitioning: the disk page (ChoicePage), "Where should Wild OS go?" in
- * the design. Its layout and wording come from wildos-disk-page.patch. */
+/* Partitioning: the disk page (ChoicePage) and the disk editor
+ * (DiskEditorPage). Their layout and wording come from wildos-disk-page.patch,
+ * and their looks match the QML pages. */
 
-#ChoicePage QLabel#m_drivesLabel {
+#ChoicePage QLabel#m_drivesLabel,
+#DiskEditorPage QLabel#editorTitle {
     font-size: 28px;
-    font-weight: 550;
+    font-weight: 400;
 }
 
-#ChoicePage QLabel#m_messageLabel {
+#ChoicePage QLabel#m_messageLabel,
+#DiskEditorPage QLabel#editorSubtitle {
     font-size: 14px;
     color: rgba(232, 236, 248, 0.8);
 }
@@ -481,14 +485,20 @@ QLabel#exec-message,
     font-weight: 480;
 }
 
-#ChoicePage QComboBox {
-    min-height: 40px;
+#ChoicePage QLabel#sectionTitle {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+QLabel#wildNote {
+    font-size: 13px;
+    color: rgba(232, 236, 248, 0.8);
 }
 
 /* Each choice is a card; the picked one has the accent edge. */
 #ChoicePage Calamares--Widgets--PrettyRadioButton {
     border: 1px solid rgba(255, 255, 255, 0.12);
-    border-radius: 14px;
+    border-radius: 12px;
     background-color: rgba(255, 255, 255, 0.04);
 }
 
@@ -506,24 +516,6 @@ QLabel#exec-message,
     border: 2px solid #eef1f8;
 }
 
-#ChoicePage QLabel#alongsideUsed,
-#ChoicePage QLabel#alongsideDisk,
-#ChoicePage QLabel#encryptDetail,
-#ChoicePage QLabel#encryptState {
-    font-size: 12px;
-    color: rgba(232, 236, 248, 0.72);
-}
-
-#ChoicePage #m_encryptWidget {
-    border: 1px solid rgba(255, 255, 255, 0.07);
-    border-radius: 12px;
-    background-color: rgba(255, 255, 255, 0.05);
-}
-
-#ChoicePage QLabel#encryptTitle {
-    font-size: 14px;
-}
-
 /* An alongside choice blocked by a Windows setting stays visible. */
 #ChoicePage Calamares--Widgets--PrettyRadioButton:disabled {
     background-color: rgba(255, 255, 255, 0.02);
@@ -533,16 +525,35 @@ QLabel#exec-message,
 /* Its text dims through QLabel:disabled above: Qt ignores a pseudo-state
  * on anything but the last part of a selector. */
 
-/* The disk editor ("Something else", InstallerManual.dc). Its layout is
- * DiskEditorPage in wildos-disk-page.patch. */
-#DiskEditorPage QLabel#editorTitle {
-    font-size: 28px;
-    font-weight: 550;
+/* The ready-made sizes, drawn as the QML pages draw a choice of a few. */
+#ChoicePage #alongsideSizes {
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 10px;
 }
 
-#DiskEditorPage QLabel#editorSubtitle {
+#ChoicePage QPushButton[segment="true"] {
+    min-height: 30px;
+    padding: 0px 13px;
+    border: 2px solid transparent;
+    border-radius: 7px;
+    background-color: transparent;
     font-size: 14px;
+    font-weight: 400;
     color: rgba(232, 236, 248, 0.8);
+}
+
+#ChoicePage QPushButton[segment="true"]:hover {
+    background-color: rgba(255, 255, 255, 0.09);
+}
+
+#ChoicePage QPushButton[segment="true"]:checked {
+    background-color: #8fb4ff;
+    color: #0f1530;
+    font-weight: 500;
+}
+
+#ChoicePage QPushButton[segment="true"]:focus {
+    border: 2px solid #ffffff;
 }
 
 #DiskEditorPage #editorCard {
@@ -551,40 +562,51 @@ QLabel#exec-message,
     background-color: rgba(255, 255, 255, 0.05);
 }
 
-#DiskEditorPage QLabel#panelTitle {
-    font-size: 15px;
-    font-weight: 550;
+#DiskEditorPage #partRow {
+    min-height: 42px;
+    border: 0px;
+    border-top: 1px solid rgba(255, 255, 255, 0.07);
 }
 
+#DiskEditorPage #partRow[firstRow="true"] {
+    border-top: 0px;
+}
+
+#DiskEditorPage #partRow[picked="true"],
+#DiskEditorPage #partOptions {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+#DiskEditorPage #partRow:focus {
+    border: 2px solid #eef1f8;
+    border-radius: 8px;
+}
+
+#DiskEditorPage QLabel#rowName {
+    font-size: 14px;
+}
+
+#DiskEditorPage QLabel#rowDetail,
 #DiskEditorPage QLabel#panelNote,
-#DiskEditorPage QLabel#panelCaption {
+#DiskEditorPage QLabel#panelCaption,
+#DiskEditorPage QLabel#switchDetail {
     font-size: 12px;
     color: rgba(232, 236, 248, 0.72);
 }
 
-#DiskEditorPage QPushButton#roleChip {
-    min-height: 30px;
-    padding: 0px 12px;
-    border: 1px solid rgba(255, 255, 255, 0.14);
-    border-radius: 8px;
-    background-color: rgba(255, 255, 255, 0.04);
-    font-size: 12px;
-    font-weight: 400;
+#DiskEditorPage QLabel#rowTag {
+    font-size: 13px;
+    color: rgba(232, 236, 248, 0.72);
 }
 
-#DiskEditorPage QPushButton#roleChip:hover {
-    background-color: rgba(255, 255, 255, 0.09);
-}
-
-#DiskEditorPage QPushButton#roleChip:checked {
-    border: 2px solid #8fb4ff;
-    background-color: rgba(143, 180, 255, 0.12);
+#DiskEditorPage QLabel#switchTitle {
+    font-size: 13px;
 }
 
 #DiskEditorPage QPushButton#smallButton {
-    min-height: 28px;
-    padding: 0px 14px;
-    font-size: 12px;
+    min-height: 30px;
+    padding: 0px 16px;
+    font-size: 13px;
 }
 
 #DiskEditorPage QLineEdit#sizeField {
@@ -593,27 +615,10 @@ QLabel#exec-message,
     font-size: 13px;
 }
 
-#DiskEditorPage QLabel#switchTitle {
-    font-size: 13px;
-}
-
-#DiskEditorPage QLabel#switchDetail {
-    font-size: 11px;
-    color: rgba(232, 236, 248, 0.72);
-}
-
 #DiskEditorPage QLabel#devicePath {
     font-family: "monospace";
     font-size: 11px;
     color: rgba(232, 236, 248, 0.6);
-}
-
-#DiskEditorPage QLabel#editorSummary {
-    padding: 12px 16px;
-    border: 1px solid rgba(143, 180, 255, 0.24);
-    border-radius: 12px;
-    background-color: rgba(143, 180, 255, 0.10);
-    font-size: 13px;
 }
 
 QSlider::groove:horizontal {

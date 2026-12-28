@@ -38,24 +38,10 @@ The installer will quit and all changes will be lost.</source>
             <translation>%1 est déjà installé sur ce disque. Le réinstaller le remplace, ainsi que tout le reste du disque.</translation>
         </message>
         <message>
-            <source>%1 is using %2 of its space</source>
-            <extracomment>%1 is the other system (Windows), %2 a size such as 120 GB.</extracomment>
-            <translation>%1 utilise %2 de son espace</translation>
-        </message>
-        <message>
-            <source>%1, %2</source>
-            <extracomment>%1 is the name of a disk, %2 its size.</extracomment>
-            <translation>%1, %2</translation>
-        </message>
-        <message>
             <source>Bootloader location:</source>
             <comment>@label</comment>
             <extracomment>Wild OS says "Install the boot loader on:" instead. Translate that, not the text above.</extracomment>
             <translation>Installer le chargeur de démarrage sur :</translation>
-        </message>
-        <message>
-            <source>Choose disks and partitions yourself. For experienced users.</source>
-            <translation>Choisissez vous-même les disques et les partitions. Pour utilisateurs expérimentés.</translation>
         </message>
         <message>
             <source>EFI system partition:</source>
@@ -64,57 +50,9 @@ The installer will quit and all changes will be lost.</source>
             <translation>Partition de démarrage :</translation>
         </message>
         <message>
-            <source>Erases the whole disk, %1 and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>Efface tout le disque, y compris %1 et vos fichiers. Copiez d'abord en lieu sûr tout ce que vous voulez garder.</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk, the %1 already on it and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>Efface tout le disque, y compris le système %1 déjà présent et vos fichiers. Copiez d'abord en lieu sûr tout ce que vous voulez garder.</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk, the other systems and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>Efface tout le disque, y compris les autres systèmes et vos fichiers. Copiez d'abord en lieu sûr tout ce que vous voulez garder.</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk. Copy anything you want to keep somewhere safe first.</source>
-            <translation>Efface tout le disque. Copiez d'abord en lieu sûr tout ce que vous voulez garder.</translation>
-        </message>
-        <message>
-            <source>Install alongside %1</source>
-            <translation>Installer à côté de %1</translation>
-        </message>
-        <message>
-            <source>Install alongside the other systems</source>
-            <translation>Installer à côté des autres systèmes</translation>
-        </message>
-        <message>
-            <source>Keeps %1 and all your files. Drag the divider to share the space.</source>
-            <translation>Conserve %1 et tous vos fichiers. Faites glisser le séparateur pour partager l'espace.</translation>
-        </message>
-        <message>
-            <source>Keeps them and all your files. Drag the divider to share the space.</source>
-            <translation>Les conserve, ainsi que tous vos fichiers. Faites glisser le séparateur pour partager l'espace.</translation>
-        </message>
-        <message>
             <source>No swap</source>
             <comment>@label</comment>
             <translation>Aucun Swap</translation>
-        </message>
-        <message>
-            <source>Not available until Windows is shut down fully. See Before we start.</source>
-            <translation>Indisponible tant que Windows n'est pas complètement arrêté. Voir Avant de commencer.</translation>
-        </message>
-        <message>
-            <source>Not available while BitLocker is on in Windows. See Before we start.</source>
-            <translation>Indisponible tant que BitLocker est activé dans Windows. Voir Avant de commencer.</translation>
-        </message>
-        <message>
-            <source>Not available while Windows Fast Startup is on. See Before we start.</source>
-            <translation>Indisponible tant que le démarrage rapide de Windows est activé. Voir Avant de commencer.</translation>
-        </message>
-        <message>
-            <source>Planning to use Windows mode? Give %1 100 GB or more.</source>
-            <translation>Vous comptez utiliser le mode Windows ? Donnez au moins 100 Go à %1.</translation>
         </message>
         <message>
             <source>Replace %1 with %2</source>
@@ -124,10 +62,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Replace a partition</source>
             <translation>Remplacer une partition</translation>
-        </message>
-        <message>
-            <source>Replace everything on this disk</source>
-            <translation>Remplacer tout le contenu de ce disque</translation>
         </message>
         <message>
             <source>Replaces a partition with %1.</source>
@@ -140,18 +74,10 @@ The installer will quit and all changes will be lost.</source>
             <translation>&amp;Disque</translation>
         </message>
         <message>
-            <source>Something else</source>
-            <translation>Autre chose</translation>
-        </message>
-        <message>
             <source>Swap to file</source>
             <comment>@label</comment>
             <extracomment>Wild OS says "Swap file" instead. Translate that, not the text above.</extracomment>
             <translation>Fichier d'échange</translation>
-        </message>
-        <message>
-            <source>There is no other system on this disk, so %1 can use all of it.</source>
-            <translation>Il n'y a pas d'autre système sur ce disque, %1 peut donc l'utiliser en entier.</translation>
         </message>
         <message>
             <source>This storage device already has an operating system on it, but the partition table &lt;strong&gt;%1&lt;/strong&gt; is different from the needed &lt;strong&gt;%2&lt;/strong&gt;.&lt;br/&gt;</source>
@@ -174,33 +100,155 @@ The installer will quit and all changes will be lost.</source>
             <translation>Nous avons trouvé %1 sur cet ordinateur, mais %2 ne peut pas se faire de place à côté. Il manque peut-être d'espace libre, ou il est verrouillé par BitLocker.</translation>
         </message>
         <message>
-            <source>We found %1 on this computer. To keep it, first change the Windows settings listed in Before we start.</source>
-            <translation>Nous avons trouvé %1 sur cet ordinateur. Pour le conserver, modifiez d'abord les paramètres Windows indiqués dans Avant de commencer.</translation>
-        </message>
-        <message>
-            <source>We found %1 on this computer. You can keep it and choose which one to use each time you start up.</source>
-            <translation>Nous avons trouvé %1 sur cet ordinateur. Vous pouvez le conserver et choisir lequel utiliser à chaque démarrage.</translation>
-        </message>
-        <message>
             <source>We found other systems on this computer, but %1 cannot make room beside them.</source>
             <translation>Nous avons trouvé d'autres systèmes sur cet ordinateur, mais %1 ne peut pas se faire de place à côté.</translation>
-        </message>
-        <message>
-            <source>We found other systems on this computer. You can keep them and choose which one to use each time you start up.</source>
-            <translation>Nous avons trouvé d'autres systèmes sur cet ordinateur. Vous pouvez les conserver et choisir lequel utiliser à chaque démarrage.</translation>
         </message>
         <message>
             <source>Where should %1 go?</source>
             <translation>Où installer %1 ?</translation>
         </message>
         <message>
-            <source>Windows needs 40 GB free for this. See Before we start.</source>
-            <translation>Windows doit avoir 40 Go libres pour cela. Voir Avant de commencer.</translation>
+            <source>another system</source>
+            <extracomment>Takes the place of a name such as Windows in "Keep %1 and add %2", "Replace %1 with %2" and "We found %1 on this computer".</extracomment>
+            <translation>un autre système</translation>
         </message>
         <message>
-            <source>another system</source>
-            <extracomment>Takes the place of a name such as Windows in "Install alongside %1", "Replace %1 with %2" and "We found %1 on this computer".</extracomment>
-            <translation>un autre système</translation>
+            <source>%1 and Windows programs need %2. Give %1 more room, or turn Windows programs off in Your setup.</source>
+            <translation>%1 et les programmes Windows ont besoin de %2. Donnez plus d'espace à %1, ou désactivez les programmes Windows dans Votre configuration.</translation>
+        </message>
+        <message>
+            <source>%1 gets %2 for itself and Windows programs, and %3 for your files.</source>
+            <extracomment>%1 is Wild OS, %2 and %3 are sizes.</extracomment>
+            <translation>%1 dispose de %2 pour lui-même et les programmes Windows, et de %3 pour vos fichiers.</translation>
+        </message>
+        <message>
+            <source>%1 gets %2 for itself, and %3 for your files.</source>
+            <extracomment>%1 is Wild OS, %2 and %3 are sizes.</extracomment>
+            <translation>%1 dispose de %2 pour lui-même, et de %3 pour vos fichiers.</translation>
+        </message>
+        <message>
+            <source>%1 gets the whole disk. %2 and every file on it are erased.</source>
+            <extracomment>%1 is Wild OS, %2 the other system (Windows).</extracomment>
+            <translation>%1 prend tout le disque. %2 et tous ses fichiers sont effacés.</translation>
+        </message>
+        <message>
+            <source>%1 gets the whole disk. The other systems and every file on them are erased.</source>
+            <translation>%1 prend tout le disque. Les autres systèmes et tous leurs fichiers sont effacés.</translation>
+        </message>
+        <message>
+            <source>%1 keeps %2 and uses %3 today.</source>
+            <extracomment>%1 is the other system (Windows), %2 and %3 are sizes.</extracomment>
+            <translation>%1 garde %2 et utilise %3 aujourd'hui.</translation>
+        </message>
+        <message>
+            <source>%1 needs %2. Give it more room.</source>
+            <translation>%1 a besoin de %2. Donnez-lui plus d'espace.</translation>
+        </message>
+        <message>
+            <source>Choose partitions and what each is for. For experienced users.</source>
+            <translation>Choisissez les partitions et le rôle de chacune. Pour utilisateurs expérimentés.</translation>
+        </message>
+        <message>
+            <source>Everything on the disk is erased, the %1 already on it and your files included.</source>
+            <translation>Tout le contenu du disque est effacé, y compris le système %1 déjà présent et vos fichiers.</translation>
+        </message>
+        <message>
+            <source>Everything on the disk is erased.</source>
+            <translation>Tout le contenu du disque est effacé.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased, including %1 and every file and program on it. Copy anything you want to keep first.</source>
+            <translation>Tout le contenu de ce disque est effacé, y compris %1 et tous ses fichiers et programmes. Copiez d'abord tout ce que vous voulez garder.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased, including %1 and the %2 of files and programs on it. Copy anything you want to keep first.</source>
+            <translation>Tout le contenu de ce disque est effacé, y compris %1 et ses %2 de fichiers et de programmes. Copiez d'abord tout ce que vous voulez garder.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased.</source>
+            <translation>Tout le contenu de ce disque est effacé.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased. Copy anything you want to keep first.</source>
+            <translation>Tout le contenu de ce disque est effacé. Copiez d'abord tout ce que vous voulez garder.</translation>
+        </message>
+        <message>
+            <source>Half each</source>
+            <extracomment>Both systems get half of the disk. One of three choices side by side, so keep it short.</extracomment>
+            <translation>Moitié-moitié</translation>
+        </message>
+        <message>
+            <source>How much should %1 get?</source>
+            <translation>Quel espace donner à %1 ?</translation>
+        </message>
+        <message>
+            <source>Keep %1 and add %2</source>
+            <extracomment>%1 is the other system (Windows), %2 is Wild OS.</extracomment>
+            <translation>Garder %1 et ajouter %2</translation>
+        </message>
+        <message>
+            <source>Keep the other systems and add %1</source>
+            <translation>Garder les autres systèmes et ajouter %1</translation>
+        </message>
+        <message>
+            <source>Not available until Windows has 40 GB free. See This PC.</source>
+            <translation>Indisponible tant que Windows n'a pas 40 Go libres. Voir Ce PC.</translation>
+        </message>
+        <message>
+            <source>Not available until the Windows settings on This PC are changed.</source>
+            <translation>Indisponible tant que les réglages de Windows indiqués dans Ce PC ne sont pas modifiés.</translation>
+        </message>
+        <message>
+            <source>Nothing is erased.</source>
+            <translation>Rien n'est effacé.</translation>
+        </message>
+        <message>
+            <source>Recommended, %1</source>
+            <extracomment>%1 is a size. One of three choices side by side, so keep it short.</extracomment>
+            <translation>Recommandé, %1</translation>
+        </message>
+        <message>
+            <source>Set up disks yourself</source>
+            <translation>Configurer les disques vous-même</translation>
+        </message>
+        <message>
+            <source>Smallest, %1</source>
+            <extracomment>%1 is a size. One of three choices side by side, so keep it short.</extracomment>
+            <translation>Minimum, %1</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with %2 on it.</source>
+            <extracomment>%1 is a size, %2 the other system (Windows).</extracomment>
+            <translation>Ce PC a un seul disque de %1, avec %2 dessus.</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with no other system on it.</source>
+            <translation>Ce PC a un seul disque de %1, sans autre système dessus.</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with other systems on it.</source>
+            <translation>Ce PC a un seul disque de %1, avec d'autres systèmes dessus.</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with %2 on it.</source>
+            <extracomment>%1 is a size, %2 the other system (Windows).</extracomment>
+            <translation>C'est un disque de %1, avec %2 dessus.</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with no other system on it.</source>
+            <translation>C'est un disque de %1, sans autre système dessus.</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with other systems on it.</source>
+            <translation>C'est un disque de %1, avec d'autres systèmes dessus.</translation>
+        </message>
+        <message>
+            <source>Use the whole disk</source>
+            <translation>Utiliser tout le disque</translation>
+        </message>
+        <message>
+            <source>You pick which to use each time the PC starts. Nothing is erased.</source>
+            <translation>Vous choisissez lequel utiliser à chaque démarrage du PC. Rien n'est effacé.</translation>
         </message>
     </context>
     <context>
@@ -245,11 +293,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>%1 Mo</translation>
         </message>
         <message>
-            <source>%1, %2. Nothing changes until you press Install.</source>
-            <extracomment>%1 is the name of a disk, %2 its size. Install is the button's word, as in the footer.</extracomment>
-            <translation>%1, %2. Rien ne change tant que vous n'appuyez pas sur Installer.</translation>
-        </message>
-        <message>
             <source>%1, encrypted</source>
             <extracomment>%1 is a file system such as Btrfs.</extracomment>
             <translation>%1, chiffré</translation>
@@ -264,10 +307,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>&lt;b&gt;Sera effacé : %1.&lt;/b&gt;</translation>
         </message>
         <message>
-            <source>&lt;b&gt;Will erase: nothing.&lt;/b&gt;</source>
-            <translation>&lt;b&gt;Sera effacé : rien.&lt;/b&gt;</translation>
-        </message>
-        <message>
             <source>Add partition</source>
             <translation>Ajouter une partition</translation>
         </message>
@@ -278,10 +317,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Choose what it is for</source>
             <translation>Choisissez son usage</translation>
-        </message>
-        <message>
-            <source>Choose what this partition is for.</source>
-            <translation>Choisissez à quoi sert cette partition.</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -327,17 +362,9 @@ The installer will quit and all changes will be lost.</source>
             <translation>Nouvelle partition</translation>
         </message>
         <message>
-            <source>No partition picked</source>
-            <translation>Aucune partition choisie</translation>
-        </message>
-        <message>
             <source>Other partition (%1)</source>
             <extracomment>%1 is a file system such as ext4.</extracomment>
             <translation>Autre partition (%1)</translation>
-        </message>
-        <message>
-            <source>Pick a partition in the list or on the map, or add one in free space.</source>
-            <translation>Choisissez une partition dans la liste ou sur le schéma, ou ajoutez-en une dans l'espace libre.</translation>
         </message>
         <message>
             <source>Set up disks yourself</source>
@@ -359,11 +386,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Undo all changes</source>
             <translation>Annuler toutes les modifications</translation>
-        </message>
-        <message>
-            <source>Use for</source>
-            <extracomment>The heading over a partition's roles: Wild OS system, Your files, Swap and so on.</extracomment>
-            <translation>Utiliser pour</translation>
         </message>
         <message>
             <source>Uses the same password as the system</source>
@@ -390,10 +412,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>Windows et ses fichiers restent tels quels.</translation>
         </message>
         <message>
-            <source>Windows and its files. To make room beside it, go back and choose Install alongside Windows, or delete it here to erase it.</source>
-            <translation>Windows et ses fichiers. Pour faire de la place à côté, revenez en arrière et choisissez Installer à côté de Windows, ou supprimez-le ici pour l'effacer.</translation>
-        </message>
-        <message>
             <source>Windows data</source>
             <translation>Données Windows</translation>
         </message>
@@ -412,10 +430,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Wipes what is on it and starts afresh</source>
             <translation>Efface son contenu et repart de zéro</translation>
-        </message>
-        <message>
-            <source>Your files</source>
-            <translation>Vos fichiers</translation>
         </message>
         <message>
             <source>Your files (Home)</source>
@@ -454,12 +468,69 @@ The installer will quit and all changes will be lost.</source>
                 <numerusform>%n nouvelles partitions seront créées.</numerusform>
             </translation>
         </message>
-    </context>
-    <context>
-        <name>DiskMapView</name>
+        <message>
+            <source>%1 used</source>
+            <extracomment>%1 is a size. How full a part of the disk is.</extracomment>
+            <translation>%1 utilisés</translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <extracomment>%1 is the size of a part of the disk, %2 what is on it, such as "NTFS, encrypted" or "148 GB used".</extracomment>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>Choose what each part of the disk is for.</source>
+            <translation>Choisissez à quoi sert chaque partie du disque.</translation>
+        </message>
+        <message>
+            <source>Choose what the new partition is for.</source>
+            <translation>Choisissez à quoi sert la nouvelle partition.</translation>
+        </message>
         <message>
             <source>Free space</source>
             <translation>Espace libre</translation>
+        </message>
+        <message>
+            <source>Keep as it is</source>
+            <extracomment>On a part of the disk this install leaves alone.</extracomment>
+            <translation>Laisser tel quel</translation>
+        </message>
+        <message>
+            <source>New</source>
+            <extracomment>On a partition that this install will make.</extracomment>
+            <translation>Nouvelle</translation>
+        </message>
+        <message>
+            <source>Pick one part of the disk for the Wild OS system.</source>
+            <translation>Choisissez une partie du disque pour le système Wild OS.</translation>
+        </message>
+        <message>
+            <source>Size in GB</source>
+            <translation>Taille en Go</translation>
+        </message>
+        <message>
+            <source>Use %1 for</source>
+            <extracomment>The name of a menu, for a screen reader. %1 is a part of the disk such as Free space.</extracomment>
+            <translation>Utilisation de %1</translation>
+        </message>
+        <message>
+            <source>Wild OS wants %1 for its system. This works, but it may fill up.</source>
+            <translation>Wild OS voudrait %1 pour son système. Cela fonctionne, mais l'espace risque de se remplir.</translation>
+        </message>
+        <message numerus="yes">
+            <source>Will erase nothing, and create %n new partition(s).</source>
+            <translation>
+                <numerusform>Rien ne sera effacé, et %n nouvelle partition sera créée.</numerusform>
+                <numerusform>Rien ne sera effacé, et %n nouvelles partitions seront créées.</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Will erase nothing.</source>
+            <translation>Rien ne sera effacé.</translation>
+        </message>
+        <message>
+            <source>Windows and its files. To make room beside it, go back and choose Keep Windows and add Wild OS, or delete it here to erase it.</source>
+            <translation>Windows et ses fichiers. Pour faire de la place à côté, revenez en arrière et choisissez Garder Windows et ajouter Wild OS, ou supprimez-le ici pour l'effacer.</translation>
         </message>
     </context>
     <context>
@@ -485,7 +556,7 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>HelpWindow</name>
+        <name>HelpPanel</name>
         <message>
             <source>Help with installing</source>
             <translation>Aide à l'installation</translation>
@@ -495,20 +566,28 @@ The installer will quit and all changes will be lost.</source>
             <translation>L'installation prend environ 10 minutes. Rien ne change sur votre disque tant que vous n'appuyez pas sur Installer à la dernière étape, vous pouvez donc d'abord tout regarder.</translation>
         </message>
         <message>
-            <source>Before we start</source>
-            <translation>Avant de commencer</translation>
-        </message>
-        <message>
-            <source>Checks this computer. Amber cards are Windows settings to change in Windows before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
-            <translation>Vérifie cet ordinateur. Les cartes orange signalent des paramètres à modifier dans Windows avant que Wild OS puisse s'installer à côté. Remplacer Windows n'en demande aucun.</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>Clavier</translation>
+            <source>Language and keyboard</source>
+            <translation>Langue et clavier</translation>
         </message>
         <message>
             <source>Pick the layout printed on your keys and try it in the box. It matters for the disk password, which you type before anything else loads.</source>
             <translation>Choisissez la disposition imprimée sur vos touches et essayez-la dans le champ. Elle compte pour le mot de passe du disque, que vous saisissez avant que quoi que ce soit d'autre ne se charge.</translation>
+        </message>
+        <message>
+            <source>This PC</source>
+            <translation>Ce PC</translation>
+        </message>
+        <message>
+            <source>Checks this computer. An amber mark is a setting to change in Windows before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
+            <translation>Vérifie cet ordinateur. Un repère orange signale un paramètre à modifier dans Windows avant que Wild OS puisse s'installer à côté. Remplacer Windows n'en demande aucun.</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Votre configuration</translation>
+        </message>
+        <message>
+            <source>A few questions about how you will use this PC. Anything you skip can be set up later in Settings.</source>
+            <translation>Quelques questions sur votre façon d'utiliser ce PC. Ce que vous passez peut être configuré plus tard dans Paramètres.</translation>
         </message>
         <message>
             <source>Where to install</source>
@@ -519,48 +598,96 @@ The installer will quit and all changes will be lost.</source>
             <translation>Conservez Windows et partagez le disque, remplacez-le, ou configurez les partitions vous-même.</translation>
         </message>
         <message>
-            <source>Encryption</source>
-            <translation>Chiffrement</translation>
+            <source>Disk password</source>
+            <translation>Mot de passe du disque</translation>
         </message>
         <message>
-            <source>Your disk password locks everything when the computer is off. The recovery key is a spare way in, in case you forget the password.</source>
-            <translation>Le mot de passe du disque verrouille tout quand l'ordinateur est éteint. La clé de récupération est un accès de secours, au cas où vous oublieriez le mot de passe.</translation>
+            <source>Locks everything when the computer is off. The recovery key is a spare way in, in case you forget it.</source>
+            <translation>Verrouille tout quand l'ordinateur est éteint. La clé de récupération est un moyen d'accès de secours, au cas où vous oublieriez le mot de passe.</translation>
         </message>
         <message>
             <source>Afterwards</source>
             <translation>Ensuite</translation>
         </message>
         <message>
-            <source>When the computer restarts, Wild OS asks for your name and account, Wi-Fi and where you are, and can bring your files across from Windows.</source>
-            <translation>Au redémarrage de l'ordinateur, Wild OS vous demande votre nom et votre compte, le Wi-Fi et l'endroit où vous êtes, et peut récupérer vos fichiers depuis Windows.</translation>
+            <source>When the computer restarts, Wild OS asks for your region, Wi-Fi and account, and can bring your files across from Windows.</source>
+            <translation>Au redémarrage de l'ordinateur, Wild OS vous demande votre région, votre Wi-Fi et votre compte, et peut récupérer vos fichiers depuis Windows.</translation>
         </message>
         <message>
             <source>Which one is right for me?</source>
             <translation>Laquelle me convient ?</translation>
         </message>
         <message>
-            <source>Install alongside Windows</source>
-            <translation>Installer à côté de Windows</translation>
+            <source>Keep Windows and add Wild OS</source>
+            <translation>Garder Windows et ajouter Wild OS</translation>
         </message>
         <message>
             <source>Best if you still need Windows now and then. Both stay on the disk, and each time you switch on you pick which one starts. Windows keeps its files, and the space you give Wild OS comes from Windows' free space.</source>
             <translation>Idéal si vous avez encore besoin de Windows de temps en temps. Les deux restent sur le disque et, à chaque allumage, vous choisissez lequel démarre. Windows garde ses fichiers, et l'espace que vous donnez à Wild OS est pris sur l'espace libre de Windows.</translation>
         </message>
         <message>
-            <source>Replace Windows</source>
-            <translation>Remplacer Windows</translation>
+            <source>Replace Windows with Wild OS</source>
+            <translation>Remplacer Windows par Wild OS</translation>
         </message>
         <message>
             <source>Best if you are done with Windows. Everything on the disk is erased, so copy your files to a USB drive or online storage first. Wild OS gets the whole disk.</source>
             <translation>Idéal si vous n'avez plus besoin de Windows. Tout le contenu du disque est effacé, copiez donc d'abord vos fichiers sur un disque USB ou un stockage en ligne. Wild OS dispose de tout le disque.</translation>
         </message>
         <message>
-            <source>Something else</source>
-            <translation>Autre chose</translation>
+            <source>Set up disks yourself</source>
+            <translation>Configurer les disques vous-même</translation>
         </message>
         <message>
             <source>For people who know partitions: decide what each part of the disk is for, its size and whether it is encrypted.</source>
             <translation>Pour ceux qui connaissent les partitions : décidez à quoi sert chaque partie du disque, sa taille et si elle est chiffrée.</translation>
+        </message>
+        <message>
+            <source>Turning on virtualisation</source>
+            <translation>Activer la virtualisation</translation>
+        </message>
+        <message>
+            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
+            <translation>Les programmes Windows s'exécutent dans une copie de Windows qui a besoin de la virtualisation du processeur. C'est un réglage du micrologiciel du PC, le menu qu'il affiche avant que quoi que ce soit ne démarre. L'activer ne change rien d'autre.</translation>
+        </message>
+        <message>
+            <source>What it is called</source>
+            <translation>Comment elle s'appelle</translation>
+        </message>
+        <message>
+            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
+            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V ou SVM Mode. Elle se trouve généralement sous Advanced, CPU Configuration ou Security.</translation>
+        </message>
+        <message>
+            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
+            <translation>Redémarrez l'ordinateur. Pendant qu'il démarre, appuyez sur la touche qu'il indique pour Setup ou BIOS : souvent F2, Suppr, F10 ou Échap.</translation>
+        </message>
+        <message>
+            <source>Find the virtualisation setting and set it to Enabled.</source>
+            <translation>Trouvez le réglage de virtualisation et mettez-le sur Enabled.</translation>
+        </message>
+        <message>
+            <source>Save and exit, usually with F10, and start this installer again.</source>
+            <translation>Enregistrez et quittez, généralement avec F10, puis relancez cet installateur.</translation>
+        </message>
+        <message>
+            <source>Starting the installer in UEFI mode</source>
+            <translation>Démarrer l'installateur en mode UEFI</translation>
+        </message>
+        <message>
+            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
+            <translation>Cet installateur a été démarré à l'ancienne, en mode BIOS hérité. Wild OS s'installe très bien ainsi, mais les jeux avec anti-triche ont besoin d'un PC démarré de façon moderne, en UEFI, avec le démarrage sécurisé (Secure Boot).</translation>
+        </message>
+        <message>
+            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
+            <translation>Redémarrez l'ordinateur avec la clé USB branchée. Pendant qu'il démarre, appuyez sur la touche du menu de démarrage : souvent F12, F11, F8 ou Échap.</translation>
+        </message>
+        <message>
+            <source>Pick the USB stick's entry that starts with UEFI.</source>
+            <translation>Choisissez l'entrée de la clé USB qui commence par UEFI.</translation>
+        </message>
+        <message>
+            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
+            <translation>S'il n'y a pas d'entrée UEFI, ouvrez les paramètres du micrologiciel (souvent F2 ou Suppr), désactivez CSM ou Legacy support, enregistrez et réessayez.</translation>
         </message>
         <message>
             <source>Pausing BitLocker in Windows</source>
@@ -687,64 +814,12 @@ The installer will quit and all changes will be lost.</source>
             <translation>Démarre un peu plus vite, mais toute personne qui a votre ordinateur peut lire vos fichiers.</translation>
         </message>
         <message>
-            <source>Got it</source>
-            <translation>Compris</translation>
+            <source>The installer's log</source>
+            <translation>Journal d'installation</translation>
         </message>
         <message>
-            <source>Your setup</source>
-            <translation>Votre configuration</translation>
-        </message>
-        <message>
-            <source>A few questions about how you will use this PC. Each yes adds a screen with the details. Anything you skip can be set up later in Settings.</source>
-            <translation>Quelques questions sur la façon dont vous utiliserez ce PC. Chaque oui ajoute un écran avec les détails. Tout ce que vous passez peut être configuré plus tard dans Paramètres.</translation>
-        </message>
-        <message>
-            <source>Turning on virtualisation</source>
-            <translation>Activer la virtualisation</translation>
-        </message>
-        <message>
-            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
-            <translation>Les programmes Windows s'exécutent dans une copie de Windows qui a besoin de la virtualisation du processeur. C'est un réglage du micrologiciel du PC, le menu qu'il affiche avant que quoi que ce soit ne démarre. L'activer ne change rien d'autre.</translation>
-        </message>
-        <message>
-            <source>What it is called</source>
-            <translation>Comment elle s'appelle</translation>
-        </message>
-        <message>
-            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
-            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V ou SVM Mode. Elle se trouve généralement sous Advanced, CPU Configuration ou Security.</translation>
-        </message>
-        <message>
-            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
-            <translation>Redémarrez l'ordinateur. Pendant qu'il démarre, appuyez sur la touche qu'il indique pour Setup ou BIOS : souvent F2, Suppr, F10 ou Échap.</translation>
-        </message>
-        <message>
-            <source>Find the virtualisation setting and set it to Enabled.</source>
-            <translation>Trouvez le réglage de virtualisation et mettez-le sur Enabled.</translation>
-        </message>
-        <message>
-            <source>Save and exit, usually with F10, and start this installer again.</source>
-            <translation>Enregistrez et quittez, généralement avec F10, puis relancez cet installateur.</translation>
-        </message>
-        <message>
-            <source>Starting the installer in UEFI mode</source>
-            <translation>Démarrer l'installateur en mode UEFI</translation>
-        </message>
-        <message>
-            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
-            <translation>Cet installateur a été démarré à l'ancienne, en mode BIOS hérité. Wild OS s'installe très bien ainsi, mais les jeux avec anti-triche ont besoin d'un PC démarré de façon moderne, en UEFI, avec le démarrage sécurisé (Secure Boot).</translation>
-        </message>
-        <message>
-            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
-            <translation>Redémarrez l'ordinateur avec la clé USB branchée. Pendant qu'il démarre, appuyez sur la touche du menu de démarrage : souvent F12, F11, F8 ou Échap.</translation>
-        </message>
-        <message>
-            <source>Pick the USB stick's entry that starts with UEFI.</source>
-            <translation>Choisissez l'entrée de la clé USB qui commence par UEFI.</translation>
-        </message>
-        <message>
-            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
-            <translation>S'il n'y a pas d'entrée UEFI, ouvrez les paramètres du micrologiciel (souvent F2 ou Suppr), désactivez CSM ou Legacy support, enregistrez et réessayez.</translation>
+            <source>Close</source>
+            <translation>Fermer</translation>
         </message>
     </context>
     <context>
@@ -792,25 +867,6 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>LanguageWindow</name>
-        <message>
-            <source>Choose your language</source>
-            <translation>Choisissez votre langue</translation>
-        </message>
-        <message>
-            <source>Search languages</source>
-            <translation>Rechercher une langue</translation>
-        </message>
-        <message>
-            <source>No language matches "%1"</source>
-            <translation>Aucune langue ne correspond à « %1 »</translation>
-        </message>
-        <message>
-            <source>Done</source>
-            <translation>Terminé</translation>
-        </message>
-    </context>
-    <context>
         <name>LicenceWindow</name>
         <message>
             <source>GNU General Public License</source>
@@ -846,24 +902,16 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>PartitionRowsView</name>
-        <message>
-            <source>Keep as is</source>
-            <extracomment>On a partition this install leaves alone.</extracomment>
-            <translation>Laisser tel quel</translation>
-        </message>
-        <message>
-            <source>New</source>
-            <extracomment>On a partition that this install will make.</extracomment>
-            <translation>Nouvelle</translation>
-        </message>
-    </context>
-    <context>
         <name>PartitionSplitterWidget</name>
         <message>
             <source>%1 GB</source>
             <extracomment>A size. GB as people write it: Go in French, for instance.</extracomment>
             <translation>%1 Go</translation>
+        </message>
+        <message>
+            <source>Space kept for %1</source>
+            <extracomment>The name of a slider, for a screen reader. %1 is the other system (Windows).</extracomment>
+            <translation>Espace gardé pour %1</translation>
         </message>
     </context>
     <context>
@@ -969,15 +1017,10 @@ Il y a eu aucune sortie de la commande</translation>
         </message>
     </context>
     <context>
-        <name>WSwitch</name>
+        <name>WCheck</name>
         <message>
-            <source>On</source>
-            <extracomment>The state of a switch.</extracomment>
-            <translation>Activé</translation>
-        </message>
-        <message>
-            <source>Off</source>
-            <translation>Désactivé</translation>
+            <source>Show me how</source>
+            <translation>Me montrer comment</translation>
         </message>
     </context>
     <context>
@@ -987,40 +1030,8 @@ Il y a eu aucune sortie de la commande</translation>
             <translation>Rien n'a encore changé sur ce PC.</translation>
         </message>
         <message>
-            <source>You can still replace Windows completely without changing anything.</source>
-            <translation>Vous pouvez toujours remplacer entièrement Windows sans rien modifier.</translation>
-        </message>
-        <message>
-            <source>You can add more layouts later in Settings.</source>
-            <translation>Vous pourrez ajouter d'autres dispositions plus tard dans Paramètres.</translation>
-        </message>
-        <message>
-            <source>Every partition must have a role before you can continue.</source>
-            <translation>Chaque partition doit avoir un rôle avant de pouvoir continuer.</translation>
-        </message>
-        <message>
-            <source>Nothing changes on your disk until you press Install on the last step.</source>
-            <translation>Rien ne change sur votre disque tant que vous n'appuyez pas sur Installer à la dernière étape.</translation>
-        </message>
-        <message>
-            <source>You will create your account after the restart.</source>
-            <translation>Vous créerez votre compte après le redémarrage.</translation>
-        </message>
-        <message>
             <source>Nothing has changed yet.</source>
             <translation>Rien n'a encore changé.</translation>
-        </message>
-        <message>
-            <source>Windows stays exactly as it was. You will choose which to start each time you switch on.</source>
-            <translation>Windows reste exactement comme avant. Vous choisirez lequel démarrer à chaque allumage.</translation>
-        </message>
-        <message>
-            <source>Your other system stays exactly as it was. You will choose which to start each time you switch on.</source>
-            <translation>Votre autre système reste exactement comme avant. Vous choisirez lequel démarrer à chaque allumage.</translation>
-        </message>
-        <message>
-            <source>Keep this computer switched on until the install finishes.</source>
-            <translation>Laissez cet ordinateur allumé jusqu'à la fin de l'installation.</translation>
         </message>
         <message>
             <source>Checking</source>
@@ -1030,10 +1041,6 @@ Il y a eu aucune sortie de la commande</translation>
         <message>
             <source>Check again</source>
             <translation>Vérifier à nouveau</translation>
-        </message>
-        <message>
-            <source>Quit</source>
-            <translation>Quitter</translation>
         </message>
         <message>
             <source>Back</source>
@@ -1056,51 +1063,51 @@ Il y a eu aucune sortie de la commande</translation>
             <translation>Fermer l'installateur</translation>
         </message>
         <message>
-            <source>Later, this is under Settings, Windows apps.</source>
-            <translation>Plus tard, vous trouverez cela dans Paramètres, Applications Windows.</translation>
+            <source>You can still replace Windows without changing these.</source>
+            <translation>Vous pouvez toujours remplacer Windows sans rien changer ici.</translation>
         </message>
         <message>
-            <source>Later, this is under Settings, Gaming.</source>
-            <translation>Plus tard, vous trouverez cela dans Paramètres, Jeux.</translation>
+            <source>Accept Microsoft's terms to set Windows up straight after install.</source>
+            <translation>Acceptez les conditions de Microsoft pour configurer Windows juste après l'installation.</translation>
         </message>
         <message>
-            <source>Later, these are in the Store, under Wild OS.</source>
-            <translation>Plus tard, vous les trouverez dans le Store, sous Wild OS.</translation>
+            <source>Later, this is in Settings under Windows apps.</source>
+            <translation>Plus tard, retrouvez ceci dans Paramètres, sous Applications Windows.</translation>
         </message>
         <message>
-            <source>Anything you skip can be set up later in Settings.</source>
-            <translation>Tout ce que vous passez peut être configuré plus tard dans Paramètres.</translation>
+            <source>Later, this is in Settings under Gaming.</source>
+            <translation>Plus tard, retrouvez ceci dans Paramètres, sous Jeux.</translation>
         </message>
         <message>
-            <source>Accept Microsoft's licence terms to set Windows up straight after install.</source>
-            <translation>Acceptez les termes du contrat de licence Microsoft pour configurer Windows juste après l'installation.</translation>
+            <source>Later, these are in the Store.</source>
+            <translation>Plus tard, vous les trouverez dans le Store.</translation>
         </message>
         <message>
-            <source>Choose how Wild OS should run to continue.</source>
-            <translation>Choisissez comment Wild OS doit fonctionner pour continuer.</translation>
+            <source>Nothing changes on your disk until the last step.</source>
+            <translation>Rien ne change sur votre disque avant la dernière étape.</translation>
+        </message>
+        <message>
+            <source>You create your account after the restart.</source>
+            <translation>Vous créerez votre compte après le redémarrage.</translation>
+        </message>
+        <message>
+            <source>You can leave it running and come back.</source>
+            <translation>Vous pouvez laisser l'installation tourner et revenir plus tard.</translation>
+        </message>
+        <message>
+            <source>Save the key or write it down to carry on.</source>
+            <translation>Enregistrez la clé ou notez-la pour continuer.</translation>
+        </message>
+        <message>
+            <source>Start over</source>
+            <translation>Recommencer</translation>
         </message>
     </context>
     <context>
         <name>calamares-sidebar</name>
         <message>
-            <source>Licence</source>
-            <translation>Licence</translation>
-        </message>
-        <message>
-            <source>Before we start</source>
-            <translation>Avant de commencer</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>Clavier</translation>
-        </message>
-        <message>
             <source>Where to install</source>
             <translation>Où installer</translation>
-        </message>
-        <message>
-            <source>Encryption</source>
-            <translation>Chiffrement</translation>
         </message>
         <message>
             <source>Install</source>
@@ -1142,183 +1149,143 @@ Il y a eu aucune sortie de la commande</translation>
             <source>Apps</source>
             <translation>Applications</translation>
         </message>
+        <message>
+            <source>Questions</source>
+            <translation>Questions</translation>
+        </message>
+        <message>
+            <source>Language and keyboard</source>
+            <translation>Langue et clavier</translation>
+        </message>
+        <message>
+            <source>Terms</source>
+            <translation>Conditions</translation>
+        </message>
+        <message>
+            <source>This PC</source>
+            <translation>Ce PC</translation>
+        </message>
+        <message>
+            <source>Disk password</source>
+            <translation>Mot de passe du disque</translation>
+        </message>
     </context>
     <context>
         <name>check-computer</name>
         <message>
             <source>Windows is using BitLocker</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Windows utilise BitLocker</translation>
         </message>
         <message>
-            <source>BitLocker is Windows' own drive encryption. To make room for Wild OS we need to resize the Windows drive, which BitLocker blocks. Pause it in Windows for one restart; Windows switches it back on afterwards.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>BitLocker est le chiffrement de lecteur intégré à Windows. Pour faire de la place à Wild OS, nous devons redimensionner le lecteur Windows, ce que BitLocker empêche. Suspendez-le dans Windows pour un redémarrage ; Windows le réactive ensuite.</translation>
-        </message>
-        <message>
-            <source>Restart into Windows and open Settings</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Redémarrez dans Windows et ouvrez Paramètres</translation>
-        </message>
-        <message>
-            <source>Go to Privacy and security, then Device encryption (or search "Manage BitLocker")</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Allez dans Confidentialité et sécurité, puis Chiffrement de l'appareil (ou recherchez « Gérer BitLocker »)</translation>
-        </message>
-        <message>
-            <source>Choose Suspend protection, then restart back into this installer</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Choisissez Suspendre la protection, puis redémarrez dans cet installateur</translation>
-        </message>
-        <message>
             <source>Windows Fast Startup is on</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Le démarrage rapide de Windows est activé</translation>
         </message>
         <message>
-            <source>This Windows setting keeps Windows half-asleep, which can damage files you open from both systems. Turning it off makes Windows start a few seconds slower.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Ce paramètre garde Windows à moitié en veille, ce qui peut endommager les fichiers que vous ouvrez depuis les deux systèmes. Sans lui, Windows démarre quelques secondes plus lentement.</translation>
-        </message>
-        <message>
-            <source>In Windows, open Control Panel, then Power Options</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Dans Windows, ouvrez le Panneau de configuration, puis Options d'alimentation</translation>
-        </message>
-        <message>
-            <source>Choose "Choose what the power buttons do"</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Choisissez « Choisir l'action des boutons d'alimentation »</translation>
-        </message>
-        <message>
-            <source>Untick "Turn on fast startup" and save</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Décochez « Activer le démarrage rapide » et enregistrez</translation>
-        </message>
-        <message>
             <source>Secure Boot is on</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Le démarrage sécurisé est activé</translation>
         </message>
         <message>
-            <source>Wild OS works with Secure Boot, so you can leave it on.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Wild OS fonctionne avec le démarrage sécurisé, vous pouvez donc le laisser activé.</translation>
-        </message>
-        <message>
             <source>Running on battery</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Fonctionne sur batterie</translation>
         </message>
         <message>
             <source>Plug the computer in before you install. If the battery runs out halfway, Wild OS will not start.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>Branchez l'ordinateur avant d'installer. Si la batterie se vide en cours de route, Wild OS ne démarrera pas.</translation>
         </message>
         <message>
             <source>Plugged in</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Branché</translation>
         </message>
         <message>
-            <source>Keep it plugged in until setup finishes.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Laissez-le branché jusqu'à la fin de l'installation.</translation>
-        </message>
-        <message>
             <source>Windows did not shut down fully</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Windows ne s'est pas arrêté complètement</translation>
         </message>
         <message>
-            <source>The Windows drive was left in the middle of something, so it is not safe to resize it yet. Shutting Windows down properly sorts this out.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Le lecteur Windows a été laissé en plein travail, il n'est donc pas encore sûr de le redimensionner. Arrêter Windows correctement règle le problème.</translation>
-        </message>
-        <message>
-            <source>Start Windows and sign in</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Lancez Windows et connectez-vous</translation>
-        </message>
-        <message>
-            <source>Hold Shift while you choose Shut down</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Maintenez Maj enfoncée pendant que vous choisissez Arrêter</translation>
-        </message>
-        <message>
-            <source>Start this installer again</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Relancez cet installateur</translation>
-        </message>
-        <message>
             <source>Enough space</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Assez d'espace</translation>
         </message>
         <message>
             <source>%1 GB free on Windows (C:). Wild OS needs 40 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>%1 Go libres sur Windows (C:). Wild OS a besoin de 40 Go.</translation>
         </message>
         <message>
             <source>Secure Boot is off</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Le démarrage sécurisé est désactivé</translation>
         </message>
         <message>
             <source>Wild OS works either way. You don't need to change it.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>Wild OS fonctionne dans les deux cas. Vous n'avez pas besoin de le modifier.</translation>
         </message>
         <message>
-            <source>This computer starts in legacy BIOS mode</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
-            <translation>Cet ordinateur démarre en mode BIOS hérité</translation>
-        </message>
-        <message>
             <source>Wild OS installs this way too. There is nothing to change.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>Wild OS s'installe aussi de cette façon. Il n'y a rien à modifier.</translation>
         </message>
         <message>
             <source>Windows (C:) is nearly full</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Windows (C:) est presque plein</translation>
         </message>
         <message>
             <source>Windows has %1 GB free. Wild OS needs 40 GB of it to sit alongside Windows.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>Windows a %1 Go libres. Wild OS a besoin de 40 Go de cet espace pour s'installer à côté de Windows.</translation>
         </message>
         <message>
-            <source>In Windows, open Settings, then System, then Storage</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Dans Windows, ouvrez Paramètres, puis Système, puis Stockage</translation>
-        </message>
-        <message>
-            <source>Use Cleanup recommendations, or move big files to another drive</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Utilisez Recommandations de nettoyage, ou déplacez les gros fichiers sur un autre lecteur</translation>
-        </message>
-        <message>
-            <source>Restart into this installer when there is 45 GB free</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Redémarrez dans cet installateur quand il y a 45 Go libres</translation>
-        </message>
-        <message>
             <source>Your %1 GB disk has room. Wild OS needs 40 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>Votre disque de %1 Go a assez de place. Wild OS a besoin de 40 Go.</translation>
         </message>
         <message>
             <source>Not enough space</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Pas assez d'espace</translation>
         </message>
         <message>
             <source>Wild OS needs a disk of at least 40 GB. The biggest one here has %1 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>Wild OS a besoin d'un disque d'au moins 40 Go. Le plus grand ici fait %1 Go.</translation>
+        </message>
+        <message>
+            <source>Windows' own drive encryption. Suspend it in Windows so its drive can be made smaller.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Le chiffrement de lecteur intégré à Windows. Suspendez-le dans Windows pour que son lecteur puisse être réduit.</translation>
+        </message>
+        <message>
+            <source>It keeps Windows half asleep, which can damage files opened from another system.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Il laisse Windows à moitié en veille, ce qui peut endommager les fichiers ouverts depuis un autre système.</translation>
+        </message>
+        <message>
+            <source>Wild OS works with it, so leave it on.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Wild OS fonctionne avec, laissez-le donc activé.</translation>
+        </message>
+        <message>
+            <source>Keep it plugged in until the install finishes.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Laissez-le branché jusqu'à la fin de l'installation.</translation>
+        </message>
+        <message>
+            <source>Its drive is still marked as in use, so it can't be made smaller yet. Shut Windows down properly first.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Son lecteur est encore marqué comme en cours d'utilisation et ne peut donc pas encore être réduit. Arrêtez d'abord Windows correctement.</translation>
+        </message>
+        <message>
+            <source>This PC starts in legacy BIOS mode</source>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
+            <translation>Ce PC démarre en mode BIOS hérité</translation>
         </message>
     </context>
     <context>
@@ -1328,16 +1295,8 @@ Il y a eu aucune sortie de la commande</translation>
             <translation>Protégez vos fichiers</translation>
         </message>
         <message>
-            <source>Wild OS encrypts the whole of its disk space. You will type this password each time the computer starts, before anything else loads.</source>
-            <translation>Wild OS chiffre tout son espace disque. Vous saisirez ce mot de passe à chaque démarrage de l'ordinateur, avant que quoi que ce soit d'autre ne se charge.</translation>
-        </message>
-        <message>
             <source>Disk password</source>
             <translation>Mot de passe du disque</translation>
-        </message>
-        <message>
-            <source>Use at least 8 characters</source>
-            <translation>Utilisez au moins 8 caractères</translation>
         </message>
         <message>
             <source>Too short</source>
@@ -1381,24 +1340,40 @@ Il y a eu aucune sortie de la commande</translation>
             <translation>Créer une clé de récupération</translation>
         </message>
         <message>
-            <source>A one-off code to save or write down, in case you ever forget the password. Recommended.</source>
-            <translation>Un code unique à enregistrer ou à noter, au cas où vous oublieriez le mot de passe. Recommandé.</translation>
+            <source>Wild OS locks its part of the disk with a password you type each time the PC starts.</source>
+            <translation>Wild OS verrouille sa partie du disque avec un mot de passe que vous tapez à chaque démarrage du PC.</translation>
         </message>
         <message>
-            <source>Don't encrypt</source>
-            <translation>Ne pas chiffrer</translation>
+            <source>Encrypt this disk</source>
+            <translation>Chiffrer ce disque</translation>
         </message>
         <message>
-            <source>Faster to start, but anyone who gets hold of this computer or its disk can read your files. Not recommended.</source>
-            <translation>Démarre plus vite, mais toute personne qui met la main sur cet ordinateur ou son disque peut lire vos fichiers. Non recommandé.</translation>
+            <source>Recommended. Without the password, nobody can read what is on it.</source>
+            <translation>Recommandé. Sans le mot de passe, personne ne peut lire ce qu'il contient.</translation>
         </message>
         <message>
-            <source>Your files will not be encrypted. Anyone who has this computer, or takes its disk out, can read them.</source>
-            <translation>Vos fichiers ne seront pas chiffrés. Toute personne qui a cet ordinateur, ou qui retire son disque, peut les lire.</translation>
+            <source>Anyone who has this PC, or takes its disk out, can read your files.</source>
+            <translation>Toute personne qui a ce PC, ou qui en retire le disque, peut lire vos fichiers.</translation>
         </message>
         <message>
-            <source>If you lose both the password and the recovery key, nobody can get your files back, not even us. That's what keeps them safe.</source>
-            <translation>Si vous perdez à la fois le mot de passe et la clé de récupération, personne ne peut récupérer vos fichiers, pas même nous. C'est ce qui les protège.</translation>
+            <source>Use at least 8 characters.</source>
+            <translation>Utilisez au moins 8 caractères.</translation>
+        </message>
+        <message>
+            <source>A spare way in if you forget the password. You save it or write it down at the end.</source>
+            <translation>Un moyen d'accès de secours si vous oubliez le mot de passe. Vous l'enregistrez ou la notez à la fin.</translation>
+        </message>
+        <message>
+            <source>If you lose both the password and the recovery key, nobody can get your files back, not even us.</source>
+            <translation>Si vous perdez à la fois le mot de passe et la clé de récupération, personne ne peut récupérer vos fichiers, pas même nous.</translation>
+        </message>
+        <message>
+            <source>If you lose the password, nobody can get your files back, not even us.</source>
+            <translation>Si vous perdez le mot de passe, personne ne peut récupérer vos fichiers, pas même nous.</translation>
+        </message>
+        <message>
+            <source>You can't turn encryption on later without installing again.</source>
+            <translation>Vous ne pourrez pas activer le chiffrement plus tard sans refaire l'installation.</translation>
         </message>
     </context>
     <context>
@@ -1408,24 +1383,8 @@ Il y a eu aucune sortie de la commande</translation>
             <translation>Wild OS est installé</translation>
         </message>
         <message>
-            <source>Restart now. Next you'll create your account and join Wi-Fi.</source>
-            <translation>Redémarrez maintenant. Vous créerez ensuite votre compte et vous connecterez au Wi-Fi.</translation>
-        </message>
-        <message>
-            <source>Remove the USB stick, then restart. Next you'll create your account, join Wi-Fi and bring your files across.</source>
-            <translation>Retirez la clé USB, puis redémarrez. Vous créerez ensuite votre compte, vous connecterez au Wi-Fi et récupérerez vos fichiers.</translation>
-        </message>
-        <message>
-            <source>Remove the USB stick, then restart. Next you'll create your account and join Wi-Fi.</source>
-            <translation>Retirez la clé USB, puis redémarrez. Vous créerez ensuite votre compte et vous connecterez au Wi-Fi.</translation>
-        </message>
-        <message>
             <source>Your recovery key</source>
             <translation>Votre clé de récupération</translation>
-        </message>
-        <message>
-            <source>It unlocks the disk if you forget your disk password. This is the only time it is shown, and it is not kept on this computer.</source>
-            <translation>Elle déverrouille le disque si vous oubliez son mot de passe. C'est la seule fois où elle est affichée, et elle n'est pas conservée sur cet ordinateur.</translation>
         </message>
         <message>
             <source>Save to a USB stick</source>
@@ -1436,42 +1395,8 @@ Il y a eu aucune sortie de la commande</translation>
             <translation>Je l'ai notée</translation>
         </message>
         <message>
-            <source>Plug in a USB stick, then press Look again.</source>
-            <translation>Branchez une clé USB, puis appuyez sur Chercher à nouveau.</translation>
-        </message>
-        <message>
-            <source>Save it on:</source>
-            <extracomment>Followed by a button for each USB drive.</extracomment>
-            <translation>L'enregistrer sur :</translation>
-        </message>
-        <message>
-            <source>%1 (%2)</source>
-            <extracomment>The name of a USB drive and its size.</extracomment>
-            <translation>%1 (%2)</translation>
-        </message>
-        <message>
             <source>Look again</source>
             <translation>Chercher à nouveau</translation>
-        </message>
-        <message>
-            <source>Cancel</source>
-            <translation>Annuler</translation>
-        </message>
-        <message>
-            <source>When the computer starts you'll see a menu to choose Wild OS or Windows.</source>
-            <translation>Au démarrage de l'ordinateur, un menu vous permettra de choisir Wild OS ou Windows.</translation>
-        </message>
-        <message>
-            <source>When the computer starts you'll see a menu to choose Wild OS or your other system.</source>
-            <translation>Au démarrage de l'ordinateur, un menu vous permettra de choisir Wild OS ou votre autre système.</translation>
-        </message>
-        <message>
-            <source>You wrote down your recovery key. Keep it somewhere other than this computer.</source>
-            <translation>Vous avez noté votre clé de récupération. Gardez-la ailleurs que sur cet ordinateur.</translation>
-        </message>
-        <message>
-            <source>Your recovery key was saved. Keep it somewhere other than this computer.</source>
-            <translation>Votre clé de récupération a été enregistrée. Gardez-la ailleurs que sur cet ordinateur.</translation>
         </message>
         <message>
             <source>The recovery key could not be added, so only your disk password unlocks the disk.</source>
@@ -1482,12 +1407,109 @@ Il y a eu aucune sortie de la commande</translation>
             <translation>L'installation ne s'est pas terminée</translation>
         </message>
         <message>
-            <source>Something went wrong partway through. The details below show where it stopped.</source>
-            <translation>Un problème est survenu en cours de route. Les détails ci-dessous montrent où elle s'est arrêtée.</translation>
+            <source>One thing before you restart. Keep this key somewhere other than this PC.</source>
+            <translation>Une chose avant de redémarrer. Gardez cette clé ailleurs que sur ce PC.</translation>
         </message>
         <message>
-            <source>A full log is saved as installation.log in the live session's Home folder.</source>
-            <translation>Un journal complet est enregistré sous le nom installation.log dans le dossier personnel de la session d'essai.</translation>
+            <source>Restart now. Next you create your account and join Wi-Fi.</source>
+            <translation>Redémarrez maintenant. Ensuite, vous créerez votre compte et vous connecterez au Wi-Fi.</translation>
+        </message>
+        <message>
+            <source>Take the USB stick out, then restart. Next you create your account, join Wi-Fi and bring your files across.</source>
+            <translation>Retirez la clé USB, puis redémarrez. Ensuite, vous créerez votre compte, vous connecterez au Wi-Fi et récupérerez vos fichiers.</translation>
+        </message>
+        <message>
+            <source>Take the USB stick out, then restart. Next you create your account and join Wi-Fi.</source>
+            <translation>Retirez la clé USB, puis redémarrez. Ensuite, vous créerez votre compte et vous connecterez au Wi-Fi.</translation>
+        </message>
+        <message>
+            <source>It unlocks the disk if you forget your password. This is the only time it is shown.</source>
+            <translation>Elle déverrouille le disque si vous oubliez votre mot de passe. C'est la seule fois où elle est affichée.</translation>
+        </message>
+        <message>
+            <source>%1, plugged in</source>
+            <extracomment>Beside the name of a USB stick. %1 is its size.</extracomment>
+            <translation>%1, branchée</translation>
+        </message>
+        <message>
+            <source>Save here</source>
+            <translation>Enregistrer ici</translation>
+        </message>
+        <message>
+            <source>No USB stick found</source>
+            <translation>Aucune clé USB trouvée</translation>
+        </message>
+        <message>
+            <source>Plug one in, other than the one Wild OS is on, then press Look again.</source>
+            <translation>Branchez-en une, autre que celle de Wild OS, puis appuyez sur Rechercher à nouveau.</translation>
+        </message>
+        <message>
+            <source>You wrote down your recovery key.</source>
+            <translation>Vous avez noté votre clé de récupération.</translation>
+        </message>
+        <message>
+            <source>Your recovery key was saved to the USB stick.</source>
+            <translation>Votre clé de récupération a été enregistrée sur la clé USB.</translation>
+        </message>
+        <message>
+            <source>When the PC starts, a menu lets you choose Wild OS or Windows.</source>
+            <translation>Au démarrage du PC, un menu vous permet de choisir Wild OS ou Windows.</translation>
+        </message>
+        <message>
+            <source>When the PC starts, a menu lets you choose Wild OS or your other system.</source>
+            <translation>Au démarrage du PC, un menu vous permet de choisir Wild OS ou votre autre système.</translation>
+        </message>
+        <message>
+            <source>It stopped while preparing the disk. Nothing was added to the start-up menu.</source>
+            <translation>L'installation s'est arrêtée pendant la préparation du disque. Rien n'a été ajouté au menu de démarrage.</translation>
+        </message>
+        <message>
+            <source>It stopped while locking the disk with your password. Nothing was added to the start-up menu.</source>
+            <translation>L'installation s'est arrêtée pendant le verrouillage du disque avec votre mot de passe. Rien n'a été ajouté au menu de démarrage.</translation>
+        </message>
+        <message>
+            <source>It stopped while copying system files. Nothing was added to the start-up menu.</source>
+            <translation>L'installation s'est arrêtée pendant la copie des fichiers système. Rien n'a été ajouté au menu de démarrage.</translation>
+        </message>
+        <message>
+            <source>It stopped while applying your choices. Nothing was added to the start-up menu.</source>
+            <translation>L'installation s'est arrêtée pendant l'application de vos choix. Rien n'a été ajouté au menu de démarrage.</translation>
+        </message>
+        <message>
+            <source>It stopped while setting up the start-up menu.</source>
+            <translation>L'installation s'est arrêtée pendant la configuration du menu de démarrage.</translation>
+        </message>
+        <message>
+            <source>What went wrong</source>
+            <translation>Ce qui s'est passé</translation>
+        </message>
+        <message>
+            <source>What to try</source>
+            <translation>À essayer</translation>
+        </message>
+        <message>
+            <source>Use a different USB port, or make the stick again on another computer, then start over.</source>
+            <translation>Utilisez un autre port USB, ou recréez la clé sur un autre ordinateur, puis recommencez.</translation>
+        </message>
+        <message>
+            <source>Start over. If it stops in the same place, ask for help at wildos.io and send the log.</source>
+            <translation>Recommencez. Si l'installation s'arrête au même endroit, demandez de l'aide sur wildos.io et envoyez le journal.</translation>
+        </message>
+        <message>
+            <source>Full details</source>
+            <translation>Tous les détails</translation>
+        </message>
+        <message>
+            <source>Saved as installation.log in the Home folder of this session.</source>
+            <translation>Enregistré sous le nom installation.log dans le dossier personnel de cette session.</translation>
+        </message>
+        <message>
+            <source>The log says what the installer did, step by step.</source>
+            <translation>Le journal indique ce que le programme d'installation a fait, étape par étape.</translation>
+        </message>
+        <message>
+            <source>Open the log</source>
+            <translation>Ouvrir le journal</translation>
         </message>
     </context>
     <context>
@@ -1549,41 +1571,49 @@ Il y a eu aucune sortie de la commande</translation>
     <context>
         <name>keyboardq</name>
         <message>
-            <source>Choose your keyboard</source>
-            <translation>Choisissez votre clavier</translation>
-        </message>
-        <message>
-            <source>We picked this from your language. Try typing below to check it matches the keys on your keyboard.</source>
-            <translation>Nous l'avons choisi d'après votre langue. Essayez de taper ci-dessous pour vérifier qu'il correspond aux touches de votre clavier.</translation>
-        </message>
-        <message>
-            <source>Detected from your language</source>
-            <translation>Détecté d'après votre langue</translation>
-        </message>
-        <message>
-            <source>For Apple keyboards</source>
-            <translation>Pour les claviers Apple</translation>
-        </message>
-        <message>
             <source>Search layouts</source>
             <translation>Rechercher une disposition</translation>
-        </message>
-        <message>
-            <source>Search keyboard layouts</source>
-            <translation>Rechercher des dispositions de clavier</translation>
         </message>
         <message>
             <source>No layout matches "%1"</source>
             <translation>Aucune disposition ne correspond à « %1 »</translation>
         </message>
         <message>
-            <source>Try it</source>
-            <translation>Essayez-le</translation>
+            <source>Choose your language and keyboard</source>
+            <translation>Choisissez votre langue et votre clavier</translation>
         </message>
         <message>
-            <source>Type here, for example %1</source>
+            <source>Wild OS uses these from now on, and after it is installed.</source>
+            <translation>Wild OS les utilise dès maintenant, et une fois installé.</translation>
+        </message>
+        <message>
+            <source>Language</source>
+            <translation>Langue</translation>
+        </message>
+        <message>
+            <source>Search languages</source>
+            <translation>Rechercher une langue</translation>
+        </message>
+        <message>
+            <source>No language matches "%1"</source>
+            <translation>Aucune langue ne correspond à « %1 »</translation>
+        </message>
+        <message>
+            <source>Keyboard</source>
+            <translation>Clavier</translation>
+        </message>
+        <message>
+            <source>Try your keys</source>
+            <translation>Essayez vos touches</translation>
+        </message>
+        <message>
+            <source>Type a few letters and symbols, for example %1</source>
             <extracomment>%1 is a few characters whose keys differ between layouts.</extracomment>
-            <translation>Tapez ici, par exemple %1</translation>
+            <translation>Tapez quelques lettres et symboles, par exemple %1</translation>
+        </message>
+        <message>
+            <source>Your disk password is typed with this keyboard, so check the symbols you use in it.</source>
+            <translation>Le mot de passe de votre disque se tape avec ce clavier, vérifiez donc les symboles que vous y utilisez.</translation>
         </message>
     </context>
     <context>
@@ -1593,21 +1623,8 @@ Il y a eu aucune sortie de la commande</translation>
             <translation>Logiciel libre, sans garantie</translation>
         </message>
         <message>
-            <source>Wild OS is free and open source. Please read what that means before you install it.</source>
-            <translation>Wild OS est libre et open source. Lisez ce que cela signifie avant de l'installer.</translation>
-        </message>
-        <message>
-            <source>Language, %1</source>
-            <extracomment>Read out by a screen reader for the button that changes the language; %1 is the one in use.</extracomment>
-            <translation>Langue, %1</translation>
-        </message>
-        <message>
             <source>Yours to use, copy, change and share</source>
             <translation>À utiliser, copier, modifier et partager librement</translation>
-        </message>
-        <message>
-            <source>Wild OS is released under the GNU General Public License, version 3 or later. There is no fee and no account.</source>
-            <translation>Wild OS est publié sous la licence publique générale GNU, version 3 ou ultérieure. Il n'y a ni frais ni compte.</translation>
         </message>
         <message>
             <source>It comes as it is, with no warranty</source>
@@ -1622,10 +1639,6 @@ Il y a eu aucune sortie de la commande</translation>
             <translation>Ses créateurs ne sont pas responsables</translation>
         </message>
         <message>
-            <source>If something goes wrong, including lost files, lost work or a PC that will not start, the Wild OS project and its contributors are not responsible, as far as the law allows.</source>
-            <translation>En cas de problème, y compris la perte de fichiers ou de travail, ou un PC qui ne démarre plus, le projet Wild OS et ses contributeurs ne sont pas responsables, dans les limites permises par la loi.</translation>
-        </message>
-        <message>
             <source>Back up before you carry on</source>
             <translation>Sauvegardez avant de continuer</translation>
         </message>
@@ -1638,12 +1651,24 @@ Il y a eu aucune sortie de la commande</translation>
             <translation>Lire la licence complète</translation>
         </message>
         <message>
-            <source>Other software keeps its own terms: Brave, hardware drivers and anything you add from the Store. Windows mode needs your own Windows licence and Microsoft's terms.</source>
-            <translation>Les autres logiciels gardent leurs propres conditions : Brave, les pilotes de matériel et tout ce que vous ajoutez depuis le Store. Le mode Windows nécessite votre propre licence Windows et l'acceptation des conditions de Microsoft.</translation>
+            <source>Wild OS is free and open source. Here is what that means before you install it.</source>
+            <translation>Wild OS est libre et open source. Voici ce que cela signifie avant de l'installer.</translation>
         </message>
         <message>
-            <source>I have read this. I accept that Wild OS comes with no warranty and that I install it at my own risk.</source>
-            <translation>J'ai lu ce qui précède. J'accepte que Wild OS soit fourni sans garantie et je l'installe à mes propres risques.</translation>
+            <source>Released under the GNU General Public License, version 3 or later. No fee and no account.</source>
+            <translation>Publié sous la GNU General Public License, version 3 ou ultérieure. Sans frais et sans compte.</translation>
+        </message>
+        <message>
+            <source>If files or work are lost or a PC will not start, the project and its contributors are not responsible, as far as the law allows.</source>
+            <translation>Si des fichiers ou du travail sont perdus ou si un PC ne démarre pas, le projet et ses contributeurs ne sont pas responsables, dans les limites permises par la loi.</translation>
+        </message>
+        <message>
+            <source>I accept that Wild OS comes with no warranty and that I install it at my own risk.</source>
+            <translation>J'accepte que Wild OS soit fourni sans garantie et que je l'installe à mes propres risques.</translation>
+        </message>
+        <message>
+            <source>Other software keeps its own terms: Brave, hardware drivers and anything you add from the Store. Windows programs need your own Windows licence and Microsoft's terms.</source>
+            <translation>Les autres logiciels gardent leurs propres conditions : Brave, les pilotes matériels et tout ce que vous ajoutez depuis le Store. Les programmes Windows nécessitent votre propre licence Windows et les conditions de Microsoft.</translation>
         </message>
     </context>
     <context>
@@ -1685,10 +1710,6 @@ Il y a eu aucune sortie de la commande</translation>
             <translation>Applications</translation>
         </message>
         <message>
-            <source>A few questions. Any answer can be changed later in Settings.</source>
-            <translation>Quelques questions. Chaque réponse peut être modifiée plus tard dans Paramètres.</translation>
-        </message>
-        <message>
             <source>A real copy of Windows runs out of sight. Its programs appear in Start like any other app.</source>
             <translation>Une vraie copie de Windows s'exécute en coulisses. Ses programmes apparaissent dans Démarrer comme n'importe quelle autre application.</translation>
         </message>
@@ -1697,24 +1718,12 @@ Il y a eu aucune sortie de la commande</translation>
             <translation>Choisissez d'où viennent vos jeux. Wild OS installe les boutiques choisies et active ce dont elles ont besoin.</translation>
         </message>
         <message>
-            <source>Untick anything you don't want. It all stays in the Store.</source>
-            <translation>Décochez ce que vous ne voulez pas. Tout reste disponible dans le Store.</translation>
-        </message>
-        <message>
             <source>Do you want to run Windows programs?</source>
             <translation>Voulez-vous utiliser des programmes Windows ?</translation>
         </message>
         <message>
-            <source>Microsoft Office and other Windows programs open beside your other apps, using a real copy of Windows kept in the background.</source>
-            <translation>Microsoft Office et d'autres programmes Windows s'ouvrent à côté de vos autres applications, grâce à une vraie copie de Windows gardée en arrière-plan.</translation>
-        </message>
-        <message>
             <source>This PC has %1 GB of memory and this needs 8 GB, so it can't be turned on here.</source>
             <translation>Ce PC a %1 Go de mémoire et il en faut 8 Go, cette option ne peut donc pas être activée ici.</translation>
-        </message>
-        <message>
-            <source>Takes about 45 GB of disk, 8 GB of memory and a Windows 11 Pro licence.</source>
-            <translation>Nécessite environ 45 Go de disque, 8 Go de mémoire et une licence Windows 11 Pro.</translation>
         </message>
         <message>
             <source>Do you want to play games?</source>
@@ -1725,28 +1734,8 @@ Il y a eu aucune sortie de la commande</translation>
             <translation>Prépare ce PC pour Steam. La plupart des jeux Windows fonctionnent ici sans Windows.</translation>
         </message>
         <message>
-            <source>Takes a few minutes after install, plus disk space for the games.</source>
-            <translation>Prend quelques minutes après l'installation, plus l'espace disque pour les jeux.</translation>
-        </message>
-        <message>
-            <source>Do you want the Wild OS apps?</source>
-            <translation>Voulez-vous les applications Wild OS ?</translation>
-        </message>
-        <message>
-            <source>Wild OS comes with its own office apps: Write for documents, Tables for spreadsheets and Slides for presentations, plus Mail, Calendar and Notes. Music, Videos, PDF and Capture come either way.</source>
-            <translation>Wild OS a ses propres applications de bureautique : Write pour les documents, Tables pour les feuilles de calcul et Slides pour les présentations, plus Courrier, Calendrier et Notes. Musique, Vidéos, PDF et Capture sont inclus dans tous les cas.</translation>
-        </message>
-        <message>
-            <source>Yes, all of them</source>
-            <translation>Oui, toutes</translation>
-        </message>
-        <message>
             <source>Let me choose</source>
             <translation>Me laisser choisir</translation>
-        </message>
-        <message>
-            <source>No, keep it bare</source>
-            <translation>Non, rester au minimum</translation>
         </message>
         <message>
             <source>Which browser do you want?</source>
@@ -1797,10 +1786,6 @@ Il y a eu aucune sortie de la commande</translation>
             <translation>Désactivée dans le micrologiciel de ce PC. Il faut d'abord l'activer, cela prend une minute.</translation>
         </message>
         <message>
-            <source>Show me how</source>
-            <translation>Me montrer comment</translation>
-        </message>
-        <message>
             <source>Windows licence</source>
             <translation>Licence Windows</translation>
         </message>
@@ -1815,14 +1800,6 @@ Il y a eu aucune sortie de la commande</translation>
         <message>
             <source>This PC came with a Windows licence, so it is used. If it is for Windows Home, you will be asked for a Windows 11 Pro key during setup.</source>
             <translation>Ce PC a été livré avec une licence Windows, elle est donc utilisée. Si elle est pour Windows Famille, une clé Windows 11 Pro vous sera demandée pendant la configuration.</translation>
-        </message>
-        <message>
-            <source>No Windows licence was found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
-            <translation>Aucune licence Windows n'a été trouvée sur ce PC. Une clé Windows 11 Pro vous sera demandée pendant la configuration.</translation>
-        </message>
-        <message>
-            <source>Disk space</source>
-            <translation>Espace disque</translation>
         </message>
         <message>
             <source>Your choices</source>
@@ -1857,20 +1834,8 @@ Il y a eu aucune sortie de la commande</translation>
             <translation>Je le lancerai plus tard</translation>
         </message>
         <message>
-            <source>I accept Microsoft's licence terms for Windows 11</source>
-            <translation>J'accepte les termes du contrat de licence Microsoft pour Windows 11</translation>
-        </message>
-        <message>
             <source>I accept Microsoft's licence terms for %1</source>
             <translation>J'accepte les termes du contrat de licence Microsoft pour %1</translation>
-        </message>
-        <message>
-            <source>Where do you get your games?</source>
-            <translation>Où prenez-vous vos jeux ?</translation>
-        </message>
-        <message>
-            <source>Steam</source>
-            <translation>Steam</translation>
         </message>
         <message>
             <source>The biggest store. Most Windows games on it run here as they are.</source>
@@ -1885,14 +1850,6 @@ Il y a eu aucune sortie de la commande</translation>
             <translation>Les deux au même endroit, avec l'application Heroic.</translation>
         </message>
         <message>
-            <source>Do you play online games with anti-cheat?</source>
-            <translation>Jouez-vous à des jeux en ligne avec anti-triche ?</translation>
-        </message>
-        <message>
-            <source>Some multiplayer games only start on a PC that can prove it hasn't been tampered with. Saying yes gets this PC ready for them.</source>
-            <translation>Certains jeux multijoueurs ne démarrent que sur un PC qui peut prouver qu'il n'a pas été altéré. Répondez oui pour que ce PC soit prêt pour eux.</translation>
-        </message>
-        <message>
             <source>Started the modern way</source>
             <translation>Démarré de façon moderne</translation>
         </message>
@@ -1903,10 +1860,6 @@ Il y a eu aucune sortie de la commande</translation>
         <message>
             <source>This installer was started in UEFI mode.</source>
             <translation>Cet installateur a été démarré en mode UEFI.</translation>
-        </message>
-        <message>
-            <source>This installer was started in legacy mode, where anti-cheat can never work. Restart it in UEFI mode first.</source>
-            <translation>Cet installateur a été démarré en mode hérité, où l'anti-triche ne peut jamais fonctionner. Redémarrez-le d'abord en mode UEFI.</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -1929,10 +1882,6 @@ Il y a eu aucune sortie de la commande</translation>
             <translation>Ces jeux ont besoin d'une puce TPM 2.0 et ce PC n'en a pas.</translation>
         </message>
         <message>
-            <source>Turned on for you: 32-bit support, which Steam and many games need.</source>
-            <translation>Activée pour vous : la prise en charge du 32 bits, dont Steam et de nombreux jeux ont besoin.</translation>
-        </message>
-        <message>
             <source>No</source>
             <translation>Non</translation>
         </message>
@@ -1941,12 +1890,90 @@ Il y a eu aucune sortie de la commande</translation>
             <translation>Oui</translation>
         </message>
         <message>
-            <source>Brave is built in and blocks adverts and trackers. Any other is installed when you first sign in and becomes your default.</source>
-            <translation>Brave est intégré et bloque les publicités et les traqueurs. Tout autre navigateur est installé à votre première connexion et devient votre navigateur par défaut.</translation>
+            <source>Documents</source>
+            <translation>Documents</translation>
         </message>
         <message>
-            <source>About 45 GB, so give Wild OS at least 85 GB when you choose where to install.</source>
-            <translation>Environ 45 Go, prévoyez donc au moins 85 Go pour Wild OS quand vous choisirez où l'installer.</translation>
+            <source>Spreadsheets</source>
+            <translation>Feuilles de calcul</translation>
+        </message>
+        <message>
+            <source>Presentations</source>
+            <translation>Présentations</translation>
+        </message>
+        <message>
+            <source>Email, events, people and tasks</source>
+            <translation>E-mails, événements, contacts et tâches</translation>
+        </message>
+        <message>
+            <source>Quick notes and lists</source>
+            <translation>Notes rapides et listes</translation>
+        </message>
+        <message>
+            <source>Five questions. Any answer can be changed later in Settings.</source>
+            <translation>Cinq questions. Chaque réponse peut être modifiée plus tard dans Paramètres.</translation>
+        </message>
+        <message>
+            <source>Turn off anything you don't want. It all stays in the Store.</source>
+            <translation>Désactivez ce dont vous ne voulez pas. Tout reste disponible dans le Store.</translation>
+        </message>
+        <message>
+            <source>Such as Microsoft Office, using a real copy of Windows in the background. Takes 45 GB of disk and a Windows 11 Pro licence.</source>
+            <translation>Comme Microsoft Office, avec une vraie copie de Windows en arrière-plan. Nécessite 45 Go d'espace disque et une licence Windows 11 Pro.</translation>
+        </message>
+        <message>
+            <source>Do you want the Wild OS office apps?</source>
+            <translation>Voulez-vous les applications de bureautique de Wild OS ?</translation>
+        </message>
+        <message>
+            <source>Write, Tables, Slides, Mail and Calendar, and Notes. Music, Videos, PDF and Capture come either way.</source>
+            <translation>Write, Tables, Slides, Courrier et Calendrier, et Notes. Musique, Vidéos, PDF et Capture sont inclus dans tous les cas.</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <extracomment>The choices beside "Do you want the Wild OS office apps?"</extracomment>
+            <translation>Tout</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <extracomment>One of the choices beside "Do you want the Wild OS office apps?"</extracomment>
+            <translation>Aucune</translation>
+        </message>
+        <message>
+            <source>Brave is built in and blocks adverts and trackers.</source>
+            <translation>Brave est intégré et bloque les publicités et les traqueurs.</translation>
+        </message>
+        <message>
+            <source>%1 is installed when you first sign in and becomes your default.</source>
+            <translation>%1 est installé à votre première connexion et devient votre navigateur par défaut.</translation>
+        </message>
+        <message>
+            <source>None found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>Aucune trouvée sur ce PC. Une clé Windows 11 Pro vous sera demandée pendant la configuration.</translation>
+        </message>
+        <message>
+            <source>Read Microsoft's terms</source>
+            <translation>Lire les conditions de Microsoft</translation>
+        </message>
+        <message>
+            <source>Online games with anti-cheat</source>
+            <translation>Jeux en ligne avec anti-triche</translation>
+        </message>
+        <message>
+            <source>Some only start on a PC that can prove it hasn't been tampered with. This gets it ready for them.</source>
+            <translation>Certains ne démarrent que sur un PC capable de prouver qu'il n'a pas été altéré. Ceci le prépare pour eux.</translation>
+        </message>
+        <message>
+            <source>Can this PC do anti-cheat?</source>
+            <translation>Ce PC est-il compatible avec l'anti-triche ?</translation>
+        </message>
+        <message>
+            <source>Anti-cheat can never work in legacy mode. Restart the installer in UEFI mode first.</source>
+            <translation>L'anti-triche ne peut jamais fonctionner en mode hérité. Redémarrez d'abord le programme d'installation en mode UEFI.</translation>
+        </message>
+        <message>
+            <source>32-bit support, which Steam and many games need, is turned on for you.</source>
+            <translation>La prise en charge 32 bits, nécessaire à Steam et à de nombreux jeux, est activée pour vous.</translation>
         </message>
     </context>
     <context>
@@ -1977,12 +2004,8 @@ Il y a eu aucune sortie de la commande</translation>
         </message>
         <message>
             <source>Settings</source>
-            <extracomment>A step of the install, not the Settings app: the keyboard, language and time zone.</extracomment>
+            <extracomment>A step of the install, not the Settings app: the language, keyboard and the answers given.</extracomment>
             <translation>Paramètres</translation>
-        </message>
-        <message>
-            <source>Applying your keyboard, language and time zone</source>
-            <translation>Application du clavier, de la langue et du fuseau horaire</translation>
         </message>
         <message>
             <source>Start-up menu</source>
@@ -2035,46 +2058,6 @@ Il y a eu aucune sortie de la commande</translation>
             <translation>Progression de l'installation</translation>
         </message>
         <message>
-            <source>While you wait</source>
-            <translation>En attendant</translation>
-        </message>
-        <message>
-            <source>Secure by default</source>
-            <translation>Sécurisé par défaut</translation>
-        </message>
-        <message>
-            <source>Your disk is encrypted, and app confinement and kernel hardening are on before you ever sign in.</source>
-            <translation>Votre disque est chiffré, et le confinement des applications et le renforcement du noyau sont activés avant même votre première connexion.</translation>
-        </message>
-        <message>
-            <source>App confinement and kernel hardening are on before you ever sign in. There is nothing to set up.</source>
-            <translation>Le confinement des applications et le renforcement du noyau sont activés avant même votre première connexion. Il n'y a rien à configurer.</translation>
-        </message>
-        <message>
-            <source>Runs Windows apps</source>
-            <translation>Exécute les applications Windows</translation>
-        </message>
-        <message>
-            <source>Double-click a Windows installer and Wild OS builds a sandbox for it.</source>
-            <translation>Double-cliquez sur un programme d'installation Windows et Wild OS lui crée un bac à sable.</translation>
-        </message>
-        <message>
-            <source>Your files come too</source>
-            <translation>Vos fichiers vous suivent</translation>
-        </message>
-        <message>
-            <source>After the restart you can copy documents, photos and bookmarks across from Windows.</source>
-            <translation>Après le redémarrage, vous pourrez copier documents, photos et favoris depuis Windows.</translation>
-        </message>
-        <message>
-            <source>After the restart you can bring documents, photos and bookmarks across from a USB drive or your old computer.</source>
-            <translation>Après le redémarrage, vous pourrez récupérer documents, photos et favoris depuis un lecteur USB ou votre ancien ordinateur.</translation>
-        </message>
-        <message>
-            <source>What's happening</source>
-            <translation>Ce qui se passe</translation>
-        </message>
-        <message>
             <source>Off</source>
             <extracomment>Under the "Encryption" step of the install: it was skipped.</extracomment>
             <translation>Désactivé</translation>
@@ -2099,17 +2082,40 @@ Il y a eu aucune sortie de la commande</translation>
             <extracomment>Under the step that comes after the one the install is at.</extracomment>
             <translation>Ensuite</translation>
         </message>
+        <message>
+            <source>Applying your language, keyboard and choices</source>
+            <translation>Application de votre langue, de votre clavier et de vos choix</translation>
+        </message>
+        <message>
+            <source>Everything starts here</source>
+            <translation>Tout commence ici</translation>
+        </message>
+        <message>
+            <source>Press the Windows key and type. Start finds apps, files and settings on this PC, and nothing you type leaves it.</source>
+            <translation>Appuyez sur la touche Windows et tapez. Démarrer trouve les applications, les fichiers et les paramètres de ce PC, et rien de ce que vous tapez ne le quitte.</translation>
+        </message>
+        <message>
+            <source>Mail and calendar, built in</source>
+            <translation>Courrier et calendrier intégrés</translation>
+        </message>
+        <message>
+            <source>Add your email accounts once and your messages, events and people are together.</source>
+            <translation>Ajoutez vos comptes de messagerie une seule fois et retrouvez vos messages, vos événements et vos contacts au même endroit.</translation>
+        </message>
+        <message>
+            <source>Open the files you have</source>
+            <translation>Ouvrez les fichiers que vous avez</translation>
+        </message>
+        <message>
+            <source>Tables, Write and Slides open and save Excel, Word and PowerPoint files.</source>
+            <translation>Tables, Write et Slides ouvrent et enregistrent les fichiers Excel, Word et PowerPoint.</translation>
+        </message>
     </context>
     <context>
         <name>summaryq</name>
         <message>
-            <source>this disk, %1</source>
-            <extracomment>Takes the place of %1 in "Alongside Windows on %1", "In place of Windows on %1", "The whole of %1" and "Partitions you set up on %1". Its own %1 is a size such as 500 GB.</extracomment>
-            <translation>ce disque, %1</translation>
-        </message>
-        <message>
             <source>%1, %2</source>
-            <extracomment>The name of a disk and its size. It takes the place of %1 in "Alongside Windows on %1" and the like.</extracomment>
+            <extracomment>The name of a disk and its size.</extracomment>
             <translation>%1, %2</translation>
         </message>
         <message>
@@ -2117,17 +2123,9 @@ Il y a eu aucune sortie de la commande</translation>
             <translation>Prêt à installer</translation>
         </message>
         <message>
-            <source>Check everything below. This is the last step before anything on your disk changes.</source>
-            <translation>Vérifiez tout ci-dessous. C'est la dernière étape avant que quoi que ce soit ne change sur votre disque.</translation>
-        </message>
-        <message>
             <source>%1 GB</source>
             <extracomment>A size. GB as people write it: Go in French, for instance.</extracomment>
             <translation>%1 Go</translation>
-        </message>
-        <message>
-            <source>%1, encrypted with your disk password</source>
-            <translation>%1, chiffré avec le mot de passe du disque</translation>
         </message>
         <message>
             <source>%1, not encrypted</source>
@@ -2139,28 +2137,8 @@ Il y a eu aucune sortie de la commande</translation>
             <translation>Emplacement</translation>
         </message>
         <message>
-            <source>Alongside Windows on %1</source>
-            <translation>À côté de Windows sur %1</translation>
-        </message>
-        <message>
-            <source>Alongside the other system on %1</source>
-            <translation>À côté de l'autre système sur %1</translation>
-        </message>
-        <message>
-            <source>Windows</source>
-            <translation>Windows</translation>
-        </message>
-        <message>
             <source>Other system</source>
             <translation>Autre système</translation>
-        </message>
-        <message>
-            <source>Shrinks to %1. Its files and programs stay exactly as they are.</source>
-            <translation>Réduit à %1. Ses fichiers et ses programmes restent exactement comme avant.</translation>
-        </message>
-        <message>
-            <source>Wild OS</source>
-            <translation>Wild OS</translation>
         </message>
         <message>
             <source>Will erase</source>
@@ -2172,66 +2150,13 @@ Il y a eu aucune sortie de la commande</translation>
             <translation>Rien</translation>
         </message>
         <message>
-            <source>In place of Windows on %1</source>
-            <translation>À la place de Windows sur %1</translation>
-        </message>
-        <message>
-            <source>The whole of %1</source>
-            <translation>La totalité de %1</translation>
-        </message>
-        <message>
-            <source>Erased, with all its files and programs.</source>
-            <translation>Effacé, avec tous ses fichiers et programmes.</translation>
-        </message>
-        <message>
             <source>Everything on this disk</source>
             <translation>Tout le contenu de ce disque</translation>
-        </message>
-        <message>
-            <source>Partitions you set up on %1</source>
-            <translation>Partitions que vous avez configurées sur %1</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>Clavier</translation>
-        </message>
-        <message>
-            <source>Windows %1</source>
-            <extracomment>%1 is a size. Shown in a bar that draws how the disk is shared.</extracomment>
-            <translation>Windows %1</translation>
-        </message>
-        <message>
-            <source>Other system %1</source>
-            <translation>Autre système %1</translation>
-        </message>
-        <message>
-            <source>Wild OS %1, encrypted</source>
-            <translation>Wild OS %1, chiffré</translation>
-        </message>
-        <message>
-            <source>Wild OS %1</source>
-            <translation>Wild OS %1</translation>
         </message>
         <message>
             <source>Change</source>
             <extracomment>A link beside a row of the summary, back to where it was chosen.</extracomment>
             <translation>Modifier</translation>
-        </message>
-        <message>
-            <source>Takes about 10 minutes. Keep the computer plugged in.</source>
-            <translation>Prend environ 10 minutes. Laissez l'ordinateur branché.</translation>
-        </message>
-        <message>
-            <source>Takes about 10 minutes. Keep the computer plugged in; you can keep using this trial while it installs.</source>
-            <translation>Prend environ 10 minutes. Laissez l'ordinateur branché ; vous pouvez continuer à utiliser cette version d'essai pendant l'installation.</translation>
-        </message>
-        <message>
-            <source>Steam</source>
-            <translation>Steam</translation>
-        </message>
-        <message>
-            <source>Heroic</source>
-            <translation>Heroic</translation>
         </message>
         <message>
             <source>Anti-cheat</source>
@@ -2242,32 +2167,12 @@ Il y a eu aucune sortie de la commande</translation>
             <translation>Programmes Windows</translation>
         </message>
         <message>
-            <source>%1 and Music, Videos, PDF and Capture, without the office apps</source>
-            <translation>%1 et Musique, Vidéos, PDF et Capture, sans les applications de bureautique</translation>
-        </message>
-        <message>
             <source>%1 and %2 of the 5 office apps</source>
             <translation>%1 et %2 des 5 applications de bureautique</translation>
         </message>
         <message>
-            <source>%1 and all the Wild OS apps</source>
-            <translation>%1 et toutes les applications Wild OS</translation>
-        </message>
-        <message>
             <source>Comes with</source>
             <translation>Inclus</translation>
-        </message>
-        <message>
-            <source>Runs</source>
-            <translation>Mode</translation>
-        </message>
-        <message>
-            <source>Light on memory</source>
-            <translation>Économe en mémoire</translation>
-        </message>
-        <message>
-            <source>Full experience</source>
-            <translation>Expérience complète</translation>
         </message>
         <message>
             <source>After you sign in</source>
@@ -2281,44 +2186,107 @@ Il y a eu aucune sortie de la commande</translation>
             <source>Nothing more to set up</source>
             <translation>Plus rien à configurer</translation>
         </message>
+        <message>
+            <source>This is the last step before anything on your disk changes.</source>
+            <translation>C'est la dernière étape avant toute modification de votre disque.</translation>
+        </message>
+        <message>
+            <source>%1, without the office apps</source>
+            <translation>%1, sans les applications de bureautique</translation>
+        </message>
+        <message>
+            <source>%1 and all the office apps</source>
+            <translation>%1 et toutes les applications de bureautique</translation>
+        </message>
+        <message>
+            <source>%1, light on memory</source>
+            <extracomment>%1 is what is installed, such as "Brave and all the office apps". "full experience" is how Wild OS runs.</extracomment>
+            <translation>%1, économe en mémoire</translation>
+        </message>
+        <message>
+            <source>%1, full experience</source>
+            <translation>%1, expérience complète</translation>
+        </message>
+        <message>
+            <source>Beside Windows, which shrinks to %1</source>
+            <translation>À côté de Windows, qui est réduit à %1</translation>
+        </message>
+        <message>
+            <source>Beside the other system, which shrinks to %1</source>
+            <translation>À côté de l'autre système, qui est réduit à %1</translation>
+        </message>
+        <message>
+            <source>In place of Windows</source>
+            <translation>À la place de Windows</translation>
+        </message>
+        <message>
+            <source>The whole disk</source>
+            <translation>Le disque entier</translation>
+        </message>
+        <message>
+            <source>The partitions you set up</source>
+            <translation>Les partitions que vous avez configurées</translation>
+        </message>
+        <message>
+            <source>%1, encrypted</source>
+            <extracomment>%1 is where Wild OS goes, such as "In place of Windows".</extracomment>
+            <translation>%1, chiffré</translation>
+        </message>
+        <message>
+            <source>Including Windows and all its files and programs.</source>
+            <translation>Y compris Windows et tous ses fichiers et programmes.</translation>
+        </message>
+        <message>
+            <source>Including the other system and all its files.</source>
+            <translation>Y compris l'autre système et tous ses fichiers.</translation>
+        </message>
+        <message>
+            <source>Language</source>
+            <translation>Langue</translation>
+        </message>
+        <message>
+            <source>%1, %2 keyboard</source>
+            <extracomment>The language, then the name of a keyboard layout.</extracomment>
+            <translation>%1, clavier %2</translation>
+        </message>
+        <message>
+            <source>Takes about 10 minutes. Keep the PC plugged in.</source>
+            <translation>Prend environ 10 minutes. Laissez le PC branché.</translation>
+        </message>
     </context>
     <context>
         <name>welcomeq</name>
         <message>
-            <source>Before we start</source>
-            <translation>Avant de commencer</translation>
-        </message>
-        <message>
             <source>Checking this computer.</source>
             <translation>Vérification de cet ordinateur.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. One thing in Windows needs changing before Wild OS can safely sit alongside it.</source>
-            <translation>Nous avons vérifié cet ordinateur. Un élément doit être modifié dans Windows avant que Wild OS puisse s'installer à côté sans risque.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Two things in Windows need changing before Wild OS can safely sit alongside it.</source>
-            <translation>Nous avons vérifié cet ordinateur. Deux éléments doivent être modifiés dans Windows avant que Wild OS puisse s'installer à côté sans risque.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Three things in Windows need changing before Wild OS can safely sit alongside it.</source>
-            <translation>Nous avons vérifié cet ordinateur. Trois éléments doivent être modifiés dans Windows avant que Wild OS puisse s'installer à côté sans risque.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. One thing needs your attention.</source>
-            <translation>Nous avons vérifié cet ordinateur. Un point demande votre attention.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Everything is ready for Wild OS.</source>
-            <translation>Nous avons vérifié cet ordinateur. Tout est prêt pour Wild OS.</translation>
         </message>
         <message>
             <source>Wild OS cannot be installed on this computer</source>
             <translation>Wild OS ne peut pas être installé sur cet ordinateur</translation>
         </message>
         <message>
-            <source>Show me how</source>
-            <translation>Me montrer comment</translation>
+            <source>This PC</source>
+            <translation>Ce PC</translation>
+        </message>
+        <message>
+            <source>One thing in Windows needs changing before Wild OS can sit beside it. Replacing Windows needs no change.</source>
+            <translation>Une chose doit être modifiée dans Windows avant que Wild OS puisse s'installer à côté. Remplacer Windows ne demande aucune modification.</translation>
+        </message>
+        <message>
+            <source>Two things in Windows need changing before Wild OS can sit beside it. Replacing Windows needs neither.</source>
+            <translation>Deux choses doivent être modifiées dans Windows avant que Wild OS puisse s'installer à côté. Remplacer Windows n'en demande aucune.</translation>
+        </message>
+        <message>
+            <source>Three things in Windows need changing before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
+            <translation>Trois choses doivent être modifiées dans Windows avant que Wild OS puisse s'installer à côté. Remplacer Windows n'en demande aucune.</translation>
+        </message>
+        <message>
+            <source>One thing needs your attention.</source>
+            <translation>Un point demande votre attention.</translation>
+        </message>
+        <message>
+            <source>Everything is ready for Wild OS.</source>
+            <translation>Tout est prêt pour Wild OS.</translation>
         </message>
     </context>
 </TS>

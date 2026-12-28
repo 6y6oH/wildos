@@ -1,21 +1,20 @@
-/* Wild OS installer step list, the left side of the sheet.
+/* The installer's step list, the left side of the sheet.
  *
  * Calamares has one entry per module, more than people need to see, so
  * several modules share a step here. The ranges follow the sequence in
- * settings.conf and must change with it: notesqml@licence, welcomeq and
- * localeq (no page), keyboardq, notesqml@setup, partition,
+ * settings.conf and must change with it: keyboardq, notesqml@licence,
+ * welcomeq and localeq (no page), notesqml@setup, partition,
  * notesqml@encryption, then summaryq, the install itself and finishedq.
  *
  * Your setup (notesqml@setup) is one module showing up to four screens.
- * Each yes there that needs details adds its screen here as a step, with
- * `sub` naming the screen (Installer.setupPage).
+ * Their names show under the step while the person is in it, so the list
+ * keeps its seven steps whatever is answered (Installer.setupPages).
  */
 import io.calamares.ui 1.0
 import io.calamares.core 1.0
 
 import QtQuick
 import QtQuick.Layouts
-import QtQuick.Window
 import QtQuick.Templates as T
 import WildOS.UI as UI
 import WildOS.Installer
@@ -24,7 +23,7 @@ Rectangle {
     id: sideBar
 
     // Calamares takes the panel's width from here (see setDimension()).
-    implicitWidth: 260
+    implicitWidth: 248
     color: Qt.rgba(9 / 255, 11 / 255, 15 / 255, 0.28)
     topLeftRadius: 20
     bottomLeftRadius: 20
@@ -35,208 +34,97 @@ Rectangle {
     readonly property int encryptionStep: 6
     readonly property int installStep: 8
     readonly property int finishedStep: 9
-    readonly property var setupPages: Installer.setupPages
-    readonly property var steps: {
-        var names = { ask: qsTr("Your setup"), win: qsTr("Windows programs"), game: qsTr("Games"), apps: qsTr("Apps") };
-        var out = [
-            { label: qsTr("Licence"), first: 0, last: 0 },
-            { label: qsTr("Before we start"), first: 1, last: 2 },
-            { label: qsTr("Keyboard"), first: 3, last: 3 }
-        ];
-        for (var i = 0; i < setupPages.length; ++i)
-            out.push({ label: names[setupPages[i]], first: setupStep, last: setupStep, sub: setupPages[i], order: i });
-        out.push({ label: qsTr("Where to install"), first: diskStep, last: diskStep },
-                 { label: qsTr("Encryption"), first: encryptionStep, last: encryptionStep },
-                 { label: qsTr("Install"), first: 7, last: finishedStep });
-        return out;
-    }
-    readonly property int setupOrder: Math.max(0, setupPages.indexOf(Installer.setupPage))
+    // The step of the list each step of Calamares belongs to.
+    readonly property var shownAs: [0, 1, 2, 2, 3, 4, 5, 6, 6, 6]
+    readonly property var setupNames: ({ ask: qsTr("Questions"), win: qsTr("Windows programs"), game: qsTr("Games"), apps: qsTr("Apps") })
 
     Rectangle {
         anchors.top: parent.top
         anchors.bottom: parent.bottom
         anchors.right: parent.right
         width: 1
-        color: Qt.rgba(1, 1, 1, 0.07)
+        color: UI.Style.borderSubtle
     }
 
-    ColumnLayout {
+    UI.StepList {
         anchors.fill: parent
-        anchors.leftMargin: 22
-        anchors.rightMargin: 22
-        anchors.topMargin: 32
-        anchors.bottomMargin: 26
-        spacing: 28
+        title: qsTr("Install Wild OS")
+        logo: Qt.resolvedUrl("mark.png")
+        current: sideBar.shownAs[Math.max(0, Math.min(sideBar.current, sideBar.finishedStep))]
+        finished: sideBar.current === sideBar.finishedStep && Installer.finished !== null && !Installer.finished.failed
+        steps: [
+            { label: qsTr("Language and keyboard") },
+            { label: qsTr("Terms") },
+            { label: qsTr("This PC") },
+            { label: qsTr("Your setup"), subs: Installer.setupPages.map(id => ({ label: sideBar.setupNames[id], current: id === Installer.setupPage })) },
+            { label: qsTr("Where to install") },
+            { label: qsTr("Disk password") },
+            { label: qsTr("Install") }
+        ]
 
-        RowLayout {
-            spacing: 12
-
-            Image {
-                source: "mark.png"
-                Layout.preferredWidth: 30
-                Layout.preferredHeight: 30
-                sourceSize: Qt.size(60, 60)
-                fillMode: Image.PreserveAspectFit
-                smooth: true
-                mipmap: true
-            }
-            Text {
-                text: qsTr("Install Wild OS")
-                color: "#eef1f8"
-                font.family: "Albert Sans"
-                font.pixelSize: 17
-                font.weight: UI.Style.weightSemiBold
-                Layout.fillWidth: true
-                wrapMode: Text.WordWrap
-                maximumLineCount: 2
-                elide: Text.ElideRight
-            }
+        SideLink {
+            text: sideBar.current === sideBar.diskStep ? qsTr("Help choosing") : qsTr("Get help")
+            iconName: "help"
+            onClicked: Installer.openHelp(sideBar.current === sideBar.diskStep ? "choosing"
+                                          : sideBar.current === sideBar.encryptionStep ? "encryption" : "general",
+                                          Qt.resolvedUrl("HelpPanel.qml"))
         }
 
-        ColumnLayout {
-            spacing: 4
-            Layout.fillWidth: true
-
-            Repeater {
-                model: sideBar.steps
-
-                Rectangle {
-                    id: row
-                    required property var modelData
-                    required property int index
-                    readonly property bool inSetup: modelData.sub !== undefined && sideBar.current === sideBar.setupStep
-                    readonly property bool isCurrent: inSetup ? modelData.order === sideBar.setupOrder
-                                                              : sideBar.current >= modelData.first && sideBar.current <= modelData.last
-                    // The finished page is the end of the last step: it is done then.
-                    readonly property bool isDone: (inSetup && modelData.order < sideBar.setupOrder)
-                                                   || sideBar.current > modelData.last
-                                                   || (sideBar.current === sideBar.finishedStep && modelData.last === sideBar.finishedStep
-                                                       && Installer.finished !== null && !Installer.finished.failed)
-
-                    Layout.fillWidth: true
-                    height: 40
-                    radius: 8
-                    color: isCurrent ? Qt.rgba(1, 1, 1, 0.09) : "transparent"
-                    Accessible.role: Accessible.ListItem
-                    Accessible.name: modelData.label
-
-                    RowLayout {
-                        anchors.fill: parent
-                        anchors.leftMargin: 10
-                        anchors.rightMargin: 10
-                        spacing: 12
-
-                        Rectangle {
-                            Layout.preferredWidth: 22
-                            Layout.preferredHeight: 22
-                            radius: 11
-                            color: row.isCurrent ? "#8fb4ff" : (row.isDone ? Qt.rgba(143 / 255, 180 / 255, 1, 0.25) : "transparent")
-                            border.width: (row.isCurrent || row.isDone) ? 0 : 1.5
-                            border.color: Qt.rgba(232 / 255, 236 / 255, 248 / 255, 0.45)
-
-                            Text {
-                                anchors.centerIn: parent
-                                visible: !row.isDone
-                                text: row.index + 1
-                                color: row.isCurrent ? "#0f1530" : "#eef1f8"
-                                font.family: "Albert Sans"
-                                font.pixelSize: 11
-                                font.weight: row.isCurrent ? UI.Style.weightBold : UI.Style.weightRegular
-                            }
-                            WIcon {
-                                anchors.centerIn: parent
-                                width: 12
-                                height: 12
-                                visible: row.isDone
-                                strokeWidth: 3
-                                stroke: row.isCurrent ? "#0f1530" : "#b9cfff"
-                                path: "M5 12l5 5 9-10"
-                            }
-                        }
-
-                        Text {
-                            Layout.fillWidth: true
-                            text: row.modelData.label
-                            wrapMode: Text.WordWrap
-                            maximumLineCount: 2
-                            elide: Text.ElideRight
-                            color: row.isCurrent ? "#eef1f8" : Qt.rgba(232 / 255, 236 / 255, 248 / 255, row.isDone ? 0.8 : 0.75)
-                            font.family: "Albert Sans"
-                            font.pixelSize: 13
-                            font.weight: row.isCurrent ? UI.Style.weightSemiBold : UI.Style.weightRegular
-                        }
-                    }
-                }
-            }
+        // Only distribution developers run Calamares with -d, and they need a way into the debug window.
+        SideLink {
+            visible: typeof debug !== "undefined" && debug.enabled
+            text: qsTr("Debug information")
+            iconName: "list"
+            onClicked: debug.toggle()
         }
 
-        Item {
-            Layout.fillHeight: true
-        }
-
-        ColumnLayout {
-            Layout.fillWidth: true
-            spacing: 14
-
-            SideLink {
-                text: sideBar.current === sideBar.diskStep ? qsTr("Help choosing") : qsTr("Get help")
-                iconPath: "M21 12a9 9 0 1 1-18 0a9 9 0 1 1 18 0 M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5v.7 M12 16.6v0.4"
-                onClicked: help.openOn(sideBar.current === sideBar.diskStep ? "choosing"
-                                       : sideBar.current === sideBar.encryptionStep ? "encryption" : "general")
-            }
-
-            // Only distribution developers run Calamares with -d, and they need a way into the debug window.
-            SideLink {
-                visible: typeof debug !== "undefined" && debug.enabled
-                text: qsTr("Debug information")
-                iconPath: "M4 6h16 M4 12h16 M4 18h10"
-                onClicked: debug.toggle()
-            }
-
-            SideLink {
-                visible: sideBar.current < sideBar.installStep
-                text: qsTr("Close the installer")
-                iconPath: "M6 6l12 12 M18 6L6 18"
-                onClicked: ViewManager.quit()
-            }
+        SideLink {
+            visible: sideBar.current < sideBar.installStep
+            text: qsTr("Close the installer")
+            iconName: "cross"
+            // Nothing has been chosen on the first page, so nothing is asked.
+            onClicked: sideBar.current === 0 ? Installer.quitNow() : ViewManager.quit()
         }
     }
 
     // A link with an icon.
     component SideLink: T.AbstractButton {
         id: link
-        property string iconPath
+        property string iconName
 
         Layout.fillWidth: true
-        implicitHeight: Math.max(20, implicitContentHeight)
-        // Qt hands the first link focus when the sheet is clicked, which
-        // would show a ring nobody asked for; the pages hold the focus.
-        focusPolicy: Qt.NoFocus
+        implicitHeight: Math.max(28, implicitContentHeight + 8)
+        leftPadding: 4
+        rightPadding: 4
         hoverEnabled: true
+        focusPolicy: Qt.TabFocus
         Accessible.role: Accessible.Link
+        Accessible.name: text
 
-        contentItem: RowLayout {
-            spacing: 8
-            WIcon {
-                Layout.preferredWidth: 15
-                Layout.preferredHeight: 15
-                strokeWidth: 2
-                stroke: link.hovered ? "#ffffff" : UI.Style.accentText
-                path: link.iconPath
+        HoverHandler {
+            cursorShape: Qt.PointingHandCursor
+        }
+
+        background: Item {
+            UI.FocusRing {
+                visible: link.visualFocus
+                targetRadius: UI.Style.radiusXs
             }
-            Text {
+        }
+        contentItem: RowLayout {
+            spacing: 9
+            UI.Icon {
+                name: link.iconName
+                color: UI.Style.accentText
+            }
+            UI.Label {
                 Layout.fillWidth: true
-                wrapMode: Text.WordWrap
+                wrapMode: Text.Wrap
                 maximumLineCount: 2
-                elide: Text.ElideRight
                 text: link.text
-                color: link.hovered ? "#ffffff" : UI.Style.accentText
-                font.family: UI.Style.fontFamily
-                font.letterSpacing: UI.Style.tracking(13)
-                font.pixelSize: 13
+                color: UI.Style.accentText
+                font.underline: link.hovered
             }
         }
     }
-
-    HelpWindow { id: help }
 }

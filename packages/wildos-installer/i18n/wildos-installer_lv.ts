@@ -38,24 +38,10 @@ The installer will quit and all changes will be lost.</source>
             <translation>%1 šajā diskā jau ir instalēta. Instalējot vēlreiz, tā tiek aizstāta kopā ar visu pārējo diskā.</translation>
         </message>
         <message>
-            <source>%1 is using %2 of its space</source>
-            <extracomment>%1 is the other system (Windows), %2 a size such as 120 GB.</extracomment>
-            <translation>%1 izmanto %2 no savas vietas</translation>
-        </message>
-        <message>
-            <source>%1, %2</source>
-            <extracomment>%1 is the name of a disk, %2 its size.</extracomment>
-            <translation>%1, %2</translation>
-        </message>
-        <message>
             <source>Bootloader location:</source>
             <comment>@label</comment>
             <extracomment>Wild OS says "Install the boot loader on:" instead. Translate that, not the text above.</extracomment>
             <translation>Instalēt sāknēšanas ielādētāju šeit:</translation>
-        </message>
-        <message>
-            <source>Choose disks and partitions yourself. For experienced users.</source>
-            <translation>Izvēlieties diskus un nodalījumus pašrocīgi. Pieredzējušiem lietotājiem.</translation>
         </message>
         <message>
             <source>EFI system partition:</source>
@@ -64,57 +50,9 @@ The installer will quit and all changes will be lost.</source>
             <translation>Startēšanas nodalījums:</translation>
         </message>
         <message>
-            <source>Erases the whole disk, %1 and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>Izdzēš visu disku, ieskaitot %1 un jūsu failus. Vispirms nokopējiet drošā vietā visu, ko vēlaties paturēt.</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk, the %1 already on it and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>Izdzēš visu disku, ieskaitot tajā jau esošo %1 un jūsu failus. Vispirms nokopējiet drošā vietā visu, ko vēlaties paturēt.</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk, the other systems and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>Izdzēš visu disku, ieskaitot pārējās sistēmas un jūsu failus. Vispirms nokopējiet drošā vietā visu, ko vēlaties paturēt.</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk. Copy anything you want to keep somewhere safe first.</source>
-            <translation>Izdzēš visu disku. Vispirms nokopējiet drošā vietā visu, ko vēlaties paturēt.</translation>
-        </message>
-        <message>
-            <source>Install alongside %1</source>
-            <translation>Instalēt, saglabājot %1</translation>
-        </message>
-        <message>
-            <source>Install alongside the other systems</source>
-            <translation>Instalēt, saglabājot pārējās sistēmas</translation>
-        </message>
-        <message>
-            <source>Keeps %1 and all your files. Drag the divider to share the space.</source>
-            <translation>Saglabā %1 un visus jūsu failus. Velciet atdalītāju, lai sadalītu vietu.</translation>
-        </message>
-        <message>
-            <source>Keeps them and all your files. Drag the divider to share the space.</source>
-            <translation>Saglabā tās un visus jūsu failus. Velciet atdalītāju, lai sadalītu vietu.</translation>
-        </message>
-        <message>
             <source>No swap</source>
             <comment>@label</comment>
             <translation>Bez mijmaiņas</translation>
-        </message>
-        <message>
-            <source>Not available until Windows is shut down fully. See Before we start.</source>
-            <translation>Nav pieejams, kamēr Windows nav pilnībā izslēgta. Skatiet „Pirms sākam“.</translation>
-        </message>
-        <message>
-            <source>Not available while BitLocker is on in Windows. See Before we start.</source>
-            <translation>Nav pieejams, kamēr sistēmā Windows ir ieslēgts BitLocker. Skatiet „Pirms sākam“.</translation>
-        </message>
-        <message>
-            <source>Not available while Windows Fast Startup is on. See Before we start.</source>
-            <translation>Nav pieejams, kamēr ir ieslēgta Windows ātrā startēšana. Skatiet „Pirms sākam“.</translation>
-        </message>
-        <message>
-            <source>Planning to use Windows mode? Give %1 100 GB or more.</source>
-            <translation>Plānojat izmantot Windows režīmu? Atvēliet %1 vismaz 100 GB.</translation>
         </message>
         <message>
             <source>Replace %1 with %2</source>
@@ -124,10 +62,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Replace a partition</source>
             <translation>Aizstāt nodalījumu</translation>
-        </message>
-        <message>
-            <source>Replace everything on this disk</source>
-            <translation>Aizstāt visu šajā diskā</translation>
         </message>
         <message>
             <source>Replaces a partition with %1.</source>
@@ -140,18 +74,10 @@ The installer will quit and all changes will be lost.</source>
             <translation>&amp;Disks</translation>
         </message>
         <message>
-            <source>Something else</source>
-            <translation>Kaut kas cits</translation>
-        </message>
-        <message>
             <source>Swap to file</source>
             <comment>@label</comment>
             <extracomment>Wild OS says "Swap file" instead. Translate that, not the text above.</extracomment>
             <translation>Mijmaiņas fails</translation>
-        </message>
-        <message>
-            <source>There is no other system on this disk, so %1 can use all of it.</source>
-            <translation>Šajā diskā nav citas sistēmas, tāpēc %1 var izmantot to visu.</translation>
         </message>
         <message>
             <source>This storage device already has an operating system on it, but the partition table &lt;strong&gt;%1&lt;/strong&gt; is different from the needed &lt;strong&gt;%2&lt;/strong&gt;.&lt;br/&gt;</source>
@@ -174,33 +100,155 @@ The installer will quit and all changes will be lost.</source>
             <translation>Šajā datorā atradām %1, taču %2 nevar atbrīvot sev vietu līdzās. Iespējams, trūkst brīvas vietas vai disks ir bloķēts ar BitLocker.</translation>
         </message>
         <message>
-            <source>We found %1 on this computer. To keep it, first change the Windows settings listed in Before we start.</source>
-            <translation>Šajā datorā atradām %1. Lai to saglabātu, vispirms mainiet Windows iestatījumus, kas uzskaitīti sadaļā „Pirms sākam“.</translation>
-        </message>
-        <message>
-            <source>We found %1 on this computer. You can keep it and choose which one to use each time you start up.</source>
-            <translation>Šajā datorā atradām %1. Varat to paturēt un katrā startēšanas reizē izvēlēties, ko izmantot.</translation>
-        </message>
-        <message>
             <source>We found other systems on this computer, but %1 cannot make room beside them.</source>
             <translation>Šajā datorā atradām citas sistēmas, taču %1 nevar atbrīvot sev vietu līdzās tām.</translation>
-        </message>
-        <message>
-            <source>We found other systems on this computer. You can keep them and choose which one to use each time you start up.</source>
-            <translation>Šajā datorā atradām citas sistēmas. Varat tās paturēt un katrā startēšanas reizē izvēlēties, ko izmantot.</translation>
         </message>
         <message>
             <source>Where should %1 go?</source>
             <translation>Kur instalēt %1?</translation>
         </message>
         <message>
-            <source>Windows needs 40 GB free for this. See Before we start.</source>
-            <translation>Šim nolūkam sistēmā Windows vajag 40 GB brīvas vietas. Skatiet „Pirms sākam“.</translation>
+            <source>another system</source>
+            <extracomment>Takes the place of a name such as Windows in "Keep %1 and add %2", "Replace %1 with %2" and "We found %1 on this computer".</extracomment>
+            <translation>citu sistēmu</translation>
         </message>
         <message>
-            <source>another system</source>
-            <extracomment>Takes the place of a name such as Windows in "Install alongside %1", "Replace %1 with %2" and "We found %1 on this computer".</extracomment>
-            <translation>citu sistēmu</translation>
+            <source>%1 and Windows programs need %2. Give %1 more room, or turn Windows programs off in Your setup.</source>
+            <translation>%1 un Windows programmām vajag %2. Piešķiriet %1 vairāk vietas vai izslēdziet Windows programmas solī „Iestatīšana“.</translation>
+        </message>
+        <message>
+            <source>%1 gets %2 for itself and Windows programs, and %3 for your files.</source>
+            <extracomment>%1 is Wild OS, %2 and %3 are sizes.</extracomment>
+            <translation>%1 saņem %2 sev un Windows programmām un %3 jūsu failiem.</translation>
+        </message>
+        <message>
+            <source>%1 gets %2 for itself, and %3 for your files.</source>
+            <extracomment>%1 is Wild OS, %2 and %3 are sizes.</extracomment>
+            <translation>%1 saņem %2 sev un %3 jūsu failiem.</translation>
+        </message>
+        <message>
+            <source>%1 gets the whole disk. %2 and every file on it are erased.</source>
+            <extracomment>%1 is Wild OS, %2 the other system (Windows).</extracomment>
+            <translation>%1 saņem visu disku. %2 un visi šīs sistēmas faili tiek izdzēsti.</translation>
+        </message>
+        <message>
+            <source>%1 gets the whole disk. The other systems and every file on them are erased.</source>
+            <translation>%1 saņem visu disku. Pārējās sistēmas un visi to faili tiek izdzēsti.</translation>
+        </message>
+        <message>
+            <source>%1 keeps %2 and uses %3 today.</source>
+            <extracomment>%1 is the other system (Windows), %2 and %3 are sizes.</extracomment>
+            <translation>%1 patur %2 un šodien izmanto %3.</translation>
+        </message>
+        <message>
+            <source>%1 needs %2. Give it more room.</source>
+            <translation>%1 vajag %2. Piešķiriet vairāk vietas.</translation>
+        </message>
+        <message>
+            <source>Choose partitions and what each is for. For experienced users.</source>
+            <translation>Izvēlieties nodalījumus un to, kam katrs paredzēts. Pieredzējušiem lietotājiem.</translation>
+        </message>
+        <message>
+            <source>Everything on the disk is erased, the %1 already on it and your files included.</source>
+            <translation>Viss diskā esošais tiek izdzēsts, ieskaitot tajā jau esošo %1 un jūsu failus.</translation>
+        </message>
+        <message>
+            <source>Everything on the disk is erased.</source>
+            <translation>Viss diskā esošais tiek izdzēsts.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased, including %1 and every file and program on it. Copy anything you want to keep first.</source>
+            <translation>Viss šajā diskā esošais tiek izdzēsts, ieskaitot %1 un visus šīs sistēmas failus un programmas. Vispirms nokopējiet visu, ko vēlaties paturēt.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased, including %1 and the %2 of files and programs on it. Copy anything you want to keep first.</source>
+            <translation>Viss šajā diskā esošais tiek izdzēsts, ieskaitot %1 un šīs sistēmas failus un programmas (%2). Vispirms nokopējiet visu, ko vēlaties paturēt.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased.</source>
+            <translation>Viss šajā diskā esošais tiek izdzēsts.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased. Copy anything you want to keep first.</source>
+            <translation>Viss šajā diskā esošais tiek izdzēsts. Vispirms nokopējiet visu, ko vēlaties paturēt.</translation>
+        </message>
+        <message>
+            <source>Half each</source>
+            <extracomment>Both systems get half of the disk. One of three choices side by side, so keep it short.</extracomment>
+            <translation>Uz pusēm</translation>
+        </message>
+        <message>
+            <source>How much should %1 get?</source>
+            <translation>Cik daudz vietas piešķirt %1?</translation>
+        </message>
+        <message>
+            <source>Keep %1 and add %2</source>
+            <extracomment>%1 is the other system (Windows), %2 is Wild OS.</extracomment>
+            <translation>Paturēt %1 un pievienot %2</translation>
+        </message>
+        <message>
+            <source>Keep the other systems and add %1</source>
+            <translation>Paturēt pārējās sistēmas un pievienot %1</translation>
+        </message>
+        <message>
+            <source>Not available until Windows has 40 GB free. See This PC.</source>
+            <translation>Nav pieejams, kamēr Windows nav 40 GB brīvas vietas. Skatiet „Šis dators“.</translation>
+        </message>
+        <message>
+            <source>Not available until the Windows settings on This PC are changed.</source>
+            <translation>Nav pieejams, kamēr nav mainīti solī „Šis dators“ norādītie Windows iestatījumi.</translation>
+        </message>
+        <message>
+            <source>Nothing is erased.</source>
+            <translation>Nekas netiek izdzēsts.</translation>
+        </message>
+        <message>
+            <source>Recommended, %1</source>
+            <extracomment>%1 is a size. One of three choices side by side, so keep it short.</extracomment>
+            <translation>Ieteicamais, %1</translation>
+        </message>
+        <message>
+            <source>Set up disks yourself</source>
+            <translation>Iestatīt diskus pašrocīgi</translation>
+        </message>
+        <message>
+            <source>Smallest, %1</source>
+            <extracomment>%1 is a size. One of three choices side by side, so keep it short.</extracomment>
+            <translation>Mazākais, %1</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with %2 on it.</source>
+            <extracomment>%1 is a size, %2 the other system (Windows).</extracomment>
+            <translation>Šajā datorā ir viens %1 disks, kurā ir %2.</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with no other system on it.</source>
+            <translation>Šajā datorā ir viens %1 disks, kurā nav citas sistēmas.</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with other systems on it.</source>
+            <translation>Šajā datorā ir viens %1 disks, kurā ir citas sistēmas.</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with %2 on it.</source>
+            <extracomment>%1 is a size, %2 the other system (Windows).</extracomment>
+            <translation>Šis ir %1 disks, kurā ir %2.</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with no other system on it.</source>
+            <translation>Šis ir %1 disks, kurā nav citas sistēmas.</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with other systems on it.</source>
+            <translation>Šis ir %1 disks, kurā ir citas sistēmas.</translation>
+        </message>
+        <message>
+            <source>Use the whole disk</source>
+            <translation>Izmantot visu disku</translation>
+        </message>
+        <message>
+            <source>You pick which to use each time the PC starts. Nothing is erased.</source>
+            <translation>Katru reizi, kad dators startējas, izvēlaties, kuru sistēmu izmantot. Nekas netiek izdzēsts.</translation>
         </message>
     </context>
     <context>
@@ -245,11 +293,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>%1 MB</translation>
         </message>
         <message>
-            <source>%1, %2. Nothing changes until you press Install.</source>
-            <extracomment>%1 is the name of a disk, %2 its size. Install is the button's word, as in the footer.</extracomment>
-            <translation>%1, %2. Nekas nemainās, kamēr nenospiežat „Instalēt“.</translation>
-        </message>
-        <message>
             <source>%1, encrypted</source>
             <extracomment>%1 is a file system such as Btrfs.</extracomment>
             <translation>%1, šifrēts</translation>
@@ -264,10 +307,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>&lt;b&gt;Tiks izdzēsts: %1.&lt;/b&gt;</translation>
         </message>
         <message>
-            <source>&lt;b&gt;Will erase: nothing.&lt;/b&gt;</source>
-            <translation>&lt;b&gt;Tiks izdzēsts: nekas.&lt;/b&gt;</translation>
-        </message>
-        <message>
             <source>Add partition</source>
             <translation>Pievienot nodalījumu</translation>
         </message>
@@ -278,10 +317,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Choose what it is for</source>
             <translation>Izvēlieties, kam tas paredzēts</translation>
-        </message>
-        <message>
-            <source>Choose what this partition is for.</source>
-            <translation>Izvēlieties, kam šis nodalījums paredzēts.</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -327,17 +362,9 @@ The installer will quit and all changes will be lost.</source>
             <translation>Jauns nodalījums</translation>
         </message>
         <message>
-            <source>No partition picked</source>
-            <translation>Nav izvēlēts neviens nodalījums</translation>
-        </message>
-        <message>
             <source>Other partition (%1)</source>
             <extracomment>%1 is a file system such as ext4.</extracomment>
             <translation>Cits nodalījums (%1)</translation>
-        </message>
-        <message>
-            <source>Pick a partition in the list or on the map, or add one in free space.</source>
-            <translation>Izvēlieties nodalījumu sarakstā vai kartē vai pievienojiet jaunu brīvajā vietā.</translation>
         </message>
         <message>
             <source>Set up disks yourself</source>
@@ -359,11 +386,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Undo all changes</source>
             <translation>Atsaukt visas izmaiņas</translation>
-        </message>
-        <message>
-            <source>Use for</source>
-            <extracomment>The heading over a partition's roles: Wild OS system, Your files, Swap and so on.</extracomment>
-            <translation>Izmantot kā</translation>
         </message>
         <message>
             <source>Uses the same password as the system</source>
@@ -398,10 +420,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>Windows un tās faili paliek tādi, kādi tie ir.</translation>
         </message>
         <message>
-            <source>Windows and its files. To make room beside it, go back and choose Install alongside Windows, or delete it here to erase it.</source>
-            <translation>Windows un tās faili. Lai atbrīvotu vietu līdzās, atgriezieties un izvēlieties „Instalēt, saglabājot Windows“ vai dzēsiet šo nodalījumu šeit, lai to izdzēstu ar visu saturu.</translation>
-        </message>
-        <message>
             <source>Windows data</source>
             <translation>Windows dati</translation>
         </message>
@@ -420,10 +438,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Wipes what is on it and starts afresh</source>
             <translation>Izdzēš visu, kas tajā ir, un sāk no jauna</translation>
-        </message>
-        <message>
-            <source>Your files</source>
-            <translation>Jūsu faili</translation>
         </message>
         <message>
             <source>Your files (Home)</source>
@@ -455,12 +469,70 @@ The installer will quit and all changes will be lost.</source>
             <source>used when memory is full, encrypted</source>
             <translation>tiek izmantota, kad atmiņa ir pilna, šifrēta</translation>
         </message>
-    </context>
-    <context>
-        <name>DiskMapView</name>
+        <message>
+            <source>%1 used</source>
+            <extracomment>%1 is a size. How full a part of the disk is.</extracomment>
+            <translation>Izmantoti %1</translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <extracomment>%1 is the size of a part of the disk, %2 what is on it, such as "NTFS, encrypted" or "148 GB used".</extracomment>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>Choose what each part of the disk is for.</source>
+            <translation>Izvēlieties, kam paredzēta katra diska daļa.</translation>
+        </message>
+        <message>
+            <source>Choose what the new partition is for.</source>
+            <translation>Izvēlieties, kam paredzēts jaunais nodalījums.</translation>
+        </message>
         <message>
             <source>Free space</source>
             <translation>Brīvā vieta</translation>
+        </message>
+        <message>
+            <source>Keep as it is</source>
+            <extracomment>On a part of the disk this install leaves alone.</extracomment>
+            <translation>Paturēt, kā ir</translation>
+        </message>
+        <message>
+            <source>New</source>
+            <extracomment>On a partition that this install will make.</extracomment>
+            <translation>Jauns</translation>
+        </message>
+        <message>
+            <source>Pick one part of the disk for the Wild OS system.</source>
+            <translation>Izvēlieties vienu diska daļu Wild OS sistēmai.</translation>
+        </message>
+        <message>
+            <source>Size in GB</source>
+            <translation>Lielums (GB)</translation>
+        </message>
+        <message>
+            <source>Use %1 for</source>
+            <extracomment>The name of a menu, for a screen reader. %1 is a part of the disk such as Free space.</extracomment>
+            <translation>Lietojums: %1</translation>
+        </message>
+        <message>
+            <source>Wild OS wants %1 for its system. This works, but it may fill up.</source>
+            <translation>Wild OS savai sistēmai vēlas %1. Tas darbosies, bet vieta var piepildīties.</translation>
+        </message>
+        <message numerus="yes">
+            <source>Will erase nothing, and create %n new partition(s).</source>
+            <translation>
+                <numerusform>Nekas netiks izdzēsts, un tiks izveidots %n jauns nodalījums.</numerusform>
+                <numerusform>Nekas netiks izdzēsts, un tiks izveidoti %n jauni nodalījumi.</numerusform>
+                <numerusform>Nekas netiks izdzēsts, un tiks izveidoti %n jaunu nodalījumu.</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Will erase nothing.</source>
+            <translation>Nekas netiks izdzēsts.</translation>
+        </message>
+        <message>
+            <source>Windows and its files. To make room beside it, go back and choose Keep Windows and add Wild OS, or delete it here to erase it.</source>
+            <translation>Windows un tās faili. Lai atbrīvotu vietu līdzās, atgriezieties un izvēlieties „Paturēt Windows un pievienot Wild OS“ vai dzēsiet šo nodalījumu šeit, lai to izdzēstu ar visu saturu.</translation>
         </message>
     </context>
     <context>
@@ -486,7 +558,7 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>HelpWindow</name>
+        <name>HelpPanel</name>
         <message>
             <source>Help with installing</source>
             <translation>Palīdzība instalēšanā</translation>
@@ -496,20 +568,28 @@ The installer will quit and all changes will be lost.</source>
             <translation>Instalēšana ilgst aptuveni 10 minūtes. Diskā nekas nemainās, kamēr pēdējā solī nenospiežat „Instalēt“, tāpēc vispirms varat visu apskatīt.</translation>
         </message>
         <message>
-            <source>Before we start</source>
-            <translation>Pirms sākam</translation>
-        </message>
-        <message>
-            <source>Checks this computer. Amber cards are Windows settings to change in Windows before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
-            <translation>Pārbauda šo datoru. Dzeltenās kartītes ir Windows iestatījumi, kas jāmaina sistēmā Windows, lai Wild OS varētu atrasties tai līdzās. Lai aizstātu Windows, neviens no tiem nav vajadzīgs.</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>Tastatūra</translation>
+            <source>Language and keyboard</source>
+            <translation>Valoda un tastatūra</translation>
         </message>
         <message>
             <source>Pick the layout printed on your keys and try it in the box. It matters for the disk password, which you type before anything else loads.</source>
             <translation>Izvēlieties izkārtojumu, kas uzdrukāts uz jūsu taustiņiem, un izmēģiniet to lodziņā. Tas ir svarīgi diska parolei, ko ievadāt, pirms tiek ielādēts jebkas cits.</translation>
+        </message>
+        <message>
+            <source>This PC</source>
+            <translation>Šis dators</translation>
+        </message>
+        <message>
+            <source>Checks this computer. An amber mark is a setting to change in Windows before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
+            <translation>Pārbauda šo datoru. Dzeltena atzīme ir iestatījums, kas jāmaina sistēmā Windows, lai Wild OS varētu būt tai līdzās. Windows aizstāšanai neviens no tiem nav vajadzīgs.</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Iestatīšana</translation>
+        </message>
+        <message>
+            <source>A few questions about how you will use this PC. Anything you skip can be set up later in Settings.</source>
+            <translation>Daži jautājumi par to, kā lietosiet šo datoru. Visu, ko izlaidīsiet, vēlāk varēs iestatīt sadaļā Iestatījumi.</translation>
         </message>
         <message>
             <source>Where to install</source>
@@ -520,48 +600,96 @@ The installer will quit and all changes will be lost.</source>
             <translation>Paturiet Windows un sadaliet disku, aizstājiet to vai iestatiet nodalījumus pašrocīgi.</translation>
         </message>
         <message>
-            <source>Encryption</source>
-            <translation>Šifrēšana</translation>
+            <source>Disk password</source>
+            <translation>Diska parole</translation>
         </message>
         <message>
-            <source>Your disk password locks everything when the computer is off. The recovery key is a spare way in, in case you forget the password.</source>
-            <translation>Kad dators ir izslēgts, diska parole visu tur bloķētu. Atkopšanas atslēga ir rezerves ceļš iekšā, ja aizmirstat paroli.</translation>
+            <source>Locks everything when the computer is off. The recovery key is a spare way in, in case you forget it.</source>
+            <translation>Bloķē visu, kad dators ir izslēgts. Atkopšanas atslēga ir rezerves piekļuves veids, ja aizmirstat paroli.</translation>
         </message>
         <message>
             <source>Afterwards</source>
             <translation>Pēc tam</translation>
         </message>
         <message>
-            <source>When the computer restarts, Wild OS asks for your name and account, Wi-Fi and where you are, and can bring your files across from Windows.</source>
-            <translation>Kad dators restartējas, Wild OS jautā jūsu vārdu un kontu, Wi-Fi un atrašanās vietu, un var pārnest jūsu failus no Windows.</translation>
+            <source>When the computer restarts, Wild OS asks for your region, Wi-Fi and account, and can bring your files across from Windows.</source>
+            <translation>Pēc datora restartēšanas Wild OS jautā reģionu, Wi-Fi un kontu un var pārnest jūsu failus no Windows.</translation>
         </message>
         <message>
             <source>Which one is right for me?</source>
             <translation>Kurš man ir piemērots?</translation>
         </message>
         <message>
-            <source>Install alongside Windows</source>
-            <translation>Instalēt, saglabājot Windows</translation>
+            <source>Keep Windows and add Wild OS</source>
+            <translation>Paturēt Windows un pievienot Wild OS</translation>
         </message>
         <message>
             <source>Best if you still need Windows now and then. Both stay on the disk, and each time you switch on you pick which one starts. Windows keeps its files, and the space you give Wild OS comes from Windows' free space.</source>
             <translation>Vislabāk, ja jums šad tad vēl vajag Windows. Abas paliek diskā, un katru reizi, ieslēdzot datoru, izvēlaties, kura startējas. Windows patur savus failus, un vieta, ko atvēlat Wild OS, tiek ņemta no Windows brīvās vietas.</translation>
         </message>
         <message>
-            <source>Replace Windows</source>
-            <translation>Aizstāt Windows</translation>
+            <source>Replace Windows with Wild OS</source>
+            <translation>Aizstāt Windows ar Wild OS</translation>
         </message>
         <message>
             <source>Best if you are done with Windows. Everything on the disk is erased, so copy your files to a USB drive or online storage first. Wild OS gets the whole disk.</source>
             <translation>Vislabāk, ja Windows jums vairs nav vajadzīga. Viss diskā tiek izdzēsts, tāpēc vispirms nokopējiet savus failus USB diskā vai tiešsaistes krātuvē. Wild OS iegūst visu disku.</translation>
         </message>
         <message>
-            <source>Something else</source>
-            <translation>Kaut kas cits</translation>
+            <source>Set up disks yourself</source>
+            <translation>Iestatīt diskus pašrocīgi</translation>
         </message>
         <message>
             <source>For people who know partitions: decide what each part of the disk is for, its size and whether it is encrypted.</source>
             <translation>Tiem, kas pārzina nodalījumus: izlemiet, kam paredzēta katra diska daļa, cik tā ir liela un vai tā ir šifrēta.</translation>
+        </message>
+        <message>
+            <source>Turning on virtualisation</source>
+            <translation>Virtualizācijas ieslēgšana</translation>
+        </message>
+        <message>
+            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
+            <translation>Windows programmas darbojas Windows kopijā, kurai vajadzīga procesora virtualizācija. Tas ir iestatījums datora programmaparatūrā, proti, izvēlnē, ko dators parāda, pirms kaut kas startē. Tā ieslēgšana neko citu nemaina.</translation>
+        </message>
+        <message>
+            <source>What it is called</source>
+            <translation>Kā to sauc</translation>
+        </message>
+        <message>
+            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
+            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V vai SVM Mode. Parasti tas atrodams sadaļā Advanced, CPU Configuration vai Security.</translation>
+        </message>
+        <message>
+            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
+            <translation>Restartējiet datoru. Kamēr tas startējas, nospiediet taustiņu, ko dators rāda pie Setup vai BIOS, bieži F2, Delete, F10 vai Esc.</translation>
+        </message>
+        <message>
+            <source>Find the virtualisation setting and set it to Enabled.</source>
+            <translation>Atrodiet virtualizācijas iestatījumu un iestatiet to uz Enabled.</translation>
+        </message>
+        <message>
+            <source>Save and exit, usually with F10, and start this installer again.</source>
+            <translation>Saglabājiet un izejiet, parasti ar F10, un vēlreiz startējiet šo instalēšanas programmu.</translation>
+        </message>
+        <message>
+            <source>Starting the installer in UEFI mode</source>
+            <translation>Instalēšanas programmas startēšana UEFI režīmā</translation>
+        </message>
+        <message>
+            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
+            <translation>Šī instalēšanas programma tika startēta vecajā veidā, mantotajā BIOS režīmā (legacy). Wild OS tā var instalēt bez problēmām, taču spēlēm ar anti-cheat vajadzīgs dators, kas startēts mūsdienīgajā veidā, proti, UEFI režīmā ar Secure Boot.</translation>
+        </message>
+        <message>
+            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
+            <translation>Restartējiet datoru ar pievienotu USB zibatmiņu. Kamēr tas startējas, nospiediet sāknēšanas izvēlnes taustiņu, bieži F12, F11, F8 vai Esc.</translation>
+        </message>
+        <message>
+            <source>Pick the USB stick's entry that starts with UEFI.</source>
+            <translation>Izvēlieties USB zibatmiņas ierakstu, kas sākas ar UEFI.</translation>
+        </message>
+        <message>
+            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
+            <translation>Ja UEFI ieraksta nav, atveriet programmaparatūras iestatījumus (bieži F2 vai Delete), izslēdziet CSM vai Legacy Support, saglabājiet un mēģiniet vēlreiz.</translation>
         </message>
         <message>
             <source>Pausing BitLocker in Windows</source>
@@ -688,64 +816,12 @@ The installer will quit and all changes will be lost.</source>
             <translation>Startējas nedaudz ātrāk, bet ikviens, kam ir jūsu dators, var lasīt jūsu failus.</translation>
         </message>
         <message>
-            <source>Got it</source>
-            <translation>Sapratu</translation>
+            <source>The installer's log</source>
+            <translation>Instalēšanas žurnāls</translation>
         </message>
         <message>
-            <source>Your setup</source>
-            <translation>Iestatīšana</translation>
-        </message>
-        <message>
-            <source>A few questions about how you will use this PC. Each yes adds a screen with the details. Anything you skip can be set up later in Settings.</source>
-            <translation>Daži jautājumi par to, kā izmantosiet šo datoru. Katra atbilde “jā” pievieno lapu ar papildinformāciju. Visu, ko izlaidīsiet, varēsiet iestatīt vēlāk sadaļā Iestatījumi.</translation>
-        </message>
-        <message>
-            <source>Turning on virtualisation</source>
-            <translation>Virtualizācijas ieslēgšana</translation>
-        </message>
-        <message>
-            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
-            <translation>Windows programmas darbojas Windows kopijā, kurai vajadzīga procesora virtualizācija. Tas ir iestatījums datora programmaparatūrā, proti, izvēlnē, ko dators parāda, pirms kaut kas startē. Tā ieslēgšana neko citu nemaina.</translation>
-        </message>
-        <message>
-            <source>What it is called</source>
-            <translation>Kā to sauc</translation>
-        </message>
-        <message>
-            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
-            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V vai SVM Mode. Parasti tas atrodams sadaļā Advanced, CPU Configuration vai Security.</translation>
-        </message>
-        <message>
-            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
-            <translation>Restartējiet datoru. Kamēr tas startējas, nospiediet taustiņu, ko dators rāda pie Setup vai BIOS, bieži F2, Delete, F10 vai Esc.</translation>
-        </message>
-        <message>
-            <source>Find the virtualisation setting and set it to Enabled.</source>
-            <translation>Atrodiet virtualizācijas iestatījumu un iestatiet to uz Enabled.</translation>
-        </message>
-        <message>
-            <source>Save and exit, usually with F10, and start this installer again.</source>
-            <translation>Saglabājiet un izejiet, parasti ar F10, un vēlreiz startējiet šo instalēšanas programmu.</translation>
-        </message>
-        <message>
-            <source>Starting the installer in UEFI mode</source>
-            <translation>Instalēšanas programmas startēšana UEFI režīmā</translation>
-        </message>
-        <message>
-            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
-            <translation>Šī instalēšanas programma tika startēta vecajā veidā, mantotajā BIOS režīmā (legacy). Wild OS tā var instalēt bez problēmām, taču spēlēm ar anti-cheat vajadzīgs dators, kas startēts mūsdienīgajā veidā, proti, UEFI režīmā ar Secure Boot.</translation>
-        </message>
-        <message>
-            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
-            <translation>Restartējiet datoru ar pievienotu USB zibatmiņu. Kamēr tas startējas, nospiediet sāknēšanas izvēlnes taustiņu, bieži F12, F11, F8 vai Esc.</translation>
-        </message>
-        <message>
-            <source>Pick the USB stick's entry that starts with UEFI.</source>
-            <translation>Izvēlieties USB zibatmiņas ierakstu, kas sākas ar UEFI.</translation>
-        </message>
-        <message>
-            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
-            <translation>Ja UEFI ieraksta nav, atveriet programmaparatūras iestatījumus (bieži F2 vai Delete), izslēdziet CSM vai Legacy Support, saglabājiet un mēģiniet vēlreiz.</translation>
+            <source>Close</source>
+            <translation>Aizvērt</translation>
         </message>
     </context>
     <context>
@@ -793,25 +869,6 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>LanguageWindow</name>
-        <message>
-            <source>Choose your language</source>
-            <translation>Izvēlieties valodu</translation>
-        </message>
-        <message>
-            <source>Search languages</source>
-            <translation>Meklēt valodas</translation>
-        </message>
-        <message>
-            <source>No language matches "%1"</source>
-            <translation>Neviena valoda neatbilst „%1“</translation>
-        </message>
-        <message>
-            <source>Done</source>
-            <translation>Gatavs</translation>
-        </message>
-    </context>
-    <context>
         <name>LicenceWindow</name>
         <message>
             <source>GNU General Public License</source>
@@ -847,24 +904,16 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>PartitionRowsView</name>
-        <message>
-            <source>Keep as is</source>
-            <extracomment>On a partition this install leaves alone.</extracomment>
-            <translation>Paturēt, kā ir</translation>
-        </message>
-        <message>
-            <source>New</source>
-            <extracomment>On a partition that this install will make.</extracomment>
-            <translation>Jauns</translation>
-        </message>
-    </context>
-    <context>
         <name>PartitionSplitterWidget</name>
         <message>
             <source>%1 GB</source>
             <extracomment>A size. GB as people write it: Go in French, for instance.</extracomment>
             <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>Space kept for %1</source>
+            <extracomment>The name of a slider, for a screen reader. %1 is the other system (Windows).</extracomment>
+            <translation>Vieta, kas paliek %1</translation>
         </message>
     </context>
     <context>
@@ -970,15 +1019,10 @@ Komanda neko neizvadīja.</translation>
         </message>
     </context>
     <context>
-        <name>WSwitch</name>
+        <name>WCheck</name>
         <message>
-            <source>On</source>
-            <extracomment>The state of a switch.</extracomment>
-            <translation>Ieslēgts</translation>
-        </message>
-        <message>
-            <source>Off</source>
-            <translation>Izslēgts</translation>
+            <source>Show me how</source>
+            <translation>Parādīt, kā</translation>
         </message>
     </context>
     <context>
@@ -988,40 +1032,8 @@ Komanda neko neizvadīja.</translation>
             <translation>Šajā datorā vēl nekas nav mainīts.</translation>
         </message>
         <message>
-            <source>You can still replace Windows completely without changing anything.</source>
-            <translation>Joprojām varat pilnībā aizstāt Windows, neko nemainot.</translation>
-        </message>
-        <message>
-            <source>You can add more layouts later in Settings.</source>
-            <translation>Vēlāk iestatījumos varat pievienot citus izkārtojumus.</translation>
-        </message>
-        <message>
-            <source>Every partition must have a role before you can continue.</source>
-            <translation>Lai varētu turpināt, katram nodalījumam jābūt lomai.</translation>
-        </message>
-        <message>
-            <source>Nothing changes on your disk until you press Install on the last step.</source>
-            <translation>Diskā nekas nemainās, kamēr pēdējā solī nenospiežat „Instalēt“.</translation>
-        </message>
-        <message>
-            <source>You will create your account after the restart.</source>
-            <translation>Kontu izveidosiet pēc restartēšanas.</translation>
-        </message>
-        <message>
             <source>Nothing has changed yet.</source>
             <translation>Vēl nekas nav mainīts.</translation>
-        </message>
-        <message>
-            <source>Windows stays exactly as it was. You will choose which to start each time you switch on.</source>
-            <translation>Windows paliek tieši tāda, kāda bija. Katru reizi, ieslēdzot datoru, izvēlēsieties, ko startēt.</translation>
-        </message>
-        <message>
-            <source>Your other system stays exactly as it was. You will choose which to start each time you switch on.</source>
-            <translation>Jūsu otra sistēma paliek tieši tāda, kāda bija. Katru reizi, ieslēdzot datoru, izvēlēsieties, ko startēt.</translation>
-        </message>
-        <message>
-            <source>Keep this computer switched on until the install finishes.</source>
-            <translation>Neizslēdziet šo datoru, līdz instalēšana ir pabeigta.</translation>
         </message>
         <message>
             <source>Checking</source>
@@ -1031,10 +1043,6 @@ Komanda neko neizvadīja.</translation>
         <message>
             <source>Check again</source>
             <translation>Pārbaudīt vēlreiz</translation>
-        </message>
-        <message>
-            <source>Quit</source>
-            <translation>Iziet</translation>
         </message>
         <message>
             <source>Back</source>
@@ -1057,51 +1065,51 @@ Komanda neko neizvadīja.</translation>
             <translation>Aizvērt instalētāju</translation>
         </message>
         <message>
-            <source>Accept Microsoft's licence terms to set Windows up straight after install.</source>
-            <translation>Lai iestatītu Windows uzreiz pēc instalēšanas, piekrītiet Microsoft licences noteikumiem.</translation>
+            <source>You can still replace Windows without changing these.</source>
+            <translation>Windows var aizstāt arī tad, ja šo nemaina.</translation>
         </message>
         <message>
-            <source>Later, this is under Settings, Windows apps.</source>
-            <translation>Vēlāk tas būs atrodams sadaļā Iestatījumi, Windows lietotnes.</translation>
+            <source>Accept Microsoft's terms to set Windows up straight after install.</source>
+            <translation>Piekrītiet Microsoft noteikumiem, lai iestatītu Windows uzreiz pēc instalēšanas.</translation>
         </message>
         <message>
-            <source>Later, this is under Settings, Gaming.</source>
-            <translation>Vēlāk tas būs atrodams sadaļā Iestatījumi, Spēles.</translation>
+            <source>Later, this is in Settings under Windows apps.</source>
+            <translation>Vēlāk tas ir sadaļā Iestatījumi, zem Windows lietotnes.</translation>
         </message>
         <message>
-            <source>Later, these are in the Store, under Wild OS.</source>
-            <translation>Vēlāk tās būs atrodamas Store sadaļā Wild OS.</translation>
+            <source>Later, this is in Settings under Gaming.</source>
+            <translation>Vēlāk tas ir sadaļā Iestatījumi, zem Spēles.</translation>
         </message>
         <message>
-            <source>Anything you skip can be set up later in Settings.</source>
-            <translation>Visu, ko izlaidīsiet, varēsiet iestatīt vēlāk sadaļā Iestatījumi.</translation>
+            <source>Later, these are in the Store.</source>
+            <translation>Vēlāk tās ir pieejamas lietotnē Store.</translation>
         </message>
         <message>
-            <source>Choose how Wild OS should run to continue.</source>
-            <translation>Lai turpinātu, izvēlieties, kā Wild OS jādarbojas.</translation>
+            <source>Nothing changes on your disk until the last step.</source>
+            <translation>Līdz pēdējam solim jūsu diskā nekas nemainās.</translation>
+        </message>
+        <message>
+            <source>You create your account after the restart.</source>
+            <translation>Kontu izveidosiet pēc restartēšanas.</translation>
+        </message>
+        <message>
+            <source>You can leave it running and come back.</source>
+            <translation>Varat atstāt to darbojamies un atgriezties vēlāk.</translation>
+        </message>
+        <message>
+            <source>Save the key or write it down to carry on.</source>
+            <translation>Lai turpinātu, saglabājiet atslēgu vai pierakstiet to.</translation>
+        </message>
+        <message>
+            <source>Start over</source>
+            <translation>Sākt no sākuma</translation>
         </message>
     </context>
     <context>
         <name>calamares-sidebar</name>
         <message>
-            <source>Licence</source>
-            <translation>Licence</translation>
-        </message>
-        <message>
-            <source>Before we start</source>
-            <translation>Pirms sākam</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>Tastatūra</translation>
-        </message>
-        <message>
             <source>Where to install</source>
             <translation>Kur instalēt</translation>
-        </message>
-        <message>
-            <source>Encryption</source>
-            <translation>Šifrēšana</translation>
         </message>
         <message>
             <source>Install</source>
@@ -1143,183 +1151,143 @@ Komanda neko neizvadīja.</translation>
             <source>Apps</source>
             <translation>Lietotnes</translation>
         </message>
+        <message>
+            <source>Questions</source>
+            <translation>Jautājumi</translation>
+        </message>
+        <message>
+            <source>Language and keyboard</source>
+            <translation>Valoda un tastatūra</translation>
+        </message>
+        <message>
+            <source>Terms</source>
+            <translation>Noteikumi</translation>
+        </message>
+        <message>
+            <source>This PC</source>
+            <translation>Šis dators</translation>
+        </message>
+        <message>
+            <source>Disk password</source>
+            <translation>Diska parole</translation>
+        </message>
     </context>
     <context>
         <name>check-computer</name>
         <message>
             <source>Windows is using BitLocker</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Windows izmanto BitLocker</translation>
         </message>
         <message>
-            <source>BitLocker is Windows' own drive encryption. To make room for Wild OS we need to resize the Windows drive, which BitLocker blocks. Pause it in Windows for one restart; Windows switches it back on afterwards.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>BitLocker ir pašas Windows diska šifrēšana. Lai atbrīvotu vietu Wild OS, mums jāmaina Windows diska izmērs, un BitLocker to bloķē. Apturiet to sistēmā Windows uz vienu restartēšanu; pēc tam Windows to atkal ieslēdz.</translation>
-        </message>
-        <message>
-            <source>Restart into Windows and open Settings</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Restartējiet sistēmā Windows un atveriet Iestatījumi</translation>
-        </message>
-        <message>
-            <source>Go to Privacy and security, then Device encryption (or search "Manage BitLocker")</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Atveriet Konfidencialitāte un drošība, tad Ierīces šifrēšana (vai meklējiet „Pārvaldīt BitLocker“)</translation>
-        </message>
-        <message>
-            <source>Choose Suspend protection, then restart back into this installer</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Izvēlieties Apturēt aizsardzību, tad restartējiet atpakaļ šajā instalētājā</translation>
-        </message>
-        <message>
             <source>Windows Fast Startup is on</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Windows ātrā startēšana ir ieslēgta</translation>
         </message>
         <message>
-            <source>This Windows setting keeps Windows half-asleep, which can damage files you open from both systems. Turning it off makes Windows start a few seconds slower.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Šis Windows iestatījums tur Windows pusmiegā, un tas var sabojāt failus, ko atverat no abām sistēmām. Ja to izslēdz, Windows startējas dažas sekundes lēnāk.</translation>
-        </message>
-        <message>
-            <source>In Windows, open Control Panel, then Power Options</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Sistēmā Windows atveriet Vadības panelis, tad Barošanas opcijas</translation>
-        </message>
-        <message>
-            <source>Choose "Choose what the power buttons do"</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Izvēlieties „Izvēlēties, ko dara barošanas pogas“</translation>
-        </message>
-        <message>
-            <source>Untick "Turn on fast startup" and save</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Noņemiet atzīmi pie „Ieslēgt ātro startēšanu“ un saglabājiet</translation>
-        </message>
-        <message>
             <source>Secure Boot is on</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Secure Boot ir ieslēgts</translation>
         </message>
         <message>
-            <source>Wild OS works with Secure Boot, so you can leave it on.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Wild OS darbojas ar Secure Boot, tāpēc varat to atstāt ieslēgtu.</translation>
-        </message>
-        <message>
             <source>Running on battery</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Darbojas no akumulatora</translation>
         </message>
         <message>
             <source>Plug the computer in before you install. If the battery runs out halfway, Wild OS will not start.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>Pirms instalēšanas pievienojiet datoru strāvai. Ja akumulators izlādēsies pusceļā, Wild OS nestartēsies.</translation>
         </message>
         <message>
             <source>Plugged in</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Pievienots strāvai</translation>
         </message>
         <message>
-            <source>Keep it plugged in until setup finishes.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Neatvienojiet no strāvas, līdz iestatīšana ir pabeigta.</translation>
-        </message>
-        <message>
             <source>Windows did not shut down fully</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Windows netika pilnībā izslēgta</translation>
         </message>
         <message>
-            <source>The Windows drive was left in the middle of something, so it is not safe to resize it yet. Shutting Windows down properly sorts this out.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Windows disks tika atstāts kādas darbības vidū, tāpēc pagaidām nav droši mainīt tā izmēru. Pareiza Windows izslēgšana to atrisina.</translation>
-        </message>
-        <message>
-            <source>Start Windows and sign in</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Startējiet Windows un pierakstieties</translation>
-        </message>
-        <message>
-            <source>Hold Shift while you choose Shut down</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Turiet nospiestu Shift, kamēr izvēlaties Izslēgt</translation>
-        </message>
-        <message>
-            <source>Start this installer again</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Vēlreiz startējiet šo instalētāju</translation>
-        </message>
-        <message>
             <source>Enough space</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Pietiek vietas</translation>
         </message>
         <message>
             <source>%1 GB free on Windows (C:). Wild OS needs 40 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>Windows (C:) ir brīvi %1 GB. Wild OS vajag 40 GB.</translation>
         </message>
         <message>
             <source>Secure Boot is off</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Secure Boot ir izslēgts</translation>
         </message>
         <message>
             <source>Wild OS works either way. You don't need to change it.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>Wild OS darbojas abējādi. Jums tas nav jāmaina.</translation>
         </message>
         <message>
-            <source>This computer starts in legacy BIOS mode</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
-            <translation>Šis dators startējas mantotajā BIOS režīmā</translation>
-        </message>
-        <message>
             <source>Wild OS installs this way too. There is nothing to change.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>Wild OS var instalēt arī šādi. Nekas nav jāmaina.</translation>
         </message>
         <message>
             <source>Windows (C:) is nearly full</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Windows (C:) ir gandrīz pilns</translation>
         </message>
         <message>
             <source>Windows has %1 GB free. Wild OS needs 40 GB of it to sit alongside Windows.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>Sistēmā Windows ir brīvi %1 GB. No tiem Wild OS vajag 40 GB, lai atrastos līdzās Windows.</translation>
         </message>
         <message>
-            <source>In Windows, open Settings, then System, then Storage</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Sistēmā Windows atveriet Iestatījumi, tad Sistēma, tad Krātuve</translation>
-        </message>
-        <message>
-            <source>Use Cleanup recommendations, or move big files to another drive</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Izmantojiet Tīrīšanas ieteikumus vai pārvietojiet lielus failus uz citu disku</translation>
-        </message>
-        <message>
-            <source>Restart into this installer when there is 45 GB free</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Restartējiet šajā instalētājā, kad ir brīvi 45 GB</translation>
-        </message>
-        <message>
             <source>Your %1 GB disk has room. Wild OS needs 40 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>Jūsu %1 GB diskā ir vieta. Wild OS vajag 40 GB.</translation>
         </message>
         <message>
             <source>Not enough space</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Nepietiek vietas</translation>
         </message>
         <message>
             <source>Wild OS needs a disk of at least 40 GB. The biggest one here has %1 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>Wild OS vajag vismaz 40 GB lielu disku. Lielākais šeit ir %1 GB.</translation>
+        </message>
+        <message>
+            <source>Windows' own drive encryption. Suspend it in Windows so its drive can be made smaller.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Pašas Windows disku šifrēšana. Apturiet to sistēmā Windows, lai tās disku varētu samazināt.</translation>
+        </message>
+        <message>
+            <source>It keeps Windows half asleep, which can damage files opened from another system.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Tas atstāj Windows pusmiegā, un tā var sabojāt failus, kas atvērti no citas sistēmas.</translation>
+        </message>
+        <message>
+            <source>Wild OS works with it, so leave it on.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Wild OS ar to darbojas, tāpēc atstājiet to ieslēgtu.</translation>
+        </message>
+        <message>
+            <source>Keep it plugged in until the install finishes.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Turiet to pievienotu strāvai, līdz instalēšana pabeigta.</translation>
+        </message>
+        <message>
+            <source>Its drive is still marked as in use, so it can't be made smaller yet. Shut Windows down properly first.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Windows disks joprojām ir atzīmēts kā lietots, tāpēc to vēl nevar samazināt. Vispirms pilnībā izslēdziet Windows.</translation>
+        </message>
+        <message>
+            <source>This PC starts in legacy BIOS mode</source>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
+            <translation>Šis dators startējas mantotajā BIOS režīmā</translation>
         </message>
     </context>
     <context>
@@ -1329,16 +1297,8 @@ Komanda neko neizvadīja.</translation>
             <translation>Aizsargājiet savus failus</translation>
         </message>
         <message>
-            <source>Wild OS encrypts the whole of its disk space. You will type this password each time the computer starts, before anything else loads.</source>
-            <translation>Wild OS šifrē visu savu vietu diskā. Šo paroli ievadīsiet katru reizi, kad dators startējas, pirms tiek ielādēts jebkas cits.</translation>
-        </message>
-        <message>
             <source>Disk password</source>
             <translation>Diska parole</translation>
-        </message>
-        <message>
-            <source>Use at least 8 characters</source>
-            <translation>Izmantojiet vismaz 8 rakstzīmes</translation>
         </message>
         <message>
             <source>Too short</source>
@@ -1382,24 +1342,40 @@ Komanda neko neizvadīja.</translation>
             <translation>Izveidot atkopšanas atslēgu</translation>
         </message>
         <message>
-            <source>A one-off code to save or write down, in case you ever forget the password. Recommended.</source>
-            <translation>Vienreizējs kods, ko saglabāt vai pierakstīt gadījumam, ja kādreiz aizmirstat paroli. Ieteicams.</translation>
+            <source>Wild OS locks its part of the disk with a password you type each time the PC starts.</source>
+            <translation>Wild OS bloķē savu diska daļu ar paroli, ko ievadāt katru reizi, kad dators startējas.</translation>
         </message>
         <message>
-            <source>Don't encrypt</source>
-            <translation>Nešifrēt</translation>
+            <source>Encrypt this disk</source>
+            <translation>Šifrēt šo disku</translation>
         </message>
         <message>
-            <source>Faster to start, but anyone who gets hold of this computer or its disk can read your files. Not recommended.</source>
-            <translation>Startējas ātrāk, bet ikviens, kas tiek pie šī datora vai tā diska, var lasīt jūsu failus. Nav ieteicams.</translation>
+            <source>Recommended. Without the password, nobody can read what is on it.</source>
+            <translation>Ieteicams. Bez paroles neviens nevar izlasīt, kas tajā ir.</translation>
         </message>
         <message>
-            <source>Your files will not be encrypted. Anyone who has this computer, or takes its disk out, can read them.</source>
-            <translation>Jūsu faili netiks šifrēti. Ikviens, kam ir šis dators vai kas izņem tā disku, var tos lasīt.</translation>
+            <source>Anyone who has this PC, or takes its disk out, can read your files.</source>
+            <translation>Ikviens, kam ir šis dators vai kas izņem tā disku, var izlasīt jūsu failus.</translation>
         </message>
         <message>
-            <source>If you lose both the password and the recovery key, nobody can get your files back, not even us. That's what keeps them safe.</source>
-            <translation>Ja pazaudējat gan paroli, gan atkopšanas atslēgu, neviens nevar atgūt jūsu failus, pat mēs ne. Tieši tas tos sargā.</translation>
+            <source>Use at least 8 characters.</source>
+            <translation>Izmantojiet vismaz 8 rakstzīmes.</translation>
+        </message>
+        <message>
+            <source>A spare way in if you forget the password. You save it or write it down at the end.</source>
+            <translation>Rezerves piekļuves veids, ja aizmirstat paroli. Atslēgu saglabāsiet vai pierakstīsiet beigās.</translation>
+        </message>
+        <message>
+            <source>If you lose both the password and the recovery key, nobody can get your files back, not even us.</source>
+            <translation>Ja pazaudēsiet gan paroli, gan atkopšanas atslēgu, neviens nevarēs atgūt jūsu failus, pat ne mēs.</translation>
+        </message>
+        <message>
+            <source>If you lose the password, nobody can get your files back, not even us.</source>
+            <translation>Ja pazaudēsiet paroli, neviens nevarēs atgūt jūsu failus, pat ne mēs.</translation>
+        </message>
+        <message>
+            <source>You can't turn encryption on later without installing again.</source>
+            <translation>Šifrēšanu nevar ieslēgt vēlāk, neinstalējot vēlreiz.</translation>
         </message>
     </context>
     <context>
@@ -1409,24 +1385,8 @@ Komanda neko neizvadīja.</translation>
             <translation>Wild OS ir instalēta</translation>
         </message>
         <message>
-            <source>Restart now. Next you'll create your account and join Wi-Fi.</source>
-            <translation>Restartējiet tagad. Pēc tam izveidosiet kontu un pievienosieties Wi-Fi.</translation>
-        </message>
-        <message>
-            <source>Remove the USB stick, then restart. Next you'll create your account, join Wi-Fi and bring your files across.</source>
-            <translation>Izņemiet USB zibatmiņu un restartējiet. Pēc tam izveidosiet kontu, pievienosieties Wi-Fi un pārnesīsiet savus failus.</translation>
-        </message>
-        <message>
-            <source>Remove the USB stick, then restart. Next you'll create your account and join Wi-Fi.</source>
-            <translation>Izņemiet USB zibatmiņu un restartējiet. Pēc tam izveidosiet kontu un pievienosieties Wi-Fi.</translation>
-        </message>
-        <message>
             <source>Your recovery key</source>
             <translation>Jūsu atkopšanas atslēga</translation>
-        </message>
-        <message>
-            <source>It unlocks the disk if you forget your disk password. This is the only time it is shown, and it is not kept on this computer.</source>
-            <translation>Tā atbloķē disku, ja aizmirstat diska paroli. Tā tiek parādīta tikai šoreiz un netiek glabāta šajā datorā.</translation>
         </message>
         <message>
             <source>Save to a USB stick</source>
@@ -1437,42 +1397,8 @@ Komanda neko neizvadīja.</translation>
             <translation>Es to pierakstīju</translation>
         </message>
         <message>
-            <source>Plug in a USB stick, then press Look again.</source>
-            <translation>Pievienojiet USB zibatmiņu un nospiediet „Meklēt vēlreiz“.</translation>
-        </message>
-        <message>
-            <source>Save it on:</source>
-            <extracomment>Followed by a button for each USB drive.</extracomment>
-            <translation>Saglabāt šeit:</translation>
-        </message>
-        <message>
-            <source>%1 (%2)</source>
-            <extracomment>The name of a USB drive and its size.</extracomment>
-            <translation>%1 (%2)</translation>
-        </message>
-        <message>
             <source>Look again</source>
             <translation>Meklēt vēlreiz</translation>
-        </message>
-        <message>
-            <source>Cancel</source>
-            <translation>Atcelt</translation>
-        </message>
-        <message>
-            <source>When the computer starts you'll see a menu to choose Wild OS or Windows.</source>
-            <translation>Kad dators startējas, redzēsiet izvēlni, kurā izvēlēties Wild OS vai Windows.</translation>
-        </message>
-        <message>
-            <source>When the computer starts you'll see a menu to choose Wild OS or your other system.</source>
-            <translation>Kad dators startējas, redzēsiet izvēlni, kurā izvēlēties Wild OS vai savu otru sistēmu.</translation>
-        </message>
-        <message>
-            <source>You wrote down your recovery key. Keep it somewhere other than this computer.</source>
-            <translation>Jūs pierakstījāt atkopšanas atslēgu. Glabājiet to citur, nevis šajā datorā vai pie tā.</translation>
-        </message>
-        <message>
-            <source>Your recovery key was saved. Keep it somewhere other than this computer.</source>
-            <translation>Atkopšanas atslēga ir saglabāta. Glabājiet to citur, nevis šajā datorā vai pie tā.</translation>
         </message>
         <message>
             <source>The recovery key could not be added, so only your disk password unlocks the disk.</source>
@@ -1483,12 +1409,109 @@ Komanda neko neizvadīja.</translation>
             <translation>Instalēšana netika pabeigta</translation>
         </message>
         <message>
-            <source>Something went wrong partway through. The details below show where it stopped.</source>
-            <translation>Pusceļā kaut kas nogāja greizi. Tālāk redzamā informācija rāda, kur tā apstājās.</translation>
+            <source>One thing before you restart. Keep this key somewhere other than this PC.</source>
+            <translation>Vēl kas pirms restartēšanas. Glabājiet šo atslēgu citur, nevis šajā datorā.</translation>
         </message>
         <message>
-            <source>A full log is saved as installation.log in the live session's Home folder.</source>
-            <translation>Pilns žurnāls ir saglabāts kā installation.log tiešraides sesijas mājas mapē.</translation>
+            <source>Restart now. Next you create your account and join Wi-Fi.</source>
+            <translation>Restartējiet tagad. Pēc tam izveidosiet kontu un pievienosieties Wi-Fi.</translation>
+        </message>
+        <message>
+            <source>Take the USB stick out, then restart. Next you create your account, join Wi-Fi and bring your files across.</source>
+            <translation>Izņemiet USB zibatmiņu un restartējiet. Pēc tam izveidosiet kontu, pievienosieties Wi-Fi un pārnesīsiet savus failus.</translation>
+        </message>
+        <message>
+            <source>Take the USB stick out, then restart. Next you create your account and join Wi-Fi.</source>
+            <translation>Izņemiet USB zibatmiņu un restartējiet. Pēc tam izveidosiet kontu un pievienosieties Wi-Fi.</translation>
+        </message>
+        <message>
+            <source>It unlocks the disk if you forget your password. This is the only time it is shown.</source>
+            <translation>Tā atbloķē disku, ja aizmirstat paroli. Tā tiek parādīta tikai šo vienu reizi.</translation>
+        </message>
+        <message>
+            <source>%1, plugged in</source>
+            <extracomment>Beside the name of a USB stick. %1 is its size.</extracomment>
+            <translation>%1, pievienota</translation>
+        </message>
+        <message>
+            <source>Save here</source>
+            <translation>Saglabāt šeit</translation>
+        </message>
+        <message>
+            <source>No USB stick found</source>
+            <translation>USB zibatmiņa nav atrasta</translation>
+        </message>
+        <message>
+            <source>Plug one in, other than the one Wild OS is on, then press Look again.</source>
+            <translation>Pievienojiet citu, nevis to, kurā ir Wild OS, un nospiediet „Meklēt vēlreiz“.</translation>
+        </message>
+        <message>
+            <source>You wrote down your recovery key.</source>
+            <translation>Jūs pierakstījāt atkopšanas atslēgu.</translation>
+        </message>
+        <message>
+            <source>Your recovery key was saved to the USB stick.</source>
+            <translation>Atkopšanas atslēga ir saglabāta USB zibatmiņā.</translation>
+        </message>
+        <message>
+            <source>When the PC starts, a menu lets you choose Wild OS or Windows.</source>
+            <translation>Kad dators startējas, izvēlnē varat izvēlēties Wild OS vai Windows.</translation>
+        </message>
+        <message>
+            <source>When the PC starts, a menu lets you choose Wild OS or your other system.</source>
+            <translation>Kad dators startējas, izvēlnē varat izvēlēties Wild OS vai otru sistēmu.</translation>
+        </message>
+        <message>
+            <source>It stopped while preparing the disk. Nothing was added to the start-up menu.</source>
+            <translation>Instalēšana apstājās, sagatavojot disku. Startēšanas izvēlnei nekas netika pievienots.</translation>
+        </message>
+        <message>
+            <source>It stopped while locking the disk with your password. Nothing was added to the start-up menu.</source>
+            <translation>Instalēšana apstājās, bloķējot disku ar jūsu paroli. Startēšanas izvēlnei nekas netika pievienots.</translation>
+        </message>
+        <message>
+            <source>It stopped while copying system files. Nothing was added to the start-up menu.</source>
+            <translation>Instalēšana apstājās, kopējot sistēmas failus. Startēšanas izvēlnei nekas netika pievienots.</translation>
+        </message>
+        <message>
+            <source>It stopped while applying your choices. Nothing was added to the start-up menu.</source>
+            <translation>Instalēšana apstājās, lietojot jūsu izvēles. Startēšanas izvēlnei nekas netika pievienots.</translation>
+        </message>
+        <message>
+            <source>It stopped while setting up the start-up menu.</source>
+            <translation>Instalēšana apstājās, iestatot startēšanas izvēlni.</translation>
+        </message>
+        <message>
+            <source>What went wrong</source>
+            <translation>Kas nogāja greizi</translation>
+        </message>
+        <message>
+            <source>What to try</source>
+            <translation>Ko izmēģināt</translation>
+        </message>
+        <message>
+            <source>Use a different USB port, or make the stick again on another computer, then start over.</source>
+            <translation>Izmantojiet citu USB portu vai izveidojiet zibatmiņu vēlreiz citā datorā un sāciet no sākuma.</translation>
+        </message>
+        <message>
+            <source>Start over. If it stops in the same place, ask for help at wildos.io and send the log.</source>
+            <translation>Sāciet no sākuma. Ja tā apstājas tajā pašā vietā, lūdziet palīdzību vietnē wildos.io un nosūtiet žurnālu.</translation>
+        </message>
+        <message>
+            <source>Full details</source>
+            <translation>Pilna informācija</translation>
+        </message>
+        <message>
+            <source>Saved as installation.log in the Home folder of this session.</source>
+            <translation>Saglabāts kā installation.log šīs sesijas mājas mapē.</translation>
+        </message>
+        <message>
+            <source>The log says what the installer did, step by step.</source>
+            <translation>Žurnālā soli pa solim redzams, ko darīja instalēšanas programma.</translation>
+        </message>
+        <message>
+            <source>Open the log</source>
+            <translation>Atvērt žurnālu</translation>
         </message>
     </context>
     <context>
@@ -1550,41 +1573,49 @@ Komanda neko neizvadīja.</translation>
     <context>
         <name>keyboardq</name>
         <message>
-            <source>Choose your keyboard</source>
-            <translation>Izvēlieties tastatūru</translation>
-        </message>
-        <message>
-            <source>We picked this from your language. Try typing below to check it matches the keys on your keyboard.</source>
-            <translation>Izvēlējāmies šo pēc jūsu valodas. Pamēģiniet rakstīt tālāk, lai pārbaudītu, vai tas atbilst jūsu tastatūras taustiņiem.</translation>
-        </message>
-        <message>
-            <source>Detected from your language</source>
-            <translation>Noteikts pēc jūsu valodas</translation>
-        </message>
-        <message>
-            <source>For Apple keyboards</source>
-            <translation>Apple tastatūrām</translation>
-        </message>
-        <message>
             <source>Search layouts</source>
             <translation>Meklēt izkārtojumus</translation>
-        </message>
-        <message>
-            <source>Search keyboard layouts</source>
-            <translation>Meklēt tastatūras izkārtojumus</translation>
         </message>
         <message>
             <source>No layout matches "%1"</source>
             <translation>Neviens izkārtojums neatbilst „%1“</translation>
         </message>
         <message>
-            <source>Try it</source>
-            <translation>Izmēģiniet</translation>
+            <source>Choose your language and keyboard</source>
+            <translation>Izvēlieties valodu un tastatūru</translation>
         </message>
         <message>
-            <source>Type here, for example %1</source>
+            <source>Wild OS uses these from now on, and after it is installed.</source>
+            <translation>Wild OS tās lieto no šī brīža un arī pēc instalēšanas.</translation>
+        </message>
+        <message>
+            <source>Language</source>
+            <translation>Valoda</translation>
+        </message>
+        <message>
+            <source>Search languages</source>
+            <translation>Meklēt valodas</translation>
+        </message>
+        <message>
+            <source>No language matches "%1"</source>
+            <translation>Neviena valoda neatbilst „%1“</translation>
+        </message>
+        <message>
+            <source>Keyboard</source>
+            <translation>Tastatūra</translation>
+        </message>
+        <message>
+            <source>Try your keys</source>
+            <translation>Izmēģiniet taustiņus</translation>
+        </message>
+        <message>
+            <source>Type a few letters and symbols, for example %1</source>
             <extracomment>%1 is a few characters whose keys differ between layouts.</extracomment>
-            <translation>Rakstiet šeit, piemēram, %1</translation>
+            <translation>Ierakstiet dažus burtus un simbolus, piemēram, %1</translation>
+        </message>
+        <message>
+            <source>Your disk password is typed with this keyboard, so check the symbols you use in it.</source>
+            <translation>Diska paroli ievada ar šo tastatūru, tāpēc pārbaudiet simbolus, ko tajā lietojat.</translation>
         </message>
     </context>
     <context>
@@ -1594,21 +1625,8 @@ Komanda neko neizvadīja.</translation>
             <translation>Brīva programmatūra bez garantijas</translation>
         </message>
         <message>
-            <source>Wild OS is free and open source. Please read what that means before you install it.</source>
-            <translation>Wild OS ir bezmaksas un atvērtā koda sistēma. Pirms instalēšanas izlasiet, ko tas nozīmē.</translation>
-        </message>
-        <message>
-            <source>Language, %1</source>
-            <extracomment>Read out by a screen reader for the button that changes the language; %1 is the one in use.</extracomment>
-            <translation>Valoda, %1</translation>
-        </message>
-        <message>
             <source>Yours to use, copy, change and share</source>
             <translation>Jūsu, lai lietotu, kopētu, mainītu un dalītos</translation>
-        </message>
-        <message>
-            <source>Wild OS is released under the GNU General Public License, version 3 or later. There is no fee and no account.</source>
-            <translation>Wild OS tiek izplatīta ar GNU vispārējo publisko licenci, 3. vai jaunāku versiju. Nav ne maksas, ne konta.</translation>
         </message>
         <message>
             <source>It comes as it is, with no warranty</source>
@@ -1623,10 +1641,6 @@ Komanda neko neizvadīja.</translation>
             <translation>Tās veidotāji nav atbildīgi</translation>
         </message>
         <message>
-            <source>If something goes wrong, including lost files, lost work or a PC that will not start, the Wild OS project and its contributors are not responsible, as far as the law allows.</source>
-            <translation>Ja kaut kas noiet greizi, ieskaitot zaudētus failus, zaudētu darbu vai datoru, kas nestartējas, Wild OS projekts un tā līdzstrādnieki nav atbildīgi, ciktāl to pieļauj likums.</translation>
-        </message>
-        <message>
             <source>Back up before you carry on</source>
             <translation>Pirms turpināt, izveidojiet dublējumu</translation>
         </message>
@@ -1639,12 +1653,24 @@ Komanda neko neizvadīja.</translation>
             <translation>Lasīt pilnu licenci</translation>
         </message>
         <message>
-            <source>Other software keeps its own terms: Brave, hardware drivers and anything you add from the Store. Windows mode needs your own Windows licence and Microsoft's terms.</source>
-            <translation>Citai programmatūrai ir savi noteikumi: Brave, aparatūras draiveriem un visam, ko pievienojat no Store. Windows režīmam vajag jūsu pašu Windows licenci un ir spēkā Microsoft noteikumi.</translation>
+            <source>Wild OS is free and open source. Here is what that means before you install it.</source>
+            <translation>Wild OS ir bezmaksas un atvērtā pirmkoda sistēma. Lūk, ko tas nozīmē, pirms to instalējat.</translation>
         </message>
         <message>
-            <source>I have read this. I accept that Wild OS comes with no warranty and that I install it at my own risk.</source>
-            <translation>Šo izlasīju. Piekrītu, ka Wild OS tiek piedāvāta bez garantijas un ka instalēju to uz savu risku.</translation>
+            <source>Released under the GNU General Public License, version 3 or later. No fee and no account.</source>
+            <translation>Izdota ar GNU General Public License, 3. vai jaunāku versiju. Bez maksas un bez konta.</translation>
+        </message>
+        <message>
+            <source>If files or work are lost or a PC will not start, the project and its contributors are not responsible, as far as the law allows.</source>
+            <translation>Ja tiek zaudēti faili vai darbs vai dators nestartējas, projekts un tā dalībnieki nav atbildīgi, ciktāl to pieļauj likums.</translation>
+        </message>
+        <message>
+            <source>I accept that Wild OS comes with no warranty and that I install it at my own risk.</source>
+            <translation>Es piekrītu, ka Wild OS tiek piedāvāta bez garantijas un ka es to instalēju uz savu risku.</translation>
+        </message>
+        <message>
+            <source>Other software keeps its own terms: Brave, hardware drivers and anything you add from the Store. Windows programs need your own Windows licence and Microsoft's terms.</source>
+            <translation>Citai programmatūrai ir savi noteikumi: Brave, aparatūras draiveriem un visam, ko pievienojat no Store. Windows programmām vajadzīga jūsu Windows licence un piekrišana Microsoft noteikumiem.</translation>
         </message>
     </context>
     <context>
@@ -1686,10 +1712,6 @@ Komanda neko neizvadīja.</translation>
             <translation>Lietotnes</translation>
         </message>
         <message>
-            <source>A few questions. Any answer can be changed later in Settings.</source>
-            <translation>Daži jautājumi. Jebkuru atbildi vēlāk varēsiet mainīt sadaļā Iestatījumi.</translation>
-        </message>
-        <message>
             <source>A real copy of Windows runs out of sight. Its programs appear in Start like any other app.</source>
             <translation>Īsta Windows kopija darbojas neredzami. Tās programmas ir redzamas izvēlnē Sākums tāpat kā jebkura cita lietotne.</translation>
         </message>
@@ -1698,24 +1720,12 @@ Komanda neko neizvadīja.</translation>
             <translation>Izvēlieties, no kurienes ir jūsu spēles. Wild OS instalēs izvēlēto un ieslēgs visu, kas tam vajadzīgs.</translation>
         </message>
         <message>
-            <source>Untick anything you don't want. It all stays in the Store.</source>
-            <translation>Noņemiet atzīmi visam, ko nevēlaties. Viss joprojām būs pieejams Store.</translation>
-        </message>
-        <message>
             <source>Do you want to run Windows programs?</source>
             <translation>Vai vēlaties lietot Windows programmas?</translation>
         </message>
         <message>
-            <source>Microsoft Office and other Windows programs open beside your other apps, using a real copy of Windows kept in the background.</source>
-            <translation>Microsoft Office un citas Windows programmas tiek atvērtas līdzās pārējām lietotnēm, izmantojot īstu Windows kopiju, kas darbojas fonā.</translation>
-        </message>
-        <message>
             <source>This PC has %1 GB of memory and this needs 8 GB, so it can't be turned on here.</source>
             <translation>Šajā datorā ir %1 GB atmiņas, bet vajadzīgi 8 GB, tāpēc šeit to nevar ieslēgt.</translation>
-        </message>
-        <message>
-            <source>Takes about 45 GB of disk, 8 GB of memory and a Windows 11 Pro licence.</source>
-            <translation>Vajadzīgi aptuveni 45 GB vietas diskā, 8 GB atmiņas un Windows 11 Pro licence.</translation>
         </message>
         <message>
             <source>Do you want to play games?</source>
@@ -1726,36 +1736,12 @@ Komanda neko neizvadīja.</translation>
             <translation>Sagatavo šo datoru darbam ar Steam. Lielākā daļa Windows spēļu šeit darbojas bez Windows.</translation>
         </message>
         <message>
-            <source>Takes a few minutes after install, plus disk space for the games.</source>
-            <translation>Pēc instalēšanas aizņem dažas minūtes, un spēlēm vajadzīga vieta diskā.</translation>
-        </message>
-        <message>
-            <source>Do you want the Wild OS apps?</source>
-            <translation>Vai vēlaties Wild OS lietotnes?</translation>
-        </message>
-        <message>
-            <source>Wild OS comes with its own office apps: Write for documents, Tables for spreadsheets and Slides for presentations, plus Mail, Calendar and Notes. Music, Videos, PDF and Capture come either way.</source>
-            <translation>Wild OS ir savas biroja lietotnes: Write dokumentiem, Tables izklājlapām un Slides prezentācijām, kā arī Pasts, Kalendārs un Piezīmes. Mūzika, Video, PDF un Tveršana ir iekļautas jebkurā gadījumā.</translation>
-        </message>
-        <message>
-            <source>Yes, all of them</source>
-            <translation>Jā, visas</translation>
-        </message>
-        <message>
             <source>Let me choose</source>
             <translation>Izvēlēšos pats</translation>
         </message>
         <message>
-            <source>No, keep it bare</source>
-            <translation>Nē, tikai pamata lietotnes</translation>
-        </message>
-        <message>
             <source>Which browser do you want?</source>
             <translation>Kuru pārlūku vēlaties?</translation>
-        </message>
-        <message>
-            <source>Brave is built in and blocks adverts and trackers. Any other is installed when you first sign in and becomes your default.</source>
-            <translation>Brave jau ir iebūvēts un bloķē reklāmas un izsekotājus. Cits pārlūks tiks instalēts, kad pirmo reizi pierakstīsieties, un kļūs par noklusējuma pārlūku.</translation>
         </message>
         <message>
             <source>How should Wild OS run?</source>
@@ -1802,10 +1788,6 @@ Komanda neko neizvadīja.</translation>
             <translation>Izslēgta šī datora programmaparatūrā. Vispirms tā jāieslēdz, un tas aizņem tikai minūti.</translation>
         </message>
         <message>
-            <source>Show me how</source>
-            <translation>Parādīt, kā</translation>
-        </message>
-        <message>
             <source>Windows licence</source>
             <translation>Windows licence</translation>
         </message>
@@ -1820,18 +1802,6 @@ Komanda neko neizvadīja.</translation>
         <message>
             <source>This PC came with a Windows licence, so it is used. If it is for Windows Home, you will be asked for a Windows 11 Pro key during setup.</source>
             <translation>Šis dators tika piegādāts ar Windows licenci, tāpēc tā tiek izmantota. Ja tā ir paredzēta Windows Home, iestatīšanas laikā jums tiks prasīta Windows 11 Pro produkta atslēga.</translation>
-        </message>
-        <message>
-            <source>No Windows licence was found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
-            <translation>Šajā datorā netika atrasta Windows licence. Iestatīšanas laikā jums tiks prasīta Windows 11 Pro produkta atslēga.</translation>
-        </message>
-        <message>
-            <source>Disk space</source>
-            <translation>Vieta diskā</translation>
-        </message>
-        <message>
-            <source>About 45 GB, so give Wild OS at least 85 GB when you choose where to install.</source>
-            <translation>Aptuveni 45 GB, tāpēc, izvēloties instalēšanas vietu, atvēliet Wild OS vismaz 85 GB.</translation>
         </message>
         <message>
             <source>Your choices</source>
@@ -1866,20 +1836,8 @@ Komanda neko neizvadīja.</translation>
             <translation>Sākšu vēlāk</translation>
         </message>
         <message>
-            <source>I accept Microsoft's licence terms for Windows 11</source>
-            <translation>Es piekrītu Microsoft licences noteikumiem Windows 11</translation>
-        </message>
-        <message>
             <source>I accept Microsoft's licence terms for %1</source>
             <translation>Es piekrītu Microsoft licences noteikumiem %1</translation>
-        </message>
-        <message>
-            <source>Where do you get your games?</source>
-            <translation>Kur iegūstat savas spēles?</translation>
-        </message>
-        <message>
-            <source>Steam</source>
-            <translation>Steam</translation>
         </message>
         <message>
             <source>The biggest store. Most Windows games on it run here as they are.</source>
@@ -1894,14 +1852,6 @@ Komanda neko neizvadīja.</translation>
             <translation>Abi vienuviet, izmantojot lietotni Heroic.</translation>
         </message>
         <message>
-            <source>Do you play online games with anti-cheat?</source>
-            <translation>Vai spēlējat tiešsaistes spēles ar anti-cheat?</translation>
-        </message>
-        <message>
-            <source>Some multiplayer games only start on a PC that can prove it hasn't been tampered with. Saying yes gets this PC ready for them.</source>
-            <translation>Dažas vairākspēlētāju spēles startē tikai datorā, kas var pierādīt, ka tas nav neatļauti mainīts. Ja atbildēsiet “jā”, šis dators tiks tām sagatavots.</translation>
-        </message>
-        <message>
             <source>Started the modern way</source>
             <translation>Startēts mūsdienīgajā veidā</translation>
         </message>
@@ -1912,10 +1862,6 @@ Komanda neko neizvadīja.</translation>
         <message>
             <source>This installer was started in UEFI mode.</source>
             <translation>Šī instalēšanas programma tika startēta UEFI režīmā.</translation>
-        </message>
-        <message>
-            <source>This installer was started in legacy mode, where anti-cheat can never work. Restart it in UEFI mode first.</source>
-            <translation>Šī instalēšanas programma tika startēta mantotajā režīmā (legacy), kurā anti-cheat nekad nevar darboties. Vispirms restartējiet to UEFI režīmā.</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -1938,16 +1884,98 @@ Komanda neko neizvadīja.</translation>
             <translation>Šīm spēlēm vajadzīga TPM 2.0 mikroshēma, bet šajā datorā tās nav.</translation>
         </message>
         <message>
-            <source>Turned on for you: 32-bit support, which Steam and many games need.</source>
-            <translation>Ieslēgts jūsu vietā: 32 bitu atbalsts, kas vajadzīgs Steam un daudzām spēlēm.</translation>
-        </message>
-        <message>
             <source>No</source>
             <translation>Nē</translation>
         </message>
         <message>
             <source>Yes</source>
             <translation>Jā</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Dokumenti</translation>
+        </message>
+        <message>
+            <source>Spreadsheets</source>
+            <translation>Izklājlapas</translation>
+        </message>
+        <message>
+            <source>Presentations</source>
+            <translation>Prezentācijas</translation>
+        </message>
+        <message>
+            <source>Email, events, people and tasks</source>
+            <translation>E-pasts, notikumi, personas un uzdevumi</translation>
+        </message>
+        <message>
+            <source>Quick notes and lists</source>
+            <translation>Ātras piezīmes un saraksti</translation>
+        </message>
+        <message>
+            <source>Five questions. Any answer can be changed later in Settings.</source>
+            <translation>Pieci jautājumi. Jebkuru atbildi vēlāk var mainīt sadaļā Iestatījumi.</translation>
+        </message>
+        <message>
+            <source>Turn off anything you don't want. It all stays in the Store.</source>
+            <translation>Izslēdziet visu, ko nevēlaties. Viss paliek pieejams lietotnē Store.</translation>
+        </message>
+        <message>
+            <source>Such as Microsoft Office, using a real copy of Windows in the background. Takes 45 GB of disk and a Windows 11 Pro licence.</source>
+            <translation>Piemēram, Microsoft Office, fonā izmantojot īstu Windows kopiju. Vajadzīgi 45 GB diska vietas un Windows 11 Pro licence.</translation>
+        </message>
+        <message>
+            <source>Do you want the Wild OS office apps?</source>
+            <translation>Vai vēlaties Wild OS biroja lietotnes?</translation>
+        </message>
+        <message>
+            <source>Write, Tables, Slides, Mail and Calendar, and Notes. Music, Videos, PDF and Capture come either way.</source>
+            <translation>Write, Tables, Slides, Pasts un Kalendārs, kā arī Piezīmes. Mūzika, Video, PDF un Tveršana ir iekļautas jebkurā gadījumā.</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <extracomment>The choices beside "Do you want the Wild OS office apps?"</extracomment>
+            <translation>Visi</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <extracomment>One of the choices beside "Do you want the Wild OS office apps?"</extracomment>
+            <translation>Nav</translation>
+        </message>
+        <message>
+            <source>Brave is built in and blocks adverts and trackers.</source>
+            <translation>Brave ir iebūvēta un bloķē reklāmas un izsekotājus.</translation>
+        </message>
+        <message>
+            <source>%1 is installed when you first sign in and becomes your default.</source>
+            <translation>%1 tiek instalēta, kad pirmoreiz pierakstāties, un kļūst par noklusējuma pārlūku.</translation>
+        </message>
+        <message>
+            <source>None found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>Šajā datorā nav atrasta. Iestatīšanas laikā tiks prasīta Windows 11 Pro atslēga.</translation>
+        </message>
+        <message>
+            <source>Read Microsoft's terms</source>
+            <translation>Lasīt Microsoft noteikumus</translation>
+        </message>
+        <message>
+            <source>Online games with anti-cheat</source>
+            <translation>Tiešsaistes spēles ar anti-cheat</translation>
+        </message>
+        <message>
+            <source>Some only start on a PC that can prove it hasn't been tampered with. This gets it ready for them.</source>
+            <translation>Dažas startējas tikai datorā, kas var pierādīt, ka tajā nekas nav ļaunprātīgi mainīts. Tas sagatavo datoru šīm spēlēm.</translation>
+        </message>
+        <message>
+            <source>Can this PC do anti-cheat?</source>
+            <translation>Vai šis dators atbalsta anti-cheat?</translation>
+        </message>
+        <message>
+            <source>Anti-cheat can never work in legacy mode. Restart the installer in UEFI mode first.</source>
+            <translation>Anti-cheat nekad nevar darboties mantotajā režīmā. Vispirms restartējiet instalēšanas programmu UEFI režīmā.</translation>
+        </message>
+        <message>
+            <source>32-bit support, which Steam and many games need, is turned on for you.</source>
+            <translation>32 bitu atbalsts, kas vajadzīgs Steam un daudzām spēlēm, tiek ieslēgts automātiski.</translation>
         </message>
     </context>
     <context>
@@ -1978,12 +2006,8 @@ Komanda neko neizvadīja.</translation>
         </message>
         <message>
             <source>Settings</source>
-            <extracomment>A step of the install, not the Settings app: the keyboard, language and time zone.</extracomment>
+            <extracomment>A step of the install, not the Settings app: the language, keyboard and the answers given.</extracomment>
             <translation>Iestatījumi</translation>
-        </message>
-        <message>
-            <source>Applying your keyboard, language and time zone</source>
-            <translation>Tiek lietota jūsu tastatūra, valoda un laika josla</translation>
         </message>
         <message>
             <source>Start-up menu</source>
@@ -2038,46 +2062,6 @@ Komanda neko neizvadīja.</translation>
             <translation>Instalēšanas norise</translation>
         </message>
         <message>
-            <source>While you wait</source>
-            <translation>Kamēr gaidāt</translation>
-        </message>
-        <message>
-            <source>Secure by default</source>
-            <translation>Droša jau no sākuma</translation>
-        </message>
-        <message>
-            <source>Your disk is encrypted, and app confinement and kernel hardening are on before you ever sign in.</source>
-            <translation>Jūsu disks ir šifrēts, un lietotņu ierobežošana un kodola nostiprināšana ir ieslēgta, vēl pirms pirmoreiz pierakstāties.</translation>
-        </message>
-        <message>
-            <source>App confinement and kernel hardening are on before you ever sign in. There is nothing to set up.</source>
-            <translation>Lietotņu ierobežošana un kodola nostiprināšana ir ieslēgta, vēl pirms pirmoreiz pierakstāties. Nekas nav jāiestata.</translation>
-        </message>
-        <message>
-            <source>Runs Windows apps</source>
-            <translation>Darbina Windows lietotnes</translation>
-        </message>
-        <message>
-            <source>Double-click a Windows installer and Wild OS builds a sandbox for it.</source>
-            <translation>Veiciet dubultklikšķi uz Windows instalētāja, un Wild OS izveido tam izolētu vidi.</translation>
-        </message>
-        <message>
-            <source>Your files come too</source>
-            <translation>Līdzi nāk arī jūsu faili</translation>
-        </message>
-        <message>
-            <source>After the restart you can copy documents, photos and bookmarks across from Windows.</source>
-            <translation>Pēc restartēšanas varat pārkopēt dokumentus, fotoattēlus un grāmatzīmes no Windows.</translation>
-        </message>
-        <message>
-            <source>After the restart you can bring documents, photos and bookmarks across from a USB drive or your old computer.</source>
-            <translation>Pēc restartēšanas varat pārnest dokumentus, fotoattēlus un grāmatzīmes no USB diska vai vecā datora.</translation>
-        </message>
-        <message>
-            <source>What's happening</source>
-            <translation>Kas notiek</translation>
-        </message>
-        <message>
             <source>Off</source>
             <extracomment>Under the "Encryption" step of the install: it was skipped.</extracomment>
             <translation>Izslēgta</translation>
@@ -2102,17 +2086,40 @@ Komanda neko neizvadīja.</translation>
             <extracomment>Under the step that comes after the one the install is at.</extracomment>
             <translation>Nākamais</translation>
         </message>
+        <message>
+            <source>Applying your language, keyboard and choices</source>
+            <translation>Tiek lietota valoda, tastatūra un jūsu izvēles</translation>
+        </message>
+        <message>
+            <source>Everything starts here</source>
+            <translation>Viss sākas šeit</translation>
+        </message>
+        <message>
+            <source>Press the Windows key and type. Start finds apps, files and settings on this PC, and nothing you type leaves it.</source>
+            <translation>Nospiediet Windows taustiņu un rakstiet. Sākums atrod lietotnes, failus un iestatījumus šajā datorā, un nekas no ierakstītā to neatstāj.</translation>
+        </message>
+        <message>
+            <source>Mail and calendar, built in</source>
+            <translation>Iebūvēts pasts un kalendārs</translation>
+        </message>
+        <message>
+            <source>Add your email accounts once and your messages, events and people are together.</source>
+            <translation>Vienreiz pievienojiet e-pasta kontus, un ziņojumi, notikumi un personas ir vienuviet.</translation>
+        </message>
+        <message>
+            <source>Open the files you have</source>
+            <translation>Atveriet savus esošos failus</translation>
+        </message>
+        <message>
+            <source>Tables, Write and Slides open and save Excel, Word and PowerPoint files.</source>
+            <translation>Tables, Write un Slides atver un saglabā Excel, Word un PowerPoint failus.</translation>
+        </message>
     </context>
     <context>
         <name>summaryq</name>
         <message>
-            <source>this disk, %1</source>
-            <extracomment>Takes the place of %1 in "Alongside Windows on %1", "In place of Windows on %1", "The whole of %1" and "Partitions you set up on %1". Its own %1 is a size such as 500 GB.</extracomment>
-            <translation>šis disks, %1</translation>
-        </message>
-        <message>
             <source>%1, %2</source>
-            <extracomment>The name of a disk and its size. It takes the place of %1 in "Alongside Windows on %1" and the like.</extracomment>
+            <extracomment>The name of a disk and its size.</extracomment>
             <translation>%1 (%2)</translation>
         </message>
         <message>
@@ -2120,17 +2127,9 @@ Komanda neko neizvadīja.</translation>
             <translation>Viss gatavs instalēšanai</translation>
         </message>
         <message>
-            <source>Check everything below. This is the last step before anything on your disk changes.</source>
-            <translation>Pārbaudiet visu tālāk redzamo. Šis ir pēdējais solis, pirms diskā kaut kas mainās.</translation>
-        </message>
-        <message>
             <source>%1 GB</source>
             <extracomment>A size. GB as people write it: Go in French, for instance.</extracomment>
             <translation>%1 GB</translation>
-        </message>
-        <message>
-            <source>%1, encrypted with your disk password</source>
-            <translation>%1, šifrēts ar jūsu diska paroli</translation>
         </message>
         <message>
             <source>%1, not encrypted</source>
@@ -2142,28 +2141,8 @@ Komanda neko neizvadīja.</translation>
             <translation>Kur</translation>
         </message>
         <message>
-            <source>Alongside Windows on %1</source>
-            <translation>Līdzās Windows: %1</translation>
-        </message>
-        <message>
-            <source>Alongside the other system on %1</source>
-            <translation>Līdzās otrai sistēmai: %1</translation>
-        </message>
-        <message>
-            <source>Windows</source>
-            <translation>Windows</translation>
-        </message>
-        <message>
             <source>Other system</source>
             <translation>Otra sistēma</translation>
-        </message>
-        <message>
-            <source>Shrinks to %1. Its files and programs stay exactly as they are.</source>
-            <translation>Samazinās līdz %1. Tās faili un programmas paliek tieši tādi, kādi tie ir.</translation>
-        </message>
-        <message>
-            <source>Wild OS</source>
-            <translation>Wild OS</translation>
         </message>
         <message>
             <source>Will erase</source>
@@ -2175,66 +2154,13 @@ Komanda neko neizvadīja.</translation>
             <translation>Nekas</translation>
         </message>
         <message>
-            <source>In place of Windows on %1</source>
-            <translation>Windows vietā: %1</translation>
-        </message>
-        <message>
-            <source>The whole of %1</source>
-            <translation>Visa vieta: %1</translation>
-        </message>
-        <message>
-            <source>Erased, with all its files and programs.</source>
-            <translation>Tiek izdzēsta ar visiem failiem un programmām.</translation>
-        </message>
-        <message>
             <source>Everything on this disk</source>
             <translation>Viss šajā diskā</translation>
-        </message>
-        <message>
-            <source>Partitions you set up on %1</source>
-            <translation>Jūsu iestatītie nodalījumi: %1</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>Tastatūra</translation>
-        </message>
-        <message>
-            <source>Windows %1</source>
-            <extracomment>%1 is a size. Shown in a bar that draws how the disk is shared.</extracomment>
-            <translation>Windows %1</translation>
-        </message>
-        <message>
-            <source>Other system %1</source>
-            <translation>Otra sistēma %1</translation>
-        </message>
-        <message>
-            <source>Wild OS %1, encrypted</source>
-            <translation>Wild OS %1, šifrēta</translation>
-        </message>
-        <message>
-            <source>Wild OS %1</source>
-            <translation>Wild OS %1</translation>
         </message>
         <message>
             <source>Change</source>
             <extracomment>A link beside a row of the summary, back to where it was chosen.</extracomment>
             <translation>Mainīt</translation>
-        </message>
-        <message>
-            <source>Takes about 10 minutes. Keep the computer plugged in.</source>
-            <translation>Ilgst aptuveni 10 minūtes. Neatvienojiet datoru no strāvas.</translation>
-        </message>
-        <message>
-            <source>Takes about 10 minutes. Keep the computer plugged in; you can keep using this trial while it installs.</source>
-            <translation>Ilgst aptuveni 10 minūtes. Neatvienojiet datoru no strāvas; instalēšanas laikā varat turpināt lietot šo izmēģinājuma versiju.</translation>
-        </message>
-        <message>
-            <source>Steam</source>
-            <translation>Steam</translation>
-        </message>
-        <message>
-            <source>Heroic</source>
-            <translation>Heroic</translation>
         </message>
         <message>
             <source>Anti-cheat</source>
@@ -2245,32 +2171,12 @@ Komanda neko neizvadīja.</translation>
             <translation>Windows programmas</translation>
         </message>
         <message>
-            <source>%1 and Music, Videos, PDF and Capture, without the office apps</source>
-            <translation>%1, kā arī Mūzika, Video, PDF un Tveršana, bez biroja lietotnēm</translation>
-        </message>
-        <message>
             <source>%1 and %2 of the 5 office apps</source>
             <translation>%1 un %2 no 5 biroja lietotnēm</translation>
         </message>
         <message>
-            <source>%1 and all the Wild OS apps</source>
-            <translation>%1 un visas Wild OS lietotnes</translation>
-        </message>
-        <message>
             <source>Comes with</source>
             <translation>Iekļauts</translation>
-        </message>
-        <message>
-            <source>Runs</source>
-            <translation>Režīms</translation>
-        </message>
-        <message>
-            <source>Light on memory</source>
-            <translation>Taupa atmiņu</translation>
-        </message>
-        <message>
-            <source>Full experience</source>
-            <translation>Pilna pieredze</translation>
         </message>
         <message>
             <source>After you sign in</source>
@@ -2284,44 +2190,107 @@ Komanda neko neizvadīja.</translation>
             <source>Nothing more to set up</source>
             <translation>Vairāk nekas nav jāiestata</translation>
         </message>
+        <message>
+            <source>This is the last step before anything on your disk changes.</source>
+            <translation>Šis ir pēdējais solis, pirms jūsu diskā kaut kas mainās.</translation>
+        </message>
+        <message>
+            <source>%1, without the office apps</source>
+            <translation>%1, bez biroja lietotnēm</translation>
+        </message>
+        <message>
+            <source>%1 and all the office apps</source>
+            <translation>%1 un visas biroja lietotnes</translation>
+        </message>
+        <message>
+            <source>%1, light on memory</source>
+            <extracomment>%1 is what is installed, such as "Brave and all the office apps". "full experience" is how Wild OS runs.</extracomment>
+            <translation>%1, taupa atmiņu</translation>
+        </message>
+        <message>
+            <source>%1, full experience</source>
+            <translation>%1, pilna pieredze</translation>
+        </message>
+        <message>
+            <source>Beside Windows, which shrinks to %1</source>
+            <translation>Līdzās Windows, kas tiek samazināta līdz %1</translation>
+        </message>
+        <message>
+            <source>Beside the other system, which shrinks to %1</source>
+            <translation>Līdzās otrai sistēmai, kas tiek samazināta līdz %1</translation>
+        </message>
+        <message>
+            <source>In place of Windows</source>
+            <translation>Windows vietā</translation>
+        </message>
+        <message>
+            <source>The whole disk</source>
+            <translation>Viss disks</translation>
+        </message>
+        <message>
+            <source>The partitions you set up</source>
+            <translation>Jūsu iestatītie nodalījumi</translation>
+        </message>
+        <message>
+            <source>%1, encrypted</source>
+            <extracomment>%1 is where Wild OS goes, such as "In place of Windows".</extracomment>
+            <translation>%1, šifrēts</translation>
+        </message>
+        <message>
+            <source>Including Windows and all its files and programs.</source>
+            <translation>Ieskaitot Windows un visus tās failus un programmas.</translation>
+        </message>
+        <message>
+            <source>Including the other system and all its files.</source>
+            <translation>Ieskaitot otru sistēmu un visus tās failus.</translation>
+        </message>
+        <message>
+            <source>Language</source>
+            <translation>Valoda</translation>
+        </message>
+        <message>
+            <source>%1, %2 keyboard</source>
+            <extracomment>The language, then the name of a keyboard layout.</extracomment>
+            <translation>%1, tastatūra %2</translation>
+        </message>
+        <message>
+            <source>Takes about 10 minutes. Keep the PC plugged in.</source>
+            <translation>Aizņem apmēram 10 minūtes. Turiet datoru pievienotu strāvai.</translation>
+        </message>
     </context>
     <context>
         <name>welcomeq</name>
         <message>
-            <source>Before we start</source>
-            <translation>Pirms sākam</translation>
-        </message>
-        <message>
             <source>Checking this computer.</source>
             <translation>Tiek pārbaudīts šis dators.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. One thing in Windows needs changing before Wild OS can safely sit alongside it.</source>
-            <translation>Pārbaudījām šo datoru. Sistēmā Windows jāmaina viena lieta, lai Wild OS varētu droši atrasties tai līdzās.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Two things in Windows need changing before Wild OS can safely sit alongside it.</source>
-            <translation>Pārbaudījām šo datoru. Sistēmā Windows jāmaina divas lietas, lai Wild OS varētu droši atrasties tai līdzās.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Three things in Windows need changing before Wild OS can safely sit alongside it.</source>
-            <translation>Pārbaudījām šo datoru. Sistēmā Windows jāmaina trīs lietas, lai Wild OS varētu droši atrasties tai līdzās.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. One thing needs your attention.</source>
-            <translation>Pārbaudījām šo datoru. Vienai lietai jāpievērš uzmanība.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Everything is ready for Wild OS.</source>
-            <translation>Pārbaudījām šo datoru. Viss ir gatavs Wild OS.</translation>
         </message>
         <message>
             <source>Wild OS cannot be installed on this computer</source>
             <translation>Wild OS nevar instalēt šajā datorā</translation>
         </message>
         <message>
-            <source>Show me how</source>
-            <translation>Parādīt, kā</translation>
+            <source>This PC</source>
+            <translation>Šis dators</translation>
+        </message>
+        <message>
+            <source>One thing in Windows needs changing before Wild OS can sit beside it. Replacing Windows needs no change.</source>
+            <translation>Sistēmā Windows jāmaina viena lieta, lai Wild OS varētu būt tai līdzās. Windows aizstāšanai nekas nav jāmaina.</translation>
+        </message>
+        <message>
+            <source>Two things in Windows need changing before Wild OS can sit beside it. Replacing Windows needs neither.</source>
+            <translation>Sistēmā Windows jāmaina divas lietas, lai Wild OS varētu būt tai līdzās. Windows aizstāšanai neviena no tām nav vajadzīga.</translation>
+        </message>
+        <message>
+            <source>Three things in Windows need changing before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
+            <translation>Sistēmā Windows jāmaina trīs lietas, lai Wild OS varētu būt tai līdzās. Windows aizstāšanai neviena no tām nav vajadzīga.</translation>
+        </message>
+        <message>
+            <source>One thing needs your attention.</source>
+            <translation>Vienai lietai jāpievērš uzmanība.</translation>
+        </message>
+        <message>
+            <source>Everything is ready for Wild OS.</source>
+            <translation>Viss ir gatavs Wild OS.</translation>
         </message>
     </context>
 </TS>

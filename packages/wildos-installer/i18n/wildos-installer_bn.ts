@@ -38,24 +38,10 @@ The installer will quit and all changes will be lost.</source>
             <translation>%1 এই ডিস্কে আগে থেকেই ইনস্টল করা আছে। এটি আবার ইনস্টল করলে এটি এবং ডিস্কের বাকি সবকিছু সরিয়ে প্রতিস্থাপন করা হবে।</translation>
         </message>
         <message>
-            <source>%1 is using %2 of its space</source>
-            <extracomment>%1 is the other system (Windows), %2 a size such as 120 GB.</extracomment>
-            <translation>%1 তার জায়গার %2 ব্যবহার করছে</translation>
-        </message>
-        <message>
-            <source>%1, %2</source>
-            <extracomment>%1 is the name of a disk, %2 its size.</extracomment>
-            <translation>%1, %2</translation>
-        </message>
-        <message>
             <source>Bootloader location:</source>
             <comment>@label</comment>
             <extracomment>Wild OS says "Install the boot loader on:" instead. Translate that, not the text above.</extracomment>
             <translation>বুট লোডার এখানে ইনস্টল করুন:</translation>
-        </message>
-        <message>
-            <source>Choose disks and partitions yourself. For experienced users.</source>
-            <translation>নিজেই ডিস্ক ও পার্টিশন বেছে নিন। অভিজ্ঞ ব্যবহারকারীদের জন্য।</translation>
         </message>
         <message>
             <source>EFI system partition:</source>
@@ -64,57 +50,9 @@ The installer will quit and all changes will be lost.</source>
             <translation>স্টার্টআপ পার্টিশন:</translation>
         </message>
         <message>
-            <source>Erases the whole disk, %1 and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>পুরো ডিস্ক মুছে ফেলে, %1 এবং আপনার ফাইলসহ। যা কিছু রাখতে চান তা আগে নিরাপদ কোথাও কপি করুন।</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk, the %1 already on it and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>পুরো ডিস্ক মুছে ফেলে, এতে আগে থেকে থাকা %1 এবং আপনার ফাইলসহ। যা কিছু রাখতে চান তা আগে নিরাপদ কোথাও কপি করুন।</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk, the other systems and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>পুরো ডিস্ক মুছে ফেলে, অন্য সিস্টেমগুলো এবং আপনার ফাইলসহ। যা কিছু রাখতে চান তা আগে নিরাপদ কোথাও কপি করুন।</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk. Copy anything you want to keep somewhere safe first.</source>
-            <translation>পুরো ডিস্ক মুছে ফেলে। যা কিছু রাখতে চান তা আগে নিরাপদ কোথাও কপি করুন।</translation>
-        </message>
-        <message>
-            <source>Install alongside %1</source>
-            <translation>%1-এর পাশাপাশি ইনস্টল করুন</translation>
-        </message>
-        <message>
-            <source>Install alongside the other systems</source>
-            <translation>অন্য সিস্টেমগুলোর পাশাপাশি ইনস্টল করুন</translation>
-        </message>
-        <message>
-            <source>Keeps %1 and all your files. Drag the divider to share the space.</source>
-            <translation>%1 এবং আপনার সব ফাইল থেকে যায়। জায়গা ভাগ করতে বিভাজকটি টানুন।</translation>
-        </message>
-        <message>
-            <source>Keeps them and all your files. Drag the divider to share the space.</source>
-            <translation>সেগুলো এবং আপনার সব ফাইল থেকে যায়। জায়গা ভাগ করতে বিভাজকটি টানুন।</translation>
-        </message>
-        <message>
             <source>No swap</source>
             <comment>@label</comment>
             <translation>সোয়াপ ছাড়া</translation>
-        </message>
-        <message>
-            <source>Not available until Windows is shut down fully. See Before we start.</source>
-            <translation>Windows পুরোপুরি শাট ডাউন না হওয়া পর্যন্ত পাওয়া যাবে না। “শুরু করার আগে” দেখুন।</translation>
-        </message>
-        <message>
-            <source>Not available while BitLocker is on in Windows. See Before we start.</source>
-            <translation>Windows-এ BitLocker চালু থাকা অবস্থায় পাওয়া যাবে না। “শুরু করার আগে” দেখুন।</translation>
-        </message>
-        <message>
-            <source>Not available while Windows Fast Startup is on. See Before we start.</source>
-            <translation>Windows-এর Fast Startup চালু থাকা অবস্থায় পাওয়া যাবে না। “শুরু করার আগে” দেখুন।</translation>
-        </message>
-        <message>
-            <source>Planning to use Windows mode? Give %1 100 GB or more.</source>
-            <translation>Windows মোড ব্যবহার করার পরিকল্পনা আছে? %1-কে 100 GB বা তার বেশি দিন।</translation>
         </message>
         <message>
             <source>Replace %1 with %2</source>
@@ -124,10 +62,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Replace a partition</source>
             <translation>একটি পার্টিশন প্রতিস্থাপন করুন</translation>
-        </message>
-        <message>
-            <source>Replace everything on this disk</source>
-            <translation>এই ডিস্কের সবকিছু প্রতিস্থাপন করুন</translation>
         </message>
         <message>
             <source>Replaces a partition with %1.</source>
@@ -140,18 +74,10 @@ The installer will quit and all changes will be lost.</source>
             <translation>&amp;ডিস্ক</translation>
         </message>
         <message>
-            <source>Something else</source>
-            <translation>অন্য কিছু</translation>
-        </message>
-        <message>
             <source>Swap to file</source>
             <comment>@label</comment>
             <extracomment>Wild OS says "Swap file" instead. Translate that, not the text above.</extracomment>
             <translation>সোয়াপ ফাইল</translation>
-        </message>
-        <message>
-            <source>There is no other system on this disk, so %1 can use all of it.</source>
-            <translation>এই ডিস্কে অন্য কোনো সিস্টেম নেই, তাই %1 এর পুরোটাই ব্যবহার করতে পারে।</translation>
         </message>
         <message>
             <source>This storage device already has an operating system on it, but the partition table &lt;strong&gt;%1&lt;/strong&gt; is different from the needed &lt;strong&gt;%2&lt;/strong&gt;.&lt;br/&gt;</source>
@@ -174,33 +100,155 @@ The installer will quit and all changes will be lost.</source>
             <translation>আমরা এই কম্পিউটারে %1 পেয়েছি, কিন্তু %2 এর পাশে জায়গা করতে পারছে না। হয়তো খালি জায়গা কম, অথবা এটি BitLocker দিয়ে লক করা।</translation>
         </message>
         <message>
-            <source>We found %1 on this computer. To keep it, first change the Windows settings listed in Before we start.</source>
-            <translation>আমরা এই কম্পিউটারে %1 পেয়েছি। এটি রাখতে হলে, আগে “শুরু করার আগে” অংশে তালিকাভুক্ত Windows সেটিংস বদলান।</translation>
-        </message>
-        <message>
-            <source>We found %1 on this computer. You can keep it and choose which one to use each time you start up.</source>
-            <translation>আমরা এই কম্পিউটারে %1 পেয়েছি। আপনি এটি রেখে দিতে পারেন এবং প্রতিবার কম্পিউটার চালু করার সময় কোনটি ব্যবহার করবেন তা বেছে নিতে পারেন।</translation>
-        </message>
-        <message>
             <source>We found other systems on this computer, but %1 cannot make room beside them.</source>
             <translation>আমরা এই কম্পিউটারে অন্য সিস্টেম পেয়েছি, কিন্তু %1 সেগুলোর পাশে জায়গা করতে পারছে না।</translation>
-        </message>
-        <message>
-            <source>We found other systems on this computer. You can keep them and choose which one to use each time you start up.</source>
-            <translation>আমরা এই কম্পিউটারে অন্য সিস্টেম পেয়েছি। আপনি সেগুলো রেখে দিতে পারেন এবং প্রতিবার কম্পিউটার চালু করার সময় কোনটি ব্যবহার করবেন তা বেছে নিতে পারেন।</translation>
         </message>
         <message>
             <source>Where should %1 go?</source>
             <translation>%1 কোথায় বসবে?</translation>
         </message>
         <message>
-            <source>Windows needs 40 GB free for this. See Before we start.</source>
-            <translation>এর জন্য Windows-এ 40 GB খালি জায়গা লাগবে। “শুরু করার আগে” দেখুন।</translation>
+            <source>another system</source>
+            <extracomment>Takes the place of a name such as Windows in "Keep %1 and add %2", "Replace %1 with %2" and "We found %1 on this computer".</extracomment>
+            <translation>অন্য একটি সিস্টেম</translation>
         </message>
         <message>
-            <source>another system</source>
-            <extracomment>Takes the place of a name such as Windows in "Install alongside %1", "Replace %1 with %2" and "We found %1 on this computer".</extracomment>
-            <translation>অন্য একটি সিস্টেম</translation>
+            <source>%1 and Windows programs need %2. Give %1 more room, or turn Windows programs off in Your setup.</source>
+            <translation>%1 ও Windows প্রোগ্রামের জন্য %2 দরকার। %1-কে আরও জায়গা দিন, অথবা “আপনার সেটআপ”-এ Windows প্রোগ্রাম বন্ধ করুন।</translation>
+        </message>
+        <message>
+            <source>%1 gets %2 for itself and Windows programs, and %3 for your files.</source>
+            <extracomment>%1 is Wild OS, %2 and %3 are sizes.</extracomment>
+            <translation>%1 নিজের ও Windows প্রোগ্রামের জন্য %2 পায়, এবং আপনার ফাইলের জন্য %3।</translation>
+        </message>
+        <message>
+            <source>%1 gets %2 for itself, and %3 for your files.</source>
+            <extracomment>%1 is Wild OS, %2 and %3 are sizes.</extracomment>
+            <translation>%1 নিজের জন্য %2 পায়, এবং আপনার ফাইলের জন্য %3।</translation>
+        </message>
+        <message>
+            <source>%1 gets the whole disk. %2 and every file on it are erased.</source>
+            <extracomment>%1 is Wild OS, %2 the other system (Windows).</extracomment>
+            <translation>%1 পুরো ডিস্কটি পায়। %2 ও তাতে থাকা প্রতিটি ফাইল মুছে ফেলা হয়।</translation>
+        </message>
+        <message>
+            <source>%1 gets the whole disk. The other systems and every file on them are erased.</source>
+            <translation>%1 পুরো ডিস্কটি পায়। অন্য সিস্টেমগুলো ও সেগুলোতে থাকা প্রতিটি ফাইল মুছে ফেলা হয়।</translation>
+        </message>
+        <message>
+            <source>%1 keeps %2 and uses %3 today.</source>
+            <extracomment>%1 is the other system (Windows), %2 and %3 are sizes.</extracomment>
+            <translation>%1-এর জন্য %2 থাকে, এবং আজ এটি %3 ব্যবহার করছে।</translation>
+        </message>
+        <message>
+            <source>%1 needs %2. Give it more room.</source>
+            <translation>%1-এর জন্য %2 দরকার। একে আরও জায়গা দিন।</translation>
+        </message>
+        <message>
+            <source>Choose partitions and what each is for. For experienced users.</source>
+            <translation>পার্টিশন এবং কোনটি কীসের জন্য তা বেছে নিন। অভিজ্ঞ ব্যবহারকারীদের জন্য।</translation>
+        </message>
+        <message>
+            <source>Everything on the disk is erased, the %1 already on it and your files included.</source>
+            <translation>ডিস্কের সবকিছু মুছে ফেলা হয়, এতে আগে থেকে যা আছে (%1) এবং আপনার ফাইলও।</translation>
+        </message>
+        <message>
+            <source>Everything on the disk is erased.</source>
+            <translation>ডিস্কের সবকিছু মুছে ফেলা হয়।</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased, including %1 and every file and program on it. Copy anything you want to keep first.</source>
+            <translation>এই ডিস্কের সবকিছু মুছে ফেলা হয়, %1 এবং তাতে থাকা প্রতিটি ফাইল ও প্রোগ্রামও। যা রাখতে চান তা আগে কপি করুন।</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased, including %1 and the %2 of files and programs on it. Copy anything you want to keep first.</source>
+            <translation>এই ডিস্কের সবকিছু মুছে ফেলা হয়, %1 এবং তাতে থাকা %2 ফাইল ও প্রোগ্রামও। যা রাখতে চান তা আগে কপি করুন।</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased.</source>
+            <translation>এই ডিস্কের সবকিছু মুছে ফেলা হয়।</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased. Copy anything you want to keep first.</source>
+            <translation>এই ডিস্কের সবকিছু মুছে ফেলা হয়। যা রাখতে চান তা আগে কপি করুন।</translation>
+        </message>
+        <message>
+            <source>Half each</source>
+            <extracomment>Both systems get half of the disk. One of three choices side by side, so keep it short.</extracomment>
+            <translation>অর্ধেক করে</translation>
+        </message>
+        <message>
+            <source>How much should %1 get?</source>
+            <translation>%1 কতটা জায়গা পাবে?</translation>
+        </message>
+        <message>
+            <source>Keep %1 and add %2</source>
+            <extracomment>%1 is the other system (Windows), %2 is Wild OS.</extracomment>
+            <translation>%1 রেখে %2 যোগ করুন</translation>
+        </message>
+        <message>
+            <source>Keep the other systems and add %1</source>
+            <translation>অন্য সিস্টেমগুলো রেখে %1 যোগ করুন</translation>
+        </message>
+        <message>
+            <source>Not available until Windows has 40 GB free. See This PC.</source>
+            <translation>Windows-এ 40 GB খালি না হওয়া পর্যন্ত পাওয়া যাবে না। “এই পিসি” দেখুন।</translation>
+        </message>
+        <message>
+            <source>Not available until the Windows settings on This PC are changed.</source>
+            <translation>“এই পিসি”-তে দেখানো Windows সেটিংস না বদলানো পর্যন্ত পাওয়া যাবে না।</translation>
+        </message>
+        <message>
+            <source>Nothing is erased.</source>
+            <translation>কিছুই মুছে ফেলা হয় না।</translation>
+        </message>
+        <message>
+            <source>Recommended, %1</source>
+            <extracomment>%1 is a size. One of three choices side by side, so keep it short.</extracomment>
+            <translation>প্রস্তাবিত, %1</translation>
+        </message>
+        <message>
+            <source>Set up disks yourself</source>
+            <translation>নিজেই ডিস্ক সেট আপ করুন</translation>
+        </message>
+        <message>
+            <source>Smallest, %1</source>
+            <extracomment>%1 is a size. One of three choices side by side, so keep it short.</extracomment>
+            <translation>সবচেয়ে ছোট, %1</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with %2 on it.</source>
+            <extracomment>%1 is a size, %2 the other system (Windows).</extracomment>
+            <translation>এই পিসিতে একটি %1 ডিস্ক আছে, যাতে %2 আছে।</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with no other system on it.</source>
+            <translation>এই পিসিতে একটি %1 ডিস্ক আছে, যাতে অন্য কোনো সিস্টেম নেই।</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with other systems on it.</source>
+            <translation>এই পিসিতে একটি %1 ডিস্ক আছে, যাতে অন্য সিস্টেম আছে।</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with %2 on it.</source>
+            <extracomment>%1 is a size, %2 the other system (Windows).</extracomment>
+            <translation>এটি একটি %1 ডিস্ক, যাতে %2 আছে।</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with no other system on it.</source>
+            <translation>এটি একটি %1 ডিস্ক, যাতে অন্য কোনো সিস্টেম নেই।</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with other systems on it.</source>
+            <translation>এটি একটি %1 ডিস্ক, যাতে অন্য সিস্টেম আছে।</translation>
+        </message>
+        <message>
+            <source>Use the whole disk</source>
+            <translation>পুরো ডিস্ক ব্যবহার করুন</translation>
+        </message>
+        <message>
+            <source>You pick which to use each time the PC starts. Nothing is erased.</source>
+            <translation>প্রতিবার পিসি চালু হলে কোনটি ব্যবহার করবেন তা আপনি বেছে নেন। কিছুই মুছে ফেলা হয় না।</translation>
         </message>
     </context>
     <context>
@@ -245,11 +293,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>%1 MB</translation>
         </message>
         <message>
-            <source>%1, %2. Nothing changes until you press Install.</source>
-            <extracomment>%1 is the name of a disk, %2 its size. Install is the button's word, as in the footer.</extracomment>
-            <translation>%1, %2। আপনি “ইনস্টল করুন” চাপার আগে কিছুই বদলায় না।</translation>
-        </message>
-        <message>
             <source>%1, encrypted</source>
             <extracomment>%1 is a file system such as Btrfs.</extracomment>
             <translation>%1, এনক্রিপ্টেড</translation>
@@ -264,10 +307,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>&lt;b&gt;মুছে ফেলা হবে: %1।&lt;/b&gt;</translation>
         </message>
         <message>
-            <source>&lt;b&gt;Will erase: nothing.&lt;/b&gt;</source>
-            <translation>&lt;b&gt;মুছে ফেলা হবে: কিছুই না।&lt;/b&gt;</translation>
-        </message>
-        <message>
             <source>Add partition</source>
             <translation>পার্টিশন যোগ করুন</translation>
         </message>
@@ -278,10 +317,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Choose what it is for</source>
             <translation>এটি কীসের জন্য তা বেছে নিন</translation>
-        </message>
-        <message>
-            <source>Choose what this partition is for.</source>
-            <translation>এই পার্টিশনটি কীসের জন্য তা বেছে নিন।</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -327,17 +362,9 @@ The installer will quit and all changes will be lost.</source>
             <translation>নতুন পার্টিশন</translation>
         </message>
         <message>
-            <source>No partition picked</source>
-            <translation>কোনো পার্টিশন বাছা হয়নি</translation>
-        </message>
-        <message>
             <source>Other partition (%1)</source>
             <extracomment>%1 is a file system such as ext4.</extracomment>
             <translation>অন্য পার্টিশন (%1)</translation>
-        </message>
-        <message>
-            <source>Pick a partition in the list or on the map, or add one in free space.</source>
-            <translation>তালিকায় বা মানচিত্রে একটি পার্টিশন বেছে নিন, অথবা খালি জায়গায় একটি যোগ করুন।</translation>
         </message>
         <message>
             <source>Set up disks yourself</source>
@@ -359,11 +386,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Undo all changes</source>
             <translation>সব পরিবর্তন পূর্বাবস্থায় ফেরান</translation>
-        </message>
-        <message>
-            <source>Use for</source>
-            <extracomment>The heading over a partition's roles: Wild OS system, Your files, Swap and so on.</extracomment>
-            <translation>যে কাজে ব্যবহার</translation>
         </message>
         <message>
             <source>Uses the same password as the system</source>
@@ -397,10 +419,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>Windows ও এর ফাইল যেমন আছে তেমনই থাকে।</translation>
         </message>
         <message>
-            <source>Windows and its files. To make room beside it, go back and choose Install alongside Windows, or delete it here to erase it.</source>
-            <translation>Windows ও এর ফাইল। এর পাশে জায়গা করতে, ফিরে গিয়ে “Windows-এর পাশাপাশি ইনস্টল করুন” বেছে নিন, অথবা এটি মুছে ফেলতে এখানে মুছুন।</translation>
-        </message>
-        <message>
             <source>Windows data</source>
             <translation>Windows ডেটা</translation>
         </message>
@@ -419,10 +437,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Wipes what is on it and starts afresh</source>
             <translation>এতে যা আছে সব মুছে নতুন করে শুরু করে</translation>
-        </message>
-        <message>
-            <source>Your files</source>
-            <translation>আপনার ফাইল</translation>
         </message>
         <message>
             <source>Your files (Home)</source>
@@ -454,12 +468,69 @@ The installer will quit and all changes will be lost.</source>
             <source>used when memory is full, encrypted</source>
             <translation>মেমরি ভরে গেলে ব্যবহার হয়, এনক্রিপ্টেড</translation>
         </message>
-    </context>
-    <context>
-        <name>DiskMapView</name>
+        <message>
+            <source>%1 used</source>
+            <extracomment>%1 is a size. How full a part of the disk is.</extracomment>
+            <translation>%1 ব্যবহৃত</translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <extracomment>%1 is the size of a part of the disk, %2 what is on it, such as "NTFS, encrypted" or "148 GB used".</extracomment>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>Choose what each part of the disk is for.</source>
+            <translation>ডিস্কের প্রতিটি অংশ কীসের জন্য তা বেছে নিন।</translation>
+        </message>
+        <message>
+            <source>Choose what the new partition is for.</source>
+            <translation>নতুন পার্টিশনটি কীসের জন্য তা বেছে নিন।</translation>
+        </message>
         <message>
             <source>Free space</source>
             <translation>খালি জায়গা</translation>
+        </message>
+        <message>
+            <source>Keep as it is</source>
+            <extracomment>On a part of the disk this install leaves alone.</extracomment>
+            <translation>যেমন আছে তেমনই রাখুন</translation>
+        </message>
+        <message>
+            <source>New</source>
+            <extracomment>On a partition that this install will make.</extracomment>
+            <translation>নতুন</translation>
+        </message>
+        <message>
+            <source>Pick one part of the disk for the Wild OS system.</source>
+            <translation>Wild OS সিস্টেমের জন্য ডিস্কের একটি অংশ বেছে নিন।</translation>
+        </message>
+        <message>
+            <source>Size in GB</source>
+            <translation>আকার (GB)</translation>
+        </message>
+        <message>
+            <source>Use %1 for</source>
+            <extracomment>The name of a menu, for a screen reader. %1 is a part of the disk such as Free space.</extracomment>
+            <translation>%1 যে কাজে ব্যবহার হবে</translation>
+        </message>
+        <message>
+            <source>Wild OS wants %1 for its system. This works, but it may fill up.</source>
+            <translation>Wild OS তার সিস্টেমের জন্য %1 চায়। এতেও চলবে, তবে জায়গা ভরে যেতে পারে।</translation>
+        </message>
+        <message numerus="yes">
+            <source>Will erase nothing, and create %n new partition(s).</source>
+            <translation>
+                <numerusform>কিছুই মুছে ফেলা হবে না, এবং %nটি নতুন পার্টিশন তৈরি হবে।</numerusform>
+                <numerusform>কিছুই মুছে ফেলা হবে না, এবং %nটি নতুন পার্টিশন তৈরি হবে।</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Will erase nothing.</source>
+            <translation>কিছুই মুছে ফেলা হবে না।</translation>
+        </message>
+        <message>
+            <source>Windows and its files. To make room beside it, go back and choose Keep Windows and add Wild OS, or delete it here to erase it.</source>
+            <translation>Windows ও এর ফাইল। এর পাশে জায়গা করতে ফিরে গিয়ে “Windows রেখে Wild OS যোগ করুন” বেছে নিন, অথবা এটি মুছে ফেলতে এখানে ডিলিট করুন।</translation>
         </message>
     </context>
     <context>
@@ -485,7 +556,7 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>HelpWindow</name>
+        <name>HelpPanel</name>
         <message>
             <source>Help with installing</source>
             <translation>ইনস্টল করতে সাহায্য</translation>
@@ -495,20 +566,28 @@ The installer will quit and all changes will be lost.</source>
             <translation>ইনস্টল হতে প্রায় 10 মিনিট লাগে। শেষ ধাপে আপনি “ইনস্টল করুন” চাপার আগে আপনার ডিস্কে কিছুই বদলায় না, তাই আগে সব ঘুরে দেখতে পারেন।</translation>
         </message>
         <message>
-            <source>Before we start</source>
-            <translation>শুরু করার আগে</translation>
-        </message>
-        <message>
-            <source>Checks this computer. Amber cards are Windows settings to change in Windows before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
-            <translation>এই কম্পিউটার পরীক্ষা করে। হলুদ কার্ডগুলো হলো এমন Windows সেটিংস যা Windows-এ বদলাতে হবে, তবেই Wild OS এর পাশে থাকতে পারবে। Windows প্রতিস্থাপন করতে এগুলোর কোনোটিই লাগে না।</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>কীবোর্ড</translation>
+            <source>Language and keyboard</source>
+            <translation>ভাষা ও কীবোর্ড</translation>
         </message>
         <message>
             <source>Pick the layout printed on your keys and try it in the box. It matters for the disk password, which you type before anything else loads.</source>
             <translation>আপনার কীগুলোতে যে লেআউট ছাপা আছে তা বেছে নিন এবং বাক্সে পরখ করে দেখুন। ডিস্ক পাসওয়ার্ডের জন্য এটি গুরুত্বপূর্ণ, কারণ অন্য কিছু লোড হওয়ার আগেই আপনাকে সেটি টাইপ করতে হয়।</translation>
+        </message>
+        <message>
+            <source>This PC</source>
+            <translation>এই পিসি</translation>
+        </message>
+        <message>
+            <source>Checks this computer. An amber mark is a setting to change in Windows before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
+            <translation>এই কম্পিউটার পরীক্ষা করে। কমলা চিহ্ন মানে Wild OS-কে Windows-এর পাশে রাখার আগে Windows-এ একটি সেটিং বদলাতে হবে। Windows প্রতিস্থাপন করতে এগুলোর কোনোটিই লাগে না।</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>আপনার সেটআপ</translation>
+        </message>
+        <message>
+            <source>A few questions about how you will use this PC. Anything you skip can be set up later in Settings.</source>
+            <translation>আপনি এই পিসি কীভাবে ব্যবহার করবেন সে বিষয়ে কয়েকটি প্রশ্ন। যা বাদ দেবেন, তা পরে সেটিংসে সেট আপ করা যাবে।</translation>
         </message>
         <message>
             <source>Where to install</source>
@@ -519,48 +598,96 @@ The installer will quit and all changes will be lost.</source>
             <translation>Windows রেখে ডিস্ক ভাগ করুন, এটি প্রতিস্থাপন করুন, অথবা নিজেই পার্টিশন সেট আপ করুন।</translation>
         </message>
         <message>
-            <source>Encryption</source>
-            <translation>এনক্রিপশন</translation>
+            <source>Disk password</source>
+            <translation>ডিস্ক পাসওয়ার্ড</translation>
         </message>
         <message>
-            <source>Your disk password locks everything when the computer is off. The recovery key is a spare way in, in case you forget the password.</source>
-            <translation>কম্পিউটার বন্ধ থাকলে আপনার ডিস্ক পাসওয়ার্ড সবকিছু লক করে রাখে। আপনি পাসওয়ার্ড ভুলে গেলে রিকভারি কী হলো ঢোকার বাড়তি একটি উপায়।</translation>
+            <source>Locks everything when the computer is off. The recovery key is a spare way in, in case you forget it.</source>
+            <translation>কম্পিউটার বন্ধ থাকলে সবকিছু লক করে রাখে। পাসওয়ার্ড ভুলে গেলে রিকভারি কী হলো ঢোকার বাড়তি উপায়।</translation>
         </message>
         <message>
             <source>Afterwards</source>
             <translation>এরপর</translation>
         </message>
         <message>
-            <source>When the computer restarts, Wild OS asks for your name and account, Wi-Fi and where you are, and can bring your files across from Windows.</source>
-            <translation>কম্পিউটার রিস্টার্ট হলে Wild OS আপনার নাম ও অ্যাকাউন্ট, Wi-Fi এবং আপনি কোথায় আছেন তা জিজ্ঞাসা করে, এবং Windows থেকে আপনার ফাইল নিয়ে আসতে পারে।</translation>
+            <source>When the computer restarts, Wild OS asks for your region, Wi-Fi and account, and can bring your files across from Windows.</source>
+            <translation>কম্পিউটার রিস্টার্ট হলে Wild OS আপনার অঞ্চল, Wi-Fi ও অ্যাকাউন্ট জানতে চায়, আর Windows থেকে আপনার ফাইল নিয়ে আসতে পারে।</translation>
         </message>
         <message>
             <source>Which one is right for me?</source>
             <translation>আমার জন্য কোনটি ঠিক?</translation>
         </message>
         <message>
-            <source>Install alongside Windows</source>
-            <translation>Windows-এর পাশাপাশি ইনস্টল করুন</translation>
+            <source>Keep Windows and add Wild OS</source>
+            <translation>Windows রেখে Wild OS যোগ করুন</translation>
         </message>
         <message>
             <source>Best if you still need Windows now and then. Both stay on the disk, and each time you switch on you pick which one starts. Windows keeps its files, and the space you give Wild OS comes from Windows' free space.</source>
             <translation>মাঝে মাঝে এখনও Windows দরকার হলে এটিই সবচেয়ে ভালো। দুটোই ডিস্কে থাকে, এবং প্রতিবার কম্পিউটার চালু করার সময় আপনি বেছে নেন কোনটি চালু হবে। Windows তার ফাইল রেখে দেয়, এবং আপনি Wild OS-কে যে জায়গা দেন তা Windows-এর খালি জায়গা থেকে আসে।</translation>
         </message>
         <message>
-            <source>Replace Windows</source>
-            <translation>Windows প্রতিস্থাপন করুন</translation>
+            <source>Replace Windows with Wild OS</source>
+            <translation>Windows-এর জায়গায় Wild OS বসান</translation>
         </message>
         <message>
             <source>Best if you are done with Windows. Everything on the disk is erased, so copy your files to a USB drive or online storage first. Wild OS gets the whole disk.</source>
             <translation>Windows আর দরকার না হলে এটিই সবচেয়ে ভালো। ডিস্কের সবকিছু মুছে ফেলা হয়, তাই আগে আপনার ফাইল কোনো USB ড্রাইভ বা অনলাইন স্টোরেজে কপি করুন। Wild OS পুরো ডিস্কটি পায়।</translation>
         </message>
         <message>
-            <source>Something else</source>
-            <translation>অন্য কিছু</translation>
+            <source>Set up disks yourself</source>
+            <translation>নিজেই ডিস্ক সেট আপ করুন</translation>
         </message>
         <message>
             <source>For people who know partitions: decide what each part of the disk is for, its size and whether it is encrypted.</source>
             <translation>যারা পার্টিশন বোঝেন তাদের জন্য: ডিস্কের প্রতিটি অংশ কীসের জন্য, তার আকার কত এবং তা এনক্রিপ্টেড কি না, তা ঠিক করুন।</translation>
+        </message>
+        <message>
+            <source>Turning on virtualisation</source>
+            <translation>ভার্চুয়ালাইজেশন চালু করা</translation>
+        </message>
+        <message>
+            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
+            <translation>Windows প্রোগ্রাম Windows-এর একটি কপিতে চলে, যার জন্য প্রসেসরের ভার্চুয়ালাইজেশন লাগে। এটি পিসির ফার্মওয়্যারের একটি সেটিং, অর্থাৎ সবকিছু চালু হওয়ার আগে যে মেনু দেখা যায়। এটি চালু করলে আর কিছু বদলায় না।</translation>
+        </message>
+        <message>
+            <source>What it is called</source>
+            <translation>এর নাম কী</translation>
+        </message>
+        <message>
+            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
+            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V বা SVM Mode. এটি সাধারণত Advanced, CPU Configuration বা Security-এর মধ্যে থাকে।</translation>
+        </message>
+        <message>
+            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
+            <translation>কম্পিউটার রিস্টার্ট করুন। চালু হওয়ার সময় Setup বা BIOS-এর জন্য যে কী দেখানো হয় সেটি চাপুন: প্রায়ই F2, Delete, F10 বা Esc.</translation>
+        </message>
+        <message>
+            <source>Find the virtualisation setting and set it to Enabled.</source>
+            <translation>ভার্চুয়ালাইজেশনের সেটিংটি খুঁজে Enabled করে দিন।</translation>
+        </message>
+        <message>
+            <source>Save and exit, usually with F10, and start this installer again.</source>
+            <translation>সংরক্ষণ করে বেরিয়ে আসুন, সাধারণত F10 দিয়ে, তারপর এই ইনস্টলার আবার চালু করুন।</translation>
+        </message>
+        <message>
+            <source>Starting the installer in UEFI mode</source>
+            <translation>ইনস্টলারটি UEFI মোডে চালু করা</translation>
+        </message>
+        <message>
+            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
+            <translation>এই ইনস্টলার পুরোনো পদ্ধতিতে, অর্থাৎ legacy BIOS মোডে চালু হয়েছে। Wild OS এভাবেও ঠিকঠাক ইনস্টল হয়, কিন্তু অ্যান্টি-চিটযুক্ত গেমের জন্য পিসিকে আধুনিক পদ্ধতিতে, অর্থাৎ UEFI-তে, সিকিউর বুট-সহ চালু হতে হয়।</translation>
+        </message>
+        <message>
+            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
+            <translation>USB স্টিক লাগানো রেখে কম্পিউটার রিস্টার্ট করুন। চালু হওয়ার সময় বুট মেনুর কী চাপুন: প্রায়ই F12, F11, F8 বা Esc.</translation>
+        </message>
+        <message>
+            <source>Pick the USB stick's entry that starts with UEFI.</source>
+            <translation>USB স্টিকের যে এন্ট্রি UEFI দিয়ে শুরু হয় সেটি বেছে নিন।</translation>
+        </message>
+        <message>
+            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
+            <translation>কোনো UEFI এন্ট্রি না থাকলে ফার্মওয়্যার সেটিংস খুলুন (প্রায়ই F2 বা Delete), CSM বা Legacy support বন্ধ করুন, সংরক্ষণ করে আবার চেষ্টা করুন।</translation>
         </message>
         <message>
             <source>Pausing BitLocker in Windows</source>
@@ -687,64 +814,12 @@ The installer will quit and all changes will be lost.</source>
             <translation>একটু দ্রুত চালু হয়, কিন্তু আপনার কম্পিউটার যার হাতে থাকবে সে-ই আপনার ফাইল পড়তে পারবে।</translation>
         </message>
         <message>
-            <source>Got it</source>
-            <translation>বুঝেছি</translation>
+            <source>The installer's log</source>
+            <translation>ইনস্টলারের লগ</translation>
         </message>
         <message>
-            <source>Your setup</source>
-            <translation>আপনার সেটআপ</translation>
-        </message>
-        <message>
-            <source>A few questions about how you will use this PC. Each yes adds a screen with the details. Anything you skip can be set up later in Settings.</source>
-            <translation>আপনি এই পিসি কীভাবে ব্যবহার করবেন সে বিষয়ে কয়েকটি প্রশ্ন। প্রতিটি হ্যাঁ-তে বিস্তারিতসহ একটি স্ক্রিন যোগ হয়। যা বাদ দেবেন তা পরে সেটিংসে সেট আপ করা যাবে।</translation>
-        </message>
-        <message>
-            <source>Turning on virtualisation</source>
-            <translation>ভার্চুয়ালাইজেশন চালু করা</translation>
-        </message>
-        <message>
-            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
-            <translation>Windows প্রোগ্রাম Windows-এর একটি কপিতে চলে, যার জন্য প্রসেসরের ভার্চুয়ালাইজেশন লাগে। এটি পিসির ফার্মওয়্যারের একটি সেটিং, অর্থাৎ সবকিছু চালু হওয়ার আগে যে মেনু দেখা যায়। এটি চালু করলে আর কিছু বদলায় না।</translation>
-        </message>
-        <message>
-            <source>What it is called</source>
-            <translation>এর নাম কী</translation>
-        </message>
-        <message>
-            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
-            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V বা SVM Mode. এটি সাধারণত Advanced, CPU Configuration বা Security-এর মধ্যে থাকে।</translation>
-        </message>
-        <message>
-            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
-            <translation>কম্পিউটার রিস্টার্ট করুন। চালু হওয়ার সময় Setup বা BIOS-এর জন্য যে কী দেখানো হয় সেটি চাপুন: প্রায়ই F2, Delete, F10 বা Esc.</translation>
-        </message>
-        <message>
-            <source>Find the virtualisation setting and set it to Enabled.</source>
-            <translation>ভার্চুয়ালাইজেশনের সেটিংটি খুঁজে Enabled করে দিন।</translation>
-        </message>
-        <message>
-            <source>Save and exit, usually with F10, and start this installer again.</source>
-            <translation>সংরক্ষণ করে বেরিয়ে আসুন, সাধারণত F10 দিয়ে, তারপর এই ইনস্টলার আবার চালু করুন।</translation>
-        </message>
-        <message>
-            <source>Starting the installer in UEFI mode</source>
-            <translation>ইনস্টলারটি UEFI মোডে চালু করা</translation>
-        </message>
-        <message>
-            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
-            <translation>এই ইনস্টলার পুরোনো পদ্ধতিতে, অর্থাৎ legacy BIOS মোডে চালু হয়েছে। Wild OS এভাবেও ঠিকঠাক ইনস্টল হয়, কিন্তু অ্যান্টি-চিটযুক্ত গেমের জন্য পিসিকে আধুনিক পদ্ধতিতে, অর্থাৎ UEFI-তে, সিকিউর বুট-সহ চালু হতে হয়।</translation>
-        </message>
-        <message>
-            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
-            <translation>USB স্টিক লাগানো রেখে কম্পিউটার রিস্টার্ট করুন। চালু হওয়ার সময় বুট মেনুর কী চাপুন: প্রায়ই F12, F11, F8 বা Esc.</translation>
-        </message>
-        <message>
-            <source>Pick the USB stick's entry that starts with UEFI.</source>
-            <translation>USB স্টিকের যে এন্ট্রি UEFI দিয়ে শুরু হয় সেটি বেছে নিন।</translation>
-        </message>
-        <message>
-            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
-            <translation>কোনো UEFI এন্ট্রি না থাকলে ফার্মওয়্যার সেটিংস খুলুন (প্রায়ই F2 বা Delete), CSM বা Legacy support বন্ধ করুন, সংরক্ষণ করে আবার চেষ্টা করুন।</translation>
+            <source>Close</source>
+            <translation>বন্ধ করুন</translation>
         </message>
     </context>
     <context>
@@ -792,25 +867,6 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>LanguageWindow</name>
-        <message>
-            <source>Choose your language</source>
-            <translation>আপনার ভাষা বেছে নিন</translation>
-        </message>
-        <message>
-            <source>Search languages</source>
-            <translation>ভাষা খুঁজুন</translation>
-        </message>
-        <message>
-            <source>No language matches "%1"</source>
-            <translation>“%1”-এর সাথে কোনো ভাষা মেলে না</translation>
-        </message>
-        <message>
-            <source>Done</source>
-            <translation>সম্পন্ন</translation>
-        </message>
-    </context>
-    <context>
         <name>LicenceWindow</name>
         <message>
             <source>GNU General Public License</source>
@@ -846,24 +902,16 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>PartitionRowsView</name>
-        <message>
-            <source>Keep as is</source>
-            <extracomment>On a partition this install leaves alone.</extracomment>
-            <translation>যেমন আছে রাখুন</translation>
-        </message>
-        <message>
-            <source>New</source>
-            <extracomment>On a partition that this install will make.</extracomment>
-            <translation>নতুন</translation>
-        </message>
-    </context>
-    <context>
         <name>PartitionSplitterWidget</name>
         <message>
             <source>%1 GB</source>
             <extracomment>A size. GB as people write it: Go in French, for instance.</extracomment>
             <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>Space kept for %1</source>
+            <extracomment>The name of a slider, for a screen reader. %1 is the other system (Windows).</extracomment>
+            <translation>%1-এর জন্য রাখা জায়গা</translation>
         </message>
     </context>
     <context>
@@ -969,15 +1017,10 @@ There was no output from the command.</source>
         </message>
     </context>
     <context>
-        <name>WSwitch</name>
+        <name>WCheck</name>
         <message>
-            <source>On</source>
-            <extracomment>The state of a switch.</extracomment>
-            <translation>চালু</translation>
-        </message>
-        <message>
-            <source>Off</source>
-            <translation>বন্ধ</translation>
+            <source>Show me how</source>
+            <translation>কীভাবে করতে হয় দেখান</translation>
         </message>
     </context>
     <context>
@@ -987,40 +1030,8 @@ There was no output from the command.</source>
             <translation>এই পিসিতে এখনও কিছু বদলায়নি।</translation>
         </message>
         <message>
-            <source>You can still replace Windows completely without changing anything.</source>
-            <translation>কিছু না বদলেও আপনি Windows সম্পূর্ণভাবে প্রতিস্থাপন করতে পারেন।</translation>
-        </message>
-        <message>
-            <source>You can add more layouts later in Settings.</source>
-            <translation>আপনি পরে সেটিংসে আরও লেআউট যোগ করতে পারবেন।</translation>
-        </message>
-        <message>
-            <source>Every partition must have a role before you can continue.</source>
-            <translation>এগিয়ে যাওয়ার আগে প্রতিটি পার্টিশনের একটি ভূমিকা থাকতে হবে।</translation>
-        </message>
-        <message>
-            <source>Nothing changes on your disk until you press Install on the last step.</source>
-            <translation>শেষ ধাপে আপনি “ইনস্টল করুন” চাপার আগে আপনার ডিস্কে কিছুই বদলায় না।</translation>
-        </message>
-        <message>
-            <source>You will create your account after the restart.</source>
-            <translation>রিস্টার্টের পরে আপনি আপনার অ্যাকাউন্ট তৈরি করবেন।</translation>
-        </message>
-        <message>
             <source>Nothing has changed yet.</source>
             <translation>এখনও কিছু বদলায়নি।</translation>
-        </message>
-        <message>
-            <source>Windows stays exactly as it was. You will choose which to start each time you switch on.</source>
-            <translation>Windows ঠিক যেমন ছিল তেমনই থাকে। প্রতিবার কম্পিউটার চালু করার সময় আপনি বেছে নেবেন কোনটি চালু হবে।</translation>
-        </message>
-        <message>
-            <source>Your other system stays exactly as it was. You will choose which to start each time you switch on.</source>
-            <translation>আপনার অন্য সিস্টেমটি ঠিক যেমন ছিল তেমনই থাকে। প্রতিবার কম্পিউটার চালু করার সময় আপনি বেছে নেবেন কোনটি চালু হবে।</translation>
-        </message>
-        <message>
-            <source>Keep this computer switched on until the install finishes.</source>
-            <translation>ইনস্টল শেষ না হওয়া পর্যন্ত এই কম্পিউটার চালু রাখুন।</translation>
         </message>
         <message>
             <source>Checking</source>
@@ -1030,10 +1041,6 @@ There was no output from the command.</source>
         <message>
             <source>Check again</source>
             <translation>আবার পরীক্ষা করুন</translation>
-        </message>
-        <message>
-            <source>Quit</source>
-            <translation>প্রস্থান করুন</translation>
         </message>
         <message>
             <source>Back</source>
@@ -1056,51 +1063,51 @@ There was no output from the command.</source>
             <translation>ইনস্টলার বন্ধ করুন</translation>
         </message>
         <message>
-            <source>Accept Microsoft's licence terms to set Windows up straight after install.</source>
-            <translation>ইনস্টলের পরপরই Windows সেট আপ করতে Microsoft-এর লাইসেন্স শর্ত মেনে নিন।</translation>
+            <source>You can still replace Windows without changing these.</source>
+            <translation>এগুলো না বদলেও আপনি Windows প্রতিস্থাপন করতে পারেন।</translation>
         </message>
         <message>
-            <source>Later, this is under Settings, Windows apps.</source>
-            <translation>পরে এটি সেটিংস, Windows অ্যাপ-এ পাবেন।</translation>
+            <source>Accept Microsoft's terms to set Windows up straight after install.</source>
+            <translation>ইনস্টলের পরপরই Windows সেট আপ করতে Microsoft-এর শর্ত মেনে নিন।</translation>
         </message>
         <message>
-            <source>Later, this is under Settings, Gaming.</source>
-            <translation>পরে এটি সেটিংস, গেমিং-এ পাবেন।</translation>
+            <source>Later, this is in Settings under Windows apps.</source>
+            <translation>পরে এটি সেটিংসে “Windows অ্যাপ”-এর মধ্যে পাবেন।</translation>
         </message>
         <message>
-            <source>Later, these are in the Store, under Wild OS.</source>
-            <translation>পরে এগুলো Store-এ, Wild OS-এর মধ্যে পাবেন।</translation>
+            <source>Later, this is in Settings under Gaming.</source>
+            <translation>পরে এটি সেটিংসে “গেমিং”-এর মধ্যে পাবেন।</translation>
         </message>
         <message>
-            <source>Anything you skip can be set up later in Settings.</source>
-            <translation>যা বাদ দেবেন তা পরে সেটিংসে সেট আপ করা যাবে।</translation>
+            <source>Later, these are in the Store.</source>
+            <translation>পরে এগুলো Store-এ পাবেন।</translation>
         </message>
         <message>
-            <source>Choose how Wild OS should run to continue.</source>
-            <translation>এগিয়ে যেতে Wild OS কীভাবে চলবে তা বেছে নিন।</translation>
+            <source>Nothing changes on your disk until the last step.</source>
+            <translation>শেষ ধাপের আগে আপনার ডিস্কে কিছুই বদলায় না।</translation>
+        </message>
+        <message>
+            <source>You create your account after the restart.</source>
+            <translation>রিস্টার্টের পর আপনি আপনার অ্যাকাউন্ট তৈরি করবেন।</translation>
+        </message>
+        <message>
+            <source>You can leave it running and come back.</source>
+            <translation>এটি চালু রেখে পরে ফিরে আসতে পারেন।</translation>
+        </message>
+        <message>
+            <source>Save the key or write it down to carry on.</source>
+            <translation>এগিয়ে যেতে কী-টি সংরক্ষণ করুন বা লিখে রাখুন।</translation>
+        </message>
+        <message>
+            <source>Start over</source>
+            <translation>প্রথম থেকে শুরু করুন</translation>
         </message>
     </context>
     <context>
         <name>calamares-sidebar</name>
         <message>
-            <source>Licence</source>
-            <translation>লাইসেন্স</translation>
-        </message>
-        <message>
-            <source>Before we start</source>
-            <translation>শুরু করার আগে</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>কীবোর্ড</translation>
-        </message>
-        <message>
             <source>Where to install</source>
             <translation>কোথায় ইনস্টল করবেন</translation>
-        </message>
-        <message>
-            <source>Encryption</source>
-            <translation>এনক্রিপশন</translation>
         </message>
         <message>
             <source>Install</source>
@@ -1142,183 +1149,143 @@ There was no output from the command.</source>
             <source>Apps</source>
             <translation>অ্যাপ</translation>
         </message>
+        <message>
+            <source>Questions</source>
+            <translation>প্রশ্ন</translation>
+        </message>
+        <message>
+            <source>Language and keyboard</source>
+            <translation>ভাষা ও কীবোর্ড</translation>
+        </message>
+        <message>
+            <source>Terms</source>
+            <translation>শর্ত</translation>
+        </message>
+        <message>
+            <source>This PC</source>
+            <translation>এই পিসি</translation>
+        </message>
+        <message>
+            <source>Disk password</source>
+            <translation>ডিস্ক পাসওয়ার্ড</translation>
+        </message>
     </context>
     <context>
         <name>check-computer</name>
         <message>
             <source>Windows is using BitLocker</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Windows-এ BitLocker চালু আছে</translation>
         </message>
         <message>
-            <source>BitLocker is Windows' own drive encryption. To make room for Wild OS we need to resize the Windows drive, which BitLocker blocks. Pause it in Windows for one restart; Windows switches it back on afterwards.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>BitLocker হলো Windows-এর নিজস্ব ড্রাইভ এনক্রিপশন। Wild OS-এর জায়গা করতে আমাদের Windows ড্রাইভের আকার বদলাতে হয়, যা BitLocker আটকে দেয়। Windows-এ এটি একটি রিস্টার্টের জন্য সাময়িক বন্ধ করুন; এরপর Windows এটি আবার চালু করে দেয়।</translation>
-        </message>
-        <message>
-            <source>Restart into Windows and open Settings</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>রিস্টার্ট করে Windows-এ যান এবং Settings খুলুন</translation>
-        </message>
-        <message>
-            <source>Go to Privacy and security, then Device encryption (or search "Manage BitLocker")</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Privacy &amp; security, তারপর Device encryption-এ যান (অথবা “Manage BitLocker” খুঁজুন)</translation>
-        </message>
-        <message>
-            <source>Choose Suspend protection, then restart back into this installer</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Suspend protection বেছে নিন, তারপর রিস্টার্ট করে এই ইনস্টলারে ফিরে আসুন</translation>
-        </message>
-        <message>
             <source>Windows Fast Startup is on</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Windows-এর Fast Startup চালু আছে</translation>
         </message>
         <message>
-            <source>This Windows setting keeps Windows half-asleep, which can damage files you open from both systems. Turning it off makes Windows start a few seconds slower.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>এই Windows সেটিং Windows-কে আধা-ঘুমন্ত রাখে, এতে দুই সিস্টেম থেকেই খোলা ফাইল নষ্ট হতে পারে। এটি বন্ধ করলে Windows কয়েক সেকেন্ড ধীরে চালু হয়।</translation>
-        </message>
-        <message>
-            <source>In Windows, open Control Panel, then Power Options</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Windows-এ Control Panel খুলুন, তারপর Power Options</translation>
-        </message>
-        <message>
-            <source>Choose "Choose what the power buttons do"</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>“Choose what the power buttons do” বেছে নিন</translation>
-        </message>
-        <message>
-            <source>Untick "Turn on fast startup" and save</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>“Turn on fast startup” থেকে টিক তুলে সংরক্ষণ করুন</translation>
-        </message>
-        <message>
             <source>Secure Boot is on</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>সিকিউর বুট চালু আছে</translation>
         </message>
         <message>
-            <source>Wild OS works with Secure Boot, so you can leave it on.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Wild OS সিকিউর বুটের সাথে কাজ করে, তাই এটি চালু রাখতে পারেন।</translation>
-        </message>
-        <message>
             <source>Running on battery</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>ব্যাটারিতে চলছে</translation>
         </message>
         <message>
             <source>Plug the computer in before you install. If the battery runs out halfway, Wild OS will not start.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>ইনস্টল করার আগে কম্পিউটার চার্জারে লাগান। মাঝপথে ব্যাটারি ফুরিয়ে গেলে Wild OS চালু হবে না।</translation>
         </message>
         <message>
             <source>Plugged in</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>চার্জারে লাগানো আছে</translation>
         </message>
         <message>
-            <source>Keep it plugged in until setup finishes.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>সেটআপ শেষ না হওয়া পর্যন্ত চার্জারে লাগিয়ে রাখুন।</translation>
-        </message>
-        <message>
             <source>Windows did not shut down fully</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Windows পুরোপুরি শাট ডাউন হয়নি</translation>
         </message>
         <message>
-            <source>The Windows drive was left in the middle of something, so it is not safe to resize it yet. Shutting Windows down properly sorts this out.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Windows ড্রাইভকে কোনো কাজের মাঝখানে ছেড়ে দেওয়া হয়েছিল, তাই এখনই এর আকার বদলানো নিরাপদ নয়। Windows ঠিকমতো শাট ডাউন করলে এটি ঠিক হয়ে যায়।</translation>
-        </message>
-        <message>
-            <source>Start Windows and sign in</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Windows চালু করে সাইন ইন করুন</translation>
-        </message>
-        <message>
-            <source>Hold Shift while you choose Shut down</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Shut down বেছে নেওয়ার সময় Shift চেপে ধরে রাখুন</translation>
-        </message>
-        <message>
-            <source>Start this installer again</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>এই ইনস্টলার আবার চালু করুন</translation>
-        </message>
-        <message>
             <source>Enough space</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>যথেষ্ট জায়গা আছে</translation>
         </message>
         <message>
             <source>%1 GB free on Windows (C:). Wild OS needs 40 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>Windows (C:)-এ %1 GB খালি। Wild OS-এর 40 GB দরকার।</translation>
         </message>
         <message>
             <source>Secure Boot is off</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>সিকিউর বুট বন্ধ আছে</translation>
         </message>
         <message>
             <source>Wild OS works either way. You don't need to change it.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>Wild OS দুইভাবেই কাজ করে। আপনার এটি বদলানোর দরকার নেই।</translation>
         </message>
         <message>
-            <source>This computer starts in legacy BIOS mode</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
-            <translation>এই কম্পিউটার লিগ্যাসি BIOS মোডে চালু হয়</translation>
-        </message>
-        <message>
             <source>Wild OS installs this way too. There is nothing to change.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>Wild OS এভাবেও ইনস্টল হয়। কিছু বদলানোর নেই।</translation>
         </message>
         <message>
             <source>Windows (C:) is nearly full</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Windows (C:) প্রায় ভরে গেছে</translation>
         </message>
         <message>
             <source>Windows has %1 GB free. Wild OS needs 40 GB of it to sit alongside Windows.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>Windows-এ %1 GB খালি আছে। Windows-এর পাশাপাশি থাকতে Wild OS-এর তার মধ্যে 40 GB দরকার।</translation>
         </message>
         <message>
-            <source>In Windows, open Settings, then System, then Storage</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Windows-এ Settings খুলুন, তারপর System, তারপর Storage</translation>
-        </message>
-        <message>
-            <source>Use Cleanup recommendations, or move big files to another drive</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Cleanup recommendations ব্যবহার করুন, অথবা বড় ফাইল অন্য ড্রাইভে সরান</translation>
-        </message>
-        <message>
-            <source>Restart into this installer when there is 45 GB free</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>45 GB খালি হলে রিস্টার্ট করে এই ইনস্টলারে ফিরে আসুন</translation>
-        </message>
-        <message>
             <source>Your %1 GB disk has room. Wild OS needs 40 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>আপনার %1 GB ডিস্কে জায়গা আছে। Wild OS-এর 40 GB দরকার।</translation>
         </message>
         <message>
             <source>Not enough space</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>যথেষ্ট জায়গা নেই</translation>
         </message>
         <message>
             <source>Wild OS needs a disk of at least 40 GB. The biggest one here has %1 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>Wild OS-এর কমপক্ষে 40 GB-র একটি ডিস্ক দরকার। এখানকার সবচেয়ে বড়টি %1 GB।</translation>
+        </message>
+        <message>
+            <source>Windows' own drive encryption. Suspend it in Windows so its drive can be made smaller.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Windows-এর নিজস্ব ড্রাইভ এনক্রিপশন। Windows-এ এটি স্থগিত করুন, যাতে এর ড্রাইভ ছোট করা যায়।</translation>
+        </message>
+        <message>
+            <source>It keeps Windows half asleep, which can damage files opened from another system.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>এটি Windows-কে আধা ঘুমন্ত রাখে, এতে অন্য সিস্টেম থেকে খোলা ফাইল নষ্ট হতে পারে।</translation>
+        </message>
+        <message>
+            <source>Wild OS works with it, so leave it on.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Wild OS এর সাথে কাজ করে, তাই এটি চালু রাখুন।</translation>
+        </message>
+        <message>
+            <source>Keep it plugged in until the install finishes.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>ইনস্টল শেষ না হওয়া পর্যন্ত চার্জারে লাগিয়ে রাখুন।</translation>
+        </message>
+        <message>
+            <source>Its drive is still marked as in use, so it can't be made smaller yet. Shut Windows down properly first.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>এর ড্রাইভ এখনও ব্যবহৃত হচ্ছে বলে চিহ্নিত, তাই এখনই ছোট করা যাবে না। আগে Windows ঠিকভাবে শাট ডাউন করুন।</translation>
+        </message>
+        <message>
+            <source>This PC starts in legacy BIOS mode</source>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
+            <translation>এই পিসি লিগ্যাসি BIOS মোডে চালু হয়</translation>
         </message>
     </context>
     <context>
@@ -1328,16 +1295,8 @@ There was no output from the command.</source>
             <translation>আপনার ফাইল সুরক্ষিত করুন</translation>
         </message>
         <message>
-            <source>Wild OS encrypts the whole of its disk space. You will type this password each time the computer starts, before anything else loads.</source>
-            <translation>Wild OS ডিস্কে তার পুরো জায়গাটি এনক্রিপ্ট করে। প্রতিবার কম্পিউটার চালু হলে, অন্য কিছু লোড হওয়ার আগে আপনি এই পাসওয়ার্ড টাইপ করবেন।</translation>
-        </message>
-        <message>
             <source>Disk password</source>
             <translation>ডিস্ক পাসওয়ার্ড</translation>
-        </message>
-        <message>
-            <source>Use at least 8 characters</source>
-            <translation>কমপক্ষে 8টি অক্ষর ব্যবহার করুন</translation>
         </message>
         <message>
             <source>Too short</source>
@@ -1381,24 +1340,40 @@ There was no output from the command.</source>
             <translation>একটি রিকভারি কী তৈরি করুন</translation>
         </message>
         <message>
-            <source>A one-off code to save or write down, in case you ever forget the password. Recommended.</source>
-            <translation>সংরক্ষণ করা বা লিখে রাখার জন্য একবারের একটি কোড, যদি কখনও পাসওয়ার্ড ভুলে যান। প্রস্তাবিত।</translation>
+            <source>Wild OS locks its part of the disk with a password you type each time the PC starts.</source>
+            <translation>Wild OS ডিস্কে তার নিজের অংশ একটি পাসওয়ার্ড দিয়ে লক করে, যা আপনি প্রতিবার পিসি চালু হলে টাইপ করেন।</translation>
         </message>
         <message>
-            <source>Don't encrypt</source>
-            <translation>এনক্রিপ্ট করবেন না</translation>
+            <source>Encrypt this disk</source>
+            <translation>এই ডিস্ক এনক্রিপ্ট করুন</translation>
         </message>
         <message>
-            <source>Faster to start, but anyone who gets hold of this computer or its disk can read your files. Not recommended.</source>
-            <translation>দ্রুত চালু হয়, কিন্তু এই কম্পিউটার বা এর ডিস্ক যার হাতে পড়বে সে-ই আপনার ফাইল পড়তে পারবে। প্রস্তাবিত নয়।</translation>
+            <source>Recommended. Without the password, nobody can read what is on it.</source>
+            <translation>প্রস্তাবিত। পাসওয়ার্ড ছাড়া এতে যা আছে তা কেউ পড়তে পারে না।</translation>
         </message>
         <message>
-            <source>Your files will not be encrypted. Anyone who has this computer, or takes its disk out, can read them.</source>
-            <translation>আপনার ফাইল এনক্রিপ্ট করা হবে না। যার কাছে এই কম্পিউটার আছে, বা যে এর ডিস্ক খুলে নেবে, সে-ই সেগুলো পড়তে পারবে।</translation>
+            <source>Anyone who has this PC, or takes its disk out, can read your files.</source>
+            <translation>যার কাছে এই পিসি আছে, বা যে এর ডিস্ক খুলে নেবে, সে-ই আপনার ফাইল পড়তে পারবে।</translation>
         </message>
         <message>
-            <source>If you lose both the password and the recovery key, nobody can get your files back, not even us. That's what keeps them safe.</source>
-            <translation>পাসওয়ার্ড ও রিকভারি কী দুটোই হারিয়ে ফেললে কেউ আপনার ফাইল ফিরিয়ে আনতে পারবে না, আমরাও না। এ কারণেই সেগুলো নিরাপদ থাকে।</translation>
+            <source>Use at least 8 characters.</source>
+            <translation>কমপক্ষে 8টি অক্ষর ব্যবহার করুন।</translation>
+        </message>
+        <message>
+            <source>A spare way in if you forget the password. You save it or write it down at the end.</source>
+            <translation>পাসওয়ার্ড ভুলে গেলে ঢোকার বাড়তি উপায়। শেষে আপনি এটি সংরক্ষণ করেন বা লিখে রাখেন।</translation>
+        </message>
+        <message>
+            <source>If you lose both the password and the recovery key, nobody can get your files back, not even us.</source>
+            <translation>পাসওয়ার্ড ও রিকভারি কী দুটোই হারিয়ে ফেললে কেউ আপনার ফাইল ফিরিয়ে আনতে পারবে না, আমরাও না।</translation>
+        </message>
+        <message>
+            <source>If you lose the password, nobody can get your files back, not even us.</source>
+            <translation>পাসওয়ার্ড হারিয়ে ফেললে কেউ আপনার ফাইল ফিরিয়ে আনতে পারবে না, আমরাও না।</translation>
+        </message>
+        <message>
+            <source>You can't turn encryption on later without installing again.</source>
+            <translation>আবার ইনস্টল না করে আপনি পরে এনক্রিপশন চালু করতে পারবেন না।</translation>
         </message>
     </context>
     <context>
@@ -1408,24 +1383,8 @@ There was no output from the command.</source>
             <translation>Wild OS ইনস্টল হয়েছে</translation>
         </message>
         <message>
-            <source>Restart now. Next you'll create your account and join Wi-Fi.</source>
-            <translation>এখনই রিস্টার্ট করুন। এরপর আপনি আপনার অ্যাকাউন্ট তৈরি করবেন ও Wi-Fi-তে যুক্ত হবেন।</translation>
-        </message>
-        <message>
-            <source>Remove the USB stick, then restart. Next you'll create your account, join Wi-Fi and bring your files across.</source>
-            <translation>USB স্টিকটি খুলে নিন, তারপর রিস্টার্ট করুন। এরপর আপনি আপনার অ্যাকাউন্ট তৈরি করবেন, Wi-Fi-তে যুক্ত হবেন এবং আপনার ফাইল নিয়ে আসবেন।</translation>
-        </message>
-        <message>
-            <source>Remove the USB stick, then restart. Next you'll create your account and join Wi-Fi.</source>
-            <translation>USB স্টিকটি খুলে নিন, তারপর রিস্টার্ট করুন। এরপর আপনি আপনার অ্যাকাউন্ট তৈরি করবেন ও Wi-Fi-তে যুক্ত হবেন।</translation>
-        </message>
-        <message>
             <source>Your recovery key</source>
             <translation>আপনার রিকভারি কী</translation>
-        </message>
-        <message>
-            <source>It unlocks the disk if you forget your disk password. This is the only time it is shown, and it is not kept on this computer.</source>
-            <translation>আপনি ডিস্ক পাসওয়ার্ড ভুলে গেলে এটি ডিস্ক আনলক করে। এটি শুধু এই একবারই দেখানো হয়, এবং এই কম্পিউটারে রাখা হয় না।</translation>
         </message>
         <message>
             <source>Save to a USB stick</source>
@@ -1436,42 +1395,8 @@ There was no output from the command.</source>
             <translation>আমি এটি লিখে রেখেছি</translation>
         </message>
         <message>
-            <source>Plug in a USB stick, then press Look again.</source>
-            <translation>একটি USB স্টিক লাগান, তারপর “আবার খুঁজুন” চাপুন।</translation>
-        </message>
-        <message>
-            <source>Save it on:</source>
-            <extracomment>Followed by a button for each USB drive.</extracomment>
-            <translation>এখানে সংরক্ষণ করুন:</translation>
-        </message>
-        <message>
-            <source>%1 (%2)</source>
-            <extracomment>The name of a USB drive and its size.</extracomment>
-            <translation>%1 (%2)</translation>
-        </message>
-        <message>
             <source>Look again</source>
             <translation>আবার খুঁজুন</translation>
-        </message>
-        <message>
-            <source>Cancel</source>
-            <translation>বাতিল</translation>
-        </message>
-        <message>
-            <source>When the computer starts you'll see a menu to choose Wild OS or Windows.</source>
-            <translation>কম্পিউটার চালু হলে Wild OS বা Windows বেছে নেওয়ার একটি মেনু দেখতে পাবেন।</translation>
-        </message>
-        <message>
-            <source>When the computer starts you'll see a menu to choose Wild OS or your other system.</source>
-            <translation>কম্পিউটার চালু হলে Wild OS বা আপনার অন্য সিস্টেম বেছে নেওয়ার একটি মেনু দেখতে পাবেন।</translation>
-        </message>
-        <message>
-            <source>You wrote down your recovery key. Keep it somewhere other than this computer.</source>
-            <translation>আপনি আপনার রিকভারি কী লিখে রেখেছেন। এটি এই কম্পিউটার ছাড়া অন্য কোথাও রাখুন।</translation>
-        </message>
-        <message>
-            <source>Your recovery key was saved. Keep it somewhere other than this computer.</source>
-            <translation>আপনার রিকভারি কী সংরক্ষণ করা হয়েছে। এটি এই কম্পিউটার ছাড়া অন্য কোথাও রাখুন।</translation>
         </message>
         <message>
             <source>The recovery key could not be added, so only your disk password unlocks the disk.</source>
@@ -1482,12 +1407,109 @@ There was no output from the command.</source>
             <translation>ইনস্টল শেষ হয়নি</translation>
         </message>
         <message>
-            <source>Something went wrong partway through. The details below show where it stopped.</source>
-            <translation>মাঝপথে কিছু একটা গোলমাল হয়েছে। নিচের বিবরণে দেখা যাবে এটি কোথায় থেমেছে।</translation>
+            <source>One thing before you restart. Keep this key somewhere other than this PC.</source>
+            <translation>রিস্টার্ট করার আগে একটি কথা। এই কী-টি এই পিসি ছাড়া অন্য কোথাও রাখুন।</translation>
         </message>
         <message>
-            <source>A full log is saved as installation.log in the live session's Home folder.</source>
-            <translation>পুরো লগটি লাইভ সেশনের হোম ফোল্ডারে installation.log নামে সংরক্ষিত আছে।</translation>
+            <source>Restart now. Next you create your account and join Wi-Fi.</source>
+            <translation>এখন রিস্টার্ট করুন। এরপর আপনি আপনার অ্যাকাউন্ট তৈরি করবেন এবং Wi-Fi-তে যুক্ত হবেন।</translation>
+        </message>
+        <message>
+            <source>Take the USB stick out, then restart. Next you create your account, join Wi-Fi and bring your files across.</source>
+            <translation>USB স্টিকটি খুলে নিন, তারপর রিস্টার্ট করুন। এরপর আপনি আপনার অ্যাকাউন্ট তৈরি করবেন, Wi-Fi-তে যুক্ত হবেন এবং আপনার ফাইল নিয়ে আসবেন।</translation>
+        </message>
+        <message>
+            <source>Take the USB stick out, then restart. Next you create your account and join Wi-Fi.</source>
+            <translation>USB স্টিকটি খুলে নিন, তারপর রিস্টার্ট করুন। এরপর আপনি আপনার অ্যাকাউন্ট তৈরি করবেন এবং Wi-Fi-তে যুক্ত হবেন।</translation>
+        </message>
+        <message>
+            <source>It unlocks the disk if you forget your password. This is the only time it is shown.</source>
+            <translation>আপনি পাসওয়ার্ড ভুলে গেলে এটি ডিস্ক আনলক করে। এটি শুধু এই একবারই দেখানো হয়।</translation>
+        </message>
+        <message>
+            <source>%1, plugged in</source>
+            <extracomment>Beside the name of a USB stick. %1 is its size.</extracomment>
+            <translation>%1, লাগানো আছে</translation>
+        </message>
+        <message>
+            <source>Save here</source>
+            <translation>এখানে সংরক্ষণ করুন</translation>
+        </message>
+        <message>
+            <source>No USB stick found</source>
+            <translation>কোনো USB স্টিক পাওয়া যায়নি</translation>
+        </message>
+        <message>
+            <source>Plug one in, other than the one Wild OS is on, then press Look again.</source>
+            <translation>যেটিতে Wild OS আছে সেটি ছাড়া অন্য একটি USB স্টিক লাগান, তারপর “আবার খুঁজুন” চাপুন।</translation>
+        </message>
+        <message>
+            <source>You wrote down your recovery key.</source>
+            <translation>আপনি আপনার রিকভারি কী লিখে রেখেছেন।</translation>
+        </message>
+        <message>
+            <source>Your recovery key was saved to the USB stick.</source>
+            <translation>আপনার রিকভারি কী USB স্টিকে সংরক্ষণ করা হয়েছে।</translation>
+        </message>
+        <message>
+            <source>When the PC starts, a menu lets you choose Wild OS or Windows.</source>
+            <translation>পিসি চালু হলে একটি মেনু থেকে আপনি Wild OS বা Windows বেছে নিতে পারেন।</translation>
+        </message>
+        <message>
+            <source>When the PC starts, a menu lets you choose Wild OS or your other system.</source>
+            <translation>পিসি চালু হলে একটি মেনু থেকে আপনি Wild OS বা আপনার অন্য সিস্টেমটি বেছে নিতে পারেন।</translation>
+        </message>
+        <message>
+            <source>It stopped while preparing the disk. Nothing was added to the start-up menu.</source>
+            <translation>ডিস্ক প্রস্তুত করার সময় ইনস্টল থেমে গেছে। স্টার্টআপ মেনুতে কিছু যোগ করা হয়নি।</translation>
+        </message>
+        <message>
+            <source>It stopped while locking the disk with your password. Nothing was added to the start-up menu.</source>
+            <translation>আপনার পাসওয়ার্ড দিয়ে ডিস্ক লক করার সময় ইনস্টল থেমে গেছে। স্টার্টআপ মেনুতে কিছু যোগ করা হয়নি।</translation>
+        </message>
+        <message>
+            <source>It stopped while copying system files. Nothing was added to the start-up menu.</source>
+            <translation>সিস্টেম ফাইল কপি করার সময় ইনস্টল থেমে গেছে। স্টার্টআপ মেনুতে কিছু যোগ করা হয়নি।</translation>
+        </message>
+        <message>
+            <source>It stopped while applying your choices. Nothing was added to the start-up menu.</source>
+            <translation>আপনার পছন্দগুলো প্রয়োগ করার সময় ইনস্টল থেমে গেছে। স্টার্টআপ মেনুতে কিছু যোগ করা হয়নি।</translation>
+        </message>
+        <message>
+            <source>It stopped while setting up the start-up menu.</source>
+            <translation>স্টার্টআপ মেনু সেট আপ করার সময় ইনস্টল থেমে গেছে।</translation>
+        </message>
+        <message>
+            <source>What went wrong</source>
+            <translation>কী সমস্যা হয়েছে</translation>
+        </message>
+        <message>
+            <source>What to try</source>
+            <translation>কী করে দেখবেন</translation>
+        </message>
+        <message>
+            <source>Use a different USB port, or make the stick again on another computer, then start over.</source>
+            <translation>অন্য একটি USB পোর্ট ব্যবহার করুন, অথবা অন্য কম্পিউটারে স্টিকটি আবার তৈরি করুন, তারপর নতুন করে শুরু করুন।</translation>
+        </message>
+        <message>
+            <source>Start over. If it stops in the same place, ask for help at wildos.io and send the log.</source>
+            <translation>নতুন করে শুরু করুন। একই জায়গায় থেমে গেলে wildos.io-তে সাহায্য চান এবং লগটি পাঠান।</translation>
+        </message>
+        <message>
+            <source>Full details</source>
+            <translation>সম্পূর্ণ বিবরণ</translation>
+        </message>
+        <message>
+            <source>Saved as installation.log in the Home folder of this session.</source>
+            <translation>এই সেশনের হোম ফোল্ডারে installation.log নামে সংরক্ষিত আছে।</translation>
+        </message>
+        <message>
+            <source>The log says what the installer did, step by step.</source>
+            <translation>ইনস্টলার ধাপে ধাপে কী করেছে তা লগে লেখা আছে।</translation>
+        </message>
+        <message>
+            <source>Open the log</source>
+            <translation>লগ খুলুন</translation>
         </message>
     </context>
     <context>
@@ -1549,41 +1571,49 @@ There was no output from the command.</source>
     <context>
         <name>keyboardq</name>
         <message>
-            <source>Choose your keyboard</source>
-            <translation>আপনার কীবোর্ড বেছে নিন</translation>
-        </message>
-        <message>
-            <source>We picked this from your language. Try typing below to check it matches the keys on your keyboard.</source>
-            <translation>আমরা আপনার ভাষা দেখে এটি বেছেছি। এটি আপনার কীবোর্ডের কীগুলোর সাথে মেলে কি না দেখতে নিচে টাইপ করে দেখুন।</translation>
-        </message>
-        <message>
-            <source>Detected from your language</source>
-            <translation>আপনার ভাষা থেকে শনাক্ত করা</translation>
-        </message>
-        <message>
-            <source>For Apple keyboards</source>
-            <translation>Apple কীবোর্ডের জন্য</translation>
-        </message>
-        <message>
             <source>Search layouts</source>
             <translation>লেআউট খুঁজুন</translation>
-        </message>
-        <message>
-            <source>Search keyboard layouts</source>
-            <translation>কীবোর্ড লেআউট খুঁজুন</translation>
         </message>
         <message>
             <source>No layout matches "%1"</source>
             <translation>“%1”-এর সাথে কোনো লেআউট মেলে না</translation>
         </message>
         <message>
-            <source>Try it</source>
-            <translation>পরখ করে দেখুন</translation>
+            <source>Choose your language and keyboard</source>
+            <translation>আপনার ভাষা ও কীবোর্ড বেছে নিন</translation>
         </message>
         <message>
-            <source>Type here, for example %1</source>
+            <source>Wild OS uses these from now on, and after it is installed.</source>
+            <translation>Wild OS এখন থেকে এগুলোই ব্যবহার করে, ইনস্টল হওয়ার পরেও।</translation>
+        </message>
+        <message>
+            <source>Language</source>
+            <translation>ভাষা</translation>
+        </message>
+        <message>
+            <source>Search languages</source>
+            <translation>ভাষা খুঁজুন</translation>
+        </message>
+        <message>
+            <source>No language matches "%1"</source>
+            <translation>“%1”-এর সাথে কোনো ভাষা মেলে না</translation>
+        </message>
+        <message>
+            <source>Keyboard</source>
+            <translation>কীবোর্ড</translation>
+        </message>
+        <message>
+            <source>Try your keys</source>
+            <translation>আপনার কীগুলো পরখ করুন</translation>
+        </message>
+        <message>
+            <source>Type a few letters and symbols, for example %1</source>
             <extracomment>%1 is a few characters whose keys differ between layouts.</extracomment>
-            <translation>এখানে টাইপ করুন, যেমন %1</translation>
+            <translation>কয়েকটি অক্ষর ও চিহ্ন টাইপ করুন, যেমন %1</translation>
+        </message>
+        <message>
+            <source>Your disk password is typed with this keyboard, so check the symbols you use in it.</source>
+            <translation>আপনার ডিস্ক পাসওয়ার্ড এই কীবোর্ড দিয়েই টাইপ করা হয়, তাই এতে যে চিহ্নগুলো ব্যবহার করেন সেগুলো দেখে নিন।</translation>
         </message>
     </context>
     <context>
@@ -1593,21 +1623,8 @@ There was no output from the command.</source>
             <translation>ফ্রি সফটওয়্যার, কোনো ওয়ারেন্টি ছাড়া</translation>
         </message>
         <message>
-            <source>Wild OS is free and open source. Please read what that means before you install it.</source>
-            <translation>Wild OS ফ্রি ও ওপেন সোর্স। ইনস্টল করার আগে এর মানে কী তা অনুগ্রহ করে পড়ে নিন।</translation>
-        </message>
-        <message>
-            <source>Language, %1</source>
-            <extracomment>Read out by a screen reader for the button that changes the language; %1 is the one in use.</extracomment>
-            <translation>ভাষা, %1</translation>
-        </message>
-        <message>
             <source>Yours to use, copy, change and share</source>
             <translation>ব্যবহার, কপি, পরিবর্তন ও শেয়ার করার জন্য আপনার</translation>
-        </message>
-        <message>
-            <source>Wild OS is released under the GNU General Public License, version 3 or later. There is no fee and no account.</source>
-            <translation>Wild OS GNU জেনারেল পাবলিক লাইসেন্স, সংস্করণ 3 বা পরবর্তী সংস্করণের অধীনে প্রকাশিত। কোনো ফি নেই, কোনো অ্যাকাউন্টও লাগে না।</translation>
         </message>
         <message>
             <source>It comes as it is, with no warranty</source>
@@ -1622,10 +1639,6 @@ There was no output from the command.</source>
             <translation>যারা এটি তৈরি করেন তারা দায়ী নন</translation>
         </message>
         <message>
-            <source>If something goes wrong, including lost files, lost work or a PC that will not start, the Wild OS project and its contributors are not responsible, as far as the law allows.</source>
-            <translation>কোনো সমস্যা হলে, যার মধ্যে হারানো ফাইল, হারানো কাজ বা চালু না হওয়া পিসিও আছে, আইন যতদূর অনুমতি দেয় ততদূর Wild OS প্রকল্প ও এর অবদানকারীরা দায়ী নন।</translation>
-        </message>
-        <message>
             <source>Back up before you carry on</source>
             <translation>এগোনোর আগে ব্যাকআপ নিন</translation>
         </message>
@@ -1638,12 +1651,24 @@ There was no output from the command.</source>
             <translation>সম্পূর্ণ লাইসেন্স পড়ুন</translation>
         </message>
         <message>
-            <source>Other software keeps its own terms: Brave, hardware drivers and anything you add from the Store. Windows mode needs your own Windows licence and Microsoft's terms.</source>
-            <translation>অন্যান্য সফটওয়্যারের নিজস্ব শর্ত বহাল থাকে: Brave, হার্ডওয়্যার ড্রাইভার এবং Store থেকে আপনি যা যোগ করেন। Windows মোডের জন্য আপনার নিজের Windows লাইসেন্স লাগে এবং Microsoft-এর শর্ত প্রযোজ্য।</translation>
+            <source>Wild OS is free and open source. Here is what that means before you install it.</source>
+            <translation>Wild OS বিনামূল্যের ও ওপেন সোর্স। ইনস্টল করার আগে জেনে নিন এর মানে কী।</translation>
         </message>
         <message>
-            <source>I have read this. I accept that Wild OS comes with no warranty and that I install it at my own risk.</source>
-            <translation>আমি এটি পড়েছি। আমি মেনে নিচ্ছি যে Wild OS কোনো ওয়ারেন্টি ছাড়া আসে এবং আমি নিজের ঝুঁকিতে এটি ইনস্টল করছি।</translation>
+            <source>Released under the GNU General Public License, version 3 or later. No fee and no account.</source>
+            <translation>GNU General Public License, সংস্করণ 3 বা পরবর্তী সংস্করণের অধীনে প্রকাশিত। কোনো ফি নেই, কোনো অ্যাকাউন্টও নেই।</translation>
+        </message>
+        <message>
+            <source>If files or work are lost or a PC will not start, the project and its contributors are not responsible, as far as the law allows.</source>
+            <translation>ফাইল বা কাজ হারিয়ে গেলে কিংবা কোনো পিসি চালু না হলে, আইন যতদূর অনুমতি দেয়, প্রকল্প ও এর অবদানকারীরা দায়ী নন।</translation>
+        </message>
+        <message>
+            <source>I accept that Wild OS comes with no warranty and that I install it at my own risk.</source>
+            <translation>আমি মেনে নিচ্ছি যে Wild OS কোনো ওয়ারেন্টি ছাড়া আসে এবং আমি নিজের ঝুঁকিতে এটি ইনস্টল করছি।</translation>
+        </message>
+        <message>
+            <source>Other software keeps its own terms: Brave, hardware drivers and anything you add from the Store. Windows programs need your own Windows licence and Microsoft's terms.</source>
+            <translation>অন্য সফটওয়্যারের নিজস্ব শর্ত বহাল থাকে: Brave, হার্ডওয়্যার ড্রাইভার এবং Store থেকে যোগ করা সবকিছু। Windows প্রোগ্রামের জন্য আপনার নিজের Windows লাইসেন্স ও Microsoft-এর শর্ত প্রযোজ্য।</translation>
         </message>
     </context>
     <context>
@@ -1685,10 +1710,6 @@ There was no output from the command.</source>
             <translation>অ্যাপ</translation>
         </message>
         <message>
-            <source>A few questions. Any answer can be changed later in Settings.</source>
-            <translation>কয়েকটি প্রশ্ন। যেকোনো উত্তর পরে সেটিংসে বদলানো যাবে।</translation>
-        </message>
-        <message>
             <source>A real copy of Windows runs out of sight. Its programs appear in Start like any other app.</source>
             <translation>Windows-এর একটি আসল কপি চোখের আড়ালে চলে। এর প্রোগ্রামগুলো অন্য যেকোনো অ্যাপের মতোই শুরু মেনুতে দেখা যায়।</translation>
         </message>
@@ -1697,24 +1718,12 @@ There was no output from the command.</source>
             <translation>আপনার গেম কোথা থেকে আসে তা বেছে নিন। Wild OS সেগুলো ইনস্টল করে এবং যা দরকার তা চালু করে দেয়।</translation>
         </message>
         <message>
-            <source>Untick anything you don't want. It all stays in the Store.</source>
-            <translation>যা চান না তার টিক তুলে দিন। সবই Store-এ থাকবে।</translation>
-        </message>
-        <message>
             <source>Do you want to run Windows programs?</source>
             <translation>আপনি কি Windows প্রোগ্রাম চালাতে চান?</translation>
         </message>
         <message>
-            <source>Microsoft Office and other Windows programs open beside your other apps, using a real copy of Windows kept in the background.</source>
-            <translation>Microsoft Office ও অন্যান্য Windows প্রোগ্রাম আপনার অন্য অ্যাপের পাশেই খোলে। এর জন্য Windows-এর একটি আসল কপি ব্যাকগ্রাউন্ডে থাকে।</translation>
-        </message>
-        <message>
             <source>This PC has %1 GB of memory and this needs 8 GB, so it can't be turned on here.</source>
             <translation>এই পিসিতে %1 GB মেমরি আছে আর এর জন্য 8 GB লাগে, তাই এখানে এটি চালু করা যাবে না।</translation>
-        </message>
-        <message>
-            <source>Takes about 45 GB of disk, 8 GB of memory and a Windows 11 Pro licence.</source>
-            <translation>প্রায় 45 GB ডিস্ক, 8 GB মেমরি এবং একটি Windows 11 Pro লাইসেন্স লাগে।</translation>
         </message>
         <message>
             <source>Do you want to play games?</source>
@@ -1725,36 +1734,12 @@ There was no output from the command.</source>
             <translation>এই পিসিকে Steam-এর জন্য প্রস্তুত করে। বেশিরভাগ Windows গেম এখানে Windows ছাড়াই চলে।</translation>
         </message>
         <message>
-            <source>Takes a few minutes after install, plus disk space for the games.</source>
-            <translation>ইনস্টলের পরে কয়েক মিনিট লাগে, সঙ্গে গেমের জন্য ডিস্কে জায়গা।</translation>
-        </message>
-        <message>
-            <source>Do you want the Wild OS apps?</source>
-            <translation>আপনি কি Wild OS-এর অ্যাপগুলো চান?</translation>
-        </message>
-        <message>
-            <source>Wild OS comes with its own office apps: Write for documents, Tables for spreadsheets and Slides for presentations, plus Mail, Calendar and Notes. Music, Videos, PDF and Capture come either way.</source>
-            <translation>Wild OS-এর নিজস্ব অফিস অ্যাপ আছে: ডকুমেন্টের জন্য Write, স্প্রেডশিটের জন্য Tables ও প্রেজেন্টেশনের জন্য Slides, সঙ্গে মেইল, ক্যালেন্ডার ও নোটস। সংগীত, ভিডিও, PDF ও ক্যাপচার সব ক্ষেত্রেই থাকে।</translation>
-        </message>
-        <message>
-            <source>Yes, all of them</source>
-            <translation>হ্যাঁ, সবগুলো</translation>
-        </message>
-        <message>
             <source>Let me choose</source>
             <translation>আমি বেছে নেব</translation>
         </message>
         <message>
-            <source>No, keep it bare</source>
-            <translation>না, শুধু মূল জিনিস থাক</translation>
-        </message>
-        <message>
             <source>Which browser do you want?</source>
             <translation>আপনি কোন ব্রাউজার চান?</translation>
-        </message>
-        <message>
-            <source>Brave is built in and blocks adverts and trackers. Any other is installed when you first sign in and becomes your default.</source>
-            <translation>Brave আগে থেকেই আছে এবং বিজ্ঞাপন ও ট্র্যাকার আটকায়। অন্য কোনোটি বাছলে আপনি প্রথমবার সাইন ইন করার সময় সেটি ইনস্টল হয় এবং আপনার ডিফল্ট হয়ে যায়।</translation>
         </message>
         <message>
             <source>How should Wild OS run?</source>
@@ -1801,10 +1786,6 @@ There was no output from the command.</source>
             <translation>এই পিসির ফার্মওয়্যারে বন্ধ আছে। আগে এটি চালু করতে হবে, এক মিনিট লাগে।</translation>
         </message>
         <message>
-            <source>Show me how</source>
-            <translation>কীভাবে করতে হয় দেখান</translation>
-        </message>
-        <message>
             <source>Windows licence</source>
             <translation>Windows লাইসেন্স</translation>
         </message>
@@ -1819,18 +1800,6 @@ There was no output from the command.</source>
         <message>
             <source>This PC came with a Windows licence, so it is used. If it is for Windows Home, you will be asked for a Windows 11 Pro key during setup.</source>
             <translation>এই পিসি একটি Windows লাইসেন্স-সহ এসেছিল, তাই সেটিই ব্যবহার হবে। সেটি Windows Home-এর হলে সেটআপের সময় আপনার কাছে একটি Windows 11 Pro কী চাওয়া হবে।</translation>
-        </message>
-        <message>
-            <source>No Windows licence was found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
-            <translation>এই পিসিতে কোনো Windows লাইসেন্স পাওয়া যায়নি। সেটআপের সময় আপনার কাছে একটি Windows 11 Pro কী চাওয়া হবে।</translation>
-        </message>
-        <message>
-            <source>Disk space</source>
-            <translation>ডিস্কে জায়গা</translation>
-        </message>
-        <message>
-            <source>About 45 GB, so give Wild OS at least 85 GB when you choose where to install.</source>
-            <translation>প্রায় 45 GB, তাই কোথায় ইনস্টল করবেন তা বাছার সময় Wild OS-কে অন্তত 85 GB দিন।</translation>
         </message>
         <message>
             <source>Your choices</source>
@@ -1865,20 +1834,8 @@ There was no output from the command.</source>
             <translation>আমি পরে শুরু করব</translation>
         </message>
         <message>
-            <source>I accept Microsoft's licence terms for Windows 11</source>
-            <translation>আমি Windows 11-এর জন্য Microsoft-এর লাইসেন্স শর্ত মেনে নিচ্ছি</translation>
-        </message>
-        <message>
             <source>I accept Microsoft's licence terms for %1</source>
             <translation>আমি %1-এর জন্য Microsoft-এর লাইসেন্স শর্ত মেনে নিচ্ছি</translation>
-        </message>
-        <message>
-            <source>Where do you get your games?</source>
-            <translation>আপনি কোথা থেকে গেম নেন?</translation>
-        </message>
-        <message>
-            <source>Steam</source>
-            <translation>Steam</translation>
         </message>
         <message>
             <source>The biggest store. Most Windows games on it run here as they are.</source>
@@ -1893,14 +1850,6 @@ There was no output from the command.</source>
             <translation>দুটোই এক জায়গায়, Heroic অ্যাপের মাধ্যমে।</translation>
         </message>
         <message>
-            <source>Do you play online games with anti-cheat?</source>
-            <translation>আপনি কি অ্যান্টি-চিটযুক্ত অনলাইন গেম খেলেন?</translation>
-        </message>
-        <message>
-            <source>Some multiplayer games only start on a PC that can prove it hasn't been tampered with. Saying yes gets this PC ready for them.</source>
-            <translation>কিছু মাল্টিপ্লেয়ার গেম শুধু সেই পিসিতেই চালু হয় যা প্রমাণ করতে পারে যে তাতে কোনো কারসাজি করা হয়নি। হ্যাঁ বললে এই পিসি সেগুলোর জন্য প্রস্তুত হয়।</translation>
-        </message>
-        <message>
             <source>Started the modern way</source>
             <translation>আধুনিক পদ্ধতিতে চালু হয়েছে</translation>
         </message>
@@ -1911,10 +1860,6 @@ There was no output from the command.</source>
         <message>
             <source>This installer was started in UEFI mode.</source>
             <translation>এই ইনস্টলার UEFI মোডে চালু হয়েছে।</translation>
-        </message>
-        <message>
-            <source>This installer was started in legacy mode, where anti-cheat can never work. Restart it in UEFI mode first.</source>
-            <translation>এই ইনস্টলার legacy মোডে চালু হয়েছে, যেখানে অ্যান্টি-চিট কখনোই কাজ করতে পারে না। আগে এটি UEFI মোডে আবার চালু করুন।</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -1937,16 +1882,98 @@ There was no output from the command.</source>
             <translation>এই গেমগুলোর জন্য একটি TPM 2.0 চিপ লাগে, আর এই পিসিতে তা নেই।</translation>
         </message>
         <message>
-            <source>Turned on for you: 32-bit support, which Steam and many games need.</source>
-            <translation>আপনার জন্য চালু করা হয়েছে: 32-বিট সাপোর্ট, যা Steam ও অনেক গেমের দরকার হয়।</translation>
-        </message>
-        <message>
             <source>No</source>
             <translation>না</translation>
         </message>
         <message>
             <source>Yes</source>
             <translation>হ্যাঁ</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>ডকুমেন্ট</translation>
+        </message>
+        <message>
+            <source>Spreadsheets</source>
+            <translation>স্প্রেডশিট</translation>
+        </message>
+        <message>
+            <source>Presentations</source>
+            <translation>প্রেজেন্টেশন</translation>
+        </message>
+        <message>
+            <source>Email, events, people and tasks</source>
+            <translation>ইমেল, ইভেন্ট, মানুষজন ও কাজ</translation>
+        </message>
+        <message>
+            <source>Quick notes and lists</source>
+            <translation>চটজলদি নোট ও তালিকা</translation>
+        </message>
+        <message>
+            <source>Five questions. Any answer can be changed later in Settings.</source>
+            <translation>পাঁচটি প্রশ্ন। যেকোনো উত্তর পরে সেটিংসে বদলানো যায়।</translation>
+        </message>
+        <message>
+            <source>Turn off anything you don't want. It all stays in the Store.</source>
+            <translation>যা চান না তা বন্ধ করে দিন। সবই Store-এ থাকবে।</translation>
+        </message>
+        <message>
+            <source>Such as Microsoft Office, using a real copy of Windows in the background. Takes 45 GB of disk and a Windows 11 Pro licence.</source>
+            <translation>যেমন Microsoft Office, ব্যাকগ্রাউন্ডে Windows-এর একটি আসল কপি ব্যবহার করে। 45 GB ডিস্ক এবং একটি Windows 11 Pro লাইসেন্স লাগে।</translation>
+        </message>
+        <message>
+            <source>Do you want the Wild OS office apps?</source>
+            <translation>আপনি কি Wild OS-এর অফিস অ্যাপগুলো চান?</translation>
+        </message>
+        <message>
+            <source>Write, Tables, Slides, Mail and Calendar, and Notes. Music, Videos, PDF and Capture come either way.</source>
+            <translation>Write, Tables, Slides, মেইল ও ক্যালেন্ডার, এবং নোটস। সংগীত, ভিডিও, PDF ও ক্যাপচার দুই ক্ষেত্রেই থাকে।</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <extracomment>The choices beside "Do you want the Wild OS office apps?"</extracomment>
+            <translation>সব</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <extracomment>One of the choices beside "Do you want the Wild OS office apps?"</extracomment>
+            <translation>কিছু নয়</translation>
+        </message>
+        <message>
+            <source>Brave is built in and blocks adverts and trackers.</source>
+            <translation>Brave আগে থেকেই আছে এবং বিজ্ঞাপন ও ট্র্যাকার আটকায়।</translation>
+        </message>
+        <message>
+            <source>%1 is installed when you first sign in and becomes your default.</source>
+            <translation>আপনি প্রথমবার সাইন ইন করলে %1 ইনস্টল হয় এবং আপনার ডিফল্ট হয়ে যায়।</translation>
+        </message>
+        <message>
+            <source>None found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>এই পিসিতে কোনো লাইসেন্স পাওয়া যায়নি। সেটআপের সময় আপনার কাছে একটি Windows 11 Pro কী চাওয়া হবে।</translation>
+        </message>
+        <message>
+            <source>Read Microsoft's terms</source>
+            <translation>Microsoft-এর শর্ত পড়ুন</translation>
+        </message>
+        <message>
+            <source>Online games with anti-cheat</source>
+            <translation>অ্যান্টি-চিটযুক্ত অনলাইন গেম</translation>
+        </message>
+        <message>
+            <source>Some only start on a PC that can prove it hasn't been tampered with. This gets it ready for them.</source>
+            <translation>কিছু গেম শুধু সেই পিসিতেই চালু হয় যা প্রমাণ করতে পারে যে তাতে কোনো কারসাজি করা হয়নি। এটি এই পিসিকে সেগুলোর জন্য প্রস্তুত করে।</translation>
+        </message>
+        <message>
+            <source>Can this PC do anti-cheat?</source>
+            <translation>এই পিসিতে কি অ্যান্টি-চিট চলবে?</translation>
+        </message>
+        <message>
+            <source>Anti-cheat can never work in legacy mode. Restart the installer in UEFI mode first.</source>
+            <translation>লিগ্যাসি মোডে অ্যান্টি-চিট কখনোই কাজ করতে পারে না। আগে ইনস্টলারটি UEFI মোডে আবার চালু করুন।</translation>
+        </message>
+        <message>
+            <source>32-bit support, which Steam and many games need, is turned on for you.</source>
+            <translation>32-বিট সাপোর্ট, যা Steam ও অনেক গেমের দরকার হয়, আপনার জন্য চালু করা আছে।</translation>
         </message>
     </context>
     <context>
@@ -1977,12 +2004,8 @@ There was no output from the command.</source>
         </message>
         <message>
             <source>Settings</source>
-            <extracomment>A step of the install, not the Settings app: the keyboard, language and time zone.</extracomment>
+            <extracomment>A step of the install, not the Settings app: the language, keyboard and the answers given.</extracomment>
             <translation>সেটিংস</translation>
-        </message>
-        <message>
-            <source>Applying your keyboard, language and time zone</source>
-            <translation>আপনার কীবোর্ড, ভাষা ও টাইম জোন প্রয়োগ করা হচ্ছে</translation>
         </message>
         <message>
             <source>Start-up menu</source>
@@ -2035,46 +2058,6 @@ There was no output from the command.</source>
             <translation>ইনস্টলেশনের অগ্রগতি</translation>
         </message>
         <message>
-            <source>While you wait</source>
-            <translation>অপেক্ষার সময়ে</translation>
-        </message>
-        <message>
-            <source>Secure by default</source>
-            <translation>শুরু থেকেই সুরক্ষিত</translation>
-        </message>
-        <message>
-            <source>Your disk is encrypted, and app confinement and kernel hardening are on before you ever sign in.</source>
-            <translation>আপনার ডিস্ক এনক্রিপ্টেড, এবং আপনি প্রথমবার সাইন ইন করার আগেই অ্যাপ কনফাইনমেন্ট ও কার্নেল হার্ডেনিং চালু থাকে।</translation>
-        </message>
-        <message>
-            <source>App confinement and kernel hardening are on before you ever sign in. There is nothing to set up.</source>
-            <translation>আপনি প্রথমবার সাইন ইন করার আগেই অ্যাপ কনফাইনমেন্ট ও কার্নেল হার্ডেনিং চালু থাকে। কিছু সেট আপ করার নেই।</translation>
-        </message>
-        <message>
-            <source>Runs Windows apps</source>
-            <translation>Windows অ্যাপ চালায়</translation>
-        </message>
-        <message>
-            <source>Double-click a Windows installer and Wild OS builds a sandbox for it.</source>
-            <translation>একটি Windows ইনস্টলারে ডাবল-ক্লিক করুন, Wild OS তার জন্য একটি স্যান্ডবক্স তৈরি করে।</translation>
-        </message>
-        <message>
-            <source>Your files come too</source>
-            <translation>আপনার ফাইলও সাথে আসে</translation>
-        </message>
-        <message>
-            <source>After the restart you can copy documents, photos and bookmarks across from Windows.</source>
-            <translation>রিস্টার্টের পরে আপনি Windows থেকে ডকুমেন্ট, ছবি ও বুকমার্ক কপি করে আনতে পারবেন।</translation>
-        </message>
-        <message>
-            <source>After the restart you can bring documents, photos and bookmarks across from a USB drive or your old computer.</source>
-            <translation>রিস্টার্টের পরে আপনি USB ড্রাইভ বা আপনার পুরোনো কম্পিউটার থেকে ডকুমেন্ট, ছবি ও বুকমার্ক আনতে পারবেন।</translation>
-        </message>
-        <message>
-            <source>What's happening</source>
-            <translation>কী হচ্ছে</translation>
-        </message>
-        <message>
             <source>Off</source>
             <extracomment>Under the "Encryption" step of the install: it was skipped.</extracomment>
             <translation>বন্ধ</translation>
@@ -2099,17 +2082,40 @@ There was no output from the command.</source>
             <extracomment>Under the step that comes after the one the install is at.</extracomment>
             <translation>এরপর</translation>
         </message>
+        <message>
+            <source>Applying your language, keyboard and choices</source>
+            <translation>আপনার ভাষা, কীবোর্ড ও পছন্দগুলো প্রয়োগ করা হচ্ছে</translation>
+        </message>
+        <message>
+            <source>Everything starts here</source>
+            <translation>সবকিছু এখান থেকেই শুরু</translation>
+        </message>
+        <message>
+            <source>Press the Windows key and type. Start finds apps, files and settings on this PC, and nothing you type leaves it.</source>
+            <translation>Windows কী চেপে টাইপ করুন। “শুরু” এই পিসির অ্যাপ, ফাইল ও সেটিংস খুঁজে দেয়, আর আপনি যা টাইপ করেন তার কিছুই এর বাইরে যায় না।</translation>
+        </message>
+        <message>
+            <source>Mail and calendar, built in</source>
+            <translation>মেইল ও ক্যালেন্ডার, আগে থেকেই আছে</translation>
+        </message>
+        <message>
+            <source>Add your email accounts once and your messages, events and people are together.</source>
+            <translation>আপনার ইমেল অ্যাকাউন্টগুলো একবার যোগ করুন, তাহলে বার্তা, ইভেন্ট ও মানুষজন সব একসাথে পাবেন।</translation>
+        </message>
+        <message>
+            <source>Open the files you have</source>
+            <translation>আপনার থাকা ফাইলগুলোই খুলুন</translation>
+        </message>
+        <message>
+            <source>Tables, Write and Slides open and save Excel, Word and PowerPoint files.</source>
+            <translation>Tables, Write ও Slides দিয়ে Excel, Word ও PowerPoint ফাইল খোলা ও সংরক্ষণ করা যায়।</translation>
+        </message>
     </context>
     <context>
         <name>summaryq</name>
         <message>
-            <source>this disk, %1</source>
-            <extracomment>Takes the place of %1 in "Alongside Windows on %1", "In place of Windows on %1", "The whole of %1" and "Partitions you set up on %1". Its own %1 is a size such as 500 GB.</extracomment>
-            <translation>এই %1</translation>
-        </message>
-        <message>
             <source>%1, %2</source>
-            <extracomment>The name of a disk and its size. It takes the place of %1 in "Alongside Windows on %1" and the like.</extracomment>
+            <extracomment>The name of a disk and its size.</extracomment>
             <translation>%1 (%2)</translation>
         </message>
         <message>
@@ -2117,17 +2123,9 @@ There was no output from the command.</source>
             <translation>ইনস্টলের জন্য প্রস্তুত</translation>
         </message>
         <message>
-            <source>Check everything below. This is the last step before anything on your disk changes.</source>
-            <translation>নিচের সবকিছু দেখে নিন। আপনার ডিস্কে কিছু বদলানোর আগে এটিই শেষ ধাপ।</translation>
-        </message>
-        <message>
             <source>%1 GB</source>
             <extracomment>A size. GB as people write it: Go in French, for instance.</extracomment>
             <translation>%1 GB</translation>
-        </message>
-        <message>
-            <source>%1, encrypted with your disk password</source>
-            <translation>%1, আপনার ডিস্ক পাসওয়ার্ড দিয়ে এনক্রিপ্টেড</translation>
         </message>
         <message>
             <source>%1, not encrypted</source>
@@ -2139,28 +2137,8 @@ There was no output from the command.</source>
             <translation>কোথায়</translation>
         </message>
         <message>
-            <source>Alongside Windows on %1</source>
-            <translation>%1 ডিস্কে Windows-এর পাশাপাশি</translation>
-        </message>
-        <message>
-            <source>Alongside the other system on %1</source>
-            <translation>%1 ডিস্কে অন্য সিস্টেমের পাশাপাশি</translation>
-        </message>
-        <message>
-            <source>Windows</source>
-            <translation>Windows</translation>
-        </message>
-        <message>
             <source>Other system</source>
             <translation>অন্য সিস্টেম</translation>
-        </message>
-        <message>
-            <source>Shrinks to %1. Its files and programs stay exactly as they are.</source>
-            <translation>ছোট হয়ে %1 হয়। এর ফাইল ও প্রোগ্রাম ঠিক যেমন আছে তেমনই থাকে।</translation>
-        </message>
-        <message>
-            <source>Wild OS</source>
-            <translation>Wild OS</translation>
         </message>
         <message>
             <source>Will erase</source>
@@ -2172,66 +2150,13 @@ There was no output from the command.</source>
             <translation>কিছুই না</translation>
         </message>
         <message>
-            <source>In place of Windows on %1</source>
-            <translation>%1 ডিস্কে Windows-এর জায়গায়</translation>
-        </message>
-        <message>
-            <source>The whole of %1</source>
-            <translation>%1 ডিস্কের পুরোটা</translation>
-        </message>
-        <message>
-            <source>Erased, with all its files and programs.</source>
-            <translation>এর সব ফাইল ও প্রোগ্রামসহ মুছে ফেলা হবে।</translation>
-        </message>
-        <message>
             <source>Everything on this disk</source>
             <translation>এই ডিস্কের সবকিছু</translation>
-        </message>
-        <message>
-            <source>Partitions you set up on %1</source>
-            <translation>%1 ডিস্কে আপনার সেট আপ করা পার্টিশন</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>কীবোর্ড</translation>
-        </message>
-        <message>
-            <source>Windows %1</source>
-            <extracomment>%1 is a size. Shown in a bar that draws how the disk is shared.</extracomment>
-            <translation>Windows %1</translation>
-        </message>
-        <message>
-            <source>Other system %1</source>
-            <translation>অন্য সিস্টেম %1</translation>
-        </message>
-        <message>
-            <source>Wild OS %1, encrypted</source>
-            <translation>Wild OS %1, এনক্রিপ্টেড</translation>
-        </message>
-        <message>
-            <source>Wild OS %1</source>
-            <translation>Wild OS %1</translation>
         </message>
         <message>
             <source>Change</source>
             <extracomment>A link beside a row of the summary, back to where it was chosen.</extracomment>
             <translation>বদলান</translation>
-        </message>
-        <message>
-            <source>Takes about 10 minutes. Keep the computer plugged in.</source>
-            <translation>প্রায় 10 মিনিট লাগে। কম্পিউটারের বিদ্যুৎ সংযোগ চালু রাখুন।</translation>
-        </message>
-        <message>
-            <source>Takes about 10 minutes. Keep the computer plugged in; you can keep using this trial while it installs.</source>
-            <translation>প্রায় 10 মিনিট লাগে। কম্পিউটারের বিদ্যুৎ সংযোগ চালু রাখুন; ইনস্টল হওয়ার সময় আপনি এই ট্রায়াল ব্যবহার করতে থাকতে পারেন।</translation>
-        </message>
-        <message>
-            <source>Steam</source>
-            <translation>Steam</translation>
-        </message>
-        <message>
-            <source>Heroic</source>
-            <translation>Heroic</translation>
         </message>
         <message>
             <source>Anti-cheat</source>
@@ -2242,32 +2167,12 @@ There was no output from the command.</source>
             <translation>Windows প্রোগ্রাম</translation>
         </message>
         <message>
-            <source>%1 and Music, Videos, PDF and Capture, without the office apps</source>
-            <translation>%1 এবং সংগীত, ভিডিও, PDF ও ক্যাপচার, অফিস অ্যাপ ছাড়া</translation>
-        </message>
-        <message>
             <source>%1 and %2 of the 5 office apps</source>
             <translation>%1 এবং 5টি অফিস অ্যাপের মধ্যে %2টি</translation>
         </message>
         <message>
-            <source>%1 and all the Wild OS apps</source>
-            <translation>%1 এবং Wild OS-এর সব অ্যাপ</translation>
-        </message>
-        <message>
             <source>Comes with</source>
             <translation>সঙ্গে থাকছে</translation>
-        </message>
-        <message>
-            <source>Runs</source>
-            <translation>চলার ধরন</translation>
-        </message>
-        <message>
-            <source>Light on memory</source>
-            <translation>কম মেমরি ব্যবহার</translation>
-        </message>
-        <message>
-            <source>Full experience</source>
-            <translation>সম্পূর্ণ অভিজ্ঞতা</translation>
         </message>
         <message>
             <source>After you sign in</source>
@@ -2281,44 +2186,107 @@ There was no output from the command.</source>
             <source>Nothing more to set up</source>
             <translation>আর কিছু সেট আপ করার নেই</translation>
         </message>
+        <message>
+            <source>This is the last step before anything on your disk changes.</source>
+            <translation>আপনার ডিস্কে কিছু বদলানোর আগে এটিই শেষ ধাপ।</translation>
+        </message>
+        <message>
+            <source>%1, without the office apps</source>
+            <translation>%1, অফিস অ্যাপ ছাড়া</translation>
+        </message>
+        <message>
+            <source>%1 and all the office apps</source>
+            <translation>%1 এবং সব অফিস অ্যাপ</translation>
+        </message>
+        <message>
+            <source>%1, light on memory</source>
+            <extracomment>%1 is what is installed, such as "Brave and all the office apps". "full experience" is how Wild OS runs.</extracomment>
+            <translation>%1, কম মেমরি ব্যবহার</translation>
+        </message>
+        <message>
+            <source>%1, full experience</source>
+            <translation>%1, সম্পূর্ণ অভিজ্ঞতা</translation>
+        </message>
+        <message>
+            <source>Beside Windows, which shrinks to %1</source>
+            <translation>Windows-এর পাশে, যা ছোট হয়ে %1 হয়</translation>
+        </message>
+        <message>
+            <source>Beside the other system, which shrinks to %1</source>
+            <translation>অন্য সিস্টেমের পাশে, যা ছোট হয়ে %1 হয়</translation>
+        </message>
+        <message>
+            <source>In place of Windows</source>
+            <translation>Windows-এর জায়গায়</translation>
+        </message>
+        <message>
+            <source>The whole disk</source>
+            <translation>পুরো ডিস্ক</translation>
+        </message>
+        <message>
+            <source>The partitions you set up</source>
+            <translation>আপনার সেট আপ করা পার্টিশন</translation>
+        </message>
+        <message>
+            <source>%1, encrypted</source>
+            <extracomment>%1 is where Wild OS goes, such as "In place of Windows".</extracomment>
+            <translation>%1, এনক্রিপ্টেড</translation>
+        </message>
+        <message>
+            <source>Including Windows and all its files and programs.</source>
+            <translation>Windows এবং এর সব ফাইল ও প্রোগ্রামসহ।</translation>
+        </message>
+        <message>
+            <source>Including the other system and all its files.</source>
+            <translation>অন্য সিস্টেম এবং এর সব ফাইলসহ।</translation>
+        </message>
+        <message>
+            <source>Language</source>
+            <translation>ভাষা</translation>
+        </message>
+        <message>
+            <source>%1, %2 keyboard</source>
+            <extracomment>The language, then the name of a keyboard layout.</extracomment>
+            <translation>%1, %2 কীবোর্ড</translation>
+        </message>
+        <message>
+            <source>Takes about 10 minutes. Keep the PC plugged in.</source>
+            <translation>প্রায় 10 মিনিট লাগে। পিসিটি চার্জারে লাগিয়ে রাখুন।</translation>
+        </message>
     </context>
     <context>
         <name>welcomeq</name>
         <message>
-            <source>Before we start</source>
-            <translation>শুরু করার আগে</translation>
-        </message>
-        <message>
             <source>Checking this computer.</source>
             <translation>এই কম্পিউটার পরীক্ষা করা হচ্ছে।</translation>
-        </message>
-        <message>
-            <source>We checked this computer. One thing in Windows needs changing before Wild OS can safely sit alongside it.</source>
-            <translation>আমরা এই কম্পিউটার পরীক্ষা করেছি। Wild OS নিরাপদে Windows-এর পাশে থাকার আগে Windows-এ একটি জিনিস বদলাতে হবে।</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Two things in Windows need changing before Wild OS can safely sit alongside it.</source>
-            <translation>আমরা এই কম্পিউটার পরীক্ষা করেছি। Wild OS নিরাপদে Windows-এর পাশে থাকার আগে Windows-এ দুটি জিনিস বদলাতে হবে।</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Three things in Windows need changing before Wild OS can safely sit alongside it.</source>
-            <translation>আমরা এই কম্পিউটার পরীক্ষা করেছি। Wild OS নিরাপদে Windows-এর পাশে থাকার আগে Windows-এ তিনটি জিনিস বদলাতে হবে।</translation>
-        </message>
-        <message>
-            <source>We checked this computer. One thing needs your attention.</source>
-            <translation>আমরা এই কম্পিউটার পরীক্ষা করেছি। একটি বিষয়ে আপনার মনোযোগ দরকার।</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Everything is ready for Wild OS.</source>
-            <translation>আমরা এই কম্পিউটার পরীক্ষা করেছি। Wild OS-এর জন্য সবকিছু প্রস্তুত।</translation>
         </message>
         <message>
             <source>Wild OS cannot be installed on this computer</source>
             <translation>এই কম্পিউটারে Wild OS ইনস্টল করা যাবে না</translation>
         </message>
         <message>
-            <source>Show me how</source>
-            <translation>কীভাবে করতে হয় দেখান</translation>
+            <source>This PC</source>
+            <translation>এই পিসি</translation>
+        </message>
+        <message>
+            <source>One thing in Windows needs changing before Wild OS can sit beside it. Replacing Windows needs no change.</source>
+            <translation>Wild OS-কে Windows-এর পাশে রাখার আগে Windows-এ একটি জিনিস বদলাতে হবে। Windows প্রতিস্থাপন করতে কোনো বদল লাগে না।</translation>
+        </message>
+        <message>
+            <source>Two things in Windows need changing before Wild OS can sit beside it. Replacing Windows needs neither.</source>
+            <translation>Wild OS-কে Windows-এর পাশে রাখার আগে Windows-এ দুটি জিনিস বদলাতে হবে। Windows প্রতিস্থাপন করতে দুটির কোনোটিই লাগে না।</translation>
+        </message>
+        <message>
+            <source>Three things in Windows need changing before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
+            <translation>Wild OS-কে Windows-এর পাশে রাখার আগে Windows-এ তিনটি জিনিস বদলাতে হবে। Windows প্রতিস্থাপন করতে এগুলোর কোনোটিই লাগে না।</translation>
+        </message>
+        <message>
+            <source>One thing needs your attention.</source>
+            <translation>একটি বিষয়ে আপনার নজর দেওয়া দরকার।</translation>
+        </message>
+        <message>
+            <source>Everything is ready for Wild OS.</source>
+            <translation>Wild OS-এর জন্য সবকিছু প্রস্তুত।</translation>
         </message>
     </context>
 </TS>

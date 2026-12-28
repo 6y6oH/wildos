@@ -38,24 +38,10 @@ The installer will quit and all changes will be lost.</source>
             <translation>‏%1 مثبّت بالفعل على هذا القرص. تثبيته مرة أخرى يحل محله ومحل كل شيء آخر على القرص.</translation>
         </message>
         <message>
-            <source>%1 is using %2 of its space</source>
-            <extracomment>%1 is the other system (Windows), %2 a size such as 120 GB.</extracomment>
-            <translation>يستخدم %1 مقدار %2 من مساحته</translation>
-        </message>
-        <message>
-            <source>%1, %2</source>
-            <extracomment>%1 is the name of a disk, %2 its size.</extracomment>
-            <translation>%1، %2</translation>
-        </message>
-        <message>
             <source>Bootloader location:</source>
             <comment>@label</comment>
             <extracomment>Wild OS says "Install the boot loader on:" instead. Translate that, not the text above.</extracomment>
             <translation>تثبيت محمّل الإقلاع على:</translation>
-        </message>
-        <message>
-            <source>Choose disks and partitions yourself. For experienced users.</source>
-            <translation>اختر الأقراص والأقسام بنفسك. للمستخدمين ذوي الخبرة.</translation>
         </message>
         <message>
             <source>EFI system partition:</source>
@@ -64,57 +50,9 @@ The installer will quit and all changes will be lost.</source>
             <translation>قسم بدء التشغيل:</translation>
         </message>
         <message>
-            <source>Erases the whole disk, %1 and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>يمحو القرص بالكامل، بما في ذلك %1 وملفاتك. انسخ أولًا أي شيء تريد الاحتفاظ به إلى مكان آمن.</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk, the %1 already on it and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>يمحو القرص بالكامل، بما في ذلك %1 الموجود عليه حاليًا وملفاتك. انسخ أولًا أي شيء تريد الاحتفاظ به إلى مكان آمن.</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk, the other systems and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>يمحو القرص بالكامل، بما في ذلك الأنظمة الأخرى وملفاتك. انسخ أولًا أي شيء تريد الاحتفاظ به إلى مكان آمن.</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk. Copy anything you want to keep somewhere safe first.</source>
-            <translation>يمحو القرص بالكامل. انسخ أولًا أي شيء تريد الاحتفاظ به إلى مكان آمن.</translation>
-        </message>
-        <message>
-            <source>Install alongside %1</source>
-            <translation>التثبيت إلى جانب %1</translation>
-        </message>
-        <message>
-            <source>Install alongside the other systems</source>
-            <translation>التثبيت إلى جانب الأنظمة الأخرى</translation>
-        </message>
-        <message>
-            <source>Keeps %1 and all your files. Drag the divider to share the space.</source>
-            <translation>يحتفظ بـ %1 وبجميع ملفاتك. اسحب الفاصل لتقسيم المساحة.</translation>
-        </message>
-        <message>
-            <source>Keeps them and all your files. Drag the divider to share the space.</source>
-            <translation>يحتفظ بها وبجميع ملفاتك. اسحب الفاصل لتقسيم المساحة.</translation>
-        </message>
-        <message>
             <source>No swap</source>
             <comment>@label</comment>
             <translation>بدون مساحة تبديل</translation>
-        </message>
-        <message>
-            <source>Not available until Windows is shut down fully. See Before we start.</source>
-            <translation>غير متاح حتى يتم إيقاف تشغيل Windows بالكامل. راجع «قبل أن نبدأ».</translation>
-        </message>
-        <message>
-            <source>Not available while BitLocker is on in Windows. See Before we start.</source>
-            <translation>غير متاح أثناء تشغيل BitLocker في Windows. راجع «قبل أن نبدأ».</translation>
-        </message>
-        <message>
-            <source>Not available while Windows Fast Startup is on. See Before we start.</source>
-            <translation>غير متاح أثناء تشغيل «بدء التشغيل السريع» في Windows. راجع «قبل أن نبدأ».</translation>
-        </message>
-        <message>
-            <source>Planning to use Windows mode? Give %1 100 GB or more.</source>
-            <translation>هل تخطط لاستخدام وضع Windows؟ امنح %1 مساحة 100 GB أو أكثر.</translation>
         </message>
         <message>
             <source>Replace %1 with %2</source>
@@ -124,10 +62,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Replace a partition</source>
             <translation>استبدال قسم</translation>
-        </message>
-        <message>
-            <source>Replace everything on this disk</source>
-            <translation>استبدال كل شيء على هذا القرص</translation>
         </message>
         <message>
             <source>Replaces a partition with %1.</source>
@@ -140,18 +74,10 @@ The installer will quit and all changes will be lost.</source>
             <translation>ال&amp;قرص</translation>
         </message>
         <message>
-            <source>Something else</source>
-            <translation>خيار آخر</translation>
-        </message>
-        <message>
             <source>Swap to file</source>
             <comment>@label</comment>
             <extracomment>Wild OS says "Swap file" instead. Translate that, not the text above.</extracomment>
             <translation>ملف تبديل</translation>
-        </message>
-        <message>
-            <source>There is no other system on this disk, so %1 can use all of it.</source>
-            <translation>لا يوجد نظام آخر على هذا القرص، لذا يمكن أن يستخدمه %1 بالكامل.</translation>
         </message>
         <message>
             <source>This storage device already has an operating system on it, but the partition table &lt;strong&gt;%1&lt;/strong&gt; is different from the needed &lt;strong&gt;%2&lt;/strong&gt;.&lt;br/&gt;</source>
@@ -174,33 +100,155 @@ The installer will quit and all changes will be lost.</source>
             <translation>عثرنا على %1 على هذا الكمبيوتر، لكن لا يستطيع %2 إفساح مساحة إلى جانبه. قد تكون المساحة الحرة غير كافية، أو قد يكون مقفلًا بواسطة BitLocker.</translation>
         </message>
         <message>
-            <source>We found %1 on this computer. To keep it, first change the Windows settings listed in Before we start.</source>
-            <translation>عثرنا على %1 على هذا الكمبيوتر. للاحتفاظ به، غيّر أولًا إعدادات Windows المذكورة في «قبل أن نبدأ».</translation>
-        </message>
-        <message>
-            <source>We found %1 on this computer. You can keep it and choose which one to use each time you start up.</source>
-            <translation>عثرنا على %1 على هذا الكمبيوتر. يمكنك الاحتفاظ به واختيار النظام الذي تستخدمه في كل مرة تبدأ فيها التشغيل.</translation>
-        </message>
-        <message>
             <source>We found other systems on this computer, but %1 cannot make room beside them.</source>
             <translation>عثرنا على أنظمة أخرى على هذا الكمبيوتر، لكن لا يستطيع %1 إفساح مساحة إلى جانبها.</translation>
-        </message>
-        <message>
-            <source>We found other systems on this computer. You can keep them and choose which one to use each time you start up.</source>
-            <translation>عثرنا على أنظمة أخرى على هذا الكمبيوتر. يمكنك الاحتفاظ بها واختيار النظام الذي تستخدمه في كل مرة تبدأ فيها التشغيل.</translation>
         </message>
         <message>
             <source>Where should %1 go?</source>
             <translation>أين تريد تثبيت %1؟</translation>
         </message>
         <message>
-            <source>Windows needs 40 GB free for this. See Before we start.</source>
-            <translation>يتطلب هذا توفر 40 GB من المساحة الحرة في Windows. راجع «قبل أن نبدأ».</translation>
+            <source>another system</source>
+            <extracomment>Takes the place of a name such as Windows in "Keep %1 and add %2", "Replace %1 with %2" and "We found %1 on this computer".</extracomment>
+            <translation>نظام آخر</translation>
         </message>
         <message>
-            <source>another system</source>
-            <extracomment>Takes the place of a name such as Windows in "Install alongside %1", "Replace %1 with %2" and "We found %1 on this computer".</extracomment>
-            <translation>نظام آخر</translation>
+            <source>%1 and Windows programs need %2. Give %1 more room, or turn Windows programs off in Your setup.</source>
+            <translation>يحتاج %1 وبرامج Windows إلى %2. امنح %1 مساحة أكبر، أو أوقف تشغيل برامج Windows في «إعدادك».</translation>
+        </message>
+        <message>
+            <source>%1 gets %2 for itself and Windows programs, and %3 for your files.</source>
+            <extracomment>%1 is Wild OS, %2 and %3 are sizes.</extracomment>
+            <translation>يحصل %1 على %2 لنفسه ولبرامج Windows، وعلى %3 لملفاتك.</translation>
+        </message>
+        <message>
+            <source>%1 gets %2 for itself, and %3 for your files.</source>
+            <extracomment>%1 is Wild OS, %2 and %3 are sizes.</extracomment>
+            <translation>يحصل %1 على %2 لنفسه، وعلى %3 لملفاتك.</translation>
+        </message>
+        <message>
+            <source>%1 gets the whole disk. %2 and every file on it are erased.</source>
+            <extracomment>%1 is Wild OS, %2 the other system (Windows).</extracomment>
+            <translation>يحصل %1 على القرص بالكامل. يُمحى %2 وكل ملف عليه.</translation>
+        </message>
+        <message>
+            <source>%1 gets the whole disk. The other systems and every file on them are erased.</source>
+            <translation>يحصل %1 على القرص بالكامل. تُمحى الأنظمة الأخرى وكل ملف عليها.</translation>
+        </message>
+        <message>
+            <source>%1 keeps %2 and uses %3 today.</source>
+            <extracomment>%1 is the other system (Windows), %2 and %3 are sizes.</extracomment>
+            <translation>يحتفظ %1 بمساحة %2 ويستخدم منها اليوم %3.</translation>
+        </message>
+        <message>
+            <source>%1 needs %2. Give it more room.</source>
+            <translation>يحتاج %1 إلى %2. امنحه مساحة أكبر.</translation>
+        </message>
+        <message>
+            <source>Choose partitions and what each is for. For experienced users.</source>
+            <translation>اختر الأقسام والغرض من كل منها. للمستخدمين ذوي الخبرة.</translation>
+        </message>
+        <message>
+            <source>Everything on the disk is erased, the %1 already on it and your files included.</source>
+            <translation>يُمحى كل شيء على القرص، بما في ذلك ما هو موجود عليه بالفعل (%1) وملفاتك.</translation>
+        </message>
+        <message>
+            <source>Everything on the disk is erased.</source>
+            <translation>يُمحى كل شيء على القرص.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased, including %1 and every file and program on it. Copy anything you want to keep first.</source>
+            <translation>يُمحى كل شيء على هذا القرص، بما في ذلك %1 وكل ما عليه من ملفات وبرامج. انسخ أولًا أي شيء تريد الاحتفاظ به.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased, including %1 and the %2 of files and programs on it. Copy anything you want to keep first.</source>
+            <translation>يُمحى كل شيء على هذا القرص، بما في ذلك %1 وما عليه من ملفات وبرامج (%2). انسخ أولًا أي شيء تريد الاحتفاظ به.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased.</source>
+            <translation>يُمحى كل شيء على هذا القرص.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased. Copy anything you want to keep first.</source>
+            <translation>يُمحى كل شيء على هذا القرص. انسخ أولًا أي شيء تريد الاحتفاظ به.</translation>
+        </message>
+        <message>
+            <source>Half each</source>
+            <extracomment>Both systems get half of the disk. One of three choices side by side, so keep it short.</extracomment>
+            <translation>النصف لكل منهما</translation>
+        </message>
+        <message>
+            <source>How much should %1 get?</source>
+            <translation>ما المساحة التي سيحصل عليها %1؟</translation>
+        </message>
+        <message>
+            <source>Keep %1 and add %2</source>
+            <extracomment>%1 is the other system (Windows), %2 is Wild OS.</extracomment>
+            <translation>الاحتفاظ بـ %1 وإضافة %2</translation>
+        </message>
+        <message>
+            <source>Keep the other systems and add %1</source>
+            <translation>الاحتفاظ بالأنظمة الأخرى وإضافة %1</translation>
+        </message>
+        <message>
+            <source>Not available until Windows has 40 GB free. See This PC.</source>
+            <translation>غير متاح حتى تتوفر لدى Windows مساحة حرة قدرها 40 GB. راجع «هذا الكمبيوتر».</translation>
+        </message>
+        <message>
+            <source>Not available until the Windows settings on This PC are changed.</source>
+            <translation>غير متاح حتى تُغيَّر إعدادات Windows المذكورة في «هذا الكمبيوتر».</translation>
+        </message>
+        <message>
+            <source>Nothing is erased.</source>
+            <translation>لا يُمحى أي شيء.</translation>
+        </message>
+        <message>
+            <source>Recommended, %1</source>
+            <extracomment>%1 is a size. One of three choices side by side, so keep it short.</extracomment>
+            <translation>موصى به، %1</translation>
+        </message>
+        <message>
+            <source>Set up disks yourself</source>
+            <translation>إعداد الأقراص بنفسك</translation>
+        </message>
+        <message>
+            <source>Smallest, %1</source>
+            <extracomment>%1 is a size. One of three choices side by side, so keep it short.</extracomment>
+            <translation>الأصغر، %1</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with %2 on it.</source>
+            <extracomment>%1 is a size, %2 the other system (Windows).</extracomment>
+            <translation>يحتوي هذا الكمبيوتر على قرص واحد بحجم %1 وعليه %2.</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with no other system on it.</source>
+            <translation>يحتوي هذا الكمبيوتر على قرص واحد بحجم %1 وليس عليه أي نظام آخر.</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with other systems on it.</source>
+            <translation>يحتوي هذا الكمبيوتر على قرص واحد بحجم %1 وعليه أنظمة أخرى.</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with %2 on it.</source>
+            <extracomment>%1 is a size, %2 the other system (Windows).</extracomment>
+            <translation>هذا قرص بحجم %1 وعليه %2.</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with no other system on it.</source>
+            <translation>هذا قرص بحجم %1 وليس عليه أي نظام آخر.</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with other systems on it.</source>
+            <translation>هذا قرص بحجم %1 وعليه أنظمة أخرى.</translation>
+        </message>
+        <message>
+            <source>Use the whole disk</source>
+            <translation>استخدام القرص بالكامل</translation>
+        </message>
+        <message>
+            <source>You pick which to use each time the PC starts. Nothing is erased.</source>
+            <translation>تختار النظام الذي تستخدمه في كل مرة يبدأ فيها الكمبيوتر. لا يُمحى أي شيء.</translation>
         </message>
     </context>
     <context>
@@ -245,11 +293,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>%1 MB</translation>
         </message>
         <message>
-            <source>%1, %2. Nothing changes until you press Install.</source>
-            <extracomment>%1 is the name of a disk, %2 its size. Install is the button's word, as in the footer.</extracomment>
-            <translation>‏%1، %2. لا يتغير شيء حتى تضغط على «تثبيت».</translation>
-        </message>
-        <message>
             <source>%1, encrypted</source>
             <extracomment>%1 is a file system such as Btrfs.</extracomment>
             <translation>‏%1، مشفّر</translation>
@@ -264,10 +307,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>&lt;b&gt;سيُمحى: %1.&lt;/b&gt;</translation>
         </message>
         <message>
-            <source>&lt;b&gt;Will erase: nothing.&lt;/b&gt;</source>
-            <translation>&lt;b&gt;لن يُمحى أي شيء.&lt;/b&gt;</translation>
-        </message>
-        <message>
             <source>Add partition</source>
             <translation>إضافة قسم</translation>
         </message>
@@ -278,10 +317,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Choose what it is for</source>
             <translation>اختر الغرض منه</translation>
-        </message>
-        <message>
-            <source>Choose what this partition is for.</source>
-            <translation>اختر الغرض من هذا القسم.</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -327,17 +362,9 @@ The installer will quit and all changes will be lost.</source>
             <translation>قسم جديد</translation>
         </message>
         <message>
-            <source>No partition picked</source>
-            <translation>لم يُحدَّد أي قسم</translation>
-        </message>
-        <message>
             <source>Other partition (%1)</source>
             <extracomment>%1 is a file system such as ext4.</extracomment>
             <translation>قسم آخر (%1)</translation>
-        </message>
-        <message>
-            <source>Pick a partition in the list or on the map, or add one in free space.</source>
-            <translation>اختر قسمًا من القائمة أو من الخريطة، أو أضف قسمًا في المساحة الحرة.</translation>
         </message>
         <message>
             <source>Set up disks yourself</source>
@@ -359,11 +386,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Undo all changes</source>
             <translation>التراجع عن كل التغييرات</translation>
-        </message>
-        <message>
-            <source>Use for</source>
-            <extracomment>The heading over a partition's roles: Wild OS system, Your files, Swap and so on.</extracomment>
-            <translation>الاستخدام</translation>
         </message>
         <message>
             <source>Uses the same password as the system</source>
@@ -401,10 +423,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>يبقى Windows وملفاته كما هي.</translation>
         </message>
         <message>
-            <source>Windows and its files. To make room beside it, go back and choose Install alongside Windows, or delete it here to erase it.</source>
-            <translation>‏Windows وملفاته. لإفساح مساحة إلى جانبه، ارجع واختر «التثبيت إلى جانب Windows»، أو احذفه هنا لمحوه.</translation>
-        </message>
-        <message>
             <source>Windows data</source>
             <translation>بيانات Windows</translation>
         </message>
@@ -423,10 +441,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Wipes what is on it and starts afresh</source>
             <translation>يمسح ما عليه ويبدأ من جديد</translation>
-        </message>
-        <message>
-            <source>Your files</source>
-            <translation>ملفاتك</translation>
         </message>
         <message>
             <source>Your files (Home)</source>
@@ -458,12 +472,73 @@ The installer will quit and all changes will be lost.</source>
             <source>used when memory is full, encrypted</source>
             <translation>يُستخدم عند امتلاء الذاكرة، مشفّر</translation>
         </message>
-    </context>
-    <context>
-        <name>DiskMapView</name>
+        <message>
+            <source>%1 used</source>
+            <extracomment>%1 is a size. How full a part of the disk is.</extracomment>
+            <translation>%1 مستخدمة</translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <extracomment>%1 is the size of a part of the disk, %2 what is on it, such as "NTFS, encrypted" or "148 GB used".</extracomment>
+            <translation>%1، %2</translation>
+        </message>
+        <message>
+            <source>Choose what each part of the disk is for.</source>
+            <translation>اختر الغرض من كل جزء من القرص.</translation>
+        </message>
+        <message>
+            <source>Choose what the new partition is for.</source>
+            <translation>اختر الغرض من القسم الجديد.</translation>
+        </message>
         <message>
             <source>Free space</source>
             <translation>مساحة حرة</translation>
+        </message>
+        <message>
+            <source>Keep as it is</source>
+            <extracomment>On a part of the disk this install leaves alone.</extracomment>
+            <translation>إبقاؤه كما هو</translation>
+        </message>
+        <message>
+            <source>New</source>
+            <extracomment>On a partition that this install will make.</extracomment>
+            <translation>جديد</translation>
+        </message>
+        <message>
+            <source>Pick one part of the disk for the Wild OS system.</source>
+            <translation>اختر جزءًا واحدًا من القرص لنظام Wild OS.</translation>
+        </message>
+        <message>
+            <source>Size in GB</source>
+            <translation>الحجم بوحدة GB</translation>
+        </message>
+        <message>
+            <source>Use %1 for</source>
+            <extracomment>The name of a menu, for a screen reader. %1 is a part of the disk such as Free space.</extracomment>
+            <translation>استخدام %1 لـ</translation>
+        </message>
+        <message>
+            <source>Wild OS wants %1 for its system. This works, but it may fill up.</source>
+            <translation>يريد Wild OS مساحة %1 لنظامه. سيعمل هذا، لكن المساحة قد تمتلئ.</translation>
+        </message>
+        <message numerus="yes">
+            <source>Will erase nothing, and create %n new partition(s).</source>
+            <translation>
+                <numerusform>لن يُمحى أي شيء، وعدد الأقسام الجديدة التي ستُنشأ هو %n.</numerusform>
+                <numerusform>لن يُمحى أي شيء، وسيُنشأ %n قسم جديد.</numerusform>
+                <numerusform>لن يُمحى أي شيء، وسيُنشأ %n من الأقسام الجديدة.</numerusform>
+                <numerusform>لن يُمحى أي شيء، وستُنشأ %n أقسام جديدة.</numerusform>
+                <numerusform>لن يُمحى أي شيء، وسيُنشأ %n قسمًا جديدًا.</numerusform>
+                <numerusform>لن يُمحى أي شيء، وسيُنشأ %n قسم جديد.</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Will erase nothing.</source>
+            <translation>لن يُمحى أي شيء.</translation>
+        </message>
+        <message>
+            <source>Windows and its files. To make room beside it, go back and choose Keep Windows and add Wild OS, or delete it here to erase it.</source>
+            <translation>Windows وملفاته. لتوفير مساحة إلى جانبه، ارجع واختر «الاحتفاظ بـ Windows وإضافة Wild OS»، أو احذفه هنا لمحوه.</translation>
         </message>
     </context>
     <context>
@@ -489,7 +564,7 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>HelpWindow</name>
+        <name>HelpPanel</name>
         <message>
             <source>Help with installing</source>
             <translation>مساعدة في التثبيت</translation>
@@ -499,20 +574,28 @@ The installer will quit and all changes will be lost.</source>
             <translation>يستغرق التثبيت حوالي 10 دقائق. لا يتغير شيء على قرصك حتى تضغط على «تثبيت» في الخطوة الأخيرة، لذا يمكنك إلقاء نظرة أولًا.</translation>
         </message>
         <message>
-            <source>Before we start</source>
-            <translation>قبل أن نبدأ</translation>
-        </message>
-        <message>
-            <source>Checks this computer. Amber cards are Windows settings to change in Windows before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
-            <translation>تفحص هذا الكمبيوتر. البطاقات الصفراء هي إعدادات يجب تغييرها داخل Windows قبل أن يتمكن Wild OS من العمل إلى جانبه. لا يتطلب استبدال Windows أيًا منها.</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>لوحة المفاتيح</translation>
+            <source>Language and keyboard</source>
+            <translation>اللغة ولوحة المفاتيح</translation>
         </message>
         <message>
             <source>Pick the layout printed on your keys and try it in the box. It matters for the disk password, which you type before anything else loads.</source>
             <translation>اختر التخطيط المطبوع على مفاتيحك وجرّبه في المربع. هذا مهم لكلمة مرور القرص، التي تكتبها قبل تحميل أي شيء آخر.</translation>
+        </message>
+        <message>
+            <source>This PC</source>
+            <translation>هذا الكمبيوتر</translation>
+        </message>
+        <message>
+            <source>Checks this computer. An amber mark is a setting to change in Windows before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
+            <translation>يفحص هذا الكمبيوتر. العلامة البرتقالية تعني إعدادًا يجب تغييره في Windows قبل أن يعمل Wild OS بجانبه. استبدال Windows لا يحتاج إلى أي منها.</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>إعدادك</translation>
+        </message>
+        <message>
+            <source>A few questions about how you will use this PC. Anything you skip can be set up later in Settings.</source>
+            <translation>بعض الأسئلة عن كيفية استخدامك لهذا الكمبيوتر. ما تتخطاه يمكنك إعداده لاحقًا في الإعدادات.</translation>
         </message>
         <message>
             <source>Where to install</source>
@@ -523,48 +606,96 @@ The installer will quit and all changes will be lost.</source>
             <translation>احتفظ بـ Windows وشارك القرص معه، أو استبدله، أو أعدّ الأقسام بنفسك.</translation>
         </message>
         <message>
-            <source>Encryption</source>
-            <translation>التشفير</translation>
+            <source>Disk password</source>
+            <translation>كلمة مرور القرص</translation>
         </message>
         <message>
-            <source>Your disk password locks everything when the computer is off. The recovery key is a spare way in, in case you forget the password.</source>
-            <translation>تقفل كلمة مرور القرص كل شيء عندما يكون الكمبيوتر متوقفًا عن التشغيل. مفتاح الاسترداد وسيلة احتياطية للدخول إذا نسيت كلمة المرور.</translation>
+            <source>Locks everything when the computer is off. The recovery key is a spare way in, in case you forget it.</source>
+            <translation>يقفل كل شيء عندما يكون الكمبيوتر متوقفًا عن التشغيل. مفتاح الاسترداد طريقة احتياطية للدخول إذا نسيت كلمة المرور.</translation>
         </message>
         <message>
             <source>Afterwards</source>
             <translation>بعد التثبيت</translation>
         </message>
         <message>
-            <source>When the computer restarts, Wild OS asks for your name and account, Wi-Fi and where you are, and can bring your files across from Windows.</source>
-            <translation>عند إعادة تشغيل الكمبيوتر، يسألك Wild OS عن اسمك وحسابك وشبكة Wi-Fi ومكان وجودك، ويمكنه نقل ملفاتك من Windows.</translation>
+            <source>When the computer restarts, Wild OS asks for your region, Wi-Fi and account, and can bring your files across from Windows.</source>
+            <translation>عند إعادة تشغيل الكمبيوتر، يسألك Wild OS عن المنطقة وشبكة Wi-Fi والحساب، ويمكنه جلب ملفاتك من Windows.</translation>
         </message>
         <message>
             <source>Which one is right for me?</source>
             <translation>أي خيار يناسبني؟</translation>
         </message>
         <message>
-            <source>Install alongside Windows</source>
-            <translation>التثبيت إلى جانب Windows</translation>
+            <source>Keep Windows and add Wild OS</source>
+            <translation>الاحتفاظ بـ Windows وإضافة Wild OS</translation>
         </message>
         <message>
             <source>Best if you still need Windows now and then. Both stay on the disk, and each time you switch on you pick which one starts. Windows keeps its files, and the space you give Wild OS comes from Windows' free space.</source>
             <translation>الأفضل إذا كنت لا تزال تحتاج إلى Windows من حين إلى آخر. يبقى كلاهما على القرص، وتختار أيهما يبدأ في كل مرة تشغّل فيها الكمبيوتر. يحتفظ Windows بملفاته، وتأتي المساحة التي تمنحها لـ Wild OS من المساحة الحرة في Windows.</translation>
         </message>
         <message>
-            <source>Replace Windows</source>
-            <translation>استبدال Windows</translation>
+            <source>Replace Windows with Wild OS</source>
+            <translation>استبدال Windows بنظام Wild OS</translation>
         </message>
         <message>
             <source>Best if you are done with Windows. Everything on the disk is erased, so copy your files to a USB drive or online storage first. Wild OS gets the whole disk.</source>
             <translation>الأفضل إذا لم تعد بحاجة إلى Windows. يُمحى كل شيء على القرص، لذا انسخ ملفاتك أولًا إلى محرك USB أو إلى تخزين عبر الإنترنت. يحصل Wild OS على القرص بالكامل.</translation>
         </message>
         <message>
-            <source>Something else</source>
-            <translation>خيار آخر</translation>
+            <source>Set up disks yourself</source>
+            <translation>إعداد الأقراص بنفسك</translation>
         </message>
         <message>
             <source>For people who know partitions: decide what each part of the disk is for, its size and whether it is encrypted.</source>
             <translation>لمن لديهم معرفة بالأقسام: حدّد الغرض من كل جزء من القرص وحجمه وما إذا كان مشفّرًا.</translation>
+        </message>
+        <message>
+            <source>Turning on virtualisation</source>
+            <translation>تشغيل المحاكاة الافتراضية</translation>
+        </message>
+        <message>
+            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
+            <translation>تعمل برامج Windows داخل نسخة من Windows تحتاج إلى المحاكاة الافتراضية في المعالج. هذا إعداد في البرامج الثابتة للكمبيوتر، أي القائمة التي تظهر قبل بدء أي شيء. تشغيله لا يغيّر أي شيء آخر.</translation>
+        </message>
+        <message>
+            <source>What it is called</source>
+            <translation>ما اسمه</translation>
+        </message>
+        <message>
+            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
+            <translation>Intel VT-x أو Intel Virtualization Technology أو AMD-V أو SVM Mode. تجده عادةً ضمن Advanced أو CPU Configuration أو Security.</translation>
+        </message>
+        <message>
+            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
+            <translation>أعد تشغيل الكمبيوتر. أثناء بدء تشغيله، اضغط على المفتاح الذي يعرضه للدخول إلى Setup أو BIOS، وهو غالبًا F2 أو Delete أو F10 أو Esc.</translation>
+        </message>
+        <message>
+            <source>Find the virtualisation setting and set it to Enabled.</source>
+            <translation>ابحث عن إعداد المحاكاة الافتراضية واضبطه على Enabled.</translation>
+        </message>
+        <message>
+            <source>Save and exit, usually with F10, and start this installer again.</source>
+            <translation>احفظ واخرج، عادةً بالمفتاح F10، ثم ابدأ برنامج التثبيت هذا من جديد.</translation>
+        </message>
+        <message>
+            <source>Starting the installer in UEFI mode</source>
+            <translation>بدء برنامج التثبيت في وضع UEFI</translation>
+        </message>
+        <message>
+            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
+            <translation>بدأ برنامج التثبيت هذا بالطريقة القديمة، أي وضع legacy BIOS. يمكن تثبيت Wild OS هكذا دون مشكلة، لكن الألعاب التي تستخدم مكافحة الغش تحتاج إلى كمبيوتر يبدأ بالطريقة الحديثة، أي UEFI، مع التمهيد الآمن.</translation>
+        </message>
+        <message>
+            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
+            <translation>أعد تشغيل الكمبيوتر وذاكرة USB موصولة به. أثناء بدء تشغيله، اضغط على مفتاح قائمة الإقلاع، وهو غالبًا F12 أو F11 أو F8 أو Esc.</translation>
+        </message>
+        <message>
+            <source>Pick the USB stick's entry that starts with UEFI.</source>
+            <translation>اختر إدخال ذاكرة USB الذي يبدأ بكلمة UEFI.</translation>
+        </message>
+        <message>
+            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
+            <translation>إذا لم يظهر إدخال UEFI، فافتح إعدادات البرامج الثابتة (غالبًا F2 أو Delete)، وأوقف CSM أو Legacy support، ثم احفظ وحاول مرة أخرى.</translation>
         </message>
         <message>
             <source>Pausing BitLocker in Windows</source>
@@ -691,64 +822,12 @@ The installer will quit and all changes will be lost.</source>
             <translation>يبدأ أسرع قليلًا، لكن يمكن لأي شخص لديه الكمبيوتر الخاص بك قراءة ملفاتك.</translation>
         </message>
         <message>
-            <source>Got it</source>
-            <translation>فهمت</translation>
+            <source>The installer's log</source>
+            <translation>سجل برنامج التثبيت</translation>
         </message>
         <message>
-            <source>Your setup</source>
-            <translation>إعدادك</translation>
-        </message>
-        <message>
-            <source>A few questions about how you will use this PC. Each yes adds a screen with the details. Anything you skip can be set up later in Settings.</source>
-            <translation>بضعة أسئلة عن كيفية استخدامك لهذا الكمبيوتر. كل إجابة بنعم تضيف شاشة فيها التفاصيل. وأي شيء تتخطاه يمكن إعداده لاحقًا من الإعدادات.</translation>
-        </message>
-        <message>
-            <source>Turning on virtualisation</source>
-            <translation>تشغيل المحاكاة الافتراضية</translation>
-        </message>
-        <message>
-            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
-            <translation>تعمل برامج Windows داخل نسخة من Windows تحتاج إلى المحاكاة الافتراضية في المعالج. هذا إعداد في البرامج الثابتة للكمبيوتر، أي القائمة التي تظهر قبل بدء أي شيء. تشغيله لا يغيّر أي شيء آخر.</translation>
-        </message>
-        <message>
-            <source>What it is called</source>
-            <translation>ما اسمه</translation>
-        </message>
-        <message>
-            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
-            <translation>Intel VT-x أو Intel Virtualization Technology أو AMD-V أو SVM Mode. تجده عادةً ضمن Advanced أو CPU Configuration أو Security.</translation>
-        </message>
-        <message>
-            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
-            <translation>أعد تشغيل الكمبيوتر. أثناء بدء تشغيله، اضغط على المفتاح الذي يعرضه للدخول إلى Setup أو BIOS، وهو غالبًا F2 أو Delete أو F10 أو Esc.</translation>
-        </message>
-        <message>
-            <source>Find the virtualisation setting and set it to Enabled.</source>
-            <translation>ابحث عن إعداد المحاكاة الافتراضية واضبطه على Enabled.</translation>
-        </message>
-        <message>
-            <source>Save and exit, usually with F10, and start this installer again.</source>
-            <translation>احفظ واخرج، عادةً بالمفتاح F10، ثم ابدأ برنامج التثبيت هذا من جديد.</translation>
-        </message>
-        <message>
-            <source>Starting the installer in UEFI mode</source>
-            <translation>بدء برنامج التثبيت في وضع UEFI</translation>
-        </message>
-        <message>
-            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
-            <translation>بدأ برنامج التثبيت هذا بالطريقة القديمة، أي وضع legacy BIOS. يمكن تثبيت Wild OS هكذا دون مشكلة، لكن الألعاب التي تستخدم مكافحة الغش تحتاج إلى كمبيوتر يبدأ بالطريقة الحديثة، أي UEFI، مع التمهيد الآمن.</translation>
-        </message>
-        <message>
-            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
-            <translation>أعد تشغيل الكمبيوتر وذاكرة USB موصولة به. أثناء بدء تشغيله، اضغط على مفتاح قائمة الإقلاع، وهو غالبًا F12 أو F11 أو F8 أو Esc.</translation>
-        </message>
-        <message>
-            <source>Pick the USB stick's entry that starts with UEFI.</source>
-            <translation>اختر إدخال ذاكرة USB الذي يبدأ بكلمة UEFI.</translation>
-        </message>
-        <message>
-            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
-            <translation>إذا لم يظهر إدخال UEFI، فافتح إعدادات البرامج الثابتة (غالبًا F2 أو Delete)، وأوقف CSM أو Legacy support، ثم احفظ وحاول مرة أخرى.</translation>
+            <source>Close</source>
+            <translation>إغلاق</translation>
         </message>
     </context>
     <context>
@@ -796,25 +875,6 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>LanguageWindow</name>
-        <message>
-            <source>Choose your language</source>
-            <translation>اختر لغتك</translation>
-        </message>
-        <message>
-            <source>Search languages</source>
-            <translation>البحث في اللغات</translation>
-        </message>
-        <message>
-            <source>No language matches "%1"</source>
-            <translation>لا توجد لغة تطابق «%1»</translation>
-        </message>
-        <message>
-            <source>Done</source>
-            <translation>تم</translation>
-        </message>
-    </context>
-    <context>
         <name>LicenceWindow</name>
         <message>
             <source>GNU General Public License</source>
@@ -850,24 +910,16 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>PartitionRowsView</name>
-        <message>
-            <source>Keep as is</source>
-            <extracomment>On a partition this install leaves alone.</extracomment>
-            <translation>الإبقاء كما هو</translation>
-        </message>
-        <message>
-            <source>New</source>
-            <extracomment>On a partition that this install will make.</extracomment>
-            <translation>جديد</translation>
-        </message>
-    </context>
-    <context>
         <name>PartitionSplitterWidget</name>
         <message>
             <source>%1 GB</source>
             <extracomment>A size. GB as people write it: Go in French, for instance.</extracomment>
             <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>Space kept for %1</source>
+            <extracomment>The name of a slider, for a screen reader. %1 is the other system (Windows).</extracomment>
+            <translation>المساحة المتروكة لـ %1</translation>
         </message>
     </context>
     <context>
@@ -973,15 +1025,10 @@ There was no output from the command.</source>
         </message>
     </context>
     <context>
-        <name>WSwitch</name>
+        <name>WCheck</name>
         <message>
-            <source>On</source>
-            <extracomment>The state of a switch.</extracomment>
-            <translation>تشغيل</translation>
-        </message>
-        <message>
-            <source>Off</source>
-            <translation>إيقاف</translation>
+            <source>Show me how</source>
+            <translation>أرني كيف</translation>
         </message>
     </context>
     <context>
@@ -991,40 +1038,8 @@ There was no output from the command.</source>
             <translation>لم يتغير أي شيء على هذا الكمبيوتر بعد.</translation>
         </message>
         <message>
-            <source>You can still replace Windows completely without changing anything.</source>
-            <translation>لا يزال بإمكانك استبدال Windows بالكامل دون تغيير أي شيء.</translation>
-        </message>
-        <message>
-            <source>You can add more layouts later in Settings.</source>
-            <translation>يمكنك إضافة المزيد من التخطيطات لاحقًا في «الإعدادات».</translation>
-        </message>
-        <message>
-            <source>Every partition must have a role before you can continue.</source>
-            <translation>يجب تحديد دور لكل قسم قبل أن تتمكن من المتابعة.</translation>
-        </message>
-        <message>
-            <source>Nothing changes on your disk until you press Install on the last step.</source>
-            <translation>لا يتغير شيء على قرصك حتى تضغط على «تثبيت» في الخطوة الأخيرة.</translation>
-        </message>
-        <message>
-            <source>You will create your account after the restart.</source>
-            <translation>ستنشئ حسابك بعد إعادة التشغيل.</translation>
-        </message>
-        <message>
             <source>Nothing has changed yet.</source>
             <translation>لم يتغير أي شيء بعد.</translation>
-        </message>
-        <message>
-            <source>Windows stays exactly as it was. You will choose which to start each time you switch on.</source>
-            <translation>يبقى Windows كما كان تمامًا. ستختار أيهما تبدأ في كل مرة تشغّل فيها الكمبيوتر.</translation>
-        </message>
-        <message>
-            <source>Your other system stays exactly as it was. You will choose which to start each time you switch on.</source>
-            <translation>يبقى نظامك الآخر كما كان تمامًا. ستختار أيهما تبدأ في كل مرة تشغّل فيها الكمبيوتر.</translation>
-        </message>
-        <message>
-            <source>Keep this computer switched on until the install finishes.</source>
-            <translation>أبقِ هذا الكمبيوتر قيد التشغيل حتى ينتهي التثبيت.</translation>
         </message>
         <message>
             <source>Checking</source>
@@ -1034,10 +1049,6 @@ There was no output from the command.</source>
         <message>
             <source>Check again</source>
             <translation>الفحص مرة أخرى</translation>
-        </message>
-        <message>
-            <source>Quit</source>
-            <translation>إنهاء</translation>
         </message>
         <message>
             <source>Back</source>
@@ -1060,51 +1071,51 @@ There was no output from the command.</source>
             <translation>إغلاق برنامج التثبيت</translation>
         </message>
         <message>
-            <source>Accept Microsoft's licence terms to set Windows up straight after install.</source>
-            <translation>وافق على شروط ترخيص Microsoft لإعداد Windows بعد التثبيت مباشرةً.</translation>
+            <source>You can still replace Windows without changing these.</source>
+            <translation>لا يزال بإمكانك استبدال Windows دون تغيير هذه الإعدادات.</translation>
         </message>
         <message>
-            <source>Later, this is under Settings, Windows apps.</source>
-            <translation>لاحقًا، تجد هذا في الإعدادات ضمن تطبيقات Windows.</translation>
+            <source>Accept Microsoft's terms to set Windows up straight after install.</source>
+            <translation>وافق على شروط Microsoft لإعداد Windows بعد التثبيت مباشرةً.</translation>
         </message>
         <message>
-            <source>Later, this is under Settings, Gaming.</source>
-            <translation>لاحقًا، تجد هذا في الإعدادات ضمن الألعاب.</translation>
+            <source>Later, this is in Settings under Windows apps.</source>
+            <translation>لاحقًا، تجد هذا في الإعدادات ضمن «تطبيقات Windows».</translation>
         </message>
         <message>
-            <source>Later, these are in the Store, under Wild OS.</source>
-            <translation>لاحقًا، تجد هذه التطبيقات في Store ضمن Wild OS.</translation>
+            <source>Later, this is in Settings under Gaming.</source>
+            <translation>لاحقًا، تجد هذا في الإعدادات ضمن «الألعاب».</translation>
         </message>
         <message>
-            <source>Anything you skip can be set up later in Settings.</source>
-            <translation>أي شيء تتخطاه يمكن إعداده لاحقًا من الإعدادات.</translation>
+            <source>Later, these are in the Store.</source>
+            <translation>لاحقًا، تجد هذه التطبيقات في Store.</translation>
         </message>
         <message>
-            <source>Choose how Wild OS should run to continue.</source>
-            <translation>اختر كيف تريد أن يعمل Wild OS للمتابعة.</translation>
+            <source>Nothing changes on your disk until the last step.</source>
+            <translation>لا يتغير شيء على قرصك حتى الخطوة الأخيرة.</translation>
+        </message>
+        <message>
+            <source>You create your account after the restart.</source>
+            <translation>تنشئ حسابك بعد إعادة التشغيل.</translation>
+        </message>
+        <message>
+            <source>You can leave it running and come back.</source>
+            <translation>يمكنك تركه يعمل والعودة لاحقًا.</translation>
+        </message>
+        <message>
+            <source>Save the key or write it down to carry on.</source>
+            <translation>احفظ المفتاح أو دوّنه للمتابعة.</translation>
+        </message>
+        <message>
+            <source>Start over</source>
+            <translation>البدء من جديد</translation>
         </message>
     </context>
     <context>
         <name>calamares-sidebar</name>
         <message>
-            <source>Licence</source>
-            <translation>الترخيص</translation>
-        </message>
-        <message>
-            <source>Before we start</source>
-            <translation>قبل أن نبدأ</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>لوحة المفاتيح</translation>
-        </message>
-        <message>
             <source>Where to install</source>
             <translation>مكان التثبيت</translation>
-        </message>
-        <message>
-            <source>Encryption</source>
-            <translation>التشفير</translation>
         </message>
         <message>
             <source>Install</source>
@@ -1146,183 +1157,143 @@ There was no output from the command.</source>
             <source>Apps</source>
             <translation>التطبيقات</translation>
         </message>
+        <message>
+            <source>Questions</source>
+            <translation>الأسئلة</translation>
+        </message>
+        <message>
+            <source>Language and keyboard</source>
+            <translation>اللغة ولوحة المفاتيح</translation>
+        </message>
+        <message>
+            <source>Terms</source>
+            <translation>الشروط</translation>
+        </message>
+        <message>
+            <source>This PC</source>
+            <translation>هذا الكمبيوتر</translation>
+        </message>
+        <message>
+            <source>Disk password</source>
+            <translation>كلمة مرور القرص</translation>
+        </message>
     </context>
     <context>
         <name>check-computer</name>
         <message>
             <source>Windows is using BitLocker</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>يستخدم Windows ميزة BitLocker</translation>
         </message>
         <message>
-            <source>BitLocker is Windows' own drive encryption. To make room for Wild OS we need to resize the Windows drive, which BitLocker blocks. Pause it in Windows for one restart; Windows switches it back on afterwards.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>‏BitLocker هو تشفير محركات الأقراص الخاص بنظام Windows. لإفساح مساحة لـ Wild OS نحتاج إلى تغيير حجم محرك أقراص Windows، وهو ما يمنعه BitLocker. أوقفه مؤقتًا في Windows لإعادة تشغيل واحدة؛ يعيد Windows تشغيله بعد ذلك.</translation>
-        </message>
-        <message>
-            <source>Restart into Windows and open Settings</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>أعد التشغيل إلى Windows وافتح «الإعدادات»</translation>
-        </message>
-        <message>
-            <source>Go to Privacy and security, then Device encryption (or search "Manage BitLocker")</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>انتقل إلى «الخصوصية والأمان»، ثم «تشفير الجهاز» (أو ابحث عن «إدارة BitLocker»)</translation>
-        </message>
-        <message>
-            <source>Choose Suspend protection, then restart back into this installer</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>اختر «تعليق الحماية»، ثم أعد التشغيل إلى برنامج التثبيت هذا</translation>
-        </message>
-        <message>
             <source>Windows Fast Startup is on</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>«بدء التشغيل السريع» في Windows قيد التشغيل</translation>
         </message>
         <message>
-            <source>This Windows setting keeps Windows half-asleep, which can damage files you open from both systems. Turning it off makes Windows start a few seconds slower.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>يُبقي هذا الإعداد Windows في حالة شبه سكون، مما قد يتلف الملفات التي تفتحها من كلا النظامين. إيقافه يجعل Windows يبدأ أبطأ ببضع ثوانٍ.</translation>
-        </message>
-        <message>
-            <source>In Windows, open Control Panel, then Power Options</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>في Windows، افتح «لوحة التحكم»، ثم «خيارات الطاقة»</translation>
-        </message>
-        <message>
-            <source>Choose "Choose what the power buttons do"</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>اختر «اختيار ما تفعله أزرار الطاقة»</translation>
-        </message>
-        <message>
-            <source>Untick "Turn on fast startup" and save</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>ألغِ تحديد «تشغيل بدء التشغيل السريع» ثم احفظ</translation>
-        </message>
-        <message>
             <source>Secure Boot is on</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>التمهيد الآمن قيد التشغيل</translation>
         </message>
         <message>
-            <source>Wild OS works with Secure Boot, so you can leave it on.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>يعمل Wild OS مع التمهيد الآمن، لذا يمكنك تركه قيد التشغيل.</translation>
-        </message>
-        <message>
             <source>Running on battery</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>يعمل على البطارية</translation>
         </message>
         <message>
             <source>Plug the computer in before you install. If the battery runs out halfway, Wild OS will not start.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>وصّل الكمبيوتر بالكهرباء قبل التثبيت. إذا نفدت البطارية في منتصف الطريق، فلن يبدأ Wild OS.</translation>
         </message>
         <message>
             <source>Plugged in</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>موصول بالكهرباء</translation>
         </message>
         <message>
-            <source>Keep it plugged in until setup finishes.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>أبقِه موصولًا بالكهرباء حتى ينتهي الإعداد.</translation>
-        </message>
-        <message>
             <source>Windows did not shut down fully</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>لم يتوقف Windows عن التشغيل بالكامل</translation>
         </message>
         <message>
-            <source>The Windows drive was left in the middle of something, so it is not safe to resize it yet. Shutting Windows down properly sorts this out.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>تُرك محرك أقراص Windows في منتصف عملية ما، لذا فإن تغيير حجمه ليس آمنًا بعد. إيقاف تشغيل Windows بشكل صحيح يحل ذلك.</translation>
-        </message>
-        <message>
-            <source>Start Windows and sign in</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>ابدأ Windows وسجّل الدخول</translation>
-        </message>
-        <message>
-            <source>Hold Shift while you choose Shut down</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>اضغط مع الاستمرار على Shift أثناء اختيار «إيقاف التشغيل»</translation>
-        </message>
-        <message>
-            <source>Start this installer again</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>ابدأ برنامج التثبيت هذا مرة أخرى</translation>
-        </message>
-        <message>
             <source>Enough space</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>المساحة كافية</translation>
         </message>
         <message>
             <source>%1 GB free on Windows (C:). Wild OS needs 40 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>تتوفر %1 GB من المساحة الحرة على Windows (C:). يحتاج Wild OS إلى 40 GB.</translation>
         </message>
         <message>
             <source>Secure Boot is off</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>التمهيد الآمن متوقف</translation>
         </message>
         <message>
             <source>Wild OS works either way. You don't need to change it.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>يعمل Wild OS في كلتا الحالتين. لست بحاجة إلى تغييره.</translation>
         </message>
         <message>
-            <source>This computer starts in legacy BIOS mode</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
-            <translation>يبدأ هذا الكمبيوتر في وضع BIOS القديم</translation>
-        </message>
-        <message>
             <source>Wild OS installs this way too. There is nothing to change.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>يمكن تثبيت Wild OS بهذه الطريقة أيضًا. لا يوجد ما يجب تغييره.</translation>
         </message>
         <message>
             <source>Windows (C:) is nearly full</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>‏Windows (C:) ممتلئ تقريبًا</translation>
         </message>
         <message>
             <source>Windows has %1 GB free. Wild OS needs 40 GB of it to sit alongside Windows.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>لدى Windows مساحة حرة قدرها %1 GB. يحتاج Wild OS إلى 40 GB منها ليعمل إلى جانب Windows.</translation>
         </message>
         <message>
-            <source>In Windows, open Settings, then System, then Storage</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>في Windows، افتح «الإعدادات»، ثم «النظام»، ثم «التخزين»</translation>
-        </message>
-        <message>
-            <source>Use Cleanup recommendations, or move big files to another drive</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>استخدم «توصيات التنظيف»، أو انقل الملفات الكبيرة إلى محرك أقراص آخر</translation>
-        </message>
-        <message>
-            <source>Restart into this installer when there is 45 GB free</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>أعد التشغيل إلى برنامج التثبيت هذا عندما تتوفر مساحة حرة قدرها 45 GB</translation>
-        </message>
-        <message>
             <source>Your %1 GB disk has room. Wild OS needs 40 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>قرصك بحجم %1 GB وفيه مساحة كافية. يحتاج Wild OS إلى 40 GB.</translation>
         </message>
         <message>
             <source>Not enough space</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>المساحة غير كافية</translation>
         </message>
         <message>
             <source>Wild OS needs a disk of at least 40 GB. The biggest one here has %1 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>يحتاج Wild OS إلى قرص لا يقل حجمه عن 40 GB. أكبر قرص هنا حجمه %1 GB.</translation>
+        </message>
+        <message>
+            <source>Windows' own drive encryption. Suspend it in Windows so its drive can be made smaller.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>تشفير محرك الأقراص الخاص بـ Windows. علّقه في Windows حتى يمكن تصغير محرك أقراصه.</translation>
+        </message>
+        <message>
+            <source>It keeps Windows half asleep, which can damage files opened from another system.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>يُبقي Windows في حالة شبه سكون، وقد يؤدي ذلك إلى تلف الملفات التي تُفتح من نظام آخر.</translation>
+        </message>
+        <message>
+            <source>Wild OS works with it, so leave it on.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>يعمل Wild OS معه، لذا اتركه قيد التشغيل.</translation>
+        </message>
+        <message>
+            <source>Keep it plugged in until the install finishes.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>أبقِه موصولًا بالكهرباء حتى ينتهي التثبيت.</translation>
+        </message>
+        <message>
+            <source>Its drive is still marked as in use, so it can't be made smaller yet. Shut Windows down properly first.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>لا يزال محرك أقراصه محددًا على أنه قيد الاستخدام، لذا لا يمكن تصغيره بعد. أوقف تشغيل Windows بشكل صحيح أولًا.</translation>
+        </message>
+        <message>
+            <source>This PC starts in legacy BIOS mode</source>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
+            <translation>يبدأ هذا الكمبيوتر في وضع BIOS القديم</translation>
         </message>
     </context>
     <context>
@@ -1332,16 +1303,8 @@ There was no output from the command.</source>
             <translation>حماية ملفاتك</translation>
         </message>
         <message>
-            <source>Wild OS encrypts the whole of its disk space. You will type this password each time the computer starts, before anything else loads.</source>
-            <translation>يشفّر Wild OS مساحته على القرص بالكامل. ستكتب كلمة المرور هذه في كل مرة يبدأ فيها الكمبيوتر، قبل تحميل أي شيء آخر.</translation>
-        </message>
-        <message>
             <source>Disk password</source>
             <translation>كلمة مرور القرص</translation>
-        </message>
-        <message>
-            <source>Use at least 8 characters</source>
-            <translation>استخدم 8 أحرف على الأقل</translation>
         </message>
         <message>
             <source>Too short</source>
@@ -1385,24 +1348,40 @@ There was no output from the command.</source>
             <translation>إنشاء مفتاح استرداد</translation>
         </message>
         <message>
-            <source>A one-off code to save or write down, in case you ever forget the password. Recommended.</source>
-            <translation>رمز يُنشأ مرة واحدة لتحفظه أو تدوّنه، تحسبًا لنسيان كلمة المرور يومًا ما. موصى به.</translation>
+            <source>Wild OS locks its part of the disk with a password you type each time the PC starts.</source>
+            <translation>يقفل Wild OS الجزء الخاص به من القرص بكلمة مرور تكتبها في كل مرة يبدأ فيها الكمبيوتر.</translation>
         </message>
         <message>
-            <source>Don't encrypt</source>
-            <translation>عدم التشفير</translation>
+            <source>Encrypt this disk</source>
+            <translation>تشفير هذا القرص</translation>
         </message>
         <message>
-            <source>Faster to start, but anyone who gets hold of this computer or its disk can read your files. Not recommended.</source>
-            <translation>يبدأ أسرع، لكن يمكن لأي شخص يحصل على هذا الكمبيوتر أو قرصه قراءة ملفاتك. غير موصى به.</translation>
+            <source>Recommended. Without the password, nobody can read what is on it.</source>
+            <translation>موصى به. من دون كلمة المرور، لا يمكن لأحد قراءة ما عليه.</translation>
         </message>
         <message>
-            <source>Your files will not be encrypted. Anyone who has this computer, or takes its disk out, can read them.</source>
-            <translation>لن تُشفَّر ملفاتك. يمكن لأي شخص لديه هذا الكمبيوتر، أو يُخرج قرصه، قراءتها.</translation>
+            <source>Anyone who has this PC, or takes its disk out, can read your files.</source>
+            <translation>يمكن لأي شخص لديه هذا الكمبيوتر، أو يُخرج قرصه، قراءة ملفاتك.</translation>
         </message>
         <message>
-            <source>If you lose both the password and the recovery key, nobody can get your files back, not even us. That's what keeps them safe.</source>
-            <translation>إذا فقدت كلًا من كلمة المرور ومفتاح الاسترداد، فلن يتمكن أحد من استعادة ملفاتك، ولا حتى نحن. وهذا ما يحافظ على أمانها.</translation>
+            <source>Use at least 8 characters.</source>
+            <translation>استخدم 8 أحرف على الأقل.</translation>
+        </message>
+        <message>
+            <source>A spare way in if you forget the password. You save it or write it down at the end.</source>
+            <translation>طريقة احتياطية للدخول إذا نسيت كلمة المرور. تحفظه أو تدوّنه في النهاية.</translation>
+        </message>
+        <message>
+            <source>If you lose both the password and the recovery key, nobody can get your files back, not even us.</source>
+            <translation>إذا فقدت كلًا من كلمة المرور ومفتاح الاسترداد، فلن يتمكن أحد من استعادة ملفاتك، ولا حتى نحن.</translation>
+        </message>
+        <message>
+            <source>If you lose the password, nobody can get your files back, not even us.</source>
+            <translation>إذا فقدت كلمة المرور، فلن يتمكن أحد من استعادة ملفاتك، ولا حتى نحن.</translation>
+        </message>
+        <message>
+            <source>You can't turn encryption on later without installing again.</source>
+            <translation>لا يمكنك تشغيل التشفير لاحقًا دون إعادة التثبيت.</translation>
         </message>
     </context>
     <context>
@@ -1412,24 +1391,8 @@ There was no output from the command.</source>
             <translation>تم تثبيت Wild OS</translation>
         </message>
         <message>
-            <source>Restart now. Next you'll create your account and join Wi-Fi.</source>
-            <translation>أعد التشغيل الآن. بعد ذلك ستنشئ حسابك وتتصل بشبكة Wi-Fi.</translation>
-        </message>
-        <message>
-            <source>Remove the USB stick, then restart. Next you'll create your account, join Wi-Fi and bring your files across.</source>
-            <translation>أزِل ذاكرة USB، ثم أعد التشغيل. بعد ذلك ستنشئ حسابك وتتصل بشبكة Wi-Fi وتنقل ملفاتك.</translation>
-        </message>
-        <message>
-            <source>Remove the USB stick, then restart. Next you'll create your account and join Wi-Fi.</source>
-            <translation>أزِل ذاكرة USB، ثم أعد التشغيل. بعد ذلك ستنشئ حسابك وتتصل بشبكة Wi-Fi.</translation>
-        </message>
-        <message>
             <source>Your recovery key</source>
             <translation>مفتاح الاسترداد الخاص بك</translation>
-        </message>
-        <message>
-            <source>It unlocks the disk if you forget your disk password. This is the only time it is shown, and it is not kept on this computer.</source>
-            <translation>يلغي قفل القرص إذا نسيت كلمة مرور القرص. هذه هي المرة الوحيدة التي يُعرض فيها، ولا يُحفظ على هذا الكمبيوتر.</translation>
         </message>
         <message>
             <source>Save to a USB stick</source>
@@ -1440,42 +1403,8 @@ There was no output from the command.</source>
             <translation>لقد دوّنته</translation>
         </message>
         <message>
-            <source>Plug in a USB stick, then press Look again.</source>
-            <translation>وصّل ذاكرة USB، ثم اضغط على «البحث مرة أخرى».</translation>
-        </message>
-        <message>
-            <source>Save it on:</source>
-            <extracomment>Followed by a button for each USB drive.</extracomment>
-            <translation>الحفظ على:</translation>
-        </message>
-        <message>
-            <source>%1 (%2)</source>
-            <extracomment>The name of a USB drive and its size.</extracomment>
-            <translation>%1 (%2)</translation>
-        </message>
-        <message>
             <source>Look again</source>
             <translation>البحث مرة أخرى</translation>
-        </message>
-        <message>
-            <source>Cancel</source>
-            <translation>إلغاء الأمر</translation>
-        </message>
-        <message>
-            <source>When the computer starts you'll see a menu to choose Wild OS or Windows.</source>
-            <translation>عند بدء تشغيل الكمبيوتر ستظهر لك قائمة لاختيار Wild OS أو Windows.</translation>
-        </message>
-        <message>
-            <source>When the computer starts you'll see a menu to choose Wild OS or your other system.</source>
-            <translation>عند بدء تشغيل الكمبيوتر ستظهر لك قائمة لاختيار Wild OS أو نظامك الآخر.</translation>
-        </message>
-        <message>
-            <source>You wrote down your recovery key. Keep it somewhere other than this computer.</source>
-            <translation>لقد دوّنت مفتاح الاسترداد. احتفظ به في مكان آخر غير هذا الكمبيوتر.</translation>
-        </message>
-        <message>
-            <source>Your recovery key was saved. Keep it somewhere other than this computer.</source>
-            <translation>تم حفظ مفتاح الاسترداد. احتفظ به في مكان آخر غير هذا الكمبيوتر.</translation>
         </message>
         <message>
             <source>The recovery key could not be added, so only your disk password unlocks the disk.</source>
@@ -1486,12 +1415,109 @@ There was no output from the command.</source>
             <translation>لم يكتمل التثبيت</translation>
         </message>
         <message>
-            <source>Something went wrong partway through. The details below show where it stopped.</source>
-            <translation>حدث خطأ أثناء التثبيت. توضح التفاصيل أدناه أين توقف.</translation>
+            <source>One thing before you restart. Keep this key somewhere other than this PC.</source>
+            <translation>أمر واحد قبل إعادة التشغيل. احتفظ بهذا المفتاح في مكان آخر غير هذا الكمبيوتر.</translation>
         </message>
         <message>
-            <source>A full log is saved as installation.log in the live session's Home folder.</source>
-            <translation>حُفظ سجل كامل باسم installation.log في المجلد الشخصي للجلسة المباشرة.</translation>
+            <source>Restart now. Next you create your account and join Wi-Fi.</source>
+            <translation>أعد التشغيل الآن. بعد ذلك تنشئ حسابك وتتصل بشبكة Wi-Fi.</translation>
+        </message>
+        <message>
+            <source>Take the USB stick out, then restart. Next you create your account, join Wi-Fi and bring your files across.</source>
+            <translation>أخرِج ذاكرة USB، ثم أعد التشغيل. بعد ذلك تنشئ حسابك وتتصل بشبكة Wi-Fi وتجلب ملفاتك.</translation>
+        </message>
+        <message>
+            <source>Take the USB stick out, then restart. Next you create your account and join Wi-Fi.</source>
+            <translation>أخرِج ذاكرة USB، ثم أعد التشغيل. بعد ذلك تنشئ حسابك وتتصل بشبكة Wi-Fi.</translation>
+        </message>
+        <message>
+            <source>It unlocks the disk if you forget your password. This is the only time it is shown.</source>
+            <translation>يلغي قفل القرص إذا نسيت كلمة المرور. هذه هي المرة الوحيدة التي يُعرض فيها.</translation>
+        </message>
+        <message>
+            <source>%1, plugged in</source>
+            <extracomment>Beside the name of a USB stick. %1 is its size.</extracomment>
+            <translation>%1، موصولة</translation>
+        </message>
+        <message>
+            <source>Save here</source>
+            <translation>الحفظ هنا</translation>
+        </message>
+        <message>
+            <source>No USB stick found</source>
+            <translation>لم يُعثر على ذاكرة USB</translation>
+        </message>
+        <message>
+            <source>Plug one in, other than the one Wild OS is on, then press Look again.</source>
+            <translation>وصّل ذاكرة USB غير التي عليها Wild OS، ثم اضغط على «البحث مرة أخرى».</translation>
+        </message>
+        <message>
+            <source>You wrote down your recovery key.</source>
+            <translation>لقد دوّنت مفتاح الاسترداد.</translation>
+        </message>
+        <message>
+            <source>Your recovery key was saved to the USB stick.</source>
+            <translation>تم حفظ مفتاح الاسترداد على ذاكرة USB.</translation>
+        </message>
+        <message>
+            <source>When the PC starts, a menu lets you choose Wild OS or Windows.</source>
+            <translation>عند بدء تشغيل الكمبيوتر، تتيح لك قائمة اختيار Wild OS أو Windows.</translation>
+        </message>
+        <message>
+            <source>When the PC starts, a menu lets you choose Wild OS or your other system.</source>
+            <translation>عند بدء تشغيل الكمبيوتر، تتيح لك قائمة اختيار Wild OS أو نظامك الآخر.</translation>
+        </message>
+        <message>
+            <source>It stopped while preparing the disk. Nothing was added to the start-up menu.</source>
+            <translation>توقف التثبيت أثناء تجهيز القرص. لم يُضف شيء إلى قائمة بدء التشغيل.</translation>
+        </message>
+        <message>
+            <source>It stopped while locking the disk with your password. Nothing was added to the start-up menu.</source>
+            <translation>توقف التثبيت أثناء قفل القرص بكلمة مرورك. لم يُضف شيء إلى قائمة بدء التشغيل.</translation>
+        </message>
+        <message>
+            <source>It stopped while copying system files. Nothing was added to the start-up menu.</source>
+            <translation>توقف التثبيت أثناء نسخ ملفات النظام. لم يُضف شيء إلى قائمة بدء التشغيل.</translation>
+        </message>
+        <message>
+            <source>It stopped while applying your choices. Nothing was added to the start-up menu.</source>
+            <translation>توقف التثبيت أثناء تطبيق اختياراتك. لم يُضف شيء إلى قائمة بدء التشغيل.</translation>
+        </message>
+        <message>
+            <source>It stopped while setting up the start-up menu.</source>
+            <translation>توقف التثبيت أثناء إعداد قائمة بدء التشغيل.</translation>
+        </message>
+        <message>
+            <source>What went wrong</source>
+            <translation>ما الخطأ الذي حدث</translation>
+        </message>
+        <message>
+            <source>What to try</source>
+            <translation>ما يمكنك تجربته</translation>
+        </message>
+        <message>
+            <source>Use a different USB port, or make the stick again on another computer, then start over.</source>
+            <translation>استخدم منفذ USB آخر، أو أنشئ ذاكرة USB من جديد على كمبيوتر آخر، ثم ابدأ من البداية.</translation>
+        </message>
+        <message>
+            <source>Start over. If it stops in the same place, ask for help at wildos.io and send the log.</source>
+            <translation>ابدأ من البداية. إذا توقف في الموضع نفسه، فاطلب المساعدة على wildos.io وأرسل السجل.</translation>
+        </message>
+        <message>
+            <source>Full details</source>
+            <translation>التفاصيل الكاملة</translation>
+        </message>
+        <message>
+            <source>Saved as installation.log in the Home folder of this session.</source>
+            <translation>محفوظ باسم installation.log في المجلد الشخصي لهذه الجلسة.</translation>
+        </message>
+        <message>
+            <source>The log says what the installer did, step by step.</source>
+            <translation>يوضح السجل ما فعله برنامج التثبيت، خطوة بخطوة.</translation>
+        </message>
+        <message>
+            <source>Open the log</source>
+            <translation>فتح السجل</translation>
         </message>
     </context>
     <context>
@@ -1553,41 +1579,49 @@ There was no output from the command.</source>
     <context>
         <name>keyboardq</name>
         <message>
-            <source>Choose your keyboard</source>
-            <translation>اختر لوحة المفاتيح</translation>
-        </message>
-        <message>
-            <source>We picked this from your language. Try typing below to check it matches the keys on your keyboard.</source>
-            <translation>اخترنا هذا بناءً على لغتك. جرّب الكتابة أدناه للتأكد من مطابقته للمفاتيح على لوحة المفاتيح لديك.</translation>
-        </message>
-        <message>
-            <source>Detected from your language</source>
-            <translation>تم اكتشافه من لغتك</translation>
-        </message>
-        <message>
-            <source>For Apple keyboards</source>
-            <translation>للوحات مفاتيح Apple</translation>
-        </message>
-        <message>
             <source>Search layouts</source>
             <translation>البحث في التخطيطات</translation>
-        </message>
-        <message>
-            <source>Search keyboard layouts</source>
-            <translation>البحث في تخطيطات لوحة المفاتيح</translation>
         </message>
         <message>
             <source>No layout matches "%1"</source>
             <translation>لا يوجد تخطيط يطابق «%1»</translation>
         </message>
         <message>
-            <source>Try it</source>
-            <translation>جرّبه</translation>
+            <source>Choose your language and keyboard</source>
+            <translation>اختر لغتك ولوحة مفاتيحك</translation>
         </message>
         <message>
-            <source>Type here, for example %1</source>
+            <source>Wild OS uses these from now on, and after it is installed.</source>
+            <translation>يستخدمهما Wild OS من الآن فصاعدًا، وبعد تثبيته أيضًا.</translation>
+        </message>
+        <message>
+            <source>Language</source>
+            <translation>اللغة</translation>
+        </message>
+        <message>
+            <source>Search languages</source>
+            <translation>البحث في اللغات</translation>
+        </message>
+        <message>
+            <source>No language matches "%1"</source>
+            <translation>لا توجد لغة تطابق «%1»</translation>
+        </message>
+        <message>
+            <source>Keyboard</source>
+            <translation>لوحة المفاتيح</translation>
+        </message>
+        <message>
+            <source>Try your keys</source>
+            <translation>جرّب مفاتيحك</translation>
+        </message>
+        <message>
+            <source>Type a few letters and symbols, for example %1</source>
             <extracomment>%1 is a few characters whose keys differ between layouts.</extracomment>
-            <translation>اكتب هنا، على سبيل المثال %1</translation>
+            <translation>اكتب بضعة أحرف ورموز، مثل %1</translation>
+        </message>
+        <message>
+            <source>Your disk password is typed with this keyboard, so check the symbols you use in it.</source>
+            <translation>تُكتب كلمة مرور القرص بلوحة المفاتيح هذه، لذا تحقق من الرموز التي تستخدمها فيها.</translation>
         </message>
     </context>
     <context>
@@ -1597,21 +1631,8 @@ There was no output from the command.</source>
             <translation>برنامج حر، بلا ضمان</translation>
         </message>
         <message>
-            <source>Wild OS is free and open source. Please read what that means before you install it.</source>
-            <translation>‏Wild OS حر ومفتوح المصدر. يُرجى قراءة ما يعنيه ذلك قبل تثبيته.</translation>
-        </message>
-        <message>
-            <source>Language, %1</source>
-            <extracomment>Read out by a screen reader for the button that changes the language; %1 is the one in use.</extracomment>
-            <translation>اللغة، %1</translation>
-        </message>
-        <message>
             <source>Yours to use, copy, change and share</source>
             <translation>لك أن تستخدمه وتنسخه وتغيّره وتشاركه</translation>
-        </message>
-        <message>
-            <source>Wild OS is released under the GNU General Public License, version 3 or later. There is no fee and no account.</source>
-            <translation>يصدر Wild OS بموجب رخصة جنو العمومية العامة، الإصدار 3 أو أحدث. لا توجد رسوم ولا حساب.</translation>
         </message>
         <message>
             <source>It comes as it is, with no warranty</source>
@@ -1626,10 +1647,6 @@ There was no output from the command.</source>
             <translation>من يصنعونه غير مسؤولين قانونيًا</translation>
         </message>
         <message>
-            <source>If something goes wrong, including lost files, lost work or a PC that will not start, the Wild OS project and its contributors are not responsible, as far as the law allows.</source>
-            <translation>إذا حدث خطأ ما، بما في ذلك فقدان ملفات أو ضياع عمل أو كمبيوتر لا يبدأ تشغيله، فإن مشروع Wild OS والمساهمين فيه غير مسؤولين، بقدر ما يسمح به القانون.</translation>
-        </message>
-        <message>
             <source>Back up before you carry on</source>
             <translation>أنشئ نسخة احتياطية قبل المتابعة</translation>
         </message>
@@ -1642,12 +1659,24 @@ There was no output from the command.</source>
             <translation>قراءة الترخيص الكامل</translation>
         </message>
         <message>
-            <source>Other software keeps its own terms: Brave, hardware drivers and anything you add from the Store. Windows mode needs your own Windows licence and Microsoft's terms.</source>
-            <translation>تحتفظ البرامج الأخرى بشروطها الخاصة: Brave وبرامج تشغيل الأجهزة وأي شيء تضيفه من Store. يتطلب وضع Windows ترخيص Windows خاصًا بك وشروط Microsoft.</translation>
+            <source>Wild OS is free and open source. Here is what that means before you install it.</source>
+            <translation>Wild OS مجاني ومفتوح المصدر. إليك ما يعنيه ذلك قبل أن تثبّته.</translation>
         </message>
         <message>
-            <source>I have read this. I accept that Wild OS comes with no warranty and that I install it at my own risk.</source>
-            <translation>لقد قرأت هذا. أقبل أن Wild OS يأتي بلا ضمان وأنني أثبّته على مسؤوليتي الخاصة.</translation>
+            <source>Released under the GNU General Public License, version 3 or later. No fee and no account.</source>
+            <translation>يصدر بموجب GNU General Public License، الإصدار 3 أو أحدث. بلا رسوم وبلا حساب.</translation>
+        </message>
+        <message>
+            <source>If files or work are lost or a PC will not start, the project and its contributors are not responsible, as far as the law allows.</source>
+            <translation>إذا فُقدت ملفات أو أعمال أو تعذّر بدء تشغيل كمبيوتر، فلا يتحمل المشروع والمساهمون فيه المسؤولية، بالقدر الذي يسمح به القانون.</translation>
+        </message>
+        <message>
+            <source>I accept that Wild OS comes with no warranty and that I install it at my own risk.</source>
+            <translation>أقبل أن Wild OS يأتي بلا ضمان وأنني أثبّته على مسؤوليتي الخاصة.</translation>
+        </message>
+        <message>
+            <source>Other software keeps its own terms: Brave, hardware drivers and anything you add from the Store. Windows programs need your own Windows licence and Microsoft's terms.</source>
+            <translation>تحتفظ البرامج الأخرى بشروطها الخاصة: Brave وبرامج تشغيل الأجهزة وأي شيء تضيفه من Store. تحتاج برامج Windows إلى ترخيص Windows خاص بك وإلى شروط Microsoft.</translation>
         </message>
     </context>
     <context>
@@ -1689,10 +1718,6 @@ There was no output from the command.</source>
             <translation>التطبيقات</translation>
         </message>
         <message>
-            <source>A few questions. Any answer can be changed later in Settings.</source>
-            <translation>بضعة أسئلة. يمكن تغيير أي إجابة لاحقًا من الإعدادات.</translation>
-        </message>
-        <message>
             <source>A real copy of Windows runs out of sight. Its programs appear in Start like any other app.</source>
             <translation>تعمل نسخة حقيقية من Windows بعيدًا عن الأنظار. وتظهر برامجها في قائمة ابدأ مثل أي تطبيق آخر.</translation>
         </message>
@@ -1701,24 +1726,12 @@ There was no output from the command.</source>
             <translation>اختر مصدر ألعابك. يثبّت Wild OS ما تختاره ويشغّل ما يحتاج إليه.</translation>
         </message>
         <message>
-            <source>Untick anything you don't want. It all stays in the Store.</source>
-            <translation>ألغِ تحديد ما لا تريده. يبقى كل شيء متاحًا في Store.</translation>
-        </message>
-        <message>
             <source>Do you want to run Windows programs?</source>
             <translation>هل تريد تشغيل برامج Windows؟</translation>
         </message>
         <message>
-            <source>Microsoft Office and other Windows programs open beside your other apps, using a real copy of Windows kept in the background.</source>
-            <translation>يُفتح Microsoft Office وبرامج Windows الأخرى بجانب تطبيقاتك الأخرى، باستخدام نسخة حقيقية من Windows تبقى في الخلفية.</translation>
-        </message>
-        <message>
             <source>This PC has %1 GB of memory and this needs 8 GB, so it can't be turned on here.</source>
             <translation>في هذا الكمبيوتر ذاكرة سعتها %1 GB وهذا يحتاج إلى 8 GB، لذا لا يمكن تشغيله هنا.</translation>
-        </message>
-        <message>
-            <source>Takes about 45 GB of disk, 8 GB of memory and a Windows 11 Pro licence.</source>
-            <translation>يحتاج إلى نحو 45 GB من القرص و8 GB من الذاكرة وترخيص Windows 11 Pro.</translation>
         </message>
         <message>
             <source>Do you want to play games?</source>
@@ -1729,36 +1742,12 @@ There was no output from the command.</source>
             <translation>يجهّز هذا الكمبيوتر لمنصة Steam. تعمل معظم ألعاب Windows هنا دون Windows.</translation>
         </message>
         <message>
-            <source>Takes a few minutes after install, plus disk space for the games.</source>
-            <translation>يستغرق بضع دقائق بعد التثبيت، إضافةً إلى مساحة على القرص للألعاب.</translation>
-        </message>
-        <message>
-            <source>Do you want the Wild OS apps?</source>
-            <translation>هل تريد تطبيقات Wild OS؟</translation>
-        </message>
-        <message>
-            <source>Wild OS comes with its own office apps: Write for documents, Tables for spreadsheets and Slides for presentations, plus Mail, Calendar and Notes. Music, Videos, PDF and Capture come either way.</source>
-            <translation>يأتي Wild OS مع تطبيقاته المكتبية: Write للمستندات وTables لجداول البيانات وSlides للعروض التقديمية، إضافةً إلى البريد والتقويم والملاحظات. أما الموسيقى ومقاطع الفيديو وPDF والتقاط فتأتي في كل الأحوال.</translation>
-        </message>
-        <message>
-            <source>Yes, all of them</source>
-            <translation>نعم، كلها</translation>
-        </message>
-        <message>
             <source>Let me choose</source>
             <translation>أريد أن أختار</translation>
         </message>
         <message>
-            <source>No, keep it bare</source>
-            <translation>لا، الأساسيات فقط</translation>
-        </message>
-        <message>
             <source>Which browser do you want?</source>
             <translation>أي متصفح تريد؟</translation>
-        </message>
-        <message>
-            <source>Brave is built in and blocks adverts and trackers. Any other is installed when you first sign in and becomes your default.</source>
-            <translation>Brave مضمّن ويحظر الإعلانات وأدوات التتبع. أي متصفح آخر يُثبَّت عند تسجيل دخولك لأول مرة ويصبح المتصفح الافتراضي.</translation>
         </message>
         <message>
             <source>How should Wild OS run?</source>
@@ -1805,10 +1794,6 @@ There was no output from the command.</source>
             <translation>متوقفة في البرامج الثابتة لهذا الكمبيوتر. يجب تشغيلها أولًا، ويستغرق ذلك دقيقة.</translation>
         </message>
         <message>
-            <source>Show me how</source>
-            <translation>أرني كيف</translation>
-        </message>
-        <message>
             <source>Windows licence</source>
             <translation>ترخيص Windows</translation>
         </message>
@@ -1823,18 +1808,6 @@ There was no output from the command.</source>
         <message>
             <source>This PC came with a Windows licence, so it is used. If it is for Windows Home, you will be asked for a Windows 11 Pro key during setup.</source>
             <translation>جاء هذا الكمبيوتر مع ترخيص Windows، لذا سيُستخدم. إذا كان الترخيص لإصدار Windows Home، فسيُطلب منك مفتاح Windows 11 Pro أثناء الإعداد.</translation>
-        </message>
-        <message>
-            <source>No Windows licence was found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
-            <translation>لم يُعثر على ترخيص Windows على هذا الكمبيوتر. سيُطلب منك مفتاح Windows 11 Pro أثناء الإعداد.</translation>
-        </message>
-        <message>
-            <source>Disk space</source>
-            <translation>مساحة القرص</translation>
-        </message>
-        <message>
-            <source>About 45 GB, so give Wild OS at least 85 GB when you choose where to install.</source>
-            <translation>نحو 45 GB، لذا امنح Wild OS ما لا يقل عن 85 GB عند اختيار مكان التثبيت.</translation>
         </message>
         <message>
             <source>Your choices</source>
@@ -1869,20 +1842,8 @@ There was no output from the command.</source>
             <translation>سأبدأ ذلك لاحقًا</translation>
         </message>
         <message>
-            <source>I accept Microsoft's licence terms for Windows 11</source>
-            <translation>أوافق على شروط ترخيص Microsoft لنظام Windows 11</translation>
-        </message>
-        <message>
             <source>I accept Microsoft's licence terms for %1</source>
             <translation>أوافق على شروط ترخيص Microsoft لـ %1</translation>
-        </message>
-        <message>
-            <source>Where do you get your games?</source>
-            <translation>من أين تحصل على ألعابك؟</translation>
-        </message>
-        <message>
-            <source>Steam</source>
-            <translation>Steam</translation>
         </message>
         <message>
             <source>The biggest store. Most Windows games on it run here as they are.</source>
@@ -1897,14 +1858,6 @@ There was no output from the command.</source>
             <translation>كلاهما في مكان واحد، عبر تطبيق Heroic.</translation>
         </message>
         <message>
-            <source>Do you play online games with anti-cheat?</source>
-            <translation>هل تلعب ألعابًا عبر الإنترنت تستخدم مكافحة الغش؟</translation>
-        </message>
-        <message>
-            <source>Some multiplayer games only start on a PC that can prove it hasn't been tampered with. Saying yes gets this PC ready for them.</source>
-            <translation>بعض الألعاب الجماعية لا تبدأ إلا على كمبيوتر يستطيع إثبات أنه لم يتعرض للعبث. اختيار نعم يجهّز هذا الكمبيوتر لها.</translation>
-        </message>
-        <message>
             <source>Started the modern way</source>
             <translation>بدأ بالطريقة الحديثة</translation>
         </message>
@@ -1915,10 +1868,6 @@ There was no output from the command.</source>
         <message>
             <source>This installer was started in UEFI mode.</source>
             <translation>بدأ برنامج التثبيت هذا في وضع UEFI.</translation>
-        </message>
-        <message>
-            <source>This installer was started in legacy mode, where anti-cheat can never work. Restart it in UEFI mode first.</source>
-            <translation>بدأ برنامج التثبيت هذا في وضع legacy، ولا يمكن أن تعمل مكافحة الغش فيه أبدًا. أعد تشغيله في وضع UEFI أولًا.</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -1941,16 +1890,98 @@ There was no output from the command.</source>
             <translation>تحتاج هذه الألعاب إلى شريحة TPM 2.0، وهي غير موجودة في هذا الكمبيوتر.</translation>
         </message>
         <message>
-            <source>Turned on for you: 32-bit support, which Steam and many games need.</source>
-            <translation>شغّلنا لك دعم 32 بت، الذي يحتاج إليه Steam وكثير من الألعاب.</translation>
-        </message>
-        <message>
             <source>No</source>
             <translation>لا</translation>
         </message>
         <message>
             <source>Yes</source>
             <translation>نعم</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>المستندات</translation>
+        </message>
+        <message>
+            <source>Spreadsheets</source>
+            <translation>جداول البيانات</translation>
+        </message>
+        <message>
+            <source>Presentations</source>
+            <translation>العروض التقديمية</translation>
+        </message>
+        <message>
+            <source>Email, events, people and tasks</source>
+            <translation>البريد الإلكتروني والأحداث والأشخاص والمهام</translation>
+        </message>
+        <message>
+            <source>Quick notes and lists</source>
+            <translation>ملاحظات وقوائم سريعة</translation>
+        </message>
+        <message>
+            <source>Five questions. Any answer can be changed later in Settings.</source>
+            <translation>خمسة أسئلة. يمكنك تغيير أي إجابة لاحقًا في الإعدادات.</translation>
+        </message>
+        <message>
+            <source>Turn off anything you don't want. It all stays in the Store.</source>
+            <translation>أوقف تشغيل ما لا تريده. يبقى كل شيء متاحًا في Store.</translation>
+        </message>
+        <message>
+            <source>Such as Microsoft Office, using a real copy of Windows in the background. Takes 45 GB of disk and a Windows 11 Pro licence.</source>
+            <translation>مثل Microsoft Office، باستخدام نسخة حقيقية من Windows في الخلفية. يحتاج إلى 45 GB من القرص وترخيص Windows 11 Pro.</translation>
+        </message>
+        <message>
+            <source>Do you want the Wild OS office apps?</source>
+            <translation>هل تريد تطبيقات Wild OS المكتبية؟</translation>
+        </message>
+        <message>
+            <source>Write, Tables, Slides, Mail and Calendar, and Notes. Music, Videos, PDF and Capture come either way.</source>
+            <translation>Write وTables وSlides والبريد والتقويم والملاحظات. تُثبَّت الموسيقى والفيديو وPDF والتقاط في الحالتين.</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <extracomment>The choices beside "Do you want the Wild OS office apps?"</extracomment>
+            <translation>الكل</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <extracomment>One of the choices beside "Do you want the Wild OS office apps?"</extracomment>
+            <translation>لا شيء</translation>
+        </message>
+        <message>
+            <source>Brave is built in and blocks adverts and trackers.</source>
+            <translation>Brave مضمّن ويحظر الإعلانات وأدوات التتبع.</translation>
+        </message>
+        <message>
+            <source>%1 is installed when you first sign in and becomes your default.</source>
+            <translation>يُثبَّت %1 عند تسجيل دخولك لأول مرة ويصبح المتصفح الافتراضي.</translation>
+        </message>
+        <message>
+            <source>None found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>لم يُعثر على ترخيص على هذا الكمبيوتر. سيُطلب منك مفتاح Windows 11 Pro أثناء الإعداد.</translation>
+        </message>
+        <message>
+            <source>Read Microsoft's terms</source>
+            <translation>قراءة شروط Microsoft</translation>
+        </message>
+        <message>
+            <source>Online games with anti-cheat</source>
+            <translation>ألعاب عبر الإنترنت تستخدم مكافحة الغش</translation>
+        </message>
+        <message>
+            <source>Some only start on a PC that can prove it hasn't been tampered with. This gets it ready for them.</source>
+            <translation>بعضها لا يبدأ إلا على كمبيوتر يستطيع إثبات أنه لم يتعرض للعبث. هذا يجهّز الكمبيوتر لها.</translation>
+        </message>
+        <message>
+            <source>Can this PC do anti-cheat?</source>
+            <translation>هل يدعم هذا الكمبيوتر مكافحة الغش؟</translation>
+        </message>
+        <message>
+            <source>Anti-cheat can never work in legacy mode. Restart the installer in UEFI mode first.</source>
+            <translation>لا يمكن أن تعمل مكافحة الغش أبدًا في الوضع القديم. أعد تشغيل برنامج التثبيت في وضع UEFI أولًا.</translation>
+        </message>
+        <message>
+            <source>32-bit support, which Steam and many games need, is turned on for you.</source>
+            <translation>شغّلنا لك دعم 32 بت، الذي يحتاج إليه Steam وكثير من الألعاب.</translation>
         </message>
     </context>
     <context>
@@ -1981,12 +2012,8 @@ There was no output from the command.</source>
         </message>
         <message>
             <source>Settings</source>
-            <extracomment>A step of the install, not the Settings app: the keyboard, language and time zone.</extracomment>
+            <extracomment>A step of the install, not the Settings app: the language, keyboard and the answers given.</extracomment>
             <translation>الإعدادات</translation>
-        </message>
-        <message>
-            <source>Applying your keyboard, language and time zone</source>
-            <translation>جارٍ تطبيق لوحة المفاتيح واللغة والمنطقة الزمنية</translation>
         </message>
         <message>
             <source>Start-up menu</source>
@@ -2047,46 +2074,6 @@ There was no output from the command.</source>
             <translation>تقدم التثبيت</translation>
         </message>
         <message>
-            <source>While you wait</source>
-            <translation>أثناء الانتظار</translation>
-        </message>
-        <message>
-            <source>Secure by default</source>
-            <translation>آمن افتراضيًا</translation>
-        </message>
-        <message>
-            <source>Your disk is encrypted, and app confinement and kernel hardening are on before you ever sign in.</source>
-            <translation>قرصك مشفّر، وعزل التطبيقات وتقوية النواة قيد التشغيل حتى قبل أن تسجّل الدخول.</translation>
-        </message>
-        <message>
-            <source>App confinement and kernel hardening are on before you ever sign in. There is nothing to set up.</source>
-            <translation>عزل التطبيقات وتقوية النواة قيد التشغيل حتى قبل أن تسجّل الدخول. لا يوجد ما يجب إعداده.</translation>
-        </message>
-        <message>
-            <source>Runs Windows apps</source>
-            <translation>يشغّل تطبيقات Windows</translation>
-        </message>
-        <message>
-            <source>Double-click a Windows installer and Wild OS builds a sandbox for it.</source>
-            <translation>انقر نقرًا مزدوجًا فوق مثبّت Windows وسينشئ Wild OS صندوق حماية له.</translation>
-        </message>
-        <message>
-            <source>Your files come too</source>
-            <translation>ملفاتك تأتي أيضًا</translation>
-        </message>
-        <message>
-            <source>After the restart you can copy documents, photos and bookmarks across from Windows.</source>
-            <translation>بعد إعادة التشغيل يمكنك نسخ المستندات والصور والإشارات المرجعية من Windows.</translation>
-        </message>
-        <message>
-            <source>After the restart you can bring documents, photos and bookmarks across from a USB drive or your old computer.</source>
-            <translation>بعد إعادة التشغيل يمكنك نقل المستندات والصور والإشارات المرجعية من محرك USB أو من الكمبيوتر القديم.</translation>
-        </message>
-        <message>
-            <source>What's happening</source>
-            <translation>ما الذي يحدث</translation>
-        </message>
-        <message>
             <source>Off</source>
             <extracomment>Under the "Encryption" step of the install: it was skipped.</extracomment>
             <translation>إيقاف</translation>
@@ -2111,17 +2098,40 @@ There was no output from the command.</source>
             <extracomment>Under the step that comes after the one the install is at.</extracomment>
             <translation>التالية</translation>
         </message>
+        <message>
+            <source>Applying your language, keyboard and choices</source>
+            <translation>جارٍ تطبيق اللغة ولوحة المفاتيح واختياراتك</translation>
+        </message>
+        <message>
+            <source>Everything starts here</source>
+            <translation>كل شيء يبدأ من هنا</translation>
+        </message>
+        <message>
+            <source>Press the Windows key and type. Start finds apps, files and settings on this PC, and nothing you type leaves it.</source>
+            <translation>اضغط على مفتاح Windows واكتب. تعثر قائمة ابدأ على التطبيقات والملفات والإعدادات على هذا الكمبيوتر، ولا يغادره أي شيء تكتبه.</translation>
+        </message>
+        <message>
+            <source>Mail and calendar, built in</source>
+            <translation>البريد والتقويم، مضمّنان</translation>
+        </message>
+        <message>
+            <source>Add your email accounts once and your messages, events and people are together.</source>
+            <translation>أضف حسابات بريدك الإلكتروني مرة واحدة لتجد رسائلك وأحداثك وجهات اتصالك معًا.</translation>
+        </message>
+        <message>
+            <source>Open the files you have</source>
+            <translation>افتح الملفات التي لديك</translation>
+        </message>
+        <message>
+            <source>Tables, Write and Slides open and save Excel, Word and PowerPoint files.</source>
+            <translation>تفتح تطبيقات Tables وWrite وSlides ملفات Excel وWord وPowerPoint وتحفظها.</translation>
+        </message>
     </context>
     <context>
         <name>summaryq</name>
         <message>
-            <source>this disk, %1</source>
-            <extracomment>Takes the place of %1 in "Alongside Windows on %1", "In place of Windows on %1", "The whole of %1" and "Partitions you set up on %1". Its own %1 is a size such as 500 GB.</extracomment>
-            <translation>هذا القرص، %1</translation>
-        </message>
-        <message>
             <source>%1, %2</source>
-            <extracomment>The name of a disk and its size. It takes the place of %1 in "Alongside Windows on %1" and the like.</extracomment>
+            <extracomment>The name of a disk and its size.</extracomment>
             <translation>%1، %2</translation>
         </message>
         <message>
@@ -2129,17 +2139,9 @@ There was no output from the command.</source>
             <translation>جاهز للتثبيت</translation>
         </message>
         <message>
-            <source>Check everything below. This is the last step before anything on your disk changes.</source>
-            <translation>راجع كل ما يلي. هذه هي الخطوة الأخيرة قبل أن يتغير أي شيء على قرصك.</translation>
-        </message>
-        <message>
             <source>%1 GB</source>
             <extracomment>A size. GB as people write it: Go in French, for instance.</extracomment>
             <translation>%1 GB</translation>
-        </message>
-        <message>
-            <source>%1, encrypted with your disk password</source>
-            <translation>‏%1، مشفّر بكلمة مرور القرص</translation>
         </message>
         <message>
             <source>%1, not encrypted</source>
@@ -2151,28 +2153,8 @@ There was no output from the command.</source>
             <translation>المكان</translation>
         </message>
         <message>
-            <source>Alongside Windows on %1</source>
-            <translation>إلى جانب Windows على %1</translation>
-        </message>
-        <message>
-            <source>Alongside the other system on %1</source>
-            <translation>إلى جانب النظام الآخر على %1</translation>
-        </message>
-        <message>
-            <source>Windows</source>
-            <translation>Windows</translation>
-        </message>
-        <message>
             <source>Other system</source>
             <translation>النظام الآخر</translation>
-        </message>
-        <message>
-            <source>Shrinks to %1. Its files and programs stay exactly as they are.</source>
-            <translation>يتقلص إلى %1. تبقى ملفاته وبرامجه كما هي تمامًا.</translation>
-        </message>
-        <message>
-            <source>Wild OS</source>
-            <translation>Wild OS</translation>
         </message>
         <message>
             <source>Will erase</source>
@@ -2184,66 +2166,13 @@ There was no output from the command.</source>
             <translation>لا شيء</translation>
         </message>
         <message>
-            <source>In place of Windows on %1</source>
-            <translation>بدلًا من Windows على %1</translation>
-        </message>
-        <message>
-            <source>The whole of %1</source>
-            <translation>كامل المساحة على %1</translation>
-        </message>
-        <message>
-            <source>Erased, with all its files and programs.</source>
-            <translation>يُمحى مع جميع ملفاته وبرامجه.</translation>
-        </message>
-        <message>
             <source>Everything on this disk</source>
             <translation>كل شيء على هذا القرص</translation>
-        </message>
-        <message>
-            <source>Partitions you set up on %1</source>
-            <translation>الأقسام التي أعددتها على %1</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>لوحة المفاتيح</translation>
-        </message>
-        <message>
-            <source>Windows %1</source>
-            <extracomment>%1 is a size. Shown in a bar that draws how the disk is shared.</extracomment>
-            <translation>Windows %1</translation>
-        </message>
-        <message>
-            <source>Other system %1</source>
-            <translation>النظام الآخر %1</translation>
-        </message>
-        <message>
-            <source>Wild OS %1, encrypted</source>
-            <translation>‏Wild OS %1، مشفّر</translation>
-        </message>
-        <message>
-            <source>Wild OS %1</source>
-            <translation>Wild OS %1</translation>
         </message>
         <message>
             <source>Change</source>
             <extracomment>A link beside a row of the summary, back to where it was chosen.</extracomment>
             <translation>تغيير</translation>
-        </message>
-        <message>
-            <source>Takes about 10 minutes. Keep the computer plugged in.</source>
-            <translation>يستغرق حوالي 10 دقائق. أبقِ الكمبيوتر موصولًا بالكهرباء.</translation>
-        </message>
-        <message>
-            <source>Takes about 10 minutes. Keep the computer plugged in; you can keep using this trial while it installs.</source>
-            <translation>يستغرق حوالي 10 دقائق. أبقِ الكمبيوتر موصولًا بالكهرباء؛ يمكنك الاستمرار في استخدام هذه النسخة التجريبية أثناء التثبيت.</translation>
-        </message>
-        <message>
-            <source>Steam</source>
-            <translation>Steam</translation>
-        </message>
-        <message>
-            <source>Heroic</source>
-            <translation>Heroic</translation>
         </message>
         <message>
             <source>Anti-cheat</source>
@@ -2254,32 +2183,12 @@ There was no output from the command.</source>
             <translation>برامج Windows</translation>
         </message>
         <message>
-            <source>%1 and Music, Videos, PDF and Capture, without the office apps</source>
-            <translation>%1 والموسيقى ومقاطع الفيديو وPDF والتقاط، دون التطبيقات المكتبية</translation>
-        </message>
-        <message>
             <source>%1 and %2 of the 5 office apps</source>
             <translation>%1 و%2 من التطبيقات المكتبية الخمسة</translation>
         </message>
         <message>
-            <source>%1 and all the Wild OS apps</source>
-            <translation>%1 وجميع تطبيقات Wild OS</translation>
-        </message>
-        <message>
             <source>Comes with</source>
             <translation>يتضمن</translation>
-        </message>
-        <message>
-            <source>Runs</source>
-            <translation>طريقة العمل</translation>
-        </message>
-        <message>
-            <source>Light on memory</source>
-            <translation>استهلاك أقل للذاكرة</translation>
-        </message>
-        <message>
-            <source>Full experience</source>
-            <translation>التجربة الكاملة</translation>
         </message>
         <message>
             <source>After you sign in</source>
@@ -2293,44 +2202,107 @@ There was no output from the command.</source>
             <source>Nothing more to set up</source>
             <translation>لا شيء آخر لإعداده</translation>
         </message>
+        <message>
+            <source>This is the last step before anything on your disk changes.</source>
+            <translation>هذه هي الخطوة الأخيرة قبل أن يتغير أي شيء على قرصك.</translation>
+        </message>
+        <message>
+            <source>%1, without the office apps</source>
+            <translation>%1، دون التطبيقات المكتبية</translation>
+        </message>
+        <message>
+            <source>%1 and all the office apps</source>
+            <translation>%1 وجميع التطبيقات المكتبية</translation>
+        </message>
+        <message>
+            <source>%1, light on memory</source>
+            <extracomment>%1 is what is installed, such as "Brave and all the office apps". "full experience" is how Wild OS runs.</extracomment>
+            <translation>%1، استهلاك أقل للذاكرة</translation>
+        </message>
+        <message>
+            <source>%1, full experience</source>
+            <translation>%1، التجربة الكاملة</translation>
+        </message>
+        <message>
+            <source>Beside Windows, which shrinks to %1</source>
+            <translation>بجانب Windows، الذي يتقلص إلى %1</translation>
+        </message>
+        <message>
+            <source>Beside the other system, which shrinks to %1</source>
+            <translation>بجانب النظام الآخر، الذي يتقلص إلى %1</translation>
+        </message>
+        <message>
+            <source>In place of Windows</source>
+            <translation>بدلًا من Windows</translation>
+        </message>
+        <message>
+            <source>The whole disk</source>
+            <translation>القرص بأكمله</translation>
+        </message>
+        <message>
+            <source>The partitions you set up</source>
+            <translation>الأقسام التي أعددتها</translation>
+        </message>
+        <message>
+            <source>%1, encrypted</source>
+            <extracomment>%1 is where Wild OS goes, such as "In place of Windows".</extracomment>
+            <translation>‏%1، مشفّر</translation>
+        </message>
+        <message>
+            <source>Including Windows and all its files and programs.</source>
+            <translation>بما في ذلك Windows وجميع ملفاته وبرامجه.</translation>
+        </message>
+        <message>
+            <source>Including the other system and all its files.</source>
+            <translation>بما في ذلك النظام الآخر وجميع ملفاته.</translation>
+        </message>
+        <message>
+            <source>Language</source>
+            <translation>اللغة</translation>
+        </message>
+        <message>
+            <source>%1, %2 keyboard</source>
+            <extracomment>The language, then the name of a keyboard layout.</extracomment>
+            <translation>%1، لوحة مفاتيح %2</translation>
+        </message>
+        <message>
+            <source>Takes about 10 minutes. Keep the PC plugged in.</source>
+            <translation>يستغرق حوالي 10 دقائق. أبقِ الكمبيوتر موصولًا بالكهرباء.</translation>
+        </message>
     </context>
     <context>
         <name>welcomeq</name>
         <message>
-            <source>Before we start</source>
-            <translation>قبل أن نبدأ</translation>
-        </message>
-        <message>
             <source>Checking this computer.</source>
             <translation>جارٍ فحص هذا الكمبيوتر.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. One thing in Windows needs changing before Wild OS can safely sit alongside it.</source>
-            <translation>فحصنا هذا الكمبيوتر. يجب تغيير شيء واحد في Windows قبل أن يتمكن Wild OS من العمل إلى جانبه بأمان.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Two things in Windows need changing before Wild OS can safely sit alongside it.</source>
-            <translation>فحصنا هذا الكمبيوتر. يجب تغيير شيئين في Windows قبل أن يتمكن Wild OS من العمل إلى جانبه بأمان.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Three things in Windows need changing before Wild OS can safely sit alongside it.</source>
-            <translation>فحصنا هذا الكمبيوتر. يجب تغيير ثلاثة أشياء في Windows قبل أن يتمكن Wild OS من العمل إلى جانبه بأمان.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. One thing needs your attention.</source>
-            <translation>فحصنا هذا الكمبيوتر. هناك أمر واحد يحتاج إلى انتباهك.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Everything is ready for Wild OS.</source>
-            <translation>فحصنا هذا الكمبيوتر. كل شيء جاهز لنظام Wild OS.</translation>
         </message>
         <message>
             <source>Wild OS cannot be installed on this computer</source>
             <translation>لا يمكن تثبيت Wild OS على هذا الكمبيوتر</translation>
         </message>
         <message>
-            <source>Show me how</source>
-            <translation>أرني كيف</translation>
+            <source>This PC</source>
+            <translation>هذا الكمبيوتر</translation>
+        </message>
+        <message>
+            <source>One thing in Windows needs changing before Wild OS can sit beside it. Replacing Windows needs no change.</source>
+            <translation>يجب تغيير أمر واحد في Windows قبل أن يعمل Wild OS بجانبه. استبدال Windows لا يحتاج إلى أي تغيير.</translation>
+        </message>
+        <message>
+            <source>Two things in Windows need changing before Wild OS can sit beside it. Replacing Windows needs neither.</source>
+            <translation>يجب تغيير أمرين في Windows قبل أن يعمل Wild OS بجانبه. استبدال Windows لا يحتاج إلى أي منهما.</translation>
+        </message>
+        <message>
+            <source>Three things in Windows need changing before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
+            <translation>يجب تغيير ثلاثة أمور في Windows قبل أن يعمل Wild OS بجانبه. استبدال Windows لا يحتاج إلى أي منها.</translation>
+        </message>
+        <message>
+            <source>One thing needs your attention.</source>
+            <translation>هناك أمر واحد يحتاج إلى انتباهك.</translation>
+        </message>
+        <message>
+            <source>Everything is ready for Wild OS.</source>
+            <translation>كل شيء جاهز لنظام Wild OS.</translation>
         </message>
     </context>
 </TS>

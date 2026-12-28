@@ -1,5 +1,5 @@
-/* Ready to install (InstallerSummary.dc): the disk as it will be, then what
- * happens to it, each with a way back to the step that decides it. The
+/* Ready to install: the disk as it will be, then what is about to happen in
+ * five rows, each with a way back to the step that decides it. The
  * partition module stores the plan in global storage (wildosPlan, from
  * wildos-disk-page.patch); the encryption page stores wildosEncrypt; Your
  * setup's answers are Installer.setup (setup.qml).
@@ -25,20 +25,17 @@ WPage {
     // The model name; the partition module says "This disk" when the system
     // only knows a device name, in words of its own.
     readonly property bool unnamed: (plan.disk || "") === "" || plan.disk === qsTranslate("QObject", "This disk")
-    readonly property string diskText: unnamed
-        //: Takes the place of %1 in "Alongside Windows on %1", "In place of Windows on %1", "The whole of %1" and "Partitions you set up on %1". Its own %1 is a size such as 500 GB.
-        ? qsTr("this disk, %1").arg(gb(plan.diskSize || 0))
-        //: The name of a disk and its size. It takes the place of %1 in "Alongside Windows on %1" and the like.
+    readonly property string diskText: unnamed ? gb(plan.diskSize || 0)
+        //: The name of a disk and its size.
         : qsTr("%1, %2").arg(plan.disk).arg(gb(plan.diskSize || 0))
 
     // The step indexes in settings.conf, for the Change links.
-    readonly property int keyboardStep: 3
+    readonly property int languageStep: 0
     readonly property int setupStep: 4
     readonly property int diskStep: 5
 
     title: qsTr("Ready to install")
-    subtitle: qsTr("Check everything below. This is the last step before anything on your disk changes.")
-    gap: 18
+    subtitle: qsTr("This is the last step before anything on your disk changes.")
 
     function gb(bytes) {
         //: A size. GB as people write it: Go in French, for instance.
@@ -83,9 +80,9 @@ WPage {
         if (a.br && a.br !== "Brave")
             out.push(a.br);
         if (a.gm && a.steam)
-            out.push(qsTr("Steam"));
+            out.push("Steam");
         if (a.gm && a.heroic)
-            out.push(qsTr("Heroic"));
+            out.push("Heroic");
         if (a.gm && a.ac)
             out.push(qsTr("Anti-cheat"));
         if (windowsWanted && a.wmWhen === "now")
@@ -93,217 +90,101 @@ WPage {
         return out;
     }
     readonly property string comesWith: {
-        var a = answers, br = a.br || "Brave";
-        if (a.apps === "none")
-            return qsTr("%1 and Music, Videos, PDF and Capture, without the office apps").arg(br);
-        if (a.apps === "pick") {
-            var pick = a.pick || {}, n = 0;
-            for (var k in pick)
-                if (pick[k])
-                    ++n;
-            return qsTr("%1 and %2 of the 5 office apps").arg(br).arg(n);
-        }
-        return qsTr("%1 and all the Wild OS apps").arg(br);
+        const a = answers, browser = a.br || "Brave";
+        const kept = Object.values(a.pick || {}).filter(on => on).length;
+        const apps = a.apps === "none" || a.apps === "pick" && kept === 0 ? qsTr("%1, without the office apps").arg(browser)
+            : a.apps === "pick" && kept < 5 ? qsTr("%1 and %2 of the 5 office apps").arg(browser).arg(kept)
+            : qsTr("%1 and all the office apps").arg(browser);
+        //: %1 is what is installed, such as "Brave and all the office apps". "full experience" is how Wild OS runs.
+        return a.feel === "light" ? qsTr("%1, light on memory").arg(apps) : qsTr("%1, full experience").arg(apps);
+    }
+    readonly property string where: {
+        const place = mode === "alongside"
+            ? windows ? qsTr("Beside Windows, which shrinks to %1").arg(gb(plan.otherSize || 0))
+                      : qsTr("Beside the other system, which shrinks to %1").arg(gb(plan.otherSize || 0))
+            : mode === "erase" ? windows ? qsTr("In place of Windows") : qsTr("The whole disk")
+            : qsTr("The partitions you set up");
+        //: %1 is where Wild OS goes, such as "In place of Windows".
+        return encrypted ? qsTr("%1, encrypted").arg(place) : qsTr("%1, not encrypted").arg(place);
+    }
+    readonly property var erased: plan.erase || []
+
+    WDiskBar {
+        visible: page.mode === "alongside" || page.mode === "erase"
+        otherName: page.windows ? "Windows" : qsTr("Other system")
+        otherSize: page.gb(page.plan.otherSize || 0)
+        otherShare: page.mode === "alongside"
+            ? (page.plan.otherSize || 0) / Math.max(1, (page.plan.otherSize || 0) + (page.plan.wildosSize || 0)) : 0
+        wildosSize: page.gb(page.plan.wildosSize || 0)
     }
 
-    readonly property var rows: {
-        var wild = (encrypted ? qsTr("%1, encrypted with your disk password") : qsTr("%1, not encrypted")).arg(gb(plan.wildosSize || 0));
-        var out = [];
-        if (mode === "alongside") {
+    component Line: UI.ListRow {
+        id: line
+        property string label
+        property int step
+
+        wrapTitle: true
+        minHeight: 52
+        // Its words, not its row, take the room a long answer needs.
+        wrapBelow: 0
+        Accessible.name: label + ", " + title
+        leading: UI.Label {
+            width: 140
+            text: line.label
+            color: UI.Style.inkMuted
+            wrapMode: Text.Wrap
+            elide: Text.ElideNone
+        }
+
+        UI.LinkButton {
+            //: A link beside a row of the summary, back to where it was chosen.
+            text: qsTr("Change")
+            size: 14
+            Accessible.description: line.label
+            onClicked: page.goBackTo(line.step)
+        }
+    }
+
+    WCard {
+        Line {
             //: The row that says which disk Wild OS goes on.
-            out.push({ label: qsTr("Where"), value: windows ? qsTr("Alongside Windows on %1").arg(diskText)
-                                                            : qsTr("Alongside the other system on %1").arg(diskText), step: diskStep });
-            out.push({ label: windows ? qsTr("Windows") : qsTr("Other system"),
-                       value: qsTr("Shrinks to %1. Its files and programs stay exactly as they are.").arg(gb(plan.otherSize || 0)), step: diskStep });
-            out.push({ label: qsTr("Wild OS"), value: wild, step: diskStep });
+            label: qsTr("Where")
+            title: page.where
+            // Which disk, for a PC that has more than one.
+            description: page.diskText
+            step: page.diskStep
+        }
+        Line {
             //: A row of the summary. Its answer is "Nothing", or the names of partitions.
-            out.push({ label: qsTr("Will erase"), value: "<b>" + qsTr("Nothing") + "</b>", step: diskStep });
-        } else if (mode === "erase") {
-            out.push({ label: qsTr("Where"), value: windows ? qsTr("In place of Windows on %1").arg(diskText)
-                                                            : qsTr("The whole of %1").arg(diskText), step: diskStep });
-            if (other !== "")
-                out.push({ label: windows ? qsTr("Windows") : qsTr("Other system"),
-                           value: qsTr("Erased, with all its files and programs."), step: diskStep });
-            out.push({ label: qsTr("Wild OS"), value: wild, step: diskStep });
-            out.push({ label: qsTr("Will erase"), value: "<b>" + qsTr("Everything on this disk") + "</b>", step: diskStep });
-        } else {
-            out.push({ label: qsTr("Where"), value: qsTr("Partitions you set up on %1").arg(diskText), step: diskStep });
-            out.push({ label: qsTr("Wild OS"), value: wild, step: diskStep });
-            var erase = plan.erase || [];
-            out.push({ label: qsTr("Will erase"), value: "<b>" + (erase.length ? erase.join(", ") : qsTr("Nothing")) + "</b>", step: diskStep });
+            label: qsTr("Will erase")
+            title: page.mode === "erase" ? qsTr("Everything on this disk")
+                : page.mode !== "alongside" && page.erased.length ? page.erased.join(", ") : qsTr("Nothing")
+            description: page.mode === "erase" && page.other !== ""
+                ? page.windows ? qsTr("Including Windows and all its files and programs.")
+                               : qsTr("Including the other system and all its files.") : ""
+            step: page.diskStep
         }
-        out.push({ label: qsTr("Keyboard"), value: keyboardName, step: keyboardStep });
-        out.push({ label: qsTr("Comes with"), value: comesWith, step: setupStep });
-        out.push({ label: qsTr("Runs"), value: answers.feel === "light" ? qsTr("Light on memory") : qsTr("Full experience"), step: setupStep });
-        out.push({ label: qsTr("After you sign in"),
-                   value: later.length ? qsTr("%1, set up in the background").arg(later.join(", ")) : qsTr("Nothing more to set up"),
-                   step: setupStep });
-        return out;
-    }
-
-    Rectangle {
-        Layout.fillWidth: true
-        Layout.preferredHeight: 34
-        radius: UI.Style.radiusSm
-        color: "transparent"
-        clip: true
-
-        Row {
-            anchors.fill: parent
-            spacing: 2
-            Rectangle {
-                visible: page.mode === "alongside"
-                width: visible ? (parent.width - 2) * (page.plan.otherSize || 0) / Math.max(1, (page.plan.otherSize || 0) + (page.plan.wildosSize || 0)) : 0
-                height: parent.height
-                color: Qt.rgba(1, 1, 1, 0.18)
-                topLeftRadius: UI.Style.radiusSm
-                bottomLeftRadius: UI.Style.radiusSm
-                Text {
-                    anchors.fill: parent
-                    anchors.leftMargin: 10
-                    anchors.rightMargin: 10
-                    verticalAlignment: Text.AlignVCenter
-                    elide: Text.ElideRight
-                    //: %1 is a size. Shown in a bar that draws how the disk is shared.
-                    text: (page.windows ? qsTr("Windows %1") : qsTr("Other system %1")).arg(page.gb(page.plan.otherSize || 0))
-                    color: UI.Style.ink
-                    font.family: UI.Style.fontFamily
-                    font.letterSpacing: UI.Style.tracking(12)
-                    font.pixelSize: 12
-                    font.weight: UI.Style.weightSemiBold
-                }
-            }
-            Rectangle {
-                width: page.mode === "alongside" ? parent.width - 2 - parent.children[0].width : parent.width
-                height: parent.height
-                color: UI.Style.accent
-                topRightRadius: UI.Style.radiusSm
-                bottomRightRadius: UI.Style.radiusSm
-                topLeftRadius: page.mode === "alongside" ? 0 : UI.Style.radiusSm
-                bottomLeftRadius: page.mode === "alongside" ? 0 : UI.Style.radiusSm
-                Text {
-                    anchors.fill: parent
-                    anchors.leftMargin: 10
-                    anchors.rightMargin: 10
-                    verticalAlignment: Text.AlignVCenter
-                    elide: Text.ElideRight
-                    text: (page.encrypted ? qsTr("Wild OS %1, encrypted") : qsTr("Wild OS %1")).arg(page.gb(page.plan.wildosSize || 0))
-                    color: UI.Style.textOnAccent
-                    font.family: UI.Style.fontFamily
-                    font.letterSpacing: UI.Style.tracking(12)
-                    font.pixelSize: 12
-                    font.weight: UI.Style.weightSemiBold
-                }
-            }
+        Line {
+            label: qsTr("Language")
+            //: The language, then the name of a keyboard layout.
+            title: qsTr("%1, %2 keyboard").arg(Language.current.name || "").arg(page.keyboardName)
+            step: page.languageStep
+        }
+        Line {
+            label: qsTr("Comes with")
+            title: page.comesWith
+            step: page.setupStep
+        }
+        Line {
+            label: qsTr("After you sign in")
+            title: page.later.length ? qsTr("%1, set up in the background").arg(page.later.join(", ")) : qsTr("Nothing more to set up")
+            step: page.setupStep
         }
     }
 
-    Rectangle {
+    UI.Note {
         Layout.fillWidth: true
-        implicitHeight: list.implicitHeight + 2
-        radius: UI.Style.radiusMd
-        color: UI.Style.surfaceRaised
-        border.width: 1
-        border.color: UI.Style.borderSubtle
-
-        ColumnLayout {
-            id: list
-            anchors.left: parent.left
-            anchors.right: parent.right
-            anchors.top: parent.top
-            anchors.topMargin: 1
-            spacing: 0
-
-            Repeater {
-                model: page.rows
-                delegate: Item {
-                    required property var modelData
-                    required property int index
-                    Layout.fillWidth: true
-                    implicitHeight: Math.max(50, value.implicitHeight + 20, label.implicitHeight + 20)
-
-                    Rectangle {
-                        visible: index > 0
-                        anchors.left: parent.left
-                        anchors.right: parent.right
-                        height: 1
-                        color: UI.Style.divider
-                    }
-                    RowLayout {
-                        anchors.fill: parent
-                        anchors.leftMargin: 18
-                        anchors.rightMargin: 18
-                        spacing: 16
-                        Text {
-                            id: label
-                            Layout.preferredWidth: 150
-                            Layout.alignment: Qt.AlignBaseline
-                            wrapMode: Text.WordWrap
-                            text: modelData.label
-                            color: UI.Style.inkMuted
-                            font.family: UI.Style.fontFamily
-                            font.letterSpacing: UI.Style.tracking(13)
-                            font.pixelSize: 13
-                        }
-                        Text {
-                            id: value
-                            Layout.fillWidth: true
-                            Layout.alignment: Qt.AlignBaseline
-                            text: modelData.value
-                            textFormat: Text.StyledText
-                            color: UI.Style.ink
-                            font.family: UI.Style.fontFamily
-                            font.letterSpacing: UI.Style.tracking(14)
-                            font.pixelSize: 14
-                            wrapMode: Text.WordWrap
-                        }
-                        UI.LinkButton {
-                            Layout.alignment: Qt.AlignBaseline
-                            //: A link beside a row of the summary, back to where it was chosen.
-                            text: qsTr("Change")
-                            onClicked: page.goBackTo(modelData.step)
-                        }
-                    }
-                }
-            }
-        }
-    }
-
-    Rectangle {
-        Layout.fillWidth: true
-        implicitHeight: info.implicitHeight + 28
-        radius: UI.Style.radiusMd
-        color: UI.Style.surfaceRest
-        border.width: 1
-        border.color: UI.Style.borderSubtle
-        RowLayout {
-            id: info
-            anchors.fill: parent
-            anchors.margins: 14
-            anchors.leftMargin: 18
-            anchors.rightMargin: 18
-            spacing: 14
-            WIcon {
-                Layout.preferredWidth: 18
-                Layout.preferredHeight: 18
-                stroke: UI.Style.accentText
-                path: "M21 12a9 9 0 1 1-18 0a9 9 0 1 1 18 0 M12 7v5l3 2"
-            }
-            Text {
-                Layout.fillWidth: true
-                // Started straight into the installer, or by Remove everything,
-                // there is no trial behind it.
-                text: Installer.startMode === "install" || Installer.startMode === "recovery"
-                      ? qsTr("Takes about 10 minutes. Keep the computer plugged in.")
-                      : qsTr("Takes about 10 minutes. Keep the computer plugged in; you can keep using this trial while it installs.")
-                color: Qt.rgba(232 / 255, 236 / 255, 248 / 255, 0.85)
-                font.family: UI.Style.fontFamily
-                font.letterSpacing: UI.Style.tracking(13)
-                font.pixelSize: 13
-                lineHeight: 1.5
-                wrapMode: Text.WordWrap
-            }
-        }
+        text: qsTr("Takes about 10 minutes. Keep the PC plugged in.")
     }
 
     Item { Layout.fillHeight: true }

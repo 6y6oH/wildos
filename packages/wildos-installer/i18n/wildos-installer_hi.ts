@@ -38,24 +38,10 @@ The installer will quit and all changes will be lost.</source>
             <translation>%1 इस डिस्क पर पहले से इंस्टॉल है। इसे फिर से इंस्टॉल करने पर यह और डिस्क पर मौजूद बाकी सब कुछ हटाकर बदल दिया जाएगा।</translation>
         </message>
         <message>
-            <source>%1 is using %2 of its space</source>
-            <extracomment>%1 is the other system (Windows), %2 a size such as 120 GB.</extracomment>
-            <translation>%1 अपनी जगह में से %2 का उपयोग कर रहा है</translation>
-        </message>
-        <message>
-            <source>%1, %2</source>
-            <extracomment>%1 is the name of a disk, %2 its size.</extracomment>
-            <translation>%1, %2</translation>
-        </message>
-        <message>
             <source>Bootloader location:</source>
             <comment>@label</comment>
             <extracomment>Wild OS says "Install the boot loader on:" instead. Translate that, not the text above.</extracomment>
             <translation>बूट लोडर यहाँ इंस्टॉल करें:</translation>
-        </message>
-        <message>
-            <source>Choose disks and partitions yourself. For experienced users.</source>
-            <translation>डिस्क और पार्टिशन खुद चुनें। अनुभवी उपयोगकर्ताओं के लिए।</translation>
         </message>
         <message>
             <source>EFI system partition:</source>
@@ -64,57 +50,9 @@ The installer will quit and all changes will be lost.</source>
             <translation>स्टार्टअप पार्टिशन:</translation>
         </message>
         <message>
-            <source>Erases the whole disk, %1 and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>पूरी डिस्क मिटा देता है, %1 और आपकी फ़ाइलों सहित। जो कुछ भी रखना चाहते हैं, उसे पहले किसी सुरक्षित जगह पर कॉपी करें।</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk, the %1 already on it and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>पूरी डिस्क मिटा देता है, उस पर पहले से मौजूद %1 और आपकी फ़ाइलों सहित। जो कुछ भी रखना चाहते हैं, उसे पहले किसी सुरक्षित जगह पर कॉपी करें।</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk, the other systems and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>पूरी डिस्क मिटा देता है, दूसरे सिस्टम और आपकी फ़ाइलों सहित। जो कुछ भी रखना चाहते हैं, उसे पहले किसी सुरक्षित जगह पर कॉपी करें।</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk. Copy anything you want to keep somewhere safe first.</source>
-            <translation>पूरी डिस्क मिटा देता है। जो कुछ भी रखना चाहते हैं, उसे पहले किसी सुरक्षित जगह पर कॉपी करें।</translation>
-        </message>
-        <message>
-            <source>Install alongside %1</source>
-            <translation>%1 के साथ-साथ इंस्टॉल करें</translation>
-        </message>
-        <message>
-            <source>Install alongside the other systems</source>
-            <translation>दूसरे सिस्टम के साथ-साथ इंस्टॉल करें</translation>
-        </message>
-        <message>
-            <source>Keeps %1 and all your files. Drag the divider to share the space.</source>
-            <translation>%1 और आपकी सभी फ़ाइलें बनी रहती हैं। जगह बाँटने के लिए विभाजक को खींचें।</translation>
-        </message>
-        <message>
-            <source>Keeps them and all your files. Drag the divider to share the space.</source>
-            <translation>वे और आपकी सभी फ़ाइलें बनी रहती हैं। जगह बाँटने के लिए विभाजक को खींचें।</translation>
-        </message>
-        <message>
             <source>No swap</source>
             <comment>@label</comment>
             <translation>स्वैप नहीं</translation>
-        </message>
-        <message>
-            <source>Not available until Windows is shut down fully. See Before we start.</source>
-            <translation>जब तक Windows पूरी तरह शट डाउन नहीं होता, तब तक उपलब्ध नहीं। “शुरू करने से पहले” देखें।</translation>
-        </message>
-        <message>
-            <source>Not available while BitLocker is on in Windows. See Before we start.</source>
-            <translation>जब तक Windows में BitLocker चालू है, तब तक उपलब्ध नहीं। “शुरू करने से पहले” देखें।</translation>
-        </message>
-        <message>
-            <source>Not available while Windows Fast Startup is on. See Before we start.</source>
-            <translation>जब तक Windows का Fast Startup चालू है, तब तक उपलब्ध नहीं। “शुरू करने से पहले” देखें।</translation>
-        </message>
-        <message>
-            <source>Planning to use Windows mode? Give %1 100 GB or more.</source>
-            <translation>Windows मोड का उपयोग करने की योजना है? %1 को 100 GB या उससे ज़्यादा दें।</translation>
         </message>
         <message>
             <source>Replace %1 with %2</source>
@@ -124,10 +62,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Replace a partition</source>
             <translation>एक पार्टिशन की जगह इंस्टॉल करें</translation>
-        </message>
-        <message>
-            <source>Replace everything on this disk</source>
-            <translation>इस डिस्क पर मौजूद सब कुछ हटाकर इंस्टॉल करें</translation>
         </message>
         <message>
             <source>Replaces a partition with %1.</source>
@@ -140,18 +74,10 @@ The installer will quit and all changes will be lost.</source>
             <translation>&amp;डिस्क</translation>
         </message>
         <message>
-            <source>Something else</source>
-            <translation>कुछ और</translation>
-        </message>
-        <message>
             <source>Swap to file</source>
             <comment>@label</comment>
             <extracomment>Wild OS says "Swap file" instead. Translate that, not the text above.</extracomment>
             <translation>स्वैप फ़ाइल</translation>
-        </message>
-        <message>
-            <source>There is no other system on this disk, so %1 can use all of it.</source>
-            <translation>इस डिस्क पर कोई दूसरा सिस्टम नहीं है, इसलिए %1 इसे पूरा उपयोग कर सकता है।</translation>
         </message>
         <message>
             <source>This storage device already has an operating system on it, but the partition table &lt;strong&gt;%1&lt;/strong&gt; is different from the needed &lt;strong&gt;%2&lt;/strong&gt;.&lt;br/&gt;</source>
@@ -174,33 +100,155 @@ The installer will quit and all changes will be lost.</source>
             <translation>हमें इस कंप्यूटर पर %1 मिला, लेकिन %2 उसके साथ जगह नहीं बना सकता। हो सकता है कि खाली जगह कम हो, या वह BitLocker से लॉक हो।</translation>
         </message>
         <message>
-            <source>We found %1 on this computer. To keep it, first change the Windows settings listed in Before we start.</source>
-            <translation>हमें इस कंप्यूटर पर %1 मिला। उसे बनाए रखने के लिए, पहले “शुरू करने से पहले” में दी गई Windows सेटिंग बदलें।</translation>
-        </message>
-        <message>
-            <source>We found %1 on this computer. You can keep it and choose which one to use each time you start up.</source>
-            <translation>हमें इस कंप्यूटर पर %1 मिला। आप उसे रख सकते हैं और हर बार कंप्यूटर चालू करते समय चुन सकते हैं कि किसका उपयोग करना है।</translation>
-        </message>
-        <message>
             <source>We found other systems on this computer, but %1 cannot make room beside them.</source>
             <translation>हमें इस कंप्यूटर पर दूसरे सिस्टम मिले, लेकिन %1 उनके साथ जगह नहीं बना सकता।</translation>
-        </message>
-        <message>
-            <source>We found other systems on this computer. You can keep them and choose which one to use each time you start up.</source>
-            <translation>हमें इस कंप्यूटर पर दूसरे सिस्टम मिले। आप उन्हें रख सकते हैं और हर बार कंप्यूटर चालू करते समय चुन सकते हैं कि किसका उपयोग करना है।</translation>
         </message>
         <message>
             <source>Where should %1 go?</source>
             <translation>%1 कहाँ इंस्टॉल हो?</translation>
         </message>
         <message>
-            <source>Windows needs 40 GB free for this. See Before we start.</source>
-            <translation>इसके लिए Windows में 40 GB खाली जगह चाहिए। “शुरू करने से पहले” देखें।</translation>
+            <source>another system</source>
+            <extracomment>Takes the place of a name such as Windows in "Keep %1 and add %2", "Replace %1 with %2" and "We found %1 on this computer".</extracomment>
+            <translation>एक अन्य सिस्टम</translation>
         </message>
         <message>
-            <source>another system</source>
-            <extracomment>Takes the place of a name such as Windows in "Install alongside %1", "Replace %1 with %2" and "We found %1 on this computer".</extracomment>
-            <translation>एक अन्य सिस्टम</translation>
+            <source>%1 and Windows programs need %2. Give %1 more room, or turn Windows programs off in Your setup.</source>
+            <translation>%1 और Windows प्रोग्राम को %2 चाहिए। %1 को ज़्यादा जगह दें, या “आपका सेटअप” में Windows प्रोग्राम बंद करें।</translation>
+        </message>
+        <message>
+            <source>%1 gets %2 for itself and Windows programs, and %3 for your files.</source>
+            <extracomment>%1 is Wild OS, %2 and %3 are sizes.</extracomment>
+            <translation>%1 को अपने और Windows प्रोग्राम के लिए %2 मिलते हैं, और आपकी फ़ाइलों के लिए %3।</translation>
+        </message>
+        <message>
+            <source>%1 gets %2 for itself, and %3 for your files.</source>
+            <extracomment>%1 is Wild OS, %2 and %3 are sizes.</extracomment>
+            <translation>%1 को अपने लिए %2 मिलते हैं, और आपकी फ़ाइलों के लिए %3।</translation>
+        </message>
+        <message>
+            <source>%1 gets the whole disk. %2 and every file on it are erased.</source>
+            <extracomment>%1 is Wild OS, %2 the other system (Windows).</extracomment>
+            <translation>%1 को पूरी डिस्क मिलती है। %2 और उसकी हर फ़ाइल मिटा दी जाती है।</translation>
+        </message>
+        <message>
+            <source>%1 gets the whole disk. The other systems and every file on them are erased.</source>
+            <translation>%1 को पूरी डिस्क मिलती है। दूसरे सिस्टम और उनकी हर फ़ाइल मिटा दी जाती है।</translation>
+        </message>
+        <message>
+            <source>%1 keeps %2 and uses %3 today.</source>
+            <extracomment>%1 is the other system (Windows), %2 and %3 are sizes.</extracomment>
+            <translation>%1 के पास %2 रहते हैं और अभी वह %3 उपयोग करता है।</translation>
+        </message>
+        <message>
+            <source>%1 needs %2. Give it more room.</source>
+            <translation>%1 को %2 चाहिए। इसे ज़्यादा जगह दें।</translation>
+        </message>
+        <message>
+            <source>Choose partitions and what each is for. For experienced users.</source>
+            <translation>पार्टिशन चुनें और तय करें कि हर एक किसलिए है। अनुभवी उपयोगकर्ताओं के लिए।</translation>
+        </message>
+        <message>
+            <source>Everything on the disk is erased, the %1 already on it and your files included.</source>
+            <translation>डिस्क पर मौजूद सब कुछ मिटा दिया जाता है, उस पर पहले से मौजूद %1 और आपकी फ़ाइलों सहित।</translation>
+        </message>
+        <message>
+            <source>Everything on the disk is erased.</source>
+            <translation>डिस्क पर मौजूद सब कुछ मिटा दिया जाता है।</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased, including %1 and every file and program on it. Copy anything you want to keep first.</source>
+            <translation>इस डिस्क पर मौजूद सब कुछ मिटा दिया जाता है, %1 और उसकी हर फ़ाइल और प्रोग्राम सहित। जो कुछ भी रखना चाहते हैं, उसे पहले कॉपी करें।</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased, including %1 and the %2 of files and programs on it. Copy anything you want to keep first.</source>
+            <translation>इस डिस्क पर मौजूद सब कुछ मिटा दिया जाता है, %1 और उसकी %2 फ़ाइलों और प्रोग्राम सहित। जो कुछ भी रखना चाहते हैं, उसे पहले कॉपी करें।</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased.</source>
+            <translation>इस डिस्क पर मौजूद सब कुछ मिटा दिया जाता है।</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased. Copy anything you want to keep first.</source>
+            <translation>इस डिस्क पर मौजूद सब कुछ मिटा दिया जाता है। जो कुछ भी रखना चाहते हैं, उसे पहले कॉपी करें।</translation>
+        </message>
+        <message>
+            <source>Half each</source>
+            <extracomment>Both systems get half of the disk. One of three choices side by side, so keep it short.</extracomment>
+            <translation>आधा-आधा</translation>
+        </message>
+        <message>
+            <source>How much should %1 get?</source>
+            <translation>%1 को कितनी जगह मिलनी चाहिए?</translation>
+        </message>
+        <message>
+            <source>Keep %1 and add %2</source>
+            <extracomment>%1 is the other system (Windows), %2 is Wild OS.</extracomment>
+            <translation>%1 रखें और %2 जोड़ें</translation>
+        </message>
+        <message>
+            <source>Keep the other systems and add %1</source>
+            <translation>दूसरे सिस्टम रखें और %1 जोड़ें</translation>
+        </message>
+        <message>
+            <source>Not available until Windows has 40 GB free. See This PC.</source>
+            <translation>जब तक Windows में 40 GB खाली न हों, यह उपलब्ध नहीं है। “यह PC” देखें।</translation>
+        </message>
+        <message>
+            <source>Not available until the Windows settings on This PC are changed.</source>
+            <translation>जब तक “यह PC” पर दी गई Windows सेटिंग नहीं बदली जातीं, यह उपलब्ध नहीं है।</translation>
+        </message>
+        <message>
+            <source>Nothing is erased.</source>
+            <translation>कुछ भी नहीं मिटाया जाता।</translation>
+        </message>
+        <message>
+            <source>Recommended, %1</source>
+            <extracomment>%1 is a size. One of three choices side by side, so keep it short.</extracomment>
+            <translation>अनुशंसित, %1</translation>
+        </message>
+        <message>
+            <source>Set up disks yourself</source>
+            <translation>डिस्क खुद सेट अप करें</translation>
+        </message>
+        <message>
+            <source>Smallest, %1</source>
+            <extracomment>%1 is a size. One of three choices side by side, so keep it short.</extracomment>
+            <translation>सबसे कम, %1</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with %2 on it.</source>
+            <extracomment>%1 is a size, %2 the other system (Windows).</extracomment>
+            <translation>इस PC में %1 की एक डिस्क है, जिस पर %2 है।</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with no other system on it.</source>
+            <translation>इस PC में %1 की एक डिस्क है, जिस पर कोई दूसरा सिस्टम नहीं है।</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with other systems on it.</source>
+            <translation>इस PC में %1 की एक डिस्क है, जिस पर दूसरे सिस्टम हैं।</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with %2 on it.</source>
+            <extracomment>%1 is a size, %2 the other system (Windows).</extracomment>
+            <translation>यह %1 की डिस्क है, जिस पर %2 है।</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with no other system on it.</source>
+            <translation>यह %1 की डिस्क है, जिस पर कोई दूसरा सिस्टम नहीं है।</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with other systems on it.</source>
+            <translation>यह %1 की डिस्क है, जिस पर दूसरे सिस्टम हैं।</translation>
+        </message>
+        <message>
+            <source>Use the whole disk</source>
+            <translation>पूरी डिस्क का उपयोग करें</translation>
+        </message>
+        <message>
+            <source>You pick which to use each time the PC starts. Nothing is erased.</source>
+            <translation>हर बार PC शुरू होने पर आप चुनते हैं कि किसका उपयोग करना है। कुछ भी नहीं मिटाया जाता।</translation>
         </message>
     </context>
     <context>
@@ -245,11 +293,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>%1 MB</translation>
         </message>
         <message>
-            <source>%1, %2. Nothing changes until you press Install.</source>
-            <extracomment>%1 is the name of a disk, %2 its size. Install is the button's word, as in the footer.</extracomment>
-            <translation>%1, %2। जब तक आप “इंस्टॉल करें” नहीं दबाते, कुछ नहीं बदलता।</translation>
-        </message>
-        <message>
             <source>%1, encrypted</source>
             <extracomment>%1 is a file system such as Btrfs.</extracomment>
             <translation>%1, एन्क्रिप्टेड</translation>
@@ -264,10 +307,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>&lt;b&gt;मिटाया जाएगा: %1।&lt;/b&gt;</translation>
         </message>
         <message>
-            <source>&lt;b&gt;Will erase: nothing.&lt;/b&gt;</source>
-            <translation>&lt;b&gt;मिटाया जाएगा: कुछ नहीं।&lt;/b&gt;</translation>
-        </message>
-        <message>
             <source>Add partition</source>
             <translation>पार्टिशन जोड़ें</translation>
         </message>
@@ -278,10 +317,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Choose what it is for</source>
             <translation>चुनें कि यह किसलिए है</translation>
-        </message>
-        <message>
-            <source>Choose what this partition is for.</source>
-            <translation>चुनें कि यह पार्टिशन किसलिए है।</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -327,17 +362,9 @@ The installer will quit and all changes will be lost.</source>
             <translation>नया पार्टिशन</translation>
         </message>
         <message>
-            <source>No partition picked</source>
-            <translation>कोई पार्टिशन नहीं चुना गया</translation>
-        </message>
-        <message>
             <source>Other partition (%1)</source>
             <extracomment>%1 is a file system such as ext4.</extracomment>
             <translation>अन्य पार्टिशन (%1)</translation>
-        </message>
-        <message>
-            <source>Pick a partition in the list or on the map, or add one in free space.</source>
-            <translation>सूची में या मैप पर कोई पार्टिशन चुनें, या खाली जगह में नया जोड़ें।</translation>
         </message>
         <message>
             <source>Set up disks yourself</source>
@@ -359,11 +386,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Undo all changes</source>
             <translation>सभी बदलाव पूर्ववत करें</translation>
-        </message>
-        <message>
-            <source>Use for</source>
-            <extracomment>The heading over a partition's roles: Wild OS system, Your files, Swap and so on.</extracomment>
-            <translation>उपयोग</translation>
         </message>
         <message>
             <source>Uses the same password as the system</source>
@@ -397,10 +419,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>Windows और उसकी फ़ाइलें जैसी हैं वैसी ही रहती हैं।</translation>
         </message>
         <message>
-            <source>Windows and its files. To make room beside it, go back and choose Install alongside Windows, or delete it here to erase it.</source>
-            <translation>Windows और उसकी फ़ाइलें। इसके साथ जगह बनाने के लिए, वापस जाकर “Windows के साथ-साथ इंस्टॉल करें” चुनें, या इसे मिटाने के लिए यहाँ हटाएँ।</translation>
-        </message>
-        <message>
             <source>Windows data</source>
             <translation>Windows डेटा</translation>
         </message>
@@ -419,10 +437,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Wipes what is on it and starts afresh</source>
             <translation>इस पर मौजूद सब कुछ मिटाकर नए सिरे से शुरू करता है</translation>
-        </message>
-        <message>
-            <source>Your files</source>
-            <translation>आपकी फ़ाइलें</translation>
         </message>
         <message>
             <source>Your files (Home)</source>
@@ -454,12 +468,69 @@ The installer will quit and all changes will be lost.</source>
             <source>used when memory is full, encrypted</source>
             <translation>मेमोरी भर जाने पर उपयोग होता है, एन्क्रिप्टेड</translation>
         </message>
-    </context>
-    <context>
-        <name>DiskMapView</name>
+        <message>
+            <source>%1 used</source>
+            <extracomment>%1 is a size. How full a part of the disk is.</extracomment>
+            <translation>%1 उपयोग में</translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <extracomment>%1 is the size of a part of the disk, %2 what is on it, such as "NTFS, encrypted" or "148 GB used".</extracomment>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>Choose what each part of the disk is for.</source>
+            <translation>चुनें कि डिस्क का हर हिस्सा किसलिए है।</translation>
+        </message>
+        <message>
+            <source>Choose what the new partition is for.</source>
+            <translation>चुनें कि नया पार्टिशन किसलिए है।</translation>
+        </message>
         <message>
             <source>Free space</source>
             <translation>खाली जगह</translation>
+        </message>
+        <message>
+            <source>Keep as it is</source>
+            <extracomment>On a part of the disk this install leaves alone.</extracomment>
+            <translation>जैसा है वैसा रखें</translation>
+        </message>
+        <message>
+            <source>New</source>
+            <extracomment>On a partition that this install will make.</extracomment>
+            <translation>नया</translation>
+        </message>
+        <message>
+            <source>Pick one part of the disk for the Wild OS system.</source>
+            <translation>Wild OS सिस्टम के लिए डिस्क का एक हिस्सा चुनें।</translation>
+        </message>
+        <message>
+            <source>Size in GB</source>
+            <translation>आकार (GB में)</translation>
+        </message>
+        <message>
+            <source>Use %1 for</source>
+            <extracomment>The name of a menu, for a screen reader. %1 is a part of the disk such as Free space.</extracomment>
+            <translation>%1 का उपयोग</translation>
+        </message>
+        <message>
+            <source>Wild OS wants %1 for its system. This works, but it may fill up.</source>
+            <translation>Wild OS को अपने सिस्टम के लिए %1 चाहिए। यह काम करेगा, लेकिन जगह भर सकती है।</translation>
+        </message>
+        <message numerus="yes">
+            <source>Will erase nothing, and create %n new partition(s).</source>
+            <translation>
+                <numerusform>कुछ भी नहीं मिटाया जाएगा, और %n नया पार्टिशन बनाया जाएगा।</numerusform>
+                <numerusform>कुछ भी नहीं मिटाया जाएगा, और %n नए पार्टिशन बनाए जाएँगे।</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Will erase nothing.</source>
+            <translation>कुछ भी नहीं मिटाया जाएगा।</translation>
+        </message>
+        <message>
+            <source>Windows and its files. To make room beside it, go back and choose Keep Windows and add Wild OS, or delete it here to erase it.</source>
+            <translation>Windows और उसकी फ़ाइलें। इसके साथ जगह बनाने के लिए, वापस जाकर “Windows रखें और Wild OS जोड़ें” चुनें, या इसे मिटाने के लिए यहाँ हटाएँ।</translation>
         </message>
     </context>
     <context>
@@ -485,7 +556,7 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>HelpWindow</name>
+        <name>HelpPanel</name>
         <message>
             <source>Help with installing</source>
             <translation>इंस्टॉल करने में मदद</translation>
@@ -495,20 +566,28 @@ The installer will quit and all changes will be lost.</source>
             <translation>इंस्टॉल होने में लगभग 10 मिनट लगते हैं। जब तक आप आखिरी चरण में “इंस्टॉल करें” नहीं दबाते, आपकी डिस्क पर कुछ नहीं बदलता, इसलिए आप पहले सब कुछ देख सकते हैं।</translation>
         </message>
         <message>
-            <source>Before we start</source>
-            <translation>शुरू करने से पहले</translation>
-        </message>
-        <message>
-            <source>Checks this computer. Amber cards are Windows settings to change in Windows before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
-            <translation>इस कंप्यूटर की जाँच करता है। पीले कार्ड वे Windows सेटिंग हैं जिन्हें Windows में बदलना होगा, तभी Wild OS उसके साथ रह सकता है। Windows की जगह Wild OS इंस्टॉल करने के लिए इनमें से किसी की ज़रूरत नहीं।</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>कीबोर्ड</translation>
+            <source>Language and keyboard</source>
+            <translation>भाषा और कीबोर्ड</translation>
         </message>
         <message>
             <source>Pick the layout printed on your keys and try it in the box. It matters for the disk password, which you type before anything else loads.</source>
             <translation>वह लेआउट चुनें जो आपकी कुंजियों पर छपा है और उसे बॉक्स में आज़माएँ। यह डिस्क पासवर्ड के लिए मायने रखता है, जिसे आप कुछ और लोड होने से पहले टाइप करते हैं।</translation>
+        </message>
+        <message>
+            <source>This PC</source>
+            <translation>यह PC</translation>
+        </message>
+        <message>
+            <source>Checks this computer. An amber mark is a setting to change in Windows before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
+            <translation>इस कंप्यूटर की जाँच करता है। नारंगी निशान का मतलब है कि Wild OS को Windows के साथ रखने से पहले Windows में एक सेटिंग बदलनी है। Windows की जगह Wild OS लगाने के लिए इनमें से कुछ भी ज़रूरी नहीं।</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>आपका सेटअप</translation>
+        </message>
+        <message>
+            <source>A few questions about how you will use this PC. Anything you skip can be set up later in Settings.</source>
+            <translation>आप इस PC का उपयोग कैसे करेंगे, इस बारे में कुछ सवाल। जो छोड़ दें, उसे बाद में सेटिंग में सेट अप कर सकते हैं।</translation>
         </message>
         <message>
             <source>Where to install</source>
@@ -519,48 +598,96 @@ The installer will quit and all changes will be lost.</source>
             <translation>Windows को रखें और डिस्क साझा करें, उसकी जगह Wild OS इंस्टॉल करें, या पार्टिशन खुद सेट अप करें।</translation>
         </message>
         <message>
-            <source>Encryption</source>
-            <translation>एन्क्रिप्शन</translation>
+            <source>Disk password</source>
+            <translation>डिस्क पासवर्ड</translation>
         </message>
         <message>
-            <source>Your disk password locks everything when the computer is off. The recovery key is a spare way in, in case you forget the password.</source>
-            <translation>कंप्यूटर बंद होने पर आपका डिस्क पासवर्ड सब कुछ लॉक रखता है। रिकवरी कुंजी अंदर जाने का एक अतिरिक्त तरीका है, अगर आप पासवर्ड भूल जाएँ।</translation>
+            <source>Locks everything when the computer is off. The recovery key is a spare way in, in case you forget it.</source>
+            <translation>कंप्यूटर बंद होने पर सब कुछ लॉक रखता है। अगर आप पासवर्ड भूल जाएँ, तो रिकवरी कुंजी अंदर जाने का अतिरिक्त तरीका है।</translation>
         </message>
         <message>
             <source>Afterwards</source>
             <translation>इसके बाद</translation>
         </message>
         <message>
-            <source>When the computer restarts, Wild OS asks for your name and account, Wi-Fi and where you are, and can bring your files across from Windows.</source>
-            <translation>कंप्यूटर के पुनः आरंभ होने पर Wild OS आपका नाम और खाता, Wi-Fi और आप कहाँ हैं, यह पूछता है, और Windows से आपकी फ़ाइलें ला सकता है।</translation>
+            <source>When the computer restarts, Wild OS asks for your region, Wi-Fi and account, and can bring your files across from Windows.</source>
+            <translation>कंप्यूटर के पुनः आरंभ होने पर Wild OS आपका क्षेत्र, Wi-Fi और खाता पूछता है, और Windows से आपकी फ़ाइलें ला सकता है।</translation>
         </message>
         <message>
             <source>Which one is right for me?</source>
             <translation>मेरे लिए कौन सा सही है?</translation>
         </message>
         <message>
-            <source>Install alongside Windows</source>
-            <translation>Windows के साथ-साथ इंस्टॉल करें</translation>
+            <source>Keep Windows and add Wild OS</source>
+            <translation>Windows रखें और Wild OS जोड़ें</translation>
         </message>
         <message>
             <source>Best if you still need Windows now and then. Both stay on the disk, and each time you switch on you pick which one starts. Windows keeps its files, and the space you give Wild OS comes from Windows' free space.</source>
             <translation>अगर आपको अब भी कभी-कभी Windows की ज़रूरत होती है तो यह सबसे अच्छा है। दोनों डिस्क पर रहते हैं, और हर बार कंप्यूटर चालू करते समय आप चुनते हैं कि कौन सा शुरू हो। Windows अपनी फ़ाइलें रखता है, और आप Wild OS को जो जगह देते हैं वह Windows की खाली जगह से आती है।</translation>
         </message>
         <message>
-            <source>Replace Windows</source>
-            <translation>Windows की जगह इंस्टॉल करें</translation>
+            <source>Replace Windows with Wild OS</source>
+            <translation>Windows की जगह Wild OS लगाएँ</translation>
         </message>
         <message>
             <source>Best if you are done with Windows. Everything on the disk is erased, so copy your files to a USB drive or online storage first. Wild OS gets the whole disk.</source>
             <translation>अगर आपको अब Windows नहीं चाहिए तो यह सबसे अच्छा है। डिस्क पर मौजूद सब कुछ मिटा दिया जाता है, इसलिए पहले अपनी फ़ाइलें किसी USB ड्राइव या ऑनलाइन स्टोरेज में कॉपी करें। Wild OS को पूरी डिस्क मिलती है।</translation>
         </message>
         <message>
-            <source>Something else</source>
-            <translation>कुछ और</translation>
+            <source>Set up disks yourself</source>
+            <translation>डिस्क खुद सेट अप करें</translation>
         </message>
         <message>
             <source>For people who know partitions: decide what each part of the disk is for, its size and whether it is encrypted.</source>
             <translation>उन लोगों के लिए जो पार्टिशन समझते हैं: तय करें कि डिस्क का हर हिस्सा किसलिए है, उसका आकार क्या है और वह एन्क्रिप्टेड है या नहीं।</translation>
+        </message>
+        <message>
+            <source>Turning on virtualisation</source>
+            <translation>वर्चुअलाइज़ेशन चालू करना</translation>
+        </message>
+        <message>
+            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
+            <translation>Windows प्रोग्राम Windows की एक कॉपी में चलते हैं, जिसे प्रोसेसर के वर्चुअलाइज़ेशन की ज़रूरत होती है। यह PC के फ़र्मवेयर की एक सेटिंग है, यानी वह मेनू जो सब कुछ शुरू होने से पहले दिखता है। इसे चालू करने से और कुछ नहीं बदलता।</translation>
+        </message>
+        <message>
+            <source>What it is called</source>
+            <translation>इसका नाम क्या है</translation>
+        </message>
+        <message>
+            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
+            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V या SVM Mode. यह आमतौर पर Advanced, CPU Configuration या Security के अंदर होता है।</translation>
+        </message>
+        <message>
+            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
+            <translation>कंप्यूटर को पुनः आरंभ करें। शुरू होते समय वह कुंजी दबाएँ जो Setup या BIOS के लिए दिखाई जाती है: अक्सर F2, Delete, F10 या Esc.</translation>
+        </message>
+        <message>
+            <source>Find the virtualisation setting and set it to Enabled.</source>
+            <translation>वर्चुअलाइज़ेशन की सेटिंग ढूँढें और उसे Enabled पर सेट करें।</translation>
+        </message>
+        <message>
+            <source>Save and exit, usually with F10, and start this installer again.</source>
+            <translation>सहेजकर बाहर निकलें, आमतौर पर F10 से, और यह इंस्टॉलर फिर से शुरू करें।</translation>
+        </message>
+        <message>
+            <source>Starting the installer in UEFI mode</source>
+            <translation>इंस्टॉलर को UEFI मोड में शुरू करना</translation>
+        </message>
+        <message>
+            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
+            <translation>यह इंस्टॉलर पुराने तरीके से, यानी legacy BIOS मोड में शुरू हुआ है। Wild OS ऐसे भी ठीक से इंस्टॉल हो जाता है, लेकिन एंटी-चीट वाले गेम के लिए PC का नए तरीके से, यानी UEFI में, Secure Boot के साथ शुरू होना ज़रूरी है।</translation>
+        </message>
+        <message>
+            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
+            <translation>USB स्टिक लगी रहने दें और कंप्यूटर को पुनः आरंभ करें। शुरू होते समय बूट मेनू की कुंजी दबाएँ: अक्सर F12, F11, F8 या Esc.</translation>
+        </message>
+        <message>
+            <source>Pick the USB stick's entry that starts with UEFI.</source>
+            <translation>USB स्टिक की वह प्रविष्टि चुनें जो UEFI से शुरू होती है।</translation>
+        </message>
+        <message>
+            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
+            <translation>अगर कोई UEFI प्रविष्टि नहीं है, तो फ़र्मवेयर सेटिंग खोलें (अक्सर F2 या Delete), CSM या Legacy support बंद करें, सहेजें और फिर से प्रयास करें।</translation>
         </message>
         <message>
             <source>Pausing BitLocker in Windows</source>
@@ -687,64 +814,12 @@ The installer will quit and all changes will be lost.</source>
             <translation>थोड़ा तेज़ी से शुरू होता है, लेकिन जिसके पास भी आपका कंप्यूटर हो वह आपकी फ़ाइलें पढ़ सकता है।</translation>
         </message>
         <message>
-            <source>Got it</source>
-            <translation>समझ गए</translation>
+            <source>The installer's log</source>
+            <translation>इंस्टॉलर का लॉग</translation>
         </message>
         <message>
-            <source>Your setup</source>
-            <translation>आपका सेटअप</translation>
-        </message>
-        <message>
-            <source>A few questions about how you will use this PC. Each yes adds a screen with the details. Anything you skip can be set up later in Settings.</source>
-            <translation>आप इस PC का उपयोग कैसे करेंगे, इस बारे में कुछ सवाल। हर हाँ पर उसकी जानकारी वाली एक स्क्रीन जुड़ जाती है। जो भी आप छोड़ दें, उसे बाद में सेटिंग में सेट अप किया जा सकता है।</translation>
-        </message>
-        <message>
-            <source>Turning on virtualisation</source>
-            <translation>वर्चुअलाइज़ेशन चालू करना</translation>
-        </message>
-        <message>
-            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
-            <translation>Windows प्रोग्राम Windows की एक कॉपी में चलते हैं, जिसे प्रोसेसर के वर्चुअलाइज़ेशन की ज़रूरत होती है। यह PC के फ़र्मवेयर की एक सेटिंग है, यानी वह मेनू जो सब कुछ शुरू होने से पहले दिखता है। इसे चालू करने से और कुछ नहीं बदलता।</translation>
-        </message>
-        <message>
-            <source>What it is called</source>
-            <translation>इसका नाम क्या है</translation>
-        </message>
-        <message>
-            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
-            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V या SVM Mode. यह आमतौर पर Advanced, CPU Configuration या Security के अंदर होता है।</translation>
-        </message>
-        <message>
-            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
-            <translation>कंप्यूटर को पुनः आरंभ करें। शुरू होते समय वह कुंजी दबाएँ जो Setup या BIOS के लिए दिखाई जाती है: अक्सर F2, Delete, F10 या Esc.</translation>
-        </message>
-        <message>
-            <source>Find the virtualisation setting and set it to Enabled.</source>
-            <translation>वर्चुअलाइज़ेशन की सेटिंग ढूँढें और उसे Enabled पर सेट करें।</translation>
-        </message>
-        <message>
-            <source>Save and exit, usually with F10, and start this installer again.</source>
-            <translation>सहेजकर बाहर निकलें, आमतौर पर F10 से, और यह इंस्टॉलर फिर से शुरू करें।</translation>
-        </message>
-        <message>
-            <source>Starting the installer in UEFI mode</source>
-            <translation>इंस्टॉलर को UEFI मोड में शुरू करना</translation>
-        </message>
-        <message>
-            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
-            <translation>यह इंस्टॉलर पुराने तरीके से, यानी legacy BIOS मोड में शुरू हुआ है। Wild OS ऐसे भी ठीक से इंस्टॉल हो जाता है, लेकिन एंटी-चीट वाले गेम के लिए PC का नए तरीके से, यानी UEFI में, Secure Boot के साथ शुरू होना ज़रूरी है।</translation>
-        </message>
-        <message>
-            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
-            <translation>USB स्टिक लगी रहने दें और कंप्यूटर को पुनः आरंभ करें। शुरू होते समय बूट मेनू की कुंजी दबाएँ: अक्सर F12, F11, F8 या Esc.</translation>
-        </message>
-        <message>
-            <source>Pick the USB stick's entry that starts with UEFI.</source>
-            <translation>USB स्टिक की वह प्रविष्टि चुनें जो UEFI से शुरू होती है।</translation>
-        </message>
-        <message>
-            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
-            <translation>अगर कोई UEFI प्रविष्टि नहीं है, तो फ़र्मवेयर सेटिंग खोलें (अक्सर F2 या Delete), CSM या Legacy support बंद करें, सहेजें और फिर से प्रयास करें।</translation>
+            <source>Close</source>
+            <translation>बंद करें</translation>
         </message>
     </context>
     <context>
@@ -792,25 +867,6 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>LanguageWindow</name>
-        <message>
-            <source>Choose your language</source>
-            <translation>अपनी भाषा चुनें</translation>
-        </message>
-        <message>
-            <source>Search languages</source>
-            <translation>भाषाएँ खोजें</translation>
-        </message>
-        <message>
-            <source>No language matches "%1"</source>
-            <translation>“%1” से कोई भाषा मेल नहीं खाती</translation>
-        </message>
-        <message>
-            <source>Done</source>
-            <translation>हो गया</translation>
-        </message>
-    </context>
-    <context>
         <name>LicenceWindow</name>
         <message>
             <source>GNU General Public License</source>
@@ -846,24 +902,16 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>PartitionRowsView</name>
-        <message>
-            <source>Keep as is</source>
-            <extracomment>On a partition this install leaves alone.</extracomment>
-            <translation>जैसा है वैसा रखें</translation>
-        </message>
-        <message>
-            <source>New</source>
-            <extracomment>On a partition that this install will make.</extracomment>
-            <translation>नया</translation>
-        </message>
-    </context>
-    <context>
         <name>PartitionSplitterWidget</name>
         <message>
             <source>%1 GB</source>
             <extracomment>A size. GB as people write it: Go in French, for instance.</extracomment>
             <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>Space kept for %1</source>
+            <extracomment>The name of a slider, for a screen reader. %1 is the other system (Windows).</extracomment>
+            <translation>%1 के लिए रखी गई जगह</translation>
         </message>
     </context>
     <context>
@@ -969,15 +1017,10 @@ There was no output from the command.</source>
         </message>
     </context>
     <context>
-        <name>WSwitch</name>
+        <name>WCheck</name>
         <message>
-            <source>On</source>
-            <extracomment>The state of a switch.</extracomment>
-            <translation>चालू</translation>
-        </message>
-        <message>
-            <source>Off</source>
-            <translation>बंद</translation>
+            <source>Show me how</source>
+            <translation>तरीका दिखाएँ</translation>
         </message>
     </context>
     <context>
@@ -987,40 +1030,8 @@ There was no output from the command.</source>
             <translation>इस PC पर अभी तक कुछ नहीं बदला है।</translation>
         </message>
         <message>
-            <source>You can still replace Windows completely without changing anything.</source>
-            <translation>आप कुछ भी बदले बिना अब भी Windows को पूरी तरह बदलकर Wild OS इंस्टॉल कर सकते हैं।</translation>
-        </message>
-        <message>
-            <source>You can add more layouts later in Settings.</source>
-            <translation>आप बाद में सेटिंग में और लेआउट जोड़ सकते हैं।</translation>
-        </message>
-        <message>
-            <source>Every partition must have a role before you can continue.</source>
-            <translation>आगे बढ़ने से पहले हर पार्टिशन की एक भूमिका होनी चाहिए।</translation>
-        </message>
-        <message>
-            <source>Nothing changes on your disk until you press Install on the last step.</source>
-            <translation>जब तक आप आखिरी चरण में “इंस्टॉल करें” नहीं दबाते, आपकी डिस्क पर कुछ नहीं बदलता।</translation>
-        </message>
-        <message>
-            <source>You will create your account after the restart.</source>
-            <translation>आप पुनः आरंभ के बाद अपना खाता बनाएँगे।</translation>
-        </message>
-        <message>
             <source>Nothing has changed yet.</source>
             <translation>अभी तक कुछ नहीं बदला है।</translation>
-        </message>
-        <message>
-            <source>Windows stays exactly as it was. You will choose which to start each time you switch on.</source>
-            <translation>Windows बिल्कुल वैसा ही रहता है जैसा था। हर बार कंप्यूटर चालू करते समय आप चुनेंगे कि किसे शुरू करना है।</translation>
-        </message>
-        <message>
-            <source>Your other system stays exactly as it was. You will choose which to start each time you switch on.</source>
-            <translation>आपका दूसरा सिस्टम बिल्कुल वैसा ही रहता है जैसा था। हर बार कंप्यूटर चालू करते समय आप चुनेंगे कि किसे शुरू करना है।</translation>
-        </message>
-        <message>
-            <source>Keep this computer switched on until the install finishes.</source>
-            <translation>इंस्टॉल पूरा होने तक इस कंप्यूटर को चालू रखें।</translation>
         </message>
         <message>
             <source>Checking</source>
@@ -1030,10 +1041,6 @@ There was no output from the command.</source>
         <message>
             <source>Check again</source>
             <translation>फिर से जाँचें</translation>
-        </message>
-        <message>
-            <source>Quit</source>
-            <translation>बाहर निकलें</translation>
         </message>
         <message>
             <source>Back</source>
@@ -1056,51 +1063,51 @@ There was no output from the command.</source>
             <translation>इंस्टॉलर बंद करें</translation>
         </message>
         <message>
-            <source>Accept Microsoft's licence terms to set Windows up straight after install.</source>
-            <translation>इंस्टॉल के तुरंत बाद Windows सेट अप करने के लिए Microsoft की लाइसेंस शर्तें स्वीकार करें।</translation>
+            <source>You can still replace Windows without changing these.</source>
+            <translation>इन्हें बदले बिना भी आप Windows की जगह Wild OS लगा सकते हैं।</translation>
         </message>
         <message>
-            <source>Later, this is under Settings, Windows apps.</source>
-            <translation>बाद में यह सेटिंग, Windows ऐप्स में मिलेगा।</translation>
+            <source>Accept Microsoft's terms to set Windows up straight after install.</source>
+            <translation>इंस्टॉल के तुरंत बाद Windows सेट अप करने के लिए Microsoft की शर्तें स्वीकार करें।</translation>
         </message>
         <message>
-            <source>Later, this is under Settings, Gaming.</source>
-            <translation>बाद में यह सेटिंग, गेमिंग में मिलेगा।</translation>
+            <source>Later, this is in Settings under Windows apps.</source>
+            <translation>बाद में यह सेटिंग में “Windows ऐप्स” के अंदर मिलेगा।</translation>
         </message>
         <message>
-            <source>Later, these are in the Store, under Wild OS.</source>
-            <translation>बाद में ये Store में, Wild OS के अंदर मिलेंगे।</translation>
+            <source>Later, this is in Settings under Gaming.</source>
+            <translation>बाद में यह सेटिंग में “गेमिंग” के अंदर मिलेगा।</translation>
         </message>
         <message>
-            <source>Anything you skip can be set up later in Settings.</source>
-            <translation>जो भी आप छोड़ दें, उसे बाद में सेटिंग में सेट अप किया जा सकता है।</translation>
+            <source>Later, these are in the Store.</source>
+            <translation>बाद में ये Store में मिलेंगे।</translation>
         </message>
         <message>
-            <source>Choose how Wild OS should run to continue.</source>
-            <translation>आगे बढ़ने के लिए चुनें कि Wild OS कैसे चले।</translation>
+            <source>Nothing changes on your disk until the last step.</source>
+            <translation>आखिरी चरण तक आपकी डिस्क पर कुछ नहीं बदलता।</translation>
+        </message>
+        <message>
+            <source>You create your account after the restart.</source>
+            <translation>आप अपना खाता पुनः आरंभ के बाद बनाते हैं।</translation>
+        </message>
+        <message>
+            <source>You can leave it running and come back.</source>
+            <translation>आप इसे चलता छोड़कर बाद में वापस आ सकते हैं।</translation>
+        </message>
+        <message>
+            <source>Save the key or write it down to carry on.</source>
+            <translation>आगे बढ़ने के लिए कुंजी सहेजें या लिख लें।</translation>
+        </message>
+        <message>
+            <source>Start over</source>
+            <translation>फिर से शुरू करें</translation>
         </message>
     </context>
     <context>
         <name>calamares-sidebar</name>
         <message>
-            <source>Licence</source>
-            <translation>लाइसेंस</translation>
-        </message>
-        <message>
-            <source>Before we start</source>
-            <translation>शुरू करने से पहले</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>कीबोर्ड</translation>
-        </message>
-        <message>
             <source>Where to install</source>
             <translation>कहाँ इंस्टॉल करें</translation>
-        </message>
-        <message>
-            <source>Encryption</source>
-            <translation>एन्क्रिप्शन</translation>
         </message>
         <message>
             <source>Install</source>
@@ -1142,183 +1149,143 @@ There was no output from the command.</source>
             <source>Apps</source>
             <translation>ऐप्स</translation>
         </message>
+        <message>
+            <source>Questions</source>
+            <translation>सवाल</translation>
+        </message>
+        <message>
+            <source>Language and keyboard</source>
+            <translation>भाषा और कीबोर्ड</translation>
+        </message>
+        <message>
+            <source>Terms</source>
+            <translation>शर्तें</translation>
+        </message>
+        <message>
+            <source>This PC</source>
+            <translation>यह PC</translation>
+        </message>
+        <message>
+            <source>Disk password</source>
+            <translation>डिस्क पासवर्ड</translation>
+        </message>
     </context>
     <context>
         <name>check-computer</name>
         <message>
             <source>Windows is using BitLocker</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Windows में BitLocker चालू है</translation>
         </message>
         <message>
-            <source>BitLocker is Windows' own drive encryption. To make room for Wild OS we need to resize the Windows drive, which BitLocker blocks. Pause it in Windows for one restart; Windows switches it back on afterwards.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>BitLocker, Windows का अपना ड्राइव एन्क्रिप्शन है। Wild OS के लिए जगह बनाने के लिए हमें Windows ड्राइव का आकार बदलना होता है, जिसे BitLocker रोकता है। इसे Windows में एक पुनः आरंभ के लिए रोकें; उसके बाद Windows इसे वापस चालू कर देता है।</translation>
-        </message>
-        <message>
-            <source>Restart into Windows and open Settings</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Windows में पुनः आरंभ करें और Settings खोलें</translation>
-        </message>
-        <message>
-            <source>Go to Privacy and security, then Device encryption (or search "Manage BitLocker")</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Privacy &amp; security, फिर Device encryption पर जाएँ (या “Manage BitLocker” खोजें)</translation>
-        </message>
-        <message>
-            <source>Choose Suspend protection, then restart back into this installer</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Suspend protection चुनें, फिर इस इंस्टॉलर में वापस पुनः आरंभ करें</translation>
-        </message>
-        <message>
             <source>Windows Fast Startup is on</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Windows का Fast Startup चालू है</translation>
         </message>
         <message>
-            <source>This Windows setting keeps Windows half-asleep, which can damage files you open from both systems. Turning it off makes Windows start a few seconds slower.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>यह Windows सेटिंग Windows को आधी नींद में रखती है, जिससे वे फ़ाइलें खराब हो सकती हैं जिन्हें आप दोनों सिस्टम से खोलते हैं। इसे बंद करने पर Windows कुछ सेकंड धीमे शुरू होता है।</translation>
-        </message>
-        <message>
-            <source>In Windows, open Control Panel, then Power Options</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Windows में Control Panel खोलें, फिर Power Options</translation>
-        </message>
-        <message>
-            <source>Choose "Choose what the power buttons do"</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>“Choose what the power buttons do” चुनें</translation>
-        </message>
-        <message>
-            <source>Untick "Turn on fast startup" and save</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>“Turn on fast startup” से टिक हटाएँ और सहेजें</translation>
-        </message>
-        <message>
             <source>Secure Boot is on</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Secure Boot चालू है</translation>
         </message>
         <message>
-            <source>Wild OS works with Secure Boot, so you can leave it on.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Wild OS, Secure Boot के साथ काम करता है, इसलिए आप इसे चालू रख सकते हैं।</translation>
-        </message>
-        <message>
             <source>Running on battery</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>बैटरी पर चल रहा है</translation>
         </message>
         <message>
             <source>Plug the computer in before you install. If the battery runs out halfway, Wild OS will not start.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>इंस्टॉल करने से पहले कंप्यूटर को प्लग इन करें। अगर बीच में बैटरी खत्म हो गई, तो Wild OS शुरू नहीं होगा।</translation>
         </message>
         <message>
             <source>Plugged in</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>प्लग इन है</translation>
         </message>
         <message>
-            <source>Keep it plugged in until setup finishes.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>सेटअप पूरा होने तक इसे प्लग इन रखें।</translation>
-        </message>
-        <message>
             <source>Windows did not shut down fully</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Windows पूरी तरह शट डाउन नहीं हुआ</translation>
         </message>
         <message>
-            <source>The Windows drive was left in the middle of something, so it is not safe to resize it yet. Shutting Windows down properly sorts this out.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Windows ड्राइव किसी काम के बीच में छोड़ दी गई थी, इसलिए अभी उसका आकार बदलना सुरक्षित नहीं है। Windows को ठीक से शट डाउन करने पर यह ठीक हो जाता है।</translation>
-        </message>
-        <message>
-            <source>Start Windows and sign in</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Windows शुरू करें और साइन इन करें</translation>
-        </message>
-        <message>
-            <source>Hold Shift while you choose Shut down</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Shut down चुनते समय Shift दबाए रखें</translation>
-        </message>
-        <message>
-            <source>Start this installer again</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>इस इंस्टॉलर को फिर से शुरू करें</translation>
-        </message>
-        <message>
             <source>Enough space</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>पर्याप्त जगह</translation>
         </message>
         <message>
             <source>%1 GB free on Windows (C:). Wild OS needs 40 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>Windows (C:) पर %1 GB खाली है। Wild OS को 40 GB चाहिए।</translation>
         </message>
         <message>
             <source>Secure Boot is off</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Secure Boot बंद है</translation>
         </message>
         <message>
             <source>Wild OS works either way. You don't need to change it.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>Wild OS दोनों तरह से काम करता है। आपको इसे बदलने की ज़रूरत नहीं।</translation>
         </message>
         <message>
-            <source>This computer starts in legacy BIOS mode</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
-            <translation>यह कंप्यूटर लेगेसी BIOS मोड में शुरू होता है</translation>
-        </message>
-        <message>
             <source>Wild OS installs this way too. There is nothing to change.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>Wild OS इस तरह भी इंस्टॉल होता है। कुछ बदलने की ज़रूरत नहीं।</translation>
         </message>
         <message>
             <source>Windows (C:) is nearly full</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Windows (C:) लगभग भर गया है</translation>
         </message>
         <message>
             <source>Windows has %1 GB free. Wild OS needs 40 GB of it to sit alongside Windows.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>Windows में %1 GB खाली है। Windows के साथ रहने के लिए Wild OS को उसमें से 40 GB चाहिए।</translation>
         </message>
         <message>
-            <source>In Windows, open Settings, then System, then Storage</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Windows में Settings खोलें, फिर System, फिर Storage</translation>
-        </message>
-        <message>
-            <source>Use Cleanup recommendations, or move big files to another drive</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Cleanup recommendations का उपयोग करें, या बड़ी फ़ाइलें किसी दूसरी ड्राइव पर ले जाएँ</translation>
-        </message>
-        <message>
-            <source>Restart into this installer when there is 45 GB free</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>45 GB खाली होने पर इस इंस्टॉलर में पुनः आरंभ करें</translation>
-        </message>
-        <message>
             <source>Your %1 GB disk has room. Wild OS needs 40 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>आपकी %1 GB की डिस्क में जगह है। Wild OS को 40 GB चाहिए।</translation>
         </message>
         <message>
             <source>Not enough space</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>पर्याप्त जगह नहीं</translation>
         </message>
         <message>
             <source>Wild OS needs a disk of at least 40 GB. The biggest one here has %1 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>Wild OS को कम से कम 40 GB की डिस्क चाहिए। यहाँ की सबसे बड़ी डिस्क %1 GB की है।</translation>
+        </message>
+        <message>
+            <source>Windows' own drive encryption. Suspend it in Windows so its drive can be made smaller.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Windows का अपना ड्राइव एन्क्रिप्शन। इसे Windows में निलंबित करें ताकि उसकी ड्राइव को छोटा किया जा सके।</translation>
+        </message>
+        <message>
+            <source>It keeps Windows half asleep, which can damage files opened from another system.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>यह Windows को आधी नींद में रखता है, जिससे दूसरे सिस्टम से खोली गई फ़ाइलें खराब हो सकती हैं।</translation>
+        </message>
+        <message>
+            <source>Wild OS works with it, so leave it on.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Wild OS इसके साथ काम करता है, इसलिए इसे चालू रहने दें।</translation>
+        </message>
+        <message>
+            <source>Keep it plugged in until the install finishes.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>इंस्टॉल पूरा होने तक इसे प्लग इन रखें।</translation>
+        </message>
+        <message>
+            <source>Its drive is still marked as in use, so it can't be made smaller yet. Shut Windows down properly first.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>इसकी ड्राइव पर अब भी उपयोग में होने का निशान है, इसलिए इसे अभी छोटा नहीं किया जा सकता। पहले Windows को ठीक से शट डाउन करें।</translation>
+        </message>
+        <message>
+            <source>This PC starts in legacy BIOS mode</source>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
+            <translation>यह PC लेगेसी BIOS मोड में शुरू होता है</translation>
         </message>
     </context>
     <context>
@@ -1328,16 +1295,8 @@ There was no output from the command.</source>
             <translation>अपनी फ़ाइलें सुरक्षित करें</translation>
         </message>
         <message>
-            <source>Wild OS encrypts the whole of its disk space. You will type this password each time the computer starts, before anything else loads.</source>
-            <translation>Wild OS डिस्क की अपनी पूरी जगह को एन्क्रिप्ट करता है। हर बार कंप्यूटर शुरू होने पर, कुछ और लोड होने से पहले आप यह पासवर्ड टाइप करेंगे।</translation>
-        </message>
-        <message>
             <source>Disk password</source>
             <translation>डिस्क पासवर्ड</translation>
-        </message>
-        <message>
-            <source>Use at least 8 characters</source>
-            <translation>कम से कम 8 वर्णों का उपयोग करें</translation>
         </message>
         <message>
             <source>Too short</source>
@@ -1381,24 +1340,40 @@ There was no output from the command.</source>
             <translation>रिकवरी कुंजी बनाएँ</translation>
         </message>
         <message>
-            <source>A one-off code to save or write down, in case you ever forget the password. Recommended.</source>
-            <translation>सहेजने या लिख लेने के लिए एक बार बनने वाला कोड, अगर आप कभी पासवर्ड भूल जाएँ। अनुशंसित।</translation>
+            <source>Wild OS locks its part of the disk with a password you type each time the PC starts.</source>
+            <translation>Wild OS डिस्क के अपने हिस्से को एक पासवर्ड से लॉक करता है, जिसे आप हर बार PC शुरू होने पर टाइप करते हैं।</translation>
         </message>
         <message>
-            <source>Don't encrypt</source>
-            <translation>एन्क्रिप्ट न करें</translation>
+            <source>Encrypt this disk</source>
+            <translation>यह डिस्क एन्क्रिप्ट करें</translation>
         </message>
         <message>
-            <source>Faster to start, but anyone who gets hold of this computer or its disk can read your files. Not recommended.</source>
-            <translation>तेज़ी से शुरू होता है, लेकिन जिसके भी हाथ यह कंप्यूटर या इसकी डिस्क लगे वह आपकी फ़ाइलें पढ़ सकता है। अनुशंसित नहीं।</translation>
+            <source>Recommended. Without the password, nobody can read what is on it.</source>
+            <translation>अनुशंसित। पासवर्ड के बिना कोई भी इस पर मौजूद चीज़ें नहीं पढ़ सकता।</translation>
         </message>
         <message>
-            <source>Your files will not be encrypted. Anyone who has this computer, or takes its disk out, can read them.</source>
-            <translation>आपकी फ़ाइलें एन्क्रिप्ट नहीं की जाएँगी। जिसके पास भी यह कंप्यूटर हो, या जो इसकी डिस्क निकाल ले, वह उन्हें पढ़ सकता है।</translation>
+            <source>Anyone who has this PC, or takes its disk out, can read your files.</source>
+            <translation>जिसके पास भी यह PC हो, या जो इसकी डिस्क निकाल ले, वह आपकी फ़ाइलें पढ़ सकता है।</translation>
         </message>
         <message>
-            <source>If you lose both the password and the recovery key, nobody can get your files back, not even us. That's what keeps them safe.</source>
-            <translation>अगर आप पासवर्ड और रिकवरी कुंजी दोनों खो देते हैं, तो कोई भी आपकी फ़ाइलें वापस नहीं ला सकता, हम भी नहीं। इसी से वे सुरक्षित रहती हैं।</translation>
+            <source>Use at least 8 characters.</source>
+            <translation>कम से कम 8 अक्षर उपयोग करें।</translation>
+        </message>
+        <message>
+            <source>A spare way in if you forget the password. You save it or write it down at the end.</source>
+            <translation>पासवर्ड भूल जाने पर अंदर जाने का अतिरिक्त तरीका। आप इसे अंत में सहेजते या लिखते हैं।</translation>
+        </message>
+        <message>
+            <source>If you lose both the password and the recovery key, nobody can get your files back, not even us.</source>
+            <translation>अगर आप पासवर्ड और रिकवरी कुंजी दोनों खो देते हैं, तो कोई भी आपकी फ़ाइलें वापस नहीं ला सकता, हम भी नहीं।</translation>
+        </message>
+        <message>
+            <source>If you lose the password, nobody can get your files back, not even us.</source>
+            <translation>अगर आप पासवर्ड खो देते हैं, तो कोई भी आपकी फ़ाइलें वापस नहीं ला सकता, हम भी नहीं।</translation>
+        </message>
+        <message>
+            <source>You can't turn encryption on later without installing again.</source>
+            <translation>दोबारा इंस्टॉल किए बिना आप बाद में एन्क्रिप्शन चालू नहीं कर सकते।</translation>
         </message>
     </context>
     <context>
@@ -1408,24 +1383,8 @@ There was no output from the command.</source>
             <translation>Wild OS इंस्टॉल हो गया है</translation>
         </message>
         <message>
-            <source>Restart now. Next you'll create your account and join Wi-Fi.</source>
-            <translation>अभी पुनः आरंभ करें। इसके बाद आप अपना खाता बनाएँगे और Wi-Fi से जुड़ेंगे।</translation>
-        </message>
-        <message>
-            <source>Remove the USB stick, then restart. Next you'll create your account, join Wi-Fi and bring your files across.</source>
-            <translation>USB स्टिक निकालें, फिर पुनः आरंभ करें। इसके बाद आप अपना खाता बनाएँगे, Wi-Fi से जुड़ेंगे और अपनी फ़ाइलें लाएँगे।</translation>
-        </message>
-        <message>
-            <source>Remove the USB stick, then restart. Next you'll create your account and join Wi-Fi.</source>
-            <translation>USB स्टिक निकालें, फिर पुनः आरंभ करें। इसके बाद आप अपना खाता बनाएँगे और Wi-Fi से जुड़ेंगे।</translation>
-        </message>
-        <message>
             <source>Your recovery key</source>
             <translation>आपकी रिकवरी कुंजी</translation>
-        </message>
-        <message>
-            <source>It unlocks the disk if you forget your disk password. This is the only time it is shown, and it is not kept on this computer.</source>
-            <translation>अगर आप अपना डिस्क पासवर्ड भूल जाएँ तो यह डिस्क को अनलॉक करती है। यह केवल इसी बार दिखाई जाती है, और इसे इस कंप्यूटर पर नहीं रखा जाता।</translation>
         </message>
         <message>
             <source>Save to a USB stick</source>
@@ -1436,42 +1395,8 @@ There was no output from the command.</source>
             <translation>मैंने इसे लिख लिया है</translation>
         </message>
         <message>
-            <source>Plug in a USB stick, then press Look again.</source>
-            <translation>USB स्टिक लगाएँ, फिर “फिर से खोजें” दबाएँ।</translation>
-        </message>
-        <message>
-            <source>Save it on:</source>
-            <extracomment>Followed by a button for each USB drive.</extracomment>
-            <translation>इस पर सहेजें:</translation>
-        </message>
-        <message>
-            <source>%1 (%2)</source>
-            <extracomment>The name of a USB drive and its size.</extracomment>
-            <translation>%1 (%2)</translation>
-        </message>
-        <message>
             <source>Look again</source>
             <translation>फिर से खोजें</translation>
-        </message>
-        <message>
-            <source>Cancel</source>
-            <translation>रद्द करें</translation>
-        </message>
-        <message>
-            <source>When the computer starts you'll see a menu to choose Wild OS or Windows.</source>
-            <translation>कंप्यूटर शुरू होने पर आपको Wild OS या Windows चुनने के लिए एक मेनू दिखेगा।</translation>
-        </message>
-        <message>
-            <source>When the computer starts you'll see a menu to choose Wild OS or your other system.</source>
-            <translation>कंप्यूटर शुरू होने पर आपको Wild OS या अपना दूसरा सिस्टम चुनने के लिए एक मेनू दिखेगा।</translation>
-        </message>
-        <message>
-            <source>You wrote down your recovery key. Keep it somewhere other than this computer.</source>
-            <translation>आपने अपनी रिकवरी कुंजी लिख ली है। इसे इस कंप्यूटर से अलग कहीं रखें।</translation>
-        </message>
-        <message>
-            <source>Your recovery key was saved. Keep it somewhere other than this computer.</source>
-            <translation>आपकी रिकवरी कुंजी सहेज ली गई। इसे इस कंप्यूटर से अलग कहीं रखें।</translation>
         </message>
         <message>
             <source>The recovery key could not be added, so only your disk password unlocks the disk.</source>
@@ -1482,12 +1407,109 @@ There was no output from the command.</source>
             <translation>इंस्टॉल पूरा नहीं हुआ</translation>
         </message>
         <message>
-            <source>Something went wrong partway through. The details below show where it stopped.</source>
-            <translation>बीच में कुछ गड़बड़ हो गई। नीचे दिए गए विवरण दिखाते हैं कि यह कहाँ रुका।</translation>
+            <source>One thing before you restart. Keep this key somewhere other than this PC.</source>
+            <translation>पुनः आरंभ करने से पहले एक बात। इस कुंजी को इस PC से अलग कहीं रखें।</translation>
         </message>
         <message>
-            <source>A full log is saved as installation.log in the live session's Home folder.</source>
-            <translation>पूरा लॉग लाइव सत्र के होम फ़ोल्डर में installation.log के रूप में सहेजा गया है।</translation>
+            <source>Restart now. Next you create your account and join Wi-Fi.</source>
+            <translation>अब पुनः आरंभ करें। इसके बाद आप अपना खाता बनाएँगे और Wi-Fi से जुड़ेंगे।</translation>
+        </message>
+        <message>
+            <source>Take the USB stick out, then restart. Next you create your account, join Wi-Fi and bring your files across.</source>
+            <translation>USB स्टिक निकालें, फिर पुनः आरंभ करें। इसके बाद आप अपना खाता बनाएँगे, Wi-Fi से जुड़ेंगे और अपनी फ़ाइलें लाएँगे।</translation>
+        </message>
+        <message>
+            <source>Take the USB stick out, then restart. Next you create your account and join Wi-Fi.</source>
+            <translation>USB स्टिक निकालें, फिर पुनः आरंभ करें। इसके बाद आप अपना खाता बनाएँगे और Wi-Fi से जुड़ेंगे।</translation>
+        </message>
+        <message>
+            <source>It unlocks the disk if you forget your password. This is the only time it is shown.</source>
+            <translation>अगर आप अपना पासवर्ड भूल जाएँ तो यह डिस्क को अनलॉक करती है। यह केवल इसी बार दिखाई जाती है।</translation>
+        </message>
+        <message>
+            <source>%1, plugged in</source>
+            <extracomment>Beside the name of a USB stick. %1 is its size.</extracomment>
+            <translation>%1, लगी हुई है</translation>
+        </message>
+        <message>
+            <source>Save here</source>
+            <translation>यहाँ सहेजें</translation>
+        </message>
+        <message>
+            <source>No USB stick found</source>
+            <translation>कोई USB स्टिक नहीं मिली</translation>
+        </message>
+        <message>
+            <source>Plug one in, other than the one Wild OS is on, then press Look again.</source>
+            <translation>जिस पर Wild OS है, उसके अलावा कोई दूसरी USB स्टिक लगाएँ, फिर “फिर से खोजें” दबाएँ।</translation>
+        </message>
+        <message>
+            <source>You wrote down your recovery key.</source>
+            <translation>आपने अपनी रिकवरी कुंजी लिख ली है।</translation>
+        </message>
+        <message>
+            <source>Your recovery key was saved to the USB stick.</source>
+            <translation>आपकी रिकवरी कुंजी USB स्टिक पर सहेज ली गई।</translation>
+        </message>
+        <message>
+            <source>When the PC starts, a menu lets you choose Wild OS or Windows.</source>
+            <translation>PC शुरू होने पर एक मेनू आपको Wild OS या Windows चुनने देता है।</translation>
+        </message>
+        <message>
+            <source>When the PC starts, a menu lets you choose Wild OS or your other system.</source>
+            <translation>PC शुरू होने पर एक मेनू आपको Wild OS या आपका दूसरा सिस्टम चुनने देता है।</translation>
+        </message>
+        <message>
+            <source>It stopped while preparing the disk. Nothing was added to the start-up menu.</source>
+            <translation>डिस्क तैयार करते समय इंस्टॉल रुक गया। स्टार्टअप मेनू में कुछ नहीं जोड़ा गया।</translation>
+        </message>
+        <message>
+            <source>It stopped while locking the disk with your password. Nothing was added to the start-up menu.</source>
+            <translation>आपके पासवर्ड से डिस्क लॉक करते समय इंस्टॉल रुक गया। स्टार्टअप मेनू में कुछ नहीं जोड़ा गया।</translation>
+        </message>
+        <message>
+            <source>It stopped while copying system files. Nothing was added to the start-up menu.</source>
+            <translation>सिस्टम फ़ाइलें कॉपी करते समय इंस्टॉल रुक गया। स्टार्टअप मेनू में कुछ नहीं जोड़ा गया।</translation>
+        </message>
+        <message>
+            <source>It stopped while applying your choices. Nothing was added to the start-up menu.</source>
+            <translation>आपकी पसंद लागू करते समय इंस्टॉल रुक गया। स्टार्टअप मेनू में कुछ नहीं जोड़ा गया।</translation>
+        </message>
+        <message>
+            <source>It stopped while setting up the start-up menu.</source>
+            <translation>स्टार्टअप मेनू सेट अप करते समय इंस्टॉल रुक गया।</translation>
+        </message>
+        <message>
+            <source>What went wrong</source>
+            <translation>क्या गड़बड़ हुई</translation>
+        </message>
+        <message>
+            <source>What to try</source>
+            <translation>क्या करके देखें</translation>
+        </message>
+        <message>
+            <source>Use a different USB port, or make the stick again on another computer, then start over.</source>
+            <translation>कोई दूसरा USB पोर्ट इस्तेमाल करें, या किसी दूसरे कंप्यूटर पर स्टिक दोबारा बनाएँ, फिर शुरू से शुरू करें।</translation>
+        </message>
+        <message>
+            <source>Start over. If it stops in the same place, ask for help at wildos.io and send the log.</source>
+            <translation>शुरू से शुरू करें। अगर यह उसी जगह रुके, तो wildos.io पर मदद माँगें और लॉग भेजें।</translation>
+        </message>
+        <message>
+            <source>Full details</source>
+            <translation>पूरा विवरण</translation>
+        </message>
+        <message>
+            <source>Saved as installation.log in the Home folder of this session.</source>
+            <translation>इस सत्र के होम फ़ोल्डर में installation.log के रूप में सहेजा गया है।</translation>
+        </message>
+        <message>
+            <source>The log says what the installer did, step by step.</source>
+            <translation>लॉग बताता है कि इंस्टॉलर ने कदम दर कदम क्या किया।</translation>
+        </message>
+        <message>
+            <source>Open the log</source>
+            <translation>लॉग खोलें</translation>
         </message>
     </context>
     <context>
@@ -1549,41 +1571,49 @@ There was no output from the command.</source>
     <context>
         <name>keyboardq</name>
         <message>
-            <source>Choose your keyboard</source>
-            <translation>अपना कीबोर्ड चुनें</translation>
-        </message>
-        <message>
-            <source>We picked this from your language. Try typing below to check it matches the keys on your keyboard.</source>
-            <translation>हमने इसे आपकी भाषा के आधार पर चुना है। नीचे टाइप करके देखें कि यह आपके कीबोर्ड की कुंजियों से मेल खाता है।</translation>
-        </message>
-        <message>
-            <source>Detected from your language</source>
-            <translation>आपकी भाषा से पहचाना गया</translation>
-        </message>
-        <message>
-            <source>For Apple keyboards</source>
-            <translation>Apple कीबोर्ड के लिए</translation>
-        </message>
-        <message>
             <source>Search layouts</source>
             <translation>लेआउट खोजें</translation>
-        </message>
-        <message>
-            <source>Search keyboard layouts</source>
-            <translation>कीबोर्ड लेआउट खोजें</translation>
         </message>
         <message>
             <source>No layout matches "%1"</source>
             <translation>“%1” से कोई लेआउट मेल नहीं खाता</translation>
         </message>
         <message>
-            <source>Try it</source>
-            <translation>इसे आज़माएँ</translation>
+            <source>Choose your language and keyboard</source>
+            <translation>अपनी भाषा और कीबोर्ड चुनें</translation>
         </message>
         <message>
-            <source>Type here, for example %1</source>
+            <source>Wild OS uses these from now on, and after it is installed.</source>
+            <translation>Wild OS अब से इन्हीं का उपयोग करता है, और इंस्टॉल होने के बाद भी।</translation>
+        </message>
+        <message>
+            <source>Language</source>
+            <translation>भाषा</translation>
+        </message>
+        <message>
+            <source>Search languages</source>
+            <translation>भाषाएँ खोजें</translation>
+        </message>
+        <message>
+            <source>No language matches "%1"</source>
+            <translation>“%1” से कोई भाषा मेल नहीं खाती</translation>
+        </message>
+        <message>
+            <source>Keyboard</source>
+            <translation>कीबोर्ड</translation>
+        </message>
+        <message>
+            <source>Try your keys</source>
+            <translation>अपनी कुंजियाँ आज़माएँ</translation>
+        </message>
+        <message>
+            <source>Type a few letters and symbols, for example %1</source>
             <extracomment>%1 is a few characters whose keys differ between layouts.</extracomment>
-            <translation>यहाँ टाइप करें, जैसे %1</translation>
+            <translation>कुछ अक्षर और चिह्न टाइप करें, जैसे %1</translation>
+        </message>
+        <message>
+            <source>Your disk password is typed with this keyboard, so check the symbols you use in it.</source>
+            <translation>आपका डिस्क पासवर्ड इसी कीबोर्ड से टाइप होता है, इसलिए उसमें इस्तेमाल होने वाले चिह्न जाँच लें।</translation>
         </message>
     </context>
     <context>
@@ -1593,21 +1623,8 @@ There was no output from the command.</source>
             <translation>मुफ़्त सॉफ़्टवेयर, बिना किसी वारंटी के</translation>
         </message>
         <message>
-            <source>Wild OS is free and open source. Please read what that means before you install it.</source>
-            <translation>Wild OS मुफ़्त और ओपन सोर्स है। इसे इंस्टॉल करने से पहले कृपया पढ़ लें कि इसका क्या मतलब है।</translation>
-        </message>
-        <message>
-            <source>Language, %1</source>
-            <extracomment>Read out by a screen reader for the button that changes the language; %1 is the one in use.</extracomment>
-            <translation>भाषा, %1</translation>
-        </message>
-        <message>
             <source>Yours to use, copy, change and share</source>
             <translation>उपयोग करने, कॉपी करने, बदलने और साझा करने के लिए आपका</translation>
-        </message>
-        <message>
-            <source>Wild OS is released under the GNU General Public License, version 3 or later. There is no fee and no account.</source>
-            <translation>Wild OS को GNU जनरल पब्लिक लाइसेंस, संस्करण 3 या उसके बाद के संस्करण के तहत जारी किया गया है। कोई शुल्क नहीं है और कोई खाता नहीं चाहिए।</translation>
         </message>
         <message>
             <source>It comes as it is, with no warranty</source>
@@ -1622,10 +1639,6 @@ There was no output from the command.</source>
             <translation>इसे बनाने वाले लोग उत्तरदायी नहीं हैं</translation>
         </message>
         <message>
-            <source>If something goes wrong, including lost files, lost work or a PC that will not start, the Wild OS project and its contributors are not responsible, as far as the law allows.</source>
-            <translation>अगर कुछ गलत हो जाता है, जिसमें खोई हुई फ़ाइलें, खोया हुआ काम या शुरू न होने वाला PC शामिल है, तो जहाँ तक कानून अनुमति देता है, Wild OS प्रोजेक्ट और उसके योगदानकर्ता ज़िम्मेदार नहीं हैं।</translation>
-        </message>
-        <message>
             <source>Back up before you carry on</source>
             <translation>आगे बढ़ने से पहले बैकअप लें</translation>
         </message>
@@ -1638,12 +1651,24 @@ There was no output from the command.</source>
             <translation>पूरा लाइसेंस पढ़ें</translation>
         </message>
         <message>
-            <source>Other software keeps its own terms: Brave, hardware drivers and anything you add from the Store. Windows mode needs your own Windows licence and Microsoft's terms.</source>
-            <translation>दूसरे सॉफ़्टवेयर की अपनी शर्तें रहती हैं: Brave, हार्डवेयर ड्राइवर और Store से आप जो कुछ भी जोड़ें। Windows मोड के लिए आपका अपना Windows लाइसेंस और Microsoft की शर्तें लागू होती हैं।</translation>
+            <source>Wild OS is free and open source. Here is what that means before you install it.</source>
+            <translation>Wild OS मुफ़्त और ओपन सोर्स है। इंस्टॉल करने से पहले जानें कि इसका क्या मतलब है।</translation>
         </message>
         <message>
-            <source>I have read this. I accept that Wild OS comes with no warranty and that I install it at my own risk.</source>
-            <translation>मैंने इसे पढ़ लिया है। मुझे स्वीकार है कि Wild OS बिना किसी वारंटी के मिलता है और इसे इंस्टॉल करने का जोखिम मेरा अपना है।</translation>
+            <source>Released under the GNU General Public License, version 3 or later. No fee and no account.</source>
+            <translation>GNU General Public License, संस्करण 3 या उसके बाद के संस्करण के तहत जारी। कोई शुल्क नहीं और कोई खाता नहीं।</translation>
+        </message>
+        <message>
+            <source>If files or work are lost or a PC will not start, the project and its contributors are not responsible, as far as the law allows.</source>
+            <translation>अगर फ़ाइलें या काम खो जाएँ या कोई PC शुरू न हो, तो कानून जहाँ तक अनुमति देता है, प्रोजेक्ट और उसके योगदानकर्ता ज़िम्मेदार नहीं हैं।</translation>
+        </message>
+        <message>
+            <source>I accept that Wild OS comes with no warranty and that I install it at my own risk.</source>
+            <translation>मुझे स्वीकार है कि Wild OS बिना किसी वारंटी के मिलता है और इसे इंस्टॉल करने का जोखिम मेरा अपना है।</translation>
+        </message>
+        <message>
+            <source>Other software keeps its own terms: Brave, hardware drivers and anything you add from the Store. Windows programs need your own Windows licence and Microsoft's terms.</source>
+            <translation>दूसरे सॉफ़्टवेयर की अपनी शर्तें रहती हैं: Brave, हार्डवेयर ड्राइवर और Store से जोड़ी गई हर चीज़। Windows प्रोग्राम के लिए आपका अपना Windows लाइसेंस और Microsoft की शर्तें ज़रूरी हैं।</translation>
         </message>
     </context>
     <context>
@@ -1685,10 +1710,6 @@ There was no output from the command.</source>
             <translation>ऐप्स</translation>
         </message>
         <message>
-            <source>A few questions. Any answer can be changed later in Settings.</source>
-            <translation>कुछ सवाल। कोई भी जवाब बाद में सेटिंग में बदला जा सकता है।</translation>
-        </message>
-        <message>
             <source>A real copy of Windows runs out of sight. Its programs appear in Start like any other app.</source>
             <translation>Windows की एक असली कॉपी पर्दे के पीछे चलती है। उसके प्रोग्राम किसी भी दूसरे ऐप की तरह प्रारंभ मेनू में दिखते हैं।</translation>
         </message>
@@ -1697,24 +1718,12 @@ There was no output from the command.</source>
             <translation>चुनें कि आपके गेम कहाँ से आते हैं। Wild OS उन्हें इंस्टॉल करता है और उनकी ज़रूरत की चीज़ें चालू करता है।</translation>
         </message>
         <message>
-            <source>Untick anything you don't want. It all stays in the Store.</source>
-            <translation>जो नहीं चाहिए, उससे सही का निशान हटा दें। सब कुछ Store में मिलता रहेगा।</translation>
-        </message>
-        <message>
             <source>Do you want to run Windows programs?</source>
             <translation>क्या आप Windows प्रोग्राम चलाना चाहते हैं?</translation>
         </message>
         <message>
-            <source>Microsoft Office and other Windows programs open beside your other apps, using a real copy of Windows kept in the background.</source>
-            <translation>Microsoft Office और दूसरे Windows प्रोग्राम आपके बाकी ऐप्स के साथ ही खुलते हैं। इसके लिए Windows की एक असली कॉपी बैकग्राउंड में रहती है।</translation>
-        </message>
-        <message>
             <source>This PC has %1 GB of memory and this needs 8 GB, so it can't be turned on here.</source>
             <translation>इस PC में %1 GB मेमोरी है और इसके लिए 8 GB चाहिए, इसलिए इसे यहाँ चालू नहीं किया जा सकता।</translation>
-        </message>
-        <message>
-            <source>Takes about 45 GB of disk, 8 GB of memory and a Windows 11 Pro licence.</source>
-            <translation>इसके लिए लगभग 45 GB डिस्क, 8 GB मेमोरी और Windows 11 Pro का लाइसेंस चाहिए।</translation>
         </message>
         <message>
             <source>Do you want to play games?</source>
@@ -1725,36 +1734,12 @@ There was no output from the command.</source>
             <translation>इस PC को Steam के लिए तैयार करता है। Windows के ज़्यादातर गेम यहाँ Windows के बिना ही चलते हैं।</translation>
         </message>
         <message>
-            <source>Takes a few minutes after install, plus disk space for the games.</source>
-            <translation>इंस्टॉल के बाद कुछ मिनट लगते हैं, और गेम के लिए डिस्क पर जगह चाहिए।</translation>
-        </message>
-        <message>
-            <source>Do you want the Wild OS apps?</source>
-            <translation>क्या आपको Wild OS के ऐप्स चाहिए?</translation>
-        </message>
-        <message>
-            <source>Wild OS comes with its own office apps: Write for documents, Tables for spreadsheets and Slides for presentations, plus Mail, Calendar and Notes. Music, Videos, PDF and Capture come either way.</source>
-            <translation>Wild OS के अपने ऑफ़िस ऐप्स हैं: दस्तावेज़ों के लिए Write, स्प्रेडशीट के लिए Tables और प्रस्तुतियों के लिए Slides, साथ में मेल, कैलेंडर और नोट्स। संगीत, वीडियो, PDF और कैप्चर हर हाल में मिलते हैं।</translation>
-        </message>
-        <message>
-            <source>Yes, all of them</source>
-            <translation>हाँ, सभी</translation>
-        </message>
-        <message>
             <source>Let me choose</source>
             <translation>मैं खुद चुनूँ</translation>
         </message>
         <message>
-            <source>No, keep it bare</source>
-            <translation>नहीं, कम से कम रखें</translation>
-        </message>
-        <message>
             <source>Which browser do you want?</source>
             <translation>आपको कौन-सा ब्राउज़र चाहिए?</translation>
-        </message>
-        <message>
-            <source>Brave is built in and blocks adverts and trackers. Any other is installed when you first sign in and becomes your default.</source>
-            <translation>Brave पहले से मौजूद है और विज्ञापनों व ट्रैकर को रोकता है। कोई दूसरा चुनने पर वह आपके पहली बार साइन इन करते समय इंस्टॉल होता है और आपका डिफ़ॉल्ट बन जाता है।</translation>
         </message>
         <message>
             <source>How should Wild OS run?</source>
@@ -1801,10 +1786,6 @@ There was no output from the command.</source>
             <translation>इस PC के फ़र्मवेयर में बंद है। पहले इसे चालू करना होगा, इसमें एक मिनट लगता है।</translation>
         </message>
         <message>
-            <source>Show me how</source>
-            <translation>तरीका दिखाएँ</translation>
-        </message>
-        <message>
             <source>Windows licence</source>
             <translation>Windows लाइसेंस</translation>
         </message>
@@ -1819,18 +1800,6 @@ There was no output from the command.</source>
         <message>
             <source>This PC came with a Windows licence, so it is used. If it is for Windows Home, you will be asked for a Windows 11 Pro key during setup.</source>
             <translation>यह PC Windows लाइसेंस के साथ आया था, इसलिए वही इस्तेमाल होगा। अगर वह Windows Home का है, तो सेटअप के दौरान आपसे Windows 11 Pro की कुंजी माँगी जाएगी।</translation>
-        </message>
-        <message>
-            <source>No Windows licence was found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
-            <translation>इस PC पर कोई Windows लाइसेंस नहीं मिला। सेटअप के दौरान आपसे Windows 11 Pro की कुंजी माँगी जाएगी।</translation>
-        </message>
-        <message>
-            <source>Disk space</source>
-            <translation>डिस्क पर जगह</translation>
-        </message>
-        <message>
-            <source>About 45 GB, so give Wild OS at least 85 GB when you choose where to install.</source>
-            <translation>लगभग 45 GB, इसलिए इंस्टॉल की जगह चुनते समय Wild OS को कम से कम 85 GB दें।</translation>
         </message>
         <message>
             <source>Your choices</source>
@@ -1865,20 +1834,8 @@ There was no output from the command.</source>
             <translation>मैं इसे बाद में शुरू करूँ</translation>
         </message>
         <message>
-            <source>I accept Microsoft's licence terms for Windows 11</source>
-            <translation>मुझे Windows 11 के लिए Microsoft की लाइसेंस शर्तें स्वीकार हैं</translation>
-        </message>
-        <message>
             <source>I accept Microsoft's licence terms for %1</source>
             <translation>मुझे %1 के लिए Microsoft की लाइसेंस शर्तें स्वीकार हैं</translation>
-        </message>
-        <message>
-            <source>Where do you get your games?</source>
-            <translation>आप अपने गेम कहाँ से लेते हैं?</translation>
-        </message>
-        <message>
-            <source>Steam</source>
-            <translation>Steam</translation>
         </message>
         <message>
             <source>The biggest store. Most Windows games on it run here as they are.</source>
@@ -1893,14 +1850,6 @@ There was no output from the command.</source>
             <translation>दोनों एक ही जगह, Heroic ऐप के ज़रिए।</translation>
         </message>
         <message>
-            <source>Do you play online games with anti-cheat?</source>
-            <translation>क्या आप एंटी-चीट वाले ऑनलाइन गेम खेलते हैं?</translation>
-        </message>
-        <message>
-            <source>Some multiplayer games only start on a PC that can prove it hasn't been tampered with. Saying yes gets this PC ready for them.</source>
-            <translation>कुछ मल्टीप्लेयर गेम सिर्फ़ उसी PC पर शुरू होते हैं जो साबित कर सके कि उसके साथ छेड़छाड़ नहीं हुई है। हाँ चुनने पर यह PC उनके लिए तैयार हो जाता है।</translation>
-        </message>
-        <message>
             <source>Started the modern way</source>
             <translation>नए तरीके से शुरू हुआ</translation>
         </message>
@@ -1911,10 +1860,6 @@ There was no output from the command.</source>
         <message>
             <source>This installer was started in UEFI mode.</source>
             <translation>यह इंस्टॉलर UEFI मोड में शुरू हुआ है।</translation>
-        </message>
-        <message>
-            <source>This installer was started in legacy mode, where anti-cheat can never work. Restart it in UEFI mode first.</source>
-            <translation>यह इंस्टॉलर legacy मोड में शुरू हुआ है, जहाँ एंटी-चीट कभी काम नहीं कर सकता। पहले इसे UEFI मोड में फिर से शुरू करें।</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -1937,16 +1882,98 @@ There was no output from the command.</source>
             <translation>इन गेम के लिए TPM 2.0 चिप चाहिए और इस PC में वह नहीं है।</translation>
         </message>
         <message>
-            <source>Turned on for you: 32-bit support, which Steam and many games need.</source>
-            <translation>आपके लिए चालू किया गया: 32-बिट सपोर्ट, जिसकी ज़रूरत Steam और कई गेम को होती है।</translation>
-        </message>
-        <message>
             <source>No</source>
             <translation>नहीं</translation>
         </message>
         <message>
             <source>Yes</source>
             <translation>हाँ</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>दस्तावेज़</translation>
+        </message>
+        <message>
+            <source>Spreadsheets</source>
+            <translation>स्प्रेडशीट</translation>
+        </message>
+        <message>
+            <source>Presentations</source>
+            <translation>प्रस्तुतियाँ</translation>
+        </message>
+        <message>
+            <source>Email, events, people and tasks</source>
+            <translation>ईमेल, ईवेंट, लोग और कार्य</translation>
+        </message>
+        <message>
+            <source>Quick notes and lists</source>
+            <translation>झटपट नोट्स और सूचियाँ</translation>
+        </message>
+        <message>
+            <source>Five questions. Any answer can be changed later in Settings.</source>
+            <translation>पाँच सवाल। कोई भी जवाब बाद में सेटिंग में बदला जा सकता है।</translation>
+        </message>
+        <message>
+            <source>Turn off anything you don't want. It all stays in the Store.</source>
+            <translation>जो नहीं चाहिए उसे बंद कर दें। सब कुछ Store में मिलता रहेगा।</translation>
+        </message>
+        <message>
+            <source>Such as Microsoft Office, using a real copy of Windows in the background. Takes 45 GB of disk and a Windows 11 Pro licence.</source>
+            <translation>जैसे Microsoft Office, बैकग्राउंड में Windows की एक असली कॉपी के ज़रिए। इसके लिए 45 GB डिस्क और Windows 11 Pro का लाइसेंस चाहिए।</translation>
+        </message>
+        <message>
+            <source>Do you want the Wild OS office apps?</source>
+            <translation>क्या आपको Wild OS के ऑफ़िस ऐप्स चाहिए?</translation>
+        </message>
+        <message>
+            <source>Write, Tables, Slides, Mail and Calendar, and Notes. Music, Videos, PDF and Capture come either way.</source>
+            <translation>Write, Tables, Slides, मेल और कैलेंडर, और नोट्स। संगीत, वीडियो, PDF और कैप्चर दोनों ही स्थितियों में मिलते हैं।</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <extracomment>The choices beside "Do you want the Wild OS office apps?"</extracomment>
+            <translation>सभी</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <extracomment>One of the choices beside "Do you want the Wild OS office apps?"</extracomment>
+            <translation>कोई नहीं</translation>
+        </message>
+        <message>
+            <source>Brave is built in and blocks adverts and trackers.</source>
+            <translation>Brave पहले से मौजूद है और विज्ञापनों व ट्रैकर को रोकता है।</translation>
+        </message>
+        <message>
+            <source>%1 is installed when you first sign in and becomes your default.</source>
+            <translation>%1 आपके पहली बार साइन इन करने पर इंस्टॉल होता है और आपका डिफ़ॉल्ट बन जाता है।</translation>
+        </message>
+        <message>
+            <source>None found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>इस PC पर कोई लाइसेंस नहीं मिला। सेटअप के दौरान आपसे Windows 11 Pro की कुंजी माँगी जाएगी।</translation>
+        </message>
+        <message>
+            <source>Read Microsoft's terms</source>
+            <translation>Microsoft की शर्तें पढ़ें</translation>
+        </message>
+        <message>
+            <source>Online games with anti-cheat</source>
+            <translation>एंटी-चीट वाले ऑनलाइन गेम</translation>
+        </message>
+        <message>
+            <source>Some only start on a PC that can prove it hasn't been tampered with. This gets it ready for them.</source>
+            <translation>कुछ गेम सिर्फ़ उसी PC पर शुरू होते हैं जो साबित कर सके कि उसके साथ छेड़छाड़ नहीं हुई है। इससे यह PC उनके लिए तैयार हो जाता है।</translation>
+        </message>
+        <message>
+            <source>Can this PC do anti-cheat?</source>
+            <translation>क्या यह PC एंटी-चीट चला सकता है?</translation>
+        </message>
+        <message>
+            <source>Anti-cheat can never work in legacy mode. Restart the installer in UEFI mode first.</source>
+            <translation>लेगेसी मोड में एंटी-चीट कभी काम नहीं कर सकता। पहले इंस्टॉलर को UEFI मोड में फिर से शुरू करें।</translation>
+        </message>
+        <message>
+            <source>32-bit support, which Steam and many games need, is turned on for you.</source>
+            <translation>32-बिट सपोर्ट, जिसकी ज़रूरत Steam और कई गेम को होती है, आपके लिए चालू कर दिया गया है।</translation>
         </message>
     </context>
     <context>
@@ -1977,12 +2004,8 @@ There was no output from the command.</source>
         </message>
         <message>
             <source>Settings</source>
-            <extracomment>A step of the install, not the Settings app: the keyboard, language and time zone.</extracomment>
+            <extracomment>A step of the install, not the Settings app: the language, keyboard and the answers given.</extracomment>
             <translation>सेटिंग</translation>
-        </message>
-        <message>
-            <source>Applying your keyboard, language and time zone</source>
-            <translation>आपका कीबोर्ड, भाषा और समय क्षेत्र लागू किए जा रहे हैं</translation>
         </message>
         <message>
             <source>Start-up menu</source>
@@ -2035,46 +2058,6 @@ There was no output from the command.</source>
             <translation>इंस्टॉलेशन की प्रगति</translation>
         </message>
         <message>
-            <source>While you wait</source>
-            <translation>जब तक आप इंतज़ार करते हैं</translation>
-        </message>
-        <message>
-            <source>Secure by default</source>
-            <translation>शुरू से ही सुरक्षित</translation>
-        </message>
-        <message>
-            <source>Your disk is encrypted, and app confinement and kernel hardening are on before you ever sign in.</source>
-            <translation>आपकी डिस्क एन्क्रिप्टेड है, और ऐप कन्फ़ाइनमेंट और कर्नेल हार्डनिंग आपके पहली बार साइन इन करने से पहले ही चालू हैं।</translation>
-        </message>
-        <message>
-            <source>App confinement and kernel hardening are on before you ever sign in. There is nothing to set up.</source>
-            <translation>ऐप कन्फ़ाइनमेंट और कर्नेल हार्डनिंग आपके पहली बार साइन इन करने से पहले ही चालू हैं। कुछ भी सेट अप करने की ज़रूरत नहीं।</translation>
-        </message>
-        <message>
-            <source>Runs Windows apps</source>
-            <translation>Windows ऐप्स चलाता है</translation>
-        </message>
-        <message>
-            <source>Double-click a Windows installer and Wild OS builds a sandbox for it.</source>
-            <translation>किसी Windows इंस्टॉलर पर डबल-क्लिक करें और Wild OS उसके लिए एक सैंडबॉक्स बना देता है।</translation>
-        </message>
-        <message>
-            <source>Your files come too</source>
-            <translation>आपकी फ़ाइलें भी साथ आती हैं</translation>
-        </message>
-        <message>
-            <source>After the restart you can copy documents, photos and bookmarks across from Windows.</source>
-            <translation>पुनः आरंभ के बाद आप Windows से दस्तावेज़, फ़ोटो और बुकमार्क कॉपी कर सकते हैं।</translation>
-        </message>
-        <message>
-            <source>After the restart you can bring documents, photos and bookmarks across from a USB drive or your old computer.</source>
-            <translation>पुनः आरंभ के बाद आप किसी USB ड्राइव या अपने पुराने कंप्यूटर से दस्तावेज़, फ़ोटो और बुकमार्क ला सकते हैं।</translation>
-        </message>
-        <message>
-            <source>What's happening</source>
-            <translation>क्या हो रहा है</translation>
-        </message>
-        <message>
             <source>Off</source>
             <extracomment>Under the "Encryption" step of the install: it was skipped.</extracomment>
             <translation>बंद</translation>
@@ -2099,17 +2082,40 @@ There was no output from the command.</source>
             <extracomment>Under the step that comes after the one the install is at.</extracomment>
             <translation>अगला</translation>
         </message>
+        <message>
+            <source>Applying your language, keyboard and choices</source>
+            <translation>आपकी भाषा, कीबोर्ड और पसंद लागू की जा रही हैं</translation>
+        </message>
+        <message>
+            <source>Everything starts here</source>
+            <translation>सब कुछ यहीं से शुरू होता है</translation>
+        </message>
+        <message>
+            <source>Press the Windows key and type. Start finds apps, files and settings on this PC, and nothing you type leaves it.</source>
+            <translation>Windows कुंजी दबाएँ और टाइप करें। प्रारंभ इस PC पर ऐप्स, फ़ाइलें और सेटिंग खोजता है, और आपका टाइप किया कुछ भी इससे बाहर नहीं जाता।</translation>
+        </message>
+        <message>
+            <source>Mail and calendar, built in</source>
+            <translation>मेल और कैलेंडर, पहले से मौजूद</translation>
+        </message>
+        <message>
+            <source>Add your email accounts once and your messages, events and people are together.</source>
+            <translation>अपने ईमेल खाते एक बार जोड़ें, और आपके संदेश, ईवेंट और लोग एक साथ मिलेंगे।</translation>
+        </message>
+        <message>
+            <source>Open the files you have</source>
+            <translation>अपनी मौजूदा फ़ाइलें खोलें</translation>
+        </message>
+        <message>
+            <source>Tables, Write and Slides open and save Excel, Word and PowerPoint files.</source>
+            <translation>Tables, Write और Slides में Excel, Word और PowerPoint फ़ाइलें खुलती और सहेजी जाती हैं।</translation>
+        </message>
     </context>
     <context>
         <name>summaryq</name>
         <message>
-            <source>this disk, %1</source>
-            <extracomment>Takes the place of %1 in "Alongside Windows on %1", "In place of Windows on %1", "The whole of %1" and "Partitions you set up on %1". Its own %1 is a size such as 500 GB.</extracomment>
-            <translation>इस %1</translation>
-        </message>
-        <message>
             <source>%1, %2</source>
-            <extracomment>The name of a disk and its size. It takes the place of %1 in "Alongside Windows on %1" and the like.</extracomment>
+            <extracomment>The name of a disk and its size.</extracomment>
             <translation>%1 (%2)</translation>
         </message>
         <message>
@@ -2117,17 +2123,9 @@ There was no output from the command.</source>
             <translation>इंस्टॉल के लिए तैयार</translation>
         </message>
         <message>
-            <source>Check everything below. This is the last step before anything on your disk changes.</source>
-            <translation>नीचे सब कुछ जाँच लें। आपकी डिस्क पर कुछ भी बदलने से पहले यह आखिरी चरण है।</translation>
-        </message>
-        <message>
             <source>%1 GB</source>
             <extracomment>A size. GB as people write it: Go in French, for instance.</extracomment>
             <translation>%1 GB</translation>
-        </message>
-        <message>
-            <source>%1, encrypted with your disk password</source>
-            <translation>%1, आपके डिस्क पासवर्ड से एन्क्रिप्टेड</translation>
         </message>
         <message>
             <source>%1, not encrypted</source>
@@ -2139,28 +2137,8 @@ There was no output from the command.</source>
             <translation>कहाँ</translation>
         </message>
         <message>
-            <source>Alongside Windows on %1</source>
-            <translation>%1 डिस्क पर Windows के साथ-साथ</translation>
-        </message>
-        <message>
-            <source>Alongside the other system on %1</source>
-            <translation>%1 डिस्क पर दूसरे सिस्टम के साथ-साथ</translation>
-        </message>
-        <message>
-            <source>Windows</source>
-            <translation>Windows</translation>
-        </message>
-        <message>
             <source>Other system</source>
             <translation>दूसरा सिस्टम</translation>
-        </message>
-        <message>
-            <source>Shrinks to %1. Its files and programs stay exactly as they are.</source>
-            <translation>घटकर %1 हो जाता है। इसकी फ़ाइलें और प्रोग्राम बिल्कुल वैसे ही रहते हैं।</translation>
-        </message>
-        <message>
-            <source>Wild OS</source>
-            <translation>Wild OS</translation>
         </message>
         <message>
             <source>Will erase</source>
@@ -2172,66 +2150,13 @@ There was no output from the command.</source>
             <translation>कुछ नहीं</translation>
         </message>
         <message>
-            <source>In place of Windows on %1</source>
-            <translation>%1 डिस्क पर Windows की जगह</translation>
-        </message>
-        <message>
-            <source>The whole of %1</source>
-            <translation>%1 डिस्क की पूरी जगह</translation>
-        </message>
-        <message>
-            <source>Erased, with all its files and programs.</source>
-            <translation>अपनी सभी फ़ाइलों और प्रोग्राम सहित मिटा दिया जाएगा।</translation>
-        </message>
-        <message>
             <source>Everything on this disk</source>
             <translation>इस डिस्क पर मौजूद सब कुछ</translation>
-        </message>
-        <message>
-            <source>Partitions you set up on %1</source>
-            <translation>%1 डिस्क पर आपके सेट किए गए पार्टिशन</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>कीबोर्ड</translation>
-        </message>
-        <message>
-            <source>Windows %1</source>
-            <extracomment>%1 is a size. Shown in a bar that draws how the disk is shared.</extracomment>
-            <translation>Windows %1</translation>
-        </message>
-        <message>
-            <source>Other system %1</source>
-            <translation>दूसरा सिस्टम %1</translation>
-        </message>
-        <message>
-            <source>Wild OS %1, encrypted</source>
-            <translation>Wild OS %1, एन्क्रिप्टेड</translation>
-        </message>
-        <message>
-            <source>Wild OS %1</source>
-            <translation>Wild OS %1</translation>
         </message>
         <message>
             <source>Change</source>
             <extracomment>A link beside a row of the summary, back to where it was chosen.</extracomment>
             <translation>बदलें</translation>
-        </message>
-        <message>
-            <source>Takes about 10 minutes. Keep the computer plugged in.</source>
-            <translation>लगभग 10 मिनट लगते हैं। कंप्यूटर को प्लग इन रखें।</translation>
-        </message>
-        <message>
-            <source>Takes about 10 minutes. Keep the computer plugged in; you can keep using this trial while it installs.</source>
-            <translation>लगभग 10 मिनट लगते हैं। कंप्यूटर को प्लग इन रखें; इंस्टॉल होने के दौरान आप इस ट्रायल का उपयोग करते रह सकते हैं।</translation>
-        </message>
-        <message>
-            <source>Steam</source>
-            <translation>Steam</translation>
-        </message>
-        <message>
-            <source>Heroic</source>
-            <translation>Heroic</translation>
         </message>
         <message>
             <source>Anti-cheat</source>
@@ -2242,32 +2167,12 @@ There was no output from the command.</source>
             <translation>Windows प्रोग्राम</translation>
         </message>
         <message>
-            <source>%1 and Music, Videos, PDF and Capture, without the office apps</source>
-            <translation>%1 और संगीत, वीडियो, PDF व कैप्चर, ऑफ़िस ऐप्स के बिना</translation>
-        </message>
-        <message>
             <source>%1 and %2 of the 5 office apps</source>
             <translation>%1 और 5 में से %2 ऑफ़िस ऐप्स</translation>
         </message>
         <message>
-            <source>%1 and all the Wild OS apps</source>
-            <translation>%1 और Wild OS के सभी ऐप्स</translation>
-        </message>
-        <message>
             <source>Comes with</source>
             <translation>साथ में</translation>
-        </message>
-        <message>
-            <source>Runs</source>
-            <translation>चलने का तरीका</translation>
-        </message>
-        <message>
-            <source>Light on memory</source>
-            <translation>कम मेमोरी का उपयोग</translation>
-        </message>
-        <message>
-            <source>Full experience</source>
-            <translation>पूरा अनुभव</translation>
         </message>
         <message>
             <source>After you sign in</source>
@@ -2281,44 +2186,107 @@ There was no output from the command.</source>
             <source>Nothing more to set up</source>
             <translation>और कुछ सेट अप नहीं करना है</translation>
         </message>
+        <message>
+            <source>This is the last step before anything on your disk changes.</source>
+            <translation>आपकी डिस्क पर कुछ भी बदलने से पहले यह आखिरी चरण है।</translation>
+        </message>
+        <message>
+            <source>%1, without the office apps</source>
+            <translation>%1, ऑफ़िस ऐप्स के बिना</translation>
+        </message>
+        <message>
+            <source>%1 and all the office apps</source>
+            <translation>%1 और सभी ऑफ़िस ऐप्स</translation>
+        </message>
+        <message>
+            <source>%1, light on memory</source>
+            <extracomment>%1 is what is installed, such as "Brave and all the office apps". "full experience" is how Wild OS runs.</extracomment>
+            <translation>%1, कम मेमोरी का उपयोग</translation>
+        </message>
+        <message>
+            <source>%1, full experience</source>
+            <translation>%1, पूरा अनुभव</translation>
+        </message>
+        <message>
+            <source>Beside Windows, which shrinks to %1</source>
+            <translation>Windows के साथ, जो घटकर %1 हो जाता है</translation>
+        </message>
+        <message>
+            <source>Beside the other system, which shrinks to %1</source>
+            <translation>दूसरे सिस्टम के साथ, जो घटकर %1 हो जाता है</translation>
+        </message>
+        <message>
+            <source>In place of Windows</source>
+            <translation>Windows की जगह</translation>
+        </message>
+        <message>
+            <source>The whole disk</source>
+            <translation>पूरी डिस्क</translation>
+        </message>
+        <message>
+            <source>The partitions you set up</source>
+            <translation>आपके सेट अप किए गए पार्टिशन</translation>
+        </message>
+        <message>
+            <source>%1, encrypted</source>
+            <extracomment>%1 is where Wild OS goes, such as "In place of Windows".</extracomment>
+            <translation>%1, एन्क्रिप्टेड</translation>
+        </message>
+        <message>
+            <source>Including Windows and all its files and programs.</source>
+            <translation>Windows और उसकी सभी फ़ाइलों और प्रोग्राम सहित।</translation>
+        </message>
+        <message>
+            <source>Including the other system and all its files.</source>
+            <translation>दूसरे सिस्टम और उसकी सभी फ़ाइलों सहित।</translation>
+        </message>
+        <message>
+            <source>Language</source>
+            <translation>भाषा</translation>
+        </message>
+        <message>
+            <source>%1, %2 keyboard</source>
+            <extracomment>The language, then the name of a keyboard layout.</extracomment>
+            <translation>%1, %2 कीबोर्ड</translation>
+        </message>
+        <message>
+            <source>Takes about 10 minutes. Keep the PC plugged in.</source>
+            <translation>लगभग 10 मिनट लगते हैं। PC को प्लग इन रखें।</translation>
+        </message>
     </context>
     <context>
         <name>welcomeq</name>
         <message>
-            <source>Before we start</source>
-            <translation>शुरू करने से पहले</translation>
-        </message>
-        <message>
             <source>Checking this computer.</source>
             <translation>इस कंप्यूटर की जाँच हो रही है।</translation>
-        </message>
-        <message>
-            <source>We checked this computer. One thing in Windows needs changing before Wild OS can safely sit alongside it.</source>
-            <translation>हमने इस कंप्यूटर की जाँच की। Windows में एक चीज़ बदलनी होगी, तभी Wild OS सुरक्षित रूप से उसके साथ रह सकता है।</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Two things in Windows need changing before Wild OS can safely sit alongside it.</source>
-            <translation>हमने इस कंप्यूटर की जाँच की। Windows में दो चीज़ें बदलनी होंगी, तभी Wild OS सुरक्षित रूप से उसके साथ रह सकता है।</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Three things in Windows need changing before Wild OS can safely sit alongside it.</source>
-            <translation>हमने इस कंप्यूटर की जाँच की। Windows में तीन चीज़ें बदलनी होंगी, तभी Wild OS सुरक्षित रूप से उसके साथ रह सकता है।</translation>
-        </message>
-        <message>
-            <source>We checked this computer. One thing needs your attention.</source>
-            <translation>हमने इस कंप्यूटर की जाँच की। एक चीज़ पर आपके ध्यान की ज़रूरत है।</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Everything is ready for Wild OS.</source>
-            <translation>हमने इस कंप्यूटर की जाँच की। Wild OS के लिए सब कुछ तैयार है।</translation>
         </message>
         <message>
             <source>Wild OS cannot be installed on this computer</source>
             <translation>Wild OS इस कंप्यूटर पर इंस्टॉल नहीं किया जा सकता</translation>
         </message>
         <message>
-            <source>Show me how</source>
-            <translation>तरीका दिखाएँ</translation>
+            <source>This PC</source>
+            <translation>यह PC</translation>
+        </message>
+        <message>
+            <source>One thing in Windows needs changing before Wild OS can sit beside it. Replacing Windows needs no change.</source>
+            <translation>Wild OS को Windows के साथ रखने से पहले Windows में एक चीज़ बदलनी है। Windows की जगह Wild OS लगाने के लिए कोई बदलाव ज़रूरी नहीं।</translation>
+        </message>
+        <message>
+            <source>Two things in Windows need changing before Wild OS can sit beside it. Replacing Windows needs neither.</source>
+            <translation>Wild OS को Windows के साथ रखने से पहले Windows में दो चीज़ें बदलनी हैं। Windows की जगह Wild OS लगाने के लिए दोनों में से कोई ज़रूरी नहीं।</translation>
+        </message>
+        <message>
+            <source>Three things in Windows need changing before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
+            <translation>Wild OS को Windows के साथ रखने से पहले Windows में तीन चीज़ें बदलनी हैं। Windows की जगह Wild OS लगाने के लिए इनमें से कोई ज़रूरी नहीं।</translation>
+        </message>
+        <message>
+            <source>One thing needs your attention.</source>
+            <translation>एक चीज़ पर आपको ध्यान देना है।</translation>
+        </message>
+        <message>
+            <source>Everything is ready for Wild OS.</source>
+            <translation>Wild OS के लिए सब कुछ तैयार है।</translation>
         </message>
     </context>
 </TS>

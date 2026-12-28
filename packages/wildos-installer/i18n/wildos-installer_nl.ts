@@ -38,24 +38,10 @@ The installer will quit and all changes will be lost.</source>
             <translation>%1 is al op deze schijf geïnstalleerd. Als je het opnieuw installeert, wordt het vervangen, samen met al het andere op de schijf.</translation>
         </message>
         <message>
-            <source>%1 is using %2 of its space</source>
-            <extracomment>%1 is the other system (Windows), %2 a size such as 120 GB.</extracomment>
-            <translation>%1 gebruikt %2 van zijn ruimte</translation>
-        </message>
-        <message>
-            <source>%1, %2</source>
-            <extracomment>%1 is the name of a disk, %2 its size.</extracomment>
-            <translation>%1, %2</translation>
-        </message>
-        <message>
             <source>Bootloader location:</source>
             <comment>@label</comment>
             <extracomment>Wild OS says "Install the boot loader on:" instead. Translate that, not the text above.</extracomment>
             <translation>Installeer het opstartprogramma op:</translation>
-        </message>
-        <message>
-            <source>Choose disks and partitions yourself. For experienced users.</source>
-            <translation>Kies zelf schijven en partities. Voor ervaren gebruikers.</translation>
         </message>
         <message>
             <source>EFI system partition:</source>
@@ -64,57 +50,9 @@ The installer will quit and all changes will be lost.</source>
             <translation>Opstartpartitie:</translation>
         </message>
         <message>
-            <source>Erases the whole disk, %1 and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>Wist de hele schijf, ook %1 en je bestanden. Kopieer alles wat je wilt houden eerst naar een veilige plek.</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk, the %1 already on it and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>Wist de hele schijf, ook de versie van %1 die er al op staat en je bestanden. Kopieer alles wat je wilt houden eerst naar een veilige plek.</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk, the other systems and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>Wist de hele schijf, ook de andere systemen en je bestanden. Kopieer alles wat je wilt houden eerst naar een veilige plek.</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk. Copy anything you want to keep somewhere safe first.</source>
-            <translation>Wist de hele schijf. Kopieer alles wat je wilt houden eerst naar een veilige plek.</translation>
-        </message>
-        <message>
-            <source>Install alongside %1</source>
-            <translation>Installeren naast %1</translation>
-        </message>
-        <message>
-            <source>Install alongside the other systems</source>
-            <translation>Installeren naast de andere systemen</translation>
-        </message>
-        <message>
-            <source>Keeps %1 and all your files. Drag the divider to share the space.</source>
-            <translation>Behoudt %1 en al je bestanden. Sleep de scheidingslijn om de ruimte te verdelen.</translation>
-        </message>
-        <message>
-            <source>Keeps them and all your files. Drag the divider to share the space.</source>
-            <translation>Behoudt ze en al je bestanden. Sleep de scheidingslijn om de ruimte te verdelen.</translation>
-        </message>
-        <message>
             <source>No swap</source>
             <comment>@label</comment>
             <translation>Geen wisselgeheugen</translation>
-        </message>
-        <message>
-            <source>Not available until Windows is shut down fully. See Before we start.</source>
-            <translation>Niet beschikbaar totdat Windows volledig is afgesloten. Zie Voordat we beginnen.</translation>
-        </message>
-        <message>
-            <source>Not available while BitLocker is on in Windows. See Before we start.</source>
-            <translation>Niet beschikbaar zolang BitLocker in Windows aan staat. Zie Voordat we beginnen.</translation>
-        </message>
-        <message>
-            <source>Not available while Windows Fast Startup is on. See Before we start.</source>
-            <translation>Niet beschikbaar zolang Snel opstarten van Windows aan staat. Zie Voordat we beginnen.</translation>
-        </message>
-        <message>
-            <source>Planning to use Windows mode? Give %1 100 GB or more.</source>
-            <translation>Wil je Windows-modus gebruiken? Geef %1 dan 100 GB of meer.</translation>
         </message>
         <message>
             <source>Replace %1 with %2</source>
@@ -124,10 +62,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Replace a partition</source>
             <translation>Een partitie vervangen</translation>
-        </message>
-        <message>
-            <source>Replace everything on this disk</source>
-            <translation>Alles op deze schijf vervangen</translation>
         </message>
         <message>
             <source>Replaces a partition with %1.</source>
@@ -140,18 +74,10 @@ The installer will quit and all changes will be lost.</source>
             <translation>&amp;Schijf</translation>
         </message>
         <message>
-            <source>Something else</source>
-            <translation>Iets anders</translation>
-        </message>
-        <message>
             <source>Swap to file</source>
             <comment>@label</comment>
             <extracomment>Wild OS says "Swap file" instead. Translate that, not the text above.</extracomment>
             <translation>Wisselbestand</translation>
-        </message>
-        <message>
-            <source>There is no other system on this disk, so %1 can use all of it.</source>
-            <translation>Er staat geen ander systeem op deze schijf, dus %1 kan de hele schijf gebruiken.</translation>
         </message>
         <message>
             <source>This storage device already has an operating system on it, but the partition table &lt;strong&gt;%1&lt;/strong&gt; is different from the needed &lt;strong&gt;%2&lt;/strong&gt;.&lt;br/&gt;</source>
@@ -174,33 +100,155 @@ The installer will quit and all changes will be lost.</source>
             <translation>We hebben %1 op deze computer gevonden, maar %2 kan er geen ruimte naast maken. Misschien is er te weinig vrije ruimte of is het vergrendeld met BitLocker.</translation>
         </message>
         <message>
-            <source>We found %1 on this computer. To keep it, first change the Windows settings listed in Before we start.</source>
-            <translation>We hebben %1 op deze computer gevonden. Als je het wilt houden, wijzig dan eerst de Windows-instellingen die bij Voordat we beginnen staan.</translation>
-        </message>
-        <message>
-            <source>We found %1 on this computer. You can keep it and choose which one to use each time you start up.</source>
-            <translation>We hebben %1 op deze computer gevonden. Je kunt het houden en elke keer bij het opstarten kiezen welk systeem je gebruikt.</translation>
-        </message>
-        <message>
             <source>We found other systems on this computer, but %1 cannot make room beside them.</source>
             <translation>We hebben andere systemen op deze computer gevonden, maar %1 kan er geen ruimte naast maken.</translation>
-        </message>
-        <message>
-            <source>We found other systems on this computer. You can keep them and choose which one to use each time you start up.</source>
-            <translation>We hebben andere systemen op deze computer gevonden. Je kunt ze houden en elke keer bij het opstarten kiezen welk systeem je gebruikt.</translation>
         </message>
         <message>
             <source>Where should %1 go?</source>
             <translation>Waar moet %1 komen?</translation>
         </message>
         <message>
-            <source>Windows needs 40 GB free for this. See Before we start.</source>
-            <translation>Hiervoor heeft Windows 40 GB vrije ruimte nodig. Zie Voordat we beginnen.</translation>
+            <source>another system</source>
+            <extracomment>Takes the place of a name such as Windows in "Keep %1 and add %2", "Replace %1 with %2" and "We found %1 on this computer".</extracomment>
+            <translation>een ander systeem</translation>
         </message>
         <message>
-            <source>another system</source>
-            <extracomment>Takes the place of a name such as Windows in "Install alongside %1", "Replace %1 with %2" and "We found %1 on this computer".</extracomment>
-            <translation>een ander systeem</translation>
+            <source>%1 and Windows programs need %2. Give %1 more room, or turn Windows programs off in Your setup.</source>
+            <translation>%1 en Windows-programma's hebben %2 nodig. Geef %1 meer ruimte of schakel Windows-programma's uit bij Jouw installatie.</translation>
+        </message>
+        <message>
+            <source>%1 gets %2 for itself and Windows programs, and %3 for your files.</source>
+            <extracomment>%1 is Wild OS, %2 and %3 are sizes.</extracomment>
+            <translation>%1 krijgt %2 voor zichzelf en Windows-programma's, en %3 voor je bestanden.</translation>
+        </message>
+        <message>
+            <source>%1 gets %2 for itself, and %3 for your files.</source>
+            <extracomment>%1 is Wild OS, %2 and %3 are sizes.</extracomment>
+            <translation>%1 krijgt %2 voor zichzelf, en %3 voor je bestanden.</translation>
+        </message>
+        <message>
+            <source>%1 gets the whole disk. %2 and every file on it are erased.</source>
+            <extracomment>%1 is Wild OS, %2 the other system (Windows).</extracomment>
+            <translation>%1 krijgt de hele schijf. %2 en alle bestanden daarvan worden gewist.</translation>
+        </message>
+        <message>
+            <source>%1 gets the whole disk. The other systems and every file on them are erased.</source>
+            <translation>%1 krijgt de hele schijf. De andere systemen en alle bestanden daarop worden gewist.</translation>
+        </message>
+        <message>
+            <source>%1 keeps %2 and uses %3 today.</source>
+            <extracomment>%1 is the other system (Windows), %2 and %3 are sizes.</extracomment>
+            <translation>%1 houdt %2 en gebruikt nu %3.</translation>
+        </message>
+        <message>
+            <source>%1 needs %2. Give it more room.</source>
+            <translation>%1 heeft %2 nodig. Geef het meer ruimte.</translation>
+        </message>
+        <message>
+            <source>Choose partitions and what each is for. For experienced users.</source>
+            <translation>Kies partities en waar elke partitie voor is. Voor ervaren gebruikers.</translation>
+        </message>
+        <message>
+            <source>Everything on the disk is erased, the %1 already on it and your files included.</source>
+            <translation>Alles op de schijf wordt gewist, ook %1 dat er al op staat en je bestanden.</translation>
+        </message>
+        <message>
+            <source>Everything on the disk is erased.</source>
+            <translation>Alles op de schijf wordt gewist.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased, including %1 and every file and program on it. Copy anything you want to keep first.</source>
+            <translation>Alles op deze schijf wordt gewist, ook %1 en alle bestanden en programma's die erop staan. Kopieer eerst alles wat je wilt houden.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased, including %1 and the %2 of files and programs on it. Copy anything you want to keep first.</source>
+            <translation>Alles op deze schijf wordt gewist, ook %1 en de %2 aan bestanden en programma's die erop staan. Kopieer eerst alles wat je wilt houden.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased.</source>
+            <translation>Alles op deze schijf wordt gewist.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased. Copy anything you want to keep first.</source>
+            <translation>Alles op deze schijf wordt gewist. Kopieer eerst alles wat je wilt houden.</translation>
+        </message>
+        <message>
+            <source>Half each</source>
+            <extracomment>Both systems get half of the disk. One of three choices side by side, so keep it short.</extracomment>
+            <translation>Ieder de helft</translation>
+        </message>
+        <message>
+            <source>How much should %1 get?</source>
+            <translation>Hoeveel moet %1 krijgen?</translation>
+        </message>
+        <message>
+            <source>Keep %1 and add %2</source>
+            <extracomment>%1 is the other system (Windows), %2 is Wild OS.</extracomment>
+            <translation>%1 houden en %2 toevoegen</translation>
+        </message>
+        <message>
+            <source>Keep the other systems and add %1</source>
+            <translation>De andere systemen houden en %1 toevoegen</translation>
+        </message>
+        <message>
+            <source>Not available until Windows has 40 GB free. See This PC.</source>
+            <translation>Niet beschikbaar totdat Windows 40 GB vrij heeft. Zie Deze pc.</translation>
+        </message>
+        <message>
+            <source>Not available until the Windows settings on This PC are changed.</source>
+            <translation>Niet beschikbaar totdat de Windows-instellingen bij Deze pc zijn gewijzigd.</translation>
+        </message>
+        <message>
+            <source>Nothing is erased.</source>
+            <translation>Er wordt niets gewist.</translation>
+        </message>
+        <message>
+            <source>Recommended, %1</source>
+            <extracomment>%1 is a size. One of three choices side by side, so keep it short.</extracomment>
+            <translation>Aanbevolen, %1</translation>
+        </message>
+        <message>
+            <source>Set up disks yourself</source>
+            <translation>Schijven zelf instellen</translation>
+        </message>
+        <message>
+            <source>Smallest, %1</source>
+            <extracomment>%1 is a size. One of three choices side by side, so keep it short.</extracomment>
+            <translation>Kleinste, %1</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with %2 on it.</source>
+            <extracomment>%1 is a size, %2 the other system (Windows).</extracomment>
+            <translation>Deze pc heeft één schijf van %1 met %2 erop.</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with no other system on it.</source>
+            <translation>Deze pc heeft één schijf van %1 zonder ander systeem erop.</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with other systems on it.</source>
+            <translation>Deze pc heeft één schijf van %1 met andere systemen erop.</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with %2 on it.</source>
+            <extracomment>%1 is a size, %2 the other system (Windows).</extracomment>
+            <translation>Dit is een schijf van %1 met %2 erop.</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with no other system on it.</source>
+            <translation>Dit is een schijf van %1 zonder ander systeem erop.</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with other systems on it.</source>
+            <translation>Dit is een schijf van %1 met andere systemen erop.</translation>
+        </message>
+        <message>
+            <source>Use the whole disk</source>
+            <translation>De hele schijf gebruiken</translation>
+        </message>
+        <message>
+            <source>You pick which to use each time the PC starts. Nothing is erased.</source>
+            <translation>Elke keer dat de pc opstart, kies je welk systeem je gebruikt. Er wordt niets gewist.</translation>
         </message>
     </context>
     <context>
@@ -245,11 +293,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>%1 MB</translation>
         </message>
         <message>
-            <source>%1, %2. Nothing changes until you press Install.</source>
-            <extracomment>%1 is the name of a disk, %2 its size. Install is the button's word, as in the footer.</extracomment>
-            <translation>%1, %2. Er verandert niets totdat je op Installeren drukt.</translation>
-        </message>
-        <message>
             <source>%1, encrypted</source>
             <extracomment>%1 is a file system such as Btrfs.</extracomment>
             <translation>%1, versleuteld</translation>
@@ -264,10 +307,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>&lt;b&gt;Wordt gewist: %1.&lt;/b&gt;</translation>
         </message>
         <message>
-            <source>&lt;b&gt;Will erase: nothing.&lt;/b&gt;</source>
-            <translation>&lt;b&gt;Wordt gewist: niets.&lt;/b&gt;</translation>
-        </message>
-        <message>
             <source>Add partition</source>
             <translation>Partitie toevoegen</translation>
         </message>
@@ -278,10 +317,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Choose what it is for</source>
             <translation>Kies waar het voor is</translation>
-        </message>
-        <message>
-            <source>Choose what this partition is for.</source>
-            <translation>Kies waar deze partitie voor is.</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -327,17 +362,9 @@ The installer will quit and all changes will be lost.</source>
             <translation>Nieuwe partitie</translation>
         </message>
         <message>
-            <source>No partition picked</source>
-            <translation>Geen partitie gekozen</translation>
-        </message>
-        <message>
             <source>Other partition (%1)</source>
             <extracomment>%1 is a file system such as ext4.</extracomment>
             <translation>Andere partitie (%1)</translation>
-        </message>
-        <message>
-            <source>Pick a partition in the list or on the map, or add one in free space.</source>
-            <translation>Kies een partitie in de lijst of op de kaart, of voeg er een toe in de vrije ruimte.</translation>
         </message>
         <message>
             <source>Set up disks yourself</source>
@@ -359,11 +386,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Undo all changes</source>
             <translation>Alle wijzigingen ongedaan maken</translation>
-        </message>
-        <message>
-            <source>Use for</source>
-            <extracomment>The heading over a partition's roles: Wild OS system, Your files, Swap and so on.</extracomment>
-            <translation>Gebruiken voor</translation>
         </message>
         <message>
             <source>Uses the same password as the system</source>
@@ -397,10 +419,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>Windows en de bijbehorende bestanden blijven zoals ze zijn.</translation>
         </message>
         <message>
-            <source>Windows and its files. To make room beside it, go back and choose Install alongside Windows, or delete it here to erase it.</source>
-            <translation>Windows en de bijbehorende bestanden. Als je er ruimte naast wilt maken, ga dan terug en kies Installeren naast Windows. Of verwijder de partitie hier om Windows te wissen.</translation>
-        </message>
-        <message>
             <source>Windows data</source>
             <translation>Windows-gegevens</translation>
         </message>
@@ -419,10 +437,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Wipes what is on it and starts afresh</source>
             <translation>Wist wat erop staat en begint opnieuw</translation>
-        </message>
-        <message>
-            <source>Your files</source>
-            <translation>Je bestanden</translation>
         </message>
         <message>
             <source>Your files (Home)</source>
@@ -454,12 +468,69 @@ The installer will quit and all changes will be lost.</source>
             <source>used when memory is full, encrypted</source>
             <translation>gebruikt als het geheugen vol is, versleuteld</translation>
         </message>
-    </context>
-    <context>
-        <name>DiskMapView</name>
+        <message>
+            <source>%1 used</source>
+            <extracomment>%1 is a size. How full a part of the disk is.</extracomment>
+            <translation>%1 gebruikt</translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <extracomment>%1 is the size of a part of the disk, %2 what is on it, such as "NTFS, encrypted" or "148 GB used".</extracomment>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>Choose what each part of the disk is for.</source>
+            <translation>Kies waar elk deel van de schijf voor is.</translation>
+        </message>
+        <message>
+            <source>Choose what the new partition is for.</source>
+            <translation>Kies waar de nieuwe partitie voor is.</translation>
+        </message>
         <message>
             <source>Free space</source>
             <translation>Vrije ruimte</translation>
+        </message>
+        <message>
+            <source>Keep as it is</source>
+            <extracomment>On a part of the disk this install leaves alone.</extracomment>
+            <translation>Zo laten</translation>
+        </message>
+        <message>
+            <source>New</source>
+            <extracomment>On a partition that this install will make.</extracomment>
+            <translation>Nieuw</translation>
+        </message>
+        <message>
+            <source>Pick one part of the disk for the Wild OS system.</source>
+            <translation>Kies één deel van de schijf voor het systeem van Wild OS.</translation>
+        </message>
+        <message>
+            <source>Size in GB</source>
+            <translation>Grootte in GB</translation>
+        </message>
+        <message>
+            <source>Use %1 for</source>
+            <extracomment>The name of a menu, for a screen reader. %1 is a part of the disk such as Free space.</extracomment>
+            <translation>%1 gebruiken voor</translation>
+        </message>
+        <message>
+            <source>Wild OS wants %1 for its system. This works, but it may fill up.</source>
+            <translation>Wild OS wil %1 voor het systeem. Dit werkt, maar het kan vol raken.</translation>
+        </message>
+        <message numerus="yes">
+            <source>Will erase nothing, and create %n new partition(s).</source>
+            <translation>
+                <numerusform>Er wordt niets gewist en er wordt %n nieuwe partitie gemaakt.</numerusform>
+                <numerusform>Er wordt niets gewist en er worden %n nieuwe partities gemaakt.</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Will erase nothing.</source>
+            <translation>Er wordt niets gewist.</translation>
+        </message>
+        <message>
+            <source>Windows and its files. To make room beside it, go back and choose Keep Windows and add Wild OS, or delete it here to erase it.</source>
+            <translation>Windows en de bijbehorende bestanden. Als je er ruimte naast wilt maken, ga dan terug en kies Windows houden en Wild OS toevoegen. Of verwijder de partitie hier om Windows te wissen.</translation>
         </message>
     </context>
     <context>
@@ -485,7 +556,7 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>HelpWindow</name>
+        <name>HelpPanel</name>
         <message>
             <source>Help with installing</source>
             <translation>Hulp bij het installeren</translation>
@@ -495,20 +566,28 @@ The installer will quit and all changes will be lost.</source>
             <translation>Installeren duurt ongeveer 10 minuten. Er verandert niets op je schijf totdat je in de laatste stap op Installeren drukt, dus je kunt eerst rustig rondkijken.</translation>
         </message>
         <message>
-            <source>Before we start</source>
-            <translation>Voordat we beginnen</translation>
-        </message>
-        <message>
-            <source>Checks this computer. Amber cards are Windows settings to change in Windows before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
-            <translation>Controleert deze computer. Oranje kaarten zijn Windows-instellingen die je in Windows moet wijzigen voordat Wild OS ernaast kan staan. Als je Windows vervangt, is dat allemaal niet nodig.</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>Toetsenbord</translation>
+            <source>Language and keyboard</source>
+            <translation>Taal en toetsenbord</translation>
         </message>
         <message>
             <source>Pick the layout printed on your keys and try it in the box. It matters for the disk password, which you type before anything else loads.</source>
             <translation>Kies de indeling die op je toetsen staat en probeer die uit in het vak. Dit is belangrijk voor het schijfwachtwoord, dat je typt voordat er iets anders wordt geladen.</translation>
+        </message>
+        <message>
+            <source>This PC</source>
+            <translation>Deze pc</translation>
+        </message>
+        <message>
+            <source>Checks this computer. An amber mark is a setting to change in Windows before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
+            <translation>Controleert deze computer. Een oranje markering is een instelling die je in Windows moet wijzigen voordat Wild OS ernaast kan staan. Als je Windows vervangt, is dat niet nodig.</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Jouw installatie</translation>
+        </message>
+        <message>
+            <source>A few questions about how you will use this PC. Anything you skip can be set up later in Settings.</source>
+            <translation>Een paar vragen over hoe je deze pc gaat gebruiken. Wat je overslaat, kun je later instellen in Instellingen.</translation>
         </message>
         <message>
             <source>Where to install</source>
@@ -519,48 +598,96 @@ The installer will quit and all changes will be lost.</source>
             <translation>Houd Windows en deel de schijf, vervang Windows of stel zelf partities in.</translation>
         </message>
         <message>
-            <source>Encryption</source>
-            <translation>Versleuteling</translation>
+            <source>Disk password</source>
+            <translation>Schijfwachtwoord</translation>
         </message>
         <message>
-            <source>Your disk password locks everything when the computer is off. The recovery key is a spare way in, in case you forget the password.</source>
-            <translation>Je schijfwachtwoord vergrendelt alles wanneer de computer uit staat. De herstelsleutel is een reservemanier om erin te komen, voor het geval je het wachtwoord vergeet.</translation>
+            <source>Locks everything when the computer is off. The recovery key is a spare way in, in case you forget it.</source>
+            <translation>Vergrendelt alles als de computer uit staat. Met de herstelsleutel kom je er toch in als je het wachtwoord vergeet.</translation>
         </message>
         <message>
             <source>Afterwards</source>
             <translation>Daarna</translation>
         </message>
         <message>
-            <source>When the computer restarts, Wild OS asks for your name and account, Wi-Fi and where you are, and can bring your files across from Windows.</source>
-            <translation>Als de computer opnieuw opstart, vraagt Wild OS om je naam en account, Wi-Fi en waar je bent, en kan het je bestanden uit Windows overzetten.</translation>
+            <source>When the computer restarts, Wild OS asks for your region, Wi-Fi and account, and can bring your files across from Windows.</source>
+            <translation>Als de computer opnieuw opstart, vraagt Wild OS om je regio, Wi-Fi en account. Je kunt dan ook je bestanden uit Windows meenemen.</translation>
         </message>
         <message>
             <source>Which one is right for me?</source>
             <translation>Welke past bij mij?</translation>
         </message>
         <message>
-            <source>Install alongside Windows</source>
-            <translation>Installeren naast Windows</translation>
+            <source>Keep Windows and add Wild OS</source>
+            <translation>Windows houden en Wild OS toevoegen</translation>
         </message>
         <message>
             <source>Best if you still need Windows now and then. Both stay on the disk, and each time you switch on you pick which one starts. Windows keeps its files, and the space you give Wild OS comes from Windows' free space.</source>
             <translation>Het beste als je Windows af en toe nog nodig hebt. Beide blijven op de schijf en elke keer dat je de computer aanzet, kies je welke start. Windows houdt zijn bestanden, en de ruimte die je Wild OS geeft, komt uit de vrije ruimte van Windows.</translation>
         </message>
         <message>
-            <source>Replace Windows</source>
-            <translation>Windows vervangen</translation>
+            <source>Replace Windows with Wild OS</source>
+            <translation>Windows vervangen door Wild OS</translation>
         </message>
         <message>
             <source>Best if you are done with Windows. Everything on the disk is erased, so copy your files to a USB drive or online storage first. Wild OS gets the whole disk.</source>
             <translation>Het beste als je klaar bent met Windows. Alles op de schijf wordt gewist, dus kopieer je bestanden eerst naar een USB-station of onlineopslag. Wild OS krijgt de hele schijf.</translation>
         </message>
         <message>
-            <source>Something else</source>
-            <translation>Iets anders</translation>
+            <source>Set up disks yourself</source>
+            <translation>Schijven zelf instellen</translation>
         </message>
         <message>
             <source>For people who know partitions: decide what each part of the disk is for, its size and whether it is encrypted.</source>
             <translation>Voor mensen die verstand hebben van partities: bepaal waar elk deel van de schijf voor is, hoe groot het is en of het wordt versleuteld.</translation>
+        </message>
+        <message>
+            <source>Turning on virtualisation</source>
+            <translation>Virtualisatie inschakelen</translation>
+        </message>
+        <message>
+            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
+            <translation>Windows-programma's draaien in een kopie van Windows die de virtualisatie van de processor nodig heeft. Dat is een instelling in de firmware van de pc, het menu dat verschijnt voordat er iets start. Als je dit inschakelt, verandert er verder niets.</translation>
+        </message>
+        <message>
+            <source>What it is called</source>
+            <translation>Hoe het heet</translation>
+        </message>
+        <message>
+            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
+            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V of SVM Mode. Je vindt het meestal onder Advanced, CPU Configuration of Security.</translation>
+        </message>
+        <message>
+            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
+            <translation>Start de computer opnieuw op. Druk tijdens het opstarten op de toets die voor Setup of BIOS wordt getoond, vaak F2, Delete, F10 of Esc.</translation>
+        </message>
+        <message>
+            <source>Find the virtualisation setting and set it to Enabled.</source>
+            <translation>Zoek de instelling voor virtualisatie en zet die op Enabled.</translation>
+        </message>
+        <message>
+            <source>Save and exit, usually with F10, and start this installer again.</source>
+            <translation>Sla op en sluit af, meestal met F10, en start dit installatieprogramma opnieuw.</translation>
+        </message>
+        <message>
+            <source>Starting the installer in UEFI mode</source>
+            <translation>Het installatieprogramma starten in UEFI-modus</translation>
+        </message>
+        <message>
+            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
+            <translation>Dit installatieprogramma is op de oude manier gestart, in de oude BIOS-modus (legacy). Wild OS kun je zo prima installeren, maar games met anti-cheat hebben een pc nodig die op de moderne manier start: UEFI, met Secure Boot.</translation>
+        </message>
+        <message>
+            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
+            <translation>Start de computer opnieuw op met de USB-stick erin. Druk tijdens het opstarten op de toets voor het opstartmenu, vaak F12, F11, F8 of Esc.</translation>
+        </message>
+        <message>
+            <source>Pick the USB stick's entry that starts with UEFI.</source>
+            <translation>Kies de vermelding van de USB-stick die met UEFI begint.</translation>
+        </message>
+        <message>
+            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
+            <translation>Is er geen UEFI-vermelding, open dan de firmware-instellingen (vaak F2 of Delete), schakel CSM of Legacy Support uit, sla op en probeer het opnieuw.</translation>
         </message>
         <message>
             <source>Pausing BitLocker in Windows</source>
@@ -687,64 +814,12 @@ The installer will quit and all changes will be lost.</source>
             <translation>Start iets sneller, maar iedereen die je computer heeft, kan je bestanden lezen.</translation>
         </message>
         <message>
-            <source>Got it</source>
-            <translation>Begrepen</translation>
+            <source>The installer's log</source>
+            <translation>Installatielogboek</translation>
         </message>
         <message>
-            <source>Your setup</source>
-            <translation>Jouw installatie</translation>
-        </message>
-        <message>
-            <source>A few questions about how you will use this PC. Each yes adds a screen with the details. Anything you skip can be set up later in Settings.</source>
-            <translation>Een paar vragen over hoe je deze pc gaat gebruiken. Elke ja voegt een scherm met de details toe. Alles wat je overslaat, kun je later instellen in Instellingen.</translation>
-        </message>
-        <message>
-            <source>Turning on virtualisation</source>
-            <translation>Virtualisatie inschakelen</translation>
-        </message>
-        <message>
-            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
-            <translation>Windows-programma's draaien in een kopie van Windows die de virtualisatie van de processor nodig heeft. Dat is een instelling in de firmware van de pc, het menu dat verschijnt voordat er iets start. Als je dit inschakelt, verandert er verder niets.</translation>
-        </message>
-        <message>
-            <source>What it is called</source>
-            <translation>Hoe het heet</translation>
-        </message>
-        <message>
-            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
-            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V of SVM Mode. Je vindt het meestal onder Advanced, CPU Configuration of Security.</translation>
-        </message>
-        <message>
-            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
-            <translation>Start de computer opnieuw op. Druk tijdens het opstarten op de toets die voor Setup of BIOS wordt getoond, vaak F2, Delete, F10 of Esc.</translation>
-        </message>
-        <message>
-            <source>Find the virtualisation setting and set it to Enabled.</source>
-            <translation>Zoek de instelling voor virtualisatie en zet die op Enabled.</translation>
-        </message>
-        <message>
-            <source>Save and exit, usually with F10, and start this installer again.</source>
-            <translation>Sla op en sluit af, meestal met F10, en start dit installatieprogramma opnieuw.</translation>
-        </message>
-        <message>
-            <source>Starting the installer in UEFI mode</source>
-            <translation>Het installatieprogramma starten in UEFI-modus</translation>
-        </message>
-        <message>
-            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
-            <translation>Dit installatieprogramma is op de oude manier gestart, in de oude BIOS-modus (legacy). Wild OS kun je zo prima installeren, maar games met anti-cheat hebben een pc nodig die op de moderne manier start: UEFI, met Secure Boot.</translation>
-        </message>
-        <message>
-            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
-            <translation>Start de computer opnieuw op met de USB-stick erin. Druk tijdens het opstarten op de toets voor het opstartmenu, vaak F12, F11, F8 of Esc.</translation>
-        </message>
-        <message>
-            <source>Pick the USB stick's entry that starts with UEFI.</source>
-            <translation>Kies de vermelding van de USB-stick die met UEFI begint.</translation>
-        </message>
-        <message>
-            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
-            <translation>Is er geen UEFI-vermelding, open dan de firmware-instellingen (vaak F2 of Delete), schakel CSM of Legacy Support uit, sla op en probeer het opnieuw.</translation>
+            <source>Close</source>
+            <translation>Sluiten</translation>
         </message>
     </context>
     <context>
@@ -792,25 +867,6 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>LanguageWindow</name>
-        <message>
-            <source>Choose your language</source>
-            <translation>Kies je taal</translation>
-        </message>
-        <message>
-            <source>Search languages</source>
-            <translation>Talen zoeken</translation>
-        </message>
-        <message>
-            <source>No language matches "%1"</source>
-            <translation>Geen taal gevonden voor “%1”</translation>
-        </message>
-        <message>
-            <source>Done</source>
-            <translation>Klaar</translation>
-        </message>
-    </context>
-    <context>
         <name>LicenceWindow</name>
         <message>
             <source>GNU General Public License</source>
@@ -846,24 +902,16 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>PartitionRowsView</name>
-        <message>
-            <source>Keep as is</source>
-            <extracomment>On a partition this install leaves alone.</extracomment>
-            <translation>Zo laten</translation>
-        </message>
-        <message>
-            <source>New</source>
-            <extracomment>On a partition that this install will make.</extracomment>
-            <translation>Nieuw</translation>
-        </message>
-    </context>
-    <context>
         <name>PartitionSplitterWidget</name>
         <message>
             <source>%1 GB</source>
             <extracomment>A size. GB as people write it: Go in French, for instance.</extracomment>
             <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>Space kept for %1</source>
+            <extracomment>The name of a slider, for a screen reader. %1 is the other system (Windows).</extracomment>
+            <translation>Ruimte die %1 houdt</translation>
         </message>
     </context>
     <context>
@@ -969,15 +1017,10 @@ Er was geen uitvoer van de opdracht.</translation>
         </message>
     </context>
     <context>
-        <name>WSwitch</name>
+        <name>WCheck</name>
         <message>
-            <source>On</source>
-            <extracomment>The state of a switch.</extracomment>
-            <translation>Aan</translation>
-        </message>
-        <message>
-            <source>Off</source>
-            <translation>Uit</translation>
+            <source>Show me how</source>
+            <translation>Laat zien hoe</translation>
         </message>
     </context>
     <context>
@@ -987,40 +1030,8 @@ Er was geen uitvoer van de opdracht.</translation>
             <translation>Er is nog niets op deze pc veranderd.</translation>
         </message>
         <message>
-            <source>You can still replace Windows completely without changing anything.</source>
-            <translation>Je kunt Windows nog steeds volledig vervangen zonder iets te wijzigen.</translation>
-        </message>
-        <message>
-            <source>You can add more layouts later in Settings.</source>
-            <translation>Je kunt later meer indelingen toevoegen in Instellingen.</translation>
-        </message>
-        <message>
-            <source>Every partition must have a role before you can continue.</source>
-            <translation>Elke partitie moet een rol hebben voordat je kunt doorgaan.</translation>
-        </message>
-        <message>
-            <source>Nothing changes on your disk until you press Install on the last step.</source>
-            <translation>Er verandert niets op je schijf totdat je in de laatste stap op Installeren drukt.</translation>
-        </message>
-        <message>
-            <source>You will create your account after the restart.</source>
-            <translation>Je maakt je account na het opnieuw opstarten.</translation>
-        </message>
-        <message>
             <source>Nothing has changed yet.</source>
             <translation>Er is nog niets veranderd.</translation>
-        </message>
-        <message>
-            <source>Windows stays exactly as it was. You will choose which to start each time you switch on.</source>
-            <translation>Windows blijft precies zoals het was. Elke keer dat je de computer aanzet, kies je welk systeem start.</translation>
-        </message>
-        <message>
-            <source>Your other system stays exactly as it was. You will choose which to start each time you switch on.</source>
-            <translation>Je andere systeem blijft precies zoals het was. Elke keer dat je de computer aanzet, kies je welk systeem start.</translation>
-        </message>
-        <message>
-            <source>Keep this computer switched on until the install finishes.</source>
-            <translation>Laat deze computer aan staan totdat de installatie klaar is.</translation>
         </message>
         <message>
             <source>Checking</source>
@@ -1030,10 +1041,6 @@ Er was geen uitvoer van de opdracht.</translation>
         <message>
             <source>Check again</source>
             <translation>Opnieuw controleren</translation>
-        </message>
-        <message>
-            <source>Quit</source>
-            <translation>Afsluiten</translation>
         </message>
         <message>
             <source>Back</source>
@@ -1056,51 +1063,51 @@ Er was geen uitvoer van de opdracht.</translation>
             <translation>Installatieprogramma sluiten</translation>
         </message>
         <message>
-            <source>Accept Microsoft's licence terms to set Windows up straight after install.</source>
-            <translation>Accepteer de licentievoorwaarden van Microsoft om Windows direct na de installatie in te stellen.</translation>
+            <source>You can still replace Windows without changing these.</source>
+            <translation>Je kunt Windows nog steeds vervangen zonder deze te wijzigen.</translation>
         </message>
         <message>
-            <source>Later, this is under Settings, Windows apps.</source>
-            <translation>Je vindt dit later in Instellingen, onder Windows-apps.</translation>
+            <source>Accept Microsoft's terms to set Windows up straight after install.</source>
+            <translation>Accepteer de voorwaarden van Microsoft om Windows direct na de installatie in te stellen.</translation>
         </message>
         <message>
-            <source>Later, this is under Settings, Gaming.</source>
-            <translation>Je vindt dit later in Instellingen, onder Gamen.</translation>
+            <source>Later, this is in Settings under Windows apps.</source>
+            <translation>Later vind je dit in Instellingen onder Windows-apps.</translation>
         </message>
         <message>
-            <source>Later, these are in the Store, under Wild OS.</source>
-            <translation>Je vindt deze later in de Store, onder Wild OS.</translation>
+            <source>Later, this is in Settings under Gaming.</source>
+            <translation>Later vind je dit in Instellingen onder Gamen.</translation>
         </message>
         <message>
-            <source>Anything you skip can be set up later in Settings.</source>
-            <translation>Alles wat je overslaat, kun je later instellen in Instellingen.</translation>
+            <source>Later, these are in the Store.</source>
+            <translation>Later vind je deze in de Store.</translation>
         </message>
         <message>
-            <source>Choose how Wild OS should run to continue.</source>
-            <translation>Kies hoe Wild OS moet draaien om door te gaan.</translation>
+            <source>Nothing changes on your disk until the last step.</source>
+            <translation>Er verandert niets op je schijf tot de laatste stap.</translation>
+        </message>
+        <message>
+            <source>You create your account after the restart.</source>
+            <translation>Je maakt je account na het opnieuw opstarten.</translation>
+        </message>
+        <message>
+            <source>You can leave it running and come back.</source>
+            <translation>Je kunt het laten lopen en later terugkomen.</translation>
+        </message>
+        <message>
+            <source>Save the key or write it down to carry on.</source>
+            <translation>Sla de sleutel op of schrijf hem op om door te gaan.</translation>
+        </message>
+        <message>
+            <source>Start over</source>
+            <translation>Opnieuw beginnen</translation>
         </message>
     </context>
     <context>
         <name>calamares-sidebar</name>
         <message>
-            <source>Licence</source>
-            <translation>Licentie</translation>
-        </message>
-        <message>
-            <source>Before we start</source>
-            <translation>Voordat we beginnen</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>Toetsenbord</translation>
-        </message>
-        <message>
             <source>Where to install</source>
             <translation>Waar installeren</translation>
-        </message>
-        <message>
-            <source>Encryption</source>
-            <translation>Versleuteling</translation>
         </message>
         <message>
             <source>Install</source>
@@ -1142,183 +1149,143 @@ Er was geen uitvoer van de opdracht.</translation>
             <source>Apps</source>
             <translation>Apps</translation>
         </message>
+        <message>
+            <source>Questions</source>
+            <translation>Vragen</translation>
+        </message>
+        <message>
+            <source>Language and keyboard</source>
+            <translation>Taal en toetsenbord</translation>
+        </message>
+        <message>
+            <source>Terms</source>
+            <translation>Voorwaarden</translation>
+        </message>
+        <message>
+            <source>This PC</source>
+            <translation>Deze pc</translation>
+        </message>
+        <message>
+            <source>Disk password</source>
+            <translation>Schijfwachtwoord</translation>
+        </message>
     </context>
     <context>
         <name>check-computer</name>
         <message>
             <source>Windows is using BitLocker</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Windows gebruikt BitLocker</translation>
         </message>
         <message>
-            <source>BitLocker is Windows' own drive encryption. To make room for Wild OS we need to resize the Windows drive, which BitLocker blocks. Pause it in Windows for one restart; Windows switches it back on afterwards.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>BitLocker is de eigen schijfversleuteling van Windows. Om ruimte te maken voor Wild OS moeten we de grootte van het Windows-station wijzigen, en dat blokkeert BitLocker. Onderbreek het in Windows voor één keer opnieuw opstarten. Daarna zet Windows het weer aan.</translation>
-        </message>
-        <message>
-            <source>Restart into Windows and open Settings</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Start opnieuw op in Windows en open Instellingen</translation>
-        </message>
-        <message>
-            <source>Go to Privacy and security, then Device encryption (or search "Manage BitLocker")</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Ga naar Privacy en beveiliging, dan Apparaatversleuteling (of zoek naar “BitLocker beheren”)</translation>
-        </message>
-        <message>
-            <source>Choose Suspend protection, then restart back into this installer</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Kies Beveiliging onderbreken en start daarna opnieuw op in dit installatieprogramma</translation>
-        </message>
-        <message>
             <source>Windows Fast Startup is on</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Snel opstarten van Windows staat aan</translation>
         </message>
         <message>
-            <source>This Windows setting keeps Windows half-asleep, which can damage files you open from both systems. Turning it off makes Windows start a few seconds slower.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Met deze instelling blijft Windows half in slaap, waardoor bestanden die je vanuit beide systemen opent beschadigd kunnen raken. Als je de instelling uitzet, start Windows een paar seconden langzamer.</translation>
-        </message>
-        <message>
-            <source>In Windows, open Control Panel, then Power Options</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Open in Windows Configuratiescherm, dan Energiebeheer</translation>
-        </message>
-        <message>
-            <source>Choose "Choose what the power buttons do"</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Kies “Het gedrag van de aan/uit-knoppen bepalen”</translation>
-        </message>
-        <message>
-            <source>Untick "Turn on fast startup" and save</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Haal het vinkje weg bij “Snel opstarten inschakelen” en sla op</translation>
-        </message>
-        <message>
             <source>Secure Boot is on</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Secure Boot staat aan</translation>
         </message>
         <message>
-            <source>Wild OS works with Secure Boot, so you can leave it on.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Wild OS werkt met Secure Boot, dus je kunt het aan laten staan.</translation>
-        </message>
-        <message>
             <source>Running on battery</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Werkt op de accu</translation>
         </message>
         <message>
             <source>Plug the computer in before you install. If the battery runs out halfway, Wild OS will not start.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>Sluit de computer aan op netstroom voordat je installeert. Als de accu halverwege leeg raakt, start Wild OS niet.</translation>
         </message>
         <message>
             <source>Plugged in</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Aangesloten</translation>
         </message>
         <message>
-            <source>Keep it plugged in until setup finishes.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Laat de computer aangesloten totdat de installatie klaar is.</translation>
-        </message>
-        <message>
             <source>Windows did not shut down fully</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Windows is niet volledig afgesloten</translation>
         </message>
         <message>
-            <source>The Windows drive was left in the middle of something, so it is not safe to resize it yet. Shutting Windows down properly sorts this out.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Het Windows-station is achtergelaten terwijl het nog ergens mee bezig was, dus het is nog niet veilig om de grootte te wijzigen. Als je Windows goed afsluit, is dit opgelost.</translation>
-        </message>
-        <message>
-            <source>Start Windows and sign in</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Start Windows en meld je aan</translation>
-        </message>
-        <message>
-            <source>Hold Shift while you choose Shut down</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Houd Shift ingedrukt terwijl je Afsluiten kiest</translation>
-        </message>
-        <message>
-            <source>Start this installer again</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Start dit installatieprogramma opnieuw</translation>
-        </message>
-        <message>
             <source>Enough space</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Genoeg ruimte</translation>
         </message>
         <message>
             <source>%1 GB free on Windows (C:). Wild OS needs 40 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>%1 GB vrij op Windows (C:). Wild OS heeft 40 GB nodig.</translation>
         </message>
         <message>
             <source>Secure Boot is off</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Secure Boot staat uit</translation>
         </message>
         <message>
             <source>Wild OS works either way. You don't need to change it.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>Wild OS werkt in beide gevallen. Je hoeft dit niet te wijzigen.</translation>
         </message>
         <message>
-            <source>This computer starts in legacy BIOS mode</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
-            <translation>Deze computer start in de oude BIOS-modus</translation>
-        </message>
-        <message>
             <source>Wild OS installs this way too. There is nothing to change.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>Wild OS kan ook zo worden geïnstalleerd. Je hoeft niets te wijzigen.</translation>
         </message>
         <message>
             <source>Windows (C:) is nearly full</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Windows (C:) is bijna vol</translation>
         </message>
         <message>
             <source>Windows has %1 GB free. Wild OS needs 40 GB of it to sit alongside Windows.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>Windows heeft %1 GB vrij. Wild OS heeft daar 40 GB van nodig om naast Windows te staan.</translation>
         </message>
         <message>
-            <source>In Windows, open Settings, then System, then Storage</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Open in Windows Instellingen, dan Systeem, dan Opslag</translation>
-        </message>
-        <message>
-            <source>Use Cleanup recommendations, or move big files to another drive</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Gebruik Aanbevelingen voor opschoning of verplaats grote bestanden naar een ander station</translation>
-        </message>
-        <message>
-            <source>Restart into this installer when there is 45 GB free</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Start opnieuw op in dit installatieprogramma als er 45 GB vrij is</translation>
-        </message>
-        <message>
             <source>Your %1 GB disk has room. Wild OS needs 40 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>Je schijf van %1 GB heeft ruimte. Wild OS heeft 40 GB nodig.</translation>
         </message>
         <message>
             <source>Not enough space</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Niet genoeg ruimte</translation>
         </message>
         <message>
             <source>Wild OS needs a disk of at least 40 GB. The biggest one here has %1 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>Wild OS heeft een schijf van minstens 40 GB nodig. De grootste hier is %1 GB.</translation>
+        </message>
+        <message>
+            <source>Windows' own drive encryption. Suspend it in Windows so its drive can be made smaller.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>De eigen stationsversleuteling van Windows. Onderbreek deze in Windows, zodat het station kleiner kan worden gemaakt.</translation>
+        </message>
+        <message>
+            <source>It keeps Windows half asleep, which can damage files opened from another system.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Hierdoor blijft Windows half in slaapstand. Dat kan bestanden beschadigen die je vanuit een ander systeem opent.</translation>
+        </message>
+        <message>
+            <source>Wild OS works with it, so leave it on.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Wild OS werkt ermee, dus laat het aan staan.</translation>
+        </message>
+        <message>
+            <source>Keep it plugged in until the install finishes.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Laat de pc aangesloten tot de installatie klaar is.</translation>
+        </message>
+        <message>
+            <source>Its drive is still marked as in use, so it can't be made smaller yet. Shut Windows down properly first.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Het station is nog gemarkeerd als in gebruik en kan dus nog niet kleiner worden gemaakt. Sluit Windows eerst goed af.</translation>
+        </message>
+        <message>
+            <source>This PC starts in legacy BIOS mode</source>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
+            <translation>Deze pc start op in de oude BIOS-modus</translation>
         </message>
     </context>
     <context>
@@ -1328,16 +1295,8 @@ Er was geen uitvoer van de opdracht.</translation>
             <translation>Bescherm je bestanden</translation>
         </message>
         <message>
-            <source>Wild OS encrypts the whole of its disk space. You will type this password each time the computer starts, before anything else loads.</source>
-            <translation>Wild OS versleutelt al zijn schijfruimte. Je typt dit wachtwoord elke keer dat de computer start, voordat er iets anders wordt geladen.</translation>
-        </message>
-        <message>
             <source>Disk password</source>
             <translation>Schijfwachtwoord</translation>
-        </message>
-        <message>
-            <source>Use at least 8 characters</source>
-            <translation>Gebruik minstens 8 tekens</translation>
         </message>
         <message>
             <source>Too short</source>
@@ -1381,24 +1340,40 @@ Er was geen uitvoer van de opdracht.</translation>
             <translation>Een herstelsleutel maken</translation>
         </message>
         <message>
-            <source>A one-off code to save or write down, in case you ever forget the password. Recommended.</source>
-            <translation>Een eenmalige code om op te slaan of op te schrijven, voor het geval je het wachtwoord ooit vergeet. Aanbevolen.</translation>
+            <source>Wild OS locks its part of the disk with a password you type each time the PC starts.</source>
+            <translation>Wild OS vergrendelt zijn deel van de schijf met een wachtwoord dat je typt telkens als de pc opstart.</translation>
         </message>
         <message>
-            <source>Don't encrypt</source>
-            <translation>Niet versleutelen</translation>
+            <source>Encrypt this disk</source>
+            <translation>Deze schijf versleutelen</translation>
         </message>
         <message>
-            <source>Faster to start, but anyone who gets hold of this computer or its disk can read your files. Not recommended.</source>
-            <translation>Start sneller, maar iedereen die deze computer of de schijf ervan in handen krijgt, kan je bestanden lezen. Niet aanbevolen.</translation>
+            <source>Recommended. Without the password, nobody can read what is on it.</source>
+            <translation>Aanbevolen. Zonder het wachtwoord kan niemand lezen wat erop staat.</translation>
         </message>
         <message>
-            <source>Your files will not be encrypted. Anyone who has this computer, or takes its disk out, can read them.</source>
-            <translation>Je bestanden worden niet versleuteld. Iedereen die deze computer heeft of de schijf eruit haalt, kan ze lezen.</translation>
+            <source>Anyone who has this PC, or takes its disk out, can read your files.</source>
+            <translation>Iedereen die deze pc heeft of de schijf eruit haalt, kan je bestanden lezen.</translation>
         </message>
         <message>
-            <source>If you lose both the password and the recovery key, nobody can get your files back, not even us. That's what keeps them safe.</source>
-            <translation>Als je zowel het wachtwoord als de herstelsleutel kwijtraakt, kan niemand je bestanden terughalen, ook wij niet. Juist daardoor zijn ze veilig.</translation>
+            <source>Use at least 8 characters.</source>
+            <translation>Gebruik minstens 8 tekens.</translation>
+        </message>
+        <message>
+            <source>A spare way in if you forget the password. You save it or write it down at the end.</source>
+            <translation>Hiermee kom je er toch in als je het wachtwoord vergeet. Aan het einde sla je de sleutel op of schrijf je hem op.</translation>
+        </message>
+        <message>
+            <source>If you lose both the password and the recovery key, nobody can get your files back, not even us.</source>
+            <translation>Als je zowel het wachtwoord als de herstelsleutel kwijtraakt, kan niemand je bestanden terughalen, ook wij niet.</translation>
+        </message>
+        <message>
+            <source>If you lose the password, nobody can get your files back, not even us.</source>
+            <translation>Als je het wachtwoord kwijtraakt, kan niemand je bestanden terughalen, ook wij niet.</translation>
+        </message>
+        <message>
+            <source>You can't turn encryption on later without installing again.</source>
+            <translation>Je kunt versleuteling later niet inschakelen zonder opnieuw te installeren.</translation>
         </message>
     </context>
     <context>
@@ -1408,24 +1383,8 @@ Er was geen uitvoer van de opdracht.</translation>
             <translation>Wild OS is geïnstalleerd</translation>
         </message>
         <message>
-            <source>Restart now. Next you'll create your account and join Wi-Fi.</source>
-            <translation>Start nu opnieuw op. Daarna maak je je account en maak je verbinding met Wi-Fi.</translation>
-        </message>
-        <message>
-            <source>Remove the USB stick, then restart. Next you'll create your account, join Wi-Fi and bring your files across.</source>
-            <translation>Verwijder de USB-stick en start opnieuw op. Daarna maak je je account, maak je verbinding met Wi-Fi en zet je je bestanden over.</translation>
-        </message>
-        <message>
-            <source>Remove the USB stick, then restart. Next you'll create your account and join Wi-Fi.</source>
-            <translation>Verwijder de USB-stick en start opnieuw op. Daarna maak je je account en maak je verbinding met Wi-Fi.</translation>
-        </message>
-        <message>
             <source>Your recovery key</source>
             <translation>Je herstelsleutel</translation>
-        </message>
-        <message>
-            <source>It unlocks the disk if you forget your disk password. This is the only time it is shown, and it is not kept on this computer.</source>
-            <translation>Hiermee ontgrendel je de schijf als je je schijfwachtwoord vergeet. De sleutel wordt alleen nu getoond en wordt niet op deze computer bewaard.</translation>
         </message>
         <message>
             <source>Save to a USB stick</source>
@@ -1436,42 +1395,8 @@ Er was geen uitvoer van de opdracht.</translation>
             <translation>Ik heb het opgeschreven</translation>
         </message>
         <message>
-            <source>Plug in a USB stick, then press Look again.</source>
-            <translation>Sluit een USB-stick aan en druk op Opnieuw zoeken.</translation>
-        </message>
-        <message>
-            <source>Save it on:</source>
-            <extracomment>Followed by a button for each USB drive.</extracomment>
-            <translation>Opslaan op:</translation>
-        </message>
-        <message>
-            <source>%1 (%2)</source>
-            <extracomment>The name of a USB drive and its size.</extracomment>
-            <translation>%1 (%2)</translation>
-        </message>
-        <message>
             <source>Look again</source>
             <translation>Opnieuw zoeken</translation>
-        </message>
-        <message>
-            <source>Cancel</source>
-            <translation>Annuleren</translation>
-        </message>
-        <message>
-            <source>When the computer starts you'll see a menu to choose Wild OS or Windows.</source>
-            <translation>Als de computer start, zie je een menu waarin je Wild OS of Windows kiest.</translation>
-        </message>
-        <message>
-            <source>When the computer starts you'll see a menu to choose Wild OS or your other system.</source>
-            <translation>Als de computer start, zie je een menu waarin je Wild OS of je andere systeem kiest.</translation>
-        </message>
-        <message>
-            <source>You wrote down your recovery key. Keep it somewhere other than this computer.</source>
-            <translation>Je hebt je herstelsleutel opgeschreven. Bewaar hem ergens anders dan bij deze computer.</translation>
-        </message>
-        <message>
-            <source>Your recovery key was saved. Keep it somewhere other than this computer.</source>
-            <translation>Je herstelsleutel is opgeslagen. Bewaar hem ergens anders dan bij deze computer.</translation>
         </message>
         <message>
             <source>The recovery key could not be added, so only your disk password unlocks the disk.</source>
@@ -1482,12 +1407,109 @@ Er was geen uitvoer van de opdracht.</translation>
             <translation>De installatie is niet voltooid</translation>
         </message>
         <message>
-            <source>Something went wrong partway through. The details below show where it stopped.</source>
-            <translation>Er is halverwege iets misgegaan. De details hieronder laten zien waar het is gestopt.</translation>
+            <source>One thing before you restart. Keep this key somewhere other than this PC.</source>
+            <translation>Nog één ding voordat je opnieuw opstart. Bewaar deze sleutel ergens anders dan op deze pc.</translation>
         </message>
         <message>
-            <source>A full log is saved as installation.log in the live session's Home folder.</source>
-            <translation>Een volledig logboek is opgeslagen als installation.log in de persoonlijke map van de live-sessie.</translation>
+            <source>Restart now. Next you create your account and join Wi-Fi.</source>
+            <translation>Start nu opnieuw op. Daarna maak je je account en maak je verbinding met Wi-Fi.</translation>
+        </message>
+        <message>
+            <source>Take the USB stick out, then restart. Next you create your account, join Wi-Fi and bring your files across.</source>
+            <translation>Haal de USB-stick eruit en start opnieuw op. Daarna maak je je account, maak je verbinding met Wi-Fi en neem je je bestanden mee.</translation>
+        </message>
+        <message>
+            <source>Take the USB stick out, then restart. Next you create your account and join Wi-Fi.</source>
+            <translation>Haal de USB-stick eruit en start opnieuw op. Daarna maak je je account en maak je verbinding met Wi-Fi.</translation>
+        </message>
+        <message>
+            <source>It unlocks the disk if you forget your password. This is the only time it is shown.</source>
+            <translation>Hiermee ontgrendel je de schijf als je je wachtwoord vergeet. De sleutel wordt alleen nu getoond.</translation>
+        </message>
+        <message>
+            <source>%1, plugged in</source>
+            <extracomment>Beside the name of a USB stick. %1 is its size.</extracomment>
+            <translation>%1, aangesloten</translation>
+        </message>
+        <message>
+            <source>Save here</source>
+            <translation>Hier opslaan</translation>
+        </message>
+        <message>
+            <source>No USB stick found</source>
+            <translation>Geen USB-stick gevonden</translation>
+        </message>
+        <message>
+            <source>Plug one in, other than the one Wild OS is on, then press Look again.</source>
+            <translation>Sluit een andere USB-stick aan dan die waar Wild OS op staat en druk op Opnieuw zoeken.</translation>
+        </message>
+        <message>
+            <source>You wrote down your recovery key.</source>
+            <translation>Je hebt je herstelsleutel opgeschreven.</translation>
+        </message>
+        <message>
+            <source>Your recovery key was saved to the USB stick.</source>
+            <translation>Je herstelsleutel is opgeslagen op de USB-stick.</translation>
+        </message>
+        <message>
+            <source>When the PC starts, a menu lets you choose Wild OS or Windows.</source>
+            <translation>Als de pc opstart, kies je in een menu voor Wild OS of Windows.</translation>
+        </message>
+        <message>
+            <source>When the PC starts, a menu lets you choose Wild OS or your other system.</source>
+            <translation>Als de pc opstart, kies je in een menu voor Wild OS of je andere systeem.</translation>
+        </message>
+        <message>
+            <source>It stopped while preparing the disk. Nothing was added to the start-up menu.</source>
+            <translation>De installatie is gestopt tijdens het voorbereiden van de schijf. Er is niets toegevoegd aan het opstartmenu.</translation>
+        </message>
+        <message>
+            <source>It stopped while locking the disk with your password. Nothing was added to the start-up menu.</source>
+            <translation>De installatie is gestopt tijdens het vergrendelen van de schijf met je wachtwoord. Er is niets toegevoegd aan het opstartmenu.</translation>
+        </message>
+        <message>
+            <source>It stopped while copying system files. Nothing was added to the start-up menu.</source>
+            <translation>De installatie is gestopt tijdens het kopiëren van systeembestanden. Er is niets toegevoegd aan het opstartmenu.</translation>
+        </message>
+        <message>
+            <source>It stopped while applying your choices. Nothing was added to the start-up menu.</source>
+            <translation>De installatie is gestopt tijdens het toepassen van je keuzes. Er is niets toegevoegd aan het opstartmenu.</translation>
+        </message>
+        <message>
+            <source>It stopped while setting up the start-up menu.</source>
+            <translation>De installatie is gestopt tijdens het instellen van het opstartmenu.</translation>
+        </message>
+        <message>
+            <source>What went wrong</source>
+            <translation>Wat er misging</translation>
+        </message>
+        <message>
+            <source>What to try</source>
+            <translation>Wat je kunt proberen</translation>
+        </message>
+        <message>
+            <source>Use a different USB port, or make the stick again on another computer, then start over.</source>
+            <translation>Gebruik een andere USB-poort of maak de stick opnieuw op een andere computer. Begin daarna opnieuw.</translation>
+        </message>
+        <message>
+            <source>Start over. If it stops in the same place, ask for help at wildos.io and send the log.</source>
+            <translation>Begin opnieuw. Stopt het op dezelfde plek, vraag dan om hulp op wildos.io en stuur het logboek mee.</translation>
+        </message>
+        <message>
+            <source>Full details</source>
+            <translation>Alle details</translation>
+        </message>
+        <message>
+            <source>Saved as installation.log in the Home folder of this session.</source>
+            <translation>Opgeslagen als installation.log in de persoonlijke map van deze sessie.</translation>
+        </message>
+        <message>
+            <source>The log says what the installer did, step by step.</source>
+            <translation>In het logboek staat stap voor stap wat het installatieprogramma heeft gedaan.</translation>
+        </message>
+        <message>
+            <source>Open the log</source>
+            <translation>Logboek openen</translation>
         </message>
     </context>
     <context>
@@ -1549,41 +1571,49 @@ Er was geen uitvoer van de opdracht.</translation>
     <context>
         <name>keyboardq</name>
         <message>
-            <source>Choose your keyboard</source>
-            <translation>Kies je toetsenbord</translation>
-        </message>
-        <message>
-            <source>We picked this from your language. Try typing below to check it matches the keys on your keyboard.</source>
-            <translation>We hebben dit gekozen op basis van je taal. Typ hieronder iets om te controleren of het overeenkomt met de toetsen op je toetsenbord.</translation>
-        </message>
-        <message>
-            <source>Detected from your language</source>
-            <translation>Bepaald op basis van je taal</translation>
-        </message>
-        <message>
-            <source>For Apple keyboards</source>
-            <translation>Voor Apple-toetsenborden</translation>
-        </message>
-        <message>
             <source>Search layouts</source>
             <translation>Indelingen zoeken</translation>
-        </message>
-        <message>
-            <source>Search keyboard layouts</source>
-            <translation>Toetsenbordindelingen zoeken</translation>
         </message>
         <message>
             <source>No layout matches "%1"</source>
             <translation>Geen indeling gevonden voor “%1”</translation>
         </message>
         <message>
-            <source>Try it</source>
-            <translation>Probeer het uit</translation>
+            <source>Choose your language and keyboard</source>
+            <translation>Kies je taal en toetsenbord</translation>
         </message>
         <message>
-            <source>Type here, for example %1</source>
+            <source>Wild OS uses these from now on, and after it is installed.</source>
+            <translation>Wild OS gebruikt deze vanaf nu, ook na de installatie.</translation>
+        </message>
+        <message>
+            <source>Language</source>
+            <translation>Taal</translation>
+        </message>
+        <message>
+            <source>Search languages</source>
+            <translation>Talen zoeken</translation>
+        </message>
+        <message>
+            <source>No language matches "%1"</source>
+            <translation>Geen taal gevonden voor “%1”</translation>
+        </message>
+        <message>
+            <source>Keyboard</source>
+            <translation>Toetsenbord</translation>
+        </message>
+        <message>
+            <source>Try your keys</source>
+            <translation>Probeer je toetsen</translation>
+        </message>
+        <message>
+            <source>Type a few letters and symbols, for example %1</source>
             <extracomment>%1 is a few characters whose keys differ between layouts.</extracomment>
-            <translation>Typ hier, bijvoorbeeld %1</translation>
+            <translation>Typ een paar letters en symbolen, bijvoorbeeld %1</translation>
+        </message>
+        <message>
+            <source>Your disk password is typed with this keyboard, so check the symbols you use in it.</source>
+            <translation>Je typt je schijfwachtwoord met dit toetsenbord, dus controleer de symbolen die je erin gebruikt.</translation>
         </message>
     </context>
     <context>
@@ -1593,21 +1623,8 @@ Er was geen uitvoer van de opdracht.</translation>
             <translation>Vrije software, zonder garantie</translation>
         </message>
         <message>
-            <source>Wild OS is free and open source. Please read what that means before you install it.</source>
-            <translation>Wild OS is gratis en open source. Lees wat dat betekent voordat je het installeert.</translation>
-        </message>
-        <message>
-            <source>Language, %1</source>
-            <extracomment>Read out by a screen reader for the button that changes the language; %1 is the one in use.</extracomment>
-            <translation>Taal, %1</translation>
-        </message>
-        <message>
             <source>Yours to use, copy, change and share</source>
             <translation>Je mag het gebruiken, kopiëren, wijzigen en delen</translation>
-        </message>
-        <message>
-            <source>Wild OS is released under the GNU General Public License, version 3 or later. There is no fee and no account.</source>
-            <translation>Wild OS wordt uitgebracht onder de GNU General Public License, versie 3 of later. Er zijn geen kosten en je hebt geen account nodig.</translation>
         </message>
         <message>
             <source>It comes as it is, with no warranty</source>
@@ -1622,10 +1639,6 @@ Er was geen uitvoer van de opdracht.</translation>
             <translation>De makers zijn niet aansprakelijk</translation>
         </message>
         <message>
-            <source>If something goes wrong, including lost files, lost work or a PC that will not start, the Wild OS project and its contributors are not responsible, as far as the law allows.</source>
-            <translation>Als er iets misgaat, zoals verloren bestanden, verloren werk of een pc die niet start, zijn het Wild OS-project en degenen die eraan bijdragen niet verantwoordelijk, voor zover de wet dat toestaat.</translation>
-        </message>
-        <message>
             <source>Back up before you carry on</source>
             <translation>Maak een back-up voordat je doorgaat</translation>
         </message>
@@ -1638,12 +1651,24 @@ Er was geen uitvoer van de opdracht.</translation>
             <translation>De volledige licentie lezen</translation>
         </message>
         <message>
-            <source>Other software keeps its own terms: Brave, hardware drivers and anything you add from the Store. Windows mode needs your own Windows licence and Microsoft's terms.</source>
-            <translation>Andere software houdt zijn eigen voorwaarden: Brave, hardwarestuurprogramma's en alles wat je uit de Store toevoegt. Voor Windows-modus heb je je eigen Windows-licentie nodig en gelden de voorwaarden van Microsoft.</translation>
+            <source>Wild OS is free and open source. Here is what that means before you install it.</source>
+            <translation>Wild OS is gratis en open source. Dit betekent dat, voordat je het installeert.</translation>
         </message>
         <message>
-            <source>I have read this. I accept that Wild OS comes with no warranty and that I install it at my own risk.</source>
-            <translation>Ik heb dit gelezen. Ik accepteer dat Wild OS zonder garantie wordt geleverd en dat ik het op eigen risico installeer.</translation>
+            <source>Released under the GNU General Public License, version 3 or later. No fee and no account.</source>
+            <translation>Uitgebracht onder de GNU General Public License, versie 3 of hoger. Geen kosten en geen account.</translation>
+        </message>
+        <message>
+            <source>If files or work are lost or a PC will not start, the project and its contributors are not responsible, as far as the law allows.</source>
+            <translation>Als bestanden of werk verloren gaan of een pc niet meer opstart, zijn het project en de mensen die eraan bijdragen niet aansprakelijk, voor zover de wet dat toestaat.</translation>
+        </message>
+        <message>
+            <source>I accept that Wild OS comes with no warranty and that I install it at my own risk.</source>
+            <translation>Ik accepteer dat Wild OS zonder garantie wordt geleverd en dat ik het op eigen risico installeer.</translation>
+        </message>
+        <message>
+            <source>Other software keeps its own terms: Brave, hardware drivers and anything you add from the Store. Windows programs need your own Windows licence and Microsoft's terms.</source>
+            <translation>Voor andere software gelten eigen voorwaarden: Brave, hardwarestuurprogramma's en alles wat je uit de Store toevoegt. Voor Windows-programma's heb je een eigen Windows-licentie nodig en gelden de voorwaarden van Microsoft.</translation>
         </message>
     </context>
     <context>
@@ -1685,10 +1710,6 @@ Er was geen uitvoer van de opdracht.</translation>
             <translation>Apps</translation>
         </message>
         <message>
-            <source>A few questions. Any answer can be changed later in Settings.</source>
-            <translation>Een paar vragen. Je kunt elk antwoord later wijzigen in Instellingen.</translation>
-        </message>
-        <message>
             <source>A real copy of Windows runs out of sight. Its programs appear in Start like any other app.</source>
             <translation>Een echte kopie van Windows draait uit het zicht. De programma's staan gewoon in Start, net als elke andere app.</translation>
         </message>
@@ -1697,24 +1718,12 @@ Er was geen uitvoer van de opdracht.</translation>
             <translation>Kies waar je games vandaan komen. Wild OS installeert wat je kiest en schakelt in wat daarvoor nodig is.</translation>
         </message>
         <message>
-            <source>Untick anything you don't want. It all stays in the Store.</source>
-            <translation>Haal het vinkje weg bij alles wat je niet wilt. Het blijft allemaal beschikbaar in de Store.</translation>
-        </message>
-        <message>
             <source>Do you want to run Windows programs?</source>
             <translation>Wil je Windows-programma's gebruiken?</translation>
         </message>
         <message>
-            <source>Microsoft Office and other Windows programs open beside your other apps, using a real copy of Windows kept in the background.</source>
-            <translation>Microsoft Office en andere Windows-programma's openen naast je andere apps, met een echte kopie van Windows op de achtergrond.</translation>
-        </message>
-        <message>
             <source>This PC has %1 GB of memory and this needs 8 GB, so it can't be turned on here.</source>
             <translation>Deze pc heeft %1 GB geheugen en hiervoor is 8 GB nodig, dus het kan hier niet worden ingeschakeld.</translation>
-        </message>
-        <message>
-            <source>Takes about 45 GB of disk, 8 GB of memory and a Windows 11 Pro licence.</source>
-            <translation>Hiervoor is ongeveer 45 GB schijfruimte, 8 GB geheugen en een licentie voor Windows 11 Pro nodig.</translation>
         </message>
         <message>
             <source>Do you want to play games?</source>
@@ -1725,36 +1734,12 @@ Er was geen uitvoer van de opdracht.</translation>
             <translation>Maakt deze pc klaar voor Steam. De meeste Windows-games werken hier zonder Windows.</translation>
         </message>
         <message>
-            <source>Takes a few minutes after install, plus disk space for the games.</source>
-            <translation>Duurt na de installatie een paar minuten, en de games hebben schijfruimte nodig.</translation>
-        </message>
-        <message>
-            <source>Do you want the Wild OS apps?</source>
-            <translation>Wil je de Wild OS-apps?</translation>
-        </message>
-        <message>
-            <source>Wild OS comes with its own office apps: Write for documents, Tables for spreadsheets and Slides for presentations, plus Mail, Calendar and Notes. Music, Videos, PDF and Capture come either way.</source>
-            <translation>Wild OS heeft eigen kantoorapps: Write voor documenten, Tables voor spreadsheets en Slides voor presentaties, plus E-mail, Agenda en Notities. Muziek, Video's, PDF en Vastleggen krijg je hoe dan ook.</translation>
-        </message>
-        <message>
-            <source>Yes, all of them</source>
-            <translation>Ja, allemaal</translation>
-        </message>
-        <message>
             <source>Let me choose</source>
             <translation>Zelf kiezen</translation>
         </message>
         <message>
-            <source>No, keep it bare</source>
-            <translation>Nee, alleen de basis</translation>
-        </message>
-        <message>
             <source>Which browser do you want?</source>
             <translation>Welke browser wil je?</translation>
-        </message>
-        <message>
-            <source>Brave is built in and blocks adverts and trackers. Any other is installed when you first sign in and becomes your default.</source>
-            <translation>Brave is ingebouwd en blokkeert advertenties en trackers. Een andere browser wordt geïnstalleerd wanneer je je voor het eerst aanmeldt en wordt je standaardbrowser.</translation>
         </message>
         <message>
             <source>How should Wild OS run?</source>
@@ -1801,10 +1786,6 @@ Er was geen uitvoer van de opdracht.</translation>
             <translation>Uitgeschakeld in de firmware van deze pc. Het moet eerst aan staan, en dat is zo gebeurd.</translation>
         </message>
         <message>
-            <source>Show me how</source>
-            <translation>Laat zien hoe</translation>
-        </message>
-        <message>
             <source>Windows licence</source>
             <translation>Windows-licentie</translation>
         </message>
@@ -1819,18 +1800,6 @@ Er was geen uitvoer van de opdracht.</translation>
         <message>
             <source>This PC came with a Windows licence, so it is used. If it is for Windows Home, you will be asked for a Windows 11 Pro key during setup.</source>
             <translation>Deze pc is geleverd met een Windows-licentie, dus die wordt gebruikt. Als die voor Windows Home is, wordt tijdens het instellen om een productsleutel voor Windows 11 Pro gevraagd.</translation>
-        </message>
-        <message>
-            <source>No Windows licence was found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
-            <translation>Er is geen Windows-licentie gevonden op deze pc. Tijdens het instellen wordt om een productsleutel voor Windows 11 Pro gevraagd.</translation>
-        </message>
-        <message>
-            <source>Disk space</source>
-            <translation>Schijfruimte</translation>
-        </message>
-        <message>
-            <source>About 45 GB, so give Wild OS at least 85 GB when you choose where to install.</source>
-            <translation>Ongeveer 45 GB, dus geef Wild OS minstens 85 GB als je kiest waar je het installeert.</translation>
         </message>
         <message>
             <source>Your choices</source>
@@ -1865,20 +1834,8 @@ Er was geen uitvoer van de opdracht.</translation>
             <translation>Ik start het later zelf</translation>
         </message>
         <message>
-            <source>I accept Microsoft's licence terms for Windows 11</source>
-            <translation>Ik accepteer de licentievoorwaarden van Microsoft voor Windows 11</translation>
-        </message>
-        <message>
             <source>I accept Microsoft's licence terms for %1</source>
             <translation>Ik accepteer de licentievoorwaarden van Microsoft voor %1</translation>
-        </message>
-        <message>
-            <source>Where do you get your games?</source>
-            <translation>Waar haal je je games vandaan?</translation>
-        </message>
-        <message>
-            <source>Steam</source>
-            <translation>Steam</translation>
         </message>
         <message>
             <source>The biggest store. Most Windows games on it run here as they are.</source>
@@ -1893,14 +1850,6 @@ Er was geen uitvoer van de opdracht.</translation>
             <translation>Allebei op één plek, via de app Heroic.</translation>
         </message>
         <message>
-            <source>Do you play online games with anti-cheat?</source>
-            <translation>Speel je online games met anti-cheat?</translation>
-        </message>
-        <message>
-            <source>Some multiplayer games only start on a PC that can prove it hasn't been tampered with. Saying yes gets this PC ready for them.</source>
-            <translation>Sommige multiplayergames starten alleen op een pc die kan bewijzen dat er niet mee is geknoeid. Als je ja kiest, wordt deze pc daarvoor klaargemaakt.</translation>
-        </message>
-        <message>
             <source>Started the modern way</source>
             <translation>Op de moderne manier gestart</translation>
         </message>
@@ -1911,10 +1860,6 @@ Er was geen uitvoer van de opdracht.</translation>
         <message>
             <source>This installer was started in UEFI mode.</source>
             <translation>Dit installatieprogramma is gestart in UEFI-modus.</translation>
-        </message>
-        <message>
-            <source>This installer was started in legacy mode, where anti-cheat can never work. Restart it in UEFI mode first.</source>
-            <translation>Dit installatieprogramma is gestart in de oude modus (legacy), waarin anti-cheat nooit kan werken. Start het eerst opnieuw in UEFI-modus.</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -1937,16 +1882,98 @@ Er was geen uitvoer van de opdracht.</translation>
             <translation>Deze games hebben een TPM 2.0-chip nodig en die heeft deze pc niet.</translation>
         </message>
         <message>
-            <source>Turned on for you: 32-bit support, which Steam and many games need.</source>
-            <translation>Voor je ingeschakeld: 32-bits ondersteuning, die Steam en veel games nodig hebben.</translation>
-        </message>
-        <message>
             <source>No</source>
             <translation>Nee</translation>
         </message>
         <message>
             <source>Yes</source>
             <translation>Ja</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Documenten</translation>
+        </message>
+        <message>
+            <source>Spreadsheets</source>
+            <translation>Spreadsheets</translation>
+        </message>
+        <message>
+            <source>Presentations</source>
+            <translation>Presentaties</translation>
+        </message>
+        <message>
+            <source>Email, events, people and tasks</source>
+            <translation>E-mail, afspraken, contactpersonen en taken</translation>
+        </message>
+        <message>
+            <source>Quick notes and lists</source>
+            <translation>Snelle notities en lijstjes</translation>
+        </message>
+        <message>
+            <source>Five questions. Any answer can be changed later in Settings.</source>
+            <translation>Vijf vragen. Je kunt elk antwoord later wijzigen in Instellingen.</translation>
+        </message>
+        <message>
+            <source>Turn off anything you don't want. It all stays in the Store.</source>
+            <translation>Schakel uit wat je niet wilt. Alles blijft beschikbaar in de Store.</translation>
+        </message>
+        <message>
+            <source>Such as Microsoft Office, using a real copy of Windows in the background. Takes 45 GB of disk and a Windows 11 Pro licence.</source>
+            <translation>Zoals Microsoft Office, met een echte kopie van Windows op de achtergrond. Vraagt 45 GB schijfruimte en een licentie voor Windows 11 Pro.</translation>
+        </message>
+        <message>
+            <source>Do you want the Wild OS office apps?</source>
+            <translation>Wil je de kantoorapps van Wild OS?</translation>
+        </message>
+        <message>
+            <source>Write, Tables, Slides, Mail and Calendar, and Notes. Music, Videos, PDF and Capture come either way.</source>
+            <translation>Write, Tables, Slides, E-mail en Agenda, en Notities. Muziek, Video's, PDF en Vastleggen krijg je sowieso.</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <extracomment>The choices beside "Do you want the Wild OS office apps?"</extracomment>
+            <translation>Alles</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <extracomment>One of the choices beside "Do you want the Wild OS office apps?"</extracomment>
+            <translation>Geen</translation>
+        </message>
+        <message>
+            <source>Brave is built in and blocks adverts and trackers.</source>
+            <translation>Brave is ingebouwd en blokkeert advertenties en trackers.</translation>
+        </message>
+        <message>
+            <source>%1 is installed when you first sign in and becomes your default.</source>
+            <translation>%1 wordt geïnstalleerd als je je voor het eerst aanmeldt en wordt je standaardbrowser.</translation>
+        </message>
+        <message>
+            <source>None found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>Geen gevonden op deze pc. Tijdens het instellen wordt om een productsleutel voor Windows 11 Pro gevraagd.</translation>
+        </message>
+        <message>
+            <source>Read Microsoft's terms</source>
+            <translation>Voorwaarden van Microsoft lezen</translation>
+        </message>
+        <message>
+            <source>Online games with anti-cheat</source>
+            <translation>Onlinegames met anti-cheat</translation>
+        </message>
+        <message>
+            <source>Some only start on a PC that can prove it hasn't been tampered with. This gets it ready for them.</source>
+            <translation>Sommige starten alleen op een pc die kan aantonen dat er niet mee is geknoeid. Hiermee maak je deze pc daar klaar voor.</translation>
+        </message>
+        <message>
+            <source>Can this PC do anti-cheat?</source>
+            <translation>Kan deze pc anti-cheat aan?</translation>
+        </message>
+        <message>
+            <source>Anti-cheat can never work in legacy mode. Restart the installer in UEFI mode first.</source>
+            <translation>Anti-cheat werkt nooit in de oude BIOS-modus. Start het installatieprogramma eerst opnieuw in UEFI-modus.</translation>
+        </message>
+        <message>
+            <source>32-bit support, which Steam and many games need, is turned on for you.</source>
+            <translation>32-bits ondersteuning, die Steam en veel games nodig hebben, wordt voor je ingeschakeld.</translation>
         </message>
     </context>
     <context>
@@ -1977,12 +2004,8 @@ Er was geen uitvoer van de opdracht.</translation>
         </message>
         <message>
             <source>Settings</source>
-            <extracomment>A step of the install, not the Settings app: the keyboard, language and time zone.</extracomment>
+            <extracomment>A step of the install, not the Settings app: the language, keyboard and the answers given.</extracomment>
             <translation>Instellingen</translation>
-        </message>
-        <message>
-            <source>Applying your keyboard, language and time zone</source>
-            <translation>Je toetsenbord, taal en tijdzone toepassen</translation>
         </message>
         <message>
             <source>Start-up menu</source>
@@ -2035,46 +2058,6 @@ Er was geen uitvoer van de opdracht.</translation>
             <translation>Voortgang van de installatie</translation>
         </message>
         <message>
-            <source>While you wait</source>
-            <translation>Terwijl je wacht</translation>
-        </message>
-        <message>
-            <source>Secure by default</source>
-            <translation>Standaard veilig</translation>
-        </message>
-        <message>
-            <source>Your disk is encrypted, and app confinement and kernel hardening are on before you ever sign in.</source>
-            <translation>Je schijf is versleuteld, en app-afscherming en kernelbeveiliging staan al aan voordat je je voor het eerst aanmeldt.</translation>
-        </message>
-        <message>
-            <source>App confinement and kernel hardening are on before you ever sign in. There is nothing to set up.</source>
-            <translation>App-afscherming en kernelbeveiliging staan al aan voordat je je voor het eerst aanmeldt. Je hoeft niets in te stellen.</translation>
-        </message>
-        <message>
-            <source>Runs Windows apps</source>
-            <translation>Voert Windows-apps uit</translation>
-        </message>
-        <message>
-            <source>Double-click a Windows installer and Wild OS builds a sandbox for it.</source>
-            <translation>Dubbelklik op een Windows-installatieprogramma en Wild OS maakt er een sandbox voor.</translation>
-        </message>
-        <message>
-            <source>Your files come too</source>
-            <translation>Je bestanden gaan mee</translation>
-        </message>
-        <message>
-            <source>After the restart you can copy documents, photos and bookmarks across from Windows.</source>
-            <translation>Na het opnieuw opstarten kun je documenten, foto's en bladwijzers uit Windows overzetten.</translation>
-        </message>
-        <message>
-            <source>After the restart you can bring documents, photos and bookmarks across from a USB drive or your old computer.</source>
-            <translation>Na het opnieuw opstarten kun je documenten, foto's en bladwijzers overzetten van een USB-station of je oude computer.</translation>
-        </message>
-        <message>
-            <source>What's happening</source>
-            <translation>Wat er gebeurt</translation>
-        </message>
-        <message>
             <source>Off</source>
             <extracomment>Under the "Encryption" step of the install: it was skipped.</extracomment>
             <translation>Uit</translation>
@@ -2099,17 +2082,40 @@ Er was geen uitvoer van de opdracht.</translation>
             <extracomment>Under the step that comes after the one the install is at.</extracomment>
             <translation>Volgende</translation>
         </message>
+        <message>
+            <source>Applying your language, keyboard and choices</source>
+            <translation>Je taal, toetsenbord en keuzes toepassen</translation>
+        </message>
+        <message>
+            <source>Everything starts here</source>
+            <translation>Alles begint hier</translation>
+        </message>
+        <message>
+            <source>Press the Windows key and type. Start finds apps, files and settings on this PC, and nothing you type leaves it.</source>
+            <translation>Druk op de Windows-toets en typ. Start vindt apps, bestanden en instellingen op deze pc, en niets wat je typt verlaat de pc.</translation>
+        </message>
+        <message>
+            <source>Mail and calendar, built in</source>
+            <translation>E-mail en agenda, ingebouwd</translation>
+        </message>
+        <message>
+            <source>Add your email accounts once and your messages, events and people are together.</source>
+            <translation>Voeg je e-mailaccounts één keer toe en je hebt je berichten, afspraken en contactpersonen bij elkaar.</translation>
+        </message>
+        <message>
+            <source>Open the files you have</source>
+            <translation>Open de bestanden die je al hebt</translation>
+        </message>
+        <message>
+            <source>Tables, Write and Slides open and save Excel, Word and PowerPoint files.</source>
+            <translation>Tables, Write en Slides openen en bewaren bestanden van Excel, Word en PowerPoint.</translation>
+        </message>
     </context>
     <context>
         <name>summaryq</name>
         <message>
-            <source>this disk, %1</source>
-            <extracomment>Takes the place of %1 in "Alongside Windows on %1", "In place of Windows on %1", "The whole of %1" and "Partitions you set up on %1". Its own %1 is a size such as 500 GB.</extracomment>
-            <translation>deze schijf, %1</translation>
-        </message>
-        <message>
             <source>%1, %2</source>
-            <extracomment>The name of a disk and its size. It takes the place of %1 in "Alongside Windows on %1" and the like.</extracomment>
+            <extracomment>The name of a disk and its size.</extracomment>
             <translation>%1, %2</translation>
         </message>
         <message>
@@ -2117,17 +2123,9 @@ Er was geen uitvoer van de opdracht.</translation>
             <translation>Klaar om te installeren</translation>
         </message>
         <message>
-            <source>Check everything below. This is the last step before anything on your disk changes.</source>
-            <translation>Controleer alles hieronder. Dit is de laatste stap voordat er iets op je schijf verandert.</translation>
-        </message>
-        <message>
             <source>%1 GB</source>
             <extracomment>A size. GB as people write it: Go in French, for instance.</extracomment>
             <translation>%1 GB</translation>
-        </message>
-        <message>
-            <source>%1, encrypted with your disk password</source>
-            <translation>%1, versleuteld met je schijfwachtwoord</translation>
         </message>
         <message>
             <source>%1, not encrypted</source>
@@ -2139,28 +2137,8 @@ Er was geen uitvoer van de opdracht.</translation>
             <translation>Waar</translation>
         </message>
         <message>
-            <source>Alongside Windows on %1</source>
-            <translation>Naast Windows op %1</translation>
-        </message>
-        <message>
-            <source>Alongside the other system on %1</source>
-            <translation>Naast het andere systeem op %1</translation>
-        </message>
-        <message>
-            <source>Windows</source>
-            <translation>Windows</translation>
-        </message>
-        <message>
             <source>Other system</source>
             <translation>Ander systeem</translation>
-        </message>
-        <message>
-            <source>Shrinks to %1. Its files and programs stay exactly as they are.</source>
-            <translation>Krimpt tot %1. De bestanden en programma's blijven precies zoals ze zijn.</translation>
-        </message>
-        <message>
-            <source>Wild OS</source>
-            <translation>Wild OS</translation>
         </message>
         <message>
             <source>Will erase</source>
@@ -2172,66 +2150,13 @@ Er was geen uitvoer van de opdracht.</translation>
             <translation>Niets</translation>
         </message>
         <message>
-            <source>In place of Windows on %1</source>
-            <translation>In plaats van Windows op %1</translation>
-        </message>
-        <message>
-            <source>The whole of %1</source>
-            <translation>Alle ruimte op %1</translation>
-        </message>
-        <message>
-            <source>Erased, with all its files and programs.</source>
-            <translation>Gewist, met alle bestanden en programma's.</translation>
-        </message>
-        <message>
             <source>Everything on this disk</source>
             <translation>Alles op deze schijf</translation>
-        </message>
-        <message>
-            <source>Partitions you set up on %1</source>
-            <translation>Partities die je hebt ingesteld op %1</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>Toetsenbord</translation>
-        </message>
-        <message>
-            <source>Windows %1</source>
-            <extracomment>%1 is a size. Shown in a bar that draws how the disk is shared.</extracomment>
-            <translation>Windows %1</translation>
-        </message>
-        <message>
-            <source>Other system %1</source>
-            <translation>Ander systeem %1</translation>
-        </message>
-        <message>
-            <source>Wild OS %1, encrypted</source>
-            <translation>Wild OS %1, versleuteld</translation>
-        </message>
-        <message>
-            <source>Wild OS %1</source>
-            <translation>Wild OS %1</translation>
         </message>
         <message>
             <source>Change</source>
             <extracomment>A link beside a row of the summary, back to where it was chosen.</extracomment>
             <translation>Wijzigen</translation>
-        </message>
-        <message>
-            <source>Takes about 10 minutes. Keep the computer plugged in.</source>
-            <translation>Duurt ongeveer 10 minuten. Houd de computer aangesloten op netstroom.</translation>
-        </message>
-        <message>
-            <source>Takes about 10 minutes. Keep the computer plugged in; you can keep using this trial while it installs.</source>
-            <translation>Duurt ongeveer 10 minuten. Houd de computer aangesloten op netstroom. Je kunt deze proefversie blijven gebruiken tijdens het installeren.</translation>
-        </message>
-        <message>
-            <source>Steam</source>
-            <translation>Steam</translation>
-        </message>
-        <message>
-            <source>Heroic</source>
-            <translation>Heroic</translation>
         </message>
         <message>
             <source>Anti-cheat</source>
@@ -2242,32 +2167,12 @@ Er was geen uitvoer van de opdracht.</translation>
             <translation>Windows-programma's</translation>
         </message>
         <message>
-            <source>%1 and Music, Videos, PDF and Capture, without the office apps</source>
-            <translation>%1 en Muziek, Video's, PDF en Vastleggen, zonder de kantoorapps</translation>
-        </message>
-        <message>
             <source>%1 and %2 of the 5 office apps</source>
             <translation>%1 en %2 van de 5 kantoorapps</translation>
         </message>
         <message>
-            <source>%1 and all the Wild OS apps</source>
-            <translation>%1 en alle Wild OS-apps</translation>
-        </message>
-        <message>
             <source>Comes with</source>
             <translation>Inclusief</translation>
-        </message>
-        <message>
-            <source>Runs</source>
-            <translation>Modus</translation>
-        </message>
-        <message>
-            <source>Light on memory</source>
-            <translation>Zuinig met geheugen</translation>
-        </message>
-        <message>
-            <source>Full experience</source>
-            <translation>Volledige ervaring</translation>
         </message>
         <message>
             <source>After you sign in</source>
@@ -2281,44 +2186,107 @@ Er was geen uitvoer van de opdracht.</translation>
             <source>Nothing more to set up</source>
             <translation>Niets meer in te stellen</translation>
         </message>
+        <message>
+            <source>This is the last step before anything on your disk changes.</source>
+            <translation>Dit is de laatste stap voordat er iets op je schijf verandert.</translation>
+        </message>
+        <message>
+            <source>%1, without the office apps</source>
+            <translation>%1, zonder de kantoorapps</translation>
+        </message>
+        <message>
+            <source>%1 and all the office apps</source>
+            <translation>%1 en alle kantoorapps</translation>
+        </message>
+        <message>
+            <source>%1, light on memory</source>
+            <extracomment>%1 is what is installed, such as "Brave and all the office apps". "full experience" is how Wild OS runs.</extracomment>
+            <translation>%1, zuinig met geheugen</translation>
+        </message>
+        <message>
+            <source>%1, full experience</source>
+            <translation>%1, volledige ervaring</translation>
+        </message>
+        <message>
+            <source>Beside Windows, which shrinks to %1</source>
+            <translation>Naast Windows, dat krimpt tot %1</translation>
+        </message>
+        <message>
+            <source>Beside the other system, which shrinks to %1</source>
+            <translation>Naast het andere systeem, dat krimpt tot %1</translation>
+        </message>
+        <message>
+            <source>In place of Windows</source>
+            <translation>In plaats van Windows</translation>
+        </message>
+        <message>
+            <source>The whole disk</source>
+            <translation>De hele schijf</translation>
+        </message>
+        <message>
+            <source>The partitions you set up</source>
+            <translation>De partities die je hebt ingesteld</translation>
+        </message>
+        <message>
+            <source>%1, encrypted</source>
+            <extracomment>%1 is where Wild OS goes, such as "In place of Windows".</extracomment>
+            <translation>%1, versleuteld</translation>
+        </message>
+        <message>
+            <source>Including Windows and all its files and programs.</source>
+            <translation>Ook Windows en alle bijbehorende bestanden en programma's.</translation>
+        </message>
+        <message>
+            <source>Including the other system and all its files.</source>
+            <translation>Ook het andere systeem en alle bijbehorende bestanden.</translation>
+        </message>
+        <message>
+            <source>Language</source>
+            <translation>Taal</translation>
+        </message>
+        <message>
+            <source>%1, %2 keyboard</source>
+            <extracomment>The language, then the name of a keyboard layout.</extracomment>
+            <translation>%1, toetsenbord: %2</translation>
+        </message>
+        <message>
+            <source>Takes about 10 minutes. Keep the PC plugged in.</source>
+            <translation>Duurt ongeveer 10 minuten. Laat de pc aangesloten op netstroom.</translation>
+        </message>
     </context>
     <context>
         <name>welcomeq</name>
         <message>
-            <source>Before we start</source>
-            <translation>Voordat we beginnen</translation>
-        </message>
-        <message>
             <source>Checking this computer.</source>
             <translation>Deze computer wordt gecontroleerd.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. One thing in Windows needs changing before Wild OS can safely sit alongside it.</source>
-            <translation>We hebben deze computer gecontroleerd. Eén ding in Windows moet worden gewijzigd voordat Wild OS er veilig naast kan staan.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Two things in Windows need changing before Wild OS can safely sit alongside it.</source>
-            <translation>We hebben deze computer gecontroleerd. Twee dingen in Windows moeten worden gewijzigd voordat Wild OS er veilig naast kan staan.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Three things in Windows need changing before Wild OS can safely sit alongside it.</source>
-            <translation>We hebben deze computer gecontroleerd. Drie dingen in Windows moeten worden gewijzigd voordat Wild OS er veilig naast kan staan.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. One thing needs your attention.</source>
-            <translation>We hebben deze computer gecontroleerd. Eén ding heeft je aandacht nodig.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Everything is ready for Wild OS.</source>
-            <translation>We hebben deze computer gecontroleerd. Alles is klaar voor Wild OS.</translation>
         </message>
         <message>
             <source>Wild OS cannot be installed on this computer</source>
             <translation>Wild OS kan niet op deze computer worden geïnstalleerd</translation>
         </message>
         <message>
-            <source>Show me how</source>
-            <translation>Laat zien hoe</translation>
+            <source>This PC</source>
+            <translation>Deze pc</translation>
+        </message>
+        <message>
+            <source>One thing in Windows needs changing before Wild OS can sit beside it. Replacing Windows needs no change.</source>
+            <translation>Er moet één ding worden gewijzigd in Windows voordat Wild OS ernaast kan staan. Als je Windows vervangt, is dat niet nodig.</translation>
+        </message>
+        <message>
+            <source>Two things in Windows need changing before Wild OS can sit beside it. Replacing Windows needs neither.</source>
+            <translation>Er moeten twee dingen worden gewijzigd in Windows voordat Wild OS ernaast kan staan. Als je Windows vervangt, is geen van beide nodig.</translation>
+        </message>
+        <message>
+            <source>Three things in Windows need changing before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
+            <translation>Er moeten drie dingen worden gewijzigd in Windows voordat Wild OS ernaast kan staan. Als je Windows vervangt, is dat allemaal niet nodig.</translation>
+        </message>
+        <message>
+            <source>One thing needs your attention.</source>
+            <translation>Eén ding vraagt je aandacht.</translation>
+        </message>
+        <message>
+            <source>Everything is ready for Wild OS.</source>
+            <translation>Alles is klaar voor Wild OS.</translation>
         </message>
     </context>
 </TS>

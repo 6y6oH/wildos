@@ -1,3 +1,30 @@
+wildos-installer (0.1.23) trixie; urgency=medium
+
+  * The installer has seven steps with the same look throughout, starting
+    with one page for language and keyboard.
+  * Encrypting the disk is one switch, on unless you turn it off.
+  * Ready to install lists your choices, each with a way to change it.
+  * Restart waits until the recovery key is saved or written down.
+  * If an install stops, the page says what went wrong and what to try, and
+    can open the log or start over.
+  * Help slides over the page instead of opening a window.
+  * Light on memory is picked beforehand on PCs with less than 8 GB of
+    memory, and Full experience on the rest.
+  * Where to install offers ready-made sizes beside Windows and says what is
+    kept and what is erased.
+  * Erasing the disk is never picked beforehand when Windows is on it, also
+    when BitLocker or too little space keeps Wild OS from going beside it.
+  * Looking for the Windows edition no longer gets in the way of finding the
+    disks, which could hide Keep Windows and add Wild OS.
+  * Set up disks yourself never takes a Windows drive or another system's
+    drive for start-up files, and Back undoes the plan on every disk.
+  * Nothing is picked beforehand on a disk that already has something on it.
+  * Screen readers read the choices on Where to install by name.
+  * On older PCs, Set up disks yourself no longer asks for a start-up area it
+    has already made.
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 28 Dec 2026 16:02:16 +0000
+
 wildos-installer (0.1.22) trixie; urgency=medium
 
   * How should Wild OS run? has nothing picked beforehand. Continue waits

@@ -1,5 +1,5 @@
-/* A labelled WildOS.UI text field in the large size (42px, radius 10, 14px)
- * of the account form, with an optional hint or error line underneath.
+/* A labelled WildOS.UI text field in the large size (42px, radius 10), with
+ * a line underneath for a hint or an error.
  */
 import QtQuick
 import QtQuick.Layouts
@@ -14,19 +14,17 @@ ColumnLayout {
     property alias text: input.text
     // Password fields get the show and hide button; UI.TextField then owns echoMode.
     property int echoMode: TextInput.Normal
-    property alias validator: input.validator
     property alias input: input
     property alias placeholder: input.placeholderText
+    // Something between the field and its hint, such as a password's strength.
+    default property alias extra: extraColumn.data
 
     spacing: 6
 
-    Text {
+    WHeading {
         text: field.label
-        color: UI.Style.ink
-        font.family: UI.Style.fontFamily
-        font.letterSpacing: UI.Style.tracking(13)
-        font.pixelSize: 13
-        font.weight: UI.Style.weightMedium
+        size: 13
+        Accessible.ignored: true
     }
 
     UI.TextField {
@@ -37,16 +35,23 @@ ColumnLayout {
         revealable: field.echoMode === TextInput.Password
         UI.NoPaste { enabled: field.echoMode === TextInput.Password }
         Accessible.name: field.label
+        Accessible.description: hintLabel.text
     }
 
-    Text {
+    ColumnLayout {
+        id: extraColumn
+        Layout.fillWidth: true
+        visible: children.length > 0
+    }
+
+    UI.Label {
+        id: hintLabel
         Layout.fillWidth: true
         visible: text !== ""
         text: field.error !== "" ? field.error : field.hint
+        size: 12
         color: field.error !== "" ? UI.Style.danger : UI.Style.inkMuted
-        font.family: UI.Style.fontFamily
-        font.letterSpacing: UI.Style.tracking(12)
-        font.pixelSize: 12
-        wrapMode: Text.WordWrap
+        wrapMode: Text.Wrap
+        elide: Text.ElideNone
     }
 }

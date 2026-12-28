@@ -27,9 +27,10 @@ PKG = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SAME = re.compile(r'^(Wild OS|Windows|Windows \(C:\)|WildOS|[\d\s.,:%/·•×+-]+|\d+\.|[A-Z]{1,5}|[\w.-]+/[\w.-]+)?$')
 
 
-# The licence is only ever in English, languages are named in themselves, and
-# layouts keep their English name in a language xkeyboard-config lacks.
-ENGLISH_ANYWAY = ('1-licence-full', '1-language', '3-keyboard')
+# The licence is only ever in English, languages are named in themselves,
+# layouts keep their English name in a language xkeyboard-config lacks, and
+# a failed install shows the error and the log as they are.
+ENGLISH_ANYWAY = ('2-terms-full', '1-language', '1-language-search', '9-failed', '9-failed-log')
 
 
 class Installer:
@@ -75,7 +76,8 @@ def english():
     for ctx in ET.parse(os.path.join(PKG, 'i18n', 'wildos-installer_fr.ts')).getroot().iter('context'):
         for msg in ctx.iter('message'):
             source, target = msg.findtext('source'), msg.findtext('translation') or ''
-            if source != target and re.sub(r'%\w', '', source).strip(' ,()'):
+            # A size is the same in most languages, and '.+ GB' would match far more.
+            if source != target and re.sub(r'%\w|[GM]B', '', source).strip(' ,()'):
                 out.append(re.compile(re.sub(r'%(\w)', '.+', re.escape(source).replace(r'\%', '%')) + '$'))
     return out
 
@@ -108,6 +110,19 @@ def main(language, out):
                 problems += 1
                 print(f'{name:22} {t["where"]:28} {", ".join(wrong)}: {plain[:90]!r}')
 
+    def tab(page):
+        """Everything Tab reaches, once round; each must have a name."""
+        reached = []
+        for _ in range(40):
+            now = app.ask(do='keys', keys='Tab')['focus']
+            if not now or now[0] in reached:
+                break
+            reached.append(now[0])
+        print(f'{page}, by keyboard:', '; '.join(reached))
+        for one in reached:
+            if one.endswith((': ', ' ')) or ('NO NAME' in one and 'RootItem' not in one):
+                print(f'{page}: no name for a screen reader: {one}')
+
     nav = 'calamares-navigation'
     step = 'ViewManager.currentStepIndex'
 
@@ -122,85 +137,144 @@ def main(language, out):
     if pseudo:
         app.ask(do='pseudo', on=True)
         # The widgets of the disk page read their texts on this event.
-        app.js('licence', 'Language.pick("en_US")')
+        app.js('keyboardq', 'Language.pick("en_US")')
         app.ask(do='pseudo', on=True)
 
     if start:
+        app.js(nav, 'ViewManager.next()')
         app.js('licence', 'Installer.licenceAccepted = true')
-        advance(4)
-        app.js(nav, 'ViewManager.back(), ViewManager.back(), ViewManager.back(), ViewManager.back()')
+        advance(5)
+        for _ in range(8):
+            if app.js(nav, step) > 0:
+                app.js(nav, 'ViewManager.back()')
         time.sleep(1)
-        app.js('licence', f'Language.pick("{language}")')
+        # Back to a person who has accepted nothing yet.
+        app.js('licence', 'Installer.licenceAccepted = false')
+        app.js('keyboardq', f'Language.pick("{language}")')
 
-    look('1-licence')
-    app.js('licence', 'languageWindow.open()')
+    def held(page):
+        """Continue must wait on this page."""
+        if app.js(nav, 'String(ready)') != 'false':
+            print(f'{page}: Continue does not wait')
+
+    def ends(page, name, scroller='page'):
+        """The page, and what is below it where it scrolls."""
+        look(name)
+        over = app.js(page, scroller + '.overflow')
+        if over > 1:
+            print(f'{name}: scrolls by {round(over)}')
+            app.js(page, scroller + '.toEnd()')
+            look(name + '-end')
+            app.js(page, scroller + '.toTop()')
+
+    def disk():
+        """Where to install, and the disk editor."""
+        look('5-disk')
+        tab('5-disk')
+        for size in ('smallest', 'half', 'recommended'):
+            said = app.ask(do='press', name=size)
+            if 'ok' in said:
+                look(f'5-disk-{size}')
+        app.ask(do='choose', at=int(app.ask(do='choose')['ok'] > 2))
+        look('5-disk-erase')
+        # As pressing Continue leaves it: the keyboard in the footer.
+        app.ask(do='keys', keys='Tab')
+        app.ask(do='choose', last=True)
+        time.sleep(1)
+        app.js(nav, 'ViewManager.next()')
+        look('5-disk-editor')
+        held('Disk editor')
+        tab('5-disk-editor')
+        print('system on the last part:', app.ask(do='role', row=0, role='system'))
+        look('5-disk-editor-system')
+        if app.js(nav, 'String(ready)') != 'true':
+            print('Disk editor: Continue still waits with a system part')
+        tab('5-disk-editor-system')
+        app.js(nav, 'ViewManager.back()')
+        time.sleep(1)
+        app.ask(do='choose')
+
+    if os.environ.get('WILDOS_CHECK_ONLY') == 'disk':
+        app.js(nav, 'ViewManager.next()')
+        app.js('licence', 'Installer.licenceAccepted = true')
+        advance(5)
+        disk()
+        print(f'{language}: {problems} to look at, screenshots in {out}')
+        app.process.terminate()
+        return
+
     look('1-language')
-    app.js('licence', 'languageWindow.close()')
+    tab('1-language')
+    lang = 'Global.value("localeConf")'
+    advance(1)
+    look('2-terms')
+    tab('2-terms')
+    held('Terms')
     app.js('licence', 'licenceWindow.openAtWarranty()')
-    look('1-licence-full')
+    look('2-terms-full')
     app.js('licence', 'licenceWindow.close()')
     app.js('licence', 'Installer.licenceAccepted = true')
-    app.js(nav, 'ViewManager.next()')
-    look('2-checks')
-    for topic in ('general', 'choosing', 'bitlocker', 'faststartup', 'dirty', 'space', 'encryption'):
-        app.js('calamares-sidebar', f'help.openOn("{topic}")')
-        look(f'2-help-{topic}')
-        app.js('calamares-sidebar', 'help.close()')
-    advance(3)
-    look('3-keyboard')
-    lang = 'Global.value("localeConf")'
+    advance(2)
+    ends('welcomeq', '3-this-pc')
+    tab('3-this-pc')
+    for topic in ('general', 'choosing', 'virtualisation', 'uefi', 'bitlocker', 'faststartup', 'dirty', 'space', 'encryption'):
+        app.js('welcomeq', f'Installer.openHelp("{topic}", Qt.resolvedUrl("HelpPanel.qml"))')
+        look(f'3-help-{topic}')
+    print('Tab in the help panel stays in it:', app.ask(do='keys', keys='Tab Tab Shift+Tab')['focus'])
+    app.ask(do='keys', keys='Esc')
+    time.sleep(1)
+    print('Esc closes it, back to:', app.ask(do='keys', keys='Shift')['focus'], app.js('welcomeq', 'String(Installer.helpTopic)'))
     print('installs with', app.js('welcomeq', f'{lang}.LANG + ", dates in " + {lang}.LC_TIME + ", " + Global.value("locationRegion")'
-                                              ' + "/" + Global.value("locationZone")'),
-          'and the keyboard', app.js('keyboardq', 'detectedKey + " " + detectedVariant'))
+                                              ' + "/" + Global.value("locationZone")'))
     advance(4)
-    look('4-setup')
-    # Nothing is picked for how Wild OS runs, and Continue waits for it.
-    print('Your setup waits for how Wild OS runs:', app.js(nav, 'String(!Installer.setup.feel) + " " + note'))
-    app.js('setup', 'set("feel", "full")')
+    ends('setup', '4-setup')
+    tab('4-setup')
+    print('Wild OS starts on:', app.js('setup', 'String(Installer.setup.feel)'))
     for key, value in (('wm', 'true'), ('gm', 'true'), ('ac', 'true'), ('apps', '"pick"'), ('br', '"Firefox"')):
         app.js('setup', f'set("{key}", {value})')
-    # With no terms ticked the Windows programs screen must hold Continue.
-    print('Your setup holds for the terms:', app.js('setup', '!windowsReady'))
+    ends('setup', '4-setup-yes')
     for screen in ('win', 'game', 'apps'):
         app.js('setup', f'Installer.setupPage = "{screen}"')
-        look(f'4-setup-{screen}')
-        app.js('setup', 'flick.contentY = Math.max(0, flick.contentHeight - flick.height)')
-        look(f'4-setup-{screen}-end')
+        ends('setup', f'4-setup-{screen}')
+        tab(f'4-setup-{screen}')
+        if screen == 'win':
+            held('Windows programs')
     app.js('setup', 'Installer.setupPage = "ask"')
-    app.js('setup', 'flick.contentY = Math.max(0, flick.contentHeight - flick.height)')
-    look('4-setup-end')
     print('answers:', app.js('setup', 'Global.value("wildosSetupJson")'))
-    for topic in ('virtualisation', 'uefi'):
-        app.js('calamares-sidebar', f'help.openOn("{topic}")')
-        look(f'4-help-{topic}')
-        app.js('calamares-sidebar', 'help.close()')
     advance(5)
-    look('5-disk')
-    app.ask(do='choose', last=True)
-    time.sleep(1)
-    app.js(nav, 'ViewManager.next()')
-    look('5-disk-editor')
-    app.js(nav, 'ViewManager.back()')
-    time.sleep(1)
-    app.ask(do='choose', last=False)
-    look('5-disk-first')
+    disk()
     advance(6)
-    look('6-encryption')
-    for page in ('encryption', 'summaryq'):
-        app.ask(do='show', page=page)
-        if page == 'summaryq':
-            for mode, other in (('alongside', 'Windows'), ('erase', 'Windows'), ('manual', '')):
-                app.js(page, f'plan = {{mode: "{mode}", other: "{other}", disk: "Samsung SSD 990 PRO 1TB", '
-                             'diskSize: 1e12, otherSize: 4e11, wildosSize: 6e11, erase: ["Windows (C:)"]}')
-                look(f'7-summary-{mode}')
+    ends('encryption', '6-password')
+    print('The password box has the keyboard:', app.ask(do='keys', keys='Shift')['focus'])
+    tab('6-password')
+    held('Disk password')
+    app.js('encryption', 'encrypt = false')
+    ends('encryption', '6-password-off')
+    app.js('encryption', 'encrypt = true')
+    app.ask(do='show', page='summaryq')
+    app.js('summaryq', 'onActivate()')
+    for mode, other in (('alongside', 'Windows'), ('erase', 'Windows'), ('manual', '')):
+        app.js('summaryq', f'plan = {{mode: "{mode}", other: "{other}", disk: "Samsung SSD 990 PRO 1TB", '
+                           'diskSize: 1e12, otherSize: 4e11, wildosSize: 6e11, erase: ["Windows (C:)"]}')
+        ends('summaryq', f'7-ready-{mode}')
     app.ask(do='show', page='show')
     app.js('show', 'onActivate()')
-    look('8-install')
+    for part in (0.1, 0.45, 0.9):
+        app.js('show', f'progress = {part}')
+        look(f'8-installing-{round(part * 100)}')
     app.ask(do='show', page='finishedq')
-    app.js('finishedq', 'keptOther = true, keptWindows = true, keyAdded = true, keyAsked = true')
     look('9-finished')
+    app.js('finishedq', 'keptOther = true, keptWindows = true, keyAdded = true, keyAsked = true')
+    ends('finishedq', '9-finished-key', 'done')
+    tab('9-finished')
     app.js('finishedq', 'choosingDrive = true')
-    look('9-finished-drive')
+    ends('finishedq', '9-finished-drive', 'done')
+    app.js('finishedq', 'choosingDrive = false, wroteDown = true, Installer.keySaved = true')
+    look('9-finished-saved')
+    app.js('finishedq', 'failed = true, stage = 2, problem = "Failed to unpack the image. rsync failed with error code 23."')
+    look('9-failed')
+    app.js('finishedq', 'Installer.openHelp("log", Qt.resolvedUrl("HelpPanel.qml"))')
+    look('9-failed-log')
     print(f'{language}: {problems} to look at, screenshots in {out}')
     app.process.terminate()
 

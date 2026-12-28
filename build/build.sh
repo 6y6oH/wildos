@@ -1820,6 +1820,173 @@ with urllib.request.urlopen(sys.argv[1], timeout=120) as r, open(sys.argv[2], "w
     fi
     cp "$cached"/*.deb "$WORK/repo/"
 )
+# KDE's Qt Quick style with the patch from build/patches/kf6-qqc2-desktop-style:
+# the switch in KDE apps is the squared one WildOS.UI draws (Toggle.qml).
+(
+    cd "$WORK"
+    version=$(apt-cache policy qml6-module-org-kde-desktop | sed -n 's/^  Candidate: //p')
+    if [ -z "$version" ] || [ "$version" = "(none)" ]; then
+        apt-get update -qq
+        version=$(apt-cache policy qml6-module-org-kde-desktop | sed -n 's/^  Candidate: //p')
+    fi
+    stamp=$(cat "$SRC"/build/patches/kf6-qqc2-desktop-style/*.patch | sha256sum | cut -c1-12)
+    cached="$REBUILDS/kf6-qqc2-desktop-style/$version$(wildos_suffix kf6-qqc2-desktop-style)-$stamp"
+    if [ ! -d "$cached" ]; then
+        log "Building patched KDE controls $version"
+        echo "deb-src http://deb.debian.org/debian $SUITE main" > /etc/apt/sources.list.d/wildos-src.list
+        apt-get update -qq
+        DEBIAN_FRONTEND=noninteractive apt-get build-dep -y -qq "kf6-qqc2-desktop-style=$version" >/dev/null
+        rm -rf kf6-qqc2-desktop-style-src && mkdir kf6-qqc2-desktop-style-src && cd kf6-qqc2-desktop-style-src
+        apt-get source -qq "kf6-qqc2-desktop-style=$version" >/dev/null
+        cd kf6-qqc2-desktop-style-*/
+        mkdir -p debian/patches
+        for patch in "$SRC"/build/patches/kf6-qqc2-desktop-style/*.patch; do
+            cp "$patch" debian/patches/
+            basename "$patch" >> debian/patches/series
+        done
+        {
+            printf 'kf6-qqc2-desktop-style (%s%s) %s; urgency=medium\n\n' "$version" "$(wildos_suffix kf6-qqc2-desktop-style)" "$SUITE"
+            printf '  * Wild OS patches: %s\n\n' "$(cd "$SRC/build/patches/kf6-qqc2-desktop-style" && ls *.patch | tr '\n' ' ')"
+            printf ' -- Wild OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
+            cat debian/changelog
+        } > debian/changelog.new
+        mv debian/changelog.new debian/changelog
+        DEB_BUILD_OPTIONS="nocheck nodoc parallel=$BUILD_THREADS" dpkg-buildpackage -us -uc -b >/dev/null
+        fill="$cached.part.$BASHPID"
+        rm -rf "$fill" && mkdir -p "$fill"
+        cp ../*+wildos[0-9]*_*.deb "$fill/"
+        rm -f "$fill"/*dbgsym*
+        cd "$WORK" && rm -rf kf6-qqc2-desktop-style-src
+        # Another build may have made the same one meanwhile; either copy is good.
+        mv -T "$fill" "$cached" 2>/dev/null || rm -rf "$fill"
+    fi
+    cp "$cached"/*.deb "$WORK/repo/"
+)
+# The other KDE style, for programs made without Qt Widgets, with the same
+# switch (build/patches/qqc2-breeze-style).
+(
+    cd "$WORK"
+    version=$(apt-cache policy qml6-module-org-kde-breeze | sed -n 's/^  Candidate: //p')
+    if [ -z "$version" ] || [ "$version" = "(none)" ]; then
+        apt-get update -qq
+        version=$(apt-cache policy qml6-module-org-kde-breeze | sed -n 's/^  Candidate: //p')
+    fi
+    stamp=$(cat "$SRC"/build/patches/qqc2-breeze-style/*.patch | sha256sum | cut -c1-12)
+    cached="$REBUILDS/qqc2-breeze-style/$version$(wildos_suffix qqc2-breeze-style)-$stamp"
+    if [ ! -d "$cached" ]; then
+        log "Building patched KDE Breeze controls $version"
+        echo "deb-src http://deb.debian.org/debian $SUITE main" > /etc/apt/sources.list.d/wildos-src.list
+        apt-get update -qq
+        DEBIAN_FRONTEND=noninteractive apt-get build-dep -y -qq "qqc2-breeze-style=$version" >/dev/null
+        rm -rf qqc2-breeze-style-src && mkdir qqc2-breeze-style-src && cd qqc2-breeze-style-src
+        apt-get source -qq "qqc2-breeze-style=$version" >/dev/null
+        cd qqc2-breeze-style-*/
+        mkdir -p debian/patches
+        for patch in "$SRC"/build/patches/qqc2-breeze-style/*.patch; do
+            cp "$patch" debian/patches/
+            basename "$patch" >> debian/patches/series
+        done
+        {
+            printf 'qqc2-breeze-style (%s%s) %s; urgency=medium\n\n' "$version" "$(wildos_suffix qqc2-breeze-style)" "$SUITE"
+            printf '  * Wild OS patches: %s\n\n' "$(cd "$SRC/build/patches/qqc2-breeze-style" && ls *.patch | tr '\n' ' ')"
+            printf ' -- Wild OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
+            cat debian/changelog
+        } > debian/changelog.new
+        mv debian/changelog.new debian/changelog
+        DEB_BUILD_OPTIONS="nocheck nodoc parallel=$BUILD_THREADS" dpkg-buildpackage -us -uc -b >/dev/null
+        fill="$cached.part.$BASHPID"
+        rm -rf "$fill" && mkdir -p "$fill"
+        cp ../*+wildos[0-9]*_*.deb "$fill/"
+        rm -f "$fill"/*dbgsym*
+        cd "$WORK" && rm -rf qqc2-breeze-style-src
+        # Another build may have made the same one meanwhile; either copy is good.
+        mv -T "$fill" "$cached" 2>/dev/null || rm -rf "$fill"
+    fi
+    cp "$cached"/*.deb "$WORK/repo/"
+)
+# Plasma's own pop-ups, with the same switch (build/patches/libplasma).
+(
+    cd "$WORK"
+    version=$(apt-cache policy plasma-desktoptheme | sed -n 's/^  Candidate: //p')
+    if [ -z "$version" ] || [ "$version" = "(none)" ]; then
+        apt-get update -qq
+        version=$(apt-cache policy plasma-desktoptheme | sed -n 's/^  Candidate: //p')
+    fi
+    stamp=$(cat "$SRC"/build/patches/libplasma/*.patch | sha256sum | cut -c1-12)
+    cached="$REBUILDS/libplasma/$version$(wildos_suffix libplasma)-$stamp"
+    if [ ! -d "$cached" ]; then
+        log "Building patched Plasma controls $version"
+        echo "deb-src http://deb.debian.org/debian $SUITE main" > /etc/apt/sources.list.d/wildos-src.list
+        apt-get update -qq
+        DEBIAN_FRONTEND=noninteractive apt-get build-dep -y -qq "libplasma=$version" >/dev/null
+        rm -rf libplasma-src && mkdir libplasma-src && cd libplasma-src
+        apt-get source -qq "libplasma=$version" >/dev/null
+        cd libplasma-*/
+        mkdir -p debian/patches
+        for patch in "$SRC"/build/patches/libplasma/*.patch; do
+            cp "$patch" debian/patches/
+            basename "$patch" >> debian/patches/series
+        done
+        {
+            printf 'libplasma (%s%s) %s; urgency=medium\n\n' "$version" "$(wildos_suffix libplasma)" "$SUITE"
+            printf '  * Wild OS patches: %s\n\n' "$(cd "$SRC/build/patches/libplasma" && ls *.patch | tr '\n' ' ')"
+            printf ' -- Wild OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
+            cat debian/changelog
+        } > debian/changelog.new
+        mv debian/changelog.new debian/changelog
+        DEB_BUILD_OPTIONS="nocheck nodoc parallel=$BUILD_THREADS" dpkg-buildpackage -us -uc -b >/dev/null
+        fill="$cached.part.$BASHPID"
+        rm -rf "$fill" && mkdir -p "$fill"
+        cp ../*+wildos[0-9]*_*.deb "$fill/"
+        rm -f "$fill"/*dbgsym*
+        cd "$WORK" && rm -rf libplasma-src
+        # Another build may have made the same one meanwhile; either copy is good.
+        mv -T "$fill" "$cached" 2>/dev/null || rm -rf "$fill"
+    fi
+    cp "$cached"/*.deb "$WORK/repo/"
+)
+# The style of older KDE programs, with the same switch
+# (build/patches/qqc2-desktop-style).
+(
+    cd "$WORK"
+    version=$(apt-cache policy qml-module-org-kde-qqc2desktopstyle | sed -n 's/^  Candidate: //p')
+    if [ -z "$version" ] || [ "$version" = "(none)" ]; then
+        apt-get update -qq
+        version=$(apt-cache policy qml-module-org-kde-qqc2desktopstyle | sed -n 's/^  Candidate: //p')
+    fi
+    stamp=$(cat "$SRC"/build/patches/qqc2-desktop-style/*.patch | sha256sum | cut -c1-12)
+    cached="$REBUILDS/qqc2-desktop-style/$version$(wildos_suffix qqc2-desktop-style)-$stamp"
+    if [ ! -d "$cached" ]; then
+        log "Building patched KDE 5 controls $version"
+        echo "deb-src http://deb.debian.org/debian $SUITE main" > /etc/apt/sources.list.d/wildos-src.list
+        apt-get update -qq
+        DEBIAN_FRONTEND=noninteractive apt-get build-dep -y -qq "qqc2-desktop-style=$version" >/dev/null
+        rm -rf qqc2-desktop-style-src && mkdir qqc2-desktop-style-src && cd qqc2-desktop-style-src
+        apt-get source -qq "qqc2-desktop-style=$version" >/dev/null
+        cd qqc2-desktop-style-*/
+        mkdir -p debian/patches
+        for patch in "$SRC"/build/patches/qqc2-desktop-style/*.patch; do
+            cp "$patch" debian/patches/
+            basename "$patch" >> debian/patches/series
+        done
+        {
+            printf 'qqc2-desktop-style (%s%s) %s; urgency=medium\n\n' "$version" "$(wildos_suffix qqc2-desktop-style)" "$SUITE"
+            printf '  * Wild OS patches: %s\n\n' "$(cd "$SRC/build/patches/qqc2-desktop-style" && ls *.patch | tr '\n' ' ')"
+            printf ' -- Wild OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
+            cat debian/changelog
+        } > debian/changelog.new
+        mv debian/changelog.new debian/changelog
+        DEB_BUILD_OPTIONS="nocheck nodoc parallel=$BUILD_THREADS" dpkg-buildpackage -us -uc -b >/dev/null
+        fill="$cached.part.$BASHPID"
+        rm -rf "$fill" && mkdir -p "$fill"
+        cp ../*+wildos[0-9]*_*.deb "$fill/"
+        rm -f "$fill"/*dbgsym*
+        cd "$WORK" && rm -rf qqc2-desktop-style-src
+        # Another build may have made the same one meanwhile; either copy is good.
+        mv -T "$fill" "$cached" 2>/dev/null || rm -rf "$fill"
+    fi
+    cp "$cached"/*.deb "$WORK/repo/"
+)
 # Calculator (KCalc) with the patch from build/patches/kcalc: the display
 # font setting applies at once and to the expression line too (#384).
 (

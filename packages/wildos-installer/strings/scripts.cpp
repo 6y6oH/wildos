@@ -18,107 +18,71 @@ QT_TRANSLATE_NOOP("install-job", "The installer found no encrypted partition to 
 //: Shown on the page of a failed install. The first {} is a disk partition such as /dev/sda2, the second the program's own error. Keep both, in this order.
 QT_TRANSLATE_NOOP("install-job", "cryptsetup could not add it to {}: {}");
 
-//: A result on the "Before we start" page, as a short title.
+//: A result on the "This PC" page, as a short title.
 QT_TRANSLATE_NOOP("check-computer", "Windows is using BitLocker");
 
-//: A result on the "Before we start" page, explained.
-QT_TRANSLATE_NOOP("check-computer", "BitLocker is Windows' own drive encryption. To make room for Wild OS we need to resize the Windows drive, which BitLocker blocks. Pause it in Windows for one restart; Windows switches it back on afterwards.");
+//: A result on the "This PC" page, explained.
+QT_TRANSLATE_NOOP("check-computer", "Windows' own drive encryption. Suspend it in Windows so its drive can be made smaller.");
 
-//: A step to follow in Windows. Name its buttons and settings as Windows does in your language.
-QT_TRANSLATE_NOOP("check-computer", "Restart into Windows and open Settings");
-
-//: A step to follow in Windows. Name its buttons and settings as Windows does in your language.
-QT_TRANSLATE_NOOP("check-computer", "Go to Privacy and security, then Device encryption (or search \"Manage BitLocker\")");
-
-//: A step to follow in Windows. Name its buttons and settings as Windows does in your language.
-QT_TRANSLATE_NOOP("check-computer", "Choose Suspend protection, then restart back into this installer");
-
-//: A result on the "Before we start" page, as a short title.
+//: A result on the "This PC" page, as a short title.
 QT_TRANSLATE_NOOP("check-computer", "Windows Fast Startup is on");
 
-//: A result on the "Before we start" page, explained.
-QT_TRANSLATE_NOOP("check-computer", "This Windows setting keeps Windows half-asleep, which can damage files you open from both systems. Turning it off makes Windows start a few seconds slower.");
+//: A result on the "This PC" page, explained.
+QT_TRANSLATE_NOOP("check-computer", "It keeps Windows half asleep, which can damage files opened from another system.");
 
-//: A step to follow in Windows. Name its buttons and settings as Windows does in your language.
-QT_TRANSLATE_NOOP("check-computer", "In Windows, open Control Panel, then Power Options");
-
-//: A step to follow in Windows. Name its buttons and settings as Windows does in your language.
-QT_TRANSLATE_NOOP("check-computer", "Choose \"Choose what the power buttons do\"");
-
-//: A step to follow in Windows. Name its buttons and settings as Windows does in your language.
-QT_TRANSLATE_NOOP("check-computer", "Untick \"Turn on fast startup\" and save");
-
-//: A result on the "Before we start" page, as a short title.
+//: A result on the "This PC" page, as a short title.
 QT_TRANSLATE_NOOP("check-computer", "Secure Boot is on");
 
-//: A result on the "Before we start" page, explained.
-QT_TRANSLATE_NOOP("check-computer", "Wild OS works with Secure Boot, so you can leave it on.");
+//: A result on the "This PC" page, explained.
+QT_TRANSLATE_NOOP("check-computer", "Wild OS works with it, so leave it on.");
 
-//: A result on the "Before we start" page, as a short title.
+//: A result on the "This PC" page, as a short title.
 QT_TRANSLATE_NOOP("check-computer", "Running on battery");
 
-//: A result on the "Before we start" page, explained.
+//: A result on the "This PC" page, explained.
 QT_TRANSLATE_NOOP("check-computer", "Plug the computer in before you install. If the battery runs out halfway, Wild OS will not start.");
 
-//: A result on the "Before we start" page, as a short title.
+//: A result on the "This PC" page, as a short title.
 QT_TRANSLATE_NOOP("check-computer", "Plugged in");
 
-//: A result on the "Before we start" page, explained.
-QT_TRANSLATE_NOOP("check-computer", "Keep it plugged in until setup finishes.");
+//: A result on the "This PC" page, explained.
+QT_TRANSLATE_NOOP("check-computer", "Keep it plugged in until the install finishes.");
 
-//: A result on the "Before we start" page, as a short title.
+//: A result on the "This PC" page, as a short title.
 QT_TRANSLATE_NOOP("check-computer", "Windows did not shut down fully");
 
-//: A result on the "Before we start" page, explained.
-QT_TRANSLATE_NOOP("check-computer", "The Windows drive was left in the middle of something, so it is not safe to resize it yet. Shutting Windows down properly sorts this out.");
+//: A result on the "This PC" page, explained.
+QT_TRANSLATE_NOOP("check-computer", "Its drive is still marked as in use, so it can't be made smaller yet. Shut Windows down properly first.");
 
-//: A step to follow in Windows. Name its buttons and settings as Windows does in your language.
-QT_TRANSLATE_NOOP("check-computer", "Start Windows and sign in");
-
-//: A step to follow in Windows. Name its buttons and settings as Windows does in your language.
-QT_TRANSLATE_NOOP("check-computer", "Hold Shift while you choose Shut down");
-
-//: A step to follow in Windows. Name its buttons and settings as Windows does in your language.
-QT_TRANSLATE_NOOP("check-computer", "Start this installer again");
-
-//: A result on the "Before we start" page, as a short title.
+//: A result on the "This PC" page, as a short title.
 QT_TRANSLATE_NOOP("check-computer", "Enough space");
 
-//: A result on the "Before we start" page, explained. %1 is a number.
+//: A result on the "This PC" page, explained. %1 is a number.
 QT_TRANSLATE_NOOP("check-computer", "%1 GB free on Windows (C:). Wild OS needs 40 GB.");
 
-//: A result on the "Before we start" page, as a short title.
+//: A result on the "This PC" page, as a short title.
 QT_TRANSLATE_NOOP("check-computer", "Secure Boot is off");
 
-//: A result on the "Before we start" page, explained.
+//: A result on the "This PC" page, explained.
 QT_TRANSLATE_NOOP("check-computer", "Wild OS works either way. You don't need to change it.");
 
-//: A result on the "Before we start" page, as a short title.
-QT_TRANSLATE_NOOP("check-computer", "This computer starts in legacy BIOS mode");
+//: A result on the "This PC" page, as a short title.
+QT_TRANSLATE_NOOP("check-computer", "This PC starts in legacy BIOS mode");
 
-//: A result on the "Before we start" page, explained.
+//: A result on the "This PC" page, explained.
 QT_TRANSLATE_NOOP("check-computer", "Wild OS installs this way too. There is nothing to change.");
 
-//: A result on the "Before we start" page, as a short title.
+//: A result on the "This PC" page, as a short title.
 QT_TRANSLATE_NOOP("check-computer", "Windows (C:) is nearly full");
 
-//: A result on the "Before we start" page, explained. %1 is a number.
+//: A result on the "This PC" page, explained. %1 is a number.
 QT_TRANSLATE_NOOP("check-computer", "Windows has %1 GB free. Wild OS needs 40 GB of it to sit alongside Windows.");
 
-//: A step to follow in Windows. Name its buttons and settings as Windows does in your language.
-QT_TRANSLATE_NOOP("check-computer", "In Windows, open Settings, then System, then Storage");
-
-//: A step to follow in Windows. Name its buttons and settings as Windows does in your language.
-QT_TRANSLATE_NOOP("check-computer", "Use Cleanup recommendations, or move big files to another drive");
-
-//: A step to follow in Windows. Name its buttons and settings as Windows does in your language.
-QT_TRANSLATE_NOOP("check-computer", "Restart into this installer when there is 45 GB free");
-
-//: A result on the "Before we start" page, explained. %1 is a number.
+//: A result on the "This PC" page, explained. %1 is a number.
 QT_TRANSLATE_NOOP("check-computer", "Your %1 GB disk has room. Wild OS needs 40 GB.");
 
-//: A result on the "Before we start" page, as a short title.
+//: A result on the "This PC" page, as a short title.
 QT_TRANSLATE_NOOP("check-computer", "Not enough space");
 
-//: A result on the "Before we start" page, explained. %1 is a number.
+//: A result on the "This PC" page, explained. %1 is a number.
 QT_TRANSLATE_NOOP("check-computer", "Wild OS needs a disk of at least 40 GB. The biggest one here has %1 GB.");

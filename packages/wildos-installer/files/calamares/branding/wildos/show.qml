@@ -1,4 +1,4 @@
-/* The install itself (Installing.dc), the second part of the Install step.
+/* The install itself, the second part of the Install step.
  * Calamares' own progress bar under the slideshow is hidden (stylesheet.qss);
  * this page shows the progress from the JobQueue instead, as five stages.
  *
@@ -25,7 +25,6 @@ Item {
     property double startedAt: 0
     property int minutesLeft: -1
     property bool encrypted: true
-    property bool keptWindows: false
     // [{ stage, from, to }] in overall progress (0 to 1), from execModuleWeights.
     property var spans: []
     // When the progress last moved, and seconds since then. Some steps
@@ -44,8 +43,8 @@ Item {
           modules: ["wildosrecovery", "mount"] },
         { label: qsTr("System files"), doing: qsTr("Copying system files"),
           modules: ["unpackfs", "machineid", "removeuser", "fstab"] },
-        //: A step of the install, not the Settings app: the keyboard, language and time zone.
-        { label: qsTr("Settings"), doing: qsTr("Applying your keyboard, language and time zone"),
+        //: A step of the install, not the Settings app: the language, keyboard and the answers given.
+        { label: qsTr("Settings"), doing: qsTr("Applying your language, keyboard and choices"),
           modules: ["localeq", "keyboardq", "localecfg", "networkcfg", "hwclock", "wildossetup", "packages"] },
         { label: qsTr("Start-up menu"), doing: qsTr("Setting up the start-up menu"),
           modules: ["bootloader-packages", "bootloader", "finalize", "umount"] }
@@ -95,13 +94,26 @@ Item {
         return spans.length ? stages.length : 0;
     }
 
+    // For the page that says where a failed install stopped.
+    onCurrentStageChanged: Global.insert("wildosStage", currentStage)
+
+    // One picture and what it shows, in turn as the install goes on. The
+    // pictures are of Wild OS itself (images/tour-*.webp).
+    readonly property var tour: [
+        { picture: "images/tour-start.webp", title: qsTr("Everything starts here"),
+          body: qsTr("Press the Windows key and type. Start finds apps, files and settings on this PC, and nothing you type leaves it.") },
+        { picture: "images/tour-mail.webp", title: qsTr("Mail and calendar, built in"),
+          body: qsTr("Add your email accounts once and your messages, events and people are together.") },
+        { picture: "images/tour-tables.webp", title: qsTr("Open the files you have"),
+          body: qsTr("Tables, Write and Slides open and save Excel, Word and PowerPoint files.") }
+    ]
+    readonly property int showing: Math.min(tour.length - 1, Math.floor(progress * tour.length))
+
     function onActivate() {
         startedAt = Date.now();
         movedAt = startedAt;
         stillFor = 0;
         encrypted = Global.value("wildosEncrypt") !== false;
-        var plan = Global.value("wildosPlan") || {};
-        keptWindows = plan.mode === "alongside" && plan.other === "Windows";
         buildSpans();
     }
     function onLeave() { }
@@ -137,81 +149,41 @@ Item {
         return qsTr("Still working on this step, %n minute(s) so far. Some computers take a few minutes here.", "", minutes);
     }
 
-    ColumnLayout {
+    WPage {
+        id: page
         anchors.fill: parent
-        anchors.bottomMargin: 22
-        // Closer together in a language whose words make the cards tall.
-        spacing: cardRow.tallest > 140 ? 14 : 22
+        title: qsTr("Installing Wild OS")
+        subtitle: qsTr("This takes about 10 minutes. You can leave it running and come back.")
 
-        ColumnLayout {
+        UI.Card {
             Layout.fillWidth: true
-            spacing: 6
+            clipContent: false
+            topPadding: 18
+            bottomPadding: 18
+            leftPadding: 22
+            rightPadding: 22
 
-            Text {
-                Layout.fillWidth: true
-                text: qsTr("Installing Wild OS")
-                color: UI.Style.ink
-                font.family: UI.Style.fontFamily
-                font.pixelSize: 28
-                font.weight: UI.Style.weightSemiBold
-                font.letterSpacing: -0.28
-            }
-            Text {
-                Layout.fillWidth: true
-                text: qsTr("This takes about 10 minutes. You can leave it running and come back.")
-                color: Qt.rgba(232 / 255, 236 / 255, 248 / 255, 0.8)
-                font.family: UI.Style.fontFamily
-                font.letterSpacing: UI.Style.tracking(14)
-                font.pixelSize: 14
-                lineHeightMode: Text.FixedHeight
-                lineHeight: 21
-                wrapMode: Text.WordWrap
-            }
-        }
-
-        Rectangle {
-            Layout.fillWidth: true
-            implicitHeight: progressCard.implicitHeight + 44
-            radius: 14
-            color: UI.Style.surfaceRaised
-            border.width: 1
-            border.color: UI.Style.borderSubtle
-
-            ColumnLayout {
-                id: progressCard
-                anchors.fill: parent
-                anchors.topMargin: 22
-                anchors.bottomMargin: 22
-                anchors.leftMargin: 24
-                anchors.rightMargin: 24
+            contentItem: ColumnLayout {
                 spacing: 10
 
                 RowLayout {
                     Layout.fillWidth: true
-                    Text {
+                    spacing: 16
+                    UI.Label {
                         Layout.fillWidth: true
                         Layout.minimumWidth: 160
                         text: show.currentStage < show.stages.length ? show.stages[show.currentStage].doing
                                                                      : qsTr("Finishing")
-                        elide: Text.ElideRight
                         // Keeps Arabic apart from the time left beside it.
                         horizontalAlignment: Text.AlignLeft
-                        color: UI.Style.ink
-                        font.family: UI.Style.fontFamily
-                        font.letterSpacing: UI.Style.tracking(13)
-                        font.pixelSize: 13
                         font.weight: UI.Style.weightMedium
                     }
-                    Text {
-                        elide: Text.ElideRight
+                    UI.Label {
                         Layout.maximumWidth: 280
                         text: show.minutesLeft < 0 ? qsTr("Working out the time left")
                               : (show.minutesLeft <= 1 ? qsTr("About a minute left")
                                                        : qsTr("About %n minute(s) left", "", show.minutesLeft))
                         color: UI.Style.inkMuted
-                        font.family: UI.Style.fontFamily
-                        font.letterSpacing: UI.Style.tracking(13)
-                        font.pixelSize: 13
                     }
                 }
                 Rectangle {
@@ -267,237 +239,73 @@ Item {
                         }
                     }
                 }
-                Text {
-                    text: Math.round(show.progress * 100) + "%"
-                    color: UI.Style.inkMuted
-                    font.family: UI.Style.fontFamily
-                    font.letterSpacing: UI.Style.tracking(12)
-                    font.pixelSize: 12
-                }
-                Text {
+                UI.Label {
                     Layout.fillWidth: true
-                    visible: show.waiting
-                    text: show.stillText()
-                    wrapMode: Text.WordWrap
+                    // Beside the number, so the page does not move when it comes.
+                    text: Math.round(show.progress * 100) + "%" + (show.waiting ? "   " + show.stillText() : "")
+                    size: 13
                     color: UI.Style.inkMuted
-                    font.family: UI.Style.fontFamily
-                    font.letterSpacing: UI.Style.tracking(12)
-                    font.pixelSize: 12
+                    wrapMode: Text.Wrap
+                    elide: Text.ElideNone
                 }
             }
         }
 
-        ColumnLayout {
+        UI.Card {
             Layout.fillWidth: true
-            spacing: 10
+            clipContent: false
+            topPadding: 16
+            bottomPadding: 13
+            leftPadding: 8
+            rightPadding: 8
 
-            Text {
-                text: qsTr("While you wait")
-                color: UI.Style.ink
-                font.family: UI.Style.fontFamily
-                font.letterSpacing: UI.Style.tracking(15)
-                font.pixelSize: 15
-                font.weight: UI.Style.weightSemiBold
-            }
-
-            Row {
-                id: cardRow
-
-                // The tallest card sets the height of all three, as in the design.
-                property real tallest: {
-                    var h = 0;
-                    for (var i = 0; i < cards.count; ++i) {
-                        var item = cards.itemAt(i);
-                        if (item)
-                            h = Math.max(h, item.contentHeight);
-                    }
-                    return h;
-                }
-                // A word too long to fit beside its icon, as in Tamil, takes
-                // the icons' room. All three go, so the cards still match.
-                readonly property bool showIcons: {
-                    for (var i = 0; i < cards.count; ++i) {
-                        var item = cards.itemAt(i);
-                        if (item && item.longestWord > item.width - 36 - 46)
-                            return false;
-                    }
-                    return true;
-                }
-
-                Layout.fillWidth: true
-                Layout.preferredHeight: tallest
-                spacing: 12
+            contentItem: RowLayout {
+                spacing: 0
 
                 Repeater {
-                    id: cards
-                    model: [
-                        {
-                            title: qsTr("Secure by default"),
-                            body: show.encrypted
-                                  ? qsTr("Your disk is encrypted, and app confinement and kernel hardening are on before you ever sign in.")
-                                  : qsTr("App confinement and kernel hardening are on before you ever sign in. There is nothing to set up."),
-                            icon: "M12 3l7 3v6c0 4.4-3 7.6-7 9-4-1.4-7-4.6-7-9V6z M9 12l2 2 4-4"
-                        },
-                        {
-                            title: qsTr("Runs Windows apps"),
-                            body: qsTr("Double-click a Windows installer and Wild OS builds a sandbox for it."),
-                            icon: "M3 6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z M3 9h18"
-                        },
-                        show.keptWindows ? {
-                            title: qsTr("Your files come too"),
-                            body: qsTr("After the restart you can copy documents, photos and bookmarks across from Windows."),
-                            icon: "M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
-                        } : {
-                            title: qsTr("Your files come too"),
-                            body: qsTr("After the restart you can bring documents, photos and bookmarks across from a USB drive or your old computer."),
-                            icon: "M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
-                        }
-                    ]
+                    model: show.stages.length
+                    delegate: ColumnLayout {
+                        id: step
+                        required property int index
+                        readonly property bool done: index < show.currentStage
+                        readonly property bool current: index === show.currentStage
 
-                    delegate: Rectangle {
-                        required property var modelData
-                        readonly property real contentHeight: card.implicitHeight + 36
-                        readonly property real longestWord: words.contentWidth
-                        width: (cardRow.width - 2 * cardRow.spacing) / 3
-                        height: cardRow.tallest
-                        radius: 14
-                        color: UI.Style.surfaceRaised
-                        border.width: 1
-                        border.color: UI.Style.borderSubtle
+                        Layout.fillWidth: true
+                        Layout.preferredWidth: 1
+                        Layout.alignment: Qt.AlignTop
+                        spacing: 1
+                        Accessible.role: Accessible.ListItem
+                        Accessible.name: status.text === "" ? name.text : name.text + ", " + status.text
 
-                        // One word a line, to measure the longest.
-                        Text {
-                            id: words
-                            visible: false
-                            width: 1
-                            wrapMode: Text.WordWrap
-                            text: cardTitle.text
-                            font: cardTitle.font
-                        }
-
-                        ColumnLayout {
-                            id: card
-                            anchors.left: parent.left
-                            anchors.right: parent.right
-                            anchors.top: parent.top
-                            anchors.margins: 18
-                            spacing: 10
-
-                            RowLayout {
-                                spacing: 12
-                                Rectangle {
-                                    visible: cardRow.showIcons
-                                    Layout.preferredWidth: 34
-                                    Layout.preferredHeight: 34
-                                    radius: 10
-                                    color: UI.Style.accentChip
-                                    WIcon {
-                                        anchors.centerIn: parent
-                                        width: 18
-                                        height: 18
-                                        path: modelData.icon
-                                    }
-                                }
-                                Text {
-                                    id: cardTitle
-                                    Layout.fillWidth: true
-                                    wrapMode: Text.WordWrap
-                                    text: modelData.title
-                                    color: UI.Style.ink
-                                    font.family: UI.Style.fontFamily
-                                    font.letterSpacing: UI.Style.tracking(14)
-                                    font.pixelSize: 14
-                                    font.weight: UI.Style.weightSemiBold
-                                }
-                            }
-                            Text {
-                                Layout.fillWidth: true
-                                text: modelData.body
-                                color: UI.Style.inkMuted
-                                font.family: UI.Style.fontFamily
-                                font.letterSpacing: UI.Style.tracking(12)
-                                font.pixelSize: 12
-                                lineHeightMode: Text.FixedHeight
-                                lineHeight: 18
-                                wrapMode: Text.WordWrap
-                            }
-                        }
-                    }
-                }
-            }
-        }
-
-        ColumnLayout {
-            Layout.fillWidth: true
-            spacing: 10
-
-            Text {
-                text: qsTr("What's happening")
-                color: UI.Style.ink
-                font.family: UI.Style.fontFamily
-                font.letterSpacing: UI.Style.tracking(15)
-                font.pixelSize: 15
-                font.weight: UI.Style.weightSemiBold
-            }
-
-            Rectangle {
-                Layout.fillWidth: true
-                implicitHeight: tracker.height + 34
-                radius: 14
-                color: UI.Style.surfaceRest
-                border.width: 1
-                border.color: Qt.rgba(1, 1, 1, 0.08)
-
-                Row {
-                    id: tracker
-                    height: Math.max(64, tallest)
-                    property real tallest: 0
-                    anchors.left: parent.left
-                    anchors.right: parent.right
-                    anchors.top: parent.top
-                    anchors.topMargin: 18
-                    anchors.leftMargin: 8
-                    anchors.rightMargin: 8
-                    readonly property real cell: width / show.stages.length
-
-                    Repeater {
-                        model: show.stages.length
-                        delegate: Item {
-                            id: step
-                            required property int index
-                            readonly property bool done: index < show.currentStage
-                            readonly property bool current: index === show.currentStage
-                            width: tracker.cell
-                            height: tracker.height
-                            readonly property real needed: dot.height + 8 + label.height + 4 + status.height
-                            onNeededChanged: tracker.tallest = Math.max(tracker.tallest, needed)
+                        Item {
+                            Layout.fillWidth: true
+                            Layout.bottomMargin: 6
+                            implicitHeight: 22
 
                             // The line to the next stage, lit once this one is done.
                             Rectangle {
                                 visible: step.index < show.stages.length - 1
-                                x: step.width / 2 + 11
+                                x: parent.width / 2 + 11
                                 y: 10
-                                width: step.width - 22
+                                width: parent.width - 22
                                 height: 2
-                                color: step.done ? UI.Style.accent : Qt.rgba(1, 1, 1, 0.14)
+                                color: step.done ? UI.Style.accent : UI.Style.borderControl
                             }
                             Rectangle {
-                                id: dot
                                 anchors.horizontalCenter: parent.horizontalCenter
                                 width: 22
                                 height: 22
                                 radius: 11
-                                color: step.done ? UI.Style.accent : "#27292d"
+                                color: step.done ? UI.Style.accent : "transparent"
                                 border.width: step.done ? 0 : 2
-                                border.color: step.current ? UI.Style.accent : Qt.rgba(1, 1, 1, 0.22)
-                                WIcon {
+                                border.color: step.current ? UI.Style.accent : UI.Style.borderControl
+                                UI.Icon {
                                     visible: step.done
                                     anchors.centerIn: parent
-                                    width: 12
-                                    height: 12
+                                    name: "checkmark"
+                                    size: 12
                                     strokeWidth: 3
-                                    stroke: UI.Style.textOnAccent
-                                    path: "M5 12l5 5 9-10"
+                                    color: UI.Style.textOnAccent
                                 }
                                 Rectangle {
                                     visible: step.current
@@ -508,51 +316,96 @@ Item {
                                     color: UI.Style.accent
                                 }
                             }
-                            Text {
-                                id: label
-                                anchors.horizontalCenter: parent.horizontalCenter
-                                width: step.width - 8
-                                horizontalAlignment: Text.AlignHCenter
-                                wrapMode: Text.WordWrap
-                                maximumLineCount: 2
-                                elide: Text.ElideRight
-                                anchors.top: dot.bottom
-                                anchors.topMargin: 8
-                                text: show.stages[step.index].label
-                                color: step.current ? UI.Style.ink
-                                       : (step.done ? UI.Style.inkMuted : Qt.rgba(232 / 255, 236 / 255, 248 / 255, 0.6))
-                                font.family: UI.Style.fontFamily
-                                font.letterSpacing: UI.Style.tracking(13)
-                                font.pixelSize: 13
-                                font.weight: step.current ? UI.Style.weightSemiBold : UI.Style.weightMedium
-                            }
-                            Text {
-                                id: status
-                                anchors.horizontalCenter: parent.horizontalCenter
-                                anchors.top: label.bottom
-                                anchors.topMargin: 4
-                                text: step.done ? (step.index === 1 && !show.encrypted
-                                                   //: Under the "Encryption" step of the install: it was skipped.
-                                                   ? qsTr("Off")
-                                                   //: Under a step of the install that is finished.
-                                                   : qsTr("Done"))
-                                      //: Under the step the install is at.
-                                      : step.current ? qsTr("Now")
-                                      //: Under the last step of the install, still to come.
-                                      : step.index === show.stages.length - 1 ? qsTr("Last")
-                                      //: Under the step that comes after the one the install is at.
-                                      : step.index === show.currentStage + 1 ? qsTr("Next") : ""
-                                color: Qt.rgba(232 / 255, 236 / 255, 248 / 255, 0.6)
-                                font.family: UI.Style.fontFamily
-                                font.letterSpacing: UI.Style.tracking(12)
-                                font.pixelSize: 12
-                            }
+                        }
+                        UI.Label {
+                            id: name
+                            Layout.fillWidth: true
+                            Layout.leftMargin: 4
+                            Layout.rightMargin: 4
+                            horizontalAlignment: Text.AlignHCenter
+                            wrapMode: Text.Wrap
+                            maximumLineCount: 2
+                            text: show.stages[step.index].label
+                            size: 13
+                            color: step.current ? UI.Style.ink : step.done ? UI.Style.inkStatus : UI.Style.inkMuted
+                            font.weight: step.current ? UI.Style.weightMedium : UI.Style.weightRegular
+                        }
+                        UI.Label {
+                            id: status
+                            Layout.fillWidth: true
+                            horizontalAlignment: Text.AlignHCenter
+                            text: step.done ? (step.index === 1 && !show.encrypted
+                                               //: Under the "Encryption" step of the install: it was skipped.
+                                               ? qsTr("Off")
+                                               //: Under a step of the install that is finished.
+                                               : qsTr("Done"))
+                                  //: Under the step the install is at.
+                                  : step.current ? qsTr("Now")
+                                  //: Under the last step of the install, still to come.
+                                  : step.index === show.stages.length - 1 ? qsTr("Last")
+                                  //: Under the step that comes after the one the install is at.
+                                  : step.index === show.currentStage + 1 ? qsTr("Next") : ""
+                            size: 12
+                            color: UI.Style.inkMuted
                         }
                     }
                 }
             }
         }
 
-        Item { Layout.fillHeight: true }
+        // The picture and its words, faded from one to the next.
+        Item {
+            Layout.fillWidth: true
+            Layout.fillHeight: true
+            Layout.minimumHeight: 232
+
+            Repeater {
+                model: show.tour
+                delegate: RowLayout {
+                    id: stop
+                    required property var modelData
+                    required property int index
+                    anchors.fill: parent
+                    spacing: 28
+                    opacity: index === show.showing ? 1 : 0
+                    visible: opacity > 0
+                    Behavior on opacity {
+                        NumberAnimation { duration: UI.Style.motionSlow; easing: UI.Style.easeOut }
+                    }
+
+                    // Its corners are rounded in the picture itself.
+                    Image {
+                        Layout.preferredWidth: 400
+                        Layout.preferredHeight: 232
+                        Layout.alignment: Qt.AlignVCenter
+                        source: stop.modelData.picture
+                        sourceSize: Qt.size(800, 464)
+                        smooth: true
+                        mipmap: true
+                        Accessible.ignored: true
+                    }
+                    ColumnLayout {
+                        Layout.fillWidth: true
+                        Layout.alignment: Qt.AlignVCenter
+                        spacing: 6
+                        UI.Label {
+                            Layout.fillWidth: true
+                            text: stop.modelData.title
+                            size: 20
+                            wrapMode: Text.Wrap
+                            elide: Text.ElideNone
+                        }
+                        UI.Label {
+                            Layout.fillWidth: true
+                            text: stop.modelData.body
+                            color: UI.Style.inkStatus
+                            wrapMode: Text.Wrap
+                            elide: Text.ElideNone
+                            lineHeight: 1.3
+                        }
+                    }
+                }
+            }
+        }
     }
 }

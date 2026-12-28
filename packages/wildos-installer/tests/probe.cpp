@@ -7,6 +7,13 @@
  *   {"do": "eval", "page": "licence", "js": "..."}  in that page's own scope
  *   {"do": "show", "page": "finishedq"}  brings a page up without the steps before
  *   {"do": "choose", "last": true}  picks the first or last visible radio button
+ *   {"do": "choose", "at": 1}  the second one
+ *   {"do": "press", "name": "half"}  a visible button, by its object name or text
+ *   {"do": "role", "row": 0, "role": "system"}  the disk editor's menus, from the top
+ *   {"do": "rows"}      the disk editor's list: names, jobs, which is picked, and its note
+ *   {"do": "row", "row": 0}   clicks a part in that list
+ *   {"do": "disk", "at": 1}   the editor's or Where to install's other disk
+ *   {"do": "size", "text": "20"}  types a size, without Enter
  *   {"do": "texts"}     every text on screen, and what is wrong with its fit
  *   {"do": "shot", "file": "..."}
  *   {"do": "pseudo", "on": true}  every translated text gets marks round it
@@ -14,14 +21,20 @@
  */
 #include <QApplication>
 #include <QAbstractButton>
+#include <QAccessible>
+#include <QComboBox>
 #include <QEvent>
 #include <QGenericPlugin>
 #include <QJsonArray>
 #include <QJsonDocument>
 #include <QJsonObject>
+#include <QKeyEvent>
+#include <QKeySequence>
 #include <QLabel>
+#include <QLineEdit>
 #include <QLocalServer>
 #include <QLocalSocket>
+#include <QMouseEvent>
 #include <QPainter>
 #include <QRadioButton>
 #include <QQmlContext>
@@ -95,9 +108,102 @@ private:
             });
             if (found.isEmpty())
                 return {{"error", "nothing to choose"}};
-            (request["last"].toBool() ? found.last() : found.first())->click();
+            const int at = request["last"].toBool() ? int(found.size()) - 1 : request["at"].toInt();
+            if (at >= found.size())
+                return {{"error", "no such choice"}};
+            found[at]->click();
             return {{"ok", found.size()}};
         }
+        if (what == "press") {
+            for (QWidget *widget : QApplication::allWidgets()) {
+                auto *button = qobject_cast<QAbstractButton *>(widget);
+                if (button && button->isVisible()
+                    && (button->objectName() == request["name"].toString() || button->text() == request["name"].toString())) {
+                    if (!button->isEnabled())
+                        return {{"error", "disabled"}};
+                    button->click();
+                    return {{"ok", button->text()}};
+                }
+            }
+            return {{"error", "no such button"}};
+        }
+        if (what == "role") {
+            QList<QComboBox *> found;
+            for (QWidget *widget : QApplication::allWidgets()) {
+                if (auto *menu = qobject_cast<QComboBox *>(widget); menu && menu->isVisible() && menu->objectName() == "roleMenu")
+                    found.append(menu);
+            }
+            std::sort(found.begin(), found.end(), [](QWidget *a, QWidget *b) {
+                return a->mapToGlobal(QPoint()).y() < b->mapToGlobal(QPoint()).y();
+            });
+            const int row = request["row"].toInt();
+            if (row >= found.size())
+                return {{"error", "no such menu"}, {"menus", found.size()}};
+            const int index = found[row]->findData(request["role"].toString());
+            if (index < 0)
+                return {{"error", "no such role"}};
+            found[row]->setCurrentIndex(index);
+            emit found[row]->activated(index);
+            return {{"ok", found.size()}};
+        }
+        if (what == "rows" || what == "row") {
+            QList<QWidget *> rows;
+            QString note;
+            for (QWidget *widget : QApplication::allWidgets()) {
+                if (widget->isVisible() && widget->objectName() == "partRow")
+                    rows.append(widget);
+                if (auto *label = qobject_cast<QLabel *>(widget); label && label->isVisible()
+                    && label->objectName() == "wildNote" && !label->text().isEmpty())
+                    note = label->text();
+            }
+            std::sort(rows.begin(), rows.end(), [](QWidget *a, QWidget *b) {
+                return a->mapToGlobal(QPoint()).y() < b->mapToGlobal(QPoint()).y();
+            });
+            if (what == "row") {
+                const int row = request["row"].toInt();
+                if (row >= rows.size())
+                    return {{"error", "no such part"}};
+                const QPointF at(8, 8);
+                QMouseEvent press(QEvent::MouseButtonPress, at, rows[row]->mapToGlobal(at), Qt::LeftButton, Qt::LeftButton, {});
+                QApplication::sendEvent(rows[row], &press);
+                return {{"ok", rows.size()}};
+            }
+            QJsonArray list;
+            for (QWidget *row : rows) {
+                auto *menu = row->findChild<QComboBox *>("roleMenu");
+                auto *name = row->findChild<QLabel *>("rowName");
+                auto *detail = row->findChild<QLabel *>("rowDetail");
+                list.append(QString("%1%2 | %3 | %4").arg(row->property("picked").toBool() ? "> " : "  ", name ? name->text() : "",
+                    detail ? detail->text() : "", menu ? menu->currentText() : "fixed"));
+            }
+            return {{"rows", list}, {"note", note}};
+        }
+        if (what == "disk") {
+            for (QWidget *widget : QApplication::allWidgets()) {
+                auto *menu = qobject_cast<QComboBox *>(widget);
+                if (menu && menu->isVisible() && menu->objectName() != "roleMenu" && menu->count() > request["at"].toInt()) {
+                    menu->setCurrentIndex(request["at"].toInt());
+                    emit menu->activated(request["at"].toInt());
+                    return {{"ok", menu->currentText()}};
+                }
+            }
+            return {{"error", "no such disk"}};
+        }
+        if (what == "size") {
+            for (QWidget *widget : QApplication::allWidgets()) {
+                auto *field = qobject_cast<QLineEdit *>(widget);
+                if (!field || !field->isVisible() || field->objectName() != "sizeField")
+                    continue;
+                field->window()->activateWindow();
+                field->setFocus(Qt::TabFocusReason);
+                field->selectAll();
+                field->insert(request["text"].toString());
+                return {{"ok", field->hasFocus()}};
+            }
+            return {{"error", "no size to type"}};
+        }
+        if (what == "keys")
+            return {{"focus", keys(request["keys"].toString())}};
         if (what == "texts")
             return {{"texts", texts()}};
         if (what == "shot")
@@ -112,6 +218,45 @@ private:
             return {{"ok", true}};
         }
         return {{"error", "unknown request"}};
+    }
+
+    /* Presses keys, by the names QKeySequence has for them, and says what a
+     * screen reader would after each: "page: name / description". */
+    static QJsonArray keys(const QString &names)
+    {
+        QJsonArray out;
+        for (const QString &name : names.split(u' ', Qt::SkipEmptyParts)) {
+            QWidget *at = QApplication::focusWidget();
+            if (!at)
+                return out;
+            const QKeyCombination combo = QKeySequence(name)[0];
+            QKeyEvent press(QEvent::KeyPress, combo.key(), combo.keyboardModifiers());
+            QKeyEvent release(QEvent::KeyRelease, combo.key(), combo.keyboardModifiers());
+            QApplication::sendEvent(at, &press);
+            if (QApplication::focusWidget())
+                QApplication::sendEvent(QApplication::focusWidget(), &release);
+            QCoreApplication::processEvents();
+            out.append(focused());
+        }
+        return out;
+    }
+
+    static QString focused()
+    {
+        QWidget *widget = QApplication::focusWidget();
+        auto *view = qobject_cast<QQuickWidget *>(widget);
+        QObject *target = widget;
+        if (view)
+            target = view->quickWindow()->activeFocusItem();
+        if (!target)
+            return QStringLiteral("nothing");
+        QAccessibleInterface *seen = QAccessible::queryAccessibleInterface(target);
+        const QString where = view ? view->source().fileName() : QStringLiteral("widgets");
+        if (!seen)
+            return where + QStringLiteral(": NO NAME ") + target->metaObject()->className();
+        const QString more = seen->text(QAccessible::Description);
+        return where + QStringLiteral(": ") + seen->text(QAccessible::Name)
+            + (more.isEmpty() ? QString() : QStringLiteral(" / ") + more);
     }
 
     static QList<QQuickWidget *> views()

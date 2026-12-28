@@ -38,24 +38,10 @@ The installer will quit and all changes will be lost.</source>
             <translation>%1 on sellele kettale juba installitud. Uuesti installimine asendab selle ja kõik muu kettal.</translation>
         </message>
         <message>
-            <source>%1 is using %2 of its space</source>
-            <extracomment>%1 is the other system (Windows), %2 a size such as 120 GB.</extracomment>
-            <translation>%1 kasutab oma ruumist %2</translation>
-        </message>
-        <message>
-            <source>%1, %2</source>
-            <extracomment>%1 is the name of a disk, %2 its size.</extracomment>
-            <translation>%1, %2</translation>
-        </message>
-        <message>
             <source>Bootloader location:</source>
             <comment>@label</comment>
             <extracomment>Wild OS says "Install the boot loader on:" instead. Translate that, not the text above.</extracomment>
             <translation>Installi käivituslaadur kettale:</translation>
-        </message>
-        <message>
-            <source>Choose disks and partitions yourself. For experienced users.</source>
-            <translation>Vali kettad ja partitsioonid ise. Kogenud kasutajatele.</translation>
         </message>
         <message>
             <source>EFI system partition:</source>
@@ -64,57 +50,9 @@ The installer will quit and all changes will be lost.</source>
             <translation>Käivituspartitsioon:</translation>
         </message>
         <message>
-            <source>Erases the whole disk, %1 and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>Kustutab kogu ketta, sealhulgas %1 ja sinu failid. Kopeeri kõik, mida soovid alles hoida, enne kindlasse kohta.</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk, the %1 already on it and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>Kustutab kogu ketta, sealhulgas sellel juba oleva süsteemi (%1) ja sinu failid. Kopeeri kõik, mida soovid alles hoida, enne kindlasse kohta.</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk, the other systems and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>Kustutab kogu ketta, sealhulgas teised süsteemid ja sinu failid. Kopeeri kõik, mida soovid alles hoida, enne kindlasse kohta.</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk. Copy anything you want to keep somewhere safe first.</source>
-            <translation>Kustutab kogu ketta. Kopeeri kõik, mida soovid alles hoida, enne kindlasse kohta.</translation>
-        </message>
-        <message>
-            <source>Install alongside %1</source>
-            <translation>Säilita %1 ja installi kõrvale</translation>
-        </message>
-        <message>
-            <source>Install alongside the other systems</source>
-            <translation>Säilita teised süsteemid ja installi kõrvale</translation>
-        </message>
-        <message>
-            <source>Keeps %1 and all your files. Drag the divider to share the space.</source>
-            <translation>%1 ja kõik sinu failid jäävad alles. Ruumi jagamiseks lohista eraldusjoont.</translation>
-        </message>
-        <message>
-            <source>Keeps them and all your files. Drag the divider to share the space.</source>
-            <translation>Need ja kõik sinu failid jäävad alles. Ruumi jagamiseks lohista eraldusjoont.</translation>
-        </message>
-        <message>
             <source>No swap</source>
             <comment>@label</comment>
             <translation>Saaleta</translation>
-        </message>
-        <message>
-            <source>Not available until Windows is shut down fully. See Before we start.</source>
-            <translation>Pole saadaval, kuni Windows on täielikult välja lülitatud. Vaata jaotist Enne alustamist.</translation>
-        </message>
-        <message>
-            <source>Not available while BitLocker is on in Windows. See Before we start.</source>
-            <translation>Pole saadaval, kui BitLocker on Windowsis sees. Vaata jaotist Enne alustamist.</translation>
-        </message>
-        <message>
-            <source>Not available while Windows Fast Startup is on. See Before we start.</source>
-            <translation>Pole saadaval, kui Windowsi kiirkäivitus on sees. Vaata jaotist Enne alustamist.</translation>
-        </message>
-        <message>
-            <source>Planning to use Windows mode? Give %1 100 GB or more.</source>
-            <translation>Kas kavatsed kasutada Windowsi režiimi? Jäta süsteemile %1 vähemalt 100 GB.</translation>
         </message>
         <message>
             <source>Replace %1 with %2</source>
@@ -124,10 +62,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Replace a partition</source>
             <translation>Asenda partitsioon</translation>
-        </message>
-        <message>
-            <source>Replace everything on this disk</source>
-            <translation>Asenda kõik sellel kettal</translation>
         </message>
         <message>
             <source>Replaces a partition with %1.</source>
@@ -140,18 +74,10 @@ The installer will quit and all changes will be lost.</source>
             <translation>&amp;Ketas</translation>
         </message>
         <message>
-            <source>Something else</source>
-            <translation>Midagi muud</translation>
-        </message>
-        <message>
             <source>Swap to file</source>
             <comment>@label</comment>
             <extracomment>Wild OS says "Swap file" instead. Translate that, not the text above.</extracomment>
             <translation>Saalefail</translation>
-        </message>
-        <message>
-            <source>There is no other system on this disk, so %1 can use all of it.</source>
-            <translation>Sellel kettal pole teist süsteemi, seega saab %1 kasutada seda tervenisti.</translation>
         </message>
         <message>
             <source>This storage device already has an operating system on it, but the partition table &lt;strong&gt;%1&lt;/strong&gt; is different from the needed &lt;strong&gt;%2&lt;/strong&gt;.&lt;br/&gt;</source>
@@ -174,33 +100,155 @@ The installer will quit and all changes will be lost.</source>
             <translation>Sellest arvutist leiti %1, kuid %2 ei saa selle kõrvale ruumi teha. Vaba ruumi võib olla liiga vähe või on see BitLockeriga lukustatud.</translation>
         </message>
         <message>
-            <source>We found %1 on this computer. To keep it, first change the Windows settings listed in Before we start.</source>
-            <translation>Sellest arvutist leiti %1. Selle säilitamiseks muuda kõigepealt Windowsi sätteid, mis on loetletud jaotises Enne alustamist.</translation>
-        </message>
-        <message>
-            <source>We found %1 on this computer. You can keep it and choose which one to use each time you start up.</source>
-            <translation>Sellest arvutist leiti %1. Võid selle alles jätta ja valida igal käivitamisel, kumba kasutada.</translation>
-        </message>
-        <message>
             <source>We found other systems on this computer, but %1 cannot make room beside them.</source>
             <translation>Sellest arvutist leiti teisi süsteeme, kuid %1 ei saa nende kõrvale ruumi teha.</translation>
-        </message>
-        <message>
-            <source>We found other systems on this computer. You can keep them and choose which one to use each time you start up.</source>
-            <translation>Sellest arvutist leiti teisi süsteeme. Võid need alles jätta ja valida igal käivitamisel, millist kasutada.</translation>
         </message>
         <message>
             <source>Where should %1 go?</source>
             <translation>Kuhu %1 installida?</translation>
         </message>
         <message>
-            <source>Windows needs 40 GB free for this. See Before we start.</source>
-            <translation>Selleks peab Windowsis olema 40 GB vaba ruumi. Vaata jaotist Enne alustamist.</translation>
+            <source>another system</source>
+            <extracomment>Takes the place of a name such as Windows in "Keep %1 and add %2", "Replace %1 with %2" and "We found %1 on this computer".</extracomment>
+            <translation>teine süsteem</translation>
         </message>
         <message>
-            <source>another system</source>
-            <extracomment>Takes the place of a name such as Windows in "Install alongside %1", "Replace %1 with %2" and "We found %1 on this computer".</extracomment>
-            <translation>teine süsteem</translation>
+            <source>%1 and Windows programs need %2. Give %1 more room, or turn Windows programs off in Your setup.</source>
+            <translation>%1 ja Windowsi programmid vajavad %2. Anna süsteemile %1 rohkem ruumi või lülita Windowsi programmid jaotises „Sinu seadistus“ välja.</translation>
+        </message>
+        <message>
+            <source>%1 gets %2 for itself and Windows programs, and %3 for your files.</source>
+            <extracomment>%1 is Wild OS, %2 and %3 are sizes.</extracomment>
+            <translation>%1 saab %2 endale ja Windowsi programmidele ning %3 sinu failidele.</translation>
+        </message>
+        <message>
+            <source>%1 gets %2 for itself, and %3 for your files.</source>
+            <extracomment>%1 is Wild OS, %2 and %3 are sizes.</extracomment>
+            <translation>%1 saab %2 endale ja %3 sinu failidele.</translation>
+        </message>
+        <message>
+            <source>%1 gets the whole disk. %2 and every file on it are erased.</source>
+            <extracomment>%1 is Wild OS, %2 the other system (Windows).</extracomment>
+            <translation>%1 saab kogu ketta. %2 ja kõik selle failid kustutatakse.</translation>
+        </message>
+        <message>
+            <source>%1 gets the whole disk. The other systems and every file on them are erased.</source>
+            <translation>%1 saab kogu ketta. Teised süsteemid ja kõik nende failid kustutatakse.</translation>
+        </message>
+        <message>
+            <source>%1 keeps %2 and uses %3 today.</source>
+            <extracomment>%1 is the other system (Windows), %2 and %3 are sizes.</extracomment>
+            <translation>%1 säilitab %2 ja kasutab praegu %3.</translation>
+        </message>
+        <message>
+            <source>%1 needs %2. Give it more room.</source>
+            <translation>%1 vajab %2. Anna sellele rohkem ruumi.</translation>
+        </message>
+        <message>
+            <source>Choose partitions and what each is for. For experienced users.</source>
+            <translation>Vali partitsioonid ja see, milleks igaüks on. Kogenud kasutajatele.</translation>
+        </message>
+        <message>
+            <source>Everything on the disk is erased, the %1 already on it and your files included.</source>
+            <translation>Kõik kettal olev kustutatakse, ka see, mis seal juba on (%1), ja sinu failid.</translation>
+        </message>
+        <message>
+            <source>Everything on the disk is erased.</source>
+            <translation>Kõik kettal olev kustutatakse.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased, including %1 and every file and program on it. Copy anything you want to keep first.</source>
+            <translation>Kõik sellel kettal olev kustutatakse, sealhulgas %1 ning kõik selle failid ja programmid. Kopeeri enne see, mida soovid alles jätta.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased, including %1 and the %2 of files and programs on it. Copy anything you want to keep first.</source>
+            <translation>Kõik sellel kettal olev kustutatakse, sealhulgas %1 ning selle failid ja programmid (%2). Kopeeri enne see, mida soovid alles jätta.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased.</source>
+            <translation>Kõik sellel kettal olev kustutatakse.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased. Copy anything you want to keep first.</source>
+            <translation>Kõik sellel kettal olev kustutatakse. Kopeeri enne see, mida soovid alles jätta.</translation>
+        </message>
+        <message>
+            <source>Half each</source>
+            <extracomment>Both systems get half of the disk. One of three choices side by side, so keep it short.</extracomment>
+            <translation>Kummalegi pool</translation>
+        </message>
+        <message>
+            <source>How much should %1 get?</source>
+            <translation>Kui palju ruumi peaks %1 saama?</translation>
+        </message>
+        <message>
+            <source>Keep %1 and add %2</source>
+            <extracomment>%1 is the other system (Windows), %2 is Wild OS.</extracomment>
+            <translation>Jäta %1 alles ja lisa %2</translation>
+        </message>
+        <message>
+            <source>Keep the other systems and add %1</source>
+            <translation>Jäta teised süsteemid alles ja lisa %1</translation>
+        </message>
+        <message>
+            <source>Not available until Windows has 40 GB free. See This PC.</source>
+            <translation>Pole saadaval enne, kui Windowsis on 40 GB vaba. Vaata jaotist „See arvuti“.</translation>
+        </message>
+        <message>
+            <source>Not available until the Windows settings on This PC are changed.</source>
+            <translation>Pole saadaval enne, kui jaotises „See arvuti“ toodud Windowsi sätted on muudetud.</translation>
+        </message>
+        <message>
+            <source>Nothing is erased.</source>
+            <translation>Midagi ei kustutata.</translation>
+        </message>
+        <message>
+            <source>Recommended, %1</source>
+            <extracomment>%1 is a size. One of three choices side by side, so keep it short.</extracomment>
+            <translation>Soovitatav, %1</translation>
+        </message>
+        <message>
+            <source>Set up disks yourself</source>
+            <translation>Seadista kettad ise</translation>
+        </message>
+        <message>
+            <source>Smallest, %1</source>
+            <extracomment>%1 is a size. One of three choices side by side, so keep it short.</extracomment>
+            <translation>Vähim, %1</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with %2 on it.</source>
+            <extracomment>%1 is a size, %2 the other system (Windows).</extracomment>
+            <translation>Selles arvutis on üks ketas (%1), millel on %2.</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with no other system on it.</source>
+            <translation>Selles arvutis on üks ketas (%1), millel pole ühtegi teist süsteemi.</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with other systems on it.</source>
+            <translation>Selles arvutis on üks ketas (%1), millel on teised süsteemid.</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with %2 on it.</source>
+            <extracomment>%1 is a size, %2 the other system (Windows).</extracomment>
+            <translation>See on ketas (%1), millel on %2.</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with no other system on it.</source>
+            <translation>See on ketas (%1), millel pole ühtegi teist süsteemi.</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with other systems on it.</source>
+            <translation>See on ketas (%1), millel on teised süsteemid.</translation>
+        </message>
+        <message>
+            <source>Use the whole disk</source>
+            <translation>Kasuta kogu ketast</translation>
+        </message>
+        <message>
+            <source>You pick which to use each time the PC starts. Nothing is erased.</source>
+            <translation>Iga kord, kui arvuti käivitub, valid, millist kasutada. Midagi ei kustutata.</translation>
         </message>
     </context>
     <context>
@@ -245,11 +293,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>%1 MB</translation>
         </message>
         <message>
-            <source>%1, %2. Nothing changes until you press Install.</source>
-            <extracomment>%1 is the name of a disk, %2 its size. Install is the button's word, as in the footer.</extracomment>
-            <translation>%1, %2. Midagi ei muutu enne, kui vajutad nuppu Installi.</translation>
-        </message>
-        <message>
             <source>%1, encrypted</source>
             <extracomment>%1 is a file system such as Btrfs.</extracomment>
             <translation>%1, krüptitud</translation>
@@ -264,10 +307,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>&lt;b&gt;Kustutatakse: %1.&lt;/b&gt;</translation>
         </message>
         <message>
-            <source>&lt;b&gt;Will erase: nothing.&lt;/b&gt;</source>
-            <translation>&lt;b&gt;Kustutatakse: mitte midagi.&lt;/b&gt;</translation>
-        </message>
-        <message>
             <source>Add partition</source>
             <translation>Lisa partitsioon</translation>
         </message>
@@ -278,10 +317,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Choose what it is for</source>
             <translation>Vali, milleks see on</translation>
-        </message>
-        <message>
-            <source>Choose what this partition is for.</source>
-            <translation>Vali, milleks see partitsioon on.</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -327,17 +362,9 @@ The installer will quit and all changes will be lost.</source>
             <translation>Uus partitsioon</translation>
         </message>
         <message>
-            <source>No partition picked</source>
-            <translation>Partitsiooni pole valitud</translation>
-        </message>
-        <message>
             <source>Other partition (%1)</source>
             <extracomment>%1 is a file system such as ext4.</extracomment>
             <translation>Muu partitsioon (%1)</translation>
-        </message>
-        <message>
-            <source>Pick a partition in the list or on the map, or add one in free space.</source>
-            <translation>Vali partitsioon loendist või kaardilt või lisa see vabasse ruumi.</translation>
         </message>
         <message>
             <source>Set up disks yourself</source>
@@ -359,11 +386,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Undo all changes</source>
             <translation>Võta kõik muudatused tagasi</translation>
-        </message>
-        <message>
-            <source>Use for</source>
-            <extracomment>The heading over a partition's roles: Wild OS system, Your files, Swap and so on.</extracomment>
-            <translation>Kasutusotstarve</translation>
         </message>
         <message>
             <source>Uses the same password as the system</source>
@@ -397,10 +419,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>Windows ja selle failid jäävad selliseks, nagu need on.</translation>
         </message>
         <message>
-            <source>Windows and its files. To make room beside it, go back and choose Install alongside Windows, or delete it here to erase it.</source>
-            <translation>Windows ja selle failid. Selle kõrvale ruumi tegemiseks mine tagasi ja vali Säilita Windows ja installi kõrvale. Võid partitsiooni ka siin kustutada, siis kustutatakse Windows ja selle failid.</translation>
-        </message>
-        <message>
             <source>Windows data</source>
             <translation>Windowsi andmed</translation>
         </message>
@@ -419,10 +437,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Wipes what is on it and starts afresh</source>
             <translation>Kustutab sellel oleva ja alustab puhtalt lehelt</translation>
-        </message>
-        <message>
-            <source>Your files</source>
-            <translation>Sinu failid</translation>
         </message>
         <message>
             <source>Your files (Home)</source>
@@ -454,12 +468,69 @@ The installer will quit and all changes will be lost.</source>
             <source>used when memory is full, encrypted</source>
             <translation>kasutatakse siis, kui mälu on täis, krüptitud</translation>
         </message>
-    </context>
-    <context>
-        <name>DiskMapView</name>
+        <message>
+            <source>%1 used</source>
+            <extracomment>%1 is a size. How full a part of the disk is.</extracomment>
+            <translation>%1 kasutusel</translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <extracomment>%1 is the size of a part of the disk, %2 what is on it, such as "NTFS, encrypted" or "148 GB used".</extracomment>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>Choose what each part of the disk is for.</source>
+            <translation>Vali, milleks ketta iga osa on.</translation>
+        </message>
+        <message>
+            <source>Choose what the new partition is for.</source>
+            <translation>Vali, milleks uus partitsioon on.</translation>
+        </message>
         <message>
             <source>Free space</source>
             <translation>Vaba ruum</translation>
+        </message>
+        <message>
+            <source>Keep as it is</source>
+            <extracomment>On a part of the disk this install leaves alone.</extracomment>
+            <translation>Jäta nii, nagu on</translation>
+        </message>
+        <message>
+            <source>New</source>
+            <extracomment>On a partition that this install will make.</extracomment>
+            <translation>Uus</translation>
+        </message>
+        <message>
+            <source>Pick one part of the disk for the Wild OS system.</source>
+            <translation>Vali üks ketta osa Wild OS-i süsteemi jaoks.</translation>
+        </message>
+        <message>
+            <source>Size in GB</source>
+            <translation>Suurus (GB)</translation>
+        </message>
+        <message>
+            <source>Use %1 for</source>
+            <extracomment>The name of a menu, for a screen reader. %1 is a part of the disk such as Free space.</extracomment>
+            <translation>Milleks kasutada: %1</translation>
+        </message>
+        <message>
+            <source>Wild OS wants %1 for its system. This works, but it may fill up.</source>
+            <translation>Wild OS soovib oma süsteemile %1. See töötab, kuid ruum võib täis saada.</translation>
+        </message>
+        <message numerus="yes">
+            <source>Will erase nothing, and create %n new partition(s).</source>
+            <translation>
+                <numerusform>Midagi ei kustutata ja luuakse %n uus partitsioon.</numerusform>
+                <numerusform>Midagi ei kustutata ja luuakse %n uut partitsiooni.</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Will erase nothing.</source>
+            <translation>Midagi ei kustutata.</translation>
+        </message>
+        <message>
+            <source>Windows and its files. To make room beside it, go back and choose Keep Windows and add Wild OS, or delete it here to erase it.</source>
+            <translation>Windows ja selle failid. Et selle kõrvale ruumi teha, mine tagasi ja vali „Jäta Windows alles ja lisa Wild OS“, või eemalda see siin, et see kustutada.</translation>
         </message>
     </context>
     <context>
@@ -485,7 +556,7 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>HelpWindow</name>
+        <name>HelpPanel</name>
         <message>
             <source>Help with installing</source>
             <translation>Abi installimisel</translation>
@@ -495,20 +566,28 @@ The installer will quit and all changes will be lost.</source>
             <translation>Installimine võtab umbes 10 minutit. Sinu kettal ei muutu midagi enne, kui vajutad viimases etapis nuppu Installi, seega võid enne rahulikult ringi vaadata.</translation>
         </message>
         <message>
-            <source>Before we start</source>
-            <translation>Enne alustamist</translation>
-        </message>
-        <message>
-            <source>Checks this computer. Amber cards are Windows settings to change in Windows before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
-            <translation>Kontrollib seda arvutit. Oranžid kaardid on Windowsi sätted, mida tuleb Windowsis muuta, enne kui Wild OS saab selle kõrval olla. Windowsi asendamisel pole neist ühtegi vaja.</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>Klaviatuur</translation>
+            <source>Language and keyboard</source>
+            <translation>Keel ja klaviatuur</translation>
         </message>
         <message>
             <source>Pick the layout printed on your keys and try it in the box. It matters for the disk password, which you type before anything else loads.</source>
             <translation>Vali paigutus, mis on klahvidele trükitud, ja proovi seda väljal. See on oluline kettaparooli jaoks, mille sisestad enne, kui midagi muud laaditakse.</translation>
+        </message>
+        <message>
+            <source>This PC</source>
+            <translation>See arvuti</translation>
+        </message>
+        <message>
+            <source>Checks this computer. An amber mark is a setting to change in Windows before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
+            <translation>Kontrollib seda arvutit. Oranž märk tähistab sätet, mida tuleb Windowsis muuta, enne kui Wild OS selle kõrvale mahub. Windowsi asendamiseks pole neid muudatusi vaja.</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Sinu seadistus</translation>
+        </message>
+        <message>
+            <source>A few questions about how you will use this PC. Anything you skip can be set up later in Settings.</source>
+            <translation>Mõni küsimus selle kohta, kuidas kavatsed seda arvutit kasutada. Vahelejäetu saab hiljem Sätetes seadistada.</translation>
         </message>
         <message>
             <source>Where to install</source>
@@ -519,48 +598,96 @@ The installer will quit and all changes will be lost.</source>
             <translation>Säilita Windows ja jaga ketast, asenda see või seadista partitsioonid ise.</translation>
         </message>
         <message>
-            <source>Encryption</source>
-            <translation>Krüptimine</translation>
+            <source>Disk password</source>
+            <translation>Kettaparool</translation>
         </message>
         <message>
-            <source>Your disk password locks everything when the computer is off. The recovery key is a spare way in, in case you forget the password.</source>
-            <translation>Kettaparool lukustab kõik, kui arvuti on välja lülitatud. Taastevõti on varuvõimalus sisse pääseda, kui unustad parooli.</translation>
+            <source>Locks everything when the computer is off. The recovery key is a spare way in, in case you forget it.</source>
+            <translation>Lukustab kõik, kui arvuti on välja lülitatud. Taastevõti on varuvõimalus juhuks, kui parool ununeb.</translation>
         </message>
         <message>
             <source>Afterwards</source>
             <translation>Pärast installimist</translation>
         </message>
         <message>
-            <source>When the computer restarts, Wild OS asks for your name and account, Wi-Fi and where you are, and can bring your files across from Windows.</source>
-            <translation>Kui arvuti taaskäivitub, küsib Wild OS sinu nime ja kontot, Wi-Fi võrku ja asukohta ning saab sinu failid Windowsist üle tuua.</translation>
+            <source>When the computer restarts, Wild OS asks for your region, Wi-Fi and account, and can bring your files across from Windows.</source>
+            <translation>Kui arvuti taaskäivitub, küsib Wild OS piirkonda, Wi-Fi-võrku ja kontot ning saab sinu failid Windowsist üle tuua.</translation>
         </message>
         <message>
             <source>Which one is right for me?</source>
             <translation>Milline valik mulle sobib?</translation>
         </message>
         <message>
-            <source>Install alongside Windows</source>
-            <translation>Säilita Windows ja installi kõrvale</translation>
+            <source>Keep Windows and add Wild OS</source>
+            <translation>Jäta Windows alles ja lisa Wild OS</translation>
         </message>
         <message>
             <source>Best if you still need Windows now and then. Both stay on the disk, and each time you switch on you pick which one starts. Windows keeps its files, and the space you give Wild OS comes from Windows' free space.</source>
             <translation>Parim, kui vajad Windowsi veel aeg-ajalt. Mõlemad jäävad kettale ja iga kord arvutit sisse lülitades valid, kumb käivitub. Windows säilitab oma failid ja ruum, mille annad Wild OS-ile, võetakse Windowsi vabast ruumist.</translation>
         </message>
         <message>
-            <source>Replace Windows</source>
-            <translation>Asenda Windows</translation>
+            <source>Replace Windows with Wild OS</source>
+            <translation>Asenda Windows Wild OS-iga</translation>
         </message>
         <message>
             <source>Best if you are done with Windows. Everything on the disk is erased, so copy your files to a USB drive or online storage first. Wild OS gets the whole disk.</source>
             <translation>Parim, kui sa Windowsi enam ei vaja. Kõik kettal olev kustutatakse, seega kopeeri oma failid enne USB-draivile või veebisalvestusruumi. Wild OS saab kogu ketta.</translation>
         </message>
         <message>
-            <source>Something else</source>
-            <translation>Midagi muud</translation>
+            <source>Set up disks yourself</source>
+            <translation>Seadista kettad ise</translation>
         </message>
         <message>
             <source>For people who know partitions: decide what each part of the disk is for, its size and whether it is encrypted.</source>
             <translation>Neile, kes tunnevad partitsioone: otsusta, milleks ketta iga osa on, kui suur see on ja kas see on krüptitud.</translation>
+        </message>
+        <message>
+            <source>Turning on virtualisation</source>
+            <translation>Virtualiseerimise sisselülitamine</translation>
+        </message>
+        <message>
+            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
+            <translation>Windowsi programmid töötavad Windowsi koopias, mis vajab protsessori virtualiseerimist. See on säte arvuti püsivaras ehk menüüs, mida arvuti näitab enne, kui midagi käivitub. Selle sisselülitamine ei muuda midagi muud.</translation>
+        </message>
+        <message>
+            <source>What it is called</source>
+            <translation>Kuidas seda nimetatakse</translation>
+        </message>
+        <message>
+            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
+            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V või SVM Mode. Tavaliselt leiad selle jaotisest Advanced, CPU Configuration või Security.</translation>
+        </message>
+        <message>
+            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
+            <translation>Taaskäivita arvuti. Vajuta käivitumise ajal klahvi, mida arvuti näitab Setupi või BIOS-i jaoks, sageli F2, Delete, F10 või Esc.</translation>
+        </message>
+        <message>
+            <source>Find the virtualisation setting and set it to Enabled.</source>
+            <translation>Leia virtualiseerimise säte ja määra selle väärtuseks Enabled.</translation>
+        </message>
+        <message>
+            <source>Save and exit, usually with F10, and start this installer again.</source>
+            <translation>Salvesta ja välju, tavaliselt klahviga F10, ning käivita see installiprogramm uuesti.</translation>
+        </message>
+        <message>
+            <source>Starting the installer in UEFI mode</source>
+            <translation>Installiprogrammi käivitamine UEFI-režiimis</translation>
+        </message>
+        <message>
+            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
+            <translation>See installiprogramm käivitati vanal viisil, vanas BIOS-režiimis (legacy). Wild OS-i saab nii küll installida, kuid petutõrjega mängud vajavad arvutit, mis on käivitatud tänapäevasel viisil ehk UEFI-režiimis koos Secure Bootiga.</translation>
+        </message>
+        <message>
+            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
+            <translation>Taaskäivita arvuti nii, et USB-mälupulk on sees. Vajuta käivitumise ajal alglaadimismenüü klahvi, sageli F12, F11, F8 või Esc.</translation>
+        </message>
+        <message>
+            <source>Pick the USB stick's entry that starts with UEFI.</source>
+            <translation>Vali USB-mälupulga kirje, mille alguses on UEFI.</translation>
+        </message>
+        <message>
+            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
+            <translation>Kui UEFI kirjet pole, ava püsivara sätted (sageli F2 või Delete), lülita CSM või Legacy Support välja, salvesta ja proovi uuesti.</translation>
         </message>
         <message>
             <source>Pausing BitLocker in Windows</source>
@@ -687,64 +814,12 @@ The installer will quit and all changes will be lost.</source>
             <translation>Käivitub veidi kiiremini, kuid igaüks, kelle käes on sinu arvuti, saab sinu faile lugeda.</translation>
         </message>
         <message>
-            <source>Got it</source>
-            <translation>Selge</translation>
+            <source>The installer's log</source>
+            <translation>Installilogi</translation>
         </message>
         <message>
-            <source>Your setup</source>
-            <translation>Sinu seadistus</translation>
-        </message>
-        <message>
-            <source>A few questions about how you will use this PC. Each yes adds a screen with the details. Anything you skip can be set up later in Settings.</source>
-            <translation>Mõned küsimused selle kohta, kuidas sa seda arvutit kasutad. Iga jah lisab lehe üksikasjadega. Kõike, mille vahele jätad, saad hiljem Sätetes seadistada.</translation>
-        </message>
-        <message>
-            <source>Turning on virtualisation</source>
-            <translation>Virtualiseerimise sisselülitamine</translation>
-        </message>
-        <message>
-            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
-            <translation>Windowsi programmid töötavad Windowsi koopias, mis vajab protsessori virtualiseerimist. See on säte arvuti püsivaras ehk menüüs, mida arvuti näitab enne, kui midagi käivitub. Selle sisselülitamine ei muuda midagi muud.</translation>
-        </message>
-        <message>
-            <source>What it is called</source>
-            <translation>Kuidas seda nimetatakse</translation>
-        </message>
-        <message>
-            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
-            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V või SVM Mode. Tavaliselt leiad selle jaotisest Advanced, CPU Configuration või Security.</translation>
-        </message>
-        <message>
-            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
-            <translation>Taaskäivita arvuti. Vajuta käivitumise ajal klahvi, mida arvuti näitab Setupi või BIOS-i jaoks, sageli F2, Delete, F10 või Esc.</translation>
-        </message>
-        <message>
-            <source>Find the virtualisation setting and set it to Enabled.</source>
-            <translation>Leia virtualiseerimise säte ja määra selle väärtuseks Enabled.</translation>
-        </message>
-        <message>
-            <source>Save and exit, usually with F10, and start this installer again.</source>
-            <translation>Salvesta ja välju, tavaliselt klahviga F10, ning käivita see installiprogramm uuesti.</translation>
-        </message>
-        <message>
-            <source>Starting the installer in UEFI mode</source>
-            <translation>Installiprogrammi käivitamine UEFI-režiimis</translation>
-        </message>
-        <message>
-            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
-            <translation>See installiprogramm käivitati vanal viisil, vanas BIOS-režiimis (legacy). Wild OS-i saab nii küll installida, kuid petutõrjega mängud vajavad arvutit, mis on käivitatud tänapäevasel viisil ehk UEFI-režiimis koos Secure Bootiga.</translation>
-        </message>
-        <message>
-            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
-            <translation>Taaskäivita arvuti nii, et USB-mälupulk on sees. Vajuta käivitumise ajal alglaadimismenüü klahvi, sageli F12, F11, F8 või Esc.</translation>
-        </message>
-        <message>
-            <source>Pick the USB stick's entry that starts with UEFI.</source>
-            <translation>Vali USB-mälupulga kirje, mille alguses on UEFI.</translation>
-        </message>
-        <message>
-            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
-            <translation>Kui UEFI kirjet pole, ava püsivara sätted (sageli F2 või Delete), lülita CSM või Legacy Support välja, salvesta ja proovi uuesti.</translation>
+            <source>Close</source>
+            <translation>Sule</translation>
         </message>
     </context>
     <context>
@@ -792,25 +867,6 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>LanguageWindow</name>
-        <message>
-            <source>Choose your language</source>
-            <translation>Vali keel</translation>
-        </message>
-        <message>
-            <source>Search languages</source>
-            <translation>Otsi keeli</translation>
-        </message>
-        <message>
-            <source>No language matches "%1"</source>
-            <translation>Ükski keel ei vasta otsingule „%1“</translation>
-        </message>
-        <message>
-            <source>Done</source>
-            <translation>Valmis</translation>
-        </message>
-    </context>
-    <context>
         <name>LicenceWindow</name>
         <message>
             <source>GNU General Public License</source>
@@ -846,24 +902,16 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>PartitionRowsView</name>
-        <message>
-            <source>Keep as is</source>
-            <extracomment>On a partition this install leaves alone.</extracomment>
-            <translation>Jäta nii, nagu on</translation>
-        </message>
-        <message>
-            <source>New</source>
-            <extracomment>On a partition that this install will make.</extracomment>
-            <translation>Uus</translation>
-        </message>
-    </context>
-    <context>
         <name>PartitionSplitterWidget</name>
         <message>
             <source>%1 GB</source>
             <extracomment>A size. GB as people write it: Go in French, for instance.</extracomment>
             <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>Space kept for %1</source>
+            <extracomment>The name of a slider, for a screen reader. %1 is the other system (Windows).</extracomment>
+            <translation>Süsteemile %1 jäetav ruum</translation>
         </message>
     </context>
     <context>
@@ -969,15 +1017,10 @@ Käsul polnud väljundit.</translation>
         </message>
     </context>
     <context>
-        <name>WSwitch</name>
+        <name>WCheck</name>
         <message>
-            <source>On</source>
-            <extracomment>The state of a switch.</extracomment>
-            <translation>Sees</translation>
-        </message>
-        <message>
-            <source>Off</source>
-            <translation>Väljas</translation>
+            <source>Show me how</source>
+            <translation>Näita, kuidas</translation>
         </message>
     </context>
     <context>
@@ -987,40 +1030,8 @@ Käsul polnud väljundit.</translation>
             <translation>Selles arvutis pole veel midagi muutunud.</translation>
         </message>
         <message>
-            <source>You can still replace Windows completely without changing anything.</source>
-            <translation>Saad Windowsi endiselt täielikult asendada, ilma et peaksid midagi muutma.</translation>
-        </message>
-        <message>
-            <source>You can add more layouts later in Settings.</source>
-            <translation>Saad hiljem Sätetes rohkem paigutusi lisada.</translation>
-        </message>
-        <message>
-            <source>Every partition must have a role before you can continue.</source>
-            <translation>Enne jätkamist peab igal partitsioonil olema roll.</translation>
-        </message>
-        <message>
-            <source>Nothing changes on your disk until you press Install on the last step.</source>
-            <translation>Sinu kettal ei muutu midagi enne, kui vajutad viimases etapis nuppu Installi.</translation>
-        </message>
-        <message>
-            <source>You will create your account after the restart.</source>
-            <translation>Konto lood pärast taaskäivitust.</translation>
-        </message>
-        <message>
             <source>Nothing has changed yet.</source>
             <translation>Midagi pole veel muutunud.</translation>
-        </message>
-        <message>
-            <source>Windows stays exactly as it was. You will choose which to start each time you switch on.</source>
-            <translation>Windows jääb täpselt selliseks, nagu see oli. Iga kord arvutit sisse lülitades valid, kumb käivitub.</translation>
-        </message>
-        <message>
-            <source>Your other system stays exactly as it was. You will choose which to start each time you switch on.</source>
-            <translation>Sinu teine süsteem jääb täpselt selliseks, nagu see oli. Iga kord arvutit sisse lülitades valid, kumb käivitub.</translation>
-        </message>
-        <message>
-            <source>Keep this computer switched on until the install finishes.</source>
-            <translation>Hoia arvuti sees, kuni installimine on lõppenud.</translation>
         </message>
         <message>
             <source>Checking</source>
@@ -1030,10 +1041,6 @@ Käsul polnud väljundit.</translation>
         <message>
             <source>Check again</source>
             <translation>Kontrolli uuesti</translation>
-        </message>
-        <message>
-            <source>Quit</source>
-            <translation>Välju</translation>
         </message>
         <message>
             <source>Back</source>
@@ -1056,51 +1063,51 @@ Käsul polnud väljundit.</translation>
             <translation>Sule installer</translation>
         </message>
         <message>
-            <source>Accept Microsoft's licence terms to set Windows up straight after install.</source>
-            <translation>Windowsi seadistamiseks kohe pärast installimist nõustu Microsofti litsentsitingimustega.</translation>
+            <source>You can still replace Windows without changing these.</source>
+            <translation>Saad Windowsi siiski asendada ka neid muutmata.</translation>
         </message>
         <message>
-            <source>Later, this is under Settings, Windows apps.</source>
+            <source>Accept Microsoft's terms to set Windows up straight after install.</source>
+            <translation>Nõustu Microsofti tingimustega, et Windows kohe pärast installimist seadistada.</translation>
+        </message>
+        <message>
+            <source>Later, this is in Settings under Windows apps.</source>
             <translation>Hiljem leiad selle Sätetest jaotisest Windowsi rakendused.</translation>
         </message>
         <message>
-            <source>Later, this is under Settings, Gaming.</source>
+            <source>Later, this is in Settings under Gaming.</source>
             <translation>Hiljem leiad selle Sätetest jaotisest Mängud.</translation>
         </message>
         <message>
-            <source>Later, these are in the Store, under Wild OS.</source>
-            <translation>Hiljem leiad need Store'ist jaotisest Wild OS.</translation>
+            <source>Later, these are in the Store.</source>
+            <translation>Hiljem leiad need Store'ist.</translation>
         </message>
         <message>
-            <source>Anything you skip can be set up later in Settings.</source>
-            <translation>Kõike, mille vahele jätad, saad hiljem Sätetes seadistada.</translation>
+            <source>Nothing changes on your disk until the last step.</source>
+            <translation>Enne viimast sammu ei muutu sinu kettal midagi.</translation>
         </message>
         <message>
-            <source>Choose how Wild OS should run to continue.</source>
-            <translation>Jätkamiseks valige, kuidas Wild OS peaks töötama.</translation>
+            <source>You create your account after the restart.</source>
+            <translation>Konto lood pärast taaskäivitamist.</translation>
+        </message>
+        <message>
+            <source>You can leave it running and come back.</source>
+            <translation>Võid selle tööle jätta ja hiljem tagasi tulla.</translation>
+        </message>
+        <message>
+            <source>Save the key or write it down to carry on.</source>
+            <translation>Jätkamiseks salvesta võti või kirjuta see üles.</translation>
+        </message>
+        <message>
+            <source>Start over</source>
+            <translation>Alusta otsast</translation>
         </message>
     </context>
     <context>
         <name>calamares-sidebar</name>
         <message>
-            <source>Licence</source>
-            <translation>Litsents</translation>
-        </message>
-        <message>
-            <source>Before we start</source>
-            <translation>Enne alustamist</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>Klaviatuur</translation>
-        </message>
-        <message>
             <source>Where to install</source>
             <translation>Kuhu installida</translation>
-        </message>
-        <message>
-            <source>Encryption</source>
-            <translation>Krüptimine</translation>
         </message>
         <message>
             <source>Install</source>
@@ -1142,183 +1149,143 @@ Käsul polnud väljundit.</translation>
             <source>Apps</source>
             <translation>Rakendused</translation>
         </message>
+        <message>
+            <source>Questions</source>
+            <translation>Küsimused</translation>
+        </message>
+        <message>
+            <source>Language and keyboard</source>
+            <translation>Keel ja klaviatuur</translation>
+        </message>
+        <message>
+            <source>Terms</source>
+            <translation>Tingimused</translation>
+        </message>
+        <message>
+            <source>This PC</source>
+            <translation>See arvuti</translation>
+        </message>
+        <message>
+            <source>Disk password</source>
+            <translation>Kettaparool</translation>
+        </message>
     </context>
     <context>
         <name>check-computer</name>
         <message>
             <source>Windows is using BitLocker</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Windows kasutab BitLockerit</translation>
         </message>
         <message>
-            <source>BitLocker is Windows' own drive encryption. To make room for Wild OS we need to resize the Windows drive, which BitLocker blocks. Pause it in Windows for one restart; Windows switches it back on afterwards.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>BitLocker on Windowsi enda draivikrüptimine. Wild OS-ile ruumi tegemiseks on vaja muuta Windowsi draivi suurust, kuid BitLocker takistab seda. Peata see Windowsis üheks taaskäivituseks. Pärast lülitab Windows selle uuesti sisse.</translation>
-        </message>
-        <message>
-            <source>Restart into Windows and open Settings</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Taaskäivita Windowsi ja ava Sätted</translation>
-        </message>
-        <message>
-            <source>Go to Privacy and security, then Device encryption (or search "Manage BitLocker")</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Vali Privaatsus ja turvalisus ning siis Seadme krüptimine (või otsi „BitLockeri haldamine“)</translation>
-        </message>
-        <message>
-            <source>Choose Suspend protection, then restart back into this installer</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Vali Peata kaitse ja taaskäivita siis tagasi sellesse installerisse</translation>
-        </message>
-        <message>
             <source>Windows Fast Startup is on</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Windowsi kiirkäivitus on sees</translation>
         </message>
         <message>
-            <source>This Windows setting keeps Windows half-asleep, which can damage files you open from both systems. Turning it off makes Windows start a few seconds slower.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>See Windowsi säte hoiab Windowsi poolunes, mis võib kahjustada faile, mida avad mõlemast süsteemist. Kui see välja lülitada, käivitub Windows mõne sekundi võrra aeglasemalt.</translation>
-        </message>
-        <message>
-            <source>In Windows, open Control Panel, then Power Options</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Ava Windowsis Juhtpaneel ja siis Energiarežiimi suvandid</translation>
-        </message>
-        <message>
-            <source>Choose "Choose what the power buttons do"</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Vali „Vali, mida toitenupud teevad“</translation>
-        </message>
-        <message>
-            <source>Untick "Turn on fast startup" and save</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Eemalda märge valikult „Lülita kiirkäivitus sisse“ ja salvesta</translation>
-        </message>
-        <message>
             <source>Secure Boot is on</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Secure Boot on sees</translation>
         </message>
         <message>
-            <source>Wild OS works with Secure Boot, so you can leave it on.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Wild OS töötab koos Secure Bootiga, seega võid selle sisse jätta.</translation>
-        </message>
-        <message>
             <source>Running on battery</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Töötab akutoitel</translation>
         </message>
         <message>
             <source>Plug the computer in before you install. If the battery runs out halfway, Wild OS will not start.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>Ühenda arvuti enne installimist vooluvõrku. Kui aku saab poole peal tühjaks, siis Wild OS ei käivitu.</translation>
         </message>
         <message>
             <source>Plugged in</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Ühendatud</translation>
         </message>
         <message>
-            <source>Keep it plugged in until setup finishes.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Hoia arvuti vooluvõrgus, kuni installimine on lõppenud.</translation>
-        </message>
-        <message>
             <source>Windows did not shut down fully</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Windows ei lülitunud täielikult välja</translation>
         </message>
         <message>
-            <source>The Windows drive was left in the middle of something, so it is not safe to resize it yet. Shutting Windows down properly sorts this out.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Windowsi draiv jäi millegi keskele, seega pole selle suurust veel turvaline muuta. Windowsi korralik väljalülitamine lahendab selle.</translation>
-        </message>
-        <message>
-            <source>Start Windows and sign in</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Käivita Windows ja logi sisse</translation>
-        </message>
-        <message>
-            <source>Hold Shift while you choose Shut down</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Hoia all tõstuklahvi (Shift), kui valid Lülita välja</translation>
-        </message>
-        <message>
-            <source>Start this installer again</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Käivita see installer uuesti</translation>
-        </message>
-        <message>
             <source>Enough space</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Piisavalt ruumi</translation>
         </message>
         <message>
             <source>%1 GB free on Windows (C:). Wild OS needs 40 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>Kettal Windows (C:) on vaba %1 GB. Wild OS vajab 40 GB.</translation>
         </message>
         <message>
             <source>Secure Boot is off</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Secure Boot on väljas</translation>
         </message>
         <message>
             <source>Wild OS works either way. You don't need to change it.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>Wild OS töötab mõlemal juhul. Seda pole vaja muuta.</translation>
         </message>
         <message>
-            <source>This computer starts in legacy BIOS mode</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
-            <translation>See arvuti käivitub vanas BIOS-režiimis</translation>
-        </message>
-        <message>
             <source>Wild OS installs this way too. There is nothing to change.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>Wild OS-i saab installida ka nii. Midagi pole vaja muuta.</translation>
         </message>
         <message>
             <source>Windows (C:) is nearly full</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Windows (C:) on peaaegu täis</translation>
         </message>
         <message>
             <source>Windows has %1 GB free. Wild OS needs 40 GB of it to sit alongside Windows.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>Windowsis on vaba %1 GB. Wild OS vajab sellest 40 GB, et Windowsi kõrvale mahtuda.</translation>
         </message>
         <message>
-            <source>In Windows, open Settings, then System, then Storage</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Ava Windowsis Sätted, siis Süsteem ning siis Salvestusruum</translation>
-        </message>
-        <message>
-            <source>Use Cleanup recommendations, or move big files to another drive</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Kasuta jaotist Puhastussoovitused või teisalda suured failid teisele draivile</translation>
-        </message>
-        <message>
-            <source>Restart into this installer when there is 45 GB free</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Taaskäivita sellesse installerisse, kui vaba on 45 GB</translation>
-        </message>
-        <message>
             <source>Your %1 GB disk has room. Wild OS needs 40 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>Sinu %1 GB kettal on ruumi. Wild OS vajab 40 GB.</translation>
         </message>
         <message>
             <source>Not enough space</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Pole piisavalt ruumi</translation>
         </message>
         <message>
             <source>Wild OS needs a disk of at least 40 GB. The biggest one here has %1 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>Wild OS vajab vähemalt 40 GB suurust ketast. Suurimal siin on %1 GB.</translation>
+        </message>
+        <message>
+            <source>Windows' own drive encryption. Suspend it in Windows so its drive can be made smaller.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Windowsi enda draivi krüptimine. Peata see Windowsis, et draivi saaks väiksemaks teha.</translation>
+        </message>
+        <message>
+            <source>It keeps Windows half asleep, which can damage files opened from another system.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>See jätab Windowsi poolunne, mis võib kahjustada teisest süsteemist avatud faile.</translation>
+        </message>
+        <message>
+            <source>Wild OS works with it, so leave it on.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Wild OS töötab sellega, seega jäta see sisse.</translation>
+        </message>
+        <message>
+            <source>Keep it plugged in until the install finishes.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Hoia arvuti vooluvõrgus, kuni installimine on lõppenud.</translation>
+        </message>
+        <message>
+            <source>Its drive is still marked as in use, so it can't be made smaller yet. Shut Windows down properly first.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Draiv on endiselt märgitud kasutusel olevaks, seega ei saa seda veel väiksemaks teha. Lülita Windows enne korralikult välja.</translation>
+        </message>
+        <message>
+            <source>This PC starts in legacy BIOS mode</source>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
+            <translation>See arvuti käivitub vanas BIOS-režiimis</translation>
         </message>
     </context>
     <context>
@@ -1328,16 +1295,8 @@ Käsul polnud väljundit.</translation>
             <translation>Kaitse oma faile</translation>
         </message>
         <message>
-            <source>Wild OS encrypts the whole of its disk space. You will type this password each time the computer starts, before anything else loads.</source>
-            <translation>Wild OS krüptib kogu oma kettaruumi. Sisestad selle parooli iga kord, kui arvuti käivitub, enne kui midagi muud laaditakse.</translation>
-        </message>
-        <message>
             <source>Disk password</source>
             <translation>Kettaparool</translation>
-        </message>
-        <message>
-            <source>Use at least 8 characters</source>
-            <translation>Kasuta vähemalt 8 märki</translation>
         </message>
         <message>
             <source>Too short</source>
@@ -1381,24 +1340,40 @@ Käsul polnud väljundit.</translation>
             <translation>Loo taastevõti</translation>
         </message>
         <message>
-            <source>A one-off code to save or write down, in case you ever forget the password. Recommended.</source>
-            <translation>Ühekordne kood, mille saad salvestada või üles kirjutada juhuks, kui peaksid parooli unustama. Soovitatav.</translation>
+            <source>Wild OS locks its part of the disk with a password you type each time the PC starts.</source>
+            <translation>Wild OS lukustab oma osa kettast parooliga, mille sisestad iga kord, kui arvuti käivitub.</translation>
         </message>
         <message>
-            <source>Don't encrypt</source>
-            <translation>Ära krüpti</translation>
+            <source>Encrypt this disk</source>
+            <translation>Krüpti see ketas</translation>
         </message>
         <message>
-            <source>Faster to start, but anyone who gets hold of this computer or its disk can read your files. Not recommended.</source>
-            <translation>Käivitub kiiremini, kuid igaüks, kes selle arvuti või selle ketta enda kätte saab, saab sinu faile lugeda. Pole soovitatav.</translation>
+            <source>Recommended. Without the password, nobody can read what is on it.</source>
+            <translation>Soovitatav. Ilma paroolita ei saa keegi kettal olevat lugeda.</translation>
         </message>
         <message>
-            <source>Your files will not be encrypted. Anyone who has this computer, or takes its disk out, can read them.</source>
-            <translation>Sinu faile ei krüptita. Igaüks, kelle käes on see arvuti või kes võtab selle ketta välja, saab neid lugeda.</translation>
+            <source>Anyone who has this PC, or takes its disk out, can read your files.</source>
+            <translation>Igaüks, kelle käes on see arvuti või kes võtab ketta välja, saab sinu faile lugeda.</translation>
         </message>
         <message>
-            <source>If you lose both the password and the recovery key, nobody can get your files back, not even us. That's what keeps them safe.</source>
-            <translation>Kui kaotad nii parooli kui ka taastevõtme, ei saa keegi sinu faile tagasi, isegi mitte meie. Just see hoiabki neid turvaliselt.</translation>
+            <source>Use at least 8 characters.</source>
+            <translation>Kasuta vähemalt 8 märki.</translation>
+        </message>
+        <message>
+            <source>A spare way in if you forget the password. You save it or write it down at the end.</source>
+            <translation>Varuvõimalus juhuks, kui parool ununeb. Lõpus salvestad võtme või kirjutad selle üles.</translation>
+        </message>
+        <message>
+            <source>If you lose both the password and the recovery key, nobody can get your files back, not even us.</source>
+            <translation>Kui kaotad nii parooli kui ka taastevõtme, ei saa keegi sinu faile tagasi tuua, isegi mitte meie.</translation>
+        </message>
+        <message>
+            <source>If you lose the password, nobody can get your files back, not even us.</source>
+            <translation>Kui kaotad parooli, ei saa keegi sinu faile tagasi tuua, isegi mitte meie.</translation>
+        </message>
+        <message>
+            <source>You can't turn encryption on later without installing again.</source>
+            <translation>Krüptimist ei saa hiljem ilma uuesti installimata sisse lülitada.</translation>
         </message>
     </context>
     <context>
@@ -1408,24 +1383,8 @@ Käsul polnud väljundit.</translation>
             <translation>Wild OS on installitud</translation>
         </message>
         <message>
-            <source>Restart now. Next you'll create your account and join Wi-Fi.</source>
-            <translation>Taaskäivita kohe. Järgmisena lood konto ja ühendud Wi-Fi võrguga.</translation>
-        </message>
-        <message>
-            <source>Remove the USB stick, then restart. Next you'll create your account, join Wi-Fi and bring your files across.</source>
-            <translation>Eemalda USB-mälupulk ja taaskäivita siis. Järgmisena lood konto, ühendud Wi-Fi võrguga ja tood oma failid üle.</translation>
-        </message>
-        <message>
-            <source>Remove the USB stick, then restart. Next you'll create your account and join Wi-Fi.</source>
-            <translation>Eemalda USB-mälupulk ja taaskäivita siis. Järgmisena lood konto ja ühendud Wi-Fi võrguga.</translation>
-        </message>
-        <message>
             <source>Your recovery key</source>
             <translation>Sinu taastevõti</translation>
-        </message>
-        <message>
-            <source>It unlocks the disk if you forget your disk password. This is the only time it is shown, and it is not kept on this computer.</source>
-            <translation>See avab ketta, kui unustad kettaparooli. Seda näidatakse ainult üks kord, praegu, ja seda ei hoita selles arvutis.</translation>
         </message>
         <message>
             <source>Save to a USB stick</source>
@@ -1436,42 +1395,8 @@ Käsul polnud väljundit.</translation>
             <translation>Olen selle üles kirjutanud</translation>
         </message>
         <message>
-            <source>Plug in a USB stick, then press Look again.</source>
-            <translation>Ühenda USB-mälupulk ja vajuta siis Otsi uuesti.</translation>
-        </message>
-        <message>
-            <source>Save it on:</source>
-            <extracomment>Followed by a button for each USB drive.</extracomment>
-            <translation>Salvestuskoht:</translation>
-        </message>
-        <message>
-            <source>%1 (%2)</source>
-            <extracomment>The name of a USB drive and its size.</extracomment>
-            <translation>%1 (%2)</translation>
-        </message>
-        <message>
             <source>Look again</source>
             <translation>Otsi uuesti</translation>
-        </message>
-        <message>
-            <source>Cancel</source>
-            <translation>Loobu</translation>
-        </message>
-        <message>
-            <source>When the computer starts you'll see a menu to choose Wild OS or Windows.</source>
-            <translation>Kui arvuti käivitub, näed menüüd, kust valida Wild OS või Windows.</translation>
-        </message>
-        <message>
-            <source>When the computer starts you'll see a menu to choose Wild OS or your other system.</source>
-            <translation>Kui arvuti käivitub, näed menüüd, kust valida Wild OS või oma teine süsteem.</translation>
-        </message>
-        <message>
-            <source>You wrote down your recovery key. Keep it somewhere other than this computer.</source>
-            <translation>Kirjutasid oma taastevõtme üles. Hoia seda mujal kui selle arvuti juures.</translation>
-        </message>
-        <message>
-            <source>Your recovery key was saved. Keep it somewhere other than this computer.</source>
-            <translation>Sinu taastevõti on salvestatud. Hoia seda mujal kui selle arvuti juures.</translation>
         </message>
         <message>
             <source>The recovery key could not be added, so only your disk password unlocks the disk.</source>
@@ -1482,12 +1407,109 @@ Käsul polnud väljundit.</translation>
             <translation>Installimist ei viidud lõpule</translation>
         </message>
         <message>
-            <source>Something went wrong partway through. The details below show where it stopped.</source>
-            <translation>Midagi läks poole peal valesti. Allolevad üksikasjad näitavad, kus see peatus.</translation>
+            <source>One thing before you restart. Keep this key somewhere other than this PC.</source>
+            <translation>Üks asi enne taaskäivitamist. Hoia seda võtit mujal kui selles arvutis.</translation>
         </message>
         <message>
-            <source>A full log is saved as installation.log in the live session's Home folder.</source>
-            <translation>Täielik logi on salvestatud failina installation.log live-seansi kodukausta.</translation>
+            <source>Restart now. Next you create your account and join Wi-Fi.</source>
+            <translation>Taaskäivita kohe. Seejärel lood konto ja ühendud Wi-Figa.</translation>
+        </message>
+        <message>
+            <source>Take the USB stick out, then restart. Next you create your account, join Wi-Fi and bring your files across.</source>
+            <translation>Eemalda USB-mälupulk ja taaskäivita arvuti. Seejärel lood konto, ühendud Wi-Figa ja tood oma failid üle.</translation>
+        </message>
+        <message>
+            <source>Take the USB stick out, then restart. Next you create your account and join Wi-Fi.</source>
+            <translation>Eemalda USB-mälupulk ja taaskäivita arvuti. Seejärel lood konto ja ühendud Wi-Figa.</translation>
+        </message>
+        <message>
+            <source>It unlocks the disk if you forget your password. This is the only time it is shown.</source>
+            <translation>See avab ketta, kui parool ununeb. Võtit näidatakse ainult see üks kord.</translation>
+        </message>
+        <message>
+            <source>%1, plugged in</source>
+            <extracomment>Beside the name of a USB stick. %1 is its size.</extracomment>
+            <translation>%1, ühendatud</translation>
+        </message>
+        <message>
+            <source>Save here</source>
+            <translation>Salvesta siia</translation>
+        </message>
+        <message>
+            <source>No USB stick found</source>
+            <translation>USB-mälupulka ei leitud</translation>
+        </message>
+        <message>
+            <source>Plug one in, other than the one Wild OS is on, then press Look again.</source>
+            <translation>Ühenda mõni muu USB-mälupulk kui see, millel on Wild OS, ja vajuta Otsi uuesti.</translation>
+        </message>
+        <message>
+            <source>You wrote down your recovery key.</source>
+            <translation>Kirjutasid taastevõtme üles.</translation>
+        </message>
+        <message>
+            <source>Your recovery key was saved to the USB stick.</source>
+            <translation>Taastevõti salvestati USB-mälupulgale.</translation>
+        </message>
+        <message>
+            <source>When the PC starts, a menu lets you choose Wild OS or Windows.</source>
+            <translation>Kui arvuti käivitub, saad menüüst valida Wild OS-i või Windowsi.</translation>
+        </message>
+        <message>
+            <source>When the PC starts, a menu lets you choose Wild OS or your other system.</source>
+            <translation>Kui arvuti käivitub, saad menüüst valida Wild OS-i või oma teise süsteemi.</translation>
+        </message>
+        <message>
+            <source>It stopped while preparing the disk. Nothing was added to the start-up menu.</source>
+            <translation>Installimine peatus ketta ettevalmistamisel. Käivitusmenüüsse ei lisatud midagi.</translation>
+        </message>
+        <message>
+            <source>It stopped while locking the disk with your password. Nothing was added to the start-up menu.</source>
+            <translation>Installimine peatus ketta lukustamisel sinu parooliga. Käivitusmenüüsse ei lisatud midagi.</translation>
+        </message>
+        <message>
+            <source>It stopped while copying system files. Nothing was added to the start-up menu.</source>
+            <translation>Installimine peatus süsteemifailide kopeerimisel. Käivitusmenüüsse ei lisatud midagi.</translation>
+        </message>
+        <message>
+            <source>It stopped while applying your choices. Nothing was added to the start-up menu.</source>
+            <translation>Installimine peatus sinu valikute rakendamisel. Käivitusmenüüsse ei lisatud midagi.</translation>
+        </message>
+        <message>
+            <source>It stopped while setting up the start-up menu.</source>
+            <translation>Installimine peatus käivitusmenüü seadistamisel.</translation>
+        </message>
+        <message>
+            <source>What went wrong</source>
+            <translation>Mis läks valesti</translation>
+        </message>
+        <message>
+            <source>What to try</source>
+            <translation>Mida proovida</translation>
+        </message>
+        <message>
+            <source>Use a different USB port, or make the stick again on another computer, then start over.</source>
+            <translation>Kasuta teist USB-porti või tee mälupulk teises arvutis uuesti ja alusta siis otsast.</translation>
+        </message>
+        <message>
+            <source>Start over. If it stops in the same place, ask for help at wildos.io and send the log.</source>
+            <translation>Alusta otsast. Kui installimine peatub samas kohas, küsi abi aadressil wildos.io ja saada logi.</translation>
+        </message>
+        <message>
+            <source>Full details</source>
+            <translation>Kõik üksikasjad</translation>
+        </message>
+        <message>
+            <source>Saved as installation.log in the Home folder of this session.</source>
+            <translation>Salvestatud nimega installation.log selle seansi kodukausta.</translation>
+        </message>
+        <message>
+            <source>The log says what the installer did, step by step.</source>
+            <translation>Logi näitab samm-sammult, mida installiprogramm tegi.</translation>
+        </message>
+        <message>
+            <source>Open the log</source>
+            <translation>Ava logi</translation>
         </message>
     </context>
     <context>
@@ -1549,41 +1571,49 @@ Käsul polnud väljundit.</translation>
     <context>
         <name>keyboardq</name>
         <message>
-            <source>Choose your keyboard</source>
-            <translation>Vali klaviatuur</translation>
-        </message>
-        <message>
-            <source>We picked this from your language. Try typing below to check it matches the keys on your keyboard.</source>
-            <translation>See valiti sinu keele järgi. Proovi allpool tippida, et kontrollida, kas see vastab sinu klaviatuuri klahvidele.</translation>
-        </message>
-        <message>
-            <source>Detected from your language</source>
-            <translation>Valitud sinu keele järgi</translation>
-        </message>
-        <message>
-            <source>For Apple keyboards</source>
-            <translation>Apple'i klaviatuuridele</translation>
-        </message>
-        <message>
             <source>Search layouts</source>
             <translation>Otsi paigutusi</translation>
-        </message>
-        <message>
-            <source>Search keyboard layouts</source>
-            <translation>Otsi klaviatuuripaigutusi</translation>
         </message>
         <message>
             <source>No layout matches "%1"</source>
             <translation>Ükski paigutus ei vasta otsingule „%1“</translation>
         </message>
         <message>
-            <source>Try it</source>
-            <translation>Proovi järele</translation>
+            <source>Choose your language and keyboard</source>
+            <translation>Vali keel ja klaviatuur</translation>
         </message>
         <message>
-            <source>Type here, for example %1</source>
+            <source>Wild OS uses these from now on, and after it is installed.</source>
+            <translation>Wild OS kasutab neid nüüdsest alates, ka pärast installimist.</translation>
+        </message>
+        <message>
+            <source>Language</source>
+            <translation>Keel</translation>
+        </message>
+        <message>
+            <source>Search languages</source>
+            <translation>Otsi keeli</translation>
+        </message>
+        <message>
+            <source>No language matches "%1"</source>
+            <translation>Ükski keel ei vasta otsingule „%1“</translation>
+        </message>
+        <message>
+            <source>Keyboard</source>
+            <translation>Klaviatuur</translation>
+        </message>
+        <message>
+            <source>Try your keys</source>
+            <translation>Proovi klahve</translation>
+        </message>
+        <message>
+            <source>Type a few letters and symbols, for example %1</source>
             <extracomment>%1 is a few characters whose keys differ between layouts.</extracomment>
-            <translation>Tipi siia, näiteks %1</translation>
+            <translation>Tipi mõni täht ja sümbol, näiteks %1</translation>
+        </message>
+        <message>
+            <source>Your disk password is typed with this keyboard, so check the symbols you use in it.</source>
+            <translation>Kettaparool sisestatakse selle klaviatuuriga, seega kontrolli selles kasutatavaid sümboleid.</translation>
         </message>
     </context>
     <context>
@@ -1593,21 +1623,8 @@ Käsul polnud väljundit.</translation>
             <translation>Vaba tarkvara, ilma garantiita</translation>
         </message>
         <message>
-            <source>Wild OS is free and open source. Please read what that means before you install it.</source>
-            <translation>Wild OS on tasuta ja avatud lähtekoodiga. Enne installimist loe, mida see tähendab.</translation>
-        </message>
-        <message>
-            <source>Language, %1</source>
-            <extracomment>Read out by a screen reader for the button that changes the language; %1 is the one in use.</extracomment>
-            <translation>Keel, %1</translation>
-        </message>
-        <message>
             <source>Yours to use, copy, change and share</source>
             <translation>Võid kasutada, kopeerida, muuta ja jagada</translation>
-        </message>
-        <message>
-            <source>Wild OS is released under the GNU General Public License, version 3 or later. There is no fee and no account.</source>
-            <translation>Wild OS on välja antud GNU General Public License'i versiooni 3 või uuema alusel. See ei maksa midagi ega vaja kontot.</translation>
         </message>
         <message>
             <source>It comes as it is, with no warranty</source>
@@ -1622,10 +1639,6 @@ Käsul polnud väljundit.</translation>
             <translation>Selle tegijad ei vastuta</translation>
         </message>
         <message>
-            <source>If something goes wrong, including lost files, lost work or a PC that will not start, the Wild OS project and its contributors are not responsible, as far as the law allows.</source>
-            <translation>Kui midagi läheb valesti, sealhulgas kaotatud failid, kaotatud töö või arvuti, mis ei käivitu, ei vastuta Wild OS-i projekt ja selle kaasautorid seadusega lubatud ulatuses.</translation>
-        </message>
-        <message>
             <source>Back up before you carry on</source>
             <translation>Enne jätkamist varunda</translation>
         </message>
@@ -1638,12 +1651,24 @@ Käsul polnud väljundit.</translation>
             <translation>Loe kogu litsentsi</translation>
         </message>
         <message>
-            <source>Other software keeps its own terms: Brave, hardware drivers and anything you add from the Store. Windows mode needs your own Windows licence and Microsoft's terms.</source>
-            <translation>Muul tarkvaral on oma tingimused: Brave, riistvaradraiverid ja kõik, mida Store'ist lisad. Windowsi režiim vajab sinu enda Windowsi litsentsi ja sellele kehtivad Microsofti tingimused.</translation>
+            <source>Wild OS is free and open source. Here is what that means before you install it.</source>
+            <translation>Wild OS on tasuta ja avatud lähtekoodiga. Enne installimist loe, mida see tähendab.</translation>
         </message>
         <message>
-            <source>I have read this. I accept that Wild OS comes with no warranty and that I install it at my own risk.</source>
-            <translation>Olen selle läbi lugenud. Nõustun, et Wild OS-il pole garantiid ja et installin selle omal vastutusel.</translation>
+            <source>Released under the GNU General Public License, version 3 or later. No fee and no account.</source>
+            <translation>Avaldatud litsentsi GNU General Public License versiooni 3 või uuema alusel. Pole tasu ega kontot.</translation>
+        </message>
+        <message>
+            <source>If files or work are lost or a PC will not start, the project and its contributors are not responsible, as far as the law allows.</source>
+            <translation>Kui failid või töö lähevad kaotsi või arvuti ei käivitu, ei vastuta projekt ega selle kaasautorid seadusega lubatud ulatuses.</translation>
+        </message>
+        <message>
+            <source>I accept that Wild OS comes with no warranty and that I install it at my own risk.</source>
+            <translation>Nõustun, et Wild OS-il pole garantiid ja et installin selle omal vastutusel.</translation>
+        </message>
+        <message>
+            <source>Other software keeps its own terms: Brave, hardware drivers and anything you add from the Store. Windows programs need your own Windows licence and Microsoft's terms.</source>
+            <translation>Muule tarkvarale kehtivad oma tingimused: Brave, riistvaradraiverid ja kõik, mida Store'ist lisad. Windowsi programmid vajavad sinu enda Windowsi litsentsi ja neile kehtivad Microsofti tingimused.</translation>
         </message>
     </context>
     <context>
@@ -1685,10 +1710,6 @@ Käsul polnud väljundit.</translation>
             <translation>Rakendused</translation>
         </message>
         <message>
-            <source>A few questions. Any answer can be changed later in Settings.</source>
-            <translation>Mõned küsimused. Iga vastust saad hiljem Sätetes muuta.</translation>
-        </message>
-        <message>
             <source>A real copy of Windows runs out of sight. Its programs appear in Start like any other app.</source>
             <translation>Päris Windowsi koopia töötab silma alt ära. Selle programmid on menüüs Start nagu kõik teised rakendused.</translation>
         </message>
@@ -1697,24 +1718,12 @@ Käsul polnud väljundit.</translation>
             <translation>Vali, kust su mängud pärinevad. Wild OS installib valitu ja lülitab sisse kõik vajaliku.</translation>
         </message>
         <message>
-            <source>Untick anything you don't want. It all stays in the Store.</source>
-            <translation>Eemalda märge kõigelt, mida sa ei soovi. Kõik jääb Store'is saadavale.</translation>
-        </message>
-        <message>
             <source>Do you want to run Windows programs?</source>
             <translation>Kas soovid kasutada Windowsi programme?</translation>
         </message>
         <message>
-            <source>Microsoft Office and other Windows programs open beside your other apps, using a real copy of Windows kept in the background.</source>
-            <translation>Microsoft Office ja teised Windowsi programmid avanevad sinu muude rakenduste kõrval, kasutades taustal töötavat päris Windowsi koopiat.</translation>
-        </message>
-        <message>
             <source>This PC has %1 GB of memory and this needs 8 GB, so it can't be turned on here.</source>
             <translation>Selles arvutis on %1 GB mälu, kuid vaja on 8 GB, seega ei saa seda siin sisse lülitada.</translation>
-        </message>
-        <message>
-            <source>Takes about 45 GB of disk, 8 GB of memory and a Windows 11 Pro licence.</source>
-            <translation>Vajab umbes 45 GB kettaruumi, 8 GB mälu ja Windows 11 Pro litsentsi.</translation>
         </message>
         <message>
             <source>Do you want to play games?</source>
@@ -1725,36 +1734,12 @@ Käsul polnud väljundit.</translation>
             <translation>Seab selle arvuti Steami jaoks valmis. Enamik Windowsi mänge töötab siin ilma Windowsita.</translation>
         </message>
         <message>
-            <source>Takes a few minutes after install, plus disk space for the games.</source>
-            <translation>Võtab pärast installimist mõne minuti, lisaks vajavad mängud kettaruumi.</translation>
-        </message>
-        <message>
-            <source>Do you want the Wild OS apps?</source>
-            <translation>Kas soovid Wild OS-i rakendusi?</translation>
-        </message>
-        <message>
-            <source>Wild OS comes with its own office apps: Write for documents, Tables for spreadsheets and Slides for presentations, plus Mail, Calendar and Notes. Music, Videos, PDF and Capture come either way.</source>
-            <translation>Wild OS-il on oma kontorirakendused: Write dokumentide, Tables arvutustabelite ja Slides esitluste jaoks ning lisaks Meil, Kalender ja Märkmed. Muusika, Videod, PDF ja Hõive on igal juhul kaasas.</translation>
-        </message>
-        <message>
-            <source>Yes, all of them</source>
-            <translation>Jah, kõiki</translation>
-        </message>
-        <message>
             <source>Let me choose</source>
             <translation>Valin ise</translation>
         </message>
         <message>
-            <source>No, keep it bare</source>
-            <translation>Ei, ainult hädavajalik</translation>
-        </message>
-        <message>
             <source>Which browser do you want?</source>
             <translation>Millist brauserit soovid?</translation>
-        </message>
-        <message>
-            <source>Brave is built in and blocks adverts and trackers. Any other is installed when you first sign in and becomes your default.</source>
-            <translation>Brave on sisse ehitatud ning blokeerib reklaamid ja jälgijad. Mõni muu brauser installitakse siis, kui esimest korda sisse logid, ja sellest saab sinu vaikebrauser.</translation>
         </message>
         <message>
             <source>How should Wild OS run?</source>
@@ -1801,10 +1786,6 @@ Käsul polnud väljundit.</translation>
             <translation>Selle arvuti püsivaras välja lülitatud. See tuleb enne sisse lülitada ja selleks kulub vaid hetk.</translation>
         </message>
         <message>
-            <source>Show me how</source>
-            <translation>Näita, kuidas</translation>
-        </message>
-        <message>
             <source>Windows licence</source>
             <translation>Windowsi litsents</translation>
         </message>
@@ -1819,18 +1800,6 @@ Käsul polnud väljundit.</translation>
         <message>
             <source>This PC came with a Windows licence, so it is used. If it is for Windows Home, you will be asked for a Windows 11 Pro key during setup.</source>
             <translation>Selle arvutiga tuli kaasa Windowsi litsents, seega kasutatakse seda. Kui see on Windows Home'i jaoks, küsitakse sinult seadistamise ajal Windows 11 Pro tootevõtit.</translation>
-        </message>
-        <message>
-            <source>No Windows licence was found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
-            <translation>Sellest arvutist ei leitud Windowsi litsentsi. Seadistamise ajal küsitakse sinult Windows 11 Pro tootevõtit.</translation>
-        </message>
-        <message>
-            <source>Disk space</source>
-            <translation>Kettaruum</translation>
-        </message>
-        <message>
-            <source>About 45 GB, so give Wild OS at least 85 GB when you choose where to install.</source>
-            <translation>Umbes 45 GB, seega anna Wild OS-ile installikoha valimisel vähemalt 85 GB.</translation>
         </message>
         <message>
             <source>Your choices</source>
@@ -1865,20 +1834,8 @@ Käsul polnud väljundit.</translation>
             <translation>Alustan seda hiljem ise</translation>
         </message>
         <message>
-            <source>I accept Microsoft's licence terms for Windows 11</source>
-            <translation>Nõustun Microsofti litsentsitingimustega Windows 11 kohta</translation>
-        </message>
-        <message>
             <source>I accept Microsoft's licence terms for %1</source>
             <translation>Nõustun Microsofti litsentsitingimustega: %1</translation>
-        </message>
-        <message>
-            <source>Where do you get your games?</source>
-            <translation>Kust sa oma mängud hangid?</translation>
-        </message>
-        <message>
-            <source>Steam</source>
-            <translation>Steam</translation>
         </message>
         <message>
             <source>The biggest store. Most Windows games on it run here as they are.</source>
@@ -1893,14 +1850,6 @@ Käsul polnud väljundit.</translation>
             <translation>Mõlemad ühes kohas, rakenduse Heroic kaudu.</translation>
         </message>
         <message>
-            <source>Do you play online games with anti-cheat?</source>
-            <translation>Kas mängid petutõrjega võrgumänge?</translation>
-        </message>
-        <message>
-            <source>Some multiplayer games only start on a PC that can prove it hasn't been tampered with. Saying yes gets this PC ready for them.</source>
-            <translation>Mõned mitmikmängud käivituvad ainult arvutis, mis suudab tõendada, et seda pole manipuleeritud. Kui vastad jah, seatakse see arvuti nende jaoks valmis.</translation>
-        </message>
-        <message>
             <source>Started the modern way</source>
             <translation>Käivitatud tänapäevasel viisil</translation>
         </message>
@@ -1911,10 +1860,6 @@ Käsul polnud väljundit.</translation>
         <message>
             <source>This installer was started in UEFI mode.</source>
             <translation>See installiprogramm käivitati UEFI-režiimis.</translation>
-        </message>
-        <message>
-            <source>This installer was started in legacy mode, where anti-cheat can never work. Restart it in UEFI mode first.</source>
-            <translation>See installiprogramm käivitati vanas režiimis (legacy), kus petutõrje ei saa kunagi töötada. Taaskäivita see esmalt UEFI-režiimis.</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -1937,16 +1882,98 @@ Käsul polnud väljundit.</translation>
             <translation>Need mängud vajavad TPM 2.0 kiipi, kuid sellel arvutil seda pole.</translation>
         </message>
         <message>
-            <source>Turned on for you: 32-bit support, which Steam and many games need.</source>
-            <translation>Sinu eest sisse lülitatud: 32-bitine tugi, mida Steam ja paljud mängud vajavad.</translation>
-        </message>
-        <message>
             <source>No</source>
             <translation>Ei</translation>
         </message>
         <message>
             <source>Yes</source>
             <translation>Jah</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Dokumendid</translation>
+        </message>
+        <message>
+            <source>Spreadsheets</source>
+            <translation>Arvutustabelid</translation>
+        </message>
+        <message>
+            <source>Presentations</source>
+            <translation>Esitlused</translation>
+        </message>
+        <message>
+            <source>Email, events, people and tasks</source>
+            <translation>Meilid, sündmused, inimesed ja ülesanded</translation>
+        </message>
+        <message>
+            <source>Quick notes and lists</source>
+            <translation>Kiired märkmed ja loendid</translation>
+        </message>
+        <message>
+            <source>Five questions. Any answer can be changed later in Settings.</source>
+            <translation>Viis küsimust. Kõiki vastuseid saab hiljem Sätetes muuta.</translation>
+        </message>
+        <message>
+            <source>Turn off anything you don't want. It all stays in the Store.</source>
+            <translation>Lülita välja see, mida sa ei soovi. Kõik jääb Store'is saadavale.</translation>
+        </message>
+        <message>
+            <source>Such as Microsoft Office, using a real copy of Windows in the background. Takes 45 GB of disk and a Windows 11 Pro licence.</source>
+            <translation>Näiteks Microsoft Office, kasutades taustal päris Windowsi koopiat. Vajab 45 GB kettaruumi ja Windows 11 Pro litsentsi.</translation>
+        </message>
+        <message>
+            <source>Do you want the Wild OS office apps?</source>
+            <translation>Kas soovid Wild OS-i kontorirakendusi?</translation>
+        </message>
+        <message>
+            <source>Write, Tables, Slides, Mail and Calendar, and Notes. Music, Videos, PDF and Capture come either way.</source>
+            <translation>Write, Tables, Slides, Meil ja Kalender ning Märkmed. Muusika, Videod, PDF ja Hõive on igal juhul kaasas.</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <extracomment>The choices beside "Do you want the Wild OS office apps?"</extracomment>
+            <translation>Kõik</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <extracomment>One of the choices beside "Do you want the Wild OS office apps?"</extracomment>
+            <translation>Puudub</translation>
+        </message>
+        <message>
+            <source>Brave is built in and blocks adverts and trackers.</source>
+            <translation>Brave on sisse ehitatud ning blokeerib reklaamid ja jälgijad.</translation>
+        </message>
+        <message>
+            <source>%1 is installed when you first sign in and becomes your default.</source>
+            <translation>%1 installitakse esimesel sisselogimisel ja sellest saab sinu vaikebrauser.</translation>
+        </message>
+        <message>
+            <source>None found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>Sellest arvutist litsentsi ei leitud. Seadistamise ajal küsitakse sinult Windows 11 Pro tootevõtit.</translation>
+        </message>
+        <message>
+            <source>Read Microsoft's terms</source>
+            <translation>Loe Microsofti tingimusi</translation>
+        </message>
+        <message>
+            <source>Online games with anti-cheat</source>
+            <translation>Petutõrjega võrgumängud</translation>
+        </message>
+        <message>
+            <source>Some only start on a PC that can prove it hasn't been tampered with. This gets it ready for them.</source>
+            <translation>Mõned käivituvad ainult arvutis, mis suudab tõestada, et seda pole omavoliliselt muudetud. See valmistab arvuti nende jaoks ette.</translation>
+        </message>
+        <message>
+            <source>Can this PC do anti-cheat?</source>
+            <translation>Kas see arvuti toetab petutõrjet?</translation>
+        </message>
+        <message>
+            <source>Anti-cheat can never work in legacy mode. Restart the installer in UEFI mode first.</source>
+            <translation>Petutõrje ei saa vanas BIOS-režiimis töötada. Taaskäivita installiprogramm enne UEFI-režiimis.</translation>
+        </message>
+        <message>
+            <source>32-bit support, which Steam and many games need, is turned on for you.</source>
+            <translation>32-bitine tugi, mida Steam ja paljud mängud vajavad, lülitatakse sinu eest sisse.</translation>
         </message>
     </context>
     <context>
@@ -1977,12 +2004,8 @@ Käsul polnud väljundit.</translation>
         </message>
         <message>
             <source>Settings</source>
-            <extracomment>A step of the install, not the Settings app: the keyboard, language and time zone.</extracomment>
+            <extracomment>A step of the install, not the Settings app: the language, keyboard and the answers given.</extracomment>
             <translation>Sätted</translation>
-        </message>
-        <message>
-            <source>Applying your keyboard, language and time zone</source>
-            <translation>Sinu klaviatuuri, keele ja ajavööndi rakendamine</translation>
         </message>
         <message>
             <source>Start-up menu</source>
@@ -2035,46 +2058,6 @@ Käsul polnud väljundit.</translation>
             <translation>Installimise edenemine</translation>
         </message>
         <message>
-            <source>While you wait</source>
-            <translation>Kuni ootad</translation>
-        </message>
-        <message>
-            <source>Secure by default</source>
-            <translation>Vaikimisi turvaline</translation>
-        </message>
-        <message>
-            <source>Your disk is encrypted, and app confinement and kernel hardening are on before you ever sign in.</source>
-            <translation>Sinu ketas on krüptitud ning rakenduste isoleerimine ja kerneli tugevdamine on sees juba enne esimest sisselogimist.</translation>
-        </message>
-        <message>
-            <source>App confinement and kernel hardening are on before you ever sign in. There is nothing to set up.</source>
-            <translation>Rakenduste isoleerimine ja kerneli tugevdamine on sees juba enne esimest sisselogimist. Midagi pole vaja seadistada.</translation>
-        </message>
-        <message>
-            <source>Runs Windows apps</source>
-            <translation>Käitab Windowsi rakendusi</translation>
-        </message>
-        <message>
-            <source>Double-click a Windows installer and Wild OS builds a sandbox for it.</source>
-            <translation>Topeltklõpsa Windowsi installerit ja Wild OS loob sellele liivakasti.</translation>
-        </message>
-        <message>
-            <source>Your files come too</source>
-            <translation>Sinu failid tulevad kaasa</translation>
-        </message>
-        <message>
-            <source>After the restart you can copy documents, photos and bookmarks across from Windows.</source>
-            <translation>Pärast taaskäivitust saad dokumendid, fotod ja järjehoidjad Windowsist üle kopeerida.</translation>
-        </message>
-        <message>
-            <source>After the restart you can bring documents, photos and bookmarks across from a USB drive or your old computer.</source>
-            <translation>Pärast taaskäivitust saad dokumendid, fotod ja järjehoidjad USB-draivilt või vanast arvutist üle tuua.</translation>
-        </message>
-        <message>
-            <source>What's happening</source>
-            <translation>Mis toimub</translation>
-        </message>
-        <message>
             <source>Off</source>
             <extracomment>Under the "Encryption" step of the install: it was skipped.</extracomment>
             <translation>Väljas</translation>
@@ -2099,17 +2082,40 @@ Käsul polnud väljundit.</translation>
             <extracomment>Under the step that comes after the one the install is at.</extracomment>
             <translation>Järgmine</translation>
         </message>
+        <message>
+            <source>Applying your language, keyboard and choices</source>
+            <translation>Keele, klaviatuuri ja valikute rakendamine</translation>
+        </message>
+        <message>
+            <source>Everything starts here</source>
+            <translation>Kõik algab siit</translation>
+        </message>
+        <message>
+            <source>Press the Windows key and type. Start finds apps, files and settings on this PC, and nothing you type leaves it.</source>
+            <translation>Vajuta Windowsi klahvi ja tipi. Start leiab selle arvuti rakendused, failid ja sätted ning miski, mida tipid, ei lahku sellest.</translation>
+        </message>
+        <message>
+            <source>Mail and calendar, built in</source>
+            <translation>Meil ja kalender on sisse ehitatud</translation>
+        </message>
+        <message>
+            <source>Add your email accounts once and your messages, events and people are together.</source>
+            <translation>Lisa oma meilikontod üks kord ning sõnumid, sündmused ja inimesed on ühes kohas.</translation>
+        </message>
+        <message>
+            <source>Open the files you have</source>
+            <translation>Ava oma olemasolevad failid</translation>
+        </message>
+        <message>
+            <source>Tables, Write and Slides open and save Excel, Word and PowerPoint files.</source>
+            <translation>Tables, Write ja Slides avavad ja salvestavad Exceli, Wordi ja PowerPointi faile.</translation>
+        </message>
     </context>
     <context>
         <name>summaryq</name>
         <message>
-            <source>this disk, %1</source>
-            <extracomment>Takes the place of %1 in "Alongside Windows on %1", "In place of Windows on %1", "The whole of %1" and "Partitions you set up on %1". Its own %1 is a size such as 500 GB.</extracomment>
-            <translation>see ketas, %1</translation>
-        </message>
-        <message>
             <source>%1, %2</source>
-            <extracomment>The name of a disk and its size. It takes the place of %1 in "Alongside Windows on %1" and the like.</extracomment>
+            <extracomment>The name of a disk and its size.</extracomment>
             <translation>%1, %2</translation>
         </message>
         <message>
@@ -2117,17 +2123,9 @@ Käsul polnud väljundit.</translation>
             <translation>Valmis installimiseks</translation>
         </message>
         <message>
-            <source>Check everything below. This is the last step before anything on your disk changes.</source>
-            <translation>Kontrolli kõike allpool. See on viimane etapp, enne kui sinu kettal midagi muutub.</translation>
-        </message>
-        <message>
             <source>%1 GB</source>
             <extracomment>A size. GB as people write it: Go in French, for instance.</extracomment>
             <translation>%1 GB</translation>
-        </message>
-        <message>
-            <source>%1, encrypted with your disk password</source>
-            <translation>%1, krüptitud sinu kettaparooliga</translation>
         </message>
         <message>
             <source>%1, not encrypted</source>
@@ -2139,28 +2137,8 @@ Käsul polnud väljundit.</translation>
             <translation>Kuhu</translation>
         </message>
         <message>
-            <source>Alongside Windows on %1</source>
-            <translation>Windowsi kõrvale: %1</translation>
-        </message>
-        <message>
-            <source>Alongside the other system on %1</source>
-            <translation>Teise süsteemi kõrvale: %1</translation>
-        </message>
-        <message>
-            <source>Windows</source>
-            <translation>Windows</translation>
-        </message>
-        <message>
             <source>Other system</source>
             <translation>Teine süsteem</translation>
-        </message>
-        <message>
-            <source>Shrinks to %1. Its files and programs stay exactly as they are.</source>
-            <translation>Väheneb suuruseni %1. Selle failid ja programmid jäävad täpselt selliseks, nagu need on.</translation>
-        </message>
-        <message>
-            <source>Wild OS</source>
-            <translation>Wild OS</translation>
         </message>
         <message>
             <source>Will erase</source>
@@ -2172,66 +2150,13 @@ Käsul polnud väljundit.</translation>
             <translation>Mitte midagi</translation>
         </message>
         <message>
-            <source>In place of Windows on %1</source>
-            <translation>Windowsi asemele: %1</translation>
-        </message>
-        <message>
-            <source>The whole of %1</source>
-            <translation>Kogu ketas: %1</translation>
-        </message>
-        <message>
-            <source>Erased, with all its files and programs.</source>
-            <translation>Kustutatakse koos kõigi failide ja programmidega.</translation>
-        </message>
-        <message>
             <source>Everything on this disk</source>
             <translation>Kõik sellel kettal</translation>
-        </message>
-        <message>
-            <source>Partitions you set up on %1</source>
-            <translation>Sinu seadistatud partitsioonid: %1</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>Klaviatuur</translation>
-        </message>
-        <message>
-            <source>Windows %1</source>
-            <extracomment>%1 is a size. Shown in a bar that draws how the disk is shared.</extracomment>
-            <translation>Windows %1</translation>
-        </message>
-        <message>
-            <source>Other system %1</source>
-            <translation>Teine süsteem %1</translation>
-        </message>
-        <message>
-            <source>Wild OS %1, encrypted</source>
-            <translation>Wild OS %1, krüptitud</translation>
-        </message>
-        <message>
-            <source>Wild OS %1</source>
-            <translation>Wild OS %1</translation>
         </message>
         <message>
             <source>Change</source>
             <extracomment>A link beside a row of the summary, back to where it was chosen.</extracomment>
             <translation>Muuda</translation>
-        </message>
-        <message>
-            <source>Takes about 10 minutes. Keep the computer plugged in.</source>
-            <translation>Võtab umbes 10 minutit. Hoia arvuti vooluvõrgus.</translation>
-        </message>
-        <message>
-            <source>Takes about 10 minutes. Keep the computer plugged in; you can keep using this trial while it installs.</source>
-            <translation>Võtab umbes 10 minutit. Hoia arvuti vooluvõrgus. Installimise ajal saad seda prooviversiooni edasi kasutada.</translation>
-        </message>
-        <message>
-            <source>Steam</source>
-            <translation>Steam</translation>
-        </message>
-        <message>
-            <source>Heroic</source>
-            <translation>Heroic</translation>
         </message>
         <message>
             <source>Anti-cheat</source>
@@ -2242,32 +2167,12 @@ Käsul polnud väljundit.</translation>
             <translation>Windowsi programmid</translation>
         </message>
         <message>
-            <source>%1 and Music, Videos, PDF and Capture, without the office apps</source>
-            <translation>%1 ning Muusika, Videod, PDF ja Hõive, ilma kontorirakendusteta</translation>
-        </message>
-        <message>
             <source>%1 and %2 of the 5 office apps</source>
             <translation>%1 ja %2 kontorirakendust 5-st</translation>
         </message>
         <message>
-            <source>%1 and all the Wild OS apps</source>
-            <translation>%1 ja kõik Wild OS-i rakendused</translation>
-        </message>
-        <message>
             <source>Comes with</source>
             <translation>Kaasas</translation>
-        </message>
-        <message>
-            <source>Runs</source>
-            <translation>Režiim</translation>
-        </message>
-        <message>
-            <source>Light on memory</source>
-            <translation>Mälu säästev</translation>
-        </message>
-        <message>
-            <source>Full experience</source>
-            <translation>Täielik kogemus</translation>
         </message>
         <message>
             <source>After you sign in</source>
@@ -2281,44 +2186,107 @@ Käsul polnud väljundit.</translation>
             <source>Nothing more to set up</source>
             <translation>Rohkem pole midagi seadistada</translation>
         </message>
+        <message>
+            <source>This is the last step before anything on your disk changes.</source>
+            <translation>See on viimane samm, enne kui sinu kettal midagi muutub.</translation>
+        </message>
+        <message>
+            <source>%1, without the office apps</source>
+            <translation>%1, ilma kontorirakendusteta</translation>
+        </message>
+        <message>
+            <source>%1 and all the office apps</source>
+            <translation>%1 ja kõik kontorirakendused</translation>
+        </message>
+        <message>
+            <source>%1, light on memory</source>
+            <extracomment>%1 is what is installed, such as "Brave and all the office apps". "full experience" is how Wild OS runs.</extracomment>
+            <translation>%1, mälu säästev</translation>
+        </message>
+        <message>
+            <source>%1, full experience</source>
+            <translation>%1, täielik kogemus</translation>
+        </message>
+        <message>
+            <source>Beside Windows, which shrinks to %1</source>
+            <translation>Windowsi kõrvale, Windowsi uus suurus on %1</translation>
+        </message>
+        <message>
+            <source>Beside the other system, which shrinks to %1</source>
+            <translation>Teise süsteemi kõrvale, selle uus suurus on %1</translation>
+        </message>
+        <message>
+            <source>In place of Windows</source>
+            <translation>Windowsi asemele</translation>
+        </message>
+        <message>
+            <source>The whole disk</source>
+            <translation>Kogu ketas</translation>
+        </message>
+        <message>
+            <source>The partitions you set up</source>
+            <translation>Sinu seadistatud partitsioonid</translation>
+        </message>
+        <message>
+            <source>%1, encrypted</source>
+            <extracomment>%1 is where Wild OS goes, such as "In place of Windows".</extracomment>
+            <translation>%1, krüptitud</translation>
+        </message>
+        <message>
+            <source>Including Windows and all its files and programs.</source>
+            <translation>Sealhulgas Windows ning kõik selle failid ja programmid.</translation>
+        </message>
+        <message>
+            <source>Including the other system and all its files.</source>
+            <translation>Sealhulgas teine süsteem ja kõik selle failid.</translation>
+        </message>
+        <message>
+            <source>Language</source>
+            <translation>Keel</translation>
+        </message>
+        <message>
+            <source>%1, %2 keyboard</source>
+            <extracomment>The language, then the name of a keyboard layout.</extracomment>
+            <translation>%1, klaviatuur: %2</translation>
+        </message>
+        <message>
+            <source>Takes about 10 minutes. Keep the PC plugged in.</source>
+            <translation>Võtab umbes 10 minutit. Hoia arvuti vooluvõrgus.</translation>
+        </message>
     </context>
     <context>
         <name>welcomeq</name>
         <message>
-            <source>Before we start</source>
-            <translation>Enne alustamist</translation>
-        </message>
-        <message>
             <source>Checking this computer.</source>
             <translation>Selle arvuti kontrollimine.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. One thing in Windows needs changing before Wild OS can safely sit alongside it.</source>
-            <translation>See arvuti on kontrollitud. Üks asi Windowsis vajab muutmist, enne kui Wild OS saab turvaliselt selle kõrval olla.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Two things in Windows need changing before Wild OS can safely sit alongside it.</source>
-            <translation>See arvuti on kontrollitud. Kaks asja Windowsis vajavad muutmist, enne kui Wild OS saab turvaliselt selle kõrval olla.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Three things in Windows need changing before Wild OS can safely sit alongside it.</source>
-            <translation>See arvuti on kontrollitud. Kolm asja Windowsis vajavad muutmist, enne kui Wild OS saab turvaliselt selle kõrval olla.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. One thing needs your attention.</source>
-            <translation>See arvuti on kontrollitud. Üks asi vajab sinu tähelepanu.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Everything is ready for Wild OS.</source>
-            <translation>See arvuti on kontrollitud. Kõik on Wild OS-i jaoks valmis.</translation>
         </message>
         <message>
             <source>Wild OS cannot be installed on this computer</source>
             <translation>Wild OS-i ei saa sellesse arvutisse installida</translation>
         </message>
         <message>
-            <source>Show me how</source>
-            <translation>Näita, kuidas</translation>
+            <source>This PC</source>
+            <translation>See arvuti</translation>
+        </message>
+        <message>
+            <source>One thing in Windows needs changing before Wild OS can sit beside it. Replacing Windows needs no change.</source>
+            <translation>Windowsis tuleb muuta üht asja, enne kui Wild OS selle kõrvale mahub. Windowsi asendamiseks pole muudatusi vaja.</translation>
+        </message>
+        <message>
+            <source>Two things in Windows need changing before Wild OS can sit beside it. Replacing Windows needs neither.</source>
+            <translation>Windowsis tuleb muuta kaht asja, enne kui Wild OS selle kõrvale mahub. Windowsi asendamiseks pole kumbagi vaja.</translation>
+        </message>
+        <message>
+            <source>Three things in Windows need changing before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
+            <translation>Windowsis tuleb muuta kolme asja, enne kui Wild OS selle kõrvale mahub. Windowsi asendamiseks pole neist ühtegi vaja.</translation>
+        </message>
+        <message>
+            <source>One thing needs your attention.</source>
+            <translation>Üks asi vajab sinu tähelepanu.</translation>
+        </message>
+        <message>
+            <source>Everything is ready for Wild OS.</source>
+            <translation>Kõik on Wild OS-i jaoks valmis.</translation>
         </message>
     </context>
 </TS>

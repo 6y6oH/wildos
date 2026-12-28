@@ -485,7 +485,7 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>HelpWindow</name>
+        <name>HelpPanel</name>
         <message>
             <source>Help with installing</source>
             <translation>Ajuda amb la instal·lació</translation>
@@ -495,20 +495,28 @@ The installer will quit and all changes will be lost.</source>
             <translation>La instal·lació triga uns 10 minuts. No canvia res al teu disc fins que premis Instal·la a l'últim pas, així que abans pots mirar-t'ho tot amb calma.</translation>
         </message>
         <message>
-            <source>Before we start</source>
-            <translation>Abans de començar</translation>
-        </message>
-        <message>
-            <source>Checks this computer. Amber cards are Windows settings to change in Windows before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
-            <translation>Comprova aquest ordinador. Les targetes de color ambre són opcions que cal canviar al Windows abans que Wild OS s'hi pugui instal·lar al costat. Per substituir el Windows no en cal cap.</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>Teclat</translation>
+            <source>Language and keyboard</source>
+            <translation>Idioma i teclat</translation>
         </message>
         <message>
             <source>Pick the layout printed on your keys and try it in the box. It matters for the disk password, which you type before anything else loads.</source>
             <translation>Tria la disposició impresa a les tecles i prova-la al quadre. És important per a la contrasenya del disc, que escrius abans que es carregui res més.</translation>
+        </message>
+        <message>
+            <source>This PC</source>
+            <translation>Aquest PC</translation>
+        </message>
+        <message>
+            <source>Checks this computer. An amber mark is a setting to change in Windows before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
+            <translation>Comprova aquest ordinador. Una marca ambre és una opció que cal canviar al Windows abans que Wild OS s'hi pugui instal·lar al costat. Per substituir el Windows no en cal cap.</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>La teva configuració</translation>
+        </message>
+        <message>
+            <source>A few questions about how you will use this PC. Anything you skip can be set up later in Settings.</source>
+            <translation>Unes quantes preguntes sobre com faràs servir aquest PC. El que ometis es pot configurar més tard a Configuració.</translation>
         </message>
         <message>
             <source>Where to install</source>
@@ -519,48 +527,96 @@ The installer will quit and all changes will be lost.</source>
             <translation>Conserva el Windows i comparteix el disc, substitueix-lo o configura tu mateix les particions.</translation>
         </message>
         <message>
-            <source>Encryption</source>
-            <translation>Xifratge</translation>
+            <source>Disk password</source>
+            <translation>Contrasenya del disc</translation>
         </message>
         <message>
-            <source>Your disk password locks everything when the computer is off. The recovery key is a spare way in, in case you forget the password.</source>
-            <translation>La contrasenya del disc ho bloqueja tot quan l'ordinador està apagat. La clau de recuperació és una altra manera d'entrar-hi, per si oblides la contrasenya.</translation>
+            <source>Locks everything when the computer is off. The recovery key is a spare way in, in case you forget it.</source>
+            <translation>Ho bloqueja tot quan l'ordinador està apagat. La clau de recuperació és una altra manera d'entrar-hi, per si oblides la contrasenya.</translation>
         </message>
         <message>
             <source>Afterwards</source>
             <translation>Després</translation>
         </message>
         <message>
-            <source>When the computer restarts, Wild OS asks for your name and account, Wi-Fi and where you are, and can bring your files across from Windows.</source>
-            <translation>Quan l'ordinador es reiniciï, Wild OS et demanarà el nom i el compte, la Wi-Fi i on ets, i podrà portar els teus fitxers des del Windows.</translation>
+            <source>When the computer restarts, Wild OS asks for your region, Wi-Fi and account, and can bring your files across from Windows.</source>
+            <translation>Quan l'ordinador es reiniciï, Wild OS et demanarà la regió, la Wi-Fi i el compte, i podrà portar els teus fitxers del Windows.</translation>
         </message>
         <message>
             <source>Which one is right for me?</source>
             <translation>Quina opció em convé?</translation>
         </message>
         <message>
-            <source>Install alongside Windows</source>
-            <translation>Instal·la juntament amb Windows</translation>
+            <source>Keep Windows and add Wild OS</source>
+            <translation>Conserva el Windows i afegeix Wild OS</translation>
         </message>
         <message>
             <source>Best if you still need Windows now and then. Both stay on the disk, and each time you switch on you pick which one starts. Windows keeps its files, and the space you give Wild OS comes from Windows' free space.</source>
             <translation>El millor si encara necessites el Windows de tant en tant. Tots dos es queden al disc i, cada vegada que engegues l'ordinador, tries quin s'inicia. El Windows conserva els seus fitxers, i l'espai que dones a Wild OS surt de l'espai lliure del Windows.</translation>
         </message>
         <message>
-            <source>Replace Windows</source>
-            <translation>Substitueix el Windows</translation>
+            <source>Replace Windows with Wild OS</source>
+            <translation>Substitueix el Windows per Wild OS</translation>
         </message>
         <message>
             <source>Best if you are done with Windows. Everything on the disk is erased, so copy your files to a USB drive or online storage first. Wild OS gets the whole disk.</source>
             <translation>El millor si ja no vols el Windows. S'esborra tot el que hi ha al disc, així que abans copia els teus fitxers en una unitat USB o en un emmagatzematge en línia. Wild OS es queda tot el disc.</translation>
         </message>
         <message>
-            <source>Something else</source>
-            <translation>Una altra opció</translation>
+            <source>Set up disks yourself</source>
+            <translation>Configura els discos manualment</translation>
         </message>
         <message>
             <source>For people who know partitions: decide what each part of the disk is for, its size and whether it is encrypted.</source>
             <translation>Per a qui coneix les particions: decideix per a què serveix cada part del disc, la seva mida i si està xifrada.</translation>
+        </message>
+        <message>
+            <source>Turning on virtualisation</source>
+            <translation>Activar la virtualització</translation>
+        </message>
+        <message>
+            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
+            <translation>Els programes del Windows s'executen en una còpia del Windows que necessita la virtualització del processador. És una opció del microprogramari del PC, el menú que mostra abans que s'iniciï res. Activar-la no canvia res més.</translation>
+        </message>
+        <message>
+            <source>What it is called</source>
+            <translation>Com es diu</translation>
+        </message>
+        <message>
+            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
+            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V o SVM Mode. Sol ser a Advanced, CPU Configuration o Security.</translation>
+        </message>
+        <message>
+            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
+            <translation>Reinicia l'ordinador. Mentre s'inicia, prem la tecla que indiqui per a Setup o BIOS: sovint F2, Supr, F10 o Esc.</translation>
+        </message>
+        <message>
+            <source>Find the virtualisation setting and set it to Enabled.</source>
+            <translation>Busca l'opció de virtualització i posa-la a Enabled.</translation>
+        </message>
+        <message>
+            <source>Save and exit, usually with F10, and start this installer again.</source>
+            <translation>Desa i surt, normalment amb F10, i torna a iniciar aquest instal·lador.</translation>
+        </message>
+        <message>
+            <source>Starting the installer in UEFI mode</source>
+            <translation>Iniciar l'instal·lador en mode UEFI</translation>
+        </message>
+        <message>
+            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
+            <translation>Aquest instal·lador s'ha iniciat a l'antiga, en mode BIOS heretat. Wild OS s'instal·la bé així, però els jocs amb antitrampes necessiten un PC iniciat de la manera moderna, en UEFI, amb l'arrencada segura (Secure Boot).</translation>
+        </message>
+        <message>
+            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
+            <translation>Reinicia l'ordinador amb la memòria USB connectada. Mentre s'inicia, prem la tecla del menú d'arrencada: sovint F12, F11, F8 o Esc.</translation>
+        </message>
+        <message>
+            <source>Pick the USB stick's entry that starts with UEFI.</source>
+            <translation>Tria l'entrada de la memòria USB que comença per UEFI.</translation>
+        </message>
+        <message>
+            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
+            <translation>Si no hi ha cap entrada UEFI, obre la configuració del microprogramari (sovint amb F2 o Supr), desactiva CSM o Legacy support, desa i torna-ho a provar.</translation>
         </message>
         <message>
             <source>Pausing BitLocker in Windows</source>
@@ -687,64 +743,12 @@ The installer will quit and all changes will be lost.</source>
             <translation>S'inicia una mica més ràpid, però qualsevol persona que tingui el teu ordinador pot llegir els teus fitxers.</translation>
         </message>
         <message>
-            <source>Got it</source>
-            <translation>Entesos</translation>
+            <source>The installer's log</source>
+            <translation>Registre de l'instal·lador</translation>
         </message>
         <message>
-            <source>Your setup</source>
-            <translation>La teva configuració</translation>
-        </message>
-        <message>
-            <source>A few questions about how you will use this PC. Each yes adds a screen with the details. Anything you skip can be set up later in Settings.</source>
-            <translation>Unes quantes preguntes sobre com faràs servir aquest PC. Cada sí afegeix una pantalla amb els detalls. Tot el que ometis es pot configurar més tard a Configuració.</translation>
-        </message>
-        <message>
-            <source>Turning on virtualisation</source>
-            <translation>Activar la virtualització</translation>
-        </message>
-        <message>
-            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
-            <translation>Els programes del Windows s'executen en una còpia del Windows que necessita la virtualització del processador. És una opció del microprogramari del PC, el menú que mostra abans que s'iniciï res. Activar-la no canvia res més.</translation>
-        </message>
-        <message>
-            <source>What it is called</source>
-            <translation>Com es diu</translation>
-        </message>
-        <message>
-            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
-            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V o SVM Mode. Sol ser a Advanced, CPU Configuration o Security.</translation>
-        </message>
-        <message>
-            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
-            <translation>Reinicia l'ordinador. Mentre s'inicia, prem la tecla que indiqui per a Setup o BIOS: sovint F2, Supr, F10 o Esc.</translation>
-        </message>
-        <message>
-            <source>Find the virtualisation setting and set it to Enabled.</source>
-            <translation>Busca l'opció de virtualització i posa-la a Enabled.</translation>
-        </message>
-        <message>
-            <source>Save and exit, usually with F10, and start this installer again.</source>
-            <translation>Desa i surt, normalment amb F10, i torna a iniciar aquest instal·lador.</translation>
-        </message>
-        <message>
-            <source>Starting the installer in UEFI mode</source>
-            <translation>Iniciar l'instal·lador en mode UEFI</translation>
-        </message>
-        <message>
-            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
-            <translation>Aquest instal·lador s'ha iniciat a l'antiga, en mode BIOS heretat. Wild OS s'instal·la bé així, però els jocs amb antitrampes necessiten un PC iniciat de la manera moderna, en UEFI, amb l'arrencada segura (Secure Boot).</translation>
-        </message>
-        <message>
-            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
-            <translation>Reinicia l'ordinador amb la memòria USB connectada. Mentre s'inicia, prem la tecla del menú d'arrencada: sovint F12, F11, F8 o Esc.</translation>
-        </message>
-        <message>
-            <source>Pick the USB stick's entry that starts with UEFI.</source>
-            <translation>Tria l'entrada de la memòria USB que comença per UEFI.</translation>
-        </message>
-        <message>
-            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
-            <translation>Si no hi ha cap entrada UEFI, obre la configuració del microprogramari (sovint amb F2 o Supr), desactiva CSM o Legacy support, desa i torna-ho a provar.</translation>
+            <source>Close</source>
+            <translation>Tanca</translation>
         </message>
     </context>
     <context>
@@ -789,25 +793,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>The licence could not be saved there. Try another folder or drive.</source>
             <translation>No s'hi ha pogut desar la llicència. Prova una altra carpeta o unitat.</translation>
-        </message>
-    </context>
-    <context>
-        <name>LanguageWindow</name>
-        <message>
-            <source>Choose your language</source>
-            <translation>Tria l'idioma</translation>
-        </message>
-        <message>
-            <source>Search languages</source>
-            <translation>Cerca idiomes</translation>
-        </message>
-        <message>
-            <source>No language matches "%1"</source>
-            <translation>Cap idioma coincideix amb «%1»</translation>
-        </message>
-        <message>
-            <source>Done</source>
-            <translation>Fet</translation>
         </message>
     </context>
     <context>
@@ -969,15 +954,10 @@ No hi ha hagut sortida de l'ordre.</translation>
         </message>
     </context>
     <context>
-        <name>WSwitch</name>
+        <name>WCheck</name>
         <message>
-            <source>On</source>
-            <extracomment>The state of a switch.</extracomment>
-            <translation>Activat</translation>
-        </message>
-        <message>
-            <source>Off</source>
-            <translation>Desactivat</translation>
+            <source>Show me how</source>
+            <translation>Mostra'm com</translation>
         </message>
     </context>
     <context>
@@ -987,40 +967,8 @@ No hi ha hagut sortida de l'ordre.</translation>
             <translation>Encara no ha canviat res en aquest PC.</translation>
         </message>
         <message>
-            <source>You can still replace Windows completely without changing anything.</source>
-            <translation>Igualment pots substituir el Windows del tot sense canviar res abans.</translation>
-        </message>
-        <message>
-            <source>You can add more layouts later in Settings.</source>
-            <translation>Pots afegir més disposicions més endavant a Configuració.</translation>
-        </message>
-        <message>
-            <source>Every partition must have a role before you can continue.</source>
-            <translation>Cada partició ha de tenir una funció perquè puguis continuar.</translation>
-        </message>
-        <message>
-            <source>Nothing changes on your disk until you press Install on the last step.</source>
-            <translation>No canvia res al teu disc fins que premis Instal·la a l'últim pas.</translation>
-        </message>
-        <message>
-            <source>You will create your account after the restart.</source>
-            <translation>Crearàs el teu compte després del reinici.</translation>
-        </message>
-        <message>
             <source>Nothing has changed yet.</source>
             <translation>Encara no ha canviat res.</translation>
-        </message>
-        <message>
-            <source>Windows stays exactly as it was. You will choose which to start each time you switch on.</source>
-            <translation>El Windows es queda exactament com estava. Triaràs quin vols iniciar cada vegada que engeguis l'ordinador.</translation>
-        </message>
-        <message>
-            <source>Your other system stays exactly as it was. You will choose which to start each time you switch on.</source>
-            <translation>L'altre sistema es queda exactament com estava. Triaràs quin vols iniciar cada vegada que engeguis l'ordinador.</translation>
-        </message>
-        <message>
-            <source>Keep this computer switched on until the install finishes.</source>
-            <translation>Mantén aquest ordinador engegat fins que acabi la instal·lació.</translation>
         </message>
         <message>
             <source>Checking</source>
@@ -1030,10 +978,6 @@ No hi ha hagut sortida de l'ordre.</translation>
         <message>
             <source>Check again</source>
             <translation>Torna a comprovar</translation>
-        </message>
-        <message>
-            <source>Quit</source>
-            <translation>Surt</translation>
         </message>
         <message>
             <source>Back</source>
@@ -1056,51 +1000,51 @@ No hi ha hagut sortida de l'ordre.</translation>
             <translation>Tanca l'instal·lador</translation>
         </message>
         <message>
-            <source>Accept Microsoft's licence terms to set Windows up straight after install.</source>
-            <translation>Accepta les condicions de llicència de Microsoft per configurar el Windows just després de la instal·lació.</translation>
+            <source>You can still replace Windows without changing these.</source>
+            <translation>Pots substituir el Windows igualment sense canviar això.</translation>
         </message>
         <message>
-            <source>Later, this is under Settings, Windows apps.</source>
-            <translation>Més endavant ho trobaràs a Configuració, Aplicacions del Windows.</translation>
+            <source>Accept Microsoft's terms to set Windows up straight after install.</source>
+            <translation>Accepta les condicions de Microsoft per configurar el Windows just després de la instal·lació.</translation>
         </message>
         <message>
-            <source>Later, this is under Settings, Gaming.</source>
-            <translation>Més endavant ho trobaràs a Configuració, Jocs.</translation>
+            <source>Later, this is in Settings under Windows apps.</source>
+            <translation>Més endavant, ho trobaràs a Configuració, a Aplicacions del Windows.</translation>
         </message>
         <message>
-            <source>Later, these are in the Store, under Wild OS.</source>
-            <translation>Més endavant les trobaràs a la Store, a Wild OS.</translation>
+            <source>Later, this is in Settings under Gaming.</source>
+            <translation>Més endavant, ho trobaràs a Configuració, a Jocs.</translation>
         </message>
         <message>
-            <source>Anything you skip can be set up later in Settings.</source>
-            <translation>Tot el que ometis es pot configurar més tard a Configuració.</translation>
+            <source>Later, these are in the Store.</source>
+            <translation>Més endavant, les trobaràs al Store.</translation>
         </message>
         <message>
-            <source>Choose how Wild OS should run to continue.</source>
-            <translation>Tria com ha de funcionar Wild OS per continuar.</translation>
+            <source>Nothing changes on your disk until the last step.</source>
+            <translation>No canvia res al disc fins a l'últim pas.</translation>
+        </message>
+        <message>
+            <source>You create your account after the restart.</source>
+            <translation>Crearàs el compte després de reiniciar.</translation>
+        </message>
+        <message>
+            <source>You can leave it running and come back.</source>
+            <translation>Pots deixar-ho en marxa i tornar més tard.</translation>
+        </message>
+        <message>
+            <source>Save the key or write it down to carry on.</source>
+            <translation>Desa la clau o apunta-la per continuar.</translation>
+        </message>
+        <message>
+            <source>Start over</source>
+            <translation>Comença de nou</translation>
         </message>
     </context>
     <context>
         <name>calamares-sidebar</name>
         <message>
-            <source>Licence</source>
-            <translation>Llicència</translation>
-        </message>
-        <message>
-            <source>Before we start</source>
-            <translation>Abans de començar</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>Teclat</translation>
-        </message>
-        <message>
             <source>Where to install</source>
             <translation>On instal·lar</translation>
-        </message>
-        <message>
-            <source>Encryption</source>
-            <translation>Xifratge</translation>
         </message>
         <message>
             <source>Install</source>
@@ -1142,6 +1086,26 @@ No hi ha hagut sortida de l'ordre.</translation>
             <source>Apps</source>
             <translation>Aplicacions</translation>
         </message>
+        <message>
+            <source>Questions</source>
+            <translation>Preguntes</translation>
+        </message>
+        <message>
+            <source>Language and keyboard</source>
+            <translation>Idioma i teclat</translation>
+        </message>
+        <message>
+            <source>Terms</source>
+            <translation>Condicions</translation>
+        </message>
+        <message>
+            <source>This PC</source>
+            <translation>Aquest PC</translation>
+        </message>
+        <message>
+            <source>Disk password</source>
+            <translation>Contrasenya del disc</translation>
+        </message>
     </context>
     <context>
         <name>check-computer</name>
@@ -1151,59 +1115,14 @@ No hi ha hagut sortida de l'ordre.</translation>
             <translation>El Windows utilitza el BitLocker</translation>
         </message>
         <message>
-            <source>BitLocker is Windows' own drive encryption. To make room for Wild OS we need to resize the Windows drive, which BitLocker blocks. Pause it in Windows for one restart; Windows switches it back on afterwards.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>El BitLocker és el xifratge d'unitats del mateix Windows. Per fer lloc a Wild OS hem de canviar la mida de la unitat del Windows, cosa que el BitLocker impedeix. Suspèn-lo al Windows durant un reinici; després, el Windows el torna a activar.</translation>
-        </message>
-        <message>
-            <source>Restart into Windows and open Settings</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Reinicia al Windows i obre Configuració</translation>
-        </message>
-        <message>
-            <source>Go to Privacy and security, then Device encryption (or search "Manage BitLocker")</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Ves a Privadesa i seguretat i després a Xifratge del dispositiu (o cerca «Administra el BitLocker»)</translation>
-        </message>
-        <message>
-            <source>Choose Suspend protection, then restart back into this installer</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Tria «Suspèn la protecció» i després reinicia en aquest instal·lador</translation>
-        </message>
-        <message>
             <source>Windows Fast Startup is on</source>
             <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
             <translation>L'inici ràpid del Windows està activat</translation>
         </message>
         <message>
-            <source>This Windows setting keeps Windows half-asleep, which can damage files you open from both systems. Turning it off makes Windows start a few seconds slower.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Aquesta opció deixa el Windows mig adormit, cosa que pot malmetre els fitxers que obris des de tots dos sistemes. Si la desactives, el Windows s'inicia uns segons més lentament.</translation>
-        </message>
-        <message>
-            <source>In Windows, open Control Panel, then Power Options</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Al Windows, obre Tauler de control i després Opcions d'energia</translation>
-        </message>
-        <message>
-            <source>Choose "Choose what the power buttons do"</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Tria «Trieu què fan els botons d'engegada»</translation>
-        </message>
-        <message>
-            <source>Untick "Turn on fast startup" and save</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Desmarca «Activa l'inici ràpid» i desa els canvis</translation>
-        </message>
-        <message>
             <source>Secure Boot is on</source>
             <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
             <translation>L'arrencada segura està activada</translation>
-        </message>
-        <message>
-            <source>Wild OS works with Secure Boot, so you can leave it on.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Wild OS funciona amb l'arrencada segura, així que la pots deixar activada.</translation>
         </message>
         <message>
             <source>Running on battery</source>
@@ -1221,34 +1140,9 @@ No hi ha hagut sortida de l'ordre.</translation>
             <translation>Endollat</translation>
         </message>
         <message>
-            <source>Keep it plugged in until setup finishes.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Mantén-lo endollat fins que acabi la configuració.</translation>
-        </message>
-        <message>
             <source>Windows did not shut down fully</source>
             <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
             <translation>El Windows no s'ha apagat del tot</translation>
-        </message>
-        <message>
-            <source>The Windows drive was left in the middle of something, so it is not safe to resize it yet. Shutting Windows down properly sorts this out.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>La unitat del Windows s'ha quedat a mitges d'alguna cosa, així que encara no és segur canviar-ne la mida. Apagar el Windows correctament ho soluciona.</translation>
-        </message>
-        <message>
-            <source>Start Windows and sign in</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Inicia el Windows i inicia la sessió</translation>
-        </message>
-        <message>
-            <source>Hold Shift while you choose Shut down</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Mantén premuda la tecla Maj mentre tries Apaga</translation>
-        </message>
-        <message>
-            <source>Start this installer again</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Torna a iniciar aquest instal·lador</translation>
         </message>
         <message>
             <source>Enough space</source>
@@ -1271,11 +1165,6 @@ No hi ha hagut sortida de l'ordre.</translation>
             <translation>Wild OS funciona de totes dues maneres. No cal que ho canviïs.</translation>
         </message>
         <message>
-            <source>This computer starts in legacy BIOS mode</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
-            <translation>Aquest ordinador s'inicia en mode BIOS heretat</translation>
-        </message>
-        <message>
             <source>Wild OS installs this way too. There is nothing to change.</source>
             <extracomment>A result on the "Before we start" page, explained.</extracomment>
             <translation>Wild OS també s'instal·la així. No cal canviar res.</translation>
@@ -1289,21 +1178,6 @@ No hi ha hagut sortida de l'ordre.</translation>
             <source>Windows has %1 GB free. Wild OS needs 40 GB of it to sit alongside Windows.</source>
             <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
             <translation>El Windows té %1 GB lliures. Wild OS en necessita 40 GB per instal·lar-se al costat del Windows.</translation>
-        </message>
-        <message>
-            <source>In Windows, open Settings, then System, then Storage</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Al Windows, obre Configuració, després Sistema i després Emmagatzematge</translation>
-        </message>
-        <message>
-            <source>Use Cleanup recommendations, or move big files to another drive</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Utilitza «Recomanacions de neteja» o mou els fitxers grans a una altra unitat</translation>
-        </message>
-        <message>
-            <source>Restart into this installer when there is 45 GB free</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Reinicia en aquest instal·lador quan hi hagi 45 GB lliures</translation>
         </message>
         <message>
             <source>Your %1 GB disk has room. Wild OS needs 40 GB.</source>
@@ -1320,6 +1194,36 @@ No hi ha hagut sortida de l'ordre.</translation>
             <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
             <translation>Wild OS necessita un disc de com a mínim 40 GB. El més gran d'aquí té %1 GB.</translation>
         </message>
+        <message>
+            <source>Windows' own drive encryption. Suspend it in Windows so its drive can be made smaller.</source>
+            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <translation>El xifratge d'unitats del mateix Windows. Suspèn-lo al Windows perquè la seva unitat es pugui reduir.</translation>
+        </message>
+        <message>
+            <source>It keeps Windows half asleep, which can damage files opened from another system.</source>
+            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <translation>Deixa el Windows mig adormit, cosa que pot malmetre els fitxers que s'obren des d'un altre sistema.</translation>
+        </message>
+        <message>
+            <source>Wild OS works with it, so leave it on.</source>
+            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <translation>Wild OS hi funciona, així que deixa-la activada.</translation>
+        </message>
+        <message>
+            <source>Keep it plugged in until the install finishes.</source>
+            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <translation>Mantén-lo endollat fins que acabi la instal·lació.</translation>
+        </message>
+        <message>
+            <source>Its drive is still marked as in use, so it can't be made smaller yet. Shut Windows down properly first.</source>
+            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <translation>La seva unitat encara està marcada com a en ús, així que encara no es pot reduir. Primer apaga el Windows correctament.</translation>
+        </message>
+        <message>
+            <source>This PC starts in legacy BIOS mode</source>
+            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <translation>Aquest PC s'inicia en mode BIOS heretat</translation>
+        </message>
     </context>
     <context>
         <name>encryption</name>
@@ -1328,16 +1232,8 @@ No hi ha hagut sortida de l'ordre.</translation>
             <translation>Protegeix els teus fitxers</translation>
         </message>
         <message>
-            <source>Wild OS encrypts the whole of its disk space. You will type this password each time the computer starts, before anything else loads.</source>
-            <translation>Wild OS xifra tot el seu espai al disc. Escriuràs aquesta contrasenya cada vegada que s'iniciï l'ordinador, abans que es carregui res més.</translation>
-        </message>
-        <message>
             <source>Disk password</source>
             <translation>Contrasenya del disc</translation>
-        </message>
-        <message>
-            <source>Use at least 8 characters</source>
-            <translation>Utilitza com a mínim 8 caràcters</translation>
         </message>
         <message>
             <source>Too short</source>
@@ -1381,24 +1277,40 @@ No hi ha hagut sortida de l'ordre.</translation>
             <translation>Crea una clau de recuperació</translation>
         </message>
         <message>
-            <source>A one-off code to save or write down, in case you ever forget the password. Recommended.</source>
-            <translation>Un codi que es crea una sola vegada, per desar-lo o apuntar-lo, per si mai oblides la contrasenya. Recomanat.</translation>
+            <source>Wild OS locks its part of the disk with a password you type each time the PC starts.</source>
+            <translation>Wild OS bloqueja la seva part del disc amb una contrasenya que escrius cada vegada que s'inicia el PC.</translation>
         </message>
         <message>
-            <source>Don't encrypt</source>
-            <translation>No ho xifris</translation>
+            <source>Encrypt this disk</source>
+            <translation>Xifra aquest disc</translation>
         </message>
         <message>
-            <source>Faster to start, but anyone who gets hold of this computer or its disk can read your files. Not recommended.</source>
-            <translation>S'inicia més ràpid, però qualsevol persona que aconsegueixi aquest ordinador o el seu disc pot llegir els teus fitxers. No recomanat.</translation>
+            <source>Recommended. Without the password, nobody can read what is on it.</source>
+            <translation>Recomanat. Sense la contrasenya, ningú no pot llegir el que hi ha.</translation>
         </message>
         <message>
-            <source>Your files will not be encrypted. Anyone who has this computer, or takes its disk out, can read them.</source>
-            <translation>Els teus fitxers no es xifraran. Qualsevol persona que tingui aquest ordinador, o que en tregui el disc, els pot llegir.</translation>
+            <source>Anyone who has this PC, or takes its disk out, can read your files.</source>
+            <translation>Qualsevol persona que tingui aquest PC, o que en tregui el disc, pot llegir els teus fitxers.</translation>
         </message>
         <message>
-            <source>If you lose both the password and the recovery key, nobody can get your files back, not even us. That's what keeps them safe.</source>
-            <translation>Si perds tant la contrasenya com la clau de recuperació, ningú no podrà recuperar els teus fitxers, ni tan sols nosaltres. Això és el que els manté segurs.</translation>
+            <source>Use at least 8 characters.</source>
+            <translation>Fes servir almenys 8 caràcters.</translation>
+        </message>
+        <message>
+            <source>A spare way in if you forget the password. You save it or write it down at the end.</source>
+            <translation>Una altra manera d'entrar-hi si oblides la contrasenya. La deses o l'apuntes al final.</translation>
+        </message>
+        <message>
+            <source>If you lose both the password and the recovery key, nobody can get your files back, not even us.</source>
+            <translation>Si perds tant la contrasenya com la clau de recuperació, ningú no pot recuperar els teus fitxers, ni tan sols nosaltres.</translation>
+        </message>
+        <message>
+            <source>If you lose the password, nobody can get your files back, not even us.</source>
+            <translation>Si perds la contrasenya, ningú no pot recuperar els teus fitxers, ni tan sols nosaltres.</translation>
+        </message>
+        <message>
+            <source>You can't turn encryption on later without installing again.</source>
+            <translation>No podràs activar el xifratge més tard sense tornar a instal·lar.</translation>
         </message>
     </context>
     <context>
@@ -1408,24 +1320,8 @@ No hi ha hagut sortida de l'ordre.</translation>
             <translation>Wild OS està instal·lat</translation>
         </message>
         <message>
-            <source>Restart now. Next you'll create your account and join Wi-Fi.</source>
-            <translation>Reinicia ara. A continuació crearàs el teu compte i et connectaràs a la Wi-Fi.</translation>
-        </message>
-        <message>
-            <source>Remove the USB stick, then restart. Next you'll create your account, join Wi-Fi and bring your files across.</source>
-            <translation>Treu la memòria USB i reinicia. A continuació crearàs el teu compte, et connectaràs a la Wi-Fi i portaràs els teus fitxers.</translation>
-        </message>
-        <message>
-            <source>Remove the USB stick, then restart. Next you'll create your account and join Wi-Fi.</source>
-            <translation>Treu la memòria USB i reinicia. A continuació crearàs el teu compte i et connectaràs a la Wi-Fi.</translation>
-        </message>
-        <message>
             <source>Your recovery key</source>
             <translation>La teva clau de recuperació</translation>
-        </message>
-        <message>
-            <source>It unlocks the disk if you forget your disk password. This is the only time it is shown, and it is not kept on this computer.</source>
-            <translation>Desbloqueja el disc si n'oblides la contrasenya. Aquesta és l'única vegada que es mostra, i no es guarda en aquest ordinador.</translation>
         </message>
         <message>
             <source>Save to a USB stick</source>
@@ -1436,42 +1332,8 @@ No hi ha hagut sortida de l'ordre.</translation>
             <translation>Ja l'he apuntada</translation>
         </message>
         <message>
-            <source>Plug in a USB stick, then press Look again.</source>
-            <translation>Connecta una memòria USB i prem «Torna a cercar».</translation>
-        </message>
-        <message>
-            <source>Save it on:</source>
-            <extracomment>Followed by a button for each USB drive.</extracomment>
-            <translation>Desa-la a:</translation>
-        </message>
-        <message>
-            <source>%1 (%2)</source>
-            <extracomment>The name of a USB drive and its size.</extracomment>
-            <translation>%1 (%2)</translation>
-        </message>
-        <message>
             <source>Look again</source>
             <translation>Torna a cercar</translation>
-        </message>
-        <message>
-            <source>Cancel</source>
-            <translation>Cancel·la</translation>
-        </message>
-        <message>
-            <source>When the computer starts you'll see a menu to choose Wild OS or Windows.</source>
-            <translation>Quan s'iniciï l'ordinador veuràs un menú per triar Wild OS o el Windows.</translation>
-        </message>
-        <message>
-            <source>When the computer starts you'll see a menu to choose Wild OS or your other system.</source>
-            <translation>Quan s'iniciï l'ordinador veuràs un menú per triar Wild OS o l'altre sistema.</translation>
-        </message>
-        <message>
-            <source>You wrote down your recovery key. Keep it somewhere other than this computer.</source>
-            <translation>Has apuntat la clau de recuperació. Guarda-la en un lloc que no sigui aquest ordinador.</translation>
-        </message>
-        <message>
-            <source>Your recovery key was saved. Keep it somewhere other than this computer.</source>
-            <translation>S'ha desat la clau de recuperació. Guarda-la en un lloc que no sigui aquest ordinador.</translation>
         </message>
         <message>
             <source>The recovery key could not be added, so only your disk password unlocks the disk.</source>
@@ -1482,12 +1344,109 @@ No hi ha hagut sortida de l'ordre.</translation>
             <translation>La instal·lació no ha acabat</translation>
         </message>
         <message>
-            <source>Something went wrong partway through. The details below show where it stopped.</source>
-            <translation>Alguna cosa ha fallat a mig fer. Els detalls de sota mostren on s'ha aturat.</translation>
+            <source>One thing before you restart. Keep this key somewhere other than this PC.</source>
+            <translation>Una cosa abans de reiniciar. Guarda aquesta clau en algun lloc que no sigui aquest PC.</translation>
         </message>
         <message>
-            <source>A full log is saved as installation.log in the live session's Home folder.</source>
-            <translation>S'ha desat un registre complet com a installation.log a la carpeta personal de la sessió en directe.</translation>
+            <source>Restart now. Next you create your account and join Wi-Fi.</source>
+            <translation>Reinicia ara. Després crearàs el compte i et connectaràs a la Wi-Fi.</translation>
+        </message>
+        <message>
+            <source>Take the USB stick out, then restart. Next you create your account, join Wi-Fi and bring your files across.</source>
+            <translation>Treu la memòria USB i reinicia. Després crearàs el compte, et connectaràs a la Wi-Fi i portaràs els teus fitxers.</translation>
+        </message>
+        <message>
+            <source>Take the USB stick out, then restart. Next you create your account and join Wi-Fi.</source>
+            <translation>Treu la memòria USB i reinicia. Després crearàs el compte i et connectaràs a la Wi-Fi.</translation>
+        </message>
+        <message>
+            <source>It unlocks the disk if you forget your password. This is the only time it is shown.</source>
+            <translation>Desbloqueja el disc si oblides la contrasenya. Aquesta és l'única vegada que es mostra.</translation>
+        </message>
+        <message>
+            <source>%1, plugged in</source>
+            <extracomment>Beside the name of a USB stick. %1 is its size.</extracomment>
+            <translation>%1, connectada</translation>
+        </message>
+        <message>
+            <source>Save here</source>
+            <translation>Desa aquí</translation>
+        </message>
+        <message>
+            <source>No USB stick found</source>
+            <translation>No s'ha trobat cap memòria USB</translation>
+        </message>
+        <message>
+            <source>Plug one in, other than the one Wild OS is on, then press Look again.</source>
+            <translation>Connecta'n una que no sigui la de Wild OS i prem Torna a cercar.</translation>
+        </message>
+        <message>
+            <source>You wrote down your recovery key.</source>
+            <translation>Has apuntat la clau de recuperació.</translation>
+        </message>
+        <message>
+            <source>Your recovery key was saved to the USB stick.</source>
+            <translation>La clau de recuperació s'ha desat a la memòria USB.</translation>
+        </message>
+        <message>
+            <source>When the PC starts, a menu lets you choose Wild OS or Windows.</source>
+            <translation>Quan s'inicia el PC, un menú et permet triar Wild OS o el Windows.</translation>
+        </message>
+        <message>
+            <source>When the PC starts, a menu lets you choose Wild OS or your other system.</source>
+            <translation>Quan s'inicia el PC, un menú et permet triar Wild OS o l'altre sistema.</translation>
+        </message>
+        <message>
+            <source>It stopped while preparing the disk. Nothing was added to the start-up menu.</source>
+            <translation>S'ha aturat mentre preparava el disc. No s'ha afegit res al menú d'arrencada.</translation>
+        </message>
+        <message>
+            <source>It stopped while locking the disk with your password. Nothing was added to the start-up menu.</source>
+            <translation>S'ha aturat mentre bloquejava el disc amb la teva contrasenya. No s'ha afegit res al menú d'arrencada.</translation>
+        </message>
+        <message>
+            <source>It stopped while copying system files. Nothing was added to the start-up menu.</source>
+            <translation>S'ha aturat mentre copiava els fitxers del sistema. No s'ha afegit res al menú d'arrencada.</translation>
+        </message>
+        <message>
+            <source>It stopped while applying your choices. Nothing was added to the start-up menu.</source>
+            <translation>S'ha aturat mentre aplicava les teves opcions. No s'ha afegit res al menú d'arrencada.</translation>
+        </message>
+        <message>
+            <source>It stopped while setting up the start-up menu.</source>
+            <translation>S'ha aturat mentre configurava el menú d'arrencada.</translation>
+        </message>
+        <message>
+            <source>What went wrong</source>
+            <translation>Què ha fallat</translation>
+        </message>
+        <message>
+            <source>What to try</source>
+            <translation>Què pots provar</translation>
+        </message>
+        <message>
+            <source>Use a different USB port, or make the stick again on another computer, then start over.</source>
+            <translation>Fes servir un altre port USB, o torna a crear la memòria en un altre ordinador, i comença de nou.</translation>
+        </message>
+        <message>
+            <source>Start over. If it stops in the same place, ask for help at wildos.io and send the log.</source>
+            <translation>Comença de nou. Si s'atura al mateix punt, demana ajuda a wildos.io i envia el registre.</translation>
+        </message>
+        <message>
+            <source>Full details</source>
+            <translation>Tots els detalls</translation>
+        </message>
+        <message>
+            <source>Saved as installation.log in the Home folder of this session.</source>
+            <translation>Desat com a installation.log a la carpeta personal d'aquesta sessió.</translation>
+        </message>
+        <message>
+            <source>The log says what the installer did, step by step.</source>
+            <translation>El registre diu què ha fet l'instal·lador, pas a pas.</translation>
+        </message>
+        <message>
+            <source>Open the log</source>
+            <translation>Obre el registre</translation>
         </message>
     </context>
     <context>
@@ -1549,41 +1508,49 @@ No hi ha hagut sortida de l'ordre.</translation>
     <context>
         <name>keyboardq</name>
         <message>
-            <source>Choose your keyboard</source>
-            <translation>Tria el teclat</translation>
-        </message>
-        <message>
-            <source>We picked this from your language. Try typing below to check it matches the keys on your keyboard.</source>
-            <translation>L'hem triat segons el teu idioma. Prova d'escriure a sota per comprovar que coincideix amb les tecles del teu teclat.</translation>
-        </message>
-        <message>
-            <source>Detected from your language</source>
-            <translation>Detectat segons el teu idioma</translation>
-        </message>
-        <message>
-            <source>For Apple keyboards</source>
-            <translation>Per a teclats d'Apple</translation>
-        </message>
-        <message>
             <source>Search layouts</source>
             <translation>Cerca disposicions</translation>
-        </message>
-        <message>
-            <source>Search keyboard layouts</source>
-            <translation>Cerca disposicions de teclat</translation>
         </message>
         <message>
             <source>No layout matches "%1"</source>
             <translation>Cap disposició coincideix amb «%1»</translation>
         </message>
         <message>
-            <source>Try it</source>
-            <translation>Prova-ho</translation>
+            <source>Choose your language and keyboard</source>
+            <translation>Tria l'idioma i el teclat</translation>
         </message>
         <message>
-            <source>Type here, for example %1</source>
+            <source>Wild OS uses these from now on, and after it is installed.</source>
+            <translation>Wild OS els fa servir a partir d'ara i també un cop instal·lat.</translation>
+        </message>
+        <message>
+            <source>Language</source>
+            <translation>Idioma</translation>
+        </message>
+        <message>
+            <source>Search languages</source>
+            <translation>Cerca idiomes</translation>
+        </message>
+        <message>
+            <source>No language matches "%1"</source>
+            <translation>Cap idioma coincideix amb «%1»</translation>
+        </message>
+        <message>
+            <source>Keyboard</source>
+            <translation>Teclat</translation>
+        </message>
+        <message>
+            <source>Try your keys</source>
+            <translation>Prova les tecles</translation>
+        </message>
+        <message>
+            <source>Type a few letters and symbols, for example %1</source>
             <extracomment>%1 is a few characters whose keys differ between layouts.</extracomment>
-            <translation>Escriu aquí, per exemple %1</translation>
+            <translation>Escriu unes quantes lletres i símbols, per exemple %1</translation>
+        </message>
+        <message>
+            <source>Your disk password is typed with this keyboard, so check the symbols you use in it.</source>
+            <translation>La contrasenya del disc s'escriu amb aquest teclat, així que comprova els símbols que hi facis servir.</translation>
         </message>
     </context>
     <context>
@@ -1593,21 +1560,8 @@ No hi ha hagut sortida de l'ordre.</translation>
             <translation>Programari lliure, sense garantia</translation>
         </message>
         <message>
-            <source>Wild OS is free and open source. Please read what that means before you install it.</source>
-            <translation>Wild OS és gratuït i de codi obert. Llegeix què vol dir això abans d'instal·lar-lo.</translation>
-        </message>
-        <message>
-            <source>Language, %1</source>
-            <extracomment>Read out by a screen reader for the button that changes the language; %1 is the one in use.</extracomment>
-            <translation>Idioma, %1</translation>
-        </message>
-        <message>
             <source>Yours to use, copy, change and share</source>
             <translation>Teu per utilitzar-lo, copiar-lo, canviar-lo i compartir-lo</translation>
-        </message>
-        <message>
-            <source>Wild OS is released under the GNU General Public License, version 3 or later. There is no fee and no account.</source>
-            <translation>Wild OS es publica sota la Llicència Pública General de GNU, versió 3 o posterior. No s'ha de pagar res ni crear cap compte.</translation>
         </message>
         <message>
             <source>It comes as it is, with no warranty</source>
@@ -1622,10 +1576,6 @@ No hi ha hagut sortida de l'ordre.</translation>
             <translation>Les persones que el fan no en són responsables</translation>
         </message>
         <message>
-            <source>If something goes wrong, including lost files, lost work or a PC that will not start, the Wild OS project and its contributors are not responsible, as far as the law allows.</source>
-            <translation>Si alguna cosa va malament, inclosos fitxers perduts, feina perduda o un PC que no s'inicia, el projecte Wild OS i els seus col·laboradors no en són responsables, en la mesura que ho permeti la llei.</translation>
-        </message>
-        <message>
             <source>Back up before you carry on</source>
             <translation>Fes una còpia de seguretat abans de continuar</translation>
         </message>
@@ -1638,12 +1588,24 @@ No hi ha hagut sortida de l'ordre.</translation>
             <translation>Llegeix la llicència completa</translation>
         </message>
         <message>
-            <source>Other software keeps its own terms: Brave, hardware drivers and anything you add from the Store. Windows mode needs your own Windows licence and Microsoft's terms.</source>
-            <translation>La resta de programari manté les seves pròpies condicions: Brave, els controladors de maquinari i tot el que afegeixis des de Store. El mode Windows necessita la teva pròpia llicència del Windows i les condicions de Microsoft.</translation>
+            <source>Wild OS is free and open source. Here is what that means before you install it.</source>
+            <translation>Wild OS és lliure i de codi obert. Això és el que vol dir, abans que l'instal·lis.</translation>
         </message>
         <message>
-            <source>I have read this. I accept that Wild OS comes with no warranty and that I install it at my own risk.</source>
-            <translation>He llegit això. Accepto que Wild OS s'ofereix sense garantia i que l'instal·lo sota la meva responsabilitat.</translation>
+            <source>Released under the GNU General Public License, version 3 or later. No fee and no account.</source>
+            <translation>Publicat sota la GNU General Public License, versió 3 o posterior. Sense cap cost i sense compte.</translation>
+        </message>
+        <message>
+            <source>If files or work are lost or a PC will not start, the project and its contributors are not responsible, as far as the law allows.</source>
+            <translation>Si es perden fitxers o feina o un PC no s'inicia, el projecte i els seus col·laboradors no en són responsables, fins on la llei ho permeti.</translation>
+        </message>
+        <message>
+            <source>I accept that Wild OS comes with no warranty and that I install it at my own risk.</source>
+            <translation>Accepto que Wild OS s'ofereix sense garantia i que l'instal·lo pel meu compte i risc.</translation>
+        </message>
+        <message>
+            <source>Other software keeps its own terms: Brave, hardware drivers and anything you add from the Store. Windows programs need your own Windows licence and Microsoft's terms.</source>
+            <translation>La resta de programari manté les seves pròpies condicions: Brave, els controladors de maquinari i tot el que afegeixis des del Store. Els programes del Windows necessiten la teva pròpia llicència del Windows i les condicions de Microsoft.</translation>
         </message>
     </context>
     <context>
@@ -1685,10 +1647,6 @@ No hi ha hagut sortida de l'ordre.</translation>
             <translation>Aplicacions</translation>
         </message>
         <message>
-            <source>A few questions. Any answer can be changed later in Settings.</source>
-            <translation>Unes quantes preguntes. Pots canviar qualsevol resposta més tard a Configuració.</translation>
-        </message>
-        <message>
             <source>A real copy of Windows runs out of sight. Its programs appear in Start like any other app.</source>
             <translation>Una còpia real del Windows s'executa sense que la vegis. Els seus programes apareixen a Inici com qualsevol altra aplicació.</translation>
         </message>
@@ -1697,24 +1655,12 @@ No hi ha hagut sortida de l'ordre.</translation>
             <translation>Tria d'on venen els teus jocs. Wild OS instal·la el que triïs i activa el que calgui.</translation>
         </message>
         <message>
-            <source>Untick anything you don't want. It all stays in the Store.</source>
-            <translation>Desmarca el que no vulguis. Tot continua disponible a la Store.</translation>
-        </message>
-        <message>
             <source>Do you want to run Windows programs?</source>
             <translation>Vols fer servir programes del Windows?</translation>
         </message>
         <message>
-            <source>Microsoft Office and other Windows programs open beside your other apps, using a real copy of Windows kept in the background.</source>
-            <translation>El Microsoft Office i altres programes del Windows s'obren al costat de les altres aplicacions, amb una còpia real del Windows que es manté en segon pla.</translation>
-        </message>
-        <message>
             <source>This PC has %1 GB of memory and this needs 8 GB, so it can't be turned on here.</source>
             <translation>Aquest PC té %1 GB de memòria i en calen 8 GB, així que aquí no es pot activar.</translation>
-        </message>
-        <message>
-            <source>Takes about 45 GB of disk, 8 GB of memory and a Windows 11 Pro licence.</source>
-            <translation>Necessita uns 45 GB de disc, 8 GB de memòria i una llicència del Windows 11 Pro.</translation>
         </message>
         <message>
             <source>Do you want to play games?</source>
@@ -1725,36 +1671,12 @@ No hi ha hagut sortida de l'ordre.</translation>
             <translation>Prepara aquest PC per a Steam. La majoria dels jocs del Windows funcionen aquí sense el Windows.</translation>
         </message>
         <message>
-            <source>Takes a few minutes after install, plus disk space for the games.</source>
-            <translation>Triga uns minuts després de la instal·lació, més l'espai de disc per als jocs.</translation>
-        </message>
-        <message>
-            <source>Do you want the Wild OS apps?</source>
-            <translation>Vols les aplicacions de Wild OS?</translation>
-        </message>
-        <message>
-            <source>Wild OS comes with its own office apps: Write for documents, Tables for spreadsheets and Slides for presentations, plus Mail, Calendar and Notes. Music, Videos, PDF and Capture come either way.</source>
-            <translation>Wild OS porta les seves pròpies aplicacions d'oficina: Write per a documents, Tables per a fulls de càlcul i Slides per a presentacions, a més de Correu, Calendari i Notes. Música, Vídeos, PDF i Capture hi són en qualsevol cas.</translation>
-        </message>
-        <message>
-            <source>Yes, all of them</source>
-            <translation>Sí, totes</translation>
-        </message>
-        <message>
             <source>Let me choose</source>
             <translation>Vull triar</translation>
         </message>
         <message>
-            <source>No, keep it bare</source>
-            <translation>No, només el bàsic</translation>
-        </message>
-        <message>
             <source>Which browser do you want?</source>
             <translation>Quin navegador vols?</translation>
-        </message>
-        <message>
-            <source>Brave is built in and blocks adverts and trackers. Any other is installed when you first sign in and becomes your default.</source>
-            <translation>Brave ve integrat i bloqueja anuncis i rastrejadors. Qualsevol altre s'instal·la el primer cop que iniciïs la sessió i passa a ser el teu navegador predeterminat.</translation>
         </message>
         <message>
             <source>How should Wild OS run?</source>
@@ -1801,10 +1723,6 @@ No hi ha hagut sortida de l'ordre.</translation>
             <translation>Desactivada al microprogramari d'aquest PC. Primer cal activar-la, i es triga un minut.</translation>
         </message>
         <message>
-            <source>Show me how</source>
-            <translation>Mostra'm com</translation>
-        </message>
-        <message>
             <source>Windows licence</source>
             <translation>Llicència del Windows</translation>
         </message>
@@ -1819,18 +1737,6 @@ No hi ha hagut sortida de l'ordre.</translation>
         <message>
             <source>This PC came with a Windows licence, so it is used. If it is for Windows Home, you will be asked for a Windows 11 Pro key during setup.</source>
             <translation>Aquest PC venia amb una llicència del Windows, així que es fa servir aquesta. Si és per al Windows Home, se't demanarà una clau del Windows 11 Pro durant la configuració.</translation>
-        </message>
-        <message>
-            <source>No Windows licence was found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
-            <translation>No s'ha trobat cap llicència del Windows en aquest PC. Se't demanarà una clau del Windows 11 Pro durant la configuració.</translation>
-        </message>
-        <message>
-            <source>Disk space</source>
-            <translation>Espai de disc</translation>
-        </message>
-        <message>
-            <source>About 45 GB, so give Wild OS at least 85 GB when you choose where to install.</source>
-            <translation>Uns 45 GB, així que dona a Wild OS com a mínim 85 GB quan triïs on instal·lar-lo.</translation>
         </message>
         <message>
             <source>Your choices</source>
@@ -1865,20 +1771,8 @@ No hi ha hagut sortida de l'ordre.</translation>
             <translation>Ho iniciaré més tard</translation>
         </message>
         <message>
-            <source>I accept Microsoft's licence terms for Windows 11</source>
-            <translation>Accepto les condicions de llicència de Microsoft per al Windows 11</translation>
-        </message>
-        <message>
             <source>I accept Microsoft's licence terms for %1</source>
             <translation>Accepto les condicions de llicència de Microsoft per a %1</translation>
-        </message>
-        <message>
-            <source>Where do you get your games?</source>
-            <translation>D'on treus els teus jocs?</translation>
-        </message>
-        <message>
-            <source>Steam</source>
-            <translation>Steam</translation>
         </message>
         <message>
             <source>The biggest store. Most Windows games on it run here as they are.</source>
@@ -1893,14 +1787,6 @@ No hi ha hagut sortida de l'ordre.</translation>
             <translation>Tots dos en un sol lloc, amb l'aplicació Heroic.</translation>
         </message>
         <message>
-            <source>Do you play online games with anti-cheat?</source>
-            <translation>Jugues en línia a jocs amb antitrampes?</translation>
-        </message>
-        <message>
-            <source>Some multiplayer games only start on a PC that can prove it hasn't been tampered with. Saying yes gets this PC ready for them.</source>
-            <translation>Alguns jocs multijugador només s'inicien en un PC que pugui demostrar que no ha estat manipulat. Si dius que sí, aquest PC quedarà a punt per a aquests jocs.</translation>
-        </message>
-        <message>
             <source>Started the modern way</source>
             <translation>Iniciat de la manera moderna</translation>
         </message>
@@ -1911,10 +1797,6 @@ No hi ha hagut sortida de l'ordre.</translation>
         <message>
             <source>This installer was started in UEFI mode.</source>
             <translation>Aquest instal·lador s'ha iniciat en mode UEFI.</translation>
-        </message>
-        <message>
-            <source>This installer was started in legacy mode, where anti-cheat can never work. Restart it in UEFI mode first.</source>
-            <translation>Aquest instal·lador s'ha iniciat en mode heretat, on l'antitrampes no pot funcionar mai. Primer reinicia'l en mode UEFI.</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -1937,16 +1819,98 @@ No hi ha hagut sortida de l'ordre.</translation>
             <translation>Aquests jocs necessiten un xip TPM 2.0 i aquest PC no en té cap.</translation>
         </message>
         <message>
-            <source>Turned on for you: 32-bit support, which Steam and many games need.</source>
-            <translation>Activada per a tu: la compatibilitat amb 32 bits, que necessiten Steam i molts jocs.</translation>
-        </message>
-        <message>
             <source>No</source>
             <translation>No</translation>
         </message>
         <message>
             <source>Yes</source>
             <translation>Sí</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Documents</translation>
+        </message>
+        <message>
+            <source>Spreadsheets</source>
+            <translation>Fulls de càlcul</translation>
+        </message>
+        <message>
+            <source>Presentations</source>
+            <translation>Presentacions</translation>
+        </message>
+        <message>
+            <source>Email, events, people and tasks</source>
+            <translation>Correu, esdeveniments, contactes i tasques</translation>
+        </message>
+        <message>
+            <source>Quick notes and lists</source>
+            <translation>Notes ràpides i llistes</translation>
+        </message>
+        <message>
+            <source>Five questions. Any answer can be changed later in Settings.</source>
+            <translation>Cinc preguntes. Pots canviar qualsevol resposta més tard a Configuració.</translation>
+        </message>
+        <message>
+            <source>Turn off anything you don't want. It all stays in the Store.</source>
+            <translation>Desactiva el que no vulguis. Tot continua al Store.</translation>
+        </message>
+        <message>
+            <source>Such as Microsoft Office, using a real copy of Windows in the background. Takes 45 GB of disk and a Windows 11 Pro licence.</source>
+            <translation>Com ara Microsoft Office, amb una còpia real del Windows en segon pla. Ocupa 45 GB de disc i necessita una llicència del Windows 11 Pro.</translation>
+        </message>
+        <message>
+            <source>Do you want the Wild OS office apps?</source>
+            <translation>Vols les aplicacions d'oficina de Wild OS?</translation>
+        </message>
+        <message>
+            <source>Write, Tables, Slides, Mail and Calendar, and Notes. Music, Videos, PDF and Capture come either way.</source>
+            <translation>Write, Tables, Slides, Correu i Calendari, i Notes. Música, Vídeos, PDF i Capture s'inclouen en qualsevol cas.</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <extracomment>The choices beside "Do you want the Wild OS office apps?"</extracomment>
+            <translation>Tot</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <extracomment>One of the choices beside "Do you want the Wild OS office apps?"</extracomment>
+            <translation>Cap</translation>
+        </message>
+        <message>
+            <source>Brave is built in and blocks adverts and trackers.</source>
+            <translation>Brave ve integrat i bloqueja anuncis i rastrejadors.</translation>
+        </message>
+        <message>
+            <source>%1 is installed when you first sign in and becomes your default.</source>
+            <translation>%1 s'instal·la quan inicies la sessió per primera vegada i passa a ser el navegador predeterminat.</translation>
+        </message>
+        <message>
+            <source>None found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>No se n'ha trobat cap en aquest PC. Durant la configuració se't demanarà una clau del Windows 11 Pro.</translation>
+        </message>
+        <message>
+            <source>Read Microsoft's terms</source>
+            <translation>Llegeix les condicions de Microsoft</translation>
+        </message>
+        <message>
+            <source>Online games with anti-cheat</source>
+            <translation>Jocs en línia amb antitrampes</translation>
+        </message>
+        <message>
+            <source>Some only start on a PC that can prove it hasn't been tampered with. This gets it ready for them.</source>
+            <translation>Alguns només s'inicien en un PC que pugui demostrar que no ha estat manipulat. Això el prepara per a aquests jocs.</translation>
+        </message>
+        <message>
+            <source>Can this PC do anti-cheat?</source>
+            <translation>Aquest PC admet antitrampes?</translation>
+        </message>
+        <message>
+            <source>Anti-cheat can never work in legacy mode. Restart the installer in UEFI mode first.</source>
+            <translation>Els sistemes antitrampes no poden funcionar mai en mode heretat. Primer reinicia l'instal·lador en mode UEFI.</translation>
+        </message>
+        <message>
+            <source>32-bit support, which Steam and many games need, is turned on for you.</source>
+            <translation>La compatibilitat amb 32 bits, que Steam i molts jocs necessiten, s'activa automàticament.</translation>
         </message>
     </context>
     <context>
@@ -1977,12 +1941,8 @@ No hi ha hagut sortida de l'ordre.</translation>
         </message>
         <message>
             <source>Settings</source>
-            <extracomment>A step of the install, not the Settings app: the keyboard, language and time zone.</extracomment>
+            <extracomment>A step of the install, not the Settings app: the language, keyboard and the answers given.</extracomment>
             <translation>Configuració</translation>
-        </message>
-        <message>
-            <source>Applying your keyboard, language and time zone</source>
-            <translation>S'estan aplicant el teclat, l'idioma i el fus horari</translation>
         </message>
         <message>
             <source>Start-up menu</source>
@@ -2035,46 +1995,6 @@ No hi ha hagut sortida de l'ordre.</translation>
             <translation>Progrés de la instal·lació</translation>
         </message>
         <message>
-            <source>While you wait</source>
-            <translation>Mentre esperes</translation>
-        </message>
-        <message>
-            <source>Secure by default</source>
-            <translation>Segur des del principi</translation>
-        </message>
-        <message>
-            <source>Your disk is encrypted, and app confinement and kernel hardening are on before you ever sign in.</source>
-            <translation>El teu disc està xifrat, i el confinament d'aplicacions i el reforç del nucli estan activats fins i tot abans que iniciïs la sessió.</translation>
-        </message>
-        <message>
-            <source>App confinement and kernel hardening are on before you ever sign in. There is nothing to set up.</source>
-            <translation>El confinament d'aplicacions i el reforç del nucli estan activats fins i tot abans que iniciïs la sessió. No cal configurar res.</translation>
-        </message>
-        <message>
-            <source>Runs Windows apps</source>
-            <translation>Executa aplicacions del Windows</translation>
-        </message>
-        <message>
-            <source>Double-click a Windows installer and Wild OS builds a sandbox for it.</source>
-            <translation>Fes doble clic en un instal·lador del Windows i Wild OS li crea un entorn aïllat.</translation>
-        </message>
-        <message>
-            <source>Your files come too</source>
-            <translation>Els teus fitxers també venen</translation>
-        </message>
-        <message>
-            <source>After the restart you can copy documents, photos and bookmarks across from Windows.</source>
-            <translation>Després del reinici pots copiar documents, fotos i adreces d'interès des del Windows.</translation>
-        </message>
-        <message>
-            <source>After the restart you can bring documents, photos and bookmarks across from a USB drive or your old computer.</source>
-            <translation>Després del reinici pots portar documents, fotos i adreces d'interès des d'una unitat USB o del teu ordinador antic.</translation>
-        </message>
-        <message>
-            <source>What's happening</source>
-            <translation>Què està passant</translation>
-        </message>
-        <message>
             <source>Off</source>
             <extracomment>Under the "Encryption" step of the install: it was skipped.</extracomment>
             <translation>Desactivat</translation>
@@ -2099,17 +2019,40 @@ No hi ha hagut sortida de l'ordre.</translation>
             <extracomment>Under the step that comes after the one the install is at.</extracomment>
             <translation>Següent</translation>
         </message>
+        <message>
+            <source>Applying your language, keyboard and choices</source>
+            <translation>S'estan aplicant l'idioma, el teclat i les teves opcions</translation>
+        </message>
+        <message>
+            <source>Everything starts here</source>
+            <translation>Tot comença aquí</translation>
+        </message>
+        <message>
+            <source>Press the Windows key and type. Start finds apps, files and settings on this PC, and nothing you type leaves it.</source>
+            <translation>Prem la tecla Windows i escriu. Inici troba aplicacions, fitxers i opcions de configuració en aquest PC, i res del que escrius no en surt.</translation>
+        </message>
+        <message>
+            <source>Mail and calendar, built in</source>
+            <translation>Correu i calendari integrats</translation>
+        </message>
+        <message>
+            <source>Add your email accounts once and your messages, events and people are together.</source>
+            <translation>Afegeix els teus comptes de correu una vegada i tindràs junts els missatges, els esdeveniments i els contactes.</translation>
+        </message>
+        <message>
+            <source>Open the files you have</source>
+            <translation>Obre els fitxers que ja tens</translation>
+        </message>
+        <message>
+            <source>Tables, Write and Slides open and save Excel, Word and PowerPoint files.</source>
+            <translation>Tables, Write i Slides obren i desen fitxers d'Excel, Word i PowerPoint.</translation>
+        </message>
     </context>
     <context>
         <name>summaryq</name>
         <message>
-            <source>this disk, %1</source>
-            <extracomment>Takes the place of %1 in "Alongside Windows on %1", "In place of Windows on %1", "The whole of %1" and "Partitions you set up on %1". Its own %1 is a size such as 500 GB.</extracomment>
-            <translation>aquest disc, %1</translation>
-        </message>
-        <message>
             <source>%1, %2</source>
-            <extracomment>The name of a disk and its size. It takes the place of %1 in "Alongside Windows on %1" and the like.</extracomment>
+            <extracomment>The name of a disk and its size.</extracomment>
             <translation>%1, %2</translation>
         </message>
         <message>
@@ -2117,17 +2060,9 @@ No hi ha hagut sortida de l'ordre.</translation>
             <translation>A punt per instal·lar</translation>
         </message>
         <message>
-            <source>Check everything below. This is the last step before anything on your disk changes.</source>
-            <translation>Comprova-ho tot aquí sota. Aquest és l'últim pas abans que canviï res al teu disc.</translation>
-        </message>
-        <message>
             <source>%1 GB</source>
             <extracomment>A size. GB as people write it: Go in French, for instance.</extracomment>
             <translation>%1 GB</translation>
-        </message>
-        <message>
-            <source>%1, encrypted with your disk password</source>
-            <translation>%1, xifrat amb la contrasenya del disc</translation>
         </message>
         <message>
             <source>%1, not encrypted</source>
@@ -2139,28 +2074,8 @@ No hi ha hagut sortida de l'ordre.</translation>
             <translation>On</translation>
         </message>
         <message>
-            <source>Alongside Windows on %1</source>
-            <translation>Al costat del Windows a %1</translation>
-        </message>
-        <message>
-            <source>Alongside the other system on %1</source>
-            <translation>Al costat de l'altre sistema a %1</translation>
-        </message>
-        <message>
-            <source>Windows</source>
-            <translation>Windows</translation>
-        </message>
-        <message>
             <source>Other system</source>
             <translation>Un altre sistema</translation>
-        </message>
-        <message>
-            <source>Shrinks to %1. Its files and programs stay exactly as they are.</source>
-            <translation>Es redueix a %1. Els seus fitxers i programes es queden exactament com estan.</translation>
-        </message>
-        <message>
-            <source>Wild OS</source>
-            <translation>Wild OS</translation>
         </message>
         <message>
             <source>Will erase</source>
@@ -2172,66 +2087,13 @@ No hi ha hagut sortida de l'ordre.</translation>
             <translation>Res</translation>
         </message>
         <message>
-            <source>In place of Windows on %1</source>
-            <translation>En lloc del Windows a %1</translation>
-        </message>
-        <message>
-            <source>The whole of %1</source>
-            <translation>Tot l'espai a %1</translation>
-        </message>
-        <message>
-            <source>Erased, with all its files and programs.</source>
-            <translation>S'esborra, amb tots els seus fitxers i programes.</translation>
-        </message>
-        <message>
             <source>Everything on this disk</source>
             <translation>Tot el que hi ha en aquest disc</translation>
-        </message>
-        <message>
-            <source>Partitions you set up on %1</source>
-            <translation>Particions que has configurat a %1</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>Teclat</translation>
-        </message>
-        <message>
-            <source>Windows %1</source>
-            <extracomment>%1 is a size. Shown in a bar that draws how the disk is shared.</extracomment>
-            <translation>Windows %1</translation>
-        </message>
-        <message>
-            <source>Other system %1</source>
-            <translation>Un altre sistema %1</translation>
-        </message>
-        <message>
-            <source>Wild OS %1, encrypted</source>
-            <translation>Wild OS %1, xifrat</translation>
-        </message>
-        <message>
-            <source>Wild OS %1</source>
-            <translation>Wild OS %1</translation>
         </message>
         <message>
             <source>Change</source>
             <extracomment>A link beside a row of the summary, back to where it was chosen.</extracomment>
             <translation>Canvia</translation>
-        </message>
-        <message>
-            <source>Takes about 10 minutes. Keep the computer plugged in.</source>
-            <translation>Triga uns 10 minuts. Mantén l'ordinador endollat.</translation>
-        </message>
-        <message>
-            <source>Takes about 10 minutes. Keep the computer plugged in; you can keep using this trial while it installs.</source>
-            <translation>Triga uns 10 minuts. Mantén l'ordinador endollat; pots continuar utilitzant aquesta versió de prova mentre s'instal·la.</translation>
-        </message>
-        <message>
-            <source>Steam</source>
-            <translation>Steam</translation>
-        </message>
-        <message>
-            <source>Heroic</source>
-            <translation>Heroic</translation>
         </message>
         <message>
             <source>Anti-cheat</source>
@@ -2242,32 +2104,12 @@ No hi ha hagut sortida de l'ordre.</translation>
             <translation>Programes del Windows</translation>
         </message>
         <message>
-            <source>%1 and Music, Videos, PDF and Capture, without the office apps</source>
-            <translation>%1 i Música, Vídeos, PDF i Capture, sense les aplicacions d'oficina</translation>
-        </message>
-        <message>
             <source>%1 and %2 of the 5 office apps</source>
             <translation>%1 i %2 de les 5 aplicacions d'oficina</translation>
         </message>
         <message>
-            <source>%1 and all the Wild OS apps</source>
-            <translation>%1 i totes les aplicacions de Wild OS</translation>
-        </message>
-        <message>
             <source>Comes with</source>
             <translation>Inclou</translation>
-        </message>
-        <message>
-            <source>Runs</source>
-            <translation>Mode</translation>
-        </message>
-        <message>
-            <source>Light on memory</source>
-            <translation>Poc ús de memòria</translation>
-        </message>
-        <message>
-            <source>Full experience</source>
-            <translation>Experiència completa</translation>
         </message>
         <message>
             <source>After you sign in</source>
@@ -2281,44 +2123,107 @@ No hi ha hagut sortida de l'ordre.</translation>
             <source>Nothing more to set up</source>
             <translation>Res més per configurar</translation>
         </message>
+        <message>
+            <source>This is the last step before anything on your disk changes.</source>
+            <translation>Aquest és l'últim pas abans que canviï res al disc.</translation>
+        </message>
+        <message>
+            <source>%1, without the office apps</source>
+            <translation>%1, sense les aplicacions d'oficina</translation>
+        </message>
+        <message>
+            <source>%1 and all the office apps</source>
+            <translation>%1 i totes les aplicacions d'oficina</translation>
+        </message>
+        <message>
+            <source>%1, light on memory</source>
+            <extracomment>%1 is what is installed, such as "Brave and all the office apps". "full experience" is how Wild OS runs.</extracomment>
+            <translation>%1, poc ús de memòria</translation>
+        </message>
+        <message>
+            <source>%1, full experience</source>
+            <translation>%1, experiència completa</translation>
+        </message>
+        <message>
+            <source>Beside Windows, which shrinks to %1</source>
+            <translation>Al costat del Windows, que es redueix a %1</translation>
+        </message>
+        <message>
+            <source>Beside the other system, which shrinks to %1</source>
+            <translation>Al costat de l'altre sistema, que es redueix a %1</translation>
+        </message>
+        <message>
+            <source>In place of Windows</source>
+            <translation>En lloc del Windows</translation>
+        </message>
+        <message>
+            <source>The whole disk</source>
+            <translation>Tot el disc</translation>
+        </message>
+        <message>
+            <source>The partitions you set up</source>
+            <translation>Les particions que has configurat</translation>
+        </message>
+        <message>
+            <source>%1, encrypted</source>
+            <extracomment>%1 is where Wild OS goes, such as "In place of Windows".</extracomment>
+            <translation>%1, xifrat</translation>
+        </message>
+        <message>
+            <source>Including Windows and all its files and programs.</source>
+            <translation>Inclòs el Windows i tots els seus fitxers i programes.</translation>
+        </message>
+        <message>
+            <source>Including the other system and all its files.</source>
+            <translation>Inclòs l'altre sistema i tots els seus fitxers.</translation>
+        </message>
+        <message>
+            <source>Language</source>
+            <translation>Idioma</translation>
+        </message>
+        <message>
+            <source>%1, %2 keyboard</source>
+            <extracomment>The language, then the name of a keyboard layout.</extracomment>
+            <translation>%1, teclat %2</translation>
+        </message>
+        <message>
+            <source>Takes about 10 minutes. Keep the PC plugged in.</source>
+            <translation>Triga uns 10 minuts. Mantén el PC endollat.</translation>
+        </message>
     </context>
     <context>
         <name>welcomeq</name>
         <message>
-            <source>Before we start</source>
-            <translation>Abans de començar</translation>
-        </message>
-        <message>
             <source>Checking this computer.</source>
             <translation>S'està comprovant aquest ordinador.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. One thing in Windows needs changing before Wild OS can safely sit alongside it.</source>
-            <translation>Hem comprovat aquest ordinador. Cal canviar una cosa al Windows abans que Wild OS s'hi pugui instal·lar al costat amb seguretat.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Two things in Windows need changing before Wild OS can safely sit alongside it.</source>
-            <translation>Hem comprovat aquest ordinador. Cal canviar dues coses al Windows abans que Wild OS s'hi pugui instal·lar al costat amb seguretat.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Three things in Windows need changing before Wild OS can safely sit alongside it.</source>
-            <translation>Hem comprovat aquest ordinador. Cal canviar tres coses al Windows abans que Wild OS s'hi pugui instal·lar al costat amb seguretat.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. One thing needs your attention.</source>
-            <translation>Hem comprovat aquest ordinador. Hi ha una cosa que requereix la teva atenció.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Everything is ready for Wild OS.</source>
-            <translation>Hem comprovat aquest ordinador. Tot està a punt per a Wild OS.</translation>
         </message>
         <message>
             <source>Wild OS cannot be installed on this computer</source>
             <translation>No es pot instal·lar Wild OS en aquest ordinador</translation>
         </message>
         <message>
-            <source>Show me how</source>
-            <translation>Mostra'm com</translation>
+            <source>This PC</source>
+            <translation>Aquest PC</translation>
+        </message>
+        <message>
+            <source>One thing in Windows needs changing before Wild OS can sit beside it. Replacing Windows needs no change.</source>
+            <translation>Cal canviar una cosa al Windows abans que Wild OS s'hi pugui instal·lar al costat. Per substituir el Windows no cal cap canvi.</translation>
+        </message>
+        <message>
+            <source>Two things in Windows need changing before Wild OS can sit beside it. Replacing Windows needs neither.</source>
+            <translation>Cal canviar dues coses al Windows abans que Wild OS s'hi pugui instal·lar al costat. Per substituir el Windows no en cal cap.</translation>
+        </message>
+        <message>
+            <source>Three things in Windows need changing before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
+            <translation>Cal canviar tres coses al Windows abans que Wild OS s'hi pugui instal·lar al costat. Per substituir el Windows no en cal cap.</translation>
+        </message>
+        <message>
+            <source>One thing needs your attention.</source>
+            <translation>Hi ha una cosa que requereix la teva atenció.</translation>
+        </message>
+        <message>
+            <source>Everything is ready for Wild OS.</source>
+            <translation>Tot és a punt per a Wild OS.</translation>
         </message>
     </context>
 </TS>

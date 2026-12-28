@@ -19,9 +19,9 @@ Item {
     height: 76
 
     readonly property int current: ViewManager.currentStepIndex
-    readonly property int licenceStep: 0
-    readonly property int checksStep: 1
-    readonly property int keyboardStep: 3
+    readonly property int keyboardStep: 0
+    readonly property int licenceStep: 1
+    readonly property int checksStep: 2
     readonly property int setupStep: 4
     readonly property int diskStep: 5
     readonly property int encryptionStep: 6
@@ -36,23 +36,10 @@ Item {
         value: footer.current < footer.installStep
     }
     readonly property bool failed: Installer.finished ? Installer.finished.failed : false
-    // The disk step has two pages; the editor's note differs. Global storage
-    // has no change signal QML can safely use, so this looks while there.
-    property bool manual: false
-    property var plan: ({})
-
-    Timer {
-        running: footer.current === footer.diskStep
-        interval: 400
-        repeat: true
-        triggeredOnStart: true
-        onTriggered: footer.manual = Global.value("wildosEditorOpen") === true
-    }
     // The recovery key has to be saved or written down before leaving.
     property bool keyNeeded: false
     readonly property bool canLeave: !keyNeeded || Installer.keySaved
     onCurrentChanged: {
-        plan = Global.value("wildosPlan") || {};
         keyNeeded = !!Global.value("wildosRecoveryAdded");
     }
 
@@ -64,7 +51,7 @@ Item {
                 return;
             }
         }
-        if (current === keyboardStep)
+        if (current === checksStep)
             Installer.setupPage = "ask";
         ViewManager.next();
     }
@@ -93,41 +80,42 @@ Item {
         }
     }
 
+    // Whether Continue is allowed on this page.
+    readonly property bool ready: ViewManager.nextEnabled
+        && (current !== licenceStep || Installer.licenceAccepted)
+        && (current !== encryptionStep || Installer.encryptionReady)
+        && (current !== checksStep || !Installer.checking)
+        && (current !== setupStep || Installer.setupPage !== "win" || !Installer.setupBlocked)
+
     readonly property string note: {
         switch (current) {
+        case keyboardStep:
         case licenceStep:
             return qsTr("Nothing on this PC has changed yet.");
         case checksStep:
-            return Installer.alongsideBlocked !== "" ? qsTr("You can still replace Windows completely without changing anything.") : "";
-        case keyboardStep:
-            return qsTr("You can add more layouts later in Settings.");
+            return Installer.alongsideBlocked !== "" ? qsTr("You can still replace Windows without changing these.") : "";
         case setupStep:
             switch (Installer.setupPage) {
             case "win":
-                return Installer.setupBlocked ? qsTr("Accept Microsoft's licence terms to set Windows up straight after install.")
-                                              : qsTr("Later, this is under Settings, Windows apps.");
+                return Installer.setupBlocked ? qsTr("Accept Microsoft's terms to set Windows up straight after install.")
+                                              : qsTr("Later, this is in Settings under Windows apps.");
             case "game":
-                return qsTr("Later, this is under Settings, Gaming.");
+                return qsTr("Later, this is in Settings under Gaming.");
             case "apps":
-                return qsTr("Later, these are in the Store, under Wild OS.");
+                return qsTr("Later, these are in the Store.");
             }
-            if (!Installer.setup.feel)
-                return qsTr("Choose how Wild OS should run to continue.");
-            return qsTr("Anything you skip can be set up later in Settings.");
+            return "";
         case diskStep:
-            return manual ? qsTr("Every partition must have a role before you can continue.")
-                          : qsTr("Nothing changes on your disk until you press Install on the last step.");
+            return qsTr("Nothing changes on your disk until the last step.");
         case encryptionStep:
-            return qsTr("You will create your account after the restart.");
+            return qsTr("You create your account after the restart.");
         case summaryStep:
             return qsTr("Nothing has changed yet.");
         case installStep:
-            if (plan.mode === "alongside")
-                return plan.other === "Windows"
-                    ? qsTr("Windows stays exactly as it was. You will choose which to start each time you switch on.")
-                    : qsTr("Your other system stays exactly as it was. You will choose which to start each time you switch on.");
-            return qsTr("Keep this computer switched on until the install finishes.");
+            return qsTr("You can leave it running and come back.");
         }
+        if (atEnd && !failed && !canLeave)
+            return qsTr("Save the key or write it down to carry on.");
         return "";
     }
 
@@ -136,7 +124,7 @@ Item {
         anchors.left: parent.left
         anchors.right: parent.right
         height: 1
-        color: Qt.rgba(1, 1, 1, 0.08)
+        color: UI.Style.borderSubtle
     }
 
     RowLayout {
@@ -145,17 +133,14 @@ Item {
         anchors.rightMargin: 40
         spacing: 10
 
-        Text {
+        UI.Label {
             Layout.fillWidth: true
             text: footer.note
-            // Two lines where one is not enough; the footer has the height.
-            wrapMode: Text.WordWrap
+            size: 13
+            // More lines where one is not enough; the footer has the height.
+            wrapMode: Text.Wrap
             maximumLineCount: 3
-            elide: Text.ElideRight
             color: UI.Style.inkMuted
-            font.family: UI.Style.fontFamily
-            font.letterSpacing: UI.Style.tracking(12)
-            font.pixelSize: 12
         }
 
         WButton {
@@ -166,18 +151,11 @@ Item {
             onClicked: Installer.runChecks()
         }
 
-        // Nothing has been chosen yet, so Quit closes without asking.
-        WButton {
-            text: qsTr("Quit")
-            visible: footer.current === footer.licenceStep
-            onClicked: Installer.quitNow()
-        }
-
         WButton {
             text: qsTr("Back")
-            visible: ViewManager.backAndNextVisible && footer.current > footer.licenceStep && footer.current < footer.installStep
-            // Calamares' welcome step always refuses Back, because it expects
-            // to be first; here the licence comes before it.
+            visible: ViewManager.backAndNextVisible && footer.current > footer.keyboardStep && footer.current < footer.installStep
+            // Calamares' welcome step (This PC) always refuses Back, because
+            // it expects to be first.
             enabled: ViewManager.backEnabled || footer.current === footer.checksStep
             onClicked: footer.goBack()
         }
@@ -186,12 +164,7 @@ Item {
             primary: true
             text: ViewManager.nextIcon === "run-install" ? qsTr("Install") : qsTr("Continue")
             visible: ViewManager.backAndNextVisible && footer.current < footer.installStep
-            enabled: ViewManager.nextEnabled
-                     && (footer.current !== footer.licenceStep || Installer.licenceAccepted)
-                     && (footer.current !== footer.encryptionStep || Installer.encryptionReady)
-                     && (footer.current !== footer.checksStep || !Installer.checking)
-                     && (footer.current !== footer.setupStep || Installer.setupPage !== "win" || !Installer.setupBlocked)
-                     && (footer.current !== footer.setupStep || !!Installer.setup.feel)
+            enabled: footer.ready
             onClicked: footer.goNext()
         }
 
@@ -209,6 +182,12 @@ Item {
             visible: footer.atEnd && !footer.failed
             enabled: Installer.finished !== null && footer.canLeave
             onClicked: Installer.finished.doRestart(true)
+        }
+
+        WButton {
+            text: qsTr("Start over")
+            visible: footer.atEnd && footer.failed
+            onClicked: Installer.startOver()
         }
 
         WButton {

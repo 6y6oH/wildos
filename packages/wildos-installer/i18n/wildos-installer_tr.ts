@@ -38,24 +38,10 @@ The installer will quit and all changes will be lost.</source>
             <translation>%1 bu diskte zaten yüklü. Yeniden yüklemek, onun ve diskteki diğer her şeyin yerini alır.</translation>
         </message>
         <message>
-            <source>%1 is using %2 of its space</source>
-            <extracomment>%1 is the other system (Windows), %2 a size such as 120 GB.</extracomment>
-            <translation>%1, alanının %2 kadarını kullanıyor</translation>
-        </message>
-        <message>
-            <source>%1, %2</source>
-            <extracomment>%1 is the name of a disk, %2 its size.</extracomment>
-            <translation>%1, %2</translation>
-        </message>
-        <message>
             <source>Bootloader location:</source>
             <comment>@label</comment>
             <extracomment>Wild OS says "Install the boot loader on:" instead. Translate that, not the text above.</extracomment>
             <translation>Önyükleyicinin yükleneceği yer:</translation>
-        </message>
-        <message>
-            <source>Choose disks and partitions yourself. For experienced users.</source>
-            <translation>Diskleri ve bölümleri kendiniz seçin. Deneyimli kullanıcılar içindir.</translation>
         </message>
         <message>
             <source>EFI system partition:</source>
@@ -64,57 +50,9 @@ The installer will quit and all changes will be lost.</source>
             <translation>Başlangıç bölümü:</translation>
         </message>
         <message>
-            <source>Erases the whole disk, %1 and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>%1 ve dosyalarınız dahil diskin tamamını siler. Saklamak istediğiniz her şeyi önce güvenli bir yere kopyalayın.</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk, the %1 already on it and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>Üzerindeki mevcut %1 ve dosyalarınız dahil diskin tamamını siler. Saklamak istediğiniz her şeyi önce güvenli bir yere kopyalayın.</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk, the other systems and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>Diğer sistemler ve dosyalarınız dahil diskin tamamını siler. Saklamak istediğiniz her şeyi önce güvenli bir yere kopyalayın.</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk. Copy anything you want to keep somewhere safe first.</source>
-            <translation>Diskin tamamını siler. Saklamak istediğiniz her şeyi önce güvenli bir yere kopyalayın.</translation>
-        </message>
-        <message>
-            <source>Install alongside %1</source>
-            <translation>%1 ile yan yana yükle</translation>
-        </message>
-        <message>
-            <source>Install alongside the other systems</source>
-            <translation>Diğer sistemlerle yan yana yükle</translation>
-        </message>
-        <message>
-            <source>Keeps %1 and all your files. Drag the divider to share the space.</source>
-            <translation>%1 ve tüm dosyalarınız korunur. Alanı paylaştırmak için ayırıcıyı sürükleyin.</translation>
-        </message>
-        <message>
-            <source>Keeps them and all your files. Drag the divider to share the space.</source>
-            <translation>Diğer sistemler ve tüm dosyalarınız korunur. Alanı paylaştırmak için ayırıcıyı sürükleyin.</translation>
-        </message>
-        <message>
             <source>No swap</source>
             <comment>@label</comment>
             <translation>Takas alanı yok</translation>
-        </message>
-        <message>
-            <source>Not available until Windows is shut down fully. See Before we start.</source>
-            <translation>Windows tamamen kapatılana kadar kullanılamaz. “Başlamadan önce” sayfasına bakın.</translation>
-        </message>
-        <message>
-            <source>Not available while BitLocker is on in Windows. See Before we start.</source>
-            <translation>Windows'ta BitLocker açıkken kullanılamaz. “Başlamadan önce” sayfasına bakın.</translation>
-        </message>
-        <message>
-            <source>Not available while Windows Fast Startup is on. See Before we start.</source>
-            <translation>Windows Hızlı Başlatma açıkken kullanılamaz. “Başlamadan önce” sayfasına bakın.</translation>
-        </message>
-        <message>
-            <source>Planning to use Windows mode? Give %1 100 GB or more.</source>
-            <translation>Windows modunu kullanmayı mı planlıyorsunuz? %1 için 100 GB veya daha fazla yer ayırın.</translation>
         </message>
         <message>
             <source>Replace %1 with %2</source>
@@ -124,10 +62,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Replace a partition</source>
             <translation>Bir bölümün yerine yükle</translation>
-        </message>
-        <message>
-            <source>Replace everything on this disk</source>
-            <translation>Bu diskteki her şeyin yerine yükle</translation>
         </message>
         <message>
             <source>Replaces a partition with %1.</source>
@@ -140,18 +74,10 @@ The installer will quit and all changes will be lost.</source>
             <translation>&amp;Disk</translation>
         </message>
         <message>
-            <source>Something else</source>
-            <translation>Başka bir seçenek</translation>
-        </message>
-        <message>
             <source>Swap to file</source>
             <comment>@label</comment>
             <extracomment>Wild OS says "Swap file" instead. Translate that, not the text above.</extracomment>
             <translation>Takas dosyası</translation>
-        </message>
-        <message>
-            <source>There is no other system on this disk, so %1 can use all of it.</source>
-            <translation>Bu diskte başka sistem yok, bu nedenle %1 diskin tamamını kullanabilir.</translation>
         </message>
         <message>
             <source>This storage device already has an operating system on it, but the partition table &lt;strong&gt;%1&lt;/strong&gt; is different from the needed &lt;strong&gt;%2&lt;/strong&gt;.&lt;br/&gt;</source>
@@ -174,33 +100,155 @@ The installer will quit and all changes will be lost.</source>
             <translation>Bu bilgisayarda %1 bulundu, ancak %2 onun yanında yer açamıyor. Boş alan yetersiz olabilir veya BitLocker ile kilitlenmiş olabilir.</translation>
         </message>
         <message>
-            <source>We found %1 on this computer. To keep it, first change the Windows settings listed in Before we start.</source>
-            <translation>Bu bilgisayarda %1 bulundu. Onu korumak için önce “Başlamadan önce” sayfasında listelenen Windows ayarlarını değiştirin.</translation>
-        </message>
-        <message>
-            <source>We found %1 on this computer. You can keep it and choose which one to use each time you start up.</source>
-            <translation>Bu bilgisayarda %1 bulundu. Onu koruyabilir ve her açılışta hangisini kullanacağınızı seçebilirsiniz.</translation>
-        </message>
-        <message>
             <source>We found other systems on this computer, but %1 cannot make room beside them.</source>
             <translation>Bu bilgisayarda başka sistemler bulundu, ancak %1 onların yanında yer açamıyor.</translation>
-        </message>
-        <message>
-            <source>We found other systems on this computer. You can keep them and choose which one to use each time you start up.</source>
-            <translation>Bu bilgisayarda başka sistemler bulundu. Onları koruyabilir ve her açılışta hangisini kullanacağınızı seçebilirsiniz.</translation>
         </message>
         <message>
             <source>Where should %1 go?</source>
             <translation>%1 nereye yüklensin?</translation>
         </message>
         <message>
-            <source>Windows needs 40 GB free for this. See Before we start.</source>
-            <translation>Bunun için Windows'ta 40 GB boş alan gerekir. “Başlamadan önce” sayfasına bakın.</translation>
+            <source>another system</source>
+            <extracomment>Takes the place of a name such as Windows in "Keep %1 and add %2", "Replace %1 with %2" and "We found %1 on this computer".</extracomment>
+            <translation>başka bir sistem</translation>
         </message>
         <message>
-            <source>another system</source>
-            <extracomment>Takes the place of a name such as Windows in "Install alongside %1", "Replace %1 with %2" and "We found %1 on this computer".</extracomment>
-            <translation>başka bir sistem</translation>
+            <source>%1 and Windows programs need %2. Give %1 more room, or turn Windows programs off in Your setup.</source>
+            <translation>%1 ve Windows programları için %2 gerekir. %1 için daha fazla yer ayırın veya “Kurulumunuz” adımında Windows programlarını kapatın.</translation>
+        </message>
+        <message>
+            <source>%1 gets %2 for itself and Windows programs, and %3 for your files.</source>
+            <extracomment>%1 is Wild OS, %2 and %3 are sizes.</extracomment>
+            <translation>%1, kendisi ve Windows programları için %2, dosyalarınız için %3 alır.</translation>
+        </message>
+        <message>
+            <source>%1 gets %2 for itself, and %3 for your files.</source>
+            <extracomment>%1 is Wild OS, %2 and %3 are sizes.</extracomment>
+            <translation>%1, kendisi için %2, dosyalarınız için %3 alır.</translation>
+        </message>
+        <message>
+            <source>%1 gets the whole disk. %2 and every file on it are erased.</source>
+            <extracomment>%1 is Wild OS, %2 the other system (Windows).</extracomment>
+            <translation>Diskin tamamını %1 alır. %2 ve içindeki tüm dosyalar silinir.</translation>
+        </message>
+        <message>
+            <source>%1 gets the whole disk. The other systems and every file on them are erased.</source>
+            <translation>Diskin tamamını %1 alır. Diğer sistemler ve içlerindeki tüm dosyalar silinir.</translation>
+        </message>
+        <message>
+            <source>%1 keeps %2 and uses %3 today.</source>
+            <extracomment>%1 is the other system (Windows), %2 and %3 are sizes.</extracomment>
+            <translation>%1 için %2 kalır, şu anda %3 kullanılıyor.</translation>
+        </message>
+        <message>
+            <source>%1 needs %2. Give it more room.</source>
+            <translation>%1 için %2 gerekir. Daha fazla yer ayırın.</translation>
+        </message>
+        <message>
+            <source>Choose partitions and what each is for. For experienced users.</source>
+            <translation>Bölümleri ve her birinin ne için olduğunu seçin. Deneyimli kullanıcılar içindir.</translation>
+        </message>
+        <message>
+            <source>Everything on the disk is erased, the %1 already on it and your files included.</source>
+            <translation>Zaten yüklü olan %1 ve dosyalarınız dahil diskteki her şey silinir.</translation>
+        </message>
+        <message>
+            <source>Everything on the disk is erased.</source>
+            <translation>Diskteki her şey silinir.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased, including %1 and every file and program on it. Copy anything you want to keep first.</source>
+            <translation>%1 ile içindeki tüm dosyalar ve programlar dahil bu diskteki her şey silinir. Saklamak istediğiniz her şeyi önce kopyalayın.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased, including %1 and the %2 of files and programs on it. Copy anything you want to keep first.</source>
+            <translation>%1 ile içindeki %2 dosya ve program dahil bu diskteki her şey silinir. Saklamak istediğiniz her şeyi önce kopyalayın.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased.</source>
+            <translation>Bu diskteki her şey silinir.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased. Copy anything you want to keep first.</source>
+            <translation>Bu diskteki her şey silinir. Saklamak istediğiniz her şeyi önce kopyalayın.</translation>
+        </message>
+        <message>
+            <source>Half each</source>
+            <extracomment>Both systems get half of the disk. One of three choices side by side, so keep it short.</extracomment>
+            <translation>Yarı yarıya</translation>
+        </message>
+        <message>
+            <source>How much should %1 get?</source>
+            <translation>%1 için ne kadar yer ayrılsın?</translation>
+        </message>
+        <message>
+            <source>Keep %1 and add %2</source>
+            <extracomment>%1 is the other system (Windows), %2 is Wild OS.</extracomment>
+            <translation>%1 sistemini koru ve %2'u ekle</translation>
+        </message>
+        <message>
+            <source>Keep the other systems and add %1</source>
+            <translation>Diğer sistemleri koru ve %1'u ekle</translation>
+        </message>
+        <message>
+            <source>Not available until Windows has 40 GB free. See This PC.</source>
+            <translation>Windows'ta 40 GB boş alan olana kadar kullanılamaz. “Bu bilgisayar” adımına bakın.</translation>
+        </message>
+        <message>
+            <source>Not available until the Windows settings on This PC are changed.</source>
+            <translation>“Bu bilgisayar” adımındaki Windows ayarları değiştirilene kadar kullanılamaz.</translation>
+        </message>
+        <message>
+            <source>Nothing is erased.</source>
+            <translation>Hiçbir şey silinmez.</translation>
+        </message>
+        <message>
+            <source>Recommended, %1</source>
+            <extracomment>%1 is a size. One of three choices side by side, so keep it short.</extracomment>
+            <translation>Önerilen, %1</translation>
+        </message>
+        <message>
+            <source>Set up disks yourself</source>
+            <translation>Diskleri kendiniz ayarlayın</translation>
+        </message>
+        <message>
+            <source>Smallest, %1</source>
+            <extracomment>%1 is a size. One of three choices side by side, so keep it short.</extracomment>
+            <translation>En küçük, %1</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with %2 on it.</source>
+            <extracomment>%1 is a size, %2 the other system (Windows).</extracomment>
+            <translation>Bu bilgisayarda %1 boyutunda bir disk ve içinde %2 var.</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with no other system on it.</source>
+            <translation>Bu bilgisayarda %1 boyutunda, içinde başka sistem olmayan bir disk var.</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with other systems on it.</source>
+            <translation>Bu bilgisayarda %1 boyutunda, içinde başka sistemler olan bir disk var.</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with %2 on it.</source>
+            <extracomment>%1 is a size, %2 the other system (Windows).</extracomment>
+            <translation>Bu, %1 boyutunda bir disk ve içinde %2 var.</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with no other system on it.</source>
+            <translation>Bu, %1 boyutunda bir disk ve içinde başka sistem yok.</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with other systems on it.</source>
+            <translation>Bu, %1 boyutunda bir disk ve içinde başka sistemler var.</translation>
+        </message>
+        <message>
+            <source>Use the whole disk</source>
+            <translation>Diskin tamamını kullan</translation>
+        </message>
+        <message>
+            <source>You pick which to use each time the PC starts. Nothing is erased.</source>
+            <translation>Bilgisayar her başladığında hangisini kullanacağınızı seçersiniz. Hiçbir şey silinmez.</translation>
         </message>
     </context>
     <context>
@@ -245,11 +293,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>%1 MB</translation>
         </message>
         <message>
-            <source>%1, %2. Nothing changes until you press Install.</source>
-            <extracomment>%1 is the name of a disk, %2 its size. Install is the button's word, as in the footer.</extracomment>
-            <translation>%1, %2. “Yükle” düğmesine basana kadar hiçbir şey değişmez.</translation>
-        </message>
-        <message>
             <source>%1, encrypted</source>
             <extracomment>%1 is a file system such as Btrfs.</extracomment>
             <translation>%1, şifreli</translation>
@@ -264,10 +307,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>&lt;b&gt;Silinecek: %1.&lt;/b&gt;</translation>
         </message>
         <message>
-            <source>&lt;b&gt;Will erase: nothing.&lt;/b&gt;</source>
-            <translation>&lt;b&gt;Hiçbir şey silinmeyecek.&lt;/b&gt;</translation>
-        </message>
-        <message>
             <source>Add partition</source>
             <translation>Bölüm ekle</translation>
         </message>
@@ -278,10 +317,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Choose what it is for</source>
             <translation>Ne için olduğunu seçin</translation>
-        </message>
-        <message>
-            <source>Choose what this partition is for.</source>
-            <translation>Bu bölümün ne için olduğunu seçin.</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -327,17 +362,9 @@ The installer will quit and all changes will be lost.</source>
             <translation>Yeni bölüm</translation>
         </message>
         <message>
-            <source>No partition picked</source>
-            <translation>Bölüm seçilmedi</translation>
-        </message>
-        <message>
             <source>Other partition (%1)</source>
             <extracomment>%1 is a file system such as ext4.</extracomment>
             <translation>Diğer bölüm (%1)</translation>
-        </message>
-        <message>
-            <source>Pick a partition in the list or on the map, or add one in free space.</source>
-            <translation>Listeden veya haritadan bir bölüm seçin ya da boş alana yeni bir bölüm ekleyin.</translation>
         </message>
         <message>
             <source>Set up disks yourself</source>
@@ -359,11 +386,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Undo all changes</source>
             <translation>Tüm değişiklikleri geri al</translation>
-        </message>
-        <message>
-            <source>Use for</source>
-            <extracomment>The heading over a partition's roles: Wild OS system, Your files, Swap and so on.</extracomment>
-            <translation>Kullanım amacı</translation>
         </message>
         <message>
             <source>Uses the same password as the system</source>
@@ -396,10 +418,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>Windows ve dosyaları olduğu gibi kalır.</translation>
         </message>
         <message>
-            <source>Windows and its files. To make room beside it, go back and choose Install alongside Windows, or delete it here to erase it.</source>
-            <translation>Windows ve dosyaları. Yanında yer açmak için geri dönüp “Windows ile yan yana yükle” seçeneğini seçin veya içindekileri silmek için bölümü burada silin.</translation>
-        </message>
-        <message>
             <source>Windows data</source>
             <translation>Windows verileri</translation>
         </message>
@@ -418,10 +436,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Wipes what is on it and starts afresh</source>
             <translation>Üzerindekileri siler ve sıfırdan başlar</translation>
-        </message>
-        <message>
-            <source>Your files</source>
-            <translation>Dosyalarınız</translation>
         </message>
         <message>
             <source>Your files (Home)</source>
@@ -453,12 +467,68 @@ The installer will quit and all changes will be lost.</source>
             <source>used when memory is full, encrypted</source>
             <translation>bellek dolduğunda kullanılır, şifreli</translation>
         </message>
-    </context>
-    <context>
-        <name>DiskMapView</name>
+        <message>
+            <source>%1 used</source>
+            <extracomment>%1 is a size. How full a part of the disk is.</extracomment>
+            <translation>%1 kullanılıyor</translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <extracomment>%1 is the size of a part of the disk, %2 what is on it, such as "NTFS, encrypted" or "148 GB used".</extracomment>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>Choose what each part of the disk is for.</source>
+            <translation>Diskin her parçasının ne için olduğunu seçin.</translation>
+        </message>
+        <message>
+            <source>Choose what the new partition is for.</source>
+            <translation>Yeni bölümün ne için olduğunu seçin.</translation>
+        </message>
         <message>
             <source>Free space</source>
             <translation>Boş alan</translation>
+        </message>
+        <message>
+            <source>Keep as it is</source>
+            <extracomment>On a part of the disk this install leaves alone.</extracomment>
+            <translation>Olduğu gibi kalsın</translation>
+        </message>
+        <message>
+            <source>New</source>
+            <extracomment>On a partition that this install will make.</extracomment>
+            <translation>Yeni</translation>
+        </message>
+        <message>
+            <source>Pick one part of the disk for the Wild OS system.</source>
+            <translation>Wild OS sistemi için diskin bir parçasını seçin.</translation>
+        </message>
+        <message>
+            <source>Size in GB</source>
+            <translation>GB olarak boyut</translation>
+        </message>
+        <message>
+            <source>Use %1 for</source>
+            <extracomment>The name of a menu, for a screen reader. %1 is a part of the disk such as Free space.</extracomment>
+            <translation>%1 şunun için kullanılsın</translation>
+        </message>
+        <message>
+            <source>Wild OS wants %1 for its system. This works, but it may fill up.</source>
+            <translation>Wild OS, sistemi için %1 ister. Bu da çalışır ama dolabilir.</translation>
+        </message>
+        <message numerus="yes">
+            <source>Will erase nothing, and create %n new partition(s).</source>
+            <translation>
+                <numerusform>Hiçbir şey silinmeyecek ve %n yeni bölüm oluşturulacak.</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Will erase nothing.</source>
+            <translation>Hiçbir şey silinmeyecek.</translation>
+        </message>
+        <message>
+            <source>Windows and its files. To make room beside it, go back and choose Keep Windows and add Wild OS, or delete it here to erase it.</source>
+            <translation>Windows ve dosyaları. Yanında yer açmak için geri dönüp “Windows sistemini koru ve Wild OS'u ekle” seçeneğini seçin veya Windows'u silmek için bölümü burada silin.</translation>
         </message>
     </context>
     <context>
@@ -484,7 +554,7 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>HelpWindow</name>
+        <name>HelpPanel</name>
         <message>
             <source>Help with installing</source>
             <translation>Kurulum yardımı</translation>
@@ -494,20 +564,28 @@ The installer will quit and all changes will be lost.</source>
             <translation>Kurulum yaklaşık 10 dakika sürer. Son adımda “Yükle” düğmesine basana kadar diskinizde hiçbir şey değişmez, bu nedenle önce etrafa göz atabilirsiniz.</translation>
         </message>
         <message>
-            <source>Before we start</source>
-            <translation>Başlamadan önce</translation>
-        </message>
-        <message>
-            <source>Checks this computer. Amber cards are Windows settings to change in Windows before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
-            <translation>Bu bilgisayarı denetler. Sarı kartlar, Wild OS'un Windows'un yanına kurulabilmesi için önce Windows'ta değiştirilmesi gereken ayarlardır. Windows'un yerine yüklüyorsanız bunların hiçbiri gerekmez.</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>Klavye</translation>
+            <source>Language and keyboard</source>
+            <translation>Dil ve klavye</translation>
         </message>
         <message>
             <source>Pick the layout printed on your keys and try it in the box. It matters for the disk password, which you type before anything else loads.</source>
             <translation>Tuşlarınızın üzerinde yazan düzeni seçin ve kutuda deneyin. Bu, başka hiçbir şey yüklenmeden önce yazdığınız disk parolası için önemlidir.</translation>
+        </message>
+        <message>
+            <source>This PC</source>
+            <translation>Bu bilgisayar</translation>
+        </message>
+        <message>
+            <source>Checks this computer. An amber mark is a setting to change in Windows before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
+            <translation>Bu bilgisayarı denetler. Sarı işaret, Wild OS'un Windows'un yanında yer alabilmesi için Windows'ta değiştirilmesi gereken bir ayardır. Windows'un yerine yüklemek için bunların hiçbiri gerekmez.</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Kurulumunuz</translation>
+        </message>
+        <message>
+            <source>A few questions about how you will use this PC. Anything you skip can be set up later in Settings.</source>
+            <translation>Bu bilgisayarı nasıl kullanacağınızla ilgili birkaç soru. Atladığınız her şeyi sonra Ayarlar'da ayarlayabilirsiniz.</translation>
         </message>
         <message>
             <source>Where to install</source>
@@ -518,48 +596,96 @@ The installer will quit and all changes will be lost.</source>
             <translation>Windows'u koruyup diski paylaştırın, Windows'un yerine yükleyin veya bölümleri kendiniz ayarlayın.</translation>
         </message>
         <message>
-            <source>Encryption</source>
-            <translation>Şifreleme</translation>
+            <source>Disk password</source>
+            <translation>Disk parolası</translation>
         </message>
         <message>
-            <source>Your disk password locks everything when the computer is off. The recovery key is a spare way in, in case you forget the password.</source>
-            <translation>Disk parolanız, bilgisayar kapalıyken her şeyi kilitler. Kurtarma anahtarı, parolayı unutursanız kullanabileceğiniz yedek bir giriş yoludur.</translation>
+            <source>Locks everything when the computer is off. The recovery key is a spare way in, in case you forget it.</source>
+            <translation>Bilgisayar kapalıyken her şeyi kilitler. Kurtarma anahtarı, parolayı unutursanız kullanacağınız yedek bir giriş yoludur.</translation>
         </message>
         <message>
             <source>Afterwards</source>
             <translation>Kurulumdan sonra</translation>
         </message>
         <message>
-            <source>When the computer restarts, Wild OS asks for your name and account, Wi-Fi and where you are, and can bring your files across from Windows.</source>
-            <translation>Bilgisayar yeniden başladığında Wild OS adınızı ve hesabınızı, Wi-Fi ağınızı ve nerede olduğunuzu sorar; dosyalarınızı Windows'tan aktarabilir.</translation>
+            <source>When the computer restarts, Wild OS asks for your region, Wi-Fi and account, and can bring your files across from Windows.</source>
+            <translation>Bilgisayar yeniden başlayınca Wild OS bölgenizi, Wi-Fi ağınızı ve hesabınızı sorar, dosyalarınızı Windows'tan getirebilir.</translation>
         </message>
         <message>
             <source>Which one is right for me?</source>
             <translation>Benim için hangisi doğru?</translation>
         </message>
         <message>
-            <source>Install alongside Windows</source>
-            <translation>Windows ile yan yana yükle</translation>
+            <source>Keep Windows and add Wild OS</source>
+            <translation>Windows'u koru ve Wild OS'u ekle</translation>
         </message>
         <message>
             <source>Best if you still need Windows now and then. Both stay on the disk, and each time you switch on you pick which one starts. Windows keeps its files, and the space you give Wild OS comes from Windows' free space.</source>
             <translation>Windows'a ara sıra hâlâ ihtiyacınız varsa en iyisi budur. İkisi de diskte kalır ve bilgisayarı her açtığınızda hangisinin başlayacağını seçersiniz. Windows dosyalarını korur ve Wild OS'a verdiğiniz alan Windows'un boş alanından alınır.</translation>
         </message>
         <message>
-            <source>Replace Windows</source>
-            <translation>Windows'un yerine yükle</translation>
+            <source>Replace Windows with Wild OS</source>
+            <translation>Windows'un yerine Wild OS'u yükle</translation>
         </message>
         <message>
             <source>Best if you are done with Windows. Everything on the disk is erased, so copy your files to a USB drive or online storage first. Wild OS gets the whole disk.</source>
             <translation>Windows ile işiniz bittiyse en iyisi budur. Diskteki her şey silinir, bu nedenle önce dosyalarınızı bir USB sürücüye veya çevrimiçi depolamaya kopyalayın. Diskin tamamı Wild OS'a ayrılır.</translation>
         </message>
         <message>
-            <source>Something else</source>
-            <translation>Başka bir seçenek</translation>
+            <source>Set up disks yourself</source>
+            <translation>Diskleri kendiniz ayarlayın</translation>
         </message>
         <message>
             <source>For people who know partitions: decide what each part of the disk is for, its size and whether it is encrypted.</source>
             <translation>Bölümleri bilenler için: diskin her parçasının ne için olduğuna, boyutuna ve şifrelenip şifrelenmeyeceğine siz karar verirsiniz.</translation>
+        </message>
+        <message>
+            <source>Turning on virtualisation</source>
+            <translation>Sanallaştırmayı açma</translation>
+        </message>
+        <message>
+            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
+            <translation>Windows programları, işlemcinin sanallaştırma özelliğini gerektiren bir Windows kopyasında çalışır. Bu, bilgisayarın üretici yazılımındaki, yani hiçbir şey başlamadan önce gösterdiği menüdeki bir ayardır. Açmak başka hiçbir şeyi değiştirmez.</translation>
+        </message>
+        <message>
+            <source>What it is called</source>
+            <translation>Adı nedir</translation>
+        </message>
+        <message>
+            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
+            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V veya SVM Mode. Genellikle Advanced, CPU Configuration veya Security altındadır.</translation>
+        </message>
+        <message>
+            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
+            <translation>Bilgisayarı yeniden başlatın. Açılırken Setup veya BIOS için gösterdiği tuşa basın: genellikle F2, Delete, F10 veya Esc.</translation>
+        </message>
+        <message>
+            <source>Find the virtualisation setting and set it to Enabled.</source>
+            <translation>Sanallaştırma ayarını bulun ve Enabled olarak ayarlayın.</translation>
+        </message>
+        <message>
+            <source>Save and exit, usually with F10, and start this installer again.</source>
+            <translation>Genellikle F10 ile kaydedip çıkın ve bu kurulum programını yeniden başlatın.</translation>
+        </message>
+        <message>
+            <source>Starting the installer in UEFI mode</source>
+            <translation>Kurulum programını UEFI modunda başlatma</translation>
+        </message>
+        <message>
+            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
+            <translation>Bu kurulum programı eski yöntemle, eski BIOS modunda başlatıldı. Wild OS bu şekilde de sorunsuz yüklenir, ancak hile önleme kullanan oyunlar modern yöntemle, yani UEFI ile başlatılmış ve Güvenli Önyükleme (Secure Boot) açık bir bilgisayar gerektirir.</translation>
+        </message>
+        <message>
+            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
+            <translation>Bilgisayarı USB bellek takılıyken yeniden başlatın. Açılırken önyükleme menüsü tuşuna basın: genellikle F12, F11, F8 veya Esc.</translation>
+        </message>
+        <message>
+            <source>Pick the USB stick's entry that starts with UEFI.</source>
+            <translation>USB belleğin UEFI ile başlayan girişini seçin.</translation>
+        </message>
+        <message>
+            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
+            <translation>UEFI girişi yoksa üretici yazılımı ayarlarını açın (genellikle F2 veya Delete), CSM veya Legacy support seçeneğini kapatın, kaydedin ve yeniden deneyin.</translation>
         </message>
         <message>
             <source>Pausing BitLocker in Windows</source>
@@ -686,64 +812,12 @@ The installer will quit and all changes will be lost.</source>
             <translation>Biraz daha hızlı başlar, ancak bilgisayarınızı eline geçiren herkes dosyalarınızı okuyabilir.</translation>
         </message>
         <message>
-            <source>Got it</source>
-            <translation>Anladım</translation>
+            <source>The installer's log</source>
+            <translation>Kurulum günlüğü</translation>
         </message>
         <message>
-            <source>Your setup</source>
-            <translation>Kurulumunuz</translation>
-        </message>
-        <message>
-            <source>A few questions about how you will use this PC. Each yes adds a screen with the details. Anything you skip can be set up later in Settings.</source>
-            <translation>Bu bilgisayarı nasıl kullanacağınıza dair birkaç soru. Her evet yanıtı, ayrıntıları içeren bir ekran ekler. Atladığınız her şeyi daha sonra Ayarlar'dan kurabilirsiniz.</translation>
-        </message>
-        <message>
-            <source>Turning on virtualisation</source>
-            <translation>Sanallaştırmayı açma</translation>
-        </message>
-        <message>
-            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
-            <translation>Windows programları, işlemcinin sanallaştırma özelliğini gerektiren bir Windows kopyasında çalışır. Bu, bilgisayarın üretici yazılımındaki, yani hiçbir şey başlamadan önce gösterdiği menüdeki bir ayardır. Açmak başka hiçbir şeyi değiştirmez.</translation>
-        </message>
-        <message>
-            <source>What it is called</source>
-            <translation>Adı nedir</translation>
-        </message>
-        <message>
-            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
-            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V veya SVM Mode. Genellikle Advanced, CPU Configuration veya Security altındadır.</translation>
-        </message>
-        <message>
-            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
-            <translation>Bilgisayarı yeniden başlatın. Açılırken Setup veya BIOS için gösterdiği tuşa basın: genellikle F2, Delete, F10 veya Esc.</translation>
-        </message>
-        <message>
-            <source>Find the virtualisation setting and set it to Enabled.</source>
-            <translation>Sanallaştırma ayarını bulun ve Enabled olarak ayarlayın.</translation>
-        </message>
-        <message>
-            <source>Save and exit, usually with F10, and start this installer again.</source>
-            <translation>Genellikle F10 ile kaydedip çıkın ve bu kurulum programını yeniden başlatın.</translation>
-        </message>
-        <message>
-            <source>Starting the installer in UEFI mode</source>
-            <translation>Kurulum programını UEFI modunda başlatma</translation>
-        </message>
-        <message>
-            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
-            <translation>Bu kurulum programı eski yöntemle, eski BIOS modunda başlatıldı. Wild OS bu şekilde de sorunsuz yüklenir, ancak hile önleme kullanan oyunlar modern yöntemle, yani UEFI ile başlatılmış ve Güvenli Önyükleme (Secure Boot) açık bir bilgisayar gerektirir.</translation>
-        </message>
-        <message>
-            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
-            <translation>Bilgisayarı USB bellek takılıyken yeniden başlatın. Açılırken önyükleme menüsü tuşuna basın: genellikle F12, F11, F8 veya Esc.</translation>
-        </message>
-        <message>
-            <source>Pick the USB stick's entry that starts with UEFI.</source>
-            <translation>USB belleğin UEFI ile başlayan girişini seçin.</translation>
-        </message>
-        <message>
-            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
-            <translation>UEFI girişi yoksa üretici yazılımı ayarlarını açın (genellikle F2 veya Delete), CSM veya Legacy support seçeneğini kapatın, kaydedin ve yeniden deneyin.</translation>
+            <source>Close</source>
+            <translation>Kapat</translation>
         </message>
     </context>
     <context>
@@ -791,25 +865,6 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>LanguageWindow</name>
-        <message>
-            <source>Choose your language</source>
-            <translation>Dilinizi seçin</translation>
-        </message>
-        <message>
-            <source>Search languages</source>
-            <translation>Dil ara</translation>
-        </message>
-        <message>
-            <source>No language matches "%1"</source>
-            <translation>“%1” ile eşleşen dil yok</translation>
-        </message>
-        <message>
-            <source>Done</source>
-            <translation>Bitti</translation>
-        </message>
-    </context>
-    <context>
         <name>LicenceWindow</name>
         <message>
             <source>GNU General Public License</source>
@@ -845,24 +900,16 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>PartitionRowsView</name>
-        <message>
-            <source>Keep as is</source>
-            <extracomment>On a partition this install leaves alone.</extracomment>
-            <translation>Olduğu gibi kalsın</translation>
-        </message>
-        <message>
-            <source>New</source>
-            <extracomment>On a partition that this install will make.</extracomment>
-            <translation>Yeni</translation>
-        </message>
-    </context>
-    <context>
         <name>PartitionSplitterWidget</name>
         <message>
             <source>%1 GB</source>
             <extracomment>A size. GB as people write it: Go in French, for instance.</extracomment>
             <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>Space kept for %1</source>
+            <extracomment>The name of a slider, for a screen reader. %1 is the other system (Windows).</extracomment>
+            <translation>%1 için korunan alan</translation>
         </message>
     </context>
     <context>
@@ -968,15 +1015,10 @@ Komut çıktısı yok.</translation>
         </message>
     </context>
     <context>
-        <name>WSwitch</name>
+        <name>WCheck</name>
         <message>
-            <source>On</source>
-            <extracomment>The state of a switch.</extracomment>
-            <translation>Açık</translation>
-        </message>
-        <message>
-            <source>Off</source>
-            <translation>Kapalı</translation>
+            <source>Show me how</source>
+            <translation>Nasıl yapılacağını göster</translation>
         </message>
     </context>
     <context>
@@ -986,40 +1028,8 @@ Komut çıktısı yok.</translation>
             <translation>Bu bilgisayarda henüz hiçbir şey değişmedi.</translation>
         </message>
         <message>
-            <source>You can still replace Windows completely without changing anything.</source>
-            <translation>Hiçbir ayarı değiştirmeden de Windows'un yerine tamamen Wild OS yükleyebilirsiniz.</translation>
-        </message>
-        <message>
-            <source>You can add more layouts later in Settings.</source>
-            <translation>Daha sonra Ayarlar'dan başka düzenler ekleyebilirsiniz.</translation>
-        </message>
-        <message>
-            <source>Every partition must have a role before you can continue.</source>
-            <translation>Devam edebilmeniz için her bölümün bir rolü olmalıdır.</translation>
-        </message>
-        <message>
-            <source>Nothing changes on your disk until you press Install on the last step.</source>
-            <translation>Son adımda “Yükle” düğmesine basana kadar diskinizde hiçbir şey değişmez.</translation>
-        </message>
-        <message>
-            <source>You will create your account after the restart.</source>
-            <translation>Hesabınızı yeniden başlatmadan sonra oluşturacaksınız.</translation>
-        </message>
-        <message>
             <source>Nothing has changed yet.</source>
             <translation>Henüz hiçbir şey değişmedi.</translation>
-        </message>
-        <message>
-            <source>Windows stays exactly as it was. You will choose which to start each time you switch on.</source>
-            <translation>Windows tamamen olduğu gibi kalır. Bilgisayarı her açtığınızda hangisinin başlayacağını seçeceksiniz.</translation>
-        </message>
-        <message>
-            <source>Your other system stays exactly as it was. You will choose which to start each time you switch on.</source>
-            <translation>Diğer sisteminiz tamamen olduğu gibi kalır. Bilgisayarı her açtığınızda hangisinin başlayacağını seçeceksiniz.</translation>
-        </message>
-        <message>
-            <source>Keep this computer switched on until the install finishes.</source>
-            <translation>Kurulum bitene kadar bu bilgisayarı açık tutun.</translation>
         </message>
         <message>
             <source>Checking</source>
@@ -1029,10 +1039,6 @@ Komut çıktısı yok.</translation>
         <message>
             <source>Check again</source>
             <translation>Yeniden denetle</translation>
-        </message>
-        <message>
-            <source>Quit</source>
-            <translation>Çık</translation>
         </message>
         <message>
             <source>Back</source>
@@ -1055,51 +1061,51 @@ Komut çıktısı yok.</translation>
             <translation>Kurulum programını kapat</translation>
         </message>
         <message>
-            <source>Accept Microsoft's licence terms to set Windows up straight after install.</source>
-            <translation>Windows'u yüklemeden hemen sonra kurmak için Microsoft'un lisans koşullarını kabul edin.</translation>
+            <source>You can still replace Windows without changing these.</source>
+            <translation>Bunları değiştirmeden de Windows'un yerine Wild OS'u yükleyebilirsiniz.</translation>
         </message>
         <message>
-            <source>Later, this is under Settings, Windows apps.</source>
-            <translation>Daha sonra bunu Ayarlar, Windows uygulamaları altında bulabilirsiniz.</translation>
+            <source>Accept Microsoft's terms to set Windows up straight after install.</source>
+            <translation>Windows'u yüklemeden hemen sonra kurmak için Microsoft'un koşullarını kabul edin.</translation>
         </message>
         <message>
-            <source>Later, this is under Settings, Gaming.</source>
-            <translation>Daha sonra bunu Ayarlar, Oyun altında bulabilirsiniz.</translation>
+            <source>Later, this is in Settings under Windows apps.</source>
+            <translation>Bunu sonra Ayarlar'da, Windows uygulamaları altında bulabilirsiniz.</translation>
         </message>
         <message>
-            <source>Later, these are in the Store, under Wild OS.</source>
-            <translation>Daha sonra bunları Store'da, Wild OS altında bulabilirsiniz.</translation>
+            <source>Later, this is in Settings under Gaming.</source>
+            <translation>Bunu sonra Ayarlar'da, Oyun altında bulabilirsiniz.</translation>
         </message>
         <message>
-            <source>Anything you skip can be set up later in Settings.</source>
-            <translation>Atladığınız her şeyi daha sonra Ayarlar'dan kurabilirsiniz.</translation>
+            <source>Later, these are in the Store.</source>
+            <translation>Bunları sonra Store'da bulabilirsiniz.</translation>
         </message>
         <message>
-            <source>Choose how Wild OS should run to continue.</source>
-            <translation>Devam etmek için Wild OS'in nasıl çalışacağını seçin.</translation>
+            <source>Nothing changes on your disk until the last step.</source>
+            <translation>Son adıma kadar diskinizde hiçbir şey değişmez.</translation>
+        </message>
+        <message>
+            <source>You create your account after the restart.</source>
+            <translation>Hesabınızı yeniden başlatmadan sonra oluşturursunuz.</translation>
+        </message>
+        <message>
+            <source>You can leave it running and come back.</source>
+            <translation>Çalışır durumda bırakıp sonra dönebilirsiniz.</translation>
+        </message>
+        <message>
+            <source>Save the key or write it down to carry on.</source>
+            <translation>Devam etmek için anahtarı kaydedin veya bir yere yazın.</translation>
+        </message>
+        <message>
+            <source>Start over</source>
+            <translation>Baştan başla</translation>
         </message>
     </context>
     <context>
         <name>calamares-sidebar</name>
         <message>
-            <source>Licence</source>
-            <translation>Lisans</translation>
-        </message>
-        <message>
-            <source>Before we start</source>
-            <translation>Başlamadan önce</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>Klavye</translation>
-        </message>
-        <message>
             <source>Where to install</source>
             <translation>Yükleme yeri</translation>
-        </message>
-        <message>
-            <source>Encryption</source>
-            <translation>Şifreleme</translation>
         </message>
         <message>
             <source>Install</source>
@@ -1141,183 +1147,143 @@ Komut çıktısı yok.</translation>
             <source>Apps</source>
             <translation>Uygulamalar</translation>
         </message>
+        <message>
+            <source>Questions</source>
+            <translation>Sorular</translation>
+        </message>
+        <message>
+            <source>Language and keyboard</source>
+            <translation>Dil ve klavye</translation>
+        </message>
+        <message>
+            <source>Terms</source>
+            <translation>Koşullar</translation>
+        </message>
+        <message>
+            <source>This PC</source>
+            <translation>Bu bilgisayar</translation>
+        </message>
+        <message>
+            <source>Disk password</source>
+            <translation>Disk parolası</translation>
+        </message>
     </context>
     <context>
         <name>check-computer</name>
         <message>
             <source>Windows is using BitLocker</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Windows, BitLocker kullanıyor</translation>
         </message>
         <message>
-            <source>BitLocker is Windows' own drive encryption. To make room for Wild OS we need to resize the Windows drive, which BitLocker blocks. Pause it in Windows for one restart; Windows switches it back on afterwards.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>BitLocker, Windows'un kendi sürücü şifrelemesidir. Wild OS'a yer açmak için Windows sürücüsünü yeniden boyutlandırmamız gerekir, BitLocker ise bunu engeller. Windows'ta onu bir yeniden başlatma için duraklatın; Windows sonrasında yeniden açar.</translation>
-        </message>
-        <message>
-            <source>Restart into Windows and open Settings</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Windows'a yeniden başlatın ve Ayarlar'ı açın</translation>
-        </message>
-        <message>
-            <source>Go to Privacy and security, then Device encryption (or search "Manage BitLocker")</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>“Gizlilik ve güvenlik”e, ardından “Cihaz şifrelemesi”ne gidin (veya “BitLocker'ı Yönet” ifadesini arayın)</translation>
-        </message>
-        <message>
-            <source>Choose Suspend protection, then restart back into this installer</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>“Korumayı askıya al”ı seçin, ardından bu kurulum programına yeniden başlatın</translation>
-        </message>
-        <message>
             <source>Windows Fast Startup is on</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Windows Hızlı Başlatma açık</translation>
         </message>
         <message>
-            <source>This Windows setting keeps Windows half-asleep, which can damage files you open from both systems. Turning it off makes Windows start a few seconds slower.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Bu Windows ayarı Windows'u yarı uykuda tutar ve bu, her iki sistemden de açtığınız dosyalara zarar verebilir. Kapatmak, Windows'un birkaç saniye daha yavaş başlamasına neden olur.</translation>
-        </message>
-        <message>
-            <source>In Windows, open Control Panel, then Power Options</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Windows'ta Denetim Masası'nı, ardından “Güç Seçenekleri”ni açın</translation>
-        </message>
-        <message>
-            <source>Choose "Choose what the power buttons do"</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>“Güç düğmelerinin yapacaklarını seçin” öğesini seçin</translation>
-        </message>
-        <message>
-            <source>Untick "Turn on fast startup" and save</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>“Hızlı başlatmayı aç” kutusunun işaretini kaldırıp kaydedin</translation>
-        </message>
-        <message>
             <source>Secure Boot is on</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Güvenli Önyükleme açık</translation>
         </message>
         <message>
-            <source>Wild OS works with Secure Boot, so you can leave it on.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Wild OS, Güvenli Önyükleme ile çalışır, bu nedenle açık bırakabilirsiniz.</translation>
-        </message>
-        <message>
             <source>Running on battery</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Pille çalışıyor</translation>
         </message>
         <message>
             <source>Plug the computer in before you install. If the battery runs out halfway, Wild OS will not start.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>Yüklemeden önce bilgisayarı prize takın. Pil yarı yolda biterse Wild OS başlamaz.</translation>
         </message>
         <message>
             <source>Plugged in</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Prize takılı</translation>
         </message>
         <message>
-            <source>Keep it plugged in until setup finishes.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Kurulum bitene kadar prize takılı tutun.</translation>
-        </message>
-        <message>
             <source>Windows did not shut down fully</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Windows tam olarak kapanmadı</translation>
         </message>
         <message>
-            <source>The Windows drive was left in the middle of something, so it is not safe to resize it yet. Shutting Windows down properly sorts this out.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Windows sürücüsü bir işin ortasında bırakıldı, bu nedenle henüz yeniden boyutlandırmak güvenli değil. Windows'u düzgün şekilde kapatmak bunu çözer.</translation>
-        </message>
-        <message>
-            <source>Start Windows and sign in</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Windows'u başlatın ve oturum açın</translation>
-        </message>
-        <message>
-            <source>Hold Shift while you choose Shut down</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>“Kapat”ı seçerken Shift tuşunu basılı tutun</translation>
-        </message>
-        <message>
-            <source>Start this installer again</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Bu kurulum programını yeniden başlatın</translation>
-        </message>
-        <message>
             <source>Enough space</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Yeterli alan var</translation>
         </message>
         <message>
             <source>%1 GB free on Windows (C:). Wild OS needs 40 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>Windows (C:) üzerinde %1 GB boş. Wild OS'a 40 GB gerekir.</translation>
         </message>
         <message>
             <source>Secure Boot is off</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Güvenli Önyükleme kapalı</translation>
         </message>
         <message>
             <source>Wild OS works either way. You don't need to change it.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>Wild OS her iki durumda da çalışır. Değiştirmeniz gerekmez.</translation>
         </message>
         <message>
-            <source>This computer starts in legacy BIOS mode</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
-            <translation>Bu bilgisayar eski BIOS modunda başlıyor</translation>
-        </message>
-        <message>
             <source>Wild OS installs this way too. There is nothing to change.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>Wild OS bu şekilde de yüklenir. Değiştirilecek bir şey yok.</translation>
         </message>
         <message>
             <source>Windows (C:) is nearly full</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Windows (C:) neredeyse dolu</translation>
         </message>
         <message>
             <source>Windows has %1 GB free. Wild OS needs 40 GB of it to sit alongside Windows.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>Windows'ta %1 GB boş alan var. Wild OS'un Windows'un yanına kurulması için bunun 40 GB'ı gerekir.</translation>
         </message>
         <message>
-            <source>In Windows, open Settings, then System, then Storage</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Windows'ta Ayarlar'ı, ardından “Sistem”i, ardından “Depolama”yı açın</translation>
-        </message>
-        <message>
-            <source>Use Cleanup recommendations, or move big files to another drive</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>“Temizleme önerileri”ni kullanın veya büyük dosyaları başka bir sürücüye taşıyın</translation>
-        </message>
-        <message>
-            <source>Restart into this installer when there is 45 GB free</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>45 GB boş alan olduğunda bu kurulum programına yeniden başlatın</translation>
-        </message>
-        <message>
             <source>Your %1 GB disk has room. Wild OS needs 40 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>%1 GB'lık diskinizde yer var. Wild OS'a 40 GB gerekir.</translation>
         </message>
         <message>
             <source>Not enough space</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Yeterli alan yok</translation>
         </message>
         <message>
             <source>Wild OS needs a disk of at least 40 GB. The biggest one here has %1 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>Wild OS için en az 40 GB'lık bir disk gerekir. Buradaki en büyük disk %1 GB.</translation>
+        </message>
+        <message>
+            <source>Windows' own drive encryption. Suspend it in Windows so its drive can be made smaller.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Windows'un kendi sürücü şifrelemesi. Sürücüsünün küçültülebilmesi için Windows'ta askıya alın.</translation>
+        </message>
+        <message>
+            <source>It keeps Windows half asleep, which can damage files opened from another system.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Windows'u yarı uykuda tutar. Bu, başka bir sistemden açılan dosyalara zarar verebilir.</translation>
+        </message>
+        <message>
+            <source>Wild OS works with it, so leave it on.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Wild OS bununla çalışır, bu yüzden açık bırakın.</translation>
+        </message>
+        <message>
+            <source>Keep it plugged in until the install finishes.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Yükleme bitene kadar prize takılı tutun.</translation>
+        </message>
+        <message>
+            <source>Its drive is still marked as in use, so it can't be made smaller yet. Shut Windows down properly first.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Windows sürücüsü hâlâ kullanımda olarak işaretli, bu yüzden henüz küçültülemez. Önce Windows'u düzgün şekilde kapatın.</translation>
+        </message>
+        <message>
+            <source>This PC starts in legacy BIOS mode</source>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
+            <translation>Bu bilgisayar eski BIOS modunda başlıyor</translation>
         </message>
     </context>
     <context>
@@ -1327,16 +1293,8 @@ Komut çıktısı yok.</translation>
             <translation>Dosyalarınızı koruyun</translation>
         </message>
         <message>
-            <source>Wild OS encrypts the whole of its disk space. You will type this password each time the computer starts, before anything else loads.</source>
-            <translation>Wild OS, kendi disk alanının tamamını şifreler. Bu parolayı bilgisayar her başladığında, başka hiçbir şey yüklenmeden önce yazacaksınız.</translation>
-        </message>
-        <message>
             <source>Disk password</source>
             <translation>Disk parolası</translation>
-        </message>
-        <message>
-            <source>Use at least 8 characters</source>
-            <translation>En az 8 karakter kullanın</translation>
         </message>
         <message>
             <source>Too short</source>
@@ -1380,24 +1338,40 @@ Komut çıktısı yok.</translation>
             <translation>Kurtarma anahtarı oluştur</translation>
         </message>
         <message>
-            <source>A one-off code to save or write down, in case you ever forget the password. Recommended.</source>
-            <translation>Parolayı unutma olasılığınıza karşı kaydedeceğiniz veya bir yere yazacağınız tek seferlik bir kod. Önerilir.</translation>
+            <source>Wild OS locks its part of the disk with a password you type each time the PC starts.</source>
+            <translation>Wild OS, diskin kendine ait bölümünü bilgisayar her başladığında yazdığınız bir parolayla kilitler.</translation>
         </message>
         <message>
-            <source>Don't encrypt</source>
-            <translation>Şifrelenmesin</translation>
+            <source>Encrypt this disk</source>
+            <translation>Bu diski şifrele</translation>
         </message>
         <message>
-            <source>Faster to start, but anyone who gets hold of this computer or its disk can read your files. Not recommended.</source>
-            <translation>Daha hızlı başlar, ancak bu bilgisayarı veya diskini eline geçiren herkes dosyalarınızı okuyabilir. Önerilmez.</translation>
+            <source>Recommended. Without the password, nobody can read what is on it.</source>
+            <translation>Önerilir. Parola olmadan içindekileri kimse okuyamaz.</translation>
         </message>
         <message>
-            <source>Your files will not be encrypted. Anyone who has this computer, or takes its disk out, can read them.</source>
-            <translation>Dosyalarınız şifrelenmeyecek. Bu bilgisayarı eline geçiren veya diskini çıkaran herkes onları okuyabilir.</translation>
+            <source>Anyone who has this PC, or takes its disk out, can read your files.</source>
+            <translation>Bu bilgisayarı ele geçiren veya diskini çıkaran herkes dosyalarınızı okuyabilir.</translation>
         </message>
         <message>
-            <source>If you lose both the password and the recovery key, nobody can get your files back, not even us. That's what keeps them safe.</source>
-            <translation>Hem parolayı hem de kurtarma anahtarını kaybederseniz dosyalarınızı kimse geri getiremez, biz bile. Onları güvende tutan da budur.</translation>
+            <source>Use at least 8 characters.</source>
+            <translation>En az 8 karakter kullanın.</translation>
+        </message>
+        <message>
+            <source>A spare way in if you forget the password. You save it or write it down at the end.</source>
+            <translation>Parolayı unutursanız yedek bir giriş yolu. Anahtarı sonunda kaydeder veya bir yere yazarsınız.</translation>
+        </message>
+        <message>
+            <source>If you lose both the password and the recovery key, nobody can get your files back, not even us.</source>
+            <translation>Hem parolayı hem de kurtarma anahtarını kaybederseniz dosyalarınızı kimse geri getiremez, biz bile.</translation>
+        </message>
+        <message>
+            <source>If you lose the password, nobody can get your files back, not even us.</source>
+            <translation>Parolayı kaybederseniz dosyalarınızı kimse geri getiremez, biz bile.</translation>
+        </message>
+        <message>
+            <source>You can't turn encryption on later without installing again.</source>
+            <translation>Yeniden yüklemeden şifrelemeyi sonradan açamazsınız.</translation>
         </message>
     </context>
     <context>
@@ -1407,24 +1381,8 @@ Komut çıktısı yok.</translation>
             <translation>Wild OS yüklendi</translation>
         </message>
         <message>
-            <source>Restart now. Next you'll create your account and join Wi-Fi.</source>
-            <translation>Şimdi yeniden başlatın. Ardından hesabınızı oluşturacak ve Wi-Fi'ye bağlanacaksınız.</translation>
-        </message>
-        <message>
-            <source>Remove the USB stick, then restart. Next you'll create your account, join Wi-Fi and bring your files across.</source>
-            <translation>USB belleği çıkarın, ardından yeniden başlatın. Sonra hesabınızı oluşturacak, Wi-Fi'ye bağlanacak ve dosyalarınızı aktaracaksınız.</translation>
-        </message>
-        <message>
-            <source>Remove the USB stick, then restart. Next you'll create your account and join Wi-Fi.</source>
-            <translation>USB belleği çıkarın, ardından yeniden başlatın. Sonra hesabınızı oluşturacak ve Wi-Fi'ye bağlanacaksınız.</translation>
-        </message>
-        <message>
             <source>Your recovery key</source>
             <translation>Kurtarma anahtarınız</translation>
-        </message>
-        <message>
-            <source>It unlocks the disk if you forget your disk password. This is the only time it is shown, and it is not kept on this computer.</source>
-            <translation>Disk parolanızı unutursanız diskin kilidini açar. Yalnızca bu kez gösterilir ve bu bilgisayarda saklanmaz.</translation>
         </message>
         <message>
             <source>Save to a USB stick</source>
@@ -1435,42 +1393,8 @@ Komut çıktısı yok.</translation>
             <translation>Bir yere yazdım</translation>
         </message>
         <message>
-            <source>Plug in a USB stick, then press Look again.</source>
-            <translation>Bir USB bellek takın, ardından “Yeniden ara” düğmesine basın.</translation>
-        </message>
-        <message>
-            <source>Save it on:</source>
-            <extracomment>Followed by a button for each USB drive.</extracomment>
-            <translation>Kaydedilecek yer:</translation>
-        </message>
-        <message>
-            <source>%1 (%2)</source>
-            <extracomment>The name of a USB drive and its size.</extracomment>
-            <translation>%1 (%2)</translation>
-        </message>
-        <message>
             <source>Look again</source>
             <translation>Yeniden ara</translation>
-        </message>
-        <message>
-            <source>Cancel</source>
-            <translation>İptal</translation>
-        </message>
-        <message>
-            <source>When the computer starts you'll see a menu to choose Wild OS or Windows.</source>
-            <translation>Bilgisayar başladığında Wild OS veya Windows'u seçebileceğiniz bir menü göreceksiniz.</translation>
-        </message>
-        <message>
-            <source>When the computer starts you'll see a menu to choose Wild OS or your other system.</source>
-            <translation>Bilgisayar başladığında Wild OS veya diğer sisteminizi seçebileceğiniz bir menü göreceksiniz.</translation>
-        </message>
-        <message>
-            <source>You wrote down your recovery key. Keep it somewhere other than this computer.</source>
-            <translation>Kurtarma anahtarınızı yazdınız. Bu bilgisayardan başka bir yerde saklayın.</translation>
-        </message>
-        <message>
-            <source>Your recovery key was saved. Keep it somewhere other than this computer.</source>
-            <translation>Kurtarma anahtarınız kaydedildi. Bu bilgisayardan başka bir yerde saklayın.</translation>
         </message>
         <message>
             <source>The recovery key could not be added, so only your disk password unlocks the disk.</source>
@@ -1481,12 +1405,109 @@ Komut çıktısı yok.</translation>
             <translation>Kurulum tamamlanmadı</translation>
         </message>
         <message>
-            <source>Something went wrong partway through. The details below show where it stopped.</source>
-            <translation>Kurulumun ortasında bir sorun oluştu. Aşağıdaki ayrıntılar nerede durduğunu gösterir.</translation>
+            <source>One thing before you restart. Keep this key somewhere other than this PC.</source>
+            <translation>Yeniden başlatmadan önce bir şey daha. Bu anahtarı bu bilgisayardan başka bir yerde saklayın.</translation>
         </message>
         <message>
-            <source>A full log is saved as installation.log in the live session's Home folder.</source>
-            <translation>Tam günlük, canlı oturumun Kişisel klasörüne installation.log adıyla kaydedildi.</translation>
+            <source>Restart now. Next you create your account and join Wi-Fi.</source>
+            <translation>Şimdi yeniden başlatın. Ardından hesabınızı oluşturup Wi-Fi'ye bağlanırsınız.</translation>
+        </message>
+        <message>
+            <source>Take the USB stick out, then restart. Next you create your account, join Wi-Fi and bring your files across.</source>
+            <translation>USB belleği çıkarıp yeniden başlatın. Ardından hesabınızı oluşturur, Wi-Fi'ye bağlanır ve dosyalarınızı getirirsiniz.</translation>
+        </message>
+        <message>
+            <source>Take the USB stick out, then restart. Next you create your account and join Wi-Fi.</source>
+            <translation>USB belleği çıkarıp yeniden başlatın. Ardından hesabınızı oluşturup Wi-Fi'ye bağlanırsınız.</translation>
+        </message>
+        <message>
+            <source>It unlocks the disk if you forget your password. This is the only time it is shown.</source>
+            <translation>Parolanızı unutursanız diskin kilidini açar. Yalnızca bu kez gösterilir.</translation>
+        </message>
+        <message>
+            <source>%1, plugged in</source>
+            <extracomment>Beside the name of a USB stick. %1 is its size.</extracomment>
+            <translation>%1, takılı</translation>
+        </message>
+        <message>
+            <source>Save here</source>
+            <translation>Buraya kaydet</translation>
+        </message>
+        <message>
+            <source>No USB stick found</source>
+            <translation>USB bellek bulunamadı</translation>
+        </message>
+        <message>
+            <source>Plug one in, other than the one Wild OS is on, then press Look again.</source>
+            <translation>Wild OS'un bulunduğu bellekten başka bir USB bellek takın, ardından “Yeniden ara” düğmesine basın.</translation>
+        </message>
+        <message>
+            <source>You wrote down your recovery key.</source>
+            <translation>Kurtarma anahtarınızı bir yere yazdınız.</translation>
+        </message>
+        <message>
+            <source>Your recovery key was saved to the USB stick.</source>
+            <translation>Kurtarma anahtarınız USB belleğe kaydedildi.</translation>
+        </message>
+        <message>
+            <source>When the PC starts, a menu lets you choose Wild OS or Windows.</source>
+            <translation>Bilgisayar başlarken bir menüden Wild OS'u veya Windows'u seçebilirsiniz.</translation>
+        </message>
+        <message>
+            <source>When the PC starts, a menu lets you choose Wild OS or your other system.</source>
+            <translation>Bilgisayar başlarken bir menüden Wild OS'u veya diğer sisteminizi seçebilirsiniz.</translation>
+        </message>
+        <message>
+            <source>It stopped while preparing the disk. Nothing was added to the start-up menu.</source>
+            <translation>Disk hazırlanırken durdu. Başlangıç menüsüne hiçbir şey eklenmedi.</translation>
+        </message>
+        <message>
+            <source>It stopped while locking the disk with your password. Nothing was added to the start-up menu.</source>
+            <translation>Disk parolanızla kilitlenirken durdu. Başlangıç menüsüne hiçbir şey eklenmedi.</translation>
+        </message>
+        <message>
+            <source>It stopped while copying system files. Nothing was added to the start-up menu.</source>
+            <translation>Sistem dosyaları kopyalanırken durdu. Başlangıç menüsüne hiçbir şey eklenmedi.</translation>
+        </message>
+        <message>
+            <source>It stopped while applying your choices. Nothing was added to the start-up menu.</source>
+            <translation>Seçimleriniz uygulanırken durdu. Başlangıç menüsüne hiçbir şey eklenmedi.</translation>
+        </message>
+        <message>
+            <source>It stopped while setting up the start-up menu.</source>
+            <translation>Başlangıç menüsü ayarlanırken durdu.</translation>
+        </message>
+        <message>
+            <source>What went wrong</source>
+            <translation>Ne ters gitti</translation>
+        </message>
+        <message>
+            <source>What to try</source>
+            <translation>Ne denenebilir</translation>
+        </message>
+        <message>
+            <source>Use a different USB port, or make the stick again on another computer, then start over.</source>
+            <translation>Farklı bir USB bağlantı noktası kullanın veya belleği başka bir bilgisayarda yeniden hazırlayın, ardından baştan başlayın.</translation>
+        </message>
+        <message>
+            <source>Start over. If it stops in the same place, ask for help at wildos.io and send the log.</source>
+            <translation>Baştan başlayın. Aynı yerde durursa wildos.io adresinden yardım isteyin ve günlüğü gönderin.</translation>
+        </message>
+        <message>
+            <source>Full details</source>
+            <translation>Tüm ayrıntılar</translation>
+        </message>
+        <message>
+            <source>Saved as installation.log in the Home folder of this session.</source>
+            <translation>Bu oturumun kişisel klasörüne installation.log olarak kaydedildi.</translation>
+        </message>
+        <message>
+            <source>The log says what the installer did, step by step.</source>
+            <translation>Günlük, kurulum programının ne yaptığını adım adım gösterir.</translation>
+        </message>
+        <message>
+            <source>Open the log</source>
+            <translation>Günlüğü aç</translation>
         </message>
     </context>
     <context>
@@ -1548,41 +1569,49 @@ Komut çıktısı yok.</translation>
     <context>
         <name>keyboardq</name>
         <message>
-            <source>Choose your keyboard</source>
-            <translation>Klavyenizi seçin</translation>
-        </message>
-        <message>
-            <source>We picked this from your language. Try typing below to check it matches the keys on your keyboard.</source>
-            <translation>Bunu dilinize göre seçtik. Klavyenizdeki tuşlarla eşleştiğini denetlemek için aşağıya yazmayı deneyin.</translation>
-        </message>
-        <message>
-            <source>Detected from your language</source>
-            <translation>Dilinizden algılandı</translation>
-        </message>
-        <message>
-            <source>For Apple keyboards</source>
-            <translation>Apple klavyeler için</translation>
-        </message>
-        <message>
             <source>Search layouts</source>
             <translation>Düzen ara</translation>
-        </message>
-        <message>
-            <source>Search keyboard layouts</source>
-            <translation>Klavye düzeni ara</translation>
         </message>
         <message>
             <source>No layout matches "%1"</source>
             <translation>“%1” ile eşleşen düzen yok</translation>
         </message>
         <message>
-            <source>Try it</source>
-            <translation>Deneyin</translation>
+            <source>Choose your language and keyboard</source>
+            <translation>Dilinizi ve klavyenizi seçin</translation>
         </message>
         <message>
-            <source>Type here, for example %1</source>
+            <source>Wild OS uses these from now on, and after it is installed.</source>
+            <translation>Wild OS bunları şu andan itibaren ve yüklendikten sonra kullanır.</translation>
+        </message>
+        <message>
+            <source>Language</source>
+            <translation>Dil</translation>
+        </message>
+        <message>
+            <source>Search languages</source>
+            <translation>Dil ara</translation>
+        </message>
+        <message>
+            <source>No language matches "%1"</source>
+            <translation>“%1” ile eşleşen dil yok</translation>
+        </message>
+        <message>
+            <source>Keyboard</source>
+            <translation>Klavye</translation>
+        </message>
+        <message>
+            <source>Try your keys</source>
+            <translation>Tuşlarınızı deneyin</translation>
+        </message>
+        <message>
+            <source>Type a few letters and symbols, for example %1</source>
             <extracomment>%1 is a few characters whose keys differ between layouts.</extracomment>
-            <translation>Buraya yazın, örneğin %1</translation>
+            <translation>Birkaç harf ve simge yazın, örneğin %1</translation>
+        </message>
+        <message>
+            <source>Your disk password is typed with this keyboard, so check the symbols you use in it.</source>
+            <translation>Disk parolanız bu klavyeyle yazılır, bu yüzden parolada kullandığınız simgeleri deneyin.</translation>
         </message>
     </context>
     <context>
@@ -1592,21 +1621,8 @@ Komut çıktısı yok.</translation>
             <translation>Özgür yazılım, garantisiz</translation>
         </message>
         <message>
-            <source>Wild OS is free and open source. Please read what that means before you install it.</source>
-            <translation>Wild OS özgür ve açık kaynaklıdır. Yüklemeden önce lütfen bunun ne anlama geldiğini okuyun.</translation>
-        </message>
-        <message>
-            <source>Language, %1</source>
-            <extracomment>Read out by a screen reader for the button that changes the language; %1 is the one in use.</extracomment>
-            <translation>Dil, %1</translation>
-        </message>
-        <message>
             <source>Yours to use, copy, change and share</source>
             <translation>Kullanın, kopyalayın, değiştirin ve paylaşın</translation>
-        </message>
-        <message>
-            <source>Wild OS is released under the GNU General Public License, version 3 or later. There is no fee and no account.</source>
-            <translation>Wild OS, GNU Genel Kamu Lisansı sürüm 3 veya sonrası altında yayımlanır. Ücret veya hesap gerekmez.</translation>
         </message>
         <message>
             <source>It comes as it is, with no warranty</source>
@@ -1621,10 +1637,6 @@ Komut çıktısı yok.</translation>
             <translation>Onu yapanlar sorumlu değildir</translation>
         </message>
         <message>
-            <source>If something goes wrong, including lost files, lost work or a PC that will not start, the Wild OS project and its contributors are not responsible, as far as the law allows.</source>
-            <translation>Dosya kaybı, iş kaybı veya başlamayan bir bilgisayar dahil bir şeyler ters giderse Wild OS projesi ve katkıda bulunanlar, yasaların izin verdiği ölçüde sorumlu değildir.</translation>
-        </message>
-        <message>
             <source>Back up before you carry on</source>
             <translation>Devam etmeden önce yedekleyin</translation>
         </message>
@@ -1637,12 +1649,24 @@ Komut çıktısı yok.</translation>
             <translation>Lisansın tamamını oku</translation>
         </message>
         <message>
-            <source>Other software keeps its own terms: Brave, hardware drivers and anything you add from the Store. Windows mode needs your own Windows licence and Microsoft's terms.</source>
-            <translation>Diğer yazılımlar kendi koşullarına tabidir: Brave, donanım sürücüleri ve Store'dan eklediğiniz her şey. Windows modu için kendi Windows lisansınız ve Microsoft'un koşulları gerekir.</translation>
+            <source>Wild OS is free and open source. Here is what that means before you install it.</source>
+            <translation>Wild OS ücretsiz ve açık kaynaklıdır. Yüklemeden önce bunun ne anlama geldiğini okuyun.</translation>
         </message>
         <message>
-            <source>I have read this. I accept that Wild OS comes with no warranty and that I install it at my own risk.</source>
-            <translation>Bunu okudum. Wild OS'un garantisiz sunulduğunu ve onu kendi sorumluluğumda yüklediğimi kabul ediyorum.</translation>
+            <source>Released under the GNU General Public License, version 3 or later. No fee and no account.</source>
+            <translation>GNU General Public License sürüm 3 veya üzeri ile yayımlanır. Ücret yok, hesap yok.</translation>
+        </message>
+        <message>
+            <source>If files or work are lost or a PC will not start, the project and its contributors are not responsible, as far as the law allows.</source>
+            <translation>Dosyalar veya çalışmalar kaybolursa ya da bir bilgisayar başlamazsa, yasaların izin verdiği ölçüde proje ve katkıda bulunanlar sorumlu değildir.</translation>
+        </message>
+        <message>
+            <source>I accept that Wild OS comes with no warranty and that I install it at my own risk.</source>
+            <translation>Wild OS'un garantisiz sunulduğunu ve riski bana ait olmak üzere yüklediğimi kabul ediyorum.</translation>
+        </message>
+        <message>
+            <source>Other software keeps its own terms: Brave, hardware drivers and anything you add from the Store. Windows programs need your own Windows licence and Microsoft's terms.</source>
+            <translation>Diğer yazılımların kendi koşulları geçerlidir: Brave, donanım sürücüleri ve Store'dan eklediğiniz her şey. Windows programları için kendi Windows lisansınız ve Microsoft'un koşulları gerekir.</translation>
         </message>
     </context>
     <context>
@@ -1684,10 +1708,6 @@ Komut çıktısı yok.</translation>
             <translation>Uygulamalar</translation>
         </message>
         <message>
-            <source>A few questions. Any answer can be changed later in Settings.</source>
-            <translation>Birkaç soru. Her yanıtı daha sonra Ayarlar'dan değiştirebilirsiniz.</translation>
-        </message>
-        <message>
             <source>A real copy of Windows runs out of sight. Its programs appear in Start like any other app.</source>
             <translation>Gerçek bir Windows kopyası siz görmeden çalışır. Programları, diğer uygulamalar gibi Başlat'ta görünür.</translation>
         </message>
@@ -1696,24 +1716,12 @@ Komut çıktısı yok.</translation>
             <translation>Oyunlarınızın nereden geldiğini seçin. Wild OS seçtiklerinizi yükler ve gerekenleri açar.</translation>
         </message>
         <message>
-            <source>Untick anything you don't want. It all stays in the Store.</source>
-            <translation>İstemediklerinizin işaretini kaldırın. Hepsi Store'da kalır.</translation>
-        </message>
-        <message>
             <source>Do you want to run Windows programs?</source>
             <translation>Windows programlarını çalıştırmak istiyor musunuz?</translation>
         </message>
         <message>
-            <source>Microsoft Office and other Windows programs open beside your other apps, using a real copy of Windows kept in the background.</source>
-            <translation>Microsoft Office ve diğer Windows programları, arka planda tutulan gerçek bir Windows kopyasıyla diğer uygulamalarınızın yanında açılır.</translation>
-        </message>
-        <message>
             <source>This PC has %1 GB of memory and this needs 8 GB, so it can't be turned on here.</source>
             <translation>Bu bilgisayarda %1 GB bellek var, bunun için ise 8 GB gerekiyor; bu yüzden burada açılamaz.</translation>
-        </message>
-        <message>
-            <source>Takes about 45 GB of disk, 8 GB of memory and a Windows 11 Pro licence.</source>
-            <translation>Yaklaşık 45 GB disk alanı, 8 GB bellek ve bir Windows 11 Pro lisansı gerektirir.</translation>
         </message>
         <message>
             <source>Do you want to play games?</source>
@@ -1724,36 +1732,12 @@ Komut çıktısı yok.</translation>
             <translation>Bu bilgisayarı Steam için hazırlar. Çoğu Windows oyunu burada Windows olmadan çalışır.</translation>
         </message>
         <message>
-            <source>Takes a few minutes after install, plus disk space for the games.</source>
-            <translation>Yüklemeden sonra birkaç dakika sürer, ayrıca oyunlar için disk alanı gerekir.</translation>
-        </message>
-        <message>
-            <source>Do you want the Wild OS apps?</source>
-            <translation>Wild OS uygulamalarını istiyor musunuz?</translation>
-        </message>
-        <message>
-            <source>Wild OS comes with its own office apps: Write for documents, Tables for spreadsheets and Slides for presentations, plus Mail, Calendar and Notes. Music, Videos, PDF and Capture come either way.</source>
-            <translation>Wild OS kendi ofis uygulamalarıyla gelir: belgeler için Write, elektronik tablolar için Tables ve sunular için Slides, ayrıca Posta, Takvim ve Notlar. Müzik, Videolar, PDF ve Capture her durumda gelir.</translation>
-        </message>
-        <message>
-            <source>Yes, all of them</source>
-            <translation>Evet, hepsini</translation>
-        </message>
-        <message>
             <source>Let me choose</source>
             <translation>Ben seçeyim</translation>
         </message>
         <message>
-            <source>No, keep it bare</source>
-            <translation>Hayır, sade kalsın</translation>
-        </message>
-        <message>
             <source>Which browser do you want?</source>
             <translation>Hangi tarayıcıyı istiyorsunuz?</translation>
-        </message>
-        <message>
-            <source>Brave is built in and blocks adverts and trackers. Any other is installed when you first sign in and becomes your default.</source>
-            <translation>Brave yerleşik olarak gelir, reklamları ve izleyicileri engeller. Başka bir tarayıcı seçerseniz ilk oturum açışınızda yüklenir ve varsayılan tarayıcınız olur.</translation>
         </message>
         <message>
             <source>How should Wild OS run?</source>
@@ -1800,10 +1784,6 @@ Komut çıktısı yok.</translation>
             <translation>Bu bilgisayarın üretici yazılımında kapalı. Önce açılması gerekir, bu da bir dakika sürer.</translation>
         </message>
         <message>
-            <source>Show me how</source>
-            <translation>Nasıl yapılacağını göster</translation>
-        </message>
-        <message>
             <source>Windows licence</source>
             <translation>Windows lisansı</translation>
         </message>
@@ -1818,18 +1798,6 @@ Komut çıktısı yok.</translation>
         <message>
             <source>This PC came with a Windows licence, so it is used. If it is for Windows Home, you will be asked for a Windows 11 Pro key during setup.</source>
             <translation>Bu bilgisayar bir Windows lisansıyla geldi, bu yüzden o kullanılır. Lisans Windows Home içinse kurulum sırasında sizden bir Windows 11 Pro anahtarı istenecek.</translation>
-        </message>
-        <message>
-            <source>No Windows licence was found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
-            <translation>Bu bilgisayarda Windows lisansı bulunamadı. Kurulum sırasında sizden bir Windows 11 Pro anahtarı istenecek.</translation>
-        </message>
-        <message>
-            <source>Disk space</source>
-            <translation>Disk alanı</translation>
-        </message>
-        <message>
-            <source>About 45 GB, so give Wild OS at least 85 GB when you choose where to install.</source>
-            <translation>Yaklaşık 45 GB; bu yüzden nereye yükleneceğini seçerken Wild OS'a en az 85 GB verin.</translation>
         </message>
         <message>
             <source>Your choices</source>
@@ -1864,20 +1832,8 @@ Komut çıktısı yok.</translation>
             <translation>Daha sonra başlatacağım</translation>
         </message>
         <message>
-            <source>I accept Microsoft's licence terms for Windows 11</source>
-            <translation>Windows 11 için Microsoft'un lisans koşullarını kabul ediyorum</translation>
-        </message>
-        <message>
             <source>I accept Microsoft's licence terms for %1</source>
             <translation>%1 için Microsoft'un lisans koşullarını kabul ediyorum</translation>
-        </message>
-        <message>
-            <source>Where do you get your games?</source>
-            <translation>Oyunlarınızı nereden alıyorsunuz?</translation>
-        </message>
-        <message>
-            <source>Steam</source>
-            <translation>Steam</translation>
         </message>
         <message>
             <source>The biggest store. Most Windows games on it run here as they are.</source>
@@ -1892,14 +1848,6 @@ Komut çıktısı yok.</translation>
             <translation>Heroic uygulamasıyla ikisi de tek yerde.</translation>
         </message>
         <message>
-            <source>Do you play online games with anti-cheat?</source>
-            <translation>Hile önleme kullanan çevrimiçi oyunlar oynuyor musunuz?</translation>
-        </message>
-        <message>
-            <source>Some multiplayer games only start on a PC that can prove it hasn't been tampered with. Saying yes gets this PC ready for them.</source>
-            <translation>Bazı çok oyunculu oyunlar yalnızca kurcalanmadığını kanıtlayabilen bir bilgisayarda başlar. Evet derseniz bu bilgisayar onlara hazırlanır.</translation>
-        </message>
-        <message>
             <source>Started the modern way</source>
             <translation>Modern yöntemle başlatıldı</translation>
         </message>
@@ -1910,10 +1858,6 @@ Komut çıktısı yok.</translation>
         <message>
             <source>This installer was started in UEFI mode.</source>
             <translation>Bu kurulum programı UEFI modunda başlatıldı.</translation>
-        </message>
-        <message>
-            <source>This installer was started in legacy mode, where anti-cheat can never work. Restart it in UEFI mode first.</source>
-            <translation>Bu kurulum programı, hile önlemenin hiçbir zaman çalışamadığı eski modda başlatıldı. Önce UEFI modunda yeniden başlatın.</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -1936,16 +1880,98 @@ Komut çıktısı yok.</translation>
             <translation>Bu oyunlar TPM 2.0 yongası gerektirir ve bu bilgisayarda yok.</translation>
         </message>
         <message>
-            <source>Turned on for you: 32-bit support, which Steam and many games need.</source>
-            <translation>Sizin için açıldı: Steam'in ve birçok oyunun gerektirdiği 32 bit desteği.</translation>
-        </message>
-        <message>
             <source>No</source>
             <translation>Hayır</translation>
         </message>
         <message>
             <source>Yes</source>
             <translation>Evet</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Belgeler</translation>
+        </message>
+        <message>
+            <source>Spreadsheets</source>
+            <translation>Elektronik tablolar</translation>
+        </message>
+        <message>
+            <source>Presentations</source>
+            <translation>Sunular</translation>
+        </message>
+        <message>
+            <source>Email, events, people and tasks</source>
+            <translation>E-posta, etkinlikler, kişiler ve görevler</translation>
+        </message>
+        <message>
+            <source>Quick notes and lists</source>
+            <translation>Hızlı notlar ve listeler</translation>
+        </message>
+        <message>
+            <source>Five questions. Any answer can be changed later in Settings.</source>
+            <translation>Beş soru. Her yanıt sonra Ayarlar'da değiştirilebilir.</translation>
+        </message>
+        <message>
+            <source>Turn off anything you don't want. It all stays in the Store.</source>
+            <translation>İstemediğiniz her şeyi kapatın. Hepsi Store'da kalır.</translation>
+        </message>
+        <message>
+            <source>Such as Microsoft Office, using a real copy of Windows in the background. Takes 45 GB of disk and a Windows 11 Pro licence.</source>
+            <translation>Microsoft Office gibi. Arka planda gerçek bir Windows kopyası kullanılır. Diskte 45 GB yer ve bir Windows 11 Pro lisansı gerekir.</translation>
+        </message>
+        <message>
+            <source>Do you want the Wild OS office apps?</source>
+            <translation>Wild OS ofis uygulamalarını ister misiniz?</translation>
+        </message>
+        <message>
+            <source>Write, Tables, Slides, Mail and Calendar, and Notes. Music, Videos, PDF and Capture come either way.</source>
+            <translation>Write, Tables, Slides, Posta ve Takvim ile Notlar. Müzik, Videolar, PDF ve Yakala her durumda gelir.</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <extracomment>The choices beside "Do you want the Wild OS office apps?"</extracomment>
+            <translation>Tümü</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <extracomment>One of the choices beside "Do you want the Wild OS office apps?"</extracomment>
+            <translation>Yok</translation>
+        </message>
+        <message>
+            <source>Brave is built in and blocks adverts and trackers.</source>
+            <translation>Brave yerleşik olarak gelir, reklamları ve izleyicileri engeller.</translation>
+        </message>
+        <message>
+            <source>%1 is installed when you first sign in and becomes your default.</source>
+            <translation>%1 ilk kez oturum açtığınızda yüklenir ve varsayılan tarayıcınız olur.</translation>
+        </message>
+        <message>
+            <source>None found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>Bu bilgisayarda bulunamadı. Kurulum sırasında sizden bir Windows 11 Pro anahtarı istenecek.</translation>
+        </message>
+        <message>
+            <source>Read Microsoft's terms</source>
+            <translation>Microsoft'un koşullarını oku</translation>
+        </message>
+        <message>
+            <source>Online games with anti-cheat</source>
+            <translation>Hile önleme kullanan çevrimiçi oyunlar</translation>
+        </message>
+        <message>
+            <source>Some only start on a PC that can prove it hasn't been tampered with. This gets it ready for them.</source>
+            <translation>Bazıları yalnızca kurcalanmadığını kanıtlayabilen bir bilgisayarda başlar. Bu, bilgisayarı onlara hazırlar.</translation>
+        </message>
+        <message>
+            <source>Can this PC do anti-cheat?</source>
+            <translation>Bu bilgisayar hile önlemeyi destekliyor mu?</translation>
+        </message>
+        <message>
+            <source>Anti-cheat can never work in legacy mode. Restart the installer in UEFI mode first.</source>
+            <translation>Hile önleme eski modda hiçbir zaman çalışmaz. Önce kurulum programını UEFI modunda yeniden başlatın.</translation>
+        </message>
+        <message>
+            <source>32-bit support, which Steam and many games need, is turned on for you.</source>
+            <translation>Steam'in ve birçok oyunun gerektirdiği 32 bit desteği sizin için açılır.</translation>
         </message>
     </context>
     <context>
@@ -1976,12 +2002,8 @@ Komut çıktısı yok.</translation>
         </message>
         <message>
             <source>Settings</source>
-            <extracomment>A step of the install, not the Settings app: the keyboard, language and time zone.</extracomment>
+            <extracomment>A step of the install, not the Settings app: the language, keyboard and the answers given.</extracomment>
             <translation>Ayarlar</translation>
-        </message>
-        <message>
-            <source>Applying your keyboard, language and time zone</source>
-            <translation>Klavyeniz, diliniz ve saat diliminiz uygulanıyor</translation>
         </message>
         <message>
             <source>Start-up menu</source>
@@ -2032,46 +2054,6 @@ Komut çıktısı yok.</translation>
             <translation>Kurulum ilerlemesi</translation>
         </message>
         <message>
-            <source>While you wait</source>
-            <translation>Beklerken</translation>
-        </message>
-        <message>
-            <source>Secure by default</source>
-            <translation>Varsayılan olarak güvenli</translation>
-        </message>
-        <message>
-            <source>Your disk is encrypted, and app confinement and kernel hardening are on before you ever sign in.</source>
-            <translation>Diskiniz şifreli; uygulama yalıtımı ve çekirdek sıkılaştırma ise siz daha oturum açmadan etkin.</translation>
-        </message>
-        <message>
-            <source>App confinement and kernel hardening are on before you ever sign in. There is nothing to set up.</source>
-            <translation>Uygulama yalıtımı ve çekirdek sıkılaştırma, siz daha oturum açmadan etkin. Ayarlamanız gereken bir şey yok.</translation>
-        </message>
-        <message>
-            <source>Runs Windows apps</source>
-            <translation>Windows uygulamalarını çalıştırır</translation>
-        </message>
-        <message>
-            <source>Double-click a Windows installer and Wild OS builds a sandbox for it.</source>
-            <translation>Bir Windows yükleyicisine çift tıklayın, Wild OS onun için bir korumalı alan oluşturur.</translation>
-        </message>
-        <message>
-            <source>Your files come too</source>
-            <translation>Dosyalarınız da gelir</translation>
-        </message>
-        <message>
-            <source>After the restart you can copy documents, photos and bookmarks across from Windows.</source>
-            <translation>Yeniden başlatmadan sonra belgeleri, fotoğrafları ve yer işaretlerini Windows'tan kopyalayabilirsiniz.</translation>
-        </message>
-        <message>
-            <source>After the restart you can bring documents, photos and bookmarks across from a USB drive or your old computer.</source>
-            <translation>Yeniden başlatmadan sonra belgeleri, fotoğrafları ve yer işaretlerini bir USB sürücüden veya eski bilgisayarınızdan aktarabilirsiniz.</translation>
-        </message>
-        <message>
-            <source>What's happening</source>
-            <translation>Neler oluyor</translation>
-        </message>
-        <message>
             <source>Off</source>
             <extracomment>Under the "Encryption" step of the install: it was skipped.</extracomment>
             <translation>Kapalı</translation>
@@ -2096,17 +2078,40 @@ Komut çıktısı yok.</translation>
             <extracomment>Under the step that comes after the one the install is at.</extracomment>
             <translation>Sıradaki</translation>
         </message>
+        <message>
+            <source>Applying your language, keyboard and choices</source>
+            <translation>Diliniz, klavyeniz ve seçimleriniz uygulanıyor</translation>
+        </message>
+        <message>
+            <source>Everything starts here</source>
+            <translation>Her şey burada başlar</translation>
+        </message>
+        <message>
+            <source>Press the Windows key and type. Start finds apps, files and settings on this PC, and nothing you type leaves it.</source>
+            <translation>Windows tuşuna basın ve yazın. Başlat bu bilgisayardaki uygulamaları, dosyaları ve ayarları bulur; yazdığınız hiçbir şey bu bilgisayardan çıkmaz.</translation>
+        </message>
+        <message>
+            <source>Mail and calendar, built in</source>
+            <translation>Yerleşik posta ve takvim</translation>
+        </message>
+        <message>
+            <source>Add your email accounts once and your messages, events and people are together.</source>
+            <translation>E-posta hesaplarınızı bir kez ekleyin, iletileriniz, etkinlikleriniz ve kişileriniz bir arada olsun.</translation>
+        </message>
+        <message>
+            <source>Open the files you have</source>
+            <translation>Elinizdeki dosyaları açın</translation>
+        </message>
+        <message>
+            <source>Tables, Write and Slides open and save Excel, Word and PowerPoint files.</source>
+            <translation>Tables, Write ve Slides; Excel, Word ve PowerPoint dosyalarını açar ve kaydeder.</translation>
+        </message>
     </context>
     <context>
         <name>summaryq</name>
         <message>
-            <source>this disk, %1</source>
-            <extracomment>Takes the place of %1 in "Alongside Windows on %1", "In place of Windows on %1", "The whole of %1" and "Partitions you set up on %1". Its own %1 is a size such as 500 GB.</extracomment>
-            <translation>bu disk, %1</translation>
-        </message>
-        <message>
             <source>%1, %2</source>
-            <extracomment>The name of a disk and its size. It takes the place of %1 in "Alongside Windows on %1" and the like.</extracomment>
+            <extracomment>The name of a disk and its size.</extracomment>
             <translation>%1, %2</translation>
         </message>
         <message>
@@ -2114,17 +2119,9 @@ Komut çıktısı yok.</translation>
             <translation>Yüklemeye hazır</translation>
         </message>
         <message>
-            <source>Check everything below. This is the last step before anything on your disk changes.</source>
-            <translation>Aşağıdaki her şeyi gözden geçirin. Bu, diskinizde herhangi bir şey değişmeden önceki son adımdır.</translation>
-        </message>
-        <message>
             <source>%1 GB</source>
             <extracomment>A size. GB as people write it: Go in French, for instance.</extracomment>
             <translation>%1 GB</translation>
-        </message>
-        <message>
-            <source>%1, encrypted with your disk password</source>
-            <translation>%1, disk parolanızla şifreli</translation>
         </message>
         <message>
             <source>%1, not encrypted</source>
@@ -2136,28 +2133,8 @@ Komut çıktısı yok.</translation>
             <translation>Konum</translation>
         </message>
         <message>
-            <source>Alongside Windows on %1</source>
-            <translation>Windows ile yan yana (%1)</translation>
-        </message>
-        <message>
-            <source>Alongside the other system on %1</source>
-            <translation>Diğer sistemle yan yana (%1)</translation>
-        </message>
-        <message>
-            <source>Windows</source>
-            <translation>Windows</translation>
-        </message>
-        <message>
             <source>Other system</source>
             <translation>Diğer sistem</translation>
-        </message>
-        <message>
-            <source>Shrinks to %1. Its files and programs stay exactly as they are.</source>
-            <translation>%1 boyutuna küçülür. Dosyaları ve programları tamamen olduğu gibi kalır.</translation>
-        </message>
-        <message>
-            <source>Wild OS</source>
-            <translation>Wild OS</translation>
         </message>
         <message>
             <source>Will erase</source>
@@ -2169,66 +2146,13 @@ Komut çıktısı yok.</translation>
             <translation>Hiçbir şey</translation>
         </message>
         <message>
-            <source>In place of Windows on %1</source>
-            <translation>Windows'un yerine (%1)</translation>
-        </message>
-        <message>
-            <source>The whole of %1</source>
-            <translation>Diskin tamamı (%1)</translation>
-        </message>
-        <message>
-            <source>Erased, with all its files and programs.</source>
-            <translation>Tüm dosyaları ve programlarıyla birlikte silinir.</translation>
-        </message>
-        <message>
             <source>Everything on this disk</source>
             <translation>Bu diskteki her şey</translation>
-        </message>
-        <message>
-            <source>Partitions you set up on %1</source>
-            <translation>Ayarladığınız bölümler (%1)</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>Klavye</translation>
-        </message>
-        <message>
-            <source>Windows %1</source>
-            <extracomment>%1 is a size. Shown in a bar that draws how the disk is shared.</extracomment>
-            <translation>Windows %1</translation>
-        </message>
-        <message>
-            <source>Other system %1</source>
-            <translation>Diğer sistem %1</translation>
-        </message>
-        <message>
-            <source>Wild OS %1, encrypted</source>
-            <translation>Wild OS %1, şifreli</translation>
-        </message>
-        <message>
-            <source>Wild OS %1</source>
-            <translation>Wild OS %1</translation>
         </message>
         <message>
             <source>Change</source>
             <extracomment>A link beside a row of the summary, back to where it was chosen.</extracomment>
             <translation>Değiştir</translation>
-        </message>
-        <message>
-            <source>Takes about 10 minutes. Keep the computer plugged in.</source>
-            <translation>Yaklaşık 10 dakika sürer. Bilgisayarı prize takılı tutun.</translation>
-        </message>
-        <message>
-            <source>Takes about 10 minutes. Keep the computer plugged in; you can keep using this trial while it installs.</source>
-            <translation>Yaklaşık 10 dakika sürer. Bilgisayarı prize takılı tutun; yükleme sürerken bu deneme oturumunu kullanmaya devam edebilirsiniz.</translation>
-        </message>
-        <message>
-            <source>Steam</source>
-            <translation>Steam</translation>
-        </message>
-        <message>
-            <source>Heroic</source>
-            <translation>Heroic</translation>
         </message>
         <message>
             <source>Anti-cheat</source>
@@ -2239,32 +2163,12 @@ Komut çıktısı yok.</translation>
             <translation>Windows programları</translation>
         </message>
         <message>
-            <source>%1 and Music, Videos, PDF and Capture, without the office apps</source>
-            <translation>%1 ile Müzik, Videolar, PDF ve Capture, ofis uygulamaları olmadan</translation>
-        </message>
-        <message>
             <source>%1 and %2 of the 5 office apps</source>
             <translation>%1 ve 5 ofis uygulamasından %2 tanesi</translation>
         </message>
         <message>
-            <source>%1 and all the Wild OS apps</source>
-            <translation>%1 ve tüm Wild OS uygulamaları</translation>
-        </message>
-        <message>
             <source>Comes with</source>
             <translation>İçerik</translation>
-        </message>
-        <message>
-            <source>Runs</source>
-            <translation>Çalışma biçimi</translation>
-        </message>
-        <message>
-            <source>Light on memory</source>
-            <translation>Düşük bellek kullanımı</translation>
-        </message>
-        <message>
-            <source>Full experience</source>
-            <translation>Tam deneyim</translation>
         </message>
         <message>
             <source>After you sign in</source>
@@ -2278,44 +2182,107 @@ Komut çıktısı yok.</translation>
             <source>Nothing more to set up</source>
             <translation>Kurulacak başka bir şey yok</translation>
         </message>
+        <message>
+            <source>This is the last step before anything on your disk changes.</source>
+            <translation>Bu, diskinizde herhangi bir şey değişmeden önceki son adımdır.</translation>
+        </message>
+        <message>
+            <source>%1, without the office apps</source>
+            <translation>%1, ofis uygulamaları olmadan</translation>
+        </message>
+        <message>
+            <source>%1 and all the office apps</source>
+            <translation>%1 ve tüm ofis uygulamaları</translation>
+        </message>
+        <message>
+            <source>%1, light on memory</source>
+            <extracomment>%1 is what is installed, such as "Brave and all the office apps". "full experience" is how Wild OS runs.</extracomment>
+            <translation>%1, düşük bellek kullanımı</translation>
+        </message>
+        <message>
+            <source>%1, full experience</source>
+            <translation>%1, tam deneyim</translation>
+        </message>
+        <message>
+            <source>Beside Windows, which shrinks to %1</source>
+            <translation>Windows'un yanına, Windows %1 boyutuna küçülür</translation>
+        </message>
+        <message>
+            <source>Beside the other system, which shrinks to %1</source>
+            <translation>Diğer sistemin yanına, o sistem %1 boyutuna küçülür</translation>
+        </message>
+        <message>
+            <source>In place of Windows</source>
+            <translation>Windows'un yerine</translation>
+        </message>
+        <message>
+            <source>The whole disk</source>
+            <translation>Diskin tamamı</translation>
+        </message>
+        <message>
+            <source>The partitions you set up</source>
+            <translation>Ayarladığınız bölümler</translation>
+        </message>
+        <message>
+            <source>%1, encrypted</source>
+            <extracomment>%1 is where Wild OS goes, such as "In place of Windows".</extracomment>
+            <translation>%1, şifreli</translation>
+        </message>
+        <message>
+            <source>Including Windows and all its files and programs.</source>
+            <translation>Windows ile tüm dosyaları ve programları dahil.</translation>
+        </message>
+        <message>
+            <source>Including the other system and all its files.</source>
+            <translation>Diğer sistem ve tüm dosyaları dahil.</translation>
+        </message>
+        <message>
+            <source>Language</source>
+            <translation>Dil</translation>
+        </message>
+        <message>
+            <source>%1, %2 keyboard</source>
+            <extracomment>The language, then the name of a keyboard layout.</extracomment>
+            <translation>%1, %2 klavye</translation>
+        </message>
+        <message>
+            <source>Takes about 10 minutes. Keep the PC plugged in.</source>
+            <translation>Yaklaşık 10 dakika sürer. Bilgisayarı prize takılı tutun.</translation>
+        </message>
     </context>
     <context>
         <name>welcomeq</name>
         <message>
-            <source>Before we start</source>
-            <translation>Başlamadan önce</translation>
-        </message>
-        <message>
             <source>Checking this computer.</source>
             <translation>Bu bilgisayar denetleniyor.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. One thing in Windows needs changing before Wild OS can safely sit alongside it.</source>
-            <translation>Bu bilgisayarı denetledik. Wild OS'un Windows'un yanına güvenle kurulabilmesi için Windows'ta bir şeyin değiştirilmesi gerekiyor.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Two things in Windows need changing before Wild OS can safely sit alongside it.</source>
-            <translation>Bu bilgisayarı denetledik. Wild OS'un Windows'un yanına güvenle kurulabilmesi için Windows'ta iki şeyin değiştirilmesi gerekiyor.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Three things in Windows need changing before Wild OS can safely sit alongside it.</source>
-            <translation>Bu bilgisayarı denetledik. Wild OS'un Windows'un yanına güvenle kurulabilmesi için Windows'ta üç şeyin değiştirilmesi gerekiyor.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. One thing needs your attention.</source>
-            <translation>Bu bilgisayarı denetledik. Bir şey ilginizi gerektiriyor.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Everything is ready for Wild OS.</source>
-            <translation>Bu bilgisayarı denetledik. Wild OS için her şey hazır.</translation>
         </message>
         <message>
             <source>Wild OS cannot be installed on this computer</source>
             <translation>Wild OS bu bilgisayara yüklenemiyor</translation>
         </message>
         <message>
-            <source>Show me how</source>
-            <translation>Nasıl yapılacağını göster</translation>
+            <source>This PC</source>
+            <translation>Bu bilgisayar</translation>
+        </message>
+        <message>
+            <source>One thing in Windows needs changing before Wild OS can sit beside it. Replacing Windows needs no change.</source>
+            <translation>Wild OS'un Windows'un yanında yer alabilmesi için Windows'ta bir şeyin değişmesi gerekiyor. Windows'un yerine yüklemek için değişiklik gerekmez.</translation>
+        </message>
+        <message>
+            <source>Two things in Windows need changing before Wild OS can sit beside it. Replacing Windows needs neither.</source>
+            <translation>Wild OS'un Windows'un yanında yer alabilmesi için Windows'ta iki şeyin değişmesi gerekiyor. Windows'un yerine yüklemek için ikisi de gerekmez.</translation>
+        </message>
+        <message>
+            <source>Three things in Windows need changing before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
+            <translation>Wild OS'un Windows'un yanında yer alabilmesi için Windows'ta üç şeyin değişmesi gerekiyor. Windows'un yerine yüklemek için hiçbiri gerekmez.</translation>
+        </message>
+        <message>
+            <source>One thing needs your attention.</source>
+            <translation>Bir şeyle ilgilenmeniz gerekiyor.</translation>
+        </message>
+        <message>
+            <source>Everything is ready for Wild OS.</source>
+            <translation>Her şey Wild OS için hazır.</translation>
         </message>
     </context>
 </TS>

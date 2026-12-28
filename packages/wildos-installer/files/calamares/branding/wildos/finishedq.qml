@@ -1,8 +1,8 @@
-/* Finished (InstallerDone.dc). Restart now, the only button, is in the
+/* Finished. Restart now, the only button, is in the
  * footer (calamares-navigation.qml); it waits until the recovery key is
  * saved to a USB stick or written down, because the key exists nowhere else:
  * it is never written to the installed disk. If the install failed, the
- * page shows where it stopped instead.
+ * page says where it stopped and what Calamares' own error was.
  */
 import io.calamares.core 1.0
 import io.calamares.ui 1.0
@@ -15,7 +15,8 @@ import QtQuick.Layouts
 Item {
     id: page
 
-    readonly property bool failed: config.failed
+    property bool failed: config.failed
+    property string problem: [plain(config.failureMessage), plain(config.failureDetails)].filter(text => text !== "").join("\n")
     property bool keptOther: false
     property bool keptWindows: false
     property bool keyAdded: false
@@ -24,13 +25,27 @@ Item {
     property bool choosingDrive: false
     property string saveProblem: ""
     readonly property bool keyPending: keyAdded && !Installer.keySaved
+    // How far it got, as show.qml's stages.
+    property int stage: 0
+    property bool logSaved: false
+
+    // Calamares marks the details up with HTML, such as a failed command in
+    // italics.
+    function plain(html) {
+        return String(html || "").replace(/<br\s*\/?>|<\/p>/gi, "\n").replace(/<[^>]+>/g, "")
+            .replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, "\"").replace(/&amp;/g, "&").trim();
+    }
 
     // A failed install must never restart on its own when the window closes.
     function holdRestartIfFailed() {
         if (failed)
             config.restartNowWanted = false;
     }
-    onFailedChanged: holdRestartIfFailed()
+    onFailedChanged: {
+        holdRestartIfFailed();
+        logSaved = failed && Installer.saveLog();
+        stage = Number(Global.value("wildosStage")) || 0;
+    }
     Component.onCompleted: {
         Installer.finished = config;
         holdRestartIfFailed();
@@ -43,219 +58,140 @@ Item {
         keyAsked = !!Global.value("wildosRecovery");
         keyAdded = keyAsked && !!Global.value("wildosRecoveryAdded");
         holdRestartIfFailed();
+        stage = Number(Global.value("wildosStage")) || 0;
     }
 
-    ColumnLayout {
+    // Scrolls when the words need more than the page, and sits in the
+    // middle when they do not.
+    WPage {
+        id: done
         visible: !page.failed
-        anchors.centerIn: parent
-        width: Math.min(parent.width, 600)
-        spacing: 22
-
-        Image {
-            Layout.alignment: Qt.AlignHCenter
-            Layout.preferredWidth: 96
-            Layout.preferredHeight: 96
-            source: "mark-large.png"
-            sourceSize: Qt.size(192, 192)
-            fillMode: Image.PreserveAspectFit
-            smooth: true
-            mipmap: true
-        }
-        Text {
-            Layout.fillWidth: true
-            horizontalAlignment: Text.AlignHCenter
-            wrapMode: Text.WordWrap
-            text: qsTr("Wild OS is installed")
-            color: UI.Style.ink
-            font.family: UI.Style.fontFamily
-            font.pixelSize: 30
-            font.weight: UI.Style.weightSemiBold
-            font.letterSpacing: -0.3
-        }
-        Text {
-            Layout.alignment: Qt.AlignHCenter
-            Layout.preferredWidth: 460
-            horizontalAlignment: Text.AlignHCenter
+        anchors.fill: parent
+        centred: true
+        title: qsTr("Wild OS is installed")
+        subtitle: page.keyPending ? qsTr("One thing before you restart. Keep this key somewhere other than this PC.")
             // Remove everything starts the installer from the PC's own disk,
             // so there is no USB stick to take out.
-            text: Installer.startMode === "recovery"
-                  ? qsTr("Restart now. Next you'll create your account and join Wi-Fi.")
-                  : page.keptOther
-                  ? qsTr("Remove the USB stick, then restart. Next you'll create your account, join Wi-Fi and bring your files across.")
-                  : qsTr("Remove the USB stick, then restart. Next you'll create your account and join Wi-Fi.")
-            color: Qt.rgba(232 / 255, 236 / 255, 248 / 255, 0.82)
-            font.family: UI.Style.fontFamily
-            font.letterSpacing: UI.Style.tracking(15)
-            font.pixelSize: 15
-            lineHeight: 1.55
-            wrapMode: Text.WordWrap
-        }
+            : Installer.startMode === "recovery" ? qsTr("Restart now. Next you create your account and join Wi-Fi.")
+            : page.keptOther ? qsTr("Take the USB stick out, then restart. Next you create your account, join Wi-Fi and bring your files across.")
+            : qsTr("Take the USB stick out, then restart. Next you create your account and join Wi-Fi.")
 
-        // The recovery key, until it is saved or written down.
-        Rectangle {
+        UI.Card {
             visible: page.keyPending
             Layout.fillWidth: true
-            implicitHeight: keyCard.implicitHeight + 36
-            radius: UI.Style.radiusMd
-            color: UI.Style.accentTint
-            border.width: 1
-            border.color: UI.Style.accentBorder
+            clipContent: false
+            padding: 16
 
-            ColumnLayout {
-                id: keyCard
-                anchors.fill: parent
-                anchors.margins: 18
-                spacing: 10
-
-                Text {
-                    Layout.fillWidth: true
-                    wrapMode: Text.WordWrap
-                    text: qsTr("Your recovery key")
+            contentItem: Item {
+                implicitHeight: key.implicitHeight
+                TextEdit {
+                    id: key
+                    anchors.centerIn: parent
+                    // Two lines of three groups, which is how it is easiest to copy.
+                    text: Installer.recoveryKey.split("-").slice(0, 3).join("-") + "-\n" + Installer.recoveryKey.split("-").slice(3).join("-")
+                    readOnly: true
+                    selectByMouse: true
                     color: UI.Style.ink
-                    font.family: UI.Style.fontFamily
-                    font.letterSpacing: UI.Style.tracking(14)
-                    font.pixelSize: 14
-                    font.weight: UI.Style.weightSemiBold
-                }
-                Text {
-                    Layout.fillWidth: true
-                    text: Installer.recoveryKey
-                    color: UI.Style.inkStrong
+                    selectionColor: UI.Style.accentSelected
+                    selectedTextColor: UI.Style.ink
                     font.family: "monospace"
-                    font.pixelSize: 19
+                    font.pixelSize: 20
                     font.letterSpacing: 1
+                    activeFocusOnTab: true
+                    Accessible.name: qsTr("Your recovery key")
+                    Accessible.description: Installer.recoveryKey
                 }
-                Text {
-                    Layout.fillWidth: true
-                    text: qsTr("It unlocks the disk if you forget your disk password. This is the only time it is shown, and it is not kept on this computer.")
-                    color: UI.Style.inkStatus
-                    font.family: UI.Style.fontFamily
-                    font.letterSpacing: UI.Style.tracking(12)
-                    font.pixelSize: 12
-                    lineHeight: 1.4
-                    wrapMode: Text.WordWrap
-                }
-                // Side by side, or one under the other where the words are long.
-                Flow {
-                    Layout.fillWidth: true
-                    visible: !page.choosingDrive
-                    spacing: 10
+            }
+        }
+        UI.Label {
+            visible: page.keyPending
+            Layout.fillWidth: true
+            text: qsTr("It unlocks the disk if you forget your password. This is the only time it is shown.")
+            color: UI.Style.inkStatus
+            wrapMode: Text.Wrap
+            elide: Text.ElideNone
+        }
+
+        WCard {
+            visible: page.keyPending && page.choosingDrive
+
+            Repeater {
+                model: Installer.drives
+                delegate: UI.ListRow {
+                    id: drive
+                    required property var modelData
+                    wrapTitle: true
+                    title: modelData.name
+                    //: Beside the name of a USB stick. %1 is its size.
+                    description: qsTr("%1, plugged in").arg(modelData.size)
                     UI.Button {
-                        kind: "primary"
-                        text: qsTr("Save to a USB stick")
+                        text: qsTr("Save here")
+                        Accessible.description: drive.title
                         onClicked: {
-                            page.saveProblem = "";
-                            Installer.refreshDrives();
-                            page.choosingDrive = true;
-                        }
-                    }
-                    UI.Button {
-                        text: qsTr("I've written it down")
-                        onClicked: {
-                            page.wroteDown = true;
-                            Installer.keySaved = true;
+                            page.saveProblem = Installer.saveKey(drive.modelData.device);
+                            if (page.saveProblem === "")
+                                page.choosingDrive = false;
                         }
                     }
                 }
-                ColumnLayout {
-                    visible: page.choosingDrive
-                    Layout.fillWidth: true
-                    spacing: 6
-                    Text {
-                        Layout.fillWidth: true
-                        text: Installer.drives.length === 0
-                              ? qsTr("Plug in a USB stick, then press Look again.")
-                              //: Followed by a button for each USB drive.
-                              : qsTr("Save it on:")
-                        wrapMode: Text.WordWrap
-                        color: UI.Style.inkStatus
-                        font.family: UI.Style.fontFamily
-                        font.letterSpacing: UI.Style.tracking(12)
-                        font.pixelSize: 12
-                    }
-                    Repeater {
-                        model: Installer.drives
-                        delegate: UI.Button {
-                            required property var modelData
-                            //: The name of a USB drive and its size.
-                            text: qsTr("%1 (%2)").arg(modelData.name).arg(modelData.size)
-                            onClicked: {
-                                page.saveProblem = Installer.saveKey(modelData.device);
-                                if (page.saveProblem === "")
-                                    page.choosingDrive = false;
-                            }
-                        }
-                    }
-                    RowLayout {
-                        spacing: 10
-                        UI.Button {
-                            text: qsTr("Look again")
-                            onClicked: Installer.refreshDrives()
-                        }
-                        UI.Button {
-                            kind: "text"
-                            text: qsTr("Cancel")
-                            onClicked: page.choosingDrive = false
-                        }
-                    }
-                    Text {
-                        Layout.fillWidth: true
-                        wrapMode: Text.WordWrap
-                        visible: page.saveProblem !== ""
-                        text: page.saveProblem
-                        color: UI.Style.danger
-                        font.family: UI.Style.fontFamily
-                        font.letterSpacing: UI.Style.tracking(12)
-                        font.pixelSize: 12
-                    }
+            }
+            UI.ListRow {
+                visible: Installer.drives.length === 0
+                wrapTitle: true
+                title: qsTr("No USB stick found")
+                description: qsTr("Plug one in, other than the one Wild OS is on, then press Look again.")
+                UI.Button {
+                    text: qsTr("Look again")
+                    onClicked: Installer.refreshDrives()
+                }
+            }
+        }
+        UI.Note {
+            visible: page.keyPending && page.saveProblem !== ""
+            Layout.fillWidth: true
+            kind: "warning"
+            text: page.saveProblem
+        }
+
+        // Side by side, or one under the other where the words are long.
+        Flow {
+            visible: page.keyPending
+            Layout.fillWidth: true
+            spacing: 10
+            WButton {
+                text: qsTr("Save to a USB stick")
+                onClicked: {
+                    page.saveProblem = "";
+                    Installer.refreshDrives();
+                    page.choosingDrive = true;
+                }
+            }
+            WButton {
+                text: qsTr("I've written it down")
+                onClicked: {
+                    page.wroteDown = true;
+                    Installer.keySaved = true;
                 }
             }
         }
 
-        Rectangle {
-            Layout.alignment: Qt.AlignHCenter
-            Layout.preferredWidth: Math.min(page.width, 600, infoText.implicitWidth + 40)
-            visible: infoText.lines.length > 0
-            implicitHeight: infoText.implicitHeight + 32
-            radius: UI.Style.radiusMd
-            color: UI.Style.surfaceRaised
-            border.width: 1
-            border.color: UI.Style.borderSubtle
-
-            ColumnLayout {
-                id: infoText
-                readonly property var lines: {
-                    var out = [];
-                    if (page.keptOther)
-                        out.push(page.keptWindows ? qsTr("When the computer starts you'll see a menu to choose Wild OS or Windows.")
-                                                  : qsTr("When the computer starts you'll see a menu to choose Wild OS or your other system."));
-                    if (page.keyAdded && Installer.keySaved)
-                        out.push(page.wroteDown
-                                 ? qsTr("You wrote down your recovery key. Keep it somewhere other than this computer.")
-                                 : qsTr("Your recovery key was saved. Keep it somewhere other than this computer."));
-                    if (page.keyAsked && !page.keyAdded)
-                        out.push(qsTr("The recovery key could not be added, so only your disk password unlocks the disk."));
-                    return out;
-                }
-                anchors.fill: parent
-                anchors.margins: 16
-                anchors.leftMargin: 20
-                anchors.rightMargin: 20
-                spacing: 8
-                Repeater {
-                    model: infoText.lines
-                    delegate: Text {
-                        required property string modelData
-                        Layout.fillWidth: true
-                        wrapMode: Text.WordWrap
-                        text: modelData
-                        color: Qt.rgba(232 / 255, 236 / 255, 248 / 255, 0.85)
-                        font.family: UI.Style.fontFamily
-                        font.letterSpacing: UI.Style.tracking(13)
-                        font.pixelSize: 13
-                    }
-                }
-            }
+        UI.Note {
+            visible: page.keyAdded && Installer.keySaved
+            Layout.fillWidth: true
+            kind: "ok"
+            text: page.wroteDown ? qsTr("You wrote down your recovery key.") : qsTr("Your recovery key was saved to the USB stick.")
+        }
+        UI.Note {
+            visible: page.keyAsked && !page.keyAdded
+            Layout.fillWidth: true
+            kind: "warning"
+            text: qsTr("The recovery key could not be added, so only your disk password unlocks the disk.")
+        }
+        UI.Note {
+            visible: page.keptOther
+            Layout.fillWidth: true
+            text: page.keptWindows ? qsTr("When the PC starts, a menu lets you choose Wild OS or Windows.")
+                                   : qsTr("When the PC starts, a menu lets you choose Wild OS or your other system.")
         }
     }
 
@@ -263,62 +199,37 @@ Item {
         visible: page.failed
         anchors.fill: parent
         title: qsTr("The install did not finish")
-        subtitle: qsTr("Something went wrong partway through. The details below show where it stopped.")
+        subtitle: [qsTr("It stopped while preparing the disk. Nothing was added to the start-up menu."),
+                   qsTr("It stopped while locking the disk with your password. Nothing was added to the start-up menu."),
+                   qsTr("It stopped while copying system files. Nothing was added to the start-up menu."),
+                   qsTr("It stopped while applying your choices. Nothing was added to the start-up menu."),
+                   qsTr("It stopped while setting up the start-up menu.")][Math.min(4, page.stage)]
 
-        Rectangle {
-            Layout.fillWidth: true
-            Layout.fillHeight: true
-            radius: 14
-            color: Qt.rgba(242 / 255, 160 / 255, 138 / 255, 0.08)
-            border.width: 1
-            border.color: Qt.rgba(242 / 255, 160 / 255, 138 / 255, 0.30)
-            clip: true
-
-            Flickable {
-                id: details
-                anchors.fill: parent
-                anchors.margins: 18
-                contentHeight: failure.implicitHeight
-                clip: true
-                boundsBehavior: Flickable.StopAtBounds
-
-                ColumnLayout {
-                    id: failure
-                    width: details.width
-                    spacing: 8
-
-                    Text {
-                        Layout.fillWidth: true
-                        text: config.failureMessage
-                        wrapMode: Text.WordWrap
-                        color: UI.Style.ink
-                        font.family: UI.Style.fontFamily
-                        font.letterSpacing: UI.Style.tracking(14)
-                        font.pixelSize: 14
-                        font.weight: UI.Style.weightSemiBold
-                    }
-                    Text {
-                        Layout.fillWidth: true
-                        // Calamares marks up the details with HTML, such as the failed command in italics.
-                        text: config.failureDetails
-                        textFormat: Text.StyledText
-                        wrapMode: Text.WrapAtWordBoundaryOrAnywhere
-                        color: UI.Style.inkStatus
-                        font.family: UI.Style.fontFamily
-                        font.letterSpacing: UI.Style.tracking(12)
-                        font.pixelSize: 12
-                    }
-                    Text {
-                        Layout.fillWidth: true
-                        text: qsTr("A full log is saved as installation.log in the live session's Home folder.")
-                        wrapMode: Text.WordWrap
-                        color: UI.Style.inkMuted
-                        font.family: UI.Style.fontFamily
-                        font.letterSpacing: UI.Style.tracking(12)
-                        font.pixelSize: 12
-                    }
+        WCard {
+            WCheck {
+                result: "bad"
+                title: qsTr("What went wrong")
+                description: page.problem
+            }
+            UI.ListRow {
+                wrapTitle: true
+                title: qsTr("What to try")
+                // Copying is where a bad stick shows.
+                description: page.stage === 2 ? qsTr("Use a different USB port, or make the stick again on another computer, then start over.")
+                                              : qsTr("Start over. If it stops in the same place, ask for help at wildos.io and send the log.")
+            }
+            UI.ListRow {
+                wrapTitle: true
+                title: qsTr("Full details")
+                description: page.logSaved ? qsTr("Saved as installation.log in the Home folder of this session.")
+                                           : qsTr("The log says what the installer did, step by step.")
+                UI.Button {
+                    text: qsTr("Open the log")
+                    onClicked: Installer.openHelp("log", Qt.resolvedUrl("HelpPanel.qml"))
                 }
             }
         }
+
+        Item { Layout.fillHeight: true }
     }
 }

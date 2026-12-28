@@ -38,24 +38,10 @@ The installer will quit and all changes will be lost.</source>
             <translation>%1 ఇప్పటికే ఈ డిస్క్‌లో ఇన్‌స్టాల్ చేయబడి ఉంది. దాన్ని మళ్లీ ఇన్‌స్టాల్ చేస్తే, అది మరియు డిస్క్‌లోని మిగతావన్నీ తొలగించబడి కొత్తదానితో భర్తీ చేయబడతాయి.</translation>
         </message>
         <message>
-            <source>%1 is using %2 of its space</source>
-            <extracomment>%1 is the other system (Windows), %2 a size such as 120 GB.</extracomment>
-            <translation>%1 తన స్థలంలో %2 ఉపయోగిస్తోంది</translation>
-        </message>
-        <message>
-            <source>%1, %2</source>
-            <extracomment>%1 is the name of a disk, %2 its size.</extracomment>
-            <translation>%1, %2</translation>
-        </message>
-        <message>
             <source>Bootloader location:</source>
             <comment>@label</comment>
             <extracomment>Wild OS says "Install the boot loader on:" instead. Translate that, not the text above.</extracomment>
             <translation>బూట్ లోడర్‌ను ఇక్కడ ఇన్‌స్టాల్ చేయి:</translation>
-        </message>
-        <message>
-            <source>Choose disks and partitions yourself. For experienced users.</source>
-            <translation>డిస్క్‌లు, విభజనలను మీరే ఎంచుకోండి. అనుభవం ఉన్న వినియోగదారుల కోసం.</translation>
         </message>
         <message>
             <source>EFI system partition:</source>
@@ -64,57 +50,9 @@ The installer will quit and all changes will be lost.</source>
             <translation>ప్రారంభ విభజన:</translation>
         </message>
         <message>
-            <source>Erases the whole disk, %1 and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>%1 మరియు మీ ఫైల్‌లతో సహా మొత్తం డిస్క్‌ను చెరిపివేస్తుంది. మీరు ఉంచుకోవాలనుకునే ఏదైనా ముందుగా సురక్షితమైన చోటికి కాపీ చేయండి.</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk, the %1 already on it and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>దానిలో ఇప్పటికే ఉన్న %1 మరియు మీ ఫైల్‌లతో సహా మొత్తం డిస్క్‌ను చెరిపివేస్తుంది. మీరు ఉంచుకోవాలనుకునే ఏదైనా ముందుగా సురక్షితమైన చోటికి కాపీ చేయండి.</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk, the other systems and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>ఇతర సిస్టమ్‌లు మరియు మీ ఫైల్‌లతో సహా మొత్తం డిస్క్‌ను చెరిపివేస్తుంది. మీరు ఉంచుకోవాలనుకునే ఏదైనా ముందుగా సురక్షితమైన చోటికి కాపీ చేయండి.</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk. Copy anything you want to keep somewhere safe first.</source>
-            <translation>మొత్తం డిస్క్‌ను చెరిపివేస్తుంది. మీరు ఉంచుకోవాలనుకునే ఏదైనా ముందుగా సురక్షితమైన చోటికి కాపీ చేయండి.</translation>
-        </message>
-        <message>
-            <source>Install alongside %1</source>
-            <translation>%1 పక్కన ఇన్‌స్టాల్ చేయి</translation>
-        </message>
-        <message>
-            <source>Install alongside the other systems</source>
-            <translation>ఇతర సిస్టమ్‌ల పక్కన ఇన్‌స్టాల్ చేయి</translation>
-        </message>
-        <message>
-            <source>Keeps %1 and all your files. Drag the divider to share the space.</source>
-            <translation>%1 మరియు మీ ఫైల్‌లన్నీ అలాగే ఉంటాయి. స్థలాన్ని పంచడానికి విభాజకాన్ని లాగండి.</translation>
-        </message>
-        <message>
-            <source>Keeps them and all your files. Drag the divider to share the space.</source>
-            <translation>అవి మరియు మీ ఫైల్‌లన్నీ అలాగే ఉంటాయి. స్థలాన్ని పంచడానికి విభాజకాన్ని లాగండి.</translation>
-        </message>
-        <message>
             <source>No swap</source>
             <comment>@label</comment>
             <translation>స్వాప్ వద్దు</translation>
-        </message>
-        <message>
-            <source>Not available until Windows is shut down fully. See Before we start.</source>
-            <translation>Windows పూర్తిగా షట్ డౌన్ అయ్యే వరకు అందుబాటులో ఉండదు. “ప్రారంభించే ముందు” చూడండి.</translation>
-        </message>
-        <message>
-            <source>Not available while BitLocker is on in Windows. See Before we start.</source>
-            <translation>Windowsలో BitLocker ఆన్‌లో ఉన్నంత వరకు అందుబాటులో ఉండదు. “ప్రారంభించే ముందు” చూడండి.</translation>
-        </message>
-        <message>
-            <source>Not available while Windows Fast Startup is on. See Before we start.</source>
-            <translation>Windowsలో Fast Startup ఆన్‌లో ఉన్నంత వరకు అందుబాటులో ఉండదు. “ప్రారంభించే ముందు” చూడండి.</translation>
-        </message>
-        <message>
-            <source>Planning to use Windows mode? Give %1 100 GB or more.</source>
-            <translation>Windows మోడ్‌ను ఉపయోగించాలనుకుంటున్నారా? %1కు 100 GB లేదా అంతకంటే ఎక్కువ ఇవ్వండి.</translation>
         </message>
         <message>
             <source>Replace %1 with %2</source>
@@ -124,10 +62,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Replace a partition</source>
             <translation>ఒక విభజనను భర్తీ చేయి</translation>
-        </message>
-        <message>
-            <source>Replace everything on this disk</source>
-            <translation>ఈ డిస్క్‌లోని అన్నింటినీ భర్తీ చేయి</translation>
         </message>
         <message>
             <source>Replaces a partition with %1.</source>
@@ -140,18 +74,10 @@ The installer will quit and all changes will be lost.</source>
             <translation>&amp;డిస్క్</translation>
         </message>
         <message>
-            <source>Something else</source>
-            <translation>వేరే ఏదైనా</translation>
-        </message>
-        <message>
             <source>Swap to file</source>
             <comment>@label</comment>
             <extracomment>Wild OS says "Swap file" instead. Translate that, not the text above.</extracomment>
             <translation>స్వాప్ ఫైల్</translation>
-        </message>
-        <message>
-            <source>There is no other system on this disk, so %1 can use all of it.</source>
-            <translation>ఈ డిస్క్‌లో వేరే సిస్టమ్ లేదు, కాబట్టి %1 దాన్ని మొత్తం ఉపయోగించుకోగలదు.</translation>
         </message>
         <message>
             <source>This storage device already has an operating system on it, but the partition table &lt;strong&gt;%1&lt;/strong&gt; is different from the needed &lt;strong&gt;%2&lt;/strong&gt;.&lt;br/&gt;</source>
@@ -174,33 +100,155 @@ The installer will quit and all changes will be lost.</source>
             <translation>ఈ కంప్యూటర్‌లో %1 కనిపించింది, కానీ %2 దాని పక్కన చోటు చేయలేకపోతోంది. ఖాళీ స్థలం తక్కువగా ఉండవచ్చు, లేదా అది BitLockerతో లాక్ అయి ఉండవచ్చు.</translation>
         </message>
         <message>
-            <source>We found %1 on this computer. To keep it, first change the Windows settings listed in Before we start.</source>
-            <translation>ఈ కంప్యూటర్‌లో %1 కనిపించింది. దాన్ని ఉంచుకోవడానికి, ముందుగా “ప్రారంభించే ముందు”లో పేర్కొన్న Windows సెట్టింగ్‌లను మార్చండి.</translation>
-        </message>
-        <message>
-            <source>We found %1 on this computer. You can keep it and choose which one to use each time you start up.</source>
-            <translation>ఈ కంప్యూటర్‌లో %1 కనిపించింది. మీరు దాన్ని ఉంచుకోవచ్చు, కంప్యూటర్ ప్రారంభించిన ప్రతిసారీ ఏది ఉపయోగించాలో ఎంచుకోవచ్చు.</translation>
-        </message>
-        <message>
             <source>We found other systems on this computer, but %1 cannot make room beside them.</source>
             <translation>ఈ కంప్యూటర్‌లో ఇతర సిస్టమ్‌లు కనిపించాయి, కానీ %1 వాటి పక్కన చోటు చేయలేకపోతోంది.</translation>
-        </message>
-        <message>
-            <source>We found other systems on this computer. You can keep them and choose which one to use each time you start up.</source>
-            <translation>ఈ కంప్యూటర్‌లో ఇతర సిస్టమ్‌లు కనిపించాయి. మీరు వాటిని ఉంచుకోవచ్చు, కంప్యూటర్ ప్రారంభించిన ప్రతిసారీ ఏది ఉపయోగించాలో ఎంచుకోవచ్చు.</translation>
         </message>
         <message>
             <source>Where should %1 go?</source>
             <translation>%1 ఎక్కడ ఉండాలి?</translation>
         </message>
         <message>
-            <source>Windows needs 40 GB free for this. See Before we start.</source>
-            <translation>దీనికి Windowsలో 40 GB ఖాళీ అవసరం. “ప్రారంభించే ముందు” చూడండి.</translation>
+            <source>another system</source>
+            <extracomment>Takes the place of a name such as Windows in "Keep %1 and add %2", "Replace %1 with %2" and "We found %1 on this computer".</extracomment>
+            <translation>మరొక సిస్టమ్</translation>
         </message>
         <message>
-            <source>another system</source>
-            <extracomment>Takes the place of a name such as Windows in "Install alongside %1", "Replace %1 with %2" and "We found %1 on this computer".</extracomment>
-            <translation>మరొక సిస్టమ్</translation>
+            <source>%1 and Windows programs need %2. Give %1 more room, or turn Windows programs off in Your setup.</source>
+            <translation>%1కు, Windows ప్రోగ్రామ్‌లకు %2 అవసరం. %1కు ఇంకా ఎక్కువ చోటు ఇవ్వండి, లేదా “మీ సెటప్”లో Windows ప్రోగ్రామ్‌లను ఆఫ్ చేయండి.</translation>
+        </message>
+        <message>
+            <source>%1 gets %2 for itself and Windows programs, and %3 for your files.</source>
+            <extracomment>%1 is Wild OS, %2 and %3 are sizes.</extracomment>
+            <translation>%1కు తన కోసం, Windows ప్రోగ్రామ్‌ల కోసం %2, మీ ఫైల్‌ల కోసం %3 లభిస్తుంది.</translation>
+        </message>
+        <message>
+            <source>%1 gets %2 for itself, and %3 for your files.</source>
+            <extracomment>%1 is Wild OS, %2 and %3 are sizes.</extracomment>
+            <translation>%1కు తన కోసం %2, మీ ఫైల్‌ల కోసం %3 లభిస్తుంది.</translation>
+        </message>
+        <message>
+            <source>%1 gets the whole disk. %2 and every file on it are erased.</source>
+            <extracomment>%1 is Wild OS, %2 the other system (Windows).</extracomment>
+            <translation>%1కు మొత్తం డిస్క్ లభిస్తుంది. %2 మరియు అందులోని ప్రతి ఫైల్ చెరిపివేయబడతాయి.</translation>
+        </message>
+        <message>
+            <source>%1 gets the whole disk. The other systems and every file on them are erased.</source>
+            <translation>%1కు మొత్తం డిస్క్ లభిస్తుంది. ఇతర సిస్టమ్‌లు మరియు వాటిలోని ప్రతి ఫైల్ చెరిపివేయబడతాయి.</translation>
+        </message>
+        <message>
+            <source>%1 keeps %2 and uses %3 today.</source>
+            <extracomment>%1 is the other system (Windows), %2 and %3 are sizes.</extracomment>
+            <translation>%1కు %2 ఉంటుంది, ప్రస్తుతం అది %3 ఉపయోగిస్తోంది.</translation>
+        </message>
+        <message>
+            <source>%1 needs %2. Give it more room.</source>
+            <translation>%1కు %2 అవసరం. దానికి ఇంకా ఎక్కువ చోటు ఇవ్వండి.</translation>
+        </message>
+        <message>
+            <source>Choose partitions and what each is for. For experienced users.</source>
+            <translation>విభజనలను, ప్రతి ఒక్కటి దేని కోసమో ఎంచుకోండి. అనుభవం ఉన్న వినియోగదారుల కోసం.</translation>
+        </message>
+        <message>
+            <source>Everything on the disk is erased, the %1 already on it and your files included.</source>
+            <translation>ఇప్పటికే ఉన్న %1 మరియు మీ ఫైల్‌లతో సహా డిస్క్‌లోని ప్రతిదీ చెరిపివేయబడుతుంది.</translation>
+        </message>
+        <message>
+            <source>Everything on the disk is erased.</source>
+            <translation>డిస్క్‌లోని ప్రతిదీ చెరిపివేయబడుతుంది.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased, including %1 and every file and program on it. Copy anything you want to keep first.</source>
+            <translation>%1 మరియు అందులోని ప్రతి ఫైల్, ప్రోగ్రామ్‌తో సహా ఈ డిస్క్‌లోని ప్రతిదీ చెరిపివేయబడుతుంది. మీరు ఉంచుకోవాలనుకునే ఏదైనా ముందుగా కాపీ చేయండి.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased, including %1 and the %2 of files and programs on it. Copy anything you want to keep first.</source>
+            <translation>%1 మరియు అందులోని %2 ఫైల్‌లు, ప్రోగ్రామ్‌లతో సహా ఈ డిస్క్‌లోని ప్రతిదీ చెరిపివేయబడుతుంది. మీరు ఉంచుకోవాలనుకునే ఏదైనా ముందుగా కాపీ చేయండి.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased.</source>
+            <translation>ఈ డిస్క్‌లోని ప్రతిదీ చెరిపివేయబడుతుంది.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased. Copy anything you want to keep first.</source>
+            <translation>ఈ డిస్క్‌లోని ప్రతిదీ చెరిపివేయబడుతుంది. మీరు ఉంచుకోవాలనుకునే ఏదైనా ముందుగా కాపీ చేయండి.</translation>
+        </message>
+        <message>
+            <source>Half each</source>
+            <extracomment>Both systems get half of the disk. One of three choices side by side, so keep it short.</extracomment>
+            <translation>చెరి సగం</translation>
+        </message>
+        <message>
+            <source>How much should %1 get?</source>
+            <translation>%1కు ఎంత చోటు ఇవ్వాలి?</translation>
+        </message>
+        <message>
+            <source>Keep %1 and add %2</source>
+            <extracomment>%1 is the other system (Windows), %2 is Wild OS.</extracomment>
+            <translation>%1ను ఉంచి %2ను జోడించు</translation>
+        </message>
+        <message>
+            <source>Keep the other systems and add %1</source>
+            <translation>ఇతర సిస్టమ్‌లను ఉంచి %1ను జోడించు</translation>
+        </message>
+        <message>
+            <source>Not available until Windows has 40 GB free. See This PC.</source>
+            <translation>Windowsలో 40 GB ఖాళీ అయ్యే వరకు అందుబాటులో ఉండదు. “ఈ PC” చూడండి.</translation>
+        </message>
+        <message>
+            <source>Not available until the Windows settings on This PC are changed.</source>
+            <translation>“ఈ PC”లోని Windows సెట్టింగ్‌లు మార్చే వరకు అందుబాటులో ఉండదు.</translation>
+        </message>
+        <message>
+            <source>Nothing is erased.</source>
+            <translation>ఏదీ చెరిపివేయబడదు.</translation>
+        </message>
+        <message>
+            <source>Recommended, %1</source>
+            <extracomment>%1 is a size. One of three choices side by side, so keep it short.</extracomment>
+            <translation>సిఫార్సు, %1</translation>
+        </message>
+        <message>
+            <source>Set up disks yourself</source>
+            <translation>డిస్క్‌లను మీరే సెటప్ చేయండి</translation>
+        </message>
+        <message>
+            <source>Smallest, %1</source>
+            <extracomment>%1 is a size. One of three choices side by side, so keep it short.</extracomment>
+            <translation>అతి తక్కువ, %1</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with %2 on it.</source>
+            <extracomment>%1 is a size, %2 the other system (Windows).</extracomment>
+            <translation>ఈ PCలో ఒక %1 డిస్క్ ఉంది, దానిలో %2 ఉంది.</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with no other system on it.</source>
+            <translation>ఈ PCలో ఒక %1 డిస్క్ ఉంది, దానిలో వేరే సిస్టమ్ లేదు.</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with other systems on it.</source>
+            <translation>ఈ PCలో ఒక %1 డిస్క్ ఉంది, దానిలో ఇతర సిస్టమ్‌లు ఉన్నాయి.</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with %2 on it.</source>
+            <extracomment>%1 is a size, %2 the other system (Windows).</extracomment>
+            <translation>ఇది %1 డిస్క్, దీనిలో %2 ఉంది.</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with no other system on it.</source>
+            <translation>ఇది %1 డిస్క్, దీనిలో వేరే సిస్టమ్ లేదు.</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with other systems on it.</source>
+            <translation>ఇది %1 డిస్క్, దీనిలో ఇతర సిస్టమ్‌లు ఉన్నాయి.</translation>
+        </message>
+        <message>
+            <source>Use the whole disk</source>
+            <translation>మొత్తం డిస్క్‌ను ఉపయోగించు</translation>
+        </message>
+        <message>
+            <source>You pick which to use each time the PC starts. Nothing is erased.</source>
+            <translation>PC ప్రారంభమైన ప్రతిసారీ ఏది ఉపయోగించాలో మీరు ఎంచుకుంటారు. ఏదీ చెరిపివేయబడదు.</translation>
         </message>
     </context>
     <context>
@@ -245,11 +293,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>%1 MB</translation>
         </message>
         <message>
-            <source>%1, %2. Nothing changes until you press Install.</source>
-            <extracomment>%1 is the name of a disk, %2 its size. Install is the button's word, as in the footer.</extracomment>
-            <translation>%1, %2. మీరు “ఇన్‌స్టాల్ చేయి” నొక్కే వరకు ఏదీ మారదు.</translation>
-        </message>
-        <message>
             <source>%1, encrypted</source>
             <extracomment>%1 is a file system such as Btrfs.</extracomment>
             <translation>%1, ఎన్‌క్రిప్ట్ చేయబడింది</translation>
@@ -264,10 +307,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>&lt;b&gt;చెరిపివేయబడేవి: %1.&lt;/b&gt;</translation>
         </message>
         <message>
-            <source>&lt;b&gt;Will erase: nothing.&lt;/b&gt;</source>
-            <translation>&lt;b&gt;చెరిపివేయబడేవి: ఏవీ లేవు.&lt;/b&gt;</translation>
-        </message>
-        <message>
             <source>Add partition</source>
             <translation>విభజనను జోడించు</translation>
         </message>
@@ -278,10 +317,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Choose what it is for</source>
             <translation>ఇది దేని కోసమో ఎంచుకో</translation>
-        </message>
-        <message>
-            <source>Choose what this partition is for.</source>
-            <translation>ఈ విభజన దేని కోసమో ఎంచుకోండి.</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -327,17 +362,9 @@ The installer will quit and all changes will be lost.</source>
             <translation>కొత్త విభజన</translation>
         </message>
         <message>
-            <source>No partition picked</source>
-            <translation>ఏ విభజననూ ఎంచుకోలేదు</translation>
-        </message>
-        <message>
             <source>Other partition (%1)</source>
             <extracomment>%1 is a file system such as ext4.</extracomment>
             <translation>ఇతర విభజన (%1)</translation>
-        </message>
-        <message>
-            <source>Pick a partition in the list or on the map, or add one in free space.</source>
-            <translation>జాబితాలో లేదా మ్యాప్‌లో ఒక విభజనను ఎంచుకోండి, లేదా ఖాళీ స్థలంలో ఒకదాన్ని జోడించండి.</translation>
         </message>
         <message>
             <source>Set up disks yourself</source>
@@ -359,11 +386,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Undo all changes</source>
             <translation>అన్ని మార్పులను రద్దు చేయి</translation>
-        </message>
-        <message>
-            <source>Use for</source>
-            <extracomment>The heading over a partition's roles: Wild OS system, Your files, Swap and so on.</extracomment>
-            <translation>ఉపయోగం</translation>
         </message>
         <message>
             <source>Uses the same password as the system</source>
@@ -397,10 +419,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>Windows మరియు దాని ఫైల్‌లు ఇప్పుడు ఉన్నట్లే ఉంటాయి.</translation>
         </message>
         <message>
-            <source>Windows and its files. To make room beside it, go back and choose Install alongside Windows, or delete it here to erase it.</source>
-            <translation>Windows మరియు దాని ఫైల్‌లు. దీని పక్కన చోటు చేయడానికి, వెనక్కి వెళ్లి “Windows పక్కన ఇన్‌స్టాల్ చేయి” ఎంచుకోండి, లేదా దీన్ని చెరిపివేయడానికి ఇక్కడ తొలగించండి.</translation>
-        </message>
-        <message>
             <source>Windows data</source>
             <translation>Windows డేటా</translation>
         </message>
@@ -419,10 +437,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Wipes what is on it and starts afresh</source>
             <translation>దీనిలో ఉన్నదాన్ని చెరిపివేసి కొత్తగా మొదలుపెడుతుంది</translation>
-        </message>
-        <message>
-            <source>Your files</source>
-            <translation>మీ ఫైల్‌లు</translation>
         </message>
         <message>
             <source>Your files (Home)</source>
@@ -454,12 +468,69 @@ The installer will quit and all changes will be lost.</source>
             <source>used when memory is full, encrypted</source>
             <translation>మెమరీ నిండినప్పుడు ఉపయోగించబడుతుంది, ఎన్‌క్రిప్ట్ చేయబడింది</translation>
         </message>
-    </context>
-    <context>
-        <name>DiskMapView</name>
+        <message>
+            <source>%1 used</source>
+            <extracomment>%1 is a size. How full a part of the disk is.</extracomment>
+            <translation>%1 ఉపయోగంలో ఉంది</translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <extracomment>%1 is the size of a part of the disk, %2 what is on it, such as "NTFS, encrypted" or "148 GB used".</extracomment>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>Choose what each part of the disk is for.</source>
+            <translation>డిస్క్‌లోని ప్రతి భాగం దేని కోసమో ఎంచుకోండి.</translation>
+        </message>
+        <message>
+            <source>Choose what the new partition is for.</source>
+            <translation>కొత్త విభజన దేని కోసమో ఎంచుకోండి.</translation>
+        </message>
         <message>
             <source>Free space</source>
             <translation>ఖాళీ స్థలం</translation>
+        </message>
+        <message>
+            <source>Keep as it is</source>
+            <extracomment>On a part of the disk this install leaves alone.</extracomment>
+            <translation>ఉన్నట్లే ఉంచు</translation>
+        </message>
+        <message>
+            <source>New</source>
+            <extracomment>On a partition that this install will make.</extracomment>
+            <translation>కొత్తది</translation>
+        </message>
+        <message>
+            <source>Pick one part of the disk for the Wild OS system.</source>
+            <translation>Wild OS సిస్టమ్ కోసం డిస్క్‌లోని ఒక భాగాన్ని ఎంచుకోండి.</translation>
+        </message>
+        <message>
+            <source>Size in GB</source>
+            <translation>పరిమాణం (GBలో)</translation>
+        </message>
+        <message>
+            <source>Use %1 for</source>
+            <extracomment>The name of a menu, for a screen reader. %1 is a part of the disk such as Free space.</extracomment>
+            <translation>%1: దేని కోసం ఉపయోగించాలి</translation>
+        </message>
+        <message>
+            <source>Wild OS wants %1 for its system. This works, but it may fill up.</source>
+            <translation>Wild OS తన సిస్టమ్ కోసం %1 కోరుకుంటుంది. ఇది పనిచేస్తుంది, కానీ నిండిపోవచ్చు.</translation>
+        </message>
+        <message numerus="yes">
+            <source>Will erase nothing, and create %n new partition(s).</source>
+            <translation>
+                <numerusform>ఏదీ చెరిపివేయబడదు, %n కొత్త విభజన సృష్టించబడుతుంది.</numerusform>
+                <numerusform>ఏదీ చెరిపివేయబడదు, %n కొత్త విభజనలు సృష్టించబడతాయి.</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Will erase nothing.</source>
+            <translation>ఏదీ చెరిపివేయబడదు.</translation>
+        </message>
+        <message>
+            <source>Windows and its files. To make room beside it, go back and choose Keep Windows and add Wild OS, or delete it here to erase it.</source>
+            <translation>Windows మరియు దాని ఫైల్‌లు. దీని పక్కన చోటు చేయడానికి, వెనక్కి వెళ్లి “Windowsను ఉంచి Wild OSను జోడించు” ఎంచుకోండి, లేదా దీన్ని చెరిపివేయడానికి ఇక్కడ తొలగించండి.</translation>
         </message>
     </context>
     <context>
@@ -485,7 +556,7 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>HelpWindow</name>
+        <name>HelpPanel</name>
         <message>
             <source>Help with installing</source>
             <translation>ఇన్‌స్టాల్ చేయడంలో సహాయం</translation>
@@ -495,20 +566,28 @@ The installer will quit and all changes will be lost.</source>
             <translation>ఇన్‌స్టాల్ చేయడానికి సుమారు 10 నిమిషాలు పడుతుంది. చివరి దశలో మీరు “ఇన్‌స్టాల్ చేయి” నొక్కే వరకు మీ డిస్క్‌లో ఏదీ మారదు, కాబట్టి ముందుగా అన్నీ చూసుకోవచ్చు.</translation>
         </message>
         <message>
-            <source>Before we start</source>
-            <translation>ప్రారంభించే ముందు</translation>
-        </message>
-        <message>
-            <source>Checks this computer. Amber cards are Windows settings to change in Windows before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
-            <translation>ఈ కంప్యూటర్‌ను తనిఖీ చేస్తుంది. పసుపు కార్డ్‌లు అంటే Windows పక్కన Wild OS ఉండడానికి ముందు Windowsలో మార్చాల్సిన Windows సెట్టింగ్‌లు. Windowsను భర్తీ చేయడానికి వీటిలో ఏదీ అవసరం లేదు.</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>కీబోర్డ్</translation>
+            <source>Language and keyboard</source>
+            <translation>భాష మరియు కీబోర్డ్</translation>
         </message>
         <message>
             <source>Pick the layout printed on your keys and try it in the box. It matters for the disk password, which you type before anything else loads.</source>
             <translation>మీ కీలపై ముద్రించిన లేఅవుట్‌ను ఎంచుకుని, పెట్టెలో ప్రయత్నించండి. ఇది డిస్క్ పాస్‌వర్డ్‌కు ముఖ్యం, ఎందుకంటే మరేదీ లోడ్ కాకముందే మీరు దాన్ని టైప్ చేస్తారు.</translation>
+        </message>
+        <message>
+            <source>This PC</source>
+            <translation>ఈ PC</translation>
+        </message>
+        <message>
+            <source>Checks this computer. An amber mark is a setting to change in Windows before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
+            <translation>ఈ కంప్యూటర్‌ను తనిఖీ చేస్తుంది. నారింజ గుర్తు అంటే Wild OSను Windows పక్కన ఉంచే ముందు Windowsలో ఒక సెట్టింగ్‌ను మార్చాలి. Windowsను భర్తీ చేయడానికి ఇవేవీ అవసరం లేదు.</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>మీ సెటప్</translation>
+        </message>
+        <message>
+            <source>A few questions about how you will use this PC. Anything you skip can be set up later in Settings.</source>
+            <translation>మీరు ఈ PCని ఎలా ఉపయోగిస్తారనే దానిపై కొన్ని ప్రశ్నలు. దాటవేసిన వాటిని తర్వాత సెట్టింగ్‌లలో సెటప్ చేయవచ్చు.</translation>
         </message>
         <message>
             <source>Where to install</source>
@@ -519,48 +598,96 @@ The installer will quit and all changes will be lost.</source>
             <translation>Windowsను ఉంచుకుని డిస్క్‌ను పంచుకోండి, దాన్ని భర్తీ చేయండి, లేదా విభజనలను మీరే సెటప్ చేయండి.</translation>
         </message>
         <message>
-            <source>Encryption</source>
-            <translation>ఎన్‌క్రిప్షన్</translation>
+            <source>Disk password</source>
+            <translation>డిస్క్ పాస్‌వర్డ్</translation>
         </message>
         <message>
-            <source>Your disk password locks everything when the computer is off. The recovery key is a spare way in, in case you forget the password.</source>
-            <translation>కంప్యూటర్ ఆఫ్‌లో ఉన్నప్పుడు మీ డిస్క్ పాస్‌వర్డ్ అన్నింటినీ లాక్ చేసి ఉంచుతుంది. మీరు పాస్‌వర్డ్ మరచిపోతే, రికవరీ కీ లోపలికి వెళ్లడానికి అదనపు మార్గం.</translation>
+            <source>Locks everything when the computer is off. The recovery key is a spare way in, in case you forget it.</source>
+            <translation>కంప్యూటర్ ఆఫ్‌లో ఉన్నప్పుడు అన్నింటినీ లాక్ చేస్తుంది. పాస్‌వర్డ్ మరచిపోతే, రికవరీ కీ లోపలికి వెళ్లడానికి అదనపు మార్గం.</translation>
         </message>
         <message>
             <source>Afterwards</source>
             <translation>ఆ తర్వాత</translation>
         </message>
         <message>
-            <source>When the computer restarts, Wild OS asks for your name and account, Wi-Fi and where you are, and can bring your files across from Windows.</source>
-            <translation>కంప్యూటర్ పునఃప్రారంభమైనప్పుడు, Wild OS మీ పేరు మరియు ఖాతా, Wi-Fi, మీరు ఎక్కడ ఉన్నారు అనేవి అడుగుతుంది, Windows నుండి మీ ఫైల్‌లను తీసుకురాగలదు.</translation>
+            <source>When the computer restarts, Wild OS asks for your region, Wi-Fi and account, and can bring your files across from Windows.</source>
+            <translation>కంప్యూటర్ పునఃప్రారంభమైనప్పుడు, Wild OS మీ ప్రాంతం, Wi-Fi, ఖాతా వివరాలు అడుగుతుంది, Windows నుండి మీ ఫైల్‌లను తీసుకురాగలదు.</translation>
         </message>
         <message>
             <source>Which one is right for me?</source>
             <translation>నాకు ఏది సరైనది?</translation>
         </message>
         <message>
-            <source>Install alongside Windows</source>
-            <translation>Windows పక్కన ఇన్‌స్టాల్ చేయి</translation>
+            <source>Keep Windows and add Wild OS</source>
+            <translation>Windowsను ఉంచి Wild OSను జోడించు</translation>
         </message>
         <message>
             <source>Best if you still need Windows now and then. Both stay on the disk, and each time you switch on you pick which one starts. Windows keeps its files, and the space you give Wild OS comes from Windows' free space.</source>
             <translation>మీకు ఇంకా అప్పుడప్పుడు Windows అవసరమైతే ఇది ఉత్తమం. రెండూ డిస్క్‌లో ఉంటాయి, కంప్యూటర్ ఆన్ చేసిన ప్రతిసారీ ఏది ప్రారంభం కావాలో మీరు ఎంచుకుంటారు. Windows తన ఫైల్‌లను ఉంచుకుంటుంది, మీరు Wild OSకు ఇచ్చే స్థలం Windows ఖాళీ స్థలం నుండి వస్తుంది.</translation>
         </message>
         <message>
-            <source>Replace Windows</source>
-            <translation>Windowsను భర్తీ చేయి</translation>
+            <source>Replace Windows with Wild OS</source>
+            <translation>Windows స్థానంలో Wild OS</translation>
         </message>
         <message>
             <source>Best if you are done with Windows. Everything on the disk is erased, so copy your files to a USB drive or online storage first. Wild OS gets the whole disk.</source>
             <translation>మీకు ఇక Windows అవసరం లేకపోతే ఇది ఉత్తమం. డిస్క్‌లోని ప్రతిదీ చెరిపివేయబడుతుంది, కాబట్టి ముందుగా మీ ఫైల్‌లను USB డ్రైవ్‌కు లేదా ఆన్‌లైన్ నిల్వకు కాపీ చేయండి. Wild OSకు మొత్తం డిస్క్ లభిస్తుంది.</translation>
         </message>
         <message>
-            <source>Something else</source>
-            <translation>వేరే ఏదైనా</translation>
+            <source>Set up disks yourself</source>
+            <translation>డిస్క్‌లను మీరే సెటప్ చేయండి</translation>
         </message>
         <message>
             <source>For people who know partitions: decide what each part of the disk is for, its size and whether it is encrypted.</source>
             <translation>విభజనల గురించి తెలిసిన వారి కోసం: డిస్క్‌లోని ప్రతి భాగం దేని కోసం, దాని పరిమాణం ఎంత, అది ఎన్‌క్రిప్ట్ చేయబడిందా అనేవి నిర్ణయించండి.</translation>
+        </message>
+        <message>
+            <source>Turning on virtualisation</source>
+            <translation>వర్చువలైజేషన్‌ను ఆన్ చేయడం</translation>
+        </message>
+        <message>
+            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
+            <translation>Windows ప్రోగ్రామ్‌లు Windows కాపీలో నడుస్తాయి, దానికి ప్రాసెసర్ వర్చువలైజేషన్ అవసరం. ఇది PC ఫర్మ్‌వేర్‌లోని ఒక సెట్టింగ్, అంటే ఏదీ ప్రారంభం కాకముందే కనిపించే మెనూ. దాన్ని ఆన్ చేయడం వల్ల ఇంకేమీ మారదు.</translation>
+        </message>
+        <message>
+            <source>What it is called</source>
+            <translation>దాని పేరు ఏమిటి</translation>
+        </message>
+        <message>
+            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
+            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V లేదా SVM Mode. ఇది సాధారణంగా Advanced, CPU Configuration లేదా Security కింద ఉంటుంది.</translation>
+        </message>
+        <message>
+            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
+            <translation>కంప్యూటర్‌ను పునఃప్రారంభించండి. అది ప్రారంభమవుతున్నప్పుడు, Setup లేదా BIOS కోసం చూపించే కీని నొక్కండి: తరచుగా F2, Delete, F10 లేదా Esc.</translation>
+        </message>
+        <message>
+            <source>Find the virtualisation setting and set it to Enabled.</source>
+            <translation>వర్చువలైజేషన్ సెట్టింగ్‌ను కనుగొని, దాన్ని Enabledకు సెట్ చేయండి.</translation>
+        </message>
+        <message>
+            <source>Save and exit, usually with F10, and start this installer again.</source>
+            <translation>సేవ్ చేసి బయటకు రండి, సాధారణంగా F10తో, తర్వాత ఈ ఇన్‌స్టాలర్‌ను మళ్లీ ప్రారంభించండి.</translation>
+        </message>
+        <message>
+            <source>Starting the installer in UEFI mode</source>
+            <translation>ఇన్‌స్టాలర్‌ను UEFI మోడ్‌లో ప్రారంభించడం</translation>
+        </message>
+        <message>
+            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
+            <translation>ఈ ఇన్‌స్టాలర్ పాత పద్ధతిలో, అంటే legacy BIOS మోడ్‌లో ప్రారంభమైంది. Wild OS అలా కూడా చక్కగా ఇన్‌స్టాల్ అవుతుంది, కానీ యాంటీ-చీట్ ఉన్న గేమ్‌లకు PC ఆధునిక పద్ధతిలో, అంటే UEFIలో, సెక్యూర్ బూట్‌తో ప్రారంభం కావాలి.</translation>
+        </message>
+        <message>
+            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
+            <translation>USB స్టిక్‌ను ఉంచే కంప్యూటర్‌ను పునఃప్రారంభించండి. అది ప్రారంభమవుతున్నప్పుడు, బూట్ మెనూ కీని నొక్కండి: తరచుగా F12, F11, F8 లేదా Esc.</translation>
+        </message>
+        <message>
+            <source>Pick the USB stick's entry that starts with UEFI.</source>
+            <translation>USB స్టిక్ ఎంట్రీలలో UEFIతో మొదలయ్యేదాన్ని ఎంచుకోండి.</translation>
+        </message>
+        <message>
+            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
+            <translation>UEFI ఎంట్రీ లేకపోతే, ఫర్మ్‌వేర్ సెట్టింగ్‌లను తెరిచి (తరచుగా F2 లేదా Delete), CSM లేదా Legacy supportను ఆఫ్ చేసి, సేవ్ చేసి మళ్లీ ప్రయత్నించండి.</translation>
         </message>
         <message>
             <source>Pausing BitLocker in Windows</source>
@@ -687,64 +814,12 @@ The installer will quit and all changes will be lost.</source>
             <translation>కొంచెం వేగంగా ప్రారంభమవుతుంది, కానీ మీ కంప్యూటర్ ఎవరి దగ్గర ఉంటే వారు మీ ఫైల్‌లను చదవగలరు.</translation>
         </message>
         <message>
-            <source>Got it</source>
-            <translation>అర్థమైంది</translation>
+            <source>The installer's log</source>
+            <translation>ఇన్‌స్టాలర్ లాగ్</translation>
         </message>
         <message>
-            <source>Your setup</source>
-            <translation>మీ సెటప్</translation>
-        </message>
-        <message>
-            <source>A few questions about how you will use this PC. Each yes adds a screen with the details. Anything you skip can be set up later in Settings.</source>
-            <translation>మీరు ఈ PCని ఎలా ఉపయోగిస్తారనే దాని గురించి కొన్ని ప్రశ్నలు. ప్రతి అవునుకు వివరాలతో ఒక స్క్రీన్ జతవుతుంది. మీరు దాటవేసినవి ఏవైనా తర్వాత సెట్టింగ్‌లలో సెటప్ చేసుకోవచ్చు.</translation>
-        </message>
-        <message>
-            <source>Turning on virtualisation</source>
-            <translation>వర్చువలైజేషన్‌ను ఆన్ చేయడం</translation>
-        </message>
-        <message>
-            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
-            <translation>Windows ప్రోగ్రామ్‌లు Windows కాపీలో నడుస్తాయి, దానికి ప్రాసెసర్ వర్చువలైజేషన్ అవసరం. ఇది PC ఫర్మ్‌వేర్‌లోని ఒక సెట్టింగ్, అంటే ఏదీ ప్రారంభం కాకముందే కనిపించే మెనూ. దాన్ని ఆన్ చేయడం వల్ల ఇంకేమీ మారదు.</translation>
-        </message>
-        <message>
-            <source>What it is called</source>
-            <translation>దాని పేరు ఏమిటి</translation>
-        </message>
-        <message>
-            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
-            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V లేదా SVM Mode. ఇది సాధారణంగా Advanced, CPU Configuration లేదా Security కింద ఉంటుంది.</translation>
-        </message>
-        <message>
-            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
-            <translation>కంప్యూటర్‌ను పునఃప్రారంభించండి. అది ప్రారంభమవుతున్నప్పుడు, Setup లేదా BIOS కోసం చూపించే కీని నొక్కండి: తరచుగా F2, Delete, F10 లేదా Esc.</translation>
-        </message>
-        <message>
-            <source>Find the virtualisation setting and set it to Enabled.</source>
-            <translation>వర్చువలైజేషన్ సెట్టింగ్‌ను కనుగొని, దాన్ని Enabledకు సెట్ చేయండి.</translation>
-        </message>
-        <message>
-            <source>Save and exit, usually with F10, and start this installer again.</source>
-            <translation>సేవ్ చేసి బయటకు రండి, సాధారణంగా F10తో, తర్వాత ఈ ఇన్‌స్టాలర్‌ను మళ్లీ ప్రారంభించండి.</translation>
-        </message>
-        <message>
-            <source>Starting the installer in UEFI mode</source>
-            <translation>ఇన్‌స్టాలర్‌ను UEFI మోడ్‌లో ప్రారంభించడం</translation>
-        </message>
-        <message>
-            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
-            <translation>ఈ ఇన్‌స్టాలర్ పాత పద్ధతిలో, అంటే legacy BIOS మోడ్‌లో ప్రారంభమైంది. Wild OS అలా కూడా చక్కగా ఇన్‌స్టాల్ అవుతుంది, కానీ యాంటీ-చీట్ ఉన్న గేమ్‌లకు PC ఆధునిక పద్ధతిలో, అంటే UEFIలో, సెక్యూర్ బూట్‌తో ప్రారంభం కావాలి.</translation>
-        </message>
-        <message>
-            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
-            <translation>USB స్టిక్‌ను ఉంచే కంప్యూటర్‌ను పునఃప్రారంభించండి. అది ప్రారంభమవుతున్నప్పుడు, బూట్ మెనూ కీని నొక్కండి: తరచుగా F12, F11, F8 లేదా Esc.</translation>
-        </message>
-        <message>
-            <source>Pick the USB stick's entry that starts with UEFI.</source>
-            <translation>USB స్టిక్ ఎంట్రీలలో UEFIతో మొదలయ్యేదాన్ని ఎంచుకోండి.</translation>
-        </message>
-        <message>
-            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
-            <translation>UEFI ఎంట్రీ లేకపోతే, ఫర్మ్‌వేర్ సెట్టింగ్‌లను తెరిచి (తరచుగా F2 లేదా Delete), CSM లేదా Legacy supportను ఆఫ్ చేసి, సేవ్ చేసి మళ్లీ ప్రయత్నించండి.</translation>
+            <source>Close</source>
+            <translation>మూసివేయి</translation>
         </message>
     </context>
     <context>
@@ -792,25 +867,6 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>LanguageWindow</name>
-        <message>
-            <source>Choose your language</source>
-            <translation>మీ భాషను ఎంచుకోండి</translation>
-        </message>
-        <message>
-            <source>Search languages</source>
-            <translation>భాషలను వెతుకు</translation>
-        </message>
-        <message>
-            <source>No language matches "%1"</source>
-            <translation>“%1”తో ఏ భాషా సరిపోలలేదు</translation>
-        </message>
-        <message>
-            <source>Done</source>
-            <translation>పూర్తయింది</translation>
-        </message>
-    </context>
-    <context>
         <name>LicenceWindow</name>
         <message>
             <source>GNU General Public License</source>
@@ -846,24 +902,16 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>PartitionRowsView</name>
-        <message>
-            <source>Keep as is</source>
-            <extracomment>On a partition this install leaves alone.</extracomment>
-            <translation>ఉన్నట్లే ఉంచు</translation>
-        </message>
-        <message>
-            <source>New</source>
-            <extracomment>On a partition that this install will make.</extracomment>
-            <translation>కొత్తది</translation>
-        </message>
-    </context>
-    <context>
         <name>PartitionSplitterWidget</name>
         <message>
             <source>%1 GB</source>
             <extracomment>A size. GB as people write it: Go in French, for instance.</extracomment>
             <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>Space kept for %1</source>
+            <extracomment>The name of a slider, for a screen reader. %1 is the other system (Windows).</extracomment>
+            <translation>%1 కోసం ఉంచే స్థలం</translation>
         </message>
     </context>
     <context>
@@ -969,15 +1017,10 @@ There was no output from the command.</source>
         </message>
     </context>
     <context>
-        <name>WSwitch</name>
+        <name>WCheck</name>
         <message>
-            <source>On</source>
-            <extracomment>The state of a switch.</extracomment>
-            <translation>ఆన్</translation>
-        </message>
-        <message>
-            <source>Off</source>
-            <translation>ఆఫ్</translation>
+            <source>Show me how</source>
+            <translation>ఎలాగో చూపించు</translation>
         </message>
     </context>
     <context>
@@ -987,40 +1030,8 @@ There was no output from the command.</source>
             <translation>ఈ PCలో ఇంకా ఏదీ మారలేదు.</translation>
         </message>
         <message>
-            <source>You can still replace Windows completely without changing anything.</source>
-            <translation>ఏదీ మార్చకుండానే మీరు ఇప్పటికీ Windowsను పూర్తిగా భర్తీ చేయవచ్చు.</translation>
-        </message>
-        <message>
-            <source>You can add more layouts later in Settings.</source>
-            <translation>మీరు తర్వాత సెట్టింగ్‌లలో మరిన్ని లేఅవుట్‌లను జోడించవచ్చు.</translation>
-        </message>
-        <message>
-            <source>Every partition must have a role before you can continue.</source>
-            <translation>కొనసాగించే ముందు ప్రతి విభజనకు ఒక పాత్ర ఉండాలి.</translation>
-        </message>
-        <message>
-            <source>Nothing changes on your disk until you press Install on the last step.</source>
-            <translation>చివరి దశలో మీరు “ఇన్‌స్టాల్ చేయి” నొక్కే వరకు మీ డిస్క్‌లో ఏదీ మారదు.</translation>
-        </message>
-        <message>
-            <source>You will create your account after the restart.</source>
-            <translation>పునఃప్రారంభం తర్వాత మీరు మీ ఖాతాను సృష్టిస్తారు.</translation>
-        </message>
-        <message>
             <source>Nothing has changed yet.</source>
             <translation>ఇంకా ఏదీ మారలేదు.</translation>
-        </message>
-        <message>
-            <source>Windows stays exactly as it was. You will choose which to start each time you switch on.</source>
-            <translation>Windows ఇంతకు ముందు ఉన్నట్లే ఉంటుంది. కంప్యూటర్ ఆన్ చేసిన ప్రతిసారీ ఏది ప్రారంభించాలో మీరు ఎంచుకుంటారు.</translation>
-        </message>
-        <message>
-            <source>Your other system stays exactly as it was. You will choose which to start each time you switch on.</source>
-            <translation>మీ ఇతర సిస్టమ్ ఇంతకు ముందు ఉన్నట్లే ఉంటుంది. కంప్యూటర్ ఆన్ చేసిన ప్రతిసారీ ఏది ప్రారంభించాలో మీరు ఎంచుకుంటారు.</translation>
-        </message>
-        <message>
-            <source>Keep this computer switched on until the install finishes.</source>
-            <translation>ఇన్‌స్టాల్ పూర్తయ్యే వరకు ఈ కంప్యూటర్‌ను ఆన్‌లో ఉంచండి.</translation>
         </message>
         <message>
             <source>Checking</source>
@@ -1030,10 +1041,6 @@ There was no output from the command.</source>
         <message>
             <source>Check again</source>
             <translation>మళ్లీ తనిఖీ చేయి</translation>
-        </message>
-        <message>
-            <source>Quit</source>
-            <translation>నిష్క్రమించు</translation>
         </message>
         <message>
             <source>Back</source>
@@ -1056,51 +1063,51 @@ There was no output from the command.</source>
             <translation>ఇన్‌స్టాలర్‌ను మూసివేయి</translation>
         </message>
         <message>
-            <source>Accept Microsoft's licence terms to set Windows up straight after install.</source>
-            <translation>ఇన్‌స్టాల్ అయిన వెంటనే Windowsను సెటప్ చేయడానికి Microsoft లైసెన్స్ నిబంధనలను అంగీకరించండి.</translation>
+            <source>You can still replace Windows without changing these.</source>
+            <translation>వీటిని మార్చకుండానే మీరు Windowsను భర్తీ చేయవచ్చు.</translation>
         </message>
         <message>
-            <source>Later, this is under Settings, Windows apps.</source>
-            <translation>తర్వాత ఇది సెట్టింగ్‌లు, Windows యాప్‌లు కింద ఉంటుంది.</translation>
+            <source>Accept Microsoft's terms to set Windows up straight after install.</source>
+            <translation>ఇన్‌స్టాల్ అయిన వెంటనే Windowsను సెటప్ చేయడానికి Microsoft నిబంధనలను అంగీకరించండి.</translation>
         </message>
         <message>
-            <source>Later, this is under Settings, Gaming.</source>
-            <translation>తర్వాత ఇది సెట్టింగ్‌లు, గేమింగ్ కింద ఉంటుంది.</translation>
+            <source>Later, this is in Settings under Windows apps.</source>
+            <translation>తర్వాత ఇది సెట్టింగ్‌లలో “Windows యాప్‌లు” కింద ఉంటుంది.</translation>
         </message>
         <message>
-            <source>Later, these are in the Store, under Wild OS.</source>
-            <translation>తర్వాత ఇవి Storeలో, Wild OS కింద ఉంటాయి.</translation>
+            <source>Later, this is in Settings under Gaming.</source>
+            <translation>తర్వాత ఇది సెట్టింగ్‌లలో “గేమింగ్” కింద ఉంటుంది.</translation>
         </message>
         <message>
-            <source>Anything you skip can be set up later in Settings.</source>
-            <translation>మీరు దాటవేసినవి ఏవైనా తర్వాత సెట్టింగ్‌లలో సెటప్ చేసుకోవచ్చు.</translation>
+            <source>Later, these are in the Store.</source>
+            <translation>తర్వాత ఇవి Storeలో ఉంటాయి.</translation>
         </message>
         <message>
-            <source>Choose how Wild OS should run to continue.</source>
-            <translation>కొనసాగించడానికి Wild OS ఎలా నడవాలో ఎంచుకోండి.</translation>
+            <source>Nothing changes on your disk until the last step.</source>
+            <translation>చివరి దశ వరకు మీ డిస్క్‌లో ఏదీ మారదు.</translation>
+        </message>
+        <message>
+            <source>You create your account after the restart.</source>
+            <translation>పునఃప్రారంభం తర్వాత మీరు మీ ఖాతాను సృష్టిస్తారు.</translation>
+        </message>
+        <message>
+            <source>You can leave it running and come back.</source>
+            <translation>దీన్ని నడుస్తూ ఉండనిచ్చి తర్వాత తిరిగి రావచ్చు.</translation>
+        </message>
+        <message>
+            <source>Save the key or write it down to carry on.</source>
+            <translation>కొనసాగడానికి కీని సేవ్ చేయండి లేదా రాసుకోండి.</translation>
+        </message>
+        <message>
+            <source>Start over</source>
+            <translation>మళ్లీ మొదలుపెట్టు</translation>
         </message>
     </context>
     <context>
         <name>calamares-sidebar</name>
         <message>
-            <source>Licence</source>
-            <translation>లైసెన్స్</translation>
-        </message>
-        <message>
-            <source>Before we start</source>
-            <translation>ప్రారంభించే ముందు</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>కీబోర్డ్</translation>
-        </message>
-        <message>
             <source>Where to install</source>
             <translation>ఎక్కడ ఇన్‌స్టాల్ చేయాలి</translation>
-        </message>
-        <message>
-            <source>Encryption</source>
-            <translation>ఎన్‌క్రిప్షన్</translation>
         </message>
         <message>
             <source>Install</source>
@@ -1142,183 +1149,143 @@ There was no output from the command.</source>
             <source>Apps</source>
             <translation>యాప్‌లు</translation>
         </message>
+        <message>
+            <source>Questions</source>
+            <translation>ప్రశ్నలు</translation>
+        </message>
+        <message>
+            <source>Language and keyboard</source>
+            <translation>భాష మరియు కీబోర్డ్</translation>
+        </message>
+        <message>
+            <source>Terms</source>
+            <translation>నిబంధనలు</translation>
+        </message>
+        <message>
+            <source>This PC</source>
+            <translation>ఈ PC</translation>
+        </message>
+        <message>
+            <source>Disk password</source>
+            <translation>డిస్క్ పాస్‌వర్డ్</translation>
+        </message>
     </context>
     <context>
         <name>check-computer</name>
         <message>
             <source>Windows is using BitLocker</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Windowsలో BitLocker ఆన్‌లో ఉంది</translation>
         </message>
         <message>
-            <source>BitLocker is Windows' own drive encryption. To make room for Wild OS we need to resize the Windows drive, which BitLocker blocks. Pause it in Windows for one restart; Windows switches it back on afterwards.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>BitLocker అనేది Windows సొంత డ్రైవ్ ఎన్‌క్రిప్షన్. Wild OSకు చోటు చేయడానికి మేము Windows డ్రైవ్ పరిమాణాన్ని మార్చాలి, దాన్ని BitLocker అడ్డుకుంటుంది. ఒక పునఃప్రారంభం కోసం దాన్ని Windowsలో తాత్కాలికంగా నిలిపివేయండి; ఆ తర్వాత Windows దాన్ని తిరిగి ఆన్ చేస్తుంది.</translation>
-        </message>
-        <message>
-            <source>Restart into Windows and open Settings</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>పునఃప్రారంభించి Windowsలోకి వెళ్లి Settings తెరవండి</translation>
-        </message>
-        <message>
-            <source>Go to Privacy and security, then Device encryption (or search "Manage BitLocker")</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Privacy &amp; security, ఆపై Device encryptionకు వెళ్లండి (లేదా “Manage BitLocker” కోసం వెతకండి)</translation>
-        </message>
-        <message>
-            <source>Choose Suspend protection, then restart back into this installer</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Suspend protection ఎంచుకుని, పునఃప్రారంభించి ఈ ఇన్‌స్టాలర్‌కు తిరిగి రండి</translation>
-        </message>
-        <message>
             <source>Windows Fast Startup is on</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Windows Fast Startup ఆన్‌లో ఉంది</translation>
         </message>
         <message>
-            <source>This Windows setting keeps Windows half-asleep, which can damage files you open from both systems. Turning it off makes Windows start a few seconds slower.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>ఈ Windows సెట్టింగ్ Windowsను సగం నిద్రలో ఉంచుతుంది, దీనివల్ల మీరు రెండు సిస్టమ్‌ల నుండి తెరిచే ఫైల్‌లు పాడవచ్చు. దీన్ని ఆఫ్ చేస్తే Windows కొన్ని సెకన్లు నెమ్మదిగా ప్రారంభమవుతుంది.</translation>
-        </message>
-        <message>
-            <source>In Windows, open Control Panel, then Power Options</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Windowsలో Control Panel తెరిచి, Power Optionsకు వెళ్లండి</translation>
-        </message>
-        <message>
-            <source>Choose "Choose what the power buttons do"</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>“Choose what the power buttons do” ఎంచుకోండి</translation>
-        </message>
-        <message>
-            <source>Untick "Turn on fast startup" and save</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>“Turn on fast startup” టిక్ తీసివేసి సేవ్ చేయండి</translation>
-        </message>
-        <message>
             <source>Secure Boot is on</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>సెక్యూర్ బూట్ ఆన్‌లో ఉంది</translation>
         </message>
         <message>
-            <source>Wild OS works with Secure Boot, so you can leave it on.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Wild OS సెక్యూర్ బూట్‌తో పని చేస్తుంది, కాబట్టి మీరు దాన్ని ఆన్‌లోనే ఉంచవచ్చు.</translation>
-        </message>
-        <message>
             <source>Running on battery</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>బ్యాటరీపై నడుస్తోంది</translation>
         </message>
         <message>
             <source>Plug the computer in before you install. If the battery runs out halfway, Wild OS will not start.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>ఇన్‌స్టాల్ చేసే ముందు కంప్యూటర్‌ను విద్యుత్‌కు కనెక్ట్ చేయండి. మధ్యలో బ్యాటరీ అయిపోతే, Wild OS ప్రారంభం కాదు.</translation>
         </message>
         <message>
             <source>Plugged in</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>విద్యుత్‌కు కనెక్ట్ చేయబడింది</translation>
         </message>
         <message>
-            <source>Keep it plugged in until setup finishes.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>సెటప్ పూర్తయ్యే వరకు విద్యుత్‌కు కనెక్ట్ చేసి ఉంచండి.</translation>
-        </message>
-        <message>
             <source>Windows did not shut down fully</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Windows పూర్తిగా షట్ డౌన్ కాలేదు</translation>
         </message>
         <message>
-            <source>The Windows drive was left in the middle of something, so it is not safe to resize it yet. Shutting Windows down properly sorts this out.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Windows డ్రైవ్ ఏదో పని మధ్యలో వదిలివేయబడింది, కాబట్టి దాని పరిమాణాన్ని ఇప్పుడే మార్చడం సురక్షితం కాదు. Windowsను సరిగ్గా షట్ డౌన్ చేస్తే ఇది సరవుతుంది.</translation>
-        </message>
-        <message>
-            <source>Start Windows and sign in</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Windowsను ప్రారంభించి సైన్ ఇన్ చేయండి</translation>
-        </message>
-        <message>
-            <source>Hold Shift while you choose Shut down</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Shut down ఎంచుకునేటప్పుడు Shift నొక్కి పట్టుకోండి</translation>
-        </message>
-        <message>
-            <source>Start this installer again</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>ఈ ఇన్‌స్టాలర్‌ను మళ్లీ ప్రారంభించండి</translation>
-        </message>
-        <message>
             <source>Enough space</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>తగినంత స్థలం ఉంది</translation>
         </message>
         <message>
             <source>%1 GB free on Windows (C:). Wild OS needs 40 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>Windows (C:)లో %1 GB ఖాళీ ఉంది. Wild OSకు 40 GB అవసరం.</translation>
         </message>
         <message>
             <source>Secure Boot is off</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>సెక్యూర్ బూట్ ఆఫ్‌లో ఉంది</translation>
         </message>
         <message>
             <source>Wild OS works either way. You don't need to change it.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>Wild OS రెండు విధాలుగానూ పని చేస్తుంది. మీరు దాన్ని మార్చాల్సిన అవసరం లేదు.</translation>
         </message>
         <message>
-            <source>This computer starts in legacy BIOS mode</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
-            <translation>ఈ కంప్యూటర్ లెగసీ BIOS మోడ్‌లో ప్రారంభమవుతుంది</translation>
-        </message>
-        <message>
             <source>Wild OS installs this way too. There is nothing to change.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>Wild OS ఈ విధంగా కూడా ఇన్‌స్టాల్ అవుతుంది. మార్చాల్సింది ఏమీ లేదు.</translation>
         </message>
         <message>
             <source>Windows (C:) is nearly full</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Windows (C:) దాదాపు నిండిపోయింది</translation>
         </message>
         <message>
             <source>Windows has %1 GB free. Wild OS needs 40 GB of it to sit alongside Windows.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>Windowsలో %1 GB ఖాళీ ఉంది. Windows పక్కన ఉండడానికి Wild OSకు అందులో 40 GB అవసరం.</translation>
         </message>
         <message>
-            <source>In Windows, open Settings, then System, then Storage</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Windowsలో Settings తెరిచి, System, ఆపై Storageకు వెళ్లండి</translation>
-        </message>
-        <message>
-            <source>Use Cleanup recommendations, or move big files to another drive</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Cleanup recommendations ఉపయోగించండి, లేదా పెద్ద ఫైల్‌లను మరొక డ్రైవ్‌కు తరలించండి</translation>
-        </message>
-        <message>
-            <source>Restart into this installer when there is 45 GB free</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>45 GB ఖాళీ అయినప్పుడు పునఃప్రారంభించి ఈ ఇన్‌స్టాలర్‌కు రండి</translation>
-        </message>
-        <message>
             <source>Your %1 GB disk has room. Wild OS needs 40 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>మీ %1 GB డిస్క్‌లో చోటు ఉంది. Wild OSకు 40 GB అవసరం.</translation>
         </message>
         <message>
             <source>Not enough space</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>తగినంత స్థలం లేదు</translation>
         </message>
         <message>
             <source>Wild OS needs a disk of at least 40 GB. The biggest one here has %1 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>Wild OSకు కనీసం 40 GB ఉన్న డిస్క్ అవసరం. ఇక్కడ ఉన్న అతిపెద్ద దానిలో %1 GB ఉంది.</translation>
+        </message>
+        <message>
+            <source>Windows' own drive encryption. Suspend it in Windows so its drive can be made smaller.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Windows సొంత డ్రైవ్ ఎన్‌క్రిప్షన్. దాని డ్రైవ్‌ను చిన్నది చేయడానికి వీలుగా దీన్ని Windowsలో తాత్కాలికంగా ఆపండి.</translation>
+        </message>
+        <message>
+            <source>It keeps Windows half asleep, which can damage files opened from another system.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>ఇది Windowsను సగం నిద్రలో ఉంచుతుంది, దానివల్ల వేరే సిస్టమ్ నుండి తెరిచిన ఫైల్‌లు పాడవచ్చు.</translation>
+        </message>
+        <message>
+            <source>Wild OS works with it, so leave it on.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Wild OS దీనితో పని చేస్తుంది, కాబట్టి దీన్ని ఆన్‌లోనే ఉంచండి.</translation>
+        </message>
+        <message>
+            <source>Keep it plugged in until the install finishes.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>ఇన్‌స్టాల్ పూర్తయ్యే వరకు విద్యుత్‌కు కనెక్ట్ చేసి ఉంచండి.</translation>
+        </message>
+        <message>
+            <source>Its drive is still marked as in use, so it can't be made smaller yet. Shut Windows down properly first.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>దాని డ్రైవ్ ఇంకా ఉపయోగంలో ఉన్నట్లు గుర్తించబడింది, కాబట్టి దాన్ని ఇప్పుడే చిన్నది చేయడం సాధ్యం కాదు. ముందుగా Windowsను సరిగ్గా షట్ డౌన్ చేయండి.</translation>
+        </message>
+        <message>
+            <source>This PC starts in legacy BIOS mode</source>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
+            <translation>ఈ PC లెగసీ BIOS మోడ్‌లో ప్రారంభమవుతుంది</translation>
         </message>
     </context>
     <context>
@@ -1328,16 +1295,8 @@ There was no output from the command.</source>
             <translation>మీ ఫైల్‌లను రక్షించుకోండి</translation>
         </message>
         <message>
-            <source>Wild OS encrypts the whole of its disk space. You will type this password each time the computer starts, before anything else loads.</source>
-            <translation>Wild OS డిస్క్‌లోని తన మొత్తం స్థలాన్ని ఎన్‌క్రిప్ట్ చేస్తుంది. కంప్యూటర్ ప్రారంభమైన ప్రతిసారీ, మరేదీ లోడ్ కాకముందే మీరు ఈ పాస్‌వర్డ్‌ను టైప్ చేస్తారు.</translation>
-        </message>
-        <message>
             <source>Disk password</source>
             <translation>డిస్క్ పాస్‌వర్డ్</translation>
-        </message>
-        <message>
-            <source>Use at least 8 characters</source>
-            <translation>కనీసం 8 అక్షరాలు ఉపయోగించండి</translation>
         </message>
         <message>
             <source>Too short</source>
@@ -1381,24 +1340,40 @@ There was no output from the command.</source>
             <translation>రికవరీ కీని సృష్టించు</translation>
         </message>
         <message>
-            <source>A one-off code to save or write down, in case you ever forget the password. Recommended.</source>
-            <translation>మీరు ఎప్పుడైనా పాస్‌వర్డ్ మరచిపోతే ఉపయోగపడేలా, సేవ్ చేసుకోవడానికి లేదా రాసుకోవడానికి ఒక్కసారి ఇచ్చే కోడ్. సిఫార్సు చేయబడింది.</translation>
+            <source>Wild OS locks its part of the disk with a password you type each time the PC starts.</source>
+            <translation>Wild OS డిస్క్‌లోని తన భాగాన్ని ఒక పాస్‌వర్డ్‌తో లాక్ చేస్తుంది, PC ప్రారంభమైన ప్రతిసారీ మీరు దాన్ని టైప్ చేస్తారు.</translation>
         </message>
         <message>
-            <source>Don't encrypt</source>
-            <translation>ఎన్‌క్రిప్ట్ చేయవద్దు</translation>
+            <source>Encrypt this disk</source>
+            <translation>ఈ డిస్క్‌ను ఎన్‌క్రిప్ట్ చేయి</translation>
         </message>
         <message>
-            <source>Faster to start, but anyone who gets hold of this computer or its disk can read your files. Not recommended.</source>
-            <translation>వేగంగా ప్రారంభమవుతుంది, కానీ ఈ కంప్యూటర్ లేదా దాని డిస్క్ ఎవరి చేతికి చిక్కినా వారు మీ ఫైల్‌లను చదవగలరు. సిఫార్సు చేయబడదు.</translation>
+            <source>Recommended. Without the password, nobody can read what is on it.</source>
+            <translation>సిఫార్సు చేయబడింది. పాస్‌వర్డ్ లేకుండా, ఇందులో ఉన్న వాటిని ఎవరూ చదవలేరు.</translation>
         </message>
         <message>
-            <source>Your files will not be encrypted. Anyone who has this computer, or takes its disk out, can read them.</source>
-            <translation>మీ ఫైల్‌లు ఎన్‌క్రిప్ట్ చేయబడవు. ఈ కంప్యూటర్ ఎవరి దగ్గర ఉన్నా, లేదా దాని డిస్క్‌ను ఎవరు బయటకు తీసినా, వారు వాటిని చదవగలరు.</translation>
+            <source>Anyone who has this PC, or takes its disk out, can read your files.</source>
+            <translation>ఈ PC ఎవరి దగ్గర ఉన్నా, లేదా దాని డిస్క్‌ను ఎవరు బయటకు తీసినా, వారు మీ ఫైల్‌లను చదవగలరు.</translation>
         </message>
         <message>
-            <source>If you lose both the password and the recovery key, nobody can get your files back, not even us. That's what keeps them safe.</source>
-            <translation>మీరు పాస్‌వర్డ్, రికవరీ కీ రెండింటినీ పోగొట్టుకుంటే, మీ ఫైల్‌లను ఎవరూ తిరిగి తీసుకురాలేరు, మేము కూడా తీసుకురాలేము. అదే వాటిని సురక్షితంగా ఉంచుతుంది.</translation>
+            <source>Use at least 8 characters.</source>
+            <translation>కనీసం 8 అక్షరాలను ఉపయోగించండి.</translation>
+        </message>
+        <message>
+            <source>A spare way in if you forget the password. You save it or write it down at the end.</source>
+            <translation>పాస్‌వర్డ్ మరచిపోతే లోపలికి వెళ్లడానికి అదనపు మార్గం. చివరిలో మీరు దీన్ని సేవ్ చేస్తారు లేదా రాసుకుంటారు.</translation>
+        </message>
+        <message>
+            <source>If you lose both the password and the recovery key, nobody can get your files back, not even us.</source>
+            <translation>మీరు పాస్‌వర్డ్, రికవరీ కీ రెండింటినీ పోగొట్టుకుంటే, మీ ఫైల్‌లను ఎవరూ తిరిగి తీసుకురాలేరు, మేము కూడా తీసుకురాలేము.</translation>
+        </message>
+        <message>
+            <source>If you lose the password, nobody can get your files back, not even us.</source>
+            <translation>మీరు పాస్‌వర్డ్‌ను పోగొట్టుకుంటే, మీ ఫైల్‌లను ఎవరూ తిరిగి తీసుకురాలేరు, మేము కూడా తీసుకురాలేము.</translation>
+        </message>
+        <message>
+            <source>You can't turn encryption on later without installing again.</source>
+            <translation>మళ్లీ ఇన్‌స్టాల్ చేయకుండా మీరు తర్వాత ఎన్‌క్రిప్షన్‌ను ఆన్ చేయలేరు.</translation>
         </message>
     </context>
     <context>
@@ -1408,24 +1383,8 @@ There was no output from the command.</source>
             <translation>Wild OS ఇన్‌స్టాల్ అయింది</translation>
         </message>
         <message>
-            <source>Restart now. Next you'll create your account and join Wi-Fi.</source>
-            <translation>ఇప్పుడే పునఃప్రారంభించండి. తర్వాత మీరు మీ ఖాతాను సృష్టించి, Wi-Fiకి కనెక్ట్ అవుతారు.</translation>
-        </message>
-        <message>
-            <source>Remove the USB stick, then restart. Next you'll create your account, join Wi-Fi and bring your files across.</source>
-            <translation>USB స్టిక్‌ను తీసివేసి, పునఃప్రారంభించండి. తర్వాత మీరు మీ ఖాతాను సృష్టించి, Wi-Fiకి కనెక్ట్ అయి, మీ ఫైల్‌లను తీసుకువస్తారు.</translation>
-        </message>
-        <message>
-            <source>Remove the USB stick, then restart. Next you'll create your account and join Wi-Fi.</source>
-            <translation>USB స్టిక్‌ను తీసివేసి, పునఃప్రారంభించండి. తర్వాత మీరు మీ ఖాతాను సృష్టించి, Wi-Fiకి కనెక్ట్ అవుతారు.</translation>
-        </message>
-        <message>
             <source>Your recovery key</source>
             <translation>మీ రికవరీ కీ</translation>
-        </message>
-        <message>
-            <source>It unlocks the disk if you forget your disk password. This is the only time it is shown, and it is not kept on this computer.</source>
-            <translation>మీరు మీ డిస్క్ పాస్‌వర్డ్ మరచిపోతే ఇది డిస్క్‌ను అన్‌లాక్ చేస్తుంది. ఇది ఈ ఒక్కసారి మాత్రమే చూపబడుతుంది, ఈ కంప్యూటర్‌లో ఉంచబడదు.</translation>
         </message>
         <message>
             <source>Save to a USB stick</source>
@@ -1436,42 +1395,8 @@ There was no output from the command.</source>
             <translation>నేను రాసుకున్నాను</translation>
         </message>
         <message>
-            <source>Plug in a USB stick, then press Look again.</source>
-            <translation>USB స్టిక్‌ను ప్లగ్ చేసి, “మళ్లీ వెతుకు” నొక్కండి.</translation>
-        </message>
-        <message>
-            <source>Save it on:</source>
-            <extracomment>Followed by a button for each USB drive.</extracomment>
-            <translation>దీనిలో సేవ్ చేయి:</translation>
-        </message>
-        <message>
-            <source>%1 (%2)</source>
-            <extracomment>The name of a USB drive and its size.</extracomment>
-            <translation>%1 (%2)</translation>
-        </message>
-        <message>
             <source>Look again</source>
             <translation>మళ్లీ వెతుకు</translation>
-        </message>
-        <message>
-            <source>Cancel</source>
-            <translation>రద్దు చేయి</translation>
-        </message>
-        <message>
-            <source>When the computer starts you'll see a menu to choose Wild OS or Windows.</source>
-            <translation>కంప్యూటర్ ప్రారంభమైనప్పుడు Wild OS లేదా Windowsను ఎంచుకోవడానికి ఒక మెనూ కనిపిస్తుంది.</translation>
-        </message>
-        <message>
-            <source>When the computer starts you'll see a menu to choose Wild OS or your other system.</source>
-            <translation>కంప్యూటర్ ప్రారంభమైనప్పుడు Wild OS లేదా మీ ఇతర సిస్టమ్‌ను ఎంచుకోవడానికి ఒక మెనూ కనిపిస్తుంది.</translation>
-        </message>
-        <message>
-            <source>You wrote down your recovery key. Keep it somewhere other than this computer.</source>
-            <translation>మీరు మీ రికవరీ కీని రాసుకున్నారు. దాన్ని ఈ కంప్యూటర్ కాకుండా వేరే చోట ఉంచండి.</translation>
-        </message>
-        <message>
-            <source>Your recovery key was saved. Keep it somewhere other than this computer.</source>
-            <translation>మీ రికవరీ కీ సేవ్ చేయబడింది. దాన్ని ఈ కంప్యూటర్ కాకుండా వేరే చోట ఉంచండి.</translation>
         </message>
         <message>
             <source>The recovery key could not be added, so only your disk password unlocks the disk.</source>
@@ -1482,12 +1407,109 @@ There was no output from the command.</source>
             <translation>ఇన్‌స్టాల్ పూర్తి కాలేదు</translation>
         </message>
         <message>
-            <source>Something went wrong partway through. The details below show where it stopped.</source>
-            <translation>మధ్యలో ఏదో తప్పు జరిగింది. అది ఎక్కడ ఆగిందో కింది వివరాలు చూపిస్తాయి.</translation>
+            <source>One thing before you restart. Keep this key somewhere other than this PC.</source>
+            <translation>పునఃప్రారంభించే ముందు ఒక విషయం. ఈ కీని ఈ PCలో కాకుండా వేరే చోట ఉంచండి.</translation>
         </message>
         <message>
-            <source>A full log is saved as installation.log in the live session's Home folder.</source>
-            <translation>పూర్తి లాగ్ లైవ్ సెషన్ హోమ్ ఫోల్డర్‌లో installation.log పేరుతో సేవ్ చేయబడింది.</translation>
+            <source>Restart now. Next you create your account and join Wi-Fi.</source>
+            <translation>ఇప్పుడు పునఃప్రారంభించండి. తర్వాత మీరు మీ ఖాతాను సృష్టించి, Wi-Fiకి కనెక్ట్ అవుతారు.</translation>
+        </message>
+        <message>
+            <source>Take the USB stick out, then restart. Next you create your account, join Wi-Fi and bring your files across.</source>
+            <translation>USB స్టిక్‌ను తీసివేసి, పునఃప్రారంభించండి. తర్వాత మీరు మీ ఖాతాను సృష్టించి, Wi-Fiకి కనెక్ట్ అయి, మీ ఫైల్‌లను తీసుకువస్తారు.</translation>
+        </message>
+        <message>
+            <source>Take the USB stick out, then restart. Next you create your account and join Wi-Fi.</source>
+            <translation>USB స్టిక్‌ను తీసివేసి, పునఃప్రారంభించండి. తర్వాత మీరు మీ ఖాతాను సృష్టించి, Wi-Fiకి కనెక్ట్ అవుతారు.</translation>
+        </message>
+        <message>
+            <source>It unlocks the disk if you forget your password. This is the only time it is shown.</source>
+            <translation>మీరు మీ పాస్‌వర్డ్ మరచిపోతే ఇది డిస్క్‌ను అన్‌లాక్ చేస్తుంది. ఇది ఈ ఒక్కసారి మాత్రమే చూపబడుతుంది.</translation>
+        </message>
+        <message>
+            <source>%1, plugged in</source>
+            <extracomment>Beside the name of a USB stick. %1 is its size.</extracomment>
+            <translation>%1, ప్లగ్ చేయబడింది</translation>
+        </message>
+        <message>
+            <source>Save here</source>
+            <translation>ఇక్కడ సేవ్ చేయి</translation>
+        </message>
+        <message>
+            <source>No USB stick found</source>
+            <translation>USB స్టిక్ ఏదీ కనబడలేదు</translation>
+        </message>
+        <message>
+            <source>Plug one in, other than the one Wild OS is on, then press Look again.</source>
+            <translation>Wild OS ఉన్నది కాకుండా వేరే USB స్టిక్‌ను ప్లగ్ చేసి, “మళ్లీ వెతుకు” నొక్కండి.</translation>
+        </message>
+        <message>
+            <source>You wrote down your recovery key.</source>
+            <translation>మీరు మీ రికవరీ కీని రాసుకున్నారు.</translation>
+        </message>
+        <message>
+            <source>Your recovery key was saved to the USB stick.</source>
+            <translation>మీ రికవరీ కీ USB స్టిక్‌లో సేవ్ చేయబడింది.</translation>
+        </message>
+        <message>
+            <source>When the PC starts, a menu lets you choose Wild OS or Windows.</source>
+            <translation>PC ప్రారంభమైనప్పుడు, Wild OS లేదా Windowsను ఎంచుకోవడానికి ఒక మెనూ కనిపిస్తుంది.</translation>
+        </message>
+        <message>
+            <source>When the PC starts, a menu lets you choose Wild OS or your other system.</source>
+            <translation>PC ప్రారంభమైనప్పుడు, Wild OS లేదా మీ మరో సిస్టమ్‌ను ఎంచుకోవడానికి ఒక మెనూ కనిపిస్తుంది.</translation>
+        </message>
+        <message>
+            <source>It stopped while preparing the disk. Nothing was added to the start-up menu.</source>
+            <translation>డిస్క్‌ను సిద్ధం చేస్తున్నప్పుడు ఇన్‌స్టాల్ ఆగిపోయింది. ప్రారంభ మెనూకు ఏదీ జోడించబడలేదు.</translation>
+        </message>
+        <message>
+            <source>It stopped while locking the disk with your password. Nothing was added to the start-up menu.</source>
+            <translation>మీ పాస్‌వర్డ్‌తో డిస్క్‌ను లాక్ చేస్తున్నప్పుడు ఇన్‌స్టాల్ ఆగిపోయింది. ప్రారంభ మెనూకు ఏదీ జోడించబడలేదు.</translation>
+        </message>
+        <message>
+            <source>It stopped while copying system files. Nothing was added to the start-up menu.</source>
+            <translation>సిస్టమ్ ఫైల్‌లను కాపీ చేస్తున్నప్పుడు ఇన్‌స్టాల్ ఆగిపోయింది. ప్రారంభ మెనూకు ఏదీ జోడించబడలేదు.</translation>
+        </message>
+        <message>
+            <source>It stopped while applying your choices. Nothing was added to the start-up menu.</source>
+            <translation>మీ ఎంపికలను వర్తింపజేస్తున్నప్పుడు ఇన్‌స్టాల్ ఆగిపోయింది. ప్రారంభ మెనూకు ఏదీ జోడించబడలేదు.</translation>
+        </message>
+        <message>
+            <source>It stopped while setting up the start-up menu.</source>
+            <translation>ప్రారంభ మెనూను సెటప్ చేస్తున్నప్పుడు ఇన్‌స్టాల్ ఆగిపోయింది.</translation>
+        </message>
+        <message>
+            <source>What went wrong</source>
+            <translation>ఏం తప్పు జరిగింది</translation>
+        </message>
+        <message>
+            <source>What to try</source>
+            <translation>ఏం ప్రయత్నించాలి</translation>
+        </message>
+        <message>
+            <source>Use a different USB port, or make the stick again on another computer, then start over.</source>
+            <translation>వేరే USB పోర్ట్‌ను ఉపయోగించండి, లేదా మరో కంప్యూటర్‌లో స్టిక్‌ను మళ్లీ తయారు చేసి, మొదటి నుండి ప్రారంభించండి.</translation>
+        </message>
+        <message>
+            <source>Start over. If it stops in the same place, ask for help at wildos.io and send the log.</source>
+            <translation>మొదటి నుండి ప్రారంభించండి. అదే చోట ఆగిపోతే, wildos.ioలో సహాయం అడిగి లాగ్‌ను పంపండి.</translation>
+        </message>
+        <message>
+            <source>Full details</source>
+            <translation>పూర్తి వివరాలు</translation>
+        </message>
+        <message>
+            <source>Saved as installation.log in the Home folder of this session.</source>
+            <translation>ఈ సెషన్ హోమ్ ఫోల్డర్‌లో installation.log పేరుతో సేవ్ చేయబడింది.</translation>
+        </message>
+        <message>
+            <source>The log says what the installer did, step by step.</source>
+            <translation>ఇన్‌స్టాలర్ ఏమి చేసిందో లాగ్ దశలవారీగా చెబుతుంది.</translation>
+        </message>
+        <message>
+            <source>Open the log</source>
+            <translation>లాగ్‌ను తెరువు</translation>
         </message>
     </context>
     <context>
@@ -1549,41 +1571,49 @@ There was no output from the command.</source>
     <context>
         <name>keyboardq</name>
         <message>
-            <source>Choose your keyboard</source>
-            <translation>మీ కీబోర్డ్‌ను ఎంచుకోండి</translation>
-        </message>
-        <message>
-            <source>We picked this from your language. Try typing below to check it matches the keys on your keyboard.</source>
-            <translation>మీ భాష ఆధారంగా మేము దీన్ని ఎంచుకున్నాము. ఇది మీ కీబోర్డ్‌లోని కీలతో సరిపోలుతుందో లేదో చూడడానికి కింద టైప్ చేసి చూడండి.</translation>
-        </message>
-        <message>
-            <source>Detected from your language</source>
-            <translation>మీ భాష నుండి గుర్తించబడింది</translation>
-        </message>
-        <message>
-            <source>For Apple keyboards</source>
-            <translation>Apple కీబోర్డ్‌ల కోసం</translation>
-        </message>
-        <message>
             <source>Search layouts</source>
             <translation>లేఅవుట్‌లను వెతుకు</translation>
-        </message>
-        <message>
-            <source>Search keyboard layouts</source>
-            <translation>కీబోర్డ్ లేఅవుట్‌లను వెతుకు</translation>
         </message>
         <message>
             <source>No layout matches "%1"</source>
             <translation>“%1”తో ఏ లేఅవుటూ సరిపోలలేదు</translation>
         </message>
         <message>
-            <source>Try it</source>
-            <translation>ప్రయత్నించండి</translation>
+            <source>Choose your language and keyboard</source>
+            <translation>మీ భాషను, కీబోర్డ్‌ను ఎంచుకోండి</translation>
         </message>
         <message>
-            <source>Type here, for example %1</source>
+            <source>Wild OS uses these from now on, and after it is installed.</source>
+            <translation>Wild OS ఇప్పటి నుండి వీటినే ఉపయోగిస్తుంది, ఇన్‌స్టాల్ అయిన తర్వాత కూడా.</translation>
+        </message>
+        <message>
+            <source>Language</source>
+            <translation>భాష</translation>
+        </message>
+        <message>
+            <source>Search languages</source>
+            <translation>భాషలను వెతుకు</translation>
+        </message>
+        <message>
+            <source>No language matches "%1"</source>
+            <translation>“%1”తో ఏ భాషా సరిపోలలేదు</translation>
+        </message>
+        <message>
+            <source>Keyboard</source>
+            <translation>కీబోర్డ్</translation>
+        </message>
+        <message>
+            <source>Try your keys</source>
+            <translation>మీ కీలను ప్రయత్నించండి</translation>
+        </message>
+        <message>
+            <source>Type a few letters and symbols, for example %1</source>
             <extracomment>%1 is a few characters whose keys differ between layouts.</extracomment>
-            <translation>ఇక్కడ టైప్ చేయండి, ఉదాహరణకు %1</translation>
+            <translation>కొన్ని అక్షరాలు, చిహ్నాలు టైప్ చేయండి, ఉదాహరణకు %1</translation>
+        </message>
+        <message>
+            <source>Your disk password is typed with this keyboard, so check the symbols you use in it.</source>
+            <translation>మీ డిస్క్ పాస్‌వర్డ్‌ను ఈ కీబోర్డ్‌తోనే టైప్ చేస్తారు, కాబట్టి అందులో మీరు ఉపయోగించే చిహ్నాలను సరిచూసుకోండి.</translation>
         </message>
     </context>
     <context>
@@ -1593,21 +1623,8 @@ There was no output from the command.</source>
             <translation>స్వేచ్ఛా సాఫ్ట్‌వేర్, ఎలాంటి వారంటీ లేదు</translation>
         </message>
         <message>
-            <source>Wild OS is free and open source. Please read what that means before you install it.</source>
-            <translation>Wild OS స్వేచ్ఛా, ఓపెన్ సోర్స్ సాఫ్ట్‌వేర్. దీన్ని ఇన్‌స్టాల్ చేసే ముందు దాని అర్థం ఏమిటో దయచేసి చదవండి.</translation>
-        </message>
-        <message>
-            <source>Language, %1</source>
-            <extracomment>Read out by a screen reader for the button that changes the language; %1 is the one in use.</extracomment>
-            <translation>భాష, %1</translation>
-        </message>
-        <message>
             <source>Yours to use, copy, change and share</source>
             <translation>ఉపయోగించడానికి, కాపీ చేయడానికి, మార్చడానికి, పంచుకోవడానికి మీది</translation>
-        </message>
-        <message>
-            <source>Wild OS is released under the GNU General Public License, version 3 or later. There is no fee and no account.</source>
-            <translation>Wild OS, GNU జనరల్ పబ్లిక్ లైసెన్స్, వెర్షన్ 3 లేదా తర్వాతి వెర్షన్ కింద విడుదల చేయబడింది. రుసుము లేదు, ఖాతా అవసరం లేదు.</translation>
         </message>
         <message>
             <source>It comes as it is, with no warranty</source>
@@ -1622,10 +1639,6 @@ There was no output from the command.</source>
             <translation>దీన్ని తయారు చేసేవారు బాధ్యులు కారు</translation>
         </message>
         <message>
-            <source>If something goes wrong, including lost files, lost work or a PC that will not start, the Wild OS project and its contributors are not responsible, as far as the law allows.</source>
-            <translation>పోయిన ఫైల్‌లు, పోయిన పని లేదా ప్రారంభం కాని PCతో సహా ఏదైనా తప్పు జరిగితే, చట్టం అనుమతించినంత వరకు Wild OS ప్రాజెక్ట్ మరియు దాని సహకారులు బాధ్యులు కారు.</translation>
-        </message>
-        <message>
             <source>Back up before you carry on</source>
             <translation>కొనసాగే ముందు బ్యాకప్ తీసుకోండి</translation>
         </message>
@@ -1638,12 +1651,24 @@ There was no output from the command.</source>
             <translation>పూర్తి లైసెన్స్ చదవండి</translation>
         </message>
         <message>
-            <source>Other software keeps its own terms: Brave, hardware drivers and anything you add from the Store. Windows mode needs your own Windows licence and Microsoft's terms.</source>
-            <translation>ఇతర సాఫ్ట్‌వేర్‌కు దాని సొంత నిబంధనలు ఉంటాయి: Brave, హార్డ్‌వేర్ డ్రైవర్‌లు మరియు Store నుండి మీరు జోడించే ఏదైనా. Windows మోడ్‌కు మీ సొంత Windows లైసెన్స్ అవసరం, Microsoft నిబంధనలు వర్తిస్తాయి.</translation>
+            <source>Wild OS is free and open source. Here is what that means before you install it.</source>
+            <translation>Wild OS ఉచితం మరియు ఓపెన్ సోర్స్. ఇన్‌స్టాల్ చేసే ముందు దాని అర్థం ఏమిటో ఇక్కడ చూడండి.</translation>
         </message>
         <message>
-            <source>I have read this. I accept that Wild OS comes with no warranty and that I install it at my own risk.</source>
-            <translation>నేను దీన్ని చదివాను. Wild OS ఎలాంటి వారంటీ లేకుండా వస్తుందని, దీన్ని నా సొంత బాధ్యతపై ఇన్‌స్టాల్ చేస్తున్నానని అంగీకరిస్తున్నాను.</translation>
+            <source>Released under the GNU General Public License, version 3 or later. No fee and no account.</source>
+            <translation>GNU General Public License, వెర్షన్ 3 లేదా తర్వాతి వెర్షన్ కింద విడుదల చేయబడింది. రుసుము లేదు, ఖాతా లేదు.</translation>
+        </message>
+        <message>
+            <source>If files or work are lost or a PC will not start, the project and its contributors are not responsible, as far as the law allows.</source>
+            <translation>ఫైల్‌లు లేదా పని పోయినా, లేదా ఏదైనా PC ప్రారంభం కాకపోయినా, చట్టం అనుమతించినంత మేరకు, ప్రాజెక్ట్ మరియు దాని సహకారులు బాధ్యులు కారు.</translation>
+        </message>
+        <message>
+            <source>I accept that Wild OS comes with no warranty and that I install it at my own risk.</source>
+            <translation>Wild OS ఎలాంటి వారంటీ లేకుండా వస్తుందని, దీన్ని నా సొంత బాధ్యతపై ఇన్‌స్టాల్ చేస్తున్నానని అంగీకరిస్తున్నాను.</translation>
+        </message>
+        <message>
+            <source>Other software keeps its own terms: Brave, hardware drivers and anything you add from the Store. Windows programs need your own Windows licence and Microsoft's terms.</source>
+            <translation>ఇతర సాఫ్ట్‌వేర్‌కు దాని సొంత నిబంధనలు ఉంటాయి: Brave, హార్డ్‌వేర్ డ్రైవర్‌లు, మీరు Store నుండి జోడించే ఏదైనా. Windows ప్రోగ్రామ్‌లకు మీ సొంత Windows లైసెన్స్ మరియు Microsoft నిబంధనలు అవసరం.</translation>
         </message>
     </context>
     <context>
@@ -1685,10 +1710,6 @@ There was no output from the command.</source>
             <translation>యాప్‌లు</translation>
         </message>
         <message>
-            <source>A few questions. Any answer can be changed later in Settings.</source>
-            <translation>కొన్ని ప్రశ్నలు. ఏ సమాధానాన్నైనా తర్వాత సెట్టింగ్‌లలో మార్చుకోవచ్చు.</translation>
-        </message>
-        <message>
             <source>A real copy of Windows runs out of sight. Its programs appear in Start like any other app.</source>
             <translation>Windows యొక్క నిజమైన కాపీ కనిపించకుండా నడుస్తుంది. దాని ప్రోగ్రామ్‌లు ఇతర యాప్‌లలాగే ప్రారంభం మెనూలో కనిపిస్తాయి.</translation>
         </message>
@@ -1697,24 +1718,12 @@ There was no output from the command.</source>
             <translation>మీ గేమ్‌లు ఎక్కడి నుండి వస్తాయో ఎంచుకోండి. Wild OS వాటిని ఇన్‌స్టాల్ చేసి, వాటికి కావలసినవి ఆన్ చేస్తుంది.</translation>
         </message>
         <message>
-            <source>Untick anything you don't want. It all stays in the Store.</source>
-            <translation>మీకు వద్దనుకున్న వాటికి టిక్ తీసివేయండి. అన్నీ Storeలో అందుబాటులోనే ఉంటాయి.</translation>
-        </message>
-        <message>
             <source>Do you want to run Windows programs?</source>
             <translation>మీరు Windows ప్రోగ్రామ్‌లను నడపాలనుకుంటున్నారా?</translation>
         </message>
         <message>
-            <source>Microsoft Office and other Windows programs open beside your other apps, using a real copy of Windows kept in the background.</source>
-            <translation>Microsoft Office మరియు ఇతర Windows ప్రోగ్రామ్‌లు మీ ఇతర యాప్‌ల పక్కనే తెరుచుకుంటాయి. దీని కోసం Windows యొక్క నిజమైన కాపీ బ్యాక్‌గ్రౌండ్‌లో ఉంటుంది.</translation>
-        </message>
-        <message>
             <source>This PC has %1 GB of memory and this needs 8 GB, so it can't be turned on here.</source>
             <translation>ఈ PCలో %1 GB మెమరీ ఉంది, దీనికి 8 GB అవసరం, కాబట్టి దీన్ని ఇక్కడ ఆన్ చేయడం కుదరదు.</translation>
-        </message>
-        <message>
-            <source>Takes about 45 GB of disk, 8 GB of memory and a Windows 11 Pro licence.</source>
-            <translation>దాదాపు 45 GB డిస్క్, 8 GB మెమరీ మరియు Windows 11 Pro లైసెన్స్ అవసరం.</translation>
         </message>
         <message>
             <source>Do you want to play games?</source>
@@ -1725,36 +1734,12 @@ There was no output from the command.</source>
             <translation>ఈ PCని Steam కోసం సెటప్ చేస్తుంది. చాలా Windows గేమ్‌లు ఇక్కడ Windows లేకుండానే నడుస్తాయి.</translation>
         </message>
         <message>
-            <source>Takes a few minutes after install, plus disk space for the games.</source>
-            <translation>ఇన్‌స్టాల్ తర్వాత కొన్ని నిమిషాలు పడుతుంది, గేమ్‌ల కోసం డిస్క్ స్థలం కూడా కావాలి.</translation>
-        </message>
-        <message>
-            <source>Do you want the Wild OS apps?</source>
-            <translation>మీకు Wild OS యాప్‌లు కావాలా?</translation>
-        </message>
-        <message>
-            <source>Wild OS comes with its own office apps: Write for documents, Tables for spreadsheets and Slides for presentations, plus Mail, Calendar and Notes. Music, Videos, PDF and Capture come either way.</source>
-            <translation>Wild OSకు సొంత ఆఫీస్ యాప్‌లు ఉన్నాయి: పత్రాల కోసం Write, స్ప్రెడ్‌షీట్‌ల కోసం Tables, ప్రెజెంటేషన్‌ల కోసం Slides, వాటితో పాటు మెయిల్, క్యాలెండర్ మరియు గమనికలు. సంగీతం, వీడియోలు, PDF మరియు క్యాప్చర్ ఎలాగైనా వస్తాయి.</translation>
-        </message>
-        <message>
-            <source>Yes, all of them</source>
-            <translation>అవును, అన్నీ</translation>
-        </message>
-        <message>
             <source>Let me choose</source>
             <translation>నేనే ఎంచుకుంటాను</translation>
         </message>
         <message>
-            <source>No, keep it bare</source>
-            <translation>వద్దు, ముఖ్యమైనవే ఉంచు</translation>
-        </message>
-        <message>
             <source>Which browser do you want?</source>
             <translation>మీకు ఏ బ్రౌజర్ కావాలి?</translation>
-        </message>
-        <message>
-            <source>Brave is built in and blocks adverts and trackers. Any other is installed when you first sign in and becomes your default.</source>
-            <translation>Brave ముందే ఉంది, ప్రకటనలను మరియు ట్రాకర్‌లను అడ్డుకుంటుంది. వేరేది ఎంచుకుంటే, మీరు మొదటిసారి సైన్ ఇన్ చేసినప్పుడు అది ఇన్‌స్టాల్ అయి మీ డిఫాల్ట్ అవుతుంది.</translation>
         </message>
         <message>
             <source>How should Wild OS run?</source>
@@ -1801,10 +1786,6 @@ There was no output from the command.</source>
             <translation>ఈ PC ఫర్మ్‌వేర్‌లో ఆఫ్‌లో ఉంది. ముందుగా దాన్ని ఆన్ చేయాలి, ఒక నిమిషం పడుతుంది.</translation>
         </message>
         <message>
-            <source>Show me how</source>
-            <translation>ఎలాగో చూపించు</translation>
-        </message>
-        <message>
             <source>Windows licence</source>
             <translation>Windows లైసెన్స్</translation>
         </message>
@@ -1819,18 +1800,6 @@ There was no output from the command.</source>
         <message>
             <source>This PC came with a Windows licence, so it is used. If it is for Windows Home, you will be asked for a Windows 11 Pro key during setup.</source>
             <translation>ఈ PC Windows లైసెన్స్‌తో వచ్చింది, కాబట్టి దాన్నే ఉపయోగిస్తాం. అది Windows Home కోసం అయితే, సెటప్ సమయంలో మిమ్మల్ని Windows 11 Pro కీ అడుగుతుంది.</translation>
-        </message>
-        <message>
-            <source>No Windows licence was found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
-            <translation>ఈ PCలో Windows లైసెన్స్ ఏదీ కనబడలేదు. సెటప్ సమయంలో మిమ్మల్ని Windows 11 Pro కీ అడుగుతుంది.</translation>
-        </message>
-        <message>
-            <source>Disk space</source>
-            <translation>డిస్క్ స్థలం</translation>
-        </message>
-        <message>
-            <source>About 45 GB, so give Wild OS at least 85 GB when you choose where to install.</source>
-            <translation>దాదాపు 45 GB, కాబట్టి ఎక్కడ ఇన్‌స్టాల్ చేయాలో ఎంచుకునేటప్పుడు Wild OSకు కనీసం 85 GB ఇవ్వండి.</translation>
         </message>
         <message>
             <source>Your choices</source>
@@ -1865,20 +1834,8 @@ There was no output from the command.</source>
             <translation>నేను తర్వాత ప్రారంభిస్తాను</translation>
         </message>
         <message>
-            <source>I accept Microsoft's licence terms for Windows 11</source>
-            <translation>Windows 11 కోసం Microsoft లైసెన్స్ నిబంధనలను నేను అంగీకరిస్తున్నాను</translation>
-        </message>
-        <message>
             <source>I accept Microsoft's licence terms for %1</source>
             <translation>%1 కోసం Microsoft లైసెన్స్ నిబంధనలను నేను అంగీకరిస్తున్నాను</translation>
-        </message>
-        <message>
-            <source>Where do you get your games?</source>
-            <translation>మీరు మీ గేమ్‌లను ఎక్కడి నుండి తీసుకుంటారు?</translation>
-        </message>
-        <message>
-            <source>Steam</source>
-            <translation>Steam</translation>
         </message>
         <message>
             <source>The biggest store. Most Windows games on it run here as they are.</source>
@@ -1893,14 +1850,6 @@ There was no output from the command.</source>
             <translation>రెండూ ఒకే చోట, Heroic యాప్ ద్వారా.</translation>
         </message>
         <message>
-            <source>Do you play online games with anti-cheat?</source>
-            <translation>మీరు యాంటీ-చీట్ ఉన్న ఆన్‌లైన్ గేమ్‌లు ఆడతారా?</translation>
-        </message>
-        <message>
-            <source>Some multiplayer games only start on a PC that can prove it hasn't been tampered with. Saying yes gets this PC ready for them.</source>
-            <translation>కొన్ని మల్టీప్లేయర్ గేమ్‌లు, తనలో ఎలాంటి అక్రమ మార్పులు జరగలేదని నిరూపించగల PCలో మాత్రమే ప్రారంభమవుతాయి. అవును అంటే ఈ PC వాటికి సిద్ధమవుతుంది.</translation>
-        </message>
-        <message>
             <source>Started the modern way</source>
             <translation>ఆధునిక పద్ధతిలో ప్రారంభమైంది</translation>
         </message>
@@ -1911,10 +1860,6 @@ There was no output from the command.</source>
         <message>
             <source>This installer was started in UEFI mode.</source>
             <translation>ఈ ఇన్‌స్టాలర్ UEFI మోడ్‌లో ప్రారంభమైంది.</translation>
-        </message>
-        <message>
-            <source>This installer was started in legacy mode, where anti-cheat can never work. Restart it in UEFI mode first.</source>
-            <translation>ఈ ఇన్‌స్టాలర్ legacy మోడ్‌లో ప్రారంభమైంది, అందులో యాంటీ-చీట్ ఎప్పటికీ పని చేయదు. ముందుగా దాన్ని UEFI మోడ్‌లో పునఃప్రారంభించండి.</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -1937,16 +1882,98 @@ There was no output from the command.</source>
             <translation>ఈ గేమ్‌లకు TPM 2.0 చిప్ అవసరం, ఈ PCలో అది లేదు.</translation>
         </message>
         <message>
-            <source>Turned on for you: 32-bit support, which Steam and many games need.</source>
-            <translation>మీ కోసం ఆన్ చేయబడింది: 32-బిట్ సపోర్ట్, Steamకు మరియు చాలా గేమ్‌లకు ఇది అవసరం.</translation>
-        </message>
-        <message>
             <source>No</source>
             <translation>లేదు</translation>
         </message>
         <message>
             <source>Yes</source>
             <translation>అవును</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>పత్రాలు</translation>
+        </message>
+        <message>
+            <source>Spreadsheets</source>
+            <translation>స్ప్రెడ్‌షీట్‌లు</translation>
+        </message>
+        <message>
+            <source>Presentations</source>
+            <translation>ప్రెజెంటేషన్‌లు</translation>
+        </message>
+        <message>
+            <source>Email, events, people and tasks</source>
+            <translation>ఇమెయిల్, ఈవెంట్‌లు, వ్యక్తులు మరియు పనులు</translation>
+        </message>
+        <message>
+            <source>Quick notes and lists</source>
+            <translation>త్వరిత గమనికలు మరియు జాబితాలు</translation>
+        </message>
+        <message>
+            <source>Five questions. Any answer can be changed later in Settings.</source>
+            <translation>ఐదు ప్రశ్నలు. ఏ సమాధానాన్నైనా తర్వాత సెట్టింగ్‌లలో మార్చవచ్చు.</translation>
+        </message>
+        <message>
+            <source>Turn off anything you don't want. It all stays in the Store.</source>
+            <translation>మీకు వద్దనుకున్న వాటిని ఆఫ్ చేయండి. అన్నీ Storeలో అందుబాటులోనే ఉంటాయి.</translation>
+        </message>
+        <message>
+            <source>Such as Microsoft Office, using a real copy of Windows in the background. Takes 45 GB of disk and a Windows 11 Pro licence.</source>
+            <translation>Microsoft Office వంటివి, బ్యాక్‌గ్రౌండ్‌లో Windows యొక్క నిజమైన కాపీని ఉపయోగించి. 45 GB డిస్క్ మరియు Windows 11 Pro లైసెన్స్ అవసరం.</translation>
+        </message>
+        <message>
+            <source>Do you want the Wild OS office apps?</source>
+            <translation>మీకు Wild OS ఆఫీస్ యాప్‌లు కావాలా?</translation>
+        </message>
+        <message>
+            <source>Write, Tables, Slides, Mail and Calendar, and Notes. Music, Videos, PDF and Capture come either way.</source>
+            <translation>Write, Tables, Slides, మెయిల్ మరియు క్యాలెండర్, గమనికలు. సంగీతం, వీడియోలు, PDF, క్యాప్చర్ ఎలాగైనా వస్తాయి.</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <extracomment>The choices beside "Do you want the Wild OS office apps?"</extracomment>
+            <translation>అన్నీ</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <extracomment>One of the choices beside "Do you want the Wild OS office apps?"</extracomment>
+            <translation>ఏదీ కాదు</translation>
+        </message>
+        <message>
+            <source>Brave is built in and blocks adverts and trackers.</source>
+            <translation>Brave ముందే ఉంది, ప్రకటనలను మరియు ట్రాకర్‌లను అడ్డుకుంటుంది.</translation>
+        </message>
+        <message>
+            <source>%1 is installed when you first sign in and becomes your default.</source>
+            <translation>మీరు మొదటిసారి సైన్ ఇన్ చేసినప్పుడు %1 ఇన్‌స్టాల్ అయి మీ డిఫాల్ట్ అవుతుంది.</translation>
+        </message>
+        <message>
+            <source>None found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>ఈ PCలో లైసెన్స్ ఏదీ కనబడలేదు. సెటప్ సమయంలో మిమ్మల్ని Windows 11 Pro కీ అడుగుతుంది.</translation>
+        </message>
+        <message>
+            <source>Read Microsoft's terms</source>
+            <translation>Microsoft నిబంధనలను చదువు</translation>
+        </message>
+        <message>
+            <source>Online games with anti-cheat</source>
+            <translation>యాంటీ-చీట్ ఉన్న ఆన్‌లైన్ గేమ్‌లు</translation>
+        </message>
+        <message>
+            <source>Some only start on a PC that can prove it hasn't been tampered with. This gets it ready for them.</source>
+            <translation>కొన్ని గేమ్‌లు, తనలో ఎలాంటి అక్రమ మార్పులు జరగలేదని నిరూపించగల PCలో మాత్రమే ప్రారంభమవుతాయి. ఇది ఈ PCని వాటికి సిద్ధం చేస్తుంది.</translation>
+        </message>
+        <message>
+            <source>Can this PC do anti-cheat?</source>
+            <translation>ఈ PCలో యాంటీ-చీట్ పని చేస్తుందా?</translation>
+        </message>
+        <message>
+            <source>Anti-cheat can never work in legacy mode. Restart the installer in UEFI mode first.</source>
+            <translation>లెగసీ మోడ్‌లో యాంటీ-చీట్ ఎప్పటికీ పని చేయదు. ముందుగా ఇన్‌స్టాలర్‌ను UEFI మోడ్‌లో పునఃప్రారంభించండి.</translation>
+        </message>
+        <message>
+            <source>32-bit support, which Steam and many games need, is turned on for you.</source>
+            <translation>Steamకు మరియు చాలా గేమ్‌లకు అవసరమైన 32-బిట్ సపోర్ట్ మీ కోసం ఆన్ చేయబడింది.</translation>
         </message>
     </context>
     <context>
@@ -1977,12 +2004,8 @@ There was no output from the command.</source>
         </message>
         <message>
             <source>Settings</source>
-            <extracomment>A step of the install, not the Settings app: the keyboard, language and time zone.</extracomment>
+            <extracomment>A step of the install, not the Settings app: the language, keyboard and the answers given.</extracomment>
             <translation>సెట్టింగ్‌లు</translation>
-        </message>
-        <message>
-            <source>Applying your keyboard, language and time zone</source>
-            <translation>మీ కీబోర్డ్, భాష, సమయ మండలిని వర్తింపజేస్తోంది</translation>
         </message>
         <message>
             <source>Start-up menu</source>
@@ -2035,46 +2058,6 @@ There was no output from the command.</source>
             <translation>ఇన్‌స్టాలేషన్ పురోగతి</translation>
         </message>
         <message>
-            <source>While you wait</source>
-            <translation>మీరు వేచి ఉన్నప్పుడు</translation>
-        </message>
-        <message>
-            <source>Secure by default</source>
-            <translation>మొదటి నుండే సురక్షితం</translation>
-        </message>
-        <message>
-            <source>Your disk is encrypted, and app confinement and kernel hardening are on before you ever sign in.</source>
-            <translation>మీ డిస్క్ ఎన్‌క్రిప్ట్ చేయబడింది, మీరు మొదటిసారి సైన్ ఇన్ చేయడానికి ముందే యాప్ కన్‌ఫైన్‌మెంట్, కెర్నల్ హార్డెనింగ్ ఆన్‌లో ఉంటాయి.</translation>
-        </message>
-        <message>
-            <source>App confinement and kernel hardening are on before you ever sign in. There is nothing to set up.</source>
-            <translation>మీరు మొదటిసారి సైన్ ఇన్ చేయడానికి ముందే యాప్ కన్‌ఫైన్‌మెంట్, కెర్నల్ హార్డెనింగ్ ఆన్‌లో ఉంటాయి. సెటప్ చేయాల్సింది ఏమీ లేదు.</translation>
-        </message>
-        <message>
-            <source>Runs Windows apps</source>
-            <translation>Windows యాప్‌లను నడుపుతుంది</translation>
-        </message>
-        <message>
-            <source>Double-click a Windows installer and Wild OS builds a sandbox for it.</source>
-            <translation>ఒక Windows ఇన్‌స్టాలర్‌పై డబుల్-క్లిక్ చేస్తే, Wild OS దాని కోసం ఒక శాండ్‌బాక్స్‌ను తయారు చేస్తుంది.</translation>
-        </message>
-        <message>
-            <source>Your files come too</source>
-            <translation>మీ ఫైల్‌లు కూడా వస్తాయి</translation>
-        </message>
-        <message>
-            <source>After the restart you can copy documents, photos and bookmarks across from Windows.</source>
-            <translation>పునఃప్రారంభం తర్వాత మీరు Windows నుండి పత్రాలు, ఫోటోలు, బుక్‌మార్క్‌లను కాపీ చేసుకోవచ్చు.</translation>
-        </message>
-        <message>
-            <source>After the restart you can bring documents, photos and bookmarks across from a USB drive or your old computer.</source>
-            <translation>పునఃప్రారంభం తర్వాత మీరు USB డ్రైవ్ లేదా మీ పాత కంప్యూటర్ నుండి పత్రాలు, ఫోటోలు, బుక్‌మార్క్‌లను తీసుకురావచ్చు.</translation>
-        </message>
-        <message>
-            <source>What's happening</source>
-            <translation>ఏం జరుగుతోంది</translation>
-        </message>
-        <message>
             <source>Off</source>
             <extracomment>Under the "Encryption" step of the install: it was skipped.</extracomment>
             <translation>ఆఫ్</translation>
@@ -2099,17 +2082,40 @@ There was no output from the command.</source>
             <extracomment>Under the step that comes after the one the install is at.</extracomment>
             <translation>తదుపరిది</translation>
         </message>
+        <message>
+            <source>Applying your language, keyboard and choices</source>
+            <translation>మీ భాష, కీబోర్డ్, ఎంపికలను వర్తింపజేస్తోంది</translation>
+        </message>
+        <message>
+            <source>Everything starts here</source>
+            <translation>అన్నీ ఇక్కడి నుండే మొదలవుతాయి</translation>
+        </message>
+        <message>
+            <source>Press the Windows key and type. Start finds apps, files and settings on this PC, and nothing you type leaves it.</source>
+            <translation>Windows కీని నొక్కి టైప్ చేయండి. “ప్రారంభం” ఈ PCలోని యాప్‌లు, ఫైల్‌లు, సెట్టింగ్‌లను కనుగొంటుంది, మీరు టైప్ చేసేది ఏదీ దీన్ని దాటి వెళ్లదు.</translation>
+        </message>
+        <message>
+            <source>Mail and calendar, built in</source>
+            <translation>మెయిల్ మరియు క్యాలెండర్, ముందే ఉన్నాయి</translation>
+        </message>
+        <message>
+            <source>Add your email accounts once and your messages, events and people are together.</source>
+            <translation>మీ ఇమెయిల్ ఖాతాలను ఒకసారి జోడించండి, మీ సందేశాలు, ఈవెంట్‌లు, వ్యక్తులు అన్నీ ఒకేచోట ఉంటాయి.</translation>
+        </message>
+        <message>
+            <source>Open the files you have</source>
+            <translation>మీ దగ్గర ఉన్న ఫైల్‌లను తెరవండి</translation>
+        </message>
+        <message>
+            <source>Tables, Write and Slides open and save Excel, Word and PowerPoint files.</source>
+            <translation>Tables, Write, Slides యాప్‌లు Excel, Word, PowerPoint ఫైల్‌లను తెరిచి సేవ్ చేస్తాయి.</translation>
+        </message>
     </context>
     <context>
         <name>summaryq</name>
         <message>
-            <source>this disk, %1</source>
-            <extracomment>Takes the place of %1 in "Alongside Windows on %1", "In place of Windows on %1", "The whole of %1" and "Partitions you set up on %1". Its own %1 is a size such as 500 GB.</extracomment>
-            <translation>ఈ %1</translation>
-        </message>
-        <message>
             <source>%1, %2</source>
-            <extracomment>The name of a disk and its size. It takes the place of %1 in "Alongside Windows on %1" and the like.</extracomment>
+            <extracomment>The name of a disk and its size.</extracomment>
             <translation>%1 (%2)</translation>
         </message>
         <message>
@@ -2117,17 +2123,9 @@ There was no output from the command.</source>
             <translation>ఇన్‌స్టాల్ చేయడానికి సిద్ధం</translation>
         </message>
         <message>
-            <source>Check everything below. This is the last step before anything on your disk changes.</source>
-            <translation>కింద ఉన్నవన్నీ సరిచూసుకోండి. మీ డిస్క్‌లో ఏదైనా మారడానికి ముందు ఇదే చివరి దశ.</translation>
-        </message>
-        <message>
             <source>%1 GB</source>
             <extracomment>A size. GB as people write it: Go in French, for instance.</extracomment>
             <translation>%1 GB</translation>
-        </message>
-        <message>
-            <source>%1, encrypted with your disk password</source>
-            <translation>%1, మీ డిస్క్ పాస్‌వర్డ్‌తో ఎన్‌క్రిప్ట్ చేయబడుతుంది</translation>
         </message>
         <message>
             <source>%1, not encrypted</source>
@@ -2139,28 +2137,8 @@ There was no output from the command.</source>
             <translation>ఎక్కడ</translation>
         </message>
         <message>
-            <source>Alongside Windows on %1</source>
-            <translation>%1 డిస్క్‌లో Windows పక్కన</translation>
-        </message>
-        <message>
-            <source>Alongside the other system on %1</source>
-            <translation>%1 డిస్క్‌లో ఇతర సిస్టమ్ పక్కన</translation>
-        </message>
-        <message>
-            <source>Windows</source>
-            <translation>Windows</translation>
-        </message>
-        <message>
             <source>Other system</source>
             <translation>ఇతర సిస్టమ్</translation>
-        </message>
-        <message>
-            <source>Shrinks to %1. Its files and programs stay exactly as they are.</source>
-            <translation>%1కి తగ్గుతుంది. దాని ఫైల్‌లు, ప్రోగ్రామ్‌లు ఇప్పుడు ఉన్నట్లే ఉంటాయి.</translation>
-        </message>
-        <message>
-            <source>Wild OS</source>
-            <translation>Wild OS</translation>
         </message>
         <message>
             <source>Will erase</source>
@@ -2172,66 +2150,13 @@ There was no output from the command.</source>
             <translation>ఏదీ లేదు</translation>
         </message>
         <message>
-            <source>In place of Windows on %1</source>
-            <translation>%1 డిస్క్‌లో Windows స్థానంలో</translation>
-        </message>
-        <message>
-            <source>The whole of %1</source>
-            <translation>%1 డిస్క్ మొత్తం</translation>
-        </message>
-        <message>
-            <source>Erased, with all its files and programs.</source>
-            <translation>దాని ఫైల్‌లు, ప్రోగ్రామ్‌లన్నింటితో సహా చెరిపివేయబడుతుంది.</translation>
-        </message>
-        <message>
             <source>Everything on this disk</source>
             <translation>ఈ డిస్క్‌లోని ప్రతిదీ</translation>
-        </message>
-        <message>
-            <source>Partitions you set up on %1</source>
-            <translation>%1 డిస్క్‌లో మీరు సెటప్ చేసిన విభజనలు</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>కీబోర్డ్</translation>
-        </message>
-        <message>
-            <source>Windows %1</source>
-            <extracomment>%1 is a size. Shown in a bar that draws how the disk is shared.</extracomment>
-            <translation>Windows %1</translation>
-        </message>
-        <message>
-            <source>Other system %1</source>
-            <translation>ఇతర సిస్టమ్ %1</translation>
-        </message>
-        <message>
-            <source>Wild OS %1, encrypted</source>
-            <translation>Wild OS %1, ఎన్‌క్రిప్ట్ చేయబడింది</translation>
-        </message>
-        <message>
-            <source>Wild OS %1</source>
-            <translation>Wild OS %1</translation>
         </message>
         <message>
             <source>Change</source>
             <extracomment>A link beside a row of the summary, back to where it was chosen.</extracomment>
             <translation>మార్చు</translation>
-        </message>
-        <message>
-            <source>Takes about 10 minutes. Keep the computer plugged in.</source>
-            <translation>సుమారు 10 నిమిషాలు పడుతుంది. కంప్యూటర్‌ను విద్యుత్‌కు కనెక్ట్ చేసి ఉంచండి.</translation>
-        </message>
-        <message>
-            <source>Takes about 10 minutes. Keep the computer plugged in; you can keep using this trial while it installs.</source>
-            <translation>సుమారు 10 నిమిషాలు పడుతుంది. కంప్యూటర్‌ను విద్యుత్‌కు కనెక్ట్ చేసి ఉంచండి; ఇన్‌స్టాల్ అవుతున్నప్పుడు మీరు ఈ ట్రయల్‌ను ఉపయోగిస్తూ ఉండవచ్చు.</translation>
-        </message>
-        <message>
-            <source>Steam</source>
-            <translation>Steam</translation>
-        </message>
-        <message>
-            <source>Heroic</source>
-            <translation>Heroic</translation>
         </message>
         <message>
             <source>Anti-cheat</source>
@@ -2242,32 +2167,12 @@ There was no output from the command.</source>
             <translation>Windows ప్రోగ్రామ్‌లు</translation>
         </message>
         <message>
-            <source>%1 and Music, Videos, PDF and Capture, without the office apps</source>
-            <translation>%1 మరియు సంగీతం, వీడియోలు, PDF, క్యాప్చర్, ఆఫీస్ యాప్‌లు లేకుండా</translation>
-        </message>
-        <message>
             <source>%1 and %2 of the 5 office apps</source>
             <translation>%1 మరియు 5 ఆఫీస్ యాప్‌లలో %2</translation>
         </message>
         <message>
-            <source>%1 and all the Wild OS apps</source>
-            <translation>%1 మరియు అన్ని Wild OS యాప్‌లు</translation>
-        </message>
-        <message>
             <source>Comes with</source>
             <translation>వీటితో వస్తుంది</translation>
-        </message>
-        <message>
-            <source>Runs</source>
-            <translation>నడిచే విధానం</translation>
-        </message>
-        <message>
-            <source>Light on memory</source>
-            <translation>తక్కువ మెమరీ వినియోగం</translation>
-        </message>
-        <message>
-            <source>Full experience</source>
-            <translation>పూర్తి అనుభవం</translation>
         </message>
         <message>
             <source>After you sign in</source>
@@ -2281,44 +2186,107 @@ There was no output from the command.</source>
             <source>Nothing more to set up</source>
             <translation>ఇంకేమీ సెటప్ చేయాల్సిన అవసరం లేదు</translation>
         </message>
+        <message>
+            <source>This is the last step before anything on your disk changes.</source>
+            <translation>మీ డిస్క్‌లో ఏదైనా మారే ముందు ఇదే చివరి దశ.</translation>
+        </message>
+        <message>
+            <source>%1, without the office apps</source>
+            <translation>%1, ఆఫీస్ యాప్‌లు లేకుండా</translation>
+        </message>
+        <message>
+            <source>%1 and all the office apps</source>
+            <translation>%1 మరియు అన్ని ఆఫీస్ యాప్‌లు</translation>
+        </message>
+        <message>
+            <source>%1, light on memory</source>
+            <extracomment>%1 is what is installed, such as "Brave and all the office apps". "full experience" is how Wild OS runs.</extracomment>
+            <translation>%1, తక్కువ మెమరీ వినియోగం</translation>
+        </message>
+        <message>
+            <source>%1, full experience</source>
+            <translation>%1, పూర్తి అనుభవం</translation>
+        </message>
+        <message>
+            <source>Beside Windows, which shrinks to %1</source>
+            <translation>Windows పక్కన, అది %1కి తగ్గుతుంది</translation>
+        </message>
+        <message>
+            <source>Beside the other system, which shrinks to %1</source>
+            <translation>మరో సిస్టమ్ పక్కన, అది %1కి తగ్గుతుంది</translation>
+        </message>
+        <message>
+            <source>In place of Windows</source>
+            <translation>Windows స్థానంలో</translation>
+        </message>
+        <message>
+            <source>The whole disk</source>
+            <translation>మొత్తం డిస్క్</translation>
+        </message>
+        <message>
+            <source>The partitions you set up</source>
+            <translation>మీరు సెటప్ చేసిన విభజనలు</translation>
+        </message>
+        <message>
+            <source>%1, encrypted</source>
+            <extracomment>%1 is where Wild OS goes, such as "In place of Windows".</extracomment>
+            <translation>%1, ఎన్‌క్రిప్ట్ చేయబడింది</translation>
+        </message>
+        <message>
+            <source>Including Windows and all its files and programs.</source>
+            <translation>Windows మరియు దాని అన్ని ఫైల్‌లు, ప్రోగ్రామ్‌లతో సహా.</translation>
+        </message>
+        <message>
+            <source>Including the other system and all its files.</source>
+            <translation>మరో సిస్టమ్ మరియు దాని అన్ని ఫైల్‌లతో సహా.</translation>
+        </message>
+        <message>
+            <source>Language</source>
+            <translation>భాష</translation>
+        </message>
+        <message>
+            <source>%1, %2 keyboard</source>
+            <extracomment>The language, then the name of a keyboard layout.</extracomment>
+            <translation>%1, %2 కీబోర్డ్</translation>
+        </message>
+        <message>
+            <source>Takes about 10 minutes. Keep the PC plugged in.</source>
+            <translation>సుమారు 10 నిమిషాలు పడుతుంది. PCని విద్యుత్‌కు కనెక్ట్ చేసి ఉంచండి.</translation>
+        </message>
     </context>
     <context>
         <name>welcomeq</name>
         <message>
-            <source>Before we start</source>
-            <translation>ప్రారంభించే ముందు</translation>
-        </message>
-        <message>
             <source>Checking this computer.</source>
             <translation>ఈ కంప్యూటర్‌ను తనిఖీ చేస్తోంది.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. One thing in Windows needs changing before Wild OS can safely sit alongside it.</source>
-            <translation>మేము ఈ కంప్యూటర్‌ను తనిఖీ చేశాము. Wild OS సురక్షితంగా Windows పక్కన ఉండడానికి ముందు Windowsలో ఒక విషయాన్ని మార్చాలి.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Two things in Windows need changing before Wild OS can safely sit alongside it.</source>
-            <translation>మేము ఈ కంప్యూటర్‌ను తనిఖీ చేశాము. Wild OS సురక్షితంగా Windows పక్కన ఉండడానికి ముందు Windowsలో రెండు విషయాలను మార్చాలి.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Three things in Windows need changing before Wild OS can safely sit alongside it.</source>
-            <translation>మేము ఈ కంప్యూటర్‌ను తనిఖీ చేశాము. Wild OS సురక్షితంగా Windows పక్కన ఉండడానికి ముందు Windowsలో మూడు విషయాలను మార్చాలి.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. One thing needs your attention.</source>
-            <translation>మేము ఈ కంప్యూటర్‌ను తనిఖీ చేశాము. ఒక విషయానికి మీ శ్రద్ధ అవసరం.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Everything is ready for Wild OS.</source>
-            <translation>మేము ఈ కంప్యూటర్‌ను తనిఖీ చేశాము. Wild OS కోసం అంతా సిద్ధంగా ఉంది.</translation>
         </message>
         <message>
             <source>Wild OS cannot be installed on this computer</source>
             <translation>ఈ కంప్యూటర్‌లో Wild OSను ఇన్‌స్టాల్ చేయడం సాధ్యం కాదు</translation>
         </message>
         <message>
-            <source>Show me how</source>
-            <translation>ఎలాగో చూపించు</translation>
+            <source>This PC</source>
+            <translation>ఈ PC</translation>
+        </message>
+        <message>
+            <source>One thing in Windows needs changing before Wild OS can sit beside it. Replacing Windows needs no change.</source>
+            <translation>Wild OSను Windows పక్కన ఉంచే ముందు Windowsలో ఒక విషయాన్ని మార్చాలి. Windowsను భర్తీ చేయడానికి ఏ మార్పూ అవసరం లేదు.</translation>
+        </message>
+        <message>
+            <source>Two things in Windows need changing before Wild OS can sit beside it. Replacing Windows needs neither.</source>
+            <translation>Wild OSను Windows పక్కన ఉంచే ముందు Windowsలో రెండు విషయాలను మార్చాలి. Windowsను భర్తీ చేయడానికి ఆ రెండూ అవసరం లేదు.</translation>
+        </message>
+        <message>
+            <source>Three things in Windows need changing before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
+            <translation>Wild OSను Windows పక్కన ఉంచే ముందు Windowsలో మూడు విషయాలను మార్చాలి. Windowsను భర్తీ చేయడానికి ఇవేవీ అవసరం లేదు.</translation>
+        </message>
+        <message>
+            <source>One thing needs your attention.</source>
+            <translation>ఒక విషయంపై మీరు దృష్టి పెట్టాలి.</translation>
+        </message>
+        <message>
+            <source>Everything is ready for Wild OS.</source>
+            <translation>Wild OS కోసం అన్నీ సిద్ధంగా ఉన్నాయి.</translation>
         </message>
     </context>
 </TS>

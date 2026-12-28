@@ -38,24 +38,10 @@ The installer will quit and all changes will be lost.</source>
             <translation>%1 sudah terinstal di disk ini. Menginstalnya lagi akan menggantikannya, beserta semua hal lain di disk.</translation>
         </message>
         <message>
-            <source>%1 is using %2 of its space</source>
-            <extracomment>%1 is the other system (Windows), %2 a size such as 120 GB.</extracomment>
-            <translation>%1 menggunakan %2 dari ruangnya</translation>
-        </message>
-        <message>
-            <source>%1, %2</source>
-            <extracomment>%1 is the name of a disk, %2 its size.</extracomment>
-            <translation>%1, %2</translation>
-        </message>
-        <message>
             <source>Bootloader location:</source>
             <comment>@label</comment>
             <extracomment>Wild OS says "Install the boot loader on:" instead. Translate that, not the text above.</extracomment>
             <translation>Instal boot loader di:</translation>
-        </message>
-        <message>
-            <source>Choose disks and partitions yourself. For experienced users.</source>
-            <translation>Pilih sendiri disk dan partisi. Untuk pengguna berpengalaman.</translation>
         </message>
         <message>
             <source>EFI system partition:</source>
@@ -64,57 +50,9 @@ The installer will quit and all changes will be lost.</source>
             <translation>Partisi startup:</translation>
         </message>
         <message>
-            <source>Erases the whole disk, %1 and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>Menghapus seluruh isi disk, termasuk %1 dan berkas Anda. Salin dahulu apa pun yang ingin Anda simpan ke tempat yang aman.</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk, the %1 already on it and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>Menghapus seluruh isi disk, termasuk %1 yang sudah ada di dalamnya dan berkas Anda. Salin dahulu apa pun yang ingin Anda simpan ke tempat yang aman.</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk, the other systems and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>Menghapus seluruh isi disk, termasuk sistem lain dan berkas Anda. Salin dahulu apa pun yang ingin Anda simpan ke tempat yang aman.</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk. Copy anything you want to keep somewhere safe first.</source>
-            <translation>Menghapus seluruh isi disk. Salin dahulu apa pun yang ingin Anda simpan ke tempat yang aman.</translation>
-        </message>
-        <message>
-            <source>Install alongside %1</source>
-            <translation>Instal berdampingan dengan %1</translation>
-        </message>
-        <message>
-            <source>Install alongside the other systems</source>
-            <translation>Instal berdampingan dengan sistem lain</translation>
-        </message>
-        <message>
-            <source>Keeps %1 and all your files. Drag the divider to share the space.</source>
-            <translation>Mempertahankan %1 dan semua berkas Anda. Seret pembatas untuk membagi ruang.</translation>
-        </message>
-        <message>
-            <source>Keeps them and all your files. Drag the divider to share the space.</source>
-            <translation>Mempertahankan sistem lain dan semua berkas Anda. Seret pembatas untuk membagi ruang.</translation>
-        </message>
-        <message>
             <source>No swap</source>
             <comment>@label</comment>
             <translation>Tanpa swap</translation>
-        </message>
-        <message>
-            <source>Not available until Windows is shut down fully. See Before we start.</source>
-            <translation>Tidak tersedia sampai Windows dimatikan sepenuhnya. Lihat Sebelum kita mulai.</translation>
-        </message>
-        <message>
-            <source>Not available while BitLocker is on in Windows. See Before we start.</source>
-            <translation>Tidak tersedia selama BitLocker aktif di Windows. Lihat Sebelum kita mulai.</translation>
-        </message>
-        <message>
-            <source>Not available while Windows Fast Startup is on. See Before we start.</source>
-            <translation>Tidak tersedia selama Startup Cepat Windows aktif. Lihat Sebelum kita mulai.</translation>
-        </message>
-        <message>
-            <source>Planning to use Windows mode? Give %1 100 GB or more.</source>
-            <translation>Berencana menggunakan mode Windows? Beri %1 100 GB atau lebih.</translation>
         </message>
         <message>
             <source>Replace %1 with %2</source>
@@ -124,10 +62,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Replace a partition</source>
             <translation>Ganti sebuah partisi</translation>
-        </message>
-        <message>
-            <source>Replace everything on this disk</source>
-            <translation>Ganti semua yang ada di disk ini</translation>
         </message>
         <message>
             <source>Replaces a partition with %1.</source>
@@ -140,18 +74,10 @@ The installer will quit and all changes will be lost.</source>
             <translation>&amp;Disk</translation>
         </message>
         <message>
-            <source>Something else</source>
-            <translation>Pilihan lain</translation>
-        </message>
-        <message>
             <source>Swap to file</source>
             <comment>@label</comment>
             <extracomment>Wild OS says "Swap file" instead. Translate that, not the text above.</extracomment>
             <translation>Berkas swap</translation>
-        </message>
-        <message>
-            <source>There is no other system on this disk, so %1 can use all of it.</source>
-            <translation>Tidak ada sistem lain di disk ini, jadi %1 dapat menggunakan semuanya.</translation>
         </message>
         <message>
             <source>This storage device already has an operating system on it, but the partition table &lt;strong&gt;%1&lt;/strong&gt; is different from the needed &lt;strong&gt;%2&lt;/strong&gt;.&lt;br/&gt;</source>
@@ -174,33 +100,155 @@ The installer will quit and all changes will be lost.</source>
             <translation>Kami menemukan %1 di komputer ini, tetapi %2 tidak dapat membuat ruang di sampingnya. Mungkin ruang kosongnya kurang, atau terkunci dengan BitLocker.</translation>
         </message>
         <message>
-            <source>We found %1 on this computer. To keep it, first change the Windows settings listed in Before we start.</source>
-            <translation>Kami menemukan %1 di komputer ini. Untuk mempertahankannya, ubah dahulu pengaturan Windows yang tercantum di Sebelum kita mulai.</translation>
-        </message>
-        <message>
-            <source>We found %1 on this computer. You can keep it and choose which one to use each time you start up.</source>
-            <translation>Kami menemukan %1 di komputer ini. Anda dapat mempertahankannya dan memilih yang akan digunakan setiap kali komputer dinyalakan.</translation>
-        </message>
-        <message>
             <source>We found other systems on this computer, but %1 cannot make room beside them.</source>
             <translation>Kami menemukan sistem lain di komputer ini, tetapi %1 tidak dapat membuat ruang di sampingnya.</translation>
-        </message>
-        <message>
-            <source>We found other systems on this computer. You can keep them and choose which one to use each time you start up.</source>
-            <translation>Kami menemukan sistem lain di komputer ini. Anda dapat mempertahankannya dan memilih yang akan digunakan setiap kali komputer dinyalakan.</translation>
         </message>
         <message>
             <source>Where should %1 go?</source>
             <translation>Di mana %1 akan diinstal?</translation>
         </message>
         <message>
-            <source>Windows needs 40 GB free for this. See Before we start.</source>
-            <translation>Windows memerlukan 40 GB ruang kosong untuk ini. Lihat Sebelum kita mulai.</translation>
+            <source>another system</source>
+            <extracomment>Takes the place of a name such as Windows in "Keep %1 and add %2", "Replace %1 with %2" and "We found %1 on this computer".</extracomment>
+            <translation>sistem lain</translation>
         </message>
         <message>
-            <source>another system</source>
-            <extracomment>Takes the place of a name such as Windows in "Install alongside %1", "Replace %1 with %2" and "We found %1 on this computer".</extracomment>
-            <translation>sistem lain</translation>
+            <source>%1 and Windows programs need %2. Give %1 more room, or turn Windows programs off in Your setup.</source>
+            <translation>%1 dan program Windows memerlukan %2. Beri %1 ruang lebih banyak, atau nonaktifkan program Windows di Penyiapan Anda.</translation>
+        </message>
+        <message>
+            <source>%1 gets %2 for itself and Windows programs, and %3 for your files.</source>
+            <extracomment>%1 is Wild OS, %2 and %3 are sizes.</extracomment>
+            <translation>%1 mendapat %2 untuk dirinya dan program Windows, serta %3 untuk berkas Anda.</translation>
+        </message>
+        <message>
+            <source>%1 gets %2 for itself, and %3 for your files.</source>
+            <extracomment>%1 is Wild OS, %2 and %3 are sizes.</extracomment>
+            <translation>%1 mendapat %2 untuk dirinya, dan %3 untuk berkas Anda.</translation>
+        </message>
+        <message>
+            <source>%1 gets the whole disk. %2 and every file on it are erased.</source>
+            <extracomment>%1 is Wild OS, %2 the other system (Windows).</extracomment>
+            <translation>%1 mendapat seluruh disk. %2 dan semua berkas di dalamnya dihapus.</translation>
+        </message>
+        <message>
+            <source>%1 gets the whole disk. The other systems and every file on them are erased.</source>
+            <translation>%1 mendapat seluruh disk. Sistem lain dan semua berkas di dalamnya dihapus.</translation>
+        </message>
+        <message>
+            <source>%1 keeps %2 and uses %3 today.</source>
+            <extracomment>%1 is the other system (Windows), %2 and %3 are sizes.</extracomment>
+            <translation>%1 mempertahankan %2 dan saat ini menggunakan %3.</translation>
+        </message>
+        <message>
+            <source>%1 needs %2. Give it more room.</source>
+            <translation>%1 memerlukan %2. Beri ruang lebih banyak.</translation>
+        </message>
+        <message>
+            <source>Choose partitions and what each is for. For experienced users.</source>
+            <translation>Pilih partisi dan kegunaan masing-masing. Untuk pengguna berpengalaman.</translation>
+        </message>
+        <message>
+            <source>Everything on the disk is erased, the %1 already on it and your files included.</source>
+            <translation>Semua yang ada di disk dihapus, termasuk %1 yang sudah ada di dalamnya dan berkas Anda.</translation>
+        </message>
+        <message>
+            <source>Everything on the disk is erased.</source>
+            <translation>Semua yang ada di disk dihapus.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased, including %1 and every file and program on it. Copy anything you want to keep first.</source>
+            <translation>Semua yang ada di disk ini dihapus, termasuk %1 beserta semua berkas dan program di dalamnya. Salin dahulu apa pun yang ingin Anda simpan.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased, including %1 and the %2 of files and programs on it. Copy anything you want to keep first.</source>
+            <translation>Semua yang ada di disk ini dihapus, termasuk %1 beserta %2 berkas dan program di dalamnya. Salin dahulu apa pun yang ingin Anda simpan.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased.</source>
+            <translation>Semua yang ada di disk ini dihapus.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased. Copy anything you want to keep first.</source>
+            <translation>Semua yang ada di disk ini dihapus. Salin dahulu apa pun yang ingin Anda simpan.</translation>
+        </message>
+        <message>
+            <source>Half each</source>
+            <extracomment>Both systems get half of the disk. One of three choices side by side, so keep it short.</extracomment>
+            <translation>Dibagi rata</translation>
+        </message>
+        <message>
+            <source>How much should %1 get?</source>
+            <translation>Berapa banyak ruang untuk %1?</translation>
+        </message>
+        <message>
+            <source>Keep %1 and add %2</source>
+            <extracomment>%1 is the other system (Windows), %2 is Wild OS.</extracomment>
+            <translation>Pertahankan %1 dan tambahkan %2</translation>
+        </message>
+        <message>
+            <source>Keep the other systems and add %1</source>
+            <translation>Pertahankan sistem lain dan tambahkan %1</translation>
+        </message>
+        <message>
+            <source>Not available until Windows has 40 GB free. See This PC.</source>
+            <translation>Tidak tersedia sampai Windows memiliki ruang kosong 40 GB. Lihat PC ini.</translation>
+        </message>
+        <message>
+            <source>Not available until the Windows settings on This PC are changed.</source>
+            <translation>Tidak tersedia sampai pengaturan Windows di langkah PC ini diubah.</translation>
+        </message>
+        <message>
+            <source>Nothing is erased.</source>
+            <translation>Tidak ada yang dihapus.</translation>
+        </message>
+        <message>
+            <source>Recommended, %1</source>
+            <extracomment>%1 is a size. One of three choices side by side, so keep it short.</extracomment>
+            <translation>Disarankan, %1</translation>
+        </message>
+        <message>
+            <source>Set up disks yourself</source>
+            <translation>Atur disk sendiri</translation>
+        </message>
+        <message>
+            <source>Smallest, %1</source>
+            <extracomment>%1 is a size. One of three choices side by side, so keep it short.</extracomment>
+            <translation>Terkecil, %1</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with %2 on it.</source>
+            <extracomment>%1 is a size, %2 the other system (Windows).</extracomment>
+            <translation>PC ini memiliki satu disk %1 dengan %2 di dalamnya.</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with no other system on it.</source>
+            <translation>PC ini memiliki satu disk %1 tanpa sistem lain di dalamnya.</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with other systems on it.</source>
+            <translation>PC ini memiliki satu disk %1 dengan sistem lain di dalamnya.</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with %2 on it.</source>
+            <extracomment>%1 is a size, %2 the other system (Windows).</extracomment>
+            <translation>Ini adalah disk %1 dengan %2 di dalamnya.</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with no other system on it.</source>
+            <translation>Ini adalah disk %1 tanpa sistem lain di dalamnya.</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with other systems on it.</source>
+            <translation>Ini adalah disk %1 dengan sistem lain di dalamnya.</translation>
+        </message>
+        <message>
+            <source>Use the whole disk</source>
+            <translation>Gunakan seluruh disk</translation>
+        </message>
+        <message>
+            <source>You pick which to use each time the PC starts. Nothing is erased.</source>
+            <translation>Anda memilih yang akan digunakan setiap kali PC dimulai. Tidak ada yang dihapus.</translation>
         </message>
     </context>
     <context>
@@ -245,11 +293,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>%1 MB</translation>
         </message>
         <message>
-            <source>%1, %2. Nothing changes until you press Install.</source>
-            <extracomment>%1 is the name of a disk, %2 its size. Install is the button's word, as in the footer.</extracomment>
-            <translation>%1, %2. Tidak ada yang berubah sampai Anda menekan Instal.</translation>
-        </message>
-        <message>
             <source>%1, encrypted</source>
             <extracomment>%1 is a file system such as Btrfs.</extracomment>
             <translation>%1, terenkripsi</translation>
@@ -264,10 +307,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>&lt;b&gt;Akan dihapus: %1.&lt;/b&gt;</translation>
         </message>
         <message>
-            <source>&lt;b&gt;Will erase: nothing.&lt;/b&gt;</source>
-            <translation>&lt;b&gt;Akan dihapus: tidak ada.&lt;/b&gt;</translation>
-        </message>
-        <message>
             <source>Add partition</source>
             <translation>Tambah partisi</translation>
         </message>
@@ -278,10 +317,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Choose what it is for</source>
             <translation>Pilih kegunaannya</translation>
-        </message>
-        <message>
-            <source>Choose what this partition is for.</source>
-            <translation>Pilih kegunaan partisi ini.</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -327,17 +362,9 @@ The installer will quit and all changes will be lost.</source>
             <translation>Partisi baru</translation>
         </message>
         <message>
-            <source>No partition picked</source>
-            <translation>Tidak ada partisi yang dipilih</translation>
-        </message>
-        <message>
             <source>Other partition (%1)</source>
             <extracomment>%1 is a file system such as ext4.</extracomment>
             <translation>Partisi lain (%1)</translation>
-        </message>
-        <message>
-            <source>Pick a partition in the list or on the map, or add one in free space.</source>
-            <translation>Pilih partisi di daftar atau di peta, atau tambahkan partisi di ruang kosong.</translation>
         </message>
         <message>
             <source>Set up disks yourself</source>
@@ -359,11 +386,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Undo all changes</source>
             <translation>Urungkan semua perubahan</translation>
-        </message>
-        <message>
-            <source>Use for</source>
-            <extracomment>The heading over a partition's roles: Wild OS system, Your files, Swap and so on.</extracomment>
-            <translation>Gunakan untuk</translation>
         </message>
         <message>
             <source>Uses the same password as the system</source>
@@ -396,10 +418,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>Windows dan berkasnya tetap seperti semula.</translation>
         </message>
         <message>
-            <source>Windows and its files. To make room beside it, go back and choose Install alongside Windows, or delete it here to erase it.</source>
-            <translation>Windows dan berkasnya. Untuk membuat ruang di sampingnya, kembali dan pilih Instal berdampingan dengan Windows, atau hapus partisi ini di sini untuk menghapus isinya.</translation>
-        </message>
-        <message>
             <source>Windows data</source>
             <translation>Data Windows</translation>
         </message>
@@ -418,10 +436,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Wipes what is on it and starts afresh</source>
             <translation>Menghapus semua isinya dan memulai dari awal</translation>
-        </message>
-        <message>
-            <source>Your files</source>
-            <translation>Berkas Anda</translation>
         </message>
         <message>
             <source>Your files (Home)</source>
@@ -453,12 +467,68 @@ The installer will quit and all changes will be lost.</source>
             <source>used when memory is full, encrypted</source>
             <translation>digunakan saat memori penuh, terenkripsi</translation>
         </message>
-    </context>
-    <context>
-        <name>DiskMapView</name>
+        <message>
+            <source>%1 used</source>
+            <extracomment>%1 is a size. How full a part of the disk is.</extracomment>
+            <translation>%1 terpakai</translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <extracomment>%1 is the size of a part of the disk, %2 what is on it, such as "NTFS, encrypted" or "148 GB used".</extracomment>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>Choose what each part of the disk is for.</source>
+            <translation>Pilih kegunaan setiap bagian disk.</translation>
+        </message>
+        <message>
+            <source>Choose what the new partition is for.</source>
+            <translation>Pilih kegunaan partisi baru.</translation>
+        </message>
         <message>
             <source>Free space</source>
             <translation>Ruang kosong</translation>
+        </message>
+        <message>
+            <source>Keep as it is</source>
+            <extracomment>On a part of the disk this install leaves alone.</extracomment>
+            <translation>Biarkan apa adanya</translation>
+        </message>
+        <message>
+            <source>New</source>
+            <extracomment>On a partition that this install will make.</extracomment>
+            <translation>Baru</translation>
+        </message>
+        <message>
+            <source>Pick one part of the disk for the Wild OS system.</source>
+            <translation>Pilih satu bagian disk untuk sistem Wild OS.</translation>
+        </message>
+        <message>
+            <source>Size in GB</source>
+            <translation>Ukuran dalam GB</translation>
+        </message>
+        <message>
+            <source>Use %1 for</source>
+            <extracomment>The name of a menu, for a screen reader. %1 is a part of the disk such as Free space.</extracomment>
+            <translation>Gunakan %1 untuk</translation>
+        </message>
+        <message>
+            <source>Wild OS wants %1 for its system. This works, but it may fill up.</source>
+            <translation>Wild OS menginginkan %1 untuk sistemnya. Ini bisa digunakan, tetapi ruangnya mungkin akan penuh.</translation>
+        </message>
+        <message numerus="yes">
+            <source>Will erase nothing, and create %n new partition(s).</source>
+            <translation>
+                <numerusform>Tidak ada yang akan dihapus, dan %n partisi baru akan dibuat.</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Will erase nothing.</source>
+            <translation>Tidak ada yang akan dihapus.</translation>
+        </message>
+        <message>
+            <source>Windows and its files. To make room beside it, go back and choose Keep Windows and add Wild OS, or delete it here to erase it.</source>
+            <translation>Windows dan berkasnya. Untuk membuat ruang di sampingnya, kembali dan pilih Pertahankan Windows dan tambahkan Wild OS, atau hapus partisi ini di sini untuk menghapus isinya.</translation>
         </message>
     </context>
     <context>
@@ -484,7 +554,7 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>HelpWindow</name>
+        <name>HelpPanel</name>
         <message>
             <source>Help with installing</source>
             <translation>Bantuan instalasi</translation>
@@ -494,20 +564,28 @@ The installer will quit and all changes will be lost.</source>
             <translation>Instalasi memerlukan waktu sekitar 10 menit. Tidak ada yang berubah di disk Anda sampai Anda menekan Instal di langkah terakhir, jadi Anda bisa melihat-lihat dahulu.</translation>
         </message>
         <message>
-            <source>Before we start</source>
-            <translation>Sebelum kita mulai</translation>
-        </message>
-        <message>
-            <source>Checks this computer. Amber cards are Windows settings to change in Windows before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
-            <translation>Memeriksa komputer ini. Kartu kuning adalah pengaturan yang perlu diubah di Windows sebelum Wild OS dapat berada di sampingnya. Mengganti Windows tidak memerlukan satu pun dari pengaturan ini.</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>Keyboard</translation>
+            <source>Language and keyboard</source>
+            <translation>Bahasa dan keyboard</translation>
         </message>
         <message>
             <source>Pick the layout printed on your keys and try it in the box. It matters for the disk password, which you type before anything else loads.</source>
             <translation>Pilih tata letak yang tercetak di tombol Anda dan coba di kotak. Ini penting untuk kata sandi disk, yang Anda ketik sebelum hal lain dimuat.</translation>
+        </message>
+        <message>
+            <source>This PC</source>
+            <translation>PC ini</translation>
+        </message>
+        <message>
+            <source>Checks this computer. An amber mark is a setting to change in Windows before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
+            <translation>Memeriksa komputer ini. Tanda kuning adalah pengaturan yang perlu diubah di Windows sebelum Wild OS dapat dipasang berdampingan. Jika Windows diganti, tidak ada yang perlu diubah.</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Penyiapan Anda</translation>
+        </message>
+        <message>
+            <source>A few questions about how you will use this PC. Anything you skip can be set up later in Settings.</source>
+            <translation>Beberapa pertanyaan tentang cara Anda akan menggunakan PC ini. Yang dilewati dapat disiapkan nanti di Pengaturan.</translation>
         </message>
         <message>
             <source>Where to install</source>
@@ -518,48 +596,96 @@ The installer will quit and all changes will be lost.</source>
             <translation>Pertahankan Windows dan bagi disk, ganti Windows, atau atur sendiri partisinya.</translation>
         </message>
         <message>
-            <source>Encryption</source>
-            <translation>Enkripsi</translation>
+            <source>Disk password</source>
+            <translation>Kata sandi disk</translation>
         </message>
         <message>
-            <source>Your disk password locks everything when the computer is off. The recovery key is a spare way in, in case you forget the password.</source>
-            <translation>Kata sandi disk mengunci semuanya saat komputer mati. Kunci pemulihan adalah cara masuk cadangan, jika Anda lupa kata sandi.</translation>
+            <source>Locks everything when the computer is off. The recovery key is a spare way in, in case you forget it.</source>
+            <translation>Mengunci semuanya saat komputer mati. Kunci pemulihan adalah cara cadangan untuk masuk jika Anda lupa kata sandi.</translation>
         </message>
         <message>
             <source>Afterwards</source>
             <translation>Setelahnya</translation>
         </message>
         <message>
-            <source>When the computer restarts, Wild OS asks for your name and account, Wi-Fi and where you are, and can bring your files across from Windows.</source>
-            <translation>Saat komputer dimulai ulang, Wild OS menanyakan nama dan akun Anda, Wi-Fi, dan lokasi Anda, serta dapat memindahkan berkas Anda dari Windows.</translation>
+            <source>When the computer restarts, Wild OS asks for your region, Wi-Fi and account, and can bring your files across from Windows.</source>
+            <translation>Saat komputer dimulai ulang, Wild OS menanyakan wilayah, Wi-Fi, dan akun Anda, serta dapat membawa berkas Anda dari Windows.</translation>
         </message>
         <message>
             <source>Which one is right for me?</source>
             <translation>Mana yang tepat untuk saya?</translation>
         </message>
         <message>
-            <source>Install alongside Windows</source>
-            <translation>Instal berdampingan dengan Windows</translation>
+            <source>Keep Windows and add Wild OS</source>
+            <translation>Pertahankan Windows dan tambahkan Wild OS</translation>
         </message>
         <message>
             <source>Best if you still need Windows now and then. Both stay on the disk, and each time you switch on you pick which one starts. Windows keeps its files, and the space you give Wild OS comes from Windows' free space.</source>
             <translation>Paling baik jika Anda sesekali masih memerlukan Windows. Keduanya tetap ada di disk, dan setiap kali menyalakan komputer, Anda memilih mana yang dimulai. Windows menyimpan berkasnya, dan ruang yang Anda berikan ke Wild OS diambil dari ruang kosong Windows.</translation>
         </message>
         <message>
-            <source>Replace Windows</source>
-            <translation>Ganti Windows</translation>
+            <source>Replace Windows with Wild OS</source>
+            <translation>Ganti Windows dengan Wild OS</translation>
         </message>
         <message>
             <source>Best if you are done with Windows. Everything on the disk is erased, so copy your files to a USB drive or online storage first. Wild OS gets the whole disk.</source>
             <translation>Paling baik jika Anda tidak lagi memerlukan Windows. Semua yang ada di disk akan dihapus, jadi salin dahulu berkas Anda ke drive USB atau penyimpanan online. Wild OS mendapatkan seluruh disk.</translation>
         </message>
         <message>
-            <source>Something else</source>
-            <translation>Pilihan lain</translation>
+            <source>Set up disks yourself</source>
+            <translation>Atur disk sendiri</translation>
         </message>
         <message>
             <source>For people who know partitions: decide what each part of the disk is for, its size and whether it is encrypted.</source>
             <translation>Untuk orang yang memahami partisi: tentukan kegunaan setiap bagian disk, ukurannya, dan apakah dienkripsi.</translation>
+        </message>
+        <message>
+            <source>Turning on virtualisation</source>
+            <translation>Mengaktifkan virtualisasi</translation>
+        </message>
+        <message>
+            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
+            <translation>Program Windows berjalan di dalam salinan Windows yang memerlukan virtualisasi prosesor. Ini adalah pengaturan di firmware PC, menu yang muncul sebelum apa pun dimulai. Mengaktifkannya tidak mengubah hal lain.</translation>
+        </message>
+        <message>
+            <source>What it is called</source>
+            <translation>Namanya</translation>
+        </message>
+        <message>
+            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
+            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V, atau SVM Mode. Biasanya ada di Advanced, CPU Configuration, atau Security.</translation>
+        </message>
+        <message>
+            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
+            <translation>Mulai ulang komputer. Saat menyala, tekan tombol yang ditampilkan untuk Setup atau BIOS, biasanya F2, Delete, F10, atau Esc.</translation>
+        </message>
+        <message>
+            <source>Find the virtualisation setting and set it to Enabled.</source>
+            <translation>Temukan pengaturan virtualisasi dan ubah menjadi Enabled (aktif).</translation>
+        </message>
+        <message>
+            <source>Save and exit, usually with F10, and start this installer again.</source>
+            <translation>Simpan dan keluar, biasanya dengan F10, lalu mulai lagi penginstal ini.</translation>
+        </message>
+        <message>
+            <source>Starting the installer in UEFI mode</source>
+            <translation>Memulai penginstal dalam mode UEFI</translation>
+        </message>
+        <message>
+            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
+            <translation>Penginstal ini dimulai dengan cara lama, yaitu mode BIOS lama (legacy). Wild OS tetap dapat diinstal dengan baik seperti itu, tetapi game dengan anti-cheat memerlukan PC yang dimulai dengan cara modern, yaitu UEFI, dengan Secure Boot.</translation>
+        </message>
+        <message>
+            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
+            <translation>Mulai ulang komputer dengan flash disk USB terpasang. Saat menyala, tekan tombol untuk menu boot, biasanya F12, F11, F8, atau Esc.</translation>
+        </message>
+        <message>
+            <source>Pick the USB stick's entry that starts with UEFI.</source>
+            <translation>Pilih entri flash disk USB yang diawali dengan UEFI.</translation>
+        </message>
+        <message>
+            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
+            <translation>Jika tidak ada entri UEFI, buka pengaturan firmware (biasanya F2 atau Delete), nonaktifkan dukungan CSM atau Legacy, simpan, dan coba lagi.</translation>
         </message>
         <message>
             <source>Pausing BitLocker in Windows</source>
@@ -686,64 +812,12 @@ The installer will quit and all changes will be lost.</source>
             <translation>Dimulai sedikit lebih cepat, tetapi siapa pun yang memegang komputer Anda dapat membaca berkas Anda.</translation>
         </message>
         <message>
-            <source>Got it</source>
-            <translation>Mengerti</translation>
+            <source>The installer's log</source>
+            <translation>Log penginstal</translation>
         </message>
         <message>
-            <source>Your setup</source>
-            <translation>Penyiapan Anda</translation>
-        </message>
-        <message>
-            <source>A few questions about how you will use this PC. Each yes adds a screen with the details. Anything you skip can be set up later in Settings.</source>
-            <translation>Beberapa pertanyaan tentang cara Anda akan menggunakan PC ini. Setiap jawaban Ya menambahkan satu layar berisi detailnya. Apa pun yang Anda lewati dapat disiapkan nanti di Pengaturan.</translation>
-        </message>
-        <message>
-            <source>Turning on virtualisation</source>
-            <translation>Mengaktifkan virtualisasi</translation>
-        </message>
-        <message>
-            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
-            <translation>Program Windows berjalan di dalam salinan Windows yang memerlukan virtualisasi prosesor. Ini adalah pengaturan di firmware PC, menu yang muncul sebelum apa pun dimulai. Mengaktifkannya tidak mengubah hal lain.</translation>
-        </message>
-        <message>
-            <source>What it is called</source>
-            <translation>Namanya</translation>
-        </message>
-        <message>
-            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
-            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V, atau SVM Mode. Biasanya ada di Advanced, CPU Configuration, atau Security.</translation>
-        </message>
-        <message>
-            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
-            <translation>Mulai ulang komputer. Saat menyala, tekan tombol yang ditampilkan untuk Setup atau BIOS, biasanya F2, Delete, F10, atau Esc.</translation>
-        </message>
-        <message>
-            <source>Find the virtualisation setting and set it to Enabled.</source>
-            <translation>Temukan pengaturan virtualisasi dan ubah menjadi Enabled (aktif).</translation>
-        </message>
-        <message>
-            <source>Save and exit, usually with F10, and start this installer again.</source>
-            <translation>Simpan dan keluar, biasanya dengan F10, lalu mulai lagi penginstal ini.</translation>
-        </message>
-        <message>
-            <source>Starting the installer in UEFI mode</source>
-            <translation>Memulai penginstal dalam mode UEFI</translation>
-        </message>
-        <message>
-            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
-            <translation>Penginstal ini dimulai dengan cara lama, yaitu mode BIOS lama (legacy). Wild OS tetap dapat diinstal dengan baik seperti itu, tetapi game dengan anti-cheat memerlukan PC yang dimulai dengan cara modern, yaitu UEFI, dengan Secure Boot.</translation>
-        </message>
-        <message>
-            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
-            <translation>Mulai ulang komputer dengan flash disk USB terpasang. Saat menyala, tekan tombol untuk menu boot, biasanya F12, F11, F8, atau Esc.</translation>
-        </message>
-        <message>
-            <source>Pick the USB stick's entry that starts with UEFI.</source>
-            <translation>Pilih entri flash disk USB yang diawali dengan UEFI.</translation>
-        </message>
-        <message>
-            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
-            <translation>Jika tidak ada entri UEFI, buka pengaturan firmware (biasanya F2 atau Delete), nonaktifkan dukungan CSM atau Legacy, simpan, dan coba lagi.</translation>
+            <source>Close</source>
+            <translation>Tutup</translation>
         </message>
     </context>
     <context>
@@ -791,25 +865,6 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>LanguageWindow</name>
-        <message>
-            <source>Choose your language</source>
-            <translation>Pilih bahasa Anda</translation>
-        </message>
-        <message>
-            <source>Search languages</source>
-            <translation>Cari bahasa</translation>
-        </message>
-        <message>
-            <source>No language matches "%1"</source>
-            <translation>Tidak ada bahasa yang cocok dengan "%1"</translation>
-        </message>
-        <message>
-            <source>Done</source>
-            <translation>Selesai</translation>
-        </message>
-    </context>
-    <context>
         <name>LicenceWindow</name>
         <message>
             <source>GNU General Public License</source>
@@ -845,24 +900,16 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>PartitionRowsView</name>
-        <message>
-            <source>Keep as is</source>
-            <extracomment>On a partition this install leaves alone.</extracomment>
-            <translation>Biarkan apa adanya</translation>
-        </message>
-        <message>
-            <source>New</source>
-            <extracomment>On a partition that this install will make.</extracomment>
-            <translation>Baru</translation>
-        </message>
-    </context>
-    <context>
         <name>PartitionSplitterWidget</name>
         <message>
             <source>%1 GB</source>
             <extracomment>A size. GB as people write it: Go in French, for instance.</extracomment>
             <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>Space kept for %1</source>
+            <extracomment>The name of a slider, for a screen reader. %1 is the other system (Windows).</extracomment>
+            <translation>Ruang yang dipertahankan untuk %1</translation>
         </message>
     </context>
     <context>
@@ -968,15 +1015,10 @@ Tidak ada keluaran dari perintah.</translation>
         </message>
     </context>
     <context>
-        <name>WSwitch</name>
+        <name>WCheck</name>
         <message>
-            <source>On</source>
-            <extracomment>The state of a switch.</extracomment>
-            <translation>Aktif</translation>
-        </message>
-        <message>
-            <source>Off</source>
-            <translation>Nonaktif</translation>
+            <source>Show me how</source>
+            <translation>Tunjukkan caranya</translation>
         </message>
     </context>
     <context>
@@ -986,40 +1028,8 @@ Tidak ada keluaran dari perintah.</translation>
             <translation>Belum ada yang berubah di PC ini.</translation>
         </message>
         <message>
-            <source>You can still replace Windows completely without changing anything.</source>
-            <translation>Anda tetap dapat mengganti Windows sepenuhnya tanpa mengubah apa pun.</translation>
-        </message>
-        <message>
-            <source>You can add more layouts later in Settings.</source>
-            <translation>Anda dapat menambahkan tata letak lain nanti di Pengaturan.</translation>
-        </message>
-        <message>
-            <source>Every partition must have a role before you can continue.</source>
-            <translation>Setiap partisi harus memiliki peran sebelum Anda dapat melanjutkan.</translation>
-        </message>
-        <message>
-            <source>Nothing changes on your disk until you press Install on the last step.</source>
-            <translation>Tidak ada yang berubah di disk Anda sampai Anda menekan Instal di langkah terakhir.</translation>
-        </message>
-        <message>
-            <source>You will create your account after the restart.</source>
-            <translation>Anda akan membuat akun setelah komputer dimulai ulang.</translation>
-        </message>
-        <message>
             <source>Nothing has changed yet.</source>
             <translation>Belum ada yang berubah.</translation>
-        </message>
-        <message>
-            <source>Windows stays exactly as it was. You will choose which to start each time you switch on.</source>
-            <translation>Windows tetap persis seperti semula. Anda akan memilih mana yang dimulai setiap kali menyalakan komputer.</translation>
-        </message>
-        <message>
-            <source>Your other system stays exactly as it was. You will choose which to start each time you switch on.</source>
-            <translation>Sistem Anda yang lain tetap persis seperti semula. Anda akan memilih mana yang dimulai setiap kali menyalakan komputer.</translation>
-        </message>
-        <message>
-            <source>Keep this computer switched on until the install finishes.</source>
-            <translation>Biarkan komputer ini tetap menyala sampai instalasi selesai.</translation>
         </message>
         <message>
             <source>Checking</source>
@@ -1029,10 +1039,6 @@ Tidak ada keluaran dari perintah.</translation>
         <message>
             <source>Check again</source>
             <translation>Periksa lagi</translation>
-        </message>
-        <message>
-            <source>Quit</source>
-            <translation>Keluar</translation>
         </message>
         <message>
             <source>Back</source>
@@ -1055,51 +1061,51 @@ Tidak ada keluaran dari perintah.</translation>
             <translation>Tutup penginstal</translation>
         </message>
         <message>
-            <source>Accept Microsoft's licence terms to set Windows up straight after install.</source>
-            <translation>Terima ketentuan lisensi Microsoft untuk menyiapkan Windows langsung setelah instalasi.</translation>
+            <source>You can still replace Windows without changing these.</source>
+            <translation>Anda tetap dapat mengganti Windows tanpa mengubah ini.</translation>
         </message>
         <message>
-            <source>Later, this is under Settings, Windows apps.</source>
-            <translation>Nanti, ini ada di Pengaturan, Aplikasi Windows.</translation>
+            <source>Accept Microsoft's terms to set Windows up straight after install.</source>
+            <translation>Terima ketentuan Microsoft untuk menyiapkan Windows segera setelah instalasi.</translation>
         </message>
         <message>
-            <source>Later, this is under Settings, Gaming.</source>
-            <translation>Nanti, ini ada di Pengaturan, Game.</translation>
+            <source>Later, this is in Settings under Windows apps.</source>
+            <translation>Nanti, ini ada di Pengaturan pada Aplikasi Windows.</translation>
         </message>
         <message>
-            <source>Later, these are in the Store, under Wild OS.</source>
-            <translation>Nanti, semua ini ada di Store, di bagian Wild OS.</translation>
+            <source>Later, this is in Settings under Gaming.</source>
+            <translation>Nanti, ini ada di Pengaturan pada Game.</translation>
         </message>
         <message>
-            <source>Anything you skip can be set up later in Settings.</source>
-            <translation>Apa pun yang Anda lewati dapat disiapkan nanti di Pengaturan.</translation>
+            <source>Later, these are in the Store.</source>
+            <translation>Nanti, semua ini ada di Store.</translation>
         </message>
         <message>
-            <source>Choose how Wild OS should run to continue.</source>
-            <translation>Pilih bagaimana Wild OS sebaiknya berjalan untuk melanjutkan.</translation>
+            <source>Nothing changes on your disk until the last step.</source>
+            <translation>Tidak ada yang berubah di disk Anda sampai langkah terakhir.</translation>
+        </message>
+        <message>
+            <source>You create your account after the restart.</source>
+            <translation>Anda membuat akun setelah komputer dimulai ulang.</translation>
+        </message>
+        <message>
+            <source>You can leave it running and come back.</source>
+            <translation>Anda dapat membiarkannya berjalan dan kembali lagi nanti.</translation>
+        </message>
+        <message>
+            <source>Save the key or write it down to carry on.</source>
+            <translation>Simpan atau catat kuncinya untuk melanjutkan.</translation>
+        </message>
+        <message>
+            <source>Start over</source>
+            <translation>Mulai dari awal</translation>
         </message>
     </context>
     <context>
         <name>calamares-sidebar</name>
         <message>
-            <source>Licence</source>
-            <translation>Lisensi</translation>
-        </message>
-        <message>
-            <source>Before we start</source>
-            <translation>Sebelum kita mulai</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>Keyboard</translation>
-        </message>
-        <message>
             <source>Where to install</source>
             <translation>Lokasi instalasi</translation>
-        </message>
-        <message>
-            <source>Encryption</source>
-            <translation>Enkripsi</translation>
         </message>
         <message>
             <source>Install</source>
@@ -1141,183 +1147,143 @@ Tidak ada keluaran dari perintah.</translation>
             <source>Apps</source>
             <translation>Aplikasi</translation>
         </message>
+        <message>
+            <source>Questions</source>
+            <translation>Pertanyaan</translation>
+        </message>
+        <message>
+            <source>Language and keyboard</source>
+            <translation>Bahasa dan keyboard</translation>
+        </message>
+        <message>
+            <source>Terms</source>
+            <translation>Ketentuan</translation>
+        </message>
+        <message>
+            <source>This PC</source>
+            <translation>PC ini</translation>
+        </message>
+        <message>
+            <source>Disk password</source>
+            <translation>Kata sandi disk</translation>
+        </message>
     </context>
     <context>
         <name>check-computer</name>
         <message>
             <source>Windows is using BitLocker</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Windows menggunakan BitLocker</translation>
         </message>
         <message>
-            <source>BitLocker is Windows' own drive encryption. To make room for Wild OS we need to resize the Windows drive, which BitLocker blocks. Pause it in Windows for one restart; Windows switches it back on afterwards.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>BitLocker adalah enkripsi drive milik Windows sendiri. Untuk membuat ruang bagi Wild OS, kami perlu mengubah ukuran drive Windows, dan BitLocker memblokirnya. Jeda BitLocker di Windows untuk satu kali mulai ulang; Windows mengaktifkannya kembali setelah itu.</translation>
-        </message>
-        <message>
-            <source>Restart into Windows and open Settings</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Mulai ulang ke Windows dan buka Pengaturan</translation>
-        </message>
-        <message>
-            <source>Go to Privacy and security, then Device encryption (or search "Manage BitLocker")</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Buka Privasi dan keamanan, lalu Enkripsi perangkat (atau cari "Kelola BitLocker")</translation>
-        </message>
-        <message>
-            <source>Choose Suspend protection, then restart back into this installer</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Pilih Tangguhkan perlindungan, lalu mulai ulang kembali ke penginstal ini</translation>
-        </message>
-        <message>
             <source>Windows Fast Startup is on</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Startup Cepat Windows aktif</translation>
         </message>
         <message>
-            <source>This Windows setting keeps Windows half-asleep, which can damage files you open from both systems. Turning it off makes Windows start a few seconds slower.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Pengaturan Windows ini membuat Windows setengah tertidur, yang dapat merusak berkas yang Anda buka dari kedua sistem. Menonaktifkannya membuat Windows dimulai beberapa detik lebih lambat.</translation>
-        </message>
-        <message>
-            <source>In Windows, open Control Panel, then Power Options</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Di Windows, buka Panel Kontrol, lalu Opsi Daya</translation>
-        </message>
-        <message>
-            <source>Choose "Choose what the power buttons do"</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Pilih "Pilih fungsi tombol daya"</translation>
-        </message>
-        <message>
-            <source>Untick "Turn on fast startup" and save</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Hapus centang "Aktifkan startup cepat" dan simpan</translation>
-        </message>
-        <message>
             <source>Secure Boot is on</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Secure Boot aktif</translation>
         </message>
         <message>
-            <source>Wild OS works with Secure Boot, so you can leave it on.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Wild OS berfungsi dengan Secure Boot, jadi Anda dapat membiarkannya aktif.</translation>
-        </message>
-        <message>
             <source>Running on battery</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Menggunakan daya baterai</translation>
         </message>
         <message>
             <source>Plug the computer in before you install. If the battery runs out halfway, Wild OS will not start.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>Colokkan komputer ke listrik sebelum menginstal. Jika baterai habis di tengah jalan, Wild OS tidak akan bisa dimulai.</translation>
         </message>
         <message>
             <source>Plugged in</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Tersambung ke listrik</translation>
         </message>
         <message>
-            <source>Keep it plugged in until setup finishes.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Biarkan tetap tersambung ke listrik sampai penyiapan selesai.</translation>
-        </message>
-        <message>
             <source>Windows did not shut down fully</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Windows tidak dimatikan sepenuhnya</translation>
         </message>
         <message>
-            <source>The Windows drive was left in the middle of something, so it is not safe to resize it yet. Shutting Windows down properly sorts this out.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Drive Windows ditinggalkan di tengah suatu proses, jadi belum aman untuk mengubah ukurannya. Mematikan Windows dengan benar akan mengatasinya.</translation>
-        </message>
-        <message>
-            <source>Start Windows and sign in</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Mulai Windows dan masuk</translation>
-        </message>
-        <message>
-            <source>Hold Shift while you choose Shut down</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Tahan Shift saat memilih Matikan</translation>
-        </message>
-        <message>
-            <source>Start this installer again</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Mulai lagi penginstal ini</translation>
-        </message>
-        <message>
             <source>Enough space</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Ruang cukup</translation>
         </message>
         <message>
             <source>%1 GB free on Windows (C:). Wild OS needs 40 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>Ada %1 GB ruang kosong di Windows (C:). Wild OS memerlukan 40 GB.</translation>
         </message>
         <message>
             <source>Secure Boot is off</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Secure Boot nonaktif</translation>
         </message>
         <message>
             <source>Wild OS works either way. You don't need to change it.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>Wild OS berfungsi dengan atau tanpa Secure Boot. Anda tidak perlu mengubahnya.</translation>
         </message>
         <message>
-            <source>This computer starts in legacy BIOS mode</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
-            <translation>Komputer ini dimulai dalam mode BIOS lama</translation>
-        </message>
-        <message>
             <source>Wild OS installs this way too. There is nothing to change.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>Wild OS juga dapat diinstal dengan cara ini. Tidak ada yang perlu diubah.</translation>
         </message>
         <message>
             <source>Windows (C:) is nearly full</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Windows (C:) hampir penuh</translation>
         </message>
         <message>
             <source>Windows has %1 GB free. Wild OS needs 40 GB of it to sit alongside Windows.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>Windows memiliki %1 GB ruang kosong. Wild OS memerlukan 40 GB dari ruang itu agar dapat berdampingan dengan Windows.</translation>
         </message>
         <message>
-            <source>In Windows, open Settings, then System, then Storage</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Di Windows, buka Pengaturan, lalu Sistem, lalu Penyimpanan</translation>
-        </message>
-        <message>
-            <source>Use Cleanup recommendations, or move big files to another drive</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Gunakan Rekomendasi pembersihan, atau pindahkan berkas besar ke drive lain</translation>
-        </message>
-        <message>
-            <source>Restart into this installer when there is 45 GB free</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Mulai ulang ke penginstal ini jika sudah ada 45 GB ruang kosong</translation>
-        </message>
-        <message>
             <source>Your %1 GB disk has room. Wild OS needs 40 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>Disk %1 GB Anda memiliki ruang yang cukup. Wild OS memerlukan 40 GB.</translation>
         </message>
         <message>
             <source>Not enough space</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Ruang tidak cukup</translation>
         </message>
         <message>
             <source>Wild OS needs a disk of at least 40 GB. The biggest one here has %1 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>Wild OS memerlukan disk berukuran setidaknya 40 GB. Yang terbesar di sini berukuran %1 GB.</translation>
+        </message>
+        <message>
+            <source>Windows' own drive encryption. Suspend it in Windows so its drive can be made smaller.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Enkripsi drive bawaan Windows. Tangguhkan di Windows agar drive-nya dapat diperkecil.</translation>
+        </message>
+        <message>
+            <source>It keeps Windows half asleep, which can damage files opened from another system.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Fitur ini membuat Windows setengah tidur, yang dapat merusak berkas yang dibuka dari sistem lain.</translation>
+        </message>
+        <message>
+            <source>Wild OS works with it, so leave it on.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Wild OS dapat bekerja dengannya, jadi biarkan tetap aktif.</translation>
+        </message>
+        <message>
+            <source>Keep it plugged in until the install finishes.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Biarkan tersambung ke listrik sampai instalasi selesai.</translation>
+        </message>
+        <message>
+            <source>Its drive is still marked as in use, so it can't be made smaller yet. Shut Windows down properly first.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Drive-nya masih ditandai sedang digunakan, jadi belum dapat diperkecil. Matikan Windows dengan benar terlebih dahulu.</translation>
+        </message>
+        <message>
+            <source>This PC starts in legacy BIOS mode</source>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
+            <translation>PC ini dimulai dalam mode BIOS lama</translation>
         </message>
     </context>
     <context>
@@ -1327,16 +1293,8 @@ Tidak ada keluaran dari perintah.</translation>
             <translation>Lindungi berkas Anda</translation>
         </message>
         <message>
-            <source>Wild OS encrypts the whole of its disk space. You will type this password each time the computer starts, before anything else loads.</source>
-            <translation>Wild OS mengenkripsi seluruh ruang disknya sendiri. Anda akan mengetik kata sandi ini setiap kali komputer dimulai, sebelum hal lain dimuat.</translation>
-        </message>
-        <message>
             <source>Disk password</source>
             <translation>Kata sandi disk</translation>
-        </message>
-        <message>
-            <source>Use at least 8 characters</source>
-            <translation>Gunakan setidaknya 8 karakter</translation>
         </message>
         <message>
             <source>Too short</source>
@@ -1380,24 +1338,40 @@ Tidak ada keluaran dari perintah.</translation>
             <translation>Buat kunci pemulihan</translation>
         </message>
         <message>
-            <source>A one-off code to save or write down, in case you ever forget the password. Recommended.</source>
-            <translation>Kode sekali buat untuk disimpan atau dicatat, untuk berjaga-jaga jika Anda lupa kata sandi. Disarankan.</translation>
+            <source>Wild OS locks its part of the disk with a password you type each time the PC starts.</source>
+            <translation>Wild OS mengunci bagian disknya dengan kata sandi yang Anda ketik setiap kali PC dimulai.</translation>
         </message>
         <message>
-            <source>Don't encrypt</source>
-            <translation>Jangan enkripsi</translation>
+            <source>Encrypt this disk</source>
+            <translation>Enkripsi disk ini</translation>
         </message>
         <message>
-            <source>Faster to start, but anyone who gets hold of this computer or its disk can read your files. Not recommended.</source>
-            <translation>Lebih cepat dimulai, tetapi siapa pun yang mendapatkan komputer ini atau disknya dapat membaca berkas Anda. Tidak disarankan.</translation>
+            <source>Recommended. Without the password, nobody can read what is on it.</source>
+            <translation>Disarankan. Tanpa kata sandi, tidak seorang pun dapat membaca isinya.</translation>
         </message>
         <message>
-            <source>Your files will not be encrypted. Anyone who has this computer, or takes its disk out, can read them.</source>
-            <translation>Berkas Anda tidak akan dienkripsi. Siapa pun yang memegang komputer ini, atau mengeluarkan disknya, dapat membacanya.</translation>
+            <source>Anyone who has this PC, or takes its disk out, can read your files.</source>
+            <translation>Siapa pun yang memegang PC ini, atau mengeluarkan disknya, dapat membaca berkas Anda.</translation>
         </message>
         <message>
-            <source>If you lose both the password and the recovery key, nobody can get your files back, not even us. That's what keeps them safe.</source>
-            <translation>Jika Anda kehilangan kata sandi sekaligus kunci pemulihan, tidak ada yang dapat mengembalikan berkas Anda, bahkan kami pun tidak. Itulah yang menjaganya tetap aman.</translation>
+            <source>Use at least 8 characters.</source>
+            <translation>Gunakan minimal 8 karakter.</translation>
+        </message>
+        <message>
+            <source>A spare way in if you forget the password. You save it or write it down at the end.</source>
+            <translation>Cara cadangan untuk masuk jika Anda lupa kata sandi. Anda menyimpan atau mencatatnya di akhir.</translation>
+        </message>
+        <message>
+            <source>If you lose both the password and the recovery key, nobody can get your files back, not even us.</source>
+            <translation>Jika kata sandi dan kunci pemulihan sama-sama hilang, tidak seorang pun dapat mengembalikan berkas Anda, termasuk kami.</translation>
+        </message>
+        <message>
+            <source>If you lose the password, nobody can get your files back, not even us.</source>
+            <translation>Jika kata sandi hilang, tidak seorang pun dapat mengembalikan berkas Anda, termasuk kami.</translation>
+        </message>
+        <message>
+            <source>You can't turn encryption on later without installing again.</source>
+            <translation>Enkripsi tidak dapat diaktifkan nanti tanpa menginstal ulang.</translation>
         </message>
     </context>
     <context>
@@ -1407,24 +1381,8 @@ Tidak ada keluaran dari perintah.</translation>
             <translation>Wild OS telah terinstal</translation>
         </message>
         <message>
-            <source>Restart now. Next you'll create your account and join Wi-Fi.</source>
-            <translation>Mulai ulang sekarang. Selanjutnya Anda akan membuat akun dan menyambungkan ke Wi-Fi.</translation>
-        </message>
-        <message>
-            <source>Remove the USB stick, then restart. Next you'll create your account, join Wi-Fi and bring your files across.</source>
-            <translation>Cabut flash disk USB, lalu mulai ulang. Selanjutnya Anda akan membuat akun, menyambungkan ke Wi-Fi, dan memindahkan berkas Anda.</translation>
-        </message>
-        <message>
-            <source>Remove the USB stick, then restart. Next you'll create your account and join Wi-Fi.</source>
-            <translation>Cabut flash disk USB, lalu mulai ulang. Selanjutnya Anda akan membuat akun dan menyambungkan ke Wi-Fi.</translation>
-        </message>
-        <message>
             <source>Your recovery key</source>
             <translation>Kunci pemulihan Anda</translation>
-        </message>
-        <message>
-            <source>It unlocks the disk if you forget your disk password. This is the only time it is shown, and it is not kept on this computer.</source>
-            <translation>Kunci ini membuka kunci disk jika Anda lupa kata sandi disk. Hanya kali ini kunci ditampilkan, dan kunci tidak disimpan di komputer ini.</translation>
         </message>
         <message>
             <source>Save to a USB stick</source>
@@ -1435,42 +1393,8 @@ Tidak ada keluaran dari perintah.</translation>
             <translation>Sudah saya catat</translation>
         </message>
         <message>
-            <source>Plug in a USB stick, then press Look again.</source>
-            <translation>Colokkan flash disk USB, lalu tekan Cari lagi.</translation>
-        </message>
-        <message>
-            <source>Save it on:</source>
-            <extracomment>Followed by a button for each USB drive.</extracomment>
-            <translation>Simpan di:</translation>
-        </message>
-        <message>
-            <source>%1 (%2)</source>
-            <extracomment>The name of a USB drive and its size.</extracomment>
-            <translation>%1 (%2)</translation>
-        </message>
-        <message>
             <source>Look again</source>
             <translation>Cari lagi</translation>
-        </message>
-        <message>
-            <source>Cancel</source>
-            <translation>Batal</translation>
-        </message>
-        <message>
-            <source>When the computer starts you'll see a menu to choose Wild OS or Windows.</source>
-            <translation>Saat komputer dimulai, Anda akan melihat menu untuk memilih Wild OS atau Windows.</translation>
-        </message>
-        <message>
-            <source>When the computer starts you'll see a menu to choose Wild OS or your other system.</source>
-            <translation>Saat komputer dimulai, Anda akan melihat menu untuk memilih Wild OS atau sistem Anda yang lain.</translation>
-        </message>
-        <message>
-            <source>You wrote down your recovery key. Keep it somewhere other than this computer.</source>
-            <translation>Anda telah mencatat kunci pemulihan. Simpan di tempat lain, bukan di komputer ini.</translation>
-        </message>
-        <message>
-            <source>Your recovery key was saved. Keep it somewhere other than this computer.</source>
-            <translation>Kunci pemulihan Anda telah disimpan. Simpan di tempat lain, bukan di komputer ini.</translation>
         </message>
         <message>
             <source>The recovery key could not be added, so only your disk password unlocks the disk.</source>
@@ -1481,12 +1405,109 @@ Tidak ada keluaran dari perintah.</translation>
             <translation>Instalasi tidak selesai</translation>
         </message>
         <message>
-            <source>Something went wrong partway through. The details below show where it stopped.</source>
-            <translation>Terjadi masalah di tengah proses. Detail di bawah menunjukkan di mana proses berhenti.</translation>
+            <source>One thing before you restart. Keep this key somewhere other than this PC.</source>
+            <translation>Satu hal sebelum memulai ulang. Simpan kunci ini di tempat lain, bukan di PC ini.</translation>
         </message>
         <message>
-            <source>A full log is saved as installation.log in the live session's Home folder.</source>
-            <translation>Log lengkap disimpan sebagai installation.log di Folder beranda sesi live.</translation>
+            <source>Restart now. Next you create your account and join Wi-Fi.</source>
+            <translation>Mulai ulang sekarang. Selanjutnya Anda membuat akun dan menyambungkan Wi-Fi.</translation>
+        </message>
+        <message>
+            <source>Take the USB stick out, then restart. Next you create your account, join Wi-Fi and bring your files across.</source>
+            <translation>Cabut flash disk USB, lalu mulai ulang. Selanjutnya Anda membuat akun, menyambungkan Wi-Fi, dan membawa berkas Anda.</translation>
+        </message>
+        <message>
+            <source>Take the USB stick out, then restart. Next you create your account and join Wi-Fi.</source>
+            <translation>Cabut flash disk USB, lalu mulai ulang. Selanjutnya Anda membuat akun dan menyambungkan Wi-Fi.</translation>
+        </message>
+        <message>
+            <source>It unlocks the disk if you forget your password. This is the only time it is shown.</source>
+            <translation>Kunci ini membuka kunci disk jika Anda lupa kata sandi. Hanya kali ini kunci ditampilkan.</translation>
+        </message>
+        <message>
+            <source>%1, plugged in</source>
+            <extracomment>Beside the name of a USB stick. %1 is its size.</extracomment>
+            <translation>%1, terpasang</translation>
+        </message>
+        <message>
+            <source>Save here</source>
+            <translation>Simpan di sini</translation>
+        </message>
+        <message>
+            <source>No USB stick found</source>
+            <translation>Flash disk USB tidak ditemukan</translation>
+        </message>
+        <message>
+            <source>Plug one in, other than the one Wild OS is on, then press Look again.</source>
+            <translation>Pasang flash disk USB selain yang berisi Wild OS, lalu tekan Cari lagi.</translation>
+        </message>
+        <message>
+            <source>You wrote down your recovery key.</source>
+            <translation>Anda sudah mencatat kunci pemulihan.</translation>
+        </message>
+        <message>
+            <source>Your recovery key was saved to the USB stick.</source>
+            <translation>Kunci pemulihan Anda disimpan ke flash disk USB.</translation>
+        </message>
+        <message>
+            <source>When the PC starts, a menu lets you choose Wild OS or Windows.</source>
+            <translation>Saat PC dimulai, sebuah menu memungkinkan Anda memilih Wild OS atau Windows.</translation>
+        </message>
+        <message>
+            <source>When the PC starts, a menu lets you choose Wild OS or your other system.</source>
+            <translation>Saat PC dimulai, sebuah menu memungkinkan Anda memilih Wild OS atau sistem Anda yang lain.</translation>
+        </message>
+        <message>
+            <source>It stopped while preparing the disk. Nothing was added to the start-up menu.</source>
+            <translation>Instalasi berhenti saat menyiapkan disk. Tidak ada yang ditambahkan ke menu startup.</translation>
+        </message>
+        <message>
+            <source>It stopped while locking the disk with your password. Nothing was added to the start-up menu.</source>
+            <translation>Instalasi berhenti saat mengunci disk dengan kata sandi Anda. Tidak ada yang ditambahkan ke menu startup.</translation>
+        </message>
+        <message>
+            <source>It stopped while copying system files. Nothing was added to the start-up menu.</source>
+            <translation>Instalasi berhenti saat menyalin berkas sistem. Tidak ada yang ditambahkan ke menu startup.</translation>
+        </message>
+        <message>
+            <source>It stopped while applying your choices. Nothing was added to the start-up menu.</source>
+            <translation>Instalasi berhenti saat menerapkan pilihan Anda. Tidak ada yang ditambahkan ke menu startup.</translation>
+        </message>
+        <message>
+            <source>It stopped while setting up the start-up menu.</source>
+            <translation>Instalasi berhenti saat menyiapkan menu startup.</translation>
+        </message>
+        <message>
+            <source>What went wrong</source>
+            <translation>Apa yang salah</translation>
+        </message>
+        <message>
+            <source>What to try</source>
+            <translation>Yang dapat dicoba</translation>
+        </message>
+        <message>
+            <source>Use a different USB port, or make the stick again on another computer, then start over.</source>
+            <translation>Gunakan port USB lain, atau buat ulang flash disk di komputer lain, lalu mulai dari awal.</translation>
+        </message>
+        <message>
+            <source>Start over. If it stops in the same place, ask for help at wildos.io and send the log.</source>
+            <translation>Mulai dari awal. Jika berhenti di tempat yang sama, minta bantuan di wildos.io dan kirimkan lognya.</translation>
+        </message>
+        <message>
+            <source>Full details</source>
+            <translation>Detail lengkap</translation>
+        </message>
+        <message>
+            <source>Saved as installation.log in the Home folder of this session.</source>
+            <translation>Disimpan sebagai installation.log di folder beranda sesi ini.</translation>
+        </message>
+        <message>
+            <source>The log says what the installer did, step by step.</source>
+            <translation>Log ini mencatat apa yang dilakukan penginstal, langkah demi langkah.</translation>
+        </message>
+        <message>
+            <source>Open the log</source>
+            <translation>Buka log</translation>
         </message>
     </context>
     <context>
@@ -1548,41 +1569,49 @@ Tidak ada keluaran dari perintah.</translation>
     <context>
         <name>keyboardq</name>
         <message>
-            <source>Choose your keyboard</source>
-            <translation>Pilih keyboard Anda</translation>
-        </message>
-        <message>
-            <source>We picked this from your language. Try typing below to check it matches the keys on your keyboard.</source>
-            <translation>Kami memilih ini berdasarkan bahasa Anda. Coba ketik di bawah untuk memeriksa apakah cocok dengan tombol di keyboard Anda.</translation>
-        </message>
-        <message>
-            <source>Detected from your language</source>
-            <translation>Terdeteksi dari bahasa Anda</translation>
-        </message>
-        <message>
-            <source>For Apple keyboards</source>
-            <translation>Untuk keyboard Apple</translation>
-        </message>
-        <message>
             <source>Search layouts</source>
             <translation>Cari tata letak</translation>
-        </message>
-        <message>
-            <source>Search keyboard layouts</source>
-            <translation>Cari tata letak keyboard</translation>
         </message>
         <message>
             <source>No layout matches "%1"</source>
             <translation>Tidak ada tata letak yang cocok dengan "%1"</translation>
         </message>
         <message>
-            <source>Try it</source>
-            <translation>Coba</translation>
+            <source>Choose your language and keyboard</source>
+            <translation>Pilih bahasa dan keyboard Anda</translation>
         </message>
         <message>
-            <source>Type here, for example %1</source>
+            <source>Wild OS uses these from now on, and after it is installed.</source>
+            <translation>Wild OS menggunakan ini mulai sekarang, dan setelah diinstal.</translation>
+        </message>
+        <message>
+            <source>Language</source>
+            <translation>Bahasa</translation>
+        </message>
+        <message>
+            <source>Search languages</source>
+            <translation>Cari bahasa</translation>
+        </message>
+        <message>
+            <source>No language matches "%1"</source>
+            <translation>Tidak ada bahasa yang cocok dengan "%1"</translation>
+        </message>
+        <message>
+            <source>Keyboard</source>
+            <translation>Keyboard</translation>
+        </message>
+        <message>
+            <source>Try your keys</source>
+            <translation>Coba tombol Anda</translation>
+        </message>
+        <message>
+            <source>Type a few letters and symbols, for example %1</source>
             <extracomment>%1 is a few characters whose keys differ between layouts.</extracomment>
-            <translation>Ketik di sini, misalnya %1</translation>
+            <translation>Ketik beberapa huruf dan simbol, misalnya %1</translation>
+        </message>
+        <message>
+            <source>Your disk password is typed with this keyboard, so check the symbols you use in it.</source>
+            <translation>Kata sandi disk diketik dengan keyboard ini, jadi periksa simbol yang Anda gunakan di dalamnya.</translation>
         </message>
     </context>
     <context>
@@ -1592,21 +1621,8 @@ Tidak ada keluaran dari perintah.</translation>
             <translation>Perangkat lunak bebas, tanpa garansi</translation>
         </message>
         <message>
-            <source>Wild OS is free and open source. Please read what that means before you install it.</source>
-            <translation>Wild OS bebas dan bersumber terbuka. Harap baca apa artinya sebelum Anda menginstalnya.</translation>
-        </message>
-        <message>
-            <source>Language, %1</source>
-            <extracomment>Read out by a screen reader for the button that changes the language; %1 is the one in use.</extracomment>
-            <translation>Bahasa, %1</translation>
-        </message>
-        <message>
             <source>Yours to use, copy, change and share</source>
             <translation>Bebas digunakan, disalin, diubah, dan dibagikan</translation>
-        </message>
-        <message>
-            <source>Wild OS is released under the GNU General Public License, version 3 or later. There is no fee and no account.</source>
-            <translation>Wild OS dirilis di bawah Lisensi Publik Umum GNU, versi 3 atau yang lebih baru. Tidak ada biaya dan tidak perlu akun.</translation>
         </message>
         <message>
             <source>It comes as it is, with no warranty</source>
@@ -1621,10 +1637,6 @@ Tidak ada keluaran dari perintah.</translation>
             <translation>Para pembuatnya tidak bertanggung jawab secara hukum</translation>
         </message>
         <message>
-            <source>If something goes wrong, including lost files, lost work or a PC that will not start, the Wild OS project and its contributors are not responsible, as far as the law allows.</source>
-            <translation>Jika terjadi masalah, termasuk berkas hilang, pekerjaan hilang, atau PC yang tidak mau menyala, proyek Wild OS dan para kontributornya tidak bertanggung jawab, sejauh diizinkan oleh hukum.</translation>
-        </message>
-        <message>
             <source>Back up before you carry on</source>
             <translation>Cadangkan sebelum melanjutkan</translation>
         </message>
@@ -1637,12 +1649,24 @@ Tidak ada keluaran dari perintah.</translation>
             <translation>Baca lisensi lengkap</translation>
         </message>
         <message>
-            <source>Other software keeps its own terms: Brave, hardware drivers and anything you add from the Store. Windows mode needs your own Windows licence and Microsoft's terms.</source>
-            <translation>Perangkat lunak lain memiliki ketentuannya sendiri: Brave, driver perangkat keras, dan apa pun yang Anda tambahkan dari Store. Mode Windows memerlukan lisensi Windows Anda sendiri dan ketentuan Microsoft.</translation>
+            <source>Wild OS is free and open source. Here is what that means before you install it.</source>
+            <translation>Wild OS gratis dan bersumber terbuka. Inilah artinya sebelum Anda menginstalnya.</translation>
         </message>
         <message>
-            <source>I have read this. I accept that Wild OS comes with no warranty and that I install it at my own risk.</source>
-            <translation>Saya telah membaca ini. Saya menerima bahwa Wild OS diberikan tanpa garansi dan bahwa saya menginstalnya dengan risiko sendiri.</translation>
+            <source>Released under the GNU General Public License, version 3 or later. No fee and no account.</source>
+            <translation>Dirilis di bawah GNU General Public License, versi 3 atau yang lebih baru. Tanpa biaya dan tanpa akun.</translation>
+        </message>
+        <message>
+            <source>If files or work are lost or a PC will not start, the project and its contributors are not responsible, as far as the law allows.</source>
+            <translation>Jika berkas atau pekerjaan hilang atau PC tidak mau menyala, proyek ini dan para kontributornya tidak bertanggung jawab, sejauh diizinkan oleh hukum.</translation>
+        </message>
+        <message>
+            <source>I accept that Wild OS comes with no warranty and that I install it at my own risk.</source>
+            <translation>Saya menerima bahwa Wild OS diberikan tanpa garansi dan bahwa saya menginstalnya dengan risiko sendiri.</translation>
+        </message>
+        <message>
+            <source>Other software keeps its own terms: Brave, hardware drivers and anything you add from the Store. Windows programs need your own Windows licence and Microsoft's terms.</source>
+            <translation>Perangkat lunak lain memiliki ketentuannya sendiri: Brave, driver perangkat keras, dan apa pun yang Anda tambahkan dari Store. Program Windows memerlukan lisensi Windows Anda sendiri dan ketentuan Microsoft.</translation>
         </message>
     </context>
     <context>
@@ -1684,10 +1708,6 @@ Tidak ada keluaran dari perintah.</translation>
             <translation>Aplikasi</translation>
         </message>
         <message>
-            <source>A few questions. Any answer can be changed later in Settings.</source>
-            <translation>Beberapa pertanyaan. Semua jawaban dapat diubah nanti di Pengaturan.</translation>
-        </message>
-        <message>
             <source>A real copy of Windows runs out of sight. Its programs appear in Start like any other app.</source>
             <translation>Salinan Windows asli berjalan tanpa terlihat. Programnya muncul di Mulai seperti aplikasi lainnya.</translation>
         </message>
@@ -1696,24 +1716,12 @@ Tidak ada keluaran dari perintah.</translation>
             <translation>Pilih asal game Anda. Wild OS akan menginstalnya dan mengaktifkan yang diperlukan.</translation>
         </message>
         <message>
-            <source>Untick anything you don't want. It all stays in the Store.</source>
-            <translation>Hapus centang pada apa pun yang tidak Anda inginkan. Semuanya tetap ada di Store.</translation>
-        </message>
-        <message>
             <source>Do you want to run Windows programs?</source>
             <translation>Apakah Anda ingin menjalankan program Windows?</translation>
         </message>
         <message>
-            <source>Microsoft Office and other Windows programs open beside your other apps, using a real copy of Windows kept in the background.</source>
-            <translation>Microsoft Office dan program Windows lainnya terbuka berdampingan dengan aplikasi Anda yang lain, menggunakan salinan Windows asli yang berjalan di latar belakang.</translation>
-        </message>
-        <message>
             <source>This PC has %1 GB of memory and this needs 8 GB, so it can't be turned on here.</source>
             <translation>PC ini memiliki memori %1 GB, sedangkan fitur ini memerlukan 8 GB, jadi tidak dapat diaktifkan di sini.</translation>
-        </message>
-        <message>
-            <source>Takes about 45 GB of disk, 8 GB of memory and a Windows 11 Pro licence.</source>
-            <translation>Memerlukan sekitar 45 GB ruang disk, memori 8 GB, dan lisensi Windows 11 Pro.</translation>
         </message>
         <message>
             <source>Do you want to play games?</source>
@@ -1724,36 +1732,12 @@ Tidak ada keluaran dari perintah.</translation>
             <translation>Menyiapkan PC ini untuk Steam. Sebagian besar game Windows berjalan di sini tanpa Windows.</translation>
         </message>
         <message>
-            <source>Takes a few minutes after install, plus disk space for the games.</source>
-            <translation>Perlu beberapa menit setelah instalasi, ditambah ruang disk untuk game.</translation>
-        </message>
-        <message>
-            <source>Do you want the Wild OS apps?</source>
-            <translation>Apakah Anda menginginkan aplikasi Wild OS?</translation>
-        </message>
-        <message>
-            <source>Wild OS comes with its own office apps: Write for documents, Tables for spreadsheets and Slides for presentations, plus Mail, Calendar and Notes. Music, Videos, PDF and Capture come either way.</source>
-            <translation>Wild OS dilengkapi aplikasi kantornya sendiri: Write untuk dokumen, Tables untuk spreadsheet, dan Slides untuk presentasi, ditambah Surat, Kalender, dan Catatan. Musik, Video, PDF, dan Capture tetap disertakan apa pun pilihan Anda.</translation>
-        </message>
-        <message>
-            <source>Yes, all of them</source>
-            <translation>Ya, semuanya</translation>
-        </message>
-        <message>
             <source>Let me choose</source>
             <translation>Saya pilih sendiri</translation>
         </message>
         <message>
-            <source>No, keep it bare</source>
-            <translation>Tidak, seperlunya saja</translation>
-        </message>
-        <message>
             <source>Which browser do you want?</source>
             <translation>Browser mana yang Anda inginkan?</translation>
-        </message>
-        <message>
-            <source>Brave is built in and blocks adverts and trackers. Any other is installed when you first sign in and becomes your default.</source>
-            <translation>Brave sudah tersedia dan memblokir iklan serta pelacak. Browser lain diinstal saat Anda pertama kali masuk dan menjadi browser default Anda.</translation>
         </message>
         <message>
             <source>How should Wild OS run?</source>
@@ -1800,10 +1784,6 @@ Tidak ada keluaran dari perintah.</translation>
             <translation>Dinonaktifkan di firmware PC ini. Harus diaktifkan dahulu, dan hanya perlu semenit.</translation>
         </message>
         <message>
-            <source>Show me how</source>
-            <translation>Tunjukkan caranya</translation>
-        </message>
-        <message>
             <source>Windows licence</source>
             <translation>Lisensi Windows</translation>
         </message>
@@ -1818,18 +1798,6 @@ Tidak ada keluaran dari perintah.</translation>
         <message>
             <source>This PC came with a Windows licence, so it is used. If it is for Windows Home, you will be asked for a Windows 11 Pro key during setup.</source>
             <translation>PC ini dilengkapi lisensi Windows, jadi lisensi itu yang digunakan. Jika lisensinya untuk Windows Home, Anda akan diminta memasukkan kunci Windows 11 Pro selama penyiapan.</translation>
-        </message>
-        <message>
-            <source>No Windows licence was found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
-            <translation>Lisensi Windows tidak ditemukan di PC ini. Anda akan diminta memasukkan kunci Windows 11 Pro selama penyiapan.</translation>
-        </message>
-        <message>
-            <source>Disk space</source>
-            <translation>Ruang disk</translation>
-        </message>
-        <message>
-            <source>About 45 GB, so give Wild OS at least 85 GB when you choose where to install.</source>
-            <translation>Sekitar 45 GB, jadi beri Wild OS setidaknya 85 GB saat memilih lokasi instalasi.</translation>
         </message>
         <message>
             <source>Your choices</source>
@@ -1864,20 +1832,8 @@ Tidak ada keluaran dari perintah.</translation>
             <translation>Saya mulai sendiri nanti</translation>
         </message>
         <message>
-            <source>I accept Microsoft's licence terms for Windows 11</source>
-            <translation>Saya menerima ketentuan lisensi Microsoft untuk Windows 11</translation>
-        </message>
-        <message>
             <source>I accept Microsoft's licence terms for %1</source>
             <translation>Saya menerima ketentuan lisensi Microsoft untuk %1</translation>
-        </message>
-        <message>
-            <source>Where do you get your games?</source>
-            <translation>Dari mana Anda mendapatkan game?</translation>
-        </message>
-        <message>
-            <source>Steam</source>
-            <translation>Steam</translation>
         </message>
         <message>
             <source>The biggest store. Most Windows games on it run here as they are.</source>
@@ -1892,14 +1848,6 @@ Tidak ada keluaran dari perintah.</translation>
             <translation>Keduanya di satu tempat, lewat aplikasi Heroic.</translation>
         </message>
         <message>
-            <source>Do you play online games with anti-cheat?</source>
-            <translation>Apakah Anda memainkan game online dengan anti-cheat?</translation>
-        </message>
-        <message>
-            <source>Some multiplayer games only start on a PC that can prove it hasn't been tampered with. Saying yes gets this PC ready for them.</source>
-            <translation>Beberapa game multipemain hanya bisa dimulai di PC yang dapat membuktikan bahwa sistemnya tidak diutak-atik. Jawab Ya untuk menyiapkan PC ini bagi game tersebut.</translation>
-        </message>
-        <message>
             <source>Started the modern way</source>
             <translation>Dimulai dengan cara modern</translation>
         </message>
@@ -1910,10 +1858,6 @@ Tidak ada keluaran dari perintah.</translation>
         <message>
             <source>This installer was started in UEFI mode.</source>
             <translation>Penginstal ini dimulai dalam mode UEFI.</translation>
-        </message>
-        <message>
-            <source>This installer was started in legacy mode, where anti-cheat can never work. Restart it in UEFI mode first.</source>
-            <translation>Penginstal ini dimulai dalam mode lama (legacy), dan anti-cheat tidak akan pernah berfungsi di mode ini. Mulai ulang dalam mode UEFI dahulu.</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -1936,16 +1880,98 @@ Tidak ada keluaran dari perintah.</translation>
             <translation>Game ini memerlukan chip TPM 2.0 dan PC ini tidak memilikinya.</translation>
         </message>
         <message>
-            <source>Turned on for you: 32-bit support, which Steam and many games need.</source>
-            <translation>Diaktifkan untuk Anda: dukungan 32-bit, yang diperlukan Steam dan banyak game.</translation>
-        </message>
-        <message>
             <source>No</source>
             <translation>Tidak</translation>
         </message>
         <message>
             <source>Yes</source>
             <translation>Ya</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Dokumen</translation>
+        </message>
+        <message>
+            <source>Spreadsheets</source>
+            <translation>Spreadsheet</translation>
+        </message>
+        <message>
+            <source>Presentations</source>
+            <translation>Presentasi</translation>
+        </message>
+        <message>
+            <source>Email, events, people and tasks</source>
+            <translation>Email, acara, kontak, dan tugas</translation>
+        </message>
+        <message>
+            <source>Quick notes and lists</source>
+            <translation>Catatan cepat dan daftar</translation>
+        </message>
+        <message>
+            <source>Five questions. Any answer can be changed later in Settings.</source>
+            <translation>Lima pertanyaan. Semua jawaban dapat diubah nanti di Pengaturan.</translation>
+        </message>
+        <message>
+            <source>Turn off anything you don't want. It all stays in the Store.</source>
+            <translation>Nonaktifkan yang tidak Anda inginkan. Semuanya tetap ada di Store.</translation>
+        </message>
+        <message>
+            <source>Such as Microsoft Office, using a real copy of Windows in the background. Takes 45 GB of disk and a Windows 11 Pro licence.</source>
+            <translation>Seperti Microsoft Office, menggunakan Windows asli di latar belakang. Memerlukan ruang disk 45 GB dan lisensi Windows 11 Pro.</translation>
+        </message>
+        <message>
+            <source>Do you want the Wild OS office apps?</source>
+            <translation>Apakah Anda menginginkan aplikasi perkantoran Wild OS?</translation>
+        </message>
+        <message>
+            <source>Write, Tables, Slides, Mail and Calendar, and Notes. Music, Videos, PDF and Capture come either way.</source>
+            <translation>Write, Tables, Slides, Surat dan Kalender, serta Catatan. Musik, Video, PDF, dan Capture tetap disertakan apa pun pilihannya.</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <extracomment>The choices beside "Do you want the Wild OS office apps?"</extracomment>
+            <translation>Semua</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <extracomment>One of the choices beside "Do you want the Wild OS office apps?"</extracomment>
+            <translation>Tidak ada</translation>
+        </message>
+        <message>
+            <source>Brave is built in and blocks adverts and trackers.</source>
+            <translation>Brave sudah disertakan dan memblokir iklan serta pelacak.</translation>
+        </message>
+        <message>
+            <source>%1 is installed when you first sign in and becomes your default.</source>
+            <translation>%1 diinstal saat Anda pertama kali masuk dan menjadi browser default.</translation>
+        </message>
+        <message>
+            <source>None found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>Tidak ditemukan di PC ini. Anda akan diminta memasukkan kunci Windows 11 Pro selama penyiapan.</translation>
+        </message>
+        <message>
+            <source>Read Microsoft's terms</source>
+            <translation>Baca ketentuan Microsoft</translation>
+        </message>
+        <message>
+            <source>Online games with anti-cheat</source>
+            <translation>Game online dengan anti-cheat</translation>
+        </message>
+        <message>
+            <source>Some only start on a PC that can prove it hasn't been tampered with. This gets it ready for them.</source>
+            <translation>Sebagian hanya dapat dimulai di PC yang bisa membuktikan bahwa PC itu tidak diutak-atik. Opsi ini menyiapkan PC untuk game tersebut.</translation>
+        </message>
+        <message>
+            <source>Can this PC do anti-cheat?</source>
+            <translation>Apakah PC ini mendukung anti-cheat?</translation>
+        </message>
+        <message>
+            <source>Anti-cheat can never work in legacy mode. Restart the installer in UEFI mode first.</source>
+            <translation>Anti-cheat tidak akan pernah berfungsi dalam mode lama. Mulai ulang penginstal dalam mode UEFI terlebih dahulu.</translation>
+        </message>
+        <message>
+            <source>32-bit support, which Steam and many games need, is turned on for you.</source>
+            <translation>Dukungan 32-bit, yang diperlukan Steam dan banyak game, diaktifkan untuk Anda.</translation>
         </message>
     </context>
     <context>
@@ -1976,12 +2002,8 @@ Tidak ada keluaran dari perintah.</translation>
         </message>
         <message>
             <source>Settings</source>
-            <extracomment>A step of the install, not the Settings app: the keyboard, language and time zone.</extracomment>
+            <extracomment>A step of the install, not the Settings app: the language, keyboard and the answers given.</extracomment>
             <translation>Pengaturan</translation>
-        </message>
-        <message>
-            <source>Applying your keyboard, language and time zone</source>
-            <translation>Menerapkan keyboard, bahasa, dan zona waktu Anda</translation>
         </message>
         <message>
             <source>Start-up menu</source>
@@ -2032,46 +2054,6 @@ Tidak ada keluaran dari perintah.</translation>
             <translation>Kemajuan instalasi</translation>
         </message>
         <message>
-            <source>While you wait</source>
-            <translation>Sambil menunggu</translation>
-        </message>
-        <message>
-            <source>Secure by default</source>
-            <translation>Aman sejak awal</translation>
-        </message>
-        <message>
-            <source>Your disk is encrypted, and app confinement and kernel hardening are on before you ever sign in.</source>
-            <translation>Disk Anda terenkripsi, dan pembatasan aplikasi serta penguatan kernel sudah aktif bahkan sebelum Anda masuk.</translation>
-        </message>
-        <message>
-            <source>App confinement and kernel hardening are on before you ever sign in. There is nothing to set up.</source>
-            <translation>Pembatasan aplikasi dan penguatan kernel sudah aktif bahkan sebelum Anda masuk. Tidak ada yang perlu diatur.</translation>
-        </message>
-        <message>
-            <source>Runs Windows apps</source>
-            <translation>Menjalankan aplikasi Windows</translation>
-        </message>
-        <message>
-            <source>Double-click a Windows installer and Wild OS builds a sandbox for it.</source>
-            <translation>Klik dua kali penginstal Windows dan Wild OS akan membuatkan sandbox untuknya.</translation>
-        </message>
-        <message>
-            <source>Your files come too</source>
-            <translation>Berkas Anda ikut serta</translation>
-        </message>
-        <message>
-            <source>After the restart you can copy documents, photos and bookmarks across from Windows.</source>
-            <translation>Setelah dimulai ulang, Anda dapat menyalin dokumen, foto, dan bookmark dari Windows.</translation>
-        </message>
-        <message>
-            <source>After the restart you can bring documents, photos and bookmarks across from a USB drive or your old computer.</source>
-            <translation>Setelah dimulai ulang, Anda dapat memindahkan dokumen, foto, dan bookmark dari drive USB atau komputer lama Anda.</translation>
-        </message>
-        <message>
-            <source>What's happening</source>
-            <translation>Yang sedang berlangsung</translation>
-        </message>
-        <message>
             <source>Off</source>
             <extracomment>Under the "Encryption" step of the install: it was skipped.</extracomment>
             <translation>Nonaktif</translation>
@@ -2096,17 +2078,40 @@ Tidak ada keluaran dari perintah.</translation>
             <extracomment>Under the step that comes after the one the install is at.</extracomment>
             <translation>Berikutnya</translation>
         </message>
+        <message>
+            <source>Applying your language, keyboard and choices</source>
+            <translation>Menerapkan bahasa, keyboard, dan pilihan Anda</translation>
+        </message>
+        <message>
+            <source>Everything starts here</source>
+            <translation>Semuanya dimulai di sini</translation>
+        </message>
+        <message>
+            <source>Press the Windows key and type. Start finds apps, files and settings on this PC, and nothing you type leaves it.</source>
+            <translation>Tekan tombol Windows dan ketik. Menu Mulai menemukan aplikasi, berkas, dan pengaturan di PC ini, dan tidak ada yang Anda ketik keluar dari PC.</translation>
+        </message>
+        <message>
+            <source>Mail and calendar, built in</source>
+            <translation>Surat dan kalender, sudah disertakan</translation>
+        </message>
+        <message>
+            <source>Add your email accounts once and your messages, events and people are together.</source>
+            <translation>Tambahkan akun email Anda sekali saja, lalu pesan, acara, dan kontak Anda menjadi satu.</translation>
+        </message>
+        <message>
+            <source>Open the files you have</source>
+            <translation>Buka berkas yang Anda miliki</translation>
+        </message>
+        <message>
+            <source>Tables, Write and Slides open and save Excel, Word and PowerPoint files.</source>
+            <translation>Tables, Write, dan Slides membuka dan menyimpan berkas Excel, Word, dan PowerPoint.</translation>
+        </message>
     </context>
     <context>
         <name>summaryq</name>
         <message>
-            <source>this disk, %1</source>
-            <extracomment>Takes the place of %1 in "Alongside Windows on %1", "In place of Windows on %1", "The whole of %1" and "Partitions you set up on %1". Its own %1 is a size such as 500 GB.</extracomment>
-            <translation>disk ini, %1</translation>
-        </message>
-        <message>
             <source>%1, %2</source>
-            <extracomment>The name of a disk and its size. It takes the place of %1 in "Alongside Windows on %1" and the like.</extracomment>
+            <extracomment>The name of a disk and its size.</extracomment>
             <translation>%1, %2</translation>
         </message>
         <message>
@@ -2114,17 +2119,9 @@ Tidak ada keluaran dari perintah.</translation>
             <translation>Siap menginstal</translation>
         </message>
         <message>
-            <source>Check everything below. This is the last step before anything on your disk changes.</source>
-            <translation>Periksa semua yang ada di bawah. Ini langkah terakhir sebelum ada yang berubah di disk Anda.</translation>
-        </message>
-        <message>
             <source>%1 GB</source>
             <extracomment>A size. GB as people write it: Go in French, for instance.</extracomment>
             <translation>%1 GB</translation>
-        </message>
-        <message>
-            <source>%1, encrypted with your disk password</source>
-            <translation>%1, dienkripsi dengan kata sandi disk Anda</translation>
         </message>
         <message>
             <source>%1, not encrypted</source>
@@ -2136,28 +2133,8 @@ Tidak ada keluaran dari perintah.</translation>
             <translation>Lokasi</translation>
         </message>
         <message>
-            <source>Alongside Windows on %1</source>
-            <translation>Berdampingan dengan Windows di %1</translation>
-        </message>
-        <message>
-            <source>Alongside the other system on %1</source>
-            <translation>Berdampingan dengan sistem lain di %1</translation>
-        </message>
-        <message>
-            <source>Windows</source>
-            <translation>Windows</translation>
-        </message>
-        <message>
             <source>Other system</source>
             <translation>Sistem lain</translation>
-        </message>
-        <message>
-            <source>Shrinks to %1. Its files and programs stay exactly as they are.</source>
-            <translation>Mengecil menjadi %1. Berkas dan programnya tetap persis seperti semula.</translation>
-        </message>
-        <message>
-            <source>Wild OS</source>
-            <translation>Wild OS</translation>
         </message>
         <message>
             <source>Will erase</source>
@@ -2169,66 +2146,13 @@ Tidak ada keluaran dari perintah.</translation>
             <translation>Tidak ada</translation>
         </message>
         <message>
-            <source>In place of Windows on %1</source>
-            <translation>Menggantikan Windows di %1</translation>
-        </message>
-        <message>
-            <source>The whole of %1</source>
-            <translation>Seluruh %1</translation>
-        </message>
-        <message>
-            <source>Erased, with all its files and programs.</source>
-            <translation>Dihapus, beserta semua berkas dan programnya.</translation>
-        </message>
-        <message>
             <source>Everything on this disk</source>
             <translation>Semua yang ada di disk ini</translation>
-        </message>
-        <message>
-            <source>Partitions you set up on %1</source>
-            <translation>Partisi yang Anda atur di %1</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>Keyboard</translation>
-        </message>
-        <message>
-            <source>Windows %1</source>
-            <extracomment>%1 is a size. Shown in a bar that draws how the disk is shared.</extracomment>
-            <translation>Windows %1</translation>
-        </message>
-        <message>
-            <source>Other system %1</source>
-            <translation>Sistem lain %1</translation>
-        </message>
-        <message>
-            <source>Wild OS %1, encrypted</source>
-            <translation>Wild OS %1, terenkripsi</translation>
-        </message>
-        <message>
-            <source>Wild OS %1</source>
-            <translation>Wild OS %1</translation>
         </message>
         <message>
             <source>Change</source>
             <extracomment>A link beside a row of the summary, back to where it was chosen.</extracomment>
             <translation>Ubah</translation>
-        </message>
-        <message>
-            <source>Takes about 10 minutes. Keep the computer plugged in.</source>
-            <translation>Memerlukan waktu sekitar 10 menit. Biarkan komputer tetap tersambung ke listrik.</translation>
-        </message>
-        <message>
-            <source>Takes about 10 minutes. Keep the computer plugged in; you can keep using this trial while it installs.</source>
-            <translation>Memerlukan waktu sekitar 10 menit. Biarkan komputer tetap tersambung ke listrik; Anda dapat terus menggunakan sesi uji coba ini selama instalasi.</translation>
-        </message>
-        <message>
-            <source>Steam</source>
-            <translation>Steam</translation>
-        </message>
-        <message>
-            <source>Heroic</source>
-            <translation>Heroic</translation>
         </message>
         <message>
             <source>Anti-cheat</source>
@@ -2239,32 +2163,12 @@ Tidak ada keluaran dari perintah.</translation>
             <translation>Program Windows</translation>
         </message>
         <message>
-            <source>%1 and Music, Videos, PDF and Capture, without the office apps</source>
-            <translation>%1 serta Musik, Video, PDF, dan Capture, tanpa aplikasi kantor</translation>
-        </message>
-        <message>
             <source>%1 and %2 of the 5 office apps</source>
             <translation>%1 dan %2 dari 5 aplikasi kantor</translation>
         </message>
         <message>
-            <source>%1 and all the Wild OS apps</source>
-            <translation>%1 dan semua aplikasi Wild OS</translation>
-        </message>
-        <message>
             <source>Comes with</source>
             <translation>Disertai</translation>
-        </message>
-        <message>
-            <source>Runs</source>
-            <translation>Berjalan</translation>
-        </message>
-        <message>
-            <source>Light on memory</source>
-            <translation>Hemat memori</translation>
-        </message>
-        <message>
-            <source>Full experience</source>
-            <translation>Pengalaman penuh</translation>
         </message>
         <message>
             <source>After you sign in</source>
@@ -2278,44 +2182,107 @@ Tidak ada keluaran dari perintah.</translation>
             <source>Nothing more to set up</source>
             <translation>Tidak ada lagi yang perlu disiapkan</translation>
         </message>
+        <message>
+            <source>This is the last step before anything on your disk changes.</source>
+            <translation>Ini langkah terakhir sebelum ada yang berubah di disk Anda.</translation>
+        </message>
+        <message>
+            <source>%1, without the office apps</source>
+            <translation>%1, tanpa aplikasi perkantoran</translation>
+        </message>
+        <message>
+            <source>%1 and all the office apps</source>
+            <translation>%1 dan semua aplikasi perkantoran</translation>
+        </message>
+        <message>
+            <source>%1, light on memory</source>
+            <extracomment>%1 is what is installed, such as "Brave and all the office apps". "full experience" is how Wild OS runs.</extracomment>
+            <translation>%1, hemat memori</translation>
+        </message>
+        <message>
+            <source>%1, full experience</source>
+            <translation>%1, pengalaman lengkap</translation>
+        </message>
+        <message>
+            <source>Beside Windows, which shrinks to %1</source>
+            <translation>Berdampingan dengan Windows, yang diperkecil menjadi %1</translation>
+        </message>
+        <message>
+            <source>Beside the other system, which shrinks to %1</source>
+            <translation>Berdampingan dengan sistem lain, yang diperkecil menjadi %1</translation>
+        </message>
+        <message>
+            <source>In place of Windows</source>
+            <translation>Menggantikan Windows</translation>
+        </message>
+        <message>
+            <source>The whole disk</source>
+            <translation>Seluruh disk</translation>
+        </message>
+        <message>
+            <source>The partitions you set up</source>
+            <translation>Partisi yang Anda atur</translation>
+        </message>
+        <message>
+            <source>%1, encrypted</source>
+            <extracomment>%1 is where Wild OS goes, such as "In place of Windows".</extracomment>
+            <translation>%1, terenkripsi</translation>
+        </message>
+        <message>
+            <source>Including Windows and all its files and programs.</source>
+            <translation>Termasuk Windows beserta semua berkas dan programnya.</translation>
+        </message>
+        <message>
+            <source>Including the other system and all its files.</source>
+            <translation>Termasuk sistem lain beserta semua berkasnya.</translation>
+        </message>
+        <message>
+            <source>Language</source>
+            <translation>Bahasa</translation>
+        </message>
+        <message>
+            <source>%1, %2 keyboard</source>
+            <extracomment>The language, then the name of a keyboard layout.</extracomment>
+            <translation>%1, keyboard %2</translation>
+        </message>
+        <message>
+            <source>Takes about 10 minutes. Keep the PC plugged in.</source>
+            <translation>Memerlukan sekitar 10 menit. Biarkan PC tersambung ke listrik.</translation>
+        </message>
     </context>
     <context>
         <name>welcomeq</name>
         <message>
-            <source>Before we start</source>
-            <translation>Sebelum kita mulai</translation>
-        </message>
-        <message>
             <source>Checking this computer.</source>
             <translation>Memeriksa komputer ini.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. One thing in Windows needs changing before Wild OS can safely sit alongside it.</source>
-            <translation>Kami telah memeriksa komputer ini. Ada satu hal di Windows yang perlu diubah sebelum Wild OS dapat berdampingan dengannya secara aman.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Two things in Windows need changing before Wild OS can safely sit alongside it.</source>
-            <translation>Kami telah memeriksa komputer ini. Ada dua hal di Windows yang perlu diubah sebelum Wild OS dapat berdampingan dengannya secara aman.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Three things in Windows need changing before Wild OS can safely sit alongside it.</source>
-            <translation>Kami telah memeriksa komputer ini. Ada tiga hal di Windows yang perlu diubah sebelum Wild OS dapat berdampingan dengannya secara aman.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. One thing needs your attention.</source>
-            <translation>Kami telah memeriksa komputer ini. Ada satu hal yang perlu Anda perhatikan.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Everything is ready for Wild OS.</source>
-            <translation>Kami telah memeriksa komputer ini. Semuanya siap untuk Wild OS.</translation>
         </message>
         <message>
             <source>Wild OS cannot be installed on this computer</source>
             <translation>Wild OS tidak dapat diinstal di komputer ini</translation>
         </message>
         <message>
-            <source>Show me how</source>
-            <translation>Tunjukkan caranya</translation>
+            <source>This PC</source>
+            <translation>PC ini</translation>
+        </message>
+        <message>
+            <source>One thing in Windows needs changing before Wild OS can sit beside it. Replacing Windows needs no change.</source>
+            <translation>Satu hal di Windows perlu diubah sebelum Wild OS dapat dipasang berdampingan. Jika Windows diganti, tidak ada yang perlu diubah.</translation>
+        </message>
+        <message>
+            <source>Two things in Windows need changing before Wild OS can sit beside it. Replacing Windows needs neither.</source>
+            <translation>Dua hal di Windows perlu diubah sebelum Wild OS dapat dipasang berdampingan. Jika Windows diganti, keduanya tidak perlu diubah.</translation>
+        </message>
+        <message>
+            <source>Three things in Windows need changing before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
+            <translation>Tiga hal di Windows perlu diubah sebelum Wild OS dapat dipasang berdampingan. Jika Windows diganti, tidak satu pun perlu diubah.</translation>
+        </message>
+        <message>
+            <source>One thing needs your attention.</source>
+            <translation>Satu hal memerlukan perhatian Anda.</translation>
+        </message>
+        <message>
+            <source>Everything is ready for Wild OS.</source>
+            <translation>Semuanya siap untuk Wild OS.</translation>
         </message>
     </context>
 </TS>

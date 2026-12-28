@@ -38,24 +38,10 @@ The installer will quit and all changes will be lost.</source>
             <translation>A %1 már telepítve van erre a lemezre. Az újbóli telepítés lecseréli, a lemezen lévő minden mással együtt.</translation>
         </message>
         <message>
-            <source>%1 is using %2 of its space</source>
-            <extracomment>%1 is the other system (Windows), %2 a size such as 120 GB.</extracomment>
-            <translation>%1: %2 van használatban</translation>
-        </message>
-        <message>
-            <source>%1, %2</source>
-            <extracomment>%1 is the name of a disk, %2 its size.</extracomment>
-            <translation>%1, %2</translation>
-        </message>
-        <message>
             <source>Bootloader location:</source>
             <comment>@label</comment>
             <extracomment>Wild OS says "Install the boot loader on:" instead. Translate that, not the text above.</extracomment>
             <translation>A rendszertöltő telepítése ide:</translation>
-        </message>
-        <message>
-            <source>Choose disks and partitions yourself. For experienced users.</source>
-            <translation>A lemezek és partíciók kézi kiválasztása. Tapasztalt felhasználóknak.</translation>
         </message>
         <message>
             <source>EFI system partition:</source>
@@ -64,57 +50,9 @@ The installer will quit and all changes will be lost.</source>
             <translation>Indítópartíció:</translation>
         </message>
         <message>
-            <source>Erases the whole disk, %1 and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>A teljes lemezt törli, ezekkel együtt: %1 és az Ön fájljai. Először másolja biztonságos helyre mindazt, amit meg szeretne tartani.</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk, the %1 already on it and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>A teljes lemezt törli, a rajta már meglévő %1 rendszerrel és az Ön fájljaival együtt. Először másolja biztonságos helyre mindazt, amit meg szeretne tartani.</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk, the other systems and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>A teljes lemezt törli, a többi rendszerrel és az Ön fájljaival együtt. Először másolja biztonságos helyre mindazt, amit meg szeretne tartani.</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk. Copy anything you want to keep somewhere safe first.</source>
-            <translation>A teljes lemezt törli. Először másolja biztonságos helyre mindazt, amit meg szeretne tartani.</translation>
-        </message>
-        <message>
-            <source>Install alongside %1</source>
-            <translation>Telepítés %1 mellé</translation>
-        </message>
-        <message>
-            <source>Install alongside the other systems</source>
-            <translation>Telepítés a többi rendszer mellé</translation>
-        </message>
-        <message>
-            <source>Keeps %1 and all your files. Drag the divider to share the space.</source>
-            <translation>%1 és az Ön összes fájlja megmarad. Az elválasztó húzásával oszthatja fel a helyet.</translation>
-        </message>
-        <message>
-            <source>Keeps them and all your files. Drag the divider to share the space.</source>
-            <translation>A többi rendszer és az Ön összes fájlja megmarad. Az elválasztó húzásával oszthatja fel a helyet.</translation>
-        </message>
-        <message>
             <source>No swap</source>
             <comment>@label</comment>
             <translation>Nincs cserehely</translation>
-        </message>
-        <message>
-            <source>Not available until Windows is shut down fully. See Before we start.</source>
-            <translation>Nem érhető el, amíg a Windows nincs teljesen leállítva. Lásd: „Mielőtt elkezdjük”.</translation>
-        </message>
-        <message>
-            <source>Not available while BitLocker is on in Windows. See Before we start.</source>
-            <translation>Nem érhető el, amíg a BitLocker be van kapcsolva a Windowsban. Lásd: „Mielőtt elkezdjük”.</translation>
-        </message>
-        <message>
-            <source>Not available while Windows Fast Startup is on. See Before we start.</source>
-            <translation>Nem érhető el, amíg a Windows gyors rendszerindítása be van kapcsolva. Lásd: „Mielőtt elkezdjük”.</translation>
-        </message>
-        <message>
-            <source>Planning to use Windows mode? Give %1 100 GB or more.</source>
-            <translation>Windows-módot tervez használni? Adjon a %1 rendszernek legalább 100 GB helyet.</translation>
         </message>
         <message>
             <source>Replace %1 with %2</source>
@@ -124,10 +62,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Replace a partition</source>
             <translation>Partíció cseréje</translation>
-        </message>
-        <message>
-            <source>Replace everything on this disk</source>
-            <translation>A lemez teljes tartalmának cseréje</translation>
         </message>
         <message>
             <source>Replaces a partition with %1.</source>
@@ -140,18 +74,10 @@ The installer will quit and all changes will be lost.</source>
             <translation>&amp;Lemez</translation>
         </message>
         <message>
-            <source>Something else</source>
-            <translation>Egyéb megoldás</translation>
-        </message>
-        <message>
             <source>Swap to file</source>
             <comment>@label</comment>
             <extracomment>Wild OS says "Swap file" instead. Translate that, not the text above.</extracomment>
             <translation>Lapozófájl</translation>
-        </message>
-        <message>
-            <source>There is no other system on this disk, so %1 can use all of it.</source>
-            <translation>Ezen a lemezen nincs másik rendszer, így a %1 az egészet használhatja.</translation>
         </message>
         <message>
             <source>This storage device already has an operating system on it, but the partition table &lt;strong&gt;%1&lt;/strong&gt; is different from the needed &lt;strong&gt;%2&lt;/strong&gt;.&lt;br/&gt;</source>
@@ -174,33 +100,155 @@ The installer will quit and all changes will be lost.</source>
             <translation>Ezen a számítógépen már van %1, de a %2 nem tud helyet csinálni mellette. Lehet, hogy kevés a szabad hely, vagy BitLocker zárolja a lemezt.</translation>
         </message>
         <message>
-            <source>We found %1 on this computer. To keep it, first change the Windows settings listed in Before we start.</source>
-            <translation>Ezen a számítógépen már van %1. Ha meg szeretné tartani, először módosítsa a „Mielőtt elkezdjük” lépésben felsorolt Windows-beállításokat.</translation>
-        </message>
-        <message>
-            <source>We found %1 on this computer. You can keep it and choose which one to use each time you start up.</source>
-            <translation>Ezen a számítógépen már van %1. Megtarthatja, és minden indításkor kiválaszthatja, melyik rendszert használja.</translation>
-        </message>
-        <message>
             <source>We found other systems on this computer, but %1 cannot make room beside them.</source>
             <translation>Ezen a számítógépen más rendszerek is vannak, de a %1 nem tud helyet csinálni mellettük.</translation>
-        </message>
-        <message>
-            <source>We found other systems on this computer. You can keep them and choose which one to use each time you start up.</source>
-            <translation>Ezen a számítógépen más rendszerek is vannak. Megtarthatja őket, és minden indításkor kiválaszthatja, melyiket használja.</translation>
         </message>
         <message>
             <source>Where should %1 go?</source>
             <translation>Hová kerüljön a %1?</translation>
         </message>
         <message>
-            <source>Windows needs 40 GB free for this. See Before we start.</source>
-            <translation>Ehhez 40 GB szabad helyre van szükség a Windowsban. Lásd: „Mielőtt elkezdjük”.</translation>
+            <source>another system</source>
+            <extracomment>Takes the place of a name such as Windows in "Keep %1 and add %2", "Replace %1 with %2" and "We found %1 on this computer".</extracomment>
+            <translation>egy másik rendszer</translation>
         </message>
         <message>
-            <source>another system</source>
-            <extracomment>Takes the place of a name such as Windows in "Install alongside %1", "Replace %1 with %2" and "We found %1 on this computer".</extracomment>
-            <translation>egy másik rendszer</translation>
+            <source>%1 and Windows programs need %2. Give %1 more room, or turn Windows programs off in Your setup.</source>
+            <translation>A %1 és a Windows-programok helyigénye: %2. Adjon több helyet a %1 rendszernek, vagy kapcsolja ki a Windows-programokat az Az Ön beállításai lépésben.</translation>
+        </message>
+        <message>
+            <source>%1 gets %2 for itself and Windows programs, and %3 for your files.</source>
+            <extracomment>%1 is Wild OS, %2 and %3 are sizes.</extracomment>
+            <translation>A %1 ennyit kap magának és a Windows-programoknak: %2, az Ön fájljainak pedig ennyi jut: %3.</translation>
+        </message>
+        <message>
+            <source>%1 gets %2 for itself, and %3 for your files.</source>
+            <extracomment>%1 is Wild OS, %2 and %3 are sizes.</extracomment>
+            <translation>A %1 ennyit kap magának: %2, az Ön fájljainak pedig ennyi jut: %3.</translation>
+        </message>
+        <message>
+            <source>%1 gets the whole disk. %2 and every file on it are erased.</source>
+            <extracomment>%1 is Wild OS, %2 the other system (Windows).</extracomment>
+            <translation>A %1 a teljes lemezt megkapja. Törlődik: %2 és annak minden fájlja.</translation>
+        </message>
+        <message>
+            <source>%1 gets the whole disk. The other systems and every file on them are erased.</source>
+            <translation>A %1 a teljes lemezt megkapja. A többi rendszer és azok minden fájlja törlődik.</translation>
+        </message>
+        <message>
+            <source>%1 keeps %2 and uses %3 today.</source>
+            <extracomment>%1 is the other system (Windows), %2 and %3 are sizes.</extracomment>
+            <translation>%1: %2 marad meg neki, és ma %3 van használatban.</translation>
+        </message>
+        <message>
+            <source>%1 needs %2. Give it more room.</source>
+            <translation>A %1 helyigénye: %2. Adjon neki több helyet.</translation>
+        </message>
+        <message>
+            <source>Choose partitions and what each is for. For experienced users.</source>
+            <translation>Partíciók és szerepük kiválasztása. Tapasztalt felhasználóknak.</translation>
+        </message>
+        <message>
+            <source>Everything on the disk is erased, the %1 already on it and your files included.</source>
+            <translation>A lemezen minden törlődik, a rajta már meglévő %1 rendszerrel és az Ön fájljaival együtt.</translation>
+        </message>
+        <message>
+            <source>Everything on the disk is erased.</source>
+            <translation>A lemezen minden törlődik.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased, including %1 and every file and program on it. Copy anything you want to keep first.</source>
+            <translation>Ezen a lemezen minden törlődik, ezzel együtt: %1 és annak minden fájlja és programja. Előbb másolja át máshová, amit meg szeretne tartani.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased, including %1 and the %2 of files and programs on it. Copy anything you want to keep first.</source>
+            <translation>Ezen a lemezen minden törlődik, ezzel együtt: %1 és annak fájljai és programjai (%2). Előbb másolja át máshová, amit meg szeretne tartani.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased.</source>
+            <translation>Ezen a lemezen minden törlődik.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased. Copy anything you want to keep first.</source>
+            <translation>Ezen a lemezen minden törlődik. Előbb másolja át máshová, amit meg szeretne tartani.</translation>
+        </message>
+        <message>
+            <source>Half each</source>
+            <extracomment>Both systems get half of the disk. One of three choices side by side, so keep it short.</extracomment>
+            <translation>Fele-fele</translation>
+        </message>
+        <message>
+            <source>How much should %1 get?</source>
+            <translation>Mennyi helyet kapjon a %1?</translation>
+        </message>
+        <message>
+            <source>Keep %1 and add %2</source>
+            <extracomment>%1 is the other system (Windows), %2 is Wild OS.</extracomment>
+            <translation>A %1 megtartása és a %2 hozzáadása</translation>
+        </message>
+        <message>
+            <source>Keep the other systems and add %1</source>
+            <translation>A többi rendszer megtartása és a %1 hozzáadása</translation>
+        </message>
+        <message>
+            <source>Not available until Windows has 40 GB free. See This PC.</source>
+            <translation>Csak akkor érhető el, ha a Windows-ban van 40 GB szabad hely. Lásd: Ez a számítógép.</translation>
+        </message>
+        <message>
+            <source>Not available until the Windows settings on This PC are changed.</source>
+            <translation>Csak akkor érhető el, ha módosította az Ez a számítógép lépésben látható Windows-beállításokat.</translation>
+        </message>
+        <message>
+            <source>Nothing is erased.</source>
+            <translation>Semmi sem törlődik.</translation>
+        </message>
+        <message>
+            <source>Recommended, %1</source>
+            <extracomment>%1 is a size. One of three choices side by side, so keep it short.</extracomment>
+            <translation>Ajánlott, %1</translation>
+        </message>
+        <message>
+            <source>Set up disks yourself</source>
+            <translation>Lemezek kézi beállítása</translation>
+        </message>
+        <message>
+            <source>Smallest, %1</source>
+            <extracomment>%1 is a size. One of three choices side by side, so keep it short.</extracomment>
+            <translation>Legkisebb, %1</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with %2 on it.</source>
+            <extracomment>%1 is a size, %2 the other system (Windows).</extracomment>
+            <translation>Ebben a számítógépben egy lemez van (%1), rajta: %2.</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with no other system on it.</source>
+            <translation>Ebben a számítógépben egy lemez van (%1), és nincs rajta másik rendszer.</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with other systems on it.</source>
+            <translation>Ebben a számítógépben egy lemez van (%1), és más rendszerek is vannak rajta.</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with %2 on it.</source>
+            <extracomment>%1 is a size, %2 the other system (Windows).</extracomment>
+            <translation>A lemez mérete %1, rajta: %2.</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with no other system on it.</source>
+            <translation>A lemez mérete %1, és nincs rajta másik rendszer.</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with other systems on it.</source>
+            <translation>A lemez mérete %1, és más rendszerek is vannak rajta.</translation>
+        </message>
+        <message>
+            <source>Use the whole disk</source>
+            <translation>A teljes lemez használata</translation>
+        </message>
+        <message>
+            <source>You pick which to use each time the PC starts. Nothing is erased.</source>
+            <translation>A számítógép minden indításakor kiválaszthatja, melyiket használja. Semmi sem törlődik.</translation>
         </message>
     </context>
     <context>
@@ -245,11 +293,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>%1 MB</translation>
         </message>
         <message>
-            <source>%1, %2. Nothing changes until you press Install.</source>
-            <extracomment>%1 is the name of a disk, %2 its size. Install is the button's word, as in the footer.</extracomment>
-            <translation>%1, %2. Semmi sem változik, amíg meg nem nyomja a Telepítés gombot.</translation>
-        </message>
-        <message>
             <source>%1, encrypted</source>
             <extracomment>%1 is a file system such as Btrfs.</extracomment>
             <translation>%1, titkosított</translation>
@@ -264,10 +307,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>&lt;b&gt;Törlődik: %1.&lt;/b&gt;</translation>
         </message>
         <message>
-            <source>&lt;b&gt;Will erase: nothing.&lt;/b&gt;</source>
-            <translation>&lt;b&gt;Semmi sem törlődik.&lt;/b&gt;</translation>
-        </message>
-        <message>
             <source>Add partition</source>
             <translation>Partíció hozzáadása</translation>
         </message>
@@ -278,10 +317,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Choose what it is for</source>
             <translation>Válassza ki, mire való</translation>
-        </message>
-        <message>
-            <source>Choose what this partition is for.</source>
-            <translation>Válassza ki, mire való ez a partíció.</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -327,17 +362,9 @@ The installer will quit and all changes will be lost.</source>
             <translation>Új partíció</translation>
         </message>
         <message>
-            <source>No partition picked</source>
-            <translation>Nincs kiválasztott partíció</translation>
-        </message>
-        <message>
             <source>Other partition (%1)</source>
             <extracomment>%1 is a file system such as ext4.</extracomment>
             <translation>Másik partíció (%1)</translation>
-        </message>
-        <message>
-            <source>Pick a partition in the list or on the map, or add one in free space.</source>
-            <translation>Válasszon egy partíciót a listából vagy a térképről, vagy adjon hozzá egyet a szabad helyen.</translation>
         </message>
         <message>
             <source>Set up disks yourself</source>
@@ -359,11 +386,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Undo all changes</source>
             <translation>Minden módosítás visszavonása</translation>
-        </message>
-        <message>
-            <source>Use for</source>
-            <extracomment>The heading over a partition's roles: Wild OS system, Your files, Swap and so on.</extracomment>
-            <translation>Felhasználás</translation>
         </message>
         <message>
             <source>Uses the same password as the system</source>
@@ -396,10 +418,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>A Windows és a fájljai változatlanok maradnak.</translation>
         </message>
         <message>
-            <source>Windows and its files. To make room beside it, go back and choose Install alongside Windows, or delete it here to erase it.</source>
-            <translation>A Windows és a fájljai. Ha helyet szeretne csinálni mellette, lépjen vissza, és válassza a „Telepítés Windows mellé” lehetőséget, vagy törölje itt a partíciót a Windows és a fájljai törléséhez.</translation>
-        </message>
-        <message>
             <source>Windows data</source>
             <translation>Windows-adatok</translation>
         </message>
@@ -418,10 +436,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Wipes what is on it and starts afresh</source>
             <translation>Törli a tartalmát, és tiszta lappal indul</translation>
-        </message>
-        <message>
-            <source>Your files</source>
-            <translation>Az Ön fájljai</translation>
         </message>
         <message>
             <source>Your files (Home)</source>
@@ -453,12 +467,68 @@ The installer will quit and all changes will be lost.</source>
             <source>used when memory is full, encrypted</source>
             <translation>akkor használatos, ha megtelt a memória, titkosított</translation>
         </message>
-    </context>
-    <context>
-        <name>DiskMapView</name>
+        <message>
+            <source>%1 used</source>
+            <extracomment>%1 is a size. How full a part of the disk is.</extracomment>
+            <translation>%1 használatban</translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <extracomment>%1 is the size of a part of the disk, %2 what is on it, such as "NTFS, encrypted" or "148 GB used".</extracomment>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>Choose what each part of the disk is for.</source>
+            <translation>Válassza ki, mire valók a lemez egyes részei.</translation>
+        </message>
+        <message>
+            <source>Choose what the new partition is for.</source>
+            <translation>Válassza ki, mire való az új partíció.</translation>
+        </message>
         <message>
             <source>Free space</source>
             <translation>Szabad hely</translation>
+        </message>
+        <message>
+            <source>Keep as it is</source>
+            <extracomment>On a part of the disk this install leaves alone.</extracomment>
+            <translation>Változatlan marad</translation>
+        </message>
+        <message>
+            <source>New</source>
+            <extracomment>On a partition that this install will make.</extracomment>
+            <translation>Új</translation>
+        </message>
+        <message>
+            <source>Pick one part of the disk for the Wild OS system.</source>
+            <translation>Válassza ki a lemez egyik részét a Wild OS-rendszer számára.</translation>
+        </message>
+        <message>
+            <source>Size in GB</source>
+            <translation>Méret (GB)</translation>
+        </message>
+        <message>
+            <source>Use %1 for</source>
+            <extracomment>The name of a menu, for a screen reader. %1 is a part of the disk such as Free space.</extracomment>
+            <translation>Felhasználás: %1</translation>
+        </message>
+        <message>
+            <source>Wild OS wants %1 for its system. This works, but it may fill up.</source>
+            <translation>A Wild OS ennyi helyet szeretne a rendszerének: %1. Ez így is működik, de megtelhet.</translation>
+        </message>
+        <message numerus="yes">
+            <source>Will erase nothing, and create %n new partition(s).</source>
+            <translation>
+                <numerusform>Semmi sem törlődik, és %n új partíció jön létre.</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Will erase nothing.</source>
+            <translation>Semmi sem törlődik.</translation>
+        </message>
+        <message>
+            <source>Windows and its files. To make room beside it, go back and choose Keep Windows and add Wild OS, or delete it here to erase it.</source>
+            <translation>A Windows és a fájljai. Ha helyet szeretne csinálni mellette, lépjen vissza, és válassza „A Windows megtartása és a Wild OS hozzáadása” lehetőséget, vagy törölje itt a partíciót a Windows és a fájljai törléséhez.</translation>
         </message>
     </context>
     <context>
@@ -484,7 +554,7 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>HelpWindow</name>
+        <name>HelpPanel</name>
         <message>
             <source>Help with installing</source>
             <translation>Segítség a telepítéshez</translation>
@@ -494,20 +564,28 @@ The installer will quit and all changes will be lost.</source>
             <translation>A telepítés körülbelül 10 percig tart. A lemezen semmi sem változik, amíg az utolsó lépésben meg nem nyomja a Telepítés gombot, így előbb nyugodtan körülnézhet.</translation>
         </message>
         <message>
-            <source>Before we start</source>
-            <translation>Mielőtt elkezdjük</translation>
-        </message>
-        <message>
-            <source>Checks this computer. Amber cards are Windows settings to change in Windows before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
-            <translation>Ellenőrzi ezt a számítógépet. A sárga kártyák olyan Windows-beállítások, amelyeket a Windowsban kell módosítani, mielőtt a Wild OS mellé kerülhet. A Windows lecseréléséhez egyikre sincs szükség.</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>Billentyűzet</translation>
+            <source>Language and keyboard</source>
+            <translation>Nyelv és billentyűzet</translation>
         </message>
         <message>
             <source>Pick the layout printed on your keys and try it in the box. It matters for the disk password, which you type before anything else loads.</source>
             <translation>Válassza ki a billentyűire nyomtatott kiosztást, és próbálja ki a mezőben. Ez a lemezjelszó miatt fontos, amelyet minden más betöltése előtt kell beírni.</translation>
+        </message>
+        <message>
+            <source>This PC</source>
+            <translation>Ez a számítógép</translation>
+        </message>
+        <message>
+            <source>Checks this computer. An amber mark is a setting to change in Windows before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
+            <translation>Ellenőrzi ezt a számítógépet. A borostyánsárga jel olyan beállítást mutat, amelyet a Windowsban módosítani kell, mielőtt a Wild OS mellé kerülhet. A Windows lecseréléséhez egyikre sincs szükség.</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Az Ön beállításai</translation>
+        </message>
+        <message>
+            <source>A few questions about how you will use this PC. Anything you skip can be set up later in Settings.</source>
+            <translation>Néhány kérdés arról, hogyan fogja használni ezt a számítógépet. Amit kihagy, az később beállítható a Beállításokban.</translation>
         </message>
         <message>
             <source>Where to install</source>
@@ -518,48 +596,96 @@ The installer will quit and all changes will be lost.</source>
             <translation>Tartsa meg a Windowst, és ossza meg a lemezt, cserélje le a Windowst, vagy állítsa be a partíciókat saját maga.</translation>
         </message>
         <message>
-            <source>Encryption</source>
-            <translation>Titkosítás</translation>
+            <source>Disk password</source>
+            <translation>Lemezjelszó</translation>
         </message>
         <message>
-            <source>Your disk password locks everything when the computer is off. The recovery key is a spare way in, in case you forget the password.</source>
-            <translation>A lemezjelszó mindent zárol, amikor a számítógép ki van kapcsolva. A helyreállítási kulcs tartalék megoldás a belépésre, ha elfelejtené a jelszót.</translation>
+            <source>Locks everything when the computer is off. The recovery key is a spare way in, in case you forget it.</source>
+            <translation>Mindent zárol, amikor a számítógép ki van kapcsolva. A helyreállítási kulcs tartalék hozzáférés arra az esetre, ha elfelejtené a jelszót.</translation>
         </message>
         <message>
             <source>Afterwards</source>
             <translation>Utána</translation>
         </message>
         <message>
-            <source>When the computer restarts, Wild OS asks for your name and account, Wi-Fi and where you are, and can bring your files across from Windows.</source>
-            <translation>A számítógép újraindulása után a Wild OS megkérdezi a nevét és a fiókját, a Wi-Fi-t és azt, hogy hol tartózkodik, és át tudja hozni a fájljait a Windowsból.</translation>
+            <source>When the computer restarts, Wild OS asks for your region, Wi-Fi and account, and can bring your files across from Windows.</source>
+            <translation>A számítógép újraindulása után a Wild OS megkérdezi a régiót, a Wi-Fi-t és a fiókot, és áthozhatja a fájljait a Windowsból.</translation>
         </message>
         <message>
             <source>Which one is right for me?</source>
             <translation>Melyik a megfelelő számomra?</translation>
         </message>
         <message>
-            <source>Install alongside Windows</source>
-            <translation>Telepítés Windows mellé</translation>
+            <source>Keep Windows and add Wild OS</source>
+            <translation>A Windows megtartása és a Wild OS hozzáadása</translation>
         </message>
         <message>
             <source>Best if you still need Windows now and then. Both stay on the disk, and each time you switch on you pick which one starts. Windows keeps its files, and the space you give Wild OS comes from Windows' free space.</source>
             <translation>Akkor a legjobb, ha néha még szüksége van a Windowsra. Mindkettő a lemezen marad, és minden bekapcsoláskor kiválasztja, melyik induljon el. A Windows megtartja a fájljait, a Wild OS helye pedig a Windows szabad helyéből származik.</translation>
         </message>
         <message>
-            <source>Replace Windows</source>
-            <translation>A Windows lecserélése</translation>
+            <source>Replace Windows with Wild OS</source>
+            <translation>A Windows lecserélése a Wild OS-re</translation>
         </message>
         <message>
             <source>Best if you are done with Windows. Everything on the disk is erased, so copy your files to a USB drive or online storage first. Wild OS gets the whole disk.</source>
             <translation>Akkor a legjobb, ha már nincs szüksége a Windowsra. A lemezen minden törlődik, ezért először másolja a fájljait USB-meghajtóra vagy online tárhelyre. A Wild OS a teljes lemezt megkapja.</translation>
         </message>
         <message>
-            <source>Something else</source>
-            <translation>Egyéb megoldás</translation>
+            <source>Set up disks yourself</source>
+            <translation>Lemezek kézi beállítása</translation>
         </message>
         <message>
             <source>For people who know partitions: decide what each part of the disk is for, its size and whether it is encrypted.</source>
             <translation>Azoknak, akik értenek a partíciókhoz: eldöntheti, mire való a lemez egyes része, mekkora legyen, és titkosítva legyen-e.</translation>
+        </message>
+        <message>
+            <source>Turning on virtualisation</source>
+            <translation>A virtualizáció bekapcsolása</translation>
+        </message>
+        <message>
+            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
+            <translation>A Windows-programok a Windows egy másolatában futnak, amelyhez a processzor virtualizációja szükséges. Ez a számítógép belső vezérlőprogramjának egyik beállítása, abban a menüben, amely minden más elindulása előtt érhető el. A bekapcsolása semmi mást nem módosít.</translation>
+        </message>
+        <message>
+            <source>What it is called</source>
+            <translation>Hogyan hívják</translation>
+        </message>
+        <message>
+            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
+            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V vagy SVM Mode. Általában az Advanced, a CPU Configuration vagy a Security részben található.</translation>
+        </message>
+        <message>
+            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
+            <translation>Indítsa újra a számítógépet. Induláskor nyomja meg azt a billentyűt, amelyet a Setup vagy a BIOS mellett mutat: ez gyakran az F2, a Delete, az F10 vagy az Esc.</translation>
+        </message>
+        <message>
+            <source>Find the virtualisation setting and set it to Enabled.</source>
+            <translation>Keresse meg a virtualizáció beállítását, és állítsa Enabled értékre.</translation>
+        </message>
+        <message>
+            <source>Save and exit, usually with F10, and start this installer again.</source>
+            <translation>Mentsen és lépjen ki, általában az F10 billentyűvel, majd indítsa el újra ezt a telepítőt.</translation>
+        </message>
+        <message>
+            <source>Starting the installer in UEFI mode</source>
+            <translation>A telepítő indítása UEFI módban</translation>
+        </message>
+        <message>
+            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
+            <translation>Ez a telepítő a régi módon, legacy BIOS módban indult. A Wild OS így is gond nélkül települ, de az anti-cheatet használó játékokhoz korszerű módon, UEFI-vel és bekapcsolt Secure Boottal indított számítógép kell.</translation>
+        </message>
+        <message>
+            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
+            <translation>Indítsa újra a számítógépet csatlakoztatott USB-meghajtóval. Induláskor nyomja meg a rendszerindítási menü billentyűjét: ez gyakran az F12, az F11, az F8 vagy az Esc.</translation>
+        </message>
+        <message>
+            <source>Pick the USB stick's entry that starts with UEFI.</source>
+            <translation>Válassza az USB-meghajtó UEFI kezdetű bejegyzését.</translation>
+        </message>
+        <message>
+            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
+            <translation>Ha nincs UEFI bejegyzés, nyissa meg a belső vezérlőprogram beállításait (gyakran F2 vagy Delete), kapcsolja ki a CSM vagy a Legacy támogatást, mentsen, és próbálja újra.</translation>
         </message>
         <message>
             <source>Pausing BitLocker in Windows</source>
@@ -686,64 +812,12 @@ The installer will quit and all changes will be lost.</source>
             <translation>Kicsit gyorsabban indul, de bárki, akinél a számítógépe van, elolvashatja a fájljait.</translation>
         </message>
         <message>
-            <source>Got it</source>
-            <translation>Értem</translation>
+            <source>The installer's log</source>
+            <translation>A telepítő naplója</translation>
         </message>
         <message>
-            <source>Your setup</source>
-            <translation>Az Ön beállításai</translation>
-        </message>
-        <message>
-            <source>A few questions about how you will use this PC. Each yes adds a screen with the details. Anything you skip can be set up later in Settings.</source>
-            <translation>Néhány kérdés arról, hogyan fogja használni ezt a számítógépet. Minden igen válasz egy további képernyőt ad hozzá a részletekkel. Amit kihagy, később beállíthatja a Beállításokban.</translation>
-        </message>
-        <message>
-            <source>Turning on virtualisation</source>
-            <translation>A virtualizáció bekapcsolása</translation>
-        </message>
-        <message>
-            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
-            <translation>A Windows-programok a Windows egy másolatában futnak, amelyhez a processzor virtualizációja szükséges. Ez a számítógép belső vezérlőprogramjának egyik beállítása, abban a menüben, amely minden más elindulása előtt érhető el. A bekapcsolása semmi mást nem módosít.</translation>
-        </message>
-        <message>
-            <source>What it is called</source>
-            <translation>Hogyan hívják</translation>
-        </message>
-        <message>
-            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
-            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V vagy SVM Mode. Általában az Advanced, a CPU Configuration vagy a Security részben található.</translation>
-        </message>
-        <message>
-            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
-            <translation>Indítsa újra a számítógépet. Induláskor nyomja meg azt a billentyűt, amelyet a Setup vagy a BIOS mellett mutat: ez gyakran az F2, a Delete, az F10 vagy az Esc.</translation>
-        </message>
-        <message>
-            <source>Find the virtualisation setting and set it to Enabled.</source>
-            <translation>Keresse meg a virtualizáció beállítását, és állítsa Enabled értékre.</translation>
-        </message>
-        <message>
-            <source>Save and exit, usually with F10, and start this installer again.</source>
-            <translation>Mentsen és lépjen ki, általában az F10 billentyűvel, majd indítsa el újra ezt a telepítőt.</translation>
-        </message>
-        <message>
-            <source>Starting the installer in UEFI mode</source>
-            <translation>A telepítő indítása UEFI módban</translation>
-        </message>
-        <message>
-            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
-            <translation>Ez a telepítő a régi módon, legacy BIOS módban indult. A Wild OS így is gond nélkül települ, de az anti-cheatet használó játékokhoz korszerű módon, UEFI-vel és bekapcsolt Secure Boottal indított számítógép kell.</translation>
-        </message>
-        <message>
-            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
-            <translation>Indítsa újra a számítógépet csatlakoztatott USB-meghajtóval. Induláskor nyomja meg a rendszerindítási menü billentyűjét: ez gyakran az F12, az F11, az F8 vagy az Esc.</translation>
-        </message>
-        <message>
-            <source>Pick the USB stick's entry that starts with UEFI.</source>
-            <translation>Válassza az USB-meghajtó UEFI kezdetű bejegyzését.</translation>
-        </message>
-        <message>
-            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
-            <translation>Ha nincs UEFI bejegyzés, nyissa meg a belső vezérlőprogram beállításait (gyakran F2 vagy Delete), kapcsolja ki a CSM vagy a Legacy támogatást, mentsen, és próbálja újra.</translation>
+            <source>Close</source>
+            <translation>Bezárás</translation>
         </message>
     </context>
     <context>
@@ -791,25 +865,6 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>LanguageWindow</name>
-        <message>
-            <source>Choose your language</source>
-            <translation>Válasszon nyelvet</translation>
-        </message>
-        <message>
-            <source>Search languages</source>
-            <translation>Nyelvek keresése</translation>
-        </message>
-        <message>
-            <source>No language matches "%1"</source>
-            <translation>Nincs ennek megfelelő nyelv: „%1”</translation>
-        </message>
-        <message>
-            <source>Done</source>
-            <translation>Kész</translation>
-        </message>
-    </context>
-    <context>
         <name>LicenceWindow</name>
         <message>
             <source>GNU General Public License</source>
@@ -845,24 +900,16 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>PartitionRowsView</name>
-        <message>
-            <source>Keep as is</source>
-            <extracomment>On a partition this install leaves alone.</extracomment>
-            <translation>Változatlan marad</translation>
-        </message>
-        <message>
-            <source>New</source>
-            <extracomment>On a partition that this install will make.</extracomment>
-            <translation>Új</translation>
-        </message>
-    </context>
-    <context>
         <name>PartitionSplitterWidget</name>
         <message>
             <source>%1 GB</source>
             <extracomment>A size. GB as people write it: Go in French, for instance.</extracomment>
             <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>Space kept for %1</source>
+            <extracomment>The name of a slider, for a screen reader. %1 is the other system (Windows).</extracomment>
+            <translation>Megtartott hely: %1</translation>
         </message>
     </context>
     <context>
@@ -968,15 +1015,10 @@ A parancsnak nem volt kimenete.</translation>
         </message>
     </context>
     <context>
-        <name>WSwitch</name>
+        <name>WCheck</name>
         <message>
-            <source>On</source>
-            <extracomment>The state of a switch.</extracomment>
-            <translation>Be</translation>
-        </message>
-        <message>
-            <source>Off</source>
-            <translation>Ki</translation>
+            <source>Show me how</source>
+            <translation>Lépések megjelenítése</translation>
         </message>
     </context>
     <context>
@@ -986,40 +1028,8 @@ A parancsnak nem volt kimenete.</translation>
             <translation>Ezen a számítógépen még semmi sem változott.</translation>
         </message>
         <message>
-            <source>You can still replace Windows completely without changing anything.</source>
-            <translation>A Windowst így is teljesen lecserélheti, anélkül hogy bármit módosítana.</translation>
-        </message>
-        <message>
-            <source>You can add more layouts later in Settings.</source>
-            <translation>Később további kiosztásokat adhat hozzá a Beállításokban.</translation>
-        </message>
-        <message>
-            <source>Every partition must have a role before you can continue.</source>
-            <translation>A folytatáshoz minden partíciónak szerepet kell adni.</translation>
-        </message>
-        <message>
-            <source>Nothing changes on your disk until you press Install on the last step.</source>
-            <translation>A lemezen semmi sem változik, amíg az utolsó lépésben meg nem nyomja a Telepítés gombot.</translation>
-        </message>
-        <message>
-            <source>You will create your account after the restart.</source>
-            <translation>A fiókját az újraindítás után hozza létre.</translation>
-        </message>
-        <message>
             <source>Nothing has changed yet.</source>
             <translation>Még semmi sem változott.</translation>
-        </message>
-        <message>
-            <source>Windows stays exactly as it was. You will choose which to start each time you switch on.</source>
-            <translation>A Windows pontosan olyan marad, amilyen volt. Minden bekapcsoláskor kiválasztja majd, melyik induljon el.</translation>
-        </message>
-        <message>
-            <source>Your other system stays exactly as it was. You will choose which to start each time you switch on.</source>
-            <translation>A másik rendszer pontosan olyan marad, amilyen volt. Minden bekapcsoláskor kiválasztja majd, melyik induljon el.</translation>
-        </message>
-        <message>
-            <source>Keep this computer switched on until the install finishes.</source>
-            <translation>Hagyja bekapcsolva a számítógépet, amíg a telepítés be nem fejeződik.</translation>
         </message>
         <message>
             <source>Checking</source>
@@ -1029,10 +1039,6 @@ A parancsnak nem volt kimenete.</translation>
         <message>
             <source>Check again</source>
             <translation>Ellenőrzés újra</translation>
-        </message>
-        <message>
-            <source>Quit</source>
-            <translation>Kilépés</translation>
         </message>
         <message>
             <source>Back</source>
@@ -1055,51 +1061,51 @@ A parancsnak nem volt kimenete.</translation>
             <translation>A telepítő bezárása</translation>
         </message>
         <message>
-            <source>Accept Microsoft's licence terms to set Windows up straight after install.</source>
-            <translation>Fogadja el a Microsoft licencfeltételeit, ha a Windowst közvetlenül a telepítés után szeretné beállítani.</translation>
+            <source>You can still replace Windows without changing these.</source>
+            <translation>A Windows ezek módosítása nélkül is lecserélhető.</translation>
         </message>
         <message>
-            <source>Later, this is under Settings, Windows apps.</source>
-            <translation>Később a Beállítások Windows-alkalmazások lapján találja.</translation>
+            <source>Accept Microsoft's terms to set Windows up straight after install.</source>
+            <translation>Fogadja el a Microsoft feltételeit, hogy a Windows közvetlenül a telepítés után beállítható legyen.</translation>
         </message>
         <message>
-            <source>Later, this is under Settings, Gaming.</source>
-            <translation>Később a Beállítások Játék lapján találja.</translation>
+            <source>Later, this is in Settings under Windows apps.</source>
+            <translation>Később ez a Beállítások Windows-alkalmazások részében található.</translation>
         </message>
         <message>
-            <source>Later, these are in the Store, under Wild OS.</source>
-            <translation>Később a Store Wild OS részében találja őket.</translation>
+            <source>Later, this is in Settings under Gaming.</source>
+            <translation>Később ez a Beállítások Játék részében található.</translation>
         </message>
         <message>
-            <source>Anything you skip can be set up later in Settings.</source>
-            <translation>Amit kihagy, később beállíthatja a Beállításokban.</translation>
+            <source>Later, these are in the Store.</source>
+            <translation>Később ezek a Store-ban találhatók.</translation>
         </message>
         <message>
-            <source>Choose how Wild OS should run to continue.</source>
-            <translation>A folytatáshoz válassza ki, hogyan fusson a Wild OS.</translation>
+            <source>Nothing changes on your disk until the last step.</source>
+            <translation>Az utolsó lépésig semmi sem változik a lemezen.</translation>
+        </message>
+        <message>
+            <source>You create your account after the restart.</source>
+            <translation>A fiókot az újraindítás után hozza létre.</translation>
+        </message>
+        <message>
+            <source>You can leave it running and come back.</source>
+            <translation>Hagyhatja futni, és később visszatérhet.</translation>
+        </message>
+        <message>
+            <source>Save the key or write it down to carry on.</source>
+            <translation>A folytatáshoz mentse vagy írja le a kulcsot.</translation>
+        </message>
+        <message>
+            <source>Start over</source>
+            <translation>Újrakezdés</translation>
         </message>
     </context>
     <context>
         <name>calamares-sidebar</name>
         <message>
-            <source>Licence</source>
-            <translation>Licenc</translation>
-        </message>
-        <message>
-            <source>Before we start</source>
-            <translation>Mielőtt elkezdjük</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>Billentyűzet</translation>
-        </message>
-        <message>
             <source>Where to install</source>
             <translation>Telepítés helye</translation>
-        </message>
-        <message>
-            <source>Encryption</source>
-            <translation>Titkosítás</translation>
         </message>
         <message>
             <source>Install</source>
@@ -1141,183 +1147,143 @@ A parancsnak nem volt kimenete.</translation>
             <source>Apps</source>
             <translation>Alkalmazások</translation>
         </message>
+        <message>
+            <source>Questions</source>
+            <translation>Kérdések</translation>
+        </message>
+        <message>
+            <source>Language and keyboard</source>
+            <translation>Nyelv és billentyűzet</translation>
+        </message>
+        <message>
+            <source>Terms</source>
+            <translation>Feltételek</translation>
+        </message>
+        <message>
+            <source>This PC</source>
+            <translation>Ez a számítógép</translation>
+        </message>
+        <message>
+            <source>Disk password</source>
+            <translation>Lemezjelszó</translation>
+        </message>
     </context>
     <context>
         <name>check-computer</name>
         <message>
             <source>Windows is using BitLocker</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>A Windows BitLockert használ</translation>
         </message>
         <message>
-            <source>BitLocker is Windows' own drive encryption. To make room for Wild OS we need to resize the Windows drive, which BitLocker blocks. Pause it in Windows for one restart; Windows switches it back on afterwards.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>A BitLocker a Windows saját meghajtótitkosítása. Ahhoz, hogy helyet csináljunk a Wild OS-nek, át kell méretezni a Windows-meghajtót, ezt viszont a BitLocker megakadályozza. Függessze fel a Windowsban egy újraindítás idejére; utána a Windows visszakapcsolja.</translation>
-        </message>
-        <message>
-            <source>Restart into Windows and open Settings</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Indítsa újra a gépet a Windowsba, és nyissa meg a Gépházat</translation>
-        </message>
-        <message>
-            <source>Go to Privacy and security, then Device encryption (or search "Manage BitLocker")</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Lépjen az Adatvédelem és biztonság, majd az Eszköztitkosítás lapra (vagy keressen rá erre: „A BitLocker kezelése”)</translation>
-        </message>
-        <message>
-            <source>Choose Suspend protection, then restart back into this installer</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Válassza a Védelem felfüggesztése lehetőséget, majd indítsa újra a gépet ebbe a telepítőbe</translation>
-        </message>
-        <message>
             <source>Windows Fast Startup is on</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>A Windows gyors rendszerindítása be van kapcsolva</translation>
         </message>
         <message>
-            <source>This Windows setting keeps Windows half-asleep, which can damage files you open from both systems. Turning it off makes Windows start a few seconds slower.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Ez a Windows-beállítás félálomban tartja a Windowst, ami kárt tehet a mindkét rendszerből megnyitott fájlokban. Kikapcsolva a Windows néhány másodperccel lassabban indul.</translation>
-        </message>
-        <message>
-            <source>In Windows, open Control Panel, then Power Options</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>A Windowsban nyissa meg a Vezérlőpultot, majd az Energiagazdálkodási lehetőségek lapot</translation>
-        </message>
-        <message>
-            <source>Choose "Choose what the power buttons do"</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Válassza „A főkapcsolók funkciójának megadása” lehetőséget</translation>
-        </message>
-        <message>
-            <source>Untick "Turn on fast startup" and save</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Törölje a „Gyors rendszerindítás bekapcsolása” jelölését, és mentse</translation>
-        </message>
-        <message>
             <source>Secure Boot is on</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>A biztonságos rendszerindítás be van kapcsolva</translation>
         </message>
         <message>
-            <source>Wild OS works with Secure Boot, so you can leave it on.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>A Wild OS működik a biztonságos rendszerindítással, így bekapcsolva hagyhatja.</translation>
-        </message>
-        <message>
             <source>Running on battery</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Akkumulátorról működik</translation>
         </message>
         <message>
             <source>Plug the computer in before you install. If the battery runs out halfway, Wild OS will not start.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>Telepítés előtt csatlakoztassa a számítógépet a hálózati áramhoz. Ha az akkumulátor félúton lemerül, a Wild OS nem fog elindulni.</translation>
         </message>
         <message>
             <source>Plugged in</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Hálózati áramra csatlakoztatva</translation>
         </message>
         <message>
-            <source>Keep it plugged in until setup finishes.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Hagyja csatlakoztatva, amíg a telepítés be nem fejeződik.</translation>
-        </message>
-        <message>
             <source>Windows did not shut down fully</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>A Windows nem állt le teljesen</translation>
         </message>
         <message>
-            <source>The Windows drive was left in the middle of something, so it is not safe to resize it yet. Shutting Windows down properly sorts this out.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>A Windows-meghajtó egy művelet közepén maradt, ezért egyelőre nem biztonságos átméretezni. A Windows rendes leállítása ezt megoldja.</translation>
-        </message>
-        <message>
-            <source>Start Windows and sign in</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Indítsa el a Windowst, és jelentkezzen be</translation>
-        </message>
-        <message>
-            <source>Hold Shift while you choose Shut down</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Tartsa lenyomva a Shift billentyűt, miközben a Leállítás lehetőséget választja</translation>
-        </message>
-        <message>
-            <source>Start this installer again</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Indítsa el újra ezt a telepítőt</translation>
-        </message>
-        <message>
             <source>Enough space</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Van elég hely</translation>
         </message>
         <message>
             <source>%1 GB free on Windows (C:). Wild OS needs 40 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>%1 GB szabad a Windows (C:) meghajtón. A Wild OS-nek 40 GB kell.</translation>
         </message>
         <message>
             <source>Secure Boot is off</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>A biztonságos rendszerindítás ki van kapcsolva</translation>
         </message>
         <message>
             <source>Wild OS works either way. You don't need to change it.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>A Wild OS így is, úgy is működik. Nem kell módosítania.</translation>
         </message>
         <message>
-            <source>This computer starts in legacy BIOS mode</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
-            <translation>Ez a számítógép legacy BIOS módban indul</translation>
-        </message>
-        <message>
             <source>Wild OS installs this way too. There is nothing to change.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>A Wild OS így is telepíthető. Nincs mit módosítani.</translation>
         </message>
         <message>
             <source>Windows (C:) is nearly full</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>A Windows (C:) majdnem megtelt</translation>
         </message>
         <message>
             <source>Windows has %1 GB free. Wild OS needs 40 GB of it to sit alongside Windows.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>A Windowsban %1 GB szabad. A Wild OS-nek ebből 40 GB kell, hogy a Windows mellé kerülhessen.</translation>
         </message>
         <message>
-            <source>In Windows, open Settings, then System, then Storage</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>A Windowsban nyissa meg a Gépházat, majd a Rendszer, majd a Tárhely lapot</translation>
-        </message>
-        <message>
-            <source>Use Cleanup recommendations, or move big files to another drive</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Használja a Karbantartási javaslatokat, vagy helyezze át a nagy fájlokat egy másik meghajtóra</translation>
-        </message>
-        <message>
-            <source>Restart into this installer when there is 45 GB free</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Ha 45 GB szabad, indítsa újra a gépet ebbe a telepítőbe</translation>
-        </message>
-        <message>
             <source>Your %1 GB disk has room. Wild OS needs 40 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>A %1 GB-os lemezen van hely. A Wild OS-nek 40 GB kell.</translation>
         </message>
         <message>
             <source>Not enough space</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Nincs elég hely</translation>
         </message>
         <message>
             <source>Wild OS needs a disk of at least 40 GB. The biggest one here has %1 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>A Wild OS-nek legalább 40 GB-os lemez kell. Az itteni legnagyobb %1 GB-os.</translation>
+        </message>
+        <message>
+            <source>Windows' own drive encryption. Suspend it in Windows so its drive can be made smaller.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>A Windows saját meghajtótitkosítása. Függessze fel a Windowsban, hogy a meghajtója kisebbre vehető legyen.</translation>
+        </message>
+        <message>
+            <source>It keeps Windows half asleep, which can damage files opened from another system.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Félálomban tartja a Windowst, ami károsíthatja a más rendszerből megnyitott fájlokat.</translation>
+        </message>
+        <message>
+            <source>Wild OS works with it, so leave it on.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>A Wild OS működik vele, ezért hagyja bekapcsolva.</translation>
+        </message>
+        <message>
+            <source>Keep it plugged in until the install finishes.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Hagyja a számítógépet a hálózati áramhoz csatlakoztatva, amíg a telepítés be nem fejeződik.</translation>
+        </message>
+        <message>
+            <source>Its drive is still marked as in use, so it can't be made smaller yet. Shut Windows down properly first.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>A meghajtója még használatban lévőként van megjelölve, ezért egyelőre nem vehető kisebbre. Előbb állítsa le rendesen a Windowst.</translation>
+        </message>
+        <message>
+            <source>This PC starts in legacy BIOS mode</source>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
+            <translation>Ez a számítógép legacy BIOS módban indul</translation>
         </message>
     </context>
     <context>
@@ -1327,16 +1293,8 @@ A parancsnak nem volt kimenete.</translation>
             <translation>Védje a fájljait</translation>
         </message>
         <message>
-            <source>Wild OS encrypts the whole of its disk space. You will type this password each time the computer starts, before anything else loads.</source>
-            <translation>A Wild OS a teljes lemezterületét titkosítja. Ezt a jelszót a számítógép minden indításakor be kell írni, minden más betöltése előtt.</translation>
-        </message>
-        <message>
             <source>Disk password</source>
             <translation>Lemezjelszó</translation>
-        </message>
-        <message>
-            <source>Use at least 8 characters</source>
-            <translation>Legalább 8 karaktert használjon</translation>
         </message>
         <message>
             <source>Too short</source>
@@ -1380,24 +1338,40 @@ A parancsnak nem volt kimenete.</translation>
             <translation>Helyreállítási kulcs létrehozása</translation>
         </message>
         <message>
-            <source>A one-off code to save or write down, in case you ever forget the password. Recommended.</source>
-            <translation>Egyszer létrehozott kód, amelyet elmenthet vagy leírhat arra az esetre, ha elfelejtené a jelszót. Ajánlott.</translation>
+            <source>Wild OS locks its part of the disk with a password you type each time the PC starts.</source>
+            <translation>A Wild OS a lemez saját részét jelszóval zárolja, amelyet a számítógép minden indításakor meg kell adni.</translation>
         </message>
         <message>
-            <source>Don't encrypt</source>
-            <translation>Nincs titkosítás</translation>
+            <source>Encrypt this disk</source>
+            <translation>A lemez titkosítása</translation>
         </message>
         <message>
-            <source>Faster to start, but anyone who gets hold of this computer or its disk can read your files. Not recommended.</source>
-            <translation>Gyorsabban indul, de bárki, aki hozzájut ehhez a számítógéphez vagy a lemezéhez, elolvashatja a fájljait. Nem ajánlott.</translation>
+            <source>Recommended. Without the password, nobody can read what is on it.</source>
+            <translation>Ajánlott. A jelszó nélkül senki sem tudja elolvasni, ami rajta van.</translation>
         </message>
         <message>
-            <source>Your files will not be encrypted. Anyone who has this computer, or takes its disk out, can read them.</source>
-            <translation>A fájljai nem lesznek titkosítva. Bárki elolvashatja őket, akinél ez a számítógép van, vagy aki kiveszi a lemezét.</translation>
+            <source>Anyone who has this PC, or takes its disk out, can read your files.</source>
+            <translation>Bárki, akinél ez a számítógép van, vagy aki kiveszi belőle a lemezt, elolvashatja a fájljait.</translation>
         </message>
         <message>
-            <source>If you lose both the password and the recovery key, nobody can get your files back, not even us. That's what keeps them safe.</source>
-            <translation>Ha a jelszót és a helyreállítási kulcsot is elveszíti, senki sem tudja visszaszerezni a fájljait, még mi sem. Épp ez tartja őket biztonságban.</translation>
+            <source>Use at least 8 characters.</source>
+            <translation>Legalább 8 karaktert használjon.</translation>
+        </message>
+        <message>
+            <source>A spare way in if you forget the password. You save it or write it down at the end.</source>
+            <translation>Tartalék hozzáférés, ha elfelejti a jelszót. A végén mentheti vagy leírhatja.</translation>
+        </message>
+        <message>
+            <source>If you lose both the password and the recovery key, nobody can get your files back, not even us.</source>
+            <translation>Ha a jelszó és a helyreállítási kulcs is elvész, senki sem tudja visszaszerezni a fájljait, még mi sem.</translation>
+        </message>
+        <message>
+            <source>If you lose the password, nobody can get your files back, not even us.</source>
+            <translation>Ha a jelszó elvész, senki sem tudja visszaszerezni a fájljait, még mi sem.</translation>
+        </message>
+        <message>
+            <source>You can't turn encryption on later without installing again.</source>
+            <translation>A titkosítás később nem kapcsolható be újratelepítés nélkül.</translation>
         </message>
     </context>
     <context>
@@ -1407,24 +1381,8 @@ A parancsnak nem volt kimenete.</translation>
             <translation>A Wild OS telepítve van</translation>
         </message>
         <message>
-            <source>Restart now. Next you'll create your account and join Wi-Fi.</source>
-            <translation>Indítsa újra most. Ezután létrehozza a fiókját, és csatlakozik a Wi-Fi-hez.</translation>
-        </message>
-        <message>
-            <source>Remove the USB stick, then restart. Next you'll create your account, join Wi-Fi and bring your files across.</source>
-            <translation>Távolítsa el az USB-meghajtót, majd indítsa újra a gépet. Ezután létrehozza a fiókját, csatlakozik a Wi-Fi-hez, és áthozza a fájljait.</translation>
-        </message>
-        <message>
-            <source>Remove the USB stick, then restart. Next you'll create your account and join Wi-Fi.</source>
-            <translation>Távolítsa el az USB-meghajtót, majd indítsa újra a gépet. Ezután létrehozza a fiókját, és csatlakozik a Wi-Fi-hez.</translation>
-        </message>
-        <message>
             <source>Your recovery key</source>
             <translation>Az Ön helyreállítási kulcsa</translation>
-        </message>
-        <message>
-            <source>It unlocks the disk if you forget your disk password. This is the only time it is shown, and it is not kept on this computer.</source>
-            <translation>Feloldja a lemezt, ha elfelejti a lemezjelszavát. Csak most az egyszer látható, és ez a számítógép nem tárolja.</translation>
         </message>
         <message>
             <source>Save to a USB stick</source>
@@ -1435,42 +1393,8 @@ A parancsnak nem volt kimenete.</translation>
             <translation>Leírtam</translation>
         </message>
         <message>
-            <source>Plug in a USB stick, then press Look again.</source>
-            <translation>Csatlakoztasson egy USB-meghajtót, majd nyomja meg a Keresés újra gombot.</translation>
-        </message>
-        <message>
-            <source>Save it on:</source>
-            <extracomment>Followed by a button for each USB drive.</extracomment>
-            <translation>Mentés ide:</translation>
-        </message>
-        <message>
-            <source>%1 (%2)</source>
-            <extracomment>The name of a USB drive and its size.</extracomment>
-            <translation>%1 (%2)</translation>
-        </message>
-        <message>
             <source>Look again</source>
             <translation>Keresés újra</translation>
-        </message>
-        <message>
-            <source>Cancel</source>
-            <translation>Mégse</translation>
-        </message>
-        <message>
-            <source>When the computer starts you'll see a menu to choose Wild OS or Windows.</source>
-            <translation>A számítógép indulásakor megjelenik egy menü, ahol a Wild OS és a Windows közül választhat.</translation>
-        </message>
-        <message>
-            <source>When the computer starts you'll see a menu to choose Wild OS or your other system.</source>
-            <translation>A számítógép indulásakor megjelenik egy menü, ahol a Wild OS és a másik rendszer közül választhat.</translation>
-        </message>
-        <message>
-            <source>You wrote down your recovery key. Keep it somewhere other than this computer.</source>
-            <translation>Leírta a helyreállítási kulcsát. Ne ezen a számítógépen tartsa, hanem máshol.</translation>
-        </message>
-        <message>
-            <source>Your recovery key was saved. Keep it somewhere other than this computer.</source>
-            <translation>A helyreállítási kulcs mentve. Ne ezen a számítógépen tartsa, hanem máshol.</translation>
         </message>
         <message>
             <source>The recovery key could not be added, so only your disk password unlocks the disk.</source>
@@ -1481,12 +1405,109 @@ A parancsnak nem volt kimenete.</translation>
             <translation>A telepítés nem fejeződött be</translation>
         </message>
         <message>
-            <source>Something went wrong partway through. The details below show where it stopped.</source>
-            <translation>Menet közben hiba történt. Az alábbi részletek megmutatják, hol állt meg.</translation>
+            <source>One thing before you restart. Keep this key somewhere other than this PC.</source>
+            <translation>Még valami az újraindítás előtt. Tartsa ezt a kulcsot máshol, ne ezen a számítógépen.</translation>
         </message>
         <message>
-            <source>A full log is saved as installation.log in the live session's Home folder.</source>
-            <translation>A teljes napló installation.log néven az élő munkamenet saját mappájába van mentve.</translation>
+            <source>Restart now. Next you create your account and join Wi-Fi.</source>
+            <translation>Indítsa újra most. Ezután létrehozhatja a fiókját, és csatlakozhat a Wi-Fi-hez.</translation>
+        </message>
+        <message>
+            <source>Take the USB stick out, then restart. Next you create your account, join Wi-Fi and bring your files across.</source>
+            <translation>Vegye ki az USB-meghajtót, majd indítsa újra a számítógépet. Ezután létrehozhatja a fiókját, csatlakozhat a Wi-Fi-hez, és áthozhatja a fájljait.</translation>
+        </message>
+        <message>
+            <source>Take the USB stick out, then restart. Next you create your account and join Wi-Fi.</source>
+            <translation>Vegye ki az USB-meghajtót, majd indítsa újra a számítógépet. Ezután létrehozhatja a fiókját, és csatlakozhat a Wi-Fi-hez.</translation>
+        </message>
+        <message>
+            <source>It unlocks the disk if you forget your password. This is the only time it is shown.</source>
+            <translation>Feloldja a lemezt, ha elfelejti a jelszavát. Csak most az egyszer jelenik meg.</translation>
+        </message>
+        <message>
+            <source>%1, plugged in</source>
+            <extracomment>Beside the name of a USB stick. %1 is its size.</extracomment>
+            <translation>%1, csatlakoztatva</translation>
+        </message>
+        <message>
+            <source>Save here</source>
+            <translation>Mentés ide</translation>
+        </message>
+        <message>
+            <source>No USB stick found</source>
+            <translation>Nem található USB-meghajtó</translation>
+        </message>
+        <message>
+            <source>Plug one in, other than the one Wild OS is on, then press Look again.</source>
+            <translation>Csatlakoztasson egy másik USB-meghajtót, ne azt, amelyen a Wild OS van, majd nyomja meg a Keresés újra gombot.</translation>
+        </message>
+        <message>
+            <source>You wrote down your recovery key.</source>
+            <translation>Leírta a helyreállítási kulcsot.</translation>
+        </message>
+        <message>
+            <source>Your recovery key was saved to the USB stick.</source>
+            <translation>A helyreállítási kulcs az USB-meghajtóra lett mentve.</translation>
+        </message>
+        <message>
+            <source>When the PC starts, a menu lets you choose Wild OS or Windows.</source>
+            <translation>A számítógép indításakor egy menüben választhat a Wild OS és a Windows között.</translation>
+        </message>
+        <message>
+            <source>When the PC starts, a menu lets you choose Wild OS or your other system.</source>
+            <translation>A számítógép indításakor egy menüben választhat a Wild OS és a másik rendszer között.</translation>
+        </message>
+        <message>
+            <source>It stopped while preparing the disk. Nothing was added to the start-up menu.</source>
+            <translation>A telepítés a lemez előkészítése közben állt le. Az indítási menübe nem került semmi.</translation>
+        </message>
+        <message>
+            <source>It stopped while locking the disk with your password. Nothing was added to the start-up menu.</source>
+            <translation>A telepítés a lemez jelszavas zárolása közben állt le. Az indítási menübe nem került semmi.</translation>
+        </message>
+        <message>
+            <source>It stopped while copying system files. Nothing was added to the start-up menu.</source>
+            <translation>A telepítés a rendszerfájlok másolása közben állt le. Az indítási menübe nem került semmi.</translation>
+        </message>
+        <message>
+            <source>It stopped while applying your choices. Nothing was added to the start-up menu.</source>
+            <translation>A telepítés a választásai alkalmazása közben állt le. Az indítási menübe nem került semmi.</translation>
+        </message>
+        <message>
+            <source>It stopped while setting up the start-up menu.</source>
+            <translation>A telepítés az indítási menü beállítása közben állt le.</translation>
+        </message>
+        <message>
+            <source>What went wrong</source>
+            <translation>Mi volt a hiba</translation>
+        </message>
+        <message>
+            <source>What to try</source>
+            <translation>Mit érdemes megpróbálni</translation>
+        </message>
+        <message>
+            <source>Use a different USB port, or make the stick again on another computer, then start over.</source>
+            <translation>Használjon másik USB-portot, vagy készítse el újra az USB-meghajtót egy másik számítógépen, majd kezdje újra.</translation>
+        </message>
+        <message>
+            <source>Start over. If it stops in the same place, ask for help at wildos.io and send the log.</source>
+            <translation>Kezdje újra. Ha ugyanott áll le, kérjen segítséget a wildos.io oldalon, és küldje el a naplót.</translation>
+        </message>
+        <message>
+            <source>Full details</source>
+            <translation>Minden részlet</translation>
+        </message>
+        <message>
+            <source>Saved as installation.log in the Home folder of this session.</source>
+            <translation>Mentve installation.log néven a munkamenet saját mappájába.</translation>
+        </message>
+        <message>
+            <source>The log says what the installer did, step by step.</source>
+            <translation>A napló lépésről lépésre leírja, mit csinált a telepítő.</translation>
+        </message>
+        <message>
+            <source>Open the log</source>
+            <translation>Napló megnyitása</translation>
         </message>
     </context>
     <context>
@@ -1548,41 +1569,49 @@ A parancsnak nem volt kimenete.</translation>
     <context>
         <name>keyboardq</name>
         <message>
-            <source>Choose your keyboard</source>
-            <translation>Válasszon billentyűzetet</translation>
-        </message>
-        <message>
-            <source>We picked this from your language. Try typing below to check it matches the keys on your keyboard.</source>
-            <translation>Ezt a nyelve alapján választottuk. Írjon be valamit alább, és ellenőrizze, hogy megfelel-e a billentyűzetén lévő billentyűknek.</translation>
-        </message>
-        <message>
-            <source>Detected from your language</source>
-            <translation>A nyelve alapján észlelve</translation>
-        </message>
-        <message>
-            <source>For Apple keyboards</source>
-            <translation>Apple-billentyűzetekhez</translation>
-        </message>
-        <message>
             <source>Search layouts</source>
             <translation>Kiosztások keresése</translation>
-        </message>
-        <message>
-            <source>Search keyboard layouts</source>
-            <translation>Billentyűzetkiosztások keresése</translation>
         </message>
         <message>
             <source>No layout matches "%1"</source>
             <translation>Nincs ennek megfelelő kiosztás: „%1”</translation>
         </message>
         <message>
-            <source>Try it</source>
-            <translation>Próbálja ki</translation>
+            <source>Choose your language and keyboard</source>
+            <translation>Válassza ki a nyelvet és a billentyűzetet</translation>
         </message>
         <message>
-            <source>Type here, for example %1</source>
+            <source>Wild OS uses these from now on, and after it is installed.</source>
+            <translation>A Wild OS mostantól ezeket használja, a telepítés után is.</translation>
+        </message>
+        <message>
+            <source>Language</source>
+            <translation>Nyelv</translation>
+        </message>
+        <message>
+            <source>Search languages</source>
+            <translation>Nyelvek keresése</translation>
+        </message>
+        <message>
+            <source>No language matches "%1"</source>
+            <translation>Nincs ennek megfelelő nyelv: „%1”</translation>
+        </message>
+        <message>
+            <source>Keyboard</source>
+            <translation>Billentyűzet</translation>
+        </message>
+        <message>
+            <source>Try your keys</source>
+            <translation>Próbálja ki a billentyűket</translation>
+        </message>
+        <message>
+            <source>Type a few letters and symbols, for example %1</source>
             <extracomment>%1 is a few characters whose keys differ between layouts.</extracomment>
-            <translation>Írjon ide, például: %1</translation>
+            <translation>Írjon be néhány betűt és szimbólumot, például: %1</translation>
+        </message>
+        <message>
+            <source>Your disk password is typed with this keyboard, so check the symbols you use in it.</source>
+            <translation>A lemezjelszót ezzel a billentyűzettel kell beírni, ezért ellenőrizze a benne használt szimbólumokat.</translation>
         </message>
     </context>
     <context>
@@ -1592,21 +1621,8 @@ A parancsnak nem volt kimenete.</translation>
             <translation>Szabad szoftver, garancia nélkül</translation>
         </message>
         <message>
-            <source>Wild OS is free and open source. Please read what that means before you install it.</source>
-            <translation>A Wild OS ingyenes és nyílt forráskódú. Telepítés előtt olvassa el, mit jelent ez.</translation>
-        </message>
-        <message>
-            <source>Language, %1</source>
-            <extracomment>Read out by a screen reader for the button that changes the language; %1 is the one in use.</extracomment>
-            <translation>Nyelv, %1</translation>
-        </message>
-        <message>
             <source>Yours to use, copy, change and share</source>
             <translation>Használhatja, másolhatja, módosíthatja és megoszthatja</translation>
-        </message>
-        <message>
-            <source>Wild OS is released under the GNU General Public License, version 3 or later. There is no fee and no account.</source>
-            <translation>A Wild OS a GNU General Public License 3-as vagy újabb verziója alatt jelenik meg. Nincs díja, és nem kell hozzá fiók.</translation>
         </message>
         <message>
             <source>It comes as it is, with no warranty</source>
@@ -1621,10 +1637,6 @@ A parancsnak nem volt kimenete.</translation>
             <translation>A készítőit nem terheli felelősség</translation>
         </message>
         <message>
-            <source>If something goes wrong, including lost files, lost work or a PC that will not start, the Wild OS project and its contributors are not responsible, as far as the law allows.</source>
-            <translation>Ha valami baj történik, beleértve az elveszett fájlokat, az elveszett munkát vagy a nem induló számítógépet, a Wild OS projekt és közreműködői a törvény által megengedett mértékig nem felelősek érte.</translation>
-        </message>
-        <message>
             <source>Back up before you carry on</source>
             <translation>Folytatás előtt készítsen biztonsági másolatot</translation>
         </message>
@@ -1637,12 +1649,24 @@ A parancsnak nem volt kimenete.</translation>
             <translation>A teljes licenc elolvasása</translation>
         </message>
         <message>
-            <source>Other software keeps its own terms: Brave, hardware drivers and anything you add from the Store. Windows mode needs your own Windows licence and Microsoft's terms.</source>
-            <translation>Más szoftverekre a saját feltételeik érvényesek: ilyen a Brave, a hardver-illesztőprogramok és minden, amit a Store-ból ad hozzá. A Windows-módhoz saját Windows-licenc és a Microsoft feltételei szükségesek.</translation>
+            <source>Wild OS is free and open source. Here is what that means before you install it.</source>
+            <translation>A Wild OS ingyenes és nyílt forráskódú. Telepítés előtt itt olvasható, hogy ez mit jelent.</translation>
         </message>
         <message>
-            <source>I have read this. I accept that Wild OS comes with no warranty and that I install it at my own risk.</source>
-            <translation>Elolvastam. Elfogadom, hogy a Wild OS-re nincs garancia, és hogy a saját felelősségemre telepítem.</translation>
+            <source>Released under the GNU General Public License, version 3 or later. No fee and no account.</source>
+            <translation>A GNU General Public License 3-as vagy újabb verziója alatt jelent meg. Nincs díj, és nem kell fiók.</translation>
+        </message>
+        <message>
+            <source>If files or work are lost or a PC will not start, the project and its contributors are not responsible, as far as the law allows.</source>
+            <translation>Ha fájlok vagy munka vész el, vagy egy számítógép nem indul el, a projekt és közreműködői a törvény által megengedett mértékig nem felelősek.</translation>
+        </message>
+        <message>
+            <source>I accept that Wild OS comes with no warranty and that I install it at my own risk.</source>
+            <translation>Elfogadom, hogy a Wild OS-re nincs garancia, és hogy a saját felelősségemre telepítem.</translation>
+        </message>
+        <message>
+            <source>Other software keeps its own terms: Brave, hardware drivers and anything you add from the Store. Windows programs need your own Windows licence and Microsoft's terms.</source>
+            <translation>A többi szoftverre a saját feltételei vonatkoznak: ilyen a Brave, a hardver-illesztőprogramok és minden, amit a Store-ból ad hozzá. A Windows-programokhoz saját Windows-licenc és a Microsoft feltételeinek elfogadása szükséges.</translation>
         </message>
     </context>
     <context>
@@ -1684,10 +1708,6 @@ A parancsnak nem volt kimenete.</translation>
             <translation>Alkalmazások</translation>
         </message>
         <message>
-            <source>A few questions. Any answer can be changed later in Settings.</source>
-            <translation>Néhány kérdés. Bármelyik válasz később módosítható a Beállításokban.</translation>
-        </message>
-        <message>
             <source>A real copy of Windows runs out of sight. Its programs appear in Start like any other app.</source>
             <translation>A Windows egy valódi másolata fut a háttérben, észrevétlenül. A programjai ugyanúgy megjelennek a Start menüben, mint bármely más alkalmazás.</translation>
         </message>
@@ -1696,24 +1716,12 @@ A parancsnak nem volt kimenete.</translation>
             <translation>Válassza ki, honnan származnak a játékai. A Wild OS telepíti ezeket az áruházakat, és bekapcsolja, amire szükségük van.</translation>
         </message>
         <message>
-            <source>Untick anything you don't want. It all stays in the Store.</source>
-            <translation>Törölje a jelölést arról, amit nem szeretne. A Store-ban minden elérhető marad.</translation>
-        </message>
-        <message>
             <source>Do you want to run Windows programs?</source>
             <translation>Szeretne Windows-programokat futtatni?</translation>
         </message>
         <message>
-            <source>Microsoft Office and other Windows programs open beside your other apps, using a real copy of Windows kept in the background.</source>
-            <translation>A Microsoft Office és más Windows-programok a többi alkalmazása mellett nyílnak meg, a Windows egy háttérben futó, valódi másolatának segítségével.</translation>
-        </message>
-        <message>
             <source>This PC has %1 GB of memory and this needs 8 GB, so it can't be turned on here.</source>
             <translation>Ebben a számítógépben %1 GB memória van, ehhez pedig 8 GB kell, ezért itt nem kapcsolható be.</translation>
-        </message>
-        <message>
-            <source>Takes about 45 GB of disk, 8 GB of memory and a Windows 11 Pro licence.</source>
-            <translation>Körülbelül 45 GB lemezterület, 8 GB memória és egy Windows 11 Pro-licenc szükséges hozzá.</translation>
         </message>
         <message>
             <source>Do you want to play games?</source>
@@ -1724,36 +1732,12 @@ A parancsnak nem volt kimenete.</translation>
             <translation>Előkészíti ezt a számítógépet a Steam használatára. A legtöbb windowsos játék itt Windows nélkül is fut.</translation>
         </message>
         <message>
-            <source>Takes a few minutes after install, plus disk space for the games.</source>
-            <translation>A telepítés után néhány percet vesz igénybe, a játékokhoz pedig lemezterület is kell.</translation>
-        </message>
-        <message>
-            <source>Do you want the Wild OS apps?</source>
-            <translation>Szeretné a Wild OS alkalmazásait?</translation>
-        </message>
-        <message>
-            <source>Wild OS comes with its own office apps: Write for documents, Tables for spreadsheets and Slides for presentations, plus Mail, Calendar and Notes. Music, Videos, PDF and Capture come either way.</source>
-            <translation>A Wild OS saját irodai alkalmazásokat kínál: Write a dokumentumokhoz, Tables a táblázatokhoz és Slides a prezentációkhoz, valamint Levelezés, Naptár és Jegyzetek. A Zene, a Videók, a PDF és a Capture mindenképpen a rendszer része.</translation>
-        </message>
-        <message>
-            <source>Yes, all of them</source>
-            <translation>Igen, mindet</translation>
-        </message>
-        <message>
             <source>Let me choose</source>
             <translation>Én választok</translation>
         </message>
         <message>
-            <source>No, keep it bare</source>
-            <translation>Nem, csak az alapokat</translation>
-        </message>
-        <message>
             <source>Which browser do you want?</source>
             <translation>Melyik böngészőt szeretné?</translation>
-        </message>
-        <message>
-            <source>Brave is built in and blocks adverts and trackers. Any other is installed when you first sign in and becomes your default.</source>
-            <translation>A Brave be van építve, és blokkolja a hirdetéseket és a nyomkövetőket. Bármely másik az első bejelentkezéskor települ, és az lesz az alapértelmezett.</translation>
         </message>
         <message>
             <source>How should Wild OS run?</source>
@@ -1800,10 +1784,6 @@ A parancsnak nem volt kimenete.</translation>
             <translation>Ki van kapcsolva a számítógép belső vezérlőprogramjában. Először be kell kapcsolni, ez egy percig tart.</translation>
         </message>
         <message>
-            <source>Show me how</source>
-            <translation>Lépések megjelenítése</translation>
-        </message>
-        <message>
             <source>Windows licence</source>
             <translation>Windows-licenc</translation>
         </message>
@@ -1818,18 +1798,6 @@ A parancsnak nem volt kimenete.</translation>
         <message>
             <source>This PC came with a Windows licence, so it is used. If it is for Windows Home, you will be asked for a Windows 11 Pro key during setup.</source>
             <translation>Ez a számítógép Windows-licenccel érkezett, ezért azt használjuk. Ha az Windows Home rendszerhez való, a beállítás során meg kell adnia egy Windows 11 Pro-kulcsot.</translation>
-        </message>
-        <message>
-            <source>No Windows licence was found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
-            <translation>Ezen a számítógépen nem található Windows-licenc. A beállítás során meg kell adnia egy Windows 11 Pro-kulcsot.</translation>
-        </message>
-        <message>
-            <source>Disk space</source>
-            <translation>Lemezterület</translation>
-        </message>
-        <message>
-            <source>About 45 GB, so give Wild OS at least 85 GB when you choose where to install.</source>
-            <translation>Körülbelül 45 GB, ezért a telepítés helyének kiválasztásakor adjon a Wild OS rendszernek legalább 85 GB helyet.</translation>
         </message>
         <message>
             <source>Your choices</source>
@@ -1864,20 +1832,8 @@ A parancsnak nem volt kimenete.</translation>
             <translation>Később indítom el</translation>
         </message>
         <message>
-            <source>I accept Microsoft's licence terms for Windows 11</source>
-            <translation>Elfogadom a Microsoft licencfeltételeit a Windows 11-hez</translation>
-        </message>
-        <message>
             <source>I accept Microsoft's licence terms for %1</source>
             <translation>Elfogadom a Microsoft licencfeltételeit a következőhöz: %1</translation>
-        </message>
-        <message>
-            <source>Where do you get your games?</source>
-            <translation>Honnan származnak a játékai?</translation>
-        </message>
-        <message>
-            <source>Steam</source>
-            <translation>Steam</translation>
         </message>
         <message>
             <source>The biggest store. Most Windows games on it run here as they are.</source>
@@ -1892,14 +1848,6 @@ A parancsnak nem volt kimenete.</translation>
             <translation>Mindkettő egy helyen, a Heroic alkalmazásban.</translation>
         </message>
         <message>
-            <source>Do you play online games with anti-cheat?</source>
-            <translation>Játszik anti-cheatet használó online játékokkal?</translation>
-        </message>
-        <message>
-            <source>Some multiplayer games only start on a PC that can prove it hasn't been tampered with. Saying yes gets this PC ready for them.</source>
-            <translation>Egyes többjátékos játékok csak olyan számítógépen indulnak el, amely igazolni tudja, hogy nem módosították illetéktelenül. Az igen válasszal ez a számítógép felkészül rájuk.</translation>
-        </message>
-        <message>
             <source>Started the modern way</source>
             <translation>Korszerű módon indítva</translation>
         </message>
@@ -1910,10 +1858,6 @@ A parancsnak nem volt kimenete.</translation>
         <message>
             <source>This installer was started in UEFI mode.</source>
             <translation>Ez a telepítő UEFI módban indult.</translation>
-        </message>
-        <message>
-            <source>This installer was started in legacy mode, where anti-cheat can never work. Restart it in UEFI mode first.</source>
-            <translation>Ez a telepítő legacy módban indult, amelyben az anti-cheat soha nem működhet. Először indítsa újra UEFI módban.</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -1936,16 +1880,98 @@ A parancsnak nem volt kimenete.</translation>
             <translation>Ezekhez a játékokhoz TPM 2.0 chip kell, és ebben a számítógépben nincs ilyen.</translation>
         </message>
         <message>
-            <source>Turned on for you: 32-bit support, which Steam and many games need.</source>
-            <translation>Automatikusan bekapcsolva: a 32 bites alkalmazások támogatása, amelyre a Steamnek és sok játéknak szüksége van.</translation>
-        </message>
-        <message>
             <source>No</source>
             <translation>Nem</translation>
         </message>
         <message>
             <source>Yes</source>
             <translation>Igen</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Dokumentumok</translation>
+        </message>
+        <message>
+            <source>Spreadsheets</source>
+            <translation>Táblázatok</translation>
+        </message>
+        <message>
+            <source>Presentations</source>
+            <translation>Prezentációk</translation>
+        </message>
+        <message>
+            <source>Email, events, people and tasks</source>
+            <translation>E-mailek, események, személyek és feladatok</translation>
+        </message>
+        <message>
+            <source>Quick notes and lists</source>
+            <translation>Gyors jegyzetek és listák</translation>
+        </message>
+        <message>
+            <source>Five questions. Any answer can be changed later in Settings.</source>
+            <translation>Öt kérdés. Bármelyik válasz módosítható később a Beállításokban.</translation>
+        </message>
+        <message>
+            <source>Turn off anything you don't want. It all stays in the Store.</source>
+            <translation>Kapcsolja ki, amit nem szeretne. A Store-ban minden elérhető marad.</translation>
+        </message>
+        <message>
+            <source>Such as Microsoft Office, using a real copy of Windows in the background. Takes 45 GB of disk and a Windows 11 Pro licence.</source>
+            <translation>Ilyen például a Microsoft Office, a háttérben futó valódi Windows segítségével. 45 GB lemezterület és egy Windows 11 Pro-licenc kell hozzá.</translation>
+        </message>
+        <message>
+            <source>Do you want the Wild OS office apps?</source>
+            <translation>Szeretné a Wild OS irodai alkalmazásait?</translation>
+        </message>
+        <message>
+            <source>Write, Tables, Slides, Mail and Calendar, and Notes. Music, Videos, PDF and Capture come either way.</source>
+            <translation>Write, Tables, Slides, Levelezés és Naptár, valamint Jegyzetek. A Zene, a Videók, a PDF és a Capture mindenképpen települ.</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <extracomment>The choices beside "Do you want the Wild OS office apps?"</extracomment>
+            <translation>Mind</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <extracomment>One of the choices beside "Do you want the Wild OS office apps?"</extracomment>
+            <translation>Nincs</translation>
+        </message>
+        <message>
+            <source>Brave is built in and blocks adverts and trackers.</source>
+            <translation>A Brave be van építve, és letiltja a hirdetéseket és a nyomkövetőket.</translation>
+        </message>
+        <message>
+            <source>%1 is installed when you first sign in and becomes your default.</source>
+            <translation>Az első bejelentkezéskor települ, és ez lesz az alapértelmezett böngésző: %1.</translation>
+        </message>
+        <message>
+            <source>None found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>Ezen a számítógépen nem található. A beállítás közben meg kell adni egy Windows 11 Pro-kulcsot.</translation>
+        </message>
+        <message>
+            <source>Read Microsoft's terms</source>
+            <translation>A Microsoft feltételeinek elolvasása</translation>
+        </message>
+        <message>
+            <source>Online games with anti-cheat</source>
+            <translation>Anti-cheatet használó online játékok</translation>
+        </message>
+        <message>
+            <source>Some only start on a PC that can prove it hasn't been tampered with. This gets it ready for them.</source>
+            <translation>Néhány csak olyan számítógépen indul el, amely bizonyítani tudja, hogy nem módosították illetéktelenül. Ez felkészíti rájuk a számítógépet.</translation>
+        </message>
+        <message>
+            <source>Can this PC do anti-cheat?</source>
+            <translation>Alkalmas ez a számítógép az anti-cheatre?</translation>
+        </message>
+        <message>
+            <source>Anti-cheat can never work in legacy mode. Restart the installer in UEFI mode first.</source>
+            <translation>Az anti-cheat legacy módban soha nem működhet. Előbb indítsa újra a telepítőt UEFI módban.</translation>
+        </message>
+        <message>
+            <source>32-bit support, which Steam and many games need, is turned on for you.</source>
+            <translation>A 32 bites támogatás, amelyre a Steamnek és sok játéknak szüksége van, automatikusan bekapcsol.</translation>
         </message>
     </context>
     <context>
@@ -1976,12 +2002,8 @@ A parancsnak nem volt kimenete.</translation>
         </message>
         <message>
             <source>Settings</source>
-            <extracomment>A step of the install, not the Settings app: the keyboard, language and time zone.</extracomment>
+            <extracomment>A step of the install, not the Settings app: the language, keyboard and the answers given.</extracomment>
             <translation>Beállítások</translation>
-        </message>
-        <message>
-            <source>Applying your keyboard, language and time zone</source>
-            <translation>A billentyűzet, a nyelv és az időzóna beállítása</translation>
         </message>
         <message>
             <source>Start-up menu</source>
@@ -2032,46 +2054,6 @@ A parancsnak nem volt kimenete.</translation>
             <translation>A telepítés folyamata</translation>
         </message>
         <message>
-            <source>While you wait</source>
-            <translation>Amíg várakozik</translation>
-        </message>
-        <message>
-            <source>Secure by default</source>
-            <translation>Alapból biztonságos</translation>
-        </message>
-        <message>
-            <source>Your disk is encrypted, and app confinement and kernel hardening are on before you ever sign in.</source>
-            <translation>A lemeze titkosítva van, az alkalmazások elszigetelése és a kernel megerősített védelme pedig már az első bejelentkezés előtt be van kapcsolva.</translation>
-        </message>
-        <message>
-            <source>App confinement and kernel hardening are on before you ever sign in. There is nothing to set up.</source>
-            <translation>Az alkalmazások elszigetelése és a kernel megerősített védelme már az első bejelentkezés előtt be van kapcsolva. Nincs mit beállítani.</translation>
-        </message>
-        <message>
-            <source>Runs Windows apps</source>
-            <translation>Windows-alkalmazásokat futtat</translation>
-        </message>
-        <message>
-            <source>Double-click a Windows installer and Wild OS builds a sandbox for it.</source>
-            <translation>Kattintson duplán egy Windows-telepítőre, és a Wild OS védett környezetet készít neki.</translation>
-        </message>
-        <message>
-            <source>Your files come too</source>
-            <translation>A fájljai is jönnek</translation>
-        </message>
-        <message>
-            <source>After the restart you can copy documents, photos and bookmarks across from Windows.</source>
-            <translation>Az újraindítás után átmásolhatja a dokumentumokat, fényképeket és könyvjelzőket a Windowsból.</translation>
-        </message>
-        <message>
-            <source>After the restart you can bring documents, photos and bookmarks across from a USB drive or your old computer.</source>
-            <translation>Az újraindítás után áthozhatja a dokumentumokat, fényképeket és könyvjelzőket egy USB-meghajtóról vagy a régi számítógépéről.</translation>
-        </message>
-        <message>
-            <source>What's happening</source>
-            <translation>Mi történik most</translation>
-        </message>
-        <message>
             <source>Off</source>
             <extracomment>Under the "Encryption" step of the install: it was skipped.</extracomment>
             <translation>Ki</translation>
@@ -2096,17 +2078,40 @@ A parancsnak nem volt kimenete.</translation>
             <extracomment>Under the step that comes after the one the install is at.</extracomment>
             <translation>Következő</translation>
         </message>
+        <message>
+            <source>Applying your language, keyboard and choices</source>
+            <translation>A nyelv, a billentyűzet és a választásai alkalmazása</translation>
+        </message>
+        <message>
+            <source>Everything starts here</source>
+            <translation>Minden itt kezdődik</translation>
+        </message>
+        <message>
+            <source>Press the Windows key and type. Start finds apps, files and settings on this PC, and nothing you type leaves it.</source>
+            <translation>Nyomja meg a Windows billentyűt, és kezdjen el gépelni. A Start megtalálja az alkalmazásokat, fájlokat és beállításokat ezen a számítógépen, és amit beír, az nem hagyja el a gépet.</translation>
+        </message>
+        <message>
+            <source>Mail and calendar, built in</source>
+            <translation>Beépített levelezés és naptár</translation>
+        </message>
+        <message>
+            <source>Add your email accounts once and your messages, events and people are together.</source>
+            <translation>Adja hozzá egyszer az e-mail-fiókjait, és az üzenetek, események és személyek egy helyen lesznek.</translation>
+        </message>
+        <message>
+            <source>Open the files you have</source>
+            <translation>Nyissa meg a meglévő fájljait</translation>
+        </message>
+        <message>
+            <source>Tables, Write and Slides open and save Excel, Word and PowerPoint files.</source>
+            <translation>A Tables, a Write és a Slides megnyitja és menti az Excel-, Word- és PowerPoint-fájlokat.</translation>
+        </message>
     </context>
     <context>
         <name>summaryq</name>
         <message>
-            <source>this disk, %1</source>
-            <extracomment>Takes the place of %1 in "Alongside Windows on %1", "In place of Windows on %1", "The whole of %1" and "Partitions you set up on %1". Its own %1 is a size such as 500 GB.</extracomment>
-            <translation>ez a lemez, %1</translation>
-        </message>
-        <message>
             <source>%1, %2</source>
-            <extracomment>The name of a disk and its size. It takes the place of %1 in "Alongside Windows on %1" and the like.</extracomment>
+            <extracomment>The name of a disk and its size.</extracomment>
             <translation>%1, %2</translation>
         </message>
         <message>
@@ -2114,17 +2119,9 @@ A parancsnak nem volt kimenete.</translation>
             <translation>Telepítésre kész</translation>
         </message>
         <message>
-            <source>Check everything below. This is the last step before anything on your disk changes.</source>
-            <translation>Ellenőrizzen mindent alább. Ez az utolsó lépés, mielőtt bármi megváltozna a lemezén.</translation>
-        </message>
-        <message>
             <source>%1 GB</source>
             <extracomment>A size. GB as people write it: Go in French, for instance.</extracomment>
             <translation>%1 GB</translation>
-        </message>
-        <message>
-            <source>%1, encrypted with your disk password</source>
-            <translation>%1, a lemezjelszavával titkosítva</translation>
         </message>
         <message>
             <source>%1, not encrypted</source>
@@ -2136,28 +2133,8 @@ A parancsnak nem volt kimenete.</translation>
             <translation>Hová</translation>
         </message>
         <message>
-            <source>Alongside Windows on %1</source>
-            <translation>A Windows mellett, itt: %1</translation>
-        </message>
-        <message>
-            <source>Alongside the other system on %1</source>
-            <translation>A másik rendszer mellett, itt: %1</translation>
-        </message>
-        <message>
-            <source>Windows</source>
-            <translation>Windows</translation>
-        </message>
-        <message>
             <source>Other system</source>
             <translation>Másik rendszer</translation>
-        </message>
-        <message>
-            <source>Shrinks to %1. Its files and programs stay exactly as they are.</source>
-            <translation>Mérete erre csökken: %1. A fájljai és programjai pontosan úgy maradnak, ahogy vannak.</translation>
-        </message>
-        <message>
-            <source>Wild OS</source>
-            <translation>Wild OS</translation>
         </message>
         <message>
             <source>Will erase</source>
@@ -2169,66 +2146,13 @@ A parancsnak nem volt kimenete.</translation>
             <translation>Semmi</translation>
         </message>
         <message>
-            <source>In place of Windows on %1</source>
-            <translation>A Windows helyén, itt: %1</translation>
-        </message>
-        <message>
-            <source>The whole of %1</source>
-            <translation>A teljes hely, itt: %1</translation>
-        </message>
-        <message>
-            <source>Erased, with all its files and programs.</source>
-            <translation>Törlődik, az összes fájljával és programjával együtt.</translation>
-        </message>
-        <message>
             <source>Everything on this disk</source>
             <translation>Minden ezen a lemezen</translation>
-        </message>
-        <message>
-            <source>Partitions you set up on %1</source>
-            <translation>Az Ön által beállított partíciók, itt: %1</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>Billentyűzet</translation>
-        </message>
-        <message>
-            <source>Windows %1</source>
-            <extracomment>%1 is a size. Shown in a bar that draws how the disk is shared.</extracomment>
-            <translation>Windows %1</translation>
-        </message>
-        <message>
-            <source>Other system %1</source>
-            <translation>Másik rendszer %1</translation>
-        </message>
-        <message>
-            <source>Wild OS %1, encrypted</source>
-            <translation>Wild OS %1, titkosítva</translation>
-        </message>
-        <message>
-            <source>Wild OS %1</source>
-            <translation>Wild OS %1</translation>
         </message>
         <message>
             <source>Change</source>
             <extracomment>A link beside a row of the summary, back to where it was chosen.</extracomment>
             <translation>Módosítás</translation>
-        </message>
-        <message>
-            <source>Takes about 10 minutes. Keep the computer plugged in.</source>
-            <translation>Körülbelül 10 percig tart. Hagyja a számítógépet hálózati áramon.</translation>
-        </message>
-        <message>
-            <source>Takes about 10 minutes. Keep the computer plugged in; you can keep using this trial while it installs.</source>
-            <translation>Körülbelül 10 percig tart. Hagyja a számítógépet hálózati áramon; telepítés közben tovább használhatja ezt a próbaverziót.</translation>
-        </message>
-        <message>
-            <source>Steam</source>
-            <translation>Steam</translation>
-        </message>
-        <message>
-            <source>Heroic</source>
-            <translation>Heroic</translation>
         </message>
         <message>
             <source>Anti-cheat</source>
@@ -2239,32 +2163,12 @@ A parancsnak nem volt kimenete.</translation>
             <translation>Windows-programok</translation>
         </message>
         <message>
-            <source>%1 and Music, Videos, PDF and Capture, without the office apps</source>
-            <translation>%1, valamint Zene, Videók, PDF és Capture, irodai alkalmazások nélkül</translation>
-        </message>
-        <message>
             <source>%1 and %2 of the 5 office apps</source>
             <translation>%1 és irodai alkalmazások (5-ből %2)</translation>
         </message>
         <message>
-            <source>%1 and all the Wild OS apps</source>
-            <translation>%1 és a Wild OS összes alkalmazása</translation>
-        </message>
-        <message>
             <source>Comes with</source>
             <translation>Tartalma</translation>
-        </message>
-        <message>
-            <source>Runs</source>
-            <translation>Működés</translation>
-        </message>
-        <message>
-            <source>Light on memory</source>
-            <translation>Memóriatakarékos</translation>
-        </message>
-        <message>
-            <source>Full experience</source>
-            <translation>Teljes élmény</translation>
         </message>
         <message>
             <source>After you sign in</source>
@@ -2278,44 +2182,107 @@ A parancsnak nem volt kimenete.</translation>
             <source>Nothing more to set up</source>
             <translation>Nincs más beállítanivaló</translation>
         </message>
+        <message>
+            <source>This is the last step before anything on your disk changes.</source>
+            <translation>Ez az utolsó lépés, mielőtt bármi megváltozna a lemezen.</translation>
+        </message>
+        <message>
+            <source>%1, without the office apps</source>
+            <translation>%1, irodai alkalmazások nélkül</translation>
+        </message>
+        <message>
+            <source>%1 and all the office apps</source>
+            <translation>%1 és az összes irodai alkalmazás</translation>
+        </message>
+        <message>
+            <source>%1, light on memory</source>
+            <extracomment>%1 is what is installed, such as "Brave and all the office apps". "full experience" is how Wild OS runs.</extracomment>
+            <translation>%1, memóriatakarékos</translation>
+        </message>
+        <message>
+            <source>%1, full experience</source>
+            <translation>%1, teljes élmény</translation>
+        </message>
+        <message>
+            <source>Beside Windows, which shrinks to %1</source>
+            <translation>A Windows mellett, amelynek új mérete: %1</translation>
+        </message>
+        <message>
+            <source>Beside the other system, which shrinks to %1</source>
+            <translation>A másik rendszer mellett, amelynek új mérete: %1</translation>
+        </message>
+        <message>
+            <source>In place of Windows</source>
+            <translation>A Windows helyett</translation>
+        </message>
+        <message>
+            <source>The whole disk</source>
+            <translation>A teljes lemez</translation>
+        </message>
+        <message>
+            <source>The partitions you set up</source>
+            <translation>Az Ön által beállított partíciók</translation>
+        </message>
+        <message>
+            <source>%1, encrypted</source>
+            <extracomment>%1 is where Wild OS goes, such as "In place of Windows".</extracomment>
+            <translation>%1, titkosított</translation>
+        </message>
+        <message>
+            <source>Including Windows and all its files and programs.</source>
+            <translation>Beleértve a Windowst, valamint annak összes fájlját és programját.</translation>
+        </message>
+        <message>
+            <source>Including the other system and all its files.</source>
+            <translation>Beleértve a másik rendszert és annak összes fájlját.</translation>
+        </message>
+        <message>
+            <source>Language</source>
+            <translation>Nyelv</translation>
+        </message>
+        <message>
+            <source>%1, %2 keyboard</source>
+            <extracomment>The language, then the name of a keyboard layout.</extracomment>
+            <translation>%1, %2 billentyűzet</translation>
+        </message>
+        <message>
+            <source>Takes about 10 minutes. Keep the PC plugged in.</source>
+            <translation>Körülbelül 10 percig tart. Hagyja a számítógépet a hálózati áramhoz csatlakoztatva.</translation>
+        </message>
     </context>
     <context>
         <name>welcomeq</name>
         <message>
-            <source>Before we start</source>
-            <translation>Mielőtt elkezdjük</translation>
-        </message>
-        <message>
             <source>Checking this computer.</source>
             <translation>A számítógép ellenőrzése.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. One thing in Windows needs changing before Wild OS can safely sit alongside it.</source>
-            <translation>Ellenőriztük ezt a számítógépet. Egy dolgot módosítani kell a Windowsban, mielőtt a Wild OS biztonságosan mellé kerülhet.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Two things in Windows need changing before Wild OS can safely sit alongside it.</source>
-            <translation>Ellenőriztük ezt a számítógépet. Két dolgot módosítani kell a Windowsban, mielőtt a Wild OS biztonságosan mellé kerülhet.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Three things in Windows need changing before Wild OS can safely sit alongside it.</source>
-            <translation>Ellenőriztük ezt a számítógépet. Három dolgot módosítani kell a Windowsban, mielőtt a Wild OS biztonságosan mellé kerülhet.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. One thing needs your attention.</source>
-            <translation>Ellenőriztük ezt a számítógépet. Egy dolog igényli a figyelmét.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Everything is ready for Wild OS.</source>
-            <translation>Ellenőriztük ezt a számítógépet. Minden készen áll a Wild OS-hez.</translation>
         </message>
         <message>
             <source>Wild OS cannot be installed on this computer</source>
             <translation>A Wild OS nem telepíthető erre a számítógépre</translation>
         </message>
         <message>
-            <source>Show me how</source>
-            <translation>Lépések megjelenítése</translation>
+            <source>This PC</source>
+            <translation>Ez a számítógép</translation>
+        </message>
+        <message>
+            <source>One thing in Windows needs changing before Wild OS can sit beside it. Replacing Windows needs no change.</source>
+            <translation>Egy dolgot módosítani kell a Windowsban, mielőtt a Wild OS mellé kerülhet. A Windows lecseréléséhez nem kell módosítani semmit.</translation>
+        </message>
+        <message>
+            <source>Two things in Windows need changing before Wild OS can sit beside it. Replacing Windows needs neither.</source>
+            <translation>Két dolgot módosítani kell a Windowsban, mielőtt a Wild OS mellé kerülhet. A Windows lecseréléséhez egyikre sincs szükség.</translation>
+        </message>
+        <message>
+            <source>Three things in Windows need changing before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
+            <translation>Három dolgot módosítani kell a Windowsban, mielőtt a Wild OS mellé kerülhet. A Windows lecseréléséhez egyikre sincs szükség.</translation>
+        </message>
+        <message>
+            <source>One thing needs your attention.</source>
+            <translation>Egy dolog a figyelmét igényli.</translation>
+        </message>
+        <message>
+            <source>Everything is ready for Wild OS.</source>
+            <translation>Minden készen áll a Wild OS-hez.</translation>
         </message>
     </context>
 </TS>

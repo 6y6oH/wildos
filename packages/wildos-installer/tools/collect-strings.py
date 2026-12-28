@@ -78,24 +78,33 @@ REWORDED_SHOWN = {
 NOTES = {
     '%1 GB': 'A size. GB as people write it: Go in French, for instance.',
     '%1 MB': 'A size. MB as people write it: Mo in French, for instance.',
-    '%1 is using %2 of its space': '%1 is the other system (Windows), %2 a size such as 120 GB.',
-    '%1, %2': '%1 is the name of a disk, %2 its size.',
-    '%1, %2. Nothing changes until you press Install.': '%1 is the name of a disk, %2 its size. Install is the button\'s '
-                                                        'word, as in the footer.',
+    '%1, %2': '%1 is the size of a part of the disk, %2 what is on it, such as "NTFS, encrypted" or "148 GB used".',
+    '%1 used': '%1 is a size. How full a part of the disk is.',
+    '%1 keeps %2 and uses %3 today.': '%1 is the other system (Windows), %2 and %3 are sizes.',
+    '%1 gets %2 for itself, and %3 for your files.': '%1 is Wild OS, %2 and %3 are sizes.',
+    '%1 gets %2 for itself and Windows programs, and %3 for your files.': '%1 is Wild OS, %2 and %3 are sizes.',
+    'Keep %1 and add %2': '%1 is the other system (Windows), %2 is Wild OS.',
+    'Keep as it is': 'On a part of the disk this install leaves alone.',
+    'Space kept for %1': 'The name of a slider, for a screen reader. %1 is the other system (Windows).',
+    'Use %1 for': 'The name of a menu, for a screen reader. %1 is a part of the disk such as Free space.',
+    'Smallest, %1': '%1 is a size. One of three choices side by side, so keep it short.',
+    'Recommended, %1': '%1 is a size. One of three choices side by side, so keep it short.',
+    'Half each': 'Both systems get half of the disk. One of three choices side by side, so keep it short.',
+    'This PC has one %1 disk with %2 on it.': '%1 is a size, %2 the other system (Windows).',
+    'This is a %1 disk with %2 on it.': '%1 is a size, %2 the other system (Windows).',
+    '%1 gets the whole disk. %2 and every file on it are erased.': '%1 is Wild OS, %2 the other system (Windows).',
     '%1, encrypted': '%1 is a file system such as Btrfs.',
     '<b>Will erase: %1.</b>': '%1 is a list of partitions by name, such as "Windows (C:), Windows data".',
     'Encrypt': 'A switch, beside a partition.',
     'Erase and format': 'A switch, beside a partition.',
     'New': 'On a partition that this install will make.',
-    'Keep as is': 'On a partition this install leaves alone.',
     'Other partition (%1)': '%1 is a file system such as ext4.',
     'Replace %1 with %2': '%1 is the other system (Windows), %2 is Wild OS.',
     'Swap': 'The disk space used when memory is full. What Linux calls swap in your language.',
     'This disk': 'Stands in for the name of a disk that has none.',
-    'another system': 'Takes the place of a name such as Windows in "Install alongside %1", "Replace %1 with %2" and '
+    'another system': 'Takes the place of a name such as Windows in "Keep %1 and add %2", "Replace %1 with %2" and '
                       '"We found %1 on this computer".',
     "Don't use": 'A role for a partition: Wild OS leaves it out.',
-    'Use for': 'The heading over a partition\'s roles: Wild OS system, Your files, Swap and so on.',
     'mounted at %1': '%1 is a folder such as /home.',
     'not formatted yet': 'Of a partition.',
 }
@@ -163,8 +172,8 @@ def scripts():
 
     with open(os.path.join(PKG, 'files', 'libexec', 'check-computer'), encoding='utf-8') as f:
         tree = ast.parse(f.read())
-    notes = {'title': 'A result on the "Before we start" page, as a short title.',
-             'detail': 'A result on the "Before we start" page, explained.',
+    notes = {'title': 'A result on the "This PC" page, as a short title.',
+             'detail': 'A result on the "This PC" page, explained.',
              'steps': 'A step to follow in Windows. Name its buttons and settings as Windows does in your language.'}
     for node in ast.walk(tree):
         if isinstance(node, ast.Dict):

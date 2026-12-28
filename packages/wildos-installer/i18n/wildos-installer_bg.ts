@@ -38,24 +38,10 @@ The installer will quit and all changes will be lost.</source>
             <translation>%1 вече е инсталирана на този диск. Повторното инсталиране я заменя, както и всичко останало на диска.</translation>
         </message>
         <message>
-            <source>%1 is using %2 of its space</source>
-            <extracomment>%1 is the other system (Windows), %2 a size such as 120 GB.</extracomment>
-            <translation>%1 използва %2 от мястото си</translation>
-        </message>
-        <message>
-            <source>%1, %2</source>
-            <extracomment>%1 is the name of a disk, %2 its size.</extracomment>
-            <translation>%1, %2</translation>
-        </message>
-        <message>
             <source>Bootloader location:</source>
             <comment>@label</comment>
             <extracomment>Wild OS says "Install the boot loader on:" instead. Translate that, not the text above.</extracomment>
             <translation>Инсталиране на програмата за начално зареждане на:</translation>
-        </message>
-        <message>
-            <source>Choose disks and partitions yourself. For experienced users.</source>
-            <translation>Изберете дисковете и дяловете сами. За опитни потребители.</translation>
         </message>
         <message>
             <source>EFI system partition:</source>
@@ -64,57 +50,9 @@ The installer will quit and all changes will be lost.</source>
             <translation>Дял за стартиране:</translation>
         </message>
         <message>
-            <source>Erases the whole disk, %1 and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>Изтрива целия диск, включително %1 и вашите файлове. Първо копирайте на сигурно място всичко, което искате да запазите.</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk, the %1 already on it and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>Изтрива целия диск, включително вече инсталираната на него %1 и вашите файлове. Първо копирайте на сигурно място всичко, което искате да запазите.</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk, the other systems and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>Изтрива целия диск, включително другите системи и вашите файлове. Първо копирайте на сигурно място всичко, което искате да запазите.</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk. Copy anything you want to keep somewhere safe first.</source>
-            <translation>Изтрива целия диск. Първо копирайте на сигурно място всичко, което искате да запазите.</translation>
-        </message>
-        <message>
-            <source>Install alongside %1</source>
-            <translation>Инсталиране редом с %1</translation>
-        </message>
-        <message>
-            <source>Install alongside the other systems</source>
-            <translation>Инсталиране редом с другите системи</translation>
-        </message>
-        <message>
-            <source>Keeps %1 and all your files. Drag the divider to share the space.</source>
-            <translation>Запазва %1 и всичките ви файлове. Плъзнете разделителя, за да разпределите мястото.</translation>
-        </message>
-        <message>
-            <source>Keeps them and all your files. Drag the divider to share the space.</source>
-            <translation>Запазва ги, както и всичките ви файлове. Плъзнете разделителя, за да разпределите мястото.</translation>
-        </message>
-        <message>
             <source>No swap</source>
             <comment>@label</comment>
             <translation>Без swap</translation>
-        </message>
-        <message>
-            <source>Not available until Windows is shut down fully. See Before we start.</source>
-            <translation>Не е налично, докато Windows не бъде изключена напълно. Вижте „Преди да започнем“.</translation>
-        </message>
-        <message>
-            <source>Not available while BitLocker is on in Windows. See Before we start.</source>
-            <translation>Не е налично, докато BitLocker е включен в Windows. Вижте „Преди да започнем“.</translation>
-        </message>
-        <message>
-            <source>Not available while Windows Fast Startup is on. See Before we start.</source>
-            <translation>Не е налично, докато бързото стартиране на Windows е включено. Вижте „Преди да започнем“.</translation>
-        </message>
-        <message>
-            <source>Planning to use Windows mode? Give %1 100 GB or more.</source>
-            <translation>Смятате да използвате режим Windows? Дайте на %1 поне 100 GB.</translation>
         </message>
         <message>
             <source>Replace %1 with %2</source>
@@ -124,10 +62,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Replace a partition</source>
             <translation>Замяна на дял</translation>
-        </message>
-        <message>
-            <source>Replace everything on this disk</source>
-            <translation>Замяна на всичко на този диск</translation>
         </message>
         <message>
             <source>Replaces a partition with %1.</source>
@@ -140,18 +74,10 @@ The installer will quit and all changes will be lost.</source>
             <translation>&amp;Диск</translation>
         </message>
         <message>
-            <source>Something else</source>
-            <translation>Друг вариант</translation>
-        </message>
-        <message>
             <source>Swap to file</source>
             <comment>@label</comment>
             <extracomment>Wild OS says "Swap file" instead. Translate that, not the text above.</extracomment>
             <translation>Файл за swap</translation>
-        </message>
-        <message>
-            <source>There is no other system on this disk, so %1 can use all of it.</source>
-            <translation>На този диск няма друга система, така че %1 може да го използва целия.</translation>
         </message>
         <message>
             <source>This storage device already has an operating system on it, but the partition table &lt;strong&gt;%1&lt;/strong&gt; is different from the needed &lt;strong&gt;%2&lt;/strong&gt;.&lt;br/&gt;</source>
@@ -174,33 +100,155 @@ The installer will quit and all changes will be lost.</source>
             <translation>Намерихме %1 на този компютър, но %2 не може да освободи място редом с нея. Възможно е да няма достатъчно свободно място или дискът да е заключен с BitLocker.</translation>
         </message>
         <message>
-            <source>We found %1 on this computer. To keep it, first change the Windows settings listed in Before we start.</source>
-            <translation>Намерихме %1 на този компютър. За да я запазите, първо променете настройките на Windows, изброени в „Преди да започнем“.</translation>
-        </message>
-        <message>
-            <source>We found %1 on this computer. You can keep it and choose which one to use each time you start up.</source>
-            <translation>Намерихме %1 на този компютър. Можете да я запазите и при всяко стартиране да избирате коя да използвате.</translation>
-        </message>
-        <message>
             <source>We found other systems on this computer, but %1 cannot make room beside them.</source>
             <translation>Намерихме други системи на този компютър, но %1 не може да освободи място редом с тях.</translation>
-        </message>
-        <message>
-            <source>We found other systems on this computer. You can keep them and choose which one to use each time you start up.</source>
-            <translation>Намерихме други системи на този компютър. Можете да ги запазите и при всяко стартиране да избирате коя да използвате.</translation>
         </message>
         <message>
             <source>Where should %1 go?</source>
             <translation>Къде да се инсталира %1?</translation>
         </message>
         <message>
-            <source>Windows needs 40 GB free for this. See Before we start.</source>
-            <translation>За това Windows се нуждае от 40 GB свободно място. Вижте „Преди да започнем“.</translation>
+            <source>another system</source>
+            <extracomment>Takes the place of a name such as Windows in "Keep %1 and add %2", "Replace %1 with %2" and "We found %1 on this computer".</extracomment>
+            <translation>друга система</translation>
         </message>
         <message>
-            <source>another system</source>
-            <extracomment>Takes the place of a name such as Windows in "Install alongside %1", "Replace %1 with %2" and "We found %1 on this computer".</extracomment>
-            <translation>друга система</translation>
+            <source>%1 and Windows programs need %2. Give %1 more room, or turn Windows programs off in Your setup.</source>
+            <translation>%1 и програмите за Windows се нуждаят от %2. Дайте повече място на %1 или изключете програмите за Windows във „Вашата настройка“.</translation>
+        </message>
+        <message>
+            <source>%1 gets %2 for itself and Windows programs, and %3 for your files.</source>
+            <extracomment>%1 is Wild OS, %2 and %3 are sizes.</extracomment>
+            <translation>%1 получава %2 за себе си и програмите за Windows и %3 за вашите файлове.</translation>
+        </message>
+        <message>
+            <source>%1 gets %2 for itself, and %3 for your files.</source>
+            <extracomment>%1 is Wild OS, %2 and %3 are sizes.</extracomment>
+            <translation>%1 получава %2 за себе си и %3 за вашите файлове.</translation>
+        </message>
+        <message>
+            <source>%1 gets the whole disk. %2 and every file on it are erased.</source>
+            <extracomment>%1 is Wild OS, %2 the other system (Windows).</extracomment>
+            <translation>%1 получава целия диск. %2 и всички файлове там се изтриват.</translation>
+        </message>
+        <message>
+            <source>%1 gets the whole disk. The other systems and every file on them are erased.</source>
+            <translation>%1 получава целия диск. Другите системи и всички файлове в тях се изтриват.</translation>
+        </message>
+        <message>
+            <source>%1 keeps %2 and uses %3 today.</source>
+            <extracomment>%1 is the other system (Windows), %2 and %3 are sizes.</extracomment>
+            <translation>%1 запазва %2 и използва %3 днес.</translation>
+        </message>
+        <message>
+            <source>%1 needs %2. Give it more room.</source>
+            <translation>%1 се нуждае от %2. Дайте повече място.</translation>
+        </message>
+        <message>
+            <source>Choose partitions and what each is for. For experienced users.</source>
+            <translation>Изберете дялове и за какво служи всеки от тях. За опитни потребители.</translation>
+        </message>
+        <message>
+            <source>Everything on the disk is erased, the %1 already on it and your files included.</source>
+            <translation>Всичко на диска се изтрива, включително това, което вече е на него (%1), и вашите файлове.</translation>
+        </message>
+        <message>
+            <source>Everything on the disk is erased.</source>
+            <translation>Всичко на диска се изтрива.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased, including %1 and every file and program on it. Copy anything you want to keep first.</source>
+            <translation>Всичко на този диск се изтрива, включително %1 и всички файлове и програми там. Първо копирайте това, което искате да запазите.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased, including %1 and the %2 of files and programs on it. Copy anything you want to keep first.</source>
+            <translation>Всичко на този диск се изтрива, включително %1 и файловете и програмите там (%2). Първо копирайте това, което искате да запазите.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased.</source>
+            <translation>Всичко на този диск се изтрива.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased. Copy anything you want to keep first.</source>
+            <translation>Всичко на този диск се изтрива. Първо копирайте това, което искате да запазите.</translation>
+        </message>
+        <message>
+            <source>Half each</source>
+            <extracomment>Both systems get half of the disk. One of three choices side by side, so keep it short.</extracomment>
+            <translation>По половина</translation>
+        </message>
+        <message>
+            <source>How much should %1 get?</source>
+            <translation>Колко място да получи %1?</translation>
+        </message>
+        <message>
+            <source>Keep %1 and add %2</source>
+            <extracomment>%1 is the other system (Windows), %2 is Wild OS.</extracomment>
+            <translation>Запазване на %1 и добавяне на %2</translation>
+        </message>
+        <message>
+            <source>Keep the other systems and add %1</source>
+            <translation>Запазване на другите системи и добавяне на %1</translation>
+        </message>
+        <message>
+            <source>Not available until Windows has 40 GB free. See This PC.</source>
+            <translation>Не е налично, докато Windows няма 40 GB свободно място. Вижте „Този компютър“.</translation>
+        </message>
+        <message>
+            <source>Not available until the Windows settings on This PC are changed.</source>
+            <translation>Не е налично, докато не се променят настройките на Windows, посочени в „Този компютър“.</translation>
+        </message>
+        <message>
+            <source>Nothing is erased.</source>
+            <translation>Нищо не се изтрива.</translation>
+        </message>
+        <message>
+            <source>Recommended, %1</source>
+            <extracomment>%1 is a size. One of three choices side by side, so keep it short.</extracomment>
+            <translation>Препоръчано, %1</translation>
+        </message>
+        <message>
+            <source>Set up disks yourself</source>
+            <translation>Ръчно настройване на дисковете</translation>
+        </message>
+        <message>
+            <source>Smallest, %1</source>
+            <extracomment>%1 is a size. One of three choices side by side, so keep it short.</extracomment>
+            <translation>Най-малко, %1</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with %2 on it.</source>
+            <extracomment>%1 is a size, %2 the other system (Windows).</extracomment>
+            <translation>Този компютър има един диск от %1, на който има %2.</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with no other system on it.</source>
+            <translation>Този компютър има един диск от %1, на който няма друга система.</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with other systems on it.</source>
+            <translation>Този компютър има един диск от %1, на който има други системи.</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with %2 on it.</source>
+            <extracomment>%1 is a size, %2 the other system (Windows).</extracomment>
+            <translation>Това е диск от %1, на който има %2.</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with no other system on it.</source>
+            <translation>Това е диск от %1, на който няма друга система.</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with other systems on it.</source>
+            <translation>Това е диск от %1, на който има други системи.</translation>
+        </message>
+        <message>
+            <source>Use the whole disk</source>
+            <translation>Използване на целия диск</translation>
+        </message>
+        <message>
+            <source>You pick which to use each time the PC starts. Nothing is erased.</source>
+            <translation>При всяко стартиране на компютъра избирате коя система да използвате. Нищо не се изтрива.</translation>
         </message>
     </context>
     <context>
@@ -245,11 +293,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>%1 MB</translation>
         </message>
         <message>
-            <source>%1, %2. Nothing changes until you press Install.</source>
-            <extracomment>%1 is the name of a disk, %2 its size. Install is the button's word, as in the footer.</extracomment>
-            <translation>%1, %2. Нищо не се променя, докато не натиснете „Инсталиране“.</translation>
-        </message>
-        <message>
             <source>%1, encrypted</source>
             <extracomment>%1 is a file system such as Btrfs.</extracomment>
             <translation>%1, шифрован</translation>
@@ -264,10 +307,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>&lt;b&gt;Ще се изтрие: %1.&lt;/b&gt;</translation>
         </message>
         <message>
-            <source>&lt;b&gt;Will erase: nothing.&lt;/b&gt;</source>
-            <translation>&lt;b&gt;Нищо няма да се изтрие.&lt;/b&gt;</translation>
-        </message>
-        <message>
             <source>Add partition</source>
             <translation>Добавяне на дял</translation>
         </message>
@@ -278,10 +317,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Choose what it is for</source>
             <translation>Изберете предназначение</translation>
-        </message>
-        <message>
-            <source>Choose what this partition is for.</source>
-            <translation>Изберете за какво служи този дял.</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -327,17 +362,9 @@ The installer will quit and all changes will be lost.</source>
             <translation>Нов дял</translation>
         </message>
         <message>
-            <source>No partition picked</source>
-            <translation>Няма избран дял</translation>
-        </message>
-        <message>
             <source>Other partition (%1)</source>
             <extracomment>%1 is a file system such as ext4.</extracomment>
             <translation>Друг дял (%1)</translation>
-        </message>
-        <message>
-            <source>Pick a partition in the list or on the map, or add one in free space.</source>
-            <translation>Изберете дял от списъка или от картата или добавете нов в свободното място.</translation>
         </message>
         <message>
             <source>Set up disks yourself</source>
@@ -359,11 +386,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Undo all changes</source>
             <translation>Отмяна на всички промени</translation>
-        </message>
-        <message>
-            <source>Use for</source>
-            <extracomment>The heading over a partition's roles: Wild OS system, Your files, Swap and so on.</extracomment>
-            <translation>Предназначение</translation>
         </message>
         <message>
             <source>Uses the same password as the system</source>
@@ -397,10 +419,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>Windows и нейните файлове остават както са.</translation>
         </message>
         <message>
-            <source>Windows and its files. To make room beside it, go back and choose Install alongside Windows, or delete it here to erase it.</source>
-            <translation>Windows и нейните файлове. За да освободите място редом с нея, върнете се назад и изберете „Инсталиране редом с Windows“ или я премахнете тук, за да бъде изтрита.</translation>
-        </message>
-        <message>
             <source>Windows data</source>
             <translation>Данни на Windows</translation>
         </message>
@@ -419,10 +437,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Wipes what is on it and starts afresh</source>
             <translation>Изтрива съдържанието му и започва начисто</translation>
-        </message>
-        <message>
-            <source>Your files</source>
-            <translation>Вашите файлове</translation>
         </message>
         <message>
             <source>Your files (Home)</source>
@@ -454,12 +468,69 @@ The installer will quit and all changes will be lost.</source>
             <source>used when memory is full, encrypted</source>
             <translation>използва се, когато паметта е пълна, шифрован</translation>
         </message>
-    </context>
-    <context>
-        <name>DiskMapView</name>
+        <message>
+            <source>%1 used</source>
+            <extracomment>%1 is a size. How full a part of the disk is.</extracomment>
+            <translation>Използвани %1</translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <extracomment>%1 is the size of a part of the disk, %2 what is on it, such as "NTFS, encrypted" or "148 GB used".</extracomment>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>Choose what each part of the disk is for.</source>
+            <translation>Изберете за какво служи всяка част от диска.</translation>
+        </message>
+        <message>
+            <source>Choose what the new partition is for.</source>
+            <translation>Изберете за какво служи новият дял.</translation>
+        </message>
         <message>
             <source>Free space</source>
             <translation>Свободно място</translation>
+        </message>
+        <message>
+            <source>Keep as it is</source>
+            <extracomment>On a part of the disk this install leaves alone.</extracomment>
+            <translation>Оставяне както е</translation>
+        </message>
+        <message>
+            <source>New</source>
+            <extracomment>On a partition that this install will make.</extracomment>
+            <translation>Нов</translation>
+        </message>
+        <message>
+            <source>Pick one part of the disk for the Wild OS system.</source>
+            <translation>Изберете една част от диска за системата Wild OS.</translation>
+        </message>
+        <message>
+            <source>Size in GB</source>
+            <translation>Размер в GB</translation>
+        </message>
+        <message>
+            <source>Use %1 for</source>
+            <extracomment>The name of a menu, for a screen reader. %1 is a part of the disk such as Free space.</extracomment>
+            <translation>Използване на %1 за</translation>
+        </message>
+        <message>
+            <source>Wild OS wants %1 for its system. This works, but it may fill up.</source>
+            <translation>Wild OS иска %1 за системата си. И така работи, но мястото може да се запълни.</translation>
+        </message>
+        <message numerus="yes">
+            <source>Will erase nothing, and create %n new partition(s).</source>
+            <translation>
+                <numerusform>Нищо няма да се изтрие и ще се създаде %n нов дял.</numerusform>
+                <numerusform>Нищо няма да се изтрие и ще се създадат %n нови дяла.</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Will erase nothing.</source>
+            <translation>Нищо няма да се изтрие.</translation>
+        </message>
+        <message>
+            <source>Windows and its files. To make room beside it, go back and choose Keep Windows and add Wild OS, or delete it here to erase it.</source>
+            <translation>Windows и файловете ѝ. За да освободите място до нея, върнете се и изберете „Запазване на Windows и добавяне на Wild OS“ или премахнете дяла тук, за да я изтриете.</translation>
         </message>
     </context>
     <context>
@@ -485,7 +556,7 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>HelpWindow</name>
+        <name>HelpPanel</name>
         <message>
             <source>Help with installing</source>
             <translation>Помощ при инсталирането</translation>
@@ -495,20 +566,28 @@ The installer will quit and all changes will be lost.</source>
             <translation>Инсталирането отнема около 10 минути. Нищо на диска ви не се променя, докато не натиснете „Инсталиране“ на последната стъпка, така че първо можете да разгледате.</translation>
         </message>
         <message>
-            <source>Before we start</source>
-            <translation>Преди да започнем</translation>
-        </message>
-        <message>
-            <source>Checks this computer. Amber cards are Windows settings to change in Windows before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
-            <translation>Проверява този компютър. Жълтите карти са настройки, които трябва да се променят в Windows, преди Wild OS да може да стои редом с нея. За замяна на Windows не е нужна нито една от тях.</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>Клавиатура</translation>
+            <source>Language and keyboard</source>
+            <translation>Език и клавиатура</translation>
         </message>
         <message>
             <source>Pick the layout printed on your keys and try it in the box. It matters for the disk password, which you type before anything else loads.</source>
             <translation>Изберете подредбата, отпечатана на клавишите ви, и я пробвайте в полето. Тя е важна за паролата на диска, която въвеждате, преди да се зареди каквото и да е друго.</translation>
+        </message>
+        <message>
+            <source>This PC</source>
+            <translation>Този компютър</translation>
+        </message>
+        <message>
+            <source>Checks this computer. An amber mark is a setting to change in Windows before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
+            <translation>Проверява този компютър. Жълтият знак е настройка, която трябва да се промени в Windows, преди Wild OS да може да стои до него. За замяна на Windows не е нужна нито една от тях.</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Вашата настройка</translation>
+        </message>
+        <message>
+            <source>A few questions about how you will use this PC. Anything you skip can be set up later in Settings.</source>
+            <translation>Няколко въпроса за това как ще използвате компютъра. Каквото пропуснете, може да се настрои по-късно в Настройки.</translation>
         </message>
         <message>
             <source>Where to install</source>
@@ -519,48 +598,96 @@ The installer will quit and all changes will be lost.</source>
             <translation>Запазете Windows и споделете диска, заменете я или настройте дяловете сами.</translation>
         </message>
         <message>
-            <source>Encryption</source>
-            <translation>Шифроване</translation>
+            <source>Disk password</source>
+            <translation>Парола на диска</translation>
         </message>
         <message>
-            <source>Your disk password locks everything when the computer is off. The recovery key is a spare way in, in case you forget the password.</source>
-            <translation>Паролата на диска заключва всичко, когато компютърът е изключен. Ключът за възстановяване е резервен начин за достъп, в случай че забравите паролата.</translation>
+            <source>Locks everything when the computer is off. The recovery key is a spare way in, in case you forget it.</source>
+            <translation>Заключва всичко, когато компютърът е изключен. Ключът за възстановяване е резервен начин за достъп, ако забравите паролата.</translation>
         </message>
         <message>
             <source>Afterwards</source>
             <translation>След това</translation>
         </message>
         <message>
-            <source>When the computer restarts, Wild OS asks for your name and account, Wi-Fi and where you are, and can bring your files across from Windows.</source>
-            <translation>Когато компютърът се рестартира, Wild OS пита за името и акаунта ви, Wi-Fi и къде се намирате и може да прехвърли файловете ви от Windows.</translation>
+            <source>When the computer restarts, Wild OS asks for your region, Wi-Fi and account, and can bring your files across from Windows.</source>
+            <translation>След рестартирането Wild OS ще попита за регион, Wi-Fi и акаунт и може да пренесе файловете ви от Windows.</translation>
         </message>
         <message>
             <source>Which one is right for me?</source>
             <translation>Кой вариант е подходящ за мен?</translation>
         </message>
         <message>
-            <source>Install alongside Windows</source>
-            <translation>Инсталиране редом с Windows</translation>
+            <source>Keep Windows and add Wild OS</source>
+            <translation>Запазване на Windows и добавяне на Wild OS</translation>
         </message>
         <message>
             <source>Best if you still need Windows now and then. Both stay on the disk, and each time you switch on you pick which one starts. Windows keeps its files, and the space you give Wild OS comes from Windows' free space.</source>
             <translation>Най-добре е, ако все още понякога ви трябва Windows. И двете остават на диска и при всяко включване избирате коя да се стартира. Windows запазва файловете си, а мястото за Wild OS идва от свободното място на Windows.</translation>
         </message>
         <message>
-            <source>Replace Windows</source>
-            <translation>Замяна на Windows</translation>
+            <source>Replace Windows with Wild OS</source>
+            <translation>Замяна на Windows с Wild OS</translation>
         </message>
         <message>
             <source>Best if you are done with Windows. Everything on the disk is erased, so copy your files to a USB drive or online storage first. Wild OS gets the whole disk.</source>
             <translation>Най-добре е, ако Windows вече не ви трябва. Всичко на диска се изтрива, затова първо копирайте файловете си на USB устройство или в онлайн хранилище. Wild OS получава целия диск.</translation>
         </message>
         <message>
-            <source>Something else</source>
-            <translation>Друг вариант</translation>
+            <source>Set up disks yourself</source>
+            <translation>Ръчно настройване на дисковете</translation>
         </message>
         <message>
             <source>For people who know partitions: decide what each part of the disk is for, its size and whether it is encrypted.</source>
             <translation>За хора, които разбират от дялове: решете за какво служи всяка част от диска, колко е голяма и дали е шифрована.</translation>
+        </message>
+        <message>
+            <source>Turning on virtualisation</source>
+            <translation>Включване на виртуализацията</translation>
+        </message>
+        <message>
+            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
+            <translation>Програмите за Windows работят в копие на Windows, което се нуждае от виртуализацията на процесора. Тя е настройка във фърмуера на компютъра, менюто, което е достъпно, преди да се стартира каквото и да е. Включването ѝ не променя нищо друго.</translation>
+        </message>
+        <message>
+            <source>What it is called</source>
+            <translation>Как се нарича</translation>
+        </message>
+        <message>
+            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
+            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V или SVM Mode. Обикновено е в Advanced, CPU Configuration или Security.</translation>
+        </message>
+        <message>
+            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
+            <translation>Рестартирайте компютъра. Докато се стартира, натиснете клавиша, който той показва за Setup или BIOS: често F2, Delete, F10 или Esc.</translation>
+        </message>
+        <message>
+            <source>Find the virtualisation setting and set it to Enabled.</source>
+            <translation>Намерете настройката за виртуализация и я задайте на Enabled.</translation>
+        </message>
+        <message>
+            <source>Save and exit, usually with F10, and start this installer again.</source>
+            <translation>Запишете и излезте, обикновено с F10, и стартирайте отново този инсталатор.</translation>
+        </message>
+        <message>
+            <source>Starting the installer in UEFI mode</source>
+            <translation>Стартиране на инсталатора в режим UEFI</translation>
+        </message>
+        <message>
+            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
+            <translation>Този инсталатор е стартиран по стария начин, в режим legacy BIOS. Wild OS се инсталира добре и така, но игрите с античийт изискват компютър, стартиран по съвременния начин, чрез UEFI, с включен Secure Boot.</translation>
+        </message>
+        <message>
+            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
+            <translation>Рестартирайте компютъра с включена USB флашка. Докато се стартира, натиснете клавиша за менюто за зареждане: често F12, F11, F8 или Esc.</translation>
+        </message>
+        <message>
+            <source>Pick the USB stick's entry that starts with UEFI.</source>
+            <translation>Изберете записа на USB флашката, който започва с UEFI.</translation>
+        </message>
+        <message>
+            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
+            <translation>Ако няма запис с UEFI, отворете настройките на фърмуера (често F2 или Delete), изключете CSM или поддръжката на Legacy, запишете и опитайте отново.</translation>
         </message>
         <message>
             <source>Pausing BitLocker in Windows</source>
@@ -687,64 +814,12 @@ The installer will quit and all changes will be lost.</source>
             <translation>Стартира се малко по-бързо, но всеки, у когото е компютърът ви, може да прочете файловете ви.</translation>
         </message>
         <message>
-            <source>Got it</source>
-            <translation>Разбрах</translation>
+            <source>The installer's log</source>
+            <translation>Дневник на инсталатора</translation>
         </message>
         <message>
-            <source>Your setup</source>
-            <translation>Вашата настройка</translation>
-        </message>
-        <message>
-            <source>A few questions about how you will use this PC. Each yes adds a screen with the details. Anything you skip can be set up later in Settings.</source>
-            <translation>Няколко въпроса за това как ще използвате този компютър. Всяко „да“ добавя екран с подробности. Каквото пропуснете, може да се настрои по-късно в Настройки.</translation>
-        </message>
-        <message>
-            <source>Turning on virtualisation</source>
-            <translation>Включване на виртуализацията</translation>
-        </message>
-        <message>
-            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
-            <translation>Програмите за Windows работят в копие на Windows, което се нуждае от виртуализацията на процесора. Тя е настройка във фърмуера на компютъра, менюто, което е достъпно, преди да се стартира каквото и да е. Включването ѝ не променя нищо друго.</translation>
-        </message>
-        <message>
-            <source>What it is called</source>
-            <translation>Как се нарича</translation>
-        </message>
-        <message>
-            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
-            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V или SVM Mode. Обикновено е в Advanced, CPU Configuration или Security.</translation>
-        </message>
-        <message>
-            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
-            <translation>Рестартирайте компютъра. Докато се стартира, натиснете клавиша, който той показва за Setup или BIOS: често F2, Delete, F10 или Esc.</translation>
-        </message>
-        <message>
-            <source>Find the virtualisation setting and set it to Enabled.</source>
-            <translation>Намерете настройката за виртуализация и я задайте на Enabled.</translation>
-        </message>
-        <message>
-            <source>Save and exit, usually with F10, and start this installer again.</source>
-            <translation>Запишете и излезте, обикновено с F10, и стартирайте отново този инсталатор.</translation>
-        </message>
-        <message>
-            <source>Starting the installer in UEFI mode</source>
-            <translation>Стартиране на инсталатора в режим UEFI</translation>
-        </message>
-        <message>
-            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
-            <translation>Този инсталатор е стартиран по стария начин, в режим legacy BIOS. Wild OS се инсталира добре и така, но игрите с античийт изискват компютър, стартиран по съвременния начин, чрез UEFI, с включен Secure Boot.</translation>
-        </message>
-        <message>
-            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
-            <translation>Рестартирайте компютъра с включена USB флашка. Докато се стартира, натиснете клавиша за менюто за зареждане: често F12, F11, F8 или Esc.</translation>
-        </message>
-        <message>
-            <source>Pick the USB stick's entry that starts with UEFI.</source>
-            <translation>Изберете записа на USB флашката, който започва с UEFI.</translation>
-        </message>
-        <message>
-            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
-            <translation>Ако няма запис с UEFI, отворете настройките на фърмуера (често F2 или Delete), изключете CSM или поддръжката на Legacy, запишете и опитайте отново.</translation>
+            <source>Close</source>
+            <translation>Затваряне</translation>
         </message>
     </context>
     <context>
@@ -792,25 +867,6 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>LanguageWindow</name>
-        <message>
-            <source>Choose your language</source>
-            <translation>Изберете своя език</translation>
-        </message>
-        <message>
-            <source>Search languages</source>
-            <translation>Търсене на езици</translation>
-        </message>
-        <message>
-            <source>No language matches "%1"</source>
-            <translation>Няма език, който да отговаря на „%1“</translation>
-        </message>
-        <message>
-            <source>Done</source>
-            <translation>Готово</translation>
-        </message>
-    </context>
-    <context>
         <name>LicenceWindow</name>
         <message>
             <source>GNU General Public License</source>
@@ -846,24 +902,16 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>PartitionRowsView</name>
-        <message>
-            <source>Keep as is</source>
-            <extracomment>On a partition this install leaves alone.</extracomment>
-            <translation>Остава както е</translation>
-        </message>
-        <message>
-            <source>New</source>
-            <extracomment>On a partition that this install will make.</extracomment>
-            <translation>Нов</translation>
-        </message>
-    </context>
-    <context>
         <name>PartitionSplitterWidget</name>
         <message>
             <source>%1 GB</source>
             <extracomment>A size. GB as people write it: Go in French, for instance.</extracomment>
             <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>Space kept for %1</source>
+            <extracomment>The name of a slider, for a screen reader. %1 is the other system (Windows).</extracomment>
+            <translation>Място, запазено за %1</translation>
         </message>
     </context>
     <context>
@@ -969,15 +1017,10 @@ There was no output from the command.</source>
         </message>
     </context>
     <context>
-        <name>WSwitch</name>
+        <name>WCheck</name>
         <message>
-            <source>On</source>
-            <extracomment>The state of a switch.</extracomment>
-            <translation>Вкл.</translation>
-        </message>
-        <message>
-            <source>Off</source>
-            <translation>Изкл.</translation>
+            <source>Show me how</source>
+            <translation>Покажете ми как</translation>
         </message>
     </context>
     <context>
@@ -987,40 +1030,8 @@ There was no output from the command.</source>
             <translation>Все още нищо на този компютър не е променено.</translation>
         </message>
         <message>
-            <source>You can still replace Windows completely without changing anything.</source>
-            <translation>Все пак можете да замените Windows изцяло, без да променяте нищо.</translation>
-        </message>
-        <message>
-            <source>You can add more layouts later in Settings.</source>
-            <translation>По-късно можете да добавите още подредби в „Настройки“.</translation>
-        </message>
-        <message>
-            <source>Every partition must have a role before you can continue.</source>
-            <translation>Всеки дял трябва да има предназначение, преди да продължите.</translation>
-        </message>
-        <message>
-            <source>Nothing changes on your disk until you press Install on the last step.</source>
-            <translation>Нищо на диска ви не се променя, докато не натиснете „Инсталиране“ на последната стъпка.</translation>
-        </message>
-        <message>
-            <source>You will create your account after the restart.</source>
-            <translation>Ще създадете акаунта си след рестартирането.</translation>
-        </message>
-        <message>
             <source>Nothing has changed yet.</source>
             <translation>Все още нищо не е променено.</translation>
-        </message>
-        <message>
-            <source>Windows stays exactly as it was. You will choose which to start each time you switch on.</source>
-            <translation>Windows остава точно каквато беше. При всяко включване ще избирате коя система да се стартира.</translation>
-        </message>
-        <message>
-            <source>Your other system stays exactly as it was. You will choose which to start each time you switch on.</source>
-            <translation>Другата ви система остава точно каквато беше. При всяко включване ще избирате коя да се стартира.</translation>
-        </message>
-        <message>
-            <source>Keep this computer switched on until the install finishes.</source>
-            <translation>Не изключвайте този компютър, докато инсталирането не приключи.</translation>
         </message>
         <message>
             <source>Checking</source>
@@ -1030,10 +1041,6 @@ There was no output from the command.</source>
         <message>
             <source>Check again</source>
             <translation>Проверка отново</translation>
-        </message>
-        <message>
-            <source>Quit</source>
-            <translation>Изход</translation>
         </message>
         <message>
             <source>Back</source>
@@ -1056,51 +1063,51 @@ There was no output from the command.</source>
             <translation>Затваряне на инсталатора</translation>
         </message>
         <message>
-            <source>Accept Microsoft's licence terms to set Windows up straight after install.</source>
-            <translation>Приемете лицензните условия на Microsoft, за да се настрои Windows веднага след инсталирането.</translation>
+            <source>You can still replace Windows without changing these.</source>
+            <translation>Можете да замените Windows и без да променяте това.</translation>
         </message>
         <message>
-            <source>Later, this is under Settings, Windows apps.</source>
-            <translation>По-късно това е в Настройки, Приложения за Windows.</translation>
+            <source>Accept Microsoft's terms to set Windows up straight after install.</source>
+            <translation>Приемете условията на Microsoft, за да настроите Windows веднага след инсталирането.</translation>
         </message>
         <message>
-            <source>Later, this is under Settings, Gaming.</source>
-            <translation>По-късно това е в Настройки, Игри.</translation>
+            <source>Later, this is in Settings under Windows apps.</source>
+            <translation>По-късно ще го намерите в Настройки, под „Приложения за Windows“.</translation>
         </message>
         <message>
-            <source>Later, these are in the Store, under Wild OS.</source>
-            <translation>По-късно те са в Store, в раздела Wild OS.</translation>
+            <source>Later, this is in Settings under Gaming.</source>
+            <translation>По-късно ще го намерите в Настройки, под „Игри“.</translation>
         </message>
         <message>
-            <source>Anything you skip can be set up later in Settings.</source>
-            <translation>Каквото пропуснете, може да се настрои по-късно в Настройки.</translation>
+            <source>Later, these are in the Store.</source>
+            <translation>По-късно ще ги намерите в Store.</translation>
         </message>
         <message>
-            <source>Choose how Wild OS should run to continue.</source>
-            <translation>Изберете как да работи Wild OS, за да продължите.</translation>
+            <source>Nothing changes on your disk until the last step.</source>
+            <translation>До последната стъпка нищо на диска ви не се променя.</translation>
+        </message>
+        <message>
+            <source>You create your account after the restart.</source>
+            <translation>Акаунта си създавате след рестартирането.</translation>
+        </message>
+        <message>
+            <source>You can leave it running and come back.</source>
+            <translation>Можете да го оставите да работи и да се върнете.</translation>
+        </message>
+        <message>
+            <source>Save the key or write it down to carry on.</source>
+            <translation>За да продължите, запазете ключа или го запишете на лист.</translation>
+        </message>
+        <message>
+            <source>Start over</source>
+            <translation>Отначало</translation>
         </message>
     </context>
     <context>
         <name>calamares-sidebar</name>
         <message>
-            <source>Licence</source>
-            <translation>Лиценз</translation>
-        </message>
-        <message>
-            <source>Before we start</source>
-            <translation>Преди да започнем</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>Клавиатура</translation>
-        </message>
-        <message>
             <source>Where to install</source>
             <translation>Къде да се инсталира</translation>
-        </message>
-        <message>
-            <source>Encryption</source>
-            <translation>Шифроване</translation>
         </message>
         <message>
             <source>Install</source>
@@ -1142,183 +1149,143 @@ There was no output from the command.</source>
             <source>Apps</source>
             <translation>Приложения</translation>
         </message>
+        <message>
+            <source>Questions</source>
+            <translation>Въпроси</translation>
+        </message>
+        <message>
+            <source>Language and keyboard</source>
+            <translation>Език и клавиатура</translation>
+        </message>
+        <message>
+            <source>Terms</source>
+            <translation>Условия</translation>
+        </message>
+        <message>
+            <source>This PC</source>
+            <translation>Този компютър</translation>
+        </message>
+        <message>
+            <source>Disk password</source>
+            <translation>Парола на диска</translation>
+        </message>
     </context>
     <context>
         <name>check-computer</name>
         <message>
             <source>Windows is using BitLocker</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Windows използва BitLocker</translation>
         </message>
         <message>
-            <source>BitLocker is Windows' own drive encryption. To make room for Wild OS we need to resize the Windows drive, which BitLocker blocks. Pause it in Windows for one restart; Windows switches it back on afterwards.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>BitLocker е собственото шифроване на дискове на Windows. За да освободим място за Wild OS, трябва да променим размера на диска на Windows, а BitLocker не позволява това. Спрете го временно в Windows за едно рестартиране; след това Windows го включва отново.</translation>
-        </message>
-        <message>
-            <source>Restart into Windows and open Settings</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Рестартирайте в Windows и отворете „Настройки“</translation>
-        </message>
-        <message>
-            <source>Go to Privacy and security, then Device encryption (or search "Manage BitLocker")</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Отидете на „Поверителност и защита“, след това „Шифроване на устройство“ (или потърсете „Управление на BitLocker“)</translation>
-        </message>
-        <message>
-            <source>Choose Suspend protection, then restart back into this installer</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Изберете „Временно спиране на защитата“, след което рестартирайте обратно в този инсталатор</translation>
-        </message>
-        <message>
             <source>Windows Fast Startup is on</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Бързото стартиране на Windows е включено</translation>
         </message>
         <message>
-            <source>This Windows setting keeps Windows half-asleep, which can damage files you open from both systems. Turning it off makes Windows start a few seconds slower.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Тази настройка държи Windows полузаспала, което може да повреди файлове, отваряни и от двете системи. Когато я изключите, Windows ще се стартира с няколко секунди по-бавно.</translation>
-        </message>
-        <message>
-            <source>In Windows, open Control Panel, then Power Options</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>В Windows отворете „Контролен панел“, след това „Опции за захранването“</translation>
-        </message>
-        <message>
-            <source>Choose "Choose what the power buttons do"</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Изберете „Изберете какво да правят бутоните на захранването“</translation>
-        </message>
-        <message>
-            <source>Untick "Turn on fast startup" and save</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Премахнете отметката от „Включване на бързото стартиране“ и запишете промените</translation>
-        </message>
-        <message>
             <source>Secure Boot is on</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Secure Boot е включен</translation>
         </message>
         <message>
-            <source>Wild OS works with Secure Boot, so you can leave it on.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Wild OS работи със Secure Boot, така че можете да го оставите включен.</translation>
-        </message>
-        <message>
             <source>Running on battery</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Работи на батерия</translation>
         </message>
         <message>
             <source>Plug the computer in before you install. If the battery runs out halfway, Wild OS will not start.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>Включете компютъра в захранването, преди да инсталирате. Ако батерията се изтощи по средата, Wild OS няма да се стартира.</translation>
         </message>
         <message>
             <source>Plugged in</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Включен в захранването</translation>
         </message>
         <message>
-            <source>Keep it plugged in until setup finishes.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Не го изключвайте от захранването, докато инсталирането не приключи.</translation>
-        </message>
-        <message>
             <source>Windows did not shut down fully</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Windows не се е изключила напълно</translation>
         </message>
         <message>
-            <source>The Windows drive was left in the middle of something, so it is not safe to resize it yet. Shutting Windows down properly sorts this out.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Дискът на Windows е оставен по средата на незавършена работа, затова още не е безопасно да се променя размерът му. Правилното изключване на Windows решава това.</translation>
-        </message>
-        <message>
-            <source>Start Windows and sign in</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Стартирайте Windows и влезте в акаунта си</translation>
-        </message>
-        <message>
-            <source>Hold Shift while you choose Shut down</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Задръжте Shift, докато избирате „Изключване“</translation>
-        </message>
-        <message>
-            <source>Start this installer again</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Стартирайте отново този инсталатор</translation>
-        </message>
-        <message>
             <source>Enough space</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Има достатъчно място</translation>
         </message>
         <message>
             <source>%1 GB free on Windows (C:). Wild OS needs 40 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>%1 GB свободни на Windows (C:). Wild OS се нуждае от 40 GB.</translation>
         </message>
         <message>
             <source>Secure Boot is off</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Secure Boot е изключен</translation>
         </message>
         <message>
             <source>Wild OS works either way. You don't need to change it.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>Wild OS работи и в двата случая. Не е нужно да го променяте.</translation>
         </message>
         <message>
-            <source>This computer starts in legacy BIOS mode</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
-            <translation>Този компютър се стартира в режим legacy BIOS</translation>
-        </message>
-        <message>
             <source>Wild OS installs this way too. There is nothing to change.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>Wild OS се инсталира и по този начин. Няма нищо за променяне.</translation>
         </message>
         <message>
             <source>Windows (C:) is nearly full</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Windows (C:) е почти пълен</translation>
         </message>
         <message>
             <source>Windows has %1 GB free. Wild OS needs 40 GB of it to sit alongside Windows.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>Windows има %1 GB свободни. Wild OS се нуждае от 40 GB от тях, за да стои редом с Windows.</translation>
         </message>
         <message>
-            <source>In Windows, open Settings, then System, then Storage</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>В Windows отворете „Настройки“, след това „Система“, след това „Памет“</translation>
-        </message>
-        <message>
-            <source>Use Cleanup recommendations, or move big files to another drive</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Използвайте „Препоръки за почистване“ или преместете големите файлове на друго устройство</translation>
-        </message>
-        <message>
-            <source>Restart into this installer when there is 45 GB free</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Рестартирайте в този инсталатор, когато има 45 GB свободни</translation>
-        </message>
-        <message>
             <source>Your %1 GB disk has room. Wild OS needs 40 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>Вашият диск от %1 GB има място. Wild OS се нуждае от 40 GB.</translation>
         </message>
         <message>
             <source>Not enough space</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Няма достатъчно място</translation>
         </message>
         <message>
             <source>Wild OS needs a disk of at least 40 GB. The biggest one here has %1 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>Wild OS се нуждае от диск с поне 40 GB. Най-големият тук е с %1 GB.</translation>
+        </message>
+        <message>
+            <source>Windows' own drive encryption. Suspend it in Windows so its drive can be made smaller.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Собственото шифроване на дискове на Windows. Спрете го временно в Windows, за да може дискът му да се намали.</translation>
+        </message>
+        <message>
+            <source>It keeps Windows half asleep, which can damage files opened from another system.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Държи Windows полузаспал, което може да повреди файлове, отворени от друга система.</translation>
+        </message>
+        <message>
+            <source>Wild OS works with it, so leave it on.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Wild OS работи с това, затова го оставете включено.</translation>
+        </message>
+        <message>
+            <source>Keep it plugged in until the install finishes.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Дръжте го включен в захранването, докато инсталирането приключи.</translation>
+        </message>
+        <message>
+            <source>Its drive is still marked as in use, so it can't be made smaller yet. Shut Windows down properly first.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Дискът на Windows все още е отбелязан като използван, затова не може да се намали. Първо изключете Windows докрай.</translation>
+        </message>
+        <message>
+            <source>This PC starts in legacy BIOS mode</source>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
+            <translation>Този компютър стартира в остарял режим BIOS</translation>
         </message>
     </context>
     <context>
@@ -1328,16 +1295,8 @@ There was no output from the command.</source>
             <translation>Защитете файловете си</translation>
         </message>
         <message>
-            <source>Wild OS encrypts the whole of its disk space. You will type this password each time the computer starts, before anything else loads.</source>
-            <translation>Wild OS шифрова цялото си място на диска. Ще въвеждате тази парола при всяко стартиране на компютъра, преди да се зареди каквото и да е друго.</translation>
-        </message>
-        <message>
             <source>Disk password</source>
             <translation>Парола на диска</translation>
-        </message>
-        <message>
-            <source>Use at least 8 characters</source>
-            <translation>Използвайте поне 8 знака</translation>
         </message>
         <message>
             <source>Too short</source>
@@ -1381,24 +1340,40 @@ There was no output from the command.</source>
             <translation>Създаване на ключ за възстановяване</translation>
         </message>
         <message>
-            <source>A one-off code to save or write down, in case you ever forget the password. Recommended.</source>
-            <translation>Еднократно създаден код, който да запазите или запишете, в случай че някога забравите паролата. Препоръчително.</translation>
+            <source>Wild OS locks its part of the disk with a password you type each time the PC starts.</source>
+            <translation>Wild OS заключва своята част от диска с парола, която въвеждате при всяко стартиране на компютъра.</translation>
         </message>
         <message>
-            <source>Don't encrypt</source>
-            <translation>Без шифроване</translation>
+            <source>Encrypt this disk</source>
+            <translation>Шифроване на този диск</translation>
         </message>
         <message>
-            <source>Faster to start, but anyone who gets hold of this computer or its disk can read your files. Not recommended.</source>
-            <translation>По-бързо стартиране, но всеки, който се добере до този компютър или до диска му, може да прочете файловете ви. Не се препоръчва.</translation>
+            <source>Recommended. Without the password, nobody can read what is on it.</source>
+            <translation>Препоръчително. Без паролата никой не може да прочете какво има на него.</translation>
         </message>
         <message>
-            <source>Your files will not be encrypted. Anyone who has this computer, or takes its disk out, can read them.</source>
-            <translation>Файловете ви няма да бъдат шифровани. Всеки, у когото е този компютър или който извади диска му, може да ги прочете.</translation>
+            <source>Anyone who has this PC, or takes its disk out, can read your files.</source>
+            <translation>Всеки, който има този компютър или извади диска му, може да прочете файловете ви.</translation>
         </message>
         <message>
-            <source>If you lose both the password and the recovery key, nobody can get your files back, not even us. That's what keeps them safe.</source>
-            <translation>Ако изгубите и паролата, и ключа за възстановяване, никой не може да върне файловете ви, дори ние. Точно това ги пази.</translation>
+            <source>Use at least 8 characters.</source>
+            <translation>Използвайте поне 8 знака.</translation>
+        </message>
+        <message>
+            <source>A spare way in if you forget the password. You save it or write it down at the end.</source>
+            <translation>Резервен начин за достъп, ако забравите паролата. Накрая запазвате ключа или го записвате на лист.</translation>
+        </message>
+        <message>
+            <source>If you lose both the password and the recovery key, nobody can get your files back, not even us.</source>
+            <translation>Ако загубите и паролата, и ключа за възстановяване, никой не може да върне файловете ви, дори и ние.</translation>
+        </message>
+        <message>
+            <source>If you lose the password, nobody can get your files back, not even us.</source>
+            <translation>Ако загубите паролата, никой не може да върне файловете ви, дори и ние.</translation>
+        </message>
+        <message>
+            <source>You can't turn encryption on later without installing again.</source>
+            <translation>Не можете да включите шифроването по-късно, без да инсталирате отново.</translation>
         </message>
     </context>
     <context>
@@ -1408,24 +1383,8 @@ There was no output from the command.</source>
             <translation>Wild OS е инсталирана</translation>
         </message>
         <message>
-            <source>Restart now. Next you'll create your account and join Wi-Fi.</source>
-            <translation>Рестартирайте сега. След това ще създадете акаунта си и ще се свържете с Wi-Fi.</translation>
-        </message>
-        <message>
-            <source>Remove the USB stick, then restart. Next you'll create your account, join Wi-Fi and bring your files across.</source>
-            <translation>Извадете USB флашката и рестартирайте. След това ще създадете акаунта си, ще се свържете с Wi-Fi и ще прехвърлите файловете си.</translation>
-        </message>
-        <message>
-            <source>Remove the USB stick, then restart. Next you'll create your account and join Wi-Fi.</source>
-            <translation>Извадете USB флашката и рестартирайте. След това ще създадете акаунта си и ще се свържете с Wi-Fi.</translation>
-        </message>
-        <message>
             <source>Your recovery key</source>
             <translation>Вашият ключ за възстановяване</translation>
-        </message>
-        <message>
-            <source>It unlocks the disk if you forget your disk password. This is the only time it is shown, and it is not kept on this computer.</source>
-            <translation>Той отключва диска, ако забравите паролата на диска. Показва се само този път и не се пази на този компютър.</translation>
         </message>
         <message>
             <source>Save to a USB stick</source>
@@ -1436,42 +1395,8 @@ There was no output from the command.</source>
             <translation>Записах го</translation>
         </message>
         <message>
-            <source>Plug in a USB stick, then press Look again.</source>
-            <translation>Включете USB флашка и натиснете „Търсене отново“.</translation>
-        </message>
-        <message>
-            <source>Save it on:</source>
-            <extracomment>Followed by a button for each USB drive.</extracomment>
-            <translation>Запазване на:</translation>
-        </message>
-        <message>
-            <source>%1 (%2)</source>
-            <extracomment>The name of a USB drive and its size.</extracomment>
-            <translation>%1 (%2)</translation>
-        </message>
-        <message>
             <source>Look again</source>
             <translation>Търсене отново</translation>
-        </message>
-        <message>
-            <source>Cancel</source>
-            <translation>Отказ</translation>
-        </message>
-        <message>
-            <source>When the computer starts you'll see a menu to choose Wild OS or Windows.</source>
-            <translation>Когато компютърът се стартира, ще видите меню за избор между Wild OS и Windows.</translation>
-        </message>
-        <message>
-            <source>When the computer starts you'll see a menu to choose Wild OS or your other system.</source>
-            <translation>Когато компютърът се стартира, ще видите меню за избор между Wild OS и другата ви система.</translation>
-        </message>
-        <message>
-            <source>You wrote down your recovery key. Keep it somewhere other than this computer.</source>
-            <translation>Записахте ключа си за възстановяване. Дръжте го на място, различно от този компютър.</translation>
-        </message>
-        <message>
-            <source>Your recovery key was saved. Keep it somewhere other than this computer.</source>
-            <translation>Ключът ви за възстановяване е запазен. Дръжте го на място, различно от този компютър.</translation>
         </message>
         <message>
             <source>The recovery key could not be added, so only your disk password unlocks the disk.</source>
@@ -1482,12 +1407,109 @@ There was no output from the command.</source>
             <translation>Инсталирането не завърши</translation>
         </message>
         <message>
-            <source>Something went wrong partway through. The details below show where it stopped.</source>
-            <translation>Нещо се обърка по средата. Подробностите по-долу показват къде е спряло.</translation>
+            <source>One thing before you restart. Keep this key somewhere other than this PC.</source>
+            <translation>Още нещо, преди да рестартирате. Дръжте този ключ на място, различно от този компютър.</translation>
         </message>
         <message>
-            <source>A full log is saved as installation.log in the live session's Home folder.</source>
-            <translation>Пълният журнал е запазен като installation.log в личната папка на живата сесия.</translation>
+            <source>Restart now. Next you create your account and join Wi-Fi.</source>
+            <translation>Рестартирайте сега. След това създавате акаунта си и се свързвате с Wi-Fi.</translation>
+        </message>
+        <message>
+            <source>Take the USB stick out, then restart. Next you create your account, join Wi-Fi and bring your files across.</source>
+            <translation>Извадете USB флашката и рестартирайте. След това създавате акаунта си, свързвате се с Wi-Fi и пренасяте файловете си.</translation>
+        </message>
+        <message>
+            <source>Take the USB stick out, then restart. Next you create your account and join Wi-Fi.</source>
+            <translation>Извадете USB флашката и рестартирайте. След това създавате акаунта си и се свързвате с Wi-Fi.</translation>
+        </message>
+        <message>
+            <source>It unlocks the disk if you forget your password. This is the only time it is shown.</source>
+            <translation>Той отключва диска, ако забравите паролата си. Показва се само този единствен път.</translation>
+        </message>
+        <message>
+            <source>%1, plugged in</source>
+            <extracomment>Beside the name of a USB stick. %1 is its size.</extracomment>
+            <translation>%1, свързана</translation>
+        </message>
+        <message>
+            <source>Save here</source>
+            <translation>Запазване тук</translation>
+        </message>
+        <message>
+            <source>No USB stick found</source>
+            <translation>Няма намерена USB флашка</translation>
+        </message>
+        <message>
+            <source>Plug one in, other than the one Wild OS is on, then press Look again.</source>
+            <translation>Включете друга флашка, а не тази с Wild OS, и натиснете „Търсене отново“.</translation>
+        </message>
+        <message>
+            <source>You wrote down your recovery key.</source>
+            <translation>Записахте на лист ключа си за възстановяване.</translation>
+        </message>
+        <message>
+            <source>Your recovery key was saved to the USB stick.</source>
+            <translation>Ключът ви за възстановяване е запазен на USB флашката.</translation>
+        </message>
+        <message>
+            <source>When the PC starts, a menu lets you choose Wild OS or Windows.</source>
+            <translation>При стартиране на компютъра меню ви позволява да изберете Wild OS или Windows.</translation>
+        </message>
+        <message>
+            <source>When the PC starts, a menu lets you choose Wild OS or your other system.</source>
+            <translation>При стартиране на компютъра меню ви позволява да изберете Wild OS или другата си система.</translation>
+        </message>
+        <message>
+            <source>It stopped while preparing the disk. Nothing was added to the start-up menu.</source>
+            <translation>Спря при подготовката на диска. Нищо не е добавено в менюто за стартиране.</translation>
+        </message>
+        <message>
+            <source>It stopped while locking the disk with your password. Nothing was added to the start-up menu.</source>
+            <translation>Спря при заключването на диска с паролата ви. Нищо не е добавено в менюто за стартиране.</translation>
+        </message>
+        <message>
+            <source>It stopped while copying system files. Nothing was added to the start-up menu.</source>
+            <translation>Спря при копирането на системните файлове. Нищо не е добавено в менюто за стартиране.</translation>
+        </message>
+        <message>
+            <source>It stopped while applying your choices. Nothing was added to the start-up menu.</source>
+            <translation>Спря при прилагането на избраното от вас. Нищо не е добавено в менюто за стартиране.</translation>
+        </message>
+        <message>
+            <source>It stopped while setting up the start-up menu.</source>
+            <translation>Спря при настройването на менюто за стартиране.</translation>
+        </message>
+        <message>
+            <source>What went wrong</source>
+            <translation>Какво се обърка</translation>
+        </message>
+        <message>
+            <source>What to try</source>
+            <translation>Какво да опитате</translation>
+        </message>
+        <message>
+            <source>Use a different USB port, or make the stick again on another computer, then start over.</source>
+            <translation>Използвайте друг USB порт или направете флашката отново на друг компютър, след което започнете отначало.</translation>
+        </message>
+        <message>
+            <source>Start over. If it stops in the same place, ask for help at wildos.io and send the log.</source>
+            <translation>Започнете отначало. Ако спре на същото място, потърсете помощ на wildos.io и изпратете дневника.</translation>
+        </message>
+        <message>
+            <source>Full details</source>
+            <translation>Всички подробности</translation>
+        </message>
+        <message>
+            <source>Saved as installation.log in the Home folder of this session.</source>
+            <translation>Записан като installation.log в личната папка на тази сесия.</translation>
+        </message>
+        <message>
+            <source>The log says what the installer did, step by step.</source>
+            <translation>Дневникът показва стъпка по стъпка какво е направил инсталаторът.</translation>
+        </message>
+        <message>
+            <source>Open the log</source>
+            <translation>Отваряне на дневника</translation>
         </message>
     </context>
     <context>
@@ -1549,41 +1571,49 @@ There was no output from the command.</source>
     <context>
         <name>keyboardq</name>
         <message>
-            <source>Choose your keyboard</source>
-            <translation>Изберете клавиатурата си</translation>
-        </message>
-        <message>
-            <source>We picked this from your language. Try typing below to check it matches the keys on your keyboard.</source>
-            <translation>Избрахме я според езика ви. Опитайте да пишете по-долу, за да проверите дали съвпада с клавишите на клавиатурата ви.</translation>
-        </message>
-        <message>
-            <source>Detected from your language</source>
-            <translation>Определена според езика ви</translation>
-        </message>
-        <message>
-            <source>For Apple keyboards</source>
-            <translation>За клавиатури Apple</translation>
-        </message>
-        <message>
             <source>Search layouts</source>
             <translation>Търсене на подредби</translation>
-        </message>
-        <message>
-            <source>Search keyboard layouts</source>
-            <translation>Търсене на клавиатурни подредби</translation>
         </message>
         <message>
             <source>No layout matches "%1"</source>
             <translation>Няма подредба, която да отговаря на „%1“</translation>
         </message>
         <message>
-            <source>Try it</source>
-            <translation>Пробвайте</translation>
+            <source>Choose your language and keyboard</source>
+            <translation>Изберете език и клавиатура</translation>
         </message>
         <message>
-            <source>Type here, for example %1</source>
+            <source>Wild OS uses these from now on, and after it is installed.</source>
+            <translation>Wild OS ще ги използва отсега нататък, както и след инсталирането.</translation>
+        </message>
+        <message>
+            <source>Language</source>
+            <translation>Език</translation>
+        </message>
+        <message>
+            <source>Search languages</source>
+            <translation>Търсене на езици</translation>
+        </message>
+        <message>
+            <source>No language matches "%1"</source>
+            <translation>Няма език, който да отговаря на „%1“</translation>
+        </message>
+        <message>
+            <source>Keyboard</source>
+            <translation>Клавиатура</translation>
+        </message>
+        <message>
+            <source>Try your keys</source>
+            <translation>Пробвайте клавишите</translation>
+        </message>
+        <message>
+            <source>Type a few letters and symbols, for example %1</source>
             <extracomment>%1 is a few characters whose keys differ between layouts.</extracomment>
-            <translation>Пишете тук, например %1</translation>
+            <translation>Въведете няколко букви и символа, например %1</translation>
+        </message>
+        <message>
+            <source>Your disk password is typed with this keyboard, so check the symbols you use in it.</source>
+            <translation>Паролата на диска се въвежда с тази клавиатура, затова проверете символите, които използвате в нея.</translation>
         </message>
     </context>
     <context>
@@ -1593,21 +1623,8 @@ There was no output from the command.</source>
             <translation>Свободен софтуер без гаранция</translation>
         </message>
         <message>
-            <source>Wild OS is free and open source. Please read what that means before you install it.</source>
-            <translation>Wild OS е безплатна и с отворен код. Прочетете какво означава това, преди да я инсталирате.</translation>
-        </message>
-        <message>
-            <source>Language, %1</source>
-            <extracomment>Read out by a screen reader for the button that changes the language; %1 is the one in use.</extracomment>
-            <translation>Език, %1</translation>
-        </message>
-        <message>
             <source>Yours to use, copy, change and share</source>
             <translation>Използвайте, копирайте, променяйте и споделяйте</translation>
-        </message>
-        <message>
-            <source>Wild OS is released under the GNU General Public License, version 3 or later. There is no fee and no account.</source>
-            <translation>Wild OS се разпространява под Общия публичен лиценз на GNU, версия 3 или по-нова. Няма такса и не е нужен акаунт.</translation>
         </message>
         <message>
             <source>It comes as it is, with no warranty</source>
@@ -1622,10 +1639,6 @@ There was no output from the command.</source>
             <translation>Хората, които я създават, не носят отговорност</translation>
         </message>
         <message>
-            <source>If something goes wrong, including lost files, lost work or a PC that will not start, the Wild OS project and its contributors are not responsible, as far as the law allows.</source>
-            <translation>Ако нещо се обърка, включително загубени файлове, загубена работа или компютър, който не се стартира, проектът Wild OS и неговите сътрудници не носят отговорност, доколкото законът позволява.</translation>
-        </message>
-        <message>
             <source>Back up before you carry on</source>
             <translation>Направете резервно копие, преди да продължите</translation>
         </message>
@@ -1638,12 +1651,24 @@ There was no output from the command.</source>
             <translation>Прочетете пълния лиценз</translation>
         </message>
         <message>
-            <source>Other software keeps its own terms: Brave, hardware drivers and anything you add from the Store. Windows mode needs your own Windows licence and Microsoft's terms.</source>
-            <translation>Другият софтуер запазва собствените си условия: Brave, хардуерните драйвери и всичко, което добавите от Store. За режим Windows са нужни ваш собствен лиценз за Windows и условията на Microsoft.</translation>
+            <source>Wild OS is free and open source. Here is what that means before you install it.</source>
+            <translation>Wild OS е безплатен и с отворен код. Ето какво означава това, преди да го инсталирате.</translation>
         </message>
         <message>
-            <source>I have read this. I accept that Wild OS comes with no warranty and that I install it at my own risk.</source>
-            <translation>Прочетох това. Приемам, че Wild OS се предоставя без гаранция и че я инсталирам на свой риск.</translation>
+            <source>Released under the GNU General Public License, version 3 or later. No fee and no account.</source>
+            <translation>Разпространява се под GNU General Public License, версия 3 или по-нова. Без такса и без акаунт.</translation>
+        </message>
+        <message>
+            <source>If files or work are lost or a PC will not start, the project and its contributors are not responsible, as far as the law allows.</source>
+            <translation>Ако се загубят файлове или работа или ако компютър не иска да стартира, проектът и участниците в него не носят отговорност, доколкото законът позволява.</translation>
+        </message>
+        <message>
+            <source>I accept that Wild OS comes with no warranty and that I install it at my own risk.</source>
+            <translation>Приемам, че Wild OS се предоставя без гаранция и че го инсталирам на свой риск.</translation>
+        </message>
+        <message>
+            <source>Other software keeps its own terms: Brave, hardware drivers and anything you add from the Store. Windows programs need your own Windows licence and Microsoft's terms.</source>
+            <translation>Другият софтуер си има собствени условия: Brave, драйверите за хардуер и всичко, което добавите от Store. За програмите за Windows са нужни ваш собствен лиценз за Windows и условията на Microsoft.</translation>
         </message>
     </context>
     <context>
@@ -1685,10 +1710,6 @@ There was no output from the command.</source>
             <translation>Приложения</translation>
         </message>
         <message>
-            <source>A few questions. Any answer can be changed later in Settings.</source>
-            <translation>Няколко въпроса. Всеки отговор може да се промени по-късно в Настройки.</translation>
-        </message>
-        <message>
             <source>A real copy of Windows runs out of sight. Its programs appear in Start like any other app.</source>
             <translation>Истинско копие на Windows работи скрито във фонов режим. Програмите му се появяват в менюто „Старт“ като всяко друго приложение.</translation>
         </message>
@@ -1697,24 +1718,12 @@ There was no output from the command.</source>
             <translation>Изберете откъде са игрите ви. Wild OS инсталира съответните магазини и включва необходимото за тях.</translation>
         </message>
         <message>
-            <source>Untick anything you don't want. It all stays in the Store.</source>
-            <translation>Премахнете отметката от всичко, което не искате. Всичко остава достъпно в Store.</translation>
-        </message>
-        <message>
             <source>Do you want to run Windows programs?</source>
             <translation>Искате ли да използвате програми за Windows?</translation>
         </message>
         <message>
-            <source>Microsoft Office and other Windows programs open beside your other apps, using a real copy of Windows kept in the background.</source>
-            <translation>Microsoft Office и други програми за Windows се отварят редом с останалите ви приложения чрез истинско копие на Windows, което работи във фонов режим.</translation>
-        </message>
-        <message>
             <source>This PC has %1 GB of memory and this needs 8 GB, so it can't be turned on here.</source>
             <translation>Този компютър има %1 GB памет, а са нужни 8 GB, така че това не може да се включи тук.</translation>
-        </message>
-        <message>
-            <source>Takes about 45 GB of disk, 8 GB of memory and a Windows 11 Pro licence.</source>
-            <translation>Изисква около 45 GB място на диска, 8 GB памет и лиценз за Windows 11 Pro.</translation>
         </message>
         <message>
             <source>Do you want to play games?</source>
@@ -1725,36 +1734,12 @@ There was no output from the command.</source>
             <translation>Подготвя този компютър за Steam. Повечето игри за Windows работят тук без Windows.</translation>
         </message>
         <message>
-            <source>Takes a few minutes after install, plus disk space for the games.</source>
-            <translation>Отнема няколко минути след инсталирането, а за игрите е нужно и място на диска.</translation>
-        </message>
-        <message>
-            <source>Do you want the Wild OS apps?</source>
-            <translation>Искате ли приложенията на Wild OS?</translation>
-        </message>
-        <message>
-            <source>Wild OS comes with its own office apps: Write for documents, Tables for spreadsheets and Slides for presentations, plus Mail, Calendar and Notes. Music, Videos, PDF and Capture come either way.</source>
-            <translation>Wild OS има собствени офис приложения: Write за документи, Tables за електронни таблици и Slides за презентации, както и Поща, Календар и Бележки. Музика, Видеоклипове, PDF и Capture са включени при всички случаи.</translation>
-        </message>
-        <message>
-            <source>Yes, all of them</source>
-            <translation>Да, всички</translation>
-        </message>
-        <message>
             <source>Let me choose</source>
             <translation>Искам да избера</translation>
         </message>
         <message>
-            <source>No, keep it bare</source>
-            <translation>Не, само основното</translation>
-        </message>
-        <message>
             <source>Which browser do you want?</source>
             <translation>Кой браузър искате?</translation>
-        </message>
-        <message>
-            <source>Brave is built in and blocks adverts and trackers. Any other is installed when you first sign in and becomes your default.</source>
-            <translation>Brave е вграден и блокира реклами и тракери. Всеки друг се инсталира при първото ви влизане и става браузър по подразбиране.</translation>
         </message>
         <message>
             <source>How should Wild OS run?</source>
@@ -1801,10 +1786,6 @@ There was no output from the command.</source>
             <translation>Изключена във фърмуера на този компютър. Първо трябва да се включи, а това отнема минута.</translation>
         </message>
         <message>
-            <source>Show me how</source>
-            <translation>Покажете ми как</translation>
-        </message>
-        <message>
             <source>Windows licence</source>
             <translation>Лиценз за Windows</translation>
         </message>
@@ -1819,18 +1800,6 @@ There was no output from the command.</source>
         <message>
             <source>This PC came with a Windows licence, so it is used. If it is for Windows Home, you will be asked for a Windows 11 Pro key during setup.</source>
             <translation>Този компютър е купен с лиценз за Windows, така че се използва той. Ако е за Windows Home, по време на настройването ще трябва да въведете ключ за Windows 11 Pro.</translation>
-        </message>
-        <message>
-            <source>No Windows licence was found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
-            <translation>На този компютър не е намерен лиценз за Windows. По време на настройването ще трябва да въведете ключ за Windows 11 Pro.</translation>
-        </message>
-        <message>
-            <source>Disk space</source>
-            <translation>Място на диска</translation>
-        </message>
-        <message>
-            <source>About 45 GB, so give Wild OS at least 85 GB when you choose where to install.</source>
-            <translation>Около 45 GB, затова дайте на Wild OS поне 85 GB, когато избирате къде да се инсталира.</translation>
         </message>
         <message>
             <source>Your choices</source>
@@ -1865,20 +1834,8 @@ There was no output from the command.</source>
             <translation>Ще го стартирам по-късно</translation>
         </message>
         <message>
-            <source>I accept Microsoft's licence terms for Windows 11</source>
-            <translation>Приемам лицензните условия на Microsoft за Windows 11</translation>
-        </message>
-        <message>
             <source>I accept Microsoft's licence terms for %1</source>
             <translation>Приемам лицензните условия на Microsoft за %1</translation>
-        </message>
-        <message>
-            <source>Where do you get your games?</source>
-            <translation>Откъде са игрите ви?</translation>
-        </message>
-        <message>
-            <source>Steam</source>
-            <translation>Steam</translation>
         </message>
         <message>
             <source>The biggest store. Most Windows games on it run here as they are.</source>
@@ -1893,14 +1850,6 @@ There was no output from the command.</source>
             <translation>И двете на едно място, чрез приложението Heroic.</translation>
         </message>
         <message>
-            <source>Do you play online games with anti-cheat?</source>
-            <translation>Играете ли онлайн игри с античийт?</translation>
-        </message>
-        <message>
-            <source>Some multiplayer games only start on a PC that can prove it hasn't been tampered with. Saying yes gets this PC ready for them.</source>
-            <translation>Някои игри за много играчи се стартират само на компютър, който може да докаже, че никой не се е намесвал в него. Ако изберете „да“, този компютър се подготвя за тях.</translation>
-        </message>
-        <message>
             <source>Started the modern way</source>
             <translation>Стартиран по съвременния начин</translation>
         </message>
@@ -1911,10 +1860,6 @@ There was no output from the command.</source>
         <message>
             <source>This installer was started in UEFI mode.</source>
             <translation>Този инсталатор е стартиран в режим UEFI.</translation>
-        </message>
-        <message>
-            <source>This installer was started in legacy mode, where anti-cheat can never work. Restart it in UEFI mode first.</source>
-            <translation>Този инсталатор е стартиран в режим legacy, в който античийтът никога не може да работи. Първо го рестартирайте в режим UEFI.</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -1937,16 +1882,98 @@ There was no output from the command.</source>
             <translation>Тези игри изискват чип TPM 2.0, а този компютър няма такъв.</translation>
         </message>
         <message>
-            <source>Turned on for you: 32-bit support, which Steam and many games need.</source>
-            <translation>Включено за вас: поддръжка на 32-битови приложения, от която се нуждаят Steam и много игри.</translation>
-        </message>
-        <message>
             <source>No</source>
             <translation>Не</translation>
         </message>
         <message>
             <source>Yes</source>
             <translation>Да</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Документи</translation>
+        </message>
+        <message>
+            <source>Spreadsheets</source>
+            <translation>Електронни таблици</translation>
+        </message>
+        <message>
+            <source>Presentations</source>
+            <translation>Презентации</translation>
+        </message>
+        <message>
+            <source>Email, events, people and tasks</source>
+            <translation>Имейл, събития, хора и задачи</translation>
+        </message>
+        <message>
+            <source>Quick notes and lists</source>
+            <translation>Бързи бележки и списъци</translation>
+        </message>
+        <message>
+            <source>Five questions. Any answer can be changed later in Settings.</source>
+            <translation>Пет въпроса. Всеки отговор може да се промени по-късно в Настройки.</translation>
+        </message>
+        <message>
+            <source>Turn off anything you don't want. It all stays in the Store.</source>
+            <translation>Изключете всичко, което не искате. Всичко остава в Store.</translation>
+        </message>
+        <message>
+            <source>Such as Microsoft Office, using a real copy of Windows in the background. Takes 45 GB of disk and a Windows 11 Pro licence.</source>
+            <translation>Като Microsoft Office, с истинско копие на Windows във фонов режим. Нужни са 45 GB на диска и лиценз за Windows 11 Pro.</translation>
+        </message>
+        <message>
+            <source>Do you want the Wild OS office apps?</source>
+            <translation>Искате ли офис приложенията на Wild OS?</translation>
+        </message>
+        <message>
+            <source>Write, Tables, Slides, Mail and Calendar, and Notes. Music, Videos, PDF and Capture come either way.</source>
+            <translation>Write, Tables, Slides, Поща и Календар, както и Бележки. Музика, Видеоклипове, PDF и Заснемане се инсталират при всички случаи.</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <extracomment>The choices beside "Do you want the Wild OS office apps?"</extracomment>
+            <translation>Всички</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <extracomment>One of the choices beside "Do you want the Wild OS office apps?"</extracomment>
+            <translation>Няма</translation>
+        </message>
+        <message>
+            <source>Brave is built in and blocks adverts and trackers.</source>
+            <translation>Brave е вграден и блокира реклами и тракери.</translation>
+        </message>
+        <message>
+            <source>%1 is installed when you first sign in and becomes your default.</source>
+            <translation>%1 се инсталира при първото ви влизане и става вашият браузър по подразбиране.</translation>
+        </message>
+        <message>
+            <source>None found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>На този компютър не е намерен. По време на настройването ще ви бъде поискан ключ за Windows 11 Pro.</translation>
+        </message>
+        <message>
+            <source>Read Microsoft's terms</source>
+            <translation>Прочетете условията на Microsoft</translation>
+        </message>
+        <message>
+            <source>Online games with anti-cheat</source>
+            <translation>Онлайн игри с античийт</translation>
+        </message>
+        <message>
+            <source>Some only start on a PC that can prove it hasn't been tampered with. This gets it ready for them.</source>
+            <translation>Някои се стартират само на компютър, който може да докаже, че не е подправян. Това го подготвя за тях.</translation>
+        </message>
+        <message>
+            <source>Can this PC do anti-cheat?</source>
+            <translation>Става ли този компютър за античийт?</translation>
+        </message>
+        <message>
+            <source>Anti-cheat can never work in legacy mode. Restart the installer in UEFI mode first.</source>
+            <translation>Античийтът никога не може да работи в остарял режим. Първо стартирайте отново инсталатора в режим UEFI.</translation>
+        </message>
+        <message>
+            <source>32-bit support, which Steam and many games need, is turned on for you.</source>
+            <translation>32-битовата поддръжка, от която се нуждаят Steam и много игри, се включва автоматично.</translation>
         </message>
     </context>
     <context>
@@ -1977,12 +2004,8 @@ There was no output from the command.</source>
         </message>
         <message>
             <source>Settings</source>
-            <extracomment>A step of the install, not the Settings app: the keyboard, language and time zone.</extracomment>
+            <extracomment>A step of the install, not the Settings app: the language, keyboard and the answers given.</extracomment>
             <translation>Настройки</translation>
-        </message>
-        <message>
-            <source>Applying your keyboard, language and time zone</source>
-            <translation>Прилагане на клавиатурата, езика и часовата зона</translation>
         </message>
         <message>
             <source>Start-up menu</source>
@@ -2035,46 +2058,6 @@ There was no output from the command.</source>
             <translation>Напредък на инсталирането</translation>
         </message>
         <message>
-            <source>While you wait</source>
-            <translation>Докато чакате</translation>
-        </message>
-        <message>
-            <source>Secure by default</source>
-            <translation>Защитена по подразбиране</translation>
-        </message>
-        <message>
-            <source>Your disk is encrypted, and app confinement and kernel hardening are on before you ever sign in.</source>
-            <translation>Дискът ви е шифрован, а изолирането на приложенията и подсилената защита на ядрото са включени още преди първото ви влизане.</translation>
-        </message>
-        <message>
-            <source>App confinement and kernel hardening are on before you ever sign in. There is nothing to set up.</source>
-            <translation>Изолирането на приложенията и подсилената защита на ядрото са включени още преди първото ви влизане. Няма нищо за настройване.</translation>
-        </message>
-        <message>
-            <source>Runs Windows apps</source>
-            <translation>Изпълнява приложения за Windows</translation>
-        </message>
-        <message>
-            <source>Double-click a Windows installer and Wild OS builds a sandbox for it.</source>
-            <translation>Щракнете двукратно върху инсталатор за Windows и Wild OS създава изолирана среда за него.</translation>
-        </message>
-        <message>
-            <source>Your files come too</source>
-            <translation>Файловете ви идват с вас</translation>
-        </message>
-        <message>
-            <source>After the restart you can copy documents, photos and bookmarks across from Windows.</source>
-            <translation>След рестартирането можете да прехвърлите документи, снимки и отметки от Windows.</translation>
-        </message>
-        <message>
-            <source>After the restart you can bring documents, photos and bookmarks across from a USB drive or your old computer.</source>
-            <translation>След рестартирането можете да прехвърлите документи, снимки и отметки от USB устройство или от стария си компютър.</translation>
-        </message>
-        <message>
-            <source>What's happening</source>
-            <translation>Какво се случва</translation>
-        </message>
-        <message>
             <source>Off</source>
             <extracomment>Under the "Encryption" step of the install: it was skipped.</extracomment>
             <translation>Изкл.</translation>
@@ -2099,17 +2082,40 @@ There was no output from the command.</source>
             <extracomment>Under the step that comes after the one the install is at.</extracomment>
             <translation>Следва</translation>
         </message>
+        <message>
+            <source>Applying your language, keyboard and choices</source>
+            <translation>Прилагане на езика, клавиатурата и избраното от вас</translation>
+        </message>
+        <message>
+            <source>Everything starts here</source>
+            <translation>Всичко започва тук</translation>
+        </message>
+        <message>
+            <source>Press the Windows key and type. Start finds apps, files and settings on this PC, and nothing you type leaves it.</source>
+            <translation>Натиснете клавиша Windows и пишете. „Старт“ намира приложения, файлове и настройки на този компютър и нищо, което въведете, не го напуска.</translation>
+        </message>
+        <message>
+            <source>Mail and calendar, built in</source>
+            <translation>Вградени поща и календар</translation>
+        </message>
+        <message>
+            <source>Add your email accounts once and your messages, events and people are together.</source>
+            <translation>Добавете имейл акаунтите си веднъж и съобщенията, събитията и хората ви са на едно място.</translation>
+        </message>
+        <message>
+            <source>Open the files you have</source>
+            <translation>Отваряйте файловете, които имате</translation>
+        </message>
+        <message>
+            <source>Tables, Write and Slides open and save Excel, Word and PowerPoint files.</source>
+            <translation>Tables, Write и Slides отварят и записват файлове на Excel, Word и PowerPoint.</translation>
+        </message>
     </context>
     <context>
         <name>summaryq</name>
         <message>
-            <source>this disk, %1</source>
-            <extracomment>Takes the place of %1 in "Alongside Windows on %1", "In place of Windows on %1", "The whole of %1" and "Partitions you set up on %1". Its own %1 is a size such as 500 GB.</extracomment>
-            <translation>този диск, %1</translation>
-        </message>
-        <message>
             <source>%1, %2</source>
-            <extracomment>The name of a disk and its size. It takes the place of %1 in "Alongside Windows on %1" and the like.</extracomment>
+            <extracomment>The name of a disk and its size.</extracomment>
             <translation>%1, %2</translation>
         </message>
         <message>
@@ -2117,17 +2123,9 @@ There was no output from the command.</source>
             <translation>Готово за инсталиране</translation>
         </message>
         <message>
-            <source>Check everything below. This is the last step before anything on your disk changes.</source>
-            <translation>Проверете всичко по-долу. Това е последната стъпка, преди нещо на диска ви да се промени.</translation>
-        </message>
-        <message>
             <source>%1 GB</source>
             <extracomment>A size. GB as people write it: Go in French, for instance.</extracomment>
             <translation>%1 GB</translation>
-        </message>
-        <message>
-            <source>%1, encrypted with your disk password</source>
-            <translation>%1, шифровано с паролата на диска ви</translation>
         </message>
         <message>
             <source>%1, not encrypted</source>
@@ -2139,28 +2137,8 @@ There was no output from the command.</source>
             <translation>Къде</translation>
         </message>
         <message>
-            <source>Alongside Windows on %1</source>
-            <translation>Редом с Windows на %1</translation>
-        </message>
-        <message>
-            <source>Alongside the other system on %1</source>
-            <translation>Редом с другата система на %1</translation>
-        </message>
-        <message>
-            <source>Windows</source>
-            <translation>Windows</translation>
-        </message>
-        <message>
             <source>Other system</source>
             <translation>Друга система</translation>
-        </message>
-        <message>
-            <source>Shrinks to %1. Its files and programs stay exactly as they are.</source>
-            <translation>Намалява до %1. Файловете и програмите ѝ остават точно както са.</translation>
-        </message>
-        <message>
-            <source>Wild OS</source>
-            <translation>Wild OS</translation>
         </message>
         <message>
             <source>Will erase</source>
@@ -2172,66 +2150,13 @@ There was no output from the command.</source>
             <translation>Нищо</translation>
         </message>
         <message>
-            <source>In place of Windows on %1</source>
-            <translation>На мястото на Windows на %1</translation>
-        </message>
-        <message>
-            <source>The whole of %1</source>
-            <translation>Цялото място на %1</translation>
-        </message>
-        <message>
-            <source>Erased, with all its files and programs.</source>
-            <translation>Изтрива се с всичките си файлове и програми.</translation>
-        </message>
-        <message>
             <source>Everything on this disk</source>
             <translation>Всичко на този диск</translation>
-        </message>
-        <message>
-            <source>Partitions you set up on %1</source>
-            <translation>Дялове, които сте настроили на %1</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>Клавиатура</translation>
-        </message>
-        <message>
-            <source>Windows %1</source>
-            <extracomment>%1 is a size. Shown in a bar that draws how the disk is shared.</extracomment>
-            <translation>Windows %1</translation>
-        </message>
-        <message>
-            <source>Other system %1</source>
-            <translation>Друга система %1</translation>
-        </message>
-        <message>
-            <source>Wild OS %1, encrypted</source>
-            <translation>Wild OS %1, шифровано</translation>
-        </message>
-        <message>
-            <source>Wild OS %1</source>
-            <translation>Wild OS %1</translation>
         </message>
         <message>
             <source>Change</source>
             <extracomment>A link beside a row of the summary, back to where it was chosen.</extracomment>
             <translation>Промяна</translation>
-        </message>
-        <message>
-            <source>Takes about 10 minutes. Keep the computer plugged in.</source>
-            <translation>Отнема около 10 минути. Дръжте компютъра включен в захранването.</translation>
-        </message>
-        <message>
-            <source>Takes about 10 minutes. Keep the computer plugged in; you can keep using this trial while it installs.</source>
-            <translation>Отнема около 10 минути. Дръжте компютъра включен в захранването; можете да продължите да използвате тази пробна версия, докато се инсталира.</translation>
-        </message>
-        <message>
-            <source>Steam</source>
-            <translation>Steam</translation>
-        </message>
-        <message>
-            <source>Heroic</source>
-            <translation>Heroic</translation>
         </message>
         <message>
             <source>Anti-cheat</source>
@@ -2242,32 +2167,12 @@ There was no output from the command.</source>
             <translation>Програми за Windows</translation>
         </message>
         <message>
-            <source>%1 and Music, Videos, PDF and Capture, without the office apps</source>
-            <translation>%1 и Музика, Видеоклипове, PDF и Capture, без офис приложенията</translation>
-        </message>
-        <message>
             <source>%1 and %2 of the 5 office apps</source>
             <translation>%1 и офис приложения (%2 от 5)</translation>
         </message>
         <message>
-            <source>%1 and all the Wild OS apps</source>
-            <translation>%1 и всички приложения на Wild OS</translation>
-        </message>
-        <message>
             <source>Comes with</source>
             <translation>Включва</translation>
-        </message>
-        <message>
-            <source>Runs</source>
-            <translation>Режим</translation>
-        </message>
-        <message>
-            <source>Light on memory</source>
-            <translation>Пестене на памет</translation>
-        </message>
-        <message>
-            <source>Full experience</source>
-            <translation>Пълно изживяване</translation>
         </message>
         <message>
             <source>After you sign in</source>
@@ -2281,44 +2186,107 @@ There was no output from the command.</source>
             <source>Nothing more to set up</source>
             <translation>Няма нищо повече за настройване</translation>
         </message>
+        <message>
+            <source>This is the last step before anything on your disk changes.</source>
+            <translation>Това е последната стъпка, преди нещо на диска ви да се промени.</translation>
+        </message>
+        <message>
+            <source>%1, without the office apps</source>
+            <translation>%1, без офис приложенията</translation>
+        </message>
+        <message>
+            <source>%1 and all the office apps</source>
+            <translation>%1 и всички офис приложения</translation>
+        </message>
+        <message>
+            <source>%1, light on memory</source>
+            <extracomment>%1 is what is installed, such as "Brave and all the office apps". "full experience" is how Wild OS runs.</extracomment>
+            <translation>%1, пестене на памет</translation>
+        </message>
+        <message>
+            <source>%1, full experience</source>
+            <translation>%1, пълно изживяване</translation>
+        </message>
+        <message>
+            <source>Beside Windows, which shrinks to %1</source>
+            <translation>До Windows, който се намалява до %1</translation>
+        </message>
+        <message>
+            <source>Beside the other system, which shrinks to %1</source>
+            <translation>До другата система, която се намалява до %1</translation>
+        </message>
+        <message>
+            <source>In place of Windows</source>
+            <translation>На мястото на Windows</translation>
+        </message>
+        <message>
+            <source>The whole disk</source>
+            <translation>Целият диск</translation>
+        </message>
+        <message>
+            <source>The partitions you set up</source>
+            <translation>Дяловете, които сте настроили</translation>
+        </message>
+        <message>
+            <source>%1, encrypted</source>
+            <extracomment>%1 is where Wild OS goes, such as "In place of Windows".</extracomment>
+            <translation>%1, шифрован</translation>
+        </message>
+        <message>
+            <source>Including Windows and all its files and programs.</source>
+            <translation>Включително Windows и всички негови файлове и програми.</translation>
+        </message>
+        <message>
+            <source>Including the other system and all its files.</source>
+            <translation>Включително другата система и всички нейни файлове.</translation>
+        </message>
+        <message>
+            <source>Language</source>
+            <translation>Език</translation>
+        </message>
+        <message>
+            <source>%1, %2 keyboard</source>
+            <extracomment>The language, then the name of a keyboard layout.</extracomment>
+            <translation>%1, клавиатура %2</translation>
+        </message>
+        <message>
+            <source>Takes about 10 minutes. Keep the PC plugged in.</source>
+            <translation>Отнема около 10 минути. Дръжте компютъра включен в захранването.</translation>
+        </message>
     </context>
     <context>
         <name>welcomeq</name>
         <message>
-            <source>Before we start</source>
-            <translation>Преди да започнем</translation>
-        </message>
-        <message>
             <source>Checking this computer.</source>
             <translation>Проверка на този компютър.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. One thing in Windows needs changing before Wild OS can safely sit alongside it.</source>
-            <translation>Проверихме този компютър. Едно нещо в Windows трябва да се промени, преди Wild OS да може безопасно да стои редом с нея.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Two things in Windows need changing before Wild OS can safely sit alongside it.</source>
-            <translation>Проверихме този компютър. Две неща в Windows трябва да се променят, преди Wild OS да може безопасно да стои редом с нея.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Three things in Windows need changing before Wild OS can safely sit alongside it.</source>
-            <translation>Проверихме този компютър. Три неща в Windows трябва да се променят, преди Wild OS да може безопасно да стои редом с нея.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. One thing needs your attention.</source>
-            <translation>Проверихме този компютър. Едно нещо изисква вниманието ви.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Everything is ready for Wild OS.</source>
-            <translation>Проверихме този компютър. Всичко е готово за Wild OS.</translation>
         </message>
         <message>
             <source>Wild OS cannot be installed on this computer</source>
             <translation>Wild OS не може да бъде инсталирана на този компютър</translation>
         </message>
         <message>
-            <source>Show me how</source>
-            <translation>Покажете ми как</translation>
+            <source>This PC</source>
+            <translation>Този компютър</translation>
+        </message>
+        <message>
+            <source>One thing in Windows needs changing before Wild OS can sit beside it. Replacing Windows needs no change.</source>
+            <translation>Едно нещо в Windows трябва да се промени, преди Wild OS да може да стои до него. Замяната на Windows не изисква промени.</translation>
+        </message>
+        <message>
+            <source>Two things in Windows need changing before Wild OS can sit beside it. Replacing Windows needs neither.</source>
+            <translation>Две неща в Windows трябва да се променят, преди Wild OS да може да стои до него. За замяна на Windows не е нужно нито едно от тях.</translation>
+        </message>
+        <message>
+            <source>Three things in Windows need changing before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
+            <translation>Три неща в Windows трябва да се променят, преди Wild OS да може да стои до него. За замяна на Windows не е нужно нито едно от тях.</translation>
+        </message>
+        <message>
+            <source>One thing needs your attention.</source>
+            <translation>Едно нещо изисква вниманието ви.</translation>
+        </message>
+        <message>
+            <source>Everything is ready for Wild OS.</source>
+            <translation>Всичко е готово за Wild OS.</translation>
         </message>
     </context>
 </TS>

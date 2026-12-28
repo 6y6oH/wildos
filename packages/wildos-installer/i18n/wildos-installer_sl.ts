@@ -38,24 +38,10 @@ The installer will quit and all changes will be lost.</source>
             <translation>%1 je že nameščen na tem disku. Vnovična namestitev ga zamenja, prav tako pa tudi vse drugo na disku.</translation>
         </message>
         <message>
-            <source>%1 is using %2 of its space</source>
-            <extracomment>%1 is the other system (Windows), %2 a size such as 120 GB.</extracomment>
-            <translation>%1 uporablja %2 svojega prostora</translation>
-        </message>
-        <message>
-            <source>%1, %2</source>
-            <extracomment>%1 is the name of a disk, %2 its size.</extracomment>
-            <translation>%1, %2</translation>
-        </message>
-        <message>
             <source>Bootloader location:</source>
             <comment>@label</comment>
             <extracomment>Wild OS says "Install the boot loader on:" instead. Translate that, not the text above.</extracomment>
             <translation>Zagonski nalagalnik namesti na:</translation>
-        </message>
-        <message>
-            <source>Choose disks and partitions yourself. For experienced users.</source>
-            <translation>Sami izberite diske in particije. Za izkušene uporabnike.</translation>
         </message>
         <message>
             <source>EFI system partition:</source>
@@ -64,57 +50,9 @@ The installer will quit and all changes will be lost.</source>
             <translation>Zagonska particija:</translation>
         </message>
         <message>
-            <source>Erases the whole disk, %1 and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>Izbriše celoten disk, tudi %1 in vaše datoteke. Vse, kar želite obdržati, najprej kopirajte na varno mesto.</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk, the %1 already on it and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>Izbriše celoten disk, tudi %1, ki je že na njem, in vaše datoteke. Vse, kar želite obdržati, najprej kopirajte na varno mesto.</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk, the other systems and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>Izbriše celoten disk, tudi druge sisteme in vaše datoteke. Vse, kar želite obdržati, najprej kopirajte na varno mesto.</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk. Copy anything you want to keep somewhere safe first.</source>
-            <translation>Izbriše celoten disk. Vse, kar želite obdržati, najprej kopirajte na varno mesto.</translation>
-        </message>
-        <message>
-            <source>Install alongside %1</source>
-            <translation>Obdrži %1 in namesti zraven</translation>
-        </message>
-        <message>
-            <source>Install alongside the other systems</source>
-            <translation>Obdrži druge sisteme in namesti zraven</translation>
-        </message>
-        <message>
-            <source>Keeps %1 and all your files. Drag the divider to share the space.</source>
-            <translation>Obdrži %1 in vse vaše datoteke. Povlecite ločilnik, da razdelite prostor.</translation>
-        </message>
-        <message>
-            <source>Keeps them and all your files. Drag the divider to share the space.</source>
-            <translation>Obdrži jih, skupaj z vsemi vašimi datotekami. Povlecite ločilnik, da razdelite prostor.</translation>
-        </message>
-        <message>
             <source>No swap</source>
             <comment>@label</comment>
             <translation>Brez izmenjalnega prostora</translation>
-        </message>
-        <message>
-            <source>Not available until Windows is shut down fully. See Before we start.</source>
-            <translation>Ni na voljo, dokler se Windows popolnoma ne zaustavi. Glejte „Preden začnemo“.</translation>
-        </message>
-        <message>
-            <source>Not available while BitLocker is on in Windows. See Before we start.</source>
-            <translation>Ni na voljo, dokler je v sistemu Windows vklopljen BitLocker. Glejte „Preden začnemo“.</translation>
-        </message>
-        <message>
-            <source>Not available while Windows Fast Startup is on. See Before we start.</source>
-            <translation>Ni na voljo, dokler je v sistemu Windows vklopljen hitri zagon. Glejte „Preden začnemo“.</translation>
-        </message>
-        <message>
-            <source>Planning to use Windows mode? Give %1 100 GB or more.</source>
-            <translation>Nameravate uporabljati način Windows? Sistemu %1 dodelite vsaj 100 GB.</translation>
         </message>
         <message>
             <source>Replace %1 with %2</source>
@@ -124,10 +62,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Replace a partition</source>
             <translation>Zamenjaj particijo</translation>
-        </message>
-        <message>
-            <source>Replace everything on this disk</source>
-            <translation>Zamenjaj vse na tem disku</translation>
         </message>
         <message>
             <source>Replaces a partition with %1.</source>
@@ -140,18 +74,10 @@ The installer will quit and all changes will be lost.</source>
             <translation>&amp;Disk</translation>
         </message>
         <message>
-            <source>Something else</source>
-            <translation>Nekaj drugega</translation>
-        </message>
-        <message>
             <source>Swap to file</source>
             <comment>@label</comment>
             <extracomment>Wild OS says "Swap file" instead. Translate that, not the text above.</extracomment>
             <translation>Izmenjalna datoteka</translation>
-        </message>
-        <message>
-            <source>There is no other system on this disk, so %1 can use all of it.</source>
-            <translation>Na tem disku ni drugega sistema, zato lahko %1 uporabi celotnega.</translation>
         </message>
         <message>
             <source>This storage device already has an operating system on it, but the partition table &lt;strong&gt;%1&lt;/strong&gt; is different from the needed &lt;strong&gt;%2&lt;/strong&gt;.&lt;br/&gt;</source>
@@ -174,33 +100,155 @@ The installer will quit and all changes will be lost.</source>
             <translation>V tem računalniku smo našli %1, vendar %2 ob njem ne more narediti prostora. Morda primanjkuje prostega prostora ali pa je disk zaklenjen z BitLockerjem.</translation>
         </message>
         <message>
-            <source>We found %1 on this computer. To keep it, first change the Windows settings listed in Before we start.</source>
-            <translation>V tem računalniku smo našli %1. Če ga želite obdržati, najprej spremenite nastavitve sistema Windows, navedene v razdelku „Preden začnemo“.</translation>
-        </message>
-        <message>
-            <source>We found %1 on this computer. You can keep it and choose which one to use each time you start up.</source>
-            <translation>V tem računalniku smo našli %1. Lahko ga obdržite in ob vsakem zagonu izberete, kateri sistem želite uporabiti.</translation>
-        </message>
-        <message>
             <source>We found other systems on this computer, but %1 cannot make room beside them.</source>
             <translation>V tem računalniku smo našli druge sisteme, vendar %1 ob njih ne more narediti prostora.</translation>
-        </message>
-        <message>
-            <source>We found other systems on this computer. You can keep them and choose which one to use each time you start up.</source>
-            <translation>V tem računalniku smo našli druge sisteme. Lahko jih obdržite in ob vsakem zagonu izberete, katerega želite uporabiti.</translation>
         </message>
         <message>
             <source>Where should %1 go?</source>
             <translation>Kam želite namestiti %1?</translation>
         </message>
         <message>
-            <source>Windows needs 40 GB free for this. See Before we start.</source>
-            <translation>Windows za to potrebuje 40 GB prostega prostora. Glejte „Preden začnemo“.</translation>
+            <source>another system</source>
+            <extracomment>Takes the place of a name such as Windows in "Keep %1 and add %2", "Replace %1 with %2" and "We found %1 on this computer".</extracomment>
+            <translation>drug sistem</translation>
         </message>
         <message>
-            <source>another system</source>
-            <extracomment>Takes the place of a name such as Windows in "Install alongside %1", "Replace %1 with %2" and "We found %1 on this computer".</extracomment>
-            <translation>drug sistem</translation>
+            <source>%1 and Windows programs need %2. Give %1 more room, or turn Windows programs off in Your setup.</source>
+            <translation>%1 in programi za Windows potrebujejo %2. Za %1 namenite več prostora ali izklopite programe za Windows v koraku „Vaše nastavitve“.</translation>
+        </message>
+        <message>
+            <source>%1 gets %2 for itself and Windows programs, and %3 for your files.</source>
+            <extracomment>%1 is Wild OS, %2 and %3 are sizes.</extracomment>
+            <translation>%1 dobi %2 zase in za programe za Windows ter %3 za vaše datoteke.</translation>
+        </message>
+        <message>
+            <source>%1 gets %2 for itself, and %3 for your files.</source>
+            <extracomment>%1 is Wild OS, %2 and %3 are sizes.</extracomment>
+            <translation>%1 dobi %2 zase in %3 za vaše datoteke.</translation>
+        </message>
+        <message>
+            <source>%1 gets the whole disk. %2 and every file on it are erased.</source>
+            <extracomment>%1 is Wild OS, %2 the other system (Windows).</extracomment>
+            <translation>%1 dobi celoten disk. %2 in vse datoteke v tem sistemu se izbrišejo.</translation>
+        </message>
+        <message>
+            <source>%1 gets the whole disk. The other systems and every file on them are erased.</source>
+            <translation>%1 dobi celoten disk. Drugi sistemi in vse datoteke v njih se izbrišejo.</translation>
+        </message>
+        <message>
+            <source>%1 keeps %2 and uses %3 today.</source>
+            <extracomment>%1 is the other system (Windows), %2 and %3 are sizes.</extracomment>
+            <translation>%1 obdrži %2 in trenutno uporablja %3.</translation>
+        </message>
+        <message>
+            <source>%1 needs %2. Give it more room.</source>
+            <translation>%1 potrebuje %2. Namenite mu več prostora.</translation>
+        </message>
+        <message>
+            <source>Choose partitions and what each is for. For experienced users.</source>
+            <translation>Izberite particije in čemu bo namenjena posamezna. Za izkušene uporabnike.</translation>
+        </message>
+        <message>
+            <source>Everything on the disk is erased, the %1 already on it and your files included.</source>
+            <translation>Vse na disku se izbriše, tudi %1, ki je že na njem, in vaše datoteke.</translation>
+        </message>
+        <message>
+            <source>Everything on the disk is erased.</source>
+            <translation>Vse na disku se izbriše.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased, including %1 and every file and program on it. Copy anything you want to keep first.</source>
+            <translation>Vse na tem disku se izbriše, tudi %1 ter vse datoteke in programi na njem. Najprej kopirajte vse, kar želite obdržati.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased, including %1 and the %2 of files and programs on it. Copy anything you want to keep first.</source>
+            <translation>Vse na tem disku se izbriše, tudi %1 in %2 datotek in programov na njem. Najprej kopirajte vse, kar želite obdržati.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased.</source>
+            <translation>Vse na tem disku se izbriše.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased. Copy anything you want to keep first.</source>
+            <translation>Vse na tem disku se izbriše. Najprej kopirajte vse, kar želite obdržati.</translation>
+        </message>
+        <message>
+            <source>Half each</source>
+            <extracomment>Both systems get half of the disk. One of three choices side by side, so keep it short.</extracomment>
+            <translation>Vsakemu polovica</translation>
+        </message>
+        <message>
+            <source>How much should %1 get?</source>
+            <translation>Koliko prostora naj dobi %1?</translation>
+        </message>
+        <message>
+            <source>Keep %1 and add %2</source>
+            <extracomment>%1 is the other system (Windows), %2 is Wild OS.</extracomment>
+            <translation>Obdrži %1 in dodaj %2</translation>
+        </message>
+        <message>
+            <source>Keep the other systems and add %1</source>
+            <translation>Obdrži druge sisteme in dodaj %1</translation>
+        </message>
+        <message>
+            <source>Not available until Windows has 40 GB free. See This PC.</source>
+            <translation>Ni na voljo, dokler Windows nima 40 GB prostega prostora. Glejte korak „Ta računalnik“.</translation>
+        </message>
+        <message>
+            <source>Not available until the Windows settings on This PC are changed.</source>
+            <translation>Ni na voljo, dokler niso spremenjene nastavitve sistema Windows v koraku „Ta računalnik“.</translation>
+        </message>
+        <message>
+            <source>Nothing is erased.</source>
+            <translation>Nič se ne izbriše.</translation>
+        </message>
+        <message>
+            <source>Recommended, %1</source>
+            <extracomment>%1 is a size. One of three choices side by side, so keep it short.</extracomment>
+            <translation>Priporočeno, %1</translation>
+        </message>
+        <message>
+            <source>Set up disks yourself</source>
+            <translation>Ročna nastavitev diskov</translation>
+        </message>
+        <message>
+            <source>Smallest, %1</source>
+            <extracomment>%1 is a size. One of three choices side by side, so keep it short.</extracomment>
+            <translation>Najmanj, %1</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with %2 on it.</source>
+            <extracomment>%1 is a size, %2 the other system (Windows).</extracomment>
+            <translation>Ta računalnik ima en disk velikosti %1, na katerem je %2.</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with no other system on it.</source>
+            <translation>Ta računalnik ima en disk velikosti %1, na katerem ni drugega sistema.</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with other systems on it.</source>
+            <translation>Ta računalnik ima en disk velikosti %1, na katerem so drugi sistemi.</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with %2 on it.</source>
+            <extracomment>%1 is a size, %2 the other system (Windows).</extracomment>
+            <translation>To je disk velikosti %1, na katerem je %2.</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with no other system on it.</source>
+            <translation>To je disk velikosti %1, na katerem ni drugega sistema.</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with other systems on it.</source>
+            <translation>To je disk velikosti %1, na katerem so drugi sistemi.</translation>
+        </message>
+        <message>
+            <source>Use the whole disk</source>
+            <translation>Uporabi celoten disk</translation>
+        </message>
+        <message>
+            <source>You pick which to use each time the PC starts. Nothing is erased.</source>
+            <translation>Ob vsakem zagonu računalnika izberete, kateri sistem želite uporabiti. Nič se ne izbriše.</translation>
         </message>
     </context>
     <context>
@@ -245,11 +293,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>%1 MB</translation>
         </message>
         <message>
-            <source>%1, %2. Nothing changes until you press Install.</source>
-            <extracomment>%1 is the name of a disk, %2 its size. Install is the button's word, as in the footer.</extracomment>
-            <translation>%1, %2. Nič se ne spremeni, dokler ne pritisnete „Namesti“.</translation>
-        </message>
-        <message>
             <source>%1, encrypted</source>
             <extracomment>%1 is a file system such as Btrfs.</extracomment>
             <translation>%1, šifrirana</translation>
@@ -264,10 +307,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>&lt;b&gt;Izbrisano bo: %1.&lt;/b&gt;</translation>
         </message>
         <message>
-            <source>&lt;b&gt;Will erase: nothing.&lt;/b&gt;</source>
-            <translation>&lt;b&gt;Nič ne bo izbrisano.&lt;/b&gt;</translation>
-        </message>
-        <message>
             <source>Add partition</source>
             <translation>Dodaj particijo</translation>
         </message>
@@ -278,10 +317,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Choose what it is for</source>
             <translation>Izberite, čemu bo namenjena</translation>
-        </message>
-        <message>
-            <source>Choose what this partition is for.</source>
-            <translation>Izberite, čemu bo namenjena ta particija.</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -327,17 +362,9 @@ The installer will quit and all changes will be lost.</source>
             <translation>Nova particija</translation>
         </message>
         <message>
-            <source>No partition picked</source>
-            <translation>Izbrana ni nobena particija</translation>
-        </message>
-        <message>
             <source>Other partition (%1)</source>
             <extracomment>%1 is a file system such as ext4.</extracomment>
             <translation>Druga particija (%1)</translation>
-        </message>
-        <message>
-            <source>Pick a partition in the list or on the map, or add one in free space.</source>
-            <translation>Izberite particijo na seznamu ali zemljevidu ali pa dodajte novo v prosti prostor.</translation>
         </message>
         <message>
             <source>Set up disks yourself</source>
@@ -359,11 +386,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Undo all changes</source>
             <translation>Razveljavi vse spremembe</translation>
-        </message>
-        <message>
-            <source>Use for</source>
-            <extracomment>The heading over a partition's roles: Wild OS system, Your files, Swap and so on.</extracomment>
-            <translation>Uporabi za</translation>
         </message>
         <message>
             <source>Uses the same password as the system</source>
@@ -399,10 +421,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>Windows in njegove datoteke ostanejo take, kot so.</translation>
         </message>
         <message>
-            <source>Windows and its files. To make room beside it, go back and choose Install alongside Windows, or delete it here to erase it.</source>
-            <translation>Windows in njegove datoteke. Če želite ob njem narediti prostor, se vrnite in izberite „Obdrži Windows in namesti zraven“ ali pa particijo izbrišite tukaj in s tem izbrišete Windows.</translation>
-        </message>
-        <message>
             <source>Windows data</source>
             <translation>Podatki sistema Windows</translation>
         </message>
@@ -421,10 +439,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Wipes what is on it and starts afresh</source>
             <translation>Izbriše vsebino in začne znova</translation>
-        </message>
-        <message>
-            <source>Your files</source>
-            <translation>Vaše datoteke</translation>
         </message>
         <message>
             <source>Your files (Home)</source>
@@ -456,12 +470,71 @@ The installer will quit and all changes will be lost.</source>
             <source>used when memory is full, encrypted</source>
             <translation>uporablja se, ko je pomnilnik poln, šifrirana</translation>
         </message>
-    </context>
-    <context>
-        <name>DiskMapView</name>
+        <message>
+            <source>%1 used</source>
+            <extracomment>%1 is a size. How full a part of the disk is.</extracomment>
+            <translation>Zasedeno: %1</translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <extracomment>%1 is the size of a part of the disk, %2 what is on it, such as "NTFS, encrypted" or "148 GB used".</extracomment>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>Choose what each part of the disk is for.</source>
+            <translation>Izberite, čemu bo namenjen posamezni del diska.</translation>
+        </message>
+        <message>
+            <source>Choose what the new partition is for.</source>
+            <translation>Izberite, čemu bo namenjena nova particija.</translation>
+        </message>
         <message>
             <source>Free space</source>
             <translation>Prosti prostor</translation>
+        </message>
+        <message>
+            <source>Keep as it is</source>
+            <extracomment>On a part of the disk this install leaves alone.</extracomment>
+            <translation>Pusti nespremenjeno</translation>
+        </message>
+        <message>
+            <source>New</source>
+            <extracomment>On a partition that this install will make.</extracomment>
+            <translation>Nova</translation>
+        </message>
+        <message>
+            <source>Pick one part of the disk for the Wild OS system.</source>
+            <translation>Izberite en del diska za sistem Wild OS.</translation>
+        </message>
+        <message>
+            <source>Size in GB</source>
+            <translation>Velikost v GB</translation>
+        </message>
+        <message>
+            <source>Use %1 for</source>
+            <extracomment>The name of a menu, for a screen reader. %1 is a part of the disk such as Free space.</extracomment>
+            <translation>Namen: %1</translation>
+        </message>
+        <message>
+            <source>Wild OS wants %1 for its system. This works, but it may fill up.</source>
+            <translation>Wild OS potrebuje %1 za svoj sistem. To deluje, vendar se lahko prostor napolni.</translation>
+        </message>
+        <message numerus="yes">
+            <source>Will erase nothing, and create %n new partition(s).</source>
+            <translation>
+                <numerusform>Nič ne bo izbrisano, ustvarjena bo %n nova particija.</numerusform>
+                <numerusform>Nič ne bo izbrisano, ustvarjeni bosta %n novi particiji.</numerusform>
+                <numerusform>Nič ne bo izbrisano, ustvarjene bodo %n nove particije.</numerusform>
+                <numerusform>Nič ne bo izbrisano, ustvarjenih bo %n novih particij.</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Will erase nothing.</source>
+            <translation>Nič ne bo izbrisano.</translation>
+        </message>
+        <message>
+            <source>Windows and its files. To make room beside it, go back and choose Keep Windows and add Wild OS, or delete it here to erase it.</source>
+            <translation>Windows in njegove datoteke. Če želite ob njem narediti prostor, se vrnite in izberite „Obdrži Windows in dodaj Wild OS“ ali pa particijo izbrišite tukaj in s tem izbrišete Windows.</translation>
         </message>
     </context>
     <context>
@@ -487,7 +560,7 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>HelpWindow</name>
+        <name>HelpPanel</name>
         <message>
             <source>Help with installing</source>
             <translation>Pomoč pri namestitvi</translation>
@@ -497,20 +570,28 @@ The installer will quit and all changes will be lost.</source>
             <translation>Namestitev traja približno 10 minut. Na disku se nič ne spremeni, dokler v zadnjem koraku ne pritisnete „Namesti“, zato si lahko najprej vse ogledate.</translation>
         </message>
         <message>
-            <source>Before we start</source>
-            <translation>Preden začnemo</translation>
-        </message>
-        <message>
-            <source>Checks this computer. Amber cards are Windows settings to change in Windows before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
-            <translation>Preveri ta računalnik. Oranžne kartice so nastavitve, ki jih je treba spremeniti v sistemu Windows, preden je lahko Wild OS ob njem. Če Windows zamenjate, ni potrebna nobena od njih.</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>Tipkovnica</translation>
+            <source>Language and keyboard</source>
+            <translation>Jezik in tipkovnica</translation>
         </message>
         <message>
             <source>Pick the layout printed on your keys and try it in the box. It matters for the disk password, which you type before anything else loads.</source>
             <translation>Izberite razporeditev, ki je natisnjena na vaših tipkah, in jo preskusite v polju. Pomembna je za geslo za disk, ki ga vnesete, preden se naloži karkoli drugega.</translation>
+        </message>
+        <message>
+            <source>This PC</source>
+            <translation>Ta računalnik</translation>
+        </message>
+        <message>
+            <source>Checks this computer. An amber mark is a setting to change in Windows before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
+            <translation>Preveri ta računalnik. Oranžna oznaka pomeni nastavitev, ki jo je treba spremeniti v sistemu Windows, preden je lahko Wild OS ob njem. Za zamenjavo sistema Windows ni potrebna nobena od njih.</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Vaše nastavitve</translation>
+        </message>
+        <message>
+            <source>A few questions about how you will use this PC. Anything you skip can be set up later in Settings.</source>
+            <translation>Nekaj vprašanj o tem, kako boste uporabljali ta računalnik. Vse, kar preskočite, lahko pozneje nastavite v Nastavitvah.</translation>
         </message>
         <message>
             <source>Where to install</source>
@@ -521,48 +602,96 @@ The installer will quit and all changes will be lost.</source>
             <translation>Obdržite Windows in si z njim delite disk, zamenjajte ga ali sami nastavite particije.</translation>
         </message>
         <message>
-            <source>Encryption</source>
-            <translation>Šifriranje</translation>
+            <source>Disk password</source>
+            <translation>Geslo za disk</translation>
         </message>
         <message>
-            <source>Your disk password locks everything when the computer is off. The recovery key is a spare way in, in case you forget the password.</source>
-            <translation>Geslo za disk zaklene vse, ko je računalnik izklopljen. Obnovitveni ključ je rezervna pot do podatkov, če pozabite geslo.</translation>
+            <source>Locks everything when the computer is off. The recovery key is a spare way in, in case you forget it.</source>
+            <translation>Zaklene vse, ko je računalnik izklopljen. Obnovitveni ključ je rezervni dostop, če geslo pozabite.</translation>
         </message>
         <message>
             <source>Afterwards</source>
             <translation>Po namestitvi</translation>
         </message>
         <message>
-            <source>When the computer restarts, Wild OS asks for your name and account, Wi-Fi and where you are, and can bring your files across from Windows.</source>
-            <translation>Ko se računalnik znova zažene, vas Wild OS vpraša po imenu in računu, omrežju Wi-Fi in kraju, kjer ste, ter lahko prenese vaše datoteke iz sistema Windows.</translation>
+            <source>When the computer restarts, Wild OS asks for your region, Wi-Fi and account, and can bring your files across from Windows.</source>
+            <translation>Po ponovnem zagonu računalnika Wild OS vpraša za regijo, Wi-Fi in račun ter lahko prenese vaše datoteke iz sistema Windows.</translation>
         </message>
         <message>
             <source>Which one is right for me?</source>
             <translation>Kaj je prava izbira zame?</translation>
         </message>
         <message>
-            <source>Install alongside Windows</source>
-            <translation>Obdrži Windows in namesti zraven</translation>
+            <source>Keep Windows and add Wild OS</source>
+            <translation>Obdrži Windows in dodaj Wild OS</translation>
         </message>
         <message>
             <source>Best if you still need Windows now and then. Both stay on the disk, and each time you switch on you pick which one starts. Windows keeps its files, and the space you give Wild OS comes from Windows' free space.</source>
             <translation>Najboljše, če Windows še kdaj pa kdaj potrebujete. Oba ostaneta na disku, ob vsakem vklopu pa izberete, kateri se zažene. Windows obdrži svoje datoteke, prostor, ki ga dodelite sistemu Wild OS, pa se vzame iz prostega prostora sistema Windows.</translation>
         </message>
         <message>
-            <source>Replace Windows</source>
-            <translation>Zamenjaj Windows</translation>
+            <source>Replace Windows with Wild OS</source>
+            <translation>Zamenjaj Windows s sistemom Wild OS</translation>
         </message>
         <message>
             <source>Best if you are done with Windows. Everything on the disk is erased, so copy your files to a USB drive or online storage first. Wild OS gets the whole disk.</source>
             <translation>Najboljše, če Windows ne potrebujete več. Vse na disku se izbriše, zato svoje datoteke najprej kopirajte na pogon USB ali v spletno shrambo. Wild OS dobi celoten disk.</translation>
         </message>
         <message>
-            <source>Something else</source>
-            <translation>Nekaj drugega</translation>
+            <source>Set up disks yourself</source>
+            <translation>Ročna nastavitev diskov</translation>
         </message>
         <message>
             <source>For people who know partitions: decide what each part of the disk is for, its size and whether it is encrypted.</source>
             <translation>Za tiste, ki poznajo particije: določite, čemu je namenjen vsak del diska, kako velik je in ali je šifriran.</translation>
+        </message>
+        <message>
+            <source>Turning on virtualisation</source>
+            <translation>Vklop virtualizacije</translation>
+        </message>
+        <message>
+            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
+            <translation>Programi za Windows se izvajajo v kopiji sistema Windows, ki potrebuje virtualizacijo procesorja. To je nastavitev v vdelani programski opremi računalnika, torej v meniju, ki je na voljo, preden se karkoli zažene. Z njenim vklopom se nič drugega ne spremeni.</translation>
+        </message>
+        <message>
+            <source>What it is called</source>
+            <translation>Kako se imenuje</translation>
+        </message>
+        <message>
+            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
+            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V ali SVM Mode. Običajno je v razdelku Advanced, CPU Configuration ali Security.</translation>
+        </message>
+        <message>
+            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
+            <translation>Znova zaženite računalnik. Med zagonom pritisnite tipko, ki jo računalnik prikaže za Setup ali BIOS: pogosto je to F2, Delete, F10 ali Esc.</translation>
+        </message>
+        <message>
+            <source>Find the virtualisation setting and set it to Enabled.</source>
+            <translation>Poiščite nastavitev virtualizacije in jo nastavite na Enabled.</translation>
+        </message>
+        <message>
+            <source>Save and exit, usually with F10, and start this installer again.</source>
+            <translation>Shranite in zaprite, običajno s tipko F10, nato znova zaženite ta namestitveni program.</translation>
+        </message>
+        <message>
+            <source>Starting the installer in UEFI mode</source>
+            <translation>Zagon namestitvenega programa v načinu UEFI</translation>
+        </message>
+        <message>
+            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
+            <translation>Ta namestitveni program je bil zagnan na stari način, v načinu legacy BIOS. Wild OS se tako namesti brez težav, vendar igre z zaščito anti-cheat potrebujejo računalnik, zagnan na sodoben način, prek UEFI, z vklopljeno možnostjo Secure Boot.</translation>
+        </message>
+        <message>
+            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
+            <translation>Znova zaženite računalnik z vstavljenim ključkom USB. Med zagonom pritisnite tipko za zagonski meni: pogosto je to F12, F11, F8 ali Esc.</translation>
+        </message>
+        <message>
+            <source>Pick the USB stick's entry that starts with UEFI.</source>
+            <translation>Izberite vnos za ključek USB, ki se začne z UEFI.</translation>
+        </message>
+        <message>
+            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
+            <translation>Če vnosa UEFI ni, odprite nastavitve vdelane programske opreme (pogosto F2 ali Delete), izklopite CSM ali podporo za Legacy, shranite in poskusite znova.</translation>
         </message>
         <message>
             <source>Pausing BitLocker in Windows</source>
@@ -689,64 +818,12 @@ The installer will quit and all changes will be lost.</source>
             <translation>Zažene se nekoliko hitreje, vendar lahko vsak, ki ima vaš računalnik, bere vaše datoteke.</translation>
         </message>
         <message>
-            <source>Got it</source>
-            <translation>Razumem</translation>
+            <source>The installer's log</source>
+            <translation>Dnevnik namestitve</translation>
         </message>
         <message>
-            <source>Your setup</source>
-            <translation>Vaše nastavitve</translation>
-        </message>
-        <message>
-            <source>A few questions about how you will use this PC. Each yes adds a screen with the details. Anything you skip can be set up later in Settings.</source>
-            <translation>Nekaj vprašanj o tem, kako boste uporabljali ta računalnik. Vsak da doda zaslon s podrobnostmi. Vse, kar preskočite, lahko pozneje nastavite v Nastavitvah.</translation>
-        </message>
-        <message>
-            <source>Turning on virtualisation</source>
-            <translation>Vklop virtualizacije</translation>
-        </message>
-        <message>
-            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
-            <translation>Programi za Windows se izvajajo v kopiji sistema Windows, ki potrebuje virtualizacijo procesorja. To je nastavitev v vdelani programski opremi računalnika, torej v meniju, ki je na voljo, preden se karkoli zažene. Z njenim vklopom se nič drugega ne spremeni.</translation>
-        </message>
-        <message>
-            <source>What it is called</source>
-            <translation>Kako se imenuje</translation>
-        </message>
-        <message>
-            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
-            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V ali SVM Mode. Običajno je v razdelku Advanced, CPU Configuration ali Security.</translation>
-        </message>
-        <message>
-            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
-            <translation>Znova zaženite računalnik. Med zagonom pritisnite tipko, ki jo računalnik prikaže za Setup ali BIOS: pogosto je to F2, Delete, F10 ali Esc.</translation>
-        </message>
-        <message>
-            <source>Find the virtualisation setting and set it to Enabled.</source>
-            <translation>Poiščite nastavitev virtualizacije in jo nastavite na Enabled.</translation>
-        </message>
-        <message>
-            <source>Save and exit, usually with F10, and start this installer again.</source>
-            <translation>Shranite in zaprite, običajno s tipko F10, nato znova zaženite ta namestitveni program.</translation>
-        </message>
-        <message>
-            <source>Starting the installer in UEFI mode</source>
-            <translation>Zagon namestitvenega programa v načinu UEFI</translation>
-        </message>
-        <message>
-            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
-            <translation>Ta namestitveni program je bil zagnan na stari način, v načinu legacy BIOS. Wild OS se tako namesti brez težav, vendar igre z zaščito anti-cheat potrebujejo računalnik, zagnan na sodoben način, prek UEFI, z vklopljeno možnostjo Secure Boot.</translation>
-        </message>
-        <message>
-            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
-            <translation>Znova zaženite računalnik z vstavljenim ključkom USB. Med zagonom pritisnite tipko za zagonski meni: pogosto je to F12, F11, F8 ali Esc.</translation>
-        </message>
-        <message>
-            <source>Pick the USB stick's entry that starts with UEFI.</source>
-            <translation>Izberite vnos za ključek USB, ki se začne z UEFI.</translation>
-        </message>
-        <message>
-            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
-            <translation>Če vnosa UEFI ni, odprite nastavitve vdelane programske opreme (pogosto F2 ali Delete), izklopite CSM ali podporo za Legacy, shranite in poskusite znova.</translation>
+            <source>Close</source>
+            <translation>Zapri</translation>
         </message>
     </context>
     <context>
@@ -794,25 +871,6 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>LanguageWindow</name>
-        <message>
-            <source>Choose your language</source>
-            <translation>Izberite jezik</translation>
-        </message>
-        <message>
-            <source>Search languages</source>
-            <translation>Iskanje jezikov</translation>
-        </message>
-        <message>
-            <source>No language matches "%1"</source>
-            <translation>Noben jezik se ne ujema z „%1“</translation>
-        </message>
-        <message>
-            <source>Done</source>
-            <translation>Končano</translation>
-        </message>
-    </context>
-    <context>
         <name>LicenceWindow</name>
         <message>
             <source>GNU General Public License</source>
@@ -848,24 +906,16 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>PartitionRowsView</name>
-        <message>
-            <source>Keep as is</source>
-            <extracomment>On a partition this install leaves alone.</extracomment>
-            <translation>Pusti nespremenjeno</translation>
-        </message>
-        <message>
-            <source>New</source>
-            <extracomment>On a partition that this install will make.</extracomment>
-            <translation>Nova</translation>
-        </message>
-    </context>
-    <context>
         <name>PartitionSplitterWidget</name>
         <message>
             <source>%1 GB</source>
             <extracomment>A size. GB as people write it: Go in French, for instance.</extracomment>
             <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>Space kept for %1</source>
+            <extracomment>The name of a slider, for a screen reader. %1 is the other system (Windows).</extracomment>
+            <translation>Prostor, ki ga obdrži %1</translation>
         </message>
     </context>
     <context>
@@ -971,15 +1021,10 @@ Ukaz ni vrnil nobenega izhoda.</translation>
         </message>
     </context>
     <context>
-        <name>WSwitch</name>
+        <name>WCheck</name>
         <message>
-            <source>On</source>
-            <extracomment>The state of a switch.</extracomment>
-            <translation>Vklopljeno</translation>
-        </message>
-        <message>
-            <source>Off</source>
-            <translation>Izklopljeno</translation>
+            <source>Show me how</source>
+            <translation>Pokaži, kako</translation>
         </message>
     </context>
     <context>
@@ -989,40 +1034,8 @@ Ukaz ni vrnil nobenega izhoda.</translation>
             <translation>V tem računalniku se še nič ni spremenilo.</translation>
         </message>
         <message>
-            <source>You can still replace Windows completely without changing anything.</source>
-            <translation>Windows lahko še vedno popolnoma zamenjate, ne da bi karkoli spremenili.</translation>
-        </message>
-        <message>
-            <source>You can add more layouts later in Settings.</source>
-            <translation>Več razporeditev lahko dodate pozneje v Nastavitvah.</translation>
-        </message>
-        <message>
-            <source>Every partition must have a role before you can continue.</source>
-            <translation>Preden lahko nadaljujete, mora imeti vsaka particija določen namen.</translation>
-        </message>
-        <message>
-            <source>Nothing changes on your disk until you press Install on the last step.</source>
-            <translation>Na disku se nič ne spremeni, dokler v zadnjem koraku ne pritisnete „Namesti“.</translation>
-        </message>
-        <message>
-            <source>You will create your account after the restart.</source>
-            <translation>Račun boste ustvarili po vnovičnem zagonu.</translation>
-        </message>
-        <message>
             <source>Nothing has changed yet.</source>
             <translation>Nič se še ni spremenilo.</translation>
-        </message>
-        <message>
-            <source>Windows stays exactly as it was. You will choose which to start each time you switch on.</source>
-            <translation>Windows ostane natanko tak, kot je bil. Ob vsakem vklopu boste izbrali, kateri sistem želite zagnati.</translation>
-        </message>
-        <message>
-            <source>Your other system stays exactly as it was. You will choose which to start each time you switch on.</source>
-            <translation>Vaš drugi sistem ostane natanko tak, kot je bil. Ob vsakem vklopu boste izbrali, kateri sistem želite zagnati.</translation>
-        </message>
-        <message>
-            <source>Keep this computer switched on until the install finishes.</source>
-            <translation>Tega računalnika ne izklapljajte, dokler se namestitev ne konča.</translation>
         </message>
         <message>
             <source>Checking</source>
@@ -1032,10 +1045,6 @@ Ukaz ni vrnil nobenega izhoda.</translation>
         <message>
             <source>Check again</source>
             <translation>Preveri znova</translation>
-        </message>
-        <message>
-            <source>Quit</source>
-            <translation>Izhod</translation>
         </message>
         <message>
             <source>Back</source>
@@ -1058,51 +1067,51 @@ Ukaz ni vrnil nobenega izhoda.</translation>
             <translation>Zapri namestitveni program</translation>
         </message>
         <message>
-            <source>Accept Microsoft's licence terms to set Windows up straight after install.</source>
-            <translation>Sprejmite Microsoftove licenčne pogoje, če želite Windows nastaviti takoj po namestitvi.</translation>
+            <source>You can still replace Windows without changing these.</source>
+            <translation>Windows lahko vseeno zamenjate, ne da bi spremenili te nastavitve.</translation>
         </message>
         <message>
-            <source>Later, this is under Settings, Windows apps.</source>
-            <translation>Pozneje to najdete v Nastavitvah, v razdelku Aplikacije za Windows.</translation>
+            <source>Accept Microsoft's terms to set Windows up straight after install.</source>
+            <translation>Sprejmite Microsoftove pogoje, da se Windows nastavi takoj po namestitvi.</translation>
         </message>
         <message>
-            <source>Later, this is under Settings, Gaming.</source>
-            <translation>Pozneje to najdete v Nastavitvah, v razdelku Igre.</translation>
+            <source>Later, this is in Settings under Windows apps.</source>
+            <translation>Pozneje je to v Nastavitvah v razdelku Aplikacije za Windows.</translation>
         </message>
         <message>
-            <source>Later, these are in the Store, under Wild OS.</source>
-            <translation>Pozneje jih najdete v trgovini Store, v razdelku Wild OS.</translation>
+            <source>Later, this is in Settings under Gaming.</source>
+            <translation>Pozneje je to v Nastavitvah v razdelku Igre.</translation>
         </message>
         <message>
-            <source>Anything you skip can be set up later in Settings.</source>
-            <translation>Vse, kar preskočite, lahko pozneje nastavite v Nastavitvah.</translation>
+            <source>Later, these are in the Store.</source>
+            <translation>Pozneje jih najdete v Store.</translation>
         </message>
         <message>
-            <source>Choose how Wild OS should run to continue.</source>
-            <translation>Za nadaljevanje izberite, kako naj deluje Wild OS.</translation>
+            <source>Nothing changes on your disk until the last step.</source>
+            <translation>Do zadnjega koraka se na disku nič ne spremeni.</translation>
+        </message>
+        <message>
+            <source>You create your account after the restart.</source>
+            <translation>Račun ustvarite po ponovnem zagonu.</translation>
+        </message>
+        <message>
+            <source>You can leave it running and come back.</source>
+            <translation>Namestitev lahko pustite teči in se vrnete pozneje.</translation>
+        </message>
+        <message>
+            <source>Save the key or write it down to carry on.</source>
+            <translation>Za nadaljevanje shranite ključ ali si ga zapišite.</translation>
+        </message>
+        <message>
+            <source>Start over</source>
+            <translation>Začni znova</translation>
         </message>
     </context>
     <context>
         <name>calamares-sidebar</name>
         <message>
-            <source>Licence</source>
-            <translation>Licenca</translation>
-        </message>
-        <message>
-            <source>Before we start</source>
-            <translation>Preden začnemo</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>Tipkovnica</translation>
-        </message>
-        <message>
             <source>Where to install</source>
             <translation>Kam namestiti</translation>
-        </message>
-        <message>
-            <source>Encryption</source>
-            <translation>Šifriranje</translation>
         </message>
         <message>
             <source>Install</source>
@@ -1144,183 +1153,143 @@ Ukaz ni vrnil nobenega izhoda.</translation>
             <source>Apps</source>
             <translation>Aplikacije</translation>
         </message>
+        <message>
+            <source>Questions</source>
+            <translation>Vprašanja</translation>
+        </message>
+        <message>
+            <source>Language and keyboard</source>
+            <translation>Jezik in tipkovnica</translation>
+        </message>
+        <message>
+            <source>Terms</source>
+            <translation>Pogoji</translation>
+        </message>
+        <message>
+            <source>This PC</source>
+            <translation>Ta računalnik</translation>
+        </message>
+        <message>
+            <source>Disk password</source>
+            <translation>Geslo za disk</translation>
+        </message>
     </context>
     <context>
         <name>check-computer</name>
         <message>
             <source>Windows is using BitLocker</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Windows uporablja BitLocker</translation>
         </message>
         <message>
-            <source>BitLocker is Windows' own drive encryption. To make room for Wild OS we need to resize the Windows drive, which BitLocker blocks. Pause it in Windows for one restart; Windows switches it back on afterwards.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>BitLocker je lastno šifriranje pogonov sistema Windows. Da naredimo prostor za Wild OS, moramo spremeniti velikost pogona s sistemom Windows, kar BitLocker preprečuje. V sistemu Windows ga začasno ustavite za en vnovični zagon; Windows ga nato znova vklopi.</translation>
-        </message>
-        <message>
-            <source>Restart into Windows and open Settings</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Znova zaženite računalnik v Windows in odprite Nastavitve</translation>
-        </message>
-        <message>
-            <source>Go to Privacy and security, then Device encryption (or search "Manage BitLocker")</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Pojdite na „Zasebnost in varnost“, nato „Šifriranje naprave“ (ali poiščite „Upravljanje BitLockerja“)</translation>
-        </message>
-        <message>
-            <source>Choose Suspend protection, then restart back into this installer</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Izberite „Začasno ustavi zaščito“ in računalnik znova zaženite v ta namestitveni program</translation>
-        </message>
-        <message>
             <source>Windows Fast Startup is on</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Hitri zagon sistema Windows je vklopljen</translation>
         </message>
         <message>
-            <source>This Windows setting keeps Windows half-asleep, which can damage files you open from both systems. Turning it off makes Windows start a few seconds slower.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Ta nastavitev pusti Windows v polsnu, kar lahko poškoduje datoteke, ki jih odpirate iz obeh sistemov. Če jo izklopite, se Windows zažene nekaj sekund počasneje.</translation>
-        </message>
-        <message>
-            <source>In Windows, open Control Panel, then Power Options</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>V sistemu Windows odprite Nadzorno ploščo, nato „Možnosti porabe energije“</translation>
-        </message>
-        <message>
-            <source>Choose "Choose what the power buttons do"</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Izberite „Izberite, kaj naj naredijo gumbi za napajanje“</translation>
-        </message>
-        <message>
-            <source>Untick "Turn on fast startup" and save</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Počistite polje „Vklopi hitri zagon“ in shranite</translation>
-        </message>
-        <message>
             <source>Secure Boot is on</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Varni zagon je vklopljen</translation>
         </message>
         <message>
-            <source>Wild OS works with Secure Boot, so you can leave it on.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Wild OS deluje z varnim zagonom, zato ga lahko pustite vklopljenega.</translation>
-        </message>
-        <message>
             <source>Running on battery</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Napajanje iz baterije</translation>
         </message>
         <message>
             <source>Plug the computer in before you install. If the battery runs out halfway, Wild OS will not start.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>Pred namestitvijo računalnik priključite na napajanje. Če se baterija izprazni na pol poti, se Wild OS ne bo zagnal.</translation>
         </message>
         <message>
             <source>Plugged in</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Priključeno na napajanje</translation>
         </message>
         <message>
-            <source>Keep it plugged in until setup finishes.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Računalnik naj ostane priključen, dokler se namestitev ne konča.</translation>
-        </message>
-        <message>
             <source>Windows did not shut down fully</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Windows se ni popolnoma zaustavil</translation>
         </message>
         <message>
-            <source>The Windows drive was left in the middle of something, so it is not safe to resize it yet. Shutting Windows down properly sorts this out.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Pogon s sistemom Windows je ostal sredi opravila, zato spreminjanje njegove velikosti še ni varno. To uredi pravilna zaustavitev sistema Windows.</translation>
-        </message>
-        <message>
-            <source>Start Windows and sign in</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Zaženite Windows in se prijavite</translation>
-        </message>
-        <message>
-            <source>Hold Shift while you choose Shut down</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Držite Shift, medtem ko izberete „Zaustavi“</translation>
-        </message>
-        <message>
-            <source>Start this installer again</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Znova zaženite ta namestitveni program</translation>
-        </message>
-        <message>
             <source>Enough space</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Dovolj prostora</translation>
         </message>
         <message>
             <source>%1 GB free on Windows (C:). Wild OS needs 40 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>Na pogonu Windows (C:) je prostih %1 GB. Wild OS potrebuje 40 GB.</translation>
         </message>
         <message>
             <source>Secure Boot is off</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Varni zagon je izklopljen</translation>
         </message>
         <message>
             <source>Wild OS works either way. You don't need to change it.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>Wild OS deluje v obeh primerih. Tega vam ni treba spreminjati.</translation>
         </message>
         <message>
-            <source>This computer starts in legacy BIOS mode</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
-            <translation>Ta računalnik se zažene v načinu legacy BIOS</translation>
-        </message>
-        <message>
             <source>Wild OS installs this way too. There is nothing to change.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>Wild OS se namesti tudi tako. Ničesar ni treba spreminjati.</translation>
         </message>
         <message>
             <source>Windows (C:) is nearly full</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Pogon Windows (C:) je skoraj poln</translation>
         </message>
         <message>
             <source>Windows has %1 GB free. Wild OS needs 40 GB of it to sit alongside Windows.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>Windows ima %1 GB prostega prostora. Wild OS ga potrebuje 40 GB, da je lahko ob sistemu Windows.</translation>
         </message>
         <message>
-            <source>In Windows, open Settings, then System, then Storage</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>V sistemu Windows odprite Nastavitve, nato „Sistem“ in „Shramba“</translation>
-        </message>
-        <message>
-            <source>Use Cleanup recommendations, or move big files to another drive</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Uporabite „Priporočila za čiščenje“ ali velike datoteke premaknite na drug pogon</translation>
-        </message>
-        <message>
-            <source>Restart into this installer when there is 45 GB free</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Ko je prostih 45 GB, računalnik znova zaženite v ta namestitveni program</translation>
-        </message>
-        <message>
             <source>Your %1 GB disk has room. Wild OS needs 40 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>Na vašem disku velikosti %1 GB je dovolj prostora. Wild OS potrebuje 40 GB.</translation>
         </message>
         <message>
             <source>Not enough space</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Premalo prostora</translation>
         </message>
         <message>
             <source>Wild OS needs a disk of at least 40 GB. The biggest one here has %1 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>Wild OS potrebuje disk velikosti vsaj 40 GB. Največji tukaj ima %1 GB.</translation>
+        </message>
+        <message>
+            <source>Windows' own drive encryption. Suspend it in Windows so its drive can be made smaller.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Lastno šifriranje pogonov sistema Windows. Začasno ga ustavite v sistemu Windows, da bo mogoče njegov pogon zmanjšati.</translation>
+        </message>
+        <message>
+            <source>It keeps Windows half asleep, which can damage files opened from another system.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Windows ohranja v polsnu, kar lahko poškoduje datoteke, odprte iz drugega sistema.</translation>
+        </message>
+        <message>
+            <source>Wild OS works with it, so leave it on.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Wild OS deluje z njim, zato ga pustite vklopljenega.</translation>
+        </message>
+        <message>
+            <source>Keep it plugged in until the install finishes.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Računalnik naj bo priključen na napajanje, dokler se namestitev ne konča.</translation>
+        </message>
+        <message>
+            <source>Its drive is still marked as in use, so it can't be made smaller yet. Shut Windows down properly first.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Njegov pogon je še vedno označen kot v uporabi, zato ga še ni mogoče zmanjšati. Najprej pravilno zaustavite Windows.</translation>
+        </message>
+        <message>
+            <source>This PC starts in legacy BIOS mode</source>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
+            <translation>Ta računalnik se zažene v načinu legacy BIOS</translation>
         </message>
     </context>
     <context>
@@ -1330,16 +1299,8 @@ Ukaz ni vrnil nobenega izhoda.</translation>
             <translation>Zaščitite svoje datoteke</translation>
         </message>
         <message>
-            <source>Wild OS encrypts the whole of its disk space. You will type this password each time the computer starts, before anything else loads.</source>
-            <translation>Wild OS šifrira ves svoj prostor na disku. To geslo boste vnesli ob vsakem zagonu računalnika, preden se naloži karkoli drugega.</translation>
-        </message>
-        <message>
             <source>Disk password</source>
             <translation>Geslo za disk</translation>
-        </message>
-        <message>
-            <source>Use at least 8 characters</source>
-            <translation>Uporabite vsaj 8 znakov</translation>
         </message>
         <message>
             <source>Too short</source>
@@ -1383,24 +1344,40 @@ Ukaz ni vrnil nobenega izhoda.</translation>
             <translation>Ustvari obnovitveni ključ</translation>
         </message>
         <message>
-            <source>A one-off code to save or write down, in case you ever forget the password. Recommended.</source>
-            <translation>Enkratno ustvarjena koda, ki jo shranite ali zapišete, če kdaj pozabite geslo. Priporočeno.</translation>
+            <source>Wild OS locks its part of the disk with a password you type each time the PC starts.</source>
+            <translation>Wild OS svoj del diska zaklene z geslom, ki ga vnesete ob vsakem zagonu računalnika.</translation>
         </message>
         <message>
-            <source>Don't encrypt</source>
-            <translation>Ne šifriraj</translation>
+            <source>Encrypt this disk</source>
+            <translation>Šifriraj ta disk</translation>
         </message>
         <message>
-            <source>Faster to start, but anyone who gets hold of this computer or its disk can read your files. Not recommended.</source>
-            <translation>Hitrejši zagon, vendar lahko vsak, ki pride do tega računalnika ali njegovega diska, bere vaše datoteke. Ni priporočeno.</translation>
+            <source>Recommended. Without the password, nobody can read what is on it.</source>
+            <translation>Priporočeno. Brez gesla nihče ne more prebrati, kar je na njem.</translation>
         </message>
         <message>
-            <source>Your files will not be encrypted. Anyone who has this computer, or takes its disk out, can read them.</source>
-            <translation>Vaše datoteke ne bodo šifrirane. Bere jih lahko vsak, ki ima ta računalnik ali iz njega odstrani disk.</translation>
+            <source>Anyone who has this PC, or takes its disk out, can read your files.</source>
+            <translation>Vsak, ki ima ta računalnik ali iz njega vzame disk, lahko bere vaše datoteke.</translation>
         </message>
         <message>
-            <source>If you lose both the password and the recovery key, nobody can get your files back, not even us. That's what keeps them safe.</source>
-            <translation>Če izgubite tako geslo kot obnovitveni ključ, vaših datotek ne more povrniti nihče, niti mi. Prav zato so varne.</translation>
+            <source>Use at least 8 characters.</source>
+            <translation>Uporabite vsaj 8 znakov.</translation>
+        </message>
+        <message>
+            <source>A spare way in if you forget the password. You save it or write it down at the end.</source>
+            <translation>Rezervni dostop, če pozabite geslo. Na koncu ga shranite ali si ga zapišete.</translation>
+        </message>
+        <message>
+            <source>If you lose both the password and the recovery key, nobody can get your files back, not even us.</source>
+            <translation>Če izgubite geslo in obnovitveni ključ, vaših datotek ne more nihče dobiti nazaj, niti mi.</translation>
+        </message>
+        <message>
+            <source>If you lose the password, nobody can get your files back, not even us.</source>
+            <translation>Če izgubite geslo, vaših datotek ne more nihče dobiti nazaj, niti mi.</translation>
+        </message>
+        <message>
+            <source>You can't turn encryption on later without installing again.</source>
+            <translation>Šifriranja pozneje ni mogoče vklopiti brez ponovne namestitve.</translation>
         </message>
     </context>
     <context>
@@ -1410,24 +1387,8 @@ Ukaz ni vrnil nobenega izhoda.</translation>
             <translation>Wild OS je nameščen</translation>
         </message>
         <message>
-            <source>Restart now. Next you'll create your account and join Wi-Fi.</source>
-            <translation>Znova zaženite zdaj. Nato boste ustvarili račun in se povezali z Wi-Fi.</translation>
-        </message>
-        <message>
-            <source>Remove the USB stick, then restart. Next you'll create your account, join Wi-Fi and bring your files across.</source>
-            <translation>Odstranite ključek USB in znova zaženite. Nato boste ustvarili račun, se povezali z Wi-Fi in prenesli svoje datoteke.</translation>
-        </message>
-        <message>
-            <source>Remove the USB stick, then restart. Next you'll create your account and join Wi-Fi.</source>
-            <translation>Odstranite ključek USB in znova zaženite. Nato boste ustvarili račun in se povezali z Wi-Fi.</translation>
-        </message>
-        <message>
             <source>Your recovery key</source>
             <translation>Vaš obnovitveni ključ</translation>
-        </message>
-        <message>
-            <source>It unlocks the disk if you forget your disk password. This is the only time it is shown, and it is not kept on this computer.</source>
-            <translation>Odklene disk, če pozabite geslo za disk. Prikazan je samo zdaj in ni shranjen v tem računalniku.</translation>
         </message>
         <message>
             <source>Save to a USB stick</source>
@@ -1438,42 +1399,8 @@ Ukaz ni vrnil nobenega izhoda.</translation>
             <translation>Imam ga zapisanega</translation>
         </message>
         <message>
-            <source>Plug in a USB stick, then press Look again.</source>
-            <translation>Vstavite ključek USB in pritisnite „Poišči znova“.</translation>
-        </message>
-        <message>
-            <source>Save it on:</source>
-            <extracomment>Followed by a button for each USB drive.</extracomment>
-            <translation>Shrani na:</translation>
-        </message>
-        <message>
-            <source>%1 (%2)</source>
-            <extracomment>The name of a USB drive and its size.</extracomment>
-            <translation>%1 (%2)</translation>
-        </message>
-        <message>
             <source>Look again</source>
             <translation>Poišči znova</translation>
-        </message>
-        <message>
-            <source>Cancel</source>
-            <translation>Prekliči</translation>
-        </message>
-        <message>
-            <source>When the computer starts you'll see a menu to choose Wild OS or Windows.</source>
-            <translation>Ob zagonu računalnika boste videli meni za izbiro med Wild OS in Windows.</translation>
-        </message>
-        <message>
-            <source>When the computer starts you'll see a menu to choose Wild OS or your other system.</source>
-            <translation>Ob zagonu računalnika boste videli meni za izbiro med Wild OS in vašim drugim sistemom.</translation>
-        </message>
-        <message>
-            <source>You wrote down your recovery key. Keep it somewhere other than this computer.</source>
-            <translation>Obnovitveni ključ imate zapisan. Hranite ga drugje, ne pri tem računalniku.</translation>
-        </message>
-        <message>
-            <source>Your recovery key was saved. Keep it somewhere other than this computer.</source>
-            <translation>Obnovitveni ključ je shranjen. Hranite ga drugje, ne pri tem računalniku.</translation>
         </message>
         <message>
             <source>The recovery key could not be added, so only your disk password unlocks the disk.</source>
@@ -1484,12 +1411,109 @@ Ukaz ni vrnil nobenega izhoda.</translation>
             <translation>Namestitev se ni dokončala</translation>
         </message>
         <message>
-            <source>Something went wrong partway through. The details below show where it stopped.</source>
-            <translation>Med namestitvijo je šlo nekaj narobe. Spodnje podrobnosti kažejo, kje se je ustavila.</translation>
+            <source>One thing before you restart. Keep this key somewhere other than this PC.</source>
+            <translation>Še nekaj pred ponovnim zagonom. Ta ključ hranite nekje drugje, ne v tem računalniku.</translation>
         </message>
         <message>
-            <source>A full log is saved as installation.log in the live session's Home folder.</source>
-            <translation>Celoten dnevnik je shranjen kot installation.log v domači mapi žive seje.</translation>
+            <source>Restart now. Next you create your account and join Wi-Fi.</source>
+            <translation>Zdaj znova zaženite računalnik. Nato ustvarite račun in se povežete z omrežjem Wi-Fi.</translation>
+        </message>
+        <message>
+            <source>Take the USB stick out, then restart. Next you create your account, join Wi-Fi and bring your files across.</source>
+            <translation>Odstranite ključek USB in znova zaženite računalnik. Nato ustvarite račun, se povežete z omrežjem Wi-Fi in prenesete svoje datoteke.</translation>
+        </message>
+        <message>
+            <source>Take the USB stick out, then restart. Next you create your account and join Wi-Fi.</source>
+            <translation>Odstranite ključek USB in znova zaženite računalnik. Nato ustvarite račun in se povežete z omrežjem Wi-Fi.</translation>
+        </message>
+        <message>
+            <source>It unlocks the disk if you forget your password. This is the only time it is shown.</source>
+            <translation>Odklene disk, če pozabite geslo. Prikazan je samo tokrat.</translation>
+        </message>
+        <message>
+            <source>%1, plugged in</source>
+            <extracomment>Beside the name of a USB stick. %1 is its size.</extracomment>
+            <translation>%1, priključen</translation>
+        </message>
+        <message>
+            <source>Save here</source>
+            <translation>Shrani sem</translation>
+        </message>
+        <message>
+            <source>No USB stick found</source>
+            <translation>Ni najdenega ključka USB</translation>
+        </message>
+        <message>
+            <source>Plug one in, other than the one Wild OS is on, then press Look again.</source>
+            <translation>Priključite drug ključek USB, ne tistega s sistemom Wild OS, in pritisnite „Poišči znova“.</translation>
+        </message>
+        <message>
+            <source>You wrote down your recovery key.</source>
+            <translation>Obnovitveni ključ ste si zapisali.</translation>
+        </message>
+        <message>
+            <source>Your recovery key was saved to the USB stick.</source>
+            <translation>Obnovitveni ključ je shranjen na ključek USB.</translation>
+        </message>
+        <message>
+            <source>When the PC starts, a menu lets you choose Wild OS or Windows.</source>
+            <translation>Ob zagonu računalnika lahko v meniju izberete Wild OS ali Windows.</translation>
+        </message>
+        <message>
+            <source>When the PC starts, a menu lets you choose Wild OS or your other system.</source>
+            <translation>Ob zagonu računalnika lahko v meniju izberete Wild OS ali drugi sistem.</translation>
+        </message>
+        <message>
+            <source>It stopped while preparing the disk. Nothing was added to the start-up menu.</source>
+            <translation>Namestitev se je ustavila med pripravo diska. V zagonski meni ni bilo nič dodano.</translation>
+        </message>
+        <message>
+            <source>It stopped while locking the disk with your password. Nothing was added to the start-up menu.</source>
+            <translation>Namestitev se je ustavila med zaklepanjem diska z vašim geslom. V zagonski meni ni bilo nič dodano.</translation>
+        </message>
+        <message>
+            <source>It stopped while copying system files. Nothing was added to the start-up menu.</source>
+            <translation>Namestitev se je ustavila med kopiranjem sistemskih datotek. V zagonski meni ni bilo nič dodano.</translation>
+        </message>
+        <message>
+            <source>It stopped while applying your choices. Nothing was added to the start-up menu.</source>
+            <translation>Namestitev se je ustavila med uveljavljanjem vaših izbir. V zagonski meni ni bilo nič dodano.</translation>
+        </message>
+        <message>
+            <source>It stopped while setting up the start-up menu.</source>
+            <translation>Namestitev se je ustavila med nastavljanjem zagonskega menija.</translation>
+        </message>
+        <message>
+            <source>What went wrong</source>
+            <translation>Kaj je šlo narobe</translation>
+        </message>
+        <message>
+            <source>What to try</source>
+            <translation>Kaj poskusiti</translation>
+        </message>
+        <message>
+            <source>Use a different USB port, or make the stick again on another computer, then start over.</source>
+            <translation>Uporabite druga vrata USB ali znova pripravite ključek v drugem računalniku, nato začnite znova.</translation>
+        </message>
+        <message>
+            <source>Start over. If it stops in the same place, ask for help at wildos.io and send the log.</source>
+            <translation>Začnite znova. Če se ustavi na istem mestu, prosite za pomoč na wildos.io in pošljite dnevnik.</translation>
+        </message>
+        <message>
+            <source>Full details</source>
+            <translation>Vse podrobnosti</translation>
+        </message>
+        <message>
+            <source>Saved as installation.log in the Home folder of this session.</source>
+            <translation>Shranjeno kot installation.log v domači mapi te seje.</translation>
+        </message>
+        <message>
+            <source>The log says what the installer did, step by step.</source>
+            <translation>Dnevnik korak za korakom opisuje, kaj je naredil namestitveni program.</translation>
+        </message>
+        <message>
+            <source>Open the log</source>
+            <translation>Odpri dnevnik</translation>
         </message>
     </context>
     <context>
@@ -1551,41 +1575,49 @@ Ukaz ni vrnil nobenega izhoda.</translation>
     <context>
         <name>keyboardq</name>
         <message>
-            <source>Choose your keyboard</source>
-            <translation>Izberite tipkovnico</translation>
-        </message>
-        <message>
-            <source>We picked this from your language. Try typing below to check it matches the keys on your keyboard.</source>
-            <translation>To smo izbrali glede na vaš jezik. Poskusite tipkati spodaj in preverite, ali se ujema s tipkami na vaši tipkovnici.</translation>
-        </message>
-        <message>
-            <source>Detected from your language</source>
-            <translation>Zaznano glede na vaš jezik</translation>
-        </message>
-        <message>
-            <source>For Apple keyboards</source>
-            <translation>Za tipkovnice Apple</translation>
-        </message>
-        <message>
             <source>Search layouts</source>
             <translation>Iskanje razporeditev</translation>
-        </message>
-        <message>
-            <source>Search keyboard layouts</source>
-            <translation>Iskanje razporeditev tipkovnice</translation>
         </message>
         <message>
             <source>No layout matches "%1"</source>
             <translation>Nobena razporeditev se ne ujema z „%1“</translation>
         </message>
         <message>
-            <source>Try it</source>
-            <translation>Preskusite</translation>
+            <source>Choose your language and keyboard</source>
+            <translation>Izberite jezik in tipkovnico</translation>
         </message>
         <message>
-            <source>Type here, for example %1</source>
+            <source>Wild OS uses these from now on, and after it is installed.</source>
+            <translation>Wild OS ju uporablja od zdaj naprej, tudi po namestitvi.</translation>
+        </message>
+        <message>
+            <source>Language</source>
+            <translation>Jezik</translation>
+        </message>
+        <message>
+            <source>Search languages</source>
+            <translation>Iskanje jezikov</translation>
+        </message>
+        <message>
+            <source>No language matches "%1"</source>
+            <translation>Noben jezik se ne ujema z „%1“</translation>
+        </message>
+        <message>
+            <source>Keyboard</source>
+            <translation>Tipkovnica</translation>
+        </message>
+        <message>
+            <source>Try your keys</source>
+            <translation>Preskusite tipke</translation>
+        </message>
+        <message>
+            <source>Type a few letters and symbols, for example %1</source>
             <extracomment>%1 is a few characters whose keys differ between layouts.</extracomment>
-            <translation>Tipkajte tukaj, na primer %1</translation>
+            <translation>Vnesite nekaj črk in simbolov, na primer %1</translation>
+        </message>
+        <message>
+            <source>Your disk password is typed with this keyboard, so check the symbols you use in it.</source>
+            <translation>Geslo za disk se vnaša s to tipkovnico, zato preverite simbole, ki jih uporabljate v njem.</translation>
         </message>
     </context>
     <context>
@@ -1595,21 +1627,8 @@ Ukaz ni vrnil nobenega izhoda.</translation>
             <translation>Prosto programje, brez garancije</translation>
         </message>
         <message>
-            <source>Wild OS is free and open source. Please read what that means before you install it.</source>
-            <translation>Wild OS je prost in ima odprto kodo. Preden ga namestite, preberite, kaj to pomeni.</translation>
-        </message>
-        <message>
-            <source>Language, %1</source>
-            <extracomment>Read out by a screen reader for the button that changes the language; %1 is the one in use.</extracomment>
-            <translation>Jezik, %1</translation>
-        </message>
-        <message>
             <source>Yours to use, copy, change and share</source>
             <translation>Lahko ga uporabljate, kopirate, spreminjate in delite</translation>
-        </message>
-        <message>
-            <source>Wild OS is released under the GNU General Public License, version 3 or later. There is no fee and no account.</source>
-            <translation>Wild OS je izdan pod Splošnim dovoljenjem GNU, različica 3 ali novejša. Brez plačila in brez računa.</translation>
         </message>
         <message>
             <source>It comes as it is, with no warranty</source>
@@ -1624,10 +1643,6 @@ Ukaz ni vrnil nobenega izhoda.</translation>
             <translation>Ljudje, ki ga izdelujejo, niso odgovorni</translation>
         </message>
         <message>
-            <source>If something goes wrong, including lost files, lost work or a PC that will not start, the Wild OS project and its contributors are not responsible, as far as the law allows.</source>
-            <translation>Če gre kaj narobe, vključno z izgubljenimi datotekami, izgubljenim delom ali računalnikom, ki se ne zažene, projekt Wild OS in njegovi sodelavci za to niso odgovorni, kolikor to dopušča zakon.</translation>
-        </message>
-        <message>
             <source>Back up before you carry on</source>
             <translation>Pred nadaljevanjem naredite varnostno kopijo</translation>
         </message>
@@ -1640,12 +1655,24 @@ Ukaz ni vrnil nobenega izhoda.</translation>
             <translation>Preberi celotno licenco</translation>
         </message>
         <message>
-            <source>Other software keeps its own terms: Brave, hardware drivers and anything you add from the Store. Windows mode needs your own Windows licence and Microsoft's terms.</source>
-            <translation>Druga programska oprema ohrani svoje pogoje: Brave, gonilniki strojne opreme in vse, kar dodate iz trgovine Store. Način Windows zahteva vašo lastno licenco za Windows in zanj veljajo Microsoftovi pogoji.</translation>
+            <source>Wild OS is free and open source. Here is what that means before you install it.</source>
+            <translation>Wild OS je brezplačen in odprtokoden. Preden ga namestite, preberite, kaj to pomeni.</translation>
         </message>
         <message>
-            <source>I have read this. I accept that Wild OS comes with no warranty and that I install it at my own risk.</source>
-            <translation>To sem prebral(a). Sprejemam, da je Wild OS brez garancije in da ga nameščam na lastno odgovornost.</translation>
+            <source>Released under the GNU General Public License, version 3 or later. No fee and no account.</source>
+            <translation>Izdan pod licenco GNU General Public License, različica 3 ali novejša. Brez plačila in brez računa.</translation>
+        </message>
+        <message>
+            <source>If files or work are lost or a PC will not start, the project and its contributors are not responsible, as far as the law allows.</source>
+            <translation>Če se izgubijo datoteke ali delo ali se računalnik ne zažene, projekt in njegovi sodelavci niso odgovorni, kolikor to dovoljuje zakon.</translation>
+        </message>
+        <message>
+            <source>I accept that Wild OS comes with no warranty and that I install it at my own risk.</source>
+            <translation>Sprejemam, da je Wild OS brez garancije in da ga nameščam na lastno odgovornost.</translation>
+        </message>
+        <message>
+            <source>Other software keeps its own terms: Brave, hardware drivers and anything you add from the Store. Windows programs need your own Windows licence and Microsoft's terms.</source>
+            <translation>Druga programska oprema ima svoje pogoje: Brave, gonilniki strojne opreme in vse, kar dodate iz Store. Programi za Windows potrebujejo vašo lastno licenco za Windows in Microsoftove pogoje.</translation>
         </message>
     </context>
     <context>
@@ -1687,10 +1714,6 @@ Ukaz ni vrnil nobenega izhoda.</translation>
             <translation>Aplikacije</translation>
         </message>
         <message>
-            <source>A few questions. Any answer can be changed later in Settings.</source>
-            <translation>Nekaj vprašanj. Vsak odgovor lahko pozneje spremenite v Nastavitvah.</translation>
-        </message>
-        <message>
             <source>A real copy of Windows runs out of sight. Its programs appear in Start like any other app.</source>
             <translation>Prava kopija sistema Windows deluje skrito v ozadju. Njeni programi se v meniju Začetek prikažejo kot vsaka druga aplikacija.</translation>
         </message>
@@ -1699,24 +1722,12 @@ Ukaz ni vrnil nobenega izhoda.</translation>
             <translation>Izberite, od kod so vaše igre. Wild OS namesti te trgovine in vklopi, kar potrebujejo.</translation>
         </message>
         <message>
-            <source>Untick anything you don't want. It all stays in the Store.</source>
-            <translation>Počistite polja pri vsem, česar ne želite. Vse ostane na voljo v trgovini Store.</translation>
-        </message>
-        <message>
             <source>Do you want to run Windows programs?</source>
             <translation>Želite uporabljati programe za Windows?</translation>
         </message>
         <message>
-            <source>Microsoft Office and other Windows programs open beside your other apps, using a real copy of Windows kept in the background.</source>
-            <translation>Microsoft Office in drugi programi za Windows se odpirajo ob drugih aplikacijah, saj v ozadju deluje prava kopija sistema Windows.</translation>
-        </message>
-        <message>
             <source>This PC has %1 GB of memory and this needs 8 GB, so it can't be turned on here.</source>
             <translation>Ta računalnik ima %1 GB pomnilnika, potrebnih pa je 8 GB, zato tega tukaj ni mogoče vklopiti.</translation>
-        </message>
-        <message>
-            <source>Takes about 45 GB of disk, 8 GB of memory and a Windows 11 Pro licence.</source>
-            <translation>Potrebuje približno 45 GB prostora na disku, 8 GB pomnilnika in licenco za Windows 11 Pro.</translation>
         </message>
         <message>
             <source>Do you want to play games?</source>
@@ -1727,36 +1738,12 @@ Ukaz ni vrnil nobenega izhoda.</translation>
             <translation>Ta računalnik pripravi za Steam. Večina iger za Windows tukaj deluje brez sistema Windows.</translation>
         </message>
         <message>
-            <source>Takes a few minutes after install, plus disk space for the games.</source>
-            <translation>Po namestitvi traja nekaj minut, igre pa potrebujejo še prostor na disku.</translation>
-        </message>
-        <message>
-            <source>Do you want the Wild OS apps?</source>
-            <translation>Želite aplikacije Wild OS?</translation>
-        </message>
-        <message>
-            <source>Wild OS comes with its own office apps: Write for documents, Tables for spreadsheets and Slides for presentations, plus Mail, Calendar and Notes. Music, Videos, PDF and Capture come either way.</source>
-            <translation>Wild OS ima svoje pisarniške aplikacije: Write za dokumente, Tables za preglednice in Slides za predstavitve, poleg tega pa še Pošto, Koledar in Opombe. Glasba, Videoposnetki, PDF in Capture so vključeni v vsakem primeru.</translation>
-        </message>
-        <message>
-            <source>Yes, all of them</source>
-            <translation>Da, vse</translation>
-        </message>
-        <message>
             <source>Let me choose</source>
             <translation>Naj izberem</translation>
         </message>
         <message>
-            <source>No, keep it bare</source>
-            <translation>Ne, samo osnovno</translation>
-        </message>
-        <message>
             <source>Which browser do you want?</source>
             <translation>Kateri brskalnik želite?</translation>
-        </message>
-        <message>
-            <source>Brave is built in and blocks adverts and trackers. Any other is installed when you first sign in and becomes your default.</source>
-            <translation>Brave je že vključen ter blokira oglase in sledilnike. Vsak drug se namesti ob prvi prijavi in postane privzeti brskalnik.</translation>
         </message>
         <message>
             <source>How should Wild OS run?</source>
@@ -1803,10 +1790,6 @@ Ukaz ni vrnil nobenega izhoda.</translation>
             <translation>Izklopljena v vdelani programski opremi tega računalnika. Najprej jo je treba vklopiti, kar traja minuto.</translation>
         </message>
         <message>
-            <source>Show me how</source>
-            <translation>Pokaži, kako</translation>
-        </message>
-        <message>
             <source>Windows licence</source>
             <translation>Licenca za Windows</translation>
         </message>
@@ -1821,18 +1804,6 @@ Ukaz ni vrnil nobenega izhoda.</translation>
         <message>
             <source>This PC came with a Windows licence, so it is used. If it is for Windows Home, you will be asked for a Windows 11 Pro key during setup.</source>
             <translation>Ta računalnik je bil dobavljen z licenco za Windows, zato se uporabi ta. Če je za Windows Home, boste morali med nastavitvijo vnesti ključ za Windows 11 Pro.</translation>
-        </message>
-        <message>
-            <source>No Windows licence was found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
-            <translation>V tem računalniku ni bilo mogoče najti licence za Windows. Med nastavitvijo boste morali vnesti ključ za Windows 11 Pro.</translation>
-        </message>
-        <message>
-            <source>Disk space</source>
-            <translation>Prostor na disku</translation>
-        </message>
-        <message>
-            <source>About 45 GB, so give Wild OS at least 85 GB when you choose where to install.</source>
-            <translation>Približno 45 GB, zato sistemu Wild OS pri izbiri mesta namestitve dodelite vsaj 85 GB.</translation>
         </message>
         <message>
             <source>Your choices</source>
@@ -1867,20 +1838,8 @@ Ukaz ni vrnil nobenega izhoda.</translation>
             <translation>Zaženem pozneje</translation>
         </message>
         <message>
-            <source>I accept Microsoft's licence terms for Windows 11</source>
-            <translation>Sprejemam Microsoftove licenčne pogoje za Windows 11</translation>
-        </message>
-        <message>
             <source>I accept Microsoft's licence terms for %1</source>
             <translation>Sprejemam Microsoftove licenčne pogoje za %1</translation>
-        </message>
-        <message>
-            <source>Where do you get your games?</source>
-            <translation>Od kod so vaše igre?</translation>
-        </message>
-        <message>
-            <source>Steam</source>
-            <translation>Steam</translation>
         </message>
         <message>
             <source>The biggest store. Most Windows games on it run here as they are.</source>
@@ -1895,14 +1854,6 @@ Ukaz ni vrnil nobenega izhoda.</translation>
             <translation>Oboje na enem mestu, v aplikaciji Heroic.</translation>
         </message>
         <message>
-            <source>Do you play online games with anti-cheat?</source>
-            <translation>Igrate spletne igre z zaščito anti-cheat?</translation>
-        </message>
-        <message>
-            <source>Some multiplayer games only start on a PC that can prove it hasn't been tampered with. Saying yes gets this PC ready for them.</source>
-            <translation>Nekatere igre za več igralcev se zaženejo samo v računalniku, ki lahko dokaže, da vanj ni nihče posegal. Če izberete da, se ta računalnik pripravi nanje.</translation>
-        </message>
-        <message>
             <source>Started the modern way</source>
             <translation>Zagnano na sodoben način</translation>
         </message>
@@ -1913,10 +1864,6 @@ Ukaz ni vrnil nobenega izhoda.</translation>
         <message>
             <source>This installer was started in UEFI mode.</source>
             <translation>Ta namestitveni program je bil zagnan v načinu UEFI.</translation>
-        </message>
-        <message>
-            <source>This installer was started in legacy mode, where anti-cheat can never work. Restart it in UEFI mode first.</source>
-            <translation>Ta namestitveni program je bil zagnan v načinu legacy, v katerem anti-cheat nikoli ne more delovati. Najprej ga znova zaženite v načinu UEFI.</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -1939,16 +1886,98 @@ Ukaz ni vrnil nobenega izhoda.</translation>
             <translation>Te igre potrebujejo čip TPM 2.0, ki ga ta računalnik nima.</translation>
         </message>
         <message>
-            <source>Turned on for you: 32-bit support, which Steam and many games need.</source>
-            <translation>Vklopljeno za vas: podpora za 32-bitne aplikacije, ki jo potrebujejo Steam in številne igre.</translation>
-        </message>
-        <message>
             <source>No</source>
             <translation>Ne</translation>
         </message>
         <message>
             <source>Yes</source>
             <translation>Da</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Dokumenti</translation>
+        </message>
+        <message>
+            <source>Spreadsheets</source>
+            <translation>Preglednice</translation>
+        </message>
+        <message>
+            <source>Presentations</source>
+            <translation>Predstavitve</translation>
+        </message>
+        <message>
+            <source>Email, events, people and tasks</source>
+            <translation>E-pošta, dogodki, osebe in opravila</translation>
+        </message>
+        <message>
+            <source>Quick notes and lists</source>
+            <translation>Hitre opombe in seznami</translation>
+        </message>
+        <message>
+            <source>Five questions. Any answer can be changed later in Settings.</source>
+            <translation>Pet vprašanj. Vsak odgovor lahko pozneje spremenite v Nastavitvah.</translation>
+        </message>
+        <message>
+            <source>Turn off anything you don't want. It all stays in the Store.</source>
+            <translation>Izklopite, česar ne želite. Vse ostane na voljo v Store.</translation>
+        </message>
+        <message>
+            <source>Such as Microsoft Office, using a real copy of Windows in the background. Takes 45 GB of disk and a Windows 11 Pro licence.</source>
+            <translation>Na primer Microsoft Office, s pravo kopijo sistema Windows v ozadju. Zasede 45 GB diska in potrebuje licenco za Windows 11 Pro.</translation>
+        </message>
+        <message>
+            <source>Do you want the Wild OS office apps?</source>
+            <translation>Želite pisarniške aplikacije Wild OS?</translation>
+        </message>
+        <message>
+            <source>Write, Tables, Slides, Mail and Calendar, and Notes. Music, Videos, PDF and Capture come either way.</source>
+            <translation>Write, Tables, Slides, Pošta in Koledar ter Opombe. Glasba, Videoposnetki, PDF in Capture se namestijo v vsakem primeru.</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <extracomment>The choices beside "Do you want the Wild OS office apps?"</extracomment>
+            <translation>Vse</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <extracomment>One of the choices beside "Do you want the Wild OS office apps?"</extracomment>
+            <translation>Brez</translation>
+        </message>
+        <message>
+            <source>Brave is built in and blocks adverts and trackers.</source>
+            <translation>Brave je vgrajen in blokira oglase in sledilnike.</translation>
+        </message>
+        <message>
+            <source>%1 is installed when you first sign in and becomes your default.</source>
+            <translation>%1 se namesti ob prvi prijavi in postane privzeti brskalnik.</translation>
+        </message>
+        <message>
+            <source>None found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>V tem računalniku ni najdena nobena. Med nastavitvijo boste morali vnesti ključ za Windows 11 Pro.</translation>
+        </message>
+        <message>
+            <source>Read Microsoft's terms</source>
+            <translation>Preberi Microsoftove pogoje</translation>
+        </message>
+        <message>
+            <source>Online games with anti-cheat</source>
+            <translation>Spletne igre z anti-cheat</translation>
+        </message>
+        <message>
+            <source>Some only start on a PC that can prove it hasn't been tampered with. This gets it ready for them.</source>
+            <translation>Nekatere se zaženejo samo v računalniku, ki lahko dokaže, da vanj ni nihče nedovoljeno posegal. To ga pripravi nanje.</translation>
+        </message>
+        <message>
+            <source>Can this PC do anti-cheat?</source>
+            <translation>Ali ta računalnik zmore anti-cheat?</translation>
+        </message>
+        <message>
+            <source>Anti-cheat can never work in legacy mode. Restart the installer in UEFI mode first.</source>
+            <translation>Anti-cheat v načinu legacy nikoli ne more delovati. Najprej znova zaženite namestitveni program v načinu UEFI.</translation>
+        </message>
+        <message>
+            <source>32-bit support, which Steam and many games need, is turned on for you.</source>
+            <translation>32-bitna podpora, ki jo potrebujejo Steam in številne igre, se vklopi samodejno.</translation>
         </message>
     </context>
     <context>
@@ -1979,12 +2008,8 @@ Ukaz ni vrnil nobenega izhoda.</translation>
         </message>
         <message>
             <source>Settings</source>
-            <extracomment>A step of the install, not the Settings app: the keyboard, language and time zone.</extracomment>
+            <extracomment>A step of the install, not the Settings app: the language, keyboard and the answers given.</extracomment>
             <translation>Nastavitve</translation>
-        </message>
-        <message>
-            <source>Applying your keyboard, language and time zone</source>
-            <translation>Uveljavljanje tipkovnice, jezika in časovnega pasu</translation>
         </message>
         <message>
             <source>Start-up menu</source>
@@ -2041,46 +2066,6 @@ Ukaz ni vrnil nobenega izhoda.</translation>
             <translation>Potek namestitve</translation>
         </message>
         <message>
-            <source>While you wait</source>
-            <translation>Medtem ko čakate</translation>
-        </message>
-        <message>
-            <source>Secure by default</source>
-            <translation>Varen že od začetka</translation>
-        </message>
-        <message>
-            <source>Your disk is encrypted, and app confinement and kernel hardening are on before you ever sign in.</source>
-            <translation>Vaš disk je šifriran, omejevanje aplikacij in utrditev jedra pa sta vklopljena, še preden se prijavite.</translation>
-        </message>
-        <message>
-            <source>App confinement and kernel hardening are on before you ever sign in. There is nothing to set up.</source>
-            <translation>Omejevanje aplikacij in utrditev jedra sta vklopljena, še preden se prijavite. Ničesar ni treba nastaviti.</translation>
-        </message>
-        <message>
-            <source>Runs Windows apps</source>
-            <translation>Izvaja aplikacije za Windows</translation>
-        </message>
-        <message>
-            <source>Double-click a Windows installer and Wild OS builds a sandbox for it.</source>
-            <translation>Dvokliknite namestitveni program za Windows in Wild OS zanj ustvari peskovnik.</translation>
-        </message>
-        <message>
-            <source>Your files come too</source>
-            <translation>Tudi vaše datoteke gredo z vami</translation>
-        </message>
-        <message>
-            <source>After the restart you can copy documents, photos and bookmarks across from Windows.</source>
-            <translation>Po vnovičnem zagonu lahko iz sistema Windows kopirate dokumente, fotografije in zaznamke.</translation>
-        </message>
-        <message>
-            <source>After the restart you can bring documents, photos and bookmarks across from a USB drive or your old computer.</source>
-            <translation>Po vnovičnem zagonu lahko prenesete dokumente, fotografije in zaznamke s pogona USB ali starega računalnika.</translation>
-        </message>
-        <message>
-            <source>What's happening</source>
-            <translation>Kaj se dogaja</translation>
-        </message>
-        <message>
             <source>Off</source>
             <extracomment>Under the "Encryption" step of the install: it was skipped.</extracomment>
             <translation>Izklopljeno</translation>
@@ -2105,17 +2090,40 @@ Ukaz ni vrnil nobenega izhoda.</translation>
             <extracomment>Under the step that comes after the one the install is at.</extracomment>
             <translation>Naslednje</translation>
         </message>
+        <message>
+            <source>Applying your language, keyboard and choices</source>
+            <translation>Uveljavljanje jezika, tipkovnice in vaših izbir</translation>
+        </message>
+        <message>
+            <source>Everything starts here</source>
+            <translation>Vse se začne tukaj</translation>
+        </message>
+        <message>
+            <source>Press the Windows key and type. Start finds apps, files and settings on this PC, and nothing you type leaves it.</source>
+            <translation>Pritisnite tipko Windows in začnite tipkati. Začetek najde aplikacije, datoteke in nastavitve v tem računalniku in nič, kar vnesete, ga ne zapusti.</translation>
+        </message>
+        <message>
+            <source>Mail and calendar, built in</source>
+            <translation>Vgrajena pošta in koledar</translation>
+        </message>
+        <message>
+            <source>Add your email accounts once and your messages, events and people are together.</source>
+            <translation>Enkrat dodajte svoje e-poštne račune in sporočila, dogodki in osebe bodo na enem mestu.</translation>
+        </message>
+        <message>
+            <source>Open the files you have</source>
+            <translation>Odprite datoteke, ki jih imate</translation>
+        </message>
+        <message>
+            <source>Tables, Write and Slides open and save Excel, Word and PowerPoint files.</source>
+            <translation>Tables, Write in Slides odpirajo in shranjujejo datoteke programov Excel, Word in PowerPoint.</translation>
+        </message>
     </context>
     <context>
         <name>summaryq</name>
         <message>
-            <source>this disk, %1</source>
-            <extracomment>Takes the place of %1 in "Alongside Windows on %1", "In place of Windows on %1", "The whole of %1" and "Partitions you set up on %1". Its own %1 is a size such as 500 GB.</extracomment>
-            <translation>ta disk, %1</translation>
-        </message>
-        <message>
             <source>%1, %2</source>
-            <extracomment>The name of a disk and its size. It takes the place of %1 in "Alongside Windows on %1" and the like.</extracomment>
+            <extracomment>The name of a disk and its size.</extracomment>
             <translation>%1, %2</translation>
         </message>
         <message>
@@ -2123,17 +2131,9 @@ Ukaz ni vrnil nobenega izhoda.</translation>
             <translation>Pripravljeno za namestitev</translation>
         </message>
         <message>
-            <source>Check everything below. This is the last step before anything on your disk changes.</source>
-            <translation>Preverite vse spodaj. To je zadnji korak, preden se na disku karkoli spremeni.</translation>
-        </message>
-        <message>
             <source>%1 GB</source>
             <extracomment>A size. GB as people write it: Go in French, for instance.</extracomment>
             <translation>%1 GB</translation>
-        </message>
-        <message>
-            <source>%1, encrypted with your disk password</source>
-            <translation>%1, šifrirano z vašim geslom za disk</translation>
         </message>
         <message>
             <source>%1, not encrypted</source>
@@ -2145,28 +2145,8 @@ Ukaz ni vrnil nobenega izhoda.</translation>
             <translation>Kam</translation>
         </message>
         <message>
-            <source>Alongside Windows on %1</source>
-            <translation>Ob sistemu Windows (%1)</translation>
-        </message>
-        <message>
-            <source>Alongside the other system on %1</source>
-            <translation>Ob drugem sistemu (%1)</translation>
-        </message>
-        <message>
-            <source>Windows</source>
-            <translation>Windows</translation>
-        </message>
-        <message>
             <source>Other system</source>
             <translation>Drugi sistem</translation>
-        </message>
-        <message>
-            <source>Shrinks to %1. Its files and programs stay exactly as they are.</source>
-            <translation>Zmanjša se na %1. Njegove datoteke in programi ostanejo natanko taki, kot so.</translation>
-        </message>
-        <message>
-            <source>Wild OS</source>
-            <translation>Wild OS</translation>
         </message>
         <message>
             <source>Will erase</source>
@@ -2178,66 +2158,13 @@ Ukaz ni vrnil nobenega izhoda.</translation>
             <translation>Nič</translation>
         </message>
         <message>
-            <source>In place of Windows on %1</source>
-            <translation>Namesto sistema Windows (%1)</translation>
-        </message>
-        <message>
-            <source>The whole of %1</source>
-            <translation>Celoten disk (%1)</translation>
-        </message>
-        <message>
-            <source>Erased, with all its files and programs.</source>
-            <translation>Izbrisano bo z vsemi datotekami in programi vred.</translation>
-        </message>
-        <message>
             <source>Everything on this disk</source>
             <translation>Vse na tem disku</translation>
-        </message>
-        <message>
-            <source>Partitions you set up on %1</source>
-            <translation>Particije, ki ste jih nastavili (%1)</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>Tipkovnica</translation>
-        </message>
-        <message>
-            <source>Windows %1</source>
-            <extracomment>%1 is a size. Shown in a bar that draws how the disk is shared.</extracomment>
-            <translation>Windows %1</translation>
-        </message>
-        <message>
-            <source>Other system %1</source>
-            <translation>Drugi sistem %1</translation>
-        </message>
-        <message>
-            <source>Wild OS %1, encrypted</source>
-            <translation>Wild OS %1, šifrirano</translation>
-        </message>
-        <message>
-            <source>Wild OS %1</source>
-            <translation>Wild OS %1</translation>
         </message>
         <message>
             <source>Change</source>
             <extracomment>A link beside a row of the summary, back to where it was chosen.</extracomment>
             <translation>Spremeni</translation>
-        </message>
-        <message>
-            <source>Takes about 10 minutes. Keep the computer plugged in.</source>
-            <translation>Traja približno 10 minut. Računalnik naj ostane priključen na napajanje.</translation>
-        </message>
-        <message>
-            <source>Takes about 10 minutes. Keep the computer plugged in; you can keep using this trial while it installs.</source>
-            <translation>Traja približno 10 minut. Računalnik naj ostane priključen na napajanje; med namestitvijo lahko še naprej uporabljate to preskusno različico.</translation>
-        </message>
-        <message>
-            <source>Steam</source>
-            <translation>Steam</translation>
-        </message>
-        <message>
-            <source>Heroic</source>
-            <translation>Heroic</translation>
         </message>
         <message>
             <source>Anti-cheat</source>
@@ -2248,32 +2175,12 @@ Ukaz ni vrnil nobenega izhoda.</translation>
             <translation>Programi za Windows</translation>
         </message>
         <message>
-            <source>%1 and Music, Videos, PDF and Capture, without the office apps</source>
-            <translation>%1 ter Glasba, Videoposnetki, PDF in Capture, brez pisarniških aplikacij</translation>
-        </message>
-        <message>
             <source>%1 and %2 of the 5 office apps</source>
             <translation>%1 in pisarniške aplikacije (%2 od 5)</translation>
         </message>
         <message>
-            <source>%1 and all the Wild OS apps</source>
-            <translation>%1 in vse aplikacije Wild OS</translation>
-        </message>
-        <message>
             <source>Comes with</source>
             <translation>Vključuje</translation>
-        </message>
-        <message>
-            <source>Runs</source>
-            <translation>Delovanje</translation>
-        </message>
-        <message>
-            <source>Light on memory</source>
-            <translation>Varčno s pomnilnikom</translation>
-        </message>
-        <message>
-            <source>Full experience</source>
-            <translation>Polna izkušnja</translation>
         </message>
         <message>
             <source>After you sign in</source>
@@ -2287,44 +2194,107 @@ Ukaz ni vrnil nobenega izhoda.</translation>
             <source>Nothing more to set up</source>
             <translation>Ničesar več ni treba nastaviti</translation>
         </message>
+        <message>
+            <source>This is the last step before anything on your disk changes.</source>
+            <translation>To je zadnji korak, preden se na disku kar koli spremeni.</translation>
+        </message>
+        <message>
+            <source>%1, without the office apps</source>
+            <translation>%1, brez pisarniških aplikacij</translation>
+        </message>
+        <message>
+            <source>%1 and all the office apps</source>
+            <translation>%1 in vse pisarniške aplikacije</translation>
+        </message>
+        <message>
+            <source>%1, light on memory</source>
+            <extracomment>%1 is what is installed, such as "Brave and all the office apps". "full experience" is how Wild OS runs.</extracomment>
+            <translation>%1, varčno s pomnilnikom</translation>
+        </message>
+        <message>
+            <source>%1, full experience</source>
+            <translation>%1, polna izkušnja</translation>
+        </message>
+        <message>
+            <source>Beside Windows, which shrinks to %1</source>
+            <translation>Ob sistemu Windows, ki se zmanjša na %1</translation>
+        </message>
+        <message>
+            <source>Beside the other system, which shrinks to %1</source>
+            <translation>Ob drugem sistemu, ki se zmanjša na %1</translation>
+        </message>
+        <message>
+            <source>In place of Windows</source>
+            <translation>Namesto sistema Windows</translation>
+        </message>
+        <message>
+            <source>The whole disk</source>
+            <translation>Celoten disk</translation>
+        </message>
+        <message>
+            <source>The partitions you set up</source>
+            <translation>Particije, ki ste jih nastavili</translation>
+        </message>
+        <message>
+            <source>%1, encrypted</source>
+            <extracomment>%1 is where Wild OS goes, such as "In place of Windows".</extracomment>
+            <translation>%1, šifrirana</translation>
+        </message>
+        <message>
+            <source>Including Windows and all its files and programs.</source>
+            <translation>Vključno s sistemom Windows ter vsemi njegovimi datotekami in programi.</translation>
+        </message>
+        <message>
+            <source>Including the other system and all its files.</source>
+            <translation>Vključno z drugim sistemom in vsemi njegovimi datotekami.</translation>
+        </message>
+        <message>
+            <source>Language</source>
+            <translation>Jezik</translation>
+        </message>
+        <message>
+            <source>%1, %2 keyboard</source>
+            <extracomment>The language, then the name of a keyboard layout.</extracomment>
+            <translation>%1, tipkovnica %2</translation>
+        </message>
+        <message>
+            <source>Takes about 10 minutes. Keep the PC plugged in.</source>
+            <translation>Traja približno 10 minut. Računalnik naj bo priključen na napajanje.</translation>
+        </message>
     </context>
     <context>
         <name>welcomeq</name>
         <message>
-            <source>Before we start</source>
-            <translation>Preden začnemo</translation>
-        </message>
-        <message>
             <source>Checking this computer.</source>
             <translation>Preverjanje tega računalnika.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. One thing in Windows needs changing before Wild OS can safely sit alongside it.</source>
-            <translation>Preverili smo ta računalnik. Preden je lahko Wild OS varno ob sistemu Windows, je treba v sistemu Windows spremeniti eno stvar.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Two things in Windows need changing before Wild OS can safely sit alongside it.</source>
-            <translation>Preverili smo ta računalnik. Preden je lahko Wild OS varno ob sistemu Windows, je treba v sistemu Windows spremeniti dve stvari.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Three things in Windows need changing before Wild OS can safely sit alongside it.</source>
-            <translation>Preverili smo ta računalnik. Preden je lahko Wild OS varno ob sistemu Windows, je treba v sistemu Windows spremeniti tri stvari.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. One thing needs your attention.</source>
-            <translation>Preverili smo ta računalnik. Ena stvar zahteva vašo pozornost.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Everything is ready for Wild OS.</source>
-            <translation>Preverili smo ta računalnik. Vse je pripravljeno za Wild OS.</translation>
         </message>
         <message>
             <source>Wild OS cannot be installed on this computer</source>
             <translation>Sistema Wild OS ni mogoče namestiti v ta računalnik</translation>
         </message>
         <message>
-            <source>Show me how</source>
-            <translation>Pokaži, kako</translation>
+            <source>This PC</source>
+            <translation>Ta računalnik</translation>
+        </message>
+        <message>
+            <source>One thing in Windows needs changing before Wild OS can sit beside it. Replacing Windows needs no change.</source>
+            <translation>V sistemu Windows je treba spremeniti eno stvar, preden je lahko Wild OS ob njem. Za zamenjavo sistema Windows ni potrebna nobena sprememba.</translation>
+        </message>
+        <message>
+            <source>Two things in Windows need changing before Wild OS can sit beside it. Replacing Windows needs neither.</source>
+            <translation>V sistemu Windows je treba spremeniti dve stvari, preden je lahko Wild OS ob njem. Za zamenjavo sistema Windows ni potrebna nobena od njiju.</translation>
+        </message>
+        <message>
+            <source>Three things in Windows need changing before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
+            <translation>V sistemu Windows je treba spremeniti tri stvari, preden je lahko Wild OS ob njem. Za zamenjavo sistema Windows ni potrebna nobena od njih.</translation>
+        </message>
+        <message>
+            <source>One thing needs your attention.</source>
+            <translation>Ena stvar potrebuje vašo pozornost.</translation>
+        </message>
+        <message>
+            <source>Everything is ready for Wild OS.</source>
+            <translation>Vse je pripravljeno za Wild OS.</translation>
         </message>
     </context>
 </TS>

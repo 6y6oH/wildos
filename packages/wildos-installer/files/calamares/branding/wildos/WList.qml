@@ -1,146 +1,192 @@
-/* Single-choice list in a card, used for languages, time zones and keyboard
- * layouts. The parent supplies the model and names the roles that hold the
- * visible text; picking a row emits picked(index). Colours, hover and the
- * focus ring are WildOS.UI's, the ring only after the keyboard has been
- * used, as everywhere in Wild OS.
+/* A list to pick one thing from, with a search box over it: languages and
+ * keyboard layouts. The page gives it rows as [{ label, detail }] and says
+ * which is picked; picking one emits picked(index).
+ *
+ * The arrow keys pick as they move, as in a set of radio buttons. A page
+ * whose picks take a moment waits for the last of them (see keyboardq.qml).
  */
 import QtQuick
 import QtQuick.Layouts
+import QtQuick.Templates as T
+import WildOS.Installer
 import WildOS.UI as UI
 
-Rectangle {
-    id: card
+ColumnLayout {
+    id: control
 
-    property alias model: list.model
-    property alias currentIndex: list.currentIndex
-    property alias view: list
-    property string textRole: "label"
-    property string detailRole: ""
+    property string title: ""
+    property string placeholder: ""
+    property string emptyText: ""
+    property alias query: search.text
+    readonly property alias count: list.count
     signal picked(int index)
-    property bool keyboardUsed: false
 
-    radius: UI.Style.radiusMd
-    color: UI.Style.surfaceRaised
-    border.width: 1
-    border.color: UI.Style.borderSubtle
-
-    function roleText(rowModel, role) {
-        if (role === "")
-            return "";
-        // An array's entries are one object each, in modelData.
-        var value = (rowModel.modelData || rowModel)[role];
-        return (value === undefined || value === null) ? "" : String(value);
+    // Takes the place of the rows and keeps the list where it was, so
+    // picking one never makes it jump.
+    function show(rows: var, index: int): void {
+        const y = list.contentY;
+        list.model = rows;
+        list.currentIndex = index;
+        list.forceLayout();
+        list.contentY = Math.max(0, Math.min(y, list.contentHeight - list.height));
+        if (index >= 0)
+            list.positionViewAtIndex(index, ListView.Contain);
+    }
+    function reveal(index: int): void {
+        list.forceLayout();
+        if (index >= 0)
+            list.positionViewAtIndex(index, ListView.Center);
+    }
+    function focusSearch(): void {
+        Installer.focusItem(search);
     }
 
-    ListView {
-        id: list
-        anchors.fill: parent
-        anchors.margins: 6
-        clip: true
-        boundsBehavior: Flickable.StopAtBounds
-        highlightMoveDuration: 0
-        keyNavigationEnabled: true
-        activeFocusOnTab: true
-        currentIndex: -1
-        onCurrentIndexChanged: positionViewAtIndex(currentIndex, ListView.Contain)
+    spacing: 8
 
-        delegate: Rectangle {
-            id: row
-            required property int index
-            required property var model
-            readonly property bool selected: ListView.isCurrentItem
+    WHeading {
+        text: control.title
+    }
 
-            width: ListView.view.width - 10
-            height: 38
-            radius: UI.Style.radiusSm
-            color: selected ? UI.Style.accentSelected
-                            : (hover.containsMouse ? UI.Style.surfaceHover : "transparent")
+    UI.SearchField {
+        id: search
+        Layout.fillWidth: true
+        placeholderText: control.placeholder
+        Accessible.name: control.placeholder
+        // Enter takes the first one found.
+        onAccepted: if (text.length > 0 && list.count > 0) control.picked(0)
+        Keys.onDownPressed: list.forceActiveFocus(Qt.TabFocusReason)
+    }
 
-            RowLayout {
-                anchors.fill: parent
-                anchors.leftMargin: 12
-                anchors.rightMargin: 12
-                spacing: 10
+    Rectangle {
+        Layout.fillWidth: true
+        Layout.fillHeight: true
+        Layout.minimumHeight: 156
+        radius: UI.Style.radiusMd
+        color: UI.Style.surfaceRaised
+        border.width: 1
+        border.color: UI.Style.borderSubtle
 
-                Text {
-                    Layout.fillWidth: true
-                    text: card.roleText(row.model, card.textRole)
-                    // Arabic would otherwise sit at the far end of its row.
-                    horizontalAlignment: Text.AlignLeft
-                    elide: Text.ElideRight
-                    color: UI.Style.ink
-                    font.family: "Albert Sans"
-                    font.pixelSize: 13
-                    font.weight: row.selected ? UI.Style.weightSemiBold : UI.Style.weightRegular
-                }
-                Text {
-                    visible: text !== ""
-                    text: card.roleText(row.model, card.detailRole)
-                    elide: Text.ElideRight
-                    color: UI.Style.inkMuted
-                    font.family: "Albert Sans"
-                    font.pixelSize: 12
-                }
-                Canvas {
-                    Layout.preferredWidth: 14
-                    Layout.preferredHeight: 14
-                    visible: row.selected
-                    onPaint: {
-                        var ctx = getContext("2d");
-                        ctx.reset();
-                        ctx.scale(width / 24, height / 24);
-                        ctx.strokeStyle = UI.Style.accentText;
-                        ctx.lineWidth = 2.6;
-                        ctx.lineCap = "round";
-                        ctx.lineJoin = "round";
-                        ctx.beginPath();
-                        ctx.moveTo(5, 12);
-                        ctx.lineTo(10, 17);
-                        ctx.lineTo(19, 7);
-                        ctx.stroke();
-                    }
-                }
+        UI.Label {
+            anchors.centerIn: parent
+            width: parent.width - 48
+            visible: list.count === 0
+            text: control.emptyText
+            size: 13
+            color: UI.Style.inkMuted
+            horizontalAlignment: Text.AlignHCenter
+            wrapMode: Text.Wrap
+            elide: Text.ElideNone
+        }
+
+        ListView {
+            id: list
+            anchors.fill: parent
+            anchors.margins: 6
+            clip: true
+            boundsBehavior: Flickable.StopAtBounds
+            highlightMoveDuration: 0
+            highlightFollowsCurrentItem: false
+            keyNavigationEnabled: false
+            activeFocusOnTab: true
+            currentIndex: -1
+            Accessible.role: Accessible.List
+            Accessible.name: control.title
+            T.ScrollBar.vertical: UI.ScrollBar {
+                policy: list.contentHeight > list.height ? T.ScrollBar.AlwaysOn : T.ScrollBar.AsNeeded
             }
 
-            MouseArea {
-                id: hover
-                anchors.fill: parent
-                hoverEnabled: true
-                cursorShape: Qt.PointingHandCursor
-                onClicked: {
-                    card.keyboardUsed = false;
-                    list.currentIndex = row.index;
-                    card.picked(row.index);
+            // A plain item does not say how it got the keyboard.
+            property bool byMouse: false
+            onActiveFocusChanged: if (!activeFocus) byMouse = false
+
+            function move(to: int): void {
+                if (count === 0)
+                    return;
+                byMouse = false;
+                const next = Math.max(0, Math.min(count - 1, to));
+                if (next === currentIndex)
+                    return;
+                currentIndex = next;
+                positionViewAtIndex(next, ListView.Contain);
+                control.picked(next);
+            }
+            Keys.onUpPressed: move(currentIndex - 1)
+            Keys.onDownPressed: move(currentIndex + 1)
+            Keys.onPressed: event => {
+                const page = Math.max(1, Math.floor(height / 36) - 1);
+                if (event.key === Qt.Key_PageDown)
+                    move(currentIndex + page);
+                else if (event.key === Qt.Key_PageUp)
+                    move(currentIndex - page);
+                else if (event.key === Qt.Key_Home)
+                    move(0);
+                else if (event.key === Qt.Key_End)
+                    move(count - 1);
+                else
+                    return;
+                event.accepted = true;
+            }
+
+            delegate: Rectangle {
+                id: row
+                required property int index
+                required property var modelData
+                readonly property bool selected: ListView.isCurrentItem
+
+                width: ListView.view.width - (list.contentHeight > list.height ? 10 : 0)
+                // Layout names differ at the end, so a long one is never cut.
+                height: Math.max(36, name.implicitHeight + 14)
+                radius: UI.Style.radiusSm
+                color: selected ? UI.Style.accent : hover.hovered ? UI.Style.surfaceHover : "transparent"
+                Accessible.role: Accessible.RadioButton
+                Accessible.name: modelData.detail ? modelData.label + ", " + modelData.detail : modelData.label
+                Accessible.checkable: true
+                Accessible.checked: selected
+
+                RowLayout {
+                    anchors.fill: parent
+                    anchors.leftMargin: row.modelData.indent ? 26 : 12
+                    anchors.rightMargin: 12
+                    spacing: 10
+
+                    UI.Label {
+                        id: name
+                        Layout.fillWidth: true
+                        text: row.modelData.label
+                        size: 14
+                        wrapMode: Text.Wrap
+                        elide: Text.ElideNone
+                        // Arabic would otherwise sit at the far end of its row.
+                        horizontalAlignment: Text.AlignLeft
+                        font.weight: row.selected ? UI.Style.weightMedium : UI.Style.weightRegular
+                        color: row.selected ? UI.Style.textOnAccent : UI.Style.ink
+                    }
+                    UI.Label {
+                        visible: text !== ""
+                        Layout.maximumWidth: row.width / 2
+                        text: row.modelData.detail || ""
+                        size: 12
+                        color: row.selected ? UI.Style.textOnAccent : UI.Style.inkMuted
+                    }
+                }
+
+                HoverHandler {
+                    id: hover
+                    cursorShape: Qt.PointingHandCursor
+                }
+                TapHandler {
+                    onTapped: {
+                        list.byMouse = true;
+                        list.forceActiveFocus(Qt.MouseFocusReason);
+                        control.picked(row.index);
+                    }
                 }
             }
         }
 
-        Keys.onUpPressed: { card.keyboardUsed = true; decrementCurrentIndex(); card.picked(currentIndex); }
-        Keys.onDownPressed: { card.keyboardUsed = true; incrementCurrentIndex(); card.picked(currentIndex); }
-        onActiveFocusChanged: if (activeFocus && !hoverArea.containsMouse) card.keyboardUsed = true
-    }
-
-    Rectangle {
-        visible: list.contentHeight > list.height
-        anchors.right: parent.right
-        anchors.rightMargin: 3
-        y: list.y + list.visibleArea.yPosition * list.height
-        width: 4
-        height: Math.max(24, list.visibleArea.heightRatio * list.height)
-        radius: 2
-        color: UI.Style.scrollThumb
-    }
-
-    // Tells a Tab into the list from a click into it.
-    MouseArea {
-        id: hoverArea
-        anchors.fill: parent
-        hoverEnabled: true
-        acceptedButtons: Qt.NoButton
-    }
-
-    UI.FocusRing {
-        targetRadius: card.radius
-        visible: list.activeFocus && card.keyboardUsed
+        UI.FocusRing {
+            targetRadius: parent.radius
+            visible: list.activeFocus && !list.byMouse
+        }
     }
 }

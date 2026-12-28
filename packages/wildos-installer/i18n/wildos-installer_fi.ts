@@ -38,24 +38,10 @@ The installer will quit and all changes will be lost.</source>
             <translation>%1 on jo asennettu tälle levylle. Uudelleenasennus korvaa sen ja kaiken muun levyllä.</translation>
         </message>
         <message>
-            <source>%1 is using %2 of its space</source>
-            <extracomment>%1 is the other system (Windows), %2 a size such as 120 GB.</extracomment>
-            <translation>%1 käyttää tilastaan %2</translation>
-        </message>
-        <message>
-            <source>%1, %2</source>
-            <extracomment>%1 is the name of a disk, %2 its size.</extracomment>
-            <translation>%1, %2</translation>
-        </message>
-        <message>
             <source>Bootloader location:</source>
             <comment>@label</comment>
             <extracomment>Wild OS says "Install the boot loader on:" instead. Translate that, not the text above.</extracomment>
             <translation>Asenna käynnistyslatain levylle:</translation>
-        </message>
-        <message>
-            <source>Choose disks and partitions yourself. For experienced users.</source>
-            <translation>Valitse levyt ja osiot itse. Kokeneille käyttäjille.</translation>
         </message>
         <message>
             <source>EFI system partition:</source>
@@ -64,57 +50,9 @@ The installer will quit and all changes will be lost.</source>
             <translation>Käynnistysosio:</translation>
         </message>
         <message>
-            <source>Erases the whole disk, %1 and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>Tyhjentää koko levyn, mukaan lukien %1 ja tiedostosi. Kopioi ensin kaikki säilytettävä turvalliseen paikkaan.</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk, the %1 already on it and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>Tyhjentää koko levyn, mukaan lukien sillä jo oleva %1 ja tiedostosi. Kopioi ensin kaikki säilytettävä turvalliseen paikkaan.</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk, the other systems and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>Tyhjentää koko levyn, mukaan lukien muut järjestelmät ja tiedostosi. Kopioi ensin kaikki säilytettävä turvalliseen paikkaan.</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk. Copy anything you want to keep somewhere safe first.</source>
-            <translation>Tyhjentää koko levyn. Kopioi ensin kaikki säilytettävä turvalliseen paikkaan.</translation>
-        </message>
-        <message>
-            <source>Install alongside %1</source>
-            <translation>Säilytä %1 ja asenna rinnalle</translation>
-        </message>
-        <message>
-            <source>Install alongside the other systems</source>
-            <translation>Säilytä muut järjestelmät ja asenna rinnalle</translation>
-        </message>
-        <message>
-            <source>Keeps %1 and all your files. Drag the divider to share the space.</source>
-            <translation>%1 ja kaikki tiedostosi säilyvät. Jaa tila vetämällä jakajaa.</translation>
-        </message>
-        <message>
-            <source>Keeps them and all your files. Drag the divider to share the space.</source>
-            <translation>Ne ja kaikki tiedostosi säilyvät. Jaa tila vetämällä jakajaa.</translation>
-        </message>
-        <message>
             <source>No swap</source>
             <comment>@label</comment>
             <translation>Ei sivutusta</translation>
-        </message>
-        <message>
-            <source>Not available until Windows is shut down fully. See Before we start.</source>
-            <translation>Ei käytettävissä, ennen kuin Windows on sammutettu kokonaan. Katso kohta Ennen kuin aloitetaan.</translation>
-        </message>
-        <message>
-            <source>Not available while BitLocker is on in Windows. See Before we start.</source>
-            <translation>Ei käytettävissä, kun BitLocker on käytössä Windowsissa. Katso kohta Ennen kuin aloitetaan.</translation>
-        </message>
-        <message>
-            <source>Not available while Windows Fast Startup is on. See Before we start.</source>
-            <translation>Ei käytettävissä, kun Windowsin nopea käynnistys on käytössä. Katso kohta Ennen kuin aloitetaan.</translation>
-        </message>
-        <message>
-            <source>Planning to use Windows mode? Give %1 100 GB or more.</source>
-            <translation>Aiotko käyttää Windows-tilaa? Varaa vähintään 100 Gt järjestelmälle %1.</translation>
         </message>
         <message>
             <source>Replace %1 with %2</source>
@@ -124,10 +62,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Replace a partition</source>
             <translation>Korvaa osio</translation>
-        </message>
-        <message>
-            <source>Replace everything on this disk</source>
-            <translation>Korvaa kaikki tällä levyllä</translation>
         </message>
         <message>
             <source>Replaces a partition with %1.</source>
@@ -140,18 +74,10 @@ The installer will quit and all changes will be lost.</source>
             <translation>&amp;Levy</translation>
         </message>
         <message>
-            <source>Something else</source>
-            <translation>Jokin muu</translation>
-        </message>
-        <message>
             <source>Swap to file</source>
             <comment>@label</comment>
             <extracomment>Wild OS says "Swap file" instead. Translate that, not the text above.</extracomment>
             <translation>Sivutustiedosto</translation>
-        </message>
-        <message>
-            <source>There is no other system on this disk, so %1 can use all of it.</source>
-            <translation>Tällä levyllä ei ole muuta järjestelmää, joten %1 voi käyttää sen kokonaan.</translation>
         </message>
         <message>
             <source>This storage device already has an operating system on it, but the partition table &lt;strong&gt;%1&lt;/strong&gt; is different from the needed &lt;strong&gt;%2&lt;/strong&gt;.&lt;br/&gt;</source>
@@ -174,33 +100,155 @@ The installer will quit and all changes will be lost.</source>
             <translation>Tästä tietokoneesta löytyi %1, mutta %2 ei voi tehdä tilaa sen rinnalle. Vapaata tilaa voi olla liian vähän, tai se voi olla lukittu BitLockerilla.</translation>
         </message>
         <message>
-            <source>We found %1 on this computer. To keep it, first change the Windows settings listed in Before we start.</source>
-            <translation>Tästä tietokoneesta löytyi %1. Jos haluat säilyttää sen, muuta ensin kohdassa Ennen kuin aloitetaan luetellut Windowsin asetukset.</translation>
-        </message>
-        <message>
-            <source>We found %1 on this computer. You can keep it and choose which one to use each time you start up.</source>
-            <translation>Tästä tietokoneesta löytyi %1. Voit säilyttää sen ja valita jokaisella käynnistyskerralla, kumpaa käytät.</translation>
-        </message>
-        <message>
             <source>We found other systems on this computer, but %1 cannot make room beside them.</source>
             <translation>Tästä tietokoneesta löytyi muita järjestelmiä, mutta %1 ei voi tehdä tilaa niiden rinnalle.</translation>
-        </message>
-        <message>
-            <source>We found other systems on this computer. You can keep them and choose which one to use each time you start up.</source>
-            <translation>Tästä tietokoneesta löytyi muita järjestelmiä. Voit säilyttää ne ja valita jokaisella käynnistyskerralla, mitä niistä käytät.</translation>
         </message>
         <message>
             <source>Where should %1 go?</source>
             <translation>Minne %1 asennetaan?</translation>
         </message>
         <message>
-            <source>Windows needs 40 GB free for this. See Before we start.</source>
-            <translation>Tähän Windowsissa on oltava 40 Gt vapaata tilaa. Katso kohta Ennen kuin aloitetaan.</translation>
+            <source>another system</source>
+            <extracomment>Takes the place of a name such as Windows in "Keep %1 and add %2", "Replace %1 with %2" and "We found %1 on this computer".</extracomment>
+            <translation>toinen järjestelmä</translation>
         </message>
         <message>
-            <source>another system</source>
-            <extracomment>Takes the place of a name such as Windows in "Install alongside %1", "Replace %1 with %2" and "We found %1 on this computer".</extracomment>
-            <translation>toinen järjestelmä</translation>
+            <source>%1 and Windows programs need %2. Give %1 more room, or turn Windows programs off in Your setup.</source>
+            <translation>%1 ja Windows-ohjelmat tarvitsevat tilaa %2. Anna järjestelmälle %1 enemmän tilaa tai poista Windows-ohjelmat käytöstä Käyttöönotto-vaiheessa.</translation>
+        </message>
+        <message>
+            <source>%1 gets %2 for itself and Windows programs, and %3 for your files.</source>
+            <extracomment>%1 is Wild OS, %2 and %3 are sizes.</extracomment>
+            <translation>%1 saa %2 itselleen ja Windows-ohjelmille sekä %3 tiedostoillesi.</translation>
+        </message>
+        <message>
+            <source>%1 gets %2 for itself, and %3 for your files.</source>
+            <extracomment>%1 is Wild OS, %2 and %3 are sizes.</extracomment>
+            <translation>%1 saa %2 itselleen ja %3 tiedostoillesi.</translation>
+        </message>
+        <message>
+            <source>%1 gets the whole disk. %2 and every file on it are erased.</source>
+            <extracomment>%1 is Wild OS, %2 the other system (Windows).</extracomment>
+            <translation>%1 saa koko levyn. %2 ja kaikki sen tiedostot poistetaan.</translation>
+        </message>
+        <message>
+            <source>%1 gets the whole disk. The other systems and every file on them are erased.</source>
+            <translation>%1 saa koko levyn. Muut järjestelmät ja kaikki niiden tiedostot poistetaan.</translation>
+        </message>
+        <message>
+            <source>%1 keeps %2 and uses %3 today.</source>
+            <extracomment>%1 is the other system (Windows), %2 and %3 are sizes.</extracomment>
+            <translation>%1 säilyttää %2 ja käyttää nyt %3.</translation>
+        </message>
+        <message>
+            <source>%1 needs %2. Give it more room.</source>
+            <translation>%1 tarvitsee %2. Anna sille enemmän tilaa.</translation>
+        </message>
+        <message>
+            <source>Choose partitions and what each is for. For experienced users.</source>
+            <translation>Valitse osiot ja niiden käyttötarkoitukset. Kokeneille käyttäjille.</translation>
+        </message>
+        <message>
+            <source>Everything on the disk is erased, the %1 already on it and your files included.</source>
+            <translation>Kaikki levyllä oleva poistetaan, mukaan lukien sillä jo oleva %1 ja tiedostosi.</translation>
+        </message>
+        <message>
+            <source>Everything on the disk is erased.</source>
+            <translation>Kaikki levyllä oleva poistetaan.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased, including %1 and every file and program on it. Copy anything you want to keep first.</source>
+            <translation>Kaikki tällä levyllä oleva poistetaan, mukaan lukien %1 ja kaikki sen tiedostot ja ohjelmat. Kopioi ensin talteen kaikki, minkä haluat säilyttää.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased, including %1 and the %2 of files and programs on it. Copy anything you want to keep first.</source>
+            <translation>Kaikki tällä levyllä oleva poistetaan, mukaan lukien %1 ja sen tiedostot ja ohjelmat (%2). Kopioi ensin talteen kaikki, minkä haluat säilyttää.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased.</source>
+            <translation>Kaikki tällä levyllä oleva poistetaan.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased. Copy anything you want to keep first.</source>
+            <translation>Kaikki tällä levyllä oleva poistetaan. Kopioi ensin talteen kaikki, minkä haluat säilyttää.</translation>
+        </message>
+        <message>
+            <source>Half each</source>
+            <extracomment>Both systems get half of the disk. One of three choices side by side, so keep it short.</extracomment>
+            <translation>Puolet kummallekin</translation>
+        </message>
+        <message>
+            <source>How much should %1 get?</source>
+            <translation>Kuinka paljon tilaa %1 saa?</translation>
+        </message>
+        <message>
+            <source>Keep %1 and add %2</source>
+            <extracomment>%1 is the other system (Windows), %2 is Wild OS.</extracomment>
+            <translation>Säilytä %1 ja lisää %2</translation>
+        </message>
+        <message>
+            <source>Keep the other systems and add %1</source>
+            <translation>Säilytä muut järjestelmät ja lisää %1</translation>
+        </message>
+        <message>
+            <source>Not available until Windows has 40 GB free. See This PC.</source>
+            <translation>Ei käytettävissä, ennen kuin Windowsissa on 40 Gt vapaata tilaa. Katso Tämä tietokone.</translation>
+        </message>
+        <message>
+            <source>Not available until the Windows settings on This PC are changed.</source>
+            <translation>Ei käytettävissä, ennen kuin Tämä tietokone -vaiheen Windows-asetukset on muutettu.</translation>
+        </message>
+        <message>
+            <source>Nothing is erased.</source>
+            <translation>Mitään ei poisteta.</translation>
+        </message>
+        <message>
+            <source>Recommended, %1</source>
+            <extracomment>%1 is a size. One of three choices side by side, so keep it short.</extracomment>
+            <translation>Suositus, %1</translation>
+        </message>
+        <message>
+            <source>Set up disks yourself</source>
+            <translation>Määritä levyt itse</translation>
+        </message>
+        <message>
+            <source>Smallest, %1</source>
+            <extracomment>%1 is a size. One of three choices side by side, so keep it short.</extracomment>
+            <translation>Pienin, %1</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with %2 on it.</source>
+            <extracomment>%1 is a size, %2 the other system (Windows).</extracomment>
+            <translation>Tässä tietokoneessa on yksi levy (%1), jolla on %2.</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with no other system on it.</source>
+            <translation>Tässä tietokoneessa on yksi levy (%1), jolla ei ole muuta järjestelmää.</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with other systems on it.</source>
+            <translation>Tässä tietokoneessa on yksi levy (%1), jolla on muita järjestelmiä.</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with %2 on it.</source>
+            <extracomment>%1 is a size, %2 the other system (Windows).</extracomment>
+            <translation>Tämän levyn koko on %1, ja sillä on %2.</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with no other system on it.</source>
+            <translation>Tämän levyn koko on %1, eikä sillä ole muuta järjestelmää.</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with other systems on it.</source>
+            <translation>Tämän levyn koko on %1, ja sillä on muita järjestelmiä.</translation>
+        </message>
+        <message>
+            <source>Use the whole disk</source>
+            <translation>Käytä koko levy</translation>
+        </message>
+        <message>
+            <source>You pick which to use each time the PC starts. Nothing is erased.</source>
+            <translation>Valitset käytettävän järjestelmän aina, kun tietokone käynnistyy. Mitään ei poisteta.</translation>
         </message>
     </context>
     <context>
@@ -245,11 +293,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>%1 Mt</translation>
         </message>
         <message>
-            <source>%1, %2. Nothing changes until you press Install.</source>
-            <extracomment>%1 is the name of a disk, %2 its size. Install is the button's word, as in the footer.</extracomment>
-            <translation>%1, %2. Mikään ei muutu, ennen kuin painat Asenna.</translation>
-        </message>
-        <message>
             <source>%1, encrypted</source>
             <extracomment>%1 is a file system such as Btrfs.</extracomment>
             <translation>%1, salattu</translation>
@@ -264,10 +307,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>&lt;b&gt;Tyhjennetään: %1.&lt;/b&gt;</translation>
         </message>
         <message>
-            <source>&lt;b&gt;Will erase: nothing.&lt;/b&gt;</source>
-            <translation>&lt;b&gt;Tyhjennetään: ei mitään.&lt;/b&gt;</translation>
-        </message>
-        <message>
             <source>Add partition</source>
             <translation>Lisää osio</translation>
         </message>
@@ -278,10 +317,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Choose what it is for</source>
             <translation>Valitse käyttötarkoitus</translation>
-        </message>
-        <message>
-            <source>Choose what this partition is for.</source>
-            <translation>Valitse, mihin tätä osiota käytetään.</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -327,17 +362,9 @@ The installer will quit and all changes will be lost.</source>
             <translation>Uusi osio</translation>
         </message>
         <message>
-            <source>No partition picked</source>
-            <translation>Osiota ei ole valittu</translation>
-        </message>
-        <message>
             <source>Other partition (%1)</source>
             <extracomment>%1 is a file system such as ext4.</extracomment>
             <translation>Muu osio (%1)</translation>
-        </message>
-        <message>
-            <source>Pick a partition in the list or on the map, or add one in free space.</source>
-            <translation>Valitse osio luettelosta tai kartalta tai lisää osio vapaaseen tilaan.</translation>
         </message>
         <message>
             <source>Set up disks yourself</source>
@@ -359,11 +386,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Undo all changes</source>
             <translation>Kumoa kaikki muutokset</translation>
-        </message>
-        <message>
-            <source>Use for</source>
-            <extracomment>The heading over a partition's roles: Wild OS system, Your files, Swap and so on.</extracomment>
-            <translation>Käyttötarkoitus</translation>
         </message>
         <message>
             <source>Uses the same password as the system</source>
@@ -397,10 +419,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>Windows ja sen tiedostot pysyvät ennallaan.</translation>
         </message>
         <message>
-            <source>Windows and its files. To make room beside it, go back and choose Install alongside Windows, or delete it here to erase it.</source>
-            <translation>Windows ja sen tiedostot. Jos haluat tehdä tilaa sen rinnalle, palaa takaisin ja valitse Säilytä Windows ja asenna rinnalle. Voit myös poistaa osion täällä, jolloin Windows ja sen tiedostot poistetaan.</translation>
-        </message>
-        <message>
             <source>Windows data</source>
             <translation>Windowsin tiedot</translation>
         </message>
@@ -419,10 +437,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Wipes what is on it and starts afresh</source>
             <translation>Poistaa osion sisällön ja aloittaa alusta</translation>
-        </message>
-        <message>
-            <source>Your files</source>
-            <translation>Tiedostosi</translation>
         </message>
         <message>
             <source>Your files (Home)</source>
@@ -454,12 +468,69 @@ The installer will quit and all changes will be lost.</source>
             <source>used when memory is full, encrypted</source>
             <translation>käytetään, kun muisti on täynnä, salattu</translation>
         </message>
-    </context>
-    <context>
-        <name>DiskMapView</name>
+        <message>
+            <source>%1 used</source>
+            <extracomment>%1 is a size. How full a part of the disk is.</extracomment>
+            <translation>%1 käytössä</translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <extracomment>%1 is the size of a part of the disk, %2 what is on it, such as "NTFS, encrypted" or "148 GB used".</extracomment>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>Choose what each part of the disk is for.</source>
+            <translation>Valitse, mihin levyn kutakin osaa käytetään.</translation>
+        </message>
+        <message>
+            <source>Choose what the new partition is for.</source>
+            <translation>Valitse, mihin uutta osiota käytetään.</translation>
+        </message>
         <message>
             <source>Free space</source>
             <translation>Vapaa tila</translation>
+        </message>
+        <message>
+            <source>Keep as it is</source>
+            <extracomment>On a part of the disk this install leaves alone.</extracomment>
+            <translation>Säilytä ennallaan</translation>
+        </message>
+        <message>
+            <source>New</source>
+            <extracomment>On a partition that this install will make.</extracomment>
+            <translation>Uusi</translation>
+        </message>
+        <message>
+            <source>Pick one part of the disk for the Wild OS system.</source>
+            <translation>Valitse yksi levyn osa Wild OS -järjestelmälle.</translation>
+        </message>
+        <message>
+            <source>Size in GB</source>
+            <translation>Koko (Gt)</translation>
+        </message>
+        <message>
+            <source>Use %1 for</source>
+            <extracomment>The name of a menu, for a screen reader. %1 is a part of the disk such as Free space.</extracomment>
+            <translation>Käyttötarkoitus: %1</translation>
+        </message>
+        <message>
+            <source>Wild OS wants %1 for its system. This works, but it may fill up.</source>
+            <translation>Wild OS haluaa järjestelmälleen %1. Tämä toimii, mutta tila voi täyttyä.</translation>
+        </message>
+        <message numerus="yes">
+            <source>Will erase nothing, and create %n new partition(s).</source>
+            <translation>
+                <numerusform>Mitään ei poisteta, ja luodaan %n uusi osio.</numerusform>
+                <numerusform>Mitään ei poisteta, ja luodaan %n uutta osiota.</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Will erase nothing.</source>
+            <translation>Mitään ei poisteta.</translation>
+        </message>
+        <message>
+            <source>Windows and its files. To make room beside it, go back and choose Keep Windows and add Wild OS, or delete it here to erase it.</source>
+            <translation>Windows ja sen tiedostot. Jos haluat tehdä tilaa sen rinnalle, palaa takaisin ja valitse Säilytä Windows ja lisää Wild OS. Jos poistat osion täällä, Windows ja sen tiedostot poistetaan.</translation>
         </message>
     </context>
     <context>
@@ -485,7 +556,7 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>HelpWindow</name>
+        <name>HelpPanel</name>
         <message>
             <source>Help with installing</source>
             <translation>Apua asennukseen</translation>
@@ -495,20 +566,28 @@ The installer will quit and all changes will be lost.</source>
             <translation>Asennus kestää noin 10 minuuttia. Mikään levylläsi ei muutu, ennen kuin painat viimeisessä vaiheessa Asenna, joten voit ensin rauhassa katsella.</translation>
         </message>
         <message>
-            <source>Before we start</source>
-            <translation>Ennen kuin aloitetaan</translation>
-        </message>
-        <message>
-            <source>Checks this computer. Amber cards are Windows settings to change in Windows before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
-            <translation>Tarkistaa tämän tietokoneen. Oranssit kortit ovat Windowsin asetuksia, jotka on muutettava Windowsissa, ennen kuin Wild OS voi olla sen rinnalla. Jos korvaat Windowsin, mitään niistä ei tarvita.</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>Näppäimistö</translation>
+            <source>Language and keyboard</source>
+            <translation>Kieli ja näppäimistö</translation>
         </message>
         <message>
             <source>Pick the layout printed on your keys and try it in the box. It matters for the disk password, which you type before anything else loads.</source>
             <translation>Valitse asettelu, joka on painettu näppäimiisi, ja kokeile sitä kentässä. Se on tärkeää levysalasanan takia, sillä kirjoitat sen ennen kuin mitään muuta ladataan.</translation>
+        </message>
+        <message>
+            <source>This PC</source>
+            <translation>Tämä tietokone</translation>
+        </message>
+        <message>
+            <source>Checks this computer. An amber mark is a setting to change in Windows before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
+            <translation>Tarkistaa tämän tietokoneen. Oranssi merkki tarkoittaa asetusta, joka on muutettava Windowsissa, ennen kuin Wild OS mahtuu sen rinnalle. Windowsin korvaaminen ei vaadi näitä muutoksia.</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Käyttöönotto</translation>
+        </message>
+        <message>
+            <source>A few questions about how you will use this PC. Anything you skip can be set up later in Settings.</source>
+            <translation>Muutama kysymys siitä, miten aiot käyttää tätä tietokonetta. Ohitetut kohdat voi määrittää myöhemmin Asetuksissa.</translation>
         </message>
         <message>
             <source>Where to install</source>
@@ -519,48 +598,96 @@ The installer will quit and all changes will be lost.</source>
             <translation>Säilytä Windows ja jaa levy, korvaa se tai määritä osiot itse.</translation>
         </message>
         <message>
-            <source>Encryption</source>
-            <translation>Salaus</translation>
+            <source>Disk password</source>
+            <translation>Levysalasana</translation>
         </message>
         <message>
-            <source>Your disk password locks everything when the computer is off. The recovery key is a spare way in, in case you forget the password.</source>
-            <translation>Levysalasana lukitsee kaiken, kun tietokone on sammutettu. Palautusavain on varakeino päästä sisään, jos unohdat salasanan.</translation>
+            <source>Locks everything when the computer is off. The recovery key is a spare way in, in case you forget it.</source>
+            <translation>Lukitsee kaiken, kun tietokone on sammutettu. Palautusavain on varakeino, jos salasana unohtuu.</translation>
         </message>
         <message>
             <source>Afterwards</source>
             <translation>Jälkeenpäin</translation>
         </message>
         <message>
-            <source>When the computer restarts, Wild OS asks for your name and account, Wi-Fi and where you are, and can bring your files across from Windows.</source>
-            <translation>Kun tietokone käynnistyy uudelleen, Wild OS kysyy nimeäsi, tiliäsi, Wi-Fi-verkkoa ja sijaintiasi, ja se voi tuoda tiedostosi Windowsista.</translation>
+            <source>When the computer restarts, Wild OS asks for your region, Wi-Fi and account, and can bring your files across from Windows.</source>
+            <translation>Kun tietokone käynnistyy uudelleen, Wild OS kysyy alueen, Wi-Fi-verkon ja tilin ja voi tuoda tiedostosi Windowsista.</translation>
         </message>
         <message>
             <source>Which one is right for me?</source>
             <translation>Mikä vaihtoehto sopii minulle?</translation>
         </message>
         <message>
-            <source>Install alongside Windows</source>
-            <translation>Säilytä Windows ja asenna rinnalle</translation>
+            <source>Keep Windows and add Wild OS</source>
+            <translation>Säilytä Windows ja lisää Wild OS</translation>
         </message>
         <message>
             <source>Best if you still need Windows now and then. Both stay on the disk, and each time you switch on you pick which one starts. Windows keeps its files, and the space you give Wild OS comes from Windows' free space.</source>
             <translation>Paras, jos tarvitset Windowsia vielä silloin tällöin. Molemmat pysyvät levyllä, ja aina kun käynnistät tietokoneen, valitset, kumpi käynnistyy. Windows säilyttää tiedostonsa, ja Wild OS:lle antamasi tila otetaan Windowsin vapaasta tilasta.</translation>
         </message>
         <message>
-            <source>Replace Windows</source>
-            <translation>Korvaa Windows</translation>
+            <source>Replace Windows with Wild OS</source>
+            <translation>Korvaa Windows Wild OS:llä</translation>
         </message>
         <message>
             <source>Best if you are done with Windows. Everything on the disk is erased, so copy your files to a USB drive or online storage first. Wild OS gets the whole disk.</source>
             <translation>Paras, jos et enää tarvitse Windowsia. Kaikki levyllä oleva poistetaan, joten kopioi tiedostosi ensin USB-asemalle tai verkkotallennustilaan. Wild OS saa koko levyn.</translation>
         </message>
         <message>
-            <source>Something else</source>
-            <translation>Jokin muu</translation>
+            <source>Set up disks yourself</source>
+            <translation>Määritä levyt itse</translation>
         </message>
         <message>
             <source>For people who know partitions: decide what each part of the disk is for, its size and whether it is encrypted.</source>
             <translation>Osioita tunteville: päätä, mihin levyn kutakin osaa käytetään, minkä kokoinen se on ja salataanko se.</translation>
+        </message>
+        <message>
+            <source>Turning on virtualisation</source>
+            <translation>Virtualisoinnin ottaminen käyttöön</translation>
+        </message>
+        <message>
+            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
+            <translation>Windows-ohjelmat toimivat Windowsin kopiossa, joka tarvitsee suorittimen virtualisointia. Se on asetus tietokoneen laiteohjelmistossa eli valikossa, jonka tietokone näyttää ennen kuin mitään käynnistyy. Sen ottaminen käyttöön ei muuta mitään muuta.</translation>
+        </message>
+        <message>
+            <source>What it is called</source>
+            <translation>Asetuksen nimi</translation>
+        </message>
+        <message>
+            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
+            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V tai SVM Mode. Se on yleensä kohdassa Advanced, CPU Configuration tai Security.</translation>
+        </message>
+        <message>
+            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
+            <translation>Käynnistä tietokone uudelleen. Paina käynnistyksen aikana näppäintä, jonka tietokone näyttää kohdalle Setup tai BIOS. Se on usein F2, Delete, F10 tai Esc.</translation>
+        </message>
+        <message>
+            <source>Find the virtualisation setting and set it to Enabled.</source>
+            <translation>Etsi virtualisointiasetus ja aseta sen arvoksi Enabled.</translation>
+        </message>
+        <message>
+            <source>Save and exit, usually with F10, and start this installer again.</source>
+            <translation>Tallenna ja poistu, yleensä F10-näppäimellä, ja käynnistä tämä asennusohjelma uudelleen.</translation>
+        </message>
+        <message>
+            <source>Starting the installer in UEFI mode</source>
+            <translation>Asennusohjelman käynnistäminen UEFI-tilassa</translation>
+        </message>
+        <message>
+            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
+            <translation>Tämä asennusohjelma käynnistettiin vanhalla tavalla, vanhassa BIOS-tilassa (legacy). Wild OS asentuu niinkin hyvin, mutta huijauksenestoa käyttävät pelit tarvitsevat tietokoneen, joka on käynnistetty nykyaikaisella tavalla eli UEFI-tilassa, ja Secure Bootin.</translation>
+        </message>
+        <message>
+            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
+            <translation>Käynnistä tietokone uudelleen USB-muistitikku paikallaan. Paina käynnistyksen aikana käynnistysvalikon näppäintä. Se on usein F12, F11, F8 tai Esc.</translation>
+        </message>
+        <message>
+            <source>Pick the USB stick's entry that starts with UEFI.</source>
+            <translation>Valitse USB-muistitikun kohta, jonka alussa on UEFI.</translation>
+        </message>
+        <message>
+            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
+            <translation>Jos UEFI-kohtaa ei ole, avaa laiteohjelmiston asetukset (usein F2 tai Delete), poista CSM tai Legacy Support käytöstä, tallenna ja yritä uudelleen.</translation>
         </message>
         <message>
             <source>Pausing BitLocker in Windows</source>
@@ -687,64 +814,12 @@ The installer will quit and all changes will be lost.</source>
             <translation>Käynnistyy hieman nopeammin, mutta kuka tahansa, jolla on tietokoneesi, voi lukea tiedostosi.</translation>
         </message>
         <message>
-            <source>Got it</source>
-            <translation>Selvä</translation>
+            <source>The installer's log</source>
+            <translation>Asennusloki</translation>
         </message>
         <message>
-            <source>Your setup</source>
-            <translation>Käyttöönotto</translation>
-        </message>
-        <message>
-            <source>A few questions about how you will use this PC. Each yes adds a screen with the details. Anything you skip can be set up later in Settings.</source>
-            <translation>Muutama kysymys siitä, miten aiot käyttää tätä tietokonetta. Jokainen kyllä-vastaus lisää sivun, jolla on lisätiedot. Voit määrittää ohittamasi kohdat myöhemmin Asetuksissa.</translation>
-        </message>
-        <message>
-            <source>Turning on virtualisation</source>
-            <translation>Virtualisoinnin ottaminen käyttöön</translation>
-        </message>
-        <message>
-            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
-            <translation>Windows-ohjelmat toimivat Windowsin kopiossa, joka tarvitsee suorittimen virtualisointia. Se on asetus tietokoneen laiteohjelmistossa eli valikossa, jonka tietokone näyttää ennen kuin mitään käynnistyy. Sen ottaminen käyttöön ei muuta mitään muuta.</translation>
-        </message>
-        <message>
-            <source>What it is called</source>
-            <translation>Asetuksen nimi</translation>
-        </message>
-        <message>
-            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
-            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V tai SVM Mode. Se on yleensä kohdassa Advanced, CPU Configuration tai Security.</translation>
-        </message>
-        <message>
-            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
-            <translation>Käynnistä tietokone uudelleen. Paina käynnistyksen aikana näppäintä, jonka tietokone näyttää kohdalle Setup tai BIOS. Se on usein F2, Delete, F10 tai Esc.</translation>
-        </message>
-        <message>
-            <source>Find the virtualisation setting and set it to Enabled.</source>
-            <translation>Etsi virtualisointiasetus ja aseta sen arvoksi Enabled.</translation>
-        </message>
-        <message>
-            <source>Save and exit, usually with F10, and start this installer again.</source>
-            <translation>Tallenna ja poistu, yleensä F10-näppäimellä, ja käynnistä tämä asennusohjelma uudelleen.</translation>
-        </message>
-        <message>
-            <source>Starting the installer in UEFI mode</source>
-            <translation>Asennusohjelman käynnistäminen UEFI-tilassa</translation>
-        </message>
-        <message>
-            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
-            <translation>Tämä asennusohjelma käynnistettiin vanhalla tavalla, vanhassa BIOS-tilassa (legacy). Wild OS asentuu niinkin hyvin, mutta huijauksenestoa käyttävät pelit tarvitsevat tietokoneen, joka on käynnistetty nykyaikaisella tavalla eli UEFI-tilassa, ja Secure Bootin.</translation>
-        </message>
-        <message>
-            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
-            <translation>Käynnistä tietokone uudelleen USB-muistitikku paikallaan. Paina käynnistyksen aikana käynnistysvalikon näppäintä. Se on usein F12, F11, F8 tai Esc.</translation>
-        </message>
-        <message>
-            <source>Pick the USB stick's entry that starts with UEFI.</source>
-            <translation>Valitse USB-muistitikun kohta, jonka alussa on UEFI.</translation>
-        </message>
-        <message>
-            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
-            <translation>Jos UEFI-kohtaa ei ole, avaa laiteohjelmiston asetukset (usein F2 tai Delete), poista CSM tai Legacy Support käytöstä, tallenna ja yritä uudelleen.</translation>
+            <source>Close</source>
+            <translation>Sulje</translation>
         </message>
     </context>
     <context>
@@ -792,25 +867,6 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>LanguageWindow</name>
-        <message>
-            <source>Choose your language</source>
-            <translation>Valitse kieli</translation>
-        </message>
-        <message>
-            <source>Search languages</source>
-            <translation>Hae kieliä</translation>
-        </message>
-        <message>
-            <source>No language matches "%1"</source>
-            <translation>Mikään kieli ei vastaa hakua ”%1”</translation>
-        </message>
-        <message>
-            <source>Done</source>
-            <translation>Valmis</translation>
-        </message>
-    </context>
-    <context>
         <name>LicenceWindow</name>
         <message>
             <source>GNU General Public License</source>
@@ -846,24 +902,16 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>PartitionRowsView</name>
-        <message>
-            <source>Keep as is</source>
-            <extracomment>On a partition this install leaves alone.</extracomment>
-            <translation>Säilytä ennallaan</translation>
-        </message>
-        <message>
-            <source>New</source>
-            <extracomment>On a partition that this install will make.</extracomment>
-            <translation>Uusi</translation>
-        </message>
-    </context>
-    <context>
         <name>PartitionSplitterWidget</name>
         <message>
             <source>%1 GB</source>
             <extracomment>A size. GB as people write it: Go in French, for instance.</extracomment>
             <translation>%1 Gt</translation>
+        </message>
+        <message>
+            <source>Space kept for %1</source>
+            <extracomment>The name of a slider, for a screen reader. %1 is the other system (Windows).</extracomment>
+            <translation>Säilytettävä tila: %1</translation>
         </message>
     </context>
     <context>
@@ -969,15 +1017,10 @@ Komento ei tuottanut tulostetta.</translation>
         </message>
     </context>
     <context>
-        <name>WSwitch</name>
+        <name>WCheck</name>
         <message>
-            <source>On</source>
-            <extracomment>The state of a switch.</extracomment>
-            <translation>Käytössä</translation>
-        </message>
-        <message>
-            <source>Off</source>
-            <translation>Ei käytössä</translation>
+            <source>Show me how</source>
+            <translation>Näytä miten</translation>
         </message>
     </context>
     <context>
@@ -987,40 +1030,8 @@ Komento ei tuottanut tulostetta.</translation>
             <translation>Mikään tässä tietokoneessa ei ole vielä muuttunut.</translation>
         </message>
         <message>
-            <source>You can still replace Windows completely without changing anything.</source>
-            <translation>Voit silti korvata Windowsin kokonaan muuttamatta mitään.</translation>
-        </message>
-        <message>
-            <source>You can add more layouts later in Settings.</source>
-            <translation>Voit lisätä asetteluja myöhemmin Asetuksissa.</translation>
-        </message>
-        <message>
-            <source>Every partition must have a role before you can continue.</source>
-            <translation>Jokaisella osiolla on oltava rooli, ennen kuin voit jatkaa.</translation>
-        </message>
-        <message>
-            <source>Nothing changes on your disk until you press Install on the last step.</source>
-            <translation>Mikään levylläsi ei muutu, ennen kuin painat viimeisessä vaiheessa Asenna.</translation>
-        </message>
-        <message>
-            <source>You will create your account after the restart.</source>
-            <translation>Luot tilisi uudelleenkäynnistyksen jälkeen.</translation>
-        </message>
-        <message>
             <source>Nothing has changed yet.</source>
             <translation>Mikään ei ole vielä muuttunut.</translation>
-        </message>
-        <message>
-            <source>Windows stays exactly as it was. You will choose which to start each time you switch on.</source>
-            <translation>Windows pysyy täsmälleen ennallaan. Valitset käynnistettävän järjestelmän aina, kun käynnistät tietokoneen.</translation>
-        </message>
-        <message>
-            <source>Your other system stays exactly as it was. You will choose which to start each time you switch on.</source>
-            <translation>Toinen järjestelmäsi pysyy täsmälleen ennallaan. Valitset käynnistettävän järjestelmän aina, kun käynnistät tietokoneen.</translation>
-        </message>
-        <message>
-            <source>Keep this computer switched on until the install finishes.</source>
-            <translation>Pidä tietokone päällä, kunnes asennus on valmis.</translation>
         </message>
         <message>
             <source>Checking</source>
@@ -1030,10 +1041,6 @@ Komento ei tuottanut tulostetta.</translation>
         <message>
             <source>Check again</source>
             <translation>Tarkista uudelleen</translation>
-        </message>
-        <message>
-            <source>Quit</source>
-            <translation>Lopeta</translation>
         </message>
         <message>
             <source>Back</source>
@@ -1056,51 +1063,51 @@ Komento ei tuottanut tulostetta.</translation>
             <translation>Sulje asennusohjelma</translation>
         </message>
         <message>
-            <source>Accept Microsoft's licence terms to set Windows up straight after install.</source>
-            <translation>Hyväksy Microsoftin lisenssiehdot, jos haluat ottaa Windowsin käyttöön heti asennuksen jälkeen.</translation>
+            <source>You can still replace Windows without changing these.</source>
+            <translation>Voit silti korvata Windowsin muuttamatta näitä.</translation>
         </message>
         <message>
-            <source>Later, this is under Settings, Windows apps.</source>
-            <translation>Löydät tämän myöhemmin Asetuksista kohdasta Windows-sovellukset.</translation>
+            <source>Accept Microsoft's terms to set Windows up straight after install.</source>
+            <translation>Hyväksy Microsoftin ehdot, niin Windows määritetään heti asennuksen jälkeen.</translation>
         </message>
         <message>
-            <source>Later, this is under Settings, Gaming.</source>
-            <translation>Löydät tämän myöhemmin Asetuksista kohdasta Pelaaminen.</translation>
+            <source>Later, this is in Settings under Windows apps.</source>
+            <translation>Myöhemmin tämä löytyy Asetuksista kohdasta Windows-sovellukset.</translation>
         </message>
         <message>
-            <source>Later, these are in the Store, under Wild OS.</source>
-            <translation>Löydät nämä myöhemmin Storesta kohdasta Wild OS.</translation>
+            <source>Later, this is in Settings under Gaming.</source>
+            <translation>Myöhemmin tämä löytyy Asetuksista kohdasta Pelaaminen.</translation>
         </message>
         <message>
-            <source>Anything you skip can be set up later in Settings.</source>
-            <translation>Voit määrittää ohittamasi kohdat myöhemmin Asetuksissa.</translation>
+            <source>Later, these are in the Store.</source>
+            <translation>Myöhemmin nämä löytyvät Storesta.</translation>
         </message>
         <message>
-            <source>Choose how Wild OS should run to continue.</source>
-            <translation>Valitse, miten Wild OS:n pitäisi toimia, niin voit jatkaa.</translation>
+            <source>Nothing changes on your disk until the last step.</source>
+            <translation>Levylläsi ei muutu mitään ennen viimeistä vaihetta.</translation>
+        </message>
+        <message>
+            <source>You create your account after the restart.</source>
+            <translation>Tili luodaan uudelleenkäynnistyksen jälkeen.</translation>
+        </message>
+        <message>
+            <source>You can leave it running and come back.</source>
+            <translation>Voit jättää sen käyntiin ja palata myöhemmin.</translation>
+        </message>
+        <message>
+            <source>Save the key or write it down to carry on.</source>
+            <translation>Jatka tallentamalla avain tai kirjoittamalla se muistiin.</translation>
+        </message>
+        <message>
+            <source>Start over</source>
+            <translation>Aloita alusta</translation>
         </message>
     </context>
     <context>
         <name>calamares-sidebar</name>
         <message>
-            <source>Licence</source>
-            <translation>Lisenssi</translation>
-        </message>
-        <message>
-            <source>Before we start</source>
-            <translation>Ennen kuin aloitetaan</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>Näppäimistö</translation>
-        </message>
-        <message>
             <source>Where to install</source>
             <translation>Asennuspaikka</translation>
-        </message>
-        <message>
-            <source>Encryption</source>
-            <translation>Salaus</translation>
         </message>
         <message>
             <source>Install</source>
@@ -1142,183 +1149,143 @@ Komento ei tuottanut tulostetta.</translation>
             <source>Apps</source>
             <translation>Sovellukset</translation>
         </message>
+        <message>
+            <source>Questions</source>
+            <translation>Kysymykset</translation>
+        </message>
+        <message>
+            <source>Language and keyboard</source>
+            <translation>Kieli ja näppäimistö</translation>
+        </message>
+        <message>
+            <source>Terms</source>
+            <translation>Ehdot</translation>
+        </message>
+        <message>
+            <source>This PC</source>
+            <translation>Tämä tietokone</translation>
+        </message>
+        <message>
+            <source>Disk password</source>
+            <translation>Levysalasana</translation>
+        </message>
     </context>
     <context>
         <name>check-computer</name>
         <message>
             <source>Windows is using BitLocker</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Windows käyttää BitLockeria</translation>
         </message>
         <message>
-            <source>BitLocker is Windows' own drive encryption. To make room for Wild OS we need to resize the Windows drive, which BitLocker blocks. Pause it in Windows for one restart; Windows switches it back on afterwards.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>BitLocker on Windowsin oma aseman salaus. Jotta Wild OS:lle saadaan tilaa, Windows-aseman kokoa on muutettava, ja BitLocker estää sen. Keskeytä se Windowsissa yhden uudelleenkäynnistyksen ajaksi. Windows ottaa sen jälkeenpäin takaisin käyttöön.</translation>
-        </message>
-        <message>
-            <source>Restart into Windows and open Settings</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Käynnistä uudelleen Windowsiin ja avaa Asetukset</translation>
-        </message>
-        <message>
-            <source>Go to Privacy and security, then Device encryption (or search "Manage BitLocker")</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Siirry kohtaan Tietosuoja ja suojaus ja sitten Laitesalaus (tai hae ”BitLockerin hallinta”)</translation>
-        </message>
-        <message>
-            <source>Choose Suspend protection, then restart back into this installer</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Valitse Keskeytä suojaus ja käynnistä sitten uudelleen takaisin tähän asennusohjelmaan</translation>
-        </message>
-        <message>
             <source>Windows Fast Startup is on</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Windowsin nopea käynnistys on käytössä</translation>
         </message>
         <message>
-            <source>This Windows setting keeps Windows half-asleep, which can damage files you open from both systems. Turning it off makes Windows start a few seconds slower.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Tämä Windowsin asetus pitää Windowsin puoliunessa, mikä voi vioittaa tiedostoja, joita avaat molemmista järjestelmistä. Kun se poistetaan käytöstä, Windows käynnistyy muutaman sekunnin hitaammin.</translation>
-        </message>
-        <message>
-            <source>In Windows, open Control Panel, then Power Options</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Avaa Windowsissa Ohjauspaneeli ja sitten Virranhallinta-asetukset</translation>
-        </message>
-        <message>
-            <source>Choose "Choose what the power buttons do"</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Valitse ”Valitse virtapainikkeiden toiminnot”</translation>
-        </message>
-        <message>
-            <source>Untick "Turn on fast startup" and save</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Poista valinta kohdasta ”Ota nopea käynnistys käyttöön” ja tallenna</translation>
-        </message>
-        <message>
             <source>Secure Boot is on</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Suojattu käynnistys on käytössä</translation>
         </message>
         <message>
-            <source>Wild OS works with Secure Boot, so you can leave it on.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Wild OS toimii suojatun käynnistyksen kanssa, joten voit jättää sen käyttöön.</translation>
-        </message>
-        <message>
             <source>Running on battery</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Toimii akulla</translation>
         </message>
         <message>
             <source>Plug the computer in before you install. If the battery runs out halfway, Wild OS will not start.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>Kytke tietokone verkkovirtaan ennen asennusta. Jos akku loppuu kesken, Wild OS ei käynnisty.</translation>
         </message>
         <message>
             <source>Plugged in</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Kytketty verkkovirtaan</translation>
         </message>
         <message>
-            <source>Keep it plugged in until setup finishes.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Pidä tietokone kytkettynä, kunnes asennus on valmis.</translation>
-        </message>
-        <message>
             <source>Windows did not shut down fully</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Windows ei sammunut kokonaan</translation>
         </message>
         <message>
-            <source>The Windows drive was left in the middle of something, so it is not safe to resize it yet. Shutting Windows down properly sorts this out.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Windows-asema jäi kesken jonkin toiminnon, joten sen kokoa ei ole vielä turvallista muuttaa. Asia korjaantuu, kun Windows sammutetaan kunnolla.</translation>
-        </message>
-        <message>
-            <source>Start Windows and sign in</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Käynnistä Windows ja kirjaudu sisään</translation>
-        </message>
-        <message>
-            <source>Hold Shift while you choose Shut down</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Pidä Vaihto painettuna, kun valitset Sammuta</translation>
-        </message>
-        <message>
-            <source>Start this installer again</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Käynnistä tämä asennusohjelma uudelleen</translation>
-        </message>
-        <message>
             <source>Enough space</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Riittävästi tilaa</translation>
         </message>
         <message>
             <source>%1 GB free on Windows (C:). Wild OS needs 40 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>%1 Gt vapaana asemalla Windows (C:). Wild OS tarvitsee 40 Gt.</translation>
         </message>
         <message>
             <source>Secure Boot is off</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Suojattu käynnistys ei ole käytössä</translation>
         </message>
         <message>
             <source>Wild OS works either way. You don't need to change it.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>Wild OS toimii kummassakin tapauksessa. Sitä ei tarvitse muuttaa.</translation>
         </message>
         <message>
-            <source>This computer starts in legacy BIOS mode</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
-            <translation>Tämä tietokone käynnistyy vanhassa BIOS-tilassa</translation>
-        </message>
-        <message>
             <source>Wild OS installs this way too. There is nothing to change.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>Wild OS voidaan asentaa näinkin. Mitään ei tarvitse muuttaa.</translation>
         </message>
         <message>
             <source>Windows (C:) is nearly full</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Windows (C:) on melkein täynnä</translation>
         </message>
         <message>
             <source>Windows has %1 GB free. Wild OS needs 40 GB of it to sit alongside Windows.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>Windowsissa on %1 Gt vapaana. Wild OS tarvitsee siitä 40 Gt, jotta se mahtuu Windowsin rinnalle.</translation>
         </message>
         <message>
-            <source>In Windows, open Settings, then System, then Storage</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Avaa Windowsissa Asetukset, sitten Järjestelmä ja sitten Tallennustila</translation>
-        </message>
-        <message>
-            <source>Use Cleanup recommendations, or move big files to another drive</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Käytä kohtaa Puhdistussuositukset tai siirrä suuret tiedostot toiselle asemalle</translation>
-        </message>
-        <message>
-            <source>Restart into this installer when there is 45 GB free</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Käynnistä uudelleen tähän asennusohjelmaan, kun vapaana on 45 Gt</translation>
-        </message>
-        <message>
             <source>Your %1 GB disk has room. Wild OS needs 40 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>Levylläsi (%1 Gt) on tilaa. Wild OS tarvitsee 40 Gt.</translation>
         </message>
         <message>
             <source>Not enough space</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Ei tarpeeksi tilaa</translation>
         </message>
         <message>
             <source>Wild OS needs a disk of at least 40 GB. The biggest one here has %1 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>Wild OS tarvitsee vähintään 40 Gt:n levyn. Suurimmassa täällä on %1 Gt.</translation>
+        </message>
+        <message>
+            <source>Windows' own drive encryption. Suspend it in Windows so its drive can be made smaller.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Windowsin oma asemansalaus. Keskeytä se Windowsissa, jotta asemaa voidaan pienentää.</translation>
+        </message>
+        <message>
+            <source>It keeps Windows half asleep, which can damage files opened from another system.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Se jättää Windowsin puoliksi lepotilaan, mikä voi vahingoittaa toisesta järjestelmästä avattuja tiedostoja.</translation>
+        </message>
+        <message>
+            <source>Wild OS works with it, so leave it on.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Wild OS toimii sen kanssa, joten jätä se käyttöön.</translation>
+        </message>
+        <message>
+            <source>Keep it plugged in until the install finishes.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Pidä tietokone kytkettynä verkkovirtaan, kunnes asennus on valmis.</translation>
+        </message>
+        <message>
+            <source>Its drive is still marked as in use, so it can't be made smaller yet. Shut Windows down properly first.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Asema on edelleen merkitty käytössä olevaksi, joten sitä ei voi vielä pienentää. Sammuta Windows ensin kunnolla.</translation>
+        </message>
+        <message>
+            <source>This PC starts in legacy BIOS mode</source>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
+            <translation>Tämä tietokone käynnistyy vanhassa BIOS-tilassa</translation>
         </message>
     </context>
     <context>
@@ -1328,16 +1295,8 @@ Komento ei tuottanut tulostetta.</translation>
             <translation>Suojaa tiedostosi</translation>
         </message>
         <message>
-            <source>Wild OS encrypts the whole of its disk space. You will type this password each time the computer starts, before anything else loads.</source>
-            <translation>Wild OS salaa koko levytilansa. Kirjoitat tämän salasanan aina, kun tietokone käynnistyy, ennen kuin mitään muuta ladataan.</translation>
-        </message>
-        <message>
             <source>Disk password</source>
             <translation>Levysalasana</translation>
-        </message>
-        <message>
-            <source>Use at least 8 characters</source>
-            <translation>Käytä vähintään 8 merkkiä</translation>
         </message>
         <message>
             <source>Too short</source>
@@ -1381,24 +1340,40 @@ Komento ei tuottanut tulostetta.</translation>
             <translation>Luo palautusavain</translation>
         </message>
         <message>
-            <source>A one-off code to save or write down, in case you ever forget the password. Recommended.</source>
-            <translation>Kertaluonteinen koodi, jonka voit tallentaa tai kirjoittaa muistiin siltä varalta, että joskus unohdat salasanan. Suositeltava.</translation>
+            <source>Wild OS locks its part of the disk with a password you type each time the PC starts.</source>
+            <translation>Wild OS lukitsee oman osansa levystä salasanalla, joka kirjoitetaan aina, kun tietokone käynnistyy.</translation>
         </message>
         <message>
-            <source>Don't encrypt</source>
-            <translation>Älä salaa</translation>
+            <source>Encrypt this disk</source>
+            <translation>Salaa tämä levy</translation>
         </message>
         <message>
-            <source>Faster to start, but anyone who gets hold of this computer or its disk can read your files. Not recommended.</source>
-            <translation>Käynnistyy nopeammin, mutta kuka tahansa, joka saa haltuunsa tämän tietokoneen tai sen levyn, voi lukea tiedostosi. Ei suositella.</translation>
+            <source>Recommended. Without the password, nobody can read what is on it.</source>
+            <translation>Suositus. Ilman salasanaa kukaan ei voi lukea levyn sisältöä.</translation>
         </message>
         <message>
-            <source>Your files will not be encrypted. Anyone who has this computer, or takes its disk out, can read them.</source>
-            <translation>Tiedostojasi ei salata. Kuka tahansa, jolla on tämä tietokone tai joka irrottaa sen levyn, voi lukea ne.</translation>
+            <source>Anyone who has this PC, or takes its disk out, can read your files.</source>
+            <translation>Kuka tahansa, jolla on tämä tietokone tai joka irrottaa sen levyn, voi lukea tiedostosi.</translation>
         </message>
         <message>
-            <source>If you lose both the password and the recovery key, nobody can get your files back, not even us. That's what keeps them safe.</source>
-            <translation>Jos kadotat sekä salasanan että palautusavaimen, kukaan ei voi saada tiedostojasi takaisin, emme edes me. Juuri se pitää ne turvassa.</translation>
+            <source>Use at least 8 characters.</source>
+            <translation>Käytä vähintään 8 merkkiä.</translation>
+        </message>
+        <message>
+            <source>A spare way in if you forget the password. You save it or write it down at the end.</source>
+            <translation>Varakeino, jos salasana unohtuu. Avain tallennetaan tai kirjoitetaan muistiin lopuksi.</translation>
+        </message>
+        <message>
+            <source>If you lose both the password and the recovery key, nobody can get your files back, not even us.</source>
+            <translation>Jos sekä salasana että palautusavain katoavat, kukaan ei voi palauttaa tiedostojasi, emme edes me.</translation>
+        </message>
+        <message>
+            <source>If you lose the password, nobody can get your files back, not even us.</source>
+            <translation>Jos salasana katoaa, kukaan ei voi palauttaa tiedostojasi, emme edes me.</translation>
+        </message>
+        <message>
+            <source>You can't turn encryption on later without installing again.</source>
+            <translation>Salausta ei voi ottaa käyttöön myöhemmin ilman uutta asennusta.</translation>
         </message>
     </context>
     <context>
@@ -1408,24 +1383,8 @@ Komento ei tuottanut tulostetta.</translation>
             <translation>Wild OS on asennettu</translation>
         </message>
         <message>
-            <source>Restart now. Next you'll create your account and join Wi-Fi.</source>
-            <translation>Käynnistä nyt uudelleen. Seuraavaksi luot tilisi ja yhdistät Wi-Fi-verkkoon.</translation>
-        </message>
-        <message>
-            <source>Remove the USB stick, then restart. Next you'll create your account, join Wi-Fi and bring your files across.</source>
-            <translation>Irrota USB-muistitikku ja käynnistä sitten uudelleen. Seuraavaksi luot tilisi, yhdistät Wi-Fi-verkkoon ja tuot tiedostosi.</translation>
-        </message>
-        <message>
-            <source>Remove the USB stick, then restart. Next you'll create your account and join Wi-Fi.</source>
-            <translation>Irrota USB-muistitikku ja käynnistä sitten uudelleen. Seuraavaksi luot tilisi ja yhdistät Wi-Fi-verkkoon.</translation>
-        </message>
-        <message>
             <source>Your recovery key</source>
             <translation>Palautusavaimesi</translation>
-        </message>
-        <message>
-            <source>It unlocks the disk if you forget your disk password. This is the only time it is shown, and it is not kept on this computer.</source>
-            <translation>Se avaa levyn lukituksen, jos unohdat levysalasanasi. Se näytetään vain tämän kerran, eikä sitä säilytetä tässä tietokoneessa.</translation>
         </message>
         <message>
             <source>Save to a USB stick</source>
@@ -1436,42 +1395,8 @@ Komento ei tuottanut tulostetta.</translation>
             <translation>Olen kirjoittanut sen muistiin</translation>
         </message>
         <message>
-            <source>Plug in a USB stick, then press Look again.</source>
-            <translation>Liitä USB-muistitikku ja paina sitten Etsi uudelleen.</translation>
-        </message>
-        <message>
-            <source>Save it on:</source>
-            <extracomment>Followed by a button for each USB drive.</extracomment>
-            <translation>Tallennuspaikka:</translation>
-        </message>
-        <message>
-            <source>%1 (%2)</source>
-            <extracomment>The name of a USB drive and its size.</extracomment>
-            <translation>%1 (%2)</translation>
-        </message>
-        <message>
             <source>Look again</source>
             <translation>Etsi uudelleen</translation>
-        </message>
-        <message>
-            <source>Cancel</source>
-            <translation>Peruuta</translation>
-        </message>
-        <message>
-            <source>When the computer starts you'll see a menu to choose Wild OS or Windows.</source>
-            <translation>Kun tietokone käynnistyy, näet valikon, josta valitaan Wild OS tai Windows.</translation>
-        </message>
-        <message>
-            <source>When the computer starts you'll see a menu to choose Wild OS or your other system.</source>
-            <translation>Kun tietokone käynnistyy, näet valikon, josta valitaan Wild OS tai toinen järjestelmäsi.</translation>
-        </message>
-        <message>
-            <source>You wrote down your recovery key. Keep it somewhere other than this computer.</source>
-            <translation>Kirjoitit palautusavaimesi muistiin. Säilytä se muualla kuin tämän tietokoneen luona.</translation>
-        </message>
-        <message>
-            <source>Your recovery key was saved. Keep it somewhere other than this computer.</source>
-            <translation>Palautusavaimesi tallennettiin. Säilytä se muualla kuin tämän tietokoneen luona.</translation>
         </message>
         <message>
             <source>The recovery key could not be added, so only your disk password unlocks the disk.</source>
@@ -1482,12 +1407,109 @@ Komento ei tuottanut tulostetta.</translation>
             <translation>Asennus ei valmistunut</translation>
         </message>
         <message>
-            <source>Something went wrong partway through. The details below show where it stopped.</source>
-            <translation>Jokin meni pieleen kesken asennuksen. Alla olevat tiedot näyttävät, mihin se pysähtyi.</translation>
+            <source>One thing before you restart. Keep this key somewhere other than this PC.</source>
+            <translation>Yksi asia ennen uudelleenkäynnistystä. Säilytä tämä avain muualla kuin tällä tietokoneella.</translation>
         </message>
         <message>
-            <source>A full log is saved as installation.log in the live session's Home folder.</source>
-            <translation>Täydellinen loki on tallennettu nimellä installation.log live-istunnon kotikansioon.</translation>
+            <source>Restart now. Next you create your account and join Wi-Fi.</source>
+            <translation>Käynnistä uudelleen nyt. Seuraavaksi luodaan tili ja yhdistetään Wi-Fiin.</translation>
+        </message>
+        <message>
+            <source>Take the USB stick out, then restart. Next you create your account, join Wi-Fi and bring your files across.</source>
+            <translation>Irrota USB-muistitikku ja käynnistä sitten uudelleen. Seuraavaksi luodaan tili, yhdistetään Wi-Fiin ja tuodaan tiedostosi.</translation>
+        </message>
+        <message>
+            <source>Take the USB stick out, then restart. Next you create your account and join Wi-Fi.</source>
+            <translation>Irrota USB-muistitikku ja käynnistä sitten uudelleen. Seuraavaksi luodaan tili ja yhdistetään Wi-Fiin.</translation>
+        </message>
+        <message>
+            <source>It unlocks the disk if you forget your password. This is the only time it is shown.</source>
+            <translation>Se avaa levyn lukituksen, jos salasana unohtuu. Avain näytetään vain tämän kerran.</translation>
+        </message>
+        <message>
+            <source>%1, plugged in</source>
+            <extracomment>Beside the name of a USB stick. %1 is its size.</extracomment>
+            <translation>%1, liitettynä</translation>
+        </message>
+        <message>
+            <source>Save here</source>
+            <translation>Tallenna tähän</translation>
+        </message>
+        <message>
+            <source>No USB stick found</source>
+            <translation>USB-muistitikkua ei löytynyt</translation>
+        </message>
+        <message>
+            <source>Plug one in, other than the one Wild OS is on, then press Look again.</source>
+            <translation>Liitä jokin muu USB-muistitikku kuin se, jolla Wild OS on, ja valitse Etsi uudelleen.</translation>
+        </message>
+        <message>
+            <source>You wrote down your recovery key.</source>
+            <translation>Kirjoitit palautusavaimen muistiin.</translation>
+        </message>
+        <message>
+            <source>Your recovery key was saved to the USB stick.</source>
+            <translation>Palautusavain tallennettiin USB-muistitikulle.</translation>
+        </message>
+        <message>
+            <source>When the PC starts, a menu lets you choose Wild OS or Windows.</source>
+            <translation>Kun tietokone käynnistyy, voit valita valikosta Wild OS:n tai Windowsin.</translation>
+        </message>
+        <message>
+            <source>When the PC starts, a menu lets you choose Wild OS or your other system.</source>
+            <translation>Kun tietokone käynnistyy, voit valita valikosta Wild OS:n tai toisen järjestelmäsi.</translation>
+        </message>
+        <message>
+            <source>It stopped while preparing the disk. Nothing was added to the start-up menu.</source>
+            <translation>Asennus pysähtyi levyn valmistelun aikana. Käynnistysvalikkoon ei lisätty mitään.</translation>
+        </message>
+        <message>
+            <source>It stopped while locking the disk with your password. Nothing was added to the start-up menu.</source>
+            <translation>Asennus pysähtyi, kun levyä lukittiin salasanallasi. Käynnistysvalikkoon ei lisätty mitään.</translation>
+        </message>
+        <message>
+            <source>It stopped while copying system files. Nothing was added to the start-up menu.</source>
+            <translation>Asennus pysähtyi järjestelmätiedostojen kopioinnin aikana. Käynnistysvalikkoon ei lisätty mitään.</translation>
+        </message>
+        <message>
+            <source>It stopped while applying your choices. Nothing was added to the start-up menu.</source>
+            <translation>Asennus pysähtyi, kun valintojasi otettiin käyttöön. Käynnistysvalikkoon ei lisätty mitään.</translation>
+        </message>
+        <message>
+            <source>It stopped while setting up the start-up menu.</source>
+            <translation>Asennus pysähtyi käynnistysvalikon määrityksen aikana.</translation>
+        </message>
+        <message>
+            <source>What went wrong</source>
+            <translation>Mikä meni vikaan</translation>
+        </message>
+        <message>
+            <source>What to try</source>
+            <translation>Mitä kannattaa kokeilla</translation>
+        </message>
+        <message>
+            <source>Use a different USB port, or make the stick again on another computer, then start over.</source>
+            <translation>Käytä toista USB-porttia tai tee muistitikku uudelleen toisella tietokoneella ja aloita sitten alusta.</translation>
+        </message>
+        <message>
+            <source>Start over. If it stops in the same place, ask for help at wildos.io and send the log.</source>
+            <translation>Aloita alusta. Jos asennus pysähtyy samaan kohtaan, pyydä apua osoitteessa wildos.io ja lähetä loki.</translation>
+        </message>
+        <message>
+            <source>Full details</source>
+            <translation>Kaikki tiedot</translation>
+        </message>
+        <message>
+            <source>Saved as installation.log in the Home folder of this session.</source>
+            <translation>Tallennettu nimellä installation.log tämän istunnon kotikansioon.</translation>
+        </message>
+        <message>
+            <source>The log says what the installer did, step by step.</source>
+            <translation>Loki kertoo vaihe vaiheelta, mitä asennusohjelma teki.</translation>
+        </message>
+        <message>
+            <source>Open the log</source>
+            <translation>Avaa loki</translation>
         </message>
     </context>
     <context>
@@ -1549,41 +1571,49 @@ Komento ei tuottanut tulostetta.</translation>
     <context>
         <name>keyboardq</name>
         <message>
-            <source>Choose your keyboard</source>
-            <translation>Valitse näppäimistö</translation>
-        </message>
-        <message>
-            <source>We picked this from your language. Try typing below to check it matches the keys on your keyboard.</source>
-            <translation>Tämä valittiin kielesi perusteella. Kokeile kirjoittaa alle ja tarkista, että se vastaa näppäimistösi näppäimiä.</translation>
-        </message>
-        <message>
-            <source>Detected from your language</source>
-            <translation>Valittu kielesi perusteella</translation>
-        </message>
-        <message>
-            <source>For Apple keyboards</source>
-            <translation>Applen näppäimistöille</translation>
-        </message>
-        <message>
             <source>Search layouts</source>
             <translation>Hae asetteluja</translation>
-        </message>
-        <message>
-            <source>Search keyboard layouts</source>
-            <translation>Hae näppäimistöasetteluja</translation>
         </message>
         <message>
             <source>No layout matches "%1"</source>
             <translation>Mikään asettelu ei vastaa hakua ”%1”</translation>
         </message>
         <message>
-            <source>Try it</source>
-            <translation>Kokeile</translation>
+            <source>Choose your language and keyboard</source>
+            <translation>Valitse kieli ja näppäimistö</translation>
         </message>
         <message>
-            <source>Type here, for example %1</source>
+            <source>Wild OS uses these from now on, and after it is installed.</source>
+            <translation>Wild OS käyttää näitä tästä lähtien, myös asennuksen jälkeen.</translation>
+        </message>
+        <message>
+            <source>Language</source>
+            <translation>Kieli</translation>
+        </message>
+        <message>
+            <source>Search languages</source>
+            <translation>Hae kieliä</translation>
+        </message>
+        <message>
+            <source>No language matches "%1"</source>
+            <translation>Mikään kieli ei vastaa hakua ”%1”</translation>
+        </message>
+        <message>
+            <source>Keyboard</source>
+            <translation>Näppäimistö</translation>
+        </message>
+        <message>
+            <source>Try your keys</source>
+            <translation>Kokeile näppäimiä</translation>
+        </message>
+        <message>
+            <source>Type a few letters and symbols, for example %1</source>
             <extracomment>%1 is a few characters whose keys differ between layouts.</extracomment>
-            <translation>Kirjoita tähän, esimerkiksi %1</translation>
+            <translation>Kirjoita muutama kirjain ja merkki, esimerkiksi %1</translation>
+        </message>
+        <message>
+            <source>Your disk password is typed with this keyboard, so check the symbols you use in it.</source>
+            <translation>Levysalasana kirjoitetaan tällä näppäimistöllä, joten tarkista siinä käytettävät merkit.</translation>
         </message>
     </context>
     <context>
@@ -1593,21 +1623,8 @@ Komento ei tuottanut tulostetta.</translation>
             <translation>Vapaa ohjelmisto ilman takuuta</translation>
         </message>
         <message>
-            <source>Wild OS is free and open source. Please read what that means before you install it.</source>
-            <translation>Wild OS on ilmainen ja avointa lähdekoodia. Lue, mitä se tarkoittaa, ennen kuin asennat sen.</translation>
-        </message>
-        <message>
-            <source>Language, %1</source>
-            <extracomment>Read out by a screen reader for the button that changes the language; %1 is the one in use.</extracomment>
-            <translation>Kieli, %1</translation>
-        </message>
-        <message>
             <source>Yours to use, copy, change and share</source>
             <translation>Saat käyttää, kopioida, muuttaa ja jakaa</translation>
-        </message>
-        <message>
-            <source>Wild OS is released under the GNU General Public License, version 3 or later. There is no fee and no account.</source>
-            <translation>Wild OS on julkaistu GNU General Public License -lisenssillä, versio 3 tai uudempi. Se ei maksa mitään eikä vaadi tiliä.</translation>
         </message>
         <message>
             <source>It comes as it is, with no warranty</source>
@@ -1622,10 +1639,6 @@ Komento ei tuottanut tulostetta.</translation>
             <translation>Sen tekijät eivät ole vastuussa</translation>
         </message>
         <message>
-            <source>If something goes wrong, including lost files, lost work or a PC that will not start, the Wild OS project and its contributors are not responsible, as far as the law allows.</source>
-            <translation>Jos jokin menee vikaan, mukaan lukien kadonneet tiedostot, menetetty työ tai tietokone, joka ei käynnisty, Wild OS -projekti ja sen osallistujat eivät ole vastuussa lain sallimissa rajoissa.</translation>
-        </message>
-        <message>
             <source>Back up before you carry on</source>
             <translation>Varmuuskopioi ennen kuin jatkat</translation>
         </message>
@@ -1638,12 +1651,24 @@ Komento ei tuottanut tulostetta.</translation>
             <translation>Lue koko lisenssi</translation>
         </message>
         <message>
-            <source>Other software keeps its own terms: Brave, hardware drivers and anything you add from the Store. Windows mode needs your own Windows licence and Microsoft's terms.</source>
-            <translation>Muilla ohjelmistoilla on omat ehtonsa: Brave, laiteohjaimet ja kaikki, mitä lisäät Storesta. Windows-tila vaatii oman Windows-lisenssin, ja siihen sovelletaan Microsoftin ehtoja.</translation>
+            <source>Wild OS is free and open source. Here is what that means before you install it.</source>
+            <translation>Wild OS on ilmainen ja perustuu avoimeen lähdekoodiin. Lue ennen asennusta, mitä se tarkoittaa.</translation>
         </message>
         <message>
-            <source>I have read this. I accept that Wild OS comes with no warranty and that I install it at my own risk.</source>
-            <translation>Olen lukenut tämän. Hyväksyn, että Wild OS toimitetaan ilman takuuta ja että asennan sen omalla vastuullani.</translation>
+            <source>Released under the GNU General Public License, version 3 or later. No fee and no account.</source>
+            <translation>Julkaistu GNU General Public License -lisenssillä, versio 3 tai uudempi. Ei maksua eikä tiliä.</translation>
+        </message>
+        <message>
+            <source>If files or work are lost or a PC will not start, the project and its contributors are not responsible, as far as the law allows.</source>
+            <translation>Jos tiedostoja tai töitä katoaa tai tietokone ei käynnisty, projekti ja sen tekijät eivät ole vastuussa lain sallimissa rajoissa.</translation>
+        </message>
+        <message>
+            <source>I accept that Wild OS comes with no warranty and that I install it at my own risk.</source>
+            <translation>Hyväksyn, että Wild OS toimitetaan ilman takuuta ja että asennan sen omalla vastuullani.</translation>
+        </message>
+        <message>
+            <source>Other software keeps its own terms: Brave, hardware drivers and anything you add from the Store. Windows programs need your own Windows licence and Microsoft's terms.</source>
+            <translation>Muilla ohjelmistoilla on omat ehtonsa: Brave, laiteohjaimet ja kaikki Storesta lisättävä. Windows-ohjelmat vaativat oman Windows-lisenssin, ja niihin sovelletaan Microsoftin ehtoja.</translation>
         </message>
     </context>
     <context>
@@ -1685,10 +1710,6 @@ Komento ei tuottanut tulostetta.</translation>
             <translation>Sovellukset</translation>
         </message>
         <message>
-            <source>A few questions. Any answer can be changed later in Settings.</source>
-            <translation>Muutama kysymys. Voit muuttaa vastauksia myöhemmin Asetuksissa.</translation>
-        </message>
-        <message>
             <source>A real copy of Windows runs out of sight. Its programs appear in Start like any other app.</source>
             <translation>Aito Windowsin kopio toimii poissa näkyvistä. Sen ohjelmat näkyvät Käynnistä-valikossa kuten muutkin sovellukset.</translation>
         </message>
@@ -1697,24 +1718,12 @@ Komento ei tuottanut tulostetta.</translation>
             <translation>Valitse, mistä hankit pelisi. Wild OS asentaa valitsemasi ja ottaa käyttöön kaiken, mitä ne tarvitsevat.</translation>
         </message>
         <message>
-            <source>Untick anything you don't want. It all stays in the Store.</source>
-            <translation>Poista valinta kohdista, joita et halua. Kaikki on edelleen saatavilla Storessa.</translation>
-        </message>
-        <message>
             <source>Do you want to run Windows programs?</source>
             <translation>Haluatko käyttää Windows-ohjelmia?</translation>
         </message>
         <message>
-            <source>Microsoft Office and other Windows programs open beside your other apps, using a real copy of Windows kept in the background.</source>
-            <translation>Microsoft Office ja muut Windows-ohjelmat avautuvat muiden sovellustesi rinnalle. Taustalla toimii aito Windowsin kopio.</translation>
-        </message>
-        <message>
             <source>This PC has %1 GB of memory and this needs 8 GB, so it can't be turned on here.</source>
             <translation>Tässä tietokoneessa on %1 Gt muistia ja tähän tarvitaan 8 Gt, joten tätä ei voi ottaa käyttöön tällä tietokoneella.</translation>
-        </message>
-        <message>
-            <source>Takes about 45 GB of disk, 8 GB of memory and a Windows 11 Pro licence.</source>
-            <translation>Vaatii noin 45 Gt levytilaa, 8 Gt muistia ja Windows 11 Pro -lisenssin.</translation>
         </message>
         <message>
             <source>Do you want to play games?</source>
@@ -1725,36 +1734,12 @@ Komento ei tuottanut tulostetta.</translation>
             <translation>Valmistelee tämän tietokoneen Steamia varten. Useimmat Windows-pelit toimivat täällä ilman Windowsia.</translation>
         </message>
         <message>
-            <source>Takes a few minutes after install, plus disk space for the games.</source>
-            <translation>Kestää muutaman minuutin asennuksen jälkeen. Lisäksi pelit tarvitsevat levytilaa.</translation>
-        </message>
-        <message>
-            <source>Do you want the Wild OS apps?</source>
-            <translation>Haluatko Wild OS:n sovellukset?</translation>
-        </message>
-        <message>
-            <source>Wild OS comes with its own office apps: Write for documents, Tables for spreadsheets and Slides for presentations, plus Mail, Calendar and Notes. Music, Videos, PDF and Capture come either way.</source>
-            <translation>Wild OS:ssä on omat toimistosovellukset: Write asiakirjoille, Tables taulukoille ja Slides esityksille sekä Sähköposti, Kalenteri ja Muistiinpanot. Musiikki, Videot, PDF ja Kaappaus tulevat mukana joka tapauksessa.</translation>
-        </message>
-        <message>
-            <source>Yes, all of them</source>
-            <translation>Kyllä, kaikki</translation>
-        </message>
-        <message>
             <source>Let me choose</source>
             <translation>Valitsen itse</translation>
         </message>
         <message>
-            <source>No, keep it bare</source>
-            <translation>Ei, vain välttämättömät</translation>
-        </message>
-        <message>
             <source>Which browser do you want?</source>
             <translation>Minkä selaimen haluat?</translation>
-        </message>
-        <message>
-            <source>Brave is built in and blocks adverts and trackers. Any other is installed when you first sign in and becomes your default.</source>
-            <translation>Brave on valmiina ja estää mainokset ja seurannan. Muu selain asennetaan, kun kirjaudut sisään ensimmäisen kerran, ja siitä tulee oletusselaimesi.</translation>
         </message>
         <message>
             <source>How should Wild OS run?</source>
@@ -1801,10 +1786,6 @@ Komento ei tuottanut tulostetta.</translation>
             <translation>Poistettu käytöstä tämän tietokoneen laiteohjelmistossa. Se on otettava ensin käyttöön, mihin menee vain hetki.</translation>
         </message>
         <message>
-            <source>Show me how</source>
-            <translation>Näytä miten</translation>
-        </message>
-        <message>
             <source>Windows licence</source>
             <translation>Windows-lisenssi</translation>
         </message>
@@ -1819,18 +1800,6 @@ Komento ei tuottanut tulostetta.</translation>
         <message>
             <source>This PC came with a Windows licence, so it is used. If it is for Windows Home, you will be asked for a Windows 11 Pro key during setup.</source>
             <translation>Tämän tietokoneen mukana tuli Windows-lisenssi, joten sitä käytetään. Jos se on Windows Home -lisenssi, sinulta pyydetään Windows 11 Pro -tuoteavainta käyttöönoton aikana.</translation>
-        </message>
-        <message>
-            <source>No Windows licence was found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
-            <translation>Tästä tietokoneesta ei löytynyt Windows-lisenssiä. Sinulta pyydetään Windows 11 Pro -tuoteavainta käyttöönoton aikana.</translation>
-        </message>
-        <message>
-            <source>Disk space</source>
-            <translation>Levytila</translation>
-        </message>
-        <message>
-            <source>About 45 GB, so give Wild OS at least 85 GB when you choose where to install.</source>
-            <translation>Noin 45 Gt, joten anna Wild OS:lle vähintään 85 Gt, kun valitset asennuspaikan.</translation>
         </message>
         <message>
             <source>Your choices</source>
@@ -1865,20 +1834,8 @@ Komento ei tuottanut tulostetta.</translation>
             <translation>Aloitan sen myöhemmin</translation>
         </message>
         <message>
-            <source>I accept Microsoft's licence terms for Windows 11</source>
-            <translation>Hyväksyn Microsoftin lisenssiehdot Windows 11:lle</translation>
-        </message>
-        <message>
             <source>I accept Microsoft's licence terms for %1</source>
             <translation>Hyväksyn Microsoftin lisenssiehdot: %1</translation>
-        </message>
-        <message>
-            <source>Where do you get your games?</source>
-            <translation>Mistä hankit pelisi?</translation>
-        </message>
-        <message>
-            <source>Steam</source>
-            <translation>Steam</translation>
         </message>
         <message>
             <source>The biggest store. Most Windows games on it run here as they are.</source>
@@ -1893,14 +1850,6 @@ Komento ei tuottanut tulostetta.</translation>
             <translation>Molemmat yhdessä paikassa Heroic-sovelluksen kautta.</translation>
         </message>
         <message>
-            <source>Do you play online games with anti-cheat?</source>
-            <translation>Pelaatko verkkopelejä, joissa on huijauksenesto?</translation>
-        </message>
-        <message>
-            <source>Some multiplayer games only start on a PC that can prove it hasn't been tampered with. Saying yes gets this PC ready for them.</source>
-            <translation>Jotkin moninpelit käynnistyvät vain tietokoneessa, joka voi todistaa, ettei sitä ole peukaloitu. Jos vastaat kyllä, tämä tietokone valmistellaan niitä varten.</translation>
-        </message>
-        <message>
             <source>Started the modern way</source>
             <translation>Käynnistetty nykyaikaisella tavalla</translation>
         </message>
@@ -1911,10 +1860,6 @@ Komento ei tuottanut tulostetta.</translation>
         <message>
             <source>This installer was started in UEFI mode.</source>
             <translation>Tämä asennusohjelma käynnistettiin UEFI-tilassa.</translation>
-        </message>
-        <message>
-            <source>This installer was started in legacy mode, where anti-cheat can never work. Restart it in UEFI mode first.</source>
-            <translation>Tämä asennusohjelma käynnistettiin vanhassa tilassa (legacy), jossa huijauksenesto ei voi koskaan toimia. Käynnistä se ensin uudelleen UEFI-tilassa.</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -1937,16 +1882,98 @@ Komento ei tuottanut tulostetta.</translation>
             <translation>Nämä pelit tarvitsevat TPM 2.0 -sirun, eikä tässä tietokoneessa ole sellaista.</translation>
         </message>
         <message>
-            <source>Turned on for you: 32-bit support, which Steam and many games need.</source>
-            <translation>Otettu käyttöön puolestasi: 32-bittinen tuki, jota Steam ja monet pelit tarvitsevat.</translation>
-        </message>
-        <message>
             <source>No</source>
             <translation>Ei</translation>
         </message>
         <message>
             <source>Yes</source>
             <translation>Kyllä</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Asiakirjat</translation>
+        </message>
+        <message>
+            <source>Spreadsheets</source>
+            <translation>Taulukot</translation>
+        </message>
+        <message>
+            <source>Presentations</source>
+            <translation>Esitykset</translation>
+        </message>
+        <message>
+            <source>Email, events, people and tasks</source>
+            <translation>Sähköposti, tapahtumat, yhteystiedot ja tehtävät</translation>
+        </message>
+        <message>
+            <source>Quick notes and lists</source>
+            <translation>Pikaiset muistiinpanot ja luettelot</translation>
+        </message>
+        <message>
+            <source>Five questions. Any answer can be changed later in Settings.</source>
+            <translation>Viisi kysymystä. Kaikkia vastauksia voi muuttaa myöhemmin Asetuksissa.</translation>
+        </message>
+        <message>
+            <source>Turn off anything you don't want. It all stays in the Store.</source>
+            <translation>Poista käytöstä se, mitä et halua. Kaikki on edelleen saatavilla Storessa.</translation>
+        </message>
+        <message>
+            <source>Such as Microsoft Office, using a real copy of Windows in the background. Takes 45 GB of disk and a Windows 11 Pro licence.</source>
+            <translation>Esimerkiksi Microsoft Office. Taustalla toimii aito Windowsin kopio. Vaatii 45 Gt levytilaa ja Windows 11 Pro -lisenssin.</translation>
+        </message>
+        <message>
+            <source>Do you want the Wild OS office apps?</source>
+            <translation>Haluatko Wild OS:n toimistosovellukset?</translation>
+        </message>
+        <message>
+            <source>Write, Tables, Slides, Mail and Calendar, and Notes. Music, Videos, PDF and Capture come either way.</source>
+            <translation>Write, Tables, Slides, Sähköposti ja Kalenteri sekä Muistiinpanot. Musiikki, Videot, PDF ja Kaappaus tulevat joka tapauksessa.</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <extracomment>The choices beside "Do you want the Wild OS office apps?"</extracomment>
+            <translation>Kaikki</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <extracomment>One of the choices beside "Do you want the Wild OS office apps?"</extracomment>
+            <translation>Ei mitään</translation>
+        </message>
+        <message>
+            <source>Brave is built in and blocks adverts and trackers.</source>
+            <translation>Brave on valmiina ja estää mainokset ja seurannan.</translation>
+        </message>
+        <message>
+            <source>%1 is installed when you first sign in and becomes your default.</source>
+            <translation>%1 asennetaan, kun kirjaudut sisään ensimmäisen kerran, ja siitä tulee oletusselain.</translation>
+        </message>
+        <message>
+            <source>None found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>Tästä tietokoneesta ei löytynyt lisenssiä. Sinulta pyydetään Windows 11 Pro -tuoteavainta käyttöönoton aikana.</translation>
+        </message>
+        <message>
+            <source>Read Microsoft's terms</source>
+            <translation>Lue Microsoftin ehdot</translation>
+        </message>
+        <message>
+            <source>Online games with anti-cheat</source>
+            <translation>Verkkopelit, joissa on huijauksenesto</translation>
+        </message>
+        <message>
+            <source>Some only start on a PC that can prove it hasn't been tampered with. This gets it ready for them.</source>
+            <translation>Jotkin pelit käynnistyvät vain tietokoneella, joka voi todistaa, ettei sitä ole peukaloitu. Tämä valmistelee tietokoneen niitä varten.</translation>
+        </message>
+        <message>
+            <source>Can this PC do anti-cheat?</source>
+            <translation>Tukeeko tämä tietokone huijauksenestoa?</translation>
+        </message>
+        <message>
+            <source>Anti-cheat can never work in legacy mode. Restart the installer in UEFI mode first.</source>
+            <translation>Huijauksenesto ei voi toimia vanhassa BIOS-tilassa. Käynnistä asennusohjelma ensin uudelleen UEFI-tilassa.</translation>
+        </message>
+        <message>
+            <source>32-bit support, which Steam and many games need, is turned on for you.</source>
+            <translation>Steamin ja monien pelien tarvitsema 32-bittinen tuki otetaan käyttöön puolestasi.</translation>
         </message>
     </context>
     <context>
@@ -1977,12 +2004,8 @@ Komento ei tuottanut tulostetta.</translation>
         </message>
         <message>
             <source>Settings</source>
-            <extracomment>A step of the install, not the Settings app: the keyboard, language and time zone.</extracomment>
+            <extracomment>A step of the install, not the Settings app: the language, keyboard and the answers given.</extracomment>
             <translation>Asetukset</translation>
-        </message>
-        <message>
-            <source>Applying your keyboard, language and time zone</source>
-            <translation>Otetaan käyttöön näppäimistösi, kielesi ja aikavyöhykkeesi</translation>
         </message>
         <message>
             <source>Start-up menu</source>
@@ -2035,46 +2058,6 @@ Komento ei tuottanut tulostetta.</translation>
             <translation>Asennuksen edistyminen</translation>
         </message>
         <message>
-            <source>While you wait</source>
-            <translation>Odottaessasi</translation>
-        </message>
-        <message>
-            <source>Secure by default</source>
-            <translation>Oletuksena suojattu</translation>
-        </message>
-        <message>
-            <source>Your disk is encrypted, and app confinement and kernel hardening are on before you ever sign in.</source>
-            <translation>Levysi on salattu, ja sovellusten eristys ja ytimen koventaminen ovat käytössä jo ennen kuin kirjaudut ensimmäistä kertaa.</translation>
-        </message>
-        <message>
-            <source>App confinement and kernel hardening are on before you ever sign in. There is nothing to set up.</source>
-            <translation>Sovellusten eristys ja ytimen koventaminen ovat käytössä jo ennen kuin kirjaudut ensimmäistä kertaa. Mitään ei tarvitse määrittää.</translation>
-        </message>
-        <message>
-            <source>Runs Windows apps</source>
-            <translation>Ajaa Windows-sovelluksia</translation>
-        </message>
-        <message>
-            <source>Double-click a Windows installer and Wild OS builds a sandbox for it.</source>
-            <translation>Kaksoisnapsauta Windows-asennusohjelmaa, niin Wild OS rakentaa sille hiekkalaatikon.</translation>
-        </message>
-        <message>
-            <source>Your files come too</source>
-            <translation>Tiedostosi tulevat mukaan</translation>
-        </message>
-        <message>
-            <source>After the restart you can copy documents, photos and bookmarks across from Windows.</source>
-            <translation>Uudelleenkäynnistyksen jälkeen voit kopioida asiakirjat, valokuvat ja kirjanmerkit Windowsista.</translation>
-        </message>
-        <message>
-            <source>After the restart you can bring documents, photos and bookmarks across from a USB drive or your old computer.</source>
-            <translation>Uudelleenkäynnistyksen jälkeen voit tuoda asiakirjat, valokuvat ja kirjanmerkit USB-asemalta tai vanhasta tietokoneestasi.</translation>
-        </message>
-        <message>
-            <source>What's happening</source>
-            <translation>Mitä tapahtuu</translation>
-        </message>
-        <message>
             <source>Off</source>
             <extracomment>Under the "Encryption" step of the install: it was skipped.</extracomment>
             <translation>Ei käytössä</translation>
@@ -2099,17 +2082,40 @@ Komento ei tuottanut tulostetta.</translation>
             <extracomment>Under the step that comes after the one the install is at.</extracomment>
             <translation>Seuraavana</translation>
         </message>
+        <message>
+            <source>Applying your language, keyboard and choices</source>
+            <translation>Otetaan käyttöön kieli, näppäimistö ja valintasi</translation>
+        </message>
+        <message>
+            <source>Everything starts here</source>
+            <translation>Kaikki alkaa tästä</translation>
+        </message>
+        <message>
+            <source>Press the Windows key and type. Start finds apps, files and settings on this PC, and nothing you type leaves it.</source>
+            <translation>Paina Windows-näppäintä ja kirjoita. Käynnistä löytää tämän tietokoneen sovellukset, tiedostot ja asetukset, eikä mikään kirjoittamasi poistu siltä.</translation>
+        </message>
+        <message>
+            <source>Mail and calendar, built in</source>
+            <translation>Sähköposti ja kalenteri valmiina</translation>
+        </message>
+        <message>
+            <source>Add your email accounts once and your messages, events and people are together.</source>
+            <translation>Lisää sähköpostitilisi kerran, niin viestit, tapahtumat ja yhteystiedot ovat yhdessä paikassa.</translation>
+        </message>
+        <message>
+            <source>Open the files you have</source>
+            <translation>Avaa nykyiset tiedostosi</translation>
+        </message>
+        <message>
+            <source>Tables, Write and Slides open and save Excel, Word and PowerPoint files.</source>
+            <translation>Tables, Write ja Slides avaavat ja tallentavat Excel-, Word- ja PowerPoint-tiedostoja.</translation>
+        </message>
     </context>
     <context>
         <name>summaryq</name>
         <message>
-            <source>this disk, %1</source>
-            <extracomment>Takes the place of %1 in "Alongside Windows on %1", "In place of Windows on %1", "The whole of %1" and "Partitions you set up on %1". Its own %1 is a size such as 500 GB.</extracomment>
-            <translation>tämä levy, %1</translation>
-        </message>
-        <message>
             <source>%1, %2</source>
-            <extracomment>The name of a disk and its size. It takes the place of %1 in "Alongside Windows on %1" and the like.</extracomment>
+            <extracomment>The name of a disk and its size.</extracomment>
             <translation>%1, %2</translation>
         </message>
         <message>
@@ -2117,17 +2123,9 @@ Komento ei tuottanut tulostetta.</translation>
             <translation>Valmiina asentamaan</translation>
         </message>
         <message>
-            <source>Check everything below. This is the last step before anything on your disk changes.</source>
-            <translation>Tarkista kaikki alla oleva. Tämä on viimeinen vaihe, ennen kuin mikään levylläsi muuttuu.</translation>
-        </message>
-        <message>
             <source>%1 GB</source>
             <extracomment>A size. GB as people write it: Go in French, for instance.</extracomment>
             <translation>%1 Gt</translation>
-        </message>
-        <message>
-            <source>%1, encrypted with your disk password</source>
-            <translation>%1, salattu levysalasanallasi</translation>
         </message>
         <message>
             <source>%1, not encrypted</source>
@@ -2139,28 +2137,8 @@ Komento ei tuottanut tulostetta.</translation>
             <translation>Minne</translation>
         </message>
         <message>
-            <source>Alongside Windows on %1</source>
-            <translation>Windowsin rinnalle: %1</translation>
-        </message>
-        <message>
-            <source>Alongside the other system on %1</source>
-            <translation>Toisen järjestelmän rinnalle: %1</translation>
-        </message>
-        <message>
-            <source>Windows</source>
-            <translation>Windows</translation>
-        </message>
-        <message>
             <source>Other system</source>
             <translation>Toinen järjestelmä</translation>
-        </message>
-        <message>
-            <source>Shrinks to %1. Its files and programs stay exactly as they are.</source>
-            <translation>Pienenee kokoon %1. Sen tiedostot ja ohjelmat pysyvät täsmälleen ennallaan.</translation>
-        </message>
-        <message>
-            <source>Wild OS</source>
-            <translation>Wild OS</translation>
         </message>
         <message>
             <source>Will erase</source>
@@ -2172,66 +2150,13 @@ Komento ei tuottanut tulostetta.</translation>
             <translation>Ei mitään</translation>
         </message>
         <message>
-            <source>In place of Windows on %1</source>
-            <translation>Windowsin tilalle: %1</translation>
-        </message>
-        <message>
-            <source>The whole of %1</source>
-            <translation>Koko levy: %1</translation>
-        </message>
-        <message>
-            <source>Erased, with all its files and programs.</source>
-            <translation>Poistetaan, samoin kaikki sen tiedostot ja ohjelmat.</translation>
-        </message>
-        <message>
             <source>Everything on this disk</source>
             <translation>Kaikki tällä levyllä</translation>
-        </message>
-        <message>
-            <source>Partitions you set up on %1</source>
-            <translation>Itse määrittämäsi osiot: %1</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>Näppäimistö</translation>
-        </message>
-        <message>
-            <source>Windows %1</source>
-            <extracomment>%1 is a size. Shown in a bar that draws how the disk is shared.</extracomment>
-            <translation>Windows %1</translation>
-        </message>
-        <message>
-            <source>Other system %1</source>
-            <translation>Toinen järjestelmä %1</translation>
-        </message>
-        <message>
-            <source>Wild OS %1, encrypted</source>
-            <translation>Wild OS %1, salattu</translation>
-        </message>
-        <message>
-            <source>Wild OS %1</source>
-            <translation>Wild OS %1</translation>
         </message>
         <message>
             <source>Change</source>
             <extracomment>A link beside a row of the summary, back to where it was chosen.</extracomment>
             <translation>Muuta</translation>
-        </message>
-        <message>
-            <source>Takes about 10 minutes. Keep the computer plugged in.</source>
-            <translation>Kestää noin 10 minuuttia. Pidä tietokone kytkettynä verkkovirtaan.</translation>
-        </message>
-        <message>
-            <source>Takes about 10 minutes. Keep the computer plugged in; you can keep using this trial while it installs.</source>
-            <translation>Kestää noin 10 minuuttia. Pidä tietokone kytkettynä verkkovirtaan. Voit jatkaa tämän kokeiluversion käyttöä asennuksen aikana.</translation>
-        </message>
-        <message>
-            <source>Steam</source>
-            <translation>Steam</translation>
-        </message>
-        <message>
-            <source>Heroic</source>
-            <translation>Heroic</translation>
         </message>
         <message>
             <source>Anti-cheat</source>
@@ -2242,32 +2167,12 @@ Komento ei tuottanut tulostetta.</translation>
             <translation>Windows-ohjelmat</translation>
         </message>
         <message>
-            <source>%1 and Music, Videos, PDF and Capture, without the office apps</source>
-            <translation>%1 sekä Musiikki, Videot, PDF ja Kaappaus, ilman toimistosovelluksia</translation>
-        </message>
-        <message>
             <source>%1 and %2 of the 5 office apps</source>
             <translation>%1 ja %2 viidestä toimistosovelluksesta</translation>
         </message>
         <message>
-            <source>%1 and all the Wild OS apps</source>
-            <translation>%1 ja kaikki Wild OS:n sovellukset</translation>
-        </message>
-        <message>
             <source>Comes with</source>
             <translation>Mukana</translation>
-        </message>
-        <message>
-            <source>Runs</source>
-            <translation>Tila</translation>
-        </message>
-        <message>
-            <source>Light on memory</source>
-            <translation>Muistia säästävä</translation>
-        </message>
-        <message>
-            <source>Full experience</source>
-            <translation>Täysi kokemus</translation>
         </message>
         <message>
             <source>After you sign in</source>
@@ -2281,44 +2186,107 @@ Komento ei tuottanut tulostetta.</translation>
             <source>Nothing more to set up</source>
             <translation>Ei muuta määritettävää</translation>
         </message>
+        <message>
+            <source>This is the last step before anything on your disk changes.</source>
+            <translation>Tämä on viimeinen vaihe, ennen kuin levylläsi muutetaan mitään.</translation>
+        </message>
+        <message>
+            <source>%1, without the office apps</source>
+            <translation>%1, ilman toimistosovelluksia</translation>
+        </message>
+        <message>
+            <source>%1 and all the office apps</source>
+            <translation>%1 ja kaikki toimistosovellukset</translation>
+        </message>
+        <message>
+            <source>%1, light on memory</source>
+            <extracomment>%1 is what is installed, such as "Brave and all the office apps". "full experience" is how Wild OS runs.</extracomment>
+            <translation>%1, muistia säästävä</translation>
+        </message>
+        <message>
+            <source>%1, full experience</source>
+            <translation>%1, täysi kokemus</translation>
+        </message>
+        <message>
+            <source>Beside Windows, which shrinks to %1</source>
+            <translation>Windowsin rinnalle, Windowsin uusi koko on %1</translation>
+        </message>
+        <message>
+            <source>Beside the other system, which shrinks to %1</source>
+            <translation>Toisen järjestelmän rinnalle, sen uusi koko on %1</translation>
+        </message>
+        <message>
+            <source>In place of Windows</source>
+            <translation>Windowsin tilalle</translation>
+        </message>
+        <message>
+            <source>The whole disk</source>
+            <translation>Koko levy</translation>
+        </message>
+        <message>
+            <source>The partitions you set up</source>
+            <translation>Määrittämäsi osiot</translation>
+        </message>
+        <message>
+            <source>%1, encrypted</source>
+            <extracomment>%1 is where Wild OS goes, such as "In place of Windows".</extracomment>
+            <translation>%1, salattu</translation>
+        </message>
+        <message>
+            <source>Including Windows and all its files and programs.</source>
+            <translation>Mukaan lukien Windows sekä kaikki sen tiedostot ja ohjelmat.</translation>
+        </message>
+        <message>
+            <source>Including the other system and all its files.</source>
+            <translation>Mukaan lukien toinen järjestelmä ja kaikki sen tiedostot.</translation>
+        </message>
+        <message>
+            <source>Language</source>
+            <translation>Kieli</translation>
+        </message>
+        <message>
+            <source>%1, %2 keyboard</source>
+            <extracomment>The language, then the name of a keyboard layout.</extracomment>
+            <translation>%1, näppäimistö: %2</translation>
+        </message>
+        <message>
+            <source>Takes about 10 minutes. Keep the PC plugged in.</source>
+            <translation>Kestää noin 10 minuuttia. Pidä tietokone kytkettynä verkkovirtaan.</translation>
+        </message>
     </context>
     <context>
         <name>welcomeq</name>
         <message>
-            <source>Before we start</source>
-            <translation>Ennen kuin aloitetaan</translation>
-        </message>
-        <message>
             <source>Checking this computer.</source>
             <translation>Tarkistetaan tätä tietokonetta.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. One thing in Windows needs changing before Wild OS can safely sit alongside it.</source>
-            <translation>Tämä tietokone on tarkistettu. Yksi asia Windowsissa on muutettava, ennen kuin Wild OS voi olla turvallisesti sen rinnalla.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Two things in Windows need changing before Wild OS can safely sit alongside it.</source>
-            <translation>Tämä tietokone on tarkistettu. Kaksi asiaa Windowsissa on muutettava, ennen kuin Wild OS voi olla turvallisesti sen rinnalla.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Three things in Windows need changing before Wild OS can safely sit alongside it.</source>
-            <translation>Tämä tietokone on tarkistettu. Kolme asiaa Windowsissa on muutettava, ennen kuin Wild OS voi olla turvallisesti sen rinnalla.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. One thing needs your attention.</source>
-            <translation>Tämä tietokone on tarkistettu. Yksi asia vaatii huomiotasi.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Everything is ready for Wild OS.</source>
-            <translation>Tämä tietokone on tarkistettu. Kaikki on valmista Wild OS:ää varten.</translation>
         </message>
         <message>
             <source>Wild OS cannot be installed on this computer</source>
             <translation>Wild OS:ää ei voi asentaa tähän tietokoneeseen</translation>
         </message>
         <message>
-            <source>Show me how</source>
-            <translation>Näytä miten</translation>
+            <source>This PC</source>
+            <translation>Tämä tietokone</translation>
+        </message>
+        <message>
+            <source>One thing in Windows needs changing before Wild OS can sit beside it. Replacing Windows needs no change.</source>
+            <translation>Yksi asia on muutettava Windowsissa, ennen kuin Wild OS mahtuu sen rinnalle. Windowsin korvaaminen ei vaadi muutoksia.</translation>
+        </message>
+        <message>
+            <source>Two things in Windows need changing before Wild OS can sit beside it. Replacing Windows needs neither.</source>
+            <translation>Kaksi asiaa on muutettava Windowsissa, ennen kuin Wild OS mahtuu sen rinnalle. Windowsin korvaaminen ei vaadi kumpaakaan.</translation>
+        </message>
+        <message>
+            <source>Three things in Windows need changing before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
+            <translation>Kolme asiaa on muutettava Windowsissa, ennen kuin Wild OS mahtuu sen rinnalle. Windowsin korvaaminen ei vaadi niistä yhtäkään.</translation>
+        </message>
+        <message>
+            <source>One thing needs your attention.</source>
+            <translation>Yksi asia vaatii huomiotasi.</translation>
+        </message>
+        <message>
+            <source>Everything is ready for Wild OS.</source>
+            <translation>Kaikki on valmista Wild OS:ää varten.</translation>
         </message>
     </context>
 </TS>

@@ -38,24 +38,10 @@ The installer will quit and all changes will be lost.</source>
             <translation>%1가 이미 이 디스크에 설치되어 있습니다. 다시 설치하면 이를 포함하여 디스크의 모든 내용이 대체됩니다.</translation>
         </message>
         <message>
-            <source>%1 is using %2 of its space</source>
-            <extracomment>%1 is the other system (Windows), %2 a size such as 120 GB.</extracomment>
-            <translation>%1: %2 사용 중</translation>
-        </message>
-        <message>
-            <source>%1, %2</source>
-            <extracomment>%1 is the name of a disk, %2 its size.</extracomment>
-            <translation>%1, %2</translation>
-        </message>
-        <message>
             <source>Bootloader location:</source>
             <comment>@label</comment>
             <extracomment>Wild OS says "Install the boot loader on:" instead. Translate that, not the text above.</extracomment>
             <translation>부트 로더 설치 위치:</translation>
-        </message>
-        <message>
-            <source>Choose disks and partitions yourself. For experienced users.</source>
-            <translation>디스크와 파티션을 직접 선택합니다. 숙련된 사용자용입니다.</translation>
         </message>
         <message>
             <source>EFI system partition:</source>
@@ -64,57 +50,9 @@ The installer will quit and all changes will be lost.</source>
             <translation>시작 파티션:</translation>
         </message>
         <message>
-            <source>Erases the whole disk, %1 and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>%1 및 내 파일을 포함하여 디스크 전체를 지웁니다. 보관할 내용은 먼저 안전한 곳에 복사하세요.</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk, the %1 already on it and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>이미 설치된 %1 및 내 파일을 포함하여 디스크 전체를 지웁니다. 보관할 내용은 먼저 안전한 곳에 복사하세요.</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk, the other systems and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>다른 시스템과 내 파일을 포함하여 디스크 전체를 지웁니다. 보관할 내용은 먼저 안전한 곳에 복사하세요.</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk. Copy anything you want to keep somewhere safe first.</source>
-            <translation>디스크 전체를 지웁니다. 보관할 내용은 먼저 안전한 곳에 복사하세요.</translation>
-        </message>
-        <message>
-            <source>Install alongside %1</source>
-            <translation>%1와(과) 함께 설치</translation>
-        </message>
-        <message>
-            <source>Install alongside the other systems</source>
-            <translation>다른 시스템과 함께 설치</translation>
-        </message>
-        <message>
-            <source>Keeps %1 and all your files. Drag the divider to share the space.</source>
-            <translation>%1 및 내 파일을 모두 유지합니다. 구분선을 끌어 공간을 나누세요.</translation>
-        </message>
-        <message>
-            <source>Keeps them and all your files. Drag the divider to share the space.</source>
-            <translation>다른 시스템과 내 파일을 모두 유지합니다. 구분선을 끌어 공간을 나누세요.</translation>
-        </message>
-        <message>
             <source>No swap</source>
             <comment>@label</comment>
             <translation>스왑 없음</translation>
-        </message>
-        <message>
-            <source>Not available until Windows is shut down fully. See Before we start.</source>
-            <translation>Windows를 완전히 종료해야 사용할 수 있습니다. "시작하기 전에"를 참조하세요.</translation>
-        </message>
-        <message>
-            <source>Not available while BitLocker is on in Windows. See Before we start.</source>
-            <translation>Windows에서 BitLocker가 켜져 있는 동안에는 사용할 수 없습니다. "시작하기 전에"를 참조하세요.</translation>
-        </message>
-        <message>
-            <source>Not available while Windows Fast Startup is on. See Before we start.</source>
-            <translation>Windows 빠른 시작이 켜져 있는 동안에는 사용할 수 없습니다. "시작하기 전에"를 참조하세요.</translation>
-        </message>
-        <message>
-            <source>Planning to use Windows mode? Give %1 100 GB or more.</source>
-            <translation>Windows 모드를 사용할 계획인가요? %1에 100GB 이상을 할당하세요.</translation>
         </message>
         <message>
             <source>Replace %1 with %2</source>
@@ -124,10 +62,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Replace a partition</source>
             <translation>파티션 바꾸기</translation>
-        </message>
-        <message>
-            <source>Replace everything on this disk</source>
-            <translation>이 디스크의 모든 내용 바꾸기</translation>
         </message>
         <message>
             <source>Replaces a partition with %1.</source>
@@ -140,18 +74,10 @@ The installer will quit and all changes will be lost.</source>
             <translation>디스크(&amp;D)</translation>
         </message>
         <message>
-            <source>Something else</source>
-            <translation>다른 방법</translation>
-        </message>
-        <message>
             <source>Swap to file</source>
             <comment>@label</comment>
             <extracomment>Wild OS says "Swap file" instead. Translate that, not the text above.</extracomment>
             <translation>스왑 파일</translation>
-        </message>
-        <message>
-            <source>There is no other system on this disk, so %1 can use all of it.</source>
-            <translation>이 디스크에는 다른 시스템이 없으므로 %1가 전체를 사용할 수 있습니다.</translation>
         </message>
         <message>
             <source>This storage device already has an operating system on it, but the partition table &lt;strong&gt;%1&lt;/strong&gt; is different from the needed &lt;strong&gt;%2&lt;/strong&gt;.&lt;br/&gt;</source>
@@ -174,33 +100,155 @@ The installer will quit and all changes will be lost.</source>
             <translation>이 컴퓨터에서 %1을(를) 찾았지만 그 옆에 %2를 설치할 공간을 만들 수 없습니다. 여유 공간이 부족하거나 BitLocker로 잠겨 있을 수 있습니다.</translation>
         </message>
         <message>
-            <source>We found %1 on this computer. To keep it, first change the Windows settings listed in Before we start.</source>
-            <translation>이 컴퓨터에서 %1을(를) 찾았습니다. 유지하려면 먼저 "시작하기 전에"에 나와 있는 Windows 설정을 변경하세요.</translation>
-        </message>
-        <message>
-            <source>We found %1 on this computer. You can keep it and choose which one to use each time you start up.</source>
-            <translation>이 컴퓨터에서 %1을(를) 찾았습니다. 유지하면서 컴퓨터를 시작할 때마다 어느 쪽을 사용할지 선택할 수 있습니다.</translation>
-        </message>
-        <message>
             <source>We found other systems on this computer, but %1 cannot make room beside them.</source>
             <translation>이 컴퓨터에서 다른 시스템을 찾았지만 그 옆에 %1를 설치할 공간을 만들 수 없습니다.</translation>
-        </message>
-        <message>
-            <source>We found other systems on this computer. You can keep them and choose which one to use each time you start up.</source>
-            <translation>이 컴퓨터에서 다른 시스템을 찾았습니다. 유지하면서 컴퓨터를 시작할 때마다 어느 것을 사용할지 선택할 수 있습니다.</translation>
         </message>
         <message>
             <source>Where should %1 go?</source>
             <translation>%1를 어디에 설치하시겠습니까?</translation>
         </message>
         <message>
-            <source>Windows needs 40 GB free for this. See Before we start.</source>
-            <translation>이 방법을 사용하려면 Windows에 40GB의 여유 공간이 필요합니다. "시작하기 전에"를 참조하세요.</translation>
+            <source>another system</source>
+            <extracomment>Takes the place of a name such as Windows in "Keep %1 and add %2", "Replace %1 with %2" and "We found %1 on this computer".</extracomment>
+            <translation>다른 시스템</translation>
         </message>
         <message>
-            <source>another system</source>
-            <extracomment>Takes the place of a name such as Windows in "Install alongside %1", "Replace %1 with %2" and "We found %1 on this computer".</extracomment>
-            <translation>다른 시스템</translation>
+            <source>%1 and Windows programs need %2. Give %1 more room, or turn Windows programs off in Your setup.</source>
+            <translation>%1 및 Windows 프로그램에는 %2가 필요합니다. %1에 공간을 더 주거나 "내 설정"에서 Windows 프로그램을 끄세요.</translation>
+        </message>
+        <message>
+            <source>%1 gets %2 for itself and Windows programs, and %3 for your files.</source>
+            <extracomment>%1 is Wild OS, %2 and %3 are sizes.</extracomment>
+            <translation>%1 및 Windows 프로그램에 %2, 내 파일에 %3가 할당됩니다.</translation>
+        </message>
+        <message>
+            <source>%1 gets %2 for itself, and %3 for your files.</source>
+            <extracomment>%1 is Wild OS, %2 and %3 are sizes.</extracomment>
+            <translation>%1에 %2, 내 파일에 %3가 할당됩니다.</translation>
+        </message>
+        <message>
+            <source>%1 gets the whole disk. %2 and every file on it are erased.</source>
+            <extracomment>%1 is Wild OS, %2 the other system (Windows).</extracomment>
+            <translation>%1에서 디스크 전체를 사용합니다. %2 및 그 안의 모든 파일이 지워집니다.</translation>
+        </message>
+        <message>
+            <source>%1 gets the whole disk. The other systems and every file on them are erased.</source>
+            <translation>%1에서 디스크 전체를 사용합니다. 다른 시스템과 그 안의 모든 파일이 지워집니다.</translation>
+        </message>
+        <message>
+            <source>%1 keeps %2 and uses %3 today.</source>
+            <extracomment>%1 is the other system (Windows), %2 and %3 are sizes.</extracomment>
+            <translation>%1에는 %2가 유지되며 현재 %3를 사용 중입니다.</translation>
+        </message>
+        <message>
+            <source>%1 needs %2. Give it more room.</source>
+            <translation>%1에는 %2가 필요합니다. 공간을 더 주세요.</translation>
+        </message>
+        <message>
+            <source>Choose partitions and what each is for. For experienced users.</source>
+            <translation>파티션과 각 파티션의 용도를 선택합니다. 숙련된 사용자용입니다.</translation>
+        </message>
+        <message>
+            <source>Everything on the disk is erased, the %1 already on it and your files included.</source>
+            <translation>이미 설치된 %1 및 내 파일을 포함하여 디스크의 모든 내용이 지워집니다.</translation>
+        </message>
+        <message>
+            <source>Everything on the disk is erased.</source>
+            <translation>디스크의 모든 내용이 지워집니다.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased, including %1 and every file and program on it. Copy anything you want to keep first.</source>
+            <translation>%1 및 그 안의 모든 파일과 프로그램을 포함하여 이 디스크의 모든 내용이 지워집니다. 보관할 내용은 먼저 복사하세요.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased, including %1 and the %2 of files and programs on it. Copy anything you want to keep first.</source>
+            <translation>%1 및 그 안의 파일과 프로그램 %2를 포함하여 이 디스크의 모든 내용이 지워집니다. 보관할 내용은 먼저 복사하세요.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased.</source>
+            <translation>이 디스크의 모든 내용이 지워집니다.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased. Copy anything you want to keep first.</source>
+            <translation>이 디스크의 모든 내용이 지워집니다. 보관할 내용은 먼저 복사하세요.</translation>
+        </message>
+        <message>
+            <source>Half each</source>
+            <extracomment>Both systems get half of the disk. One of three choices side by side, so keep it short.</extracomment>
+            <translation>절반씩</translation>
+        </message>
+        <message>
+            <source>How much should %1 get?</source>
+            <translation>%1에 공간을 얼마나 할당하시겠습니까?</translation>
+        </message>
+        <message>
+            <source>Keep %1 and add %2</source>
+            <extracomment>%1 is the other system (Windows), %2 is Wild OS.</extracomment>
+            <translation>%1를 유지하고 %2 추가</translation>
+        </message>
+        <message>
+            <source>Keep the other systems and add %1</source>
+            <translation>다른 시스템을 유지하고 %1 추가</translation>
+        </message>
+        <message>
+            <source>Not available until Windows has 40 GB free. See This PC.</source>
+            <translation>Windows에 여유 공간이 40GB가 될 때까지 사용할 수 없습니다. "이 PC"를 참조하세요.</translation>
+        </message>
+        <message>
+            <source>Not available until the Windows settings on This PC are changed.</source>
+            <translation>"이 PC"에 표시된 Windows 설정을 변경할 때까지 사용할 수 없습니다.</translation>
+        </message>
+        <message>
+            <source>Nothing is erased.</source>
+            <translation>아무것도 지워지지 않습니다.</translation>
+        </message>
+        <message>
+            <source>Recommended, %1</source>
+            <extracomment>%1 is a size. One of three choices side by side, so keep it short.</extracomment>
+            <translation>추천, %1</translation>
+        </message>
+        <message>
+            <source>Set up disks yourself</source>
+            <translation>디스크 직접 설정</translation>
+        </message>
+        <message>
+            <source>Smallest, %1</source>
+            <extracomment>%1 is a size. One of three choices side by side, so keep it short.</extracomment>
+            <translation>최소, %1</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with %2 on it.</source>
+            <extracomment>%1 is a size, %2 the other system (Windows).</extracomment>
+            <translation>이 PC에는 %1 디스크가 하나 있으며 %2 시스템이 설치되어 있습니다.</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with no other system on it.</source>
+            <translation>이 PC에는 %1 디스크가 하나 있으며 다른 시스템은 없습니다.</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with other systems on it.</source>
+            <translation>이 PC에는 %1 디스크가 하나 있으며 다른 시스템이 있습니다.</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with %2 on it.</source>
+            <extracomment>%1 is a size, %2 the other system (Windows).</extracomment>
+            <translation>이 디스크는 %1 디스크이며 %2 시스템이 설치되어 있습니다.</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with no other system on it.</source>
+            <translation>이 디스크는 %1 디스크이며 다른 시스템은 없습니다.</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with other systems on it.</source>
+            <translation>이 디스크는 %1 디스크이며 다른 시스템이 있습니다.</translation>
+        </message>
+        <message>
+            <source>Use the whole disk</source>
+            <translation>디스크 전체 사용</translation>
+        </message>
+        <message>
+            <source>You pick which to use each time the PC starts. Nothing is erased.</source>
+            <translation>PC를 시작할 때마다 어느 것을 사용할지 선택합니다. 아무것도 지워지지 않습니다.</translation>
         </message>
     </context>
     <context>
@@ -245,11 +293,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>%1MB</translation>
         </message>
         <message>
-            <source>%1, %2. Nothing changes until you press Install.</source>
-            <extracomment>%1 is the name of a disk, %2 its size. Install is the button's word, as in the footer.</extracomment>
-            <translation>%1, %2. "설치"를 누르기 전에는 아무것도 변경되지 않습니다.</translation>
-        </message>
-        <message>
             <source>%1, encrypted</source>
             <extracomment>%1 is a file system such as Btrfs.</extracomment>
             <translation>%1, 암호화됨</translation>
@@ -264,10 +307,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>&lt;b&gt;지울 항목: %1.&lt;/b&gt;</translation>
         </message>
         <message>
-            <source>&lt;b&gt;Will erase: nothing.&lt;/b&gt;</source>
-            <translation>&lt;b&gt;지울 항목: 없음.&lt;/b&gt;</translation>
-        </message>
-        <message>
             <source>Add partition</source>
             <translation>파티션 추가</translation>
         </message>
@@ -278,10 +317,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Choose what it is for</source>
             <translation>용도 선택</translation>
-        </message>
-        <message>
-            <source>Choose what this partition is for.</source>
-            <translation>이 파티션의 용도를 선택하세요.</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -327,17 +362,9 @@ The installer will quit and all changes will be lost.</source>
             <translation>새 파티션</translation>
         </message>
         <message>
-            <source>No partition picked</source>
-            <translation>선택한 파티션 없음</translation>
-        </message>
-        <message>
             <source>Other partition (%1)</source>
             <extracomment>%1 is a file system such as ext4.</extracomment>
             <translation>기타 파티션(%1)</translation>
-        </message>
-        <message>
-            <source>Pick a partition in the list or on the map, or add one in free space.</source>
-            <translation>목록이나 맵에서 파티션을 선택하거나 여유 공간에 새로 추가하세요.</translation>
         </message>
         <message>
             <source>Set up disks yourself</source>
@@ -359,11 +386,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Undo all changes</source>
             <translation>모든 변경 내용 실행 취소</translation>
-        </message>
-        <message>
-            <source>Use for</source>
-            <extracomment>The heading over a partition's roles: Wild OS system, Your files, Swap and so on.</extracomment>
-            <translation>용도</translation>
         </message>
         <message>
             <source>Uses the same password as the system</source>
@@ -396,10 +418,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>Windows와 Windows 파일은 그대로 유지됩니다.</translation>
         </message>
         <message>
-            <source>Windows and its files. To make room beside it, go back and choose Install alongside Windows, or delete it here to erase it.</source>
-            <translation>Windows와 Windows 파일입니다. 그 옆에 공간을 만들려면 뒤로 돌아가 "Windows와 함께 설치"를 선택하세요. 여기에서 삭제하면 지워집니다.</translation>
-        </message>
-        <message>
             <source>Windows data</source>
             <translation>Windows 데이터</translation>
         </message>
@@ -418,10 +436,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Wipes what is on it and starts afresh</source>
             <translation>안에 있는 내용을 지우고 새로 시작합니다</translation>
-        </message>
-        <message>
-            <source>Your files</source>
-            <translation>내 파일</translation>
         </message>
         <message>
             <source>Your files (Home)</source>
@@ -453,12 +467,68 @@ The installer will quit and all changes will be lost.</source>
             <source>used when memory is full, encrypted</source>
             <translation>메모리가 가득 차면 사용, 암호화됨</translation>
         </message>
-    </context>
-    <context>
-        <name>DiskMapView</name>
+        <message>
+            <source>%1 used</source>
+            <extracomment>%1 is a size. How full a part of the disk is.</extracomment>
+            <translation>%1 사용됨</translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <extracomment>%1 is the size of a part of the disk, %2 what is on it, such as "NTFS, encrypted" or "148 GB used".</extracomment>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>Choose what each part of the disk is for.</source>
+            <translation>디스크 각 부분의 용도를 선택하세요.</translation>
+        </message>
+        <message>
+            <source>Choose what the new partition is for.</source>
+            <translation>새 파티션의 용도를 선택하세요.</translation>
+        </message>
         <message>
             <source>Free space</source>
             <translation>여유 공간</translation>
+        </message>
+        <message>
+            <source>Keep as it is</source>
+            <extracomment>On a part of the disk this install leaves alone.</extracomment>
+            <translation>그대로 유지</translation>
+        </message>
+        <message>
+            <source>New</source>
+            <extracomment>On a partition that this install will make.</extracomment>
+            <translation>새로 만듦</translation>
+        </message>
+        <message>
+            <source>Pick one part of the disk for the Wild OS system.</source>
+            <translation>Wild OS 시스템에 사용할 디스크 부분을 하나 선택하세요.</translation>
+        </message>
+        <message>
+            <source>Size in GB</source>
+            <translation>크기(GB)</translation>
+        </message>
+        <message>
+            <source>Use %1 for</source>
+            <extracomment>The name of a menu, for a screen reader. %1 is a part of the disk such as Free space.</extracomment>
+            <translation>%1 용도</translation>
+        </message>
+        <message>
+            <source>Wild OS wants %1 for its system. This works, but it may fill up.</source>
+            <translation>Wild OS 시스템에는 %1가 권장됩니다. 이대로도 작동하지만 가득 찰 수 있습니다.</translation>
+        </message>
+        <message numerus="yes">
+            <source>Will erase nothing, and create %n new partition(s).</source>
+            <translation>
+                <numerusform>아무것도 지우지 않고 새 파티션 %n개를 만듭니다.</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Will erase nothing.</source>
+            <translation>아무것도 지우지 않습니다.</translation>
+        </message>
+        <message>
+            <source>Windows and its files. To make room beside it, go back and choose Keep Windows and add Wild OS, or delete it here to erase it.</source>
+            <translation>Windows와 Windows 파일입니다. 그 옆에 공간을 만들려면 뒤로 돌아가 "Windows를 유지하고 Wild OS 추가"를 선택하세요. 여기에서 삭제하면 지워집니다.</translation>
         </message>
     </context>
     <context>
@@ -484,7 +554,7 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>HelpWindow</name>
+        <name>HelpPanel</name>
         <message>
             <source>Help with installing</source>
             <translation>설치 도움말</translation>
@@ -494,20 +564,28 @@ The installer will quit and all changes will be lost.</source>
             <translation>설치에는 약 10분이 걸립니다. 마지막 단계에서 "설치"를 누르기 전에는 디스크에서 아무것도 변경되지 않으므로 먼저 둘러볼 수 있습니다.</translation>
         </message>
         <message>
-            <source>Before we start</source>
-            <translation>시작하기 전에</translation>
-        </message>
-        <message>
-            <source>Checks this computer. Amber cards are Windows settings to change in Windows before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
-            <translation>이 컴퓨터를 확인합니다. 주황색 카드는 Wild OS를 Windows와 함께 설치하기 전에 Windows에서 변경해야 하는 설정입니다. Windows를 바꾸는 경우에는 아무것도 변경할 필요가 없습니다.</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>키보드</translation>
+            <source>Language and keyboard</source>
+            <translation>언어 및 키보드</translation>
         </message>
         <message>
             <source>Pick the layout printed on your keys and try it in the box. It matters for the disk password, which you type before anything else loads.</source>
             <translation>키에 인쇄된 레이아웃을 선택하고 입력란에서 시험해 보세요. 다른 무엇보다 먼저 입력하는 디스크 암호에 영향을 주므로 중요합니다.</translation>
+        </message>
+        <message>
+            <source>This PC</source>
+            <translation>이 PC</translation>
+        </message>
+        <message>
+            <source>Checks this computer. An amber mark is a setting to change in Windows before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
+            <translation>이 컴퓨터를 확인합니다. 주황색 표시는 Wild OS를 Windows와 나란히 설치하기 전에 Windows에서 바꿔야 할 설정입니다. Windows를 대체하는 경우에는 바꿀 필요가 없습니다.</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>내 설정</translation>
+        </message>
+        <message>
+            <source>A few questions about how you will use this PC. Anything you skip can be set up later in Settings.</source>
+            <translation>이 PC를 어떻게 사용할지 몇 가지 질문합니다. 건너뛴 항목은 나중에 설정에서 설정할 수 있습니다.</translation>
         </message>
         <message>
             <source>Where to install</source>
@@ -518,48 +596,96 @@ The installer will quit and all changes will be lost.</source>
             <translation>Windows를 유지하고 디스크를 나누어 쓰거나, Windows를 바꾸거나, 파티션을 직접 설정합니다.</translation>
         </message>
         <message>
-            <source>Encryption</source>
-            <translation>암호화</translation>
+            <source>Disk password</source>
+            <translation>디스크 암호</translation>
         </message>
         <message>
-            <source>Your disk password locks everything when the computer is off. The recovery key is a spare way in, in case you forget the password.</source>
-            <translation>컴퓨터가 꺼져 있을 때 디스크 암호가 모든 내용을 잠급니다. 복구 키는 암호를 잊었을 때를 위한 예비 수단입니다.</translation>
+            <source>Locks everything when the computer is off. The recovery key is a spare way in, in case you forget it.</source>
+            <translation>컴퓨터가 꺼져 있을 때 모든 것을 잠급니다. 복구 키는 암호를 잊었을 때를 위한 예비 수단입니다.</translation>
         </message>
         <message>
             <source>Afterwards</source>
             <translation>설치 후</translation>
         </message>
         <message>
-            <source>When the computer restarts, Wild OS asks for your name and account, Wi-Fi and where you are, and can bring your files across from Windows.</source>
-            <translation>컴퓨터가 다시 시작되면 Wild OS가 이름과 계정, Wi-Fi, 사용 지역을 묻고 Windows에서 파일을 가져올 수 있습니다.</translation>
+            <source>When the computer restarts, Wild OS asks for your region, Wi-Fi and account, and can bring your files across from Windows.</source>
+            <translation>컴퓨터가 다시 시작되면 Wild OS에서 지역, Wi-Fi, 계정을 묻습니다. Windows에서 파일을 가져올 수도 있습니다.</translation>
         </message>
         <message>
             <source>Which one is right for me?</source>
             <translation>나에게 맞는 방법은 무엇인가요?</translation>
         </message>
         <message>
-            <source>Install alongside Windows</source>
-            <translation>Windows와 함께 설치</translation>
+            <source>Keep Windows and add Wild OS</source>
+            <translation>Windows를 유지하고 Wild OS 추가</translation>
         </message>
         <message>
             <source>Best if you still need Windows now and then. Both stay on the disk, and each time you switch on you pick which one starts. Windows keeps its files, and the space you give Wild OS comes from Windows' free space.</source>
             <translation>아직 가끔 Windows가 필요한 경우에 가장 좋습니다. 둘 다 디스크에 남으며 컴퓨터를 켤 때마다 어느 쪽을 시작할지 선택합니다. Windows의 파일은 유지되고 Wild OS에 할당하는 공간은 Windows의 여유 공간에서 가져옵니다.</translation>
         </message>
         <message>
-            <source>Replace Windows</source>
-            <translation>Windows 바꾸기</translation>
+            <source>Replace Windows with Wild OS</source>
+            <translation>Windows를 Wild OS로 대체</translation>
         </message>
         <message>
             <source>Best if you are done with Windows. Everything on the disk is erased, so copy your files to a USB drive or online storage first. Wild OS gets the whole disk.</source>
             <translation>더 이상 Windows를 사용하지 않는 경우에 가장 좋습니다. 디스크의 모든 내용이 지워지므로 먼저 파일을 USB 드라이브나 온라인 저장소에 복사하세요. Wild OS가 디스크 전체를 사용합니다.</translation>
         </message>
         <message>
-            <source>Something else</source>
-            <translation>다른 방법</translation>
+            <source>Set up disks yourself</source>
+            <translation>디스크 직접 설정</translation>
         </message>
         <message>
             <source>For people who know partitions: decide what each part of the disk is for, its size and whether it is encrypted.</source>
             <translation>파티션을 잘 아는 사용자를 위한 방법입니다. 디스크 각 부분의 용도와 크기, 암호화 여부를 정합니다.</translation>
+        </message>
+        <message>
+            <source>Turning on virtualisation</source>
+            <translation>가상화 켜기</translation>
+        </message>
+        <message>
+            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
+            <translation>Windows 프로그램은 프로세서의 가상화 기능이 필요한 별도의 Windows에서 실행됩니다. 가상화는 다른 것이 시작되기 전에 나오는 메뉴인 PC 펌웨어에 있는 설정입니다. 켜도 다른 것은 바뀌지 않습니다.</translation>
+        </message>
+        <message>
+            <source>What it is called</source>
+            <translation>설정 이름</translation>
+        </message>
+        <message>
+            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
+            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V 또는 SVM Mode입니다. 보통 Advanced, CPU Configuration 또는 Security 아래에 있습니다.</translation>
+        </message>
+        <message>
+            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
+            <translation>컴퓨터를 다시 시작하세요. 시작될 때 화면에 표시되는 Setup 또는 BIOS 키를 누르세요. 보통 F2, Delete, F10 또는 Esc입니다.</translation>
+        </message>
+        <message>
+            <source>Find the virtualisation setting and set it to Enabled.</source>
+            <translation>가상화 설정을 찾아 Enabled(사용)로 바꾸세요.</translation>
+        </message>
+        <message>
+            <source>Save and exit, usually with F10, and start this installer again.</source>
+            <translation>저장하고 종료한 다음(보통 F10) 이 설치 관리자를 다시 시작하세요.</translation>
+        </message>
+        <message>
+            <source>Starting the installer in UEFI mode</source>
+            <translation>UEFI 모드로 설치 관리자 시작하기</translation>
+        </message>
+        <message>
+            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
+            <translation>이 설치 관리자는 예전 방식인 레거시 BIOS 모드로 시작되었습니다. Wild OS는 이대로도 잘 설치되지만, 안티치트를 쓰는 게임에는 최신 방식인 UEFI로 시작하고 Secure Boot를 사용하는 PC가 필요합니다.</translation>
+        </message>
+        <message>
+            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
+            <translation>USB 메모리를 꽂은 채로 컴퓨터를 다시 시작하세요. 시작될 때 부팅 메뉴 키를 누르세요. 보통 F12, F11, F8 또는 Esc입니다.</translation>
+        </message>
+        <message>
+            <source>Pick the USB stick's entry that starts with UEFI.</source>
+            <translation>USB 메모리 항목 중 UEFI로 시작하는 것을 선택하세요.</translation>
+        </message>
+        <message>
+            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
+            <translation>UEFI 항목이 없으면 펌웨어 설정을 열고(보통 F2 또는 Delete) CSM 또는 Legacy 지원을 끈 다음 저장하고 다시 시도하세요.</translation>
         </message>
         <message>
             <source>Pausing BitLocker in Windows</source>
@@ -686,64 +812,12 @@ The installer will quit and all changes will be lost.</source>
             <translation>조금 더 빨리 시작되지만 내 컴퓨터를 가진 사람은 누구나 내 파일을 읽을 수 있습니다.</translation>
         </message>
         <message>
-            <source>Got it</source>
-            <translation>확인</translation>
+            <source>The installer's log</source>
+            <translation>설치 관리자 로그</translation>
         </message>
         <message>
-            <source>Your setup</source>
-            <translation>내 설정</translation>
-        </message>
-        <message>
-            <source>A few questions about how you will use this PC. Each yes adds a screen with the details. Anything you skip can be set up later in Settings.</source>
-            <translation>이 PC를 어떻게 사용할지 몇 가지 질문합니다. "예"를 선택할 때마다 자세한 내용을 정하는 화면이 추가됩니다. 건너뛴 항목은 나중에 설정에서 설정할 수 있습니다.</translation>
-        </message>
-        <message>
-            <source>Turning on virtualisation</source>
-            <translation>가상화 켜기</translation>
-        </message>
-        <message>
-            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
-            <translation>Windows 프로그램은 프로세서의 가상화 기능이 필요한 별도의 Windows에서 실행됩니다. 가상화는 다른 것이 시작되기 전에 나오는 메뉴인 PC 펌웨어에 있는 설정입니다. 켜도 다른 것은 바뀌지 않습니다.</translation>
-        </message>
-        <message>
-            <source>What it is called</source>
-            <translation>설정 이름</translation>
-        </message>
-        <message>
-            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
-            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V 또는 SVM Mode입니다. 보통 Advanced, CPU Configuration 또는 Security 아래에 있습니다.</translation>
-        </message>
-        <message>
-            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
-            <translation>컴퓨터를 다시 시작하세요. 시작될 때 화면에 표시되는 Setup 또는 BIOS 키를 누르세요. 보통 F2, Delete, F10 또는 Esc입니다.</translation>
-        </message>
-        <message>
-            <source>Find the virtualisation setting and set it to Enabled.</source>
-            <translation>가상화 설정을 찾아 Enabled(사용)로 바꾸세요.</translation>
-        </message>
-        <message>
-            <source>Save and exit, usually with F10, and start this installer again.</source>
-            <translation>저장하고 종료한 다음(보통 F10) 이 설치 관리자를 다시 시작하세요.</translation>
-        </message>
-        <message>
-            <source>Starting the installer in UEFI mode</source>
-            <translation>UEFI 모드로 설치 관리자 시작하기</translation>
-        </message>
-        <message>
-            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
-            <translation>이 설치 관리자는 예전 방식인 레거시 BIOS 모드로 시작되었습니다. Wild OS는 이대로도 잘 설치되지만, 안티치트를 쓰는 게임에는 최신 방식인 UEFI로 시작하고 Secure Boot를 사용하는 PC가 필요합니다.</translation>
-        </message>
-        <message>
-            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
-            <translation>USB 메모리를 꽂은 채로 컴퓨터를 다시 시작하세요. 시작될 때 부팅 메뉴 키를 누르세요. 보통 F12, F11, F8 또는 Esc입니다.</translation>
-        </message>
-        <message>
-            <source>Pick the USB stick's entry that starts with UEFI.</source>
-            <translation>USB 메모리 항목 중 UEFI로 시작하는 것을 선택하세요.</translation>
-        </message>
-        <message>
-            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
-            <translation>UEFI 항목이 없으면 펌웨어 설정을 열고(보통 F2 또는 Delete) CSM 또는 Legacy 지원을 끈 다음 저장하고 다시 시도하세요.</translation>
+            <source>Close</source>
+            <translation>닫기</translation>
         </message>
     </context>
     <context>
@@ -791,25 +865,6 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>LanguageWindow</name>
-        <message>
-            <source>Choose your language</source>
-            <translation>언어 선택</translation>
-        </message>
-        <message>
-            <source>Search languages</source>
-            <translation>언어 검색</translation>
-        </message>
-        <message>
-            <source>No language matches "%1"</source>
-            <translation>"%1"과(와) 일치하는 언어가 없습니다</translation>
-        </message>
-        <message>
-            <source>Done</source>
-            <translation>완료</translation>
-        </message>
-    </context>
-    <context>
         <name>LicenceWindow</name>
         <message>
             <source>GNU General Public License</source>
@@ -845,24 +900,16 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>PartitionRowsView</name>
-        <message>
-            <source>Keep as is</source>
-            <extracomment>On a partition this install leaves alone.</extracomment>
-            <translation>그대로 유지</translation>
-        </message>
-        <message>
-            <source>New</source>
-            <extracomment>On a partition that this install will make.</extracomment>
-            <translation>신규</translation>
-        </message>
-    </context>
-    <context>
         <name>PartitionSplitterWidget</name>
         <message>
             <source>%1 GB</source>
             <extracomment>A size. GB as people write it: Go in French, for instance.</extracomment>
             <translation>%1GB</translation>
+        </message>
+        <message>
+            <source>Space kept for %1</source>
+            <extracomment>The name of a slider, for a screen reader. %1 is the other system (Windows).</extracomment>
+            <translation>%1에 남겨 둘 공간</translation>
         </message>
     </context>
     <context>
@@ -968,15 +1015,10 @@ There was no output from the command.</source>
         </message>
     </context>
     <context>
-        <name>WSwitch</name>
+        <name>WCheck</name>
         <message>
-            <source>On</source>
-            <extracomment>The state of a switch.</extracomment>
-            <translation>켬</translation>
-        </message>
-        <message>
-            <source>Off</source>
-            <translation>끔</translation>
+            <source>Show me how</source>
+            <translation>방법 보기</translation>
         </message>
     </context>
     <context>
@@ -986,40 +1028,8 @@ There was no output from the command.</source>
             <translation>이 PC에서 아직 아무것도 변경되지 않았습니다.</translation>
         </message>
         <message>
-            <source>You can still replace Windows completely without changing anything.</source>
-            <translation>아무것도 변경하지 않아도 Windows를 완전히 바꿀 수 있습니다.</translation>
-        </message>
-        <message>
-            <source>You can add more layouts later in Settings.</source>
-            <translation>나중에 "설정"에서 레이아웃을 더 추가할 수 있습니다.</translation>
-        </message>
-        <message>
-            <source>Every partition must have a role before you can continue.</source>
-            <translation>계속하려면 모든 파티션에 용도가 있어야 합니다.</translation>
-        </message>
-        <message>
-            <source>Nothing changes on your disk until you press Install on the last step.</source>
-            <translation>마지막 단계에서 "설치"를 누르기 전에는 디스크에서 아무것도 변경되지 않습니다.</translation>
-        </message>
-        <message>
-            <source>You will create your account after the restart.</source>
-            <translation>계정은 다시 시작한 후에 만듭니다.</translation>
-        </message>
-        <message>
             <source>Nothing has changed yet.</source>
             <translation>아직 아무것도 변경되지 않았습니다.</translation>
-        </message>
-        <message>
-            <source>Windows stays exactly as it was. You will choose which to start each time you switch on.</source>
-            <translation>Windows는 이전 그대로 유지됩니다. 컴퓨터를 켤 때마다 어느 쪽을 시작할지 선택합니다.</translation>
-        </message>
-        <message>
-            <source>Your other system stays exactly as it was. You will choose which to start each time you switch on.</source>
-            <translation>다른 시스템은 이전 그대로 유지됩니다. 컴퓨터를 켤 때마다 어느 쪽을 시작할지 선택합니다.</translation>
-        </message>
-        <message>
-            <source>Keep this computer switched on until the install finishes.</source>
-            <translation>설치가 끝날 때까지 이 컴퓨터를 끄지 마세요.</translation>
         </message>
         <message>
             <source>Checking</source>
@@ -1029,10 +1039,6 @@ There was no output from the command.</source>
         <message>
             <source>Check again</source>
             <translation>다시 확인</translation>
-        </message>
-        <message>
-            <source>Quit</source>
-            <translation>종료</translation>
         </message>
         <message>
             <source>Back</source>
@@ -1055,51 +1061,51 @@ There was no output from the command.</source>
             <translation>설치 관리자 닫기</translation>
         </message>
         <message>
-            <source>Accept Microsoft's licence terms to set Windows up straight after install.</source>
-            <translation>설치 후 바로 Windows를 설정하려면 Microsoft 라이선스 약관에 동의하세요.</translation>
+            <source>You can still replace Windows without changing these.</source>
+            <translation>이 항목을 바꾸지 않아도 Windows를 대체할 수 있습니다.</translation>
         </message>
         <message>
-            <source>Later, this is under Settings, Windows apps.</source>
-            <translation>나중에 설정의 "Windows 앱"에서 할 수 있습니다.</translation>
+            <source>Accept Microsoft's terms to set Windows up straight after install.</source>
+            <translation>설치 직후 Windows를 바로 설정하려면 Microsoft 약관에 동의하세요.</translation>
         </message>
         <message>
-            <source>Later, this is under Settings, Gaming.</source>
-            <translation>나중에 설정의 "게임"에서 할 수 있습니다.</translation>
+            <source>Later, this is in Settings under Windows apps.</source>
+            <translation>나중에 하려면 설정의 Windows 앱에 있습니다.</translation>
         </message>
         <message>
-            <source>Later, these are in the Store, under Wild OS.</source>
-            <translation>나중에 Store의 "Wild OS"에서 받을 수 있습니다.</translation>
+            <source>Later, this is in Settings under Gaming.</source>
+            <translation>나중에 하려면 설정의 게임에 있습니다.</translation>
         </message>
         <message>
-            <source>Anything you skip can be set up later in Settings.</source>
-            <translation>건너뛴 항목은 나중에 설정에서 설정할 수 있습니다.</translation>
+            <source>Later, these are in the Store.</source>
+            <translation>나중에 추가하려면 Store에 있습니다.</translation>
         </message>
         <message>
-            <source>Choose how Wild OS should run to continue.</source>
-            <translation>계속하려면 Wild OS를 어떻게 실행할지 선택하세요.</translation>
+            <source>Nothing changes on your disk until the last step.</source>
+            <translation>마지막 단계까지 디스크는 전혀 변경되지 않습니다.</translation>
+        </message>
+        <message>
+            <source>You create your account after the restart.</source>
+            <translation>계정은 다시 시작한 후에 만듭니다.</translation>
+        </message>
+        <message>
+            <source>You can leave it running and come back.</source>
+            <translation>그대로 두고 나중에 돌아와도 됩니다.</translation>
+        </message>
+        <message>
+            <source>Save the key or write it down to carry on.</source>
+            <translation>계속하려면 키를 저장하거나 적어 두세요.</translation>
+        </message>
+        <message>
+            <source>Start over</source>
+            <translation>처음부터 다시 시작</translation>
         </message>
     </context>
     <context>
         <name>calamares-sidebar</name>
         <message>
-            <source>Licence</source>
-            <translation>라이선스</translation>
-        </message>
-        <message>
-            <source>Before we start</source>
-            <translation>시작하기 전에</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>키보드</translation>
-        </message>
-        <message>
             <source>Where to install</source>
             <translation>설치 위치</translation>
-        </message>
-        <message>
-            <source>Encryption</source>
-            <translation>암호화</translation>
         </message>
         <message>
             <source>Install</source>
@@ -1141,183 +1147,143 @@ There was no output from the command.</source>
             <source>Apps</source>
             <translation>앱</translation>
         </message>
+        <message>
+            <source>Questions</source>
+            <translation>질문</translation>
+        </message>
+        <message>
+            <source>Language and keyboard</source>
+            <translation>언어 및 키보드</translation>
+        </message>
+        <message>
+            <source>Terms</source>
+            <translation>약관</translation>
+        </message>
+        <message>
+            <source>This PC</source>
+            <translation>이 PC</translation>
+        </message>
+        <message>
+            <source>Disk password</source>
+            <translation>디스크 암호</translation>
+        </message>
     </context>
     <context>
         <name>check-computer</name>
         <message>
             <source>Windows is using BitLocker</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Windows에서 BitLocker를 사용 중입니다</translation>
         </message>
         <message>
-            <source>BitLocker is Windows' own drive encryption. To make room for Wild OS we need to resize the Windows drive, which BitLocker blocks. Pause it in Windows for one restart; Windows switches it back on afterwards.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>BitLocker는 Windows 자체의 드라이브 암호화입니다. Wild OS를 설치할 공간을 만들려면 Windows 드라이브의 크기를 조정해야 하는데 BitLocker가 이를 차단합니다. Windows에서 한 번 다시 시작할 동안만 일시 중단하세요. 그 후 Windows가 다시 켭니다.</translation>
-        </message>
-        <message>
-            <source>Restart into Windows and open Settings</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Windows로 다시 시작하고 "설정"을 여세요</translation>
-        </message>
-        <message>
-            <source>Go to Privacy and security, then Device encryption (or search "Manage BitLocker")</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>"개인 정보 및 보안", "장치 암호화"로 차례로 이동하세요(또는 "BitLocker 관리"를 검색하세요)</translation>
-        </message>
-        <message>
-            <source>Choose Suspend protection, then restart back into this installer</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>"보호 일시 중단"을 선택한 다음 이 설치 관리자로 다시 시작하세요</translation>
-        </message>
-        <message>
             <source>Windows Fast Startup is on</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Windows 빠른 시작이 켜져 있습니다</translation>
         </message>
         <message>
-            <source>This Windows setting keeps Windows half-asleep, which can damage files you open from both systems. Turning it off makes Windows start a few seconds slower.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>이 Windows 설정은 Windows를 반쯤 잠든 상태로 유지하므로 두 시스템에서 여는 파일이 손상될 수 있습니다. 끄면 Windows가 몇 초 더 느리게 시작됩니다.</translation>
-        </message>
-        <message>
-            <source>In Windows, open Control Panel, then Power Options</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Windows에서 "제어판"을 연 다음 "전원 옵션"을 여세요</translation>
-        </message>
-        <message>
-            <source>Choose "Choose what the power buttons do"</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>"전원 단추 작동 설정"을 선택하세요</translation>
-        </message>
-        <message>
-            <source>Untick "Turn on fast startup" and save</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>"빠른 시작 켜기"의 선택을 취소하고 저장하세요</translation>
-        </message>
-        <message>
             <source>Secure Boot is on</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>보안 부팅이 켜져 있습니다</translation>
         </message>
         <message>
-            <source>Wild OS works with Secure Boot, so you can leave it on.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Wild OS는 보안 부팅과 함께 작동하므로 켜 두어도 됩니다.</translation>
-        </message>
-        <message>
             <source>Running on battery</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>배터리로 실행 중</translation>
         </message>
         <message>
             <source>Plug the computer in before you install. If the battery runs out halfway, Wild OS will not start.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>설치하기 전에 컴퓨터를 전원에 연결하세요. 도중에 배터리가 떨어지면 Wild OS가 시작되지 않습니다.</translation>
         </message>
         <message>
             <source>Plugged in</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>전원에 연결됨</translation>
         </message>
         <message>
-            <source>Keep it plugged in until setup finishes.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>설치가 끝날 때까지 전원에 연결해 두세요.</translation>
-        </message>
-        <message>
             <source>Windows did not shut down fully</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Windows가 완전히 종료되지 않았습니다</translation>
         </message>
         <message>
-            <source>The Windows drive was left in the middle of something, so it is not safe to resize it yet. Shutting Windows down properly sorts this out.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Windows 드라이브가 작업 도중의 상태로 남아 있어 아직 안전하게 크기를 조정할 수 없습니다. Windows를 제대로 종료하면 해결됩니다.</translation>
-        </message>
-        <message>
-            <source>Start Windows and sign in</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Windows를 시작하고 로그인하세요</translation>
-        </message>
-        <message>
-            <source>Hold Shift while you choose Shut down</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Shift 키를 누른 채로 "시스템 종료"를 선택하세요</translation>
-        </message>
-        <message>
-            <source>Start this installer again</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>이 설치 관리자를 다시 시작하세요</translation>
-        </message>
-        <message>
             <source>Enough space</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>공간이 충분합니다</translation>
         </message>
         <message>
             <source>%1 GB free on Windows (C:). Wild OS needs 40 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>Windows(C:)에 %1GB의 여유 공간이 있습니다. Wild OS에는 40GB가 필요합니다.</translation>
         </message>
         <message>
             <source>Secure Boot is off</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>보안 부팅이 꺼져 있습니다</translation>
         </message>
         <message>
             <source>Wild OS works either way. You don't need to change it.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>Wild OS는 어느 쪽이든 작동합니다. 변경할 필요가 없습니다.</translation>
         </message>
         <message>
-            <source>This computer starts in legacy BIOS mode</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
-            <translation>이 컴퓨터는 레거시 BIOS 모드로 시작됩니다</translation>
-        </message>
-        <message>
             <source>Wild OS installs this way too. There is nothing to change.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>Wild OS는 이 방식으로도 설치됩니다. 변경할 것이 없습니다.</translation>
         </message>
         <message>
             <source>Windows (C:) is nearly full</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Windows(C:)가 거의 가득 찼습니다</translation>
         </message>
         <message>
             <source>Windows has %1 GB free. Wild OS needs 40 GB of it to sit alongside Windows.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>Windows에 %1GB의 여유 공간이 있습니다. Wild OS를 Windows와 함께 설치하려면 그중 40GB가 필요합니다.</translation>
         </message>
         <message>
-            <source>In Windows, open Settings, then System, then Storage</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Windows에서 "설정", "시스템", "저장소"를 차례로 여세요</translation>
-        </message>
-        <message>
-            <source>Use Cleanup recommendations, or move big files to another drive</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>"정리 권장 사항"을 사용하거나 큰 파일을 다른 드라이브로 옮기세요</translation>
-        </message>
-        <message>
-            <source>Restart into this installer when there is 45 GB free</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>여유 공간이 45GB가 되면 이 설치 관리자로 다시 시작하세요</translation>
-        </message>
-        <message>
             <source>Your %1 GB disk has room. Wild OS needs 40 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>%1GB 디스크에 공간이 충분합니다. Wild OS에는 40GB가 필요합니다.</translation>
         </message>
         <message>
             <source>Not enough space</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>공간이 부족합니다</translation>
         </message>
         <message>
             <source>Wild OS needs a disk of at least 40 GB. The biggest one here has %1 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>Wild OS에는 40GB 이상의 디스크가 필요합니다. 이 컴퓨터에서 가장 큰 디스크는 %1GB입니다.</translation>
+        </message>
+        <message>
+            <source>Windows' own drive encryption. Suspend it in Windows so its drive can be made smaller.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Windows 자체 드라이브 암호화입니다. 드라이브 크기를 줄일 수 있도록 Windows에서 일시 중단하세요.</translation>
+        </message>
+        <message>
+            <source>It keeps Windows half asleep, which can damage files opened from another system.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Windows를 반쯤 절전된 상태로 두는 기능으로, 다른 시스템에서 연 파일이 손상될 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Wild OS works with it, so leave it on.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Wild OS는 이 기능과 함께 작동하므로 켜 두세요.</translation>
+        </message>
+        <message>
+            <source>Keep it plugged in until the install finishes.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>설치가 끝날 때까지 전원에 연결해 두세요.</translation>
+        </message>
+        <message>
+            <source>Its drive is still marked as in use, so it can't be made smaller yet. Shut Windows down properly first.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>드라이브가 아직 사용 중으로 표시되어 있어 크기를 줄일 수 없습니다. 먼저 Windows를 제대로 종료하세요.</translation>
+        </message>
+        <message>
+            <source>This PC starts in legacy BIOS mode</source>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
+            <translation>이 PC는 레거시 BIOS 모드로 시작됩니다</translation>
         </message>
     </context>
     <context>
@@ -1327,16 +1293,8 @@ There was no output from the command.</source>
             <translation>파일 보호</translation>
         </message>
         <message>
-            <source>Wild OS encrypts the whole of its disk space. You will type this password each time the computer starts, before anything else loads.</source>
-            <translation>Wild OS는 자신이 사용하는 디스크 공간 전체를 암호화합니다. 컴퓨터가 시작될 때마다 다른 무엇이 로드되기 전에 이 암호를 입력합니다.</translation>
-        </message>
-        <message>
             <source>Disk password</source>
             <translation>디스크 암호</translation>
-        </message>
-        <message>
-            <source>Use at least 8 characters</source>
-            <translation>8자 이상 사용하세요</translation>
         </message>
         <message>
             <source>Too short</source>
@@ -1380,24 +1338,40 @@ There was no output from the command.</source>
             <translation>복구 키 만들기</translation>
         </message>
         <message>
-            <source>A one-off code to save or write down, in case you ever forget the password. Recommended.</source>
-            <translation>암호를 잊을 경우를 대비해 저장하거나 적어 두는 한 번만 발급되는 코드입니다. 권장합니다.</translation>
+            <source>Wild OS locks its part of the disk with a password you type each time the PC starts.</source>
+            <translation>Wild OS는 PC를 시작할 때마다 입력하는 암호로 디스크에서 자신이 사용하는 부분을 잠급니다.</translation>
         </message>
         <message>
-            <source>Don't encrypt</source>
-            <translation>암호화 안 함</translation>
+            <source>Encrypt this disk</source>
+            <translation>이 디스크 암호화</translation>
         </message>
         <message>
-            <source>Faster to start, but anyone who gets hold of this computer or its disk can read your files. Not recommended.</source>
-            <translation>더 빨리 시작되지만 이 컴퓨터나 디스크를 손에 넣은 사람은 누구나 내 파일을 읽을 수 있습니다. 권장하지 않습니다.</translation>
+            <source>Recommended. Without the password, nobody can read what is on it.</source>
+            <translation>권장. 암호가 없으면 아무도 디스크의 내용을 읽을 수 없습니다.</translation>
         </message>
         <message>
-            <source>Your files will not be encrypted. Anyone who has this computer, or takes its disk out, can read them.</source>
-            <translation>파일이 암호화되지 않습니다. 이 컴퓨터를 가진 사람이나 디스크를 꺼내 간 사람은 누구나 파일을 읽을 수 있습니다.</translation>
+            <source>Anyone who has this PC, or takes its disk out, can read your files.</source>
+            <translation>이 PC를 손에 넣거나 디스크를 꺼내 간 사람은 누구나 내 파일을 읽을 수 있습니다.</translation>
         </message>
         <message>
-            <source>If you lose both the password and the recovery key, nobody can get your files back, not even us. That's what keeps them safe.</source>
-            <translation>암호와 복구 키를 모두 잃어버리면 아무도 파일을 되찾을 수 없습니다. 저희도 할 수 없습니다. 그렇기 때문에 파일이 안전합니다.</translation>
+            <source>Use at least 8 characters.</source>
+            <translation>8자 이상 사용하세요.</translation>
+        </message>
+        <message>
+            <source>A spare way in if you forget the password. You save it or write it down at the end.</source>
+            <translation>암호를 잊었을 때를 위한 예비 수단입니다. 마지막에 저장하거나 적어 둡니다.</translation>
+        </message>
+        <message>
+            <source>If you lose both the password and the recovery key, nobody can get your files back, not even us.</source>
+            <translation>암호와 복구 키를 모두 잃어버리면 아무도 파일을 되찾을 수 없습니다. 저희도 할 수 없습니다.</translation>
+        </message>
+        <message>
+            <source>If you lose the password, nobody can get your files back, not even us.</source>
+            <translation>암호를 잃어버리면 아무도 파일을 되찾을 수 없습니다. 저희도 할 수 없습니다.</translation>
+        </message>
+        <message>
+            <source>You can't turn encryption on later without installing again.</source>
+            <translation>나중에 암호화를 켜려면 다시 설치해야 합니다.</translation>
         </message>
     </context>
     <context>
@@ -1407,24 +1381,8 @@ There was no output from the command.</source>
             <translation>Wild OS가 설치되었습니다</translation>
         </message>
         <message>
-            <source>Restart now. Next you'll create your account and join Wi-Fi.</source>
-            <translation>지금 다시 시작하세요. 다음으로 계정을 만들고 Wi-Fi에 연결합니다.</translation>
-        </message>
-        <message>
-            <source>Remove the USB stick, then restart. Next you'll create your account, join Wi-Fi and bring your files across.</source>
-            <translation>USB 메모리를 제거한 다음 다시 시작하세요. 다음으로 계정을 만들고 Wi-Fi에 연결하고 파일을 가져옵니다.</translation>
-        </message>
-        <message>
-            <source>Remove the USB stick, then restart. Next you'll create your account and join Wi-Fi.</source>
-            <translation>USB 메모리를 제거한 다음 다시 시작하세요. 다음으로 계정을 만들고 Wi-Fi에 연결합니다.</translation>
-        </message>
-        <message>
             <source>Your recovery key</source>
             <translation>내 복구 키</translation>
-        </message>
-        <message>
-            <source>It unlocks the disk if you forget your disk password. This is the only time it is shown, and it is not kept on this computer.</source>
-            <translation>디스크 암호를 잊은 경우 이 키로 디스크 잠금을 해제합니다. 지금 한 번만 표시되며 이 컴퓨터에는 보관되지 않습니다.</translation>
         </message>
         <message>
             <source>Save to a USB stick</source>
@@ -1435,42 +1393,8 @@ There was no output from the command.</source>
             <translation>적어 두었습니다</translation>
         </message>
         <message>
-            <source>Plug in a USB stick, then press Look again.</source>
-            <translation>USB 메모리를 연결한 다음 "다시 찾기"를 누르세요.</translation>
-        </message>
-        <message>
-            <source>Save it on:</source>
-            <extracomment>Followed by a button for each USB drive.</extracomment>
-            <translation>저장 위치:</translation>
-        </message>
-        <message>
-            <source>%1 (%2)</source>
-            <extracomment>The name of a USB drive and its size.</extracomment>
-            <translation>%1(%2)</translation>
-        </message>
-        <message>
             <source>Look again</source>
             <translation>다시 찾기</translation>
-        </message>
-        <message>
-            <source>Cancel</source>
-            <translation>취소</translation>
-        </message>
-        <message>
-            <source>When the computer starts you'll see a menu to choose Wild OS or Windows.</source>
-            <translation>컴퓨터가 시작되면 Wild OS 또는 Windows를 선택하는 메뉴가 표시됩니다.</translation>
-        </message>
-        <message>
-            <source>When the computer starts you'll see a menu to choose Wild OS or your other system.</source>
-            <translation>컴퓨터가 시작되면 Wild OS 또는 다른 시스템을 선택하는 메뉴가 표시됩니다.</translation>
-        </message>
-        <message>
-            <source>You wrote down your recovery key. Keep it somewhere other than this computer.</source>
-            <translation>복구 키를 적어 두었습니다. 이 컴퓨터가 아닌 다른 곳에 보관하세요.</translation>
-        </message>
-        <message>
-            <source>Your recovery key was saved. Keep it somewhere other than this computer.</source>
-            <translation>복구 키를 저장했습니다. 이 컴퓨터가 아닌 다른 곳에 보관하세요.</translation>
         </message>
         <message>
             <source>The recovery key could not be added, so only your disk password unlocks the disk.</source>
@@ -1481,12 +1405,109 @@ There was no output from the command.</source>
             <translation>설치가 완료되지 않았습니다</translation>
         </message>
         <message>
-            <source>Something went wrong partway through. The details below show where it stopped.</source>
-            <translation>도중에 문제가 발생했습니다. 아래 세부 정보에서 어디에서 중단되었는지 볼 수 있습니다.</translation>
+            <source>One thing before you restart. Keep this key somewhere other than this PC.</source>
+            <translation>다시 시작하기 전에 한 가지만 확인하세요. 이 키를 이 PC가 아닌 다른 곳에 보관하세요.</translation>
         </message>
         <message>
-            <source>A full log is saved as installation.log in the live session's Home folder.</source>
-            <translation>전체 로그는 라이브 세션의 홈 폴더에 installation.log로 저장되어 있습니다.</translation>
+            <source>Restart now. Next you create your account and join Wi-Fi.</source>
+            <translation>지금 다시 시작하세요. 다음으로 계정을 만들고 Wi-Fi에 연결합니다.</translation>
+        </message>
+        <message>
+            <source>Take the USB stick out, then restart. Next you create your account, join Wi-Fi and bring your files across.</source>
+            <translation>USB 메모리를 뺀 다음 다시 시작하세요. 다음으로 계정을 만들고 Wi-Fi에 연결하고 파일을 가져옵니다.</translation>
+        </message>
+        <message>
+            <source>Take the USB stick out, then restart. Next you create your account and join Wi-Fi.</source>
+            <translation>USB 메모리를 뺀 다음 다시 시작하세요. 다음으로 계정을 만들고 Wi-Fi에 연결합니다.</translation>
+        </message>
+        <message>
+            <source>It unlocks the disk if you forget your password. This is the only time it is shown.</source>
+            <translation>암호를 잊었을 때 이 키로 디스크 잠금을 해제합니다. 키는 지금 한 번만 표시됩니다.</translation>
+        </message>
+        <message>
+            <source>%1, plugged in</source>
+            <extracomment>Beside the name of a USB stick. %1 is its size.</extracomment>
+            <translation>%1, 연결됨</translation>
+        </message>
+        <message>
+            <source>Save here</source>
+            <translation>여기에 저장</translation>
+        </message>
+        <message>
+            <source>No USB stick found</source>
+            <translation>USB 메모리를 찾을 수 없음</translation>
+        </message>
+        <message>
+            <source>Plug one in, other than the one Wild OS is on, then press Look again.</source>
+            <translation>Wild OS가 들어 있는 것 말고 다른 USB 메모리를 연결한 다음 "다시 찾기"를 누르세요.</translation>
+        </message>
+        <message>
+            <source>You wrote down your recovery key.</source>
+            <translation>복구 키를 적어 두었습니다.</translation>
+        </message>
+        <message>
+            <source>Your recovery key was saved to the USB stick.</source>
+            <translation>복구 키를 USB 메모리에 저장했습니다.</translation>
+        </message>
+        <message>
+            <source>When the PC starts, a menu lets you choose Wild OS or Windows.</source>
+            <translation>PC가 시작되면 메뉴에서 Wild OS 또는 Windows를 선택할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>When the PC starts, a menu lets you choose Wild OS or your other system.</source>
+            <translation>PC가 시작되면 메뉴에서 Wild OS 또는 다른 시스템을 선택할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>It stopped while preparing the disk. Nothing was added to the start-up menu.</source>
+            <translation>디스크를 준비하는 중에 중지되었습니다. 부팅 메뉴에는 아무것도 추가되지 않았습니다.</translation>
+        </message>
+        <message>
+            <source>It stopped while locking the disk with your password. Nothing was added to the start-up menu.</source>
+            <translation>암호로 디스크를 잠그는 중에 중지되었습니다. 부팅 메뉴에는 아무것도 추가되지 않았습니다.</translation>
+        </message>
+        <message>
+            <source>It stopped while copying system files. Nothing was added to the start-up menu.</source>
+            <translation>시스템 파일을 복사하는 중에 중지되었습니다. 부팅 메뉴에는 아무것도 추가되지 않았습니다.</translation>
+        </message>
+        <message>
+            <source>It stopped while applying your choices. Nothing was added to the start-up menu.</source>
+            <translation>선택한 내용을 적용하는 중에 중지되었습니다. 부팅 메뉴에는 아무것도 추가되지 않았습니다.</translation>
+        </message>
+        <message>
+            <source>It stopped while setting up the start-up menu.</source>
+            <translation>부팅 메뉴를 설정하는 중에 중지되었습니다.</translation>
+        </message>
+        <message>
+            <source>What went wrong</source>
+            <translation>발생한 문제</translation>
+        </message>
+        <message>
+            <source>What to try</source>
+            <translation>해결 방법</translation>
+        </message>
+        <message>
+            <source>Use a different USB port, or make the stick again on another computer, then start over.</source>
+            <translation>다른 USB 포트를 사용하거나 다른 컴퓨터에서 USB 메모리를 다시 만든 다음 처음부터 다시 시작하세요.</translation>
+        </message>
+        <message>
+            <source>Start over. If it stops in the same place, ask for help at wildos.io and send the log.</source>
+            <translation>처음부터 다시 시작하세요. 같은 곳에서 멈추면 wildos.io에서 도움을 요청하고 로그를 보내 주세요.</translation>
+        </message>
+        <message>
+            <source>Full details</source>
+            <translation>전체 세부 정보</translation>
+        </message>
+        <message>
+            <source>Saved as installation.log in the Home folder of this session.</source>
+            <translation>이 세션의 홈 폴더에 installation.log로 저장되었습니다.</translation>
+        </message>
+        <message>
+            <source>The log says what the installer did, step by step.</source>
+            <translation>로그에는 설치 관리자가 한 작업이 단계별로 기록되어 있습니다.</translation>
+        </message>
+        <message>
+            <source>Open the log</source>
+            <translation>로그 열기</translation>
         </message>
     </context>
     <context>
@@ -1548,41 +1569,49 @@ There was no output from the command.</source>
     <context>
         <name>keyboardq</name>
         <message>
-            <source>Choose your keyboard</source>
-            <translation>키보드 선택</translation>
-        </message>
-        <message>
-            <source>We picked this from your language. Try typing below to check it matches the keys on your keyboard.</source>
-            <translation>언어에 맞춰 선택했습니다. 아래에 입력하여 키보드의 키와 일치하는지 확인하세요.</translation>
-        </message>
-        <message>
-            <source>Detected from your language</source>
-            <translation>언어에서 감지됨</translation>
-        </message>
-        <message>
-            <source>For Apple keyboards</source>
-            <translation>Apple 키보드용</translation>
-        </message>
-        <message>
             <source>Search layouts</source>
             <translation>레이아웃 검색</translation>
-        </message>
-        <message>
-            <source>Search keyboard layouts</source>
-            <translation>키보드 레이아웃 검색</translation>
         </message>
         <message>
             <source>No layout matches "%1"</source>
             <translation>"%1"과(와) 일치하는 레이아웃이 없습니다</translation>
         </message>
         <message>
-            <source>Try it</source>
-            <translation>시험해 보기</translation>
+            <source>Choose your language and keyboard</source>
+            <translation>언어와 키보드를 선택하세요</translation>
         </message>
         <message>
-            <source>Type here, for example %1</source>
+            <source>Wild OS uses these from now on, and after it is installed.</source>
+            <translation>Wild OS는 지금부터, 그리고 설치 후에도 이 설정을 사용합니다.</translation>
+        </message>
+        <message>
+            <source>Language</source>
+            <translation>언어</translation>
+        </message>
+        <message>
+            <source>Search languages</source>
+            <translation>언어 검색</translation>
+        </message>
+        <message>
+            <source>No language matches "%1"</source>
+            <translation>"%1"과(와) 일치하는 언어가 없습니다</translation>
+        </message>
+        <message>
+            <source>Keyboard</source>
+            <translation>키보드</translation>
+        </message>
+        <message>
+            <source>Try your keys</source>
+            <translation>키 테스트</translation>
+        </message>
+        <message>
+            <source>Type a few letters and symbols, for example %1</source>
             <extracomment>%1 is a few characters whose keys differ between layouts.</extracomment>
-            <translation>여기에 입력하세요. 예: %1</translation>
+            <translation>글자와 기호를 몇 개 입력하세요. 예: %1</translation>
+        </message>
+        <message>
+            <source>Your disk password is typed with this keyboard, so check the symbols you use in it.</source>
+            <translation>디스크 암호는 이 키보드로 입력하므로 암호에 쓸 기호를 확인하세요.</translation>
         </message>
     </context>
     <context>
@@ -1592,21 +1621,8 @@ There was no output from the command.</source>
             <translation>보증이 없는 자유 소프트웨어</translation>
         </message>
         <message>
-            <source>Wild OS is free and open source. Please read what that means before you install it.</source>
-            <translation>Wild OS는 무료 오픈 소스 소프트웨어입니다. 설치하기 전에 이것이 무엇을 의미하는지 읽어 보세요.</translation>
-        </message>
-        <message>
-            <source>Language, %1</source>
-            <extracomment>Read out by a screen reader for the button that changes the language; %1 is the one in use.</extracomment>
-            <translation>언어, %1</translation>
-        </message>
-        <message>
             <source>Yours to use, copy, change and share</source>
             <translation>자유롭게 사용, 복사, 변경, 공유할 수 있습니다</translation>
-        </message>
-        <message>
-            <source>Wild OS is released under the GNU General Public License, version 3 or later. There is no fee and no account.</source>
-            <translation>Wild OS는 GNU 일반 공중 사용 허가서 버전 3 이상에 따라 배포됩니다. 요금도 계정도 필요 없습니다.</translation>
         </message>
         <message>
             <source>It comes as it is, with no warranty</source>
@@ -1621,10 +1637,6 @@ There was no output from the command.</source>
             <translation>만든 사람은 책임을 지지 않습니다</translation>
         </message>
         <message>
-            <source>If something goes wrong, including lost files, lost work or a PC that will not start, the Wild OS project and its contributors are not responsible, as far as the law allows.</source>
-            <translation>파일 손실, 작업 손실 또는 PC가 시작되지 않는 경우를 포함하여 문제가 발생하더라도, 법이 허용하는 범위에서 Wild OS 프로젝트와 기여자는 책임을 지지 않습니다.</translation>
-        </message>
-        <message>
             <source>Back up before you carry on</source>
             <translation>계속하기 전에 백업하세요</translation>
         </message>
@@ -1637,12 +1649,24 @@ There was no output from the command.</source>
             <translation>라이선스 전문 읽기</translation>
         </message>
         <message>
-            <source>Other software keeps its own terms: Brave, hardware drivers and anything you add from the Store. Windows mode needs your own Windows licence and Microsoft's terms.</source>
-            <translation>Brave, 하드웨어 드라이버, Store에서 추가하는 항목 등 다른 소프트웨어에는 자체 약관이 적용됩니다. Windows 모드를 사용하려면 본인의 Windows 라이선스와 Microsoft 약관이 필요합니다.</translation>
+            <source>Wild OS is free and open source. Here is what that means before you install it.</source>
+            <translation>Wild OS는 무료 오픈 소스입니다. 설치하기 전에 그 의미를 확인하세요.</translation>
         </message>
         <message>
-            <source>I have read this. I accept that Wild OS comes with no warranty and that I install it at my own risk.</source>
-            <translation>위 내용을 읽었습니다. Wild OS가 보증 없이 제공되며 본인의 책임으로 설치한다는 데 동의합니다.</translation>
+            <source>Released under the GNU General Public License, version 3 or later. No fee and no account.</source>
+            <translation>GNU General Public License 버전 3 이상으로 배포됩니다. 요금도 계정도 필요 없습니다.</translation>
+        </message>
+        <message>
+            <source>If files or work are lost or a PC will not start, the project and its contributors are not responsible, as far as the law allows.</source>
+            <translation>파일이나 작업 내용이 손실되거나 PC가 시작되지 않더라도 법이 허용하는 범위에서 프로젝트와 기여자는 책임을 지지 않습니다.</translation>
+        </message>
+        <message>
+            <source>I accept that Wild OS comes with no warranty and that I install it at my own risk.</source>
+            <translation>Wild OS는 보증 없이 제공되며, 설치에 따른 위험은 본인이 부담한다는 데 동의합니다.</translation>
+        </message>
+        <message>
+            <source>Other software keeps its own terms: Brave, hardware drivers and anything you add from the Store. Windows programs need your own Windows licence and Microsoft's terms.</source>
+            <translation>다른 소프트웨어에는 각각의 약관이 적용됩니다. Brave, 하드웨어 드라이버, Store에서 추가한 항목이 여기에 해당합니다. Windows 프로그램에는 본인의 Windows 라이선스와 Microsoft 약관 동의가 필요합니다.</translation>
         </message>
     </context>
     <context>
@@ -1684,10 +1708,6 @@ There was no output from the command.</source>
             <translation>앱</translation>
         </message>
         <message>
-            <source>A few questions. Any answer can be changed later in Settings.</source>
-            <translation>몇 가지 질문입니다. 모든 답은 나중에 설정에서 바꿀 수 있습니다.</translation>
-        </message>
-        <message>
             <source>A real copy of Windows runs out of sight. Its programs appear in Start like any other app.</source>
             <translation>실제 Windows가 보이지 않는 곳에서 실행됩니다. Windows 프로그램은 다른 앱처럼 시작 메뉴에 나타납니다.</translation>
         </message>
@@ -1696,24 +1716,12 @@ There was no output from the command.</source>
             <translation>게임을 어디에서 받는지 선택하세요. Wild OS가 해당 앱을 설치하고 필요한 기능을 켭니다.</translation>
         </message>
         <message>
-            <source>Untick anything you don't want. It all stays in the Store.</source>
-            <translation>원하지 않는 항목은 선택을 해제하세요. 모두 Store에서 언제든지 받을 수 있습니다.</translation>
-        </message>
-        <message>
             <source>Do you want to run Windows programs?</source>
             <translation>Windows 프로그램을 실행하시겠습니까?</translation>
         </message>
         <message>
-            <source>Microsoft Office and other Windows programs open beside your other apps, using a real copy of Windows kept in the background.</source>
-            <translation>Microsoft Office와 다른 Windows 프로그램이 다른 앱과 나란히 열립니다. 백그라운드에 있는 실제 Windows를 사용합니다.</translation>
-        </message>
-        <message>
             <source>This PC has %1 GB of memory and this needs 8 GB, so it can't be turned on here.</source>
             <translation>이 PC의 메모리는 %1GB인데 이 기능에는 8GB가 필요하므로 여기서는 켤 수 없습니다.</translation>
-        </message>
-        <message>
-            <source>Takes about 45 GB of disk, 8 GB of memory and a Windows 11 Pro licence.</source>
-            <translation>디스크 약 45GB, 메모리 8GB, Windows 11 Pro 라이선스가 필요합니다.</translation>
         </message>
         <message>
             <source>Do you want to play games?</source>
@@ -1724,36 +1732,12 @@ There was no output from the command.</source>
             <translation>이 PC에서 Steam을 쓸 수 있게 설정합니다. 대부분의 Windows 게임은 Windows 없이도 여기서 실행됩니다.</translation>
         </message>
         <message>
-            <source>Takes a few minutes after install, plus disk space for the games.</source>
-            <translation>설치 후 몇 분이 걸리며, 게임을 저장할 디스크 공간도 필요합니다.</translation>
-        </message>
-        <message>
-            <source>Do you want the Wild OS apps?</source>
-            <translation>Wild OS 앱을 사용하시겠습니까?</translation>
-        </message>
-        <message>
-            <source>Wild OS comes with its own office apps: Write for documents, Tables for spreadsheets and Slides for presentations, plus Mail, Calendar and Notes. Music, Videos, PDF and Capture come either way.</source>
-            <translation>Wild OS에는 자체 오피스 앱이 있습니다. 문서용 Write, 스프레드시트용 Tables, 프레젠테이션용 Slides와 메일, 일정, 메모입니다. 음악, 비디오, PDF, Capture는 어느 쪽을 선택해도 포함됩니다.</translation>
-        </message>
-        <message>
-            <source>Yes, all of them</source>
-            <translation>예, 모두 사용</translation>
-        </message>
-        <message>
             <source>Let me choose</source>
             <translation>직접 선택</translation>
         </message>
         <message>
-            <source>No, keep it bare</source>
-            <translation>아니요, 최소한으로</translation>
-        </message>
-        <message>
             <source>Which browser do you want?</source>
             <translation>어떤 브라우저를 사용하시겠습니까?</translation>
-        </message>
-        <message>
-            <source>Brave is built in and blocks adverts and trackers. Any other is installed when you first sign in and becomes your default.</source>
-            <translation>Brave가 기본으로 들어 있으며 광고와 추적기를 차단합니다. 다른 브라우저는 처음 로그인할 때 설치되고 기본 브라우저가 됩니다.</translation>
         </message>
         <message>
             <source>How should Wild OS run?</source>
@@ -1800,10 +1784,6 @@ There was no output from the command.</source>
             <translation>이 PC의 펌웨어에서 꺼져 있습니다. 먼저 켜야 하며 1분이면 됩니다.</translation>
         </message>
         <message>
-            <source>Show me how</source>
-            <translation>방법 보기</translation>
-        </message>
-        <message>
             <source>Windows licence</source>
             <translation>Windows 라이선스</translation>
         </message>
@@ -1818,18 +1798,6 @@ There was no output from the command.</source>
         <message>
             <source>This PC came with a Windows licence, so it is used. If it is for Windows Home, you will be asked for a Windows 11 Pro key during setup.</source>
             <translation>이 PC는 Windows 라이선스와 함께 제공되었으므로 그 라이선스를 사용합니다. Windows Home용이면 설정 중에 Windows 11 Pro 키를 입력하라는 메시지가 표시됩니다.</translation>
-        </message>
-        <message>
-            <source>No Windows licence was found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
-            <translation>이 PC에서 Windows 라이선스를 찾지 못했습니다. 설정 중에 Windows 11 Pro 키를 입력하라는 메시지가 표시됩니다.</translation>
-        </message>
-        <message>
-            <source>Disk space</source>
-            <translation>디스크 공간</translation>
-        </message>
-        <message>
-            <source>About 45 GB, so give Wild OS at least 85 GB when you choose where to install.</source>
-            <translation>약 45GB가 필요하므로 설치 위치를 선택할 때 Wild OS에 85GB 이상을 할당하세요.</translation>
         </message>
         <message>
             <source>Your choices</source>
@@ -1864,20 +1832,8 @@ There was no output from the command.</source>
             <translation>나중에 직접 시작</translation>
         </message>
         <message>
-            <source>I accept Microsoft's licence terms for Windows 11</source>
-            <translation>Windows 11에 대한 Microsoft 라이선스 약관에 동의합니다</translation>
-        </message>
-        <message>
             <source>I accept Microsoft's licence terms for %1</source>
             <translation>%1에 대한 Microsoft 라이선스 약관에 동의합니다</translation>
-        </message>
-        <message>
-            <source>Where do you get your games?</source>
-            <translation>게임을 어디에서 받으시나요?</translation>
-        </message>
-        <message>
-            <source>Steam</source>
-            <translation>Steam</translation>
         </message>
         <message>
             <source>The biggest store. Most Windows games on it run here as they are.</source>
@@ -1892,14 +1848,6 @@ There was no output from the command.</source>
             <translation>Heroic 앱으로 둘 다 한곳에서 이용합니다.</translation>
         </message>
         <message>
-            <source>Do you play online games with anti-cheat?</source>
-            <translation>안티치트를 쓰는 온라인 게임을 하시나요?</translation>
-        </message>
-        <message>
-            <source>Some multiplayer games only start on a PC that can prove it hasn't been tampered with. Saying yes gets this PC ready for them.</source>
-            <translation>일부 멀티플레이어 게임은 변조되지 않았음을 증명할 수 있는 PC에서만 시작됩니다. "예"를 선택하면 이 PC를 그런 게임에 맞게 준비합니다.</translation>
-        </message>
-        <message>
             <source>Started the modern way</source>
             <translation>최신 방식으로 시작됨</translation>
         </message>
@@ -1910,10 +1858,6 @@ There was no output from the command.</source>
         <message>
             <source>This installer was started in UEFI mode.</source>
             <translation>이 설치 관리자는 UEFI 모드로 시작되었습니다.</translation>
-        </message>
-        <message>
-            <source>This installer was started in legacy mode, where anti-cheat can never work. Restart it in UEFI mode first.</source>
-            <translation>이 설치 관리자는 레거시 모드로 시작되었으며, 이 모드에서는 안티치트가 작동할 수 없습니다. 먼저 UEFI 모드로 다시 시작하세요.</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -1936,16 +1880,98 @@ There was no output from the command.</source>
             <translation>이런 게임에는 TPM 2.0 칩이 필요하지만 이 PC에는 없습니다.</translation>
         </message>
         <message>
-            <source>Turned on for you: 32-bit support, which Steam and many games need.</source>
-            <translation>자동으로 켜짐: Steam과 많은 게임에 필요한 32비트 지원.</translation>
-        </message>
-        <message>
             <source>No</source>
             <translation>아니요</translation>
         </message>
         <message>
             <source>Yes</source>
             <translation>예</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>문서</translation>
+        </message>
+        <message>
+            <source>Spreadsheets</source>
+            <translation>스프레드시트</translation>
+        </message>
+        <message>
+            <source>Presentations</source>
+            <translation>프레젠테이션</translation>
+        </message>
+        <message>
+            <source>Email, events, people and tasks</source>
+            <translation>메일, 일정, 연락처, 할 일</translation>
+        </message>
+        <message>
+            <source>Quick notes and lists</source>
+            <translation>빠른 메모와 목록</translation>
+        </message>
+        <message>
+            <source>Five questions. Any answer can be changed later in Settings.</source>
+            <translation>질문은 다섯 개입니다. 모든 답은 나중에 설정에서 바꿀 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Turn off anything you don't want. It all stays in the Store.</source>
+            <translation>원하지 않는 항목은 끄세요. 모두 Store에 그대로 있습니다.</translation>
+        </message>
+        <message>
+            <source>Such as Microsoft Office, using a real copy of Windows in the background. Takes 45 GB of disk and a Windows 11 Pro licence.</source>
+            <translation>Microsoft Office 같은 프로그램을 백그라운드에서 실행되는 실제 Windows로 사용합니다. 디스크 공간 45GB와 Windows 11 Pro 라이선스가 필요합니다.</translation>
+        </message>
+        <message>
+            <source>Do you want the Wild OS office apps?</source>
+            <translation>Wild OS 오피스 앱을 설치하시겠습니까?</translation>
+        </message>
+        <message>
+            <source>Write, Tables, Slides, Mail and Calendar, and Notes. Music, Videos, PDF and Capture come either way.</source>
+            <translation>Write, Tables, Slides, 메일 및 일정, 메모입니다. 음악, 비디오, PDF, Capture는 어느 쪽이든 포함됩니다.</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <extracomment>The choices beside "Do you want the Wild OS office apps?"</extracomment>
+            <translation>모두</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <extracomment>One of the choices beside "Do you want the Wild OS office apps?"</extracomment>
+            <translation>없음</translation>
+        </message>
+        <message>
+            <source>Brave is built in and blocks adverts and trackers.</source>
+            <translation>Brave는 기본으로 포함되어 있으며 광고와 추적기를 차단합니다.</translation>
+        </message>
+        <message>
+            <source>%1 is installed when you first sign in and becomes your default.</source>
+            <translation>%1은(는) 처음 로그인할 때 설치되고 기본 브라우저가 됩니다.</translation>
+        </message>
+        <message>
+            <source>None found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>이 PC에서 찾을 수 없습니다. 설정 중에 Windows 11 Pro 키를 입력하라는 메시지가 표시됩니다.</translation>
+        </message>
+        <message>
+            <source>Read Microsoft's terms</source>
+            <translation>Microsoft 약관 읽기</translation>
+        </message>
+        <message>
+            <source>Online games with anti-cheat</source>
+            <translation>안티치트를 사용하는 온라인 게임</translation>
+        </message>
+        <message>
+            <source>Some only start on a PC that can prove it hasn't been tampered with. This gets it ready for them.</source>
+            <translation>일부 게임은 변조되지 않았음을 증명할 수 있는 PC에서만 시작됩니다. 이 옵션은 그런 게임을 위해 PC를 준비합니다.</translation>
+        </message>
+        <message>
+            <source>Can this PC do anti-cheat?</source>
+            <translation>이 PC에서 안티치트를 사용할 수 있나요?</translation>
+        </message>
+        <message>
+            <source>Anti-cheat can never work in legacy mode. Restart the installer in UEFI mode first.</source>
+            <translation>레거시 모드에서는 안티치트가 절대 작동하지 않습니다. 먼저 설치 관리자를 UEFI 모드로 다시 시작하세요.</translation>
+        </message>
+        <message>
+            <source>32-bit support, which Steam and many games need, is turned on for you.</source>
+            <translation>Steam과 많은 게임에 필요한 32비트 지원은 자동으로 켜집니다.</translation>
         </message>
     </context>
     <context>
@@ -1976,12 +2002,8 @@ There was no output from the command.</source>
         </message>
         <message>
             <source>Settings</source>
-            <extracomment>A step of the install, not the Settings app: the keyboard, language and time zone.</extracomment>
+            <extracomment>A step of the install, not the Settings app: the language, keyboard and the answers given.</extracomment>
             <translation>설정</translation>
-        </message>
-        <message>
-            <source>Applying your keyboard, language and time zone</source>
-            <translation>키보드, 언어, 표준 시간대를 적용하는 중</translation>
         </message>
         <message>
             <source>Start-up menu</source>
@@ -2032,46 +2054,6 @@ There was no output from the command.</source>
             <translation>설치 진행률</translation>
         </message>
         <message>
-            <source>While you wait</source>
-            <translation>기다리는 동안</translation>
-        </message>
-        <message>
-            <source>Secure by default</source>
-            <translation>기본적으로 안전</translation>
-        </message>
-        <message>
-            <source>Your disk is encrypted, and app confinement and kernel hardening are on before you ever sign in.</source>
-            <translation>디스크가 암호화되며, 로그인하기 전부터 앱 격리와 커널 강화가 켜져 있습니다.</translation>
-        </message>
-        <message>
-            <source>App confinement and kernel hardening are on before you ever sign in. There is nothing to set up.</source>
-            <translation>로그인하기 전부터 앱 격리와 커널 강화가 켜져 있습니다. 설정할 것이 없습니다.</translation>
-        </message>
-        <message>
-            <source>Runs Windows apps</source>
-            <translation>Windows 앱 실행</translation>
-        </message>
-        <message>
-            <source>Double-click a Windows installer and Wild OS builds a sandbox for it.</source>
-            <translation>Windows 설치 프로그램을 두 번 클릭하면 Wild OS가 이를 위한 샌드박스를 만듭니다.</translation>
-        </message>
-        <message>
-            <source>Your files come too</source>
-            <translation>파일도 함께</translation>
-        </message>
-        <message>
-            <source>After the restart you can copy documents, photos and bookmarks across from Windows.</source>
-            <translation>다시 시작한 후 Windows에서 문서, 사진, 북마크를 복사해 올 수 있습니다.</translation>
-        </message>
-        <message>
-            <source>After the restart you can bring documents, photos and bookmarks across from a USB drive or your old computer.</source>
-            <translation>다시 시작한 후 USB 드라이브나 이전 컴퓨터에서 문서, 사진, 북마크를 가져올 수 있습니다.</translation>
-        </message>
-        <message>
-            <source>What's happening</source>
-            <translation>진행 상황</translation>
-        </message>
-        <message>
             <source>Off</source>
             <extracomment>Under the "Encryption" step of the install: it was skipped.</extracomment>
             <translation>끔</translation>
@@ -2096,17 +2078,40 @@ There was no output from the command.</source>
             <extracomment>Under the step that comes after the one the install is at.</extracomment>
             <translation>다음</translation>
         </message>
+        <message>
+            <source>Applying your language, keyboard and choices</source>
+            <translation>언어, 키보드, 선택한 내용을 적용하는 중</translation>
+        </message>
+        <message>
+            <source>Everything starts here</source>
+            <translation>모든 것은 여기서 시작됩니다</translation>
+        </message>
+        <message>
+            <source>Press the Windows key and type. Start finds apps, files and settings on this PC, and nothing you type leaves it.</source>
+            <translation>Windows 키를 누르고 입력하세요. 시작에서 이 PC의 앱, 파일, 설정을 찾아 주며, 입력한 내용은 PC 밖으로 나가지 않습니다.</translation>
+        </message>
+        <message>
+            <source>Mail and calendar, built in</source>
+            <translation>기본 제공되는 메일과 일정</translation>
+        </message>
+        <message>
+            <source>Add your email accounts once and your messages, events and people are together.</source>
+            <translation>메일 계정을 한 번만 추가하면 메시지, 일정, 연락처가 한곳에 모입니다.</translation>
+        </message>
+        <message>
+            <source>Open the files you have</source>
+            <translation>가지고 있는 파일 열기</translation>
+        </message>
+        <message>
+            <source>Tables, Write and Slides open and save Excel, Word and PowerPoint files.</source>
+            <translation>Tables, Write, Slides에서 Excel, Word, PowerPoint 파일을 열고 저장할 수 있습니다.</translation>
+        </message>
     </context>
     <context>
         <name>summaryq</name>
         <message>
-            <source>this disk, %1</source>
-            <extracomment>Takes the place of %1 in "Alongside Windows on %1", "In place of Windows on %1", "The whole of %1" and "Partitions you set up on %1". Its own %1 is a size such as 500 GB.</extracomment>
-            <translation>이 디스크(%1)</translation>
-        </message>
-        <message>
             <source>%1, %2</source>
-            <extracomment>The name of a disk and its size. It takes the place of %1 in "Alongside Windows on %1" and the like.</extracomment>
+            <extracomment>The name of a disk and its size.</extracomment>
             <translation>%1(%2)</translation>
         </message>
         <message>
@@ -2114,17 +2119,9 @@ There was no output from the command.</source>
             <translation>설치할 준비 완료</translation>
         </message>
         <message>
-            <source>Check everything below. This is the last step before anything on your disk changes.</source>
-            <translation>아래 내용을 모두 확인하세요. 디스크에 변경이 이루어지기 전 마지막 단계입니다.</translation>
-        </message>
-        <message>
             <source>%1 GB</source>
             <extracomment>A size. GB as people write it: Go in French, for instance.</extracomment>
             <translation>%1GB</translation>
-        </message>
-        <message>
-            <source>%1, encrypted with your disk password</source>
-            <translation>%1, 디스크 암호로 암호화됨</translation>
         </message>
         <message>
             <source>%1, not encrypted</source>
@@ -2136,28 +2133,8 @@ There was no output from the command.</source>
             <translation>위치</translation>
         </message>
         <message>
-            <source>Alongside Windows on %1</source>
-            <translation>%1에서 Windows와 함께</translation>
-        </message>
-        <message>
-            <source>Alongside the other system on %1</source>
-            <translation>%1에서 다른 시스템과 함께</translation>
-        </message>
-        <message>
-            <source>Windows</source>
-            <translation>Windows</translation>
-        </message>
-        <message>
             <source>Other system</source>
             <translation>다른 시스템</translation>
-        </message>
-        <message>
-            <source>Shrinks to %1. Its files and programs stay exactly as they are.</source>
-            <translation>%1로 줄어듭니다. 파일과 프로그램은 그대로 유지됩니다.</translation>
-        </message>
-        <message>
-            <source>Wild OS</source>
-            <translation>Wild OS</translation>
         </message>
         <message>
             <source>Will erase</source>
@@ -2169,66 +2146,13 @@ There was no output from the command.</source>
             <translation>없음</translation>
         </message>
         <message>
-            <source>In place of Windows on %1</source>
-            <translation>%1에서 Windows 대신</translation>
-        </message>
-        <message>
-            <source>The whole of %1</source>
-            <translation>%1 전체</translation>
-        </message>
-        <message>
-            <source>Erased, with all its files and programs.</source>
-            <translation>모든 파일 및 프로그램과 함께 지워집니다.</translation>
-        </message>
-        <message>
             <source>Everything on this disk</source>
             <translation>이 디스크의 모든 내용</translation>
-        </message>
-        <message>
-            <source>Partitions you set up on %1</source>
-            <translation>%1에 직접 설정한 파티션</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>키보드</translation>
-        </message>
-        <message>
-            <source>Windows %1</source>
-            <extracomment>%1 is a size. Shown in a bar that draws how the disk is shared.</extracomment>
-            <translation>Windows %1</translation>
-        </message>
-        <message>
-            <source>Other system %1</source>
-            <translation>다른 시스템 %1</translation>
-        </message>
-        <message>
-            <source>Wild OS %1, encrypted</source>
-            <translation>Wild OS %1, 암호화됨</translation>
-        </message>
-        <message>
-            <source>Wild OS %1</source>
-            <translation>Wild OS %1</translation>
         </message>
         <message>
             <source>Change</source>
             <extracomment>A link beside a row of the summary, back to where it was chosen.</extracomment>
             <translation>변경</translation>
-        </message>
-        <message>
-            <source>Takes about 10 minutes. Keep the computer plugged in.</source>
-            <translation>약 10분이 걸립니다. 컴퓨터를 전원에 연결해 두세요.</translation>
-        </message>
-        <message>
-            <source>Takes about 10 minutes. Keep the computer plugged in; you can keep using this trial while it installs.</source>
-            <translation>약 10분이 걸립니다. 컴퓨터를 전원에 연결해 두세요. 설치하는 동안에도 이 체험판을 계속 사용할 수 있습니다.</translation>
-        </message>
-        <message>
-            <source>Steam</source>
-            <translation>Steam</translation>
-        </message>
-        <message>
-            <source>Heroic</source>
-            <translation>Heroic</translation>
         </message>
         <message>
             <source>Anti-cheat</source>
@@ -2239,32 +2163,12 @@ There was no output from the command.</source>
             <translation>Windows 프로그램</translation>
         </message>
         <message>
-            <source>%1 and Music, Videos, PDF and Capture, without the office apps</source>
-            <translation>%1, 음악, 비디오, PDF, Capture(오피스 앱 제외)</translation>
-        </message>
-        <message>
             <source>%1 and %2 of the 5 office apps</source>
             <translation>%1 및 오피스 앱 5개 중 %2개</translation>
         </message>
         <message>
-            <source>%1 and all the Wild OS apps</source>
-            <translation>%1 및 모든 Wild OS 앱</translation>
-        </message>
-        <message>
             <source>Comes with</source>
             <translation>포함된 앱</translation>
-        </message>
-        <message>
-            <source>Runs</source>
-            <translation>실행 방식</translation>
-        </message>
-        <message>
-            <source>Light on memory</source>
-            <translation>메모리 절약</translation>
-        </message>
-        <message>
-            <source>Full experience</source>
-            <translation>전체 기능</translation>
         </message>
         <message>
             <source>After you sign in</source>
@@ -2278,44 +2182,107 @@ There was no output from the command.</source>
             <source>Nothing more to set up</source>
             <translation>더 설정할 것이 없습니다</translation>
         </message>
+        <message>
+            <source>This is the last step before anything on your disk changes.</source>
+            <translation>디스크가 변경되기 전 마지막 단계입니다.</translation>
+        </message>
+        <message>
+            <source>%1, without the office apps</source>
+            <translation>%1, 오피스 앱 제외</translation>
+        </message>
+        <message>
+            <source>%1 and all the office apps</source>
+            <translation>%1 및 모든 오피스 앱</translation>
+        </message>
+        <message>
+            <source>%1, light on memory</source>
+            <extracomment>%1 is what is installed, such as "Brave and all the office apps". "full experience" is how Wild OS runs.</extracomment>
+            <translation>%1, 메모리 절약</translation>
+        </message>
+        <message>
+            <source>%1, full experience</source>
+            <translation>%1, 전체 기능</translation>
+        </message>
+        <message>
+            <source>Beside Windows, which shrinks to %1</source>
+            <translation>Windows와 나란히 설치, Windows는 %1(으)로 축소</translation>
+        </message>
+        <message>
+            <source>Beside the other system, which shrinks to %1</source>
+            <translation>다른 시스템과 나란히 설치, 그 시스템은 %1(으)로 축소</translation>
+        </message>
+        <message>
+            <source>In place of Windows</source>
+            <translation>Windows 대체</translation>
+        </message>
+        <message>
+            <source>The whole disk</source>
+            <translation>전체 디스크</translation>
+        </message>
+        <message>
+            <source>The partitions you set up</source>
+            <translation>직접 설정한 파티션</translation>
+        </message>
+        <message>
+            <source>%1, encrypted</source>
+            <extracomment>%1 is where Wild OS goes, such as "In place of Windows".</extracomment>
+            <translation>%1, 암호화됨</translation>
+        </message>
+        <message>
+            <source>Including Windows and all its files and programs.</source>
+            <translation>Windows와 그 안의 모든 파일 및 프로그램이 포함됩니다.</translation>
+        </message>
+        <message>
+            <source>Including the other system and all its files.</source>
+            <translation>다른 시스템과 그 안의 모든 파일이 포함됩니다.</translation>
+        </message>
+        <message>
+            <source>Language</source>
+            <translation>언어</translation>
+        </message>
+        <message>
+            <source>%1, %2 keyboard</source>
+            <extracomment>The language, then the name of a keyboard layout.</extracomment>
+            <translation>%1, %2 키보드</translation>
+        </message>
+        <message>
+            <source>Takes about 10 minutes. Keep the PC plugged in.</source>
+            <translation>약 10분 걸립니다. PC를 전원에 연결해 두세요.</translation>
+        </message>
     </context>
     <context>
         <name>welcomeq</name>
         <message>
-            <source>Before we start</source>
-            <translation>시작하기 전에</translation>
-        </message>
-        <message>
             <source>Checking this computer.</source>
             <translation>이 컴퓨터를 확인하는 중입니다.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. One thing in Windows needs changing before Wild OS can safely sit alongside it.</source>
-            <translation>이 컴퓨터를 확인했습니다. Wild OS를 Windows와 안전하게 함께 설치하려면 Windows에서 한 가지를 변경해야 합니다.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Two things in Windows need changing before Wild OS can safely sit alongside it.</source>
-            <translation>이 컴퓨터를 확인했습니다. Wild OS를 Windows와 안전하게 함께 설치하려면 Windows에서 두 가지를 변경해야 합니다.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Three things in Windows need changing before Wild OS can safely sit alongside it.</source>
-            <translation>이 컴퓨터를 확인했습니다. Wild OS를 Windows와 안전하게 함께 설치하려면 Windows에서 세 가지를 변경해야 합니다.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. One thing needs your attention.</source>
-            <translation>이 컴퓨터를 확인했습니다. 확인이 필요한 항목이 하나 있습니다.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Everything is ready for Wild OS.</source>
-            <translation>이 컴퓨터를 확인했습니다. Wild OS를 설치할 준비가 되었습니다.</translation>
         </message>
         <message>
             <source>Wild OS cannot be installed on this computer</source>
             <translation>이 컴퓨터에는 Wild OS를 설치할 수 없습니다</translation>
         </message>
         <message>
-            <source>Show me how</source>
-            <translation>방법 보기</translation>
+            <source>This PC</source>
+            <translation>이 PC</translation>
+        </message>
+        <message>
+            <source>One thing in Windows needs changing before Wild OS can sit beside it. Replacing Windows needs no change.</source>
+            <translation>Wild OS를 Windows와 나란히 설치하려면 먼저 Windows에서 한 가지를 바꿔야 합니다. Windows를 대체하는 경우에는 바꿀 필요가 없습니다.</translation>
+        </message>
+        <message>
+            <source>Two things in Windows need changing before Wild OS can sit beside it. Replacing Windows needs neither.</source>
+            <translation>Wild OS를 Windows와 나란히 설치하려면 먼저 Windows에서 두 가지를 바꿔야 합니다. Windows를 대체하는 경우에는 둘 다 바꿀 필요가 없습니다.</translation>
+        </message>
+        <message>
+            <source>Three things in Windows need changing before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
+            <translation>Wild OS를 Windows와 나란히 설치하려면 먼저 Windows에서 세 가지를 바꿔야 합니다. Windows를 대체하는 경우에는 모두 바꿀 필요가 없습니다.</translation>
+        </message>
+        <message>
+            <source>One thing needs your attention.</source>
+            <translation>확인이 필요한 항목이 하나 있습니다.</translation>
+        </message>
+        <message>
+            <source>Everything is ready for Wild OS.</source>
+            <translation>Wild OS를 설치할 준비가 모두 되었습니다.</translation>
         </message>
     </context>
 </TS>

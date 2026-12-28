@@ -1,10 +1,13 @@
-/* Keyboard (InstallerKeyboard.dc): the layout, picked from the boot language
- * before the page shows, with a search and a box to try the keys. Picking a
- * layout applies it straight away (Calamares sets it in the live session),
- * so the try box and the disk password on the next pages use it.
+/* Language and keyboard, the first page: the language on the left, the
+ * keyboard on the right and a box to try the keys below. Picking a language
+ * switches the whole installer at once and picks its keyboard, and decides
+ * the language, time zone and formats of the installed system (Language in
+ * the WildOS.Installer module). Its list is the USB start-up menu's own,
+ * each language named in itself.
  *
- * The list shows the picked layout with its variants under it, then every
- * other layout; searching filters them all.
+ * Picking a layout applies it straight away (Calamares sets it in the live
+ * session), so the box and the disk password later on use it. The picked
+ * layout's variants show under it.
  */
 import io.calamares.core 1.0
 import io.calamares.ui 1.0
@@ -24,16 +27,15 @@ WPage {
     readonly property int variantKeyRole: 256
     property string detectedKey: ""
     property string detectedVariant: ""
-    // Someone who chose a layout keeps it, whatever the language becomes.
-    property bool chosen: false
     property var rows: []
 
-    title: qsTr("Choose your keyboard")
-    subtitle: qsTr("We picked this from your language. Try typing below to check it matches the keys on your keyboard.")
-    gap: 16
+    // The language's row the arrow keys are at, until it is picked.
+    property string pendingLanguage: ""
 
-    // Layouts for languages whose keyboard is not named after the country
-    // or the language code.
+    title: qsTr("Choose your language and keyboard")
+    subtitle: qsTr("Wild OS uses these from now on, and after it is installed.")
+    gap: 18
+
     // What people search for besides a layout's name: its countries,
     // languages and the letter order on the keys ("Belgium" or "AZERTY"
     // find Belgian). Settings gets these from xkeyboard-config itself.
@@ -54,6 +56,17 @@ WPage {
         "in": "india hindi", "vn": "vietnam vietnamese", "ara": "arabic", "id": "indonesia indonesian"
     })
 
+    // The order of the letters, for the layouts people know by it.
+    readonly property var letters: ({
+        "fr": "AZERTY", "be": "AZERTY", "de": "QWERTZ", "at": "QWERTZ", "ch": "QWERTZ", "cz": "QWERTZ", "sk": "QWERTZ",
+        "hu": "QWERTZ", "si": "QWERTZ", "hr": "QWERTZ", "us": "QWERTY", "gb": "QWERTY", "ie": "QWERTY", "au": "QWERTY",
+        "nz": "QWERTY", "za": "QWERTY", "ca": "QWERTY", "es": "QWERTY", "latam": "QWERTY", "pt": "QWERTY", "br": "QWERTY",
+        "it": "QWERTY", "nl": "QWERTY", "pl": "QWERTY", "ro": "QWERTY", "se": "QWERTY", "no": "QWERTY", "dk": "QWERTY",
+        "fi": "QWERTY", "is": "QWERTY", "ee": "QWERTY"
+    })
+
+    // Layouts for languages whose keyboard is not named after the country
+    // or the language code.
     readonly property var layoutFor: ({
         "en": "us", "en_US": "us", "en_GB": "gb", "en_AU": "au", "en_CA": "ca", "en_IE": "ie",
         "en_IN": "in", "en_NZ": "nz", "en_ZA": "za", "ast": "es", "ca": "es", "eu": "es", "gl": "es",
@@ -98,64 +111,41 @@ WPage {
         }
     }
 
-    // One list: the current layout, its variants, then the other layouts.
-    // A variant that goes with the language comes first of all, or it could
-    // be too far down the list to see that it is the one picked.
+    // Every layout by name, the one that goes with the language and English
+    // (US) first, being the likeliest. The picked one stays where it is in
+    // the list, so the arrow keys can move through it, with its variants
+    // under it.
     function rebuildRows() {
-        var out = [];
-        var query = search.text.trim().toLowerCase();
-        var current = layouts.currentIndex;
-        function matches(label, key) {
-            if (query === "" || label.toLowerCase().indexOf(query) >= 0)
-                return true;
-            return !!key && (key === query || (searchWords[key] || "").indexOf(query) >= 0);
-        }
+        const query = keyboards.query.trim().toLowerCase();
+        const current = layouts.currentIndex;
+        const matches = (label, key) => query === "" || label.toLowerCase().indexOf(query) >= 0
+            || !!key && (key === query || (searchWords[key] || "").indexOf(query) >= 0);
         // By its English name too, which is what guides and forums use.
-        function hit(english, key) {
-            return matches(Language.layoutName(english), key) || matches(english, key);
+        const hit = (english, key) => matches(Language.layoutName(english), key) || matches(english, key);
+        const rank = key => key === detectedKey ? 0 : key === "us" ? 1 : 2;
+
+        const known = [];
+        for (let r = 0; r < layouts.rowCount(); ++r) {
+            const english = cell(layouts, r, Qt.DisplayRole);
+            const key = cell(layouts, r, layoutKeyRole);
+            known.push({ layout: r, variant: -1, key: key, english: english, label: Language.layoutName(english), detail: letters[key] || "" });
         }
-        function note(key, label, variant) {
-            if (key === detectedKey && variant === detectedVariant)
-                return qsTr("Detected from your language");
-            if (/mac/i.test(label))
-                return qsTr("For Apple keyboards");
-            return "";
-        }
-        if (current >= 0) {
-            var label = cell(layouts, current, Qt.DisplayRole);
-            var key = cell(layouts, current, layoutKeyRole);
-            if (hit(label, key))
-                out.push({ layout: current, variant: -1, label: Language.layoutName(label), note: note(key, label, "") });
-            for (var v = 0; v < variants.rowCount(); ++v) {
-                var vkey = cell(variants, v, variantKeyRole);
-                var vlabel = cell(variants, v, Qt.DisplayRole);
-                if (!vkey || !hit(vlabel, key))
-                    continue;
-                var row = { layout: current, variant: v, label: Language.layoutName(vlabel), note: note(key, vlabel, vkey) };
-                if (key === detectedKey && vkey === detectedVariant)
-                    out.unshift(row);
-                else
-                    out.push(row);
+        known.sort((a, b) => rank(a.key) - rank(b.key) || a.label.localeCompare(b.label));
+
+        const out = [];
+        for (const row of known) {
+            if (hit(row.english, row.key))
+                out.push(row);
+            if (row.layout !== current)
+                continue;
+            for (let v = 0; v < variants.rowCount(); ++v) {
+                const english = cell(variants, v, Qt.DisplayRole);
+                if (cell(variants, v, variantKeyRole) && hit(english, row.key))
+                    out.push({ layout: current, variant: v, label: Language.layoutName(english), detail: "", indent: true });
             }
         }
-        var others = [];
-        for (var r = 0; r < layouts.rowCount(); ++r) {
-            if (r === current)
-                continue;
-            var l = cell(layouts, r, Qt.DisplayRole);
-            if (hit(l, cell(layouts, r, layoutKeyRole)))
-                others.push({ layout: r, variant: -1, label: Language.layoutName(l), note: "" });
-        }
-        others.sort(function(a, b) {
-            var au = cell(layouts, a.layout, layoutKeyRole) === "us" ? 0 : 1;
-            var bu = cell(layouts, b.layout, layoutKeyRole) === "us" ? 0 : 1;
-            return au - bu || a.label.localeCompare(b.label);
-        });
-        // English (US) right under the picked layout, as the next most
-        // likely keyboard, then the picked layout's variants.
-        if (others.length && cell(layouts, others[0].layout, layoutKeyRole) === "us" && out.length)
-            out.splice(1, 0, others.shift());
-        rows = out.concat(others);
+        rows = out;
+        keyboards.show(out, out.findIndex(isPicked));
     }
 
     function isPicked(row) {
@@ -166,7 +156,6 @@ WPage {
     }
 
     function pick(row) {
-        chosen = true;
         if (row.layout !== layouts.currentIndex)
             layouts.currentIndex = row.layout;
         if (row.variant >= 0)
@@ -176,18 +165,59 @@ WPage {
         rebuildRows();
     }
 
+    // The languages, in the menu's order, with their English names beside
+    // the ones that are not English already.
+    property var shownLanguages: []
+    function rebuildLanguages() {
+        const query = languages.query.trim().toLowerCase();
+        shownLanguages = Language.available
+            .filter(l => query === "" || l.name.toLowerCase().indexOf(query) >= 0 || l.english.toLowerCase().indexOf(query) >= 0)
+            .map(l => ({ code: l.code, label: l.name, detail: l.english === l.name ? "" : l.english }));
+        const at = pendingLanguage || Language.current.code;
+        languages.show(shownLanguages, shownLanguages.findIndex(l => l.code === at));
+    }
+
+    // Switching reads every text again, so holding an arrow key down waits
+    // until it stops.
+    Timer {
+        id: switchLanguage
+        interval: 220
+        onTriggered: {
+            const code = page.pendingLanguage;
+            page.pendingLanguage = "";
+            Language.pick(code);
+        }
+    }
+
     Component.onCompleted: {
         Installer.keyboard = config;
         pickFromLanguage();
         rebuildRows();
+        rebuildLanguages();
+    }
+
+    function onActivate() {
+        Qt.callLater(() => {
+            languages.reveal(shownLanguages.findIndex(l => l.code === Language.current.code));
+            languages.focusSearch();
+        });
+    }
+    function onLeave() {
+        if (switchLanguage.running) {
+            switchLanguage.stop();
+            switchLanguage.triggered();
+        }
     }
 
     Connections {
         target: Language
+        function onReady() {
+            page.rebuildLanguages();
+        }
         function onChanged() {
-            if (!page.chosen)
-                page.pickFromLanguage();
+            page.pickFromLanguage();
             page.rebuildRows();
+            page.rebuildLanguages();
         }
     }
     Connections {
@@ -199,135 +229,43 @@ WPage {
         function onModelReset() { Qt.callLater(page.rebuildRows); }
     }
 
-    Item {
-        Layout.fillWidth: true
-        implicitHeight: search.implicitHeight
-
-        UI.TextField {
-            id: search
-            anchors.left: parent.left
-            anchors.right: parent.right
-            size: "large"
-            leftPadding: 40
-            placeholderText: qsTr("Search layouts")
-            Accessible.name: qsTr("Search keyboard layouts")
-            onTextChanged: page.rebuildRows()
-        }
-        WIcon {
-            anchors.left: parent.left
-            anchors.leftMargin: 14
-            anchors.verticalCenter: parent.verticalCenter
-            width: 16
-            height: 16
-            stroke: UI.Style.inkMuted
-            strokeWidth: 2
-            path: "M18 11a7 7 0 1 1-14 0a7 7 0 1 1 14 0 M16 16l4.5 4.5"
-        }
-    }
-
-    Rectangle {
+    RowLayout {
         Layout.fillWidth: true
         Layout.fillHeight: true
-        // Room for three layouts however long the words around it are.
-        Layout.minimumHeight: 150
-        radius: UI.Style.radiusMd
-        color: UI.Style.surfaceRaised
-        border.width: 1
-        border.color: UI.Style.borderSubtle
-        clip: true
+        spacing: 20
 
-        Text {
-            anchors.centerIn: parent
-            width: parent.width - 48
-            horizontalAlignment: Text.AlignHCenter
-            wrapMode: Text.WordWrap
-            visible: page.rows.length === 0
-            text: qsTr("No layout matches \"%1\"").arg(search.text)
-            color: UI.Style.inkMuted
-            font.family: UI.Style.fontFamily
-            font.letterSpacing: UI.Style.tracking(13)
-            font.pixelSize: 13
-        }
-
-        ListView {
-            id: list
-            anchors.fill: parent
-            anchors.margins: 1
-            clip: true
-            boundsBehavior: Flickable.StopAtBounds
-            model: page.rows
-            activeFocusOnTab: true
-            keyNavigationEnabled: true
-
-            delegate: Rectangle {
-                id: row
-                required property var modelData
-                required property int index
-                readonly property bool picked: page.isPicked(modelData)
-                width: ListView.view.width
-                height: Math.max(48, texts.implicitHeight + 16)
-                color: picked ? UI.Style.accentTint : (hover.containsMouse ? UI.Style.surfaceHover : "transparent")
-
-                Rectangle {
-                    anchors.bottom: parent.bottom
-                    anchors.left: parent.left
-                    anchors.right: parent.right
-                    height: 1
-                    color: UI.Style.divider
-                }
-                RowLayout {
-                    anchors.fill: parent
-                    anchors.leftMargin: 18
-                    anchors.rightMargin: 18
-                    spacing: 14
-                    Rectangle {
-                        Layout.preferredWidth: 18
-                        Layout.preferredHeight: 18
-                        radius: 9
-                        color: row.picked ? UI.Style.accentDot : "transparent"
-                        border.width: row.picked ? 5.5 : 1.5
-                        border.color: row.picked ? UI.Style.accent : UI.Style.radioRing
-                    }
-                    ColumnLayout {
-                        id: texts
-                        Layout.fillWidth: true
-                        spacing: 2
-                        Text {
-                            Layout.fillWidth: true
-                            text: row.modelData.label
-                            elide: Text.ElideRight
-                            color: UI.Style.ink
-                            font.family: UI.Style.fontFamily
-                            font.letterSpacing: UI.Style.tracking(14)
-                            font.pixelSize: 14
-                            font.weight: row.picked ? UI.Style.weightSemiBold : UI.Style.weightRegular
-                        }
-                        Text {
-                            Layout.fillWidth: true
-                            elide: Text.ElideRight
-                            visible: text !== ""
-                            text: row.modelData.note
-                            color: UI.Style.inkMuted
-                            font.family: UI.Style.fontFamily
-                            font.letterSpacing: UI.Style.tracking(12)
-                            font.pixelSize: 12
-                        }
-                    }
-                }
-                MouseArea {
-                    id: hover
-                    anchors.fill: parent
-                    hoverEnabled: true
-                    onClicked: page.pick(row.modelData)
-                }
+        WList {
+            id: languages
+            Layout.fillWidth: true
+            Layout.fillHeight: true
+            Layout.preferredWidth: 1
+            title: qsTr("Language")
+            placeholder: qsTr("Search languages")
+            emptyText: qsTr("No language matches \"%1\"").arg(query)
+            onQueryChanged: page.rebuildLanguages()
+            onPicked: index => {
+                page.pendingLanguage = page.shownLanguages[index].code;
+                switchLanguage.restart();
             }
+        }
+        WList {
+            id: keyboards
+            Layout.fillWidth: true
+            Layout.fillHeight: true
+            Layout.preferredWidth: 1
+            title: qsTr("Keyboard")
+            placeholder: qsTr("Search layouts")
+            emptyText: qsTr("No layout matches \"%1\"").arg(query)
+            onQueryChanged: page.rebuildRows()
+            onPicked: index => page.pick(page.rows[index])
         }
     }
 
     WField {
         Layout.fillWidth: true
-        label: qsTr("Try it")
+        label: qsTr("Try your keys")
         //: %1 is a few characters whose keys differ between layouts.
-        placeholder: qsTr("Type here, for example %1").arg("£ @ \" # ~ \\ |")
+        placeholder: qsTr("Type a few letters and symbols, for example %1").arg("@ # £")
+        hint: qsTr("Your disk password is typed with this keyboard, so check the symbols you use in it.")
     }
 }

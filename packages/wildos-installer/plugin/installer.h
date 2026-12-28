@@ -5,7 +5,12 @@
 #include <QQmlEngine>
 #include <QVariantList>
 #include <QVariantMap>
+#include <QQuickItem>
 #include <QStringList>
+#include <QUrl>
+
+class QQuickWidget;
+class QWidget;
 
 /* What the installer pages share.
  *
@@ -14,14 +19,16 @@
  * single object for the whole process. It holds:
  *  - the configuration objects of steps whose answers another page shows
  *    (time zone, keyboard, finished),
- *  - the checks of the "Before we start" page, run by check-computer,
+ *  - the checks of the "This PC" page, run by check-computer,
  *  - the disk password page's state and the recovery key, which never
  *    leaves this process except into the LUKS key slot and onto the USB
  *    stick or paper the person chooses,
- *  - whether the licence page's box is ticked, and the licence text it
+ *  - the help panel, which lies over the whole sheet and so belongs to no
+ *    page,
+ *  - whether the Terms page's box is ticked, and the licence text it
  *    shows,
  *  - the Your setup answers and which of its screens is showing, because
- *    the sidebar and footer list and move between those screens as if
+ *    the sidebar and footer name and move between those screens as if
  *    each were a step of its own (Calamares cannot add steps as it runs). The answer lives here, not in the page, so it starts unticked
  *    on every run and stays ticked when someone comes Back to the page.
  */
@@ -58,6 +65,8 @@ class Installer : public QObject
     /// True until the install step: the footer keeps it up to date. While
     /// it holds, however the installer is closed it leaves at once.
     Q_PROPERTY(bool exitQuickly MEMBER m_exitQuickly)
+    /// What the help panel shows: a topic in HelpPanel.qml, or "log".
+    Q_PROPERTY(QString helpTopic READ helpTopic NOTIFY helpOpened)
     Q_PROPERTY(bool encryptionReady MEMBER m_encryptionReady NOTIFY encryptionReadyChanged)
     Q_PROPERTY(QString recoveryKey READ recoveryKey CONSTANT)
     Q_PROPERTY(bool keySaved MEMBER m_keySaved NOTIFY keySavedChanged)
@@ -100,9 +109,25 @@ public:
     /// Opens a web page in the live session's browser, as the person
     /// signed in there rather than as root, which browsers refuse.
     Q_INVOKABLE void openLink(const QString &url);
+    /// Slides the help panel over the sheet, on @p topic. @p panel is the
+    /// panel's QML file, made into a view the first time it is asked for.
+    Q_INVOKABLE void openHelp(const QString &topic, const QUrl &panel);
+    Q_INVOKABLE void closeHelp();
+    QString helpTopic() const { return m_helpTopic; }
+    /// The end of Calamares' log, to read in the help panel.
+    Q_INVOKABLE QString logText() const;
+    /// Puts the whole log in the Home folder of the person in the live
+    /// session, as installation.log. False when it could not be saved.
+    Q_INVOKABLE bool saveLog() const;
+    /// After a failed install: ends, and install-wildos starts a new one.
+    Q_INVOKABLE void startOver();
     /// Closes the installer without asking: used before anything has been
     /// chosen, when there is nothing to lose.
     Q_INVOKABLE void quitNow();
+    /// Gives @p item the keyboard. Each page is a widget with a scene of its
+    /// own, and focus inside a scene does not take the keyboard from the
+    /// footer, where Continue was just pressed.
+    Q_INVOKABLE void focusItem(QQuickItem *item);
 
     /// Calamares' reversible scrambling for secrets in global storage
     /// (KStringHandler::obscure), so they are not plain text in its logs.
@@ -130,6 +155,8 @@ Q_SIGNALS:
     void encryptionReadyChanged();
     void keySavedChanged();
     void drivesChanged();
+    void helpOpened();
+    void helpClosed();
 
 private:
     Installer();
@@ -151,4 +178,7 @@ private:
     QString m_recoveryKey;
     bool m_keySaved = false;
     QVariantList m_drives;
+    QString m_helpTopic;
+    QPointer<QQuickWidget> m_help;
+    QPointer<QWidget> m_beforeHelp;
 };

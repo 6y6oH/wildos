@@ -1,25 +1,63 @@
 #include "installer.h"
 #include "language.h"
 
-#include <QCoreApplication>
+#include <QApplication>
 #include <QDir>
 #include <QFile>
 #include <QFileDialog>
 #include <QJsonArray>
 #include <QJsonDocument>
 #include <QJsonObject>
+#include <QKeyEvent>
 #include <QProcess>
+#include <QQuickItem>
+#include <QQuickWidget>
 #include <QRandomGenerator>
 #include <QRegularExpression>
+#include <QSaveFile>
+#include <QStandardPaths>
+#include <QTimer>
 #include <QWindow>
 
 #include <pwd.h>
 #include <unistd.h>
 
+
 static const QString checker = QStringLiteral("/usr/libexec/wildos-installer/check-computer");
 // From base-files, so it is on every Debian system; the image's slimming
 // only drops /usr/share/doc.
 static const QString licenceFile = QStringLiteral("/usr/share/common-licenses/GPL-3");
+
+namespace
+{
+// install-wildos knows it by this number.
+constexpr int START_OVER = 75;
+
+/* Calamares runs as root through sudo; what it saves for a person belongs in
+ * the Home folder of whoever is in the live session, and is theirs. */
+struct LivePerson {
+    QString home = QDir::homePath();
+    uid_t uid = 0;
+    gid_t gid = 0;
+
+    LivePerson()
+    {
+        if (const QByteArray user = qgetenv("SUDO_USER"); !user.isEmpty()) {
+            if (const passwd *pw = getpwnam(user.constData())) {
+                home = QString::fromLocal8Bit(pw->pw_dir);
+                uid = pw->pw_uid;
+                gid = pw->pw_gid;
+            }
+        }
+    }
+    void own(const QString &path) const
+    {
+        // FAT and NTFS drives have no owners and refuse; the file is there anyway.
+        if (uid != 0 && ::lchown(QFile::encodeName(path).constData(), uid, gid) != 0)
+            return;
+    }
+};
+}
 
 Installer::Installer()
 {
@@ -311,20 +349,8 @@ QVariantList Installer::licenceSections() const
 
 QString Installer::saveLicence(QObject *window)
 {
-    // Calamares runs as root through sudo; the copy belongs to the person
-    // in the live session, so it starts in their home folder and is theirs.
-    QString home = QDir::homePath();
-    uid_t uid = 0;
-    gid_t gid = 0;
-    if (const QByteArray user = qgetenv("SUDO_USER"); !user.isEmpty()) {
-        if (const passwd *pw = getpwnam(user.constData())) {
-            home = QString::fromLocal8Bit(pw->pw_dir);
-            uid = pw->pw_uid;
-            gid = pw->pw_gid;
-        }
-    }
-
-    QFileDialog dialog(nullptr, tr("Save a copy of the licence"), home + QStringLiteral("/GNU General Public License v3.txt"),
+    const LivePerson person;
+    QFileDialog dialog(nullptr, tr("Save a copy of the licence"), person.home + QStringLiteral("/GNU General Public License v3.txt"),
                        tr("Text files (*.txt)"));
     dialog.setAcceptMode(QFileDialog::AcceptSave);
     dialog.setDefaultSuffix(QStringLiteral("txt"));
@@ -344,9 +370,7 @@ QString Installer::saveLicence(QObject *window)
         return tr("The licence could not be saved there. Try another folder or drive.");
     }
     out.close();
-    // FAT and NTFS drives have no owners and refuse; the copy is saved anyway.
-    if (uid != 0)
-        (void)::chown(QFile::encodeName(target).constData(), uid, gid);
+    person.own(target);
     run(QStringLiteral("sync"), {});
     return QString();
 }
@@ -362,6 +386,150 @@ void Installer::openLink(const QString &url)
     }
     QProcess::startDetached(QStringLiteral("runuser"), {QStringLiteral("-u"), QString::fromLocal8Bit(user), QStringLiteral("--"),
                                                         QStringLiteral("xdg-open"), url});
+}
+
+namespace
+{
+/* The help panel's view: over the whole sheet, above pages made of widgets
+ * as well as of QML, and holding the keyboard until it is closed. */
+class HelpView : public QQuickWidget
+{
+public:
+    explicit HelpView(QWidget *sheet)
+        : QQuickWidget(sheet)
+    {
+        setObjectName(QStringLiteral("help"));
+        setResizeMode(QQuickWidget::SizeRootObjectToView);
+        setAttribute(Qt::WA_AlwaysStackOnTop);
+        setAttribute(Qt::WA_TranslucentBackground);
+        setClearColor(Qt::transparent);
+        setFocusPolicy(Qt::StrongFocus);
+    }
+
+protected:
+    void keyPressEvent(QKeyEvent *event) override
+    {
+        if (event->key() == Qt::Key_Escape)
+            Installer::instance()->closeHelp();
+        else
+            QQuickWidget::keyPressEvent(event);
+    }
+    // Tab stays in the panel instead of moving on to the page behind it.
+    bool focusNextPrevChild(bool next) override
+    {
+        QQuickWidget::focusNextPrevChild(next);
+        setFocus(Qt::OtherFocusReason);
+        return true;
+    }
+};
+}
+
+void Installer::openHelp(const QString &topic, const QUrl &panel)
+{
+    if (!m_help) {
+        QWidget *sheet = nullptr;
+        const QWidgetList windows = QApplication::topLevelWidgets();
+        for (QWidget *window : windows) {
+            if ((sheet = window->findChild<QWidget *>(QStringLiteral("sheet"))))
+                break;
+        }
+        if (!sheet)
+            return;
+        auto *view = new HelpView(sheet);
+        view->setSource(panel);
+        m_help = view;
+    }
+    if (!m_help->isVisible())
+        m_beforeHelp = QApplication::focusWidget();
+    m_helpTopic = topic;
+    m_help->setGeometry(m_help->parentWidget()->rect());
+    m_help->show();
+    m_help->raise();
+    m_help->setFocus(Qt::OtherFocusReason);
+    Q_EMIT helpOpened();
+}
+
+void Installer::closeHelp()
+{
+    if (!m_help || !m_help->isVisible())
+        return;
+    Q_EMIT helpClosed();
+    // After the panel has slid away, unless it was opened again meanwhile.
+    QTimer::singleShot(260, m_help, [this] {
+        if (m_help && m_help->rootObject() && !m_help->rootObject()->property("open").toBool())
+            m_help->hide();
+    });
+    if (m_beforeHelp)
+        m_beforeHelp->setFocus(Qt::OtherFocusReason);
+}
+
+static QString calamaresLog()
+{
+    return QStandardPaths::writableLocation(QStandardPaths::CacheLocation) + QStringLiteral("/session.log");
+}
+
+QString Installer::logText() const
+{
+    QFile file(calamaresLog());
+    if (!file.open(QIODevice::ReadOnly))
+        return QString();
+    constexpr qint64 most = 48 * 1024;
+    if (file.size() > most) {
+        file.seek(file.size() - most);
+        file.readLine();
+    }
+    return QString::fromUtf8(file.readAll()).trimmed();
+}
+
+bool Installer::saveLog() const
+{
+    const LivePerson person;
+    const QString target = person.home + QStringLiteral("/installation.log");
+    // Written beside it and moved into place, so nothing already at that
+    // name, a link among them, is written through as root.
+    QSaveFile out(target);
+    out.setDirectWriteFallback(false);
+    QFile log(calamaresLog());
+    if (!log.open(QIODevice::ReadOnly) || !out.open(QIODevice::WriteOnly) || out.write(log.readAll()) < 0 || !out.commit())
+        return false;
+    person.own(target);
+    return true;
+}
+
+void Installer::startOver()
+{
+    // install-wildos starts a new one on this. Not in place: Calamares' lock
+    // holds its process number, so it would take itself for a second copy.
+    ::_exit(START_OVER);
+}
+
+namespace
+{
+/* Tries again for two seconds: in onActivate() the page may not be the one
+ * showing yet, and at the start not even the window is there. */
+void focusWhenShown(QQuickItem *item, int tries)
+{
+    QTimer::singleShot(tries == 0 ? 0 : 50, item, [item, tries] {
+        const QWidgetList widgets = QApplication::allWidgets();
+        for (QWidget *widget : widgets) {
+            auto *view = qobject_cast<QQuickWidget *>(widget);
+            if (!view || view->quickWindow() != item->window() || !view->isVisible() || !view->isActiveWindow())
+                continue;
+            view->setFocus(Qt::OtherFocusReason);
+            item->forceActiveFocus(Qt::OtherFocusReason);
+            // Calamares may still give the keyboard to the step's empty frame.
+            if (tries > 0)
+                return;
+        }
+        if (tries < 40)
+            focusWhenShown(item, tries + 1);
+    });
+}
+}
+
+void Installer::focusItem(QQuickItem *item)
+{
+    focusWhenShown(item, 0);
 }
 
 void Installer::quitNow()

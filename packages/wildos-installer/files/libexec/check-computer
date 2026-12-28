@@ -1,8 +1,8 @@
 #!/usr/bin/python3
 """Checks this computer before Wild OS is installed, for the installer's
-"Before we start" page. Prints one JSON object:
+"This PC" page. Prints one JSON object:
 
-  {"checks": [{"id", "status", "title", "detail", "args", "steps", "help"}...],
+  {"checks": [{"id", "status", "title", "detail", "args", "help"}...],
    "alongsideBlocked": "", "windowsFound": bool, "machine": {...}}
 
 "machine" is what the Your setup step needs to know about this PC: memory,
@@ -16,7 +16,7 @@ together from parts.
 
 status is "ok", "info" or "warn". A warning about a Windows setting (BitLocker,
 Fast Startup or hibernation, too little free space in Windows) blocks only
-"Install alongside Windows"; replacing Windows stays possible. Nothing here
+"Keep Windows and add Wild OS"; replacing Windows stays possible. Nothing here
 writes to a disk: NTFS volumes are only probed and read.
 
 Runs as root, from the installer, which reruns it for "Check again".
@@ -172,7 +172,13 @@ def windows_licence(ntfs):
     where = "/run/wildos-installer/windows-probe"
     try:
         os.makedirs(where, exist_ok=True)
+        # In a view of its own: the installer looks for disks meanwhile, and
+        # offers nothing on one it finds mounted.
+        os.unshare(os.CLONE_NEWNS)
     except OSError:
+        return ""
+    r = run("mount", "--make-rprivate", "/")
+    if not r or r.returncode != 0:
         return ""
     for part in ntfs:
         r = run("mount", "-t", "ntfs3", "-o", "ro,nodev,nosuid,noexec", part["name"], where)
@@ -234,12 +240,7 @@ def main():
         checks.append({
             "id": "bitlocker", "status": "warn",
             "title": "Windows is using BitLocker",
-            "detail": "BitLocker is Windows' own drive encryption. To make room for Wild OS we need to "
-                      "resize the Windows drive, which BitLocker blocks. Pause it in Windows for one "
-                      "restart; Windows switches it back on afterwards.",
-            "steps": ["Restart into Windows and open Settings",
-                      "Go to Privacy and security, then Device encryption (or search \"Manage BitLocker\")",
-                      "Choose Suspend protection, then restart back into this installer"],
+            "detail": "Windows' own drive encryption. Suspend it in Windows so its drive can be made smaller.",
             "help": "bitlocker"})
 
     states = {p["name"]: ntfs_state(p["name"]) for p in ntfs}
@@ -248,22 +249,14 @@ def main():
         checks.append({
             "id": "faststartup", "status": "warn",
             "title": "Windows Fast Startup is on",
-            "detail": "This Windows setting keeps Windows half-asleep, which can damage files you open "
-                      "from both systems. Turning it off makes Windows start a few seconds slower.",
-            "steps": ["In Windows, open Control Panel, then Power Options",
-                      "Choose \"Choose what the power buttons do\"",
-                      "Untick \"Turn on fast startup\" and save"],
+            "detail": "It keeps Windows half asleep, which can damage files opened from another system.",
             "help": "faststartup"})
     elif any(s == 15 for s in states.values()):
         blocked = blocked or "dirty"
         checks.append({
             "id": "dirty", "status": "warn",
             "title": "Windows did not shut down fully",
-            "detail": "The Windows drive was left in the middle of something, so it is not safe to "
-                      "resize it yet. Shutting Windows down properly sorts this out.",
-            "steps": ["Start Windows and sign in",
-                      "Hold Shift while you choose Shut down",
-                      "Start this installer again"],
+            "detail": "Its drive is still marked as in use, so it can't be made smaller yet. Shut Windows down properly first.",
             "help": "dirty"})
 
     # ntfsresize reads a hibernated volume's size without changing it.
@@ -278,9 +271,6 @@ def main():
                 "id": "space", "status": "warn", "title": "Windows (C:) is nearly full",
                 "detail": "Windows has %1 GB free. Wild OS needs 40 GB of it to sit alongside Windows.",
                 "args": [gb(free)],
-                "steps": ["In Windows, open Settings, then System, then Storage",
-                          "Use Cleanup recommendations, or move big files to another drive",
-                          "Restart into this installer when there is 45 GB free"],
                 "help": "space"})
     elif windows is None:
         biggest = max((int(d.get("size") or 0) for d in disks), default=0)
@@ -290,27 +280,26 @@ def main():
         else:
             checks.append({"id": "space", "status": "warn", "title": "Not enough space",
                            "detail": "Wild OS needs a disk of at least 40 GB. The biggest one here has %1 GB.",
-                           "args": [gb(biggest)], "steps": [], "help": "space"})
+                           "args": [gb(biggest)], "help": "space"})
 
     sb = secure_boot()
     if sb is True:
         checks.append({"id": "secureboot", "status": "ok", "title": "Secure Boot is on",
-                       "detail": "Wild OS works with Secure Boot, so you can leave it on."})
+                       "detail": "Wild OS works with it, so leave it on."})
     elif sb is False:
         checks.append({"id": "secureboot", "status": "info", "title": "Secure Boot is off",
                        "detail": "Wild OS works either way. You don't need to change it."})
     else:
-        checks.append({"id": "secureboot", "status": "info", "title": "This computer starts in legacy BIOS mode",
+        checks.append({"id": "secureboot", "status": "info", "title": "This PC starts in legacy BIOS mode",
                        "detail": "Wild OS installs this way too. There is nothing to change."})
 
     if power() == "battery":
         checks.append({"id": "power", "status": "warn", "title": "Running on battery",
                        "detail": "Plug the computer in before you install. If the battery runs out "
-                                 "halfway, Wild OS will not start.",
-                       "steps": [], "help": ""})
+                                 "halfway, Wild OS will not start.", "help": ""})
     else:
         checks.append({"id": "power", "status": "ok", "title": "Plugged in",
-                       "detail": "Keep it plugged in until setup finishes."})
+                       "detail": "Keep it plugged in until the install finishes."})
 
     sorted_ntfs = sorted(ntfs, key=lambda p: -int(p.get("size") or 0))
     machine = {

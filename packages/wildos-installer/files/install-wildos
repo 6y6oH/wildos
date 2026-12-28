@@ -21,10 +21,39 @@ trap 'xhost -si:localuser:root >/dev/null' EXIT
 # libpam-tmpdir sets in sudo's PAM session. Calamares passes its environment
 # into the target chroot, where that directory does not exist, and anything
 # there using mktemp (grub-install, maintainer scripts) would fail.
-sudo env \
-    TMPDIR=/tmp \
-    DISPLAY="$DISPLAY" \
-    XAUTHORITY="${XAUTHORITY:-}" \
-    QT_QPA_PLATFORM=xcb \
-    LANG="${LANG:-en_GB.UTF-8}" \
-    calamares "$@"
+run() {
+    sudo env \
+        TMPDIR=/tmp \
+        DISPLAY="$DISPLAY" \
+        XAUTHORITY="${XAUTHORITY:-}" \
+        QT_QPA_PLATFORM=xcb \
+        LANG="${LANG:-en_GB.UTF-8}" \
+        calamares "$@"
+}
+
+# An install that failed leaves the new system mounted, and the next try
+# could not change that disk. Never while an installer is at work.
+clear_failed() {
+    if pgrep -x -r R,S,D,T calamares >/dev/null; then
+        return 0
+    fi
+    findmnt -rno TARGET | grep -E '^/tmp/calamares-root-[^/]+$' | while read -r root; do
+        disk=$(findmnt -rno SOURCE "$root" | sed 's/\[.*//')
+        sudo umount -R "$root" || continue
+        case $disk in
+            /dev/mapper/luks-*) sudo cryptsetup close "$disk" || true ;;
+        esac
+    done
+}
+
+# 75 is Start over on the page a failed install ends on (START_OVER in the
+# installer's plugin).
+clear_failed || true
+status=0
+run "$@" || status=$?
+while [ "$status" -eq 75 ]; do
+    clear_failed || true
+    status=0
+    run "$@" || status=$?
+done
+exit "$status"

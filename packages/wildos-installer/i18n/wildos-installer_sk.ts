@@ -38,24 +38,10 @@ The installer will quit and all changes will be lost.</source>
             <translation>%1 je už na tomto disku nainštalovaný. Nová inštalácia ho nahradí, rovnako ako všetko ostatné na disku.</translation>
         </message>
         <message>
-            <source>%1 is using %2 of its space</source>
-            <extracomment>%1 is the other system (Windows), %2 a size such as 120 GB.</extracomment>
-            <translation>%1 využíva %2 svojho miesta</translation>
-        </message>
-        <message>
-            <source>%1, %2</source>
-            <extracomment>%1 is the name of a disk, %2 its size.</extracomment>
-            <translation>%1, %2</translation>
-        </message>
-        <message>
             <source>Bootloader location:</source>
             <comment>@label</comment>
             <extracomment>Wild OS says "Install the boot loader on:" instead. Translate that, not the text above.</extracomment>
             <translation>Nainštalovať zavádzač na:</translation>
-        </message>
-        <message>
-            <source>Choose disks and partitions yourself. For experienced users.</source>
-            <translation>Vyberte si disky a oddiely sami. Pre skúsených používateľov.</translation>
         </message>
         <message>
             <source>EFI system partition:</source>
@@ -64,57 +50,9 @@ The installer will quit and all changes will be lost.</source>
             <translation>Spúšťací oddiel:</translation>
         </message>
         <message>
-            <source>Erases the whole disk, %1 and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>Vymaže celý disk, teda aj %1 a vaše súbory. Všetko, čo si chcete nechať, najprv skopírujte na bezpečné miesto.</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk, the %1 already on it and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>Vymaže celý disk, teda aj %1, ktorý na ňom už je, a vaše súbory. Všetko, čo si chcete nechať, najprv skopírujte na bezpečné miesto.</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk, the other systems and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>Vymaže celý disk, teda aj ostatné systémy a vaše súbory. Všetko, čo si chcete nechať, najprv skopírujte na bezpečné miesto.</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk. Copy anything you want to keep somewhere safe first.</source>
-            <translation>Vymaže celý disk. Všetko, čo si chcete nechať, najprv skopírujte na bezpečné miesto.</translation>
-        </message>
-        <message>
-            <source>Install alongside %1</source>
-            <translation>Ponechať %1 a inštalovať vedľa</translation>
-        </message>
-        <message>
-            <source>Install alongside the other systems</source>
-            <translation>Ponechať ostatné systémy a inštalovať vedľa</translation>
-        </message>
-        <message>
-            <source>Keeps %1 and all your files. Drag the divider to share the space.</source>
-            <translation>Ponechá %1 aj všetky vaše súbory. Miesto rozdelíte potiahnutím deliacej čiary.</translation>
-        </message>
-        <message>
-            <source>Keeps them and all your files. Drag the divider to share the space.</source>
-            <translation>Ponechá ich aj všetky vaše súbory. Miesto rozdelíte potiahnutím deliacej čiary.</translation>
-        </message>
-        <message>
             <source>No swap</source>
             <comment>@label</comment>
             <translation>Bez odkladacieho priestoru</translation>
-        </message>
-        <message>
-            <source>Not available until Windows is shut down fully. See Before we start.</source>
-            <translation>Nie je k dispozícii, kým sa Windows úplne nevypne. Pozrite „Skôr než začneme“.</translation>
-        </message>
-        <message>
-            <source>Not available while BitLocker is on in Windows. See Before we start.</source>
-            <translation>Nie je k dispozícii, kým je vo Windows zapnutý BitLocker. Pozrite „Skôr než začneme“.</translation>
-        </message>
-        <message>
-            <source>Not available while Windows Fast Startup is on. See Before we start.</source>
-            <translation>Nie je k dispozícii, kým je vo Windows zapnuté rýchle spustenie. Pozrite „Skôr než začneme“.</translation>
-        </message>
-        <message>
-            <source>Planning to use Windows mode? Give %1 100 GB or more.</source>
-            <translation>Chcete používať režim Windows? Dajte systému %1 aspoň 100 GB.</translation>
         </message>
         <message>
             <source>Replace %1 with %2</source>
@@ -124,10 +62,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Replace a partition</source>
             <translation>Nahradiť oddiel</translation>
-        </message>
-        <message>
-            <source>Replace everything on this disk</source>
-            <translation>Nahradiť všetko na tomto disku</translation>
         </message>
         <message>
             <source>Replaces a partition with %1.</source>
@@ -140,18 +74,10 @@ The installer will quit and all changes will be lost.</source>
             <translation>&amp;Disk</translation>
         </message>
         <message>
-            <source>Something else</source>
-            <translation>Niečo iné</translation>
-        </message>
-        <message>
             <source>Swap to file</source>
             <comment>@label</comment>
             <extracomment>Wild OS says "Swap file" instead. Translate that, not the text above.</extracomment>
             <translation>Odkladací súbor</translation>
-        </message>
-        <message>
-            <source>There is no other system on this disk, so %1 can use all of it.</source>
-            <translation>Na tomto disku nie je žiadny iný systém, takže ho %1 môže využiť celý.</translation>
         </message>
         <message>
             <source>This storage device already has an operating system on it, but the partition table &lt;strong&gt;%1&lt;/strong&gt; is different from the needed &lt;strong&gt;%2&lt;/strong&gt;.&lt;br/&gt;</source>
@@ -175,33 +101,155 @@ The installer will quit and all changes will be lost.</source>
             <translation>V tomto počítači sme našli %1, ale %2 vedľa neho nemôže uvoľniť miesto. Možno je málo voľného miesta alebo je disk uzamknutý nástrojom BitLocker.</translation>
         </message>
         <message>
-            <source>We found %1 on this computer. To keep it, first change the Windows settings listed in Before we start.</source>
-            <translation>V tomto počítači sme našli %1. Ak ho chcete ponechať, najprv zmeňte nastavenia Windows uvedené v časti „Skôr než začneme“.</translation>
-        </message>
-        <message>
-            <source>We found %1 on this computer. You can keep it and choose which one to use each time you start up.</source>
-            <translation>V tomto počítači sme našli %1. Môžete ho ponechať a pri každom spustení si vybrať, ktorý systém použijete.</translation>
-        </message>
-        <message>
             <source>We found other systems on this computer, but %1 cannot make room beside them.</source>
             <translation>V tomto počítači sme našli ďalšie systémy, ale %1 vedľa nich nemôže uvoľniť miesto.</translation>
-        </message>
-        <message>
-            <source>We found other systems on this computer. You can keep them and choose which one to use each time you start up.</source>
-            <translation>V tomto počítači sme našli ďalšie systémy. Môžete ich ponechať a pri každom spustení si vybrať, ktorý použijete.</translation>
         </message>
         <message>
             <source>Where should %1 go?</source>
             <translation>Kam sa má %1 nainštalovať?</translation>
         </message>
         <message>
-            <source>Windows needs 40 GB free for this. See Before we start.</source>
-            <translation>Windows na to potrebuje 40 GB voľného miesta. Pozrite „Skôr než začneme“.</translation>
+            <source>another system</source>
+            <extracomment>Takes the place of a name such as Windows in "Keep %1 and add %2", "Replace %1 with %2" and "We found %1 on this computer".</extracomment>
+            <translation>iný systém</translation>
         </message>
         <message>
-            <source>another system</source>
-            <extracomment>Takes the place of a name such as Windows in "Install alongside %1", "Replace %1 with %2" and "We found %1 on this computer".</extracomment>
-            <translation>iný systém</translation>
+            <source>%1 and Windows programs need %2. Give %1 more room, or turn Windows programs off in Your setup.</source>
+            <translation>%1 a programy pre Windows potrebujú %2. Dajte %1 viac miesta alebo vypnite programy pre Windows v kroku „Vaše nastavenie“.</translation>
+        </message>
+        <message>
+            <source>%1 gets %2 for itself and Windows programs, and %3 for your files.</source>
+            <extracomment>%1 is Wild OS, %2 and %3 are sizes.</extracomment>
+            <translation>%1 dostane %2 pre seba a programy pre Windows a %3 pre vaše súbory.</translation>
+        </message>
+        <message>
+            <source>%1 gets %2 for itself, and %3 for your files.</source>
+            <extracomment>%1 is Wild OS, %2 and %3 are sizes.</extracomment>
+            <translation>%1 dostane %2 pre seba a %3 pre vaše súbory.</translation>
+        </message>
+        <message>
+            <source>%1 gets the whole disk. %2 and every file on it are erased.</source>
+            <extracomment>%1 is Wild OS, %2 the other system (Windows).</extracomment>
+            <translation>%1 dostane celý disk. %2 aj všetky súbory v tomto systéme sa vymažú.</translation>
+        </message>
+        <message>
+            <source>%1 gets the whole disk. The other systems and every file on them are erased.</source>
+            <translation>%1 dostane celý disk. Ostatné systémy aj všetky súbory v nich sa vymažú.</translation>
+        </message>
+        <message>
+            <source>%1 keeps %2 and uses %3 today.</source>
+            <extracomment>%1 is the other system (Windows), %2 and %3 are sizes.</extracomment>
+            <translation>%1 si ponechá %2 a dnes využíva %3.</translation>
+        </message>
+        <message>
+            <source>%1 needs %2. Give it more room.</source>
+            <translation>%1 potrebuje %2. Dajte mu viac miesta.</translation>
+        </message>
+        <message>
+            <source>Choose partitions and what each is for. For experienced users.</source>
+            <translation>Vyberte oddiely a na čo má každý slúžiť. Pre skúsených používateľov.</translation>
+        </message>
+        <message>
+            <source>Everything on the disk is erased, the %1 already on it and your files included.</source>
+            <translation>Všetko na disku sa vymaže, teda aj %1, ktorý na ňom už je, a vaše súbory.</translation>
+        </message>
+        <message>
+            <source>Everything on the disk is erased.</source>
+            <translation>Všetko na disku sa vymaže.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased, including %1 and every file and program on it. Copy anything you want to keep first.</source>
+            <translation>Všetko na tomto disku sa vymaže, teda aj %1 a všetky súbory a programy na ňom. Najprv si skopírujte všetko, čo si chcete nechať.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased, including %1 and the %2 of files and programs on it. Copy anything you want to keep first.</source>
+            <translation>Všetko na tomto disku sa vymaže, teda aj %1 a %2 súborov a programov na ňom. Najprv si skopírujte všetko, čo si chcete nechať.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased.</source>
+            <translation>Všetko na tomto disku sa vymaže.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased. Copy anything you want to keep first.</source>
+            <translation>Všetko na tomto disku sa vymaže. Najprv si skopírujte všetko, čo si chcete nechať.</translation>
+        </message>
+        <message>
+            <source>Half each</source>
+            <extracomment>Both systems get half of the disk. One of three choices side by side, so keep it short.</extracomment>
+            <translation>Každému polovicu</translation>
+        </message>
+        <message>
+            <source>How much should %1 get?</source>
+            <translation>Koľko miesta má dostať %1?</translation>
+        </message>
+        <message>
+            <source>Keep %1 and add %2</source>
+            <extracomment>%1 is the other system (Windows), %2 is Wild OS.</extracomment>
+            <translation>Ponechať %1 a pridať %2</translation>
+        </message>
+        <message>
+            <source>Keep the other systems and add %1</source>
+            <translation>Ponechať ostatné systémy a pridať %1</translation>
+        </message>
+        <message>
+            <source>Not available until Windows has 40 GB free. See This PC.</source>
+            <translation>Nedostupné, kým Windows nebude mať 40 GB voľného miesta. Pozrite si krok „Tento počítač“.</translation>
+        </message>
+        <message>
+            <source>Not available until the Windows settings on This PC are changed.</source>
+            <translation>Nedostupné, kým sa nezmenia nastavenia Windows uvedené v kroku „Tento počítač“.</translation>
+        </message>
+        <message>
+            <source>Nothing is erased.</source>
+            <translation>Nič sa nevymaže.</translation>
+        </message>
+        <message>
+            <source>Recommended, %1</source>
+            <extracomment>%1 is a size. One of three choices side by side, so keep it short.</extracomment>
+            <translation>Odporúčané, %1</translation>
+        </message>
+        <message>
+            <source>Set up disks yourself</source>
+            <translation>Nastaviť disky ručne</translation>
+        </message>
+        <message>
+            <source>Smallest, %1</source>
+            <extracomment>%1 is a size. One of three choices side by side, so keep it short.</extracomment>
+            <translation>Najmenej, %1</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with %2 on it.</source>
+            <extracomment>%1 is a size, %2 the other system (Windows).</extracomment>
+            <translation>Tento počítač má jeden disk s veľkosťou %1, na ktorom je %2.</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with no other system on it.</source>
+            <translation>Tento počítač má jeden disk s veľkosťou %1, na ktorom nie je iný systém.</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with other systems on it.</source>
+            <translation>Tento počítač má jeden disk s veľkosťou %1, na ktorom sú iné systémy.</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with %2 on it.</source>
+            <extracomment>%1 is a size, %2 the other system (Windows).</extracomment>
+            <translation>Toto je disk s veľkosťou %1, na ktorom je %2.</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with no other system on it.</source>
+            <translation>Toto je disk s veľkosťou %1, na ktorom nie je iný systém.</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with other systems on it.</source>
+            <translation>Toto je disk s veľkosťou %1, na ktorom sú iné systémy.</translation>
+        </message>
+        <message>
+            <source>Use the whole disk</source>
+            <translation>Použiť celý disk</translation>
+        </message>
+        <message>
+            <source>You pick which to use each time the PC starts. Nothing is erased.</source>
+            <translation>Pri každom spustení počítača si vyberiete, ktorý systém použiť. Nič sa nevymaže.</translation>
         </message>
     </context>
     <context>
@@ -246,11 +294,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>%1 MB</translation>
         </message>
         <message>
-            <source>%1, %2. Nothing changes until you press Install.</source>
-            <extracomment>%1 is the name of a disk, %2 its size. Install is the button's word, as in the footer.</extracomment>
-            <translation>%1, %2. Kým nestlačíte „Inštalovať“, nič sa nezmení.</translation>
-        </message>
-        <message>
             <source>%1, encrypted</source>
             <extracomment>%1 is a file system such as Btrfs.</extracomment>
             <translation>%1, šifrovaný</translation>
@@ -265,10 +308,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>&lt;b&gt;Vymaže sa: %1.&lt;/b&gt;</translation>
         </message>
         <message>
-            <source>&lt;b&gt;Will erase: nothing.&lt;/b&gt;</source>
-            <translation>&lt;b&gt;Nič sa nevymaže.&lt;/b&gt;</translation>
-        </message>
-        <message>
             <source>Add partition</source>
             <translation>Pridať oddiel</translation>
         </message>
@@ -279,10 +318,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Choose what it is for</source>
             <translation>Vyberte, na čo má slúžiť</translation>
-        </message>
-        <message>
-            <source>Choose what this partition is for.</source>
-            <translation>Vyberte, na čo má tento oddiel slúžiť.</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -328,17 +363,9 @@ The installer will quit and all changes will be lost.</source>
             <translation>Nový oddiel</translation>
         </message>
         <message>
-            <source>No partition picked</source>
-            <translation>Nie je vybraný žiadny oddiel</translation>
-        </message>
-        <message>
             <source>Other partition (%1)</source>
             <extracomment>%1 is a file system such as ext4.</extracomment>
             <translation>Iný oddiel (%1)</translation>
-        </message>
-        <message>
-            <source>Pick a partition in the list or on the map, or add one in free space.</source>
-            <translation>Vyberte oddiel v zozname alebo na mape, prípadne pridajte nový do voľného miesta.</translation>
         </message>
         <message>
             <source>Set up disks yourself</source>
@@ -360,11 +387,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Undo all changes</source>
             <translation>Vrátiť všetky zmeny</translation>
-        </message>
-        <message>
-            <source>Use for</source>
-            <extracomment>The heading over a partition's roles: Wild OS system, Your files, Swap and so on.</extracomment>
-            <translation>Použiť na</translation>
         </message>
         <message>
             <source>Uses the same password as the system</source>
@@ -399,10 +421,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>Windows a jeho súbory zostanú také, aké sú.</translation>
         </message>
         <message>
-            <source>Windows and its files. To make room beside it, go back and choose Install alongside Windows, or delete it here to erase it.</source>
-            <translation>Windows a jeho súbory. Ak chcete vedľa neho uvoľniť miesto, vráťte sa a vyberte „Ponechať Windows a inštalovať vedľa“, alebo oddiel odstráňte tu a tým ho vymažte.</translation>
-        </message>
-        <message>
             <source>Windows data</source>
             <translation>Údaje Windows</translation>
         </message>
@@ -421,10 +439,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Wipes what is on it and starts afresh</source>
             <translation>Vymaže obsah a začne nanovo</translation>
-        </message>
-        <message>
-            <source>Your files</source>
-            <translation>Vaše súbory</translation>
         </message>
         <message>
             <source>Your files (Home)</source>
@@ -456,12 +470,70 @@ The installer will quit and all changes will be lost.</source>
             <source>used when memory is full, encrypted</source>
             <translation>používa sa, keď je pamäť plná, šifrovaný</translation>
         </message>
-    </context>
-    <context>
-        <name>DiskMapView</name>
+        <message>
+            <source>%1 used</source>
+            <extracomment>%1 is a size. How full a part of the disk is.</extracomment>
+            <translation>Využité: %1</translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <extracomment>%1 is the size of a part of the disk, %2 what is on it, such as "NTFS, encrypted" or "148 GB used".</extracomment>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>Choose what each part of the disk is for.</source>
+            <translation>Vyberte, na čo má slúžiť každá časť disku.</translation>
+        </message>
+        <message>
+            <source>Choose what the new partition is for.</source>
+            <translation>Vyberte, na čo má slúžiť nový oddiel.</translation>
+        </message>
         <message>
             <source>Free space</source>
             <translation>Voľné miesto</translation>
+        </message>
+        <message>
+            <source>Keep as it is</source>
+            <extracomment>On a part of the disk this install leaves alone.</extracomment>
+            <translation>Ponechať bez zmeny</translation>
+        </message>
+        <message>
+            <source>New</source>
+            <extracomment>On a partition that this install will make.</extracomment>
+            <translation>Nový</translation>
+        </message>
+        <message>
+            <source>Pick one part of the disk for the Wild OS system.</source>
+            <translation>Vyberte jednu časť disku pre systém Wild OS.</translation>
+        </message>
+        <message>
+            <source>Size in GB</source>
+            <translation>Veľkosť v GB</translation>
+        </message>
+        <message>
+            <source>Use %1 for</source>
+            <extracomment>The name of a menu, for a screen reader. %1 is a part of the disk such as Free space.</extracomment>
+            <translation>Použitie: %1</translation>
+        </message>
+        <message>
+            <source>Wild OS wants %1 for its system. This works, but it may fill up.</source>
+            <translation>Wild OS potrebuje pre svoj systém %1. Bude to fungovať, ale miesto sa môže zaplniť.</translation>
+        </message>
+        <message numerus="yes">
+            <source>Will erase nothing, and create %n new partition(s).</source>
+            <translation>
+                <numerusform>Nič sa nevymaže a vytvorí sa %n nový oddiel.</numerusform>
+                <numerusform>Nič sa nevymaže a vytvoria sa %n nové oddiely.</numerusform>
+                <numerusform>Nič sa nevymaže a vytvorí sa %n nových oddielov.</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Will erase nothing.</source>
+            <translation>Nič sa nevymaže.</translation>
+        </message>
+        <message>
+            <source>Windows and its files. To make room beside it, go back and choose Keep Windows and add Wild OS, or delete it here to erase it.</source>
+            <translation>Windows a jeho súbory. Ak chcete vedľa neho uvoľniť miesto, vráťte sa a vyberte „Ponechať Windows a pridať Wild OS“, alebo oddiel odstráňte tu a tým ho vymažte.</translation>
         </message>
     </context>
     <context>
@@ -487,7 +559,7 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>HelpWindow</name>
+        <name>HelpPanel</name>
         <message>
             <source>Help with installing</source>
             <translation>Pomoc s inštaláciou</translation>
@@ -497,20 +569,28 @@ The installer will quit and all changes will be lost.</source>
             <translation>Inštalácia trvá asi 10 minút. Na disku sa nič nezmení, kým v poslednom kroku nestlačíte „Inštalovať“, takže sa môžete najprv poobzerať.</translation>
         </message>
         <message>
-            <source>Before we start</source>
-            <translation>Skôr než začneme</translation>
-        </message>
-        <message>
-            <source>Checks this computer. Amber cards are Windows settings to change in Windows before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
-            <translation>Skontroluje tento počítač. Oranžové karty sú nastavenia, ktoré treba zmeniť vo Windows, aby vedľa neho mohol byť Wild OS. Ak Windows nahrádzate, nie je potrebné žiadne z nich.</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>Klávesnica</translation>
+            <source>Language and keyboard</source>
+            <translation>Jazyk a klávesnica</translation>
         </message>
         <message>
             <source>Pick the layout printed on your keys and try it in the box. It matters for the disk password, which you type before anything else loads.</source>
             <translation>Vyberte rozloženie, ktoré je natlačené na klávesoch, a vyskúšajte ho v poli. Záleží na ňom pri hesle disku, ktoré zadávate skôr, než sa načíta čokoľvek iné.</translation>
+        </message>
+        <message>
+            <source>This PC</source>
+            <translation>Tento počítač</translation>
+        </message>
+        <message>
+            <source>Checks this computer. An amber mark is a setting to change in Windows before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
+            <translation>Skontroluje tento počítač. Oranžová značka je nastavenie, ktoré treba zmeniť vo Windows, aby vedľa neho mohol byť Wild OS. Na nahradenie Windows netreba žiadne z nich.</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Vaše nastavenie</translation>
+        </message>
+        <message>
+            <source>A few questions about how you will use this PC. Anything you skip can be set up later in Settings.</source>
+            <translation>Niekoľko otázok o tom, ako budete tento počítač používať. Čokoľvek preskočíte, môžete nastaviť neskôr v Nastaveniach.</translation>
         </message>
         <message>
             <source>Where to install</source>
@@ -521,48 +601,96 @@ The installer will quit and all changes will be lost.</source>
             <translation>Ponechajte Windows a rozdeľte disk, nahraďte ho alebo si nastavte oddiely sami.</translation>
         </message>
         <message>
-            <source>Encryption</source>
-            <translation>Šifrovanie</translation>
+            <source>Disk password</source>
+            <translation>Heslo disku</translation>
         </message>
         <message>
-            <source>Your disk password locks everything when the computer is off. The recovery key is a spare way in, in case you forget the password.</source>
-            <translation>Heslo disku uzamyká všetko, keď je počítač vypnutý. Obnovovací kľúč je náhradná cesta dnu pre prípad, že heslo zabudnete.</translation>
+            <source>Locks everything when the computer is off. The recovery key is a spare way in, in case you forget it.</source>
+            <translation>Keď je počítač vypnutý, všetko zamkne. Obnovovací kľúč je náhradný prístup pre prípad, že heslo zabudnete.</translation>
         </message>
         <message>
             <source>Afterwards</source>
             <translation>Po inštalácii</translation>
         </message>
         <message>
-            <source>When the computer restarts, Wild OS asks for your name and account, Wi-Fi and where you are, and can bring your files across from Windows.</source>
-            <translation>Po reštarte sa vás Wild OS opýta na meno a účet, Wi-Fi a to, kde ste, a môže preniesť vaše súbory z Windows.</translation>
+            <source>When the computer restarts, Wild OS asks for your region, Wi-Fi and account, and can bring your files across from Windows.</source>
+            <translation>Po reštarte počítača sa Wild OS opýta na región, Wi-Fi a účet a môže preniesť vaše súbory z Windows.</translation>
         </message>
         <message>
             <source>Which one is right for me?</source>
             <translation>Ktorá možnosť je pre mňa tá pravá?</translation>
         </message>
         <message>
-            <source>Install alongside Windows</source>
-            <translation>Ponechať Windows a inštalovať vedľa</translation>
+            <source>Keep Windows and add Wild OS</source>
+            <translation>Ponechať Windows a pridať Wild OS</translation>
         </message>
         <message>
             <source>Best if you still need Windows now and then. Both stay on the disk, and each time you switch on you pick which one starts. Windows keeps its files, and the space you give Wild OS comes from Windows' free space.</source>
             <translation>Najlepšie, ak Windows ešte občas potrebujete. Oba systémy zostanú na disku a pri každom zapnutí si vyberiete, ktorý sa spustí. Windows si ponechá svoje súbory a miesto, ktoré dáte systému Wild OS, sa vezme z voľného miesta Windows.</translation>
         </message>
         <message>
-            <source>Replace Windows</source>
-            <translation>Nahradiť Windows</translation>
+            <source>Replace Windows with Wild OS</source>
+            <translation>Nahradiť Windows systémom Wild OS</translation>
         </message>
         <message>
             <source>Best if you are done with Windows. Everything on the disk is erased, so copy your files to a USB drive or online storage first. Wild OS gets the whole disk.</source>
             <translation>Najlepšie, ak už Windows nepotrebujete. Všetko na disku sa vymaže, takže si najprv skopírujte súbory na disk USB alebo do online úložiska. Wild OS dostane celý disk.</translation>
         </message>
         <message>
-            <source>Something else</source>
-            <translation>Niečo iné</translation>
+            <source>Set up disks yourself</source>
+            <translation>Nastaviť disky ručne</translation>
         </message>
         <message>
             <source>For people who know partitions: decide what each part of the disk is for, its size and whether it is encrypted.</source>
             <translation>Pre tých, ktorí sa v oddieloch vyznajú: určite, na čo každá časť disku slúži, aká je veľká a či je šifrovaná.</translation>
+        </message>
+        <message>
+            <source>Turning on virtualisation</source>
+            <translation>Zapnutie virtualizácie</translation>
+        </message>
+        <message>
+            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
+            <translation>Programy pre Windows bežia v kópii Windows, ktorá potrebuje virtualizáciu procesora. Je to nastavenie vo firmvéri počítača, teda v ponuke, ktorá je k dispozícii skôr, než sa čokoľvek spustí. Jej zapnutím sa nič iné nezmení.</translation>
+        </message>
+        <message>
+            <source>What it is called</source>
+            <translation>Ako sa volá</translation>
+        </message>
+        <message>
+            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
+            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V alebo SVM Mode. Zvyčajne je v časti Advanced, CPU Configuration alebo Security.</translation>
+        </message>
+        <message>
+            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
+            <translation>Reštartujte počítač. Pri spúšťaní stlačte kláves, ktorý počítač ukáže pre Setup alebo BIOS: často F2, Delete, F10 alebo Esc.</translation>
+        </message>
+        <message>
+            <source>Find the virtualisation setting and set it to Enabled.</source>
+            <translation>Nájdite nastavenie virtualizácie a prepnite ho na Enabled.</translation>
+        </message>
+        <message>
+            <source>Save and exit, usually with F10, and start this installer again.</source>
+            <translation>Uložte zmeny a odíďte, zvyčajne klávesom F10, a znova spustite tento inštalátor.</translation>
+        </message>
+        <message>
+            <source>Starting the installer in UEFI mode</source>
+            <translation>Spustenie inštalátora v režime UEFI</translation>
+        </message>
+        <message>
+            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
+            <translation>Tento inštalátor bol spustený po starom, v režime legacy BIOS. Wild OS sa tak nainštaluje bez problémov, ale hry s anti-cheatom potrebujú počítač spustený moderným spôsobom, cez UEFI, so zapnutým Secure Boot.</translation>
+        </message>
+        <message>
+            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
+            <translation>Reštartujte počítač s vloženým USB kľúčom. Pri spúšťaní stlačte kláves pre ponuku spustenia: často F12, F11, F8 alebo Esc.</translation>
+        </message>
+        <message>
+            <source>Pick the USB stick's entry that starts with UEFI.</source>
+            <translation>Vyberte položku USB kľúča, ktorá sa začína na UEFI.</translation>
+        </message>
+        <message>
+            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
+            <translation>Ak tam žiadna položka UEFI nie je, otvorte nastavenia firmvéru (často F2 alebo Delete), vypnite CSM alebo podporu Legacy, uložte zmeny a skúste to znova.</translation>
         </message>
         <message>
             <source>Pausing BitLocker in Windows</source>
@@ -689,64 +817,12 @@ The installer will quit and all changes will be lost.</source>
             <translation>Spúšťa sa o niečo rýchlejšie, ale každý, kto má váš počítač, môže čítať vaše súbory.</translation>
         </message>
         <message>
-            <source>Got it</source>
-            <translation>Rozumiem</translation>
+            <source>The installer's log</source>
+            <translation>Denník inštalátora</translation>
         </message>
         <message>
-            <source>Your setup</source>
-            <translation>Vaše nastavenie</translation>
-        </message>
-        <message>
-            <source>A few questions about how you will use this PC. Each yes adds a screen with the details. Anything you skip can be set up later in Settings.</source>
-            <translation>Niekoľko otázok o tom, ako budete tento počítač používať. Každé áno pridá obrazovku s podrobnosťami. Čokoľvek preskočíte, môžete nastaviť neskôr v Nastaveniach.</translation>
-        </message>
-        <message>
-            <source>Turning on virtualisation</source>
-            <translation>Zapnutie virtualizácie</translation>
-        </message>
-        <message>
-            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
-            <translation>Programy pre Windows bežia v kópii Windows, ktorá potrebuje virtualizáciu procesora. Je to nastavenie vo firmvéri počítača, teda v ponuke, ktorá je k dispozícii skôr, než sa čokoľvek spustí. Jej zapnutím sa nič iné nezmení.</translation>
-        </message>
-        <message>
-            <source>What it is called</source>
-            <translation>Ako sa volá</translation>
-        </message>
-        <message>
-            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
-            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V alebo SVM Mode. Zvyčajne je v časti Advanced, CPU Configuration alebo Security.</translation>
-        </message>
-        <message>
-            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
-            <translation>Reštartujte počítač. Pri spúšťaní stlačte kláves, ktorý počítač ukáže pre Setup alebo BIOS: často F2, Delete, F10 alebo Esc.</translation>
-        </message>
-        <message>
-            <source>Find the virtualisation setting and set it to Enabled.</source>
-            <translation>Nájdite nastavenie virtualizácie a prepnite ho na Enabled.</translation>
-        </message>
-        <message>
-            <source>Save and exit, usually with F10, and start this installer again.</source>
-            <translation>Uložte zmeny a odíďte, zvyčajne klávesom F10, a znova spustite tento inštalátor.</translation>
-        </message>
-        <message>
-            <source>Starting the installer in UEFI mode</source>
-            <translation>Spustenie inštalátora v režime UEFI</translation>
-        </message>
-        <message>
-            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
-            <translation>Tento inštalátor bol spustený po starom, v režime legacy BIOS. Wild OS sa tak nainštaluje bez problémov, ale hry s anti-cheatom potrebujú počítač spustený moderným spôsobom, cez UEFI, so zapnutým Secure Boot.</translation>
-        </message>
-        <message>
-            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
-            <translation>Reštartujte počítač s vloženým USB kľúčom. Pri spúšťaní stlačte kláves pre ponuku spustenia: často F12, F11, F8 alebo Esc.</translation>
-        </message>
-        <message>
-            <source>Pick the USB stick's entry that starts with UEFI.</source>
-            <translation>Vyberte položku USB kľúča, ktorá sa začína na UEFI.</translation>
-        </message>
-        <message>
-            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
-            <translation>Ak tam žiadna položka UEFI nie je, otvorte nastavenia firmvéru (často F2 alebo Delete), vypnite CSM alebo podporu Legacy, uložte zmeny a skúste to znova.</translation>
+            <source>Close</source>
+            <translation>Zavrieť</translation>
         </message>
     </context>
     <context>
@@ -794,25 +870,6 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>LanguageWindow</name>
-        <message>
-            <source>Choose your language</source>
-            <translation>Vyberte jazyk</translation>
-        </message>
-        <message>
-            <source>Search languages</source>
-            <translation>Hľadať jazyky</translation>
-        </message>
-        <message>
-            <source>No language matches "%1"</source>
-            <translation>Výrazu „%1“ nezodpovedá žiadny jazyk</translation>
-        </message>
-        <message>
-            <source>Done</source>
-            <translation>Hotovo</translation>
-        </message>
-    </context>
-    <context>
         <name>LicenceWindow</name>
         <message>
             <source>GNU General Public License</source>
@@ -848,24 +905,16 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>PartitionRowsView</name>
-        <message>
-            <source>Keep as is</source>
-            <extracomment>On a partition this install leaves alone.</extracomment>
-            <translation>Ponechať bez zmeny</translation>
-        </message>
-        <message>
-            <source>New</source>
-            <extracomment>On a partition that this install will make.</extracomment>
-            <translation>Nový</translation>
-        </message>
-    </context>
-    <context>
         <name>PartitionSplitterWidget</name>
         <message>
             <source>%1 GB</source>
             <extracomment>A size. GB as people write it: Go in French, for instance.</extracomment>
             <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>Space kept for %1</source>
+            <extracomment>The name of a slider, for a screen reader. %1 is the other system (Windows).</extracomment>
+            <translation>Miesto ponechané pre %1</translation>
         </message>
     </context>
     <context>
@@ -971,15 +1020,10 @@ There was no output from the command.</source>
         </message>
     </context>
     <context>
-        <name>WSwitch</name>
+        <name>WCheck</name>
         <message>
-            <source>On</source>
-            <extracomment>The state of a switch.</extracomment>
-            <translation>Zapnuté</translation>
-        </message>
-        <message>
-            <source>Off</source>
-            <translation>Vypnuté</translation>
+            <source>Show me how</source>
+            <translation>Ukázať, ako na to</translation>
         </message>
     </context>
     <context>
@@ -989,40 +1033,8 @@ There was no output from the command.</source>
             <translation>V tomto počítači sa zatiaľ nič nezmenilo.</translation>
         </message>
         <message>
-            <source>You can still replace Windows completely without changing anything.</source>
-            <translation>Windows môžete aj tak úplne nahradiť bez toho, aby ste čokoľvek menili.</translation>
-        </message>
-        <message>
-            <source>You can add more layouts later in Settings.</source>
-            <translation>Ďalšie rozloženia môžete pridať neskôr v Nastaveniach.</translation>
-        </message>
-        <message>
-            <source>Every partition must have a role before you can continue.</source>
-            <translation>Skôr než budete pokračovať, musí mať každý oddiel určené použitie.</translation>
-        </message>
-        <message>
-            <source>Nothing changes on your disk until you press Install on the last step.</source>
-            <translation>Kým v poslednom kroku nestlačíte „Inštalovať“, na disku sa nič nezmení.</translation>
-        </message>
-        <message>
-            <source>You will create your account after the restart.</source>
-            <translation>Účet si vytvoríte po reštarte.</translation>
-        </message>
-        <message>
             <source>Nothing has changed yet.</source>
             <translation>Zatiaľ sa nič nezmenilo.</translation>
-        </message>
-        <message>
-            <source>Windows stays exactly as it was. You will choose which to start each time you switch on.</source>
-            <translation>Windows zostane presne taký, aký bol. Pri každom zapnutí si vyberiete, ktorý systém spustiť.</translation>
-        </message>
-        <message>
-            <source>Your other system stays exactly as it was. You will choose which to start each time you switch on.</source>
-            <translation>Váš druhý systém zostane presne taký, aký bol. Pri každom zapnutí si vyberiete, ktorý systém spustiť.</translation>
-        </message>
-        <message>
-            <source>Keep this computer switched on until the install finishes.</source>
-            <translation>Nechajte tento počítač zapnutý, kým sa inštalácia nedokončí.</translation>
         </message>
         <message>
             <source>Checking</source>
@@ -1032,10 +1044,6 @@ There was no output from the command.</source>
         <message>
             <source>Check again</source>
             <translation>Skontrolovať znova</translation>
-        </message>
-        <message>
-            <source>Quit</source>
-            <translation>Ukončiť</translation>
         </message>
         <message>
             <source>Back</source>
@@ -1058,51 +1066,51 @@ There was no output from the command.</source>
             <translation>Zavrieť inštalátor</translation>
         </message>
         <message>
-            <source>Accept Microsoft's licence terms to set Windows up straight after install.</source>
-            <translation>Ak chcete Windows nastaviť hneď po inštalácii, prijmite licenčné podmienky Microsoftu.</translation>
+            <source>You can still replace Windows without changing these.</source>
+            <translation>Windows môžete nahradiť aj bez zmeny týchto nastavení.</translation>
         </message>
         <message>
-            <source>Later, this is under Settings, Windows apps.</source>
-            <translation>Neskôr to nájdete v Nastaveniach, v časti Aplikácie pre Windows.</translation>
+            <source>Accept Microsoft's terms to set Windows up straight after install.</source>
+            <translation>Prijmite podmienky spoločnosti Microsoft a Windows sa nastaví hneď po inštalácii.</translation>
         </message>
         <message>
-            <source>Later, this is under Settings, Gaming.</source>
-            <translation>Neskôr to nájdete v Nastaveniach, v časti Hry.</translation>
+            <source>Later, this is in Settings under Windows apps.</source>
+            <translation>Neskôr to nájdete v Nastaveniach v časti Aplikácie pre Windows.</translation>
         </message>
         <message>
-            <source>Later, these are in the Store, under Wild OS.</source>
-            <translation>Neskôr ich nájdete v Store, v časti Wild OS.</translation>
+            <source>Later, this is in Settings under Gaming.</source>
+            <translation>Neskôr to nájdete v Nastaveniach v časti Hry.</translation>
         </message>
         <message>
-            <source>Anything you skip can be set up later in Settings.</source>
-            <translation>Čokoľvek preskočíte, môžete nastaviť neskôr v Nastaveniach.</translation>
+            <source>Later, these are in the Store.</source>
+            <translation>Neskôr ich nájdete v Store.</translation>
         </message>
         <message>
-            <source>Choose how Wild OS should run to continue.</source>
-            <translation>Ak chcete pokračovať, vyberte, ako má Wild OS bežať.</translation>
+            <source>Nothing changes on your disk until the last step.</source>
+            <translation>Až do posledného kroku sa na disku nič nezmení.</translation>
+        </message>
+        <message>
+            <source>You create your account after the restart.</source>
+            <translation>Účet si vytvoríte po reštarte.</translation>
+        </message>
+        <message>
+            <source>You can leave it running and come back.</source>
+            <translation>Môžete to nechať bežať a vrátiť sa neskôr.</translation>
+        </message>
+        <message>
+            <source>Save the key or write it down to carry on.</source>
+            <translation>Ak chcete pokračovať, uložte si kľúč alebo si ho odpíšte.</translation>
+        </message>
+        <message>
+            <source>Start over</source>
+            <translation>Začať odznova</translation>
         </message>
     </context>
     <context>
         <name>calamares-sidebar</name>
         <message>
-            <source>Licence</source>
-            <translation>Licencia</translation>
-        </message>
-        <message>
-            <source>Before we start</source>
-            <translation>Skôr než začneme</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>Klávesnica</translation>
-        </message>
-        <message>
             <source>Where to install</source>
             <translation>Kam inštalovať</translation>
-        </message>
-        <message>
-            <source>Encryption</source>
-            <translation>Šifrovanie</translation>
         </message>
         <message>
             <source>Install</source>
@@ -1144,183 +1152,143 @@ There was no output from the command.</source>
             <source>Apps</source>
             <translation>Aplikácie</translation>
         </message>
+        <message>
+            <source>Questions</source>
+            <translation>Otázky</translation>
+        </message>
+        <message>
+            <source>Language and keyboard</source>
+            <translation>Jazyk a klávesnica</translation>
+        </message>
+        <message>
+            <source>Terms</source>
+            <translation>Podmienky</translation>
+        </message>
+        <message>
+            <source>This PC</source>
+            <translation>Tento počítač</translation>
+        </message>
+        <message>
+            <source>Disk password</source>
+            <translation>Heslo disku</translation>
+        </message>
     </context>
     <context>
         <name>check-computer</name>
         <message>
             <source>Windows is using BitLocker</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Windows používa BitLocker</translation>
         </message>
         <message>
-            <source>BitLocker is Windows' own drive encryption. To make room for Wild OS we need to resize the Windows drive, which BitLocker blocks. Pause it in Windows for one restart; Windows switches it back on afterwards.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>BitLocker je vlastné šifrovanie jednotiek systému Windows. Aby sme uvoľnili miesto pre Wild OS, musíme zmeniť veľkosť jednotky s Windows, a to BitLocker blokuje. Pozastavte ho vo Windows na jeden reštart; Windows ho potom znova zapne.</translation>
-        </message>
-        <message>
-            <source>Restart into Windows and open Settings</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Reštartujte do Windows a otvorte Nastavenia</translation>
-        </message>
-        <message>
-            <source>Go to Privacy and security, then Device encryption (or search "Manage BitLocker")</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Prejdite na „Ochrana osobných údajov a zabezpečenie“ a potom „Šifrovanie zariadenia“ (alebo vyhľadajte „Spravovať BitLocker“)</translation>
-        </message>
-        <message>
-            <source>Choose Suspend protection, then restart back into this installer</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Vyberte „Pozastaviť ochranu“ a reštartujte späť do tohto inštalátora</translation>
-        </message>
-        <message>
             <source>Windows Fast Startup is on</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Rýchle spustenie Windows je zapnuté</translation>
         </message>
         <message>
-            <source>This Windows setting keeps Windows half-asleep, which can damage files you open from both systems. Turning it off makes Windows start a few seconds slower.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Toto nastavenie necháva Windows v polospánku, čo môže poškodiť súbory, ktoré otvárate z oboch systémov. Po jeho vypnutí sa Windows spúšťa o pár sekúnd pomalšie.</translation>
-        </message>
-        <message>
-            <source>In Windows, open Control Panel, then Power Options</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Vo Windows otvorte Ovládací panel a potom „Možnosti napájania“</translation>
-        </message>
-        <message>
-            <source>Choose "Choose what the power buttons do"</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Vyberte „Vybrať akcie pre tlačidlá napájania“</translation>
-        </message>
-        <message>
-            <source>Untick "Turn on fast startup" and save</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Zrušte začiarknutie „Zapnúť rýchle spustenie“ a uložte</translation>
-        </message>
-        <message>
             <source>Secure Boot is on</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Zabezpečené spustenie je zapnuté</translation>
         </message>
         <message>
-            <source>Wild OS works with Secure Boot, so you can leave it on.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Wild OS so zabezpečeným spustením funguje, takže ho môžete nechať zapnuté.</translation>
-        </message>
-        <message>
             <source>Running on battery</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Napájanie z batérie</translation>
         </message>
         <message>
             <source>Plug the computer in before you install. If the battery runs out halfway, Wild OS will not start.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>Pred inštaláciou pripojte počítač k napájaniu. Ak sa batéria v polovici vybije, Wild OS sa nespustí.</translation>
         </message>
         <message>
             <source>Plugged in</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Pripojené k napájaniu</translation>
         </message>
         <message>
-            <source>Keep it plugged in until setup finishes.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Nechajte ho pripojený k napájaniu, kým sa inštalácia nedokončí.</translation>
-        </message>
-        <message>
             <source>Windows did not shut down fully</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Windows sa úplne nevypol</translation>
         </message>
         <message>
-            <source>The Windows drive was left in the middle of something, so it is not safe to resize it yet. Shutting Windows down properly sorts this out.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Jednotka s Windows zostala uprostred nejakej operácie, takže zatiaľ nie je bezpečné meniť jej veľkosť. Vyrieši to správne vypnutie Windows.</translation>
-        </message>
-        <message>
-            <source>Start Windows and sign in</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Spustite Windows a prihláste sa</translation>
-        </message>
-        <message>
-            <source>Hold Shift while you choose Shut down</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Podržte Shift a vyberte „Vypnúť“</translation>
-        </message>
-        <message>
-            <source>Start this installer again</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Znova spustite tento inštalátor</translation>
-        </message>
-        <message>
             <source>Enough space</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Dostatok miesta</translation>
         </message>
         <message>
             <source>%1 GB free on Windows (C:). Wild OS needs 40 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>Na disku Windows (C:) je voľných %1 GB. Wild OS potrebuje 40 GB.</translation>
         </message>
         <message>
             <source>Secure Boot is off</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Zabezpečené spustenie je vypnuté</translation>
         </message>
         <message>
             <source>Wild OS works either way. You don't need to change it.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>Wild OS funguje v oboch prípadoch. Nemusíte to meniť.</translation>
         </message>
         <message>
-            <source>This computer starts in legacy BIOS mode</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
-            <translation>Tento počítač sa spúšťa v režime legacy BIOS</translation>
-        </message>
-        <message>
             <source>Wild OS installs this way too. There is nothing to change.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>Wild OS sa nainštaluje aj takto. Nič netreba meniť.</translation>
         </message>
         <message>
             <source>Windows (C:) is nearly full</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Disk Windows (C:) je takmer plný</translation>
         </message>
         <message>
             <source>Windows has %1 GB free. Wild OS needs 40 GB of it to sit alongside Windows.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>Windows má %1 GB voľného miesta. Wild OS z neho potrebuje 40 GB, aby mohol byť vedľa Windows.</translation>
         </message>
         <message>
-            <source>In Windows, open Settings, then System, then Storage</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Vo Windows otvorte Nastavenia, potom „Systém“ a „Ukladací priestor“</translation>
-        </message>
-        <message>
-            <source>Use Cleanup recommendations, or move big files to another drive</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Použite „Odporúčania na vyčistenie“ alebo presuňte veľké súbory na inú jednotku</translation>
-        </message>
-        <message>
-            <source>Restart into this installer when there is 45 GB free</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Keď bude voľných 45 GB, reštartujte do tohto inštalátora</translation>
-        </message>
-        <message>
             <source>Your %1 GB disk has room. Wild OS needs 40 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>Na vašom disku s veľkosťou %1 GB je miesto. Wild OS potrebuje 40 GB.</translation>
         </message>
         <message>
             <source>Not enough space</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Nedostatok miesta</translation>
         </message>
         <message>
             <source>Wild OS needs a disk of at least 40 GB. The biggest one here has %1 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>Wild OS potrebuje disk s veľkosťou aspoň 40 GB. Najväčší tu má %1 GB.</translation>
+        </message>
+        <message>
+            <source>Windows' own drive encryption. Suspend it in Windows so its drive can be made smaller.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Vlastné šifrovanie diskov systému Windows. Pozastavte ho vo Windows, aby sa dal jeho disk zmenšiť.</translation>
+        </message>
+        <message>
+            <source>It keeps Windows half asleep, which can damage files opened from another system.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Necháva Windows v polospánku, čo môže poškodiť súbory otvorené z iného systému.</translation>
+        </message>
+        <message>
+            <source>Wild OS works with it, so leave it on.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Wild OS s ním funguje, takže ho nechajte zapnuté.</translation>
+        </message>
+        <message>
+            <source>Keep it plugged in until the install finishes.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Nechajte počítač pripojený k napájaniu, kým sa inštalácia neskončí.</translation>
+        </message>
+        <message>
+            <source>Its drive is still marked as in use, so it can't be made smaller yet. Shut Windows down properly first.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Jeho disk je stále označený ako používaný, takže sa zatiaľ nedá zmenšiť. Najprv Windows riadne vypnite.</translation>
+        </message>
+        <message>
+            <source>This PC starts in legacy BIOS mode</source>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
+            <translation>Tento počítač sa spúšťa v režime legacy BIOS</translation>
         </message>
     </context>
     <context>
@@ -1330,16 +1298,8 @@ There was no output from the command.</source>
             <translation>Chráňte svoje súbory</translation>
         </message>
         <message>
-            <source>Wild OS encrypts the whole of its disk space. You will type this password each time the computer starts, before anything else loads.</source>
-            <translation>Wild OS šifruje celé svoje miesto na disku. Toto heslo budete zadávať pri každom spustení počítača, skôr než sa načíta čokoľvek iné.</translation>
-        </message>
-        <message>
             <source>Disk password</source>
             <translation>Heslo disku</translation>
-        </message>
-        <message>
-            <source>Use at least 8 characters</source>
-            <translation>Použite aspoň 8 znakov</translation>
         </message>
         <message>
             <source>Too short</source>
@@ -1383,24 +1343,40 @@ There was no output from the command.</source>
             <translation>Vytvoriť obnovovací kľúč</translation>
         </message>
         <message>
-            <source>A one-off code to save or write down, in case you ever forget the password. Recommended.</source>
-            <translation>Jednorazovo vytvorený kód, ktorý si uložíte alebo zapíšete pre prípad, že heslo niekedy zabudnete. Odporúča sa.</translation>
+            <source>Wild OS locks its part of the disk with a password you type each time the PC starts.</source>
+            <translation>Wild OS zamkne svoju časť disku heslom, ktoré zadáte pri každom spustení počítača.</translation>
         </message>
         <message>
-            <source>Don't encrypt</source>
-            <translation>Nešifrovať</translation>
+            <source>Encrypt this disk</source>
+            <translation>Zašifrovať tento disk</translation>
         </message>
         <message>
-            <source>Faster to start, but anyone who gets hold of this computer or its disk can read your files. Not recommended.</source>
-            <translation>Rýchlejšie spustenie, ale každý, kto sa dostane k tomuto počítaču alebo jeho disku, môže čítať vaše súbory. Neodporúča sa.</translation>
+            <source>Recommended. Without the password, nobody can read what is on it.</source>
+            <translation>Odporúča sa. Bez hesla nikto neprečíta, čo na ňom je.</translation>
         </message>
         <message>
-            <source>Your files will not be encrypted. Anyone who has this computer, or takes its disk out, can read them.</source>
-            <translation>Vaše súbory nebudú šifrované. Každý, kto má tento počítač alebo vyberie jeho disk, si ich môže prečítať.</translation>
+            <source>Anyone who has this PC, or takes its disk out, can read your files.</source>
+            <translation>Ktokoľvek, kto má tento počítač alebo z neho vyberie disk, môže čítať vaše súbory.</translation>
         </message>
         <message>
-            <source>If you lose both the password and the recovery key, nobody can get your files back, not even us. That's what keeps them safe.</source>
-            <translation>Ak stratíte heslo aj obnovovací kľúč, nikto vaše súbory nezíska späť, ani my. Práve vďaka tomu sú v bezpečí.</translation>
+            <source>Use at least 8 characters.</source>
+            <translation>Použite aspoň 8 znakov.</translation>
+        </message>
+        <message>
+            <source>A spare way in if you forget the password. You save it or write it down at the end.</source>
+            <translation>Náhradný prístup, ak zabudnete heslo. Na konci si ho uložíte alebo odpíšete.</translation>
+        </message>
+        <message>
+            <source>If you lose both the password and the recovery key, nobody can get your files back, not even us.</source>
+            <translation>Ak stratíte heslo aj obnovovací kľúč, nikto vaše súbory nezíska späť, ani my.</translation>
+        </message>
+        <message>
+            <source>If you lose the password, nobody can get your files back, not even us.</source>
+            <translation>Ak stratíte heslo, nikto vaše súbory nezíska späť, ani my.</translation>
+        </message>
+        <message>
+            <source>You can't turn encryption on later without installing again.</source>
+            <translation>Šifrovanie sa nedá zapnúť neskôr bez novej inštalácie.</translation>
         </message>
     </context>
     <context>
@@ -1410,24 +1386,8 @@ There was no output from the command.</source>
             <translation>Wild OS je nainštalovaný</translation>
         </message>
         <message>
-            <source>Restart now. Next you'll create your account and join Wi-Fi.</source>
-            <translation>Teraz reštartujte. Potom si vytvoríte účet a pripojíte sa k Wi-Fi.</translation>
-        </message>
-        <message>
-            <source>Remove the USB stick, then restart. Next you'll create your account, join Wi-Fi and bring your files across.</source>
-            <translation>Vyberte USB kľúč a reštartujte. Potom si vytvoríte účet, pripojíte sa k Wi-Fi a prenesiete svoje súbory.</translation>
-        </message>
-        <message>
-            <source>Remove the USB stick, then restart. Next you'll create your account and join Wi-Fi.</source>
-            <translation>Vyberte USB kľúč a reštartujte. Potom si vytvoríte účet a pripojíte sa k Wi-Fi.</translation>
-        </message>
-        <message>
             <source>Your recovery key</source>
             <translation>Váš obnovovací kľúč</translation>
-        </message>
-        <message>
-            <source>It unlocks the disk if you forget your disk password. This is the only time it is shown, and it is not kept on this computer.</source>
-            <translation>Odomkne disk, ak zabudnete heslo disku. Zobrazuje sa iba teraz a v tomto počítači sa neuchováva.</translation>
         </message>
         <message>
             <source>Save to a USB stick</source>
@@ -1438,42 +1398,8 @@ There was no output from the command.</source>
             <translation>Mám ho zapísaný</translation>
         </message>
         <message>
-            <source>Plug in a USB stick, then press Look again.</source>
-            <translation>Vložte USB kľúč a stlačte „Hľadať znova“.</translation>
-        </message>
-        <message>
-            <source>Save it on:</source>
-            <extracomment>Followed by a button for each USB drive.</extracomment>
-            <translation>Uložiť na:</translation>
-        </message>
-        <message>
-            <source>%1 (%2)</source>
-            <extracomment>The name of a USB drive and its size.</extracomment>
-            <translation>%1 (%2)</translation>
-        </message>
-        <message>
             <source>Look again</source>
             <translation>Hľadať znova</translation>
-        </message>
-        <message>
-            <source>Cancel</source>
-            <translation>Zrušiť</translation>
-        </message>
-        <message>
-            <source>When the computer starts you'll see a menu to choose Wild OS or Windows.</source>
-            <translation>Pri spustení počítača uvidíte ponuku, v ktorej si vyberiete Wild OS alebo Windows.</translation>
-        </message>
-        <message>
-            <source>When the computer starts you'll see a menu to choose Wild OS or your other system.</source>
-            <translation>Pri spustení počítača uvidíte ponuku, v ktorej si vyberiete Wild OS alebo svoj druhý systém.</translation>
-        </message>
-        <message>
-            <source>You wrote down your recovery key. Keep it somewhere other than this computer.</source>
-            <translation>Obnovovací kľúč máte zapísaný. Uchovávajte ho inde než pri tomto počítači.</translation>
-        </message>
-        <message>
-            <source>Your recovery key was saved. Keep it somewhere other than this computer.</source>
-            <translation>Obnovovací kľúč je uložený. Uchovávajte ho inde než pri tomto počítači.</translation>
         </message>
         <message>
             <source>The recovery key could not be added, so only your disk password unlocks the disk.</source>
@@ -1484,12 +1410,109 @@ There was no output from the command.</source>
             <translation>Inštalácia sa nedokončila</translation>
         </message>
         <message>
-            <source>Something went wrong partway through. The details below show where it stopped.</source>
-            <translation>V priebehu sa niečo pokazilo. Podrobnosti nižšie ukazujú, kde sa inštalácia zastavila.</translation>
+            <source>One thing before you restart. Keep this key somewhere other than this PC.</source>
+            <translation>Ešte jedna vec pred reštartom. Uložte si tento kľúč inam než do tohto počítača.</translation>
         </message>
         <message>
-            <source>A full log is saved as installation.log in the live session's Home folder.</source>
-            <translation>Úplný protokol je uložený ako installation.log v domovskom priečinku živej relácie.</translation>
+            <source>Restart now. Next you create your account and join Wi-Fi.</source>
+            <translation>Teraz reštartujte počítač. Potom si vytvoríte účet a pripojíte sa k Wi-Fi.</translation>
+        </message>
+        <message>
+            <source>Take the USB stick out, then restart. Next you create your account, join Wi-Fi and bring your files across.</source>
+            <translation>Vyberte USB kľúč a reštartujte počítač. Potom si vytvoríte účet, pripojíte sa k Wi-Fi a prenesiete svoje súbory.</translation>
+        </message>
+        <message>
+            <source>Take the USB stick out, then restart. Next you create your account and join Wi-Fi.</source>
+            <translation>Vyberte USB kľúč a reštartujte počítač. Potom si vytvoríte účet a pripojíte sa k Wi-Fi.</translation>
+        </message>
+        <message>
+            <source>It unlocks the disk if you forget your password. This is the only time it is shown.</source>
+            <translation>Odomkne disk, ak zabudnete heslo. Zobrazuje sa iba teraz a už nikdy znova.</translation>
+        </message>
+        <message>
+            <source>%1, plugged in</source>
+            <extracomment>Beside the name of a USB stick. %1 is its size.</extracomment>
+            <translation>%1, pripojené</translation>
+        </message>
+        <message>
+            <source>Save here</source>
+            <translation>Uložiť sem</translation>
+        </message>
+        <message>
+            <source>No USB stick found</source>
+            <translation>Nenašiel sa žiadny USB kľúč</translation>
+        </message>
+        <message>
+            <source>Plug one in, other than the one Wild OS is on, then press Look again.</source>
+            <translation>Pripojte iný USB kľúč než ten s Wild OS a stlačte „Hľadať znova“.</translation>
+        </message>
+        <message>
+            <source>You wrote down your recovery key.</source>
+            <translation>Obnovovací kľúč máte odpísaný.</translation>
+        </message>
+        <message>
+            <source>Your recovery key was saved to the USB stick.</source>
+            <translation>Obnovovací kľúč bol uložený na USB kľúč.</translation>
+        </message>
+        <message>
+            <source>When the PC starts, a menu lets you choose Wild OS or Windows.</source>
+            <translation>Pri spustení počítača si v ponuke vyberiete Wild OS alebo Windows.</translation>
+        </message>
+        <message>
+            <source>When the PC starts, a menu lets you choose Wild OS or your other system.</source>
+            <translation>Pri spustení počítača si v ponuke vyberiete Wild OS alebo druhý systém.</translation>
+        </message>
+        <message>
+            <source>It stopped while preparing the disk. Nothing was added to the start-up menu.</source>
+            <translation>Inštalácia sa zastavila pri príprave disku. Do ponuky spúšťania sa nič nepridalo.</translation>
+        </message>
+        <message>
+            <source>It stopped while locking the disk with your password. Nothing was added to the start-up menu.</source>
+            <translation>Inštalácia sa zastavila pri zamykaní disku vaším heslom. Do ponuky spúšťania sa nič nepridalo.</translation>
+        </message>
+        <message>
+            <source>It stopped while copying system files. Nothing was added to the start-up menu.</source>
+            <translation>Inštalácia sa zastavila pri kopírovaní systémových súborov. Do ponuky spúšťania sa nič nepridalo.</translation>
+        </message>
+        <message>
+            <source>It stopped while applying your choices. Nothing was added to the start-up menu.</source>
+            <translation>Inštalácia sa zastavila pri použití vašich volieb. Do ponuky spúšťania sa nič nepridalo.</translation>
+        </message>
+        <message>
+            <source>It stopped while setting up the start-up menu.</source>
+            <translation>Inštalácia sa zastavila pri nastavovaní ponuky spúšťania.</translation>
+        </message>
+        <message>
+            <source>What went wrong</source>
+            <translation>Čo sa pokazilo</translation>
+        </message>
+        <message>
+            <source>What to try</source>
+            <translation>Čo skúsiť</translation>
+        </message>
+        <message>
+            <source>Use a different USB port, or make the stick again on another computer, then start over.</source>
+            <translation>Použite iný port USB alebo pripravte USB kľúč znova na inom počítači a začnite odznova.</translation>
+        </message>
+        <message>
+            <source>Start over. If it stops in the same place, ask for help at wildos.io and send the log.</source>
+            <translation>Začnite odznova. Ak sa inštalácia zastaví na rovnakom mieste, požiadajte o pomoc na wildos.io a pošlite denník.</translation>
+        </message>
+        <message>
+            <source>Full details</source>
+            <translation>Úplné podrobnosti</translation>
+        </message>
+        <message>
+            <source>Saved as installation.log in the Home folder of this session.</source>
+            <translation>Uložené ako installation.log v domovskom priečinku tejto relácie.</translation>
+        </message>
+        <message>
+            <source>The log says what the installer did, step by step.</source>
+            <translation>Denník krok za krokom opisuje, čo inštalátor urobil.</translation>
+        </message>
+        <message>
+            <source>Open the log</source>
+            <translation>Otvoriť denník</translation>
         </message>
     </context>
     <context>
@@ -1551,41 +1574,49 @@ There was no output from the command.</source>
     <context>
         <name>keyboardq</name>
         <message>
-            <source>Choose your keyboard</source>
-            <translation>Vyberte klávesnicu</translation>
-        </message>
-        <message>
-            <source>We picked this from your language. Try typing below to check it matches the keys on your keyboard.</source>
-            <translation>Vybrali sme ju podľa vášho jazyka. Skúste písať nižšie a overte, či zodpovedá klávesom na vašej klávesnici.</translation>
-        </message>
-        <message>
-            <source>Detected from your language</source>
-            <translation>Zistené podľa vášho jazyka</translation>
-        </message>
-        <message>
-            <source>For Apple keyboards</source>
-            <translation>Pre klávesnice Apple</translation>
-        </message>
-        <message>
             <source>Search layouts</source>
             <translation>Hľadať rozloženia</translation>
-        </message>
-        <message>
-            <source>Search keyboard layouts</source>
-            <translation>Hľadať rozloženia klávesnice</translation>
         </message>
         <message>
             <source>No layout matches "%1"</source>
             <translation>Výrazu „%1“ nezodpovedá žiadne rozloženie</translation>
         </message>
         <message>
-            <source>Try it</source>
-            <translation>Vyskúšajte ho</translation>
+            <source>Choose your language and keyboard</source>
+            <translation>Vyberte jazyk a klávesnicu</translation>
         </message>
         <message>
-            <source>Type here, for example %1</source>
+            <source>Wild OS uses these from now on, and after it is installed.</source>
+            <translation>Wild OS ich používa odteraz aj po inštalácii.</translation>
+        </message>
+        <message>
+            <source>Language</source>
+            <translation>Jazyk</translation>
+        </message>
+        <message>
+            <source>Search languages</source>
+            <translation>Hľadať jazyky</translation>
+        </message>
+        <message>
+            <source>No language matches "%1"</source>
+            <translation>Výrazu „%1“ nezodpovedá žiadny jazyk</translation>
+        </message>
+        <message>
+            <source>Keyboard</source>
+            <translation>Klávesnica</translation>
+        </message>
+        <message>
+            <source>Try your keys</source>
+            <translation>Vyskúšajte klávesy</translation>
+        </message>
+        <message>
+            <source>Type a few letters and symbols, for example %1</source>
             <extracomment>%1 is a few characters whose keys differ between layouts.</extracomment>
-            <translation>Píšte sem, napríklad %1</translation>
+            <translation>Napíšte pár písmen a symbolov, napríklad %1</translation>
+        </message>
+        <message>
+            <source>Your disk password is typed with this keyboard, so check the symbols you use in it.</source>
+            <translation>Heslo disku sa zadáva na tejto klávesnici, preto vyskúšajte symboly, ktoré v ňom používate.</translation>
         </message>
     </context>
     <context>
@@ -1595,21 +1626,8 @@ There was no output from the command.</source>
             <translation>Slobodný softvér, bez záruky</translation>
         </message>
         <message>
-            <source>Wild OS is free and open source. Please read what that means before you install it.</source>
-            <translation>Wild OS je slobodný a má otvorený zdrojový kód. Skôr než ho nainštalujete, prečítajte si, čo to znamená.</translation>
-        </message>
-        <message>
-            <source>Language, %1</source>
-            <extracomment>Read out by a screen reader for the button that changes the language; %1 is the one in use.</extracomment>
-            <translation>Jazyk, %1</translation>
-        </message>
-        <message>
             <source>Yours to use, copy, change and share</source>
             <translation>Môžete ho používať, kopírovať, meniť a zdieľať</translation>
-        </message>
-        <message>
-            <source>Wild OS is released under the GNU General Public License, version 3 or later. There is no fee and no account.</source>
-            <translation>Wild OS je vydaný pod Všeobecnou verejnou licenciou GNU verzie 3 alebo novšej. Bez poplatkov a bez účtu.</translation>
         </message>
         <message>
             <source>It comes as it is, with no warranty</source>
@@ -1624,10 +1642,6 @@ There was no output from the command.</source>
             <translation>Ľudia, ktorí ho tvoria, nenesú zodpovednosť</translation>
         </message>
         <message>
-            <source>If something goes wrong, including lost files, lost work or a PC that will not start, the Wild OS project and its contributors are not responsible, as far as the law allows.</source>
-            <translation>Ak sa niečo pokazí, vrátane straty súborov, straty práce alebo počítača, ktorý sa nespustí, projekt Wild OS a jeho prispievatelia za to v rozsahu povolenom zákonom nezodpovedajú.</translation>
-        </message>
-        <message>
             <source>Back up before you carry on</source>
             <translation>Skôr než budete pokračovať, zálohujte</translation>
         </message>
@@ -1640,12 +1654,24 @@ There was no output from the command.</source>
             <translation>Prečítať celú licenciu</translation>
         </message>
         <message>
-            <source>Other software keeps its own terms: Brave, hardware drivers and anything you add from the Store. Windows mode needs your own Windows licence and Microsoft's terms.</source>
-            <translation>Ostatný softvér má vlastné podmienky: Brave, ovládače hardvéru a všetko, čo pridáte zo Store. Režim Windows vyžaduje vašu vlastnú licenciu Windows a podlieha podmienkam Microsoftu.</translation>
+            <source>Wild OS is free and open source. Here is what that means before you install it.</source>
+            <translation>Wild OS je zadarmo a má otvorený zdrojový kód. Skôr než ho nainštalujete, prečítajte si, čo to znamená.</translation>
         </message>
         <message>
-            <source>I have read this. I accept that Wild OS comes with no warranty and that I install it at my own risk.</source>
-            <translation>Prečítal(a) som si to. Prijímam, že Wild OS je bez záruky a že ho inštalujem na vlastné riziko.</translation>
+            <source>Released under the GNU General Public License, version 3 or later. No fee and no account.</source>
+            <translation>Vydané pod licenciou GNU General Public License, verzia 3 alebo novšia. Bez poplatkov a bez účtu.</translation>
+        </message>
+        <message>
+            <source>If files or work are lost or a PC will not start, the project and its contributors are not responsible, as far as the law allows.</source>
+            <translation>Ak sa stratia súbory alebo práca alebo sa počítač nespustí, projekt a jeho prispievatelia nenesú zodpovednosť v rozsahu, v akom to zákon dovoľuje.</translation>
+        </message>
+        <message>
+            <source>I accept that Wild OS comes with no warranty and that I install it at my own risk.</source>
+            <translation>Beriem na vedomie, že Wild OS je bez záruky a že ho inštalujem na vlastné riziko.</translation>
+        </message>
+        <message>
+            <source>Other software keeps its own terms: Brave, hardware drivers and anything you add from the Store. Windows programs need your own Windows licence and Microsoft's terms.</source>
+            <translation>Ostatný softvér má vlastné podmienky: Brave, ovládače hardvéru a všetko, čo pridáte zo Store. Programy pre Windows vyžadujú vašu vlastnú licenciu Windows a podmienky spoločnosti Microsoft.</translation>
         </message>
     </context>
     <context>
@@ -1687,10 +1713,6 @@ There was no output from the command.</source>
             <translation>Aplikácie</translation>
         </message>
         <message>
-            <source>A few questions. Any answer can be changed later in Settings.</source>
-            <translation>Niekoľko otázok. Každú odpoveď môžete neskôr zmeniť v Nastaveniach.</translation>
-        </message>
-        <message>
             <source>A real copy of Windows runs out of sight. Its programs appear in Start like any other app.</source>
             <translation>Skutočná kópia Windows beží skryto na pozadí. Jej programy sa objavia v ponuke Štart ako každá iná aplikácia.</translation>
         </message>
@@ -1699,24 +1721,12 @@ There was no output from the command.</source>
             <translation>Vyberte, odkiaľ máte svoje hry. Wild OS tieto obchody nainštaluje a zapne to, čo potrebujú.</translation>
         </message>
         <message>
-            <source>Untick anything you don't want. It all stays in the Store.</source>
-            <translation>Zrušte začiarknutie pri všetkom, čo nechcete. Všetko zostane v Store.</translation>
-        </message>
-        <message>
             <source>Do you want to run Windows programs?</source>
             <translation>Chcete spúšťať programy pre Windows?</translation>
         </message>
         <message>
-            <source>Microsoft Office and other Windows programs open beside your other apps, using a real copy of Windows kept in the background.</source>
-            <translation>Microsoft Office a ďalšie programy pre Windows sa otvárajú vedľa ostatných aplikácií vďaka skutočnej kópii Windows, ktorá beží na pozadí.</translation>
-        </message>
-        <message>
             <source>This PC has %1 GB of memory and this needs 8 GB, so it can't be turned on here.</source>
             <translation>Tento počítač má %1 GB pamäte a treba 8 GB, takže sa to tu nedá zapnúť.</translation>
-        </message>
-        <message>
-            <source>Takes about 45 GB of disk, 8 GB of memory and a Windows 11 Pro licence.</source>
-            <translation>Vyžaduje asi 45 GB miesta na disku, 8 GB pamäte a licenciu Windows 11 Pro.</translation>
         </message>
         <message>
             <source>Do you want to play games?</source>
@@ -1727,36 +1737,12 @@ There was no output from the command.</source>
             <translation>Pripraví tento počítač na Steam. Väčšina hier pre Windows tu beží bez Windows.</translation>
         </message>
         <message>
-            <source>Takes a few minutes after install, plus disk space for the games.</source>
-            <translation>Po inštalácii zaberie pár minút a hry potrebujú miesto na disku.</translation>
-        </message>
-        <message>
-            <source>Do you want the Wild OS apps?</source>
-            <translation>Chcete aplikácie Wild OS?</translation>
-        </message>
-        <message>
-            <source>Wild OS comes with its own office apps: Write for documents, Tables for spreadsheets and Slides for presentations, plus Mail, Calendar and Notes. Music, Videos, PDF and Capture come either way.</source>
-            <translation>Wild OS má vlastné kancelárske aplikácie: Write na dokumenty, Tables na tabuľky a Slides na prezentácie, a k tomu Poštu, Kalendár a Poznámky. Hudba, Videá, PDF a Capture sú súčasťou vždy.</translation>
-        </message>
-        <message>
-            <source>Yes, all of them</source>
-            <translation>Áno, všetky</translation>
-        </message>
-        <message>
             <source>Let me choose</source>
             <translation>Chcem si vybrať</translation>
         </message>
         <message>
-            <source>No, keep it bare</source>
-            <translation>Nie, len to najnutnejšie</translation>
-        </message>
-        <message>
             <source>Which browser do you want?</source>
             <translation>Ktorý prehliadač chcete?</translation>
-        </message>
-        <message>
-            <source>Brave is built in and blocks adverts and trackers. Any other is installed when you first sign in and becomes your default.</source>
-            <translation>Brave je súčasťou systému a blokuje reklamy a sledovacie prvky. Akýkoľvek iný sa nainštaluje pri prvom prihlásení a stane sa predvoleným.</translation>
         </message>
         <message>
             <source>How should Wild OS run?</source>
@@ -1803,10 +1789,6 @@ There was no output from the command.</source>
             <translation>Vypnutá vo firmvéri tohto počítača. Najprv ju treba zapnúť, zaberie to minútku.</translation>
         </message>
         <message>
-            <source>Show me how</source>
-            <translation>Ukázať, ako na to</translation>
-        </message>
-        <message>
             <source>Windows licence</source>
             <translation>Licencia Windows</translation>
         </message>
@@ -1821,18 +1803,6 @@ There was no output from the command.</source>
         <message>
             <source>This PC came with a Windows licence, so it is used. If it is for Windows Home, you will be asked for a Windows 11 Pro key during setup.</source>
             <translation>Tento počítač bol dodaný s licenciou Windows, takže sa použije. Ak je pre Windows Home, počas nastavovania vás požiadame o kľúč Windows 11 Pro.</translation>
-        </message>
-        <message>
-            <source>No Windows licence was found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
-            <translation>V tomto počítači sa nenašla žiadna licencia Windows. Počas nastavovania vás požiadame o kľúč Windows 11 Pro.</translation>
-        </message>
-        <message>
-            <source>Disk space</source>
-            <translation>Miesto na disku</translation>
-        </message>
-        <message>
-            <source>About 45 GB, so give Wild OS at least 85 GB when you choose where to install.</source>
-            <translation>Asi 45 GB, takže pri výbere miesta inštalácie dajte systému Wild OS aspoň 85 GB.</translation>
         </message>
         <message>
             <source>Your choices</source>
@@ -1867,20 +1837,8 @@ There was no output from the command.</source>
             <translation>Spustím to neskôr</translation>
         </message>
         <message>
-            <source>I accept Microsoft's licence terms for Windows 11</source>
-            <translation>Súhlasím s licenčnými podmienkami Microsoftu pre Windows 11</translation>
-        </message>
-        <message>
             <source>I accept Microsoft's licence terms for %1</source>
             <translation>Súhlasím s licenčnými podmienkami Microsoftu pre %1</translation>
-        </message>
-        <message>
-            <source>Where do you get your games?</source>
-            <translation>Odkiaľ máte svoje hry?</translation>
-        </message>
-        <message>
-            <source>Steam</source>
-            <translation>Steam</translation>
         </message>
         <message>
             <source>The biggest store. Most Windows games on it run here as they are.</source>
@@ -1895,14 +1853,6 @@ There was no output from the command.</source>
             <translation>Oboje na jednom mieste, v aplikácii Heroic.</translation>
         </message>
         <message>
-            <source>Do you play online games with anti-cheat?</source>
-            <translation>Hráte online hry s anti-cheatom?</translation>
-        </message>
-        <message>
-            <source>Some multiplayer games only start on a PC that can prove it hasn't been tampered with. Saying yes gets this PC ready for them.</source>
-            <translation>Niektoré hry pre viacerých hráčov sa spustia len na počítači, ktorý vie preukázať, že s ním nikto nemanipuloval. Ak zvolíte áno, tento počítač sa na ne pripraví.</translation>
-        </message>
-        <message>
             <source>Started the modern way</source>
             <translation>Spustené moderným spôsobom</translation>
         </message>
@@ -1913,10 +1863,6 @@ There was no output from the command.</source>
         <message>
             <source>This installer was started in UEFI mode.</source>
             <translation>Tento inštalátor bol spustený v režime UEFI.</translation>
-        </message>
-        <message>
-            <source>This installer was started in legacy mode, where anti-cheat can never work. Restart it in UEFI mode first.</source>
-            <translation>Tento inštalátor bol spustený v režime legacy, v ktorom anti-cheat nikdy nemôže fungovať. Najprv ho reštartujte v režime UEFI.</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -1939,16 +1885,98 @@ There was no output from the command.</source>
             <translation>Tieto hry potrebujú čip TPM 2.0 a tento počítač ho nemá.</translation>
         </message>
         <message>
-            <source>Turned on for you: 32-bit support, which Steam and many games need.</source>
-            <translation>Zapnuté za vás: podpora 32-bitových aplikácií, ktorú potrebuje Steam a mnohé hry.</translation>
-        </message>
-        <message>
             <source>No</source>
             <translation>Nie</translation>
         </message>
         <message>
             <source>Yes</source>
             <translation>Áno</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Dokumenty</translation>
+        </message>
+        <message>
+            <source>Spreadsheets</source>
+            <translation>Tabuľky</translation>
+        </message>
+        <message>
+            <source>Presentations</source>
+            <translation>Prezentácie</translation>
+        </message>
+        <message>
+            <source>Email, events, people and tasks</source>
+            <translation>E-maily, udalosti, ľudia a úlohy</translation>
+        </message>
+        <message>
+            <source>Quick notes and lists</source>
+            <translation>Rýchle poznámky a zoznamy</translation>
+        </message>
+        <message>
+            <source>Five questions. Any answer can be changed later in Settings.</source>
+            <translation>Päť otázok. Každú odpoveď môžete neskôr zmeniť v Nastaveniach.</translation>
+        </message>
+        <message>
+            <source>Turn off anything you don't want. It all stays in the Store.</source>
+            <translation>Vypnite, čo nechcete. Všetko zostane k dispozícii v Store.</translation>
+        </message>
+        <message>
+            <source>Such as Microsoft Office, using a real copy of Windows in the background. Takes 45 GB of disk and a Windows 11 Pro licence.</source>
+            <translation>Napríklad Microsoft Office, pomocou skutočnej kópie Windows na pozadí. Zaberie 45 GB na disku a vyžaduje licenciu Windows 11 Pro.</translation>
+        </message>
+        <message>
+            <source>Do you want the Wild OS office apps?</source>
+            <translation>Chcete kancelárske aplikácie Wild OS?</translation>
+        </message>
+        <message>
+            <source>Write, Tables, Slides, Mail and Calendar, and Notes. Music, Videos, PDF and Capture come either way.</source>
+            <translation>Write, Tables, Slides, Pošta a Kalendár a Poznámky. Hudba, Videá, PDF a Capture sa nainštalujú v každom prípade.</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <extracomment>The choices beside "Do you want the Wild OS office apps?"</extracomment>
+            <translation>Všetko</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <extracomment>One of the choices beside "Do you want the Wild OS office apps?"</extracomment>
+            <translation>Žiadne</translation>
+        </message>
+        <message>
+            <source>Brave is built in and blocks adverts and trackers.</source>
+            <translation>Brave je súčasťou systému a blokuje reklamy a sledovacie prvky.</translation>
+        </message>
+        <message>
+            <source>%1 is installed when you first sign in and becomes your default.</source>
+            <translation>%1 sa nainštaluje pri prvom prihlásení a stane sa predvoleným prehliadačom.</translation>
+        </message>
+        <message>
+            <source>None found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>V tomto počítači sa žiadna nenašla. Pri nastavovaní sa zobrazí výzva na zadanie kľúča Windows 11 Pro.</translation>
+        </message>
+        <message>
+            <source>Read Microsoft's terms</source>
+            <translation>Prečítať podmienky spoločnosti Microsoft</translation>
+        </message>
+        <message>
+            <source>Online games with anti-cheat</source>
+            <translation>Online hry s anti-cheatom</translation>
+        </message>
+        <message>
+            <source>Some only start on a PC that can prove it hasn't been tampered with. This gets it ready for them.</source>
+            <translation>Niektoré sa spustia iba na počítači, ktorý dokáže preukázať, že doň nikto nezasahoval. Táto voľba ho na ne pripraví.</translation>
+        </message>
+        <message>
+            <source>Can this PC do anti-cheat?</source>
+            <translation>Zvládne tento počítač anti-cheat?</translation>
+        </message>
+        <message>
+            <source>Anti-cheat can never work in legacy mode. Restart the installer in UEFI mode first.</source>
+            <translation>V režime legacy nemôže anti-cheat nikdy fungovať. Najprv spustite inštalátor znova v režime UEFI.</translation>
+        </message>
+        <message>
+            <source>32-bit support, which Steam and many games need, is turned on for you.</source>
+            <translation>32-bitová podpora, ktorú potrebuje Steam a mnoho hier, sa zapne za vás.</translation>
         </message>
     </context>
     <context>
@@ -1979,12 +2007,8 @@ There was no output from the command.</source>
         </message>
         <message>
             <source>Settings</source>
-            <extracomment>A step of the install, not the Settings app: the keyboard, language and time zone.</extracomment>
+            <extracomment>A step of the install, not the Settings app: the language, keyboard and the answers given.</extracomment>
             <translation>Nastavenia</translation>
-        </message>
-        <message>
-            <source>Applying your keyboard, language and time zone</source>
-            <translation>Nastavuje sa klávesnica, jazyk a časové pásmo</translation>
         </message>
         <message>
             <source>Start-up menu</source>
@@ -2039,46 +2063,6 @@ There was no output from the command.</source>
             <translation>Priebeh inštalácie</translation>
         </message>
         <message>
-            <source>While you wait</source>
-            <translation>Kým čakáte</translation>
-        </message>
-        <message>
-            <source>Secure by default</source>
-            <translation>Bezpečný od začiatku</translation>
-        </message>
-        <message>
-            <source>Your disk is encrypted, and app confinement and kernel hardening are on before you ever sign in.</source>
-            <translation>Váš disk je šifrovaný a izolácia aplikácií aj spevnenie jadra sú zapnuté ešte pred vaším prihlásením.</translation>
-        </message>
-        <message>
-            <source>App confinement and kernel hardening are on before you ever sign in. There is nothing to set up.</source>
-            <translation>Izolácia aplikácií aj spevnenie jadra sú zapnuté ešte pred vaším prihlásením. Nič netreba nastavovať.</translation>
-        </message>
-        <message>
-            <source>Runs Windows apps</source>
-            <translation>Spúšťa aplikácie pre Windows</translation>
-        </message>
-        <message>
-            <source>Double-click a Windows installer and Wild OS builds a sandbox for it.</source>
-            <translation>Dvakrát kliknite na inštalátor pre Windows a Wild OS preň vytvorí izolované prostredie.</translation>
-        </message>
-        <message>
-            <source>Your files come too</source>
-            <translation>Vaše súbory sa prenesú tiež</translation>
-        </message>
-        <message>
-            <source>After the restart you can copy documents, photos and bookmarks across from Windows.</source>
-            <translation>Po reštarte môžete z Windows skopírovať dokumenty, fotky a záložky.</translation>
-        </message>
-        <message>
-            <source>After the restart you can bring documents, photos and bookmarks across from a USB drive or your old computer.</source>
-            <translation>Po reštarte môžete preniesť dokumenty, fotky a záložky z disku USB alebo starého počítača.</translation>
-        </message>
-        <message>
-            <source>What's happening</source>
-            <translation>Čo sa deje</translation>
-        </message>
-        <message>
             <source>Off</source>
             <extracomment>Under the "Encryption" step of the install: it was skipped.</extracomment>
             <translation>Vypnuté</translation>
@@ -2103,17 +2087,40 @@ There was no output from the command.</source>
             <extracomment>Under the step that comes after the one the install is at.</extracomment>
             <translation>Ďalej</translation>
         </message>
+        <message>
+            <source>Applying your language, keyboard and choices</source>
+            <translation>Používa sa váš jazyk, klávesnica a voľby</translation>
+        </message>
+        <message>
+            <source>Everything starts here</source>
+            <translation>Všetko sa začína tu</translation>
+        </message>
+        <message>
+            <source>Press the Windows key and type. Start finds apps, files and settings on this PC, and nothing you type leaves it.</source>
+            <translation>Stlačte kláves Windows a píšte. Ponuka Štart nájde aplikácie, súbory a nastavenia v tomto počítači a nič z toho, čo napíšete, ho neopustí.</translation>
+        </message>
+        <message>
+            <source>Mail and calendar, built in</source>
+            <translation>Vstavaná pošta a kalendár</translation>
+        </message>
+        <message>
+            <source>Add your email accounts once and your messages, events and people are together.</source>
+            <translation>Pridajte svoje e-mailové účty raz a správy, udalosti a ľudí budete mať pohromade.</translation>
+        </message>
+        <message>
+            <source>Open the files you have</source>
+            <translation>Otvorte súbory, ktoré už máte</translation>
+        </message>
+        <message>
+            <source>Tables, Write and Slides open and save Excel, Word and PowerPoint files.</source>
+            <translation>Tables, Write a Slides otvárajú a ukladajú súbory aplikácií Excel, Word a PowerPoint.</translation>
+        </message>
     </context>
     <context>
         <name>summaryq</name>
         <message>
-            <source>this disk, %1</source>
-            <extracomment>Takes the place of %1 in "Alongside Windows on %1", "In place of Windows on %1", "The whole of %1" and "Partitions you set up on %1". Its own %1 is a size such as 500 GB.</extracomment>
-            <translation>tento disk, %1</translation>
-        </message>
-        <message>
             <source>%1, %2</source>
-            <extracomment>The name of a disk and its size. It takes the place of %1 in "Alongside Windows on %1" and the like.</extracomment>
+            <extracomment>The name of a disk and its size.</extracomment>
             <translation>%1, %2</translation>
         </message>
         <message>
@@ -2121,17 +2128,9 @@ There was no output from the command.</source>
             <translation>Pripravené na inštaláciu</translation>
         </message>
         <message>
-            <source>Check everything below. This is the last step before anything on your disk changes.</source>
-            <translation>Skontrolujte všetko nižšie. Toto je posledný krok, než sa na disku čokoľvek zmení.</translation>
-        </message>
-        <message>
             <source>%1 GB</source>
             <extracomment>A size. GB as people write it: Go in French, for instance.</extracomment>
             <translation>%1 GB</translation>
-        </message>
-        <message>
-            <source>%1, encrypted with your disk password</source>
-            <translation>%1, šifrované heslom disku</translation>
         </message>
         <message>
             <source>%1, not encrypted</source>
@@ -2143,28 +2142,8 @@ There was no output from the command.</source>
             <translation>Kam</translation>
         </message>
         <message>
-            <source>Alongside Windows on %1</source>
-            <translation>Vedľa Windows (%1)</translation>
-        </message>
-        <message>
-            <source>Alongside the other system on %1</source>
-            <translation>Vedľa druhého systému (%1)</translation>
-        </message>
-        <message>
-            <source>Windows</source>
-            <translation>Windows</translation>
-        </message>
-        <message>
             <source>Other system</source>
             <translation>Druhý systém</translation>
-        </message>
-        <message>
-            <source>Shrinks to %1. Its files and programs stay exactly as they are.</source>
-            <translation>Zmenší sa na %1. Jeho súbory a programy zostanú presne také, aké sú.</translation>
-        </message>
-        <message>
-            <source>Wild OS</source>
-            <translation>Wild OS</translation>
         </message>
         <message>
             <source>Will erase</source>
@@ -2176,66 +2155,13 @@ There was no output from the command.</source>
             <translation>Nič</translation>
         </message>
         <message>
-            <source>In place of Windows on %1</source>
-            <translation>Namiesto Windows (%1)</translation>
-        </message>
-        <message>
-            <source>The whole of %1</source>
-            <translation>Celý disk (%1)</translation>
-        </message>
-        <message>
-            <source>Erased, with all its files and programs.</source>
-            <translation>Vymaže sa aj so všetkými súbormi a programami.</translation>
-        </message>
-        <message>
             <source>Everything on this disk</source>
             <translation>Všetko na tomto disku</translation>
-        </message>
-        <message>
-            <source>Partitions you set up on %1</source>
-            <translation>Oddiely, ktoré ste nastavili (%1)</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>Klávesnica</translation>
-        </message>
-        <message>
-            <source>Windows %1</source>
-            <extracomment>%1 is a size. Shown in a bar that draws how the disk is shared.</extracomment>
-            <translation>Windows %1</translation>
-        </message>
-        <message>
-            <source>Other system %1</source>
-            <translation>Druhý systém %1</translation>
-        </message>
-        <message>
-            <source>Wild OS %1, encrypted</source>
-            <translation>Wild OS %1, šifrované</translation>
-        </message>
-        <message>
-            <source>Wild OS %1</source>
-            <translation>Wild OS %1</translation>
         </message>
         <message>
             <source>Change</source>
             <extracomment>A link beside a row of the summary, back to where it was chosen.</extracomment>
             <translation>Zmeniť</translation>
-        </message>
-        <message>
-            <source>Takes about 10 minutes. Keep the computer plugged in.</source>
-            <translation>Trvá asi 10 minút. Nechajte počítač pripojený k napájaniu.</translation>
-        </message>
-        <message>
-            <source>Takes about 10 minutes. Keep the computer plugged in; you can keep using this trial while it installs.</source>
-            <translation>Trvá asi 10 minút. Nechajte počítač pripojený k napájaniu; počas inštalácie môžete túto skúšobnú verziu ďalej používať.</translation>
-        </message>
-        <message>
-            <source>Steam</source>
-            <translation>Steam</translation>
-        </message>
-        <message>
-            <source>Heroic</source>
-            <translation>Heroic</translation>
         </message>
         <message>
             <source>Anti-cheat</source>
@@ -2246,32 +2172,12 @@ There was no output from the command.</source>
             <translation>Programy pre Windows</translation>
         </message>
         <message>
-            <source>%1 and Music, Videos, PDF and Capture, without the office apps</source>
-            <translation>%1 a Hudba, Videá, PDF a Capture, bez kancelárskych aplikácií</translation>
-        </message>
-        <message>
             <source>%1 and %2 of the 5 office apps</source>
             <translation>%1 a kancelárske aplikácie (%2 z 5)</translation>
         </message>
         <message>
-            <source>%1 and all the Wild OS apps</source>
-            <translation>%1 a všetky aplikácie Wild OS</translation>
-        </message>
-        <message>
             <source>Comes with</source>
             <translation>Obsahuje</translation>
-        </message>
-        <message>
-            <source>Runs</source>
-            <translation>Režim</translation>
-        </message>
-        <message>
-            <source>Light on memory</source>
-            <translation>Úspora pamäte</translation>
-        </message>
-        <message>
-            <source>Full experience</source>
-            <translation>Plný zážitok</translation>
         </message>
         <message>
             <source>After you sign in</source>
@@ -2285,44 +2191,107 @@ There was no output from the command.</source>
             <source>Nothing more to set up</source>
             <translation>Nič ďalšie netreba nastaviť</translation>
         </message>
+        <message>
+            <source>This is the last step before anything on your disk changes.</source>
+            <translation>Toto je posledný krok, než sa na disku čokoľvek zmení.</translation>
+        </message>
+        <message>
+            <source>%1, without the office apps</source>
+            <translation>%1, bez kancelárskych aplikácií</translation>
+        </message>
+        <message>
+            <source>%1 and all the office apps</source>
+            <translation>%1 a všetky kancelárske aplikácie</translation>
+        </message>
+        <message>
+            <source>%1, light on memory</source>
+            <extracomment>%1 is what is installed, such as "Brave and all the office apps". "full experience" is how Wild OS runs.</extracomment>
+            <translation>%1, úspora pamäte</translation>
+        </message>
+        <message>
+            <source>%1, full experience</source>
+            <translation>%1, plný zážitok</translation>
+        </message>
+        <message>
+            <source>Beside Windows, which shrinks to %1</source>
+            <translation>Vedľa Windows, ktorý sa zmenší na %1</translation>
+        </message>
+        <message>
+            <source>Beside the other system, which shrinks to %1</source>
+            <translation>Vedľa druhého systému, ktorý sa zmenší na %1</translation>
+        </message>
+        <message>
+            <source>In place of Windows</source>
+            <translation>Namiesto Windows</translation>
+        </message>
+        <message>
+            <source>The whole disk</source>
+            <translation>Celý disk</translation>
+        </message>
+        <message>
+            <source>The partitions you set up</source>
+            <translation>Oddiely, ktoré ste nastavili</translation>
+        </message>
+        <message>
+            <source>%1, encrypted</source>
+            <extracomment>%1 is where Wild OS goes, such as "In place of Windows".</extracomment>
+            <translation>%1, šifrovaný</translation>
+        </message>
+        <message>
+            <source>Including Windows and all its files and programs.</source>
+            <translation>Vrátane Windows a všetkých jeho súborov a programov.</translation>
+        </message>
+        <message>
+            <source>Including the other system and all its files.</source>
+            <translation>Vrátane druhého systému a všetkých jeho súborov.</translation>
+        </message>
+        <message>
+            <source>Language</source>
+            <translation>Jazyk</translation>
+        </message>
+        <message>
+            <source>%1, %2 keyboard</source>
+            <extracomment>The language, then the name of a keyboard layout.</extracomment>
+            <translation>%1, klávesnica %2</translation>
+        </message>
+        <message>
+            <source>Takes about 10 minutes. Keep the PC plugged in.</source>
+            <translation>Trvá asi 10 minút. Nechajte počítač pripojený k napájaniu.</translation>
+        </message>
     </context>
     <context>
         <name>welcomeq</name>
         <message>
-            <source>Before we start</source>
-            <translation>Skôr než začneme</translation>
-        </message>
-        <message>
             <source>Checking this computer.</source>
             <translation>Kontroluje sa tento počítač.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. One thing in Windows needs changing before Wild OS can safely sit alongside it.</source>
-            <translation>Skontrolovali sme tento počítač. Aby vedľa Windows mohol bezpečne byť Wild OS, treba vo Windows zmeniť jednu vec.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Two things in Windows need changing before Wild OS can safely sit alongside it.</source>
-            <translation>Skontrolovali sme tento počítač. Aby vedľa Windows mohol bezpečne byť Wild OS, treba vo Windows zmeniť dve veci.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Three things in Windows need changing before Wild OS can safely sit alongside it.</source>
-            <translation>Skontrolovali sme tento počítač. Aby vedľa Windows mohol bezpečne byť Wild OS, treba vo Windows zmeniť tri veci.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. One thing needs your attention.</source>
-            <translation>Skontrolovali sme tento počítač. Jedna vec vyžaduje vašu pozornosť.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Everything is ready for Wild OS.</source>
-            <translation>Skontrolovali sme tento počítač. Na Wild OS je všetko pripravené.</translation>
         </message>
         <message>
             <source>Wild OS cannot be installed on this computer</source>
             <translation>Wild OS sa nedá nainštalovať na tento počítač</translation>
         </message>
         <message>
-            <source>Show me how</source>
-            <translation>Ukázať, ako na to</translation>
+            <source>This PC</source>
+            <translation>Tento počítač</translation>
+        </message>
+        <message>
+            <source>One thing in Windows needs changing before Wild OS can sit beside it. Replacing Windows needs no change.</source>
+            <translation>Aby vedľa Windows mohol byť Wild OS, treba v ňom zmeniť jednu vec. Na nahradenie Windows netreba meniť nič.</translation>
+        </message>
+        <message>
+            <source>Two things in Windows need changing before Wild OS can sit beside it. Replacing Windows needs neither.</source>
+            <translation>Aby vedľa Windows mohol byť Wild OS, treba v ňom zmeniť dve veci. Na nahradenie Windows netreba ani jednu.</translation>
+        </message>
+        <message>
+            <source>Three things in Windows need changing before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
+            <translation>Aby vedľa Windows mohol byť Wild OS, treba v ňom zmeniť tri veci. Na nahradenie Windows netreba žiadnu z nich.</translation>
+        </message>
+        <message>
+            <source>One thing needs your attention.</source>
+            <translation>Jedna vec vyžaduje vašu pozornosť.</translation>
+        </message>
+        <message>
+            <source>Everything is ready for Wild OS.</source>
+            <translation>Všetko je pripravené na Wild OS.</translation>
         </message>
     </context>
 </TS>

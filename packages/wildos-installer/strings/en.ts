@@ -49,6 +49,13 @@
 <context>
     <name>DiskEditorPage</name>
     <message numerus="yes">
+        <source>Will erase nothing, and create %n new partition(s).</source>
+        <translation>
+            <numerusform>Will erase nothing, and create %n new partition.</numerusform>
+            <numerusform>Will erase nothing, and create %n new partitions.</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
         <source>Will create %n new partition(s).</source>
         <translation>
             <numerusform>Will create %n new partition.</numerusform>

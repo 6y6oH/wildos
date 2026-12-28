@@ -38,24 +38,10 @@ The installer will quit and all changes will be lost.</source>
             <translation>Naka-install na ang %1 sa disk na ito. Kapag in-install itong muli, mapapalitan ito, pati ang lahat ng iba pang nasa disk.</translation>
         </message>
         <message>
-            <source>%1 is using %2 of its space</source>
-            <extracomment>%1 is the other system (Windows), %2 a size such as 120 GB.</extracomment>
-            <translation>Gumagamit ang %1 ng %2 sa espasyo nito</translation>
-        </message>
-        <message>
-            <source>%1, %2</source>
-            <extracomment>%1 is the name of a disk, %2 its size.</extracomment>
-            <translation>%1, %2</translation>
-        </message>
-        <message>
             <source>Bootloader location:</source>
             <comment>@label</comment>
             <extracomment>Wild OS says "Install the boot loader on:" instead. Translate that, not the text above.</extracomment>
             <translation>I-install ang boot loader sa:</translation>
-        </message>
-        <message>
-            <source>Choose disks and partitions yourself. For experienced users.</source>
-            <translation>Ikaw mismo ang pipili ng mga disk at partition. Para sa mga may karanasan.</translation>
         </message>
         <message>
             <source>EFI system partition:</source>
@@ -64,57 +50,9 @@ The installer will quit and all changes will be lost.</source>
             <translation>Partition para sa start-up:</translation>
         </message>
         <message>
-            <source>Erases the whole disk, %1 and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>Binubura ang buong disk, kasama ang %1 at ang mga file mo. Kopyahin muna sa ligtas na lugar ang anumang gusto mong itabi.</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk, the %1 already on it and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>Binubura ang buong disk, kasama ang %1 na naroon na at ang mga file mo. Kopyahin muna sa ligtas na lugar ang anumang gusto mong itabi.</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk, the other systems and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>Binubura ang buong disk, kasama ang ibang mga system at ang mga file mo. Kopyahin muna sa ligtas na lugar ang anumang gusto mong itabi.</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk. Copy anything you want to keep somewhere safe first.</source>
-            <translation>Binubura ang buong disk. Kopyahin muna sa ligtas na lugar ang anumang gusto mong itabi.</translation>
-        </message>
-        <message>
-            <source>Install alongside %1</source>
-            <translation>I-install katabi ng %1</translation>
-        </message>
-        <message>
-            <source>Install alongside the other systems</source>
-            <translation>I-install katabi ng ibang mga system</translation>
-        </message>
-        <message>
-            <source>Keeps %1 and all your files. Drag the divider to share the space.</source>
-            <translation>Pinananatili ang %1 at ang lahat ng file mo. I-drag ang panghati para paghatian ang espasyo.</translation>
-        </message>
-        <message>
-            <source>Keeps them and all your files. Drag the divider to share the space.</source>
-            <translation>Pinananatili ang mga ito at ang lahat ng file mo. I-drag ang panghati para paghatian ang espasyo.</translation>
-        </message>
-        <message>
             <source>No swap</source>
             <comment>@label</comment>
             <translation>Walang swap</translation>
-        </message>
-        <message>
-            <source>Not available until Windows is shut down fully. See Before we start.</source>
-            <translation>Hindi available hangga't hindi ganap na naisa-shut down ang Windows. Tingnan ang Bago tayo magsimula.</translation>
-        </message>
-        <message>
-            <source>Not available while BitLocker is on in Windows. See Before we start.</source>
-            <translation>Hindi available habang naka-on ang BitLocker sa Windows. Tingnan ang Bago tayo magsimula.</translation>
-        </message>
-        <message>
-            <source>Not available while Windows Fast Startup is on. See Before we start.</source>
-            <translation>Hindi available habang naka-on ang Fast Startup ng Windows. Tingnan ang Bago tayo magsimula.</translation>
-        </message>
-        <message>
-            <source>Planning to use Windows mode? Give %1 100 GB or more.</source>
-            <translation>Balak mo bang gamitin ang Windows mode? Bigyan ang %1 ng 100 GB o higit pa.</translation>
         </message>
         <message>
             <source>Replace %1 with %2</source>
@@ -124,10 +62,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Replace a partition</source>
             <translation>Palitan ang isang partition</translation>
-        </message>
-        <message>
-            <source>Replace everything on this disk</source>
-            <translation>Palitan ang lahat ng nasa disk na ito</translation>
         </message>
         <message>
             <source>Replaces a partition with %1.</source>
@@ -140,18 +74,10 @@ The installer will quit and all changes will be lost.</source>
             <translation>&amp;Disk</translation>
         </message>
         <message>
-            <source>Something else</source>
-            <translation>Iba pang opsyon</translation>
-        </message>
-        <message>
             <source>Swap to file</source>
             <comment>@label</comment>
             <extracomment>Wild OS says "Swap file" instead. Translate that, not the text above.</extracomment>
             <translation>File para sa swap</translation>
-        </message>
-        <message>
-            <source>There is no other system on this disk, so %1 can use all of it.</source>
-            <translation>Walang ibang system sa disk na ito, kaya magagamit ng %1 ang kabuuan nito.</translation>
         </message>
         <message>
             <source>This storage device already has an operating system on it, but the partition table &lt;strong&gt;%1&lt;/strong&gt; is different from the needed &lt;strong&gt;%2&lt;/strong&gt;.&lt;br/&gt;</source>
@@ -174,33 +100,155 @@ The installer will quit and all changes will be lost.</source>
             <translation>May nakita kaming %1 sa computer na ito, pero hindi makagawa ng espasyo ang %2 sa tabi nito. Maaaring kulang ito sa libreng espasyo, o naka-lock gamit ang BitLocker.</translation>
         </message>
         <message>
-            <source>We found %1 on this computer. To keep it, first change the Windows settings listed in Before we start.</source>
-            <translation>May nakita kaming %1 sa computer na ito. Para mapanatili ito, baguhin muna ang mga setting ng Windows na nakalista sa Bago tayo magsimula.</translation>
-        </message>
-        <message>
-            <source>We found %1 on this computer. You can keep it and choose which one to use each time you start up.</source>
-            <translation>May nakita kaming %1 sa computer na ito. Puwede mo itong panatilihin at piliin kung alin ang gagamitin tuwing bubuksan mo ang computer.</translation>
-        </message>
-        <message>
             <source>We found other systems on this computer, but %1 cannot make room beside them.</source>
             <translation>May nakita kaming ibang mga system sa computer na ito, pero hindi makagawa ng espasyo ang %1 sa tabi ng mga ito.</translation>
-        </message>
-        <message>
-            <source>We found other systems on this computer. You can keep them and choose which one to use each time you start up.</source>
-            <translation>May nakita kaming ibang mga system sa computer na ito. Puwede mong panatilihin ang mga ito at piliin kung alin ang gagamitin tuwing bubuksan mo ang computer.</translation>
         </message>
         <message>
             <source>Where should %1 go?</source>
             <translation>Saan ilalagay ang %1?</translation>
         </message>
         <message>
-            <source>Windows needs 40 GB free for this. See Before we start.</source>
-            <translation>Kailangan ng Windows ng 40 GB na libreng espasyo para dito. Tingnan ang Bago tayo magsimula.</translation>
+            <source>another system</source>
+            <extracomment>Takes the place of a name such as Windows in "Keep %1 and add %2", "Replace %1 with %2" and "We found %1 on this computer".</extracomment>
+            <translation>ibang system</translation>
         </message>
         <message>
-            <source>another system</source>
-            <extracomment>Takes the place of a name such as Windows in "Install alongside %1", "Replace %1 with %2" and "We found %1 on this computer".</extracomment>
-            <translation>ibang system</translation>
+            <source>%1 and Windows programs need %2. Give %1 more room, or turn Windows programs off in Your setup.</source>
+            <translation>Kailangan ng %1 at ng mga Windows program ang %2. Bigyan ng mas malaking espasyo ang %1, o i-off ang mga Windows program sa Ang setup mo.</translation>
+        </message>
+        <message>
+            <source>%1 gets %2 for itself and Windows programs, and %3 for your files.</source>
+            <extracomment>%1 is Wild OS, %2 and %3 are sizes.</extracomment>
+            <translation>Makakakuha ang %1 ng %2 para sa sarili nito at sa mga Windows program, at %3 para sa mga file mo.</translation>
+        </message>
+        <message>
+            <source>%1 gets %2 for itself, and %3 for your files.</source>
+            <extracomment>%1 is Wild OS, %2 and %3 are sizes.</extracomment>
+            <translation>Makakakuha ang %1 ng %2 para sa sarili nito, at %3 para sa mga file mo.</translation>
+        </message>
+        <message>
+            <source>%1 gets the whole disk. %2 and every file on it are erased.</source>
+            <extracomment>%1 is Wild OS, %2 the other system (Windows).</extracomment>
+            <translation>Mapupunta sa %1 ang buong disk. Buburahin ang %2 at ang bawat file na nasa loob nito.</translation>
+        </message>
+        <message>
+            <source>%1 gets the whole disk. The other systems and every file on them are erased.</source>
+            <translation>Mapupunta sa %1 ang buong disk. Buburahin ang iba pang system at ang bawat file na nasa mga ito.</translation>
+        </message>
+        <message>
+            <source>%1 keeps %2 and uses %3 today.</source>
+            <extracomment>%1 is the other system (Windows), %2 and %3 are sizes.</extracomment>
+            <translation>Mananatili sa %1 ang %2 at %3 ang ginagamit nito ngayon.</translation>
+        </message>
+        <message>
+            <source>%1 needs %2. Give it more room.</source>
+            <translation>Kailangan ng %1 ang %2. Bigyan ito ng mas malaking espasyo.</translation>
+        </message>
+        <message>
+            <source>Choose partitions and what each is for. For experienced users.</source>
+            <translation>Piliin ang mga partition at kung para saan ang bawat isa. Para sa mga bihasang user.</translation>
+        </message>
+        <message>
+            <source>Everything on the disk is erased, the %1 already on it and your files included.</source>
+            <translation>Buburahin ang lahat ng nasa disk, kasama ang naroon na (%1) at ang mga file mo.</translation>
+        </message>
+        <message>
+            <source>Everything on the disk is erased.</source>
+            <translation>Buburahin ang lahat ng nasa disk.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased, including %1 and every file and program on it. Copy anything you want to keep first.</source>
+            <translation>Buburahin ang lahat ng nasa disk na ito, kasama ang %1 at ang bawat file at program na nasa loob nito. Kopyahin muna ang anumang gusto mong panatilihin.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased, including %1 and the %2 of files and programs on it. Copy anything you want to keep first.</source>
+            <translation>Buburahin ang lahat ng nasa disk na ito, kasama ang %1 at ang %2 ng mga file at program na nasa loob nito. Kopyahin muna ang anumang gusto mong panatilihin.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased.</source>
+            <translation>Buburahin ang lahat ng nasa disk na ito.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased. Copy anything you want to keep first.</source>
+            <translation>Buburahin ang lahat ng nasa disk na ito. Kopyahin muna ang anumang gusto mong panatilihin.</translation>
+        </message>
+        <message>
+            <source>Half each</source>
+            <extracomment>Both systems get half of the disk. One of three choices side by side, so keep it short.</extracomment>
+            <translation>Tig-kalahati</translation>
+        </message>
+        <message>
+            <source>How much should %1 get?</source>
+            <translation>Gaano kalaki ang mapupunta sa %1?</translation>
+        </message>
+        <message>
+            <source>Keep %1 and add %2</source>
+            <extracomment>%1 is the other system (Windows), %2 is Wild OS.</extracomment>
+            <translation>Panatilihin ang %1 at idagdag ang %2</translation>
+        </message>
+        <message>
+            <source>Keep the other systems and add %1</source>
+            <translation>Panatilihin ang iba pang system at idagdag ang %1</translation>
+        </message>
+        <message>
+            <source>Not available until Windows has 40 GB free. See This PC.</source>
+            <translation>Hindi available hangga't walang 40 GB na libre ang Windows. Tingnan ang Itong PC.</translation>
+        </message>
+        <message>
+            <source>Not available until the Windows settings on This PC are changed.</source>
+            <translation>Hindi available hangga't hindi nababago ang mga setting ng Windows na nasa Itong PC.</translation>
+        </message>
+        <message>
+            <source>Nothing is erased.</source>
+            <translation>Walang buburahin.</translation>
+        </message>
+        <message>
+            <source>Recommended, %1</source>
+            <extracomment>%1 is a size. One of three choices side by side, so keep it short.</extracomment>
+            <translation>Inirerekomenda, %1</translation>
+        </message>
+        <message>
+            <source>Set up disks yourself</source>
+            <translation>Ikaw ang mag-set up ng mga disk</translation>
+        </message>
+        <message>
+            <source>Smallest, %1</source>
+            <extracomment>%1 is a size. One of three choices side by side, so keep it short.</extracomment>
+            <translation>Pinakamaliit, %1</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with %2 on it.</source>
+            <extracomment>%1 is a size, %2 the other system (Windows).</extracomment>
+            <translation>May isang %1 na disk ang PC na ito at nandoon ang %2.</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with no other system on it.</source>
+            <translation>May isang %1 na disk ang PC na ito at walang ibang system doon.</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with other systems on it.</source>
+            <translation>May isang %1 na disk ang PC na ito at may iba pang system doon.</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with %2 on it.</source>
+            <extracomment>%1 is a size, %2 the other system (Windows).</extracomment>
+            <translation>Isa itong %1 na disk at nandito ang %2.</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with no other system on it.</source>
+            <translation>Isa itong %1 na disk at walang ibang system dito.</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with other systems on it.</source>
+            <translation>Isa itong %1 na disk at may iba pang system dito.</translation>
+        </message>
+        <message>
+            <source>Use the whole disk</source>
+            <translation>Gamitin ang buong disk</translation>
+        </message>
+        <message>
+            <source>You pick which to use each time the PC starts. Nothing is erased.</source>
+            <translation>Pipiliin mo kung alin ang gagamitin tuwing magsisimula ang PC. Walang buburahin.</translation>
         </message>
     </context>
     <context>
@@ -245,11 +293,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>%1 MB</translation>
         </message>
         <message>
-            <source>%1, %2. Nothing changes until you press Install.</source>
-            <extracomment>%1 is the name of a disk, %2 its size. Install is the button's word, as in the footer.</extracomment>
-            <translation>%1, %2. Walang magbabago hangga't hindi mo pinipindot ang I-install.</translation>
-        </message>
-        <message>
             <source>%1, encrypted</source>
             <extracomment>%1 is a file system such as Btrfs.</extracomment>
             <translation>%1, naka-encrypt</translation>
@@ -264,10 +307,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>&lt;b&gt;Buburahin: %1.&lt;/b&gt;</translation>
         </message>
         <message>
-            <source>&lt;b&gt;Will erase: nothing.&lt;/b&gt;</source>
-            <translation>&lt;b&gt;Buburahin: wala.&lt;/b&gt;</translation>
-        </message>
-        <message>
             <source>Add partition</source>
             <translation>Magdagdag ng partition</translation>
         </message>
@@ -278,10 +317,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Choose what it is for</source>
             <translation>Piliin kung para saan ito</translation>
-        </message>
-        <message>
-            <source>Choose what this partition is for.</source>
-            <translation>Piliin kung para saan ang partition na ito.</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -327,17 +362,9 @@ The installer will quit and all changes will be lost.</source>
             <translation>Bagong partition</translation>
         </message>
         <message>
-            <source>No partition picked</source>
-            <translation>Walang napiling partition</translation>
-        </message>
-        <message>
             <source>Other partition (%1)</source>
             <extracomment>%1 is a file system such as ext4.</extracomment>
             <translation>Ibang partition (%1)</translation>
-        </message>
-        <message>
-            <source>Pick a partition in the list or on the map, or add one in free space.</source>
-            <translation>Pumili ng partition sa listahan o sa mapa, o magdagdag ng isa sa libreng espasyo.</translation>
         </message>
         <message>
             <source>Set up disks yourself</source>
@@ -359,11 +386,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Undo all changes</source>
             <translation>I-undo ang lahat ng pagbabago</translation>
-        </message>
-        <message>
-            <source>Use for</source>
-            <extracomment>The heading over a partition's roles: Wild OS system, Your files, Swap and so on.</extracomment>
-            <translation>Gamitin para sa</translation>
         </message>
         <message>
             <source>Uses the same password as the system</source>
@@ -397,10 +419,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>Mananatili ang Windows at ang mga file nito sa dati nitong kalagayan.</translation>
         </message>
         <message>
-            <source>Windows and its files. To make room beside it, go back and choose Install alongside Windows, or delete it here to erase it.</source>
-            <translation>Ang Windows at ang mga file nito. Para gumawa ng espasyo sa tabi nito, bumalik at piliin ang I-install katabi ng Windows, o tanggalin ito rito para burahin ito.</translation>
-        </message>
-        <message>
             <source>Windows data</source>
             <translation>Data ng Windows</translation>
         </message>
@@ -419,10 +437,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Wipes what is on it and starts afresh</source>
             <translation>Binubura ang laman nito at nagsisimula nang panibago</translation>
-        </message>
-        <message>
-            <source>Your files</source>
-            <translation>Mga file mo</translation>
         </message>
         <message>
             <source>Your files (Home)</source>
@@ -454,12 +468,69 @@ The installer will quit and all changes will be lost.</source>
             <source>used when memory is full, encrypted</source>
             <translation>ginagamit kapag puno na ang memory, naka-encrypt</translation>
         </message>
-    </context>
-    <context>
-        <name>DiskMapView</name>
+        <message>
+            <source>%1 used</source>
+            <extracomment>%1 is a size. How full a part of the disk is.</extracomment>
+            <translation>%1 ang nagamit</translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <extracomment>%1 is the size of a part of the disk, %2 what is on it, such as "NTFS, encrypted" or "148 GB used".</extracomment>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>Choose what each part of the disk is for.</source>
+            <translation>Piliin kung para saan ang bawat bahagi ng disk.</translation>
+        </message>
+        <message>
+            <source>Choose what the new partition is for.</source>
+            <translation>Piliin kung para saan ang bagong partition.</translation>
+        </message>
         <message>
             <source>Free space</source>
             <translation>Libreng espasyo</translation>
+        </message>
+        <message>
+            <source>Keep as it is</source>
+            <extracomment>On a part of the disk this install leaves alone.</extracomment>
+            <translation>Panatilihin kung ano ito</translation>
+        </message>
+        <message>
+            <source>New</source>
+            <extracomment>On a partition that this install will make.</extracomment>
+            <translation>Bago</translation>
+        </message>
+        <message>
+            <source>Pick one part of the disk for the Wild OS system.</source>
+            <translation>Pumili ng isang bahagi ng disk para sa system ng Wild OS.</translation>
+        </message>
+        <message>
+            <source>Size in GB</source>
+            <translation>Laki sa GB</translation>
+        </message>
+        <message>
+            <source>Use %1 for</source>
+            <extracomment>The name of a menu, for a screen reader. %1 is a part of the disk such as Free space.</extracomment>
+            <translation>Gamitin ang %1 para sa</translation>
+        </message>
+        <message>
+            <source>Wild OS wants %1 for its system. This works, but it may fill up.</source>
+            <translation>Gusto ng Wild OS ng %1 para sa system nito. Gagana ito, pero baka mapuno.</translation>
+        </message>
+        <message numerus="yes">
+            <source>Will erase nothing, and create %n new partition(s).</source>
+            <translation>
+                <numerusform>Walang buburahin, at gagawa ng %n bagong partition.</numerusform>
+                <numerusform>Walang buburahin, at gagawa ng %n bagong partition.</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Will erase nothing.</source>
+            <translation>Walang buburahin.</translation>
+        </message>
+        <message>
+            <source>Windows and its files. To make room beside it, go back and choose Keep Windows and add Wild OS, or delete it here to erase it.</source>
+            <translation>Ang Windows at ang mga file nito. Para magkaroon ng lugar sa tabi nito, bumalik at piliin ang Panatilihin ang Windows at idagdag ang Wild OS, o tanggalin ito rito para burahin ito.</translation>
         </message>
     </context>
     <context>
@@ -485,7 +556,7 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>HelpWindow</name>
+        <name>HelpPanel</name>
         <message>
             <source>Help with installing</source>
             <translation>Tulong sa pag-install</translation>
@@ -495,20 +566,28 @@ The installer will quit and all changes will be lost.</source>
             <translation>Mga 10 minuto ang pag-install. Walang magbabago sa disk mo hangga't hindi mo pinipindot ang I-install sa huling hakbang, kaya puwede ka munang tumingin-tingin.</translation>
         </message>
         <message>
-            <source>Before we start</source>
-            <translation>Bago tayo magsimula</translation>
-        </message>
-        <message>
-            <source>Checks this computer. Amber cards are Windows settings to change in Windows before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
-            <translation>Sinusuri ang computer na ito. Ang mga dilaw na card ay mga setting na kailangang baguhin sa Windows bago makatabi rito ang Wild OS. Hindi kailangan ang alinman sa mga ito kung papalitan ang Windows.</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>Keyboard</translation>
+            <source>Language and keyboard</source>
+            <translation>Wika at keyboard</translation>
         </message>
         <message>
             <source>Pick the layout printed on your keys and try it in the box. It matters for the disk password, which you type before anything else loads.</source>
             <translation>Piliin ang layout na nakasulat sa mga key mo at subukan ito sa kahon. Mahalaga ito para sa password ng disk, na tina-type mo bago mag-load ang anumang iba pa.</translation>
+        </message>
+        <message>
+            <source>This PC</source>
+            <translation>Itong PC</translation>
+        </message>
+        <message>
+            <source>Checks this computer. An amber mark is a setting to change in Windows before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
+            <translation>Sinusuri ang computer na ito. Ang kulay-ambar na marka ay setting na babaguhin sa Windows bago mailagay ang Wild OS sa tabi nito. Hindi kailangan ang alinman sa mga ito kung papalitan ang Windows.</translation>
+        </message>
+        <message>
+            <source>Your setup</source>
+            <translation>Ang setup mo</translation>
+        </message>
+        <message>
+            <source>A few questions about how you will use this PC. Anything you skip can be set up later in Settings.</source>
+            <translation>Ilang tanong tungkol sa kung paano mo gagamitin ang PC na ito. Puwedeng i-set up sa Mga Setting sa ibang pagkakataon ang anumang lalaktawan mo.</translation>
         </message>
         <message>
             <source>Where to install</source>
@@ -519,48 +598,96 @@ The installer will quit and all changes will be lost.</source>
             <translation>Panatilihin ang Windows at paghatian ang disk, palitan ito, o ikaw mismo ang mag-set up ng mga partition.</translation>
         </message>
         <message>
-            <source>Encryption</source>
-            <translation>Pag-encrypt</translation>
+            <source>Disk password</source>
+            <translation>Password ng disk</translation>
         </message>
         <message>
-            <source>Your disk password locks everything when the computer is off. The recovery key is a spare way in, in case you forget the password.</source>
-            <translation>Nila-lock ng password ng disk ang lahat kapag naka-off ang computer. Ang recovery key ay reserbang paraan ng pagpasok, sakaling makalimutan mo ang password.</translation>
+            <source>Locks everything when the computer is off. The recovery key is a spare way in, in case you forget it.</source>
+            <translation>Nila-lock ang lahat kapag naka-off ang computer. Ang recovery key ay reserbang paraan para makapasok, sakaling makalimutan mo ang password.</translation>
         </message>
         <message>
             <source>Afterwards</source>
             <translation>Pagkatapos</translation>
         </message>
         <message>
-            <source>When the computer restarts, Wild OS asks for your name and account, Wi-Fi and where you are, and can bring your files across from Windows.</source>
-            <translation>Kapag nag-restart ang computer, itatanong ng Wild OS ang pangalan at account mo, ang Wi-Fi at kung nasaan ka, at maaari nitong dalhin ang mga file mo mula sa Windows.</translation>
+            <source>When the computer restarts, Wild OS asks for your region, Wi-Fi and account, and can bring your files across from Windows.</source>
+            <translation>Kapag nag-restart ang computer, itatanong ng Wild OS ang iyong rehiyon, Wi-Fi at account, at puwede nitong dalhin ang mga file mo mula sa Windows.</translation>
         </message>
         <message>
             <source>Which one is right for me?</source>
             <translation>Alin ang tama para sa akin?</translation>
         </message>
         <message>
-            <source>Install alongside Windows</source>
-            <translation>I-install katabi ng Windows</translation>
+            <source>Keep Windows and add Wild OS</source>
+            <translation>Panatilihin ang Windows at idagdag ang Wild OS</translation>
         </message>
         <message>
             <source>Best if you still need Windows now and then. Both stay on the disk, and each time you switch on you pick which one starts. Windows keeps its files, and the space you give Wild OS comes from Windows' free space.</source>
             <translation>Pinakamainam kung kailangan mo pa rin ang Windows paminsan-minsan. Parehong mananatili sa disk ang dalawa, at tuwing bubuksan mo ang computer ay pipiliin mo kung alin ang magsisimula. Mananatili sa Windows ang mga file nito, at ang espasyong ibibigay mo sa Wild OS ay galing sa libreng espasyo ng Windows.</translation>
         </message>
         <message>
-            <source>Replace Windows</source>
-            <translation>Palitan ang Windows</translation>
+            <source>Replace Windows with Wild OS</source>
+            <translation>Palitan ng Wild OS ang Windows</translation>
         </message>
         <message>
             <source>Best if you are done with Windows. Everything on the disk is erased, so copy your files to a USB drive or online storage first. Wild OS gets the whole disk.</source>
             <translation>Pinakamainam kung hindi mo na kailangan ang Windows. Buburahin ang lahat ng nasa disk, kaya kopyahin muna ang mga file mo sa USB drive o online storage. Mapupunta sa Wild OS ang buong disk.</translation>
         </message>
         <message>
-            <source>Something else</source>
-            <translation>Iba pang opsyon</translation>
+            <source>Set up disks yourself</source>
+            <translation>Ikaw ang mag-set up ng mga disk</translation>
         </message>
         <message>
             <source>For people who know partitions: decide what each part of the disk is for, its size and whether it is encrypted.</source>
             <translation>Para sa mga nakakaalam ng mga partition: ikaw ang magpapasya kung para saan ang bawat bahagi ng disk, ang laki nito at kung naka-encrypt ito.</translation>
+        </message>
+        <message>
+            <source>Turning on virtualisation</source>
+            <translation>Pag-on ng virtualization</translation>
+        </message>
+        <message>
+            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
+            <translation>Tumatakbo ang mga Windows program sa isang kopya ng Windows na nangangailangan ng virtualization ng processor. Setting ito sa firmware ng PC, ang menu na ipinapakita nito bago magsimula ang anuman. Walang ibang nababago kapag in-on ito.</translation>
+        </message>
+        <message>
+            <source>What it is called</source>
+            <translation>Ano ang tawag dito</translation>
+        </message>
+        <message>
+            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
+            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V o SVM Mode. Karaniwang nasa ilalim ito ng Advanced, CPU Configuration o Security.</translation>
+        </message>
+        <message>
+            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
+            <translation>I-restart ang computer. Habang nagsisimula ito, pindutin ang key na ipinapakita nito para sa Setup o BIOS, kadalasan F2, Delete, F10 o Esc.</translation>
+        </message>
+        <message>
+            <source>Find the virtualisation setting and set it to Enabled.</source>
+            <translation>Hanapin ang setting ng virtualization at itakda ito sa Enabled.</translation>
+        </message>
+        <message>
+            <source>Save and exit, usually with F10, and start this installer again.</source>
+            <translation>I-save at lumabas, karaniwang gamit ang F10, at simulan muli ang installer na ito.</translation>
+        </message>
+        <message>
+            <source>Starting the installer in UEFI mode</source>
+            <translation>Pagsisimula ng installer sa UEFI mode</translation>
+        </message>
+        <message>
+            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
+            <translation>Sinimulan ang installer na ito sa lumang paraan, ang legacy BIOS mode. Maayos na nai-install ang Wild OS nang ganoon, pero kailangan ng mga larong may anti-cheat ng PC na sinimulan sa makabagong paraan, ang UEFI, na may Secure Boot.</translation>
+        </message>
+        <message>
+            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
+            <translation>I-restart ang computer nang nakasaksak ang USB stick. Habang nagsisimula ito, pindutin ang key para sa boot menu, kadalasan F12, F11, F8 o Esc.</translation>
+        </message>
+        <message>
+            <source>Pick the USB stick's entry that starts with UEFI.</source>
+            <translation>Piliin ang entry ng USB stick na nagsisimula sa UEFI.</translation>
+        </message>
+        <message>
+            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
+            <translation>Kung walang UEFI entry, buksan ang mga setting ng firmware (kadalasan F2 o Delete), i-off ang suporta sa CSM o Legacy, i-save at subukang muli.</translation>
         </message>
         <message>
             <source>Pausing BitLocker in Windows</source>
@@ -687,64 +814,12 @@ The installer will quit and all changes will be lost.</source>
             <translation>Mas mabilis nang kaunti ang pagsisimula, pero mababasa ng sinumang may hawak ng computer mo ang mga file mo.</translation>
         </message>
         <message>
-            <source>Got it</source>
-            <translation>Nakuha ko</translation>
+            <source>The installer's log</source>
+            <translation>Ang log ng installer</translation>
         </message>
         <message>
-            <source>Your setup</source>
-            <translation>Ang setup mo</translation>
-        </message>
-        <message>
-            <source>A few questions about how you will use this PC. Each yes adds a screen with the details. Anything you skip can be set up later in Settings.</source>
-            <translation>Ilang tanong tungkol sa kung paano mo gagamitin ang PC na ito. Bawat Oo ay may idinaragdag na screen para sa mga detalye. Puwedeng i-set up mamaya sa Mga Setting ang anumang lalaktawan mo.</translation>
-        </message>
-        <message>
-            <source>Turning on virtualisation</source>
-            <translation>Pag-on ng virtualization</translation>
-        </message>
-        <message>
-            <source>Windows programs run in a copy of Windows that needs the processor's virtualisation. It is a setting in the PC's firmware, the menu it shows before anything starts. Turning it on changes nothing else.</source>
-            <translation>Tumatakbo ang mga Windows program sa isang kopya ng Windows na nangangailangan ng virtualization ng processor. Setting ito sa firmware ng PC, ang menu na ipinapakita nito bago magsimula ang anuman. Walang ibang nababago kapag in-on ito.</translation>
-        </message>
-        <message>
-            <source>What it is called</source>
-            <translation>Ano ang tawag dito</translation>
-        </message>
-        <message>
-            <source>Intel VT-x, Intel Virtualization Technology, AMD-V or SVM Mode. It is usually under Advanced, CPU Configuration or Security.</source>
-            <translation>Intel VT-x, Intel Virtualization Technology, AMD-V o SVM Mode. Karaniwang nasa ilalim ito ng Advanced, CPU Configuration o Security.</translation>
-        </message>
-        <message>
-            <source>Restart the computer. As it starts, press the key it shows for Setup or BIOS: often F2, Delete, F10 or Esc.</source>
-            <translation>I-restart ang computer. Habang nagsisimula ito, pindutin ang key na ipinapakita nito para sa Setup o BIOS, kadalasan F2, Delete, F10 o Esc.</translation>
-        </message>
-        <message>
-            <source>Find the virtualisation setting and set it to Enabled.</source>
-            <translation>Hanapin ang setting ng virtualization at itakda ito sa Enabled.</translation>
-        </message>
-        <message>
-            <source>Save and exit, usually with F10, and start this installer again.</source>
-            <translation>I-save at lumabas, karaniwang gamit ang F10, at simulan muli ang installer na ito.</translation>
-        </message>
-        <message>
-            <source>Starting the installer in UEFI mode</source>
-            <translation>Pagsisimula ng installer sa UEFI mode</translation>
-        </message>
-        <message>
-            <source>This installer was started the old way, legacy BIOS mode. Wild OS installs fine like that, but games with anti-cheat need a PC started the modern way, UEFI, with Secure Boot.</source>
-            <translation>Sinimulan ang installer na ito sa lumang paraan, ang legacy BIOS mode. Maayos na nai-install ang Wild OS nang ganoon, pero kailangan ng mga larong may anti-cheat ng PC na sinimulan sa makabagong paraan, ang UEFI, na may Secure Boot.</translation>
-        </message>
-        <message>
-            <source>Restart the computer with the USB stick in. As it starts, press the key for the boot menu: often F12, F11, F8 or Esc.</source>
-            <translation>I-restart ang computer nang nakasaksak ang USB stick. Habang nagsisimula ito, pindutin ang key para sa boot menu, kadalasan F12, F11, F8 o Esc.</translation>
-        </message>
-        <message>
-            <source>Pick the USB stick's entry that starts with UEFI.</source>
-            <translation>Piliin ang entry ng USB stick na nagsisimula sa UEFI.</translation>
-        </message>
-        <message>
-            <source>If there is no UEFI entry, open the firmware settings (often F2 or Delete), turn off CSM or Legacy support, save and try again.</source>
-            <translation>Kung walang UEFI entry, buksan ang mga setting ng firmware (kadalasan F2 o Delete), i-off ang suporta sa CSM o Legacy, i-save at subukang muli.</translation>
+            <source>Close</source>
+            <translation>Isara</translation>
         </message>
     </context>
     <context>
@@ -792,25 +867,6 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>LanguageWindow</name>
-        <message>
-            <source>Choose your language</source>
-            <translation>Piliin ang wika mo</translation>
-        </message>
-        <message>
-            <source>Search languages</source>
-            <translation>Maghanap ng wika</translation>
-        </message>
-        <message>
-            <source>No language matches "%1"</source>
-            <translation>Walang wikang tumutugma sa “%1”</translation>
-        </message>
-        <message>
-            <source>Done</source>
-            <translation>Tapos na</translation>
-        </message>
-    </context>
-    <context>
         <name>LicenceWindow</name>
         <message>
             <source>GNU General Public License</source>
@@ -846,24 +902,16 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>PartitionRowsView</name>
-        <message>
-            <source>Keep as is</source>
-            <extracomment>On a partition this install leaves alone.</extracomment>
-            <translation>Panatilihin</translation>
-        </message>
-        <message>
-            <source>New</source>
-            <extracomment>On a partition that this install will make.</extracomment>
-            <translation>Bago</translation>
-        </message>
-    </context>
-    <context>
         <name>PartitionSplitterWidget</name>
         <message>
             <source>%1 GB</source>
             <extracomment>A size. GB as people write it: Go in French, for instance.</extracomment>
             <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>Space kept for %1</source>
+            <extracomment>The name of a slider, for a screen reader. %1 is the other system (Windows).</extracomment>
+            <translation>Espasyong nakalaan sa %1</translation>
         </message>
     </context>
     <context>
@@ -969,15 +1017,10 @@ Walang output mula sa command.</translation>
         </message>
     </context>
     <context>
-        <name>WSwitch</name>
+        <name>WCheck</name>
         <message>
-            <source>On</source>
-            <extracomment>The state of a switch.</extracomment>
-            <translation>Naka-on</translation>
-        </message>
-        <message>
-            <source>Off</source>
-            <translation>Naka-off</translation>
+            <source>Show me how</source>
+            <translation>Ipakita kung paano</translation>
         </message>
     </context>
     <context>
@@ -987,40 +1030,8 @@ Walang output mula sa command.</translation>
             <translation>Wala pang nagbabago sa PC na ito.</translation>
         </message>
         <message>
-            <source>You can still replace Windows completely without changing anything.</source>
-            <translation>Puwede mo pa ring palitan nang buo ang Windows nang walang anumang binabago.</translation>
-        </message>
-        <message>
-            <source>You can add more layouts later in Settings.</source>
-            <translation>Puwede kang magdagdag ng iba pang layout sa Mga Setting mamaya.</translation>
-        </message>
-        <message>
-            <source>Every partition must have a role before you can continue.</source>
-            <translation>Kailangang may papel ang bawat partition bago ka makapagpatuloy.</translation>
-        </message>
-        <message>
-            <source>Nothing changes on your disk until you press Install on the last step.</source>
-            <translation>Walang magbabago sa disk mo hangga't hindi mo pinipindot ang I-install sa huling hakbang.</translation>
-        </message>
-        <message>
-            <source>You will create your account after the restart.</source>
-            <translation>Gagawin mo ang account mo pagkatapos ng pag-restart.</translation>
-        </message>
-        <message>
             <source>Nothing has changed yet.</source>
             <translation>Wala pang nagbabago.</translation>
-        </message>
-        <message>
-            <source>Windows stays exactly as it was. You will choose which to start each time you switch on.</source>
-            <translation>Mananatili ang Windows sa mismong dati nitong kalagayan. Pipiliin mo kung alin ang sisimulan tuwing bubuksan mo ang computer.</translation>
-        </message>
-        <message>
-            <source>Your other system stays exactly as it was. You will choose which to start each time you switch on.</source>
-            <translation>Mananatili ang iba mong system sa mismong dati nitong kalagayan. Pipiliin mo kung alin ang sisimulan tuwing bubuksan mo ang computer.</translation>
-        </message>
-        <message>
-            <source>Keep this computer switched on until the install finishes.</source>
-            <translation>Panatilihing naka-on ang computer na ito hanggang matapos ang pag-install.</translation>
         </message>
         <message>
             <source>Checking</source>
@@ -1030,10 +1041,6 @@ Walang output mula sa command.</translation>
         <message>
             <source>Check again</source>
             <translation>Suriin muli</translation>
-        </message>
-        <message>
-            <source>Quit</source>
-            <translation>Umalis</translation>
         </message>
         <message>
             <source>Back</source>
@@ -1056,51 +1063,51 @@ Walang output mula sa command.</translation>
             <translation>Isara ang installer</translation>
         </message>
         <message>
-            <source>Accept Microsoft's licence terms to set Windows up straight after install.</source>
-            <translation>Tanggapin ang mga tuntunin sa lisensya ng Microsoft para ma-set up ang Windows pagkatapos mismo ng pag-install.</translation>
+            <source>You can still replace Windows without changing these.</source>
+            <translation>Puwede mo pa ring palitan ang Windows nang hindi binabago ang mga ito.</translation>
         </message>
         <message>
-            <source>Later, this is under Settings, Windows apps.</source>
-            <translation>Sa susunod, nasa Mga Setting ito, sa Mga Windows app.</translation>
+            <source>Accept Microsoft's terms to set Windows up straight after install.</source>
+            <translation>Tanggapin ang mga tuntunin ng Microsoft para ma-set up ang Windows pagkatapos mismo ng pag-install.</translation>
         </message>
         <message>
-            <source>Later, this is under Settings, Gaming.</source>
-            <translation>Sa susunod, nasa Mga Setting ito, sa Paglalaro.</translation>
+            <source>Later, this is in Settings under Windows apps.</source>
+            <translation>Sa susunod, nasa Mga Setting ito sa ilalim ng Mga Windows app.</translation>
         </message>
         <message>
-            <source>Later, these are in the Store, under Wild OS.</source>
-            <translation>Sa susunod, nasa Store ang mga ito, sa ilalim ng Wild OS.</translation>
+            <source>Later, this is in Settings under Gaming.</source>
+            <translation>Sa susunod, nasa Mga Setting ito sa ilalim ng Paglalaro.</translation>
         </message>
         <message>
-            <source>Anything you skip can be set up later in Settings.</source>
-            <translation>Puwedeng i-set up mamaya sa Mga Setting ang anumang lalaktawan mo.</translation>
+            <source>Later, these are in the Store.</source>
+            <translation>Sa susunod, nasa Store ang mga ito.</translation>
         </message>
         <message>
-            <source>Choose how Wild OS should run to continue.</source>
-            <translation>Piliin kung paano dapat tumakbo ang Wild OS para makapagpatuloy.</translation>
+            <source>Nothing changes on your disk until the last step.</source>
+            <translation>Walang magbabago sa disk mo hanggang sa huling hakbang.</translation>
+        </message>
+        <message>
+            <source>You create your account after the restart.</source>
+            <translation>Gagawin mo ang account mo pagkatapos mag-restart.</translation>
+        </message>
+        <message>
+            <source>You can leave it running and come back.</source>
+            <translation>Puwede mo itong iwang tumatakbo at balikan.</translation>
+        </message>
+        <message>
+            <source>Save the key or write it down to carry on.</source>
+            <translation>I-save ang key o isulat ito para magpatuloy.</translation>
+        </message>
+        <message>
+            <source>Start over</source>
+            <translation>Magsimula ulit</translation>
         </message>
     </context>
     <context>
         <name>calamares-sidebar</name>
         <message>
-            <source>Licence</source>
-            <translation>Lisensya</translation>
-        </message>
-        <message>
-            <source>Before we start</source>
-            <translation>Bago tayo magsimula</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>Keyboard</translation>
-        </message>
-        <message>
             <source>Where to install</source>
             <translation>Saan i-install</translation>
-        </message>
-        <message>
-            <source>Encryption</source>
-            <translation>Pag-encrypt</translation>
         </message>
         <message>
             <source>Install</source>
@@ -1142,183 +1149,143 @@ Walang output mula sa command.</translation>
             <source>Apps</source>
             <translation>Mga App</translation>
         </message>
+        <message>
+            <source>Questions</source>
+            <translation>Mga Tanong</translation>
+        </message>
+        <message>
+            <source>Language and keyboard</source>
+            <translation>Wika at keyboard</translation>
+        </message>
+        <message>
+            <source>Terms</source>
+            <translation>Mga Tuntunin</translation>
+        </message>
+        <message>
+            <source>This PC</source>
+            <translation>Itong PC</translation>
+        </message>
+        <message>
+            <source>Disk password</source>
+            <translation>Password ng disk</translation>
+        </message>
     </context>
     <context>
         <name>check-computer</name>
         <message>
             <source>Windows is using BitLocker</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Gumagamit ng BitLocker ang Windows</translation>
         </message>
         <message>
-            <source>BitLocker is Windows' own drive encryption. To make room for Wild OS we need to resize the Windows drive, which BitLocker blocks. Pause it in Windows for one restart; Windows switches it back on afterwards.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Ang BitLocker ang sariling drive encryption ng Windows. Para gumawa ng espasyo para sa Wild OS, kailangan naming baguhin ang laki ng drive ng Windows, na hinaharangan ng BitLocker. I-pause ito sa Windows para sa isang pag-restart; ino-on itong muli ng Windows pagkatapos.</translation>
-        </message>
-        <message>
-            <source>Restart into Windows and open Settings</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Mag-restart papunta sa Windows at buksan ang Mga Setting</translation>
-        </message>
-        <message>
-            <source>Go to Privacy and security, then Device encryption (or search "Manage BitLocker")</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Pumunta sa Privacy at seguridad, pagkatapos ay sa Pag-encrypt ng device (o hanapin ang “Manage BitLocker”)</translation>
-        </message>
-        <message>
-            <source>Choose Suspend protection, then restart back into this installer</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Piliin ang Suspend protection, pagkatapos ay mag-restart pabalik sa installer na ito</translation>
-        </message>
-        <message>
             <source>Windows Fast Startup is on</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Naka-on ang Fast Startup ng Windows</translation>
         </message>
         <message>
-            <source>This Windows setting keeps Windows half-asleep, which can damage files you open from both systems. Turning it off makes Windows start a few seconds slower.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Pinananatili ng setting na ito na parang kalahating tulog ang Windows, na maaaring makasira sa mga file na binubuksan mo mula sa parehong system. Kapag in-off ito, mas mabagal nang ilang segundo ang pagsisimula ng Windows.</translation>
-        </message>
-        <message>
-            <source>In Windows, open Control Panel, then Power Options</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Sa Windows, buksan ang Control Panel, pagkatapos ang Power Options</translation>
-        </message>
-        <message>
-            <source>Choose "Choose what the power buttons do"</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Piliin ang “Choose what the power buttons do”</translation>
-        </message>
-        <message>
-            <source>Untick "Turn on fast startup" and save</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Alisin ang tsek sa “Turn on fast startup” at i-save</translation>
-        </message>
-        <message>
             <source>Secure Boot is on</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Naka-on ang Secure Boot</translation>
         </message>
         <message>
-            <source>Wild OS works with Secure Boot, so you can leave it on.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Gumagana ang Wild OS kasama ng Secure Boot, kaya puwede mo itong iwang naka-on.</translation>
-        </message>
-        <message>
             <source>Running on battery</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Tumatakbo sa baterya</translation>
         </message>
         <message>
             <source>Plug the computer in before you install. If the battery runs out halfway, Wild OS will not start.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>Isaksak ang computer bago ka mag-install. Kung maubos ang baterya sa kalagitnaan, hindi magsisimula ang Wild OS.</translation>
         </message>
         <message>
             <source>Plugged in</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Nakasaksak</translation>
         </message>
         <message>
-            <source>Keep it plugged in until setup finishes.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Panatilihin itong nakasaksak hanggang matapos ang pag-set up.</translation>
-        </message>
-        <message>
             <source>Windows did not shut down fully</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Hindi ganap na nag-shut down ang Windows</translation>
         </message>
         <message>
-            <source>The Windows drive was left in the middle of something, so it is not safe to resize it yet. Shutting Windows down properly sorts this out.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
-            <translation>Naiwan ang drive ng Windows sa gitna ng isang gawain, kaya hindi pa ligtas na baguhin ang laki nito. Maaayos ito kapag na-shut down nang maayos ang Windows.</translation>
-        </message>
-        <message>
-            <source>Start Windows and sign in</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Simulan ang Windows at mag-sign in</translation>
-        </message>
-        <message>
-            <source>Hold Shift while you choose Shut down</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Pindutin nang matagal ang Shift habang pinipili ang I-shut down</translation>
-        </message>
-        <message>
-            <source>Start this installer again</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Simulan muli ang installer na ito</translation>
-        </message>
-        <message>
             <source>Enough space</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Sapat ang espasyo</translation>
         </message>
         <message>
             <source>%1 GB free on Windows (C:). Wild OS needs 40 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>%1 GB ang libre sa Windows (C:). Kailangan ng Wild OS ng 40 GB.</translation>
         </message>
         <message>
             <source>Secure Boot is off</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Naka-off ang Secure Boot</translation>
         </message>
         <message>
             <source>Wild OS works either way. You don't need to change it.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>Gumagana ang Wild OS naka-on man ito o naka-off. Hindi mo ito kailangang baguhin.</translation>
         </message>
         <message>
-            <source>This computer starts in legacy BIOS mode</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
-            <translation>Nagsisimula ang computer na ito sa legacy BIOS mode</translation>
-        </message>
-        <message>
             <source>Wild OS installs this way too. There is nothing to change.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>Nai-install din ang Wild OS sa ganitong paraan. Walang kailangang baguhin.</translation>
         </message>
         <message>
             <source>Windows (C:) is nearly full</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Halos puno na ang Windows (C:)</translation>
         </message>
         <message>
             <source>Windows has %1 GB free. Wild OS needs 40 GB of it to sit alongside Windows.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>May %1 GB na libre ang Windows. Kailangan ng Wild OS ang 40 GB nito para makatabi ang Windows.</translation>
         </message>
         <message>
-            <source>In Windows, open Settings, then System, then Storage</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Sa Windows, buksan ang Mga Setting, pagkatapos ang System, pagkatapos ang Storage</translation>
-        </message>
-        <message>
-            <source>Use Cleanup recommendations, or move big files to another drive</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Gamitin ang Mga rekomendasyon sa paglilinis, o ilipat ang malalaking file sa ibang drive</translation>
-        </message>
-        <message>
-            <source>Restart into this installer when there is 45 GB free</source>
-            <extracomment>A step to follow in Windows. Name its buttons and settings as Windows does in your language.</extracomment>
-            <translation>Mag-restart papunta sa installer na ito kapag may 45 GB nang libre</translation>
-        </message>
-        <message>
             <source>Your %1 GB disk has room. Wild OS needs 40 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>May espasyo ang %1 GB na disk mo. Kailangan ng Wild OS ng 40 GB.</translation>
         </message>
         <message>
             <source>Not enough space</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Hindi sapat ang espasyo</translation>
         </message>
         <message>
             <source>Wild OS needs a disk of at least 40 GB. The biggest one here has %1 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>Kailangan ng Wild OS ng disk na hindi bababa sa 40 GB. %1 GB ang pinakamalaki rito.</translation>
+        </message>
+        <message>
+            <source>Windows' own drive encryption. Suspend it in Windows so its drive can be made smaller.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Ang sariling pag-encrypt ng drive ng Windows. I-suspend ito sa Windows para mapaliit ang drive nito.</translation>
+        </message>
+        <message>
+            <source>It keeps Windows half asleep, which can damage files opened from another system.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Pinananatili nitong medyo tulog ang Windows, na puwedeng makasira sa mga file na binuksan mula sa ibang system.</translation>
+        </message>
+        <message>
+            <source>Wild OS works with it, so leave it on.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Gumagana ang Wild OS kasama nito, kaya hayaan itong naka-on.</translation>
+        </message>
+        <message>
+            <source>Keep it plugged in until the install finishes.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Panatilihin itong nakasaksak hanggang matapos ang pag-install.</translation>
+        </message>
+        <message>
+            <source>Its drive is still marked as in use, so it can't be made smaller yet. Shut Windows down properly first.</source>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
+            <translation>Nakamarka pa ring ginagamit ang drive nito, kaya hindi pa ito mapapaliit. I-shut down muna nang maayos ang Windows.</translation>
+        </message>
+        <message>
+            <source>This PC starts in legacy BIOS mode</source>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
+            <translation>Nagsisimula ang PC na ito sa legacy BIOS mode</translation>
         </message>
     </context>
     <context>
@@ -1328,16 +1295,8 @@ Walang output mula sa command.</translation>
             <translation>Protektahan ang mga file mo</translation>
         </message>
         <message>
-            <source>Wild OS encrypts the whole of its disk space. You will type this password each time the computer starts, before anything else loads.</source>
-            <translation>Ine-encrypt ng Wild OS ang kabuuan ng espasyo nito sa disk. Ita-type mo ang password na ito tuwing magsisimula ang computer, bago mag-load ang anumang iba pa.</translation>
-        </message>
-        <message>
             <source>Disk password</source>
             <translation>Password ng disk</translation>
-        </message>
-        <message>
-            <source>Use at least 8 characters</source>
-            <translation>Gumamit ng hindi bababa sa 8 character</translation>
         </message>
         <message>
             <source>Too short</source>
@@ -1381,24 +1340,40 @@ Walang output mula sa command.</translation>
             <translation>Gumawa ng recovery key</translation>
         </message>
         <message>
-            <source>A one-off code to save or write down, in case you ever forget the password. Recommended.</source>
-            <translation>Isang beses lang ginagawang code na ise-save o isusulat, sakaling makalimutan mo ang password. Inirerekomenda.</translation>
+            <source>Wild OS locks its part of the disk with a password you type each time the PC starts.</source>
+            <translation>Nila-lock ng Wild OS ang bahagi nito sa disk gamit ang password na ita-type mo tuwing magsisimula ang PC.</translation>
         </message>
         <message>
-            <source>Don't encrypt</source>
-            <translation>Huwag i-encrypt</translation>
+            <source>Encrypt this disk</source>
+            <translation>I-encrypt ang disk na ito</translation>
         </message>
         <message>
-            <source>Faster to start, but anyone who gets hold of this computer or its disk can read your files. Not recommended.</source>
-            <translation>Mas mabilis magsimula, pero mababasa ng sinumang makakuha sa computer na ito o sa disk nito ang mga file mo. Hindi inirerekomenda.</translation>
+            <source>Recommended. Without the password, nobody can read what is on it.</source>
+            <translation>Inirerekomenda. Kung wala ang password, walang makakabasa sa laman nito.</translation>
         </message>
         <message>
-            <source>Your files will not be encrypted. Anyone who has this computer, or takes its disk out, can read them.</source>
-            <translation>Hindi mae-encrypt ang mga file mo. Mababasa ang mga ito ng sinumang may hawak ng computer na ito, o ng sinumang magtanggal ng disk nito.</translation>
+            <source>Anyone who has this PC, or takes its disk out, can read your files.</source>
+            <translation>Mababasa ang mga file mo ng sinumang may hawak ng PC na ito, o ng sinumang magtanggal ng disk nito.</translation>
         </message>
         <message>
-            <source>If you lose both the password and the recovery key, nobody can get your files back, not even us. That's what keeps them safe.</source>
-            <translation>Kung mawala mo pareho ang password at ang recovery key, walang makakabawi sa mga file mo, kahit kami. Iyan ang nagpapanatiling ligtas sa mga ito.</translation>
+            <source>Use at least 8 characters.</source>
+            <translation>Gumamit ng kahit 8 character.</translation>
+        </message>
+        <message>
+            <source>A spare way in if you forget the password. You save it or write it down at the end.</source>
+            <translation>Reserbang paraan para makapasok kung makalimutan mo ang password. Ise-save o isusulat mo ito sa dulo.</translation>
+        </message>
+        <message>
+            <source>If you lose both the password and the recovery key, nobody can get your files back, not even us.</source>
+            <translation>Kung mawala mo pareho ang password at ang recovery key, walang makakabawi sa mga file mo, kahit kami.</translation>
+        </message>
+        <message>
+            <source>If you lose the password, nobody can get your files back, not even us.</source>
+            <translation>Kung mawala mo ang password, walang makakabawi sa mga file mo, kahit kami.</translation>
+        </message>
+        <message>
+            <source>You can't turn encryption on later without installing again.</source>
+            <translation>Hindi mo mao-on ang pag-encrypt sa ibang pagkakataon nang hindi muling nag-i-install.</translation>
         </message>
     </context>
     <context>
@@ -1408,24 +1383,8 @@ Walang output mula sa command.</translation>
             <translation>Naka-install na ang Wild OS</translation>
         </message>
         <message>
-            <source>Restart now. Next you'll create your account and join Wi-Fi.</source>
-            <translation>I-restart ngayon. Susunod, gagawin mo ang account mo at kokonekta ka sa Wi-Fi.</translation>
-        </message>
-        <message>
-            <source>Remove the USB stick, then restart. Next you'll create your account, join Wi-Fi and bring your files across.</source>
-            <translation>Alisin ang USB stick, pagkatapos ay mag-restart. Susunod, gagawin mo ang account mo, kokonekta ka sa Wi-Fi at dadalhin mo ang mga file mo.</translation>
-        </message>
-        <message>
-            <source>Remove the USB stick, then restart. Next you'll create your account and join Wi-Fi.</source>
-            <translation>Alisin ang USB stick, pagkatapos ay mag-restart. Susunod, gagawin mo ang account mo at kokonekta ka sa Wi-Fi.</translation>
-        </message>
-        <message>
             <source>Your recovery key</source>
             <translation>Ang recovery key mo</translation>
-        </message>
-        <message>
-            <source>It unlocks the disk if you forget your disk password. This is the only time it is shown, and it is not kept on this computer.</source>
-            <translation>Ina-unlock nito ang disk kung makalimutan mo ang password ng disk. Ngayon lang ito ipapakita, at hindi ito itinatago sa computer na ito.</translation>
         </message>
         <message>
             <source>Save to a USB stick</source>
@@ -1436,42 +1395,8 @@ Walang output mula sa command.</translation>
             <translation>Naisulat ko na</translation>
         </message>
         <message>
-            <source>Plug in a USB stick, then press Look again.</source>
-            <translation>Magsaksak ng USB stick, pagkatapos ay pindutin ang Maghanap muli.</translation>
-        </message>
-        <message>
-            <source>Save it on:</source>
-            <extracomment>Followed by a button for each USB drive.</extracomment>
-            <translation>I-save ito sa:</translation>
-        </message>
-        <message>
-            <source>%1 (%2)</source>
-            <extracomment>The name of a USB drive and its size.</extracomment>
-            <translation>%1 (%2)</translation>
-        </message>
-        <message>
             <source>Look again</source>
             <translation>Maghanap muli</translation>
-        </message>
-        <message>
-            <source>Cancel</source>
-            <translation>Kanselahin</translation>
-        </message>
-        <message>
-            <source>When the computer starts you'll see a menu to choose Wild OS or Windows.</source>
-            <translation>Kapag nagsimula ang computer, makakakita ka ng menu para piliin ang Wild OS o Windows.</translation>
-        </message>
-        <message>
-            <source>When the computer starts you'll see a menu to choose Wild OS or your other system.</source>
-            <translation>Kapag nagsimula ang computer, makakakita ka ng menu para piliin ang Wild OS o ang iba mong system.</translation>
-        </message>
-        <message>
-            <source>You wrote down your recovery key. Keep it somewhere other than this computer.</source>
-            <translation>Isinulat mo ang recovery key mo. Itago ito sa ibang lugar, hindi sa computer na ito.</translation>
-        </message>
-        <message>
-            <source>Your recovery key was saved. Keep it somewhere other than this computer.</source>
-            <translation>Na-save ang recovery key mo. Itago ito sa ibang lugar, hindi sa computer na ito.</translation>
         </message>
         <message>
             <source>The recovery key could not be added, so only your disk password unlocks the disk.</source>
@@ -1482,12 +1407,109 @@ Walang output mula sa command.</translation>
             <translation>Hindi natapos ang pag-install</translation>
         </message>
         <message>
-            <source>Something went wrong partway through. The details below show where it stopped.</source>
-            <translation>Nagkaproblema sa kalagitnaan. Ipinapakita ng mga detalye sa ibaba kung saan ito huminto.</translation>
+            <source>One thing before you restart. Keep this key somewhere other than this PC.</source>
+            <translation>Isang bagay bago ka mag-restart. Itago ang key na ito sa ibang lugar, hindi sa PC na ito.</translation>
         </message>
         <message>
-            <source>A full log is saved as installation.log in the live session's Home folder.</source>
-            <translation>Naka-save ang buong log bilang installation.log sa Home folder ng live session.</translation>
+            <source>Restart now. Next you create your account and join Wi-Fi.</source>
+            <translation>Mag-restart na. Susunod, gagawin mo ang account mo at kokonekta ka sa Wi-Fi.</translation>
+        </message>
+        <message>
+            <source>Take the USB stick out, then restart. Next you create your account, join Wi-Fi and bring your files across.</source>
+            <translation>Alisin ang USB stick, pagkatapos ay mag-restart. Susunod, gagawin mo ang account mo, kokonekta ka sa Wi-Fi at dadalhin mo ang mga file mo.</translation>
+        </message>
+        <message>
+            <source>Take the USB stick out, then restart. Next you create your account and join Wi-Fi.</source>
+            <translation>Alisin ang USB stick, pagkatapos ay mag-restart. Susunod, gagawin mo ang account mo at kokonekta ka sa Wi-Fi.</translation>
+        </message>
+        <message>
+            <source>It unlocks the disk if you forget your password. This is the only time it is shown.</source>
+            <translation>Ina-unlock nito ang disk kung makalimutan mo ang password mo. Ngayon lang ito ipapakita.</translation>
+        </message>
+        <message>
+            <source>%1, plugged in</source>
+            <extracomment>Beside the name of a USB stick. %1 is its size.</extracomment>
+            <translation>%1, nakasaksak</translation>
+        </message>
+        <message>
+            <source>Save here</source>
+            <translation>I-save dito</translation>
+        </message>
+        <message>
+            <source>No USB stick found</source>
+            <translation>Walang nakitang USB stick</translation>
+        </message>
+        <message>
+            <source>Plug one in, other than the one Wild OS is on, then press Look again.</source>
+            <translation>Magsaksak ng USB stick na iba sa kinalalagyan ng Wild OS, pagkatapos ay pindutin ang Maghanap muli.</translation>
+        </message>
+        <message>
+            <source>You wrote down your recovery key.</source>
+            <translation>Isinulat mo ang recovery key mo.</translation>
+        </message>
+        <message>
+            <source>Your recovery key was saved to the USB stick.</source>
+            <translation>Na-save sa USB stick ang recovery key mo.</translation>
+        </message>
+        <message>
+            <source>When the PC starts, a menu lets you choose Wild OS or Windows.</source>
+            <translation>Kapag nagsimula ang PC, may menu kung saan mapipili mo ang Wild OS o Windows.</translation>
+        </message>
+        <message>
+            <source>When the PC starts, a menu lets you choose Wild OS or your other system.</source>
+            <translation>Kapag nagsimula ang PC, may menu kung saan mapipili mo ang Wild OS o ang isa mo pang system.</translation>
+        </message>
+        <message>
+            <source>It stopped while preparing the disk. Nothing was added to the start-up menu.</source>
+            <translation>Huminto ito habang inihahanda ang disk. Walang naidagdag sa menu sa start-up.</translation>
+        </message>
+        <message>
+            <source>It stopped while locking the disk with your password. Nothing was added to the start-up menu.</source>
+            <translation>Huminto ito habang nila-lock ang disk gamit ang password mo. Walang naidagdag sa menu sa start-up.</translation>
+        </message>
+        <message>
+            <source>It stopped while copying system files. Nothing was added to the start-up menu.</source>
+            <translation>Huminto ito habang kinokopya ang mga system file. Walang naidagdag sa menu sa start-up.</translation>
+        </message>
+        <message>
+            <source>It stopped while applying your choices. Nothing was added to the start-up menu.</source>
+            <translation>Huminto ito habang inilalapat ang mga pinili mo. Walang naidagdag sa menu sa start-up.</translation>
+        </message>
+        <message>
+            <source>It stopped while setting up the start-up menu.</source>
+            <translation>Huminto ito habang sine-set up ang menu sa start-up.</translation>
+        </message>
+        <message>
+            <source>What went wrong</source>
+            <translation>Ano ang nangyaring mali</translation>
+        </message>
+        <message>
+            <source>What to try</source>
+            <translation>Ano ang puwedeng subukan</translation>
+        </message>
+        <message>
+            <source>Use a different USB port, or make the stick again on another computer, then start over.</source>
+            <translation>Gumamit ng ibang USB port, o gawin ulit ang stick sa ibang computer, pagkatapos ay magsimula ulit.</translation>
+        </message>
+        <message>
+            <source>Start over. If it stops in the same place, ask for help at wildos.io and send the log.</source>
+            <translation>Magsimula ulit. Kung huminto ito sa parehong lugar, humingi ng tulong sa wildos.io at ipadala ang log.</translation>
+        </message>
+        <message>
+            <source>Full details</source>
+            <translation>Buong detalye</translation>
+        </message>
+        <message>
+            <source>Saved as installation.log in the Home folder of this session.</source>
+            <translation>Naka-save bilang installation.log sa Home folder ng session na ito.</translation>
+        </message>
+        <message>
+            <source>The log says what the installer did, step by step.</source>
+            <translation>Sinasabi ng log kung ano ang ginawa ng installer, hakbang-hakbang.</translation>
+        </message>
+        <message>
+            <source>Open the log</source>
+            <translation>Buksan ang log</translation>
         </message>
     </context>
     <context>
@@ -1549,41 +1571,49 @@ Walang output mula sa command.</translation>
     <context>
         <name>keyboardq</name>
         <message>
-            <source>Choose your keyboard</source>
-            <translation>Piliin ang keyboard mo</translation>
-        </message>
-        <message>
-            <source>We picked this from your language. Try typing below to check it matches the keys on your keyboard.</source>
-            <translation>Pinili namin ito batay sa wika mo. Subukang mag-type sa ibaba para tingnan kung tugma ito sa mga key ng keyboard mo.</translation>
-        </message>
-        <message>
-            <source>Detected from your language</source>
-            <translation>Natukoy mula sa wika mo</translation>
-        </message>
-        <message>
-            <source>For Apple keyboards</source>
-            <translation>Para sa mga Apple keyboard</translation>
-        </message>
-        <message>
             <source>Search layouts</source>
             <translation>Maghanap ng layout</translation>
-        </message>
-        <message>
-            <source>Search keyboard layouts</source>
-            <translation>Maghanap ng layout ng keyboard</translation>
         </message>
         <message>
             <source>No layout matches "%1"</source>
             <translation>Walang layout na tumutugma sa “%1”</translation>
         </message>
         <message>
-            <source>Try it</source>
-            <translation>Subukan</translation>
+            <source>Choose your language and keyboard</source>
+            <translation>Piliin ang wika at keyboard mo</translation>
         </message>
         <message>
-            <source>Type here, for example %1</source>
+            <source>Wild OS uses these from now on, and after it is installed.</source>
+            <translation>Ito na ang gagamitin ng Wild OS mula ngayon, at pagkatapos itong ma-install.</translation>
+        </message>
+        <message>
+            <source>Language</source>
+            <translation>Wika</translation>
+        </message>
+        <message>
+            <source>Search languages</source>
+            <translation>Maghanap ng wika</translation>
+        </message>
+        <message>
+            <source>No language matches "%1"</source>
+            <translation>Walang wikang tumutugma sa “%1”</translation>
+        </message>
+        <message>
+            <source>Keyboard</source>
+            <translation>Keyboard</translation>
+        </message>
+        <message>
+            <source>Try your keys</source>
+            <translation>Subukan ang mga key mo</translation>
+        </message>
+        <message>
+            <source>Type a few letters and symbols, for example %1</source>
             <extracomment>%1 is a few characters whose keys differ between layouts.</extracomment>
-            <translation>Mag-type dito, halimbawa %1</translation>
+            <translation>Mag-type ng ilang titik at simbolo, halimbawa %1</translation>
+        </message>
+        <message>
+            <source>Your disk password is typed with this keyboard, so check the symbols you use in it.</source>
+            <translation>Sa keyboard na ito ita-type ang password ng disk mo, kaya tingnan ang mga simbolong ginagamit mo rito.</translation>
         </message>
     </context>
     <context>
@@ -1593,21 +1623,8 @@ Walang output mula sa command.</translation>
             <translation>Malayang software, walang warranty</translation>
         </message>
         <message>
-            <source>Wild OS is free and open source. Please read what that means before you install it.</source>
-            <translation>Malaya at open source ang Wild OS. Pakibasa kung ano ang ibig sabihin nito bago mo ito i-install.</translation>
-        </message>
-        <message>
-            <source>Language, %1</source>
-            <extracomment>Read out by a screen reader for the button that changes the language; %1 is the one in use.</extracomment>
-            <translation>Wika, %1</translation>
-        </message>
-        <message>
             <source>Yours to use, copy, change and share</source>
             <translation>Malaya mong gamitin, kopyahin, baguhin at ibahagi</translation>
-        </message>
-        <message>
-            <source>Wild OS is released under the GNU General Public License, version 3 or later. There is no fee and no account.</source>
-            <translation>Inilalabas ang Wild OS sa ilalim ng GNU General Public License, bersyon 3 o mas bago. Walang bayad at walang account.</translation>
         </message>
         <message>
             <source>It comes as it is, with no warranty</source>
@@ -1622,10 +1639,6 @@ Walang output mula sa command.</translation>
             <translation>Walang pananagutan ang mga gumagawa nito</translation>
         </message>
         <message>
-            <source>If something goes wrong, including lost files, lost work or a PC that will not start, the Wild OS project and its contributors are not responsible, as far as the law allows.</source>
-            <translation>Kung may magkaproblema, kasama ang mga nawalang file, nawalang trabaho o PC na ayaw magsimula, walang pananagutan ang proyekto ng Wild OS at ang mga contributor nito, hanggang sa pinapahintulutan ng batas.</translation>
-        </message>
-        <message>
             <source>Back up before you carry on</source>
             <translation>Mag-back up bago ka magpatuloy</translation>
         </message>
@@ -1638,12 +1651,24 @@ Walang output mula sa command.</translation>
             <translation>Basahin ang buong lisensya</translation>
         </message>
         <message>
-            <source>Other software keeps its own terms: Brave, hardware drivers and anything you add from the Store. Windows mode needs your own Windows licence and Microsoft's terms.</source>
-            <translation>May sariling mga tuntunin ang ibang software: ang Brave, mga hardware driver at anumang idinaragdag mo mula sa Store. Kailangan ng Windows mode ang sarili mong lisensya ng Windows at ang mga tuntunin ng Microsoft.</translation>
+            <source>Wild OS is free and open source. Here is what that means before you install it.</source>
+            <translation>Libre at open source ang Wild OS. Narito ang ibig sabihin niyan bago mo ito i-install.</translation>
         </message>
         <message>
-            <source>I have read this. I accept that Wild OS comes with no warranty and that I install it at my own risk.</source>
-            <translation>Nabasa ko ito. Tinatanggap ko na walang warranty ang Wild OS at na ini-install ko ito sa sarili kong panganib.</translation>
+            <source>Released under the GNU General Public License, version 3 or later. No fee and no account.</source>
+            <translation>Inilalabas sa ilalim ng GNU General Public License, bersyon 3 o mas bago. Walang bayad at walang account.</translation>
+        </message>
+        <message>
+            <source>If files or work are lost or a PC will not start, the project and its contributors are not responsible, as far as the law allows.</source>
+            <translation>Kung may mawalang mga file o gawa o may PC na hindi magsimula, walang pananagutan ang proyekto at ang mga contributor nito, hanggang sa pinapayagan ng batas.</translation>
+        </message>
+        <message>
+            <source>I accept that Wild OS comes with no warranty and that I install it at my own risk.</source>
+            <translation>Tinatanggap ko na walang warranty ang Wild OS at na ini-install ko ito sa sarili kong panganib.</translation>
+        </message>
+        <message>
+            <source>Other software keeps its own terms: Brave, hardware drivers and anything you add from the Store. Windows programs need your own Windows licence and Microsoft's terms.</source>
+            <translation>May sariling mga tuntunin ang ibang software: ang Brave, mga driver ng hardware at anumang idaragdag mo mula sa Store. Kailangan ng mga Windows program ang sarili mong lisensya ng Windows at ang mga tuntunin ng Microsoft.</translation>
         </message>
     </context>
     <context>
@@ -1685,10 +1710,6 @@ Walang output mula sa command.</translation>
             <translation>Mga App</translation>
         </message>
         <message>
-            <source>A few questions. Any answer can be changed later in Settings.</source>
-            <translation>Ilang tanong lang. Puwedeng baguhin mamaya sa Mga Setting ang anumang sagot.</translation>
-        </message>
-        <message>
             <source>A real copy of Windows runs out of sight. Its programs appear in Start like any other app.</source>
             <translation>Tumatakbo nang hindi nakikita ang isang totoong kopya ng Windows. Lumalabas sa Start ang mga program nito gaya ng ibang app.</translation>
         </message>
@@ -1697,24 +1718,12 @@ Walang output mula sa command.</translation>
             <translation>Piliin kung saan galing ang mga laro mo. Ini-install ng Wild OS ang mga iyon at ino-on ang mga kailangan nila.</translation>
         </message>
         <message>
-            <source>Untick anything you don't want. It all stays in the Store.</source>
-            <translation>Alisan ng check ang anumang ayaw mo. Mananatili ang lahat ng ito sa Store.</translation>
-        </message>
-        <message>
             <source>Do you want to run Windows programs?</source>
             <translation>Gusto mo bang magpatakbo ng mga Windows program?</translation>
         </message>
         <message>
-            <source>Microsoft Office and other Windows programs open beside your other apps, using a real copy of Windows kept in the background.</source>
-            <translation>Bumubukas ang Microsoft Office at iba pang Windows program sa tabi ng iba mong app, gamit ang isang totoong kopya ng Windows na nasa background.</translation>
-        </message>
-        <message>
             <source>This PC has %1 GB of memory and this needs 8 GB, so it can't be turned on here.</source>
             <translation>May %1 GB na memory ang PC na ito at 8 GB ang kailangan nito, kaya hindi ito ma-o-on dito.</translation>
-        </message>
-        <message>
-            <source>Takes about 45 GB of disk, 8 GB of memory and a Windows 11 Pro licence.</source>
-            <translation>Kailangan ng humigit-kumulang 45 GB sa disk, 8 GB na memory at lisensya ng Windows 11 Pro.</translation>
         </message>
         <message>
             <source>Do you want to play games?</source>
@@ -1725,36 +1734,12 @@ Walang output mula sa command.</translation>
             <translation>Inihahanda ang PC na ito para sa Steam. Tumatakbo rito ang karamihan ng mga laro sa Windows kahit walang Windows.</translation>
         </message>
         <message>
-            <source>Takes a few minutes after install, plus disk space for the games.</source>
-            <translation>Tumatagal nang ilang minuto pagkatapos ng pag-install, at kailangan din ng espasyo sa disk para sa mga laro.</translation>
-        </message>
-        <message>
-            <source>Do you want the Wild OS apps?</source>
-            <translation>Gusto mo ba ang mga app ng Wild OS?</translation>
-        </message>
-        <message>
-            <source>Wild OS comes with its own office apps: Write for documents, Tables for spreadsheets and Slides for presentations, plus Mail, Calendar and Notes. Music, Videos, PDF and Capture come either way.</source>
-            <translation>May sariling mga office app ang Wild OS: Write para sa mga dokumento, Tables para sa mga spreadsheet at Slides para sa mga presentasyon, at mayroon ding Mail, Kalendaryo at Mga Tala. Kasama ang Musika, Mga Video, PDF at Capture anuman ang piliin mo.</translation>
-        </message>
-        <message>
-            <source>Yes, all of them</source>
-            <translation>Oo, lahat</translation>
-        </message>
-        <message>
             <source>Let me choose</source>
             <translation>Ako ang pipili</translation>
         </message>
         <message>
-            <source>No, keep it bare</source>
-            <translation>Hindi, simple lang</translation>
-        </message>
-        <message>
             <source>Which browser do you want?</source>
             <translation>Aling browser ang gusto mo?</translation>
-        </message>
-        <message>
-            <source>Brave is built in and blocks adverts and trackers. Any other is installed when you first sign in and becomes your default.</source>
-            <translation>Built-in ang Brave at bina-block nito ang mga ad at tracker. Ini-install ang ibang browser sa una mong pag-sign in at iyon ang magiging default mo.</translation>
         </message>
         <message>
             <source>How should Wild OS run?</source>
@@ -1801,10 +1786,6 @@ Walang output mula sa command.</translation>
             <translation>Naka-off sa firmware ng PC na ito. Kailangan muna itong i-on, at isang minuto lang ito.</translation>
         </message>
         <message>
-            <source>Show me how</source>
-            <translation>Ipakita kung paano</translation>
-        </message>
-        <message>
             <source>Windows licence</source>
             <translation>Lisensya ng Windows</translation>
         </message>
@@ -1819,18 +1800,6 @@ Walang output mula sa command.</translation>
         <message>
             <source>This PC came with a Windows licence, so it is used. If it is for Windows Home, you will be asked for a Windows 11 Pro key during setup.</source>
             <translation>May kasamang lisensya ng Windows ang PC na ito, kaya iyon ang gagamitin. Kung para sa Windows Home ito, hihingan ka ng key ng Windows 11 Pro habang nagse-set up.</translation>
-        </message>
-        <message>
-            <source>No Windows licence was found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
-            <translation>Walang nakitang lisensya ng Windows sa PC na ito. Hihingan ka ng key ng Windows 11 Pro habang nagse-set up.</translation>
-        </message>
-        <message>
-            <source>Disk space</source>
-            <translation>Espasyo sa disk</translation>
-        </message>
-        <message>
-            <source>About 45 GB, so give Wild OS at least 85 GB when you choose where to install.</source>
-            <translation>Mga 45 GB, kaya bigyan ang Wild OS ng hindi bababa sa 85 GB kapag pinili mo kung saan ito i-install.</translation>
         </message>
         <message>
             <source>Your choices</source>
@@ -1865,20 +1834,8 @@ Walang output mula sa command.</translation>
             <translation>Sisimulan ko ito mamaya</translation>
         </message>
         <message>
-            <source>I accept Microsoft's licence terms for Windows 11</source>
-            <translation>Tinatanggap ko ang mga tuntunin sa lisensya ng Microsoft para sa Windows 11</translation>
-        </message>
-        <message>
             <source>I accept Microsoft's licence terms for %1</source>
             <translation>Tinatanggap ko ang mga tuntunin sa lisensya ng Microsoft para sa %1</translation>
-        </message>
-        <message>
-            <source>Where do you get your games?</source>
-            <translation>Saan mo kinukuha ang mga laro mo?</translation>
-        </message>
-        <message>
-            <source>Steam</source>
-            <translation>Steam</translation>
         </message>
         <message>
             <source>The biggest store. Most Windows games on it run here as they are.</source>
@@ -1893,14 +1850,6 @@ Walang output mula sa command.</translation>
             <translation>Parehong nasa iisang lugar, sa pamamagitan ng Heroic app.</translation>
         </message>
         <message>
-            <source>Do you play online games with anti-cheat?</source>
-            <translation>Naglalaro ka ba ng mga online game na may anti-cheat?</translation>
-        </message>
-        <message>
-            <source>Some multiplayer games only start on a PC that can prove it hasn't been tampered with. Saying yes gets this PC ready for them.</source>
-            <translation>May mga multiplayer na laro na nagsisimula lang sa PC na kayang patunayang hindi ito pinakialaman. Kapag Oo ang sagot mo, ihahanda ang PC na ito para sa mga iyon.</translation>
-        </message>
-        <message>
             <source>Started the modern way</source>
             <translation>Sinimulan sa makabagong paraan</translation>
         </message>
@@ -1911,10 +1860,6 @@ Walang output mula sa command.</translation>
         <message>
             <source>This installer was started in UEFI mode.</source>
             <translation>Sinimulan ang installer na ito sa UEFI mode.</translation>
-        </message>
-        <message>
-            <source>This installer was started in legacy mode, where anti-cheat can never work. Restart it in UEFI mode first.</source>
-            <translation>Sinimulan ang installer na ito sa legacy mode, kung saan hindi kailanman gagana ang anti-cheat. I-restart muna ito sa UEFI mode.</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -1937,16 +1882,98 @@ Walang output mula sa command.</translation>
             <translation>Kailangan ng mga larong ito ng TPM 2.0 chip at wala nito ang PC na ito.</translation>
         </message>
         <message>
-            <source>Turned on for you: 32-bit support, which Steam and many games need.</source>
-            <translation>In-on para sa iyo: suporta sa 32-bit, na kailangan ng Steam at ng maraming laro.</translation>
-        </message>
-        <message>
             <source>No</source>
             <translation>Hindi</translation>
         </message>
         <message>
             <source>Yes</source>
             <translation>Oo</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Mga Dokumento</translation>
+        </message>
+        <message>
+            <source>Spreadsheets</source>
+            <translation>Mga Spreadsheet</translation>
+        </message>
+        <message>
+            <source>Presentations</source>
+            <translation>Mga Presentasyon</translation>
+        </message>
+        <message>
+            <source>Email, events, people and tasks</source>
+            <translation>Email, mga event, mga tao at mga gawain</translation>
+        </message>
+        <message>
+            <source>Quick notes and lists</source>
+            <translation>Mabilisang tala at mga listahan</translation>
+        </message>
+        <message>
+            <source>Five questions. Any answer can be changed later in Settings.</source>
+            <translation>Limang tanong. Mababago ang anumang sagot sa Mga Setting sa ibang pagkakataon.</translation>
+        </message>
+        <message>
+            <source>Turn off anything you don't want. It all stays in the Store.</source>
+            <translation>I-off ang anumang ayaw mo. Mananatili ang lahat ng ito sa Store.</translation>
+        </message>
+        <message>
+            <source>Such as Microsoft Office, using a real copy of Windows in the background. Takes 45 GB of disk and a Windows 11 Pro licence.</source>
+            <translation>Gaya ng Microsoft Office, gamit ang isang totoong kopya ng Windows sa background. Kailangan ng 45 GB sa disk at lisensya ng Windows 11 Pro.</translation>
+        </message>
+        <message>
+            <source>Do you want the Wild OS office apps?</source>
+            <translation>Gusto mo ba ang mga office app ng Wild OS?</translation>
+        </message>
+        <message>
+            <source>Write, Tables, Slides, Mail and Calendar, and Notes. Music, Videos, PDF and Capture come either way.</source>
+            <translation>Write, Tables, Slides, Mail at Kalendaryo, at Mga Tala. Kasama pa rin ang Musika, Mga Video, PDF at Capture alinman ang piliin mo.</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <extracomment>The choices beside "Do you want the Wild OS office apps?"</extracomment>
+            <translation>Lahat</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <extracomment>One of the choices beside "Do you want the Wild OS office apps?"</extracomment>
+            <translation>Wala</translation>
+        </message>
+        <message>
+            <source>Brave is built in and blocks adverts and trackers.</source>
+            <translation>Built-in ang Brave at bina-block nito ang mga ad at tracker.</translation>
+        </message>
+        <message>
+            <source>%1 is installed when you first sign in and becomes your default.</source>
+            <translation>Ini-install ang %1 sa una mong pag-sign in at iyon ang magiging default mo.</translation>
+        </message>
+        <message>
+            <source>None found on this PC. You will be asked for a Windows 11 Pro key during setup.</source>
+            <translation>Walang nakita sa PC na ito. Hihingan ka ng key ng Windows 11 Pro habang nagse-set up.</translation>
+        </message>
+        <message>
+            <source>Read Microsoft's terms</source>
+            <translation>Basahin ang mga tuntunin ng Microsoft</translation>
+        </message>
+        <message>
+            <source>Online games with anti-cheat</source>
+            <translation>Mga online game na may anti-cheat</translation>
+        </message>
+        <message>
+            <source>Some only start on a PC that can prove it hasn't been tampered with. This gets it ready for them.</source>
+            <translation>May mga laro na nagsisimula lang sa PC na kayang patunayang hindi ito pinakialaman. Inihahanda nito ang PC mo para sa mga iyon.</translation>
+        </message>
+        <message>
+            <source>Can this PC do anti-cheat?</source>
+            <translation>Kaya ba ng PC na ito ang anti-cheat?</translation>
+        </message>
+        <message>
+            <source>Anti-cheat can never work in legacy mode. Restart the installer in UEFI mode first.</source>
+            <translation>Hindi kailanman gagana ang anti-cheat sa legacy mode. I-restart muna ang installer sa UEFI mode.</translation>
+        </message>
+        <message>
+            <source>32-bit support, which Steam and many games need, is turned on for you.</source>
+            <translation>Naka-on na para sa iyo ang suporta sa 32-bit, na kailangan ng Steam at ng maraming laro.</translation>
         </message>
     </context>
     <context>
@@ -1977,12 +2004,8 @@ Walang output mula sa command.</translation>
         </message>
         <message>
             <source>Settings</source>
-            <extracomment>A step of the install, not the Settings app: the keyboard, language and time zone.</extracomment>
+            <extracomment>A step of the install, not the Settings app: the language, keyboard and the answers given.</extracomment>
             <translation>Mga Setting</translation>
-        </message>
-        <message>
-            <source>Applying your keyboard, language and time zone</source>
-            <translation>Inilalapat ang keyboard, wika at time zone mo</translation>
         </message>
         <message>
             <source>Start-up menu</source>
@@ -2035,46 +2058,6 @@ Walang output mula sa command.</translation>
             <translation>Progreso ng pag-install</translation>
         </message>
         <message>
-            <source>While you wait</source>
-            <translation>Habang naghihintay ka</translation>
-        </message>
-        <message>
-            <source>Secure by default</source>
-            <translation>Ligtas sa simula pa lang</translation>
-        </message>
-        <message>
-            <source>Your disk is encrypted, and app confinement and kernel hardening are on before you ever sign in.</source>
-            <translation>Naka-encrypt ang disk mo, at naka-on na ang app confinement at kernel hardening bago ka pa man mag-sign in.</translation>
-        </message>
-        <message>
-            <source>App confinement and kernel hardening are on before you ever sign in. There is nothing to set up.</source>
-            <translation>Naka-on na ang app confinement at kernel hardening bago ka pa man mag-sign in. Wala nang kailangang i-set up.</translation>
-        </message>
-        <message>
-            <source>Runs Windows apps</source>
-            <translation>Nagpapatakbo ng mga Windows app</translation>
-        </message>
-        <message>
-            <source>Double-click a Windows installer and Wild OS builds a sandbox for it.</source>
-            <translation>Mag-double click ng Windows installer at gagawa ang Wild OS ng sandbox para dito.</translation>
-        </message>
-        <message>
-            <source>Your files come too</source>
-            <translation>Kasama rin ang mga file mo</translation>
-        </message>
-        <message>
-            <source>After the restart you can copy documents, photos and bookmarks across from Windows.</source>
-            <translation>Pagkatapos ng pag-restart, puwede mong kopyahin ang mga dokumento, larawan at bookmark mula sa Windows.</translation>
-        </message>
-        <message>
-            <source>After the restart you can bring documents, photos and bookmarks across from a USB drive or your old computer.</source>
-            <translation>Pagkatapos ng pag-restart, puwede mong dalhin ang mga dokumento, larawan at bookmark mula sa USB drive o sa luma mong computer.</translation>
-        </message>
-        <message>
-            <source>What's happening</source>
-            <translation>Ano ang nangyayari</translation>
-        </message>
-        <message>
             <source>Off</source>
             <extracomment>Under the "Encryption" step of the install: it was skipped.</extracomment>
             <translation>Naka-off</translation>
@@ -2099,17 +2082,40 @@ Walang output mula sa command.</translation>
             <extracomment>Under the step that comes after the one the install is at.</extracomment>
             <translation>Susunod</translation>
         </message>
+        <message>
+            <source>Applying your language, keyboard and choices</source>
+            <translation>Inilalapat ang wika, keyboard at mga pinili mo</translation>
+        </message>
+        <message>
+            <source>Everything starts here</source>
+            <translation>Dito nagsisimula ang lahat</translation>
+        </message>
+        <message>
+            <source>Press the Windows key and type. Start finds apps, files and settings on this PC, and nothing you type leaves it.</source>
+            <translation>Pindutin ang Windows key at mag-type. Hinahanap ng Start ang mga app, file at setting sa PC na ito, at walang tina-type mo ang lumalabas dito.</translation>
+        </message>
+        <message>
+            <source>Mail and calendar, built in</source>
+            <translation>Mail at kalendaryo, built-in na</translation>
+        </message>
+        <message>
+            <source>Add your email accounts once and your messages, events and people are together.</source>
+            <translation>Idagdag nang isang beses ang mga email account mo at magkakasama na ang mga mensahe, event at tao mo.</translation>
+        </message>
+        <message>
+            <source>Open the files you have</source>
+            <translation>Buksan ang mga file na mayroon ka</translation>
+        </message>
+        <message>
+            <source>Tables, Write and Slides open and save Excel, Word and PowerPoint files.</source>
+            <translation>Binubuksan at sine-save ng Tables, Write at Slides ang mga file ng Excel, Word at PowerPoint.</translation>
+        </message>
     </context>
     <context>
         <name>summaryq</name>
         <message>
-            <source>this disk, %1</source>
-            <extracomment>Takes the place of %1 in "Alongside Windows on %1", "In place of Windows on %1", "The whole of %1" and "Partitions you set up on %1". Its own %1 is a size such as 500 GB.</extracomment>
-            <translation>disk na ito, %1</translation>
-        </message>
-        <message>
             <source>%1, %2</source>
-            <extracomment>The name of a disk and its size. It takes the place of %1 in "Alongside Windows on %1" and the like.</extracomment>
+            <extracomment>The name of a disk and its size.</extracomment>
             <translation>%1, %2</translation>
         </message>
         <message>
@@ -2117,17 +2123,9 @@ Walang output mula sa command.</translation>
             <translation>Handa nang mag-install</translation>
         </message>
         <message>
-            <source>Check everything below. This is the last step before anything on your disk changes.</source>
-            <translation>Tingnan ang lahat ng nasa ibaba. Ito ang huling hakbang bago may magbago sa disk mo.</translation>
-        </message>
-        <message>
             <source>%1 GB</source>
             <extracomment>A size. GB as people write it: Go in French, for instance.</extracomment>
             <translation>%1 GB</translation>
-        </message>
-        <message>
-            <source>%1, encrypted with your disk password</source>
-            <translation>%1, naka-encrypt gamit ang password ng disk mo</translation>
         </message>
         <message>
             <source>%1, not encrypted</source>
@@ -2139,28 +2137,8 @@ Walang output mula sa command.</translation>
             <translation>Saan</translation>
         </message>
         <message>
-            <source>Alongside Windows on %1</source>
-            <translation>Katabi ng Windows sa %1</translation>
-        </message>
-        <message>
-            <source>Alongside the other system on %1</source>
-            <translation>Katabi ng ibang system sa %1</translation>
-        </message>
-        <message>
-            <source>Windows</source>
-            <translation>Windows</translation>
-        </message>
-        <message>
             <source>Other system</source>
             <translation>Ibang system</translation>
-        </message>
-        <message>
-            <source>Shrinks to %1. Its files and programs stay exactly as they are.</source>
-            <translation>Liliit sa %1. Mananatili ang mga file at program nito sa mismong dati nitong kalagayan.</translation>
-        </message>
-        <message>
-            <source>Wild OS</source>
-            <translation>Wild OS</translation>
         </message>
         <message>
             <source>Will erase</source>
@@ -2172,66 +2150,13 @@ Walang output mula sa command.</translation>
             <translation>Wala</translation>
         </message>
         <message>
-            <source>In place of Windows on %1</source>
-            <translation>Kapalit ng Windows sa %1</translation>
-        </message>
-        <message>
-            <source>The whole of %1</source>
-            <translation>Ang buong %1</translation>
-        </message>
-        <message>
-            <source>Erased, with all its files and programs.</source>
-            <translation>Buburahin, kasama ang lahat ng file at program nito.</translation>
-        </message>
-        <message>
             <source>Everything on this disk</source>
             <translation>Lahat ng nasa disk na ito</translation>
-        </message>
-        <message>
-            <source>Partitions you set up on %1</source>
-            <translation>Mga partition na na-set up mo sa %1</translation>
-        </message>
-        <message>
-            <source>Keyboard</source>
-            <translation>Keyboard</translation>
-        </message>
-        <message>
-            <source>Windows %1</source>
-            <extracomment>%1 is a size. Shown in a bar that draws how the disk is shared.</extracomment>
-            <translation>Windows %1</translation>
-        </message>
-        <message>
-            <source>Other system %1</source>
-            <translation>Ibang system %1</translation>
-        </message>
-        <message>
-            <source>Wild OS %1, encrypted</source>
-            <translation>Wild OS %1, naka-encrypt</translation>
-        </message>
-        <message>
-            <source>Wild OS %1</source>
-            <translation>Wild OS %1</translation>
         </message>
         <message>
             <source>Change</source>
             <extracomment>A link beside a row of the summary, back to where it was chosen.</extracomment>
             <translation>Baguhin</translation>
-        </message>
-        <message>
-            <source>Takes about 10 minutes. Keep the computer plugged in.</source>
-            <translation>Mga 10 minuto ito. Panatilihing nakasaksak ang computer.</translation>
-        </message>
-        <message>
-            <source>Takes about 10 minutes. Keep the computer plugged in; you can keep using this trial while it installs.</source>
-            <translation>Mga 10 minuto ito. Panatilihing nakasaksak ang computer; puwede mong patuloy na gamitin ang trial na ito habang nag-i-install.</translation>
-        </message>
-        <message>
-            <source>Steam</source>
-            <translation>Steam</translation>
-        </message>
-        <message>
-            <source>Heroic</source>
-            <translation>Heroic</translation>
         </message>
         <message>
             <source>Anti-cheat</source>
@@ -2242,32 +2167,12 @@ Walang output mula sa command.</translation>
             <translation>Mga Windows program</translation>
         </message>
         <message>
-            <source>%1 and Music, Videos, PDF and Capture, without the office apps</source>
-            <translation>%1 at Musika, Mga Video, PDF at Capture, nang walang mga office app</translation>
-        </message>
-        <message>
             <source>%1 and %2 of the 5 office apps</source>
             <translation>%1 at %2 sa 5 office app</translation>
         </message>
         <message>
-            <source>%1 and all the Wild OS apps</source>
-            <translation>%1 at lahat ng app ng Wild OS</translation>
-        </message>
-        <message>
             <source>Comes with</source>
             <translation>Kasama</translation>
-        </message>
-        <message>
-            <source>Runs</source>
-            <translation>Pagtakbo</translation>
-        </message>
-        <message>
-            <source>Light on memory</source>
-            <translation>Tipid sa memory</translation>
-        </message>
-        <message>
-            <source>Full experience</source>
-            <translation>Buong karanasan</translation>
         </message>
         <message>
             <source>After you sign in</source>
@@ -2281,44 +2186,107 @@ Walang output mula sa command.</translation>
             <source>Nothing more to set up</source>
             <translation>Wala nang kailangang i-set up</translation>
         </message>
+        <message>
+            <source>This is the last step before anything on your disk changes.</source>
+            <translation>Ito ang huling hakbang bago may magbago sa disk mo.</translation>
+        </message>
+        <message>
+            <source>%1, without the office apps</source>
+            <translation>%1, nang walang mga office app</translation>
+        </message>
+        <message>
+            <source>%1 and all the office apps</source>
+            <translation>%1 at lahat ng office app</translation>
+        </message>
+        <message>
+            <source>%1, light on memory</source>
+            <extracomment>%1 is what is installed, such as "Brave and all the office apps". "full experience" is how Wild OS runs.</extracomment>
+            <translation>%1, tipid sa memory</translation>
+        </message>
+        <message>
+            <source>%1, full experience</source>
+            <translation>%1, buong karanasan</translation>
+        </message>
+        <message>
+            <source>Beside Windows, which shrinks to %1</source>
+            <translation>Sa tabi ng Windows, na liliit sa %1</translation>
+        </message>
+        <message>
+            <source>Beside the other system, which shrinks to %1</source>
+            <translation>Sa tabi ng isa pang system, na liliit sa %1</translation>
+        </message>
+        <message>
+            <source>In place of Windows</source>
+            <translation>Kapalit ng Windows</translation>
+        </message>
+        <message>
+            <source>The whole disk</source>
+            <translation>Ang buong disk</translation>
+        </message>
+        <message>
+            <source>The partitions you set up</source>
+            <translation>Ang mga partition na na-set up mo</translation>
+        </message>
+        <message>
+            <source>%1, encrypted</source>
+            <extracomment>%1 is where Wild OS goes, such as "In place of Windows".</extracomment>
+            <translation>%1, naka-encrypt</translation>
+        </message>
+        <message>
+            <source>Including Windows and all its files and programs.</source>
+            <translation>Kasama ang Windows at ang lahat ng file at program nito.</translation>
+        </message>
+        <message>
+            <source>Including the other system and all its files.</source>
+            <translation>Kasama ang isa pang system at ang lahat ng file nito.</translation>
+        </message>
+        <message>
+            <source>Language</source>
+            <translation>Wika</translation>
+        </message>
+        <message>
+            <source>%1, %2 keyboard</source>
+            <extracomment>The language, then the name of a keyboard layout.</extracomment>
+            <translation>%1, %2 na keyboard</translation>
+        </message>
+        <message>
+            <source>Takes about 10 minutes. Keep the PC plugged in.</source>
+            <translation>Mga 10 minuto ito. Panatilihing nakasaksak ang PC.</translation>
+        </message>
     </context>
     <context>
         <name>welcomeq</name>
         <message>
-            <source>Before we start</source>
-            <translation>Bago tayo magsimula</translation>
-        </message>
-        <message>
             <source>Checking this computer.</source>
             <translation>Sinusuri ang computer na ito.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. One thing in Windows needs changing before Wild OS can safely sit alongside it.</source>
-            <translation>Sinuri namin ang computer na ito. May isang bagay sa Windows na kailangang baguhin bago ligtas na makatabi rito ang Wild OS.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Two things in Windows need changing before Wild OS can safely sit alongside it.</source>
-            <translation>Sinuri namin ang computer na ito. May dalawang bagay sa Windows na kailangang baguhin bago ligtas na makatabi rito ang Wild OS.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Three things in Windows need changing before Wild OS can safely sit alongside it.</source>
-            <translation>Sinuri namin ang computer na ito. May tatlong bagay sa Windows na kailangang baguhin bago ligtas na makatabi rito ang Wild OS.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. One thing needs your attention.</source>
-            <translation>Sinuri namin ang computer na ito. May isang bagay na kailangan mong bigyang-pansin.</translation>
-        </message>
-        <message>
-            <source>We checked this computer. Everything is ready for Wild OS.</source>
-            <translation>Sinuri namin ang computer na ito. Handa na ang lahat para sa Wild OS.</translation>
         </message>
         <message>
             <source>Wild OS cannot be installed on this computer</source>
             <translation>Hindi maaaring i-install ang Wild OS sa computer na ito</translation>
         </message>
         <message>
-            <source>Show me how</source>
-            <translation>Ipakita kung paano</translation>
+            <source>This PC</source>
+            <translation>Itong PC</translation>
+        </message>
+        <message>
+            <source>One thing in Windows needs changing before Wild OS can sit beside it. Replacing Windows needs no change.</source>
+            <translation>May isang bagay sa Windows na kailangang baguhin bago mailagay ang Wild OS sa tabi nito. Walang kailangang baguhin kung papalitan ang Windows.</translation>
+        </message>
+        <message>
+            <source>Two things in Windows need changing before Wild OS can sit beside it. Replacing Windows needs neither.</source>
+            <translation>May dalawang bagay sa Windows na kailangang baguhin bago mailagay ang Wild OS sa tabi nito. Hindi kailangan ang dalawang ito kung papalitan ang Windows.</translation>
+        </message>
+        <message>
+            <source>Three things in Windows need changing before Wild OS can sit beside it. Replacing Windows needs none of them.</source>
+            <translation>May tatlong bagay sa Windows na kailangang baguhin bago mailagay ang Wild OS sa tabi nito. Hindi kailangan ang alinman sa mga ito kung papalitan ang Windows.</translation>
+        </message>
+        <message>
+            <source>One thing needs your attention.</source>
+            <translation>May isang bagay na kailangan mong pansinin.</translation>
+        </message>
+        <message>
+            <source>Everything is ready for Wild OS.</source>
+            <translation>Handa na ang lahat para sa Wild OS.</translation>
         </message>
     </context>
 </TS>
