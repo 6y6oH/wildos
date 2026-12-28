@@ -419,7 +419,8 @@ void SetupApp::checkLicence()
     };
     if (!canned.isEmpty()) {
         QFile file(canned);
-        apply(file.open(QIODevice::ReadOnly) ? file.readAll() : QByteArray(), file.isOpen());
+        const bool opened = file.open(QIODevice::ReadOnly);
+        apply(opened ? file.readAll() : QByteArray(), opened);
         return;
     }
     // The system service reads the firmware's licence table and looks for
