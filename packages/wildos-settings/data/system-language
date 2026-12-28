@@ -138,7 +138,13 @@ def settings_of(person):
 
 def language_of(settings):
     code = settings.get("LANGUAGE", "").split(":")[0].split(".")[0]
-    return code if CODE.fullmatch(code) else ""
+    if CODE.fullmatch(code):
+        return code
+    # Settings in older releases, or other desktops, may have saved only the
+    # regional format. Without LANGUAGE the session is shown in that format's
+    # language, so the computer should follow it too.
+    code = settings.get("LANG", "").replace(".utf8", ".UTF-8").split(".")[0].split("@")[0]
+    return ours(code) if CODE.fullmatch(code) else ""
 
 
 def locale_for(code, settings, known):
@@ -215,8 +221,17 @@ def follow(person, settings, code, others):
     if not locale:
         return
     # The formats too, or gettext and glibc fall back to C for this account.
-    formats = {key: settings.get(key, "").replace(".utf8", ".UTF-8") for key in FORMATS}
-    formats = {key: value for key, value in formats.items() if LOCALE.fullmatch(value) and value in known}
+    # Missing or unusable parts follow the account's regional format (or the
+    # new locale), never what an earlier installation left in /etc/locale.conf.
+    fallback = settings.get("LANG", "").replace(".utf8", ".UTF-8")
+    if not (LOCALE.fullmatch(fallback) and fallback in known):
+        fallback = locale
+    formats = {}
+    for key in FORMATS:
+        value = settings.get(key, "").replace(".utf8", ".UTF-8")
+        if not (LOCALE.fullmatch(value) and value in known):
+            value = fallback
+        formats[key] = value
     if not make(dict.fromkeys([locale, *formats.values()]), known):
         return
     if (others and not administrator(person)) or not all(language_of(settings_of(p)) for p in others):
