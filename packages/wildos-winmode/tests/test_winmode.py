@@ -1593,6 +1593,7 @@ class LaunchLoadingWindow(unittest.TestCase):
     def opened(self, app_id, path):
         from winmode import agent
         a = agent.Agent.__new__(agent.Agent)
+        a.waking = False
         a.removing, a.activation, a.queue, a.watched = False, None, [], []
         a.host, a.windows, a.pending, a.learned, a.stage_timer = {"state": "Running"}, [], {}, {}, None
         a.conn, a.remote = type("Conn", (), {"open": True, "running": True})(), Remote()

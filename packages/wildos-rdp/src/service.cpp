@@ -58,9 +58,15 @@ uint Service::Prepare(const QString &appId, const QString &title, const QString 
 
 uint Service::PrepareLaunch(const QString &appId, const QString &title, const QString &icon, const QString &program, uint delayMs, const QString &launchId)
 {
-    // Asked for through a connection that is open: Windows is running and
-    // signed in, and the app is being started.
-    return m_rail->prepare(appId, title, icon, program, int(std::min(delayMs, 5000u)), launchId, LaunchProgress::Opening);
+    // Through a connection that is open, Windows is running and signed in,
+    // and the app is being started. Before that this client is still waiting
+    // for Windows: an earlier app started it, and may have been cancelled.
+    const quint32 token = m_rail->prepare(appId, title, icon, program, int(std::min(delayMs, 5000u)), launchId,
+                                          m_connected ? LaunchProgress::Opening : LaunchProgress::Starting);
+    if (!m_connected) {
+        m_rail->setCold(token);
+    }
+    return token;
 }
 
 bool Service::LaunchStage(const QString &launchId, const QString &stage, double elapsed, double remaining, const StageTimes &expected)

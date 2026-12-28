@@ -6,6 +6,7 @@
 #include "client.h"
 #include "rail.h"
 #include "railwindow.h"
+#include "service.h"
 
 #include <QJsonObject>
 #include <QSignalSpy>
@@ -450,6 +451,23 @@ private Q_SLOTS:
         QVERIFY(!rail.opening(token).words);
         QTRY_VERIFY_WITH_TIMEOUT(rail.opening(token).words, 2000);
         QVERIFY(!rail.loadingWindow(token)->isVisible());
+    }
+
+    // The client an app started before it was cancelled still waits for
+    // Windows; the next app says what Windows is doing, not that it opens.
+    void askedForWhileWindowsStarts()
+    {
+        Client client;
+        Rail rail(&client, 1.0);
+        Service service(&rail, &client);
+        const auto ask = [&service](const QString &launch) {
+            return service.PrepareLaunch(QStringLiteral("wildos-winmode-word"), QStringLiteral("Word"), QString(), QStringLiteral("winword.exe"), 0, launch);
+        };
+        const quint32 waiting = ask(QStringLiteral("s1"));
+        QCOMPARE(rail.opening(waiting).line, QStringLiteral("Starting Windows"));
+        QVERIFY(rail.opening(waiting).words);
+        Q_EMIT client.connected();
+        QCOMPARE(rail.opening(ask(QStringLiteral("s2"))).line, QStringLiteral("Opening Word"));
     }
 
     // Nothing of the app is on screen before it has drawn, and then it is at

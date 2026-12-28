@@ -203,6 +203,21 @@ class AgentLaunches(unittest.TestCase):
         a.host_signal(None, None, None, None, "WakeStage", GLib_tuple(json.dumps({"stage": "starting"})))
         self.assertEqual(list(launch["stages"]), ["starting", "preparing"])
 
+    def test_an_app_opened_after_a_cancelled_cold_start_has_its_opening_screen(self):
+        a = self.agent()
+        a.launch(r"C:\paint.exe", [], "Paint", "", lambda m: None)
+        (paint, launch), = a.pending.items()
+        a.finish_launch(launch, "failed", "cancelled")
+        # The client Paint started still waits for Windows, which already
+        # counts as running.
+        a.host.update(state="Running", vm="running")
+        a.launch(r"C:\Program Files\Mozilla Firefox\firefox.exe", [], "Firefox", "firefox", lambda m: None)
+        lid, = [k for k in a.pending if k != paint]
+        self.assertEqual(len(a.conn.spawned), 1)
+        asked, = [s for s in a.remote.sent if s[0] == "prepare"]
+        self.assertEqual((asked[1][1], asked[2]["launch_id"]), ("Firefox", lid))
+        self.assertEqual(list(a.pending[lid]["stages"]), ["starting"])
+
     def test_an_update_in_windows_is_told_to_the_loading_window(self):
         a = self.agent("Running", Conn(True, True))
         a.host["vm"] = "running"

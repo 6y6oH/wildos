@@ -897,7 +897,9 @@ class Agent:
                 self.launch_log(launch, name)
 
     def first_stage(self, launch):
-        if launch["from"] != "running":
+        # Windows counts as running from the moment it is switched on, long
+        # before it answers: a launch behind one still waking it waits too.
+        if launch["from"] != "running" or self.waking:
             return "starting"
         return "opening" if launch["via"] == "session" else "signing_in"
 
@@ -1984,19 +1986,20 @@ class Agent:
         """wildos-rdp's window for an app being opened: through the running
         client when the connection is open, or by starting the client now
         when it is not, so the window is there while Windows wakes. Returns
-        what close_app_window() needs. A launch queued behind another that
-        is starting the client gets its window once the client connects
-        (with window, the dict it already has)."""
+        what close_app_window() needs. A launch behind another that started
+        the client asks that one, which answers while Windows still wakes;
+        if it was not up yet, the window comes once it connects (with
+        window, the dict it already has)."""
         known = app_id in self.registry
         desktop_id = launchers.PREFIX + app_id if known else ""
         icon = launchers.PREFIX + app_id if known else ""
         lid = launch["id"] if launch else ""
         if window is None:
             window = {"token": 0, "spawned": False, "closed": False, "app": app_id, "launch": lid}
-        if self.conn.open:
+        if self.conn.running:
             # Board 9.12: an app that opens within half a second of the click
             # (Windows awake, the app warm) opens without the loader.
-            warm = self.host.get("state") == "Running"
+            warm = self.conn.open and self.host.get("state") == "Running"
 
             def got(token):
                 window["token"] = token or 0
@@ -2007,7 +2010,7 @@ class Agent:
                 if launch:
                     self.send_stage(launch)
             self.remote.prepare(desktop_id, name, icon, program, 500 if warm else 0, got, launch_id=lid)
-        elif not self.conn.running:
+        else:
             # Said only when it is true: Windows is off or on disk. The
             # stage says the rest.
             reason = slow_reason(self.host.get("state"), name)
