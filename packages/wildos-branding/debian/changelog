@@ -7,6 +7,7 @@ wildos-branding (0.1.320) trixie; urgency=medium
     sign in (#645).
   * Quick settings has a Mobile hotspot tile.
   * An icon for the new Camera app (D661).
+  * The lock screen can count down to an update restart (#638).
 
  -- Wild OS Developers <dev@wildos.io>  Mon, 28 Dec 2026 09:10:00 +0000
 

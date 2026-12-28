@@ -12,6 +12,8 @@ wildos-settings (0.1.352) trixie; urgency=medium
   * Bangla can be typed on the national keyboard as revised in 2018, BDS
     1738:2018, under Typing methods (D660).
   * Clearing leftovers of removed apps covers Camera (D661).
+  * Restart countdown switch in Personalisation > Lock screen, off by default
+    (#638).
 
  -- Wild OS Developers <dev@wildos.io>  Mon, 28 Dec 2026 09:00:00 +0000
 

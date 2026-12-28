@@ -2,6 +2,8 @@ wildos-system-dialogs (0.1.64) trixie; urgency=medium
 
   * A notification says when Wi-Fi needs you to sign in and opens the page
     (#645).
+  * Tells the lock screen and the screen saver when an update restart comes,
+    if Settings asks for it (#638).
 
  -- Wild OS Developers <dev@wildos.io>  Mon, 28 Dec 2026 09:30:00 +0000
 
