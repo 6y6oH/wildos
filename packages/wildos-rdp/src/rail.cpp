@@ -192,6 +192,14 @@ QString slowWords(LaunchProgress::Stage stage, const QString &app, double usual)
     return why + u' ' + QCoreApplication::translate("Rail", "%1 will open as soon as it's ready.").arg(app);
 }
 
+QString updatingWords(const QString &product, const QString &app)
+{
+    const QString why = product == QLatin1String("Windows")
+        ? QCoreApplication::translate("Rail", "Windows is installing updates, which slows everything else down.")
+        : QCoreApplication::translate("Rail", "Windows is updating %1, which slows everything else down.").arg(product);
+    return why + u' ' + QCoreApplication::translate("Rail", "%1 will open as soon as it's ready.").arg(app);
+}
+
 QString settingsPath()
 {
     return QStandardPaths::writableLocation(QStandardPaths::GenericStateLocation) + QStringLiteral("/wildos/windows-mode-windows.ini");
@@ -655,6 +663,22 @@ bool Rail::launchStage(const QString &launchId, LaunchProgress::Stage stage, dou
               qPrintable(LaunchProgress::idOf(l->progress.stage())), l->progress.sinceClick(m_clock.elapsed()), l->progress.remaining(m_clock.elapsed()));
     }
     refreshLaunch(token);
+    return true;
+}
+
+bool Rail::launchUpdating(const QString &launchId, const QString &product)
+{
+    const quint32 token = m_launchTokens.value(launchId);
+    auto l = m_launches.find(token);
+    if (!token || l == m_launches.end()) {
+        return false;
+    }
+    if (l->updating != product) {
+        l->updating = product;
+        qInfo("wildos-rdp: launch=%s %s", qPrintable(l->id),
+              product.isEmpty() ? "Windows has finished updating" : qPrintable(QStringLiteral("updating in Windows: ") + product));
+        refreshLaunch(token);
+    }
     return true;
 }
 
@@ -2539,7 +2563,10 @@ void Rail::refreshLaunch(quint32 token)
             w->setLoadingStatus(words, extra);
         }
         if (!l->overdue && !l->ended) {
-            const bool slow = !ending && l->progress.slow(now);
+            // An update is said as soon as it is known, not only once the
+            // stage has run past its usual time.
+            const bool updating = !l->updating.isEmpty();
+            const bool slow = !ending && (updating || l->progress.slow(now));
             if (slow && !l->slowChecked && stage >= LaunchProgress::Opening) {
                 // Opening is slow: the app may already have a window that
                 // Windows keeps hidden.
@@ -2547,7 +2574,8 @@ void Rail::refreshLaunch(quint32 token)
                 checkHidden(token, false);
             }
             if (slow) {
-                const QString reason = stage == LaunchProgress::Unknown && !l->agentReason.isEmpty()
+                const QString reason = updating ? updatingWords(l->updating, l->title)
+                                       : stage == LaunchProgress::Unknown && !l->agentReason.isEmpty()
                                            ? l->agentReason
                                            : slowWords(stage, l->title, l->progress.expected(stage));
                 // Past its usual time the estimate says nothing: only a
@@ -2599,6 +2627,9 @@ void Rail::overdue(quint32 token)
         case LaunchProgress::Almost: why = tr("%1 started, but its window hasn't appeared.").arg(l->title); break;
         case LaunchProgress::Unknown: why = tr("%1 is taking much longer than usual to open.").arg(l->title); break;
         }
+    }
+    if (!running && !l->updating.isEmpty()) {
+        why = l->updating == QLatin1String("Windows") ? tr("Windows is still installing updates.") : tr("Windows is still updating %1.").arg(l->updating);
     }
     why += u' ' + tr("If it starts, it will still open here. You can also try again.");
     qInfo("wildos-rdp: launch=%s overdue at %.1f s since the click, stage %s: %s", qPrintable(l->id), l->progress.sinceClick(m_clock.elapsed()),

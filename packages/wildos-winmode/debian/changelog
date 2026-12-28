@@ -1,3 +1,15 @@
+wildos-winmode (0.3.87) trixie; urgency=medium
+
+  * A Windows app that opens slowly because Windows, Edge, Office, OneDrive or
+    Defender is updating says so while you wait.
+  * Windows updates can be installed once a week, while no Windows app is open
+    and the PC is plugged in. Off until chosen in Settings > Windows mode.
+  * Windows no longer snaps app windows itself on top of Wild OS doing it. The
+    full Windows desktop keeps its own snapping.
+  * The log names the Windows program that crashed, not its first letter.
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 28 Dec 2026 17:32:25 +0000
+
 wildos-winmode (0.3.86) trixie; urgency=medium
 
   * Opening a Windows app while Windows is still starting waits for it, instead

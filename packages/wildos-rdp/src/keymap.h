@@ -10,7 +10,7 @@ namespace keymap
 uint32_t rdpScancode(uint32_t evdev);
 
 // The Windows keyboard layout (KLID) matching the person's first Plasma
-// keyboard layout, or their language when Plasma names none; 0 when
+// keyboard layout at `index` in their list, or their language when Plasma names none; 0 when
 // neither is known, which leaves Windows on its own default.
-uint32_t windowsLayout();
+uint32_t windowsLayout(int index = 0);
 }

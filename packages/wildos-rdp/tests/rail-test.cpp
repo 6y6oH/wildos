@@ -393,6 +393,21 @@ private Q_SLOTS:
         QVERIFY(!rail.launchStage(QStringLiteral("unknown"), LaunchProgress::Almost, 1, -1, {}));
     }
 
+    // An update inside Windows is said at once, and taken back when it ends.
+    void updatesAreSaid()
+    {
+        Client client;
+        Rail rail(&client, 1.0);
+        const quint32 token = rail.prepare(QStringLiteral("wildos-winmode-word"), QStringLiteral("Word"), QString(), QStringLiteral("winword.exe"), 0,
+                                           QStringLiteral("u1"), LaunchProgress::Opening);
+        QVERIFY(rail.launchUpdating(QStringLiteral("u1"), QStringLiteral("Microsoft Edge")));
+        QVERIFY(rail.loadingWindow(token)->loadingSlow());
+        QVERIFY(logged(QStringLiteral("launch=u1 updating in Windows: Microsoft Edge")));
+        QVERIFY(rail.launchUpdating(QStringLiteral("u1"), QString()));
+        QVERIFY(!rail.loadingWindow(token)->loadingSlow());
+        QVERIFY(!rail.launchUpdating(QStringLiteral("unknown"), QStringLiteral("Windows")));
+    }
+
     // Exiting with a launch under way says so.
     void closeAllReportsLost()
     {

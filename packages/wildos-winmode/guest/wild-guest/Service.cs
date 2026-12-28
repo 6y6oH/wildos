@@ -283,6 +283,15 @@ namespace WildOS.Guest
                         Reply(id, answer);
                     });
                     break;
+                case "updates":
+                    ThreadPool.QueueUserWorkItem(delegate
+                    {
+                        Dictionary<string, object> answer;
+                        try { answer = Message("updates", "busy", Updates.Running()); }
+                        catch (Exception e) { answer = Message("error", "error", e.Message); }
+                        Reply(id, answer);
+                    });
+                    break;
                 case "theme":
                     try { Theme.Save(m); } catch (Exception e) { Log.Write("theme: " + e.Message); }
                     int sent = 0;

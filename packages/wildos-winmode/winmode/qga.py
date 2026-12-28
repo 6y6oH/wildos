@@ -96,6 +96,15 @@ def powershell(domain, script, timeout=60):
                ["-NoProfile", "-NonInteractive", "-ExecutionPolicy", "Bypass", "-EncodedCommand", enc], timeout)
 
 
+def start_powershell(domain, script):
+    """Starts a script that may run for hours and returns its process id,
+    for running(); it writes its own result to a file."""
+    enc = base64.b64encode(("$ProgressPreference = 'SilentlyContinue'; " + script).encode("utf-16-le")).decode()
+    return virsh.agent_command(domain, {"execute": "guest-exec", "arguments": {
+        "path": r"C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe",
+        "arg": ["-NoProfile", "-NonInteractive", "-ExecutionPolicy", "Bypass", "-EncodedCommand", enc]}}, timeout=30)["return"]["pid"]
+
+
 def read_file(domain, guest_path, most=64 * 1024):
     """A small file's bytes, read by the agent itself, or None when it
     isn't there. Starts no process in Windows: a PowerShell per read took

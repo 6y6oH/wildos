@@ -134,6 +134,9 @@ public:
     virtual void moveWindow(quint32 id, const QRect &frame);
     void systemMenu(quint32 id, int x, int y);
     void setWorkArea(const QRect &area);
+    // The Windows keyboard layout to connect with, or to change an open
+    // connection to.
+    void setKeyboardLayout(quint32 layout);
     // Asks Windows to send this part of its desktop again.
     void refresh(const QRect &area);
     // Asks Windows which process a window belongs to (windowProcess).
@@ -226,6 +229,8 @@ private:
     // The connection's app has been asked for; a reconnection must not ask
     // again.
     std::atomic_bool m_appRequested = false;
+    // The Windows keyboard layout in use on the desktop, or 0 when not told.
+    std::atomic<quint32> m_keyboard = 0;
     // Windows has ended its desktop sync on this connection; until then
     // desktopSyncOverdue() may ask for the app itself.
     std::atomic_bool m_synced = false;

@@ -243,6 +243,11 @@ private Q_SLOTS:
         QCOMPARE(keymap::windowsLayout(), 0x00020409u);
         write(QStringLiteral("kxkbrc"), "[Layout]\nLayoutList=vn,us\nVariantList=,\n");
         QCOMPARE(keymap::windowsLayout(), 0x0000042Au);
+        // The one switched to, by its place in the list.
+        write(QStringLiteral("kxkbrc"), "[Layout]\nLayoutList=gb,us,fr\nVariantList=,intl,\n");
+        QCOMPARE(keymap::windowsLayout(0), 0x00000809u);
+        QCOMPARE(keymap::windowsLayout(1), 0x00020409u);
+        QCOMPARE(keymap::windowsLayout(2), 0x0000040Cu);
     }
 };
 

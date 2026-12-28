@@ -61,6 +61,8 @@ public Q_SLOTS:
     // A launch's app already running in Windows with no window (#253):
     // "asking", "waiting", "reopening" or "not_ended" (Rail::launchStuck).
     // The answer comes as LaunchAction "end_and_reopen" or "keep_waiting".
+    // What is updating itself in Windows while a launch waits, or "".
+    bool LaunchUpdating(const QString &launchId, const QString &product);
     bool LaunchStuck(const QString &launchId, const QString &state);
     // Ends the session.
     void Disconnect();

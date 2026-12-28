@@ -203,6 +203,28 @@ class AgentLaunches(unittest.TestCase):
         a.host_signal(None, None, None, None, "WakeStage", GLib_tuple(json.dumps({"stage": "starting"})))
         self.assertEqual(list(launch["stages"]), ["starting", "preparing"])
 
+    def test_an_update_in_windows_is_told_to_the_loading_window(self):
+        a = self.agent("Running", Conn(True, True))
+        a.host["vm"] = "running"
+        a.launch(r"C:\firefox.exe", [], "Firefox", "firefox", lambda m: None)
+        (lid, launch), = a.pending.items()
+        told = lambda: [s[1] for s in a.remote.sent if s[0] == "launch_updating"]
+        a.asked.clear()
+        a.ask_updates(launch)
+        # One question at a time.
+        a.ask_updates(launch)
+        self.assertEqual([x[0] for x in a.asked], ["GuestRequest"])
+        a.asked.pop()[2]({"type": "updates", "busy": ["Microsoft Edge"]})
+        self.assertEqual(told(), [(lid, "Microsoft Edge")])
+        # An older wild-guest doesn't know the question: nothing changes.
+        a.ask_updates(launch)
+        a.asked.pop()[2]({"type": "error", "error": "unknown type updates"})
+        self.assertEqual(launch["updating"], "Microsoft Edge")
+        a.ask_updates(launch)
+        a.asked.pop()[2]({"type": "updates", "busy": []})
+        self.assertEqual(told()[-1], (lid, ""))
+        self.assertEqual(launch["info"]["updating"], "Microsoft Edge")
+
     def test_only_wildos_rdp_says_the_app_opened(self):
         a = self.agent("Running", Conn(True, True))
         a.host["vm"] = "running"

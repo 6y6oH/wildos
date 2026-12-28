@@ -278,7 +278,7 @@ namespace WildOS.Guest
             }
         }
 
-        static long CpuMs(uint pid)
+        public static long CpuMs(uint pid)
         {
             IntPtr h = Native.OpenProcess(Native.PROCESS_QUERY_LIMITED_INFORMATION, false, pid);
             if (h == IntPtr.Zero) return 0;

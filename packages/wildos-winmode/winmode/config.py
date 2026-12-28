@@ -50,7 +50,10 @@ FOLDER_CHOICES = ("Documents", "Downloads", "Pictures", "Desktop", "Music", "Vid
 OPTION_KEYS = {"when_idle": ("keep", "save", "automatic", "shutdown"),
                # signin: started ahead of time after sign-in (prestart);
                # app: only when a Windows app is opened.
-               "start_windows": ("signin", "app")}
+               "start_windows": ("signin", "app"),
+               # manual: only from Windows' own Settings; weekly: installed by
+               # Windows mode while no Windows app is open.
+               "updates": ("manual", "weekly")}
 
 
 def load():

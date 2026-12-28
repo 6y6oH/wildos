@@ -183,7 +183,7 @@ struct ClientCallbacks {
             }
         }
         if (freerdp_settings_get_uint32(settings, FreeRDP_KeyboardLayout) == 0) {
-            if (const uint32_t layout = keymap::windowsLayout()) {
+            if (const uint32_t layout = self->m_keyboard ? self->m_keyboard.load() : keymap::windowsLayout()) {
                 (void)freerdp_settings_set_uint32(settings, FreeRDP_KeyboardLayout, layout);
             }
         }
@@ -1301,6 +1301,23 @@ void Client::setWorkArea(const QRect &area)
         param.workArea.bottom = UINT16(area.top() + area.height());
         (void)m_rail->ClientSystemParam(m_rail, &param);
     }
+}
+
+void Client::setKeyboardLayout(quint32 layout)
+{
+    m_keyboard = layout;
+    std::lock_guard lock(m_channels);
+    if (!m_rail || !m_rail->ClientLanguageIMEInfo || !layout) {
+        return;
+    }
+    // A reconnection starts with the layout in the settings.
+    (void)freerdp_settings_set_uint32(m_context->settings, FreeRDP_KeyboardLayout, layout);
+    RAIL_LANGUAGEIME_INFO_ORDER info = {};
+    info.ProfileType = 2; // TF_PROFILETYPE_KEYBOARDLAYOUT: a plain layout, no input method
+    info.LanguageID = layout & 0xFFFF;
+    info.KeyboardLayout = layout;
+    const UINT rc = m_rail->ClientLanguageIMEInfo(m_rail, &info);
+    qInfo("wildos-rdp: keyboard layout %08x sent to Windows (%u)", layout, rc);
 }
 
 void Client::refresh(const QRect &area)

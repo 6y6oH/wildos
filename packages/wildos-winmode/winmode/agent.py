@@ -785,6 +785,7 @@ class Agent:
                 continue
             if info.get("from") in ("running", "paused", "saved", "stopped"):
                 launch["from"] = info["from"]
+            launch["updating"] = "Windows" if info.get("updates") else ""
             self.set_stage(launch, info.get("stage"), now)
 
     def windows_state(self):
@@ -915,7 +916,32 @@ class Agent:
         k = launchlog.key(launch["from"], launch["via"])
         left = launchlog.remaining(self.learned, k, launch["stage"], now - launch["stage_at"])
         self.remote.launch_stage(launch["id"], launch["stage"], now - launch["t0"], left, launchlog.expected(self.learned, k))
+        if launch.get("updating"):
+            self.remote.launch_updating(launch["id"], launch["updating"])
         self.resend_stages()
+
+    def ask_updates(self, launch):
+        """Whether an update is keeping Windows busy while a launch waits,
+        so its loading window can say so. An app that opens quickly is never
+        asked about."""
+        if self.host.get("vm") != "running" or launch.get("asking_updates"):
+            return
+        launch["asking_updates"] = True
+
+        def got(reply):
+            launch["asking_updates"] = False
+            busy = reply.get("busy") if isinstance(reply, dict) else None
+            if launch["result"] or not isinstance(busy, list):
+                return
+            product = next((b for b in busy if isinstance(b, str) and b), "")
+            if product == (launch.get("updating") or ""):
+                return
+            launch["updating"] = product
+            if product:
+                launch["info"].setdefault("updating", product)
+                self.launch_log(launch, "Windows is busy updating", product)
+            self.remote.launch_updating(launch["id"], product)
+        self.call_json("GuestRequest", (json.dumps({"type": "updates"}),), "(s)", done=got)
 
     def resend_stages(self):
         """Every 5 s while a launch waits, its stage again: the first ones go
@@ -937,6 +963,7 @@ class Agent:
                     self.pending.pop(launch["id"], None)
                 else:
                     self.send_stage(launch)
+                    self.ask_updates(launch)
             if not any(not launch["result"] for launch in self.pending.values()):
                 self.stage_timer = None
                 return False
@@ -2467,6 +2494,8 @@ class Agent:
         # In Settings' words (board 9.8).
         options["whenIdle"] = {"keep": "memory", "save": "disk"}.get(h.get("when_idle"), h.get("when_idle"))
         options["startWindows"] = h.get("start_windows") or "signin"
+        # "own": the person's own Windows, which updates itself as they set it.
+        options["updates"] = "own" if h.get("existing") else (h.get("updates") or {}).get("when") or "manual"
         options["folders"] = self.shared_folders()
         options["devices"] = self.options.get("devices") if self.options.get("devices") in CAMERA_MIC else "ask"
         options["printers"] = self.devices()["printers"]
@@ -2490,6 +2519,7 @@ class Agent:
             "lifecycle": h.get("state"),
             "diskBytes": h.get("disk_bytes") or 0,
             "memoryPending": bool(h.get("memory_pending")),
+            "updatesInstalling": bool((h.get("updates") or {}).get("running")),
             # What Windows itself uses out of the memory it was given, as its
             # own Task Manager counts it (0 when not known), and what Windows
             # mode takes from this PC, which includes QEMU's own and can be
@@ -3120,7 +3150,7 @@ class Agent:
                 return "Windows mode couldn't save that. Try again."
             self.changed()
             return ""
-        if key in ("memoryGb", "graphics", "startWindows"):
+        if key in ("memoryGb", "graphics", "startWindows", "updates"):
             # The system service changes the virtual PC itself.
             self.call("SetOption", (key, value), "(ss)",
                       lambda r: defer.done(r if isinstance(r, str) else "That setting couldn't be changed."))

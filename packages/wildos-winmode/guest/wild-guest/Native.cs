@@ -179,6 +179,11 @@ namespace WildOS.Guest
         [DllImport("user32.dll")]
         public static extern bool SystemParametersInfo(uint action, uint param, out RECT rect, uint winIni);
 
+        public const uint SPI_SETWINARRANGING = 0x83;
+
+        [DllImport("user32.dll", EntryPoint = "SystemParametersInfoW")]
+        public static extern bool SetSystemParameter(uint action, uint param, IntPtr value, uint winIni);
+
         public static readonly IntPtr HWND_BROADCAST = new IntPtr(0xffff);
         public const uint WM_SETTINGCHANGE = 0x1A;
         public const uint SMTO_ABORTIFHUNG = 0x2;

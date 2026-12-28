@@ -20,6 +20,7 @@
 
 #include "client.h"
 #include "desktopwindow.h"
+#include "keyboard.h"
 #include "log.h"
 #include "rail.h"
 #include "railwindow.h"
@@ -278,6 +279,11 @@ int main(int argc, char **argv)
         QObject::connect(&workAreas, &WorkAreas::changed, &app, [&] { rail.setWorkAreas(workAreas.areas()); });
         workAreas.start();
     }
+
+    // Switching the keyboard layout on the desktop switches it in Windows.
+    Keyboard keyboard;
+    client.setKeyboardLayout(keyboard.layout());
+    QObject::connect(&keyboard, &Keyboard::changed, &client, &Client::setKeyboardLayout);
 
     Screens screens;
     QObject::connect(&screens, &Screens::changed, &app, [&] {

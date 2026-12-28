@@ -86,6 +86,7 @@ public:
     // screen, bringing that forward; false when there is none.
     bool toOpenWindow(quint32 token);
     // Where a launch is now, from the agent (see LaunchProgress::update).
+    bool launchUpdating(const QString &launchId, const QString &product);
     bool launchStage(const QString &launchId, LaunchProgress::Stage stage, double elapsed, double remaining, const QHash<QString, double> &expected);
     // A launch whose app was already running in Windows with no window and
     // is idle (#253), from the agent: "asking" puts the question on its
@@ -270,6 +271,8 @@ private:
         // What the agent said in words, for a launch whose stage is unknown.
         QString agentReason;
         int agentPercent = -1;
+        // What is updating itself in Windows meanwhile ("Microsoft Edge").
+        QString updating;
         QString agentProgress;
         // The program ended before it showed anything (the agent said so).
         bool ended = false;

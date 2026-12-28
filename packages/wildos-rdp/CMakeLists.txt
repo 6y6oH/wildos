@@ -53,6 +53,7 @@ qt_add_library(wildos-rdp-core STATIC
     src/launchprogress.cpp src/launchprogress.h
     src/screens.cpp src/screens.h
     src/workareas.cpp src/workareas.h
+    src/keyboard.cpp src/keyboard.h
     ${PROTOCOL_SOURCES}
 )
 target_include_directories(wildos-rdp-core PUBLIC ${CMAKE_CURRENT_BINARY_DIR} src)

@@ -224,6 +224,29 @@ PageScroll {
             }
 
             UI.ListRow {
+                // Someone's own Windows keeps to its own update settings.
+                visible: page.options.updates !== undefined && page.options.updates !== "own"
+                minHeight: 54
+                title: qsTr("Windows updates")
+                description: page.status.updatesInstalling
+                    ? qsTr("Installing updates now. Your Windows apps still open, a little slower.")
+                    : page.options.updates === "weekly"
+                        ? qsTr("Installed once a week while no Windows app is open and your PC is plugged in")
+                        : qsTr("Installed only when you do it in the Windows desktop, under Settings > Windows Update")
+
+                UI.ComboBox {
+                    anchors.verticalCenter: parent.verticalCenter
+                    Accessible.name: qsTr("Windows updates")
+                    model: [
+                        { value: "manual", text: qsTr("I'll install them") },
+                        { value: "weekly", text: qsTr("Every week") }
+                    ]
+                    currentIndex: model.findIndex(o => o.value === (page.options.updates || "manual"))
+                    onActivated: index => page.show(WindowsMode.setOption("updates", model[index].value))
+                }
+            }
+
+            UI.ListRow {
                 minHeight: 54
                 title: qsTr("Memory Windows mode can use")
                 // Windows only takes a new limit when it starts from off, so

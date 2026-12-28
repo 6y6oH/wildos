@@ -107,14 +107,14 @@ uint32_t lookup(const QString &layout, const QString &variant)
 
 // QSettings splits a value at its commas, and a list of two or more is then
 // empty as a string.
-QString first(const QVariant &list)
+QString at(const QVariant &list, int index)
 {
-    return list.toStringList().value(0).trimmed();
+    return list.toStringList().value(index).trimmed();
 }
 
-QString first(const QString &list)
+QString at(const QString &list, int index)
 {
-    return list.section(u',', 0, 0).trimmed();
+    return list.section(u',', index, index).trimmed();
 }
 }
 
@@ -126,14 +126,14 @@ uint32_t rdpScancode(uint32_t evdev)
     return beyondSetOne(evdev);
 }
 
-uint32_t windowsLayout()
+uint32_t windowsLayout(int index)
 {
     const QString kxkbrc = QStandardPaths::locate(QStandardPaths::GenericConfigLocation, QStringLiteral("kxkbrc"));
     if (!kxkbrc.isEmpty()) {
         QSettings s(kxkbrc, QSettings::IniFormat);
         s.beginGroup(QStringLiteral("Layout"));
-        const QString layout = first(s.value(QStringLiteral("LayoutList")));
-        const QString variant = first(s.value(QStringLiteral("VariantList")));
+        const QString layout = at(s.value(QStringLiteral("LayoutList")), index);
+        const QString variant = at(s.value(QStringLiteral("VariantList")), index);
         if (!layout.isEmpty()) {
             if (const uint32_t id = lookup(layout, variant)) {
                 return id;
@@ -148,9 +148,9 @@ uint32_t windowsLayout()
             const QString line = QString::fromUtf8(raw).trimmed();
             const QString value = line.section(u'=', 1).remove(u'"').trimmed();
             if (line.startsWith(QLatin1String("XKBLAYOUT="))) {
-                layout = first(value);
+                layout = at(value, index);
             } else if (line.startsWith(QLatin1String("XKBVARIANT="))) {
-                variant = first(value);
+                variant = at(value, index);
             }
         }
         if (const uint32_t id = lookup(layout, variant)) {

@@ -186,6 +186,51 @@ UPDATE_CHECK_EVERY = 3600
 UPDATE_RESTART_DAYS = 7
 # A restart that installs updates can take a while to shut down.
 UPDATE_RESTART_WAIT = 900
+# Weekly updates (Settings' Windows updates): how often, how long one round
+# may take, how often it is looked at, and how soon a failed one is retried.
+INSTALL_UPDATES_EVERY = 7 * 24 * 3600
+INSTALL_UPDATES_MAX = 3 * 3600
+INSTALL_UPDATES_POLL = 15
+INSTALL_UPDATES_RETRY = 6 * 3600
+UPDATES_HOLD = "updates"
+UPDATES_RESULT = r"C:\ProgramData\WildOS\updates-result.json"
+# The same updates Windows' own Settings installs by itself: no optional
+# previews, no drivers (the virtual PC's are Wild OS's), no new version of
+# Windows, and nothing that would stop to ask.
+INSTALL_UPDATES_SCRIPT = r"""$ErrorActionPreference = 'Stop'
+$out = 'C:\ProgramData\WildOS\updates-result.json'
+Remove-Item $out -Force -ErrorAction SilentlyContinue
+$r = @{ok = $false; installed = @(); failed = @(); restart = $false; error = ''}
+try {
+    $session = New-Object -ComObject Microsoft.Update.Session
+    $session.ClientApplicationID = 'Wild OS'
+    $found = $session.CreateUpdateSearcher().Search("IsInstalled=0 and IsHidden=0 and Type='Software'").Updates
+    $want = New-Object -ComObject Microsoft.Update.UpdateColl
+    foreach ($u in $found) {
+        $upgrade = @($u.Categories | Where-Object { $_.CategoryID -eq '3689bdc8-b205-4af4-8d4a-a63924c5e9d5' }).Count
+        if ($u.BrowseOnly -or $upgrade -or $u.InstallationBehavior.CanRequestUserInput) { continue }
+        if (-not $u.EulaAccepted) { $u.AcceptEula() }
+        [void]$want.Add($u)
+    }
+    if ($want.Count) {
+        $d = $session.CreateUpdateDownloader(); $d.Updates = $want; [void]$d.Download()
+        $ready = New-Object -ComObject Microsoft.Update.UpdateColl
+        foreach ($u in $want) { if ($u.IsDownloaded) { [void]$ready.Add($u) } else { $r.failed += $u.Title } }
+        if ($ready.Count) {
+            $i = $session.CreateUpdateInstaller(); $i.Updates = $ready; $done = $i.Install()
+            $r.restart = [bool]$done.RebootRequired
+            for ($n = 0; $n -lt $ready.Count; $n++) {
+                if ($done.GetUpdateResult($n).ResultCode -in 2, 3) { $r.installed += $ready.Item($n).Title }
+                else { $r.failed += $ready.Item($n).Title }
+            }
+        }
+    }
+    $r.ok = $r.failed.Count -eq 0
+} catch { $r.error = $_.Exception.Message }
+[IO.File]::WriteAllText($out, ($r | ConvertTo-Json -Compress))
+"""
+REBOOT_KEYS = (r"HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\WindowsUpdate\Auto Update\RebootRequired",
+               r"HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Component Based Servicing\RebootPending")
 # log_boot_times: a minute after a cold start, once it has settled.
 BOOT_TIMES_AFTER = 60
 # Seconds Remote Desktop gets to answer: a Windows starting from off, and one
@@ -249,9 +294,9 @@ def app_problems_script(since_ms):
     problem report only sees Wild OS's own log."""
     since_ms = max(0, int(since_ms))
     return ("$since = [DateTimeOffset]::FromUnixTimeMilliseconds(%d).UtcDateTime.ToLocalTime(); "
-            "Get-WinEvent -FilterHashtable @{LogName='Application'; Id=1000,1002; StartTime=$since} "
+            "Get-WinEvent -FilterHashtable @{LogName='Application'; ProviderName='Application Error','Application Hang'; Id=1000,1002; StartTime=$since} "
             "-MaxEvents 20 -ErrorAction SilentlyContinue | Sort-Object TimeCreated | ForEach-Object { "
-            "$v = $_.Properties | ForEach-Object { [string]$_.Value }; "
+            "$v = @($_.Properties | ForEach-Object { [string]$_.Value }); "
             "$mod = if ($_.Id -eq 1000) { $v[3] } else { '' }; "
             "'{0}|{1}|{2}|{3}' -f ([DateTimeOffset]$_.TimeCreated).ToUnixTimeMilliseconds(), $_.Id, $v[0], $mod }" % since_ms)
 
@@ -419,6 +464,8 @@ class Service:
         self.pc_shutting_down = False
         self.memory_tried = -MEMORY_RETRY
         self.update_checked = -UPDATE_CHECK_EVERY
+        self.updates_running = False
+        self.updates_tried = -INSTALL_UPDATES_RETRY
         self.guest_update_tried = -3600.0
         self.idle_timer = None
         self.installer_timer = None
@@ -604,6 +651,7 @@ class Service:
         elif st == "paused":
             virsh.resume(self.domain)
         deadline = time.monotonic() + wait
+        self.note_waiting_update()
         try:
             # libvirt answers only once Windows has switched itself off, so
             # running out of time here means Windows is still shutting down.
@@ -1538,6 +1586,80 @@ class Service:
         wait = max(0, d - time.monotonic())
         self.idle_timer = GLib.timeout_add(int(wait * 1000) + 50, self.idle_fired)
 
+    def updates_due(self):
+        """Whether to install Windows' updates now that no app is open: only
+        when chosen in Settings, on mains, and a week after the last time.
+        The person's own Windows keeps to its own update settings."""
+        if self.state.get("updates") != "weekly" or self.state.get("existing") or self.state.get("setting_up"):
+            return False
+        if self.updates_running or self.power.on_battery or virsh.state(self.domain) != "running":
+            return False
+        if time.monotonic() - self.updates_tried < INSTALL_UPDATES_RETRY:
+            return False
+        # A clock set back leaves a time still to come: due, not never.
+        return not 0 <= time.time() - self.state.get("updates_at", 0) < INSTALL_UPDATES_EVERY
+
+    def install_updates(self):
+        """Installs Windows' updates while no app is open. Windows stays
+        running for it, at a background share of the processor until an app
+        is opened (m_wake_launch gives it all back). A restart they need
+        comes the next time Windows is idle (windows_needs_restart)."""
+        log("no Windows app open: installing Windows' updates")
+        self.updates_running = True
+        self.updates_tried = time.monotonic()
+        self.life.hold(time.monotonic(), UPDATES_HOLD, True)
+        self.changed()
+
+        def work():
+            self.set_cpu_weight(BACKGROUND_CPU_WEIGHT)
+            try:
+                pid = qga.start_powershell(self.domain, INSTALL_UPDATES_SCRIPT)
+                deadline = time.monotonic() + INSTALL_UPDATES_MAX
+                while qga.running(self.domain, pid):
+                    if virsh.state(self.domain) in ("shut off", ""):
+                        raise RuntimeError("Windows was shut down meanwhile")
+                    if time.monotonic() > deadline:
+                        raise RuntimeError(f"not finished after {INSTALL_UPDATES_MAX // 3600} hours")
+                    time.sleep(INSTALL_UPDATES_POLL)
+                data = json.loads(qga.read_file(self.domain, UPDATES_RESULT) or b"{}")
+                if not isinstance(data, dict):
+                    raise ValueError("no result")
+                return data
+            finally:
+                self.set_cpu_weight(100)
+
+        def finished(result):
+            self.updates_running = False
+            self.life.hold(time.monotonic(), UPDATES_HOLD, False)
+            if isinstance(result, Exception):
+                log("Windows' updates:", result)
+            else:
+                log("Windows' updates: installed", json.dumps(result.get("installed") or []),
+                    "failed", json.dumps(result.get("failed") or []), result.get("error") or "")
+                if result.get("ok"):
+                    self.state["updates_at"] = int(time.time())
+                    self.save_state()
+                if result.get("restart"):
+                    self.update_checked = -UPDATE_CHECK_EVERY
+            self.schedule_idle()
+            self.changed()
+
+        dbusutil.in_thread(work, done=finished)
+
+    def note_waiting_update(self):
+        """Before a clean shutdown: whether Windows has an update to finish
+        as it stops and starts again, which can take minutes and is said on
+        the loading window of an app opened then."""
+        waiting = False
+        try:
+            waiting = any(qga.run(self.domain, r"C:\Windows\System32\reg.exe", ["query", key], 10)[0] == 0 for key in REBOOT_KEYS)
+        except (virsh.VirshError, ValueError, KeyError, TimeoutError) as e:
+            log("couldn't ask Windows about waiting updates:", e)
+        # Kept with the state: Windows may next start after the PC has.
+        if waiting != bool(self.state.get("finishing_updates")):
+            self.state["finishing_updates"] = waiting
+            self.save_state()
+
     def restart_wanted(self):
         """A new memory limit, or Windows' sign-in needing to start afresh
         (opengl), both waiting for a clean shutdown while no app is open."""
@@ -1559,6 +1681,7 @@ class Service:
                 self.wake()
             elif st == "shut off":
                 return True
+            self.note_waiting_update()
             virsh.run("shutdown", self.domain)
             deadline = time.monotonic() + 180
             while time.monotonic() < deadline:
@@ -1591,6 +1714,9 @@ class Service:
                 and virsh.state(self.domain) == "running" and self.guest_outdated()):
             log(f"no Windows app open for {self.cfg['idle_seconds']} s: updating wild-guest inside Windows first")
             self.update_guest()
+            return False
+        if self.life.due(time.monotonic()) and not self.busy_action and self.updates_due():
+            self.install_updates()
             return False
         if self.life.due(time.monotonic()) and not self.busy_action:
             choose = lifecycle.existing_idle_action if self.state.get("existing") else lifecycle.idle_action
@@ -1693,6 +1819,7 @@ class Service:
         self.changed()
 
         def work():
+            self.note_waiting_update()
             virsh.run("shutdown", self.domain, check=False)
             deadline = time.monotonic() + UPDATE_RESTART_WAIT
             while virsh.state(self.domain) != "shut off":
@@ -1983,6 +2110,8 @@ class Service:
             if not qga.wait(self.domain, 30 if st != "shut off" else 240):
                 raise RuntimeError("Windows didn't respond after starting")
             stages["guest_agent"] = round(time.monotonic() - t0, 2)
+            if self.state.pop("finishing_updates", None):
+                self.save_state()
             stage("preparing")
             try:
                 qga.set_time(self.domain)
@@ -2109,6 +2238,8 @@ class Service:
             "idle_in": None if d is None else max(0, round(d - time.monotonic(), 1)),
             "when_idle": self.state["when_idle"],
             "start_windows": self.start_windows(),
+            "updates": {"when": self.state.get("updates") or "manual", "running": self.updates_running,
+                        "at": self.state.get("updates_at")},
             "on_battery": self.power.on_battery,
             "guest": {"connected": self.link.connected, "version": (self.link.hello or {}).get("version"),
                       "sessions": (self.link.hello or {}).get("sessions")},
@@ -2204,12 +2335,18 @@ class Service:
             self.refresh()
 
         def progress(stage, seconds, came_from):
-            info = json.dumps({"launch": launch, "stage": stage, "seconds": seconds, "from": came_from})
+            info = json.dumps({"launch": launch, "stage": stage, "seconds": seconds, "from": came_from,
+                               "updates": bool(self.state.get("finishing_updates"))})
             GLib.idle_add(lambda: (self.export.emit("WakeStage", "(s)", info), False)[1])
 
         def work():
             # A pause or save already under way finishes first.
+            said = False
             while self.busy_action:
+                if self.state.get("finishing_updates") and not said:
+                    # A restart that installs updates can take minutes.
+                    said = True
+                    progress("starting", round(time.monotonic() - arrived, 2), "stopped")
                 time.sleep(0.1)
             # Someone is waiting now: a boot started ahead of time gets the
             # whole processor again (one virsh call, so only when it may not
@@ -2514,7 +2651,7 @@ class Service:
         self.changed()
         # A Windows already paused in memory follows the new choice now
         # (shut down or saved), rather than at the next app it opens.
-        if key == "when_idle":
+        if key in ("when_idle", "updates"):
             self.schedule_idle()
         return ""
 

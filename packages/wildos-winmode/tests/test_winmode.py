@@ -994,7 +994,7 @@ class GuestUpdate(unittest.TestCase):
                             cfg={"idle_seconds": 60}, state={"when_idle": "automatic"}, idle_timer=1,
                             restart_wanted=lambda: False, guest_outdated=lambda: True,
                             update_guest=lambda: calls.append("update"), run_idle=lambda a: calls.append(a),
-                            power=SimpleNamespace(on_battery=False))
+                            updates_due=lambda: False, power=SimpleNamespace(on_battery=False))
         with mock.patch.object(system.time, "monotonic", lambda: 100.0), \
                 mock.patch.object(system.virsh, "state", lambda d: "running"):
             system.Service.idle_fired(s)

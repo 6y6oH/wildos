@@ -168,6 +168,7 @@ namespace WildOS.Guest
             {
                 lock (connecting)
                 {
+                    Arranging();
                     MapDrive();
                     if (!redraw) return;
                     Thread.Sleep(500);
@@ -178,6 +179,23 @@ namespace WildOS.Guest
             });
             t.IsBackground = true;
             t.Start();
+        }
+
+        // Wild OS snaps windows itself, and Windows snapping a RemoteApp window
+        // as well moves it from under the pointer. The whole Windows desktop
+        // (its shell is Explorer) keeps Windows' own. Never saved, so the
+        // person's setting is untouched and holds everywhere else.
+        static void Arranging()
+        {
+            uint own = (uint)Process.GetCurrentProcess().SessionId;
+            bool apps = false;
+            foreach (var p in Process.GetProcessesByName("rdpshell"))
+            {
+                uint session;
+                if (Native.ProcessIdToSessionId((uint)p.Id, out session) && session == own) apps = true;
+            }
+            if (!Native.SetSystemParameter(Native.SPI_SETWINARRANGING, apps ? 0u : 1u, IntPtr.Zero, 0))
+                Log.Write("window snapping: Windows refused the change");
         }
 
         // Z: is the folders Wild OS shares through the RemoteApp connection
