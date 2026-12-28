@@ -577,6 +577,22 @@
             <source>Light by day and dark after sunset</source>
             <translation>Sáng vào ban ngày và tối sau khi mặt trời lặn</translation>
         </message>
+        <message>
+            <source>File name extensions</source>
+            <translation>Phần mở rộng tên tệp</translation>
+        </message>
+        <message>
+            <source>Names look like "%1"</source>
+            <translation>Tên hiển thị như "%1"</translation>
+        </message>
+        <message>
+            <source>Hidden</source>
+            <translation>Ẩn</translation>
+        </message>
+        <message>
+            <source>Shown</source>
+            <translation>Hiện</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

@@ -577,6 +577,22 @@
             <source>Light by day and dark after sunset</source>
             <translation>สว่างตอนกลางวันและมืดหลังพระอาทิตย์ตก</translation>
         </message>
+        <message>
+            <source>File name extensions</source>
+            <translation>นามสกุลไฟล์</translation>
+        </message>
+        <message>
+            <source>Names look like "%1"</source>
+            <translation>ชื่อจะแสดงเป็น "%1"</translation>
+        </message>
+        <message>
+            <source>Hidden</source>
+            <translation>ซ่อน</translation>
+        </message>
+        <message>
+            <source>Shown</source>
+            <translation>แสดง</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

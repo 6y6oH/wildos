@@ -577,6 +577,22 @@
             <source>Light by day and dark after sunset</source>
             <translation>Світла вдень і темна після заходу сонця</translation>
         </message>
+        <message>
+            <source>File name extensions</source>
+            <translation>Розширення імен файлів</translation>
+        </message>
+        <message>
+            <source>Names look like "%1"</source>
+            <translation>Імена виглядають як "%1"</translation>
+        </message>
+        <message>
+            <source>Hidden</source>
+            <translation>Приховані</translation>
+        </message>
+        <message>
+            <source>Shown</source>
+            <translation>Показані</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

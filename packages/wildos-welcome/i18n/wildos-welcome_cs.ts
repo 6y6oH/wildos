@@ -577,6 +577,22 @@
             <source>Light by day and dark after sunset</source>
             <translation>Ve dne světlý, po západu slunce tmavý</translation>
         </message>
+        <message>
+            <source>File name extensions</source>
+            <translation>Přípony názvů souborů</translation>
+        </message>
+        <message>
+            <source>Names look like "%1"</source>
+            <translation>Názvy vypadají jako "%1"</translation>
+        </message>
+        <message>
+            <source>Hidden</source>
+            <translation>Skryté</translation>
+        </message>
+        <message>
+            <source>Shown</source>
+            <translation>Zobrazené</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

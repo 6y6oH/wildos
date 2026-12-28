@@ -577,6 +577,22 @@
             <source>Light by day and dark after sunset</source>
             <translation>Ljust på dagen och mörkt efter solnedgången</translation>
         </message>
+        <message>
+            <source>File name extensions</source>
+            <translation>Filnamnstillägg</translation>
+        </message>
+        <message>
+            <source>Names look like "%1"</source>
+            <translation>Namn ser ut som "%1"</translation>
+        </message>
+        <message>
+            <source>Hidden</source>
+            <translation>Dolda</translation>
+        </message>
+        <message>
+            <source>Shown</source>
+            <translation>Synliga</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

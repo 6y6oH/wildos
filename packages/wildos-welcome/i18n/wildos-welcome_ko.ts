@@ -577,6 +577,22 @@
             <source>Light by day and dark after sunset</source>
             <translation>낮에는 밝게, 해가 지면 어둡게</translation>
         </message>
+        <message>
+            <source>File name extensions</source>
+            <translation>파일 확장명</translation>
+        </message>
+        <message>
+            <source>Names look like "%1"</source>
+            <translation>이름이 "%1"처럼 표시됩니다</translation>
+        </message>
+        <message>
+            <source>Hidden</source>
+            <translation>숨김</translation>
+        </message>
+        <message>
+            <source>Shown</source>
+            <translation>표시</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

@@ -577,6 +577,22 @@
             <source>Light by day and dark after sunset</source>
             <translation>పగలు లైట్, సూర్యాస్తమయం తర్వాత డార్క్</translation>
         </message>
+        <message>
+            <source>File name extensions</source>
+            <translation>ఫైల్ పేరు పొడిగింపులు</translation>
+        </message>
+        <message>
+            <source>Names look like "%1"</source>
+            <translation>పేర్లు "%1" లా కనిపిస్తాయి</translation>
+        </message>
+        <message>
+            <source>Hidden</source>
+            <translation>దాచబడ్డాయి</translation>
+        </message>
+        <message>
+            <source>Shown</source>
+            <translation>చూపబడ్డాయి</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

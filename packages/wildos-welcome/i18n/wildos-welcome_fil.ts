@@ -577,6 +577,22 @@
             <source>Light by day and dark after sunset</source>
             <translation>Maliwanag sa araw at madilim paglubog ng araw</translation>
         </message>
+        <message>
+            <source>File name extensions</source>
+            <translation>Mga extension ng pangalan ng file</translation>
+        </message>
+        <message>
+            <source>Names look like "%1"</source>
+            <translation>Ganito ang hitsura ng mga pangalan: "%1"</translation>
+        </message>
+        <message>
+            <source>Hidden</source>
+            <translation>Nakatago</translation>
+        </message>
+        <message>
+            <source>Shown</source>
+            <translation>Nakikita</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

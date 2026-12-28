@@ -577,6 +577,22 @@
             <source>Light by day and dark after sunset</source>
             <translation>Clair le jour et sombre après le coucher du soleil</translation>
         </message>
+        <message>
+            <source>File name extensions</source>
+            <translation>Extensions de noms de fichiers</translation>
+        </message>
+        <message>
+            <source>Names look like "%1"</source>
+            <translation>Les noms ressemblent à "%1"</translation>
+        </message>
+        <message>
+            <source>Hidden</source>
+            <translation>Masquées</translation>
+        </message>
+        <message>
+            <source>Shown</source>
+            <translation>Affichées</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

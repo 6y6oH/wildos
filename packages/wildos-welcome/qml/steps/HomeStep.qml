@@ -3,8 +3,8 @@ import QtQuick.Layouts
 import WildOS.Welcome
 import WildOS.UI as UI
 
-// Make it yours: a live picture of the desktop, then the taskbar, appearance
-// and accent. Each choice is applied the moment it is picked, so the
+// Make it yours: a live picture of the desktop, then the taskbar, appearance,
+// accent and file names. Each choice is applied the moment it is picked, so the
 // preview, the desktop behind and the sheet all change with it.
 StepPage {
     id: page
@@ -26,7 +26,9 @@ StepPage {
     DesktopPreview {
         Layout.alignment: Qt.AlignHCenter
         Layout.preferredWidth: Math.min(560, page.width - 80)
-        Layout.preferredHeight: 230
+        // Smaller where the sheet is short, so every choice below shows
+        // without scrolling.
+        Layout.preferredHeight: Math.max(120, Math.min(230, page.height - choices.implicitHeight - 238))
         leftAligned: Setup.taskbarLayout === Setup.LeftAligned
         floating: Setup.taskbarFloating
         time: page.time
@@ -36,6 +38,7 @@ StepPage {
     }
 
     UI.Card {
+        id: choices
         Layout.fillWidth: true
 
         Column {
@@ -122,6 +125,22 @@ StepPage {
                             onClicked: Setup.setAccent(modelData.colour)
                         }
                     }
+                }
+            }
+
+            UI.ListRow {
+                question: true
+                title: qsTr("File name extensions")
+                description: qsTr("Names look like \"%1\"").arg(Setup.showExtensions ? "holiday.jpg" : "holiday")
+
+                UI.Segments {
+                    accessibleName: qsTr("File name extensions")
+                    current: Setup.showExtensions
+                    model: [
+                        { value: false, text: qsTr("Hidden") },
+                        { value: true, text: qsTr("Shown") }
+                    ]
+                    onPicked: value => Setup.setShowExtensions(value)
                 }
             }
         }

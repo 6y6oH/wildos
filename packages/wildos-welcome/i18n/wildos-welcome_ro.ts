@@ -577,6 +577,22 @@
             <source>Light by day and dark after sunset</source>
             <translation>Luminos ziua și întunecat după apus</translation>
         </message>
+        <message>
+            <source>File name extensions</source>
+            <translation>Extensii de nume de fișier</translation>
+        </message>
+        <message>
+            <source>Names look like "%1"</source>
+            <translation>Numele arată ca "%1"</translation>
+        </message>
+        <message>
+            <source>Hidden</source>
+            <translation>Ascunse</translation>
+        </message>
+        <message>
+            <source>Shown</source>
+            <translation>Afișate</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

@@ -276,6 +276,7 @@ FocusScope {
                     model: home.launcher.recentFiles
                     delegate: RecentRow {
                         grid: recentGrid
+                        showExtensions: home.launcher.showExtensions
                     }
                     onActivated: index => {
                         if (model.trigger(index, "", null)) {

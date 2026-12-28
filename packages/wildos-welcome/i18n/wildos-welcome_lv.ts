@@ -577,6 +577,22 @@
             <source>Light by day and dark after sunset</source>
             <translation>Gaišs dienā un tumšs pēc saulrieta</translation>
         </message>
+        <message>
+            <source>File name extensions</source>
+            <translation>Failu nosaukumu paplašinājumi</translation>
+        </message>
+        <message>
+            <source>Names look like "%1"</source>
+            <translation>Nosaukumi izskatās šādi: "%1"</translation>
+        </message>
+        <message>
+            <source>Hidden</source>
+            <translation>Paslēpti</translation>
+        </message>
+        <message>
+            <source>Shown</source>
+            <translation>Redzami</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

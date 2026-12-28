@@ -577,6 +577,22 @@
             <source>Light by day and dark after sunset</source>
             <translation>昼はライト、日没後はダーク</translation>
         </message>
+        <message>
+            <source>File name extensions</source>
+            <translation>ファイル名拡張子</translation>
+        </message>
+        <message>
+            <source>Names look like "%1"</source>
+            <translation>名前は "%1" のように表示されます</translation>
+        </message>
+        <message>
+            <source>Hidden</source>
+            <translation>非表示</translation>
+        </message>
+        <message>
+            <source>Shown</source>
+            <translation>表示</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

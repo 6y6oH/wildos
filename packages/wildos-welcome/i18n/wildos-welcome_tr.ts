@@ -577,6 +577,22 @@
             <source>Light by day and dark after sunset</source>
             <translation>Gündüz açık, gün batımından sonra koyu</translation>
         </message>
+        <message>
+            <source>File name extensions</source>
+            <translation>Dosya adı uzantıları</translation>
+        </message>
+        <message>
+            <source>Names look like "%1"</source>
+            <translation>Adlar "%1" gibi görünür</translation>
+        </message>
+        <message>
+            <source>Hidden</source>
+            <translation>Gizli</translation>
+        </message>
+        <message>
+            <source>Shown</source>
+            <translation>Görünür</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

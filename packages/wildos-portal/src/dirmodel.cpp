@@ -164,6 +164,8 @@ DirModel::DirModel(QObject *parent)
     m_collator.setLocale(RegionLocale::collation());
     m_collator.setNumericMode(true);
     m_collator.setCaseSensitivity(Qt::CaseInsensitive);
+    // Files may have changed it since the last dialog.
+    KSharedConfig::openConfig(QStringLiteral("wildosfilesrc"))->reparseConfiguration();
     const KConfigGroup view(KSharedConfig::openConfig(QStringLiteral("wildosfilesrc")), QStringLiteral("View"));
     m_showHidden = view.readEntry("ShowHidden", false);
     m_lister->setAutoErrorHandlingEnabled(false);

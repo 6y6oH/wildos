@@ -577,6 +577,22 @@
             <source>Light by day and dark after sunset</source>
             <translation>Overdag licht en na zonsondergang donker</translation>
         </message>
+        <message>
+            <source>File name extensions</source>
+            <translation>Bestandsnaamextensies</translation>
+        </message>
+        <message>
+            <source>Names look like "%1"</source>
+            <translation>Namen zien eruit als "%1"</translation>
+        </message>
+        <message>
+            <source>Hidden</source>
+            <translation>Verborgen</translation>
+        </message>
+        <message>
+            <source>Shown</source>
+            <translation>Zichtbaar</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

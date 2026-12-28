@@ -577,6 +577,22 @@
             <source>Light by day and dark after sunset</source>
             <translation>白天淺色，日落後深色</translation>
         </message>
+        <message>
+            <source>File name extensions</source>
+            <translation>副檔名</translation>
+        </message>
+        <message>
+            <source>Names look like "%1"</source>
+            <translation>名稱會顯示為「%1」</translation>
+        </message>
+        <message>
+            <source>Hidden</source>
+            <translation>隱藏</translation>
+        </message>
+        <message>
+            <source>Shown</source>
+            <translation>顯示</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

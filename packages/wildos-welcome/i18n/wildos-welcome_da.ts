@@ -577,6 +577,22 @@
             <source>Light by day and dark after sunset</source>
             <translation>Lyst om dagen og mørkt efter solnedgang</translation>
         </message>
+        <message>
+            <source>File name extensions</source>
+            <translation>Filtypenavne</translation>
+        </message>
+        <message>
+            <source>Names look like "%1"</source>
+            <translation>Navne ser ud som "%1"</translation>
+        </message>
+        <message>
+            <source>Hidden</source>
+            <translation>Skjult</translation>
+        </message>
+        <message>
+            <source>Shown</source>
+            <translation>Vist</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

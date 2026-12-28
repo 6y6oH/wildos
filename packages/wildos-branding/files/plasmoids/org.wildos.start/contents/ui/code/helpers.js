@@ -251,7 +251,8 @@ function appName(favoriteId, display) {
     return id in friendlyNames ? qsTr(friendlyNames[id]) : (display ?? "");
 }
 
-// Wild OS hides file extensions in search and recents.
+// Wild OS hides file extensions in search and recents unless they were asked
+// for (showExtensions in main.qml).
 function withoutExtension(name) {
     const text = String(name ?? "");
     const dot = text.lastIndexOf(".");

@@ -577,6 +577,22 @@
             <source>Light by day and dark after sunset</source>
             <translation>Päeval hele ja pärast loojangut tume</translation>
         </message>
+        <message>
+            <source>File name extensions</source>
+            <translation>Failinime laiendid</translation>
+        </message>
+        <message>
+            <source>Names look like "%1"</source>
+            <translation>Nimed näevad välja nagu "%1"</translation>
+        </message>
+        <message>
+            <source>Hidden</source>
+            <translation>Peidetud</translation>
+        </message>
+        <message>
+            <source>Shown</source>
+            <translation>Nähtavad</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

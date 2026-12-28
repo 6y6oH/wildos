@@ -577,6 +577,22 @@
             <source>Light by day and dark after sunset</source>
             <translation>Φωτεινό τη μέρα και σκούρο μετά τη δύση</translation>
         </message>
+        <message>
+            <source>File name extensions</source>
+            <translation>Επεκτάσεις ονομάτων αρχείων</translation>
+        </message>
+        <message>
+            <source>Names look like "%1"</source>
+            <translation>Τα ονόματα εμφανίζονται ως "%1"</translation>
+        </message>
+        <message>
+            <source>Hidden</source>
+            <translation>Κρυφές</translation>
+        </message>
+        <message>
+            <source>Shown</source>
+            <translation>Ορατές</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

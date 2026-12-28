@@ -577,6 +577,22 @@
             <source>Light by day and dark after sunset</source>
             <translation>Päivällä vaalea ja auringonlaskun jälkeen tumma</translation>
         </message>
+        <message>
+            <source>File name extensions</source>
+            <translation>Tiedostonimien laajennukset</translation>
+        </message>
+        <message>
+            <source>Names look like "%1"</source>
+            <translation>Nimet näyttävät tältä: "%1"</translation>
+        </message>
+        <message>
+            <source>Hidden</source>
+            <translation>Piilotettu</translation>
+        </message>
+        <message>
+            <source>Shown</source>
+            <translation>Näkyvissä</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

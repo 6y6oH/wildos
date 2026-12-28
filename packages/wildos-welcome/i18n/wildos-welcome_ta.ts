@@ -577,6 +577,22 @@
             <source>Light by day and dark after sunset</source>
             <translation>பகலில் வெளிர், சூரியன் மறைந்த பின் இருள்</translation>
         </message>
+        <message>
+            <source>File name extensions</source>
+            <translation>கோப்புப் பெயர் நீட்டிப்புகள்</translation>
+        </message>
+        <message>
+            <source>Names look like "%1"</source>
+            <translation>பெயர்கள் "%1" போல் தெரியும்</translation>
+        </message>
+        <message>
+            <source>Hidden</source>
+            <translation>மறைக்கப்பட்டவை</translation>
+        </message>
+        <message>
+            <source>Shown</source>
+            <translation>காட்டப்படுபவை</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

@@ -577,6 +577,22 @@
             <source>Light by day and dark after sunset</source>
             <translation>Clar de dia i fosc després de la posta de sol</translation>
         </message>
+        <message>
+            <source>File name extensions</source>
+            <translation>Extensions de nom de fitxer</translation>
+        </message>
+        <message>
+            <source>Names look like "%1"</source>
+            <translation>Els noms es veuen com "%1"</translation>
+        </message>
+        <message>
+            <source>Hidden</source>
+            <translation>Amagades</translation>
+        </message>
+        <message>
+            <source>Shown</source>
+            <translation>Visibles</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

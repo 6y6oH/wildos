@@ -577,6 +577,22 @@
             <source>Light by day and dark after sunset</source>
             <translation>فاتح نهارًا وداكن بعد غروب الشمس</translation>
         </message>
+        <message>
+            <source>File name extensions</source>
+            <translation>امتدادات أسماء الملفات</translation>
+        </message>
+        <message>
+            <source>Names look like "%1"</source>
+            <translation>تظهر الأسماء هكذا: "%1"</translation>
+        </message>
+        <message>
+            <source>Hidden</source>
+            <translation>مخفية</translation>
+        </message>
+        <message>
+            <source>Shown</source>
+            <translation>ظاهرة</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

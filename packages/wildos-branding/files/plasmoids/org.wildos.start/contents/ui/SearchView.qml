@@ -140,7 +140,7 @@ FocusScope {
         default: {
             const trail = Helpers.folderTrail(url, launcher.homePath);
             return {
-                title: Helpers.withoutExtension(m.display),
+                title: launcher.showExtensions ? m.display : Helpers.withoutExtension(m.display),
                 subtitle: trail.length > 0 ? trail : (m.description ?? ""),
                 detail: trail.length > 0 ? qsTr("File in %1").arg(trail) : (m.description ?? qsTr("File")),
             };

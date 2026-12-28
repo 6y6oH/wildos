@@ -27,6 +27,9 @@ class Setup : public QObject
     // Panels floating above the edge rather than a bar along it, as
     // Settings > Personalisation > Taskbar style sets it.
     Q_PROPERTY(bool taskbarFloating READ taskbarFloating NOTIFY taskbarFloatingChanged)
+    // Whether file names show their endings, the same switch as Files' View
+    // menu. The desktop and the Open and Save windows follow it too.
+    Q_PROPERTY(bool showExtensions READ showExtensions NOTIFY showExtensionsChanged)
     Q_PROPERTY(QString firstName READ firstName CONSTANT)
     // The installer's Your setup step already asked about Windows programs.
     Q_PROPERTY(bool windowsAsked READ windowsAsked CONSTANT)
@@ -44,6 +47,7 @@ public:
     int taskbarLayout() const { return m_taskbarLayout; }
     bool taskbarLayoutKnown() const { return m_taskbarLayoutKnown; }
     bool taskbarFloating() const { return m_taskbarFloating; }
+    bool showExtensions() const { return m_showExtensions; }
     QString firstName() const;
     static bool windowsAsked();
 
@@ -53,6 +57,7 @@ public:
     Q_INVOKABLE void setAutomaticTheme();
     Q_INVOKABLE void setTaskbarLayout(int layout);
     Q_INVOKABLE void setTaskbarFloating(bool floating);
+    Q_INVOKABLE void setShowExtensions(bool show);
     Q_INVOKABLE void finish();
     Q_INVOKABLE void quit();
 
@@ -75,6 +80,7 @@ Q_SIGNALS:
     void colourSchemeChanged();
     void taskbarLayoutChanged();
     void taskbarFloatingChanged();
+    void showExtensionsChanged();
 
 private:
     void readAccent();
@@ -92,4 +98,5 @@ private:
     int m_taskbarLayout = Centred;
     bool m_taskbarLayoutKnown = false;
     bool m_taskbarFloating = false;
+    bool m_showExtensions = false;
 };

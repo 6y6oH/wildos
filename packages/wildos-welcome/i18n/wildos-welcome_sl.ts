@@ -577,6 +577,22 @@
             <source>Light by day and dark after sunset</source>
             <translation>Podnevi svetlo, po sončnem zahodu temno</translation>
         </message>
+        <message>
+            <source>File name extensions</source>
+            <translation>Končnice imen datotek</translation>
+        </message>
+        <message>
+            <source>Names look like "%1"</source>
+            <translation>Imena so videti kot "%1"</translation>
+        </message>
+        <message>
+            <source>Hidden</source>
+            <translation>Skrite</translation>
+        </message>
+        <message>
+            <source>Shown</source>
+            <translation>Prikazane</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

@@ -577,6 +577,22 @@
             <source>Light by day and dark after sunset</source>
             <translation>Cerah pada waktu siang dan gelap selepas matahari terbenam</translation>
         </message>
+        <message>
+            <source>File name extensions</source>
+            <translation>Sambungan nama fail</translation>
+        </message>
+        <message>
+            <source>Names look like "%1"</source>
+            <translation>Nama kelihatan seperti "%1"</translation>
+        </message>
+        <message>
+            <source>Hidden</source>
+            <translation>Tersembunyi</translation>
+        </message>
+        <message>
+            <source>Shown</source>
+            <translation>Ditunjukkan</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

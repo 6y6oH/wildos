@@ -13,6 +13,7 @@ Item {
     required property int index
     required property var model
     required property NavGrid grid
+    property bool showExtensions: false
 
     readonly property bool isImage: Helpers.isImage(model.url)
 
@@ -74,7 +75,7 @@ Item {
             id: title
             width: parent.width
             font.weight: UI.Style.weightMedium
-            text: Helpers.withoutExtension(row.model.display)
+            text: row.showExtensions ? row.model.display : Helpers.withoutExtension(row.model.display)
         }
 
         UI.Label {

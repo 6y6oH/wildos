@@ -577,6 +577,22 @@
             <source>Light by day and dark after sunset</source>
             <translation>Nappal világos, napnyugta után sötét</translation>
         </message>
+        <message>
+            <source>File name extensions</source>
+            <translation>Fájlnévkiterjesztések</translation>
+        </message>
+        <message>
+            <source>Names look like "%1"</source>
+            <translation>A nevek így néznek ki: "%1"</translation>
+        </message>
+        <message>
+            <source>Hidden</source>
+            <translation>Rejtve</translation>
+        </message>
+        <message>
+            <source>Shown</source>
+            <translation>Látható</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

@@ -577,6 +577,22 @@
             <source>Light by day and dark after sunset</source>
             <translation>দিনে হালকা, সূর্যাস্তের পর গাঢ়</translation>
         </message>
+        <message>
+            <source>File name extensions</source>
+            <translation>ফাইলের নামের এক্সটেনশন</translation>
+        </message>
+        <message>
+            <source>Names look like "%1"</source>
+            <translation>নাম "%1"-এর মতো দেখাবে</translation>
+        </message>
+        <message>
+            <source>Hidden</source>
+            <translation>লুকানো</translation>
+        </message>
+        <message>
+            <source>Shown</source>
+            <translation>দেখানো</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

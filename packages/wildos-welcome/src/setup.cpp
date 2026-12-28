@@ -119,6 +119,7 @@ Setup::Setup(QObject *parent)
     readTaskbarLayout();
     if (!s_planning) {
         m_taskbarFloating = KSharedConfig::openConfig(QStringLiteral("wildosrc"))->group(QStringLiteral("Taskbar")).readEntry("Style") == QLatin1String("floating");
+        m_showExtensions = KSharedConfig::openConfig(QStringLiteral("wildosfilesrc"))->group(QStringLiteral("View")).readEntry("ShowExtensions", false);
     }
 }
 
@@ -358,6 +359,20 @@ void Setup::setTaskbarFloating(bool floating)
     Q_EMIT taskbarFloatingChanged();
 }
 
+void Setup::setShowExtensions(bool show)
+{
+    if (show == m_showExtensions) {
+        return;
+    }
+    if (!s_planning) {
+        KSharedConfigPtr config = KSharedConfig::openConfig(QStringLiteral("wildosfilesrc"));
+        config->group(QStringLiteral("View")).writeEntry("ShowExtensions", show);
+        config->sync();
+    }
+    m_showExtensions = show;
+    Q_EMIT showExtensionsChanged();
+}
+
 void Setup::finish()
 {
     KSharedConfigPtr config = KSharedConfig::openConfig(flagFile);
@@ -411,6 +426,7 @@ QVariantMap Setup::plan() const
         {QStringLiteral("automaticTheme"), m_automaticTheme},
         {QStringLiteral("taskbarLeft"), m_taskbarLayout == LeftAligned},
         {QStringLiteral("taskbarFloating"), m_taskbarFloating},
+        {QStringLiteral("showExtensions"), m_showExtensions},
     };
 }
 
@@ -432,6 +448,7 @@ void Setup::apply(const QVariantMap &plan, std::function<void()> done)
     }
 
     setTaskbarFloating(plan.value(QStringLiteral("taskbarFloating")).toBool());
+    setShowExtensions(plan.value(QStringLiteral("showExtensions")).toBool());
 
     if (!plan.value(QStringLiteral("taskbarLeft")).toBool()) {
         done();

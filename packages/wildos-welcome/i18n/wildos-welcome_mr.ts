@@ -577,6 +577,22 @@
             <source>Light by day and dark after sunset</source>
             <translation>दिवसा फिकट आणि सूर्यास्तानंतर गडद</translation>
         </message>
+        <message>
+            <source>File name extensions</source>
+            <translation>फाइल नावाचे विस्तार</translation>
+        </message>
+        <message>
+            <source>Names look like "%1"</source>
+            <translation>नावे "%1" अशी दिसतात</translation>
+        </message>
+        <message>
+            <source>Hidden</source>
+            <translation>लपवलेले</translation>
+        </message>
+        <message>
+            <source>Shown</source>
+            <translation>दाखवलेले</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>

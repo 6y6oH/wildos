@@ -340,7 +340,23 @@ PlasmoidItem {
         onTriggered: start.checkUpdateWaiting()
     }
 
-    onExpandedChanged: if (expanded) checkUpdateWaiting()
+    onExpandedChanged: if (expanded) {
+        checkUpdateWaiting();
+        readFileNames();
+    }
+
+    // File name extensions, as chosen in Files' View menu or at first
+    // start. Read each time Start opens, never written here.
+    property bool showExtensions: false
+    readonly property Settings filesView: Settings {
+        location: StandardPaths.writableLocation(StandardPaths.GenericConfigLocation) + "/wildosfilesrc"
+        category: "View"
+    }
+
+    function readFileNames(): void {
+        filesView.sync();
+        showExtensions = String(filesView.value("ShowExtensions", false)) === "true";
+    }
 
     // Plain Shut down and Restart stay Plasma's; with an update waiting the
     // helper also tells an update prepared for start-up which to do.
