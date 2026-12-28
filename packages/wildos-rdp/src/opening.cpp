@@ -59,6 +59,12 @@ void Opening::send(const QString &method, const QList<QVariant> &arguments, cons
     if (!done) {
         return;
     }
+    if (pending.isFinished()) {
+        // With no session bus the call is over at once and the watcher never
+        // says so, which would keep the app's window hidden.
+        QMetaObject::invokeMethod(this, [done, ok = !pending.isError()] { done(ok); }, Qt::QueuedConnection);
+        return;
+    }
     auto *watcher = new QDBusPendingCallWatcher(pending, this);
     connect(watcher, &QDBusPendingCallWatcher::finished, this, [watcher, done] {
         watcher->deleteLater();
