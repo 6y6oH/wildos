@@ -200,14 +200,14 @@ FocusScope {
     // Ethernet moves up to the first slot. The fillers below take the free
     // slots of a six-tile grid, or stay once someone adds them. There is no
     // Cast tile until Wild OS can show the screen on a wireless display (#513).
-    readonly property var builtInTiles: ["wifi", "ethernet", "bluetooth", "flight", "dnd", "nightlight", "vpn", "dark", "accessibility", "awake", "arrange"]
+    readonly property var builtInTiles: ["wifi", "ethernet", "bluetooth", "flight", "dnd", "nightlight", "vpn", "dark", "accessibility", "awake", "arrange", "hotspot"]
     // In the order they were dragged into in edit mode, with any tile that
     // order does not name after them.
     readonly property var allTiles: {
         const saved = Array.from(quick.tileOrder || []).filter(id => builtInTiles.indexOf(id) >= 0);
         return saved.concat(builtInTiles.filter(id => saved.indexOf(id) < 0));
     }
-    readonly property var fillers: ["dark", "accessibility", "awake", "arrange"]
+    readonly property var fillers: ["dark", "accessibility", "awake", "arrange", "hotspot"]
     readonly property var presentTiles: allTiles.filter(id => tileApplies(id))
 
     // Edit mode: the tile being dragged and the one whose place it would take.
@@ -254,7 +254,8 @@ FocusScope {
     readonly property var visibleTiles: {
         const core = presentTiles.filter(id => fillers.indexOf(id) < 0 && quick.hiddenTiles.indexOf(id) < 0);
         const extra = presentTiles.filter(id => fillers.indexOf(id) >= 0 && quick.hiddenTiles.indexOf(id) < 0);
-        const chosen = extra.filter(id => quick.addedTiles.indexOf(id) >= 0);
+        // A hotspot that is on always shows, so it can be turned off here.
+        const chosen = extra.filter(id => quick.addedTiles.indexOf(id) >= 0 || id === "hotspot" && network.hotspot.on);
         const free = extra.filter(id => chosen.indexOf(id) < 0).slice(0, Math.max(0, 6 - core.length - chosen.length));
         return presentTiles.filter(id => core.indexOf(id) >= 0 || chosen.indexOf(id) >= 0 || free.indexOf(id) >= 0);
     }
@@ -285,6 +286,8 @@ FocusScope {
             return power !== null;
         case "arrange":
             return quick.arrange !== null && quick.arrange.running;
+        case "hotspot":
+            return network !== null && network.hotspot.available;
         }
         return false;
     }
@@ -424,6 +427,17 @@ FocusScope {
                 description: arranged ? name : qsTr("Off")
             };
         }
+        case "hotspot":
+            return {
+                label: qsTr("Mobile hotspot"),
+                status: "",
+                icon: Icons.hotspot,
+                fill: "",
+                checked: net.hotspot.on,
+                hasPage: false,
+                pageName: "",
+                description: net.hotspot.on || net.hotspot.reason.length === 0 ? net.hotspot.statusText : net.hotspot.reasonText
+            };
         case "awake": {
             const until = quick.keepAwakeUntil > 0
                 ? qsTr("Until %1").arg(Qt.locale(UI.RegionFormat.time).toString(new Date(quick.keepAwakeUntil), UI.TimeFormat.shortFormat)) : "";
@@ -479,6 +493,17 @@ FocusScope {
         case "awake":
             quick.keepAwake(quick.keepingAwake ? -1 : 0);
             break;
+        case "hotspot":
+            if (net.hotspot.on) {
+                net.hotspot.stop();
+            } else if (net.hotspot.reason.length > 0 || net.hotspot.leaves.length > 0) {
+                // Settings says why it can't, or which network the PC would
+                // have to leave, and asks.
+                quick.openSettings("mobilehotspot");
+            } else {
+                net.hotspot.start();
+            }
+            break;
         case "arrange":
             // On: the layout this desktop had last.
             quick.arrange.setLayout(quick.arrange.arranged ? "Off" : "Resume");
@@ -496,7 +521,8 @@ FocusScope {
         "bluetooth": [qsTr("Bluetooth settings"), "bluetooth"],
         "dnd": [qsTr("Notification settings"), "notifications"],
         "nightlight": [qsTr("Night light settings"), "nightlight"],
-        "arrange": [qsTr("Arrange windows settings"), "arrange"]
+        "arrange": [qsTr("Arrange windows settings"), "arrange"],
+        "hotspot": [qsTr("Hotspot settings"), "mobilehotspot"]
     })
 
     readonly property var arrangeTitles: ({

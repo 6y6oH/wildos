@@ -19,6 +19,8 @@ Item {
     readonly property bool connecting: connectionIcon.connecting
     // Every cable port, with a cable in or not.
     readonly property alias wired: wiredPorts
+    // This PC's internet shared over Wi-Fi, not a linked phone's hotspot.
+    readonly property alias hotspot: ownHotspot
     readonly property bool wiredAvailable: availableDevices.wiredDeviceAvailable || wiredPorts.count > 0
     readonly property bool wiredConnected: activeWired.count > 0
     readonly property bool wifiConnected: activeWifi.count > 0
@@ -64,6 +66,7 @@ Item {
     PlasmaNM.AvailableDevices { id: availableDevices }
     PlasmaNM.NetworkStatus { id: networkStatus }
     UI.NetworkAddress { id: networkAddress }
+    UI.MobileHotspot { id: ownHotspot }
     UI.WiredPorts {
         id: wiredPorts
         onFailed: title => network.wiredFailed(title)
@@ -87,7 +90,8 @@ Item {
         sourceModel: appletModel
         filterRowCallback: (row, parent) => {
             const type = network.cell(sourceModel, row, parent, "Type");
-            return type === PlasmaNM.Enums.Wireless;
+            // This PC's own hotspot is a tile of its own, not a network.
+            return type === PlasmaNM.Enums.Wireless && network.cell(sourceModel, row, parent, "Uuid") !== ownHotspot.uuid;
         }
     }
 
