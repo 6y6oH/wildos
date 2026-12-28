@@ -52,7 +52,7 @@ PageScroll {
         warning: summary.address.missing || (summary.connected && !summary.online)
         title: summary.address.missing ? summary.address.title : summary.connected ? qsTr("Connected to %1").arg(summary.name) : summary.title
         description: summary.address.missing ? summary.address.text : summary.connected
-            ? (summary.online ? qsTr("You are online.") : qsTr("This network is not giving internet access. You might need to sign in to it in your browser."))
+            ? (summary.online ? qsTr("You are online.") : summary.signIn ? qsTr("This network needs you to sign in.") : qsTr("This network is not giving internet access. You might need to sign in to it in your browser."))
             : PlasmaNM.Configuration.airplaneModeEnabled ? qsTr("Flight mode is on, so wireless connections are off.")
             : summary.enabledConnections.wirelessEnabled || !devices.wirelessDeviceAvailable && ports.ports.some(port => port.canConnect)
                 ? qsTr("Pick a network below to connect.")
@@ -64,6 +64,13 @@ PageScroll {
             busy: summary.address.trying
             enabled: !summary.address.trying
             onClicked: summary.address.retry()
+        }
+
+        UI.Button {
+            visible: summary.signIn
+            kind: "primary"
+            text: qsTr("Open sign-in page")
+            onClicked: Qt.openUrlExternally(summary.status.networkCheckUrl)
         }
     }
 

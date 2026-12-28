@@ -51,12 +51,15 @@ class NetworkSettings : public QObject
     // Every Wi-Fi network gets a new private address every time it
     // connects, rather than one each for networks with a password.
     Q_PROPERTY(bool wifiNewAddress READ wifiNewAddress NOTIFY wifiNewAddressChanged)
+    // Wi-Fi networks with a sign-in page are noticed as they are joined
+    // (NetShared::signInOffFile, which wildos-network acts on).
+    Q_PROPERTY(bool signInCheck READ signInCheck NOTIFY signInCheckChanged)
     // "" (off or nothing to guard), "protecting", "blocking" (a VPN dropped
     // and the internet is held back) or "mullvad" (the Mullvad app's own
     // tunnel is up and its kill switch is in charge).
     Q_PROPERTY(QString killSwitchState READ killSwitchState NOTIFY killSwitchChanged)
     // What is being changed right now: "dns", "address", "private",
-    // "metered", "killswitch", "wifinew", "import", "vpn:<uuid>", "forget:<uuid>".
+    // "metered", "killswitch", "wifinew", "signin", "import", "vpn:<uuid>", "forget:<uuid>".
     Q_PROPERTY(QString busy READ busy NOTIFY busyChanged)
     // {mode ("off", "automatic", "script", "manual"), host, port, script}
     Q_PROPERTY(QVariantMap proxy READ proxy NOTIFY proxyChanged)
@@ -69,6 +72,7 @@ public:
     QVariantMap current() const { return m_current; }
     bool killSwitch() const { return m_killSwitch; }
     bool wifiNewAddress() const { return m_wifiNewAddress; }
+    bool signInCheck() const { return m_signInCheck; }
     QString killSwitchState() const { return m_killSwitchState; }
     QString busy() const { return m_busy; }
     QVariantMap proxy() const { return m_proxy; }
@@ -84,6 +88,7 @@ public:
     Q_INVOKABLE QString checkWireGuard(const QVariantMap &details) const;
     Q_INVOKABLE void setKillSwitch(bool on);
     Q_INVOKABLE void setWifiNewAddress(bool on);
+    Q_INVOKABLE void setSignInCheck(bool on);
 
     Q_INVOKABLE void forget(const QString &uuid);
     Q_INVOKABLE void removeVpn(const QString &uuid);
@@ -112,6 +117,7 @@ Q_SIGNALS:
     void currentChanged();
     void killSwitchChanged();
     void wifiNewAddressChanged();
+    void signInCheckChanged();
     void busyChanged();
     void proxyChanged();
     void done(const QString &title, const QString &message);
@@ -144,6 +150,7 @@ private:
     QVariantMap m_proxy;
     bool m_killSwitch = false;
     bool m_wifiNewAddress = false;
+    bool m_signInCheck = true;
     QString m_killSwitchState;
     QString m_busy;
     QTimer *m_refreshTimer = nullptr;

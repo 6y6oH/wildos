@@ -27,6 +27,20 @@ inline const QString nmService = QStringLiteral("org.freedesktop.NetworkManager"
 // Some of the chips it drives refuse any address but their own.
 inline const QString fixedAddressModule = QStringLiteral("/sys/module/wl");
 
+// Asked once each time a Wi-Fi network is joined, to see whether a sign-in
+// page answers in its place (networkd/signinpage.h), and what the browser
+// opens to get to that page. Plain HTTP, because only that can be answered
+// by somebody else. The server has to send people on to HTTPS under the same
+// name, or answer 204, or with the header "X-NetworkManager-Status: online".
+// It must never send an HSTS header: browsers would then skip plain HTTP.
+inline const QString signInAddress = QStringLiteral("http://wildos.io/");
+// Asked only when something else answered there: any of them answering is
+// proof of the internet. Updates come from these anyway.
+inline const QStringList signInConfirm{QStringLiteral("https://deb.wildos.io/"), QStringLiteral("https://deb.debian.org/")};
+// There when Settings > Advanced network settings > "Notice sign-in pages"
+// is off.
+inline const QString signInOffFile = QStringLiteral("/etc/wildos/no-sign-in-check");
+
 // Every DNS service is reached over TLS, so the server name travels with
 // each address in NetworkManager's "address#name" form.
 struct DnsProvider {

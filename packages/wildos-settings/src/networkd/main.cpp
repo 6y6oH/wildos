@@ -61,6 +61,9 @@
 // which programs wait for connections (only root can name them all). The
 // question a new network brings up answers here for Public (KeepPublic).
 //
+// Wi-Fi that wants the person to sign in on a page first is noticed by
+// SignInPage (signinpage.h).
+//
 // Settings > System > History: as the lid closes, settings-history notes
 // what decides whether anything happens next (KDE's lid setting, other
 // screens, apps holding inhibitor locks), which the journal never says,
@@ -71,6 +74,7 @@
 #include "blocked.h"
 #include "netshared.h"
 #include "noaddress.h"
+#include "signinpage.h"
 
 #include <QCoreApplication>
 #include <QDBusConnection>
@@ -1219,6 +1223,7 @@ int main(int argc, char *argv[])
     app.setApplicationName(QStringLiteral("wildos-network"));
     NetworkService service;
     NoAddress noAddress;
+    SignInPage signInPage;
     return app.exec();
 }
 

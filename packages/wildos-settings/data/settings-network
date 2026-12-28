@@ -12,6 +12,10 @@
 #                     networks with a password of their own keep one each.
 #                     wildos-network watches /etc/wildos/wifi-new-address
 #                     and changes the saved networks still on the default.
+#   sign-in-check on|off
+#                     Notice Wi-Fi networks with a sign-in page as they are
+#                     joined (the default), or don't ask. wildos-network
+#                     watches /etc/wildos/no-sign-in-check.
 #
 # The same switch is Advanced protection's "Block everything unless the VPN
 # is on", so the choice goes into its store and its vpn_only hook writes
@@ -30,8 +34,15 @@ case "${1:-} ${2:-}" in
     "wifi-new-address off")
         rm -f /etc/wildos/wifi-new-address
         ;;
+    "sign-in-check on")
+        rm -f /etc/wildos/no-sign-in-check
+        ;;
+    "sign-in-check off")
+        mkdir -p /etc/wildos
+        echo off > /etc/wildos/no-sign-in-check
+        ;;
     *)
-        echo "usage: settings-network kill-switch on|off | wifi-new-address on|off" >&2
+        echo "usage: settings-network kill-switch on|off | wifi-new-address on|off | sign-in-check on|off" >&2
         exit 2
         ;;
 esac

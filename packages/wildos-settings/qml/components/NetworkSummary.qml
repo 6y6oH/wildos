@@ -12,10 +12,12 @@ QtObject {
     property bool connecting: false
     readonly property bool connected: name.length > 0
     readonly property bool wifi: type === PlasmaNM.Enums.Wireless
+    // NMConnectivityState: 2 is a sign-in page in the way, 4 the internet.
+    readonly property bool signIn: status.connectivity === 2 && !address.missing
     readonly property bool online: status.connectivity === 4 && !address.missing
     readonly property string title: connected ? name : connecting ? qsTr("Connecting") : qsTr("Not connected")
     readonly property string caption: connected
-        ? (online ? (wifi ? qsTr("Wi-Fi, connected") : qsTr("Connected")) : qsTr("Connected, no internet"))
+        ? (online ? (wifi ? qsTr("Wi-Fi, connected") : qsTr("Connected")) : signIn ? qsTr("Sign-in needed") : qsTr("Connected, no internet"))
         : (enabledConnections.wirelessEnabled ? qsTr("No network in use") : qsTr("Wi-Fi is off"))
     readonly property string iconName: connected ? (wifi ? "wifi" : "ethernet") : "wifi-off"
 

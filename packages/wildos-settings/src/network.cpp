@@ -203,6 +203,12 @@ void NetworkSettings::refresh()
         Q_EMIT wifiNewAddressChanged();
     }
 
+    const bool signIn = !QFile::exists(NetShared::signInOffFile);
+    if (signIn != m_signInCheck) {
+        m_signInCheck = signIn;
+        Q_EMIT signInCheckChanged();
+    }
+
     const auto active = NetworkManager::activeConnections();
     QHash<QString, NetworkManager::ActiveConnection::Ptr> activeByUuid;
     for (const auto &ac : active) {
@@ -808,6 +814,28 @@ void NetworkSettings::setWifiNewAddress(bool on)
         refresh();
     });
     process->start(QStringLiteral("pkexec"), {networkHelper, QStringLiteral("wifi-new-address"), on ? QStringLiteral("on") : QStringLiteral("off")});
+}
+
+void NetworkSettings::setSignInCheck(bool on)
+{
+    if (!m_busy.isEmpty() || on == m_signInCheck) {
+        Q_EMIT signInCheckChanged();
+        return;
+    }
+    setBusy(QStringLiteral("signin"));
+    auto process = new QProcess(this);
+    connect(process, &QProcess::finished, this, [this, process](int code) {
+        process->deleteLater();
+        setBusy(QString());
+        if (code == 126 || code == 127) {
+            Q_EMIT failed(tr("The sign-in page choice was not changed"), tr("The password was not given."));
+        } else if (code != 0) {
+            Q_EMIT failed(tr("The sign-in page choice was not changed"), tr("Wild OS could not change it. Try again."));
+        }
+        Q_EMIT signInCheckChanged();
+        refresh();
+    });
+    process->start(QStringLiteral("pkexec"), {networkHelper, QStringLiteral("sign-in-check"), on ? QStringLiteral("on") : QStringLiteral("off")});
 }
 
 QString NetworkSettings::checkWireGuard(const QVariantMap &details) const

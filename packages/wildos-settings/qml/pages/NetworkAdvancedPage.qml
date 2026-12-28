@@ -366,6 +366,21 @@ PageScroll {
                                 onToggled: NetworkSettings.setWifiNewAddress(checked)
                             }
                         }
+
+                        UI.SettingRow {
+                            minHeight: 58
+                            title: qsTr("Notice sign-in pages")
+                            description: qsTr("For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.")
+                            status: NetworkSettings.signInCheck ? qsTr("On") : qsTr("Off")
+
+                            UI.Toggle {
+                                anchors.verticalCenter: parent.verticalCenter
+                                checked: NetworkSettings.signInCheck
+                                enabled: page.busy.length === 0
+                                Accessible.name: qsTr("Notice sign-in pages")
+                                onToggled: NetworkSettings.setSignInCheck(checked)
+                            }
+                        }
                     }
                 }
             }
