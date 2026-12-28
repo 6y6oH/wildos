@@ -403,7 +403,7 @@ switch {
   min-width: 39px;
   min-height: 21px;
   border: 1.5px solid @wos_toggle_off;
-  border-radius: 9999px;
+  border-radius: 7px;
   color: transparent;
   background-color: transparent;
   background-image: none;
@@ -419,17 +419,21 @@ switch:checked:disabled { border-color: transparent; background-color: @wos_pres
 switch > image { color: transparent; }
 
 switch slider {
-  min-width: 13px;
-  min-height: 13px;
-  margin: 4px;
+  min-width: 15px;
+  min-height: 15px;
+  margin: 3px 2px 3px 3px;
   border: none;
-  border-radius: 9999px;
+  border-radius: 4px;
   background-color: @wos_knob_off;
   background-image: none;
   box-shadow: none;
 }
 
-switch:active slider { min-width: 16px; }
+switch:checked slider { margin: 3px 3px 3px 2px; }
+switch:hover slider, switch:active slider { min-width: 17px; min-height: 17px; margin: 2px 1px 2px 2px; }
+switch:checked:hover slider, switch:checked:active slider { margin: 2px 2px 2px 1px; }
+switch:disabled slider { min-width: 15px; min-height: 15px; margin: 3px 2px 3px 3px; }
+switch:checked:disabled slider { margin: 3px 3px 3px 2px; }
 switch:checked slider { background-color: @wos_accent_dot; }
 switch:disabled slider { background-color: @wos_disabled; }
 

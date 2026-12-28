@@ -148,6 +148,8 @@ QtObject {
         "firewall": r(3, 4, 18, 16, 2) + "M3 9.5h18M3 15h18M9 4v5.5M15 9.5V15M9 15v5",
         "info": c(12, 12, 9) + "M12 11v5.5" + c(12, 7.8, 0.35),
         "alert": c(12, 12, 9) + "M12 7.5v5.5" + c(12, 16.4, 0.35),
+        "stop": c(12, 12, 9) + "M9 9l6 6M15 9l-6 6",
+        "help": c(12, 12, 9) + "M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5" + c(12, 16.6, 0.35),
         "warning": "M12 3.5l9.5 16.5h-19zM12 10v4.5" + c(12, 17.3, 0.35),
         // The curve renderer drops a zero-length "h0" stroke, so dots are
         // tiny circles.

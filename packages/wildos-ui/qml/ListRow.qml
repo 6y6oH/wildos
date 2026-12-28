@@ -30,6 +30,12 @@ T.AbstractButton {
     property string iconName
     property string themeIcon
     property bool iconTile: false
+    // A row that asks something, with its answers beside it: the title is
+    // the question, a little larger.
+    property bool question: false
+    // Lets a long title go on to a second line instead of being cut short.
+    property bool wrapTitle: question
+    property color iconColor: Style.iconInk
     property string title
     property string description
     property string status
@@ -200,6 +206,7 @@ T.AbstractButton {
             visible: row.iconName.length > 0 && row.themeIcon.length === 0 && !row.iconTile
             name: row.iconName
             size: 20
+            color: row.iconColor
             opacity: row.enabled ? 1 : Style.disabledOpacity
             Layout.topMargin: row.iconTop
         }
@@ -254,7 +261,9 @@ T.AbstractButton {
                 id: titleLabel
                 Layout.fillWidth: true
                 text: row.title
-                size: 14
+                size: row.question ? 15 : 14
+                font.weight: row.question ? Style.weightMedium : Style.weightRegular
+                wrapMode: row.wrapTitle ? Text.Wrap : Text.NoWrap
                 color: row.interactive && row.down ? Style.inkPressed : Style.ink
             }
 

@@ -473,6 +473,8 @@ QtObject {
     readonly property int menuItemHeight: 34
     readonly property int menuHeaderHeight: 28
     readonly property int radiusMenuRow: 7
+    // The switch's track; its block has 4px corners.
+    readonly property int radiusToggle: 7
     readonly property int titleBarHeight: 42
     // The taller bar of the apps whose boards draw it at 44 (Music, Notes,
     // Backup, Voice, Videos, Archive, Report): `tall: true` on TitleBar.

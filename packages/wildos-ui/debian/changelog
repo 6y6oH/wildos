@@ -1,3 +1,11 @@
+wildos-ui (0.1.108) trixie; urgency=medium
+
+  * Switches are squared, with a square block, to match Wild OS Mobile.
+  * New shared parts for the installer and the first start: Segments, Note
+    and StepList, and rows that can wrap their title.
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 28 Dec 2026 20:58:29 +0000
+
 wildos-ui (0.1.107) trixie; urgency=medium
 
   * The words of the new shutdown screen in every language.

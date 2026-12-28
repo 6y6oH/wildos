@@ -1,10 +1,10 @@
 import QtQuick
 import QtQuick.Templates as T
 
-// The design's switch (Personalisation.dc, Settings.dc): 42 by 24, an
-// outlined pill with an ink knob when off, accent filled with an on-accent
-// knob when on. As on Windows, the 13px knob grows a little under the
-// pointer, stretches while held and follows the pointer when dragged.
+// The design's switch, squared as on Wild OS Mobile: 42 by 24 with 7px
+// corners, outlined with an ink block when off, accent filled with an
+// on-accent block when on. As on Windows, the 15px block grows a little under
+// the pointer, stretches while held and follows the pointer when dragged.
 // From wildos-settings Toggle and wildos-welcome Toggle, whose `locked`
 // state is kept: a locked switch stays hoverable so
 // `lockedReason` can say why it cannot change, which a disabled control
@@ -62,7 +62,7 @@ T.Switch {
         anchors.verticalCenter: parent.verticalCenter
         width: 42
         height: 24
-        radius: 12
+        radius: Style.radiusToggle
         // Fades both ways in Fluent's 83ms.
         Behavior on color {
             ColorAnimation { duration: Style.hoverDuration }
@@ -74,11 +74,11 @@ T.Switch {
 
         Rectangle {
             id: knob
-            readonly property real size: control.down || control.lit ? 15 : 13
+            readonly property real size: control.down || control.lit ? 17 : 15
             readonly property real inset: (track.height - height) / 2
             width: size + (control.down ? 3 : 0)
             height: size
-            radius: height / 2
+            radius: 4
             y: inset
             // visualPosition follows a drag, and settles on 0 or 1 when the
             // switch is let go: the knob travels in WinUI's 167ms on the
@@ -99,7 +99,7 @@ T.Switch {
 
         FocusRing {
             visible: control.visualFocus || control.previewFocus
-            targetRadius: 12
+            targetRadius: track.radius
         }
     }
 

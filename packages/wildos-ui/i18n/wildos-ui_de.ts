@@ -570,6 +570,19 @@
         </message>
     </context>
     <context>
+        <name>StepList</name>
+        <message>
+            <source>%1, done</source>
+            <extracomment>Read out by a screen reader for a finished step of the set-up.</extracomment>
+            <translation>%1, fertig</translation>
+        </message>
+        <message>
+            <source>%1, current step</source>
+            <extracomment>Read out by a screen reader for the step of the set-up being done now.</extracomment>
+            <translation>%1, aktueller Schritt</translation>
+        </message>
+    </context>
+    <context>
         <name>Style</name>
         <message>
             <source>Glacier</source>
