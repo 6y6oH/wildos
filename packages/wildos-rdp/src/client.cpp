@@ -647,6 +647,18 @@ struct ClientCallbacks {
         return true;
     }
 
+    static UINT sendStatus(Client *self, RailClientContext *rail)
+    {
+        const rdpSettings *settings = self->m_context->settings;
+        RAIL_CLIENT_STATUS_ORDER status = {freerdp_settings_get_uint32(settings, FreeRDP_RemoteAppFeatureFlags)};
+        if (freerdp_settings_get_bool(settings, FreeRDP_AutoReconnectionEnabled)) {
+            status.flags |= TS_RAIL_CLIENTSTATUS_AUTORECONNECT;
+        } else {
+            status.flags &= ~TS_RAIL_CLIENTSTATUS_AUTORECONNECT;
+        }
+        return rail->ClientInformation(rail, &status);
+    }
+
     // Only to time the step: FreeRDP's own answer is sent as before.
     static UINT serverHandshake(RailClientContext *rail, const RAIL_HANDSHAKE_ORDER *)
     {
@@ -658,11 +670,16 @@ struct ClientCallbacks {
         if (rc != CHANNEL_RC_OK) {
             return rc;
         }
-        // Some Windows never start their desktop sync until they have this
-        // client's status and settings (#391: a Windows that sent nothing
-        // for minutes, every app's window held back, while every other
-        // Windows sends it within milliseconds of this). The app is asked
-        // for anyway once the sync is overdue; that sends them.
+        // Windows from KB5132057 (November 2026) on sends nothing until it
+        // has this client's status (#391). FreeRDP's own handler sends it
+        // here since 3.33 (FreeRDP PR 13696), and this one replaces it.
+        // requestApp() sends it again with the app, as FreeRDP does.
+        rc = sendStatus(self, rail);
+        if (rc != CHANNEL_RC_OK) {
+            return rc;
+        }
+        // Should the desktop sync still not come, the app is asked for
+        // anyway once it is overdue.
         const quint64 handshake = ++self->m_handshakes;
         QMetaObject::invokeMethod(
             self,
