@@ -1,6 +1,7 @@
 wildos-shell (0.1.132) trixie; urgency=medium
 
   * Win+S is a shortcut of its own for Search. Thanks to 6y6oH.
+  * The keyboard button names the Bangla (Jatiya 2018) typing method (D660).
 
  -- Wild OS Developers <dev@wildos.io>  Mon, 28 Dec 2026 09:10:00 +0000
 
