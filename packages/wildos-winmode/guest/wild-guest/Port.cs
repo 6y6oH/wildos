@@ -114,7 +114,8 @@ namespace WildOS.Guest
         // Ends a read that is waiting, so the port can be opened afresh.
         public void CancelAll()
         {
-            CancelIoEx(handle, IntPtr.Zero);
+            try { CancelIoEx(handle, IntPtr.Zero); }
+            catch (ObjectDisposedException) { } // closed meanwhile, which ended the read
         }
 
         protected override void Dispose(bool disposing)

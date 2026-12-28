@@ -2,6 +2,8 @@ wildos-winmode (0.3.88) trixie; urgency=medium
 
   * Save to disk always saves. It could restart Windows instead when an update
     was waiting, which closed the apps that were open.
+  * The helper inside Windows no longer crashes when its link to Wild OS drops,
+    as it can when Windows wakes from disk.
 
  -- Wild OS Developers <dev@wildos.io>  Mon, 28 Dec 2026 19:37:53 +0000
 

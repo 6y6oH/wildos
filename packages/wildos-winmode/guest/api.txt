@@ -563,6 +563,7 @@ type [mscorlib]System.Math
 type [mscorlib]System.MulticastDelegate
 type [mscorlib]System.NotSupportedException
 type [mscorlib]System.Object
+type [mscorlib]System.ObjectDisposedException
 type [mscorlib]System.OperationCanceledException
 type [mscorlib]System.ParamArrayAttribute
 type [mscorlib]System.Predicate`1
