@@ -14,6 +14,8 @@ wildos-settings (0.1.352) trixie; urgency=medium
   * Clearing leftovers of removed apps covers Camera (D661).
   * Restart countdown switch in Personalisation > Lock screen, off by default
     (#638).
+  * Searching Settings for memory finds the choice between Speed first and
+    Save memory, and opens it.
 
  -- Wild OS Developers <dev@wildos.io>  Mon, 28 Dec 2026 09:00:00 +0000
 
