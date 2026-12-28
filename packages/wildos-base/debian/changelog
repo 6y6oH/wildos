@@ -1,3 +1,10 @@
+wildos-base (0.1.60) trixie; urgency=medium
+
+  * Start-up no longer waits for the start-up drive check of the emergency
+    switch-off.
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 28 Dec 2026 17:22:00 +0000
+
 wildos-base (0.1.59) trixie; urgency=medium
 
   * Signing in no longer waits for the network service to finish starting,

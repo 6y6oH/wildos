@@ -43,6 +43,9 @@ show() {
         sleep 0.1
         i=$((i + 1))
     done
+    # Straight after a start the start-up screen may still be there, with
+    # nothing to see, and would keep this one away.
+    systemctl stop wildos-boot-screen-end.service 2>/dev/null
     plymouth --ping 2>/dev/null || systemctl start --no-block "$unit" wildos-shutdown-status.service
 }
 

@@ -18,6 +18,7 @@ usr/lib/systemd/user/wildos-gtk2-theme.service usr/lib/systemd/user/plasma-works
 usr/lib/systemd/user/wildos-gtk2-theme.path usr/lib/systemd/user/plasma-workspace.target.wants/wildos-gtk2-theme.path
 usr/lib/systemd/user/wildos-browser-notifications.path usr/lib/systemd/user/plasma-workspace.target.wants/wildos-browser-notifications.path
 usr/lib/systemd/user/wildos-logout-sound.service usr/lib/systemd/user/graphical-session.target.wants/wildos-logout-sound.service
+usr/lib/systemd/user/wildos-desktop-wait.service usr/lib/systemd/user/plasma-core.target.wants/wildos-desktop-wait.service
 usr/lib/systemd/system/wildos-shutdown-status.service usr/lib/systemd/system/reboot.target.wants/wildos-shutdown-status.service
 usr/lib/systemd/system/wildos-shutdown-status.service usr/lib/systemd/system/poweroff.target.wants/wildos-shutdown-status.service
 usr/lib/systemd/system/wildos-shutdown-status.service usr/lib/systemd/system/halt.target.wants/wildos-shutdown-status.service

@@ -3,8 +3,8 @@ import QtQuick.Shapes
 
 // The wait and the finish of the start-up animation (BootPace.dc.html, with
 // BootPaceTarget.dc.html's keyframes; AfterUnlockD.dc.html's place for the W
-// after an encrypted disk was unlocked). Plymouth plays the wait until it
-// quits; after a moment of black while KWin takes the display over, this
+// after an encrypted disk was unlocked). Plymouth plays the wait until KWin
+// takes the display over; after a blink of black this
 // carries the same wait on, one lap of light every 1.2 s, with the W drawn
 // from Plymouth's own images at the same scale and in the same real pixels
 // (plymouth/wildos/wildos.script, files/libexec/boot-handoff).

@@ -1,3 +1,12 @@
+wildos-branding (0.1.328) trixie; urgency=medium
+
+  * The start-up picture stays on screen until the desktop takes over, instead
+    of going black and starting again.
+  * The desktop shows sooner: apps that open at sign-in wait until it has been
+    drawn.
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 28 Dec 2026 17:22:00 +0000
+
 wildos-branding (0.1.327) trixie; urgency=medium
 
   * With an encrypted disk the password is asked for straight away, without

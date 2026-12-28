@@ -1,7 +1,7 @@
 [Unit]
 Description=Wild OS system dialogs
 PartOf=graphical-session.target
-After=plasma-core.target
+After=plasma-core.target wildos-desktop-wait.service
 
 [Service]
 ExecStart=/usr/libexec/wildos/wildos-dialogs --session

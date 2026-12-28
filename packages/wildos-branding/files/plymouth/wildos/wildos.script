@@ -19,11 +19,12 @@
 # (dracut-modules/94wildos-unlock). Where the helper isn't there, such as on
 # waking from a sleep with the key wiped, there is no list.
 #
-# Plymouth keeps playing the wait until it quits, never before the opening
-# has played. After a moment of black while KWin takes the display over,
-# the sign-in screen or the session splash carries the same wait on, the W
-# in the same place and at the same size, and plays the finish: the W
-# lights up, the spark flashes and the screen flies through the W
+# Plymouth keeps playing the wait until it lets go of the display, never
+# before the opening has played, and its last picture stays until KWin has it
+# (libexec/boot-handoff). Then the sign-in screen or the session splash
+# carries the same wait on, the W in the same place and at the same size, and
+# plays the finish: the W lights up, the spark flashes and the screen flies
+# through the W
 # (sddm/wildos/components/BootHandoff.qml).
 #
 # Shutting down and restarting show the W alone, still, and after half a

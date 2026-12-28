@@ -1,7 +1,7 @@
 [Unit]
 Description=Wild OS helpers (clipboard history, widgets)
 PartOf=graphical-session.target
-After=plasma-plasmashell.service
+After=plasma-plasmashell.service wildos-desktop-wait.service
 # The sign-in screen's account has no desktop.
 ConditionUser=!@system
 
