@@ -1,3 +1,11 @@
+wildos-shell (0.1.133) trixie; urgency=medium
+
+  * With Save memory on, the desktop shows as soon as the taskbar has drawn
+    after start-up. The start-up animation used to stay over it for several
+    seconds more.
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 28 Dec 2026 14:00:00 +0000
+
 wildos-shell (0.1.132) trixie; urgency=medium
 
   * Win+S is a shortcut of its own for Search. Thanks to 6y6oH.

@@ -66,6 +66,7 @@ PlasmaCore.ToolTipArea {
             compactRepresentation.visible = true;
         }
         root.visible = true;
+        maybeWarmUp();
     }
 
     onFullRepresentationChanged: {
@@ -109,12 +110,45 @@ PlasmaCore.ToolTipArea {
             && (fullRepresentation || plasmoidItem.fullRepresentationItem)
             && compactRepresentation && !warmedUp);
     }
+    // Save memory leaves Start unbuilt until its first click, so there is no
+    // first draw to wait for. The taskbar with Start's button on it is then
+    // the desktop being ready: with nobody saying so, the start-up animation
+    // covered a finished desktop until its own time limits ran out, about
+    // six seconds.
+    property bool awaitingPanel: false
+    property int panelFrames: 0
+    function panelDrawWanted() {
+        return !!(plasmoidItem && Plasmoid.pluginName === "org.wildos.start"
+            && !plasmoidItem.preloadFullRepresentation && compactRepresentation && !warmedUp);
+    }
+    function panelDrawn() {
+        awaitingPanel = false;
+        panelLimit.stop();
+        WildOS.Session.desktopReady();
+    }
+    Connections {
+        target: root.Window.window
+        enabled: root.awaitingPanel
+        function onFrameSwapped() {
+            // The second frame has every icon in it; the first may not.
+            if (++root.panelFrames >= 2) {
+                root.panelDrawn();
+            } else {
+                root.Window.window.update();
+            }
+        }
+    }
+    Timer {
+        id: panelLimit
+        interval: 1000
+        onTriggered: root.panelDrawn()
+    }
     // The panel hands the contents over more than once while it lays out,
     // so the draw waits until that has settled. The longest pause between
     // handovers seen on software rendering is 111 ms; the start-up
     // animation waits on this, so the quiet spell is kept just above it.
     function maybeWarmUp() {
-        if (warmUpWanted()) {
+        if (warmUpWanted() || panelDrawWanted()) {
             warmUp.restart();
         }
     }
@@ -133,6 +167,18 @@ PlasmaCore.ToolTipArea {
         id: warmUp
         interval: 150
         onTriggered: {
+            if (root.panelDrawWanted()) {
+                root.warmedUp = true;
+                if (WildOS.Session.splashShowing) {
+                    root.panelFrames = 0;
+                    root.awaitingPanel = true;
+                    panelLimit.start();
+                    if (root.Window.window) {
+                        root.Window.window.update();
+                    }
+                }
+                return;
+            }
             if (!root.warmUpWanted() || root.plasmoidItem.expanded) {
                 return;
             }

@@ -125,7 +125,9 @@ Item {
     }
     Timer {
         id: doneFallback
-        interval: 3000
+        // A desktop that is there gets time to finish the crossfade. One
+        // that never said so has had its two seconds already (desktopLate).
+        interval: root.live ? 3000 : 500
         onTriggered: root.sendDone()
     }
 
