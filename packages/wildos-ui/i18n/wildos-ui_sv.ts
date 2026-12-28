@@ -40,16 +40,72 @@
             <translation>Dina filer är krypterade tills det har angetts</translation>
         </message>
         <message>
-            <source>Caps Lock is on</source>
-            <translation>Caps Lock är på</translation>
+            <source>Keyboard layout</source>
+            <translation>Tangentbordslayout</translation>
         </message>
         <message>
-            <source>Press Tab to show what you typed</source>
-            <translation>Tryck på Tab för att visa det du har skrivit</translation>
+            <source>Other ways to start</source>
+            <translation>Andra sätt att starta</translation>
         </message>
         <message>
-            <source>Press Tab to hide what you typed</source>
-            <translation>Tryck på Tab för att dölja det du har skrivit</translation>
+            <source>Show what you typed</source>
+            <translation>Visa det du har skrivit</translation>
+        </message>
+        <message>
+            <source>Hide what you typed</source>
+            <translation>Dölj det du har skrivit</translation>
+        </message>
+        <message>
+            <source>Back to password</source>
+            <translation>Tillbaka till lösenordet</translation>
+        </message>
+        <message>
+            <source>Use your recovery key</source>
+            <translation>Använd din återställningsnyckel</translation>
+        </message>
+        <message>
+            <source>Change keyboard layout</source>
+            <translation>Byt tangentbordslayout</translation>
+        </message>
+        <message>
+            <source>Enter your recovery key</source>
+            <translation>Ange din återställningsnyckel</translation>
+        </message>
+        <message>
+            <source>That key did not work. Try again.</source>
+            <translation>Nyckeln fungerade inte. Försök igen.</translation>
+        </message>
+        <message>
+            <source>The long key you saved when you protected this PC</source>
+            <translation>Den långa nyckeln du sparade när du skyddade datorn</translation>
+        </message>
+        <message>
+            <source>Forgotten it? Press Esc to use your recovery key</source>
+            <translation>Glömt det? Tryck på Esc för att använda din återställningsnyckel</translation>
+        </message>
+        <message>
+            <source>Caps Lock</source>
+            <translation>Caps Lock</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Bakåt</translation>
+        </message>
+        <message>
+            <source>Unlock</source>
+            <translation>Lås upp</translation>
+        </message>
+        <message>
+            <source>Restart</source>
+            <translation>Starta om</translation>
+        </message>
+        <message>
+            <source>Shut down</source>
+            <translation>Stäng av</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>Används</translation>
         </message>
     </context>
     <context>

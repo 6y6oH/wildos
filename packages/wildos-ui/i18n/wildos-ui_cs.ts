@@ -40,16 +40,72 @@
             <translation>Dokud ho nezadáte, soubory zůstanou zašifrované</translation>
         </message>
         <message>
-            <source>Caps Lock is on</source>
-            <translation>Caps Lock je zapnutý</translation>
+            <source>Keyboard layout</source>
+            <translation>Rozložení klávesnice</translation>
         </message>
         <message>
-            <source>Press Tab to show what you typed</source>
-            <translation>Stisknutím klávesy Tab zobrazíte zadaný text</translation>
+            <source>Other ways to start</source>
+            <translation>Další způsoby spuštění</translation>
         </message>
         <message>
-            <source>Press Tab to hide what you typed</source>
-            <translation>Stisknutím klávesy Tab skryjete zadaný text</translation>
+            <source>Show what you typed</source>
+            <translation>Zobrazit zadaný text</translation>
+        </message>
+        <message>
+            <source>Hide what you typed</source>
+            <translation>Skrýt zadaný text</translation>
+        </message>
+        <message>
+            <source>Back to password</source>
+            <translation>Zpět k heslu</translation>
+        </message>
+        <message>
+            <source>Use your recovery key</source>
+            <translation>Použít klíč pro obnovení</translation>
+        </message>
+        <message>
+            <source>Change keyboard layout</source>
+            <translation>Změnit rozložení klávesnice</translation>
+        </message>
+        <message>
+            <source>Enter your recovery key</source>
+            <translation>Zadejte klíč pro obnovení</translation>
+        </message>
+        <message>
+            <source>That key did not work. Try again.</source>
+            <translation>Tento klíč nefungoval. Zkuste to znovu.</translation>
+        </message>
+        <message>
+            <source>The long key you saved when you protected this PC</source>
+            <translation>Dlouhý klíč, který jste si uložili při ochraně tohoto počítače</translation>
+        </message>
+        <message>
+            <source>Forgotten it? Press Esc to use your recovery key</source>
+            <translation>Zapomněli jste ho? Stisknutím Esc použijete klíč pro obnovení</translation>
+        </message>
+        <message>
+            <source>Caps Lock</source>
+            <translation>Caps Lock</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Zpět</translation>
+        </message>
+        <message>
+            <source>Unlock</source>
+            <translation>Odemknout</translation>
+        </message>
+        <message>
+            <source>Restart</source>
+            <translation>Restartovat</translation>
+        </message>
+        <message>
+            <source>Shut down</source>
+            <translation>Vypnout</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>Používá se</translation>
         </message>
     </context>
     <context>

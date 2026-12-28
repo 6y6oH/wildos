@@ -40,16 +40,72 @@
             <translation>Файли зашифровані, доки ви його не введете</translation>
         </message>
         <message>
-            <source>Caps Lock is on</source>
-            <translation>Caps Lock увімкнено</translation>
+            <source>Keyboard layout</source>
+            <translation>Розкладка клавіатури</translation>
         </message>
         <message>
-            <source>Press Tab to show what you typed</source>
-            <translation>Натисніть Tab, щоб показати введене</translation>
+            <source>Other ways to start</source>
+            <translation>Інші способи запуску</translation>
         </message>
         <message>
-            <source>Press Tab to hide what you typed</source>
-            <translation>Натисніть Tab, щоб приховати введене</translation>
+            <source>Show what you typed</source>
+            <translation>Показати введене</translation>
+        </message>
+        <message>
+            <source>Hide what you typed</source>
+            <translation>Приховати введене</translation>
+        </message>
+        <message>
+            <source>Back to password</source>
+            <translation>Назад до пароля</translation>
+        </message>
+        <message>
+            <source>Use your recovery key</source>
+            <translation>Використати ключ відновлення</translation>
+        </message>
+        <message>
+            <source>Change keyboard layout</source>
+            <translation>Змінити розкладку клавіатури</translation>
+        </message>
+        <message>
+            <source>Enter your recovery key</source>
+            <translation>Введіть ключ відновлення</translation>
+        </message>
+        <message>
+            <source>That key did not work. Try again.</source>
+            <translation>Цей ключ не підійшов. Спробуйте ще раз.</translation>
+        </message>
+        <message>
+            <source>The long key you saved when you protected this PC</source>
+            <translation>Довгий ключ, який ви зберегли під час захисту цього ПК</translation>
+        </message>
+        <message>
+            <source>Forgotten it? Press Esc to use your recovery key</source>
+            <translation>Забули? Натисніть Esc, щоб використати ключ відновлення</translation>
+        </message>
+        <message>
+            <source>Caps Lock</source>
+            <translation>Caps Lock</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Назад</translation>
+        </message>
+        <message>
+            <source>Unlock</source>
+            <translation>Розблокувати</translation>
+        </message>
+        <message>
+            <source>Restart</source>
+            <translation>Перезавантаження</translation>
+        </message>
+        <message>
+            <source>Shut down</source>
+            <translation>Завершення роботи</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>Використовується</translation>
         </message>
     </context>
     <context>

@@ -40,16 +40,72 @@
             <translation>Naka-encrypt ang iyong mga file hanggang mailagay ito</translation>
         </message>
         <message>
-            <source>Caps Lock is on</source>
-            <translation>Naka-on ang Caps Lock</translation>
+            <source>Keyboard layout</source>
+            <translation>Layout ng keyboard</translation>
         </message>
         <message>
-            <source>Press Tab to show what you typed</source>
-            <translation>Pindutin ang Tab para ipakita ang tinype mo</translation>
+            <source>Other ways to start</source>
+            <translation>Iba pang paraan ng pagsisimula</translation>
         </message>
         <message>
-            <source>Press Tab to hide what you typed</source>
-            <translation>Pindutin ang Tab para itago ang tinype mo</translation>
+            <source>Show what you typed</source>
+            <translation>Ipakita ang tinype mo</translation>
+        </message>
+        <message>
+            <source>Hide what you typed</source>
+            <translation>Itago ang tinype mo</translation>
+        </message>
+        <message>
+            <source>Back to password</source>
+            <translation>Bumalik sa password</translation>
+        </message>
+        <message>
+            <source>Use your recovery key</source>
+            <translation>Gamitin ang recovery key mo</translation>
+        </message>
+        <message>
+            <source>Change keyboard layout</source>
+            <translation>Palitan ang layout ng keyboard</translation>
+        </message>
+        <message>
+            <source>Enter your recovery key</source>
+            <translation>Ilagay ang recovery key mo</translation>
+        </message>
+        <message>
+            <source>That key did not work. Try again.</source>
+            <translation>Hindi gumana ang key na iyon. Subukan ulit.</translation>
+        </message>
+        <message>
+            <source>The long key you saved when you protected this PC</source>
+            <translation>Ang mahabang key na na-save mo noong pinrotektahan mo ang PC na ito</translation>
+        </message>
+        <message>
+            <source>Forgotten it? Press Esc to use your recovery key</source>
+            <translation>Nakalimutan mo? Pindutin ang Esc para gamitin ang recovery key mo</translation>
+        </message>
+        <message>
+            <source>Caps Lock</source>
+            <translation>Caps Lock</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Bumalik</translation>
+        </message>
+        <message>
+            <source>Unlock</source>
+            <translation>I-unlock</translation>
+        </message>
+        <message>
+            <source>Restart</source>
+            <translation>I-restart</translation>
+        </message>
+        <message>
+            <source>Shut down</source>
+            <translation>I-shut down</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>Ginagamit</translation>
         </message>
     </context>
     <context>

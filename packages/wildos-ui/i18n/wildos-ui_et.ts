@@ -40,16 +40,72 @@
             <translation>Su failid on krüptitud, kuni oled selle sisestanud</translation>
         </message>
         <message>
-            <source>Caps Lock is on</source>
-            <translation>Caps Lock on sees</translation>
+            <source>Keyboard layout</source>
+            <translation>Klaviatuuripaigutus</translation>
         </message>
         <message>
-            <source>Press Tab to show what you typed</source>
-            <translation>Sisestatu kuvamiseks vajuta Tab</translation>
+            <source>Other ways to start</source>
+            <translation>Muud käivitusviisid</translation>
         </message>
         <message>
-            <source>Press Tab to hide what you typed</source>
-            <translation>Sisestatu peitmiseks vajuta Tab</translation>
+            <source>Show what you typed</source>
+            <translation>Kuva sisestatu</translation>
+        </message>
+        <message>
+            <source>Hide what you typed</source>
+            <translation>Peida sisestatu</translation>
+        </message>
+        <message>
+            <source>Back to password</source>
+            <translation>Tagasi parooli juurde</translation>
+        </message>
+        <message>
+            <source>Use your recovery key</source>
+            <translation>Kasuta taastevõtit</translation>
+        </message>
+        <message>
+            <source>Change keyboard layout</source>
+            <translation>Muuda klaviatuuripaigutust</translation>
+        </message>
+        <message>
+            <source>Enter your recovery key</source>
+            <translation>Sisesta oma taastevõti</translation>
+        </message>
+        <message>
+            <source>That key did not work. Try again.</source>
+            <translation>See võti ei töötanud. Proovi uuesti.</translation>
+        </message>
+        <message>
+            <source>The long key you saved when you protected this PC</source>
+            <translation>Pikk võti, mille salvestasid seda arvutit kaitstes</translation>
+        </message>
+        <message>
+            <source>Forgotten it? Press Esc to use your recovery key</source>
+            <translation>Unustasid? Taastevõtme kasutamiseks vajuta Esc</translation>
+        </message>
+        <message>
+            <source>Caps Lock</source>
+            <translation>Caps Lock</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Tagasi</translation>
+        </message>
+        <message>
+            <source>Unlock</source>
+            <translation>Ava lukk</translation>
+        </message>
+        <message>
+            <source>Restart</source>
+            <translation>Taaskäivita</translation>
+        </message>
+        <message>
+            <source>Shut down</source>
+            <translation>Lülita välja</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>Kasutusel</translation>
         </message>
     </context>
     <context>

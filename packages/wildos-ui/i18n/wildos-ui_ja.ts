@@ -40,16 +40,72 @@
             <translation>入力するまでファイルは暗号化されています</translation>
         </message>
         <message>
-            <source>Caps Lock is on</source>
-            <translation>Caps Lock がオンです</translation>
+            <source>Keyboard layout</source>
+            <translation>キーボード レイアウト</translation>
         </message>
         <message>
-            <source>Press Tab to show what you typed</source>
-            <translation>Tab キーを押すと入力内容を表示します</translation>
+            <source>Other ways to start</source>
+            <translation>その他の起動方法</translation>
         </message>
         <message>
-            <source>Press Tab to hide what you typed</source>
-            <translation>Tab キーを押すと入力内容を隠します</translation>
+            <source>Show what you typed</source>
+            <translation>入力内容を表示</translation>
+        </message>
+        <message>
+            <source>Hide what you typed</source>
+            <translation>入力内容を隠す</translation>
+        </message>
+        <message>
+            <source>Back to password</source>
+            <translation>パスワードに戻る</translation>
+        </message>
+        <message>
+            <source>Use your recovery key</source>
+            <translation>回復キーを使用</translation>
+        </message>
+        <message>
+            <source>Change keyboard layout</source>
+            <translation>キーボード レイアウトを変更</translation>
+        </message>
+        <message>
+            <source>Enter your recovery key</source>
+            <translation>回復キーを入力してください</translation>
+        </message>
+        <message>
+            <source>That key did not work. Try again.</source>
+            <translation>キーが正しくありません。もう一度お試しください。</translation>
+        </message>
+        <message>
+            <source>The long key you saved when you protected this PC</source>
+            <translation>この PC を保護したときに保存した長いキー</translation>
+        </message>
+        <message>
+            <source>Forgotten it? Press Esc to use your recovery key</source>
+            <translation>お忘れですか? Esc キーを押すと回復キーを使用できます</translation>
+        </message>
+        <message>
+            <source>Caps Lock</source>
+            <translation>Caps Lock</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>戻る</translation>
+        </message>
+        <message>
+            <source>Unlock</source>
+            <translation>ロック解除</translation>
+        </message>
+        <message>
+            <source>Restart</source>
+            <translation>再起動</translation>
+        </message>
+        <message>
+            <source>Shut down</source>
+            <translation>シャットダウン</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>使用中</translation>
         </message>
     </context>
     <context>

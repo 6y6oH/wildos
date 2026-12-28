@@ -40,16 +40,72 @@
             <translation>Ihre Dateien bleiben bis zur Eingabe verschlüsselt</translation>
         </message>
         <message>
-            <source>Caps Lock is on</source>
-            <translation>Die Feststelltaste ist aktiviert</translation>
+            <source>Keyboard layout</source>
+            <translation>Tastaturlayout</translation>
         </message>
         <message>
-            <source>Press Tab to show what you typed</source>
-            <translation>Drücken Sie Tab, um Ihre Eingabe anzuzeigen</translation>
+            <source>Other ways to start</source>
+            <translation>Andere Startmöglichkeiten</translation>
         </message>
         <message>
-            <source>Press Tab to hide what you typed</source>
-            <translation>Drücken Sie Tab, um Ihre Eingabe auszublenden</translation>
+            <source>Show what you typed</source>
+            <translation>Eingabe anzeigen</translation>
+        </message>
+        <message>
+            <source>Hide what you typed</source>
+            <translation>Eingabe ausblenden</translation>
+        </message>
+        <message>
+            <source>Back to password</source>
+            <translation>Zurück zum Kennwort</translation>
+        </message>
+        <message>
+            <source>Use your recovery key</source>
+            <translation>Wiederherstellungsschlüssel verwenden</translation>
+        </message>
+        <message>
+            <source>Change keyboard layout</source>
+            <translation>Tastaturlayout ändern</translation>
+        </message>
+        <message>
+            <source>Enter your recovery key</source>
+            <translation>Geben Sie Ihren Wiederherstellungsschlüssel ein</translation>
+        </message>
+        <message>
+            <source>That key did not work. Try again.</source>
+            <translation>Dieser Schlüssel hat nicht funktioniert. Versuchen Sie es erneut.</translation>
+        </message>
+        <message>
+            <source>The long key you saved when you protected this PC</source>
+            <translation>Der lange Schlüssel, den Sie beim Schützen dieses PCs gespeichert haben</translation>
+        </message>
+        <message>
+            <source>Forgotten it? Press Esc to use your recovery key</source>
+            <translation>Vergessen? Drücken Sie Esc, um den Wiederherstellungsschlüssel zu verwenden</translation>
+        </message>
+        <message>
+            <source>Caps Lock</source>
+            <translation>Feststelltaste</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Zurück</translation>
+        </message>
+        <message>
+            <source>Unlock</source>
+            <translation>Entsperren</translation>
+        </message>
+        <message>
+            <source>Restart</source>
+            <translation>Neu starten</translation>
+        </message>
+        <message>
+            <source>Shut down</source>
+            <translation>Herunterfahren</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>In Verwendung</translation>
         </message>
     </context>
     <context>

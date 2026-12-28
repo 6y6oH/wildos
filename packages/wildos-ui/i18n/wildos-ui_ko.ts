@@ -40,16 +40,72 @@
             <translation>입력할 때까지 파일은 암호화되어 있습니다</translation>
         </message>
         <message>
-            <source>Caps Lock is on</source>
-            <translation>Caps Lock이 켜져 있습니다</translation>
+            <source>Keyboard layout</source>
+            <translation>키보드 레이아웃</translation>
         </message>
         <message>
-            <source>Press Tab to show what you typed</source>
-            <translation>Tab 키를 누르면 입력한 내용이 표시됩니다</translation>
+            <source>Other ways to start</source>
+            <translation>다른 시작 방법</translation>
         </message>
         <message>
-            <source>Press Tab to hide what you typed</source>
-            <translation>Tab 키를 누르면 입력한 내용이 숨겨집니다</translation>
+            <source>Show what you typed</source>
+            <translation>입력한 내용 표시</translation>
+        </message>
+        <message>
+            <source>Hide what you typed</source>
+            <translation>입력한 내용 숨기기</translation>
+        </message>
+        <message>
+            <source>Back to password</source>
+            <translation>암호로 돌아가기</translation>
+        </message>
+        <message>
+            <source>Use your recovery key</source>
+            <translation>복구 키 사용</translation>
+        </message>
+        <message>
+            <source>Change keyboard layout</source>
+            <translation>키보드 레이아웃 변경</translation>
+        </message>
+        <message>
+            <source>Enter your recovery key</source>
+            <translation>복구 키를 입력하세요</translation>
+        </message>
+        <message>
+            <source>That key did not work. Try again.</source>
+            <translation>키가 올바르지 않습니다. 다시 시도하세요.</translation>
+        </message>
+        <message>
+            <source>The long key you saved when you protected this PC</source>
+            <translation>이 PC를 보호할 때 저장한 긴 키</translation>
+        </message>
+        <message>
+            <source>Forgotten it? Press Esc to use your recovery key</source>
+            <translation>잊으셨나요? Esc 키를 누르면 복구 키를 사용할 수 있습니다</translation>
+        </message>
+        <message>
+            <source>Caps Lock</source>
+            <translation>Caps Lock</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>뒤로</translation>
+        </message>
+        <message>
+            <source>Unlock</source>
+            <translation>잠금 해제</translation>
+        </message>
+        <message>
+            <source>Restart</source>
+            <translation>다시 시작</translation>
+        </message>
+        <message>
+            <source>Shut down</source>
+            <translation>시스템 종료</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>사용 중</translation>
         </message>
     </context>
     <context>

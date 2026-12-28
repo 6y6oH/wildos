@@ -40,16 +40,72 @@
             <translation>Tus archivos están cifrados hasta que la escribas</translation>
         </message>
         <message>
-            <source>Caps Lock is on</source>
-            <translation>Bloq Mayús está activado</translation>
+            <source>Keyboard layout</source>
+            <translation>Distribución de teclado</translation>
         </message>
         <message>
-            <source>Press Tab to show what you typed</source>
-            <translation>Presiona Tab para mostrar lo que has escrito</translation>
+            <source>Other ways to start</source>
+            <translation>Otras formas de iniciar</translation>
         </message>
         <message>
-            <source>Press Tab to hide what you typed</source>
-            <translation>Presiona Tab para ocultar lo que has escrito</translation>
+            <source>Show what you typed</source>
+            <translation>Mostrar lo que has escrito</translation>
+        </message>
+        <message>
+            <source>Hide what you typed</source>
+            <translation>Ocultar lo que has escrito</translation>
+        </message>
+        <message>
+            <source>Back to password</source>
+            <translation>Volver a la contraseña</translation>
+        </message>
+        <message>
+            <source>Use your recovery key</source>
+            <translation>Usar tu clave de recuperación</translation>
+        </message>
+        <message>
+            <source>Change keyboard layout</source>
+            <translation>Cambiar la distribución de teclado</translation>
+        </message>
+        <message>
+            <source>Enter your recovery key</source>
+            <translation>Introduce tu clave de recuperación</translation>
+        </message>
+        <message>
+            <source>That key did not work. Try again.</source>
+            <translation>Esa clave no ha funcionado. Inténtalo de nuevo.</translation>
+        </message>
+        <message>
+            <source>The long key you saved when you protected this PC</source>
+            <translation>La clave larga que guardaste al proteger este PC</translation>
+        </message>
+        <message>
+            <source>Forgotten it? Press Esc to use your recovery key</source>
+            <translation>¿La has olvidado? Presiona Esc para usar tu clave de recuperación</translation>
+        </message>
+        <message>
+            <source>Caps Lock</source>
+            <translation>Bloq Mayús</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Atrás</translation>
+        </message>
+        <message>
+            <source>Unlock</source>
+            <translation>Desbloquear</translation>
+        </message>
+        <message>
+            <source>Restart</source>
+            <translation>Reiniciar</translation>
+        </message>
+        <message>
+            <source>Shut down</source>
+            <translation>Apagar</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>En uso</translation>
         </message>
     </context>
     <context>

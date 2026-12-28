@@ -40,16 +40,72 @@
             <translation>इसे दर्ज करने तक आपकी फ़ाइलें एन्क्रिप्टेड रहती हैं</translation>
         </message>
         <message>
-            <source>Caps Lock is on</source>
-            <translation>Caps Lock चालू है</translation>
+            <source>Keyboard layout</source>
+            <translation>कीबोर्ड लेआउट</translation>
         </message>
         <message>
-            <source>Press Tab to show what you typed</source>
-            <translation>टाइप किया हुआ दिखाने के लिए Tab दबाएँ</translation>
+            <source>Other ways to start</source>
+            <translation>शुरू करने के दूसरे तरीके</translation>
         </message>
         <message>
-            <source>Press Tab to hide what you typed</source>
-            <translation>टाइप किया हुआ छिपाने के लिए Tab दबाएँ</translation>
+            <source>Show what you typed</source>
+            <translation>टाइप किया हुआ दिखाएँ</translation>
+        </message>
+        <message>
+            <source>Hide what you typed</source>
+            <translation>टाइप किया हुआ छिपाएँ</translation>
+        </message>
+        <message>
+            <source>Back to password</source>
+            <translation>पासवर्ड पर वापस जाएँ</translation>
+        </message>
+        <message>
+            <source>Use your recovery key</source>
+            <translation>अपनी रिकवरी कुंजी इस्तेमाल करें</translation>
+        </message>
+        <message>
+            <source>Change keyboard layout</source>
+            <translation>कीबोर्ड लेआउट बदलें</translation>
+        </message>
+        <message>
+            <source>Enter your recovery key</source>
+            <translation>अपनी रिकवरी कुंजी डालें</translation>
+        </message>
+        <message>
+            <source>That key did not work. Try again.</source>
+            <translation>वह कुंजी काम नहीं आई। फिर से कोशिश करें।</translation>
+        </message>
+        <message>
+            <source>The long key you saved when you protected this PC</source>
+            <translation>वह लंबी कुंजी जो आपने इस PC को सुरक्षित करते समय सहेजी थी</translation>
+        </message>
+        <message>
+            <source>Forgotten it? Press Esc to use your recovery key</source>
+            <translation>भूल गए? रिकवरी कुंजी इस्तेमाल करने के लिए Esc दबाएँ</translation>
+        </message>
+        <message>
+            <source>Caps Lock</source>
+            <translation>Caps Lock</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>वापस</translation>
+        </message>
+        <message>
+            <source>Unlock</source>
+            <translation>अनलॉक करें</translation>
+        </message>
+        <message>
+            <source>Restart</source>
+            <translation>पुनः आरंभ करें</translation>
+        </message>
+        <message>
+            <source>Shut down</source>
+            <translation>शट डाउन करें</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>उपयोग में</translation>
         </message>
     </context>
     <context>

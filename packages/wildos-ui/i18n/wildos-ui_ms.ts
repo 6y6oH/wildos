@@ -40,16 +40,72 @@
             <translation>Fail anda disulitkan sehingga ini dimasukkan</translation>
         </message>
         <message>
-            <source>Caps Lock is on</source>
-            <translation>Caps Lock dihidupkan</translation>
+            <source>Keyboard layout</source>
+            <translation>Susun atur papan kekunci</translation>
         </message>
         <message>
-            <source>Press Tab to show what you typed</source>
-            <translation>Tekan Tab untuk menunjukkan apa yang anda taip</translation>
+            <source>Other ways to start</source>
+            <translation>Cara lain untuk bermula</translation>
         </message>
         <message>
-            <source>Press Tab to hide what you typed</source>
-            <translation>Tekan Tab untuk menyembunyikan apa yang anda taip</translation>
+            <source>Show what you typed</source>
+            <translation>Tunjukkan apa yang anda taip</translation>
+        </message>
+        <message>
+            <source>Hide what you typed</source>
+            <translation>Sembunyikan apa yang anda taip</translation>
+        </message>
+        <message>
+            <source>Back to password</source>
+            <translation>Kembali ke kata laluan</translation>
+        </message>
+        <message>
+            <source>Use your recovery key</source>
+            <translation>Gunakan kunci pemulihan anda</translation>
+        </message>
+        <message>
+            <source>Change keyboard layout</source>
+            <translation>Tukar susun atur papan kekunci</translation>
+        </message>
+        <message>
+            <source>Enter your recovery key</source>
+            <translation>Masukkan kunci pemulihan anda</translation>
+        </message>
+        <message>
+            <source>That key did not work. Try again.</source>
+            <translation>Kunci itu tidak berjaya. Cuba lagi.</translation>
+        </message>
+        <message>
+            <source>The long key you saved when you protected this PC</source>
+            <translation>Kunci panjang yang anda simpan semasa melindungi PC ini</translation>
+        </message>
+        <message>
+            <source>Forgotten it? Press Esc to use your recovery key</source>
+            <translation>Terlupa? Tekan Esc untuk menggunakan kunci pemulihan anda</translation>
+        </message>
+        <message>
+            <source>Caps Lock</source>
+            <translation>Caps Lock</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Kembali</translation>
+        </message>
+        <message>
+            <source>Unlock</source>
+            <translation>Buka kunci</translation>
+        </message>
+        <message>
+            <source>Restart</source>
+            <translation>Mulakan semula</translation>
+        </message>
+        <message>
+            <source>Shut down</source>
+            <translation>Matikan</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>Sedang digunakan</translation>
         </message>
     </context>
     <context>

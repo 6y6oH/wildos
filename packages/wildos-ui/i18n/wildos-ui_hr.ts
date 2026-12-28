@@ -40,16 +40,72 @@
             <translation>Vaše su datoteke šifrirane dok je ne unesete</translation>
         </message>
         <message>
-            <source>Caps Lock is on</source>
-            <translation>Caps Lock je uključen</translation>
+            <source>Keyboard layout</source>
+            <translation>Raspored tipkovnice</translation>
         </message>
         <message>
-            <source>Press Tab to show what you typed</source>
-            <translation>Pritisnite Tab da prikažete što ste upisali</translation>
+            <source>Other ways to start</source>
+            <translation>Drugi načini pokretanja</translation>
         </message>
         <message>
-            <source>Press Tab to hide what you typed</source>
-            <translation>Pritisnite Tab da sakrijete što ste upisali</translation>
+            <source>Show what you typed</source>
+            <translation>Prikaži što ste upisali</translation>
+        </message>
+        <message>
+            <source>Hide what you typed</source>
+            <translation>Sakrij što ste upisali</translation>
+        </message>
+        <message>
+            <source>Back to password</source>
+            <translation>Natrag na zaporku</translation>
+        </message>
+        <message>
+            <source>Use your recovery key</source>
+            <translation>Upotrijebi ključ za oporavak</translation>
+        </message>
+        <message>
+            <source>Change keyboard layout</source>
+            <translation>Promijeni raspored tipkovnice</translation>
+        </message>
+        <message>
+            <source>Enter your recovery key</source>
+            <translation>Unesite ključ za oporavak</translation>
+        </message>
+        <message>
+            <source>That key did not work. Try again.</source>
+            <translation>Taj ključ nije ispravan. Pokušajte ponovno.</translation>
+        </message>
+        <message>
+            <source>The long key you saved when you protected this PC</source>
+            <translation>Dugi ključ koji ste spremili pri zaštiti ovog računala</translation>
+        </message>
+        <message>
+            <source>Forgotten it? Press Esc to use your recovery key</source>
+            <translation>Zaboravili ste je? Pritisnite Esc za upotrebu ključa za oporavak</translation>
+        </message>
+        <message>
+            <source>Caps Lock</source>
+            <translation>Caps Lock</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Natrag</translation>
+        </message>
+        <message>
+            <source>Unlock</source>
+            <translation>Otključaj</translation>
+        </message>
+        <message>
+            <source>Restart</source>
+            <translation>Ponovno pokreni</translation>
+        </message>
+        <message>
+            <source>Shut down</source>
+            <translation>Isključi</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>U upotrebi</translation>
         </message>
     </context>
     <context>

@@ -40,16 +40,72 @@
             <translation>Vos fichiers restent chiffrés jusqu'à sa saisie</translation>
         </message>
         <message>
-            <source>Caps Lock is on</source>
-            <translation>Verr. Maj est activé</translation>
+            <source>Keyboard layout</source>
+            <translation>Disposition du clavier</translation>
         </message>
         <message>
-            <source>Press Tab to show what you typed</source>
-            <translation>Appuyez sur Tab pour afficher votre saisie</translation>
+            <source>Other ways to start</source>
+            <translation>Autres façons de démarrer</translation>
         </message>
         <message>
-            <source>Press Tab to hide what you typed</source>
-            <translation>Appuyez sur Tab pour masquer votre saisie</translation>
+            <source>Show what you typed</source>
+            <translation>Afficher votre saisie</translation>
+        </message>
+        <message>
+            <source>Hide what you typed</source>
+            <translation>Masquer votre saisie</translation>
+        </message>
+        <message>
+            <source>Back to password</source>
+            <translation>Retour au mot de passe</translation>
+        </message>
+        <message>
+            <source>Use your recovery key</source>
+            <translation>Utiliser votre clé de récupération</translation>
+        </message>
+        <message>
+            <source>Change keyboard layout</source>
+            <translation>Changer la disposition du clavier</translation>
+        </message>
+        <message>
+            <source>Enter your recovery key</source>
+            <translation>Saisissez votre clé de récupération</translation>
+        </message>
+        <message>
+            <source>That key did not work. Try again.</source>
+            <translation>Cette clé n&apos;a pas fonctionné. Réessayez.</translation>
+        </message>
+        <message>
+            <source>The long key you saved when you protected this PC</source>
+            <translation>La longue clé enregistrée lorsque vous avez protégé ce PC</translation>
+        </message>
+        <message>
+            <source>Forgotten it? Press Esc to use your recovery key</source>
+            <translation>Oublié ? Appuyez sur Esc pour utiliser votre clé de récupération</translation>
+        </message>
+        <message>
+            <source>Caps Lock</source>
+            <translation>Verr. Maj</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Retour</translation>
+        </message>
+        <message>
+            <source>Unlock</source>
+            <translation>Déverrouiller</translation>
+        </message>
+        <message>
+            <source>Restart</source>
+            <translation>Redémarrer</translation>
+        </message>
+        <message>
+            <source>Shut down</source>
+            <translation>Arrêter</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>En cours d&apos;utilisation</translation>
         </message>
     </context>
     <context>

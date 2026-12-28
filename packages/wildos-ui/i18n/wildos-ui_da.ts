@@ -40,16 +40,72 @@
             <translation>Dine filer er krypteret, indtil den er angivet</translation>
         </message>
         <message>
-            <source>Caps Lock is on</source>
-            <translation>Caps Lock er slået til</translation>
+            <source>Keyboard layout</source>
+            <translation>Tastaturlayout</translation>
         </message>
         <message>
-            <source>Press Tab to show what you typed</source>
-            <translation>Tryk på Tab for at vise det, du har skrevet</translation>
+            <source>Other ways to start</source>
+            <translation>Andre måder at starte på</translation>
         </message>
         <message>
-            <source>Press Tab to hide what you typed</source>
-            <translation>Tryk på Tab for at skjule det, du har skrevet</translation>
+            <source>Show what you typed</source>
+            <translation>Vis det, du har skrevet</translation>
+        </message>
+        <message>
+            <source>Hide what you typed</source>
+            <translation>Skjul det, du har skrevet</translation>
+        </message>
+        <message>
+            <source>Back to password</source>
+            <translation>Tilbage til adgangskoden</translation>
+        </message>
+        <message>
+            <source>Use your recovery key</source>
+            <translation>Brug din gendannelsesnøgle</translation>
+        </message>
+        <message>
+            <source>Change keyboard layout</source>
+            <translation>Skift tastaturlayout</translation>
+        </message>
+        <message>
+            <source>Enter your recovery key</source>
+            <translation>Indtast din gendannelsesnøgle</translation>
+        </message>
+        <message>
+            <source>That key did not work. Try again.</source>
+            <translation>Den nøgle virkede ikke. Prøv igen.</translation>
+        </message>
+        <message>
+            <source>The long key you saved when you protected this PC</source>
+            <translation>Den lange nøgle, du gemte, da du beskyttede denne pc</translation>
+        </message>
+        <message>
+            <source>Forgotten it? Press Esc to use your recovery key</source>
+            <translation>Har du glemt den? Tryk på Esc for at bruge din gendannelsesnøgle</translation>
+        </message>
+        <message>
+            <source>Caps Lock</source>
+            <translation>Caps Lock</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Tilbage</translation>
+        </message>
+        <message>
+            <source>Unlock</source>
+            <translation>Lås op</translation>
+        </message>
+        <message>
+            <source>Restart</source>
+            <translation>Genstart</translation>
+        </message>
+        <message>
+            <source>Shut down</source>
+            <translation>Luk ned</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>I brug</translation>
         </message>
     </context>
     <context>

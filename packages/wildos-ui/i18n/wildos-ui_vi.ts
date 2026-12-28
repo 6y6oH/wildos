@@ -40,16 +40,72 @@
             <translation>Các tệp của bạn được mã hóa cho đến khi bạn nhập mật khẩu này</translation>
         </message>
         <message>
-            <source>Caps Lock is on</source>
-            <translation>Caps Lock đang bật</translation>
+            <source>Keyboard layout</source>
+            <translation>Bố cục bàn phím</translation>
         </message>
         <message>
-            <source>Press Tab to show what you typed</source>
-            <translation>Nhấn Tab để hiện nội dung bạn đã nhập</translation>
+            <source>Other ways to start</source>
+            <translation>Cách khởi động khác</translation>
         </message>
         <message>
-            <source>Press Tab to hide what you typed</source>
-            <translation>Nhấn Tab để ẩn nội dung bạn đã nhập</translation>
+            <source>Show what you typed</source>
+            <translation>Hiện nội dung bạn đã nhập</translation>
+        </message>
+        <message>
+            <source>Hide what you typed</source>
+            <translation>Ẩn nội dung bạn đã nhập</translation>
+        </message>
+        <message>
+            <source>Back to password</source>
+            <translation>Quay lại mật khẩu</translation>
+        </message>
+        <message>
+            <source>Use your recovery key</source>
+            <translation>Dùng khóa khôi phục</translation>
+        </message>
+        <message>
+            <source>Change keyboard layout</source>
+            <translation>Đổi bố cục bàn phím</translation>
+        </message>
+        <message>
+            <source>Enter your recovery key</source>
+            <translation>Nhập khóa khôi phục của bạn</translation>
+        </message>
+        <message>
+            <source>That key did not work. Try again.</source>
+            <translation>Khóa đó không đúng. Hãy thử lại.</translation>
+        </message>
+        <message>
+            <source>The long key you saved when you protected this PC</source>
+            <translation>Khóa dài bạn đã lưu khi bảo vệ PC này</translation>
+        </message>
+        <message>
+            <source>Forgotten it? Press Esc to use your recovery key</source>
+            <translation>Bạn quên mật khẩu? Nhấn Esc để dùng khóa khôi phục</translation>
+        </message>
+        <message>
+            <source>Caps Lock</source>
+            <translation>Caps Lock</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Quay lại</translation>
+        </message>
+        <message>
+            <source>Unlock</source>
+            <translation>Mở khóa</translation>
+        </message>
+        <message>
+            <source>Restart</source>
+            <translation>Khởi động lại</translation>
+        </message>
+        <message>
+            <source>Shut down</source>
+            <translation>Tắt máy</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>Đang dùng</translation>
         </message>
     </context>
     <context>

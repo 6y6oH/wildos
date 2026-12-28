@@ -40,16 +40,72 @@
             <translation>Fișierele sunt criptate până când o introduceți</translation>
         </message>
         <message>
-            <source>Caps Lock is on</source>
-            <translation>Caps Lock este activat</translation>
+            <source>Keyboard layout</source>
+            <translation>Aranjament de tastatură</translation>
         </message>
         <message>
-            <source>Press Tab to show what you typed</source>
-            <translation>Apăsați Tab pentru a afișa ce ați tastat</translation>
+            <source>Other ways to start</source>
+            <translation>Alte moduri de pornire</translation>
         </message>
         <message>
-            <source>Press Tab to hide what you typed</source>
-            <translation>Apăsați Tab pentru a ascunde ce ați tastat</translation>
+            <source>Show what you typed</source>
+            <translation>Afișați ce ați tastat</translation>
+        </message>
+        <message>
+            <source>Hide what you typed</source>
+            <translation>Ascundeți ce ați tastat</translation>
+        </message>
+        <message>
+            <source>Back to password</source>
+            <translation>Înapoi la parolă</translation>
+        </message>
+        <message>
+            <source>Use your recovery key</source>
+            <translation>Folosiți cheia de recuperare</translation>
+        </message>
+        <message>
+            <source>Change keyboard layout</source>
+            <translation>Schimbați aranjamentul de tastatură</translation>
+        </message>
+        <message>
+            <source>Enter your recovery key</source>
+            <translation>Introduceți cheia de recuperare</translation>
+        </message>
+        <message>
+            <source>That key did not work. Try again.</source>
+            <translation>Cheia nu a funcționat. Încercați din nou.</translation>
+        </message>
+        <message>
+            <source>The long key you saved when you protected this PC</source>
+            <translation>Cheia lungă pe care ați salvat-o când ați protejat acest PC</translation>
+        </message>
+        <message>
+            <source>Forgotten it? Press Esc to use your recovery key</source>
+            <translation>Ați uitat-o? Apăsați Esc pentru a folosi cheia de recuperare</translation>
+        </message>
+        <message>
+            <source>Caps Lock</source>
+            <translation>Caps Lock</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Înapoi</translation>
+        </message>
+        <message>
+            <source>Unlock</source>
+            <translation>Deblocare</translation>
+        </message>
+        <message>
+            <source>Restart</source>
+            <translation>Repornire</translation>
+        </message>
+        <message>
+            <source>Shut down</source>
+            <translation>Închidere</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>În uz</translation>
         </message>
     </context>
     <context>

@@ -40,16 +40,72 @@
             <translation>Файлы зашифрованы, пока вы его не введёте</translation>
         </message>
         <message>
-            <source>Caps Lock is on</source>
-            <translation>Caps Lock включён</translation>
+            <source>Keyboard layout</source>
+            <translation>Раскладка клавиатуры</translation>
         </message>
         <message>
-            <source>Press Tab to show what you typed</source>
-            <translation>Нажмите Tab, чтобы показать введённое</translation>
+            <source>Other ways to start</source>
+            <translation>Другие способы запуска</translation>
         </message>
         <message>
-            <source>Press Tab to hide what you typed</source>
-            <translation>Нажмите Tab, чтобы скрыть введённое</translation>
+            <source>Show what you typed</source>
+            <translation>Показать введённое</translation>
+        </message>
+        <message>
+            <source>Hide what you typed</source>
+            <translation>Скрыть введённое</translation>
+        </message>
+        <message>
+            <source>Back to password</source>
+            <translation>Назад к паролю</translation>
+        </message>
+        <message>
+            <source>Use your recovery key</source>
+            <translation>Использовать ключ восстановления</translation>
+        </message>
+        <message>
+            <source>Change keyboard layout</source>
+            <translation>Сменить раскладку клавиатуры</translation>
+        </message>
+        <message>
+            <source>Enter your recovery key</source>
+            <translation>Введите ключ восстановления</translation>
+        </message>
+        <message>
+            <source>That key did not work. Try again.</source>
+            <translation>Этот ключ не подошёл. Повторите попытку.</translation>
+        </message>
+        <message>
+            <source>The long key you saved when you protected this PC</source>
+            <translation>Длинный ключ, который вы сохранили при защите компьютера</translation>
+        </message>
+        <message>
+            <source>Forgotten it? Press Esc to use your recovery key</source>
+            <translation>Забыли? Нажмите Esc, чтобы использовать ключ восстановления</translation>
+        </message>
+        <message>
+            <source>Caps Lock</source>
+            <translation>Caps Lock</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Назад</translation>
+        </message>
+        <message>
+            <source>Unlock</source>
+            <translation>Разблокировать</translation>
+        </message>
+        <message>
+            <source>Restart</source>
+            <translation>Перезагрузка</translation>
+        </message>
+        <message>
+            <source>Shut down</source>
+            <translation>Завершение работы</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>Используется</translation>
         </message>
     </context>
     <context>

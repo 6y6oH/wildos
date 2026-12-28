@@ -40,16 +40,72 @@
             <translation>এটি না লেখা পর্যন্ত আপনার ফাইলগুলি এনক্রিপ্ট করা থাকে</translation>
         </message>
         <message>
-            <source>Caps Lock is on</source>
-            <translation>Caps Lock চালু আছে</translation>
+            <source>Keyboard layout</source>
+            <translation>কীবোর্ড লেআউট</translation>
         </message>
         <message>
-            <source>Press Tab to show what you typed</source>
-            <translation>যা টাইপ করেছেন তা দেখাতে Tab চাপুন</translation>
+            <source>Other ways to start</source>
+            <translation>চালু করার অন্য উপায়</translation>
         </message>
         <message>
-            <source>Press Tab to hide what you typed</source>
-            <translation>যা টাইপ করেছেন তা লুকাতে Tab চাপুন</translation>
+            <source>Show what you typed</source>
+            <translation>যা টাইপ করেছেন তা দেখান</translation>
+        </message>
+        <message>
+            <source>Hide what you typed</source>
+            <translation>যা টাইপ করেছেন তা লুকান</translation>
+        </message>
+        <message>
+            <source>Back to password</source>
+            <translation>পাসওয়ার্ডে ফিরে যান</translation>
+        </message>
+        <message>
+            <source>Use your recovery key</source>
+            <translation>আপনার রিকভারি কী ব্যবহার করুন</translation>
+        </message>
+        <message>
+            <source>Change keyboard layout</source>
+            <translation>কীবোর্ড লেআউট বদলান</translation>
+        </message>
+        <message>
+            <source>Enter your recovery key</source>
+            <translation>আপনার রিকভারি কী লিখুন</translation>
+        </message>
+        <message>
+            <source>That key did not work. Try again.</source>
+            <translation>ওই কী কাজ করেনি। আবার চেষ্টা করুন।</translation>
+        </message>
+        <message>
+            <source>The long key you saved when you protected this PC</source>
+            <translation>এই পিসি সুরক্ষিত করার সময় যে লম্বা কী সংরক্ষণ করেছিলেন</translation>
+        </message>
+        <message>
+            <source>Forgotten it? Press Esc to use your recovery key</source>
+            <translation>ভুলে গেছেন? রিকভারি কী ব্যবহার করতে Esc চাপুন</translation>
+        </message>
+        <message>
+            <source>Caps Lock</source>
+            <translation>Caps Lock</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>পিছনে</translation>
+        </message>
+        <message>
+            <source>Unlock</source>
+            <translation>আনলক করুন</translation>
+        </message>
+        <message>
+            <source>Restart</source>
+            <translation>রিস্টার্ট</translation>
+        </message>
+        <message>
+            <source>Shut down</source>
+            <translation>শাট ডাউন</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>ব্যবহারে আছে</translation>
         </message>
     </context>
     <context>

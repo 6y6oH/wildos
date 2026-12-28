@@ -40,16 +40,72 @@
             <translation>Датотеке су шифроване док је не унесете</translation>
         </message>
         <message>
-            <source>Caps Lock is on</source>
-            <translation>Caps Lock је укључен</translation>
+            <source>Keyboard layout</source>
+            <translation>Распоред тастатуре</translation>
         </message>
         <message>
-            <source>Press Tab to show what you typed</source>
-            <translation>Притисните Tab да прикажете оно што сте откуцали</translation>
+            <source>Other ways to start</source>
+            <translation>Други начини покретања</translation>
         </message>
         <message>
-            <source>Press Tab to hide what you typed</source>
-            <translation>Притисните Tab да сакријете оно што сте откуцали</translation>
+            <source>Show what you typed</source>
+            <translation>Прикажи оно што сте откуцали</translation>
+        </message>
+        <message>
+            <source>Hide what you typed</source>
+            <translation>Сакриј оно што сте откуцали</translation>
+        </message>
+        <message>
+            <source>Back to password</source>
+            <translation>Назад на лозинку</translation>
+        </message>
+        <message>
+            <source>Use your recovery key</source>
+            <translation>Користи кључ за опоравак</translation>
+        </message>
+        <message>
+            <source>Change keyboard layout</source>
+            <translation>Промени распоред тастатуре</translation>
+        </message>
+        <message>
+            <source>Enter your recovery key</source>
+            <translation>Унесите кључ за опоравак</translation>
+        </message>
+        <message>
+            <source>That key did not work. Try again.</source>
+            <translation>Тај кључ није радио. Покушајте поново.</translation>
+        </message>
+        <message>
+            <source>The long key you saved when you protected this PC</source>
+            <translation>Дугачки кључ који сте сачували када сте заштитили рачунар</translation>
+        </message>
+        <message>
+            <source>Forgotten it? Press Esc to use your recovery key</source>
+            <translation>Заборавили сте је? Притисните Esc да користите кључ за опоравак</translation>
+        </message>
+        <message>
+            <source>Caps Lock</source>
+            <translation>Caps Lock</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Назад</translation>
+        </message>
+        <message>
+            <source>Unlock</source>
+            <translation>Откључај</translation>
+        </message>
+        <message>
+            <source>Restart</source>
+            <translation>Поново покрени</translation>
+        </message>
+        <message>
+            <source>Shut down</source>
+            <translation>Искључи</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>У употреби</translation>
         </message>
     </context>
     <context>

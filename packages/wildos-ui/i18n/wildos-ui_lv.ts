@@ -40,16 +40,72 @@
             <translation>Jūsu faili ir šifrēti, līdz tā tiek ievadīta</translation>
         </message>
         <message>
-            <source>Caps Lock is on</source>
-            <translation>Caps Lock ir ieslēgts</translation>
+            <source>Keyboard layout</source>
+            <translation>Tastatūras izkārtojums</translation>
         </message>
         <message>
-            <source>Press Tab to show what you typed</source>
-            <translation>Nospiediet Tab, lai parādītu ievadīto</translation>
+            <source>Other ways to start</source>
+            <translation>Citi palaišanas veidi</translation>
         </message>
         <message>
-            <source>Press Tab to hide what you typed</source>
-            <translation>Nospiediet Tab, lai paslēptu ievadīto</translation>
+            <source>Show what you typed</source>
+            <translation>Rādīt ievadīto</translation>
+        </message>
+        <message>
+            <source>Hide what you typed</source>
+            <translation>Slēpt ievadīto</translation>
+        </message>
+        <message>
+            <source>Back to password</source>
+            <translation>Atpakaļ uz paroli</translation>
+        </message>
+        <message>
+            <source>Use your recovery key</source>
+            <translation>Izmantot atkopšanas atslēgu</translation>
+        </message>
+        <message>
+            <source>Change keyboard layout</source>
+            <translation>Mainīt tastatūras izkārtojumu</translation>
+        </message>
+        <message>
+            <source>Enter your recovery key</source>
+            <translation>Ievadiet atkopšanas atslēgu</translation>
+        </message>
+        <message>
+            <source>That key did not work. Try again.</source>
+            <translation>Šī atslēga nederēja. Mēģiniet vēlreiz.</translation>
+        </message>
+        <message>
+            <source>The long key you saved when you protected this PC</source>
+            <translation>Garā atslēga, ko saglabājāt, aizsargājot šo datoru</translation>
+        </message>
+        <message>
+            <source>Forgotten it? Press Esc to use your recovery key</source>
+            <translation>Aizmirsāt? Nospiediet Esc, lai izmantotu atkopšanas atslēgu</translation>
+        </message>
+        <message>
+            <source>Caps Lock</source>
+            <translation>Caps Lock</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Atpakaļ</translation>
+        </message>
+        <message>
+            <source>Unlock</source>
+            <translation>Atbloķēt</translation>
+        </message>
+        <message>
+            <source>Restart</source>
+            <translation>Restartēt</translation>
+        </message>
+        <message>
+            <source>Shut down</source>
+            <translation>Izslēgt</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>Tiek izmantota</translation>
         </message>
     </context>
     <context>

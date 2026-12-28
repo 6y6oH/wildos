@@ -40,16 +40,72 @@
             <translation>దీన్ని నమోదు చేసే వరకు మీ ఫైల్‌లు ఎన్‌క్రిప్ట్ అయి ఉంటాయి</translation>
         </message>
         <message>
-            <source>Caps Lock is on</source>
-            <translation>Caps Lock ఆన్‌లో ఉంది</translation>
+            <source>Keyboard layout</source>
+            <translation>కీబోర్డ్ లేఅవుట్</translation>
         </message>
         <message>
-            <source>Press Tab to show what you typed</source>
-            <translation>మీరు టైప్ చేసినది చూపడానికి Tab నొక్కండి</translation>
+            <source>Other ways to start</source>
+            <translation>ప్రారంభించడానికి ఇతర మార్గాలు</translation>
         </message>
         <message>
-            <source>Press Tab to hide what you typed</source>
-            <translation>మీరు టైప్ చేసినది దాచడానికి Tab నొక్కండి</translation>
+            <source>Show what you typed</source>
+            <translation>టైప్ చేసినది చూపించు</translation>
+        </message>
+        <message>
+            <source>Hide what you typed</source>
+            <translation>టైప్ చేసినది దాచు</translation>
+        </message>
+        <message>
+            <source>Back to password</source>
+            <translation>పాస్‌వర్డ్‌కు తిరిగి వెళ్ళు</translation>
+        </message>
+        <message>
+            <source>Use your recovery key</source>
+            <translation>మీ రికవరీ కీని ఉపయోగించండి</translation>
+        </message>
+        <message>
+            <source>Change keyboard layout</source>
+            <translation>కీబోర్డ్ లేఅవుట్ మార్చు</translation>
+        </message>
+        <message>
+            <source>Enter your recovery key</source>
+            <translation>మీ రికవరీ కీని నమోదు చేయండి</translation>
+        </message>
+        <message>
+            <source>That key did not work. Try again.</source>
+            <translation>ఆ కీ పని చేయలేదు. మళ్ళీ ప్రయత్నించండి.</translation>
+        </message>
+        <message>
+            <source>The long key you saved when you protected this PC</source>
+            <translation>ఈ PCని రక్షించినప్పుడు మీరు సేవ్ చేసిన పొడవైన కీ</translation>
+        </message>
+        <message>
+            <source>Forgotten it? Press Esc to use your recovery key</source>
+            <translation>మర్చిపోయారా? రికవరీ కీని ఉపయోగించడానికి Esc నొక్కండి</translation>
+        </message>
+        <message>
+            <source>Caps Lock</source>
+            <translation>Caps Lock</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>వెనుకకు</translation>
+        </message>
+        <message>
+            <source>Unlock</source>
+            <translation>అన్‌లాక్ చేయి</translation>
+        </message>
+        <message>
+            <source>Restart</source>
+            <translation>పునఃప్రారంభించండి</translation>
+        </message>
+        <message>
+            <source>Shut down</source>
+            <translation>షట్ డౌన్</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>వాడుకలో ఉంది</translation>
         </message>
     </context>
     <context>

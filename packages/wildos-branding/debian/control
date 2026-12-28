@@ -2,7 +2,7 @@ Source: wildos-branding
 Section: x11
 Priority: optional
 Maintainer: Wild OS Developers <dev@wildos.io>
-Build-Depends: debhelper-compat (= 13), imagemagick, librsvg2-bin, python3, python3-pil, breeze-cursor-theme, qt6-l10n-tools
+Build-Depends: debhelper-compat (= 13), imagemagick, librsvg2-bin, fonts-dejavu-mono, python3, python3-pil, breeze-cursor-theme, qt6-l10n-tools
 Standards-Version: 4.7.0
 Rules-Requires-Root: no
 
@@ -11,7 +11,7 @@ Architecture: all
 Depends:
  ${misc:Depends},
  wildos-fonts,
- wildos-ui (>= 0.1.105),
+ wildos-ui (>= 0.1.106),
 # kwinrc turns squash and maximise off for its window motion effect.
  wildos-shell (>= 0.1.129),
 # camera-mic and shutdown-guard, which its services and the lights run.
@@ -32,8 +32,11 @@ Depends:
  usbguard,
  iproute2,
  util-linux,
- plymouth,
+# Its script can ask for things from +wildos2 on (build/patches/plymouth).
+ plymouth (>= 24.004.60-5+wildos2~),
  plymouth-label,
+# ckbcomp and loadkeys: this PC's keyboard layouts at the disk unlock.
+ console-setup,
  libglib2.0-bin,
  python3-gi,
  sddm,

@@ -40,16 +40,72 @@
             <translation>हा टाकेपर्यंत तुमच्या फाइल एन्क्रिप्ट केलेल्या असतात</translation>
         </message>
         <message>
-            <source>Caps Lock is on</source>
-            <translation>Caps Lock चालू आहे</translation>
+            <source>Keyboard layout</source>
+            <translation>कीबोर्ड लेआउट</translation>
         </message>
         <message>
-            <source>Press Tab to show what you typed</source>
-            <translation>तुम्ही टाइप केलेले दाखवण्यासाठी Tab दाबा</translation>
+            <source>Other ways to start</source>
+            <translation>सुरू करण्याचे इतर मार्ग</translation>
         </message>
         <message>
-            <source>Press Tab to hide what you typed</source>
-            <translation>तुम्ही टाइप केलेले लपवण्यासाठी Tab दाबा</translation>
+            <source>Show what you typed</source>
+            <translation>तुम्ही टाइप केलेले दाखवा</translation>
+        </message>
+        <message>
+            <source>Hide what you typed</source>
+            <translation>तुम्ही टाइप केलेले लपवा</translation>
+        </message>
+        <message>
+            <source>Back to password</source>
+            <translation>पासवर्डवर परत जा</translation>
+        </message>
+        <message>
+            <source>Use your recovery key</source>
+            <translation>तुमची रिकव्हरी की वापरा</translation>
+        </message>
+        <message>
+            <source>Change keyboard layout</source>
+            <translation>कीबोर्ड लेआउट बदला</translation>
+        </message>
+        <message>
+            <source>Enter your recovery key</source>
+            <translation>तुमची रिकव्हरी की टाका</translation>
+        </message>
+        <message>
+            <source>That key did not work. Try again.</source>
+            <translation>ती की चालली नाही. पुन्हा प्रयत्न करा.</translation>
+        </message>
+        <message>
+            <source>The long key you saved when you protected this PC</source>
+            <translation>हा PC संरक्षित करताना तुम्ही जतन केलेली लांब की</translation>
+        </message>
+        <message>
+            <source>Forgotten it? Press Esc to use your recovery key</source>
+            <translation>विसरलात? रिकव्हरी की वापरण्यासाठी Esc दाबा</translation>
+        </message>
+        <message>
+            <source>Caps Lock</source>
+            <translation>Caps Lock</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>मागे</translation>
+        </message>
+        <message>
+            <source>Unlock</source>
+            <translation>अनलॉक करा</translation>
+        </message>
+        <message>
+            <source>Restart</source>
+            <translation>रीस्टार्ट</translation>
+        </message>
+        <message>
+            <source>Shut down</source>
+            <translation>शट डाउन</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>वापरात</translation>
         </message>
     </context>
     <context>

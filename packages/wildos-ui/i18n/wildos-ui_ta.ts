@@ -40,16 +40,72 @@
             <translation>இதை உள்ளிடும் வரை உங்கள் கோப்புகள் குறியாக்கத்தில் இருக்கும்</translation>
         </message>
         <message>
-            <source>Caps Lock is on</source>
-            <translation>Caps Lock இயக்கத்தில் உள்ளது</translation>
+            <source>Keyboard layout</source>
+            <translation>விசைப்பலகை அமைப்பு</translation>
         </message>
         <message>
-            <source>Press Tab to show what you typed</source>
-            <translation>நீங்கள் தட்டச்சு செய்ததைக் காட்ட Tab ஐ அழுத்தவும்</translation>
+            <source>Other ways to start</source>
+            <translation>தொடங்குவதற்கான பிற வழிகள்</translation>
         </message>
         <message>
-            <source>Press Tab to hide what you typed</source>
-            <translation>நீங்கள் தட்டச்சு செய்ததை மறைக்க Tab ஐ அழுத்தவும்</translation>
+            <source>Show what you typed</source>
+            <translation>தட்டச்சு செய்ததைக் காட்டு</translation>
+        </message>
+        <message>
+            <source>Hide what you typed</source>
+            <translation>தட்டச்சு செய்ததை மறை</translation>
+        </message>
+        <message>
+            <source>Back to password</source>
+            <translation>கடவுச்சொல்லுக்குத் திரும்பு</translation>
+        </message>
+        <message>
+            <source>Use your recovery key</source>
+            <translation>மீட்புச் சாவியைப் பயன்படுத்து</translation>
+        </message>
+        <message>
+            <source>Change keyboard layout</source>
+            <translation>விசைப்பலகை அமைப்பை மாற்று</translation>
+        </message>
+        <message>
+            <source>Enter your recovery key</source>
+            <translation>உங்கள் மீட்புச் சாவியை உள்ளிடவும்</translation>
+        </message>
+        <message>
+            <source>That key did not work. Try again.</source>
+            <translation>அந்தச் சாவி வேலை செய்யவில்லை. மீண்டும் முயலவும்.</translation>
+        </message>
+        <message>
+            <source>The long key you saved when you protected this PC</source>
+            <translation>இந்தக் கணினியைப் பாதுகாத்தபோது நீங்கள் சேமித்த நீண்ட சாவி</translation>
+        </message>
+        <message>
+            <source>Forgotten it? Press Esc to use your recovery key</source>
+            <translation>மறந்துவிட்டதா? மீட்புச் சாவியைப் பயன்படுத்த Esc ஐ அழுத்தவும்</translation>
+        </message>
+        <message>
+            <source>Caps Lock</source>
+            <translation>Caps Lock</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>பின்</translation>
+        </message>
+        <message>
+            <source>Unlock</source>
+            <translation>திற</translation>
+        </message>
+        <message>
+            <source>Restart</source>
+            <translation>மறுதொடக்கம் செய்</translation>
+        </message>
+        <message>
+            <source>Shut down</source>
+            <translation>நிறுத்து</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>பயன்பாட்டில்</translation>
         </message>
     </context>
     <context>

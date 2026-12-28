@@ -40,16 +40,72 @@
             <translation>Filene dine er kryptert til dette er skrevet inn</translation>
         </message>
         <message>
-            <source>Caps Lock is on</source>
-            <translation>Caps Lock er på</translation>
+            <source>Keyboard layout</source>
+            <translation>Tastaturoppsett</translation>
         </message>
         <message>
-            <source>Press Tab to show what you typed</source>
-            <translation>Trykk Tab for å vise det du har skrevet</translation>
+            <source>Other ways to start</source>
+            <translation>Andre måter å starte på</translation>
         </message>
         <message>
-            <source>Press Tab to hide what you typed</source>
-            <translation>Trykk Tab for å skjule det du har skrevet</translation>
+            <source>Show what you typed</source>
+            <translation>Vis det du har skrevet</translation>
+        </message>
+        <message>
+            <source>Hide what you typed</source>
+            <translation>Skjul det du har skrevet</translation>
+        </message>
+        <message>
+            <source>Back to password</source>
+            <translation>Tilbake til passordet</translation>
+        </message>
+        <message>
+            <source>Use your recovery key</source>
+            <translation>Bruk gjenopprettingsnøkkelen</translation>
+        </message>
+        <message>
+            <source>Change keyboard layout</source>
+            <translation>Endre tastaturoppsett</translation>
+        </message>
+        <message>
+            <source>Enter your recovery key</source>
+            <translation>Skriv inn gjenopprettingsnøkkelen</translation>
+        </message>
+        <message>
+            <source>That key did not work. Try again.</source>
+            <translation>Nøkkelen fungerte ikke. Prøv igjen.</translation>
+        </message>
+        <message>
+            <source>The long key you saved when you protected this PC</source>
+            <translation>Den lange nøkkelen du lagret da du beskyttet denne PC-en</translation>
+        </message>
+        <message>
+            <source>Forgotten it? Press Esc to use your recovery key</source>
+            <translation>Glemt det? Trykk Esc for å bruke gjenopprettingsnøkkelen</translation>
+        </message>
+        <message>
+            <source>Caps Lock</source>
+            <translation>Caps Lock</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Tilbake</translation>
+        </message>
+        <message>
+            <source>Unlock</source>
+            <translation>Lås opp</translation>
+        </message>
+        <message>
+            <source>Restart</source>
+            <translation>Start på nytt</translation>
+        </message>
+        <message>
+            <source>Shut down</source>
+            <translation>Slå av</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>I bruk</translation>
         </message>
     </context>
     <context>

@@ -40,16 +40,72 @@
             <translation>Je bestanden blijven versleuteld tot je dit invoert</translation>
         </message>
         <message>
-            <source>Caps Lock is on</source>
-            <translation>Caps Lock staat aan</translation>
+            <source>Keyboard layout</source>
+            <translation>Toetsenbordindeling</translation>
         </message>
         <message>
-            <source>Press Tab to show what you typed</source>
-            <translation>Druk op Tab om te tonen wat je hebt getypt</translation>
+            <source>Other ways to start</source>
+            <translation>Andere manieren om te starten</translation>
         </message>
         <message>
-            <source>Press Tab to hide what you typed</source>
-            <translation>Druk op Tab om te verbergen wat je hebt getypt</translation>
+            <source>Show what you typed</source>
+            <translation>Tonen wat je hebt getypt</translation>
+        </message>
+        <message>
+            <source>Hide what you typed</source>
+            <translation>Verbergen wat je hebt getypt</translation>
+        </message>
+        <message>
+            <source>Back to password</source>
+            <translation>Terug naar wachtwoord</translation>
+        </message>
+        <message>
+            <source>Use your recovery key</source>
+            <translation>Je herstelsleutel gebruiken</translation>
+        </message>
+        <message>
+            <source>Change keyboard layout</source>
+            <translation>Toetsenbordindeling wijzigen</translation>
+        </message>
+        <message>
+            <source>Enter your recovery key</source>
+            <translation>Voer je herstelsleutel in</translation>
+        </message>
+        <message>
+            <source>That key did not work. Try again.</source>
+            <translation>Die sleutel werkte niet. Probeer het opnieuw.</translation>
+        </message>
+        <message>
+            <source>The long key you saved when you protected this PC</source>
+            <translation>De lange sleutel die je hebt bewaard toen je deze pc beveiligde</translation>
+        </message>
+        <message>
+            <source>Forgotten it? Press Esc to use your recovery key</source>
+            <translation>Vergeten? Druk op Esc om je herstelsleutel te gebruiken</translation>
+        </message>
+        <message>
+            <source>Caps Lock</source>
+            <translation>Caps Lock</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Terug</translation>
+        </message>
+        <message>
+            <source>Unlock</source>
+            <translation>Ontgrendelen</translation>
+        </message>
+        <message>
+            <source>Restart</source>
+            <translation>Opnieuw opstarten</translation>
+        </message>
+        <message>
+            <source>Shut down</source>
+            <translation>Afsluiten</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>In gebruik</translation>
         </message>
     </context>
     <context>

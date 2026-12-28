@@ -40,16 +40,72 @@
             <translation>輸入之前，您的檔案會保持加密</translation>
         </message>
         <message>
-            <source>Caps Lock is on</source>
-            <translation>Caps Lock 已開啟</translation>
+            <source>Keyboard layout</source>
+            <translation>鍵盤配置</translation>
         </message>
         <message>
-            <source>Press Tab to show what you typed</source>
-            <translation>按 Tab 顯示您輸入的內容</translation>
+            <source>Other ways to start</source>
+            <translation>其他啟動方式</translation>
         </message>
         <message>
-            <source>Press Tab to hide what you typed</source>
-            <translation>按 Tab 隱藏您輸入的內容</translation>
+            <source>Show what you typed</source>
+            <translation>顯示您輸入的內容</translation>
+        </message>
+        <message>
+            <source>Hide what you typed</source>
+            <translation>隱藏您輸入的內容</translation>
+        </message>
+        <message>
+            <source>Back to password</source>
+            <translation>返回密碼</translation>
+        </message>
+        <message>
+            <source>Use your recovery key</source>
+            <translation>使用復原金鑰</translation>
+        </message>
+        <message>
+            <source>Change keyboard layout</source>
+            <translation>變更鍵盤配置</translation>
+        </message>
+        <message>
+            <source>Enter your recovery key</source>
+            <translation>輸入復原金鑰</translation>
+        </message>
+        <message>
+            <source>That key did not work. Try again.</source>
+            <translation>金鑰不正確。請再試一次。</translation>
+        </message>
+        <message>
+            <source>The long key you saved when you protected this PC</source>
+            <translation>您在保護這部電腦時儲存的長金鑰</translation>
+        </message>
+        <message>
+            <source>Forgotten it? Press Esc to use your recovery key</source>
+            <translation>忘記了嗎？按 Esc 使用復原金鑰</translation>
+        </message>
+        <message>
+            <source>Caps Lock</source>
+            <translation>Caps Lock</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>返回</translation>
+        </message>
+        <message>
+            <source>Unlock</source>
+            <translation>解鎖</translation>
+        </message>
+        <message>
+            <source>Restart</source>
+            <translation>重新啟動</translation>
+        </message>
+        <message>
+            <source>Shut down</source>
+            <translation>關機</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>使用中</translation>
         </message>
     </context>
     <context>

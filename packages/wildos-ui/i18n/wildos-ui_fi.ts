@@ -40,16 +40,72 @@
             <translation>Tiedostosi ovat salattuja, kunnes tämä on annettu</translation>
         </message>
         <message>
-            <source>Caps Lock is on</source>
-            <translation>Caps Lock on käytössä</translation>
+            <source>Keyboard layout</source>
+            <translation>Näppäimistöasettelu</translation>
         </message>
         <message>
-            <source>Press Tab to show what you typed</source>
-            <translation>Näytä kirjoittamasi painamalla Tab</translation>
+            <source>Other ways to start</source>
+            <translation>Muut käynnistystavat</translation>
         </message>
         <message>
-            <source>Press Tab to hide what you typed</source>
-            <translation>Piilota kirjoittamasi painamalla Tab</translation>
+            <source>Show what you typed</source>
+            <translation>Näytä kirjoittamasi</translation>
+        </message>
+        <message>
+            <source>Hide what you typed</source>
+            <translation>Piilota kirjoittamasi</translation>
+        </message>
+        <message>
+            <source>Back to password</source>
+            <translation>Takaisin salasanaan</translation>
+        </message>
+        <message>
+            <source>Use your recovery key</source>
+            <translation>Käytä palautusavainta</translation>
+        </message>
+        <message>
+            <source>Change keyboard layout</source>
+            <translation>Vaihda näppäimistöasettelua</translation>
+        </message>
+        <message>
+            <source>Enter your recovery key</source>
+            <translation>Anna palautusavaimesi</translation>
+        </message>
+        <message>
+            <source>That key did not work. Try again.</source>
+            <translation>Tämä avain ei toiminut. Yritä uudelleen.</translation>
+        </message>
+        <message>
+            <source>The long key you saved when you protected this PC</source>
+            <translation>Pitkä avain, jonka tallensit suojatessasi tämän tietokoneen</translation>
+        </message>
+        <message>
+            <source>Forgotten it? Press Esc to use your recovery key</source>
+            <translation>Unohditko sen? Käytä palautusavainta painamalla Esc</translation>
+        </message>
+        <message>
+            <source>Caps Lock</source>
+            <translation>Caps Lock</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Takaisin</translation>
+        </message>
+        <message>
+            <source>Unlock</source>
+            <translation>Avaa lukitus</translation>
+        </message>
+        <message>
+            <source>Restart</source>
+            <translation>Käynnistä uudelleen</translation>
+        </message>
+        <message>
+            <source>Shut down</source>
+            <translation>Sammuta</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>Käytössä</translation>
         </message>
     </context>
     <context>

@@ -40,16 +40,72 @@
             <translation>Els teus fitxers estan xifrats fins que l'introdueixis</translation>
         </message>
         <message>
-            <source>Caps Lock is on</source>
-            <translation>Bloq Maj està activat</translation>
+            <source>Keyboard layout</source>
+            <translation>Disposició de teclat</translation>
         </message>
         <message>
-            <source>Press Tab to show what you typed</source>
-            <translation>Prem Tab per mostrar el que has escrit</translation>
+            <source>Other ways to start</source>
+            <translation>Altres maneres d&apos;iniciar</translation>
         </message>
         <message>
-            <source>Press Tab to hide what you typed</source>
-            <translation>Prem Tab per amagar el que has escrit</translation>
+            <source>Show what you typed</source>
+            <translation>Mostra el que has escrit</translation>
+        </message>
+        <message>
+            <source>Hide what you typed</source>
+            <translation>Amaga el que has escrit</translation>
+        </message>
+        <message>
+            <source>Back to password</source>
+            <translation>Torna a la contrasenya</translation>
+        </message>
+        <message>
+            <source>Use your recovery key</source>
+            <translation>Utilitza la clau de recuperació</translation>
+        </message>
+        <message>
+            <source>Change keyboard layout</source>
+            <translation>Canvia la disposició de teclat</translation>
+        </message>
+        <message>
+            <source>Enter your recovery key</source>
+            <translation>Introdueix la clau de recuperació</translation>
+        </message>
+        <message>
+            <source>That key did not work. Try again.</source>
+            <translation>Aquesta clau no ha funcionat. Torna-ho a provar.</translation>
+        </message>
+        <message>
+            <source>The long key you saved when you protected this PC</source>
+            <translation>La clau llarga que vas desar en protegir aquest PC</translation>
+        </message>
+        <message>
+            <source>Forgotten it? Press Esc to use your recovery key</source>
+            <translation>L&apos;has oblidada? Prem Esc per utilitzar la clau de recuperació</translation>
+        </message>
+        <message>
+            <source>Caps Lock</source>
+            <translation>Bloq Maj</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Enrere</translation>
+        </message>
+        <message>
+            <source>Unlock</source>
+            <translation>Desbloqueja</translation>
+        </message>
+        <message>
+            <source>Restart</source>
+            <translation>Reinicia</translation>
+        </message>
+        <message>
+            <source>Shut down</source>
+            <translation>Apaga</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>En ús</translation>
         </message>
     </context>
     <context>

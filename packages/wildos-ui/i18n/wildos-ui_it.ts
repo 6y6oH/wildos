@@ -40,16 +40,72 @@
             <translation>I tuoi file sono crittografati finché non la inserisci</translation>
         </message>
         <message>
-            <source>Caps Lock is on</source>
-            <translation>Bloc Maiusc è attivo</translation>
+            <source>Keyboard layout</source>
+            <translation>Layout di tastiera</translation>
         </message>
         <message>
-            <source>Press Tab to show what you typed</source>
-            <translation>Premi Tab per mostrare ciò che hai digitato</translation>
+            <source>Other ways to start</source>
+            <translation>Altri modi per avviare</translation>
         </message>
         <message>
-            <source>Press Tab to hide what you typed</source>
-            <translation>Premi Tab per nascondere ciò che hai digitato</translation>
+            <source>Show what you typed</source>
+            <translation>Mostra ciò che hai digitato</translation>
+        </message>
+        <message>
+            <source>Hide what you typed</source>
+            <translation>Nascondi ciò che hai digitato</translation>
+        </message>
+        <message>
+            <source>Back to password</source>
+            <translation>Torna alla password</translation>
+        </message>
+        <message>
+            <source>Use your recovery key</source>
+            <translation>Usa la chiave di ripristino</translation>
+        </message>
+        <message>
+            <source>Change keyboard layout</source>
+            <translation>Cambia layout di tastiera</translation>
+        </message>
+        <message>
+            <source>Enter your recovery key</source>
+            <translation>Inserisci la chiave di ripristino</translation>
+        </message>
+        <message>
+            <source>That key did not work. Try again.</source>
+            <translation>La chiave non ha funzionato. Riprova.</translation>
+        </message>
+        <message>
+            <source>The long key you saved when you protected this PC</source>
+            <translation>La chiave lunga che hai salvato quando hai protetto questo PC</translation>
+        </message>
+        <message>
+            <source>Forgotten it? Press Esc to use your recovery key</source>
+            <translation>L&apos;hai dimenticata? Premi Esc per usare la chiave di ripristino</translation>
+        </message>
+        <message>
+            <source>Caps Lock</source>
+            <translation>Bloc Maiusc</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Indietro</translation>
+        </message>
+        <message>
+            <source>Unlock</source>
+            <translation>Sblocca</translation>
+        </message>
+        <message>
+            <source>Restart</source>
+            <translation>Riavvia</translation>
+        </message>
+        <message>
+            <source>Shut down</source>
+            <translation>Arresta il sistema</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>In uso</translation>
         </message>
     </context>
     <context>

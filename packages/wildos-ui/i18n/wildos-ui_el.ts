@@ -40,16 +40,72 @@
             <translation>Τα αρχεία σας είναι κρυπτογραφημένα μέχρι να τον εισαγάγετε</translation>
         </message>
         <message>
-            <source>Caps Lock is on</source>
-            <translation>Το Caps Lock είναι ενεργό</translation>
+            <source>Keyboard layout</source>
+            <translation>Διάταξη πληκτρολογίου</translation>
         </message>
         <message>
-            <source>Press Tab to show what you typed</source>
-            <translation>Πατήστε Tab για εμφάνιση όσων πληκτρολογήσατε</translation>
+            <source>Other ways to start</source>
+            <translation>Άλλοι τρόποι εκκίνησης</translation>
         </message>
         <message>
-            <source>Press Tab to hide what you typed</source>
-            <translation>Πατήστε Tab για απόκρυψη όσων πληκτρολογήσατε</translation>
+            <source>Show what you typed</source>
+            <translation>Εμφάνιση όσων πληκτρολογήσατε</translation>
+        </message>
+        <message>
+            <source>Hide what you typed</source>
+            <translation>Απόκρυψη όσων πληκτρολογήσατε</translation>
+        </message>
+        <message>
+            <source>Back to password</source>
+            <translation>Πίσω στον κωδικό πρόσβασης</translation>
+        </message>
+        <message>
+            <source>Use your recovery key</source>
+            <translation>Χρήση του κλειδιού ανάκτησης</translation>
+        </message>
+        <message>
+            <source>Change keyboard layout</source>
+            <translation>Αλλαγή διάταξης πληκτρολογίου</translation>
+        </message>
+        <message>
+            <source>Enter your recovery key</source>
+            <translation>Εισαγάγετε το κλειδί ανάκτησης</translation>
+        </message>
+        <message>
+            <source>That key did not work. Try again.</source>
+            <translation>Αυτό το κλειδί δεν λειτούργησε. Δοκιμάστε ξανά.</translation>
+        </message>
+        <message>
+            <source>The long key you saved when you protected this PC</source>
+            <translation>Το μεγάλο κλειδί που αποθηκεύσατε όταν προστατεύσατε τον υπολογιστή</translation>
+        </message>
+        <message>
+            <source>Forgotten it? Press Esc to use your recovery key</source>
+            <translation>Τον ξεχάσατε; Πατήστε Esc για χρήση του κλειδιού ανάκτησης</translation>
+        </message>
+        <message>
+            <source>Caps Lock</source>
+            <translation>Caps Lock</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Πίσω</translation>
+        </message>
+        <message>
+            <source>Unlock</source>
+            <translation>Ξεκλείδωμα</translation>
+        </message>
+        <message>
+            <source>Restart</source>
+            <translation>Επανεκκίνηση</translation>
+        </message>
+        <message>
+            <source>Shut down</source>
+            <translation>Τερματισμός λειτουργίας</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>Σε χρήση</translation>
         </message>
     </context>
     <context>

@@ -40,16 +40,72 @@
             <translation>ไฟล์ของคุณจะถูกเข้ารหัสไว้จนกว่าจะป้อนรหัสนี้</translation>
         </message>
         <message>
-            <source>Caps Lock is on</source>
-            <translation>Caps Lock เปิดอยู่</translation>
+            <source>Keyboard layout</source>
+            <translation>เลย์เอาต์แป้นพิมพ์</translation>
         </message>
         <message>
-            <source>Press Tab to show what you typed</source>
-            <translation>กด Tab เพื่อแสดงสิ่งที่คุณพิมพ์</translation>
+            <source>Other ways to start</source>
+            <translation>วิธีอื่นในการเริ่มต้น</translation>
         </message>
         <message>
-            <source>Press Tab to hide what you typed</source>
-            <translation>กด Tab เพื่อซ่อนสิ่งที่คุณพิมพ์</translation>
+            <source>Show what you typed</source>
+            <translation>แสดงสิ่งที่คุณพิมพ์</translation>
+        </message>
+        <message>
+            <source>Hide what you typed</source>
+            <translation>ซ่อนสิ่งที่คุณพิมพ์</translation>
+        </message>
+        <message>
+            <source>Back to password</source>
+            <translation>กลับไปที่รหัสผ่าน</translation>
+        </message>
+        <message>
+            <source>Use your recovery key</source>
+            <translation>ใช้คีย์การกู้คืนของคุณ</translation>
+        </message>
+        <message>
+            <source>Change keyboard layout</source>
+            <translation>เปลี่ยนเลย์เอาต์แป้นพิมพ์</translation>
+        </message>
+        <message>
+            <source>Enter your recovery key</source>
+            <translation>ป้อนคีย์การกู้คืนของคุณ</translation>
+        </message>
+        <message>
+            <source>That key did not work. Try again.</source>
+            <translation>คีย์นั้นใช้ไม่ได้ ลองอีกครั้ง</translation>
+        </message>
+        <message>
+            <source>The long key you saved when you protected this PC</source>
+            <translation>คีย์ยาวที่คุณบันทึกไว้ตอนปกป้องพีซีเครื่องนี้</translation>
+        </message>
+        <message>
+            <source>Forgotten it? Press Esc to use your recovery key</source>
+            <translation>ลืมใช่ไหม กด Esc เพื่อใช้คีย์การกู้คืนของคุณ</translation>
+        </message>
+        <message>
+            <source>Caps Lock</source>
+            <translation>Caps Lock</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>ย้อนกลับ</translation>
+        </message>
+        <message>
+            <source>Unlock</source>
+            <translation>ปลดล็อก</translation>
+        </message>
+        <message>
+            <source>Restart</source>
+            <translation>เริ่มระบบใหม่</translation>
+        </message>
+        <message>
+            <source>Shut down</source>
+            <translation>ปิดเครื่อง</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>กำลังใช้งาน</translation>
         </message>
     </context>
     <context>

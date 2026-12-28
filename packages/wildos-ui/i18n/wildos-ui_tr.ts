@@ -40,16 +40,72 @@
             <translation>Bu girilene kadar dosyalarınız şifrelidir</translation>
         </message>
         <message>
-            <source>Caps Lock is on</source>
-            <translation>Caps Lock açık</translation>
+            <source>Keyboard layout</source>
+            <translation>Klavye düzeni</translation>
         </message>
         <message>
-            <source>Press Tab to show what you typed</source>
-            <translation>Yazdığınızı göstermek için Tab'a basın</translation>
+            <source>Other ways to start</source>
+            <translation>Başlatmanın diğer yolları</translation>
         </message>
         <message>
-            <source>Press Tab to hide what you typed</source>
-            <translation>Yazdığınızı gizlemek için Tab'a basın</translation>
+            <source>Show what you typed</source>
+            <translation>Yazdığınızı göster</translation>
+        </message>
+        <message>
+            <source>Hide what you typed</source>
+            <translation>Yazdığınızı gizle</translation>
+        </message>
+        <message>
+            <source>Back to password</source>
+            <translation>Parolaya dön</translation>
+        </message>
+        <message>
+            <source>Use your recovery key</source>
+            <translation>Kurtarma anahtarınızı kullanın</translation>
+        </message>
+        <message>
+            <source>Change keyboard layout</source>
+            <translation>Klavye düzenini değiştir</translation>
+        </message>
+        <message>
+            <source>Enter your recovery key</source>
+            <translation>Kurtarma anahtarınızı girin</translation>
+        </message>
+        <message>
+            <source>That key did not work. Try again.</source>
+            <translation>Bu anahtar işe yaramadı. Yeniden deneyin.</translation>
+        </message>
+        <message>
+            <source>The long key you saved when you protected this PC</source>
+            <translation>Bu bilgisayarı korurken kaydettiğiniz uzun anahtar</translation>
+        </message>
+        <message>
+            <source>Forgotten it? Press Esc to use your recovery key</source>
+            <translation>Unuttunuz mu? Kurtarma anahtarınızı kullanmak için Esc&apos;ye basın</translation>
+        </message>
+        <message>
+            <source>Caps Lock</source>
+            <translation>Caps Lock</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Geri</translation>
+        </message>
+        <message>
+            <source>Unlock</source>
+            <translation>Kilidi aç</translation>
+        </message>
+        <message>
+            <source>Restart</source>
+            <translation>Yeniden başlat</translation>
+        </message>
+        <message>
+            <source>Shut down</source>
+            <translation>Kapat</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>Kullanımda</translation>
         </message>
     </context>
     <context>

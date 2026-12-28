@@ -40,16 +40,72 @@
             <translation>Kým ho nezadáte, súbory zostanú zašifrované</translation>
         </message>
         <message>
-            <source>Caps Lock is on</source>
-            <translation>Caps Lock je zapnutý</translation>
+            <source>Keyboard layout</source>
+            <translation>Rozloženie klávesnice</translation>
         </message>
         <message>
-            <source>Press Tab to show what you typed</source>
-            <translation>Stlačením klávesu Tab zobrazíte zadaný text</translation>
+            <source>Other ways to start</source>
+            <translation>Ďalšie spôsoby spustenia</translation>
         </message>
         <message>
-            <source>Press Tab to hide what you typed</source>
-            <translation>Stlačením klávesu Tab skryjete zadaný text</translation>
+            <source>Show what you typed</source>
+            <translation>Zobraziť zadaný text</translation>
+        </message>
+        <message>
+            <source>Hide what you typed</source>
+            <translation>Skryť zadaný text</translation>
+        </message>
+        <message>
+            <source>Back to password</source>
+            <translation>Späť na heslo</translation>
+        </message>
+        <message>
+            <source>Use your recovery key</source>
+            <translation>Použiť obnovovací kľúč</translation>
+        </message>
+        <message>
+            <source>Change keyboard layout</source>
+            <translation>Zmeniť rozloženie klávesnice</translation>
+        </message>
+        <message>
+            <source>Enter your recovery key</source>
+            <translation>Zadajte obnovovací kľúč</translation>
+        </message>
+        <message>
+            <source>That key did not work. Try again.</source>
+            <translation>Tento kľúč nefungoval. Skúste to znova.</translation>
+        </message>
+        <message>
+            <source>The long key you saved when you protected this PC</source>
+            <translation>Dlhý kľúč, ktorý ste si uložili pri ochrane tohto počítača</translation>
+        </message>
+        <message>
+            <source>Forgotten it? Press Esc to use your recovery key</source>
+            <translation>Zabudli ste ho? Stlačením Esc použijete obnovovací kľúč</translation>
+        </message>
+        <message>
+            <source>Caps Lock</source>
+            <translation>Caps Lock</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Späť</translation>
+        </message>
+        <message>
+            <source>Unlock</source>
+            <translation>Odomknúť</translation>
+        </message>
+        <message>
+            <source>Restart</source>
+            <translation>Reštartovať</translation>
+        </message>
+        <message>
+            <source>Shut down</source>
+            <translation>Vypnúť</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>Používa sa</translation>
         </message>
     </context>
     <context>

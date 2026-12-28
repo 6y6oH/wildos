@@ -40,16 +40,72 @@
             <translation>A fájljai titkosítva vannak, amíg meg nem adja</translation>
         </message>
         <message>
-            <source>Caps Lock is on</source>
-            <translation>A Caps Lock be van kapcsolva</translation>
+            <source>Keyboard layout</source>
+            <translation>Billentyűzetkiosztás</translation>
         </message>
         <message>
-            <source>Press Tab to show what you typed</source>
-            <translation>A beírt szöveg megjelenítéséhez nyomja meg a Tabot</translation>
+            <source>Other ways to start</source>
+            <translation>Az indítás más módjai</translation>
         </message>
         <message>
-            <source>Press Tab to hide what you typed</source>
-            <translation>A beírt szöveg elrejtéséhez nyomja meg a Tabot</translation>
+            <source>Show what you typed</source>
+            <translation>A beírt szöveg megjelenítése</translation>
+        </message>
+        <message>
+            <source>Hide what you typed</source>
+            <translation>A beírt szöveg elrejtése</translation>
+        </message>
+        <message>
+            <source>Back to password</source>
+            <translation>Vissza a jelszóhoz</translation>
+        </message>
+        <message>
+            <source>Use your recovery key</source>
+            <translation>Helyreállítási kulcs használata</translation>
+        </message>
+        <message>
+            <source>Change keyboard layout</source>
+            <translation>Billentyűzetkiosztás módosítása</translation>
+        </message>
+        <message>
+            <source>Enter your recovery key</source>
+            <translation>Adja meg a helyreállítási kulcsot</translation>
+        </message>
+        <message>
+            <source>That key did not work. Try again.</source>
+            <translation>Ez a kulcs nem működött. Próbálja újra.</translation>
+        </message>
+        <message>
+            <source>The long key you saved when you protected this PC</source>
+            <translation>A hosszú kulcs, amelyet a számítógép védelmekor mentett</translation>
+        </message>
+        <message>
+            <source>Forgotten it? Press Esc to use your recovery key</source>
+            <translation>Elfelejtette? Az Esc lenyomásával használhatja a helyreállítási kulcsot</translation>
+        </message>
+        <message>
+            <source>Caps Lock</source>
+            <translation>Caps Lock</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Vissza</translation>
+        </message>
+        <message>
+            <source>Unlock</source>
+            <translation>Feloldás</translation>
+        </message>
+        <message>
+            <source>Restart</source>
+            <translation>Újraindítás</translation>
+        </message>
+        <message>
+            <source>Shut down</source>
+            <translation>Leállítás</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>Használatban</translation>
         </message>
     </context>
     <context>

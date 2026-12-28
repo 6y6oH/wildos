@@ -40,16 +40,72 @@
             <translation>Pliki pozostaną zaszyfrowane, dopóki go nie wpiszesz</translation>
         </message>
         <message>
-            <source>Caps Lock is on</source>
-            <translation>Caps Lock jest włączony</translation>
+            <source>Keyboard layout</source>
+            <translation>Układ klawiatury</translation>
         </message>
         <message>
-            <source>Press Tab to show what you typed</source>
-            <translation>Naciśnij Tab, aby pokazać wpisany tekst</translation>
+            <source>Other ways to start</source>
+            <translation>Inne sposoby uruchomienia</translation>
         </message>
         <message>
-            <source>Press Tab to hide what you typed</source>
-            <translation>Naciśnij Tab, aby ukryć wpisany tekst</translation>
+            <source>Show what you typed</source>
+            <translation>Pokaż wpisany tekst</translation>
+        </message>
+        <message>
+            <source>Hide what you typed</source>
+            <translation>Ukryj wpisany tekst</translation>
+        </message>
+        <message>
+            <source>Back to password</source>
+            <translation>Wróć do hasła</translation>
+        </message>
+        <message>
+            <source>Use your recovery key</source>
+            <translation>Użyj klucza odzyskiwania</translation>
+        </message>
+        <message>
+            <source>Change keyboard layout</source>
+            <translation>Zmień układ klawiatury</translation>
+        </message>
+        <message>
+            <source>Enter your recovery key</source>
+            <translation>Wpisz klucz odzyskiwania</translation>
+        </message>
+        <message>
+            <source>That key did not work. Try again.</source>
+            <translation>Nieprawidłowy klucz. Spróbuj ponownie.</translation>
+        </message>
+        <message>
+            <source>The long key you saved when you protected this PC</source>
+            <translation>Długi klucz zapisany podczas włączania ochrony tego komputera</translation>
+        </message>
+        <message>
+            <source>Forgotten it? Press Esc to use your recovery key</source>
+            <translation>Nie pamiętasz? Naciśnij Esc, aby użyć klucza odzyskiwania</translation>
+        </message>
+        <message>
+            <source>Caps Lock</source>
+            <translation>Caps Lock</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Wstecz</translation>
+        </message>
+        <message>
+            <source>Unlock</source>
+            <translation>Odblokuj</translation>
+        </message>
+        <message>
+            <source>Restart</source>
+            <translation>Uruchom ponownie</translation>
+        </message>
+        <message>
+            <source>Shut down</source>
+            <translation>Zamknij</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>W użyciu</translation>
         </message>
     </context>
     <context>

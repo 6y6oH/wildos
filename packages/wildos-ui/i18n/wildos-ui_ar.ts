@@ -40,16 +40,72 @@
             <translation>ملفاتك مشفّرة إلى أن يتم إدخالها</translation>
         </message>
         <message>
-            <source>Caps Lock is on</source>
-            <translation>Caps Lock قيد التشغيل</translation>
+            <source>Keyboard layout</source>
+            <translation>تخطيط لوحة المفاتيح</translation>
         </message>
         <message>
-            <source>Press Tab to show what you typed</source>
-            <translation>اضغط على Tab لإظهار ما كتبته</translation>
+            <source>Other ways to start</source>
+            <translation>طرق أخرى للبدء</translation>
         </message>
         <message>
-            <source>Press Tab to hide what you typed</source>
-            <translation>اضغط على Tab لإخفاء ما كتبته</translation>
+            <source>Show what you typed</source>
+            <translation>إظهار ما كتبته</translation>
+        </message>
+        <message>
+            <source>Hide what you typed</source>
+            <translation>إخفاء ما كتبته</translation>
+        </message>
+        <message>
+            <source>Back to password</source>
+            <translation>العودة إلى كلمة المرور</translation>
+        </message>
+        <message>
+            <source>Use your recovery key</source>
+            <translation>استخدام مفتاح الاسترداد</translation>
+        </message>
+        <message>
+            <source>Change keyboard layout</source>
+            <translation>تغيير تخطيط لوحة المفاتيح</translation>
+        </message>
+        <message>
+            <source>Enter your recovery key</source>
+            <translation>أدخل مفتاح الاسترداد</translation>
+        </message>
+        <message>
+            <source>That key did not work. Try again.</source>
+            <translation>هذا المفتاح لم ينجح. حاول مرة أخرى.</translation>
+        </message>
+        <message>
+            <source>The long key you saved when you protected this PC</source>
+            <translation>المفتاح الطويل الذي حفظته عند حماية هذا الكمبيوتر</translation>
+        </message>
+        <message>
+            <source>Forgotten it? Press Esc to use your recovery key</source>
+            <translation>هل نسيتها؟ اضغط على Esc لاستخدام مفتاح الاسترداد</translation>
+        </message>
+        <message>
+            <source>Caps Lock</source>
+            <translation>Caps Lock</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>رجوع</translation>
+        </message>
+        <message>
+            <source>Unlock</source>
+            <translation>فك القفل</translation>
+        </message>
+        <message>
+            <source>Restart</source>
+            <translation>إعادة التشغيل</translation>
+        </message>
+        <message>
+            <source>Shut down</source>
+            <translation>إيقاف التشغيل</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>قيد الاستخدام</translation>
         </message>
     </context>
     <context>

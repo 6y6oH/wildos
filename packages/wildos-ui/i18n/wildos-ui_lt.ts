@@ -40,16 +40,72 @@
             <translation>Kol jo neįvesite, jūsų failai bus užšifruoti</translation>
         </message>
         <message>
-            <source>Caps Lock is on</source>
-            <translation>Caps Lock įjungtas</translation>
+            <source>Keyboard layout</source>
+            <translation>Klaviatūros išdėstymas</translation>
         </message>
         <message>
-            <source>Press Tab to show what you typed</source>
-            <translation>Paspauskite Tab, kad pamatytumėte, ką įvedėte</translation>
+            <source>Other ways to start</source>
+            <translation>Kiti paleidimo būdai</translation>
         </message>
         <message>
-            <source>Press Tab to hide what you typed</source>
-            <translation>Paspauskite Tab, kad paslėptumėte, ką įvedėte</translation>
+            <source>Show what you typed</source>
+            <translation>Rodyti, ką įvedėte</translation>
+        </message>
+        <message>
+            <source>Hide what you typed</source>
+            <translation>Slėpti, ką įvedėte</translation>
+        </message>
+        <message>
+            <source>Back to password</source>
+            <translation>Grįžti prie slaptažodžio</translation>
+        </message>
+        <message>
+            <source>Use your recovery key</source>
+            <translation>Naudoti atkūrimo raktą</translation>
+        </message>
+        <message>
+            <source>Change keyboard layout</source>
+            <translation>Keisti klaviatūros išdėstymą</translation>
+        </message>
+        <message>
+            <source>Enter your recovery key</source>
+            <translation>Įveskite atkūrimo raktą</translation>
+        </message>
+        <message>
+            <source>That key did not work. Try again.</source>
+            <translation>Šis raktas netiko. Bandykite dar kartą.</translation>
+        </message>
+        <message>
+            <source>The long key you saved when you protected this PC</source>
+            <translation>Ilgas raktas, kurį išsaugojote apsaugodami šį kompiuterį</translation>
+        </message>
+        <message>
+            <source>Forgotten it? Press Esc to use your recovery key</source>
+            <translation>Pamiršote? Paspauskite Esc, kad naudotumėte atkūrimo raktą</translation>
+        </message>
+        <message>
+            <source>Caps Lock</source>
+            <translation>Caps Lock</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Atgal</translation>
+        </message>
+        <message>
+            <source>Unlock</source>
+            <translation>Atrakinti</translation>
+        </message>
+        <message>
+            <source>Restart</source>
+            <translation>Paleisti iš naujo</translation>
+        </message>
+        <message>
+            <source>Shut down</source>
+            <translation>Išjungti</translation>
+        </message>
+        <message>
+            <source>In use</source>
+            <translation>Naudojamas</translation>
         </message>
     </context>
     <context>

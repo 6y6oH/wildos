@@ -21,10 +21,14 @@ is in the artboards' 1440x900 CSS pixels, measured from the centre of the
 screen, and every canvas edge is a multiple of 5 so it lands on a whole device
 pixel at every scale; wildos.script and BootHandoff.qml use the same canvases.
 
-The W appears in two places: in the start-up animation's 240px logo box
-(BootPace.dc.html) and, after the disk is unlocked, smaller and lower, where
-it lands after gliding out of the unlock screen's tile (AfterUnlockD.dc.html).
-Assets for the first end in -i, for the second in -u.
+The W appears in three places: in the start-up animation's 240px logo box
+(BootPace.dc.html), bare above the disk unlock prompt, and, after the disk is
+unlocked, lower down, where it lands after gliding from the prompt
+(AfterUnlockD.dc.html). Assets for the first end in -i, for the last in -u.
+
+The unlock screen's sentences each fill a canvas centred on the screen. Its
+labels (the keys along the bottom, the list, the corner) sit beside other
+things, so each is cut to its own width and wildos.script lays them out.
 """
 
 import atexit
@@ -43,7 +47,6 @@ REPO = os.path.dirname(os.path.dirname(PKG))
 LOGOS = next(p for p in (os.path.join(PKG, "branding", "logo"), os.path.join(REPO, "branding", "logo"))
              if os.path.isdir(p))
 MARK = os.path.join(LOGOS, "wild-os-mark.svg")
-TILE = os.path.join(LOGOS, "wild-os-icon.svg")
 
 # Albert Sans is not in Debian, so rsvg finds the copy wildos-branding ships
 # through a font configuration of its own.
@@ -174,11 +177,11 @@ WORD_CANVAS = (-150, 45, 300, 45)
 
 # Where the mark's own units land on screen: x' = scale * x + dx. POSE_I is the
 # 240px logo box at artboard 600,230 (viewBox 18 -10.5 150 150); POSE_U the
-# W after unlocking; TILE the W inside the unlock screen's 88px tile, where
-# the glide starts (the icon's own layout, 0.4933 of a 100 unit tile).
+# W after unlocking; POSE_P the W above the unlock prompt, 134px wide for the
+# mark's 146 units, where the glide starts.
 POSE_I = (1.6, -120 - 18 * 1.6, -220 + 10.5 * 1.6)
 POSE_U = (1.1287, 615.22 - 720, 367.04 - 450)
-TILE_POSE = (0.4933333 * 0.88, -44 + 4.12 * 0.88, -200 + 18.18 * 0.88)
+POSE_P = (134 / 146, -93 * 134 / 146, -126 - 65 * 134 / 146)
 
 # The glass W, its running light and the final trace, with room for the glow.
 GLASS = {"i": (-135, -200, 225, 200), "u": (-100, -85, 190, 150)}
@@ -197,20 +200,27 @@ DASH = 64
 STATUS_TOP = {"i": 50 + 30 * LINE + 30 - 14, "u": 548 - 450}
 STATUS_CANVAS = {"i": (-100, 100, 200, 25), "u": (-100, 95, 200, 25)}
 
-# The glide from the tile to the glass W: 1 s at 50 frames a second. The
+# The glide from the prompt to the glass W: 1 s at 50 frames a second. The
 # canvas spans where the W ends up (78px either side of centre), or its left
 # side was cut off until the finished W took over.
-GLIDE_CANVAS = (-85, -205, 170, 255)
+GLIDE_CANVAS = (-85, -180, 170, 230)
 GLIDE_FRAMES = 50
 
-TILE_CANVAS = (-45, -200, 90, 90)
-NAME_CANVAS = (-100, -95, 200, 30)
+MARK_CANVAS = (-70, -175, 140, 100)
 PROMPT_CANVAS = (-200, -35, 400, 25)
 FIELD_CANVAS = (-160, 0, 320, 50)
+FIELD_WIDE_CANVAS = (-230, 0, 460, 50)
 BULLET_CANVAS = (0, 0, 10, 15)
 HINT_CANVAS = (-200, 70, 400, 20)
-CAPS_CANVAS = (-200, 95, 400, 20)
-TAB_CANVAS = (-200, 120, 400, 20)
+
+# The corner and the keys along the bottom are 12.5px, the list 14px.
+SMALL, ROW = 12.5, 14
+# The list: rows 40px high inside a border and 8px of padding, up to nine.
+PANEL_W, ROW_H, PANEL_PAD, PANEL_ROWS = 360, 40, 10, 9
+# The recovery key's letters (wildos-protect's ALPHABET) and its dash, each
+# in a cell of one width.
+KEY_LETTERS = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789"
+KEY_CELL = (0, 15, 10, 25)
 
 # The spark's arrival (0 to 0.26 s), one frame per 50th of a second. The W's
 # outline and the name are drawn per step of their eased progress instead,
@@ -221,6 +231,34 @@ WORD_FRAMES = 41
 # The flash, drawn at its largest (1.9 times the 34 unit circle).
 FLASH_GROW = 1.9
 STROKE_DASH = 441
+
+
+# Icons, from a 24 unit grid.
+ICONS = {
+    "caps": '<path d="M12 4l7 8h-4v4H9v-4H5zM9 20h6"/>',
+    "keyboard": '<rect x="2" y="6" width="20" height="12" rx="2"/>'
+                '<path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"/>',
+    "battery": '<rect x="2.5" y="7" width="17" height="10" rx="2"/>'
+               '<path d="M22 10.500v3M6.500 10.500v3M10 10.500v3M13.500 10.500v3"/>',
+}
+
+# The labels: file, words, size and colour. boot-words (wildos-ui) draws the
+# same ones in other languages.
+LABELS = (
+    ("label-caps", "Caps Lock", SMALL, MUTED),
+    ("label-show", "Show what you typed", SMALL, MUTED),
+    ("label-hide", "Hide what you typed", SMALL, MUTED),
+    ("label-other", "Other ways to start", SMALL, MUTED),
+    ("label-back", "Back", SMALL, MUTED),
+    ("label-unlock", "Unlock", SMALL, MUTED),
+    ("label-password", "Back to password", SMALL, MUTED),
+    ("menu-recovery", "Use your recovery key", ROW, INK),
+    ("menu-layout", "Change keyboard layout", ROW, INK),
+    ("menu-restart", "Restart", ROW, INK),
+    ("menu-shutdown", "Shut down", ROW, INK),
+    ("menu-inuse", "In use", ROW, MUTED),
+)
+LABEL_H = 20
 
 
 def svg_doc(canvas, scale, body, defs=""):
@@ -331,31 +369,24 @@ def jobs_for_scale(scale, dest):
         add(f"status-{g}", STATUS_CANVAS[g], text_el("Starting securely", 14, 400, LABEL, STATUS_TOP[g]))
     add("spark-u", SPARK_U_CANVAS, at(POSE_U, f'<path d="{SPARK_PATH}" fill="url(#bia)"/>'), GRADIENT)
 
-    # The glide out of the unlock screen's tile (AfterUnlockD, 1.6 s to
-    # 2.6 s): the tile's ground fades, the W dims to glass as its outline
-    # comes up, and the whole mark, spark included, moves to its place.
-    tile_bg = ('<rect x="-4.3" y="-32.8" width="194.6" height="194.6" rx="46.6" fill="#1b1d22" '
-               'opacity="{op:.4f}"/>')
+    # The glide from above the unlock prompt (AfterUnlockD, 1.6 s to 2.6 s):
+    # the W dims to glass as its outline comes up, and the whole mark, spark
+    # included, moves to its place.
     for k in range(GLIDE_FRAMES):
         d = 1.6 + k / (GLIDE_FRAMES - 1)
         e = bezier((d - 1.6) / 1.0, 0.5, 0.0, 0.15, 1.0)
-        pose = tuple(a + (b - a) * e for a, b in zip(TILE_POSE, POSE_U))
+        pose = tuple(a + (b - a) * e for a, b in zip(POSE_P, POSE_U))
         fill_op = 1 - 0.86 * segment(d, 1.6, 2.4)
         base_op = segment(d, 2.0, 2.6)
-        body = (tile_bg.format(op=1 - segment(d, 1.6, 2.2))
-                + f'<path d="{W_PATH}" fill="url(#bia)" opacity="{fill_op:.4f}"/>'
+        body = (f'<path d="{W_PATH}" fill="url(#bia)" opacity="{fill_op:.4f}"/>'
                 + f'<path d="{W_PATH}" fill="none" stroke="rgb(201,216,255)" stroke-opacity="{0.22 * base_op:.4f}" '
                   f'stroke-width="{BASE_WIDTH["u"]}" stroke-linejoin="round"/>'
                 + f'<path d="{SPARK_PATH}" fill="url(#bia)"/>')
         add(f"glide-{k:02d}", GLIDE_CANVAS, at(pose, body), GRADIENT)
 
-    # The disk unlock column from Boot.dc.html, its top at artboard 250.
-    with open(TILE, encoding="utf-8") as f:
-        tile = f.read()
-    tile = re.sub(r'<svg xmlns="http://www.w3.org/2000/svg" width="\d+" height="\d+"',
-                  '<svg x="-44" y="-200" width="88" height="88"', tile, count=1)
-    add("tile", TILE_CANVAS, tile)
-    add("name", NAME_CANVAS, text_el("Wild OS", 22, 550, INK, -94, -0.02))
+    # The disk unlock column.
+    add("mark", MARK_CANVAS, at(POSE_P, f'<path d="{W_PATH}" fill="url(#bia)"/>'
+                                        f'<path d="{SPARK_PATH}" fill="url(#bia)"/>'), GRADIENT)
     add("prompt", PROMPT_CANVAS, text_el("Enter your disk password to start", 14, 400, LABEL, -31))
     add("prompt-retry", PROMPT_CANVAS,
         text_el("That password did not work. Try again.", 14, 400, LABEL, -31))
@@ -371,13 +402,21 @@ def jobs_for_scale(scale, dest):
     add("prompt-lockdown", PROMPT_CANVAS, text_el("Enter your lockdown password", 14, 400, LABEL, -31))
     add("prompt-lockdown-retry", PROMPT_CANVAS,
         text_el("That password did not work. Try again.", 14, 400, LABEL, -31))
-    add("field", FIELD_CANVAS,
-        '<rect x="-159.5" y="4.5" width="319" height="45" rx="22.5" '
-        'fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.18"/>'
-        f'<circle cx="136" cy="27" r="18" fill="{ACCENT}"/>'
-        '<g transform="translate(128 19) scale(0.6667)" fill="none" '
-        f'stroke="{ON_ACCENT}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">'
-        '<path d="M5 12h14M13 6l6 6-6 6"/></g>')
+    add("prompt-other", PROMPT_CANVAS, text_el("Other ways to start", 14, 400, LABEL, -31))
+    add("prompt-layout", PROMPT_CANVAS, text_el("Keyboard layout", 14, 400, LABEL, -31))
+    add("prompt-recovery", PROMPT_CANVAS, text_el("Enter your recovery key", 14, 400, LABEL, -31))
+    add("prompt-recovery-retry", PROMPT_CANVAS,
+        text_el("That key did not work. Try again.", 14, 400, LABEL, -31))
+    for name, canvas in (("field", FIELD_CANVAS), ("field-wide", FIELD_WIDE_CANVAS)):
+        half = canvas[2] / 2
+        add(name, canvas,
+            f'<rect x="{-half + 0.5}" y="4.5" width="{2 * half - 1}" height="45" rx="9.5" '
+            'fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.18"/>'
+            f'<rect x="{half - 42}" y="9" width="36" height="36" rx="8" fill="{ACCENT}"/>'
+            f'<g transform="translate({half - 32} 19) scale(0.6667)" fill="none" '
+            f'stroke="{ON_ACCENT}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">'
+            '<path d="M5 12h14M13 6l6 6-6 6"/></g>')
+    add("caret", (0, 0, 5, 20), '<rect width="1" height="20" fill="#ffffff"/>')
     add("bullet", BULLET_CANVAS, '<circle cx="5" cy="7" r="3" fill="#ffffff"/>')
 
     hint = "Your files are encrypted until this is entered"
@@ -388,13 +427,52 @@ def jobs_for_scale(scale, dest):
         f'fill="none" stroke="{ACCENT}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">'
         '<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></g>'
         + text_el(hint, 12, 400, MUTED, 74, anchor="start", x=x0 + 22))
-    add("caps", CAPS_CANVAS, text_el("Caps Lock is on", 12, 400, MUTED, 98))
-    add("tab-show", TAB_CANVAS, text_el("Press Tab to show what you typed", 12, 400, MUTED, 123))
-    add("tab-hide", TAB_CANVAS, text_el("Press Tab to hide what you typed", 12, 400, MUTED, 123))
+    add("hint-forgotten", HINT_CANVAS,
+        text_el("Forgotten it? Press Esc to use your recovery key", 12, 400, MUTED, 74))
+    add("hint-recovery", HINT_CANVAS,
+        text_el("The long key you saved when you protected this PC", 12, 400, MUTED, 74))
+
+    # Labels, icons and keycaps, each in a canvas as wide as it is.
+    for name, words, size, colour in LABELS:
+        add(name, (0, 0, math.ceil(text_width(words, size, 400)) + 1, LABEL_H),
+            text_el(words, size, 400, colour, (LABEL_H - round(size * LINE)) / 2, anchor="start"))
+    for level in range(101):
+        add(f"battery-{level}", (0, 0, 31, LABEL_H),
+            text_el(f"{level}%", SMALL, 400, MUTED, (LABEL_H - round(SMALL * LINE)) / 2, anchor="end", x=30))
+    for name, body in ICONS.items():
+        add(f"icon-{name}", (0, 0, 20, LABEL_H),
+            f'<g transform="translate(1.875 1.875) scale({16.25 / 24})" fill="none" stroke="#ffffff" '
+            f'stroke-opacity="0.786" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">{body}</g>')
+    for name, words in (("tab", "Tab"), ("esc", "Esc"), ("enter", "Enter")):
+        add(f"cap-{name}", *keycap(words, SMALL * 0.92))
+    for n in range(1, PANEL_ROWS + 1):
+        add(f"cap-{n}", *keycap(str(n), ROW * 0.92))
+        # The list's ground for n rows.
+        height = n * ROW_H + 2 * PANEL_PAD
+        add(f"panel-{n}", (-PANEL_W / 2, 0, PANEL_W, height),
+            f'<rect x="{-PANEL_W / 2 + 0.5}" y="0.5" width="{PANEL_W - 1}" height="{height - 1}" rx="11.5" '
+            'fill="#14161a" stroke="#ffffff" stroke-opacity="0.12"/>')
+    row = PANEL_W - 2 * PANEL_PAD + 2
+    add("row-inuse", (0, 0, row, ROW_H), f'<rect width="{row}" height="{ROW_H}" rx="7" fill="{ACCENT}" fill-opacity="0.16"/>')
+    for k, letter in enumerate(KEY_LETTERS + "-"):
+        add(f"key-{k:02d}", KEY_CELL,
+            f'<text x="5" y="31.7" font-family="DejaVu Sans Mono" font-size="13.5" fill="{INK}" '
+            f'text-anchor="middle">{letter}</text>')
     return jobs
 
 
 _widths = {}
+
+
+def keycap(words, size):
+    """An outlined key: 6.3px either side of its name, at least 1.9em wide."""
+    width = math.ceil(max(text_width(words, size, 500) + 2 * 0.55 * size + 2, 1.9 * size))
+    height = min(round(size * (LINE + 0.24) + 2), LABEL_H)
+    top = (LABEL_H - height) / 2
+    return ((0, 0, width, LABEL_H),
+            f'<rect x="0.5" y="{top + 0.5}" width="{width - 1}" height="{height - 1}" rx="{0.45 * size:.2f}" '
+            'fill="none" stroke="#ffffff" stroke-opacity="0.3"/>'
+            + text_el(words, size, 500, INK, (LABEL_H - round(size * LINE)) / 2, x=width / 2))
 
 
 def text_width(text, size, weight):
