@@ -17,7 +17,8 @@ import "Formats.js" as Formats
 // The cross that dismisses it sits in the card's top right corner, as on
 // Windows. A pop-up offers Dismiss and Open as its buttons, which is what
 // people reach for; the app's own buttons wait in the list, except on
-// critical ones (calls, alarms), whose own buttons are the point.
+// critical ones (calls, alarms), whose own buttons are the point. A message
+// that can be answered has Reply, which turns the buttons into a text box.
 CardButton {
     id: item
 
@@ -41,6 +42,10 @@ CardButton {
     readonly property bool tinted: actionNames.length > 0
         || n?.urgency === NotificationManager.Notifications.CriticalUrgency
     readonly property bool hasDefault: !!n?.hasDefaultAction
+    readonly property bool canReply: !!n?.hasReplyAction && !isJob
+    // The text box is open. Only a pop-up opens one: the list's window never
+    // has the keyboard, so it asks for a pop-up with replyRequested.
+    property bool replying: false
     // A pop-up names the app on a line of its own above the title.
     readonly property bool nameLine: toast && appName.length > 0 && appName !== title
     readonly property bool plainButtons: toast && !isJob
@@ -110,6 +115,9 @@ CardButton {
         if (openAction.visible) {
             list.push(openAction);
         }
+        if (replyAction.visible) {
+            list.push(replyAction);
+        }
         if (cancelJob.visible) {
             list.push(cancelJob);
         }
@@ -124,11 +132,42 @@ CardButton {
     signal closeRequested()
     signal killJobRequested()
     signal minimiseRequested()
+    signal replyRequested()
+    signal replied(string text)
+    signal replyCancelled()
     // The cross on a copy still going.
     signal hideRequested()
     signal linkActivated(string link)
     // A right click, or the Menu key, at this point on the item.
     signal menuRequested(real x, real y)
+
+    function startReply(): void {
+        if (toast) {
+            replying = true;
+            replyField.forceActiveFocus();
+        } else {
+            replyRequested();
+        }
+    }
+
+    function sendReply(): void {
+        const text = replyField.text.trim();
+        if (text.length > 0) {
+            replied(text);
+        }
+    }
+
+    // What a pop-up of its own needs to draw this notification, which the
+    // list's row does not outlive.
+    function snapshot(): var {
+        const copy = {};
+        for (const role of ["notificationId", "type", "urgency", "summary", "body", "applicationName", "applicationIconName",
+                "iconName", "image", "urls", "created", "updated", "closable", "resident", "desktopEntry", "hasDefaultAction",
+                "hasReplyAction", "replyActionLabel", "replyPlaceholderText", "replySubmitButtonText"]) {
+            copy[role] = n[role];
+        }
+        return copy;
+    }
 
     function requestMenu(): void {
         menuRequested(width / 2, height / 2);
@@ -430,9 +469,11 @@ CardButton {
             Layout.leftMargin: item.iconSize + 12
             Layout.topMargin: -6
             Layout.bottomMargin: -6
-            readonly property int buttons: actionRepeater.count + (cancelJob.visible ? 1 : 0)
-                + (dismissAction.visible ? 1 : 0) + (openAction.visible ? 1 : 0)
-            visible: buttons > 0
+            // Counted from what decides each one: asking whether a button is
+            // visible would depend on this row being visible.
+            readonly property int buttons: actionRepeater.count + (cancelJob.wanted ? 1 : 0)
+                + (dismissAction.wanted ? 1 : 0) + (openAction.wanted ? 1 : 0) + (item.canReply ? 1 : 0)
+            visible: buttons > 0 && !item.replying
             columns: Math.max(1, Math.min(buttons, 2))
             columnSpacing: 8
             rowSpacing: -4
@@ -446,14 +487,15 @@ CardButton {
                     Layout.fillWidth: true
                     Layout.preferredWidth: 1
                     text: item.actionLabels[index] || ""
-                    primary: index === item.actionLabels.length - 1 && item.actionLabels.length > 1
+                    primary: !item.canReply && index === item.actionLabels.length - 1 && item.actionLabels.length > 1
                     onClicked: item.actionInvoked(item.actionNames[index])
                 }
             }
 
             CardAction {
                 id: dismissAction
-                visible: item.plainButtons && item.n?.closable !== false
+                readonly property bool wanted: item.plainButtons && item.n?.closable !== false
+                visible: wanted
                 Layout.fillWidth: true
                 Layout.preferredWidth: 1
                 text: qsTr("Dismiss")
@@ -462,7 +504,8 @@ CardButton {
 
             CardAction {
                 id: openAction
-                visible: item.plainButtons && item.opensSomething
+                readonly property bool wanted: item.plainButtons && item.opensSomething && !item.canReply
+                visible: wanted
                 Layout.fillWidth: true
                 Layout.preferredWidth: 1
                 text: qsTr("Open")
@@ -471,13 +514,59 @@ CardButton {
             }
 
             CardAction {
+                id: replyAction
+                visible: item.canReply
+                Layout.fillWidth: true
+                Layout.preferredWidth: 1
+                text: item.n?.replyActionLabel || i18ndc("plasma_applet_org.kde.plasma.notifications", "@action:button", "Reply")
+                primary: true
+                onClicked: item.startReply()
+            }
+
+            CardAction {
                 id: cancelJob
-                visible: item.isJob && !!item.n?.killable
+                readonly property bool wanted: item.isJob && !!item.n?.killable
                     && item.n?.jobState !== NotificationManager.Notifications.JobStateStopped
+                visible: wanted
                 Layout.fillWidth: true
                 Layout.preferredWidth: 1
                 text: qsTr("Cancel")
                 onClicked: item.killJobRequested()
+            }
+        }
+
+        RowLayout {
+            Layout.fillWidth: true
+            Layout.leftMargin: item.iconSize + 12
+            visible: item.replying
+            spacing: 8
+
+            UI.TextField {
+                id: replyField
+                Layout.fillWidth: true
+                placeholderText: item.n?.replyPlaceholderText
+                    || i18ndc("plasma_applet_org.kde.plasma.notifications", "Text field placeholder", "Type a reply…")
+                escapeClears: false
+                onAccepted: item.sendReply()
+                Keys.onEscapePressed: item.replyCancelled()
+                // Left without a word typed, it is not being answered.
+                onActiveFocusChanged: {
+                    if (!activeFocus && !textMenuOpen && text.length === 0) {
+                        item.replying = false;
+                    }
+                }
+            }
+
+            CardAction {
+                Layout.preferredWidth: Math.max(64, implicitTextWidth + 24)
+                Layout.topMargin: -4
+                Layout.bottomMargin: -4
+                fillHeight: 36
+                enabled: replyField.text.trim().length > 0
+                opacity: enabled ? 1 : UI.Style.disabledOpacity
+                text: item.n?.replySubmitButtonText || i18ndc("plasma_applet_org.kde.plasma.notifications", "@action:button", "Send")
+                primary: true
+                onClicked: item.sendReply()
             }
         }
     }

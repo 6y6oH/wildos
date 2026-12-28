@@ -9,6 +9,7 @@ CardButton {
 
     property string text
     property bool primary: false
+    readonly property real implicitTextWidth: label.implicitWidth
 
     implicitHeight: 44
     fillHeight: 32
@@ -30,6 +31,7 @@ CardButton {
     }
 
     UI.Label {
+        id: label
         anchors.centerIn: parent
         width: Math.min(implicitWidth, action.width - 16)
         horizontalAlignment: Text.AlignHCenter

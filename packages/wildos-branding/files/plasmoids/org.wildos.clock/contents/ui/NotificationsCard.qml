@@ -437,6 +437,7 @@ ColumnLayout {
 
                                 onDefaultActionInvoked: card.clock.invokeDefault(card.history, sourceIndex(), !!model.resident)
                                 onActionInvoked: name => card.clock.invokeAction(card.history, sourceIndex(), name, !!model.resident)
+                                onReplyRequested: card.clock.replyInPopup(entry.snapshot())
                                 // The last one does not close up first: the card eases
                                 // straight from it to the empty state.
                                 onCloseRequested: leave(0, card.history.count > 1, () => card.clock.closeNotification(card.history, entry.sourceIndex()))

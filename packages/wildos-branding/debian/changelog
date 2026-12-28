@@ -1,3 +1,11 @@
+wildos-branding (0.1.324) trixie; urgency=medium
+
+  * Messages that can be answered have a Reply button, in the pop-up and in
+    the notification list, with a box to type the answer in. That covers
+    texts and chats from a linked phone, which had no way to be answered.
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 28 Dec 2026 14:54:02 +0000
+
 wildos-branding (0.1.323) trixie; urgency=medium
 
   * The lists on the disk unlock screen work with the arrow keys and Enter,

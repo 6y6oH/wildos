@@ -266,6 +266,28 @@ PlasmoidItem {
             resident ? NotificationManager.Notifications.None : NotificationManager.Notifications.Close);
     }
 
+    // Answering from the list: the flyout closes and the message comes back
+    // as a pop-up with its text box open.
+    signal replyPopupRequested(var notification)
+
+    function replyInPopup(notification: var): void {
+        clock.expanded = false;
+        replyPopupRequested(notification);
+    }
+
+    // Found by its number, as its row may have moved while the answer was
+    // being typed.
+    function sendReply(id: int, text: string, resident: bool): void {
+        for (let row = 0; row < historyModel.count; row++) {
+            const index = historyModel.index(row, 0);
+            if (historyModel.data(index, NotificationManager.Notifications.IdRole) === id) {
+                historyModel.reply(index, text,
+                    resident ? NotificationManager.Notifications.None : NotificationManager.Notifications.Close);
+                return;
+            }
+        }
+    }
+
     // "Clear all" empties the list, as Windows does: finished notifications
     // are removed and any still showing are dismissed. Running jobs stay.
     function clearAll(): void {

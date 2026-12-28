@@ -130,7 +130,8 @@ Item {
 
     NotificationManager.Notifications {
         id: popups
-        limit: 3
+        // New ones do not push out one that is being answered.
+        limit: toasts.answering ? 0 : 3
         showExpired: false
         showDismissed: false
         showAddedDuringInhibition: false
@@ -158,8 +159,10 @@ Item {
         }
     }
 
+    property int answering: 0
+
     function place(): void {
-        const cards = [];
+        const cards = answer.item ? [answer.item] : [];
         for (let i = 0; i < windows.count; i++) {
             if (windows.objectAt(i)) {
                 cards.push(windows.objectAt(i));
@@ -171,6 +174,101 @@ Item {
         for (const toast of cards) {
             toast.offset = top;
             top += toast.height + gap;
+        }
+    }
+
+    // A message being answered from the list, in the corner until it is sent
+    // or let go.
+    property var answered: null
+
+    Connections {
+        target: toasts.clock
+        function onReplyPopupRequested(notification) {
+            toasts.answered = null;
+            toasts.answered = notification;
+        }
+        function onExpandedChanged() {
+            if (toasts.clock.expanded) {
+                toasts.answered = null;
+            }
+        }
+    }
+
+    Loader {
+        id: answer
+        active: toasts.answered !== null
+        onItemChanged: Qt.callLater(toasts.place)
+        sourceComponent: Window {
+            id: answerWindow
+
+            readonly property real created: Number.MAX_VALUE
+            property int offset: toasts.edgeMargin
+
+            screen: toasts.screenInfo
+            width: 380
+            height: answerItem.implicitHeight + 28
+            color: "transparent"
+            flags: Qt.FramelessWindowHint | Qt.WindowStaysOnTopHint
+            title: answerItem.title
+            visible: false
+            onHeightChanged: Qt.callLater(toasts.place)
+            Component.onCompleted: Qt.callLater(() => {
+                answerWindow.visible = true;
+                answerItem.startReply();
+            })
+
+            OverlayPlacement {
+                window: answerWindow
+                edges: (toasts.atBottom ? OverlayPlacement.Bottom : OverlayPlacement.Top) | OverlayPlacement.Right
+                marginTop: toasts.atBottom ? 0 : answerWindow.offset + (toasts.fromScreenEdge ? toasts.topBar : 0)
+                marginBottom: toasts.atBottom ? Math.round(toasts.lift) + answerWindow.offset : 0
+                fromScreenEdge: toasts.fromScreenEdge
+                marginRight: toasts.edgeMargin + (toasts.fromScreenEdge ? toasts.rightBar + Math.round(toasts.railLift) : 0)
+                layer: OverlayPlacement.AboveWindows
+                keyboard: OverlayPlacement.OnDemand
+                scope: "wildos-toast"
+            }
+
+            UI.WindowFrame {
+                window: answerWindow
+                radius: UI.Style.radius2xl
+                shadowColor: UI.Style.shadowWindow
+            }
+
+            Rectangle {
+                anchors.fill: parent
+                radius: UI.Style.radius2xl
+                color: UI.Style.glassPanel
+                border.width: 1
+                border.color: UI.Style.borderGlass
+            }
+
+            HoverHandler {
+                id: answerHover
+            }
+
+            NotificationItem {
+                id: answerItem
+                x: 16
+                y: 14
+                width: answerWindow.width - 32
+                toast: true
+                clickable: false
+                cardHovered: answerHover.hovered
+                notification: toasts.answered
+                // It is still in the list, so letting go only puts it away.
+                onReplyingChanged: {
+                    if (!replying) {
+                        Qt.callLater(() => toasts.answered = null);
+                    }
+                }
+                onReplyCancelled: Qt.callLater(() => toasts.answered = null)
+                onCloseRequested: Qt.callLater(() => toasts.answered = null)
+                onReplied: text => {
+                    toasts.clock.sendReply(notification.notificationId, text, !!notification.resident);
+                    Qt.callLater(() => toasts.answered = null);
+                }
+            }
         }
     }
 
@@ -229,7 +327,7 @@ Item {
             width: content.runningJob ? Math.max(content.jobExpanded ? 520 : 400, content.leastWidth + 32) : 380
             height: content.implicitHeight + 28
             color: "transparent"
-            flags: Qt.FramelessWindowHint | Qt.WindowStaysOnTopHint | Qt.WindowDoesNotAcceptFocus
+            flags: Qt.FramelessWindowHint | Qt.WindowStaysOnTopHint | (content.replying ? 0 : Qt.WindowDoesNotAcceptFocus)
                 | (placement.wayland ? 0 : Qt.ToolTip)
             title: content.title
             // Shown once placed (see Component.onCompleted).
@@ -247,7 +345,7 @@ Item {
                 // Critical ones stay above full screen apps, as Windows'
                 // alarms and calls do.
                 layer: toast.critical ? OverlayPlacement.Overlay : OverlayPlacement.AboveWindows
-                keyboard: OverlayPlacement.NoKeyboard
+                keyboard: content.replying ? OverlayPlacement.OnDemand : OverlayPlacement.NoKeyboard
                 scope: "wildos-toast"
             }
 
@@ -340,7 +438,7 @@ Item {
                 DragHandler {
                     id: swipeDrag
                     target: null
-                    enabled: !content.runningJob
+                    enabled: !content.runningJob && !content.replying
                     yAxis.enabled: false
                     onActiveTranslationChanged: {
                         if (active) {
@@ -371,6 +469,24 @@ Item {
                     notification: toast.model
                     onDefaultActionInvoked: toasts.clock.invokeDefault(popups, popups.index(toast.index, 0), !!toast.model.resident)
                     onActionInvoked: name => toasts.clock.invokeAction(popups, popups.index(toast.index, 0), name, !!toast.model.resident)
+                    onReplied: text => {
+                        content.replying = false;
+                        popups.reply(popups.index(toast.index, 0), text,
+                            toast.model.resident ? NotificationManager.Notifications.None : NotificationManager.Notifications.Close);
+                    }
+                    // KWin leaves the keyboard with a window that stops
+                    // asking for it, so the pop-up goes to the list, which
+                    // gives it back to the app.
+                    onReplyCancelled: toast.dismissToList()
+                    onReplyingChanged: {
+                        toasts.answering += replying ? 1 : -1;
+                        toast.update();
+                    }
+                    Component.onDestruction: {
+                        if (replying) {
+                            toasts.answering--;
+                        }
+                    }
                     onCloseRequested: toasts.clock.closeNotification(popups, popups.index(toast.index, 0))
                     onKillJobRequested: popups.killJob(popups.index(toast.index, 0))
                     onMinimiseRequested: copies.minimise(toast.model, content.jobSnapshot())
@@ -401,7 +517,7 @@ Item {
             Timer {
                 interval: toast.timeout
                 running: toast.timeout > 0 && !hover.hovered && !menu.visible && !toast.swiping
-                    && !toasts.clock.expanded && toast.visible
+                    && !toasts.clock.expanded && toast.visible && !content.replying
                 onTriggered: toast.dismissToList()
             }
 
