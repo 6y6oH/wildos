@@ -4,16 +4,64 @@
 #include <QDBusConnection>
 #include <QDBusConnectionInterface>
 #include <QDBusMessage>
+#include <QDir>
 #include <QGuiApplication>
 #include <QIcon>
 #include <QQmlApplicationEngine>
 #include <QQuickStyle>
 #include <QQuickWindow>
+#include <QTemporaryFile>
+#include <QTimer>
 
 namespace
 {
 const QString serviceName = QStringLiteral("org.wildos.TaskManager");
 const QString objectPath = QStringLiteral("/TaskManager");
+
+QDBusMessage kwin(const QString &path, const QString &interface, const QString &method, const QVariantList &arguments = {})
+{
+    auto message = QDBusMessage::createMethodCall(QStringLiteral("org.kde.KWin"), path, interface, method);
+    message.setArguments(arguments);
+    return message;
+}
+
+// KWin only brings a window forward for an activation token from the app the
+// person was using, and the Ctrl+Alt+Del screen, which closes as it starts
+// Task Manager, has none to give: an open Task Manager stayed minimised or
+// buried (D674). KWin itself is asked instead, for this process's window only.
+void bringForward()
+{
+    const QString scripting = QStringLiteral("org.kde.kwin.Scripting");
+    const QString path = QStringLiteral("/Scripting");
+    const QString plugin = QStringLiteral("wildos-taskmanager-front");
+    auto file = new QTemporaryFile(QDir::temp().filePath(QStringLiteral("wildos-taskmanager-XXXXXX.js")));
+    if (!file->open()) {
+        delete file;
+        return;
+    }
+    file->write(QStringLiteral("for (const w of workspace.windowList()) {\n"
+                               "    if (w.pid === %1 && w.normalWindow && !w.transient) {\n"
+                               "        w.minimized = false;\n"
+                               "        workspace.activeWindow = w;\n"
+                               "        workspace.raiseWindow(w);\n"
+                               "    }\n"
+                               "}\n")
+                    .arg(QCoreApplication::applicationPid())
+                    .toUtf8());
+    file->flush();
+    QDBusConnection bus = QDBusConnection::sessionBus();
+    bus.call(kwin(path, scripting, QStringLiteral("unloadScript"), {plugin}), QDBus::Block, 500);
+    const QDBusMessage loaded = bus.call(kwin(path, scripting, QStringLiteral("loadScript"), {file->fileName(), plugin}), QDBus::Block, 500);
+    const int id = loaded.arguments().value(0, -1).toInt();
+    if (loaded.type() == QDBusMessage::ReplyMessage && id >= 0) {
+        bus.asyncCall(kwin(QStringLiteral("/Scripting/Script%1").arg(id), QStringLiteral("org.kde.kwin.Script"), QStringLiteral("run")));
+    }
+    // KWin reads the file when the script runs.
+    QTimer::singleShot(2000, qApp, [file, path, scripting, plugin] {
+        QDBusConnection::sessionBus().asyncCall(kwin(path, scripting, QStringLiteral("unloadScript"), {plugin}));
+        delete file;
+    });
+}
 }
 
 // Ctrl+Shift+Esc a second time brings the open Task Manager forward, on the
@@ -60,6 +108,7 @@ public Q_SLOTS:
                     KWindowSystem::setCurrentXdgActivationToken(token);
                 }
                 KWindowSystem::activateWindow(window);
+                bringForward();
             } else {
                 window->requestActivate();
             }
