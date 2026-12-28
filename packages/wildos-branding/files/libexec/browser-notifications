@@ -14,7 +14,9 @@
 # instead, which Vivaldi turned out to ignore; those settings are taken
 # back here when they are still the ones Wild OS wrote.
 #
-# Runs at every sign-in.
+# Runs at every sign-in, and whenever Flatpak adds or removes an app
+# (wildos-browser-notifications.path): an entry left behind kept the
+# browser's pin on the taskbar, doing nothing (#653).
 
 set -u
 command -v flatpak >/dev/null 2>&1 || exit 0

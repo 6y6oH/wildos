@@ -16,4 +16,5 @@ usr/lib/systemd/user/wildos-panic-key.service usr/lib/systemd/user/plasma-worksp
 usr/lib/systemd/user/wildos-panic-key.path usr/lib/systemd/user/plasma-workspace.target.wants/wildos-panic-key.path
 usr/lib/systemd/user/wildos-gtk2-theme.service usr/lib/systemd/user/plasma-workspace.target.wants/wildos-gtk2-theme.service
 usr/lib/systemd/user/wildos-gtk2-theme.path usr/lib/systemd/user/plasma-workspace.target.wants/wildos-gtk2-theme.path
+usr/lib/systemd/user/wildos-browser-notifications.path usr/lib/systemd/user/plasma-workspace.target.wants/wildos-browser-notifications.path
 usr/lib/systemd/user/wildos-logout-sound.service usr/lib/systemd/user/graphical-session.target.wants/wildos-logout-sound.service

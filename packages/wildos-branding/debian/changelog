@@ -1,3 +1,10 @@
+wildos-branding (0.1.319) trixie; urgency=medium
+
+  * A browser from Flathub that is removed in Terminal takes its taskbar pin
+    with it, instead of leaving one that does nothing.
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 28 Dec 2026 08:10:00 +0000
+
 wildos-branding (0.1.318) trixie; urgency=medium
 
   * The first opening of Start after the desktop loads comes up at its full
