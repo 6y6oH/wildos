@@ -39,6 +39,7 @@ UI.AppWindow {
         switch (board) {
         case "home":
         case "nolicence":
+        case "drives-choice":
         case "options": page = "options"; break;
         case "setup": page = "setup"; break;
         case "download": page = "setup"; problem = "download"; break;

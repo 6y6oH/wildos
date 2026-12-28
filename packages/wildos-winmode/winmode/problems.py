@@ -20,6 +20,7 @@ PATTERNS = (
     ("libvirt_down", r"[Ff]ailed to connect socket|libvirt-sock|failed to connect to the hypervisor|"
                      r"virtqemud.*(?:not|isn't) running|Cannot recv data"),
     ("drive_busy", r"^Windows can't start while"),
+    ("drive_missing", r"^Windows is kept on another drive"),
     ("not_set_up", r"isn't set up on this PC|[Dd]omain not found|failed to get domain"),
     ("guest_agent_timeout", r"didn't respond after starting|[Gg]uest agent is not (?:responding|connected)"),
     ("remote_desktop_timeout", r"isn't accepting the connection"),
@@ -54,6 +55,8 @@ SENTENCES = {
                          "Check it's switched on in the PC's firmware settings.",
     "libvirt_down": "The part of Wild OS that runs Windows isn't answering. Restart the PC, then try again.",
     "drive_busy": "Windows couldn't start because Wild OS is using its drive. Close anything open from it, then try again.",
+    "drive_missing": "Windows couldn't start because the drive it's kept on isn't there. "
+                     "Check the drive is connected and restart the PC, then try again.",
     "guest_agent_timeout": "Windows started but stopped responding. Try again, or restart the PC.",
     "remote_desktop_timeout": "Windows started but isn't letting Wild OS connect yet. Try again in a minute.",
     "timeout": "Windows took too long to start. Try again, or restart the PC.",

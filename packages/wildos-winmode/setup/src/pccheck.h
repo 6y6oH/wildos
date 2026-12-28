@@ -43,7 +43,7 @@ QString sizeLabel(qint64 bytes);
 // Total size of the files under a folder, without following links.
 qint64 folderBytes(const QString &path);
 
-// Space setup needs on the disk holding /var/lib, as check_space in
+// Space setup needs on the drive Windows is kept on, as check_space in
 // winmode/setup.py counts it, so setup never stops part way for room this
 // page said was there. isoBytes is the size of someone's own Windows file.
 qint64 neededBytes(int memoryGb, qint64 isoBytes, bool existing);

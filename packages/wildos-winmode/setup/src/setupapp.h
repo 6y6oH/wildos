@@ -48,6 +48,14 @@ class SetupApp : public QObject
     Q_PROPERTY(QString freeLabel READ freeLabel NOTIFY checksChanged)
     Q_PROPERTY(QString needLabel READ needLabel NOTIFY checksChanged)
     Q_PROPERTY(bool spaceOk READ spaceOk NOTIFY checksChanged)
+    // The drives with room for Windows (winmode/place.py finds them), each
+    // {id, system, mount, label, free}, and the id of the one it goes on:
+    // the system drive while it has the room, or else the one with the
+    // most. systemFree says why it isn't the system drive.
+    Q_PROPERTY(QVariantList driveChoices READ driveChoices NOTIFY checksChanged)
+    Q_PROPERTY(QString drive READ drive WRITE setDrive NOTIFY checksChanged)
+    Q_PROPERTY(bool systemHasRoom READ systemHasRoom NOTIFY checksChanged)
+    Q_PROPERTY(QString systemFreeLabel READ systemFreeLabel NOTIFY checksChanged)
     // checking, connected, metered or offline
     Q_PROPERTY(QString internet READ internet NOTIFY checksChanged)
     // checking, firmware, none, inuse (Windows is still on this PC) or error
@@ -133,7 +141,12 @@ public:
     bool canAcceptSlow() const;
     QString memoryLabel() const { return m_memoryLabel; }
     QString memoryState() const { return m_memoryState; }
-    QString freeLabel() const { return m_freeLabel; }
+    QString freeLabel() const;
+    QVariantList driveChoices() const;
+    QString drive() const { return m_drive; }
+    void setDrive(const QString &id);
+    bool systemHasRoom() const;
+    QString systemFreeLabel() const;
     QString needLabel() const;
     bool hyperThreadingAvailable() const;
     bool hyperThreadingNeedsRestart() const;
@@ -213,6 +226,8 @@ private:
     void finishOne();
     void loadPreview();
     void chooseDefaults();
+    void chooseDrive();
+    qint64 freeBytes() const;
 
     QString m_preview;
     bool m_canned = false;
@@ -225,8 +240,12 @@ private:
     qint64 m_memory = 0;
     QString m_memoryLabel;
     QString m_memoryState = QStringLiteral("ok");
+    // On the system drive.
     qint64 m_free = -1;
-    QString m_freeLabel;
+    // The other drives Windows can be kept on.
+    QVariantList m_drives;
+    QString m_drive = QStringLiteral("system");
+    bool m_drivePicked = false;
     QString m_internet = QStringLiteral("checking");
     QString m_licence = QStringLiteral("checking");
     QString m_edition;

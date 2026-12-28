@@ -34,12 +34,14 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-from . import config, cpus, existing, firewall, isocheck, msdl, qga, virsh
+from . import config, cpus, existing, firewall, isocheck, msdl, place, qga, virsh
 
 CACHE = os.path.join(config.STATE_DIR, "cache")
 WINDOWS_ISO = os.path.join(CACHE, "windows.iso")
 VIRTIO = os.path.join(CACHE, "virtio-win.iso")
 PAYLOAD = os.path.join(CACHE, "payload.iso")
+# The paths above and DISK are on whichever drive Windows is kept on
+# (keep_files_in); these two and the rest stay on the system drive.
 SECRETS = os.path.join(config.STATE_DIR, "secrets")
 DISK = os.path.join(config.STATE_DIR, "windows.qcow2")
 # Present while a setup is under way, for the unit that resumes it at boot.
@@ -63,6 +65,11 @@ MINUTES = {"media": 15, "install": 12, "activate": 1, "tune": 4, "office": 2}
 # A Windows 11 disk holds about this much once Setup has copied it.
 INSTALLED_BYTES = 16 * 1000 ** 3
 INSTALL_LIMIT = 2 * 3600
+# What QEMU, libvirt and the rest of wildos-winmode-runtime take, downloaded
+# and installed.
+RUNTIME_BYTES = 1500 * 1000 ** 2
+# How long a drive that is slow to appear after a start gets.
+DRIVE_WAIT = 20
 # A slow PC still reading and writing at INSTALL_LIMIT isn't stuck (issue
 # 395 finished an hour after setup said it had failed), so it gets this long.
 INSTALL_BUSY_LIMIT = 4 * 3600
@@ -212,6 +219,41 @@ def log_file(text):
                 f.write(lines)
         except OSError:
             pass
+
+
+def keep_files_in(folder):
+    """Windows' disk and the downloads in this folder from now on."""
+    global CACHE, WINDOWS_ISO, VIRTIO, PAYLOAD, DISK
+    CACHE = os.path.join(folder, "cache")
+    WINDOWS_ISO = os.path.join(CACHE, "windows.iso")
+    VIRTIO = os.path.join(CACHE, "virtio-win.iso")
+    PAYLOAD = os.path.join(CACHE, "payload.iso")
+    DISK = os.path.join(folder, "windows.qcow2")
+
+
+def keep_on(drive):
+    """Keeps Windows on the drive with this id (place.drives), or on the
+    system drive for none: "" or why not."""
+    before = place.folder()
+    why = place.choose(drive)
+    if place.folder() != before:
+        if before == config.STATE_DIR:
+            # Downloads an earlier try kept there, on a drive that may be
+            # too small for them.
+            shutil.rmtree(CACHE, ignore_errors=True)
+        keep_files_in(place.folder())
+    return why
+
+
+def make_cache():
+    if place.record():
+        # Never the folders above it: with the drive gone they would be made
+        # on the system drive, in the place it is mounted at.
+        place.require()
+        if not os.path.isdir(CACHE):
+            os.mkdir(CACHE)
+        return
+    os.makedirs(CACHE, exist_ok=True)
 
 
 def is_iso(path):
@@ -597,6 +639,12 @@ def firmware():
             if len(parts) != 2 or parts[1] != "ntfs" or out["edition"]:
                 continue
             _read_windows(parts[0], out)
+    # The drives a new Windows can be kept on, and how much is free on each.
+    try:
+        out["drives"] = place.drives()
+    except (OSError, ValueError) as e:
+        log("looking for drives:", e)
+        out["drives"] = []
     # Each Windows Windows mode could use as it is (existing.py): what the
     # setup window offers and asks about. Never the password hashes or keys.
     if not config.load().get("offer_existing"):
@@ -802,6 +850,8 @@ class Setup:
         self.ps_pid = None
         self.ps_checked = {}
         self.speed = 0.0
+        if place.record():
+            keep_files_in(place.folder())
 
     # The record in the state file.
     @property
@@ -988,6 +1038,10 @@ class Setup:
         if virsh.state(self.cfg["domain"]) != "":
             return "Windows mode is set up on this PC already."
         if request.get("existing"):
+            if place.record():
+                # From a setup of a new Windows that was called off. This one
+                # has a drive of its own.
+                keep_on(place.SYSTEM)
             return self.start_existing(request, owner_uid)
         # The answer file skips Windows' own licence screen, and the Office
         # Deployment Tool's, so the terms are accepted in Wild OS instead and
@@ -1017,6 +1071,9 @@ class Setup:
                 return why
         if not cpu_runs((own or {}).get("build") or NEW_CPU_BUILD):
             return OLD_CPU
+        why = keep_on(request.get("drive"))
+        if why:
+            return why
         forget_windows_iso(own=bool(own))
         os.makedirs(SECRETS, mode=0o700, exist_ok=True)
         os.chmod(SECRETS, 0o700)
@@ -1176,6 +1233,7 @@ class Setup:
         if virsh.state(domain) != "":
             virsh.run("destroy", domain, check=False)
             virsh.run("undefine", domain, "--nvram", "--managed-save", check=False)
+            place.forget_memory()
         if rec:
             existing.forget(rec)
             for key in ("existing", "existing_bus"):
@@ -1210,7 +1268,7 @@ class Setup:
             return "That file isn't there any more."
         if not os.path.isfile(path) or st.st_size < 3 * 1000 ** 3:
             return "That isn't a Windows 11 ISO."
-        os.makedirs(CACHE, exist_ok=True)
+        make_cache()
         target = os.path.join(CACHE, "windows.iso")
         try:
             sha = hashlib.sha256()
@@ -1325,7 +1383,23 @@ class Setup:
         log("stopped:", repr(e))
         return True
 
+    def find_drive(self):
+        """The drive Windows is kept on, before anything is read from it or
+        made on it. One that mounts late, just after the PC started, gets a
+        moment. Nothing is retried by itself after that: every step after
+        this one would start from nothing."""
+        deadline = time.monotonic() + DRIVE_WAIT
+        while True:
+            try:
+                place.require()
+                return
+            except place.Missing as e:
+                if time.monotonic() >= deadline:
+                    raise Problem("failed", str(e), retry=False, detail=e.why) from e
+            self.wait(2)
+
     def stages(self):
+        self.find_drive()
         if self.existing():
             self.step_media()
             self.step_adopt()
@@ -1459,6 +1533,7 @@ class Setup:
             if virsh.state(domain) != "":
                 virsh.run("destroy", domain, check=False)
                 virsh.run("undefine", domain, "--nvram", "--managed-save", check=False)
+                place.forget_memory()
             existing.detach(self.existing())
             self.unmark("existing-copy")
             self.save(install_started=None)
@@ -1466,6 +1541,7 @@ class Setup:
             if virsh.state(domain) != "":
                 virsh.run("destroy", domain, check=False)
                 virsh.run("undefine", domain, "--nvram", "--managed-save", check=False)
+                place.forget_memory()
             for path in (DISK, os.path.join(CACHE, "payload.iso"), os.path.join(config.STATE_DIR, "domain.xml")):
                 _remove(path)
             self.save(install_started=None, booted_at=None, boot_tries=None, copied_at=None)
@@ -1501,7 +1577,7 @@ class Setup:
     # media
     def step_media(self):
         self.set_stage("media", "active")
-        os.makedirs(CACHE, exist_ok=True)
+        make_cache()
         self.check_space()
         self.runtime()
         self.check()
@@ -1555,9 +1631,18 @@ class Setup:
             need += max(9 * 1000 ** 3, int((self.rec.get("iso") or {}).get("bytes") or 0))
         if os.path.exists(DISK):
             need -= os.stat(DISK).st_blocks * 512
-        free = shutil.disk_usage(config.STATE_DIR).free
+        free = shutil.disk_usage(place.folder()).free
+        if not place.record():
+            if free < need:
+                raise Problem("space", f"Windows mode needs {size_text(need)} free and this PC has {size_text(free)}.")
+            return
         if free < need:
-            raise Problem("space", f"Windows mode needs {size_text(need)} free and this PC has {size_text(free)}.")
+            raise Problem("space", f"Windows mode needs {size_text(need)} free on the drive it's kept on, which has {size_text(free)}.")
+        # The programs Windows runs on are packages, which only go on the
+        # system drive.
+        free = shutil.disk_usage(config.STATE_DIR).free
+        if not runtime_installed() and free < RUNTIME_BYTES:
+            raise Problem("space", f"Windows mode needs {size_text(RUNTIME_BYTES)} free on the system drive too, which has {size_text(free)}.")
 
     def runtime(self):
         """The virtual PC (QEMU, libvirt, wildos-rdp) is its own package, which
@@ -2200,6 +2285,7 @@ class Setup:
         needs is made again: the payload here, the downloads by the media
         stage. A disc it no longer needs is left out of the definition
         instead. A virtual PC that is already running has what it needs."""
+        self.find_drive()
         if self.done("install") and not self.existing() and not os.path.exists(DISK):
             raise Redo("install", "the virtual PC's disk is missing")
         st = virsh.state(domain)
@@ -2233,7 +2319,7 @@ class Setup:
         self.network()
         if st == "saved" and any(not os.path.exists(path) for path in needs):
             # Its saved memory refers to a disc that has gone.
-            virsh.run("managedsave-remove", domain, check=False)
+            virsh.drop_saved(domain)
             st = "shut off"
         if st in ("shut off", "saved") and self.existing():
             # Windows' partition is taken from Wild OS just before Windows
@@ -2342,11 +2428,13 @@ class Setup:
             raise RuntimeError(f"firewall: {why}")
 
     def define(self, setup_over=False):
+        place.require()
         if not self.existing() and not os.path.exists(DISK):
             # Metadata allocated up front saves the guest a lookup on every
             # first write (brief 5.5a); the data stays sparse.
             subprocess.run(["qemu-img", "create", "-q", "-f", "qcow2", "-o", "preallocation=metadata", DISK, "64G"],
                            check=True, capture_output=True)
+            os.chmod(DISK, 0o600)
         # Windows is paused whenever no Windows app is open, so its share
         # costs the desktop nothing then, and app starts inside it are bound
         # by processor (2 of 4 cores made Word slow to open). cpus.plan
@@ -3002,9 +3090,11 @@ def about_pc():
             memory = int(f.readline().split()[1]) * 1024
     except (OSError, ValueError, IndexError):
         memory = 0
-    disk = "hard disk" if slow_disk(config.STATE_DIR) else "solid state disk"
+    disk = "hard disk" if slow_disk(place.folder()) else "solid state disk"
+    if place.record():
+        disk += " of its own"
     try:
-        free = size_text(shutil.disk_usage(config.STATE_DIR).free)
+        free = size_text(shutil.disk_usage(place.folder()).free)
     except OSError:
         free = "unknown"
     return (f"setup running: wildos-winmode {version or 'unknown'}, "

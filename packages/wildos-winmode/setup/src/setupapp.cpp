@@ -85,7 +85,6 @@ void SetupApp::loadPreview()
     m_memory = qint64(16) * 1024 * 1024 * 1024;
     m_memoryLabel = QStringLiteral("16 GB");
     m_free = qint64(412) * 1000 * 1000 * 1000;
-    m_freeLabel = QStringLiteral("412 GB");
     m_internet = QStringLiteral("connected");
     m_licence = m_preview == QLatin1String("nolicence") ? QStringLiteral("none") : QStringLiteral("firmware");
     m_edition = m_preview == QLatin1String("home") ? QStringLiteral("home") : QStringLiteral("pro");
@@ -95,7 +94,16 @@ void SetupApp::loadPreview()
     if (m_preview == QLatin1String("problems")) {
         m_virt = QStringLiteral("off");
         m_free = qint64(18) * 1000 * 1000 * 1000;
-        m_freeLabel = QStringLiteral("18 GB");
+    }
+    // A system drive too small for Windows, and one with room for it beside
+    // another drive.
+    if (m_preview == QLatin1String("drives") || m_preview == QLatin1String("drives-choice")) {
+        m_free = qint64(m_preview == QLatin1String("drives") ? 18 : 120) * 1000 * 1000 * 1000;
+        const auto drive = [](const QString &id, const QString &label, const QString &mount, double gb) {
+            return QVariantMap{{QStringLiteral("id"), id}, {QStringLiteral("system"), false}, {QStringLiteral("label"), label},
+                               {QStringLiteral("mount"), mount}, {QStringLiteral("free"), gb * 1e9}};
+        };
+        m_drives = {drive(QStringLiteral("a"), QString(), QStringLiteral("/home"), 212), drive(QStringLiteral("b"), QStringLiteral("Data"), QStringLiteral("/mnt/data"), 640)};
     }
     const auto stage = [](const QString &id, const QString &title, const QString &detail, const QString &state, int percent) {
         return QVariantMap{{QStringLiteral("id"), id}, {QStringLiteral("title"), title}, {QStringLiteral("detail"), detail},
@@ -149,6 +157,9 @@ void SetupApp::refreshStatus()
         watcher->deleteLater();
         const QDBusPendingReply<QString> reply = *watcher;
         m_status = reply.isError() ? QVariantMap() : QJsonDocument::fromJson(reply.value().toUtf8()).object().toVariantMap();
+        if (!checking()) {
+            chooseDrive();
+        }
         Q_EMIT statusChanged();
     });
 }
@@ -185,6 +196,7 @@ void SetupApp::chooseDefaults()
     if (!accounts.contains(m_existingAccount)) {
         m_existingAccount = accounts.value(0);
     }
+    chooseDrive();
     const QVariantList choices = memoryChoices();
     bool fits = false;
     for (const QVariant &c : choices) {
@@ -194,6 +206,101 @@ void SetupApp::chooseDefaults()
         m_memoryGb = choices.isEmpty() ? 4 : choices.last().toMap().value(QStringLiteral("value")).toInt();
     }
     Q_EMIT optionsChanged();
+}
+
+// A drive someone picked stays while it has the room, as does the one a
+// setup already under way is using. Otherwise the system drive, where Windows
+// has always gone, unless it is too small.
+void SetupApp::chooseDrive()
+{
+    const QVariantList choices = driveChoices();
+    const QString before = m_drive;
+    bool stays = false;
+    if (m_drivePicked) {
+        for (const QVariant &c : choices) {
+            stays = stays || c.toMap().value(QStringLiteral("id")).toString() == m_drive;
+        }
+    }
+    if (!stays) {
+        m_drivePicked = false;
+        m_drive = QStringLiteral("system");
+        double most = -1;
+        for (const QVariant &c : choices) {
+            const QVariantMap d = c.toMap();
+            const double free = d.value(QStringLiteral("free")).toDouble();
+            if (!systemHasRoom() && free > most) {
+                m_drive = d.value(QStringLiteral("id")).toString();
+                most = free;
+            }
+        }
+        for (const QVariant &d : std::as_const(m_drives)) {
+            if (d.toMap().value(QStringLiteral("chosen")).toBool() && daemonState() == QLatin1String("setup")) {
+                m_drive = d.toMap().value(QStringLiteral("id")).toString();
+            }
+        }
+    }
+    if (m_drive != before) {
+        Q_EMIT checksChanged();
+        Q_EMIT optionsChanged();
+    }
+}
+
+void SetupApp::setDrive(const QString &id)
+{
+    m_drivePicked = true;
+    if (m_drive != id) {
+        m_drive = id;
+        Q_EMIT checksChanged();
+        Q_EMIT optionsChanged();
+    }
+}
+
+bool SetupApp::systemHasRoom() const
+{
+    return m_free < 0 || m_free >= neededBytes(4);
+}
+
+QString SetupApp::systemFreeLabel() const
+{
+    return m_free >= 0 ? PcCheck::sizeLabel(m_free) : QString();
+}
+
+QVariantList SetupApp::driveChoices() const
+{
+    QVariantList choices;
+    if (systemHasRoom()) {
+        choices << QVariantMap{{QStringLiteral("id"), QStringLiteral("system")}, {QStringLiteral("system"), true}, {QStringLiteral("free"), double(m_free)},
+                               {QStringLiteral("freeLabel"), systemFreeLabel()}};
+    }
+    for (const QVariant &entry : m_drives) {
+        QVariantMap d = entry.toMap();
+        const auto free = qint64(d.value(QStringLiteral("free")).toDouble());
+        if (free >= neededBytes(4)) {
+            d.insert(QStringLiteral("freeLabel"), PcCheck::sizeLabel(free));
+            choices << d;
+        }
+    }
+    return choices;
+}
+
+// Free on the drive Windows goes on. The Windows already on this PC stays on
+// its own, and its few files go on the system drive.
+qint64 SetupApp::freeBytes() const
+{
+    if (m_windowsSource != QLatin1String("existing")) {
+        for (const QVariant &d : m_drives) {
+            if (d.toMap().value(QStringLiteral("id")).toString() == m_drive) {
+                return qint64(d.toMap().value(QStringLiteral("free")).toDouble());
+            }
+        }
+    }
+    return m_free;
+}
+
+QString SetupApp::freeLabel() const
+{
+    const qint64 free = freeBytes();
+    return free >= 0 ? PcCheck::sizeLabel(free) : QString();
 }
 
 void SetupApp::recheck()
@@ -223,10 +330,10 @@ void SetupApp::recheck()
 
 void SetupApp::checkSpace()
 {
-    // Windows mode keeps Windows in /var/lib/wildos/winmode, which may not
-    // exist yet.
+    // On the system drive Windows is kept in /var/lib/wildos/winmode, which
+    // may not exist yet. The other drives come with the service's answer
+    // (checkLicence).
     m_free = PcCheck::freeBytes(QStringLiteral("/var/lib"));
-    m_freeLabel = m_free >= 0 ? PcCheck::sizeLabel(m_free) : QString();
     // Sizing two folders can take a moment on a full disk; off the main
     // thread so the window stays responsive.
     auto *thread = QThread::create([this] {
@@ -296,6 +403,12 @@ void SetupApp::checkLicence()
             m_edition = Licence::editionFrom(fw.value(QStringLiteral("edition")).toString(), fw.value(QStringLiteral("description")).toString());
             m_windowsFound = fw.value(QStringLiteral("windows")).toBool();
             m_existing = fw.value(QStringLiteral("existing")).toArray().toVariantList();
+            m_drives.clear();
+            for (const QJsonValue &d : fw.value(QStringLiteral("drives")).toArray()) {
+                if (!d[QStringLiteral("system")].toBool()) {
+                    m_drives << d.toObject().toVariantMap();
+                }
+            }
             // One licence covers one copy of Windows; with Windows still on
             // this PC the built-in one is taken.
             m_licence = !fw.value(QStringLiteral("msdm")).toBool() ? QStringLiteral("none")
@@ -340,9 +453,10 @@ qint64 SetupApp::neededBytes(int memoryGb) const
 int SetupApp::memoryThatFits() const
 {
     int best = 4;
+    const qint64 free = freeBytes();
     for (const QVariant &c : memoryChoices()) {
         const int gb = c.toMap().value(QStringLiteral("value")).toInt();
-        if (gb <= m_memoryGb && (m_free < 0 || m_free >= neededBytes(gb))) {
+        if (gb <= m_memoryGb && (free < 0 || free >= neededBytes(gb))) {
             best = qMax(best, gb);
         }
     }
@@ -356,7 +470,8 @@ QString SetupApp::needLabel() const
 
 bool SetupApp::spaceOk() const
 {
-    return m_free < 0 || m_free >= neededBytes(memoryThatFits());
+    const qint64 free = freeBytes();
+    return free < 0 || free >= neededBytes(memoryThatFits());
 }
 
 int SetupApp::setupMinutes() const
@@ -556,6 +671,10 @@ QString SetupApp::setupRequest(bool background) const
                                    {QStringLiteral("password"), m_existingPassword}});
         return QString::fromUtf8(QJsonDocument(request).toJson(QJsonDocument::Compact));
     }
+    // Only which drive, never a path: the service finds the drives itself.
+    if (m_drive != QLatin1String("system")) {
+        request.insert(QStringLiteral("drive"), m_drive);
+    }
     // The service checks the file again itself, as this account, and copies it.
     if (m_isoState == QLatin1String("ok")) {
         request.insert(QStringLiteral("iso"), m_isoPath);
@@ -662,6 +781,9 @@ void SetupApp::checkIso(const QString &url)
         if (result.value(QStringLiteral("ok")).toBool()) {
             m_isoState = QStringLiteral("ok");
             Q_EMIT isoChanged();
+            // The copy of it needs room too.
+            chooseDrive();
+            Q_EMIT checksChanged();
             return;
         }
         const QString why = result.value(QStringLiteral("text")).toString();
@@ -691,6 +813,8 @@ void SetupApp::forgetIso()
     m_isoPath.clear();
     m_isoState.clear();
     Q_EMIT isoChanged();
+    chooseDrive();
+    Q_EMIT checksChanged();
 }
 
 void SetupApp::openApp(const QString &id)

@@ -19,7 +19,14 @@ ColumnLayout {
     readonly property bool ownIso: Setup.isoState === "ok"
     readonly property string editionName: Setup.edition === "pro" ? "Windows 11 Pro" : Setup.edition === "home" ? qsTr("Windows 11 Home") : ""
 
+    // The drive Windows goes on when it isn't the system drive.
+    readonly property var otherDrive: Setup.windowsSource === "existing" ? null : (Setup.driveChoices.find(d => d.id === Setup.drive && !d.system) || null)
+
     Layout.fillWidth: true
+
+    DriveName {
+        id: driveName
+    }
 
     component Check: CheckRow {
         minHeight: 48
@@ -112,7 +119,10 @@ ColumnLayout {
             Check {
                 title: qsTr("Space")
                 state: Setup.checking && Setup.freeLabel.length === 0 ? "checking" : Setup.spaceOk ? "ok" : "warning"
-                detail: Setup.spaceOk ? qsTr("About %1 needed").arg(Setup.needLabel)
+                detail: Setup.spaceOk && list.otherDrive !== null
+                    ? (Setup.systemHasRoom ? qsTr("About %1 needed. Windows goes on %2").arg(Setup.needLabel).arg(driveName.of(list.otherDrive))
+                       : qsTr("About %1 needed. The system drive is too full, so Windows goes on %2").arg(Setup.needLabel).arg(driveName.of(list.otherDrive)))
+                    : Setup.spaceOk ? qsTr("About %1 needed").arg(Setup.needLabel)
                     : qsTr("About %1 needed. Free some up in Settings, under Storage").arg(Setup.needLabel)
                 value: Setup.freeLabel.length > 0 ? qsTr("%1 free").arg(Setup.freeLabel) : ""
             }

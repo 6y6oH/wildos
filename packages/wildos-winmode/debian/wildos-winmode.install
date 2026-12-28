@@ -11,6 +11,7 @@ winmode/isocheck.py usr/lib/wildos/winmode/winmode
 winmode/launchers.py usr/lib/wildos/winmode/winmode
 winmode/lifecycle.py usr/lib/wildos/winmode/winmode
 winmode/paths.py usr/lib/wildos/winmode/winmode
+winmode/place.py usr/lib/wildos/winmode/winmode
 winmode/problems.py usr/lib/wildos/winmode/winmode
 winmode/qga.py usr/lib/wildos/winmode/winmode
 winmode/reach.py usr/lib/wildos/winmode/winmode

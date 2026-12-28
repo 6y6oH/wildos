@@ -27,7 +27,7 @@ int main(int argc, char *argv[])
     parser.setApplicationDescription(QStringLiteral("Set up Windows mode"));
     parser.addHelpOption();
     const QCommandLineOption previewOption(QStringLiteral("preview"),
-                                           QStringLiteral("Show a board with made-up values, for design reviews: check, short, home, nolicence, options, setup, download, ready or problems."),
+                                           QStringLiteral("Show a board with made-up values, for design reviews: check, short, home, nolicence, options, drives, drives-choice, setup, download, ready or problems."),
                                            QStringLiteral("board"));
     const QCommandLineOption backdropOption(QStringLiteral("backdrop"), QStringLiteral("Draw the window over this picture, for previews."),
                                             QStringLiteral("image"));

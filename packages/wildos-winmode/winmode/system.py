@@ -24,7 +24,7 @@ import time
 from gi.repository import Gio, GLib
 
 from . import (activation, config, cpus, dbusutil, existing, gpu, documents, firewall, guestlink, hostinfo, lifecycle, paths,
-               problems, qga, reach, setup, usb, virsh)
+               place, problems, qga, reach, setup, usb, virsh)
 
 XML = """
 <node>
@@ -1734,7 +1734,7 @@ class Service:
         return bool((self.state.get("gpu") or {}).get("devices"))
 
     def do_save(self, timeout=300):
-        """virsh managedsave. Windows is paused first, so the save writes its
+        """virsh.save. Windows is paused first, so the save writes its
         memory once instead of chasing pages it keeps changing, and nothing
         it does after the decision (an app saving, an update installing)
         is half done in the image. --running brings it back running.
@@ -1745,7 +1745,7 @@ class Service:
             if virsh.state(self.domain) == "running":
                 virsh.suspend(self.domain)
             self.usb.give_back_for_save()
-            virsh.run("managedsave", self.domain, "--running", timeout=timeout)
+            virsh.save(self.domain, timeout=timeout)
         finally:
             self.saving = False
 
@@ -1860,6 +1860,9 @@ class Service:
         came_from = {"running": "running", "paused": "paused", "saved": "saved", "shut off": "stopped"}.get(st, st)
         if st == "":
             raise RuntimeError("Windows mode isn't set up on this PC")
+        if st not in ("running", "paused"):
+            # Before anything is changed for a start that can't happen.
+            place.require()
 
         def stage(name):
             if progress:
@@ -1873,7 +1876,7 @@ class Service:
             # Never made by Windows mode for the person's own Windows: its
             # partition may have changed since, so it starts afresh.
             log("dropping a saved copy of Windows' memory: its partition may have changed since")
-            virsh.run("managedsave-remove", self.domain, check=False)
+            virsh.drop_saved(self.domain)
             st = "shut off"
         if st == "paused":
             where[0] = "resuming"
@@ -1902,7 +1905,7 @@ class Service:
                 # starting at all: it starts afresh, as after a power cut,
                 # and only what was open in it is lost.
                 log("the saved Windows would not load; starting it afresh:", e)
-                virsh.run("managedsave-remove", self.domain, check=False)
+                virsh.drop_saved(self.domain)
                 # Its processors may be why: pinned to threads the host has
                 # since lost (hyper-threading switched off).
                 self.match_cpus()
@@ -1967,7 +1970,7 @@ class Service:
         if getattr(self, "memory", 0):
             facts["windows_memory_mb"] = int(self.memory) // 2 ** 20
         try:
-            facts["disk_free_mb"] = shutil.disk_usage(config.STATE_DIR).free // 2 ** 20
+            facts["disk_free_mb"] = shutil.disk_usage(place.folder()).free // 2 ** 20
         except OSError:
             pass
         try:
@@ -2081,6 +2084,9 @@ class Service:
             "drive": self.cfg["drive"],
             "memory_bytes": self.memory,
             "disk_bytes": paths.used_bytes(setup.DISK),
+            # Where the drive Windows is kept on is mounted, when it isn't
+            # the system drive.
+            "kept_on": (place.record() or {}).get("mount"),
             "idle_seconds": self.cfg["idle_seconds"],
             # QEMU's own figures: rss_bytes is what Windows mode takes from
             # this PC (Windows' memory, its video memory and QEMU's own), so
@@ -2190,6 +2196,9 @@ class Service:
             return "it is being set up"
         if self.start_windows() == "app":
             return "it is set to start when a Windows app opens"
+        gone = place.missing()
+        if gone:
+            return "the drive it is kept on isn't there: " + gone
         if self.power.on_battery:
             return "the PC is on battery"
         if hostinfo.under_pressure():
@@ -2854,7 +2863,7 @@ class Service:
         while (self.busy_action or self.saving or self.upkeep_running or self.internet.working) and time.monotonic() < deadline:
             time.sleep(0.2)
         try:
-            disks = [d for d in virsh.disk_files(self.domain) if d.startswith(config.STATE_DIR + os.sep)]
+            disks = [d for d in virsh.disk_files(self.domain) if d.startswith((config.STATE_DIR + os.sep, place.folder() + os.sep))]
         except virsh.VirshError:
             disks = []
         rec = self.state.get("existing")
@@ -2877,6 +2886,7 @@ class Service:
                 pass
         for folder in (setup.CACHE, setup.SECRETS):
             shutil.rmtree(folder, ignore_errors=True)
+        setup.keep_on(place.SYSTEM)
         if rec:
             # Windows itself stays on its partition, as it was, with the
             # partition given back to Wild OS.

@@ -77,6 +77,12 @@ const known = [
     QT_TRANSLATE_NOOP("WinmodeService", "Microsoft's download page didn't answer as expected."),
     QT_TRANSLATE_NOOP("WinmodeService", "That file couldn't be checked."),
 
+    // The drive Windows is kept on.
+    QT_TRANSLATE_NOOP("WinmodeService", "Windows is kept on another drive in this PC, and Wild OS can't find it. Check the drive is connected and restart the PC, then try again."),
+    QT_TRANSLATE_NOOP("WinmodeService", "That drive can't be used for Windows mode any more. Choose another one."),
+    QT_TRANSLATE_NOOP("WinmodeService", "That drive has a folder called wildos-winmode that Windows mode didn't make. Rename the folder, or choose another drive."),
+    QT_TRANSLATE_NOOP("WinmodeService", "Windows mode couldn't make its folder on that drive. Choose another one."),
+
     // Why setup didn't start, or a Windows 11 file was turned down.
     QT_TRANSLATE_NOOP("WinmodeService", "The last setup is still stopping. Try again in a minute."),
     QT_TRANSLATE_NOOP("WinmodeService", "Windows mode is already being set up."),
@@ -153,6 +159,14 @@ function tr(text) {
     m = /^Windows mode needs (\d+(?:\.\d+)? [GM]B) free and this PC has (\d+(?:\.\d+)? [GM]B)\.$/.exec(text);
     if (m) {
         return qsTranslate("WinmodeService", "Windows mode needs %1 free and this PC has %2.").arg(size(m[1])).arg(size(m[2]));
+    }
+    m = /^Windows mode needs (\d+(?:\.\d+)? [GM]B) free on the drive it's kept on, which has (\d+(?:\.\d+)? [GM]B)\.$/.exec(text);
+    if (m) {
+        return qsTranslate("WinmodeService", "Windows mode needs %1 free on the drive it's kept on, which has %2.").arg(size(m[1])).arg(size(m[2]));
+    }
+    m = /^Windows mode needs (\d+(?:\.\d+)? [GM]B) free on the system drive too, which has (\d+(?:\.\d+)? [GM]B)\.$/.exec(text);
+    if (m) {
+        return qsTranslate("WinmodeService", "Windows mode needs %1 free on the system drive too, which has %2.").arg(size(m[1])).arg(size(m[2]));
     }
     m = /^Windows didn't activate\. Microsoft's answer was 0x([0-9A-F]+); check the key, or try again later\.$/.exec(text);
     if (m) {

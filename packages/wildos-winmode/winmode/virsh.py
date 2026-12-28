@@ -11,6 +11,8 @@ import re
 import subprocess
 import xml.etree.ElementTree as ET
 
+from . import place
+
 URI = "qemu:///system"
 
 
@@ -38,6 +40,8 @@ def state(domain):
     except VirshError:
         return ""
     if s == "shut off":
+        if place.saved_memory():
+            return "saved"
         try:
             info = run("dominfo", domain, timeout=10)
         except VirshError:
@@ -60,7 +64,16 @@ def _started():
 
 
 def start(domain):
-    run("start", domain, timeout=180)
+    """Starts Windows, from its saved memory when there is one. Raises
+    place.Missing when the drive it is kept on isn't there."""
+    place.require()
+    saved = place.saved_memory()
+    if saved:
+        run("restore", saved, timeout=180)
+    else:
+        run("start", domain, timeout=180)
+    # Loaded, or out of date: either way it must never load again.
+    place.forget_memory()
     _started()
 
 
@@ -73,8 +86,22 @@ def resume(domain):
     _started()
 
 
-def managedsave(domain):
-    return run("managedsave", domain, timeout=300)
+def save(domain, timeout=300):
+    """Windows' memory to disk, to come back running at its next start."""
+    path = place.memory_file()
+    if not path:
+        run("managedsave", domain, "--running", timeout=timeout)
+        return
+    place.require()
+    place.forget_memory()
+    run("save", domain, path, "--running", timeout=timeout)
+    place.memory_saved()
+
+
+def drop_saved(domain):
+    """Forgets the saved memory, so Windows starts from off."""
+    place.forget_memory()
+    run("managedsave-remove", domain, check=False)
 
 
 def dumpxml(domain, inactive=False):

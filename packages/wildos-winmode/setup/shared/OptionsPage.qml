@@ -153,6 +153,28 @@ Page {
             }
 
             OptionRow {
+                id: driveRow
+
+                readonly property var choices: Setup.driveChoices
+                readonly property bool elsewhere: Setup.drive !== "system"
+
+                width: parent.width
+                // Most PCs have one drive, and nothing to choose.
+                visible: !page.existingChosen && (driveRow.choices.length > 1 || (driveRow.elsewhere && driveRow.choices.length > 0))
+                title: qsTr("Keep Windows on")
+                description: !Setup.systemHasRoom
+                    ? qsTr("The system drive has only %1 free. Windows needs about %2, and can't move later.").arg(Setup.systemFreeLabel).arg(Setup.needLabel)
+                    : qsTr("Windows needs about %1, and can't move to another drive later.").arg(Setup.needLabel)
+
+                UI.ComboBox {
+                    Accessible.name: qsTr("Keep Windows on")
+                    model: driveRow.choices.map(d => ({ value: d.id, text: qsTr("%1, %2 free").arg(driveName.of(d)).arg(d.freeLabel) }))
+                    currentIndex: model.findIndex(o => o.value === Setup.drive)
+                    onActivated: Setup.drive = currentValue
+                }
+            }
+
+            OptionRow {
                 width: parent.width
                 visible: !page.existingChosen
                 interactive: true
@@ -205,6 +227,10 @@ Page {
                 }
             }
         }
+    }
+
+    DriveName {
+        id: driveName
     }
 
     component Heading: UI.Label {
