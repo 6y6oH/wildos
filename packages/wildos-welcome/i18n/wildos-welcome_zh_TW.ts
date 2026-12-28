@@ -8,24 +8,12 @@
             <translation>建立您的帳戶</translation>
         </message>
         <message>
-            <source>This account lives on this computer only. Wild OS never asks you to sign in online.</source>
-            <translation>這個帳戶只存在於這部電腦上。Wild OS 絕不會要求您在線上登入。</translation>
-        </message>
-        <message>
             <source>Creating your account.</source>
             <translation>正在建立您的帳戶。</translation>
         </message>
         <message>
             <source>The hint can't contain the password itself.</source>
             <translation>提示不可包含密碼本身。</translation>
-        </message>
-        <message>
-            <source>This is also the password for installing software and changing settings.</source>
-            <translation>這也是安裝軟體和變更設定的密碼。</translation>
-        </message>
-        <message>
-            <source>Choose picture</source>
-            <translation>選擇圖片</translation>
         </message>
         <message>
             <source>Your name</source>
@@ -84,18 +72,6 @@
             <translation>選填</translation>
         </message>
         <message>
-            <source>Choose a picture</source>
-            <translation>選擇圖片</translation>
-        </message>
-        <message>
-            <source>You can use one of your own photos later, in Settings &gt; Accounts.</source>
-            <translation>您之後可以在「設定」&gt;「帳戶」中使用自己的相片。</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <translation>關閉</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>返回</translation>
         </message>
@@ -114,6 +90,50 @@
         <message>
             <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
             <translation>自動登入更安全。請在這裡設定密碼，然後在「設定 &gt; 帳戶 &gt; 登入選項」中開啟自動登入。</translation>
+        </message>
+        <message>
+            <source>It lives on this PC only. Wild OS never asks you to sign in online.</source>
+            <translation>帳戶只存在這部電腦上。Wild OS 絕不會要求您線上登入。</translation>
+        </message>
+        <message>
+            <source>You can add your own photo later in Settings, under Accounts.</source>
+            <translation>之後可以在「設定」的「帳戶」中加入自己的相片。</translation>
+        </message>
+        <message>
+            <source>Use one password for everything</source>
+            <translation>所有地方使用同一個密碼</translation>
+        </message>
+        <message>
+            <source>The same password unlocks the disk, signs you in and installs software.</source>
+            <translation>用同一個密碼解鎖磁碟、登入和安裝軟體。</translation>
+        </message>
+        <message>
+            <source>The disk keeps its own password. You choose a second one for this account.</source>
+            <translation>磁碟保留自己的密碼。您需要為這個帳戶另選一個密碼。</translation>
+        </message>
+        <message>
+            <source>Your disk password</source>
+            <translation>您的磁碟密碼</translation>
+        </message>
+        <message>
+            <source>That's right</source>
+            <translation>正確</translation>
+        </message>
+        <message>
+            <source>That is not the disk password yet</source>
+            <translation>與磁碟密碼還不一致</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>正在檢查</translation>
+        </message>
+        <message>
+            <source>Type it once more to use it for this account too.</source>
+            <translation>再輸入一次，即可將它也用於這個帳戶。</translation>
+        </message>
+        <message>
+            <source>Also used to install software and change settings.</source>
+            <translation>也用於安裝軟體和變更設定。</translation>
         </message>
     </context>
     <context>
@@ -265,36 +285,12 @@
             <translation>帶著您的檔案過來</translation>
         </message>
         <message>
-            <source>We found Windows on this computer. Choose what to copy into Wild OS. Nothing is removed from Windows.</source>
-            <translation>我們在這部電腦上找到了 Windows。請選擇要複製到 Wild OS 的內容。不會從 Windows 移除任何內容。</translation>
-        </message>
-        <message>
-            <source>Looking for Windows on this computer. Nothing on it will be changed.</source>
-            <translation>正在這部電腦上尋找 Windows。不會變更其中任何內容。</translation>
-        </message>
-        <message>
             <source>Copy your documents, photos and music from Windows. Nothing is removed from Windows.</source>
             <translation>從 Windows 複製您的文件、相片和音樂。不會從 Windows 移除任何內容。</translation>
         </message>
         <message>
-            <source>Copies in the background once you're signed in. You'll get a notification when it's done.</source>
-            <translation>登入後會在背景複製。完成時您會收到通知。</translation>
-        </message>
-        <message>
-            <source>Copying in the background. You'll get a notification when it's done.</source>
-            <translation>正在背景複製。完成時您會收到通知。</translation>
-        </message>
-        <message>
             <source>Working out how much there is to copy.</source>
             <translation>正在計算要複製的量。</translation>
-        </message>
-        <message>
-            <source>That's more than the %1 free on this computer. Untick something to make room.</source>
-            <translation>這超過這部電腦的可用空間 %1。請取消勾選某些項目以騰出空間。</translation>
-        </message>
-        <message>
-            <source>Looking for Windows</source>
-            <translation>正在尋找 Windows</translation>
         </message>
         <message>
             <source>Windows is locked</source>
@@ -303,10 +299,6 @@
         <message>
             <source>Windows can't be read right now</source>
             <translation>目前無法讀取 Windows</translation>
-        </message>
-        <message>
-            <source>No Windows found</source>
-            <translation>找不到 Windows</translation>
         </message>
         <message>
             <source>This takes a few seconds.</source>
@@ -329,16 +321,8 @@
             <translation>正在測量</translation>
         </message>
         <message>
-            <source>Skip</source>
-            <translation>略過</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>返回</translation>
-        </message>
-        <message>
-            <source>Copy and continue</source>
-            <translation>複製並繼續</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -347,6 +331,50 @@
         <message>
             <source>%1, user folder "%2"</source>
             <translation>%1，使用者資料夾「%2」</translation>
+        </message>
+        <message>
+            <source>Choose what to copy. Nothing is removed from the drive.</source>
+            <translation>選擇要複製的項目。不會從磁碟機移除任何內容。</translation>
+        </message>
+        <message>
+            <source>We found Windows on this PC. Choose what to copy. Nothing is removed from Windows.</source>
+            <translation>我們在這部電腦上找到了 Windows。選擇要複製的項目。不會從 Windows 移除任何內容。</translation>
+        </message>
+        <message>
+            <source>That's more than the %1 free on this computer. Turn something off to make room.</source>
+            <translation>超出這部電腦的 %1 可用空間。請關閉某些項目以騰出空間。</translation>
+        </message>
+        <message>
+            <source>Looking for drives</source>
+            <translation>正在尋找磁碟機</translation>
+        </message>
+        <message>
+            <source>Choose a drive</source>
+            <translation>選擇磁碟機</translation>
+        </message>
+        <message>
+            <source>No drive with folders on it was found. Plug one in and look again.</source>
+            <translation>找不到含有資料夾的磁碟機。請插入一個，然後重新尋找。</translation>
+        </message>
+        <message>
+            <source>Plug it in, then pick the folders to copy.</source>
+            <translation>插入磁碟機，然後選擇要複製的資料夾。</translation>
+        </message>
+        <message>
+            <source>Look for drives</source>
+            <translation>尋找磁碟機</translation>
+        </message>
+        <message>
+            <source>Copies in the background once you are signed in. You get a notification when it is done.</source>
+            <translation>登入後會在背景複製。完成後您會收到通知。</translation>
+        </message>
+        <message>
+            <source>Copying in the background. You get a notification when it is done.</source>
+            <translation>正在背景複製。完成後您會收到通知。</translation>
+        </message>
+        <message>
+            <source>Copies in the background. You get a notification when it is done.</source>
+            <translation>會在背景複製。完成後您會收到通知。</translation>
         </message>
     </context>
     <context>
@@ -378,14 +406,6 @@
     </context>
     <context>
         <name>FirstRun</name>
-        <message>
-            <source>Your files weren't copied from Windows</source>
-            <translation>未從 Windows 複製您的檔案</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
-            <translation>Wild OS 無法再次開啟 Windows 磁碟機。請改用「檔案」複製；Windows 上沒有任何變更。</translation>
-        </message>
         <message>
             <source>Windows mode's background service didn't answer.</source>
             <translation>Windows 模式的背景服務沒有回應。</translation>
@@ -450,44 +470,20 @@
             <source>the download stopped.</source>
             <translation>下載已停止。</translation>
         </message>
+        <message>
+            <source>Your files weren't copied</source>
+            <translation>您的檔案未複製</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open that drive again. Copy them with Files instead. Nothing on it was changed.</source>
+            <translation>Wild OS 無法再次開啟該磁碟機。請改用「檔案」應用程式複製。磁碟機上的內容沒有任何變更。</translation>
+        </message>
     </context>
     <context>
         <name>HomeStep</name>
         <message>
-            <source>Make it feel like home</source>
-            <translation>讓它像家一樣</translation>
-        </message>
-        <message>
-            <source>Coming from Windows? Pick the layout you're used to.</source>
-            <translation>從 Windows 轉換過來嗎？選擇您習慣的配置。</translation>
-        </message>
-        <message>
-            <source>Taskbar</source>
-            <translation>工作列</translation>
-        </message>
-        <message>
-            <source>Taskbar layout</source>
-            <translation>工作列配置</translation>
-        </message>
-        <message>
             <source>Centred</source>
             <translation>置中</translation>
-        </message>
-        <message>
-            <source>Like Windows 11</source>
-            <translation>類似 Windows 11</translation>
-        </message>
-        <message>
-            <source>Left-aligned</source>
-            <translation>靠左對齊</translation>
-        </message>
-        <message>
-            <source>Like Windows 10</source>
-            <translation>類似 Windows 10</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
-            <translation>Wild OS 無法連線到工作列，因此目前無法變更其配置。您之後可以在「設定」&gt;「個人化」&gt;「工作列」中變更。</translation>
         </message>
         <message>
             <source>Appearance</source>
@@ -530,10 +526,6 @@
             <translation>固定</translation>
         </message>
         <message>
-            <source>Along the edge of the screen, like Windows</source>
-            <translation>沿著螢幕邊緣顯示，就像 Windows</translation>
-        </message>
-        <message>
             <source>Floating</source>
             <translation>浮動</translation>
         </message>
@@ -541,13 +533,53 @@
             <source>Rounded panels just above the edge</source>
             <translation>略高於螢幕邊緣的圓角面板</translation>
         </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>打造個人風格</translation>
+        </message>
+        <message>
+            <source>Every change shows straight away, here and on the desktop behind.</source>
+            <translation>每項變更都會立即顯示在這裡和後方的桌面上。</translation>
+        </message>
+        <message>
+            <source>More of this is in Settings under Personalisation.</source>
+            <translation>更多選項位於「設定」的「個人化」中。</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't reach the taskbar, so where its icons sit can't be changed right now. It is in Settings under Personalisation.</source>
+            <translation>Wild OS 無法連線到工作列，因此目前無法變更圖示的位置。您可以在「設定」的「個人化」中變更。</translation>
+        </message>
+        <message>
+            <source>A preview of your desktop</source>
+            <translation>桌面預覽</translation>
+        </message>
+        <message>
+            <source>Taskbar icons</source>
+            <translation>工作列圖示</translation>
+        </message>
+        <message>
+            <source>On the left, like Windows 10</source>
+            <translation>靠左，類似 Windows 10</translation>
+        </message>
+        <message>
+            <source>In the middle, like Windows 11</source>
+            <translation>置中，類似 Windows 11</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>左側</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen</source>
+            <translation>沿著螢幕邊緣</translation>
+        </message>
+        <message>
+            <source>Light by day and dark after sunset</source>
+            <translation>白天淺色，日落後深色</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
-        <message>
-            <source>Region and language</source>
-            <translation>地區與語言</translation>
-        </message>
         <message>
             <source>Wi-Fi</source>
             <translation>Wi-Fi</translation>
@@ -557,28 +589,36 @@
             <translation>您的帳戶</translation>
         </message>
         <message>
-            <source>Make it feel like home</source>
-            <translation>讓它像家一樣</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>帶著您的檔案過來</translation>
-        </message>
-        <message>
             <source>Your privacy</source>
             <translation>您的隱私權</translation>
         </message>
         <message>
-            <source>Your Windows programs</source>
-            <translation>您的 Windows 程式</translation>
-        </message>
-        <message>
-            <source>Welcome to Wild OS</source>
-            <translation>歡迎使用 Wild OS</translation>
-        </message>
-        <message>
             <source>Wild OS could not finish setting up. Restart the computer to try again.</source>
             <translation>Wild OS 無法完成設定。請重新啟動電腦後再試一次。</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>地區和時間</translation>
+        </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>打造個人風格</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>您的檔案</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows 程式</translation>
+        </message>
+        <message>
+            <source>Welcome</source>
+            <translation>歡迎</translation>
+        </message>
+        <message>
+            <source>Set up Wild OS</source>
+            <translation>設定 Wild OS</translation>
         </message>
     </context>
     <context>
@@ -638,16 +678,8 @@
             <translation>您的隱私權</translation>
         </message>
         <message>
-            <source>Here is everything that could leave this computer, in plain English. Change any of it later in Settings.</source>
-            <translation>以下用平實的語言列出所有可能離開這部電腦的內容。您之後可以在「設定」中變更任何一項。</translation>
-        </message>
-        <message>
             <source>No account, no advertising ID, no tracking</source>
             <translation>沒有帳戶、沒有廣告識別碼、沒有追蹤</translation>
-        </message>
-        <message>
-            <source>Everything below starts off unless it is needed to keep you safe.</source>
-            <translation>除非是為了保護您的安全所必需，否則以下所有項目一開始都是關閉的。</translation>
         </message>
         <message>
             <source>Check for security updates</source>
@@ -656,14 +688,6 @@
         <message>
             <source>Checks for fixes once a day. Nothing about you is sent.</source>
             <translation>每天檢查一次修正。不會傳送任何與您有關的資料。</translation>
-        </message>
-        <message>
-            <source>On</source>
-            <translation>開</translation>
-        </message>
-        <message>
-            <source>Off</source>
-            <translation>關</translation>
         </message>
         <message>
             <source>Saving your last change</source>
@@ -678,32 +702,12 @@
             <translation>傳送當機報告</translation>
         </message>
         <message>
-            <source>Helps fix bugs. Sent only when an app crashes, with nothing personal in it.</source>
-            <translation>有助於修正錯誤。僅在應用程式當機時傳送，不含任何個人資料。</translation>
-        </message>
-        <message>
             <source>The crash reporter isn't installed on this computer.</source>
             <translation>這部電腦未安裝當機回報程式。</translation>
         </message>
         <message>
             <source>Location for weather and maps</source>
             <translation>用於天氣和地圖的位置</translation>
-        </message>
-        <message>
-            <source>On. Apps must still ask you before using it. Choose which in Settings, Privacy and security.</source>
-            <translation>已開啟。應用程式在使用前仍必須先詢問您。請在「設定」的「隱私權與安全性」中選擇。</translation>
-        </message>
-        <message>
-            <source>Off. This computer has no location service, so no app can find out where you are.</source>
-            <translation>已關閉。這部電腦沒有位置服務，因此沒有任何應用程式能得知您的位置。</translation>
-        </message>
-        <message>
-            <source>Search the web from Start</source>
-            <translation>從「開始」搜尋網路</translation>
-        </message>
-        <message>
-            <source>Start searches this computer only. Nothing you type in Start leaves it.</source>
-            <translation>「開始」只搜尋這部電腦。您在「開始」中輸入的內容不會離開這部電腦。</translation>
         </message>
         <message>
             <source>Back</source>
@@ -717,29 +721,37 @@
             <source>Continue</source>
             <translation>繼續</translation>
         </message>
+        <message>
+            <source>Everything that could leave this PC, in plain English. Change any of it later in Settings.</source>
+            <translation>用淺顯易懂的話說明所有可能離開這部電腦的內容。之後可以在「設定」中變更任何一項。</translation>
+        </message>
+        <message>
+            <source>Signing you in.</source>
+            <translation>正在為您登入。</translation>
+        </message>
+        <message>
+            <source>Only when an app crashes, with nothing personal in it.</source>
+            <translation>只在應用程式當機時傳送，不含任何個人資訊。</translation>
+        </message>
+        <message>
+            <source>Apps must still ask you before using it.</source>
+            <translation>應用程式在使用前仍必須徵求您的同意。</translation>
+        </message>
+        <message>
+            <source>The location service isn't installed on this computer.</source>
+            <translation>這部電腦上未安裝定位服務。</translation>
+        </message>
+        <message>
+            <source>Start searches this PC only</source>
+            <translation>「開始」只搜尋這部電腦</translation>
+        </message>
+        <message>
+            <source>Nothing you type in Start leaves it.</source>
+            <translation>您在「開始」中輸入的任何內容都不會離開這部電腦。</translation>
+        </message>
     </context>
     <context>
         <name>RegionStep</name>
-        <message>
-            <source>Region and language</source>
-            <translation>地區與語言</translation>
-        </message>
-        <message>
-            <source>We picked these from the installer. Check they look right; you can change them later in Settings.</source>
-            <translation>我們從安裝程式選取了這些。請確認看起來正確；您之後可以在「設定」中變更。</translation>
-        </message>
-        <message>
-            <source>Takes about 5 minutes. You can change everything later.</source>
-            <translation>約需 5 分鐘。您之後可以變更所有設定。</translation>
-        </message>
-        <message>
-            <source>Display language</source>
-            <translation>顯示語言</translation>
-        </message>
-        <message>
-            <source>Used for local content, like the Store and weather</source>
-            <translation>用於當地內容，例如 Store 和天氣</translation>
-        </message>
         <message>
             <source>Time zone</source>
             <translation>時區</translation>
@@ -777,20 +789,8 @@
             <translation>時間</translation>
         </message>
         <message>
-            <source>Numbers</source>
-            <translation>數字</translation>
-        </message>
-        <message>
-            <source>Currency</source>
-            <translation>貨幣</translation>
-        </message>
-        <message>
             <source>Measurements</source>
             <translation>度量衡</translation>
-        </message>
-        <message>
-            <source>Change formats</source>
-            <translation>變更格式</translation>
         </message>
         <message>
             <source>Formats</source>
@@ -805,52 +805,36 @@
             <translation>繼續</translation>
         </message>
         <message>
-            <source>Search languages</source>
-            <translation>搜尋語言</translation>
-        </message>
-        <message>
             <source>Search by city or country</source>
             <translation>依城市或國家/地區搜尋</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>地區和時間</translation>
+        </message>
+        <message>
+            <source>Picked from your language. Check they look right.</source>
+            <translation>根據您的語言選擇。請檢查是否正確。</translation>
+        </message>
+        <message>
+            <source>About 3 minutes. You can change everything later.</source>
+            <translation>大約 3 分鐘。之後可以變更所有內容。</translation>
+        </message>
+        <message>
+            <source>Search by language or country</source>
+            <translation>依語言或國家/地區搜尋</translation>
+        </message>
+        <message>
+            <source>Dates, numbers, money and measurements.</source>
+            <translation>日期、數字、貨幣和度量單位。</translation>
+        </message>
+        <message>
+            <source>Money</source>
+            <translation>金額</translation>
         </message>
     </context>
     <context>
         <name>Sidebar</name>
-        <message>
-            <source>Welcome</source>
-            <translation>歡迎</translation>
-        </message>
-        <message>
-            <source>Make it feel like home</source>
-            <translation>讓它像家一樣</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>帶著您的檔案過來</translation>
-        </message>
-        <message>
-            <source>Your privacy</source>
-            <translation>您的隱私權</translation>
-        </message>
-        <message>
-            <source>Apps to get started</source>
-            <translation>開始使用的應用程式</translation>
-        </message>
-        <message>
-            <source>Setup steps</source>
-            <translation>設定步驟</translation>
-        </message>
-        <message>
-            <source>%1, done</source>
-            <translation>%1，已完成</translation>
-        </message>
-        <message>
-            <source>%1, current step</source>
-            <translation>%1，目前步驟</translation>
-        </message>
-        <message>
-            <source>You can change all of this later in Settings &gt; Personalisation.</source>
-            <translation>您之後可以在「設定」&gt;「個人化」中變更這一切。</translation>
-        </message>
         <message>
             <source>Set up later</source>
             <translation>稍後設定</translation>
@@ -880,10 +864,6 @@
         <message>
             <source>Connect to Wi-Fi</source>
             <translation>連線到 Wi-Fi</translation>
-        </message>
-        <message>
-            <source>Wild OS needs the internet to fetch security updates and set up Windows programs.</source>
-            <translation>Wild OS 需要網際網路來取得安全性更新並設定 Windows 程式。</translation>
         </message>
         <message>
             <source>You can skip this and connect later.</source>
@@ -974,10 +954,6 @@
             <translation>您已透過網路線連線。</translation>
         </message>
         <message>
-            <source>Using a network cable? You are already connected.</source>
-            <translation>使用網路線嗎？您已經連線了。</translation>
-        </message>
-        <message>
             <source>The online service didn't answer. You can change the time zone in Settings.</source>
             <translation>線上服務沒有回應。您可以在「設定」中變更時區。</translation>
         </message>
@@ -1028,6 +1004,26 @@
         <message>
             <source>That couldn't be saved. Wild OS asks again once you're signed in.</source>
             <translation>無法儲存。您登入後，Wild OS 會再次詢問。</translation>
+        </message>
+        <message>
+            <source>Wild OS uses the internet for security updates and to finish the things you chose.</source>
+            <translation>Wild OS 使用網際網路取得安全性更新，並完成您所選項目的設定。</translation>
+        </message>
+        <message>
+            <source>Secured</source>
+            <translation>安全</translation>
+        </message>
+        <message>
+            <source>Join</source>
+            <translation>加入</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>新增</translation>
+        </message>
+        <message>
+            <source>Using a network cable? This step is skipped when you are already online.</source>
+            <translation>正在使用網路線？如果您已連上網路，會略過這個步驟。</translation>
         </message>
     </context>
     <context>
@@ -1140,10 +1136,6 @@
             <translation>這部電腦上的 Windows 使用 BitLocker 加密，因此 Wild OS 無法讀取其中的檔案。請改在 Windows 中將它們複製到 USB 磁碟機。</translation>
         </message>
         <message>
-            <source>There's no Windows on this computer, so there's nothing to copy. If your files are on a USB drive, open Files after setup.</source>
-            <translation>這部電腦上沒有 Windows，因此沒有可複製的內容。如果您的檔案在 USB 磁碟機上，請在設定完成後開啟「檔案」。</translation>
-        </message>
-        <message>
             <source>Not found</source>
             <translation>找不到</translation>
         </message>
@@ -1214,6 +1206,14 @@
         <message>
             <source>Copying %1, %2. You can start using Wild OS while it runs.</source>
             <translation>正在複製 %1，%2。執行期間您可以開始使用 Wild OS。</translation>
+        </message>
+        <message>
+            <source>There is no Windows on this PC to copy from. You can copy from a USB drive or another disk.</source>
+            <translation>這部電腦上沒有可供複製的 Windows。您可以從 USB 磁碟機或其他磁碟複製。</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>空的</translation>
         </message>
     </context>
     <context>

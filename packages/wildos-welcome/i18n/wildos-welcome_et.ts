@@ -8,24 +8,12 @@
             <translation>Loo oma konto</translation>
         </message>
         <message>
-            <source>This account lives on this computer only. Wild OS never asks you to sign in online.</source>
-            <translation>See konto asub ainult sellel arvutil. Wild OS ei palu sul kunagi võrgus sisse logida.</translation>
-        </message>
-        <message>
             <source>Creating your account.</source>
             <translation>Konto loomine.</translation>
         </message>
         <message>
             <source>The hint can't contain the password itself.</source>
             <translation>Vihje ei tohi sisaldada parooli ennast.</translation>
-        </message>
-        <message>
-            <source>This is also the password for installing software and changing settings.</source>
-            <translation>See on ka tarkvara installimise ja sätete muutmise parool.</translation>
-        </message>
-        <message>
-            <source>Choose picture</source>
-            <translation>Vali pilt</translation>
         </message>
         <message>
             <source>Your name</source>
@@ -84,18 +72,6 @@
             <translation>Valikuline</translation>
         </message>
         <message>
-            <source>Choose a picture</source>
-            <translation>Vali pilt</translation>
-        </message>
-        <message>
-            <source>You can use one of your own photos later, in Settings &gt; Accounts.</source>
-            <translation>Hiljem saad kasutada oma fotot jaotises Sätted &gt; Kontod.</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <translation>Sule</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>Tagasi</translation>
         </message>
@@ -114,6 +90,50 @@
         <message>
             <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
             <translation>Automaatne sisselogimine on turvalisem. Määrake siin parool ja lülitage see siis sisse jaotises Sätted &gt; Kontod &gt; Sisselogimisvalikud.</translation>
+        </message>
+        <message>
+            <source>It lives on this PC only. Wild OS never asks you to sign in online.</source>
+            <translation>See on ainult selles arvutis. Wild OS ei palu sul kunagi võrgukontoga sisse logida.</translation>
+        </message>
+        <message>
+            <source>You can add your own photo later in Settings, under Accounts.</source>
+            <translation>Oma foto saad lisada hiljem Sätetes, jaotises Kontod.</translation>
+        </message>
+        <message>
+            <source>Use one password for everything</source>
+            <translation>Kasuta kõige jaoks üht parooli</translation>
+        </message>
+        <message>
+            <source>The same password unlocks the disk, signs you in and installs software.</source>
+            <translation>Sama parool avab ketta, logib sind sisse ja installib tarkvara.</translation>
+        </message>
+        <message>
+            <source>The disk keeps its own password. You choose a second one for this account.</source>
+            <translation>Kettale jääb oma parool. Selle konto jaoks valid teise.</translation>
+        </message>
+        <message>
+            <source>Your disk password</source>
+            <translation>Sinu kettaparool</translation>
+        </message>
+        <message>
+            <source>That's right</source>
+            <translation>Õige</translation>
+        </message>
+        <message>
+            <source>That is not the disk password yet</source>
+            <translation>See pole veel kettaparool</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Kontrollimine</translation>
+        </message>
+        <message>
+            <source>Type it once more to use it for this account too.</source>
+            <translation>Tipi see veel kord, et kasutada seda ka selle konto jaoks.</translation>
+        </message>
+        <message>
+            <source>Also used to install software and change settings.</source>
+            <translation>Kasutatakse ka tarkvara installimiseks ja sätete muutmiseks.</translation>
         </message>
     </context>
     <context>
@@ -265,36 +285,12 @@
             <translation>Too oma failid üle</translation>
         </message>
         <message>
-            <source>We found Windows on this computer. Choose what to copy into Wild OS. Nothing is removed from Windows.</source>
-            <translation>Leidsime selles arvutis Windowsi. Vali, mida Wild OS-i kopeerida. Windowsist ei eemaldata midagi.</translation>
-        </message>
-        <message>
-            <source>Looking for Windows on this computer. Nothing on it will be changed.</source>
-            <translation>Windowsi otsimine selles arvutis. Midagi seal ei muudeta.</translation>
-        </message>
-        <message>
             <source>Copy your documents, photos and music from Windows. Nothing is removed from Windows.</source>
             <translation>Kopeeri oma dokumendid, fotod ja muusika Windowsist. Windowsist ei eemaldata midagi.</translation>
         </message>
         <message>
-            <source>Copies in the background once you're signed in. You'll get a notification when it's done.</source>
-            <translation>Kopeerib taustal pärast sisselogimist. Kui see on tehtud, saad teatise.</translation>
-        </message>
-        <message>
-            <source>Copying in the background. You'll get a notification when it's done.</source>
-            <translation>Kopeerimine taustal. Kui see on tehtud, saad teatise.</translation>
-        </message>
-        <message>
             <source>Working out how much there is to copy.</source>
             <translation>Kopeeritava hulga väljaselgitamine.</translation>
-        </message>
-        <message>
-            <source>That's more than the %1 free on this computer. Untick something to make room.</source>
-            <translation>See on rohkem kui selles arvutis vaba olev %1. Ruumi tegemiseks võta mõni märge ära.</translation>
-        </message>
-        <message>
-            <source>Looking for Windows</source>
-            <translation>Windowsi otsimine</translation>
         </message>
         <message>
             <source>Windows is locked</source>
@@ -303,10 +299,6 @@
         <message>
             <source>Windows can't be read right now</source>
             <translation>Windowsi ei saa praegu lugeda</translation>
-        </message>
-        <message>
-            <source>No Windows found</source>
-            <translation>Windowsi ei leitud</translation>
         </message>
         <message>
             <source>This takes a few seconds.</source>
@@ -329,16 +321,8 @@
             <translation>Mõõtmine</translation>
         </message>
         <message>
-            <source>Skip</source>
-            <translation>Jäta vahele</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>Tagasi</translation>
-        </message>
-        <message>
-            <source>Copy and continue</source>
-            <translation>Kopeeri ja jätka</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -347,6 +331,50 @@
         <message>
             <source>%1, user folder "%2"</source>
             <translation>%1, kasutajakaust „%2“</translation>
+        </message>
+        <message>
+            <source>Choose what to copy. Nothing is removed from the drive.</source>
+            <translation>Vali, mida kopeerida. Draivilt ei eemaldata midagi.</translation>
+        </message>
+        <message>
+            <source>We found Windows on this PC. Choose what to copy. Nothing is removed from Windows.</source>
+            <translation>Leidsime sellest arvutist Windowsi. Vali, mida kopeerida. Windowsist ei eemaldata midagi.</translation>
+        </message>
+        <message>
+            <source>That's more than the %1 free on this computer. Turn something off to make room.</source>
+            <translation>Seda on rohkem kui selle arvuti vaba ruumi, mida on %1. Ruumi tegemiseks lülita midagi välja.</translation>
+        </message>
+        <message>
+            <source>Looking for drives</source>
+            <translation>Draivide otsimine</translation>
+        </message>
+        <message>
+            <source>Choose a drive</source>
+            <translation>Vali draiv</translation>
+        </message>
+        <message>
+            <source>No drive with folders on it was found. Plug one in and look again.</source>
+            <translation>Ühtegi kaustadega draivi ei leitud. Ühenda draiv ja otsi uuesti.</translation>
+        </message>
+        <message>
+            <source>Plug it in, then pick the folders to copy.</source>
+            <translation>Ühenda see ja vali siis kopeeritavad kaustad.</translation>
+        </message>
+        <message>
+            <source>Look for drives</source>
+            <translation>Otsi draive</translation>
+        </message>
+        <message>
+            <source>Copies in the background once you are signed in. You get a notification when it is done.</source>
+            <translation>Kopeeritakse taustal, kui oled sisse loginud. Kui kõik on valmis, saad teatise.</translation>
+        </message>
+        <message>
+            <source>Copying in the background. You get a notification when it is done.</source>
+            <translation>Taustal kopeerimine käib. Kui kõik on valmis, saad teatise.</translation>
+        </message>
+        <message>
+            <source>Copies in the background. You get a notification when it is done.</source>
+            <translation>Kopeeritakse taustal. Kui kõik on valmis, saad teatise.</translation>
         </message>
     </context>
     <context>
@@ -378,14 +406,6 @@
     </context>
     <context>
         <name>FirstRun</name>
-        <message>
-            <source>Your files weren't copied from Windows</source>
-            <translation>Sinu faile ei kopeeritud Windowsist</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
-            <translation>Wild OS ei saanud Windowsi draivi uuesti avada. Kopeeri need hoopis Failidega; Windowsis ei muudetud midagi.</translation>
-        </message>
         <message>
             <source>Windows mode's background service didn't answer.</source>
             <translation>Windowsi režiimi taustateenus ei vastanud.</translation>
@@ -450,44 +470,20 @@
             <source>the download stopped.</source>
             <translation>allalaadimine peatus.</translation>
         </message>
+        <message>
+            <source>Your files weren't copied</source>
+            <translation>Sinu faile ei kopeeritud</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open that drive again. Copy them with Files instead. Nothing on it was changed.</source>
+            <translation>Wild OS ei saanud seda draivi uuesti avada. Kopeeri failid hoopis rakendusega Failid. Draivil ei muudetud midagi.</translation>
+        </message>
     </context>
     <context>
         <name>HomeStep</name>
         <message>
-            <source>Make it feel like home</source>
-            <translation>Muuda see koduseks</translation>
-        </message>
-        <message>
-            <source>Coming from Windows? Pick the layout you're used to.</source>
-            <translation>Tuled Windowsist? Vali paigutus, mida oled harjunud kasutama.</translation>
-        </message>
-        <message>
-            <source>Taskbar</source>
-            <translation>Tegumiriba</translation>
-        </message>
-        <message>
-            <source>Taskbar layout</source>
-            <translation>Tegumiriba paigutus</translation>
-        </message>
-        <message>
             <source>Centred</source>
             <translation>Keskel</translation>
-        </message>
-        <message>
-            <source>Like Windows 11</source>
-            <translation>Nagu Windows 11</translation>
-        </message>
-        <message>
-            <source>Left-aligned</source>
-            <translation>Vasakule joondatud</translation>
-        </message>
-        <message>
-            <source>Like Windows 10</source>
-            <translation>Nagu Windows 10</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
-            <translation>Wild OS ei saanud tegumiribaga ühendust, seega ei saa selle paigutust praegu muuta. Saad seda hiljem muuta jaotises Sätted &gt; Isikupärastamine &gt; Tegumiriba.</translation>
         </message>
         <message>
             <source>Appearance</source>
@@ -530,10 +526,6 @@
             <translation>Kinnitatud</translation>
         </message>
         <message>
-            <source>Along the edge of the screen, like Windows</source>
-            <translation>Ekraani servas, nagu Windowsis</translation>
-        </message>
-        <message>
             <source>Floating</source>
             <translation>Hõljuv</translation>
         </message>
@@ -541,13 +533,53 @@
             <source>Rounded panels just above the edge</source>
             <translation>Ümarad paneelid veidi serva kohal</translation>
         </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>Kujunda enda järgi</translation>
+        </message>
+        <message>
+            <source>Every change shows straight away, here and on the desktop behind.</source>
+            <translation>Iga muudatus on kohe näha, nii siin kui ka taga oleval töölaual.</translation>
+        </message>
+        <message>
+            <source>More of this is in Settings under Personalisation.</source>
+            <translation>Rohkem valikuid leiad Sätetest jaotisest Isikupärastamine.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't reach the taskbar, so where its icons sit can't be changed right now. It is in Settings under Personalisation.</source>
+            <translation>Wild OS ei saanud tegumiribaga ühendust, seega ei saa ikoonide asukohta praegu muuta. Leiad selle Sätetest jaotisest Isikupärastamine.</translation>
+        </message>
+        <message>
+            <source>A preview of your desktop</source>
+            <translation>Sinu töölaua eelvaade</translation>
+        </message>
+        <message>
+            <source>Taskbar icons</source>
+            <translation>Tegumiriba ikoonid</translation>
+        </message>
+        <message>
+            <source>On the left, like Windows 10</source>
+            <translation>Vasakul, nagu Windows 10-s</translation>
+        </message>
+        <message>
+            <source>In the middle, like Windows 11</source>
+            <translation>Keskel, nagu Windows 11-s</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>Vasakul</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen</source>
+            <translation>Piki ekraani serva</translation>
+        </message>
+        <message>
+            <source>Light by day and dark after sunset</source>
+            <translation>Päeval hele ja pärast loojangut tume</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
-        <message>
-            <source>Region and language</source>
-            <translation>Piirkond ja keel</translation>
-        </message>
         <message>
             <source>Wi-Fi</source>
             <translation>Wi-Fi</translation>
@@ -557,28 +589,36 @@
             <translation>Sinu konto</translation>
         </message>
         <message>
-            <source>Make it feel like home</source>
-            <translation>Muuda see koduseks</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>Too oma failid üle</translation>
-        </message>
-        <message>
             <source>Your privacy</source>
             <translation>Sinu privaatsus</translation>
         </message>
         <message>
-            <source>Your Windows programs</source>
-            <translation>Sinu Windowsi programmid</translation>
-        </message>
-        <message>
-            <source>Welcome to Wild OS</source>
-            <translation>Tere tulemast Wild OS-i</translation>
-        </message>
-        <message>
             <source>Wild OS could not finish setting up. Restart the computer to try again.</source>
             <translation>Wild OS ei saanud seadistamist lõpetada. Taaskäivita arvuti, et uuesti proovida.</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>Piirkond ja kellaaeg</translation>
+        </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>Kujunda enda järgi</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>Sinu failid</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windowsi programmid</translation>
+        </message>
+        <message>
+            <source>Welcome</source>
+            <translation>Tere tulemast</translation>
+        </message>
+        <message>
+            <source>Set up Wild OS</source>
+            <translation>Seadista Wild OS</translation>
         </message>
     </context>
     <context>
@@ -638,16 +678,8 @@
             <translation>Sinu privaatsus</translation>
         </message>
         <message>
-            <source>Here is everything that could leave this computer, in plain English. Change any of it later in Settings.</source>
-            <translation>Siin on kõik, mis võiks sellest arvutist lahkuda, lihtsas keeles. Muuda mis tahes osa hiljem Sätetes.</translation>
-        </message>
-        <message>
             <source>No account, no advertising ID, no tracking</source>
             <translation>Kontot, reklaami-ID-d ega jälgimist pole</translation>
-        </message>
-        <message>
-            <source>Everything below starts off unless it is needed to keep you safe.</source>
-            <translation>Kõik allpool algab väljas, kui see pole sinu turvalisuse jaoks vajalik.</translation>
         </message>
         <message>
             <source>Check for security updates</source>
@@ -656,14 +688,6 @@
         <message>
             <source>Checks for fixes once a day. Nothing about you is sent.</source>
             <translation>Kontrollib parandusi kord päevas. Sinu kohta ei saadeta midagi.</translation>
-        </message>
-        <message>
-            <source>On</source>
-            <translation>Sees</translation>
-        </message>
-        <message>
-            <source>Off</source>
-            <translation>Väljas</translation>
         </message>
         <message>
             <source>Saving your last change</source>
@@ -678,32 +702,12 @@
             <translation>Saada krahhiaruandeid</translation>
         </message>
         <message>
-            <source>Helps fix bugs. Sent only when an app crashes, with nothing personal in it.</source>
-            <translation>Aitab vigu parandada. Saadetakse ainult rakenduse krahhi korral ega sisalda midagi isiklikku.</translation>
-        </message>
-        <message>
             <source>The crash reporter isn't installed on this computer.</source>
             <translation>Krahhiaruandja pole selles arvutis installitud.</translation>
         </message>
         <message>
             <source>Location for weather and maps</source>
             <translation>Asukoht ilma ja kaartide jaoks</translation>
-        </message>
-        <message>
-            <source>On. Apps must still ask you before using it. Choose which in Settings, Privacy and security.</source>
-            <translation>Sees. Rakendused peavad enne selle kasutamist ikka luba küsima. Vali, millised, jaotises Sätted, Privaatsus ja turvalisus.</translation>
-        </message>
-        <message>
-            <source>Off. This computer has no location service, so no app can find out where you are.</source>
-            <translation>Väljas. Sellel arvutil pole asukohateenust, seega ükski rakendus ei saa teada, kus sa oled.</translation>
-        </message>
-        <message>
-            <source>Search the web from Start</source>
-            <translation>Otsi Startist veebist</translation>
-        </message>
-        <message>
-            <source>Start searches this computer only. Nothing you type in Start leaves it.</source>
-            <translation>Start otsib ainult sellest arvutist. Miski, mida Startis tipid, ei lahku sellest.</translation>
         </message>
         <message>
             <source>Back</source>
@@ -717,29 +721,37 @@
             <source>Continue</source>
             <translation>Jätka</translation>
         </message>
+        <message>
+            <source>Everything that could leave this PC, in plain English. Change any of it later in Settings.</source>
+            <translation>Kõik, mis võiks sellest arvutist lahkuda, lihtsas keeles. Kõike saab hiljem Sätetes muuta.</translation>
+        </message>
+        <message>
+            <source>Signing you in.</source>
+            <translation>Sisselogimine.</translation>
+        </message>
+        <message>
+            <source>Only when an app crashes, with nothing personal in it.</source>
+            <translation>Ainult siis, kui rakendus jookseb kokku, ja ilma isiklike andmeteta.</translation>
+        </message>
+        <message>
+            <source>Apps must still ask you before using it.</source>
+            <translation>Rakendused peavad enne selle kasutamist ikkagi sinult luba küsima.</translation>
+        </message>
+        <message>
+            <source>The location service isn't installed on this computer.</source>
+            <translation>Asukohateenus pole selles arvutis installitud.</translation>
+        </message>
+        <message>
+            <source>Start searches this PC only</source>
+            <translation>Start otsib ainult sellest arvutist</translation>
+        </message>
+        <message>
+            <source>Nothing you type in Start leaves it.</source>
+            <translation>Miski, mida Startis tipid, ei lahku sellest.</translation>
+        </message>
     </context>
     <context>
         <name>RegionStep</name>
-        <message>
-            <source>Region and language</source>
-            <translation>Piirkond ja keel</translation>
-        </message>
-        <message>
-            <source>We picked these from the installer. Check they look right; you can change them later in Settings.</source>
-            <translation>Valisime need installerist. Kontrolli, et need on õiged; saad neid hiljem Sätetes muuta.</translation>
-        </message>
-        <message>
-            <source>Takes about 5 minutes. You can change everything later.</source>
-            <translation>Võtab umbes 5 minutit. Kõike saab hiljem muuta.</translation>
-        </message>
-        <message>
-            <source>Display language</source>
-            <translation>Kuvakeel</translation>
-        </message>
-        <message>
-            <source>Used for local content, like the Store and weather</source>
-            <translation>Kasutatakse kohaliku sisu jaoks, näiteks Store ja ilm</translation>
-        </message>
         <message>
             <source>Time zone</source>
             <translation>Ajavöönd</translation>
@@ -777,20 +789,8 @@
             <translation>Kellaaeg</translation>
         </message>
         <message>
-            <source>Numbers</source>
-            <translation>Numbrid</translation>
-        </message>
-        <message>
-            <source>Currency</source>
-            <translation>Valuuta</translation>
-        </message>
-        <message>
             <source>Measurements</source>
             <translation>Mõõtühikud</translation>
-        </message>
-        <message>
-            <source>Change formats</source>
-            <translation>Muuda vorminguid</translation>
         </message>
         <message>
             <source>Formats</source>
@@ -805,52 +805,36 @@
             <translation>Jätka</translation>
         </message>
         <message>
-            <source>Search languages</source>
-            <translation>Otsi keeli</translation>
-        </message>
-        <message>
             <source>Search by city or country</source>
             <translation>Otsi linna või riigi järgi</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>Piirkond ja kellaaeg</translation>
+        </message>
+        <message>
+            <source>Picked from your language. Check they look right.</source>
+            <translation>Valitud sinu keele järgi. Kontrolli, kas kõik on õige.</translation>
+        </message>
+        <message>
+            <source>About 3 minutes. You can change everything later.</source>
+            <translation>Umbes 3 minutit. Kõike saab hiljem muuta.</translation>
+        </message>
+        <message>
+            <source>Search by language or country</source>
+            <translation>Otsi keele või riigi järgi</translation>
+        </message>
+        <message>
+            <source>Dates, numbers, money and measurements.</source>
+            <translation>Kuupäevad, numbrid, raha ja mõõtühikud.</translation>
+        </message>
+        <message>
+            <source>Money</source>
+            <translation>Raha</translation>
         </message>
     </context>
     <context>
         <name>Sidebar</name>
-        <message>
-            <source>Welcome</source>
-            <translation>Tere tulemast</translation>
-        </message>
-        <message>
-            <source>Make it feel like home</source>
-            <translation>Muuda see koduseks</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>Too oma failid üle</translation>
-        </message>
-        <message>
-            <source>Your privacy</source>
-            <translation>Sinu privaatsus</translation>
-        </message>
-        <message>
-            <source>Apps to get started</source>
-            <translation>Rakendused alustamiseks</translation>
-        </message>
-        <message>
-            <source>Setup steps</source>
-            <translation>Seadistuse sammud</translation>
-        </message>
-        <message>
-            <source>%1, done</source>
-            <translation>%1, tehtud</translation>
-        </message>
-        <message>
-            <source>%1, current step</source>
-            <translation>%1, praegune samm</translation>
-        </message>
-        <message>
-            <source>You can change all of this later in Settings &gt; Personalisation.</source>
-            <translation>Kõike seda saad hiljem muuta jaotises Sätted &gt; Isikupärastamine.</translation>
-        </message>
         <message>
             <source>Set up later</source>
             <translation>Seadista hiljem</translation>
@@ -880,10 +864,6 @@
         <message>
             <source>Connect to Wi-Fi</source>
             <translation>Ühendu Wi-Figa</translation>
-        </message>
-        <message>
-            <source>Wild OS needs the internet to fetch security updates and set up Windows programs.</source>
-            <translation>Wild OS vajab internetti turvavärskenduste toomiseks ja Windowsi programmide seadistamiseks.</translation>
         </message>
         <message>
             <source>You can skip this and connect later.</source>
@@ -974,10 +954,6 @@
             <translation>Oled ühendatud võrgukaabliga.</translation>
         </message>
         <message>
-            <source>Using a network cable? You are already connected.</source>
-            <translation>Kasutad võrgukaablit? Oled juba ühendatud.</translation>
-        </message>
-        <message>
             <source>The online service didn't answer. You can change the time zone in Settings.</source>
             <translation>Võrguteenus ei vastanud. Ajavööndit saad muuta Sätetes.</translation>
         </message>
@@ -1028,6 +1004,26 @@
         <message>
             <source>That couldn't be saved. Wild OS asks again once you're signed in.</source>
             <translation>Seda ei saanud salvestada. Wild OS küsib uuesti, kui oled sisse loginud.</translation>
+        </message>
+        <message>
+            <source>Wild OS uses the internet for security updates and to finish the things you chose.</source>
+            <translation>Wild OS kasutab internetti turbevärskendusteks ja sinu valitud asjade lõpuleviimiseks.</translation>
+        </message>
+        <message>
+            <source>Secured</source>
+            <translation>Turvatud</translation>
+        </message>
+        <message>
+            <source>Join</source>
+            <translation>Liitu</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Lisa</translation>
+        </message>
+        <message>
+            <source>Using a network cable? This step is skipped when you are already online.</source>
+            <translation>Kas kasutad võrgukaablit? See samm jäetakse vahele, kui oled juba võrgus.</translation>
         </message>
     </context>
     <context>
@@ -1140,10 +1136,6 @@
             <translation>Windows on selles arvutis krüptitud BitLockeriga, seega ei saa Wild OS sealt sinu faile lugeda. Kopeeri need hoopis Windowsist USB-draivile.</translation>
         </message>
         <message>
-            <source>There's no Windows on this computer, so there's nothing to copy. If your files are on a USB drive, open Files after setup.</source>
-            <translation>Selles arvutis pole Windowsi, seega pole midagi kopeerida. Kui sinu failid on USB-draivil, ava pärast seadistust Failid.</translation>
-        </message>
-        <message>
             <source>Not found</source>
             <translation>Ei leitud</translation>
         </message>
@@ -1214,6 +1206,14 @@
         <message>
             <source>Copying %1, %2. You can start using Wild OS while it runs.</source>
             <translation>Kopeerimine: %1, %2. Võid Wild OS-i kasutama hakata, kuni see käib.</translation>
+        </message>
+        <message>
+            <source>There is no Windows on this PC to copy from. You can copy from a USB drive or another disk.</source>
+            <translation>Selles arvutis pole Windowsi, millest kopeerida. Saad kopeerida USB-draivilt või teiselt kettalt.</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>Tühi</translation>
         </message>
     </context>
     <context>

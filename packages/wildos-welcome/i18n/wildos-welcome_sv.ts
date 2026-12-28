@@ -8,24 +8,12 @@
             <translation>Skapa ditt konto</translation>
         </message>
         <message>
-            <source>This account lives on this computer only. Wild OS never asks you to sign in online.</source>
-            <translation>Det här kontot finns bara på den här datorn. Wild OS ber dig aldrig logga in online.</translation>
-        </message>
-        <message>
             <source>Creating your account.</source>
             <translation>Skapar ditt konto.</translation>
         </message>
         <message>
             <source>The hint can't contain the password itself.</source>
             <translation>Tipset får inte innehålla själva lösenordet.</translation>
-        </message>
-        <message>
-            <source>This is also the password for installing software and changing settings.</source>
-            <translation>Det här är också lösenordet för att installera programvara och ändra inställningar.</translation>
-        </message>
-        <message>
-            <source>Choose picture</source>
-            <translation>Välj bild</translation>
         </message>
         <message>
             <source>Your name</source>
@@ -84,18 +72,6 @@
             <translation>Valfritt</translation>
         </message>
         <message>
-            <source>Choose a picture</source>
-            <translation>Välj en bild</translation>
-        </message>
-        <message>
-            <source>You can use one of your own photos later, in Settings &gt; Accounts.</source>
-            <translation>Du kan använda ett eget foto senare, i Inställningar &gt; Konton.</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <translation>Stäng</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>Bakåt</translation>
         </message>
@@ -114,6 +90,50 @@
         <message>
             <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
             <translation>Automatisk inloggning är säkrare. Ange ett lösenord här och aktivera den sedan i Inställningar &gt; Konton &gt; Inloggningsalternativ.</translation>
+        </message>
+        <message>
+            <source>It lives on this PC only. Wild OS never asks you to sign in online.</source>
+            <translation>Det finns bara på den här datorn. Wild OS ber dig aldrig att logga in online.</translation>
+        </message>
+        <message>
+            <source>You can add your own photo later in Settings, under Accounts.</source>
+            <translation>Du kan lägga till ett eget foto senare i Inställningar, under Konton.</translation>
+        </message>
+        <message>
+            <source>Use one password for everything</source>
+            <translation>Använd ett lösenord för allt</translation>
+        </message>
+        <message>
+            <source>The same password unlocks the disk, signs you in and installs software.</source>
+            <translation>Samma lösenord låser upp disken, loggar in dig och installerar programvara.</translation>
+        </message>
+        <message>
+            <source>The disk keeps its own password. You choose a second one for this account.</source>
+            <translation>Disken behåller sitt eget lösenord. Du väljer ett annat för det här kontot.</translation>
+        </message>
+        <message>
+            <source>Your disk password</source>
+            <translation>Ditt disklösenord</translation>
+        </message>
+        <message>
+            <source>That's right</source>
+            <translation>Det stämmer</translation>
+        </message>
+        <message>
+            <source>That is not the disk password yet</source>
+            <translation>Det är inte disklösenordet än</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Kontrollerar</translation>
+        </message>
+        <message>
+            <source>Type it once more to use it for this account too.</source>
+            <translation>Skriv det en gång till för att använda det även för det här kontot.</translation>
+        </message>
+        <message>
+            <source>Also used to install software and change settings.</source>
+            <translation>Används också för att installera programvara och ändra inställningar.</translation>
         </message>
     </context>
     <context>
@@ -265,36 +285,12 @@
             <translation>Ta med dina filer</translation>
         </message>
         <message>
-            <source>We found Windows on this computer. Choose what to copy into Wild OS. Nothing is removed from Windows.</source>
-            <translation>Vi hittade Windows på den här datorn. Välj vad som ska kopieras till Wild OS. Ingenting tas bort från Windows.</translation>
-        </message>
-        <message>
-            <source>Looking for Windows on this computer. Nothing on it will be changed.</source>
-            <translation>Söker efter Windows på den här datorn. Ingenting på det ändras.</translation>
-        </message>
-        <message>
             <source>Copy your documents, photos and music from Windows. Nothing is removed from Windows.</source>
             <translation>Kopiera dina dokument, foton och musik från Windows. Ingenting tas bort från Windows.</translation>
         </message>
         <message>
-            <source>Copies in the background once you're signed in. You'll get a notification when it's done.</source>
-            <translation>Kopierar i bakgrunden när du har loggat in. Du får en avisering när det är klart.</translation>
-        </message>
-        <message>
-            <source>Copying in the background. You'll get a notification when it's done.</source>
-            <translation>Kopierar i bakgrunden. Du får en avisering när det är klart.</translation>
-        </message>
-        <message>
             <source>Working out how much there is to copy.</source>
             <translation>Räknar ut hur mycket som ska kopieras.</translation>
-        </message>
-        <message>
-            <source>That's more than the %1 free on this computer. Untick something to make room.</source>
-            <translation>Det är mer än de %1 som är lediga på den här datorn. Avmarkera något för att göra plats.</translation>
-        </message>
-        <message>
-            <source>Looking for Windows</source>
-            <translation>Söker efter Windows</translation>
         </message>
         <message>
             <source>Windows is locked</source>
@@ -303,10 +299,6 @@
         <message>
             <source>Windows can't be read right now</source>
             <translation>Windows kan inte läsas just nu</translation>
-        </message>
-        <message>
-            <source>No Windows found</source>
-            <translation>Inget Windows hittades</translation>
         </message>
         <message>
             <source>This takes a few seconds.</source>
@@ -329,16 +321,8 @@
             <translation>Mäter</translation>
         </message>
         <message>
-            <source>Skip</source>
-            <translation>Hoppa över</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>Bakåt</translation>
-        </message>
-        <message>
-            <source>Copy and continue</source>
-            <translation>Kopiera och fortsätt</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -347,6 +331,50 @@
         <message>
             <source>%1, user folder "%2"</source>
             <translation>%1, användarmapp ”%2”</translation>
+        </message>
+        <message>
+            <source>Choose what to copy. Nothing is removed from the drive.</source>
+            <translation>Välj vad som ska kopieras. Ingenting tas bort från enheten.</translation>
+        </message>
+        <message>
+            <source>We found Windows on this PC. Choose what to copy. Nothing is removed from Windows.</source>
+            <translation>Vi hittade Windows på den här datorn. Välj vad som ska kopieras. Ingenting tas bort från Windows.</translation>
+        </message>
+        <message>
+            <source>That's more than the %1 free on this computer. Turn something off to make room.</source>
+            <translation>Det är mer än de %1 som är lediga på den här datorn. Stäng av något för att få plats.</translation>
+        </message>
+        <message>
+            <source>Looking for drives</source>
+            <translation>Söker efter enheter</translation>
+        </message>
+        <message>
+            <source>Choose a drive</source>
+            <translation>Välj en enhet</translation>
+        </message>
+        <message>
+            <source>No drive with folders on it was found. Plug one in and look again.</source>
+            <translation>Ingen enhet med mappar hittades. Anslut en och sök igen.</translation>
+        </message>
+        <message>
+            <source>Plug it in, then pick the folders to copy.</source>
+            <translation>Anslut den och välj sedan mapparna som ska kopieras.</translation>
+        </message>
+        <message>
+            <source>Look for drives</source>
+            <translation>Sök efter enheter</translation>
+        </message>
+        <message>
+            <source>Copies in the background once you are signed in. You get a notification when it is done.</source>
+            <translation>Kopieras i bakgrunden när du har loggat in. Du får en avisering när det är klart.</translation>
+        </message>
+        <message>
+            <source>Copying in the background. You get a notification when it is done.</source>
+            <translation>Kopierar i bakgrunden. Du får en avisering när det är klart.</translation>
+        </message>
+        <message>
+            <source>Copies in the background. You get a notification when it is done.</source>
+            <translation>Kopieras i bakgrunden. Du får en avisering när det är klart.</translation>
         </message>
     </context>
     <context>
@@ -378,14 +406,6 @@
     </context>
     <context>
         <name>FirstRun</name>
-        <message>
-            <source>Your files weren't copied from Windows</source>
-            <translation>Dina filer kopierades inte från Windows</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
-            <translation>Wild OS kunde inte öppna Windows-enheten igen. Kopiera dem med Filer i stället. Ingenting ändrades i Windows.</translation>
-        </message>
         <message>
             <source>Windows mode's background service didn't answer.</source>
             <translation>Windows-lägets bakgrundstjänst svarade inte.</translation>
@@ -450,44 +470,20 @@
             <source>the download stopped.</source>
             <translation>hämtningen stoppades.</translation>
         </message>
+        <message>
+            <source>Your files weren't copied</source>
+            <translation>Dina filer kopierades inte</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open that drive again. Copy them with Files instead. Nothing on it was changed.</source>
+            <translation>Wild OS kunde inte öppna enheten igen. Kopiera filerna med appen Filer i stället. Ingenting på enheten ändrades.</translation>
+        </message>
     </context>
     <context>
         <name>HomeStep</name>
         <message>
-            <source>Make it feel like home</source>
-            <translation>Gör det hemtrevligt</translation>
-        </message>
-        <message>
-            <source>Coming from Windows? Pick the layout you're used to.</source>
-            <translation>Kommer du från Windows? Välj layouten du är van vid.</translation>
-        </message>
-        <message>
-            <source>Taskbar</source>
-            <translation>Aktivitetsfält</translation>
-        </message>
-        <message>
-            <source>Taskbar layout</source>
-            <translation>Aktivitetsfältets layout</translation>
-        </message>
-        <message>
             <source>Centred</source>
             <translation>Centrerad</translation>
-        </message>
-        <message>
-            <source>Like Windows 11</source>
-            <translation>Som Windows 11</translation>
-        </message>
-        <message>
-            <source>Left-aligned</source>
-            <translation>Vänsterjusterad</translation>
-        </message>
-        <message>
-            <source>Like Windows 10</source>
-            <translation>Som Windows 10</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
-            <translation>Wild OS kunde inte nå aktivitetsfältet, så dess layout kan inte ändras just nu. Du kan ändra den senare i Inställningar &gt; Anpassning &gt; Aktivitetsfält.</translation>
         </message>
         <message>
             <source>Appearance</source>
@@ -530,10 +526,6 @@
             <translation>Förankrat</translation>
         </message>
         <message>
-            <source>Along the edge of the screen, like Windows</source>
-            <translation>Längs skärmens kant, som i Windows</translation>
-        </message>
-        <message>
             <source>Floating</source>
             <translation>Flytande</translation>
         </message>
@@ -541,13 +533,53 @@
             <source>Rounded panels just above the edge</source>
             <translation>Rundade paneler strax ovanför kanten</translation>
         </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>Gör den till din</translation>
+        </message>
+        <message>
+            <source>Every change shows straight away, here and on the desktop behind.</source>
+            <translation>Alla ändringar syns direkt, här och på skrivbordet bakom.</translation>
+        </message>
+        <message>
+            <source>More of this is in Settings under Personalisation.</source>
+            <translation>Mer av det här finns i Inställningar under Anpassning.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't reach the taskbar, so where its icons sit can't be changed right now. It is in Settings under Personalisation.</source>
+            <translation>Wild OS kunde inte nå aktivitetsfältet, så ikonernas placering kan inte ändras just nu. Det finns i Inställningar under Anpassning.</translation>
+        </message>
+        <message>
+            <source>A preview of your desktop</source>
+            <translation>En förhandsvisning av skrivbordet</translation>
+        </message>
+        <message>
+            <source>Taskbar icons</source>
+            <translation>Ikoner i aktivitetsfältet</translation>
+        </message>
+        <message>
+            <source>On the left, like Windows 10</source>
+            <translation>Till vänster, som i Windows 10</translation>
+        </message>
+        <message>
+            <source>In the middle, like Windows 11</source>
+            <translation>I mitten, som i Windows 11</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>Vänster</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen</source>
+            <translation>Längs skärmens kant</translation>
+        </message>
+        <message>
+            <source>Light by day and dark after sunset</source>
+            <translation>Ljust på dagen och mörkt efter solnedgången</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
-        <message>
-            <source>Region and language</source>
-            <translation>Region och språk</translation>
-        </message>
         <message>
             <source>Wi-Fi</source>
             <translation>Wi-Fi</translation>
@@ -557,28 +589,36 @@
             <translation>Ditt konto</translation>
         </message>
         <message>
-            <source>Make it feel like home</source>
-            <translation>Gör det hemtrevligt</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>Ta med dina filer</translation>
-        </message>
-        <message>
             <source>Your privacy</source>
             <translation>Din sekretess</translation>
         </message>
         <message>
-            <source>Your Windows programs</source>
-            <translation>Dina Windows-program</translation>
-        </message>
-        <message>
-            <source>Welcome to Wild OS</source>
-            <translation>Välkommen till Wild OS</translation>
-        </message>
-        <message>
             <source>Wild OS could not finish setting up. Restart the computer to try again.</source>
             <translation>Wild OS kunde inte slutföra installationen. Starta om datorn för att försöka igen.</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>Region och tid</translation>
+        </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>Gör den till din</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>Dina filer</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows-program</translation>
+        </message>
+        <message>
+            <source>Welcome</source>
+            <translation>Välkommen</translation>
+        </message>
+        <message>
+            <source>Set up Wild OS</source>
+            <translation>Konfigurera Wild OS</translation>
         </message>
     </context>
     <context>
@@ -638,16 +678,8 @@
             <translation>Din sekretess</translation>
         </message>
         <message>
-            <source>Here is everything that could leave this computer, in plain English. Change any of it later in Settings.</source>
-            <translation>Här är allt som kan lämna den här datorn, på ren svenska. Ändra något av det senare i Inställningar.</translation>
-        </message>
-        <message>
             <source>No account, no advertising ID, no tracking</source>
             <translation>Inget konto, inget annons-ID, ingen spårning</translation>
-        </message>
-        <message>
-            <source>Everything below starts off unless it is needed to keep you safe.</source>
-            <translation>Allt nedan är avstängt från början om det inte behövs för att hålla dig säker.</translation>
         </message>
         <message>
             <source>Check for security updates</source>
@@ -656,14 +688,6 @@
         <message>
             <source>Checks for fixes once a day. Nothing about you is sent.</source>
             <translation>Söker efter rättningar en gång om dagen. Ingenting om dig skickas.</translation>
-        </message>
-        <message>
-            <source>On</source>
-            <translation>På</translation>
-        </message>
-        <message>
-            <source>Off</source>
-            <translation>Av</translation>
         </message>
         <message>
             <source>Saving your last change</source>
@@ -678,32 +702,12 @@
             <translation>Skicka kraschrapporter</translation>
         </message>
         <message>
-            <source>Helps fix bugs. Sent only when an app crashes, with nothing personal in it.</source>
-            <translation>Hjälper till att rätta fel. Skickas bara när en app kraschar, utan något personligt.</translation>
-        </message>
-        <message>
             <source>The crash reporter isn't installed on this computer.</source>
             <translation>Kraschrapportören är inte installerad på den här datorn.</translation>
         </message>
         <message>
             <source>Location for weather and maps</source>
             <translation>Plats för väder och kartor</translation>
-        </message>
-        <message>
-            <source>On. Apps must still ask you before using it. Choose which in Settings, Privacy and security.</source>
-            <translation>På. Appar måste fortfarande fråga dig innan de använder den. Välj vilka i Inställningar, Sekretess och säkerhet.</translation>
-        </message>
-        <message>
-            <source>Off. This computer has no location service, so no app can find out where you are.</source>
-            <translation>Av. Den här datorn har ingen platstjänst, så ingen app kan ta reda på var du är.</translation>
-        </message>
-        <message>
-            <source>Search the web from Start</source>
-            <translation>Sök på webben från Start</translation>
-        </message>
-        <message>
-            <source>Start searches this computer only. Nothing you type in Start leaves it.</source>
-            <translation>Start söker bara på den här datorn. Inget du skriver i Start lämnar den.</translation>
         </message>
         <message>
             <source>Back</source>
@@ -717,29 +721,37 @@
             <source>Continue</source>
             <translation>Fortsätt</translation>
         </message>
+        <message>
+            <source>Everything that could leave this PC, in plain English. Change any of it later in Settings.</source>
+            <translation>Allt som kan lämna den här datorn, i klartext. Du kan ändra allt senare i Inställningar.</translation>
+        </message>
+        <message>
+            <source>Signing you in.</source>
+            <translation>Loggar in dig.</translation>
+        </message>
+        <message>
+            <source>Only when an app crashes, with nothing personal in it.</source>
+            <translation>Bara när en app kraschar, utan något personligt i rapporten.</translation>
+        </message>
+        <message>
+            <source>Apps must still ask you before using it.</source>
+            <translation>Appar måste ändå fråga dig innan de använder den.</translation>
+        </message>
+        <message>
+            <source>The location service isn't installed on this computer.</source>
+            <translation>Platstjänsten är inte installerad på den här datorn.</translation>
+        </message>
+        <message>
+            <source>Start searches this PC only</source>
+            <translation>Start söker bara på den här datorn</translation>
+        </message>
+        <message>
+            <source>Nothing you type in Start leaves it.</source>
+            <translation>Inget du skriver i Start lämnar den.</translation>
+        </message>
     </context>
     <context>
         <name>RegionStep</name>
-        <message>
-            <source>Region and language</source>
-            <translation>Region och språk</translation>
-        </message>
-        <message>
-            <source>We picked these from the installer. Check they look right; you can change them later in Settings.</source>
-            <translation>Vi valde dessa från installationsprogrammet. Kontrollera att de ser rätt ut. Du kan ändra dem senare i Inställningar.</translation>
-        </message>
-        <message>
-            <source>Takes about 5 minutes. You can change everything later.</source>
-            <translation>Tar cirka 5 minuter. Du kan ändra allt senare.</translation>
-        </message>
-        <message>
-            <source>Display language</source>
-            <translation>Visningsspråk</translation>
-        </message>
-        <message>
-            <source>Used for local content, like the Store and weather</source>
-            <translation>Används för lokalt innehåll, som Store och väder</translation>
-        </message>
         <message>
             <source>Time zone</source>
             <translation>Tidszon</translation>
@@ -777,20 +789,8 @@
             <translation>Tid</translation>
         </message>
         <message>
-            <source>Numbers</source>
-            <translation>Tal</translation>
-        </message>
-        <message>
-            <source>Currency</source>
-            <translation>Valuta</translation>
-        </message>
-        <message>
             <source>Measurements</source>
             <translation>Måttenheter</translation>
-        </message>
-        <message>
-            <source>Change formats</source>
-            <translation>Ändra format</translation>
         </message>
         <message>
             <source>Formats</source>
@@ -805,52 +805,36 @@
             <translation>Fortsätt</translation>
         </message>
         <message>
-            <source>Search languages</source>
-            <translation>Sök språk</translation>
-        </message>
-        <message>
             <source>Search by city or country</source>
             <translation>Sök efter stad eller land</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>Region och tid</translation>
+        </message>
+        <message>
+            <source>Picked from your language. Check they look right.</source>
+            <translation>Valt utifrån ditt språk. Kontrollera att det stämmer.</translation>
+        </message>
+        <message>
+            <source>About 3 minutes. You can change everything later.</source>
+            <translation>Ungefär 3 minuter. Du kan ändra allt senare.</translation>
+        </message>
+        <message>
+            <source>Search by language or country</source>
+            <translation>Sök efter språk eller land</translation>
+        </message>
+        <message>
+            <source>Dates, numbers, money and measurements.</source>
+            <translation>Datum, tal, pengar och mått.</translation>
+        </message>
+        <message>
+            <source>Money</source>
+            <translation>Pengar</translation>
         </message>
     </context>
     <context>
         <name>Sidebar</name>
-        <message>
-            <source>Welcome</source>
-            <translation>Välkommen</translation>
-        </message>
-        <message>
-            <source>Make it feel like home</source>
-            <translation>Gör det hemtrevligt</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>Ta med dina filer</translation>
-        </message>
-        <message>
-            <source>Your privacy</source>
-            <translation>Din sekretess</translation>
-        </message>
-        <message>
-            <source>Apps to get started</source>
-            <translation>Appar att komma igång med</translation>
-        </message>
-        <message>
-            <source>Setup steps</source>
-            <translation>Installationssteg</translation>
-        </message>
-        <message>
-            <source>%1, done</source>
-            <translation>%1, klart</translation>
-        </message>
-        <message>
-            <source>%1, current step</source>
-            <translation>%1, aktuellt steg</translation>
-        </message>
-        <message>
-            <source>You can change all of this later in Settings &gt; Personalisation.</source>
-            <translation>Du kan ändra allt det här senare i Inställningar &gt; Anpassning.</translation>
-        </message>
         <message>
             <source>Set up later</source>
             <translation>Ställ in senare</translation>
@@ -880,10 +864,6 @@
         <message>
             <source>Connect to Wi-Fi</source>
             <translation>Anslut till Wi-Fi</translation>
-        </message>
-        <message>
-            <source>Wild OS needs the internet to fetch security updates and set up Windows programs.</source>
-            <translation>Wild OS behöver internet för att hämta säkerhetsuppdateringar och ställa in Windows-program.</translation>
         </message>
         <message>
             <source>You can skip this and connect later.</source>
@@ -974,10 +954,6 @@
             <translation>Du är ansluten med en nätverkskabel.</translation>
         </message>
         <message>
-            <source>Using a network cable? You are already connected.</source>
-            <translation>Använder du en nätverkskabel? Du är redan ansluten.</translation>
-        </message>
-        <message>
             <source>The online service didn't answer. You can change the time zone in Settings.</source>
             <translation>Onlinetjänsten svarade inte. Du kan ändra tidszonen i Inställningar.</translation>
         </message>
@@ -1028,6 +1004,26 @@
         <message>
             <source>That couldn't be saved. Wild OS asks again once you're signed in.</source>
             <translation>Det kunde inte sparas. Wild OS frågar igen när du har loggat in.</translation>
+        </message>
+        <message>
+            <source>Wild OS uses the internet for security updates and to finish the things you chose.</source>
+            <translation>Wild OS använder internet för säkerhetsuppdateringar och för att slutföra det du har valt.</translation>
+        </message>
+        <message>
+            <source>Secured</source>
+            <translation>Säkrat</translation>
+        </message>
+        <message>
+            <source>Join</source>
+            <translation>Anslut</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Lägg till</translation>
+        </message>
+        <message>
+            <source>Using a network cable? This step is skipped when you are already online.</source>
+            <translation>Använder du en nätverkskabel? Det här steget hoppas över när du redan är online.</translation>
         </message>
     </context>
     <context>
@@ -1140,10 +1136,6 @@
             <translation>Windows på den här datorn är krypterat med BitLocker, så Wild OS kan inte läsa dina filer från det. Kopiera dem till ett USB-minne från Windows i stället.</translation>
         </message>
         <message>
-            <source>There's no Windows on this computer, so there's nothing to copy. If your files are on a USB drive, open Files after setup.</source>
-            <translation>Det finns inget Windows på den här datorn, så det finns inget att kopiera. Om dina filer finns på ett USB-minne, öppna Filer efter installationen.</translation>
-        </message>
-        <message>
             <source>Not found</source>
             <translation>Hittades inte</translation>
         </message>
@@ -1214,6 +1206,14 @@
         <message>
             <source>Copying %1, %2. You can start using Wild OS while it runs.</source>
             <translation>Kopierar %1, %2. Du kan börja använda Wild OS medan det pågår.</translation>
+        </message>
+        <message>
+            <source>There is no Windows on this PC to copy from. You can copy from a USB drive or another disk.</source>
+            <translation>Det finns inget Windows på den här datorn att kopiera från. Du kan kopiera från ett USB-minne eller en annan disk.</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>Tom</translation>
         </message>
     </context>
     <context>

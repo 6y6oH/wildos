@@ -1,5 +1,6 @@
 #include "firstboot.h"
 
+#include <QBuffer>
 #include <QCoreApplication>
 #include <QDBusConnection>
 #include <QDBusMessage>
@@ -8,14 +9,18 @@
 #include <QDateTime>
 #include <QDir>
 #include <QFile>
+#include <QFontMetricsF>
+#include <QImage>
 #include <QJsonDocument>
 #include <QJsonObject>
 #include <QLocale>
 #include <QNetworkAccessManager>
 #include <QNetworkReply>
+#include <QPainter>
 #include <QRandomGenerator>
 #include <QRegularExpression>
 #include <QSet>
+#include <QTextBoundaryFinder>
 #include <QTimeZone>
 
 #include <algorithm>
@@ -106,6 +111,10 @@ FirstBoot::FirstBoot(QObject *parent)
     for (int i = 0; i < 7; ++i) {
         m_computerName += QLatin1Char(alphabet[QRandomGenerator::system()->bounded(int(sizeof(alphabet) - 1))]);
     }
+
+    m_diskPause.setInterval(700);
+    m_diskPause.setSingleShot(true);
+    connect(&m_diskPause, &QTimer::timeout, this, &FirstBoot::askDisk);
 
     // The preview shows the time now, in the chosen zone.
     m_clock.setInterval(15000);
@@ -270,6 +279,7 @@ QVariantMap FirstBoot::preview() const
         measurement = tr("Metric");
     }
     return {
+        {QStringLiteral("shortDate"), locale.toString(now.date(), QLocale::ShortFormat)},
         {QStringLiteral("date"), locale.toString(now.date(), QLocale::LongFormat) + QStringLiteral(" · ") + locale.toString(now.date(), QLocale::ShortFormat)},
         {QStringLiteral("time"), locale.toString(now.time(), QLocale::ShortFormat)},
         {QStringLiteral("numbers"), locale.toString(1234.56, 'f', 2)},
@@ -354,18 +364,98 @@ bool FirstBoot::encrypted() const
     return QFile::exists(QStringLiteral("/etc/wildos/encrypted"));
 }
 
-QStringList FirstBoot::pictures() const
+QString FirstBoot::initialOf(const QString &name) const
 {
-    QStringList list;
-    if (QFile::exists(QStringLiteral("/usr/share/wildos/avatar-default.png"))) {
-        list << QStringLiteral("/usr/share/wildos/avatar-default.png");
+    // A letter can be several characters, as in Tamil or with an accent
+    // typed on its own.
+    const QString text = name.trimmed();
+    QTextBoundaryFinder finder(QTextBoundaryFinder::Grapheme, text);
+    const qsizetype end = finder.toNextBoundary();
+    return end > 0 ? QLocale(m_language.section(QLatin1Char('.'), 0, 0)).toUpper(text.left(end)) : QString();
+}
+
+QString FirstBoot::initialPicture(const QString &initial, const QColor &colour, const QString &family) const
+{
+    constexpr int size = 256;
+    QImage image(size, size, QImage::Format_RGB32);
+    image.fill(colour);
+    if (!initial.isEmpty()) {
+        QPainter painter(&image);
+        painter.setRenderHint(QPainter::TextAntialiasing);
+        QFont font(family);
+        font.setPixelSize(116);
+        font.setWeight(QFont::Medium);
+        // Centred on the letter's own ink, or a letter with no tail sits high.
+        const QRectF ink = QFontMetricsF(font).tightBoundingRect(initial);
+        painter.setFont(font);
+        painter.setPen(QColor(QStringLiteral("#0f1530")));
+        painter.drawText(QPointF(size / 2.0 - ink.center().x(), size / 2.0 - ink.center().y()), initial);
     }
-    const QDir photos(QStringLiteral("/usr/share/plasma/avatars/photos"));
-    const auto names = photos.entryList({QStringLiteral("*.png")}, QDir::Files, QDir::Name);
-    for (const QString &name : names) {
-        list << photos.filePath(name);
+    QByteArray png;
+    QBuffer buffer(&png);
+    buffer.open(QIODevice::WriteOnly);
+    image.save(&buffer, "PNG");
+    return QStringLiteral("data:image/png;base64,") + QString::fromLatin1(png.toBase64());
+}
+
+void FirstBoot::setDiskCheck(const QString &result, const QString &error)
+{
+    if (result == m_diskCheck && error == m_diskCheckError) {
+        return;
     }
-    return list;
+    m_diskCheck = result;
+    m_diskCheckError = error;
+    Q_EMIT diskCheckChanged();
+}
+
+void FirstBoot::checkDiskPassword(const QString &password)
+{
+    if (password == m_diskTyped && !m_diskCheck.isEmpty()) {
+        return;
+    }
+    m_diskTyped = password;
+    m_diskPause.stop();
+    if (password.isEmpty()) {
+        setDiskCheck({});
+        return;
+    }
+    setDiskCheck(QStringLiteral("checking"));
+    m_diskPause.start();
+}
+
+// One question at a time: each takes the disk a second or more on purpose,
+// and only the answer for what is in the field now is worth having.
+void FirstBoot::askDisk()
+{
+    if (m_diskAsking || m_diskTyped.isEmpty()) {
+        return;
+    }
+    m_diskAsking = true;
+    const QString asked = m_diskTyped;
+    QDBusMessage call = setupCall(QStringLiteral("CheckDiskPassword"));
+    call << asked;
+    auto *watcher = new QDBusPendingCallWatcher(QDBusConnection::systemBus().asyncCall(call, 120000), this);
+    connect(watcher, &QDBusPendingCallWatcher::finished, this, [this, watcher, asked] {
+        watcher->deleteLater();
+        m_diskAsking = false;
+        if (asked != m_diskTyped) {
+            if (!m_diskPause.isActive()) {
+                askDisk();
+            }
+            return;
+        }
+        const QDBusPendingReply<bool> reply = *watcher;
+        if (reply.isError()) {
+            setDiskCheck(QStringLiteral("failed"), errorText(reply.error()));
+        } else {
+            setDiskCheck(reply.value() ? QStringLiteral("right") : QStringLiteral("wrong"));
+        }
+    });
+}
+
+bool FirstBoot::busy() const
+{
+    return m_state == QLatin1String("creating") || m_state == QLatin1String("finishing") || m_state == QLatin1String("signing-in");
 }
 
 bool FirstBoot::validComputerName(const QString &name) const
@@ -385,7 +475,7 @@ void FirstBoot::setState(const QString &state, const QString &error)
 void FirstBoot::createAccount(const QString &realName, const QString &computerName, const QString &password, bool autoLogin, const QString &hint,
                               const QString &picture)
 {
-    if (m_state == QLatin1String("creating") || m_state == QLatin1String("finishing") || m_state == QLatin1String("signing-in")) {
+    if (busy()) {
         return;
     }
     QDBusMessage call = setupCall(QStringLiteral("CreateAccount"));
@@ -395,11 +485,21 @@ void FirstBoot::createAccount(const QString &realName, const QString &computerNa
 
 void FirstBoot::createAccountWithoutPassword(const QString &realName, const QString &computerName, bool autoLogin, const QString &picture)
 {
-    if (m_state == QLatin1String("creating") || m_state == QLatin1String("finishing") || m_state == QLatin1String("signing-in")) {
+    if (busy()) {
         return;
     }
     QDBusMessage call = setupCall(QStringLiteral("CreateAccountWithoutPassword"));
     call << realName.simplified() << computerName << autoLogin << picture;
+    makeAccount(call, realName);
+}
+
+void FirstBoot::createAccountWithDiskPassword(const QString &realName, const QString &computerName, const QString &password, const QString &picture)
+{
+    if (busy()) {
+        return;
+    }
+    QDBusMessage call = setupCall(QStringLiteral("CreateAccountWithDiskPassword"));
+    call << realName.simplified() << password << computerName << picture;
     makeAccount(call, realName);
 }
 

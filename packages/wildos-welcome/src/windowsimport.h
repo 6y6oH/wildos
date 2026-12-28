@@ -27,6 +27,8 @@ class WindowsImport : public QObject
     Q_PROPERTY(bool started READ started NOTIFY startedChanged)
     // In the setup session the copy is planned, and runs once the new
     // account has signed in.
+    // Whether the last look took in every drive, not only Windows ones.
+    Q_PROPERTY(bool everyDrive READ everyDrive NOTIFY stateChanged)
     Q_PROPERTY(bool planning READ planning CONSTANT)
     // The open Windows drive and the chosen user folder on it, for step 7.
     Q_PROPERTY(QString windowsRoot READ windowsRoot NOTIFY currentChanged)
@@ -50,6 +52,9 @@ public:
         int drive = -1;
         QString user;
         QString home;
+        // A USB drive or another disk with no Windows on it: its own
+        // folders are offered instead of a person's.
+        bool plain = false;
     };
 
     QString state() const { return m_state; }
@@ -62,6 +67,7 @@ public:
     qint64 freeBytes() const;
     bool started() const { return m_started; }
     bool planning() const;
+    bool everyDrive() const { return m_everyDrive; }
     QString windowsRoot() const;
     QString userHome() const;
     // Called from QML when setup finishes; without Q_INVOKABLE that call
@@ -69,6 +75,8 @@ public:
     Q_INVOKABLE QVariantMap plan() const { return m_plan; }
 
     Q_INVOKABLE void scan();
+    /* The same, with every other drive that has folders on it. */
+    Q_INVOKABLE void lookForDrives();
     Q_INVOKABLE void choose(int index);
     Q_INVOKABLE void setChecked(const QString &key, bool checked);
     Q_INVOKABLE bool start();
@@ -90,6 +98,8 @@ private:
     void inspect(int driveIndex);
     void finishScan();
     void buildFolders();
+    void buildPlainFolders();
+    void measure(int row);
     void unmount(const Drive &drive);
     QJsonObject job() const;
 
@@ -103,6 +113,7 @@ private:
     int m_pendingSizes = 0;
     int m_generation = 0;
     bool m_started = false;
+    bool m_everyDrive = false;
     bool m_sawBitLocker = false;
     QString m_mountError;
     QVariantMap m_plan;

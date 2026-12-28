@@ -8,24 +8,12 @@
             <translation>Создайте учётную запись</translation>
         </message>
         <message>
-            <source>This account lives on this computer only. Wild OS never asks you to sign in online.</source>
-            <translation>Эта учётная запись существует только на этом компьютере. Wild OS никогда не просит вас входить в сеть.</translation>
-        </message>
-        <message>
             <source>Creating your account.</source>
             <translation>Создание вашей учётной записи.</translation>
         </message>
         <message>
             <source>The hint can't contain the password itself.</source>
             <translation>Подсказка не может содержать сам пароль.</translation>
-        </message>
-        <message>
-            <source>This is also the password for installing software and changing settings.</source>
-            <translation>Это также пароль для установки программ и изменения параметров.</translation>
-        </message>
-        <message>
-            <source>Choose picture</source>
-            <translation>Выбрать изображение</translation>
         </message>
         <message>
             <source>Your name</source>
@@ -84,18 +72,6 @@
             <translation>Необязательно</translation>
         </message>
         <message>
-            <source>Choose a picture</source>
-            <translation>Выбрать изображение</translation>
-        </message>
-        <message>
-            <source>You can use one of your own photos later, in Settings &gt; Accounts.</source>
-            <translation>Позже вы можете использовать одну из своих фотографий в разделе «Параметры» &gt; «Учётные записи».</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <translation>Закрыть</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>Назад</translation>
         </message>
@@ -114,6 +90,50 @@
         <message>
             <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
             <translation>Автоматический вход безопаснее. Задайте здесь пароль, а затем включите его в разделе Параметры &gt; Учётные записи &gt; Варианты входа.</translation>
+        </message>
+        <message>
+            <source>It lives on this PC only. Wild OS never asks you to sign in online.</source>
+            <translation>Она хранится только на этом компьютере. Wild OS никогда не просит входить через Интернет.</translation>
+        </message>
+        <message>
+            <source>You can add your own photo later in Settings, under Accounts.</source>
+            <translation>Своё фото можно добавить позже в «Параметрах», в разделе «Учётные записи».</translation>
+        </message>
+        <message>
+            <source>Use one password for everything</source>
+            <translation>Один пароль для всего</translation>
+        </message>
+        <message>
+            <source>The same password unlocks the disk, signs you in and installs software.</source>
+            <translation>Один и тот же пароль разблокирует диск, служит для входа и установки программ.</translation>
+        </message>
+        <message>
+            <source>The disk keeps its own password. You choose a second one for this account.</source>
+            <translation>У диска остаётся свой пароль. Для этой учётной записи вы выберете второй.</translation>
+        </message>
+        <message>
+            <source>Your disk password</source>
+            <translation>Ваш пароль диска</translation>
+        </message>
+        <message>
+            <source>That's right</source>
+            <translation>Всё верно</translation>
+        </message>
+        <message>
+            <source>That is not the disk password yet</source>
+            <translation>Пока не совпадает с паролем диска</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Проверка</translation>
+        </message>
+        <message>
+            <source>Type it once more to use it for this account too.</source>
+            <translation>Введите его ещё раз, чтобы использовать и для этой учётной записи.</translation>
+        </message>
+        <message>
+            <source>Also used to install software and change settings.</source>
+            <translation>Также нужен для установки программ и изменения параметров.</translation>
         </message>
     </context>
     <context>
@@ -265,36 +285,12 @@
             <translation>Перенесите свои файлы</translation>
         </message>
         <message>
-            <source>We found Windows on this computer. Choose what to copy into Wild OS. Nothing is removed from Windows.</source>
-            <translation>Мы нашли Windows на этом компьютере. Выберите, что скопировать в Wild OS. Из Windows ничего не удаляется.</translation>
-        </message>
-        <message>
-            <source>Looking for Windows on this computer. Nothing on it will be changed.</source>
-            <translation>Поиск Windows на этом компьютере. Ничего на нём не будет изменено.</translation>
-        </message>
-        <message>
             <source>Copy your documents, photos and music from Windows. Nothing is removed from Windows.</source>
             <translation>Скопируйте свои документы, фото и музыку из Windows. Из Windows ничего не удаляется.</translation>
         </message>
         <message>
-            <source>Copies in the background once you're signed in. You'll get a notification when it's done.</source>
-            <translation>Копируется в фоновом режиме после входа. По завершении вы получите уведомление.</translation>
-        </message>
-        <message>
-            <source>Copying in the background. You'll get a notification when it's done.</source>
-            <translation>Копируется в фоновом режиме. По завершении вы получите уведомление.</translation>
-        </message>
-        <message>
             <source>Working out how much there is to copy.</source>
             <translation>Подсчёт объёма для копирования.</translation>
-        </message>
-        <message>
-            <source>That's more than the %1 free on this computer. Untick something to make room.</source>
-            <translation>Это больше, чем свободно на этом компьютере (%1). Снимите отметку с чего-нибудь, чтобы освободить место.</translation>
-        </message>
-        <message>
-            <source>Looking for Windows</source>
-            <translation>Поиск Windows</translation>
         </message>
         <message>
             <source>Windows is locked</source>
@@ -303,10 +299,6 @@
         <message>
             <source>Windows can't be read right now</source>
             <translation>Windows сейчас нельзя прочитать</translation>
-        </message>
-        <message>
-            <source>No Windows found</source>
-            <translation>Windows не найдена</translation>
         </message>
         <message>
             <source>This takes a few seconds.</source>
@@ -329,16 +321,8 @@
             <translation>Измерение</translation>
         </message>
         <message>
-            <source>Skip</source>
-            <translation>Пропустить</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>Назад</translation>
-        </message>
-        <message>
-            <source>Copy and continue</source>
-            <translation>Скопировать и продолжить</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -347,6 +331,50 @@
         <message>
             <source>%1, user folder "%2"</source>
             <translation>%1, папка пользователя «%2»</translation>
+        </message>
+        <message>
+            <source>Choose what to copy. Nothing is removed from the drive.</source>
+            <translation>Выберите, что скопировать. С диска ничего не удаляется.</translation>
+        </message>
+        <message>
+            <source>We found Windows on this PC. Choose what to copy. Nothing is removed from Windows.</source>
+            <translation>На этом компьютере найдена Windows. Выберите, что скопировать. Из Windows ничего не удаляется.</translation>
+        </message>
+        <message>
+            <source>That's more than the %1 free on this computer. Turn something off to make room.</source>
+            <translation>Это больше, чем %1, свободные на этом компьютере. Отключите что-нибудь, чтобы хватило места.</translation>
+        </message>
+        <message>
+            <source>Looking for drives</source>
+            <translation>Поиск дисков</translation>
+        </message>
+        <message>
+            <source>Choose a drive</source>
+            <translation>Выберите диск</translation>
+        </message>
+        <message>
+            <source>No drive with folders on it was found. Plug one in and look again.</source>
+            <translation>Диски с папками не найдены. Подключите диск и повторите поиск.</translation>
+        </message>
+        <message>
+            <source>Plug it in, then pick the folders to copy.</source>
+            <translation>Подключите его и выберите папки для копирования.</translation>
+        </message>
+        <message>
+            <source>Look for drives</source>
+            <translation>Найти диски</translation>
+        </message>
+        <message>
+            <source>Copies in the background once you are signed in. You get a notification when it is done.</source>
+            <translation>Копирование пройдёт в фоновом режиме после входа. Когда оно завершится, вы получите уведомление.</translation>
+        </message>
+        <message>
+            <source>Copying in the background. You get a notification when it is done.</source>
+            <translation>Идёт копирование в фоновом режиме. Когда оно завершится, вы получите уведомление.</translation>
+        </message>
+        <message>
+            <source>Copies in the background. You get a notification when it is done.</source>
+            <translation>Копирование идёт в фоновом режиме. Когда оно завершится, вы получите уведомление.</translation>
         </message>
     </context>
     <context>
@@ -378,14 +406,6 @@
     </context>
     <context>
         <name>FirstRun</name>
-        <message>
-            <source>Your files weren't copied from Windows</source>
-            <translation>Ваши файлы не были скопированы из Windows</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
-            <translation>Wild OS не удалось снова открыть диск Windows. Скопируйте их с помощью «Файлов»; в Windows ничего не изменено.</translation>
-        </message>
         <message>
             <source>Windows mode's background service didn't answer.</source>
             <translation>Фоновая служба режима Windows не ответила.</translation>
@@ -450,44 +470,20 @@
             <source>the download stopped.</source>
             <translation>скачивание остановилось.</translation>
         </message>
+        <message>
+            <source>Your files weren't copied</source>
+            <translation>Ваши файлы не скопированы</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open that drive again. Copy them with Files instead. Nothing on it was changed.</source>
+            <translation>Wild OS не удалось снова открыть этот диск. Скопируйте файлы через Проводник. На диске ничего не изменилось.</translation>
+        </message>
     </context>
     <context>
         <name>HomeStep</name>
         <message>
-            <source>Make it feel like home</source>
-            <translation>Сделайте систему своей</translation>
-        </message>
-        <message>
-            <source>Coming from Windows? Pick the layout you're used to.</source>
-            <translation>Переходите с Windows? Выберите привычное расположение.</translation>
-        </message>
-        <message>
-            <source>Taskbar</source>
-            <translation>Панель задач</translation>
-        </message>
-        <message>
-            <source>Taskbar layout</source>
-            <translation>Расположение панели задач</translation>
-        </message>
-        <message>
             <source>Centred</source>
             <translation>По центру</translation>
-        </message>
-        <message>
-            <source>Like Windows 11</source>
-            <translation>Как в Windows 11</translation>
-        </message>
-        <message>
-            <source>Left-aligned</source>
-            <translation>По левому краю</translation>
-        </message>
-        <message>
-            <source>Like Windows 10</source>
-            <translation>Как в Windows 10</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
-            <translation>Wild OS не удалось получить доступ к панели задач, поэтому её расположение сейчас нельзя изменить. Вы можете изменить его позже в разделе «Параметры» &gt; «Персонализация» &gt; «Панель задач».</translation>
         </message>
         <message>
             <source>Appearance</source>
@@ -530,10 +526,6 @@
             <translation>Закреплена</translation>
         </message>
         <message>
-            <source>Along the edge of the screen, like Windows</source>
-            <translation>Вдоль края экрана, как в Windows</translation>
-        </message>
-        <message>
             <source>Floating</source>
             <translation>Плавающая</translation>
         </message>
@@ -541,13 +533,53 @@
             <source>Rounded panels just above the edge</source>
             <translation>Скруглённые панели чуть выше края</translation>
         </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>Настройте под себя</translation>
+        </message>
+        <message>
+            <source>Every change shows straight away, here and on the desktop behind.</source>
+            <translation>Каждое изменение сразу видно и здесь, и на рабочем столе позади.</translation>
+        </message>
+        <message>
+            <source>More of this is in Settings under Personalisation.</source>
+            <translation>Другие настройки находятся в «Параметрах», в разделе «Персонализация».</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't reach the taskbar, so where its icons sit can't be changed right now. It is in Settings under Personalisation.</source>
+            <translation>Wild OS не удалось связаться с панелью задач, поэтому сейчас нельзя изменить расположение её значков. Это можно сделать в «Параметрах», в разделе «Персонализация».</translation>
+        </message>
+        <message>
+            <source>A preview of your desktop</source>
+            <translation>Предварительный просмотр рабочего стола</translation>
+        </message>
+        <message>
+            <source>Taskbar icons</source>
+            <translation>Значки панели задач</translation>
+        </message>
+        <message>
+            <source>On the left, like Windows 10</source>
+            <translation>Слева, как в Windows 10</translation>
+        </message>
+        <message>
+            <source>In the middle, like Windows 11</source>
+            <translation>По центру, как в Windows 11</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>Слева</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen</source>
+            <translation>Вдоль края экрана</translation>
+        </message>
+        <message>
+            <source>Light by day and dark after sunset</source>
+            <translation>Светлая днём и тёмная после заката</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
-        <message>
-            <source>Region and language</source>
-            <translation>Регион и язык</translation>
-        </message>
         <message>
             <source>Wi-Fi</source>
             <translation>Wi-Fi</translation>
@@ -557,28 +589,36 @@
             <translation>Ваша учётная запись</translation>
         </message>
         <message>
-            <source>Make it feel like home</source>
-            <translation>Сделайте систему своей</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>Перенесите свои файлы</translation>
-        </message>
-        <message>
             <source>Your privacy</source>
             <translation>Ваша конфиденциальность</translation>
         </message>
         <message>
-            <source>Your Windows programs</source>
-            <translation>Ваши программы Windows</translation>
-        </message>
-        <message>
-            <source>Welcome to Wild OS</source>
-            <translation>Добро пожаловать в Wild OS</translation>
-        </message>
-        <message>
             <source>Wild OS could not finish setting up. Restart the computer to try again.</source>
             <translation>Wild OS не удалось завершить настройку. Перезагрузите компьютер и повторите попытку.</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>Регион и время</translation>
+        </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>Настройте под себя</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>Ваши файлы</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Программы Windows</translation>
+        </message>
+        <message>
+            <source>Welcome</source>
+            <translation>Приветствие</translation>
+        </message>
+        <message>
+            <source>Set up Wild OS</source>
+            <translation>Настройка Wild OS</translation>
         </message>
     </context>
     <context>
@@ -638,16 +678,8 @@
             <translation>Ваша конфиденциальность</translation>
         </message>
         <message>
-            <source>Here is everything that could leave this computer, in plain English. Change any of it later in Settings.</source>
-            <translation>Вот всё, что может покинуть этот компьютер, простыми словами. Любое из этого можно изменить позже в «Параметрах».</translation>
-        </message>
-        <message>
             <source>No account, no advertising ID, no tracking</source>
             <translation>Без учётной записи, без рекламного идентификатора, без отслеживания</translation>
-        </message>
-        <message>
-            <source>Everything below starts off unless it is needed to keep you safe.</source>
-            <translation>Всё ниже изначально отключено, если только это не нужно для вашей безопасности.</translation>
         </message>
         <message>
             <source>Check for security updates</source>
@@ -656,14 +688,6 @@
         <message>
             <source>Checks for fixes once a day. Nothing about you is sent.</source>
             <translation>Проверяет исправления раз в день. Ничего о вас не отправляется.</translation>
-        </message>
-        <message>
-            <source>On</source>
-            <translation>Вкл.</translation>
-        </message>
-        <message>
-            <source>Off</source>
-            <translation>Откл.</translation>
         </message>
         <message>
             <source>Saving your last change</source>
@@ -678,32 +702,12 @@
             <translation>Отправлять отчёты о сбоях</translation>
         </message>
         <message>
-            <source>Helps fix bugs. Sent only when an app crashes, with nothing personal in it.</source>
-            <translation>Помогает исправлять ошибки. Отправляются только при сбое приложения и не содержат личных данных.</translation>
-        </message>
-        <message>
             <source>The crash reporter isn't installed on this computer.</source>
             <translation>Средство отчётов о сбоях не установлено на этом компьютере.</translation>
         </message>
         <message>
             <source>Location for weather and maps</source>
             <translation>Расположение для погоды и карт</translation>
-        </message>
-        <message>
-            <source>On. Apps must still ask you before using it. Choose which in Settings, Privacy and security.</source>
-            <translation>Включено. Приложения всё равно должны спросить вас, прежде чем его использовать. Выберите, какие, в «Параметрах», в разделе «Конфиденциальность и защита».</translation>
-        </message>
-        <message>
-            <source>Off. This computer has no location service, so no app can find out where you are.</source>
-            <translation>Отключено. На этом компьютере нет службы определения расположения, поэтому ни одно приложение не может узнать, где вы находитесь.</translation>
-        </message>
-        <message>
-            <source>Search the web from Start</source>
-            <translation>Искать в Интернете из меню «Пуск»</translation>
-        </message>
-        <message>
-            <source>Start searches this computer only. Nothing you type in Start leaves it.</source>
-            <translation>Меню «Пуск» ищет только на этом компьютере. Ничто из введённого в нём его не покидает.</translation>
         </message>
         <message>
             <source>Back</source>
@@ -717,29 +721,37 @@
             <source>Continue</source>
             <translation>Продолжить</translation>
         </message>
+        <message>
+            <source>Everything that could leave this PC, in plain English. Change any of it later in Settings.</source>
+            <translation>Всё, что может покинуть этот компьютер, простыми словами. Любой пункт можно позже изменить в «Параметрах».</translation>
+        </message>
+        <message>
+            <source>Signing you in.</source>
+            <translation>Выполняется вход.</translation>
+        </message>
+        <message>
+            <source>Only when an app crashes, with nothing personal in it.</source>
+            <translation>Только при сбое приложения и без личных данных.</translation>
+        </message>
+        <message>
+            <source>Apps must still ask you before using it.</source>
+            <translation>Приложения всё равно должны спрашивать у вас разрешение на его использование.</translation>
+        </message>
+        <message>
+            <source>The location service isn't installed on this computer.</source>
+            <translation>Служба определения местоположения не установлена на этом компьютере.</translation>
+        </message>
+        <message>
+            <source>Start searches this PC only</source>
+            <translation>«Пуск» ищет только на этом компьютере</translation>
+        </message>
+        <message>
+            <source>Nothing you type in Start leaves it.</source>
+            <translation>То, что вы вводите в «Пуске», не покидает компьютер.</translation>
+        </message>
     </context>
     <context>
         <name>RegionStep</name>
-        <message>
-            <source>Region and language</source>
-            <translation>Регион и язык</translation>
-        </message>
-        <message>
-            <source>We picked these from the installer. Check they look right; you can change them later in Settings.</source>
-            <translation>Мы выбрали это по данным установщика. Проверьте, всё ли верно; позже вы можете изменить это в «Параметрах».</translation>
-        </message>
-        <message>
-            <source>Takes about 5 minutes. You can change everything later.</source>
-            <translation>Занимает около 5 минут. Всё можно изменить позже.</translation>
-        </message>
-        <message>
-            <source>Display language</source>
-            <translation>Язык интерфейса</translation>
-        </message>
-        <message>
-            <source>Used for local content, like the Store and weather</source>
-            <translation>Используется для местного содержимого, например в Store и погоде</translation>
-        </message>
         <message>
             <source>Time zone</source>
             <translation>Часовой пояс</translation>
@@ -777,20 +789,8 @@
             <translation>Время</translation>
         </message>
         <message>
-            <source>Numbers</source>
-            <translation>Числа</translation>
-        </message>
-        <message>
-            <source>Currency</source>
-            <translation>Валюта</translation>
-        </message>
-        <message>
             <source>Measurements</source>
             <translation>Единицы измерения</translation>
-        </message>
-        <message>
-            <source>Change formats</source>
-            <translation>Изменить форматы</translation>
         </message>
         <message>
             <source>Formats</source>
@@ -805,52 +805,36 @@
             <translation>Продолжить</translation>
         </message>
         <message>
-            <source>Search languages</source>
-            <translation>Поиск языков</translation>
-        </message>
-        <message>
             <source>Search by city or country</source>
             <translation>Поиск по городу или стране</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>Регион и время</translation>
+        </message>
+        <message>
+            <source>Picked from your language. Check they look right.</source>
+            <translation>Выбрано по вашему языку. Проверьте, всё ли верно.</translation>
+        </message>
+        <message>
+            <source>About 3 minutes. You can change everything later.</source>
+            <translation>Около 3 минут. Всё можно изменить позже.</translation>
+        </message>
+        <message>
+            <source>Search by language or country</source>
+            <translation>Поиск по языку или стране</translation>
+        </message>
+        <message>
+            <source>Dates, numbers, money and measurements.</source>
+            <translation>Даты, числа, деньги и единицы измерения.</translation>
+        </message>
+        <message>
+            <source>Money</source>
+            <translation>Денежные суммы</translation>
         </message>
     </context>
     <context>
         <name>Sidebar</name>
-        <message>
-            <source>Welcome</source>
-            <translation>Приветствие</translation>
-        </message>
-        <message>
-            <source>Make it feel like home</source>
-            <translation>Сделайте систему своей</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>Перенесите свои файлы</translation>
-        </message>
-        <message>
-            <source>Your privacy</source>
-            <translation>Ваша конфиденциальность</translation>
-        </message>
-        <message>
-            <source>Apps to get started</source>
-            <translation>Приложения для начала</translation>
-        </message>
-        <message>
-            <source>Setup steps</source>
-            <translation>Шаги настройки</translation>
-        </message>
-        <message>
-            <source>%1, done</source>
-            <translation>%1, готово</translation>
-        </message>
-        <message>
-            <source>%1, current step</source>
-            <translation>%1, текущий шаг</translation>
-        </message>
-        <message>
-            <source>You can change all of this later in Settings &gt; Personalisation.</source>
-            <translation>Всё это можно изменить позже в разделе «Параметры» &gt; «Персонализация».</translation>
-        </message>
         <message>
             <source>Set up later</source>
             <translation>Настроить позже</translation>
@@ -880,10 +864,6 @@
         <message>
             <source>Connect to Wi-Fi</source>
             <translation>Подключитесь к Wi-Fi</translation>
-        </message>
-        <message>
-            <source>Wild OS needs the internet to fetch security updates and set up Windows programs.</source>
-            <translation>Wild OS нужен Интернет, чтобы получать обновления безопасности и настраивать программы Windows.</translation>
         </message>
         <message>
             <source>You can skip this and connect later.</source>
@@ -974,10 +954,6 @@
             <translation>Вы подключены с помощью сетевого кабеля.</translation>
         </message>
         <message>
-            <source>Using a network cable? You are already connected.</source>
-            <translation>Используете сетевой кабель? Вы уже подключены.</translation>
-        </message>
-        <message>
             <source>The online service didn't answer. You can change the time zone in Settings.</source>
             <translation>Сетевая служба не ответила. Вы можете изменить часовой пояс в «Параметрах».</translation>
         </message>
@@ -1028,6 +1004,26 @@
         <message>
             <source>That couldn't be saved. Wild OS asks again once you're signed in.</source>
             <translation>Не удалось сохранить. Wild OS спросит ещё раз, когда вы войдёте в систему.</translation>
+        </message>
+        <message>
+            <source>Wild OS uses the internet for security updates and to finish the things you chose.</source>
+            <translation>Wild OS использует Интернет для обновлений безопасности и чтобы завершить установку того, что вы выбрали.</translation>
+        </message>
+        <message>
+            <source>Secured</source>
+            <translation>Защищено</translation>
+        </message>
+        <message>
+            <source>Join</source>
+            <translation>Присоединиться</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Добавить</translation>
+        </message>
+        <message>
+            <source>Using a network cable? This step is skipped when you are already online.</source>
+            <translation>Используете сетевой кабель? Если вы уже подключены к Интернету, этот шаг пропускается.</translation>
         </message>
     </context>
     <context>
@@ -1140,10 +1136,6 @@
             <translation>Windows на этом компьютере зашифрована BitLocker, поэтому Wild OS не может прочитать из неё ваши файлы. Вместо этого скопируйте их на USB-накопитель из Windows.</translation>
         </message>
         <message>
-            <source>There's no Windows on this computer, so there's nothing to copy. If your files are on a USB drive, open Files after setup.</source>
-            <translation>На этом компьютере нет Windows, поэтому копировать нечего. Если ваши файлы на USB-накопителе, откройте «Файлы» после настройки.</translation>
-        </message>
-        <message>
             <source>Not found</source>
             <translation>Не найдено</translation>
         </message>
@@ -1214,6 +1206,14 @@
         <message>
             <source>Copying %1, %2. You can start using Wild OS while it runs.</source>
             <translation>Копирование: %1, %2. Вы можете начать пользоваться Wild OS, пока это выполняется.</translation>
+        </message>
+        <message>
+            <source>There is no Windows on this PC to copy from. You can copy from a USB drive or another disk.</source>
+            <translation>На этом компьютере нет Windows, из которой можно скопировать файлы. Можно скопировать их с USB-накопителя или другого диска.</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>Пустые</translation>
         </message>
     </context>
     <context>

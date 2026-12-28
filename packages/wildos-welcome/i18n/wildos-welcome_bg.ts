@@ -8,24 +8,12 @@
             <translation>Създайте своя акаунт</translation>
         </message>
         <message>
-            <source>This account lives on this computer only. Wild OS never asks you to sign in online.</source>
-            <translation>Този акаунт съществува само на този компютър. Wild OS никога не ви моли да влизате онлайн.</translation>
-        </message>
-        <message>
             <source>Creating your account.</source>
             <translation>Създаване на вашия акаунт.</translation>
         </message>
         <message>
             <source>The hint can't contain the password itself.</source>
             <translation>Подсказката не може да съдържа самата парола.</translation>
-        </message>
-        <message>
-            <source>This is also the password for installing software and changing settings.</source>
-            <translation>Това е и паролата за инсталиране на софтуер и промяна на настройки.</translation>
-        </message>
-        <message>
-            <source>Choose picture</source>
-            <translation>Избор на картина</translation>
         </message>
         <message>
             <source>Your name</source>
@@ -84,18 +72,6 @@
             <translation>По желание</translation>
         </message>
         <message>
-            <source>Choose a picture</source>
-            <translation>Изберете изображение</translation>
-        </message>
-        <message>
-            <source>You can use one of your own photos later, in Settings &gt; Accounts.</source>
-            <translation>По-късно можете да използвате своя снимка в Настройки &gt; Акаунти.</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <translation>Затваряне</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>Назад</translation>
         </message>
@@ -114,6 +90,50 @@
         <message>
             <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
             <translation>Автоматичното влизане е по-сигурно. Задайте парола тук и след това го включете от Настройки &gt; Акаунти &gt; Опции за влизане.</translation>
+        </message>
+        <message>
+            <source>It lives on this PC only. Wild OS never asks you to sign in online.</source>
+            <translation>Той съществува само на този компютър. Wild OS никога не иска да влизате онлайн.</translation>
+        </message>
+        <message>
+            <source>You can add your own photo later in Settings, under Accounts.</source>
+            <translation>Можете да добавите своя снимка по-късно в Настройки, под „Акаунти“.</translation>
+        </message>
+        <message>
+            <source>Use one password for everything</source>
+            <translation>Една парола за всичко</translation>
+        </message>
+        <message>
+            <source>The same password unlocks the disk, signs you in and installs software.</source>
+            <translation>Една и съща парола отключва диска, служи за влизане и за инсталиране на софтуер.</translation>
+        </message>
+        <message>
+            <source>The disk keeps its own password. You choose a second one for this account.</source>
+            <translation>Дискът запазва собствената си парола. За този акаунт избирате втора.</translation>
+        </message>
+        <message>
+            <source>Your disk password</source>
+            <translation>Паролата на диска ви</translation>
+        </message>
+        <message>
+            <source>That's right</source>
+            <translation>Точно така</translation>
+        </message>
+        <message>
+            <source>That is not the disk password yet</source>
+            <translation>Още не съвпада с паролата на диска</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Проверка</translation>
+        </message>
+        <message>
+            <source>Type it once more to use it for this account too.</source>
+            <translation>Въведете я още веднъж, за да я използвате и за този акаунт.</translation>
+        </message>
+        <message>
+            <source>Also used to install software and change settings.</source>
+            <translation>Използва се и за инсталиране на софтуер и промяна на настройки.</translation>
         </message>
     </context>
     <context>
@@ -265,36 +285,12 @@
             <translation>Пренесете файловете си</translation>
         </message>
         <message>
-            <source>We found Windows on this computer. Choose what to copy into Wild OS. Nothing is removed from Windows.</source>
-            <translation>Намерихме Windows на този компютър. Изберете какво да се копира в Wild OS. Нищо не се премахва от Windows.</translation>
-        </message>
-        <message>
-            <source>Looking for Windows on this computer. Nothing on it will be changed.</source>
-            <translation>Търсене на Windows на този компютър. Нищо в него няма да бъде променено.</translation>
-        </message>
-        <message>
             <source>Copy your documents, photos and music from Windows. Nothing is removed from Windows.</source>
             <translation>Копирайте документите, снимките и музиката си от Windows. Нищо не се премахва от Windows.</translation>
         </message>
         <message>
-            <source>Copies in the background once you're signed in. You'll get a notification when it's done.</source>
-            <translation>Копира се на заден план, след като влезете. Ще получите известие, когато приключи.</translation>
-        </message>
-        <message>
-            <source>Copying in the background. You'll get a notification when it's done.</source>
-            <translation>Копира се на заден план. Ще получите известие, когато приключи.</translation>
-        </message>
-        <message>
             <source>Working out how much there is to copy.</source>
             <translation>Изчисляване колко има за копиране.</translation>
-        </message>
-        <message>
-            <source>That's more than the %1 free on this computer. Untick something to make room.</source>
-            <translation>Това е повече от свободните %1 на този компютър. Махнете отметката от нещо, за да освободите място.</translation>
-        </message>
-        <message>
-            <source>Looking for Windows</source>
-            <translation>Търсене на Windows</translation>
         </message>
         <message>
             <source>Windows is locked</source>
@@ -303,10 +299,6 @@
         <message>
             <source>Windows can't be read right now</source>
             <translation>Windows не може да бъде прочетен в момента</translation>
-        </message>
-        <message>
-            <source>No Windows found</source>
-            <translation>Не е намерен Windows</translation>
         </message>
         <message>
             <source>This takes a few seconds.</source>
@@ -329,16 +321,8 @@
             <translation>Измерване</translation>
         </message>
         <message>
-            <source>Skip</source>
-            <translation>Пропускане</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>Назад</translation>
-        </message>
-        <message>
-            <source>Copy and continue</source>
-            <translation>Копиране и продължаване</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -347,6 +331,50 @@
         <message>
             <source>%1, user folder "%2"</source>
             <translation>%1, потребителска папка „%2“</translation>
+        </message>
+        <message>
+            <source>Choose what to copy. Nothing is removed from the drive.</source>
+            <translation>Изберете какво да се копира. От устройството не се премахва нищо.</translation>
+        </message>
+        <message>
+            <source>We found Windows on this PC. Choose what to copy. Nothing is removed from Windows.</source>
+            <translation>Намерихме Windows на този компютър. Изберете какво да се копира. От Windows не се премахва нищо.</translation>
+        </message>
+        <message>
+            <source>That's more than the %1 free on this computer. Turn something off to make room.</source>
+            <translation>Това е повече от свободните %1 на този компютър. Изключете нещо, за да се освободи място.</translation>
+        </message>
+        <message>
+            <source>Looking for drives</source>
+            <translation>Търсене на устройства</translation>
+        </message>
+        <message>
+            <source>Choose a drive</source>
+            <translation>Избор на устройство</translation>
+        </message>
+        <message>
+            <source>No drive with folders on it was found. Plug one in and look again.</source>
+            <translation>Не е намерено устройство с папки. Включете едно и потърсете отново.</translation>
+        </message>
+        <message>
+            <source>Plug it in, then pick the folders to copy.</source>
+            <translation>Включете го и изберете папките за копиране.</translation>
+        </message>
+        <message>
+            <source>Look for drives</source>
+            <translation>Търсене на устройства</translation>
+        </message>
+        <message>
+            <source>Copies in the background once you are signed in. You get a notification when it is done.</source>
+            <translation>Копира се във фонов режим, след като влезете. Ще получите известие, когато приключи.</translation>
+        </message>
+        <message>
+            <source>Copying in the background. You get a notification when it is done.</source>
+            <translation>Копира се във фонов режим. Ще получите известие, когато приключи.</translation>
+        </message>
+        <message>
+            <source>Copies in the background. You get a notification when it is done.</source>
+            <translation>Копирането става във фонов режим. Ще получите известие, когато приключи.</translation>
         </message>
     </context>
     <context>
@@ -378,14 +406,6 @@
     </context>
     <context>
         <name>FirstRun</name>
-        <message>
-            <source>Your files weren't copied from Windows</source>
-            <translation>Файловете ви не бяха копирани от Windows</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
-            <translation>Wild OS не можа да отвори отново устройството с Windows. Копирайте ги с Файлове; нищо не беше променено в Windows.</translation>
-        </message>
         <message>
             <source>Windows mode's background service didn't answer.</source>
             <translation>Фоновата услуга на режим Windows не отговори.</translation>
@@ -450,44 +470,20 @@
             <source>the download stopped.</source>
             <translation>изтеглянето спря.</translation>
         </message>
+        <message>
+            <source>Your files weren't copied</source>
+            <translation>Файловете ви не са копирани</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open that drive again. Copy them with Files instead. Nothing on it was changed.</source>
+            <translation>Wild OS не можа да отвори отново това устройство. Копирайте ги с „Файлове“. Нищо на него не е променено.</translation>
+        </message>
     </context>
     <context>
         <name>HomeStep</name>
         <message>
-            <source>Make it feel like home</source>
-            <translation>Направете го да се усеща като у дома</translation>
-        </message>
-        <message>
-            <source>Coming from Windows? Pick the layout you're used to.</source>
-            <translation>Идвате от Windows? Изберете подредбата, към която сте свикнали.</translation>
-        </message>
-        <message>
-            <source>Taskbar</source>
-            <translation>Лента на задачите</translation>
-        </message>
-        <message>
-            <source>Taskbar layout</source>
-            <translation>Подредба на лентата на задачите</translation>
-        </message>
-        <message>
             <source>Centred</source>
             <translation>Центрирана</translation>
-        </message>
-        <message>
-            <source>Like Windows 11</source>
-            <translation>Като Windows 11</translation>
-        </message>
-        <message>
-            <source>Left-aligned</source>
-            <translation>Подравнено вляво</translation>
-        </message>
-        <message>
-            <source>Like Windows 10</source>
-            <translation>Като Windows 10</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
-            <translation>Wild OS не можа да достигне лентата на задачите, така че подредбата ѝ не може да бъде променена в момента. Можете да я промените по-късно в Настройки &gt; Персонализиране &gt; Лента на задачите.</translation>
         </message>
         <message>
             <source>Appearance</source>
@@ -530,10 +526,6 @@
             <translation>Закрепена</translation>
         </message>
         <message>
-            <source>Along the edge of the screen, like Windows</source>
-            <translation>По ръба на екрана, като в Windows</translation>
-        </message>
-        <message>
             <source>Floating</source>
             <translation>Плаваща</translation>
         </message>
@@ -541,13 +533,53 @@
             <source>Rounded panels just above the edge</source>
             <translation>Заоблени панели точно над ръба</translation>
         </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>Направете го свой</translation>
+        </message>
+        <message>
+            <source>Every change shows straight away, here and on the desktop behind.</source>
+            <translation>Всяка промяна се вижда веднага, тук и на работния плот отзад.</translation>
+        </message>
+        <message>
+            <source>More of this is in Settings under Personalisation.</source>
+            <translation>Още от това има в Настройки, под „Персонализиране“.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't reach the taskbar, so where its icons sit can't be changed right now. It is in Settings under Personalisation.</source>
+            <translation>Wild OS не можа да се свърже с лентата на задачите, затова мястото на иконите ѝ не може да се промени в момента. Намира се в Настройки, под „Персонализиране“.</translation>
+        </message>
+        <message>
+            <source>A preview of your desktop</source>
+            <translation>Визуализация на работния плот</translation>
+        </message>
+        <message>
+            <source>Taskbar icons</source>
+            <translation>Икони в лентата на задачите</translation>
+        </message>
+        <message>
+            <source>On the left, like Windows 10</source>
+            <translation>Отляво, както в Windows 10</translation>
+        </message>
+        <message>
+            <source>In the middle, like Windows 11</source>
+            <translation>В средата, както в Windows 11</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>Вляво</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen</source>
+            <translation>По края на екрана</translation>
+        </message>
+        <message>
+            <source>Light by day and dark after sunset</source>
+            <translation>Светла през деня и тъмна след залез</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
-        <message>
-            <source>Region and language</source>
-            <translation>Регион и език</translation>
-        </message>
         <message>
             <source>Wi-Fi</source>
             <translation>Wi-Fi</translation>
@@ -557,28 +589,36 @@
             <translation>Вашият акаунт</translation>
         </message>
         <message>
-            <source>Make it feel like home</source>
-            <translation>Направете го да се усеща като у дома</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>Пренесете файловете си</translation>
-        </message>
-        <message>
             <source>Your privacy</source>
             <translation>Вашата поверителност</translation>
         </message>
         <message>
-            <source>Your Windows programs</source>
-            <translation>Вашите програми за Windows</translation>
-        </message>
-        <message>
-            <source>Welcome to Wild OS</source>
-            <translation>Добре дошли в Wild OS</translation>
-        </message>
-        <message>
             <source>Wild OS could not finish setting up. Restart the computer to try again.</source>
             <translation>Wild OS не можа да завърши настройването. Рестартирайте компютъра, за да опитате отново.</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>Регион и час</translation>
+        </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>Направете го свой</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>Вашите файлове</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Програми за Windows</translation>
+        </message>
+        <message>
+            <source>Welcome</source>
+            <translation>Добре дошли</translation>
+        </message>
+        <message>
+            <source>Set up Wild OS</source>
+            <translation>Настройване на Wild OS</translation>
         </message>
     </context>
     <context>
@@ -638,16 +678,8 @@
             <translation>Вашата поверителност</translation>
         </message>
         <message>
-            <source>Here is everything that could leave this computer, in plain English. Change any of it later in Settings.</source>
-            <translation>Ето всичко, което може да напусне този компютър, на достъпен език. Променете го по-късно в Настройки.</translation>
-        </message>
-        <message>
             <source>No account, no advertising ID, no tracking</source>
             <translation>Без акаунт, без рекламен идентификатор, без проследяване</translation>
-        </message>
-        <message>
-            <source>Everything below starts off unless it is needed to keep you safe.</source>
-            <translation>Всичко по-долу започва изключено, освен ако не е необходимо, за да сте в безопасност.</translation>
         </message>
         <message>
             <source>Check for security updates</source>
@@ -656,14 +688,6 @@
         <message>
             <source>Checks for fixes once a day. Nothing about you is sent.</source>
             <translation>Проверява за поправки веднъж дневно. Нищо за вас не се изпраща.</translation>
-        </message>
-        <message>
-            <source>On</source>
-            <translation>Вкл.</translation>
-        </message>
-        <message>
-            <source>Off</source>
-            <translation>Изкл.</translation>
         </message>
         <message>
             <source>Saving your last change</source>
@@ -678,32 +702,12 @@
             <translation>Изпращане на отчети за сривове</translation>
         </message>
         <message>
-            <source>Helps fix bugs. Sent only when an app crashes, with nothing personal in it.</source>
-            <translation>Помага за поправяне на грешки. Изпраща се само когато приложение се срине, без нищо лично в него.</translation>
-        </message>
-        <message>
             <source>The crash reporter isn't installed on this computer.</source>
             <translation>Съобщаването за сривове не е инсталирано на този компютър.</translation>
         </message>
         <message>
             <source>Location for weather and maps</source>
             <translation>Местоположение за времето и картите</translation>
-        </message>
-        <message>
-            <source>On. Apps must still ask you before using it. Choose which in Settings, Privacy and security.</source>
-            <translation>Включено. Приложенията все пак трябва да ви попитат, преди да го използват. Изберете кои в Настройки, Поверителност и защита.</translation>
-        </message>
-        <message>
-            <source>Off. This computer has no location service, so no app can find out where you are.</source>
-            <translation>Изключено. Този компютър няма услуга за местоположение, така че никое приложение не може да разбере къде сте.</translation>
-        </message>
-        <message>
-            <source>Search the web from Start</source>
-            <translation>Търсене в уеб от Старт</translation>
-        </message>
-        <message>
-            <source>Start searches this computer only. Nothing you type in Start leaves it.</source>
-            <translation>Старт търси само на този компютър. Нищо, което въведете в Старт, не го напуска.</translation>
         </message>
         <message>
             <source>Back</source>
@@ -717,29 +721,37 @@
             <source>Continue</source>
             <translation>Продължаване</translation>
         </message>
+        <message>
+            <source>Everything that could leave this PC, in plain English. Change any of it later in Settings.</source>
+            <translation>Всичко, което може да напусне този компютър, с прости думи. Можете да промените всяко от тях по-късно в Настройки.</translation>
+        </message>
+        <message>
+            <source>Signing you in.</source>
+            <translation>Влизане.</translation>
+        </message>
+        <message>
+            <source>Only when an app crashes, with nothing personal in it.</source>
+            <translation>Само когато приложение се срине, без нищо лично в отчета.</translation>
+        </message>
+        <message>
+            <source>Apps must still ask you before using it.</source>
+            <translation>Приложенията пак трябва да ви питат, преди да го използват.</translation>
+        </message>
+        <message>
+            <source>The location service isn't installed on this computer.</source>
+            <translation>Услугата за местоположение не е инсталирана на този компютър.</translation>
+        </message>
+        <message>
+            <source>Start searches this PC only</source>
+            <translation>„Старт“ търси само в този компютър</translation>
+        </message>
+        <message>
+            <source>Nothing you type in Start leaves it.</source>
+            <translation>Нищо, което въведете в „Старт“, не го напуска.</translation>
+        </message>
     </context>
     <context>
         <name>RegionStep</name>
-        <message>
-            <source>Region and language</source>
-            <translation>Регион и език</translation>
-        </message>
-        <message>
-            <source>We picked these from the installer. Check they look right; you can change them later in Settings.</source>
-            <translation>Избрахме тези от инсталатора. Проверете дали изглеждат правилно; можете да ги промените по-късно в Настройки.</translation>
-        </message>
-        <message>
-            <source>Takes about 5 minutes. You can change everything later.</source>
-            <translation>Отнема около 5 минути. Можете да промените всичко по-късно.</translation>
-        </message>
-        <message>
-            <source>Display language</source>
-            <translation>Език на екрана</translation>
-        </message>
-        <message>
-            <source>Used for local content, like the Store and weather</source>
-            <translation>Използва се за местно съдържание, като Store и времето</translation>
-        </message>
         <message>
             <source>Time zone</source>
             <translation>Часова зона</translation>
@@ -777,20 +789,8 @@
             <translation>Час</translation>
         </message>
         <message>
-            <source>Numbers</source>
-            <translation>Числа</translation>
-        </message>
-        <message>
-            <source>Currency</source>
-            <translation>Валута</translation>
-        </message>
-        <message>
             <source>Measurements</source>
             <translation>Мерни единици</translation>
-        </message>
-        <message>
-            <source>Change formats</source>
-            <translation>Промяна на форматите</translation>
         </message>
         <message>
             <source>Formats</source>
@@ -805,52 +805,36 @@
             <translation>Продължаване</translation>
         </message>
         <message>
-            <source>Search languages</source>
-            <translation>Търсене на езици</translation>
-        </message>
-        <message>
             <source>Search by city or country</source>
             <translation>Търсене по град или държава</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>Регион и час</translation>
+        </message>
+        <message>
+            <source>Picked from your language. Check they look right.</source>
+            <translation>Избрани според езика ви. Проверете дали изглеждат правилно.</translation>
+        </message>
+        <message>
+            <source>About 3 minutes. You can change everything later.</source>
+            <translation>Около 3 минути. Можете да промените всичко по-късно.</translation>
+        </message>
+        <message>
+            <source>Search by language or country</source>
+            <translation>Търсене по език или държава</translation>
+        </message>
+        <message>
+            <source>Dates, numbers, money and measurements.</source>
+            <translation>Дати, числа, пари и мерни единици.</translation>
+        </message>
+        <message>
+            <source>Money</source>
+            <translation>Пари</translation>
         </message>
     </context>
     <context>
         <name>Sidebar</name>
-        <message>
-            <source>Welcome</source>
-            <translation>Добре дошли</translation>
-        </message>
-        <message>
-            <source>Make it feel like home</source>
-            <translation>Направете го да се усеща като у дома</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>Пренесете файловете си</translation>
-        </message>
-        <message>
-            <source>Your privacy</source>
-            <translation>Вашата поверителност</translation>
-        </message>
-        <message>
-            <source>Apps to get started</source>
-            <translation>Приложения за начало</translation>
-        </message>
-        <message>
-            <source>Setup steps</source>
-            <translation>Стъпки на настройката</translation>
-        </message>
-        <message>
-            <source>%1, done</source>
-            <translation>%1, готово</translation>
-        </message>
-        <message>
-            <source>%1, current step</source>
-            <translation>%1, текуща стъпка</translation>
-        </message>
-        <message>
-            <source>You can change all of this later in Settings &gt; Personalisation.</source>
-            <translation>Можете да промените всичко това по-късно в Настройки &gt; Персонализиране.</translation>
-        </message>
         <message>
             <source>Set up later</source>
             <translation>Настройване по-късно</translation>
@@ -880,10 +864,6 @@
         <message>
             <source>Connect to Wi-Fi</source>
             <translation>Свързване към Wi-Fi</translation>
-        </message>
-        <message>
-            <source>Wild OS needs the internet to fetch security updates and set up Windows programs.</source>
-            <translation>Wild OS се нуждае от интернет, за да взема актуализации за сигурност и да настройва програми за Windows.</translation>
         </message>
         <message>
             <source>You can skip this and connect later.</source>
@@ -974,10 +954,6 @@
             <translation>Свързани сте с мрежов кабел.</translation>
         </message>
         <message>
-            <source>Using a network cable? You are already connected.</source>
-            <translation>Използвате мрежов кабел? Вече сте свързани.</translation>
-        </message>
-        <message>
             <source>The online service didn't answer. You can change the time zone in Settings.</source>
             <translation>Онлайн услугата не отговори. Можете да промените часовата зона в Настройки.</translation>
         </message>
@@ -1028,6 +1004,26 @@
         <message>
             <source>That couldn't be saved. Wild OS asks again once you're signed in.</source>
             <translation>Това не можа да бъде запазено. Wild OS ще попита отново, след като влезете.</translation>
+        </message>
+        <message>
+            <source>Wild OS uses the internet for security updates and to finish the things you chose.</source>
+            <translation>Wild OS използва интернет за актуализации на защитата и за да довърши нещата, които сте избрали.</translation>
+        </message>
+        <message>
+            <source>Secured</source>
+            <translation>Защитена</translation>
+        </message>
+        <message>
+            <source>Join</source>
+            <translation>Присъединяване</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Добавяне</translation>
+        </message>
+        <message>
+            <source>Using a network cable? This step is skipped when you are already online.</source>
+            <translation>Използвате мрежов кабел? Тази стъпка се пропуска, когато вече сте онлайн.</translation>
         </message>
     </context>
     <context>
@@ -1140,10 +1136,6 @@
             <translation>Windows на този компютър е шифрован с BitLocker, така че Wild OS не може да чете файловете ви от него. Вместо това копирайте ги на USB устройство от Windows.</translation>
         </message>
         <message>
-            <source>There's no Windows on this computer, so there's nothing to copy. If your files are on a USB drive, open Files after setup.</source>
-            <translation>На този компютър няма Windows, така че няма какво да се копира. Ако файловете ви са на USB устройство, отворете Файлове след настройката.</translation>
-        </message>
-        <message>
             <source>Not found</source>
             <translation>Не е намерено</translation>
         </message>
@@ -1214,6 +1206,14 @@
         <message>
             <source>Copying %1, %2. You can start using Wild OS while it runs.</source>
             <translation>Копиране на %1, %2. Можете да започнете да използвате Wild OS, докато върви.</translation>
+        </message>
+        <message>
+            <source>There is no Windows on this PC to copy from. You can copy from a USB drive or another disk.</source>
+            <translation>На този компютър няма Windows, от който да се копира. Можете да копирате от USB устройство или друг диск.</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>Празен</translation>
         </message>
     </context>
     <context>

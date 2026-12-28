@@ -32,7 +32,7 @@ int main(int argc, char *argv[])
     QCommandLineOption windowedOption(QStringLiteral("windowed"), QStringLiteral("Show in a 1440 by 900 window rather than over the whole screen."));
     QCommandLineOption stepOption(QStringLiteral("step"), QStringLiteral("Open on this step, 1 to 7 with --setup, else 1 to 4."), QStringLiteral("number"));
     QCommandLineOption setupOption(QStringLiteral("setup"),
-                                   QStringLiteral("Run the first boot setup session, all seven steps, before any account exists. Started by wildos-setup."));
+                                   QStringLiteral("Run the first boot setup session, every step, before any account exists. Started by wildos-setup."));
     QCommandLineOption programsOption(QStringLiteral("programs"), QStringLiteral("Fetch the Windows installers listed in this job file."), QStringLiteral("file"));
     parser.addOptions({autostartOption, copyOption, installOption, programsOption, windowedOption, stepOption, setupOption});
     parser.process(app);

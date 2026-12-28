@@ -174,11 +174,34 @@ void Privacy::setCrashReports(bool on)
     Q_EMIT changed();
 }
 
+bool Privacy::locationAvailable() const
+{
+    return QFileInfo::exists(QStringLiteral("/usr/libexec/geoclue"));
+}
+
+// The switch in Settings > Privacy and security > Location, which the
+// location agent goes by before it asks about any app.
 bool Privacy::location() const
 {
-    // The same test Settings > Privacy and security uses: with the location
-    // service installed, apps ask before using it; without it nothing can.
-    return QFileInfo::exists(QStringLiteral("/usr/libexec/geoclue"));
+    if (Setup::planning()) {
+        return m_plannedLocation;
+    }
+    return KSharedConfig::openConfig(QStringLiteral("wildosrc"))->group(QStringLiteral("Location")).readEntry("Enabled", false);
+}
+
+void Privacy::setLocation(bool on)
+{
+    if (Setup::planning()) {
+        m_plannedLocation = on;
+        Q_EMIT changed();
+        return;
+    }
+    if (on != location()) {
+        KSharedConfigPtr config = KSharedConfig::openConfig(QStringLiteral("wildosrc"));
+        config->group(QStringLiteral("Location")).writeEntry("Enabled", on);
+        config->sync();
+    }
+    Q_EMIT changed();
 }
 
 QVariantMap Privacy::plan() const
@@ -186,6 +209,7 @@ QVariantMap Privacy::plan() const
     return {
         {QStringLiteral("updateChecks"), m_updateChecks},
         {QStringLiteral("crashReports"), crashReports()},
+        {QStringLiteral("location"), location()},
     };
 }
 
@@ -193,4 +217,5 @@ void Privacy::apply(const QVariantMap &plan)
 {
     setNotifierHidden(!plan.value(QStringLiteral("updateChecks"), true).toBool());
     setCrashReports(plan.value(QStringLiteral("crashReports")).toBool());
+    setLocation(plan.value(QStringLiteral("location")).toBool());
 }

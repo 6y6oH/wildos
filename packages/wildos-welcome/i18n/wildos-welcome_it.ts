@@ -8,24 +8,12 @@
             <translation>Crea il tuo account</translation>
         </message>
         <message>
-            <source>This account lives on this computer only. Wild OS never asks you to sign in online.</source>
-            <translation>Questo account esiste solo su questo computer. Wild OS non ti chiede mai di accedere online.</translation>
-        </message>
-        <message>
             <source>Creating your account.</source>
             <translation>Creazione del tuo account.</translation>
         </message>
         <message>
             <source>The hint can't contain the password itself.</source>
             <translation>Il suggerimento non può contenere la password stessa.</translation>
-        </message>
-        <message>
-            <source>This is also the password for installing software and changing settings.</source>
-            <translation>È anche la password per installare software e cambiare le impostazioni.</translation>
-        </message>
-        <message>
-            <source>Choose picture</source>
-            <translation>Scegli immagine</translation>
         </message>
         <message>
             <source>Your name</source>
@@ -84,18 +72,6 @@
             <translation>Facoltativo</translation>
         </message>
         <message>
-            <source>Choose a picture</source>
-            <translation>Scegli un'immagine</translation>
-        </message>
-        <message>
-            <source>You can use one of your own photos later, in Settings &gt; Accounts.</source>
-            <translation>Potrai usare una tua foto più tardi, in Impostazioni &gt; Account.</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <translation>Chiudi</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>Indietro</translation>
         </message>
@@ -114,6 +90,50 @@
         <message>
             <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
             <translation>L'accesso automatico è più sicuro. Imposta qui una password, poi attivalo in Impostazioni &gt; Account &gt; Opzioni di accesso.</translation>
+        </message>
+        <message>
+            <source>It lives on this PC only. Wild OS never asks you to sign in online.</source>
+            <translation>Esiste solo su questo PC. Wild OS non ti chiede mai di accedere online.</translation>
+        </message>
+        <message>
+            <source>You can add your own photo later in Settings, under Accounts.</source>
+            <translation>Puoi aggiungere una tua foto più tardi in Impostazioni, in Account.</translation>
+        </message>
+        <message>
+            <source>Use one password for everything</source>
+            <translation>Usa una sola password per tutto</translation>
+        </message>
+        <message>
+            <source>The same password unlocks the disk, signs you in and installs software.</source>
+            <translation>La stessa password sblocca il disco, ti fa accedere e installa software.</translation>
+        </message>
+        <message>
+            <source>The disk keeps its own password. You choose a second one for this account.</source>
+            <translation>Il disco mantiene la sua password. Ne scegli una seconda per questo account.</translation>
+        </message>
+        <message>
+            <source>Your disk password</source>
+            <translation>La password del disco</translation>
+        </message>
+        <message>
+            <source>That's right</source>
+            <translation>È corretta</translation>
+        </message>
+        <message>
+            <source>That is not the disk password yet</source>
+            <translation>Non è ancora la password del disco</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Controllo in corso</translation>
+        </message>
+        <message>
+            <source>Type it once more to use it for this account too.</source>
+            <translation>Digitala ancora una volta per usarla anche per questo account.</translation>
+        </message>
+        <message>
+            <source>Also used to install software and change settings.</source>
+            <translation>Serve anche per installare software e cambiare impostazioni.</translation>
         </message>
     </context>
     <context>
@@ -265,36 +285,12 @@
             <translation>Porta con te i tuoi file</translation>
         </message>
         <message>
-            <source>We found Windows on this computer. Choose what to copy into Wild OS. Nothing is removed from Windows.</source>
-            <translation>Abbiamo trovato Windows su questo computer. Scegli cosa copiare in Wild OS. Da Windows non viene rimosso nulla.</translation>
-        </message>
-        <message>
-            <source>Looking for Windows on this computer. Nothing on it will be changed.</source>
-            <translation>Ricerca di Windows su questo computer. Nulla verrà modificato.</translation>
-        </message>
-        <message>
             <source>Copy your documents, photos and music from Windows. Nothing is removed from Windows.</source>
             <translation>Copia documenti, foto e musica da Windows. Da Windows non viene rimosso nulla.</translation>
         </message>
         <message>
-            <source>Copies in the background once you're signed in. You'll get a notification when it's done.</source>
-            <translation>La copia avviene in background dopo l'accesso. Riceverai una notifica al termine.</translation>
-        </message>
-        <message>
-            <source>Copying in the background. You'll get a notification when it's done.</source>
-            <translation>Copia in background. Riceverai una notifica al termine.</translation>
-        </message>
-        <message>
             <source>Working out how much there is to copy.</source>
             <translation>Calcolo di quanto c'è da copiare.</translation>
-        </message>
-        <message>
-            <source>That's more than the %1 free on this computer. Untick something to make room.</source>
-            <translation>È più dei %1 liberi su questo computer. Deseleziona qualcosa per fare spazio.</translation>
-        </message>
-        <message>
-            <source>Looking for Windows</source>
-            <translation>Ricerca di Windows</translation>
         </message>
         <message>
             <source>Windows is locked</source>
@@ -303,10 +299,6 @@
         <message>
             <source>Windows can't be read right now</source>
             <translation>Windows non può essere letto in questo momento</translation>
-        </message>
-        <message>
-            <source>No Windows found</source>
-            <translation>Nessun Windows trovato</translation>
         </message>
         <message>
             <source>This takes a few seconds.</source>
@@ -329,16 +321,8 @@
             <translation>Calcolo in corso</translation>
         </message>
         <message>
-            <source>Skip</source>
-            <translation>Salta</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>Indietro</translation>
-        </message>
-        <message>
-            <source>Copy and continue</source>
-            <translation>Copia e continua</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -347,6 +331,50 @@
         <message>
             <source>%1, user folder "%2"</source>
             <translation>%1, cartella utente "%2"</translation>
+        </message>
+        <message>
+            <source>Choose what to copy. Nothing is removed from the drive.</source>
+            <translation>Scegli cosa copiare. Dall'unità non viene rimosso nulla.</translation>
+        </message>
+        <message>
+            <source>We found Windows on this PC. Choose what to copy. Nothing is removed from Windows.</source>
+            <translation>Abbiamo trovato Windows su questo PC. Scegli cosa copiare. Da Windows non viene rimosso nulla.</translation>
+        </message>
+        <message>
+            <source>That's more than the %1 free on this computer. Turn something off to make room.</source>
+            <translation>È più dello spazio libero su questo computer (%1). Disattiva qualcosa per fare spazio.</translation>
+        </message>
+        <message>
+            <source>Looking for drives</source>
+            <translation>Ricerca delle unità</translation>
+        </message>
+        <message>
+            <source>Choose a drive</source>
+            <translation>Scegli un'unità</translation>
+        </message>
+        <message>
+            <source>No drive with folders on it was found. Plug one in and look again.</source>
+            <translation>Nessuna unità con cartelle trovata. Collegane una e cerca di nuovo.</translation>
+        </message>
+        <message>
+            <source>Plug it in, then pick the folders to copy.</source>
+            <translation>Collegala, poi scegli le cartelle da copiare.</translation>
+        </message>
+        <message>
+            <source>Look for drives</source>
+            <translation>Cerca unità</translation>
+        </message>
+        <message>
+            <source>Copies in the background once you are signed in. You get a notification when it is done.</source>
+            <translation>La copia avviene in background dopo l'accesso. Al termine ricevi una notifica.</translation>
+        </message>
+        <message>
+            <source>Copying in the background. You get a notification when it is done.</source>
+            <translation>Copia in corso in background. Al termine ricevi una notifica.</translation>
+        </message>
+        <message>
+            <source>Copies in the background. You get a notification when it is done.</source>
+            <translation>La copia avviene in background. Al termine ricevi una notifica.</translation>
         </message>
     </context>
     <context>
@@ -378,14 +406,6 @@
     </context>
     <context>
         <name>FirstRun</name>
-        <message>
-            <source>Your files weren't copied from Windows</source>
-            <translation>I file non sono stati copiati da Windows</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
-            <translation>Wild OS non è riuscito ad aprire di nuovo l'unità di Windows. Copiali invece con File; su Windows non è stato modificato nulla.</translation>
-        </message>
         <message>
             <source>Windows mode's background service didn't answer.</source>
             <translation>Il servizio in background della modalità Windows non ha risposto.</translation>
@@ -450,44 +470,20 @@
             <source>the download stopped.</source>
             <translation>il download si è interrotto.</translation>
         </message>
+        <message>
+            <source>Your files weren't copied</source>
+            <translation>I tuoi file non sono stati copiati</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open that drive again. Copy them with Files instead. Nothing on it was changed.</source>
+            <translation>Wild OS non è riuscito a riaprire quell'unità. Copiali con l'app File. Sull'unità non è stato modificato nulla.</translation>
+        </message>
     </context>
     <context>
         <name>HomeStep</name>
         <message>
-            <source>Make it feel like home</source>
-            <translation>Fai sentire il PC come casa tua</translation>
-        </message>
-        <message>
-            <source>Coming from Windows? Pick the layout you're used to.</source>
-            <translation>Vieni da Windows? Scegli il layout a cui sei abituato.</translation>
-        </message>
-        <message>
-            <source>Taskbar</source>
-            <translation>Barra delle applicazioni</translation>
-        </message>
-        <message>
-            <source>Taskbar layout</source>
-            <translation>Layout della barra delle applicazioni</translation>
-        </message>
-        <message>
             <source>Centred</source>
             <translation>Centrata</translation>
-        </message>
-        <message>
-            <source>Like Windows 11</source>
-            <translation>Come Windows 11</translation>
-        </message>
-        <message>
-            <source>Left-aligned</source>
-            <translation>Allineata a sinistra</translation>
-        </message>
-        <message>
-            <source>Like Windows 10</source>
-            <translation>Come Windows 10</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
-            <translation>Wild OS non è riuscito a raggiungere la barra delle applicazioni, quindi il suo layout non può essere cambiato ora. Puoi cambiarlo più tardi in Impostazioni &gt; Personalizzazione &gt; Barra delle applicazioni.</translation>
         </message>
         <message>
             <source>Appearance</source>
@@ -530,10 +526,6 @@
             <translation>Ancorata</translation>
         </message>
         <message>
-            <source>Along the edge of the screen, like Windows</source>
-            <translation>Lungo il bordo dello schermo, come in Windows</translation>
-        </message>
-        <message>
             <source>Floating</source>
             <translation>Fluttuante</translation>
         </message>
@@ -541,13 +533,53 @@
             <source>Rounded panels just above the edge</source>
             <translation>Pannelli arrotondati appena sopra il bordo</translation>
         </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>Rendilo tuo</translation>
+        </message>
+        <message>
+            <source>Every change shows straight away, here and on the desktop behind.</source>
+            <translation>Ogni modifica si vede subito, qui e sul desktop dietro.</translation>
+        </message>
+        <message>
+            <source>More of this is in Settings under Personalisation.</source>
+            <translation>Trovi altre opzioni in Impostazioni, in Personalizzazione.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't reach the taskbar, so where its icons sit can't be changed right now. It is in Settings under Personalisation.</source>
+            <translation>Wild OS non è riuscito ad accedere alla barra delle applicazioni, quindi al momento non è possibile cambiare la posizione delle icone. L'opzione è in Impostazioni, in Personalizzazione.</translation>
+        </message>
+        <message>
+            <source>A preview of your desktop</source>
+            <translation>Un'anteprima del tuo desktop</translation>
+        </message>
+        <message>
+            <source>Taskbar icons</source>
+            <translation>Icone della barra delle applicazioni</translation>
+        </message>
+        <message>
+            <source>On the left, like Windows 10</source>
+            <translation>A sinistra, come in Windows 10</translation>
+        </message>
+        <message>
+            <source>In the middle, like Windows 11</source>
+            <translation>Al centro, come in Windows 11</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>A sinistra</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen</source>
+            <translation>Lungo il bordo dello schermo</translation>
+        </message>
+        <message>
+            <source>Light by day and dark after sunset</source>
+            <translation>Chiaro di giorno e scuro dopo il tramonto</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
-        <message>
-            <source>Region and language</source>
-            <translation>Area geografica e lingua</translation>
-        </message>
         <message>
             <source>Wi-Fi</source>
             <translation>Wi-Fi</translation>
@@ -557,28 +589,36 @@
             <translation>Il tuo account</translation>
         </message>
         <message>
-            <source>Make it feel like home</source>
-            <translation>Fai sentire il PC come casa tua</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>Porta con te i tuoi file</translation>
-        </message>
-        <message>
             <source>Your privacy</source>
             <translation>La tua privacy</translation>
         </message>
         <message>
-            <source>Your Windows programs</source>
-            <translation>I tuoi programmi di Windows</translation>
-        </message>
-        <message>
-            <source>Welcome to Wild OS</source>
-            <translation>Benvenuto in Wild OS</translation>
-        </message>
-        <message>
             <source>Wild OS could not finish setting up. Restart the computer to try again.</source>
             <translation>Wild OS non è riuscito a completare la configurazione. Riavvia il computer e riprova.</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>Area geografica e ora</translation>
+        </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>Rendilo tuo</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>I tuoi file</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Programmi Windows</translation>
+        </message>
+        <message>
+            <source>Welcome</source>
+            <translation>Benvenuto</translation>
+        </message>
+        <message>
+            <source>Set up Wild OS</source>
+            <translation>Configura Wild OS</translation>
         </message>
     </context>
     <context>
@@ -638,16 +678,8 @@
             <translation>La tua privacy</translation>
         </message>
         <message>
-            <source>Here is everything that could leave this computer, in plain English. Change any of it later in Settings.</source>
-            <translation>Ecco tutto ciò che potrebbe lasciare questo computer, in parole semplici. Puoi cambiare tutto più tardi in Impostazioni.</translation>
-        </message>
-        <message>
             <source>No account, no advertising ID, no tracking</source>
             <translation>Nessun account, nessun ID pubblicità, nessun tracciamento</translation>
-        </message>
-        <message>
-            <source>Everything below starts off unless it is needed to keep you safe.</source>
-            <translation>Tutto ciò che segue parte disattivato, salvo ciò che serve a proteggerti.</translation>
         </message>
         <message>
             <source>Check for security updates</source>
@@ -656,14 +688,6 @@
         <message>
             <source>Checks for fixes once a day. Nothing about you is sent.</source>
             <translation>Cerca correzioni una volta al giorno. Non viene inviato nulla su di te.</translation>
-        </message>
-        <message>
-            <source>On</source>
-            <translation>Attivato</translation>
-        </message>
-        <message>
-            <source>Off</source>
-            <translation>Disattivato</translation>
         </message>
         <message>
             <source>Saving your last change</source>
@@ -678,32 +702,12 @@
             <translation>Invia segnalazioni di arresto anomalo</translation>
         </message>
         <message>
-            <source>Helps fix bugs. Sent only when an app crashes, with nothing personal in it.</source>
-            <translation>Aiuta a correggere i bug. Inviate solo quando un'app si blocca, senza dati personali.</translation>
-        </message>
-        <message>
             <source>The crash reporter isn't installed on this computer.</source>
             <translation>Il sistema di segnalazione degli arresti anomali non è installato su questo computer.</translation>
         </message>
         <message>
             <source>Location for weather and maps</source>
             <translation>Posizione per meteo e mappe</translation>
-        </message>
-        <message>
-            <source>On. Apps must still ask you before using it. Choose which in Settings, Privacy and security.</source>
-            <translation>Attiva. Le app devono comunque chiederti il permesso prima di usarla. Scegli quali in Impostazioni, Privacy e sicurezza.</translation>
-        </message>
-        <message>
-            <source>Off. This computer has no location service, so no app can find out where you are.</source>
-            <translation>Disattivata. Questo computer non ha un servizio di localizzazione, quindi nessuna app può sapere dove sei.</translation>
-        </message>
-        <message>
-            <source>Search the web from Start</source>
-            <translation>Cerca nel web da Start</translation>
-        </message>
-        <message>
-            <source>Start searches this computer only. Nothing you type in Start leaves it.</source>
-            <translation>Start cerca solo su questo computer. Nulla di ciò che digiti in Start lo lascia.</translation>
         </message>
         <message>
             <source>Back</source>
@@ -717,29 +721,37 @@
             <source>Continue</source>
             <translation>Continua</translation>
         </message>
+        <message>
+            <source>Everything that could leave this PC, in plain English. Change any of it later in Settings.</source>
+            <translation>Tutto ciò che potrebbe lasciare questo PC, in parole semplici. Puoi cambiare ogni cosa più tardi in Impostazioni.</translation>
+        </message>
+        <message>
+            <source>Signing you in.</source>
+            <translation>Accesso in corso.</translation>
+        </message>
+        <message>
+            <source>Only when an app crashes, with nothing personal in it.</source>
+            <translation>Solo quando un'app si arresta in modo anomalo, senza nulla di personale.</translation>
+        </message>
+        <message>
+            <source>Apps must still ask you before using it.</source>
+            <translation>Le app devono comunque chiederti il permesso prima di usarla.</translation>
+        </message>
+        <message>
+            <source>The location service isn't installed on this computer.</source>
+            <translation>Il servizio di posizione non è installato su questo computer.</translation>
+        </message>
+        <message>
+            <source>Start searches this PC only</source>
+            <translation>Start cerca solo in questo PC</translation>
+        </message>
+        <message>
+            <source>Nothing you type in Start leaves it.</source>
+            <translation>Niente di ciò che digiti in Start lascia questo PC.</translation>
+        </message>
     </context>
     <context>
         <name>RegionStep</name>
-        <message>
-            <source>Region and language</source>
-            <translation>Area geografica e lingua</translation>
-        </message>
-        <message>
-            <source>We picked these from the installer. Check they look right; you can change them later in Settings.</source>
-            <translation>Li abbiamo scelti dal programma di installazione. Controlla che siano giusti; puoi cambiarli più tardi in Impostazioni.</translation>
-        </message>
-        <message>
-            <source>Takes about 5 minutes. You can change everything later.</source>
-            <translation>Richiede circa 5 minuti. Puoi cambiare tutto più tardi.</translation>
-        </message>
-        <message>
-            <source>Display language</source>
-            <translation>Lingua di visualizzazione</translation>
-        </message>
-        <message>
-            <source>Used for local content, like the Store and weather</source>
-            <translation>Usata per contenuti locali, come lo Store e il meteo</translation>
-        </message>
         <message>
             <source>Time zone</source>
             <translation>Fuso orario</translation>
@@ -777,20 +789,8 @@
             <translation>Ora</translation>
         </message>
         <message>
-            <source>Numbers</source>
-            <translation>Numeri</translation>
-        </message>
-        <message>
-            <source>Currency</source>
-            <translation>Valuta</translation>
-        </message>
-        <message>
             <source>Measurements</source>
             <translation>Misure</translation>
-        </message>
-        <message>
-            <source>Change formats</source>
-            <translation>Cambia formati</translation>
         </message>
         <message>
             <source>Formats</source>
@@ -805,52 +805,36 @@
             <translation>Continua</translation>
         </message>
         <message>
-            <source>Search languages</source>
-            <translation>Cerca lingue</translation>
-        </message>
-        <message>
             <source>Search by city or country</source>
             <translation>Cerca per città o paese</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>Area geografica e ora</translation>
+        </message>
+        <message>
+            <source>Picked from your language. Check they look right.</source>
+            <translation>Scelte in base alla tua lingua. Controlla che siano corrette.</translation>
+        </message>
+        <message>
+            <source>About 3 minutes. You can change everything later.</source>
+            <translation>Circa 3 minuti. Puoi cambiare tutto più tardi.</translation>
+        </message>
+        <message>
+            <source>Search by language or country</source>
+            <translation>Cerca per lingua o paese</translation>
+        </message>
+        <message>
+            <source>Dates, numbers, money and measurements.</source>
+            <translation>Date, numeri, valuta e misure.</translation>
+        </message>
+        <message>
+            <source>Money</source>
+            <translation>Valuta</translation>
         </message>
     </context>
     <context>
         <name>Sidebar</name>
-        <message>
-            <source>Welcome</source>
-            <translation>Benvenuto</translation>
-        </message>
-        <message>
-            <source>Make it feel like home</source>
-            <translation>Fai sentire il PC come casa tua</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>Porta con te i tuoi file</translation>
-        </message>
-        <message>
-            <source>Your privacy</source>
-            <translation>La tua privacy</translation>
-        </message>
-        <message>
-            <source>Apps to get started</source>
-            <translation>App per iniziare</translation>
-        </message>
-        <message>
-            <source>Setup steps</source>
-            <translation>Passaggi di configurazione</translation>
-        </message>
-        <message>
-            <source>%1, done</source>
-            <translation>%1, completata</translation>
-        </message>
-        <message>
-            <source>%1, current step</source>
-            <translation>%1, passaggio corrente</translation>
-        </message>
-        <message>
-            <source>You can change all of this later in Settings &gt; Personalisation.</source>
-            <translation>Puoi cambiare tutto più tardi in Impostazioni &gt; Personalizzazione.</translation>
-        </message>
         <message>
             <source>Set up later</source>
             <translation>Configura più tardi</translation>
@@ -880,10 +864,6 @@
         <message>
             <source>Connect to Wi-Fi</source>
             <translation>Connetti al Wi-Fi</translation>
-        </message>
-        <message>
-            <source>Wild OS needs the internet to fetch security updates and set up Windows programs.</source>
-            <translation>Wild OS ha bisogno di Internet per scaricare gli aggiornamenti di sicurezza e configurare i programmi di Windows.</translation>
         </message>
         <message>
             <source>You can skip this and connect later.</source>
@@ -974,10 +954,6 @@
             <translation>Sei connesso con un cavo di rete.</translation>
         </message>
         <message>
-            <source>Using a network cable? You are already connected.</source>
-            <translation>Usi un cavo di rete? Sei già connesso.</translation>
-        </message>
-        <message>
             <source>The online service didn't answer. You can change the time zone in Settings.</source>
             <translation>Il servizio online non ha risposto. Puoi cambiare il fuso orario in Impostazioni.</translation>
         </message>
@@ -1028,6 +1004,26 @@
         <message>
             <source>That couldn't be saved. Wild OS asks again once you're signed in.</source>
             <translation>Non è stato possibile salvare. Wild OS lo chiederà di nuovo dopo l'accesso.</translation>
+        </message>
+        <message>
+            <source>Wild OS uses the internet for security updates and to finish the things you chose.</source>
+            <translation>Wild OS usa Internet per gli aggiornamenti di sicurezza e per completare ciò che hai scelto.</translation>
+        </message>
+        <message>
+            <source>Secured</source>
+            <translation>Protetta</translation>
+        </message>
+        <message>
+            <source>Join</source>
+            <translation>Partecipa</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Aggiungi</translation>
+        </message>
+        <message>
+            <source>Using a network cable? This step is skipped when you are already online.</source>
+            <translation>Usi un cavo di rete? Questo passaggio viene saltato se sei già online.</translation>
         </message>
     </context>
     <context>
@@ -1140,10 +1136,6 @@
             <translation>Windows su questo computer è crittografato con BitLocker, quindi Wild OS non può leggerne i file. Copiali invece su un'unità USB da Windows.</translation>
         </message>
         <message>
-            <source>There's no Windows on this computer, so there's nothing to copy. If your files are on a USB drive, open Files after setup.</source>
-            <translation>Su questo computer non c'è Windows, quindi non c'è nulla da copiare. Se i file sono su un'unità USB, apri File dopo la configurazione.</translation>
-        </message>
-        <message>
             <source>Not found</source>
             <translation>Non trovato</translation>
         </message>
@@ -1214,6 +1206,14 @@
         <message>
             <source>Copying %1, %2. You can start using Wild OS while it runs.</source>
             <translation>Copia di %1, %2. Puoi iniziare a usare Wild OS mentre procede.</translation>
+        </message>
+        <message>
+            <source>There is no Windows on this PC to copy from. You can copy from a USB drive or another disk.</source>
+            <translation>Su questo PC non c'è Windows da cui copiare. Puoi copiare da un'unità USB o da un altro disco.</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>Vuoto</translation>
         </message>
     </context>
     <context>

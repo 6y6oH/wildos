@@ -4,7 +4,7 @@ import QtQuick.Templates as T
 import WildOS.Welcome
 import WildOS.UI as UI
 
-// Setup step 2, from FirstWifi.dc.html (3.4), through NetworkManager.
+// Wi-Fi, through NetworkManager.
 // Networks joined here belong to the computer, so the new account is online
 // as soon as it signs in. A computer already online through a cable skips
 // the step (Main.qml), and nothing in setup needs the internet, so Skip for
@@ -22,13 +22,12 @@ StepPage {
     property string failReason: ""
     property bool autoConnect: true
 
-    gap: 18
     title: qsTr("Connect to Wi-Fi")
-    subtitle: qsTr("Wild OS needs the internet to fetch security updates and set up Windows programs.")
-    note: qsTr("You can skip this and connect later.")
+    subtitle: qsTr("Wild OS uses the internet for security updates and to finish the things you chose.")
+    note: wifi.online ? "" : qsTr("You can skip this and connect later.")
     Component.onCompleted: {
         wifi.active = true;
-        focusQuietly(wifi.online ? continueButton : skipButton);
+        focusQuietly(continueButton);
     }
     Component.onDestruction: wifi.active = false
 
@@ -65,7 +64,8 @@ StepPage {
         visible: !page.listing
 
         UI.ListRow {
-            minHeight: 60
+            minHeight: 62
+            wrapTitle: true
             iconName: page.wifi.ready && (!page.wifi.available || !page.wifi.enabled) ? "wifi-off" : "wifi"
             title: !page.wifi.ready ? qsTr("Looking for Wi-Fi")
                 : !page.wifi.available ? qsTr("This computer has no Wi-Fi")
@@ -108,49 +108,36 @@ StepPage {
                     readonly property bool open: page.openSsid === net.ssid && !net.active
                     readonly property bool needsPassword: net.secure && !net.saved && !net.enterprise
 
+                    readonly property bool joining: page.wifi.connectingSsid === net.ssid
+
+                    function join() {
+                        page.failedSsid = "";
+                        if (needsPassword) {
+                            page.openSsid = net.ssid;
+                        } else {
+                            page.openSsid = "";
+                            page.wifi.connectTo(net.ssid, "");
+                        }
+                    }
+
                     width: parent.width
-                    height: 52 + (open ? form.implicitHeight + 16 : 0)
-                    color: open ? UI.Style.fillSubtle(0.10, 0.08) : row.hovered && row.enabled ? UI.Style.surfaceHover : "transparent"
+                    height: row.height + (open ? form.implicitHeight + 16 : 0)
+                    color: open ? UI.Style.fillSubtle(0.10, 0.08) : "transparent"
 
-                    Rectangle {
-                        visible: entry.index > 0
-                        width: parent.width
-                        height: 1
-                        color: UI.Style.divider
-                    }
-
-                    T.AbstractButton {
+                    UI.ListRow {
                         id: row
-                        width: parent.width
-                        height: 52
-                        hoverEnabled: true
-                        enabled: !entry.net.enterprise && !entry.net.active
-                        Accessible.name: entry.net.ssid
-                        onClicked: {
-                            page.failedSsid = "";
-                            if (entry.needsPassword) {
-                                page.openSsid = entry.open ? "" : entry.net.ssid;
-                            } else {
-                                page.openSsid = "";
-                                page.wifi.connectTo(entry.net.ssid, "");
-                            }
-                        }
-
-                        UI.FocusRing {
-                            visible: row.visualFocus
-                            anchors.margins: 2
-                            targetRadius: 6
-                        }
-                    }
-
-                    RowLayout {
-                        x: 18
-                        width: parent.width - 36
-                        height: 52
-                        spacing: 14
+                        divider: entry.index > 0
+                        minHeight: 56
+                        title: entry.net.ssid
+                        description: entry.net.active ? qsTr("Connected")
+                            : page.failedSsid === entry.net.ssid && !entry.open ? page.failText()
+                            : entry.net.enterprise ? qsTr("Needs a work or school sign-in")
+                            : entry.net.saved ? qsTr("Saved")
+                            : entry.net.secure ? qsTr("Secured") : qsTr("Open")
+                        descriptionColor: entry.net.active ? UI.Style.success : page.failedSsid === entry.net.ssid && !entry.open ? UI.Style.danger : UI.Style.inkMuted
 
                         // Four bars, 3px wide, lit up to the signal.
-                        Item {
+                        leading: Item {
                             implicitWidth: 18
                             implicitHeight: 14
 
@@ -174,45 +161,31 @@ StepPage {
                             }
                         }
 
-                        UI.Label {
-                            Layout.fillWidth: true
-                            text: entry.net.ssid
-                            size: 14
-                            font.weight: entry.open || entry.net.active ? UI.Style.weightSemiBold : UI.Style.weightRegular
-                        }
-
-                        UI.Spinner {
-                            visible: page.wifi.connectingSsid === entry.net.ssid
-                            size: 14
-                        }
-
-                        UI.Label {
-                            visible: text.length > 0
-                            text: entry.net.active ? qsTr("Connected")
-                                : page.failedSsid === entry.net.ssid && !entry.open ? page.failText()
-                                : entry.net.enterprise ? qsTr("Needs a work or school sign-in")
-                                : !entry.net.secure ? qsTr("Open")
-                                : entry.net.saved ? qsTr("Saved") : ""
-                            size: 12
-                            color: entry.net.active ? UI.Style.accentText : page.failedSsid === entry.net.ssid ? UI.Style.danger : UI.Style.inkMuted
-                        }
-
                         UI.Icon {
-                            visible: entry.net.secure && !entry.net.active
-                            name: "lock"
-                            size: 13
-                            strokeWidth: 2
-                            color: UI.Style.inkMuted
+                            anchors.verticalCenter: parent.verticalCenter
+                            visible: !!entry.net.active
+                            name: "checkmark"
+                            size: 18
+                            strokeWidth: 2.4
+                            color: UI.Style.success
+                        }
+
+                        UI.Button {
+                            visible: !entry.net.active && !entry.net.enterprise && !entry.open
+                            text: qsTr("Connect")
+                            busy: entry.joining
+                            enabled: page.wifi.connectingSsid === ""
+                            Accessible.description: entry.net.ssid
+                            onClicked: entry.join()
                         }
                     }
 
-                    // Under its network, 31px in from the bars: password and
-                    // Connect at 40px, then Connect automatically.
+                    // Under its network, in line with its name.
                     ColumnLayout {
                         id: form
                         visible: entry.open
                         x: 18 + 31
-                        y: 52
+                        y: row.height
                         width: parent.width - x - 18
                         spacing: 10
                         onVisibleChanged: if (visible) password.forceActiveFocus()
@@ -225,6 +198,8 @@ StepPage {
                                 id: password
                                 Layout.fillWidth: true
                                 implicitHeight: 40
+                                Accessible.name: placeholderText
+                                Keys.onEscapePressed: page.openSsid = ""
                                 revealable: true
                                 UI.NoPaste {}
                                 placeholderText: qsTr("Network password")
@@ -233,10 +208,17 @@ StepPage {
                             }
 
                             UI.Button {
+                                size: "large"
+                                text: qsTr("Cancel")
+                                enabled: page.wifi.connectingSsid === ""
+                                onClicked: page.openSsid = ""
+                            }
+
+                            UI.Button {
                                 id: connectButton
                                 kind: "primary"
                                 size: "large"
-                                text: qsTr("Connect")
+                                text: qsTr("Join")
                                 busy: page.wifi.connectingSsid === entry.net.ssid
                                 enabled: password.text.length >= 8 && page.wifi.connectingSsid === ""
                                 onClicked: {
@@ -265,25 +247,25 @@ StepPage {
         }
     }
 
-    RowLayout {
+    UI.Card {
         Layout.fillWidth: true
-        spacing: 12
+        visible: page.listing
 
-        UI.LinkButton {
-            Layout.leftMargin: -4
-            visible: page.listing
-            text: qsTr("Join a hidden network")
-            onClicked: hiddenDialog.open()
-        }
+        UI.ListRow {
+            title: qsTr("Join a hidden network")
 
-        Item {
-            Layout.fillWidth: true
+            UI.Button {
+                text: qsTr("Add")
+                onClicked: hiddenDialog.open()
+            }
         }
+    }
 
-        UI.Label {
-            text: page.wifi.wiredOnline ? qsTr("You're connected with a network cable.") : qsTr("Using a network cable? You are already connected.")
-            color: UI.Style.inkMuted
-        }
+    UI.Note {
+        Layout.fillWidth: true
+        visible: !page.wifi.online || page.wifi.wiredOnline
+        text: page.wifi.wiredOnline ? qsTr("You're connected with a network cable.")
+            : qsTr("Using a network cable? This step is skipped when you are already online.")
     }
 
     // Once a network is joined, what it is, so the question doesn't come up
@@ -468,20 +450,13 @@ StepPage {
 
     buttons: [
         UI.Button {
-            id: skipButton
-            visible: !page.wifi.online
-            text: qsTr("Skip for now")
-            onClicked: page.next()
-        },
-        UI.Button {
             text: qsTr("Back")
             onClicked: page.back()
         },
         UI.Button {
             id: continueButton
-            text: qsTr("Continue")
+            text: page.wifi.online ? qsTr("Continue") : qsTr("Skip for now")
             kind: "primary"
-            enabled: page.wifi.online
             onClicked: page.next()
         }
     ]

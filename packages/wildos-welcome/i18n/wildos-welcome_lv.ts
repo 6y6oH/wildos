@@ -8,24 +8,12 @@
             <translation>Izveidojiet savu kontu</translation>
         </message>
         <message>
-            <source>This account lives on this computer only. Wild OS never asks you to sign in online.</source>
-            <translation>Šis konts atrodas tikai šajā datorā. Wild OS nekad neprasa pierakstīties tiešsaistē.</translation>
-        </message>
-        <message>
             <source>Creating your account.</source>
             <translation>Notiek jūsu konta izveide.</translation>
         </message>
         <message>
             <source>The hint can't contain the password itself.</source>
             <translation>Mājienā nedrīkst būt pati parole.</translation>
-        </message>
-        <message>
-            <source>This is also the password for installing software and changing settings.</source>
-            <translation>Tā ir arī parole programmatūras instalēšanai un iestatījumu maiņai.</translation>
-        </message>
-        <message>
-            <source>Choose picture</source>
-            <translation>Izvēlēties attēlu</translation>
         </message>
         <message>
             <source>Your name</source>
@@ -84,18 +72,6 @@
             <translation>Neobligāti</translation>
         </message>
         <message>
-            <source>Choose a picture</source>
-            <translation>Izvēlēties attēlu</translation>
-        </message>
-        <message>
-            <source>You can use one of your own photos later, in Settings &gt; Accounts.</source>
-            <translation>Vēlāk varat izmantot kādu savu fotogrāfiju sadaļā Iestatījumi &gt; Konti.</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <translation>Aizvērt</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>Atpakaļ</translation>
         </message>
@@ -114,6 +90,50 @@
         <message>
             <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
             <translation>Automātiskā pierakstīšanās ir drošāka. Iestatiet šeit paroli un pēc tam ieslēdziet to sadaļā Iestatījumi &gt; Konti &gt; Pierakstīšanās opcijas.</translation>
+        </message>
+        <message>
+            <source>It lives on this PC only. Wild OS never asks you to sign in online.</source>
+            <translation>Tas ir tikai šajā datorā. Wild OS nekad neprasa pierakstīties tiešsaistē.</translation>
+        </message>
+        <message>
+            <source>You can add your own photo later in Settings, under Accounts.</source>
+            <translation>Savu fotoattēlu varat pievienot vēlāk sadaļā Iestatījumi, zem Konti.</translation>
+        </message>
+        <message>
+            <source>Use one password for everything</source>
+            <translation>Viena parole visam</translation>
+        </message>
+        <message>
+            <source>The same password unlocks the disk, signs you in and installs software.</source>
+            <translation>Tā pati parole atbloķē disku, pieraksta jūs un instalē programmatūru.</translation>
+        </message>
+        <message>
+            <source>The disk keeps its own password. You choose a second one for this account.</source>
+            <translation>Diskam paliek sava parole. Šim kontam izvēlaties otru.</translation>
+        </message>
+        <message>
+            <source>Your disk password</source>
+            <translation>Jūsu diska parole</translation>
+        </message>
+        <message>
+            <source>That's right</source>
+            <translation>Pareizi</translation>
+        </message>
+        <message>
+            <source>That is not the disk password yet</source>
+            <translation>Tā vēl nav diska parole</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Notiek pārbaude</translation>
+        </message>
+        <message>
+            <source>Type it once more to use it for this account too.</source>
+            <translation>Ierakstiet to vēlreiz, lai lietotu arī šim kontam.</translation>
+        </message>
+        <message>
+            <source>Also used to install software and change settings.</source>
+            <translation>Tiek lietota arī programmatūras instalēšanai un iestatījumu maiņai.</translation>
         </message>
     </context>
     <context>
@@ -265,36 +285,12 @@
             <translation>Pārnesiet savus failus</translation>
         </message>
         <message>
-            <source>We found Windows on this computer. Choose what to copy into Wild OS. Nothing is removed from Windows.</source>
-            <translation>Mēs atradām Windows šajā datorā. Izvēlieties, ko kopēt uz Wild OS. Sistēmā Windows nekas netiek noņemts.</translation>
-        </message>
-        <message>
-            <source>Looking for Windows on this computer. Nothing on it will be changed.</source>
-            <translation>Notiek Windows meklēšana šajā datorā. Nekas tajā netiks mainīts.</translation>
-        </message>
-        <message>
             <source>Copy your documents, photos and music from Windows. Nothing is removed from Windows.</source>
             <translation>Kopējiet savus dokumentus, fotoattēlus un mūziku no Windows. Sistēmā Windows nekas netiek noņemts.</translation>
         </message>
         <message>
-            <source>Copies in the background once you're signed in. You'll get a notification when it's done.</source>
-            <translation>Kopēšana notiek fonā, kad esat pierakstījies. Kad tā būs pabeigta, saņemsiet paziņojumu.</translation>
-        </message>
-        <message>
-            <source>Copying in the background. You'll get a notification when it's done.</source>
-            <translation>Kopēšana notiek fonā. Kad tā būs pabeigta, saņemsiet paziņojumu.</translation>
-        </message>
-        <message>
             <source>Working out how much there is to copy.</source>
             <translation>Notiek kopējamā apjoma aprēķināšana.</translation>
-        </message>
-        <message>
-            <source>That's more than the %1 free on this computer. Untick something to make room.</source>
-            <translation>Tas ir vairāk nekā šajā datorā brīvie %1. Noņemiet atzīmi kam, lai atbrīvotu vietu.</translation>
-        </message>
-        <message>
-            <source>Looking for Windows</source>
-            <translation>Notiek Windows meklēšana</translation>
         </message>
         <message>
             <source>Windows is locked</source>
@@ -303,10 +299,6 @@
         <message>
             <source>Windows can't be read right now</source>
             <translation>Windows pašlaik nevar nolasīt</translation>
-        </message>
-        <message>
-            <source>No Windows found</source>
-            <translation>Windows nav atrasts</translation>
         </message>
         <message>
             <source>This takes a few seconds.</source>
@@ -329,16 +321,8 @@
             <translation>Notiek mērīšana</translation>
         </message>
         <message>
-            <source>Skip</source>
-            <translation>Izlaist</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>Atpakaļ</translation>
-        </message>
-        <message>
-            <source>Copy and continue</source>
-            <translation>Kopēt un turpināt</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -347,6 +331,50 @@
         <message>
             <source>%1, user folder "%2"</source>
             <translation>%1, lietotāja mape „%2“</translation>
+        </message>
+        <message>
+            <source>Choose what to copy. Nothing is removed from the drive.</source>
+            <translation>Izvēlieties, ko kopēt. No diska nekas netiek noņemts.</translation>
+        </message>
+        <message>
+            <source>We found Windows on this PC. Choose what to copy. Nothing is removed from Windows.</source>
+            <translation>Šajā datorā atradām Windows. Izvēlieties, ko kopēt. No Windows nekas netiek noņemts.</translation>
+        </message>
+        <message>
+            <source>That's more than the %1 free on this computer. Turn something off to make room.</source>
+            <translation>Tas ir vairāk nekā %1, kas šajā datorā ir brīvi. Izslēdziet kaut ko, lai atbrīvotu vietu.</translation>
+        </message>
+        <message>
+            <source>Looking for drives</source>
+            <translation>Tiek meklēti diski</translation>
+        </message>
+        <message>
+            <source>Choose a drive</source>
+            <translation>Izvēlieties disku</translation>
+        </message>
+        <message>
+            <source>No drive with folders on it was found. Plug one in and look again.</source>
+            <translation>Nav atrasts neviens disks ar mapēm. Pievienojiet disku un meklējiet vēlreiz.</translation>
+        </message>
+        <message>
+            <source>Plug it in, then pick the folders to copy.</source>
+            <translation>Pievienojiet to un izvēlieties kopējamās mapes.</translation>
+        </message>
+        <message>
+            <source>Look for drives</source>
+            <translation>Meklēt diskus</translation>
+        </message>
+        <message>
+            <source>Copies in the background once you are signed in. You get a notification when it is done.</source>
+            <translation>Kopēšana notiek fonā, kad esat pierakstījies. Kad tā būs pabeigta, saņemsiet paziņojumu.</translation>
+        </message>
+        <message>
+            <source>Copying in the background. You get a notification when it is done.</source>
+            <translation>Notiek kopēšana fonā. Kad tā būs pabeigta, saņemsiet paziņojumu.</translation>
+        </message>
+        <message>
+            <source>Copies in the background. You get a notification when it is done.</source>
+            <translation>Kopēšana notiek fonā. Kad tā būs pabeigta, saņemsiet paziņojumu.</translation>
         </message>
     </context>
     <context>
@@ -378,14 +406,6 @@
     </context>
     <context>
         <name>FirstRun</name>
-        <message>
-            <source>Your files weren't copied from Windows</source>
-            <translation>Jūsu faili netika nokopēti no Windows</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
-            <translation>Wild OS nevarēja vēlreiz atvērt Windows disku. Nokopējiet tos, izmantojot Faili; sistēmā Windows nekas netika mainīts.</translation>
-        </message>
         <message>
             <source>Windows mode's background service didn't answer.</source>
             <translation>Windows režīma fona pakalpojums neatbildēja.</translation>
@@ -450,44 +470,20 @@
             <source>the download stopped.</source>
             <translation>lejupielāde apstājās.</translation>
         </message>
+        <message>
+            <source>Your files weren't copied</source>
+            <translation>Jūsu faili netika nokopēti</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open that drive again. Copy them with Files instead. Nothing on it was changed.</source>
+            <translation>Wild OS nevarēja vēlreiz atvērt šo disku. Nokopējiet tos ar lietotni Faili. Diskā nekas netika mainīts.</translation>
+        </message>
     </context>
     <context>
         <name>HomeStep</name>
         <message>
-            <source>Make it feel like home</source>
-            <translation>Padariet to par savām mājām</translation>
-        </message>
-        <message>
-            <source>Coming from Windows? Pick the layout you're used to.</source>
-            <translation>Nākat no Windows? Izvēlieties izkārtojumu, pie kura esat pieradis.</translation>
-        </message>
-        <message>
-            <source>Taskbar</source>
-            <translation>Uzdevumjosla</translation>
-        </message>
-        <message>
-            <source>Taskbar layout</source>
-            <translation>Uzdevumjoslas izkārtojums</translation>
-        </message>
-        <message>
             <source>Centred</source>
             <translation>Centrēta</translation>
-        </message>
-        <message>
-            <source>Like Windows 11</source>
-            <translation>Kā Windows 11</translation>
-        </message>
-        <message>
-            <source>Left-aligned</source>
-            <translation>Līdzināts pa kreisi</translation>
-        </message>
-        <message>
-            <source>Like Windows 10</source>
-            <translation>Kā Windows 10</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
-            <translation>Wild OS nevarēja piekļūt uzdevumjoslai, tāpēc tās izkārtojumu pašlaik nevar mainīt. Varat to mainīt vēlāk sadaļā Iestatījumi &gt; Personalizēšana &gt; Uzdevumjosla.</translation>
         </message>
         <message>
             <source>Appearance</source>
@@ -530,10 +526,6 @@
             <translation>Piestiprināta</translation>
         </message>
         <message>
-            <source>Along the edge of the screen, like Windows</source>
-            <translation>Gar ekrāna malu, kā Windows</translation>
-        </message>
-        <message>
             <source>Floating</source>
             <translation>Peldoša</translation>
         </message>
@@ -541,13 +533,53 @@
             <source>Rounded panels just above the edge</source>
             <translation>Noapaļoti paneļi tieši virs malas</translation>
         </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>Pielāgojiet sev</translation>
+        </message>
+        <message>
+            <source>Every change shows straight away, here and on the desktop behind.</source>
+            <translation>Katra izmaiņa uzreiz redzama gan šeit, gan darbvirsmā aiz loga.</translation>
+        </message>
+        <message>
+            <source>More of this is in Settings under Personalisation.</source>
+            <translation>Vairāk iespēju ir sadaļā Iestatījumi, zem Personalizēšana.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't reach the taskbar, so where its icons sit can't be changed right now. It is in Settings under Personalisation.</source>
+            <translation>Wild OS nevarēja sasniegt uzdevumjoslu, tāpēc tās ikonu novietojumu pašlaik nevar mainīt. Tas ir sadaļā Iestatījumi, zem Personalizēšana.</translation>
+        </message>
+        <message>
+            <source>A preview of your desktop</source>
+            <translation>Jūsu darbvirsmas priekšskatījums</translation>
+        </message>
+        <message>
+            <source>Taskbar icons</source>
+            <translation>Uzdevumjoslas ikonas</translation>
+        </message>
+        <message>
+            <source>On the left, like Windows 10</source>
+            <translation>Kreisajā pusē, kā Windows 10</translation>
+        </message>
+        <message>
+            <source>In the middle, like Windows 11</source>
+            <translation>Vidū, kā Windows 11</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>Pa kreisi</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen</source>
+            <translation>Gar ekrāna malu</translation>
+        </message>
+        <message>
+            <source>Light by day and dark after sunset</source>
+            <translation>Gaišs dienā un tumšs pēc saulrieta</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
-        <message>
-            <source>Region and language</source>
-            <translation>Reģions un valoda</translation>
-        </message>
         <message>
             <source>Wi-Fi</source>
             <translation>Wi-Fi</translation>
@@ -557,28 +589,36 @@
             <translation>Jūsu konts</translation>
         </message>
         <message>
-            <source>Make it feel like home</source>
-            <translation>Padariet to par savām mājām</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>Pārnesiet savus failus</translation>
-        </message>
-        <message>
             <source>Your privacy</source>
             <translation>Jūsu konfidencialitāte</translation>
         </message>
         <message>
-            <source>Your Windows programs</source>
-            <translation>Jūsu Windows programmas</translation>
-        </message>
-        <message>
-            <source>Welcome to Wild OS</source>
-            <translation>Laipni lūdzam Wild OS</translation>
-        </message>
-        <message>
             <source>Wild OS could not finish setting up. Restart the computer to try again.</source>
             <translation>Wild OS nevarēja pabeigt iestatīšanu. Restartējiet datoru, lai mēģinātu vēlreiz.</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>Reģions un laiks</translation>
+        </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>Pielāgojiet sev</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>Jūsu faili</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows programmas</translation>
+        </message>
+        <message>
+            <source>Welcome</source>
+            <translation>Laipni lūdzam</translation>
+        </message>
+        <message>
+            <source>Set up Wild OS</source>
+            <translation>Wild OS iestatīšana</translation>
         </message>
     </context>
     <context>
@@ -638,16 +678,8 @@
             <translation>Jūsu konfidencialitāte</translation>
         </message>
         <message>
-            <source>Here is everything that could leave this computer, in plain English. Change any of it later in Settings.</source>
-            <translation>Šeit ir viss, kas varētu atstāt šo datoru, vienkāršā valodā. Jebko no tā varat mainīt vēlāk sadaļā Iestatījumi.</translation>
-        </message>
-        <message>
             <source>No account, no advertising ID, no tracking</source>
             <translation>Nav konta, nav reklāmas ID, nav izsekošanas</translation>
-        </message>
-        <message>
-            <source>Everything below starts off unless it is needed to keep you safe.</source>
-            <translation>Viss turpmāk minētais sākas izslēgts, ja vien tas nav vajadzīgs jūsu drošībai.</translation>
         </message>
         <message>
             <source>Check for security updates</source>
@@ -656,14 +688,6 @@
         <message>
             <source>Checks for fixes once a day. Nothing about you is sent.</source>
             <translation>Pārbauda labojumus reizi dienā. Nekas par jums netiek nosūtīts.</translation>
-        </message>
-        <message>
-            <source>On</source>
-            <translation>Ieslēgts</translation>
-        </message>
-        <message>
-            <source>Off</source>
-            <translation>Izslēgts</translation>
         </message>
         <message>
             <source>Saving your last change</source>
@@ -678,32 +702,12 @@
             <translation>Sūtīt avāriju pārskatus</translation>
         </message>
         <message>
-            <source>Helps fix bugs. Sent only when an app crashes, with nothing personal in it.</source>
-            <translation>Palīdz labot kļūdas. Tiek nosūtīti tikai tad, kad lietotne avarē, un tajos nav nekā personiska.</translation>
-        </message>
-        <message>
             <source>The crash reporter isn't installed on this computer.</source>
             <translation>Avāriju ziņotājs šajā datorā nav instalēts.</translation>
         </message>
         <message>
             <source>Location for weather and maps</source>
             <translation>Atrašanās vieta laikapstākļiem un kartēm</translation>
-        </message>
-        <message>
-            <source>On. Apps must still ask you before using it. Choose which in Settings, Privacy and security.</source>
-            <translation>Ieslēgts. Lietotnēm joprojām jājautā jums pirms tās izmantošanas. Izvēlieties, kurām, sadaļā Iestatījumi, Konfidencialitāte un drošība.</translation>
-        </message>
-        <message>
-            <source>Off. This computer has no location service, so no app can find out where you are.</source>
-            <translation>Izslēgts. Šim datoram nav atrašanās vietas pakalpojuma, tāpēc neviena lietotne nevar uzzināt, kur esat.</translation>
-        </message>
-        <message>
-            <source>Search the web from Start</source>
-            <translation>Meklēt tīmeklī no Sākuma</translation>
-        </message>
-        <message>
-            <source>Start searches this computer only. Nothing you type in Start leaves it.</source>
-            <translation>Sākums meklē tikai šajā datorā. Nekas, ko ievadāt Sākumā, to neatstāj.</translation>
         </message>
         <message>
             <source>Back</source>
@@ -717,29 +721,37 @@
             <source>Continue</source>
             <translation>Turpināt</translation>
         </message>
+        <message>
+            <source>Everything that could leave this PC, in plain English. Change any of it later in Settings.</source>
+            <translation>Viss, kas varētu atstāt šo datoru, vienkāršos vārdos. Jebko no tā vēlāk var mainīt sadaļā Iestatījumi.</translation>
+        </message>
+        <message>
+            <source>Signing you in.</source>
+            <translation>Notiek pierakstīšana.</translation>
+        </message>
+        <message>
+            <source>Only when an app crashes, with nothing personal in it.</source>
+            <translation>Tikai tad, ja lietotne avarē, un bez personiskas informācijas.</translation>
+        </message>
+        <message>
+            <source>Apps must still ask you before using it.</source>
+            <translation>Lietotnēm joprojām jāprasa jums atļauja, pirms tās to izmanto.</translation>
+        </message>
+        <message>
+            <source>The location service isn't installed on this computer.</source>
+            <translation>Atrašanās vietas pakalpojums šajā datorā nav instalēts.</translation>
+        </message>
+        <message>
+            <source>Start searches this PC only</source>
+            <translation>Sākums meklē tikai šajā datorā</translation>
+        </message>
+        <message>
+            <source>Nothing you type in Start leaves it.</source>
+            <translation>Nekas, ko ierakstāt sadaļā Sākums, to neatstāj.</translation>
+        </message>
     </context>
     <context>
         <name>RegionStep</name>
-        <message>
-            <source>Region and language</source>
-            <translation>Reģions un valoda</translation>
-        </message>
-        <message>
-            <source>We picked these from the installer. Check they look right; you can change them later in Settings.</source>
-            <translation>Mēs tos izvēlējāmies no instalētāja. Pārbaudiet, vai tie izskatās pareizi; varat tos mainīt vēlāk sadaļā Iestatījumi.</translation>
-        </message>
-        <message>
-            <source>Takes about 5 minutes. You can change everything later.</source>
-            <translation>Aizņem aptuveni 5 minūtes. Visu varat mainīt vēlāk.</translation>
-        </message>
-        <message>
-            <source>Display language</source>
-            <translation>Displeja valoda</translation>
-        </message>
-        <message>
-            <source>Used for local content, like the Store and weather</source>
-            <translation>Tiek izmantots vietējam saturam, piemēram, Store un laikapstākļiem</translation>
-        </message>
         <message>
             <source>Time zone</source>
             <translation>Laika josla</translation>
@@ -777,20 +789,8 @@
             <translation>Laiks</translation>
         </message>
         <message>
-            <source>Numbers</source>
-            <translation>Skaitļi</translation>
-        </message>
-        <message>
-            <source>Currency</source>
-            <translation>Valūta</translation>
-        </message>
-        <message>
             <source>Measurements</source>
             <translation>Mērvienības</translation>
-        </message>
-        <message>
-            <source>Change formats</source>
-            <translation>Mainīt formātus</translation>
         </message>
         <message>
             <source>Formats</source>
@@ -805,52 +805,36 @@
             <translation>Turpināt</translation>
         </message>
         <message>
-            <source>Search languages</source>
-            <translation>Meklēt valodas</translation>
-        </message>
-        <message>
             <source>Search by city or country</source>
             <translation>Meklēt pēc pilsētas vai valsts</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>Reģions un laiks</translation>
+        </message>
+        <message>
+            <source>Picked from your language. Check they look right.</source>
+            <translation>Izvēlēts pēc jūsu valodas. Pārbaudiet, vai viss ir pareizi.</translation>
+        </message>
+        <message>
+            <source>About 3 minutes. You can change everything later.</source>
+            <translation>Apmēram 3 minūtes. Visu varēsiet mainīt vēlāk.</translation>
+        </message>
+        <message>
+            <source>Search by language or country</source>
+            <translation>Meklēt pēc valodas vai valsts</translation>
+        </message>
+        <message>
+            <source>Dates, numbers, money and measurements.</source>
+            <translation>Datumi, skaitļi, nauda un mērvienības.</translation>
+        </message>
+        <message>
+            <source>Money</source>
+            <translation>Nauda</translation>
         </message>
     </context>
     <context>
         <name>Sidebar</name>
-        <message>
-            <source>Welcome</source>
-            <translation>Laipni lūdzam</translation>
-        </message>
-        <message>
-            <source>Make it feel like home</source>
-            <translation>Padariet to par savām mājām</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>Pārnesiet savus failus</translation>
-        </message>
-        <message>
-            <source>Your privacy</source>
-            <translation>Jūsu konfidencialitāte</translation>
-        </message>
-        <message>
-            <source>Apps to get started</source>
-            <translation>Lietotnes, ar ko sākt</translation>
-        </message>
-        <message>
-            <source>Setup steps</source>
-            <translation>Iestatīšanas soļi</translation>
-        </message>
-        <message>
-            <source>%1, done</source>
-            <translation>%1, gatavs</translation>
-        </message>
-        <message>
-            <source>%1, current step</source>
-            <translation>%1, pašreizējais solis</translation>
-        </message>
-        <message>
-            <source>You can change all of this later in Settings &gt; Personalisation.</source>
-            <translation>Visu šo varat mainīt vēlāk sadaļā Iestatījumi &gt; Personalizēšana.</translation>
-        </message>
         <message>
             <source>Set up later</source>
             <translation>Iestatīt vēlāk</translation>
@@ -880,10 +864,6 @@
         <message>
             <source>Connect to Wi-Fi</source>
             <translation>Savienoties ar Wi-Fi</translation>
-        </message>
-        <message>
-            <source>Wild OS needs the internet to fetch security updates and set up Windows programs.</source>
-            <translation>Wild OS nepieciešams internets, lai iegūtu drošības atjauninājumus un iestatītu Windows programmas.</translation>
         </message>
         <message>
             <source>You can skip this and connect later.</source>
@@ -974,10 +954,6 @@
             <translation>Jūs esat savienots ar tīkla kabeli.</translation>
         </message>
         <message>
-            <source>Using a network cable? You are already connected.</source>
-            <translation>Izmantojat tīkla kabeli? Jūs jau esat savienots.</translation>
-        </message>
-        <message>
             <source>The online service didn't answer. You can change the time zone in Settings.</source>
             <translation>Tiešsaistes pakalpojums neatbildēja. Laika joslu varat mainīt sadaļā Iestatījumi.</translation>
         </message>
@@ -1028,6 +1004,26 @@
         <message>
             <source>That couldn't be saved. Wild OS asks again once you're signed in.</source>
             <translation>To neizdevās saglabāt. Wild OS jautās vēlreiz, kad būsiet pierakstījies.</translation>
+        </message>
+        <message>
+            <source>Wild OS uses the internet for security updates and to finish the things you chose.</source>
+            <translation>Wild OS izmanto internetu drošības atjauninājumiem un lai pabeigtu jūsu izvēlēto.</translation>
+        </message>
+        <message>
+            <source>Secured</source>
+            <translation>Drošs</translation>
+        </message>
+        <message>
+            <source>Join</source>
+            <translation>Pievienoties</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Pievienot</translation>
+        </message>
+        <message>
+            <source>Using a network cable? This step is skipped when you are already online.</source>
+            <translation>Izmantojat tīkla kabeli? Šis solis tiek izlaists, ja jau esat tiešsaistē.</translation>
         </message>
     </context>
     <context>
@@ -1140,10 +1136,6 @@
             <translation>Windows šajā datorā ir šifrēts ar BitLocker, tāpēc Wild OS nevar nolasīt jūsu failus no tā. Tā vietā nokopējiet tos uz USB disku no Windows.</translation>
         </message>
         <message>
-            <source>There's no Windows on this computer, so there's nothing to copy. If your files are on a USB drive, open Files after setup.</source>
-            <translation>Šajā datorā nav Windows, tāpēc nav ko kopēt. Ja jūsu faili ir USB diskā, pēc iestatīšanas atveriet Faili.</translation>
-        </message>
-        <message>
             <source>Not found</source>
             <translation>Nav atrasts</translation>
         </message>
@@ -1214,6 +1206,14 @@
         <message>
             <source>Copying %1, %2. You can start using Wild OS while it runs.</source>
             <translation>Notiek kopēšana: %1, %2. Kamēr tā notiek, varat sākt lietot Wild OS.</translation>
+        </message>
+        <message>
+            <source>There is no Windows on this PC to copy from. You can copy from a USB drive or another disk.</source>
+            <translation>Šajā datorā nav Windows, no kuras kopēt. Varat kopēt no USB diska vai cita diska.</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>Tukšs</translation>
         </message>
     </context>
     <context>

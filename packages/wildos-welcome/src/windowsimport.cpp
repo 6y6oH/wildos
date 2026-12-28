@@ -30,6 +30,17 @@ const QStringList skippedPartTypes = {
     QStringLiteral("de94bba4-06d1-4d40-a16a-bfd50179d6ac"), // recovery
     QStringLiteral("e3c9e316-0b5c-4db8-817d-f92df00215ae"), // reserved
     QStringLiteral("0x27"),
+    QStringLiteral("c12a7328-f81f-11d2-ba4b-00a0c93ec93b"), // start-up files
+    QStringLiteral("0xef"),
+};
+
+// What a USB drive or a spare disk comes with.
+const QStringList plainFileSystems = {QStringLiteral("ntfs"), QStringLiteral("exfat"), QStringLiteral("vfat"), QStringLiteral("ext4"), QStringLiteral("btrfs")};
+
+// Folders a drive keeps for itself, by name in lower case.
+const QStringList driveFolders = {
+    QStringLiteral("$recycle.bin"), QStringLiteral("system volume information"), QStringLiteral("lost+found"),
+    QStringLiteral("lost.dir"), QStringLiteral("recovery"), QStringLiteral("found.000"),
 };
 
 // Folders under Users that belong to Windows rather than to a person.
@@ -104,6 +115,18 @@ qint64 folderSize(const QStringList &paths)
     return total;
 }
 
+QStringList plainFolders(const QString &root)
+{
+    QStringList names;
+    const auto entries = QDir(root).entryInfoList(QDir::Dirs | QDir::NoDotAndDotDot | QDir::NoSymLinks | QDir::Readable, QDir::Name | QDir::IgnoreCase);
+    for (const QFileInfo &entry : entries) {
+        if (!driveFolders.contains(entry.fileName().toLower())) {
+            names << entry.fileName();
+        }
+    }
+    return names;
+}
+
 QDBusMessage filesystemCall(const QString &kname, const QString &method)
 {
     auto message = QDBusMessage::createMethodCall(QStringLiteral("org.freedesktop.UDisks2"),
@@ -145,10 +168,18 @@ QVariantList WindowsImport::sources() const
         list.append(QVariantMap{
             {QStringLiteral("label"), drive.label},
             {QStringLiteral("user"), source.user},
-            {QStringLiteral("detail"), QCoreApplication::translate("WindowsImport", "Found on this computer, user folder \"%1\"").arg(source.user)},
+            {QStringLiteral("plain"), source.plain},
+            {QStringLiteral("detail"), source.plain ? formatBytes(drive.size, true)
+                                                    : QCoreApplication::translate("WindowsImport", "Found on this computer, user folder \"%1\"").arg(source.user)},
         });
     }
     return list;
+}
+
+void WindowsImport::lookForDrives()
+{
+    m_everyDrive = true;
+    scan();
 }
 
 void WindowsImport::scan()
@@ -201,7 +232,13 @@ void WindowsImport::readBlockDevices()
                 m_sawBitLocker = true;
                 continue;
             }
-            if (fstype != QLatin1String("ntfs") || skippedPartTypes.contains(partType)) {
+            const QString mountPoint = device.value(QStringLiteral("mountpoint")).toString();
+            // Never the system's own: what is not mounted, or mounted where
+            // drives a person opens go.
+            const bool someones = mountPoint.isEmpty() || mountPoint.startsWith(QLatin1String("/media/")) || mountPoint.startsWith(QLatin1String("/run/media/"))
+                || mountPoint.startsWith(QLatin1String("/mnt"));
+            const bool other = m_everyDrive && someones && plainFileSystems.contains(fstype);
+            if ((fstype != QLatin1String("ntfs") && !other) || skippedPartTypes.contains(partType)) {
                 continue;
             }
             Drive drive;
@@ -209,9 +246,9 @@ void WindowsImport::readBlockDevices()
             drive.kname = device.value(QStringLiteral("kname")).toString();
             drive.label = device.value(QStringLiteral("label")).toString();
             drive.size = device.value(QStringLiteral("size")).toVariant().toLongLong();
-            drive.mountPoint = device.value(QStringLiteral("mountpoint")).toString();
+            drive.mountPoint = mountPoint;
             // A few hundred megabytes is a Windows tools partition, not C:.
-            if (drive.size > 0 && drive.size < 2LL * 1000 * 1000 * 1000) {
+            if (!m_everyDrive && drive.size > 0 && drive.size < 2LL * 1000 * 1000 * 1000) {
                 continue;
             }
             m_drives.append(drive);
@@ -275,6 +312,13 @@ void WindowsImport::inspect(int driveIndex)
 
     const QString users = childIgnoringCase(drive.mountPoint, QStringLiteral("Users"));
     if (users.isEmpty()) {
+        if (m_everyDrive && !drive.hasWindows && !plainFolders(drive.mountPoint).isEmpty()) {
+            Source source;
+            source.drive = driveIndex;
+            source.home = drive.mountPoint;
+            source.plain = true;
+            m_sources.append(source);
+        }
         return;
     }
     QList<std::pair<QDateTime, Source>> found;
@@ -321,7 +365,7 @@ void WindowsImport::finishScan()
     } else if (m_sawBitLocker) {
         setState(QStringLiteral("locked"), QCoreApplication::translate("WindowsImport", "Windows on this computer is encrypted with BitLocker, so Wild OS can't read your files from it. Copy them to a USB drive from Windows instead."));
     } else {
-        setState(QStringLiteral("none"), QCoreApplication::translate("WindowsImport", "There's no Windows on this computer, so there's nothing to copy. If your files are on a USB drive, open Files after setup."));
+        setState(QStringLiteral("none"), QCoreApplication::translate("WindowsImport", "There is no Windows on this PC to copy from. You can copy from a USB drive or another disk."));
     }
 }
 
@@ -338,9 +382,13 @@ void WindowsImport::choose(int index)
 void WindowsImport::buildFolders()
 {
     const Source &source = m_sources.at(m_current);
-    const int generation = ++m_generation;
+    ++m_generation;
     m_folders.clear();
     m_pendingSizes = 0;
+    if (source.plain) {
+        buildPlainFolders();
+        return;
+    }
 
     // Every other account on the same drive comes along too, each into a
     // folder of its own ("Documents/From Sam"), so two people's files never
@@ -393,76 +441,7 @@ void WindowsImport::buildFolders()
         if (from.isEmpty()) {
             continue;
         }
-        ++m_pendingSizes;
-        const int row = m_folders.size() - 1;
-        auto watcher = new QFutureWatcher<QList<qint64>>(this);
-        connect(watcher, &QFutureWatcher<QList<qint64>>::finished, this, [this, watcher, row, generation] {
-            watcher->deleteLater();
-            if (generation != m_generation) {
-                return;
-            }
-            QVariantMap folder = m_folders.at(row).toMap();
-            const QList<qint64> sizes = watcher->result();
-            QVariantList parts = folder.value(QStringLiteral("parts")).toList();
-            qint64 size = 0;
-            QStringList others;
-            for (int i = 0; i < parts.size() && i < sizes.size(); ++i) {
-                QVariantMap part = parts.at(i).toMap();
-                part.insert(QStringLiteral("size"), sizes.at(i));
-                parts[i] = part;
-                size += sizes.at(i);
-                if (i > 0 && sizes.at(i) > 0) {
-                    others << part.value(QStringLiteral("user")).toString();
-                }
-            }
-            folder.insert(QStringLiteral("parts"), parts);
-            folder.insert(QStringLiteral("size"), size);
-            folder.insert(QStringLiteral("sized"), true);
-            // Shown after the size: "2.1 GB, also from Sam".
-            folder.insert(QStringLiteral("also"), others.join(QStringLiteral(" and ")));
-            if (size == 0) {
-                folder.insert(QStringLiteral("enabled"), false);
-                folder.insert(QStringLiteral("checked"), false);
-                folder.insert(QStringLiteral("detail"), QStringLiteral("Empty"));
-            }
-            m_folders[row] = folder;
-            --m_pendingSizes;
-            if (m_pendingSizes == 0) {
-                // Leave room on this drive: if everything will not fit, the
-                // biggest folders start unticked and the person decides.
-                const qint64 room = qint64(double(freeBytes()) * 0.95);
-                while (selectedBytes() > room) {
-                    int biggest = -1;
-                    qint64 biggestSize = -1;
-                    for (int i = 0; i < m_folders.size(); ++i) {
-                        const QVariantMap f = m_folders.at(i).toMap();
-                        if (f.value(QStringLiteral("checked")).toBool() && f.value(QStringLiteral("key")) != QLatin1String("bookmarks")
-                            && f.value(QStringLiteral("size")).toLongLong() > biggestSize) {
-                            biggest = i;
-                            biggestSize = f.value(QStringLiteral("size")).toLongLong();
-                        }
-                    }
-                    if (biggest < 0) {
-                        break;
-                    }
-                    QVariantMap f = m_folders.at(biggest).toMap();
-                    f.insert(QStringLiteral("checked"), false);
-                    m_folders[biggest] = f;
-                }
-            }
-            Q_EMIT foldersChanged();
-        });
-        QList<QStringList> partPaths;
-        for (const QVariant &part : std::as_const(parts)) {
-            partPaths << part.toMap().value(QStringLiteral("from")).toStringList();
-        }
-        watcher->setFuture(QtConcurrent::run([partPaths] {
-            QList<qint64> sizes;
-            for (const QStringList &paths : partPaths) {
-                sizes << folderSize(paths);
-            }
-            return sizes;
-        }));
+        measure(m_folders.size() - 1);
     }
 
     const QList<BrowserProfile> browsers = Bookmarks::findWindowsProfiles(source.home);
@@ -495,6 +474,115 @@ void WindowsImport::buildFolders()
         {QStringLiteral("detail"), detail},
     });
     Q_EMIT foldersChanged();
+}
+
+// A drive's own folders. One called Documents or Pictures, whatever its
+// case, goes into the folder of that name here; the rest go beside them.
+void WindowsImport::buildPlainFolders()
+{
+    const Source source = m_sources.at(m_current);
+    const auto names = plainFolders(source.home);
+    for (const QString &name : names) {
+        QString to = QDir::homePath() + QLatin1Char('/') + name;
+        for (const FolderSpec &spec : folderSpecs) {
+            if (name.compare(QLatin1String(spec.name), Qt::CaseInsensitive) == 0) {
+                to = QStandardPaths::writableLocation(spec.location);
+            }
+        }
+        const QStringList from{source.home + QLatin1Char('/') + name};
+        m_folders.append(QVariantMap{
+            {QStringLiteral("key"), QStringLiteral("folder:") + name},
+            {QStringLiteral("name"), name},
+            {QStringLiteral("from"), from},
+            {QStringLiteral("parts"), QVariantList{QVariantMap{{QStringLiteral("user"), QString()}, {QStringLiteral("from"), from},
+                                                               {QStringLiteral("to"), to}, {QStringLiteral("size"), qint64(0)}}}},
+            {QStringLiteral("to"), to},
+            {QStringLiteral("size"), qint64(0)},
+            {QStringLiteral("sized"), false},
+            {QStringLiteral("enabled"), true},
+            // Picked one by one: a drive can hold anything.
+            {QStringLiteral("checked"), false},
+            {QStringLiteral("detail"), QString()},
+        });
+        measure(m_folders.size() - 1);
+    }
+    Q_EMIT foldersChanged();
+}
+
+// Adds up a folder in the background and shows its size when it is known.
+void WindowsImport::measure(int row)
+{
+    ++m_pendingSizes;
+    const int generation = m_generation;
+    const QVariantList parts = m_folders.at(row).toMap().value(QStringLiteral("parts")).toList();
+    auto watcher = new QFutureWatcher<QList<qint64>>(this);
+    connect(watcher, &QFutureWatcher<QList<qint64>>::finished, this, [this, watcher, row, generation] {
+        watcher->deleteLater();
+        if (generation != m_generation) {
+            return;
+        }
+        QVariantMap folder = m_folders.at(row).toMap();
+        const QList<qint64> sizes = watcher->result();
+        QVariantList parts = folder.value(QStringLiteral("parts")).toList();
+        qint64 size = 0;
+        QStringList others;
+        for (int i = 0; i < parts.size() && i < sizes.size(); ++i) {
+            QVariantMap part = parts.at(i).toMap();
+            part.insert(QStringLiteral("size"), sizes.at(i));
+            parts[i] = part;
+            size += sizes.at(i);
+            if (i > 0 && sizes.at(i) > 0) {
+                others << part.value(QStringLiteral("user")).toString();
+            }
+        }
+        folder.insert(QStringLiteral("parts"), parts);
+        folder.insert(QStringLiteral("size"), size);
+        folder.insert(QStringLiteral("sized"), true);
+        // Shown after the size: "2.1 GB, also from Sam".
+        folder.insert(QStringLiteral("also"), others.join(QStringLiteral(" and ")));
+        if (size == 0) {
+            folder.insert(QStringLiteral("enabled"), false);
+            folder.insert(QStringLiteral("checked"), false);
+            folder.insert(QStringLiteral("detail"), QCoreApplication::translate("WindowsImport", "Empty"));
+        }
+        m_folders[row] = folder;
+        --m_pendingSizes;
+        if (m_pendingSizes == 0) {
+            // Leave room on this drive: if everything will not fit, the
+            // biggest folders start unticked and the person decides.
+            const qint64 room = qint64(double(freeBytes()) * 0.95);
+            while (selectedBytes() > room) {
+                int biggest = -1;
+                qint64 biggestSize = -1;
+                for (int i = 0; i < m_folders.size(); ++i) {
+                    const QVariantMap f = m_folders.at(i).toMap();
+                    if (f.value(QStringLiteral("checked")).toBool() && f.value(QStringLiteral("key")) != QLatin1String("bookmarks")
+                        && f.value(QStringLiteral("size")).toLongLong() > biggestSize) {
+                        biggest = i;
+                        biggestSize = f.value(QStringLiteral("size")).toLongLong();
+                    }
+                }
+                if (biggest < 0) {
+                    break;
+                }
+                QVariantMap f = m_folders.at(biggest).toMap();
+                f.insert(QStringLiteral("checked"), false);
+                m_folders[biggest] = f;
+            }
+        }
+        Q_EMIT foldersChanged();
+    });
+    QList<QStringList> partPaths;
+    for (const QVariant &part : parts) {
+        partPaths << part.toMap().value(QStringLiteral("from")).toStringList();
+    }
+    watcher->setFuture(QtConcurrent::run([partPaths] {
+        QList<qint64> sizes;
+        for (const QStringList &paths : partPaths) {
+            sizes << folderSize(paths);
+        }
+        return sizes;
+    }));
 }
 
 qint64 WindowsImport::selectedBytes() const

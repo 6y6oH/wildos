@@ -8,24 +8,12 @@
             <translation>Opprett kontoen din</translation>
         </message>
         <message>
-            <source>This account lives on this computer only. Wild OS never asks you to sign in online.</source>
-            <translation>Denne kontoen finnes bare på denne datamaskinen. Wild OS ber deg aldri logge på på nett.</translation>
-        </message>
-        <message>
             <source>Creating your account.</source>
             <translation>Oppretter kontoen din.</translation>
         </message>
         <message>
             <source>The hint can't contain the password itself.</source>
             <translation>Hintet kan ikke inneholde selve passordet.</translation>
-        </message>
-        <message>
-            <source>This is also the password for installing software and changing settings.</source>
-            <translation>Dette er også passordet for å installere programvare og endre innstillinger.</translation>
-        </message>
-        <message>
-            <source>Choose picture</source>
-            <translation>Velg bilde</translation>
         </message>
         <message>
             <source>Your name</source>
@@ -84,18 +72,6 @@
             <translation>Valgfritt</translation>
         </message>
         <message>
-            <source>Choose a picture</source>
-            <translation>Velg et bilde</translation>
-        </message>
-        <message>
-            <source>You can use one of your own photos later, in Settings &gt; Accounts.</source>
-            <translation>Du kan bruke et av dine egne bilder senere, i Innstillinger &gt; Kontoer.</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <translation>Lukk</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>Tilbake</translation>
         </message>
@@ -114,6 +90,50 @@
         <message>
             <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
             <translation>Automatisk pålogging er tryggere. Velg et passord her, og slå det deretter på i Innstillinger &gt; Kontoer &gt; Påloggingsalternativer.</translation>
+        </message>
+        <message>
+            <source>It lives on this PC only. Wild OS never asks you to sign in online.</source>
+            <translation>Den finnes bare på denne PC-en. Wild OS ber deg aldri om å logge på en nettkonto.</translation>
+        </message>
+        <message>
+            <source>You can add your own photo later in Settings, under Accounts.</source>
+            <translation>Du kan legge til ditt eget bilde senere i Innstillinger, under Kontoer.</translation>
+        </message>
+        <message>
+            <source>Use one password for everything</source>
+            <translation>Bruk ett passord til alt</translation>
+        </message>
+        <message>
+            <source>The same password unlocks the disk, signs you in and installs software.</source>
+            <translation>Det samme passordet låser opp disken, logger deg på og installerer programvare.</translation>
+        </message>
+        <message>
+            <source>The disk keeps its own password. You choose a second one for this account.</source>
+            <translation>Disken beholder sitt eget passord. Du velger et annet for denne kontoen.</translation>
+        </message>
+        <message>
+            <source>Your disk password</source>
+            <translation>Diskpassordet ditt</translation>
+        </message>
+        <message>
+            <source>That's right</source>
+            <translation>Det stemmer</translation>
+        </message>
+        <message>
+            <source>That is not the disk password yet</source>
+            <translation>Det er ikke diskpassordet ennå</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Sjekker</translation>
+        </message>
+        <message>
+            <source>Type it once more to use it for this account too.</source>
+            <translation>Skriv det én gang til for å bruke det for denne kontoen også.</translation>
+        </message>
+        <message>
+            <source>Also used to install software and change settings.</source>
+            <translation>Brukes også til å installere programvare og endre innstillinger.</translation>
         </message>
     </context>
     <context>
@@ -265,36 +285,12 @@
             <translation>Ta med filene dine</translation>
         </message>
         <message>
-            <source>We found Windows on this computer. Choose what to copy into Wild OS. Nothing is removed from Windows.</source>
-            <translation>Vi fant Windows på denne datamaskinen. Velg hva som skal kopieres til Wild OS. Ingenting fjernes fra Windows.</translation>
-        </message>
-        <message>
-            <source>Looking for Windows on this computer. Nothing on it will be changed.</source>
-            <translation>Leter etter Windows på denne datamaskinen. Ingenting på den endres.</translation>
-        </message>
-        <message>
             <source>Copy your documents, photos and music from Windows. Nothing is removed from Windows.</source>
             <translation>Kopier dokumentene, bildene og musikken din fra Windows. Ingenting fjernes fra Windows.</translation>
         </message>
         <message>
-            <source>Copies in the background once you're signed in. You'll get a notification when it's done.</source>
-            <translation>Kopierer i bakgrunnen når du er pålogget. Du får et varsel når det er ferdig.</translation>
-        </message>
-        <message>
-            <source>Copying in the background. You'll get a notification when it's done.</source>
-            <translation>Kopierer i bakgrunnen. Du får et varsel når det er ferdig.</translation>
-        </message>
-        <message>
             <source>Working out how much there is to copy.</source>
             <translation>Finner ut hvor mye som skal kopieres.</translation>
-        </message>
-        <message>
-            <source>That's more than the %1 free on this computer. Untick something to make room.</source>
-            <translation>Det er mer enn de %1 som er ledige på denne datamaskinen. Fjern merket for noe for å få plass.</translation>
-        </message>
-        <message>
-            <source>Looking for Windows</source>
-            <translation>Leter etter Windows</translation>
         </message>
         <message>
             <source>Windows is locked</source>
@@ -303,10 +299,6 @@
         <message>
             <source>Windows can't be read right now</source>
             <translation>Windows kan ikke leses akkurat nå</translation>
-        </message>
-        <message>
-            <source>No Windows found</source>
-            <translation>Fant ikke Windows</translation>
         </message>
         <message>
             <source>This takes a few seconds.</source>
@@ -329,16 +321,8 @@
             <translation>Måler</translation>
         </message>
         <message>
-            <source>Skip</source>
-            <translation>Hopp over</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>Tilbake</translation>
-        </message>
-        <message>
-            <source>Copy and continue</source>
-            <translation>Kopier og fortsett</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -347,6 +331,50 @@
         <message>
             <source>%1, user folder "%2"</source>
             <translation>%1, brukermappe «%2»</translation>
+        </message>
+        <message>
+            <source>Choose what to copy. Nothing is removed from the drive.</source>
+            <translation>Velg hva som skal kopieres. Ingenting fjernes fra stasjonen.</translation>
+        </message>
+        <message>
+            <source>We found Windows on this PC. Choose what to copy. Nothing is removed from Windows.</source>
+            <translation>Vi fant Windows på denne PC-en. Velg hva som skal kopieres. Ingenting fjernes fra Windows.</translation>
+        </message>
+        <message>
+            <source>That's more than the %1 free on this computer. Turn something off to make room.</source>
+            <translation>Det er mer enn de %1 som er ledig på denne datamaskinen. Slå av noe for å få plass.</translation>
+        </message>
+        <message>
+            <source>Looking for drives</source>
+            <translation>Søker etter stasjoner</translation>
+        </message>
+        <message>
+            <source>Choose a drive</source>
+            <translation>Velg en stasjon</translation>
+        </message>
+        <message>
+            <source>No drive with folders on it was found. Plug one in and look again.</source>
+            <translation>Fant ingen stasjon med mapper. Koble til en og søk på nytt.</translation>
+        </message>
+        <message>
+            <source>Plug it in, then pick the folders to copy.</source>
+            <translation>Koble den til, og velg deretter mappene som skal kopieres.</translation>
+        </message>
+        <message>
+            <source>Look for drives</source>
+            <translation>Søk etter stasjoner</translation>
+        </message>
+        <message>
+            <source>Copies in the background once you are signed in. You get a notification when it is done.</source>
+            <translation>Kopieres i bakgrunnen når du har logget på. Du får et varsel når det er ferdig.</translation>
+        </message>
+        <message>
+            <source>Copying in the background. You get a notification when it is done.</source>
+            <translation>Kopierer i bakgrunnen. Du får et varsel når det er ferdig.</translation>
+        </message>
+        <message>
+            <source>Copies in the background. You get a notification when it is done.</source>
+            <translation>Kopieres i bakgrunnen. Du får et varsel når det er ferdig.</translation>
         </message>
     </context>
     <context>
@@ -378,14 +406,6 @@
     </context>
     <context>
         <name>FirstRun</name>
-        <message>
-            <source>Your files weren't copied from Windows</source>
-            <translation>Filene dine ble ikke kopiert fra Windows</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
-            <translation>Wild OS kunne ikke åpne Windows-stasjonen igjen. Kopier dem med Filer i stedet. Ingenting ble endret på Windows.</translation>
-        </message>
         <message>
             <source>Windows mode's background service didn't answer.</source>
             <translation>Bakgrunnstjenesten til Windows-modus svarte ikke.</translation>
@@ -450,44 +470,20 @@
             <source>the download stopped.</source>
             <translation>nedlastingen stoppet.</translation>
         </message>
+        <message>
+            <source>Your files weren't copied</source>
+            <translation>Filene dine ble ikke kopiert</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open that drive again. Copy them with Files instead. Nothing on it was changed.</source>
+            <translation>Wild OS kunne ikke åpne stasjonen igjen. Kopier filene med Filer-appen i stedet. Ingenting på stasjonen ble endret.</translation>
+        </message>
     </context>
     <context>
         <name>HomeStep</name>
         <message>
-            <source>Make it feel like home</source>
-            <translation>Få det til å føles som hjemme</translation>
-        </message>
-        <message>
-            <source>Coming from Windows? Pick the layout you're used to.</source>
-            <translation>Kommer du fra Windows? Velg oppsettet du er vant til.</translation>
-        </message>
-        <message>
-            <source>Taskbar</source>
-            <translation>Oppgavelinje</translation>
-        </message>
-        <message>
-            <source>Taskbar layout</source>
-            <translation>Oppsett av oppgavelinjen</translation>
-        </message>
-        <message>
             <source>Centred</source>
             <translation>Sentrert</translation>
-        </message>
-        <message>
-            <source>Like Windows 11</source>
-            <translation>Som Windows 11</translation>
-        </message>
-        <message>
-            <source>Left-aligned</source>
-            <translation>Venstrejustert</translation>
-        </message>
-        <message>
-            <source>Like Windows 10</source>
-            <translation>Som Windows 10</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
-            <translation>Wild OS kunne ikke nå oppgavelinjen, så oppsettet kan ikke endres akkurat nå. Du kan endre det senere i Innstillinger &gt; Tilpasning &gt; Oppgavelinje.</translation>
         </message>
         <message>
             <source>Appearance</source>
@@ -530,10 +526,6 @@
             <translation>Forankret</translation>
         </message>
         <message>
-            <source>Along the edge of the screen, like Windows</source>
-            <translation>Langs kanten av skjermen, som i Windows</translation>
-        </message>
-        <message>
             <source>Floating</source>
             <translation>Flytende</translation>
         </message>
@@ -541,13 +533,53 @@
             <source>Rounded panels just above the edge</source>
             <translation>Avrundede paneler rett over kanten</translation>
         </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>Gjør den til din</translation>
+        </message>
+        <message>
+            <source>Every change shows straight away, here and on the desktop behind.</source>
+            <translation>Alle endringer vises med en gang, her og på skrivebordet bak.</translation>
+        </message>
+        <message>
+            <source>More of this is in Settings under Personalisation.</source>
+            <translation>Du finner mer av dette i Innstillinger under Tilpasning.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't reach the taskbar, so where its icons sit can't be changed right now. It is in Settings under Personalisation.</source>
+            <translation>Wild OS fikk ikke kontakt med oppgavelinjen, så plasseringen av ikonene kan ikke endres akkurat nå. Du finner det i Innstillinger under Tilpasning.</translation>
+        </message>
+        <message>
+            <source>A preview of your desktop</source>
+            <translation>En forhåndsvisning av skrivebordet</translation>
+        </message>
+        <message>
+            <source>Taskbar icons</source>
+            <translation>Ikoner på oppgavelinjen</translation>
+        </message>
+        <message>
+            <source>On the left, like Windows 10</source>
+            <translation>Til venstre, som i Windows 10</translation>
+        </message>
+        <message>
+            <source>In the middle, like Windows 11</source>
+            <translation>I midten, som i Windows 11</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>Venstre</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen</source>
+            <translation>Langs kanten av skjermen</translation>
+        </message>
+        <message>
+            <source>Light by day and dark after sunset</source>
+            <translation>Lyst om dagen og mørkt etter solnedgang</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
-        <message>
-            <source>Region and language</source>
-            <translation>Region og språk</translation>
-        </message>
         <message>
             <source>Wi-Fi</source>
             <translation>Wi-Fi</translation>
@@ -557,28 +589,36 @@
             <translation>Kontoen din</translation>
         </message>
         <message>
-            <source>Make it feel like home</source>
-            <translation>Få det til å føles som hjemme</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>Ta med filene dine</translation>
-        </message>
-        <message>
             <source>Your privacy</source>
             <translation>Personvernet ditt</translation>
         </message>
         <message>
-            <source>Your Windows programs</source>
-            <translation>Windows-programmene dine</translation>
-        </message>
-        <message>
-            <source>Welcome to Wild OS</source>
-            <translation>Velkommen til Wild OS</translation>
-        </message>
-        <message>
             <source>Wild OS could not finish setting up. Restart the computer to try again.</source>
             <translation>Wild OS kunne ikke fullføre oppsettet. Start datamaskinen på nytt for å prøve igjen.</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>Region og tid</translation>
+        </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>Gjør den til din</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>Filene dine</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows-programmer</translation>
+        </message>
+        <message>
+            <source>Welcome</source>
+            <translation>Velkommen</translation>
+        </message>
+        <message>
+            <source>Set up Wild OS</source>
+            <translation>Konfigurer Wild OS</translation>
         </message>
     </context>
     <context>
@@ -638,16 +678,8 @@
             <translation>Personvernet ditt</translation>
         </message>
         <message>
-            <source>Here is everything that could leave this computer, in plain English. Change any of it later in Settings.</source>
-            <translation>Her er alt som kan forlate denne datamaskinen, på vanlig norsk. Endre hva som helst av det senere i Innstillinger.</translation>
-        </message>
-        <message>
             <source>No account, no advertising ID, no tracking</source>
             <translation>Ingen konto, ingen annonse-ID, ingen sporing</translation>
-        </message>
-        <message>
-            <source>Everything below starts off unless it is needed to keep you safe.</source>
-            <translation>Alt nedenfor starter av, med mindre det trengs for å holde deg trygg.</translation>
         </message>
         <message>
             <source>Check for security updates</source>
@@ -656,14 +688,6 @@
         <message>
             <source>Checks for fixes once a day. Nothing about you is sent.</source>
             <translation>Ser etter rettelser én gang om dagen. Ingenting om deg sendes.</translation>
-        </message>
-        <message>
-            <source>On</source>
-            <translation>På</translation>
-        </message>
-        <message>
-            <source>Off</source>
-            <translation>Av</translation>
         </message>
         <message>
             <source>Saving your last change</source>
@@ -678,32 +702,12 @@
             <translation>Send krasjrapporter</translation>
         </message>
         <message>
-            <source>Helps fix bugs. Sent only when an app crashes, with nothing personal in it.</source>
-            <translation>Hjelper med å rette feil. Sendes bare når en app krasjer, uten noe personlig i seg.</translation>
-        </message>
-        <message>
             <source>The crash reporter isn't installed on this computer.</source>
             <translation>Krasjrapportereren er ikke installert på denne datamaskinen.</translation>
         </message>
         <message>
             <source>Location for weather and maps</source>
             <translation>Posisjon for vær og kart</translation>
-        </message>
-        <message>
-            <source>On. Apps must still ask you before using it. Choose which in Settings, Privacy and security.</source>
-            <translation>På. Apper må fortsatt spørre deg før de bruker den. Velg hvilke i Innstillinger, Personvern og sikkerhet.</translation>
-        </message>
-        <message>
-            <source>Off. This computer has no location service, so no app can find out where you are.</source>
-            <translation>Av. Denne datamaskinen har ingen posisjonstjeneste, så ingen app kan finne ut hvor du er.</translation>
-        </message>
-        <message>
-            <source>Search the web from Start</source>
-            <translation>Søk på nettet fra Start</translation>
-        </message>
-        <message>
-            <source>Start searches this computer only. Nothing you type in Start leaves it.</source>
-            <translation>Start søker bare på denne datamaskinen. Ingenting du skriver i Start forlater den.</translation>
         </message>
         <message>
             <source>Back</source>
@@ -717,29 +721,37 @@
             <source>Continue</source>
             <translation>Fortsett</translation>
         </message>
+        <message>
+            <source>Everything that could leave this PC, in plain English. Change any of it later in Settings.</source>
+            <translation>Alt som kan forlate denne PC-en, forklart med enkle ord. Du kan endre alt senere i Innstillinger.</translation>
+        </message>
+        <message>
+            <source>Signing you in.</source>
+            <translation>Logger deg på.</translation>
+        </message>
+        <message>
+            <source>Only when an app crashes, with nothing personal in it.</source>
+            <translation>Bare når en app krasjer, og uten personlige opplysninger.</translation>
+        </message>
+        <message>
+            <source>Apps must still ask you before using it.</source>
+            <translation>Apper må fortsatt spørre deg før de bruker den.</translation>
+        </message>
+        <message>
+            <source>The location service isn't installed on this computer.</source>
+            <translation>Posisjonstjenesten er ikke installert på denne datamaskinen.</translation>
+        </message>
+        <message>
+            <source>Start searches this PC only</source>
+            <translation>Start søker bare på denne PC-en</translation>
+        </message>
+        <message>
+            <source>Nothing you type in Start leaves it.</source>
+            <translation>Ingenting du skriver i Start, forlater den.</translation>
+        </message>
     </context>
     <context>
         <name>RegionStep</name>
-        <message>
-            <source>Region and language</source>
-            <translation>Region og språk</translation>
-        </message>
-        <message>
-            <source>We picked these from the installer. Check they look right; you can change them later in Settings.</source>
-            <translation>Vi valgte disse fra installasjonsprogrammet. Sjekk at de ser riktige ut. Du kan endre dem senere i Innstillinger.</translation>
-        </message>
-        <message>
-            <source>Takes about 5 minutes. You can change everything later.</source>
-            <translation>Tar omtrent 5 minutter. Du kan endre alt senere.</translation>
-        </message>
-        <message>
-            <source>Display language</source>
-            <translation>Visningsspråk</translation>
-        </message>
-        <message>
-            <source>Used for local content, like the Store and weather</source>
-            <translation>Brukes til lokalt innhold, som Store og vær</translation>
-        </message>
         <message>
             <source>Time zone</source>
             <translation>Tidssone</translation>
@@ -777,20 +789,8 @@
             <translation>Tid</translation>
         </message>
         <message>
-            <source>Numbers</source>
-            <translation>Tall</translation>
-        </message>
-        <message>
-            <source>Currency</source>
-            <translation>Valuta</translation>
-        </message>
-        <message>
             <source>Measurements</source>
             <translation>Målenheter</translation>
-        </message>
-        <message>
-            <source>Change formats</source>
-            <translation>Endre formater</translation>
         </message>
         <message>
             <source>Formats</source>
@@ -805,52 +805,36 @@
             <translation>Fortsett</translation>
         </message>
         <message>
-            <source>Search languages</source>
-            <translation>Søk etter språk</translation>
-        </message>
-        <message>
             <source>Search by city or country</source>
             <translation>Søk etter by eller land</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>Region og tid</translation>
+        </message>
+        <message>
+            <source>Picked from your language. Check they look right.</source>
+            <translation>Valgt ut fra språket ditt. Sjekk at det ser riktig ut.</translation>
+        </message>
+        <message>
+            <source>About 3 minutes. You can change everything later.</source>
+            <translation>Omtrent 3 minutter. Du kan endre alt senere.</translation>
+        </message>
+        <message>
+            <source>Search by language or country</source>
+            <translation>Søk etter språk eller land</translation>
+        </message>
+        <message>
+            <source>Dates, numbers, money and measurements.</source>
+            <translation>Datoer, tall, penger og målinger.</translation>
+        </message>
+        <message>
+            <source>Money</source>
+            <translation>Penger</translation>
         </message>
     </context>
     <context>
         <name>Sidebar</name>
-        <message>
-            <source>Welcome</source>
-            <translation>Velkommen</translation>
-        </message>
-        <message>
-            <source>Make it feel like home</source>
-            <translation>Få det til å føles som hjemme</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>Ta med filene dine</translation>
-        </message>
-        <message>
-            <source>Your privacy</source>
-            <translation>Personvernet ditt</translation>
-        </message>
-        <message>
-            <source>Apps to get started</source>
-            <translation>Apper å komme i gang med</translation>
-        </message>
-        <message>
-            <source>Setup steps</source>
-            <translation>Oppsettstrinn</translation>
-        </message>
-        <message>
-            <source>%1, done</source>
-            <translation>%1, ferdig</translation>
-        </message>
-        <message>
-            <source>%1, current step</source>
-            <translation>%1, gjeldende trinn</translation>
-        </message>
-        <message>
-            <source>You can change all of this later in Settings &gt; Personalisation.</source>
-            <translation>Du kan endre alt dette senere i Innstillinger &gt; Tilpasning.</translation>
-        </message>
         <message>
             <source>Set up later</source>
             <translation>Sett opp senere</translation>
@@ -880,10 +864,6 @@
         <message>
             <source>Connect to Wi-Fi</source>
             <translation>Koble til Wi-Fi</translation>
-        </message>
-        <message>
-            <source>Wild OS needs the internet to fetch security updates and set up Windows programs.</source>
-            <translation>Wild OS trenger Internett for å hente sikkerhetsoppdateringer og sette opp Windows-programmer.</translation>
         </message>
         <message>
             <source>You can skip this and connect later.</source>
@@ -974,10 +954,6 @@
             <translation>Du er koblet til med en nettverkskabel.</translation>
         </message>
         <message>
-            <source>Using a network cable? You are already connected.</source>
-            <translation>Bruker du en nettverkskabel? Du er allerede koblet til.</translation>
-        </message>
-        <message>
             <source>The online service didn't answer. You can change the time zone in Settings.</source>
             <translation>Nettjenesten svarte ikke. Du kan endre tidssonen i Innstillinger.</translation>
         </message>
@@ -1028,6 +1004,26 @@
         <message>
             <source>That couldn't be saved. Wild OS asks again once you're signed in.</source>
             <translation>Det kunne ikke lagres. Wild OS spør igjen når du er logget på.</translation>
+        </message>
+        <message>
+            <source>Wild OS uses the internet for security updates and to finish the things you chose.</source>
+            <translation>Wild OS bruker Internett til sikkerhetsoppdateringer og til å gjøre ferdig det du har valgt.</translation>
+        </message>
+        <message>
+            <source>Secured</source>
+            <translation>Sikret</translation>
+        </message>
+        <message>
+            <source>Join</source>
+            <translation>Bli med</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Legg til</translation>
+        </message>
+        <message>
+            <source>Using a network cable? This step is skipped when you are already online.</source>
+            <translation>Bruker du nettverkskabel? Dette trinnet hoppes over når du allerede er på nett.</translation>
         </message>
     </context>
     <context>
@@ -1140,10 +1136,6 @@
             <translation>Windows på denne datamaskinen er kryptert med BitLocker, så Wild OS kan ikke lese filene dine derfra. Kopier dem til en USB-stasjon fra Windows i stedet.</translation>
         </message>
         <message>
-            <source>There's no Windows on this computer, so there's nothing to copy. If your files are on a USB drive, open Files after setup.</source>
-            <translation>Det er ikke noe Windows på denne datamaskinen, så det er ingenting å kopiere. Hvis filene dine ligger på en USB-stasjon, åpne Filer etter oppsettet.</translation>
-        </message>
-        <message>
             <source>Not found</source>
             <translation>Ikke funnet</translation>
         </message>
@@ -1214,6 +1206,14 @@
         <message>
             <source>Copying %1, %2. You can start using Wild OS while it runs.</source>
             <translation>Kopierer %1, %2. Du kan begynne å bruke Wild OS mens det pågår.</translation>
+        </message>
+        <message>
+            <source>There is no Windows on this PC to copy from. You can copy from a USB drive or another disk.</source>
+            <translation>Det er ikke noe Windows på denne PC-en å kopiere fra. Du kan kopiere fra en USB-stasjon eller en annen disk.</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>Tom</translation>
         </message>
     </context>
     <context>

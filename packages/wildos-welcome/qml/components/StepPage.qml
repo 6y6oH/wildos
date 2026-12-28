@@ -1,17 +1,20 @@
 import QtQuick
+import QtQuick.Controls as C
 import QtQuick.Layouts
 import QtQuick.Templates as T
+import QtQuick.Window
 import WildOS.UI as UI
 
-// One step of the flow: the heading and its line of explanation, the
-// step's own content below with the design's 22px rhythm, and the footer
-// bar across the bottom.
+// One step of the flow, laid out as the installer's pages are (its WPage and
+// footer): the heading and its line of explanation, the step's own content
+// below, and the footer with a note on the left and the buttons on the
+// right. A page too long for the sheet scrolls, and shows that it does.
 Item {
     id: page
 
     property string title
     property string subtitle
-    property int gap: 22
+    property int gap: 18
     property alias note: noteText.text
     property color noteColor: UI.Style.inkMuted
     default property alias content: body.data
@@ -21,6 +24,28 @@ Item {
     // appears once Tab is used, as on Windows.
     function focusQuietly(item) {
         item.forceActiveFocus(Qt.OtherFocusReason);
+    }
+
+    // Tab can reach something further down than the page shows.
+    function reveal(item: Item): void {
+        for (let up = item; up; up = up.parent) {
+            if (up === body) {
+                const y = item.mapToItem(scroller.contentItem, 0, 0).y;
+                if (y - 12 < scroller.contentY)
+                    scroller.contentY = Math.max(0, y - 12);
+                else if (y + item.height + 12 > scroller.contentY + scroller.height)
+                    scroller.contentY = Math.min(scroller.contentHeight - scroller.height, y + item.height + 12 - scroller.height);
+                return;
+            }
+        }
+    }
+    Connections {
+        target: page.Window.window
+        function onActiveFocusItemChanged() {
+            const item = page.Window.window.activeFocusItem;
+            if (item && scroller.interactive)
+                page.reveal(item);
+        }
     }
 
     // What the sheet needs to show the whole step without scrolling.
@@ -35,7 +60,10 @@ Item {
         contentHeight: 36 + body.implicitHeight + 24
         boundsBehavior: Flickable.StopAtBounds
         clip: contentHeight > height
-        T.ScrollBar.vertical: UI.ScrollBar {}
+        interactive: contentHeight > height
+        T.ScrollBar.vertical: UI.ScrollBar {
+            policy: scroller.interactive ? C.ScrollBar.AlwaysOn : C.ScrollBar.AsNeeded
+        }
 
         ColumnLayout {
             id: body
@@ -52,7 +80,9 @@ Item {
                     Layout.fillWidth: true
                     text: page.title
                     size: 28
-                    font.weight: UI.Style.weightSemiBold
+                    font.weight: UI.Style.weightRegular
+                    wrapMode: Text.Wrap
+                    elide: Text.ElideNone
                     font.letterSpacing: -0.28
                     Accessible.role: Accessible.Heading
                 }
@@ -82,7 +112,7 @@ Item {
         Rectangle {
             width: parent.width
             height: 1
-            color: UI.Style.tone(0.08)
+            color: UI.Style.borderSubtle
         }
 
         // Windows puts the buttons bottom right with the main action last
@@ -97,10 +127,10 @@ Item {
             UI.Label {
                 id: noteText
                 Layout.fillWidth: true
-                size: 12
+                size: 13
                 color: page.noteColor
-                wrapMode: Text.WordWrap
-                maximumLineCount: 2
+                wrapMode: Text.Wrap
+                maximumLineCount: 3
             }
 
             Row {

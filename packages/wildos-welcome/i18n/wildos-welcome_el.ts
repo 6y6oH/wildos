@@ -8,24 +8,12 @@
             <translation>Δημιουργία του λογαριασμού σας</translation>
         </message>
         <message>
-            <source>This account lives on this computer only. Wild OS never asks you to sign in online.</source>
-            <translation>Αυτός ο λογαριασμός υπάρχει μόνο σε αυτόν τον υπολογιστή. Το Wild OS δεν σας ζητά ποτέ να συνδεθείτε στο Διαδίκτυο.</translation>
-        </message>
-        <message>
             <source>Creating your account.</source>
             <translation>Δημιουργία του λογαριασμού σας.</translation>
         </message>
         <message>
             <source>The hint can't contain the password itself.</source>
             <translation>Η υπόδειξη δεν μπορεί να περιέχει τον ίδιο τον κωδικό πρόσβασης.</translation>
-        </message>
-        <message>
-            <source>This is also the password for installing software and changing settings.</source>
-            <translation>Αυτός είναι και ο κωδικός πρόσβασης για την εγκατάσταση λογισμικού και την αλλαγή ρυθμίσεων.</translation>
-        </message>
-        <message>
-            <source>Choose picture</source>
-            <translation>Επιλογή εικόνας</translation>
         </message>
         <message>
             <source>Your name</source>
@@ -84,18 +72,6 @@
             <translation>Προαιρετικό</translation>
         </message>
         <message>
-            <source>Choose a picture</source>
-            <translation>Επιλογή εικόνας</translation>
-        </message>
-        <message>
-            <source>You can use one of your own photos later, in Settings &gt; Accounts.</source>
-            <translation>Μπορείτε να χρησιμοποιήσετε μια δική σας φωτογραφία αργότερα, στις Ρυθμίσεις &gt; Λογαριασμοί.</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <translation>Κλείσιμο</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>Πίσω</translation>
         </message>
@@ -114,6 +90,50 @@
         <message>
             <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
             <translation>Η αυτόματη είσοδος είναι ασφαλέστερη. Ορίστε εδώ έναν κωδικό πρόσβασης και μετά ενεργοποιήστε την από Ρυθμίσεις &gt; Λογαριασμοί &gt; Επιλογές εισόδου.</translation>
+        </message>
+        <message>
+            <source>It lives on this PC only. Wild OS never asks you to sign in online.</source>
+            <translation>Υπάρχει μόνο σε αυτόν τον υπολογιστή. Το Wild OS δεν σας ζητά ποτέ να συνδεθείτε online.</translation>
+        </message>
+        <message>
+            <source>You can add your own photo later in Settings, under Accounts.</source>
+            <translation>Μπορείτε να προσθέσετε δική σας φωτογραφία αργότερα στις Ρυθμίσεις, στους Λογαριασμούς.</translation>
+        </message>
+        <message>
+            <source>Use one password for everything</source>
+            <translation>Ένας κωδικός για όλα</translation>
+        </message>
+        <message>
+            <source>The same password unlocks the disk, signs you in and installs software.</source>
+            <translation>Ο ίδιος κωδικός πρόσβασης ξεκλειδώνει τον δίσκο, χρησιμεύει για την είσοδό σας και εγκαθιστά λογισμικό.</translation>
+        </message>
+        <message>
+            <source>The disk keeps its own password. You choose a second one for this account.</source>
+            <translation>Ο δίσκος διατηρεί τον δικό του κωδικό πρόσβασης. Επιλέγετε έναν δεύτερο για αυτόν τον λογαριασμό.</translation>
+        </message>
+        <message>
+            <source>Your disk password</source>
+            <translation>Ο κωδικός πρόσβασης του δίσκου σας</translation>
+        </message>
+        <message>
+            <source>That's right</source>
+            <translation>Σωστά</translation>
+        </message>
+        <message>
+            <source>That is not the disk password yet</source>
+            <translation>Δεν είναι ακόμη ο κωδικός του δίσκου</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Έλεγχος</translation>
+        </message>
+        <message>
+            <source>Type it once more to use it for this account too.</source>
+            <translation>Πληκτρολογήστε τον άλλη μία φορά για να τον χρησιμοποιήσετε και για αυτόν τον λογαριασμό.</translation>
+        </message>
+        <message>
+            <source>Also used to install software and change settings.</source>
+            <translation>Χρησιμοποιείται επίσης για την εγκατάσταση λογισμικού και την αλλαγή ρυθμίσεων.</translation>
         </message>
     </context>
     <context>
@@ -265,36 +285,12 @@
             <translation>Μεταφέρετε τα αρχεία σας</translation>
         </message>
         <message>
-            <source>We found Windows on this computer. Choose what to copy into Wild OS. Nothing is removed from Windows.</source>
-            <translation>Βρήκαμε Windows σε αυτόν τον υπολογιστή. Επιλέξτε τι θα αντιγραφεί στο Wild OS. Δεν αφαιρείται τίποτα από τα Windows.</translation>
-        </message>
-        <message>
-            <source>Looking for Windows on this computer. Nothing on it will be changed.</source>
-            <translation>Αναζήτηση Windows σε αυτόν τον υπολογιστή. Τίποτα σε αυτά δεν θα αλλάξει.</translation>
-        </message>
-        <message>
             <source>Copy your documents, photos and music from Windows. Nothing is removed from Windows.</source>
             <translation>Αντιγράψτε τα έγγραφα, τις φωτογραφίες και τη μουσική σας από τα Windows. Δεν αφαιρείται τίποτα από τα Windows.</translation>
         </message>
         <message>
-            <source>Copies in the background once you're signed in. You'll get a notification when it's done.</source>
-            <translation>Αντιγράφεται στο παρασκήνιο μόλις συνδεθείτε. Θα λάβετε ειδοποίηση όταν ολοκληρωθεί.</translation>
-        </message>
-        <message>
-            <source>Copying in the background. You'll get a notification when it's done.</source>
-            <translation>Αντιγραφή στο παρασκήνιο. Θα λάβετε ειδοποίηση όταν ολοκληρωθεί.</translation>
-        </message>
-        <message>
             <source>Working out how much there is to copy.</source>
             <translation>Υπολογισμός του πόσα πρέπει να αντιγραφούν.</translation>
-        </message>
-        <message>
-            <source>That's more than the %1 free on this computer. Untick something to make room.</source>
-            <translation>Είναι περισσότερα από τα %1 που είναι ελεύθερα σε αυτόν τον υπολογιστή. Καταργήστε την επιλογή κάποιου στοιχείου για να γίνει χώρος.</translation>
-        </message>
-        <message>
-            <source>Looking for Windows</source>
-            <translation>Αναζήτηση Windows</translation>
         </message>
         <message>
             <source>Windows is locked</source>
@@ -303,10 +299,6 @@
         <message>
             <source>Windows can't be read right now</source>
             <translation>Τα Windows δεν μπορούν να διαβαστούν αυτή τη στιγμή</translation>
-        </message>
-        <message>
-            <source>No Windows found</source>
-            <translation>Δεν βρέθηκαν Windows</translation>
         </message>
         <message>
             <source>This takes a few seconds.</source>
@@ -329,16 +321,8 @@
             <translation>Μέτρηση</translation>
         </message>
         <message>
-            <source>Skip</source>
-            <translation>Παράλειψη</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>Πίσω</translation>
-        </message>
-        <message>
-            <source>Copy and continue</source>
-            <translation>Αντιγραφή και συνέχεια</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -347,6 +331,50 @@
         <message>
             <source>%1, user folder "%2"</source>
             <translation>%1, φάκελος χρήστη «%2»</translation>
+        </message>
+        <message>
+            <source>Choose what to copy. Nothing is removed from the drive.</source>
+            <translation>Επιλέξτε τι θα αντιγραφεί. Τίποτα δεν αφαιρείται από τη μονάδα.</translation>
+        </message>
+        <message>
+            <source>We found Windows on this PC. Choose what to copy. Nothing is removed from Windows.</source>
+            <translation>Βρήκαμε Windows σε αυτόν τον υπολογιστή. Επιλέξτε τι θα αντιγραφεί. Τίποτα δεν αφαιρείται από τα Windows.</translation>
+        </message>
+        <message>
+            <source>That's more than the %1 free on this computer. Turn something off to make room.</source>
+            <translation>Είναι περισσότερα από τον ελεύθερο χώρο (%1) αυτού του υπολογιστή. Απενεργοποιήστε κάτι για να χωρέσουν.</translation>
+        </message>
+        <message>
+            <source>Looking for drives</source>
+            <translation>Αναζήτηση για μονάδες δίσκου</translation>
+        </message>
+        <message>
+            <source>Choose a drive</source>
+            <translation>Επιλέξτε μονάδα δίσκου</translation>
+        </message>
+        <message>
+            <source>No drive with folders on it was found. Plug one in and look again.</source>
+            <translation>Δεν βρέθηκε μονάδα δίσκου με φακέλους. Συνδέστε μία και αναζητήστε ξανά.</translation>
+        </message>
+        <message>
+            <source>Plug it in, then pick the folders to copy.</source>
+            <translation>Συνδέστε την και μετά επιλέξτε τους φακέλους που θα αντιγραφούν.</translation>
+        </message>
+        <message>
+            <source>Look for drives</source>
+            <translation>Αναζήτηση μονάδων</translation>
+        </message>
+        <message>
+            <source>Copies in the background once you are signed in. You get a notification when it is done.</source>
+            <translation>Η αντιγραφή γίνεται στο παρασκήνιο μόλις συνδεθείτε. Θα λάβετε ειδοποίηση όταν ολοκληρωθεί.</translation>
+        </message>
+        <message>
+            <source>Copying in the background. You get a notification when it is done.</source>
+            <translation>Γίνεται αντιγραφή στο παρασκήνιο. Θα λάβετε ειδοποίηση όταν ολοκληρωθεί.</translation>
+        </message>
+        <message>
+            <source>Copies in the background. You get a notification when it is done.</source>
+            <translation>Η αντιγραφή γίνεται στο παρασκήνιο. Θα λάβετε ειδοποίηση όταν ολοκληρωθεί.</translation>
         </message>
     </context>
     <context>
@@ -378,14 +406,6 @@
     </context>
     <context>
         <name>FirstRun</name>
-        <message>
-            <source>Your files weren't copied from Windows</source>
-            <translation>Τα αρχεία σας δεν αντιγράφηκαν από τα Windows</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
-            <translation>Το Wild OS δεν μπόρεσε να ανοίξει ξανά τη μονάδα των Windows. Αντιγράψτε τα με τα Αρχεία. Δεν άλλαξε τίποτα στα Windows.</translation>
-        </message>
         <message>
             <source>Windows mode's background service didn't answer.</source>
             <translation>Η υπηρεσία παρασκηνίου της λειτουργίας Windows δεν απάντησε.</translation>
@@ -450,44 +470,20 @@
             <source>the download stopped.</source>
             <translation>η λήψη σταμάτησε.</translation>
         </message>
+        <message>
+            <source>Your files weren't copied</source>
+            <translation>Τα αρχεία σας δεν αντιγράφηκαν</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open that drive again. Copy them with Files instead. Nothing on it was changed.</source>
+            <translation>Το Wild OS δεν μπόρεσε να ανοίξει ξανά αυτή τη μονάδα. Αντιγράψτε τα με την Εξερεύνηση αρχείων. Τίποτα σε αυτήν δεν άλλαξε.</translation>
+        </message>
     </context>
     <context>
         <name>HomeStep</name>
         <message>
-            <source>Make it feel like home</source>
-            <translation>Κάντε το να μοιάζει με το σπίτι σας</translation>
-        </message>
-        <message>
-            <source>Coming from Windows? Pick the layout you're used to.</source>
-            <translation>Έρχεστε από τα Windows; Επιλέξτε τη διάταξη που γνωρίζετε.</translation>
-        </message>
-        <message>
-            <source>Taskbar</source>
-            <translation>Γραμμή εργασιών</translation>
-        </message>
-        <message>
-            <source>Taskbar layout</source>
-            <translation>Διάταξη γραμμής εργασιών</translation>
-        </message>
-        <message>
             <source>Centred</source>
             <translation>Στο κέντρο</translation>
-        </message>
-        <message>
-            <source>Like Windows 11</source>
-            <translation>Όπως στα Windows 11</translation>
-        </message>
-        <message>
-            <source>Left-aligned</source>
-            <translation>Στοίχιση αριστερά</translation>
-        </message>
-        <message>
-            <source>Like Windows 10</source>
-            <translation>Όπως στα Windows 10</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
-            <translation>Το Wild OS δεν μπόρεσε να φτάσει στη γραμμή εργασιών, επομένως η διάταξή της δεν μπορεί να αλλάξει αυτή τη στιγμή. Μπορείτε να την αλλάξετε αργότερα στις Ρυθμίσεις &gt; Εξατομίκευση &gt; Γραμμή εργασιών.</translation>
         </message>
         <message>
             <source>Appearance</source>
@@ -530,10 +526,6 @@
             <translation>Προσαρτημένη</translation>
         </message>
         <message>
-            <source>Along the edge of the screen, like Windows</source>
-            <translation>Κατά μήκος της άκρης της οθόνης, όπως στα Windows</translation>
-        </message>
-        <message>
             <source>Floating</source>
             <translation>Πλωτή</translation>
         </message>
@@ -541,13 +533,53 @@
             <source>Rounded panels just above the edge</source>
             <translation>Στρογγυλεμένα πλαίσια ακριβώς πάνω από την άκρη</translation>
         </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>Φέρτε το στα μέτρα σας</translation>
+        </message>
+        <message>
+            <source>Every change shows straight away, here and on the desktop behind.</source>
+            <translation>Κάθε αλλαγή φαίνεται αμέσως, εδώ και στην επιφάνεια εργασίας από πίσω.</translation>
+        </message>
+        <message>
+            <source>More of this is in Settings under Personalisation.</source>
+            <translation>Θα βρείτε περισσότερα στις Ρυθμίσεις, στην Εξατομίκευση.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't reach the taskbar, so where its icons sit can't be changed right now. It is in Settings under Personalisation.</source>
+            <translation>Το Wild OS δεν μπόρεσε να επικοινωνήσει με τη γραμμή εργασιών, οπότε η θέση των εικονιδίων της δεν μπορεί να αλλάξει τώρα. Θα τη βρείτε στις Ρυθμίσεις, στην Εξατομίκευση.</translation>
+        </message>
+        <message>
+            <source>A preview of your desktop</source>
+            <translation>Προεπισκόπηση της επιφάνειας εργασίας σας</translation>
+        </message>
+        <message>
+            <source>Taskbar icons</source>
+            <translation>Εικονίδια γραμμής εργασιών</translation>
+        </message>
+        <message>
+            <source>On the left, like Windows 10</source>
+            <translation>Αριστερά, όπως στα Windows 10</translation>
+        </message>
+        <message>
+            <source>In the middle, like Windows 11</source>
+            <translation>Στη μέση, όπως στα Windows 11</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>Αριστερά</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen</source>
+            <translation>Κατά μήκος της άκρης της οθόνης</translation>
+        </message>
+        <message>
+            <source>Light by day and dark after sunset</source>
+            <translation>Φωτεινό τη μέρα και σκούρο μετά τη δύση</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
-        <message>
-            <source>Region and language</source>
-            <translation>Περιοχή και γλώσσα</translation>
-        </message>
         <message>
             <source>Wi-Fi</source>
             <translation>Wi-Fi</translation>
@@ -557,28 +589,36 @@
             <translation>Ο λογαριασμός σας</translation>
         </message>
         <message>
-            <source>Make it feel like home</source>
-            <translation>Κάντε το να μοιάζει με το σπίτι σας</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>Μεταφέρετε τα αρχεία σας</translation>
-        </message>
-        <message>
             <source>Your privacy</source>
             <translation>Το απόρρητό σας</translation>
         </message>
         <message>
-            <source>Your Windows programs</source>
-            <translation>Τα προγράμματα Windows σας</translation>
-        </message>
-        <message>
-            <source>Welcome to Wild OS</source>
-            <translation>Καλώς ορίσατε στο Wild OS</translation>
-        </message>
-        <message>
             <source>Wild OS could not finish setting up. Restart the computer to try again.</source>
             <translation>Το Wild OS δεν μπόρεσε να ολοκληρώσει τη ρύθμιση. Κάντε επανεκκίνηση του υπολογιστή για να δοκιμάσετε ξανά.</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>Περιοχή και ώρα</translation>
+        </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>Φέρτε το στα μέτρα σας</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>Τα αρχεία σας</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Προγράμματα Windows</translation>
+        </message>
+        <message>
+            <source>Welcome</source>
+            <translation>Καλώς ορίσατε</translation>
+        </message>
+        <message>
+            <source>Set up Wild OS</source>
+            <translation>Ρύθμιση του Wild OS</translation>
         </message>
     </context>
     <context>
@@ -638,16 +678,8 @@
             <translation>Το απόρρητό σας</translation>
         </message>
         <message>
-            <source>Here is everything that could leave this computer, in plain English. Change any of it later in Settings.</source>
-            <translation>Εδώ είναι όλα όσα θα μπορούσαν να φύγουν από αυτόν τον υπολογιστή, με απλά λόγια. Αλλάξτε οποιοδήποτε από αυτά αργότερα στις Ρυθμίσεις.</translation>
-        </message>
-        <message>
             <source>No account, no advertising ID, no tracking</source>
             <translation>Χωρίς λογαριασμό, χωρίς αναγνωριστικό διαφημίσεων, χωρίς παρακολούθηση</translation>
-        </message>
-        <message>
-            <source>Everything below starts off unless it is needed to keep you safe.</source>
-            <translation>Όλα τα παρακάτω ξεκινούν απενεργοποιημένα, εκτός αν χρειάζονται για την ασφάλειά σας.</translation>
         </message>
         <message>
             <source>Check for security updates</source>
@@ -656,14 +688,6 @@
         <message>
             <source>Checks for fixes once a day. Nothing about you is sent.</source>
             <translation>Ελέγχει για διορθώσεις μία φορά την ημέρα. Δεν αποστέλλεται τίποτα για εσάς.</translation>
-        </message>
-        <message>
-            <source>On</source>
-            <translation>Ενεργό</translation>
-        </message>
-        <message>
-            <source>Off</source>
-            <translation>Ανενεργό</translation>
         </message>
         <message>
             <source>Saving your last change</source>
@@ -678,32 +702,12 @@
             <translation>Αποστολή αναφορών σφαλμάτων</translation>
         </message>
         <message>
-            <source>Helps fix bugs. Sent only when an app crashes, with nothing personal in it.</source>
-            <translation>Βοηθά στη διόρθωση σφαλμάτων. Αποστέλλονται μόνο όταν μια εφαρμογή καταρρεύσει, χωρίς προσωπικά στοιχεία.</translation>
-        </message>
-        <message>
             <source>The crash reporter isn't installed on this computer.</source>
             <translation>Η αναφορά σφαλμάτων δεν είναι εγκατεστημένη σε αυτόν τον υπολογιστή.</translation>
         </message>
         <message>
             <source>Location for weather and maps</source>
             <translation>Τοποθεσία για τον καιρό και τους χάρτες</translation>
-        </message>
-        <message>
-            <source>On. Apps must still ask you before using it. Choose which in Settings, Privacy and security.</source>
-            <translation>Ενεργό. Οι εφαρμογές πρέπει και πάλι να σας ρωτούν πριν τη χρησιμοποιήσουν. Επιλέξτε ποιες στις Ρυθμίσεις, Απόρρητο και ασφάλεια.</translation>
-        </message>
-        <message>
-            <source>Off. This computer has no location service, so no app can find out where you are.</source>
-            <translation>Ανενεργό. Αυτός ο υπολογιστής δεν διαθέτει υπηρεσία τοποθεσίας, επομένως καμία εφαρμογή δεν μπορεί να μάθει πού βρίσκεστε.</translation>
-        </message>
-        <message>
-            <source>Search the web from Start</source>
-            <translation>Αναζήτηση στο web από την Έναρξη</translation>
-        </message>
-        <message>
-            <source>Start searches this computer only. Nothing you type in Start leaves it.</source>
-            <translation>Η Έναρξη αναζητά μόνο σε αυτόν τον υπολογιστή. Ό,τι πληκτρολογείτε στην Έναρξη δεν φεύγει από αυτόν.</translation>
         </message>
         <message>
             <source>Back</source>
@@ -717,29 +721,37 @@
             <source>Continue</source>
             <translation>Συνέχεια</translation>
         </message>
+        <message>
+            <source>Everything that could leave this PC, in plain English. Change any of it later in Settings.</source>
+            <translation>Όλα όσα θα μπορούσαν να φύγουν από αυτόν τον υπολογιστή, με απλά λόγια. Αλλάξτε οτιδήποτε αργότερα στις Ρυθμίσεις.</translation>
+        </message>
+        <message>
+            <source>Signing you in.</source>
+            <translation>Γίνεται είσοδος.</translation>
+        </message>
+        <message>
+            <source>Only when an app crashes, with nothing personal in it.</source>
+            <translation>Μόνο όταν καταρρέει μια εφαρμογή, χωρίς τίποτα προσωπικό.</translation>
+        </message>
+        <message>
+            <source>Apps must still ask you before using it.</source>
+            <translation>Οι εφαρμογές πρέπει και πάλι να σας ρωτούν πριν τη χρησιμοποιήσουν.</translation>
+        </message>
+        <message>
+            <source>The location service isn't installed on this computer.</source>
+            <translation>Η υπηρεσία τοποθεσίας δεν είναι εγκατεστημένη σε αυτόν τον υπολογιστή.</translation>
+        </message>
+        <message>
+            <source>Start searches this PC only</source>
+            <translation>Η Έναρξη ψάχνει μόνο σε αυτόν τον υπολογιστή</translation>
+        </message>
+        <message>
+            <source>Nothing you type in Start leaves it.</source>
+            <translation>Τίποτα από όσα πληκτρολογείτε στην Έναρξη δεν φεύγει από αυτόν.</translation>
+        </message>
     </context>
     <context>
         <name>RegionStep</name>
-        <message>
-            <source>Region and language</source>
-            <translation>Περιοχή και γλώσσα</translation>
-        </message>
-        <message>
-            <source>We picked these from the installer. Check they look right; you can change them later in Settings.</source>
-            <translation>Τα επιλέξαμε από το πρόγραμμα εγκατάστασης. Ελέγξτε ότι είναι σωστά. Μπορείτε να τα αλλάξετε αργότερα στις Ρυθμίσεις.</translation>
-        </message>
-        <message>
-            <source>Takes about 5 minutes. You can change everything later.</source>
-            <translation>Διαρκεί περίπου 5 λεπτά. Μπορείτε να αλλάξετε τα πάντα αργότερα.</translation>
-        </message>
-        <message>
-            <source>Display language</source>
-            <translation>Γλώσσα εμφάνισης</translation>
-        </message>
-        <message>
-            <source>Used for local content, like the Store and weather</source>
-            <translation>Χρησιμοποιείται για τοπικό περιεχόμενο, όπως το Store και ο καιρός</translation>
-        </message>
         <message>
             <source>Time zone</source>
             <translation>Ζώνη ώρας</translation>
@@ -777,20 +789,8 @@
             <translation>Ώρα</translation>
         </message>
         <message>
-            <source>Numbers</source>
-            <translation>Αριθμοί</translation>
-        </message>
-        <message>
-            <source>Currency</source>
-            <translation>Νόμισμα</translation>
-        </message>
-        <message>
             <source>Measurements</source>
             <translation>Μονάδες μέτρησης</translation>
-        </message>
-        <message>
-            <source>Change formats</source>
-            <translation>Αλλαγή μορφών</translation>
         </message>
         <message>
             <source>Formats</source>
@@ -805,52 +805,36 @@
             <translation>Συνέχεια</translation>
         </message>
         <message>
-            <source>Search languages</source>
-            <translation>Αναζήτηση γλωσσών</translation>
-        </message>
-        <message>
             <source>Search by city or country</source>
             <translation>Αναζήτηση κατά πόλη ή χώρα</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>Περιοχή και ώρα</translation>
+        </message>
+        <message>
+            <source>Picked from your language. Check they look right.</source>
+            <translation>Επιλέχθηκαν με βάση τη γλώσσα σας. Ελέγξτε ότι είναι σωστά.</translation>
+        </message>
+        <message>
+            <source>About 3 minutes. You can change everything later.</source>
+            <translation>Περίπου 3 λεπτά. Μπορείτε να αλλάξετε τα πάντα αργότερα.</translation>
+        </message>
+        <message>
+            <source>Search by language or country</source>
+            <translation>Αναζήτηση με γλώσσα ή χώρα</translation>
+        </message>
+        <message>
+            <source>Dates, numbers, money and measurements.</source>
+            <translation>Ημερομηνίες, αριθμοί, χρήματα και μονάδες μέτρησης.</translation>
+        </message>
+        <message>
+            <source>Money</source>
+            <translation>Χρήματα</translation>
         </message>
     </context>
     <context>
         <name>Sidebar</name>
-        <message>
-            <source>Welcome</source>
-            <translation>Καλώς ορίσατε</translation>
-        </message>
-        <message>
-            <source>Make it feel like home</source>
-            <translation>Κάντε το να μοιάζει με το σπίτι σας</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>Μεταφέρετε τα αρχεία σας</translation>
-        </message>
-        <message>
-            <source>Your privacy</source>
-            <translation>Το απόρρητό σας</translation>
-        </message>
-        <message>
-            <source>Apps to get started</source>
-            <translation>Εφαρμογές για αρχή</translation>
-        </message>
-        <message>
-            <source>Setup steps</source>
-            <translation>Βήματα ρύθμισης</translation>
-        </message>
-        <message>
-            <source>%1, done</source>
-            <translation>%1, ολοκληρώθηκε</translation>
-        </message>
-        <message>
-            <source>%1, current step</source>
-            <translation>%1, τρέχον βήμα</translation>
-        </message>
-        <message>
-            <source>You can change all of this later in Settings &gt; Personalisation.</source>
-            <translation>Μπορείτε να τα αλλάξετε όλα αργότερα στις Ρυθμίσεις &gt; Εξατομίκευση.</translation>
-        </message>
         <message>
             <source>Set up later</source>
             <translation>Ρύθμιση αργότερα</translation>
@@ -880,10 +864,6 @@
         <message>
             <source>Connect to Wi-Fi</source>
             <translation>Σύνδεση σε Wi-Fi</translation>
-        </message>
-        <message>
-            <source>Wild OS needs the internet to fetch security updates and set up Windows programs.</source>
-            <translation>Το Wild OS χρειάζεται το Διαδίκτυο για να λάβει ενημερώσεις ασφαλείας και να ρυθμίσει προγράμματα Windows.</translation>
         </message>
         <message>
             <source>You can skip this and connect later.</source>
@@ -974,10 +954,6 @@
             <translation>Είστε συνδεδεμένοι με καλώδιο δικτύου.</translation>
         </message>
         <message>
-            <source>Using a network cable? You are already connected.</source>
-            <translation>Χρησιμοποιείτε καλώδιο δικτύου; Είστε ήδη συνδεδεμένοι.</translation>
-        </message>
-        <message>
             <source>The online service didn't answer. You can change the time zone in Settings.</source>
             <translation>Η υπηρεσία στο Διαδίκτυο δεν απάντησε. Μπορείτε να αλλάξετε τη ζώνη ώρας στις Ρυθμίσεις.</translation>
         </message>
@@ -1028,6 +1004,26 @@
         <message>
             <source>That couldn't be saved. Wild OS asks again once you're signed in.</source>
             <translation>Δεν ήταν δυνατή η αποθήκευση. Το Wild OS θα ρωτήσει ξανά μόλις συνδεθείτε.</translation>
+        </message>
+        <message>
+            <source>Wild OS uses the internet for security updates and to finish the things you chose.</source>
+            <translation>Το Wild OS χρησιμοποιεί το Διαδίκτυο για ενημερώσεις ασφαλείας και για να ολοκληρώσει όσα επιλέξατε.</translation>
+        </message>
+        <message>
+            <source>Secured</source>
+            <translation>Ασφαλές</translation>
+        </message>
+        <message>
+            <source>Join</source>
+            <translation>Συμμετοχή</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Προσθήκη</translation>
+        </message>
+        <message>
+            <source>Using a network cable? This step is skipped when you are already online.</source>
+            <translation>Χρησιμοποιείτε καλώδιο δικτύου; Αυτό το βήμα παραλείπεται όταν είστε ήδη συνδεδεμένοι.</translation>
         </message>
     </context>
     <context>
@@ -1140,10 +1136,6 @@
             <translation>Τα Windows σε αυτόν τον υπολογιστή είναι κρυπτογραφημένα με BitLocker, επομένως το Wild OS δεν μπορεί να διαβάσει τα αρχεία σας από αυτά. Αντιγράψτε τα σε μονάδα USB από τα Windows.</translation>
         </message>
         <message>
-            <source>There's no Windows on this computer, so there's nothing to copy. If your files are on a USB drive, open Files after setup.</source>
-            <translation>Δεν υπάρχουν Windows σε αυτόν τον υπολογιστή, επομένως δεν υπάρχει κάτι να αντιγραφεί. Αν τα αρχεία σας βρίσκονται σε μονάδα USB, ανοίξτε τα Αρχεία μετά τη ρύθμιση.</translation>
-        </message>
-        <message>
             <source>Not found</source>
             <translation>Δεν βρέθηκε</translation>
         </message>
@@ -1214,6 +1206,14 @@
         <message>
             <source>Copying %1, %2. You can start using Wild OS while it runs.</source>
             <translation>Αντιγραφή %1, %2. Μπορείτε να αρχίσετε να χρησιμοποιείτε το Wild OS όσο εκτελείται.</translation>
+        </message>
+        <message>
+            <source>There is no Windows on this PC to copy from. You can copy from a USB drive or another disk.</source>
+            <translation>Δεν υπάρχουν Windows σε αυτόν τον υπολογιστή για αντιγραφή. Μπορείτε να αντιγράψετε από μονάδα USB ή άλλον δίσκο.</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>Κενό</translation>
         </message>
     </context>
     <context>

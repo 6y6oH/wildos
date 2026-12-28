@@ -3,69 +3,76 @@ import QtQuick.Layouts
 import WildOS.Welcome
 import WildOS.UI as UI
 
-// Step 6, from WelcomePrivacy.dc.html (3.8). Every switch reads and writes the
-// real setting. A switch Wild OS cannot change on this computer stays
-// locked at what is actually true and says why; the two things Wild OS has
-// no switch for at all (location, web search from Start) are stated as
-// plain facts rather than drawn as switches that never move.
+// Your privacy. Every switch reads and writes the real setting. A switch
+// Wild OS cannot change on this computer stays locked at what is actually
+// true and says why; what it has no switch for is stated as a plain fact
+// rather than drawn as a switch that never moves.
 StepPage {
     id: page
 
     signal next()
     signal back()
 
-    // The last step (no step 7 on this PC): Continue reads Finish.
+    // The last step (no Windows programs step on this PC): Continue reads
+    // Finish.
     property bool last: false
-    // Step 7's checks are still running, so whether there is one isn't
-    // known yet.
+    // The checks for that step are still running, so whether there is one
+    // isn't known yet.
     property bool waiting: false
     readonly property bool finishing: FirstBoot.state === "finishing" || FirstBoot.state === "signing-in"
+    readonly property bool failed: WindowsImport.planning && FirstBoot.state === "failed"
 
     title: qsTr("Your privacy")
-    subtitle: qsTr("Here is everything that could leave this computer, in plain English. Change any of it later in Settings.")
-    note: Privacy.error
-    noteColor: UI.Style.warning
+    subtitle: qsTr("Everything that could leave this PC, in plain English. Change any of it later in Settings.")
+    note: failed ? FirstBoot.error : Privacy.error.length > 0 ? Privacy.error : FirstBoot.state === "signing-in" ? qsTr("Signing you in.") : ""
+    noteColor: failed || Privacy.error.length > 0 ? UI.Style.warning : UI.Style.inkMuted
     Component.onCompleted: focusQuietly(continueButton)
 
     UI.Card {
         Layout.fillWidth: true
-        tinted: true
 
-        Item {
+        Column {
             width: parent.width
-            implicitHeight: Math.max(68, bannerText.implicitHeight + 24)
 
-            RowLayout {
-                anchors.fill: parent
-                anchors.leftMargin: 19
-                anchors.rightMargin: 19
-                spacing: 14
+            UI.ListRow {
+                question: true
+                title: qsTr("Check for security updates")
+                description: qsTr("Checks for fixes once a day. Nothing about you is sent.")
 
-                UI.Icon {
-                    name: "shield-check"
-                    size: 22
-                    strokeWidth: 2
-                    color: UI.Style.accent
+                UI.Toggle {
+                    checked: Privacy.updateChecks
+                    locked: !Privacy.updateChecksAvailable || Privacy.busy
+                    lockedReason: Privacy.busy ? qsTr("Saving your last change") : qsTr("The update checker isn't installed on this computer.")
+                    Accessible.name: qsTr("Check for security updates")
+                    onToggled: Privacy.setUpdateChecks(checked)
                 }
+            }
 
-                ColumnLayout {
-                    id: bannerText
-                    Layout.fillWidth: true
-                    spacing: 2
+            UI.ListRow {
+                question: true
+                title: qsTr("Send crash reports")
+                description: qsTr("Only when an app crashes, with nothing personal in it.")
 
-                    UI.Label {
-                        Layout.fillWidth: true
-                        text: qsTr("No account, no advertising ID, no tracking")
-                        size: 14
-                        font.weight: UI.Style.weightSemiBold
-                    }
+                UI.Toggle {
+                    checked: Privacy.crashReports
+                    locked: !Privacy.crashReportsAvailable
+                    lockedReason: qsTr("The crash reporter isn't installed on this computer.")
+                    Accessible.name: qsTr("Send crash reports")
+                    onToggled: Privacy.setCrashReports(checked)
+                }
+            }
 
-                    UI.Label {
-                        Layout.fillWidth: true
-                        text: qsTr("Everything below starts off unless it is needed to keep you safe.")
-                        size: 12
-                        color: UI.Style.inkMuted
-                    }
+            UI.ListRow {
+                question: true
+                title: qsTr("Location for weather and maps")
+                description: qsTr("Apps must still ask you before using it.")
+
+                UI.Toggle {
+                    checked: Privacy.location
+                    locked: !Privacy.locationAvailable
+                    lockedReason: qsTr("The location service isn't installed on this computer.")
+                    Accessible.name: qsTr("Location for weather and maps")
+                    onToggled: Privacy.setLocation(checked)
                 }
             }
         }
@@ -77,46 +84,19 @@ StepPage {
         Column {
             width: parent.width
 
-            UI.SettingRow {
-                title: qsTr("Check for security updates")
-                description: qsTr("Checks for fixes once a day. Nothing about you is sent.")
-
-                UI.Toggle {
-                    text: checked ? qsTr("On") : qsTr("Off")
-                    checked: Privacy.updateChecks
-                    locked: !Privacy.updateChecksAvailable || Privacy.busy
-                    lockedReason: Privacy.busy ? qsTr("Saving your last change") : qsTr("The update checker isn't installed on this computer.")
-                    Accessible.name: qsTr("Check for security updates")
-                    onToggled: Privacy.setUpdateChecks(checked)
-                }
+            UI.ListRow {
+                iconName: "checkmark"
+                iconColor: UI.Style.success
+                wrapTitle: true
+                title: qsTr("Start searches this PC only")
+                description: qsTr("Nothing you type in Start leaves it.")
             }
 
-            UI.SettingRow {
-                title: qsTr("Send crash reports")
-                description: qsTr("Helps fix bugs. Sent only when an app crashes, with nothing personal in it.")
-
-                UI.Toggle {
-                    text: checked ? qsTr("On") : qsTr("Off")
-                    checked: Privacy.crashReports
-                    locked: !Privacy.crashReportsAvailable
-                    lockedReason: qsTr("The crash reporter isn't installed on this computer.")
-                    Accessible.name: qsTr("Send crash reports")
-                    onToggled: Privacy.setCrashReports(checked)
-                }
-            }
-
-            UI.SettingRow {
-                title: qsTr("Location for weather and maps")
-                description: Privacy.location
-                    ? qsTr("On. Apps must still ask you before using it. Choose which in Settings, Privacy and security.")
-                    : qsTr("Off. This computer has no location service, so no app can find out where you are.")
-                status: Privacy.location ? qsTr("On") : qsTr("Off")
-            }
-
-            UI.SettingRow {
-                title: qsTr("Search the web from Start")
-                description: qsTr("Start searches this computer only. Nothing you type in Start leaves it.")
-                status: qsTr("Off")
+            UI.ListRow {
+                iconName: "checkmark"
+                iconColor: UI.Style.success
+                wrapTitle: true
+                title: qsTr("No account, no advertising ID, no tracking")
             }
         }
     }
@@ -124,6 +104,7 @@ StepPage {
     buttons: [
         UI.Button {
             text: qsTr("Back")
+            enabled: !page.finishing
             onClicked: page.back()
         },
         UI.Button {

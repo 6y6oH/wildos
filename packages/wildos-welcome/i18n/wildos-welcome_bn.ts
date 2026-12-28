@@ -8,24 +8,12 @@
             <translation>আপনার অ্যাকাউন্ট তৈরি করুন</translation>
         </message>
         <message>
-            <source>This account lives on this computer only. Wild OS never asks you to sign in online.</source>
-            <translation>এই অ্যাকাউন্ট শুধু এই কম্পিউটারে থাকে। Wild OS কখনও অনলাইনে সাইন ইন করতে বলে না।</translation>
-        </message>
-        <message>
             <source>Creating your account.</source>
             <translation>আপনার অ্যাকাউন্ট তৈরি হচ্ছে।</translation>
         </message>
         <message>
             <source>The hint can't contain the password itself.</source>
             <translation>ইঙ্গিতে পাসওয়ার্ড নিজে থাকতে পারে না।</translation>
-        </message>
-        <message>
-            <source>This is also the password for installing software and changing settings.</source>
-            <translation>সফটওয়্যার ইনস্টল ও সেটিংস বদলানোর পাসওয়ার্ডও এটিই।</translation>
-        </message>
-        <message>
-            <source>Choose picture</source>
-            <translation>ছবি বেছে নিন</translation>
         </message>
         <message>
             <source>Your name</source>
@@ -84,18 +72,6 @@
             <translation>ঐচ্ছিক</translation>
         </message>
         <message>
-            <source>Choose a picture</source>
-            <translation>একটি ছবি বেছে নিন</translation>
-        </message>
-        <message>
-            <source>You can use one of your own photos later, in Settings &gt; Accounts.</source>
-            <translation>পরে সেটিংস &gt; অ্যাকাউন্টে আপনার নিজের একটি ছবি ব্যবহার করতে পারবেন।</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <translation>বন্ধ করুন</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>পিছনে</translation>
         </message>
@@ -114,6 +90,50 @@
         <message>
             <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
             <translation>স্বয়ংক্রিয় সাইন ইন বেশি নিরাপদ। এখানে একটি পাসওয়ার্ড রাখুন, তারপর সেটিংস &gt; অ্যাকাউন্ট &gt; সাইন ইন বিকল্প থেকে এটি চালু করুন।</translation>
+        </message>
+        <message>
+            <source>It lives on this PC only. Wild OS never asks you to sign in online.</source>
+            <translation>এটি শুধু এই পিসিতেই থাকে। Wild OS কখনও অনলাইনে সাইন ইন করতে বলে না।</translation>
+        </message>
+        <message>
+            <source>You can add your own photo later in Settings, under Accounts.</source>
+            <translation>পরে সেটিংসে “অ্যাকাউন্ট”-এর মধ্যে আপনার নিজের ছবি যোগ করতে পারবেন।</translation>
+        </message>
+        <message>
+            <source>Use one password for everything</source>
+            <translation>সবকিছুর জন্য একটিই পাসওয়ার্ড ব্যবহার করুন</translation>
+        </message>
+        <message>
+            <source>The same password unlocks the disk, signs you in and installs software.</source>
+            <translation>একই পাসওয়ার্ড দিয়ে ডিস্ক আনলক, সাইন ইন ও সফটওয়্যার ইনস্টল করা যায়।</translation>
+        </message>
+        <message>
+            <source>The disk keeps its own password. You choose a second one for this account.</source>
+            <translation>ডিস্কের নিজস্ব পাসওয়ার্ড থাকে। এই অ্যাকাউন্টের জন্য আপনি দ্বিতীয় একটি বেছে নেন।</translation>
+        </message>
+        <message>
+            <source>Your disk password</source>
+            <translation>আপনার ডিস্ক পাসওয়ার্ড</translation>
+        </message>
+        <message>
+            <source>That's right</source>
+            <translation>ঠিক আছে, মিলেছে</translation>
+        </message>
+        <message>
+            <source>That is not the disk password yet</source>
+            <translation>এটি এখনও ডিস্ক পাসওয়ার্ডের সাথে মেলেনি</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>পরীক্ষা করা হচ্ছে</translation>
+        </message>
+        <message>
+            <source>Type it once more to use it for this account too.</source>
+            <translation>এই অ্যাকাউন্টের জন্যও এটি ব্যবহার করতে আরও একবার টাইপ করুন।</translation>
+        </message>
+        <message>
+            <source>Also used to install software and change settings.</source>
+            <translation>সফটওয়্যার ইনস্টল ও সেটিংস বদলাতেও ব্যবহার হয়।</translation>
         </message>
     </context>
     <context>
@@ -265,36 +285,12 @@
             <translation>আপনার ফাইল নিয়ে আসুন</translation>
         </message>
         <message>
-            <source>We found Windows on this computer. Choose what to copy into Wild OS. Nothing is removed from Windows.</source>
-            <translation>এই কম্পিউটারে আমরা Windows পেয়েছি। Wild OS-এ কী কপি করবেন তা বেছে নিন। Windows থেকে কিছুই সরানো হয় না।</translation>
-        </message>
-        <message>
-            <source>Looking for Windows on this computer. Nothing on it will be changed.</source>
-            <translation>এই কম্পিউটারে Windows খোঁজা হচ্ছে। এতে কিছুই বদলানো হবে না।</translation>
-        </message>
-        <message>
             <source>Copy your documents, photos and music from Windows. Nothing is removed from Windows.</source>
             <translation>Windows থেকে আপনার ডকুমেন্ট, ছবি ও সংগীত কপি করুন। Windows থেকে কিছুই সরানো হয় না।</translation>
         </message>
         <message>
-            <source>Copies in the background once you're signed in. You'll get a notification when it's done.</source>
-            <translation>সাইন ইন করার পর পেছনে কপি হয়। শেষ হলে আপনি একটি বিজ্ঞপ্তি পাবেন।</translation>
-        </message>
-        <message>
-            <source>Copying in the background. You'll get a notification when it's done.</source>
-            <translation>পেছনে কপি হচ্ছে। শেষ হলে আপনি একটি বিজ্ঞপ্তি পাবেন।</translation>
-        </message>
-        <message>
             <source>Working out how much there is to copy.</source>
             <translation>কতটা কপি করতে হবে তা হিসাব করা হচ্ছে।</translation>
-        </message>
-        <message>
-            <source>That's more than the %1 free on this computer. Untick something to make room.</source>
-            <translation>এটি এই কম্পিউটারের খালি %1-এর চেয়ে বেশি। জায়গা করতে কিছু টিক সরান।</translation>
-        </message>
-        <message>
-            <source>Looking for Windows</source>
-            <translation>Windows খোঁজা হচ্ছে</translation>
         </message>
         <message>
             <source>Windows is locked</source>
@@ -303,10 +299,6 @@
         <message>
             <source>Windows can't be read right now</source>
             <translation>Windows এখন পড়া যাচ্ছে না</translation>
-        </message>
-        <message>
-            <source>No Windows found</source>
-            <translation>কোনো Windows পাওয়া যায়নি</translation>
         </message>
         <message>
             <source>This takes a few seconds.</source>
@@ -329,16 +321,8 @@
             <translation>মাপা হচ্ছে</translation>
         </message>
         <message>
-            <source>Skip</source>
-            <translation>বাদ দিন</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>পিছনে</translation>
-        </message>
-        <message>
-            <source>Copy and continue</source>
-            <translation>কপি করে এগিয়ে যান</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -347,6 +331,50 @@
         <message>
             <source>%1, user folder "%2"</source>
             <translation>%1, ব্যবহারকারী ফোল্ডার “%2”</translation>
+        </message>
+        <message>
+            <source>Choose what to copy. Nothing is removed from the drive.</source>
+            <translation>কী কপি করবেন বেছে নিন। ড্রাইভ থেকে কিছুই সরানো হয় না।</translation>
+        </message>
+        <message>
+            <source>We found Windows on this PC. Choose what to copy. Nothing is removed from Windows.</source>
+            <translation>আমরা এই পিসিতে Windows পেয়েছি। কী কপি করবেন বেছে নিন। Windows থেকে কিছুই সরানো হয় না।</translation>
+        </message>
+        <message>
+            <source>That's more than the %1 free on this computer. Turn something off to make room.</source>
+            <translation>এটি এই কম্পিউটারের %1 খালি জায়গার চেয়ে বেশি। জায়গা করতে কিছু একটা বন্ধ করুন।</translation>
+        </message>
+        <message>
+            <source>Looking for drives</source>
+            <translation>ড্রাইভ খোঁজা হচ্ছে</translation>
+        </message>
+        <message>
+            <source>Choose a drive</source>
+            <translation>একটি ড্রাইভ বেছে নিন</translation>
+        </message>
+        <message>
+            <source>No drive with folders on it was found. Plug one in and look again.</source>
+            <translation>ফোল্ডার আছে এমন কোনো ড্রাইভ পাওয়া যায়নি। একটি লাগিয়ে আবার খুঁজুন।</translation>
+        </message>
+        <message>
+            <source>Plug it in, then pick the folders to copy.</source>
+            <translation>এটি লাগান, তারপর যে ফোল্ডারগুলো কপি করবেন সেগুলো বেছে নিন।</translation>
+        </message>
+        <message>
+            <source>Look for drives</source>
+            <translation>ড্রাইভ খুঁজুন</translation>
+        </message>
+        <message>
+            <source>Copies in the background once you are signed in. You get a notification when it is done.</source>
+            <translation>আপনি সাইন ইন করার পর ব্যাকগ্রাউন্ডে কপি হয়। শেষ হলে আপনি একটি বিজ্ঞপ্তি পাবেন।</translation>
+        </message>
+        <message>
+            <source>Copying in the background. You get a notification when it is done.</source>
+            <translation>ব্যাকগ্রাউন্ডে কপি হচ্ছে। শেষ হলে আপনি একটি বিজ্ঞপ্তি পাবেন।</translation>
+        </message>
+        <message>
+            <source>Copies in the background. You get a notification when it is done.</source>
+            <translation>ব্যাকগ্রাউন্ডে কপি হয়। শেষ হলে আপনি একটি বিজ্ঞপ্তি পাবেন।</translation>
         </message>
     </context>
     <context>
@@ -378,14 +406,6 @@
     </context>
     <context>
         <name>FirstRun</name>
-        <message>
-            <source>Your files weren't copied from Windows</source>
-            <translation>Windows থেকে আপনার ফাইল কপি হয়নি</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
-            <translation>Wild OS আবার Windows ড্রাইভ খুলতে পারেনি। এর বদলে ফাইল দিয়ে সেগুলো কপি করুন; Windows-এ কিছু বদলানো হয়নি।</translation>
-        </message>
         <message>
             <source>Windows mode's background service didn't answer.</source>
             <translation>Windows মোডের ব্যাকগ্রাউন্ড পরিষেবা সাড়া দেয়নি।</translation>
@@ -450,44 +470,20 @@
             <source>the download stopped.</source>
             <translation>ডাউনলোড থেমে গেছে।</translation>
         </message>
+        <message>
+            <source>Your files weren't copied</source>
+            <translation>আপনার ফাইল কপি হয়নি</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open that drive again. Copy them with Files instead. Nothing on it was changed.</source>
+            <translation>Wild OS ড্রাইভটি আবার খুলতে পারেনি। এর বদলে “ফাইল” অ্যাপ দিয়ে সেগুলো কপি করুন। ড্রাইভে কিছুই বদলানো হয়নি।</translation>
+        </message>
     </context>
     <context>
         <name>HomeStep</name>
         <message>
-            <source>Make it feel like home</source>
-            <translation>একে নিজের ঘরের মতো করে নিন</translation>
-        </message>
-        <message>
-            <source>Coming from Windows? Pick the layout you're used to.</source>
-            <translation>Windows থেকে আসছেন? আপনার অভ্যস্ত লেআউট বেছে নিন।</translation>
-        </message>
-        <message>
-            <source>Taskbar</source>
-            <translation>টাস্কবার</translation>
-        </message>
-        <message>
-            <source>Taskbar layout</source>
-            <translation>টাস্কবারের লেআউট</translation>
-        </message>
-        <message>
             <source>Centred</source>
             <translation>মাঝখানে</translation>
-        </message>
-        <message>
-            <source>Like Windows 11</source>
-            <translation>Windows 11-এর মতো</translation>
-        </message>
-        <message>
-            <source>Left-aligned</source>
-            <translation>বাঁ দিকে সাজানো</translation>
-        </message>
-        <message>
-            <source>Like Windows 10</source>
-            <translation>Windows 10-এর মতো</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
-            <translation>Wild OS টাস্কবারে পৌঁছাতে পারেনি, তাই এর লেআউট এখন বদলানো যাচ্ছে না। পরে সেটিংস &gt; ব্যক্তিগতকরণ &gt; টাস্কবারে বদলাতে পারবেন।</translation>
         </message>
         <message>
             <source>Appearance</source>
@@ -530,10 +526,6 @@
             <translation>আটকানো</translation>
         </message>
         <message>
-            <source>Along the edge of the screen, like Windows</source>
-            <translation>স্ক্রিনের কিনারা বরাবর, Windows-এর মতো</translation>
-        </message>
-        <message>
             <source>Floating</source>
             <translation>ভাসমান</translation>
         </message>
@@ -541,13 +533,53 @@
             <source>Rounded panels just above the edge</source>
             <translation>কিনারার ঠিক উপরে গোলাকার প্যানেল</translation>
         </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>নিজের মতো করে নিন</translation>
+        </message>
+        <message>
+            <source>Every change shows straight away, here and on the desktop behind.</source>
+            <translation>প্রতিটি বদল সঙ্গে সঙ্গে দেখা যায়, এখানে এবং পেছনের ডেস্কটপে।</translation>
+        </message>
+        <message>
+            <source>More of this is in Settings under Personalisation.</source>
+            <translation>এমন আরও কিছু সেটিংসে “ব্যক্তিগতকরণ”-এর মধ্যে আছে।</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't reach the taskbar, so where its icons sit can't be changed right now. It is in Settings under Personalisation.</source>
+            <translation>Wild OS টাস্কবারের নাগাল পায়নি, তাই এর আইকনগুলোর জায়গা এখন বদলানো যাচ্ছে না। এটি সেটিংসে “ব্যক্তিগতকরণ”-এর মধ্যে আছে।</translation>
+        </message>
+        <message>
+            <source>A preview of your desktop</source>
+            <translation>আপনার ডেস্কটপের প্রিভিউ</translation>
+        </message>
+        <message>
+            <source>Taskbar icons</source>
+            <translation>টাস্কবারের আইকন</translation>
+        </message>
+        <message>
+            <source>On the left, like Windows 10</source>
+            <translation>বাঁ দিকে, Windows 10-এর মতো</translation>
+        </message>
+        <message>
+            <source>In the middle, like Windows 11</source>
+            <translation>মাঝখানে, Windows 11-এর মতো</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>বামে</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen</source>
+            <translation>স্ক্রিনের কিনারা বরাবর</translation>
+        </message>
+        <message>
+            <source>Light by day and dark after sunset</source>
+            <translation>দিনে হালকা, সূর্যাস্তের পর গাঢ়</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
-        <message>
-            <source>Region and language</source>
-            <translation>অঞ্চল ও ভাষা</translation>
-        </message>
         <message>
             <source>Wi-Fi</source>
             <translation>Wi-Fi</translation>
@@ -557,28 +589,36 @@
             <translation>আপনার অ্যাকাউন্ট</translation>
         </message>
         <message>
-            <source>Make it feel like home</source>
-            <translation>একে নিজের ঘরের মতো করে নিন</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>আপনার ফাইল নিয়ে আসুন</translation>
-        </message>
-        <message>
             <source>Your privacy</source>
             <translation>আপনার গোপনীয়তা</translation>
         </message>
         <message>
-            <source>Your Windows programs</source>
-            <translation>আপনার Windows প্রোগ্রাম</translation>
-        </message>
-        <message>
-            <source>Welcome to Wild OS</source>
-            <translation>Wild OS-এ স্বাগতম</translation>
-        </message>
-        <message>
             <source>Wild OS could not finish setting up. Restart the computer to try again.</source>
             <translation>Wild OS সেট করা শেষ করতে পারেনি। আবার চেষ্টা করতে কম্পিউটার রিস্টার্ট করুন।</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>অঞ্চল ও সময়</translation>
+        </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>নিজের মতো করে নিন</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>আপনার ফাইল</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows প্রোগ্রাম</translation>
+        </message>
+        <message>
+            <source>Welcome</source>
+            <translation>স্বাগতম</translation>
+        </message>
+        <message>
+            <source>Set up Wild OS</source>
+            <translation>Wild OS সেট আপ করুন</translation>
         </message>
     </context>
     <context>
@@ -638,16 +678,8 @@
             <translation>আপনার গোপনীয়তা</translation>
         </message>
         <message>
-            <source>Here is everything that could leave this computer, in plain English. Change any of it later in Settings.</source>
-            <translation>এই কম্পিউটার থেকে যা কিছু বাইরে যেতে পারে তার সবই এখানে, সহজ ভাষায়। এর যেকোনোটি পরে সেটিংসে বদলাতে পারবেন।</translation>
-        </message>
-        <message>
             <source>No account, no advertising ID, no tracking</source>
             <translation>কোনো অ্যাকাউন্ট নেই, কোনো বিজ্ঞাপন আইডি নেই, কোনো ট্র্যাকিং নেই</translation>
-        </message>
-        <message>
-            <source>Everything below starts off unless it is needed to keep you safe.</source>
-            <translation>নিচের সবকিছু বন্ধ অবস্থায় শুরু হয়, যদি না তা আপনাকে নিরাপদ রাখতে দরকার হয়।</translation>
         </message>
         <message>
             <source>Check for security updates</source>
@@ -656,14 +688,6 @@
         <message>
             <source>Checks for fixes once a day. Nothing about you is sent.</source>
             <translation>দিনে একবার সংশোধন যাচাই করে। আপনার সম্পর্কে কিছুই পাঠানো হয় না।</translation>
-        </message>
-        <message>
-            <source>On</source>
-            <translation>চালু</translation>
-        </message>
-        <message>
-            <source>Off</source>
-            <translation>বন্ধ</translation>
         </message>
         <message>
             <source>Saving your last change</source>
@@ -678,32 +702,12 @@
             <translation>ক্র্যাশ রিপোর্ট পাঠান</translation>
         </message>
         <message>
-            <source>Helps fix bugs. Sent only when an app crashes, with nothing personal in it.</source>
-            <translation>ত্রুটি সারাতে সাহায্য করে। শুধু কোনো অ্যাপ ক্র্যাশ করলে পাঠানো হয়, ব্যক্তিগত কিছু ছাড়াই।</translation>
-        </message>
-        <message>
             <source>The crash reporter isn't installed on this computer.</source>
             <translation>এই কম্পিউটারে ক্র্যাশ রিপোর্টার ইনস্টল করা নেই।</translation>
         </message>
         <message>
             <source>Location for weather and maps</source>
             <translation>আবহাওয়া ও মানচিত্রের জন্য অবস্থান</translation>
-        </message>
-        <message>
-            <source>On. Apps must still ask you before using it. Choose which in Settings, Privacy and security.</source>
-            <translation>চালু। ব্যবহারের আগে অ্যাপকে তবু আপনার কাছে অনুমতি চাইতে হয়। সেটিংস, গোপনীয়তা ও নিরাপত্তায় বেছে নিন কোনগুলো।</translation>
-        </message>
-        <message>
-            <source>Off. This computer has no location service, so no app can find out where you are.</source>
-            <translation>বন্ধ। এই কম্পিউটারে কোনো অবস্থান পরিষেবা নেই, তাই কোনো অ্যাপ জানতে পারে না আপনি কোথায় আছেন।</translation>
-        </message>
-        <message>
-            <source>Search the web from Start</source>
-            <translation>শুরু থেকে ওয়েবে অনুসন্ধান করুন</translation>
-        </message>
-        <message>
-            <source>Start searches this computer only. Nothing you type in Start leaves it.</source>
-            <translation>শুরু শুধু এই কম্পিউটারে অনুসন্ধান করে। শুরুতে আপনি যা টাইপ করেন তা কিছুই বাইরে যায় না।</translation>
         </message>
         <message>
             <source>Back</source>
@@ -717,29 +721,37 @@
             <source>Continue</source>
             <translation>চালিয়ে যান</translation>
         </message>
+        <message>
+            <source>Everything that could leave this PC, in plain English. Change any of it later in Settings.</source>
+            <translation>এই পিসি থেকে বাইরে যেতে পারে এমন সবকিছু, সহজ ভাষায়। এর যেকোনোটি পরে সেটিংসে বদলাতে পারেন।</translation>
+        </message>
+        <message>
+            <source>Signing you in.</source>
+            <translation>আপনাকে সাইন ইন করানো হচ্ছে।</translation>
+        </message>
+        <message>
+            <source>Only when an app crashes, with nothing personal in it.</source>
+            <translation>শুধু কোনো অ্যাপ ক্র্যাশ করলে, ব্যক্তিগত কিছু ছাড়াই।</translation>
+        </message>
+        <message>
+            <source>Apps must still ask you before using it.</source>
+            <translation>এটি ব্যবহারের আগে অ্যাপগুলোকে তবুও আপনার অনুমতি চাইতে হবে।</translation>
+        </message>
+        <message>
+            <source>The location service isn't installed on this computer.</source>
+            <translation>এই কম্পিউটারে অবস্থান পরিষেবা ইনস্টল করা নেই।</translation>
+        </message>
+        <message>
+            <source>Start searches this PC only</source>
+            <translation>“শুরু” কেবল এই পিসিতেই খোঁজে</translation>
+        </message>
+        <message>
+            <source>Nothing you type in Start leaves it.</source>
+            <translation>“শুরু”-তে আপনি যা টাইপ করেন তার কিছুই এর বাইরে যায় না।</translation>
+        </message>
     </context>
     <context>
         <name>RegionStep</name>
-        <message>
-            <source>Region and language</source>
-            <translation>অঞ্চল ও ভাষা</translation>
-        </message>
-        <message>
-            <source>We picked these from the installer. Check they look right; you can change them later in Settings.</source>
-            <translation>ইনস্টলার থেকে আমরা এগুলো বেছে নিয়েছি। ঠিক দেখাচ্ছে কি না যাচাই করুন; পরে সেটিংসে বদলাতে পারবেন।</translation>
-        </message>
-        <message>
-            <source>Takes about 5 minutes. You can change everything later.</source>
-            <translation>প্রায় 5 মিনিট লাগে। সবকিছু পরে বদলাতে পারবেন।</translation>
-        </message>
-        <message>
-            <source>Display language</source>
-            <translation>প্রদর্শনের ভাষা</translation>
-        </message>
-        <message>
-            <source>Used for local content, like the Store and weather</source>
-            <translation>Store ও আবহাওয়ার মতো স্থানীয় কনটেন্টের জন্য ব্যবহার হয়</translation>
-        </message>
         <message>
             <source>Time zone</source>
             <translation>টাইম জোন</translation>
@@ -777,20 +789,8 @@
             <translation>সময়</translation>
         </message>
         <message>
-            <source>Numbers</source>
-            <translation>সংখ্যা</translation>
-        </message>
-        <message>
-            <source>Currency</source>
-            <translation>মুদ্রা</translation>
-        </message>
-        <message>
             <source>Measurements</source>
             <translation>পরিমাপ</translation>
-        </message>
-        <message>
-            <source>Change formats</source>
-            <translation>ফরম্যাট বদলান</translation>
         </message>
         <message>
             <source>Formats</source>
@@ -805,52 +805,36 @@
             <translation>চালিয়ে যান</translation>
         </message>
         <message>
-            <source>Search languages</source>
-            <translation>ভাষা খুঁজুন</translation>
-        </message>
-        <message>
             <source>Search by city or country</source>
             <translation>শহর বা দেশ দিয়ে খুঁজুন</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>অঞ্চল ও সময়</translation>
+        </message>
+        <message>
+            <source>Picked from your language. Check they look right.</source>
+            <translation>আপনার ভাষা দেখে বাছা হয়েছে। ঠিক আছে কি না দেখে নিন।</translation>
+        </message>
+        <message>
+            <source>About 3 minutes. You can change everything later.</source>
+            <translation>প্রায় 3 মিনিট। পরে সবকিছুই বদলাতে পারবেন।</translation>
+        </message>
+        <message>
+            <source>Search by language or country</source>
+            <translation>ভাষা বা দেশ দিয়ে খুঁজুন</translation>
+        </message>
+        <message>
+            <source>Dates, numbers, money and measurements.</source>
+            <translation>তারিখ, সংখ্যা, মুদ্রা ও পরিমাপ।</translation>
+        </message>
+        <message>
+            <source>Money</source>
+            <translation>টাকা</translation>
         </message>
     </context>
     <context>
         <name>Sidebar</name>
-        <message>
-            <source>Welcome</source>
-            <translation>স্বাগতম</translation>
-        </message>
-        <message>
-            <source>Make it feel like home</source>
-            <translation>একে নিজের ঘরের মতো করে নিন</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>আপনার ফাইল নিয়ে আসুন</translation>
-        </message>
-        <message>
-            <source>Your privacy</source>
-            <translation>আপনার গোপনীয়তা</translation>
-        </message>
-        <message>
-            <source>Apps to get started</source>
-            <translation>শুরু করার অ্যাপ</translation>
-        </message>
-        <message>
-            <source>Setup steps</source>
-            <translation>সেটআপের ধাপ</translation>
-        </message>
-        <message>
-            <source>%1, done</source>
-            <translation>%1, সম্পন্ন</translation>
-        </message>
-        <message>
-            <source>%1, current step</source>
-            <translation>%1, বর্তমান ধাপ</translation>
-        </message>
-        <message>
-            <source>You can change all of this later in Settings &gt; Personalisation.</source>
-            <translation>এই সবকিছু পরে সেটিংস &gt; ব্যক্তিগতকরণে বদলাতে পারবেন।</translation>
-        </message>
         <message>
             <source>Set up later</source>
             <translation>পরে সেট করুন</translation>
@@ -880,10 +864,6 @@
         <message>
             <source>Connect to Wi-Fi</source>
             <translation>Wi-Fi-তে সংযুক্ত হন</translation>
-        </message>
-        <message>
-            <source>Wild OS needs the internet to fetch security updates and set up Windows programs.</source>
-            <translation>নিরাপত্তা আপডেট আনতে ও Windows প্রোগ্রাম সেট করতে Wild OS-এর ইন্টারনেট লাগে।</translation>
         </message>
         <message>
             <source>You can skip this and connect later.</source>
@@ -974,10 +954,6 @@
             <translation>আপনি নেটওয়ার্ক তারে সংযুক্ত আছেন।</translation>
         </message>
         <message>
-            <source>Using a network cable? You are already connected.</source>
-            <translation>নেটওয়ার্ক তার ব্যবহার করছেন? আপনি ইতিমধ্যে সংযুক্ত।</translation>
-        </message>
-        <message>
             <source>The online service didn't answer. You can change the time zone in Settings.</source>
             <translation>অনলাইন পরিষেবা সাড়া দেয়নি। আপনি সেটিংসে সময় অঞ্চল বদলাতে পারেন।</translation>
         </message>
@@ -1028,6 +1004,26 @@
         <message>
             <source>That couldn't be saved. Wild OS asks again once you're signed in.</source>
             <translation>এটি সংরক্ষণ করা যায়নি। আপনি সাইন ইন করলে Wild OS আবার জিজ্ঞাসা করবে।</translation>
+        </message>
+        <message>
+            <source>Wild OS uses the internet for security updates and to finish the things you chose.</source>
+            <translation>নিরাপত্তা আপডেটের জন্য এবং আপনার বেছে নেওয়া কাজগুলো শেষ করতে Wild OS ইন্টারনেট ব্যবহার করে।</translation>
+        </message>
+        <message>
+            <source>Secured</source>
+            <translation>সুরক্ষিত</translation>
+        </message>
+        <message>
+            <source>Join</source>
+            <translation>যোগ দিন</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>যোগ করুন</translation>
+        </message>
+        <message>
+            <source>Using a network cable? This step is skipped when you are already online.</source>
+            <translation>নেটওয়ার্ক কেবল ব্যবহার করছেন? আপনি আগে থেকেই অনলাইনে থাকলে এই ধাপটি বাদ যায়।</translation>
         </message>
     </context>
     <context>
@@ -1140,10 +1136,6 @@
             <translation>এই কম্পিউটারের Windows BitLocker দিয়ে এনক্রিপ্ট করা, তাই Wild OS সেখান থেকে আপনার ফাইল পড়তে পারে না। এর বদলে Windows থেকে সেগুলো একটি ইউএসবি ড্রাইভে কপি করুন।</translation>
         </message>
         <message>
-            <source>There's no Windows on this computer, so there's nothing to copy. If your files are on a USB drive, open Files after setup.</source>
-            <translation>এই কম্পিউটারে কোনো Windows নেই, তাই কপি করার কিছু নেই। আপনার ফাইল ইউএসবি ড্রাইভে থাকলে সেটআপের পর ফাইল খুলুন।</translation>
-        </message>
-        <message>
             <source>Not found</source>
             <translation>পাওয়া যায়নি</translation>
         </message>
@@ -1214,6 +1206,14 @@
         <message>
             <source>Copying %1, %2. You can start using Wild OS while it runs.</source>
             <translation>%1, %2 কপি হচ্ছে। এটি চলার সময় আপনি Wild OS ব্যবহার শুরু করতে পারেন।</translation>
+        </message>
+        <message>
+            <source>There is no Windows on this PC to copy from. You can copy from a USB drive or another disk.</source>
+            <translation>কপি করার মতো কোনো Windows এই পিসিতে নেই। আপনি USB ড্রাইভ বা অন্য ডিস্ক থেকে কপি করতে পারেন।</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>খালি</translation>
         </message>
     </context>
     <context>

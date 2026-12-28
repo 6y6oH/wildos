@@ -3,12 +3,11 @@ import QtQuick.Layouts
 import WildOS.Welcome
 import WildOS.UI as UI
 
-// Setup step 1, from FirstRegion.dc.html (3.3). Language, formats and time
-// zone start as the installer left them (the zone from the language's
-// country when it set none); the keyboard is the installer's too and has no
-// field here. "Find it for me" is not on the artboard: it is the opt-in
-// lookup, offered under the time zone only while online, saying what it
-// sends, and never run unless pressed.
+// Region and time. The language and keyboard were chosen in the installer
+// and are not asked again; the time zone and formats start as that language
+// suggests. "Find it for me" is an opt-in lookup, offered under the time
+// zone only while online, saying what it sends, and never run unless
+// pressed.
 StepPage {
     id: page
 
@@ -16,7 +15,6 @@ StepPage {
 
     property bool applying: false
     property string applyError: ""
-    property bool changingFormats: false
     readonly property bool canLookUp: FirstBoot.wifi.online && FirstBoot.zoneSource !== "internet"
 
     // The choices a search box leaves in its drop-down: every word typed
@@ -33,10 +31,9 @@ StepPage {
         });
     }
 
-    gap: 18
-    title: qsTr("Region and language")
-    subtitle: qsTr("We picked these from the installer. Check they look right; you can change them later in Settings.")
-    note: applyError.length > 0 ? applyError : qsTr("Takes about 5 minutes. You can change everything later.")
+    title: qsTr("Region and time")
+    subtitle: qsTr("Picked from your language. Check they look right.")
+    note: applyError.length > 0 ? applyError : qsTr("About 3 minutes. You can change everything later.")
     noteColor: applyError.length > 0 ? UI.Style.warning : UI.Style.inkMuted
     Component.onCompleted: focusQuietly(continueButton)
 
@@ -64,49 +61,6 @@ StepPage {
         columns: 2
         columnSpacing: 18
         rowSpacing: 16
-
-        ColumnLayout {
-            Layout.fillWidth: true
-            Layout.preferredWidth: 1
-            Layout.alignment: Qt.AlignTop
-            spacing: 6
-
-            UI.Label {
-                text: qsTr("Display language")
-                font.weight: UI.Style.weightMedium
-            }
-
-            UI.SearchField {
-                id: languageSearch
-                Layout.fillWidth: true
-                placeholderText: qsTr("Search languages")
-                // Enter or Down opens the list as the search left it.
-                onAccepted: { languageBox.forceActiveFocus(); languageBox.popup.open(); }
-                onDownPressed: { languageBox.forceActiveFocus(); languageBox.popup.open(); }
-            }
-
-            UI.ComboBox {
-                id: languageBox
-                Layout.fillWidth: true
-                look: "field"
-                model: page.narrowed(FirstBoot.languages, languageSearch.text, FirstBoot.language)
-                currentIndex: model ? model.findIndex(o => o.value === FirstBoot.language) : -1
-                Accessible.name: qsTr("Display language")
-                onActivated: index => {
-                    FirstBoot.language = model[index].value;
-                    languageSearch.text = "";
-                }
-            }
-
-            UI.Label {
-                Layout.fillWidth: true
-                text: qsTr("Used for local content, like the Store and weather")
-                size: 12
-                color: UI.Style.inkMuted
-                wrapMode: Text.WordWrap
-                elide: Text.ElideNone
-            }
-        }
 
         ColumnLayout {
             Layout.fillWidth: true
@@ -165,99 +119,80 @@ StepPage {
                 }
             }
         }
-    }
-
-    // How things will look: 16px 18px padding, 10px gaps, a 140px label
-    // column and 13px text.
-    Rectangle {
-        Layout.fillWidth: true
-        implicitHeight: lookColumn.implicitHeight + 32
-        radius: UI.Style.radiusMd
-        color: UI.Style.surfaceRaised
-        border.width: 1
-        border.color: UI.Style.borderSubtle
 
         ColumnLayout {
-            id: lookColumn
-            x: 18
-            y: 16
-            width: parent.width - 36
-            spacing: 10
+            Layout.fillWidth: true
+            Layout.preferredWidth: 1
+            Layout.alignment: Qt.AlignTop
+            spacing: 6
 
             UI.Label {
-                text: qsTr("How things will look")
-                font.weight: UI.Style.weightSemiBold
+                text: qsTr("Formats")
+                font.weight: UI.Style.weightMedium
             }
 
-            GridLayout {
+            UI.SearchField {
+                id: formatSearch
                 Layout.fillWidth: true
-                columns: 2
-                columnSpacing: 12
-                rowSpacing: 6
-
-                Repeater {
-                    model: [
-                        { label: qsTr("Date"), key: "date" },
-                        { label: qsTr("Time"), key: "time" },
-                        { label: qsTr("Numbers"), key: "numbers" },
-                        { label: qsTr("Currency"), key: "currency" },
-                        { label: qsTr("Measurements"), key: "measurements" }
-                    ]
-
-                    delegate: Item {
-                        required property var modelData
-                        required property int index
-                        Layout.row: index
-                        Layout.column: 0
-                        Layout.preferredWidth: 140
-                        implicitHeight: label.implicitHeight
-
-                        UI.Label {
-                            id: label
-                            text: parent.modelData.label
-                            color: UI.Style.inkAlpha(0.70, 0.64)
-                        }
-                    }
-                }
-
-                Repeater {
-                    model: ["date", "time", "numbers", "currency", "measurements"]
-
-                    delegate: UI.Label {
-                        required property string modelData
-                        required property int index
-                        Layout.row: index
-                        Layout.column: 1
-                        Layout.fillWidth: true
-                        text: FirstBoot.preview[modelData] ?? ""
-                    }
-                }
+                placeholderText: qsTr("Search by language or country")
+                onAccepted: { formatBox.forceActiveFocus(); formatBox.popup.open(); }
+                onDownPressed: { formatBox.forceActiveFocus(); formatBox.popup.open(); }
             }
 
-            UI.LinkButton {
-                visible: !page.changingFormats
-                Layout.leftMargin: -4
-                text: qsTr("Change formats")
-                onClicked: page.changingFormats = true
-            }
-
-            RowLayout {
-                visible: page.changingFormats
+            UI.ComboBox {
+                id: formatBox
                 Layout.fillWidth: true
-                spacing: 12
-
-                UI.Label {
-                    Layout.preferredWidth: 140
-                    text: qsTr("Formats")
-                    color: UI.Style.inkAlpha(0.70, 0.64)
+                look: "field"
+                model: page.narrowed(FirstBoot.languages, formatSearch.text, FirstBoot.formats)
+                currentIndex: model ? model.findIndex(o => o.value === FirstBoot.formats) : -1
+                Accessible.name: qsTr("Formats")
+                onActivated: index => {
+                    FirstBoot.formats = model[index].value;
+                    formatSearch.text = "";
                 }
+            }
 
-                UI.ComboBox {
-                    Layout.preferredWidth: 300
-                    model: FirstBoot.languages
-                    currentIndex: count > 0 ? indexOfValue(FirstBoot.formats) : -1
-                    Accessible.name: qsTr("Formats")
-                    onActivated: FirstBoot.formats = currentValue
+            UI.Label {
+                Layout.fillWidth: true
+                text: qsTr("Dates, numbers, money and measurements.")
+                size: 12
+                color: UI.Style.inkMuted
+                wrapMode: Text.WordWrap
+                elide: Text.ElideNone
+            }
+        }
+    }
+
+    UI.Label {
+        Layout.fillWidth: true
+        Layout.topMargin: 4
+        text: qsTr("How things will look")
+        size: 14
+        font.weight: UI.Style.weightMedium
+        Accessible.role: Accessible.Heading
+    }
+
+    UI.Card {
+        Layout.fillWidth: true
+        Layout.topMargin: -8
+
+        Column {
+            width: parent.width
+
+            Repeater {
+                model: [
+                    { label: qsTr("Date"), key: "date" },
+                    { label: qsTr("Time"), key: "time" },
+                    { label: qsTr("Money"), key: "currency" },
+                    { label: qsTr("Measurements"), key: "measurements" }
+                ]
+
+                UI.ListRow {
+                    required property var modelData
+                    minHeight: 44
+                    title: modelData.label
+                    status: FirstBoot.preview[modelData.key] ?? ""
+                    statusColor: UI.Style.ink
                 }
             }
         }

@@ -8,24 +8,12 @@
             <translation>तुमचे खाते तयार करा</translation>
         </message>
         <message>
-            <source>This account lives on this computer only. Wild OS never asks you to sign in online.</source>
-            <translation>हे खाते फक्त या संगणकावर आहे. Wild OS तुम्हाला ऑनलाइन साइन इन करायला कधीही सांगत नाही.</translation>
-        </message>
-        <message>
             <source>Creating your account.</source>
             <translation>तुमचे खाते तयार होत आहे.</translation>
         </message>
         <message>
             <source>The hint can't contain the password itself.</source>
             <translation>सूचनेत पासवर्ड स्वतः असू शकत नाही.</translation>
-        </message>
-        <message>
-            <source>This is also the password for installing software and changing settings.</source>
-            <translation>सॉफ्टवेअर इंस्टॉल करण्यासाठी आणि सेटिंग्ज बदलण्यासाठीही हाच पासवर्ड आहे.</translation>
-        </message>
-        <message>
-            <source>Choose picture</source>
-            <translation>चित्र निवडा</translation>
         </message>
         <message>
             <source>Your name</source>
@@ -84,18 +72,6 @@
             <translation>पर्यायी</translation>
         </message>
         <message>
-            <source>Choose a picture</source>
-            <translation>चित्र निवडा</translation>
-        </message>
-        <message>
-            <source>You can use one of your own photos later, in Settings &gt; Accounts.</source>
-            <translation>तुम्ही नंतर तुमचा स्वतःचा फोटो सेटिंग्ज &gt; खाती मध्ये वापरू शकता.</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <translation>बंद करा</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>मागे</translation>
         </message>
@@ -114,6 +90,50 @@
         <message>
             <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
             <translation>आपोआप साइन इन अधिक सुरक्षित आहे. येथे पासवर्ड ठेवा, नंतर ते सेटिंग्ज &gt; खाती &gt; साइन इन पर्याय मध्ये चालू करा.</translation>
+        </message>
+        <message>
+            <source>It lives on this PC only. Wild OS never asks you to sign in online.</source>
+            <translation>हे फक्त या PC वर आहे. Wild OS तुम्हाला ऑनलाइन साइन इन करायला कधीही सांगत नाही.</translation>
+        </message>
+        <message>
+            <source>You can add your own photo later in Settings, under Accounts.</source>
+            <translation>तुम्ही तुमचा स्वतःचा फोटो नंतर सेटिंग्जमध्ये “खाती” अंतर्गत जोडू शकता.</translation>
+        </message>
+        <message>
+            <source>Use one password for everything</source>
+            <translation>सर्व गोष्टींसाठी एकच पासवर्ड वापरा</translation>
+        </message>
+        <message>
+            <source>The same password unlocks the disk, signs you in and installs software.</source>
+            <translation>तोच पासवर्ड डिस्क अनलॉक करतो, तुम्हाला साइन इन करतो आणि सॉफ्टवेअर इंस्टॉल करतो.</translation>
+        </message>
+        <message>
+            <source>The disk keeps its own password. You choose a second one for this account.</source>
+            <translation>डिस्कचा स्वतःचा पासवर्ड कायम राहतो. या खात्यासाठी तुम्ही दुसरा निवडता.</translation>
+        </message>
+        <message>
+            <source>Your disk password</source>
+            <translation>तुमचा डिस्क पासवर्ड</translation>
+        </message>
+        <message>
+            <source>That's right</source>
+            <translation>हे बरोबर आहे</translation>
+        </message>
+        <message>
+            <source>That is not the disk password yet</source>
+            <translation>हा अजून डिस्क पासवर्ड नाही</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>तपासत आहे</translation>
+        </message>
+        <message>
+            <source>Type it once more to use it for this account too.</source>
+            <translation>तो या खात्यासाठीही वापरण्यासाठी आणखी एकदा टाइप करा.</translation>
+        </message>
+        <message>
+            <source>Also used to install software and change settings.</source>
+            <translation>सॉफ्टवेअर इंस्टॉल करण्यासाठी आणि सेटिंग्ज बदलण्यासाठीही वापरला जातो.</translation>
         </message>
     </context>
     <context>
@@ -265,36 +285,12 @@
             <translation>तुमच्या फाइल्स आणा</translation>
         </message>
         <message>
-            <source>We found Windows on this computer. Choose what to copy into Wild OS. Nothing is removed from Windows.</source>
-            <translation>आम्हाला या संगणकावर Windows सापडले. Wild OS मध्ये काय कॉपी करायचे ते निवडा. Windows मधून काहीही काढले जात नाही.</translation>
-        </message>
-        <message>
-            <source>Looking for Windows on this computer. Nothing on it will be changed.</source>
-            <translation>या संगणकावर Windows शोधत आहे. त्यातील काहीही बदलले जाणार नाही.</translation>
-        </message>
-        <message>
             <source>Copy your documents, photos and music from Windows. Nothing is removed from Windows.</source>
             <translation>Windows मधील तुमचे दस्तऐवज, फोटो आणि संगीत कॉपी करा. Windows मधून काहीही काढले जात नाही.</translation>
         </message>
         <message>
-            <source>Copies in the background once you're signed in. You'll get a notification when it's done.</source>
-            <translation>तुम्ही साइन इन केल्यावर पार्श्वभूमीत कॉपी होते. ते पूर्ण झाल्यावर तुम्हाला सूचना मिळेल.</translation>
-        </message>
-        <message>
-            <source>Copying in the background. You'll get a notification when it's done.</source>
-            <translation>पार्श्वभूमीत कॉपी होत आहे. ते पूर्ण झाल्यावर तुम्हाला सूचना मिळेल.</translation>
-        </message>
-        <message>
             <source>Working out how much there is to copy.</source>
             <translation>किती कॉपी करायचे आहे ते मोजत आहे.</translation>
-        </message>
-        <message>
-            <source>That's more than the %1 free on this computer. Untick something to make room.</source>
-            <translation>हे या संगणकावरील मोकळ्या %1 पेक्षा जास्त आहे. जागा करण्यासाठी काहीतरी अनचेक करा.</translation>
-        </message>
-        <message>
-            <source>Looking for Windows</source>
-            <translation>Windows शोधत आहे</translation>
         </message>
         <message>
             <source>Windows is locked</source>
@@ -303,10 +299,6 @@
         <message>
             <source>Windows can't be read right now</source>
             <translation>Windows आत्ता वाचता येत नाही</translation>
-        </message>
-        <message>
-            <source>No Windows found</source>
-            <translation>Windows सापडले नाही</translation>
         </message>
         <message>
             <source>This takes a few seconds.</source>
@@ -329,16 +321,8 @@
             <translation>मोजत आहे</translation>
         </message>
         <message>
-            <source>Skip</source>
-            <translation>वगळा</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>मागे</translation>
-        </message>
-        <message>
-            <source>Copy and continue</source>
-            <translation>कॉपी करा आणि पुढे जा</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -347,6 +331,50 @@
         <message>
             <source>%1, user folder "%2"</source>
             <translation>%1, वापरकर्ता फोल्डर “%2”</translation>
+        </message>
+        <message>
+            <source>Choose what to copy. Nothing is removed from the drive.</source>
+            <translation>काय कॉपी करायचे ते निवडा. ड्राइव्हवरून काहीही काढले जात नाही.</translation>
+        </message>
+        <message>
+            <source>We found Windows on this PC. Choose what to copy. Nothing is removed from Windows.</source>
+            <translation>आम्हाला या PC वर Windows सापडले. काय कॉपी करायचे ते निवडा. Windows मधून काहीही काढले जात नाही.</translation>
+        </message>
+        <message>
+            <source>That's more than the %1 free on this computer. Turn something off to make room.</source>
+            <translation>हे या संगणकावरील %1 मोकळ्या जागेपेक्षा जास्त आहे. जागा करण्यासाठी काहीतरी बंद करा.</translation>
+        </message>
+        <message>
+            <source>Looking for drives</source>
+            <translation>ड्राइव्ह शोधत आहे</translation>
+        </message>
+        <message>
+            <source>Choose a drive</source>
+            <translation>ड्राइव्ह निवडा</translation>
+        </message>
+        <message>
+            <source>No drive with folders on it was found. Plug one in and look again.</source>
+            <translation>फोल्डर असलेला कोणताही ड्राइव्ह सापडला नाही. एक जोडा आणि पुन्हा शोधा.</translation>
+        </message>
+        <message>
+            <source>Plug it in, then pick the folders to copy.</source>
+            <translation>तो जोडा, मग कॉपी करायचे फोल्डर निवडा.</translation>
+        </message>
+        <message>
+            <source>Look for drives</source>
+            <translation>ड्राइव्ह शोधा</translation>
+        </message>
+        <message>
+            <source>Copies in the background once you are signed in. You get a notification when it is done.</source>
+            <translation>तुम्ही साइन इन केल्यावर बॅकग्राउंडमध्ये कॉपी होते. पूर्ण झाल्यावर तुम्हाला सूचना मिळते.</translation>
+        </message>
+        <message>
+            <source>Copying in the background. You get a notification when it is done.</source>
+            <translation>बॅकग्राउंडमध्ये कॉपी होत आहे. पूर्ण झाल्यावर तुम्हाला सूचना मिळते.</translation>
+        </message>
+        <message>
+            <source>Copies in the background. You get a notification when it is done.</source>
+            <translation>बॅकग्राउंडमध्ये कॉपी होते. पूर्ण झाल्यावर तुम्हाला सूचना मिळते.</translation>
         </message>
     </context>
     <context>
@@ -378,14 +406,6 @@
     </context>
     <context>
         <name>FirstRun</name>
-        <message>
-            <source>Your files weren't copied from Windows</source>
-            <translation>तुमच्या फाइल्स Windows मधून कॉपी झाल्या नाहीत</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
-            <translation>Wild OS Windows ड्राइव्ह पुन्हा उघडू शकले नाही. त्याऐवजी फायली ॲपने त्या कॉपी करा; Windows मध्ये काहीही बदलले गेले नाही.</translation>
-        </message>
         <message>
             <source>Windows mode's background service didn't answer.</source>
             <translation>Windows मोडच्या पार्श्वभूमी सेवेने प्रतिसाद दिला नाही.</translation>
@@ -450,44 +470,20 @@
             <source>the download stopped.</source>
             <translation>डाउनलोड थांबले.</translation>
         </message>
+        <message>
+            <source>Your files weren't copied</source>
+            <translation>तुमच्या फाइल्स कॉपी झाल्या नाहीत</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open that drive again. Copy them with Files instead. Nothing on it was changed.</source>
+            <translation>Wild OS ला तो ड्राइव्ह पुन्हा उघडता आला नाही. त्याऐवजी “फायली” ॲपने त्या कॉपी करा. त्यावर काहीही बदलले गेले नाही.</translation>
+        </message>
     </context>
     <context>
         <name>HomeStep</name>
         <message>
-            <source>Make it feel like home</source>
-            <translation>घरासारखे वाटू द्या</translation>
-        </message>
-        <message>
-            <source>Coming from Windows? Pick the layout you're used to.</source>
-            <translation>Windows वरून येत आहात? तुम्हाला सवय असलेला लेआउट निवडा.</translation>
-        </message>
-        <message>
-            <source>Taskbar</source>
-            <translation>टास्कबार</translation>
-        </message>
-        <message>
-            <source>Taskbar layout</source>
-            <translation>टास्कबार लेआउट</translation>
-        </message>
-        <message>
             <source>Centred</source>
             <translation>मध्यभागी</translation>
-        </message>
-        <message>
-            <source>Like Windows 11</source>
-            <translation>Windows 11 सारखे</translation>
-        </message>
-        <message>
-            <source>Left-aligned</source>
-            <translation>डावीकडे संरेखित</translation>
-        </message>
-        <message>
-            <source>Like Windows 10</source>
-            <translation>Windows 10 सारखे</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
-            <translation>Wild OS टास्कबारपर्यंत पोहोचू शकले नाही, त्यामुळे त्याचा लेआउट आत्ता बदलता येत नाही. तुम्ही तो नंतर सेटिंग्ज &gt; वैयक्तिकरण &gt; टास्कबार मध्ये बदलू शकता.</translation>
         </message>
         <message>
             <source>Appearance</source>
@@ -530,10 +526,6 @@
             <translation>डॉक केलेले</translation>
         </message>
         <message>
-            <source>Along the edge of the screen, like Windows</source>
-            <translation>स्क्रीनच्या कडेला लागून, Windows प्रमाणे</translation>
-        </message>
-        <message>
             <source>Floating</source>
             <translation>फ्लोटिंग</translation>
         </message>
@@ -541,13 +533,53 @@
             <source>Rounded panels just above the edge</source>
             <translation>कडेच्या थोडे वर गोलाकार पॅनेल</translation>
         </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>आपल्या आवडीचे बनवा</translation>
+        </message>
+        <message>
+            <source>Every change shows straight away, here and on the desktop behind.</source>
+            <translation>प्रत्येक बदल लगेच दिसतो, येथे आणि मागच्या डेस्कटॉपवर.</translation>
+        </message>
+        <message>
+            <source>More of this is in Settings under Personalisation.</source>
+            <translation>यासारखे आणखी सेटिंग्जमध्ये “वैयक्तिकरण” अंतर्गत आहे.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't reach the taskbar, so where its icons sit can't be changed right now. It is in Settings under Personalisation.</source>
+            <translation>Wild OS टास्कबारपर्यंत पोहोचू शकले नाही, त्यामुळे त्याच्या आयकॉनची जागा आत्ता बदलता येत नाही. ते सेटिंग्जमध्ये “वैयक्तिकरण” अंतर्गत आहे.</translation>
+        </message>
+        <message>
+            <source>A preview of your desktop</source>
+            <translation>तुमच्या डेस्कटॉपचे पूर्वावलोकन</translation>
+        </message>
+        <message>
+            <source>Taskbar icons</source>
+            <translation>टास्कबार आयकॉन</translation>
+        </message>
+        <message>
+            <source>On the left, like Windows 10</source>
+            <translation>डावीकडे, Windows 10 प्रमाणे</translation>
+        </message>
+        <message>
+            <source>In the middle, like Windows 11</source>
+            <translation>मध्यभागी, Windows 11 प्रमाणे</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>डावीकडे</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen</source>
+            <translation>स्क्रीनच्या कडेला</translation>
+        </message>
+        <message>
+            <source>Light by day and dark after sunset</source>
+            <translation>दिवसा फिकट आणि सूर्यास्तानंतर गडद</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
-        <message>
-            <source>Region and language</source>
-            <translation>प्रदेश आणि भाषा</translation>
-        </message>
         <message>
             <source>Wi-Fi</source>
             <translation>Wi-Fi</translation>
@@ -557,28 +589,36 @@
             <translation>तुमचे खाते</translation>
         </message>
         <message>
-            <source>Make it feel like home</source>
-            <translation>घरासारखे वाटू द्या</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>तुमच्या फाइल्स आणा</translation>
-        </message>
-        <message>
             <source>Your privacy</source>
             <translation>तुमची गोपनीयता</translation>
         </message>
         <message>
-            <source>Your Windows programs</source>
-            <translation>तुमचे Windows प्रोग्राम</translation>
-        </message>
-        <message>
-            <source>Welcome to Wild OS</source>
-            <translation>Wild OS मध्ये स्वागत आहे</translation>
-        </message>
-        <message>
             <source>Wild OS could not finish setting up. Restart the computer to try again.</source>
             <translation>Wild OS सेटअप पूर्ण करू शकले नाही. पुन्हा प्रयत्न करण्यासाठी संगणक रीस्टार्ट करा.</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>प्रदेश आणि वेळ</translation>
+        </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>आपल्या आवडीचे बनवा</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>तुमच्या फाइल्स</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows प्रोग्राम</translation>
+        </message>
+        <message>
+            <source>Welcome</source>
+            <translation>स्वागत</translation>
+        </message>
+        <message>
+            <source>Set up Wild OS</source>
+            <translation>Wild OS सेट अप करा</translation>
         </message>
     </context>
     <context>
@@ -638,16 +678,8 @@
             <translation>तुमची गोपनीयता</translation>
         </message>
         <message>
-            <source>Here is everything that could leave this computer, in plain English. Change any of it later in Settings.</source>
-            <translation>तुमच्या संगणकाबाहेर जाऊ शकणारे सर्व काही येथे साध्या भाषेत आहे. त्यातील काहीही नंतर सेटिंग्जमध्ये बदला.</translation>
-        </message>
-        <message>
             <source>No account, no advertising ID, no tracking</source>
             <translation>खाते नाही, जाहिरात आयडी नाही, ट्रॅकिंग नाही</translation>
-        </message>
-        <message>
-            <source>Everything below starts off unless it is needed to keep you safe.</source>
-            <translation>तुमच्या सुरक्षेसाठी आवश्यक नसल्यास खालील सर्व काही बंद सुरू होते.</translation>
         </message>
         <message>
             <source>Check for security updates</source>
@@ -656,14 +688,6 @@
         <message>
             <source>Checks for fixes once a day. Nothing about you is sent.</source>
             <translation>दिवसातून एकदा निराकरणे तपासते. तुमच्याबद्दल काहीही पाठवले जात नाही.</translation>
-        </message>
-        <message>
-            <source>On</source>
-            <translation>चालू</translation>
-        </message>
-        <message>
-            <source>Off</source>
-            <translation>बंद</translation>
         </message>
         <message>
             <source>Saving your last change</source>
@@ -678,32 +702,12 @@
             <translation>क्रॅश अहवाल पाठवा</translation>
         </message>
         <message>
-            <source>Helps fix bugs. Sent only when an app crashes, with nothing personal in it.</source>
-            <translation>बग दुरुस्त करण्यास मदत करते. फक्त ॲप क्रॅश झाल्यावर पाठवले जाते, त्यात वैयक्तिक काहीही नसते.</translation>
-        </message>
-        <message>
             <source>The crash reporter isn't installed on this computer.</source>
             <translation>क्रॅश रिपोर्टर या संगणकावर इंस्टॉल केलेला नाही.</translation>
         </message>
         <message>
             <source>Location for weather and maps</source>
             <translation>हवामान आणि नकाशांसाठी स्थान</translation>
-        </message>
-        <message>
-            <source>On. Apps must still ask you before using it. Choose which in Settings, Privacy and security.</source>
-            <translation>चालू. ॲप्सना ते वापरण्यापूर्वी तरीही तुम्हाला विचारावे लागते. कोणत्या ते सेटिंग्ज, गोपनीयता आणि सुरक्षितता मध्ये निवडा.</translation>
-        </message>
-        <message>
-            <source>Off. This computer has no location service, so no app can find out where you are.</source>
-            <translation>बंद. या संगणकावर स्थान सेवा नाही, त्यामुळे कोणतेही ॲप तुम्ही कुठे आहात हे शोधू शकत नाही.</translation>
-        </message>
-        <message>
-            <source>Search the web from Start</source>
-            <translation>प्रारंभ मधून वेबवर शोधा</translation>
-        </message>
-        <message>
-            <source>Start searches this computer only. Nothing you type in Start leaves it.</source>
-            <translation>प्रारंभ फक्त या संगणकावर शोधतो. तुम्ही प्रारंभमध्ये टाइप केलेले काहीही त्याच्या बाहेर जात नाही.</translation>
         </message>
         <message>
             <source>Back</source>
@@ -717,29 +721,37 @@
             <source>Continue</source>
             <translation>पुढे जा</translation>
         </message>
+        <message>
+            <source>Everything that could leave this PC, in plain English. Change any of it later in Settings.</source>
+            <translation>या PC मधून बाहेर जाऊ शकणारे सर्व काही, सोप्या शब्दांत. यातील काहीही नंतर सेटिंग्जमध्ये बदला.</translation>
+        </message>
+        <message>
+            <source>Signing you in.</source>
+            <translation>तुम्हाला साइन इन करत आहे.</translation>
+        </message>
+        <message>
+            <source>Only when an app crashes, with nothing personal in it.</source>
+            <translation>फक्त एखादे ॲप क्रॅश झाल्यावर, त्यात वैयक्तिक काहीही नसते.</translation>
+        </message>
+        <message>
+            <source>Apps must still ask you before using it.</source>
+            <translation>ते वापरण्यापूर्वी ॲप्सनी तरीही तुम्हाला विचारले पाहिजे.</translation>
+        </message>
+        <message>
+            <source>The location service isn't installed on this computer.</source>
+            <translation>या संगणकावर स्थान सेवा इंस्टॉल केलेली नाही.</translation>
+        </message>
+        <message>
+            <source>Start searches this PC only</source>
+            <translation>“प्रारंभ” फक्त या PC मध्ये शोधते</translation>
+        </message>
+        <message>
+            <source>Nothing you type in Start leaves it.</source>
+            <translation>“प्रारंभ” मध्ये तुम्ही टाइप केलेले काहीही त्याच्या बाहेर जात नाही.</translation>
+        </message>
     </context>
     <context>
         <name>RegionStep</name>
-        <message>
-            <source>Region and language</source>
-            <translation>प्रदेश आणि भाषा</translation>
-        </message>
-        <message>
-            <source>We picked these from the installer. Check they look right; you can change them later in Settings.</source>
-            <translation>आम्ही हे इंस्टॉलरमधून निवडले. ते बरोबर दिसतात का ते तपासा; तुम्ही ते नंतर सेटिंग्जमध्ये बदलू शकता.</translation>
-        </message>
-        <message>
-            <source>Takes about 5 minutes. You can change everything later.</source>
-            <translation>सुमारे 5 मिनिटे लागतात. तुम्ही सर्व काही नंतर बदलू शकता.</translation>
-        </message>
-        <message>
-            <source>Display language</source>
-            <translation>प्रदर्शन भाषा</translation>
-        </message>
-        <message>
-            <source>Used for local content, like the Store and weather</source>
-            <translation>Store आणि हवामानासारख्या स्थानिक सामग्रीसाठी वापरले जाते</translation>
-        </message>
         <message>
             <source>Time zone</source>
             <translation>वेळ क्षेत्र</translation>
@@ -777,20 +789,8 @@
             <translation>वेळ</translation>
         </message>
         <message>
-            <source>Numbers</source>
-            <translation>संख्या</translation>
-        </message>
-        <message>
-            <source>Currency</source>
-            <translation>चलन</translation>
-        </message>
-        <message>
             <source>Measurements</source>
             <translation>मापे</translation>
-        </message>
-        <message>
-            <source>Change formats</source>
-            <translation>फॉरमॅट बदला</translation>
         </message>
         <message>
             <source>Formats</source>
@@ -805,52 +805,36 @@
             <translation>पुढे जा</translation>
         </message>
         <message>
-            <source>Search languages</source>
-            <translation>भाषा शोधा</translation>
-        </message>
-        <message>
             <source>Search by city or country</source>
             <translation>शहर किंवा देशानुसार शोधा</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>प्रदेश आणि वेळ</translation>
+        </message>
+        <message>
+            <source>Picked from your language. Check they look right.</source>
+            <translation>तुमच्या भाषेवरून निवडलेले. ते बरोबर आहेत का ते पाहा.</translation>
+        </message>
+        <message>
+            <source>About 3 minutes. You can change everything later.</source>
+            <translation>सुमारे 3 मिनिटे. तुम्ही नंतर सर्व काही बदलू शकता.</translation>
+        </message>
+        <message>
+            <source>Search by language or country</source>
+            <translation>भाषा किंवा देशानुसार शोधा</translation>
+        </message>
+        <message>
+            <source>Dates, numbers, money and measurements.</source>
+            <translation>तारखा, संख्या, चलन आणि मोजमापे.</translation>
+        </message>
+        <message>
+            <source>Money</source>
+            <translation>पैसे</translation>
         </message>
     </context>
     <context>
         <name>Sidebar</name>
-        <message>
-            <source>Welcome</source>
-            <translation>स्वागत</translation>
-        </message>
-        <message>
-            <source>Make it feel like home</source>
-            <translation>घरासारखे वाटू द्या</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>तुमच्या फाइल्स आणा</translation>
-        </message>
-        <message>
-            <source>Your privacy</source>
-            <translation>तुमची गोपनीयता</translation>
-        </message>
-        <message>
-            <source>Apps to get started</source>
-            <translation>सुरुवात करण्यासाठी ॲप्स</translation>
-        </message>
-        <message>
-            <source>Setup steps</source>
-            <translation>सेटअपच्या पायऱ्या</translation>
-        </message>
-        <message>
-            <source>%1, done</source>
-            <translation>%1, पूर्ण</translation>
-        </message>
-        <message>
-            <source>%1, current step</source>
-            <translation>%1, सध्याची पायरी</translation>
-        </message>
-        <message>
-            <source>You can change all of this later in Settings &gt; Personalisation.</source>
-            <translation>हे सर्व तुम्ही नंतर सेटिंग्ज &gt; वैयक्तिकरण मध्ये बदलू शकता.</translation>
-        </message>
         <message>
             <source>Set up later</source>
             <translation>नंतर सेट करा</translation>
@@ -880,10 +864,6 @@
         <message>
             <source>Connect to Wi-Fi</source>
             <translation>Wi-Fi शी कनेक्ट करा</translation>
-        </message>
-        <message>
-            <source>Wild OS needs the internet to fetch security updates and set up Windows programs.</source>
-            <translation>सुरक्षा अपडेट्स मिळवण्यासाठी आणि Windows प्रोग्राम सेट करण्यासाठी Wild OS ला इंटरनेट हवे असते.</translation>
         </message>
         <message>
             <source>You can skip this and connect later.</source>
@@ -974,10 +954,6 @@
             <translation>तुम्ही नेटवर्क केबलने कनेक्ट आहात.</translation>
         </message>
         <message>
-            <source>Using a network cable? You are already connected.</source>
-            <translation>नेटवर्क केबल वापरत आहात? तुम्ही आधीच कनेक्ट आहात.</translation>
-        </message>
-        <message>
             <source>The online service didn't answer. You can change the time zone in Settings.</source>
             <translation>ऑनलाइन सेवेने प्रतिसाद दिला नाही. तुम्ही टाइम झोन सेटिंग्जमध्ये बदलू शकता.</translation>
         </message>
@@ -1028,6 +1004,26 @@
         <message>
             <source>That couldn't be saved. Wild OS asks again once you're signed in.</source>
             <translation>ते जतन करता आले नाही. तुम्ही साइन इन केल्यावर Wild OS पुन्हा विचारेल.</translation>
+        </message>
+        <message>
+            <source>Wild OS uses the internet for security updates and to finish the things you chose.</source>
+            <translation>Wild OS सुरक्षा अपडेट्ससाठी आणि तुम्ही निवडलेल्या गोष्टी पूर्ण करण्यासाठी इंटरनेट वापरते.</translation>
+        </message>
+        <message>
+            <source>Secured</source>
+            <translation>सुरक्षित</translation>
+        </message>
+        <message>
+            <source>Join</source>
+            <translation>सामील व्हा</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>जोडा</translation>
+        </message>
+        <message>
+            <source>Using a network cable? This step is skipped when you are already online.</source>
+            <translation>नेटवर्क केबल वापरत आहात? तुम्ही आधीच ऑनलाइन असल्यास ही पायरी वगळली जाते.</translation>
         </message>
     </context>
     <context>
@@ -1140,10 +1136,6 @@
             <translation>या संगणकावरील Windows BitLocker ने एनक्रिप्टेड आहे, त्यामुळे Wild OS त्यातून तुमच्या फाइल्स वाचू शकत नाही. त्याऐवजी Windows मधून त्या USB ड्राइव्हवर कॉपी करा.</translation>
         </message>
         <message>
-            <source>There's no Windows on this computer, so there's nothing to copy. If your files are on a USB drive, open Files after setup.</source>
-            <translation>या संगणकावर Windows नाही, त्यामुळे कॉपी करण्यासारखे काही नाही. तुमच्या फाइल्स USB ड्राइव्हवर असल्यास, सेटअपनंतर फायली उघडा.</translation>
-        </message>
-        <message>
             <source>Not found</source>
             <translation>सापडले नाही</translation>
         </message>
@@ -1214,6 +1206,14 @@
         <message>
             <source>Copying %1, %2. You can start using Wild OS while it runs.</source>
             <translation>%1 कॉपी होत आहे, %2. ते चालू असताना तुम्ही Wild OS वापरायला सुरुवात करू शकता.</translation>
+        </message>
+        <message>
+            <source>There is no Windows on this PC to copy from. You can copy from a USB drive or another disk.</source>
+            <translation>कॉपी करण्यासाठी या PC वर Windows नाही. तुम्ही USB ड्राइव्ह किंवा दुसऱ्या डिस्कवरून कॉपी करू शकता.</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>रिकामे</translation>
         </message>
     </context>
     <context>

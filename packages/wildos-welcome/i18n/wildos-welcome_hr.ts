@@ -8,24 +8,12 @@
             <translation>Stvorite svoj račun</translation>
         </message>
         <message>
-            <source>This account lives on this computer only. Wild OS never asks you to sign in online.</source>
-            <translation>Ovaj račun postoji samo na ovom računalu. Wild OS nikad ne traži da se prijavite na mreži.</translation>
-        </message>
-        <message>
             <source>Creating your account.</source>
             <translation>Stvaranje vašeg računa.</translation>
         </message>
         <message>
             <source>The hint can't contain the password itself.</source>
             <translation>Podsjetnik ne može sadržavati samu zaporku.</translation>
-        </message>
-        <message>
-            <source>This is also the password for installing software and changing settings.</source>
-            <translation>Ovo je ujedno i zaporka za instalaciju softvera i promjenu postavki.</translation>
-        </message>
-        <message>
-            <source>Choose picture</source>
-            <translation>Odaberite sliku</translation>
         </message>
         <message>
             <source>Your name</source>
@@ -84,18 +72,6 @@
             <translation>Neobavezno</translation>
         </message>
         <message>
-            <source>Choose a picture</source>
-            <translation>Odaberi sliku</translation>
-        </message>
-        <message>
-            <source>You can use one of your own photos later, in Settings &gt; Accounts.</source>
-            <translation>Kasnije možete koristiti jednu od vlastitih fotografija u Postavke &gt; Računi.</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <translation>Zatvori</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>Natrag</translation>
         </message>
@@ -114,6 +90,50 @@
         <message>
             <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
             <translation>Automatska prijava je sigurnija. Ovdje postavite zaporku, a zatim je uključite u odjeljku Postavke &gt; Računi &gt; Mogućnosti prijave.</translation>
+        </message>
+        <message>
+            <source>It lives on this PC only. Wild OS never asks you to sign in online.</source>
+            <translation>Postoji samo na ovom računalu. Wild OS od vas nikada ne traži prijavu putem interneta.</translation>
+        </message>
+        <message>
+            <source>You can add your own photo later in Settings, under Accounts.</source>
+            <translation>Vlastitu fotografiju možete dodati kasnije u Postavkama, u odjeljku Računi.</translation>
+        </message>
+        <message>
+            <source>Use one password for everything</source>
+            <translation>Koristi jednu zaporku za sve</translation>
+        </message>
+        <message>
+            <source>The same password unlocks the disk, signs you in and installs software.</source>
+            <translation>Ista zaporka otključava disk, prijavljuje vas i služi za instaliranje softvera.</translation>
+        </message>
+        <message>
+            <source>The disk keeps its own password. You choose a second one for this account.</source>
+            <translation>Disk zadržava vlastitu zaporku. Za ovaj račun birate drugu.</translation>
+        </message>
+        <message>
+            <source>Your disk password</source>
+            <translation>Zaporka vašeg diska</translation>
+        </message>
+        <message>
+            <source>That's right</source>
+            <translation>Točno</translation>
+        </message>
+        <message>
+            <source>That is not the disk password yet</source>
+            <translation>To još nije zaporka diska</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Provjera</translation>
+        </message>
+        <message>
+            <source>Type it once more to use it for this account too.</source>
+            <translation>Upišite je još jednom da biste je koristili i za ovaj račun.</translation>
+        </message>
+        <message>
+            <source>Also used to install software and change settings.</source>
+            <translation>Koristi se i za instaliranje softvera i mijenjanje postavki.</translation>
         </message>
     </context>
     <context>
@@ -265,36 +285,12 @@
             <translation>Prenesite svoje datoteke</translation>
         </message>
         <message>
-            <source>We found Windows on this computer. Choose what to copy into Wild OS. Nothing is removed from Windows.</source>
-            <translation>Pronašli smo Windows na ovom računalu. Odaberite što kopirati u Wild OS. Ništa se ne uklanja iz sustava Windows.</translation>
-        </message>
-        <message>
-            <source>Looking for Windows on this computer. Nothing on it will be changed.</source>
-            <translation>Traženje sustava Windows na ovom računalu. Ništa na njemu neće biti promijenjeno.</translation>
-        </message>
-        <message>
             <source>Copy your documents, photos and music from Windows. Nothing is removed from Windows.</source>
             <translation>Kopirajte svoje dokumente, fotografije i glazbu iz sustava Windows. Ništa se ne uklanja iz sustava Windows.</translation>
         </message>
         <message>
-            <source>Copies in the background once you're signed in. You'll get a notification when it's done.</source>
-            <translation>Kopira se u pozadini kada se prijavite. Dobit ćete obavijest kada završi.</translation>
-        </message>
-        <message>
-            <source>Copying in the background. You'll get a notification when it's done.</source>
-            <translation>Kopira se u pozadini. Dobit ćete obavijest kada završi.</translation>
-        </message>
-        <message>
             <source>Working out how much there is to copy.</source>
             <translation>Izračunavanje koliko ima za kopiranje.</translation>
-        </message>
-        <message>
-            <source>That's more than the %1 free on this computer. Untick something to make room.</source>
-            <translation>To je više od slobodnih %1 na ovom računalu. Odznačite nešto da oslobodite prostor.</translation>
-        </message>
-        <message>
-            <source>Looking for Windows</source>
-            <translation>Traženje sustava Windows</translation>
         </message>
         <message>
             <source>Windows is locked</source>
@@ -303,10 +299,6 @@
         <message>
             <source>Windows can't be read right now</source>
             <translation>Windows se trenutno ne može pročitati</translation>
-        </message>
-        <message>
-            <source>No Windows found</source>
-            <translation>Windows nije pronađen</translation>
         </message>
         <message>
             <source>This takes a few seconds.</source>
@@ -329,16 +321,8 @@
             <translation>Mjerenje</translation>
         </message>
         <message>
-            <source>Skip</source>
-            <translation>Preskoči</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>Natrag</translation>
-        </message>
-        <message>
-            <source>Copy and continue</source>
-            <translation>Kopiraj i nastavi</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -347,6 +331,50 @@
         <message>
             <source>%1, user folder "%2"</source>
             <translation>%1, korisnička mapa „%2“</translation>
+        </message>
+        <message>
+            <source>Choose what to copy. Nothing is removed from the drive.</source>
+            <translation>Odaberite što želite kopirati. S pogona se ništa ne uklanja.</translation>
+        </message>
+        <message>
+            <source>We found Windows on this PC. Choose what to copy. Nothing is removed from Windows.</source>
+            <translation>Na ovom smo računalu pronašli Windows. Odaberite što želite kopirati. Iz sustava Windows ništa se ne uklanja.</translation>
+        </message>
+        <message>
+            <source>That's more than the %1 free on this computer. Turn something off to make room.</source>
+            <translation>To je više od %1 slobodnog prostora na ovom računalu. Isključite nešto da biste oslobodili mjesto.</translation>
+        </message>
+        <message>
+            <source>Looking for drives</source>
+            <translation>Traženje pogona</translation>
+        </message>
+        <message>
+            <source>Choose a drive</source>
+            <translation>Odaberite pogon</translation>
+        </message>
+        <message>
+            <source>No drive with folders on it was found. Plug one in and look again.</source>
+            <translation>Nije pronađen nijedan pogon s mapama. Priključite ga i potražite ponovno.</translation>
+        </message>
+        <message>
+            <source>Plug it in, then pick the folders to copy.</source>
+            <translation>Priključite ga, a zatim odaberite mape za kopiranje.</translation>
+        </message>
+        <message>
+            <source>Look for drives</source>
+            <translation>Traži pogone</translation>
+        </message>
+        <message>
+            <source>Copies in the background once you are signed in. You get a notification when it is done.</source>
+            <translation>Kopira se u pozadini nakon što se prijavite. Kada završi, dobit ćete obavijest.</translation>
+        </message>
+        <message>
+            <source>Copying in the background. You get a notification when it is done.</source>
+            <translation>Kopiranje u pozadini je u tijeku. Kada završi, dobit ćete obavijest.</translation>
+        </message>
+        <message>
+            <source>Copies in the background. You get a notification when it is done.</source>
+            <translation>Kopira se u pozadini. Kada završi, dobit ćete obavijest.</translation>
         </message>
     </context>
     <context>
@@ -378,14 +406,6 @@
     </context>
     <context>
         <name>FirstRun</name>
-        <message>
-            <source>Your files weren't copied from Windows</source>
-            <translation>Vaše datoteke nisu kopirane iz sustava Windows</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
-            <translation>Wild OS nije mogao ponovno otvoriti Windows pogon. Umjesto toga kopirajte ih u Datotekama; ništa na Windowsu nije promijenjeno.</translation>
-        </message>
         <message>
             <source>Windows mode's background service didn't answer.</source>
             <translation>Pozadinska usluga Windows načina rada nije odgovorila.</translation>
@@ -450,44 +470,20 @@
             <source>the download stopped.</source>
             <translation>preuzimanje se zaustavilo.</translation>
         </message>
+        <message>
+            <source>Your files weren't copied</source>
+            <translation>Vaše datoteke nisu kopirane</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open that drive again. Copy them with Files instead. Nothing on it was changed.</source>
+            <translation>Wild OS nije mogao ponovno otvoriti taj pogon. Kopirajte datoteke pomoću aplikacije Datoteke. Ništa na pogonu nije promijenjeno.</translation>
+        </message>
     </context>
     <context>
         <name>HomeStep</name>
         <message>
-            <source>Make it feel like home</source>
-            <translation>Neka vam bude kao kod kuće</translation>
-        </message>
-        <message>
-            <source>Coming from Windows? Pick the layout you're used to.</source>
-            <translation>Dolazite iz sustava Windows? Odaberite raspored na koji ste navikli.</translation>
-        </message>
-        <message>
-            <source>Taskbar</source>
-            <translation>Programska traka</translation>
-        </message>
-        <message>
-            <source>Taskbar layout</source>
-            <translation>Raspored programske trake</translation>
-        </message>
-        <message>
             <source>Centred</source>
             <translation>Centrirano</translation>
-        </message>
-        <message>
-            <source>Like Windows 11</source>
-            <translation>Kao Windows 11</translation>
-        </message>
-        <message>
-            <source>Left-aligned</source>
-            <translation>Poravnato ulijevo</translation>
-        </message>
-        <message>
-            <source>Like Windows 10</source>
-            <translation>Kao Windows 10</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
-            <translation>Wild OS nije mogao doći do programske trake pa se njezin raspored trenutno ne može promijeniti. Možete ga promijeniti kasnije u Postavke &gt; Personalizacija &gt; Programska traka.</translation>
         </message>
         <message>
             <source>Appearance</source>
@@ -530,10 +526,6 @@
             <translation>Usidreno</translation>
         </message>
         <message>
-            <source>Along the edge of the screen, like Windows</source>
-            <translation>Uz rub zaslona, kao u sustavu Windows</translation>
-        </message>
-        <message>
             <source>Floating</source>
             <translation>Plutajuće</translation>
         </message>
@@ -541,13 +533,53 @@
             <source>Rounded panels just above the edge</source>
             <translation>Zaobljene ploče tik iznad ruba</translation>
         </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>Prilagodite ga sebi</translation>
+        </message>
+        <message>
+            <source>Every change shows straight away, here and on the desktop behind.</source>
+            <translation>Svaka se promjena vidi odmah, ovdje i na radnoj površini u pozadini.</translation>
+        </message>
+        <message>
+            <source>More of this is in Settings under Personalisation.</source>
+            <translation>Više mogućnosti nalazi se u Postavkama, u odjeljku Personalizacija.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't reach the taskbar, so where its icons sit can't be changed right now. It is in Settings under Personalisation.</source>
+            <translation>Wild OS nije mogao pristupiti programskoj traci, pa se položaj njezinih ikona trenutačno ne može promijeniti. Nalazi se u Postavkama, u odjeljku Personalizacija.</translation>
+        </message>
+        <message>
+            <source>A preview of your desktop</source>
+            <translation>Pretpregled vaše radne površine</translation>
+        </message>
+        <message>
+            <source>Taskbar icons</source>
+            <translation>Ikone programske trake</translation>
+        </message>
+        <message>
+            <source>On the left, like Windows 10</source>
+            <translation>Lijevo, kao u sustavu Windows 10</translation>
+        </message>
+        <message>
+            <source>In the middle, like Windows 11</source>
+            <translation>U sredini, kao u sustavu Windows 11</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>Lijevo</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen</source>
+            <translation>Uz rub zaslona</translation>
+        </message>
+        <message>
+            <source>Light by day and dark after sunset</source>
+            <translation>Svijetlo danju, tamno nakon zalaska sunca</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
-        <message>
-            <source>Region and language</source>
-            <translation>Regija i jezik</translation>
-        </message>
         <message>
             <source>Wi-Fi</source>
             <translation>Wi-Fi</translation>
@@ -557,28 +589,36 @@
             <translation>Vaš račun</translation>
         </message>
         <message>
-            <source>Make it feel like home</source>
-            <translation>Neka vam bude kao kod kuće</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>Prenesite svoje datoteke</translation>
-        </message>
-        <message>
             <source>Your privacy</source>
             <translation>Vaša privatnost</translation>
         </message>
         <message>
-            <source>Your Windows programs</source>
-            <translation>Vaši Windows programi</translation>
-        </message>
-        <message>
-            <source>Welcome to Wild OS</source>
-            <translation>Dobro došli u Wild OS</translation>
-        </message>
-        <message>
             <source>Wild OS could not finish setting up. Restart the computer to try again.</source>
             <translation>Wild OS nije mogao dovršiti postavljanje. Ponovno pokrenite računalo da pokušate ponovno.</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>Regija i vrijeme</translation>
+        </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>Prilagodite ga sebi</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>Vaše datoteke</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows programi</translation>
+        </message>
+        <message>
+            <source>Welcome</source>
+            <translation>Dobrodošli</translation>
+        </message>
+        <message>
+            <source>Set up Wild OS</source>
+            <translation>Postavljanje sustava Wild OS</translation>
         </message>
     </context>
     <context>
@@ -638,16 +678,8 @@
             <translation>Vaša privatnost</translation>
         </message>
         <message>
-            <source>Here is everything that could leave this computer, in plain English. Change any of it later in Settings.</source>
-            <translation>Ovdje je sve što bi moglo napustiti ovo računalo, jasnim riječima. Sve to možete promijeniti kasnije u Postavkama.</translation>
-        </message>
-        <message>
             <source>No account, no advertising ID, no tracking</source>
             <translation>Bez računa, bez oglasnog ID-a, bez praćenja</translation>
-        </message>
-        <message>
-            <source>Everything below starts off unless it is needed to keep you safe.</source>
-            <translation>Sve ispod počinje isključeno, osim ako je potrebno da vas zaštiti.</translation>
         </message>
         <message>
             <source>Check for security updates</source>
@@ -656,14 +688,6 @@
         <message>
             <source>Checks for fixes once a day. Nothing about you is sent.</source>
             <translation>Provjerava ispravke jednom dnevno. Ništa o vama se ne šalje.</translation>
-        </message>
-        <message>
-            <source>On</source>
-            <translation>Uključeno</translation>
-        </message>
-        <message>
-            <source>Off</source>
-            <translation>Isključeno</translation>
         </message>
         <message>
             <source>Saving your last change</source>
@@ -678,32 +702,12 @@
             <translation>Šalji izvješća o rušenjima</translation>
         </message>
         <message>
-            <source>Helps fix bugs. Sent only when an app crashes, with nothing personal in it.</source>
-            <translation>Pomaže u ispravljanju grešaka. Šalje se samo kada aplikacija sruši, bez ičega osobnog.</translation>
-        </message>
-        <message>
             <source>The crash reporter isn't installed on this computer.</source>
             <translation>Izvjestitelj o rušenjima nije instaliran na ovom računalu.</translation>
         </message>
         <message>
             <source>Location for weather and maps</source>
             <translation>Lokacija za vrijeme i karte</translation>
-        </message>
-        <message>
-            <source>On. Apps must still ask you before using it. Choose which in Settings, Privacy and security.</source>
-            <translation>Uključeno. Aplikacije vas i dalje moraju pitati prije korištenja. Odaberite koje u Postavke, Privatnost i sigurnost.</translation>
-        </message>
-        <message>
-            <source>Off. This computer has no location service, so no app can find out where you are.</source>
-            <translation>Isključeno. Ovo računalo nema uslugu lokacije pa nijedna aplikacija ne može saznati gdje se nalazite.</translation>
-        </message>
-        <message>
-            <source>Search the web from Start</source>
-            <translation>Pretražuj web iz Starta</translation>
-        </message>
-        <message>
-            <source>Start searches this computer only. Nothing you type in Start leaves it.</source>
-            <translation>Start pretražuje samo ovo računalo. Ništa što upišete u Start ne napušta ga.</translation>
         </message>
         <message>
             <source>Back</source>
@@ -717,29 +721,37 @@
             <source>Continue</source>
             <translation>Nastavi</translation>
         </message>
+        <message>
+            <source>Everything that could leave this PC, in plain English. Change any of it later in Settings.</source>
+            <translation>Sve što bi moglo napustiti ovo računalo, objašnjeno jednostavnim riječima. Bilo što od toga možete kasnije promijeniti u Postavkama.</translation>
+        </message>
+        <message>
+            <source>Signing you in.</source>
+            <translation>Prijava u tijeku.</translation>
+        </message>
+        <message>
+            <source>Only when an app crashes, with nothing personal in it.</source>
+            <translation>Samo kada se aplikacija sruši, bez ikakvih osobnih podataka.</translation>
+        </message>
+        <message>
+            <source>Apps must still ask you before using it.</source>
+            <translation>Aplikacije vas i dalje moraju pitati prije nego što je upotrijebe.</translation>
+        </message>
+        <message>
+            <source>The location service isn't installed on this computer.</source>
+            <translation>Usluga lokacije nije instalirana na ovom računalu.</translation>
+        </message>
+        <message>
+            <source>Start searches this PC only</source>
+            <translation>Start pretražuje samo ovo računalo</translation>
+        </message>
+        <message>
+            <source>Nothing you type in Start leaves it.</source>
+            <translation>Ništa što upišete u Start ne napušta ga.</translation>
+        </message>
     </context>
     <context>
         <name>RegionStep</name>
-        <message>
-            <source>Region and language</source>
-            <translation>Regija i jezik</translation>
-        </message>
-        <message>
-            <source>We picked these from the installer. Check they look right; you can change them later in Settings.</source>
-            <translation>Ovo smo odabrali iz instalacijskog programa. Provjerite izgledaju li ispravno; možete ih promijeniti kasnije u Postavkama.</translation>
-        </message>
-        <message>
-            <source>Takes about 5 minutes. You can change everything later.</source>
-            <translation>Traje oko 5 minuta. Sve možete promijeniti kasnije.</translation>
-        </message>
-        <message>
-            <source>Display language</source>
-            <translation>Jezik prikaza</translation>
-        </message>
-        <message>
-            <source>Used for local content, like the Store and weather</source>
-            <translation>Koristi se za lokalni sadržaj, kao što su Store i vrijeme</translation>
-        </message>
         <message>
             <source>Time zone</source>
             <translation>Vremenska zona</translation>
@@ -777,20 +789,8 @@
             <translation>Vrijeme</translation>
         </message>
         <message>
-            <source>Numbers</source>
-            <translation>Brojevi</translation>
-        </message>
-        <message>
-            <source>Currency</source>
-            <translation>Valuta</translation>
-        </message>
-        <message>
             <source>Measurements</source>
             <translation>Mjerne jedinice</translation>
-        </message>
-        <message>
-            <source>Change formats</source>
-            <translation>Promijeni formate</translation>
         </message>
         <message>
             <source>Formats</source>
@@ -805,52 +805,36 @@
             <translation>Nastavi</translation>
         </message>
         <message>
-            <source>Search languages</source>
-            <translation>Pretraži jezike</translation>
-        </message>
-        <message>
             <source>Search by city or country</source>
             <translation>Pretraži po gradu ili državi</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>Regija i vrijeme</translation>
+        </message>
+        <message>
+            <source>Picked from your language. Check they look right.</source>
+            <translation>Odabrano prema vašem jeziku. Provjerite je li sve ispravno.</translation>
+        </message>
+        <message>
+            <source>About 3 minutes. You can change everything later.</source>
+            <translation>Oko 3 minute. Sve možete promijeniti kasnije.</translation>
+        </message>
+        <message>
+            <source>Search by language or country</source>
+            <translation>Traži po jeziku ili državi</translation>
+        </message>
+        <message>
+            <source>Dates, numbers, money and measurements.</source>
+            <translation>Datumi, brojevi, novac i mjere.</translation>
+        </message>
+        <message>
+            <source>Money</source>
+            <translation>Novac</translation>
         </message>
     </context>
     <context>
         <name>Sidebar</name>
-        <message>
-            <source>Welcome</source>
-            <translation>Dobrodošli</translation>
-        </message>
-        <message>
-            <source>Make it feel like home</source>
-            <translation>Neka vam bude kao kod kuće</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>Prenesite svoje datoteke</translation>
-        </message>
-        <message>
-            <source>Your privacy</source>
-            <translation>Vaša privatnost</translation>
-        </message>
-        <message>
-            <source>Apps to get started</source>
-            <translation>Aplikacije za početak</translation>
-        </message>
-        <message>
-            <source>Setup steps</source>
-            <translation>Koraci postavljanja</translation>
-        </message>
-        <message>
-            <source>%1, done</source>
-            <translation>%1, gotovo</translation>
-        </message>
-        <message>
-            <source>%1, current step</source>
-            <translation>%1, trenutni korak</translation>
-        </message>
-        <message>
-            <source>You can change all of this later in Settings &gt; Personalisation.</source>
-            <translation>Sve ovo možete promijeniti kasnije u Postavke &gt; Personalizacija.</translation>
-        </message>
         <message>
             <source>Set up later</source>
             <translation>Postavi kasnije</translation>
@@ -880,10 +864,6 @@
         <message>
             <source>Connect to Wi-Fi</source>
             <translation>Povežite se na Wi-Fi</translation>
-        </message>
-        <message>
-            <source>Wild OS needs the internet to fetch security updates and set up Windows programs.</source>
-            <translation>Wild OS treba internet za dohvaćanje sigurnosnih ažuriranja i postavljanje Windows programa.</translation>
         </message>
         <message>
             <source>You can skip this and connect later.</source>
@@ -974,10 +954,6 @@
             <translation>Povezani ste mrežnim kabelom.</translation>
         </message>
         <message>
-            <source>Using a network cable? You are already connected.</source>
-            <translation>Koristite mrežni kabel? Već ste povezani.</translation>
-        </message>
-        <message>
             <source>The online service didn't answer. You can change the time zone in Settings.</source>
             <translation>Internetska usluga nije odgovorila. Vremensku zonu možete promijeniti u Postavkama.</translation>
         </message>
@@ -1028,6 +1004,26 @@
         <message>
             <source>That couldn't be saved. Wild OS asks again once you're signed in.</source>
             <translation>To se nije moglo spremiti. Wild OS će ponovno pitati kad se prijavite.</translation>
+        </message>
+        <message>
+            <source>Wild OS uses the internet for security updates and to finish the things you chose.</source>
+            <translation>Wild OS koristi internet za sigurnosna ažuriranja i za dovršavanje onoga što ste odabrali.</translation>
+        </message>
+        <message>
+            <source>Secured</source>
+            <translation>Zaštićeno</translation>
+        </message>
+        <message>
+            <source>Join</source>
+            <translation>Pridruži se</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Dodaj</translation>
+        </message>
+        <message>
+            <source>Using a network cable? This step is skipped when you are already online.</source>
+            <translation>Koristite mrežni kabel? Ovaj se korak preskače ako ste već na mreži.</translation>
         </message>
     </context>
     <context>
@@ -1140,10 +1136,6 @@
             <translation>Windows na ovom računalu šifriran je BitLockerom pa Wild OS ne može pročitati vaše datoteke s njega. Umjesto toga kopirajte ih na USB pogon iz sustava Windows.</translation>
         </message>
         <message>
-            <source>There's no Windows on this computer, so there's nothing to copy. If your files are on a USB drive, open Files after setup.</source>
-            <translation>Na ovom računalu nema sustava Windows pa nema što kopirati. Ako su vaše datoteke na USB pogonu, otvorite Datoteke nakon postavljanja.</translation>
-        </message>
-        <message>
             <source>Not found</source>
             <translation>Nije pronađeno</translation>
         </message>
@@ -1214,6 +1206,14 @@
         <message>
             <source>Copying %1, %2. You can start using Wild OS while it runs.</source>
             <translation>Kopiranje: %1, %2. Wild OS možete početi koristiti dok se izvodi.</translation>
+        </message>
+        <message>
+            <source>There is no Windows on this PC to copy from. You can copy from a USB drive or another disk.</source>
+            <translation>Na ovom računalu nema sustava Windows s kojeg bi se moglo kopirati. Možete kopirati s USB pogona ili drugog diska.</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>Prazno</translation>
         </message>
     </context>
     <context>

@@ -8,24 +8,12 @@
             <translation>Sukurkite paskyrą</translation>
         </message>
         <message>
-            <source>This account lives on this computer only. Wild OS never asks you to sign in online.</source>
-            <translation>Ši paskyra egzistuoja tik šiame kompiuteryje. Wild OS niekada neprašo prisijungti internetu.</translation>
-        </message>
-        <message>
             <source>Creating your account.</source>
             <translation>Kuriama jūsų paskyra.</translation>
         </message>
         <message>
             <source>The hint can't contain the password itself.</source>
             <translation>Užuomina negali turėti paties slaptažodžio.</translation>
-        </message>
-        <message>
-            <source>This is also the password for installing software and changing settings.</source>
-            <translation>Tai ir slaptažodis programinei įrangai diegti ir nustatymams keisti.</translation>
-        </message>
-        <message>
-            <source>Choose picture</source>
-            <translation>Pasirinkti paveikslėlį</translation>
         </message>
         <message>
             <source>Your name</source>
@@ -84,18 +72,6 @@
             <translation>Neprivaloma</translation>
         </message>
         <message>
-            <source>Choose a picture</source>
-            <translation>Pasirinkti paveikslėlį</translation>
-        </message>
-        <message>
-            <source>You can use one of your own photos later, in Settings &gt; Accounts.</source>
-            <translation>Vėliau galėsite naudoti savo nuotrauką skiltyje Parametrai &gt; Paskyros.</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <translation>Uždaryti</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>Atgal</translation>
         </message>
@@ -114,6 +90,50 @@
         <message>
             <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
             <translation>Automatinis prisijungimas yra saugesnis. Nustatykite čia slaptažodį, tada įjunkite jį skiltyje Nustatymai &gt; Paskyros &gt; Prisijungimo parinktys.</translation>
+        </message>
+        <message>
+            <source>It lives on this PC only. Wild OS never asks you to sign in online.</source>
+            <translation>Ji yra tik šiame kompiuteryje. Wild OS niekada neprašo prisijungti internetu.</translation>
+        </message>
+        <message>
+            <source>You can add your own photo later in Settings, under Accounts.</source>
+            <translation>Savo nuotrauką galėsite pridėti vėliau Nustatymuose, dalyje Paskyros.</translation>
+        </message>
+        <message>
+            <source>Use one password for everything</source>
+            <translation>Naudoti vieną slaptažodį viskam</translation>
+        </message>
+        <message>
+            <source>The same password unlocks the disk, signs you in and installs software.</source>
+            <translation>Tas pats slaptažodis atrakina diską, prijungia jus ir leidžia diegti programinę įrangą.</translation>
+        </message>
+        <message>
+            <source>The disk keeps its own password. You choose a second one for this account.</source>
+            <translation>Diskui lieka jo paties slaptažodis. Šiai paskyrai pasirinksite kitą.</translation>
+        </message>
+        <message>
+            <source>Your disk password</source>
+            <translation>Jūsų disko slaptažodis</translation>
+        </message>
+        <message>
+            <source>That's right</source>
+            <translation>Teisingai</translation>
+        </message>
+        <message>
+            <source>That is not the disk password yet</source>
+            <translation>Tai dar ne disko slaptažodis</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Tikrinama</translation>
+        </message>
+        <message>
+            <source>Type it once more to use it for this account too.</source>
+            <translation>Įveskite jį dar kartą, kad naudotumėte ir šiai paskyrai.</translation>
+        </message>
+        <message>
+            <source>Also used to install software and change settings.</source>
+            <translation>Taip pat naudojamas programinei įrangai diegti ir nustatymams keisti.</translation>
         </message>
     </context>
     <context>
@@ -265,36 +285,12 @@
             <translation>Perkelkite savo failus</translation>
         </message>
         <message>
-            <source>We found Windows on this computer. Choose what to copy into Wild OS. Nothing is removed from Windows.</source>
-            <translation>Šiame kompiuteryje radome „Windows“. Pasirinkite, ką nukopijuoti į Wild OS. Iš „Windows“ nieko nešalinama.</translation>
-        </message>
-        <message>
-            <source>Looking for Windows on this computer. Nothing on it will be changed.</source>
-            <translation>Ieškoma „Windows“ šiame kompiuteryje. Nieko joje nebus keičiama.</translation>
-        </message>
-        <message>
             <source>Copy your documents, photos and music from Windows. Nothing is removed from Windows.</source>
             <translation>Nukopijuokite savo dokumentus, nuotraukas ir muziką iš „Windows“. Iš „Windows“ nieko nešalinama.</translation>
         </message>
         <message>
-            <source>Copies in the background once you're signed in. You'll get a notification when it's done.</source>
-            <translation>Kopijuojama fone, kai prisijungsite. Baigus gausite pranešimą.</translation>
-        </message>
-        <message>
-            <source>Copying in the background. You'll get a notification when it's done.</source>
-            <translation>Kopijuojama fone. Baigus gausite pranešimą.</translation>
-        </message>
-        <message>
             <source>Working out how much there is to copy.</source>
             <translation>Skaičiuojama, kiek reikia nukopijuoti.</translation>
-        </message>
-        <message>
-            <source>That's more than the %1 free on this computer. Untick something to make room.</source>
-            <translation>Tai daugiau nei %1 laisvos vietos šiame kompiuteryje. Nuimkite kokią nors žymę, kad atsirastų vietos.</translation>
-        </message>
-        <message>
-            <source>Looking for Windows</source>
-            <translation>Ieškoma „Windows“</translation>
         </message>
         <message>
             <source>Windows is locked</source>
@@ -303,10 +299,6 @@
         <message>
             <source>Windows can't be read right now</source>
             <translation>„Windows“ šiuo metu negalima nuskaityti</translation>
-        </message>
-        <message>
-            <source>No Windows found</source>
-            <translation>„Windows“ nerasta</translation>
         </message>
         <message>
             <source>This takes a few seconds.</source>
@@ -329,16 +321,8 @@
             <translation>Matuojama</translation>
         </message>
         <message>
-            <source>Skip</source>
-            <translation>Praleisti</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>Atgal</translation>
-        </message>
-        <message>
-            <source>Copy and continue</source>
-            <translation>Kopijuoti ir tęsti</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -347,6 +331,50 @@
         <message>
             <source>%1, user folder "%2"</source>
             <translation>%1, naudotojo aplankas „%2“</translation>
+        </message>
+        <message>
+            <source>Choose what to copy. Nothing is removed from the drive.</source>
+            <translation>Pasirinkite, ką kopijuoti. Iš disko niekas nepašalinama.</translation>
+        </message>
+        <message>
+            <source>We found Windows on this PC. Choose what to copy. Nothing is removed from Windows.</source>
+            <translation>Šiame kompiuteryje radome „Windows“. Pasirinkite, ką kopijuoti. Iš „Windows“ niekas nepašalinama.</translation>
+        </message>
+        <message>
+            <source>That's more than the %1 free on this computer. Turn something off to make room.</source>
+            <translation>Tai daugiau nei %1 laisvos vietos šiame kompiuteryje. Ką nors išjunkite, kad atsirastų vietos.</translation>
+        </message>
+        <message>
+            <source>Looking for drives</source>
+            <translation>Ieškoma diskų</translation>
+        </message>
+        <message>
+            <source>Choose a drive</source>
+            <translation>Pasirinkite diską</translation>
+        </message>
+        <message>
+            <source>No drive with folders on it was found. Plug one in and look again.</source>
+            <translation>Diskų su aplankais nerasta. Prijunkite diską ir ieškokite dar kartą.</translation>
+        </message>
+        <message>
+            <source>Plug it in, then pick the folders to copy.</source>
+            <translation>Prijunkite jį, tada pasirinkite kopijuotinus aplankus.</translation>
+        </message>
+        <message>
+            <source>Look for drives</source>
+            <translation>Ieškoti diskų</translation>
+        </message>
+        <message>
+            <source>Copies in the background once you are signed in. You get a notification when it is done.</source>
+            <translation>Kopijuojama fone, kai prisijungsite. Baigus gausite pranešimą.</translation>
+        </message>
+        <message>
+            <source>Copying in the background. You get a notification when it is done.</source>
+            <translation>Šiuo metu kopijuojama fone. Baigus gausite pranešimą.</translation>
+        </message>
+        <message>
+            <source>Copies in the background. You get a notification when it is done.</source>
+            <translation>Kopijuojama fone. Baigus gausite pranešimą.</translation>
         </message>
     </context>
     <context>
@@ -378,14 +406,6 @@
     </context>
     <context>
         <name>FirstRun</name>
-        <message>
-            <source>Your files weren't copied from Windows</source>
-            <translation>Jūsų failai nebuvo nukopijuoti iš „Windows“</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
-            <translation>Wild OS nepavyko dar kartą atidaryti „Windows“ disko. Nukopijuokite juos programoje Failai; „Windows“ nieko nepakeista.</translation>
-        </message>
         <message>
             <source>Windows mode's background service didn't answer.</source>
             <translation>„Windows“ režimo fono paslauga neatsiliepė.</translation>
@@ -450,44 +470,20 @@
             <source>the download stopped.</source>
             <translation>atsisiuntimas sustojo.</translation>
         </message>
+        <message>
+            <source>Your files weren't copied</source>
+            <translation>Jūsų failai nenukopijuoti</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open that drive again. Copy them with Files instead. Nothing on it was changed.</source>
+            <translation>Wild OS nepavyko vėl atidaryti to disko. Nukopijuokite failus naudodami programą Failai. Diske niekas nepakeista.</translation>
+        </message>
     </context>
     <context>
         <name>HomeStep</name>
         <message>
-            <source>Make it feel like home</source>
-            <translation>Pasijuskite kaip namie</translation>
-        </message>
-        <message>
-            <source>Coming from Windows? Pick the layout you're used to.</source>
-            <translation>Atėjote iš „Windows“? Pasirinkite įprastą išdėstymą.</translation>
-        </message>
-        <message>
-            <source>Taskbar</source>
-            <translation>Užduočių juosta</translation>
-        </message>
-        <message>
-            <source>Taskbar layout</source>
-            <translation>Užduočių juostos išdėstymas</translation>
-        </message>
-        <message>
             <source>Centred</source>
             <translation>Centre</translation>
-        </message>
-        <message>
-            <source>Like Windows 11</source>
-            <translation>Kaip „Windows 11“</translation>
-        </message>
-        <message>
-            <source>Left-aligned</source>
-            <translation>Lygiuota kairėje</translation>
-        </message>
-        <message>
-            <source>Like Windows 10</source>
-            <translation>Kaip „Windows 10“</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
-            <translation>Wild OS nepavyko pasiekti užduočių juostos, todėl jos išdėstymo dabar pakeisti negalima. Galite jį pakeisti vėliau skiltyje Parametrai &gt; Suasmeninimas &gt; Užduočių juosta.</translation>
         </message>
         <message>
             <source>Appearance</source>
@@ -530,10 +526,6 @@
             <translation>Pritvirtinta</translation>
         </message>
         <message>
-            <source>Along the edge of the screen, like Windows</source>
-            <translation>Palei ekrano kraštą, kaip „Windows“</translation>
-        </message>
-        <message>
             <source>Floating</source>
             <translation>Plūduriuojanti</translation>
         </message>
@@ -541,13 +533,53 @@
             <source>Rounded panels just above the edge</source>
             <translation>Suapvalinti skydeliai šiek tiek virš krašto</translation>
         </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>Pritaikykite sau</translation>
+        </message>
+        <message>
+            <source>Every change shows straight away, here and on the desktop behind.</source>
+            <translation>Kiekvienas pakeitimas matomas iškart, čia ir darbalaukyje už lango.</translation>
+        </message>
+        <message>
+            <source>More of this is in Settings under Personalisation.</source>
+            <translation>Daugiau parinkčių rasite Nustatymuose, dalyje Suasmeninimas.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't reach the taskbar, so where its icons sit can't be changed right now. It is in Settings under Personalisation.</source>
+            <translation>Wild OS nepavyko pasiekti užduočių juostos, todėl jos piktogramų vietos dabar pakeisti negalima. Tai rasite Nustatymuose, dalyje Suasmeninimas.</translation>
+        </message>
+        <message>
+            <source>A preview of your desktop</source>
+            <translation>Jūsų darbalaukio peržiūra</translation>
+        </message>
+        <message>
+            <source>Taskbar icons</source>
+            <translation>Užduočių juostos piktogramos</translation>
+        </message>
+        <message>
+            <source>On the left, like Windows 10</source>
+            <translation>Kairėje, kaip „Windows 10“</translation>
+        </message>
+        <message>
+            <source>In the middle, like Windows 11</source>
+            <translation>Viduryje, kaip „Windows 11“</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>Kairėje</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen</source>
+            <translation>Palei ekrano kraštą</translation>
+        </message>
+        <message>
+            <source>Light by day and dark after sunset</source>
+            <translation>Dieną šviesi, po saulėlydžio tamsi</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
-        <message>
-            <source>Region and language</source>
-            <translation>Regionas ir kalba</translation>
-        </message>
         <message>
             <source>Wi-Fi</source>
             <translation>Wi-Fi</translation>
@@ -557,28 +589,36 @@
             <translation>Jūsų paskyra</translation>
         </message>
         <message>
-            <source>Make it feel like home</source>
-            <translation>Pasijuskite kaip namie</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>Perkelkite savo failus</translation>
-        </message>
-        <message>
             <source>Your privacy</source>
             <translation>Jūsų privatumas</translation>
         </message>
         <message>
-            <source>Your Windows programs</source>
-            <translation>Jūsų „Windows“ programos</translation>
-        </message>
-        <message>
-            <source>Welcome to Wild OS</source>
-            <translation>Sveiki atvykę į Wild OS</translation>
-        </message>
-        <message>
             <source>Wild OS could not finish setting up. Restart the computer to try again.</source>
             <translation>Wild OS nepavyko baigti sąrankos. Paleiskite kompiuterį iš naujo ir bandykite dar kartą.</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>Regionas ir laikas</translation>
+        </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>Pritaikykite sau</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>Jūsų failai</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>„Windows“ programos</translation>
+        </message>
+        <message>
+            <source>Welcome</source>
+            <translation>Sveiki</translation>
+        </message>
+        <message>
+            <source>Set up Wild OS</source>
+            <translation>Wild OS nustatymas</translation>
         </message>
     </context>
     <context>
@@ -638,16 +678,8 @@
             <translation>Jūsų privatumas</translation>
         </message>
         <message>
-            <source>Here is everything that could leave this computer, in plain English. Change any of it later in Settings.</source>
-            <translation>Štai viskas, kas gali palikti šį kompiuterį, paprastai kalbant. Visa tai galite pakeisti vėliau Parametruose.</translation>
-        </message>
-        <message>
             <source>No account, no advertising ID, no tracking</source>
             <translation>Jokios paskyros, reklamos ID ar sekimo</translation>
-        </message>
-        <message>
-            <source>Everything below starts off unless it is needed to keep you safe.</source>
-            <translation>Viskas toliau pradeda išjungta, nebent to reikia jūsų saugumui.</translation>
         </message>
         <message>
             <source>Check for security updates</source>
@@ -656,14 +688,6 @@
         <message>
             <source>Checks for fixes once a day. Nothing about you is sent.</source>
             <translation>Tikrina pataisas kartą per dieną. Apie jus nesiunčiama nieko.</translation>
-        </message>
-        <message>
-            <source>On</source>
-            <translation>Įjungta</translation>
-        </message>
-        <message>
-            <source>Off</source>
-            <translation>Išjungta</translation>
         </message>
         <message>
             <source>Saving your last change</source>
@@ -678,32 +702,12 @@
             <translation>Siųsti strigčių ataskaitas</translation>
         </message>
         <message>
-            <source>Helps fix bugs. Sent only when an app crashes, with nothing personal in it.</source>
-            <translation>Padeda taisyti klaidas. Siunčiama tik programai sustrigus, be jokių asmeninių duomenų.</translation>
-        </message>
-        <message>
             <source>The crash reporter isn't installed on this computer.</source>
             <translation>Strigčių pranešimo priemonė šiame kompiuteryje neįdiegta.</translation>
         </message>
         <message>
             <source>Location for weather and maps</source>
             <translation>Vietovė orams ir žemėlapiams</translation>
-        </message>
-        <message>
-            <source>On. Apps must still ask you before using it. Choose which in Settings, Privacy and security.</source>
-            <translation>Įjungta. Programos vis tiek turi paklausti prieš ją naudodamos. Pasirinkite, kurios, skiltyje Parametrai, Privatumas ir sauga.</translation>
-        </message>
-        <message>
-            <source>Off. This computer has no location service, so no app can find out where you are.</source>
-            <translation>Išjungta. Šis kompiuteris neturi vietovės paslaugos, todėl jokia programa negali sužinoti, kur esate.</translation>
-        </message>
-        <message>
-            <source>Search the web from Start</source>
-            <translation>Ieškoti žiniatinklyje iš Pradžios</translation>
-        </message>
-        <message>
-            <source>Start searches this computer only. Nothing you type in Start leaves it.</source>
-            <translation>Pradžia ieško tik šiame kompiuteryje. Niekas, ką įvedate Pradžioje, jo nepalieka.</translation>
         </message>
         <message>
             <source>Back</source>
@@ -717,29 +721,37 @@
             <source>Continue</source>
             <translation>Tęsti</translation>
         </message>
+        <message>
+            <source>Everything that could leave this PC, in plain English. Change any of it later in Settings.</source>
+            <translation>Viskas, kas galėtų palikti šį kompiuterį, paaiškinta paprastais žodžiais. Bet ką iš to vėliau galėsite pakeisti Nustatymuose.</translation>
+        </message>
+        <message>
+            <source>Signing you in.</source>
+            <translation>Jūs prijungiami.</translation>
+        </message>
+        <message>
+            <source>Only when an app crashes, with nothing personal in it.</source>
+            <translation>Tik programai užstrigus, be jokių asmeninių duomenų.</translation>
+        </message>
+        <message>
+            <source>Apps must still ask you before using it.</source>
+            <translation>Programos vis tiek turi jūsų paklausti prieš ją naudodamos.</translation>
+        </message>
+        <message>
+            <source>The location service isn't installed on this computer.</source>
+            <translation>Vietos nustatymo tarnyba šiame kompiuteryje neįdiegta.</translation>
+        </message>
+        <message>
+            <source>Start searches this PC only</source>
+            <translation>Pradžia ieško tik šiame kompiuteryje</translation>
+        </message>
+        <message>
+            <source>Nothing you type in Start leaves it.</source>
+            <translation>Niekas, ką įvedate Pradžioje, jo nepalieka.</translation>
+        </message>
     </context>
     <context>
         <name>RegionStep</name>
-        <message>
-            <source>Region and language</source>
-            <translation>Regionas ir kalba</translation>
-        </message>
-        <message>
-            <source>We picked these from the installer. Check they look right; you can change them later in Settings.</source>
-            <translation>Šiuos pasirinkome pagal diegimo programą. Patikrinkite, ar atrodo teisingai; vėliau galite juos pakeisti Parametruose.</translation>
-        </message>
-        <message>
-            <source>Takes about 5 minutes. You can change everything later.</source>
-            <translation>Užtrunka apie 5 minutes. Viską galėsite pakeisti vėliau.</translation>
-        </message>
-        <message>
-            <source>Display language</source>
-            <translation>Rodymo kalba</translation>
-        </message>
-        <message>
-            <source>Used for local content, like the Store and weather</source>
-            <translation>Naudojama vietiniam turiniui, pavyzdžiui, Store ir orams</translation>
-        </message>
         <message>
             <source>Time zone</source>
             <translation>Laiko juosta</translation>
@@ -777,20 +789,8 @@
             <translation>Laikas</translation>
         </message>
         <message>
-            <source>Numbers</source>
-            <translation>Skaičiai</translation>
-        </message>
-        <message>
-            <source>Currency</source>
-            <translation>Valiuta</translation>
-        </message>
-        <message>
             <source>Measurements</source>
             <translation>Matavimai</translation>
-        </message>
-        <message>
-            <source>Change formats</source>
-            <translation>Keisti formatus</translation>
         </message>
         <message>
             <source>Formats</source>
@@ -805,52 +805,36 @@
             <translation>Tęsti</translation>
         </message>
         <message>
-            <source>Search languages</source>
-            <translation>Ieškoti kalbų</translation>
-        </message>
-        <message>
             <source>Search by city or country</source>
             <translation>Ieškoti pagal miestą ar šalį</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>Regionas ir laikas</translation>
+        </message>
+        <message>
+            <source>Picked from your language. Check they look right.</source>
+            <translation>Parinkta pagal jūsų kalbą. Patikrinkite, ar viskas teisinga.</translation>
+        </message>
+        <message>
+            <source>About 3 minutes. You can change everything later.</source>
+            <translation>Apie 3 minutes. Vėliau viską galima pakeisti.</translation>
+        </message>
+        <message>
+            <source>Search by language or country</source>
+            <translation>Ieškoti pagal kalbą arba šalį</translation>
+        </message>
+        <message>
+            <source>Dates, numbers, money and measurements.</source>
+            <translation>Datos, skaičiai, pinigai ir matai.</translation>
+        </message>
+        <message>
+            <source>Money</source>
+            <translation>Pinigai</translation>
         </message>
     </context>
     <context>
         <name>Sidebar</name>
-        <message>
-            <source>Welcome</source>
-            <translation>Sveiki</translation>
-        </message>
-        <message>
-            <source>Make it feel like home</source>
-            <translation>Pasijuskite kaip namie</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>Perkelkite savo failus</translation>
-        </message>
-        <message>
-            <source>Your privacy</source>
-            <translation>Jūsų privatumas</translation>
-        </message>
-        <message>
-            <source>Apps to get started</source>
-            <translation>Programos pradžiai</translation>
-        </message>
-        <message>
-            <source>Setup steps</source>
-            <translation>Sąrankos veiksmai</translation>
-        </message>
-        <message>
-            <source>%1, done</source>
-            <translation>%1, atlikta</translation>
-        </message>
-        <message>
-            <source>%1, current step</source>
-            <translation>%1, dabartinis veiksmas</translation>
-        </message>
-        <message>
-            <source>You can change all of this later in Settings &gt; Personalisation.</source>
-            <translation>Visa tai galite pakeisti vėliau skiltyje Parametrai &gt; Suasmeninimas.</translation>
-        </message>
         <message>
             <source>Set up later</source>
             <translation>Nustatyti vėliau</translation>
@@ -880,10 +864,6 @@
         <message>
             <source>Connect to Wi-Fi</source>
             <translation>Prisijungti prie Wi-Fi</translation>
-        </message>
-        <message>
-            <source>Wild OS needs the internet to fetch security updates and set up Windows programs.</source>
-            <translation>Wild OS reikia interneto saugos naujinimams gauti ir „Windows“ programoms nustatyti.</translation>
         </message>
         <message>
             <source>You can skip this and connect later.</source>
@@ -974,10 +954,6 @@
             <translation>Esate prisijungę tinklo kabeliu.</translation>
         </message>
         <message>
-            <source>Using a network cable? You are already connected.</source>
-            <translation>Naudojate tinklo kabelį? Jau esate prisijungę.</translation>
-        </message>
-        <message>
             <source>The online service didn't answer. You can change the time zone in Settings.</source>
             <translation>Internetinė paslauga neatsiliepė. Laiko juostą galite pakeisti Parametruose.</translation>
         </message>
@@ -1028,6 +1004,26 @@
         <message>
             <source>That couldn't be saved. Wild OS asks again once you're signed in.</source>
             <translation>Nepavyko įrašyti. „Wild OS“ paklaus dar kartą, kai prisijungsite.</translation>
+        </message>
+        <message>
+            <source>Wild OS uses the internet for security updates and to finish the things you chose.</source>
+            <translation>Wild OS naudoja internetą saugos naujinimams ir jūsų pasirinktiems dalykams užbaigti.</translation>
+        </message>
+        <message>
+            <source>Secured</source>
+            <translation>Saugus</translation>
+        </message>
+        <message>
+            <source>Join</source>
+            <translation>Prisijungti</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Pridėti</translation>
+        </message>
+        <message>
+            <source>Using a network cable? This step is skipped when you are already online.</source>
+            <translation>Naudojate tinklo kabelį? Šis žingsnis praleidžiamas, kai jau esate prisijungę prie interneto.</translation>
         </message>
     </context>
     <context>
@@ -1140,10 +1136,6 @@
             <translation>„Windows“ šiame kompiuteryje užšifruota naudojant BitLocker, todėl Wild OS negali nuskaityti iš jos jūsų failų. Vietoj to nukopijuokite juos į USB diską iš „Windows“.</translation>
         </message>
         <message>
-            <source>There's no Windows on this computer, so there's nothing to copy. If your files are on a USB drive, open Files after setup.</source>
-            <translation>Šiame kompiuteryje nėra „Windows“, todėl nėra ką kopijuoti. Jei jūsų failai USB diske, po sąrankos atidarykite Failus.</translation>
-        </message>
-        <message>
             <source>Not found</source>
             <translation>Nerasta</translation>
         </message>
@@ -1214,6 +1206,14 @@
         <message>
             <source>Copying %1, %2. You can start using Wild OS while it runs.</source>
             <translation>Kopijuojama %1, %2. Kol tai vyksta, galite pradėti naudoti Wild OS.</translation>
+        </message>
+        <message>
+            <source>There is no Windows on this PC to copy from. You can copy from a USB drive or another disk.</source>
+            <translation>Šiame kompiuteryje nėra „Windows“, iš kurios būtų galima kopijuoti. Galite kopijuoti iš USB disko arba kito disko.</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>Tuščias</translation>
         </message>
     </context>
     <context>

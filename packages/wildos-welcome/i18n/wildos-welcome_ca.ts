@@ -8,24 +8,12 @@
             <translation>Crea el teu compte</translation>
         </message>
         <message>
-            <source>This account lives on this computer only. Wild OS never asks you to sign in online.</source>
-            <translation>Aquest compte només viu en aquest ordinador. Wild OS mai et demana iniciar la sessió en línia.</translation>
-        </message>
-        <message>
             <source>Creating your account.</source>
             <translation>S'està creant el compte.</translation>
         </message>
         <message>
             <source>The hint can't contain the password itself.</source>
             <translation>La pista no pot contenir la contrasenya mateixa.</translation>
-        </message>
-        <message>
-            <source>This is also the password for installing software and changing settings.</source>
-            <translation>Aquesta també és la contrasenya per instal·lar programari i canviar la configuració.</translation>
-        </message>
-        <message>
-            <source>Choose picture</source>
-            <translation>Tria una imatge</translation>
         </message>
         <message>
             <source>Your name</source>
@@ -84,18 +72,6 @@
             <translation>Opcional</translation>
         </message>
         <message>
-            <source>Choose a picture</source>
-            <translation>Tria una imatge</translation>
-        </message>
-        <message>
-            <source>You can use one of your own photos later, in Settings &gt; Accounts.</source>
-            <translation>Pots utilitzar una de les teves fotos més tard, a Configuració &gt; Comptes.</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <translation>Tanca</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>Enrere</translation>
         </message>
@@ -114,6 +90,50 @@
         <message>
             <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
             <translation>L'inici de sessió automàtic és més segur. Poseu aquí una contrasenya i després activeu-lo a Configuració &gt; Comptes &gt; Opcions d'inici de sessió.</translation>
+        </message>
+        <message>
+            <source>It lives on this PC only. Wild OS never asks you to sign in online.</source>
+            <translation>Només existeix en aquest PC. Wild OS no et demana mai que iniciïs la sessió en línia.</translation>
+        </message>
+        <message>
+            <source>You can add your own photo later in Settings, under Accounts.</source>
+            <translation>Pots afegir la teva foto més tard a Configuració, a Comptes.</translation>
+        </message>
+        <message>
+            <source>Use one password for everything</source>
+            <translation>Utilitza una sola contrasenya per a tot</translation>
+        </message>
+        <message>
+            <source>The same password unlocks the disk, signs you in and installs software.</source>
+            <translation>La mateixa contrasenya desbloqueja el disc, t'inicia la sessió i instal·la programari.</translation>
+        </message>
+        <message>
+            <source>The disk keeps its own password. You choose a second one for this account.</source>
+            <translation>El disc conserva la seva contrasenya. En tries una altra per a aquest compte.</translation>
+        </message>
+        <message>
+            <source>Your disk password</source>
+            <translation>La contrasenya del disc</translation>
+        </message>
+        <message>
+            <source>That's right</source>
+            <translation>És correcta</translation>
+        </message>
+        <message>
+            <source>That is not the disk password yet</source>
+            <translation>Aquesta encara no és la contrasenya del disc</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>S'està comprovant</translation>
+        </message>
+        <message>
+            <source>Type it once more to use it for this account too.</source>
+            <translation>Escriu-la una vegada més per utilitzar-la també en aquest compte.</translation>
+        </message>
+        <message>
+            <source>Also used to install software and change settings.</source>
+            <translation>També serveix per instal·lar programari i canviar la configuració.</translation>
         </message>
     </context>
     <context>
@@ -265,36 +285,12 @@
             <translation>Porta els fitxers</translation>
         </message>
         <message>
-            <source>We found Windows on this computer. Choose what to copy into Wild OS. Nothing is removed from Windows.</source>
-            <translation>Hem trobat el Windows en aquest ordinador. Tria què es copia a Wild OS. No s'elimina res del Windows.</translation>
-        </message>
-        <message>
-            <source>Looking for Windows on this computer. Nothing on it will be changed.</source>
-            <translation>S'està cercant el Windows en aquest ordinador. No es canviarà res.</translation>
-        </message>
-        <message>
             <source>Copy your documents, photos and music from Windows. Nothing is removed from Windows.</source>
             <translation>Copia els documents, fotos i música des del Windows. No s'elimina res del Windows.</translation>
         </message>
         <message>
-            <source>Copies in the background once you're signed in. You'll get a notification when it's done.</source>
-            <translation>Es copia en segon pla quan hagis iniciat la sessió. Rebràs una notificació quan acabi.</translation>
-        </message>
-        <message>
-            <source>Copying in the background. You'll get a notification when it's done.</source>
-            <translation>Es copia en segon pla. Rebràs una notificació quan acabi.</translation>
-        </message>
-        <message>
             <source>Working out how much there is to copy.</source>
             <translation>S'està calculant quant hi ha per copiar.</translation>
-        </message>
-        <message>
-            <source>That's more than the %1 free on this computer. Untick something to make room.</source>
-            <translation>Això és més que els %1 lliures d'aquest ordinador. Desmarca alguna cosa per fer espai.</translation>
-        </message>
-        <message>
-            <source>Looking for Windows</source>
-            <translation>S'està cercant el Windows</translation>
         </message>
         <message>
             <source>Windows is locked</source>
@@ -303,10 +299,6 @@
         <message>
             <source>Windows can't be read right now</source>
             <translation>El Windows no es pot llegir ara mateix</translation>
-        </message>
-        <message>
-            <source>No Windows found</source>
-            <translation>No s'ha trobat el Windows</translation>
         </message>
         <message>
             <source>This takes a few seconds.</source>
@@ -329,16 +321,8 @@
             <translation>S'està mesurant</translation>
         </message>
         <message>
-            <source>Skip</source>
-            <translation>Omet</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>Enrere</translation>
-        </message>
-        <message>
-            <source>Copy and continue</source>
-            <translation>Copia i continua</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -347,6 +331,50 @@
         <message>
             <source>%1, user folder "%2"</source>
             <translation>%1, carpeta d'usuari «%2»</translation>
+        </message>
+        <message>
+            <source>Choose what to copy. Nothing is removed from the drive.</source>
+            <translation>Tria què vols copiar. No se suprimeix res de la unitat.</translation>
+        </message>
+        <message>
+            <source>We found Windows on this PC. Choose what to copy. Nothing is removed from Windows.</source>
+            <translation>Hem trobat el Windows en aquest PC. Tria què vols copiar. No se suprimeix res del Windows.</translation>
+        </message>
+        <message>
+            <source>That's more than the %1 free on this computer. Turn something off to make room.</source>
+            <translation>És més que els %1 lliures en aquest ordinador. Desactiva alguna cosa per fer espai.</translation>
+        </message>
+        <message>
+            <source>Looking for drives</source>
+            <translation>S'estan cercant unitats</translation>
+        </message>
+        <message>
+            <source>Choose a drive</source>
+            <translation>Tria una unitat</translation>
+        </message>
+        <message>
+            <source>No drive with folders on it was found. Plug one in and look again.</source>
+            <translation>No s'ha trobat cap unitat amb carpetes. Connecta'n una i torna a cercar.</translation>
+        </message>
+        <message>
+            <source>Plug it in, then pick the folders to copy.</source>
+            <translation>Connecta-la i tria les carpetes que vols copiar.</translation>
+        </message>
+        <message>
+            <source>Look for drives</source>
+            <translation>Cerca unitats</translation>
+        </message>
+        <message>
+            <source>Copies in the background once you are signed in. You get a notification when it is done.</source>
+            <translation>Es copia en segon pla un cop hagis iniciat la sessió. Rebràs una notificació quan acabi.</translation>
+        </message>
+        <message>
+            <source>Copying in the background. You get a notification when it is done.</source>
+            <translation>S'està copiant en segon pla. Rebràs una notificació quan acabi.</translation>
+        </message>
+        <message>
+            <source>Copies in the background. You get a notification when it is done.</source>
+            <translation>Es copia en segon pla. Rebràs una notificació quan acabi.</translation>
         </message>
     </context>
     <context>
@@ -378,14 +406,6 @@
     </context>
     <context>
         <name>FirstRun</name>
-        <message>
-            <source>Your files weren't copied from Windows</source>
-            <translation>Els fitxers no s'han copiat des del Windows</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
-            <translation>Wild OS no ha pogut tornar a obrir la unitat del Windows. Copia'ls amb Fitxers; no s'ha canviat res al Windows.</translation>
-        </message>
         <message>
             <source>Windows mode's background service didn't answer.</source>
             <translation>El servei en segon pla del mode Windows no ha respost.</translation>
@@ -450,44 +470,20 @@
             <source>the download stopped.</source>
             <translation>la baixada s'ha aturat.</translation>
         </message>
+        <message>
+            <source>Your files weren't copied</source>
+            <translation>Els teus fitxers no s'han copiat</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open that drive again. Copy them with Files instead. Nothing on it was changed.</source>
+            <translation>Wild OS no ha pogut tornar a obrir aquesta unitat. Copia'ls amb Fitxers. No s'hi ha canviat res.</translation>
+        </message>
     </context>
     <context>
         <name>HomeStep</name>
         <message>
-            <source>Make it feel like home</source>
-            <translation>Fes que et sentis com a casa</translation>
-        </message>
-        <message>
-            <source>Coming from Windows? Pick the layout you're used to.</source>
-            <translation>Vens del Windows? Tria la disposició a què estàs acostumat.</translation>
-        </message>
-        <message>
-            <source>Taskbar</source>
-            <translation>Barra de tasques</translation>
-        </message>
-        <message>
-            <source>Taskbar layout</source>
-            <translation>Disposició de la barra de tasques</translation>
-        </message>
-        <message>
             <source>Centred</source>
             <translation>Centrada</translation>
-        </message>
-        <message>
-            <source>Like Windows 11</source>
-            <translation>Com el Windows 11</translation>
-        </message>
-        <message>
-            <source>Left-aligned</source>
-            <translation>Alineada a l'esquerra</translation>
-        </message>
-        <message>
-            <source>Like Windows 10</source>
-            <translation>Com el Windows 10</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
-            <translation>Wild OS no ha pogut accedir a la barra de tasques, de manera que la disposició no es pot canviar ara mateix. La pots canviar més tard a Configuració &gt; Personalització &gt; Barra de tasques.</translation>
         </message>
         <message>
             <source>Appearance</source>
@@ -530,10 +526,6 @@
             <translation>Acoblada</translation>
         </message>
         <message>
-            <source>Along the edge of the screen, like Windows</source>
-            <translation>Al llarg de la vora de la pantalla, com al Windows</translation>
-        </message>
-        <message>
             <source>Floating</source>
             <translation>Flotant</translation>
         </message>
@@ -541,13 +533,53 @@
             <source>Rounded panels just above the edge</source>
             <translation>Taulers arrodonits just per sobre de la vora</translation>
         </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>Fes-lo teu</translation>
+        </message>
+        <message>
+            <source>Every change shows straight away, here and on the desktop behind.</source>
+            <translation>Cada canvi es veu a l'instant, aquí i a l'escriptori del darrere.</translation>
+        </message>
+        <message>
+            <source>More of this is in Settings under Personalisation.</source>
+            <translation>En trobaràs més a Configuració, a Personalització.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't reach the taskbar, so where its icons sit can't be changed right now. It is in Settings under Personalisation.</source>
+            <translation>Wild OS no ha pogut accedir a la barra de tasques, així que ara mateix no es pot canviar la posició de les icones. Ho trobaràs a Configuració, a Personalització.</translation>
+        </message>
+        <message>
+            <source>A preview of your desktop</source>
+            <translation>Una previsualització de l'escriptori</translation>
+        </message>
+        <message>
+            <source>Taskbar icons</source>
+            <translation>Icones de la barra de tasques</translation>
+        </message>
+        <message>
+            <source>On the left, like Windows 10</source>
+            <translation>A l'esquerra, com al Windows 10</translation>
+        </message>
+        <message>
+            <source>In the middle, like Windows 11</source>
+            <translation>Al centre, com al Windows 11</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>Esquerra</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen</source>
+            <translation>Al llarg de la vora de la pantalla</translation>
+        </message>
+        <message>
+            <source>Light by day and dark after sunset</source>
+            <translation>Clar de dia i fosc després de la posta de sol</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
-        <message>
-            <source>Region and language</source>
-            <translation>Regió i idioma</translation>
-        </message>
         <message>
             <source>Wi-Fi</source>
             <translation>Wi-Fi</translation>
@@ -557,28 +589,36 @@
             <translation>El teu compte</translation>
         </message>
         <message>
-            <source>Make it feel like home</source>
-            <translation>Fes que et sentis com a casa</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>Porta els fitxers</translation>
-        </message>
-        <message>
             <source>Your privacy</source>
             <translation>La teva privadesa</translation>
         </message>
         <message>
-            <source>Your Windows programs</source>
-            <translation>Els programes del Windows</translation>
-        </message>
-        <message>
-            <source>Welcome to Wild OS</source>
-            <translation>Et donem la benvinguda a Wild OS</translation>
-        </message>
-        <message>
             <source>Wild OS could not finish setting up. Restart the computer to try again.</source>
             <translation>Wild OS no ha pogut acabar de configurar-se. Reinicia l'ordinador i torna-ho a provar.</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>Regió i hora</translation>
+        </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>Fes-lo teu</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>Els teus fitxers</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Programes del Windows</translation>
+        </message>
+        <message>
+            <source>Welcome</source>
+            <translation>Benvinguda</translation>
+        </message>
+        <message>
+            <source>Set up Wild OS</source>
+            <translation>Configura Wild OS</translation>
         </message>
     </context>
     <context>
@@ -638,16 +678,8 @@
             <translation>La teva privadesa</translation>
         </message>
         <message>
-            <source>Here is everything that could leave this computer, in plain English. Change any of it later in Settings.</source>
-            <translation>Aquí tens tot el que podria sortir d'aquest ordinador, en llenguatge planer. Ho pots canviar tot més tard a Configuració.</translation>
-        </message>
-        <message>
             <source>No account, no advertising ID, no tracking</source>
             <translation>Sense compte, sense identificador de publicitat, sense seguiment</translation>
-        </message>
-        <message>
-            <source>Everything below starts off unless it is needed to keep you safe.</source>
-            <translation>Tot el que hi ha a sota comença desactivat tret que calgui per mantenir-te segur.</translation>
         </message>
         <message>
             <source>Check for security updates</source>
@@ -656,14 +688,6 @@
         <message>
             <source>Checks for fixes once a day. Nothing about you is sent.</source>
             <translation>Cerca correccions un cop al dia. No s'envia res sobre tu.</translation>
-        </message>
-        <message>
-            <source>On</source>
-            <translation>Activat</translation>
-        </message>
-        <message>
-            <source>Off</source>
-            <translation>Desactivat</translation>
         </message>
         <message>
             <source>Saving your last change</source>
@@ -678,32 +702,12 @@
             <translation>Envia informes d'errors</translation>
         </message>
         <message>
-            <source>Helps fix bugs. Sent only when an app crashes, with nothing personal in it.</source>
-            <translation>Ajuda a corregir errors. Només s'envia quan una aplicació falla, sense res de personal.</translation>
-        </message>
-        <message>
             <source>The crash reporter isn't installed on this computer.</source>
             <translation>L'informe d'errors no està instal·lat en aquest ordinador.</translation>
         </message>
         <message>
             <source>Location for weather and maps</source>
             <translation>Ubicació per al temps i els mapes</translation>
-        </message>
-        <message>
-            <source>On. Apps must still ask you before using it. Choose which in Settings, Privacy and security.</source>
-            <translation>Activada. Les aplicacions encara t'han de preguntar abans d'utilitzar-la. Tria quines a Configuració, Privadesa i seguretat.</translation>
-        </message>
-        <message>
-            <source>Off. This computer has no location service, so no app can find out where you are.</source>
-            <translation>Desactivada. Aquest ordinador no té servei d'ubicació, de manera que cap aplicació pot saber on ets.</translation>
-        </message>
-        <message>
-            <source>Search the web from Start</source>
-            <translation>Cerca al web des d'Inici</translation>
-        </message>
-        <message>
-            <source>Start searches this computer only. Nothing you type in Start leaves it.</source>
-            <translation>Inici només cerca en aquest ordinador. Res del que escrius a Inici en surt.</translation>
         </message>
         <message>
             <source>Back</source>
@@ -717,29 +721,37 @@
             <source>Continue</source>
             <translation>Continua</translation>
         </message>
+        <message>
+            <source>Everything that could leave this PC, in plain English. Change any of it later in Settings.</source>
+            <translation>Tot el que podria sortir d'aquest PC, explicat amb paraules senzilles. Canvia el que vulguis més tard a Configuració.</translation>
+        </message>
+        <message>
+            <source>Signing you in.</source>
+            <translation>S'està iniciant la sessió.</translation>
+        </message>
+        <message>
+            <source>Only when an app crashes, with nothing personal in it.</source>
+            <translation>Només quan una aplicació falla, sense res de personal.</translation>
+        </message>
+        <message>
+            <source>Apps must still ask you before using it.</source>
+            <translation>Les aplicacions t'han de demanar permís igualment abans d'utilitzar-la.</translation>
+        </message>
+        <message>
+            <source>The location service isn't installed on this computer.</source>
+            <translation>El servei d'ubicació no està instal·lat en aquest ordinador.</translation>
+        </message>
+        <message>
+            <source>Start searches this PC only</source>
+            <translation>Inici només cerca en aquest PC</translation>
+        </message>
+        <message>
+            <source>Nothing you type in Start leaves it.</source>
+            <translation>Res del que escrius a Inici no surt d'aquest PC.</translation>
+        </message>
     </context>
     <context>
         <name>RegionStep</name>
-        <message>
-            <source>Region and language</source>
-            <translation>Regió i idioma</translation>
-        </message>
-        <message>
-            <source>We picked these from the installer. Check they look right; you can change them later in Settings.</source>
-            <translation>Els hem triat a partir de l'instal·lador. Comprova que siguin correctes; els pots canviar més tard a Configuració.</translation>
-        </message>
-        <message>
-            <source>Takes about 5 minutes. You can change everything later.</source>
-            <translation>Triga uns 5 minuts. Ho pots canviar tot més tard.</translation>
-        </message>
-        <message>
-            <source>Display language</source>
-            <translation>Idioma de visualització</translation>
-        </message>
-        <message>
-            <source>Used for local content, like the Store and weather</source>
-            <translation>S'utilitza per al contingut local, com Store i el temps</translation>
-        </message>
         <message>
             <source>Time zone</source>
             <translation>Fus horari</translation>
@@ -777,20 +789,8 @@
             <translation>Hora</translation>
         </message>
         <message>
-            <source>Numbers</source>
-            <translation>Números</translation>
-        </message>
-        <message>
-            <source>Currency</source>
-            <translation>Moneda</translation>
-        </message>
-        <message>
             <source>Measurements</source>
             <translation>Mesures</translation>
-        </message>
-        <message>
-            <source>Change formats</source>
-            <translation>Canvia els formats</translation>
         </message>
         <message>
             <source>Formats</source>
@@ -805,52 +805,36 @@
             <translation>Continua</translation>
         </message>
         <message>
-            <source>Search languages</source>
-            <translation>Cerca idiomes</translation>
-        </message>
-        <message>
             <source>Search by city or country</source>
             <translation>Cerca per ciutat o país</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>Regió i hora</translation>
+        </message>
+        <message>
+            <source>Picked from your language. Check they look right.</source>
+            <translation>Triades segons el teu idioma. Comprova que siguin correctes.</translation>
+        </message>
+        <message>
+            <source>About 3 minutes. You can change everything later.</source>
+            <translation>Uns 3 minuts. Ho pots canviar tot més tard.</translation>
+        </message>
+        <message>
+            <source>Search by language or country</source>
+            <translation>Cerca per idioma o país</translation>
+        </message>
+        <message>
+            <source>Dates, numbers, money and measurements.</source>
+            <translation>Dates, números, moneda i mesures.</translation>
+        </message>
+        <message>
+            <source>Money</source>
+            <translation>Diners</translation>
         </message>
     </context>
     <context>
         <name>Sidebar</name>
-        <message>
-            <source>Welcome</source>
-            <translation>Benvinguda</translation>
-        </message>
-        <message>
-            <source>Make it feel like home</source>
-            <translation>Fes que et sentis com a casa</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>Porta els fitxers</translation>
-        </message>
-        <message>
-            <source>Your privacy</source>
-            <translation>La teva privadesa</translation>
-        </message>
-        <message>
-            <source>Apps to get started</source>
-            <translation>Aplicacions per començar</translation>
-        </message>
-        <message>
-            <source>Setup steps</source>
-            <translation>Passos de la configuració</translation>
-        </message>
-        <message>
-            <source>%1, done</source>
-            <translation>%1, fet</translation>
-        </message>
-        <message>
-            <source>%1, current step</source>
-            <translation>%1, pas actual</translation>
-        </message>
-        <message>
-            <source>You can change all of this later in Settings &gt; Personalisation.</source>
-            <translation>Ho pots canviar tot més tard a Configuració &gt; Personalització.</translation>
-        </message>
         <message>
             <source>Set up later</source>
             <translation>Configura-ho més tard</translation>
@@ -880,10 +864,6 @@
         <message>
             <source>Connect to Wi-Fi</source>
             <translation>Connecta't al Wi-Fi</translation>
-        </message>
-        <message>
-            <source>Wild OS needs the internet to fetch security updates and set up Windows programs.</source>
-            <translation>Wild OS necessita Internet per obtenir actualitzacions de seguretat i configurar els programes del Windows.</translation>
         </message>
         <message>
             <source>You can skip this and connect later.</source>
@@ -974,10 +954,6 @@
             <translation>Estàs connectat amb un cable de xarxa.</translation>
         </message>
         <message>
-            <source>Using a network cable? You are already connected.</source>
-            <translation>Utilitzes un cable de xarxa? Ja estàs connectat.</translation>
-        </message>
-        <message>
             <source>The online service didn't answer. You can change the time zone in Settings.</source>
             <translation>El servei en línia no ha respost. Pots canviar el fus horari a Configuració.</translation>
         </message>
@@ -1028,6 +1004,26 @@
         <message>
             <source>That couldn't be saved. Wild OS asks again once you're signed in.</source>
             <translation>No s'ha pogut desar. Wild OS t'ho tornarà a preguntar quan hagis iniciat la sessió.</translation>
+        </message>
+        <message>
+            <source>Wild OS uses the internet for security updates and to finish the things you chose.</source>
+            <translation>Wild OS utilitza Internet per a les actualitzacions de seguretat i per acabar el que has triat.</translation>
+        </message>
+        <message>
+            <source>Secured</source>
+            <translation>Protegida</translation>
+        </message>
+        <message>
+            <source>Join</source>
+            <translation>Uneix-te</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Afegeix</translation>
+        </message>
+        <message>
+            <source>Using a network cable? This step is skipped when you are already online.</source>
+            <translation>Fas servir un cable de xarxa? Aquest pas s'omet quan ja tens connexió.</translation>
         </message>
     </context>
     <context>
@@ -1140,10 +1136,6 @@
             <translation>El Windows d'aquest ordinador està xifrat amb BitLocker, de manera que Wild OS no en pot llegir els fitxers. Copia'ls a una unitat USB des del Windows.</translation>
         </message>
         <message>
-            <source>There's no Windows on this computer, so there's nothing to copy. If your files are on a USB drive, open Files after setup.</source>
-            <translation>No hi ha cap Windows en aquest ordinador, de manera que no hi ha res per copiar. Si els fitxers són en una unitat USB, obre Fitxers després de la configuració.</translation>
-        </message>
-        <message>
             <source>Not found</source>
             <translation>No s'ha trobat</translation>
         </message>
@@ -1214,6 +1206,14 @@
         <message>
             <source>Copying %1, %2. You can start using Wild OS while it runs.</source>
             <translation>S'està copiant %1, %2. Pots començar a utilitzar Wild OS mentre s'executa.</translation>
+        </message>
+        <message>
+            <source>There is no Windows on this PC to copy from. You can copy from a USB drive or another disk.</source>
+            <translation>No hi ha cap Windows en aquest PC des d'on copiar. Pots copiar des d'una unitat USB o un altre disc.</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>Buit</translation>
         </message>
     </context>
     <context>

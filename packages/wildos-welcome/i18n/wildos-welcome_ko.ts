@@ -8,24 +8,12 @@
             <translation>계정 만들기</translation>
         </message>
         <message>
-            <source>This account lives on this computer only. Wild OS never asks you to sign in online.</source>
-            <translation>이 계정은 이 컴퓨터에만 있습니다. Wild OS는 온라인 로그인을 요구하지 않습니다.</translation>
-        </message>
-        <message>
             <source>Creating your account.</source>
             <translation>계정을 만드는 중입니다.</translation>
         </message>
         <message>
             <source>The hint can't contain the password itself.</source>
             <translation>힌트에 암호 자체를 포함할 수 없습니다.</translation>
-        </message>
-        <message>
-            <source>This is also the password for installing software and changing settings.</source>
-            <translation>소프트웨어 설치와 설정 변경에도 사용하는 암호입니다.</translation>
-        </message>
-        <message>
-            <source>Choose picture</source>
-            <translation>사진 선택</translation>
         </message>
         <message>
             <source>Your name</source>
@@ -84,18 +72,6 @@
             <translation>선택 사항</translation>
         </message>
         <message>
-            <source>Choose a picture</source>
-            <translation>사진 선택</translation>
-        </message>
-        <message>
-            <source>You can use one of your own photos later, in Settings &gt; Accounts.</source>
-            <translation>나중에 설정 &gt; 계정에서 내 사진을 사용할 수 있습니다.</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <translation>닫기</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>뒤로</translation>
         </message>
@@ -114,6 +90,50 @@
         <message>
             <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
             <translation>자동 로그인이 더 안전합니다. 여기에서 암호를 설정한 다음 설정 &gt; 계정 &gt; 로그인 옵션에서 켜세요.</translation>
+        </message>
+        <message>
+            <source>It lives on this PC only. Wild OS never asks you to sign in online.</source>
+            <translation>계정은 이 PC에만 있습니다. Wild OS는 온라인 로그인을 요구하지 않습니다.</translation>
+        </message>
+        <message>
+            <source>You can add your own photo later in Settings, under Accounts.</source>
+            <translation>나중에 설정의 계정에서 내 사진을 추가할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Use one password for everything</source>
+            <translation>모든 곳에 하나의 암호 사용</translation>
+        </message>
+        <message>
+            <source>The same password unlocks the disk, signs you in and installs software.</source>
+            <translation>같은 암호로 디스크 잠금을 해제하고, 로그인하고, 소프트웨어를 설치합니다.</translation>
+        </message>
+        <message>
+            <source>The disk keeps its own password. You choose a second one for this account.</source>
+            <translation>디스크는 기존 암호를 그대로 사용합니다. 이 계정에 쓸 두 번째 암호를 정하세요.</translation>
+        </message>
+        <message>
+            <source>Your disk password</source>
+            <translation>디스크 암호</translation>
+        </message>
+        <message>
+            <source>That's right</source>
+            <translation>맞습니다</translation>
+        </message>
+        <message>
+            <source>That is not the disk password yet</source>
+            <translation>아직 디스크 암호와 일치하지 않습니다</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>확인 중</translation>
+        </message>
+        <message>
+            <source>Type it once more to use it for this account too.</source>
+            <translation>이 계정에도 사용하려면 한 번 더 입력하세요.</translation>
+        </message>
+        <message>
+            <source>Also used to install software and change settings.</source>
+            <translation>소프트웨어를 설치하고 설정을 바꿀 때도 사용합니다.</translation>
         </message>
     </context>
     <context>
@@ -265,36 +285,12 @@
             <translation>파일 가져오기</translation>
         </message>
         <message>
-            <source>We found Windows on this computer. Choose what to copy into Wild OS. Nothing is removed from Windows.</source>
-            <translation>이 컴퓨터에서 Windows를 찾았습니다. Wild OS로 복사할 항목을 선택하세요. Windows에서는 아무것도 제거되지 않습니다.</translation>
-        </message>
-        <message>
-            <source>Looking for Windows on this computer. Nothing on it will be changed.</source>
-            <translation>이 컴퓨터에서 Windows를 찾는 중입니다. Windows는 변경되지 않습니다.</translation>
-        </message>
-        <message>
             <source>Copy your documents, photos and music from Windows. Nothing is removed from Windows.</source>
             <translation>Windows의 문서, 사진, 음악을 복사합니다. Windows에서는 아무것도 제거되지 않습니다.</translation>
         </message>
         <message>
-            <source>Copies in the background once you're signed in. You'll get a notification when it's done.</source>
-            <translation>로그인한 후 백그라운드에서 복사합니다. 완료되면 알림을 받습니다.</translation>
-        </message>
-        <message>
-            <source>Copying in the background. You'll get a notification when it's done.</source>
-            <translation>백그라운드에서 복사하는 중입니다. 완료되면 알림을 받습니다.</translation>
-        </message>
-        <message>
             <source>Working out how much there is to copy.</source>
             <translation>복사할 양을 계산하는 중입니다.</translation>
-        </message>
-        <message>
-            <source>That's more than the %1 free on this computer. Untick something to make room.</source>
-            <translation>이 컴퓨터의 여유 공간 %1보다 큽니다. 공간을 확보하려면 항목 선택을 해제하세요.</translation>
-        </message>
-        <message>
-            <source>Looking for Windows</source>
-            <translation>Windows를 찾는 중</translation>
         </message>
         <message>
             <source>Windows is locked</source>
@@ -303,10 +299,6 @@
         <message>
             <source>Windows can't be read right now</source>
             <translation>지금은 Windows를 읽을 수 없습니다</translation>
-        </message>
-        <message>
-            <source>No Windows found</source>
-            <translation>Windows를 찾지 못했습니다</translation>
         </message>
         <message>
             <source>This takes a few seconds.</source>
@@ -329,16 +321,8 @@
             <translation>측정하는 중</translation>
         </message>
         <message>
-            <source>Skip</source>
-            <translation>건너뛰기</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>뒤로</translation>
-        </message>
-        <message>
-            <source>Copy and continue</source>
-            <translation>복사하고 계속</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -347,6 +331,50 @@
         <message>
             <source>%1, user folder "%2"</source>
             <translation>%1, 사용자 폴더 "%2"</translation>
+        </message>
+        <message>
+            <source>Choose what to copy. Nothing is removed from the drive.</source>
+            <translation>복사할 항목을 선택하세요. 드라이브에서는 아무것도 제거되지 않습니다.</translation>
+        </message>
+        <message>
+            <source>We found Windows on this PC. Choose what to copy. Nothing is removed from Windows.</source>
+            <translation>이 PC에서 Windows를 찾았습니다. 복사할 항목을 선택하세요. Windows에서는 아무것도 제거되지 않습니다.</translation>
+        </message>
+        <message>
+            <source>That's more than the %1 free on this computer. Turn something off to make room.</source>
+            <translation>이 컴퓨터의 여유 공간 %1보다 큽니다. 일부 항목을 꺼서 공간을 확보하세요.</translation>
+        </message>
+        <message>
+            <source>Looking for drives</source>
+            <translation>드라이브를 찾는 중</translation>
+        </message>
+        <message>
+            <source>Choose a drive</source>
+            <translation>드라이브 선택</translation>
+        </message>
+        <message>
+            <source>No drive with folders on it was found. Plug one in and look again.</source>
+            <translation>폴더가 있는 드라이브를 찾을 수 없습니다. 드라이브를 연결하고 다시 찾아보세요.</translation>
+        </message>
+        <message>
+            <source>Plug it in, then pick the folders to copy.</source>
+            <translation>드라이브를 연결한 다음 복사할 폴더를 선택하세요.</translation>
+        </message>
+        <message>
+            <source>Look for drives</source>
+            <translation>드라이브 찾기</translation>
+        </message>
+        <message>
+            <source>Copies in the background once you are signed in. You get a notification when it is done.</source>
+            <translation>로그인하면 백그라운드에서 복사됩니다. 완료되면 알림이 표시됩니다.</translation>
+        </message>
+        <message>
+            <source>Copying in the background. You get a notification when it is done.</source>
+            <translation>백그라운드에서 복사하는 중입니다. 완료되면 알림이 표시됩니다.</translation>
+        </message>
+        <message>
+            <source>Copies in the background. You get a notification when it is done.</source>
+            <translation>백그라운드에서 복사됩니다. 완료되면 알림이 표시됩니다.</translation>
         </message>
     </context>
     <context>
@@ -378,14 +406,6 @@
     </context>
     <context>
         <name>FirstRun</name>
-        <message>
-            <source>Your files weren't copied from Windows</source>
-            <translation>Windows에서 파일을 복사하지 못했습니다</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
-            <translation>Wild OS에서 Windows 드라이브를 다시 열지 못했습니다. 대신 파일에서 복사하세요. Windows는 변경되지 않았습니다.</translation>
-        </message>
         <message>
             <source>Windows mode's background service didn't answer.</source>
             <translation>Windows 모드의 백그라운드 서비스가 응답하지 않았습니다.</translation>
@@ -450,44 +470,20 @@
             <source>the download stopped.</source>
             <translation>다운로드가 중지되었습니다.</translation>
         </message>
+        <message>
+            <source>Your files weren't copied</source>
+            <translation>파일이 복사되지 않았습니다</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open that drive again. Copy them with Files instead. Nothing on it was changed.</source>
+            <translation>Wild OS에서 해당 드라이브를 다시 열 수 없습니다. 대신 파일 앱으로 복사하세요. 드라이브의 내용은 변경되지 않았습니다.</translation>
+        </message>
     </context>
     <context>
         <name>HomeStep</name>
         <message>
-            <source>Make it feel like home</source>
-            <translation>내 집처럼 편하게</translation>
-        </message>
-        <message>
-            <source>Coming from Windows? Pick the layout you're used to.</source>
-            <translation>Windows를 쓰다 오셨습니까? 익숙한 레이아웃을 선택하세요.</translation>
-        </message>
-        <message>
-            <source>Taskbar</source>
-            <translation>작업 표시줄</translation>
-        </message>
-        <message>
-            <source>Taskbar layout</source>
-            <translation>작업 표시줄 레이아웃</translation>
-        </message>
-        <message>
             <source>Centred</source>
             <translation>가운데</translation>
-        </message>
-        <message>
-            <source>Like Windows 11</source>
-            <translation>Windows 11처럼</translation>
-        </message>
-        <message>
-            <source>Left-aligned</source>
-            <translation>왼쪽 맞춤</translation>
-        </message>
-        <message>
-            <source>Like Windows 10</source>
-            <translation>Windows 10처럼</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
-            <translation>Wild OS에서 작업 표시줄에 연결하지 못해 지금은 레이아웃을 변경할 수 없습니다. 나중에 설정 &gt; 개인 설정 &gt; 작업 표시줄에서 변경할 수 있습니다.</translation>
         </message>
         <message>
             <source>Appearance</source>
@@ -530,10 +526,6 @@
             <translation>고정</translation>
         </message>
         <message>
-            <source>Along the edge of the screen, like Windows</source>
-            <translation>Windows처럼 화면 가장자리를 따라 표시</translation>
-        </message>
-        <message>
             <source>Floating</source>
             <translation>떠 있음</translation>
         </message>
@@ -541,13 +533,53 @@
             <source>Rounded panels just above the edge</source>
             <translation>가장자리 바로 위에 뜬 둥근 패널</translation>
         </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>나만의 스타일</translation>
+        </message>
+        <message>
+            <source>Every change shows straight away, here and on the desktop behind.</source>
+            <translation>변경 내용은 여기와 뒤에 있는 바탕 화면에 바로 표시됩니다.</translation>
+        </message>
+        <message>
+            <source>More of this is in Settings under Personalisation.</source>
+            <translation>더 많은 옵션은 설정의 개인 설정에 있습니다.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't reach the taskbar, so where its icons sit can't be changed right now. It is in Settings under Personalisation.</source>
+            <translation>Wild OS에서 작업 표시줄에 연결할 수 없어 지금은 아이콘 위치를 바꿀 수 없습니다. 설정의 개인 설정에서 바꿀 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>A preview of your desktop</source>
+            <translation>바탕 화면 미리 보기</translation>
+        </message>
+        <message>
+            <source>Taskbar icons</source>
+            <translation>작업 표시줄 아이콘</translation>
+        </message>
+        <message>
+            <source>On the left, like Windows 10</source>
+            <translation>왼쪽, Windows 10처럼</translation>
+        </message>
+        <message>
+            <source>In the middle, like Windows 11</source>
+            <translation>가운데, Windows 11처럼</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>왼쪽</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen</source>
+            <translation>화면 가장자리를 따라</translation>
+        </message>
+        <message>
+            <source>Light by day and dark after sunset</source>
+            <translation>낮에는 밝게, 해가 지면 어둡게</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
-        <message>
-            <source>Region and language</source>
-            <translation>국가/지역 및 언어</translation>
-        </message>
         <message>
             <source>Wi-Fi</source>
             <translation>Wi-Fi</translation>
@@ -557,28 +589,36 @@
             <translation>내 계정</translation>
         </message>
         <message>
-            <source>Make it feel like home</source>
-            <translation>내 집처럼 편하게</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>파일 가져오기</translation>
-        </message>
-        <message>
             <source>Your privacy</source>
             <translation>개인 정보 보호</translation>
         </message>
         <message>
-            <source>Your Windows programs</source>
-            <translation>내 Windows 프로그램</translation>
-        </message>
-        <message>
-            <source>Welcome to Wild OS</source>
-            <translation>Wild OS에 오신 것을 환영합니다</translation>
-        </message>
-        <message>
             <source>Wild OS could not finish setting up. Restart the computer to try again.</source>
             <translation>Wild OS에서 설정을 완료하지 못했습니다. 컴퓨터를 다시 시작한 후 다시 시도하세요.</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>지역 및 시간</translation>
+        </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>나만의 스타일</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>내 파일</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows 프로그램</translation>
+        </message>
+        <message>
+            <source>Welcome</source>
+            <translation>시작하기</translation>
+        </message>
+        <message>
+            <source>Set up Wild OS</source>
+            <translation>Wild OS 설정</translation>
         </message>
     </context>
     <context>
@@ -638,16 +678,8 @@
             <translation>개인 정보 보호</translation>
         </message>
         <message>
-            <source>Here is everything that could leave this computer, in plain English. Change any of it later in Settings.</source>
-            <translation>이 컴퓨터 밖으로 나갈 수 있는 모든 항목을 쉬운 말로 알려 드립니다. 나중에 설정에서 언제든지 변경할 수 있습니다.</translation>
-        </message>
-        <message>
             <source>No account, no advertising ID, no tracking</source>
             <translation>계정, 광고 ID, 추적 없음</translation>
-        </message>
-        <message>
-            <source>Everything below starts off unless it is needed to keep you safe.</source>
-            <translation>아래 항목은 안전을 위해 필요한 경우가 아니면 모두 꺼진 상태로 시작합니다.</translation>
         </message>
         <message>
             <source>Check for security updates</source>
@@ -656,14 +688,6 @@
         <message>
             <source>Checks for fixes once a day. Nothing about you is sent.</source>
             <translation>하루에 한 번 수정 사항을 확인합니다. 사용자에 관한 정보는 전송되지 않습니다.</translation>
-        </message>
-        <message>
-            <source>On</source>
-            <translation>켬</translation>
-        </message>
-        <message>
-            <source>Off</source>
-            <translation>꺼짐</translation>
         </message>
         <message>
             <source>Saving your last change</source>
@@ -678,32 +702,12 @@
             <translation>충돌 보고서 보내기</translation>
         </message>
         <message>
-            <source>Helps fix bugs. Sent only when an app crashes, with nothing personal in it.</source>
-            <translation>버그를 수정하는 데 도움이 됩니다. 앱이 충돌할 때만 전송되며 개인 정보는 포함되지 않습니다.</translation>
-        </message>
-        <message>
             <source>The crash reporter isn't installed on this computer.</source>
             <translation>이 컴퓨터에 충돌 보고기가 설치되어 있지 않습니다.</translation>
         </message>
         <message>
             <source>Location for weather and maps</source>
             <translation>날씨와 지도를 위한 위치</translation>
-        </message>
-        <message>
-            <source>On. Apps must still ask you before using it. Choose which in Settings, Privacy and security.</source>
-            <translation>켜짐. 앱은 위치를 사용하기 전에 계속 확인을 요청합니다. 설정, 개인 정보 및 보안에서 앱을 선택하세요.</translation>
-        </message>
-        <message>
-            <source>Off. This computer has no location service, so no app can find out where you are.</source>
-            <translation>꺼짐. 이 컴퓨터에는 위치 서비스가 없어서 어떤 앱도 사용자의 위치를 알 수 없습니다.</translation>
-        </message>
-        <message>
-            <source>Search the web from Start</source>
-            <translation>시작에서 웹 검색</translation>
-        </message>
-        <message>
-            <source>Start searches this computer only. Nothing you type in Start leaves it.</source>
-            <translation>시작은 이 컴퓨터만 검색합니다. 시작에 입력한 내용은 밖으로 나가지 않습니다.</translation>
         </message>
         <message>
             <source>Back</source>
@@ -717,29 +721,37 @@
             <source>Continue</source>
             <translation>계속</translation>
         </message>
+        <message>
+            <source>Everything that could leave this PC, in plain English. Change any of it later in Settings.</source>
+            <translation>이 PC 밖으로 나갈 수 있는 모든 정보를 쉬운 말로 설명합니다. 나중에 설정에서 언제든지 바꿀 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Signing you in.</source>
+            <translation>로그인하는 중입니다.</translation>
+        </message>
+        <message>
+            <source>Only when an app crashes, with nothing personal in it.</source>
+            <translation>앱이 충돌할 때만 보내며 개인 정보는 포함되지 않습니다.</translation>
+        </message>
+        <message>
+            <source>Apps must still ask you before using it.</source>
+            <translation>앱은 여전히 사용하기 전에 허락을 받아야 합니다.</translation>
+        </message>
+        <message>
+            <source>The location service isn't installed on this computer.</source>
+            <translation>이 컴퓨터에 위치 서비스가 설치되어 있지 않습니다.</translation>
+        </message>
+        <message>
+            <source>Start searches this PC only</source>
+            <translation>시작은 이 PC만 검색합니다</translation>
+        </message>
+        <message>
+            <source>Nothing you type in Start leaves it.</source>
+            <translation>시작에 입력한 내용은 PC 밖으로 나가지 않습니다.</translation>
+        </message>
     </context>
     <context>
         <name>RegionStep</name>
-        <message>
-            <source>Region and language</source>
-            <translation>국가/지역 및 언어</translation>
-        </message>
-        <message>
-            <source>We picked these from the installer. Check they look right; you can change them later in Settings.</source>
-            <translation>설치 프로그램에서 가져온 설정입니다. 맞는지 확인하세요. 나중에 설정에서 변경할 수 있습니다.</translation>
-        </message>
-        <message>
-            <source>Takes about 5 minutes. You can change everything later.</source>
-            <translation>약 5분이 걸립니다. 모든 항목은 나중에 변경할 수 있습니다.</translation>
-        </message>
-        <message>
-            <source>Display language</source>
-            <translation>표시 언어</translation>
-        </message>
-        <message>
-            <source>Used for local content, like the Store and weather</source>
-            <translation>Store와 날씨 같은 지역 콘텐츠에 사용됩니다</translation>
-        </message>
         <message>
             <source>Time zone</source>
             <translation>시간대</translation>
@@ -777,20 +789,8 @@
             <translation>시간</translation>
         </message>
         <message>
-            <source>Numbers</source>
-            <translation>숫자</translation>
-        </message>
-        <message>
-            <source>Currency</source>
-            <translation>통화</translation>
-        </message>
-        <message>
             <source>Measurements</source>
             <translation>측정 단위</translation>
-        </message>
-        <message>
-            <source>Change formats</source>
-            <translation>형식 변경</translation>
         </message>
         <message>
             <source>Formats</source>
@@ -805,52 +805,36 @@
             <translation>계속</translation>
         </message>
         <message>
-            <source>Search languages</source>
-            <translation>언어 검색</translation>
-        </message>
-        <message>
             <source>Search by city or country</source>
             <translation>도시 또는 국가로 검색</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>지역 및 시간</translation>
+        </message>
+        <message>
+            <source>Picked from your language. Check they look right.</source>
+            <translation>언어에 맞춰 선택했습니다. 올바른지 확인하세요.</translation>
+        </message>
+        <message>
+            <source>About 3 minutes. You can change everything later.</source>
+            <translation>약 3분 걸립니다. 모두 나중에 바꿀 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Search by language or country</source>
+            <translation>언어 또는 국가로 검색</translation>
+        </message>
+        <message>
+            <source>Dates, numbers, money and measurements.</source>
+            <translation>날짜, 숫자, 통화, 측정 단위.</translation>
+        </message>
+        <message>
+            <source>Money</source>
+            <translation>금액</translation>
         </message>
     </context>
     <context>
         <name>Sidebar</name>
-        <message>
-            <source>Welcome</source>
-            <translation>시작하기</translation>
-        </message>
-        <message>
-            <source>Make it feel like home</source>
-            <translation>내 집처럼 편하게</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>파일 가져오기</translation>
-        </message>
-        <message>
-            <source>Your privacy</source>
-            <translation>개인 정보 보호</translation>
-        </message>
-        <message>
-            <source>Apps to get started</source>
-            <translation>시작할 앱</translation>
-        </message>
-        <message>
-            <source>Setup steps</source>
-            <translation>설정 단계</translation>
-        </message>
-        <message>
-            <source>%1, done</source>
-            <translation>%1, 완료</translation>
-        </message>
-        <message>
-            <source>%1, current step</source>
-            <translation>%1, 현재 단계</translation>
-        </message>
-        <message>
-            <source>You can change all of this later in Settings &gt; Personalisation.</source>
-            <translation>이 모든 항목은 나중에 설정 &gt; 개인 설정에서 변경할 수 있습니다.</translation>
-        </message>
         <message>
             <source>Set up later</source>
             <translation>나중에 설정</translation>
@@ -880,10 +864,6 @@
         <message>
             <source>Connect to Wi-Fi</source>
             <translation>Wi-Fi에 연결</translation>
-        </message>
-        <message>
-            <source>Wild OS needs the internet to fetch security updates and set up Windows programs.</source>
-            <translation>Wild OS는 보안 업데이트를 가져오고 Windows 프로그램을 설정하려면 인터넷이 필요합니다.</translation>
         </message>
         <message>
             <source>You can skip this and connect later.</source>
@@ -974,10 +954,6 @@
             <translation>네트워크 케이블로 연결되어 있습니다.</translation>
         </message>
         <message>
-            <source>Using a network cable? You are already connected.</source>
-            <translation>네트워크 케이블을 사용 중입니까? 이미 연결되어 있습니다.</translation>
-        </message>
-        <message>
             <source>The online service didn't answer. You can change the time zone in Settings.</source>
             <translation>온라인 서비스가 응답하지 않았습니다. 설정에서 표준 시간대를 변경할 수 있습니다.</translation>
         </message>
@@ -1028,6 +1004,26 @@
         <message>
             <source>That couldn't be saved. Wild OS asks again once you're signed in.</source>
             <translation>저장할 수 없습니다. 로그인하면 Wild OS가 다시 묻습니다.</translation>
+        </message>
+        <message>
+            <source>Wild OS uses the internet for security updates and to finish the things you chose.</source>
+            <translation>Wild OS는 보안 업데이트를 받고 선택한 항목의 설정을 마치는 데 인터넷을 사용합니다.</translation>
+        </message>
+        <message>
+            <source>Secured</source>
+            <translation>보안됨</translation>
+        </message>
+        <message>
+            <source>Join</source>
+            <translation>참가</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>추가</translation>
+        </message>
+        <message>
+            <source>Using a network cable? This step is skipped when you are already online.</source>
+            <translation>네트워크 케이블을 사용하시나요? 이미 온라인 상태이면 이 단계를 건너뜁니다.</translation>
         </message>
     </context>
     <context>
@@ -1140,10 +1136,6 @@
             <translation>이 컴퓨터의 Windows가 BitLocker로 암호화되어 있어서 Wild OS에서 파일을 읽을 수 없습니다. 대신 Windows에서 USB 드라이브로 복사하세요.</translation>
         </message>
         <message>
-            <source>There's no Windows on this computer, so there's nothing to copy. If your files are on a USB drive, open Files after setup.</source>
-            <translation>이 컴퓨터에 Windows가 없어서 복사할 항목이 없습니다. 파일이 USB 드라이브에 있다면 설정을 마친 후 파일을 여세요.</translation>
-        </message>
-        <message>
             <source>Not found</source>
             <translation>찾을 수 없음</translation>
         </message>
@@ -1214,6 +1206,14 @@
         <message>
             <source>Copying %1, %2. You can start using Wild OS while it runs.</source>
             <translation>%1, %2을(를) 복사하는 중입니다. 복사하는 동안 Wild OS를 사용할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>There is no Windows on this PC to copy from. You can copy from a USB drive or another disk.</source>
+            <translation>이 PC에는 복사할 Windows가 없습니다. USB 드라이브나 다른 디스크에서 복사할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>비어 있음</translation>
         </message>
     </context>
     <context>

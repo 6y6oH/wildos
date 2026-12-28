@@ -8,24 +8,12 @@
             <translation>Fiók létrehozása</translation>
         </message>
         <message>
-            <source>This account lives on this computer only. Wild OS never asks you to sign in online.</source>
-            <translation>Ez a fiók csak ezen a számítógépen létezik. A Wild OS soha nem kéri, hogy online jelentkezzen be.</translation>
-        </message>
-        <message>
             <source>Creating your account.</source>
             <translation>A fiók létrehozása folyamatban.</translation>
         </message>
         <message>
             <source>The hint can't contain the password itself.</source>
             <translation>A tipp nem tartalmazhatja magát a jelszót.</translation>
-        </message>
-        <message>
-            <source>This is also the password for installing software and changing settings.</source>
-            <translation>Ez a szoftvertelepítés és a beállítások módosításának jelszava is.</translation>
-        </message>
-        <message>
-            <source>Choose picture</source>
-            <translation>Kép kiválasztása</translation>
         </message>
         <message>
             <source>Your name</source>
@@ -84,18 +72,6 @@
             <translation>Nem kötelező</translation>
         </message>
         <message>
-            <source>Choose a picture</source>
-            <translation>Kép kiválasztása</translation>
-        </message>
-        <message>
-            <source>You can use one of your own photos later, in Settings &gt; Accounts.</source>
-            <translation>Később használhatja egy saját fényképét a Beállítások &gt; Fiókok alatt.</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <translation>Bezárás</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>Vissza</translation>
         </message>
@@ -114,6 +90,50 @@
         <message>
             <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
             <translation>Az automatikus bejelentkezés biztonságosabb. Adjon meg itt egy jelszót, majd kapcsolja be itt: Beállítások &gt; Fiókok &gt; Bejelentkezési lehetőségek.</translation>
+        </message>
+        <message>
+            <source>It lives on this PC only. Wild OS never asks you to sign in online.</source>
+            <translation>Csak ezen a számítógépen létezik. A Wild OS soha nem kér online bejelentkezést.</translation>
+        </message>
+        <message>
+            <source>You can add your own photo later in Settings, under Accounts.</source>
+            <translation>Saját fényképet később a Beállítások Fiókok részében adhat hozzá.</translation>
+        </message>
+        <message>
+            <source>Use one password for everything</source>
+            <translation>Egy jelszó használata mindenhez</translation>
+        </message>
+        <message>
+            <source>The same password unlocks the disk, signs you in and installs software.</source>
+            <translation>Ugyanaz a jelszó oldja fel a lemezt, azzal jelentkezik be, és azzal telepíthet szoftvereket.</translation>
+        </message>
+        <message>
+            <source>The disk keeps its own password. You choose a second one for this account.</source>
+            <translation>A lemez megtartja a saját jelszavát. Ehhez a fiókhoz egy másodikat kell választani.</translation>
+        </message>
+        <message>
+            <source>Your disk password</source>
+            <translation>A lemezjelszava</translation>
+        </message>
+        <message>
+            <source>That's right</source>
+            <translation>Helyes</translation>
+        </message>
+        <message>
+            <source>That is not the disk password yet</source>
+            <translation>Ez még nem a lemezjelszó</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Ellenőrzés</translation>
+        </message>
+        <message>
+            <source>Type it once more to use it for this account too.</source>
+            <translation>Írja be még egyszer, hogy ehhez a fiókhoz is ezt használja.</translation>
+        </message>
+        <message>
+            <source>Also used to install software and change settings.</source>
+            <translation>Szoftverek telepítéséhez és a beállítások módosításához is ez kell.</translation>
         </message>
     </context>
     <context>
@@ -265,36 +285,12 @@
             <translation>Fájlok áthozása</translation>
         </message>
         <message>
-            <source>We found Windows on this computer. Choose what to copy into Wild OS. Nothing is removed from Windows.</source>
-            <translation>Windowst találtunk ezen a számítógépen. Válassza ki, mit másoljon a Wild OS-be. A Windowsból semmi sem törlődik.</translation>
-        </message>
-        <message>
-            <source>Looking for Windows on this computer. Nothing on it will be changed.</source>
-            <translation>Windows keresése ezen a számítógépen. Semmi sem változik rajta.</translation>
-        </message>
-        <message>
             <source>Copy your documents, photos and music from Windows. Nothing is removed from Windows.</source>
             <translation>A dokumentumok, fényképek és zene másolása a Windowsból. A Windowsból semmi sem törlődik.</translation>
         </message>
         <message>
-            <source>Copies in the background once you're signed in. You'll get a notification when it's done.</source>
-            <translation>A bejelentkezés után a háttérben másol. Értesítést kap, ha kész.</translation>
-        </message>
-        <message>
-            <source>Copying in the background. You'll get a notification when it's done.</source>
-            <translation>Másolás a háttérben. Értesítést kap, ha kész.</translation>
-        </message>
-        <message>
             <source>Working out how much there is to copy.</source>
             <translation>A másolandó adatmennyiség felmérése.</translation>
-        </message>
-        <message>
-            <source>That's more than the %1 free on this computer. Untick something to make room.</source>
-            <translation>Ez több, mint a számítógépen szabad %1. Törölje egy elem jelölését a hely felszabadításához.</translation>
-        </message>
-        <message>
-            <source>Looking for Windows</source>
-            <translation>Windows keresése</translation>
         </message>
         <message>
             <source>Windows is locked</source>
@@ -303,10 +299,6 @@
         <message>
             <source>Windows can't be read right now</source>
             <translation>A Windows most nem olvasható</translation>
-        </message>
-        <message>
-            <source>No Windows found</source>
-            <translation>Nem található Windows</translation>
         </message>
         <message>
             <source>This takes a few seconds.</source>
@@ -329,16 +321,8 @@
             <translation>Mérés</translation>
         </message>
         <message>
-            <source>Skip</source>
-            <translation>Kihagyás</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>Vissza</translation>
-        </message>
-        <message>
-            <source>Copy and continue</source>
-            <translation>Másolás és tovább</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -347,6 +331,50 @@
         <message>
             <source>%1, user folder "%2"</source>
             <translation>%1, „%2” felhasználói mappa</translation>
+        </message>
+        <message>
+            <source>Choose what to copy. Nothing is removed from the drive.</source>
+            <translation>Válassza ki, mit szeretne másolni. A meghajtóról semmi sem törlődik.</translation>
+        </message>
+        <message>
+            <source>We found Windows on this PC. Choose what to copy. Nothing is removed from Windows.</source>
+            <translation>Ezen a számítógépen megtalálható a Windows. Válassza ki, mit szeretne másolni. A Windowsból semmi sem törlődik.</translation>
+        </message>
+        <message>
+            <source>That's more than the %1 free on this computer. Turn something off to make room.</source>
+            <translation>Ez több, mint a számítógépen lévő szabad hely (%1). Kapcsoljon ki valamit, hogy elférjen.</translation>
+        </message>
+        <message>
+            <source>Looking for drives</source>
+            <translation>Meghajtók keresése</translation>
+        </message>
+        <message>
+            <source>Choose a drive</source>
+            <translation>Válasszon meghajtót</translation>
+        </message>
+        <message>
+            <source>No drive with folders on it was found. Plug one in and look again.</source>
+            <translation>Nem található mappákat tartalmazó meghajtó. Csatlakoztasson egyet, és keressen újra.</translation>
+        </message>
+        <message>
+            <source>Plug it in, then pick the folders to copy.</source>
+            <translation>Csatlakoztassa, majd válassza ki a másolandó mappákat.</translation>
+        </message>
+        <message>
+            <source>Look for drives</source>
+            <translation>Meghajtók keresése</translation>
+        </message>
+        <message>
+            <source>Copies in the background once you are signed in. You get a notification when it is done.</source>
+            <translation>A másolás a bejelentkezés után a háttérben történik. Ha elkészült, értesítést kap.</translation>
+        </message>
+        <message>
+            <source>Copying in the background. You get a notification when it is done.</source>
+            <translation>Másolás folyamatban a háttérben. Ha elkészült, értesítést kap.</translation>
+        </message>
+        <message>
+            <source>Copies in the background. You get a notification when it is done.</source>
+            <translation>A másolás a háttérben történik. Ha elkészült, értesítést kap.</translation>
         </message>
     </context>
     <context>
@@ -378,14 +406,6 @@
     </context>
     <context>
         <name>FirstRun</name>
-        <message>
-            <source>Your files weren't copied from Windows</source>
-            <translation>A fájlok nem lettek átmásolva a Windowsból</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
-            <translation>A Wild OS nem tudta újra megnyitni a Windows-meghajtót. Másolja őket inkább a Fájlokkal; a Windowson semmi sem változott.</translation>
-        </message>
         <message>
             <source>Windows mode's background service didn't answer.</source>
             <translation>A Windows-mód háttérszolgáltatása nem válaszolt.</translation>
@@ -450,44 +470,20 @@
             <source>the download stopped.</source>
             <translation>a letöltés leállt.</translation>
         </message>
+        <message>
+            <source>Your files weren't copied</source>
+            <translation>A fájljai nem lettek átmásolva</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open that drive again. Copy them with Files instead. Nothing on it was changed.</source>
+            <translation>A Wild OS nem tudta újra megnyitni a meghajtót. Másolja át a fájlokat a Fájlok alkalmazással. A meghajtón semmi sem változott.</translation>
+        </message>
     </context>
     <context>
         <name>HomeStep</name>
         <message>
-            <source>Make it feel like home</source>
-            <translation>Érezze otthon magát</translation>
-        </message>
-        <message>
-            <source>Coming from Windows? Pick the layout you're used to.</source>
-            <translation>A Windowsból érkezik? Válassza ki a megszokott elrendezést.</translation>
-        </message>
-        <message>
-            <source>Taskbar</source>
-            <translation>Tálca</translation>
-        </message>
-        <message>
-            <source>Taskbar layout</source>
-            <translation>Tálca elrendezése</translation>
-        </message>
-        <message>
             <source>Centred</source>
             <translation>Középen</translation>
-        </message>
-        <message>
-            <source>Like Windows 11</source>
-            <translation>Mint a Windows 11</translation>
-        </message>
-        <message>
-            <source>Left-aligned</source>
-            <translation>Balra igazított</translation>
-        </message>
-        <message>
-            <source>Like Windows 10</source>
-            <translation>Mint a Windows 10</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
-            <translation>A Wild OS nem érte el a tálcát, ezért az elrendezése most nem módosítható. Később módosíthatja a Beállítások &gt; Testreszabás &gt; Tálca alatt.</translation>
         </message>
         <message>
             <source>Appearance</source>
@@ -530,10 +526,6 @@
             <translation>Rögzített</translation>
         </message>
         <message>
-            <source>Along the edge of the screen, like Windows</source>
-            <translation>A képernyő szélén, mint a Windowsban</translation>
-        </message>
-        <message>
             <source>Floating</source>
             <translation>Lebegő</translation>
         </message>
@@ -541,13 +533,53 @@
             <source>Rounded panels just above the edge</source>
             <translation>Lekerekített panelek közvetlenül a képernyő széle felett</translation>
         </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>Tegye a sajátjává</translation>
+        </message>
+        <message>
+            <source>Every change shows straight away, here and on the desktop behind.</source>
+            <translation>Minden módosítás azonnal látszik, itt és a mögötte lévő asztalon is.</translation>
+        </message>
+        <message>
+            <source>More of this is in Settings under Personalisation.</source>
+            <translation>További lehetőségek a Beállítások Testreszabás részében találhatók.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't reach the taskbar, so where its icons sit can't be changed right now. It is in Settings under Personalisation.</source>
+            <translation>A Wild OS nem érte el a tálcát, ezért az ikonok helye most nem módosítható. Ez a Beállítások Testreszabás részében található.</translation>
+        </message>
+        <message>
+            <source>A preview of your desktop</source>
+            <translation>Az asztal előnézete</translation>
+        </message>
+        <message>
+            <source>Taskbar icons</source>
+            <translation>Tálcaikonok</translation>
+        </message>
+        <message>
+            <source>On the left, like Windows 10</source>
+            <translation>Balra, mint a Windows 10-ben</translation>
+        </message>
+        <message>
+            <source>In the middle, like Windows 11</source>
+            <translation>Középen, mint a Windows 11-ben</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>Balra</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen</source>
+            <translation>A képernyő széle mentén</translation>
+        </message>
+        <message>
+            <source>Light by day and dark after sunset</source>
+            <translation>Nappal világos, napnyugta után sötét</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
-        <message>
-            <source>Region and language</source>
-            <translation>Régió és nyelv</translation>
-        </message>
         <message>
             <source>Wi-Fi</source>
             <translation>Wi-Fi</translation>
@@ -557,28 +589,36 @@
             <translation>Fiók</translation>
         </message>
         <message>
-            <source>Make it feel like home</source>
-            <translation>Érezze otthon magát</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>Fájlok áthozása</translation>
-        </message>
-        <message>
             <source>Your privacy</source>
             <translation>Adatvédelem</translation>
         </message>
         <message>
-            <source>Your Windows programs</source>
+            <source>Wild OS could not finish setting up. Restart the computer to try again.</source>
+            <translation>A Wild OS nem tudta befejezni a beállítást. Indítsa újra a számítógépet, és próbálja újra.</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>Régió és idő</translation>
+        </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>Tegye a sajátjává</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>Az Ön fájljai</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
             <translation>Windows-programok</translation>
         </message>
         <message>
-            <source>Welcome to Wild OS</source>
-            <translation>Üdvözli a Wild OS</translation>
+            <source>Welcome</source>
+            <translation>Üdvözlés</translation>
         </message>
         <message>
-            <source>Wild OS could not finish setting up. Restart the computer to try again.</source>
-            <translation>A Wild OS nem tudta befejezni a beállítást. Indítsa újra a számítógépet, és próbálja újra.</translation>
+            <source>Set up Wild OS</source>
+            <translation>A Wild OS beállítása</translation>
         </message>
     </context>
     <context>
@@ -638,16 +678,8 @@
             <translation>Adatvédelem</translation>
         </message>
         <message>
-            <source>Here is everything that could leave this computer, in plain English. Change any of it later in Settings.</source>
-            <translation>Itt van minden, ami elhagyhatná a számítógépet, közérthetően. Bármelyiket később módosíthatja a Beállításokban.</translation>
-        </message>
-        <message>
             <source>No account, no advertising ID, no tracking</source>
             <translation>Nincs fiók, nincs hirdetési azonosító, nincs követés</translation>
-        </message>
-        <message>
-            <source>Everything below starts off unless it is needed to keep you safe.</source>
-            <translation>Minden alább felsorolt kikapcsolva indul, kivéve ami a biztonsághoz szükséges.</translation>
         </message>
         <message>
             <source>Check for security updates</source>
@@ -656,14 +688,6 @@
         <message>
             <source>Checks for fixes once a day. Nothing about you is sent.</source>
             <translation>Naponta egyszer keres javításokat. Semmi sem kerül elküldésre Önről.</translation>
-        </message>
-        <message>
-            <source>On</source>
-            <translation>Be</translation>
-        </message>
-        <message>
-            <source>Off</source>
-            <translation>Ki</translation>
         </message>
         <message>
             <source>Saving your last change</source>
@@ -678,32 +702,12 @@
             <translation>Összeomlási jelentések küldése</translation>
         </message>
         <message>
-            <source>Helps fix bugs. Sent only when an app crashes, with nothing personal in it.</source>
-            <translation>Segít a hibák javításában. Csak akkor küldi, ha egy alkalmazás összeomlik, személyes adatok nélkül.</translation>
-        </message>
-        <message>
             <source>The crash reporter isn't installed on this computer.</source>
             <translation>A hibajelentő nincs telepítve ezen a számítógépen.</translation>
         </message>
         <message>
             <source>Location for weather and maps</source>
             <translation>Helyadatok az időjáráshoz és a térképekhez</translation>
-        </message>
-        <message>
-            <source>On. Apps must still ask you before using it. Choose which in Settings, Privacy and security.</source>
-            <translation>Bekapcsolva. Az alkalmazásoknak továbbra is engedélyt kell kérniük a használatához. Az Adatvédelem és biztonság alatt a Beállításokban választhatja ki, melyeknek.</translation>
-        </message>
-        <message>
-            <source>Off. This computer has no location service, so no app can find out where you are.</source>
-            <translation>Kikapcsolva. Ennek a számítógépnek nincs helyszolgáltatása, így egy alkalmazás sem tudhatja meg, hol van.</translation>
-        </message>
-        <message>
-            <source>Search the web from Start</source>
-            <translation>Keresés a weben a Startból</translation>
-        </message>
-        <message>
-            <source>Start searches this computer only. Nothing you type in Start leaves it.</source>
-            <translation>A Start csak ezen a számítógépen keres. Semmi, amit a Startba ír, nem hagyja el azt.</translation>
         </message>
         <message>
             <source>Back</source>
@@ -717,29 +721,37 @@
             <source>Continue</source>
             <translation>Folytatás</translation>
         </message>
+        <message>
+            <source>Everything that could leave this PC, in plain English. Change any of it later in Settings.</source>
+            <translation>Minden, ami elhagyhatja ezt a számítógépet, közérthetően leírva. Bármelyik módosítható később a Beállításokban.</translation>
+        </message>
+        <message>
+            <source>Signing you in.</source>
+            <translation>Bejelentkezés folyamatban.</translation>
+        </message>
+        <message>
+            <source>Only when an app crashes, with nothing personal in it.</source>
+            <translation>Csak ha egy alkalmazás összeomlik, személyes adatok nélkül.</translation>
+        </message>
+        <message>
+            <source>Apps must still ask you before using it.</source>
+            <translation>Az alkalmazásoknak a használata előtt továbbra is engedélyt kell kérniük.</translation>
+        </message>
+        <message>
+            <source>The location service isn't installed on this computer.</source>
+            <translation>A helyszolgáltatás nincs telepítve ezen a számítógépen.</translation>
+        </message>
+        <message>
+            <source>Start searches this PC only</source>
+            <translation>A Start csak ezen a számítógépen keres</translation>
+        </message>
+        <message>
+            <source>Nothing you type in Start leaves it.</source>
+            <translation>Amit a Startba beír, az nem hagyja el a számítógépet.</translation>
+        </message>
     </context>
     <context>
         <name>RegionStep</name>
-        <message>
-            <source>Region and language</source>
-            <translation>Régió és nyelv</translation>
-        </message>
-        <message>
-            <source>We picked these from the installer. Check they look right; you can change them later in Settings.</source>
-            <translation>Ezeket a telepítőből vettük át. Ellenőrizze, hogy jók-e; később módosíthatja őket a Beállításokban.</translation>
-        </message>
-        <message>
-            <source>Takes about 5 minutes. You can change everything later.</source>
-            <translation>Körülbelül 5 percet vesz igénybe. Mindent később is módosíthat.</translation>
-        </message>
-        <message>
-            <source>Display language</source>
-            <translation>Megjelenítési nyelv</translation>
-        </message>
-        <message>
-            <source>Used for local content, like the Store and weather</source>
-            <translation>Helyi tartalomhoz, például a Store-hoz és az időjáráshoz használatos</translation>
-        </message>
         <message>
             <source>Time zone</source>
             <translation>Időzóna</translation>
@@ -777,20 +789,8 @@
             <translation>Idő</translation>
         </message>
         <message>
-            <source>Numbers</source>
-            <translation>Számok</translation>
-        </message>
-        <message>
-            <source>Currency</source>
-            <translation>Pénznem</translation>
-        </message>
-        <message>
             <source>Measurements</source>
             <translation>Mértékegységek</translation>
-        </message>
-        <message>
-            <source>Change formats</source>
-            <translation>Formátumok módosítása</translation>
         </message>
         <message>
             <source>Formats</source>
@@ -805,52 +805,36 @@
             <translation>Folytatás</translation>
         </message>
         <message>
-            <source>Search languages</source>
-            <translation>Nyelvek keresése</translation>
-        </message>
-        <message>
             <source>Search by city or country</source>
             <translation>Keresés város vagy ország szerint</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>Régió és idő</translation>
+        </message>
+        <message>
+            <source>Picked from your language. Check they look right.</source>
+            <translation>A nyelv alapján kiválasztva. Ellenőrizze, hogy megfelelők-e.</translation>
+        </message>
+        <message>
+            <source>About 3 minutes. You can change everything later.</source>
+            <translation>Körülbelül 3 perc. Később minden módosítható.</translation>
+        </message>
+        <message>
+            <source>Search by language or country</source>
+            <translation>Keresés nyelv vagy ország szerint</translation>
+        </message>
+        <message>
+            <source>Dates, numbers, money and measurements.</source>
+            <translation>Dátumok, számok, pénznem és mértékegységek.</translation>
+        </message>
+        <message>
+            <source>Money</source>
+            <translation>Pénz</translation>
         </message>
     </context>
     <context>
         <name>Sidebar</name>
-        <message>
-            <source>Welcome</source>
-            <translation>Üdvözlés</translation>
-        </message>
-        <message>
-            <source>Make it feel like home</source>
-            <translation>Érezze otthon magát</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>Fájlok áthozása</translation>
-        </message>
-        <message>
-            <source>Your privacy</source>
-            <translation>Adatvédelem</translation>
-        </message>
-        <message>
-            <source>Apps to get started</source>
-            <translation>Alkalmazások az induláshoz</translation>
-        </message>
-        <message>
-            <source>Setup steps</source>
-            <translation>Beállítási lépések</translation>
-        </message>
-        <message>
-            <source>%1, done</source>
-            <translation>%1, kész</translation>
-        </message>
-        <message>
-            <source>%1, current step</source>
-            <translation>%1, jelenlegi lépés</translation>
-        </message>
-        <message>
-            <source>You can change all of this later in Settings &gt; Personalisation.</source>
-            <translation>Mindezt később módosíthatja a Beállítások &gt; Testreszabás alatt.</translation>
-        </message>
         <message>
             <source>Set up later</source>
             <translation>Beállítás később</translation>
@@ -880,10 +864,6 @@
         <message>
             <source>Connect to Wi-Fi</source>
             <translation>Csatlakozás Wi-Fi-hez</translation>
-        </message>
-        <message>
-            <source>Wild OS needs the internet to fetch security updates and set up Windows programs.</source>
-            <translation>A Wild OS-nek internetre van szüksége a biztonsági frissítések letöltéséhez és a Windows-programok beállításához.</translation>
         </message>
         <message>
             <source>You can skip this and connect later.</source>
@@ -974,10 +954,6 @@
             <translation>Hálózati kábellel csatlakozik.</translation>
         </message>
         <message>
-            <source>Using a network cable? You are already connected.</source>
-            <translation>Hálózati kábelt használ? Már csatlakozva van.</translation>
-        </message>
-        <message>
             <source>The online service didn't answer. You can change the time zone in Settings.</source>
             <translation>Az online szolgáltatás nem válaszolt. Az időzónát módosíthatja a Beállításokban.</translation>
         </message>
@@ -1028,6 +1004,26 @@
         <message>
             <source>That couldn't be saved. Wild OS asks again once you're signed in.</source>
             <translation>Ezt nem sikerült menteni. A Wild OS újra megkérdezi, miután bejelentkezett.</translation>
+        </message>
+        <message>
+            <source>Wild OS uses the internet for security updates and to finish the things you chose.</source>
+            <translation>A Wild OS az internetet biztonsági frissítésekhez és a választott dolgok befejezéséhez használja.</translation>
+        </message>
+        <message>
+            <source>Secured</source>
+            <translation>Védett</translation>
+        </message>
+        <message>
+            <source>Join</source>
+            <translation>Csatlakozás</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Hozzáadás</translation>
+        </message>
+        <message>
+            <source>Using a network cable? This step is skipped when you are already online.</source>
+            <translation>Hálózati kábelt használ? Ez a lépés kimarad, ha a számítógép már csatlakozik az internethez.</translation>
         </message>
     </context>
     <context>
@@ -1140,10 +1136,6 @@
             <translation>A számítógépen lévő Windows BitLockerrel titkosított, ezért a Wild OS nem tudja olvasni a fájlokat. Másolja őket inkább USB-meghajtóra a Windowsból.</translation>
         </message>
         <message>
-            <source>There's no Windows on this computer, so there's nothing to copy. If your files are on a USB drive, open Files after setup.</source>
-            <translation>Ezen a számítógépen nincs Windows, így nincs mit másolni. Ha a fájlok USB-meghajtón vannak, a beállítás után nyissa meg a Fájlokat.</translation>
-        </message>
-        <message>
             <source>Not found</source>
             <translation>Nem található</translation>
         </message>
@@ -1214,6 +1206,14 @@
         <message>
             <source>Copying %1, %2. You can start using Wild OS while it runs.</source>
             <translation>%1, %2 másolása. A Wild OS-t közben elkezdheti használni.</translation>
+        </message>
+        <message>
+            <source>There is no Windows on this PC to copy from. You can copy from a USB drive or another disk.</source>
+            <translation>Ezen a számítógépen nincs Windows, amelyről másolni lehetne. USB-meghajtóról vagy másik lemezről másolhat.</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>Üres</translation>
         </message>
     </context>
     <context>

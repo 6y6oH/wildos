@@ -4,37 +4,53 @@ import QtQuick.Window
 import WildOS.Welcome
 import WildOS.UI as UI
 
-// The first run: a glass sheet over the wallpaper, dimmed, as drawn in the
-// First run artboards (3.3 to 3.10). It covers the whole screen so nothing
-// else competes for attention until setup is done.
+// The first run: the installer's glass sheet over the wallpaper, dimmed. It
+// covers the whole screen so nothing else competes for attention until setup
+// is done.
 //
-// With setupMode it is the first boot setup session (wildos-setup), all
-// seven steps before any account exists, with no way out but finishing:
-// the account is made at step 3, and steps 4 to 7 are saved for it and
-// applied when Finish signs in to it. Without, it is the same four steps
-// for an account made later, which apply as they are chosen.
+// With setupMode it is the first boot setup session (wildos-setup), before
+// any account exists, with no way out but finishing: the account is made at
+// step 3, and what comes after is saved for it and applied when Finish signs
+// in to it. Without, it is the same steps from Make it yours on, for an
+// account made later, which apply as they are chosen.
 Window {
     id: root
 
     property bool windowed: false
     property bool setupMode: false
     property int startStep: 1
-    property int step: Math.min(startStep, stepNames.length)
+    property int step: Math.min(startStep, stepIds.length)
 
-    // Step 7 is Windows mode (3.9 and 3.10), only when Windows is on this
-    // PC and Windows mode is installed.
-    // Not at the first start when the installer has already asked.
+    // Windows programs is a last step of its own, only when Windows is on
+    // this PC, Windows mode is installed, and the installer has not asked.
     readonly property bool windowsStep: windowsMode.item !== null && windowsMode.item.windowsFound
                                         && !(setupMode && Setup.windowsAsked)
-    // Its two pages: 1 asks (3.9), 2 has the options (3.10).
+    // Its two pages: 1 asks, 2 has the options.
     property int windowsPage: 1
     // Set up Windows mode was chosen on page 1.
     property bool windowsChosen: false
     property string windowsError
 
-    readonly property var stepNames: (setupMode ? [qsTr("Region and language"), qsTr("Wi-Fi"), qsTr("Your account")] : [])
-        .concat([qsTr("Make it feel like home"), qsTr("Bring your files across"), qsTr("Your privacy")])
-        .concat(windowsStep ? [qsTr("Your Windows programs")] : [])
+    readonly property var stepIds: (setupMode ? ["region", "wifi", "account"] : [])
+        .concat(["home", "files", "privacy"]).concat(windowsStep ? ["windows"] : [])
+    readonly property var stepNames: ({
+        region: qsTr("Region and time"),
+        wifi: qsTr("Wi-Fi"),
+        account: qsTr("Your account"),
+        home: qsTr("Make it yours"),
+        files: qsTr("Your files"),
+        privacy: qsTr("Your privacy"),
+        windows: qsTr("Windows programs")
+    })
+    readonly property string stepId: stepIds[step - 1]
+    // What was typed on the account page, except passwords, for coming Back.
+    property var accountDraft: ({})
+
+    // The time for the drawn taskbar, as the chosen region writes it.
+    readonly property var clock: setupMode ? FirstBoot.preview : ({
+        time: new Date().toLocaleTimeString(Qt.locale(), Locale.ShortFormat),
+        shortDate: new Date().toLocaleDateString(Qt.locale(), Locale.ShortFormat)
+    })
 
     width: 1440
     height: 900
@@ -42,7 +58,7 @@ Window {
     visibility: windowed ? Window.Windowed : Window.FullScreen
     flags: windowed ? Qt.Window : (Qt.Window | Qt.FramelessWindowHint)
     color: UI.Style.lakeNavy
-    title: qsTr("Welcome to Wild OS")
+    title: qsTr("Welcome")
 
     // Nothing may close the setup session but finishing it: the session
     // ends with this window, and SDDM would only start it again.
@@ -56,7 +72,7 @@ Window {
     readonly property bool skipWifi: setupMode && FirstBoot.wifi.wiredOnline && FirstBoot.wifi.online
 
     function next() {
-        if (step < stepNames.length) {
+        if (step < stepIds.length) {
             step += setupMode && step === 1 && skipWifi ? 2 : 1;
             windowsPage = 1;
         } else {
@@ -100,7 +116,7 @@ Window {
     }
 
     function back() {
-        if (stepNames[step - 1] === qsTr("Your Windows programs") && windowsPage === 2) {
+        if (stepId === "windows" && windowsPage === 2) {
             windowsPage = 1;
         } else if (step > 1) {
             step -= setupMode && step === 3 && skipWifi ? 2 : 1;
@@ -109,7 +125,7 @@ Window {
     }
 
     // Windows mode's checks start with the welcome, so they are done (and
-    // step 7 is known to be there or not) by the time it comes.
+    // the last step is known to be there or not) by the time it comes.
     Loader {
         id: windowsMode
         source: "steps/WindowsModeProbe.qml"
@@ -134,6 +150,23 @@ Window {
             source: Setup.wallpaper
             asynchronous: true
             smooth: true
+        }
+
+        // Make it yours changes the desktop behind the sheet too. Before
+        // that page there is no taskbar here, as it would not do anything.
+        TaskbarPicture {
+            anchors.left: parent.left
+            anchors.right: parent.right
+            anchors.bottom: parent.bottom
+            leftAligned: Setup.taskbarLayout === Setup.LeftAligned
+            floating: Setup.taskbarFloating
+            time: root.clock.time
+            date: root.clock.shortDate
+            opacity: root.step >= root.stepIds.indexOf("home") + 1 ? 1 : 0
+            visible: opacity > 0
+            Behavior on opacity {
+                NumberAnimation { duration: 200 }
+            }
         }
 
         Rectangle {
@@ -205,9 +238,9 @@ Window {
             anchors.left: parent.left
             anchors.margins: 1
             width: Metrics.sidebarWidth
-            steps: root.stepNames
-            current: root.step
-            showNote: root.stepNames[root.step - 1] === qsTr("Make it feel like home")
+            title: root.setupMode ? qsTr("Set up Wild OS") : qsTr("Welcome")
+            steps: root.stepIds.map(id => ({ label: root.stepNames[id] }))
+            current: root.step - 1
             canLeave: !root.setupMode
             onLater: Setup.quit()
         }
@@ -229,8 +262,10 @@ Window {
                 directional: true
                 dx: UI.Style.travelMedium
             }
-            sourceComponent: (root.setupMode ? [regionStep, wifiStep, accountStep] : [])
-                .concat([homeStep, filesStep, privacyStep, root.windowsPage === 1 ? windowsAskStep : windowsOptionsStep])[root.step - 1]
+            sourceComponent: ({
+                region: regionStep, wifi: wifiStep, account: accountStep, home: homeStep, files: filesStep, privacy: privacyStep,
+                windows: root.windowsPage === 1 ? windowsAskStep : windowsOptionsStep
+            })[root.stepId]
         }
     }
 
@@ -252,6 +287,8 @@ Window {
     Component {
         id: accountStep
         AccountStep {
+            draft: root.accountDraft
+            onDrafted: values => root.accountDraft = values
             onNext: root.next()
             onBack: root.back()
         }
@@ -263,6 +300,8 @@ Window {
             onNext: root.next()
             onBack: root.back()
             canGoBack: root.step > 1
+            time: root.clock.time
+            date: root.clock.shortDate
         }
     }
 
@@ -277,7 +316,7 @@ Window {
     Component {
         id: privacyStep
         PrivacyStep {
-            // The last step when step 7 isn't there; its checks are still
+            // The last step when Windows programs isn't there; its checks are still
             // running if this is reached quickly, and Continue waits for them.
             last: !root.windowsStep && !(windowsMode.item && windowsMode.item.checking)
             waiting: windowsMode.item !== null && windowsMode.item.checking
@@ -286,7 +325,7 @@ Window {
         }
     }
 
-    // Step 7's pages import Windows mode's module, so they load by URL: a
+    // Windows programs' pages import Windows mode's module, so they load by URL: a
     // missing module then costs the step, never the welcome.
     Component {
         id: windowsAskStep

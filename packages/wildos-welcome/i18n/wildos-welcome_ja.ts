@@ -8,24 +8,12 @@
             <translation>アカウントの作成</translation>
         </message>
         <message>
-            <source>This account lives on this computer only. Wild OS never asks you to sign in online.</source>
-            <translation>このアカウントは、この PC のみに存在します。Wild OS がオンラインでのサインインを求めることはありません。</translation>
-        </message>
-        <message>
             <source>Creating your account.</source>
             <translation>アカウントを作成しています。</translation>
         </message>
         <message>
             <source>The hint can't contain the password itself.</source>
             <translation>ヒントにパスワード自体を含めることはできません。</translation>
-        </message>
-        <message>
-            <source>This is also the password for installing software and changing settings.</source>
-            <translation>これは、ソフトウェアのインストールや設定の変更に使うパスワードでもあります。</translation>
-        </message>
-        <message>
-            <source>Choose picture</source>
-            <translation>画像を選択</translation>
         </message>
         <message>
             <source>Your name</source>
@@ -84,18 +72,6 @@
             <translation>省略可</translation>
         </message>
         <message>
-            <source>Choose a picture</source>
-            <translation>画像を選択</translation>
-        </message>
-        <message>
-            <source>You can use one of your own photos later, in Settings &gt; Accounts.</source>
-            <translation>後で、[設定] &gt; [アカウント] から自分の写真を使えます。</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <translation>閉じる</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>戻る</translation>
         </message>
@@ -114,6 +90,50 @@
         <message>
             <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
             <translation>自動サインインの方が安全です。ここでパスワードを設定してから、設定 &gt; アカウント &gt; サインイン オプション でオンにしてください。</translation>
+        </message>
+        <message>
+            <source>It lives on this PC only. Wild OS never asks you to sign in online.</source>
+            <translation>アカウントはこの PC の中だけにあります。Wild OS がオンラインでのサインインを求めることはありません。</translation>
+        </message>
+        <message>
+            <source>You can add your own photo later in Settings, under Accounts.</source>
+            <translation>自分の写真は、後から「設定」の「アカウント」で追加できます。</translation>
+        </message>
+        <message>
+            <source>Use one password for everything</source>
+            <translation>すべてに同じパスワードを使う</translation>
+        </message>
+        <message>
+            <source>The same password unlocks the disk, signs you in and installs software.</source>
+            <translation>同じパスワードで、ディスクのロック解除、サインイン、ソフトウェアのインストールができます。</translation>
+        </message>
+        <message>
+            <source>The disk keeps its own password. You choose a second one for this account.</source>
+            <translation>ディスクのパスワードはそのままです。このアカウント用に 2 つ目のパスワードを決めます。</translation>
+        </message>
+        <message>
+            <source>Your disk password</source>
+            <translation>ディスクのパスワード</translation>
+        </message>
+        <message>
+            <source>That's right</source>
+            <translation>一致しました</translation>
+        </message>
+        <message>
+            <source>That is not the disk password yet</source>
+            <translation>まだディスク パスワードと一致していません</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>確認中</translation>
+        </message>
+        <message>
+            <source>Type it once more to use it for this account too.</source>
+            <translation>このアカウントにも使うには、もう一度入力してください。</translation>
+        </message>
+        <message>
+            <source>Also used to install software and change settings.</source>
+            <translation>ソフトウェアのインストールや設定の変更にも使います。</translation>
         </message>
     </context>
     <context>
@@ -265,36 +285,12 @@
             <translation>ファイルを移行する</translation>
         </message>
         <message>
-            <source>We found Windows on this computer. Choose what to copy into Wild OS. Nothing is removed from Windows.</source>
-            <translation>この PC で Windows が見つかりました。Wild OS にコピーするものを選んでください。Windows からは何も削除されません。</translation>
-        </message>
-        <message>
-            <source>Looking for Windows on this computer. Nothing on it will be changed.</source>
-            <translation>この PC で Windows を検索しています。Windows 側では何も変更されません。</translation>
-        </message>
-        <message>
             <source>Copy your documents, photos and music from Windows. Nothing is removed from Windows.</source>
             <translation>Windows からドキュメント、写真、音楽をコピーします。Windows からは何も削除されません。</translation>
         </message>
         <message>
-            <source>Copies in the background once you're signed in. You'll get a notification when it's done.</source>
-            <translation>サインイン後、バックグラウンドでコピーします。完了すると通知されます。</translation>
-        </message>
-        <message>
-            <source>Copying in the background. You'll get a notification when it's done.</source>
-            <translation>バックグラウンドでコピーしています。完了すると通知されます。</translation>
-        </message>
-        <message>
             <source>Working out how much there is to copy.</source>
             <translation>コピーするデータの量を確認しています。</translation>
-        </message>
-        <message>
-            <source>That's more than the %1 free on this computer. Untick something to make room.</source>
-            <translation>この PC の空き容量 %1 を超えています。チェックを外して空きを作ってください。</translation>
-        </message>
-        <message>
-            <source>Looking for Windows</source>
-            <translation>Windows を検索しています</translation>
         </message>
         <message>
             <source>Windows is locked</source>
@@ -303,10 +299,6 @@
         <message>
             <source>Windows can't be read right now</source>
             <translation>現在、Windows を読み取れません</translation>
-        </message>
-        <message>
-            <source>No Windows found</source>
-            <translation>Windows が見つかりません</translation>
         </message>
         <message>
             <source>This takes a few seconds.</source>
@@ -329,16 +321,8 @@
             <translation>計測しています</translation>
         </message>
         <message>
-            <source>Skip</source>
-            <translation>スキップ</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>戻る</translation>
-        </message>
-        <message>
-            <source>Copy and continue</source>
-            <translation>コピーして続行</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -347,6 +331,50 @@
         <message>
             <source>%1, user folder "%2"</source>
             <translation>%1、ユーザー フォルダー 「%2」</translation>
+        </message>
+        <message>
+            <source>Choose what to copy. Nothing is removed from the drive.</source>
+            <translation>コピーするものを選んでください。ドライブからは何も削除されません。</translation>
+        </message>
+        <message>
+            <source>We found Windows on this PC. Choose what to copy. Nothing is removed from Windows.</source>
+            <translation>この PC に Windows が見つかりました。コピーするものを選んでください。Windows からは何も削除されません。</translation>
+        </message>
+        <message>
+            <source>That's more than the %1 free on this computer. Turn something off to make room.</source>
+            <translation>このコンピューターの空き領域 %1 を超えています。どれかをオフにして容量を空けてください。</translation>
+        </message>
+        <message>
+            <source>Looking for drives</source>
+            <translation>ドライブを探しています</translation>
+        </message>
+        <message>
+            <source>Choose a drive</source>
+            <translation>ドライブを選ぶ</translation>
+        </message>
+        <message>
+            <source>No drive with folders on it was found. Plug one in and look again.</source>
+            <translation>フォルダーのあるドライブが見つかりませんでした。ドライブを接続して、もう一度検索してください。</translation>
+        </message>
+        <message>
+            <source>Plug it in, then pick the folders to copy.</source>
+            <translation>ドライブを接続して、コピーするフォルダーを選んでください。</translation>
+        </message>
+        <message>
+            <source>Look for drives</source>
+            <translation>ドライブを探す</translation>
+        </message>
+        <message>
+            <source>Copies in the background once you are signed in. You get a notification when it is done.</source>
+            <translation>サインインすると、バックグラウンドでコピーされます。終わったら通知でお知らせします。</translation>
+        </message>
+        <message>
+            <source>Copying in the background. You get a notification when it is done.</source>
+            <translation>バックグラウンドでコピーしています。終わったら通知でお知らせします。</translation>
+        </message>
+        <message>
+            <source>Copies in the background. You get a notification when it is done.</source>
+            <translation>バックグラウンドでコピーされます。終わったら通知でお知らせします。</translation>
         </message>
     </context>
     <context>
@@ -378,14 +406,6 @@
     </context>
     <context>
         <name>FirstRun</name>
-        <message>
-            <source>Your files weren't copied from Windows</source>
-            <translation>Windows からファイルがコピーされませんでした</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
-            <translation>Wild OS で Windows のドライブをもう一度開けませんでした。代わりにファイルでコピーしてください。Windows 側では何も変更されていません。</translation>
-        </message>
         <message>
             <source>Windows mode's background service didn't answer.</source>
             <translation>Windows モードのバックグラウンド サービスが応答しませんでした。</translation>
@@ -450,44 +470,20 @@
             <source>the download stopped.</source>
             <translation>ダウンロードが停止しました。</translation>
         </message>
+        <message>
+            <source>Your files weren't copied</source>
+            <translation>ファイルはコピーされませんでした</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open that drive again. Copy them with Files instead. Nothing on it was changed.</source>
+            <translation>Wild OS はそのドライブをもう一度開けませんでした。代わりに「ファイル」アプリでコピーしてください。ドライブの中身は何も変更されていません。</translation>
+        </message>
     </context>
     <context>
         <name>HomeStep</name>
         <message>
-            <source>Make it feel like home</source>
-            <translation>使い慣れた環境にする</translation>
-        </message>
-        <message>
-            <source>Coming from Windows? Pick the layout you're used to.</source>
-            <translation>Windows からお越しですか? 使い慣れたレイアウトを選んでください。</translation>
-        </message>
-        <message>
-            <source>Taskbar</source>
-            <translation>タスクバー</translation>
-        </message>
-        <message>
-            <source>Taskbar layout</source>
-            <translation>タスクバーのレイアウト</translation>
-        </message>
-        <message>
             <source>Centred</source>
             <translation>中央揃え</translation>
-        </message>
-        <message>
-            <source>Like Windows 11</source>
-            <translation>Windows 11 風</translation>
-        </message>
-        <message>
-            <source>Left-aligned</source>
-            <translation>左揃え</translation>
-        </message>
-        <message>
-            <source>Like Windows 10</source>
-            <translation>Windows 10 風</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
-            <translation>Wild OS でタスクバーに接続できなかったため、現在はレイアウトを変更できません。後で [設定] &gt; [個人用設定] &gt; [タスクバー] で変更できます。</translation>
         </message>
         <message>
             <source>Appearance</source>
@@ -530,10 +526,6 @@
             <translation>固定</translation>
         </message>
         <message>
-            <source>Along the edge of the screen, like Windows</source>
-            <translation>Windows のように画面の端に沿って表示</translation>
-        </message>
-        <message>
             <source>Floating</source>
             <translation>フローティング</translation>
         </message>
@@ -541,13 +533,53 @@
             <source>Rounded panels just above the edge</source>
             <translation>画面の端から少し浮いた角丸のパネル</translation>
         </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>自分好みに</translation>
+        </message>
+        <message>
+            <source>Every change shows straight away, here and on the desktop behind.</source>
+            <translation>変更はすぐに、この画面と後ろのデスクトップに反映されます。</translation>
+        </message>
+        <message>
+            <source>More of this is in Settings under Personalisation.</source>
+            <translation>ほかの項目は「設定」の「個人用設定」にあります。</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't reach the taskbar, so where its icons sit can't be changed right now. It is in Settings under Personalisation.</source>
+            <translation>Wild OS がタスクバーに接続できなかったため、今はアイコンの位置を変更できません。「設定」の「個人用設定」で変更できます。</translation>
+        </message>
+        <message>
+            <source>A preview of your desktop</source>
+            <translation>デスクトップのプレビュー</translation>
+        </message>
+        <message>
+            <source>Taskbar icons</source>
+            <translation>タスクバーのアイコン</translation>
+        </message>
+        <message>
+            <source>On the left, like Windows 10</source>
+            <translation>左側、Windows 10 と同じ</translation>
+        </message>
+        <message>
+            <source>In the middle, like Windows 11</source>
+            <translation>中央、Windows 11 と同じ</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>左</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen</source>
+            <translation>画面の端に沿って</translation>
+        </message>
+        <message>
+            <source>Light by day and dark after sunset</source>
+            <translation>昼はライト、日没後はダーク</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
-        <message>
-            <source>Region and language</source>
-            <translation>地域と言語</translation>
-        </message>
         <message>
             <source>Wi-Fi</source>
             <translation>Wi-Fi</translation>
@@ -557,28 +589,36 @@
             <translation>アカウント</translation>
         </message>
         <message>
-            <source>Make it feel like home</source>
-            <translation>使い慣れた環境にする</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>ファイルを移行する</translation>
-        </message>
-        <message>
             <source>Your privacy</source>
             <translation>プライバシー</translation>
         </message>
         <message>
-            <source>Your Windows programs</source>
+            <source>Wild OS could not finish setting up. Restart the computer to try again.</source>
+            <translation>Wild OS でセットアップを完了できませんでした。PC を再起動して、もう一度お試しください。</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>地域と時刻</translation>
+        </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>自分好みに</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>あなたのファイル</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
             <translation>Windows プログラム</translation>
         </message>
         <message>
-            <source>Welcome to Wild OS</source>
-            <translation>Wild OS へようこそ</translation>
+            <source>Welcome</source>
+            <translation>ようこそ</translation>
         </message>
         <message>
-            <source>Wild OS could not finish setting up. Restart the computer to try again.</source>
-            <translation>Wild OS でセットアップを完了できませんでした。PC を再起動して、もう一度お試しください。</translation>
+            <source>Set up Wild OS</source>
+            <translation>Wild OS のセットアップ</translation>
         </message>
     </context>
     <context>
@@ -638,16 +678,8 @@
             <translation>プライバシー</translation>
         </message>
         <message>
-            <source>Here is everything that could leave this computer, in plain English. Change any of it later in Settings.</source>
-            <translation>この PC の外に出る可能性のあるものを、すべてわかりやすく示します。後で [設定] からいつでも変更できます。</translation>
-        </message>
-        <message>
             <source>No account, no advertising ID, no tracking</source>
             <translation>アカウント不要、広告 ID なし、追跡なし</translation>
-        </message>
-        <message>
-            <source>Everything below starts off unless it is needed to keep you safe.</source>
-            <translation>以下はすべて、安全を保つために必要な場合を除き、オフの状態で始まります。</translation>
         </message>
         <message>
             <source>Check for security updates</source>
@@ -656,14 +688,6 @@
         <message>
             <source>Checks for fixes once a day. Nothing about you is sent.</source>
             <translation>1 日に 1 回、修正プログラムを確認します。あなたに関する情報は送信されません。</translation>
-        </message>
-        <message>
-            <source>On</source>
-            <translation>オン</translation>
-        </message>
-        <message>
-            <source>Off</source>
-            <translation>オフ</translation>
         </message>
         <message>
             <source>Saving your last change</source>
@@ -678,32 +702,12 @@
             <translation>クラッシュ レポートを送信する</translation>
         </message>
         <message>
-            <source>Helps fix bugs. Sent only when an app crashes, with nothing personal in it.</source>
-            <translation>不具合の修正に役立ちます。アプリがクラッシュしたときにのみ送信され、個人情報は含まれません。</translation>
-        </message>
-        <message>
             <source>The crash reporter isn't installed on this computer.</source>
             <translation>クラッシュ レポーターがこの PC にインストールされていません。</translation>
         </message>
         <message>
             <source>Location for weather and maps</source>
             <translation>天気と地図のための位置情報</translation>
-        </message>
-        <message>
-            <source>On. Apps must still ask you before using it. Choose which in Settings, Privacy and security.</source>
-            <translation>オン。アプリは、使用する前に確認する必要があります。[設定] の [プライバシーとセキュリティ] で選べます。</translation>
-        </message>
-        <message>
-            <source>Off. This computer has no location service, so no app can find out where you are.</source>
-            <translation>オフ。この PC には位置情報サービスがないため、どのアプリも現在地を把握できません。</translation>
-        </message>
-        <message>
-            <source>Search the web from Start</source>
-            <translation>スタートから Web を検索する</translation>
-        </message>
-        <message>
-            <source>Start searches this computer only. Nothing you type in Start leaves it.</source>
-            <translation>スタートはこの PC のみを検索します。スタートに入力した内容が外部に送信されることはありません。</translation>
         </message>
         <message>
             <source>Back</source>
@@ -717,29 +721,37 @@
             <source>Continue</source>
             <translation>続行</translation>
         </message>
+        <message>
+            <source>Everything that could leave this PC, in plain English. Change any of it later in Settings.</source>
+            <translation>この PC の外に出る可能性があるものすべてを、わかりやすい言葉で示します。どれも後から「設定」で変更できます。</translation>
+        </message>
+        <message>
+            <source>Signing you in.</source>
+            <translation>サインインしています。</translation>
+        </message>
+        <message>
+            <source>Only when an app crashes, with nothing personal in it.</source>
+            <translation>アプリがクラッシュしたときだけ送信され、個人的な情報は含まれません。</translation>
+        </message>
+        <message>
+            <source>Apps must still ask you before using it.</source>
+            <translation>その場合も、アプリは使用前に許可を求める必要があります。</translation>
+        </message>
+        <message>
+            <source>The location service isn't installed on this computer.</source>
+            <translation>このコンピューターには位置情報サービスがインストールされていません。</translation>
+        </message>
+        <message>
+            <source>Start searches this PC only</source>
+            <translation>スタートの検索はこの PC 内だけ</translation>
+        </message>
+        <message>
+            <source>Nothing you type in Start leaves it.</source>
+            <translation>スタートに入力した内容が外に出ることはありません。</translation>
+        </message>
     </context>
     <context>
         <name>RegionStep</name>
-        <message>
-            <source>Region and language</source>
-            <translation>地域と言語</translation>
-        </message>
-        <message>
-            <source>We picked these from the installer. Check they look right; you can change them later in Settings.</source>
-            <translation>インストーラーから取得した内容です。正しいか確認してください。後で [設定] で変更できます。</translation>
-        </message>
-        <message>
-            <source>Takes about 5 minutes. You can change everything later.</source>
-            <translation>約 5 分かかります。すべて後から変更できます。</translation>
-        </message>
-        <message>
-            <source>Display language</source>
-            <translation>表示言語</translation>
-        </message>
-        <message>
-            <source>Used for local content, like the Store and weather</source>
-            <translation>Store や天気など、地域のコンテンツに使われます</translation>
-        </message>
         <message>
             <source>Time zone</source>
             <translation>タイム ゾーン</translation>
@@ -777,20 +789,8 @@
             <translation>時刻</translation>
         </message>
         <message>
-            <source>Numbers</source>
-            <translation>数値</translation>
-        </message>
-        <message>
-            <source>Currency</source>
-            <translation>通貨</translation>
-        </message>
-        <message>
             <source>Measurements</source>
             <translation>単位</translation>
-        </message>
-        <message>
-            <source>Change formats</source>
-            <translation>形式を変更</translation>
         </message>
         <message>
             <source>Formats</source>
@@ -805,52 +805,36 @@
             <translation>続行</translation>
         </message>
         <message>
-            <source>Search languages</source>
-            <translation>言語を検索</translation>
-        </message>
-        <message>
             <source>Search by city or country</source>
             <translation>都市または国で検索</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>地域と時刻</translation>
+        </message>
+        <message>
+            <source>Picked from your language. Check they look right.</source>
+            <translation>言語に合わせて選びました。正しいか確認してください。</translation>
+        </message>
+        <message>
+            <source>About 3 minutes. You can change everything later.</source>
+            <translation>約 3 分です。すべて後から変更できます。</translation>
+        </message>
+        <message>
+            <source>Search by language or country</source>
+            <translation>言語または国で検索</translation>
+        </message>
+        <message>
+            <source>Dates, numbers, money and measurements.</source>
+            <translation>日付、数値、通貨、単位。</translation>
+        </message>
+        <message>
+            <source>Money</source>
+            <translation>金額</translation>
         </message>
     </context>
     <context>
         <name>Sidebar</name>
-        <message>
-            <source>Welcome</source>
-            <translation>ようこそ</translation>
-        </message>
-        <message>
-            <source>Make it feel like home</source>
-            <translation>使い慣れた環境にする</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>ファイルを移行する</translation>
-        </message>
-        <message>
-            <source>Your privacy</source>
-            <translation>プライバシー</translation>
-        </message>
-        <message>
-            <source>Apps to get started</source>
-            <translation>最初に入れるアプリ</translation>
-        </message>
-        <message>
-            <source>Setup steps</source>
-            <translation>セットアップの手順</translation>
-        </message>
-        <message>
-            <source>%1, done</source>
-            <translation>%1、完了</translation>
-        </message>
-        <message>
-            <source>%1, current step</source>
-            <translation>%1、現在の手順</translation>
-        </message>
-        <message>
-            <source>You can change all of this later in Settings &gt; Personalisation.</source>
-            <translation>これらはすべて、後で [設定] &gt; [個人用設定] で変更できます。</translation>
-        </message>
         <message>
             <source>Set up later</source>
             <translation>後でセットアップ</translation>
@@ -880,10 +864,6 @@
         <message>
             <source>Connect to Wi-Fi</source>
             <translation>Wi-Fi に接続</translation>
-        </message>
-        <message>
-            <source>Wild OS needs the internet to fetch security updates and set up Windows programs.</source>
-            <translation>Wild OS がセキュリティ更新プログラムを取得し、Windows プログラムをセットアップするには、インターネットが必要です。</translation>
         </message>
         <message>
             <source>You can skip this and connect later.</source>
@@ -974,10 +954,6 @@
             <translation>ネットワーク ケーブルで接続されています。</translation>
         </message>
         <message>
-            <source>Using a network cable? You are already connected.</source>
-            <translation>ネットワーク ケーブルを使っていますか? 既に接続されています。</translation>
-        </message>
-        <message>
             <source>The online service didn't answer. You can change the time zone in Settings.</source>
             <translation>オンライン サービスが応答しませんでした。タイム ゾーンは [設定] で変更できます。</translation>
         </message>
@@ -1028,6 +1004,26 @@
         <message>
             <source>That couldn't be saved. Wild OS asks again once you're signed in.</source>
             <translation>保存できませんでした。サインインした後に Wild OS がもう一度確認します。</translation>
+        </message>
+        <message>
+            <source>Wild OS uses the internet for security updates and to finish the things you chose.</source>
+            <translation>Wild OS は、セキュリティ更新プログラムの取得と、選んだ項目のセットアップを終えるためにインターネットを使います。</translation>
+        </message>
+        <message>
+            <source>Secured</source>
+            <translation>セキュリティ保護あり</translation>
+        </message>
+        <message>
+            <source>Join</source>
+            <translation>参加</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>追加</translation>
+        </message>
+        <message>
+            <source>Using a network cable? This step is skipped when you are already online.</source>
+            <translation>ネットワーク ケーブルを使っていますか? すでにオンラインの場合、この手順はスキップされます。</translation>
         </message>
     </context>
     <context>
@@ -1140,10 +1136,6 @@
             <translation>この PC の Windows は BitLocker で暗号化されているため、Wild OS ではファイルを読み取れません。代わりに、Windows から USB ドライブにコピーしてください。</translation>
         </message>
         <message>
-            <source>There's no Windows on this computer, so there's nothing to copy. If your files are on a USB drive, open Files after setup.</source>
-            <translation>この PC には Windows がないため、コピーするものがありません。ファイルが USB ドライブにある場合は、セットアップ後にファイルを開いてください。</translation>
-        </message>
-        <message>
             <source>Not found</source>
             <translation>見つかりません</translation>
         </message>
@@ -1214,6 +1206,14 @@
         <message>
             <source>Copying %1, %2. You can start using Wild OS while it runs.</source>
             <translation>%1、%2 をコピーしています。実行中も Wild OS を使い始められます。</translation>
+        </message>
+        <message>
+            <source>There is no Windows on this PC to copy from. You can copy from a USB drive or another disk.</source>
+            <translation>この PC にはコピー元の Windows がありません。USB ドライブか別のディスクからコピーできます。</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>空</translation>
         </message>
     </context>
     <context>

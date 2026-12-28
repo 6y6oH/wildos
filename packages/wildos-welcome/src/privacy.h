@@ -17,7 +17,9 @@ class Privacy : public QObject
     Q_PROPERTY(bool updateChecksAvailable READ updateChecksAvailable CONSTANT)
     Q_PROPERTY(bool crashReports READ crashReports NOTIFY changed)
     Q_PROPERTY(bool crashReportsAvailable READ crashReportsAvailable CONSTANT)
-    Q_PROPERTY(bool location READ location CONSTANT)
+    // Off until turned on, as in Settings > Privacy and security.
+    Q_PROPERTY(bool location READ location NOTIFY changed)
+    Q_PROPERTY(bool locationAvailable READ locationAvailable CONSTANT)
     Q_PROPERTY(bool webSearch READ webSearch CONSTANT)
     Q_PROPERTY(bool busy READ busy NOTIFY busyChanged)
     Q_PROPERTY(QString error READ error NOTIFY busyChanged)
@@ -30,12 +32,14 @@ public:
     bool crashReports() const;
     bool crashReportsAvailable() const;
     bool location() const;
+    bool locationAvailable() const;
     bool webSearch() const { return false; }
     bool busy() const { return m_busy; }
     QString error() const { return m_error; }
 
     Q_INVOKABLE void setUpdateChecks(bool on);
     Q_INVOKABLE void setCrashReports(bool on);
+    Q_INVOKABLE void setLocation(bool on);
 
     // In the setup session (Setup::planning) the system-wide update timers
     // change at once; what belongs to the new account is kept for apply.
@@ -52,6 +56,7 @@ private:
 
     bool m_updateChecks = true;
     bool m_plannedCrashReports = false;
+    bool m_plannedLocation = false;
     bool m_busy = false;
     QString m_error;
 };

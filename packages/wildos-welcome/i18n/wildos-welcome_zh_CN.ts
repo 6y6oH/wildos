@@ -8,24 +8,12 @@
             <translation>创建你的账户</translation>
         </message>
         <message>
-            <source>This account lives on this computer only. Wild OS never asks you to sign in online.</source>
-            <translation>此账户仅存在于这台电脑上。Wild OS 绝不会要求你在线登录。</translation>
-        </message>
-        <message>
             <source>Creating your account.</source>
             <translation>正在创建你的账户。</translation>
         </message>
         <message>
             <source>The hint can't contain the password itself.</source>
             <translation>提示不能包含密码本身。</translation>
-        </message>
-        <message>
-            <source>This is also the password for installing software and changing settings.</source>
-            <translation>这也是用于安装软件和更改设置的密码。</translation>
-        </message>
-        <message>
-            <source>Choose picture</source>
-            <translation>选择图片</translation>
         </message>
         <message>
             <source>Your name</source>
@@ -84,18 +72,6 @@
             <translation>可选</translation>
         </message>
         <message>
-            <source>Choose a picture</source>
-            <translation>选择图片</translation>
-        </message>
-        <message>
-            <source>You can use one of your own photos later, in Settings &gt; Accounts.</source>
-            <translation>你以后可以在“设置 &gt; 账户”中使用自己的照片。</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <translation>关闭</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>返回</translation>
         </message>
@@ -114,6 +90,50 @@
         <message>
             <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
             <translation>自动登录更安全。请在此处设置密码，然后在“设置 &gt; 账户 &gt; 登录选项”中打开自动登录。</translation>
+        </message>
+        <message>
+            <source>It lives on this PC only. Wild OS never asks you to sign in online.</source>
+            <translation>账户只保存在这台电脑上。Wild OS 从不要求你在线登录。</translation>
+        </message>
+        <message>
+            <source>You can add your own photo later in Settings, under Accounts.</source>
+            <translation>以后可以在“设置”的“账户”中添加自己的照片。</translation>
+        </message>
+        <message>
+            <source>Use one password for everything</source>
+            <translation>所有地方使用同一个密码</translation>
+        </message>
+        <message>
+            <source>The same password unlocks the disk, signs you in and installs software.</source>
+            <translation>用同一个密码解锁磁盘、登录和安装软件。</translation>
+        </message>
+        <message>
+            <source>The disk keeps its own password. You choose a second one for this account.</source>
+            <translation>磁盘保留自己的密码。你需要为此账户另选一个密码。</translation>
+        </message>
+        <message>
+            <source>Your disk password</source>
+            <translation>你的磁盘密码</translation>
+        </message>
+        <message>
+            <source>That's right</source>
+            <translation>正确</translation>
+        </message>
+        <message>
+            <source>That is not the disk password yet</source>
+            <translation>与磁盘密码还不一致</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>正在检查</translation>
+        </message>
+        <message>
+            <source>Type it once more to use it for this account too.</source>
+            <translation>再输入一次，即可将它也用于此账户。</translation>
+        </message>
+        <message>
+            <source>Also used to install software and change settings.</source>
+            <translation>也用于安装软件和更改设置。</translation>
         </message>
     </context>
     <context>
@@ -265,36 +285,12 @@
             <translation>带来你的文件</translation>
         </message>
         <message>
-            <source>We found Windows on this computer. Choose what to copy into Wild OS. Nothing is removed from Windows.</source>
-            <translation>我们在此电脑上找到了 Windows。请选择要复制到 Wild OS 的内容。不会从 Windows 中删除任何内容。</translation>
-        </message>
-        <message>
-            <source>Looking for Windows on this computer. Nothing on it will be changed.</source>
-            <translation>正在此电脑上查找 Windows。不会更改其中的任何内容。</translation>
-        </message>
-        <message>
             <source>Copy your documents, photos and music from Windows. Nothing is removed from Windows.</source>
             <translation>从 Windows 复制你的文档、照片和音乐。不会从 Windows 中删除任何内容。</translation>
         </message>
         <message>
-            <source>Copies in the background once you're signed in. You'll get a notification when it's done.</source>
-            <translation>登录后在后台复制。完成时你会收到通知。</translation>
-        </message>
-        <message>
-            <source>Copying in the background. You'll get a notification when it's done.</source>
-            <translation>正在后台复制。完成时你会收到通知。</translation>
-        </message>
-        <message>
             <source>Working out how much there is to copy.</source>
             <translation>正在计算需要复制的大小。</translation>
-        </message>
-        <message>
-            <source>That's more than the %1 free on this computer. Untick something to make room.</source>
-            <translation>这超过了此电脑上的 %1 可用空间。请取消勾选一些内容以腾出空间。</translation>
-        </message>
-        <message>
-            <source>Looking for Windows</source>
-            <translation>正在查找 Windows</translation>
         </message>
         <message>
             <source>Windows is locked</source>
@@ -303,10 +299,6 @@
         <message>
             <source>Windows can't be read right now</source>
             <translation>目前无法读取 Windows</translation>
-        </message>
-        <message>
-            <source>No Windows found</source>
-            <translation>未找到 Windows</translation>
         </message>
         <message>
             <source>This takes a few seconds.</source>
@@ -329,16 +321,8 @@
             <translation>正在测量</translation>
         </message>
         <message>
-            <source>Skip</source>
-            <translation>跳过</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>返回</translation>
-        </message>
-        <message>
-            <source>Copy and continue</source>
-            <translation>复制并继续</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -347,6 +331,50 @@
         <message>
             <source>%1, user folder "%2"</source>
             <translation>%1，用户文件夹“%2”</translation>
+        </message>
+        <message>
+            <source>Choose what to copy. Nothing is removed from the drive.</source>
+            <translation>选择要复制的内容。不会从驱动器中删除任何内容。</translation>
+        </message>
+        <message>
+            <source>We found Windows on this PC. Choose what to copy. Nothing is removed from Windows.</source>
+            <translation>我们在这台电脑上找到了 Windows。选择要复制的内容。不会从 Windows 中删除任何内容。</translation>
+        </message>
+        <message>
+            <source>That's more than the %1 free on this computer. Turn something off to make room.</source>
+            <translation>超出了这台电脑的 %1 可用空间。请关闭某些项以腾出空间。</translation>
+        </message>
+        <message>
+            <source>Looking for drives</source>
+            <translation>正在查找驱动器</translation>
+        </message>
+        <message>
+            <source>Choose a drive</source>
+            <translation>选择驱动器</translation>
+        </message>
+        <message>
+            <source>No drive with folders on it was found. Plug one in and look again.</source>
+            <translation>未找到包含文件夹的驱动器。请插入一个，然后重新查找。</translation>
+        </message>
+        <message>
+            <source>Plug it in, then pick the folders to copy.</source>
+            <translation>插入驱动器，然后选择要复制的文件夹。</translation>
+        </message>
+        <message>
+            <source>Look for drives</source>
+            <translation>查找驱动器</translation>
+        </message>
+        <message>
+            <source>Copies in the background once you are signed in. You get a notification when it is done.</source>
+            <translation>登录后会在后台复制。完成后你会收到通知。</translation>
+        </message>
+        <message>
+            <source>Copying in the background. You get a notification when it is done.</source>
+            <translation>正在后台复制。完成后你会收到通知。</translation>
+        </message>
+        <message>
+            <source>Copies in the background. You get a notification when it is done.</source>
+            <translation>将在后台复制。完成后你会收到通知。</translation>
         </message>
     </context>
     <context>
@@ -378,14 +406,6 @@
     </context>
     <context>
         <name>FirstRun</name>
-        <message>
-            <source>Your files weren't copied from Windows</source>
-            <translation>你的文件未从 Windows 复制</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
-            <translation>Wild OS 无法再次打开 Windows 驱动器。请改用“文件”进行复制；Windows 上没有任何更改。</translation>
-        </message>
         <message>
             <source>Windows mode's background service didn't answer.</source>
             <translation>Windows 模式的后台服务没有响应。</translation>
@@ -450,44 +470,20 @@
             <source>the download stopped.</source>
             <translation>下载已停止。</translation>
         </message>
+        <message>
+            <source>Your files weren't copied</source>
+            <translation>你的文件未复制</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open that drive again. Copy them with Files instead. Nothing on it was changed.</source>
+            <translation>Wild OS 无法再次打开该驱动器。请改用“文件”应用进行复制。驱动器上的内容没有任何更改。</translation>
+        </message>
     </context>
     <context>
         <name>HomeStep</name>
         <message>
-            <source>Make it feel like home</source>
-            <translation>让它像家一样</translation>
-        </message>
-        <message>
-            <source>Coming from Windows? Pick the layout you're used to.</source>
-            <translation>来自 Windows？请选择你习惯的布局。</translation>
-        </message>
-        <message>
-            <source>Taskbar</source>
-            <translation>任务栏</translation>
-        </message>
-        <message>
-            <source>Taskbar layout</source>
-            <translation>任务栏布局</translation>
-        </message>
-        <message>
             <source>Centred</source>
             <translation>居中</translation>
-        </message>
-        <message>
-            <source>Like Windows 11</source>
-            <translation>类似 Windows 11</translation>
-        </message>
-        <message>
-            <source>Left-aligned</source>
-            <translation>左对齐</translation>
-        </message>
-        <message>
-            <source>Like Windows 10</source>
-            <translation>类似 Windows 10</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
-            <translation>Wild OS 无法连接到任务栏，因此目前无法更改其布局。你可以稍后在“设置 &gt; 个性化 &gt; 任务栏”中更改。</translation>
         </message>
         <message>
             <source>Appearance</source>
@@ -530,10 +526,6 @@
             <translation>停靠</translation>
         </message>
         <message>
-            <source>Along the edge of the screen, like Windows</source>
-            <translation>沿屏幕边缘显示，与 Windows 一样</translation>
-        </message>
-        <message>
             <source>Floating</source>
             <translation>浮动</translation>
         </message>
@@ -541,13 +533,53 @@
             <source>Rounded panels just above the edge</source>
             <translation>略高于屏幕边缘的圆角面板</translation>
         </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>个性化设置</translation>
+        </message>
+        <message>
+            <source>Every change shows straight away, here and on the desktop behind.</source>
+            <translation>每项更改都会立即显示在这里和后面的桌面上。</translation>
+        </message>
+        <message>
+            <source>More of this is in Settings under Personalisation.</source>
+            <translation>更多选项位于“设置”的“个性化”中。</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't reach the taskbar, so where its icons sit can't be changed right now. It is in Settings under Personalisation.</source>
+            <translation>Wild OS 无法连接到任务栏，因此目前无法更改图标的位置。你可以在“设置”的“个性化”中更改。</translation>
+        </message>
+        <message>
+            <source>A preview of your desktop</source>
+            <translation>桌面预览</translation>
+        </message>
+        <message>
+            <source>Taskbar icons</source>
+            <translation>任务栏图标</translation>
+        </message>
+        <message>
+            <source>On the left, like Windows 10</source>
+            <translation>靠左，类似 Windows 10</translation>
+        </message>
+        <message>
+            <source>In the middle, like Windows 11</source>
+            <translation>居中，类似 Windows 11</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>左侧</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen</source>
+            <translation>沿屏幕边缘</translation>
+        </message>
+        <message>
+            <source>Light by day and dark after sunset</source>
+            <translation>白天浅色，日落后深色</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
-        <message>
-            <source>Region and language</source>
-            <translation>区域和语言</translation>
-        </message>
         <message>
             <source>Wi-Fi</source>
             <translation>Wi-Fi</translation>
@@ -557,28 +589,36 @@
             <translation>你的账户</translation>
         </message>
         <message>
-            <source>Make it feel like home</source>
-            <translation>让它像家一样</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>带来你的文件</translation>
-        </message>
-        <message>
             <source>Your privacy</source>
             <translation>你的隐私</translation>
         </message>
         <message>
-            <source>Your Windows programs</source>
-            <translation>你的 Windows 程序</translation>
-        </message>
-        <message>
-            <source>Welcome to Wild OS</source>
-            <translation>欢迎使用 Wild OS</translation>
-        </message>
-        <message>
             <source>Wild OS could not finish setting up. Restart the computer to try again.</source>
             <translation>Wild OS 无法完成设置。请重启电脑后重试。</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>区域和时间</translation>
+        </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>个性化设置</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>你的文件</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows 程序</translation>
+        </message>
+        <message>
+            <source>Welcome</source>
+            <translation>欢迎</translation>
+        </message>
+        <message>
+            <source>Set up Wild OS</source>
+            <translation>设置 Wild OS</translation>
         </message>
     </context>
     <context>
@@ -638,16 +678,8 @@
             <translation>你的隐私</translation>
         </message>
         <message>
-            <source>Here is everything that could leave this computer, in plain English. Change any of it later in Settings.</source>
-            <translation>以下用通俗的语言列出了所有可能离开此电脑的内容。你可以稍后在“设置”中更改其中任何一项。</translation>
-        </message>
-        <message>
             <source>No account, no advertising ID, no tracking</source>
             <translation>无需账户，无广告 ID，无跟踪</translation>
-        </message>
-        <message>
-            <source>Everything below starts off unless it is needed to keep you safe.</source>
-            <translation>除非为了保护你的安全所必需，否则下面的所有内容一开始都处于关闭状态。</translation>
         </message>
         <message>
             <source>Check for security updates</source>
@@ -656,14 +688,6 @@
         <message>
             <source>Checks for fixes once a day. Nothing about you is sent.</source>
             <translation>每天检查一次修复程序。不会发送任何有关你的信息。</translation>
-        </message>
-        <message>
-            <source>On</source>
-            <translation>开</translation>
-        </message>
-        <message>
-            <source>Off</source>
-            <translation>关</translation>
         </message>
         <message>
             <source>Saving your last change</source>
@@ -678,32 +702,12 @@
             <translation>发送崩溃报告</translation>
         </message>
         <message>
-            <source>Helps fix bugs. Sent only when an app crashes, with nothing personal in it.</source>
-            <translation>有助于修复错误。仅在应用崩溃时发送，其中不含任何个人信息。</translation>
-        </message>
-        <message>
             <source>The crash reporter isn't installed on this computer.</source>
             <translation>此电脑上未安装崩溃报告程序。</translation>
         </message>
         <message>
             <source>Location for weather and maps</source>
             <translation>用于天气和地图的位置</translation>
-        </message>
-        <message>
-            <source>On. Apps must still ask you before using it. Choose which in Settings, Privacy and security.</source>
-            <translation>已开启。应用在使用前仍必须征求你的同意。请在“设置 &gt; 隐私和安全性”中选择具体应用。</translation>
-        </message>
-        <message>
-            <source>Off. This computer has no location service, so no app can find out where you are.</source>
-            <translation>已关闭。此电脑没有位置服务，因此没有应用可以得知你的位置。</translation>
-        </message>
-        <message>
-            <source>Search the web from Start</source>
-            <translation>从“开始”搜索 Web</translation>
-        </message>
-        <message>
-            <source>Start searches this computer only. Nothing you type in Start leaves it.</source>
-            <translation>“开始”只搜索这台电脑。你在“开始”中输入的任何内容都不会离开它。</translation>
         </message>
         <message>
             <source>Back</source>
@@ -717,29 +721,37 @@
             <source>Continue</source>
             <translation>继续</translation>
         </message>
+        <message>
+            <source>Everything that could leave this PC, in plain English. Change any of it later in Settings.</source>
+            <translation>用通俗易懂的话说明所有可能离开这台电脑的内容。以后可以在“设置”中更改任何一项。</translation>
+        </message>
+        <message>
+            <source>Signing you in.</source>
+            <translation>正在让你登录。</translation>
+        </message>
+        <message>
+            <source>Only when an app crashes, with nothing personal in it.</source>
+            <translation>仅在应用崩溃时发送，不含任何个人信息。</translation>
+        </message>
+        <message>
+            <source>Apps must still ask you before using it.</source>
+            <translation>应用在使用前仍必须征得你的同意。</translation>
+        </message>
+        <message>
+            <source>The location service isn't installed on this computer.</source>
+            <translation>这台电脑上未安装定位服务。</translation>
+        </message>
+        <message>
+            <source>Start searches this PC only</source>
+            <translation>“开始”仅搜索这台电脑</translation>
+        </message>
+        <message>
+            <source>Nothing you type in Start leaves it.</source>
+            <translation>你在“开始”中输入的任何内容都不会离开这台电脑。</translation>
+        </message>
     </context>
     <context>
         <name>RegionStep</name>
-        <message>
-            <source>Region and language</source>
-            <translation>区域和语言</translation>
-        </message>
-        <message>
-            <source>We picked these from the installer. Check they look right; you can change them later in Settings.</source>
-            <translation>我们根据安装程序选择了这些。请检查它们是否正确；你可以稍后在“设置”中更改。</translation>
-        </message>
-        <message>
-            <source>Takes about 5 minutes. You can change everything later.</source>
-            <translation>大约需要 5 分钟。你可以稍后更改所有内容。</translation>
-        </message>
-        <message>
-            <source>Display language</source>
-            <translation>显示语言</translation>
-        </message>
-        <message>
-            <source>Used for local content, like the Store and weather</source>
-            <translation>用于本地内容，例如 Store 和天气</translation>
-        </message>
         <message>
             <source>Time zone</source>
             <translation>时区</translation>
@@ -777,20 +789,8 @@
             <translation>时间</translation>
         </message>
         <message>
-            <source>Numbers</source>
-            <translation>数字</translation>
-        </message>
-        <message>
-            <source>Currency</source>
-            <translation>货币</translation>
-        </message>
-        <message>
             <source>Measurements</source>
             <translation>度量单位</translation>
-        </message>
-        <message>
-            <source>Change formats</source>
-            <translation>更改格式</translation>
         </message>
         <message>
             <source>Formats</source>
@@ -805,52 +805,36 @@
             <translation>继续</translation>
         </message>
         <message>
-            <source>Search languages</source>
-            <translation>搜索语言</translation>
-        </message>
-        <message>
             <source>Search by city or country</source>
             <translation>按城市或国家/地区搜索</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>区域和时间</translation>
+        </message>
+        <message>
+            <source>Picked from your language. Check they look right.</source>
+            <translation>根据你的语言选择。请检查是否正确。</translation>
+        </message>
+        <message>
+            <source>About 3 minutes. You can change everything later.</source>
+            <translation>大约 3 分钟。以后可以更改所有内容。</translation>
+        </message>
+        <message>
+            <source>Search by language or country</source>
+            <translation>按语言或国家/地区搜索</translation>
+        </message>
+        <message>
+            <source>Dates, numbers, money and measurements.</source>
+            <translation>日期、数字、货币和度量单位。</translation>
+        </message>
+        <message>
+            <source>Money</source>
+            <translation>货币</translation>
         </message>
     </context>
     <context>
         <name>Sidebar</name>
-        <message>
-            <source>Welcome</source>
-            <translation>欢迎</translation>
-        </message>
-        <message>
-            <source>Make it feel like home</source>
-            <translation>让它像家一样</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>带来你的文件</translation>
-        </message>
-        <message>
-            <source>Your privacy</source>
-            <translation>你的隐私</translation>
-        </message>
-        <message>
-            <source>Apps to get started</source>
-            <translation>入门应用</translation>
-        </message>
-        <message>
-            <source>Setup steps</source>
-            <translation>设置步骤</translation>
-        </message>
-        <message>
-            <source>%1, done</source>
-            <translation>%1，已完成</translation>
-        </message>
-        <message>
-            <source>%1, current step</source>
-            <translation>%1，当前步骤</translation>
-        </message>
-        <message>
-            <source>You can change all of this later in Settings &gt; Personalisation.</source>
-            <translation>你可以稍后在“设置 &gt; 个性化”中更改所有这些内容。</translation>
-        </message>
         <message>
             <source>Set up later</source>
             <translation>稍后设置</translation>
@@ -880,10 +864,6 @@
         <message>
             <source>Connect to Wi-Fi</source>
             <translation>连接到 Wi-Fi</translation>
-        </message>
-        <message>
-            <source>Wild OS needs the internet to fetch security updates and set up Windows programs.</source>
-            <translation>Wild OS 需要 Internet 来获取安全更新并设置 Windows 程序。</translation>
         </message>
         <message>
             <source>You can skip this and connect later.</source>
@@ -974,10 +954,6 @@
             <translation>你已通过网线连接。</translation>
         </message>
         <message>
-            <source>Using a network cable? You are already connected.</source>
-            <translation>使用网线？你已经连接。</translation>
-        </message>
-        <message>
             <source>The online service didn't answer. You can change the time zone in Settings.</source>
             <translation>在线服务没有响应。你可以在“设置”中更改时区。</translation>
         </message>
@@ -1028,6 +1004,26 @@
         <message>
             <source>That couldn't be saved. Wild OS asks again once you're signed in.</source>
             <translation>无法保存。你登录后，Wild OS 会再次询问。</translation>
+        </message>
+        <message>
+            <source>Wild OS uses the internet for security updates and to finish the things you chose.</source>
+            <translation>Wild OS 使用 Internet 获取安全更新，并完成你所选内容的设置。</translation>
+        </message>
+        <message>
+            <source>Secured</source>
+            <translation>安全</translation>
+        </message>
+        <message>
+            <source>Join</source>
+            <translation>加入</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>添加</translation>
+        </message>
+        <message>
+            <source>Using a network cable? This step is skipped when you are already online.</source>
+            <translation>正在使用网线？如果你已联网，会跳过此步骤。</translation>
         </message>
     </context>
     <context>
@@ -1140,10 +1136,6 @@
             <translation>此电脑上的 Windows 已使用 BitLocker 加密，因此 Wild OS 无法从中读取你的文件。请改为在 Windows 中将它们复制到 U 盘。</translation>
         </message>
         <message>
-            <source>There's no Windows on this computer, so there's nothing to copy. If your files are on a USB drive, open Files after setup.</source>
-            <translation>此电脑上没有 Windows，因此没有可复制的内容。如果你的文件在 U 盘上，请在设置完成后打开“文件”。</translation>
-        </message>
-        <message>
             <source>Not found</source>
             <translation>未找到</translation>
         </message>
@@ -1214,6 +1206,14 @@
         <message>
             <source>Copying %1, %2. You can start using Wild OS while it runs.</source>
             <translation>正在复制 %1，%2。运行期间你可以开始使用 Wild OS。</translation>
+        </message>
+        <message>
+            <source>There is no Windows on this PC to copy from. You can copy from a USB drive or another disk.</source>
+            <translation>这台电脑上没有可供复制的 Windows。你可以从 U 盘或其他磁盘复制。</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>空</translation>
         </message>
     </context>
     <context>

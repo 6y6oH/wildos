@@ -8,24 +8,12 @@
             <translation>Vytvorte si účet</translation>
         </message>
         <message>
-            <source>This account lives on this computer only. Wild OS never asks you to sign in online.</source>
-            <translation>Tento účet existuje iba v tomto počítači. Wild OS vás nikdy nežiada o prihlásenie online.</translation>
-        </message>
-        <message>
             <source>Creating your account.</source>
             <translation>Vytvára sa váš účet.</translation>
         </message>
         <message>
             <source>The hint can't contain the password itself.</source>
             <translation>Pomôcka nemôže obsahovať samotné heslo.</translation>
-        </message>
-        <message>
-            <source>This is also the password for installing software and changing settings.</source>
-            <translation>Je to aj heslo na inštaláciu softvéru a zmenu nastavení.</translation>
-        </message>
-        <message>
-            <source>Choose picture</source>
-            <translation>Vybrať obrázok</translation>
         </message>
         <message>
             <source>Your name</source>
@@ -84,18 +72,6 @@
             <translation>Nepovinné</translation>
         </message>
         <message>
-            <source>Choose a picture</source>
-            <translation>Vybrať obrázok</translation>
-        </message>
-        <message>
-            <source>You can use one of your own photos later, in Settings &gt; Accounts.</source>
-            <translation>Neskôr môžete použiť niektorú zo svojich fotografií v časti Nastavenia &gt; Účty.</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <translation>Zavrieť</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>Späť</translation>
         </message>
@@ -114,6 +90,50 @@
         <message>
             <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
             <translation>Automatické prihlásenie je bezpečnejšie. Nastavte tu heslo a potom ho zapnite v časti Nastavenia &gt; Účty &gt; Možnosti prihlásenia.</translation>
+        </message>
+        <message>
+            <source>It lives on this PC only. Wild OS never asks you to sign in online.</source>
+            <translation>Existuje iba v tomto počítači. Wild OS od vás nikdy nechce online prihlásenie.</translation>
+        </message>
+        <message>
+            <source>You can add your own photo later in Settings, under Accounts.</source>
+            <translation>Vlastnú fotku môžete pridať neskôr v Nastaveniach v časti Účty.</translation>
+        </message>
+        <message>
+            <source>Use one password for everything</source>
+            <translation>Používať jedno heslo na všetko</translation>
+        </message>
+        <message>
+            <source>The same password unlocks the disk, signs you in and installs software.</source>
+            <translation>Rovnaké heslo odomkne disk, prihlási vás a slúži na inštaláciu softvéru.</translation>
+        </message>
+        <message>
+            <source>The disk keeps its own password. You choose a second one for this account.</source>
+            <translation>Disk si ponechá vlastné heslo. Pre tento účet zvolíte druhé.</translation>
+        </message>
+        <message>
+            <source>Your disk password</source>
+            <translation>Vaše heslo disku</translation>
+        </message>
+        <message>
+            <source>That's right</source>
+            <translation>Súhlasí</translation>
+        </message>
+        <message>
+            <source>That is not the disk password yet</source>
+            <translation>Toto zatiaľ nie je heslo disku</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Kontroluje sa</translation>
+        </message>
+        <message>
+            <source>Type it once more to use it for this account too.</source>
+            <translation>Zadajte ho ešte raz, aby platilo aj pre tento účet.</translation>
+        </message>
+        <message>
+            <source>Also used to install software and change settings.</source>
+            <translation>Slúži aj na inštaláciu softvéru a zmenu nastavení.</translation>
         </message>
     </context>
     <context>
@@ -265,36 +285,12 @@
             <translation>Preneste svoje súbory</translation>
         </message>
         <message>
-            <source>We found Windows on this computer. Choose what to copy into Wild OS. Nothing is removed from Windows.</source>
-            <translation>V tomto počítači sme našli Windows. Vyberte, čo sa má skopírovať do Wild OS. Z Windows sa nič neodstráni.</translation>
-        </message>
-        <message>
-            <source>Looking for Windows on this computer. Nothing on it will be changed.</source>
-            <translation>Hľadá sa Windows v tomto počítači. Nič v ňom sa nezmení.</translation>
-        </message>
-        <message>
             <source>Copy your documents, photos and music from Windows. Nothing is removed from Windows.</source>
             <translation>Skopírujte svoje dokumenty, fotografie a hudbu z Windows. Z Windows sa nič neodstráni.</translation>
         </message>
         <message>
-            <source>Copies in the background once you're signed in. You'll get a notification when it's done.</source>
-            <translation>Kopíruje sa na pozadí po vašom prihlásení. Po dokončení dostanete oznámenie.</translation>
-        </message>
-        <message>
-            <source>Copying in the background. You'll get a notification when it's done.</source>
-            <translation>Kopíruje sa na pozadí. Po dokončení dostanete oznámenie.</translation>
-        </message>
-        <message>
             <source>Working out how much there is to copy.</source>
             <translation>Zisťuje sa, koľko sa toho má kopírovať.</translation>
-        </message>
-        <message>
-            <source>That's more than the %1 free on this computer. Untick something to make room.</source>
-            <translation>To je viac ako %1 voľného miesta v tomto počítači. Zrušte začiarknutie niečoho, aby sa uvoľnilo miesto.</translation>
-        </message>
-        <message>
-            <source>Looking for Windows</source>
-            <translation>Hľadá sa Windows</translation>
         </message>
         <message>
             <source>Windows is locked</source>
@@ -303,10 +299,6 @@
         <message>
             <source>Windows can't be read right now</source>
             <translation>Windows sa momentálne nedá prečítať</translation>
-        </message>
-        <message>
-            <source>No Windows found</source>
-            <translation>Windows sa nenašiel</translation>
         </message>
         <message>
             <source>This takes a few seconds.</source>
@@ -329,16 +321,8 @@
             <translation>Meria sa</translation>
         </message>
         <message>
-            <source>Skip</source>
-            <translation>Preskočiť</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>Späť</translation>
-        </message>
-        <message>
-            <source>Copy and continue</source>
-            <translation>Kopírovať a pokračovať</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -347,6 +331,50 @@
         <message>
             <source>%1, user folder "%2"</source>
             <translation>%1, používateľský priečinok „%2“</translation>
+        </message>
+        <message>
+            <source>Choose what to copy. Nothing is removed from the drive.</source>
+            <translation>Vyberte, čo chcete skopírovať. Z disku sa nič neodstráni.</translation>
+        </message>
+        <message>
+            <source>We found Windows on this PC. Choose what to copy. Nothing is removed from Windows.</source>
+            <translation>V tomto počítači sme našli Windows. Vyberte, čo chcete skopírovať. Z Windows sa nič neodstráni.</translation>
+        </message>
+        <message>
+            <source>That's more than the %1 free on this computer. Turn something off to make room.</source>
+            <translation>To je viac než %1 voľného miesta v tomto počítači. Niečo vypnite, aby sa uvoľnilo miesto.</translation>
+        </message>
+        <message>
+            <source>Looking for drives</source>
+            <translation>Hľadajú sa disky</translation>
+        </message>
+        <message>
+            <source>Choose a drive</source>
+            <translation>Vyberte disk</translation>
+        </message>
+        <message>
+            <source>No drive with folders on it was found. Plug one in and look again.</source>
+            <translation>Nenašiel sa žiadny disk s priečinkami. Pripojte ho a hľadajte znova.</translation>
+        </message>
+        <message>
+            <source>Plug it in, then pick the folders to copy.</source>
+            <translation>Pripojte ho a vyberte priečinky, ktoré chcete skopírovať.</translation>
+        </message>
+        <message>
+            <source>Look for drives</source>
+            <translation>Hľadať disky</translation>
+        </message>
+        <message>
+            <source>Copies in the background once you are signed in. You get a notification when it is done.</source>
+            <translation>Skopíruje sa na pozadí, keď sa prihlásite. Po dokončení dostanete oznámenie.</translation>
+        </message>
+        <message>
+            <source>Copying in the background. You get a notification when it is done.</source>
+            <translation>Kopíruje sa na pozadí. Po dokončení dostanete oznámenie.</translation>
+        </message>
+        <message>
+            <source>Copies in the background. You get a notification when it is done.</source>
+            <translation>Kopírovanie prebieha na pozadí. Po dokončení dostanete oznámenie.</translation>
         </message>
     </context>
     <context>
@@ -378,14 +406,6 @@
     </context>
     <context>
         <name>FirstRun</name>
-        <message>
-            <source>Your files weren't copied from Windows</source>
-            <translation>Vaše súbory sa z Windows neskopírovali</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
-            <translation>Wild OS nemohol znova otvoriť disk Windows. Skopírujte ich pomocou aplikácie Súbory. Vo Windows sa nič nezmenilo.</translation>
-        </message>
         <message>
             <source>Windows mode's background service didn't answer.</source>
             <translation>Služba režimu Windows na pozadí neodpovedala.</translation>
@@ -450,44 +470,20 @@
             <source>the download stopped.</source>
             <translation>preberanie sa zastavilo.</translation>
         </message>
+        <message>
+            <source>Your files weren't copied</source>
+            <translation>Vaše súbory sa neskopírovali</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open that drive again. Copy them with Files instead. Nothing on it was changed.</source>
+            <translation>Wild OS nemohol disk znova otvoriť. Skopírujte súbory pomocou aplikácie Súbory. Na disku sa nič nezmenilo.</translation>
+        </message>
     </context>
     <context>
         <name>HomeStep</name>
         <message>
-            <source>Make it feel like home</source>
-            <translation>Nech sa cítite ako doma</translation>
-        </message>
-        <message>
-            <source>Coming from Windows? Pick the layout you're used to.</source>
-            <translation>Prichádzate z Windows? Vyberte rozloženie, na ktoré ste zvyknutí.</translation>
-        </message>
-        <message>
-            <source>Taskbar</source>
-            <translation>Panel úloh</translation>
-        </message>
-        <message>
-            <source>Taskbar layout</source>
-            <translation>Rozloženie panela úloh</translation>
-        </message>
-        <message>
             <source>Centred</source>
             <translation>Na stred</translation>
-        </message>
-        <message>
-            <source>Like Windows 11</source>
-            <translation>Ako Windows 11</translation>
-        </message>
-        <message>
-            <source>Left-aligned</source>
-            <translation>Zarovnané vľavo</translation>
-        </message>
-        <message>
-            <source>Like Windows 10</source>
-            <translation>Ako Windows 10</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
-            <translation>Wild OS nemohol dosiahnuť panel úloh, takže jeho rozloženie sa momentálne nedá zmeniť. Môžete ho zmeniť neskôr v časti Nastavenia &gt; Prispôsobenie &gt; Panel úloh.</translation>
         </message>
         <message>
             <source>Appearance</source>
@@ -530,10 +526,6 @@
             <translation>Ukotvený</translation>
         </message>
         <message>
-            <source>Along the edge of the screen, like Windows</source>
-            <translation>Pozdĺž okraja obrazovky, ako vo Windows</translation>
-        </message>
-        <message>
             <source>Floating</source>
             <translation>Plávajúci</translation>
         </message>
@@ -541,13 +533,53 @@
             <source>Rounded panels just above the edge</source>
             <translation>Zaoblené panely tesne nad okrajom</translation>
         </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>Prispôsobte si ho</translation>
+        </message>
+        <message>
+            <source>Every change shows straight away, here and on the desktop behind.</source>
+            <translation>Každá zmena sa prejaví hneď, tu aj na pracovnej ploche v pozadí.</translation>
+        </message>
+        <message>
+            <source>More of this is in Settings under Personalisation.</source>
+            <translation>Ďalšie možnosti nájdete v Nastaveniach v časti Prispôsobenie.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't reach the taskbar, so where its icons sit can't be changed right now. It is in Settings under Personalisation.</source>
+            <translation>Wild OS sa nemohol spojiť s panelom úloh, takže umiestnenie jeho ikon sa teraz nedá zmeniť. Nájdete ho v Nastaveniach v časti Prispôsobenie.</translation>
+        </message>
+        <message>
+            <source>A preview of your desktop</source>
+            <translation>Ukážka vašej pracovnej plochy</translation>
+        </message>
+        <message>
+            <source>Taskbar icons</source>
+            <translation>Ikony panela úloh</translation>
+        </message>
+        <message>
+            <source>On the left, like Windows 10</source>
+            <translation>Vľavo, ako vo Windows 10</translation>
+        </message>
+        <message>
+            <source>In the middle, like Windows 11</source>
+            <translation>V strede, ako vo Windows 11</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>Vľavo</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen</source>
+            <translation>Pozdĺž okraja obrazovky</translation>
+        </message>
+        <message>
+            <source>Light by day and dark after sunset</source>
+            <translation>Cez deň svetlý, po západe slnka tmavý</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
-        <message>
-            <source>Region and language</source>
-            <translation>Oblasť a jazyk</translation>
-        </message>
         <message>
             <source>Wi-Fi</source>
             <translation>Wi-Fi</translation>
@@ -557,28 +589,36 @@
             <translation>Váš účet</translation>
         </message>
         <message>
-            <source>Make it feel like home</source>
-            <translation>Nech sa cítite ako doma</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>Preneste svoje súbory</translation>
-        </message>
-        <message>
             <source>Your privacy</source>
             <translation>Vaše súkromie</translation>
         </message>
         <message>
-            <source>Your Windows programs</source>
-            <translation>Vaše programy pre Windows</translation>
-        </message>
-        <message>
-            <source>Welcome to Wild OS</source>
-            <translation>Vitajte vo Wild OS</translation>
-        </message>
-        <message>
             <source>Wild OS could not finish setting up. Restart the computer to try again.</source>
             <translation>Wild OS nemohol dokončiť nastavenie. Reštartujte počítač a skúste to znova.</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>Región a čas</translation>
+        </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>Prispôsobte si ho</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>Vaše súbory</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Programy pre Windows</translation>
+        </message>
+        <message>
+            <source>Welcome</source>
+            <translation>Uvítanie</translation>
+        </message>
+        <message>
+            <source>Set up Wild OS</source>
+            <translation>Nastavenie Wild OS</translation>
         </message>
     </context>
     <context>
@@ -638,16 +678,8 @@
             <translation>Vaše súkromie</translation>
         </message>
         <message>
-            <source>Here is everything that could leave this computer, in plain English. Change any of it later in Settings.</source>
-            <translation>Tu je všetko, čo by mohlo opustiť tento počítač, jednoducho povedané. Čokoľvek z toho môžete neskôr zmeniť v Nastaveniach.</translation>
-        </message>
-        <message>
             <source>No account, no advertising ID, no tracking</source>
             <translation>Žiadny účet, žiadne reklamné ID, žiadne sledovanie</translation>
-        </message>
-        <message>
-            <source>Everything below starts off unless it is needed to keep you safe.</source>
-            <translation>Všetko nižšie je na začiatku vypnuté, pokiaľ to nie je potrebné pre vašu bezpečnosť.</translation>
         </message>
         <message>
             <source>Check for security updates</source>
@@ -656,14 +688,6 @@
         <message>
             <source>Checks for fixes once a day. Nothing about you is sent.</source>
             <translation>Kontroluje opravy raz denne. Nič o vás sa neodosiela.</translation>
-        </message>
-        <message>
-            <source>On</source>
-            <translation>Zapnuté</translation>
-        </message>
-        <message>
-            <source>Off</source>
-            <translation>Vypnuté</translation>
         </message>
         <message>
             <source>Saving your last change</source>
@@ -678,32 +702,12 @@
             <translation>Odosielať hlásenia o zlyhaní</translation>
         </message>
         <message>
-            <source>Helps fix bugs. Sent only when an app crashes, with nothing personal in it.</source>
-            <translation>Pomáha opravovať chyby. Odosiela sa iba pri zlyhaní aplikácie a nič osobné v tom nie je.</translation>
-        </message>
-        <message>
             <source>The crash reporter isn't installed on this computer.</source>
             <translation>Hlásenie zlyhaní nie je v tomto počítači nainštalované.</translation>
         </message>
         <message>
             <source>Location for weather and maps</source>
             <translation>Poloha pre počasie a mapy</translation>
-        </message>
-        <message>
-            <source>On. Apps must still ask you before using it. Choose which in Settings, Privacy and security.</source>
-            <translation>Zapnuté. Aplikácie sa vás pred jej použitím stále musia opýtať. Vyberte, ktoré, v Nastaveniach, Ochrana osobných údajov a zabezpečenie.</translation>
-        </message>
-        <message>
-            <source>Off. This computer has no location service, so no app can find out where you are.</source>
-            <translation>Vypnuté. Tento počítač nemá službu určovania polohy, takže žiadna aplikácia nezistí, kde ste.</translation>
-        </message>
-        <message>
-            <source>Search the web from Start</source>
-            <translation>Hľadať na webe z ponuky Štart</translation>
-        </message>
-        <message>
-            <source>Start searches this computer only. Nothing you type in Start leaves it.</source>
-            <translation>Štart hľadá iba v tomto počítači. Nič, čo v ňom napíšete, ho neopúšťa.</translation>
         </message>
         <message>
             <source>Back</source>
@@ -717,29 +721,37 @@
             <source>Continue</source>
             <translation>Pokračovať</translation>
         </message>
+        <message>
+            <source>Everything that could leave this PC, in plain English. Change any of it later in Settings.</source>
+            <translation>Všetko, čo by mohlo opustiť tento počítač, zrozumiteľne a jednoducho. Čokoľvek z toho môžete neskôr zmeniť v Nastaveniach.</translation>
+        </message>
+        <message>
+            <source>Signing you in.</source>
+            <translation>Prihlasuje sa.</translation>
+        </message>
+        <message>
+            <source>Only when an app crashes, with nothing personal in it.</source>
+            <translation>Iba keď aplikácia zlyhá, a bez osobných údajov.</translation>
+        </message>
+        <message>
+            <source>Apps must still ask you before using it.</source>
+            <translation>Aplikácie sa vás pred jej použitím stále musia opýtať.</translation>
+        </message>
+        <message>
+            <source>The location service isn't installed on this computer.</source>
+            <translation>Služba určovania polohy nie je v tomto počítači nainštalovaná.</translation>
+        </message>
+        <message>
+            <source>Start searches this PC only</source>
+            <translation>Štart prehľadáva iba tento počítač</translation>
+        </message>
+        <message>
+            <source>Nothing you type in Start leaves it.</source>
+            <translation>Nič, čo napíšete do ponuky Štart, ho neopustí.</translation>
+        </message>
     </context>
     <context>
         <name>RegionStep</name>
-        <message>
-            <source>Region and language</source>
-            <translation>Oblasť a jazyk</translation>
-        </message>
-        <message>
-            <source>We picked these from the installer. Check they look right; you can change them later in Settings.</source>
-            <translation>Tieto sme vybrali z inštalátora. Skontrolujte, či vyzerajú správne. Neskôr ich môžete zmeniť v Nastaveniach.</translation>
-        </message>
-        <message>
-            <source>Takes about 5 minutes. You can change everything later.</source>
-            <translation>Trvá približne 5 minút. Všetko môžete neskôr zmeniť.</translation>
-        </message>
-        <message>
-            <source>Display language</source>
-            <translation>Jazyk zobrazenia</translation>
-        </message>
-        <message>
-            <source>Used for local content, like the Store and weather</source>
-            <translation>Používa sa pre miestny obsah, ako je Store a počasie</translation>
-        </message>
         <message>
             <source>Time zone</source>
             <translation>Časové pásmo</translation>
@@ -777,20 +789,8 @@
             <translation>Čas</translation>
         </message>
         <message>
-            <source>Numbers</source>
-            <translation>Čísla</translation>
-        </message>
-        <message>
-            <source>Currency</source>
-            <translation>Mena</translation>
-        </message>
-        <message>
             <source>Measurements</source>
             <translation>Merné jednotky</translation>
-        </message>
-        <message>
-            <source>Change formats</source>
-            <translation>Zmeniť formáty</translation>
         </message>
         <message>
             <source>Formats</source>
@@ -805,52 +805,36 @@
             <translation>Pokračovať</translation>
         </message>
         <message>
-            <source>Search languages</source>
-            <translation>Hľadať jazyky</translation>
-        </message>
-        <message>
             <source>Search by city or country</source>
             <translation>Hľadať podľa mesta alebo krajiny</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>Región a čas</translation>
+        </message>
+        <message>
+            <source>Picked from your language. Check they look right.</source>
+            <translation>Vybrané podľa vášho jazyka. Skontrolujte, či je to správne.</translation>
+        </message>
+        <message>
+            <source>About 3 minutes. You can change everything later.</source>
+            <translation>Asi 3 minúty. Všetko môžete neskôr zmeniť.</translation>
+        </message>
+        <message>
+            <source>Search by language or country</source>
+            <translation>Hľadať podľa jazyka alebo krajiny</translation>
+        </message>
+        <message>
+            <source>Dates, numbers, money and measurements.</source>
+            <translation>Dátumy, čísla, mena a miery.</translation>
+        </message>
+        <message>
+            <source>Money</source>
+            <translation>Peniaze</translation>
         </message>
     </context>
     <context>
         <name>Sidebar</name>
-        <message>
-            <source>Welcome</source>
-            <translation>Uvítanie</translation>
-        </message>
-        <message>
-            <source>Make it feel like home</source>
-            <translation>Nech sa cítite ako doma</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>Preneste svoje súbory</translation>
-        </message>
-        <message>
-            <source>Your privacy</source>
-            <translation>Vaše súkromie</translation>
-        </message>
-        <message>
-            <source>Apps to get started</source>
-            <translation>Aplikácie na začiatok</translation>
-        </message>
-        <message>
-            <source>Setup steps</source>
-            <translation>Kroky nastavenia</translation>
-        </message>
-        <message>
-            <source>%1, done</source>
-            <translation>%1, hotovo</translation>
-        </message>
-        <message>
-            <source>%1, current step</source>
-            <translation>%1, aktuálny krok</translation>
-        </message>
-        <message>
-            <source>You can change all of this later in Settings &gt; Personalisation.</source>
-            <translation>Toto všetko môžete neskôr zmeniť v Nastaveniach &gt; Prispôsobenie.</translation>
-        </message>
         <message>
             <source>Set up later</source>
             <translation>Nastaviť neskôr</translation>
@@ -880,10 +864,6 @@
         <message>
             <source>Connect to Wi-Fi</source>
             <translation>Pripojiť k sieti Wi-Fi</translation>
-        </message>
-        <message>
-            <source>Wild OS needs the internet to fetch security updates and set up Windows programs.</source>
-            <translation>Wild OS potrebuje internet na získavanie aktualizácií zabezpečenia a nastavenie programov pre Windows.</translation>
         </message>
         <message>
             <source>You can skip this and connect later.</source>
@@ -974,10 +954,6 @@
             <translation>Ste pripojení sieťovým káblom.</translation>
         </message>
         <message>
-            <source>Using a network cable? You are already connected.</source>
-            <translation>Používate sieťový kábel? Už ste pripojení.</translation>
-        </message>
-        <message>
             <source>The online service didn't answer. You can change the time zone in Settings.</source>
             <translation>Online služba neodpovedala. Časové pásmo môžete zmeniť v Nastaveniach.</translation>
         </message>
@@ -1028,6 +1004,26 @@
         <message>
             <source>That couldn't be saved. Wild OS asks again once you're signed in.</source>
             <translation>Uloženie sa nepodarilo. Wild OS sa opýta znova, keď sa prihlásite.</translation>
+        </message>
+        <message>
+            <source>Wild OS uses the internet for security updates and to finish the things you chose.</source>
+            <translation>Wild OS používa internet na aktualizácie zabezpečenia a na dokončenie toho, čo ste si vybrali.</translation>
+        </message>
+        <message>
+            <source>Secured</source>
+            <translation>Zabezpečené</translation>
+        </message>
+        <message>
+            <source>Join</source>
+            <translation>Pripojiť sa</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Pridať</translation>
+        </message>
+        <message>
+            <source>Using a network cable? This step is skipped when you are already online.</source>
+            <translation>Používate sieťový kábel? Keď ste už online, tento krok sa preskočí.</translation>
         </message>
     </context>
     <context>
@@ -1140,10 +1136,6 @@
             <translation>Windows v tomto počítači je šifrovaný pomocou BitLocker, takže Wild OS z neho nemôže čítať vaše súbory. Skopírujte ich na jednotku USB z Windows.</translation>
         </message>
         <message>
-            <source>There's no Windows on this computer, so there's nothing to copy. If your files are on a USB drive, open Files after setup.</source>
-            <translation>V tomto počítači nie je Windows, takže nie je čo kopírovať. Ak sú vaše súbory na jednotke USB, otvorte po nastavení aplikáciu Súbory.</translation>
-        </message>
-        <message>
             <source>Not found</source>
             <translation>Nenašlo sa</translation>
         </message>
@@ -1214,6 +1206,14 @@
         <message>
             <source>Copying %1, %2. You can start using Wild OS while it runs.</source>
             <translation>Kopíruje sa %1, %2. Počas kopírovania môžete začať používať Wild OS.</translation>
+        </message>
+        <message>
+            <source>There is no Windows on this PC to copy from. You can copy from a USB drive or another disk.</source>
+            <translation>V tomto počítači nie je systém Windows, z ktorého by sa dalo kopírovať. Môžete kopírovať z USB disku alebo iného disku.</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>Prázdne</translation>
         </message>
     </context>
     <context>

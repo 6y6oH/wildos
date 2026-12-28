@@ -8,24 +8,12 @@
             <translation>Hesabınızı oluşturun</translation>
         </message>
         <message>
-            <source>This account lives on this computer only. Wild OS never asks you to sign in online.</source>
-            <translation>Bu hesap yalnızca bu bilgisayarda bulunur. Wild OS sizden asla çevrimiçi oturum açmanızı istemez.</translation>
-        </message>
-        <message>
             <source>Creating your account.</source>
             <translation>Hesabınız oluşturuluyor.</translation>
         </message>
         <message>
             <source>The hint can't contain the password itself.</source>
             <translation>İpucu parolanın kendisini içeremez.</translation>
-        </message>
-        <message>
-            <source>This is also the password for installing software and changing settings.</source>
-            <translation>Bu aynı zamanda yazılım yüklemek ve ayarları değiştirmek için kullanılan paroladır.</translation>
-        </message>
-        <message>
-            <source>Choose picture</source>
-            <translation>Resim seç</translation>
         </message>
         <message>
             <source>Your name</source>
@@ -84,18 +72,6 @@
             <translation>İsteğe bağlı</translation>
         </message>
         <message>
-            <source>Choose a picture</source>
-            <translation>Resim seç</translation>
-        </message>
-        <message>
-            <source>You can use one of your own photos later, in Settings &gt; Accounts.</source>
-            <translation>Daha sonra Ayarlar &gt; Hesaplar bölümünden kendi fotoğraflarınızdan birini kullanabilirsiniz.</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <translation>Kapat</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>Geri</translation>
         </message>
@@ -114,6 +90,50 @@
         <message>
             <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
             <translation>Otomatik oturum açma daha güvenlidir. Burada bir parola belirleyin, ardından Ayarlar &gt; Hesaplar &gt; Oturum açma seçenekleri bölümünden açın.</translation>
+        </message>
+        <message>
+            <source>It lives on this PC only. Wild OS never asks you to sign in online.</source>
+            <translation>Yalnızca bu bilgisayarda bulunur. Wild OS sizden hiçbir zaman çevrimiçi oturum açmanızı istemez.</translation>
+        </message>
+        <message>
+            <source>You can add your own photo later in Settings, under Accounts.</source>
+            <translation>Kendi fotoğrafınızı sonra Ayarlar'da, Hesaplar altında ekleyebilirsiniz.</translation>
+        </message>
+        <message>
+            <source>Use one password for everything</source>
+            <translation>Her şey için tek parola kullan</translation>
+        </message>
+        <message>
+            <source>The same password unlocks the disk, signs you in and installs software.</source>
+            <translation>Aynı parola diskin kilidini açar, oturumunuzu açar ve yazılım yükler.</translation>
+        </message>
+        <message>
+            <source>The disk keeps its own password. You choose a second one for this account.</source>
+            <translation>Diskin kendi parolası kalır. Bu hesap için ikinci bir parola seçersiniz.</translation>
+        </message>
+        <message>
+            <source>Your disk password</source>
+            <translation>Disk parolanız</translation>
+        </message>
+        <message>
+            <source>That's right</source>
+            <translation>Doğru</translation>
+        </message>
+        <message>
+            <source>That is not the disk password yet</source>
+            <translation>Henüz disk parolası değil</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Denetleniyor</translation>
+        </message>
+        <message>
+            <source>Type it once more to use it for this account too.</source>
+            <translation>Bu hesapta da kullanmak için bir kez daha yazın.</translation>
+        </message>
+        <message>
+            <source>Also used to install software and change settings.</source>
+            <translation>Yazılım yüklemek ve ayarları değiştirmek için de kullanılır.</translation>
         </message>
     </context>
     <context>
@@ -265,36 +285,12 @@
             <translation>Dosyalarınızı getirin</translation>
         </message>
         <message>
-            <source>We found Windows on this computer. Choose what to copy into Wild OS. Nothing is removed from Windows.</source>
-            <translation>Bu bilgisayarda Windows bulduk. Wild OS'a nelerin kopyalanacağını seçin. Windows'tan hiçbir şey kaldırılmaz.</translation>
-        </message>
-        <message>
-            <source>Looking for Windows on this computer. Nothing on it will be changed.</source>
-            <translation>Bu bilgisayarda Windows aranıyor. Üzerindeki hiçbir şey değiştirilmeyecek.</translation>
-        </message>
-        <message>
             <source>Copy your documents, photos and music from Windows. Nothing is removed from Windows.</source>
             <translation>Windows'taki belgelerinizi, fotoğraflarınızı ve müziğinizi kopyalayın. Windows'tan hiçbir şey kaldırılmaz.</translation>
         </message>
         <message>
-            <source>Copies in the background once you're signed in. You'll get a notification when it's done.</source>
-            <translation>Oturum açtıktan sonra arka planda kopyalanır. Bittiğinde bir bildirim alırsınız.</translation>
-        </message>
-        <message>
-            <source>Copying in the background. You'll get a notification when it's done.</source>
-            <translation>Arka planda kopyalanıyor. Bittiğinde bir bildirim alırsınız.</translation>
-        </message>
-        <message>
             <source>Working out how much there is to copy.</source>
             <translation>Kopyalanacak miktar hesaplanıyor.</translation>
-        </message>
-        <message>
-            <source>That's more than the %1 free on this computer. Untick something to make room.</source>
-            <translation>Bu, bu bilgisayardaki %1 boş alandan fazla. Yer açmak için bir şeyin işaretini kaldırın.</translation>
-        </message>
-        <message>
-            <source>Looking for Windows</source>
-            <translation>Windows aranıyor</translation>
         </message>
         <message>
             <source>Windows is locked</source>
@@ -303,10 +299,6 @@
         <message>
             <source>Windows can't be read right now</source>
             <translation>Windows şu an okunamıyor</translation>
-        </message>
-        <message>
-            <source>No Windows found</source>
-            <translation>Windows bulunamadı</translation>
         </message>
         <message>
             <source>This takes a few seconds.</source>
@@ -329,16 +321,8 @@
             <translation>Ölçülüyor</translation>
         </message>
         <message>
-            <source>Skip</source>
-            <translation>Atla</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>Geri</translation>
-        </message>
-        <message>
-            <source>Copy and continue</source>
-            <translation>Kopyala ve devam et</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -347,6 +331,50 @@
         <message>
             <source>%1, user folder "%2"</source>
             <translation>%1, kullanıcı klasörü "%2"</translation>
+        </message>
+        <message>
+            <source>Choose what to copy. Nothing is removed from the drive.</source>
+            <translation>Neyin kopyalanacağını seçin. Sürücüden hiçbir şey kaldırılmaz.</translation>
+        </message>
+        <message>
+            <source>We found Windows on this PC. Choose what to copy. Nothing is removed from Windows.</source>
+            <translation>Bu bilgisayarda Windows bulduk. Neyin kopyalanacağını seçin. Windows'tan hiçbir şey kaldırılmaz.</translation>
+        </message>
+        <message>
+            <source>That's more than the %1 free on this computer. Turn something off to make room.</source>
+            <translation>Bu, bilgisayardaki boş alandan (%1) fazla. Yer açmak için bir şeyi kapatın.</translation>
+        </message>
+        <message>
+            <source>Looking for drives</source>
+            <translation>Sürücüler aranıyor</translation>
+        </message>
+        <message>
+            <source>Choose a drive</source>
+            <translation>Sürücü seçin</translation>
+        </message>
+        <message>
+            <source>No drive with folders on it was found. Plug one in and look again.</source>
+            <translation>İçinde klasör olan bir sürücü bulunamadı. Bir sürücü takıp yeniden arayın.</translation>
+        </message>
+        <message>
+            <source>Plug it in, then pick the folders to copy.</source>
+            <translation>Takın, ardından kopyalanacak klasörleri seçin.</translation>
+        </message>
+        <message>
+            <source>Look for drives</source>
+            <translation>Sürücü ara</translation>
+        </message>
+        <message>
+            <source>Copies in the background once you are signed in. You get a notification when it is done.</source>
+            <translation>Oturum açtıktan sonra arka planda kopyalanır. Bitince bildirim alırsınız.</translation>
+        </message>
+        <message>
+            <source>Copying in the background. You get a notification when it is done.</source>
+            <translation>Arka planda kopyalanıyor. Bitince bildirim alırsınız.</translation>
+        </message>
+        <message>
+            <source>Copies in the background. You get a notification when it is done.</source>
+            <translation>Arka planda kopyalanır. Bitince bildirim alırsınız.</translation>
         </message>
     </context>
     <context>
@@ -378,14 +406,6 @@
     </context>
     <context>
         <name>FirstRun</name>
-        <message>
-            <source>Your files weren't copied from Windows</source>
-            <translation>Dosyalarınız Windows'tan kopyalanmadı</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
-            <translation>Wild OS Windows sürücüsünü yeniden açamadı. Bunun yerine Dosyalar ile kopyalayın; Windows'ta hiçbir şey değiştirilmedi.</translation>
-        </message>
         <message>
             <source>Windows mode's background service didn't answer.</source>
             <translation>Windows modunun arka plan hizmeti yanıt vermedi.</translation>
@@ -450,44 +470,20 @@
             <source>the download stopped.</source>
             <translation>indirme durdu.</translation>
         </message>
+        <message>
+            <source>Your files weren't copied</source>
+            <translation>Dosyalarınız kopyalanmadı</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open that drive again. Copy them with Files instead. Nothing on it was changed.</source>
+            <translation>Wild OS o sürücüyü yeniden açamadı. Bunun yerine dosyaları Dosyalar uygulamasıyla kopyalayın. Sürücüde hiçbir şey değiştirilmedi.</translation>
+        </message>
     </context>
     <context>
         <name>HomeStep</name>
         <message>
-            <source>Make it feel like home</source>
-            <translation>Kendi evinizdeymiş gibi hissettirin</translation>
-        </message>
-        <message>
-            <source>Coming from Windows? Pick the layout you're used to.</source>
-            <translation>Windows'tan mı geliyorsunuz? Alışkın olduğunuz düzeni seçin.</translation>
-        </message>
-        <message>
-            <source>Taskbar</source>
-            <translation>Görev çubuğu</translation>
-        </message>
-        <message>
-            <source>Taskbar layout</source>
-            <translation>Görev çubuğu düzeni</translation>
-        </message>
-        <message>
             <source>Centred</source>
             <translation>Ortalanmış</translation>
-        </message>
-        <message>
-            <source>Like Windows 11</source>
-            <translation>Windows 11 gibi</translation>
-        </message>
-        <message>
-            <source>Left-aligned</source>
-            <translation>Sola hizalı</translation>
-        </message>
-        <message>
-            <source>Like Windows 10</source>
-            <translation>Windows 10 gibi</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
-            <translation>Wild OS görev çubuğuna ulaşamadı, bu yüzden düzeni şu an değiştirilemiyor. Daha sonra Ayarlar &gt; Kişiselleştirme &gt; Görev çubuğu bölümünden değiştirebilirsiniz.</translation>
         </message>
         <message>
             <source>Appearance</source>
@@ -530,10 +526,6 @@
             <translation>Sabit</translation>
         </message>
         <message>
-            <source>Along the edge of the screen, like Windows</source>
-            <translation>Windows'taki gibi ekranın kenarı boyunca</translation>
-        </message>
-        <message>
             <source>Floating</source>
             <translation>Yüzen</translation>
         </message>
@@ -541,13 +533,53 @@
             <source>Rounded panels just above the edge</source>
             <translation>Kenarın hemen üstünde yuvarlatılmış paneller</translation>
         </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>Kendinize göre ayarlayın</translation>
+        </message>
+        <message>
+            <source>Every change shows straight away, here and on the desktop behind.</source>
+            <translation>Her değişiklik burada ve arkadaki masaüstünde hemen görünür.</translation>
+        </message>
+        <message>
+            <source>More of this is in Settings under Personalisation.</source>
+            <translation>Daha fazlası Ayarlar'da, Kişiselleştirme altında.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't reach the taskbar, so where its icons sit can't be changed right now. It is in Settings under Personalisation.</source>
+            <translation>Wild OS görev çubuğuna ulaşamadı, bu yüzden simgelerinin yeri şu anda değiştirilemiyor. Bu ayar Ayarlar'da, Kişiselleştirme altında.</translation>
+        </message>
+        <message>
+            <source>A preview of your desktop</source>
+            <translation>Masaüstünüzün önizlemesi</translation>
+        </message>
+        <message>
+            <source>Taskbar icons</source>
+            <translation>Görev çubuğu simgeleri</translation>
+        </message>
+        <message>
+            <source>On the left, like Windows 10</source>
+            <translation>Solda, Windows 10 gibi</translation>
+        </message>
+        <message>
+            <source>In the middle, like Windows 11</source>
+            <translation>Ortada, Windows 11 gibi</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>Sol</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen</source>
+            <translation>Ekranın kenarı boyunca</translation>
+        </message>
+        <message>
+            <source>Light by day and dark after sunset</source>
+            <translation>Gündüz açık, gün batımından sonra koyu</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
-        <message>
-            <source>Region and language</source>
-            <translation>Bölge ve dil</translation>
-        </message>
         <message>
             <source>Wi-Fi</source>
             <translation>Wi-Fi</translation>
@@ -557,28 +589,36 @@
             <translation>Hesabınız</translation>
         </message>
         <message>
-            <source>Make it feel like home</source>
-            <translation>Kendi evinizdeymiş gibi hissettirin</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>Dosyalarınızı getirin</translation>
-        </message>
-        <message>
             <source>Your privacy</source>
             <translation>Gizliliğiniz</translation>
         </message>
         <message>
-            <source>Your Windows programs</source>
-            <translation>Windows programlarınız</translation>
-        </message>
-        <message>
-            <source>Welcome to Wild OS</source>
-            <translation>Wild OS'a hoş geldiniz</translation>
-        </message>
-        <message>
             <source>Wild OS could not finish setting up. Restart the computer to try again.</source>
             <translation>Wild OS kurulumu bitiremedi. Yeniden denemek için bilgisayarı yeniden başlatın.</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>Bölge ve saat</translation>
+        </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>Kendinize göre ayarlayın</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>Dosyalarınız</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows programları</translation>
+        </message>
+        <message>
+            <source>Welcome</source>
+            <translation>Hoş geldiniz</translation>
+        </message>
+        <message>
+            <source>Set up Wild OS</source>
+            <translation>Wild OS'u ayarla</translation>
         </message>
     </context>
     <context>
@@ -638,16 +678,8 @@
             <translation>Gizliliğiniz</translation>
         </message>
         <message>
-            <source>Here is everything that could leave this computer, in plain English. Change any of it later in Settings.</source>
-            <translation>Bu bilgisayardan çıkabilecek her şey burada, sade bir dille. Hepsini daha sonra Ayarlar'dan değiştirebilirsiniz.</translation>
-        </message>
-        <message>
             <source>No account, no advertising ID, no tracking</source>
             <translation>Hesap yok, reklam kimliği yok, izleme yok</translation>
-        </message>
-        <message>
-            <source>Everything below starts off unless it is needed to keep you safe.</source>
-            <translation>Güvenliğinizi korumak için gerekmedikçe aşağıdakilerin hepsi kapalı başlar.</translation>
         </message>
         <message>
             <source>Check for security updates</source>
@@ -656,14 +688,6 @@
         <message>
             <source>Checks for fixes once a day. Nothing about you is sent.</source>
             <translation>Düzeltmeleri günde bir kez denetler. Hakkınızda hiçbir şey gönderilmez.</translation>
-        </message>
-        <message>
-            <source>On</source>
-            <translation>Açık</translation>
-        </message>
-        <message>
-            <source>Off</source>
-            <translation>Kapalı</translation>
         </message>
         <message>
             <source>Saving your last change</source>
@@ -678,32 +702,12 @@
             <translation>Kilitlenme raporları gönder</translation>
         </message>
         <message>
-            <source>Helps fix bugs. Sent only when an app crashes, with nothing personal in it.</source>
-            <translation>Hataları düzeltmeye yardımcı olur. Yalnızca bir uygulama kilitlendiğinde, kişisel hiçbir şey içermeden gönderilir.</translation>
-        </message>
-        <message>
             <source>The crash reporter isn't installed on this computer.</source>
             <translation>Kilitlenme raporlayıcısı bu bilgisayarda yüklü değil.</translation>
         </message>
         <message>
             <source>Location for weather and maps</source>
             <translation>Hava durumu ve haritalar için konum</translation>
-        </message>
-        <message>
-            <source>On. Apps must still ask you before using it. Choose which in Settings, Privacy and security.</source>
-            <translation>Açık. Uygulamalar kullanmadan önce yine de size sormalıdır. Hangilerinin sorulacağını Ayarlar, Gizlilik ve güvenlik bölümünden seçin.</translation>
-        </message>
-        <message>
-            <source>Off. This computer has no location service, so no app can find out where you are.</source>
-            <translation>Kapalı. Bu bilgisayarda konum hizmeti yok, bu yüzden hiçbir uygulama nerede olduğunuzu öğrenemez.</translation>
-        </message>
-        <message>
-            <source>Search the web from Start</source>
-            <translation>Başlat'tan web'de ara</translation>
-        </message>
-        <message>
-            <source>Start searches this computer only. Nothing you type in Start leaves it.</source>
-            <translation>Başlat yalnızca bu bilgisayarda arar. Başlat'a yazdığınız hiçbir şey buradan çıkmaz.</translation>
         </message>
         <message>
             <source>Back</source>
@@ -717,29 +721,37 @@
             <source>Continue</source>
             <translation>Devam</translation>
         </message>
+        <message>
+            <source>Everything that could leave this PC, in plain English. Change any of it later in Settings.</source>
+            <translation>Bu bilgisayardan çıkabilecek her şey, sade bir dille. İstediğinizi sonra Ayarlar'da değiştirebilirsiniz.</translation>
+        </message>
+        <message>
+            <source>Signing you in.</source>
+            <translation>Oturumunuz açılıyor.</translation>
+        </message>
+        <message>
+            <source>Only when an app crashes, with nothing personal in it.</source>
+            <translation>Yalnızca bir uygulama çöktüğünde, içinde kişisel hiçbir şey olmadan.</translation>
+        </message>
+        <message>
+            <source>Apps must still ask you before using it.</source>
+            <translation>Uygulamalar kullanmadan önce yine de size sormak zorundadır.</translation>
+        </message>
+        <message>
+            <source>The location service isn't installed on this computer.</source>
+            <translation>Konum hizmeti bu bilgisayarda yüklü değil.</translation>
+        </message>
+        <message>
+            <source>Start searches this PC only</source>
+            <translation>Başlat yalnızca bu bilgisayarda arar</translation>
+        </message>
+        <message>
+            <source>Nothing you type in Start leaves it.</source>
+            <translation>Başlat'a yazdığınız hiçbir şey bu bilgisayardan çıkmaz.</translation>
+        </message>
     </context>
     <context>
         <name>RegionStep</name>
-        <message>
-            <source>Region and language</source>
-            <translation>Bölge ve dil</translation>
-        </message>
-        <message>
-            <source>We picked these from the installer. Check they look right; you can change them later in Settings.</source>
-            <translation>Bunları yükleyiciden seçtik. Doğru görünüp görünmediğini denetleyin; daha sonra Ayarlar'dan değiştirebilirsiniz.</translation>
-        </message>
-        <message>
-            <source>Takes about 5 minutes. You can change everything later.</source>
-            <translation>Yaklaşık 5 dakika sürer. Her şeyi daha sonra değiştirebilirsiniz.</translation>
-        </message>
-        <message>
-            <source>Display language</source>
-            <translation>Görüntü dili</translation>
-        </message>
-        <message>
-            <source>Used for local content, like the Store and weather</source>
-            <translation>Store ve hava durumu gibi yerel içerik için kullanılır</translation>
-        </message>
         <message>
             <source>Time zone</source>
             <translation>Saat dilimi</translation>
@@ -777,20 +789,8 @@
             <translation>Saat</translation>
         </message>
         <message>
-            <source>Numbers</source>
-            <translation>Sayılar</translation>
-        </message>
-        <message>
-            <source>Currency</source>
-            <translation>Para birimi</translation>
-        </message>
-        <message>
             <source>Measurements</source>
             <translation>Ölçüler</translation>
-        </message>
-        <message>
-            <source>Change formats</source>
-            <translation>Biçimleri değiştir</translation>
         </message>
         <message>
             <source>Formats</source>
@@ -805,52 +805,36 @@
             <translation>Devam</translation>
         </message>
         <message>
-            <source>Search languages</source>
-            <translation>Dil ara</translation>
-        </message>
-        <message>
             <source>Search by city or country</source>
             <translation>Şehir veya ülkeye göre ara</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>Bölge ve saat</translation>
+        </message>
+        <message>
+            <source>Picked from your language. Check they look right.</source>
+            <translation>Dilinize göre seçildi. Doğru göründüklerini denetleyin.</translation>
+        </message>
+        <message>
+            <source>About 3 minutes. You can change everything later.</source>
+            <translation>Yaklaşık 3 dakika. Her şeyi sonra değiştirebilirsiniz.</translation>
+        </message>
+        <message>
+            <source>Search by language or country</source>
+            <translation>Dile veya ülkeye göre ara</translation>
+        </message>
+        <message>
+            <source>Dates, numbers, money and measurements.</source>
+            <translation>Tarihler, sayılar, para ve ölçüler.</translation>
+        </message>
+        <message>
+            <source>Money</source>
+            <translation>Para</translation>
         </message>
     </context>
     <context>
         <name>Sidebar</name>
-        <message>
-            <source>Welcome</source>
-            <translation>Hoş geldiniz</translation>
-        </message>
-        <message>
-            <source>Make it feel like home</source>
-            <translation>Kendi evinizdeymiş gibi hissettirin</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>Dosyalarınızı getirin</translation>
-        </message>
-        <message>
-            <source>Your privacy</source>
-            <translation>Gizliliğiniz</translation>
-        </message>
-        <message>
-            <source>Apps to get started</source>
-            <translation>Başlamak için uygulamalar</translation>
-        </message>
-        <message>
-            <source>Setup steps</source>
-            <translation>Kurulum adımları</translation>
-        </message>
-        <message>
-            <source>%1, done</source>
-            <translation>%1, tamamlandı</translation>
-        </message>
-        <message>
-            <source>%1, current step</source>
-            <translation>%1, geçerli adım</translation>
-        </message>
-        <message>
-            <source>You can change all of this later in Settings &gt; Personalisation.</source>
-            <translation>Bunların hepsini daha sonra Ayarlar &gt; Kişiselleştirme bölümünden değiştirebilirsiniz.</translation>
-        </message>
         <message>
             <source>Set up later</source>
             <translation>Daha sonra kur</translation>
@@ -880,10 +864,6 @@
         <message>
             <source>Connect to Wi-Fi</source>
             <translation>Wi-Fi'ye bağlan</translation>
-        </message>
-        <message>
-            <source>Wild OS needs the internet to fetch security updates and set up Windows programs.</source>
-            <translation>Wild OS'un güvenlik güncelleştirmelerini getirmek ve Windows programlarını kurmak için internete ihtiyacı var.</translation>
         </message>
         <message>
             <source>You can skip this and connect later.</source>
@@ -974,10 +954,6 @@
             <translation>Bir ağ kablosuyla bağlısınız.</translation>
         </message>
         <message>
-            <source>Using a network cable? You are already connected.</source>
-            <translation>Ağ kablosu mu kullanıyorsunuz? Zaten bağlısınız.</translation>
-        </message>
-        <message>
             <source>The online service didn't answer. You can change the time zone in Settings.</source>
             <translation>Çevrimiçi hizmet yanıt vermedi. Saat dilimini Ayarlar'dan değiştirebilirsiniz.</translation>
         </message>
@@ -1028,6 +1004,26 @@
         <message>
             <source>That couldn't be saved. Wild OS asks again once you're signed in.</source>
             <translation>Bu kaydedilemedi. Oturum açtığınızda Wild OS yeniden soracak.</translation>
+        </message>
+        <message>
+            <source>Wild OS uses the internet for security updates and to finish the things you chose.</source>
+            <translation>Wild OS interneti güvenlik güncelleştirmeleri ve seçtiğiniz şeyleri tamamlamak için kullanır.</translation>
+        </message>
+        <message>
+            <source>Secured</source>
+            <translation>Güvenli</translation>
+        </message>
+        <message>
+            <source>Join</source>
+            <translation>Katıl</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Ekle</translation>
+        </message>
+        <message>
+            <source>Using a network cable? This step is skipped when you are already online.</source>
+            <translation>Ağ kablosu mu kullanıyorsunuz? Zaten çevrimiçiyseniz bu adım atlanır.</translation>
         </message>
     </context>
     <context>
@@ -1140,10 +1136,6 @@
             <translation>Bu bilgisayardaki Windows BitLocker ile şifrelenmiş, bu yüzden Wild OS dosyalarınızı ondan okuyamaz. Bunun yerine Windows'tan bir USB sürücüye kopyalayın.</translation>
         </message>
         <message>
-            <source>There's no Windows on this computer, so there's nothing to copy. If your files are on a USB drive, open Files after setup.</source>
-            <translation>Bu bilgisayarda Windows yok, bu yüzden kopyalanacak bir şey yok. Dosyalarınız bir USB sürücüdeyse kurulumdan sonra Dosyalar'ı açın.</translation>
-        </message>
-        <message>
             <source>Not found</source>
             <translation>Bulunamadı</translation>
         </message>
@@ -1214,6 +1206,14 @@
         <message>
             <source>Copying %1, %2. You can start using Wild OS while it runs.</source>
             <translation>%1, %2 kopyalanıyor. Bu sürerken Wild OS'u kullanmaya başlayabilirsiniz.</translation>
+        </message>
+        <message>
+            <source>There is no Windows on this PC to copy from. You can copy from a USB drive or another disk.</source>
+            <translation>Bu bilgisayarda kopyalama yapılacak bir Windows yok. Bir USB sürücüden veya başka bir diskten kopyalayabilirsiniz.</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>Boş</translation>
         </message>
     </context>
     <context>

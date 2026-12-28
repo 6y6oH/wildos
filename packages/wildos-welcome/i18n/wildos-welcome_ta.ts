@@ -8,24 +8,12 @@
             <translation>உங்கள் கணக்கை உருவாக்கவும்</translation>
         </message>
         <message>
-            <source>This account lives on this computer only. Wild OS never asks you to sign in online.</source>
-            <translation>இந்தக் கணக்கு இந்தக் கணினியில் மட்டுமே இருக்கும். ஆன்லைனில் உள்நுழையுமாறு Wild OS ஒருபோதும் கேட்காது.</translation>
-        </message>
-        <message>
             <source>Creating your account.</source>
             <translation>உங்கள் கணக்கை உருவாக்குகிறது.</translation>
         </message>
         <message>
             <source>The hint can't contain the password itself.</source>
             <translation>குறிப்பில் கடவுச்சொல்லே இருக்கக் கூடாது.</translation>
-        </message>
-        <message>
-            <source>This is also the password for installing software and changing settings.</source>
-            <translation>மென்பொருளை நிறுவவும் அமைப்புகளை மாற்றவும் பயன்படும் கடவுச்சொல்லும் இதுவே.</translation>
-        </message>
-        <message>
-            <source>Choose picture</source>
-            <translation>படத்தைத் தேர்ந்தெடு</translation>
         </message>
         <message>
             <source>Your name</source>
@@ -84,18 +72,6 @@
             <translation>விருப்பத்திற்குரியது</translation>
         </message>
         <message>
-            <source>Choose a picture</source>
-            <translation>படத்தைத் தேர்ந்தெடு</translation>
-        </message>
-        <message>
-            <source>You can use one of your own photos later, in Settings &gt; Accounts.</source>
-            <translation>உங்கள் சொந்தப் புகைப்படங்களில் ஒன்றை பிறகு அமைப்புகள் &gt; கணக்குகளில் பயன்படுத்தலாம்.</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <translation>மூடு</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>பின்</translation>
         </message>
@@ -114,6 +90,50 @@
         <message>
             <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
             <translation>தானியங்கு உள்நுழைவு பாதுகாப்பானது. இங்கே கடவுச்சொல்லை அமைத்து, பிறகு அமைப்புகள் &gt; கணக்குகள் &gt; உள்நுழைவு விருப்பங்கள் இல் அதை இயக்கவும்.</translation>
+        </message>
+        <message>
+            <source>It lives on this PC only. Wild OS never asks you to sign in online.</source>
+            <translation>இது இந்தக் கணினியில் மட்டுமே இருக்கும். ஆன்லைனில் உள்நுழையுமாறு Wild OS ஒருபோதும் கேட்காது.</translation>
+        </message>
+        <message>
+            <source>You can add your own photo later in Settings, under Accounts.</source>
+            <translation>உங்கள் சொந்தப் படத்தைப் பிறகு அமைப்புகளில் “கணக்குகள்” என்பதன் கீழ் சேர்க்கலாம்.</translation>
+        </message>
+        <message>
+            <source>Use one password for everything</source>
+            <translation>அனைத்துக்கும் ஒரே கடவுச்சொல்லைப் பயன்படுத்து</translation>
+        </message>
+        <message>
+            <source>The same password unlocks the disk, signs you in and installs software.</source>
+            <translation>அதே கடவுச்சொல் வட்டைத் திறக்கும், உங்களை உள்நுழைக்கும், மென்பொருளை நிறுவும்.</translation>
+        </message>
+        <message>
+            <source>The disk keeps its own password. You choose a second one for this account.</source>
+            <translation>வட்டுக்கு அதன் சொந்தக் கடவுச்சொல் இருக்கும். இந்தக் கணக்குக்கு இரண்டாவது ஒன்றைத் தேர்ந்தெடுப்பீர்கள்.</translation>
+        </message>
+        <message>
+            <source>Your disk password</source>
+            <translation>உங்கள் வட்டுக் கடவுச்சொல்</translation>
+        </message>
+        <message>
+            <source>That's right</source>
+            <translation>அது சரி</translation>
+        </message>
+        <message>
+            <source>That is not the disk password yet</source>
+            <translation>இது இன்னும் வட்டுக் கடவுச்சொல் அல்ல</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>சரிபார்க்கிறது</translation>
+        </message>
+        <message>
+            <source>Type it once more to use it for this account too.</source>
+            <translation>இந்தக் கணக்குக்கும் அதைப் பயன்படுத்த, மீண்டும் ஒருமுறை தட்டச்சு செய்யவும்.</translation>
+        </message>
+        <message>
+            <source>Also used to install software and change settings.</source>
+            <translation>மென்பொருளை நிறுவவும் அமைப்புகளை மாற்றவும் கூடப் பயன்படும்.</translation>
         </message>
     </context>
     <context>
@@ -265,36 +285,12 @@
             <translation>உங்கள் கோப்புகளைக் கொண்டுவரவும்</translation>
         </message>
         <message>
-            <source>We found Windows on this computer. Choose what to copy into Wild OS. Nothing is removed from Windows.</source>
-            <translation>இந்தக் கணினியில் Windows ஐக் கண்டோம். Wild OS க்கு எதை நகலெடுக்க வேண்டும் எனத் தேர்ந்தெடுக்கவும். Windows இலிருந்து எதுவும் அகற்றப்படாது.</translation>
-        </message>
-        <message>
-            <source>Looking for Windows on this computer. Nothing on it will be changed.</source>
-            <translation>இந்தக் கணினியில் Windows ஐத் தேடுகிறது. அதில் எதுவும் மாற்றப்படாது.</translation>
-        </message>
-        <message>
             <source>Copy your documents, photos and music from Windows. Nothing is removed from Windows.</source>
             <translation>உங்கள் ஆவணங்கள், புகைப்படங்கள் மற்றும் இசையை Windows இலிருந்து நகலெடுக்கவும். Windows இலிருந்து எதுவும் அகற்றப்படாது.</translation>
         </message>
         <message>
-            <source>Copies in the background once you're signed in. You'll get a notification when it's done.</source>
-            <translation>நீங்கள் உள்நுழைந்ததும் பின்னணியில் நகலெடுக்கும். முடிந்ததும் உங்களுக்கு அறிவிப்பு வரும்.</translation>
-        </message>
-        <message>
-            <source>Copying in the background. You'll get a notification when it's done.</source>
-            <translation>பின்னணியில் நகலெடுக்கிறது. முடிந்ததும் உங்களுக்கு அறிவிப்பு வரும்.</translation>
-        </message>
-        <message>
             <source>Working out how much there is to copy.</source>
             <translation>நகலெடுக்க வேண்டியவை எவ்வளவு எனக் கணக்கிடுகிறது.</translation>
-        </message>
-        <message>
-            <source>That's more than the %1 free on this computer. Untick something to make room.</source>
-            <translation>இது இந்தக் கணினியில் உள்ள %1 இலவச இடத்தை விட அதிகம். இடம் உருவாக்க எதையாவது தேர்வுநீக்கவும்.</translation>
-        </message>
-        <message>
-            <source>Looking for Windows</source>
-            <translation>Windows ஐத் தேடுகிறது</translation>
         </message>
         <message>
             <source>Windows is locked</source>
@@ -303,10 +299,6 @@
         <message>
             <source>Windows can't be read right now</source>
             <translation>Windows ஐ இப்போது படிக்க முடியவில்லை</translation>
-        </message>
-        <message>
-            <source>No Windows found</source>
-            <translation>Windows கிடைக்கவில்லை</translation>
         </message>
         <message>
             <source>This takes a few seconds.</source>
@@ -329,16 +321,8 @@
             <translation>அளவிடுகிறது</translation>
         </message>
         <message>
-            <source>Skip</source>
-            <translation>தவிர்</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>பின்</translation>
-        </message>
-        <message>
-            <source>Copy and continue</source>
-            <translation>நகலெடுத்துத் தொடர்</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -347,6 +331,50 @@
         <message>
             <source>%1, user folder "%2"</source>
             <translation>%1, பயனர் கோப்புறை “%2”</translation>
+        </message>
+        <message>
+            <source>Choose what to copy. Nothing is removed from the drive.</source>
+            <translation>எதை நகலெடுப்பது எனத் தேர்ந்தெடுக்கவும். டிரைவிலிருந்து எதுவும் அகற்றப்படாது.</translation>
+        </message>
+        <message>
+            <source>We found Windows on this PC. Choose what to copy. Nothing is removed from Windows.</source>
+            <translation>இந்தக் கணினியில் Windows ஐக் கண்டறிந்தோம். எதை நகலெடுப்பது எனத் தேர்ந்தெடுக்கவும். Windows இலிருந்து எதுவும் அகற்றப்படாது.</translation>
+        </message>
+        <message>
+            <source>That's more than the %1 free on this computer. Turn something off to make room.</source>
+            <translation>இது இந்தக் கணினியில் காலியாக உள்ள %1 ஐ விட அதிகம். இடம் உண்டாக்க ஏதாவது ஒன்றை முடக்கவும்.</translation>
+        </message>
+        <message>
+            <source>Looking for drives</source>
+            <translation>டிரைவ்களைத் தேடுகிறது</translation>
+        </message>
+        <message>
+            <source>Choose a drive</source>
+            <translation>டிரைவைத் தேர்ந்தெடு</translation>
+        </message>
+        <message>
+            <source>No drive with folders on it was found. Plug one in and look again.</source>
+            <translation>கோப்புறைகள் உள்ள டிரைவ் எதுவும் இல்லை. ஒன்றைச் செருகி மீண்டும் தேடவும்.</translation>
+        </message>
+        <message>
+            <source>Plug it in, then pick the folders to copy.</source>
+            <translation>அதைச் செருகி, நகலெடுக்க வேண்டிய கோப்புறைகளைத் தேர்ந்தெடுக்கவும்.</translation>
+        </message>
+        <message>
+            <source>Look for drives</source>
+            <translation>டிரைவ்களைத் தேடு</translation>
+        </message>
+        <message>
+            <source>Copies in the background once you are signed in. You get a notification when it is done.</source>
+            <translation>நீங்கள் உள்நுழைந்ததும் பின்னணியில் நகலெடுக்கும். முடிந்ததும் உங்களுக்கு அறிவிப்பு வரும்.</translation>
+        </message>
+        <message>
+            <source>Copying in the background. You get a notification when it is done.</source>
+            <translation>பின்னணியில் நகலெடுக்கிறது. முடிந்ததும் உங்களுக்கு அறிவிப்பு வரும்.</translation>
+        </message>
+        <message>
+            <source>Copies in the background. You get a notification when it is done.</source>
+            <translation>பின்னணியில் நகலெடுக்கும். முடிந்ததும் உங்களுக்கு அறிவிப்பு வரும்.</translation>
         </message>
     </context>
     <context>
@@ -378,14 +406,6 @@
     </context>
     <context>
         <name>FirstRun</name>
-        <message>
-            <source>Your files weren't copied from Windows</source>
-            <translation>உங்கள் கோப்புகள் Windows இலிருந்து நகலெடுக்கப்படவில்லை</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
-            <translation>Wild OS ஆல் Windows டிரைவை மீண்டும் திறக்க முடியவில்லை. அதற்குப் பதிலாக கோப்புகளைக் கொண்டு நகலெடுக்கவும்; Windows இல் எதுவும் மாற்றப்படவில்லை.</translation>
-        </message>
         <message>
             <source>Windows mode's background service didn't answer.</source>
             <translation>Windows பயன்முறையின் பின்னணிச் சேவை பதிலளிக்கவில்லை.</translation>
@@ -450,44 +470,20 @@
             <source>the download stopped.</source>
             <translation>பதிவிறக்கம் நின்றுவிட்டது.</translation>
         </message>
+        <message>
+            <source>Your files weren't copied</source>
+            <translation>உங்கள் கோப்புகள் நகலெடுக்கப்படவில்லை</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open that drive again. Copy them with Files instead. Nothing on it was changed.</source>
+            <translation>Wild OS ஆல் அந்த டிரைவை மீண்டும் திறக்க முடியவில்லை. பதிலாக “கோப்புகள்” பயன்பாட்டின் மூலம் நகலெடுக்கவும். அதில் எதுவும் மாற்றப்படவில்லை.</translation>
+        </message>
     </context>
     <context>
         <name>HomeStep</name>
         <message>
-            <source>Make it feel like home</source>
-            <translation>வீடு போல உணரச் செய்யவும்</translation>
-        </message>
-        <message>
-            <source>Coming from Windows? Pick the layout you're used to.</source>
-            <translation>Windows இலிருந்து வருகிறீர்களா? நீங்கள் பழகிய அமைப்பைத் தேர்ந்தெடுக்கவும்.</translation>
-        </message>
-        <message>
-            <source>Taskbar</source>
-            <translation>பணிப்பட்டி</translation>
-        </message>
-        <message>
-            <source>Taskbar layout</source>
-            <translation>பணிப்பட்டி அமைப்பு</translation>
-        </message>
-        <message>
             <source>Centred</source>
             <translation>மையத்தில்</translation>
-        </message>
-        <message>
-            <source>Like Windows 11</source>
-            <translation>Windows 11 போல</translation>
-        </message>
-        <message>
-            <source>Left-aligned</source>
-            <translation>இடதுபுற ஒழுங்கு</translation>
-        </message>
-        <message>
-            <source>Like Windows 10</source>
-            <translation>Windows 10 போல</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
-            <translation>Wild OS ஆல் பணிப்பட்டியை அணுக முடியவில்லை, எனவே அதன் அமைப்பை இப்போது மாற்ற முடியாது. அதை பிறகு அமைப்புகள் &gt; தனிப்பயனாக்கம் &gt; பணிப்பட்டியில் மாற்றலாம்.</translation>
         </message>
         <message>
             <source>Appearance</source>
@@ -530,10 +526,6 @@
             <translation>பொருத்தப்பட்டது</translation>
         </message>
         <message>
-            <source>Along the edge of the screen, like Windows</source>
-            <translation>திரையின் விளிம்பை ஒட்டி, Windows போல</translation>
-        </message>
-        <message>
             <source>Floating</source>
             <translation>மிதக்கும்</translation>
         </message>
@@ -541,13 +533,53 @@
             <source>Rounded panels just above the edge</source>
             <translation>விளிம்புக்குச் சற்று மேலே வட்ட முனைகள் கொண்ட பலகங்கள்</translation>
         </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>உங்களுக்கேற்ப மாற்றுங்கள்</translation>
+        </message>
+        <message>
+            <source>Every change shows straight away, here and on the desktop behind.</source>
+            <translation>ஒவ்வொரு மாற்றமும் உடனே தெரியும், இங்கேயும் பின்னால் உள்ள டெஸ்க்டாப்பிலும்.</translation>
+        </message>
+        <message>
+            <source>More of this is in Settings under Personalisation.</source>
+            <translation>இதுபோன்றவை மேலும் அமைப்புகளில் “தனிப்பயனாக்கம்” என்பதன் கீழ் உள்ளன.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't reach the taskbar, so where its icons sit can't be changed right now. It is in Settings under Personalisation.</source>
+            <translation>Wild OS ஆல் பணிப்பட்டியை அணுக முடியவில்லை, எனவே அதன் ஐகான்கள் இருக்கும் இடத்தை இப்போது மாற்ற முடியாது. இது அமைப்புகளில் “தனிப்பயனாக்கம்” என்பதன் கீழ் உள்ளது.</translation>
+        </message>
+        <message>
+            <source>A preview of your desktop</source>
+            <translation>உங்கள் டெஸ்க்டாப்பின் முன்னோட்டம்</translation>
+        </message>
+        <message>
+            <source>Taskbar icons</source>
+            <translation>பணிப்பட்டி ஐகான்கள்</translation>
+        </message>
+        <message>
+            <source>On the left, like Windows 10</source>
+            <translation>இடப்பக்கம், Windows 10 போல</translation>
+        </message>
+        <message>
+            <source>In the middle, like Windows 11</source>
+            <translation>நடுவில், Windows 11 போல</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>இடது</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen</source>
+            <translation>திரையின் ஓரம் முழுவதும்</translation>
+        </message>
+        <message>
+            <source>Light by day and dark after sunset</source>
+            <translation>பகலில் வெளிர், சூரியன் மறைந்த பின் இருள்</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
-        <message>
-            <source>Region and language</source>
-            <translation>பகுதி மற்றும் மொழி</translation>
-        </message>
         <message>
             <source>Wi-Fi</source>
             <translation>Wi-Fi</translation>
@@ -557,28 +589,36 @@
             <translation>உங்கள் கணக்கு</translation>
         </message>
         <message>
-            <source>Make it feel like home</source>
-            <translation>வீடு போல உணரச் செய்யவும்</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>உங்கள் கோப்புகளைக் கொண்டுவரவும்</translation>
-        </message>
-        <message>
             <source>Your privacy</source>
             <translation>உங்கள் தனியுரிமை</translation>
         </message>
         <message>
-            <source>Your Windows programs</source>
-            <translation>உங்கள் Windows நிரல்கள்</translation>
-        </message>
-        <message>
-            <source>Welcome to Wild OS</source>
-            <translation>Wild OS க்கு வரவேற்கிறோம்</translation>
-        </message>
-        <message>
             <source>Wild OS could not finish setting up. Restart the computer to try again.</source>
             <translation>Wild OS ஆல் அமைப்பை முடிக்க முடியவில்லை. மீண்டும் முயல கணினியை மறுதொடக்கம் செய்யவும்.</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>பகுதி மற்றும் நேரம்</translation>
+        </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>உங்களுக்கேற்ப மாற்றுங்கள்</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>உங்கள் கோப்புகள்</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows நிரல்கள்</translation>
+        </message>
+        <message>
+            <source>Welcome</source>
+            <translation>வரவேற்பு</translation>
+        </message>
+        <message>
+            <source>Set up Wild OS</source>
+            <translation>Wild OS ஐ அமை</translation>
         </message>
     </context>
     <context>
@@ -638,16 +678,8 @@
             <translation>உங்கள் தனியுரிமை</translation>
         </message>
         <message>
-            <source>Here is everything that could leave this computer, in plain English. Change any of it later in Settings.</source>
-            <translation>இந்தக் கணினியை விட்டு வெளியேறக்கூடிய அனைத்தும் இங்கே எளிய மொழியில் உள்ளன. எதையும் பிறகு அமைப்புகளில் மாற்றலாம்.</translation>
-        </message>
-        <message>
             <source>No account, no advertising ID, no tracking</source>
             <translation>கணக்கு இல்லை, விளம்பர ஐடி இல்லை, கண்காணிப்பு இல்லை</translation>
-        </message>
-        <message>
-            <source>Everything below starts off unless it is needed to keep you safe.</source>
-            <translation>உங்களைப் பாதுகாக்கத் தேவைப்பட்டால் தவிர, கீழே உள்ள அனைத்தும் முடக்கத்தில் தொடங்கும்.</translation>
         </message>
         <message>
             <source>Check for security updates</source>
@@ -656,14 +688,6 @@
         <message>
             <source>Checks for fixes once a day. Nothing about you is sent.</source>
             <translation>ஒரு நாளுக்கு ஒருமுறை திருத்தங்களைச் சரிபார்க்கும். உங்களைப் பற்றி எதுவும் அனுப்பப்படாது.</translation>
-        </message>
-        <message>
-            <source>On</source>
-            <translation>இயக்கத்தில்</translation>
-        </message>
-        <message>
-            <source>Off</source>
-            <translation>முடக்கத்தில்</translation>
         </message>
         <message>
             <source>Saving your last change</source>
@@ -678,32 +702,12 @@
             <translation>செயலிழப்பு அறிக்கைகளை அனுப்பு</translation>
         </message>
         <message>
-            <source>Helps fix bugs. Sent only when an app crashes, with nothing personal in it.</source>
-            <translation>பிழைகளைச் சரிசெய்ய உதவும். பயன்பாடு செயலிழக்கும்போது மட்டுமே அனுப்பப்படும், தனிப்பட்ட எதுவும் இல்லாமல்.</translation>
-        </message>
-        <message>
             <source>The crash reporter isn't installed on this computer.</source>
             <translation>செயலிழப்பு அறிக்கையாளர் இந்தக் கணினியில் நிறுவப்படவில்லை.</translation>
         </message>
         <message>
             <source>Location for weather and maps</source>
             <translation>வானிலை மற்றும் வரைபடங்களுக்கான இருப்பிடம்</translation>
-        </message>
-        <message>
-            <source>On. Apps must still ask you before using it. Choose which in Settings, Privacy and security.</source>
-            <translation>இயக்கத்தில். இதைப் பயன்படுத்தும் முன் பயன்பாடுகள் உங்களிடம் கேட்க வேண்டும். எவை என்பதை அமைப்புகள், தனியுரிமை மற்றும் பாதுகாப்பில் தேர்ந்தெடுக்கவும்.</translation>
-        </message>
-        <message>
-            <source>Off. This computer has no location service, so no app can find out where you are.</source>
-            <translation>முடக்கத்தில். இந்தக் கணினியில் இருப்பிடச் சேவை இல்லை, எனவே எந்தப் பயன்பாட்டாலும் நீங்கள் எங்கே இருக்கிறீர்கள் எனக் கண்டறிய முடியாது.</translation>
-        </message>
-        <message>
-            <source>Search the web from Start</source>
-            <translation>தொடங்கு என்பதிலிருந்து இணையத்தில் தேடு</translation>
-        </message>
-        <message>
-            <source>Start searches this computer only. Nothing you type in Start leaves it.</source>
-            <translation>தொடங்கு இந்தக் கணினியை மட்டுமே தேடும். தொடங்கு என்பதில் நீங்கள் தட்டச்சு செய்வது எதுவும் இதை விட்டு வெளியேறாது.</translation>
         </message>
         <message>
             <source>Back</source>
@@ -717,29 +721,37 @@
             <source>Continue</source>
             <translation>தொடர்</translation>
         </message>
+        <message>
+            <source>Everything that could leave this PC, in plain English. Change any of it later in Settings.</source>
+            <translation>இந்தக் கணினியை விட்டு வெளியேறக்கூடிய அனைத்தும், எளிய சொற்களில். எதையும் பிறகு அமைப்புகளில் மாற்றலாம்.</translation>
+        </message>
+        <message>
+            <source>Signing you in.</source>
+            <translation>உங்களை உள்நுழைக்கிறது.</translation>
+        </message>
+        <message>
+            <source>Only when an app crashes, with nothing personal in it.</source>
+            <translation>ஒரு பயன்பாடு செயலிழக்கும்போது மட்டும், தனிப்பட்ட எதுவும் இல்லாமல்.</translation>
+        </message>
+        <message>
+            <source>Apps must still ask you before using it.</source>
+            <translation>அதைப் பயன்படுத்தும் முன் பயன்பாடுகள் உங்களிடம் கேட்டே ஆக வேண்டும்.</translation>
+        </message>
+        <message>
+            <source>The location service isn't installed on this computer.</source>
+            <translation>இந்தக் கணினியில் இருப்பிடச் சேவை நிறுவப்படவில்லை.</translation>
+        </message>
+        <message>
+            <source>Start searches this PC only</source>
+            <translation>“தொடங்கு” இந்தக் கணினியில் மட்டுமே தேடும்</translation>
+        </message>
+        <message>
+            <source>Nothing you type in Start leaves it.</source>
+            <translation>“தொடங்கு” இல் நீங்கள் தட்டச்சு செய்யும் எதுவும் இதைவிட்டு வெளியேறாது.</translation>
+        </message>
     </context>
     <context>
         <name>RegionStep</name>
-        <message>
-            <source>Region and language</source>
-            <translation>பகுதி மற்றும் மொழி</translation>
-        </message>
-        <message>
-            <source>We picked these from the installer. Check they look right; you can change them later in Settings.</source>
-            <translation>இவற்றை நிறுவியிலிருந்து தேர்ந்தெடுத்தோம். அவை சரியாக உள்ளனவா எனப் பார்க்கவும்; பிறகு அமைப்புகளில் மாற்றலாம்.</translation>
-        </message>
-        <message>
-            <source>Takes about 5 minutes. You can change everything later.</source>
-            <translation>சுமார் 5 நிமிடங்கள் ஆகும். எல்லாவற்றையும் பிறகு மாற்றலாம்.</translation>
-        </message>
-        <message>
-            <source>Display language</source>
-            <translation>காட்சி மொழி</translation>
-        </message>
-        <message>
-            <source>Used for local content, like the Store and weather</source>
-            <translation>Store மற்றும் வானிலை போன்ற உள்ளூர் உள்ளடக்கத்துக்குப் பயன்படுத்தப்படும்</translation>
-        </message>
         <message>
             <source>Time zone</source>
             <translation>நேர மண்டலம்</translation>
@@ -777,20 +789,8 @@
             <translation>நேரம்</translation>
         </message>
         <message>
-            <source>Numbers</source>
-            <translation>எண்கள்</translation>
-        </message>
-        <message>
-            <source>Currency</source>
-            <translation>நாணயம்</translation>
-        </message>
-        <message>
             <source>Measurements</source>
             <translation>அளவீடுகள்</translation>
-        </message>
-        <message>
-            <source>Change formats</source>
-            <translation>வடிவங்களை மாற்று</translation>
         </message>
         <message>
             <source>Formats</source>
@@ -805,52 +805,36 @@
             <translation>தொடர்</translation>
         </message>
         <message>
-            <source>Search languages</source>
-            <translation>மொழிகளைத் தேடு</translation>
-        </message>
-        <message>
             <source>Search by city or country</source>
             <translation>நகரம் அல்லது நாட்டின்படி தேடு</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>பகுதி மற்றும் நேரம்</translation>
+        </message>
+        <message>
+            <source>Picked from your language. Check they look right.</source>
+            <translation>உங்கள் மொழியை வைத்துத் தேர்ந்தெடுக்கப்பட்டவை. சரியாக உள்ளதா எனப் பார்க்கவும்.</translation>
+        </message>
+        <message>
+            <source>About 3 minutes. You can change everything later.</source>
+            <translation>சுமார் 3 நிமிடங்கள். அனைத்தையும் பிறகு மாற்றலாம்.</translation>
+        </message>
+        <message>
+            <source>Search by language or country</source>
+            <translation>மொழி அல்லது நாடு வாரியாகத் தேடு</translation>
+        </message>
+        <message>
+            <source>Dates, numbers, money and measurements.</source>
+            <translation>தேதிகள், எண்கள், பணம், அளவீடுகள்.</translation>
+        </message>
+        <message>
+            <source>Money</source>
+            <translation>பணம்</translation>
         </message>
     </context>
     <context>
         <name>Sidebar</name>
-        <message>
-            <source>Welcome</source>
-            <translation>வரவேற்பு</translation>
-        </message>
-        <message>
-            <source>Make it feel like home</source>
-            <translation>வீடு போல உணரச் செய்யவும்</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>உங்கள் கோப்புகளைக் கொண்டுவரவும்</translation>
-        </message>
-        <message>
-            <source>Your privacy</source>
-            <translation>உங்கள் தனியுரிமை</translation>
-        </message>
-        <message>
-            <source>Apps to get started</source>
-            <translation>தொடங்குவதற்கான பயன்பாடுகள்</translation>
-        </message>
-        <message>
-            <source>Setup steps</source>
-            <translation>அமைப்புப் படிகள்</translation>
-        </message>
-        <message>
-            <source>%1, done</source>
-            <translation>%1, முடிந்தது</translation>
-        </message>
-        <message>
-            <source>%1, current step</source>
-            <translation>%1, தற்போதைய படி</translation>
-        </message>
-        <message>
-            <source>You can change all of this later in Settings &gt; Personalisation.</source>
-            <translation>இவை அனைத்தையும் பிறகு அமைப்புகள் &gt; தனிப்பயனாக்கத்தில் மாற்றலாம்.</translation>
-        </message>
         <message>
             <source>Set up later</source>
             <translation>பிறகு அமை</translation>
@@ -880,10 +864,6 @@
         <message>
             <source>Connect to Wi-Fi</source>
             <translation>Wi-Fi உடன் இணை</translation>
-        </message>
-        <message>
-            <source>Wild OS needs the internet to fetch security updates and set up Windows programs.</source>
-            <translation>பாதுகாப்பு புதுப்பிப்புகளைப் பெறவும் Windows நிரல்களை அமைக்கவும் Wild OS க்கு இணையம் தேவை.</translation>
         </message>
         <message>
             <source>You can skip this and connect later.</source>
@@ -974,10 +954,6 @@
             <translation>நீங்கள் நெட்வொர்க் கேபிளுடன் இணைக்கப்பட்டுள்ளீர்கள்.</translation>
         </message>
         <message>
-            <source>Using a network cable? You are already connected.</source>
-            <translation>நெட்வொர்க் கேபிளைப் பயன்படுத்துகிறீர்களா? நீங்கள் ஏற்கனவே இணைக்கப்பட்டுள்ளீர்கள்.</translation>
-        </message>
-        <message>
             <source>The online service didn't answer. You can change the time zone in Settings.</source>
             <translation>இணையச் சேவை பதிலளிக்கவில்லை. நேர மண்டலத்தை அமைப்புகளில் மாற்றலாம்.</translation>
         </message>
@@ -1028,6 +1004,26 @@
         <message>
             <source>That couldn't be saved. Wild OS asks again once you're signed in.</source>
             <translation>அதைச் சேமிக்க முடியவில்லை. நீங்கள் உள்நுழைந்ததும் Wild OS மீண்டும் கேட்கும்.</translation>
+        </message>
+        <message>
+            <source>Wild OS uses the internet for security updates and to finish the things you chose.</source>
+            <translation>பாதுகாப்புப் புதுப்பிப்புகளுக்கும், நீங்கள் தேர்ந்தெடுத்தவற்றை முடிக்கவும் Wild OS இணையத்தைப் பயன்படுத்தும்.</translation>
+        </message>
+        <message>
+            <source>Secured</source>
+            <translation>பாதுகாப்பானது</translation>
+        </message>
+        <message>
+            <source>Join</source>
+            <translation>சேர்</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>சேர்</translation>
+        </message>
+        <message>
+            <source>Using a network cable? This step is skipped when you are already online.</source>
+            <translation>நெட்வொர்க் கேபிளைப் பயன்படுத்துகிறீர்களா? ஏற்கனவே ஆன்லைனில் இருந்தால் இந்தப் படி தவிர்க்கப்படும்.</translation>
         </message>
     </context>
     <context>
@@ -1140,10 +1136,6 @@
             <translation>இந்தக் கணினியில் உள்ள Windows BitLocker மூலம் குறியாக்கம் செய்யப்பட்டுள்ளது, எனவே Wild OS ஆல் அதிலிருந்து உங்கள் கோப்புகளைப் படிக்க முடியாது. அதற்குப் பதிலாக Windows இலிருந்து அவற்றை USB டிரைவுக்கு நகலெடுக்கவும்.</translation>
         </message>
         <message>
-            <source>There's no Windows on this computer, so there's nothing to copy. If your files are on a USB drive, open Files after setup.</source>
-            <translation>இந்தக் கணினியில் Windows இல்லை, எனவே நகலெடுக்க எதுவும் இல்லை. உங்கள் கோப்புகள் USB டிரைவில் இருந்தால், அமைப்புக்குப் பிறகு கோப்புகளைத் திறக்கவும்.</translation>
-        </message>
-        <message>
             <source>Not found</source>
             <translation>கிடைக்கவில்லை</translation>
         </message>
@@ -1214,6 +1206,14 @@
         <message>
             <source>Copying %1, %2. You can start using Wild OS while it runs.</source>
             <translation>%1, %2 ஐ நகலெடுக்கிறது. இது இயங்கும்போது நீங்கள் Wild OS ஐப் பயன்படுத்தத் தொடங்கலாம்.</translation>
+        </message>
+        <message>
+            <source>There is no Windows on this PC to copy from. You can copy from a USB drive or another disk.</source>
+            <translation>நகலெடுக்க இந்தக் கணினியில் Windows இல்லை. USB டிரைவ் அல்லது வேறு வட்டிலிருந்து நகலெடுக்கலாம்.</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>காலி</translation>
         </message>
     </context>
     <context>

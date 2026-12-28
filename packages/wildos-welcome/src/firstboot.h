@@ -1,5 +1,6 @@
 #pragma once
 
+#include <QColor>
 #include <QDBusMessage>
 #include <QObject>
 #include <QQmlEngine>
@@ -9,9 +10,8 @@
 #include "wifi.h"
 
 /* The first boot setup session (wildos-welcome --setup): steps 1 to 3,
- * region and language, Wi-Fi and the account (FirstRegion, FirstWifi and
- * FirstAccount), and the end of step 7, which hands everything to the new
- * account and signs in to it.
+ * region and time, Wi-Fi and the account, and the end of the last step,
+ * which hands everything to the new account and signs in to it.
  *
  * It runs as the locked wildos-setup account. The time zone goes through
  * systemd-timedated and Wi-Fi through NetworkManager, both allowed for that
@@ -45,9 +45,11 @@ class FirstBoot : public QObject
     // every network the computer joins sees it.
     Q_PROPERTY(QString suggestedComputerName READ suggestedComputerName CONSTANT)
     Q_PROPERTY(bool encrypted READ encrypted CONSTANT)
-    // The pictures an account can start with: Wild OS's own, then the
-    // photos that come with the desktop.
-    Q_PROPERTY(QStringList pictures READ pictures CONSTANT)
+
+    // What the disk said about the password typed for it: "" before there
+    // is one, "checking", "right", "wrong", or "failed" with diskCheckError.
+    Q_PROPERTY(QString diskCheck READ diskCheck NOTIFY diskCheckChanged)
+    Q_PROPERTY(QString diskCheckError READ diskCheckError NOTIFY diskCheckChanged)
 
     // "", "creating", "created", "finishing", "signing-in" or "failed",
     // with the reason in error.
@@ -72,7 +74,8 @@ public:
     QString lookupState() const { return m_lookupState; }
     QString suggestedComputerName() const { return m_computerName; }
     bool encrypted() const;
-    QStringList pictures() const;
+    QString diskCheck() const { return m_diskCheck; }
+    QString diskCheckError() const { return m_diskCheckError; }
     QString state() const { return m_state; }
     QString error() const { return m_error; }
     QString firstName() const { return m_firstName; }
@@ -87,6 +90,17 @@ public:
                                    const QString &picture);
     /* An account that has no password, after the warning. */
     Q_INVOKABLE void createAccountWithoutPassword(const QString &realName, const QString &computerName, bool autoLogin, const QString &picture);
+    /* One password for everything: the disk password becomes the account's
+     * too, and unlocking the disk signs in. The service checks it again. */
+    Q_INVOKABLE void createAccountWithDiskPassword(const QString &realName, const QString &computerName, const QString &password, const QString &picture);
+    /* Asks whether this is the disk password, a moment after the typing
+     * stops; diskCheck says. */
+    Q_INVOKABLE void checkDiskPassword(const QString &password);
+    /* The first letter of a name, as a picture shows it. */
+    Q_INVOKABLE QString initialOf(const QString &name) const;
+    /* That letter on a colour, as a data URL: what the page shows is what
+     * the account gets. */
+    Q_INVOKABLE QString initialPicture(const QString &initial, const QColor &colour, const QString &family) const;
     /* Hands steps 4 to 7 (plan) to the new account and signs in to it: the
      * session ends there. */
     Q_INVOKABLE void finish(const QVariantMap &plan);
@@ -101,8 +115,12 @@ Q_SIGNALS:
     void stateChanged();
     void regionApplied(bool ok, const QString &message);
     void accountCreated();
+    void diskCheckChanged();
 
 private:
+    bool busy() const;
+    void askDisk();
+    void setDiskCheck(const QString &result, const QString &error = {});
     void makeAccount(const QDBusMessage &call, const QString &realName);
     void readLocales();
     void readZones();
@@ -121,6 +139,11 @@ private:
     QString m_timeZone;
     QString m_zoneSource;
     QString m_lookupState;
+    QString m_diskTyped;
+    QString m_diskCheck;
+    QString m_diskCheckError;
+    bool m_diskAsking = false;
+    QTimer m_diskPause;
     QString m_state;
     QString m_error;
     QString m_firstName;

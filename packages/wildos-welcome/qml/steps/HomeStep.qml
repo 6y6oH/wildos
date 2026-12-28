@@ -1,12 +1,11 @@
 import QtQuick
 import QtQuick.Layouts
-import QtQuick.Templates as T
 import WildOS.Welcome
 import WildOS.UI as UI
 
-// Step 4, from Welcome.dc.html (3.6): taskbar layout, appearance and accent.
-// Each choice is applied the moment it is picked, so the desktop behind
-// the sheet changes with it.
+// Make it yours: a live picture of the desktop, then the taskbar, appearance
+// and accent. Each choice is applied the moment it is picked, so the
+// preview, the desktop behind and the sheet all change with it.
 StepPage {
     id: page
 
@@ -15,276 +14,112 @@ StepPage {
 
     // The first step of an account's own welcome has nothing before it.
     property bool canGoBack: true
+    property string time
+    property string date
 
-    title: qsTr("Make it feel like home")
-    subtitle: qsTr("Coming from Windows? Pick the layout you're used to.")
-    gap: 24
+    title: qsTr("Make it yours")
+    subtitle: qsTr("Every change shows straight away, here and on the desktop behind.")
+    note: Setup.taskbarLayoutKnown ? qsTr("More of this is in Settings under Personalisation.")
+        : qsTr("Wild OS couldn't reach the taskbar, so where its icons sit can't be changed right now. It is in Settings under Personalisation.")
     Component.onCompleted: focusQuietly(continueButton)
 
-    ColumnLayout {
+    DesktopPreview {
+        Layout.alignment: Qt.AlignHCenter
+        Layout.preferredWidth: Math.min(560, page.width - 80)
+        Layout.preferredHeight: 230
+        leftAligned: Setup.taskbarLayout === Setup.LeftAligned
+        floating: Setup.taskbarFloating
+        time: page.time
+        date: page.date
+        Accessible.role: Accessible.Graphic
+        Accessible.name: qsTr("A preview of your desktop")
+    }
+
+    UI.Card {
         Layout.fillWidth: true
-        spacing: 10
 
-        UI.Label {
-            text: qsTr("Taskbar")
-            size: 14
-            font.weight: UI.Style.weightSemiBold
-            Accessible.role: Accessible.Heading
-        }
+        Column {
+            width: parent.width
 
-        RowLayout {
-            Layout.fillWidth: true
-            spacing: 12
-            Accessible.role: Accessible.Grouping
-            Accessible.name: qsTr("Taskbar layout")
+            UI.ListRow {
+                question: true
+                title: qsTr("Taskbar icons")
+                description: Setup.taskbarLayout === Setup.LeftAligned ? qsTr("On the left, like Windows 10") : qsTr("In the middle, like Windows 11")
 
-            Repeater {
-                model: [
-                    { layout: 0, name: qsTr("Centred"), hint: qsTr("Like Windows 11") },
-                    { layout: 1, name: qsTr("Left-aligned"), hint: qsTr("Like Windows 10") }
-                ]
-
-                UI.ChoiceCard {
-                    id: card
-
-                    required property var modelData
-
-                    Layout.fillWidth: true
-                    Layout.preferredWidth: 1
-                    Layout.fillHeight: true
-                    padding: 10
-                    bottomPadding: 14
-                    radius: UI.Style.radiusLg
-                    title: modelData.name
-                    description: modelData.hint
-                    checkable: false
-                    checked: Setup.taskbarLayout === modelData.layout
+                UI.Segments {
+                    accessibleName: qsTr("Taskbar icons")
                     enabled: Setup.taskbarLayoutKnown
-                    onClicked: Setup.setTaskbarLayout(modelData.layout)
-
-                    TaskbarPreview {
-                        Layout.fillWidth: true
-                        Layout.preferredHeight: 112
-                        leftAligned: card.modelData.layout === 1
-                        floating: Setup.taskbarFloating
-                    }
+                    opacity: enabled ? 1 : UI.Style.disabledOpacity
+                    current: Setup.taskbarLayout
+                    model: [
+                        { value: Setup.Centred, text: qsTr("Centred") },
+                        { value: Setup.LeftAligned, text: qsTr("Left") }
+                    ]
+                    onPicked: value => Setup.setTaskbarLayout(value)
                 }
             }
-        }
 
-        // The pictures above follow this choice, so what is picked is what
-        // the desktop has.
-        RowLayout {
-            Layout.fillWidth: true
-            spacing: 12
-            Accessible.role: Accessible.Grouping
-            Accessible.name: qsTr("Taskbar style")
+            UI.ListRow {
+                question: true
+                title: qsTr("Taskbar style")
+                description: Setup.taskbarFloating ? qsTr("Rounded panels just above the edge") : qsTr("Along the edge of the screen")
 
-            Repeater {
-                model: [
-                    { floating: false, name: qsTr("Docked"), hint: qsTr("Along the edge of the screen, like Windows") },
-                    { floating: true, name: qsTr("Floating"), hint: qsTr("Rounded panels just above the edge") }
-                ]
-
-                UI.ChoiceCard {
-                    required property var modelData
-
-                    Layout.fillWidth: true
-                    Layout.preferredWidth: 1
-                    Layout.fillHeight: true
-                    padding: 14
-                    radius: UI.Style.radiusMd
-                    title: modelData.name
-                    description: modelData.hint
-                    checkable: false
-                    checked: Setup.taskbarFloating === modelData.floating
-                    onClicked: Setup.setTaskbarFloating(modelData.floating)
+                UI.Segments {
+                    accessibleName: qsTr("Taskbar style")
+                    current: Setup.taskbarFloating
+                    model: [
+                        { value: false, text: qsTr("Docked") },
+                        { value: true, text: qsTr("Floating") }
+                    ]
+                    onPicked: value => Setup.setTaskbarFloating(value)
                 }
             }
-        }
 
-        UI.Label {
-            Layout.fillWidth: true
-            visible: !Setup.taskbarLayoutKnown
-            text: qsTr("Wild OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings > Personalisation > Taskbar.")
-            size: 12
-            color: UI.Style.inkMuted
-            wrapMode: Text.WordWrap
-            elide: Text.ElideNone
-        }
-    }
+            // Automatic switches at sunrise and sunset (wildos-auto-theme).
+            UI.ListRow {
+                readonly property bool light: Setup.hasColourScheme("WildOSLight")
 
-    ColumnLayout {
-        Layout.fillWidth: true
-        spacing: 10
+                question: true
+                title: qsTr("Appearance")
+                description: !light ? qsTr("The light theme is not installed on this computer")
+                    : Setup.automaticTheme ? qsTr("Light by day and dark after sunset") : ""
+                minHeight: 62
 
-        UI.Label {
-            text: qsTr("Appearance")
-            size: 14
-            font.weight: UI.Style.weightSemiBold
-            Accessible.role: Accessible.Heading
-        }
-
-        RowLayout {
-            Layout.fillWidth: true
-            spacing: 12
-            Accessible.role: Accessible.Grouping
-            Accessible.name: qsTr("Appearance")
-
-            // Light and Automatic need the light colour scheme installed;
-            // without it they are held back with the reason on hover, as
-            // Settings > Personalisation shows them. Automatic switches at
-            // sunrise and sunset (wildos-auto-theme).
-            Repeater {
-                model: [
-                    // Each theme's page ground, as WildOS.UI draws it: a
-                    // preview of the scheme itself.
-                    { name: qsTr("Dark"), scheme: "WildOS", swatch: ["#16181c"] },
-                    { name: qsTr("Light"), scheme: "WildOSLight", swatch: ["#eef1f7"] },
-                    { name: qsTr("Automatic"), scheme: "", swatch: ["#eef1f7", "#16181c"] }
-                ]
-
-                Item {
-                    id: mode
-
-                    required property var modelData
-                    readonly property bool automatic: modelData.scheme.length === 0
-                    readonly property bool available: Setup.hasColourScheme(automatic ? "WildOSLight" : modelData.scheme)
-                    readonly property string reason: qsTr("The light theme is not installed on this computer")
-
-                    Layout.fillWidth: true
-                    Layout.preferredWidth: 1
-                    implicitHeight: modeCard.implicitHeight
-
-                    HoverHandler {
-                        id: modeHover
-                    }
-
-                    UI.Tooltip {
-                        text: mode.reason
-                        visible: !mode.available && modeHover.hovered
-                    }
-
-                    UI.ChoiceCard {
-                        id: modeCard
-                        width: parent.width
-                        padding: 14
-                        radius: UI.Style.radiusMd
-                        checkable: false
-                        checked: mode.automatic ? Setup.automaticTheme : !Setup.automaticTheme && Setup.colourScheme === mode.modelData.scheme
-                        enabled: mode.available
-                        Accessible.name: mode.modelData.name
-                        Accessible.description: mode.available ? "" : mode.reason
-                        onClicked: mode.automatic ? Setup.setAutomaticTheme() : Setup.setColourScheme(mode.modelData.scheme)
-
-                        RowLayout {
-                            Layout.fillWidth: true
-                            spacing: 12
-
-                            Rectangle {
-                                implicitWidth: 30
-                                implicitHeight: 30
-                                radius: UI.Style.radiusSm
-                                clip: true
-                                color: mode.modelData.swatch[0]
-                                border.width: 1
-                                border.color: UI.Style.borderControl
-
-                                Rectangle {
-                                    visible: mode.modelData.swatch.length > 1
-                                    x: 15
-                                    width: 15
-                                    height: 30
-                                    color: mode.modelData.swatch[1] || "transparent"
-                                }
-                            }
-
-                            UI.Label {
-                                Layout.fillWidth: true
-                                text: mode.modelData.name
-                                size: 14
-                                font.weight: modeCard.checked ? UI.Style.weightSemiBold : UI.Style.weightMedium
-                            }
-                        }
-                    }
+                UI.Segments {
+                    accessibleName: qsTr("Appearance")
+                    current: Setup.automaticTheme ? "auto" : Setup.colourScheme
+                    model: [
+                        { value: "WildOS", text: qsTr("Dark") },
+                        { value: "WildOSLight", text: qsTr("Light"), enabled: parent.light },
+                        { value: "auto", text: qsTr("Automatic"), enabled: parent.light }
+                    ]
+                    onPicked: value => value === "auto" ? Setup.setAutomaticTheme() : Setup.setColourScheme(value)
                 }
             }
-        }
-    }
 
-    ColumnLayout {
-        Layout.fillWidth: true
-        spacing: 10
+            UI.ListRow {
+                question: true
+                title: qsTr("Accent colour")
 
-        UI.Label {
-            text: qsTr("Accent colour")
-            size: 14
-            font.weight: UI.Style.weightSemiBold
-            Accessible.role: Accessible.Heading
-        }
+                Row {
+                    readonly property string accessibleName: qsTr("Accent colour")
 
-        Row {
-            spacing: 12
-            Accessible.role: Accessible.Grouping
-            Accessible.name: qsTr("Accent colour")
+                    spacing: 14
+                    rightPadding: 4
+                    Accessible.role: Accessible.Grouping
+                    Accessible.name: accessibleName
 
-            Repeater {
-                model: UI.Style.accents
+                    Repeater {
+                        model: UI.Style.accents
 
-                T.AbstractButton {
-                    id: swatch
-
-                    required property var modelData
-                    readonly property bool chosen: Qt.colorEqual(Setup.accent, modelData.colour)
-
-                    width: 36
-                    height: 36
-                    padding: 0
-                    hoverEnabled: true
-                    focusPolicy: Qt.StrongFocus
-                    Accessible.name: modelData.name
-                    Accessible.role: Accessible.RadioButton
-                    Accessible.checkable: true
-                    Accessible.checked: chosen
-                    onClicked: Setup.setAccent(modelData.colour)
-
-                    // box-shadow: 0 0 0 3px <sheet>, 0 0 0 5px <accent>.
-                    // The swatches are the accents themselves, so their
-                    // colours come from the accent list, not the scheme.
-                    background: Item {
-                        Rectangle {
-                            anchors.centerIn: parent
-                            width: 46
-                            height: 46
-                            radius: 23
-                            visible: swatch.chosen
-                            color: swatch.modelData.colour
-                        }
-
-                        Rectangle {
-                            anchors.centerIn: parent
-                            width: 42
-                            height: 42
-                            radius: 21
-                            visible: swatch.chosen
-                            color: UI.Style.windowOpaque
-                        }
-
-                        Rectangle {
-                            anchors.fill: parent
-                            radius: 18
-                            color: swatch.modelData.colour
-                            scale: swatch.down ? 0.96 : swatch.hovered && !swatch.chosen ? 1.06 : 1
-                            Behavior on scale {
-                                NumberAnimation { duration: UI.Style.hoverDuration }
-                            }
-                        }
-
-                        UI.FocusRing {
-                            visible: swatch.visualFocus
-                            anchors.margins: swatch.chosen ? -9 : -4
-                            targetRadius: 18
-                            radius: width / 2
+                        UI.Swatch {
+                            required property var modelData
+                            size: 24
+                            colour: modelData.colour
+                            name: modelData.name
+                            selected: Qt.colorEqual(Setup.accent, modelData.colour)
+                            Accessible.checkable: true
+                            onClicked: Setup.setAccent(modelData.colour)
                         }
                     }
                 }

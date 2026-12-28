@@ -90,8 +90,8 @@ void startCopy(QJsonObject job)
         weMounted = reply.isValid();
     }
     if (root.isEmpty()) {
-        Background::notify(QCoreApplication::translate("FirstRun", "Your files weren't copied from Windows"),
-                           QCoreApplication::translate("FirstRun", "Wild OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows."));
+        Background::notify(QCoreApplication::translate("FirstRun", "Your files weren't copied"),
+                           QCoreApplication::translate("FirstRun", "Wild OS couldn't open that drive again. Copy them with Files instead. Nothing on it was changed."));
         return;
     }
 

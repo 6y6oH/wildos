@@ -8,24 +8,12 @@
             <translation>Gawin ang account mo</translation>
         </message>
         <message>
-            <source>This account lives on this computer only. Wild OS never asks you to sign in online.</source>
-            <translation>Sa computer na ito lang ang account na ito. Hindi kailanman hihilingin ng Wild OS na mag-sign in ka online.</translation>
-        </message>
-        <message>
             <source>Creating your account.</source>
             <translation>Ginagawa ang account mo.</translation>
         </message>
         <message>
             <source>The hint can't contain the password itself.</source>
             <translation>Hindi maaaring maglaman ng mismong password ang hint.</translation>
-        </message>
-        <message>
-            <source>This is also the password for installing software and changing settings.</source>
-            <translation>Ito rin ang password sa pag-install ng software at pagbabago ng mga setting.</translation>
-        </message>
-        <message>
-            <source>Choose picture</source>
-            <translation>Pumili ng larawan</translation>
         </message>
         <message>
             <source>Your name</source>
@@ -84,18 +72,6 @@
             <translation>Opsyonal</translation>
         </message>
         <message>
-            <source>Choose a picture</source>
-            <translation>Pumili ng larawan</translation>
-        </message>
-        <message>
-            <source>You can use one of your own photos later, in Settings &gt; Accounts.</source>
-            <translation>Maaari kang gumamit ng sarili mong larawan mamaya, sa Mga Setting &gt; Mga Account.</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <translation>Isara</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>Bumalik</translation>
         </message>
@@ -114,6 +90,50 @@
         <message>
             <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
             <translation>Mas ligtas ang awtomatikong pag-sign in. Maglagay ng password dito, pagkatapos ay i-on ito sa Mga Setting &gt; Mga Account &gt; Mga opsyon sa pag-sign in.</translation>
+        </message>
+        <message>
+            <source>It lives on this PC only. Wild OS never asks you to sign in online.</source>
+            <translation>Sa PC na ito lang ito. Hindi kailanman hihilingin ng Wild OS na mag-sign in ka online.</translation>
+        </message>
+        <message>
+            <source>You can add your own photo later in Settings, under Accounts.</source>
+            <translation>Maidaragdag mo ang sarili mong larawan sa ibang pagkakataon sa Mga Setting, sa ilalim ng Mga Account.</translation>
+        </message>
+        <message>
+            <source>Use one password for everything</source>
+            <translation>Gumamit ng isang password para sa lahat</translation>
+        </message>
+        <message>
+            <source>The same password unlocks the disk, signs you in and installs software.</source>
+            <translation>Iisang password ang nag-a-unlock sa disk, nagsa-sign in sa iyo at nag-i-install ng software.</translation>
+        </message>
+        <message>
+            <source>The disk keeps its own password. You choose a second one for this account.</source>
+            <translation>May sariling password pa rin ang disk. Pipili ka ng pangalawa para sa account na ito.</translation>
+        </message>
+        <message>
+            <source>Your disk password</source>
+            <translation>Ang password ng disk mo</translation>
+        </message>
+        <message>
+            <source>That's right</source>
+            <translation>Tama iyan</translation>
+        </message>
+        <message>
+            <source>That is not the disk password yet</source>
+            <translation>Hindi pa iyan ang password ng disk</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Sinusuri</translation>
+        </message>
+        <message>
+            <source>Type it once more to use it for this account too.</source>
+            <translation>I-type ito nang isa pang beses para gamitin din sa account na ito.</translation>
+        </message>
+        <message>
+            <source>Also used to install software and change settings.</source>
+            <translation>Ginagamit din para mag-install ng software at magbago ng mga setting.</translation>
         </message>
     </context>
     <context>
@@ -265,36 +285,12 @@
             <translation>Dalhin ang mga file mo</translation>
         </message>
         <message>
-            <source>We found Windows on this computer. Choose what to copy into Wild OS. Nothing is removed from Windows.</source>
-            <translation>Nakakita kami ng Windows sa computer na ito. Piliin kung ano ang kokopyahin sa Wild OS. Walang aalisin sa Windows.</translation>
-        </message>
-        <message>
-            <source>Looking for Windows on this computer. Nothing on it will be changed.</source>
-            <translation>Hinahanap ang Windows sa computer na ito. Walang babaguhin dito.</translation>
-        </message>
-        <message>
             <source>Copy your documents, photos and music from Windows. Nothing is removed from Windows.</source>
             <translation>Kopyahin ang mga dokumento, larawan at musika mo mula sa Windows. Walang aalisin sa Windows.</translation>
         </message>
         <message>
-            <source>Copies in the background once you're signed in. You'll get a notification when it's done.</source>
-            <translation>Kokopya sa background kapag naka-sign in ka na. May matatanggap kang notification kapag tapos na.</translation>
-        </message>
-        <message>
-            <source>Copying in the background. You'll get a notification when it's done.</source>
-            <translation>Kumokopya sa background. May matatanggap kang notification kapag tapos na.</translation>
-        </message>
-        <message>
             <source>Working out how much there is to copy.</source>
             <translation>Kinukuwenta kung gaano karami ang kokopyahin.</translation>
-        </message>
-        <message>
-            <source>That's more than the %1 free on this computer. Untick something to make room.</source>
-            <translation>Mas marami iyon kaysa sa %1 na libre sa computer na ito. Alisin ang check sa isa para magkaroon ng espasyo.</translation>
-        </message>
-        <message>
-            <source>Looking for Windows</source>
-            <translation>Hinahanap ang Windows</translation>
         </message>
         <message>
             <source>Windows is locked</source>
@@ -303,10 +299,6 @@
         <message>
             <source>Windows can't be read right now</source>
             <translation>Hindi mabasa ang Windows ngayon</translation>
-        </message>
-        <message>
-            <source>No Windows found</source>
-            <translation>Walang nakitang Windows</translation>
         </message>
         <message>
             <source>This takes a few seconds.</source>
@@ -329,16 +321,8 @@
             <translation>Sinusukat</translation>
         </message>
         <message>
-            <source>Skip</source>
-            <translation>Laktawan</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>Bumalik</translation>
-        </message>
-        <message>
-            <source>Copy and continue</source>
-            <translation>Kopyahin at magpatuloy</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -347,6 +331,50 @@
         <message>
             <source>%1, user folder "%2"</source>
             <translation>%1, user folder "%2"</translation>
+        </message>
+        <message>
+            <source>Choose what to copy. Nothing is removed from the drive.</source>
+            <translation>Piliin kung ano ang kokopyahin. Walang aalisin sa drive.</translation>
+        </message>
+        <message>
+            <source>We found Windows on this PC. Choose what to copy. Nothing is removed from Windows.</source>
+            <translation>Nakita namin ang Windows sa PC na ito. Piliin kung ano ang kokopyahin. Walang aalisin sa Windows.</translation>
+        </message>
+        <message>
+            <source>That's more than the %1 free on this computer. Turn something off to make room.</source>
+            <translation>Mas malaki iyan kaysa sa %1 na libre sa computer na ito. May i-off ka para magkaroon ng espasyo.</translation>
+        </message>
+        <message>
+            <source>Looking for drives</source>
+            <translation>Naghahanap ng mga drive</translation>
+        </message>
+        <message>
+            <source>Choose a drive</source>
+            <translation>Pumili ng drive</translation>
+        </message>
+        <message>
+            <source>No drive with folders on it was found. Plug one in and look again.</source>
+            <translation>Walang nakitang drive na may mga folder. Magsaksak ng isa at maghanap muli.</translation>
+        </message>
+        <message>
+            <source>Plug it in, then pick the folders to copy.</source>
+            <translation>Isaksak ito, pagkatapos ay piliin ang mga folder na kokopyahin.</translation>
+        </message>
+        <message>
+            <source>Look for drives</source>
+            <translation>Maghanap ng mga drive</translation>
+        </message>
+        <message>
+            <source>Copies in the background once you are signed in. You get a notification when it is done.</source>
+            <translation>Kokopya sa background kapag naka-sign in ka na. May matatanggap kang notification kapag tapos na.</translation>
+        </message>
+        <message>
+            <source>Copying in the background. You get a notification when it is done.</source>
+            <translation>Kumokopya sa background. May matatanggap kang notification kapag tapos na.</translation>
+        </message>
+        <message>
+            <source>Copies in the background. You get a notification when it is done.</source>
+            <translation>Kokopya sa background. May matatanggap kang notification kapag tapos na.</translation>
         </message>
     </context>
     <context>
@@ -378,14 +406,6 @@
     </context>
     <context>
         <name>FirstRun</name>
-        <message>
-            <source>Your files weren't copied from Windows</source>
-            <translation>Hindi nakopya ang mga file mo mula sa Windows</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
-            <translation>Hindi na nabuksan ng Wild OS ang drive ng Windows. Kopyahin ang mga ito gamit ang Mga File sa halip; walang binago sa Windows.</translation>
-        </message>
         <message>
             <source>Windows mode's background service didn't answer.</source>
             <translation>Hindi sumagot ang background service ng Windows mode.</translation>
@@ -450,44 +470,20 @@
             <source>the download stopped.</source>
             <translation>huminto ang download.</translation>
         </message>
+        <message>
+            <source>Your files weren't copied</source>
+            <translation>Hindi nakopya ang mga file mo</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open that drive again. Copy them with Files instead. Nothing on it was changed.</source>
+            <translation>Hindi na mabuksan ulit ng Wild OS ang drive na iyon. Kopyahin na lang ang mga ito gamit ang Mga File. Walang binago roon.</translation>
+        </message>
     </context>
     <context>
         <name>HomeStep</name>
         <message>
-            <source>Make it feel like home</source>
-            <translation>Gawin itong parang tahanan</translation>
-        </message>
-        <message>
-            <source>Coming from Windows? Pick the layout you're used to.</source>
-            <translation>Galing sa Windows? Piliin ang layout na nakasanayan mo.</translation>
-        </message>
-        <message>
-            <source>Taskbar</source>
-            <translation>Taskbar</translation>
-        </message>
-        <message>
-            <source>Taskbar layout</source>
-            <translation>Layout ng taskbar</translation>
-        </message>
-        <message>
             <source>Centred</source>
             <translation>Naka-center</translation>
-        </message>
-        <message>
-            <source>Like Windows 11</source>
-            <translation>Gaya ng Windows 11</translation>
-        </message>
-        <message>
-            <source>Left-aligned</source>
-            <translation>Naka-align sa kaliwa</translation>
-        </message>
-        <message>
-            <source>Like Windows 10</source>
-            <translation>Gaya ng Windows 10</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
-            <translation>Hindi naabot ng Wild OS ang taskbar, kaya hindi mababago ang layout nito ngayon. Maaari mo itong baguhin mamaya sa Mga Setting &gt; Pag-personalize &gt; Taskbar.</translation>
         </message>
         <message>
             <source>Appearance</source>
@@ -530,10 +526,6 @@
             <translation>Naka-dock</translation>
         </message>
         <message>
-            <source>Along the edge of the screen, like Windows</source>
-            <translation>Sa gilid ng screen, gaya ng Windows</translation>
-        </message>
-        <message>
             <source>Floating</source>
             <translation>Lumulutang</translation>
         </message>
@@ -541,13 +533,53 @@
             <source>Rounded panels just above the edge</source>
             <translation>Mga bilugang panel na bahagyang nakaangat sa gilid ng screen</translation>
         </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>Gawin itong sa iyo</translation>
+        </message>
+        <message>
+            <source>Every change shows straight away, here and on the desktop behind.</source>
+            <translation>Agad na makikita ang bawat pagbabago, dito at sa desktop sa likod.</translation>
+        </message>
+        <message>
+            <source>More of this is in Settings under Personalisation.</source>
+            <translation>Mayroon pang ganito sa Mga Setting sa ilalim ng Pag-personalize.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't reach the taskbar, so where its icons sit can't be changed right now. It is in Settings under Personalisation.</source>
+            <translation>Hindi maabot ng Wild OS ang taskbar, kaya hindi mababago ngayon kung nasaan ang mga icon nito. Nasa Mga Setting ito sa ilalim ng Pag-personalize.</translation>
+        </message>
+        <message>
+            <source>A preview of your desktop</source>
+            <translation>Preview ng desktop mo</translation>
+        </message>
+        <message>
+            <source>Taskbar icons</source>
+            <translation>Mga icon ng taskbar</translation>
+        </message>
+        <message>
+            <source>On the left, like Windows 10</source>
+            <translation>Sa kaliwa, gaya ng Windows 10</translation>
+        </message>
+        <message>
+            <source>In the middle, like Windows 11</source>
+            <translation>Sa gitna, gaya ng Windows 11</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>Kaliwa</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen</source>
+            <translation>Sa gilid ng screen</translation>
+        </message>
+        <message>
+            <source>Light by day and dark after sunset</source>
+            <translation>Maliwanag sa araw at madilim paglubog ng araw</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
-        <message>
-            <source>Region and language</source>
-            <translation>Rehiyon at wika</translation>
-        </message>
         <message>
             <source>Wi-Fi</source>
             <translation>Wi-Fi</translation>
@@ -557,28 +589,36 @@
             <translation>Ang account mo</translation>
         </message>
         <message>
-            <source>Make it feel like home</source>
-            <translation>Gawin itong parang tahanan</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>Dalhin ang mga file mo</translation>
-        </message>
-        <message>
             <source>Your privacy</source>
             <translation>Ang privacy mo</translation>
         </message>
         <message>
-            <source>Your Windows programs</source>
-            <translation>Ang mga Windows program mo</translation>
-        </message>
-        <message>
-            <source>Welcome to Wild OS</source>
-            <translation>Maligayang pagdating sa Wild OS</translation>
-        </message>
-        <message>
             <source>Wild OS could not finish setting up. Restart the computer to try again.</source>
             <translation>Hindi natapos ng Wild OS ang pag-set up. I-restart ang computer para subukan ulit.</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>Rehiyon at oras</translation>
+        </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>Gawin itong sa iyo</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>Mga file mo</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Mga Windows program</translation>
+        </message>
+        <message>
+            <source>Welcome</source>
+            <translation>Maligayang pagdating</translation>
+        </message>
+        <message>
+            <source>Set up Wild OS</source>
+            <translation>I-set up ang Wild OS</translation>
         </message>
     </context>
     <context>
@@ -638,16 +678,8 @@
             <translation>Ang privacy mo</translation>
         </message>
         <message>
-            <source>Here is everything that could leave this computer, in plain English. Change any of it later in Settings.</source>
-            <translation>Narito ang lahat ng maaaring lumabas sa computer na ito, sa simpleng salita. Baguhin ang alinman mamaya sa Mga Setting.</translation>
-        </message>
-        <message>
             <source>No account, no advertising ID, no tracking</source>
             <translation>Walang account, walang advertising ID, walang pagsubaybay</translation>
-        </message>
-        <message>
-            <source>Everything below starts off unless it is needed to keep you safe.</source>
-            <translation>Nagsisimulang naka-off ang lahat ng nasa ibaba maliban kung kailangan ito para mapanatili kang ligtas.</translation>
         </message>
         <message>
             <source>Check for security updates</source>
@@ -656,14 +688,6 @@
         <message>
             <source>Checks for fixes once a day. Nothing about you is sent.</source>
             <translation>Nagsusuri ng mga pag-aayos isang beses kada araw. Walang ipinapadalang tungkol sa iyo.</translation>
-        </message>
-        <message>
-            <source>On</source>
-            <translation>Naka-on</translation>
-        </message>
-        <message>
-            <source>Off</source>
-            <translation>Naka-off</translation>
         </message>
         <message>
             <source>Saving your last change</source>
@@ -678,32 +702,12 @@
             <translation>Magpadala ng mga ulat ng crash</translation>
         </message>
         <message>
-            <source>Helps fix bugs. Sent only when an app crashes, with nothing personal in it.</source>
-            <translation>Nakakatulong sa pag-aayos ng mga bug. Ipinapadala lang kapag nag-crash ang app, nang walang personal na laman.</translation>
-        </message>
-        <message>
             <source>The crash reporter isn't installed on this computer.</source>
             <translation>Hindi naka-install sa computer na ito ang crash reporter.</translation>
         </message>
         <message>
             <source>Location for weather and maps</source>
             <translation>Lokasyon para sa panahon at mga mapa</translation>
-        </message>
-        <message>
-            <source>On. Apps must still ask you before using it. Choose which in Settings, Privacy and security.</source>
-            <translation>Naka-on. Kailangan pa ring magtanong ng mga app bago ito gamitin. Piliin kung alin sa Mga Setting, Privacy at seguridad.</translation>
-        </message>
-        <message>
-            <source>Off. This computer has no location service, so no app can find out where you are.</source>
-            <translation>Naka-off. Walang serbisyo ng lokasyon ang computer na ito, kaya walang app na makakaalam kung nasaan ka.</translation>
-        </message>
-        <message>
-            <source>Search the web from Start</source>
-            <translation>Maghanap sa web mula sa Start</translation>
-        </message>
-        <message>
-            <source>Start searches this computer only. Nothing you type in Start leaves it.</source>
-            <translation>Sa computer na ito lang naghahanap ang Start. Walang lumalabas dito sa tina-type mo sa Start.</translation>
         </message>
         <message>
             <source>Back</source>
@@ -717,29 +721,37 @@
             <source>Continue</source>
             <translation>Magpatuloy</translation>
         </message>
+        <message>
+            <source>Everything that could leave this PC, in plain English. Change any of it later in Settings.</source>
+            <translation>Lahat ng puwedeng lumabas sa PC na ito, sa simpleng salita. Baguhin ang alinman dito sa Mga Setting sa ibang pagkakataon.</translation>
+        </message>
+        <message>
+            <source>Signing you in.</source>
+            <translation>Sina-sign in ka.</translation>
+        </message>
+        <message>
+            <source>Only when an app crashes, with nothing personal in it.</source>
+            <translation>Kapag nag-crash lang ang isang app, at walang anumang personal dito.</translation>
+        </message>
+        <message>
+            <source>Apps must still ask you before using it.</source>
+            <translation>Kailangan pa ring magtanong sa iyo ang mga app bago ito gamitin.</translation>
+        </message>
+        <message>
+            <source>The location service isn't installed on this computer.</source>
+            <translation>Hindi naka-install ang serbisyo ng lokasyon sa computer na ito.</translation>
+        </message>
+        <message>
+            <source>Start searches this PC only</source>
+            <translation>Sa PC na ito lang naghahanap ang Start</translation>
+        </message>
+        <message>
+            <source>Nothing you type in Start leaves it.</source>
+            <translation>Walang tina-type mo sa Start ang lumalabas dito.</translation>
+        </message>
     </context>
     <context>
         <name>RegionStep</name>
-        <message>
-            <source>Region and language</source>
-            <translation>Rehiyon at wika</translation>
-        </message>
-        <message>
-            <source>We picked these from the installer. Check they look right; you can change them later in Settings.</source>
-            <translation>Pinili namin ang mga ito mula sa installer. Tiyaking tama ang mga ito; maaari mo silang baguhin mamaya sa Mga Setting.</translation>
-        </message>
-        <message>
-            <source>Takes about 5 minutes. You can change everything later.</source>
-            <translation>Tumatagal nang mga 5 minuto. Maaari mong baguhin ang lahat mamaya.</translation>
-        </message>
-        <message>
-            <source>Display language</source>
-            <translation>Wika ng display</translation>
-        </message>
-        <message>
-            <source>Used for local content, like the Store and weather</source>
-            <translation>Ginagamit para sa lokal na nilalaman, gaya ng Store at panahon</translation>
-        </message>
         <message>
             <source>Time zone</source>
             <translation>Time zone</translation>
@@ -777,20 +789,8 @@
             <translation>Oras</translation>
         </message>
         <message>
-            <source>Numbers</source>
-            <translation>Mga Numero</translation>
-        </message>
-        <message>
-            <source>Currency</source>
-            <translation>Currency</translation>
-        </message>
-        <message>
             <source>Measurements</source>
             <translation>Mga sukat</translation>
-        </message>
-        <message>
-            <source>Change formats</source>
-            <translation>Baguhin ang mga format</translation>
         </message>
         <message>
             <source>Formats</source>
@@ -805,52 +805,36 @@
             <translation>Magpatuloy</translation>
         </message>
         <message>
-            <source>Search languages</source>
-            <translation>Maghanap ng wika</translation>
-        </message>
-        <message>
             <source>Search by city or country</source>
             <translation>Maghanap ayon sa lungsod o bansa</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>Rehiyon at oras</translation>
+        </message>
+        <message>
+            <source>Picked from your language. Check they look right.</source>
+            <translation>Pinili batay sa wika mo. Tingnan kung tama ang mga ito.</translation>
+        </message>
+        <message>
+            <source>About 3 minutes. You can change everything later.</source>
+            <translation>Mga 3 minuto. Mababago mo ang lahat sa ibang pagkakataon.</translation>
+        </message>
+        <message>
+            <source>Search by language or country</source>
+            <translation>Maghanap ayon sa wika o bansa</translation>
+        </message>
+        <message>
+            <source>Dates, numbers, money and measurements.</source>
+            <translation>Mga petsa, numero, pera at sukat.</translation>
+        </message>
+        <message>
+            <source>Money</source>
+            <translation>Pera</translation>
         </message>
     </context>
     <context>
         <name>Sidebar</name>
-        <message>
-            <source>Welcome</source>
-            <translation>Maligayang pagdating</translation>
-        </message>
-        <message>
-            <source>Make it feel like home</source>
-            <translation>Gawin itong parang tahanan</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>Dalhin ang mga file mo</translation>
-        </message>
-        <message>
-            <source>Your privacy</source>
-            <translation>Ang privacy mo</translation>
-        </message>
-        <message>
-            <source>Apps to get started</source>
-            <translation>Mga app para makapagsimula</translation>
-        </message>
-        <message>
-            <source>Setup steps</source>
-            <translation>Mga hakbang sa pag-set up</translation>
-        </message>
-        <message>
-            <source>%1, done</source>
-            <translation>%1, tapos na</translation>
-        </message>
-        <message>
-            <source>%1, current step</source>
-            <translation>%1, kasalukuyang hakbang</translation>
-        </message>
-        <message>
-            <source>You can change all of this later in Settings &gt; Personalisation.</source>
-            <translation>Maaari mong baguhin ang lahat ng ito mamaya sa Mga Setting &gt; Pag-personalize.</translation>
-        </message>
         <message>
             <source>Set up later</source>
             <translation>I-set up mamaya</translation>
@@ -880,10 +864,6 @@
         <message>
             <source>Connect to Wi-Fi</source>
             <translation>Kumonekta sa Wi-Fi</translation>
-        </message>
-        <message>
-            <source>Wild OS needs the internet to fetch security updates and set up Windows programs.</source>
-            <translation>Kailangan ng Wild OS ang internet para kumuha ng mga update sa seguridad at mag-set up ng mga Windows program.</translation>
         </message>
         <message>
             <source>You can skip this and connect later.</source>
@@ -974,10 +954,6 @@
             <translation>Nakakonekta ka gamit ang network cable.</translation>
         </message>
         <message>
-            <source>Using a network cable? You are already connected.</source>
-            <translation>Gumagamit ng network cable? Nakakonekta ka na.</translation>
-        </message>
-        <message>
             <source>The online service didn't answer. You can change the time zone in Settings.</source>
             <translation>Hindi sumagot ang online na serbisyo. Maaari mong baguhin ang time zone sa Mga Setting.</translation>
         </message>
@@ -1028,6 +1004,26 @@
         <message>
             <source>That couldn't be saved. Wild OS asks again once you're signed in.</source>
             <translation>Hindi iyon na-save. Magtatanong ulit ang Wild OS kapag naka-sign in ka na.</translation>
+        </message>
+        <message>
+            <source>Wild OS uses the internet for security updates and to finish the things you chose.</source>
+            <translation>Ginagamit ng Wild OS ang internet para sa mga update sa seguridad at para tapusin ang mga pinili mo.</translation>
+        </message>
+        <message>
+            <source>Secured</source>
+            <translation>Secured</translation>
+        </message>
+        <message>
+            <source>Join</source>
+            <translation>Sumali</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Idagdag</translation>
+        </message>
+        <message>
+            <source>Using a network cable? This step is skipped when you are already online.</source>
+            <translation>Gumagamit ng network cable? Nilalaktawan ang hakbang na ito kapag online ka na.</translation>
         </message>
     </context>
     <context>
@@ -1140,10 +1136,6 @@
             <translation>Naka-encrypt gamit ang BitLocker ang Windows sa computer na ito, kaya hindi mabasa ng Wild OS ang mga file mo mula rito. Kopyahin ang mga ito sa USB drive mula sa Windows sa halip.</translation>
         </message>
         <message>
-            <source>There's no Windows on this computer, so there's nothing to copy. If your files are on a USB drive, open Files after setup.</source>
-            <translation>Walang Windows sa computer na ito, kaya walang kokopyahin. Kung nasa USB drive ang mga file mo, buksan ang Mga File pagkatapos ng setup.</translation>
-        </message>
-        <message>
             <source>Not found</source>
             <translation>Hindi nahanap</translation>
         </message>
@@ -1214,6 +1206,14 @@
         <message>
             <source>Copying %1, %2. You can start using Wild OS while it runs.</source>
             <translation>Kinokopya ang %1, %2. Maaari mo nang simulang gamitin ang Wild OS habang tumatakbo ito.</translation>
+        </message>
+        <message>
+            <source>There is no Windows on this PC to copy from. You can copy from a USB drive or another disk.</source>
+            <translation>Walang Windows sa PC na ito na makokopyahan. Puwede kang kumopya mula sa USB drive o ibang disk.</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>Walang laman</translation>
         </message>
     </context>
     <context>

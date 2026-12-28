@@ -8,24 +8,12 @@
             <translation>Buat akun Anda</translation>
         </message>
         <message>
-            <source>This account lives on this computer only. Wild OS never asks you to sign in online.</source>
-            <translation>Akun ini hanya ada di komputer ini. Wild OS tidak pernah meminta Anda masuk secara online.</translation>
-        </message>
-        <message>
             <source>Creating your account.</source>
             <translation>Membuat akun Anda.</translation>
         </message>
         <message>
             <source>The hint can't contain the password itself.</source>
             <translation>Petunjuk tidak boleh berisi kata sandi itu sendiri.</translation>
-        </message>
-        <message>
-            <source>This is also the password for installing software and changing settings.</source>
-            <translation>Ini juga kata sandi untuk menginstal perangkat lunak dan mengubah pengaturan.</translation>
-        </message>
-        <message>
-            <source>Choose picture</source>
-            <translation>Pilih gambar</translation>
         </message>
         <message>
             <source>Your name</source>
@@ -84,18 +72,6 @@
             <translation>Opsional</translation>
         </message>
         <message>
-            <source>Choose a picture</source>
-            <translation>Pilih gambar</translation>
-        </message>
-        <message>
-            <source>You can use one of your own photos later, in Settings &gt; Accounts.</source>
-            <translation>Anda dapat menggunakan salah satu foto Anda nanti, di Pengaturan &gt; Akun.</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <translation>Tutup</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>Kembali</translation>
         </message>
@@ -114,6 +90,50 @@
         <message>
             <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
             <translation>Masuk otomatis lebih aman. Buat kata sandi di sini, lalu aktifkan di Pengaturan &gt; Akun &gt; Opsi masuk.</translation>
+        </message>
+        <message>
+            <source>It lives on this PC only. Wild OS never asks you to sign in online.</source>
+            <translation>Akun ini hanya ada di PC ini. Wild OS tidak pernah meminta Anda masuk secara online.</translation>
+        </message>
+        <message>
+            <source>You can add your own photo later in Settings, under Accounts.</source>
+            <translation>Anda dapat menambahkan foto sendiri nanti di Pengaturan, pada Akun.</translation>
+        </message>
+        <message>
+            <source>Use one password for everything</source>
+            <translation>Gunakan satu kata sandi untuk semuanya</translation>
+        </message>
+        <message>
+            <source>The same password unlocks the disk, signs you in and installs software.</source>
+            <translation>Kata sandi yang sama membuka kunci disk, memasukkan Anda ke akun, dan menginstal perangkat lunak.</translation>
+        </message>
+        <message>
+            <source>The disk keeps its own password. You choose a second one for this account.</source>
+            <translation>Disk tetap memakai kata sandinya sendiri. Anda memilih kata sandi kedua untuk akun ini.</translation>
+        </message>
+        <message>
+            <source>Your disk password</source>
+            <translation>Kata sandi disk Anda</translation>
+        </message>
+        <message>
+            <source>That's right</source>
+            <translation>Benar</translation>
+        </message>
+        <message>
+            <source>That is not the disk password yet</source>
+            <translation>Belum cocok dengan kata sandi disk</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Memeriksa</translation>
+        </message>
+        <message>
+            <source>Type it once more to use it for this account too.</source>
+            <translation>Ketik sekali lagi untuk menggunakannya juga di akun ini.</translation>
+        </message>
+        <message>
+            <source>Also used to install software and change settings.</source>
+            <translation>Juga digunakan untuk menginstal perangkat lunak dan mengubah pengaturan.</translation>
         </message>
     </context>
     <context>
@@ -265,36 +285,12 @@
             <translation>Bawa berkas Anda</translation>
         </message>
         <message>
-            <source>We found Windows on this computer. Choose what to copy into Wild OS. Nothing is removed from Windows.</source>
-            <translation>Kami menemukan Windows di komputer ini. Pilih apa yang akan disalin ke Wild OS. Tidak ada yang dihapus dari Windows.</translation>
-        </message>
-        <message>
-            <source>Looking for Windows on this computer. Nothing on it will be changed.</source>
-            <translation>Mencari Windows di komputer ini. Tidak ada yang akan diubah.</translation>
-        </message>
-        <message>
             <source>Copy your documents, photos and music from Windows. Nothing is removed from Windows.</source>
             <translation>Salin dokumen, foto, dan musik Anda dari Windows. Tidak ada yang dihapus dari Windows.</translation>
         </message>
         <message>
-            <source>Copies in the background once you're signed in. You'll get a notification when it's done.</source>
-            <translation>Disalin di latar belakang setelah Anda masuk. Anda akan mendapat notifikasi saat selesai.</translation>
-        </message>
-        <message>
-            <source>Copying in the background. You'll get a notification when it's done.</source>
-            <translation>Menyalin di latar belakang. Anda akan mendapat notifikasi saat selesai.</translation>
-        </message>
-        <message>
             <source>Working out how much there is to copy.</source>
             <translation>Menghitung berapa banyak yang akan disalin.</translation>
-        </message>
-        <message>
-            <source>That's more than the %1 free on this computer. Untick something to make room.</source>
-            <translation>Itu lebih dari %1 yang kosong di komputer ini. Hapus centang sesuatu untuk memberi ruang.</translation>
-        </message>
-        <message>
-            <source>Looking for Windows</source>
-            <translation>Mencari Windows</translation>
         </message>
         <message>
             <source>Windows is locked</source>
@@ -303,10 +299,6 @@
         <message>
             <source>Windows can't be read right now</source>
             <translation>Windows tidak dapat dibaca saat ini</translation>
-        </message>
-        <message>
-            <source>No Windows found</source>
-            <translation>Windows tidak ditemukan</translation>
         </message>
         <message>
             <source>This takes a few seconds.</source>
@@ -329,16 +321,8 @@
             <translation>Mengukur</translation>
         </message>
         <message>
-            <source>Skip</source>
-            <translation>Lewati</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>Kembali</translation>
-        </message>
-        <message>
-            <source>Copy and continue</source>
-            <translation>Salin dan lanjutkan</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -347,6 +331,50 @@
         <message>
             <source>%1, user folder "%2"</source>
             <translation>%1, folder pengguna "%2"</translation>
+        </message>
+        <message>
+            <source>Choose what to copy. Nothing is removed from the drive.</source>
+            <translation>Pilih yang akan disalin. Tidak ada yang dihapus dari drive.</translation>
+        </message>
+        <message>
+            <source>We found Windows on this PC. Choose what to copy. Nothing is removed from Windows.</source>
+            <translation>Kami menemukan Windows di PC ini. Pilih yang akan disalin. Tidak ada yang dihapus dari Windows.</translation>
+        </message>
+        <message>
+            <source>That's more than the %1 free on this computer. Turn something off to make room.</source>
+            <translation>Itu melebihi ruang kosong %1 di komputer ini. Nonaktifkan sesuatu agar muat.</translation>
+        </message>
+        <message>
+            <source>Looking for drives</source>
+            <translation>Mencari drive</translation>
+        </message>
+        <message>
+            <source>Choose a drive</source>
+            <translation>Pilih drive</translation>
+        </message>
+        <message>
+            <source>No drive with folders on it was found. Plug one in and look again.</source>
+            <translation>Tidak ditemukan drive yang berisi folder. Pasang drive dan cari lagi.</translation>
+        </message>
+        <message>
+            <source>Plug it in, then pick the folders to copy.</source>
+            <translation>Pasang drive, lalu pilih folder yang akan disalin.</translation>
+        </message>
+        <message>
+            <source>Look for drives</source>
+            <translation>Cari drive</translation>
+        </message>
+        <message>
+            <source>Copies in the background once you are signed in. You get a notification when it is done.</source>
+            <translation>Disalin di latar belakang setelah Anda masuk. Anda akan mendapat notifikasi jika sudah selesai.</translation>
+        </message>
+        <message>
+            <source>Copying in the background. You get a notification when it is done.</source>
+            <translation>Sedang menyalin di latar belakang. Anda akan mendapat notifikasi jika sudah selesai.</translation>
+        </message>
+        <message>
+            <source>Copies in the background. You get a notification when it is done.</source>
+            <translation>Disalin di latar belakang. Anda akan mendapat notifikasi jika sudah selesai.</translation>
         </message>
     </context>
     <context>
@@ -378,14 +406,6 @@
     </context>
     <context>
         <name>FirstRun</name>
-        <message>
-            <source>Your files weren't copied from Windows</source>
-            <translation>Berkas Anda tidak disalin dari Windows</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
-            <translation>Wild OS tidak dapat membuka drive Windows lagi. Salin dengan Berkas sebagai gantinya; tidak ada yang diubah di Windows.</translation>
-        </message>
         <message>
             <source>Windows mode's background service didn't answer.</source>
             <translation>Layanan latar belakang Mode Windows tidak merespons.</translation>
@@ -450,44 +470,20 @@
             <source>the download stopped.</source>
             <translation>unduhan berhenti.</translation>
         </message>
+        <message>
+            <source>Your files weren't copied</source>
+            <translation>Berkas Anda tidak disalin</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open that drive again. Copy them with Files instead. Nothing on it was changed.</source>
+            <translation>Wild OS tidak dapat membuka drive itu lagi. Salin dengan aplikasi Berkas sebagai gantinya. Tidak ada yang berubah di drive itu.</translation>
+        </message>
     </context>
     <context>
         <name>HomeStep</name>
         <message>
-            <source>Make it feel like home</source>
-            <translation>Buat terasa seperti rumah</translation>
-        </message>
-        <message>
-            <source>Coming from Windows? Pick the layout you're used to.</source>
-            <translation>Datang dari Windows? Pilih tata letak yang Anda kenal.</translation>
-        </message>
-        <message>
-            <source>Taskbar</source>
-            <translation>Bilah tugas</translation>
-        </message>
-        <message>
-            <source>Taskbar layout</source>
-            <translation>Tata letak bilah tugas</translation>
-        </message>
-        <message>
             <source>Centred</source>
             <translation>Di tengah</translation>
-        </message>
-        <message>
-            <source>Like Windows 11</source>
-            <translation>Seperti Windows 11</translation>
-        </message>
-        <message>
-            <source>Left-aligned</source>
-            <translation>Rata kiri</translation>
-        </message>
-        <message>
-            <source>Like Windows 10</source>
-            <translation>Seperti Windows 10</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
-            <translation>Wild OS tidak dapat menjangkau bilah tugas, jadi tata letaknya tidak dapat diubah saat ini. Anda dapat mengubahnya nanti di Pengaturan &gt; Personalisasi &gt; Bilah tugas.</translation>
         </message>
         <message>
             <source>Appearance</source>
@@ -530,10 +526,6 @@
             <translation>Menempel</translation>
         </message>
         <message>
-            <source>Along the edge of the screen, like Windows</source>
-            <translation>Di sepanjang tepi layar, seperti Windows</translation>
-        </message>
-        <message>
             <source>Floating</source>
             <translation>Mengambang</translation>
         </message>
@@ -541,13 +533,53 @@
             <source>Rounded panels just above the edge</source>
             <translation>Panel bersudut bulat sedikit di atas tepi layar</translation>
         </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>Sesuaikan selera Anda</translation>
+        </message>
+        <message>
+            <source>Every change shows straight away, here and on the desktop behind.</source>
+            <translation>Setiap perubahan langsung terlihat, di sini dan di desktop di belakangnya.</translation>
+        </message>
+        <message>
+            <source>More of this is in Settings under Personalisation.</source>
+            <translation>Pilihan lainnya ada di Pengaturan pada Personalisasi.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't reach the taskbar, so where its icons sit can't be changed right now. It is in Settings under Personalisation.</source>
+            <translation>Wild OS tidak dapat menghubungi bilah tugas, jadi letak ikonnya tidak dapat diubah sekarang. Pilihan ini ada di Pengaturan pada Personalisasi.</translation>
+        </message>
+        <message>
+            <source>A preview of your desktop</source>
+            <translation>Pratinjau desktop Anda</translation>
+        </message>
+        <message>
+            <source>Taskbar icons</source>
+            <translation>Ikon bilah tugas</translation>
+        </message>
+        <message>
+            <source>On the left, like Windows 10</source>
+            <translation>Di kiri, seperti Windows 10</translation>
+        </message>
+        <message>
+            <source>In the middle, like Windows 11</source>
+            <translation>Di tengah, seperti Windows 11</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>Kiri</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen</source>
+            <translation>Di sepanjang tepi layar</translation>
+        </message>
+        <message>
+            <source>Light by day and dark after sunset</source>
+            <translation>Terang di siang hari dan gelap setelah matahari terbenam</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
-        <message>
-            <source>Region and language</source>
-            <translation>Wilayah dan bahasa</translation>
-        </message>
         <message>
             <source>Wi-Fi</source>
             <translation>Wi-Fi</translation>
@@ -557,28 +589,36 @@
             <translation>Akun Anda</translation>
         </message>
         <message>
-            <source>Make it feel like home</source>
-            <translation>Buat terasa seperti rumah</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>Bawa berkas Anda</translation>
-        </message>
-        <message>
             <source>Your privacy</source>
             <translation>Privasi Anda</translation>
         </message>
         <message>
-            <source>Your Windows programs</source>
-            <translation>Program Windows Anda</translation>
-        </message>
-        <message>
-            <source>Welcome to Wild OS</source>
-            <translation>Selamat datang di Wild OS</translation>
-        </message>
-        <message>
             <source>Wild OS could not finish setting up. Restart the computer to try again.</source>
             <translation>Wild OS tidak dapat menyelesaikan penyiapan. Mulai ulang komputer untuk mencoba lagi.</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>Wilayah dan waktu</translation>
+        </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>Sesuaikan selera Anda</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>Berkas Anda</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Program Windows</translation>
+        </message>
+        <message>
+            <source>Welcome</source>
+            <translation>Selamat datang</translation>
+        </message>
+        <message>
+            <source>Set up Wild OS</source>
+            <translation>Siapkan Wild OS</translation>
         </message>
     </context>
     <context>
@@ -638,16 +678,8 @@
             <translation>Privasi Anda</translation>
         </message>
         <message>
-            <source>Here is everything that could leave this computer, in plain English. Change any of it later in Settings.</source>
-            <translation>Berikut semua yang dapat meninggalkan komputer ini, dalam bahasa yang sederhana. Ubah kapan saja nanti di Pengaturan.</translation>
-        </message>
-        <message>
             <source>No account, no advertising ID, no tracking</source>
             <translation>Tanpa akun, tanpa ID iklan, tanpa pelacakan</translation>
-        </message>
-        <message>
-            <source>Everything below starts off unless it is needed to keep you safe.</source>
-            <translation>Semua di bawah ini mulai dalam keadaan nonaktif kecuali diperlukan untuk menjaga Anda tetap aman.</translation>
         </message>
         <message>
             <source>Check for security updates</source>
@@ -656,14 +688,6 @@
         <message>
             <source>Checks for fixes once a day. Nothing about you is sent.</source>
             <translation>Memeriksa perbaikan sehari sekali. Tidak ada yang tentang Anda yang dikirim.</translation>
-        </message>
-        <message>
-            <source>On</source>
-            <translation>Aktif</translation>
-        </message>
-        <message>
-            <source>Off</source>
-            <translation>Nonaktif</translation>
         </message>
         <message>
             <source>Saving your last change</source>
@@ -678,32 +702,12 @@
             <translation>Kirim laporan kerusakan</translation>
         </message>
         <message>
-            <source>Helps fix bugs. Sent only when an app crashes, with nothing personal in it.</source>
-            <translation>Membantu memperbaiki bug. Dikirim hanya saat aplikasi mengalami kerusakan, tanpa data pribadi di dalamnya.</translation>
-        </message>
-        <message>
             <source>The crash reporter isn't installed on this computer.</source>
             <translation>Pelapor kerusakan tidak terinstal di komputer ini.</translation>
         </message>
         <message>
             <source>Location for weather and maps</source>
             <translation>Lokasi untuk cuaca dan peta</translation>
-        </message>
-        <message>
-            <source>On. Apps must still ask you before using it. Choose which in Settings, Privacy and security.</source>
-            <translation>Aktif. Aplikasi tetap harus bertanya sebelum menggunakannya. Pilih yang mana di Pengaturan, Privasi dan keamanan.</translation>
-        </message>
-        <message>
-            <source>Off. This computer has no location service, so no app can find out where you are.</source>
-            <translation>Nonaktif. Komputer ini tidak memiliki layanan lokasi, jadi tidak ada aplikasi yang dapat mengetahui di mana Anda berada.</translation>
-        </message>
-        <message>
-            <source>Search the web from Start</source>
-            <translation>Cari di web dari Mulai</translation>
-        </message>
-        <message>
-            <source>Start searches this computer only. Nothing you type in Start leaves it.</source>
-            <translation>Mulai hanya mencari di komputer ini. Tidak ada yang Anda ketik di Mulai meninggalkannya.</translation>
         </message>
         <message>
             <source>Back</source>
@@ -717,29 +721,37 @@
             <source>Continue</source>
             <translation>Lanjutkan</translation>
         </message>
+        <message>
+            <source>Everything that could leave this PC, in plain English. Change any of it later in Settings.</source>
+            <translation>Semua yang mungkin keluar dari PC ini, dengan bahasa yang mudah dipahami. Ubah yang mana pun nanti di Pengaturan.</translation>
+        </message>
+        <message>
+            <source>Signing you in.</source>
+            <translation>Memasukkan Anda.</translation>
+        </message>
+        <message>
+            <source>Only when an app crashes, with nothing personal in it.</source>
+            <translation>Hanya saat aplikasi mengalami crash, tanpa data pribadi di dalamnya.</translation>
+        </message>
+        <message>
+            <source>Apps must still ask you before using it.</source>
+            <translation>Aplikasi tetap harus meminta izin Anda sebelum menggunakannya.</translation>
+        </message>
+        <message>
+            <source>The location service isn't installed on this computer.</source>
+            <translation>Layanan lokasi tidak diinstal di komputer ini.</translation>
+        </message>
+        <message>
+            <source>Start searches this PC only</source>
+            <translation>Menu Mulai hanya mencari di PC ini</translation>
+        </message>
+        <message>
+            <source>Nothing you type in Start leaves it.</source>
+            <translation>Tidak ada yang Anda ketik di menu Mulai keluar dari PC ini.</translation>
+        </message>
     </context>
     <context>
         <name>RegionStep</name>
-        <message>
-            <source>Region and language</source>
-            <translation>Wilayah dan bahasa</translation>
-        </message>
-        <message>
-            <source>We picked these from the installer. Check they look right; you can change them later in Settings.</source>
-            <translation>Kami memilihnya dari penginstal. Periksa apakah sudah benar; Anda dapat mengubahnya nanti di Pengaturan.</translation>
-        </message>
-        <message>
-            <source>Takes about 5 minutes. You can change everything later.</source>
-            <translation>Memerlukan sekitar 5 menit. Anda dapat mengubah semuanya nanti.</translation>
-        </message>
-        <message>
-            <source>Display language</source>
-            <translation>Bahasa tampilan</translation>
-        </message>
-        <message>
-            <source>Used for local content, like the Store and weather</source>
-            <translation>Digunakan untuk konten lokal, seperti Store dan cuaca</translation>
-        </message>
         <message>
             <source>Time zone</source>
             <translation>Zona waktu</translation>
@@ -777,20 +789,8 @@
             <translation>Waktu</translation>
         </message>
         <message>
-            <source>Numbers</source>
-            <translation>Angka</translation>
-        </message>
-        <message>
-            <source>Currency</source>
-            <translation>Mata uang</translation>
-        </message>
-        <message>
             <source>Measurements</source>
             <translation>Satuan ukuran</translation>
-        </message>
-        <message>
-            <source>Change formats</source>
-            <translation>Ubah format</translation>
         </message>
         <message>
             <source>Formats</source>
@@ -805,52 +805,36 @@
             <translation>Lanjutkan</translation>
         </message>
         <message>
-            <source>Search languages</source>
-            <translation>Cari bahasa</translation>
-        </message>
-        <message>
             <source>Search by city or country</source>
             <translation>Cari berdasarkan kota atau negara</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>Wilayah dan waktu</translation>
+        </message>
+        <message>
+            <source>Picked from your language. Check they look right.</source>
+            <translation>Dipilih berdasarkan bahasa Anda. Periksa apakah sudah benar.</translation>
+        </message>
+        <message>
+            <source>About 3 minutes. You can change everything later.</source>
+            <translation>Sekitar 3 menit. Semuanya dapat diubah nanti.</translation>
+        </message>
+        <message>
+            <source>Search by language or country</source>
+            <translation>Cari menurut bahasa atau negara</translation>
+        </message>
+        <message>
+            <source>Dates, numbers, money and measurements.</source>
+            <translation>Tanggal, angka, mata uang, dan satuan ukuran.</translation>
+        </message>
+        <message>
+            <source>Money</source>
+            <translation>Mata uang</translation>
         </message>
     </context>
     <context>
         <name>Sidebar</name>
-        <message>
-            <source>Welcome</source>
-            <translation>Selamat datang</translation>
-        </message>
-        <message>
-            <source>Make it feel like home</source>
-            <translation>Buat terasa seperti rumah</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>Bawa berkas Anda</translation>
-        </message>
-        <message>
-            <source>Your privacy</source>
-            <translation>Privasi Anda</translation>
-        </message>
-        <message>
-            <source>Apps to get started</source>
-            <translation>Aplikasi untuk memulai</translation>
-        </message>
-        <message>
-            <source>Setup steps</source>
-            <translation>Langkah penyiapan</translation>
-        </message>
-        <message>
-            <source>%1, done</source>
-            <translation>%1, selesai</translation>
-        </message>
-        <message>
-            <source>%1, current step</source>
-            <translation>%1, langkah saat ini</translation>
-        </message>
-        <message>
-            <source>You can change all of this later in Settings &gt; Personalisation.</source>
-            <translation>Anda dapat mengubah semua ini nanti di Pengaturan &gt; Personalisasi.</translation>
-        </message>
         <message>
             <source>Set up later</source>
             <translation>Siapkan nanti</translation>
@@ -880,10 +864,6 @@
         <message>
             <source>Connect to Wi-Fi</source>
             <translation>Sambungkan ke Wi-Fi</translation>
-        </message>
-        <message>
-            <source>Wild OS needs the internet to fetch security updates and set up Windows programs.</source>
-            <translation>Wild OS memerlukan internet untuk mengambil pembaruan keamanan dan menyiapkan program Windows.</translation>
         </message>
         <message>
             <source>You can skip this and connect later.</source>
@@ -974,10 +954,6 @@
             <translation>Anda tersambung dengan kabel jaringan.</translation>
         </message>
         <message>
-            <source>Using a network cable? You are already connected.</source>
-            <translation>Menggunakan kabel jaringan? Anda sudah tersambung.</translation>
-        </message>
-        <message>
             <source>The online service didn't answer. You can change the time zone in Settings.</source>
             <translation>Layanan online tidak merespons. Anda dapat mengubah zona waktu di Pengaturan.</translation>
         </message>
@@ -1028,6 +1004,26 @@
         <message>
             <source>That couldn't be saved. Wild OS asks again once you're signed in.</source>
             <translation>Itu tidak dapat disimpan. Wild OS akan bertanya lagi setelah Anda masuk.</translation>
+        </message>
+        <message>
+            <source>Wild OS uses the internet for security updates and to finish the things you chose.</source>
+            <translation>Wild OS menggunakan internet untuk pembaruan keamanan dan untuk menyelesaikan hal-hal yang Anda pilih.</translation>
+        </message>
+        <message>
+            <source>Secured</source>
+            <translation>Aman</translation>
+        </message>
+        <message>
+            <source>Join</source>
+            <translation>Gabung</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Tambah</translation>
+        </message>
+        <message>
+            <source>Using a network cable? This step is skipped when you are already online.</source>
+            <translation>Menggunakan kabel jaringan? Langkah ini dilewati jika Anda sudah online.</translation>
         </message>
     </context>
     <context>
@@ -1140,10 +1136,6 @@
             <translation>Windows di komputer ini dienkripsi dengan BitLocker, jadi Wild OS tidak dapat membaca berkas Anda darinya. Salin ke drive USB dari Windows sebagai gantinya.</translation>
         </message>
         <message>
-            <source>There's no Windows on this computer, so there's nothing to copy. If your files are on a USB drive, open Files after setup.</source>
-            <translation>Tidak ada Windows di komputer ini, jadi tidak ada yang perlu disalin. Jika berkas Anda ada di drive USB, buka Berkas setelah penyiapan.</translation>
-        </message>
-        <message>
             <source>Not found</source>
             <translation>Tidak ditemukan</translation>
         </message>
@@ -1214,6 +1206,14 @@
         <message>
             <source>Copying %1, %2. You can start using Wild OS while it runs.</source>
             <translation>Menyalin %1, %2. Anda dapat mulai menggunakan Wild OS selagi berjalan.</translation>
+        </message>
+        <message>
+            <source>There is no Windows on this PC to copy from. You can copy from a USB drive or another disk.</source>
+            <translation>Tidak ada Windows di PC ini untuk disalin. Anda dapat menyalin dari drive USB atau disk lain.</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>Kosong</translation>
         </message>
     </context>
     <context>

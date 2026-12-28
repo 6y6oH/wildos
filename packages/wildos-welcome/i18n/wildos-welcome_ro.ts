@@ -8,24 +8,12 @@
             <translation>Creați-vă contul</translation>
         </message>
         <message>
-            <source>This account lives on this computer only. Wild OS never asks you to sign in online.</source>
-            <translation>Acest cont există doar pe acest computer. Wild OS nu vă cere niciodată să vă conectați online.</translation>
-        </message>
-        <message>
             <source>Creating your account.</source>
             <translation>Se creează contul.</translation>
         </message>
         <message>
             <source>The hint can't contain the password itself.</source>
             <translation>Indiciul nu poate conține parola însăși.</translation>
-        </message>
-        <message>
-            <source>This is also the password for installing software and changing settings.</source>
-            <translation>Aceasta este și parola pentru instalarea de software și schimbarea setărilor.</translation>
-        </message>
-        <message>
-            <source>Choose picture</source>
-            <translation>Alegeți imaginea</translation>
         </message>
         <message>
             <source>Your name</source>
@@ -84,18 +72,6 @@
             <translation>Opțional</translation>
         </message>
         <message>
-            <source>Choose a picture</source>
-            <translation>Alegeți o imagine</translation>
-        </message>
-        <message>
-            <source>You can use one of your own photos later, in Settings &gt; Accounts.</source>
-            <translation>Puteți folosi una dintre fotografiile dvs. mai târziu, în Setări &gt; Conturi.</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <translation>Închidere</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>Înapoi</translation>
         </message>
@@ -114,6 +90,50 @@
         <message>
             <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
             <translation>Conectarea automată este mai sigură. Setați aici o parolă, apoi activați-o în Setări &gt; Conturi &gt; Opțiuni de conectare.</translation>
+        </message>
+        <message>
+            <source>It lives on this PC only. Wild OS never asks you to sign in online.</source>
+            <translation>Există numai pe acest PC. Wild OS nu vă cere niciodată să vă conectați online.</translation>
+        </message>
+        <message>
+            <source>You can add your own photo later in Settings, under Accounts.</source>
+            <translation>Puteți adăuga propria fotografie mai târziu din Setări, la Conturi.</translation>
+        </message>
+        <message>
+            <source>Use one password for everything</source>
+            <translation>Folosiți o singură parolă pentru toate</translation>
+        </message>
+        <message>
+            <source>The same password unlocks the disk, signs you in and installs software.</source>
+            <translation>Aceeași parolă deblochează discul, vă conectează și instalează programe.</translation>
+        </message>
+        <message>
+            <source>The disk keeps its own password. You choose a second one for this account.</source>
+            <translation>Discul își păstrează propria parolă. Alegeți o a doua parolă pentru acest cont.</translation>
+        </message>
+        <message>
+            <source>Your disk password</source>
+            <translation>Parola discului</translation>
+        </message>
+        <message>
+            <source>That's right</source>
+            <translation>Este corectă</translation>
+        </message>
+        <message>
+            <source>That is not the disk password yet</source>
+            <translation>Aceasta nu este încă parola discului</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Se verifică</translation>
+        </message>
+        <message>
+            <source>Type it once more to use it for this account too.</source>
+            <translation>Tastați-o încă o dată pentru a o folosi și la acest cont.</translation>
+        </message>
+        <message>
+            <source>Also used to install software and change settings.</source>
+            <translation>Se folosește și pentru a instala programe și a schimba setări.</translation>
         </message>
     </context>
     <context>
@@ -265,36 +285,12 @@
             <translation>Aduceți-vă fișierele</translation>
         </message>
         <message>
-            <source>We found Windows on this computer. Choose what to copy into Wild OS. Nothing is removed from Windows.</source>
-            <translation>Am găsit Windows pe acest computer. Alegeți ce se copiază în Wild OS. Nimic nu este eliminat din Windows.</translation>
-        </message>
-        <message>
-            <source>Looking for Windows on this computer. Nothing on it will be changed.</source>
-            <translation>Se caută Windows pe acest computer. Nimic de pe el nu va fi schimbat.</translation>
-        </message>
-        <message>
             <source>Copy your documents, photos and music from Windows. Nothing is removed from Windows.</source>
             <translation>Copiați documentele, fotografiile și muzica din Windows. Nimic nu este eliminat din Windows.</translation>
         </message>
         <message>
-            <source>Copies in the background once you're signed in. You'll get a notification when it's done.</source>
-            <translation>Se copiază în fundal după conectare. Veți primi o notificare la final.</translation>
-        </message>
-        <message>
-            <source>Copying in the background. You'll get a notification when it's done.</source>
-            <translation>Se copiază în fundal. Veți primi o notificare la final.</translation>
-        </message>
-        <message>
             <source>Working out how much there is to copy.</source>
             <translation>Se calculează cât de mult este de copiat.</translation>
-        </message>
-        <message>
-            <source>That's more than the %1 free on this computer. Untick something to make room.</source>
-            <translation>Este mai mult decât cei %1 liberi pe acest computer. Debifați ceva pentru a face loc.</translation>
-        </message>
-        <message>
-            <source>Looking for Windows</source>
-            <translation>Se caută Windows</translation>
         </message>
         <message>
             <source>Windows is locked</source>
@@ -303,10 +299,6 @@
         <message>
             <source>Windows can't be read right now</source>
             <translation>Windows nu poate fi citit acum</translation>
-        </message>
-        <message>
-            <source>No Windows found</source>
-            <translation>Windows nu a fost găsit</translation>
         </message>
         <message>
             <source>This takes a few seconds.</source>
@@ -329,16 +321,8 @@
             <translation>Se măsoară</translation>
         </message>
         <message>
-            <source>Skip</source>
-            <translation>Omitere</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>Înapoi</translation>
-        </message>
-        <message>
-            <source>Copy and continue</source>
-            <translation>Copiere și continuare</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -347,6 +331,50 @@
         <message>
             <source>%1, user folder "%2"</source>
             <translation>%1, folderul de utilizator „%2”</translation>
+        </message>
+        <message>
+            <source>Choose what to copy. Nothing is removed from the drive.</source>
+            <translation>Alegeți ce să se copieze. Nu se elimină nimic de pe unitate.</translation>
+        </message>
+        <message>
+            <source>We found Windows on this PC. Choose what to copy. Nothing is removed from Windows.</source>
+            <translation>Am găsit Windows pe acest PC. Alegeți ce să se copieze. Nu se elimină nimic din Windows.</translation>
+        </message>
+        <message>
+            <source>That's more than the %1 free on this computer. Turn something off to make room.</source>
+            <translation>Depășește spațiul liber de pe acest computer (%1). Dezactivați ceva pentru a face loc.</translation>
+        </message>
+        <message>
+            <source>Looking for drives</source>
+            <translation>Se caută unități</translation>
+        </message>
+        <message>
+            <source>Choose a drive</source>
+            <translation>Alegeți o unitate</translation>
+        </message>
+        <message>
+            <source>No drive with folders on it was found. Plug one in and look again.</source>
+            <translation>Nu s-a găsit nicio unitate cu foldere. Conectați una și căutați din nou.</translation>
+        </message>
+        <message>
+            <source>Plug it in, then pick the folders to copy.</source>
+            <translation>Conectați-o, apoi alegeți folderele de copiat.</translation>
+        </message>
+        <message>
+            <source>Look for drives</source>
+            <translation>Căutare unități</translation>
+        </message>
+        <message>
+            <source>Copies in the background once you are signed in. You get a notification when it is done.</source>
+            <translation>Copierea se face în fundal după ce vă conectați. Primiți o notificare când se termină.</translation>
+        </message>
+        <message>
+            <source>Copying in the background. You get a notification when it is done.</source>
+            <translation>Se copiază în fundal. Primiți o notificare când se termină.</translation>
+        </message>
+        <message>
+            <source>Copies in the background. You get a notification when it is done.</source>
+            <translation>Copierea se face în fundal. Primiți o notificare când se termină.</translation>
         </message>
     </context>
     <context>
@@ -378,14 +406,6 @@
     </context>
     <context>
         <name>FirstRun</name>
-        <message>
-            <source>Your files weren't copied from Windows</source>
-            <translation>Fișierele dvs. nu au fost copiate din Windows</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
-            <translation>Wild OS nu a putut deschide din nou unitatea Windows. Copiați-le în schimb cu Fișiere; nimic nu a fost schimbat în Windows.</translation>
-        </message>
         <message>
             <source>Windows mode's background service didn't answer.</source>
             <translation>Serviciul de fundal al modului Windows nu a răspuns.</translation>
@@ -450,44 +470,20 @@
             <source>the download stopped.</source>
             <translation>descărcarea s-a oprit.</translation>
         </message>
+        <message>
+            <source>Your files weren't copied</source>
+            <translation>Fișierele dvs. nu au fost copiate</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open that drive again. Copy them with Files instead. Nothing on it was changed.</source>
+            <translation>Wild OS nu a putut deschide din nou acea unitate. Copiați-le cu aplicația Fișiere. Nu s-a schimbat nimic pe ea.</translation>
+        </message>
     </context>
     <context>
         <name>HomeStep</name>
         <message>
-            <source>Make it feel like home</source>
-            <translation>Faceți-l să vi se pară acasă</translation>
-        </message>
-        <message>
-            <source>Coming from Windows? Pick the layout you're used to.</source>
-            <translation>Veniți de pe Windows? Alegeți aranjarea cu care sunteți obișnuit.</translation>
-        </message>
-        <message>
-            <source>Taskbar</source>
-            <translation>Bara de activități</translation>
-        </message>
-        <message>
-            <source>Taskbar layout</source>
-            <translation>Aranjare bară de activități</translation>
-        </message>
-        <message>
             <source>Centred</source>
             <translation>Centrată</translation>
-        </message>
-        <message>
-            <source>Like Windows 11</source>
-            <translation>Ca Windows 11</translation>
-        </message>
-        <message>
-            <source>Left-aligned</source>
-            <translation>Aliniată la stânga</translation>
-        </message>
-        <message>
-            <source>Like Windows 10</source>
-            <translation>Ca Windows 10</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
-            <translation>Wild OS nu a putut accesa bara de activități, deci aranjarea ei nu poate fi schimbată acum. O puteți schimba mai târziu în Setări &gt; Personalizare &gt; Bara de activități.</translation>
         </message>
         <message>
             <source>Appearance</source>
@@ -530,10 +526,6 @@
             <translation>Ancorată</translation>
         </message>
         <message>
-            <source>Along the edge of the screen, like Windows</source>
-            <translation>De-a lungul marginii ecranului, ca în Windows</translation>
-        </message>
-        <message>
             <source>Floating</source>
             <translation>Plutitoare</translation>
         </message>
@@ -541,13 +533,53 @@
             <source>Rounded panels just above the edge</source>
             <translation>Panouri rotunjite chiar deasupra marginii</translation>
         </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>Personalizați-l</translation>
+        </message>
+        <message>
+            <source>Every change shows straight away, here and on the desktop behind.</source>
+            <translation>Fiecare schimbare se vede imediat, aici și pe desktopul din spate.</translation>
+        </message>
+        <message>
+            <source>More of this is in Settings under Personalisation.</source>
+            <translation>Găsiți mai multe în Setări, la Personalizare.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't reach the taskbar, so where its icons sit can't be changed right now. It is in Settings under Personalisation.</source>
+            <translation>Wild OS nu a putut accesa bara de activități, deci poziția pictogramelor nu poate fi schimbată acum. Opțiunea se află în Setări, la Personalizare.</translation>
+        </message>
+        <message>
+            <source>A preview of your desktop</source>
+            <translation>O previzualizare a desktopului</translation>
+        </message>
+        <message>
+            <source>Taskbar icons</source>
+            <translation>Pictogramele din bara de activități</translation>
+        </message>
+        <message>
+            <source>On the left, like Windows 10</source>
+            <translation>În stânga, ca în Windows 10</translation>
+        </message>
+        <message>
+            <source>In the middle, like Windows 11</source>
+            <translation>În centru, ca în Windows 11</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>Stânga</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen</source>
+            <translation>De-a lungul marginii ecranului</translation>
+        </message>
+        <message>
+            <source>Light by day and dark after sunset</source>
+            <translation>Luminos ziua și întunecat după apus</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
-        <message>
-            <source>Region and language</source>
-            <translation>Regiune și limbă</translation>
-        </message>
         <message>
             <source>Wi-Fi</source>
             <translation>Wi-Fi</translation>
@@ -557,28 +589,36 @@
             <translation>Contul dvs.</translation>
         </message>
         <message>
-            <source>Make it feel like home</source>
-            <translation>Faceți-l să vi se pară acasă</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>Aduceți-vă fișierele</translation>
-        </message>
-        <message>
             <source>Your privacy</source>
             <translation>Confidențialitatea dvs.</translation>
         </message>
         <message>
-            <source>Your Windows programs</source>
-            <translation>Programele dvs. Windows</translation>
-        </message>
-        <message>
-            <source>Welcome to Wild OS</source>
-            <translation>Bun venit în Wild OS</translation>
-        </message>
-        <message>
             <source>Wild OS could not finish setting up. Restart the computer to try again.</source>
             <translation>Wild OS nu a putut finaliza configurarea. Reporniți computerul pentru a încerca din nou.</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>Regiune și oră</translation>
+        </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>Personalizați-l</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>Fișierele dvs.</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Programe Windows</translation>
+        </message>
+        <message>
+            <source>Welcome</source>
+            <translation>Bun venit</translation>
+        </message>
+        <message>
+            <source>Set up Wild OS</source>
+            <translation>Configurare Wild OS</translation>
         </message>
     </context>
     <context>
@@ -638,16 +678,8 @@
             <translation>Confidențialitatea dvs.</translation>
         </message>
         <message>
-            <source>Here is everything that could leave this computer, in plain English. Change any of it later in Settings.</source>
-            <translation>Iată tot ce ar putea părăsi acest computer, în limbaj simplu. Schimbați oricare dintre acestea mai târziu în Setări.</translation>
-        </message>
-        <message>
             <source>No account, no advertising ID, no tracking</source>
             <translation>Fără cont, fără ID de publicitate, fără urmărire</translation>
-        </message>
-        <message>
-            <source>Everything below starts off unless it is needed to keep you safe.</source>
-            <translation>Tot ce este mai jos începe dezactivat, cu excepția a ceea ce este necesar pentru siguranța dvs.</translation>
         </message>
         <message>
             <source>Check for security updates</source>
@@ -656,14 +688,6 @@
         <message>
             <source>Checks for fixes once a day. Nothing about you is sent.</source>
             <translation>Caută remedieri o dată pe zi. Nu se trimite nimic despre dvs.</translation>
-        </message>
-        <message>
-            <source>On</source>
-            <translation>Activat</translation>
-        </message>
-        <message>
-            <source>Off</source>
-            <translation>Dezactivat</translation>
         </message>
         <message>
             <source>Saving your last change</source>
@@ -678,32 +702,12 @@
             <translation>Trimitere rapoarte de blocare</translation>
         </message>
         <message>
-            <source>Helps fix bugs. Sent only when an app crashes, with nothing personal in it.</source>
-            <translation>Ajută la remedierea erorilor. Se trimit doar când o aplicație se blochează, fără nimic personal în ele.</translation>
-        </message>
-        <message>
             <source>The crash reporter isn't installed on this computer.</source>
             <translation>Raportorul de blocări nu este instalat pe acest computer.</translation>
         </message>
         <message>
             <source>Location for weather and maps</source>
             <translation>Locație pentru vreme și hărți</translation>
-        </message>
-        <message>
-            <source>On. Apps must still ask you before using it. Choose which in Settings, Privacy and security.</source>
-            <translation>Activat. Aplicațiile trebuie totuși să vă ceară permisiunea înainte de a o folosi. Alegeți care în Setări, Confidențialitate și securitate.</translation>
-        </message>
-        <message>
-            <source>Off. This computer has no location service, so no app can find out where you are.</source>
-            <translation>Dezactivat. Acest computer nu are serviciu de localizare, deci nicio aplicație nu poate afla unde vă aflați.</translation>
-        </message>
-        <message>
-            <source>Search the web from Start</source>
-            <translation>Căutare pe web din Start</translation>
-        </message>
-        <message>
-            <source>Start searches this computer only. Nothing you type in Start leaves it.</source>
-            <translation>Start caută doar pe acest computer. Nimic din ce tastați în Start nu îl părăsește.</translation>
         </message>
         <message>
             <source>Back</source>
@@ -717,29 +721,37 @@
             <source>Continue</source>
             <translation>Continuare</translation>
         </message>
+        <message>
+            <source>Everything that could leave this PC, in plain English. Change any of it later in Settings.</source>
+            <translation>Tot ce ar putea părăsi acest PC, în cuvinte simple. Puteți schimba orice mai târziu din Setări.</translation>
+        </message>
+        <message>
+            <source>Signing you in.</source>
+            <translation>Se realizează conectarea.</translation>
+        </message>
+        <message>
+            <source>Only when an app crashes, with nothing personal in it.</source>
+            <translation>Numai când o aplicație se blochează, fără nimic personal.</translation>
+        </message>
+        <message>
+            <source>Apps must still ask you before using it.</source>
+            <translation>Aplicațiile trebuie în continuare să vă ceară permisiunea înainte de a o folosi.</translation>
+        </message>
+        <message>
+            <source>The location service isn't installed on this computer.</source>
+            <translation>Serviciul de localizare nu este instalat pe acest computer.</translation>
+        </message>
+        <message>
+            <source>Start searches this PC only</source>
+            <translation>Start caută numai pe acest PC</translation>
+        </message>
+        <message>
+            <source>Nothing you type in Start leaves it.</source>
+            <translation>Nimic din ce tastați în Start nu părăsește acest PC.</translation>
+        </message>
     </context>
     <context>
         <name>RegionStep</name>
-        <message>
-            <source>Region and language</source>
-            <translation>Regiune și limbă</translation>
-        </message>
-        <message>
-            <source>We picked these from the installer. Check they look right; you can change them later in Settings.</source>
-            <translation>Le-am ales din programul de instalare. Verificați că arată corect; le puteți schimba mai târziu în Setări.</translation>
-        </message>
-        <message>
-            <source>Takes about 5 minutes. You can change everything later.</source>
-            <translation>Durează aproximativ 5 minute. Puteți schimba totul mai târziu.</translation>
-        </message>
-        <message>
-            <source>Display language</source>
-            <translation>Limbă de afișare</translation>
-        </message>
-        <message>
-            <source>Used for local content, like the Store and weather</source>
-            <translation>Folosit pentru conținut local, precum Store și vremea</translation>
-        </message>
         <message>
             <source>Time zone</source>
             <translation>Fus orar</translation>
@@ -777,20 +789,8 @@
             <translation>Oră</translation>
         </message>
         <message>
-            <source>Numbers</source>
-            <translation>Numere</translation>
-        </message>
-        <message>
-            <source>Currency</source>
-            <translation>Monedă</translation>
-        </message>
-        <message>
             <source>Measurements</source>
             <translation>Unități de măsură</translation>
-        </message>
-        <message>
-            <source>Change formats</source>
-            <translation>Schimbare formate</translation>
         </message>
         <message>
             <source>Formats</source>
@@ -805,52 +805,36 @@
             <translation>Continuare</translation>
         </message>
         <message>
-            <source>Search languages</source>
-            <translation>Caută limbi</translation>
-        </message>
-        <message>
             <source>Search by city or country</source>
             <translation>Caută după oraș sau țară</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>Regiune și oră</translation>
+        </message>
+        <message>
+            <source>Picked from your language. Check they look right.</source>
+            <translation>Alese după limba dvs. Verificați dacă sunt corecte.</translation>
+        </message>
+        <message>
+            <source>About 3 minutes. You can change everything later.</source>
+            <translation>Aproximativ 3 minute. Puteți schimba totul mai târziu.</translation>
+        </message>
+        <message>
+            <source>Search by language or country</source>
+            <translation>Căutați după limbă sau țară</translation>
+        </message>
+        <message>
+            <source>Dates, numbers, money and measurements.</source>
+            <translation>Date, numere, monedă și unități de măsură.</translation>
+        </message>
+        <message>
+            <source>Money</source>
+            <translation>Bani</translation>
         </message>
     </context>
     <context>
         <name>Sidebar</name>
-        <message>
-            <source>Welcome</source>
-            <translation>Bun venit</translation>
-        </message>
-        <message>
-            <source>Make it feel like home</source>
-            <translation>Faceți-l să vi se pară acasă</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>Aduceți-vă fișierele</translation>
-        </message>
-        <message>
-            <source>Your privacy</source>
-            <translation>Confidențialitatea dvs.</translation>
-        </message>
-        <message>
-            <source>Apps to get started</source>
-            <translation>Aplicații pentru început</translation>
-        </message>
-        <message>
-            <source>Setup steps</source>
-            <translation>Pași de configurare</translation>
-        </message>
-        <message>
-            <source>%1, done</source>
-            <translation>%1, finalizat</translation>
-        </message>
-        <message>
-            <source>%1, current step</source>
-            <translation>%1, pasul curent</translation>
-        </message>
-        <message>
-            <source>You can change all of this later in Settings &gt; Personalisation.</source>
-            <translation>Puteți schimba toate acestea mai târziu în Setări &gt; Personalizare.</translation>
-        </message>
         <message>
             <source>Set up later</source>
             <translation>Configurare mai târziu</translation>
@@ -880,10 +864,6 @@
         <message>
             <source>Connect to Wi-Fi</source>
             <translation>Conectare la Wi-Fi</translation>
-        </message>
-        <message>
-            <source>Wild OS needs the internet to fetch security updates and set up Windows programs.</source>
-            <translation>Wild OS are nevoie de internet pentru a obține actualizări de securitate și a configura programele Windows.</translation>
         </message>
         <message>
             <source>You can skip this and connect later.</source>
@@ -974,10 +954,6 @@
             <translation>Sunteți conectat cu un cablu de rețea.</translation>
         </message>
         <message>
-            <source>Using a network cable? You are already connected.</source>
-            <translation>Folosiți un cablu de rețea? Sunteți deja conectat.</translation>
-        </message>
-        <message>
             <source>The online service didn't answer. You can change the time zone in Settings.</source>
             <translation>Serviciul online nu a răspuns. Puteți schimba fusul orar în Setări.</translation>
         </message>
@@ -1028,6 +1004,26 @@
         <message>
             <source>That couldn't be saved. Wild OS asks again once you're signed in.</source>
             <translation>Nu s-a putut salva. Wild OS va întreba din nou după ce vă conectați.</translation>
+        </message>
+        <message>
+            <source>Wild OS uses the internet for security updates and to finish the things you chose.</source>
+            <translation>Wild OS folosește internetul pentru actualizări de securitate și pentru a finaliza ce ați ales.</translation>
+        </message>
+        <message>
+            <source>Secured</source>
+            <translation>Securizată</translation>
+        </message>
+        <message>
+            <source>Join</source>
+            <translation>Participare</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Adăugare</translation>
+        </message>
+        <message>
+            <source>Using a network cable? This step is skipped when you are already online.</source>
+            <translation>Folosiți un cablu de rețea? Acest pas este omis când sunteți deja online.</translation>
         </message>
     </context>
     <context>
@@ -1140,10 +1136,6 @@
             <translation>Windows de pe acest computer este criptat cu BitLocker, deci Wild OS nu vă poate citi fișierele de pe el. Copiați-le în schimb pe o unitate USB din Windows.</translation>
         </message>
         <message>
-            <source>There's no Windows on this computer, so there's nothing to copy. If your files are on a USB drive, open Files after setup.</source>
-            <translation>Nu există Windows pe acest computer, deci nu este nimic de copiat. Dacă fișierele dvs. sunt pe o unitate USB, deschideți Fișiere după configurare.</translation>
-        </message>
-        <message>
             <source>Not found</source>
             <translation>Negăsit</translation>
         </message>
@@ -1214,6 +1206,14 @@
         <message>
             <source>Copying %1, %2. You can start using Wild OS while it runs.</source>
             <translation>Se copiază %1, %2. Puteți începe să folosiți Wild OS cât timp rulează.</translation>
+        </message>
+        <message>
+            <source>There is no Windows on this PC to copy from. You can copy from a USB drive or another disk.</source>
+            <translation>Nu există Windows pe acest PC din care să copiați. Puteți copia de pe o unitate USB sau de pe alt disc.</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>Gol</translation>
         </message>
     </context>
     <context>

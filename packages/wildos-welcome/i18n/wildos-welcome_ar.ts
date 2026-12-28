@@ -8,24 +8,12 @@
             <translation>إنشاء حسابك</translation>
         </message>
         <message>
-            <source>This account lives on this computer only. Wild OS never asks you to sign in online.</source>
-            <translation>يوجد هذا الحساب على هذا الكمبيوتر فقط. لا يطلب منك Wild OS تسجيل الدخول عبر الإنترنت أبدًا.</translation>
-        </message>
-        <message>
             <source>Creating your account.</source>
             <translation>جارٍ إنشاء حسابك.</translation>
         </message>
         <message>
             <source>The hint can't contain the password itself.</source>
             <translation>لا يمكن أن يحتوي التلميح على كلمة المرور نفسها.</translation>
-        </message>
-        <message>
-            <source>This is also the password for installing software and changing settings.</source>
-            <translation>هذه أيضًا كلمة المرور لتثبيت البرامج وتغيير الإعدادات.</translation>
-        </message>
-        <message>
-            <source>Choose picture</source>
-            <translation>اختيار صورة</translation>
         </message>
         <message>
             <source>Your name</source>
@@ -84,18 +72,6 @@
             <translation>اختياري</translation>
         </message>
         <message>
-            <source>Choose a picture</source>
-            <translation>اختر صورة</translation>
-        </message>
-        <message>
-            <source>You can use one of your own photos later, in Settings &gt; Accounts.</source>
-            <translation>يمكنك استخدام إحدى صورك لاحقًا، في الإعدادات &gt; الحسابات.</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <translation>إغلاق</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>رجوع</translation>
         </message>
@@ -114,6 +90,50 @@
         <message>
             <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
             <translation>تسجيل الدخول التلقائي أكثر أمانًا. عيّن كلمة مرور هنا، ثم شغّله من الإعدادات &gt; الحسابات &gt; خيارات تسجيل الدخول.</translation>
+        </message>
+        <message>
+            <source>It lives on this PC only. Wild OS never asks you to sign in online.</source>
+            <translation>يوجد على هذا الكمبيوتر فقط. لا يطلب منك Wild OS تسجيل الدخول عبر الإنترنت أبدًا.</translation>
+        </message>
+        <message>
+            <source>You can add your own photo later in Settings, under Accounts.</source>
+            <translation>يمكنك إضافة صورتك لاحقًا في الإعدادات، ضمن «الحسابات».</translation>
+        </message>
+        <message>
+            <source>Use one password for everything</source>
+            <translation>استخدام كلمة مرور واحدة لكل شيء</translation>
+        </message>
+        <message>
+            <source>The same password unlocks the disk, signs you in and installs software.</source>
+            <translation>كلمة المرور نفسها تلغي قفل القرص وتسجّل دخولك وتثبّت البرامج.</translation>
+        </message>
+        <message>
+            <source>The disk keeps its own password. You choose a second one for this account.</source>
+            <translation>يحتفظ القرص بكلمة مروره الخاصة. تختار كلمة مرور ثانية لهذا الحساب.</translation>
+        </message>
+        <message>
+            <source>Your disk password</source>
+            <translation>كلمة مرور القرص</translation>
+        </message>
+        <message>
+            <source>That's right</source>
+            <translation>هذا صحيح</translation>
+        </message>
+        <message>
+            <source>That is not the disk password yet</source>
+            <translation>هذه ليست كلمة مرور القرص بعد</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>جارٍ التحقق</translation>
+        </message>
+        <message>
+            <source>Type it once more to use it for this account too.</source>
+            <translation>اكتبها مرة أخرى لاستخدامها لهذا الحساب أيضًا.</translation>
+        </message>
+        <message>
+            <source>Also used to install software and change settings.</source>
+            <translation>تُستخدم أيضًا لتثبيت البرامج وتغيير الإعدادات.</translation>
         </message>
     </context>
     <context>
@@ -265,36 +285,12 @@
             <translation>انقل ملفاتك</translation>
         </message>
         <message>
-            <source>We found Windows on this computer. Choose what to copy into Wild OS. Nothing is removed from Windows.</source>
-            <translation>وجدنا Windows على هذا الكمبيوتر. اختر ما تريد نسخه إلى Wild OS. لا يُزال شيء من Windows.</translation>
-        </message>
-        <message>
-            <source>Looking for Windows on this computer. Nothing on it will be changed.</source>
-            <translation>جارٍ البحث عن Windows على هذا الكمبيوتر. لن يتغير أي شيء عليه.</translation>
-        </message>
-        <message>
             <source>Copy your documents, photos and music from Windows. Nothing is removed from Windows.</source>
             <translation>انسخ مستنداتك وصورك وموسيقاك من Windows. لا يُزال شيء من Windows.</translation>
         </message>
         <message>
-            <source>Copies in the background once you're signed in. You'll get a notification when it's done.</source>
-            <translation>يُنسخ في الخلفية بعد تسجيل دخولك. ستصلك إشعار عند الانتهاء.</translation>
-        </message>
-        <message>
-            <source>Copying in the background. You'll get a notification when it's done.</source>
-            <translation>يجري النسخ في الخلفية. ستصلك إشعار عند الانتهاء.</translation>
-        </message>
-        <message>
             <source>Working out how much there is to copy.</source>
             <translation>جارٍ تقدير حجم ما سيُنسخ.</translation>
-        </message>
-        <message>
-            <source>That's more than the %1 free on this computer. Untick something to make room.</source>
-            <translation>هذا أكثر من %1 المتاحة على هذا الكمبيوتر. ألغِ تحديد شيء لتوفير مساحة.</translation>
-        </message>
-        <message>
-            <source>Looking for Windows</source>
-            <translation>جارٍ البحث عن Windows</translation>
         </message>
         <message>
             <source>Windows is locked</source>
@@ -303,10 +299,6 @@
         <message>
             <source>Windows can't be read right now</source>
             <translation>تتعذر قراءة Windows الآن</translation>
-        </message>
-        <message>
-            <source>No Windows found</source>
-            <translation>لم يتم العثور على Windows</translation>
         </message>
         <message>
             <source>This takes a few seconds.</source>
@@ -329,16 +321,8 @@
             <translation>جارٍ القياس</translation>
         </message>
         <message>
-            <source>Skip</source>
-            <translation>تخطي</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>رجوع</translation>
-        </message>
-        <message>
-            <source>Copy and continue</source>
-            <translation>نسخ ومتابعة</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -347,6 +331,50 @@
         <message>
             <source>%1, user folder "%2"</source>
             <translation>%1، مجلد المستخدم «%2»</translation>
+        </message>
+        <message>
+            <source>Choose what to copy. Nothing is removed from the drive.</source>
+            <translation>اختر ما تريد نسخه. لا يُزال شيء من محرك الأقراص.</translation>
+        </message>
+        <message>
+            <source>We found Windows on this PC. Choose what to copy. Nothing is removed from Windows.</source>
+            <translation>عثرنا على Windows على هذا الكمبيوتر. اختر ما تريد نسخه. لا يُزال شيء من Windows.</translation>
+        </message>
+        <message>
+            <source>That's more than the %1 free on this computer. Turn something off to make room.</source>
+            <translation>هذا أكبر من المساحة الحرة على هذا الكمبيوتر، وهي %1. أوقف تشغيل أحد العناصر لتوفير مساحة.</translation>
+        </message>
+        <message>
+            <source>Looking for drives</source>
+            <translation>جارٍ البحث عن محركات أقراص</translation>
+        </message>
+        <message>
+            <source>Choose a drive</source>
+            <translation>اختر محرك أقراص</translation>
+        </message>
+        <message>
+            <source>No drive with folders on it was found. Plug one in and look again.</source>
+            <translation>لم يُعثر على محرك أقراص يحتوي على مجلدات. وصّل واحدًا وابحث مرة أخرى.</translation>
+        </message>
+        <message>
+            <source>Plug it in, then pick the folders to copy.</source>
+            <translation>وصّله، ثم اختر المجلدات التي تريد نسخها.</translation>
+        </message>
+        <message>
+            <source>Look for drives</source>
+            <translation>البحث عن محركات أقراص</translation>
+        </message>
+        <message>
+            <source>Copies in the background once you are signed in. You get a notification when it is done.</source>
+            <translation>يُنسخ في الخلفية بعد تسجيل دخولك. يصلك إشعار عند الانتهاء.</translation>
+        </message>
+        <message>
+            <source>Copying in the background. You get a notification when it is done.</source>
+            <translation>جارٍ النسخ في الخلفية. يصلك إشعار عند الانتهاء.</translation>
+        </message>
+        <message>
+            <source>Copies in the background. You get a notification when it is done.</source>
+            <translation>يُنسخ في الخلفية. يصلك إشعار عند الانتهاء.</translation>
         </message>
     </context>
     <context>
@@ -378,14 +406,6 @@
     </context>
     <context>
         <name>FirstRun</name>
-        <message>
-            <source>Your files weren't copied from Windows</source>
-            <translation>لم يتم نسخ ملفاتك من Windows</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
-            <translation>تعذر على Wild OS فتح محرك أقراص Windows مرة أخرى. انسخها باستخدام الملفات بدلًا من ذلك؛ لم يتغير شيء على Windows.</translation>
-        </message>
         <message>
             <source>Windows mode's background service didn't answer.</source>
             <translation>لم تستجب الخدمة الخلفية لوضع Windows.</translation>
@@ -450,44 +470,20 @@
             <source>the download stopped.</source>
             <translation>توقف التنزيل.</translation>
         </message>
+        <message>
+            <source>Your files weren't copied</source>
+            <translation>لم تُنسخ ملفاتك</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open that drive again. Copy them with Files instead. Nothing on it was changed.</source>
+            <translation>تعذّر على Wild OS فتح محرك الأقراص هذا مرة أخرى. انسخ ملفاتك باستخدام تطبيق الملفات بدلًا من ذلك. لم يتغير شيء عليه.</translation>
+        </message>
     </context>
     <context>
         <name>HomeStep</name>
         <message>
-            <source>Make it feel like home</source>
-            <translation>اجعله يبدو كالمنزل</translation>
-        </message>
-        <message>
-            <source>Coming from Windows? Pick the layout you're used to.</source>
-            <translation>قادم من Windows؟ اختر التخطيط الذي اعتدت عليه.</translation>
-        </message>
-        <message>
-            <source>Taskbar</source>
-            <translation>شريط المهام</translation>
-        </message>
-        <message>
-            <source>Taskbar layout</source>
-            <translation>تخطيط شريط المهام</translation>
-        </message>
-        <message>
             <source>Centred</source>
             <translation>في المنتصف</translation>
-        </message>
-        <message>
-            <source>Like Windows 11</source>
-            <translation>مثل Windows 11</translation>
-        </message>
-        <message>
-            <source>Left-aligned</source>
-            <translation>محاذاة لليسار</translation>
-        </message>
-        <message>
-            <source>Like Windows 10</source>
-            <translation>مثل Windows 10</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
-            <translation>تعذر على Wild OS الوصول إلى شريط المهام، لذا لا يمكن تغيير تخطيطه الآن. يمكنك تغييره لاحقًا في الإعدادات &gt; التخصيص &gt; شريط المهام.</translation>
         </message>
         <message>
             <source>Appearance</source>
@@ -530,10 +526,6 @@
             <translation>مثبّت</translation>
         </message>
         <message>
-            <source>Along the edge of the screen, like Windows</source>
-            <translation>على امتداد حافة الشاشة، مثل Windows</translation>
-        </message>
-        <message>
             <source>Floating</source>
             <translation>عائم</translation>
         </message>
@@ -541,13 +533,53 @@
             <source>Rounded panels just above the edge</source>
             <translation>لوحات مستديرة الزوايا فوق الحافة مباشرةً</translation>
         </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>خصّصه كما تحب</translation>
+        </message>
+        <message>
+            <source>Every change shows straight away, here and on the desktop behind.</source>
+            <translation>يظهر كل تغيير فورًا، هنا وعلى سطح المكتب في الخلف.</translation>
+        </message>
+        <message>
+            <source>More of this is in Settings under Personalisation.</source>
+            <translation>تجد المزيد من هذا في الإعدادات ضمن «التخصيص».</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't reach the taskbar, so where its icons sit can't be changed right now. It is in Settings under Personalisation.</source>
+            <translation>تعذّر على Wild OS الوصول إلى شريط المهام، لذا لا يمكن تغيير مكان أيقوناته الآن. تجد ذلك في الإعدادات ضمن «التخصيص».</translation>
+        </message>
+        <message>
+            <source>A preview of your desktop</source>
+            <translation>معاينة لسطح المكتب</translation>
+        </message>
+        <message>
+            <source>Taskbar icons</source>
+            <translation>أيقونات شريط المهام</translation>
+        </message>
+        <message>
+            <source>On the left, like Windows 10</source>
+            <translation>على اليسار، مثل Windows 10</translation>
+        </message>
+        <message>
+            <source>In the middle, like Windows 11</source>
+            <translation>في الوسط، مثل Windows 11</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>اليسار</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen</source>
+            <translation>على طول حافة الشاشة</translation>
+        </message>
+        <message>
+            <source>Light by day and dark after sunset</source>
+            <translation>فاتح نهارًا وداكن بعد غروب الشمس</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
-        <message>
-            <source>Region and language</source>
-            <translation>المنطقة واللغة</translation>
-        </message>
         <message>
             <source>Wi-Fi</source>
             <translation>Wi-Fi</translation>
@@ -557,28 +589,36 @@
             <translation>حسابك</translation>
         </message>
         <message>
-            <source>Make it feel like home</source>
-            <translation>اجعله يبدو كالمنزل</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>انقل ملفاتك</translation>
-        </message>
-        <message>
             <source>Your privacy</source>
             <translation>خصوصيتك</translation>
         </message>
         <message>
-            <source>Your Windows programs</source>
-            <translation>برامج Windows الخاصة بك</translation>
-        </message>
-        <message>
-            <source>Welcome to Wild OS</source>
-            <translation>مرحبًا بك في Wild OS</translation>
-        </message>
-        <message>
             <source>Wild OS could not finish setting up. Restart the computer to try again.</source>
             <translation>تعذر على Wild OS إكمال الإعداد. أعد تشغيل الكمبيوتر وحاول مرة أخرى.</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>المنطقة والوقت</translation>
+        </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>خصّصه كما تحب</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>ملفاتك</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>برامج Windows</translation>
+        </message>
+        <message>
+            <source>Welcome</source>
+            <translation>مرحبًا</translation>
+        </message>
+        <message>
+            <source>Set up Wild OS</source>
+            <translation>إعداد Wild OS</translation>
         </message>
     </context>
     <context>
@@ -638,16 +678,8 @@
             <translation>خصوصيتك</translation>
         </message>
         <message>
-            <source>Here is everything that could leave this computer, in plain English. Change any of it later in Settings.</source>
-            <translation>إليك كل ما يمكن أن يغادر هذا الكمبيوتر، بلغة واضحة. غيّر أيًّا منه لاحقًا في الإعدادات.</translation>
-        </message>
-        <message>
             <source>No account, no advertising ID, no tracking</source>
             <translation>لا حساب، ولا معرّف إعلانات، ولا تتبع</translation>
-        </message>
-        <message>
-            <source>Everything below starts off unless it is needed to keep you safe.</source>
-            <translation>كل ما يلي متوقف في البداية ما لم يكن لازمًا لحمايتك.</translation>
         </message>
         <message>
             <source>Check for security updates</source>
@@ -656,14 +688,6 @@
         <message>
             <source>Checks for fixes once a day. Nothing about you is sent.</source>
             <translation>يتحقق من الإصلاحات مرة في اليوم. لا يُرسَل شيء عنك.</translation>
-        </message>
-        <message>
-            <source>On</source>
-            <translation>تشغيل</translation>
-        </message>
-        <message>
-            <source>Off</source>
-            <translation>إيقاف</translation>
         </message>
         <message>
             <source>Saving your last change</source>
@@ -678,32 +702,12 @@
             <translation>إرسال تقارير الأعطال</translation>
         </message>
         <message>
-            <source>Helps fix bugs. Sent only when an app crashes, with nothing personal in it.</source>
-            <translation>تساعد في إصلاح الأخطاء. تُرسَل فقط عند تعطل تطبيق، ولا تحتوي على أي شيء شخصي.</translation>
-        </message>
-        <message>
             <source>The crash reporter isn't installed on this computer.</source>
             <translation>أداة الإبلاغ عن الأعطال غير مثبّتة على هذا الكمبيوتر.</translation>
         </message>
         <message>
             <source>Location for weather and maps</source>
             <translation>الموقع للطقس والخرائط</translation>
-        </message>
-        <message>
-            <source>On. Apps must still ask you before using it. Choose which in Settings, Privacy and security.</source>
-            <translation>قيد التشغيل. لا يزال على التطبيقات أن تسألك قبل استخدامه. اختر منها في الإعدادات، الخصوصية والأمان.</translation>
-        </message>
-        <message>
-            <source>Off. This computer has no location service, so no app can find out where you are.</source>
-            <translation>متوقف. لا توجد خدمة موقع على هذا الكمبيوتر، لذا لا يستطيع أي تطبيق معرفة مكانك.</translation>
-        </message>
-        <message>
-            <source>Search the web from Start</source>
-            <translation>البحث في الويب من «ابدأ»</translation>
-        </message>
-        <message>
-            <source>Start searches this computer only. Nothing you type in Start leaves it.</source>
-            <translation>يبحث «ابدأ» في هذا الكمبيوتر فقط. لا يغادره أي شيء تكتبه في «ابدأ».</translation>
         </message>
         <message>
             <source>Back</source>
@@ -717,29 +721,37 @@
             <source>Continue</source>
             <translation>متابعة</translation>
         </message>
+        <message>
+            <source>Everything that could leave this PC, in plain English. Change any of it later in Settings.</source>
+            <translation>كل ما قد يغادر هذا الكمبيوتر، بكلمات واضحة. يمكنك تغيير أي منه لاحقًا في الإعدادات.</translation>
+        </message>
+        <message>
+            <source>Signing you in.</source>
+            <translation>جارٍ تسجيل دخولك.</translation>
+        </message>
+        <message>
+            <source>Only when an app crashes, with nothing personal in it.</source>
+            <translation>فقط عند تعطل تطبيق، ودون أي شيء شخصي.</translation>
+        </message>
+        <message>
+            <source>Apps must still ask you before using it.</source>
+            <translation>يجب أن تطلب التطبيقات إذنك أولًا قبل استخدامه.</translation>
+        </message>
+        <message>
+            <source>The location service isn't installed on this computer.</source>
+            <translation>خدمة الموقع غير مثبّتة على هذا الكمبيوتر.</translation>
+        </message>
+        <message>
+            <source>Start searches this PC only</source>
+            <translation>تبحث قائمة ابدأ في هذا الكمبيوتر فقط</translation>
+        </message>
+        <message>
+            <source>Nothing you type in Start leaves it.</source>
+            <translation>لا يغادره أي شيء تكتبه في قائمة ابدأ.</translation>
+        </message>
     </context>
     <context>
         <name>RegionStep</name>
-        <message>
-            <source>Region and language</source>
-            <translation>المنطقة واللغة</translation>
-        </message>
-        <message>
-            <source>We picked these from the installer. Check they look right; you can change them later in Settings.</source>
-            <translation>اخترنا هذه من برنامج التثبيت. تأكد من أنها تبدو صحيحة؛ يمكنك تغييرها لاحقًا في الإعدادات.</translation>
-        </message>
-        <message>
-            <source>Takes about 5 minutes. You can change everything later.</source>
-            <translation>يستغرق نحو 5 دقائق. يمكنك تغيير كل شيء لاحقًا.</translation>
-        </message>
-        <message>
-            <source>Display language</source>
-            <translation>لغة العرض</translation>
-        </message>
-        <message>
-            <source>Used for local content, like the Store and weather</source>
-            <translation>تُستخدم للمحتوى المحلي، مثل Store والطقس</translation>
-        </message>
         <message>
             <source>Time zone</source>
             <translation>المنطقة الزمنية</translation>
@@ -777,20 +789,8 @@
             <translation>الوقت</translation>
         </message>
         <message>
-            <source>Numbers</source>
-            <translation>الأرقام</translation>
-        </message>
-        <message>
-            <source>Currency</source>
-            <translation>العملة</translation>
-        </message>
-        <message>
             <source>Measurements</source>
             <translation>القياسات</translation>
-        </message>
-        <message>
-            <source>Change formats</source>
-            <translation>تغيير التنسيقات</translation>
         </message>
         <message>
             <source>Formats</source>
@@ -805,52 +805,36 @@
             <translation>متابعة</translation>
         </message>
         <message>
-            <source>Search languages</source>
-            <translation>البحث في اللغات</translation>
-        </message>
-        <message>
             <source>Search by city or country</source>
             <translation>البحث حسب المدينة أو البلد</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>المنطقة والوقت</translation>
+        </message>
+        <message>
+            <source>Picked from your language. Check they look right.</source>
+            <translation>اخترناها بناءً على لغتك. تأكد من أنها صحيحة.</translation>
+        </message>
+        <message>
+            <source>About 3 minutes. You can change everything later.</source>
+            <translation>حوالي 3 دقائق. يمكنك تغيير كل شيء لاحقًا.</translation>
+        </message>
+        <message>
+            <source>Search by language or country</source>
+            <translation>البحث حسب اللغة أو البلد</translation>
+        </message>
+        <message>
+            <source>Dates, numbers, money and measurements.</source>
+            <translation>التواريخ والأرقام والعملة والقياسات.</translation>
+        </message>
+        <message>
+            <source>Money</source>
+            <translation>المال</translation>
         </message>
     </context>
     <context>
         <name>Sidebar</name>
-        <message>
-            <source>Welcome</source>
-            <translation>مرحبًا</translation>
-        </message>
-        <message>
-            <source>Make it feel like home</source>
-            <translation>اجعله يبدو كالمنزل</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>انقل ملفاتك</translation>
-        </message>
-        <message>
-            <source>Your privacy</source>
-            <translation>خصوصيتك</translation>
-        </message>
-        <message>
-            <source>Apps to get started</source>
-            <translation>تطبيقات للبدء</translation>
-        </message>
-        <message>
-            <source>Setup steps</source>
-            <translation>خطوات الإعداد</translation>
-        </message>
-        <message>
-            <source>%1, done</source>
-            <translation>%1، تم</translation>
-        </message>
-        <message>
-            <source>%1, current step</source>
-            <translation>%1، الخطوة الحالية</translation>
-        </message>
-        <message>
-            <source>You can change all of this later in Settings &gt; Personalisation.</source>
-            <translation>يمكنك تغيير كل هذا لاحقًا في الإعدادات &gt; التخصيص.</translation>
-        </message>
         <message>
             <source>Set up later</source>
             <translation>الإعداد لاحقًا</translation>
@@ -880,10 +864,6 @@
         <message>
             <source>Connect to Wi-Fi</source>
             <translation>الاتصال بشبكة Wi-Fi</translation>
-        </message>
-        <message>
-            <source>Wild OS needs the internet to fetch security updates and set up Windows programs.</source>
-            <translation>يحتاج Wild OS إلى الإنترنت لجلب التحديثات الأمنية وإعداد برامج Windows.</translation>
         </message>
         <message>
             <source>You can skip this and connect later.</source>
@@ -974,10 +954,6 @@
             <translation>أنت متصل بكبل شبكة.</translation>
         </message>
         <message>
-            <source>Using a network cable? You are already connected.</source>
-            <translation>تستخدم كبل شبكة؟ أنت متصل بالفعل.</translation>
-        </message>
-        <message>
             <source>The online service didn't answer. You can change the time zone in Settings.</source>
             <translation>لم تستجب الخدمة عبر الإنترنت. يمكنك تغيير المنطقة الزمنية في الإعدادات.</translation>
         </message>
@@ -1028,6 +1004,26 @@
         <message>
             <source>That couldn't be saved. Wild OS asks again once you're signed in.</source>
             <translation>تعذّر حفظ ذلك. سيسألك Wild OS مرة أخرى بعد تسجيل الدخول.</translation>
+        </message>
+        <message>
+            <source>Wild OS uses the internet for security updates and to finish the things you chose.</source>
+            <translation>يستخدم Wild OS الإنترنت لتحديثات الأمان ولإكمال ما اخترته.</translation>
+        </message>
+        <message>
+            <source>Secured</source>
+            <translation>مؤمّنة</translation>
+        </message>
+        <message>
+            <source>Join</source>
+            <translation>انضمام</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>إضافة</translation>
+        </message>
+        <message>
+            <source>Using a network cable? This step is skipped when you are already online.</source>
+            <translation>هل تستخدم كابل شبكة؟ تُتخطى هذه الخطوة عندما تكون متصلًا بالإنترنت بالفعل.</translation>
         </message>
     </context>
     <context>
@@ -1140,10 +1136,6 @@
             <translation>نظام Windows على هذا الكمبيوتر مشفّر باستخدام BitLocker، لذا لا يستطيع Wild OS قراءة ملفاتك منه. انسخها إلى محرك USB من Windows بدلًا من ذلك.</translation>
         </message>
         <message>
-            <source>There's no Windows on this computer, so there's nothing to copy. If your files are on a USB drive, open Files after setup.</source>
-            <translation>لا يوجد Windows على هذا الكمبيوتر، لذا لا يوجد ما يمكن نسخه. إذا كانت ملفاتك على محرك USB، فافتح الملفات بعد الإعداد.</translation>
-        </message>
-        <message>
             <source>Not found</source>
             <translation>لم يتم العثور عليه</translation>
         </message>
@@ -1214,6 +1206,14 @@
         <message>
             <source>Copying %1, %2. You can start using Wild OS while it runs.</source>
             <translation>جارٍ نسخ %1، %2. يمكنك البدء في استخدام Wild OS أثناء ذلك.</translation>
+        </message>
+        <message>
+            <source>There is no Windows on this PC to copy from. You can copy from a USB drive or another disk.</source>
+            <translation>لا يوجد Windows على هذا الكمبيوتر للنسخ منه. يمكنك النسخ من محرك أقراص USB أو قرص آخر.</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>فارغ</translation>
         </message>
     </context>
     <context>

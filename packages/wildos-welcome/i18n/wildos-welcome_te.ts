@@ -8,24 +8,12 @@
             <translation>మీ ఖాతాను సృష్టించండి</translation>
         </message>
         <message>
-            <source>This account lives on this computer only. Wild OS never asks you to sign in online.</source>
-            <translation>ఈ ఖాతా ఈ కంప్యూటర్‌లో మాత్రమే ఉంటుంది. Wild OS మిమ్మల్ని ఆన్‌లైన్‌లో సైన్ ఇన్ చేయమని ఎప్పుడూ అడగదు.</translation>
-        </message>
-        <message>
             <source>Creating your account.</source>
             <translation>మీ ఖాతాను సృష్టిస్తోంది.</translation>
         </message>
         <message>
             <source>The hint can't contain the password itself.</source>
             <translation>సూచనలో పాస్‌వర్డ్ ఉండకూడదు.</translation>
-        </message>
-        <message>
-            <source>This is also the password for installing software and changing settings.</source>
-            <translation>సాఫ్ట్‌వేర్‌ను ఇన్‌స్టాల్ చేయడానికి మరియు సెట్టింగ్‌లను మార్చడానికి కూడా ఇదే పాస్‌వర్డ్.</translation>
-        </message>
-        <message>
-            <source>Choose picture</source>
-            <translation>చిత్రాన్ని ఎంచుకో</translation>
         </message>
         <message>
             <source>Your name</source>
@@ -84,18 +72,6 @@
             <translation>ఐచ్ఛికం</translation>
         </message>
         <message>
-            <source>Choose a picture</source>
-            <translation>చిత్రాన్ని ఎంచుకో</translation>
-        </message>
-        <message>
-            <source>You can use one of your own photos later, in Settings &gt; Accounts.</source>
-            <translation>మీరు తర్వాత సెట్టింగ్‌లు &gt; ఖాతాలలో మీ సొంత ఫోటోలలో ఒకదాన్ని ఉపయోగించవచ్చు.</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <translation>మూసివేయి</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>వెనుకకు</translation>
         </message>
@@ -114,6 +90,50 @@
         <message>
             <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
             <translation>స్వయంచాలక సైన్ ఇన్ మరింత సురక్షితం. ఇక్కడ పాస్‌వర్డ్ పెట్టి, తర్వాత సెట్టింగ్‌లు &gt; ఖాతాలు &gt; సైన్-ఇన్ ఎంపికలులో దాన్ని ఆన్ చేయండి.</translation>
+        </message>
+        <message>
+            <source>It lives on this PC only. Wild OS never asks you to sign in online.</source>
+            <translation>ఇది ఈ PCలో మాత్రమే ఉంటుంది. Wild OS మిమ్మల్ని ఆన్‌లైన్‌లో సైన్ ఇన్ చేయమని ఎప్పుడూ అడగదు.</translation>
+        </message>
+        <message>
+            <source>You can add your own photo later in Settings, under Accounts.</source>
+            <translation>మీ సొంత ఫోటోను తర్వాత సెట్టింగ్‌లలో “ఖాతాలు” కింద జోడించవచ్చు.</translation>
+        </message>
+        <message>
+            <source>Use one password for everything</source>
+            <translation>అన్నింటికీ ఒకే పాస్‌వర్డ్ ఉపయోగించు</translation>
+        </message>
+        <message>
+            <source>The same password unlocks the disk, signs you in and installs software.</source>
+            <translation>అదే పాస్‌వర్డ్ డిస్క్‌ను అన్‌లాక్ చేస్తుంది, మిమ్మల్ని సైన్ ఇన్ చేస్తుంది, సాఫ్ట్‌వేర్‌ను ఇన్‌స్టాల్ చేస్తుంది.</translation>
+        </message>
+        <message>
+            <source>The disk keeps its own password. You choose a second one for this account.</source>
+            <translation>డిస్క్‌కు దాని సొంత పాస్‌వర్డ్ ఉంటుంది. ఈ ఖాతా కోసం మీరు రెండవదాన్ని ఎంచుకుంటారు.</translation>
+        </message>
+        <message>
+            <source>Your disk password</source>
+            <translation>మీ డిస్క్ పాస్‌వర్డ్</translation>
+        </message>
+        <message>
+            <source>That's right</source>
+            <translation>అది సరైనదే</translation>
+        </message>
+        <message>
+            <source>That is not the disk password yet</source>
+            <translation>అది ఇంకా డిస్క్ పాస్‌వర్డ్ కాదు</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>తనిఖీ చేస్తోంది</translation>
+        </message>
+        <message>
+            <source>Type it once more to use it for this account too.</source>
+            <translation>ఈ ఖాతాకు కూడా దాన్ని ఉపయోగించడానికి మరోసారి టైప్ చేయండి.</translation>
+        </message>
+        <message>
+            <source>Also used to install software and change settings.</source>
+            <translation>సాఫ్ట్‌వేర్‌ను ఇన్‌స్టాల్ చేయడానికి, సెట్టింగ్‌లను మార్చడానికి కూడా ఉపయోగపడుతుంది.</translation>
         </message>
     </context>
     <context>
@@ -265,36 +285,12 @@
             <translation>మీ ఫైళ్లను తీసుకురండి</translation>
         </message>
         <message>
-            <source>We found Windows on this computer. Choose what to copy into Wild OS. Nothing is removed from Windows.</source>
-            <translation>ఈ కంప్యూటర్‌లో Windows కనుగొనబడింది. Wild OSలోకి ఏమి కాపీ చేయాలో ఎంచుకోండి. Windows నుండి ఏదీ తీసివేయబడదు.</translation>
-        </message>
-        <message>
-            <source>Looking for Windows on this computer. Nothing on it will be changed.</source>
-            <translation>ఈ కంప్యూటర్‌లో Windows కోసం వెతుకుతోంది. దానిలో ఏదీ మార్చబడదు.</translation>
-        </message>
-        <message>
             <source>Copy your documents, photos and music from Windows. Nothing is removed from Windows.</source>
             <translation>Windows నుండి మీ పత్రాలు, ఫోటోలు మరియు సంగీతాన్ని కాపీ చేయండి. Windows నుండి ఏదీ తీసివేయబడదు.</translation>
         </message>
         <message>
-            <source>Copies in the background once you're signed in. You'll get a notification when it's done.</source>
-            <translation>మీరు సైన్ ఇన్ చేసిన తర్వాత నేపథ్యంలో కాపీ అవుతుంది. అది పూర్తయినప్పుడు మీకు నోటిఫికేషన్ వస్తుంది.</translation>
-        </message>
-        <message>
-            <source>Copying in the background. You'll get a notification when it's done.</source>
-            <translation>నేపథ్యంలో కాపీ అవుతోంది. అది పూర్తయినప్పుడు మీకు నోటిఫికేషన్ వస్తుంది.</translation>
-        </message>
-        <message>
             <source>Working out how much there is to copy.</source>
             <translation>కాపీ చేయాల్సింది ఎంత ఉందో లెక్కిస్తోంది.</translation>
-        </message>
-        <message>
-            <source>That's more than the %1 free on this computer. Untick something to make room.</source>
-            <translation>ఇది ఈ కంప్యూటర్‌లో ఖాళీగా ఉన్న %1 కంటే ఎక్కువ. చోటు కల్పించడానికి ఏదైనా అన్‌టిక్ చేయండి.</translation>
-        </message>
-        <message>
-            <source>Looking for Windows</source>
-            <translation>Windows కోసం వెతుకుతోంది</translation>
         </message>
         <message>
             <source>Windows is locked</source>
@@ -303,10 +299,6 @@
         <message>
             <source>Windows can't be read right now</source>
             <translation>Windowsను ఇప్పుడు చదవలేము</translation>
-        </message>
-        <message>
-            <source>No Windows found</source>
-            <translation>Windows కనుగొనబడలేదు</translation>
         </message>
         <message>
             <source>This takes a few seconds.</source>
@@ -329,16 +321,8 @@
             <translation>కొలుస్తోంది</translation>
         </message>
         <message>
-            <source>Skip</source>
-            <translation>దాటవేయి</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>వెనుకకు</translation>
-        </message>
-        <message>
-            <source>Copy and continue</source>
-            <translation>కాపీ చేసి కొనసాగించు</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -347,6 +331,50 @@
         <message>
             <source>%1, user folder "%2"</source>
             <translation>%1, వినియోగదారు ఫోల్డర్ “%2”</translation>
+        </message>
+        <message>
+            <source>Choose what to copy. Nothing is removed from the drive.</source>
+            <translation>ఏమి కాపీ చేయాలో ఎంచుకోండి. డ్రైవ్ నుండి ఏదీ తీసివేయబడదు.</translation>
+        </message>
+        <message>
+            <source>We found Windows on this PC. Choose what to copy. Nothing is removed from Windows.</source>
+            <translation>ఈ PCలో Windowsను కనుగొన్నాము. ఏమి కాపీ చేయాలో ఎంచుకోండి. Windows నుండి ఏదీ తీసివేయబడదు.</translation>
+        </message>
+        <message>
+            <source>That's more than the %1 free on this computer. Turn something off to make room.</source>
+            <translation>ఇది ఈ కంప్యూటర్‌లో ఖాళీగా ఉన్న %1 కంటే ఎక్కువ. చోటు కోసం ఏదో ఒకటి ఆఫ్ చేయండి.</translation>
+        </message>
+        <message>
+            <source>Looking for drives</source>
+            <translation>డ్రైవ్‌ల కోసం వెతుకుతోంది</translation>
+        </message>
+        <message>
+            <source>Choose a drive</source>
+            <translation>డ్రైవ్‌ను ఎంచుకో</translation>
+        </message>
+        <message>
+            <source>No drive with folders on it was found. Plug one in and look again.</source>
+            <translation>ఫోల్డర్‌లు ఉన్న డ్రైవ్ ఏదీ కనబడలేదు. ఒకటి ప్లగ్ చేసి మళ్లీ వెతకండి.</translation>
+        </message>
+        <message>
+            <source>Plug it in, then pick the folders to copy.</source>
+            <translation>దాన్ని ప్లగ్ చేసి, కాపీ చేయాల్సిన ఫోల్డర్‌లను ఎంచుకోండి.</translation>
+        </message>
+        <message>
+            <source>Look for drives</source>
+            <translation>డ్రైవ్‌ల కోసం వెతుకు</translation>
+        </message>
+        <message>
+            <source>Copies in the background once you are signed in. You get a notification when it is done.</source>
+            <translation>మీరు సైన్ ఇన్ చేసిన తర్వాత బ్యాక్‌గ్రౌండ్‌లో కాపీ అవుతుంది. పూర్తయినప్పుడు మీకు నోటిఫికేషన్ వస్తుంది.</translation>
+        </message>
+        <message>
+            <source>Copying in the background. You get a notification when it is done.</source>
+            <translation>బ్యాక్‌గ్రౌండ్‌లో కాపీ అవుతోంది. పూర్తయినప్పుడు మీకు నోటిఫికేషన్ వస్తుంది.</translation>
+        </message>
+        <message>
+            <source>Copies in the background. You get a notification when it is done.</source>
+            <translation>బ్యాక్‌గ్రౌండ్‌లో కాపీ అవుతుంది. పూర్తయినప్పుడు మీకు నోటిఫికేషన్ వస్తుంది.</translation>
         </message>
     </context>
     <context>
@@ -378,14 +406,6 @@
     </context>
     <context>
         <name>FirstRun</name>
-        <message>
-            <source>Your files weren't copied from Windows</source>
-            <translation>మీ ఫైళ్లు Windows నుండి కాపీ కాలేదు</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
-            <translation>Wild OS Windows డ్రైవ్‌ను మళ్లీ తెరవలేకపోయింది. బదులుగా ఫైళ్లతో వాటిని కాపీ చేయండి; Windowsలో ఏదీ మార్చబడలేదు.</translation>
-        </message>
         <message>
             <source>Windows mode's background service didn't answer.</source>
             <translation>Windows మోడ్ నేపథ్య సేవ స్పందించలేదు.</translation>
@@ -450,44 +470,20 @@
             <source>the download stopped.</source>
             <translation>డౌన్‌లోడ్ ఆగిపోయింది.</translation>
         </message>
+        <message>
+            <source>Your files weren't copied</source>
+            <translation>మీ ఫైల్‌లు కాపీ కాలేదు</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open that drive again. Copy them with Files instead. Nothing on it was changed.</source>
+            <translation>Wild OS ఆ డ్రైవ్‌ను మళ్లీ తెరవలేకపోయింది. బదులుగా వాటిని “ఫైళ్లు” యాప్‌తో కాపీ చేయండి. దానిలో ఏదీ మార్చబడలేదు.</translation>
+        </message>
     </context>
     <context>
         <name>HomeStep</name>
         <message>
-            <source>Make it feel like home</source>
-            <translation>దీన్ని ఇంటిలా అనిపించేలా చేయండి</translation>
-        </message>
-        <message>
-            <source>Coming from Windows? Pick the layout you're used to.</source>
-            <translation>Windows నుండి వస్తున్నారా? మీరు అలవాటుపడిన లేఅవుట్‌ను ఎంచుకోండి.</translation>
-        </message>
-        <message>
-            <source>Taskbar</source>
-            <translation>టాస్క్‌బార్</translation>
-        </message>
-        <message>
-            <source>Taskbar layout</source>
-            <translation>టాస్క్‌బార్ లేఅవుట్</translation>
-        </message>
-        <message>
             <source>Centred</source>
             <translation>మధ్యలో</translation>
-        </message>
-        <message>
-            <source>Like Windows 11</source>
-            <translation>Windows 11 లాగా</translation>
-        </message>
-        <message>
-            <source>Left-aligned</source>
-            <translation>ఎడమవైపు సమలేఖనం</translation>
-        </message>
-        <message>
-            <source>Like Windows 10</source>
-            <translation>Windows 10 లాగా</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
-            <translation>Wild OS టాస్క్‌బార్‌ను చేరుకోలేకపోయింది, కాబట్టి దాని లేఅవుట్‌ను ఇప్పుడు మార్చలేము. మీరు దాన్ని తర్వాత సెట్టింగ్‌లు &gt; వ్యక్తిగతీకరణ &gt; టాస్క్‌బార్‌లో మార్చవచ్చు.</translation>
         </message>
         <message>
             <source>Appearance</source>
@@ -530,10 +526,6 @@
             <translation>డాక్ చేయబడింది</translation>
         </message>
         <message>
-            <source>Along the edge of the screen, like Windows</source>
-            <translation>స్క్రీన్ అంచు వెంబడి, Windows లాగా</translation>
-        </message>
-        <message>
             <source>Floating</source>
             <translation>తేలియాడేది</translation>
         </message>
@@ -541,13 +533,53 @@
             <source>Rounded panels just above the edge</source>
             <translation>అంచుకు కాస్త పైన గుండ్రటి ప్యానెల్‌లు</translation>
         </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>మీకు నచ్చినట్లు మార్చుకోండి</translation>
+        </message>
+        <message>
+            <source>Every change shows straight away, here and on the desktop behind.</source>
+            <translation>ప్రతి మార్పు వెంటనే కనిపిస్తుంది, ఇక్కడ మరియు వెనుక ఉన్న డెస్క్‌టాప్‌లో.</translation>
+        </message>
+        <message>
+            <source>More of this is in Settings under Personalisation.</source>
+            <translation>ఇలాంటివి మరిన్ని సెట్టింగ్‌లలో “వ్యక్తిగతీకరణ” కింద ఉన్నాయి.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't reach the taskbar, so where its icons sit can't be changed right now. It is in Settings under Personalisation.</source>
+            <translation>Wild OS టాస్క్‌బార్‌ను చేరుకోలేకపోయింది, కాబట్టి దాని చిహ్నాలు ఉండే చోటును ఇప్పుడు మార్చడం సాధ్యం కాదు. ఇది సెట్టింగ్‌లలో “వ్యక్తిగతీకరణ” కింద ఉంది.</translation>
+        </message>
+        <message>
+            <source>A preview of your desktop</source>
+            <translation>మీ డెస్క్‌టాప్ ప్రివ్యూ</translation>
+        </message>
+        <message>
+            <source>Taskbar icons</source>
+            <translation>టాస్క్‌బార్ చిహ్నాలు</translation>
+        </message>
+        <message>
+            <source>On the left, like Windows 10</source>
+            <translation>ఎడమవైపు, Windows 10 లాగా</translation>
+        </message>
+        <message>
+            <source>In the middle, like Windows 11</source>
+            <translation>మధ్యలో, Windows 11 లాగా</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>ఎడమ</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen</source>
+            <translation>స్క్రీన్ అంచు వెంబడి</translation>
+        </message>
+        <message>
+            <source>Light by day and dark after sunset</source>
+            <translation>పగలు లైట్, సూర్యాస్తమయం తర్వాత డార్క్</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
-        <message>
-            <source>Region and language</source>
-            <translation>ప్రాంతం మరియు భాష</translation>
-        </message>
         <message>
             <source>Wi-Fi</source>
             <translation>Wi-Fi</translation>
@@ -557,28 +589,36 @@
             <translation>మీ ఖాతా</translation>
         </message>
         <message>
-            <source>Make it feel like home</source>
-            <translation>దీన్ని ఇంటిలా అనిపించేలా చేయండి</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>మీ ఫైళ్లను తీసుకురండి</translation>
-        </message>
-        <message>
             <source>Your privacy</source>
             <translation>మీ గోప్యత</translation>
         </message>
         <message>
-            <source>Your Windows programs</source>
-            <translation>మీ Windows ప్రోగ్రామ్‌లు</translation>
-        </message>
-        <message>
-            <source>Welcome to Wild OS</source>
-            <translation>Wild OSకు స్వాగతం</translation>
-        </message>
-        <message>
             <source>Wild OS could not finish setting up. Restart the computer to try again.</source>
             <translation>Wild OS సెటప్‌ను పూర్తి చేయలేకపోయింది. మళ్లీ ప్రయత్నించడానికి కంప్యూటర్‌ను పునఃప్రారంభించండి.</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>ప్రాంతం మరియు సమయం</translation>
+        </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>మీకు నచ్చినట్లు మార్చుకోండి</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>మీ ఫైల్‌లు</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Windows ప్రోగ్రామ్‌లు</translation>
+        </message>
+        <message>
+            <source>Welcome</source>
+            <translation>స్వాగతం</translation>
+        </message>
+        <message>
+            <source>Set up Wild OS</source>
+            <translation>Wild OSను సెటప్ చేయి</translation>
         </message>
     </context>
     <context>
@@ -638,16 +678,8 @@
             <translation>మీ గోప్యత</translation>
         </message>
         <message>
-            <source>Here is everything that could leave this computer, in plain English. Change any of it later in Settings.</source>
-            <translation>ఈ కంప్యూటర్‌ను వదిలి వెళ్లగలిగే ప్రతిదీ ఇక్కడ సరళమైన భాషలో ఉంది. వాటిలో ఏదైనా తర్వాత సెట్టింగ్‌లలో మార్చండి.</translation>
-        </message>
-        <message>
             <source>No account, no advertising ID, no tracking</source>
             <translation>ఖాతా లేదు, ప్రకటన ID లేదు, ట్రాకింగ్ లేదు</translation>
-        </message>
-        <message>
-            <source>Everything below starts off unless it is needed to keep you safe.</source>
-            <translation>మిమ్మల్ని సురక్షితంగా ఉంచడానికి అవసరమైతే తప్ప, కింది ప్రతిదీ ఆఫ్‌లో మొదలవుతుంది.</translation>
         </message>
         <message>
             <source>Check for security updates</source>
@@ -656,14 +688,6 @@
         <message>
             <source>Checks for fixes once a day. Nothing about you is sent.</source>
             <translation>రోజుకు ఒకసారి పరిష్కారాల కోసం తనిఖీ చేస్తుంది. మీ గురించి ఏదీ పంపబడదు.</translation>
-        </message>
-        <message>
-            <source>On</source>
-            <translation>ఆన్</translation>
-        </message>
-        <message>
-            <source>Off</source>
-            <translation>ఆఫ్</translation>
         </message>
         <message>
             <source>Saving your last change</source>
@@ -678,32 +702,12 @@
             <translation>క్రాష్ రిపోర్ట్‌లను పంపు</translation>
         </message>
         <message>
-            <source>Helps fix bugs. Sent only when an app crashes, with nothing personal in it.</source>
-            <translation>బగ్‌లను సరిచేయడానికి సహాయపడుతుంది. యాప్ క్రాష్ అయినప్పుడు మాత్రమే పంపబడుతుంది, వ్యక్తిగతమైనది ఏదీ లేకుండా.</translation>
-        </message>
-        <message>
             <source>The crash reporter isn't installed on this computer.</source>
             <translation>క్రాష్ రిపోర్టర్ ఈ కంప్యూటర్‌లో ఇన్‌స్టాల్ చేయబడలేదు.</translation>
         </message>
         <message>
             <source>Location for weather and maps</source>
             <translation>వాతావరణం మరియు మ్యాప్‌ల కోసం స్థానం</translation>
-        </message>
-        <message>
-            <source>On. Apps must still ask you before using it. Choose which in Settings, Privacy and security.</source>
-            <translation>ఆన్. దీన్ని ఉపయోగించే ముందు యాప్‌లు ఇప్పటికీ మిమ్మల్ని అడగాలి. సెట్టింగ్‌లు, గోప్యత మరియు భద్రతలో వేటిని ఎంచుకోండి.</translation>
-        </message>
-        <message>
-            <source>Off. This computer has no location service, so no app can find out where you are.</source>
-            <translation>ఆఫ్. ఈ కంప్యూటర్‌లో స్థాన సేవ లేదు, కాబట్టి మీరు ఎక్కడ ఉన్నారో ఏ యాప్ తెలుసుకోలేదు.</translation>
-        </message>
-        <message>
-            <source>Search the web from Start</source>
-            <translation>ప్రారంభం నుండి వెబ్‌లో శోధించు</translation>
-        </message>
-        <message>
-            <source>Start searches this computer only. Nothing you type in Start leaves it.</source>
-            <translation>ప్రారంభం ఈ కంప్యూటర్‌ను మాత్రమే శోధిస్తుంది. మీరు ప్రారంభంలో టైప్ చేసేదేదీ దాన్ని వదిలి వెళ్లదు.</translation>
         </message>
         <message>
             <source>Back</source>
@@ -717,29 +721,37 @@
             <source>Continue</source>
             <translation>కొనసాగించు</translation>
         </message>
+        <message>
+            <source>Everything that could leave this PC, in plain English. Change any of it later in Settings.</source>
+            <translation>ఈ PC నుండి బయటకు వెళ్లగల ప్రతిదీ, సులభమైన మాటల్లో. వీటిలో దేన్నైనా తర్వాత సెట్టింగ్‌లలో మార్చండి.</translation>
+        </message>
+        <message>
+            <source>Signing you in.</source>
+            <translation>మిమ్మల్ని సైన్ ఇన్ చేస్తోంది.</translation>
+        </message>
+        <message>
+            <source>Only when an app crashes, with nothing personal in it.</source>
+            <translation>యాప్ క్రాష్ అయినప్పుడు మాత్రమే, అందులో వ్యక్తిగతమైనది ఏదీ ఉండదు.</translation>
+        </message>
+        <message>
+            <source>Apps must still ask you before using it.</source>
+            <translation>దాన్ని ఉపయోగించే ముందు యాప్‌లు ఇప్పటికీ మిమ్మల్ని అడగాలి.</translation>
+        </message>
+        <message>
+            <source>The location service isn't installed on this computer.</source>
+            <translation>ఈ కంప్యూటర్‌లో స్థాన సేవ ఇన్‌స్టాల్ చేయబడలేదు.</translation>
+        </message>
+        <message>
+            <source>Start searches this PC only</source>
+            <translation>“ప్రారంభం” ఈ PCలో మాత్రమే వెతుకుతుంది</translation>
+        </message>
+        <message>
+            <source>Nothing you type in Start leaves it.</source>
+            <translation>“ప్రారంభం”లో మీరు టైప్ చేసేది ఏదీ దీన్ని దాటి వెళ్లదు.</translation>
+        </message>
     </context>
     <context>
         <name>RegionStep</name>
-        <message>
-            <source>Region and language</source>
-            <translation>ప్రాంతం మరియు భాష</translation>
-        </message>
-        <message>
-            <source>We picked these from the installer. Check they look right; you can change them later in Settings.</source>
-            <translation>మేము వీటిని ఇన్‌స్టాలర్ నుండి ఎంచుకున్నాము. అవి సరిగ్గా ఉన్నాయో లేదో తనిఖీ చేయండి; మీరు వాటిని తర్వాత సెట్టింగ్‌లలో మార్చవచ్చు.</translation>
-        </message>
-        <message>
-            <source>Takes about 5 minutes. You can change everything later.</source>
-            <translation>సుమారు 5 నిమిషాలు పడుతుంది. మీరు ప్రతిదాన్ని తర్వాత మార్చవచ్చు.</translation>
-        </message>
-        <message>
-            <source>Display language</source>
-            <translation>ప్రదర్శన భాష</translation>
-        </message>
-        <message>
-            <source>Used for local content, like the Store and weather</source>
-            <translation>Store మరియు వాతావరణం వంటి స్థానిక కంటెంట్ కోసం ఉపయోగించబడుతుంది</translation>
-        </message>
         <message>
             <source>Time zone</source>
             <translation>సమయ మండలి</translation>
@@ -777,20 +789,8 @@
             <translation>సమయం</translation>
         </message>
         <message>
-            <source>Numbers</source>
-            <translation>సంఖ్యలు</translation>
-        </message>
-        <message>
-            <source>Currency</source>
-            <translation>కరెన్సీ</translation>
-        </message>
-        <message>
             <source>Measurements</source>
             <translation>కొలతలు</translation>
-        </message>
-        <message>
-            <source>Change formats</source>
-            <translation>ఫార్మాట్‌లను మార్చు</translation>
         </message>
         <message>
             <source>Formats</source>
@@ -805,52 +805,36 @@
             <translation>కొనసాగించు</translation>
         </message>
         <message>
-            <source>Search languages</source>
-            <translation>భాషలను వెతకండి</translation>
-        </message>
-        <message>
             <source>Search by city or country</source>
             <translation>నగరం లేదా దేశం ద్వారా వెతకండి</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>ప్రాంతం మరియు సమయం</translation>
+        </message>
+        <message>
+            <source>Picked from your language. Check they look right.</source>
+            <translation>మీ భాష ఆధారంగా ఎంచుకున్నవి. అవి సరిగ్గా ఉన్నాయో లేదో చూడండి.</translation>
+        </message>
+        <message>
+            <source>About 3 minutes. You can change everything later.</source>
+            <translation>సుమారు 3 నిమిషాలు. మీరు తర్వాత అన్నింటినీ మార్చవచ్చు.</translation>
+        </message>
+        <message>
+            <source>Search by language or country</source>
+            <translation>భాష లేదా దేశం ద్వారా వెతకండి</translation>
+        </message>
+        <message>
+            <source>Dates, numbers, money and measurements.</source>
+            <translation>తేదీలు, సంఖ్యలు, డబ్బు మరియు కొలతలు.</translation>
+        </message>
+        <message>
+            <source>Money</source>
+            <translation>డబ్బు</translation>
         </message>
     </context>
     <context>
         <name>Sidebar</name>
-        <message>
-            <source>Welcome</source>
-            <translation>స్వాగతం</translation>
-        </message>
-        <message>
-            <source>Make it feel like home</source>
-            <translation>దీన్ని ఇంటిలా అనిపించేలా చేయండి</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>మీ ఫైళ్లను తీసుకురండి</translation>
-        </message>
-        <message>
-            <source>Your privacy</source>
-            <translation>మీ గోప్యత</translation>
-        </message>
-        <message>
-            <source>Apps to get started</source>
-            <translation>ప్రారంభించడానికి యాప్‌లు</translation>
-        </message>
-        <message>
-            <source>Setup steps</source>
-            <translation>సెటప్ దశలు</translation>
-        </message>
-        <message>
-            <source>%1, done</source>
-            <translation>%1, పూర్తయింది</translation>
-        </message>
-        <message>
-            <source>%1, current step</source>
-            <translation>%1, ప్రస్తుత దశ</translation>
-        </message>
-        <message>
-            <source>You can change all of this later in Settings &gt; Personalisation.</source>
-            <translation>మీరు వీటన్నింటినీ తర్వాత సెట్టింగ్‌లు &gt; వ్యక్తిగతీకరణలో మార్చవచ్చు.</translation>
-        </message>
         <message>
             <source>Set up later</source>
             <translation>తర్వాత సెటప్ చేయి</translation>
@@ -880,10 +864,6 @@
         <message>
             <source>Connect to Wi-Fi</source>
             <translation>Wi-Fiకి కనెక్ట్ చేయి</translation>
-        </message>
-        <message>
-            <source>Wild OS needs the internet to fetch security updates and set up Windows programs.</source>
-            <translation>భద్రతా నవీకరణలను పొందడానికి మరియు Windows ప్రోగ్రామ్‌లను సెటప్ చేయడానికి Wild OSకు ఇంటర్నెట్ అవసరం.</translation>
         </message>
         <message>
             <source>You can skip this and connect later.</source>
@@ -974,10 +954,6 @@
             <translation>మీరు నెట్‌వర్క్ కేబుల్‌తో కనెక్ట్ అయి ఉన్నారు.</translation>
         </message>
         <message>
-            <source>Using a network cable? You are already connected.</source>
-            <translation>నెట్‌వర్క్ కేబుల్ ఉపయోగిస్తున్నారా? మీరు ఇప్పటికే కనెక్ట్ అయి ఉన్నారు.</translation>
-        </message>
-        <message>
             <source>The online service didn't answer. You can change the time zone in Settings.</source>
             <translation>ఆన్‌లైన్ సేవ స్పందించలేదు. మీరు సమయ మండలిని సెట్టింగ్‌లలో మార్చవచ్చు.</translation>
         </message>
@@ -1028,6 +1004,26 @@
         <message>
             <source>That couldn't be saved. Wild OS asks again once you're signed in.</source>
             <translation>దాన్ని సేవ్ చేయడం సాధ్యపడలేదు. మీరు సైన్ ఇన్ చేశాక Wild OS మళ్లీ అడుగుతుంది.</translation>
+        </message>
+        <message>
+            <source>Wild OS uses the internet for security updates and to finish the things you chose.</source>
+            <translation>భద్రతా నవీకరణల కోసం, మీరు ఎంచుకున్న వాటిని పూర్తి చేయడం కోసం Wild OS ఇంటర్నెట్‌ను ఉపయోగిస్తుంది.</translation>
+        </message>
+        <message>
+            <source>Secured</source>
+            <translation>సురక్షితం</translation>
+        </message>
+        <message>
+            <source>Join</source>
+            <translation>చేరండి</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>జోడించు</translation>
+        </message>
+        <message>
+            <source>Using a network cable? This step is skipped when you are already online.</source>
+            <translation>నెట్‌వర్క్ కేబుల్ ఉపయోగిస్తున్నారా? మీరు ఇప్పటికే ఆన్‌లైన్‌లో ఉంటే ఈ దశ దాటవేయబడుతుంది.</translation>
         </message>
     </context>
     <context>
@@ -1140,10 +1136,6 @@
             <translation>ఈ కంప్యూటర్‌లోని Windows BitLockerతో ఎన్‌క్రిప్ట్ చేయబడింది, కాబట్టి Wild OS దాని నుండి మీ ఫైళ్లను చదవలేదు. బదులుగా Windows నుండి వాటిని USB డ్రైవ్‌కు కాపీ చేయండి.</translation>
         </message>
         <message>
-            <source>There's no Windows on this computer, so there's nothing to copy. If your files are on a USB drive, open Files after setup.</source>
-            <translation>ఈ కంప్యూటర్‌లో Windows లేదు, కాబట్టి కాపీ చేయడానికి ఏమీ లేదు. మీ ఫైళ్లు USB డ్రైవ్‌లో ఉంటే, సెటప్ తర్వాత ఫైళ్లను తెరవండి.</translation>
-        </message>
-        <message>
             <source>Not found</source>
             <translation>కనుగొనబడలేదు</translation>
         </message>
@@ -1214,6 +1206,14 @@
         <message>
             <source>Copying %1, %2. You can start using Wild OS while it runs.</source>
             <translation>%1, %2 కాపీ చేస్తోంది. ఇది నడుస్తున్నప్పుడు మీరు Wild OSను ఉపయోగించడం ప్రారంభించవచ్చు.</translation>
+        </message>
+        <message>
+            <source>There is no Windows on this PC to copy from. You can copy from a USB drive or another disk.</source>
+            <translation>కాపీ చేయడానికి ఈ PCలో Windows లేదు. మీరు USB డ్రైవ్ లేదా మరో డిస్క్ నుండి కాపీ చేయవచ్చు.</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>ఖాళీ</translation>
         </message>
     </context>
     <context>

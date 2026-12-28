@@ -8,24 +8,12 @@
             <translation>Tạo tài khoản của bạn</translation>
         </message>
         <message>
-            <source>This account lives on this computer only. Wild OS never asks you to sign in online.</source>
-            <translation>Tài khoản này chỉ tồn tại trên máy tính này. Wild OS không bao giờ yêu cầu bạn đăng nhập trực tuyến.</translation>
-        </message>
-        <message>
             <source>Creating your account.</source>
             <translation>Đang tạo tài khoản của bạn.</translation>
         </message>
         <message>
             <source>The hint can't contain the password itself.</source>
             <translation>Gợi ý không được chứa chính mật khẩu.</translation>
-        </message>
-        <message>
-            <source>This is also the password for installing software and changing settings.</source>
-            <translation>Đây cũng là mật khẩu để cài đặt phần mềm và thay đổi cài đặt.</translation>
-        </message>
-        <message>
-            <source>Choose picture</source>
-            <translation>Chọn ảnh</translation>
         </message>
         <message>
             <source>Your name</source>
@@ -84,18 +72,6 @@
             <translation>Không bắt buộc</translation>
         </message>
         <message>
-            <source>Choose a picture</source>
-            <translation>Chọn ảnh</translation>
-        </message>
-        <message>
-            <source>You can use one of your own photos later, in Settings &gt; Accounts.</source>
-            <translation>Bạn có thể dùng một trong các ảnh của mình sau này, trong Cài đặt &gt; Tài khoản.</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <translation>Đóng</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>Quay lại</translation>
         </message>
@@ -114,6 +90,50 @@
         <message>
             <source>Automatic sign-in is safer. Keep a password here, then turn it on in Settings &gt; Accounts &gt; Sign-in options.</source>
             <translation>Đăng nhập tự động an toàn hơn. Đặt mật khẩu tại đây, rồi bật tính năng này trong Cài đặt &gt; Tài khoản &gt; Tùy chọn đăng nhập.</translation>
+        </message>
+        <message>
+            <source>It lives on this PC only. Wild OS never asks you to sign in online.</source>
+            <translation>Tài khoản chỉ nằm trên PC này. Wild OS không bao giờ yêu cầu đăng nhập trực tuyến.</translation>
+        </message>
+        <message>
+            <source>You can add your own photo later in Settings, under Accounts.</source>
+            <translation>Có thể thêm ảnh của riêng bạn sau trong Cài đặt, phần Tài khoản.</translation>
+        </message>
+        <message>
+            <source>Use one password for everything</source>
+            <translation>Dùng một mật khẩu cho mọi thứ</translation>
+        </message>
+        <message>
+            <source>The same password unlocks the disk, signs you in and installs software.</source>
+            <translation>Cùng một mật khẩu để mở khóa ổ đĩa, đăng nhập và cài đặt phần mềm.</translation>
+        </message>
+        <message>
+            <source>The disk keeps its own password. You choose a second one for this account.</source>
+            <translation>Ổ đĩa giữ mật khẩu riêng. Bạn chọn mật khẩu thứ hai cho tài khoản này.</translation>
+        </message>
+        <message>
+            <source>Your disk password</source>
+            <translation>Mật khẩu ổ đĩa của bạn</translation>
+        </message>
+        <message>
+            <source>That's right</source>
+            <translation>Đúng rồi</translation>
+        </message>
+        <message>
+            <source>That is not the disk password yet</source>
+            <translation>Chưa khớp với mật khẩu ổ đĩa</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Đang kiểm tra</translation>
+        </message>
+        <message>
+            <source>Type it once more to use it for this account too.</source>
+            <translation>Nhập lại một lần nữa để dùng cho cả tài khoản này.</translation>
+        </message>
+        <message>
+            <source>Also used to install software and change settings.</source>
+            <translation>Cũng dùng để cài đặt phần mềm và thay đổi cài đặt.</translation>
         </message>
     </context>
     <context>
@@ -265,36 +285,12 @@
             <translation>Mang tệp của bạn sang</translation>
         </message>
         <message>
-            <source>We found Windows on this computer. Choose what to copy into Wild OS. Nothing is removed from Windows.</source>
-            <translation>Chúng tôi tìm thấy Windows trên máy tính này. Hãy chọn những gì cần sao chép vào Wild OS. Không có gì bị xóa khỏi Windows.</translation>
-        </message>
-        <message>
-            <source>Looking for Windows on this computer. Nothing on it will be changed.</source>
-            <translation>Đang tìm Windows trên máy tính này. Không có gì trên đó bị thay đổi.</translation>
-        </message>
-        <message>
             <source>Copy your documents, photos and music from Windows. Nothing is removed from Windows.</source>
             <translation>Sao chép tài liệu, ảnh và nhạc của bạn từ Windows. Không có gì bị xóa khỏi Windows.</translation>
         </message>
         <message>
-            <source>Copies in the background once you're signed in. You'll get a notification when it's done.</source>
-            <translation>Sao chép ở chế độ nền sau khi bạn đăng nhập. Bạn sẽ nhận được thông báo khi xong.</translation>
-        </message>
-        <message>
-            <source>Copying in the background. You'll get a notification when it's done.</source>
-            <translation>Đang sao chép ở chế độ nền. Bạn sẽ nhận được thông báo khi xong.</translation>
-        </message>
-        <message>
             <source>Working out how much there is to copy.</source>
             <translation>Đang tính lượng cần sao chép.</translation>
-        </message>
-        <message>
-            <source>That's more than the %1 free on this computer. Untick something to make room.</source>
-            <translation>Dung lượng này nhiều hơn %1 trống trên máy tính này. Hãy bỏ chọn một mục để có thêm chỗ.</translation>
-        </message>
-        <message>
-            <source>Looking for Windows</source>
-            <translation>Đang tìm Windows</translation>
         </message>
         <message>
             <source>Windows is locked</source>
@@ -303,10 +299,6 @@
         <message>
             <source>Windows can't be read right now</source>
             <translation>Hiện không đọc được Windows</translation>
-        </message>
-        <message>
-            <source>No Windows found</source>
-            <translation>Không tìm thấy Windows</translation>
         </message>
         <message>
             <source>This takes a few seconds.</source>
@@ -329,16 +321,8 @@
             <translation>Đang đo</translation>
         </message>
         <message>
-            <source>Skip</source>
-            <translation>Bỏ qua</translation>
-        </message>
-        <message>
             <source>Back</source>
             <translation>Quay lại</translation>
-        </message>
-        <message>
-            <source>Copy and continue</source>
-            <translation>Sao chép và tiếp tục</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -347,6 +331,50 @@
         <message>
             <source>%1, user folder "%2"</source>
             <translation>%1, thư mục người dùng "%2"</translation>
+        </message>
+        <message>
+            <source>Choose what to copy. Nothing is removed from the drive.</source>
+            <translation>Chọn nội dung cần sao chép. Không có gì bị xóa khỏi ổ đĩa.</translation>
+        </message>
+        <message>
+            <source>We found Windows on this PC. Choose what to copy. Nothing is removed from Windows.</source>
+            <translation>Chúng tôi tìm thấy Windows trên PC này. Chọn nội dung cần sao chép. Không có gì bị xóa khỏi Windows.</translation>
+        </message>
+        <message>
+            <source>That's more than the %1 free on this computer. Turn something off to make room.</source>
+            <translation>Nhiều hơn %1 còn trống trên máy tính này. Hãy tắt bớt để có đủ chỗ.</translation>
+        </message>
+        <message>
+            <source>Looking for drives</source>
+            <translation>Đang tìm ổ đĩa</translation>
+        </message>
+        <message>
+            <source>Choose a drive</source>
+            <translation>Chọn ổ đĩa</translation>
+        </message>
+        <message>
+            <source>No drive with folders on it was found. Plug one in and look again.</source>
+            <translation>Không tìm thấy ổ đĩa nào có thư mục. Hãy cắm một ổ đĩa rồi tìm lại.</translation>
+        </message>
+        <message>
+            <source>Plug it in, then pick the folders to copy.</source>
+            <translation>Cắm ổ đĩa vào, rồi chọn thư mục cần sao chép.</translation>
+        </message>
+        <message>
+            <source>Look for drives</source>
+            <translation>Tìm ổ đĩa</translation>
+        </message>
+        <message>
+            <source>Copies in the background once you are signed in. You get a notification when it is done.</source>
+            <translation>Sao chép trong nền sau khi bạn đăng nhập. Bạn sẽ nhận được thông báo khi xong.</translation>
+        </message>
+        <message>
+            <source>Copying in the background. You get a notification when it is done.</source>
+            <translation>Đang sao chép trong nền. Bạn sẽ nhận được thông báo khi xong.</translation>
+        </message>
+        <message>
+            <source>Copies in the background. You get a notification when it is done.</source>
+            <translation>Sao chép trong nền. Bạn sẽ nhận được thông báo khi xong.</translation>
         </message>
     </context>
     <context>
@@ -378,14 +406,6 @@
     </context>
     <context>
         <name>FirstRun</name>
-        <message>
-            <source>Your files weren't copied from Windows</source>
-            <translation>Tệp của bạn chưa được sao chép từ Windows</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
-            <translation>Wild OS không mở lại được ổ đĩa Windows. Hãy sao chép bằng Tệp; không có gì bị thay đổi trên Windows.</translation>
-        </message>
         <message>
             <source>Windows mode's background service didn't answer.</source>
             <translation>Dịch vụ nền của chế độ Windows không phản hồi.</translation>
@@ -450,44 +470,20 @@
             <source>the download stopped.</source>
             <translation>quá trình tải xuống đã dừng.</translation>
         </message>
+        <message>
+            <source>Your files weren't copied</source>
+            <translation>Tệp của bạn chưa được sao chép</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open that drive again. Copy them with Files instead. Nothing on it was changed.</source>
+            <translation>Wild OS không thể mở lại ổ đĩa đó. Hãy sao chép bằng ứng dụng Tệp. Không có gì trên ổ đĩa bị thay đổi.</translation>
+        </message>
     </context>
     <context>
         <name>HomeStep</name>
         <message>
-            <source>Make it feel like home</source>
-            <translation>Làm cho nơi này như ở nhà</translation>
-        </message>
-        <message>
-            <source>Coming from Windows? Pick the layout you're used to.</source>
-            <translation>Đến từ Windows? Hãy chọn bố cục bạn quen dùng.</translation>
-        </message>
-        <message>
-            <source>Taskbar</source>
-            <translation>Thanh tác vụ</translation>
-        </message>
-        <message>
-            <source>Taskbar layout</source>
-            <translation>Bố cục thanh tác vụ</translation>
-        </message>
-        <message>
             <source>Centred</source>
             <translation>Ở giữa</translation>
-        </message>
-        <message>
-            <source>Like Windows 11</source>
-            <translation>Như Windows 11</translation>
-        </message>
-        <message>
-            <source>Left-aligned</source>
-            <translation>Căn trái</translation>
-        </message>
-        <message>
-            <source>Like Windows 10</source>
-            <translation>Như Windows 10</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
-            <translation>Wild OS không kết nối được đến thanh tác vụ, nên chưa thể thay đổi bố cục lúc này. Bạn có thể thay đổi sau trong Cài đặt &gt; Cá nhân hóa &gt; Thanh tác vụ.</translation>
         </message>
         <message>
             <source>Appearance</source>
@@ -530,10 +526,6 @@
             <translation>Gắn cố định</translation>
         </message>
         <message>
-            <source>Along the edge of the screen, like Windows</source>
-            <translation>Dọc theo cạnh màn hình, giống Windows</translation>
-        </message>
-        <message>
             <source>Floating</source>
             <translation>Nổi</translation>
         </message>
@@ -541,13 +533,53 @@
             <source>Rounded panels just above the edge</source>
             <translation>Các bảng bo góc nằm ngay phía trên cạnh màn hình</translation>
         </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>Theo ý bạn</translation>
+        </message>
+        <message>
+            <source>Every change shows straight away, here and on the desktop behind.</source>
+            <translation>Mọi thay đổi hiển thị ngay, ở đây và trên màn hình nền phía sau.</translation>
+        </message>
+        <message>
+            <source>More of this is in Settings under Personalisation.</source>
+            <translation>Có thêm tùy chọn trong Cài đặt, phần Cá nhân hóa.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't reach the taskbar, so where its icons sit can't be changed right now. It is in Settings under Personalisation.</source>
+            <translation>Wild OS không kết nối được với thanh tác vụ, nên hiện chưa thể đổi vị trí biểu tượng. Mục này có trong Cài đặt, phần Cá nhân hóa.</translation>
+        </message>
+        <message>
+            <source>A preview of your desktop</source>
+            <translation>Bản xem trước màn hình nền</translation>
+        </message>
+        <message>
+            <source>Taskbar icons</source>
+            <translation>Biểu tượng thanh tác vụ</translation>
+        </message>
+        <message>
+            <source>On the left, like Windows 10</source>
+            <translation>Bên trái, như Windows 10</translation>
+        </message>
+        <message>
+            <source>In the middle, like Windows 11</source>
+            <translation>Ở giữa, như Windows 11</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>Trái</translation>
+        </message>
+        <message>
+            <source>Along the edge of the screen</source>
+            <translation>Dọc theo cạnh màn hình</translation>
+        </message>
+        <message>
+            <source>Light by day and dark after sunset</source>
+            <translation>Sáng vào ban ngày và tối sau khi mặt trời lặn</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
-        <message>
-            <source>Region and language</source>
-            <translation>Khu vực và ngôn ngữ</translation>
-        </message>
         <message>
             <source>Wi-Fi</source>
             <translation>Wi-Fi</translation>
@@ -557,28 +589,36 @@
             <translation>Tài khoản của bạn</translation>
         </message>
         <message>
-            <source>Make it feel like home</source>
-            <translation>Làm cho nơi này như ở nhà</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>Mang tệp của bạn sang</translation>
-        </message>
-        <message>
             <source>Your privacy</source>
             <translation>Quyền riêng tư của bạn</translation>
         </message>
         <message>
-            <source>Your Windows programs</source>
-            <translation>Chương trình Windows của bạn</translation>
-        </message>
-        <message>
-            <source>Welcome to Wild OS</source>
-            <translation>Chào mừng đến với Wild OS</translation>
-        </message>
-        <message>
             <source>Wild OS could not finish setting up. Restart the computer to try again.</source>
             <translation>Wild OS không thể hoàn tất việc thiết lập. Hãy khởi động lại máy tính để thử lại.</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>Khu vực và thời gian</translation>
+        </message>
+        <message>
+            <source>Make it yours</source>
+            <translation>Theo ý bạn</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>Tệp của bạn</translation>
+        </message>
+        <message>
+            <source>Windows programs</source>
+            <translation>Chương trình Windows</translation>
+        </message>
+        <message>
+            <source>Welcome</source>
+            <translation>Chào mừng</translation>
+        </message>
+        <message>
+            <source>Set up Wild OS</source>
+            <translation>Thiết lập Wild OS</translation>
         </message>
     </context>
     <context>
@@ -638,16 +678,8 @@
             <translation>Quyền riêng tư của bạn</translation>
         </message>
         <message>
-            <source>Here is everything that could leave this computer, in plain English. Change any of it later in Settings.</source>
-            <translation>Đây là mọi thứ có thể rời khỏi máy tính này, nói thẳng. Bạn có thể thay đổi bất kỳ mục nào sau này trong Cài đặt.</translation>
-        </message>
-        <message>
             <source>No account, no advertising ID, no tracking</source>
             <translation>Không tài khoản, không ID quảng cáo, không theo dõi</translation>
-        </message>
-        <message>
-            <source>Everything below starts off unless it is needed to keep you safe.</source>
-            <translation>Mọi mục bên dưới đều tắt từ đầu trừ khi cần để giữ an toàn cho bạn.</translation>
         </message>
         <message>
             <source>Check for security updates</source>
@@ -656,14 +688,6 @@
         <message>
             <source>Checks for fixes once a day. Nothing about you is sent.</source>
             <translation>Kiểm tra bản vá mỗi ngày một lần. Không có thông tin nào về bạn được gửi đi.</translation>
-        </message>
-        <message>
-            <source>On</source>
-            <translation>Bật</translation>
-        </message>
-        <message>
-            <source>Off</source>
-            <translation>Tắt</translation>
         </message>
         <message>
             <source>Saving your last change</source>
@@ -678,32 +702,12 @@
             <translation>Gửi báo cáo sự cố</translation>
         </message>
         <message>
-            <source>Helps fix bugs. Sent only when an app crashes, with nothing personal in it.</source>
-            <translation>Giúp sửa lỗi. Chỉ được gửi khi một ứng dụng bị sự cố, không có thông tin cá nhân trong đó.</translation>
-        </message>
-        <message>
             <source>The crash reporter isn't installed on this computer.</source>
             <translation>Trình báo cáo sự cố chưa được cài trên máy tính này.</translation>
         </message>
         <message>
             <source>Location for weather and maps</source>
             <translation>Vị trí cho thời tiết và bản đồ</translation>
-        </message>
-        <message>
-            <source>On. Apps must still ask you before using it. Choose which in Settings, Privacy and security.</source>
-            <translation>Bật. Ứng dụng vẫn phải hỏi bạn trước khi dùng. Chọn ứng dụng nào trong Cài đặt, Quyền riêng tư và bảo mật.</translation>
-        </message>
-        <message>
-            <source>Off. This computer has no location service, so no app can find out where you are.</source>
-            <translation>Tắt. Máy tính này không có dịch vụ vị trí, nên không ứng dụng nào biết được bạn đang ở đâu.</translation>
-        </message>
-        <message>
-            <source>Search the web from Start</source>
-            <translation>Tìm kiếm trên web từ Bắt đầu</translation>
-        </message>
-        <message>
-            <source>Start searches this computer only. Nothing you type in Start leaves it.</source>
-            <translation>Bắt đầu chỉ tìm kiếm trên máy tính này. Không có gì bạn nhập trong Bắt đầu rời khỏi máy tính.</translation>
         </message>
         <message>
             <source>Back</source>
@@ -717,29 +721,37 @@
             <source>Continue</source>
             <translation>Tiếp tục</translation>
         </message>
+        <message>
+            <source>Everything that could leave this PC, in plain English. Change any of it later in Settings.</source>
+            <translation>Mọi thứ có thể rời khỏi PC này, nói bằng lời dễ hiểu. Có thể thay đổi bất kỳ mục nào sau trong Cài đặt.</translation>
+        </message>
+        <message>
+            <source>Signing you in.</source>
+            <translation>Đang đăng nhập cho bạn.</translation>
+        </message>
+        <message>
+            <source>Only when an app crashes, with nothing personal in it.</source>
+            <translation>Chỉ khi ứng dụng gặp sự cố, và không chứa thông tin cá nhân.</translation>
+        </message>
+        <message>
+            <source>Apps must still ask you before using it.</source>
+            <translation>Ứng dụng vẫn phải hỏi bạn trước khi dùng.</translation>
+        </message>
+        <message>
+            <source>The location service isn't installed on this computer.</source>
+            <translation>Dịch vụ vị trí chưa được cài đặt trên máy tính này.</translation>
+        </message>
+        <message>
+            <source>Start searches this PC only</source>
+            <translation>Menu Bắt đầu chỉ tìm trên PC này</translation>
+        </message>
+        <message>
+            <source>Nothing you type in Start leaves it.</source>
+            <translation>Không có gì bạn nhập trong menu Bắt đầu rời khỏi PC này.</translation>
+        </message>
     </context>
     <context>
         <name>RegionStep</name>
-        <message>
-            <source>Region and language</source>
-            <translation>Khu vực và ngôn ngữ</translation>
-        </message>
-        <message>
-            <source>We picked these from the installer. Check they look right; you can change them later in Settings.</source>
-            <translation>Chúng tôi chọn các mục này từ trình cài đặt. Hãy kiểm tra xem có đúng không; bạn có thể thay đổi sau trong Cài đặt.</translation>
-        </message>
-        <message>
-            <source>Takes about 5 minutes. You can change everything later.</source>
-            <translation>Mất khoảng 5 phút. Bạn có thể thay đổi mọi thứ sau.</translation>
-        </message>
-        <message>
-            <source>Display language</source>
-            <translation>Ngôn ngữ hiển thị</translation>
-        </message>
-        <message>
-            <source>Used for local content, like the Store and weather</source>
-            <translation>Dùng cho nội dung địa phương, như Store và thời tiết</translation>
-        </message>
         <message>
             <source>Time zone</source>
             <translation>Múi giờ</translation>
@@ -777,20 +789,8 @@
             <translation>Thời gian</translation>
         </message>
         <message>
-            <source>Numbers</source>
-            <translation>Số</translation>
-        </message>
-        <message>
-            <source>Currency</source>
-            <translation>Tiền tệ</translation>
-        </message>
-        <message>
             <source>Measurements</source>
             <translation>Đơn vị đo lường</translation>
-        </message>
-        <message>
-            <source>Change formats</source>
-            <translation>Thay đổi định dạng</translation>
         </message>
         <message>
             <source>Formats</source>
@@ -805,52 +805,36 @@
             <translation>Tiếp tục</translation>
         </message>
         <message>
-            <source>Search languages</source>
-            <translation>Tìm ngôn ngữ</translation>
-        </message>
-        <message>
             <source>Search by city or country</source>
             <translation>Tìm theo thành phố hoặc quốc gia</translation>
+        </message>
+        <message>
+            <source>Region and time</source>
+            <translation>Khu vực và thời gian</translation>
+        </message>
+        <message>
+            <source>Picked from your language. Check they look right.</source>
+            <translation>Được chọn theo ngôn ngữ của bạn. Hãy kiểm tra xem đã đúng chưa.</translation>
+        </message>
+        <message>
+            <source>About 3 minutes. You can change everything later.</source>
+            <translation>Khoảng 3 phút. Có thể thay đổi mọi thứ sau.</translation>
+        </message>
+        <message>
+            <source>Search by language or country</source>
+            <translation>Tìm theo ngôn ngữ hoặc quốc gia</translation>
+        </message>
+        <message>
+            <source>Dates, numbers, money and measurements.</source>
+            <translation>Ngày tháng, số, tiền tệ và đơn vị đo.</translation>
+        </message>
+        <message>
+            <source>Money</source>
+            <translation>Tiền</translation>
         </message>
     </context>
     <context>
         <name>Sidebar</name>
-        <message>
-            <source>Welcome</source>
-            <translation>Chào mừng</translation>
-        </message>
-        <message>
-            <source>Make it feel like home</source>
-            <translation>Làm cho nơi này như ở nhà</translation>
-        </message>
-        <message>
-            <source>Bring your files across</source>
-            <translation>Mang tệp của bạn sang</translation>
-        </message>
-        <message>
-            <source>Your privacy</source>
-            <translation>Quyền riêng tư của bạn</translation>
-        </message>
-        <message>
-            <source>Apps to get started</source>
-            <translation>Ứng dụng để bắt đầu</translation>
-        </message>
-        <message>
-            <source>Setup steps</source>
-            <translation>Các bước thiết lập</translation>
-        </message>
-        <message>
-            <source>%1, done</source>
-            <translation>%1, đã xong</translation>
-        </message>
-        <message>
-            <source>%1, current step</source>
-            <translation>%1, bước hiện tại</translation>
-        </message>
-        <message>
-            <source>You can change all of this later in Settings &gt; Personalisation.</source>
-            <translation>Bạn có thể thay đổi tất cả những mục này sau trong Cài đặt &gt; Cá nhân hóa.</translation>
-        </message>
         <message>
             <source>Set up later</source>
             <translation>Thiết lập sau</translation>
@@ -880,10 +864,6 @@
         <message>
             <source>Connect to Wi-Fi</source>
             <translation>Kết nối Wi-Fi</translation>
-        </message>
-        <message>
-            <source>Wild OS needs the internet to fetch security updates and set up Windows programs.</source>
-            <translation>Wild OS cần internet để lấy bản cập nhật bảo mật và thiết lập chương trình Windows.</translation>
         </message>
         <message>
             <source>You can skip this and connect later.</source>
@@ -974,10 +954,6 @@
             <translation>Bạn đang kết nối bằng cáp mạng.</translation>
         </message>
         <message>
-            <source>Using a network cable? You are already connected.</source>
-            <translation>Đang dùng cáp mạng? Bạn đã được kết nối.</translation>
-        </message>
-        <message>
             <source>The online service didn't answer. You can change the time zone in Settings.</source>
             <translation>Dịch vụ trực tuyến không phản hồi. Bạn có thể đổi múi giờ trong Cài đặt.</translation>
         </message>
@@ -1028,6 +1004,26 @@
         <message>
             <source>That couldn't be saved. Wild OS asks again once you're signed in.</source>
             <translation>Không thể lưu. Wild OS sẽ hỏi lại khi bạn đã đăng nhập.</translation>
+        </message>
+        <message>
+            <source>Wild OS uses the internet for security updates and to finish the things you chose.</source>
+            <translation>Wild OS dùng internet để tải bản cập nhật bảo mật và hoàn tất những gì bạn đã chọn.</translation>
+        </message>
+        <message>
+            <source>Secured</source>
+            <translation>Bảo mật</translation>
+        </message>
+        <message>
+            <source>Join</source>
+            <translation>Tham gia</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Thêm</translation>
+        </message>
+        <message>
+            <source>Using a network cable? This step is skipped when you are already online.</source>
+            <translation>Đang dùng cáp mạng? Bước này được bỏ qua khi máy đã trực tuyến.</translation>
         </message>
     </context>
     <context>
@@ -1140,10 +1136,6 @@
             <translation>Windows trên máy tính này được mã hóa bằng BitLocker, nên Wild OS không đọc được tệp của bạn từ đó. Hãy sao chép chúng vào ổ USB từ Windows.</translation>
         </message>
         <message>
-            <source>There's no Windows on this computer, so there's nothing to copy. If your files are on a USB drive, open Files after setup.</source>
-            <translation>Máy tính này không có Windows, nên không có gì để sao chép. Nếu tệp của bạn nằm trên ổ USB, hãy mở Tệp sau khi thiết lập.</translation>
-        </message>
-        <message>
             <source>Not found</source>
             <translation>Không tìm thấy</translation>
         </message>
@@ -1214,6 +1206,14 @@
         <message>
             <source>Copying %1, %2. You can start using Wild OS while it runs.</source>
             <translation>Đang sao chép %1, %2. Bạn có thể bắt đầu dùng Wild OS trong khi đó.</translation>
+        </message>
+        <message>
+            <source>There is no Windows on this PC to copy from. You can copy from a USB drive or another disk.</source>
+            <translation>Không có Windows trên PC này để sao chép. Có thể sao chép từ ổ USB hoặc ổ đĩa khác.</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>Trống</translation>
         </message>
     </context>
     <context>
