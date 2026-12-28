@@ -957,6 +957,7 @@ def GLib_tuple(text):
 class WakeStages(unittest.TestCase):
     def test_each_stage_is_said_as_it_begins(self):
         svc = system.Service.__new__(system.Service)
+        svc.wakes = set()
         svc.domain, svc.state, svc.cfg = "w", {}, {"guest_address": "x", "rdp_port": 3389}
         svc.internet = mock.Mock()
         svc.full_memory = lambda: None
@@ -964,7 +965,7 @@ class WakeStages(unittest.TestCase):
         seen = []
         with mock.patch.object(system.virsh, "state", lambda d: "paused"), \
                 mock.patch.object(system.virsh, "resume", lambda d: None), \
-                mock.patch.object(system.qga, "wait", lambda d, s: True), \
+                mock.patch.object(system.qga, "wait", lambda d, s, stopped=None: True), \
                 mock.patch.object(system.qga, "set_time", lambda d: seen.append("clock")):
             out = system.Service.wake(svc, progress=lambda stage, s, came_from: seen.append((stage, came_from)))
         self.assertEqual(seen, [("starting", "paused"), ("preparing", "paused"), "clock", ("signing_in", "paused")])
@@ -974,6 +975,7 @@ class WakeStages(unittest.TestCase):
     def test_a_windows_still_starting_gets_a_cold_starts_time(self):
         # Started ahead of time, then an app opened while it boots (#666).
         svc = system.Service.__new__(system.Service)
+        svc.wakes = set()
         svc.domain, svc.state, svc.cfg = "w", {}, {}
         svc.internet = mock.Mock()
         svc.full_memory = lambda: None
@@ -992,6 +994,7 @@ class WakeStages(unittest.TestCase):
 
     def test_a_running_windows_only_signs_in(self):
         svc = system.Service.__new__(system.Service)
+        svc.wakes = set()
         svc.domain, svc.state = "w", {}
         svc.internet = mock.Mock()
         svc.full_memory = lambda: None
@@ -1056,6 +1059,7 @@ class Problems(unittest.TestCase):
 class WakeFailures(unittest.TestCase):
     def service(self):
         svc = system.Service.__new__(system.Service)
+        svc.wakes = set()
         svc.domain, svc.state, svc.cfg, svc.memory = "w", {}, {"guest_address": "x", "rdp_port": 3389}, 4 << 30
         svc.full_memory = lambda: None
         return svc

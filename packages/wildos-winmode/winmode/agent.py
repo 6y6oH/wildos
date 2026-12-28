@@ -2885,6 +2885,11 @@ class Agent:
                 return
             done("")
 
+        # Refused before the connection is ended, or the app being opened
+        # would be lost for a save that doesn't happen.
+        if action == "save" and self.waking:
+            done("Windows mode is busy. Try again in a moment.")
+            return
         # The connection ends first: it would otherwise reconnect to the
         # restored or restarted Windows by itself (end_connection_if_gone).
         # So does the whole desktop's, and one stuck after its window closed

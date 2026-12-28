@@ -462,6 +462,7 @@ class Service:
         # way down.
         self.inhibitor = None
         self.pc_shutting_down = False
+        self.wakes = set()
         self.memory_tried = -MEMORY_RETRY
         self.update_checked = -UPDATE_CHECK_EVERY
         self.updates_running = False
@@ -2012,6 +2013,8 @@ class Service:
         """_wake, and when it fails, the step it failed at goes with the
         error (its "stage"), for the launch's record (#237)."""
         where = ["checking"]
+        token = object()
+        self.wakes.add(token)
         try:
             return self._wake(background, progress, where)
         except Exception as e:
@@ -2020,6 +2023,8 @@ class Service:
             except AttributeError:
                 pass
             raise
+        finally:
+            self.wakes.discard(token)
 
     def _wake(self, background, progress, where):
         """Gets the guest running and ready for a RemoteApp connection:
@@ -2107,7 +2112,8 @@ class Service:
         resumed = time.monotonic() - t0
         if st != "running":
             where[0] = "guest_agent"
-            if not qga.wait(self.domain, 30 if st != "shut off" else 240):
+            if not qga.wait(self.domain, 30 if st != "shut off" else 240,
+                            stopped=lambda: virsh.state(self.domain) in ("shut off", "saved")):
                 raise RuntimeError("Windows didn't respond after starting")
             stages["guest_agent"] = round(time.monotonic() - t0, 2)
             if self.state.pop("finishing_updates", None):
@@ -2450,7 +2456,9 @@ class Service:
         if mode not in (lifecycle.PAUSE, lifecycle.SAVE):
             return json.dumps({"ok": False, "error": "mode is pause or save"})
         st = virsh.state(self.domain)
-        if self.busy_action:
+        # Saved halfway through starting, Windows leaves whoever opened the
+        # app waiting for one that is gone.
+        if self.busy_action or self.wakes:
             return json.dumps({"ok": False, "error": "busy", "message": "Windows mode is busy. Try again in a moment."})
         if mode == lifecycle.SAVE and not self.save_ok():
             return json.dumps({"ok": False, "error": "old shared folder",

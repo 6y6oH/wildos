@@ -617,6 +617,21 @@ class Desktop(unittest.TestCase):
         self.assertEqual(a.desktop.stopped, 1)
         self.assertEqual(len(a.desktop.started), 1)
 
+    def test_a_save_while_windows_starts_leaves_the_opening_app_alone(self):
+        from types import SimpleNamespace
+        from unittest import mock
+        from winmode import agent
+        a = SimpleNamespace(waking=True, conn=mock.Mock(), desktop=mock.Mock(), end_preparing=mock.Mock(), call_json=mock.Mock())
+        said = []
+        agent.Agent.power(a, said.append, "save")
+        self.assertEqual(len(said), 1)
+        a.conn.close.assert_not_called()
+        a.call_json.assert_not_called()
+        a.waking = False
+        agent.Agent.power(a, said.append, "save")
+        a.conn.close.assert_called_once()
+        a.call_json.assert_called_once()
+
     def test_restarting_windows_mode_ends_the_desktop_too(self):
         a = self.agent(desktop_running=True)
         a.refresh_host = lambda then=None: None
@@ -969,6 +984,33 @@ class PcShutdown(unittest.TestCase):
                 system.Service.run_idle(s, lifecycle.SAVE, done=answers.append if asked else None)
             self.assertEqual(calls, ["save"] if asked else ["restart"])
             self.assertEqual(len(answers), 1 if asked else 0)
+
+    def test_no_save_while_windows_starts(self):
+        from types import SimpleNamespace
+        from unittest import mock
+        from winmode import lifecycle, system
+        saved = []
+        s = SimpleNamespace(domain="w", busy_action=None, wakes={object()}, save_ok=lambda: True,
+                            run_idle=lambda mode, done: saved.append(mode))
+        with mock.patch.object(system.virsh, "state", lambda d: "running"):
+            self.assertEqual(json.loads(system.Service.m_idle(s, None, lifecycle.SAVE, None))["error"], "busy")
+            self.assertEqual(saved, [])
+            s.wakes.clear()
+            system.Service.m_idle(s, None, lifecycle.SAVE, "defer")
+        self.assertEqual(saved, [lifecycle.SAVE])
+
+    def test_the_wait_for_windows_ends_when_it_is_stopped(self):
+        from unittest import mock
+        from winmode import qga
+        clock = [0.0]
+        with mock.patch.object(qga, "ping", lambda d, t: False), \
+                mock.patch.object(qga.time, "monotonic", lambda: clock[0]), \
+                mock.patch.object(qga.time, "sleep", lambda n: clock.__setitem__(0, clock[0] + n)):
+            self.assertFalse(qga.wait("w", 240, stopped=lambda: True))
+            self.assertLess(clock[0], 5)
+            clock[0] = 0.0
+            self.assertFalse(qga.wait("w", 30, stopped=lambda: False))
+        self.assertGreaterEqual(clock[0], 30)
 
     def test_needs_restart(self):
         from types import SimpleNamespace

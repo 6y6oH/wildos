@@ -19,11 +19,18 @@ def ping(domain, timeout=3):
         return False
 
 
-def wait(domain, seconds):
-    deadline = time.monotonic() + seconds
+def wait(domain, seconds, stopped=None):
+    """Whether Windows' guest agent answers within `seconds`. `stopped` is
+    asked now and then whether Windows is off again, which ends the wait."""
+    now = time.monotonic()
+    deadline, look = now + seconds, now + 2
     while time.monotonic() < deadline:
         if ping(domain, 2):
             return True
+        if stopped and time.monotonic() >= look:
+            if stopped():
+                return False
+            look = time.monotonic() + 2
         time.sleep(0.25)
     return False
 
