@@ -188,6 +188,10 @@ UPDATE_RESTART_DAYS = 7
 UPDATE_RESTART_WAIT = 900
 # log_boot_times: a minute after a cold start, once it has settled.
 BOOT_TIMES_AFTER = 60
+# Seconds Remote Desktop gets to answer: a Windows starting from off, and one
+# already running.
+RDP_COLD = 240
+RDP_RUNNING = 30
 BOOT_TIMES_SCRIPT = r"""$boot = (Get-CimInstance Win32_OperatingSystem).LastBootUpTime
 function Since($pid_) { if ($pid_) { try { [math]::Round(((Get-Process -Id $pid_).StartTime - $boot).TotalSeconds, 1) } catch { '?' } } else { 'off' } }
 $ts = (Get-CimInstance Win32_Service -Filter "Name='TermService'")
@@ -1806,6 +1810,18 @@ class Service:
                 time.sleep(0.2)
         return False
 
+    def rdp_patience(self, st):
+        """How long to wait for Remote Desktop, in seconds. A Windows that
+        is running may have been switched on only moments ago, ahead of time
+        or by an app opened just before, and still be starting: it gets what
+        is left of a cold start's time, not a running Windows' half minute
+        (#666)."""
+        if st == "shut off":
+            return RDP_COLD
+        started = getattr(self, "cold_start_at", None)
+        left = 0 if started is None else RDP_COLD - (time.monotonic() - started)
+        return max(RDP_RUNNING, left)
+
     def log_boot_times(self):
         """Once, a minute after Windows started from off: when it booted,
         when Remote Desktop's service and the guest agent started, and when
@@ -1896,6 +1912,8 @@ class Service:
             where[0] = "restoring" if st == "saved" else "starting"
             try:
                 virsh.start(self.domain)
+                if st == "shut off":
+                    self.cold_start_at = time.monotonic()
                 if background:
                     self.set_cpu_weight(BACKGROUND_CPU_WEIGHT)
             except virsh.VirshError as e:
@@ -1910,6 +1928,7 @@ class Service:
                 # since lost (hyper-threading switched off).
                 self.match_cpus()
                 virsh.start(self.domain)
+                self.cold_start_at = time.monotonic()
                 st, came_from = "shut off", "stopped"
                 self.state["restore_failed_at"] = int(time.time())
                 self.save_state()
@@ -1940,7 +1959,7 @@ class Service:
             stages["clock"] = round(time.monotonic() - t0, 2)
         stage("signing_in")
         where[0] = "remote_desktop"
-        if not self.wait_rdp(30 if st != "shut off" else 240):
+        if not self.wait_rdp(self.rdp_patience(st)):
             raise RuntimeError("Windows isn't accepting the connection")
         stages["remote_desktop"] = round(time.monotonic() - t0, 2)
         where[0] = "internet_access"

@@ -916,6 +916,25 @@ class WakeStages(unittest.TestCase):
         self.assertEqual(out["from"], "paused")
         self.assertIn("clock", out["stages"])
 
+    def test_a_windows_still_starting_gets_a_cold_starts_time(self):
+        # Started ahead of time, then an app opened while it boots (#666).
+        svc = system.Service.__new__(system.Service)
+        svc.domain, svc.state, svc.cfg = "w", {}, {}
+        svc.internet = mock.Mock()
+        svc.full_memory = lambda: None
+        waits = []
+        svc.wait_rdp = lambda s: waits.append(s) or True
+        now = system.time.monotonic()
+        with mock.patch.object(system.virsh, "state", lambda d: "running"):
+            system.Service.wake(svc)
+            svc.cold_start_at = now - 40
+            system.Service.wake(svc)
+            svc.cold_start_at = now - 3600
+            system.Service.wake(svc)
+        self.assertEqual(waits[0], 30)
+        self.assertTrue(190 < waits[1] <= 200, waits)
+        self.assertEqual(waits[2], 30)
+
     def test_a_running_windows_only_signs_in(self):
         svc = system.Service.__new__(system.Service)
         svc.domain, svc.state = "w", {}

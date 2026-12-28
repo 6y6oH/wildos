@@ -1,3 +1,10 @@
+wildos-winmode (0.3.86) trixie; urgency=medium
+
+  * Opening a Windows app while Windows is still starting waits for it, instead
+    of giving up after half a minute (#666).
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 28 Dec 2026 12:05:00 +0000
+
 wildos-winmode (0.3.85) trixie; urgency=medium
 
   * Setup lets you choose which drive to keep Windows on, and picks one with
