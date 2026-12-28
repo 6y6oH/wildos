@@ -12,9 +12,13 @@ Item {
     readonly property bool hasBattery: battery.hasInternalBatteries && battery.hasCumulative
     readonly property int percent: battery.percent
     readonly property bool pluggedIn: battery.pluggedIn
-    readonly property bool charging: battery.state === BatteryControlModel.Charging
+    // A charge limit or a worn battery can flicker to "charging" at a few
+    // milliwatts, which powerdevil turns into an estimate of hundreds of
+    // hours. No laptop battery takes more than a day to charge.
+    readonly property real maxChargeEstimateMsec: 24 * 60 * 60 * 1000
+    readonly property bool charging: battery.state === BatteryControlModel.Charging && battery.smoothedRemainingMsec <= maxChargeEstimateMsec
     readonly property bool fullyCharged: battery.pluggedIn && battery.state === BatteryControlModel.FullyCharged
-    readonly property bool notCharging: battery.pluggedIn && battery.state === BatteryControlModel.NoCharge
+    readonly property bool notCharging: (battery.pluggedIn && battery.state === BatteryControlModel.NoCharge) || (battery.state === BatteryControlModel.Charging && !charging)
     readonly property real remainingMsec: battery.smoothedRemainingMsec
 
     // Every screen Plasma's brightness service can dim: a laptop's own panel

@@ -19,6 +19,11 @@ PageScroll {
 
     readonly property bool hasBattery: battery.hasInternalBatteries && battery.hasCumulative
 
+    // A charge limit or a worn battery can flicker to "charging" at a few
+    // milliwatts, which powerdevil turns into an estimate of hundreds of
+    // hours. No laptop battery takes more than a day to charge.
+    readonly property real maxChargeEstimateMsec: 24 * 60 * 60 * 1000
+
     // Bumped after each change, and read by every setting below so it is
     // read again. A setting has to use it, not just mention it: compiled
     // ahead of time, a bare `revision;` is dropped.
@@ -146,6 +151,9 @@ PageScroll {
                 return qsTr("Fully charged");
             }
             if (battery.state === BatteryControlModel.Charging) {
+                if (battery.smoothedRemainingMsec > page.maxChargeEstimateMsec) {
+                    return qsTr("Plugged in, not charging");
+                }
                 return battery.smoothedRemainingMsec > 0 ? qsTr("Charging, about %1 until full").arg(page.duration(battery.smoothedRemainingMsec)) : qsTr("Charging");
             }
             if (battery.pluggedIn) {

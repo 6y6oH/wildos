@@ -1,3 +1,11 @@
+wildos-settings (0.1.363) trixie; urgency=medium
+
+  * Power and battery and the Home page no longer show a time of hundreds
+    of hours until full when a battery is held at a charge limit. A battery
+    that is plugged in but only trickling is shown as not charging.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 09:27:00 +0000
+
 wildos-settings (0.1.362) trixie; urgency=medium
 
   * Fix a problem names an app that stops updates because it needs a newer
