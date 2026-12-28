@@ -2,6 +2,13 @@ wildos-settings (0.1.352) trixie; urgency=medium
 
   * Linked devices knows Android phones with the Wild OS Link app, and only
     offers what they can do.
+  * Wi-Fi with a sign-in page, as in hotels and cafes, is noticed as you join
+    it, with a switch in Advanced network settings (#645).
+  * New Mobile hotspot page in Network and internet shares this PC's internet
+    over Wi-Fi. The firewall and the VPN kill switch cover the devices that
+    join.
+  * Storage counts Windows kept on another drive, and Windows mode says when
+    that drive is missing.
 
  -- Wild OS Developers <dev@wildos.io>  Mon, 28 Dec 2026 09:00:00 +0000
 

@@ -1,3 +1,10 @@
+wildos-winmode (0.3.85) trixie; urgency=medium
+
+  * Setup lets you choose which drive to keep Windows on, and picks one with
+    room when the system drive is too small.
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 28 Dec 2026 09:30:00 +0000
+
 wildos-winmode (0.3.84) trixie; urgency=medium
 
   * Setting up Windows mode says at the start how much space it really needs,
