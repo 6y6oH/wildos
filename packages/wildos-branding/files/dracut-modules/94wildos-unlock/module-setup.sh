@@ -55,12 +55,21 @@ pairs() {
 }
 
 install() {
-    local model uuid n=0 layout variant dir=$initdir/usr/lib/wildos/layouts
+    local model uuid n=0 layout variant fs dir=$initdir/usr/lib/wildos/layouts
     inst_multiple bash loadkeys cryptsetup plymouth systemctl sleep mkfifo
     inst_multiple "$systemdutildir/systemd-reply-password"
     inst_script "$moddir/unlock-helper.sh" /usr/lib/wildos/unlock-helper
     inst_simple "$moddir/wildos-unlock.service" "$systemdsystemunitdir/wildos-unlock.service"
     $SYSTEMCTL -q --root "$initdir" add-wants sysinit.target wildos-unlock.service
+
+    # Tells the start-up screen that this disk's password comes first, so it
+    # shows the prompt without the animation's opening. Any picture will do.
+    for fs in "${host_fs_types[@]}"; do
+        [[ $fs == crypto_LUKS ]] || continue
+        inst_simple /usr/share/icons/hicolor/16x16/apps/wildos.png \
+            /usr/share/plymouth/themes/wildos/locked.png
+        break
+    done
 
     # Only a /boot of its own: one inside the encrypted disk can't be read yet.
     uuid=$(findmnt -no UUID /boot 2>/dev/null)

@@ -7,8 +7,9 @@
 # and a point of light laps its outline once every 1.2 s, with "Starting
 # securely" under the name. The wait can stop at any moment.
 #
-# With an encrypted disk the unlock prompt takes the place of the wait once
-# the opening has played. When the password is entered the prompt fades, the
+# With an encrypted disk there is no opening before the unlock prompt: the
+# screen stays black for the moment until the disk's password is asked for, so
+# the W only animates once it is in. When the password is entered the prompt fades, the
 # W glides from above it down to the middle of the screen and dims to
 # glass, and the same wait runs there, smaller.
 #
@@ -444,6 +445,15 @@ helper_asked = -1;
 refused = 0;
 question_sprite = NULL;
 answer_sprite = NULL;
+# Whether the opening waits for a prompt first. The start-up files of a PC
+# with an encrypted disk hold locked.png (dracut-modules/94wildos-unlock), as
+# this script can't read anything but pictures. Should no prompt come, the
+# opening plays after LOCKED_WAIT seconds, from opened_at.
+LOCKED_WAIT = 2;
+locked = 0;
+if (booting && Image("locked.png"))
+    locked = 1;
+opened_at = 0;
 # Set once the password has been entered: the time it was, on the splash
 # clock. The glide and the loop after it run from there.
 unlocked = 0;
@@ -921,16 +931,26 @@ fun refresh_callback() {
             global.helper = 1;
     }
 
+    if (global.locked) {
+        if (global.unlock_alpha == 0 && !global.want_unlock) {
+            if (global.t < LOCKED_WAIT)
+                return;
+            global.opened_at = global.t;
+            global.locked = 0;
+        }
+    }
+
     # The prompt takes the wait's place once the opening has played; keys
     # typed before then still count.
-    if (global.want_unlock && global.t >= OPEN)
+    if (global.want_unlock && (global.locked || global.t - global.opened_at >= OPEN))
         global.unlock_alpha = approach(global.unlock_alpha, 1, step / 0.25);
     else
         global.unlock_alpha = approach(global.unlock_alpha, 0, step / 0.25);
 
-    if (global.booting)
-        draw_intro(global.t, 1 - global.unlock_alpha);
-    else
+    if (global.booting) {
+        if (!global.locked)
+            draw_intro(global.t - global.opened_at, 1 - global.unlock_alpha);
+    } else
         draw_ending(global.t, 1 - global.unlock_alpha);
     if (global.unlock_alpha > 0 || global.unlock_bg > 0)
         draw_unlock(global.unlock_alpha);

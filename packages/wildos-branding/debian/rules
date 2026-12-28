@@ -111,3 +111,4 @@ execute_after_dh_fixperms:
 	chmod 0600 debian/wildos-branding/etc/usbguard/rules.d/*.conf
 	chmod 0755 debian/wildos-branding/usr/lib/dracut/modules.d/*/*.sh
 	chmod 0755 debian/wildos-branding/etc/grub.d/06_wildos_menu_look
+	chmod 0755 debian/wildos-branding/etc/grub.d/01_wildos_tpm_log

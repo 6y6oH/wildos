@@ -1,3 +1,12 @@
+wildos-branding (0.1.327) trixie; urgency=medium
+
+  * With an encrypted disk the password is asked for straight away, without
+    the W's animation first.
+  * No "EFI stub" error at the start of PCs whose security chip keeps a small
+    log (#540).
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 28 Dec 2026 16:58:00 +0000
+
 wildos-branding (0.1.326) trixie; urgency=medium
 
   * A new screen while the PC shuts down and restarts: the W, a ring turning
