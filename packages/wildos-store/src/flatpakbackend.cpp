@@ -909,7 +909,17 @@ void addSources(FlatpakInstallation *installation, bool system, FlatpakSources &
 }
 }
 
-void FlatpakWorker::removeLeftovers()
+// A maker's own source that comes with the Store (ArtCraft's), which is set
+// up again whenever one of its apps is installed.
+static bool isMakersSource(const QString &name)
+{
+    return QFile::exists(QStringLiteral(":/qt/qml/WildOS/Store/data/sources/%1.flatpakrepo").arg(name));
+}
+
+// before: the sources in use ahead of an uninstall. A maker's own source goes
+// with the last app that came from it (#654), but one that was already unused
+// stays, as somebody added it by hand.
+void FlatpakWorker::removeLeftovers(const QSet<QString> &before)
 {
     // Only the person's own installation: the one everyone shares would ask
     // for the administrator password out of nowhere, so its leftovers are
@@ -922,7 +932,9 @@ void FlatpakWorker::removeLeftovers()
     bool removed = false;
     for (guint i = 0; i < remotes->len; ++i) {
         auto remote = static_cast<FlatpakRemote *>(g_ptr_array_index(remotes, i));
-        if (!isLeftover(remote, used)) {
+        const QString name = QString::fromUtf8(flatpak_remote_get_name(remote));
+        const bool finished = before.contains(name) && !used.contains(name) && isMakersSource(name);
+        if (!finished && !isLeftover(remote, used)) {
             continue;
         }
         GError *error = nullptr;
@@ -1345,6 +1357,7 @@ void FlatpakWorker::runTransaction(const QList<int> &jobs, Op op, const QStringL
     g_main_context_push_thread_default(context);
 
     FlatpakInstallation *installation = system ? m_system : m_installation;
+    const QSet<QString> before = op == Op::Uninstall ? usedSources(m_installation) : QSet<QString>();
     GError *error = nullptr;
     FlatpakTransaction *transaction = flatpak_transaction_new_for_installation(installation, nullptr, &error);
     QString failure;
@@ -1483,7 +1496,7 @@ void FlatpakWorker::runTransaction(const QList<int> &jobs, Op op, const QStringL
     flatpak_installation_drop_caches(installation, nullptr, nullptr);
     // Only once the transaction is over, as a file's install makes its
     // source before anything uses it.
-    removeLeftovers();
+    removeLeftovers(before);
     listInstalled();
     listSources();
 

@@ -8,6 +8,7 @@ include(GNUInstallDirs)
 find_package(Qt6 6.8 REQUIRED COMPONENTS Core Gui DBus Network Qml Quick QuickControls2)
 find_package(KF6KIO REQUIRED)
 find_package(KF6Service REQUIRED)
+find_package(KF6WindowSystem REQUIRED)
 find_package(packagekitqt6 REQUIRED)
 find_package(AppStreamQt 1.0 REQUIRED)
 find_package(PkgConfig REQUIRED)
@@ -58,7 +59,7 @@ target_include_directories(wildos-store PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
 
 target_link_libraries(wildos-store PRIVATE
     Qt6::Gui Qt6::DBus Qt6::Network Qt6::Qml Qt6::Quick Qt6::QuickControls2
-    KF6::KIOGui KF6::Service
+    KF6::KIOGui KF6::Service KF6::WindowSystem
     PK::packagekitqt6
     AppStreamQt
     PkgConfig::FLATPAK

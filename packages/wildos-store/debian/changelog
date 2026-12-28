@@ -1,3 +1,11 @@
+wildos-store (0.1.75) trixie; urgency=medium
+
+  * Opening the Store from Start or search while it is already open brings its
+    window to the front.
+  * ArtCraft's source goes from Settings with the last ArtCraft app you remove.
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 28 Dec 2026 08:10:00 +0000
+
 wildos-store (0.1.74) trixie; urgency=medium
 
   * Installing an app keeps the processor far less busy: the Store redraws

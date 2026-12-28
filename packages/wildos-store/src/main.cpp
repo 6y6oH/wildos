@@ -26,6 +26,8 @@
 #include <QThreadPool>
 #include <QTimer>
 
+#include <KWindowSystem>
+
 #include <algorithm>
 #include <atomic>
 #include <functional>
@@ -55,6 +57,13 @@ public:
 public Q_SLOTS:
     Q_SCRIPTABLE void show(const QString &app, const QString &search, const QString &page)
     {
+        showActivated(app, search, page, QString());
+    }
+
+    // With the token the launch came with, which Wayland asks for before a
+    // window may come in front of the one in use.
+    Q_SCRIPTABLE void showActivated(const QString &app, const QString &search, const QString &page, const QString &token)
+    {
         const auto roots = m_engine->rootObjects();
         if (roots.isEmpty()) {
             return;
@@ -62,12 +71,17 @@ public Q_SLOTS:
         QObject *root = roots.constFirst();
         QMetaObject::invokeMethod(root, "openTarget", Q_ARG(QVariant, app), Q_ARG(QVariant, search), Q_ARG(QVariant, page));
         if (auto window = qobject_cast<QQuickWindow *>(root)) {
-            if (window->visibility() == QWindow::Minimized) {
-                window->showNormal();
-            }
+            window->setWindowStates(window->windowStates() & ~Qt::WindowMinimized);
             window->show();
             window->raise();
-            window->requestActivate();
+            if (KWindowSystem::isPlatformWayland()) {
+                if (!token.isEmpty()) {
+                    KWindowSystem::setCurrentXdgActivationToken(token);
+                }
+                KWindowSystem::activateWindow(window);
+            } else {
+                window->requestActivate();
+            }
         }
     }
 
@@ -192,6 +206,9 @@ int main(int argc, char *argv[])
             qputenv("QT_QPA_PLATFORM", "offscreen");
         }
     }
+    // Read before QGuiApplication: Qt's Wayland plugin takes the token out of
+    // the environment as it starts.
+    const QString activationToken = QString::fromUtf8(qgetenv("XDG_ACTIVATION_TOKEN"));
     QGuiApplication app(argc, argv);
     qCInfo(lcStore) << "timing: application up at" << storeClock() << "ms";
     app.setApplicationName(QStringLiteral("wildos-store"));
@@ -253,9 +270,15 @@ int main(int argc, char *argv[])
         bus.registerObject(objectPath, new Remote(&engine), QDBusConnection::ExportScriptableSlots);
     }
     if (bus.isConnected() && !bus.registerService(serviceName) && bus.interface()->isServiceRegistered(serviceName)) {
-        auto message = QDBusMessage::createMethodCall(serviceName, objectPath, interfaceName, QStringLiteral("show"));
-        message << target << search << page;
-        bus.call(message, QDBus::Block, 5000);
+        auto message = QDBusMessage::createMethodCall(serviceName, objectPath, interfaceName, QStringLiteral("showActivated"));
+        message << target << search << page << activationToken;
+        const QDBusMessage reply = bus.call(message, QDBus::Block, 5000);
+        // A Store opened before an update has only the older call.
+        if (reply.type() == QDBusMessage::ErrorMessage && reply.errorName() == QLatin1String("org.freedesktop.DBus.Error.UnknownMethod")) {
+            auto older = QDBusMessage::createMethodCall(serviceName, objectPath, interfaceName, QStringLiteral("show"));
+            older << target << search << page;
+            bus.call(older, QDBus::Block, 5000);
+        }
         return 0;
     }
 

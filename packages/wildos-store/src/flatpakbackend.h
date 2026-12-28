@@ -293,7 +293,7 @@ private:
     void listSources();
     // Takes away the person's own sources left behind by apps installed
     // from files, as Flatpak does when it uninstalls the app itself.
-    void removeLeftovers();
+    void removeLeftovers(const QSet<QString> &before = {});
     // Enabled sources that list their apps, Flathub first.
     QStringList enabledRemotes();
     void runTransaction(const QList<int> &jobs, Op op, const QStringList &refs, const QStringList &remotes = {}, bool system = false);
