@@ -1,3 +1,11 @@
+wildos-settings (0.1.355) trixie; urgency=medium
+
+  * Options on a saved Wi-Fi network choose whether this PC joins it by
+    itself (D681).
+  * A VPN can be given another name in its options (D682).
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 28 Dec 2026 15:01:11 +0000
+
 wildos-settings (0.1.354) trixie; urgency=medium
 
   * The mobile hotspot turns Wi-Fi on by itself when the internet comes from

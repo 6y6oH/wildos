@@ -770,11 +770,61 @@ PageScroll {
 
         UI.LinkButton {
             anchors.verticalCenter: parent.verticalCenter
+            text: qsTr("Options")
+            enabled: NetworkSettings.busy.length === 0
+            Accessible.name: qsTr("Options for %1").arg(savedRow.network.name)
+            onClicked: wifiOptionsDialog.ask(savedRow.network)
+        }
+
+        UI.LinkButton {
+            anchors.verticalCenter: parent.verticalCenter
             text: qsTr("Forget")
             enabled: NetworkSettings.busy.length === 0
             Accessible.name: qsTr("Forget %1").arg(savedRow.network.name)
             onClicked: NetworkSettings.forget(savedRow.network.uuid)
         }
+    }
+
+    UI.Dialog {
+        id: wifiOptionsDialog
+
+        property string uuid: ""
+
+        function ask(network: var): void {
+            uuid = network.uuid;
+            title = network.name;
+            wifiAuto.checked = network.autoconnect;
+            open();
+        }
+
+        UI.SettingRow {
+            Layout.fillWidth: true
+            Layout.leftMargin: -18
+            Layout.rightMargin: -18
+            divider: false
+            title: qsTr("Connect automatically")
+
+            UI.Toggle {
+                id: wifiAuto
+                anchors.verticalCenter: parent.verticalCenter
+                Accessible.name: qsTr("Connect automatically")
+            }
+        }
+
+        buttons: [
+            UI.Button {
+                text: qsTr("Save")
+                kind: "primary"
+                onClicked: {
+                    wifiOptionsDialog.close();
+                    NetworkSettings.setWifiAutoConnect(wifiOptionsDialog.uuid, wifiAuto.checked);
+                }
+            },
+            UI.Button {
+                text: qsTr("Cancel")
+                onClicked: wifiOptionsDialog.close()
+            }
+        ]
     }
 
     UI.Dialog {
@@ -818,6 +868,7 @@ PageScroll {
             uuid = vpn.uuid;
             title = vpn.name;
             usesUser = vpn.usesUser;
+            vpnTitle.text = vpn.name;
             vpnUser.text = vpn.user;
             vpnRemember.checked = vpn.remembers;
             vpnAuto.checked = vpn.autoStart;
@@ -830,6 +881,10 @@ PageScroll {
         function save(): void {
             close();
             const options = { autoStart: vpnAuto.checked && vpnAuto.enabled };
+            const name = vpnTitle.text.trim();
+            if (name.length > 0 && name !== title) {
+                options.name = name;
+            }
             if (usesUser) {
                 options.user = vpnUser.text.trim();
                 options.remember = vpnRemember.checked;
@@ -838,6 +893,17 @@ PageScroll {
         }
 
         text: usesUser ? qsTr("The username your VPN provider or workplace gave you. The password is asked for when you connect.") : ""
+
+        FieldLabel {
+            text: qsTr("Name")
+        }
+
+        UI.TextField {
+            id: vpnTitle
+            Accessible.name: qsTr("Name")
+            Layout.fillWidth: true
+            onAccepted: vpnOptionsDialog.save()
+        }
 
         FieldLabel {
             visible: vpnOptionsDialog.usesUser

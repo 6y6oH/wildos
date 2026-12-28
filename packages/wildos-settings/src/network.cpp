@@ -672,6 +672,24 @@ void NetworkSettings::forget(const QString &uuid)
     });
 }
 
+void NetworkSettings::setWifiAutoConnect(const QString &uuid, bool on)
+{
+    if (!m_busy.isEmpty()) {
+        return;
+    }
+    setBusy(QStringLiteral("auto:") + uuid);
+    nmcli({QStringLiteral("connection"), QStringLiteral("modify"), QStringLiteral("uuid"), uuid, QStringLiteral("connection.autoconnect"),
+           on ? QStringLiteral("yes") : QStringLiteral("no")},
+          [this, uuid](bool ok, const QString &) {
+              setBusy(QString());
+              if (!ok) {
+                  const auto connection = NetworkManager::findConnectionByUuid(uuid);
+                  Q_EMIT failed(connection ? connection->name() : QString(), tr("Wild OS could not change it. Try again."));
+              }
+              scheduleRefresh();
+          });
+}
+
 void NetworkSettings::removeVpn(const QString &uuid)
 {
     if (!m_busy.isEmpty()) {
@@ -701,6 +719,9 @@ void NetworkSettings::setVpnOptions(const QString &uuid, const QVariantMap &opti
     // rest (networkd/main.cpp).
     QStringList change{QStringLiteral("connection"), QStringLiteral("modify"), QStringLiteral("uuid"), uuid, QStringLiteral("connection.autoconnect"),
                        options.value(QStringLiteral("autoStart")).toBool() ? QStringLiteral("yes") : QStringLiteral("no")};
+    if (options.contains(QStringLiteral("name"))) {
+        change << QStringLiteral("connection.id") << options.value(QStringLiteral("name")).toString();
+    }
     if (options.contains(QStringLiteral("user"))) {
         // In both places NetworkManager looks: KDE's editor writes the
         // plugin's own "username", which wins over user-name. nmcli splits

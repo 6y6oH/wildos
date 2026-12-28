@@ -59,7 +59,8 @@ class NetworkSettings : public QObject
     // tunnel is up and its kill switch is in charge).
     Q_PROPERTY(QString killSwitchState READ killSwitchState NOTIFY killSwitchChanged)
     // What is being changed right now: "dns", "address", "private",
-    // "metered", "killswitch", "wifinew", "signin", "import", "vpn:<uuid>", "forget:<uuid>".
+    // "metered", "killswitch", "wifinew", "signin", "import", "vpn:<uuid>", "auto:<uuid>",
+    // "forget:<uuid>".
     Q_PROPERTY(QString busy READ busy NOTIFY busyChanged)
     // {mode ("off", "automatic", "script", "manual"), host, port, script}
     Q_PROPERTY(QVariantMap proxy READ proxy NOTIFY proxyChanged)
@@ -92,7 +93,9 @@ public:
 
     Q_INVOKABLE void forget(const QString &uuid);
     Q_INVOKABLE void removeVpn(const QString &uuid);
-    // {autoStart} for any VPN, and {user, remember} for one that signs in
+    // Whether this PC joins a saved Wi-Fi network by itself.
+    Q_INVOKABLE void setWifiAutoConnect(const QString &uuid, bool on);
+    // {autoStart} for any VPN, {name} to call it something else, and {user, remember} for one that signs in
     // with a name and password; .ovpn files never hold those.
     Q_INVOKABLE void setVpnOptions(const QString &uuid, const QVariantMap &options);
 
