@@ -24,6 +24,7 @@ Item {
     readonly property bool media: choice("Media", plasmaMedia)
     readonly property bool network: choice("Network", true)
     readonly property bool battery: choice("Battery", true)
+    readonly property bool restart: choice("RestartCountdown", false)
 
     function chosen(key: string): string {
         return String(store.value(key, "")).trim().toLowerCase();

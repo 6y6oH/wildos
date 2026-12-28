@@ -452,6 +452,11 @@ void Prompts::watch()
     m_restartCheck.setInterval(30 * 1000);
     connect(&m_restartCheck, &QTimer::timeout, this, &Prompts::checkRestart);
     m_restartCheck.start();
+    m_countsAt.setSingleShot(true);
+    m_countsAt.setTimerType(Qt::PreciseTimer);
+    connect(&m_countsAt, &QTimer::timeout, this, &Prompts::checkRestart);
+    // One left by a wildos-dialogs that crashed.
+    LockUpdates::writeRestart({});
 
     m_lockLine.setInterval(30 * 1000);
     connect(&m_lockLine, &QTimer::timeout, this, [this] {
@@ -1012,6 +1017,12 @@ void Prompts::setScheduled(const QDateTime &when)
 
 void Prompts::checkRestart()
 {
+    lookAtRestart();
+    tellRestart();
+}
+
+void Prompts::lookAtRestart()
+{
     if (m_unattended) {
         return;
     }
@@ -1081,6 +1092,54 @@ bool Prompts::checkAutoRestart(const QDateTime &now)
         startCountdown(true);
     }
     return true;
+}
+
+// The countdown over the lock screen and the screen saver, for whoever asked
+// for it in Personalisation > Lock screen. It runs to the restart itself,
+// from the notice on, so it takes in the two minutes RestartScreen counts.
+void Prompts::tellRestart()
+{
+    const QDateTime now = QDateTime::currentDateTime();
+    const QDateTime picked = scheduled();
+    // When RestartScreen starts to count, while it doesn't yet.
+    QDateTime counts;
+    QDateTime at;
+    if (m_demo) {
+        return;
+    }
+    if (m_unattended) {
+        at = now;
+    } else if (m_countdownTimer.isActive()) {
+        at = now.addSecs(m_countdown);
+    } else if (picked.isValid()) {
+        // Past its time it waits for a game or a film, however long.
+        if (now < picked && now.secsTo(picked) <= noticeMinutes * 60) {
+            counts = picked;
+        }
+    } else if (m_autoNoticeAt.isValid()) {
+        counts = m_autoNoticeAt.addSecs(noticeMinutes * 60);
+    }
+    if (counts.isValid()) {
+        at = counts.addSecs(warningSeconds);
+    }
+    if (at.isValid() && (!LockUpdates::showsRestart() || (counts.isValid() && picked.isValid() && busy(false)))) {
+        at = {};
+    }
+    m_countsAt.stop();
+    if (!at.isValid()) {
+        if (m_restartTold) {
+            m_restartTold = false;
+            LockUpdates::writeRestart({});
+        }
+        return;
+    }
+    // On the dot rather than up to half a minute late, as the time shown
+    // would have to jump back.
+    if (counts > now) {
+        m_countsAt.start(int(now.msecsTo(counts)) + 20);
+    }
+    m_restartTold = true;
+    LockUpdates::writeRestart(at);
 }
 
 // Everything else is ready for the restart, so what holds it up now is what
@@ -1165,6 +1224,7 @@ void Prompts::backAtPc()
     }
     dropAutoRestart();
     if (counting) {
+        tellRestart();
         showRestart();
     }
 }
@@ -1174,6 +1234,7 @@ void Prompts::dropAutoRestart()
     if (m_autoNoticeAt.isValid()) {
         m_autoNoticeAt = {};
         closeRestartNotice();
+        tellRestart();
     }
 }
 
@@ -1185,6 +1246,7 @@ void Prompts::startCountdown(bool automatic)
     m_info.insert(QStringLiteral("automatic"), automatic);
     m_countdown = warningSeconds;
     m_countdownTimer.start();
+    tellRestart();
     Q_EMIT countdownChanged();
     playSound(QStringLiteral("dialog-warning"));
     show(QStringLiteral("restartcountdown"));
@@ -1388,6 +1450,7 @@ void Prompts::restartNoticeAction(uint id, const QString &key)
         m_autoNoticeAt = {};
         m_autoHeldUntil = now.addSecs(snoozeHours * 3600);
     }
+    tellRestart();
 }
 
 void Prompts::buildTimes()
@@ -1455,6 +1518,7 @@ void Prompts::restartUnattended()
     }
     m_unattended = true;
     m_autoCountdown = false;
+    tellRestart();
     m_showing.clear();
     Q_EMIT showingChanged();
     m_closingBrowsers.clear();
@@ -1491,6 +1555,7 @@ void Prompts::forceReboot()
         }
         qWarning("wildos-dialogs: the update restart could not happen: %s", qPrintable(watcher->error().message()));
         m_unattended = false;
+        tellRestart();
         reopenBrowsers(UpdateRestart::takeReopen(reopenFile(), {}));
     });
 }
@@ -1527,6 +1592,7 @@ void Prompts::restartNow()
     m_autoNoticeAt = {};
     m_autoHeldUntil = now.addSecs(retryMinutes * 60);
     m_snoozedUntil = now.addSecs(retryMinutes * 60);
+    tellRestart();
     // An update PackageKit prepared to install while the computer starts
     // needs telling to go ahead.
     if (QFileInfo::exists(preparedUpdate) && !QFileInfo::exists(QStringLiteral("/system-update"))) {
@@ -1549,6 +1615,7 @@ void Prompts::schedule(const QString &when)
     }
     if (!m_demo) {
         setScheduled(at);
+        tellRestart();
     }
     m_showing.clear();
     Q_EMIT showingChanged();
@@ -1575,6 +1642,7 @@ void Prompts::snooze(int minutes)
         }
     }
     m_autoCountdown = false;
+    tellRestart();
     m_showing.clear();
     Q_EMIT showingChanged();
     if (m_oneShot) {
@@ -1591,6 +1659,7 @@ void Prompts::notNow()
         m_countdown = 0;
         Q_EMIT countdownChanged();
         setScheduled({});
+        tellRestart();
     }
     m_snoozedUntil = QDateTime::currentDateTime().addSecs(snoozeHours * 3600);
     m_showing.clear();

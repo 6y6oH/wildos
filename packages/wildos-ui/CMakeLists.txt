@@ -52,6 +52,7 @@ qt_add_qml_module(wildosui
         src/networktrust.cpp src/networktrust.h
         src/wiredports.cpp src/wiredports.h
         src/mobilehotspot.cpp src/mobilehotspot.h
+        src/restartplan.cpp src/restartplan.h
         src/translations.cpp src/translations.h
         src/crashtrace.cpp
         src/smoothwheel.cpp src/itemsunder.h
@@ -164,6 +165,12 @@ if(WILDOS_UI_TESTS)
     target_compile_definitions(wiredports-test PRIVATE MOCK_NM="${CMAKE_CURRENT_SOURCE_DIR}/tests/mock_networkmanager.py")
     target_link_libraries(wiredports-test PRIVATE Qt6::Qml Qt6::DBus Qt6::Test)
     add_test(NAME wiredports COMMAND wiredports-test)
+
+    add_executable(restartplan-test tests/restartplan_test.cpp src/restartplan.cpp)
+    set_target_properties(restartplan-test PROPERTIES AUTOMOC ON)
+    target_include_directories(restartplan-test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
+    target_link_libraries(restartplan-test PRIVATE Qt6::Qml Qt6::Test KF6::ConfigCore)
+    add_test(NAME restartplan COMMAND restartplan-test)
 
     add_executable(taskbarlauncher-test tests/taskbarlauncher_test.cpp src/system.cpp src/system.h)
     set_target_properties(taskbarlauncher-test PROPERTIES AUTOMOC ON)

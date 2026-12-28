@@ -31,4 +31,20 @@ Item {
             NumberAnimation { duration: 1000; easing.type: Easing.OutCubic }
         }
     }
+
+    // At the top, as the savers with a clock have it at the bottom. Made
+    // only when Settings > Personalisation > Lock screen asks for it.
+    Loader {
+        id: restart
+        active: ScreenSaverSettings.restartCountdown && screen.effect.previewSaver === ""
+        source: "RestartLine.qml"
+        anchors.horizontalCenter: parent.horizontalCenter
+        y: Math.round(screen.height * 0.08)
+        onLoaded: {
+            item.running = Qt.binding(() => screen.effect.screensOn);
+            // Grows with the screen, as the savers' clock does.
+            item.size = Qt.binding(() => Math.max(15, Math.round(screen.height * 0.018)));
+            item.availableWidth = Qt.binding(() => screen.width - 160);
+        }
+    }
 }

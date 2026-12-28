@@ -93,12 +93,15 @@ void LockUpdates::check()
     QDBusConnection::systemBus().asyncCall(message);
 }
 
-void LockUpdates::write(const QString &line)
+namespace
 {
-    // The folder update-status and Settings share their results in.
+// The folder update-status and Settings share their results in. No contents
+// takes the file away.
+void put(const QString &name, const QByteArray &contents)
+{
     const QString folder = QStandardPaths::writableLocation(QStandardPaths::RuntimeLocation) + QStringLiteral("/wildos-updates");
-    const QString path = folder + QStringLiteral("/lock-screen");
-    if (line.isEmpty()) {
+    const QString path = folder + QLatin1Char('/') + name;
+    if (contents.isEmpty()) {
         QFile::remove(path);
         return;
     }
@@ -107,6 +110,24 @@ void LockUpdates::write(const QString &line)
     if (!file.open(QIODevice::WriteOnly)) {
         return;
     }
-    file.write("[Updates]\nline=" + line.toLatin1() + "\ntime=" + QByteArray::number(QDateTime::currentMSecsSinceEpoch()) + '\n');
+    file.write(contents + "time=" + QByteArray::number(QDateTime::currentMSecsSinceEpoch()) + '\n');
     file.commit();
+}
+}
+
+void LockUpdates::write(const QString &line)
+{
+    put(QStringLiteral("lock-screen"), line.isEmpty() ? QByteArray() : "[Updates]\nline=" + line.toLatin1() + '\n');
+}
+
+void LockUpdates::writeRestart(const QDateTime &at)
+{
+    put(QStringLiteral("restart"), at.isValid() ? "[Restart]\nat=" + QByteArray::number(at.toMSecsSinceEpoch()) + '\n' : QByteArray());
+}
+
+bool LockUpdates::showsRestart()
+{
+    KSharedConfigPtr config = KSharedConfig::openConfig(QStringLiteral("wildosrc"));
+    config->reparseConfiguration();
+    return config->group(QStringLiteral("LockScreen")).readEntry("RestartCountdown", QString()).trimmed().toLower() == QLatin1String("true");
 }

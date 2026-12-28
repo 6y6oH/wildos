@@ -21,6 +21,8 @@ ScreenSaverSettings::ScreenSaverSettings(QObject *parent)
         if (changed.name() == groupName || changed.parent().name() == groupName) {
             ++m_revision;
             Q_EMIT this->changed();
+        } else if (changed.name() == QLatin1String("LockScreen")) {
+            Q_EMIT restartCountdownChanged();
         }
     });
 }
@@ -102,6 +104,12 @@ void ScreenSaverSettings::setOnLock(bool on)
     if (on != onLock()) {
         write("OnLock", on);
     }
+}
+
+// A damaged value counts as off, as on the lock screen.
+bool ScreenSaverSettings::restartCountdown() const
+{
+    return m_config->group(QStringLiteral("LockScreen")).readEntry("RestartCountdown", QString()).trimmed().toLower() == QLatin1String("true");
 }
 
 QVariantMap ScreenSaverSettings::options(const QString &saver) const

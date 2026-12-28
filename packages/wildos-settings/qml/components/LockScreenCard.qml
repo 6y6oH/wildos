@@ -40,6 +40,7 @@ Item {
     readonly property bool media: choice("Media", plasma("showMediaControls"))
     readonly property bool network: choice("Network", true)
     readonly property bool battery: choice("Battery", true)
+    readonly property bool restart: choice("RestartCountdown", false)
     readonly property bool hasBattery: batteryControl.hasInternalBatteries
 
     readonly property bool notificationsOn: revision >= 0 && ["", "true"].includes(chosen("Notifications"))
@@ -284,6 +285,13 @@ Item {
                 title: qsTr("Battery")
                 on: card.battery
                 onSwitched: on => card.set("Battery", on)
+            }
+
+            PartRow {
+                title: qsTr("Restart countdown")
+                description: qsTr("Before an update restarts this PC, also over the screen saver")
+                on: card.restart
+                onSwitched: on => card.set("RestartCountdown", on)
             }
         }
     }

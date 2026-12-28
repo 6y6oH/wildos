@@ -1,5 +1,6 @@
 #pragma once
 
+#include <QDateTime>
 #include <QString>
 
 // The one line about updates on the lock screen (wildos-branding's
@@ -68,4 +69,12 @@ void check();
 // What the lock screen reads, with the time, so a line nobody keeps up to
 // date goes away by itself. An empty line takes it away at once.
 void write(const QString &line);
+
+// When the PC restarts to finish updating, for the countdown over the lock
+// screen and the screen saver (WildOS.UI's RestartPlan). It stands for a
+// little over a minute, so it is written again while the restart is planned;
+// an invalid time takes it away at once.
+void writeRestart(const QDateTime &at);
+// "Restart countdown" in Personalisation > Lock screen, off unless chosen.
+bool showsRestart();
 }

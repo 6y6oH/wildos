@@ -32,7 +32,7 @@ Item {
     // always. Parts wait for the options, so one that is off never starts.
     readonly property bool optionsRead: options.status === Loader.Ready || options.status === Loader.Error
     readonly property var shown: options.item !== null ? options.item
-        : { clock: true, date: true, weather: false, notifications: true, media: true, network: true, battery: true }
+        : { clock: true, date: true, weather: false, notifications: true, media: true, network: true, battery: true, restart: false }
 
     Loader {
         id: options
@@ -518,6 +518,20 @@ Item {
             id: updates
             active: lockScreenUi.optionsRead && lockScreenUi.shown.notifications
             source: "components/LockUpdates.qml"
+            anchors.horizontalCenter: parent.horizontalCenter
+            y: lockScreenRoot.height - 48 - Math.round(height / 2)
+            opacity: inputPanel.keyboardActive || (lockScreenRoot.uiVisible && mainBlock.contentBottom + 12 > y) || restart.counting ? 0 : 1
+            Behavior on opacity { NumberAnimation { duration: UI.Style.motionNormal; easing: UI.Style.easeOut } }
+            onLoaded: item.availableWidth = Qt.binding(() => lockScreenRoot.width - 2 * (footer.width + 28 + 20))
+        }
+
+        // The restart that finishes an update, counted down in the place of
+        // the line above, which would say the same.
+        Loader {
+            id: restart
+            readonly property bool counting: item !== null && item.shown
+            active: lockScreenUi.optionsRead && lockScreenUi.shown.restart
+            source: "components/LockRestart.qml"
             anchors.horizontalCenter: parent.horizontalCenter
             y: lockScreenRoot.height - 48 - Math.round(height / 2)
             opacity: inputPanel.keyboardActive || (lockScreenRoot.uiVisible && mainBlock.contentBottom + 12 > y) ? 0 : 1

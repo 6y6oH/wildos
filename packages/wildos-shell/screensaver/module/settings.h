@@ -24,6 +24,10 @@ class ScreenSaverSettings : public QObject
     Q_PROPERTY(bool askPassword READ askPassword WRITE setAskPassword NOTIFY changed)
     // Starts as soon as the screen locks (Settings > Screen lock).
     Q_PROPERTY(bool onLock READ onLock WRITE setOnLock NOTIFY changed)
+    // The restart that finishes an update is counted down over the saver, as
+    // on the lock screen: [LockScreen] of the same file, which
+    // Personalisation > Lock screen writes.
+    Q_PROPERTY(bool restartCountdown READ restartCountdown NOTIFY restartCountdownChanged)
     // Goes up with every change, for bindings on options().
     Q_PROPERTY(int revision READ revision NOTIFY changed)
 
@@ -42,6 +46,7 @@ public:
     void setAskPassword(bool on);
     bool onLock() const;
     void setOnLock(bool on);
+    bool restartCountdown() const;
     int revision() const { return m_revision; }
 
     // One saver's own choices, as written; a saver fills in what is missing.
@@ -53,6 +58,7 @@ public:
 
 Q_SIGNALS:
     void changed();
+    void restartCountdownChanged();
 
 private:
     KConfigGroup group() const;

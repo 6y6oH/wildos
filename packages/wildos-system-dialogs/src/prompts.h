@@ -173,6 +173,8 @@ private:
     void showGameReady(const QString &launcher, const QString &desktopId);
     void onBatteryChanged();
     void checkRestart();
+    void lookAtRestart();
+    void tellRestart();
     void buildTimes();
     QDateTime scheduled() const;
     void setScheduled(const QDateTime &when);
@@ -213,6 +215,10 @@ private:
     int m_lockLooks = 0;
     // What last held an automatic restart up; empty when nothing does.
     QString m_heldBy;
+    // Goes off as the countdown is due, while its time is shown.
+    QTimer m_countsAt;
+    // The time of the restart is where the lock screen reads it.
+    bool m_restartTold = false;
     QTimer m_scheduleTimer;
     QTimer m_countdownTimer;
     int m_countdown = 0;
