@@ -349,6 +349,41 @@ private Q_SLOTS:
         }
     }
 
+    // Windows kept on another drive counts there as Windows mode, listable or
+    // not (only root can list the folder, but its files can be asked about).
+    void windowsOnAnotherDrive_data()
+    {
+        QTest::addColumn<bool>("listable");
+        QTest::newRow("listable") << true;
+        QTest::newRow("only root can list it") << false;
+    }
+
+    void windowsOnAnotherDrive()
+    {
+        QFETCH(bool, listable);
+        if (!listable && ::geteuid() == 0) {
+            QSKIP("root can list every folder");
+        }
+        const qint64 win = write(QStringLiteral("big/wildos-winmode/windows/windows.qcow2"), 220000);
+        write(QStringLiteral("big/films/one.mkv"), 90000);
+        QTemporaryDir state;
+        QVERIFY(QFile::link(path(QStringLiteral("big/wildos-winmode/windows/windows.qcow2")), state.filePath(QStringLiteral("windows.qcow2"))));
+        StorageScan::Places p = places();
+        p.mount = path(QStringLiteral("big"));
+        p.systemDrive = false;
+        p.winmode = state.path();
+        p.home.clear();
+        p.userFolders.clear();
+        p.otherHomes.clear();
+        const QByteArray outer = QFile::encodeName(path(QStringLiteral("big/wildos-winmode")));
+        QCOMPARE(::chmod(outer.constData(), listable ? 0755 : 0111), 0);
+        const QVariantMap result = StorageScan::scan(p);
+        ::chmod(outer.constData(), 0755);
+        const qint64 counted = part(category(result, QStringLiteral("apps")), QStringLiteral("winmode")).value(QStringLiteral("bytes")).toLongLong();
+        QVERIFY(counted >= win);
+        QVERIFY(counted < win * 2);
+    }
+
     void cancelStops()
     {
         std::atomic_bool cancel(true);

@@ -543,6 +543,10 @@ def winmode():
     state = (run(["virsh", "-c", "qemu:///system", "domstate", domain], timeout=15) or "").strip()
     saved = (run(["virsh", "-c", "qemu:///system", "dominfo", domain], timeout=15) or "")
     managed_save = bool(re.search(r"^Managed save:\s+yes", saved, re.M))
+    # On a drive of its own Windows' memory is saved beside its disk, which
+    # WINMODE_DISK is then a link to (wildos-winmode, place.py).
+    if os.path.islink(WINMODE_DISK) and os.path.exists(os.path.join(os.path.dirname(os.path.realpath(WINMODE_DISK)), "memory.save.json")):
+        managed_save = True
     guest_used = None
     if state == "running":
         # The guest agent knows how full Windows' own drives are.

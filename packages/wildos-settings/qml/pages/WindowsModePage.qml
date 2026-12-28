@@ -674,6 +674,7 @@ PageScroll {
             case "no_virtualisation": return qsTr("Windows couldn't start because virtualisation isn't available");
             case "libvirt_down": return qsTr("The part of Wild OS that runs Windows didn't answer");
             case "drive_busy": return qsTr("Windows couldn't start because Wild OS was using its drive");
+            case "drive_missing": return qsTr("Windows couldn't start because the drive it's kept on wasn't there");
             case "guest_agent_timeout": return qsTr("Windows started but stopped responding");
             case "remote_desktop_timeout": return qsTr("Windows started but didn't let Wild OS connect");
             case "timeout": return qsTr("Windows took too long to start");

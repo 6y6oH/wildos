@@ -504,6 +504,12 @@ QVariantMap scan(const Places &places, const std::atomic_bool *cancel, std::atom
     walker.setMountPoints(points);
     Walker::Tally tally;
 
+    // Windows mode can be kept on another drive, chosen as it was set up: its
+    // disk is then a link to the one there (wildos-winmode, place.py).
+    const QString windowsDisk = QFile::symLinkTarget(places.winmode + QStringLiteral("/windows.qcow2"));
+    const QString winmodeHere = places.mount + QStringLiteral("/wildos-winmode");
+    const bool windowsHere = !places.systemDrive && windowsDisk.startsWith(winmodeHere + QLatin1Char('/')) && exists(windowsDisk);
+
     const bool homeHere = !places.home.isEmpty() && onDrive(places.home);
     QHash<QString, QString> claims;
     QStringList steam;
@@ -604,7 +610,17 @@ QVariantMap scan(const Places &places, const std::atomic_bool *cancel, std::atom
             restoreKnown = false;
         }
     } else {
-        walker.walk(places.mount, QStringLiteral("other"), claims, tally);
+        QHash<QString, QString> driveClaims = claims;
+        driveClaims.insert(winmodeHere, QStringLiteral("apps/winmode"));
+        walker.walk(places.mount, QStringLiteral("other"), driveClaims, tally);
+        // Only root can list Windows mode's folder, or see past the
+        // subvolume it is on Btrfs, but its files' sizes can be asked for.
+        if (windowsHere && tally.unreadable.contains(winmodeHere)) {
+            const QString folder = QFileInfo(windowsDisk).path();
+            for (const QString &file : {windowsDisk, folder + QStringLiteral("/memory.save")}) {
+                walker.walk(file, QStringLiteral("apps/winmode"), {}, tally, false);
+            }
+        }
     }
 
     if (walker.cancelled()) {
@@ -666,7 +682,7 @@ QVariantMap scan(const Places &places, const std::atomic_bool *cancel, std::atom
             parts << part(QStringLiteral("apps/packages"), QStringLiteral("packages"), true, packageCount);
         }
         parts << part(QStringLiteral("apps/flatpak"), QStringLiteral("flatpak")) << part(QStringLiteral("apps/games"), QStringLiteral("games"));
-        if (places.systemDrive && exists(places.winmode)) {
+        if ((places.systemDrive && exists(places.winmode)) || windowsHere) {
             parts << part(QStringLiteral("apps/winmode"), QStringLiteral("winmode"));
         }
         QVariantMap extra;
