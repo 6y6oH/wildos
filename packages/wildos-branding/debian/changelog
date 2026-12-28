@@ -1,3 +1,11 @@
+wildos-branding (0.1.320) trixie; urgency=medium
+
+  * Win+S opens Search with the cursor in the box, ready to type, and pressing
+    it again no longer closes Start. The Search buttons do the same. Thanks to
+    6y6oH.
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 28 Dec 2026 09:10:00 +0000
+
 wildos-branding (0.1.319) trixie; urgency=medium
 
   * A browser from Flathub that is removed in Terminal takes its taskbar pin
