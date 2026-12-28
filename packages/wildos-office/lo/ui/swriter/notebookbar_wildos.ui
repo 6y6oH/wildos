@@ -276,7 +276,7 @@
                                               <object class="GtkToolButton" id="Home-Font-FontHeight">
                                                 <property name="visible">True</property>
                                                 <property name="action_name">.uno:FontHeight</property>
-                                                <property name="width_request">54</property>
+                                                <property name="width_request">66</property>
                                               </object>
                                               <packing>
                                                 <property name="expand">False</property>
