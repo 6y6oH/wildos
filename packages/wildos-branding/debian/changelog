@@ -1,3 +1,11 @@
+wildos-branding (0.1.321) trixie; urgency=medium
+
+  * The names shown when pointing at taskbar items are asked to draw again
+    after they change size, so on some NVIDIA graphics cards they no longer
+    stay stretched or cut off (#652).
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 28 Dec 2026 12:30:00 +0000
+
 wildos-branding (0.1.320) trixie; urgency=medium
 
   * Win+S opens Search with the cursor in the box, ready to type, and pressing
