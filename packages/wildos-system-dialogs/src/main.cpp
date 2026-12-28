@@ -7,6 +7,7 @@
 #include "prompts.h"
 #include "security.h"
 #include "session.h"
+#include "signinnotice.h"
 #include "verifier.h"
 
 #include <QCommandLineParser>
@@ -331,6 +332,7 @@ int main(int argc, char *argv[])
         devices->watch();
         // Late enough for the desktop to be there to show it.
         QTimer::singleShot(8000, &app, [&engine, &app] {
+            new SignInNotice(&app);
             QQmlComponent component(&engine);
             component.setData("import WildOS.UI\nNetworkAddress {}", QUrl());
             if (QObject *address = component.create()) {

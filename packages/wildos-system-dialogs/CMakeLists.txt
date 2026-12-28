@@ -43,6 +43,7 @@ qt_add_qml_module(wildos-dialogs
         src/devices.cpp src/devices.h
         src/installs.cpp src/installs.h
         src/networknotice.cpp src/networknotice.h
+        src/signinnotice.cpp src/signinnotice.h
         src/firstsetup.cpp src/firstsetup.h
 )
 
@@ -125,7 +126,7 @@ install(FILES data/80wildos-package-sources DESTINATION ${CMAKE_INSTALL_FULL_SYS
 install(FILES data/org.wildos.security.desktop DESTINATION ${CMAKE_INSTALL_DATADIR}/applications)
 install(FILES data/wildos-dialogs.service DESTINATION ${CMAKE_INSTALL_PREFIX}/lib/systemd/user)
 install(FILES data/plasma-polkit-agent-wildos.conf DESTINATION ${CMAKE_INSTALL_PREFIX}/lib/systemd/user/plasma-polkit-agent.service.d RENAME wildos.conf)
-install(FILES data/powerdevil.notifyrc DESTINATION ${CMAKE_INSTALL_SYSCONFDIR}/xdg)
+install(FILES data/powerdevil.notifyrc data/networkmanagement.notifyrc DESTINATION ${CMAKE_INSTALL_SYSCONFDIR}/xdg)
 install(FILES data/wildos-updates.svg DESTINATION ${CMAKE_INSTALL_DATADIR}/icons/hicolor/scalable/apps)
 
 # Translations: i18n/<package>_<lang>.ts, compiled to .qm and loaded by
