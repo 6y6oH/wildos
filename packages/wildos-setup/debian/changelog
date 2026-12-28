@@ -1,3 +1,13 @@
+wildos-setup (0.1.18) trixie; urgency=medium
+
+  * On an encrypted PC the first account can use the disk password, checked
+    against the disk first, so one password does everything.
+  * The first account starts with its initial as its picture.
+  * Changing a password that also unlocks the disk can change both, with the
+    new one tested on the disk before the old one goes.
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 28 Dec 2026 15:30:53 +0000
+
 wildos-setup (0.1.17) trixie; urgency=medium
 
   * Picking a language in first setup no longer fails on slower PCs, which

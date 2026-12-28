@@ -64,6 +64,9 @@ PageScroll {
                 notice.show(qsTr("Saved passwords"), message, false);
             }
         }
+        function onDiskToo() {
+            bothDialog.open();
+        }
         function onFailed(what, reason) {
             if (what === "wallet" || what === "wallet-other") {
                 walletDialog.needsOther = walletDialog.needsOther || what === "wallet-other";
@@ -1002,16 +1005,17 @@ PageScroll {
         // Held while it is open: the account has a password before the
         // dialog has closed.
         property bool adding: false
+        // Every try of a disk password is slow on purpose, and this has several.
+        property bool diskToo: false
         readonly property bool ready: (adding || currentField.text.length > 0) && newField.text.length > 0
             && confirmField.text === newField.text && problem.length === 0
 
         title: adding ? qsTr("Add a password") : qsTr("Change your password")
         text: adding ? qsTr("Type the new password twice. You sign in with it from now on, and admin prompts ask for it.")
-            : Protection.status.encryption === "on"
-            ? qsTr("Type your current password, then the new one twice. The disk itself still unlocks with the password it was given when Wild OS was installed.")
             : qsTr("Type your current password, then the new one twice.")
         onAboutToShow: {
             error = "";
+            diskToo = false;
             currentField.text = "";
             newField.text = "";
             confirmField.text = "";
@@ -1070,9 +1074,11 @@ PageScroll {
         UI.Label {
             Layout.fillWidth: true
             visible: text.length > 0
-            text: passwordDialog.error.length > 0 ? passwordDialog.error : passwordDialog.problem
+            readonly property bool waiting: passwordDialog.diskToo && Users.busy === "password"
+            text: waiting ? qsTr("Testing the new password on the disk. This can take a minute.")
+                : passwordDialog.error.length > 0 ? passwordDialog.error : passwordDialog.problem
             size: 12
-            color: UI.Style.danger
+            color: waiting ? UI.Style.inkMuted : UI.Style.danger
             wrapMode: Text.Wrap
             elide: Text.ElideNone
         }
@@ -1089,6 +1095,7 @@ PageScroll {
                         return;
                     }
                     passwordDialog.error = "";
+                    passwordDialog.diskToo = false;
                     Users.changePassword(currentField.text, newField.text, hintField.text);
                 }
             },
@@ -1096,6 +1103,34 @@ PageScroll {
                 text: qsTr("Cancel")
                 enabled: Users.busy !== "password"
                 onClicked: passwordDialog.close()
+            }
+        ]
+    }
+
+    // Comes up over the dialog above once the current password turned out
+    // to open the disk as well.
+    UI.Dialog {
+        id: bothDialog
+        severity: "question"
+        keepInHistory: false
+        title: qsTr("Change the disk password too?")
+        text: qsTr("You use this password to unlock the disk when the PC starts as well. Both change to the new one. Anyone else who unlocks this PC needs it too. Your recovery key stays the same.")
+        onOpened: bothButton.forceActiveFocus(Qt.PopupFocusReason)
+
+        buttons: [
+            UI.Button {
+                id: bothButton
+                text: qsTr("Change both")
+                kind: "primary"
+                onClicked: {
+                    bothDialog.close();
+                    passwordDialog.diskToo = true;
+                    Users.changePassword(currentField.text, newField.text, hintField.text, true);
+                }
+            },
+            UI.Button {
+                text: qsTr("Cancel")
+                onClicked: bothDialog.close()
             }
         ]
     }

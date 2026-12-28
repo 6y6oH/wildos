@@ -15,7 +15,7 @@ target_link_libraries(wildos-setup-helper PRIVATE Qt6::Core Qt6::DBus Qt6::Netwo
 
 # Root, activated by the system bus: the key that opens the wallet of the
 # account that signs in automatically.
-qt_add_executable(wildos-wallet-keys src/keys.cpp src/keys.h src/walletkey.cpp src/walletkey.h)
+qt_add_executable(wildos-wallet-keys src/keys.cpp src/keys.h src/diskpassword.cpp src/diskpassword.h src/walletkey.cpp src/walletkey.h)
 target_link_libraries(wildos-wallet-keys PRIVATE Qt6::Core Qt6::DBus Qt6::Network ${PAM_LIBRARY})
 
 # Runs as the account, at the start of a session it signed in to without
@@ -27,6 +27,7 @@ set(LIBEXEC ${CMAKE_INSTALL_PREFIX}/libexec/wildos)
 install(TARGETS wildos-setup-helper wildos-setup-wallet wildos-wallet-keys RUNTIME DESTINATION ${LIBEXEC})
 install(PROGRAMS data/wildos-setup-boot data/wildos-setup-session DESTINATION ${LIBEXEC})
 install(FILES data/wildos-setup-boot.service data/wildos-setup-helper.service data/wildos-wallet-keys.service
+        data/wildos-disk-password.service
         DESTINATION ${CMAKE_INSTALL_PREFIX}/lib/systemd/system)
 install(FILES data/wildos-setup-wallet.service data/wildos-wallet-notice.service DESTINATION ${CMAKE_INSTALL_PREFIX}/lib/systemd/user)
 install(FILES data/org.wildos.Setup1.service data/org.wildos.WalletKeys1.service DESTINATION ${CMAKE_INSTALL_DATADIR}/dbus-1/system-services)

@@ -226,17 +226,16 @@ QString defaultAvatar()
 // goes where SDDM, the lock screen and Settings look first: AccountsService's
 // icons folder. The daemon is then told, so its cache knows; without it its
 // user file is written directly, as the installer did.
-void setAvatar(const QString &userName, const QString &avatar)
+void setAvatar(const QString &userName, const QByteArray &picture)
 {
-    QFile source(avatar);
-    if (avatar.isEmpty() || !source.open(QIODevice::ReadOnly)) {
+    if (picture.isEmpty()) {
         return;
     }
     const QString icons = QStringLiteral("/var/lib/AccountsService/icons");
     const QString users = QStringLiteral("/var/lib/AccountsService/users");
     const QString icon = icons + QLatin1Char('/') + userName;
     QDir().mkpath(icons);
-    if (!writeAtomically(icon, source.readAll(), 0644)) {
+    if (!writeAtomically(icon, picture, 0644)) {
         return;
     }
 
@@ -258,20 +257,80 @@ void setAvatar(const QString &userName, const QString &avatar)
     writeAtomically(users + QLatin1Char('/') + userName, "[User]\nIcon=" + QFile::encodeName(icon) + "\nSystemAccount=false\n", 0600);
 }
 
-// Only the pictures the setup page offers: Wild OS's own and the photos
-// that come with the desktop. Anything else would let the setup account
-// have root copy a file of its choosing.
-QString allowedPicture(const QString &path)
+// The person's initial, which the setup page draws and sends as a small PNG.
+// Never a path, or the setup account could have root copy a file of its
+// choosing.
+QByteArray pictureData(const QString &picture)
 {
-    const QString real = QFileInfo(path).canonicalFilePath();
-    const QStringList places = {QStringLiteral("/usr/share/wildos/"), QStringLiteral("/usr/share/plasma/avatars/photos/")};
-    for (const QString &place : places) {
-        if (real.startsWith(place) && (real.endsWith(QLatin1String(".png")) || real.endsWith(QLatin1String(".jpg")))
-            && QFileInfo(real).size() < 4 * 1024 * 1024) {
-            return real;
+    const QString drawn = QStringLiteral("data:image/png;base64,");
+    if (picture.startsWith(drawn)) {
+        const auto png = QByteArray::fromBase64Encoding(picture.mid(drawn.size()).toLatin1(), QByteArray::AbortOnBase64DecodingErrors);
+        const bool good = png && png.decoded.startsWith("\x89PNG\r\n\x1a\n") && png.decoded.size() < 256 * 1024;
+        return good ? png.decoded : QByteArray();
+    }
+    if (!picture.isEmpty()) {
+        return {};
+    }
+    QFile file(defaultAvatar());
+    return file.open(QIODevice::ReadOnly) ? file.readAll() : QByteArray();
+}
+
+// The encrypted partition the system runs from, or empty when there is
+// none: the crypttab line for the drive mounted at /, or the first line
+// when / does not name one.
+QString systemLuksDevice()
+{
+    QString root;
+    const auto mounts = readText(QStringLiteral("/proc/self/mounts")).split(QLatin1Char('\n'));
+    for (const QString &line : mounts) {
+        if (line.section(QLatin1Char(' '), 1, 1) == QLatin1String("/")) {
+            root = line.section(QLatin1Char(' '), 0, 0);
         }
     }
-    return {};
+    QString first;
+    const auto lines = readText(QStringLiteral("/etc/crypttab")).split(QLatin1Char('\n'));
+    for (const QString &raw : lines) {
+        const QString line = raw.simplified();
+        const QString source = line.section(QLatin1Char(' '), 1, 1);
+        if (line.startsWith(QLatin1Char('#')) || source.isEmpty()) {
+            continue;
+        }
+        const QString device = source.startsWith(QLatin1String("UUID=")) ? QStringLiteral("/dev/disk/by-uuid/") + source.mid(5) : source;
+        if (QStringLiteral("/dev/mapper/") + line.section(QLatin1Char(' '), 0, 0) == root) {
+            return device;
+        }
+        if (first.isEmpty()) {
+            first = device;
+        }
+    }
+    return first;
+}
+
+enum class DiskCheck { Right, Wrong, Failed };
+
+// Tries the password on the disk without opening anything. Key slot 0 is
+// the one the installer made from the disk password; the recovery key has
+// the next, and must never become somebody's sign-in password. It goes in
+// on standard input, so it is in no command line, file or log.
+DiskCheck checkDisk(const QString &password)
+{
+    const QString device = systemLuksDevice();
+    if (device.isEmpty()) {
+        return DiskCheck::Failed;
+    }
+    const Result tried = run(QStringLiteral("cryptsetup"),
+                             {QStringLiteral("open"), QStringLiteral("--test-passphrase"), QStringLiteral("--batch-mode"), QStringLiteral("--key-slot=0"),
+                              QStringLiteral("--key-file=-"), device},
+                             password.toUtf8());
+    if (tried.code == 0) {
+        return DiskCheck::Right;
+    }
+    // 2 is cryptsetup's "no key available with this passphrase".
+    if (tried.code == 2) {
+        return DiskCheck::Wrong;
+    }
+    qWarning("could not check the disk password: %s", qPrintable(tried.error));
+    return DiskCheck::Failed;
 }
 
 // Shown by the sign-in screen after a wrong password, from AccountsService.
@@ -477,6 +536,51 @@ QString SetupService::CreateAccount(const QString &realName, const QString &pass
     return makeAccount(realName, password, hostname, autoLogin, hint, picture);
 }
 
+// Checked again here rather than trusting the page's earlier answer: an
+// account whose password is not the disk's would leave the person with a
+// second password they never chose.
+QString SetupService::CreateAccountWithDiskPassword(const QString &realName, const QString &password, const QString &hostname, const QString &picture)
+{
+    if (!mayCheckDisk()) {
+        return {};
+    }
+    switch (password.isEmpty() || password.size() > 4096 ? DiskCheck::Wrong : checkDisk(password)) {
+    case DiskCheck::Right:
+        return makeAccount(realName, password, hostname, true, QString(), picture);
+    case DiskCheck::Wrong:
+        refuse(QStringLiteral("WrongDiskPassword"), QStringLiteral("That is not the disk password."));
+        return {};
+    case DiskCheck::Failed:
+        break;
+    }
+    refuse(QStringLiteral("DiskCheckFailed"), QStringLiteral("Wild OS could not check the disk password. Turn off one password for everything to choose a separate one."));
+    return {};
+}
+
+bool SetupService::CheckDiskPassword(const QString &password)
+{
+    if (!mayCheckDisk() || password.isEmpty() || password.size() > 4096) {
+        return false;
+    }
+    const DiskCheck result = checkDisk(password);
+    if (result == DiskCheck::Failed) {
+        return refuse(QStringLiteral("DiskCheckFailed"), QStringLiteral("Wild OS could not check the disk password. Turn off one password for everything to choose a separate one."));
+    }
+    return result == DiskCheck::Right;
+}
+
+bool SetupService::mayCheckDisk()
+{
+    touch();
+    if (m_finishing || !QFile::exists(marker)) {
+        return refuse(QStringLiteral("Finished"), QStringLiteral("Setup has already finished."));
+    }
+    if (!authorised(QStringLiteral("org.wildos.setup.create-account"))) {
+        return refuse(QStringLiteral("NotAllowed"), QStringLiteral("Only the setup screen can check the disk password."));
+    }
+    return true;
+}
+
 QString SetupService::CreateAccountWithoutPassword(const QString &realName, const QString &hostname, bool autoLogin, const QString &picture)
 {
     return makeAccount(realName, QString(), hostname, autoLogin, QString(), picture);
@@ -511,7 +615,7 @@ QString SetupService::makeAccount(const QString &realName, const QString &passwo
         refuse(QStringLiteral("InvalidHint"), QStringLiteral("The hint can't contain the password itself."));
         return {};
     }
-    const QString avatar = picture.isEmpty() ? defaultAvatar() : allowedPicture(picture);
+    const QByteArray avatar = pictureData(picture);
     if (avatar.isEmpty() && !picture.isEmpty()) {
         refuse(QStringLiteral("InvalidPicture"), QStringLiteral("That picture can't be used."));
         return {};

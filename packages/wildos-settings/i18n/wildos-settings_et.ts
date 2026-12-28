@@ -20919,10 +20919,6 @@
             <translation>Muuda oma parooli</translation>
         </message>
         <message>
-            <source>Type your current password, then the new one twice. The disk itself still unlocks with the password it was given when Wild OS was installed.</source>
-            <translation>Tipi oma praegune parool ja seejärel uus kaks korda. Ketas ise avatakse ikka parooliga, mis sellele Wild OS-i installimisel anti.</translation>
-        </message>
-        <message>
             <source>Type your current password, then the new one twice.</source>
             <translation>Tipi oma praegune parool ja seejärel uus kaks korda.</translation>
         </message>
@@ -21077,6 +21073,22 @@
         <message>
             <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
             <translation>Sisestage uus parool kaks korda. Edaspidi logite sellega sisse ja seda küsivad ka administraatori päringud.</translation>
+        </message>
+        <message>
+            <source>Testing the new password on the disk. This can take a minute.</source>
+            <translation>Uut parooli proovitakse kettal. Selleks võib kuluda minut.</translation>
+        </message>
+        <message>
+            <source>Change the disk password too?</source>
+            <translation>Kas muuta ka kettaparooli?</translation>
+        </message>
+        <message>
+            <source>You use this password to unlock the disk when the PC starts as well. Both change to the new one. Anyone else who unlocks this PC needs it too. Your recovery key stays the same.</source>
+            <translation>Selle parooliga avad arvuti käivitumisel ka ketta. Mõlemad muutuvad uueks. Seda vajavad ka kõik teised, kes selle arvuti avavad. Sinu taastevõti jääb samaks.</translation>
+        </message>
+        <message>
+            <source>Change both</source>
+            <translation>Muuda mõlemad</translation>
         </message>
     </context>
     <context>
@@ -24935,6 +24947,22 @@
         <message>
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>Salvestatud paroolid kasutavad endiselt parooli. Sisestage see ja edaspidi avanevad need ilma selleta.</translation>
+        </message>
+        <message>
+            <source>Nothing was changed, because the disk could not take the new password. Your current password still unlocks the disk and signs you in.</source>
+            <translation>Midagi ei muudetud, sest kettale ei saanud uut parooli määrata. Sinu praegune parool avab endiselt ketta ja logib sind sisse.</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Wild OS could not check whether this password unlocks the disk too.</source>
+            <translation>Midagi ei muudetud. Wild OS ei saanud kontrollida, kas see parool avab ka ketta.</translation>
+        </message>
+        <message>
+            <source>Your new password unlocks the disk and signs you in. The old one still unlocks the disk too, because it could not be removed. Wild OS tries again when the PC restarts.</source>
+            <translation>Sinu uus parool avab ketta ja logib sind sisse. Ka vana avab endiselt ketta, sest seda ei saanud eemaldada. Wild OS proovib uuesti, kui arvuti taaskäivitub.</translation>
+        </message>
+        <message>
+            <source>Your new password unlocks the disk and signs you in.</source>
+            <translation>Sinu uus parool avab ketta ja logib sind sisse.</translation>
         </message>
     </context>
     <context>

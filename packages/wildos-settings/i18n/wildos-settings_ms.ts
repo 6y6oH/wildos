@@ -20904,10 +20904,6 @@
             <translation>Tukar kata laluan anda</translation>
         </message>
         <message>
-            <source>Type your current password, then the new one twice. The disk itself still unlocks with the password it was given when Wild OS was installed.</source>
-            <translation>Taip kata laluan semasa anda, kemudian yang baharu dua kali. Cakera itu sendiri masih dibuka kuncinya dengan kata laluan yang diberikan semasa Wild OS dipasang.</translation>
-        </message>
-        <message>
             <source>Type your current password, then the new one twice.</source>
             <translation>Taip kata laluan semasa anda, kemudian yang baharu dua kali.</translation>
         </message>
@@ -21062,6 +21058,22 @@
         <message>
             <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
             <translation>Taipkan kata laluan baharu dua kali. Mulai sekarang anda mendaftar masuk dengannya, dan gesaan pentadbir akan memintanya.</translation>
+        </message>
+        <message>
+            <source>Testing the new password on the disk. This can take a minute.</source>
+            <translation>Menguji kata laluan baharu pada cakera. Ini mungkin mengambil masa seminit.</translation>
+        </message>
+        <message>
+            <source>Change the disk password too?</source>
+            <translation>Ubah kata laluan cakera juga?</translation>
+        </message>
+        <message>
+            <source>You use this password to unlock the disk when the PC starts as well. Both change to the new one. Anyone else who unlocks this PC needs it too. Your recovery key stays the same.</source>
+            <translation>Anda juga menggunakan kata laluan ini untuk membuka kunci cakera apabila PC bermula. Kedua-duanya bertukar kepada yang baharu. Sesiapa lain yang membuka kunci PC ini juga memerlukannya. Kunci pemulihan anda kekal sama.</translation>
+        </message>
+        <message>
+            <source>Change both</source>
+            <translation>Ubah kedua-duanya</translation>
         </message>
     </context>
     <context>
@@ -24919,6 +24931,22 @@
         <message>
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>Kata laluan tersimpan anda masih menggunakan kata laluan. Taipkannya, dan semuanya akan terbuka tanpanya.</translation>
+        </message>
+        <message>
+            <source>Nothing was changed, because the disk could not take the new password. Your current password still unlocks the disk and signs you in.</source>
+            <translation>Tiada apa-apa yang diubah, kerana cakera tidak dapat menerima kata laluan baharu. Kata laluan semasa anda masih membuka kunci cakera dan mendaftar masuk anda.</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Wild OS could not check whether this password unlocks the disk too.</source>
+            <translation>Tiada apa-apa yang diubah. Wild OS tidak dapat menyemak sama ada kata laluan ini turut membuka kunci cakera.</translation>
+        </message>
+        <message>
+            <source>Your new password unlocks the disk and signs you in. The old one still unlocks the disk too, because it could not be removed. Wild OS tries again when the PC restarts.</source>
+            <translation>Kata laluan baharu anda membuka kunci cakera dan mendaftar masuk anda. Kata laluan lama juga masih membuka kunci cakera, kerana ia tidak dapat dialih keluar. Wild OS akan mencuba lagi apabila PC dimulakan semula.</translation>
+        </message>
+        <message>
+            <source>Your new password unlocks the disk and signs you in.</source>
+            <translation>Kata laluan baharu anda membuka kunci cakera dan mendaftar masuk anda.</translation>
         </message>
     </context>
     <context>

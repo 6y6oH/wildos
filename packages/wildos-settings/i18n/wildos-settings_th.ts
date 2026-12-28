@@ -20904,10 +20904,6 @@
             <translation>เปลี่ยนรหัสผ่านของคุณ</translation>
         </message>
         <message>
-            <source>Type your current password, then the new one twice. The disk itself still unlocks with the password it was given when Wild OS was installed.</source>
-            <translation>พิมพ์รหัสผ่านปัจจุบัน แล้วพิมพ์รหัสผ่านใหม่สองครั้ง ตัวดิสก์เองยังปลดล็อกด้วยรหัสผ่านที่ตั้งไว้ตอนติดตั้ง Wild OS</translation>
-        </message>
-        <message>
             <source>Type your current password, then the new one twice.</source>
             <translation>พิมพ์รหัสผ่านปัจจุบัน แล้วพิมพ์รหัสผ่านใหม่สองครั้ง</translation>
         </message>
@@ -21062,6 +21058,22 @@
         <message>
             <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
             <translation>พิมพ์รหัสผ่านใหม่สองครั้ง ต่อจากนี้คุณจะลงชื่อเข้าใช้ด้วยรหัสผ่านนี้ และพร้อมท์ผู้ดูแลระบบจะถามหา</translation>
+        </message>
+        <message>
+            <source>Testing the new password on the disk. This can take a minute.</source>
+            <translation>กำลังทดสอบรหัสผ่านใหม่กับดิสก์ อาจใช้เวลาหนึ่งนาที</translation>
+        </message>
+        <message>
+            <source>Change the disk password too?</source>
+            <translation>เปลี่ยนรหัสผ่านดิสก์ด้วยหรือไม่</translation>
+        </message>
+        <message>
+            <source>You use this password to unlock the disk when the PC starts as well. Both change to the new one. Anyone else who unlocks this PC needs it too. Your recovery key stays the same.</source>
+            <translation>คุณใช้รหัสผ่านนี้ปลดล็อกดิสก์เมื่อพีซีเริ่มทำงานด้วย ทั้งสองจะเปลี่ยนเป็นรหัสผ่านใหม่ คนอื่นที่ปลดล็อกพีซีเครื่องนี้ก็ต้องใช้รหัสผ่านใหม่เช่นกัน คีย์การกู้คืนของคุณยังคงเดิม</translation>
+        </message>
+        <message>
+            <source>Change both</source>
+            <translation>เปลี่ยนทั้งสอง</translation>
         </message>
     </context>
     <context>
@@ -24919,6 +24931,22 @@
         <message>
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>รหัสผ่านที่บันทึกไว้ยังใช้รหัสผ่านอยู่ พิมพ์รหัสผ่านนั้น แล้วจะเปิดได้โดยไม่ต้องใช้รหัสผ่าน</translation>
+        </message>
+        <message>
+            <source>Nothing was changed, because the disk could not take the new password. Your current password still unlocks the disk and signs you in.</source>
+            <translation>ไม่มีอะไรเปลี่ยนแปลง เนื่องจากดิสก์รับรหัสผ่านใหม่ไม่ได้ รหัสผ่านปัจจุบันของคุณยังใช้ปลดล็อกดิสก์และลงชื่อเข้าใช้ได้</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Wild OS could not check whether this password unlocks the disk too.</source>
+            <translation>ไม่มีอะไรเปลี่ยนแปลง Wild OS ตรวจสอบไม่ได้ว่ารหัสผ่านนี้ใช้ปลดล็อกดิสก์ด้วยหรือไม่</translation>
+        </message>
+        <message>
+            <source>Your new password unlocks the disk and signs you in. The old one still unlocks the disk too, because it could not be removed. Wild OS tries again when the PC restarts.</source>
+            <translation>รหัสผ่านใหม่ของคุณใช้ปลดล็อกดิสก์และลงชื่อเข้าใช้ได้ รหัสผ่านเก่ายังปลดล็อกดิสก์ได้ด้วย เนื่องจากลบออกไม่ได้ Wild OS จะลองอีกครั้งเมื่อพีซีเริ่มระบบใหม่</translation>
+        </message>
+        <message>
+            <source>Your new password unlocks the disk and signs you in.</source>
+            <translation>รหัสผ่านใหม่ของคุณใช้ปลดล็อกดิสก์และลงชื่อเข้าใช้ได้</translation>
         </message>
     </context>
     <context>

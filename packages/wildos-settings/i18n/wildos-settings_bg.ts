@@ -20919,10 +20919,6 @@
             <translation>Промяна на паролата</translation>
         </message>
         <message>
-            <source>Type your current password, then the new one twice. The disk itself still unlocks with the password it was given when Wild OS was installed.</source>
-            <translation>Въведете текущата си парола, после новата два пъти. Самият диск продължава да се отключва с паролата, зададена при инсталирането на Wild OS.</translation>
-        </message>
-        <message>
             <source>Type your current password, then the new one twice.</source>
             <translation>Въведете текущата си парола, после новата два пъти.</translation>
         </message>
@@ -21077,6 +21073,22 @@
         <message>
             <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
             <translation>Въведете новата парола два пъти. Отсега нататък влизате с нея и запитванията за администратор ще я искат.</translation>
+        </message>
+        <message>
+            <source>Testing the new password on the disk. This can take a minute.</source>
+            <translation>Новата парола се проверява на диска. Това може да отнеме минута.</translation>
+        </message>
+        <message>
+            <source>Change the disk password too?</source>
+            <translation>Да се смени ли и паролата на диска?</translation>
+        </message>
+        <message>
+            <source>You use this password to unlock the disk when the PC starts as well. Both change to the new one. Anyone else who unlocks this PC needs it too. Your recovery key stays the same.</source>
+            <translation>С тази парола отключвате и диска, когато компютърът се стартира. И двете се сменят с новата. Тя ще трябва и на всеки друг, който отключва този компютър. Ключът ви за възстановяване остава същият.</translation>
+        </message>
+        <message>
+            <source>Change both</source>
+            <translation>Смяна и на двете</translation>
         </message>
     </context>
     <context>
@@ -24935,6 +24947,22 @@
         <message>
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>Запазените ви пароли все още използват парола. Въведете я и те ще се отварят без нея.</translation>
+        </message>
+        <message>
+            <source>Nothing was changed, because the disk could not take the new password. Your current password still unlocks the disk and signs you in.</source>
+            <translation>Нищо не е променено, защото дискът не можа да приеме новата парола. Текущата ви парола все още отключва диска и служи за влизане.</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Wild OS could not check whether this password unlocks the disk too.</source>
+            <translation>Нищо не е променено. Wild OS не можа да провери дали тази парола отключва и диска.</translation>
+        </message>
+        <message>
+            <source>Your new password unlocks the disk and signs you in. The old one still unlocks the disk too, because it could not be removed. Wild OS tries again when the PC restarts.</source>
+            <translation>Новата ви парола отключва диска и служи за влизане. Старата също все още отключва диска, защото не можа да бъде премахната. Wild OS ще опита отново, когато компютърът се рестартира.</translation>
+        </message>
+        <message>
+            <source>Your new password unlocks the disk and signs you in.</source>
+            <translation>Новата ви парола отключва диска и служи за влизане.</translation>
         </message>
     </context>
     <context>

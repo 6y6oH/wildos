@@ -64,6 +64,17 @@ public Q_SLOTS:
      * text for it. */
     void ChangePassword(const QString &current, const QString &next);
 
+    /* Whether the caller's own password, checked with PAM first, also opens
+     * the encrypted disk. Fails with WrongPassword, or with OtherPassword
+     * when the disk has one of its own. */
+    void OpensDisk(const QString &password);
+
+    /* ChangePassword and the disk password with it, for people who use one
+     * for both (diskpassword.h). Fails as ChangePassword does, with
+     * DiskRefused when nothing changed because the disk could not, and with
+     * OldKeyLeft when both changed but the old one still opens the disk. */
+    void ChangePasswordAndDisk(const QString &current, const QString &next);
+
     /* Takes the password off the caller's own account, after checking it
      * with PAM: a blank password, as passwd --delete leaves. A locked
      * account stays locked. Settings warns the person first. Forgets the
@@ -72,6 +83,7 @@ public Q_SLOTS:
     void RemovePassword(const QString &current);
 
 private:
+    void change(const QString &command, const QString &current, const QString &next);
     void runAsRoot(const QString &command, uint uid, QByteArray input, const QString &failure);
     bool refuse(const QString &name, const QString &sentence);
     bool callerUid(uint *uid);

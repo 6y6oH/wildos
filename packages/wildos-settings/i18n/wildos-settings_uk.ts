@@ -20934,10 +20934,6 @@
             <translation>Змінити пароль</translation>
         </message>
         <message>
-            <source>Type your current password, then the new one twice. The disk itself still unlocks with the password it was given when Wild OS was installed.</source>
-            <translation>Введіть поточний пароль, а потім новий двічі. Сам диск, як і раніше, розблокується паролем, указаним під час встановлення Wild OS.</translation>
-        </message>
-        <message>
             <source>Type your current password, then the new one twice.</source>
             <translation>Введіть поточний пароль, а потім новий двічі.</translation>
         </message>
@@ -21092,6 +21088,22 @@
         <message>
             <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
             <translation>Введіть новий пароль двічі. Відтепер ви входитимете з ним, і його вимагатимуть запити адміністратора.</translation>
+        </message>
+        <message>
+            <source>Testing the new password on the disk. This can take a minute.</source>
+            <translation>Перевірка нового пароля на диску. Це може тривати хвилину.</translation>
+        </message>
+        <message>
+            <source>Change the disk password too?</source>
+            <translation>Змінити й пароль диска?</translation>
+        </message>
+        <message>
+            <source>You use this password to unlock the disk when the PC starts as well. Both change to the new one. Anyone else who unlocks this PC needs it too. Your recovery key stays the same.</source>
+            <translation>Цим паролем ви також розблоковуєте диск під час запуску комп'ютера. Обидва паролі зміняться на новий. Він знадобиться й усім іншим, хто розблоковує цей комп'ютер. Ключ відновлення залишиться той самий.</translation>
+        </message>
+        <message>
+            <source>Change both</source>
+            <translation>Змінити обидва</translation>
         </message>
     </context>
     <context>
@@ -24951,6 +24963,22 @@
         <message>
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>Збережені паролі досі використовують пароль. Введіть його, і вони відкриватимуться без нього.</translation>
+        </message>
+        <message>
+            <source>Nothing was changed, because the disk could not take the new password. Your current password still unlocks the disk and signs you in.</source>
+            <translation>Нічого не змінено, бо диск не зміг прийняти новий пароль. Поточний пароль, як і раніше, розблоковує диск і служить для входу.</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Wild OS could not check whether this password unlocks the disk too.</source>
+            <translation>Нічого не змінено. Wild OS не вдалося перевірити, чи цей пароль розблоковує також диск.</translation>
+        </message>
+        <message>
+            <source>Your new password unlocks the disk and signs you in. The old one still unlocks the disk too, because it could not be removed. Wild OS tries again when the PC restarts.</source>
+            <translation>Новий пароль розблоковує диск і служить для входу. Старий теж досі розблоковує диск, бо його не вдалося видалити. Wild OS спробує ще раз, коли комп'ютер перезавантажиться.</translation>
+        </message>
+        <message>
+            <source>Your new password unlocks the disk and signs you in.</source>
+            <translation>Новий пароль розблоковує диск і служить для входу.</translation>
         </message>
     </context>
     <context>

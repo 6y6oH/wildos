@@ -20919,10 +20919,6 @@
             <translation>Ändra ditt lösenord</translation>
         </message>
         <message>
-            <source>Type your current password, then the new one twice. The disk itself still unlocks with the password it was given when Wild OS was installed.</source>
-            <translation>Skriv ditt nuvarande lösenord och sedan det nya två gånger. Själva disken låses fortfarande upp med lösenordet den fick när Wild OS installerades.</translation>
-        </message>
-        <message>
             <source>Type your current password, then the new one twice.</source>
             <translation>Skriv ditt nuvarande lösenord och sedan det nya två gånger.</translation>
         </message>
@@ -21077,6 +21073,22 @@
         <message>
             <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
             <translation>Skriv det nya lösenordet två gånger. Du loggar in med det från och med nu, och administratörsfrågor ber om det.</translation>
+        </message>
+        <message>
+            <source>Testing the new password on the disk. This can take a minute.</source>
+            <translation>Testar det nya lösenordet på disken. Det kan ta en minut.</translation>
+        </message>
+        <message>
+            <source>Change the disk password too?</source>
+            <translation>Vill du ändra disklösenordet också?</translation>
+        </message>
+        <message>
+            <source>You use this password to unlock the disk when the PC starts as well. Both change to the new one. Anyone else who unlocks this PC needs it too. Your recovery key stays the same.</source>
+            <translation>Du använder även det här lösenordet för att låsa upp disken när datorn startar. Båda ändras till det nya. Alla andra som låser upp den här datorn behöver det också. Din återställningsnyckel förblir densamma.</translation>
+        </message>
+        <message>
+            <source>Change both</source>
+            <translation>Ändra båda</translation>
         </message>
     </context>
     <context>
@@ -24935,6 +24947,22 @@
         <message>
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>Dina sparade lösenord använder fortfarande ett lösenord. Skriv det så öppnas de utan.</translation>
+        </message>
+        <message>
+            <source>Nothing was changed, because the disk could not take the new password. Your current password still unlocks the disk and signs you in.</source>
+            <translation>Ingenting har ändrats, eftersom disken inte kunde ta emot det nya lösenordet. Ditt nuvarande lösenord låser fortfarande upp disken och loggar in dig.</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Wild OS could not check whether this password unlocks the disk too.</source>
+            <translation>Ingenting har ändrats. Wild OS kunde inte kontrollera om det här lösenordet också låser upp disken.</translation>
+        </message>
+        <message>
+            <source>Your new password unlocks the disk and signs you in. The old one still unlocks the disk too, because it could not be removed. Wild OS tries again when the PC restarts.</source>
+            <translation>Ditt nya lösenord låser upp disken och loggar in dig. Det gamla låser också fortfarande upp disken, eftersom det inte gick att ta bort. Wild OS försöker igen när datorn startas om.</translation>
+        </message>
+        <message>
+            <source>Your new password unlocks the disk and signs you in.</source>
+            <translation>Ditt nya lösenord låser upp disken och loggar in dig.</translation>
         </message>
     </context>
     <context>

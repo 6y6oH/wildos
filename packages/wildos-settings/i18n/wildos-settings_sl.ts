@@ -20949,10 +20949,6 @@
             <translation>Spremenite geslo</translation>
         </message>
         <message>
-            <source>Type your current password, then the new one twice. The disk itself still unlocks with the password it was given when Wild OS was installed.</source>
-            <translation>Vpišite trenutno geslo, nato novo dvakrat. Disk se še vedno odklene z geslom, ki mu je bilo dano ob namestitvi sistema Wild OS.</translation>
-        </message>
-        <message>
             <source>Type your current password, then the new one twice.</source>
             <translation>Vpišite trenutno geslo, nato novo dvakrat.</translation>
         </message>
@@ -21107,6 +21103,22 @@
         <message>
             <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
             <translation>Dvakrat vnesite novo geslo. Odslej se prijavljate z njim, zahtevala pa ga bodo tudi skrbniška vprašanja.</translation>
+        </message>
+        <message>
+            <source>Testing the new password on the disk. This can take a minute.</source>
+            <translation>Preizkušanje novega gesla na disku. To lahko traja minuto.</translation>
+        </message>
+        <message>
+            <source>Change the disk password too?</source>
+            <translation>Želite spremeniti tudi geslo diska?</translation>
+        </message>
+        <message>
+            <source>You use this password to unlock the disk when the PC starts as well. Both change to the new one. Anyone else who unlocks this PC needs it too. Your recovery key stays the same.</source>
+            <translation>S tem geslom ob zagonu računalnika odklenete tudi disk. Obe se spremenita v novo. Potreboval ga bo tudi vsak drug, ki odklepa ta računalnik. Vaš obnovitveni ključ ostane enak.</translation>
+        </message>
+        <message>
+            <source>Change both</source>
+            <translation>Spremeni obe</translation>
         </message>
     </context>
     <context>
@@ -24967,6 +24979,22 @@
         <message>
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>Shranjena gesla še vedno uporabljajo geslo. Vnesite ga in odpirala se bodo brez njega.</translation>
+        </message>
+        <message>
+            <source>Nothing was changed, because the disk could not take the new password. Your current password still unlocks the disk and signs you in.</source>
+            <translation>Nič ni bilo spremenjeno, ker na disku ni bilo mogoče nastaviti novega gesla. Vaše trenutno geslo še vedno odklene disk in vas prijavi.</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Wild OS could not check whether this password unlocks the disk too.</source>
+            <translation>Nič ni bilo spremenjeno. Wild OS ni mogel preveriti, ali to geslo odklene tudi disk.</translation>
+        </message>
+        <message>
+            <source>Your new password unlocks the disk and signs you in. The old one still unlocks the disk too, because it could not be removed. Wild OS tries again when the PC restarts.</source>
+            <translation>Vaše novo geslo odklene disk in vas prijavi. Tudi staro geslo še vedno odklene disk, ker ga ni bilo mogoče odstraniti. Wild OS poskusi znova ob ponovnem zagonu računalnika.</translation>
+        </message>
+        <message>
+            <source>Your new password unlocks the disk and signs you in.</source>
+            <translation>Vaše novo geslo odklene disk in vas prijavi.</translation>
         </message>
     </context>
     <context>

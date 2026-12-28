@@ -20904,10 +20904,6 @@
             <translation>Ubah kata sandi Anda</translation>
         </message>
         <message>
-            <source>Type your current password, then the new one twice. The disk itself still unlocks with the password it was given when Wild OS was installed.</source>
-            <translation>Ketik kata sandi Anda saat ini, lalu yang baru dua kali. Disk itu sendiri tetap terbuka dengan kata sandi yang diberikan saat Wild OS diinstal.</translation>
-        </message>
-        <message>
             <source>Type your current password, then the new one twice.</source>
             <translation>Ketik kata sandi Anda saat ini, lalu yang baru dua kali.</translation>
         </message>
@@ -21062,6 +21058,22 @@
         <message>
             <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
             <translation>Ketik kata sandi baru dua kali. Mulai sekarang Anda masuk dengannya, dan permintaan admin akan memintanya.</translation>
+        </message>
+        <message>
+            <source>Testing the new password on the disk. This can take a minute.</source>
+            <translation>Menguji kata sandi baru pada disk. Ini dapat memerlukan waktu satu menit.</translation>
+        </message>
+        <message>
+            <source>Change the disk password too?</source>
+            <translation>Ubah kata sandi disk juga?</translation>
+        </message>
+        <message>
+            <source>You use this password to unlock the disk when the PC starts as well. Both change to the new one. Anyone else who unlocks this PC needs it too. Your recovery key stays the same.</source>
+            <translation>Anda juga menggunakan kata sandi ini untuk membuka kunci disk saat PC dimulai. Keduanya berubah menjadi yang baru. Orang lain yang membuka kunci PC ini juga memerlukannya. Kunci pemulihan Anda tetap sama.</translation>
+        </message>
+        <message>
+            <source>Change both</source>
+            <translation>Ubah keduanya</translation>
         </message>
     </context>
     <context>
@@ -24919,6 +24931,22 @@
         <message>
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>Kata sandi tersimpan Anda masih menggunakan kata sandi. Ketik kata sandi itu, dan semuanya akan terbuka tanpanya.</translation>
+        </message>
+        <message>
+            <source>Nothing was changed, because the disk could not take the new password. Your current password still unlocks the disk and signs you in.</source>
+            <translation>Tidak ada yang diubah, karena disk tidak dapat menerima kata sandi baru. Kata sandi Anda saat ini masih membuka kunci disk dan memasukkan Anda ke akun.</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Wild OS could not check whether this password unlocks the disk too.</source>
+            <translation>Tidak ada yang diubah. Wild OS tidak dapat memeriksa apakah kata sandi ini juga membuka kunci disk.</translation>
+        </message>
+        <message>
+            <source>Your new password unlocks the disk and signs you in. The old one still unlocks the disk too, because it could not be removed. Wild OS tries again when the PC restarts.</source>
+            <translation>Kata sandi baru Anda membuka kunci disk dan memasukkan Anda ke akun. Kata sandi lama juga masih membuka kunci disk, karena tidak dapat dihapus. Wild OS mencoba lagi saat PC dimulai ulang.</translation>
+        </message>
+        <message>
+            <source>Your new password unlocks the disk and signs you in.</source>
+            <translation>Kata sandi baru Anda membuka kunci disk dan memasukkan Anda ke akun.</translation>
         </message>
     </context>
     <context>

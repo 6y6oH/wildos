@@ -20904,10 +20904,6 @@
             <translation>Parolanızı değiştirin</translation>
         </message>
         <message>
-            <source>Type your current password, then the new one twice. The disk itself still unlocks with the password it was given when Wild OS was installed.</source>
-            <translation>Geçerli parolanızı, ardından yeni parolayı iki kez yazın. Diskin kendisi hâlâ Wild OS yüklenirken verilen parolayla açılır.</translation>
-        </message>
-        <message>
             <source>Type your current password, then the new one twice.</source>
             <translation>Geçerli parolanızı, ardından yeni parolayı iki kez yazın.</translation>
         </message>
@@ -21062,6 +21058,22 @@
         <message>
             <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
             <translation>Yeni parolayı iki kez yazın. Bundan sonra onunla oturum açarsınız ve yönetici istemleri de onu ister.</translation>
+        </message>
+        <message>
+            <source>Testing the new password on the disk. This can take a minute.</source>
+            <translation>Yeni parola diskte deneniyor. Bu bir dakika sürebilir.</translation>
+        </message>
+        <message>
+            <source>Change the disk password too?</source>
+            <translation>Disk parolası da değiştirilsin mi?</translation>
+        </message>
+        <message>
+            <source>You use this password to unlock the disk when the PC starts as well. Both change to the new one. Anyone else who unlocks this PC needs it too. Your recovery key stays the same.</source>
+            <translation>Bilgisayar başlarken diskin kilidini açmak için de bu parolayı kullanıyorsunuz. İkisi de yeni parolayla değiştirilir. Bu bilgisayarın kilidini açan diğer kişilere de yeni parola gerekir. Kurtarma anahtarınız aynı kalır.</translation>
+        </message>
+        <message>
+            <source>Change both</source>
+            <translation>İkisini de değiştir</translation>
         </message>
     </context>
     <context>
@@ -24919,6 +24931,22 @@
         <message>
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>Kayıtlı parolalarınız hâlâ bir parola kullanıyor. Yazın, bundan sonra parolasız açılırlar.</translation>
+        </message>
+        <message>
+            <source>Nothing was changed, because the disk could not take the new password. Your current password still unlocks the disk and signs you in.</source>
+            <translation>Disk yeni parolayı kabul edemediği için hiçbir şey değiştirilmedi. Geçerli parolanız hâlâ diskin kilidini ve oturumunuzu açar.</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Wild OS could not check whether this password unlocks the disk too.</source>
+            <translation>Hiçbir şey değiştirilmedi. Wild OS, bu parolanın diskin kilidini de açıp açmadığını denetleyemedi.</translation>
+        </message>
+        <message>
+            <source>Your new password unlocks the disk and signs you in. The old one still unlocks the disk too, because it could not be removed. Wild OS tries again when the PC restarts.</source>
+            <translation>Yeni parolanız diskin kilidini ve oturumunuzu açar. Eski parola kaldırılamadığı için o da hâlâ diskin kilidini açar. Bilgisayar yeniden başladığında Wild OS yeniden dener.</translation>
+        </message>
+        <message>
+            <source>Your new password unlocks the disk and signs you in.</source>
+            <translation>Yeni parolanız diskin kilidini ve oturumunuzu açar.</translation>
         </message>
     </context>
     <context>

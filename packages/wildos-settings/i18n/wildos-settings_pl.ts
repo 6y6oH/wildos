@@ -20934,10 +20934,6 @@
             <translation>Zmień hasło</translation>
         </message>
         <message>
-            <source>Type your current password, then the new one twice. The disk itself still unlocks with the password it was given when Wild OS was installed.</source>
-            <translation>Wpisz obecne hasło, a następnie dwa razy nowe. Sam dysk nadal odblokowuje się hasłem podanym podczas instalacji Wild OS.</translation>
-        </message>
-        <message>
             <source>Type your current password, then the new one twice.</source>
             <translation>Wpisz obecne hasło, a następnie dwa razy nowe.</translation>
         </message>
@@ -21092,6 +21088,22 @@
         <message>
             <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
             <translation>Wpisz nowe hasło dwa razy. Od teraz będzie używane do logowania, a monity administratora będą o nie prosić.</translation>
+        </message>
+        <message>
+            <source>Testing the new password on the disk. This can take a minute.</source>
+            <translation>Sprawdzanie nowego hasła na dysku. Może to potrwać minutę.</translation>
+        </message>
+        <message>
+            <source>Change the disk password too?</source>
+            <translation>Zmienić też hasło do dysku?</translation>
+        </message>
+        <message>
+            <source>You use this password to unlock the disk when the PC starts as well. Both change to the new one. Anyone else who unlocks this PC needs it too. Your recovery key stays the same.</source>
+            <translation>Tym hasłem odblokowujesz też dysk przy uruchamianiu komputera. Oba zmienią się na nowe. Każda inna osoba, która odblokowuje ten komputer, też będzie go potrzebować. Klucz odzyskiwania pozostanie bez zmian.</translation>
+        </message>
+        <message>
+            <source>Change both</source>
+            <translation>Zmień oba</translation>
         </message>
     </context>
     <context>
@@ -24951,6 +24963,22 @@
         <message>
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>Zapisane hasła nadal używają hasła. Wpisz je, a będą otwierać się bez niego.</translation>
+        </message>
+        <message>
+            <source>Nothing was changed, because the disk could not take the new password. Your current password still unlocks the disk and signs you in.</source>
+            <translation>Nic nie zostało zmienione, ponieważ nie udało się ustawić nowego hasła na dysku. Obecne hasło nadal odblokowuje dysk i loguje Cię.</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Wild OS could not check whether this password unlocks the disk too.</source>
+            <translation>Nic nie zostało zmienione. Wild OS nie zdołał sprawdzić, czy to hasło odblokowuje też dysk.</translation>
+        </message>
+        <message>
+            <source>Your new password unlocks the disk and signs you in. The old one still unlocks the disk too, because it could not be removed. Wild OS tries again when the PC restarts.</source>
+            <translation>Nowe hasło odblokowuje dysk i loguje Cię. Stare też nadal odblokowuje dysk, ponieważ nie udało się go usunąć. Wild OS spróbuje ponownie, gdy komputer uruchomi się ponownie.</translation>
+        </message>
+        <message>
+            <source>Your new password unlocks the disk and signs you in.</source>
+            <translation>Nowe hasło odblokowuje dysk i loguje Cię.</translation>
         </message>
     </context>
     <context>

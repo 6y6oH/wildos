@@ -20919,10 +20919,6 @@
             <translation>Je wachtwoord wijzigen</translation>
         </message>
         <message>
-            <source>Type your current password, then the new one twice. The disk itself still unlocks with the password it was given when Wild OS was installed.</source>
-            <translation>Typ je huidige wachtwoord en daarna twee keer het nieuwe. De schijf zelf wordt nog steeds ontgrendeld met het wachtwoord dat is opgegeven toen Wild OS werd geïnstalleerd.</translation>
-        </message>
-        <message>
             <source>Type your current password, then the new one twice.</source>
             <translation>Typ je huidige wachtwoord en daarna twee keer het nieuwe.</translation>
         </message>
@@ -21077,6 +21073,22 @@
         <message>
             <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
             <translation>Typ het nieuwe wachtwoord twee keer. Je meldt je er voortaan mee aan, en beheerdersvragen vragen erom.</translation>
+        </message>
+        <message>
+            <source>Testing the new password on the disk. This can take a minute.</source>
+            <translation>Het nieuwe wachtwoord wordt getest op de schijf. Dit kan een minuut duren.</translation>
+        </message>
+        <message>
+            <source>Change the disk password too?</source>
+            <translation>Ook het schijfwachtwoord wijzigen?</translation>
+        </message>
+        <message>
+            <source>You use this password to unlock the disk when the PC starts as well. Both change to the new one. Anyone else who unlocks this PC needs it too. Your recovery key stays the same.</source>
+            <translation>Met dit wachtwoord ontgrendel je ook de schijf als de pc opstart. Beide veranderen in het nieuwe wachtwoord. Anderen die deze pc ontgrendelen, hebben het ook nodig. Je herstelsleutel blijft hetzelfde.</translation>
+        </message>
+        <message>
+            <source>Change both</source>
+            <translation>Beide wijzigen</translation>
         </message>
     </context>
     <context>
@@ -24935,6 +24947,22 @@
         <message>
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>Je opgeslagen wachtwoorden gebruiken nog een wachtwoord. Typ het, dan gaan ze voortaan zonder open.</translation>
+        </message>
+        <message>
+            <source>Nothing was changed, because the disk could not take the new password. Your current password still unlocks the disk and signs you in.</source>
+            <translation>Er is niets gewijzigd, omdat het nieuwe wachtwoord niet op de schijf kon worden ingesteld. Je huidige wachtwoord ontgrendelt nog steeds de schijf en meldt je aan.</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Wild OS could not check whether this password unlocks the disk too.</source>
+            <translation>Er is niets gewijzigd. Wild OS kon niet controleren of dit wachtwoord ook de schijf ontgrendelt.</translation>
+        </message>
+        <message>
+            <source>Your new password unlocks the disk and signs you in. The old one still unlocks the disk too, because it could not be removed. Wild OS tries again when the PC restarts.</source>
+            <translation>Je nieuwe wachtwoord ontgrendelt de schijf en meldt je aan. Het oude ontgrendelt de schijf ook nog, omdat het niet kon worden verwijderd. Wild OS probeert het opnieuw als de pc opnieuw opstart.</translation>
+        </message>
+        <message>
+            <source>Your new password unlocks the disk and signs you in.</source>
+            <translation>Je nieuwe wachtwoord ontgrendelt de schijf en meldt je aan.</translation>
         </message>
     </context>
     <context>

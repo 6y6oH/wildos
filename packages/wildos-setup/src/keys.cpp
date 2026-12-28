@@ -1,3 +1,4 @@
+#include "diskpassword.h"
 #include "keys.h"
 #include "walletkey.h"
 
@@ -294,7 +295,10 @@ QString refusal(const QStringList &errors)
 // Run by ChangePassword as a child, as root: change-password UID, with the
 // current and new passwords on standard input, one per line. The sentence
 // on failure goes to standard error; 3 means the current password is wrong.
-int changePassword(const QStringList &arguments)
+// change-both does the disk password with it: 5 means the disk could not
+// take the new one and nothing changed, 6 that both changed but the old one
+// still opens the disk too.
+int changePassword(const QStringList &arguments, bool diskToo)
 {
     bool numeric = false;
     const uint uid = arguments.value(2).toUInt(&numeric);
@@ -325,26 +329,71 @@ int changePassword(const QStringList &arguments)
         std::fputs("The new password is the same as the current one.\n", stderr);
         return 4;
     }
+    // What the installer asks of a disk password.
+    if (diskToo && QString::fromUtf8(next).size() < 8) {
+        forget();
+        std::fputs("Use at least 8 characters. This password unlocks the disk too.\n", stderr);
+        return 4;
+    }
     // As root, with the current password checked above: pam_unix turns
     // down a short or simple password when an account changes its own, and
     // Settings says when a password is weak and leaves the choice to the
     // person.
     ChangeConversation conversation{current, next};
-    forget();
-    const struct pam_conv conv = {converseChange, &conversation};
-    pam_handle_t *handle = nullptr;
-    int result = ::pam_start("passwd", who.name.constData(), &conv, &handle);
-    if (result == PAM_SUCCESS) {
-        result = ::pam_chauthtok(handle, 0);
-        ::pam_end(handle, result);
+    const auto changeAccount = [&] {
+        const struct pam_conv conv = {converseChange, &conversation};
+        pam_handle_t *handle = nullptr;
+        int result = ::pam_start("passwd", who.name.constData(), &conv, &handle);
+        if (result == PAM_SUCCESS) {
+            result = ::pam_chauthtok(handle, 0);
+            ::pam_end(handle, result);
+        }
+        conversation.current.fill('\0');
+        conversation.next.fill('\0');
+        return result == PAM_SUCCESS;
+    };
+    DiskPassword::Result result = DiskPassword::Result::Changed;
+    if (diskToo) {
+        result = DiskPassword::change(who.name, current, next, changeAccount);
+    } else if (!changeAccount()) {
+        result = DiskPassword::Result::AccountRefused;
     }
-    conversation.current.fill('\0');
-    conversation.next.fill('\0');
-    if (result == PAM_SUCCESS) {
+    forget();
+    switch (result) {
+    case DiskPassword::Result::Changed:
         return 0;
+    case DiskPassword::Result::DiskRefused:
+        return 5;
+    case DiskPassword::Result::OldKeyLeft:
+        return 6;
+    case DiskPassword::Result::AccountRefused:
+        break;
     }
     std::fputs((refusal(conversation.errors) + QLatin1Char('\n')).toUtf8().constData(), stderr);
     return 4;
+}
+
+// Run by OpensDisk as a child, as root: opens-disk UID, with the account's
+// password on standard input. Only the right one is tried on the disk, so
+// this is no way to guess at the disk password. 7 means it does not open it.
+int opensDisk(const QStringList &arguments)
+{
+    bool numeric = false;
+    const uint uid = arguments.value(2).toUInt(&numeric);
+    Account who;
+    if (!numeric || !account(uid, &who)) {
+        std::fputs("There is no such account.\n", stderr);
+        return 2;
+    }
+    QByteArray current = readLine();
+    const bool right = !current.isEmpty() && checkPassword(who.name, current);
+    const bool opens = right && DiskPassword::opensDisk(current);
+    current.fill('\0');
+    if (!right) {
+        std::fputs("The current password isn't right.\n", stderr);
+        return 3;
+    }
+    return opens ? 0 : 7;
 }
 
 // Run by RemovePassword as a child, as root: remove-password UID, with the
@@ -385,7 +434,17 @@ int commandLine(const QStringList &arguments)
     }
     const QString command = arguments.value(1);
     if (command == QLatin1String("change-password") && arguments.size() == 3) {
-        return changePassword(arguments);
+        return changePassword(arguments, false);
+    }
+    if (command == QLatin1String("change-both") && arguments.size() == 3) {
+        return changePassword(arguments, true);
+    }
+    if (command == QLatin1String("opens-disk") && arguments.size() == 3) {
+        return opensDisk(arguments);
+    }
+    if (command == QLatin1String("finish-disk-password") && arguments.size() == 2) {
+        DiskPassword::resume();
+        return 0;
     }
     if (command == QLatin1String("remove-password") && arguments.size() == 3) {
         return removePassword(arguments);
@@ -419,7 +478,8 @@ int commandLine(const QStringList &arguments)
         }
         return 0;
     }
-    std::fputs("usage: wildos-wallet-keys store NAME | tidy | change-password UID | remove-password UID\n", stderr);
+    std::fputs("usage: wildos-wallet-keys store NAME | tidy | change-password UID | change-both UID | opens-disk UID | "
+               "remove-password UID | finish-disk-password\n", stderr);
     return 2;
 }
 }
@@ -593,6 +653,30 @@ void WalletKeys::CheckPassword(const QString &password)
 
 void WalletKeys::ChangePassword(const QString &current, const QString &next)
 {
+    change(QStringLiteral("change-password"), current, next);
+}
+
+void WalletKeys::ChangePasswordAndDisk(const QString &current, const QString &next)
+{
+    change(QStringLiteral("change-both"), current, next);
+}
+
+void WalletKeys::OpensDisk(const QString &password)
+{
+    uint uid = 0;
+    Account who;
+    if (!callerUid(&uid)) {
+        return;
+    }
+    if (!account(uid, &who) || password.isEmpty() || password.size() > 4096 || password.contains(QLatin1Char('\n')) || password.contains(QChar(0))) {
+        refuse(QStringLiteral("WrongPassword"), QStringLiteral("The current password isn't right."));
+        return;
+    }
+    runAsRoot(QStringLiteral("opens-disk"), uid, password.toUtf8() + '\n', QStringLiteral("Wild OS could not check the disk."));
+}
+
+void WalletKeys::change(const QString &command, const QString &current, const QString &next)
+{
     uint uid = 0;
     Account who;
     if (!callerUid(&uid)) {
@@ -609,7 +693,7 @@ void WalletKeys::ChangePassword(const QString &current, const QString &next)
         refuse(QStringLiteral("Refused"), QStringLiteral("A password can't be empty or contain a line break."));
         return;
     }
-    runAsRoot(QStringLiteral("change-password"), uid, current.toUtf8() + '\n' + next.toUtf8() + '\n', QStringLiteral("The password was not changed."));
+    runAsRoot(command, uid, current.toUtf8() + '\n' + next.toUtf8() + '\n', QStringLiteral("The password was not changed."));
 }
 
 void WalletKeys::RemovePassword(const QString &current)
@@ -645,13 +729,17 @@ void WalletKeys::runAsRoot(const QString &command, uint uid, QByteArray input, c
     auto *limit = new QTimer(process);
     limit->setSingleShot(true);
     connect(limit, &QTimer::timeout, process, &QProcess::kill);
-    connect(process, &QProcess::finished, this, [this, process, request, failure](int code, QProcess::ExitStatus status) {
+    const bool disk = command == QLatin1String("change-both") || command == QLatin1String("opens-disk");
+    connect(process, &QProcess::finished, this, [this, process, request, failure, disk](int code, QProcess::ExitStatus status) {
         const QString said = QString::fromUtf8(process->readAllStandardError()).trimmed().section(QLatin1Char('\n'), -1);
         process->deleteLater();
         m_idle.start();
         QDBusMessage reply;
         if (status == QProcess::NormalExit && code == 0) {
             reply = request.createReply();
+        } else if (disk && status == QProcess::NormalExit && code >= 5 && code <= 7) {
+            const QString name = code == 5 ? QStringLiteral("DiskRefused") : code == 6 ? QStringLiteral("OldKeyLeft") : QStringLiteral("OtherPassword");
+            reply = request.createErrorReply(QStringLiteral("org.wildos.WalletKeys1.Error.") + name, name);
         } else if (status == QProcess::NormalExit && code == 3) {
             reply = request.createErrorReply(QStringLiteral("org.wildos.WalletKeys1.Error.WrongPassword"), said);
         } else {
@@ -659,12 +747,16 @@ void WalletKeys::runAsRoot(const QString &command, uint uid, QByteArray input, c
                                              said.isEmpty() ? failure : said);
         }
         QDBusConnection::systemBus().send(reply);
+        if (disk && status != QProcess::NormalExit) {
+            QProcess::startDetached(QStringLiteral("/usr/libexec/wildos/wildos-wallet-keys"), {QStringLiteral("finish-disk-password")});
+        }
     });
     process->start(QStringLiteral("/usr/libexec/wildos/wildos-wallet-keys"), {command, QString::number(uid)});
     process->write(input);
     input.fill('\0');
     process->closeWriteChannel();
-    limit->start(60 * 1000);
+    // Each try on the disk takes a second or two, more on a slow PC.
+    limit->start((disk ? 300 : 60) * 1000);
 }
 
 int main(int argc, char *argv[])

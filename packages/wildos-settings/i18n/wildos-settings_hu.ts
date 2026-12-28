@@ -20904,10 +20904,6 @@
             <translation>Jelszó módosítása</translation>
         </message>
         <message>
-            <source>Type your current password, then the new one twice. The disk itself still unlocks with the password it was given when Wild OS was installed.</source>
-            <translation>Írja be a jelenlegi jelszót, majd az újat kétszer. A lemez továbbra is a Wild OS telepítésekor megadott jelszóval oldódik fel.</translation>
-        </message>
-        <message>
             <source>Type your current password, then the new one twice.</source>
             <translation>Írja be a jelenlegi jelszót, majd az újat kétszer.</translation>
         </message>
@@ -21062,6 +21058,22 @@
         <message>
             <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
             <translation>Írja be kétszer az új jelszót. Mostantól ezzel lehet bejelentkezni, és a rendszergazdai kérések is ezt kérik.</translation>
+        </message>
+        <message>
+            <source>Testing the new password on the disk. This can take a minute.</source>
+            <translation>Az új jelszó kipróbálása a lemezen. Ez eltarthat egy percig.</translation>
+        </message>
+        <message>
+            <source>Change the disk password too?</source>
+            <translation>A lemezjelszót is módosítja?</translation>
+        </message>
+        <message>
+            <source>You use this password to unlock the disk when the PC starts as well. Both change to the new one. Anyone else who unlocks this PC needs it too. Your recovery key stays the same.</source>
+            <translation>Ezzel a jelszóval oldja fel a lemezt is a számítógép indításakor. Mindkettő az új jelszóra változik. Másoknak is szükségük lesz rá, ha feloldják ezt a számítógépet. A helyreállítási kulcsa ugyanaz marad.</translation>
+        </message>
+        <message>
+            <source>Change both</source>
+            <translation>Mindkettő módosítása</translation>
         </message>
     </context>
     <context>
@@ -24919,6 +24931,22 @@
         <message>
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>A mentett jelszavak még jelszót használnak. Írja be, és ezután anélkül nyílnak meg.</translation>
+        </message>
+        <message>
+            <source>Nothing was changed, because the disk could not take the new password. Your current password still unlocks the disk and signs you in.</source>
+            <translation>Semmi sem változott, mert a lemezen nem sikerült beállítani az új jelszót. A jelenlegi jelszava továbbra is feloldja a lemezt, és azzal jelentkezhet be.</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Wild OS could not check whether this password unlocks the disk too.</source>
+            <translation>Semmi sem változott. A Wild OS nem tudta ellenőrizni, hogy ez a jelszó a lemezt is feloldja-e.</translation>
+        </message>
+        <message>
+            <source>Your new password unlocks the disk and signs you in. The old one still unlocks the disk too, because it could not be removed. Wild OS tries again when the PC restarts.</source>
+            <translation>Az új jelszava feloldja a lemezt, és azzal jelentkezhet be. A régi is feloldja még a lemezt, mert nem sikerült eltávolítani. A Wild OS a számítógép újraindításakor újra megpróbálja.</translation>
+        </message>
+        <message>
+            <source>Your new password unlocks the disk and signs you in.</source>
+            <translation>Az új jelszava feloldja a lemezt, és azzal jelentkezhet be.</translation>
         </message>
     </context>
     <context>

@@ -19659,257 +19659,6 @@
         </message>
     </context>
     <context>
-        <name>Scripts</name>
-        <message>
-            <source>Drivers installed</source>
-            <translation>ড্রাইভার ইনস্টল হয়েছে</translation>
-        </message>
-        <message>
-            <source>Wild OS installed drivers for hardware in this PC. Restart to start using them.</source>
-            <translation>Wild OS এই পিসির হার্ডওয়্যারের জন্য ড্রাইভার ইনস্টল করেছে। এগুলি ব্যবহার শুরু করতে রিস্টার্ট করুন।</translation>
-        </message>
-        <message>
-            <source>Restart to get sound</source>
-            <translation>সাউন্ড পেতে রিস্টার্ট করুন</translation>
-        </message>
-        <message>
-            <source>This PC's sound chip didn't start with its usual driver. Wild OS switched it to another one, which works after a restart.</source>
-            <translation>এই পিসির সাউন্ড চিপ তার সাধারণ ড্রাইভার দিয়ে চালু হয়নি। Wild OS অন্য একটি ড্রাইভার বেছে নিয়েছে, যা রিস্টার্টের পর কাজ করবে।</translation>
-        </message>
-        <message>
-            <source>Restart to fix your graphics</source>
-            <translation>গ্রাফিক্স ঠিক করতে রিস্টার্ট করুন</translation>
-        </message>
-        <message>
-            <source>Your graphics card didn't start properly, so the screen is being drawn by the processor and videos and websites will be slow. Wild OS changed a setting that this PC doesn't get on with. Restart to use the card.</source>
-            <translation>আপনার গ্রাফিক্স কার্ড ঠিকমতো চালু হয়নি, তাই স্ক্রিনের ছবি প্রসেসর তৈরি করছে এবং ভিডিও ও ওয়েবসাইট ধীরে চলবে। এই পিসির সঙ্গে খাপ খায় না এমন একটি সেটিং Wild OS বদলে দিয়েছে। কার্ডটি ব্যবহার করতে রিস্টার্ট করুন।</translation>
-        </message>
-        <message>
-            <source>Your graphics card isn't working</source>
-            <translation>আপনার গ্রাফিক্স কার্ড কাজ করছে না</translation>
-        </message>
-        <message>
-            <source>Wild OS couldn't start this PC's graphics card, so the screen is drawn by the processor. Videos, games and some websites will be slower than they should be.</source>
-            <translation>Wild OS এই পিসির গ্রাফিক্স কার্ড চালু করতে পারেনি, তাই স্ক্রিনের ছবি প্রসেসর তৈরি করছে। ভিডিও, গেম ও কিছু ওয়েবসাইট স্বাভাবিকের চেয়ে ধীরে চলবে।</translation>
-        </message>
-        <message>
-            <source>Get NVIDIA's driver</source>
-            <translation>NVIDIA এর ড্রাইভার নিন</translation>
-        </message>
-        <message>
-            <source>Your NVIDIA graphics are using the basic driver. NVIDIA's driver is faster and works with more apps and games.</source>
-            <translation>আপনার NVIDIA গ্রাফিক্স সাধারণ ড্রাইভার ব্যবহার করছে। NVIDIA এর ড্রাইভার আরও দ্রুত এবং আরও বেশি অ্যাপ ও গেমে কাজ করে।</translation>
-        </message>
-        <message>
-            <source>Switch to NVIDIA's own driver</source>
-            <translation>NVIDIA এর নিজস্ব ড্রাইভারে যান</translation>
-        </message>
-        <message>
-            <source>Debian's NVIDIA driver on this PC keeps working, but NVIDIA's own build is newer and less buggy in games, particularly with VSync. Switch in Settings when it suits you.</source>
-            <translation>এই পিসিতে Debian এর NVIDIA ড্রাইভার কাজ করতে থাকবে, তবে NVIDIA এর নিজস্ব সংস্করণটি আরও নতুন এবং গেমে সমস্যা কম করে, বিশেষ করে VSync চালু থাকলে। সুবিধামতো সেটিংস থেকে বদলে নিন।</translation>
-        </message>
-        <message>
-            <source>Wi-Fi needs a driver</source>
-            <translation>Wi-Fi এর জন্য ড্রাইভার দরকার</translation>
-        </message>
-        <message>
-            <source>This PC's Broadcom Wi-Fi needs Broadcom's driver. Connect with a cable or phone tethering, then set it up in Settings.</source>
-            <translation>এই পিসির Broadcom Wi-Fi এর জন্য Broadcom এর ড্রাইভার দরকার। কেবল বা ফোনের ইন্টারনেট দিয়ে সংযোগ করুন, তারপর সেটিংসে এটি সেট আপ করুন।</translation>
-        </message>
-        <message>
-            <source>Xbox Wireless Adapter needs a driver</source>
-            <translation>Xbox Wireless Adapter এর জন্য ড্রাইভার দরকার</translation>
-        </message>
-        <message>
-            <source>Controllers can't connect to your Xbox Wireless Adapter until its driver is installed. Set it up in Settings.</source>
-            <translation>ড্রাইভার ইনস্টল না হওয়া পর্যন্ত কন্ট্রোলার আপনার Xbox Wireless Adapter এর সঙ্গে সংযোগ করতে পারবে না। সেটিংসে এটি সেট আপ করুন।</translation>
-        </message>
-        <message>
-            <source>Your camera needs a driver</source>
-            <translation>আপনার ক্যামেরার জন্য ড্রাইভার দরকার</translation>
-        </message>
-        <message>
-            <source>This Mac's FaceTime HD camera needs a driver and Apple's software for it. Set it up in Settings.</source>
-            <translation>এই Mac এর FaceTime HD ক্যামেরার জন্য একটি ড্রাইভার ও Apple এর সফটওয়্যার দরকার। সেটিংসে এটি সেট আপ করুন।</translation>
-        </message>
-        <message>
-            <source>Set up</source>
-            <translation>সেটআপ</translation>
-        </message>
-        <message>
-            <source>Recycle Bin</source>
-            <translation>রিসাইকেল বিন</translation>
-        </message>
-        <message>
-            <source>old restore points</source>
-            <translation>পুরনো রিস্টোর পয়েন্ট</translation>
-        </message>
-        <message>
-            <source>update files</source>
-            <translation>আপডেট ফাইল</translation>
-        </message>
-        <message>
-            <source>app caches</source>
-            <translation>অ্যাপ ক্যাশ</translation>
-        </message>
-        <message>
-            <source>leftovers from removed apps</source>
-            <translation>সরানো অ্যাপের অবশিষ্ট</translation>
-        </message>
-        <message>
-            <source>unused space inside Windows mode</source>
-            <translation>Windows মোডের ভেতরের অব্যবহৃত জায়গা</translation>
-        </message>
-        <message>
-            <source>large files in Downloads</source>
-            <translation>ডাউনলোডের বড় ফাইল</translation>
-        </message>
-        <message>
-            <source>Space was freed up automatically</source>
-            <translation>জায়গা স্বয়ংক্রিয়ভাবে খালি করা হয়েছে</translation>
-        </message>
-        <message>
-            <source>The disk was nearly full, so Wild OS cleared %1: %2.</source>
-            <translation>ডিস্ক প্রায় ভরে গিয়েছিল, তাই Wild OS %1 খালি করেছে: %2।</translation>
-        </message>
-        <message>
-            <source>Open Settings</source>
-            <translation>সেটিংস খুলুন</translation>
-        </message>
-        <message>
-            <source>NVIDIA's driver was taken out</source>
-            <translation>NVIDIA এর ড্রাইভার সরিয়ে দেওয়া হয়েছে</translation>
-        </message>
-        <message>
-            <source>Wild OS put the open driver back so the screen keeps working, then restarted. You can try NVIDIA's driver again or pick another version in Settings &gt; Graphics driver. What the PC was doing is saved in /var/log/wildos/graphics-driver.</source>
-            <translation>স্ক্রিন যাতে কাজ করতে থাকে সেজন্য Wild OS ওপেন ড্রাইভার ফিরিয়ে এনে রিস্টার্ট করেছে। সেটিংস &gt; গ্রাফিক্স ড্রাইভার থেকে আপনি আবার NVIDIA এর ড্রাইভার চেষ্টা করতে বা অন্য সংস্করণ বেছে নিতে পারেন। পিসি তখন কী করছিল তা /var/log/wildos/graphics-driver এ সেভ করা আছে।</translation>
-        </message>
-        <message>
-            <source>NVIDIA's driver didn't start</source>
-            <translation>NVIDIA এর ড্রাইভার চালু হয়নি</translation>
-        </message>
-        <message>
-            <source>Wild OS started with the open driver so the screen keeps working. You can install NVIDIA's driver again in Settings &gt; Graphics driver. What happened is in /var/log/wildos/graphics-driver.log.</source>
-            <translation>স্ক্রিন যাতে কাজ করতে থাকে সেজন্য Wild OS ওপেন ড্রাইভার দিয়ে চালু হয়েছে। সেটিংস &gt; গ্রাফিক্স ড্রাইভার থেকে আপনি আবার NVIDIA এর ড্রাইভার ইনস্টল করতে পারেন। কী হয়েছে তা আছে /var/log/wildos/graphics-driver.log ফাইলে।</translation>
-        </message>
-        <message>
-            <source>Restart once more for 32-bit apps</source>
-            <translation>32-বিট অ্যাপের জন্য আরও একবার রিস্টার্ট করুন</translation>
-        </message>
-        <message>
-            <source>Steam and 32-bit apps were switched on, but the start-up menu was never updated, so they stayed off. Wild OS has updated it now. Restart once more and they will work.</source>
-            <translation>Steam ও 32-বিট অ্যাপ চালু করা হয়েছিল, কিন্তু স্টার্ট-আপ মেনু আপডেট হয়নি, তাই এগুলি কাজ করেনি। Wild OS এখন সেটি আপডেট করেছে। আরও একবার রিস্টার্ট করলেই এগুলি কাজ করবে।</translation>
-        </message>
-        <message>
-            <source>32-bit apps couldn't be turned on</source>
-            <translation>32-বিট অ্যাপ চালু করা যায়নি</translation>
-        </message>
-        <message>
-            <source>Steam and 32-bit apps are switched on, but Wild OS couldn't update the start-up menu, so they are still off and restarting won't change that. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation>Steam ও 32-বিট অ্যাপ চালু করা আছে, কিন্তু Wild OS স্টার্ট-আপ মেনু আপডেট করতে পারেনি, তাই এগুলি এখনও কাজ করছে না এবং রিস্টার্ট করলেও তা বদলাবে না। কী ভুল হয়েছে তা আছে /var/log/wildos/32bit.log ফাইলে।</translation>
-        </message>
-        <message>
-            <source>Save memory is on</source>
-            <translation>মেমরি বাঁচান চালু আছে</translation>
-        </message>
-        <message>
-            <source>This PC has 4 GB of memory or less, so Wild OS compresses memory that hasn't been used for a while. You can turn it off in Settings &gt; Power.</source>
-            <translation>এই পিসিতে 4 GB বা তার কম মেমরি আছে, তাই Wild OS কিছুক্ষণ ব্যবহার না হওয়া মেমরি কমপ্রেস করে। সেটিংস &gt; পাওয়ার থেকে আপনি এটি বন্ধ করতে পারেন।</translation>
-        </message>
-        <message>
-            <source>Save memory is off</source>
-            <translation>মেমরি বাঁচান বন্ধ আছে</translation>
-        </message>
-        <message>
-            <source>This PC has enough memory for apps to open as fast as they can. You can turn on Save memory in Settings &gt; Power at any time.</source>
-            <translation>অ্যাপ যত দ্রুত সম্ভব খোলার মতো যথেষ্ট মেমরি এই পিসিতে আছে। সেটিংস &gt; পাওয়ার থেকে যেকোনও সময় মেমরি বাঁচান চালু করতে পারেন।</translation>
-        </message>
-        <message>
-            <source>Turn on</source>
-            <translation>চালু করুন</translation>
-        </message>
-        <message>
-            <source>Keep it as it is</source>
-            <translation>যেমন আছে তেমনই রাখুন</translation>
-        </message>
-        <message>
-            <source>Use less memory?</source>
-            <translation>কম মেমরি ব্যবহার করবেন?</translation>
-        </message>
-        <message>
-            <source>Save memory compresses memory that hasn't been used for a while, so Wild OS uses less. Apps can open a little slower after the PC has been idle. You can change this any time in Settings &gt; Power.</source>
-            <translation>মেমরি বাঁচান কিছুক্ষণ ব্যবহার না হওয়া মেমরি কমপ্রেস করে, যাতে Wild OS কম মেমরি নেয়। পিসি কিছুক্ষণ অলস থাকার পর অ্যাপ খুলতে একটু বেশি সময় লাগতে পারে। সেটিংস &gt; পাওয়ার থেকে যেকোনও সময় এটি বদলাতে পারেন।</translation>
-        </message>
-        <message>
-            <source>NVIDIA's driver</source>
-            <translation>NVIDIA এর ড্রাইভার</translation>
-        </message>
-        <message>
-            <source>The Wi-Fi driver</source>
-            <translation>Wi-Fi ড্রাইভার</translation>
-        </message>
-        <message>
-            <source>The Xbox Wireless Adapter's driver</source>
-            <translation>Xbox Wireless Adapter এর ড্রাইভার</translation>
-        </message>
-        <message>
-            <source>The camera's driver</source>
-            <translation>ক্যামেরার ড্রাইভার</translation>
-        </message>
-        <message>
-            <source>Restart, and as soon as a blue screen appears press the down arrow key (it only waits 10 seconds). Choose Enroll MOK, not Continue boot, then Continue, then Yes. Type the code %1 in small letters and press Enter (nothing shows as you type), then choose Reboot. Settings has a picture of it.</source>
-            <translation>রিস্টার্ট করুন, আর নীল স্ক্রিন দেখা গেলেই নিচের তীর কী চাপুন (এটি মাত্র 10 সেকেন্ড অপেক্ষা করে)। Continue boot নয়, Enroll MOK বেছে নিন, তারপর Continue, তারপর Yes। ছোট হাতের অক্ষরে %1 কোডটি টাইপ করে Enter চাপুন (টাইপ করার সময় কিছু দেখা যাবে না), তারপর Reboot বেছে নিন। সেটিংসে এর একটি ছবি আছে।</translation>
-        </message>
-        <message>
-            <source>%1 can't start with Secure Boot on</source>
-            <translation>সিকিউর বুট চালু থাকলে %1 চালু হতে পারে না</translation>
-        </message>
-        <message>
-            <source>This PC's firmware did not accept the request to trust the driver's key, so there will be no blue screen to approve it on. Settings has what you can do.</source>
-            <translation>এই পিসির ফার্মওয়্যার ড্রাইভারের কী বিশ্বাস করার অনুরোধ গ্রহণ করেনি, তাই সেটি অনুমোদনের জন্য কোনও নীল স্ক্রিন আসবে না। আপনি কী করতে পারেন তা সেটিংসে আছে।</translation>
-        </message>
-        <message>
-            <source>The blue screen didn't appear</source>
-            <translation>নীল স্ক্রিনটি আসেনি</translation>
-        </message>
-        <message>
-            <source>%1 is off because its key still isn't approved, and this PC started without asking you.</source>
-            <translation>%1 বন্ধ আছে, কারণ এর কী এখনও অনুমোদিত হয়নি এবং এই পিসি আপনাকে জিজ্ঞাসা না করেই চালু হয়েছে।</translation>
-        </message>
-        <message>
-            <source>The driver's key wasn't approved</source>
-            <translation>ড্রাইভারের কী অনুমোদিত হয়নি</translation>
-        </message>
-        <message>
-            <source>%1 is off because the blue screen timed out, was closed or didn't get the right code. It comes back at the next restart.</source>
-            <translation>%1 বন্ধ আছে, কারণ নীল স্ক্রিনটির সময় শেষ হয়ে গেছে, সেটি বন্ধ করা হয়েছে বা সঠিক কোড পায়নি। পরের রিস্টার্টে স্ক্রিনটি আবার আসবে।</translation>
-        </message>
-        <message>
-            <source>%1 needs one more step</source>
-            <translation>%1 এর জন্য আরও একটি ধাপ বাকি</translation>
-        </message>
-        <message>
-            <source>Secure Boot is on, so this PC has to trust the key that signed the driver.</source>
-            <translation>সিকিউর বুট চালু আছে, তাই যে কী দিয়ে ড্রাইভারটি সাইন করা হয়েছে, এই পিসিকে সেটি বিশ্বাস করতে হবে।</translation>
-        </message>
-        <message>
-            <source>This video is in a network folder</source>
-            <translation>এই ভিডিওটি একটি নেটওয়ার্ক ফোল্ডারে আছে</translation>
-        </message>
-        <message>
-            <source>Copy it to this PC first, then choose it again.</source>
-            <translation>আগে এটি এই PC-তে কপি করুন, তারপর আবার বেছে নিন।</translation>
-        </message>
-        <message>
-            <source>This video can't be played</source>
-            <translation>এই ভিডিওটি চালানো যাচ্ছে না</translation>
-        </message>
-        <message>
-            <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
-            <translation>আপনার ব্যাকগ্রাউন্ড আগের মতোই আছে। MP4 বা WebM ভিডিও সাধারণত কাজ করে।</translation>
-        </message>
-    </context>
-    <context>
         <name>SearchingFilesPage</name>
         <message>
             <source>The index was not rebuilt.</source>
@@ -20919,10 +20668,6 @@
             <translation>আপনার পাসওয়ার্ড বদলান</translation>
         </message>
         <message>
-            <source>Type your current password, then the new one twice. The disk itself still unlocks with the password it was given when Wild OS was installed.</source>
-            <translation>আপনার বর্তমান পাসওয়ার্ড টাইপ করুন, তারপর নতুনটি দুবার। ডিস্ক নিজে এখনও Wild OS ইনস্টলের সময় দেওয়া পাসওয়ার্ড দিয়েই আনলক হয়।</translation>
-        </message>
-        <message>
             <source>Type your current password, then the new one twice.</source>
             <translation>আপনার বর্তমান পাসওয়ার্ড টাইপ করুন, তারপর নতুনটি দুবার।</translation>
         </message>
@@ -21077,6 +20822,22 @@
         <message>
             <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
             <translation>নতুন পাসওয়ার্ডটি দুবার লিখুন। এখন থেকে আপনি এটি দিয়ে সাইন ইন করবেন, আর অ্যাডমিন অনুরোধও এটি চাইবে।</translation>
+        </message>
+        <message>
+            <source>Testing the new password on the disk. This can take a minute.</source>
+            <translation>ডিস্কে নতুন পাসওয়ার্ড পরীক্ষা করা হচ্ছে। এতে এক মিনিট লাগতে পারে।</translation>
+        </message>
+        <message>
+            <source>Change the disk password too?</source>
+            <translation>ডিস্ক পাসওয়ার্ডও বদলাবেন?</translation>
+        </message>
+        <message>
+            <source>You use this password to unlock the disk when the PC starts as well. Both change to the new one. Anyone else who unlocks this PC needs it too. Your recovery key stays the same.</source>
+            <translation>পিসি চালু হলে ডিস্ক আনলক করতেও আপনি এই পাসওয়ার্ড ব্যবহার করেন। দুটোই বদলে নতুনটি হবে। অন্য যে কেউ এই পিসি আনলক করেন, তারও এটি লাগবে। আপনার রিকভারি কী একই থাকে।</translation>
+        </message>
+        <message>
+            <source>Change both</source>
+            <translation>দুটোই বদলান</translation>
         </message>
     </context>
     <context>
@@ -24935,6 +24696,22 @@
         <message>
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>আপনার সংরক্ষিত পাসওয়ার্ডগুলো এখনও একটি পাসওয়ার্ড ব্যবহার করে। সেটি লিখুন, তারপর সেগুলো পাসওয়ার্ড ছাড়াই খুলবে।</translation>
+        </message>
+        <message>
+            <source>Nothing was changed, because the disk could not take the new password. Your current password still unlocks the disk and signs you in.</source>
+            <translation>কিছুই বদলানো হয়নি, কারণ ডিস্ক নতুন পাসওয়ার্ডটি নিতে পারেনি। আপনার বর্তমান পাসওয়ার্ড দিয়ে এখনও ডিস্ক আনলক ও সাইন ইন করা যায়।</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Wild OS could not check whether this password unlocks the disk too.</source>
+            <translation>কিছুই বদলানো হয়নি। এই পাসওয়ার্ড দিয়ে ডিস্কও আনলক হয় কি না, Wild OS তা পরীক্ষা করতে পারেনি।</translation>
+        </message>
+        <message>
+            <source>Your new password unlocks the disk and signs you in. The old one still unlocks the disk too, because it could not be removed. Wild OS tries again when the PC restarts.</source>
+            <translation>আপনার নতুন পাসওয়ার্ড দিয়ে ডিস্ক আনলক ও সাইন ইন করা যায়। পুরোনোটি দিয়েও এখনও ডিস্ক আনলক হয়, কারণ সেটি সরানো যায়নি। পিসি রিস্টার্ট হলে Wild OS আবার চেষ্টা করবে।</translation>
+        </message>
+        <message>
+            <source>Your new password unlocks the disk and signs you in.</source>
+            <translation>আপনার নতুন পাসওয়ার্ড দিয়ে ডিস্ক আনলক ও সাইন ইন করা যায়।</translation>
         </message>
     </context>
     <context>

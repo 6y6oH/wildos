@@ -107,23 +107,57 @@ QString sddmAutoLogin()
 // system keeps passwd without setuid, so an account cannot run it on its
 // own password. The service checks the current password and applies the
 // password rules as passwd would. Returns an empty string on success,
-// otherwise the sentence to show. `remove` leaves the account without one.
-QString changeOwnPassword(const QByteArray &current, const QByteArray &next, bool remove = false)
+// otherwise the sentence to show. Remove leaves the account without one.
+// Both changes the disk password with it, and says in oldKeyLeft when the
+// old one still opens the disk as well.
+enum class PasswordChange { Account, Both, Remove };
+QString changeOwnPassword(const QByteArray &current, const QByteArray &next, PasswordChange what, bool *oldKeyLeft = nullptr)
 {
-    QDBusMessage change = QDBusMessage::createMethodCall(walletKeysName, QStringLiteral("/org/wildos/WalletKeys1"), walletKeysName,
-                                                         remove ? QStringLiteral("RemovePassword") : QStringLiteral("ChangePassword"));
+    const QString method = what == PasswordChange::Remove ? QStringLiteral("RemovePassword")
+        : what == PasswordChange::Both ? QStringLiteral("ChangePasswordAndDisk") : QStringLiteral("ChangePassword");
+    QDBusMessage change = QDBusMessage::createMethodCall(walletKeysName, QStringLiteral("/org/wildos/WalletKeys1"), walletKeysName, method);
     change << QString::fromUtf8(current);
-    if (!remove) {
+    if (what != PasswordChange::Remove) {
         change << QString::fromUtf8(next);
     }
-    const QDBusMessage reply = QDBusConnection::systemBus().call(change, QDBus::Block, 90000);
+    const QDBusMessage reply = QDBusConnection::systemBus().call(change, QDBus::Block, what == PasswordChange::Both ? 330000 : 90000);
     if (reply.type() == QDBusMessage::ReplyMessage) {
         return {};
+    }
+    if (oldKeyLeft && reply.errorName().endsWith(QLatin1String(".OldKeyLeft"))) {
+        *oldKeyLeft = true;
+        return {};
+    }
+    if (reply.errorName().endsWith(QLatin1String(".DiskRefused"))) {
+        return QCoreApplication::translate("Users", "Nothing was changed, because the disk could not take the new password. Your current password still unlocks "
+                                                    "the disk and signs you in.");
     }
     if (reply.errorName().startsWith(QLatin1String("org.wildos.WalletKeys1.Error.")) && !reply.errorMessage().isEmpty()) {
         return reply.errorMessage();
     }
     return QCoreApplication::translate("Users", "Wild OS could not change the password.");
+}
+
+// Whether the password also opens the encrypted disk. Checked first by the
+// service, as signing in would; a wrong one gives the sentence to show.
+bool opensDisk(const QByteArray &current, QString *error)
+{
+    if (!QFile::exists(QStringLiteral("/etc/wildos/encrypted"))) {
+        return false;
+    }
+    QDBusMessage ask = QDBusMessage::createMethodCall(walletKeysName, QStringLiteral("/org/wildos/WalletKeys1"), walletKeysName, QStringLiteral("OpensDisk"));
+    ask << QString::fromUtf8(current);
+    const QDBusMessage reply = QDBusConnection::systemBus().call(ask, QDBus::Block, 330000);
+    if (reply.type() == QDBusMessage::ReplyMessage) {
+        return true;
+    }
+    if (reply.errorName().endsWith(QLatin1String(".OtherPassword"))) {
+        return false;
+    }
+    *error = reply.errorName().endsWith(QLatin1String(".WrongPassword"))
+        ? QCoreApplication::translate("Users", "That password isn't right.")
+        : QCoreApplication::translate("Users", "Nothing was changed. Wild OS could not check whether this password unlocks the disk too.");
+    return false;
 }
 
 // pam_kwallet's key: PBKDF2 SHA-512, 50000 rounds, 56 bytes (kwallet-pam's
@@ -418,7 +452,7 @@ void Users::clearPicture()
     }
 }
 
-void Users::changePassword(const QString &current, const QString &next, const QString &hint)
+void Users::changePassword(const QString &current, const QString &next, const QString &hint, bool both)
 {
     setBusy(QStringLiteral("password"));
     QPointer<Users> self(this);
@@ -427,8 +461,21 @@ void Users::changePassword(const QString &current, const QString &next, const QS
     const QString me = m_me.value(QStringLiteral("userName")).toString();
     const bool automatic = (!m_autoLogin.isEmpty() && m_autoLogin == me) || hasPin(me);
     const bool adding = current.isEmpty();
-    QThread *thread = QThread::create([self, current = current.toUtf8(), next = next.toUtf8(), hint, automatic, adding] {
-        const QString error = changeOwnPassword(current, next);
+    QThread *thread = QThread::create([self, current = current.toUtf8(), next = next.toUtf8(), hint, automatic, adding, both] {
+        QString error;
+        if (!adding && !both && opensDisk(current, &error)) {
+            QMetaObject::invokeMethod(qApp, [self] {
+                if (self) {
+                    self->setBusy({});
+                    Q_EMIT self->diskToo();
+                }
+            });
+            return;
+        }
+        bool oldKeyLeft = false;
+        if (error.isEmpty()) {
+            error = changeOwnPassword(current, next, both ? PasswordChange::Both : PasswordChange::Account, &oldKeyLeft);
+        }
         bool walletMoved = true;
         if (error.isEmpty()) {
             walletMoved = moveWallet(current, next);
@@ -438,7 +485,7 @@ void Users::changePassword(const QString &current, const QString &next, const QS
                 refreshKeptKey(next);
             }
         }
-        QMetaObject::invokeMethod(qApp, [self, error, hint, walletMoved, adding] {
+        QMetaObject::invokeMethod(qApp, [self, error, hint, walletMoved, adding, both, oldKeyLeft] {
             if (!self) {
                 return;
             }
@@ -451,11 +498,21 @@ void Users::changePassword(const QString &current, const QString &next, const QS
                 self->callUser(QStringLiteral("SetPasswordHint"), hint, QStringLiteral("password"));
             }
             self->reload();
-            Q_EMIT self->done(QStringLiteral("password"),
-                              adding && walletMoved ? tr("Your account has a password now. Use it next time you sign in.")
-                              : walletMoved ? tr("Your password was changed. Use the new one next time you sign in.")
-                                          : tr("Your password was changed. Your saved passwords still open with the old one, so apps may ask "
-                                               "you for it."));
+            QStringList said;
+            if (oldKeyLeft) {
+                said << tr("Your new password unlocks the disk and signs you in. The old one still unlocks the disk too, because it could not be "
+                           "removed. Wild OS tries again when the PC restarts.");
+            } else if (both) {
+                said << tr("Your new password unlocks the disk and signs you in.");
+            }
+            if (!walletMoved) {
+                said << tr("Your password was changed. Your saved passwords still open with the old one, so apps may ask "
+                           "you for it.");
+            } else if (!both) {
+                said << (adding ? tr("Your account has a password now. Use it next time you sign in.")
+                                : tr("Your password was changed. Use the new one next time you sign in."));
+            }
+            Q_EMIT self->done(QStringLiteral("password"), said.join(QLatin1Char(' ')));
         });
     });
     connect(thread, &QThread::finished, thread, &QObject::deleteLater);
@@ -486,7 +543,7 @@ void Users::removePassword(const QString &current)
     setBusy(QStringLiteral("password"));
     QPointer<Users> self(this);
     QThread *thread = QThread::create([self, current = current.toUtf8()] {
-        const QString error = changeOwnPassword(current, {}, true);
+        const QString error = changeOwnPassword(current, {}, PasswordChange::Remove);
         // The service has already forgotten the kept key, which came from
         // the old password.
         const bool walletMoved = !error.isEmpty() || moveWallet(current, QByteArray(""));

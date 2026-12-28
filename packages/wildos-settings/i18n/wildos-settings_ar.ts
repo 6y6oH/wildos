@@ -20979,10 +20979,6 @@
             <translation>تغيير كلمة المرور</translation>
         </message>
         <message>
-            <source>Type your current password, then the new one twice. The disk itself still unlocks with the password it was given when Wild OS was installed.</source>
-            <translation>اكتب كلمة مرورك الحالية، ثم الجديدة مرتين. لا يزال القرص نفسه يُفتح بكلمة المرور التي أُعطيت له عند تثبيت Wild OS.</translation>
-        </message>
-        <message>
             <source>Type your current password, then the new one twice.</source>
             <translation>اكتب كلمة مرورك الحالية، ثم الجديدة مرتين.</translation>
         </message>
@@ -21137,6 +21133,22 @@
         <message>
             <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
             <translation>اكتب كلمة المرور الجديدة مرتين. ستسجّل الدخول بها من الآن فصاعدًا، وستطلبها مطالبات المسؤول.</translation>
+        </message>
+        <message>
+            <source>Testing the new password on the disk. This can take a minute.</source>
+            <translation>يجري اختبار كلمة المرور الجديدة على القرص. قد يستغرق ذلك دقيقة.</translation>
+        </message>
+        <message>
+            <source>Change the disk password too?</source>
+            <translation>هل تريد تغيير كلمة مرور القرص أيضًا؟</translation>
+        </message>
+        <message>
+            <source>You use this password to unlock the disk when the PC starts as well. Both change to the new one. Anyone else who unlocks this PC needs it too. Your recovery key stays the same.</source>
+            <translation>تستخدم كلمة المرور هذه أيضًا لإلغاء قفل القرص عند بدء الكمبيوتر. تتغير الاثنتان إلى الكلمة الجديدة. يحتاج إليها أيضًا أي شخص آخر يلغي قفل هذا الكمبيوتر. يبقى مفتاح الاسترداد كما هو.</translation>
+        </message>
+        <message>
+            <source>Change both</source>
+            <translation>تغيير الاثنتين</translation>
         </message>
     </context>
     <context>
@@ -24999,6 +25011,22 @@
         <message>
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>ما زالت كلمات مرورك المحفوظة تستخدم كلمة مرور. اكتبها، وستُفتح من دونها.</translation>
+        </message>
+        <message>
+            <source>Nothing was changed, because the disk could not take the new password. Your current password still unlocks the disk and signs you in.</source>
+            <translation>لم يتغير أي شيء، لأن القرص لم يتمكن من قبول كلمة المرور الجديدة. لا تزال كلمة مرورك الحالية تلغي قفل القرص وتسجّل دخولك.</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Wild OS could not check whether this password unlocks the disk too.</source>
+            <translation>لم يتغير أي شيء. لم يتمكن Wild OS من التحقق مما إذا كانت كلمة المرور هذه تلغي قفل القرص أيضًا.</translation>
+        </message>
+        <message>
+            <source>Your new password unlocks the disk and signs you in. The old one still unlocks the disk too, because it could not be removed. Wild OS tries again when the PC restarts.</source>
+            <translation>كلمة مرورك الجديدة تلغي قفل القرص وتسجّل دخولك. لا تزال القديمة تلغي قفل القرص أيضًا، لأنه تعذّرت إزالتها. سيحاول Wild OS مرة أخرى عند إعادة تشغيل الكمبيوتر.</translation>
+        </message>
+        <message>
+            <source>Your new password unlocks the disk and signs you in.</source>
+            <translation>كلمة مرورك الجديدة تلغي قفل القرص وتسجّل دخولك.</translation>
         </message>
     </context>
     <context>

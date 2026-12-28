@@ -20934,10 +20934,6 @@
             <translation>Промени лозинку</translation>
         </message>
         <message>
-            <source>Type your current password, then the new one twice. The disk itself still unlocks with the password it was given when Wild OS was installed.</source>
-            <translation>Унесите тренутну лозинку, па нову два пута. Сам диск се и даље откључава лозинком која му је задата при инсталацији система Wild OS.</translation>
-        </message>
-        <message>
             <source>Type your current password, then the new one twice.</source>
             <translation>Унесите тренутну лозинку, па нову два пута.</translation>
         </message>
@@ -21092,6 +21088,22 @@
         <message>
             <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
             <translation>Двапут унесите нову лозинку. Од сада се пријављујете њом, а тражиће је и захтеви администратора.</translation>
+        </message>
+        <message>
+            <source>Testing the new password on the disk. This can take a minute.</source>
+            <translation>Нова лозинка се испробава на диску. Ово може да потраје минут.</translation>
+        </message>
+        <message>
+            <source>Change the disk password too?</source>
+            <translation>Желите ли да промените и лозинку диска?</translation>
+        </message>
+        <message>
+            <source>You use this password to unlock the disk when the PC starts as well. Both change to the new one. Anyone else who unlocks this PC needs it too. Your recovery key stays the same.</source>
+            <translation>Овом лозинком откључавате и диск када се рачунар покрене. Обе се мењају у нову. Потребна је и свима другима који откључавају овај рачунар. Ваш кључ за опоравак остаје исти.</translation>
+        </message>
+        <message>
+            <source>Change both</source>
+            <translation>Промени обе</translation>
         </message>
     </context>
     <context>
@@ -24951,6 +24963,22 @@
         <message>
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>Сачуване лозинке и даље користе лозинку. Унесите је и отвараће се без ње.</translation>
+        </message>
+        <message>
+            <source>Nothing was changed, because the disk could not take the new password. Your current password still unlocks the disk and signs you in.</source>
+            <translation>Ништа није промењено јер диск није могао да прихвати нову лозинку. Ваша тренутна лозинка и даље откључава диск и пријављује вас.</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Wild OS could not check whether this password unlocks the disk too.</source>
+            <translation>Ништа није промењено. Wild OS није могао да провери да ли ова лозинка откључава и диск.</translation>
+        </message>
+        <message>
+            <source>Your new password unlocks the disk and signs you in. The old one still unlocks the disk too, because it could not be removed. Wild OS tries again when the PC restarts.</source>
+            <translation>Ваша нова лозинка откључава диск и пријављује вас. И стара још откључава диск јер није могла да се уклони. Wild OS ће покушати поново када се рачунар поново покрене.</translation>
+        </message>
+        <message>
+            <source>Your new password unlocks the disk and signs you in.</source>
+            <translation>Ваша нова лозинка откључава диск и пријављује вас.</translation>
         </message>
     </context>
     <context>

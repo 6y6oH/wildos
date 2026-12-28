@@ -29,7 +29,8 @@ public Q_SLOTS:
     /* Makes the account and names the computer. Returns the sign-in name,
      * made from the first word of realName. Can be called again (after a
      * failure, or Back and Continue): the account from the earlier call is
-     * removed first. */
+     * removed first. picture is a small PNG the page drew, as a data
+     * URL, or empty for the default. */
     QString CreateAccount(const QString &realName, const QString &password, const QString &hostname, bool autoLogin, const QString &hint,
                           const QString &picture);
 
@@ -37,6 +38,15 @@ public Q_SLOTS:
      * after setup's warning. A call of its own, so that an empty password
      * in CreateAccount stays a mistake. */
     QString CreateAccountWithoutPassword(const QString &realName, const QString &hostname, bool autoLogin, const QString &picture);
+
+    /* Whether this is the password that unlocks the system disk. The
+     * recovery key does not count. Nothing is stored or logged. */
+    bool CheckDiskPassword(const QString &password);
+
+    /* One password for everything: the disk password, checked against the
+     * disk again here, becomes the account's too, and automatic sign-in is
+     * turned on because unlocking the disk has already asked for it. */
+    QString CreateAccountWithDiskPassword(const QString &realName, const QString &password, const QString &hostname, const QString &picture);
 
     /* Sets the display language (LANG) and the formats (dates, numbers,
      * money, paper, measurements), making either locale first if the
@@ -63,6 +73,7 @@ public Q_SLOTS:
 
 private:
     bool authorised(const QString &action);
+    bool mayCheckDisk();
     QString makeAccount(const QString &realName, const QString &password, const QString &hostname, bool autoLogin, const QString &hint,
                         const QString &picture);
     bool refuse(const QString &name, const QString &sentence);

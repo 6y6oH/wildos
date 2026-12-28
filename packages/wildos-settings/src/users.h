@@ -58,7 +58,10 @@ public:
     Q_INVOKABLE void setPicture(const QString &file, qreal x, qreal y, qreal size);
     Q_INVOKABLE void clearPicture();
     Q_INVOKABLE QSize pictureSize(const QString &file) const;
-    Q_INVOKABLE void changePassword(const QString &current, const QString &next, const QString &hint);
+    // On an encrypted PC whose disk opens with the same password, asks with
+    // diskToo() first and changes nothing; call it again with both set to
+    // change the disk password as well.
+    Q_INVOKABLE void changePassword(const QString &current, const QString &next, const QString &hint, bool both = false);
     // Checks your password and says so with done("password-checked"), so the
     // warning about having none comes after the right password and not
     // before a wrong one.
@@ -89,6 +92,7 @@ Q_SIGNALS:
     void busyChanged();
     void done(const QString &what, const QString &message);
     void failed(const QString &what, const QString &reason);
+    void diskToo();
 
 private:
     void setBusy(const QString &busy);
