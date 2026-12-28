@@ -269,10 +269,17 @@ if [ ! -e "$WORK/pkgsrc/wildos-shell/PUBLISHED" ]; then
     apt-get update -qq
     kwin_debs=()
     for name in $(dpkg-query -W -f='${Package} ${source:Package}\n' | awk '$2 == "kwin" { print $1 }'); do
-        kwin_debs+=("$(cat "$WORK/kwin-rebuild")/${name}_"*.deb)
+        # From repo/: apt takes the colon in the cache's folder name for the
+        # end of a package's name, and then installs nothing and says nothing.
+        kwin_debs+=("$WORK/repo/${name}_"*.deb)
     done
     [ ${#kwin_debs[@]} -eq 0 ] || DEBIAN_FRONTEND=noninteractive apt-get install -y -qq "${kwin_debs[@]}" >/dev/null
-    log "KWin for wildos-shell: $(dpkg-query -W -f='${Version}' libkwin6 2>/dev/null)"
+    kwin_got=$(dpkg-query -W -f='${Version}' libkwin6 2>/dev/null)
+    log "KWin for wildos-shell: $kwin_got"
+    case "$(cat "$WORK/kwin-rebuild")" in
+        */"$kwin_got"-*) ;;
+        *) echo "ERROR: wildos-shell would be built against KWin $kwin_got, not our own" >&2; exit 1 ;;
+    esac
 fi
 if [ "$INCREMENTAL" = 1 ]; then
     inc_build_packages
