@@ -103,7 +103,7 @@ Two of our own, in the Store, each with its own repository. [Ganger](https://git
 
 <img src="docs/assets/scenes/mobile.webp" alt="Three Wild OS Mobile screens: the pulldown, Zignal and privacy settings" width="100%">
 
-[Wild OS Mobile](https://wildos.io/mobile/) is a Linux phone system with its own apps. It works on the OnePlus 6, OnePlus 6T and Pixel 6, and installs from a browser. Phone link, which is experimental, pairs the phone with a Wild OS PC without a cable and shows its battery, newest text and missed calls in a widget.
+[Wild OS Mobile](https://wildos.io/mobile/) is a Linux phone system with its own apps. It works on the OnePlus 6T and Pixel 6, and installs from a browser. Phone link, which is experimental, pairs the phone with a Wild OS PC without a cable and shows its battery, newest text and missed calls in a widget. An Android phone can do the same with the [Wild OS Link](https://wildos.io/android/) app, an early test version.
 
 ## How fast it is
 
@@ -112,7 +112,7 @@ Six systems were installed fresh on one virtual machine and run through the same
 | | Wild OS | Ubuntu | CachyOS | Linux Mint | Zorin OS | Windows 11 |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Overall speed**, out of 100 | 92 | 92 | 90 | 89 | 88 | |
-| **Start-up to desktop**, seconds | 4.8 | 5.3 | 8.5 | 4.8 | 5.9 | 5.3 |
+| **Start-up to desktop**, seconds | 6.5 | 5.3 | 8.5 | 4.8 | 5.9 | 5.3 |
 
 Wild OS is slow at one thing. SQLite takes more than twice as long as on Ubuntu, because Wild OS checks every file it writes so that updates can be undone. Every result is on the [benchmarks page](https://wildos.io/benchmarks/), and the scripts and raw numbers are in [benchmarks/](benchmarks).
 
