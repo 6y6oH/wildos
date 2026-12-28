@@ -51,6 +51,7 @@ qt_add_qml_module(wildosui
         src/networkaddress.cpp src/networkaddress.h
         src/networktrust.cpp src/networktrust.h
         src/wiredports.cpp src/wiredports.h
+        src/mobilehotspot.cpp src/mobilehotspot.h
         src/translations.cpp src/translations.h
         src/crashtrace.cpp
         src/smoothwheel.cpp src/itemsunder.h
