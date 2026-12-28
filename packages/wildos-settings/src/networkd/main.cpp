@@ -72,6 +72,7 @@
 // says nothing about it on some laptops while KDE holds the lid.
 
 #include "blocked.h"
+#include "hotspot.h"
 #include "netshared.h"
 #include "noaddress.h"
 #include "signinpage.h"
@@ -81,6 +82,7 @@
 #include <QDBusConnectionInterface>
 #include <QDBusContext>
 #include <QDBusMessage>
+#include <QDBusObjectPath>
 #include <QDBusServiceWatcher>
 #include <QDBusVariant>
 #include <QDateTime>
@@ -169,6 +171,8 @@ struct Active {
     QString state;
     QString path;
     bool saved = false;
+    // This computer passes its own internet on through it.
+    bool shared = false;
 };
 
 struct Armed {
@@ -336,6 +340,14 @@ public:
         bus.registerObject(QStringLiteral("/org/wildos/Network"), this, QDBusConnection::ExportScriptableSlots);
         bus.registerService(QStringLiteral("org.wildos.Network"));
 
+        reconcile();
+    }
+
+    // The hotspot is about to come up on this interface, or has gone. The
+    // kill switch covers it before anyone can join.
+    void sharing(const QString &interface)
+    {
+        m_sharing = interface;
         reconcile();
     }
 
@@ -537,9 +549,27 @@ private:
             if (f.size() < 6) {
                 continue;
             }
-            m_active.append(Active{f.at(0), f.at(1), f.at(2), f.at(3), f.at(4), !f.at(5).isEmpty()});
+            m_active.append(Active{f.at(0), f.at(1), f.at(2), f.at(3), f.at(4), !f.at(5).isEmpty(), shared(f.at(4), f.at(1))});
             m_pathToUuid.insert(f.at(4), f.at(0));
         }
+        for (auto it = m_shared.begin(); it != m_shared.end();) {
+            const bool here = std::any_of(m_active.cbegin(), m_active.cend(), [&](const Active &a) { return a.path == it.key(); });
+            it = here ? std::next(it) : m_shared.erase(it);
+        }
+    }
+
+    // Asked once for each connect: it can't change while it is up.
+    bool shared(const QString &path, const QString &type)
+    {
+        if (type != wifiType && type != wiredType) {
+            return false;
+        }
+        if (!m_shared.contains(path)) {
+            const QString profile = nmProperty(path, QStringLiteral("org.freedesktop.NetworkManager.Connection.Active"), QStringLiteral("Connection"))
+                                        .value<QDBusObjectPath>().path();
+            m_shared.insert(path, !profile.isEmpty() && NetShared::sharesInternet(NetShared::profile(profile)));
+        }
+        return m_shared.value(path);
     }
 
     // uuid to {type, D-Bus path}
@@ -915,7 +945,7 @@ private:
     {
         QSet<QString> joined;
         for (const Active &a : std::as_const(m_active)) {
-            if (a.saved && joinsNetwork(a.type) && a.state == QLatin1String("activated")) {
+            if (a.saved && !a.shared && joinsNetwork(a.type) && a.state == QLatin1String("activated")) {
                 joined.insert(a.uuid + QLatin1Char(' ') + a.path);
             }
         }
@@ -1139,16 +1169,30 @@ private:
                    "        reject\n")
                    .arg(localV4.join(QStringLiteral(", ")), localV6.join(QStringLiteral(", ")));
 
-        // Windows mode's virtual PC reaches the internet through this one,
-        // so it is held to the same rule.
-        QString forward = QStringLiteral("        iifname \"wildos-win*\" oifname \"wildos-win*\" accept\n");
-        for (const QString &name : std::as_const(interfaces)) {
-            if (!name.startsWith(QLatin1String("wildos-win"))) {
-                forward += QStringLiteral("        iifname \"wildos-win*\" oifname \"%1\" accept\n").arg(name);
+        // Windows mode's virtual PC and the devices on this computer's
+        // hotspot reach the internet through this one, so they are held to
+        // the same rule.
+        QStringList guests{QStringLiteral("wildos-win*")};
+        if (!m_sharing.isEmpty()) {
+            guests.append(m_sharing);
+        }
+        for (const Active &a : m_active) {
+            if (a.shared && !a.device.isEmpty()) {
+                guests.append(a.device);
             }
         }
-        forward += QStringLiteral("        iifname \"wildos-win*\" ip daddr { %1 } accept\n        iifname \"wildos-win*\" reject\n")
-                       .arg(localV4.join(QStringLiteral(", ")));
+        guests.removeDuplicates();
+        QString forward;
+        for (const QString &guest : std::as_const(guests)) {
+            forward += QStringLiteral("        iifname \"%1\" oifname \"%1\" accept\n").arg(guest);
+            for (const QString &name : std::as_const(interfaces)) {
+                if (!name.startsWith(QLatin1String("wildos-win"))) {
+                    forward += QStringLiteral("        iifname \"%1\" oifname \"%2\" accept\n").arg(guest, name);
+                }
+            }
+            forward += QStringLiteral("        iifname \"%1\" ip daddr { %2 } accept\n        iifname \"%1\" reject\n")
+                           .arg(guest, localV4.join(QStringLiteral(", ")));
+        }
 
         return QStringLiteral(
                    "table inet %1\n"
@@ -1191,6 +1235,9 @@ private:
     QFileSystemWatcher m_files;
     QList<Active> m_active;
     QHash<QString, QString> m_pathToUuid;
+    // By D-Bus path, for the connections that are up.
+    QHash<QString, bool> m_shared;
+    QString m_sharing;
     QSet<QString> m_mullvadChecked;
     QSet<QString> m_defaulted;
     QSet<QString> m_addressed;
@@ -1224,6 +1271,8 @@ int main(int argc, char *argv[])
     NetworkService service;
     NoAddress noAddress;
     SignInPage signInPage;
+    Hotspot hotspot;
+    QObject::connect(&hotspot, &Hotspot::aboutToShare, &service, &NetworkService::sharing);
     return app.exec();
 }
 

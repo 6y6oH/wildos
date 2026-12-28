@@ -155,6 +155,9 @@ QtObject {
 
         "network": { title: QT_TR_NOOP("Network and internet"), icon: "wifi", component: "NetworkPage",
             keywords: "wifi wi-fi wireless internet ethernet cable lan network networks connect connection disconnect password wifi password airplane flight mode hotspot online offline" },
+        "mobilehotspot": { title: QT_TR_NOOP("Mobile hotspot"), parent: "network", icon: "hotspot", component: "MobileHotspotPage",
+            description: QT_TR_NOOP("Share this PC's internet over Wi-Fi"),
+            keywords: "mobile hotspot hot spot share internet share wifi wi-fi internet connection sharing ics tethering access point ap wireless router qr code" },
         "networkadvanced": { title: QT_TR_NOOP("Advanced network settings"), parent: "network", icon: "globe", component: "NetworkAdvancedPage",
             fallback: "kcm_networkmanagement",
             description: QT_TR_NOOP("VPN, proxy, IP addresses and saved networks"),

@@ -23,6 +23,7 @@ QtObject {
 
     // Connected to a network that never gave this PC an address.
     property UI.NetworkAddress address: UI.NetworkAddress {}
+    property UI.MobileHotspot hotspot: UI.MobileHotspot {}
     property PlasmaNM.NetworkStatus status: PlasmaNM.NetworkStatus {}
     property PlasmaNM.EnabledConnections enabledConnections: PlasmaNM.EnabledConnections {}
     property PlasmaNM.NetworkModel networkModel: PlasmaNM.NetworkModel {}
@@ -33,7 +34,9 @@ QtObject {
             readonly property string itemName: model.ItemUniqueName
             readonly property int state: model.ConnectionState
             readonly property int itemType: model.Type
-            readonly property bool active: state === PlasmaNM.Enums.Activated
+            // Not a network this PC is on: it shares its own internet there.
+            readonly property bool own: model.Uuid === summary.hotspot.uuid
+            readonly property bool active: !own && state === PlasmaNM.Enums.Activated
                 && (itemType === PlasmaNM.Enums.Wireless || itemType === PlasmaNM.Enums.Wired)
             onActiveChanged: summary.refresh()
             onStateChanged: summary.refresh()
@@ -55,7 +58,7 @@ QtObject {
                 found = item.itemName;
                 foundType = item.itemType;
             }
-            if (item.state === PlasmaNM.Enums.Activating) {
+            if (item.state === PlasmaNM.Enums.Activating && !item.own) {
                 busy = true;
             }
         }

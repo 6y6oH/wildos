@@ -41,6 +41,12 @@ inline const QStringList signInConfirm{QStringLiteral("https://deb.wildos.io/"),
 // is off.
 inline const QString signInOffFile = QStringLiteral("/etc/wildos/no-sign-in-check");
 
+// The mobile hotspot's connection (networkd/hotspot.cpp), and the second
+// interface a card gets for it to stay on its own network meanwhile.
+// 90-wildos-network.conf names both.
+inline const QString hotspotUuid = QStringLiteral("b1f3c0de-5a4e-4b8b-9d63-6f2a7c0e4d11");
+inline const QString hotspotInterface = QStringLiteral("wildos-ap");
+
 // Every DNS service is reached over TLS, so the server name travels with
 // each address in NetworkManager's "address#name" form.
 struct DnsProvider {
@@ -202,6 +208,13 @@ inline Profile profile(const QString &path)
         return {};
     }
     return unpack<Profile>(reply.arguments().constFirst());
+}
+
+// A hotspot, or a cable to another computer, that this one passes its own
+// internet on to.
+inline bool sharesInternet(const Profile &p)
+{
+    return p.value(QStringLiteral("ipv4")).value(QStringLiteral("method")).toString() == QLatin1String("shared");
 }
 
 // DNS servers as written in the profile: the text form (with server names)

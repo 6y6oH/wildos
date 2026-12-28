@@ -72,6 +72,10 @@ Depends:
  python3-apt,
  network-manager,
  network-manager-openvpn,
+# The mobile hotspot: NetworkManager runs dnsmasq to give addresses to the
+# devices that join, and iw says what the Wi-Fi card can do.
+ dnsmasq-base,
+ iw,
  systemd-resolved,
  qml6-module-qtquick-controls,
  qml6-module-qtquick-templates,
@@ -85,6 +89,8 @@ Depends:
  qml6-module-org-kde-kcmutils,
  qml6-module-org-kde-desktop,
  qml6-module-org-kde-bluezqt,
+# The QR code that joins the mobile hotspot.
+ qml6-module-org-kde-prison,
  qml6-module-org-kde-plasma-plasma5support,
  qml6-module-org-kde-kitemmodels,
  plasma-nm,

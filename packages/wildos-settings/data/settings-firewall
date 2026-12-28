@@ -58,8 +58,15 @@ discovery port is how linked PCs find each other on the network.
 Mirrored folders, which the same service runs, are let in from Home
 networks only.
 
+The devices on this PC's mobile hotspot get an address and name lookups
+from it and nothing else, whatever is switched on for Home networks. They
+are passed on to the internet, but not into what this PC runs for itself:
+containers and virtual machines. All of it is there only while the hotspot
+is on.
+
 Files in /etc/wildos/firewall.d/*.rules add rule lines of their own to the
-input chain on every network (dev access lets one PC's SSH in that way).
+input chain on every network but the hotspot (dev access lets one PC's SSH
+in that way).
 """
 
 import fcntl
@@ -399,6 +406,50 @@ def collapse(cidrs):
     return [str(n) for n in ipaddress.collapse_addresses(ipaddress.ip_network(c) for c in set(cidrs))]
 
 
+# This PC's own networks, which its hotspot must not lead into.
+INSIDE = ("virbr*", "vnet*", "wildos-win*", "docker*", "br-*", "podman*", "lxc*", "lxd*", "incus*", "waydroid*", "ve-*", "vb-*")
+DOCKER_MARK = "wildos-hotspot"
+
+
+def hotspots(nets):
+    """The interfaces of this PC's own Wi-Fi hotspot. A cable that shares its
+    internet leads to one computer somebody plugged in, and is treated as
+    any network."""
+    return [n["device"] for n in nets if n.get("shared") and n["type"] == "802-11-wireless"]
+
+
+def forward_chain(nets):
+    lines = []
+    for dev in hotspots(nets):
+        # A container's published port is turned into the container's address
+        # before the traffic gets here.
+        lines.append('iifname "%s" ct status dnat drop' % dev)
+        lines += ['iifname "%s" oifname "%s" drop' % (dev, name) for name in INSIDE]
+    if not lines:
+        return ""
+    return ("    chain forward {\n"
+            "        type filter hook forward priority filter; policy accept;\n"
+            + "".join("        %s\n" % line for line in lines) + "    }\n")
+
+
+def docker_lets_through(nets):
+    """Docker refuses all traffic passed between networks that isn't its
+    own, and only its DOCKER-USER chain can say otherwise. Without this
+    nobody on the hotspot had internet on a PC with Docker."""
+    if not shutil.which("iptables"):
+        return
+    p = subprocess.run(["iptables", "-w", "5", "-S", "DOCKER-USER"], capture_output=True, text=True)
+    if p.returncode != 0:
+        return
+    for line in p.stdout.splitlines():
+        if DOCKER_MARK in line.split():
+            run(["iptables", "-w", "5", "-D"] + line.split()[1:])
+    for dev in hotspots(nets):
+        mark = ["-m", "comment", "--comment", DOCKER_MARK, "-j", "ACCEPT"]
+        run(["iptables", "-w", "5", "-I", "DOCKER-USER", "-i", dev] + mark)
+        run(["iptables", "-w", "5", "-I", "DOCKER-USER", "-o", dev, "-m", "conntrack", "--ctstate", "RELATED,ESTABLISHED"] + mark)
+
+
 def extra_lines():
     lines = []
     try:
@@ -460,12 +511,19 @@ def ruleset(cfg, level, nets, session, extras):
         # minutes later. IPv6 asks the same through ICMPv6, above.
         "ip protocol igmp accept",
     ]
+    for dev in hotspots(nets):
+        body.append('iifname "%s" udp dport { 53, 67 } accept' % dev)
+        body.append('iifname "%s" tcp dport 53 accept' % dev)
+        # Ahead of everything a person or an app lets in.
+        body.append('iifname "%s" counter drop' % dev)
     body += extras
     now = time.time()
     for net in nets:
         dev = net["device"]
-        # The devices on this PC's own hotspot get their addresses and name
-        # lookups from it, whatever else that network is allowed.
+        if dev in hotspots(nets):
+            continue
+        # A computer on a cable that shares this one's internet gets its
+        # address and name lookups from it, whatever else it is allowed.
         if net.get("shared"):
             body.append('iifname "%s" udp dport { 53, 67 } accept' % dev)
             body.append('iifname "%s" tcp dport 53 accept' % dev)
@@ -508,7 +566,7 @@ def ruleset(cfg, level, nets, session, extras):
             "    chain input {{\n"
             "        type filter hook input priority filter; policy drop;\n"
             "{body}"
-            "    }}\n}}\n").format(t=TABLE, body="".join("        %s\n" % line for line in body))
+            "    }}\n{forward}}}\n").format(t=TABLE, body="".join("        %s\n" % line for line in body), forward=forward_chain(nets))
 
 
 def nft_load(text):
@@ -553,6 +611,8 @@ def apply():
             with open(MARK, "w", encoding="utf-8") as f:
                 f.write(level + "\n")
             os.chmod(MARK, 0o644)
+
+    docker_lets_through(nets)
 
     expiries = [r["until"] for r in cfg["rules"] if (r.get("until") or 0) > now]
     write_json(STATE, {

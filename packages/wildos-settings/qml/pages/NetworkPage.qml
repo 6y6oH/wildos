@@ -154,7 +154,7 @@ PageScroll {
                     UI.SettingRow {
                         id: net
                         required property var model
-                        readonly property bool wireless: model.Type === PlasmaNM.Enums.Wireless
+                        readonly property bool wireless: model.Type === PlasmaNM.Enums.Wireless && model.Uuid !== summary.hotspot.uuid
                         readonly property bool active: model.ConnectionState === PlasmaNM.Enums.Activated
                         readonly property bool activating: model.ConnectionState === PlasmaNM.Enums.Activating
                         readonly property bool secured: model.SecurityType > PlasmaNM.Enums.NoneSecurity
@@ -294,6 +294,15 @@ PageScroll {
 
         Column {
             width: parent.width
+
+            UI.SettingRow {
+                visible: devices.wirelessDeviceAvailable || summary.hotspot.available
+                iconName: "hotspot"
+                title: qsTr("Mobile hotspot")
+                description: summary.hotspot.on ? summary.hotspot.statusText : qsTr("Share this PC's internet over Wi-Fi")
+                chevron: true
+                onClicked: Navigator.open("mobilehotspot")
+            }
 
             UI.SettingRow {
                 iconName: "globe"

@@ -218,6 +218,11 @@ if(WILDOS_SETTINGS_TESTS)
     target_include_directories(netshared-test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
     target_link_libraries(netshared-test PRIVATE Qt6::Core Qt6::DBus Qt6::Network Qt6::Test)
     add_test(NAME netshared COMMAND netshared-test)
+
+    qt_add_executable(hotspotplan-test tests/hotspotplan_test.cpp src/networkd/hotspotplan.cpp)
+    target_include_directories(hotspotplan-test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src/networkd)
+    target_link_libraries(hotspotplan-test PRIVATE Qt6::Core Qt6::Test)
+    add_test(NAME hotspotplan COMMAND hotspotplan-test)
 endif()
 
 install(TARGETS wildos-settings RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR})
@@ -383,9 +388,10 @@ install(FILES data/72-wildos-driver-check.rules DESTINATION ${CMAKE_INSTALL_PREF
 # service, so it carries none of the Settings app's QML or KDE dependencies.
 qt_add_executable(wildos-network src/networkd/main.cpp src/networkd/blocked.cpp src/networkd/blocked.h
     src/networkd/addresswatch.cpp src/networkd/addresswatch.h src/networkd/noaddress.cpp src/networkd/noaddress.h
-    src/networkd/signinpage.cpp src/networkd/signinpage.h src/netshared.h)
+    src/networkd/signinpage.cpp src/networkd/signinpage.h src/netshared.h
+    src/networkd/hotspot.cpp src/networkd/hotspot.h src/networkd/hotspotplan.cpp src/networkd/hotspotplan.h)
 target_include_directories(wildos-network PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
-target_link_libraries(wildos-network PRIVATE Qt6::Core Qt6::DBus Qt6::Network)
+target_link_libraries(wildos-network PRIVATE Qt6::Core Qt6::DBus Qt6::Network PolkitQt6-1::Core)
 install(TARGETS wildos-network RUNTIME DESTINATION ${CMAKE_INSTALL_PREFIX}/libexec/wildos)
 install(FILES data/wildos-network.service DESTINATION ${CMAKE_INSTALL_PREFIX}/lib/systemd/system)
 install(FILES data/org.wildos.Network.conf DESTINATION ${CMAKE_INSTALL_DATADIR}/dbus-1/system.d)
