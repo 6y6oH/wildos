@@ -436,6 +436,15 @@ Help is welcome, and so are reports of how Wild OS runs on your hardware.
 
 Thank you to them, and to [everyone else who reported a problem](https://github.com/wildorigins/wildos/issues?q=is%3Aissue+is%3Aclosed). If you're listed here and would rather not be, say so in [Discussions](https://github.com/wildorigins/wildos/discussions) and your name comes off.
 
+## Stars
+
+<a href="https://www.star-history.com/#wildorigins/wildos&Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=wildorigins/wildos&type=Date&theme=dark">
+    <img alt="Wild OS's GitHub stars over time" src="https://api.star-history.com/svg?repos=wildorigins/wildos&type=Date" width="720">
+  </picture>
+</a>
+
 ## Credits
 
 Wild OS stands on the work of [Kicksecure](https://www.kicksecure.com) and the [Whonix](https://www.whonix.org) project, whose security packages it installs from their repository, with one fix to security-misc's emergency shutdown helper. Wild OS is an independent project and is not affiliated with or endorsed by them; Kicksecure is a trademark of its owners. It is built on [Debian](https://www.debian.org), [KDE](https://kde.org), [Calamares](https://calamares.io), [LibreOffice](https://www.libreoffice.org), [QEMU and KVM](https://www.qemu.org), [libvirt](https://libvirt.org), [FreeRDP](https://www.freerdp.com), [Evolution Data Server](https://gitlab.gnome.org/GNOME/evolution-data-server), [whisper.cpp](https://github.com/ggml-org/whisper.cpp) and [restic](https://restic.net). Thank you.
