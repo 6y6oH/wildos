@@ -1239,6 +1239,10 @@
             <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
             <translation>Denne delte mappe tager ikke imod flere forbindelser. Hvis den er på en Windows-pc, kan du hæve antallet af brugere under Avanceret deling for mappen.</translation>
         </message>
+        <message>
+            <source>Could not convert %1.</source>
+            <translation>%1 kunne ikke konverteres.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1965,6 +1969,10 @@
         <message>
             <source>Rename</source>
             <translation>Omdøb</translation>
+        </message>
+        <message>
+            <source>Convert to</source>
+            <translation>Konvertér til</translation>
         </message>
     </context>
     <context>

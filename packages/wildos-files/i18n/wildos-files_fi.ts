@@ -1239,6 +1239,10 @@
             <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
             <translation>Tämä jaettu kansio ei hyväksy enempää yhteyksiä. Jos se on Windows-tietokoneella, suurenna käyttäjien määrää kansion jakamisen lisäasetuksissa.</translation>
         </message>
+        <message>
+            <source>Could not convert %1.</source>
+            <translation>Muuntaminen ei onnistunut: %1.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1965,6 +1969,10 @@
         <message>
             <source>Rename</source>
             <translation>Nimeä uudelleen</translation>
+        </message>
+        <message>
+            <source>Convert to</source>
+            <translation>Muunna muotoon</translation>
         </message>
     </context>
     <context>

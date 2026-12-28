@@ -1241,6 +1241,10 @@
             <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
             <translation>Acest folder partajat nu mai acceptă conexiuni. Dacă este pe un PC cu Windows, mărește numărul de utilizatori din partajarea complexă a folderului.</translation>
         </message>
+        <message>
+            <source>Could not convert %1.</source>
+            <translation>Nu s-a putut converti %1.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1967,6 +1971,10 @@
         <message>
             <source>Rename</source>
             <translation>Redenumire</translation>
+        </message>
+        <message>
+            <source>Convert to</source>
+            <translation>Convertește în</translation>
         </message>
     </context>
     <context>

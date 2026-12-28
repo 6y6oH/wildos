@@ -1239,6 +1239,10 @@
             <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
             <translation>Deze gedeelde map accepteert geen verbindingen meer. Staat de map op een Windows-pc, verhoog dan het aantal gebruikers bij Geavanceerd delen van die map.</translation>
         </message>
+        <message>
+            <source>Could not convert %1.</source>
+            <translation>Kan %1 niet converteren.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1965,6 +1969,10 @@
         <message>
             <source>Rename</source>
             <translation>Naam wijzigen</translation>
+        </message>
+        <message>
+            <source>Convert to</source>
+            <translation>Converteren naar</translation>
         </message>
     </context>
     <context>

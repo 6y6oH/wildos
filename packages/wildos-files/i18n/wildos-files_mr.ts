@@ -1239,6 +1239,10 @@
             <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
             <translation>हे सामायिक फोल्डर आणखी कनेक्शन स्वीकारत नाही. ते Windows पीसीवर असल्यास, फोल्डरच्या प्रगत शेअरिंग सेटिंग्जमध्ये वापरकर्त्यांची संख्या वाढवा.</translation>
         </message>
+        <message>
+            <source>Could not convert %1.</source>
+            <translation>%1 रूपांतरित करता आले नाही.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1965,6 +1969,10 @@
         <message>
             <source>Rename</source>
             <translation>नाव बदला</translation>
+        </message>
+        <message>
+            <source>Convert to</source>
+            <translation>यामध्ये रूपांतरित करा</translation>
         </message>
     </context>
     <context>

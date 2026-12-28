@@ -172,6 +172,10 @@ public:
     // Compress to > ZIP File, 7z File or TAR File: format is "zip", "7z"
     // or "tar".
     Q_INVOKABLE void compressAs(const QList<QUrl> &urls, const QString &format);
+    // Convert to: the formats these pictures can be copied as ("jpg", "png",
+    // "webp"), none when one of them is not a picture, and the copying.
+    Q_INVOKABLE QStringList pictureTargets(const QList<QUrl> &urls) const;
+    Q_INVOKABLE void convertPictures(const QList<QUrl> &urls, const QString &format);
     // Archive (wildos-archive): Compress... opens its New archive with the
     // selection, Extract here unpacks archives beside themselves. Without
     // Archive, Files extracts them itself (extractjob.h), as it always does

@@ -1237,6 +1237,10 @@
             <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
             <translation>โฟลเดอร์ที่แชร์นี้ไม่รับการเชื่อมต่อเพิ่มแล้ว หากอยู่บนพีซี Windows ให้เพิ่มจำนวนผู้ใช้ในการตั้งค่าการแชร์ขั้นสูงของโฟลเดอร์</translation>
         </message>
+        <message>
+            <source>Could not convert %1.</source>
+            <translation>แปลง %1 ไม่ได้</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1963,6 +1967,10 @@
         <message>
             <source>Rename</source>
             <translation>เปลี่ยนชื่อ</translation>
+        </message>
+        <message>
+            <source>Convert to</source>
+            <translation>แปลงเป็น</translation>
         </message>
     </context>
     <context>

@@ -1239,6 +1239,10 @@
             <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
             <translation>இந்தப் பகிர்ந்த கோப்புறை மேலும் இணைப்புகளை ஏற்கவில்லை. இது Windows கணினியில் இருந்தால், கோப்புறையின் மேம்பட்ட பகிர்வு அமைப்புகளில் பயனர்களின் எண்ணிக்கையை அதிகரிக்கவும்.</translation>
         </message>
+        <message>
+            <source>Could not convert %1.</source>
+            <translation>%1 ஐ மாற்ற முடியவில்லை.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1965,6 +1969,10 @@
         <message>
             <source>Rename</source>
             <translation>மறுபெயரிடு</translation>
+        </message>
+        <message>
+            <source>Convert to</source>
+            <translation>இதற்கு மாற்று</translation>
         </message>
     </context>
     <context>

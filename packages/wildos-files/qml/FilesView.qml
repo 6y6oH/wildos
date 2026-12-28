@@ -1099,6 +1099,12 @@ Item {
                 formats.push({ text: qsTr("Additional options"), run: () => FileOps.compressWith(urls) });
             }
             entries.push({ text: qsTr("Compress to"), icon: "zip", submenu: formats });
+            const pictures = FileOps.pictureTargets(urls);
+            if (pictures.length > 0) {
+                const names = { jpg: "JPG", png: "PNG", webp: "WebP" };
+                entries.push({ text: qsTr("Convert to"), icon: "image", enabled: writable,
+                               submenu: pictures.map(p => ({ text: names[p], run: () => FileOps.convertPictures(urls, p) })) });
+            }
             // Advanced protection's Remove personal details, while it is
             // switched on, for the kinds of file it can clean.
             if (FileOps.canRemoveDetails(urls)) {

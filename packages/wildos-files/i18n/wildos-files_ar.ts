@@ -1247,6 +1247,10 @@
             <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
             <translation>لا يقبل هذا المجلد المشترك المزيد من الاتصالات. إذا كان على كمبيوتر يعمل بنظام Windows، فارفع عدد المستخدمين في إعدادات المشاركة المتقدمة للمجلد.</translation>
         </message>
+        <message>
+            <source>Could not convert %1.</source>
+            <translation>تعذّر تحويل %1.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1973,6 +1977,10 @@
         <message>
             <source>Rename</source>
             <translation>إعادة التسمية</translation>
+        </message>
+        <message>
+            <source>Convert to</source>
+            <translation>التحويل إلى</translation>
         </message>
     </context>
     <context>

@@ -1,3 +1,10 @@
+wildos-files (0.1.95) trixie; urgency=medium
+
+  * Convert to, in the menu of a picture: makes a JPG, PNG or WebP copy
+    beside it and leaves the original alone (#675).
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 28 Dec 2026 13:10:00 +0000
+
 wildos-files (0.1.94) trixie; urgency=medium
 
   * This computer no longer shows a drive for every running container when

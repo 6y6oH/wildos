@@ -1237,6 +1237,10 @@
             <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
             <translation>この共有フォルダーは、これ以上接続を受け付けていません。Windows PC にある場合は、フォルダーの「詳細な共有」でユーザー数を増やしてください。</translation>
         </message>
+        <message>
+            <source>Could not convert %1.</source>
+            <translation>%1 を変換できませんでした。</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1963,6 +1967,10 @@
         <message>
             <source>Rename</source>
             <translation>名前の変更</translation>
+        </message>
+        <message>
+            <source>Convert to</source>
+            <translation>変換</translation>
         </message>
     </context>
     <context>

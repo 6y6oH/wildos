@@ -1239,6 +1239,10 @@
             <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
             <translation>Hindi na tumatanggap ng iba pang koneksyon ang nakabahaging folder na ito. Kung nasa Windows PC ito, taasan ang bilang ng mga user sa Advanced Sharing ng folder.</translation>
         </message>
+        <message>
+            <source>Could not convert %1.</source>
+            <translation>Hindi ma-convert ang %1.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1965,6 +1969,10 @@
         <message>
             <source>Rename</source>
             <translation>Palitan ang pangalan</translation>
+        </message>
+        <message>
+            <source>Convert to</source>
+            <translation>I-convert sa</translation>
         </message>
     </context>
     <context>

@@ -54,6 +54,7 @@ qt_add_qml_module(wildos-files
         src/linkeddevices.cpp src/linkeddevices.h
         src/clouddrives.cpp src/clouddrives.h
         src/zipjob.cpp src/zipjob.h
+        src/convertpictures.cpp
         src/extractjob.cpp src/extractjob.h
         src/filemeta.cpp src/filemeta.h
         src/usermeta.cpp src/usermeta.h

@@ -1241,6 +1241,10 @@
             <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
             <translation>Tato sdílená složka už nepřijímá další připojení. Pokud je na počítači s Windows, zvyšte počet uživatelů v nastavení Rozšířené možnosti sdílení dané složky.</translation>
         </message>
+        <message>
+            <source>Could not convert %1.</source>
+            <translation>%1 se nepodařilo převést.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1967,6 +1971,10 @@
         <message>
             <source>Rename</source>
             <translation>Přejmenovat</translation>
+        </message>
+        <message>
+            <source>Convert to</source>
+            <translation>Převést na</translation>
         </message>
     </context>
     <context>

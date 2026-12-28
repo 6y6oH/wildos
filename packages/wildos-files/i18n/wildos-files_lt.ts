@@ -1241,6 +1241,10 @@
             <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
             <translation>Šis bendrinamas aplankas nebepriima daugiau ryšių. Jei jis yra „Windows“ kompiuteryje, padidinkite naudotojų skaičių aplanko išplėstinio bendrinimo nustatymuose.</translation>
         </message>
+        <message>
+            <source>Could not convert %1.</source>
+            <translation>Nepavyko konvertuoti: %1.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1967,6 +1971,10 @@
         <message>
             <source>Rename</source>
             <translation>Pervadinti</translation>
+        </message>
+        <message>
+            <source>Convert to</source>
+            <translation>Konvertuoti į</translation>
         </message>
     </context>
     <context>

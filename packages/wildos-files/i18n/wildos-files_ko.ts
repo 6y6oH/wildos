@@ -1237,6 +1237,10 @@
             <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
             <translation>이 공유 폴더는 더 이상 연결을 받지 않습니다. Windows PC에 있는 폴더라면 폴더의 고급 공유 설정에서 사용자 수를 늘리세요.</translation>
         </message>
+        <message>
+            <source>Could not convert %1.</source>
+            <translation>%1을(를) 변환할 수 없습니다.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1963,6 +1967,10 @@
         <message>
             <source>Rename</source>
             <translation>이름 바꾸기</translation>
+        </message>
+        <message>
+            <source>Convert to</source>
+            <translation>변환</translation>
         </message>
     </context>
     <context>

@@ -1237,6 +1237,10 @@
             <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
             <translation>Ez a megosztott mappa nem fogad több kapcsolatot. Ha Windowsos gépen van, növeld a felhasználók számát a mappa speciális megosztási beállításaiban.</translation>
         </message>
+        <message>
+            <source>Could not convert %1.</source>
+            <translation>Nem sikerült konvertálni: %1.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1963,6 +1967,10 @@
         <message>
             <source>Rename</source>
             <translation>Átnevezés</translation>
+        </message>
+        <message>
+            <source>Convert to</source>
+            <translation>Konvertálás</translation>
         </message>
     </context>
     <context>

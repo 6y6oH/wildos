@@ -1239,6 +1239,10 @@
             <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
             <translation>Esta carpeta compartida no acepta más conexiones. Si está en un PC con Windows, aumenta el número de usuarios en el uso compartido avanzado de la carpeta.</translation>
         </message>
+        <message>
+            <source>Could not convert %1.</source>
+            <translation>No se ha podido convertir %1.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1965,6 +1969,10 @@
         <message>
             <source>Rename</source>
             <translation>Cambiar nombre</translation>
+        </message>
+        <message>
+            <source>Convert to</source>
+            <translation>Convertir a</translation>
         </message>
     </context>
     <context>

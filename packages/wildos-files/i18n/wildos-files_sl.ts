@@ -1243,6 +1243,10 @@
             <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
             <translation>Ta mapa v skupni rabi ne sprejema več povezav. Če je v računalniku s sistemom Windows, povečajte število uporabnikov v nastavitvah napredne skupne rabe mape.</translation>
         </message>
+        <message>
+            <source>Could not convert %1.</source>
+            <translation>Ni bilo mogoče pretvoriti: %1.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1969,6 +1973,10 @@
         <message>
             <source>Rename</source>
             <translation>Preimenuj</translation>
+        </message>
+        <message>
+            <source>Convert to</source>
+            <translation>Pretvori v</translation>
         </message>
     </context>
     <context>

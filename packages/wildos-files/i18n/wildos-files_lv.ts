@@ -1241,6 +1241,10 @@
             <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
             <translation>Šī koplietotā mape vairs nepieņem savienojumus. Ja tā ir Windows datorā, palieliniet lietotāju skaitu mapes papildu koplietošanas iestatījumos.</translation>
         </message>
+        <message>
+            <source>Could not convert %1.</source>
+            <translation>Neizdevās konvertēt: %1.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1967,6 +1971,10 @@
         <message>
             <source>Rename</source>
             <translation>Pārdēvēt</translation>
+        </message>
+        <message>
+            <source>Convert to</source>
+            <translation>Konvertēt uz</translation>
         </message>
     </context>
     <context>

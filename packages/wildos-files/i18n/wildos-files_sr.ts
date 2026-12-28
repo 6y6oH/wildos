@@ -1241,6 +1241,10 @@
             <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
             <translation>Ова дељена фасцикла не прихвата више веза. Ако је на рачунару са системом Windows, повећајте број корисника у подешавањима напредног дељења фасцикле.</translation>
         </message>
+        <message>
+            <source>Could not convert %1.</source>
+            <translation>Није могуће конвертовати: %1.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1967,6 +1971,10 @@
         <message>
             <source>Rename</source>
             <translation>Преименуј</translation>
+        </message>
+        <message>
+            <source>Convert to</source>
+            <translation>Конвертуј у</translation>
         </message>
     </context>
     <context>
