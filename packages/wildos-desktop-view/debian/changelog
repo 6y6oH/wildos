@@ -1,3 +1,9 @@
+wildos-desktop-view (0.1.47) trixie; urgency=medium
+
+  * An app dragged out of Start gets a shortcut where it is let go (D683).
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 28 Dec 2026 15:01:11 +0000
+
 wildos-desktop-view (0.1.46) trixie; urgency=medium
 
   * Hovers fade in without passing through grey (#609).

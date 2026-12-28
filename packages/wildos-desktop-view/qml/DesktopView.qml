@@ -279,8 +279,23 @@ FocusScope {
         return true;
     }
 
+    // An app dragged out of Start gets a shortcut where it is let go.
+    function dropApp(drop, x, y) {
+        const format = "application/x-wildos-app";
+        if (drop.formats.indexOf(format) < 0) {
+            return false;
+        }
+        const p = inGrid(x, y);
+        desktopModel.setPlaceHint(p.x, p.y);
+        drop.accept(UI.System.addToDesktop(drop.getDataAsString(format)) ? Qt.LinkAction : Qt.IgnoreAction);
+        return true;
+    }
+
     function dropOnDesktop(drop) {
         DeskOps.activeView = view;
+        if (dropApp(drop, drop.x, drop.y)) {
+            return;
+        }
         if (isOurs(drop)) {
             const row = dragAnchorRow;
             const dx = drop.x - dragStart.x;
@@ -315,6 +330,9 @@ FocusScope {
 
     function dropOnItem(row, drop, x, y) {
         DeskOps.activeView = view;
+        if (dropApp(drop, x, y)) {
+            return;
+        }
         const target = desktopModel.urlAt(row);
         const urls = isOurs(drop) ? desktopModel.selectedUrls().filter(u => u.toString() !== target.toString()) : drop.urls;
         if (!urls || urls.length === 0) {

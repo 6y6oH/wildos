@@ -375,15 +375,36 @@ FocusScope {
                 anchors.fill: parent
                 hoverEnabled: true
                 acceptedButtons: Qt.LeftButton | Qt.RightButton
-                onPressed: list.currentIndex = appRow.index
+                property point pressedAt: Qt.point(0, 0)
+                property bool dragged: false
+                onPressed: event => {
+                    list.currentIndex = appRow.index;
+                    pressedAt = Qt.point(event.x, event.y);
+                    dragged = false;
+                    // A mouse takes the app with it; a finger scrolls.
+                    preventStealing = event.source === Qt.MouseEventNotSynthesized;
+                }
+                onPositionChanged: event => {
+                    if (!dragged && preventStealing && (pressedButtons & Qt.LeftButton) && appRow.app
+                            && Math.hypot(event.x - pressedAt.x, event.y - pressedAt.y) >= Qt.styleHints.startDragDistance) {
+                        dragged = dragOut.start(String(appRow.app.favoriteId || ""), icon, () => mouse.pressed);
+                    }
+                }
                 onClicked: event => {
+                    if (dragged) {
+                        return;
+                    }
                     if (event.button === Qt.RightButton) {
                         list.requestMenu(appRow.index, appRow, event.x, event.y);
                     } else {
                         list.activate(appRow.index);
                     }
                 }
-                onPressAndHold: event => list.requestMenu(appRow.index, appRow, event.x, event.y)
+                onPressAndHold: event => {
+                    if (!dragged) {
+                        list.requestMenu(appRow.index, appRow, event.x, event.y);
+                    }
+                }
             }
 
             UI.FocusRing {
@@ -392,6 +413,11 @@ FocusScope {
                 visible: appRow.ListView.isCurrentItem && list.activeFocus && Nav.keyboard
             }
         }
+    }
+
+    DragOut {
+        id: dragOut
+        launcher: page.launcher
     }
 
     NavGrid {

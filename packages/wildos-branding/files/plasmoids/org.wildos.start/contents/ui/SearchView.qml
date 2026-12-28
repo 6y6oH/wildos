@@ -500,6 +500,11 @@ FocusScope {
         }
     }
 
+    DragOut {
+        id: dragOut
+        launcher: search.launcher
+    }
+
     Item {
         id: body
         anchors.top: chips.bottom
@@ -649,7 +654,25 @@ FocusScope {
                     anchors.fill: parent
                     hoverEnabled: true
                     acceptedButtons: Qt.LeftButton | Qt.RightButton
+                    property point pressedAt: Qt.point(0, 0)
+                    property bool dragged: false
+                    onPressed: event => {
+                        pressedAt = Qt.point(event.x, event.y);
+                        dragged = false;
+                        preventStealing = event.source === Qt.MouseEventNotSynthesized;
+                    }
+                    onPositionChanged: event => {
+                        if (dragged || !preventStealing || !(pressedButtons & Qt.LeftButton)
+                                || Math.hypot(event.x - pressedAt.x, event.y - pressedAt.y) < Qt.styleHints.startDragDistance) {
+                            return;
+                        }
+                        const match = search.modelOf(entry.modelData);
+                        dragged = match !== null && dragOut.start(String(match.model.favoriteId || ""), rowIcon, () => rowMouse.pressed);
+                    }
                     onClicked: event => {
+                        if (dragged) {
+                            return;
+                        }
                         search.selected = entry.index;
                         search.chosen = true;
                         if (event.button === Qt.LeftButton) {

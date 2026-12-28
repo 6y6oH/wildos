@@ -22,6 +22,8 @@ import WildOS.UI as UI
 //   its preview at once.
 // - Dropped on an app, the two become a folder; on a folder, the app joins.
 //   Dropped outside the grid, it goes back where it came from.
+// - An app pulled out of Start's window can be let go on the desktop, which
+//   gives it a shortcut there. Its pin stays.
 // - Dragged 18 px past an open folder's edge, an app leaves it: the folder
 //   closes behind it and the drag carries on over the grid. A folder left
 //   with one app turns back into that app.
@@ -226,6 +228,16 @@ FocusScope {
     onColumnsChanged: relayout()
     onMaxRowsChanged: relayout()
     onCellHeightChanged: relayout()
+
+    function nodeOf(id: string): var {
+        for (let i = 0; i < nodes.count; i++) {
+            const node = nodes.itemAt(i);
+            if (node && node.appId === id) {
+                return node;
+            }
+        }
+        return null;
+    }
 
     function appRow(id: string): int {
         return home.pinIds().indexOf(id);
@@ -843,6 +855,7 @@ FocusScope {
         delegate: Item {
             id: node
             required property string appId
+            readonly property Item picture: icon
             readonly property var spot: scene.spots.apps[appId] || null
             readonly property var info: scene.home.pinRevision >= 0 ? scene.appData(appId) : null
             // Start's right-click menu reads the app from here.
@@ -975,6 +988,11 @@ FocusScope {
         home.menuRequested(home.pins, appRow(id), item || scene, at.x, at.y, true);
     }
 
+    DragOut {
+        id: dragOut
+        launcher: scene.home.launcher
+    }
+
     MouseArea {
         id: area
         anchors.fill: parent
@@ -989,6 +1007,8 @@ FocusScope {
         property point pressedAt: Qt.point(0, 0)
         property point grabOffset: Qt.point(0, 0)
         property bool moved: false
+        // Handed over to the desktop, or about to be.
+        property bool leaving: false
 
         function local(event: var): point {
             return Qt.point(event.x, event.y - (scene.folderOpen ? 200 : 0));
@@ -1018,12 +1038,21 @@ FocusScope {
                 }
             }
             scene.moveTo(p.x - grabOffset.x, p.y - grabOffset.y);
+            const at = area.mapToItem(null, event.x, event.y);
+            const outside = at.x < 0 || at.y < 0 || at.x > area.Window.width || at.y > area.Window.height;
+            if (outside && !leaving && scene.drag.kind === "app") {
+                const node = scene.nodeOf(scene.drag.id);
+                leaving = node !== null && dragOut.start(scene.drag.id, node.picture, () => area.pressed);
+            } else if (!outside) {
+                leaving = false;
+            }
         }
         onExited: hoverLight.index = -1
         onPressed: event => {
             const p = local(event);
             pressedAt = p;
             moved = false;
+            leaving = false;
             pressedKey = scene.keyAt(p.x, p.y);
             if (scene.folderOpen && pressedKey.length === 0) {
                 // Outside the panel: the scrim's click, which closes it.

@@ -1,3 +1,10 @@
+wildos-branding (0.1.325) trixie; urgency=medium
+
+  * Apps can be dragged from Start to the desktop, from the pinned apps, all
+    apps and search (D683).
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 28 Dec 2026 15:01:11 +0000
+
 wildos-branding (0.1.324) trixie; urgency=medium
 
   * Messages that can be answered have a Reply button, in the pop-up and in
