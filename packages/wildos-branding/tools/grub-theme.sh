@@ -78,7 +78,7 @@ text() {
 
 # The artboard's dawn glow along the bottom edge is left out: GRUB cannot
 # move things by screen height, and on screens 800px tall or less the menu
-# and the countdown's solid frames sit inside it and cut it off.
+# sits inside it, so it would be cut off.
 
 # The logo tile and the wordmark, 16px apart, as one centred row.
 rsvg-convert -w 56 -h 56 "$logo" -o "$work/logo.png"
@@ -261,111 +261,18 @@ EOF
     exit 0
 fi
 
-# The hint line under the menu, counting down to "Install Wild OS".
-#
-# GRUB's own countdown label needs a font, so the number is drawn by progress
-# bars, which GRUB updates every second (theme id "__timeout__"). The bottom
-# bar shows the whole line with 8 seconds. Above it, bar j's highlight has the
-# number for j seconds gone as its left end and a transparent spacer as its
-# right end, sized so GRUB, which skips a highlight narrower than its two ends,
-# only draws it once j seconds have passed. The newest second's bar is on top.
-# A keypress stops the countdown and hides every bar, which leaves the plain
-# hint underneath.
-#
-# GRUB clips a component at the screen's right edge, so these bars must be
-# narrow: each number gets a fixed cell (the widest digit), placed where the
-# centred line puts it. GRUB makes a progress bar at least 28px tall, so the
-# frames are 28px with the 16px line in their middle.
-countdown=8
-prefix='Use ↑ and ↓ to choose, then press Enter. Starting "Install Wild OS" in '
-
-# advance STRING: how far 13px Albert Sans moves the pen, measured from where a
-# marker drawn after the string lands.
-marker_x() {
-    svg "$work/m.png" 700 28 "$(text 10 19 13 400 1 start "$1")"
-    magick "$work/m.png" -format '%@' info: | sed 's/.*+\([0-9]*\)+.*/\1/'
-}
-advance() {
-    local s=$1
-    s=${s//&/&amp;}; s=${s//</&lt;}; s=${s//\"/&quot;}
-    svg "$work/m.png" 700 28 "<text xml:space='preserve' x='10' y='19' font-family='Albert Sans' font-size='13' fill='#fff'><tspan fill-opacity='0'>$s</tspan>H</text>"
-    echo $(($(magick "$work/m.png" -format '%@' info: | sed 's/.*+\([0-9]*\)+.*/\1/') - $(marker_x H)))
-}
-cell=0
-for d in 0 1 2 3 4 5 6 7 8 9; do
-    w=$(advance "$d")
-    [ "$w" -gt $cell ] && cell=$w
-done
-prefix_w=$(advance "$prefix")
-suffix_w=$(advance " seconds.")
-x0=$(( (hint_w - prefix_w - cell - suffix_w) / 2 ))
-xd=$((x0 + prefix_w))
-
-digit_x=$((2 * xd + cell))
-digit_x=$((digit_x / 2)).$((digit_x % 2 * 5))
-
-line() {
-    local unit=" seconds."
-    [ "$1" -eq 1 ] && unit=" second."
-    svg "$2" $hint_w 28 "$(text $x0 19 13 400 0.7 start "$prefix")$(text $digit_x 19 13 400 0.7 middle "$1")$(text $((xd + cell)) 19 13 400 0.7 start "$unit")" "$bg"
-}
 svg "$out/hint-advanced.png" $hint_w 16 "$(text 300 13 13 400 0.7 middle "Use ↑ and ↓ to choose, then press Enter. Press Esc to go back.")"
-
-magick -size 1x1 xc:none "PNG32:$out/blank_c.png"
-line $countdown "$out/count${countdown}_c.png"
-# The last second also drops the "s", so its frame covers the whole word.
-last_w=$((cell + suffix_w + 1))
-# Bar j's highlight needs j steps of the bar's width, which GRUB makes at
-# least 200px: step must leave room for every frame plus a 1px spacer.
-step=$(( (200 + countdown - 1) / countdown ))
-[ $step -le $cell ] && step=$((cell + 1))
-[ $(((countdown - 1) * step)) -le $last_w ] && step=$(( last_w / (countdown - 1) + 1 ))
-for ((gone = 1; gone < countdown; gone++)); do
-    left=$((countdown - gone))
-    w=$cell; [ $left -eq 1 ] && w=$last_w
-    line $left "$work/line.png"
-    magick "$work/line.png" -crop ${w}x28+$xd+0 +repage "PNG32:$out/count${left}_w.png"
-    magick -size $((gone * step - w))x28 xc:none "PNG32:$out/count${left}_e.png"
-done
 
 # How far down the language list the entries shown are.
 magick -size 4x4 xc:'rgba(232,236,248,0.5)' "PNG32:$out/thumb_c.png"
 magick -size 4x4 xc:'rgba(232,236,248,0.08)' "PNG32:$out/track_c.png"
 
-# theme FILE HINT_IMAGE ENTRIES WITH_COUNTDOWN [SCROLLS]
+# theme FILE HINT_IMAGE ENTRIES [SCROLLS]
 theme() {
     local menu_h=$(($3 * 66 + ($3 - 1) * 6))
     local hint_top=$((-204 + menu_h + 40))
     {
         header "USB stick"
-        if [ "$4" = yes ]; then
-            for ((gone = countdown - 1; gone >= 1; gone--)); do
-                cat <<EOF
-
-+ progress_bar {
-    id = "__timeout__"
-    left = 50%$(printf %+d $((xd - hint_w / 2)))
-    top = 50%+$((hint_top - 6))
-    width = $((countdown * step))
-    height = 28
-    bar_style = "blank_*.png"
-    highlight_style = "count$((countdown - gone))_*.png"
-}
-EOF
-            done
-            cat <<EOF
-
-+ progress_bar {
-    id = "__timeout__"
-    left = 50%-$((hint_w / 2))
-    top = 50%+$((hint_top - 6))
-    width = $hint_w
-    height = 28
-    bar_style = "count${countdown}_*.png"
-    highlight_style = "blank_*.png"
-}
-EOF
-        fi
         cat <<EOF
 
 + image {
@@ -380,11 +287,11 @@ EOF
     file = "footer.png"
 }
 EOF
-        menu $((menu_h + 6)) "${5:-no}"
+        menu $((menu_h + 6)) "${4:-no}"
     } > "$out/$1"
 }
-theme theme.txt hint.png 5 yes
-theme advanced-efi.txt hint-advanced.png 4 no
-theme advanced-pc.txt hint-advanced.png 3 no
+theme theme.txt hint.png 5
+theme advanced-efi.txt hint-advanced.png 4
+theme advanced-pc.txt hint-advanced.png 3
 # The language list scrolls past six.
-theme language.txt hint-advanced.png 6 no yes
+theme language.txt hint-advanced.png 6 yes
