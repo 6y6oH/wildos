@@ -1503,11 +1503,13 @@ void Rail::syncPosition(RailWindow *w)
     }
     bool ok = false;
     const QPoint remote = toRemote(w->localPosition(), w->screen(), &ok);
-    if (!ok || (remote - w->frame().topLeft()).manhattanLength() <= 2) {
+    if (!ok || (remote - w->askedFrame().topLeft()).manhattanLength() <= 2) {
         return;
     }
     log(w->remoteId(), QStringLiteral("moved here: Windows moves it to %1,%2").arg(remote.x()).arg(remote.y()));
-    m_client->moveWindow(w->remoteId(), QRect(remote, w->frame().size()));
+    // A snap gives it a size just before its place, which Windows may not
+    // have taken yet: the old size here would undo it.
+    w->askFrame(QRect(remote, w->askedFrame().size()));
 }
 
 QScreen *Rail::screenOf(int monitor) const

@@ -61,6 +61,8 @@ constexpr int sizeSettleMs = 200;
 // How long Windows has to leave a window's size alone before the window
 // here is made to match it.
 constexpr int frameSettleMs = 800;
+// Windows answers a new place or size within this, or has refused it.
+constexpr int askedMs = 1000;
 
 QRect deviceRect(const QRect &logical, qreal dpr, const QSize &bounds)
 {
@@ -445,6 +447,9 @@ void RailWindow::setFrame(const QRect &frame)
 {
     const bool resized = frame.size() != m_frame.size();
     m_frame = frame;
+    if (m_frame == m_asked) {
+        m_asked = QRect();
+    }
     if ((m_minTrack.isValid() || m_maxTrack.isValid())
         && (std::abs(scale() - m_trackScale) > 0.001 || monitors::at(m_rail->layout(), m_frame) != m_trackMonitor)) {
         applyMinMax();
@@ -762,6 +767,18 @@ void RailWindow::exposeEvent(QExposeEvent *)
     m_screenSettle.start();
 }
 
+void RailWindow::askFrame(const QRect &frame)
+{
+    m_asked = frame;
+    m_askedAt.start();
+    m_client->moveWindow(m_id, frame);
+}
+
+QRect RailWindow::askedFrame() const
+{
+    return m_asked.isValid() && m_askedAt.elapsed() < askedMs ? m_asked : m_frame;
+}
+
 void RailWindow::resizeEvent(QResizeEvent *event)
 {
     m_store->resize(event->size());
@@ -782,9 +799,9 @@ void RailWindow::resizeEvent(QResizeEvent *event)
         const bool maximized = windowStates() & Qt::WindowMaximized;
         if (maximized) {
             sendWorkArea(event->size());
-        } else if (logicalSize(m_frame.size()) != event->size() && m_frame.isValid() && m_follow.monitor < 0) {
+        } else if (logicalSize(askedFrame().size()) != event->size() && m_frame.isValid() && m_follow.monitor < 0) {
             m_sizeSettle.start();
-            m_client->moveWindow(m_id, QRect(m_frame.topLeft(), remote));
+            askFrame(QRect(askedFrame().topLeft(), remote));
         }
     }
 }

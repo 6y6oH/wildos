@@ -11,6 +11,8 @@ wildos-rdp (0.1.55) trixie; urgency=medium
     Windows is slowing the app down.
   * An app that is slow can wait on the taskbar and opens by itself.
   * Switching your keyboard layout switches it in open Windows apps too.
+  * A Windows app snapped to a side fills it, instead of jumping back to the
+    size it had.
 
  -- Wild OS Developers <dev@wildos.io>  Mon, 28 Dec 2026 18:00:00 +0000
 

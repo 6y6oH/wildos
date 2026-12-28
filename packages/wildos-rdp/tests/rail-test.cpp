@@ -470,6 +470,38 @@ private Q_SLOTS:
         QCOMPARE(rail.opening(ask(QStringLiteral("s2"))).line, QStringLiteral("Opening Word"));
     }
 
+    // A snap sizes the window and then places it, before Windows has
+    // answered either: the place must not bring the old size back.
+    void snappedWindowKeepsItsSize()
+    {
+        struct Moves : Client {
+            QList<QRect> sent;
+            void moveWindow(quint32, const QRect &frame) override { sent << frame; }
+        } client;
+        Rail rail(&client, 1.0);
+        Monitor screen;
+        screen.name = QGuiApplication::primaryScreen()->name();
+        screen.logical = QRect(QPoint(0, 0), QGuiApplication::primaryScreen()->size());
+        screen.rect = screen.logical;
+        rail.setLayout({screen});
+        Q_EMIT client.desktopSynced();
+        const QString paint = QStringLiteral("C:\\Windows\\mspaint.exe");
+        Q_EMIT client.windowChanged(created(0x300aa, 5, QSize(500, 300), QStringLiteral("Paint")));
+        Q_EMIT client.windowProcess(0x300aa, paint, QString(), 77);
+        rail.setWindowApp(0x300aa, QStringLiteral("wildos-winmode-paint"));
+        Q_EMIT client.surfaceDamaged(0x300aa, 3, QRect(0, 0, 500, 300), QSize(500, 300));
+        RailWindow *w = rail.window(0x300aa);
+        QTRY_VERIFY_WITH_TIMEOUT(w && w->isVisible(), 3000);
+        QTest::qWait(100);
+        client.sent.clear();
+        w->resize(400, 560);
+        QTRY_COMPARE_WITH_TIMEOUT(client.sent.size(), 1, 1000);
+        QCOMPARE(client.sent[0].size(), QSize(400, 560));
+        rail.placed(w->placeKey(), QPoint(400, 40));
+        QCOMPARE(client.sent.size(), 2);
+        QCOMPARE(client.sent[1], QRect(400, 40, 400, 560));
+    }
+
     // Nothing of the app is on screen before it has drawn, and then it is at
     // Windows' own size.
     void shownOnlyOnceDrawn()

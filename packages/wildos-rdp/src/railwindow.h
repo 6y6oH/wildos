@@ -43,6 +43,10 @@ public:
     bool setRemoteFullScreen(bool full, QScreen *screen);
     // Where Windows has the window, in its desktop's pixels.
     QRect frame() const { return m_frame; }
+    // Asks Windows for a frame. Until Windows answers, askedFrame is that
+    // one: the next request changes only its own part of it.
+    void askFrame(const QRect &frame);
+    QRect askedFrame() const;
     Rail *rail() const { return m_rail; }
     // Ties the window to the one the org.wildos.rdp.place KWin script sees:
     // a Wayland client can't learn where its own window is.
@@ -199,6 +203,8 @@ private:
     // The solid area last told to the compositor (WaylandExtras::setOpaque).
     QRect m_opaqueSent;
     QRect m_frame;
+    QRect m_asked;
+    QElapsedTimer m_askedAt;
     // The smallest and largest sizes Windows last gave, in its pixels, and
     // the scale they were turned into sizes here at: a window that goes to
     // a screen at another scale has them worked out again.
