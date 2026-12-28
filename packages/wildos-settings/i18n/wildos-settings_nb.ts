@@ -12698,12 +12698,8 @@
             <translation>Oppdag påloggingssider</translation>
         </message>
         <message>
-            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
-            <translation>For Wi-Fi på hoteller og kafeer. Spør wildos.io hver gang du kobler til et Wi-Fi-nettverk, og sender ingenting om deg.</translation>
-        </message>
-        <message>
-            <source>Encrypted wherever the network allows it. Choose it again to never use plain DNS</source>
-            <translation>Kryptert der nettverket tillater det. Velg den på nytt for aldri å bruke ukryptert DNS</translation>
+            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a network, and sends nothing about you.</source>
+            <translation>For Wi-Fi på hoteller og kafeer. Spør wildos.io hver gang du kobler til et nettverk, og sender ingenting om deg.</translation>
         </message>
     </context>
     <context>

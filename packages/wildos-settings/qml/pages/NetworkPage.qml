@@ -70,7 +70,7 @@ PageScroll {
             visible: summary.signIn
             kind: "primary"
             text: qsTr("Open sign-in page")
-            onClicked: Qt.openUrlExternally(summary.status.networkCheckUrl)
+            onClicked: Qt.openUrlExternally("wildos-sign-in:")
         }
     }
 

@@ -1,3 +1,14 @@
+wildos-settings (0.1.360) trixie; urgency=medium
+
+  * Encrypted DNS never falls back to plain text. After an interruption the
+    network's own servers were asked instead, while Settings said Encrypted.
+  * On a network that blocks encrypted DNS on its own port, lookups go to the
+    same provider over HTTPS.
+  * Sign-in pages are found without looking a name up, on a cable too. Only
+    opening one uses the network's own DNS, until you have signed in.
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 28 Dec 2026 23:52:39 +0000
+
 wildos-settings (0.1.359) trixie; urgency=medium
 
   * Driver, graphics and camera notices are back in Bengali, Catalan, Croatian,

@@ -12698,12 +12698,8 @@
             <translation>साइन-इन पेज ओळखा</translation>
         </message>
         <message>
-            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
-            <translation>हॉटेल आणि कॅफेमधील Wi-Fi साठी. तुम्ही Wi-Fi नेटवर्कशी जोडता तेव्हा प्रत्येक वेळी wildos.io ला विचारते, आणि तुमच्याबद्दल काहीही पाठवत नाही.</translation>
-        </message>
-        <message>
-            <source>Encrypted wherever the network allows it. Choose it again to never use plain DNS</source>
-            <translation>नेटवर्क परवानगी देते तिथे एन्क्रिप्ट केलेले. एन्क्रिप्ट न केलेला DNS कधीही न वापरण्यासाठी ते पुन्हा निवडा</translation>
+            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a network, and sends nothing about you.</source>
+            <translation>हॉटेल आणि कॅफेमधील Wi-Fi साठी. तुम्ही एखाद्या नेटवर्कशी जोडता तेव्हा प्रत्येक वेळी wildos.io ला विचारते, आणि तुमच्याबद्दल काहीही पाठवत नाही.</translation>
         </message>
     </context>
     <context>

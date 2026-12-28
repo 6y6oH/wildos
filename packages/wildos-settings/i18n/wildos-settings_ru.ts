@@ -12706,12 +12706,8 @@
             <translation>Обнаруживать страницы входа</translation>
         </message>
         <message>
-            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
-            <translation>Для Wi-Fi в отелях и кафе. При каждом подключении к сети Wi-Fi отправляет запрос на wildos.io и ничего не сообщает о вас.</translation>
-        </message>
-        <message>
-            <source>Encrypted wherever the network allows it. Choose it again to never use plain DNS</source>
-            <translation>Шифруется везде, где это позволяет сеть. Выберите ещё раз, чтобы никогда не использовать DNS без шифрования</translation>
+            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a network, and sends nothing about you.</source>
+            <translation>Для Wi-Fi в отелях и кафе. При каждом подключении к сети отправляет запрос на wildos.io и ничего не сообщает о вас.</translation>
         </message>
     </context>
     <context>

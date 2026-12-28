@@ -3,12 +3,11 @@
 // Encrypted DNS by default. NetworkManager has no setting for a default DNS
 // server, and systemd-resolved's global servers would be asked alongside a
 // network's own rather than ahead of them. So each Wi-Fi and Ethernet
-// profile is given Quad9 the first time this service sees it: asked first,
-// over TLS wherever the network allows, with the network's own servers kept
-// behind it so sign-in pages on hotel and café Wi-Fi still load (see
-// NetShared::dnsModifyArgs). A profile that already names its own DNS
-// servers is left as it is, and so is anything the person changes
-// afterwards: each profile is only ever defaulted once.
+// profile is given Quad9 over TLS the first time this service sees it, and
+// nothing behind it: a lookup goes out encrypted or not at all. A profile
+// that already names its own DNS servers is left as it is, and so is
+// anything the person changes afterwards: each profile is only ever
+// defaulted once.
 //
 // Wi-Fi networks with a password of their own are given one private
 // hardware address each in the same way, once (stampAddresses), in place of
@@ -21,11 +20,10 @@
 // Settings > Privacy and security > Advanced protection's Encrypted DNS
 // (dns, dns_strict and dns_provider in /etc/wildos/advanced-protection).
 // On is the default above, with the chosen provider in Quad9's place.
-// Strict (Maximum protection) makes every network Wild OS looks after use
-// the provider over TLS only, with nothing sent in plain text: the
-// profiles defaulted above and those left on the network's own servers.
-// Off, the person's choice, puts the profiles on Wild OS's default back on
-// the network's own servers, unencrypted, and new profiles stay there.
+// Strict (Maximum protection) also takes over the networks somebody left on
+// their own servers. Off, the person's choice, puts the profiles on Wild
+// OS's default on the network's own servers, unencrypted, and new profiles
+// stay there.
 // Servers someone typed in, or a provider picked for one network in
 // Advanced network settings, stay as they are. Each profile changed is
 // noted with what it had, so coming back to on puts that back.
@@ -62,8 +60,10 @@
 // question a new network brings up answers here for Public (KeepPublic).
 //
 // Wi-Fi that wants the person to sign in on a page first is noticed by
-// SignInPage (signinpage.h), and DNS that fell back to plain text is brought
-// back to encrypted by DnsKeeper (dnskeeper.h).
+// SignInPage (signinpage.h). Opening that page (OpenSignIn) is the one time
+// lookups go to the network's own servers in plain text. Where a network
+// lets encrypted lookups out on the web's port only, DnsRoad (dnsroad.h)
+// takes them that way.
 //
 // Settings > System > History: as the lid closes, settings-history notes
 // what decides whether anything happens next (KDE's lid setting, other
@@ -76,7 +76,7 @@
 #include "hotspot.h"
 #include "netshared.h"
 #include "noaddress.h"
-#include "dnskeeper.h"
+#include "dnsroad.h"
 #include "signinpage.h"
 
 #include <QCoreApplication>
@@ -345,6 +345,11 @@ public:
         reconcile();
     }
 
+    void signIn(SignInPage *page)
+    {
+        m_signIn = page;
+    }
+
     // The hotspot is about to come up on this interface, or has gone. The
     // kill switch covers it before anyone can join.
     void sharing(const QString &interface)
@@ -369,6 +374,14 @@ public Q_SLOTS:
             m_armed.remove(uuid);
         }
         schedule();
+    }
+
+    // "Open sign-in page": the address for the browser. It puts this network
+    // on its own servers for the time it takes, which only happens while a
+    // sign-in page is in the way.
+    Q_SCRIPTABLE QString OpenSignIn()
+    {
+        return m_signIn ? m_signIn->open() : QString();
     }
 
     // "What the firewall blocked" > Clear the list. It only empties a list
@@ -657,8 +670,8 @@ private:
         }
     }
 
-    // Networks still on Mullvad's closed DNS servers move to Quad9, as
-    // strict or as easy-going as they were. Each is looked at once per run.
+    // Networks still on Mullvad's closed DNS servers move to Quad9. Each is
+    // looked at once per run.
     void retireMullvad(const QHash<QString, QPair<QString, QString>> &all)
     {
         for (auto it = all.cbegin(); it != all.cend(); ++it) {
@@ -676,12 +689,10 @@ private:
                 continue;
             }
             const QVariantMap ipv4 = p.value(QStringLiteral("ipv4"));
-            const int tls = p.value(QStringLiteral("connection")).value(QStringLiteral("dns-over-tls"), -1).toInt();
-            const bool asDefault = tls == 1 && !ipv4.value(QStringLiteral("ignore-auto-dns")).toBool();
             bool ok = false;
             nmcli(QStringList{QStringLiteral("connection"), QStringLiteral("modify"), uuid}
                       + NetShared::dnsModifyArgs(QStringLiteral("quad9"), {}, NetShared::ipv4TakesDns(ipv4.value(QStringLiteral("method")).toString()),
-                                                 NetShared::ipv6TakesDns(p.value(QStringLiteral("ipv6")).value(QStringLiteral("method")).toString()), asDefault),
+                                                 NetShared::ipv6TakesDns(p.value(QStringLiteral("ipv6")).value(QStringLiteral("method")).toString())),
                   &ok);
             if (ok) {
                 m_reapply.insert(uuid);
@@ -719,15 +730,17 @@ private:
             // With Encrypted DNS off the profile keeps the network's own
             // servers, noted as owed the default when it is switched on.
             if (dnsMode() == QLatin1String("off")) {
-                m_held.insert(uuid, QStringLiteral("default"));
+                keepNote(uuid, QStringLiteral("off:") + dnsProvider());
                 heldChanged = true;
                 continue;
             }
             bool ok = false;
             nmcli(QStringList{QStringLiteral("connection"), QStringLiteral("modify"), uuid}
-                      + NetShared::dnsModifyArgs(dnsProvider(), {}, NetShared::ipv4TakesDns(method4), NetShared::ipv6TakesDns(method6), true),
+                      + NetShared::dnsModifyArgs(dnsProvider(), {}, NetShared::ipv4TakesDns(method4), NetShared::ipv6TakesDns(method6)),
                   &ok);
             if (ok) {
+                keepNote(uuid, QStringLiteral("default:") + dnsProvider());
+                heldChanged = true;
                 m_reapply.insert(uuid);
             }
         }
@@ -760,6 +773,15 @@ private:
             text += it.key() + QLatin1Char(' ') + it.value() + QLatin1Char('\n');
         }
         writeFile(heldFile, text);
+    }
+
+    void keepNote(const QString &uuid, const QString &note)
+    {
+        if (note.isEmpty()) {
+            m_held.remove(uuid);
+        } else {
+            m_held.insert(uuid, note);
+        }
     }
 
     static QString dnsProvider()
@@ -808,58 +830,22 @@ private:
             const bool ignoreAuto = ipv4.value(QStringLiteral("ignore-auto-dns")).toBool();
             const QString now = NetShared::dnsChoice(NetShared::profileDnsAddresses(p), ignoreAuto);
             const int tls = p.value(QStringLiteral("connection")).value(QStringLiteral("dns-over-tls"), -1).toInt();
-            // NetShared::dnsModifyArgs' asDefault: a provider, opportunistic,
-            // with the network's own servers behind it.
-            const bool wildosDefault = NetShared::provider(now) && tls == 1 && !ignoreAuto;
-            // What strict and off leave a profile with. A noted profile that
-            // looks like neither was changed by the person since, in
-            // Advanced network settings, and is theirs again.
-            const bool asLeft = (NetShared::provider(now) && tls == 2 && ignoreAuto) || now == QLatin1String("automatic");
-            if (m_held.contains(uuid) && !asLeft) {
-                m_held.remove(uuid);
-                heldChanged = true;
-                continue;
-            }
-            const bool held = m_held.contains(uuid);
-
-            QString target;
-            bool asDefault = false;
-            if (mode == QLatin1String("strict")) {
-                if (held ? !(now == provider && tls == 2) : (wildosDefault || now == QLatin1String("automatic"))) {
-                    if (!held) {
-                        m_held.insert(uuid, wildosDefault ? QStringLiteral("default") : QStringLiteral("automatic"));
-                        heldChanged = true;
-                    }
-                    target = provider;
+            const QString note = m_held.value(uuid);
+            const NetShared::DnsPlan plan = NetShared::dnsPlan(mode, provider, note, now, tls, ignoreAuto);
+            if (plan.target.isEmpty()) {
+                if (plan.note != note) {
+                    keepNote(uuid, plan.note);
+                    heldChanged = true;
                 }
-            } else if (mode == QLatin1String("off")) {
-                if (held ? now != QLatin1String("automatic") : wildosDefault) {
-                    if (!held) {
-                        m_held.insert(uuid, QStringLiteral("default"));
-                        heldChanged = true;
-                    }
-                    target = QStringLiteral("automatic");
-                }
-            } else if (held) {
-                const QString before = m_held.take(uuid);
-                heldChanged = true;
-                target = before == QLatin1String("automatic") ? QStringLiteral("automatic") : provider;
-                asDefault = target != QLatin1String("automatic");
-                if (target == now && (!asDefault || tls == 1)) {
-                    target.clear();
-                }
-            } else if (wildosDefault && now != provider) {
-                target = provider;
-                asDefault = true;
-            }
-            if (target.isEmpty()) {
                 continue;
             }
             bool ok = false;
             nmcli(QStringList{QStringLiteral("connection"), QStringLiteral("modify"), uuid}
-                      + NetShared::dnsModifyArgs(target, {}, NetShared::ipv4TakesDns(method4), NetShared::ipv6TakesDns(method6), asDefault),
+                      + NetShared::dnsModifyArgs(plan.target, {}, NetShared::ipv4TakesDns(method4), NetShared::ipv6TakesDns(method6)),
                   &ok);
             if (ok) {
+                keepNote(uuid, plan.note);
+                heldChanged = true;
                 m_reapply.insert(uuid);
             }
         }
@@ -1249,6 +1235,7 @@ private:
     // they had, "default" or "automatic".
     QHash<QString, QString> m_held;
     QString m_dnsChoice;
+    SignInPage *m_signIn = nullptr;
     QSet<QString> m_dnsSeen;
     QHash<QString, Armed> m_armed;
     QSet<QString> m_userOff;
@@ -1273,7 +1260,9 @@ int main(int argc, char *argv[])
     NetworkService service;
     NoAddress noAddress;
     SignInPage signInPage;
-    DnsKeeper dnsKeeper;
+    service.signIn(&signInPage);
+    DnsRoad dnsRoad;
+    QObject::connect(&signInPage, &SignInPage::dnsChanged, &dnsRoad, &DnsRoad::look);
     Hotspot hotspot;
     QObject::connect(&hotspot, &Hotspot::aboutToShare, &service, &NetworkService::sharing);
     return app.exec();

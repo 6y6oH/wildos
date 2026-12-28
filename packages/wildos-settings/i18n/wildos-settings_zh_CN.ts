@@ -12690,12 +12690,8 @@
             <translation>检测登录页面</translation>
         </message>
         <message>
-            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
-            <translation>适用于酒店和咖啡馆的 Wi-Fi。每次加入 Wi-Fi 网络时都会询问 wildos.io，不会发送任何关于你的信息。</translation>
-        </message>
-        <message>
-            <source>Encrypted wherever the network allows it. Choose it again to never use plain DNS</source>
-            <translation>只要网络允许就会加密。再次选择即可永不使用未加密的 DNS</translation>
+            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a network, and sends nothing about you.</source>
+            <translation>适用于酒店和咖啡馆的 Wi-Fi。每次加入网络时都会询问 wildos.io，不会发送任何关于你的信息。</translation>
         </message>
     </context>
     <context>

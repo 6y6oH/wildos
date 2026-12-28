@@ -12698,12 +12698,8 @@
             <translation>Detectar páginas de login</translation>
         </message>
         <message>
-            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
-            <translation>Para o Wi-Fi de hotéis e cafés. Consulta wildos.io sempre que você se conecta a uma rede Wi-Fi e não envia nada sobre você.</translation>
-        </message>
-        <message>
-            <source>Encrypted wherever the network allows it. Choose it again to never use plain DNS</source>
-            <translation>Criptografado sempre que a rede permitir. Escolha de novo para nunca usar DNS sem criptografia</translation>
+            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a network, and sends nothing about you.</source>
+            <translation>Para o Wi-Fi de hotéis e cafés. Consulta wildos.io sempre que você se conecta a uma rede e não envia nada sobre você.</translation>
         </message>
     </context>
     <context>

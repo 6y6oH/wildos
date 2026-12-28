@@ -481,10 +481,10 @@ PageScroll {
                     onSwitched: on => Advanced.set("radios_idle_off", on)
                 }
 
-                // wildos-network. On is encrypted wherever the network
-                // allows it, and on every network or not at all under
-                // Maximum protection (dns_strict); off leaves each network
-                // on its own servers, unencrypted.
+                // wildos-network. On is encrypted or not at all; under
+                // Maximum protection (dns_strict) also on networks someone
+                // set to Automatic. Off leaves each network on its own
+                // servers, unencrypted.
                 OptionRow {
                     glyph: "globe-lock"
                     title: qsTr("Encrypted DNS")

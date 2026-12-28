@@ -12698,12 +12698,8 @@
             <translation>Pansinin ang mga sign-in page</translation>
         </message>
         <message>
-            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
-            <translation>Para sa Wi-Fi ng mga hotel at café. Nagtatanong sa wildos.io tuwing sasali ka sa Wi-Fi network, at walang ipinapadalang tungkol sa iyo.</translation>
-        </message>
-        <message>
-            <source>Encrypted wherever the network allows it. Choose it again to never use plain DNS</source>
-            <translation>Naka-encrypt kung saan pinapayagan ng network. Piliin itong muli para hindi kailanman gumamit ng DNS na hindi naka-encrypt</translation>
+            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a network, and sends nothing about you.</source>
+            <translation>Para sa Wi-Fi ng mga hotel at café. Nagtatanong sa wildos.io tuwing sasali ka sa isang network, at walang ipinapadalang tungkol sa iyo.</translation>
         </message>
     </context>
     <context>

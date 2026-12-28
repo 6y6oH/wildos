@@ -12706,12 +12706,8 @@
             <translation>Препознај странице за пријаву</translation>
         </message>
         <message>
-            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
-            <translation>За Wi-Fi у хотелима и кафићима. Шаље упит на wildos.io при сваком повезивању на Wi-Fi мрежу и не шаље ништа о вама.</translation>
-        </message>
-        <message>
-            <source>Encrypted wherever the network allows it. Choose it again to never use plain DNS</source>
-            <translation>Шифровано где год мрежа то дозвољава. Изаберите поново да се нешифровани DNS никада не користи</translation>
+            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a network, and sends nothing about you.</source>
+            <translation>За Wi-Fi у хотелима и кафићима. Шаље упит на wildos.io при сваком повезивању на мрежу и не шаље ништа о вама.</translation>
         </message>
     </context>
     <context>

@@ -206,7 +206,7 @@ Topic {
             if (answer.result === "portal") {
                 report({ findings: [{ id: "portal", blocks: true, icon: "account", title: qsTr("This network needs you to sign in."),
                     text: qsTr("Sign in on the page it shows, then check again."),
-                    link: { text: qsTr("Open sign-in page"), url: answer.address } }] });
+                    link: { text: qsTr("Open sign-in page"), url: "wildos-sign-in:" } }] });
                 return;
             }
             if (answer.result === "clock") {
@@ -256,7 +256,9 @@ Topic {
                 text: qsTr("A firewall on this network or your internet provider may be stopping it.") }] });
             return;
         }
-        if (current.dnsOnly) {
+        // Quad9 and Cloudflare are nearly always there; it is the line that
+        // isn't.
+        if (current.dns === "custom" && current.dnsOnly) {
             report({ findings: [{ id: "dnschosen", blocks: true, icon: "globe", title: qsTr("The DNS servers you chose don't answer"),
                 text: qsTr("This network uses only those to find websites. You can choose others."),
                 link: { text: qsTr("Advanced network settings"), page: "networkadvanced" } }] });

@@ -624,7 +624,7 @@ void NetworkSettings::setAddress(bool automatic, const QString &address, const Q
         // A manual address gets no DNS servers from the network, so a
         // network that was taking them uses Wild OS's default instead.
         if (m_current.value(QStringLiteral("dns")).toString() == QLatin1String("automatic")) {
-            settings << NetShared::dnsModifyArgs(QStringLiteral("quad9"), {}, true, false, true);
+            settings << NetShared::dnsModifyArgs(QStringLiteral("quad9"), {}, true, false);
         }
     }
     modifyCurrent(QStringLiteral("address"), settings, false, tr("The IP address was not changed"));

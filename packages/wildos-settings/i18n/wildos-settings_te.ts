@@ -12698,12 +12698,8 @@
             <translation>సైన్ ఇన్ పేజీలను గుర్తించు</translation>
         </message>
         <message>
-            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
-            <translation>హోటల్, కేఫ్ Wi-Fi కోసం. మీరు Wi-Fi నెట్‌వర్క్‌లో చేరిన ప్రతిసారీ wildos.ioని అడుగుతుంది, మీ గురించి ఏమీ పంపదు.</translation>
-        </message>
-        <message>
-            <source>Encrypted wherever the network allows it. Choose it again to never use plain DNS</source>
-            <translation>నెట్‌వర్క్ అనుమతించిన చోట ఎన్‌క్రిప్ట్ అవుతుంది. ఎన్‌క్రిప్ట్ కాని DNSని ఎప్పుడూ ఉపయోగించకుండా ఉండటానికి దీన్ని మళ్లీ ఎంచుకోండి</translation>
+            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a network, and sends nothing about you.</source>
+            <translation>హోటల్, కేఫ్ Wi-Fi కోసం. మీరు ఏదైనా నెట్‌వర్క్‌లో చేరిన ప్రతిసారీ wildos.ioని అడుగుతుంది, మీ గురించి ఏమీ పంపదు.</translation>
         </message>
     </context>
     <context>

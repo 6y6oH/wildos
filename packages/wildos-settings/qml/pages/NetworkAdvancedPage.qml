@@ -156,10 +156,6 @@ PageScroll {
         if (dnsShown === "custom" && !current.dnsEncrypted) {
             return qsTr("Not encrypted unless each server has its name after #");
         }
-        // Wild OS's default. A provider picked here has nothing behind it.
-        if (dnsShown === current.dns && !current.dnsOnly) {
-            return qsTr("Encrypted wherever the network allows it. Choose it again to never use plain DNS");
-        }
         return qsTr("Encrypted, so your provider can't see the sites you visit");
     }
 
@@ -374,7 +370,7 @@ PageScroll {
                         UI.SettingRow {
                             minHeight: 58
                             title: qsTr("Notice sign-in pages")
-                            description: qsTr("For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.")
+                            description: qsTr("For hotel and café Wi-Fi. Asks wildos.io each time you join a network, and sends nothing about you.")
                             status: NetworkSettings.signInCheck ? qsTr("On") : qsTr("Off")
 
                             UI.Toggle {
@@ -458,7 +454,7 @@ PageScroll {
                                         customDnsField.forceActiveFocus();
                                     } else {
                                         page.customDnsOpen = false;
-                                        if (choice !== page.current.dns || (choice !== "automatic" && !page.current.dnsOnly)) {
+                                        if (choice !== page.current.dns) {
                                             NetworkSettings.setDns(choice);
                                         }
                                     }

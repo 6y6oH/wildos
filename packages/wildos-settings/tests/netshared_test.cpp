@@ -50,6 +50,67 @@ private Q_SLOTS:
         QVERIFY(NetShared::startsItself({}));
         QVERIFY(!NetShared::startsItself({{QStringLiteral("connection"), {{QStringLiteral("autoconnect"), false}}}}));
     }
+    // Never plain text on a network Wild OS looks after, and never a change
+    // to one the person set themselves.
+    void dnsPlan_data()
+    {
+        QTest::addColumn<QString>("mode");
+        QTest::addColumn<QString>("note");
+        QTest::addColumn<QString>("now");
+        QTest::addColumn<int>("tls");
+        QTest::addColumn<bool>("ignoreAuto");
+        QTest::addColumn<QString>("target");
+        QTest::addColumn<QString>("after");
+        const auto row = [](const char *name, const char *mode, const char *note, const char *now, int tls, bool ignoreAuto, const char *target, const char *after) {
+            QTest::newRow(name) << QString::fromLatin1(mode) << QString::fromLatin1(note) << QString::fromLatin1(now) << tls << ignoreAuto
+                                << QString::fromLatin1(target) << QString::fromLatin1(after);
+        };
+        row("old default", "on", "", "quad9", 1, false, "quad9", "default:quad9");
+        row("old default, other provider", "on", "", "cloudflare", 1, false, "quad9", "default:quad9");
+        row("already right", "on", "default:quad9", "quad9", 2, true, "", "default:quad9");
+        row("provider changed in Settings", "on", "default:cloudflare", "cloudflare", 2, true, "quad9", "default:quad9");
+        row("picked by the person", "on", "", "cloudflare", 2, true, "", "");
+        row("picked by the person since", "on", "default:quad9", "cloudflare", 2, true, "", "");
+        row("typed in since", "on", "default:quad9", "custom", 0, true, "", "");
+        row("set to Automatic by the person", "on", "", "automatic", -1, false, "", "");
+        row("set to Automatic since", "on", "default:quad9", "automatic", -1, false, "", "");
+        row("switched off", "off", "default:quad9", "quad9", 2, true, "automatic", "off:quad9");
+        row("old default switched off", "off", "", "quad9", 1, false, "automatic", "off:quad9");
+        row("stays off", "off", "off:quad9", "automatic", -1, false, "", "off:quad9");
+        row("picked by the person, switched off", "off", "", "quad9", 2, true, "", "");
+        row("switched on again", "on", "off:quad9", "automatic", -1, false, "quad9", "default:quad9");
+        row("off before the update, on again", "on", "default", "automatic", -1, false, "quad9", "default:quad9");
+        row("Maximum before the update", "strict", "default", "quad9", 2, true, "", "default:quad9");
+        row("Maximum takes Automatic too", "strict", "", "automatic", -1, false, "quad9", "automatic:quad9");
+        row("back from Maximum", "on", "automatic:quad9", "quad9", 2, true, "automatic", "");
+        row("back from Maximum, old note", "on", "automatic", "quad9", 2, true, "automatic", "");
+        row("Maximum leaves typed servers", "strict", "", "custom", 2, true, "", "");
+    }
+    void dnsPlan()
+    {
+        QFETCH(QString, mode);
+        QFETCH(QString, note);
+        QFETCH(QString, now);
+        QFETCH(int, tls);
+        QFETCH(bool, ignoreAuto);
+        const NetShared::DnsPlan plan = NetShared::dnsPlan(mode, QStringLiteral("quad9"), note, now, tls, ignoreAuto);
+        QTEST(plan.target, "target");
+        QTEST(plan.note, "after");
+        // Going through it again changes nothing more.
+        const QString then = plan.target.isEmpty() ? now : plan.target;
+        const bool automatic = then == QLatin1String("automatic");
+        const NetShared::DnsPlan again = NetShared::dnsPlan(mode, QStringLiteral("quad9"), plan.note, then, plan.target.isEmpty() ? tls : automatic ? -1 : 2,
+                                                            plan.target.isEmpty() ? ignoreAuto : !automatic);
+        QCOMPARE(again.target, QString());
+        QCOMPARE(again.note, plan.note);
+    }
+    void providersAreEncryptedOnly()
+    {
+        const QStringList args = NetShared::dnsModifyArgs(QStringLiteral("quad9"), {}, true, true);
+        QCOMPARE(args.value(args.indexOf(QStringLiteral("connection.dns-over-tls")) + 1), QStringLiteral("yes"));
+        QCOMPARE(args.value(args.indexOf(QStringLiteral("ipv4.ignore-auto-dns")) + 1), QStringLiteral("yes"));
+        QCOMPARE(args.value(args.indexOf(QStringLiteral("ipv6.ignore-auto-dns")) + 1), QStringLiteral("yes"));
+    }
     void mullvadIsNoLongerOffered()
     {
         QVERIFY(!NetShared::provider(QStringLiteral("mullvad")));

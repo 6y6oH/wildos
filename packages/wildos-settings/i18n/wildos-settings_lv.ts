@@ -12706,12 +12706,8 @@
             <translation>Pamanīt pierakstīšanās lapas</translation>
         </message>
         <message>
-            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
-            <translation>Viesnīcu un kafejnīcu Wi-Fi tīkliem. Katru reizi, kad pievienojaties Wi-Fi tīklam, tiek nosūtīts vaicājums uz wildos.io, bet nekas par jums netiek sūtīts.</translation>
-        </message>
-        <message>
-            <source>Encrypted wherever the network allows it. Choose it again to never use plain DNS</source>
-            <translation>Šifrēts visur, kur tīkls to atļauj. Izvēlieties vēlreiz, lai nekad neizmantotu nešifrētu DNS</translation>
+            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a network, and sends nothing about you.</source>
+            <translation>Viesnīcu un kafejnīcu Wi-Fi tīkliem. Katru reizi, kad pievienojaties tīklam, tiek nosūtīts vaicājums uz wildos.io, bet nekas par jums netiek sūtīts.</translation>
         </message>
     </context>
     <context>

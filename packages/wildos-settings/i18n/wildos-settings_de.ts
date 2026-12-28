@@ -12698,12 +12698,8 @@
             <translation>Anmeldeseiten erkennen</translation>
         </message>
         <message>
-            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
-            <translation>Für WLAN in Hotels und Cafés. Fragt bei jeder Verbindung mit einem WLAN bei wildos.io nach und sendet nichts über Sie.</translation>
-        </message>
-        <message>
-            <source>Encrypted wherever the network allows it. Choose it again to never use plain DNS</source>
-            <translation>Verschlüsselt, wo das Netzwerk es zulässt. Erneut auswählen, um nie unverschlüsseltes DNS zu verwenden</translation>
+            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a network, and sends nothing about you.</source>
+            <translation>Für WLAN in Hotels und Cafés. Fragt bei jeder Verbindung mit einem Netzwerk bei wildos.io nach und sendet nichts über Sie.</translation>
         </message>
     </context>
     <context>

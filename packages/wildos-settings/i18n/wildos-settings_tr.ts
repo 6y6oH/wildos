@@ -12690,12 +12690,8 @@
             <translation>Oturum açma sayfalarını algıla</translation>
         </message>
         <message>
-            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
-            <translation>Otel ve kafe Wi-Fi ağları için. Bir Wi-Fi ağına her katıldığınızda wildos.io adresine sorar ve sizinle ilgili hiçbir şey göndermez.</translation>
-        </message>
-        <message>
-            <source>Encrypted wherever the network allows it. Choose it again to never use plain DNS</source>
-            <translation>Ağın izin verdiği her yerde şifrelenir. Şifrelenmemiş DNS'in hiç kullanılmaması için yeniden seçin</translation>
+            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a network, and sends nothing about you.</source>
+            <translation>Otel ve kafe Wi-Fi ağları için. Bir ağa her katıldığınızda wildos.io adresine sorar ve sizinle ilgili hiçbir şey göndermez.</translation>
         </message>
     </context>
     <context>

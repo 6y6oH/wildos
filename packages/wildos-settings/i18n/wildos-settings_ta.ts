@@ -12698,12 +12698,8 @@
             <translation>உள்நுழைவுப் பக்கங்களைக் கண்டறி</translation>
         </message>
         <message>
-            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
-            <translation>ஹோட்டல் மற்றும் கஃபே Wi-Fi க்கு. நீங்கள் Wi-Fi நெட்வொர்க்கில் இணையும் ஒவ்வொரு முறையும் wildos.io ஐக் கேட்கும், உங்களைப் பற்றி எதையும் அனுப்பாது.</translation>
-        </message>
-        <message>
-            <source>Encrypted wherever the network allows it. Choose it again to never use plain DNS</source>
-            <translation>நெட்வொர்க் அனுமதிக்கும் இடங்களில் குறியாக்கம் செய்யப்படும். குறியாக்கம் இல்லாத DNS-ஐ ஒருபோதும் பயன்படுத்தாமல் இருக்க இதை மீண்டும் தேர்ந்தெடுக்கவும்</translation>
+            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a network, and sends nothing about you.</source>
+            <translation>ஹோட்டல் மற்றும் கஃபே Wi-Fi க்கு. நீங்கள் ஒரு நெட்வொர்க்கில் இணையும் ஒவ்வொரு முறையும் wildos.io ஐக் கேட்கும், உங்களைப் பற்றி எதையும் அனுப்பாது.</translation>
         </message>
     </context>
     <context>

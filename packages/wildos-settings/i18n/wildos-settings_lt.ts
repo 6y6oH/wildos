@@ -12706,12 +12706,8 @@
             <translation>Aptikti prisijungimo puslapius</translation>
         </message>
         <message>
-            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
-            <translation>Viešbučių ir kavinių Wi-Fi. Kaskart jungiantis prie Wi-Fi tinklo kreipiamasi į wildos.io, bet nieko apie jus nesiunčiama.</translation>
-        </message>
-        <message>
-            <source>Encrypted wherever the network allows it. Choose it again to never use plain DNS</source>
-            <translation>Šifruojama visur, kur leidžia tinklas. Pasirinkite dar kartą, kad nešifruotas DNS niekada nebūtų naudojamas</translation>
+            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a network, and sends nothing about you.</source>
+            <translation>Viešbučių ir kavinių Wi-Fi. Kaskart jungiantis prie tinklo kreipiamasi į wildos.io, bet nieko apie jus nesiunčiama.</translation>
         </message>
     </context>
     <context>

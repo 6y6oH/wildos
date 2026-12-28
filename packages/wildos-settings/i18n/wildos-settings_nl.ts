@@ -12698,12 +12698,8 @@
             <translation>Aanmeldpagina's herkennen</translation>
         </message>
         <message>
-            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
-            <translation>Voor Wi-Fi in hotels en cafés. Vraagt het aan wildos.io telkens als je verbinding maakt met een Wi-Fi-netwerk en verstuurt niets over jou.</translation>
-        </message>
-        <message>
-            <source>Encrypted wherever the network allows it. Choose it again to never use plain DNS</source>
-            <translation>Versleuteld waar het netwerk dat toestaat. Kies dit opnieuw om nooit onversleutelde DNS te gebruiken</translation>
+            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a network, and sends nothing about you.</source>
+            <translation>Voor Wi-Fi in hotels en cafés. Vraagt het aan wildos.io telkens als je verbinding maakt met een netwerk en verstuurt niets over jou.</translation>
         </message>
     </context>
     <context>

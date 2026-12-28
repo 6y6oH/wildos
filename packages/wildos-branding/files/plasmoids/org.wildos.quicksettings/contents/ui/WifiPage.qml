@@ -115,7 +115,7 @@ FocusScope {
             text: qsTr("This network needs you to sign in.")
             actionText: qsTr("Open sign-in page")
             onAction: {
-                Qt.openUrlExternally(page.network.networkCheckUrl);
+                Qt.openUrlExternally("wildos-sign-in:");
                 page.quick.expanded = false;
             }
         }

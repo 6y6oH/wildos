@@ -131,7 +131,7 @@ void SignInNotice::actionInvoked(uint id, const QString &)
     if (!m_page.isEmpty()) {
         QProcess opener;
         opener.setProgram(QStringLiteral("xdg-open"));
-        opener.setArguments({m_page});
+        opener.setArguments({QStringLiteral("wildos-sign-in:")});
         // Lets a browser that is already open come to the front.
         QProcessEnvironment environment = QProcessEnvironment::systemEnvironment();
         if (!m_token.isEmpty()) {

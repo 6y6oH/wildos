@@ -229,14 +229,8 @@ void PcCheck::internet(const QStringList &dnsServers, const QJSValue &done)
         });
         return;
     }
-    const auto answered = [this, look, dnsServers, finish] {
-        if (--look->waiting > 0) {
-            return;
-        }
-        const bool named = std::any_of(look->answers.cbegin(), look->answers.cend(), [](const PcState::Answer &a) {
-            return a.found;
-        });
-        if (named || dnsServers.isEmpty()) {
+    const auto servers = [this, look, dnsServers, finish] {
+        if (!look->portal.isEmpty() || dnsServers.isEmpty()) {
             finish(false);
             return;
         }
@@ -269,6 +263,38 @@ void PcCheck::internet(const QStringList &dnsServers, const QJSValue &done)
                 socket->connectToHost(server, port);
             }
         }
+    };
+    const auto answered = [this, look, servers, finish] {
+        if (--look->waiting > 0) {
+            return;
+        }
+        const bool named = std::any_of(look->answers.cbegin(), look->answers.cend(), [](const PcState::Answer &a) {
+            return a.found;
+        });
+        if (named) {
+            finish(false);
+            return;
+        }
+        // A sign-in page holds encrypted lookups back, so no name is found
+        // there, but it answers for any address.
+        const QUrl front(NetShared::signInAddress);
+        QNetworkRequest request{QUrl(QStringLiteral("http://%1/").arg(NetShared::signInServer))};
+        request.setTransferTimeout(answerTimeout);
+        request.setRawHeader("Host", front.host().toLatin1());
+        request.setHeader(QNetworkRequest::UserAgentHeader, QByteArrayLiteral("Mozilla/5.0"));
+        request.setRawHeader("Accept-Language", "*");
+        request.setAttribute(QNetworkRequest::RedirectPolicyAttribute, QNetworkRequest::ManualRedirectPolicy);
+        request.setAttribute(QNetworkRequest::CacheLoadControlAttribute, QNetworkRequest::AlwaysNetwork);
+        QNetworkReply *page = m_web->head(request);
+        connect(page, &QNetworkReply::finished, this, [look, page, front, servers] {
+            page->deleteLater();
+            const int status = page->attribute(QNetworkRequest::HttpStatusCodeAttribute).toInt();
+            if (status > 0 && PcState::answeredElsewhere(status, QString::fromLatin1(page->rawHeader("Location")), front.host())) {
+                look->answers[0].elsewhere = true;
+                look->portal = front.toString();
+            }
+            servers();
+        });
     };
 
     for (int i = 0; i < look->hosts.size(); ++i) {

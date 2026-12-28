@@ -27,16 +27,20 @@ inline const QString nmService = QStringLiteral("org.freedesktop.NetworkManager"
 // Some of the chips it drives refuse any address but their own.
 inline const QString fixedAddressModule = QStringLiteral("/sys/module/wl");
 
-// Asked once each time a Wi-Fi network is joined, to see whether a sign-in
+// Asked once each time a network is joined, to see whether a sign-in
 // page answers in its place (networkd/signinpage.h), and what the browser
 // opens to get to that page. Plain HTTP, because only that can be answered
 // by somebody else. The server has to send people on to HTTPS under the same
 // name, or answer 204, or with the header "X-NetworkManager-Status: online".
 // It must never send an HSTS header: browsers would then skip plain HTTP.
 inline const QString signInAddress = QStringLiteral("http://wildos.io/");
-// Asked only when something else answered there: any of them answering is
-// proof of the internet. Updates come from these anyway.
-inline const QStringList signInConfirm{QStringLiteral("https://deb.wildos.io/"), QStringLiteral("https://deb.debian.org/")};
+// Asked only when something else answered there: it answering is
+// proof of the internet. Updates come from it anyway.
+inline const QStringList signInConfirm{QStringLiteral("https://deb.wildos.io/")};
+// Where both are asked for: an address of the network in front of them, so
+// the check looks no name up. Until the person has signed in, encrypted
+// lookups don't get out, and none goes out in plain text.
+inline const QString signInServer = QStringLiteral("104.16.0.1");
 // There when Settings > Advanced network settings > "Notice sign-in pages"
 // is off.
 inline const QString signInOffFile = QStringLiteral("/etc/wildos/no-sign-in-check");
@@ -128,12 +132,11 @@ inline bool onlyMullvadDns(const QStringList &servers)
 // alone, since NetworkManager refuses the profile otherwise. Custom servers
 // are encrypted only when every one of them names its TLS server.
 //
-// asDefault is Wild OS's own default for a network nobody has chosen DNS
-// for: the provider first and encrypted wherever the network allows, with
-// the network's own servers kept behind it. Hotel and café Wi-Fi that hides
-// its sign-in page behind its own DNS then still works. A provider someone
-// picks in Settings is strict instead: encrypted or nothing.
-inline QStringList dnsModifyArgs(const QString &choice, const QStringList &custom, bool ipv4, bool ipv6, bool asDefault = false)
+// A provider is encrypted or nothing, whether Wild OS chose it or a person
+// did: with the network's own servers behind it, systemd-resolved goes to
+// them in plain text as soon as the encrypted ones miss a beat, and says
+// nothing about it.
+inline QStringList dnsModifyArgs(const QString &choice, const QStringList &custom, bool ipv4, bool ipv6)
 {
     QStringList v4;
     QStringList v6;
@@ -142,10 +145,6 @@ inline QStringList dnsModifyArgs(const QString &choice, const QStringList &custo
     if (const DnsProvider *p = provider(choice)) {
         v4 = QString::fromLatin1(p->ipv4).split(QLatin1Char(','));
         v6 = QString::fromLatin1(p->ipv6).split(QLatin1Char(','));
-        if (asDefault) {
-            tls = QStringLiteral("opportunistic");
-            ignoreAuto = false;
-        }
     } else if (choice == QLatin1String("custom")) {
         for (const QString &entry : custom) {
             const QHostAddress address(serverAddress(entry));
@@ -173,6 +172,56 @@ inline QStringList dnsModifyArgs(const QString &choice, const QStringList &custo
     }
     args << QStringLiteral("connection.dns-over-tls") << tls;
     return args;
+}
+
+// What Encrypted DNS does with one network. The note is what wildos-network
+// remembers about it: "default:<provider>" is one it looks after, "off:" one
+// it put back on the network's own servers while Encrypted DNS is off, and
+// "automatic:" one left on those by the person that Maximum protection took
+// over. "default" and "automatic" alone are from before December 2026. A
+// network without a note is the person's own.
+struct DnsPlan {
+    // Empty when the network stays as it is.
+    QString target;
+    QString note;
+};
+
+inline DnsPlan dnsPlan(const QString &mode, const QString &wanted, const QString &note, const QString &now, int tls, bool ignoreAuto)
+{
+    const bool automatic = now == QLatin1String("automatic");
+    const bool only = provider(now) && tls == 2 && ignoreAuto;
+    // The default until December 2026, which went to the network's own
+    // servers in plain text when the provider didn't answer.
+    const bool easyGoing = provider(now) && tls == 1 && !ignoreAuto;
+    const QString kind = note.section(QLatin1Char(':'), 0, 0);
+    const QString given = note.section(QLatin1Char(':'), 1);
+    const bool off = mode == QLatin1String("off");
+    const bool strict = mode == QLatin1String("strict");
+    const QString dflt = QStringLiteral("default:") + wanted;
+
+    bool held = !note.isEmpty();
+    // Changed by the person since, in Advanced network settings.
+    if (held && !easyGoing && !automatic && !(only && (given.isEmpty() || given == now))) {
+        return {};
+    }
+    // So was one looked after that is on the network's own servers now.
+    if (kind == QLatin1String("default") && !given.isEmpty() && automatic) {
+        held = false;
+    }
+    const bool theirs = kind == QLatin1String("automatic") || (automatic && !held);
+    if (theirs) {
+        if (strict) {
+            return {only && now == wanted ? QString() : wanted, QStringLiteral("automatic:") + wanted};
+        }
+        return {automatic ? QString() : QStringLiteral("automatic"), {}};
+    }
+    if (!held && !easyGoing) {
+        return {};
+    }
+    if (off) {
+        return {automatic ? QString() : QStringLiteral("automatic"), QStringLiteral("off:") + wanted};
+    }
+    return {only && now == wanted ? QString() : wanted, dflt};
 }
 
 inline bool ipv4TakesDns(const QString &method)

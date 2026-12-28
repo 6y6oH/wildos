@@ -12706,12 +12706,8 @@
             <translation>Rozpoznávat přihlašovací stránky</translation>
         </message>
         <message>
-            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
-            <translation>Pro Wi-Fi v hotelech a kavárnách. Při každém připojení k síti Wi-Fi se dotáže wildos.io a neposílá o vás žádné údaje.</translation>
-        </message>
-        <message>
-            <source>Encrypted wherever the network allows it. Choose it again to never use plain DNS</source>
-            <translation>Šifrováno všude, kde to síť dovolí. Vyberte znovu, aby se nešifrované DNS nikdy nepoužilo</translation>
+            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a network, and sends nothing about you.</source>
+            <translation>Pro Wi-Fi v hotelech a kavárnách. Při každém připojení k síti se dotáže wildos.io a neposílá o vás žádné údaje.</translation>
         </message>
     </context>
     <context>

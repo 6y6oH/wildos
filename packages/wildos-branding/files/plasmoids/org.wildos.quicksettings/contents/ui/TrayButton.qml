@@ -112,7 +112,7 @@ MouseArea {
         }
         const entries = [{ header: summary }];
         if (net && net.portal) {
-            entries.push({ text: qsTr("Open sign-in page"), icon: "globe", run: () => Qt.openUrlExternally(net.networkCheckUrl) });
+            entries.push({ text: qsTr("Open sign-in page"), icon: "globe", run: () => Qt.openUrlExternally("wildos-sign-in:") });
         }
         if (net && net.address.missing && !net.address.trying) {
             entries.push({ text: net.address.actionText, icon: "globe", run: () => net.address.retry() });

@@ -394,12 +394,19 @@ install(FILES data/72-wildos-driver-check.rules DESTINATION ${CMAKE_INSTALL_PREF
 # service, so it carries none of the Settings app's QML or KDE dependencies.
 qt_add_executable(wildos-network src/networkd/main.cpp src/networkd/blocked.cpp src/networkd/blocked.h
     src/networkd/addresswatch.cpp src/networkd/addresswatch.h src/networkd/noaddress.cpp src/networkd/noaddress.h
-    src/networkd/signinpage.cpp src/networkd/signinpage.h src/netshared.h src/networkd/dnskeeper.cpp src/networkd/dnskeeper.h
+    src/networkd/signinpage.cpp src/networkd/signinpage.h src/netshared.h
+    src/networkd/dnsroad.cpp src/networkd/dnsroad.h
     src/networkd/hotspot.cpp src/networkd/hotspot.h src/networkd/hotspotplan.cpp src/networkd/hotspotplan.h)
 target_include_directories(wildos-network PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
 target_link_libraries(wildos-network PRIVATE Qt6::Core Qt6::DBus Qt6::Network PolkitQt6-1::Core)
 install(TARGETS wildos-network RUNTIME DESTINATION ${CMAKE_INSTALL_PREFIX}/libexec/wildos)
-install(FILES data/wildos-network.service DESTINATION ${CMAKE_INSTALL_PREFIX}/lib/systemd/system)
+install(FILES data/wildos-network.service data/wildos-dns@.service DESTINATION ${CMAKE_INSTALL_PREFIX}/lib/systemd/system)
+install(PROGRAMS data/open-sign-in-page DESTINATION ${CMAKE_INSTALL_PREFIX}/libexec/wildos)
+install(FILES data/org.wildos.sign-in-page.desktop DESTINATION ${CMAKE_INSTALL_DATADIR}/applications)
+qt_add_executable(wildos-dns src/dnsweb/main.cpp)
+target_include_directories(wildos-dns PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
+target_link_libraries(wildos-dns PRIVATE Qt6::Core Qt6::DBus Qt6::Network)
+install(TARGETS wildos-dns RUNTIME DESTINATION ${CMAKE_INSTALL_PREFIX}/libexec/wildos)
 install(FILES data/org.wildos.Network.conf DESTINATION ${CMAKE_INSTALL_DATADIR}/dbus-1/system.d)
 install(FILES data/90-wildos-network.conf DESTINATION ${CMAKE_INSTALL_PREFIX}/lib/NetworkManager/conf.d)
 install(FILES data/60-wildos-resolved.conf DESTINATION ${CMAKE_INSTALL_PREFIX}/lib/systemd/resolved.conf.d)

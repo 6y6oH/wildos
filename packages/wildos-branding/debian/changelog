@@ -1,3 +1,9 @@
+wildos-branding (0.1.333) trixie; urgency=medium
+
+  * Open sign-in page in Quick Settings lets the page's names be looked up.
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 28 Dec 2026 23:52:39 +0000
+
 wildos-branding (0.1.332) trixie; urgency=medium
 
   * Search and recent files in Start show file name extensions when they are

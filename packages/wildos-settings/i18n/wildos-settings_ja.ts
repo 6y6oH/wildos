@@ -12690,12 +12690,8 @@
             <translation>サインイン ページを検出する</translation>
         </message>
         <message>
-            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
-            <translation>ホテルやカフェの Wi-Fi 向けです。Wi-Fi ネットワークに接続するたびに wildos.io に問い合わせます。お客様に関する情報は送信しません。</translation>
-        </message>
-        <message>
-            <source>Encrypted wherever the network allows it. Choose it again to never use plain DNS</source>
-            <translation>ネットワークが許可する場合は暗号化されます。暗号化されていない DNS を使わないようにするには、もう一度選んでください</translation>
+            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a network, and sends nothing about you.</source>
+            <translation>ホテルやカフェの Wi-Fi 向けです。ネットワークに接続するたびに wildos.io に問い合わせます。お客様に関する情報は送信しません。</translation>
         </message>
     </context>
     <context>

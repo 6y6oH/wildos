@@ -12690,12 +12690,8 @@
             <translation>로그인 페이지 감지</translation>
         </message>
         <message>
-            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
-            <translation>호텔 및 카페 Wi-Fi용입니다. Wi-Fi 네트워크에 연결할 때마다 wildos.io에 확인하며, 사용자에 대한 정보는 보내지 않습니다.</translation>
-        </message>
-        <message>
-            <source>Encrypted wherever the network allows it. Choose it again to never use plain DNS</source>
-            <translation>네트워크가 허용하면 암호화됩니다. 암호화되지 않은 DNS를 절대 사용하지 않으려면 다시 선택하세요</translation>
+            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a network, and sends nothing about you.</source>
+            <translation>호텔 및 카페 Wi-Fi용입니다. 네트워크에 연결할 때마다 wildos.io에 확인하며, 사용자에 대한 정보는 보내지 않습니다.</translation>
         </message>
     </context>
     <context>

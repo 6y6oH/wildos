@@ -12706,12 +12706,8 @@
             <translation>Detectare pagini de conectare</translation>
         </message>
         <message>
-            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a Wi-Fi network, and sends nothing about you.</source>
-            <translation>Pentru rețelele Wi-Fi din hoteluri și cafenele. Întreabă wildos.io de fiecare dată când vă conectați la o rețea Wi-Fi și nu trimite nimic despre dvs.</translation>
-        </message>
-        <message>
-            <source>Encrypted wherever the network allows it. Choose it again to never use plain DNS</source>
-            <translation>Criptat oriunde permite rețeaua. Alegeți din nou pentru a nu folosi niciodată DNS necriptat</translation>
+            <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a network, and sends nothing about you.</source>
+            <translation>Pentru rețelele Wi-Fi din hoteluri și cafenele. Întreabă wildos.io de fiecare dată când vă conectați la o rețea și nu trimite nimic despre dvs.</translation>
         </message>
     </context>
     <context>
