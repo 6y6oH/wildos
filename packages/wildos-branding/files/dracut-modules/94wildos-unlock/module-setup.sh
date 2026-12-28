@@ -28,7 +28,8 @@ installkernel() {
 }
 
 # This PC's layouts as "layout variant" lines: the one it starts with, those
-# each account has in Settings > Keyboard, then English (US), nine at most.
+# each account has in Settings > Keyboard, then widely used ones. Eight fit
+# above the keys along the bottom.
 layouts() {
     (
         XKBLAYOUT="" XKBVARIANT=""
@@ -39,8 +40,8 @@ layouts() {
             [[ -f $file && ! -L $file ]] || continue
             pairs "$(sed -n 's/^LayoutList=//p' "$file" | head -n 1)" "$(sed -n 's/^VariantList=//p' "$file" | head -n 1)"
         done
-        echo "us "
-    ) | awk '/^[a-z][a-z0-9_]* [A-Za-z0-9_-]*$/ && !seen[$0]++' | head -n 9
+        printf '%s \n' us gb de fr es it pt se
+    ) | awk '/^[a-z][a-z0-9_]* [A-Za-z0-9_-]*$/ && !seen[$0]++' | head -n 8
 }
 
 pairs() {

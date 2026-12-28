@@ -453,7 +453,7 @@ def jobs_for_scale(scale, dest):
             f'<rect x="{-PANEL_W / 2 + 0.5}" y="0.5" width="{PANEL_W - 1}" height="{height - 1}" rx="11.5" '
             'fill="#14161a" stroke="#ffffff" stroke-opacity="0.12"/>')
     row = PANEL_W - 2 * PANEL_PAD + 2
-    add("row-inuse", (0, 0, row, ROW_H), f'<rect width="{row}" height="{ROW_H}" rx="7" fill="{ACCENT}" fill-opacity="0.16"/>')
+    add("row-picked", (0, 0, row, ROW_H), f'<rect width="{row}" height="{ROW_H}" rx="7" fill="{ACCENT}" fill-opacity="0.16"/>')
     for k, letter in enumerate(KEY_LETTERS + "-"):
         add(f"key-{k:02d}", KEY_CELL,
             f'<text x="5" y="31.7" font-family="DejaVu Sans Mono" font-size="13.5" fill="{INK}" '

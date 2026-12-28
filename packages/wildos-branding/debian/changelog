@@ -1,3 +1,12 @@
+wildos-branding (0.1.323) trixie; urgency=medium
+
+  * The lists on the disk unlock screen work with the arrow keys and Enter,
+    and with the number row of French, Belgian, Czech and Slovak keyboards.
+  * Widely used keyboard layouts can be picked on the disk unlock screen, not
+    only this PC's own and US English.
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 28 Dec 2026 14:19:37 +0000
+
 wildos-branding (0.1.322) trixie; urgency=medium
 
   * The disk unlock screen has a new look, and shows the keyboard layout,
