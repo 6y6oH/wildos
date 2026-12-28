@@ -25770,14 +25770,6 @@
             <translation>Nie zulassen</translation>
         </message>
         <message>
-            <source>Windows and Office updates</source>
-            <translation>Windows- und Office-Updates</translation>
-        </message>
-        <message>
-            <source>Monthly updates install a week after Microsoft releases them.</source>
-            <translation>Monatliche Updates werden eine Woche nach ihrer Veröffentlichung durch Microsoft installiert.</translation>
-        </message>
-        <message>
             <source>Printer</source>
             <translation>Drucker</translation>
         </message>

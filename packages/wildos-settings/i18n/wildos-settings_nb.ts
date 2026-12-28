@@ -25774,14 +25774,6 @@
             <translation>Tillat aldri</translation>
         </message>
         <message>
-            <source>Windows and Office updates</source>
-            <translation>Windows- og Office-oppdateringer</translation>
-        </message>
-        <message>
-            <source>Monthly updates install a week after Microsoft releases them.</source>
-            <translation>Månedlige oppdateringer installeres en uke etter at Microsoft slipper dem.</translation>
-        </message>
-        <message>
             <source>Printer</source>
             <translation>Skriver</translation>
         </message>

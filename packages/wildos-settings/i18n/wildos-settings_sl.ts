@@ -25808,14 +25808,6 @@
             <translation>Nikoli ne dovoli</translation>
         </message>
         <message>
-            <source>Windows and Office updates</source>
-            <translation>Posodobitve sistema Windows in Officea</translation>
-        </message>
-        <message>
-            <source>Monthly updates install a week after Microsoft releases them.</source>
-            <translation>Mesečne posodobitve se namestijo teden dni po izidu pri Microsoftu.</translation>
-        </message>
-        <message>
             <source>Printer</source>
             <translation>Tiskalnik</translation>
         </message>

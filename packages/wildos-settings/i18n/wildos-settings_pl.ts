@@ -25787,14 +25787,6 @@
             <translation>Nigdy nie zezwalaj</translation>
         </message>
         <message>
-            <source>Windows and Office updates</source>
-            <translation>Aktualizacje systemu Windows i pakietu Office</translation>
-        </message>
-        <message>
-            <source>Monthly updates install a week after Microsoft releases them.</source>
-            <translation>Miesięczne aktualizacje są instalowane tydzień po ich wydaniu przez Microsoft.</translation>
-        </message>
-        <message>
             <source>Printer</source>
             <translation>Drukarka</translation>
         </message>

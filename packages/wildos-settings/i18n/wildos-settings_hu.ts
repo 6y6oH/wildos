@@ -25757,14 +25757,6 @@
             <translation>Soha ne engedélyezze</translation>
         </message>
         <message>
-            <source>Windows and Office updates</source>
-            <translation>Windows- és Office-frissítések</translation>
-        </message>
-        <message>
-            <source>Monthly updates install a week after Microsoft releases them.</source>
-            <translation>A havi frissítések a Microsoft kiadása után egy héttel települnek.</translation>
-        </message>
-        <message>
             <source>Printer</source>
             <translation>Nyomtató</translation>
         </message>

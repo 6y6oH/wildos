@@ -20919,10 +20919,6 @@
             <translation>మీ పాస్‌వర్డ్‌ను మార్చు</translation>
         </message>
         <message>
-            <source>Type your current password, then the new one twice. The disk itself still unlocks with the password it was given when Wild OS was installed.</source>
-            <translation>మీ ప్రస్తుత పాస్‌వర్డ్‌ను, ఆ తర్వాత కొత్తదాన్ని రెండుసార్లు టైప్ చేయండి. Wild OS ఇన్‌స్టాల్ చేసినప్పుడు ఇచ్చిన పాస్‌వర్డ్‌తోనే డిస్క్ ఇప్పటికీ అన్‌లాక్ అవుతుంది.</translation>
-        </message>
-        <message>
             <source>Type your current password, then the new one twice.</source>
             <translation>మీ ప్రస్తుత పాస్‌వర్డ్‌ను, ఆ తర్వాత కొత్తదాన్ని రెండుసార్లు టైప్ చేయండి.</translation>
         </message>
@@ -21077,6 +21073,22 @@
         <message>
             <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
             <translation>కొత్త పాస్‌వర్డ్‌ను రెండుసార్లు టైప్ చేయండి. ఇకపై మీరు దానితో సైన్ ఇన్ చేస్తారు, అడ్మిన్ ప్రాంప్ట్‌లు దాన్ని అడుగుతాయి.</translation>
+        </message>
+        <message>
+            <source>Testing the new password on the disk. This can take a minute.</source>
+            <translation>డిస్క్‌పై కొత్త పాస్‌వర్డ్‌ను పరీక్షిస్తోంది. దీనికి ఒక నిమిషం పట్టవచ్చు.</translation>
+        </message>
+        <message>
+            <source>Change the disk password too?</source>
+            <translation>డిస్క్ పాస్‌వర్డ్‌ను కూడా మార్చాలా?</translation>
+        </message>
+        <message>
+            <source>You use this password to unlock the disk when the PC starts as well. Both change to the new one. Anyone else who unlocks this PC needs it too. Your recovery key stays the same.</source>
+            <translation>PC ప్రారంభమైనప్పుడు డిస్క్‌ను అన్‌లాక్ చేయడానికి కూడా మీరు ఈ పాస్‌వర్డ్‌నే ఉపయోగిస్తారు. రెండూ కొత్తదానికి మారతాయి. ఈ PCని అన్‌లాక్ చేసే ఇతరులకు కూడా ఇది అవసరం. మీ రికవరీ కీ మారదు.</translation>
+        </message>
+        <message>
+            <source>Change both</source>
+            <translation>రెండింటినీ మార్చు</translation>
         </message>
     </context>
     <context>
@@ -24936,6 +24948,22 @@
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>మీరు సేవ్ చేసిన పాస్‌వర్డ్‌లు ఇప్పటికీ ఒక పాస్‌వర్డ్‌ను ఉపయోగిస్తున్నాయి. దాన్ని టైప్ చేస్తే, అవి పాస్‌వర్డ్ లేకుండా తెరుచుకుంటాయి.</translation>
         </message>
+        <message>
+            <source>Nothing was changed, because the disk could not take the new password. Your current password still unlocks the disk and signs you in.</source>
+            <translation>డిస్క్‌కు కొత్త పాస్‌వర్డ్‌ను సెట్ చేయడం సాధ్యం కాలేదు, కాబట్టి ఏదీ మార్చలేదు. మీ ప్రస్తుత పాస్‌వర్డ్ ఇప్పటికీ డిస్క్‌ను అన్‌లాక్ చేస్తుంది, మిమ్మల్ని సైన్ ఇన్ చేస్తుంది.</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Wild OS could not check whether this password unlocks the disk too.</source>
+            <translation>ఏదీ మార్చలేదు. ఈ పాస్‌వర్డ్ డిస్క్‌ను కూడా అన్‌లాక్ చేస్తుందో లేదో Wild OS తనిఖీ చేయలేకపోయింది.</translation>
+        </message>
+        <message>
+            <source>Your new password unlocks the disk and signs you in. The old one still unlocks the disk too, because it could not be removed. Wild OS tries again when the PC restarts.</source>
+            <translation>మీ కొత్త పాస్‌వర్డ్ డిస్క్‌ను అన్‌లాక్ చేస్తుంది, మిమ్మల్ని సైన్ ఇన్ చేస్తుంది. పాతదాన్ని తీసివేయడం సాధ్యం కాలేదు కాబట్టి అది కూడా ఇంకా డిస్క్‌ను అన్‌లాక్ చేస్తుంది. PC పునఃప్రారంభమైనప్పుడు Wild OS మళ్లీ ప్రయత్నిస్తుంది.</translation>
+        </message>
+        <message>
+            <source>Your new password unlocks the disk and signs you in.</source>
+            <translation>మీ కొత్త పాస్‌వర్డ్ డిస్క్‌ను అన్‌లాక్ చేస్తుంది, మిమ్మల్ని సైన్ ఇన్ చేస్తుంది.</translation>
+        </message>
     </context>
     <context>
         <name>WeatherPlaceDialog</name>
@@ -25744,14 +25772,6 @@
         <message>
             <source>Never allow</source>
             <translation>ఎప్పుడూ అనుమతించవద్దు</translation>
-        </message>
-        <message>
-            <source>Windows and Office updates</source>
-            <translation>Windows మరియు Office నవీకరణలు</translation>
-        </message>
-        <message>
-            <source>Monthly updates install a week after Microsoft releases them.</source>
-            <translation>నెలవారీ నవీకరణలు Microsoft విడుదల చేసిన ఒక వారం తర్వాత ఇన్‌స్టాల్ అవుతాయి.</translation>
         </message>
         <message>
             <source>Printer</source>

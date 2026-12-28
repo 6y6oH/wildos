@@ -20859,10 +20859,6 @@
             <translation>Modifier votre mot de passe</translation>
         </message>
         <message>
-            <source>Type your current password, then the new one twice. The disk itself still unlocks with the password it was given when Wild OS was installed.</source>
-            <translation>Tapez votre mot de passe actuel, puis le nouveau deux fois. Le disque lui-même se déverrouille toujours avec le mot de passe défini lors de l'installation de Wild OS.</translation>
-        </message>
-        <message>
             <source>Type your current password, then the new one twice.</source>
             <translation>Tapez votre mot de passe actuel, puis le nouveau deux fois.</translation>
         </message>
@@ -21077,6 +21073,22 @@
         <message>
             <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
             <translation>Tapez deux fois le nouveau mot de passe. Il servira désormais à vous connecter, et les demandes d'administrateur vous le demanderont.</translation>
+        </message>
+        <message>
+            <source>Testing the new password on the disk. This can take a minute.</source>
+            <translation>Test du nouveau mot de passe sur le disque. Cela peut prendre une minute.</translation>
+        </message>
+        <message>
+            <source>Change the disk password too?</source>
+            <translation>Changer aussi le mot de passe du disque ?</translation>
+        </message>
+        <message>
+            <source>You use this password to unlock the disk when the PC starts as well. Both change to the new one. Anyone else who unlocks this PC needs it too. Your recovery key stays the same.</source>
+            <translation>Ce mot de passe vous sert aussi à déverrouiller le disque au démarrage du PC. Les deux sont remplacés par le nouveau. Toute autre personne qui déverrouille ce PC en aura besoin aussi. Votre clé de récupération reste la même.</translation>
+        </message>
+        <message>
+            <source>Change both</source>
+            <translation>Changer les deux</translation>
         </message>
     </context>
     <context>
@@ -24936,6 +24948,22 @@
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>Vos mots de passe enregistrés utilisent encore un mot de passe. Tapez-le et ils s'ouvriront sans.</translation>
         </message>
+        <message>
+            <source>Nothing was changed, because the disk could not take the new password. Your current password still unlocks the disk and signs you in.</source>
+            <translation>Rien n'a été modifié, car le nouveau mot de passe n'a pas pu être appliqué au disque. Votre mot de passe actuel déverrouille toujours le disque et vous connecte.</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Wild OS could not check whether this password unlocks the disk too.</source>
+            <translation>Rien n'a été modifié. Wild OS n'a pas pu vérifier si ce mot de passe déverrouille aussi le disque.</translation>
+        </message>
+        <message>
+            <source>Your new password unlocks the disk and signs you in. The old one still unlocks the disk too, because it could not be removed. Wild OS tries again when the PC restarts.</source>
+            <translation>Votre nouveau mot de passe déverrouille le disque et vous connecte. L'ancien déverrouille encore le disque, car il n'a pas pu être supprimé. Wild OS réessaiera au redémarrage du PC.</translation>
+        </message>
+        <message>
+            <source>Your new password unlocks the disk and signs you in.</source>
+            <translation>Votre nouveau mot de passe déverrouille le disque et vous connecte.</translation>
+        </message>
     </context>
     <context>
         <name>WeatherPlaceDialog</name>
@@ -25740,14 +25768,6 @@
         <message>
             <source>Never allow</source>
             <translation>Ne jamais autoriser</translation>
-        </message>
-        <message>
-            <source>Windows and Office updates</source>
-            <translation>Mises à jour de Windows et d'Office</translation>
-        </message>
-        <message>
-            <source>Monthly updates install a week after Microsoft releases them.</source>
-            <translation>Les mises à jour mensuelles s'installent une semaine après leur publication par Microsoft.</translation>
         </message>
         <message>
             <source>Printer</source>

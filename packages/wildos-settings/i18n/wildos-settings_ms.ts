@@ -25757,14 +25757,6 @@
             <translation>Jangan benarkan</translation>
         </message>
         <message>
-            <source>Windows and Office updates</source>
-            <translation>Kemas kini Windows dan Office</translation>
-        </message>
-        <message>
-            <source>Monthly updates install a week after Microsoft releases them.</source>
-            <translation>Kemas kini bulanan dipasang seminggu selepas Microsoft mengeluarkannya.</translation>
-        </message>
-        <message>
             <source>Printer</source>
             <translation>Pencetak</translation>
         </message>

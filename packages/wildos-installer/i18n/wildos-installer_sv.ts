@@ -591,7 +591,7 @@ The installer will quit and all changes will be lost.</source>
         </message>
         <message>
             <source>Where to install</source>
-            <translation>Var du installerar</translation>
+            <translation>Installationsplats</translation>
         </message>
         <message>
             <source>Keep Windows and share the disk, replace it, or set up partitions yourself.</source>
@@ -1107,7 +1107,7 @@ Det kom ingen utdata från kommandot.</translation>
         <name>calamares-sidebar</name>
         <message>
             <source>Where to install</source>
-            <translation>Var du installerar</translation>
+            <translation>Installationsplats</translation>
         </message>
         <message>
             <source>Install</source>

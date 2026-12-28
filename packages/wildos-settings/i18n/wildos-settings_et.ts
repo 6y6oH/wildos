@@ -25774,14 +25774,6 @@
             <translation>Ära kunagi luba</translation>
         </message>
         <message>
-            <source>Windows and Office updates</source>
-            <translation>Windowsi ja Office'i värskendused</translation>
-        </message>
-        <message>
-            <source>Monthly updates install a week after Microsoft releases them.</source>
-            <translation>Igakuised värskendused installitakse nädal pärast nende väljalaskmist Microsofti poolt.</translation>
-        </message>
-        <message>
             <source>Printer</source>
             <translation>Printer</translation>
         </message>

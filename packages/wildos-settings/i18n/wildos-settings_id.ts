@@ -25757,14 +25757,6 @@
             <translation>Jangan pernah izinkan</translation>
         </message>
         <message>
-            <source>Windows and Office updates</source>
-            <translation>Pembaruan Windows dan Office</translation>
-        </message>
-        <message>
-            <source>Monthly updates install a week after Microsoft releases them.</source>
-            <translation>Pembaruan bulanan diinstal seminggu setelah Microsoft merilisnya.</translation>
-        </message>
-        <message>
             <source>Printer</source>
             <translation>Printer</translation>
         </message>

@@ -495,7 +495,7 @@
         </message>
         <message>
             <source>Light</source>
-            <translation>Clara</translation>
+            <translation>Claro</translation>
         </message>
         <message>
             <source>Automatic</source>

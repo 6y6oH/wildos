@@ -20934,10 +20934,6 @@
             <translation>Mainīt paroli</translation>
         </message>
         <message>
-            <source>Type your current password, then the new one twice. The disk itself still unlocks with the password it was given when Wild OS was installed.</source>
-            <translation>Ievadiet pašreizējo paroli, tad jauno divreiz. Pats disks joprojām tiek atbloķēts ar paroli, kas tam tika dota, instalējot Wild OS.</translation>
-        </message>
-        <message>
             <source>Type your current password, then the new one twice.</source>
             <translation>Ievadiet pašreizējo paroli, tad jauno divreiz.</translation>
         </message>
@@ -21092,6 +21088,22 @@
         <message>
             <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
             <translation>Ievadiet jauno paroli divreiz. Turpmāk ar to pierakstīsieties, un to prasīs arī administratora uzvednes.</translation>
+        </message>
+        <message>
+            <source>Testing the new password on the disk. This can take a minute.</source>
+            <translation>Jaunā parole tiek pārbaudīta diskā. Tas var aizņemt minūti.</translation>
+        </message>
+        <message>
+            <source>Change the disk password too?</source>
+            <translation>Vai mainīt arī diska paroli?</translation>
+        </message>
+        <message>
+            <source>You use this password to unlock the disk when the PC starts as well. Both change to the new one. Anyone else who unlocks this PC needs it too. Your recovery key stays the same.</source>
+            <translation>Ar šo paroli jūs atbloķējat arī disku, kad dators tiek startēts. Abas tiks nomainītas uz jauno. Tā būs vajadzīga arī visiem citiem, kas atbloķē šo datoru. Atkopšanas atslēga paliek tā pati.</translation>
+        </message>
+        <message>
+            <source>Change both</source>
+            <translation>Mainīt abas</translation>
         </message>
     </context>
     <context>
@@ -24952,6 +24964,22 @@
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>Saglabātās paroles joprojām izmanto paroli. Ievadiet to, un tās atvērsies bez tās.</translation>
         </message>
+        <message>
+            <source>Nothing was changed, because the disk could not take the new password. Your current password still unlocks the disk and signs you in.</source>
+            <translation>Nekas netika mainīts, jo diskam neizdevās iestatīt jauno paroli. Pašreizējā parole joprojām atbloķē disku un pieraksta jūs.</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Wild OS could not check whether this password unlocks the disk too.</source>
+            <translation>Nekas netika mainīts. Wild OS nevarēja pārbaudīt, vai šī parole atbloķē arī disku.</translation>
+        </message>
+        <message>
+            <source>Your new password unlocks the disk and signs you in. The old one still unlocks the disk too, because it could not be removed. Wild OS tries again when the PC restarts.</source>
+            <translation>Jaunā parole atbloķē disku un pieraksta jūs. Arī vecā joprojām atbloķē disku, jo to neizdevās noņemt. Wild OS mēģinās vēlreiz, kad dators tiks restartēts.</translation>
+        </message>
+        <message>
+            <source>Your new password unlocks the disk and signs you in.</source>
+            <translation>Jaunā parole atbloķē disku un pieraksta jūs.</translation>
+        </message>
     </context>
     <context>
         <name>WeatherPlaceDialog</name>
@@ -25761,14 +25789,6 @@
         <message>
             <source>Never allow</source>
             <translation>Nekad neatļaut</translation>
-        </message>
-        <message>
-            <source>Windows and Office updates</source>
-            <translation>Windows un Office atjauninājumi</translation>
-        </message>
-        <message>
-            <source>Monthly updates install a week after Microsoft releases them.</source>
-            <translation>Ikmēneša atjauninājumi tiek instalēti nedēļu pēc to izlaišanas Microsoft.</translation>
         </message>
         <message>
             <source>Printer</source>

@@ -20934,10 +20934,6 @@
             <translation>Schimbați parola</translation>
         </message>
         <message>
-            <source>Type your current password, then the new one twice. The disk itself still unlocks with the password it was given when Wild OS was installed.</source>
-            <translation>Tastați parola curentă, apoi pe cea nouă de două ori. Discul în sine se deblochează în continuare cu parola primită la instalarea Wild OS.</translation>
-        </message>
-        <message>
             <source>Type your current password, then the new one twice.</source>
             <translation>Tastați parola curentă, apoi pe cea nouă de două ori.</translation>
         </message>
@@ -21092,6 +21088,22 @@
         <message>
             <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
             <translation>Tastați noua parolă de două ori. De acum vă conectați cu ea, iar solicitările de administrator o vor cere.</translation>
+        </message>
+        <message>
+            <source>Testing the new password on the disk. This can take a minute.</source>
+            <translation>Se testează parola nouă pe disc. Poate dura un minut.</translation>
+        </message>
+        <message>
+            <source>Change the disk password too?</source>
+            <translation>Schimbați și parola discului?</translation>
+        </message>
+        <message>
+            <source>You use this password to unlock the disk when the PC starts as well. Both change to the new one. Anyone else who unlocks this PC needs it too. Your recovery key stays the same.</source>
+            <translation>Cu această parolă deblocați și discul la pornirea PC-ului. Ambele se schimbă cu cea nouă. Oricine altcineva deblochează acest PC va avea și el nevoie de ea. Cheia de recuperare rămâne aceeași.</translation>
+        </message>
+        <message>
+            <source>Change both</source>
+            <translation>Schimbați ambele</translation>
         </message>
     </context>
     <context>
@@ -24952,6 +24964,22 @@
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>Parolele salvate folosesc încă o parolă. Tastați-o și se vor deschide fără ea.</translation>
         </message>
+        <message>
+            <source>Nothing was changed, because the disk could not take the new password. Your current password still unlocks the disk and signs you in.</source>
+            <translation>Nu s-a schimbat nimic, deoarece parola nouă nu a putut fi setată pe disc. Parola curentă deblochează în continuare discul și vă conectează.</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Wild OS could not check whether this password unlocks the disk too.</source>
+            <translation>Nu s-a schimbat nimic. Wild OS nu a putut verifica dacă această parolă deblochează și discul.</translation>
+        </message>
+        <message>
+            <source>Your new password unlocks the disk and signs you in. The old one still unlocks the disk too, because it could not be removed. Wild OS tries again when the PC restarts.</source>
+            <translation>Parola nouă deblochează discul și vă conectează. Și cea veche deblochează încă discul, deoarece nu a putut fi eliminată. Wild OS încearcă din nou la repornirea PC-ului.</translation>
+        </message>
+        <message>
+            <source>Your new password unlocks the disk and signs you in.</source>
+            <translation>Parola nouă deblochează discul și vă conectează.</translation>
+        </message>
     </context>
     <context>
         <name>WeatherPlaceDialog</name>
@@ -25761,14 +25789,6 @@
         <message>
             <source>Never allow</source>
             <translation>Nu permite niciodată</translation>
-        </message>
-        <message>
-            <source>Windows and Office updates</source>
-            <translation>Actualizări Windows și Office</translation>
-        </message>
-        <message>
-            <source>Monthly updates install a week after Microsoft releases them.</source>
-            <translation>Actualizările lunare se instalează la o săptămână după lansarea lor de către Microsoft.</translation>
         </message>
         <message>
             <source>Printer</source>

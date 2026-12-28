@@ -38,24 +38,10 @@ The installer will quit and all changes will be lost.</source>
             <translation>%1 ja està instal·lat en aquest disc. Si el tornes a instal·lar, se substitueix, juntament amb tota la resta del disc.</translation>
         </message>
         <message>
-            <source>%1 is using %2 of its space</source>
-            <extracomment>%1 is the other system (Windows), %2 a size such as 120 GB.</extracomment>
-            <translation>%1 utilitza %2 del seu espai</translation>
-        </message>
-        <message>
-            <source>%1, %2</source>
-            <extracomment>%1 is the name of a disk, %2 its size.</extracomment>
-            <translation>%1, %2</translation>
-        </message>
-        <message>
             <source>Bootloader location:</source>
             <comment>@label</comment>
             <extracomment>Wild OS says "Install the boot loader on:" instead. Translate that, not the text above.</extracomment>
             <translation>Instal·la el carregador d'arrencada a:</translation>
-        </message>
-        <message>
-            <source>Choose disks and partitions yourself. For experienced users.</source>
-            <translation>Tria tu mateix els discos i les particions. Per a usuaris experts.</translation>
         </message>
         <message>
             <source>EFI system partition:</source>
@@ -64,57 +50,9 @@ The installer will quit and all changes will be lost.</source>
             <translation>Partició d'inici:</translation>
         </message>
         <message>
-            <source>Erases the whole disk, %1 and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>Esborra tot el disc, inclosos %1 i els teus fitxers. Abans, copia en un lloc segur tot el que vulguis conservar.</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk, the %1 already on it and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>Esborra tot el disc, inclosos el %1 que ja hi ha i els teus fitxers. Abans, copia en un lloc segur tot el que vulguis conservar.</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk, the other systems and your files included. Copy anything you want to keep somewhere safe first.</source>
-            <translation>Esborra tot el disc, inclosos els altres sistemes i els teus fitxers. Abans, copia en un lloc segur tot el que vulguis conservar.</translation>
-        </message>
-        <message>
-            <source>Erases the whole disk. Copy anything you want to keep somewhere safe first.</source>
-            <translation>Esborra tot el disc. Abans, copia en un lloc segur tot el que vulguis conservar.</translation>
-        </message>
-        <message>
-            <source>Install alongside %1</source>
-            <translation>Instal·la juntament amb %1</translation>
-        </message>
-        <message>
-            <source>Install alongside the other systems</source>
-            <translation>Instal·la juntament amb els altres sistemes</translation>
-        </message>
-        <message>
-            <source>Keeps %1 and all your files. Drag the divider to share the space.</source>
-            <translation>Conserva %1 i tots els teus fitxers. Arrossega el divisor per repartir l'espai.</translation>
-        </message>
-        <message>
-            <source>Keeps them and all your files. Drag the divider to share the space.</source>
-            <translation>Conserva aquests sistemes i tots els teus fitxers. Arrossega el divisor per repartir l'espai.</translation>
-        </message>
-        <message>
             <source>No swap</source>
             <comment>@label</comment>
             <translation>Sense intercanvi</translation>
-        </message>
-        <message>
-            <source>Not available until Windows is shut down fully. See Before we start.</source>
-            <translation>No disponible fins que el Windows s'apagui del tot. Consulta «Abans de començar».</translation>
-        </message>
-        <message>
-            <source>Not available while BitLocker is on in Windows. See Before we start.</source>
-            <translation>No disponible mentre el BitLocker estigui activat al Windows. Consulta «Abans de començar».</translation>
-        </message>
-        <message>
-            <source>Not available while Windows Fast Startup is on. See Before we start.</source>
-            <translation>No disponible mentre l'inici ràpid del Windows estigui activat. Consulta «Abans de començar».</translation>
-        </message>
-        <message>
-            <source>Planning to use Windows mode? Give %1 100 GB or more.</source>
-            <translation>Penses utilitzar el mode Windows? Dona a %1 100 GB o més.</translation>
         </message>
         <message>
             <source>Replace %1 with %2</source>
@@ -124,10 +62,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Replace a partition</source>
             <translation>Substitueix una partició</translation>
-        </message>
-        <message>
-            <source>Replace everything on this disk</source>
-            <translation>Substitueix tot el que hi ha en aquest disc</translation>
         </message>
         <message>
             <source>Replaces a partition with %1.</source>
@@ -140,18 +74,10 @@ The installer will quit and all changes will be lost.</source>
             <translation>&amp;Disc</translation>
         </message>
         <message>
-            <source>Something else</source>
-            <translation>Una altra opció</translation>
-        </message>
-        <message>
             <source>Swap to file</source>
             <comment>@label</comment>
             <extracomment>Wild OS says "Swap file" instead. Translate that, not the text above.</extracomment>
             <translation>Fitxer d'intercanvi</translation>
-        </message>
-        <message>
-            <source>There is no other system on this disk, so %1 can use all of it.</source>
-            <translation>No hi ha cap altre sistema en aquest disc, així que %1 el pot utilitzar tot.</translation>
         </message>
         <message>
             <source>This storage device already has an operating system on it, but the partition table &lt;strong&gt;%1&lt;/strong&gt; is different from the needed &lt;strong&gt;%2&lt;/strong&gt;.&lt;br/&gt;</source>
@@ -174,33 +100,155 @@ The installer will quit and all changes will be lost.</source>
             <translation>Hem trobat %1 en aquest ordinador, però %2 no pot fer-se lloc al costat. Pot ser que tingui poc espai lliure o que estigui bloquejat amb el BitLocker.</translation>
         </message>
         <message>
-            <source>We found %1 on this computer. To keep it, first change the Windows settings listed in Before we start.</source>
-            <translation>Hem trobat %1 en aquest ordinador. Per conservar-lo, canvia primer la configuració del Windows indicada a «Abans de començar».</translation>
-        </message>
-        <message>
-            <source>We found %1 on this computer. You can keep it and choose which one to use each time you start up.</source>
-            <translation>Hem trobat %1 en aquest ordinador. Pots conservar-lo i triar quin vols utilitzar cada vegada que iniciïs l'ordinador.</translation>
-        </message>
-        <message>
             <source>We found other systems on this computer, but %1 cannot make room beside them.</source>
             <translation>Hem trobat altres sistemes en aquest ordinador, però %1 no pot fer-se lloc al costat.</translation>
-        </message>
-        <message>
-            <source>We found other systems on this computer. You can keep them and choose which one to use each time you start up.</source>
-            <translation>Hem trobat altres sistemes en aquest ordinador. Pots conservar-los i triar quin vols utilitzar cada vegada que iniciïs l'ordinador.</translation>
         </message>
         <message>
             <source>Where should %1 go?</source>
             <translation>On vols instal·lar %1?</translation>
         </message>
         <message>
-            <source>Windows needs 40 GB free for this. See Before we start.</source>
-            <translation>Per a això, el Windows necessita 40 GB lliures. Consulta «Abans de començar».</translation>
+            <source>another system</source>
+            <extracomment>Takes the place of a name such as Windows in "Keep %1 and add %2", "Replace %1 with %2" and "We found %1 on this computer".</extracomment>
+            <translation>un altre sistema</translation>
         </message>
         <message>
-            <source>another system</source>
-            <extracomment>Takes the place of a name such as Windows in "Install alongside %1", "Replace %1 with %2" and "We found %1 on this computer".</extracomment>
-            <translation>un altre sistema</translation>
+            <source>%1 and Windows programs need %2. Give %1 more room, or turn Windows programs off in Your setup.</source>
+            <translation>%1 i els programes del Windows necessiten %2. Dona més espai a %1 o desactiva els programes del Windows a La teva configuració.</translation>
+        </message>
+        <message>
+            <source>%1 gets %2 for itself and Windows programs, and %3 for your files.</source>
+            <extracomment>%1 is Wild OS, %2 and %3 are sizes.</extracomment>
+            <translation>%1 té %2 per al sistema i els programes del Windows, i %3 per als teus fitxers.</translation>
+        </message>
+        <message>
+            <source>%1 gets %2 for itself, and %3 for your files.</source>
+            <extracomment>%1 is Wild OS, %2 and %3 are sizes.</extracomment>
+            <translation>%1 té %2 per al sistema i %3 per als teus fitxers.</translation>
+        </message>
+        <message>
+            <source>%1 gets the whole disk. %2 and every file on it are erased.</source>
+            <extracomment>%1 is Wild OS, %2 the other system (Windows).</extracomment>
+            <translation>%1 es queda tot el disc. S'esborra %2 amb tots els seus fitxers.</translation>
+        </message>
+        <message>
+            <source>%1 gets the whole disk. The other systems and every file on them are erased.</source>
+            <translation>%1 es queda tot el disc. S'esborren els altres sistemes amb tots els seus fitxers.</translation>
+        </message>
+        <message>
+            <source>%1 keeps %2 and uses %3 today.</source>
+            <extracomment>%1 is the other system (Windows), %2 and %3 are sizes.</extracomment>
+            <translation>%1 conserva %2 i ara n'utilitza %3.</translation>
+        </message>
+        <message>
+            <source>%1 needs %2. Give it more room.</source>
+            <translation>%1 necessita %2. Dona-li més espai.</translation>
+        </message>
+        <message>
+            <source>Choose partitions and what each is for. For experienced users.</source>
+            <translation>Tria les particions i per a què serveix cadascuna. Per a usuaris experts.</translation>
+        </message>
+        <message>
+            <source>Everything on the disk is erased, the %1 already on it and your files included.</source>
+            <translation>S'esborra tot el que hi ha al disc, inclosos el %1 que ja hi ha i els teus fitxers.</translation>
+        </message>
+        <message>
+            <source>Everything on the disk is erased.</source>
+            <translation>S'esborra tot el que hi ha al disc.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased, including %1 and every file and program on it. Copy anything you want to keep first.</source>
+            <translation>S'esborra tot el que hi ha en aquest disc, inclòs %1 amb tots els seus fitxers i programes. Abans, copia tot el que vulguis conservar.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased, including %1 and the %2 of files and programs on it. Copy anything you want to keep first.</source>
+            <translation>S'esborra tot el que hi ha en aquest disc, inclosos %1 i els %2 de fitxers i programes que conté. Abans, copia tot el que vulguis conservar.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased.</source>
+            <translation>S'esborra tot el que hi ha en aquest disc.</translation>
+        </message>
+        <message>
+            <source>Everything on this disk is erased. Copy anything you want to keep first.</source>
+            <translation>S'esborra tot el que hi ha en aquest disc. Abans, copia tot el que vulguis conservar.</translation>
+        </message>
+        <message>
+            <source>Half each</source>
+            <extracomment>Both systems get half of the disk. One of three choices side by side, so keep it short.</extracomment>
+            <translation>Meitat i meitat</translation>
+        </message>
+        <message>
+            <source>How much should %1 get?</source>
+            <translation>Quant espai vols donar a %1?</translation>
+        </message>
+        <message>
+            <source>Keep %1 and add %2</source>
+            <extracomment>%1 is the other system (Windows), %2 is Wild OS.</extracomment>
+            <translation>Conserva %1 i afegeix %2</translation>
+        </message>
+        <message>
+            <source>Keep the other systems and add %1</source>
+            <translation>Conserva els altres sistemes i afegeix %1</translation>
+        </message>
+        <message>
+            <source>Not available until Windows has 40 GB free. See This PC.</source>
+            <translation>No disponible fins que el Windows tingui 40 GB lliures. Consulta Aquest PC.</translation>
+        </message>
+        <message>
+            <source>Not available until the Windows settings on This PC are changed.</source>
+            <translation>No disponible fins que es canviïn els paràmetres del Windows que es mostren a Aquest PC.</translation>
+        </message>
+        <message>
+            <source>Nothing is erased.</source>
+            <translation>No s'esborra res.</translation>
+        </message>
+        <message>
+            <source>Recommended, %1</source>
+            <extracomment>%1 is a size. One of three choices side by side, so keep it short.</extracomment>
+            <translation>Recomanat, %1</translation>
+        </message>
+        <message>
+            <source>Set up disks yourself</source>
+            <translation>Configura els discos manualment</translation>
+        </message>
+        <message>
+            <source>Smallest, %1</source>
+            <extracomment>%1 is a size. One of three choices side by side, so keep it short.</extracomment>
+            <translation>Mínim, %1</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with %2 on it.</source>
+            <extracomment>%1 is a size, %2 the other system (Windows).</extracomment>
+            <translation>Aquest PC té un disc de %1 amb %2.</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with no other system on it.</source>
+            <translation>Aquest PC té un disc de %1 sense cap altre sistema.</translation>
+        </message>
+        <message>
+            <source>This PC has one %1 disk with other systems on it.</source>
+            <translation>Aquest PC té un disc de %1 amb altres sistemes.</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with %2 on it.</source>
+            <extracomment>%1 is a size, %2 the other system (Windows).</extracomment>
+            <translation>Aquest és un disc de %1 amb %2.</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with no other system on it.</source>
+            <translation>Aquest és un disc de %1 sense cap altre sistema.</translation>
+        </message>
+        <message>
+            <source>This is a %1 disk with other systems on it.</source>
+            <translation>Aquest és un disc de %1 amb altres sistemes.</translation>
+        </message>
+        <message>
+            <source>Use the whole disk</source>
+            <translation>Utilitza tot el disc</translation>
+        </message>
+        <message>
+            <source>You pick which to use each time the PC starts. Nothing is erased.</source>
+            <translation>Tries quin vols utilitzar cada vegada que s'inicia el PC. No s'esborra res.</translation>
         </message>
     </context>
     <context>
@@ -245,11 +293,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>%1 MB</translation>
         </message>
         <message>
-            <source>%1, %2. Nothing changes until you press Install.</source>
-            <extracomment>%1 is the name of a disk, %2 its size. Install is the button's word, as in the footer.</extracomment>
-            <translation>%1, %2. No canvia res fins que premis Instal·la.</translation>
-        </message>
-        <message>
             <source>%1, encrypted</source>
             <extracomment>%1 is a file system such as Btrfs.</extracomment>
             <translation>%1, xifrat</translation>
@@ -264,10 +307,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>&lt;b&gt;S'esborrarà: %1.&lt;/b&gt;</translation>
         </message>
         <message>
-            <source>&lt;b&gt;Will erase: nothing.&lt;/b&gt;</source>
-            <translation>&lt;b&gt;S'esborrarà: res.&lt;/b&gt;</translation>
-        </message>
-        <message>
             <source>Add partition</source>
             <translation>Afegeix una partició</translation>
         </message>
@@ -278,10 +317,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Choose what it is for</source>
             <translation>Tria per a què serveix</translation>
-        </message>
-        <message>
-            <source>Choose what this partition is for.</source>
-            <translation>Tria per a què serveix aquesta partició.</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -327,17 +362,9 @@ The installer will quit and all changes will be lost.</source>
             <translation>Partició nova</translation>
         </message>
         <message>
-            <source>No partition picked</source>
-            <translation>No s'ha triat cap partició</translation>
-        </message>
-        <message>
             <source>Other partition (%1)</source>
             <extracomment>%1 is a file system such as ext4.</extracomment>
             <translation>Una altra partició (%1)</translation>
-        </message>
-        <message>
-            <source>Pick a partition in the list or on the map, or add one in free space.</source>
-            <translation>Tria una partició a la llista o al mapa, o afegeix-ne una a l'espai lliure.</translation>
         </message>
         <message>
             <source>Set up disks yourself</source>
@@ -359,11 +386,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Undo all changes</source>
             <translation>Desfés tots els canvis</translation>
-        </message>
-        <message>
-            <source>Use for</source>
-            <extracomment>The heading over a partition's roles: Wild OS system, Your files, Swap and so on.</extracomment>
-            <translation>Utilitza per a</translation>
         </message>
         <message>
             <source>Uses the same password as the system</source>
@@ -397,10 +419,6 @@ The installer will quit and all changes will be lost.</source>
             <translation>El Windows i els seus fitxers es queden com estan.</translation>
         </message>
         <message>
-            <source>Windows and its files. To make room beside it, go back and choose Install alongside Windows, or delete it here to erase it.</source>
-            <translation>El Windows i els seus fitxers. Per fer lloc al costat, torna enrere i tria «Instal·la juntament amb Windows», o suprimeix-lo aquí per esborrar-lo.</translation>
-        </message>
-        <message>
             <source>Windows data</source>
             <translation>Dades del Windows</translation>
         </message>
@@ -419,10 +437,6 @@ The installer will quit and all changes will be lost.</source>
         <message>
             <source>Wipes what is on it and starts afresh</source>
             <translation>Esborra el que hi ha i comença de zero</translation>
-        </message>
-        <message>
-            <source>Your files</source>
-            <translation>Els teus fitxers</translation>
         </message>
         <message>
             <source>Your files (Home)</source>
@@ -454,12 +468,69 @@ The installer will quit and all changes will be lost.</source>
             <source>used when memory is full, encrypted</source>
             <translation>s'utilitza quan la memòria és plena, xifrat</translation>
         </message>
-    </context>
-    <context>
-        <name>DiskMapView</name>
+        <message>
+            <source>%1 used</source>
+            <extracomment>%1 is a size. How full a part of the disk is.</extracomment>
+            <translation>%1 en ús</translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <extracomment>%1 is the size of a part of the disk, %2 what is on it, such as "NTFS, encrypted" or "148 GB used".</extracomment>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>Choose what each part of the disk is for.</source>
+            <translation>Tria per a què serveix cada part del disc.</translation>
+        </message>
+        <message>
+            <source>Choose what the new partition is for.</source>
+            <translation>Tria per a què serveix la partició nova.</translation>
+        </message>
         <message>
             <source>Free space</source>
             <translation>Espai lliure</translation>
+        </message>
+        <message>
+            <source>Keep as it is</source>
+            <extracomment>On a part of the disk this install leaves alone.</extracomment>
+            <translation>Deixa-ho com està</translation>
+        </message>
+        <message>
+            <source>New</source>
+            <extracomment>On a partition that this install will make.</extracomment>
+            <translation>Nova</translation>
+        </message>
+        <message>
+            <source>Pick one part of the disk for the Wild OS system.</source>
+            <translation>Tria una part del disc per al sistema de Wild OS.</translation>
+        </message>
+        <message>
+            <source>Size in GB</source>
+            <translation>Mida en GB</translation>
+        </message>
+        <message>
+            <source>Use %1 for</source>
+            <extracomment>The name of a menu, for a screen reader. %1 is a part of the disk such as Free space.</extracomment>
+            <translation>Utilitza %1 per a</translation>
+        </message>
+        <message>
+            <source>Wild OS wants %1 for its system. This works, but it may fill up.</source>
+            <translation>Wild OS vol %1 per al sistema. Així funciona, però es pot omplir.</translation>
+        </message>
+        <message numerus="yes">
+            <source>Will erase nothing, and create %n new partition(s).</source>
+            <translation>
+                <numerusform>No s'esborrarà res i es crearà %n partició nova.</numerusform>
+                <numerusform>No s'esborrarà res i es crearan %n particions noves.</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Will erase nothing.</source>
+            <translation>No s'esborrarà res.</translation>
+        </message>
+        <message>
+            <source>Windows and its files. To make room beside it, go back and choose Keep Windows and add Wild OS, or delete it here to erase it.</source>
+            <translation>El Windows i els seus fitxers. Per fer lloc al costat, torna enrere i tria Conserva el Windows i afegeix Wild OS, o suprimeix-la aquí per esborrar-la.</translation>
         </message>
     </context>
     <context>
@@ -831,24 +902,16 @@ The installer will quit and all changes will be lost.</source>
         </message>
     </context>
     <context>
-        <name>PartitionRowsView</name>
-        <message>
-            <source>Keep as is</source>
-            <extracomment>On a partition this install leaves alone.</extracomment>
-            <translation>Deixa-la com està</translation>
-        </message>
-        <message>
-            <source>New</source>
-            <extracomment>On a partition that this install will make.</extracomment>
-            <translation>Nova</translation>
-        </message>
-    </context>
-    <context>
         <name>PartitionSplitterWidget</name>
         <message>
             <source>%1 GB</source>
             <extracomment>A size. GB as people write it: Go in French, for instance.</extracomment>
             <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>Space kept for %1</source>
+            <extracomment>The name of a slider, for a screen reader. %1 is the other system (Windows).</extracomment>
+            <translation>Espai reservat per a %1</translation>
         </message>
     </context>
     <context>
@@ -1111,117 +1174,117 @@ No hi ha hagut sortida de l'ordre.</translation>
         <name>check-computer</name>
         <message>
             <source>Windows is using BitLocker</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>El Windows utilitza el BitLocker</translation>
         </message>
         <message>
             <source>Windows Fast Startup is on</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>L'inici ràpid del Windows està activat</translation>
         </message>
         <message>
             <source>Secure Boot is on</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>L'arrencada segura està activada</translation>
         </message>
         <message>
             <source>Running on battery</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Funcionant amb bateria</translation>
         </message>
         <message>
             <source>Plug the computer in before you install. If the battery runs out halfway, Wild OS will not start.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>Endolla l'ordinador abans d'instal·lar. Si la bateria s'esgota a mig fer, Wild OS no s'iniciarà.</translation>
         </message>
         <message>
             <source>Plugged in</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Endollat</translation>
         </message>
         <message>
             <source>Windows did not shut down fully</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>El Windows no s'ha apagat del tot</translation>
         </message>
         <message>
             <source>Enough space</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Hi ha prou espai</translation>
         </message>
         <message>
             <source>%1 GB free on Windows (C:). Wild OS needs 40 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>%1 GB lliures al Windows (C:). Wild OS necessita 40 GB.</translation>
         </message>
         <message>
             <source>Secure Boot is off</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>L'arrencada segura està desactivada</translation>
         </message>
         <message>
             <source>Wild OS works either way. You don't need to change it.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>Wild OS funciona de totes dues maneres. No cal que ho canviïs.</translation>
         </message>
         <message>
             <source>Wild OS installs this way too. There is nothing to change.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>Wild OS també s'instal·la així. No cal canviar res.</translation>
         </message>
         <message>
             <source>Windows (C:) is nearly full</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>El Windows (C:) és gairebé ple</translation>
         </message>
         <message>
             <source>Windows has %1 GB free. Wild OS needs 40 GB of it to sit alongside Windows.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>El Windows té %1 GB lliures. Wild OS en necessita 40 GB per instal·lar-se al costat del Windows.</translation>
         </message>
         <message>
             <source>Your %1 GB disk has room. Wild OS needs 40 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>El teu disc de %1 GB té lloc. Wild OS necessita 40 GB.</translation>
         </message>
         <message>
             <source>Not enough space</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>No hi ha prou espai</translation>
         </message>
         <message>
             <source>Wild OS needs a disk of at least 40 GB. The biggest one here has %1 GB.</source>
-            <extracomment>A result on the "Before we start" page, explained. %1 is a number.</extracomment>
+            <extracomment>A result on the "This PC" page, explained. %1 is a number.</extracomment>
             <translation>Wild OS necessita un disc de com a mínim 40 GB. El més gran d'aquí té %1 GB.</translation>
         </message>
         <message>
             <source>Windows' own drive encryption. Suspend it in Windows so its drive can be made smaller.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>El xifratge d'unitats del mateix Windows. Suspèn-lo al Windows perquè la seva unitat es pugui reduir.</translation>
         </message>
         <message>
             <source>It keeps Windows half asleep, which can damage files opened from another system.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>Deixa el Windows mig adormit, cosa que pot malmetre els fitxers que s'obren des d'un altre sistema.</translation>
         </message>
         <message>
             <source>Wild OS works with it, so leave it on.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>Wild OS hi funciona, així que deixa-la activada.</translation>
         </message>
         <message>
             <source>Keep it plugged in until the install finishes.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>Mantén-lo endollat fins que acabi la instal·lació.</translation>
         </message>
         <message>
             <source>Its drive is still marked as in use, so it can't be made smaller yet. Shut Windows down properly first.</source>
-            <extracomment>A result on the "Before we start" page, explained.</extracomment>
+            <extracomment>A result on the "This PC" page, explained.</extracomment>
             <translation>La seva unitat encara està marcada com a en ús, així que encara no es pot reduir. Primer apaga el Windows correctament.</translation>
         </message>
         <message>
             <source>This PC starts in legacy BIOS mode</source>
-            <extracomment>A result on the "Before we start" page, as a short title.</extracomment>
+            <extracomment>A result on the "This PC" page, as a short title.</extracomment>
             <translation>Aquest PC s'inicia en mode BIOS heretat</translation>
         </message>
     </context>

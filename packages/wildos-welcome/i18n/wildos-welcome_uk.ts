@@ -495,7 +495,7 @@
         </message>
         <message>
             <source>Light</source>
-            <translation>Світлий</translation>
+            <translation>Світла</translation>
         </message>
         <message>
             <source>Automatic</source>

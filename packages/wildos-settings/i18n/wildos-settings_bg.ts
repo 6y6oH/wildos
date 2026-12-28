@@ -25774,14 +25774,6 @@
             <translation>Никога да не се разрешава</translation>
         </message>
         <message>
-            <source>Windows and Office updates</source>
-            <translation>Актуализации на Windows и Office</translation>
-        </message>
-        <message>
-            <source>Monthly updates install a week after Microsoft releases them.</source>
-            <translation>Месечните актуализации се инсталират една седмица след като Microsoft ги пусне.</translation>
-        </message>
-        <message>
             <source>Printer</source>
             <translation>Принтер</translation>
         </message>

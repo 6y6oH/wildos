@@ -20919,10 +20919,6 @@
             <translation>உங்கள் கடவுச்சொல்லை மாற்று</translation>
         </message>
         <message>
-            <source>Type your current password, then the new one twice. The disk itself still unlocks with the password it was given when Wild OS was installed.</source>
-            <translation>உங்கள் தற்போதைய கடவுச்சொல்லையும், பிறகு புதியதை இருமுறையும் தட்டச்சு செய்யவும். Wild OS நிறுவப்பட்டபோது கொடுக்கப்பட்ட கடவுச்சொல்லுடன்தான் வட்டு இன்னும் திறக்கும்.</translation>
-        </message>
-        <message>
             <source>Type your current password, then the new one twice.</source>
             <translation>உங்கள் தற்போதைய கடவுச்சொல்லையும், பிறகு புதியதை இருமுறையும் தட்டச்சு செய்யவும்.</translation>
         </message>
@@ -21077,6 +21073,22 @@
         <message>
             <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
             <translation>புதிய கடவுச்சொல்லை இருமுறை உள்ளிடவும். இனி அதைக் கொண்டு உள்நுழைவீர்கள், நிர்வாகிக் கோரிக்கைகளும் அதைக் கேட்கும்.</translation>
+        </message>
+        <message>
+            <source>Testing the new password on the disk. This can take a minute.</source>
+            <translation>புதிய கடவுச்சொல் வட்டில் சோதிக்கப்படுகிறது. இதற்கு ஒரு நிமிடம் ஆகலாம்.</translation>
+        </message>
+        <message>
+            <source>Change the disk password too?</source>
+            <translation>வட்டுக் கடவுச்சொல்லையும் மாற்றவா?</translation>
+        </message>
+        <message>
+            <source>You use this password to unlock the disk when the PC starts as well. Both change to the new one. Anyone else who unlocks this PC needs it too. Your recovery key stays the same.</source>
+            <translation>PC தொடங்கும்போது வட்டைத் திறக்கவும் இதே கடவுச்சொல்லைப் பயன்படுத்துகிறீர்கள். இரண்டும் புதியதாக மாறும். இந்த PC-ஐத் திறக்கும் மற்றவர்களுக்கும் இது தேவைப்படும். உங்கள் மீட்புச் சாவி மாறாது.</translation>
+        </message>
+        <message>
+            <source>Change both</source>
+            <translation>இரண்டையும் மாற்று</translation>
         </message>
     </context>
     <context>
@@ -24936,6 +24948,22 @@
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>சேமித்த கடவுச்சொற்கள் இன்னும் ஒரு கடவுச்சொல்லைப் பயன்படுத்துகின்றன. அதை உள்ளிட்டால், அவை கடவுச்சொல் இல்லாமல் திறக்கும்.</translation>
         </message>
+        <message>
+            <source>Nothing was changed, because the disk could not take the new password. Your current password still unlocks the disk and signs you in.</source>
+            <translation>எதுவும் மாற்றப்படவில்லை, ஏனெனில் புதிய கடவுச்சொல்லை வட்டில் அமைக்க முடியவில்லை. உங்கள் தற்போதைய கடவுச்சொல் இன்னும் வட்டைத் திறந்து, உங்களை உள்நுழைக்கும்.</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Wild OS could not check whether this password unlocks the disk too.</source>
+            <translation>எதுவும் மாற்றப்படவில்லை. இந்தக் கடவுச்சொல் வட்டையும் திறக்குமா என்பதை Wild OS-ஆல் சரிபார்க்க முடியவில்லை.</translation>
+        </message>
+        <message>
+            <source>Your new password unlocks the disk and signs you in. The old one still unlocks the disk too, because it could not be removed. Wild OS tries again when the PC restarts.</source>
+            <translation>உங்கள் புதிய கடவுச்சொல் வட்டைத் திறந்து, உங்களை உள்நுழைக்கும். பழையதை அகற்ற முடியாததால், அதுவும் இன்னும் வட்டைத் திறக்கும். PC மறுதொடக்கம் ஆகும்போது Wild OS மீண்டும் முயலும்.</translation>
+        </message>
+        <message>
+            <source>Your new password unlocks the disk and signs you in.</source>
+            <translation>உங்கள் புதிய கடவுச்சொல் வட்டைத் திறந்து, உங்களை உள்நுழைக்கும்.</translation>
+        </message>
     </context>
     <context>
         <name>WeatherPlaceDialog</name>
@@ -25744,14 +25772,6 @@
         <message>
             <source>Never allow</source>
             <translation>ஒருபோதும் அனுமதிக்காதே</translation>
-        </message>
-        <message>
-            <source>Windows and Office updates</source>
-            <translation>Windows மற்றும் Office புதுப்பிப்புகள்</translation>
-        </message>
-        <message>
-            <source>Monthly updates install a week after Microsoft releases them.</source>
-            <translation>மாதாந்திரப் புதுப்பிப்புகள் Microsoft வெளியிட்ட ஒரு வாரத்திற்குப் பிறகு நிறுவப்படும்.</translation>
         </message>
         <message>
             <source>Printer</source>

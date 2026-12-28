@@ -14484,7 +14484,7 @@
         </message>
         <message>
             <source>Light</source>
-            <translation>Светлый</translation>
+            <translation>Светлая</translation>
         </message>
         <message>
             <source>Automatic</source>
@@ -20934,10 +20934,6 @@
             <translation>Изменить пароль</translation>
         </message>
         <message>
-            <source>Type your current password, then the new one twice. The disk itself still unlocks with the password it was given when Wild OS was installed.</source>
-            <translation>Введите текущий пароль, затем новый дважды. Сам диск по-прежнему разблокируется паролем, заданным при установке Wild OS.</translation>
-        </message>
-        <message>
             <source>Type your current password, then the new one twice.</source>
             <translation>Введите текущий пароль, затем новый дважды.</translation>
         </message>
@@ -21092,6 +21088,22 @@
         <message>
             <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
             <translation>Введите новый пароль дважды. Теперь вы будете входить с ним, и его будут требовать запросы администратора.</translation>
+        </message>
+        <message>
+            <source>Testing the new password on the disk. This can take a minute.</source>
+            <translation>Новый пароль проверяется на диске. Это может занять минуту.</translation>
+        </message>
+        <message>
+            <source>Change the disk password too?</source>
+            <translation>Изменить и пароль диска?</translation>
+        </message>
+        <message>
+            <source>You use this password to unlock the disk when the PC starts as well. Both change to the new one. Anyone else who unlocks this PC needs it too. Your recovery key stays the same.</source>
+            <translation>Этим паролем вы также разблокируете диск при запуске ПК. Оба пароля сменятся на новый. Он понадобится и всем, кто ещё разблокирует этот ПК. Ключ восстановления останется прежним.</translation>
+        </message>
+        <message>
+            <source>Change both</source>
+            <translation>Изменить оба</translation>
         </message>
     </context>
     <context>
@@ -24952,6 +24964,22 @@
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>Сохранённые пароли всё ещё используют пароль. Введите его, и они будут открываться без него.</translation>
         </message>
+        <message>
+            <source>Nothing was changed, because the disk could not take the new password. Your current password still unlocks the disk and signs you in.</source>
+            <translation>Ничего не изменено: не удалось задать новый пароль для диска. Текущий пароль по-прежнему разблокирует диск и служит для входа.</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Wild OS could not check whether this password unlocks the disk too.</source>
+            <translation>Ничего не изменено. Wild OS не удалось проверить, разблокирует ли этот пароль и диск.</translation>
+        </message>
+        <message>
+            <source>Your new password unlocks the disk and signs you in. The old one still unlocks the disk too, because it could not be removed. Wild OS tries again when the PC restarts.</source>
+            <translation>Новый пароль разблокирует диск и служит для входа. Старый тоже пока разблокирует диск, потому что его не удалось удалить. Wild OS повторит попытку после перезагрузки ПК.</translation>
+        </message>
+        <message>
+            <source>Your new password unlocks the disk and signs you in.</source>
+            <translation>Новый пароль разблокирует диск и служит для входа.</translation>
+        </message>
     </context>
     <context>
         <name>WeatherPlaceDialog</name>
@@ -25761,14 +25789,6 @@
         <message>
             <source>Never allow</source>
             <translation>Никогда не разрешать</translation>
-        </message>
-        <message>
-            <source>Windows and Office updates</source>
-            <translation>Обновления Windows и Office</translation>
-        </message>
-        <message>
-            <source>Monthly updates install a week after Microsoft releases them.</source>
-            <translation>Ежемесячные обновления устанавливаются через неделю после выпуска Майкрософт.</translation>
         </message>
         <message>
             <source>Printer</source>

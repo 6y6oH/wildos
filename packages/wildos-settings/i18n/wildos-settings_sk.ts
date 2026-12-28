@@ -20934,10 +20934,6 @@
             <translation>Zmeniť heslo</translation>
         </message>
         <message>
-            <source>Type your current password, then the new one twice. The disk itself still unlocks with the password it was given when Wild OS was installed.</source>
-            <translation>Zadajte súčasné heslo a potom dvakrát nové. Samotný disk sa naďalej odomyká heslom, ktoré dostal pri inštalácii Wild OS.</translation>
-        </message>
-        <message>
             <source>Type your current password, then the new one twice.</source>
             <translation>Zadajte súčasné heslo a potom dvakrát nové.</translation>
         </message>
@@ -21092,6 +21088,22 @@
         <message>
             <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
             <translation>Zadajte nové heslo dvakrát. Odteraz sa ním budete prihlasovať a budú ho vyžadovať výzvy správcu.</translation>
+        </message>
+        <message>
+            <source>Testing the new password on the disk. This can take a minute.</source>
+            <translation>Nové heslo sa skúša na disku. Môže to trvať minútu.</translation>
+        </message>
+        <message>
+            <source>Change the disk password too?</source>
+            <translation>Zmeniť aj heslo disku?</translation>
+        </message>
+        <message>
+            <source>You use this password to unlock the disk when the PC starts as well. Both change to the new one. Anyone else who unlocks this PC needs it too. Your recovery key stays the same.</source>
+            <translation>Týmto heslom odomykáte aj disk pri spustení počítača. Obe sa zmenia na nové. Bude ho potrebovať aj každý ďalší, kto tento počítač odomyká. Obnovovací kľúč zostáva rovnaký.</translation>
+        </message>
+        <message>
+            <source>Change both</source>
+            <translation>Zmeniť obe</translation>
         </message>
     </context>
     <context>
@@ -24952,6 +24964,22 @@
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>Uložené heslá stále používajú heslo. Zadajte ho a budú sa otvárať bez neho.</translation>
         </message>
+        <message>
+            <source>Nothing was changed, because the disk could not take the new password. Your current password still unlocks the disk and signs you in.</source>
+            <translation>Nič sa nezmenilo, pretože nové heslo sa nepodarilo nastaviť na disku. Súčasné heslo naďalej odomyká disk a prihlasuje vás.</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Wild OS could not check whether this password unlocks the disk too.</source>
+            <translation>Nič sa nezmenilo. Wild OS nedokázal overiť, či toto heslo odomyká aj disk.</translation>
+        </message>
+        <message>
+            <source>Your new password unlocks the disk and signs you in. The old one still unlocks the disk too, because it could not be removed. Wild OS tries again when the PC restarts.</source>
+            <translation>Nové heslo odomyká disk a prihlasuje vás. Aj staré ešte odomyká disk, pretože sa ho nepodarilo odstrániť. Wild OS to skúsi znova po reštarte počítača.</translation>
+        </message>
+        <message>
+            <source>Your new password unlocks the disk and signs you in.</source>
+            <translation>Nové heslo odomyká disk a prihlasuje vás.</translation>
+        </message>
     </context>
     <context>
         <name>WeatherPlaceDialog</name>
@@ -25761,14 +25789,6 @@
         <message>
             <source>Never allow</source>
             <translation>Nikdy nepovoliť</translation>
-        </message>
-        <message>
-            <source>Windows and Office updates</source>
-            <translation>Aktualizácie Windows a Office</translation>
-        </message>
-        <message>
-            <source>Monthly updates install a week after Microsoft releases them.</source>
-            <translation>Mesačné aktualizácie sa nainštalujú týždeň po ich vydaní spoločnosťou Microsoft.</translation>
         </message>
         <message>
             <source>Printer</source>

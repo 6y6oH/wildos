@@ -25842,14 +25842,6 @@
             <translation>عدم السماح أبدًا</translation>
         </message>
         <message>
-            <source>Windows and Office updates</source>
-            <translation>تحديثات Windows وOffice</translation>
-        </message>
-        <message>
-            <source>Monthly updates install a week after Microsoft releases them.</source>
-            <translation>تُثبَّت التحديثات الشهرية بعد أسبوع من إصدار Microsoft لها.</translation>
-        </message>
-        <message>
             <source>Printer</source>
             <translation>طابعة</translation>
         </message>

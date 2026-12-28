@@ -14484,7 +14484,7 @@
         </message>
         <message>
             <source>Light</source>
-            <translation>Світлий</translation>
+            <translation>Світла</translation>
         </message>
         <message>
             <source>Automatic</source>
@@ -25789,14 +25789,6 @@
         <message>
             <source>Never allow</source>
             <translation>Ніколи не дозволяти</translation>
-        </message>
-        <message>
-            <source>Windows and Office updates</source>
-            <translation>Оновлення Windows і Office</translation>
-        </message>
-        <message>
-            <source>Monthly updates install a week after Microsoft releases them.</source>
-            <translation>Щомісячні оновлення встановлюються через тиждень після їх випуску Microsoft.</translation>
         </message>
         <message>
             <source>Printer</source>

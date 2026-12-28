@@ -20919,10 +20919,6 @@
             <translation>अपना पासवर्ड बदलें</translation>
         </message>
         <message>
-            <source>Type your current password, then the new one twice. The disk itself still unlocks with the password it was given when Wild OS was installed.</source>
-            <translation>अपना वर्तमान पासवर्ड टाइप करें, फिर नया दो बार। डिस्क अब भी उसी पासवर्ड से खुलती है जो Wild OS इंस्टॉल करते समय दिया गया था।</translation>
-        </message>
-        <message>
             <source>Type your current password, then the new one twice.</source>
             <translation>अपना वर्तमान पासवर्ड टाइप करें, फिर नया दो बार।</translation>
         </message>
@@ -21077,6 +21073,22 @@
         <message>
             <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
             <translation>नया पासवर्ड दो बार लिखें। अब से आप इसी से साइन इन करेंगे, और एडमिन संकेत इसे माँगेंगे।</translation>
+        </message>
+        <message>
+            <source>Testing the new password on the disk. This can take a minute.</source>
+            <translation>डिस्क पर नया पासवर्ड जाँचा जा रहा है। इसमें एक मिनट लग सकता है।</translation>
+        </message>
+        <message>
+            <source>Change the disk password too?</source>
+            <translation>डिस्क पासवर्ड भी बदलें?</translation>
+        </message>
+        <message>
+            <source>You use this password to unlock the disk when the PC starts as well. Both change to the new one. Anyone else who unlocks this PC needs it too. Your recovery key stays the same.</source>
+            <translation>PC शुरू होने पर आप इसी पासवर्ड से डिस्क भी अनलॉक करते हैं। दोनों बदलकर नया पासवर्ड हो जाएँगे। जो कोई और इस PC को अनलॉक करता है, उसे भी इसकी ज़रूरत होगी। आपकी रिकवरी कुंजी वही रहेगी।</translation>
+        </message>
+        <message>
+            <source>Change both</source>
+            <translation>दोनों बदलें</translation>
         </message>
     </context>
     <context>
@@ -24936,6 +24948,22 @@
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>आपके सहेजे गए पासवर्ड अब भी एक पासवर्ड का उपयोग करते हैं। उसे लिखें, और वे बिना पासवर्ड के खुलेंगे।</translation>
         </message>
+        <message>
+            <source>Nothing was changed, because the disk could not take the new password. Your current password still unlocks the disk and signs you in.</source>
+            <translation>कुछ भी नहीं बदला गया, क्योंकि डिस्क पर नया पासवर्ड सेट नहीं हो सका। आपका वर्तमान पासवर्ड अब भी डिस्क को अनलॉक करता है और आपको साइन इन करता है।</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Wild OS could not check whether this password unlocks the disk too.</source>
+            <translation>कुछ भी नहीं बदला गया। Wild OS यह जाँच नहीं सका कि यह पासवर्ड डिस्क को भी अनलॉक करता है या नहीं।</translation>
+        </message>
+        <message>
+            <source>Your new password unlocks the disk and signs you in. The old one still unlocks the disk too, because it could not be removed. Wild OS tries again when the PC restarts.</source>
+            <translation>आपका नया पासवर्ड डिस्क को अनलॉक करता है और आपको साइन इन करता है। पुराना पासवर्ड भी अभी डिस्क को अनलॉक करता है, क्योंकि उसे हटाया नहीं जा सका। PC के पुनः आरंभ होने पर Wild OS फिर कोशिश करेगा।</translation>
+        </message>
+        <message>
+            <source>Your new password unlocks the disk and signs you in.</source>
+            <translation>आपका नया पासवर्ड डिस्क को अनलॉक करता है और आपको साइन इन करता है।</translation>
+        </message>
     </context>
     <context>
         <name>WeatherPlaceDialog</name>
@@ -25744,14 +25772,6 @@
         <message>
             <source>Never allow</source>
             <translation>कभी अनुमति न दें</translation>
-        </message>
-        <message>
-            <source>Windows and Office updates</source>
-            <translation>Windows और Office अपडेट</translation>
-        </message>
-        <message>
-            <source>Monthly updates install a week after Microsoft releases them.</source>
-            <translation>मासिक अपडेट Microsoft के जारी करने के एक सप्ताह बाद इंस्टॉल होते हैं।</translation>
         </message>
         <message>
             <source>Printer</source>

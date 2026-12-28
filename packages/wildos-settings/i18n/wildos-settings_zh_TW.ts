@@ -20904,10 +20904,6 @@
             <translation>變更您的密碼</translation>
         </message>
         <message>
-            <source>Type your current password, then the new one twice. The disk itself still unlocks with the password it was given when Wild OS was installed.</source>
-            <translation>請輸入目前的密碼，然後輸入新密碼兩次。磁碟本身仍使用安裝 Wild OS 時設定的密碼解除鎖定。</translation>
-        </message>
-        <message>
             <source>Type your current password, then the new one twice.</source>
             <translation>請輸入目前的密碼，然後輸入新密碼兩次。</translation>
         </message>
@@ -21062,6 +21058,22 @@
         <message>
             <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
             <translation>請輸入新密碼兩次。從現在起您將用它登入，系統管理員提示也會要求輸入它。</translation>
+        </message>
+        <message>
+            <source>Testing the new password on the disk. This can take a minute.</source>
+            <translation>正在磁碟上測試新密碼。可能需要一分鐘。</translation>
+        </message>
+        <message>
+            <source>Change the disk password too?</source>
+            <translation>也要變更磁碟密碼嗎？</translation>
+        </message>
+        <message>
+            <source>You use this password to unlock the disk when the PC starts as well. Both change to the new one. Anyone else who unlocks this PC needs it too. Your recovery key stays the same.</source>
+            <translation>電腦啟動時，您也用這個密碼解鎖磁碟。兩者都會改為新密碼。其他會解鎖這台電腦的人也需要新密碼。您的復原金鑰維持不變。</translation>
+        </message>
+        <message>
+            <source>Change both</source>
+            <translation>兩者都變更</translation>
         </message>
     </context>
     <context>
@@ -24920,6 +24932,22 @@
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>已儲存的密碼仍在使用一個密碼。輸入該密碼後，它們不需要密碼即可開啟。</translation>
         </message>
+        <message>
+            <source>Nothing was changed, because the disk could not take the new password. Your current password still unlocks the disk and signs you in.</source>
+            <translation>未變更任何內容，因為無法在磁碟上設定新密碼。您目前的密碼仍可解鎖磁碟並登入。</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Wild OS could not check whether this password unlocks the disk too.</source>
+            <translation>未變更任何內容。Wild OS 無法檢查這個密碼是否也能解鎖磁碟。</translation>
+        </message>
+        <message>
+            <source>Your new password unlocks the disk and signs you in. The old one still unlocks the disk too, because it could not be removed. Wild OS tries again when the PC restarts.</source>
+            <translation>您的新密碼可解鎖磁碟並登入。舊密碼無法移除，因此仍可解鎖磁碟。電腦重新啟動時，Wild OS 會再試一次。</translation>
+        </message>
+        <message>
+            <source>Your new password unlocks the disk and signs you in.</source>
+            <translation>您的新密碼可解鎖磁碟並登入。</translation>
+        </message>
     </context>
     <context>
         <name>WeatherPlaceDialog</name>
@@ -25727,14 +25755,6 @@
         <message>
             <source>Never allow</source>
             <translation>永不允許</translation>
-        </message>
-        <message>
-            <source>Windows and Office updates</source>
-            <translation>Windows 和 Office 更新</translation>
-        </message>
-        <message>
-            <source>Monthly updates install a week after Microsoft releases them.</source>
-            <translation>每月更新會在 Microsoft 發行一週後安裝。</translation>
         </message>
         <message>
             <source>Printer</source>

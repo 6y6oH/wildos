@@ -114,7 +114,7 @@ The installer will quit and all changes will be lost.</source>
         </message>
         <message>
             <source>%1 and Windows programs need %2. Give %1 more room, or turn Windows programs off in Your setup.</source>
-            <translation>%1 en Windows-programma's hebben %2 nodig. Geef %1 meer ruimte of schakel Windows-programma's uit bij Jouw installatie.</translation>
+            <translation>%1 en Windows-programma's hebben %2 nodig. Geef %1 meer ruimte of schakel Windows-programma's uit bij Jouw configuratie.</translation>
         </message>
         <message>
             <source>%1 gets %2 for itself and Windows programs, and %3 for your files.</source>
@@ -583,7 +583,7 @@ The installer will quit and all changes will be lost.</source>
         </message>
         <message>
             <source>Your setup</source>
-            <translation>Jouw installatie</translation>
+            <translation>Jouw configuratie</translation>
         </message>
         <message>
             <source>A few questions about how you will use this PC. Anything you skip can be set up later in Settings.</source>
@@ -1135,7 +1135,7 @@ Er was geen uitvoer van de opdracht.</translation>
         </message>
         <message>
             <source>Your setup</source>
-            <translation>Jouw installatie</translation>
+            <translation>Jouw configuratie</translation>
         </message>
         <message>
             <source>Windows programs</source>
@@ -1392,7 +1392,7 @@ Er was geen uitvoer van de opdracht.</translation>
         </message>
         <message>
             <source>I've written it down</source>
-            <translation>Ik heb het opgeschreven</translation>
+            <translation>Ik heb hem opgeschreven</translation>
         </message>
         <message>
             <source>Look again</source>
@@ -1695,7 +1695,7 @@ Er was geen uitvoer van de opdracht.</translation>
         </message>
         <message>
             <source>Your setup</source>
-            <translation>Jouw installatie</translation>
+            <translation>Jouw configuratie</translation>
         </message>
         <message>
             <source>Windows programs</source>

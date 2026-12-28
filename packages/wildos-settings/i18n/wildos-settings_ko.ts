@@ -20904,10 +20904,6 @@
             <translation>암호 변경</translation>
         </message>
         <message>
-            <source>Type your current password, then the new one twice. The disk itself still unlocks with the password it was given when Wild OS was installed.</source>
-            <translation>현재 암호를 입력한 다음 새 암호를 두 번 입력하세요. 디스크 자체는 Wild OS를 설치할 때 지정한 암호로 계속 잠금 해제됩니다.</translation>
-        </message>
-        <message>
             <source>Type your current password, then the new one twice.</source>
             <translation>현재 암호를 입력한 다음 새 암호를 두 번 입력하세요.</translation>
         </message>
@@ -21062,6 +21058,22 @@
         <message>
             <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
             <translation>새 암호를 두 번 입력하세요. 이제부터 이 암호로 로그인하며 관리자 확인에서도 이 암호를 묻습니다.</translation>
+        </message>
+        <message>
+            <source>Testing the new password on the disk. This can take a minute.</source>
+            <translation>디스크에서 새 암호를 확인하는 중입니다. 1분 정도 걸릴 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Change the disk password too?</source>
+            <translation>디스크 암호도 변경할까요?</translation>
+        </message>
+        <message>
+            <source>You use this password to unlock the disk when the PC starts as well. Both change to the new one. Anyone else who unlocks this PC needs it too. Your recovery key stays the same.</source>
+            <translation>이 암호는 PC를 시작할 때 디스크 잠금을 해제하는 데에도 사용됩니다. 둘 다 새 암호로 변경됩니다. 이 PC의 잠금을 해제하는 다른 사람도 새 암호가 필요합니다. 복구 키는 그대로입니다.</translation>
+        </message>
+        <message>
+            <source>Change both</source>
+            <translation>둘 다 변경</translation>
         </message>
     </context>
     <context>
@@ -24920,6 +24932,22 @@
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>저장된 암호가 아직 암호를 사용합니다. 입력하면 이후에는 암호 없이 열립니다.</translation>
         </message>
+        <message>
+            <source>Nothing was changed, because the disk could not take the new password. Your current password still unlocks the disk and signs you in.</source>
+            <translation>디스크에 새 암호를 설정할 수 없어 아무것도 변경하지 않았습니다. 현재 암호로 계속 디스크 잠금을 해제하고 로그인할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Wild OS could not check whether this password unlocks the disk too.</source>
+            <translation>아무것도 변경하지 않았습니다. 이 암호로 디스크 잠금도 해제되는지 Wild OS가 확인할 수 없었습니다.</translation>
+        </message>
+        <message>
+            <source>Your new password unlocks the disk and signs you in. The old one still unlocks the disk too, because it could not be removed. Wild OS tries again when the PC restarts.</source>
+            <translation>새 암호로 디스크 잠금을 해제하고 로그인합니다. 이전 암호를 제거할 수 없어 이전 암호로도 아직 디스크 잠금이 해제됩니다. PC가 다시 시작되면 Wild OS가 다시 시도합니다.</translation>
+        </message>
+        <message>
+            <source>Your new password unlocks the disk and signs you in.</source>
+            <translation>새 암호로 디스크 잠금을 해제하고 로그인합니다.</translation>
+        </message>
     </context>
     <context>
         <name>WeatherPlaceDialog</name>
@@ -25727,14 +25755,6 @@
         <message>
             <source>Never allow</source>
             <translation>허용 안 함</translation>
-        </message>
-        <message>
-            <source>Windows and Office updates</source>
-            <translation>Windows 및 Office 업데이트</translation>
-        </message>
-        <message>
-            <source>Monthly updates install a week after Microsoft releases them.</source>
-            <translation>월별 업데이트는 Microsoft에서 릴리스한 일주일 후에 설치됩니다.</translation>
         </message>
         <message>
             <source>Printer</source>

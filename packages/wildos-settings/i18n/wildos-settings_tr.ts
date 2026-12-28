@@ -25757,14 +25757,6 @@
             <translation>Hiçbir zaman izin verme</translation>
         </message>
         <message>
-            <source>Windows and Office updates</source>
-            <translation>Windows ve Office güncelleştirmeleri</translation>
-        </message>
-        <message>
-            <source>Monthly updates install a week after Microsoft releases them.</source>
-            <translation>Aylık güncelleştirmeler, Microsoft yayımladıktan bir hafta sonra yüklenir.</translation>
-        </message>
-        <message>
             <source>Printer</source>
             <translation>Yazıcı</translation>
         </message>

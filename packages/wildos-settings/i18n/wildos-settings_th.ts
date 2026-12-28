@@ -25757,14 +25757,6 @@
             <translation>ไม่อนุญาตเลย</translation>
         </message>
         <message>
-            <source>Windows and Office updates</source>
-            <translation>การอัปเดต Windows และ Office</translation>
-        </message>
-        <message>
-            <source>Monthly updates install a week after Microsoft releases them.</source>
-            <translation>การอัปเดตรายเดือนจะติดตั้งหนึ่งสัปดาห์หลังจาก Microsoft ปล่อย</translation>
-        </message>
-        <message>
             <source>Printer</source>
             <translation>เครื่องพิมพ์</translation>
         </message>

@@ -25791,14 +25791,6 @@
             <translation>Никада не дозволи</translation>
         </message>
         <message>
-            <source>Windows and Office updates</source>
-            <translation>Windows и Office ажурирања</translation>
-        </message>
-        <message>
-            <source>Monthly updates install a week after Microsoft releases them.</source>
-            <translation>Месечна ажурирања се инсталирају недељу дана након што их Microsoft објави.</translation>
-        </message>
-        <message>
             <source>Printer</source>
             <translation>Штампач</translation>
         </message>

@@ -25770,14 +25770,6 @@
             <translation>Nooit toestaan</translation>
         </message>
         <message>
-            <source>Windows and Office updates</source>
-            <translation>Windows- en Office-updates</translation>
-        </message>
-        <message>
-            <source>Monthly updates install a week after Microsoft releases them.</source>
-            <translation>Maandelijkse updates worden een week nadat Microsoft ze uitbrengt geïnstalleerd.</translation>
-        </message>
-        <message>
             <source>Printer</source>
             <translation>Printer</translation>
         </message>

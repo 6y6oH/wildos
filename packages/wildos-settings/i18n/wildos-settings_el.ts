@@ -20919,10 +20919,6 @@
             <translation>Αλλαγή του κωδικού πρόσβασής σας</translation>
         </message>
         <message>
-            <source>Type your current password, then the new one twice. The disk itself still unlocks with the password it was given when Wild OS was installed.</source>
-            <translation>Πληκτρολογήστε τον τρέχοντα κωδικό πρόσβασής σας και έπειτα τον νέο δύο φορές. Ο ίδιος ο δίσκος εξακολουθεί να ξεκλειδώνει με τον κωδικό που δόθηκε κατά την εγκατάσταση του Wild OS.</translation>
-        </message>
-        <message>
             <source>Type your current password, then the new one twice.</source>
             <translation>Πληκτρολογήστε τον τρέχοντα κωδικό πρόσβασής σας και έπειτα τον νέο δύο φορές.</translation>
         </message>
@@ -21077,6 +21073,22 @@
         <message>
             <source>Type the new password twice. You sign in with it from now on, and admin prompts ask for it.</source>
             <translation>Πληκτρολογήστε τον νέο κωδικό πρόσβασης δύο φορές. Από εδώ και πέρα θα εισέρχεστε με αυτόν και θα τον ζητούν τα μηνύματα διαχειριστή.</translation>
+        </message>
+        <message>
+            <source>Testing the new password on the disk. This can take a minute.</source>
+            <translation>Δοκιμή του νέου κωδικού πρόσβασης στον δίσκο. Μπορεί να χρειαστεί ένα λεπτό.</translation>
+        </message>
+        <message>
+            <source>Change the disk password too?</source>
+            <translation>Αλλαγή και του κωδικού πρόσβασης του δίσκου;</translation>
+        </message>
+        <message>
+            <source>You use this password to unlock the disk when the PC starts as well. Both change to the new one. Anyone else who unlocks this PC needs it too. Your recovery key stays the same.</source>
+            <translation>Με αυτόν τον κωδικό πρόσβασης ξεκλειδώνετε και τον δίσκο όταν ξεκινά ο υπολογιστής. Και οι δύο αλλάζουν στον νέο. Θα τον χρειάζεται και όποιος άλλος ξεκλειδώνει αυτόν τον υπολογιστή. Το κλειδί ανάκτησης παραμένει το ίδιο.</translation>
+        </message>
+        <message>
+            <source>Change both</source>
+            <translation>Αλλαγή και των δύο</translation>
         </message>
     </context>
     <context>
@@ -24936,6 +24948,22 @@
             <source>Your saved passwords still use a password. Type it, and they will open without one.</source>
             <translation>Οι αποθηκευμένοι κωδικοί πρόσβασης χρησιμοποιούν ακόμη έναν κωδικό. Πληκτρολογήστε τον και θα ανοίγουν χωρίς αυτόν.</translation>
         </message>
+        <message>
+            <source>Nothing was changed, because the disk could not take the new password. Your current password still unlocks the disk and signs you in.</source>
+            <translation>Δεν άλλαξε τίποτα, επειδή δεν ήταν δυνατό να οριστεί ο νέος κωδικός πρόσβασης στον δίσκο. Ο τρέχων κωδικός πρόσβασης εξακολουθεί να ξεκλειδώνει τον δίσκο και να χρησιμεύει για την είσοδό σας.</translation>
+        </message>
+        <message>
+            <source>Nothing was changed. Wild OS could not check whether this password unlocks the disk too.</source>
+            <translation>Δεν άλλαξε τίποτα. Το Wild OS δεν μπόρεσε να ελέγξει αν αυτός ο κωδικός πρόσβασης ξεκλειδώνει και τον δίσκο.</translation>
+        </message>
+        <message>
+            <source>Your new password unlocks the disk and signs you in. The old one still unlocks the disk too, because it could not be removed. Wild OS tries again when the PC restarts.</source>
+            <translation>Ο νέος κωδικός πρόσβασης ξεκλειδώνει τον δίσκο και χρησιμεύει για την είσοδό σας. Ο παλιός εξακολουθεί να ξεκλειδώνει τον δίσκο, επειδή δεν ήταν δυνατό να αφαιρεθεί. Το Wild OS θα προσπαθήσει ξανά στην επόμενη επανεκκίνηση του υπολογιστή.</translation>
+        </message>
+        <message>
+            <source>Your new password unlocks the disk and signs you in.</source>
+            <translation>Ο νέος κωδικός πρόσβασης ξεκλειδώνει τον δίσκο και χρησιμεύει για την είσοδό σας.</translation>
+        </message>
     </context>
     <context>
         <name>WeatherPlaceDialog</name>
@@ -25744,14 +25772,6 @@
         <message>
             <source>Never allow</source>
             <translation>Να μην επιτρέπεται ποτέ</translation>
-        </message>
-        <message>
-            <source>Windows and Office updates</source>
-            <translation>Ενημερώσεις Windows και Office</translation>
-        </message>
-        <message>
-            <source>Monthly updates install a week after Microsoft releases them.</source>
-            <translation>Οι μηνιαίες ενημερώσεις εγκαθίστανται μία εβδομάδα αφότου τις κυκλοφορεί η Microsoft.</translation>
         </message>
         <message>
             <source>Printer</source>
