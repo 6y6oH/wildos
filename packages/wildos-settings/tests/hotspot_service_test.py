@@ -70,6 +70,16 @@ def serve():
         def PropertiesChanged(self, interface, changed, gone):
             pass
 
+        @dbus.service.method("org.freedesktop.DBus.Properties", in_signature="ssv")
+        def Set(self, interface, name, value):
+            self.log.append(["set", str(name), bool(value)])
+            GLib.timeout_add(600, self.turn, bool(value))
+
+        def turn(self, on):
+            manager.wifi = on
+            manager.PropertiesChanged(NM, {}, [])
+            return False
+
     class Device(Thing):
         @dbus.service.signal(NM + ".Device", signature="uuu")
         def StateChanged(self, new, old, reason):
@@ -87,14 +97,14 @@ def serve():
 
     class Manager(Thing):
         def __init__(self):
-            self.wifi, self.fail, self.number = True, False, 0
+            self.wifi, self.hardware, self.fail, self.number = True, True, False, 0
             self.devices, self.active, self.log, self.things = {}, {}, [], []
             super().__init__(ROOT, self.manager)
 
         def manager(self, _):
             return {"Devices": dbus.Array([path(d["path"]) for d in self.devices.values()], signature="o"),
                     "ActiveConnections": dbus.Array([path(p) for p in self.active], signature="o"),
-                    "PrimaryConnection": path("/"), "WirelessEnabled": self.wifi, "WirelessHardwareEnabled": True, "Connectivity": dbus.UInt32(4)}
+                    "PrimaryConnection": path("/"), "WirelessEnabled": self.wifi, "WirelessHardwareEnabled": self.hardware, "Connectivity": dbus.UInt32(4)}
 
         def add_device(self, name, kind, freq=0):
             where = "%s/Devices/%s" % (ROOT, name.replace("-", "_"))
@@ -460,10 +470,26 @@ def scenarios(service, out, log):
     heard = open("/tmp/heard", "w+", encoding="utf-8")
     listener = subprocess.Popen(["setpriv", "--reuid", "1000", "--clear-groups", "gdbus", "monitor", "--system", "-d", "org.wildos.Network"], stdout=heard)
     time.sleep(1)
+    do("disconnect", "eth0")
     do("set", "wifi", False)
     time.sleep(1.5)
     listener.kill()
     expect("Wi-Fi off, told without being asked", "wifi-off" in open("/tmp/heard", encoding="utf-8").read(), True)
+    ups()
+    expect("with no other internet it stays the person's to turn on", "wifi-off" in ask("Start", "b", "false"), True)
+    do("connect", "eth0", "Cable", "802-3-ethernet", "192.0.2.1", 0)
+    time.sleep(1)
+    expect("with a cable it can be turned on", (status()["available"], status()["reason"]), (True, ""))
+    do("set", "hardware", False)
+    expect("but not past a switch on the PC", status()["reason"], "wifi-off")
+    do("set", "hardware", True)
+    ask("Start", "b", "false")
+    expect("starting while Wi-Fi comes on", status()["state"], "starting")
+    wait("on")
+    did = ups()
+    expect("Wi-Fi first, then the hotspot", [x[0] for x in did], ["set", "up"])
+    ask("Stop")
+    wait("off")
     do("set", "wifi", True)
     put("card", "none")
     expect("a card that can't make one", (status()["available"], status()["reason"]), (False, "no-ap"))

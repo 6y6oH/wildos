@@ -25,6 +25,8 @@ struct Card {
     QString interface;
     QString path;
     Radio radio;
+    // Switched on and able to start something.
+    bool ready = true;
     // On a network, or joining one.
     bool inUse = false;
     QString network;

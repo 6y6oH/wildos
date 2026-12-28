@@ -162,6 +162,8 @@ Hotspot::Hotspot(QObject *parent)
     });
     m_waiting.setInterval(250);
     connect(&m_waiting, &QTimer::timeout, this, &Hotspot::waitForInterface);
+    m_radio.setInterval(250);
+    connect(&m_radio, &QTimer::timeout, this, &Hotspot::waitForRadio);
 
     QDBusConnection bus = QDBusConnection::systemBus();
     bus.connect(NetShared::nmService, managerPath, QStringLiteral("org.freedesktop.DBus.Properties"), QStringLiteral("PropertiesChanged"), &m_soon, SLOT(start()));
@@ -315,6 +317,19 @@ void Hotspot::Start(bool leave)
     }
     m_asked = true;
     look();
+    if (m_turnsOn) {
+        QDBusMessage call = QDBusMessage::createMethodCall(NetShared::nmService, managerPath, QStringLiteral("org.freedesktop.DBus.Properties"),
+                                                           QStringLiteral("Set"));
+        call << managerInterface << QStringLiteral("WirelessEnabled") << QVariant::fromValue(QDBusVariant(true));
+        QDBusConnection::systemBus().asyncCall(call);
+        m_ended.clear();
+        m_used = {};
+        m_usedSource = m_source;
+        setState(QStringLiteral("starting"));
+        m_limit.start(interfaceLimitMs);
+        m_radio.start();
+        return;
+    }
     if (!m_plan.reason.isEmpty()) {
         refuse(m_plan.reason);
         return;
@@ -340,7 +355,8 @@ void Hotspot::Stop()
 QList<HotspotPlan::Card> Hotspot::readCards(bool *wifiOn, bool *otherUplink, QString *source)
 {
     const QVariantMap manager = properties(managerPath, managerInterface);
-    *wifiOn = manager.value(QStringLiteral("WirelessEnabled")).toBool() && manager.value(QStringLiteral("WirelessHardwareEnabled"), true).toBool();
+    m_hardwareOn = manager.value(QStringLiteral("WirelessHardwareEnabled"), true).toBool();
+    *wifiOn = manager.value(QStringLiteral("WirelessEnabled")).toBool() && m_hardwareOn;
     *otherUplink = false;
     QList<HotspotPlan::Card> cards;
     QString wifiSource;
@@ -372,6 +388,7 @@ QList<HotspotPlan::Card> Hotspot::readCards(bool *wifiOn, bool *otherUplink, QSt
         card.interface = interface;
         card.path = path;
         card.radio = radioOf(interface);
+        card.ready = state >= disconnected;
         card.inUse = state > disconnected && state < deactivating;
         card.network = name;
         card.connection = pathOf(active, QStringLiteral("Connection"));
@@ -400,6 +417,7 @@ void Hotspot::look()
         const QList<HotspotPlan::Card> cards = readCards(&wifiOn, &otherUplink, &source);
         m_available = std::any_of(cards.cbegin(), cards.cend(), [](const HotspotPlan::Card &card) { return card.radio.ap; });
         m_plan = HotspotPlan::make(cards, wifiOn, otherUplink, c.band);
+        m_turnsOn = m_plan.reason == QLatin1String("wifi-off") && m_hardwareOn && otherUplink;
         m_source = source;
         m_bands = m_plan.card >= 0 ? HotspotPlan::bands(cards.at(m_plan.card).radio) : QStringList();
     } else {
@@ -408,7 +426,7 @@ void Hotspot::look()
     const HotspotPlan::Plan &plan = idle ? m_plan : m_used;
     const QJsonObject status{{QStringLiteral("state"), m_state},
                              {QStringLiteral("available"), m_available},
-                             {QStringLiteral("reason"), idle ? plan.reason : QString()},
+                             {QStringLiteral("reason"), idle && !m_turnsOn ? plan.reason : QString()},
                              {QStringLiteral("beside"), plan.beside},
                              {QStringLiteral("leaves"), idle ? plan.leaves : QString()},
                              {QStringLiteral("follows"), plan.follows},
@@ -494,6 +512,24 @@ void Hotspot::begin(bool leave)
     }
     m_limit.start(interfaceLimitMs);
     m_waiting.start();
+}
+
+// Wi-Fi was off a moment ago: the card needs a second or two, and only then
+// says which channels it may use here. A network it joins by itself meanwhile
+// is one the person had left, so the hotspot may take the card from it.
+void Hotspot::waitForRadio()
+{
+    bool wifiOn = false;
+    bool otherUplink = false;
+    QString source;
+    const QList<HotspotPlan::Card> cards = readCards(&wifiOn, &otherUplink, &source);
+    const HotspotPlan::Plan plan = HotspotPlan::make(cards, wifiOn, otherUplink, choices().band);
+    if (!plan.reason.isEmpty() || !cards.at(plan.card).ready) {
+        return;
+    }
+    m_radio.stop();
+    m_limit.stop();
+    begin(true);
 }
 
 // NetworkManager takes a moment to notice the new interface and get
@@ -621,6 +657,7 @@ void Hotspot::end(const QString &why)
 {
     m_poll.stop();
     m_waiting.stop();
+    m_radio.stop();
     m_limit.stop();
     m_ended = why;
     setState(QStringLiteral("stopping"));
@@ -649,6 +686,7 @@ void Hotspot::ended()
 {
     m_poll.stop();
     m_waiting.stop();
+    m_radio.stop();
     m_limit.stop();
     if (!m_active.isEmpty()) {
         QDBusConnection::systemBus().disconnect(NetShared::nmService, m_active, activeInterface, QStringLiteral("StateChanged"), this,

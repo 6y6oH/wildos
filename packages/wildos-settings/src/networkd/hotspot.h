@@ -74,6 +74,7 @@ private:
     QList<HotspotPlan::Card> readCards(bool *wifiOn, bool *otherUplink, QString *source);
     void begin(bool leave);
     void waitForInterface();
+    void waitForRadio();
     void activate(const QString &devicePath);
     void watchActive(const QString &path);
     void end(const QString &why);
@@ -89,6 +90,7 @@ private:
     QTimer m_poll;
     QTimer m_limit;
     QTimer m_waiting;
+    QTimer m_radio;
     QElapsedTimer m_empty;
     QString m_state = QStringLiteral("off");
     QString m_ended;
@@ -104,6 +106,10 @@ private:
     HotspotPlan::Plan m_used;
     QStringList m_bands;
     bool m_available = false;
+    // Wi-Fi is only switched off here, not by a switch on the PC, and the
+    // internet comes another way: starting the hotspot turns it on.
+    bool m_hardwareOn = true;
+    bool m_turnsOn = false;
     QString m_source;
     QString m_usedSource;
     int m_clients = -1;

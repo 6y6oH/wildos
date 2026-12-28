@@ -1,3 +1,11 @@
+wildos-settings (0.1.354) trixie; urgency=medium
+
+  * The mobile hotspot turns Wi-Fi on by itself when the internet comes from
+    a cable (#659).
+  * Linked devices has a link to the Android app.
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 28 Dec 2026 13:10:00 +0000
+
 wildos-settings (0.1.353) trixie; urgency=medium
 
   * The sign-in screen and system services follow the language an account is
