@@ -5,6 +5,7 @@
 #include <QDBusConnectionInterface>
 #include <QDBusMessage>
 #include <QDir>
+#include <QFileInfo>
 #include <QGuiApplication>
 #include <QIcon>
 #include <QQmlApplicationEngine>
@@ -33,7 +34,6 @@ void bringForward()
 {
     const QString scripting = QStringLiteral("org.kde.kwin.Scripting");
     const QString path = QStringLiteral("/Scripting");
-    const QString plugin = QStringLiteral("wildos-taskmanager-front");
     auto file = new QTemporaryFile(QDir::temp().filePath(QStringLiteral("wildos-taskmanager-XXXXXX.js")));
     if (!file->open()) {
         delete file;
@@ -49,13 +49,14 @@ void bringForward()
                     .arg(QCoreApplication::applicationPid())
                     .toUtf8());
     file->flush();
+    // A name of its own each time, so one still unloading is never in the
+    // way. KWin numbers scripts by how many are loaded, so two can share a
+    // number and running ours by it could run the other one instead: start
+    // runs whichever are loaded and not running yet.
+    const QString plugin = QFileInfo(file->fileName()).completeBaseName();
     QDBusConnection bus = QDBusConnection::sessionBus();
-    bus.call(kwin(path, scripting, QStringLiteral("unloadScript"), {plugin}), QDBus::Block, 500);
-    const QDBusMessage loaded = bus.call(kwin(path, scripting, QStringLiteral("loadScript"), {file->fileName(), plugin}), QDBus::Block, 500);
-    const int id = loaded.arguments().value(0, -1).toInt();
-    if (loaded.type() == QDBusMessage::ReplyMessage && id >= 0) {
-        bus.asyncCall(kwin(QStringLiteral("/Scripting/Script%1").arg(id), QStringLiteral("org.kde.kwin.Script"), QStringLiteral("run")));
-    }
+    bus.asyncCall(kwin(path, scripting, QStringLiteral("loadScript"), {file->fileName(), plugin}));
+    bus.asyncCall(kwin(path, scripting, QStringLiteral("start")));
     // KWin reads the file when the script runs.
     QTimer::singleShot(2000, qApp, [file, path, scripting, plugin] {
         QDBusConnection::sessionBus().asyncCall(kwin(path, scripting, QStringLiteral("unloadScript"), {plugin}));
