@@ -943,6 +943,7 @@ DRAWN_APPS = {
     "wildos-capture.svg": ["wildos-capture", "org.wildos.capture"],
     "wildos-notes.svg": ["wildos-notes", "org.wildos.notes"],
     "wildos-voice.svg": ["wildos-voice", "org.wildos.voice"],
+    "wildos-camera.svg": ["wildos-camera", "org.wildos.camera"],
     "wildos-report.svg": ["wildos-report", "org.wildos.report"],
 }
 
@@ -954,6 +955,7 @@ PACKAGE_COPIES = {
     "wildos-pdf.svg": "wildos-pdf/data/wildos-pdf.svg",
     "wildos-music.svg": "wildos-music/data/wildos-music.svg",
     "wildos-report.svg": "wildos-report/data/wildos-report.svg",
+    "wildos-camera.svg": "wildos-camera/data/wildos-camera.svg",
     "wildos-store.svg": "wildos-store/data/org.wildos.store.svg",
 }
 

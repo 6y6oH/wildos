@@ -144,6 +144,7 @@ Recommends:
  wildos-videos,
  wildos-archive,
  wildos-voice,
+ wildos-camera,
  wildos-backup,
  wildos-terminal,
  dolphin,

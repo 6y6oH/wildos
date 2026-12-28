@@ -69,6 +69,7 @@
         "org.wildos.music",
         "org.wildos.videos",
         "org.wildos.voice",
+        "org.wildos.camera",
         "org.wildos.backup",
         "org.wildos.archive",
         "org.kde.kcalc",
@@ -790,6 +791,19 @@
             "name": "Voice",
             "tagline": "Record, with a transcript.",
             "icon": "org.wildos.voice"
+        },
+        {
+            "key": "org.wildos.camera",
+            "ids": [
+                "org.wildos.camera"
+            ],
+            "packages": [
+                "wildos-camera"
+            ],
+            "desktop": "org.wildos.camera",
+            "name": "Camera",
+            "tagline": "Photos and videos.",
+            "icon": "org.wildos.camera"
         },
         {
             "key": "org.wildos.backup",
