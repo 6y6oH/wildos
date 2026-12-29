@@ -370,7 +370,7 @@ PageScroll {
         }
 
         UI.Button {
-            visible: Updates.restartNeeded && !page.busy
+            visible: Updates.restartNeeded && !page.working
             text: qsTr("Restart now")
             kind: "primary"
             onClicked: Updates.restart()
@@ -405,7 +405,7 @@ PageScroll {
         // brought up to date before installing it.
         UI.Button {
             visible: Updates.state !== "installing" && !statusBanner.showPaused && !moreButton.visible
-            enabled: Updates.available && !page.busy
+            enabled: Updates.available && !page.working
             text: Updates.state === "checking" ? (Updates.clockWaiting ? qsTr("Waiting for the clock") : qsTr("Checking"))
                 : Updates.state === "error" && Updates.checkFailed ? qsTr("Try again")
                 : Updates.state === "available" || (Updates.state === "uptodate" && page.lastChecked.length > 0) ? qsTr("Check again")
@@ -423,7 +423,7 @@ PageScroll {
         // for one row in most languages. The rest wait in this menu.
         UI.IconButton {
             id: moreButton
-            visible: Updates.restartNeeded && !page.busy
+            visible: Updates.restartNeeded && !page.working
             iconName: "more"
             tip: qsTr("Options for %1").arg(qsTr("Updates"))
             onClicked: {

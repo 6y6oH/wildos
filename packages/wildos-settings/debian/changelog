@@ -1,3 +1,10 @@
+wildos-settings (0.1.368) trixie; urgency=medium
+
+  * Restart now on the Updates page only shows once the updates are in. It
+    could show while they were still installing (#738).
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 14:34:51 +0000
+
 wildos-settings (0.1.367) trixie; urgency=medium
 
   * Strips of choices, the fingerprint buttons and the page's own dialogs
