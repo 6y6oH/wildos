@@ -19,9 +19,10 @@ Page {
     readonly property bool waitingForWindows: problem.kind === "iso" || problem.kind === "iso-refused"
     // Setup is waiting for the internet and carries on by itself.
     readonly property bool offline: problem.kind === "download" && problem.offline === true
-    // Start over pressed: the service is stopping setup and clearing up,
+    // Cancel setup pressed: the service is stopping setup and clearing up,
     // which can take a little while; the window then goes back to the checks.
     property bool stopping: false
+    readonly property bool failed: status.state === "failed"
     onVisibleChanged: if (!visible) stopping = false
     readonly property var active: {
         for (const s of stages) {
@@ -178,13 +179,13 @@ Page {
 
     UI.Dialog {
         id: startOverDialog
-        title: qsTr("Start setting up again?")
+        title: page.failed ? qsTr("Start setting up again?") : qsTr("Cancel setup?")
         text: page.status.ownIso ? qsTr("Windows mode stops this setup and removes what it has made so far, including its copy of your Windows 11 file. Your own file stays as it is.")
             : qsTr("Windows mode stops this setup and removes what it has made so far. The Windows download is kept, so starting again doesn't fetch it twice.")
         buttons: [
             UI.Button {
                 kind: "primary"
-                text: qsTr("Start over")
+                text: page.failed ? qsTr("Start over") : qsTr("Cancel setup")
                 onClicked: {
                     startOverDialog.close();
                     page.stopping = true;
@@ -200,7 +201,7 @@ Page {
 
     buttons: [
         UI.Button {
-            text: qsTr("Start over")
+            text: page.failed ? qsTr("Start over") : qsTr("Cancel setup")
             visible: !page.stopping && (page.status.state === "setup" || page.status.state === "failed")
             onClicked: startOverDialog.open()
         },

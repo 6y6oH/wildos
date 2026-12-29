@@ -2862,6 +2862,26 @@
             <source>Open full window</source>
             <translation>Otvori puni prozor</translation>
         </message>
+        <message>
+            <source>Cancel setup?</source>
+            <translation>Otkazati postavljanje?</translation>
+        </message>
+        <message>
+            <source>Windows mode stops this setup and removes what it has made so far, including its copy of your Windows 11 file. Your own file stays as it is.</source>
+            <translation>Windows način rada zaustavlja ovo postavljanje i uklanja ono što je do sada napravio, uključujući svoju kopiju vaše Windows 11 datoteke. Vaša datoteka ostaje kakva jest.</translation>
+        </message>
+        <message>
+            <source>Windows mode stops this setup and removes what it has made so far. The Windows download is kept, so starting again doesn't fetch it twice.</source>
+            <translation>Windows način rada zaustavlja ovo postavljanje i uklanja ono što je do sada napravio. Windows preuzimanje se zadržava pa ponovni početak ne dohvaća ga dvaput.</translation>
+        </message>
+        <message>
+            <source>Keep going</source>
+            <translation>Nastavi</translation>
+        </message>
+        <message>
+            <source>Cancel setup</source>
+            <translation>Otkaži postavljanje</translation>
+        </message>
     </context>
     <context>
         <name>SnapPanel</name>

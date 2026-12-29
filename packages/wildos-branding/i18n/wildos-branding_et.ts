@@ -2860,6 +2860,26 @@
             <source>Open full window</source>
             <translation>Ava täisaknas</translation>
         </message>
+        <message>
+            <source>Cancel setup?</source>
+            <translation>Kas tühistada seadistamine?</translation>
+        </message>
+        <message>
+            <source>Windows mode stops this setup and removes what it has made so far, including its copy of your Windows 11 file. Your own file stays as it is.</source>
+            <translation>Windowsi režiim peatab selle seadistamise ja eemaldab seni tehtu, sealhulgas koopia sinu Windows 11 failist. Sinu enda fail jääb samaks.</translation>
+        </message>
+        <message>
+            <source>Windows mode stops this setup and removes what it has made so far. The Windows download is kept, so starting again doesn't fetch it twice.</source>
+            <translation>Windowsi režiim peatab selle seadistamise ja eemaldab seni tehtu. Windowsi allalaadimine jäetakse alles, seega uuesti alustamine ei too seda kaks korda.</translation>
+        </message>
+        <message>
+            <source>Keep going</source>
+            <translation>Jätka</translation>
+        </message>
+        <message>
+            <source>Cancel setup</source>
+            <translation>Tühista seadistamine</translation>
+        </message>
     </context>
     <context>
         <name>SnapPanel</name>

@@ -1374,6 +1374,14 @@
             <source>This takes under an hour on most PCs, longer on an older one. Close this window and keep using your PC; we'll let you know when it's ready.</source>
             <translation>Daugumoje kompiuterių tai užtrunka mažiau nei valandą, senesniame ilgiau. Uždarykite šį langą ir toliau naudokite kompiuterį; pranešime, kai bus paruošta.</translation>
         </message>
+        <message>
+            <source>Cancel setup?</source>
+            <translation>Atšaukti sąranką?</translation>
+        </message>
+        <message>
+            <source>Cancel setup</source>
+            <translation>Atšaukti sąranką</translation>
+        </message>
     </context>
     <context>
         <name>WinmodeService</name>

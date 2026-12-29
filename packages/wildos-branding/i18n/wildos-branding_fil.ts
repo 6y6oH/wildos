@@ -2860,6 +2860,26 @@
             <source>Open full window</source>
             <translation>Buksan ang buong window</translation>
         </message>
+        <message>
+            <source>Cancel setup?</source>
+            <translation>Kanselahin ang setup?</translation>
+        </message>
+        <message>
+            <source>Windows mode stops this setup and removes what it has made so far, including its copy of your Windows 11 file. Your own file stays as it is.</source>
+            <translation>Hihintuin ng Windows mode ang setup na ito at aalisin ang nagawa nito, kasama ang kopya ng Windows 11 file mo. Mananatili ang sarili mong file.</translation>
+        </message>
+        <message>
+            <source>Windows mode stops this setup and removes what it has made so far. The Windows download is kept, so starting again doesn't fetch it twice.</source>
+            <translation>Hihintuin ng Windows mode ang setup na ito at aalisin ang nagawa nito. Pinananatili ang download ng Windows, kaya hindi ito kukunin nang dalawang beses kapag nagsimula ulit.</translation>
+        </message>
+        <message>
+            <source>Keep going</source>
+            <translation>Ipagpatuloy</translation>
+        </message>
+        <message>
+            <source>Cancel setup</source>
+            <translation>Kanselahin ang setup</translation>
+        </message>
     </context>
     <context>
         <name>SnapPanel</name>

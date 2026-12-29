@@ -1374,6 +1374,14 @@
             <source>This takes under an hour on most PCs, longer on an older one. Close this window and keep using your PC; we'll let you know when it's ready.</source>
             <translation>చాలా PCలలో దీనికి గంట కంటే తక్కువ సమయం పడుతుంది, పాత PCలో ఎక్కువ సమయం పడుతుంది. ఈ విండోను మూసివేసి మీ PCని ఉపయోగిస్తూ ఉండండి; అది సిద్ధమైనప్పుడు మేము మీకు తెలియజేస్తాము.</translation>
         </message>
+        <message>
+            <source>Cancel setup?</source>
+            <translation>సెటప్‌ను రద్దు చేయాలా?</translation>
+        </message>
+        <message>
+            <source>Cancel setup</source>
+            <translation>సెటప్‌ను రద్దు చేయి</translation>
+        </message>
     </context>
     <context>
         <name>WinmodeService</name>

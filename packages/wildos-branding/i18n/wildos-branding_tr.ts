@@ -2858,6 +2858,26 @@
             <source>Open full window</source>
             <translation>Tam pencereyi aç</translation>
         </message>
+        <message>
+            <source>Cancel setup?</source>
+            <translation>Kurulum iptal edilsin mi?</translation>
+        </message>
+        <message>
+            <source>Windows mode stops this setup and removes what it has made so far, including its copy of your Windows 11 file. Your own file stays as it is.</source>
+            <translation>Windows modu bu kurulumu durdurur ve şimdiye kadar yaptıklarını kaldırır, buna Windows 11 dosyanızın kopyası da dahildir. Kendi dosyanız olduğu gibi kalır.</translation>
+        </message>
+        <message>
+            <source>Windows mode stops this setup and removes what it has made so far. The Windows download is kept, so starting again doesn't fetch it twice.</source>
+            <translation>Windows modu bu kurulumu durdurur ve şimdiye kadar yaptıklarını kaldırır. Windows indirmesi saklanır, bu yüzden yeniden başlamak onu iki kez getirmez.</translation>
+        </message>
+        <message>
+            <source>Keep going</source>
+            <translation>Devam et</translation>
+        </message>
+        <message>
+            <source>Cancel setup</source>
+            <translation>Kurulumu iptal et</translation>
+        </message>
     </context>
     <context>
         <name>SnapPanel</name>

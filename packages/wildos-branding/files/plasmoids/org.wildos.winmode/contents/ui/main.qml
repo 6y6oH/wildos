@@ -539,7 +539,7 @@ PlasmoidItem {
             service: "org.wildos.WindowsMode1",
             path: "/org/wildos/WindowsMode1",
             iface: "org.wildos.WindowsMode1",
-            member: action === "pause" ? "PauseSetup" : "ResumeSetup"
+            member: action === "pause" ? "PauseSetup" : action === "cancel" ? "CancelSetup" : "ResumeSetup"
         }).finished.connect(() => refresh());
     }
 

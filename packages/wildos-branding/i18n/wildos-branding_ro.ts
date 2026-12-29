@@ -2862,6 +2862,26 @@
             <source>Open full window</source>
             <translation>Deschidere fereastră completă</translation>
         </message>
+        <message>
+            <source>Cancel setup?</source>
+            <translation>Anulezi configurarea?</translation>
+        </message>
+        <message>
+            <source>Windows mode stops this setup and removes what it has made so far, including its copy of your Windows 11 file. Your own file stays as it is.</source>
+            <translation>Modul Windows oprește această configurare și elimină ce a creat până acum, inclusiv copia fișierului dvs. Windows 11. Fișierul dvs. rămâne cum este.</translation>
+        </message>
+        <message>
+            <source>Windows mode stops this setup and removes what it has made so far. The Windows download is kept, so starting again doesn't fetch it twice.</source>
+            <translation>Modul Windows oprește această configurare și elimină ce a creat până acum. Descărcarea Windows este păstrată, deci reluarea nu o aduce de două ori.</translation>
+        </message>
+        <message>
+            <source>Keep going</source>
+            <translation>Continuare</translation>
+        </message>
+        <message>
+            <source>Cancel setup</source>
+            <translation>Anulează configurarea</translation>
+        </message>
     </context>
     <context>
         <name>SnapPanel</name>

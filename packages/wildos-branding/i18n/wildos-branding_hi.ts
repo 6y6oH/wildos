@@ -2860,6 +2860,26 @@
             <source>Open full window</source>
             <translation>पूरी विंडो खोलें</translation>
         </message>
+        <message>
+            <source>Cancel setup?</source>
+            <translation>सेटअप रद्द करें?</translation>
+        </message>
+        <message>
+            <source>Windows mode stops this setup and removes what it has made so far, including its copy of your Windows 11 file. Your own file stays as it is.</source>
+            <translation>Windows मोड यह सेटअप रोकता है और अब तक का बनाया हटा देता है, आपकी Windows 11 फ़ाइल की अपनी प्रति समेत। आपकी अपनी फ़ाइल जैसी है वैसी रहती है।</translation>
+        </message>
+        <message>
+            <source>Windows mode stops this setup and removes what it has made so far. The Windows download is kept, so starting again doesn't fetch it twice.</source>
+            <translation>Windows मोड यह सेटअप रोकता है और अब तक का बनाया हटा देता है। Windows डाउनलोड रखा जाता है, इसलिए फिर शुरू करने पर उसे दो बार नहीं लेना पड़ता।</translation>
+        </message>
+        <message>
+            <source>Keep going</source>
+            <translation>जारी रखें</translation>
+        </message>
+        <message>
+            <source>Cancel setup</source>
+            <translation>सेटअप रद्द करें</translation>
+        </message>
     </context>
     <context>
         <name>SnapPanel</name>

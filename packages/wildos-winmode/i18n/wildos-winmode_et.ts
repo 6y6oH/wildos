@@ -1374,6 +1374,14 @@
             <source>This takes under an hour on most PCs, longer on an older one. Close this window and keep using your PC; we'll let you know when it's ready.</source>
             <translation>See võtab enamikul arvutitel alla tunni, vanemal arvutil kauem. Sulge see aken ja kasuta arvutit edasi; anname teada, kui see on valmis.</translation>
         </message>
+        <message>
+            <source>Cancel setup?</source>
+            <translation>Kas tühistada seadistamine?</translation>
+        </message>
+        <message>
+            <source>Cancel setup</source>
+            <translation>Tühista seadistamine</translation>
+        </message>
     </context>
     <context>
         <name>WinmodeService</name>

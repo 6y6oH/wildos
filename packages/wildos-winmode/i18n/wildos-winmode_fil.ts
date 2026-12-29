@@ -1374,6 +1374,14 @@
             <source>This takes under an hour on most PCs, longer on an older one. Close this window and keep using your PC; we'll let you know when it's ready.</source>
             <translation>Tumatagal ito nang wala pang isang oras sa karamihan ng PC, mas matagal sa mas lumang PC. Isara ang window na ito at ipagpatuloy ang paggamit ng PC mo; ipapaalam namin kapag handa na ito.</translation>
         </message>
+        <message>
+            <source>Cancel setup?</source>
+            <translation>Kanselahin ang setup?</translation>
+        </message>
+        <message>
+            <source>Cancel setup</source>
+            <translation>Kanselahin ang setup</translation>
+        </message>
     </context>
     <context>
         <name>WinmodeService</name>

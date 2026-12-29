@@ -1374,6 +1374,14 @@
             <source>This takes under an hour on most PCs, longer on an older one. Close this window and keep using your PC; we'll let you know when it's ready.</source>
             <translation>বেশিরভাগ পিসিতে এতে এক ঘণ্টার কম লাগে, পুরনো পিসিতে আরও বেশি। এই উইন্ডো বন্ধ করে আপনার পিসি ব্যবহার করতে থাকুন; প্রস্তুত হলে আমরা জানিয়ে দেব।</translation>
         </message>
+        <message>
+            <source>Cancel setup?</source>
+            <translation>সেটআপ বাতিল করবেন?</translation>
+        </message>
+        <message>
+            <source>Cancel setup</source>
+            <translation>সেটআপ বাতিল করুন</translation>
+        </message>
     </context>
     <context>
         <name>WinmodeService</name>

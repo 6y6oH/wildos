@@ -1374,6 +1374,14 @@
             <source>This takes under an hour on most PCs, longer on an older one. Close this window and keep using your PC; we'll let you know when it's ready.</source>
             <translation>Bu çoğu bilgisayarda bir saatten kısa sürer, eski bir bilgisayarda daha uzun sürer. Bu pencereyi kapatıp bilgisayarınızı kullanmaya devam edin; hazır olduğunda size haber veririz.</translation>
         </message>
+        <message>
+            <source>Cancel setup?</source>
+            <translation>Kurulum iptal edilsin mi?</translation>
+        </message>
+        <message>
+            <source>Cancel setup</source>
+            <translation>Kurulumu iptal et</translation>
+        </message>
     </context>
     <context>
         <name>WinmodeService</name>

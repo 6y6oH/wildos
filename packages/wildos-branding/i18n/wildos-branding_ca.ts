@@ -2860,6 +2860,26 @@
             <source>Open full window</source>
             <translation>Obre la finestra completa</translation>
         </message>
+        <message>
+            <source>Cancel setup?</source>
+            <translation>Vols cancel·lar la configuració?</translation>
+        </message>
+        <message>
+            <source>Windows mode stops this setup and removes what it has made so far, including its copy of your Windows 11 file. Your own file stays as it is.</source>
+            <translation>El mode Windows atura aquesta configuració i elimina el que ha fet fins ara, inclosa la còpia del fitxer del Windows 11. El teu fitxer es queda tal com és.</translation>
+        </message>
+        <message>
+            <source>Windows mode stops this setup and removes what it has made so far. The Windows download is kept, so starting again doesn't fetch it twice.</source>
+            <translation>El mode Windows atura aquesta configuració i elimina el que ha fet fins ara. La baixada del Windows es conserva, de manera que tornar a començar no la baixa dues vegades.</translation>
+        </message>
+        <message>
+            <source>Keep going</source>
+            <translation>Continua</translation>
+        </message>
+        <message>
+            <source>Cancel setup</source>
+            <translation>Cancel·la la configuració</translation>
+        </message>
     </context>
     <context>
         <name>SnapPanel</name>

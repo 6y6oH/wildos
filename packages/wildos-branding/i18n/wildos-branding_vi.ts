@@ -2858,6 +2858,26 @@
             <source>Open full window</source>
             <translation>Mở cửa sổ đầy đủ</translation>
         </message>
+        <message>
+            <source>Cancel setup?</source>
+            <translation>Hủy thiết lập?</translation>
+        </message>
+        <message>
+            <source>Windows mode stops this setup and removes what it has made so far, including its copy of your Windows 11 file. Your own file stays as it is.</source>
+            <translation>Chế độ Windows dừng thiết lập này và xóa những gì đã tạo cho đến nay, kể cả bản sao tệp Windows 11 của bạn. Tệp của riêng bạn được giữ nguyên.</translation>
+        </message>
+        <message>
+            <source>Windows mode stops this setup and removes what it has made so far. The Windows download is kept, so starting again doesn't fetch it twice.</source>
+            <translation>Chế độ Windows dừng thiết lập này và xóa những gì đã tạo cho đến nay. Bản tải xuống Windows được giữ lại, nên bắt đầu lại không phải tải hai lần.</translation>
+        </message>
+        <message>
+            <source>Keep going</source>
+            <translation>Tiếp tục</translation>
+        </message>
+        <message>
+            <source>Cancel setup</source>
+            <translation>Hủy thiết lập</translation>
+        </message>
     </context>
     <context>
         <name>SnapPanel</name>

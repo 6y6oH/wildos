@@ -1374,6 +1374,14 @@
             <source>This takes under an hour on most PCs, longer on an older one. Close this window and keep using your PC; we'll let you know when it's ready.</source>
             <translation>பெரும்பாலான கணினிகளில் இதற்கு ஒரு மணிநேரத்துக்குக் குறைவாகவே ஆகும், பழைய கணினியில் அதிக நேரம் ஆகும். இந்தச் சாளரத்தை மூடி உங்கள் கணினியைத் தொடர்ந்து பயன்படுத்தவும்; தயாரானதும் உங்களுக்குத் தெரிவிப்போம்.</translation>
         </message>
+        <message>
+            <source>Cancel setup?</source>
+            <translation>அமைப்பை ரத்துசெய்யவா?</translation>
+        </message>
+        <message>
+            <source>Cancel setup</source>
+            <translation>அமைப்பை ரத்துசெய்</translation>
+        </message>
     </context>
     <context>
         <name>WinmodeService</name>

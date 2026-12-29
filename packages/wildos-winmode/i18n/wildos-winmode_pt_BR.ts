@@ -1374,6 +1374,14 @@
             <source>This takes under an hour on most PCs, longer on an older one. Close this window and keep using your PC; we'll let you know when it's ready.</source>
             <translation>Isto leva menos de uma hora na maioria dos PCs, mais em um PC antigo. Feche esta janela e continue usando o PC; avisaremos quando estiver pronto.</translation>
         </message>
+        <message>
+            <source>Cancel setup?</source>
+            <translation>Cancelar a configuração?</translation>
+        </message>
+        <message>
+            <source>Cancel setup</source>
+            <translation>Cancelar a configuração</translation>
+        </message>
     </context>
     <context>
         <name>WinmodeService</name>

@@ -2862,6 +2862,26 @@
             <source>Open full window</source>
             <translation>Atvērt pilnā logā</translation>
         </message>
+        <message>
+            <source>Cancel setup?</source>
+            <translation>Atcelt iestatīšanu?</translation>
+        </message>
+        <message>
+            <source>Windows mode stops this setup and removes what it has made so far, including its copy of your Windows 11 file. Your own file stays as it is.</source>
+            <translation>Windows režīms aptur šo iestatīšanu un noņem līdz šim izveidoto, ieskaitot savu jūsu Windows 11 faila kopiju. Jūsu pašu fails paliek tāds, kāds ir.</translation>
+        </message>
+        <message>
+            <source>Windows mode stops this setup and removes what it has made so far. The Windows download is kept, so starting again doesn't fetch it twice.</source>
+            <translation>Windows režīms aptur šo iestatīšanu un noņem līdz šim izveidoto. Windows lejupielāde tiek paturēta, tāpēc, sākot no jauna, tā netiek iegūta divreiz.</translation>
+        </message>
+        <message>
+            <source>Keep going</source>
+            <translation>Turpināt</translation>
+        </message>
+        <message>
+            <source>Cancel setup</source>
+            <translation>Atcelt iestatīšanu</translation>
+        </message>
     </context>
     <context>
         <name>SnapPanel</name>

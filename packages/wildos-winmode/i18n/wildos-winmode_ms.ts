@@ -1374,6 +1374,14 @@
             <source>This takes under an hour on most PCs, longer on an older one. Close this window and keep using your PC; we'll let you know when it's ready.</source>
             <translation>Ini mengambil masa kurang daripada sejam pada kebanyakan PC, lebih lama pada PC yang lama. Tutup tetingkap ini dan teruskan menggunakan PC anda; kami akan memberitahu anda apabila ia sedia.</translation>
         </message>
+        <message>
+            <source>Cancel setup?</source>
+            <translation>Batalkan penyediaan?</translation>
+        </message>
+        <message>
+            <source>Cancel setup</source>
+            <translation>Batalkan penyediaan</translation>
+        </message>
     </context>
     <context>
         <name>WinmodeService</name>

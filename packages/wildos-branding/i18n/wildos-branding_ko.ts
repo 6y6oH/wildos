@@ -2858,6 +2858,26 @@
             <source>Open full window</source>
             <translation>전체 창으로 열기</translation>
         </message>
+        <message>
+            <source>Cancel setup?</source>
+            <translation>설정을 취소할까요?</translation>
+        </message>
+        <message>
+            <source>Windows mode stops this setup and removes what it has made so far, including its copy of your Windows 11 file. Your own file stays as it is.</source>
+            <translation>Windows 모드가 이 설정을 중지하고 지금까지 만든 항목을 제거합니다. Windows 11 파일의 사본도 포함됩니다. 내 파일은 그대로 유지됩니다.</translation>
+        </message>
+        <message>
+            <source>Windows mode stops this setup and removes what it has made so far. The Windows download is kept, so starting again doesn't fetch it twice.</source>
+            <translation>Windows 모드가 이 설정을 중지하고 지금까지 만든 항목을 제거합니다. Windows 다운로드는 유지되므로 다시 시작해도 두 번 가져오지 않습니다.</translation>
+        </message>
+        <message>
+            <source>Keep going</source>
+            <translation>계속 진행</translation>
+        </message>
+        <message>
+            <source>Cancel setup</source>
+            <translation>설정 취소</translation>
+        </message>
     </context>
     <context>
         <name>SnapPanel</name>

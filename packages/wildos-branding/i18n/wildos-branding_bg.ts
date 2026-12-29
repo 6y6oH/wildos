@@ -2860,6 +2860,26 @@
             <source>Open full window</source>
             <translation>Отваряне на целия прозорец</translation>
         </message>
+        <message>
+            <source>Cancel setup?</source>
+            <translation>Да се откаже ли настройването?</translation>
+        </message>
+        <message>
+            <source>Windows mode stops this setup and removes what it has made so far, including its copy of your Windows 11 file. Your own file stays as it is.</source>
+            <translation>Режим Windows спира това настройване и премахва създаденото досега, включително своето копие на вашия файл с Windows 11. Вашият собствен файл остава какъвто е.</translation>
+        </message>
+        <message>
+            <source>Windows mode stops this setup and removes what it has made so far. The Windows download is kept, so starting again doesn't fetch it twice.</source>
+            <translation>Режим Windows спира това настройване и премахва създаденото досега. Изтеглянето на Windows се запазва, така че започването отначало не го взима два пъти.</translation>
+        </message>
+        <message>
+            <source>Keep going</source>
+            <translation>Продължаване</translation>
+        </message>
+        <message>
+            <source>Cancel setup</source>
+            <translation>Отказ на настройването</translation>
+        </message>
     </context>
     <context>
         <name>SnapPanel</name>

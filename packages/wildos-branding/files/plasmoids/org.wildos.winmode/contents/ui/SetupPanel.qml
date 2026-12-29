@@ -8,7 +8,7 @@ import WildOS.UI as UI
 // The panel while Windows mode sets itself up (board 9.12): the same glass
 // as the other Windows mode panels, 380 wide. The overall percentage and
 // time left, the steps of the setup window (9.5) with the one under way
-// filling a ring, and Pause and Open full window. Everything comes from the
+// filling a ring, and Pause, Cancel setup and Open full window. Everything comes from the
 // system service's setup record; closing the panel changes nothing.
 FocusScope {
     id: panel
@@ -29,6 +29,14 @@ FocusScope {
     readonly property var record: winmode.setupRecord || ({})
     readonly property bool paused: record.paused === true
     readonly property var problem: record.problem || null
+    // Cancel setup pressed once, waiting for the answer.
+    property bool asking: false
+    Connections {
+        target: panel.winmode
+        function onExpandedChanged() {
+            panel.asking = false;
+        }
+    }
 
     readonly property int glassBorder: 1
     readonly property int pad: 18
@@ -252,7 +260,7 @@ FocusScope {
     }
 
     // The foot, edge to edge inside the glass border, with a hairline above:
-    // Pause (or Resume) at the left, Open full window at the right.
+    // Pause (or Resume) beside Cancel setup, Open full window under them.
     Item {
         anchors.left: parent.left
         anchors.leftMargin: panel.glassBorder - panel.edgeLeft
@@ -270,26 +278,69 @@ FocusScope {
             color: UI.Style.tone(0.08)
         }
 
-        RowLayout {
+        ColumnLayout {
             id: foot
             x: panel.pad
             y: 12
             width: panel.innerWidth
             spacing: 8
 
-            UI.Button {
-                Layout.preferredHeight: 32
-                visible: !panel.problem
-                text: panel.paused ? qsTr("Resume") : qsTr("Pause")
-                onClicked: panel.winmode.setupControl(panel.paused ? "resume" : "pause")
-            }
-
-            Item {
+            // Asked here, as what setup has made so far goes.
+            UI.Label {
                 Layout.fillWidth: true
+                visible: panel.asking
+                text: qsTr("Cancel setup?")
+                font.weight: UI.Style.weightSemiBold
+            }
+
+            UI.Label {
+                Layout.fillWidth: true
+                Layout.bottomMargin: 4
+                visible: panel.asking
+                wrapMode: Text.Wrap
+                color: UI.Style.inkMuted
+                text: panel.record.ownIso ? qsTr("Windows mode stops this setup and removes what it has made so far, including its copy of your Windows 11 file. Your own file stays as it is.")
+                    : qsTr("Windows mode stops this setup and removes what it has made so far. The Windows download is kept, so starting again doesn't fetch it twice.")
+            }
+
+            RowLayout {
+                Layout.fillWidth: true
+                spacing: 8
+                uniformCellSizes: true
+
+                UI.Button {
+                    Layout.fillWidth: true
+                    Layout.preferredHeight: 32
+                    visible: panel.asking || !panel.problem
+                    text: panel.asking ? qsTr("Keep going") : panel.paused ? qsTr("Resume") : qsTr("Pause")
+                    onClicked: {
+                        if (panel.asking) {
+                            panel.asking = false;
+                        } else {
+                            panel.winmode.setupControl(panel.paused ? "resume" : "pause");
+                        }
+                    }
+                }
+
+                UI.Button {
+                    Layout.fillWidth: true
+                    Layout.preferredHeight: 32
+                    kind: panel.asking ? "primary" : "secondary"
+                    text: qsTr("Cancel setup")
+                    onClicked: {
+                        if (panel.asking) {
+                            panel.winmode.setupControl("cancel");
+                            panel.winmode.expanded = false;
+                        }
+                        panel.asking = !panel.asking;
+                    }
+                }
             }
 
             UI.Button {
+                Layout.fillWidth: true
                 Layout.preferredHeight: 32
+                visible: !panel.asking
                 kind: panel.problem ? "primary" : "secondary"
                 text: qsTr("Open full window")
                 onClicked: panel.winmode.setupControl("window")

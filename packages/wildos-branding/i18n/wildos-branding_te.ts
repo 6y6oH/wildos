@@ -2860,6 +2860,26 @@
             <source>Open full window</source>
             <translation>పూర్తి విండోను తెరువు</translation>
         </message>
+        <message>
+            <source>Cancel setup?</source>
+            <translation>సెటప్‌ను రద్దు చేయాలా?</translation>
+        </message>
+        <message>
+            <source>Windows mode stops this setup and removes what it has made so far, including its copy of your Windows 11 file. Your own file stays as it is.</source>
+            <translation>Windows మోడ్ ఈ సెటప్‌ను ఆపి, ఇప్పటి వరకు చేసినదాన్ని, మీ Windows 11 ఫైల్ కాపీతో సహా, తీసివేస్తుంది. మీ సొంత ఫైల్ ఉన్నట్లుగానే ఉంటుంది.</translation>
+        </message>
+        <message>
+            <source>Windows mode stops this setup and removes what it has made so far. The Windows download is kept, so starting again doesn't fetch it twice.</source>
+            <translation>Windows మోడ్ ఈ సెటప్‌ను ఆపి, ఇప్పటి వరకు చేసినదాన్ని తీసివేస్తుంది. Windows డౌన్‌లోడ్ ఉంచబడుతుంది, కాబట్టి మళ్లీ ప్రారంభిస్తే దాన్ని రెండుసార్లు తీసుకురాదు.</translation>
+        </message>
+        <message>
+            <source>Keep going</source>
+            <translation>కొనసాగించు</translation>
+        </message>
+        <message>
+            <source>Cancel setup</source>
+            <translation>సెటప్‌ను రద్దు చేయి</translation>
+        </message>
     </context>
     <context>
         <name>SnapPanel</name>

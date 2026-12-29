@@ -2858,6 +2858,26 @@
             <source>Open full window</source>
             <translation>Teljes ablak megnyitása</translation>
         </message>
+        <message>
+            <source>Cancel setup?</source>
+            <translation>Megszakítja a beállítást?</translation>
+        </message>
+        <message>
+            <source>Windows mode stops this setup and removes what it has made so far, including its copy of your Windows 11 file. Your own file stays as it is.</source>
+            <translation>A Windows-mód leállítja ezt a beállítást, és eltávolítja, amit eddig létrehozott, a Windows 11-fájl másolatát is. A saját fájlja változatlan marad.</translation>
+        </message>
+        <message>
+            <source>Windows mode stops this setup and removes what it has made so far. The Windows download is kept, so starting again doesn't fetch it twice.</source>
+            <translation>A Windows-mód leállítja ezt a beállítást, és eltávolítja, amit eddig létrehozott. A Windows-letöltés megmarad, így az újrakezdés nem tölti le kétszer.</translation>
+        </message>
+        <message>
+            <source>Keep going</source>
+            <translation>Folytatás</translation>
+        </message>
+        <message>
+            <source>Cancel setup</source>
+            <translation>Beállítás megszakítása</translation>
+        </message>
     </context>
     <context>
         <name>SnapPanel</name>

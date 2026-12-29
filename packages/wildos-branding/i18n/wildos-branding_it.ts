@@ -2860,6 +2860,26 @@
             <source>Open full window</source>
             <translation>Apri finestra intera</translation>
         </message>
+        <message>
+            <source>Cancel setup?</source>
+            <translation>Annullare la configurazione?</translation>
+        </message>
+        <message>
+            <source>Windows mode stops this setup and removes what it has made so far, including its copy of your Windows 11 file. Your own file stays as it is.</source>
+            <translation>La modalità Windows interrompe questa configurazione e rimuove ciò che ha creato finora, compresa la copia del tuo file di Windows 11. Il tuo file resta com'è.</translation>
+        </message>
+        <message>
+            <source>Windows mode stops this setup and removes what it has made so far. The Windows download is kept, so starting again doesn't fetch it twice.</source>
+            <translation>La modalità Windows interrompe questa configurazione e rimuove ciò che ha creato finora. Il download di Windows viene conservato, quindi ricominciare non lo scarica due volte.</translation>
+        </message>
+        <message>
+            <source>Keep going</source>
+            <translation>Continua</translation>
+        </message>
+        <message>
+            <source>Cancel setup</source>
+            <translation>Annulla la configurazione</translation>
+        </message>
     </context>
     <context>
         <name>SnapPanel</name>

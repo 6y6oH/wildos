@@ -2858,6 +2858,26 @@
             <source>Open full window</source>
             <translation>เปิดหน้าต่างเต็ม</translation>
         </message>
+        <message>
+            <source>Cancel setup?</source>
+            <translation>ยกเลิกการตั้งค่าไหม</translation>
+        </message>
+        <message>
+            <source>Windows mode stops this setup and removes what it has made so far, including its copy of your Windows 11 file. Your own file stays as it is.</source>
+            <translation>โหมด Windows จะหยุดการตั้งค่านี้และลบสิ่งที่สร้างไว้จนถึงตอนนี้ รวมถึงสำเนาไฟล์ Windows 11 ของคุณ ไฟล์ของคุณเองจะอยู่ที่เดิม</translation>
+        </message>
+        <message>
+            <source>Windows mode stops this setup and removes what it has made so far. The Windows download is kept, so starting again doesn't fetch it twice.</source>
+            <translation>โหมด Windows จะหยุดการตั้งค่านี้และลบสิ่งที่สร้างไว้จนถึงตอนนี้ ไฟล์ดาวน์โหลด Windows จะถูกเก็บไว้ การเริ่มใหม่จึงไม่ต้องดาวน์โหลดซ้ำ</translation>
+        </message>
+        <message>
+            <source>Keep going</source>
+            <translation>ดำเนินการต่อ</translation>
+        </message>
+        <message>
+            <source>Cancel setup</source>
+            <translation>ยกเลิกการตั้งค่า</translation>
+        </message>
     </context>
     <context>
         <name>SnapPanel</name>

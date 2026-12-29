@@ -1374,6 +1374,14 @@
             <source>This takes under an hour on most PCs, longer on an older one. Close this window and keep using your PC; we'll let you know when it's ready.</source>
             <translation>대부분의 PC에서 1시간이 채 걸리지 않으며, 오래된 PC에서는 더 걸립니다. 이 창을 닫고 PC를 계속 사용하세요. 준비되면 알려 드리겠습니다.</translation>
         </message>
+        <message>
+            <source>Cancel setup?</source>
+            <translation>설정을 취소할까요?</translation>
+        </message>
+        <message>
+            <source>Cancel setup</source>
+            <translation>설정 취소</translation>
+        </message>
     </context>
     <context>
         <name>WinmodeService</name>

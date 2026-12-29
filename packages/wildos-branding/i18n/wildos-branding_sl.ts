@@ -2864,6 +2864,26 @@
             <source>Open full window</source>
             <translation>Odpri celotno okno</translation>
         </message>
+        <message>
+            <source>Cancel setup?</source>
+            <translation>Želite preklicati nastavitev?</translation>
+        </message>
+        <message>
+            <source>Windows mode stops this setup and removes what it has made so far, including its copy of your Windows 11 file. Your own file stays as it is.</source>
+            <translation>Način Windows ustavi to nastavitev in odstrani vse, kar je doslej naredil, vključno s svojo kopijo vaše datoteke Windows 11. Vaša datoteka ostane taka, kot je.</translation>
+        </message>
+        <message>
+            <source>Windows mode stops this setup and removes what it has made so far. The Windows download is kept, so starting again doesn't fetch it twice.</source>
+            <translation>Način Windows ustavi to nastavitev in odstrani vse, kar je doslej naredil. Prenos sistema Windows se ohrani, zato ponoven začetek ne prenese dvakrat.</translation>
+        </message>
+        <message>
+            <source>Keep going</source>
+            <translation>Nadaljuj</translation>
+        </message>
+        <message>
+            <source>Cancel setup</source>
+            <translation>Prekliči nastavitev</translation>
+        </message>
     </context>
     <context>
         <name>SnapPanel</name>

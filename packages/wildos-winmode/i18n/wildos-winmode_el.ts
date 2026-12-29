@@ -1374,6 +1374,14 @@
             <source>This takes under an hour on most PCs, longer on an older one. Close this window and keep using your PC; we'll let you know when it's ready.</source>
             <translation>Διαρκεί λιγότερο από μία ώρα στους περισσότερους υπολογιστές, περισσότερο σε έναν παλαιότερο. Κλείστε αυτό το παράθυρο και συνεχίστε να χρησιμοποιείτε τον υπολογιστή σας. Θα σας ενημερώσουμε όταν είναι έτοιμο.</translation>
         </message>
+        <message>
+            <source>Cancel setup?</source>
+            <translation>Ακύρωση της ρύθμισης;</translation>
+        </message>
+        <message>
+            <source>Cancel setup</source>
+            <translation>Ακύρωση ρύθμισης</translation>
+        </message>
     </context>
     <context>
         <name>WinmodeService</name>

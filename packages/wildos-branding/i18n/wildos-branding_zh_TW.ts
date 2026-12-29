@@ -2858,6 +2858,26 @@
             <source>Open full window</source>
             <translation>開啟完整視窗</translation>
         </message>
+        <message>
+            <source>Cancel setup?</source>
+            <translation>要取消設定嗎？</translation>
+        </message>
+        <message>
+            <source>Windows mode stops this setup and removes what it has made so far, including its copy of your Windows 11 file. Your own file stays as it is.</source>
+            <translation>Windows 模式會停止這次設定，並移除目前已建立的內容，包括它對您的 Windows 11 檔案所做的複本。您自己的檔案會保持原樣。</translation>
+        </message>
+        <message>
+            <source>Windows mode stops this setup and removes what it has made so far. The Windows download is kept, so starting again doesn't fetch it twice.</source>
+            <translation>Windows 模式會停止這次設定，並移除目前已建立的內容。Windows 下載檔案會保留，因此重新開始不需要再抓取一次。</translation>
+        </message>
+        <message>
+            <source>Keep going</source>
+            <translation>繼續進行</translation>
+        </message>
+        <message>
+            <source>Cancel setup</source>
+            <translation>取消設定</translation>
+        </message>
     </context>
     <context>
         <name>SnapPanel</name>

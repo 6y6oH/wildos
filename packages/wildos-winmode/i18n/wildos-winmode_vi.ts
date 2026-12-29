@@ -1374,6 +1374,14 @@
             <source>This takes under an hour on most PCs, longer on an older one. Close this window and keep using your PC; we'll let you know when it's ready.</source>
             <translation>Việc này mất chưa đến một giờ trên hầu hết các PC, lâu hơn trên PC cũ. Hãy đóng cửa sổ này và tiếp tục dùng PC; chúng tôi sẽ báo khi sẵn sàng.</translation>
         </message>
+        <message>
+            <source>Cancel setup?</source>
+            <translation>Hủy thiết lập?</translation>
+        </message>
+        <message>
+            <source>Cancel setup</source>
+            <translation>Hủy thiết lập</translation>
+        </message>
     </context>
     <context>
         <name>WinmodeService</name>

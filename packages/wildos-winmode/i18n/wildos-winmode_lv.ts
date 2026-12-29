@@ -1374,6 +1374,14 @@
             <source>This takes under an hour on most PCs, longer on an older one. Close this window and keep using your PC; we'll let you know when it's ready.</source>
             <translation>Lielākajā daļā datoru tas aizņem mazāk par stundu, vecākā datorā ilgāk. Aizveriet šo logu un turpiniet lietot datoru; mēs paziņosim, kad tas būs gatavs.</translation>
         </message>
+        <message>
+            <source>Cancel setup?</source>
+            <translation>Atcelt iestatīšanu?</translation>
+        </message>
+        <message>
+            <source>Cancel setup</source>
+            <translation>Atcelt iestatīšanu</translation>
+        </message>
     </context>
     <context>
         <name>WinmodeService</name>

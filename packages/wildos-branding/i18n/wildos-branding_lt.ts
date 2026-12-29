@@ -2862,6 +2862,26 @@
             <source>Open full window</source>
             <translation>Atidaryti visame lange</translation>
         </message>
+        <message>
+            <source>Cancel setup?</source>
+            <translation>Atšaukti sąranką?</translation>
+        </message>
+        <message>
+            <source>Windows mode stops this setup and removes what it has made so far, including its copy of your Windows 11 file. Your own file stays as it is.</source>
+            <translation>„Windows“ režimas sustabdo šią sąranką ir pašalina tai, ką iki šiol sukūrė, įskaitant jūsų „Windows 11“ failo kopiją. Jūsų pačių failas lieka, koks yra.</translation>
+        </message>
+        <message>
+            <source>Windows mode stops this setup and removes what it has made so far. The Windows download is kept, so starting again doesn't fetch it twice.</source>
+            <translation>„Windows“ režimas sustabdo šią sąranką ir pašalina tai, ką iki šiol sukūrė. „Windows“ atsisiuntimas išsaugomas, todėl pradėjus iš naujo jo nereikia siųstis du kartus.</translation>
+        </message>
+        <message>
+            <source>Keep going</source>
+            <translation>Tęsti</translation>
+        </message>
+        <message>
+            <source>Cancel setup</source>
+            <translation>Atšaukti sąranką</translation>
+        </message>
     </context>
     <context>
         <name>SnapPanel</name>

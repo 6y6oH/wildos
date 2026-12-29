@@ -2868,6 +2868,26 @@
             <source>Open full window</source>
             <translation>فتح النافذة الكاملة</translation>
         </message>
+        <message>
+            <source>Cancel setup?</source>
+            <translation>هل تريد إلغاء الإعداد؟</translation>
+        </message>
+        <message>
+            <source>Windows mode stops this setup and removes what it has made so far, including its copy of your Windows 11 file. Your own file stays as it is.</source>
+            <translation>يوقف وضع Windows هذا الإعداد ويزيل ما أنشأه حتى الآن، بما في ذلك نسخته من ملف Windows 11 الخاص بك. يبقى ملفك الخاص كما هو.</translation>
+        </message>
+        <message>
+            <source>Windows mode stops this setup and removes what it has made so far. The Windows download is kept, so starting again doesn't fetch it twice.</source>
+            <translation>يوقف وضع Windows هذا الإعداد ويزيل ما أنشأه حتى الآن. يُحتفظ بتنزيل Windows، لذا لا يجلبه البدء من جديد مرتين.</translation>
+        </message>
+        <message>
+            <source>Keep going</source>
+            <translation>المتابعة</translation>
+        </message>
+        <message>
+            <source>Cancel setup</source>
+            <translation>إلغاء الإعداد</translation>
+        </message>
     </context>
     <context>
         <name>SnapPanel</name>

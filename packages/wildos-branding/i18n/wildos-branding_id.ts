@@ -2858,6 +2858,26 @@
             <source>Open full window</source>
             <translation>Buka jendela penuh</translation>
         </message>
+        <message>
+            <source>Cancel setup?</source>
+            <translation>Batalkan penyiapan?</translation>
+        </message>
+        <message>
+            <source>Windows mode stops this setup and removes what it has made so far, including its copy of your Windows 11 file. Your own file stays as it is.</source>
+            <translation>Mode Windows menghentikan penyiapan ini dan menghapus apa yang telah dibuat sejauh ini, termasuk salinan berkas Windows 11 Anda. Berkas Anda sendiri tetap seperti semula.</translation>
+        </message>
+        <message>
+            <source>Windows mode stops this setup and removes what it has made so far. The Windows download is kept, so starting again doesn't fetch it twice.</source>
+            <translation>Mode Windows menghentikan penyiapan ini dan menghapus apa yang telah dibuat sejauh ini. Unduhan Windows dipertahankan, jadi memulai lagi tidak mengambilnya dua kali.</translation>
+        </message>
+        <message>
+            <source>Keep going</source>
+            <translation>Lanjutkan</translation>
+        </message>
+        <message>
+            <source>Cancel setup</source>
+            <translation>Batalkan penyiapan</translation>
+        </message>
     </context>
     <context>
         <name>SnapPanel</name>

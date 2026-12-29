@@ -2860,6 +2860,26 @@
             <source>Open full window</source>
             <translation>முழுச் சாளரத்தைத் திற</translation>
         </message>
+        <message>
+            <source>Cancel setup?</source>
+            <translation>அமைப்பை ரத்துசெய்யவா?</translation>
+        </message>
+        <message>
+            <source>Windows mode stops this setup and removes what it has made so far, including its copy of your Windows 11 file. Your own file stays as it is.</source>
+            <translation>Windows பயன்முறை இந்த அமைப்பை நிறுத்தி, இதுவரை உருவாக்கியதை அகற்றும், உங்கள் Windows 11 கோப்பின் அதன் நகலும் உட்பட. உங்கள் சொந்தக் கோப்பு அப்படியே இருக்கும்.</translation>
+        </message>
+        <message>
+            <source>Windows mode stops this setup and removes what it has made so far. The Windows download is kept, so starting again doesn't fetch it twice.</source>
+            <translation>Windows பயன்முறை இந்த அமைப்பை நிறுத்தி, இதுவரை உருவாக்கியதை அகற்றும். Windows பதிவிறக்கம் வைக்கப்படும், எனவே மீண்டும் தொடங்கினால் அதை இருமுறை பெறாது.</translation>
+        </message>
+        <message>
+            <source>Keep going</source>
+            <translation>தொடர்ந்து செல்</translation>
+        </message>
+        <message>
+            <source>Cancel setup</source>
+            <translation>அமைப்பை ரத்துசெய்</translation>
+        </message>
     </context>
     <context>
         <name>SnapPanel</name>

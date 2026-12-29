@@ -2860,6 +2860,26 @@
             <source>Open full window</source>
             <translation>Avaa koko ikkunassa</translation>
         </message>
+        <message>
+            <source>Cancel setup?</source>
+            <translation>Perutaanko määritys?</translation>
+        </message>
+        <message>
+            <source>Windows mode stops this setup and removes what it has made so far, including its copy of your Windows 11 file. Your own file stays as it is.</source>
+            <translation>Windows-tila pysäyttää tämän määrityksen ja poistaa tähän mennessä tekemänsä, mukaan lukien Windows 11 -tiedostosi kopion. Oma tiedostosi pysyy ennallaan.</translation>
+        </message>
+        <message>
+            <source>Windows mode stops this setup and removes what it has made so far. The Windows download is kept, so starting again doesn't fetch it twice.</source>
+            <translation>Windows-tila pysäyttää tämän määrityksen ja poistaa tähän mennessä tekemänsä. Windows-lataus säilytetään, joten uudelleen aloittaminen ei hae sitä kahdesti.</translation>
+        </message>
+        <message>
+            <source>Keep going</source>
+            <translation>Jatka</translation>
+        </message>
+        <message>
+            <source>Cancel setup</source>
+            <translation>Peruuta määritys</translation>
+        </message>
     </context>
     <context>
         <name>SnapPanel</name>
