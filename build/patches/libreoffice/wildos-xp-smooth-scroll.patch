@@ -93,7 +93,7 @@ Forwarded: not-needed
  
  #include <com/sun/star/accessibility/AccessibleRelation.hpp>
  #include <com/sun/star/accessibility/AccessibleRole.hpp>
-@@ -2111,3 +2119,243 @@
+@@ -2111,3 +2119,279 @@
  }
  
  /* vim:set shiftwidth=4 softtabstop=4 expandtab: */
@@ -156,20 +156,31 @@ Forwarded: not-needed
 +
 +        if (rWheel.fPixelY != 0.0)
 +        {
-+            // A touchpad: follow the fingers exactly.
++            // A touchpad: follow the fingers exactly. It says so more often
++            // than a screen refreshes, and drawing a page can take longer
++            // than that, so the steps in between are drawn together.
 +            if (rWheel.nPhase == WILDOS_SCROLL_BEGIN || nNow - mnLastTouch > 100)
 +                maSamples.clear();
 +            if (meMode != Mode::Idle)
 +                mfPos = mfTarget;
-+            meMode = Mode::Idle;
-+            maTimer.Stop();
 +            const double fDelta = -rWheel.fPixelY * fUnits;
 +            maSamples.emplace_back(nNow, fDelta);
 +            while (maSamples.size() > 1 && nNow - maSamples.front().first > 80)
 +                maSamples.pop_front();
 +            mnLastTouch = nNow;
 +            mfPos = mfTarget = Clamp(mfPos + fDelta);
-+            Apply();
++            if (FrameDue(nNow))
++            {
++                meMode = Mode::Idle;
++                maTimer.Stop();
++                Apply();
++            }
++            else if (meMode != Mode::Follow)
++            {
++                meMode = Mode::Follow;
++                maTimer.SetTimeout(4);
++                maTimer.Start();
++            }
 +            return true;
 +        }
 +
@@ -193,6 +204,7 @@ Forwarded: not-needed
 +        if (meMode != Mode::Ease)
 +            mnLastTick = nNow;
 +        meMode = Mode::Ease;
++        maTimer.SetTimeout(8);
 +        maTimer.Start();
 +        return true;
 +    }
@@ -215,6 +227,7 @@ Forwarded: not-needed
 +            return;
 +        meMode = Mode::Fling;
 +        mnLastTick = nNow;
++        maTimer.SetTimeout(8);
 +        maTimer.Start();
 +    }
 +
@@ -222,6 +235,7 @@ Forwarded: not-needed
 +    enum class Mode
 +    {
 +        Idle,
++        Follow,
 +        Ease,
 +        Fling
 +    };
@@ -241,11 +255,22 @@ Forwarded: not-needed
 +        return std::clamp<double>(fPos, mpScrl->GetRangeMin(), fMax);
 +    }
 +
++    // A frame's time since the last one began, and a moment since it was
++    // done, so what the fingers did meanwhile is heard first.
++    bool FrameDue(sal_uInt64 nNow) const
++    {
++        return nNow - mnFrameStart >= 14 && nNow - mnFrameEnd >= 3;
++    }
++
 +    void Apply()
 +    {
 +        const tools::Long nPos = std::lround(mfPos);
 +        if (nPos != mpScrl->GetThumbPos())
++        {
++            mnFrameStart = tools::Time::GetSystemTicks();
 +            mpScrl->DoScroll(nPos);
++            mnFrameEnd = tools::Time::GetSystemTicks();
++        }
 +        mnSet = mpScrl->GetThumbPos();
 +    }
 +
@@ -263,6 +288,8 @@ Forwarded: not-needed
 +    tools::Long mnSet = -1;
 +    sal_uInt64 mnLastTick = 0;
 +    sal_uInt64 mnLastTouch = 0;
++    sal_uInt64 mnFrameStart = 0;
++    sal_uInt64 mnFrameEnd = 0;
 +    std::deque<std::pair<sal_uInt64, double>> maSamples;
 +};
 +
@@ -277,6 +304,15 @@ Forwarded: not-needed
 +        return;
 +    }
 +    const sal_uInt64 nNow = tools::Time::GetSystemTicks();
++    if (meMode == Mode::Follow)
++    {
++        if (!FrameDue(nNow))
++            return;
++        meMode = Mode::Idle;
++        maTimer.Stop();
++        Apply();
++        return;
++    }
 +    const double fDt = std::clamp<double>(nNow - mnLastTick, 1.0, 50.0);
 +    mnLastTick = nNow;
 +
