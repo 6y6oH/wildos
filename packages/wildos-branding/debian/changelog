@@ -1,3 +1,12 @@
+wildos-branding (0.1.356) trixie; urgency=medium
+
+  * Win+Alt+Left and Win+Alt+Right move between the windows of an
+    arranged desktop, and stop at the ends of the layout. Before, KWin's
+    own directional window switching took the keys: on the scrolling strip
+    Right did nothing and Left could leave the leftmost window.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 23:20:00 +0000
+
 wildos-branding (0.1.355) trixie; urgency=medium
 
   * The taskbar works with the Windows apps' opening screen again.

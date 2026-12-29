@@ -50,6 +50,14 @@ Window Quick Tile Top=Meta+Alt+Up,Meta+Up,Quick Tile Window to the Top
 Window Quick Tile Bottom=Meta+Alt+Down,Meta+Down,Quick Tile Window to the Bottom
 Switch Window Up=none,Meta+Alt+Up,Switch to Window Above
 Switch Window Down=none,Meta+Alt+Down,Switch to Window Below
+# Win+Alt+Left and Right step between the windows of an arranged desktop,
+# and stop at its ends (the tiling plugin's focus actions). KWin's own
+# directional window switching gives up the keys. Accounts made before
+# this get the change once from /usr/libexec/wildos/window-keys.
+Switch Window Left=none,Meta+Alt+Left,Switch to Window on the Left
+Switch Window Right=none,Meta+Alt+Right,Switch to Window on the Right
+Wild OS tiling focus left=Meta+Alt+Left,Meta+Alt+Left,Go to the window on the left in the layout
+Wild OS tiling focus right=Meta+Alt+Right,Meta+Alt+Right,Go to the window on the right in the layout
 Wild OS maximise=Meta+Up,Meta+Up,Maximise the window, or snap it up
 Wild OS restore or minimise=Meta+Down,Meta+Down,Restore or minimise the window, or snap it down
 #

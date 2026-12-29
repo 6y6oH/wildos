@@ -11,7 +11,10 @@
 # Win+Esc ends magnifying, and KDE gives up the keys Windows apps use
 # (Ctrl+F1 to F4, F7, F9, F10 and F12) and Win+G, Win+T and Win+B. The
 # fourth round (window-keys-4) moves Win+S from Start to Search, the Start
-# menu's search box (org.wildos.windowkeys' "Wild OS search").
+# menu's search box (org.wildos.windowkeys' "Wild OS search"). The fifth
+# round (window-keys-5) moves Win+Alt+Left and Right from KWin's
+# directional window switching to the tiling focus actions, so they follow
+# an arranged desktop and stop at its ends.
 # New accounts get all this from their shortcut file; this runs once per
 # round, from the session's autostart. The shortcut service holds its
 # settings in memory and writes them back, so the change goes through it
@@ -24,7 +27,8 @@ state=${XDG_STATE_HOME:-$HOME/.local/state}/wildos
 marker=$state/window-keys-2
 marker3=$state/window-keys-3
 marker4=$state/window-keys-4
-[ -e "$marker" ] && [ -e "$marker3" ] && [ -e "$marker4" ] && exit 0
+marker5=$state/window-keys-5
+[ -e "$marker" ] && [ -e "$marker3" ] && [ -e "$marker4" ] && [ -e "$marker5" ] && exit 0
 
 # As Qt writes them: Qt::META | Qt::Key_Up, Key_Down, Key_Print, Key_A.
 meta_up=285212691
@@ -53,6 +57,9 @@ ctrl_f10=83886137
 ctrl_f12=83886139
 # Round four: Meta 0x10000000, Key_S.
 meta_s=268435539
+# Round five: Meta+Alt+Left and Meta+Alt+Right.
+meta_alt_left=419430418
+meta_alt_right=419430420
 
 accel() {
     busctl --user call org.kde.kglobalaccel /kglobalaccel org.kde.KGlobalAccel "$@"
@@ -185,3 +192,18 @@ elif accel actionList '(ai)' 4 "$meta_s" 0 0 0 | grep -q '^as 0'; then
 fi
 
 mkdir -p "$state" && : > "$marker4"
+
+# Round five needs the tiling plugin's focus shortcuts.
+i=0
+until names kwin | grep -q '"Wild OS tiling focus left"'; do
+    i=$((i + 1))
+    [ "$i" -ge 60 ] && exit 0
+    sleep 1
+done
+
+drop "$meta_alt_left" kwin "Switch Window Left"
+drop "$meta_alt_right" kwin "Switch Window Right"
+add "$meta_alt_left" kwin "Wild OS tiling focus left"
+add "$meta_alt_right" kwin "Wild OS tiling focus right"
+
+mkdir -p "$state" && : > "$marker5"
