@@ -940,13 +940,14 @@ PlasmoidItem {
                     return;
                 }
                 const at = task.mapToItem(taskRow.parent, 0, 0);
-                leavingIcon.createObject(taskRow.parent, {
+                const copy = leavingIcon.createObject(taskRow.parent, {
                     x: at.x,
                     y: at.y,
                     width: task.width,
                     height: task.height,
                     source: task.lastIcon
                 });
+                copy.left.connect(() => copy.destroy());
             }
         }
 
@@ -966,6 +967,10 @@ PlasmoidItem {
         Item {
             id: leaving
             property var source
+            signal left()
+            // Only a picture: the button of the app's window is under it when
+            // a pin makes way for that, and gets every click.
+            enabled: false
 
             TaskIcon {
                 button: leaving
@@ -976,7 +981,10 @@ PlasmoidItem {
                 running: true
                 NumberAnimation { target: leaving; property: "scale"; to: 0.5; duration: UI.Style.motionFast; easing.type: UI.Style.easeExit }
                 NumberAnimation { target: leaving; property: "opacity"; to: 0; duration: UI.Style.motionFast; easing.type: UI.Style.easeExit }
-                onFinished: leaving.destroy()
+                onFinished: {
+                    leaving.visible = false;
+                    leaving.left();
+                }
             }
         }
     }

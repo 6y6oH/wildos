@@ -1,3 +1,11 @@
+wildos-branding (0.1.353) trixie; urgency=medium
+
+  * Clicking the icon of an open app that is pinned to the taskbar works
+    again. An invisible copy of the icon stayed on top of the button and
+    took the clicks (#743).
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 21:10:00 +0000
+
 wildos-branding (0.1.352) trixie; urgency=medium
 
   * The 1 in the circle by the clock looks centred in every font (#743).
