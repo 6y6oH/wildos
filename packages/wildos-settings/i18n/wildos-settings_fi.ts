@@ -2822,6 +2822,163 @@
         </message>
     </context>
     <context>
+        <name>AppsOnline</name>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>Jokin meni pieleen. Mitään ei muutettu.</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppsOnlineDialog</name>
+        <message>
+            <source>Where it has been online in the last 30 days. Blocking an address blocks it for every app.</source>
+            <translation>Missä se on ollut verkossa viimeisten 30 päivän aikana. Osoitteen estäminen estää sen kaikilta sovelluksilta.</translation>
+        </message>
+        <message>
+            <source>Block</source>
+            <translation>Estä</translation>
+        </message>
+        <message>
+            <source>Blocked</source>
+            <translation>Estetty</translation>
+        </message>
+        <message>
+            <source>Show all %1</source>
+            <translation>Näytä kaikki %1</translation>
+        </message>
+        <message>
+            <source>Some are only numbers, because the app didn't look up a name in a way that can be seen.</source>
+            <translation>Jotkin ovat pelkkiä numeroita, koska sovellus ei hakenut nimeä näkyvällä tavalla.</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Sulje</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppsOnlinePage</name>
+        <message>
+            <source>Blocked. Last tried to go online %1.</source>
+            <translation>Estetty. Yritti viimeksi verkkoon %1.</translation>
+        </message>
+        <message>
+            <source>Only tried addresses you've blocked, %1.</source>
+            <translation>Yritti vain osoitteita, jotka olet estänyt, %1.</translation>
+        </message>
+        <message>
+            <source>Last online %1</source>
+            <translation>Viimeksi verkossa %1</translation>
+        </message>
+        <message>
+            <source>Downloading</source>
+            <translation>Ladataan</translation>
+        </message>
+        <message>
+            <source>Installing</source>
+            <translation>Asennetaan</translation>
+        </message>
+        <message>
+            <source>Turning it on…</source>
+            <translation>Otetaan käyttöön…</translation>
+        </message>
+        <message>
+            <source>Turning it off…</source>
+            <translation>Poistetaan käytöstä…</translation>
+        </message>
+        <message>
+            <source>Turn it on to see which apps go online and block the ones that shouldn't. It downloads a small free tool called OpenSnitch.</source>
+            <translation>Ota käyttöön, niin näet, mitkä sovellukset käyvät verkossa, ja voit estää ne, joiden ei pitäisi. Tämä lataa pienen ilmaisen työkalun nimeltä OpenSnitch.</translation>
+        </message>
+        <message>
+            <source>Apps go online as normal, and nothing below is blocked until it starts again. If this stays here, turn it off and on.</source>
+            <translation>Sovellukset käyvät verkossa normaalisti, eikä mitään alla olevaa estetä, ennen kuin tämä käynnistyy uudelleen. Jos tämä ei muutu, poista käytöstä ja ota uudelleen käyttöön.</translation>
+        </message>
+        <message>
+            <source>Every app can go online unless you block it below. Only you and an administrator can see your list.</source>
+            <translation>Jokainen sovellus voi käydä verkossa, ellet estä sitä alla. Vain sinä ja järjestelmänvalvoja näette luettelosi.</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Mitään ei muutettu</translation>
+        </message>
+        <message>
+            <source>Apps online is off</source>
+            <translation>Sovellukset verkossa on pois päältä</translation>
+        </message>
+        <message>
+            <source>Apps online is on</source>
+            <translation>Sovellukset verkossa on päällä</translation>
+        </message>
+        <message>
+            <source>Apps online isn't running</source>
+            <translation>Sovellukset verkossa ei ole käynnissä</translation>
+        </message>
+        <message>
+            <source>Apps online</source>
+            <translation>Sovellukset verkossa</translation>
+        </message>
+        <message>
+            <source>Apps that have been online</source>
+            <translation>Verkossa käyneet sovellukset</translation>
+        </message>
+        <message>
+            <source>Clear the list</source>
+            <translation>Tyhjennä luettelo</translation>
+        </message>
+        <message>
+            <source>No app has been online yet</source>
+            <translation>Mikään sovellus ei ole vielä käynyt verkossa</translation>
+        </message>
+        <message>
+            <source>They appear here a few seconds after they connect.</source>
+            <translation>Ne ilmestyvät tähän muutaman sekunnin kuluttua yhdistämisestä.</translation>
+        </message>
+        <message>
+            <source>Details</source>
+            <translation>Tiedot</translation>
+        </message>
+        <message>
+            <source>Details of %1</source>
+            <translation>Tiedot: %1</translation>
+        </message>
+        <message>
+            <source>Blocked for every app</source>
+            <translation>Estetty kaikilta sovelluksilta</translation>
+        </message>
+        <message>
+            <source>Block an address</source>
+            <translation>Estä osoite</translation>
+        </message>
+        <message>
+            <source>No addresses are blocked</source>
+            <translation>Osoitteita ei ole estetty</translation>
+        </message>
+        <message>
+            <source>Unblock</source>
+            <translation>Poista esto</translation>
+        </message>
+        <message>
+            <source>Programs in Windows mode, and anything run as administrator, can't be listed or blocked here.</source>
+            <translation>Windows-tilan ohjelmia ja järjestelmänvalvojana suoritettavia ohjelmia ei voi näyttää eikä estää täällä.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs this one, so it can't be blocked.</source>
+            <translation>Wild OS tarvitsee tätä, joten sitä ei voi estää.</translation>
+        </message>
+        <message>
+            <source>Blocked</source>
+            <translation>Estetty</translation>
+        </message>
+        <message>
+            <source>Show all %1</source>
+            <translation>Näytä kaikki %1</translation>
+        </message>
+        <message>
+            <source>Blocks apply to everyone who uses this PC, and Wild OS updates always get through. The list goes back 30 days. Turning this off deletes the list but remembers what you blocked.</source>
+            <translation>Estot koskevat kaikkia tämän tietokoneen käyttäjiä, ja Wild OS:n päivitykset pääsevät aina läpi. Luettelo ulottuu 30 päivän taakse. Poistaminen käytöstä poistaa luettelon, mutta estosi muistetaan.</translation>
+        </message>
+    </context>
+    <context>
         <name>ArrangePage</name>
         <message>
             <source>Arrange by hand</source>
@@ -3378,6 +3535,37 @@
         <message>
             <source>In Files, right-click a file and choose Rewind, or choose Rewind on the command bar to see a folder as it was.</source>
             <translation>Napsauta Tiedostoissa tiedostoa hiiren kakkospainikkeella ja valitse Takaisinkelaus, tai valitse komentopalkista Takaisinkelaus nähdäksesi kansion sellaisena kuin se oli.</translation>
+        </message>
+    </context>
+    <context>
+        <name>BlockAddressDialog</name>
+        <message>
+            <source>Block an address</source>
+            <translation>Estä osoite</translation>
+        </message>
+        <message>
+            <source>No app will be able to reach it, or anything under it. Blocking example.com also blocks news.example.com.</source>
+            <translation>Mikään sovellus ei pääse siihen eikä mihinkään sen alla. Kun estät osoitteen example.com, myös news.example.com estetään.</translation>
+        </message>
+        <message>
+            <source>Address</source>
+            <translation>Osoite</translation>
+        </message>
+        <message>
+            <source>That isn't an address yet. It looks like example.com or 203.0.113.7.</source>
+            <translation>Tämä ei ole vielä osoite. Se näyttää tältä: example.com tai 203.0.113.7.</translation>
+        </message>
+        <message>
+            <source>This blocks %1.</source>
+            <translation>Tämä estää osoitteen %1.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Peruuta</translation>
+        </message>
+        <message>
+            <source>Block</source>
+            <translation>Estä</translation>
         </message>
     </context>
     <context>
@@ -14286,6 +14474,14 @@
             <source>Share this PC's internet over Wi-Fi</source>
             <translation>Jaa tämän tietokoneen internetyhteys Wi-Fin kautta</translation>
         </message>
+        <message>
+            <source>Apps online</source>
+            <translation>Sovellukset verkossa</translation>
+        </message>
+        <message>
+            <source>See which apps go online, and block the ones that shouldn't</source>
+            <translation>Katso, mitkä sovellukset käyvät verkossa, ja estä ne, joiden ei pitäisi</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -16561,6 +16757,14 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>Milloin näyttö lukittuu ja kysyy salasanaasi</translation>
+        </message>
+        <message>
+            <source>Apps online</source>
+            <translation>Sovellukset verkossa</translation>
+        </message>
+        <message>
+            <source>See which apps go online, and block the ones that shouldn't</source>
+            <translation>Katso, mitkä sovellukset käyvät verkossa, ja estä ne, joiden ei pitäisi</translation>
         </message>
     </context>
     <context>

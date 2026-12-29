@@ -1134,6 +1134,10 @@
             <source>Remove an app that stops updates?</source>
             <translation>Να αφαιρεθεί μια εφαρμογή που σταματά τις ενημερώσεις;</translation>
         </message>
+        <message>
+            <source>Change which apps on this PC can go online?</source>
+            <translation>Αλλαγή των εφαρμογών αυτού του υπολογιστή που μπορούν να συνδέονται στο διαδίκτυο;</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

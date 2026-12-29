@@ -2824,6 +2824,163 @@
         </message>
     </context>
     <context>
+        <name>AppsOnline</name>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>Radās kļūda. Nekas netika mainīts.</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppsOnlineDialog</name>
+        <message>
+            <source>Where it has been online in the last 30 days. Blocking an address blocks it for every app.</source>
+            <translation>Kur tā bijusi tiešsaistē pēdējās 30 dienās. Bloķējot adresi, tā tiek bloķēta visām lietotnēm.</translation>
+        </message>
+        <message>
+            <source>Block</source>
+            <translation>Bloķēt</translation>
+        </message>
+        <message>
+            <source>Blocked</source>
+            <translation>Bloķēts</translation>
+        </message>
+        <message>
+            <source>Show all %1</source>
+            <translation>Rādīt visus: %1</translation>
+        </message>
+        <message>
+            <source>Some are only numbers, because the app didn't look up a name in a way that can be seen.</source>
+            <translation>Dažas ir tikai skaitļi, jo lietotne nemeklēja nosaukumu redzamā veidā.</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Aizvērt</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppsOnlinePage</name>
+        <message>
+            <source>Blocked. Last tried to go online %1.</source>
+            <translation>Bloķēta. Pēdējoreiz mēģināja savienoties %1.</translation>
+        </message>
+        <message>
+            <source>Only tried addresses you've blocked, %1.</source>
+            <translation>Mēģināja tikai adreses, kuras esat bloķējis, %1.</translation>
+        </message>
+        <message>
+            <source>Last online %1</source>
+            <translation>Pēdējoreiz tiešsaistē %1</translation>
+        </message>
+        <message>
+            <source>Downloading</source>
+            <translation>Notiek lejupielāde</translation>
+        </message>
+        <message>
+            <source>Installing</source>
+            <translation>Notiek instalēšana</translation>
+        </message>
+        <message>
+            <source>Turning it on…</source>
+            <translation>Ieslēdz…</translation>
+        </message>
+        <message>
+            <source>Turning it off…</source>
+            <translation>Izslēdz…</translation>
+        </message>
+        <message>
+            <source>Turn it on to see which apps go online and block the ones that shouldn't. It downloads a small free tool called OpenSnitch.</source>
+            <translation>Ieslēdziet, lai redzētu, kuras lietotnes iet tiešsaistē, un bloķētu tās, kurām nevajadzētu. Tiks lejupielādēts neliels bezmaksas rīks OpenSnitch.</translation>
+        </message>
+        <message>
+            <source>Apps go online as normal, and nothing below is blocked until it starts again. If this stays here, turn it off and on.</source>
+            <translation>Lietotnes iet tiešsaistē kā parasti, un nekas zemāk netiek bloķēts, līdz tas atkal sāk darboties. Ja šis paziņojums paliek, izslēdziet un ieslēdziet vēlreiz.</translation>
+        </message>
+        <message>
+            <source>Every app can go online unless you block it below. Only you and an administrator can see your list.</source>
+            <translation>Katra lietotne var iet tiešsaistē, ja vien to zemāk nebloķējat. Jūsu sarakstu redzat tikai jūs un administrators.</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Nekas netika mainīts</translation>
+        </message>
+        <message>
+            <source>Apps online is off</source>
+            <translation>Lietotnes tiešsaistē ir izslēgts</translation>
+        </message>
+        <message>
+            <source>Apps online is on</source>
+            <translation>Lietotnes tiešsaistē ir ieslēgts</translation>
+        </message>
+        <message>
+            <source>Apps online isn't running</source>
+            <translation>Lietotnes tiešsaistē nedarbojas</translation>
+        </message>
+        <message>
+            <source>Apps online</source>
+            <translation>Lietotnes tiešsaistē</translation>
+        </message>
+        <message>
+            <source>Apps that have been online</source>
+            <translation>Lietotnes, kas bijušas tiešsaistē</translation>
+        </message>
+        <message>
+            <source>Clear the list</source>
+            <translation>Notīrīt sarakstu</translation>
+        </message>
+        <message>
+            <source>No app has been online yet</source>
+            <translation>Vēl neviena lietotne nav bijusi tiešsaistē</translation>
+        </message>
+        <message>
+            <source>They appear here a few seconds after they connect.</source>
+            <translation>Tās šeit parādās dažas sekundes pēc savienojuma izveides.</translation>
+        </message>
+        <message>
+            <source>Details</source>
+            <translation>Informācija</translation>
+        </message>
+        <message>
+            <source>Details of %1</source>
+            <translation>Informācija par %1</translation>
+        </message>
+        <message>
+            <source>Blocked for every app</source>
+            <translation>Bloķēts visām lietotnēm</translation>
+        </message>
+        <message>
+            <source>Block an address</source>
+            <translation>Bloķēt adresi</translation>
+        </message>
+        <message>
+            <source>No addresses are blocked</source>
+            <translation>Neviena adrese nav bloķēta</translation>
+        </message>
+        <message>
+            <source>Unblock</source>
+            <translation>Atbloķēt</translation>
+        </message>
+        <message>
+            <source>Programs in Windows mode, and anything run as administrator, can't be listed or blocked here.</source>
+            <translation>Windows režīma programmas un visu, kas palaists kā administrators, šeit nevar parādīt vai bloķēt.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs this one, so it can't be blocked.</source>
+            <translation>Tā ir vajadzīga Wild OS, tāpēc to nevar bloķēt.</translation>
+        </message>
+        <message>
+            <source>Blocked</source>
+            <translation>Bloķēts</translation>
+        </message>
+        <message>
+            <source>Show all %1</source>
+            <translation>Rādīt visus: %1</translation>
+        </message>
+        <message>
+            <source>Blocks apply to everyone who uses this PC, and Wild OS updates always get through. The list goes back 30 days. Turning this off deletes the list but remembers what you blocked.</source>
+            <translation>Bloķēšana attiecas uz visiem, kas lieto šo datoru, un Wild OS atjauninājumi vienmēr tiek cauri. Saraksts aptver 30 dienas. Izslēdzot saraksts tiek dzēsts, bet bloķētais tiek atcerēts.</translation>
+        </message>
+    </context>
+    <context>
         <name>ArrangePage</name>
         <message>
             <source>Arrange by hand</source>
@@ -3380,6 +3537,37 @@
         <message>
             <source>In Files, right-click a file and choose Rewind, or choose Rewind on the command bar to see a folder as it was.</source>
             <translation>Lietotnē Faili ar peles labo pogu noklikšķiniet uz faila un izvēlieties Atpakaļtīšana vai komandjoslā izvēlieties Atpakaļtīšana, lai redzētu mapi tādu, kāda tā bija.</translation>
+        </message>
+    </context>
+    <context>
+        <name>BlockAddressDialog</name>
+        <message>
+            <source>Block an address</source>
+            <translation>Bloķēt adresi</translation>
+        </message>
+        <message>
+            <source>No app will be able to reach it, or anything under it. Blocking example.com also blocks news.example.com.</source>
+            <translation>Neviena lietotne nevarēs to sasniegt, kā arī neko zem tās. Bloķējot example.com, tiek bloķēts arī news.example.com.</translation>
+        </message>
+        <message>
+            <source>Address</source>
+            <translation>Adrese</translation>
+        </message>
+        <message>
+            <source>That isn't an address yet. It looks like example.com or 203.0.113.7.</source>
+            <translation>Tā vēl nav adrese. Tā izskatās kā example.com vai 203.0.113.7.</translation>
+        </message>
+        <message>
+            <source>This blocks %1.</source>
+            <translation>Tas bloķē %1.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Atcelt</translation>
+        </message>
+        <message>
+            <source>Block</source>
+            <translation>Bloķēt</translation>
         </message>
     </context>
     <context>
@@ -14294,6 +14482,14 @@
             <source>Share this PC's internet over Wi-Fi</source>
             <translation>Koplietot šī datora internetu, izmantojot Wi-Fi</translation>
         </message>
+        <message>
+            <source>Apps online</source>
+            <translation>Lietotnes tiešsaistē</translation>
+        </message>
+        <message>
+            <source>See which apps go online, and block the ones that shouldn't</source>
+            <translation>Skatiet, kuras lietotnes iet tiešsaistē, un bloķējiet tās, kurām nevajadzētu</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -16575,6 +16771,14 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>Kad ekrāns tiek bloķēts un pieprasa paroli</translation>
+        </message>
+        <message>
+            <source>Apps online</source>
+            <translation>Lietotnes tiešsaistē</translation>
+        </message>
+        <message>
+            <source>See which apps go online, and block the ones that shouldn't</source>
+            <translation>Skatiet, kuras lietotnes iet tiešsaistē, un bloķējiet tās, kurām nevajadzētu</translation>
         </message>
     </context>
     <context>

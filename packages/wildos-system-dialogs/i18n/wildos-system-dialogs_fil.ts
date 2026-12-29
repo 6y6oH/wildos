@@ -1134,6 +1134,10 @@
             <source>Remove an app that stops updates?</source>
             <translation>Alisin ang app na pumipigil sa mga update?</translation>
         </message>
+        <message>
+            <source>Change which apps on this PC can go online?</source>
+            <translation>Baguhin kung aling mga app sa PC na ito ang puwedeng mag-online?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

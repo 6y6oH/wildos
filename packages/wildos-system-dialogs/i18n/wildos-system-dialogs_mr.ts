@@ -1134,6 +1134,10 @@
             <source>Remove an app that stops updates?</source>
             <translation>अपडेट थांबवणारे ॲप काढून टाकायचे?</translation>
         </message>
+        <message>
+            <source>Change which apps on this PC can go online?</source>
+            <translation>या PC वरील कोणती अॅप्स ऑनलाइन जाऊ शकतात ते बदलायचे?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

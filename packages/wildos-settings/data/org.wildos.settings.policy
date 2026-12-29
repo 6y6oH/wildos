@@ -112,6 +112,18 @@
     <annotate key="org.freedesktop.policykit.exec.path">/usr/libexec/wildos/settings-firewall</annotate>
   </action>
 
+  <action id="org.wildos.settings.apps-online">
+    <description>Change which apps can go online</description>
+    <message>Change which apps on this PC can go online?</message>
+    <icon_name>security-high</icon_name>
+    <defaults>
+      <allow_any>no</allow_any>
+      <allow_inactive>no</allow_inactive>
+      <allow_active>auth_admin_keep</allow_active>
+    </defaults>
+    <annotate key="org.freedesktop.policykit.exec.path">/usr/libexec/wildos/settings-apps-online</annotate>
+  </action>
+
   <action id="org.wildos.settings.firewall-off">
     <description>Turn the firewall off</description>
     <message>Turn the firewall off? Other computers will be able to reach any app on this PC that waits for connections.</message>

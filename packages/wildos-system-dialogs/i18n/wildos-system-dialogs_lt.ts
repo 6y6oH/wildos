@@ -1135,6 +1135,10 @@
             <source>Remove an app that stops updates?</source>
             <translation>Pašalinti programą, kuri stabdo naujinimus?</translation>
         </message>
+        <message>
+            <source>Change which apps on this PC can go online?</source>
+            <translation>Pakeisti, kurios šio kompiuterio programos gali jungtis prie interneto?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

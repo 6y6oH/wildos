@@ -2820,6 +2820,163 @@
         </message>
     </context>
     <context>
+        <name>AppsOnline</name>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>發生錯誤。沒有變更任何內容。</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppsOnlineDialog</name>
+        <message>
+            <source>Where it has been online in the last 30 days. Blocking an address blocks it for every app.</source>
+            <translation>過去 30 天內它連線過的地方。封鎖位址會對所有應用程式生效。</translation>
+        </message>
+        <message>
+            <source>Block</source>
+            <translation>封鎖</translation>
+        </message>
+        <message>
+            <source>Blocked</source>
+            <translation>已封鎖</translation>
+        </message>
+        <message>
+            <source>Show all %1</source>
+            <translation>顯示全部 %1 項</translation>
+        </message>
+        <message>
+            <source>Some are only numbers, because the app didn't look up a name in a way that can be seen.</source>
+            <translation>有些只顯示數字，因為應用程式沒有以可見的方式查詢名稱。</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>關閉</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppsOnlinePage</name>
+        <message>
+            <source>Blocked. Last tried to go online %1.</source>
+            <translation>已封鎖。上次嘗試連線：%1。</translation>
+        </message>
+        <message>
+            <source>Only tried addresses you've blocked, %1.</source>
+            <translation>只嘗試過你已封鎖的位址，%1。</translation>
+        </message>
+        <message>
+            <source>Last online %1</source>
+            <translation>上次連線：%1</translation>
+        </message>
+        <message>
+            <source>Downloading</source>
+            <translation>正在下載</translation>
+        </message>
+        <message>
+            <source>Installing</source>
+            <translation>正在安裝</translation>
+        </message>
+        <message>
+            <source>Turning it on…</source>
+            <translation>正在開啟…</translation>
+        </message>
+        <message>
+            <source>Turning it off…</source>
+            <translation>正在關閉…</translation>
+        </message>
+        <message>
+            <source>Turn it on to see which apps go online and block the ones that shouldn't. It downloads a small free tool called OpenSnitch.</source>
+            <translation>開啟後可以查看哪些應用程式會上網，並封鎖不該上網的應用程式。它會下載一個名為 OpenSnitch 的免費小工具。</translation>
+        </message>
+        <message>
+            <source>Apps go online as normal, and nothing below is blocked until it starts again. If this stays here, turn it off and on.</source>
+            <translation>應用程式會照常上網，在它重新啟動之前，下面的內容都不會被封鎖。如果一直顯示此訊息，請關閉後再開啟。</translation>
+        </message>
+        <message>
+            <source>Every app can go online unless you block it below. Only you and an administrator can see your list.</source>
+            <translation>除非你在下面封鎖，否則所有應用程式都可以上網。只有你和系統管理員能看到你的清單。</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>沒有變更任何內容</translation>
+        </message>
+        <message>
+            <source>Apps online is off</source>
+            <translation>上網的應用程式已關閉</translation>
+        </message>
+        <message>
+            <source>Apps online is on</source>
+            <translation>上網的應用程式已開啟</translation>
+        </message>
+        <message>
+            <source>Apps online isn't running</source>
+            <translation>上網的應用程式未在執行</translation>
+        </message>
+        <message>
+            <source>Apps online</source>
+            <translation>上網的應用程式</translation>
+        </message>
+        <message>
+            <source>Apps that have been online</source>
+            <translation>上過網的應用程式</translation>
+        </message>
+        <message>
+            <source>Clear the list</source>
+            <translation>清除清單</translation>
+        </message>
+        <message>
+            <source>No app has been online yet</source>
+            <translation>還沒有應用程式上過網</translation>
+        </message>
+        <message>
+            <source>They appear here a few seconds after they connect.</source>
+            <translation>應用程式連線幾秒鐘後就會顯示在這裡。</translation>
+        </message>
+        <message>
+            <source>Details</source>
+            <translation>詳細資料</translation>
+        </message>
+        <message>
+            <source>Details of %1</source>
+            <translation>%1 的詳細資料</translation>
+        </message>
+        <message>
+            <source>Blocked for every app</source>
+            <translation>對所有應用程式封鎖</translation>
+        </message>
+        <message>
+            <source>Block an address</source>
+            <translation>封鎖位址</translation>
+        </message>
+        <message>
+            <source>No addresses are blocked</source>
+            <translation>沒有封鎖任何位址</translation>
+        </message>
+        <message>
+            <source>Unblock</source>
+            <translation>解除封鎖</translation>
+        </message>
+        <message>
+            <source>Programs in Windows mode, and anything run as administrator, can't be listed or blocked here.</source>
+            <translation>Windows 模式中的程式以及以系統管理員身分執行的任何程式，無法在此列出或封鎖。</translation>
+        </message>
+        <message>
+            <source>Wild OS needs this one, so it can't be blocked.</source>
+            <translation>Wild OS 需要它，因此無法封鎖。</translation>
+        </message>
+        <message>
+            <source>Blocked</source>
+            <translation>已封鎖</translation>
+        </message>
+        <message>
+            <source>Show all %1</source>
+            <translation>顯示全部 %1 項</translation>
+        </message>
+        <message>
+            <source>Blocks apply to everyone who uses this PC, and Wild OS updates always get through. The list goes back 30 days. Turning this off deletes the list but remembers what you blocked.</source>
+            <translation>封鎖對使用這台電腦的所有人生效，Wild OS 更新一律可以通過。清單保留 30 天。關閉此功能會刪除清單，但會記住你封鎖的內容。</translation>
+        </message>
+    </context>
+    <context>
         <name>ArrangePage</name>
         <message>
             <source>Arrange by hand</source>
@@ -3376,6 +3533,37 @@
         <message>
             <source>In Files, right-click a file and choose Rewind, or choose Rewind on the command bar to see a folder as it was.</source>
             <translation>在檔案中，以滑鼠右鍵按一下檔案並選擇「回溯」，或在命令列上選擇「回溯」，即可查看資料夾當時的樣子。</translation>
+        </message>
+    </context>
+    <context>
+        <name>BlockAddressDialog</name>
+        <message>
+            <source>Block an address</source>
+            <translation>封鎖位址</translation>
+        </message>
+        <message>
+            <source>No app will be able to reach it, or anything under it. Blocking example.com also blocks news.example.com.</source>
+            <translation>任何應用程式都無法連到它及其下的任何內容。封鎖 example.com 也會封鎖 news.example.com。</translation>
+        </message>
+        <message>
+            <source>Address</source>
+            <translation>位址</translation>
+        </message>
+        <message>
+            <source>That isn't an address yet. It looks like example.com or 203.0.113.7.</source>
+            <translation>這還不是位址。位址類似 example.com 或 203.0.113.7。</translation>
+        </message>
+        <message>
+            <source>This blocks %1.</source>
+            <translation>這會封鎖 %1。</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>取消</translation>
+        </message>
+        <message>
+            <source>Block</source>
+            <translation>封鎖</translation>
         </message>
     </context>
     <context>
@@ -14278,6 +14466,14 @@
             <source>Share this PC's internet over Wi-Fi</source>
             <translation>透過 Wi-Fi 分享這台電腦的網際網路連線</translation>
         </message>
+        <message>
+            <source>Apps online</source>
+            <translation>上網的應用程式</translation>
+        </message>
+        <message>
+            <source>See which apps go online, and block the ones that shouldn't</source>
+            <translation>查看哪些應用程式會上網，並封鎖不該上網的應用程式</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -16547,6 +16743,14 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>螢幕何時鎖定並要求輸入密碼</translation>
+        </message>
+        <message>
+            <source>Apps online</source>
+            <translation>上網的應用程式</translation>
+        </message>
+        <message>
+            <source>See which apps go online, and block the ones that shouldn't</source>
+            <translation>查看哪些應用程式會上網，並封鎖不該上網的應用程式</translation>
         </message>
     </context>
     <context>

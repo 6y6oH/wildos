@@ -1133,6 +1133,10 @@
             <source>Remove an app that stops updates?</source>
             <translation>Alih keluar apl yang menghalang kemas kini?</translation>
         </message>
+        <message>
+            <source>Change which apps on this PC can go online?</source>
+            <translation>Tukar aplikasi pada PC ini yang boleh pergi ke dalam talian?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

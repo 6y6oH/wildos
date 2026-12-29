@@ -1134,6 +1134,10 @@
             <source>Remove an app that stops updates?</source>
             <translation>Kas eemaldada rakendus, mis takistab uuendusi?</translation>
         </message>
+        <message>
+            <source>Change which apps on this PC can go online?</source>
+            <translation>Kas muuta, millised selle arvuti rakendused saavad võrgus käia?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

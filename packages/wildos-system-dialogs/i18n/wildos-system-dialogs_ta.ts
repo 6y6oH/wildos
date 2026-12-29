@@ -1134,6 +1134,10 @@
             <source>Remove an app that stops updates?</source>
             <translation>புதுப்பிப்புகளைத் தடுக்கும் பயன்பாட்டை நீக்கவா?</translation>
         </message>
+        <message>
+            <source>Change which apps on this PC can go online?</source>
+            <translation>இந்த PC-இல் எந்தச் செயலிகள் ஆன்லைன் செல்லலாம் என்பதை மாற்றவா?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

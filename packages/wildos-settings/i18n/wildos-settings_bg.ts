@@ -2822,6 +2822,163 @@
         </message>
     </context>
     <context>
+        <name>AppsOnline</name>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>Нещо се обърка. Нищо не е променено.</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppsOnlineDialog</name>
+        <message>
+            <source>Where it has been online in the last 30 days. Blocking an address blocks it for every app.</source>
+            <translation>Къде е било онлайн през последните 30 дни. Блокирането на адрес важи за всички приложения.</translation>
+        </message>
+        <message>
+            <source>Block</source>
+            <translation>Блокиране</translation>
+        </message>
+        <message>
+            <source>Blocked</source>
+            <translation>Блокирано</translation>
+        </message>
+        <message>
+            <source>Show all %1</source>
+            <translation>Показване на всичките %1</translation>
+        </message>
+        <message>
+            <source>Some are only numbers, because the app didn't look up a name in a way that can be seen.</source>
+            <translation>Някои са само числа, защото приложението не е потърсило име по видим начин.</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Затваряне</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppsOnlinePage</name>
+        <message>
+            <source>Blocked. Last tried to go online %1.</source>
+            <translation>Блокирано. Последен опит за свързване: %1.</translation>
+        </message>
+        <message>
+            <source>Only tried addresses you've blocked, %1.</source>
+            <translation>Опитвало е само адреси, които сте блокирали, %1.</translation>
+        </message>
+        <message>
+            <source>Last online %1</source>
+            <translation>Последно онлайн: %1</translation>
+        </message>
+        <message>
+            <source>Downloading</source>
+            <translation>Изтегляне</translation>
+        </message>
+        <message>
+            <source>Installing</source>
+            <translation>Инсталиране</translation>
+        </message>
+        <message>
+            <source>Turning it on…</source>
+            <translation>Включване…</translation>
+        </message>
+        <message>
+            <source>Turning it off…</source>
+            <translation>Изключване…</translation>
+        </message>
+        <message>
+            <source>Turn it on to see which apps go online and block the ones that shouldn't. It downloads a small free tool called OpenSnitch.</source>
+            <translation>Включете го, за да виждате кои приложения се свързват с интернет и да блокирате тези, които не бива. Изтегля се малък безплатен инструмент, наречен OpenSnitch.</translation>
+        </message>
+        <message>
+            <source>Apps go online as normal, and nothing below is blocked until it starts again. If this stays here, turn it off and on.</source>
+            <translation>Приложенията се свързват както обикновено и нищо по-долу не се блокира, докато услугата не се стартира отново. Ако съобщението остане, изключете я и я включете.</translation>
+        </message>
+        <message>
+            <source>Every app can go online unless you block it below. Only you and an administrator can see your list.</source>
+            <translation>Всяко приложение може да се свързва с интернет, освен ако не го блокирате по-долу. Само вие и администратор можете да виждате списъка ви.</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Нищо не е променено</translation>
+        </message>
+        <message>
+            <source>Apps online is off</source>
+            <translation>„Приложения онлайн“ е изключено</translation>
+        </message>
+        <message>
+            <source>Apps online is on</source>
+            <translation>„Приложения онлайн“ е включено</translation>
+        </message>
+        <message>
+            <source>Apps online isn't running</source>
+            <translation>„Приложения онлайн“ не работи</translation>
+        </message>
+        <message>
+            <source>Apps online</source>
+            <translation>Приложения онлайн</translation>
+        </message>
+        <message>
+            <source>Apps that have been online</source>
+            <translation>Приложения, които са били онлайн</translation>
+        </message>
+        <message>
+            <source>Clear the list</source>
+            <translation>Изчистване на списъка</translation>
+        </message>
+        <message>
+            <source>No app has been online yet</source>
+            <translation>Още нито едно приложение не е било онлайн</translation>
+        </message>
+        <message>
+            <source>They appear here a few seconds after they connect.</source>
+            <translation>Появяват се тук няколко секунди след свързването.</translation>
+        </message>
+        <message>
+            <source>Details</source>
+            <translation>Подробности</translation>
+        </message>
+        <message>
+            <source>Details of %1</source>
+            <translation>Подробности за %1</translation>
+        </message>
+        <message>
+            <source>Blocked for every app</source>
+            <translation>Блокирано за всички приложения</translation>
+        </message>
+        <message>
+            <source>Block an address</source>
+            <translation>Блокиране на адрес</translation>
+        </message>
+        <message>
+            <source>No addresses are blocked</source>
+            <translation>Няма блокирани адреси</translation>
+        </message>
+        <message>
+            <source>Unblock</source>
+            <translation>Разблокиране</translation>
+        </message>
+        <message>
+            <source>Programs in Windows mode, and anything run as administrator, can't be listed or blocked here.</source>
+            <translation>Програмите в режим Windows и всичко, стартирано като администратор, не могат да се показват или блокират тук.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs this one, so it can't be blocked.</source>
+            <translation>Wild OS се нуждае от това, затова не може да бъде блокирано.</translation>
+        </message>
+        <message>
+            <source>Blocked</source>
+            <translation>Блокирано</translation>
+        </message>
+        <message>
+            <source>Show all %1</source>
+            <translation>Показване на всичките %1</translation>
+        </message>
+        <message>
+            <source>Blocks apply to everyone who uses this PC, and Wild OS updates always get through. The list goes back 30 days. Turning this off deletes the list but remembers what you blocked.</source>
+            <translation>Блокирането важи за всички, които използват този компютър, а актуализациите на Wild OS винаги преминават. Списъкът обхваща 30 дни. Изключването изтрива списъка, но помни какво сте блокирали.</translation>
+        </message>
+    </context>
+    <context>
         <name>ArrangePage</name>
         <message>
             <source>Arrange by hand</source>
@@ -3378,6 +3535,37 @@
         <message>
             <source>In Files, right-click a file and choose Rewind, or choose Rewind on the command bar to see a folder as it was.</source>
             <translation>Във Файлове щракнете с десния бутон върху файл и изберете Връщане назад или изберете Връщане назад в лентата с команди, за да видите папка, каквато е била.</translation>
+        </message>
+    </context>
+    <context>
+        <name>BlockAddressDialog</name>
+        <message>
+            <source>Block an address</source>
+            <translation>Блокиране на адрес</translation>
+        </message>
+        <message>
+            <source>No app will be able to reach it, or anything under it. Blocking example.com also blocks news.example.com.</source>
+            <translation>Никое приложение няма да може да го достигне, нито нещо под него. Блокирането на example.com блокира и news.example.com.</translation>
+        </message>
+        <message>
+            <source>Address</source>
+            <translation>Адрес</translation>
+        </message>
+        <message>
+            <source>That isn't an address yet. It looks like example.com or 203.0.113.7.</source>
+            <translation>Това още не е адрес. Изглежда като example.com или 203.0.113.7.</translation>
+        </message>
+        <message>
+            <source>This blocks %1.</source>
+            <translation>Това блокира %1.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Отказ</translation>
+        </message>
+        <message>
+            <source>Block</source>
+            <translation>Блокиране</translation>
         </message>
     </context>
     <context>
@@ -14286,6 +14474,14 @@
             <source>Share this PC's internet over Wi-Fi</source>
             <translation>Споделяне на интернета на този компютър през Wi-Fi</translation>
         </message>
+        <message>
+            <source>Apps online</source>
+            <translation>Приложения онлайн</translation>
+        </message>
+        <message>
+            <source>See which apps go online, and block the ones that shouldn't</source>
+            <translation>Вижте кои приложения се свързват с интернет и блокирайте тези, които не бива</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -16561,6 +16757,14 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>Кога екранът се заключва и иска паролата ви</translation>
+        </message>
+        <message>
+            <source>Apps online</source>
+            <translation>Приложения онлайн</translation>
+        </message>
+        <message>
+            <source>See which apps go online, and block the ones that shouldn't</source>
+            <translation>Вижте кои приложения се свързват с интернет и блокирайте тези, които не бива</translation>
         </message>
     </context>
     <context>

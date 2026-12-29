@@ -2822,6 +2822,163 @@
         </message>
     </context>
     <context>
+        <name>AppsOnline</name>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>ஏதோ தவறாகிவிட்டது. எதுவும் மாற்றப்படவில்லை.</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppsOnlineDialog</name>
+        <message>
+            <source>Where it has been online in the last 30 days. Blocking an address blocks it for every app.</source>
+            <translation>கடந்த 30 நாட்களில் இது எங்கெல்லாம் ஆன்லைனில் இருந்தது. ஒரு முகவரியைத் தடுத்தால் அது எல்லா செயலிகளுக்கும் தடுக்கப்படும்.</translation>
+        </message>
+        <message>
+            <source>Block</source>
+            <translation>தடு</translation>
+        </message>
+        <message>
+            <source>Blocked</source>
+            <translation>தடுக்கப்பட்டது</translation>
+        </message>
+        <message>
+            <source>Show all %1</source>
+            <translation>அனைத்து %1 ஐயும் காட்டு</translation>
+        </message>
+        <message>
+            <source>Some are only numbers, because the app didn't look up a name in a way that can be seen.</source>
+            <translation>சில எண்கள் மட்டுமே, ஏனெனில் செயலி பெயரைப் பார்க்கக்கூடிய வகையில் தேடவில்லை.</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>மூடு</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppsOnlinePage</name>
+        <message>
+            <source>Blocked. Last tried to go online %1.</source>
+            <translation>தடுக்கப்பட்டது. கடைசியாக ஆன்லைன் செல்ல முயன்றது: %1.</translation>
+        </message>
+        <message>
+            <source>Only tried addresses you've blocked, %1.</source>
+            <translation>நீங்கள் தடுத்த முகவரிகளை மட்டுமே முயன்றது, %1.</translation>
+        </message>
+        <message>
+            <source>Last online %1</source>
+            <translation>கடைசியாக ஆன்லைனில்: %1</translation>
+        </message>
+        <message>
+            <source>Downloading</source>
+            <translation>பதிவிறக்குகிறது</translation>
+        </message>
+        <message>
+            <source>Installing</source>
+            <translation>நிறுவுகிறது</translation>
+        </message>
+        <message>
+            <source>Turning it on…</source>
+            <translation>இயக்குகிறது…</translation>
+        </message>
+        <message>
+            <source>Turning it off…</source>
+            <translation>முடக்குகிறது…</translation>
+        </message>
+        <message>
+            <source>Turn it on to see which apps go online and block the ones that shouldn't. It downloads a small free tool called OpenSnitch.</source>
+            <translation>எந்தச் செயலிகள் ஆன்லைன் செல்கின்றன என்பதைப் பார்க்கவும், செல்லக் கூடாதவற்றைத் தடுக்கவும் இதை இயக்கவும். OpenSnitch என்ற சிறிய இலவசக் கருவி பதிவிறக்கப்படும்.</translation>
+        </message>
+        <message>
+            <source>Apps go online as normal, and nothing below is blocked until it starts again. If this stays here, turn it off and on.</source>
+            <translation>செயலிகள் வழக்கம்போல் ஆன்லைன் செல்கின்றன, இது மீண்டும் தொடங்கும் வரை கீழே உள்ள எதுவும் தடுக்கப்படாது. இந்தச் செய்தி நீடித்தால், இதை அணைத்து மீண்டும் இயக்கவும்.</translation>
+        </message>
+        <message>
+            <source>Every app can go online unless you block it below. Only you and an administrator can see your list.</source>
+            <translation>கீழே நீங்கள் தடுக்காத வரை எல்லா செயலிகளும் ஆன்லைன் செல்லலாம். உங்கள் பட்டியலை நீங்களும் நிர்வாகியும் மட்டுமே பார்க்க முடியும்.</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>எதுவும் மாற்றப்படவில்லை</translation>
+        </message>
+        <message>
+            <source>Apps online is off</source>
+            <translation>ஆன்லைன் செயலிகள் அணைக்கப்பட்டுள்ளது</translation>
+        </message>
+        <message>
+            <source>Apps online is on</source>
+            <translation>ஆன்லைன் செயலிகள் இயக்கத்தில் உள்ளது</translation>
+        </message>
+        <message>
+            <source>Apps online isn't running</source>
+            <translation>ஆன்லைன் செயலிகள் இயங்கவில்லை</translation>
+        </message>
+        <message>
+            <source>Apps online</source>
+            <translation>ஆன்லைன் செயலிகள்</translation>
+        </message>
+        <message>
+            <source>Apps that have been online</source>
+            <translation>ஆன்லைன் சென்ற செயலிகள்</translation>
+        </message>
+        <message>
+            <source>Clear the list</source>
+            <translation>பட்டியலை அழி</translation>
+        </message>
+        <message>
+            <source>No app has been online yet</source>
+            <translation>இதுவரை எந்தச் செயலியும் ஆன்லைன் செல்லவில்லை</translation>
+        </message>
+        <message>
+            <source>They appear here a few seconds after they connect.</source>
+            <translation>இணைந்த சில வினாடிகளில் அவை இங்கே தோன்றும்.</translation>
+        </message>
+        <message>
+            <source>Details</source>
+            <translation>விவரங்கள்</translation>
+        </message>
+        <message>
+            <source>Details of %1</source>
+            <translation>%1 இன் விவரங்கள்</translation>
+        </message>
+        <message>
+            <source>Blocked for every app</source>
+            <translation>எல்லா செயலிகளுக்கும் தடுக்கப்பட்டவை</translation>
+        </message>
+        <message>
+            <source>Block an address</source>
+            <translation>முகவரியைத் தடு</translation>
+        </message>
+        <message>
+            <source>No addresses are blocked</source>
+            <translation>எந்த முகவரியும் தடுக்கப்படவில்லை</translation>
+        </message>
+        <message>
+            <source>Unblock</source>
+            <translation>தடையை நீக்கு</translation>
+        </message>
+        <message>
+            <source>Programs in Windows mode, and anything run as administrator, can't be listed or blocked here.</source>
+            <translation>Windows பயன்முறையில் உள்ள நிரல்களையும், நிர்வாகியாக இயக்கப்படும் எதையும் இங்கே காட்டவோ தடுக்கவோ முடியாது.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs this one, so it can't be blocked.</source>
+            <translation>Wild OS-க்கு இது தேவை, எனவே இதைத் தடுக்க முடியாது.</translation>
+        </message>
+        <message>
+            <source>Blocked</source>
+            <translation>தடுக்கப்பட்டது</translation>
+        </message>
+        <message>
+            <source>Show all %1</source>
+            <translation>அனைத்து %1 ஐயும் காட்டு</translation>
+        </message>
+        <message>
+            <source>Blocks apply to everyone who uses this PC, and Wild OS updates always get through. The list goes back 30 days. Turning this off deletes the list but remembers what you blocked.</source>
+            <translation>தடைகள் இந்த PC-ஐப் பயன்படுத்தும் அனைவருக்கும் பொருந்தும், Wild OS புதுப்பிப்புகள் எப்போதும் வந்து சேரும். பட்டியல் 30 நாட்கள் வரை இருக்கும். இதை அணைத்தால் பட்டியல் நீக்கப்படும், ஆனால் நீங்கள் தடுத்தவை நினைவில் இருக்கும்.</translation>
+        </message>
+    </context>
+    <context>
         <name>ArrangePage</name>
         <message>
             <source>Arrange by hand</source>
@@ -3378,6 +3535,37 @@
         <message>
             <source>In Files, right-click a file and choose Rewind, or choose Rewind on the command bar to see a folder as it was.</source>
             <translation>கோப்புகளில், ஒரு கோப்பை வலது கிளிக் செய்து பின்னோக்கு என்பதைத் தேர்வுசெய்யவும், அல்லது ஒரு கோப்புறை முன்பு இருந்த நிலையைப் பார்க்க கட்டளைப் பட்டியில் பின்னோக்கு என்பதைத் தேர்வுசெய்யவும்.</translation>
+        </message>
+    </context>
+    <context>
+        <name>BlockAddressDialog</name>
+        <message>
+            <source>Block an address</source>
+            <translation>முகவரியைத் தடு</translation>
+        </message>
+        <message>
+            <source>No app will be able to reach it, or anything under it. Blocking example.com also blocks news.example.com.</source>
+            <translation>எந்தச் செயலியும் அதையோ அதன் கீழ் உள்ள எதையுமோ அணுக முடியாது. example.com-ஐத் தடுத்தால் news.example.com-உம் தடுக்கப்படும்.</translation>
+        </message>
+        <message>
+            <source>Address</source>
+            <translation>முகவரி</translation>
+        </message>
+        <message>
+            <source>That isn't an address yet. It looks like example.com or 203.0.113.7.</source>
+            <translation>இது இன்னும் முகவரி அல்ல. அது example.com அல்லது 203.0.113.7 போல இருக்கும்.</translation>
+        </message>
+        <message>
+            <source>This blocks %1.</source>
+            <translation>இது %1-ஐத் தடுக்கும்.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ரத்துசெய்</translation>
+        </message>
+        <message>
+            <source>Block</source>
+            <translation>தடு</translation>
         </message>
     </context>
     <context>
@@ -14286,6 +14474,14 @@
             <source>Share this PC's internet over Wi-Fi</source>
             <translation>இந்தக் கணினியின் இணையத்தை Wi-Fi மூலம் பகிர்</translation>
         </message>
+        <message>
+            <source>Apps online</source>
+            <translation>ஆன்லைன் செயலிகள்</translation>
+        </message>
+        <message>
+            <source>See which apps go online, and block the ones that shouldn't</source>
+            <translation>எந்தச் செயலிகள் ஆன்லைன் செல்கின்றன என்று பார்த்து, செல்லக் கூடாதவற்றைத் தடுக்கவும்</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -16561,6 +16757,14 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>திரை எப்போது பூட்டப்பட்டு உங்கள் கடவுச்சொல்லைக் கேட்கும்</translation>
+        </message>
+        <message>
+            <source>Apps online</source>
+            <translation>ஆன்லைன் செயலிகள்</translation>
+        </message>
+        <message>
+            <source>See which apps go online, and block the ones that shouldn't</source>
+            <translation>எந்தச் செயலிகள் ஆன்லைன் செல்கின்றன என்று பார்த்து, செல்லக் கூடாதவற்றைத் தடுக்கவும்</translation>
         </message>
     </context>
     <context>

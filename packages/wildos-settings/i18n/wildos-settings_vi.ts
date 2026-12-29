@@ -2820,6 +2820,163 @@
         </message>
     </context>
     <context>
+        <name>AppsOnline</name>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>Đã xảy ra lỗi. Chưa có gì bị thay đổi.</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppsOnlineDialog</name>
+        <message>
+            <source>Where it has been online in the last 30 days. Blocking an address blocks it for every app.</source>
+            <translation>Những nơi ứng dụng đã kết nối trong 30 ngày qua. Chặn một địa chỉ sẽ chặn nó với mọi ứng dụng.</translation>
+        </message>
+        <message>
+            <source>Block</source>
+            <translation>Chặn</translation>
+        </message>
+        <message>
+            <source>Blocked</source>
+            <translation>Đã chặn</translation>
+        </message>
+        <message>
+            <source>Show all %1</source>
+            <translation>Hiện tất cả %1</translation>
+        </message>
+        <message>
+            <source>Some are only numbers, because the app didn't look up a name in a way that can be seen.</source>
+            <translation>Một số chỉ là con số, vì ứng dụng không tra tên theo cách có thể nhìn thấy.</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Đóng</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppsOnlinePage</name>
+        <message>
+            <source>Blocked. Last tried to go online %1.</source>
+            <translation>Đã chặn. Lần cuối thử kết nối: %1.</translation>
+        </message>
+        <message>
+            <source>Only tried addresses you've blocked, %1.</source>
+            <translation>Chỉ thử các địa chỉ bạn đã chặn, %1.</translation>
+        </message>
+        <message>
+            <source>Last online %1</source>
+            <translation>Trực tuyến lần cuối: %1</translation>
+        </message>
+        <message>
+            <source>Downloading</source>
+            <translation>Đang tải xuống</translation>
+        </message>
+        <message>
+            <source>Installing</source>
+            <translation>Đang cài đặt</translation>
+        </message>
+        <message>
+            <source>Turning it on…</source>
+            <translation>Đang bật…</translation>
+        </message>
+        <message>
+            <source>Turning it off…</source>
+            <translation>Đang tắt…</translation>
+        </message>
+        <message>
+            <source>Turn it on to see which apps go online and block the ones that shouldn't. It downloads a small free tool called OpenSnitch.</source>
+            <translation>Bật để xem ứng dụng nào kết nối mạng và chặn những ứng dụng không nên. Một công cụ nhỏ miễn phí tên là OpenSnitch sẽ được tải xuống.</translation>
+        </message>
+        <message>
+            <source>Apps go online as normal, and nothing below is blocked until it starts again. If this stays here, turn it off and on.</source>
+            <translation>Các ứng dụng kết nối như bình thường và không mục nào bên dưới bị chặn cho đến khi nó chạy lại. Nếu thông báo này vẫn còn, hãy tắt rồi bật lại.</translation>
+        </message>
+        <message>
+            <source>Every app can go online unless you block it below. Only you and an administrator can see your list.</source>
+            <translation>Mọi ứng dụng đều có thể kết nối trừ khi bạn chặn bên dưới. Chỉ bạn và quản trị viên xem được danh sách của bạn.</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Chưa có gì bị thay đổi</translation>
+        </message>
+        <message>
+            <source>Apps online is off</source>
+            <translation>Ứng dụng trực tuyến đang tắt</translation>
+        </message>
+        <message>
+            <source>Apps online is on</source>
+            <translation>Ứng dụng trực tuyến đang bật</translation>
+        </message>
+        <message>
+            <source>Apps online isn't running</source>
+            <translation>Ứng dụng trực tuyến không chạy</translation>
+        </message>
+        <message>
+            <source>Apps online</source>
+            <translation>Ứng dụng trực tuyến</translation>
+        </message>
+        <message>
+            <source>Apps that have been online</source>
+            <translation>Các ứng dụng đã kết nối mạng</translation>
+        </message>
+        <message>
+            <source>Clear the list</source>
+            <translation>Xóa danh sách</translation>
+        </message>
+        <message>
+            <source>No app has been online yet</source>
+            <translation>Chưa có ứng dụng nào kết nối mạng</translation>
+        </message>
+        <message>
+            <source>They appear here a few seconds after they connect.</source>
+            <translation>Chúng xuất hiện ở đây vài giây sau khi kết nối.</translation>
+        </message>
+        <message>
+            <source>Details</source>
+            <translation>Chi tiết</translation>
+        </message>
+        <message>
+            <source>Details of %1</source>
+            <translation>Chi tiết của %1</translation>
+        </message>
+        <message>
+            <source>Blocked for every app</source>
+            <translation>Bị chặn với mọi ứng dụng</translation>
+        </message>
+        <message>
+            <source>Block an address</source>
+            <translation>Chặn một địa chỉ</translation>
+        </message>
+        <message>
+            <source>No addresses are blocked</source>
+            <translation>Không có địa chỉ nào bị chặn</translation>
+        </message>
+        <message>
+            <source>Unblock</source>
+            <translation>Bỏ chặn</translation>
+        </message>
+        <message>
+            <source>Programs in Windows mode, and anything run as administrator, can't be listed or blocked here.</source>
+            <translation>Các chương trình trong chế độ Windows và mọi thứ chạy với quyền quản trị viên không thể được liệt kê hay chặn ở đây.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs this one, so it can't be blocked.</source>
+            <translation>Wild OS cần ứng dụng này nên không thể chặn.</translation>
+        </message>
+        <message>
+            <source>Blocked</source>
+            <translation>Đã chặn</translation>
+        </message>
+        <message>
+            <source>Show all %1</source>
+            <translation>Hiện tất cả %1</translation>
+        </message>
+        <message>
+            <source>Blocks apply to everyone who uses this PC, and Wild OS updates always get through. The list goes back 30 days. Turning this off deletes the list but remembers what you blocked.</source>
+            <translation>Việc chặn áp dụng cho mọi người dùng PC này, và bản cập nhật Wild OS luôn được cho qua. Danh sách lưu 30 ngày. Tắt mục này sẽ xóa danh sách nhưng vẫn nhớ những gì bạn đã chặn.</translation>
+        </message>
+    </context>
+    <context>
         <name>ArrangePage</name>
         <message>
             <source>Arrange by hand</source>
@@ -3376,6 +3533,37 @@
         <message>
             <source>In Files, right-click a file and choose Rewind, or choose Rewind on the command bar to see a folder as it was.</source>
             <translation>Trong Tệp, nhấp chuột phải vào một tệp và chọn Tua lại, hoặc chọn Tua lại trên thanh lệnh để xem một thư mục như trước kia.</translation>
+        </message>
+    </context>
+    <context>
+        <name>BlockAddressDialog</name>
+        <message>
+            <source>Block an address</source>
+            <translation>Chặn một địa chỉ</translation>
+        </message>
+        <message>
+            <source>No app will be able to reach it, or anything under it. Blocking example.com also blocks news.example.com.</source>
+            <translation>Không ứng dụng nào truy cập được địa chỉ này hoặc bất cứ thứ gì thuộc về nó. Chặn example.com cũng chặn news.example.com.</translation>
+        </message>
+        <message>
+            <source>Address</source>
+            <translation>Địa chỉ</translation>
+        </message>
+        <message>
+            <source>That isn't an address yet. It looks like example.com or 203.0.113.7.</source>
+            <translation>Đó chưa phải là địa chỉ. Địa chỉ có dạng như example.com hoặc 203.0.113.7.</translation>
+        </message>
+        <message>
+            <source>This blocks %1.</source>
+            <translation>Thao tác này chặn %1.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Hủy</translation>
+        </message>
+        <message>
+            <source>Block</source>
+            <translation>Chặn</translation>
         </message>
     </context>
     <context>
@@ -14278,6 +14466,14 @@
             <source>Share this PC's internet over Wi-Fi</source>
             <translation>Chia sẻ internet của PC này qua Wi-Fi</translation>
         </message>
+        <message>
+            <source>Apps online</source>
+            <translation>Ứng dụng trực tuyến</translation>
+        </message>
+        <message>
+            <source>See which apps go online, and block the ones that shouldn't</source>
+            <translation>Xem ứng dụng nào kết nối mạng và chặn những ứng dụng không nên</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -16547,6 +16743,14 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>Khi màn hình khóa và yêu cầu mật khẩu của bạn</translation>
+        </message>
+        <message>
+            <source>Apps online</source>
+            <translation>Ứng dụng trực tuyến</translation>
+        </message>
+        <message>
+            <source>See which apps go online, and block the ones that shouldn't</source>
+            <translation>Xem ứng dụng nào kết nối mạng và chặn những ứng dụng không nên</translation>
         </message>
     </context>
     <context>

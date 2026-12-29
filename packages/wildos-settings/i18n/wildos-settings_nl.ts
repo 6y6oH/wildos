@@ -2822,6 +2822,163 @@
         </message>
     </context>
     <context>
+        <name>AppsOnline</name>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>Er ging iets mis. Er is niets gewijzigd.</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppsOnlineDialog</name>
+        <message>
+            <source>Where it has been online in the last 30 days. Blocking an address blocks it for every app.</source>
+            <translation>Waar de app de afgelopen 30 dagen online is geweest. Een adres blokkeren geldt voor alle apps.</translation>
+        </message>
+        <message>
+            <source>Block</source>
+            <translation>Blokkeren</translation>
+        </message>
+        <message>
+            <source>Blocked</source>
+            <translation>Geblokkeerd</translation>
+        </message>
+        <message>
+            <source>Show all %1</source>
+            <translation>Alle %1 tonen</translation>
+        </message>
+        <message>
+            <source>Some are only numbers, because the app didn't look up a name in a way that can be seen.</source>
+            <translation>Sommige zijn alleen cijfers, omdat de app geen naam heeft opgezocht op een zichtbare manier.</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Sluiten</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppsOnlinePage</name>
+        <message>
+            <source>Blocked. Last tried to go online %1.</source>
+            <translation>Geblokkeerd. Laatste poging om online te gaan: %1.</translation>
+        </message>
+        <message>
+            <source>Only tried addresses you've blocked, %1.</source>
+            <translation>Probeerde alleen adressen die je hebt geblokkeerd, %1.</translation>
+        </message>
+        <message>
+            <source>Last online %1</source>
+            <translation>Laatst online: %1</translation>
+        </message>
+        <message>
+            <source>Downloading</source>
+            <translation>Downloaden</translation>
+        </message>
+        <message>
+            <source>Installing</source>
+            <translation>Installeren</translation>
+        </message>
+        <message>
+            <source>Turning it on…</source>
+            <translation>Inschakelen…</translation>
+        </message>
+        <message>
+            <source>Turning it off…</source>
+            <translation>Uitschakelen…</translation>
+        </message>
+        <message>
+            <source>Turn it on to see which apps go online and block the ones that shouldn't. It downloads a small free tool called OpenSnitch.</source>
+            <translation>Zet dit aan om te zien welke apps online gaan en de apps te blokkeren die dat niet horen te doen. Er wordt een klein gratis hulpmiddel gedownload, OpenSnitch.</translation>
+        </message>
+        <message>
+            <source>Apps go online as normal, and nothing below is blocked until it starts again. If this stays here, turn it off and on.</source>
+            <translation>Apps gaan gewoon online en niets hieronder wordt geblokkeerd tot het weer start. Blijft dit staan, zet het dan uit en weer aan.</translation>
+        </message>
+        <message>
+            <source>Every app can go online unless you block it below. Only you and an administrator can see your list.</source>
+            <translation>Elke app mag online, tenzij je die hieronder blokkeert. Alleen jij en een beheerder kunnen je lijst zien.</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Er is niets gewijzigd</translation>
+        </message>
+        <message>
+            <source>Apps online is off</source>
+            <translation>Apps online staat uit</translation>
+        </message>
+        <message>
+            <source>Apps online is on</source>
+            <translation>Apps online staat aan</translation>
+        </message>
+        <message>
+            <source>Apps online isn't running</source>
+            <translation>Apps online werkt niet</translation>
+        </message>
+        <message>
+            <source>Apps online</source>
+            <translation>Apps online</translation>
+        </message>
+        <message>
+            <source>Apps that have been online</source>
+            <translation>Apps die online zijn geweest</translation>
+        </message>
+        <message>
+            <source>Clear the list</source>
+            <translation>Lijst wissen</translation>
+        </message>
+        <message>
+            <source>No app has been online yet</source>
+            <translation>Er is nog geen app online geweest</translation>
+        </message>
+        <message>
+            <source>They appear here a few seconds after they connect.</source>
+            <translation>Ze verschijnen hier een paar seconden nadat ze verbinding maken.</translation>
+        </message>
+        <message>
+            <source>Details</source>
+            <translation>Details</translation>
+        </message>
+        <message>
+            <source>Details of %1</source>
+            <translation>Details van %1</translation>
+        </message>
+        <message>
+            <source>Blocked for every app</source>
+            <translation>Geblokkeerd voor alle apps</translation>
+        </message>
+        <message>
+            <source>Block an address</source>
+            <translation>Een adres blokkeren</translation>
+        </message>
+        <message>
+            <source>No addresses are blocked</source>
+            <translation>Er zijn geen adressen geblokkeerd</translation>
+        </message>
+        <message>
+            <source>Unblock</source>
+            <translation>Deblokkeren</translation>
+        </message>
+        <message>
+            <source>Programs in Windows mode, and anything run as administrator, can't be listed or blocked here.</source>
+            <translation>Programma's in de Windows-modus en alles wat als beheerder wordt uitgevoerd, kunnen hier niet worden getoond of geblokkeerd.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs this one, so it can't be blocked.</source>
+            <translation>Wild OS heeft deze nodig, dus blokkeren kan niet.</translation>
+        </message>
+        <message>
+            <source>Blocked</source>
+            <translation>Geblokkeerd</translation>
+        </message>
+        <message>
+            <source>Show all %1</source>
+            <translation>Alle %1 tonen</translation>
+        </message>
+        <message>
+            <source>Blocks apply to everyone who uses this PC, and Wild OS updates always get through. The list goes back 30 days. Turning this off deletes the list but remembers what you blocked.</source>
+            <translation>Blokkeringen gelden voor iedereen die deze pc gebruikt, en updates van Wild OS komen er altijd door. De lijst gaat 30 dagen terug. Als je dit uitzet, wordt de lijst gewist, maar wat je hebt geblokkeerd blijft bewaard.</translation>
+        </message>
+    </context>
+    <context>
         <name>ArrangePage</name>
         <message>
             <source>Arrange by hand</source>
@@ -3378,6 +3535,37 @@
         <message>
             <source>In Files, right-click a file and choose Rewind, or choose Rewind on the command bar to see a folder as it was.</source>
             <translation>Klik in Bestanden met de rechtermuisknop op een bestand en kies Terugspoelen, of kies Terugspoelen in de opdrachtbalk om een map te zien zoals hij was.</translation>
+        </message>
+    </context>
+    <context>
+        <name>BlockAddressDialog</name>
+        <message>
+            <source>Block an address</source>
+            <translation>Een adres blokkeren</translation>
+        </message>
+        <message>
+            <source>No app will be able to reach it, or anything under it. Blocking example.com also blocks news.example.com.</source>
+            <translation>Geen enkele app kan het adres bereiken, of iets wat eronder valt. Als je example.com blokkeert, is news.example.com ook geblokkeerd.</translation>
+        </message>
+        <message>
+            <source>Address</source>
+            <translation>Adres</translation>
+        </message>
+        <message>
+            <source>That isn't an address yet. It looks like example.com or 203.0.113.7.</source>
+            <translation>Dat is nog geen adres. Het ziet eruit als example.com of 203.0.113.7.</translation>
+        </message>
+        <message>
+            <source>This blocks %1.</source>
+            <translation>Dit blokkeert %1.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Annuleren</translation>
+        </message>
+        <message>
+            <source>Block</source>
+            <translation>Blokkeren</translation>
         </message>
     </context>
     <context>
@@ -14286,6 +14474,14 @@
             <source>Share this PC's internet over Wi-Fi</source>
             <translation>De internetverbinding van deze pc delen via Wi-Fi</translation>
         </message>
+        <message>
+            <source>Apps online</source>
+            <translation>Apps online</translation>
+        </message>
+        <message>
+            <source>See which apps go online, and block the ones that shouldn't</source>
+            <translation>Zie welke apps online gaan en blokkeer de apps die dat niet horen te doen</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -16561,6 +16757,14 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>Wanneer het scherm vergrendelt en om je wachtwoord vraagt</translation>
+        </message>
+        <message>
+            <source>Apps online</source>
+            <translation>Apps online</translation>
+        </message>
+        <message>
+            <source>See which apps go online, and block the ones that shouldn't</source>
+            <translation>Zie welke apps online gaan en blokkeer de apps die dat niet horen te doen</translation>
         </message>
     </context>
     <context>

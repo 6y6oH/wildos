@@ -2826,6 +2826,163 @@
         </message>
     </context>
     <context>
+        <name>AppsOnline</name>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>Nekaj je šlo narobe. Nič ni bilo spremenjeno.</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppsOnlineDialog</name>
+        <message>
+            <source>Where it has been online in the last 30 days. Blocking an address blocks it for every app.</source>
+            <translation>Kje je bil v spletu v zadnjih 30 dneh. Blokiranje naslova velja za vse programe.</translation>
+        </message>
+        <message>
+            <source>Block</source>
+            <translation>Blokiraj</translation>
+        </message>
+        <message>
+            <source>Blocked</source>
+            <translation>Blokirano</translation>
+        </message>
+        <message>
+            <source>Show all %1</source>
+            <translation>Pokaži vse (%1)</translation>
+        </message>
+        <message>
+            <source>Some are only numbers, because the app didn't look up a name in a way that can be seen.</source>
+            <translation>Nekateri so samo številke, ker program imena ni poiskal na viden način.</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Zapri</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppsOnlinePage</name>
+        <message>
+            <source>Blocked. Last tried to go online %1.</source>
+            <translation>Blokirano. Nazadnje se je poskusil povezati %1.</translation>
+        </message>
+        <message>
+            <source>Only tried addresses you've blocked, %1.</source>
+            <translation>Poskusil je samo naslove, ki ste jih blokirali, %1.</translation>
+        </message>
+        <message>
+            <source>Last online %1</source>
+            <translation>Nazadnje v spletu %1</translation>
+        </message>
+        <message>
+            <source>Downloading</source>
+            <translation>Prenašanje</translation>
+        </message>
+        <message>
+            <source>Installing</source>
+            <translation>Nameščanje</translation>
+        </message>
+        <message>
+            <source>Turning it on…</source>
+            <translation>Vklapljanje …</translation>
+        </message>
+        <message>
+            <source>Turning it off…</source>
+            <translation>Izklapljanje …</translation>
+        </message>
+        <message>
+            <source>Turn it on to see which apps go online and block the ones that shouldn't. It downloads a small free tool called OpenSnitch.</source>
+            <translation>Vklopite, da vidite, kateri programi gredo v splet, in blokirate tiste, ki ne bi smeli. Prenese se majhno brezplačno orodje OpenSnitch.</translation>
+        </message>
+        <message>
+            <source>Apps go online as normal, and nothing below is blocked until it starts again. If this stays here, turn it off and on.</source>
+            <translation>Programi gredo v splet kot običajno in nič spodaj ni blokirano, dokler se storitev znova ne zažene. Če to ostane, jo izklopite in znova vklopite.</translation>
+        </message>
+        <message>
+            <source>Every app can go online unless you block it below. Only you and an administrator can see your list.</source>
+            <translation>Vsak program lahko gre v splet, razen če ga spodaj blokirate. Vaš seznam vidite samo vi in skrbnik.</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Nič ni bilo spremenjeno</translation>
+        </message>
+        <message>
+            <source>Apps online is off</source>
+            <translation>Programi v spletu: izklopljeno</translation>
+        </message>
+        <message>
+            <source>Apps online is on</source>
+            <translation>Programi v spletu: vklopljeno</translation>
+        </message>
+        <message>
+            <source>Apps online isn't running</source>
+            <translation>Programi v spletu ne deluje</translation>
+        </message>
+        <message>
+            <source>Apps online</source>
+            <translation>Programi v spletu</translation>
+        </message>
+        <message>
+            <source>Apps that have been online</source>
+            <translation>Programi, ki so bili v spletu</translation>
+        </message>
+        <message>
+            <source>Clear the list</source>
+            <translation>Počisti seznam</translation>
+        </message>
+        <message>
+            <source>No app has been online yet</source>
+            <translation>Noben program še ni bil v spletu</translation>
+        </message>
+        <message>
+            <source>They appear here a few seconds after they connect.</source>
+            <translation>Tu se pojavijo nekaj sekund po vzpostavitvi povezave.</translation>
+        </message>
+        <message>
+            <source>Details</source>
+            <translation>Podrobnosti</translation>
+        </message>
+        <message>
+            <source>Details of %1</source>
+            <translation>Podrobnosti: %1</translation>
+        </message>
+        <message>
+            <source>Blocked for every app</source>
+            <translation>Blokirano za vse programe</translation>
+        </message>
+        <message>
+            <source>Block an address</source>
+            <translation>Blokiraj naslov</translation>
+        </message>
+        <message>
+            <source>No addresses are blocked</source>
+            <translation>Noben naslov ni blokiran</translation>
+        </message>
+        <message>
+            <source>Unblock</source>
+            <translation>Odblokiraj</translation>
+        </message>
+        <message>
+            <source>Programs in Windows mode, and anything run as administrator, can't be listed or blocked here.</source>
+            <translation>Programov v načinu Windows in vsega, kar se izvaja kot skrbnik, tu ni mogoče prikazati ali blokirati.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs this one, so it can't be blocked.</source>
+            <translation>Wild OS ga potrebuje, zato ga ni mogoče blokirati.</translation>
+        </message>
+        <message>
+            <source>Blocked</source>
+            <translation>Blokirano</translation>
+        </message>
+        <message>
+            <source>Show all %1</source>
+            <translation>Pokaži vse (%1)</translation>
+        </message>
+        <message>
+            <source>Blocks apply to everyone who uses this PC, and Wild OS updates always get through. The list goes back 30 days. Turning this off deletes the list but remembers what you blocked.</source>
+            <translation>Blokiranje velja za vse, ki uporabljajo ta računalnik, posodobitve Wild OS pa vedno pridejo skozi. Seznam sega 30 dni nazaj. Izklop izbriše seznam, vendar si zapomni, kaj ste blokirali.</translation>
+        </message>
+    </context>
+    <context>
         <name>ArrangePage</name>
         <message>
             <source>Arrange by hand</source>
@@ -3382,6 +3539,37 @@
         <message>
             <source>In Files, right-click a file and choose Rewind, or choose Rewind on the command bar to see a folder as it was.</source>
             <translation>V Datotekah z desno tipko kliknite datoteko in izberite Previjanje ali pa v ukazni vrstici izberite Previjanje, da vidite mapo, kakršna je bila.</translation>
+        </message>
+    </context>
+    <context>
+        <name>BlockAddressDialog</name>
+        <message>
+            <source>Block an address</source>
+            <translation>Blokiraj naslov</translation>
+        </message>
+        <message>
+            <source>No app will be able to reach it, or anything under it. Blocking example.com also blocks news.example.com.</source>
+            <translation>Noben program ga ne bo mogel doseči, niti ničesar pod njim. Če blokirate example.com, blokirate tudi news.example.com.</translation>
+        </message>
+        <message>
+            <source>Address</source>
+            <translation>Naslov</translation>
+        </message>
+        <message>
+            <source>That isn't an address yet. It looks like example.com or 203.0.113.7.</source>
+            <translation>To še ni naslov. Videti je kot example.com ali 203.0.113.7.</translation>
+        </message>
+        <message>
+            <source>This blocks %1.</source>
+            <translation>To blokira %1.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Prekliči</translation>
+        </message>
+        <message>
+            <source>Block</source>
+            <translation>Blokiraj</translation>
         </message>
     </context>
     <context>
@@ -14302,6 +14490,14 @@
             <source>Share this PC's internet over Wi-Fi</source>
             <translation>Deli internet tega računalnika prek omrežja Wi-Fi</translation>
         </message>
+        <message>
+            <source>Apps online</source>
+            <translation>Programi v spletu</translation>
+        </message>
+        <message>
+            <source>See which apps go online, and block the ones that shouldn't</source>
+            <translation>Oglejte si, kateri programi gredo v splet, in blokirajte tiste, ki ne bi smeli</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -16589,6 +16785,14 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>Kdaj se zaslon zaklene in zahteva geslo</translation>
+        </message>
+        <message>
+            <source>Apps online</source>
+            <translation>Programi v spletu</translation>
+        </message>
+        <message>
+            <source>See which apps go online, and block the ones that shouldn't</source>
+            <translation>Oglejte si, kateri programi gredo v splet, in blokirajte tiste, ki ne bi smeli</translation>
         </message>
     </context>
     <context>

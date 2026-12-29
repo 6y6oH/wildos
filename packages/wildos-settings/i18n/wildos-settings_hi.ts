@@ -2822,6 +2822,163 @@
         </message>
     </context>
     <context>
+        <name>AppsOnline</name>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>कुछ गड़बड़ हो गई। कुछ भी नहीं बदला गया।</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppsOnlineDialog</name>
+        <message>
+            <source>Where it has been online in the last 30 days. Blocking an address blocks it for every app.</source>
+            <translation>पिछले 30 दिनों में यह कहाँ-कहाँ ऑनलाइन रहा। कोई पता ब्लॉक करने पर वह सभी ऐप्स के लिए ब्लॉक हो जाता है।</translation>
+        </message>
+        <message>
+            <source>Block</source>
+            <translation>ब्लॉक करें</translation>
+        </message>
+        <message>
+            <source>Blocked</source>
+            <translation>ब्लॉक किया गया</translation>
+        </message>
+        <message>
+            <source>Show all %1</source>
+            <translation>सभी %1 दिखाएँ</translation>
+        </message>
+        <message>
+            <source>Some are only numbers, because the app didn't look up a name in a way that can be seen.</source>
+            <translation>कुछ सिर्फ़ नंबर हैं, क्योंकि ऐप ने नाम को दिखने वाले तरीके से नहीं खोजा।</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>बंद करें</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppsOnlinePage</name>
+        <message>
+            <source>Blocked. Last tried to go online %1.</source>
+            <translation>ब्लॉक है। पिछली बार ऑनलाइन जाने की कोशिश: %1.</translation>
+        </message>
+        <message>
+            <source>Only tried addresses you've blocked, %1.</source>
+            <translation>सिर्फ़ आपके ब्लॉक किए गए पतों की कोशिश की, %1.</translation>
+        </message>
+        <message>
+            <source>Last online %1</source>
+            <translation>पिछली बार ऑनलाइन: %1</translation>
+        </message>
+        <message>
+            <source>Downloading</source>
+            <translation>डाउनलोड हो रहा है</translation>
+        </message>
+        <message>
+            <source>Installing</source>
+            <translation>इंस्टॉल हो रहा है</translation>
+        </message>
+        <message>
+            <source>Turning it on…</source>
+            <translation>चालू किया जा रहा है…</translation>
+        </message>
+        <message>
+            <source>Turning it off…</source>
+            <translation>बंद किया जा रहा है…</translation>
+        </message>
+        <message>
+            <source>Turn it on to see which apps go online and block the ones that shouldn't. It downloads a small free tool called OpenSnitch.</source>
+            <translation>इसे चालू करें और देखें कि कौन से ऐप्स ऑनलाइन जाते हैं, और जिन्हें नहीं जाना चाहिए उन्हें ब्लॉक करें। यह OpenSnitch नाम का एक छोटा मुफ़्त टूल डाउनलोड करता है।</translation>
+        </message>
+        <message>
+            <source>Apps go online as normal, and nothing below is blocked until it starts again. If this stays here, turn it off and on.</source>
+            <translation>ऐप्स सामान्य रूप से ऑनलाइन जाते हैं और इसके फिर से शुरू होने तक नीचे कुछ भी ब्लॉक नहीं है। अगर यह संदेश बना रहे, तो इसे बंद करके चालू करें।</translation>
+        </message>
+        <message>
+            <source>Every app can go online unless you block it below. Only you and an administrator can see your list.</source>
+            <translation>हर ऐप ऑनलाइन जा सकता है, जब तक आप उसे नीचे ब्लॉक न करें। आपकी सूची सिर्फ़ आप और एडमिनिस्ट्रेटर देख सकते हैं।</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>कुछ भी नहीं बदला गया</translation>
+        </message>
+        <message>
+            <source>Apps online is off</source>
+            <translation>ऑनलाइन ऐप्स बंद है</translation>
+        </message>
+        <message>
+            <source>Apps online is on</source>
+            <translation>ऑनलाइन ऐप्स चालू है</translation>
+        </message>
+        <message>
+            <source>Apps online isn't running</source>
+            <translation>ऑनलाइन ऐप्स नहीं चल रहा है</translation>
+        </message>
+        <message>
+            <source>Apps online</source>
+            <translation>ऑनलाइन ऐप्स</translation>
+        </message>
+        <message>
+            <source>Apps that have been online</source>
+            <translation>जो ऐप्स ऑनलाइन रहे हैं</translation>
+        </message>
+        <message>
+            <source>Clear the list</source>
+            <translation>सूची साफ़ करें</translation>
+        </message>
+        <message>
+            <source>No app has been online yet</source>
+            <translation>अभी तक कोई ऐप ऑनलाइन नहीं गया</translation>
+        </message>
+        <message>
+            <source>They appear here a few seconds after they connect.</source>
+            <translation>कनेक्ट होने के कुछ सेकंड बाद वे यहाँ दिखते हैं।</translation>
+        </message>
+        <message>
+            <source>Details</source>
+            <translation>विवरण</translation>
+        </message>
+        <message>
+            <source>Details of %1</source>
+            <translation>%1 का ब्योरा</translation>
+        </message>
+        <message>
+            <source>Blocked for every app</source>
+            <translation>सभी ऐप्स के लिए ब्लॉक</translation>
+        </message>
+        <message>
+            <source>Block an address</source>
+            <translation>कोई पता ब्लॉक करें</translation>
+        </message>
+        <message>
+            <source>No addresses are blocked</source>
+            <translation>कोई पता ब्लॉक नहीं है</translation>
+        </message>
+        <message>
+            <source>Unblock</source>
+            <translation>अनब्लॉक करें</translation>
+        </message>
+        <message>
+            <source>Programs in Windows mode, and anything run as administrator, can't be listed or blocked here.</source>
+            <translation>Windows मोड के प्रोग्राम और एडमिनिस्ट्रेटर के रूप में चलने वाली चीज़ें यहाँ न दिखाई जा सकती हैं, न ब्लॉक की जा सकती हैं।</translation>
+        </message>
+        <message>
+            <source>Wild OS needs this one, so it can't be blocked.</source>
+            <translation>Wild OS को इसकी ज़रूरत है, इसलिए इसे ब्लॉक नहीं किया जा सकता।</translation>
+        </message>
+        <message>
+            <source>Blocked</source>
+            <translation>ब्लॉक किया गया</translation>
+        </message>
+        <message>
+            <source>Show all %1</source>
+            <translation>सभी %1 दिखाएँ</translation>
+        </message>
+        <message>
+            <source>Blocks apply to everyone who uses this PC, and Wild OS updates always get through. The list goes back 30 days. Turning this off deletes the list but remembers what you blocked.</source>
+            <translation>ब्लॉक इस PC का इस्तेमाल करने वाले सभी लोगों पर लागू होते हैं, और Wild OS के अपडेट हमेशा आते रहते हैं। सूची 30 दिन पुरानी तक जाती है। इसे बंद करने पर सूची मिट जाती है, लेकिन आपने जो ब्लॉक किया वह याद रहता है।</translation>
+        </message>
+    </context>
+    <context>
         <name>ArrangePage</name>
         <message>
             <source>Arrange by hand</source>
@@ -3378,6 +3535,37 @@
         <message>
             <source>In Files, right-click a file and choose Rewind, or choose Rewind on the command bar to see a folder as it was.</source>
             <translation>फ़ाइलें में किसी फ़ाइल पर राइट-क्लिक करें और रीवाइंड चुनें, या किसी फ़ोल्डर को पहले जैसा देखने के लिए कमांड बार पर रीवाइंड चुनें।</translation>
+        </message>
+    </context>
+    <context>
+        <name>BlockAddressDialog</name>
+        <message>
+            <source>Block an address</source>
+            <translation>कोई पता ब्लॉक करें</translation>
+        </message>
+        <message>
+            <source>No app will be able to reach it, or anything under it. Blocking example.com also blocks news.example.com.</source>
+            <translation>कोई भी ऐप उस तक या उसके अंदर की किसी चीज़ तक नहीं पहुँच पाएगा। example.com को ब्लॉक करने पर news.example.com भी ब्लॉक हो जाता है।</translation>
+        </message>
+        <message>
+            <source>Address</source>
+            <translation>पता</translation>
+        </message>
+        <message>
+            <source>That isn't an address yet. It looks like example.com or 203.0.113.7.</source>
+            <translation>यह अभी पता नहीं है। वह example.com या 203.0.113.7 जैसा दिखता है।</translation>
+        </message>
+        <message>
+            <source>This blocks %1.</source>
+            <translation>इससे %1 ब्लॉक होगा।</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>रद्द करें</translation>
+        </message>
+        <message>
+            <source>Block</source>
+            <translation>ब्लॉक करें</translation>
         </message>
     </context>
     <context>
@@ -14286,6 +14474,14 @@
             <source>Share this PC's internet over Wi-Fi</source>
             <translation>इस PC का इंटरनेट Wi-Fi से साझा करें</translation>
         </message>
+        <message>
+            <source>Apps online</source>
+            <translation>ऑनलाइन ऐप्स</translation>
+        </message>
+        <message>
+            <source>See which apps go online, and block the ones that shouldn't</source>
+            <translation>देखें कि कौन से ऐप्स ऑनलाइन जाते हैं, और जिन्हें नहीं जाना चाहिए उन्हें ब्लॉक करें</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -16561,6 +16757,14 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>स्क्रीन कब लॉक होती है और आपका पासवर्ड माँगती है</translation>
+        </message>
+        <message>
+            <source>Apps online</source>
+            <translation>ऑनलाइन ऐप्स</translation>
+        </message>
+        <message>
+            <source>See which apps go online, and block the ones that shouldn't</source>
+            <translation>देखें कि कौन से ऐप्स ऑनलाइन जाते हैं, और जिन्हें नहीं जाना चाहिए उन्हें ब्लॉक करें</translation>
         </message>
     </context>
     <context>

@@ -2822,6 +2822,163 @@
         </message>
     </context>
     <context>
+        <name>AppsOnline</name>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>Något gick fel. Inget har ändrats.</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppsOnlineDialog</name>
+        <message>
+            <source>Where it has been online in the last 30 days. Blocking an address blocks it for every app.</source>
+            <translation>Var den har varit online de senaste 30 dagarna. Om du blockerar en adress gäller det för alla appar.</translation>
+        </message>
+        <message>
+            <source>Block</source>
+            <translation>Blockera</translation>
+        </message>
+        <message>
+            <source>Blocked</source>
+            <translation>Blockerad</translation>
+        </message>
+        <message>
+            <source>Show all %1</source>
+            <translation>Visa alla %1</translation>
+        </message>
+        <message>
+            <source>Some are only numbers, because the app didn't look up a name in a way that can be seen.</source>
+            <translation>Vissa är bara siffror, eftersom appen inte slog upp ett namn på ett synligt sätt.</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Stäng</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppsOnlinePage</name>
+        <message>
+            <source>Blocked. Last tried to go online %1.</source>
+            <translation>Blockerad. Försökte senast gå online %1.</translation>
+        </message>
+        <message>
+            <source>Only tried addresses you've blocked, %1.</source>
+            <translation>Försökte bara nå adresser som du har blockerat, %1.</translation>
+        </message>
+        <message>
+            <source>Last online %1</source>
+            <translation>Senast online %1</translation>
+        </message>
+        <message>
+            <source>Downloading</source>
+            <translation>Hämtar</translation>
+        </message>
+        <message>
+            <source>Installing</source>
+            <translation>Installerar</translation>
+        </message>
+        <message>
+            <source>Turning it on…</source>
+            <translation>Aktiverar det…</translation>
+        </message>
+        <message>
+            <source>Turning it off…</source>
+            <translation>Stänger av det…</translation>
+        </message>
+        <message>
+            <source>Turn it on to see which apps go online and block the ones that shouldn't. It downloads a small free tool called OpenSnitch.</source>
+            <translation>Slå på det för att se vilka appar som går online och blockera dem som inte borde. Ett litet gratisverktyg som heter OpenSnitch hämtas.</translation>
+        </message>
+        <message>
+            <source>Apps go online as normal, and nothing below is blocked until it starts again. If this stays here, turn it off and on.</source>
+            <translation>Appar går online som vanligt och inget nedan blockeras förrän det startar igen. Om det här står kvar, stäng av det och slå på det igen.</translation>
+        </message>
+        <message>
+            <source>Every app can go online unless you block it below. Only you and an administrator can see your list.</source>
+            <translation>Alla appar kan gå online om du inte blockerar dem nedan. Bara du och en administratör kan se din lista.</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Inget har ändrats</translation>
+        </message>
+        <message>
+            <source>Apps online is off</source>
+            <translation>Appar online är av</translation>
+        </message>
+        <message>
+            <source>Apps online is on</source>
+            <translation>Appar online är på</translation>
+        </message>
+        <message>
+            <source>Apps online isn't running</source>
+            <translation>Appar online körs inte</translation>
+        </message>
+        <message>
+            <source>Apps online</source>
+            <translation>Appar online</translation>
+        </message>
+        <message>
+            <source>Apps that have been online</source>
+            <translation>Appar som har varit online</translation>
+        </message>
+        <message>
+            <source>Clear the list</source>
+            <translation>Rensa listan</translation>
+        </message>
+        <message>
+            <source>No app has been online yet</source>
+            <translation>Ingen app har varit online än</translation>
+        </message>
+        <message>
+            <source>They appear here a few seconds after they connect.</source>
+            <translation>De visas här några sekunder efter att de har anslutit.</translation>
+        </message>
+        <message>
+            <source>Details</source>
+            <translation>Information</translation>
+        </message>
+        <message>
+            <source>Details of %1</source>
+            <translation>Detaljer för %1</translation>
+        </message>
+        <message>
+            <source>Blocked for every app</source>
+            <translation>Blockerade för alla appar</translation>
+        </message>
+        <message>
+            <source>Block an address</source>
+            <translation>Blockera en adress</translation>
+        </message>
+        <message>
+            <source>No addresses are blocked</source>
+            <translation>Inga adresser är blockerade</translation>
+        </message>
+        <message>
+            <source>Unblock</source>
+            <translation>Avblockera</translation>
+        </message>
+        <message>
+            <source>Programs in Windows mode, and anything run as administrator, can't be listed or blocked here.</source>
+            <translation>Program i Windows-läge och allt som körs som administratör kan inte visas eller blockeras här.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs this one, so it can't be blocked.</source>
+            <translation>Wild OS behöver den här, så den kan inte blockeras.</translation>
+        </message>
+        <message>
+            <source>Blocked</source>
+            <translation>Blockerad</translation>
+        </message>
+        <message>
+            <source>Show all %1</source>
+            <translation>Visa alla %1</translation>
+        </message>
+        <message>
+            <source>Blocks apply to everyone who uses this PC, and Wild OS updates always get through. The list goes back 30 days. Turning this off deletes the list but remembers what you blocked.</source>
+            <translation>Blockeringar gäller för alla som använder den här datorn, och Wild OS-uppdateringar kommer alltid igenom. Listan går 30 dagar bakåt. När du stänger av det raderas listan, men det du har blockerat blir ihågkommet.</translation>
+        </message>
+    </context>
+    <context>
         <name>ArrangePage</name>
         <message>
             <source>Arrange by hand</source>
@@ -3378,6 +3535,37 @@
         <message>
             <source>In Files, right-click a file and choose Rewind, or choose Rewind on the command bar to see a folder as it was.</source>
             <translation>Högerklicka på en fil i Filer och välj Återspolning, eller välj Återspolning i kommandofältet för att se en mapp som den var.</translation>
+        </message>
+    </context>
+    <context>
+        <name>BlockAddressDialog</name>
+        <message>
+            <source>Block an address</source>
+            <translation>Blockera en adress</translation>
+        </message>
+        <message>
+            <source>No app will be able to reach it, or anything under it. Blocking example.com also blocks news.example.com.</source>
+            <translation>Ingen app kommer att kunna nå den eller något under den. Om du blockerar example.com blockeras även news.example.com.</translation>
+        </message>
+        <message>
+            <source>Address</source>
+            <translation>Adress</translation>
+        </message>
+        <message>
+            <source>That isn't an address yet. It looks like example.com or 203.0.113.7.</source>
+            <translation>Det är inte en adress än. Den ser ut som example.com eller 203.0.113.7.</translation>
+        </message>
+        <message>
+            <source>This blocks %1.</source>
+            <translation>Det här blockerar %1.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Avbryt</translation>
+        </message>
+        <message>
+            <source>Block</source>
+            <translation>Blockera</translation>
         </message>
     </context>
     <context>
@@ -14286,6 +14474,14 @@
             <source>Share this PC's internet over Wi-Fi</source>
             <translation>Dela datorns internet via Wi-Fi</translation>
         </message>
+        <message>
+            <source>Apps online</source>
+            <translation>Appar online</translation>
+        </message>
+        <message>
+            <source>See which apps go online, and block the ones that shouldn't</source>
+            <translation>Se vilka appar som går online och blockera dem som inte borde</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -16561,6 +16757,14 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>När skärmen låses och ber om ditt lösenord</translation>
+        </message>
+        <message>
+            <source>Apps online</source>
+            <translation>Appar online</translation>
+        </message>
+        <message>
+            <source>See which apps go online, and block the ones that shouldn't</source>
+            <translation>Se vilka appar som går online och blockera dem som inte borde</translation>
         </message>
     </context>
     <context>

@@ -2822,6 +2822,163 @@
         </message>
     </context>
     <context>
+        <name>AppsOnline</name>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>Un problème est survenu. Rien n'a été modifié.</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppsOnlineDialog</name>
+        <message>
+            <source>Where it has been online in the last 30 days. Blocking an address blocks it for every app.</source>
+            <translation>Où elle s'est connectée ces 30 derniers jours. Bloquer une adresse la bloque pour toutes les applications.</translation>
+        </message>
+        <message>
+            <source>Block</source>
+            <translation>Bloquer</translation>
+        </message>
+        <message>
+            <source>Blocked</source>
+            <translation>Bloqué</translation>
+        </message>
+        <message>
+            <source>Show all %1</source>
+            <translation>Afficher les %1</translation>
+        </message>
+        <message>
+            <source>Some are only numbers, because the app didn't look up a name in a way that can be seen.</source>
+            <translation>Certaines ne sont que des chiffres, car l'application n'a pas cherché de nom d'une façon visible.</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Fermer</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppsOnlinePage</name>
+        <message>
+            <source>Blocked. Last tried to go online %1.</source>
+            <translation>Bloquée. Dernière tentative de connexion : %1.</translation>
+        </message>
+        <message>
+            <source>Only tried addresses you've blocked, %1.</source>
+            <translation>N'a essayé que des adresses que vous avez bloquées, %1.</translation>
+        </message>
+        <message>
+            <source>Last online %1</source>
+            <translation>Dernière connexion : %1</translation>
+        </message>
+        <message>
+            <source>Downloading</source>
+            <translation>Téléchargement</translation>
+        </message>
+        <message>
+            <source>Installing</source>
+            <translation>Installation</translation>
+        </message>
+        <message>
+            <source>Turning it on…</source>
+            <translation>Activation…</translation>
+        </message>
+        <message>
+            <source>Turning it off…</source>
+            <translation>Désactivation…</translation>
+        </message>
+        <message>
+            <source>Turn it on to see which apps go online and block the ones that shouldn't. It downloads a small free tool called OpenSnitch.</source>
+            <translation>Activez cette option pour voir quelles applications vont en ligne et bloquer celles qui ne devraient pas. Un petit outil gratuit appelé OpenSnitch sera téléchargé.</translation>
+        </message>
+        <message>
+            <source>Apps go online as normal, and nothing below is blocked until it starts again. If this stays here, turn it off and on.</source>
+            <translation>Les applications vont en ligne normalement et rien ci-dessous n'est bloqué jusqu'au redémarrage du service. Si ce message reste, désactivez puis réactivez l'option.</translation>
+        </message>
+        <message>
+            <source>Every app can go online unless you block it below. Only you and an administrator can see your list.</source>
+            <translation>Toutes les applications peuvent aller en ligne, sauf celles que vous bloquez ci-dessous. Seuls vous et un administrateur pouvez voir votre liste.</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Rien n'a été modifié</translation>
+        </message>
+        <message>
+            <source>Apps online is off</source>
+            <translation>Applications en ligne est désactivé</translation>
+        </message>
+        <message>
+            <source>Apps online is on</source>
+            <translation>Applications en ligne est activé</translation>
+        </message>
+        <message>
+            <source>Apps online isn't running</source>
+            <translation>Applications en ligne ne fonctionne pas</translation>
+        </message>
+        <message>
+            <source>Apps online</source>
+            <translation>Applications en ligne</translation>
+        </message>
+        <message>
+            <source>Apps that have been online</source>
+            <translation>Applications qui sont allées en ligne</translation>
+        </message>
+        <message>
+            <source>Clear the list</source>
+            <translation>Effacer la liste</translation>
+        </message>
+        <message>
+            <source>No app has been online yet</source>
+            <translation>Aucune application n'est encore allée en ligne</translation>
+        </message>
+        <message>
+            <source>They appear here a few seconds after they connect.</source>
+            <translation>Elles apparaissent ici quelques secondes après s'être connectées.</translation>
+        </message>
+        <message>
+            <source>Details</source>
+            <translation>Détails</translation>
+        </message>
+        <message>
+            <source>Details of %1</source>
+            <translation>Détails de %1</translation>
+        </message>
+        <message>
+            <source>Blocked for every app</source>
+            <translation>Bloquées pour toutes les applications</translation>
+        </message>
+        <message>
+            <source>Block an address</source>
+            <translation>Bloquer une adresse</translation>
+        </message>
+        <message>
+            <source>No addresses are blocked</source>
+            <translation>Aucune adresse n'est bloquée</translation>
+        </message>
+        <message>
+            <source>Unblock</source>
+            <translation>Débloquer</translation>
+        </message>
+        <message>
+            <source>Programs in Windows mode, and anything run as administrator, can't be listed or blocked here.</source>
+            <translation>Les programmes en mode Windows et tout ce qui est lancé en tant qu'administrateur ne peuvent être ni listés ni bloqués ici.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs this one, so it can't be blocked.</source>
+            <translation>Wild OS en a besoin, elle ne peut donc pas être bloquée.</translation>
+        </message>
+        <message>
+            <source>Blocked</source>
+            <translation>Bloqué</translation>
+        </message>
+        <message>
+            <source>Show all %1</source>
+            <translation>Afficher les %1</translation>
+        </message>
+        <message>
+            <source>Blocks apply to everyone who uses this PC, and Wild OS updates always get through. The list goes back 30 days. Turning this off deletes the list but remembers what you blocked.</source>
+            <translation>Les blocages s'appliquent à toutes les personnes qui utilisent ce PC, et les mises à jour de Wild OS passent toujours. La liste remonte à 30 jours. Désactiver l'option supprime la liste, mais garde en mémoire ce que vous avez bloqué.</translation>
+        </message>
+    </context>
+    <context>
         <name>ArrangePage</name>
         <message>
             <source>Arrange by hand</source>
@@ -3378,6 +3535,37 @@
         <message>
             <source>In Files, right-click a file and choose Rewind, or choose Rewind on the command bar to see a folder as it was.</source>
             <translation>Dans Fichiers, faites un clic droit sur un fichier et choisissez Retour arrière, ou choisissez Retour arrière dans la barre de commandes pour voir un dossier tel qu'il était.</translation>
+        </message>
+    </context>
+    <context>
+        <name>BlockAddressDialog</name>
+        <message>
+            <source>Block an address</source>
+            <translation>Bloquer une adresse</translation>
+        </message>
+        <message>
+            <source>No app will be able to reach it, or anything under it. Blocking example.com also blocks news.example.com.</source>
+            <translation>Aucune application ne pourra l'atteindre, ni ce qui en dépend. Bloquer example.com bloque aussi news.example.com.</translation>
+        </message>
+        <message>
+            <source>Address</source>
+            <translation>Adresse</translation>
+        </message>
+        <message>
+            <source>That isn't an address yet. It looks like example.com or 203.0.113.7.</source>
+            <translation>Ce n'est pas encore une adresse. Elle ressemble à example.com ou 203.0.113.7.</translation>
+        </message>
+        <message>
+            <source>This blocks %1.</source>
+            <translation>Cela bloque %1.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Annuler</translation>
+        </message>
+        <message>
+            <source>Block</source>
+            <translation>Bloquer</translation>
         </message>
     </context>
     <context>
@@ -14286,6 +14474,14 @@
             <source>Share this PC's internet over Wi-Fi</source>
             <translation>Partager la connexion Internet de ce PC en Wi-Fi</translation>
         </message>
+        <message>
+            <source>Apps online</source>
+            <translation>Applications en ligne</translation>
+        </message>
+        <message>
+            <source>See which apps go online, and block the ones that shouldn't</source>
+            <translation>Voyez quelles applications vont en ligne et bloquez celles qui ne devraient pas</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -16561,6 +16757,14 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>Quand l'écran se verrouille et demande votre mot de passe</translation>
+        </message>
+        <message>
+            <source>Apps online</source>
+            <translation>Applications en ligne</translation>
+        </message>
+        <message>
+            <source>See which apps go online, and block the ones that shouldn't</source>
+            <translation>Voyez quelles applications vont en ligne et bloquez celles qui ne devraient pas</translation>
         </message>
     </context>
     <context>

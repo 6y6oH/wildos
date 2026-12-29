@@ -2820,6 +2820,163 @@
         </message>
     </context>
     <context>
+        <name>AppsOnline</name>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>Bir şeyler ters gitti. Hiçbir şey değiştirilmedi.</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppsOnlineDialog</name>
+        <message>
+            <source>Where it has been online in the last 30 days. Blocking an address blocks it for every app.</source>
+            <translation>Son 30 günde bağlandığı yerler. Bir adresi engellemek onu tüm uygulamalar için engeller.</translation>
+        </message>
+        <message>
+            <source>Block</source>
+            <translation>Engelle</translation>
+        </message>
+        <message>
+            <source>Blocked</source>
+            <translation>Engellendi</translation>
+        </message>
+        <message>
+            <source>Show all %1</source>
+            <translation>Tümünü göster (%1)</translation>
+        </message>
+        <message>
+            <source>Some are only numbers, because the app didn't look up a name in a way that can be seen.</source>
+            <translation>Bazıları yalnızca sayıdır, çünkü uygulama adı görülebilecek bir şekilde aramadı.</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Kapat</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppsOnlinePage</name>
+        <message>
+            <source>Blocked. Last tried to go online %1.</source>
+            <translation>Engellendi. Son bağlanma denemesi: %1.</translation>
+        </message>
+        <message>
+            <source>Only tried addresses you've blocked, %1.</source>
+            <translation>Yalnızca engellediğiniz adresleri denedi, %1.</translation>
+        </message>
+        <message>
+            <source>Last online %1</source>
+            <translation>Son çevrimiçi: %1</translation>
+        </message>
+        <message>
+            <source>Downloading</source>
+            <translation>İndiriliyor</translation>
+        </message>
+        <message>
+            <source>Installing</source>
+            <translation>Yükleniyor</translation>
+        </message>
+        <message>
+            <source>Turning it on…</source>
+            <translation>Açılıyor…</translation>
+        </message>
+        <message>
+            <source>Turning it off…</source>
+            <translation>Kapatılıyor…</translation>
+        </message>
+        <message>
+            <source>Turn it on to see which apps go online and block the ones that shouldn't. It downloads a small free tool called OpenSnitch.</source>
+            <translation>Hangi uygulamaların çevrimiçi olduğunu görmek ve olmaması gerekenleri engellemek için açın. OpenSnitch adlı küçük, ücretsiz bir araç indirir.</translation>
+        </message>
+        <message>
+            <source>Apps go online as normal, and nothing below is blocked until it starts again. If this stays here, turn it off and on.</source>
+            <translation>Uygulamalar her zamanki gibi çevrimiçi olur ve yeniden başlayana kadar aşağıdaki hiçbir şey engellenmez. Bu yazı burada kalırsa kapatıp açın.</translation>
+        </message>
+        <message>
+            <source>Every app can go online unless you block it below. Only you and an administrator can see your list.</source>
+            <translation>Aşağıda engellemediğiniz sürece her uygulama çevrimiçi olabilir. Listenizi yalnızca siz ve bir yönetici görebilir.</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Hiçbir şey değiştirilmedi</translation>
+        </message>
+        <message>
+            <source>Apps online is off</source>
+            <translation>Çevrimiçi uygulamalar kapalı</translation>
+        </message>
+        <message>
+            <source>Apps online is on</source>
+            <translation>Çevrimiçi uygulamalar açık</translation>
+        </message>
+        <message>
+            <source>Apps online isn't running</source>
+            <translation>Çevrimiçi uygulamalar çalışmıyor</translation>
+        </message>
+        <message>
+            <source>Apps online</source>
+            <translation>Çevrimiçi uygulamalar</translation>
+        </message>
+        <message>
+            <source>Apps that have been online</source>
+            <translation>Çevrimiçi olmuş uygulamalar</translation>
+        </message>
+        <message>
+            <source>Clear the list</source>
+            <translation>Listeyi temizle</translation>
+        </message>
+        <message>
+            <source>No app has been online yet</source>
+            <translation>Henüz hiçbir uygulama çevrimiçi olmadı</translation>
+        </message>
+        <message>
+            <source>They appear here a few seconds after they connect.</source>
+            <translation>Bağlandıktan birkaç saniye sonra burada görünürler.</translation>
+        </message>
+        <message>
+            <source>Details</source>
+            <translation>Ayrıntılar</translation>
+        </message>
+        <message>
+            <source>Details of %1</source>
+            <translation>%1 ayrıntıları</translation>
+        </message>
+        <message>
+            <source>Blocked for every app</source>
+            <translation>Tüm uygulamalar için engellendi</translation>
+        </message>
+        <message>
+            <source>Block an address</source>
+            <translation>Adres engelle</translation>
+        </message>
+        <message>
+            <source>No addresses are blocked</source>
+            <translation>Engellenen adres yok</translation>
+        </message>
+        <message>
+            <source>Unblock</source>
+            <translation>Engeli kaldır</translation>
+        </message>
+        <message>
+            <source>Programs in Windows mode, and anything run as administrator, can't be listed or blocked here.</source>
+            <translation>Windows modundaki programlar ve yönetici olarak çalıştırılan her şey burada listelenemez veya engellenemez.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs this one, so it can't be blocked.</source>
+            <translation>Wild OS buna ihtiyaç duyuyor, bu yüzden engellenemez.</translation>
+        </message>
+        <message>
+            <source>Blocked</source>
+            <translation>Engellendi</translation>
+        </message>
+        <message>
+            <source>Show all %1</source>
+            <translation>Tümünü göster (%1)</translation>
+        </message>
+        <message>
+            <source>Blocks apply to everyone who uses this PC, and Wild OS updates always get through. The list goes back 30 days. Turning this off deletes the list but remembers what you blocked.</source>
+            <translation>Engeller bu bilgisayarı kullanan herkes için geçerlidir ve Wild OS güncellemeleri her zaman geçer. Liste 30 gün geriye gider. Kapatmak listeyi siler ama engellediklerinizi hatırlar.</translation>
+        </message>
+    </context>
+    <context>
         <name>ArrangePage</name>
         <message>
             <source>Arrange by hand</source>
@@ -3376,6 +3533,37 @@
         <message>
             <source>In Files, right-click a file and choose Rewind, or choose Rewind on the command bar to see a folder as it was.</source>
             <translation>Dosyalar'da bir dosyaya sağ tıklayıp Geri Sarma'yı seçin ya da bir klasörün eski halini görmek için komut çubuğunda Geri Sarma'yı seçin.</translation>
+        </message>
+    </context>
+    <context>
+        <name>BlockAddressDialog</name>
+        <message>
+            <source>Block an address</source>
+            <translation>Adres engelle</translation>
+        </message>
+        <message>
+            <source>No app will be able to reach it, or anything under it. Blocking example.com also blocks news.example.com.</source>
+            <translation>Hiçbir uygulama ona veya altındaki hiçbir şeye ulaşamaz. example.com adresini engellemek news.example.com adresini de engeller.</translation>
+        </message>
+        <message>
+            <source>Address</source>
+            <translation>Adres</translation>
+        </message>
+        <message>
+            <source>That isn't an address yet. It looks like example.com or 203.0.113.7.</source>
+            <translation>Bu henüz bir adres değil. example.com veya 203.0.113.7 gibi görünür.</translation>
+        </message>
+        <message>
+            <source>This blocks %1.</source>
+            <translation>Bu, %1 adresini engeller.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>İptal</translation>
+        </message>
+        <message>
+            <source>Block</source>
+            <translation>Engelle</translation>
         </message>
     </context>
     <context>
@@ -14278,6 +14466,14 @@
             <source>Share this PC's internet over Wi-Fi</source>
             <translation>Bu bilgisayarın internetini Wi-Fi üzerinden paylaşın</translation>
         </message>
+        <message>
+            <source>Apps online</source>
+            <translation>Çevrimiçi uygulamalar</translation>
+        </message>
+        <message>
+            <source>See which apps go online, and block the ones that shouldn't</source>
+            <translation>Hangi uygulamaların çevrimiçi olduğunu görün ve olmaması gerekenleri engelleyin</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -16547,6 +16743,14 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>Ekranın ne zaman kilitlenip parolanızı soracağı</translation>
+        </message>
+        <message>
+            <source>Apps online</source>
+            <translation>Çevrimiçi uygulamalar</translation>
+        </message>
+        <message>
+            <source>See which apps go online, and block the ones that shouldn't</source>
+            <translation>Hangi uygulamaların çevrimiçi olduğunu görün ve olmaması gerekenleri engelleyin</translation>
         </message>
     </context>
     <context>

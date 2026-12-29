@@ -2822,6 +2822,163 @@
         </message>
     </context>
     <context>
+        <name>AppsOnline</name>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>কিছু ভুল হয়েছে। কিছুই বদলানো হয়নি।</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppsOnlineDialog</name>
+        <message>
+            <source>Where it has been online in the last 30 days. Blocking an address blocks it for every app.</source>
+            <translation>গত ৩০ দিনে এটি কোথায় অনলাইনে ছিল। কোনো ঠিকানা ব্লক করলে তা সব অ্যাপের জন্য ব্লক হয়।</translation>
+        </message>
+        <message>
+            <source>Block</source>
+            <translation>ব্লক করুন</translation>
+        </message>
+        <message>
+            <source>Blocked</source>
+            <translation>আটকানো</translation>
+        </message>
+        <message>
+            <source>Show all %1</source>
+            <translation>সব %1টি দেখান</translation>
+        </message>
+        <message>
+            <source>Some are only numbers, because the app didn't look up a name in a way that can be seen.</source>
+            <translation>কিছু শুধু সংখ্যা, কারণ অ্যাপটি দেখা যায় এমনভাবে নাম খোঁজেনি।</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>বন্ধ করুন</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppsOnlinePage</name>
+        <message>
+            <source>Blocked. Last tried to go online %1.</source>
+            <translation>আটকানো। শেষবার অনলাইনে যাওয়ার চেষ্টা: %1.</translation>
+        </message>
+        <message>
+            <source>Only tried addresses you've blocked, %1.</source>
+            <translation>শুধু আপনার ব্লক করা ঠিকানায় চেষ্টা করেছে, %1.</translation>
+        </message>
+        <message>
+            <source>Last online %1</source>
+            <translation>শেষবার অনলাইনে: %1</translation>
+        </message>
+        <message>
+            <source>Downloading</source>
+            <translation>ডাউনলোড হচ্ছে</translation>
+        </message>
+        <message>
+            <source>Installing</source>
+            <translation>ইনস্টল হচ্ছে</translation>
+        </message>
+        <message>
+            <source>Turning it on…</source>
+            <translation>চালু করা হচ্ছে…</translation>
+        </message>
+        <message>
+            <source>Turning it off…</source>
+            <translation>বন্ধ করা হচ্ছে…</translation>
+        </message>
+        <message>
+            <source>Turn it on to see which apps go online and block the ones that shouldn't. It downloads a small free tool called OpenSnitch.</source>
+            <translation>কোন অ্যাপ অনলাইনে যায় তা দেখতে এবং যেগুলোর যাওয়া উচিত নয় সেগুলো ব্লক করতে এটি চালু করুন। OpenSnitch নামের একটি ছোট বিনামূল্যের টুল ডাউনলোড হবে।</translation>
+        </message>
+        <message>
+            <source>Apps go online as normal, and nothing below is blocked until it starts again. If this stays here, turn it off and on.</source>
+            <translation>অ্যাপগুলো স্বাভাবিকভাবে অনলাইনে যায়, আর এটি আবার চালু না হওয়া পর্যন্ত নিচের কিছুই ব্লক হয় না। বার্তাটি থেকে গেলে এটি বন্ধ করে আবার চালু করুন।</translation>
+        </message>
+        <message>
+            <source>Every app can go online unless you block it below. Only you and an administrator can see your list.</source>
+            <translation>নিচে ব্লক না করলে প্রতিটি অ্যাপ অনলাইনে যেতে পারে। আপনার তালিকা শুধু আপনি ও একজন প্রশাসক দেখতে পারেন।</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>কিছুই বদলানো হয়নি</translation>
+        </message>
+        <message>
+            <source>Apps online is off</source>
+            <translation>অনলাইন অ্যাপ বন্ধ আছে</translation>
+        </message>
+        <message>
+            <source>Apps online is on</source>
+            <translation>অনলাইন অ্যাপ চালু আছে</translation>
+        </message>
+        <message>
+            <source>Apps online isn't running</source>
+            <translation>অনলাইন অ্যাপ চলছে না</translation>
+        </message>
+        <message>
+            <source>Apps online</source>
+            <translation>অনলাইন অ্যাপ</translation>
+        </message>
+        <message>
+            <source>Apps that have been online</source>
+            <translation>যেসব অ্যাপ অনলাইনে গেছে</translation>
+        </message>
+        <message>
+            <source>Clear the list</source>
+            <translation>তালিকা মুছুন</translation>
+        </message>
+        <message>
+            <source>No app has been online yet</source>
+            <translation>এখনো কোনো অ্যাপ অনলাইনে যায়নি</translation>
+        </message>
+        <message>
+            <source>They appear here a few seconds after they connect.</source>
+            <translation>সংযোগের কয়েক সেকেন্ড পরে সেগুলো এখানে দেখা যায়।</translation>
+        </message>
+        <message>
+            <source>Details</source>
+            <translation>বিবরণ</translation>
+        </message>
+        <message>
+            <source>Details of %1</source>
+            <translation>%1-এর বিবরণ</translation>
+        </message>
+        <message>
+            <source>Blocked for every app</source>
+            <translation>সব অ্যাপের জন্য আটকানো</translation>
+        </message>
+        <message>
+            <source>Block an address</source>
+            <translation>একটি ঠিকানা ব্লক করুন</translation>
+        </message>
+        <message>
+            <source>No addresses are blocked</source>
+            <translation>কোনো ঠিকানা ব্লক করা নেই</translation>
+        </message>
+        <message>
+            <source>Unblock</source>
+            <translation>আনব্লক করুন</translation>
+        </message>
+        <message>
+            <source>Programs in Windows mode, and anything run as administrator, can't be listed or blocked here.</source>
+            <translation>Windows মোডের প্রোগ্রাম এবং প্রশাসক হিসেবে চালানো কিছুই এখানে দেখানো বা ব্লক করা যায় না।</translation>
+        </message>
+        <message>
+            <source>Wild OS needs this one, so it can't be blocked.</source>
+            <translation>Wild OS-এর এটি দরকার, তাই এটি ব্লক করা যায় না।</translation>
+        </message>
+        <message>
+            <source>Blocked</source>
+            <translation>আটকানো</translation>
+        </message>
+        <message>
+            <source>Show all %1</source>
+            <translation>সব %1টি দেখান</translation>
+        </message>
+        <message>
+            <source>Blocks apply to everyone who uses this PC, and Wild OS updates always get through. The list goes back 30 days. Turning this off deletes the list but remembers what you blocked.</source>
+            <translation>ব্লক এই পিসির সব ব্যবহারকারীর জন্য প্রযোজ্য, আর Wild OS-এর আপডেট সবসময় আসে। তালিকাটি ৩০ দিন পর্যন্ত রাখে। এটি বন্ধ করলে তালিকা মুছে যায়, তবে আপনি কী ব্লক করেছেন তা মনে থাকে।</translation>
+        </message>
+    </context>
+    <context>
         <name>ArrangePage</name>
         <message>
             <source>Arrange by hand</source>
@@ -3378,6 +3535,37 @@
         <message>
             <source>In Files, right-click a file and choose Rewind, or choose Rewind on the command bar to see a folder as it was.</source>
             <translation>ফাইলে কোনো ফাইলে রাইট-ক্লিক করে ফিরে দেখা বেছে নিন, অথবা কোনো ফোল্ডার আগে কেমন ছিল দেখতে কমান্ড বারে ফিরে দেখা বেছে নিন।</translation>
+        </message>
+    </context>
+    <context>
+        <name>BlockAddressDialog</name>
+        <message>
+            <source>Block an address</source>
+            <translation>একটি ঠিকানা ব্লক করুন</translation>
+        </message>
+        <message>
+            <source>No app will be able to reach it, or anything under it. Blocking example.com also blocks news.example.com.</source>
+            <translation>কোনো অ্যাপ এটিতে বা এর অধীনের কিছুতে পৌঁছাতে পারবে না। example.com ব্লক করলে news.example.com-ও ব্লক হয়।</translation>
+        </message>
+        <message>
+            <source>Address</source>
+            <translation>ঠিকানা</translation>
+        </message>
+        <message>
+            <source>That isn't an address yet. It looks like example.com or 203.0.113.7.</source>
+            <translation>এটি এখনো ঠিকানা নয়। এটি example.com বা 203.0.113.7-এর মতো দেখায়।</translation>
+        </message>
+        <message>
+            <source>This blocks %1.</source>
+            <translation>এটি %1 ব্লক করে।</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>বাতিল</translation>
+        </message>
+        <message>
+            <source>Block</source>
+            <translation>ব্লক করুন</translation>
         </message>
     </context>
     <context>
@@ -14286,6 +14474,14 @@
             <source>Share this PC's internet over Wi-Fi</source>
             <translation>Wi-Fi দিয়ে এই পিসির ইন্টারনেট শেয়ার করুন</translation>
         </message>
+        <message>
+            <source>Apps online</source>
+            <translation>অনলাইন অ্যাপ</translation>
+        </message>
+        <message>
+            <source>See which apps go online, and block the ones that shouldn't</source>
+            <translation>কোন অ্যাপ অনলাইনে যায় দেখুন, আর যেগুলোর যাওয়া উচিত নয় সেগুলো ব্লক করুন</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -16561,6 +16757,14 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>কখন স্ক্রিন লক হয়ে আপনার পাসওয়ার্ড চায়</translation>
+        </message>
+        <message>
+            <source>Apps online</source>
+            <translation>অনলাইন অ্যাপ</translation>
+        </message>
+        <message>
+            <source>See which apps go online, and block the ones that shouldn't</source>
+            <translation>কোন অ্যাপ অনলাইনে যায় দেখুন, আর যেগুলোর যাওয়া উচিত নয় সেগুলো ব্লক করুন</translation>
         </message>
     </context>
     <context>

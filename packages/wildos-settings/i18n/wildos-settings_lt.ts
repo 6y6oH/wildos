@@ -2824,6 +2824,163 @@
         </message>
     </context>
     <context>
+        <name>AppsOnline</name>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>Kažkas nepavyko. Niekas nepakeista.</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppsOnlineDialog</name>
+        <message>
+            <source>Where it has been online in the last 30 days. Blocking an address blocks it for every app.</source>
+            <translation>Kur ji jungėsi per pastarąsias 30 dienų. Užblokavus adresą, jis blokuojamas visoms programoms.</translation>
+        </message>
+        <message>
+            <source>Block</source>
+            <translation>Blokuoti</translation>
+        </message>
+        <message>
+            <source>Blocked</source>
+            <translation>Užblokuota</translation>
+        </message>
+        <message>
+            <source>Show all %1</source>
+            <translation>Rodyti visus (%1)</translation>
+        </message>
+        <message>
+            <source>Some are only numbers, because the app didn't look up a name in a way that can be seen.</source>
+            <translation>Kai kurie yra tik skaičiai, nes programa neieškojo pavadinimo matomu būdu.</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Uždaryti</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppsOnlinePage</name>
+        <message>
+            <source>Blocked. Last tried to go online %1.</source>
+            <translation>Užblokuota. Paskutinį kartą bandė jungtis %1.</translation>
+        </message>
+        <message>
+            <source>Only tried addresses you've blocked, %1.</source>
+            <translation>Bandė tik jūsų užblokuotus adresus, %1.</translation>
+        </message>
+        <message>
+            <source>Last online %1</source>
+            <translation>Paskutinį kartą prisijungė %1</translation>
+        </message>
+        <message>
+            <source>Downloading</source>
+            <translation>Atsisiunčiama</translation>
+        </message>
+        <message>
+            <source>Installing</source>
+            <translation>Diegiama</translation>
+        </message>
+        <message>
+            <source>Turning it on…</source>
+            <translation>Įjungiama…</translation>
+        </message>
+        <message>
+            <source>Turning it off…</source>
+            <translation>Išjungiama…</translation>
+        </message>
+        <message>
+            <source>Turn it on to see which apps go online and block the ones that shouldn't. It downloads a small free tool called OpenSnitch.</source>
+            <translation>Įjunkite, kad matytumėte, kurios programos jungiasi prie interneto, ir užblokuotumėte tas, kurios neturėtų. Bus atsisiųstas nedidelis nemokamas įrankis „OpenSnitch“.</translation>
+        </message>
+        <message>
+            <source>Apps go online as normal, and nothing below is blocked until it starts again. If this stays here, turn it off and on.</source>
+            <translation>Programos jungiasi kaip įprasta, ir niekas toliau neblokuojama, kol tai vėl nepasileis. Jei šis pranešimas nedingsta, išjunkite ir vėl įjunkite.</translation>
+        </message>
+        <message>
+            <source>Every app can go online unless you block it below. Only you and an administrator can see your list.</source>
+            <translation>Kiekviena programa gali jungtis prie interneto, jei jos toliau neužblokuosite. Jūsų sąrašą matote tik jūs ir administratorius.</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Niekas nepakeista</translation>
+        </message>
+        <message>
+            <source>Apps online is off</source>
+            <translation>Programos internete išjungta</translation>
+        </message>
+        <message>
+            <source>Apps online is on</source>
+            <translation>Programos internete įjungta</translation>
+        </message>
+        <message>
+            <source>Apps online isn't running</source>
+            <translation>Programos internete neveikia</translation>
+        </message>
+        <message>
+            <source>Apps online</source>
+            <translation>Programos internete</translation>
+        </message>
+        <message>
+            <source>Apps that have been online</source>
+            <translation>Programos, kurios jungėsi prie interneto</translation>
+        </message>
+        <message>
+            <source>Clear the list</source>
+            <translation>Išvalyti sąrašą</translation>
+        </message>
+        <message>
+            <source>No app has been online yet</source>
+            <translation>Dar nė viena programa nesijungė</translation>
+        </message>
+        <message>
+            <source>They appear here a few seconds after they connect.</source>
+            <translation>Jos čia pasirodo po kelių sekundžių, kai prisijungia.</translation>
+        </message>
+        <message>
+            <source>Details</source>
+            <translation>Išsamiau</translation>
+        </message>
+        <message>
+            <source>Details of %1</source>
+            <translation>Išsami informacija: %1</translation>
+        </message>
+        <message>
+            <source>Blocked for every app</source>
+            <translation>Užblokuota visoms programoms</translation>
+        </message>
+        <message>
+            <source>Block an address</source>
+            <translation>Blokuoti adresą</translation>
+        </message>
+        <message>
+            <source>No addresses are blocked</source>
+            <translation>Nėra užblokuotų adresų</translation>
+        </message>
+        <message>
+            <source>Unblock</source>
+            <translation>Atblokuoti</translation>
+        </message>
+        <message>
+            <source>Programs in Windows mode, and anything run as administrator, can't be listed or blocked here.</source>
+            <translation>„Windows“ režimo programų ir visko, kas paleista administratoriaus teisėmis, čia negalima rodyti ar blokuoti.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs this one, so it can't be blocked.</source>
+            <translation>Ji reikalinga „Wild OS“, todėl jos blokuoti negalima.</translation>
+        </message>
+        <message>
+            <source>Blocked</source>
+            <translation>Užblokuota</translation>
+        </message>
+        <message>
+            <source>Show all %1</source>
+            <translation>Rodyti visus (%1)</translation>
+        </message>
+        <message>
+            <source>Blocks apply to everyone who uses this PC, and Wild OS updates always get through. The list goes back 30 days. Turning this off deletes the list but remembers what you blocked.</source>
+            <translation>Blokavimas galioja visiems, kurie naudojasi šiuo kompiuteriu, o „Wild OS“ naujinimai visada praleidžiami. Sąrašas apima 30 dienų. Išjungus sąrašas ištrinamas, bet prisimenama, ką užblokavote.</translation>
+        </message>
+    </context>
+    <context>
         <name>ArrangePage</name>
         <message>
             <source>Arrange by hand</source>
@@ -3380,6 +3537,37 @@
         <message>
             <source>In Files, right-click a file and choose Rewind, or choose Rewind on the command bar to see a folder as it was.</source>
             <translation>Failuose dešiniuoju pelės mygtuku spustelėkite failą ir pasirinkite Atsukimas arba komandų juostoje pasirinkite Atsukimas, kad pamatytumėte, koks aplankas buvo.</translation>
+        </message>
+    </context>
+    <context>
+        <name>BlockAddressDialog</name>
+        <message>
+            <source>Block an address</source>
+            <translation>Blokuoti adresą</translation>
+        </message>
+        <message>
+            <source>No app will be able to reach it, or anything under it. Blocking example.com also blocks news.example.com.</source>
+            <translation>Jokia programa negalės jo pasiekti, taip pat nieko, kas jam priklauso. Užblokavus example.com, blokuojamas ir news.example.com.</translation>
+        </message>
+        <message>
+            <source>Address</source>
+            <translation>Adresas</translation>
+        </message>
+        <message>
+            <source>That isn't an address yet. It looks like example.com or 203.0.113.7.</source>
+            <translation>Tai dar ne adresas. Jis atrodo kaip example.com arba 203.0.113.7.</translation>
+        </message>
+        <message>
+            <source>This blocks %1.</source>
+            <translation>Tai blokuoja %1.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Atšaukti</translation>
+        </message>
+        <message>
+            <source>Block</source>
+            <translation>Blokuoti</translation>
         </message>
     </context>
     <context>
@@ -14294,6 +14482,14 @@
             <source>Share this PC's internet over Wi-Fi</source>
             <translation>Bendrinti šio kompiuterio internetą per Wi-Fi</translation>
         </message>
+        <message>
+            <source>Apps online</source>
+            <translation>Programos internete</translation>
+        </message>
+        <message>
+            <source>See which apps go online, and block the ones that shouldn't</source>
+            <translation>Matykite, kurios programos jungiasi prie interneto, ir užblokuokite tas, kurios neturėtų</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -16575,6 +16771,14 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>Kada ekranas užrakinamas ir prašo slaptažodžio</translation>
+        </message>
+        <message>
+            <source>Apps online</source>
+            <translation>Programos internete</translation>
+        </message>
+        <message>
+            <source>See which apps go online, and block the ones that shouldn't</source>
+            <translation>Matykite, kurios programos jungiasi prie interneto, ir užblokuokite tas, kurios neturėtų</translation>
         </message>
     </context>
     <context>

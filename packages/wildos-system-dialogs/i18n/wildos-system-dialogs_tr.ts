@@ -1133,6 +1133,10 @@
             <source>Remove an app that stops updates?</source>
             <translation>Güncellemeleri durduran bir uygulama kaldırılsın mı?</translation>
         </message>
+        <message>
+            <source>Change which apps on this PC can go online?</source>
+            <translation>Bu bilgisayarda hangi uygulamaların çevrimiçi olabileceği değiştirilsin mi?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

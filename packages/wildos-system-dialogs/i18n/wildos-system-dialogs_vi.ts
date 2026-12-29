@@ -1133,6 +1133,10 @@
             <source>Remove an app that stops updates?</source>
             <translation>Xóa ứng dụng đang chặn các bản cập nhật?</translation>
         </message>
+        <message>
+            <source>Change which apps on this PC can go online?</source>
+            <translation>Thay đổi ứng dụng nào trên PC này được kết nối mạng?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

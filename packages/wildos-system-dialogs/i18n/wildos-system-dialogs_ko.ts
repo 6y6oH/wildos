@@ -1133,6 +1133,10 @@
             <source>Remove an app that stops updates?</source>
             <translation>업데이트를 막는 앱을 제거할까요?</translation>
         </message>
+        <message>
+            <source>Change which apps on this PC can go online?</source>
+            <translation>이 PC에서 온라인에 접속할 수 있는 앱을 변경할까요?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

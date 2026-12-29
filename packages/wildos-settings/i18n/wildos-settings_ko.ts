@@ -2820,6 +2820,163 @@
         </message>
     </context>
     <context>
+        <name>AppsOnline</name>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>문제가 발생했습니다. 변경된 내용은 없습니다.</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppsOnlineDialog</name>
+        <message>
+            <source>Where it has been online in the last 30 days. Blocking an address blocks it for every app.</source>
+            <translation>지난 30일 동안 접속한 곳입니다. 주소를 차단하면 모든 앱에서 차단됩니다.</translation>
+        </message>
+        <message>
+            <source>Block</source>
+            <translation>차단</translation>
+        </message>
+        <message>
+            <source>Blocked</source>
+            <translation>차단됨</translation>
+        </message>
+        <message>
+            <source>Show all %1</source>
+            <translation>%1개 모두 표시</translation>
+        </message>
+        <message>
+            <source>Some are only numbers, because the app didn't look up a name in a way that can be seen.</source>
+            <translation>일부는 숫자로만 표시됩니다. 앱이 이름을 확인할 수 있는 방식으로 조회하지 않았기 때문입니다.</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>닫기</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppsOnlinePage</name>
+        <message>
+            <source>Blocked. Last tried to go online %1.</source>
+            <translation>차단됨. 마지막 접속 시도: %1.</translation>
+        </message>
+        <message>
+            <source>Only tried addresses you've blocked, %1.</source>
+            <translation>차단한 주소에만 접속을 시도했습니다. %1</translation>
+        </message>
+        <message>
+            <source>Last online %1</source>
+            <translation>마지막 온라인: %1</translation>
+        </message>
+        <message>
+            <source>Downloading</source>
+            <translation>다운로드하는 중</translation>
+        </message>
+        <message>
+            <source>Installing</source>
+            <translation>설치 중</translation>
+        </message>
+        <message>
+            <source>Turning it on…</source>
+            <translation>켜는 중…</translation>
+        </message>
+        <message>
+            <source>Turning it off…</source>
+            <translation>끄는 중…</translation>
+        </message>
+        <message>
+            <source>Turn it on to see which apps go online and block the ones that shouldn't. It downloads a small free tool called OpenSnitch.</source>
+            <translation>켜면 어떤 앱이 온라인에 접속하는지 보고, 그러면 안 되는 앱을 차단할 수 있습니다. OpenSnitch라는 작은 무료 도구를 다운로드합니다.</translation>
+        </message>
+        <message>
+            <source>Apps go online as normal, and nothing below is blocked until it starts again. If this stays here, turn it off and on.</source>
+            <translation>앱은 평소처럼 온라인에 접속하며, 다시 시작될 때까지 아래 항목은 차단되지 않습니다. 이 메시지가 계속 표시되면 껐다가 다시 켜세요.</translation>
+        </message>
+        <message>
+            <source>Every app can go online unless you block it below. Only you and an administrator can see your list.</source>
+            <translation>아래에서 차단하지 않는 한 모든 앱이 온라인에 접속할 수 있습니다. 목록은 본인과 관리자만 볼 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>변경된 내용이 없습니다</translation>
+        </message>
+        <message>
+            <source>Apps online is off</source>
+            <translation>온라인 앱이 꺼져 있습니다</translation>
+        </message>
+        <message>
+            <source>Apps online is on</source>
+            <translation>온라인 앱이 켜져 있습니다</translation>
+        </message>
+        <message>
+            <source>Apps online isn't running</source>
+            <translation>온라인 앱이 실행되고 있지 않습니다</translation>
+        </message>
+        <message>
+            <source>Apps online</source>
+            <translation>온라인 앱</translation>
+        </message>
+        <message>
+            <source>Apps that have been online</source>
+            <translation>온라인에 접속한 앱</translation>
+        </message>
+        <message>
+            <source>Clear the list</source>
+            <translation>목록 지우기</translation>
+        </message>
+        <message>
+            <source>No app has been online yet</source>
+            <translation>아직 온라인에 접속한 앱이 없습니다</translation>
+        </message>
+        <message>
+            <source>They appear here a few seconds after they connect.</source>
+            <translation>접속한 지 몇 초 후 여기에 표시됩니다.</translation>
+        </message>
+        <message>
+            <source>Details</source>
+            <translation>세부 정보</translation>
+        </message>
+        <message>
+            <source>Details of %1</source>
+            <translation>%1 세부 정보</translation>
+        </message>
+        <message>
+            <source>Blocked for every app</source>
+            <translation>모든 앱에서 차단됨</translation>
+        </message>
+        <message>
+            <source>Block an address</source>
+            <translation>주소 차단</translation>
+        </message>
+        <message>
+            <source>No addresses are blocked</source>
+            <translation>차단된 주소가 없습니다</translation>
+        </message>
+        <message>
+            <source>Unblock</source>
+            <translation>차단 해제</translation>
+        </message>
+        <message>
+            <source>Programs in Windows mode, and anything run as administrator, can't be listed or blocked here.</source>
+            <translation>Windows 모드의 프로그램과 관리자 권한으로 실행한 항목은 여기에 표시하거나 차단할 수 없습니다.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs this one, so it can't be blocked.</source>
+            <translation>Wild OS에 필요하므로 차단할 수 없습니다.</translation>
+        </message>
+        <message>
+            <source>Blocked</source>
+            <translation>차단됨</translation>
+        </message>
+        <message>
+            <source>Show all %1</source>
+            <translation>%1개 모두 표시</translation>
+        </message>
+        <message>
+            <source>Blocks apply to everyone who uses this PC, and Wild OS updates always get through. The list goes back 30 days. Turning this off deletes the list but remembers what you blocked.</source>
+            <translation>차단은 이 PC를 사용하는 모든 사람에게 적용되며, Wild OS 업데이트는 항상 통과합니다. 목록은 30일간 보관됩니다. 끄면 목록은 삭제되지만 차단한 항목은 기억됩니다.</translation>
+        </message>
+    </context>
+    <context>
         <name>ArrangePage</name>
         <message>
             <source>Arrange by hand</source>
@@ -3376,6 +3533,37 @@
         <message>
             <source>In Files, right-click a file and choose Rewind, or choose Rewind on the command bar to see a folder as it was.</source>
             <translation>파일에서 파일을 마우스 오른쪽 단추로 클릭하고 되감기를 선택하거나, 명령 모음에서 되감기를 선택하면 폴더의 이전 상태를 볼 수 있습니다.</translation>
+        </message>
+    </context>
+    <context>
+        <name>BlockAddressDialog</name>
+        <message>
+            <source>Block an address</source>
+            <translation>주소 차단</translation>
+        </message>
+        <message>
+            <source>No app will be able to reach it, or anything under it. Blocking example.com also blocks news.example.com.</source>
+            <translation>어떤 앱도 이 주소와 그 하위 주소에 접속할 수 없게 됩니다. example.com을 차단하면 news.example.com도 차단됩니다.</translation>
+        </message>
+        <message>
+            <source>Address</source>
+            <translation>주소</translation>
+        </message>
+        <message>
+            <source>That isn't an address yet. It looks like example.com or 203.0.113.7.</source>
+            <translation>아직 주소가 아닙니다. example.com 또는 203.0.113.7과 같은 형식입니다.</translation>
+        </message>
+        <message>
+            <source>This blocks %1.</source>
+            <translation>%1 주소를 차단합니다.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>취소</translation>
+        </message>
+        <message>
+            <source>Block</source>
+            <translation>차단</translation>
         </message>
     </context>
     <context>
@@ -14278,6 +14466,14 @@
             <source>Share this PC's internet over Wi-Fi</source>
             <translation>이 PC의 인터넷을 Wi-Fi로 공유</translation>
         </message>
+        <message>
+            <source>Apps online</source>
+            <translation>온라인 앱</translation>
+        </message>
+        <message>
+            <source>See which apps go online, and block the ones that shouldn't</source>
+            <translation>어떤 앱이 온라인에 접속하는지 보고, 그러면 안 되는 앱을 차단하세요</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -16547,6 +16743,14 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>화면이 잠기고 암호를 요구하는 시점</translation>
+        </message>
+        <message>
+            <source>Apps online</source>
+            <translation>온라인 앱</translation>
+        </message>
+        <message>
+            <source>See which apps go online, and block the ones that shouldn't</source>
+            <translation>어떤 앱이 온라인에 접속하는지 보고, 그러면 안 되는 앱을 차단하세요</translation>
         </message>
     </context>
     <context>

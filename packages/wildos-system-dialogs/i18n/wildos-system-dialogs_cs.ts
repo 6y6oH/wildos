@@ -1135,6 +1135,10 @@
             <source>Remove an app that stops updates?</source>
             <translation>Odebrat aplikaci, která brání aktualizacím?</translation>
         </message>
+        <message>
+            <source>Change which apps on this PC can go online?</source>
+            <translation>Změnit, které aplikace na tomto počítači mohou chodit online?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

@@ -1134,6 +1134,10 @@
             <source>Remove an app that stops updates?</source>
             <translation>నవీకరణలను ఆపుతున్న యాప్‌ను తీసివేయాలా?</translation>
         </message>
+        <message>
+            <source>Change which apps on this PC can go online?</source>
+            <translation>ఈ PC లో ఏ యాప్‌లు ఆన్‌లైన్‌కు వెళ్లవచ్చో మార్చాలా?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

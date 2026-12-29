@@ -1135,6 +1135,10 @@
             <source>Remove an app that stops updates?</source>
             <translation>Eliminați o aplicație care oprește actualizările?</translation>
         </message>
+        <message>
+            <source>Change which apps on this PC can go online?</source>
+            <translation>Schimbi ce aplicații de pe acest PC se pot conecta la internet?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

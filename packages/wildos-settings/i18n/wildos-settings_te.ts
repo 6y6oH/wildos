@@ -2822,6 +2822,163 @@
         </message>
     </context>
     <context>
+        <name>AppsOnline</name>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>ఏదో తప్పు జరిగింది. ఏదీ మార్చబడలేదు.</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppsOnlineDialog</name>
+        <message>
+            <source>Where it has been online in the last 30 days. Blocking an address blocks it for every app.</source>
+            <translation>గత 30 రోజుల్లో ఇది ఎక్కడ ఆన్‌లైన్‌లో ఉంది. చిరునామాను బ్లాక్ చేస్తే అది అన్ని యాప్‌లకు బ్లాక్ అవుతుంది.</translation>
+        </message>
+        <message>
+            <source>Block</source>
+            <translation>బ్లాక్ చేయి</translation>
+        </message>
+        <message>
+            <source>Blocked</source>
+            <translation>బ్లాక్ చేయబడింది</translation>
+        </message>
+        <message>
+            <source>Show all %1</source>
+            <translation>మొత్తం %1 చూపించు</translation>
+        </message>
+        <message>
+            <source>Some are only numbers, because the app didn't look up a name in a way that can be seen.</source>
+            <translation>కొన్ని సంఖ్యలు మాత్రమే, ఎందుకంటే యాప్ పేరును కనిపించే విధంగా వెతకలేదు.</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>మూసివేయి</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppsOnlinePage</name>
+        <message>
+            <source>Blocked. Last tried to go online %1.</source>
+            <translation>బ్లాక్ చేయబడింది. చివరిసారి ఆన్‌లైన్‌కు వెళ్లే ప్రయత్నం: %1.</translation>
+        </message>
+        <message>
+            <source>Only tried addresses you've blocked, %1.</source>
+            <translation>మీరు బ్లాక్ చేసిన చిరునామాలను మాత్రమే ప్రయత్నించింది, %1.</translation>
+        </message>
+        <message>
+            <source>Last online %1</source>
+            <translation>చివరిసారి ఆన్‌లైన్: %1</translation>
+        </message>
+        <message>
+            <source>Downloading</source>
+            <translation>డౌన్‌లోడ్ చేస్తోంది</translation>
+        </message>
+        <message>
+            <source>Installing</source>
+            <translation>ఇన్‌స్టాల్ చేస్తోంది</translation>
+        </message>
+        <message>
+            <source>Turning it on…</source>
+            <translation>ఆన్ చేస్తోంది…</translation>
+        </message>
+        <message>
+            <source>Turning it off…</source>
+            <translation>ఆఫ్ చేస్తోంది…</translation>
+        </message>
+        <message>
+            <source>Turn it on to see which apps go online and block the ones that shouldn't. It downloads a small free tool called OpenSnitch.</source>
+            <translation>ఏ యాప్‌లు ఆన్‌లైన్‌కు వెళ్తున్నాయో చూడటానికి, వెళ్లకూడని వాటిని బ్లాక్ చేయడానికి దీన్ని ఆన్ చేయండి. OpenSnitch అనే చిన్న ఉచిత సాధనం డౌన్‌లోడ్ అవుతుంది.</translation>
+        </message>
+        <message>
+            <source>Apps go online as normal, and nothing below is blocked until it starts again. If this stays here, turn it off and on.</source>
+            <translation>యాప్‌లు మామూలుగా ఆన్‌లైన్‌కు వెళ్తాయి, ఇది మళ్లీ ప్రారంభమయ్యే వరకు కింద ఉన్నవేవీ బ్లాక్ కావు. ఈ సందేశం అలాగే ఉంటే, దీన్ని ఆఫ్ చేసి ఆన్ చేయండి.</translation>
+        </message>
+        <message>
+            <source>Every app can go online unless you block it below. Only you and an administrator can see your list.</source>
+            <translation>మీరు కింద బ్లాక్ చేయనంత వరకు ప్రతి యాప్ ఆన్‌లైన్‌కు వెళ్లవచ్చు. మీ జాబితాను మీరు, నిర్వాహకుడు మాత్రమే చూడగలరు.</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>ఏదీ మార్చబడలేదు</translation>
+        </message>
+        <message>
+            <source>Apps online is off</source>
+            <translation>ఆన్‌లైన్ యాప్‌లు ఆఫ్‌లో ఉంది</translation>
+        </message>
+        <message>
+            <source>Apps online is on</source>
+            <translation>ఆన్‌లైన్ యాప్‌లు ఆన్‌లో ఉంది</translation>
+        </message>
+        <message>
+            <source>Apps online isn't running</source>
+            <translation>ఆన్‌లైన్ యాప్‌లు నడవడం లేదు</translation>
+        </message>
+        <message>
+            <source>Apps online</source>
+            <translation>ఆన్‌లైన్ యాప్‌లు</translation>
+        </message>
+        <message>
+            <source>Apps that have been online</source>
+            <translation>ఆన్‌లైన్‌కు వెళ్లిన యాప్‌లు</translation>
+        </message>
+        <message>
+            <source>Clear the list</source>
+            <translation>జాబితాను క్లియర్ చేయి</translation>
+        </message>
+        <message>
+            <source>No app has been online yet</source>
+            <translation>ఇంకా ఏ యాప్ ఆన్‌లైన్‌కు వెళ్లలేదు</translation>
+        </message>
+        <message>
+            <source>They appear here a few seconds after they connect.</source>
+            <translation>కనెక్ట్ అయిన కొన్ని సెకన్లకు అవి ఇక్కడ కనిపిస్తాయి.</translation>
+        </message>
+        <message>
+            <source>Details</source>
+            <translation>వివరాలు</translation>
+        </message>
+        <message>
+            <source>Details of %1</source>
+            <translation>%1 వివరాలు</translation>
+        </message>
+        <message>
+            <source>Blocked for every app</source>
+            <translation>అన్ని యాప్‌లకు బ్లాక్ చేయబడినవి</translation>
+        </message>
+        <message>
+            <source>Block an address</source>
+            <translation>చిరునామాను బ్లాక్ చేయి</translation>
+        </message>
+        <message>
+            <source>No addresses are blocked</source>
+            <translation>ఏ చిరునామాలు బ్లాక్ కాలేదు</translation>
+        </message>
+        <message>
+            <source>Unblock</source>
+            <translation>అన్‌బ్లాక్ చేయి</translation>
+        </message>
+        <message>
+            <source>Programs in Windows mode, and anything run as administrator, can't be listed or blocked here.</source>
+            <translation>Windows మోడ్‌లోని ప్రోగ్రామ్‌లను, నిర్వాహకుడిగా నడిపే దేనినైనా ఇక్కడ చూపడం లేదా బ్లాక్ చేయడం కుదరదు.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs this one, so it can't be blocked.</source>
+            <translation>Wild OS కు ఇది అవసరం, కాబట్టి దీన్ని బ్లాక్ చేయలేరు.</translation>
+        </message>
+        <message>
+            <source>Blocked</source>
+            <translation>బ్లాక్ చేయబడింది</translation>
+        </message>
+        <message>
+            <source>Show all %1</source>
+            <translation>మొత్తం %1 చూపించు</translation>
+        </message>
+        <message>
+            <source>Blocks apply to everyone who uses this PC, and Wild OS updates always get through. The list goes back 30 days. Turning this off deletes the list but remembers what you blocked.</source>
+            <translation>బ్లాక్‌లు ఈ PC వాడే అందరికీ వర్తిస్తాయి, Wild OS అప్‌డేట్‌లు ఎప్పుడూ వస్తాయి. జాబితా 30 రోజుల వరకు ఉంటుంది. దీన్ని ఆఫ్ చేస్తే జాబితా తొలగిపోతుంది, కానీ మీరు బ్లాక్ చేసినవి గుర్తుంటాయి.</translation>
+        </message>
+    </context>
+    <context>
         <name>ArrangePage</name>
         <message>
             <source>Arrange by hand</source>
@@ -3378,6 +3535,37 @@
         <message>
             <source>In Files, right-click a file and choose Rewind, or choose Rewind on the command bar to see a folder as it was.</source>
             <translation>ఫైళ్లలో, ఒక ఫైల్‌ను రైట్-క్లిక్ చేసి రివైండ్ ఎంచుకోండి, లేదా ఫోల్డర్ ఎలా ఉండేదో చూడటానికి కమాండ్ బార్‌లో రివైండ్ ఎంచుకోండి.</translation>
+        </message>
+    </context>
+    <context>
+        <name>BlockAddressDialog</name>
+        <message>
+            <source>Block an address</source>
+            <translation>చిరునామాను బ్లాక్ చేయి</translation>
+        </message>
+        <message>
+            <source>No app will be able to reach it, or anything under it. Blocking example.com also blocks news.example.com.</source>
+            <translation>ఏ యాప్ దాన్ని లేదా దాని కింద ఉన్న దేనినీ చేరుకోలేదు. example.com ను బ్లాక్ చేస్తే news.example.com కూడా బ్లాక్ అవుతుంది.</translation>
+        </message>
+        <message>
+            <source>Address</source>
+            <translation>చిరునామా</translation>
+        </message>
+        <message>
+            <source>That isn't an address yet. It looks like example.com or 203.0.113.7.</source>
+            <translation>ఇది ఇంకా చిరునామా కాదు. అది example.com లేదా 203.0.113.7 లా ఉంటుంది.</translation>
+        </message>
+        <message>
+            <source>This blocks %1.</source>
+            <translation>ఇది %1 ను బ్లాక్ చేస్తుంది.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>రద్దు చేయి</translation>
+        </message>
+        <message>
+            <source>Block</source>
+            <translation>బ్లాక్ చేయి</translation>
         </message>
     </context>
     <context>
@@ -14286,6 +14474,14 @@
             <source>Share this PC's internet over Wi-Fi</source>
             <translation>ఈ PC ఇంటర్నెట్‌ను Wi-Fi ద్వారా షేర్ చేయి</translation>
         </message>
+        <message>
+            <source>Apps online</source>
+            <translation>ఆన్‌లైన్ యాప్‌లు</translation>
+        </message>
+        <message>
+            <source>See which apps go online, and block the ones that shouldn't</source>
+            <translation>ఏ యాప్‌లు ఆన్‌లైన్‌కు వెళ్తున్నాయో చూసి, వెళ్లకూడని వాటిని బ్లాక్ చేయండి</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -16561,6 +16757,14 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>స్క్రీన్ ఎప్పుడు లాక్ అయి మీ పాస్‌వర్డ్ అడుగుతుంది</translation>
+        </message>
+        <message>
+            <source>Apps online</source>
+            <translation>ఆన్‌లైన్ యాప్‌లు</translation>
+        </message>
+        <message>
+            <source>See which apps go online, and block the ones that shouldn't</source>
+            <translation>ఏ యాప్‌లు ఆన్‌లైన్‌కు వెళ్తున్నాయో చూసి, వెళ్లకూడని వాటిని బ్లాక్ చేయండి</translation>
         </message>
     </context>
     <context>

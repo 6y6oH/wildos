@@ -23,6 +23,10 @@ if [ "$1" = "configure" ]; then
     if [ -d /run/systemd/system ] && [ -x /usr/libexec/wildos/settings-protection ] && command -v nft >/dev/null; then
         /usr/libexec/wildos/settings-protection boot || true
     fi
+    # Apps online, where it is on, with this version's rules and services.
+    if [ -d /run/systemd/system ] && [ -L /etc/systemd/system/multi-user.target.wants/wildos-apps-online.service ]; then
+        /usr/libexec/wildos/settings-apps-online refresh || true
+    fi
     # Steam's controller rules follow the 32-bit choice, including on PCs
     # that turned it on before the rules came with it.
     /usr/libexec/wildos/settings-32bit devices || true

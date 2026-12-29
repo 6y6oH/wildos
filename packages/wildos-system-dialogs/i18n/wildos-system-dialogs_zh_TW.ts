@@ -1133,6 +1133,10 @@
             <source>Remove an app that stops updates?</source>
             <translation>要移除阻止更新的應用程式嗎？</translation>
         </message>
+        <message>
+            <source>Change which apps on this PC can go online?</source>
+            <translation>要變更這台電腦上哪些應用程式可以上網嗎？</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

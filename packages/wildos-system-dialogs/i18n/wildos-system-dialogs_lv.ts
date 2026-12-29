@@ -1135,6 +1135,10 @@
             <source>Remove an app that stops updates?</source>
             <translation>Vai noņemt lietotni, kas aptur atjauninājumus?</translation>
         </message>
+        <message>
+            <source>Change which apps on this PC can go online?</source>
+            <translation>Vai mainīt, kuras šī datora lietotnes var iet tiešsaistē?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

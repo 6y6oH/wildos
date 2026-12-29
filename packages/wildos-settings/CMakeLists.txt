@@ -127,6 +127,7 @@ qt_add_qml_module(wildos-settings
         src/storageusage.cpp src/storageusage.h
         src/savememory.cpp src/savememory.h
         src/firewall.cpp src/firewall.h
+        src/appsonline.cpp src/appsonline.h
         src/advanced.cpp src/advanced.h
         src/history.cpp src/history.h
         src/devices.cpp src/devices.h
@@ -233,7 +234,7 @@ install(FILES data/search/PageSearch.qml qml/components/Pages.js DESTINATION ${C
 install(FILES data/org.wildos.settings.desktop DESTINATION ${CMAKE_INSTALL_DATADIR}/applications)
 # The helpers are looked up by these exact paths (polkit pins the update
 # helper to it), so they do not follow the distribution's libexec layout.
-install(PROGRAMS data/settings-update-policy data/settings-users data/settings-locale data/settings-protection data/settings-firewall data/settings-firewall-off data/settings-history data/settings-devices data/settings-network data/settings-cpu-threads data/settings-thunderbolt data/settings-32bit data/settings-game-overlay data/steam-overlay data/settings-gamescope data/settings-graphics-driver data/driver-key data/settings-anticheat data/settings-game-ready data/settings-steam data/anticheat-check data/settings-wifi-driver data/settings-xbox-adapter data/settings-facetime-camera data/settings-input-method data/graphics-driver-trial data/graphics-driver-fallback data/nvidia-kernel-check data/settings-brave-spelling data/settings-fingerprint data/settings-fingerprint-key data/settings-security-keys data/settings-free-space data/settings-advanced data/advanced-protection-apply data/settings-time-source data/settings-update-schedule data/updates-background data/settings-update-keep data/settings-update-parts data/settings-update-blockers data/settings-update-repair data/sign-in-notices data/video-background DESTINATION ${CMAKE_INSTALL_PREFIX}/libexec/wildos)
+install(PROGRAMS data/settings-update-policy data/settings-users data/settings-locale data/settings-protection data/settings-firewall data/settings-firewall-off data/settings-apps-online data/settings-history data/settings-devices data/settings-network data/settings-cpu-threads data/settings-thunderbolt data/settings-32bit data/settings-game-overlay data/steam-overlay data/settings-gamescope data/settings-graphics-driver data/driver-key data/settings-anticheat data/settings-game-ready data/settings-steam data/anticheat-check data/settings-wifi-driver data/settings-xbox-adapter data/settings-facetime-camera data/settings-input-method data/graphics-driver-trial data/graphics-driver-fallback data/nvidia-kernel-check data/settings-brave-spelling data/settings-fingerprint data/settings-fingerprint-key data/settings-security-keys data/settings-free-space data/settings-advanced data/advanced-protection-apply data/settings-time-source data/settings-update-schedule data/updates-background data/settings-update-keep data/settings-update-parts data/settings-update-blockers data/settings-update-repair data/sign-in-notices data/video-background DESTINATION ${CMAKE_INSTALL_PREFIX}/libexec/wildos)
 # "Set as Wallpaper" on a video in Files.
 install(FILES data/org.wildos.video-background.desktop DESTINATION ${CMAKE_INSTALL_DATADIR}/kio/servicemenus)
 install(FILES data/fingerprint-key-readers DESTINATION ${CMAKE_INSTALL_DATADIR}/wildos-settings)
@@ -318,6 +319,10 @@ install(TARGETS signin-picture RUNTIME DESTINATION ${CMAKE_INSTALL_PREFIX}/libex
 # Mono audio: a PipeWire filter run as its own user service.
 install(FILES data/wildos-mono-audio.conf DESTINATION ${CMAKE_INSTALL_DATADIR}/pipewire)
 install(FILES data/wildos-mono-audio.service DESTINATION ${CMAKE_INSTALL_PREFIX}/lib/systemd/user)
+# Apps online: OpenSnitch with settings of our own, and the list it fills.
+# settings-apps-online starts both, only while the page's switch is on.
+install(FILES data/wildos-apps-online.service data/wildos-apps-online-list.service DESTINATION ${CMAKE_INSTALL_PREFIX}/lib/systemd/system)
+install(FILES data/apps-online.json DESTINATION ${CMAKE_INSTALL_DATADIR}/wildos/apps-online RENAME opensnitchd.json)
 # Loads the firewall for a Strict or Maximum protection level at start-up.
 install(FILES data/wildos-protection.service DESTINATION ${CMAKE_INSTALL_PREFIX}/lib/systemd/system)
 install(FILES data/wildos-firewall-modules.conf DESTINATION ${CMAKE_INSTALL_PREFIX}/lib/modules-load.d RENAME wildos-firewall.conf)

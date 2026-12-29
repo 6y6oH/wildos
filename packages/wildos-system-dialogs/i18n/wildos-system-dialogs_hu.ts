@@ -1133,6 +1133,10 @@
             <source>Remove an app that stops updates?</source>
             <translation>Eltávolít egy alkalmazást, amely megakadályozza a frissítéseket?</translation>
         </message>
+        <message>
+            <source>Change which apps on this PC can go online?</source>
+            <translation>Módosítod, hogy ezen a gépen mely alkalmazások csatlakozhatnak az internetre?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

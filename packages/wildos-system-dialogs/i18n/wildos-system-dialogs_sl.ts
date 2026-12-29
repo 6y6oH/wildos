@@ -1136,6 +1136,10 @@
             <source>Remove an app that stops updates?</source>
             <translation>Želite odstraniti aplikacijo, ki preprečuje posodobitve?</translation>
         </message>
+        <message>
+            <source>Change which apps on this PC can go online?</source>
+            <translation>Želite spremeniti, kateri programi v tem računalniku lahko gredo v splet?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

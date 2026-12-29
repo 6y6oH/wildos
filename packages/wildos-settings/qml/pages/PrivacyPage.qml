@@ -224,6 +224,15 @@ PageScroll {
                 }
 
                 UI.SettingRow {
+                    iconName: "globe"
+                    visible: AppsOnline.available
+                    title: qsTr("Apps online")
+                    description: qsTr("See which apps go online, and block the ones that shouldn't")
+                    chevron: true
+                    onClicked: Navigator.open("appsonline")
+                }
+
+                UI.SettingRow {
                     iconName: "sandbox"
                     title: qsTr("All app permissions")
                     description: qsTr("Internet and everything else apps from the Store can reach")

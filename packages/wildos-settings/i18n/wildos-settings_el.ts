@@ -2822,6 +2822,163 @@
         </message>
     </context>
     <context>
+        <name>AppsOnline</name>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>Κάτι πήγε στραβά. Δεν άλλαξε τίποτα.</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppsOnlineDialog</name>
+        <message>
+            <source>Where it has been online in the last 30 days. Blocking an address blocks it for every app.</source>
+            <translation>Πού συνδέθηκε τις τελευταίες 30 ημέρες. Ο αποκλεισμός μιας διεύθυνσης ισχύει για όλες τις εφαρμογές.</translation>
+        </message>
+        <message>
+            <source>Block</source>
+            <translation>Αποκλεισμός</translation>
+        </message>
+        <message>
+            <source>Blocked</source>
+            <translation>Αποκλεισμένο</translation>
+        </message>
+        <message>
+            <source>Show all %1</source>
+            <translation>Εμφάνιση όλων των %1</translation>
+        </message>
+        <message>
+            <source>Some are only numbers, because the app didn't look up a name in a way that can be seen.</source>
+            <translation>Κάποιες είναι μόνο αριθμοί, επειδή η εφαρμογή δεν αναζήτησε όνομα με ορατό τρόπο.</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Κλείσιμο</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppsOnlinePage</name>
+        <message>
+            <source>Blocked. Last tried to go online %1.</source>
+            <translation>Αποκλεισμένη. Τελευταία προσπάθεια σύνδεσης: %1.</translation>
+        </message>
+        <message>
+            <source>Only tried addresses you've blocked, %1.</source>
+            <translation>Δοκίμασε μόνο διευθύνσεις που έχετε αποκλείσει, %1.</translation>
+        </message>
+        <message>
+            <source>Last online %1</source>
+            <translation>Τελευταία φορά στο διαδίκτυο: %1</translation>
+        </message>
+        <message>
+            <source>Downloading</source>
+            <translation>Λήψη</translation>
+        </message>
+        <message>
+            <source>Installing</source>
+            <translation>Εγκατάσταση</translation>
+        </message>
+        <message>
+            <source>Turning it on…</source>
+            <translation>Ενεργοποίηση…</translation>
+        </message>
+        <message>
+            <source>Turning it off…</source>
+            <translation>Απενεργοποίηση…</translation>
+        </message>
+        <message>
+            <source>Turn it on to see which apps go online and block the ones that shouldn't. It downloads a small free tool called OpenSnitch.</source>
+            <translation>Ενεργοποιήστε το για να βλέπετε ποιες εφαρμογές συνδέονται στο διαδίκτυο και να αποκλείετε όσες δεν θα έπρεπε. Γίνεται λήψη ενός μικρού δωρεάν εργαλείου που λέγεται OpenSnitch.</translation>
+        </message>
+        <message>
+            <source>Apps go online as normal, and nothing below is blocked until it starts again. If this stays here, turn it off and on.</source>
+            <translation>Οι εφαρμογές συνδέονται κανονικά και τίποτα παρακάτω δεν αποκλείεται μέχρι να ξεκινήσει ξανά. Αν αυτό παραμένει, απενεργοποιήστε το και ενεργοποιήστε το ξανά.</translation>
+        </message>
+        <message>
+            <source>Every app can go online unless you block it below. Only you and an administrator can see your list.</source>
+            <translation>Κάθε εφαρμογή μπορεί να συνδέεται, εκτός αν την αποκλείσετε παρακάτω. Μόνο εσείς και ένας διαχειριστής μπορείτε να δείτε τη λίστα σας.</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Δεν άλλαξε τίποτα</translation>
+        </message>
+        <message>
+            <source>Apps online is off</source>
+            <translation>Οι Εφαρμογές στο διαδίκτυο είναι ανενεργές</translation>
+        </message>
+        <message>
+            <source>Apps online is on</source>
+            <translation>Οι Εφαρμογές στο διαδίκτυο είναι ενεργές</translation>
+        </message>
+        <message>
+            <source>Apps online isn't running</source>
+            <translation>Οι Εφαρμογές στο διαδίκτυο δεν εκτελούνται</translation>
+        </message>
+        <message>
+            <source>Apps online</source>
+            <translation>Εφαρμογές στο διαδίκτυο</translation>
+        </message>
+        <message>
+            <source>Apps that have been online</source>
+            <translation>Εφαρμογές που συνδέθηκαν στο διαδίκτυο</translation>
+        </message>
+        <message>
+            <source>Clear the list</source>
+            <translation>Εκκαθάριση της λίστας</translation>
+        </message>
+        <message>
+            <source>No app has been online yet</source>
+            <translation>Καμία εφαρμογή δεν έχει συνδεθεί ακόμη</translation>
+        </message>
+        <message>
+            <source>They appear here a few seconds after they connect.</source>
+            <translation>Εμφανίζονται εδώ λίγα δευτερόλεπτα αφού συνδεθούν.</translation>
+        </message>
+        <message>
+            <source>Details</source>
+            <translation>Λεπτομέρειες</translation>
+        </message>
+        <message>
+            <source>Details of %1</source>
+            <translation>Λεπτομέρειες για το %1</translation>
+        </message>
+        <message>
+            <source>Blocked for every app</source>
+            <translation>Αποκλεισμένες για όλες τις εφαρμογές</translation>
+        </message>
+        <message>
+            <source>Block an address</source>
+            <translation>Αποκλεισμός διεύθυνσης</translation>
+        </message>
+        <message>
+            <source>No addresses are blocked</source>
+            <translation>Δεν υπάρχουν αποκλεισμένες διευθύνσεις</translation>
+        </message>
+        <message>
+            <source>Unblock</source>
+            <translation>Κατάργηση αποκλεισμού</translation>
+        </message>
+        <message>
+            <source>Programs in Windows mode, and anything run as administrator, can't be listed or blocked here.</source>
+            <translation>Τα προγράμματα σε λειτουργία Windows και οτιδήποτε εκτελείται ως διαχειριστής δεν μπορούν να εμφανιστούν ή να αποκλειστούν εδώ.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs this one, so it can't be blocked.</source>
+            <translation>Το Wild OS τη χρειάζεται, οπότε δεν μπορεί να αποκλειστεί.</translation>
+        </message>
+        <message>
+            <source>Blocked</source>
+            <translation>Αποκλεισμένο</translation>
+        </message>
+        <message>
+            <source>Show all %1</source>
+            <translation>Εμφάνιση όλων των %1</translation>
+        </message>
+        <message>
+            <source>Blocks apply to everyone who uses this PC, and Wild OS updates always get through. The list goes back 30 days. Turning this off deletes the list but remembers what you blocked.</source>
+            <translation>Οι αποκλεισμοί ισχύουν για όλους όσοι χρησιμοποιούν αυτόν τον υπολογιστή και οι ενημερώσεις του Wild OS περνούν πάντα. Η λίστα καλύπτει 30 ημέρες. Η απενεργοποίηση διαγράφει τη λίστα, αλλά θυμάται τι έχετε αποκλείσει.</translation>
+        </message>
+    </context>
+    <context>
         <name>ArrangePage</name>
         <message>
             <source>Arrange by hand</source>
@@ -3378,6 +3535,37 @@
         <message>
             <source>In Files, right-click a file and choose Rewind, or choose Rewind on the command bar to see a folder as it was.</source>
             <translation>Στα Αρχεία, κάντε δεξί κλικ σε ένα αρχείο και επιλέξτε Αναδρομή ή επιλέξτε Αναδρομή στη γραμμή εντολών για να δείτε έναν φάκελο όπως ήταν.</translation>
+        </message>
+    </context>
+    <context>
+        <name>BlockAddressDialog</name>
+        <message>
+            <source>Block an address</source>
+            <translation>Αποκλεισμός διεύθυνσης</translation>
+        </message>
+        <message>
+            <source>No app will be able to reach it, or anything under it. Blocking example.com also blocks news.example.com.</source>
+            <translation>Καμία εφαρμογή δεν θα μπορεί να φτάσει σε αυτήν ή σε οτιδήποτε ανήκει σε αυτήν. Ο αποκλεισμός του example.com αποκλείει και το news.example.com.</translation>
+        </message>
+        <message>
+            <source>Address</source>
+            <translation>Διεύθυνση</translation>
+        </message>
+        <message>
+            <source>That isn't an address yet. It looks like example.com or 203.0.113.7.</source>
+            <translation>Αυτό δεν είναι ακόμη διεύθυνση. Μοιάζει με example.com ή 203.0.113.7.</translation>
+        </message>
+        <message>
+            <source>This blocks %1.</source>
+            <translation>Αυτό αποκλείει: %1.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Άκυρο</translation>
+        </message>
+        <message>
+            <source>Block</source>
+            <translation>Αποκλεισμός</translation>
         </message>
     </context>
     <context>
@@ -14286,6 +14474,14 @@
             <source>Share this PC's internet over Wi-Fi</source>
             <translation>Κοινή χρήση του ίντερνετ αυτού του υπολογιστή μέσω Wi-Fi</translation>
         </message>
+        <message>
+            <source>Apps online</source>
+            <translation>Εφαρμογές στο διαδίκτυο</translation>
+        </message>
+        <message>
+            <source>See which apps go online, and block the ones that shouldn't</source>
+            <translation>Δείτε ποιες εφαρμογές συνδέονται στο διαδίκτυο και αποκλείστε όσες δεν θα έπρεπε</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -16561,6 +16757,14 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>Πότε κλειδώνει η οθόνη και ζητά τον κωδικό πρόσβασής σας</translation>
+        </message>
+        <message>
+            <source>Apps online</source>
+            <translation>Εφαρμογές στο διαδίκτυο</translation>
+        </message>
+        <message>
+            <source>See which apps go online, and block the ones that shouldn't</source>
+            <translation>Δείτε ποιες εφαρμογές συνδέονται στο διαδίκτυο και αποκλείστε όσες δεν θα έπρεπε</translation>
         </message>
     </context>
     <context>

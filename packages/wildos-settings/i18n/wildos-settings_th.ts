@@ -2820,6 +2820,163 @@
         </message>
     </context>
     <context>
+        <name>AppsOnline</name>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>เกิดข้อผิดพลาด ไม่มีการเปลี่ยนแปลงใดๆ</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppsOnlineDialog</name>
+        <message>
+            <source>Where it has been online in the last 30 days. Blocking an address blocks it for every app.</source>
+            <translation>ที่ที่แอปนี้ออนไลน์ในช่วง 30 วันที่ผ่านมา การบล็อกที่อยู่จะมีผลกับทุกแอป</translation>
+        </message>
+        <message>
+            <source>Block</source>
+            <translation>บล็อก</translation>
+        </message>
+        <message>
+            <source>Blocked</source>
+            <translation>ถูกบล็อก</translation>
+        </message>
+        <message>
+            <source>Show all %1</source>
+            <translation>แสดงทั้งหมด %1 รายการ</translation>
+        </message>
+        <message>
+            <source>Some are only numbers, because the app didn't look up a name in a way that can be seen.</source>
+            <translation>บางรายการเป็นเพียงตัวเลข เพราะแอปไม่ได้ค้นหาชื่อในแบบที่มองเห็นได้</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>ปิด</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppsOnlinePage</name>
+        <message>
+            <source>Blocked. Last tried to go online %1.</source>
+            <translation>ถูกบล็อก พยายามออนไลน์ครั้งล่าสุด %1</translation>
+        </message>
+        <message>
+            <source>Only tried addresses you've blocked, %1.</source>
+            <translation>พยายามเฉพาะที่อยู่ที่คุณบล็อกไว้ %1</translation>
+        </message>
+        <message>
+            <source>Last online %1</source>
+            <translation>ออนไลน์ล่าสุด %1</translation>
+        </message>
+        <message>
+            <source>Downloading</source>
+            <translation>กำลังดาวน์โหลด</translation>
+        </message>
+        <message>
+            <source>Installing</source>
+            <translation>กำลังติดตั้ง</translation>
+        </message>
+        <message>
+            <source>Turning it on…</source>
+            <translation>กำลังเปิด…</translation>
+        </message>
+        <message>
+            <source>Turning it off…</source>
+            <translation>กำลังปิด…</translation>
+        </message>
+        <message>
+            <source>Turn it on to see which apps go online and block the ones that shouldn't. It downloads a small free tool called OpenSnitch.</source>
+            <translation>เปิดเพื่อดูว่าแอปใดออนไลน์ และบล็อกแอปที่ไม่ควรออนไลน์ ระบบจะดาวน์โหลดเครื่องมือฟรีขนาดเล็กชื่อ OpenSnitch</translation>
+        </message>
+        <message>
+            <source>Apps go online as normal, and nothing below is blocked until it starts again. If this stays here, turn it off and on.</source>
+            <translation>แอปออนไลน์ได้ตามปกติ และไม่มีสิ่งใดด้านล่างถูกบล็อกจนกว่าจะเริ่มทำงานอีกครั้ง หากข้อความนี้ยังอยู่ ให้ปิดแล้วเปิดใหม่</translation>
+        </message>
+        <message>
+            <source>Every app can go online unless you block it below. Only you and an administrator can see your list.</source>
+            <translation>ทุกแอปออนไลน์ได้ เว้นแต่คุณจะบล็อกไว้ด้านล่าง มีเพียงคุณและผู้ดูแลระบบเท่านั้นที่เห็นรายการของคุณ</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>ไม่มีการเปลี่ยนแปลง</translation>
+        </message>
+        <message>
+            <source>Apps online is off</source>
+            <translation>แอปที่ออนไลน์ปิดอยู่</translation>
+        </message>
+        <message>
+            <source>Apps online is on</source>
+            <translation>แอปที่ออนไลน์เปิดอยู่</translation>
+        </message>
+        <message>
+            <source>Apps online isn't running</source>
+            <translation>แอปที่ออนไลน์ไม่ได้ทำงาน</translation>
+        </message>
+        <message>
+            <source>Apps online</source>
+            <translation>แอปที่ออนไลน์</translation>
+        </message>
+        <message>
+            <source>Apps that have been online</source>
+            <translation>แอปที่เคยออนไลน์</translation>
+        </message>
+        <message>
+            <source>Clear the list</source>
+            <translation>ล้างรายการ</translation>
+        </message>
+        <message>
+            <source>No app has been online yet</source>
+            <translation>ยังไม่มีแอปใดออนไลน์</translation>
+        </message>
+        <message>
+            <source>They appear here a few seconds after they connect.</source>
+            <translation>แอปจะปรากฏที่นี่ไม่กี่วินาทีหลังจากเชื่อมต่อ</translation>
+        </message>
+        <message>
+            <source>Details</source>
+            <translation>รายละเอียด</translation>
+        </message>
+        <message>
+            <source>Details of %1</source>
+            <translation>รายละเอียดของ %1</translation>
+        </message>
+        <message>
+            <source>Blocked for every app</source>
+            <translation>ถูกบล็อกสำหรับทุกแอป</translation>
+        </message>
+        <message>
+            <source>Block an address</source>
+            <translation>บล็อกที่อยู่</translation>
+        </message>
+        <message>
+            <source>No addresses are blocked</source>
+            <translation>ไม่มีที่อยู่ที่ถูกบล็อก</translation>
+        </message>
+        <message>
+            <source>Unblock</source>
+            <translation>เลิกบล็อก</translation>
+        </message>
+        <message>
+            <source>Programs in Windows mode, and anything run as administrator, can't be listed or blocked here.</source>
+            <translation>โปรแกรมในโหมด Windows และสิ่งที่เรียกใช้ในฐานะผู้ดูแลระบบไม่สามารถแสดงหรือบล็อกที่นี่ได้</translation>
+        </message>
+        <message>
+            <source>Wild OS needs this one, so it can't be blocked.</source>
+            <translation>Wild OS จำเป็นต้องใช้ จึงบล็อกไม่ได้</translation>
+        </message>
+        <message>
+            <source>Blocked</source>
+            <translation>ถูกบล็อก</translation>
+        </message>
+        <message>
+            <source>Show all %1</source>
+            <translation>แสดงทั้งหมด %1 รายการ</translation>
+        </message>
+        <message>
+            <source>Blocks apply to everyone who uses this PC, and Wild OS updates always get through. The list goes back 30 days. Turning this off deletes the list but remembers what you blocked.</source>
+            <translation>การบล็อกมีผลกับทุกคนที่ใช้พีซีเครื่องนี้ และการอัปเดต Wild OS จะผ่านได้เสมอ รายการย้อนหลังได้ 30 วัน เมื่อปิด รายการจะถูกลบ แต่จะจำสิ่งที่คุณบล็อกไว้</translation>
+        </message>
+    </context>
+    <context>
         <name>ArrangePage</name>
         <message>
             <source>Arrange by hand</source>
@@ -3376,6 +3533,37 @@
         <message>
             <source>In Files, right-click a file and choose Rewind, or choose Rewind on the command bar to see a folder as it was.</source>
             <translation>ในไฟล์ คลิกขวาที่ไฟล์แล้วเลือกย้อนเวลา หรือเลือกย้อนเวลาบนแถบคำสั่งเพื่อดูโฟลเดอร์ในสภาพเดิม</translation>
+        </message>
+    </context>
+    <context>
+        <name>BlockAddressDialog</name>
+        <message>
+            <source>Block an address</source>
+            <translation>บล็อกที่อยู่</translation>
+        </message>
+        <message>
+            <source>No app will be able to reach it, or anything under it. Blocking example.com also blocks news.example.com.</source>
+            <translation>จะไม่มีแอปใดเข้าถึงที่อยู่นี้หรือสิ่งที่อยู่ภายใต้ได้ การบล็อก example.com จะบล็อก news.example.com ด้วย</translation>
+        </message>
+        <message>
+            <source>Address</source>
+            <translation>ที่อยู่</translation>
+        </message>
+        <message>
+            <source>That isn't an address yet. It looks like example.com or 203.0.113.7.</source>
+            <translation>ยังไม่ใช่ที่อยู่ ที่อยู่มีลักษณะเช่น example.com หรือ 203.0.113.7</translation>
+        </message>
+        <message>
+            <source>This blocks %1.</source>
+            <translation>การทำเช่นนี้จะบล็อก %1</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ยกเลิก</translation>
+        </message>
+        <message>
+            <source>Block</source>
+            <translation>บล็อก</translation>
         </message>
     </context>
     <context>
@@ -14278,6 +14466,14 @@
             <source>Share this PC's internet over Wi-Fi</source>
             <translation>แชร์อินเทอร์เน็ตของพีซีเครื่องนี้ผ่าน Wi-Fi</translation>
         </message>
+        <message>
+            <source>Apps online</source>
+            <translation>แอปที่ออนไลน์</translation>
+        </message>
+        <message>
+            <source>See which apps go online, and block the ones that shouldn't</source>
+            <translation>ดูว่าแอปใดออนไลน์ และบล็อกแอปที่ไม่ควรออนไลน์</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -16547,6 +16743,14 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>เมื่อหน้าจอล็อกและขอรหัสผ่านของคุณ</translation>
+        </message>
+        <message>
+            <source>Apps online</source>
+            <translation>แอปที่ออนไลน์</translation>
+        </message>
+        <message>
+            <source>See which apps go online, and block the ones that shouldn't</source>
+            <translation>ดูว่าแอปใดออนไลน์ และบล็อกแอปที่ไม่ควรออนไลน์</translation>
         </message>
     </context>
     <context>

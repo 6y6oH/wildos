@@ -2822,6 +2822,163 @@
         </message>
     </context>
     <context>
+        <name>AppsOnline</name>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>May nagkamali. Walang binago.</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppsOnlineDialog</name>
+        <message>
+            <source>Where it has been online in the last 30 days. Blocking an address blocks it for every app.</source>
+            <translation>Kung saan ito nag-online sa nakaraang 30 araw. Ang pag-block ng address ay para sa lahat ng app.</translation>
+        </message>
+        <message>
+            <source>Block</source>
+            <translation>I-block</translation>
+        </message>
+        <message>
+            <source>Blocked</source>
+            <translation>Naka-block</translation>
+        </message>
+        <message>
+            <source>Show all %1</source>
+            <translation>Ipakita ang lahat ng %1</translation>
+        </message>
+        <message>
+            <source>Some are only numbers, because the app didn't look up a name in a way that can be seen.</source>
+            <translation>Mga numero lang ang ilan, dahil hindi naghanap ng pangalan ang app sa paraang nakikita.</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Isara</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppsOnlinePage</name>
+        <message>
+            <source>Blocked. Last tried to go online %1.</source>
+            <translation>Naka-block. Huling sumubok mag-online %1.</translation>
+        </message>
+        <message>
+            <source>Only tried addresses you've blocked, %1.</source>
+            <translation>Mga address lang na na-block mo ang sinubukan, %1.</translation>
+        </message>
+        <message>
+            <source>Last online %1</source>
+            <translation>Huling online %1</translation>
+        </message>
+        <message>
+            <source>Downloading</source>
+            <translation>Dina-download</translation>
+        </message>
+        <message>
+            <source>Installing</source>
+            <translation>Ini-install</translation>
+        </message>
+        <message>
+            <source>Turning it on…</source>
+            <translation>Ino-on…</translation>
+        </message>
+        <message>
+            <source>Turning it off…</source>
+            <translation>Ino-off…</translation>
+        </message>
+        <message>
+            <source>Turn it on to see which apps go online and block the ones that shouldn't. It downloads a small free tool called OpenSnitch.</source>
+            <translation>I-on ito para makita kung aling mga app ang nag-o-online at i-block ang mga hindi dapat. Magda-download ito ng maliit at libreng tool na tinatawag na OpenSnitch.</translation>
+        </message>
+        <message>
+            <source>Apps go online as normal, and nothing below is blocked until it starts again. If this stays here, turn it off and on.</source>
+            <translation>Normal na nag-o-online ang mga app, at walang naka-block sa ibaba hanggang magsimula itong muli. Kung hindi ito mawala, i-off at i-on ito.</translation>
+        </message>
+        <message>
+            <source>Every app can go online unless you block it below. Only you and an administrator can see your list.</source>
+            <translation>Puwedeng mag-online ang lahat ng app maliban kung i-block mo sa ibaba. Ikaw at ang administrator lang ang makakakita ng listahan mo.</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Walang binago</translation>
+        </message>
+        <message>
+            <source>Apps online is off</source>
+            <translation>Naka-off ang Mga app na online</translation>
+        </message>
+        <message>
+            <source>Apps online is on</source>
+            <translation>Naka-on ang Mga app na online</translation>
+        </message>
+        <message>
+            <source>Apps online isn't running</source>
+            <translation>Hindi tumatakbo ang Mga app na online</translation>
+        </message>
+        <message>
+            <source>Apps online</source>
+            <translation>Mga app na online</translation>
+        </message>
+        <message>
+            <source>Apps that have been online</source>
+            <translation>Mga app na nag-online na</translation>
+        </message>
+        <message>
+            <source>Clear the list</source>
+            <translation>I-clear ang listahan</translation>
+        </message>
+        <message>
+            <source>No app has been online yet</source>
+            <translation>Wala pang app na nag-online</translation>
+        </message>
+        <message>
+            <source>They appear here a few seconds after they connect.</source>
+            <translation>Lalabas sila rito ilang segundo pagkatapos kumonekta.</translation>
+        </message>
+        <message>
+            <source>Details</source>
+            <translation>Mga detalye</translation>
+        </message>
+        <message>
+            <source>Details of %1</source>
+            <translation>Mga detalye ng %1</translation>
+        </message>
+        <message>
+            <source>Blocked for every app</source>
+            <translation>Naka-block para sa lahat ng app</translation>
+        </message>
+        <message>
+            <source>Block an address</source>
+            <translation>Mag-block ng address</translation>
+        </message>
+        <message>
+            <source>No addresses are blocked</source>
+            <translation>Walang naka-block na address</translation>
+        </message>
+        <message>
+            <source>Unblock</source>
+            <translation>I-unblock</translation>
+        </message>
+        <message>
+            <source>Programs in Windows mode, and anything run as administrator, can't be listed or blocked here.</source>
+            <translation>Hindi maililista o mai-block dito ang mga program sa Windows mode at anumang pinapatakbo bilang administrator.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs this one, so it can't be blocked.</source>
+            <translation>Kailangan ito ng Wild OS, kaya hindi ito mai-block.</translation>
+        </message>
+        <message>
+            <source>Blocked</source>
+            <translation>Naka-block</translation>
+        </message>
+        <message>
+            <source>Show all %1</source>
+            <translation>Ipakita ang lahat ng %1</translation>
+        </message>
+        <message>
+            <source>Blocks apply to everyone who uses this PC, and Wild OS updates always get through. The list goes back 30 days. Turning this off deletes the list but remembers what you blocked.</source>
+            <translation>Para sa lahat ng gumagamit ng PC na ito ang mga block, at laging nakakalusot ang mga update ng Wild OS. Umaabot nang 30 araw ang listahan. Kapag in-off ito, mabubura ang listahan pero tatandaan ang mga na-block mo.</translation>
+        </message>
+    </context>
+    <context>
         <name>ArrangePage</name>
         <message>
             <source>Arrange by hand</source>
@@ -3378,6 +3535,37 @@
         <message>
             <source>In Files, right-click a file and choose Rewind, or choose Rewind on the command bar to see a folder as it was.</source>
             <translation>Sa Files, i-right-click ang file at piliin ang Balikan, o piliin ang Balikan sa command bar para makita ang folder gaya ng dati.</translation>
+        </message>
+    </context>
+    <context>
+        <name>BlockAddressDialog</name>
+        <message>
+            <source>Block an address</source>
+            <translation>Mag-block ng address</translation>
+        </message>
+        <message>
+            <source>No app will be able to reach it, or anything under it. Blocking example.com also blocks news.example.com.</source>
+            <translation>Walang app na makakaabot dito, o sa anumang nasa ilalim nito. Kapag na-block ang example.com, naka-block din ang news.example.com.</translation>
+        </message>
+        <message>
+            <source>Address</source>
+            <translation>Address</translation>
+        </message>
+        <message>
+            <source>That isn't an address yet. It looks like example.com or 203.0.113.7.</source>
+            <translation>Hindi pa iyan address. Mukha itong example.com o 203.0.113.7.</translation>
+        </message>
+        <message>
+            <source>This blocks %1.</source>
+            <translation>Ibo-block nito ang %1.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Kanselahin</translation>
+        </message>
+        <message>
+            <source>Block</source>
+            <translation>I-block</translation>
         </message>
     </context>
     <context>
@@ -14286,6 +14474,14 @@
             <source>Share this PC's internet over Wi-Fi</source>
             <translation>Ibahagi ang internet ng PC na ito sa Wi-Fi</translation>
         </message>
+        <message>
+            <source>Apps online</source>
+            <translation>Mga app na online</translation>
+        </message>
+        <message>
+            <source>See which apps go online, and block the ones that shouldn't</source>
+            <translation>Tingnan kung aling mga app ang nag-o-online, at i-block ang mga hindi dapat</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -16561,6 +16757,14 @@
         <message>
             <source>When the screen locks and asks for your password</source>
             <translation>Kung kailan nagla-lock ang screen at humihingi ng iyong password</translation>
+        </message>
+        <message>
+            <source>Apps online</source>
+            <translation>Mga app na online</translation>
+        </message>
+        <message>
+            <source>See which apps go online, and block the ones that shouldn't</source>
+            <translation>Tingnan kung aling mga app ang nag-o-online, at i-block ang mga hindi dapat</translation>
         </message>
     </context>
     <context>

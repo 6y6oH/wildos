@@ -1134,6 +1134,10 @@
             <source>Remove an app that stops updates?</source>
             <translation>Eine App entfernen, die Updates verhindert?</translation>
         </message>
+        <message>
+            <source>Change which apps on this PC can go online?</source>
+            <translation>Ändern, welche Apps auf diesem PC online gehen dürfen?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>
