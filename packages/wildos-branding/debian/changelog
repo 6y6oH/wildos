@@ -1,3 +1,11 @@
+wildos-branding (0.1.350) trixie; urgency=medium
+
+  * A top bar reading's panel no longer shows the hint next to "Open Task
+    Manager". Where the two were too long for one line, such as in Russian,
+    they overlapped; the other links have no hint either.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 18:15:00 +0000
+
 wildos-branding (0.1.349) trixie; urgency=medium
 
   * New icons for Notes, Remote, Music, Videos, Camera, Capture, Voice,

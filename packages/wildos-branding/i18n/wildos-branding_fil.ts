@@ -2586,10 +2586,6 @@
             <translation>Buksan ang Task Manager</translation>
         </message>
         <message>
-            <source>Right-click for options</source>
-            <translation>I-right-click para sa mga opsyon</translation>
-        </message>
-        <message>
             <source>60 seconds ago</source>
             <translation>60 segundo ang nakalipas</translation>
         </message>

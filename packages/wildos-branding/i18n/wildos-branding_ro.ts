@@ -2588,10 +2588,6 @@
             <translation>Deschide Manager de activități</translation>
         </message>
         <message>
-            <source>Right-click for options</source>
-            <translation>Clic dreapta pentru opțiuni</translation>
-        </message>
-        <message>
             <source>60 seconds ago</source>
             <translation>Acum 60 de secunde</translation>
         </message>

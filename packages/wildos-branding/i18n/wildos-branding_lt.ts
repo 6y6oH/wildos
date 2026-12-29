@@ -2588,10 +2588,6 @@
             <translation>Atidaryti užduočių tvarkytuvę</translation>
         </message>
         <message>
-            <source>Right-click for options</source>
-            <translation>Spustelėkite dešiniuoju pelės mygtuku, kad pamatytumėte parinktis</translation>
-        </message>
-        <message>
             <source>60 seconds ago</source>
             <translation>Prieš 60 sekundžių</translation>
         </message>

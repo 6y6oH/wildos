@@ -2584,10 +2584,6 @@
             <translation>Feladatkezelő megnyitása</translation>
         </message>
         <message>
-            <source>Right-click for options</source>
-            <translation>További lehetőségek jobb gombbal kattintva</translation>
-        </message>
-        <message>
             <source>60 seconds ago</source>
             <translation>60 másodperccel ezelőtt</translation>
         </message>

@@ -2584,10 +2584,6 @@
             <translation>작업 관리자 열기</translation>
         </message>
         <message>
-            <source>Right-click for options</source>
-            <translation>마우스 오른쪽 단추를 클릭하면 옵션이 표시됩니다</translation>
-        </message>
-        <message>
             <source>60 seconds ago</source>
             <translation>60초 전</translation>
         </message>

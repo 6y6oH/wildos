@@ -2588,10 +2588,6 @@
             <translation>Otvoriť Správcu úloh</translation>
         </message>
         <message>
-            <source>Right-click for options</source>
-            <translation>Kliknutím pravým tlačidlom zobrazíte možnosti</translation>
-        </message>
-        <message>
             <source>60 seconds ago</source>
             <translation>Pred 60 sekundami</translation>
         </message>

@@ -2586,10 +2586,6 @@
             <translation>Task-Manager öffnen</translation>
         </message>
         <message>
-            <source>Right-click for options</source>
-            <translation>Rechtsklick für Optionen</translation>
-        </message>
-        <message>
             <source>60 seconds ago</source>
             <translation>Vor 60 Sekunden</translation>
         </message>

@@ -2590,10 +2590,6 @@
             <translation>Odpri upravitelja opravil</translation>
         </message>
         <message>
-            <source>Right-click for options</source>
-            <translation>Z desnim klikom prikažete možnosti</translation>
-        </message>
-        <message>
             <source>60 seconds ago</source>
             <translation>Pred 60 sekundami</translation>
         </message>

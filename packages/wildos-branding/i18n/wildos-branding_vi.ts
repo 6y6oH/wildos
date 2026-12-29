@@ -2584,10 +2584,6 @@
             <translation>Mở Trình quản lý tác vụ</translation>
         </message>
         <message>
-            <source>Right-click for options</source>
-            <translation>Bấm chuột phải để xem tùy chọn</translation>
-        </message>
-        <message>
             <source>60 seconds ago</source>
             <translation>60 giây trước</translation>
         </message>

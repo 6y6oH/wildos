@@ -2586,10 +2586,6 @@
             <translation>Apri Gestione attività</translation>
         </message>
         <message>
-            <source>Right-click for options</source>
-            <translation>Fai clic con il pulsante destro per le opzioni</translation>
-        </message>
-        <message>
             <source>60 seconds ago</source>
             <translation>60 secondi fa</translation>
         </message>

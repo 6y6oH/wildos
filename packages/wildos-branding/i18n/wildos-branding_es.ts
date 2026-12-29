@@ -2586,10 +2586,6 @@
             <translation>Abrir el Administrador de tareas</translation>
         </message>
         <message>
-            <source>Right-click for options</source>
-            <translation>Haz clic con el botón derecho para ver las opciones</translation>
-        </message>
-        <message>
             <source>60 seconds ago</source>
             <translation>Hace 60 segundos</translation>
         </message>

@@ -5,9 +5,9 @@ import WildOS.UI as UI
 import "readings"
 
 // The panel a reading opens (board 4.16): the name and the value now, the
-// last minute as a graph, a few rows of detail, then "Open Task Manager"
-// and a reminder that the reading has a right-click menu. 320 wide with
-// 16px padding; the host's popup draws the glass, border and radius around it.
+// last minute as a graph, a few rows of detail, then "Open Task Manager".
+// 320 wide with 16px padding; the host's popup draws the glass, border and
+// radius around it.
 //
 // It only shows what it is given, so it stays live by binding to the
 // reading that opened it.
@@ -26,7 +26,6 @@ Item {
     property var rows: []
     property color accent: "#8fb4ff"
     property string linkText: qsTr("Open Task Manager")
-    property string hint: qsTr("Right-click for options")
 
     signal linkActivated()
 
@@ -136,46 +135,32 @@ Item {
         }
 
         Rectangle {
+            visible: panel.linkText.length > 0
             width: parent.width
             height: 1
             color: Qt.rgba(1, 1, 1, 0.10)
         }
 
-        Item {
-            width: parent.width
-            height: Math.max(link.implicitHeight, hintText.implicitHeight)
+        UI.Label {
+            id: link
+            width: Math.min(implicitWidth, column.width)
+            size: 12.5
+            color: panel.accent
+            font.underline: linkMouse.containsMouse
+            text: panel.linkText
+            visible: text.length > 0
 
-            UI.Label {
-                id: link
-                anchors.left: parent.left
-                anchors.verticalCenter: parent.verticalCenter
-                size: 12.5
-                color: panel.accent
-                font.underline: linkMouse.containsMouse
-                text: panel.linkText
-                visible: text.length > 0
+            Accessible.role: Accessible.Link
+            Accessible.name: text
+            Accessible.onPressAction: panel.linkActivated()
 
-                Accessible.role: Accessible.Link
-                Accessible.name: text
-                Accessible.onPressAction: panel.linkActivated()
-
-                MouseArea {
-                    id: linkMouse
-                    anchors.fill: parent
-                    anchors.margins: -4
-                    hoverEnabled: true
-                    cursorShape: Qt.PointingHandCursor
-                    onClicked: panel.linkActivated()
-                }
-            }
-            UI.Label {
-                id: hintText
-                anchors.right: parent.right
-                anchors.verticalCenter: parent.verticalCenter
-                size: 12
-                color: panel.inkFaint
-                text: panel.hint
-                visible: text.length > 0
+            MouseArea {
+                id: linkMouse
+                anchors.fill: parent
+                anchors.margins: -4
+                hoverEnabled: true
+                cursorShape: Qt.PointingHandCursor
+                onClicked: panel.linkActivated()
             }
         }
     }

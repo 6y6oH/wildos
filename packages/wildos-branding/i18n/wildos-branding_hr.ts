@@ -2588,10 +2588,6 @@
             <translation>Otvori Upravitelj zadataka</translation>
         </message>
         <message>
-            <source>Right-click for options</source>
-            <translation>Desni klik za mogućnosti</translation>
-        </message>
-        <message>
             <source>60 seconds ago</source>
             <translation>Prije 60 sekundi</translation>
         </message>

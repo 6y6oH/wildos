@@ -2586,10 +2586,6 @@
             <translation>Отваряне на Диспечер на задачите</translation>
         </message>
         <message>
-            <source>Right-click for options</source>
-            <translation>Щракнете с десния бутон за опции</translation>
-        </message>
-        <message>
             <source>60 seconds ago</source>
             <translation>Преди 60 секунди</translation>
         </message>

@@ -2588,10 +2588,6 @@
             <translation>Otwórz Menedżera zadań</translation>
         </message>
         <message>
-            <source>Right-click for options</source>
-            <translation>Kliknij prawym przyciskiem myszy, aby zobaczyć opcje</translation>
-        </message>
-        <message>
             <source>60 seconds ago</source>
             <translation>60 sekund temu</translation>
         </message>

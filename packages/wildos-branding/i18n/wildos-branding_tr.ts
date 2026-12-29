@@ -2584,10 +2584,6 @@
             <translation>Görev Yöneticisi'ni aç</translation>
         </message>
         <message>
-            <source>Right-click for options</source>
-            <translation>Seçenekler için sağ tıklayın</translation>
-        </message>
-        <message>
             <source>60 seconds ago</source>
             <translation>60 saniye önce</translation>
         </message>

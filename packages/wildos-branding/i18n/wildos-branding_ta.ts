@@ -2586,10 +2586,6 @@
             <translation>பணி மேலாளரைத் திற</translation>
         </message>
         <message>
-            <source>Right-click for options</source>
-            <translation>விருப்பங்களுக்கு வலது கிளிக் செய்யவும்</translation>
-        </message>
-        <message>
             <source>60 seconds ago</source>
             <translation>60 வினாடிகளுக்கு முன்</translation>
         </message>
