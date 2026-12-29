@@ -71,6 +71,8 @@ PageScroll {
 
     // The smoothed figure needs a few readings first; until then the raw one.
     readonly property real remaining: battery.smoothedRemainingMsec > 0 ? battery.smoothedRemainingMsec : (battery.remainingMsec || 0)
+    // See PowerPage.qml: a charge limit can produce estimates of hundreds of hours.
+    readonly property real maxChargeEstimateMsec: 24 * 60 * 60 * 1000
 
     function duration(msec) {
         const minutes = Math.round(msec / 60000);
@@ -510,6 +512,9 @@ PageScroll {
                     return qsTr("%1 · fully charged").arg(pct);
                 }
                 if (battery.state === BatteryControlModel.Charging) {
+                    if (page.remaining > page.maxChargeEstimateMsec) {
+                        return qsTr("%1 · plugged in").arg(pct);
+                    }
                     return page.remaining > 0 ? qsTr("%1 · %2 until full").arg(pct).arg(page.duration(page.remaining)) : qsTr("%1 · charging").arg(pct);
                 }
                 if (battery.pluggedIn) {
