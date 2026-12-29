@@ -24825,6 +24825,22 @@
             <source>%1 updates are ready to install</source>
             <translation>%1 värskendust on installimiseks valmis</translation>
         </message>
+        <message>
+            <source>%1 needs a newer %2 than Wild OS has, and updates can't install while it is here.</source>
+            <translation>%1 vajab uuemat versiooni kui see, mis Wild OS-il on (%2), ja uuendusi ei saa paigaldada, kuni see siin on.</translation>
+        </message>
+        <message>
+            <source>%1 needs a version of %2 that Wild OS doesn't have, and updates can't install while it is here.</source>
+            <translation>%1 vajab versiooni, mida Wild OS-il pole (%2), ja uuendusi ei saa paigaldada, kuni see siin on.</translation>
+        </message>
+        <message>
+            <source>It can't be removed here, because a part of Wild OS needs it.</source>
+            <translation>Seda ei saa siin eemaldada, sest üks Wild OS-i osa vajab seda.</translation>
+        </message>
+        <message>
+            <source>These need it and would be removed too: %1.</source>
+            <translation>Need vajavad seda ja eemaldataks samuti: %1.</translation>
+        </message>
     </context>
     <context>
         <name>Users</name>

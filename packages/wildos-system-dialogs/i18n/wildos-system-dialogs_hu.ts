@@ -1129,6 +1129,10 @@
             <source>Change whether Wild OS looks for a sign-in page when it joins Wi-Fi?</source>
             <translation>Módosítja, hogy a Wild OS keressen-e bejelentkezési oldalt, amikor Wi-Fi-hez csatlakozik?</translation>
         </message>
+        <message>
+            <source>Remove an app that stops updates?</source>
+            <translation>Eltávolít egy alkalmazást, amely megakadályozza a frissítéseket?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

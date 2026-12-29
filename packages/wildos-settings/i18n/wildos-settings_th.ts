@@ -24809,6 +24809,22 @@
             <source>%1 updates are ready to install</source>
             <translation>การอัปเดต %1 รายการพร้อมติดตั้งแล้ว</translation>
         </message>
+        <message>
+            <source>%1 needs a newer %2 than Wild OS has, and updates can't install while it is here.</source>
+            <translation>%1 ต้องใช้ %2 ที่ใหม่กว่าที่ Wild OS มี และจะติดตั้งการอัปเดตไม่ได้ตราบใดที่แอปนี้ยังอยู่</translation>
+        </message>
+        <message>
+            <source>%1 needs a version of %2 that Wild OS doesn't have, and updates can't install while it is here.</source>
+            <translation>%1 ต้องใช้ %2 เวอร์ชันที่ Wild OS ไม่มี และจะติดตั้งการอัปเดตไม่ได้ตราบใดที่แอปนี้ยังอยู่</translation>
+        </message>
+        <message>
+            <source>It can't be removed here, because a part of Wild OS needs it.</source>
+            <translation>ลบออกจากที่นี่ไม่ได้ เพราะส่วนหนึ่งของ Wild OS ต้องใช้แอปนี้</translation>
+        </message>
+        <message>
+            <source>These need it and would be removed too: %1.</source>
+            <translation>รายการเหล่านี้ต้องใช้แอปนี้และจะถูกลบออกด้วย: %1</translation>
+        </message>
     </context>
     <context>
         <name>Users</name>

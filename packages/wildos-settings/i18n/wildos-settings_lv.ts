@@ -24841,6 +24841,22 @@
             <source>%1 updates are ready to install</source>
             <translation>%1 atjauninājumi ir gatavi instalēšanai</translation>
         </message>
+        <message>
+            <source>%1 needs a newer %2 than Wild OS has, and updates can't install while it is here.</source>
+            <translation>%1 nepieciešama jaunāka %2 versija, nekā ir Wild OS, un, kamēr šī lietotne ir šeit, atjauninājumus nevar instalēt.</translation>
+        </message>
+        <message>
+            <source>%1 needs a version of %2 that Wild OS doesn't have, and updates can't install while it is here.</source>
+            <translation>%1 nepieciešama %2 versija, kuras Wild OS nav, un, kamēr šī lietotne ir šeit, atjauninājumus nevar instalēt.</translation>
+        </message>
+        <message>
+            <source>It can't be removed here, because a part of Wild OS needs it.</source>
+            <translation>Šeit to nevar noņemt, jo tā ir vajadzīga kādai Wild OS daļai.</translation>
+        </message>
+        <message>
+            <source>These need it and would be removed too: %1.</source>
+            <translation>Šīm tā ir vajadzīga, un tās arī tiktu noņemtas: %1.</translation>
+        </message>
     </context>
     <context>
         <name>Users</name>

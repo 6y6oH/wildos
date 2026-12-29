@@ -24825,6 +24825,22 @@
             <source>%1 updates are ready to install</source>
             <translation>%1 ενημερώσεις είναι έτοιμες για εγκατάσταση</translation>
         </message>
+        <message>
+            <source>%1 needs a newer %2 than Wild OS has, and updates can't install while it is here.</source>
+            <translation>Η εφαρμογή %1 χρειάζεται νεότερη έκδοση του %2 από αυτήν που έχει το Wild OS, και οι ενημερώσεις δεν μπορούν να εγκατασταθούν όσο βρίσκεται εδώ.</translation>
+        </message>
+        <message>
+            <source>%1 needs a version of %2 that Wild OS doesn't have, and updates can't install while it is here.</source>
+            <translation>Η εφαρμογή %1 χρειάζεται μια έκδοση του %2 που το Wild OS δεν διαθέτει, και οι ενημερώσεις δεν μπορούν να εγκατασταθούν όσο βρίσκεται εδώ.</translation>
+        </message>
+        <message>
+            <source>It can't be removed here, because a part of Wild OS needs it.</source>
+            <translation>Δεν μπορεί να αφαιρεθεί από εδώ, επειδή τη χρειάζεται ένα μέρος του Wild OS.</translation>
+        </message>
+        <message>
+            <source>These need it and would be removed too: %1.</source>
+            <translation>Αυτά τη χρειάζονται και θα αφαιρεθούν επίσης: %1.</translation>
+        </message>
     </context>
     <context>
         <name>Users</name>

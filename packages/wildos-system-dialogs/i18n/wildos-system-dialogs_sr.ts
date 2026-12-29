@@ -1131,6 +1131,10 @@
             <source>Change whether Wild OS looks for a sign-in page when it joins Wi-Fi?</source>
             <translation>Променити да ли Wild OS тражи страницу за пријаву када се повеже на Wi-Fi?</translation>
         </message>
+        <message>
+            <source>Remove an app that stops updates?</source>
+            <translation>Уклонити апликацију која зауставља ажурирања?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

@@ -24809,6 +24809,22 @@
             <source>%1 updates are ready to install</source>
             <translation>업데이트 %1개를 설치할 준비가 되었습니다</translation>
         </message>
+        <message>
+            <source>%1 needs a newer %2 than Wild OS has, and updates can't install while it is here.</source>
+            <translation>%1에는 Wild OS에 있는 것보다 새로운 %2이(가) 필요하며, 이 앱이 있는 동안에는 업데이트를 설치할 수 없습니다.</translation>
+        </message>
+        <message>
+            <source>%1 needs a version of %2 that Wild OS doesn't have, and updates can't install while it is here.</source>
+            <translation>%1에는 Wild OS에 없는 버전의 %2이(가) 필요하며, 이 앱이 있는 동안에는 업데이트를 설치할 수 없습니다.</translation>
+        </message>
+        <message>
+            <source>It can't be removed here, because a part of Wild OS needs it.</source>
+            <translation>Wild OS의 일부에 필요하므로 여기서 제거할 수 없습니다.</translation>
+        </message>
+        <message>
+            <source>These need it and would be removed too: %1.</source>
+            <translation>다음 항목도 이 앱이 필요하므로 함께 제거됩니다: %1.</translation>
+        </message>
     </context>
     <context>
         <name>Users</name>

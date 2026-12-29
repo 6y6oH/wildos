@@ -24825,6 +24825,22 @@
             <source>%1 updates are ready to install</source>
             <translation>%1 actualitzacions a punt per instal·lar</translation>
         </message>
+        <message>
+            <source>%1 needs a newer %2 than Wild OS has, and updates can't install while it is here.</source>
+            <translation>%1 necessita una versió de %2 més nova que la de Wild OS, i les actualitzacions no es poden instal·lar mentre sigui aquí.</translation>
+        </message>
+        <message>
+            <source>%1 needs a version of %2 that Wild OS doesn't have, and updates can't install while it is here.</source>
+            <translation>%1 necessita una versió de %2 que Wild OS no té, i les actualitzacions no es poden instal·lar mentre sigui aquí.</translation>
+        </message>
+        <message>
+            <source>It can't be removed here, because a part of Wild OS needs it.</source>
+            <translation>No es pot eliminar des d'aquí, perquè una part de Wild OS la necessita.</translation>
+        </message>
+        <message>
+            <source>These need it and would be removed too: %1.</source>
+            <translation>Aquestes la necessiten i també s'eliminarien: %1.</translation>
+        </message>
     </context>
     <context>
         <name>Users</name>

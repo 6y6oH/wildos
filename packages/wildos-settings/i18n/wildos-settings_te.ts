@@ -24825,6 +24825,22 @@
             <source>%1 updates are ready to install</source>
             <translation>%1 నవీకరణలు ఇన్‌స్టాల్ చేయడానికి సిద్ధంగా ఉన్నాయి</translation>
         </message>
+        <message>
+            <source>%1 needs a newer %2 than Wild OS has, and updates can't install while it is here.</source>
+            <translation>%1కి Wild OSలో ఉన్నదాని కంటే కొత్త %2 అవసరం, ఇది ఇక్కడ ఉన్నంత వరకు నవీకరణలు ఇన్‌స్టాల్ కావు.</translation>
+        </message>
+        <message>
+            <source>%1 needs a version of %2 that Wild OS doesn't have, and updates can't install while it is here.</source>
+            <translation>%1కి Wild OSలో లేని %2 వెర్షన్ అవసరం, ఇది ఇక్కడ ఉన్నంత వరకు నవీకరణలు ఇన్‌స్టాల్ కావు.</translation>
+        </message>
+        <message>
+            <source>It can't be removed here, because a part of Wild OS needs it.</source>
+            <translation>Wild OSలోని ఒక భాగానికి ఇది అవసరం కాబట్టి, దీన్ని ఇక్కడ తీసివేయడం కుదరదు.</translation>
+        </message>
+        <message>
+            <source>These need it and would be removed too: %1.</source>
+            <translation>వీటికి ఇది అవసరం, కాబట్టి ఇవి కూడా తీసివేయబడతాయి: %1.</translation>
+        </message>
     </context>
     <context>
         <name>Users</name>

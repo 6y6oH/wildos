@@ -1130,6 +1130,10 @@
             <source>Change whether Wild OS looks for a sign-in page when it joins Wi-Fi?</source>
             <translation>Muutetaanko sitä, etsiikö Wild OS kirjautumissivua liittyessään Wi-Fi-verkkoon?</translation>
         </message>
+        <message>
+            <source>Remove an app that stops updates?</source>
+            <translation>Poistetaanko sovellus, joka estää päivitykset?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

@@ -1130,6 +1130,10 @@
             <source>Change whether Wild OS looks for a sign-in page when it joins Wi-Fi?</source>
             <translation>Wi-Fi शी जोडताना Wild OS ने साइन-इन पेज शोधावे की नाही, हे बदलायचे?</translation>
         </message>
+        <message>
+            <source>Remove an app that stops updates?</source>
+            <translation>अपडेट थांबवणारे ॲप काढून टाकायचे?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

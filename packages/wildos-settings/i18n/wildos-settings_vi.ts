@@ -24809,6 +24809,22 @@
             <source>%1 updates are ready to install</source>
             <translation>%1 bản cập nhật sẵn sàng để cài đặt</translation>
         </message>
+        <message>
+            <source>%1 needs a newer %2 than Wild OS has, and updates can't install while it is here.</source>
+            <translation>%1 cần %2 mới hơn bản có trong Wild OS, và không thể cài đặt bản cập nhật khi ứng dụng này còn ở đây.</translation>
+        </message>
+        <message>
+            <source>%1 needs a version of %2 that Wild OS doesn't have, and updates can't install while it is here.</source>
+            <translation>%1 cần một phiên bản %2 mà Wild OS không có, và không thể cài đặt bản cập nhật khi ứng dụng này còn ở đây.</translation>
+        </message>
+        <message>
+            <source>It can't be removed here, because a part of Wild OS needs it.</source>
+            <translation>Không thể xóa ứng dụng này tại đây, vì một phần của Wild OS cần nó.</translation>
+        </message>
+        <message>
+            <source>These need it and would be removed too: %1.</source>
+            <translation>Những mục này cần nó và cũng sẽ bị xóa: %1.</translation>
+        </message>
     </context>
     <context>
         <name>Users</name>

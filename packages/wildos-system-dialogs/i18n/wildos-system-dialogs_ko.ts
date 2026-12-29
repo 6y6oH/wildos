@@ -1129,6 +1129,10 @@
             <source>Change whether Wild OS looks for a sign-in page when it joins Wi-Fi?</source>
             <translation>Wi-Fi에 연결할 때 Wild OS가 로그인 페이지를 확인할지 여부를 변경할까요?</translation>
         </message>
+        <message>
+            <source>Remove an app that stops updates?</source>
+            <translation>업데이트를 막는 앱을 제거할까요?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

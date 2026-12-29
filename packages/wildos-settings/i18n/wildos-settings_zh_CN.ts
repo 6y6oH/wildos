@@ -24809,6 +24809,22 @@
             <source>%1 updates are ready to install</source>
             <translation>有 %1 个更新可供安装</translation>
         </message>
+        <message>
+            <source>%1 needs a newer %2 than Wild OS has, and updates can't install while it is here.</source>
+            <translation>%1 需要比 Wild OS 现有版本更新的 %2，只要它还在，就无法安装更新。</translation>
+        </message>
+        <message>
+            <source>%1 needs a version of %2 that Wild OS doesn't have, and updates can't install while it is here.</source>
+            <translation>%1 需要 Wild OS 没有的 %2 版本，只要它还在，就无法安装更新。</translation>
+        </message>
+        <message>
+            <source>It can't be removed here, because a part of Wild OS needs it.</source>
+            <translation>无法在此处移除它，因为 Wild OS 的某个部分需要它。</translation>
+        </message>
+        <message>
+            <source>These need it and would be removed too: %1.</source>
+            <translation>以下项目需要它，也会一并移除：%1。</translation>
+        </message>
     </context>
     <context>
         <name>Users</name>

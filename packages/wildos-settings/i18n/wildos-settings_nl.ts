@@ -24825,6 +24825,22 @@
             <source>%1 updates are ready to install</source>
             <translation>%1 updates staan klaar om te installeren</translation>
         </message>
+        <message>
+            <source>%1 needs a newer %2 than Wild OS has, and updates can't install while it is here.</source>
+            <translation>%1 heeft een nieuwere %2 nodig dan Wild OS heeft, en updates kunnen niet worden geïnstalleerd zolang deze app er is.</translation>
+        </message>
+        <message>
+            <source>%1 needs a version of %2 that Wild OS doesn't have, and updates can't install while it is here.</source>
+            <translation>%1 heeft een versie van %2 nodig die Wild OS niet heeft, en updates kunnen niet worden geïnstalleerd zolang deze app er is.</translation>
+        </message>
+        <message>
+            <source>It can't be removed here, because a part of Wild OS needs it.</source>
+            <translation>Deze app kan hier niet worden verwijderd, omdat een onderdeel van Wild OS die nodig heeft.</translation>
+        </message>
+        <message>
+            <source>These need it and would be removed too: %1.</source>
+            <translation>Deze hebben de app nodig en zouden ook worden verwijderd: %1.</translation>
+        </message>
     </context>
     <context>
         <name>Users</name>

@@ -1129,6 +1129,10 @@
             <source>Change whether Wild OS looks for a sign-in page when it joins Wi-Fi?</source>
             <translation>Wild OS'un Wi-Fi'ye katılırken oturum açma sayfası arayıp aramayacağı değiştirilsin mi?</translation>
         </message>
+        <message>
+            <source>Remove an app that stops updates?</source>
+            <translation>Güncellemeleri durduran bir uygulama kaldırılsın mı?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

@@ -1,3 +1,10 @@
+wildos-settings (0.1.362) trixie; urgency=medium
+
+  * Fix a problem names an app that stops updates because it needs a newer
+    part than Wild OS has, and can remove it if you choose (#697).
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 08:48:20 +0000
+
 wildos-settings (0.1.361) trixie; urgency=medium
 
   * An AMD graphics card that hung after the IOMMU blocked it gets direct

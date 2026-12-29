@@ -24841,6 +24841,22 @@
             <source>%1 updates are ready to install</source>
             <translation>%1 actualizări sunt pregătite pentru instalare</translation>
         </message>
+        <message>
+            <source>%1 needs a newer %2 than Wild OS has, and updates can't install while it is here.</source>
+            <translation>%1 are nevoie de o versiune %2 mai nouă decât cea din Wild OS, iar actualizările nu se pot instala cât timp este aici.</translation>
+        </message>
+        <message>
+            <source>%1 needs a version of %2 that Wild OS doesn't have, and updates can't install while it is here.</source>
+            <translation>%1 are nevoie de o versiune %2 pe care Wild OS nu o are, iar actualizările nu se pot instala cât timp este aici.</translation>
+        </message>
+        <message>
+            <source>It can't be removed here, because a part of Wild OS needs it.</source>
+            <translation>Nu poate fi eliminată de aici, deoarece o parte din Wild OS are nevoie de ea.</translation>
+        </message>
+        <message>
+            <source>These need it and would be removed too: %1.</source>
+            <translation>Acestea au nevoie de ea și ar fi eliminate și ele: %1.</translation>
+        </message>
     </context>
     <context>
         <name>Users</name>

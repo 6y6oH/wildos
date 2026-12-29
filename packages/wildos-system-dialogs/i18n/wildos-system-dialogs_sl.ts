@@ -1132,6 +1132,10 @@
             <source>Change whether Wild OS looks for a sign-in page when it joins Wi-Fi?</source>
             <translation>Želite spremeniti, ali Wild OS ob povezavi z omrežjem Wi-Fi išče stran za prijavo?</translation>
         </message>
+        <message>
+            <source>Remove an app that stops updates?</source>
+            <translation>Želite odstraniti aplikacijo, ki preprečuje posodobitve?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

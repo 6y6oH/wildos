@@ -1129,6 +1129,10 @@
             <source>Change whether Wild OS looks for a sign-in page when it joins Wi-Fi?</source>
             <translation>Tukar sama ada Wild OS mencari halaman daftar masuk apabila menyertai Wi-Fi?</translation>
         </message>
+        <message>
+            <source>Remove an app that stops updates?</source>
+            <translation>Alih keluar apl yang menghalang kemas kini?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

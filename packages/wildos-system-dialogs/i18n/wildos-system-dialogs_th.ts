@@ -1129,6 +1129,10 @@
             <source>Change whether Wild OS looks for a sign-in page when it joins Wi-Fi?</source>
             <translation>เปลี่ยนการตรวจหาหน้าลงชื่อเข้าใช้ของ Wild OS เมื่อเข้าร่วม Wi-Fi หรือไม่</translation>
         </message>
+        <message>
+            <source>Remove an app that stops updates?</source>
+            <translation>ลบแอปที่ขัดขวางการอัปเดตหรือไม่</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

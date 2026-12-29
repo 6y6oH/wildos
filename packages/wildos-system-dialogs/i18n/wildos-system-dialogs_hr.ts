@@ -1131,6 +1131,10 @@
             <source>Remove Windows mode? Windows and the programs in it are deleted.</source>
             <translation>Ukloniti Windows način rada? Windows i programi u njemu bit će izbrisani.</translation>
         </message>
+        <message>
+            <source>Remove an app that stops updates?</source>
+            <translation>Ukloniti aplikaciju koja sprječava ažuriranja?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

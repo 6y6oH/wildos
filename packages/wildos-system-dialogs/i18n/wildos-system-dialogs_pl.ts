@@ -1131,6 +1131,10 @@
             <source>Change whether Wild OS looks for a sign-in page when it joins Wi-Fi?</source>
             <translation>Zmienić, czy Wild OS ma szukać strony logowania po połączeniu z Wi-Fi?</translation>
         </message>
+        <message>
+            <source>Remove an app that stops updates?</source>
+            <translation>Usunąć aplikację, która blokuje aktualizacje?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

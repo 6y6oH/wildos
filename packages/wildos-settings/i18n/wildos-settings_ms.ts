@@ -24809,6 +24809,22 @@
             <source>%1 updates are ready to install</source>
             <translation>%1 kemas kini sedia untuk dipasang</translation>
         </message>
+        <message>
+            <source>%1 needs a newer %2 than Wild OS has, and updates can't install while it is here.</source>
+            <translation>%1 memerlukan %2 yang lebih baharu daripada yang dimiliki oleh Wild OS, dan kemas kini tidak dapat dipasang selagi ia ada di sini.</translation>
+        </message>
+        <message>
+            <source>%1 needs a version of %2 that Wild OS doesn't have, and updates can't install while it is here.</source>
+            <translation>%1 memerlukan versi %2 yang tidak dimiliki oleh Wild OS, dan kemas kini tidak dapat dipasang selagi ia ada di sini.</translation>
+        </message>
+        <message>
+            <source>It can't be removed here, because a part of Wild OS needs it.</source>
+            <translation>Ia tidak dapat dialih keluar di sini, kerana sebahagian Wild OS memerlukannya.</translation>
+        </message>
+        <message>
+            <source>These need it and would be removed too: %1.</source>
+            <translation>Ini memerlukannya dan akan dialih keluar juga: %1.</translation>
+        </message>
     </context>
     <context>
         <name>Users</name>

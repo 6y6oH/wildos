@@ -24841,6 +24841,22 @@
             <source>%1 updates are ready to install</source>
             <translation>Aktualizace připravené k instalaci: %1</translation>
         </message>
+        <message>
+            <source>%1 needs a newer %2 than Wild OS has, and updates can't install while it is here.</source>
+            <translation>%1 potřebuje novější verzi %2, než má Wild OS, a dokud je tady, aktualizace nejde nainstalovat.</translation>
+        </message>
+        <message>
+            <source>%1 needs a version of %2 that Wild OS doesn't have, and updates can't install while it is here.</source>
+            <translation>%1 potřebuje verzi %2, kterou Wild OS nemá, a dokud je tady, aktualizace nejde nainstalovat.</translation>
+        </message>
+        <message>
+            <source>It can't be removed here, because a part of Wild OS needs it.</source>
+            <translation>Tady ji nejde odebrat, protože ji potřebuje část Wild OS.</translation>
+        </message>
+        <message>
+            <source>These need it and would be removed too: %1.</source>
+            <translation>Tyto ji potřebují a odebraly by se také: %1.</translation>
+        </message>
     </context>
     <context>
         <name>Users</name>

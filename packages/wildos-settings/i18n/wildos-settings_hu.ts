@@ -24809,6 +24809,22 @@
             <source>%1 updates are ready to install</source>
             <translation>%1 frissítés telepítésre kész</translation>
         </message>
+        <message>
+            <source>%1 needs a newer %2 than Wild OS has, and updates can't install while it is here.</source>
+            <translation>A(z) %1 újabb %2 verziót igényel, mint ami a Wild OS-ben van, és amíg itt van, a frissítések nem telepíthetők.</translation>
+        </message>
+        <message>
+            <source>%1 needs a version of %2 that Wild OS doesn't have, and updates can't install while it is here.</source>
+            <translation>A(z) %1 olyan %2 verziót igényel, amely a Wild OS-ben nincs meg, és amíg itt van, a frissítések nem telepíthetők.</translation>
+        </message>
+        <message>
+            <source>It can't be removed here, because a part of Wild OS needs it.</source>
+            <translation>Itt nem távolítható el, mert a Wild OS egyik részének szüksége van rá.</translation>
+        </message>
+        <message>
+            <source>These need it and would be removed too: %1.</source>
+            <translation>Ezeknek szükségük van rá, és szintén el lennének távolítva: %1.</translation>
+        </message>
     </context>
     <context>
         <name>Users</name>

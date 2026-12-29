@@ -24841,6 +24841,22 @@
             <source>%1 updates are ready to install</source>
             <translation>Ажурирања спремна за инсталирање: %1</translation>
         </message>
+        <message>
+            <source>%1 needs a newer %2 than Wild OS has, and updates can't install while it is here.</source>
+            <translation>%1 тражи новију верзију за %2 од оне коју Wild OS има и ажурирања не могу да се инсталирају док је овде.</translation>
+        </message>
+        <message>
+            <source>%1 needs a version of %2 that Wild OS doesn't have, and updates can't install while it is here.</source>
+            <translation>%1 тражи верзију за %2 коју Wild OS нема и ажурирања не могу да се инсталирају док је овде.</translation>
+        </message>
+        <message>
+            <source>It can't be removed here, because a part of Wild OS needs it.</source>
+            <translation>Не може да се уклони овде јер је потребна једном делу Wild OS-а.</translation>
+        </message>
+        <message>
+            <source>These need it and would be removed too: %1.</source>
+            <translation>Овима је потребна и такође би биле уклоњене: %1.</translation>
+        </message>
     </context>
     <context>
         <name>Users</name>

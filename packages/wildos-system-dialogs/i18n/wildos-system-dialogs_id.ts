@@ -1129,6 +1129,10 @@
             <source>Remove Windows mode? Windows and the programs in it are deleted.</source>
             <translation>Hapus Mode Windows? Windows dan program di dalamnya akan dihapus.</translation>
         </message>
+        <message>
+            <source>Remove an app that stops updates?</source>
+            <translation>Hapus aplikasi yang menghentikan pembaruan?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

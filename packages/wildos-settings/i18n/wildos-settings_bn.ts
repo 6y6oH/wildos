@@ -24825,6 +24825,22 @@
             <source>%1 updates are ready to install</source>
             <translation>%1টি আপডেট ইনস্টলের জন্য প্রস্তুত</translation>
         </message>
+        <message>
+            <source>%1 needs a newer %2 than Wild OS has, and updates can't install while it is here.</source>
+            <translation>%1-এর জন্য Wild OS-এ থাকা সংস্করণের চেয়ে নতুন %2 দরকার, আর এটি থাকা পর্যন্ত আপডেট ইনস্টল করা যাবে না।</translation>
+        </message>
+        <message>
+            <source>%1 needs a version of %2 that Wild OS doesn't have, and updates can't install while it is here.</source>
+            <translation>%1-এর জন্য %2-এর এমন একটি সংস্করণ দরকার যা Wild OS-এ নেই, আর এটি থাকা পর্যন্ত আপডেট ইনস্টল করা যাবে না।</translation>
+        </message>
+        <message>
+            <source>It can't be removed here, because a part of Wild OS needs it.</source>
+            <translation>এটি এখান থেকে সরানো যাবে না, কারণ Wild OS-এর একটি অংশের এটি দরকার।</translation>
+        </message>
+        <message>
+            <source>These need it and would be removed too: %1.</source>
+            <translation>এগুলোর এটি দরকার, তাই এগুলোও সরানো হবে: %1।</translation>
+        </message>
     </context>
     <context>
         <name>Users</name>

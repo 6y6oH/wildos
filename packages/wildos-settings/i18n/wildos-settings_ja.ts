@@ -24809,6 +24809,22 @@
             <source>%1 updates are ready to install</source>
             <translation>%1 件の更新プログラムをインストールできます</translation>
         </message>
+        <message>
+            <source>%1 needs a newer %2 than Wild OS has, and updates can't install while it is here.</source>
+            <translation>%1 には Wild OS にあるものより新しい %2 が必要です。これがある間は更新をインストールできません。</translation>
+        </message>
+        <message>
+            <source>%1 needs a version of %2 that Wild OS doesn't have, and updates can't install while it is here.</source>
+            <translation>%1 には Wild OS にないバージョンの %2 が必要です。これがある間は更新をインストールできません。</translation>
+        </message>
+        <message>
+            <source>It can't be removed here, because a part of Wild OS needs it.</source>
+            <translation>Wild OS の一部がこれを必要としているため、ここでは削除できません。</translation>
+        </message>
+        <message>
+            <source>These need it and would be removed too: %1.</source>
+            <translation>次のものもこれを必要としているため、一緒に削除されます: %1。</translation>
+        </message>
     </context>
     <context>
         <name>Users</name>

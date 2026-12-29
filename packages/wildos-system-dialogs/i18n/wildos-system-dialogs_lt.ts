@@ -1131,6 +1131,10 @@
             <source>Change whether Wild OS looks for a sign-in page when it joins Wi-Fi?</source>
             <translation>Pakeisti, ar Wild OS, jungdamasi prie Wi-Fi, ieško prisijungimo puslapio?</translation>
         </message>
+        <message>
+            <source>Remove an app that stops updates?</source>
+            <translation>Pašalinti programą, kuri stabdo naujinimus?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

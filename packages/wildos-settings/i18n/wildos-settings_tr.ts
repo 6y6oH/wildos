@@ -24809,6 +24809,22 @@
             <source>%1 updates are ready to install</source>
             <translation>%1 güncelleştirme yüklenmeye hazır</translation>
         </message>
+        <message>
+            <source>%1 needs a newer %2 than Wild OS has, and updates can't install while it is here.</source>
+            <translation>%1, Wild OS'ta bulunandan daha yeni bir %2 gerektiriyor ve burada olduğu sürece güncellemeler yüklenemez.</translation>
+        </message>
+        <message>
+            <source>%1 needs a version of %2 that Wild OS doesn't have, and updates can't install while it is here.</source>
+            <translation>%1, Wild OS'ta bulunmayan bir %2 sürümü gerektiriyor ve burada olduğu sürece güncellemeler yüklenemez.</translation>
+        </message>
+        <message>
+            <source>It can't be removed here, because a part of Wild OS needs it.</source>
+            <translation>Wild OS'un bir parçası buna gerek duyduğu için buradan kaldırılamaz.</translation>
+        </message>
+        <message>
+            <source>These need it and would be removed too: %1.</source>
+            <translation>Bunlar ona gerek duyuyor ve onlar da kaldırılır: %1.</translation>
+        </message>
     </context>
     <context>
         <name>Users</name>

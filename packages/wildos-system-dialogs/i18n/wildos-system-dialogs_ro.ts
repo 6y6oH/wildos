@@ -1131,6 +1131,10 @@
             <source>Change whether Wild OS looks for a sign-in page when it joins Wi-Fi?</source>
             <translation>Modificați dacă Wild OS caută o pagină de conectare când se conectează la o rețea Wi-Fi?</translation>
         </message>
+        <message>
+            <source>Remove an app that stops updates?</source>
+            <translation>Eliminați o aplicație care oprește actualizările?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

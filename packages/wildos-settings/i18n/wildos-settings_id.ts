@@ -24809,6 +24809,22 @@
             <source>%1 updates are ready to install</source>
             <translation>%1 pembaruan siap diinstal</translation>
         </message>
+        <message>
+            <source>%1 needs a newer %2 than Wild OS has, and updates can't install while it is here.</source>
+            <translation>%1 memerlukan %2 yang lebih baru daripada yang dimiliki Wild OS, dan pembaruan tidak bisa dipasang selama aplikasi ini ada.</translation>
+        </message>
+        <message>
+            <source>%1 needs a version of %2 that Wild OS doesn't have, and updates can't install while it is here.</source>
+            <translation>%1 memerlukan versi %2 yang tidak dimiliki Wild OS, dan pembaruan tidak bisa dipasang selama aplikasi ini ada.</translation>
+        </message>
+        <message>
+            <source>It can't be removed here, because a part of Wild OS needs it.</source>
+            <translation>Aplikasi ini tidak bisa dihapus di sini, karena ada bagian Wild OS yang memerlukannya.</translation>
+        </message>
+        <message>
+            <source>These need it and would be removed too: %1.</source>
+            <translation>Ini memerlukannya dan akan ikut dihapus: %1.</translation>
+        </message>
     </context>
     <context>
         <name>Users</name>
