@@ -1,3 +1,10 @@
+wildos-files (0.1.102) trixie; urgency=medium
+
+  * Encrypted partitions inside the PC, such as another Linux, show in Files.
+    Opening one asks for its password (#760).
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 22:00:00 +0000
+
 wildos-files (0.1.101) trixie; urgency=medium
 
   * Videos over 100 MB show their picture too (#739).

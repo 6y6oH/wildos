@@ -147,6 +147,23 @@ bool removableDevice(const Solid::Device &device)
     return false;
 }
 
+// Whether an encrypted volume is unlocked and holds something other than a
+// file system. Solid doesn't list what is inside then, so UDisks says.
+bool opensToOther(const QString &udi)
+{
+    QDBusMessage ask = QDBusMessage::createMethodCall(QStringLiteral("org.freedesktop.UDisks2"), udi,
+                                                      QStringLiteral("org.freedesktop.DBus.Properties"), QStringLiteral("Get"));
+    ask.setArguments({QStringLiteral("org.freedesktop.UDisks2.Encrypted"), QStringLiteral("CleartextDevice")});
+    const QDBusReply<QVariant> reply = QDBusConnection::systemBus().call(ask, QDBus::Block, 2000);
+    const QString inner = reply.isValid() ? qvariant_cast<QDBusObjectPath>(reply.value()).path() : QString();
+    if (inner.length() < 2) {
+        return false;
+    }
+    const Solid::Device device(inner);
+    const auto volume = device.as<Solid::StorageVolume>();
+    return !volume || volume->usage() != Solid::StorageVolume::FileSystem;
+}
+
 bool isNtfs(const QString &fsType)
 {
     return fsType == QLatin1String("ntfs") || fsType == QLatin1String("ntfs3") || fsType == QLatin1String("ntfs-3g");
@@ -376,14 +393,20 @@ QList<Drive> Drives::scan() const
             continue;
         }
         const bool removable = removableDevice(device);
-        // An encrypted USB stick shows as itself, locked or not: opening it
-        // asks for its password, and once open the file system inside is
-        // not listed a second time.
+        // An encrypted drive shows as itself, locked or not, be it a USB
+        // stick or another Linux on this PC (#760): opening it asks for its
+        // password, and once open the file system inside is not listed a
+        // second time.
         const bool encrypted = volume && volume->usage() == Solid::StorageVolume::Encrypted;
-        if (volume && (volume->isIgnored() || (volume->usage() != Solid::StorageVolume::FileSystem && !(encrypted && removable)))) {
+        if (volume && (volume->isIgnored() || (volume->usage() != Solid::StorageVolume::FileSystem && !encrypted))) {
             continue;
         }
-        if (volume && !encrypted && removableDevice(volume->encryptedContainer())) {
+        if (volume && !encrypted && volume->encryptedContainer().isValid()) {
+            continue;
+        }
+        // Open, with no file system of its own inside: swap, or a set of
+        // volumes that are listed themselves.
+        if (encrypted && !access->isAccessible() && opensToOther(device.udi())) {
             continue;
         }
         QString image;
