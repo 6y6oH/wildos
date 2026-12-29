@@ -145,7 +145,10 @@ T.Menu {
             build();
         }
     }
-    onAboutToShow: buildWaiting()
+    onAboutToShow: {
+        buildWaiting();
+        PressOrigin.settle();
+    }
     Connections {
         target: control.waiting ? Style : null
         function onStartedChanged() {
