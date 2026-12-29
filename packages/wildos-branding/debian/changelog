@@ -1,3 +1,14 @@
+wildos-branding (0.1.334) trixie; urgency=medium
+
+  * Start shows a scroll bar when there are more pinned apps below, and
+    opens at an app you have just pinned (#688).
+  * Pressing Space to wake the lock screen no longer types a space into the
+    password (#695).
+  * The copy window shows percent, speed and time left by items when a phone
+    or camera doesn't say how many bytes have come over (#699).
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 07:54:55 +0000
+
 wildos-branding (0.1.333) trixie; urgency=medium
 
   * Open sign-in page in Quick Settings lets the page's names be looked up.

@@ -1,3 +1,11 @@
+wildos-live (0.1.6) trixie; urgency=medium
+
+  * Install with safe graphics opens the installer instead of a black
+    screen, and an installer screen that fails gets a second try without
+    graphics acceleration (#691).
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 07:54:55 +0000
+
 wildos-live (0.1.5) trixie; urgency=medium
 
   * A keyboard layout picked in Settings works on the USB stick: Settings

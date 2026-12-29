@@ -1,3 +1,10 @@
+wildos-settings (0.1.361) trixie; urgency=medium
+
+  * An AMD graphics card that hung after the IOMMU blocked it gets direct
+    memory access from the next start-up (#705).
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 07:54:55 +0000
+
 wildos-settings (0.1.360) trixie; urgency=medium
 
   * Encrypted DNS never falls back to plain text. After an interruption the
