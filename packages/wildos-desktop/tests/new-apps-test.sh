@@ -33,18 +33,18 @@ expect() {
     [ "$got" = "$2" ] || { echo "new-apps: $1: asked for '$got', not '$2'" >&2; exit 1; }
 }
 
-fresh; "$here/../files/new-apps"; expect "an update" "one two"
-"$here/../files/new-apps"; expect "a second run" "one two"
-: > "$tmp/installed"; "$here/../files/new-apps"; expect "removed afterwards" "one two"
-echo three >> "$tmp/list"; "$here/../files/new-apps"; expect "a later app" "one two three"
+fresh; sh "$here/../files/new-apps"; expect "an update" "one two"
+sh "$here/../files/new-apps"; expect "a second run" "one two"
+: > "$tmp/installed"; sh "$here/../files/new-apps"; expect "removed afterwards" "one two"
+echo three >> "$tmp/list"; sh "$here/../files/new-apps"; expect "a later app" "one two three"
 printf 'one\ntwo\n' > "$tmp/list"
 
-fresh; "$here/../files/new-apps" --mark; "$here/../files/new-apps"; expect "a new installation" ""
-fresh; echo one > "$tmp/installed"; "$here/../files/new-apps"; expect "one from the Store" "two"
+fresh; sh "$here/../files/new-apps" --mark; sh "$here/../files/new-apps"; expect "a new installation" ""
+fresh; echo one > "$tmp/installed"; sh "$here/../files/new-apps"; expect "one from the Store" "two"
 fresh; echo '2026-12-28 10:00:00 remove two:amd64 0.1.1 <none>' > "$tmp/dpkg.log"
-"$here/../files/new-apps"; expect "removed before" "one"
+sh "$here/../files/new-apps"; expect "removed before" "one"
 
 fresh; touch "$tmp/offline"
-if "$here/../files/new-apps"; then echo "new-apps: offline counted as done" >&2; exit 1; fi
-mv "$tmp/offline" "$tmp/online"; "$here/../files/new-apps"; expect "back online" "one two"
+if sh "$here/../files/new-apps"; then echo "new-apps: offline counted as done" >&2; exit 1; fi
+mv "$tmp/offline" "$tmp/online"; sh "$here/../files/new-apps"; expect "back online" "one two"
 echo "new-apps: ok"
