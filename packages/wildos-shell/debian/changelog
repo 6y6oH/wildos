@@ -1,3 +1,10 @@
+wildos-shell (0.1.142) trixie; urgency=medium
+
+  * Built against the KWin that redraws a title bar without copying the whole
+    window back from the graphics card (#753).
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 22:00:00 +0000
+
 wildos-shell (0.1.141) trixie; urgency=medium
 
   * The icon of an app on its way goes when the app's window opens under
