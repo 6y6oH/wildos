@@ -1065,8 +1065,18 @@ private:
             Value batch;
             std::size_t end = 0;
             if (!pyjson::rawDecode(std::string_view(buffer).substr(at), batch, end)) {
-                buffer.erase(0, at);
-                return;
+                // Each batch ends with a bracket on a line of its own. Without
+                // one the rest is still to come; with one it will never read,
+                // and waiting for more would leave the lights as they are for
+                // good (#690).
+                const std::size_t close = buffer.find("\n]\n", at);
+                if (close == std::string::npos) {
+                    buffer.erase(0, at);
+                    return;
+                }
+                std::fprintf(stderr, "skipped %zu bytes from pw-dump that could not be read\n", close - at);
+                buffer.erase(0, close + 3);
+                continue;
             }
             buffer.erase(0, at + end);
             const Array *list = batch.arr();

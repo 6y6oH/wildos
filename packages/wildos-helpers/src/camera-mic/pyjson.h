@@ -54,7 +54,8 @@ std::string dumps(const Value &value);
 bool loads(std::string_view text, Value &out);
 
 // JSONDecoder.raw_decode: one value at the very start of text, and where
-// it ended.
+// it ended. pw-dump writes a key and no value at all for the kinds of
+// parameter it does not know (bytes, bitmaps, pointers), so those are null.
 bool rawDecode(std::string_view text, Value &out, std::size_t &end);
 
 bool validUtf8(std::string_view text);

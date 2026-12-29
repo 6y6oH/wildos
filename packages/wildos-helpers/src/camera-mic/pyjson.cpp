@@ -153,6 +153,8 @@ void dump(std::string &out, const Value &value)
 struct Parser {
     std::string_view s;
     std::size_t i = 0;
+    // Takes a key with no value as null (see rawDecode).
+    bool holes = false;
 
     void ws()
     {
@@ -329,8 +331,22 @@ struct Parser {
                 ++i;
                 ws();
                 Value item;
-                if (!value(item, depth + 1))
-                    return false;
+                while (true) {
+                    if (holes && i < s.size() && s[i] == '}')
+                        break;
+                    if (!value(item, depth + 1))
+                        return false;
+                    ws();
+                    if (!holes || i >= s.size() || s[i] != ':' || !item.str())
+                        break;
+                    // What was read as the value is the next key.
+                    std::string next = *item.str();
+                    o.insert_or_assign(std::move(key), Value());
+                    key = std::move(next);
+                    item = Value();
+                    ++i;
+                    ws();
+                }
                 o.insert_or_assign(std::move(key), std::move(item));
                 ws();
                 if (i >= s.size())
@@ -467,6 +483,7 @@ bool loads(std::string_view text, Value &out)
 bool rawDecode(std::string_view text, Value &out, std::size_t &end)
 {
     Parser p{text};
+    p.holes = true;
     if (!p.value(out))
         return false;
     end = p.i;
