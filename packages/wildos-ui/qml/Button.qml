@@ -130,7 +130,10 @@ T.Button {
 
             AccessLabel {
                 id: label
-                anchors.verticalCenter: parent.verticalCenter
+                // The middle of its capitals goes in the middle of the button.
+                // Centring the line instead rounds twice, for the row and for
+                // the baseline, and Albert Sans came out a pixel or two high.
+                y: Math.round(row.parent.height / 2 + Style.capitals * font.pixelSize / 2) - Math.round(baselineOffset) - row.y
                 source: control.text
                 key: control.accessKey
                 keys: control.accessKeys

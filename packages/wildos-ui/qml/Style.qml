@@ -60,6 +60,15 @@ QtObject {
     // Settings > Personalisation > Fonts; every Label and field follows it
     // live.
     readonly property string fontFamily: Theme.fontFamily
+    // How tall its capitals are for a text size of 1, for a control that puts
+    // its words in the middle. Measured large, for the fractions.
+    readonly property real capitals: capital.tightBoundingRect.height / 200
+    readonly property TextMetrics capitalMetrics: TextMetrics {
+        id: capital
+        font.family: style.fontFamily
+        font.pixelSize: 200
+        text: "H"
+    }
     readonly property bool albertSans: fontFamily === "Albert Sans"
     // Albert Sans at a given weight looks heavier than the General Sans the
     // design is drawn in, so every weight above Regular sits one notch
