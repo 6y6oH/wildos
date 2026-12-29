@@ -34,6 +34,19 @@ disarm_hidden_scripts() {
     done
 }
 
+# Kicksecure's text console message names an account and password that don't
+# exist here. Without its executable bit it is skipped, and Wild OS's own runs
+# instead. The override keeps it so when Kicksecure updates, with the file
+# itself unchanged. In the image build it may still be NAME.dpkg-new.
+quiet_kicksecure_message() {
+    message=/etc/update-motd.d/30_dist-base-files
+    dpkg-statoverride --list "$message" >/dev/null 2>&1 \
+        || dpkg-statoverride --add root root 0644 "$message"
+    for file in "$message" "$message.dpkg-new"; do
+        if [ -f "$file" ]; then chmod 0644 "$file"; fi
+    done
+}
+
 # Somebody who set hibernation up themselves before Wild OS stopped offering
 # it (sleep.conf.d/30-wildos.conf) keeps it: they gave the kernel the place to
 # wake from. Only asked on the update that brings the file.
@@ -151,6 +164,7 @@ if [ "$1" = "configure" ]; then
 
     hand_over_unconfigured_scripts
     disarm_hidden_scripts
+    quiet_kicksecure_message
 
     # Faster encrypted SSDs and a start-up image that unpacks faster, on PCs
     # installed before these: the start-up image carries its own crypttab

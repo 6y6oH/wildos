@@ -3,6 +3,7 @@ files/40_wildos.cfg etc/default/grub.d/
 files/42_wildos_console.cfg etc/default/grub.d/
 files/issue.wildos etc/
 files/getty/wildos.conf etc/systemd/system/getty@.service.d/
+files/motd/30-wildos etc/update-motd.d/
 files/udev/80-wildos-hide-system.rules usr/lib/udev/rules.d/
 files/xkb/evdev etc/xkb/rules/
 files/xkb/symbols/pc etc/xkb/symbols/

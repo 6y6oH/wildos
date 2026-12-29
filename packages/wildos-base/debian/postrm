@@ -4,6 +4,13 @@ set -e
 hidden=/usr/share/wildos-base/grub.d-hidden
 
 if [ "$1" = "remove" ] || [ "$1" = "purge" ] || [ "$1" = "abort-install" ]; then
+    # Kicksecure's text console message, which the postinst switched off.
+    message=/etc/update-motd.d/30_dist-base-files
+    if dpkg-statoverride --list "$message" >/dev/null 2>&1; then
+        dpkg-statoverride --remove "$message"
+        if [ -f "$message" ]; then chmod 0755 "$message"; fi
+    fi
+
     # Every menu script the preinst diverted goes back to /etc/grub.d with the
     # executable bit the postinst took away, so the menu works without Wild OS.
     # A script dpkg never configured (see the postinst) is only there as
