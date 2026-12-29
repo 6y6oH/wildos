@@ -1,3 +1,12 @@
+wildos-settings (0.1.376) trixie; urgency=medium
+
+  * After installing, the card that finishes the setup shows how far the
+    chosen browser has got and about how long is left. It stayed at the start
+    until the whole download was done, which can be over two gigabytes, so it
+    looked stuck.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 22:40:00 +0000
+
 wildos-settings (0.1.375) trixie; urgency=medium
 
   * A saved Wi-Fi network's Options can switch its private hardware address
