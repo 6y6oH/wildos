@@ -1,6 +1,7 @@
 #pragma once
 
 #include <QDBusMessage>
+#include <QElapsedTimer>
 #include <QHash>
 #include <QObject>
 #include <QString>
@@ -81,7 +82,7 @@ private:
     void offerOnceAllowed(const Media &media, const QString &devnum);
     void offer(const Media &media);
     void autoPlayChosen(int token, const QString &choice, bool always);
-    void act(const Media &media, const QString &choice);
+    void act(const Media &media, const QString &choice, bool asked = false);
     void mount(const QString &block, std::function<void(const QString &)> done);
     void bluezDevice(const QString &path, const QVariantMap &properties);
 
@@ -92,6 +93,13 @@ private:
     QHash<QString, uint> m_notices; // tag to notification id
     QHash<int, Media> m_media;
     int m_nextToken = 1;
+    // What was chosen for the phone last plugged in, for when it comes back
+    // in a moment because access was allowed on its own screen.
+    struct {
+        QString syspath;
+        QString choice;
+        QElapsedTimer since;
+    } m_phoneChoice;
     // Volumes of one disk gathered for a moment, so a stick with several
     // partitions gets one toast, for the largest.
     QHash<QString, QList<Volume>> m_disks;

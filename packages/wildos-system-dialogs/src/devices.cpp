@@ -1,5 +1,6 @@
 #include "devices.h"
 
+#include "phoneready.h"
 #include "prompts.h"
 
 #include <KConfigGroup>
@@ -45,6 +46,12 @@ constexpr int setupTries = 15;
 constexpr int pairingSeconds = 60;
 // Volumes on one disk arrive one by one; they are gathered for this long.
 constexpr int gatherMs = 1500;
+// Someone who just chose to open a phone gets its window after this many
+// seconds, storage or not. Otherwise it is given time to be allowed.
+constexpr int phoneAskedSeconds = 15;
+constexpr int phoneSeconds = 180;
+// A phone back within this long is one that was allowed on its own screen.
+constexpr int phoneBackMs = 60 * 1000;
 
 QString text(const char *value)
 {
@@ -556,6 +563,13 @@ void Devices::offer(const Media &media)
         act(media, choice);
         return;
     }
+    if (media.kind == QLatin1String("phone") && m_phoneChoice.syspath == media.syspath && m_phoneChoice.since.isValid()
+        && !m_phoneChoice.since.hasExpired(phoneBackMs)) {
+        const QString chosen = m_phoneChoice.choice;
+        m_phoneChoice = {};
+        act(media, chosen);
+        return;
+    }
     const int token = m_nextToken++;
     m_media.insert(token, media);
     const QString body = media.kind == QLatin1String("card") ? tr("Select to choose what happens with memory cards.")
@@ -626,21 +640,44 @@ void Devices::autoPlayChosen(int token, const QString &choice, bool always)
         group.writeEntry(autoPlayKey(media.kind), choice, KConfig::Notify);
         config->sync();
     }
-    act(media, choice);
+    act(media, choice, true);
 }
 
-void Devices::act(const Media &media, const QString &choice)
+void Devices::act(const Media &media, const QString &choice, bool asked)
 {
     if (choice != QLatin1String("open") && choice != QLatin1String("import")) {
         return;
     }
     if (media.kind == QLatin1String("phone")) {
-        const QString photos = importer();
-        if (choice == QLatin1String("import") && !photos.isEmpty()) {
-            QProcess::startDetached(photos, {media.url});
-        } else {
-            openInFiles(media.url);
+        const auto open = [media, choice] {
+            const QString photos = importer();
+            if (choice == QLatin1String("import") && !photos.isEmpty()) {
+                QProcess::startDetached(photos, {media.url});
+            } else {
+                openInFiles(media.url);
+            }
+        };
+        if (!media.url.startsWith(QLatin1String("mtp:"))) {
+            open();
+            return;
         }
+        if (asked) {
+            m_phoneChoice.syspath = media.syspath;
+            m_phoneChoice.choice = choice;
+            m_phoneChoice.since.start();
+        }
+        const QString file = media.syspath + QStringLiteral("/devnum");
+        new PhoneReady(solidUdevPrefix + media.syspath, asked ? phoneAskedSeconds : phoneSeconds,
+                       [file, devnum = readFile(file)] {
+                           return !devnum.isEmpty() && readFile(file) == devnum;
+                       },
+                       [this, asked, open](bool ready) {
+                           m_phoneChoice = {};
+                           if (ready || asked) {
+                               open();
+                           }
+                       },
+                       this);
         return;
     }
     const QString name = media.name;

@@ -1,3 +1,11 @@
+wildos-system-dialogs (0.1.71) trixie; urgency=medium
+
+  * A phone set to open in Files by itself gets one window, once access has
+    been allowed on the phone. Each step of allowing it opened another,
+    which could come up empty (#752).
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 22:40:00 +0000
+
 wildos-system-dialogs (0.1.70) trixie; urgency=medium
 
   * A phone Wild OS has blocked asks only to be allowed; what to do with it

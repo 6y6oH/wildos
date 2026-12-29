@@ -40,7 +40,7 @@ qt_add_qml_module(wildos-dialogs
         src/updaterestart.cpp src/updaterestart.h
         src/lockupdates.cpp src/lockupdates.h
         src/session.cpp src/session.h
-        src/devices.cpp src/devices.h
+        src/devices.cpp src/phoneready.cpp src/devices.h
         src/installs.cpp src/installs.h
         src/networknotice.cpp src/networknotice.h
         src/signinnotice.cpp src/signinnotice.h
@@ -76,6 +76,11 @@ if(WILDOS_DIALOGS_TESTS)
     target_include_directories(lockupdates-test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
     target_link_libraries(lockupdates-test PRIVATE Qt6::Core Qt6::Test)
     add_test(NAME lockupdates COMMAND lockupdates-test)
+    # Plays KDE's phone service, so it needs a session bus of its own.
+    qt_add_executable(phoneready-test tests/phoneready_test.cpp src/phoneready.cpp src/phoneready.h)
+    target_include_directories(phoneready-test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
+    target_link_libraries(phoneready-test PRIVATE Qt6::Core Qt6::DBus Qt6::Test)
+    add_test(NAME phoneready COMMAND dbus-run-session -- $<TARGET_FILE:phoneready-test>)
 endif()
 
 # Runs inside whatever started a 32-bit program, sandboxes included, so it
