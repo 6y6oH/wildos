@@ -293,7 +293,10 @@ void NetworkSettings::refresh()
             if (str(p.value(wifiType), "mode") == QLatin1String("ap")) {
                 continue;
             }
+            const QString assigned = str(p.value(wifiType), "assigned-mac-address");
             wifi.append(QVariantMap{
+                {QStringLiteral("privateAddress"),
+                 assigned.isEmpty() || assigned == QLatin1String("random") || assigned == QLatin1String("stable") || assigned == QLatin1String("stable-ssid")},
                 {QStringLiteral("uuid"), uuid},
                 {QStringLiteral("name"), str(c, "id")},
                 {QStringLiteral("active"), state == activated},
@@ -672,14 +675,25 @@ void NetworkSettings::forget(const QString &uuid)
     });
 }
 
-void NetworkSettings::setWifiAutoConnect(const QString &uuid, bool on)
+void NetworkSettings::setWifiOptions(const QString &uuid, bool autoConnect, bool privateChanged, bool privateAddress)
 {
     if (!m_busy.isEmpty()) {
         return;
     }
+    QStringList settings{QStringLiteral("connection.autoconnect"), autoConnect ? QStringLiteral("yes") : QStringLiteral("no")};
+    if (privateChanged) {
+        // As setPrivateAddress does for the network in use. A router that
+        // only lets in addresses it knows never gets that far (#689).
+        const auto connection = NetworkManager::findConnectionByUuid(uuid);
+        const bool password = connection && NetShared::keepsOneAddress(NetShared::profile(connection->path()));
+        settings << QStringLiteral("802-11-wireless.cloned-mac-address")
+                 << (!privateAddress          ? QStringLiteral("permanent")
+                         : !password          ? QStringLiteral("random")
+                         : m_wifiNewAddress   ? QString()
+                                              : QStringLiteral("stable-ssid"));
+    }
     setBusy(QStringLiteral("auto:") + uuid);
-    nmcli({QStringLiteral("connection"), QStringLiteral("modify"), QStringLiteral("uuid"), uuid, QStringLiteral("connection.autoconnect"),
-           on ? QStringLiteral("yes") : QStringLiteral("no")},
+    nmcli(QStringList{QStringLiteral("connection"), QStringLiteral("modify"), QStringLiteral("uuid"), uuid} + settings,
           [this, uuid](bool ok, const QString &) {
               setBusy(QString());
               if (!ok) {

@@ -789,9 +789,14 @@ PageScroll {
         id: wifiOptionsDialog
 
         property string uuid: ""
+        property bool inUse: false
+        property bool wasPrivate: false
 
         function ask(network: var): void {
             uuid = network.uuid;
+            inUse = network.active;
+            wasPrivate = network.privateAddress;
+            wifiPrivate.checked = wasPrivate;
             title = network.name;
             wifiAuto.checked = network.autoconnect;
             open();
@@ -811,13 +816,31 @@ PageScroll {
             }
         }
 
+        // The network in use has this further up the page. Here it can be
+        // switched off for one that turns private addresses away.
+        UI.SettingRow {
+            Layout.fillWidth: true
+            Layout.leftMargin: -18
+            Layout.rightMargin: -18
+            visible: !wifiOptionsDialog.inUse
+            divider: false
+            title: qsTr("Private hardware address")
+
+            UI.Toggle {
+                id: wifiPrivate
+                anchors.verticalCenter: parent.verticalCenter
+                Accessible.name: qsTr("Private hardware address")
+            }
+        }
+
         buttons: [
             UI.Button {
                 text: qsTr("Save")
                 kind: "primary"
                 onClicked: {
                     wifiOptionsDialog.close();
-                    NetworkSettings.setWifiAutoConnect(wifiOptionsDialog.uuid, wifiAuto.checked);
+                    NetworkSettings.setWifiOptions(wifiOptionsDialog.uuid, wifiAuto.checked,
+                                                   !wifiOptionsDialog.inUse && wifiPrivate.checked !== wifiOptionsDialog.wasPrivate, wifiPrivate.checked);
                 }
             },
             UI.Button {

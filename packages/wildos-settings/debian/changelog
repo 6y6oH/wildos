@@ -1,3 +1,11 @@
+wildos-settings (0.1.375) trixie; urgency=medium
+
+  * A saved Wi-Fi network's Options can switch its private hardware address
+    off. The switch only showed while connected, so a router that lets in only
+    the addresses it knows could never be joined (#689).
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 21:55:00 +0000
+
 wildos-settings (0.1.374) trixie; urgency=medium
 
   * Privacy and security > Apps online (D741), off until it is turned on: the

@@ -35,7 +35,7 @@ class NetworkSettings : public QObject
     // [{uuid, name, kind, server, state ("on", "connecting", "dropped",
     // "off"), since (ms since epoch, 0 if unknown)}]
     Q_PROPERTY(QVariantList vpns READ vpns NOTIFY vpnsChanged)
-    // [{uuid, name, active, autoconnect, metered, lastUsed (ms, 0 never)}],
+    // [{uuid, name, active, autoconnect, privateAddress, metered, lastUsed (ms, 0 never)}],
     // the network in use first, then the most recently used.
     Q_PROPERTY(QVariantList savedWifi READ savedWifi NOTIFY savedWifiChanged)
     // The Wi-Fi or Ethernet connection in use, or empty: uuid, name, wifi,
@@ -94,7 +94,9 @@ public:
     Q_INVOKABLE void forget(const QString &uuid);
     Q_INVOKABLE void removeVpn(const QString &uuid);
     // Whether this PC joins a saved Wi-Fi network by itself.
-    Q_INVOKABLE void setWifiAutoConnect(const QString &uuid, bool on);
+    // A saved network's options. The address is left as it is unless
+    // privateChanged, as someone may have given it one by hand.
+    Q_INVOKABLE void setWifiOptions(const QString &uuid, bool autoConnect, bool privateChanged, bool privateAddress);
     // {autoStart} for any VPN, {name} to call it something else, and {user, remember} for one that signs in
     // with a name and password; .ovpn files never hold those.
     Q_INVOKABLE void setVpnOptions(const QString &uuid, const QVariantMap &options);
