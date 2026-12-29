@@ -401,19 +401,4 @@
             <translation>Ahir, %1</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>S'està preparant</translation>
-        </message>
-        <message>
-            <source>Record, mark and transcribe</source>
-            <translation>Enregistra, marca i transcriu</translation>
-        </message>
-        <message>
-            <source>Transcripts made on this PC</source>
-            <translation>Transcripcions fetes en aquest PC</translation>
-        </message>
-    </context>
 </TS>

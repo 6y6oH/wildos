@@ -401,19 +401,4 @@
             <translation>Tegnap, %1</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Előkészítés</translation>
-        </message>
-        <message>
-            <source>Record, mark and transcribe</source>
-            <translation>Rögzítés, jelölés és átírás</translation>
-        </message>
-        <message>
-            <source>Transcripts made on this PC</source>
-            <translation>Ezen a számítógépen készült átiratok</translation>
-        </message>
-    </context>
 </TS>

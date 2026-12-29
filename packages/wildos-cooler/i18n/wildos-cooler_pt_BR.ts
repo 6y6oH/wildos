@@ -1664,13 +1664,5 @@
             <source>Cooler</source>
             <translation>Cooler</translation>
         </message>
-        <message>
-            <source>Getting ready</source>
-            <translation>Preparando</translation>
-        </message>
-        <message>
-            <source>Screen, pump and fans</source>
-            <translation>Tela, bomba e ventoinhas</translation>
-        </message>
     </context>
 </TS>

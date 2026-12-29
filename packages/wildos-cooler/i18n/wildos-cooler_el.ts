@@ -1664,13 +1664,5 @@
             <source>Cooler</source>
             <translation>Cooler</translation>
         </message>
-        <message>
-            <source>Getting ready</source>
-            <translation>Προετοιμασία</translation>
-        </message>
-        <message>
-            <source>Screen, pump and fans</source>
-            <translation>Οθόνη, αντλία και ανεμιστήρες</translation>
-        </message>
     </context>
 </TS>

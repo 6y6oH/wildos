@@ -1383,19 +1383,4 @@
             <translation>Avbryt</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Gör redo</translation>
-        </message>
-        <message>
-            <source>Backs up to your own drive</source>
-            <translation>Säkerhetskopierar till din egen enhet</translation>
-        </message>
-        <message>
-            <source>Encrypted</source>
-            <translation>Krypterade</translation>
-        </message>
-    </context>
 </TS>

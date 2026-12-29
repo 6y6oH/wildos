@@ -146,19 +146,4 @@
             <translation>Sitä ei enää ole.</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Valmistellaan</translation>
-        </message>
-        <message>
-            <source>Photos and videos from your webcam</source>
-            <translation>Valokuvia ja videoita web-kamerallasi</translation>
-        </message>
-        <message>
-            <source>Kept in Pictures and Videos</source>
-            <translation>Tallennetaan Kuvat- ja Videot-kansioihin</translation>
-        </message>
-    </context>
 </TS>

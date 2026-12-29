@@ -146,19 +146,4 @@
             <translation>Tego pliku już tam nie ma.</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Przygotowywanie</translation>
-        </message>
-        <message>
-            <source>Photos and videos from your webcam</source>
-            <translation>Zdjęcia i filmy z kamery internetowej</translation>
-        </message>
-        <message>
-            <source>Kept in Pictures and Videos</source>
-            <translation>Zapisywane w folderach Obrazy i Wideo</translation>
-        </message>
-    </context>
 </TS>

@@ -868,23 +868,4 @@
             <translation>The Unarchiver вивів список цього архіву в неправильному порядку.</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>Відкриття %1</translation>
-        </message>
-        <message>
-            <source>Getting ready</source>
-            <translation>Підготовка</translation>
-        </message>
-        <message>
-            <source>ZIP, 7z, RAR, TAR and GZ</source>
-            <translation>Архіви ZIP, 7z, RAR, TAR і GZ</translation>
-        </message>
-        <message>
-            <source>Read only until you extract</source>
-            <translation>Лише для читання, доки не видобудете</translation>
-        </message>
-    </context>
 </TS>

@@ -679,19 +679,4 @@
             <translation>Atskaņot</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Notiek sagatavošana</translation>
-        </message>
-        <message>
-            <source>Plays the music on this PC</source>
-            <translation>Atskaņo mūziku šajā datorā</translation>
-        </message>
-        <message>
-            <source>Nothing streamed</source>
-            <translation>Nekas netiek straumēts</translation>
-        </message>
-    </context>
 </TS>

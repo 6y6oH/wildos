@@ -146,19 +146,4 @@
             <translation>Te datoteke ni več tam.</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Pripravljanje</translation>
-        </message>
-        <message>
-            <source>Photos and videos from your webcam</source>
-            <translation>Fotografije in videoposnetki iz spletne kamere</translation>
-        </message>
-        <message>
-            <source>Kept in Pictures and Videos</source>
-            <translation>Shranjeno v mapah Slike in Videoposnetki</translation>
-        </message>
-    </context>
 </TS>

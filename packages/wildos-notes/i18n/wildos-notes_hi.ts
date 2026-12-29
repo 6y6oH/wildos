@@ -700,19 +700,4 @@
             <translation>Super+Alt+N, नोट्स बंद होने पर भी</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>तैयार हो रहा है</translation>
-        </message>
-        <message>
-            <source>Notes kept as files on this PC</source>
-            <translation>इस PC पर फ़ाइलों के रूप में रखे नोट्स</translation>
-        </message>
-        <message>
-            <source>Super+Alt+N for a quick note</source>
-            <translation>त्वरित नोट के लिए Super+Alt+N</translation>
-        </message>
-    </context>
 </TS>

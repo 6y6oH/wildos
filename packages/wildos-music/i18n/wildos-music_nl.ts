@@ -679,19 +679,4 @@
             <translation>Afspelen</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Voorbereiden</translation>
-        </message>
-        <message>
-            <source>Plays the music on this PC</source>
-            <translation>Speelt de muziek op deze pc af</translation>
-        </message>
-        <message>
-            <source>Nothing streamed</source>
-            <translation>Niets gestreamd</translation>
-        </message>
-    </context>
 </TS>

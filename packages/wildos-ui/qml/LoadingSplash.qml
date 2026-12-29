@@ -2,8 +2,8 @@ import QtQuick
 import QtQuick.Shapes
 import QtQuick.Window
 
-// The app loading splash shared by Mail, Write, Tables and Remote (board
-// 12.5, LoSplash.dc and SplashDaily.dc): the app's icon and name, what it
+// The loading splash of Mail, Write, Tables and Slides, and of no other app
+// (board 12.5, LoSplash.dc): the app's icon and name, what it
 // is opening, two short notes and a bar gliding in the app's colour.
 // finish() fades it out into the window that takes over.
 //

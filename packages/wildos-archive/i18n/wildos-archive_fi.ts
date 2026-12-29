@@ -868,23 +868,4 @@
             <translation>The Unarchiver listasi tämän arkiston väärässä järjestyksessä.</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>Avataan %1</translation>
-        </message>
-        <message>
-            <source>Getting ready</source>
-            <translation>Valmistellaan</translation>
-        </message>
-        <message>
-            <source>ZIP, 7z, RAR, TAR and GZ</source>
-            <translation>ZIP, 7z, RAR, TAR ja GZ</translation>
-        </message>
-        <message>
-            <source>Read only until you extract</source>
-            <translation>Vain luku, kunnes purat</translation>
-        </message>
-    </context>
 </TS>

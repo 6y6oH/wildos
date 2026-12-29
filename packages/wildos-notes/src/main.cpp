@@ -13,24 +13,21 @@
 #include <KDBusService>
 
 #include <QApplication>
-#include <QColor>
 #include <QCommandLineParser>
 #include <QDebug>
 #include <QIcon>
+#include <QPointer>
 #include <QQmlApplicationEngine>
 #include <QQmlComponent>
-#include <QQmlError>
 #include <QQmlIncubationController>
-#include <QQmlIncubator>
 #include <QQuickStyle>
 #include <QQuickWindow>
 #include <QTimer>
-#include <QUrl>
 
 namespace
 {
-// Builds the window a little at a time between turns of the event loop,
-// so the splash can come up and animate while it is made.
+// Builds what the windows load in the background a little at a time between
+// turns of the event loop, whichever of them is open.
 class Incubation : public QQmlIncubationController
 {
 public:
@@ -57,29 +54,6 @@ protected:
 private:
     QTimer m_timer;
 };
-
-// The launch splash (SplashDaily.dc), in the icon's yellow.
-QObject *makeSplash(QQmlEngine *engine)
-{
-    QQmlComponent component(engine, QStringLiteral("WildOS.UI"), QStringLiteral("LoadingSplash"));
-    const QVariantMap properties{
-        {QStringLiteral("appName"), QStringLiteral("Notes")},
-        {QStringLiteral("iconSource"), QUrl(QStringLiteral("file:///usr/share/icons/hicolor/scalable/apps/wildos-notes.svg"))},
-        {QStringLiteral("accent"), QColor(QStringLiteral("#ffd040"))},
-        {QStringLiteral("accentDeep"), QColor(QStringLiteral("#e08c00"))},
-        {QStringLiteral("status"), QCoreApplication::translate("main", "Getting ready")},
-        {QStringLiteral("noteStart"), QCoreApplication::translate("main", "Notes kept as files on this PC")},
-        {QStringLiteral("noteEnd"), QCoreApplication::translate("main", "Super+Alt+N for a quick note")},
-        {QStringLiteral("showDelay"), 400},
-        {QStringLiteral("minimumTime"), 0},
-    };
-    QObject *splash = component.createWithInitialProperties(properties);
-    if (!qobject_cast<QQuickWindow *>(splash)) {
-        delete splash;
-        return nullptr;
-    }
-    return splash;
-}
 }
 
 int main(int argc, char *argv[])
@@ -125,68 +99,30 @@ int main(int argc, char *argv[])
         return app.exec();
     }
 
-    QObject *splash = makeSplash(&engine);
     QQmlComponent home(&engine);
-    QQmlIncubator incubator(QQmlIncubator::Asynchronous);
-    if (splash) {
-        // Built hidden behind the splash and shown as it fades.
-        incubator.setInitialProperties({{QStringLiteral("visible"), false}});
-    }
-
-    QTimer poll;
-    poll.setInterval(16);
-    QObject::connect(&poll, &QTimer::timeout, &app, [&]() {
-        if (incubator.isLoading()) {
-            return;
-        }
-        poll.stop();
-        if (incubator.isError()) {
-            for (const QQmlError &e : incubator.errors()) {
-                qWarning().noquote() << e.toString();
-            }
-            QCoreApplication::exit(1);
-            return;
-        }
-        QObject *object = incubator.object();
-        QQmlEngine::setObjectOwnership(object, QQmlEngine::CppOwnership);
-        object->setParent(&engine);
-        auto *window = qobject_cast<QQuickWindow *>(object);
-        notes->setMainWindow(window);
-        if (splash) {
-            if (window) {
-                QObject::connect(splash, SIGNAL(finished()), window, SLOT(show()));
-                QObject::connect(splash, SIGNAL(finished()), window, SLOT(requestActivate()));
-            }
-            QMetaObject::invokeMethod(splash, "finish");
-        }
-    });
-    bool started = false;
-    auto create = [&]() {
-        if (started) {
-            return;
-        }
-        started = true;
-        if (home.isError()) {
+    QPointer<QObject> built;
+    // Once the event loop runs, which closing or quitting from here needs.
+    QMetaObject::invokeMethod(&app, [&]() {
+        home.loadFromModule("WildOS.Notes", "Main");
+        QObject *object = home.create();
+        if (!object) {
             qWarning().noquote() << home.errorString();
             QCoreApplication::exit(1);
             return;
         }
-        home.create(incubator);
-        poll.start();
-    };
-    QObject::connect(&home, &QQmlComponent::statusChanged, &app, [&](QQmlComponent::Status status) {
-        if (status == QQmlComponent::Ready || status == QQmlComponent::Error) {
-            create();
+        built = object;
+        QQmlEngine::setObjectOwnership(object, QQmlEngine::CppOwnership);
+        object->setParent(&engine);
+        auto *window = qobject_cast<QQuickWindow *>(object);
+        notes->setMainWindow(window);
+        if (window) {
+            window->show();
         }
-    });
-    home.loadFromModule("WildOS.Notes", "Main", QQmlComponent::Asynchronous);
-    if (home.status() == QQmlComponent::Ready || home.status() == QQmlComponent::Error) {
-        create();
-    }
+    }, Qt::QueuedConnection);
     const int code = app.exec();
     // The window goes while the engine is still whole: as the engine's child
     // it went after the QML state, and a dialog left open crashed the app on
     // its way out.
-    delete incubator.object();
+    delete built;
     return code;
 }

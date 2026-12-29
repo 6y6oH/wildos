@@ -1383,19 +1383,4 @@
             <translation>Annuller</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Gør klar</translation>
-        </message>
-        <message>
-            <source>Backs up to your own drive</source>
-            <translation>Sikkerhedskopierer til dit eget drev</translation>
-        </message>
-        <message>
-            <source>Encrypted</source>
-            <translation>Krypteret</translation>
-        </message>
-    </context>
 </TS>

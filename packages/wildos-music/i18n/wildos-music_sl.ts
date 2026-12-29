@@ -679,19 +679,4 @@
             <translation>Predvajaj</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Priprava</translation>
-        </message>
-        <message>
-            <source>Plays the music on this PC</source>
-            <translation>Predvaja glasbo v tem računalniku</translation>
-        </message>
-        <message>
-            <source>Nothing streamed</source>
-            <translation>Nič ni pretočeno</translation>
-        </message>
-    </context>
 </TS>

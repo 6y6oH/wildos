@@ -868,23 +868,4 @@
             <translation>The Unarchiver ने इस संग्रह को क्रम से बाहर सूचीबद्ध किया।</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>%1 खोला जा रहा है</translation>
-        </message>
-        <message>
-            <source>Getting ready</source>
-            <translation>तैयार हो रहा है</translation>
-        </message>
-        <message>
-            <source>ZIP, 7z, RAR, TAR and GZ</source>
-            <translation>ZIP, 7z, RAR, TAR और GZ</translation>
-        </message>
-        <message>
-            <source>Read only until you extract</source>
-            <translation>निकालने तक केवल पढ़ने के लिए</translation>
-        </message>
-    </context>
 </TS>

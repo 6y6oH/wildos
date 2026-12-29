@@ -372,19 +372,4 @@
             <translation>مستوى الصوت</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>جارٍ التجهيز</translation>
-        </message>
-        <message>
-            <source>Plays almost any video file</source>
-            <translation>يشغّل أي ملف فيديو تقريبًا</translation>
-        </message>
-        <message>
-            <source>Picks up where you left off</source>
-            <translation>يتابع من حيث توقفت</translation>
-        </message>
-    </context>
 </TS>

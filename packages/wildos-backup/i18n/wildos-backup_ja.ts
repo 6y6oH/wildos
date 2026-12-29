@@ -1383,19 +1383,4 @@
             <translation>キャンセル</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>準備しています</translation>
-        </message>
-        <message>
-            <source>Backs up to your own drive</source>
-            <translation>自分のドライブにバックアップします</translation>
-        </message>
-        <message>
-            <source>Encrypted</source>
-            <translation>暗号化済み</translation>
-        </message>
-    </context>
 </TS>

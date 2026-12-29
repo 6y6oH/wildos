@@ -702,19 +702,4 @@
             <translation>Super+Alt+N, nawet gdy Notatki są zamknięte</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Przygotowywanie</translation>
-        </message>
-        <message>
-            <source>Notes kept as files on this PC</source>
-            <translation>Notatki zapisane jako pliki na tym komputerze</translation>
-        </message>
-        <message>
-            <source>Super+Alt+N for a quick note</source>
-            <translation>Super+Alt+N, aby dodać szybką notatkę</translation>
-        </message>
-    </context>
 </TS>

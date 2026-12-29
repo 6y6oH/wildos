@@ -947,15 +947,4 @@
             <translation>Je na vás, jak</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Příprava</translation>
-        </message>
-        <message>
-            <source>Tell us what went wrong</source>
-            <translation>Řekněte nám, co se pokazilo</translation>
-        </message>
-    </context>
 </TS>

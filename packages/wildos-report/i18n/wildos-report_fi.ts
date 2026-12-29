@@ -947,15 +947,4 @@
             <translation>Sinä päätät, miten</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Valmistellaan</translation>
-        </message>
-        <message>
-            <source>Tell us what went wrong</source>
-            <translation>Kerro meille, mikä meni vikaan</translation>
-        </message>
-    </context>
 </TS>

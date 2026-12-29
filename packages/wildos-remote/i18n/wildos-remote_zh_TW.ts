@@ -2098,21 +2098,6 @@
         </message>
     </context>
     <context>
-        <name>Splash</name>
-        <message>
-            <source>Remote</source>
-            <translation>遠端存取</translation>
-        </message>
-        <message>
-            <source>Opening your hosts</source>
-            <translation>正在開啟您的主機</translation>
-        </message>
-        <message>
-            <source>Terminal and remote desktop in one</source>
-            <translation>終端機與遠端桌面合而為一</translation>
-        </message>
-    </context>
-    <context>
         <name>SshSignInDialog</name>
         <message>
             <source>Sign in to %1</source>

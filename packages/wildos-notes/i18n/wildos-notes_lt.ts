@@ -702,19 +702,4 @@
             <translation>Super+Alt+N, net kai Pastabos uždaryti</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Ruošiama</translation>
-        </message>
-        <message>
-            <source>Notes kept as files on this PC</source>
-            <translation>Užrašai, laikomi kaip failai šiame kompiuteryje</translation>
-        </message>
-        <message>
-            <source>Super+Alt+N for a quick note</source>
-            <translation>Super+Alt+N greitam užrašui</translation>
-        </message>
-    </context>
 </TS>

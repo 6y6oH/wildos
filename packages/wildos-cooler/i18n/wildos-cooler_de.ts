@@ -1664,13 +1664,5 @@
             <source>Cooler</source>
             <translation>Cooler</translation>
         </message>
-        <message>
-            <source>Getting ready</source>
-            <translation>Wird vorbereitet</translation>
-        </message>
-        <message>
-            <source>Screen, pump and fans</source>
-            <translation>Display, Pumpe und Lüfter</translation>
-        </message>
     </context>
 </TS>

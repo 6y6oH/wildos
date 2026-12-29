@@ -947,15 +947,4 @@
             <translation>Εσείς επιλέγετε πώς</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Προετοιμασία</translation>
-        </message>
-        <message>
-            <source>Tell us what went wrong</source>
-            <translation>Πείτε μας τι πήγε στραβά</translation>
-        </message>
-    </context>
 </TS>

@@ -722,23 +722,4 @@
             <translation>Страница %1</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>Отварање %1</translation>
-        </message>
-        <message>
-            <source>Getting ready</source>
-            <translation>Припрема</translation>
-        </message>
-        <message>
-            <source>Read, fill in and sign</source>
-            <translation>Читајте, попуњавајте и потписујте</translation>
-        </message>
-        <message>
-            <source>The original stays as it is</source>
-            <translation>Оригинал остаје какав јесте</translation>
-        </message>
-    </context>
 </TS>

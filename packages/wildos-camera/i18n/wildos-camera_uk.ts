@@ -146,19 +146,4 @@
             <translation>Цього файлу вже немає.</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Підготовка</translation>
-        </message>
-        <message>
-            <source>Photos and videos from your webcam</source>
-            <translation>Фото й відео з вебкамери</translation>
-        </message>
-        <message>
-            <source>Kept in Pictures and Videos</source>
-            <translation>Зберігаються в папках «Зображення» та «Відео»</translation>
-        </message>
-    </context>
 </TS>

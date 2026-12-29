@@ -146,19 +146,4 @@
             <translation>Diese Aufnahme ist nicht mehr vorhanden.</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Wird vorbereitet</translation>
-        </message>
-        <message>
-            <source>Photos and videos from your webcam</source>
-            <translation>Fotos und Videos mit Ihrer Webcam</translation>
-        </message>
-        <message>
-            <source>Kept in Pictures and Videos</source>
-            <translation>Gespeichert unter „Bilder“ und „Videos“</translation>
-        </message>
-    </context>
 </TS>

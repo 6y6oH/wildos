@@ -720,23 +720,4 @@
             <translation>Sida %1</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>Öppnar %1</translation>
-        </message>
-        <message>
-            <source>Getting ready</source>
-            <translation>Gör redo</translation>
-        </message>
-        <message>
-            <source>Read, fill in and sign</source>
-            <translation>Läs, fyll i och signera</translation>
-        </message>
-        <message>
-            <source>The original stays as it is</source>
-            <translation>Originalet förblir som det är</translation>
-        </message>
-    </context>
 </TS>

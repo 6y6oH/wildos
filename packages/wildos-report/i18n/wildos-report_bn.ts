@@ -947,15 +947,4 @@
             <translation>কীভাবে, আপনার পছন্দ</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>প্রস্তুত হচ্ছে</translation>
-        </message>
-        <message>
-            <source>Tell us what went wrong</source>
-            <translation>কী ভুল হয়েছে আমাদের জানান</translation>
-        </message>
-    </context>
 </TS>

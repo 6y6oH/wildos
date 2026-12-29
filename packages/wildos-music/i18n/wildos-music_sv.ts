@@ -679,19 +679,4 @@
             <translation>Spela upp</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Gör redo</translation>
-        </message>
-        <message>
-            <source>Plays the music on this PC</source>
-            <translation>Spelar musiken på den här datorn</translation>
-        </message>
-        <message>
-            <source>Nothing streamed</source>
-            <translation>Inget strömmas</translation>
-        </message>
-    </context>
 </TS>

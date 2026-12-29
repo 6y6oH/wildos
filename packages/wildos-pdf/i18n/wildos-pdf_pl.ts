@@ -722,23 +722,4 @@
             <translation>Strona %1</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>Otwieranie %1</translation>
-        </message>
-        <message>
-            <source>Getting ready</source>
-            <translation>Przygotowywanie</translation>
-        </message>
-        <message>
-            <source>Read, fill in and sign</source>
-            <translation>Czytaj, wypełniaj i podpisuj</translation>
-        </message>
-        <message>
-            <source>The original stays as it is</source>
-            <translation>Oryginał pozostaje bez zmian</translation>
-        </message>
-    </context>
 </TS>

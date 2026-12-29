@@ -1662,13 +1662,5 @@
             <source>Cooler</source>
             <translation>Cooler</translation>
         </message>
-        <message>
-            <source>Getting ready</source>
-            <translation>กำลังเตรียมพร้อม</translation>
-        </message>
-        <message>
-            <source>Screen, pump and fans</source>
-            <translation>หน้าจอ ปั๊ม และพัดลม</translation>
-        </message>
     </context>
 </TS>

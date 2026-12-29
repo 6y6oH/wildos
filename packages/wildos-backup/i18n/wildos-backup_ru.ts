@@ -1383,19 +1383,4 @@
             <translation>Отмена</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Подготовка</translation>
-        </message>
-        <message>
-            <source>Backs up to your own drive</source>
-            <translation>Создаёт резервные копии на вашем диске</translation>
-        </message>
-        <message>
-            <source>Encrypted</source>
-            <translation>Зашифровано</translation>
-        </message>
-    </context>
 </TS>

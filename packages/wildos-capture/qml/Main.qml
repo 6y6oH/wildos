@@ -62,12 +62,9 @@ QtObject {
     property var opening: []
     property var scanWindow: null
 
-    // The editor is built a little at a time behind the splash (SplashDaily.dc
-    // in Capture's colours), which only comes up if that takes more than a
-    // third of a second, so a quick open never flashes.
+    // The editor is built a little at a time, so a recording or another window
+    // carries on meanwhile, and shows once it is ready.
     function openEditor(source: url, key: string, path: string, saved: bool, scanPage: bool): void {
-        const name = path.substring(path.lastIndexOf("/") + 1);
-        const splash = splashComponent.createObject(root, { status: qsTr("Opening %1").arg(name) });
         const incubator = editorComponent.incubateObject(root, { source: source, key: key, path: path, saved: saved, scanPage: scanPage, visible: false }, Qt.Asynchronous);
         // Held until the window is made, so the incubator is not collected
         // half way.
@@ -77,20 +74,10 @@ QtObject {
             const window = incubator.object;
             if (!window) {
                 CaptureApp.editorClosed(key);
-                splash?.destroy();
                 return;
             }
-            if (!splash) {
-                window.show();
-                window.requestActivate();
-                return;
-            }
-            splash.finished.connect(() => {
-                window.show();
-                window.requestActivate();
-                splash.destroy(1000);
-            });
-            splash.finish();
+            window.show();
+            window.requestActivate();
         };
         if (incubator.status === Component.Ready || incubator.status === Component.Error) {
             ready();
@@ -100,18 +87,6 @@ QtObject {
                     ready();
                 }
             };
-        }
-    }
-
-    property Component splashComponent: Component {
-        UI.LoadingSplash {
-            appName: qsTr("Capture")
-            iconSource: "file:///usr/share/icons/hicolor/scalable/apps/wildos-capture.svg"
-            accent: "#7d8cff"
-            accentDeep: "#3a40d4"
-            noteStart: qsTr("Screenshots and screen recordings")
-            noteEnd: qsTr("Saves to Pictures")
-            showDelay: 333
         }
     }
 

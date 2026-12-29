@@ -372,19 +372,4 @@
             <translation>Сила на звука</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Подготовка</translation>
-        </message>
-        <message>
-            <source>Plays almost any video file</source>
-            <translation>Пуска почти всеки видеофайл</translation>
-        </message>
-        <message>
-            <source>Picks up where you left off</source>
-            <translation>Продължава откъдето сте спрели</translation>
-        </message>
-    </context>
 </TS>

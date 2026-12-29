@@ -2098,21 +2098,6 @@
         </message>
     </context>
     <context>
-        <name>Splash</name>
-        <message>
-            <source>Remote</source>
-            <translation>Απομακρυσμένη πρόσβαση</translation>
-        </message>
-        <message>
-            <source>Opening your hosts</source>
-            <translation>Άνοιγμα των κεντρικών υπολογιστών σας</translation>
-        </message>
-        <message>
-            <source>Terminal and remote desktop in one</source>
-            <translation>Τερματικό και απομακρυσμένη επιφάνεια εργασίας σε ένα</translation>
-        </message>
-    </context>
-    <context>
         <name>SshSignInDialog</name>
         <message>
             <source>Sign in to %1</source>

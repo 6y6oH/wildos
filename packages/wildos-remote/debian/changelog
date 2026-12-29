@@ -1,10 +1,3 @@
-wildos-remote (0.1.33) trixie; urgency=medium
-
-  * Its own opening screen is back for when it takes a moment to start, in
-    place of the icon in the middle of the desktop.
-
- -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 22:30:00 +0000
-
 wildos-remote (0.1.32) trixie; urgency=medium
 
   * The app has a new icon, one solid object that reads clearly on the

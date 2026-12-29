@@ -146,19 +146,4 @@
             <translation>Det opptaket finnes ikke lenger.</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Gjør klar</translation>
-        </message>
-        <message>
-            <source>Photos and videos from your webcam</source>
-            <translation>Bilder og videoer fra webkameraet</translation>
-        </message>
-        <message>
-            <source>Kept in Pictures and Videos</source>
-            <translation>Lagres i Bilder og Videoer</translation>
-        </message>
-    </context>
 </TS>

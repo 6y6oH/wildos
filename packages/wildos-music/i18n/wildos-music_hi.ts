@@ -679,19 +679,4 @@
             <translation>चलाएँ</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>तैयार हो रहा है</translation>
-        </message>
-        <message>
-            <source>Plays the music on this PC</source>
-            <translation>इसी PC पर रखा संगीत चलाता है</translation>
-        </message>
-        <message>
-            <source>Nothing streamed</source>
-            <translation>कुछ भी स्ट्रीम नहीं</translation>
-        </message>
-    </context>
 </TS>

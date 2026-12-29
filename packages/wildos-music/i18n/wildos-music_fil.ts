@@ -679,19 +679,4 @@
             <translation>I-play</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Naghahanda</translation>
-        </message>
-        <message>
-            <source>Plays the music on this PC</source>
-            <translation>Pinapatugtog ang musika sa PC na ito</translation>
-        </message>
-        <message>
-            <source>Nothing streamed</source>
-            <translation>Walang naka-stream</translation>
-        </message>
-    </context>
 </TS>

@@ -1,3 +1,9 @@
+wildos-capture (0.1.34) trixie; urgency=medium
+
+  * A picture opens straight in the editor, with no loading splash.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 22:40:00 +0000
+
 wildos-capture (0.1.33) trixie; urgency=medium
 
   * The app has a new icon, one solid object that reads clearly on the

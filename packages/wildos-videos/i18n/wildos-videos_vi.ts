@@ -372,19 +372,4 @@
             <translation>Âm lượng</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Đang chuẩn bị</translation>
-        </message>
-        <message>
-            <source>Plays almost any video file</source>
-            <translation>Phát gần như mọi tệp video</translation>
-        </message>
-        <message>
-            <source>Picks up where you left off</source>
-            <translation>Tiếp tục từ chỗ bạn dừng</translation>
-        </message>
-    </context>
 </TS>

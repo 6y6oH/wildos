@@ -146,19 +146,4 @@
             <translation>Camera đó không còn nữa.</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Đang chuẩn bị</translation>
-        </message>
-        <message>
-            <source>Photos and videos from your webcam</source>
-            <translation>Chụp ảnh và quay video bằng webcam</translation>
-        </message>
-        <message>
-            <source>Kept in Pictures and Videos</source>
-            <translation>Được lưu trong Ảnh và Video</translation>
-        </message>
-    </context>
 </TS>

@@ -947,15 +947,4 @@
             <translation>Vy rozhodnete ako</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Pripravuje sa</translation>
-        </message>
-        <message>
-            <source>Tell us what went wrong</source>
-            <translation>Povedzte nám, čo sa pokazilo</translation>
-        </message>
-    </context>
 </TS>

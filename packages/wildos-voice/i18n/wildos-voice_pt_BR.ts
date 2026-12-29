@@ -401,19 +401,4 @@
             <translation>Ontem, %1</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Preparando</translation>
-        </message>
-        <message>
-            <source>Record, mark and transcribe</source>
-            <translation>Grave, marque e transcreva</translation>
-        </message>
-        <message>
-            <source>Transcripts made on this PC</source>
-            <translation>Transcrições feitas neste PC</translation>
-        </message>
-    </context>
 </TS>

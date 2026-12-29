@@ -146,19 +146,4 @@
             <translation>ఆ ఫైల్ ఇప్పుడు అక్కడ లేదు.</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>సిద్ధమవుతోంది</translation>
-        </message>
-        <message>
-            <source>Photos and videos from your webcam</source>
-            <translation>మీ వెబ్‌క్యామ్ నుండి ఫోటోలు, వీడియోలు</translation>
-        </message>
-        <message>
-            <source>Kept in Pictures and Videos</source>
-            <translation>చిత్రాలు, వీడియోలు ఫోల్డర్‌లలో ఉంటాయి</translation>
-        </message>
-    </context>
 </TS>

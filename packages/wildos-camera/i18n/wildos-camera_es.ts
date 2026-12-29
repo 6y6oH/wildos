@@ -146,19 +146,4 @@
             <translation>Ese archivo ya no está ahí.</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Preparando</translation>
-        </message>
-        <message>
-            <source>Photos and videos from your webcam</source>
-            <translation>Fotos y vídeos con tu cámara web</translation>
-        </message>
-        <message>
-            <source>Kept in Pictures and Videos</source>
-            <translation>Se guardan en Imágenes y Vídeos</translation>
-        </message>
-    </context>
 </TS>

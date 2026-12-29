@@ -679,19 +679,4 @@
             <translation>Reproducir</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Preparando</translation>
-        </message>
-        <message>
-            <source>Plays the music on this PC</source>
-            <translation>Reproduce la música de este PC</translation>
-        </message>
-        <message>
-            <source>Nothing streamed</source>
-            <translation>Sin streaming</translation>
-        </message>
-    </context>
 </TS>

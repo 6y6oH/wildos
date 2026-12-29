@@ -1383,19 +1383,4 @@
             <translation>Cancel·la</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>S'està preparant</translation>
-        </message>
-        <message>
-            <source>Backs up to your own drive</source>
-            <translation>Fa còpies de seguretat a la teva pròpia unitat</translation>
-        </message>
-        <message>
-            <source>Encrypted</source>
-            <translation>Xifrat</translation>
-        </message>
-    </context>
 </TS>

@@ -372,19 +372,4 @@
             <translation>Громкость</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Подготовка</translation>
-        </message>
-        <message>
-            <source>Plays almost any video file</source>
-            <translation>Воспроизводит почти любые видеофайлы</translation>
-        </message>
-        <message>
-            <source>Picks up where you left off</source>
-            <translation>Продолжение с того места, где вы остановились</translation>
-        </message>
-    </context>
 </TS>

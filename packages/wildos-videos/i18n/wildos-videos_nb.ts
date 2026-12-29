@@ -372,19 +372,4 @@
             <translation>Volum</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Gjør klar</translation>
-        </message>
-        <message>
-            <source>Plays almost any video file</source>
-            <translation>Spiller av nesten alle videofiler</translation>
-        </message>
-        <message>
-            <source>Picks up where you left off</source>
-            <translation>Fortsetter der du slapp</translation>
-        </message>
-    </context>
 </TS>

@@ -1383,19 +1383,4 @@
             <translation>Cancelar</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Preparando</translation>
-        </message>
-        <message>
-            <source>Backs up to your own drive</source>
-            <translation>Faz backup na sua própria unidade</translation>
-        </message>
-        <message>
-            <source>Encrypted</source>
-            <translation>Criptografado</translation>
-        </message>
-    </context>
 </TS>

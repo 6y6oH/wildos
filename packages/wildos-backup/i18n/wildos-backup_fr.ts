@@ -1383,19 +1383,4 @@
             <translation>Annuler</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Préparation</translation>
-        </message>
-        <message>
-            <source>Backs up to your own drive</source>
-            <translation>Sauvegarde sur votre propre lecteur</translation>
-        </message>
-        <message>
-            <source>Encrypted</source>
-            <translation>Chiffrées</translation>
-        </message>
-    </context>
 </TS>

@@ -146,19 +146,4 @@
             <translation>Quel file non c'è più.</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Preparazione in corso</translation>
-        </message>
-        <message>
-            <source>Photos and videos from your webcam</source>
-            <translation>Foto e video dalla tua webcam</translation>
-        </message>
-        <message>
-            <source>Kept in Pictures and Videos</source>
-            <translation>Salvati in Immagini e Video</translation>
-        </message>
-    </context>
 </TS>

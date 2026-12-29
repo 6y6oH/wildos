@@ -679,19 +679,4 @@
             <translation>Αναπαραγωγή</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Προετοιμασία</translation>
-        </message>
-        <message>
-            <source>Plays the music on this PC</source>
-            <translation>Αναπαράγει τη μουσική σε αυτόν τον υπολογιστή</translation>
-        </message>
-        <message>
-            <source>Nothing streamed</source>
-            <translation>Χωρίς streaming</translation>
-        </message>
-    </context>
 </TS>

@@ -372,19 +372,4 @@
             <translation>Skaļums</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Notiek sagatavošana</translation>
-        </message>
-        <message>
-            <source>Plays almost any video file</source>
-            <translation>Atskaņo gandrīz jebkuru video failu</translation>
-        </message>
-        <message>
-            <source>Picks up where you left off</source>
-            <translation>Turpina no vietas, kur apstājāties</translation>
-        </message>
-    </context>
 </TS>

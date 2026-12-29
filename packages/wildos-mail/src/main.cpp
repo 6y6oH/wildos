@@ -490,28 +490,18 @@ int runCalendar(int argc, char *argv[])
 // The launch splash, for a background copy that is slow to go. Nothing can
 // be drawn while the window itself is built, so a start with nothing to
 // wait for goes without one. Returns null if it could not be made.
-QObject *showSplash(QQmlApplicationEngine *engine, bool calendar)
+QObject *showSplash(QQmlApplicationEngine *engine)
 {
     QQmlComponent component(engine, QStringLiteral("WildOS.UI"), QStringLiteral("LoadingSplash"));
     const QString icons = QStringLiteral("file:///usr/share/icons/hicolor/scalable/apps/");
-    QVariantMap properties = calendar
-        ? QVariantMap{
-              {QStringLiteral("appName"), QCoreApplication::translate("Splash", "Calendar")},
-              {QStringLiteral("iconSource"), QUrl(icons + QStringLiteral("org.wildos.calendar.svg"))},
-              {QStringLiteral("accent"), QColor(QStringLiteral("#ff8a6e"))},
-              {QStringLiteral("accentDeep"), QColor(QStringLiteral("#d9362b"))},
-              {QStringLiteral("status"), QCoreApplication::translate("Splash", "Opening your calendar")},
-              {QStringLiteral("noteStart"), QCoreApplication::translate("Splash", "Google, iCloud and CalDAV calendars")},
-              {QStringLiteral("noteEnd"), QCoreApplication::translate("Splash", "Reminders from sign-in")},
-          }
-        : QVariantMap{
-              {QStringLiteral("appName"), QCoreApplication::translate("Splash", "Mail")},
-              {QStringLiteral("iconSource"), QUrl(icons + QStringLiteral("org.wildos.mail.svg"))},
-              {QStringLiteral("accent"), QColor(QStringLiteral("#3fb6ff"))},
-              {QStringLiteral("accentDeep"), QColor(QStringLiteral("#0a63d1"))},
-              {QStringLiteral("status"), QCoreApplication::translate("Splash", "Opening your inbox")},
-              {QStringLiteral("noteStart"), QCoreApplication::translate("Splash", "Gmail, iCloud and other IMAP accounts")},
-          };
+    QVariantMap properties{
+        {QStringLiteral("appName"), QCoreApplication::translate("Splash", "Mail")},
+        {QStringLiteral("iconSource"), QUrl(icons + QStringLiteral("org.wildos.mail.svg"))},
+        {QStringLiteral("accent"), QColor(QStringLiteral("#3fb6ff"))},
+        {QStringLiteral("accentDeep"), QColor(QStringLiteral("#0a63d1"))},
+        {QStringLiteral("status"), QCoreApplication::translate("Splash", "Opening your inbox")},
+        {QStringLiteral("noteStart"), QCoreApplication::translate("Splash", "Gmail, iCloud and other IMAP accounts")},
+    };
     // Only a slow start shows it, and then only as long as it is slow: a
     // start that is quick opens straight on the window.
     properties.insert(QStringLiteral("showDelay"), 400);
@@ -572,7 +562,7 @@ public:
 
     // As Office apps do, a slow start shows Mail's splash (board 12.5): the
     // window is built hidden behind it and shown as it fades.
-    void build(bool calendarSplash, bool first)
+    void build(bool calendar, bool first)
     {
         m_engine = std::make_unique<QQmlApplicationEngine>();
         NoWebLoads::guard(m_engine.get());
@@ -582,7 +572,8 @@ public:
         const uint background = first ? askBackgroundToQuit() : 0;
         QObject *splash = nullptr;
         if (background != 0) {
-            splash = showSplash(m_engine.get(), calendarSplash);
+            // Calendar opens without one.
+            splash = calendar ? nullptr : showSplash(m_engine.get());
             // Reads and compiles the window while the copy goes. Nothing in
             // it is made yet, so no account is opened early.
             const QQmlComponent window(m_engine.get(), QStringLiteral("WildOS.Mail"), QStringLiteral("Main"));

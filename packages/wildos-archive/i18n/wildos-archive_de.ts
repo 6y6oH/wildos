@@ -868,23 +868,4 @@
             <translation>The Unarchiver hat dieses Archiv in falscher Reihenfolge aufgelistet.</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>%1 wird geöffnet</translation>
-        </message>
-        <message>
-            <source>Getting ready</source>
-            <translation>Wird vorbereitet</translation>
-        </message>
-        <message>
-            <source>ZIP, 7z, RAR, TAR and GZ</source>
-            <translation>ZIP, 7z, RAR, TAR und GZ</translation>
-        </message>
-        <message>
-            <source>Read only until you extract</source>
-            <translation>Schreibgeschützt, bis Sie extrahieren</translation>
-        </message>
-    </context>
 </TS>

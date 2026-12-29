@@ -720,23 +720,4 @@
             <translation>Side %1</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>Åpner %1</translation>
-        </message>
-        <message>
-            <source>Getting ready</source>
-            <translation>Gjør klar</translation>
-        </message>
-        <message>
-            <source>Read, fill in and sign</source>
-            <translation>Les, fyll ut og signer</translation>
-        </message>
-        <message>
-            <source>The original stays as it is</source>
-            <translation>Originalen forblir som den er</translation>
-        </message>
-    </context>
 </TS>

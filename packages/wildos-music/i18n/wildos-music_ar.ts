@@ -679,19 +679,4 @@
             <translation>تشغيل</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>جارٍ التجهيز</translation>
-        </message>
-        <message>
-            <source>Plays the music on this PC</source>
-            <translation>يشغّل الموسيقى الموجودة على هذا الكمبيوتر</translation>
-        </message>
-        <message>
-            <source>Nothing streamed</source>
-            <translation>دون بث</translation>
-        </message>
-    </context>
 </TS>

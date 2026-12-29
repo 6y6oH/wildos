@@ -720,23 +720,4 @@
             <translation>Страница %1</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>Отваряне на %1</translation>
-        </message>
-        <message>
-            <source>Getting ready</source>
-            <translation>Подготовка</translation>
-        </message>
-        <message>
-            <source>Read, fill in and sign</source>
-            <translation>Четете, попълвайте и подписвайте</translation>
-        </message>
-        <message>
-            <source>The original stays as it is</source>
-            <translation>Оригиналът остава непроменен</translation>
-        </message>
-    </context>
 </TS>

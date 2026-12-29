@@ -146,19 +146,4 @@
             <translation>Ce fichier n'existe plus.</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Préparation</translation>
-        </message>
-        <message>
-            <source>Photos and videos from your webcam</source>
-            <translation>Photos et vidéos avec votre webcam</translation>
-        </message>
-        <message>
-            <source>Kept in Pictures and Videos</source>
-            <translation>Enregistrées dans Images et Vidéos</translation>
-        </message>
-    </context>
 </TS>

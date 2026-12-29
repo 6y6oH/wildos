@@ -698,19 +698,4 @@
             <translation>Super+Alt+N, walaupun Nota ditutup</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Bersiap sedia</translation>
-        </message>
-        <message>
-            <source>Notes kept as files on this PC</source>
-            <translation>Nota disimpan sebagai fail pada PC ini</translation>
-        </message>
-        <message>
-            <source>Super+Alt+N for a quick note</source>
-            <translation>Super+Alt+N untuk nota pantas</translation>
-        </message>
-    </context>
 </TS>

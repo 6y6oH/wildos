@@ -718,23 +718,4 @@
             <translation>第 %1 頁</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>正在開啟 %1</translation>
-        </message>
-        <message>
-            <source>Getting ready</source>
-            <translation>正在準備</translation>
-        </message>
-        <message>
-            <source>Read, fill in and sign</source>
-            <translation>閱讀、填寫與簽署</translation>
-        </message>
-        <message>
-            <source>The original stays as it is</source>
-            <translation>原始檔案維持不變</translation>
-        </message>
-    </context>
 </TS>

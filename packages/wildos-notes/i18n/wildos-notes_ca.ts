@@ -700,19 +700,4 @@
             <translation>Super+Alt+N, fins i tot amb Notes tancat</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>S'està preparant</translation>
-        </message>
-        <message>
-            <source>Notes kept as files on this PC</source>
-            <translation>Notes desades com a fitxers en aquest PC</translation>
-        </message>
-        <message>
-            <source>Super+Alt+N for a quick note</source>
-            <translation>Super+Alt+N per a una nota ràpida</translation>
-        </message>
-    </context>
 </TS>

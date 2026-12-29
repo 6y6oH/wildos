@@ -1383,19 +1383,4 @@
             <translation>Batal</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Bersiap</translation>
-        </message>
-        <message>
-            <source>Backs up to your own drive</source>
-            <translation>Mencadangkan ke drive milik Anda sendiri</translation>
-        </message>
-        <message>
-            <source>Encrypted</source>
-            <translation>Terenkripsi</translation>
-        </message>
-    </context>
 </TS>

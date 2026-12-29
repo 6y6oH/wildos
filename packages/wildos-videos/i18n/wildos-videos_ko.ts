@@ -372,19 +372,4 @@
             <translation>볼륨</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>준비 중</translation>
-        </message>
-        <message>
-            <source>Plays almost any video file</source>
-            <translation>거의 모든 동영상 파일을 재생합니다</translation>
-        </message>
-        <message>
-            <source>Picks up where you left off</source>
-            <translation>마지막으로 본 위치부터 이어서 재생합니다</translation>
-        </message>
-    </context>
 </TS>

@@ -1383,19 +1383,4 @@
             <translation>रद्द करा</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>तयारी सुरू आहे</translation>
-        </message>
-        <message>
-            <source>Backs up to your own drive</source>
-            <translation>तुमच्या स्वतःच्या ड्राइव्हवर बॅकअप घेते</translation>
-        </message>
-        <message>
-            <source>Encrypted</source>
-            <translation>एन्क्रिप्ट केलेले</translation>
-        </message>
-    </context>
 </TS>

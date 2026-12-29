@@ -947,15 +947,4 @@
             <translation>எப்படி என்பது உங்கள் விருப்பம்</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>தயாராகிறது</translation>
-        </message>
-        <message>
-            <source>Tell us what went wrong</source>
-            <translation>என்ன தவறு நடந்தது என்று சொல்லவும்</translation>
-        </message>
-    </context>
 </TS>

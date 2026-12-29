@@ -372,19 +372,4 @@
             <translation>Volume</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Préparation</translation>
-        </message>
-        <message>
-            <source>Plays almost any video file</source>
-            <translation>Lit presque tous les fichiers vidéo</translation>
-        </message>
-        <message>
-            <source>Picks up where you left off</source>
-            <translation>Reprend là où vous vous êtes arrêté</translation>
-        </message>
-    </context>
 </TS>

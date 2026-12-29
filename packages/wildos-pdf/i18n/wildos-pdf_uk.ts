@@ -722,23 +722,4 @@
             <translation>Сторінка %1</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>Відкриття %1</translation>
-        </message>
-        <message>
-            <source>Getting ready</source>
-            <translation>Підготовка</translation>
-        </message>
-        <message>
-            <source>Read, fill in and sign</source>
-            <translation>Читайте, заповнюйте й підписуйте</translation>
-        </message>
-        <message>
-            <source>The original stays as it is</source>
-            <translation>Оригінал залишається без змін</translation>
-        </message>
-    </context>
 </TS>

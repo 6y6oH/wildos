@@ -36,7 +36,7 @@
 namespace
 {
 // Builds an editor window a little at a time between turns of the event
-// loop, so the splash can come up and animate if it takes a while.
+// loop, so the windows already open carry on.
 class Incubation : public QQmlIncubationController
 {
 public:

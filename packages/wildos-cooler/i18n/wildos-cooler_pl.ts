@@ -1666,13 +1666,5 @@
             <source>Cooler</source>
             <translation>Cooler</translation>
         </message>
-        <message>
-            <source>Getting ready</source>
-            <translation>Przygotowywanie</translation>
-        </message>
-        <message>
-            <source>Screen, pump and fans</source>
-            <translation>Ekran, pompa i wentylatory</translation>
-        </message>
     </context>
 </TS>

@@ -700,19 +700,4 @@
             <translation>Super+Alt+N, kahit nakasara ang Mga Tala</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Naghahanda</translation>
-        </message>
-        <message>
-            <source>Notes kept as files on this PC</source>
-            <translation>Mga tala na nakatago bilang mga file sa PC na ito</translation>
-        </message>
-        <message>
-            <source>Super+Alt+N for a quick note</source>
-            <translation>Super+Alt+N para sa mabilisang tala</translation>
-        </message>
-    </context>
 </TS>

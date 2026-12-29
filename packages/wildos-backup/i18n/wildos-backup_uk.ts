@@ -1383,19 +1383,4 @@
             <translation>Скасувати</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Підготовка</translation>
-        </message>
-        <message>
-            <source>Backs up to your own drive</source>
-            <translation>Створює резервні копії на вашому власному диску</translation>
-        </message>
-        <message>
-            <source>Encrypted</source>
-            <translation>Зашифровано</translation>
-        </message>
-    </context>
 </TS>

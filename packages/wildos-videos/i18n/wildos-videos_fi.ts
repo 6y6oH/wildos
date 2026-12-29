@@ -372,19 +372,4 @@
             <translation>Äänenvoimakkuus</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Valmistellaan</translation>
-        </message>
-        <message>
-            <source>Plays almost any video file</source>
-            <translation>Toistaa lähes minkä tahansa videotiedoston</translation>
-        </message>
-        <message>
-            <source>Picks up where you left off</source>
-            <translation>Jatkuu siitä, mihin jäit</translation>
-        </message>
-    </context>
 </TS>

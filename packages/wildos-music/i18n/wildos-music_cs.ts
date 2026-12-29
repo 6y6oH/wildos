@@ -679,19 +679,4 @@
             <translation>Přehrát</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Příprava</translation>
-        </message>
-        <message>
-            <source>Plays the music on this PC</source>
-            <translation>Přehrává hudbu v tomto počítači</translation>
-        </message>
-        <message>
-            <source>Nothing streamed</source>
-            <translation>Nic se nestreamuje</translation>
-        </message>
-    </context>
 </TS>
