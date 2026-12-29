@@ -372,19 +372,4 @@
             <translation>ভলিউম</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>প্রস্তুত হচ্ছে</translation>
-        </message>
-        <message>
-            <source>Plays almost any video file</source>
-            <translation>প্রায় যেকোনো ভিডিও ফাইল চালায়</translation>
-        </message>
-        <message>
-            <source>Picks up where you left off</source>
-            <translation>যেখানে ছেড়েছিলেন সেখান থেকে শুরু হয়</translation>
-        </message>
-    </context>
 </TS>

@@ -8,7 +8,7 @@
 
 #include "openingscene.h"
 
-#include <effect/offscreeneffect.h>
+#include <effect/effect.h>
 #include <input.h>
 #include <opengl/glframebuffer.h>
 #include <opengl/glshader.h>
@@ -34,10 +34,16 @@ class Window;
 namespace WildOS
 {
 
-// The opening screen of Windows apps. Wild OS's RemoteApp client
-// (wildos-rdp) says over D-Bus which app is on its way and in what words;
-// this draws it (OpeningScene) over a softened desktop, sends the icon back
-// to the taskbar to wait there, and lets the app's window open out of it.
+// The opening screen of apps that take a moment to start. For a Windows app
+// Wild OS's RemoteApp client (wildos-rdp) says over D-Bus which is on its
+// way and in what words; for every other app the launch daemon
+// (wildos-launchd) says so, and the icon shows only once the app has taken
+// longer than a quick one does. This draws it (OpeningScene) over a
+// softened desktop, sends the icon back to the taskbar to wait there, and
+// has the app's window open out of it, which wildos_springs does.
+//
+// It also knows what was clicked last, so an app that is ready at once
+// opens out of the place in Start, Files or the desktop it was clicked in.
 //
 // It is drawn here and not by a window of the client's because the desktop
 // behind is softened with no edge, the app's own window grows out of the
@@ -46,7 +52,7 @@ namespace WildOS
 //
 // It takes only its buttons and Esc. Every other click and key goes where
 // it would have gone.
-class OpeningEffect : public KWin::OffscreenEffect, public KWin::InputEventFilter, public QDBusContext
+class OpeningEffect : public KWin::Effect, public KWin::InputEventFilter, public QDBusContext
 {
     Q_OBJECT
     Q_CLASSINFO("D-Bus Interface", "org.wildos.Opening")
@@ -76,6 +82,13 @@ public Q_SLOTS:
     // goes to wait on the taskbar.
     Q_SCRIPTABLE void Show(const QString &id, const QString &state, const QByteArray &icon);
     Q_SCRIPTABLE void Update(const QString &id, const QString &state);
+    // The same for an app that opens its own window. `launch` is JSON: app,
+    // title, after (how many milliseconds a quick app has before its icon
+    // shows), keys (the names its window may go by, in lower case) and unit
+    // (how the name of the systemd unit it runs in begins). The icon can
+    // follow, as a quick app needs none.
+    Q_SCRIPTABLE void Launch(const QString &id, const QString &launch);
+    Q_SCRIPTABLE void Icon(const QString &id, const QByteArray &icon);
     // The app's window is about to appear, from this process: it opens out
     // of the icon. Answered before the window is shown.
     Q_SCRIPTABLE void Open(const QString &id, uint pid);
@@ -108,6 +121,13 @@ private:
         OpeningScene scene;
         QPointer<KWin::Output> screen;
         std::optional<QPointF> origin;
+        // It was clicked on the taskbar, so `origin` is only near its button.
+        bool fromBar = false;
+        // Only for an app that opens its own window.
+        bool own = false;
+        QStringList names;
+        QString unit;
+        double askedAt = 0;
         // The app's taskbar button on each screen, as the taskbar said.
         QHash<QString, QRectF> buttons;
         bool parked = false;
@@ -117,8 +137,6 @@ private:
         // The process whose next window is the app's, once Open came.
         uint pid = 0;
         KWin::EffectWindow *window = nullptr;
-        QRectF openFrom;
-        double openAt = -1;
         std::array<std::unique_ptr<KWin::GLTexture>, OpeningScene::slotCount> textures;
         std::array<qint64, OpeningScene::slotCount> keys{};
     };
@@ -133,6 +151,12 @@ private:
     QPointF centre(const Item &item) const;
     QRectF softRect(const Item &item) const;
     QRectF reach(const Item &item) const;
+    // What was pressed last, if that is what asked for an app just now.
+    bool takePress(Item &item);
+    Item *add(const QString &id);
+    void lift(Item &item);
+    bool isWindowOf(const Item &item, KWin::EffectWindow *w) const;
+    void openFromPress(KWin::EffectWindow *w);
     void read(Item &item, const QString &state);
     void place(Item &item);
     void park(Item &item);
@@ -140,7 +164,6 @@ private:
     std::optional<QPointF> barPoint(const Item &item) const;
     void windowAdded(KWin::EffectWindow *w);
     void openBehind(KWin::EffectWindow *w, KWin::Window *front);
-    void endWindow(Item &item);
     void drop(const QString &id);
     void repaint(const Item &item);
     void changed();
@@ -169,6 +192,10 @@ private:
     // Where and when something was last pressed: the icon comes from there.
     QPointF m_pressAt;
     double m_pressTime = -1e9;
+    // What it was pressed on: the taskbar, or a place apps are opened from
+    // (Start, the desktop or Files).
+    bool m_pressBar = false;
+    bool m_pressPlace = false;
     double m_typedTime = -1e9;
     bool m_escapeHeld = false;
     bool m_intercepting = false;
@@ -181,7 +208,6 @@ private:
     bool m_shadersFailed = false;
     std::unique_ptr<KWin::GLShader> m_blur;
     std::unique_ptr<KWin::GLShader> m_soften;
-    std::unique_ptr<KWin::GLShader> m_window;
     int m_blurStep = -1;
     int m_blurSpread = -1;
     int m_softStrength = -1;
@@ -190,11 +216,6 @@ private:
     int m_softBlurred = -1;
     int m_softDim = -1;
     int m_softSaturation = -1;
-    int m_windowOrigin = -1;
-    int m_windowSize = -1;
-    int m_windowFrame = -1;
-    int m_windowRadius = -1;
-    int m_windowShadow = -1;
     std::map<KWin::Output *, Soft> m_soft;
     // Drawn already on this pass, under the app's window as it opens: the
     // softening, and whose glow and words.

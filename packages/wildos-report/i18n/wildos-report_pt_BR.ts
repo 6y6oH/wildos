@@ -947,15 +947,4 @@
             <translation>Você escolhe como</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Preparando</translation>
-        </message>
-        <message>
-            <source>Tell us what went wrong</source>
-            <translation>Conte-nos o que deu errado</translation>
-        </message>
-    </context>
 </TS>

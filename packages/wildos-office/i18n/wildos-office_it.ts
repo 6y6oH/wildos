@@ -840,39 +840,4 @@
             <translation>Unisci forme</translation>
         </message>
     </context>
-    <context>
-        <name>Splash</name>
-        <message>
-            <source>Starting up</source>
-            <translation>Avvio in corso</translation>
-        </message>
-        <message>
-            <source>Opening %1</source>
-            <translation>Apertura di %1</translation>
-        </message>
-        <message>
-            <source>Opening a new workbook</source>
-            <translation>Apertura di una nuova cartella di lavoro</translation>
-        </message>
-        <message>
-            <source>Opening a new presentation</source>
-            <translation>Apertura di una nuova presentazione</translation>
-        </message>
-        <message>
-            <source>Opening a new document</source>
-            <translation>Apertura di un nuovo documento</translation>
-        </message>
-        <message>
-            <source>Opens and saves Excel files</source>
-            <translation>Apre e salva file di Excel</translation>
-        </message>
-        <message>
-            <source>Opens and saves PowerPoint files</source>
-            <translation>Apre e salva file di PowerPoint</translation>
-        </message>
-        <message>
-            <source>Opens and saves Word files</source>
-            <translation>Apre e salva file di Word</translation>
-        </message>
-    </context>
 </TS>

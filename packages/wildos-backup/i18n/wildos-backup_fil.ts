@@ -1383,19 +1383,4 @@
             <translation>Kanselahin</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Naghahanda</translation>
-        </message>
-        <message>
-            <source>Backs up to your own drive</source>
-            <translation>Nagba-back up sa sarili mong drive</translation>
-        </message>
-        <message>
-            <source>Encrypted</source>
-            <translation>Naka-encrypt</translation>
-        </message>
-    </context>
 </TS>

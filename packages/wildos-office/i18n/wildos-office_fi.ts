@@ -840,39 +840,4 @@
             <translation>Yhdistä muodot</translation>
         </message>
     </context>
-    <context>
-        <name>Splash</name>
-        <message>
-            <source>Starting up</source>
-            <translation>Käynnistyy</translation>
-        </message>
-        <message>
-            <source>Opening %1</source>
-            <translation>Avataan %1</translation>
-        </message>
-        <message>
-            <source>Opening a new workbook</source>
-            <translation>Avataan uutta työkirjaa</translation>
-        </message>
-        <message>
-            <source>Opening a new presentation</source>
-            <translation>Avataan uutta esitystä</translation>
-        </message>
-        <message>
-            <source>Opening a new document</source>
-            <translation>Avataan uutta asiakirjaa</translation>
-        </message>
-        <message>
-            <source>Opens and saves Excel files</source>
-            <translation>Avaa ja tallentaa Excel-tiedostoja</translation>
-        </message>
-        <message>
-            <source>Opens and saves PowerPoint files</source>
-            <translation>Avaa ja tallentaa PowerPoint-tiedostoja</translation>
-        </message>
-        <message>
-            <source>Opens and saves Word files</source>
-            <translation>Avaa ja tallentaa Word-tiedostoja</translation>
-        </message>
-    </context>
 </TS>

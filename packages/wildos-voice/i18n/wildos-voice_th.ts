@@ -401,19 +401,4 @@
             <translation>เมื่อวาน, %1</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>กำลังเตรียมพร้อม</translation>
-        </message>
-        <message>
-            <source>Record, mark and transcribe</source>
-            <translation>บันทึก ทำเครื่องหมาย และถอดเสียง</translation>
-        </message>
-        <message>
-            <source>Transcripts made on this PC</source>
-            <translation>ข้อความถอดเสียงสร้างบนพีซีเครื่องนี้</translation>
-        </message>
-    </context>
 </TS>

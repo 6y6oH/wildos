@@ -702,19 +702,4 @@
             <translation>Super+Alt+N, чак и када су Белешке затворене</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Припрема</translation>
-        </message>
-        <message>
-            <source>Notes kept as files on this PC</source>
-            <translation>Белешке чуване као датотеке на овом рачунару</translation>
-        </message>
-        <message>
-            <source>Super+Alt+N for a quick note</source>
-            <translation>Super+Alt+N за брзу белешку</translation>
-        </message>
-    </context>
 </TS>

@@ -146,19 +146,4 @@
             <translation>لم يعد هذا الملف موجودًا.</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>جارٍ التجهيز</translation>
-        </message>
-        <message>
-            <source>Photos and videos from your webcam</source>
-            <translation>صور ومقاطع فيديو من كاميرا الويب</translation>
-        </message>
-        <message>
-            <source>Kept in Pictures and Videos</source>
-            <translation>تُحفظ في مجلدي الصور ومقاطع الفيديو</translation>
-        </message>
-    </context>
 </TS>

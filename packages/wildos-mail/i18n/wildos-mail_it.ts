@@ -7576,37 +7576,6 @@ Inviato: %3
         </message>
     </context>
     <context>
-        <name>Splash</name>
-        <message>
-            <source>Calendar</source>
-            <translation>Calendario</translation>
-        </message>
-        <message>
-            <source>Opening your calendar</source>
-            <translation>Apertura del calendario</translation>
-        </message>
-        <message>
-            <source>Google, iCloud and CalDAV calendars</source>
-            <translation>Calendari Google, iCloud e CalDAV</translation>
-        </message>
-        <message>
-            <source>Reminders from sign-in</source>
-            <translation>Promemoria dall'accesso</translation>
-        </message>
-        <message>
-            <source>Mail</source>
-            <translation>Posta</translation>
-        </message>
-        <message>
-            <source>Opening your inbox</source>
-            <translation>Apertura della posta in arrivo</translation>
-        </message>
-        <message>
-            <source>Gmail, iCloud and other IMAP accounts</source>
-            <translation>Gmail, iCloud e altri account IMAP</translation>
-        </message>
-    </context>
-    <context>
         <name>SuggestionList</name>
         <message>
             <source>Suggested people</source>

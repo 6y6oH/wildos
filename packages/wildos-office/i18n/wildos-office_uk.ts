@@ -840,39 +840,4 @@
             <translation>Об'єднання фігур</translation>
         </message>
     </context>
-    <context>
-        <name>Splash</name>
-        <message>
-            <source>Starting up</source>
-            <translation>Запуск</translation>
-        </message>
-        <message>
-            <source>Opening %1</source>
-            <translation>Відкриття %1</translation>
-        </message>
-        <message>
-            <source>Opening a new workbook</source>
-            <translation>Відкриття нової книги</translation>
-        </message>
-        <message>
-            <source>Opening a new presentation</source>
-            <translation>Відкриття нової презентації</translation>
-        </message>
-        <message>
-            <source>Opening a new document</source>
-            <translation>Відкриття нового документа</translation>
-        </message>
-        <message>
-            <source>Opens and saves Excel files</source>
-            <translation>Відкриває й зберігає файли Excel</translation>
-        </message>
-        <message>
-            <source>Opens and saves PowerPoint files</source>
-            <translation>Відкриває й зберігає файли PowerPoint</translation>
-        </message>
-        <message>
-            <source>Opens and saves Word files</source>
-            <translation>Відкриває й зберігає файли Word</translation>
-        </message>
-    </context>
 </TS>

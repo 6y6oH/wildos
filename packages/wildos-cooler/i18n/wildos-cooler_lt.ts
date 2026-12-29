@@ -1666,13 +1666,5 @@
             <source>Cooler</source>
             <translation>Cooler</translation>
         </message>
-        <message>
-            <source>Getting ready</source>
-            <translation>Ruošiama</translation>
-        </message>
-        <message>
-            <source>Screen, pump and fans</source>
-            <translation>Ekranas, siurblys ir ventiliatoriai</translation>
-        </message>
     </context>
 </TS>

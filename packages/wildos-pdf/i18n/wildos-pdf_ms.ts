@@ -718,23 +718,4 @@
             <translation>Halaman %1</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>Membuka %1</translation>
-        </message>
-        <message>
-            <source>Getting ready</source>
-            <translation>Bersiap sedia</translation>
-        </message>
-        <message>
-            <source>Read, fill in and sign</source>
-            <translation>Baca, isi dan tandatangan</translation>
-        </message>
-        <message>
-            <source>The original stays as it is</source>
-            <translation>Yang asal kekal seperti sedia ada</translation>
-        </message>
-    </context>
 </TS>

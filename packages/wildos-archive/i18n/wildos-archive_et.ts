@@ -868,23 +868,4 @@
             <translation>The Unarchiver loetles selle arhiivi vales järjekorras.</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>%1 avamine</translation>
-        </message>
-        <message>
-            <source>Getting ready</source>
-            <translation>Ettevalmistamine</translation>
-        </message>
-        <message>
-            <source>ZIP, 7z, RAR, TAR and GZ</source>
-            <translation>ZIP, 7z, RAR, TAR ja GZ</translation>
-        </message>
-        <message>
-            <source>Read only until you extract</source>
-            <translation>Kirjutuskaitstud, kuni faile lahti ei paki</translation>
-        </message>
-    </context>
 </TS>

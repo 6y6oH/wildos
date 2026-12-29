@@ -2,6 +2,5 @@
 <qresource prefix="/wildos/opening/">
     <file alias="blur.frag">shaders/blur.frag</file>
     <file alias="soften.frag">shaders/soften.frag</file>
-    <file alias="window.frag">shaders/window.frag</file>
 </qresource>
 </RCC>

@@ -6,6 +6,8 @@
 
 #include "opening.h"
 
+#include "../openfrom.h"
+
 #include <core/output.h>
 #include <core/rendertarget.h>
 #include <core/renderviewport.h>
@@ -58,12 +60,16 @@ constexpr double typingMs = 5000;
 constexpr int buttonWaitMs = 250;
 // How long the app's window has to appear once it was announced.
 constexpr int windowWaitMs = 2000;
-// The app's window opening: the design's length, start size and corners.
-constexpr double openMs = 560;
-constexpr double openFadeMs = 200;
+// How large the app's window is as it starts out of the icon, and out of
+// something clicked.
 constexpr double openStart = 113;
-constexpr double openRadius = 200;
-constexpr double windowRadius = 12;
+constexpr QSizeF pressStart(36, 32);
+// A window this soon after a click in Start, Files or the desktop is what
+// the click opened.
+constexpr double placeMs = 2000;
+// An app with no window by now may never have one: some only put an icon by
+// the clock. It waits on the taskbar and the desktop is clear again.
+constexpr int ownMostMs = 10000;
 
 bool modifier(Qt::Key key)
 {
@@ -145,14 +151,10 @@ OpeningEffect::~OpeningEffect()
     if (effects->isOpenGLCompositing()) {
         effects->makeOpenGLContextCurrent();
     }
-    for (const auto &item : m_items) {
-        endWindow(*item);
-    }
     m_items.clear();
     m_soft.clear();
     m_blur.reset();
     m_soften.reset();
-    m_window.reset();
 }
 
 double OpeningEffect::now()
@@ -242,41 +244,106 @@ void OpeningEffect::Show(const QString &id, const QString &state, const QByteArr
     if (id.isEmpty()) {
         return;
     }
+    Item &item = *add(id);
+    read(item, state);
+    Icon(id, icon);
+    takePress(item);
+    lift(item);
+}
+
+void OpeningEffect::Icon(const QString &id, const QByteArray &icon)
+{
+    if (Item *item = find(id)) {
+        QImage picture;
+        picture.loadFromData(icon);
+        item->scene.setIcon(picture);
+    }
+}
+
+void OpeningEffect::Launch(const QString &id, const QString &launch)
+{
+    if (id.isEmpty()) {
+        return;
+    }
+    Item &item = *add(id);
+    const QJsonObject o = QJsonDocument::fromJson(launch.toUtf8()).object();
+    item.own = true;
+    item.app = o.value(QLatin1String("app")).toString();
+    item.title = o.value(QLatin1String("title")).toString();
+    item.unit = o.value(QLatin1String("unit")).toString();
+    const QJsonArray keys = o.value(QLatin1String("keys")).toArray();
+    for (const QJsonValue &key : keys) {
+        item.names.append(key.toString());
+    }
+    item.escape = parkAction;
+    takePress(item);
+    const int after = std::max(0, o.value(QLatin1String("after")).toInt());
+    QTimer::singleShot(after, this, [this, id] {
+        if (Item *late = find(id); late && !late->parked && !late->scene.visible()) {
+            lift(*late);
+        }
+    });
+    QTimer::singleShot(after + ownMostMs, this, [this, id] {
+        if (Item *late = find(id)) {
+            park(*late);
+        }
+    });
+    changed();
+}
+
+OpeningEffect::Item *OpeningEffect::add(const QString &id)
+{
     if (find(id)) {
         drop(id);
     }
-    if (Item *before = middle()) {
-        park(*before);
-    }
     const double factor = effects->animationTimeFactor();
     auto made = std::make_unique<Item>(factor < 0.01, factor);
-    Item &item = *made;
-    item.id = id;
+    Item *item = made.get();
+    item->id = id;
+    item->askedAt = now();
     if (calledFromDBus()) {
-        item.owner = message().service();
-        m_watcher->addWatchedService(item.owner);
+        item->owner = message().service();
+        m_watcher->addWatchedService(item->owner);
     }
-    read(item, state);
-    QImage picture;
-    picture.loadFromData(icon);
-    item.scene.setIcon(picture);
-    const double t = now();
-    if (t - m_pressTime < pressMs) {
-        item.origin = m_pressAt;
-        item.screen = effects->screenAt(m_pressAt.toPoint());
-        // Used once: the next app may come from the keyboard.
-        m_pressTime = -1e9;
+    m_items.push_back(std::move(made));
+    return item;
+}
+
+bool OpeningEffect::takePress(Item &item)
+{
+    // Something typed since, such as Enter in Start's search, is what
+    // opened it.
+    if (now() - m_pressTime >= pressMs || m_typedTime > m_pressTime) {
+        return false;
+    }
+    item.origin = m_pressAt;
+    item.fromBar = m_pressBar;
+    item.screen = effects->screenAt(m_pressAt.toPoint());
+    // Used once: the next app may come from the keyboard.
+    m_pressTime = -1e9;
+    return true;
+}
+
+void OpeningEffect::lift(Item &item)
+{
+    if (Item *before = middle()) {
+        park(*before);
     }
     if (!item.screen) {
         item.screen = effects->activeScreen();
     }
-    m_items.push_back(std::move(made));
     place(item);
-    item.escapeArmed = true;
+    item.escapeArmed = m_typedTime < item.askedAt && m_pressTime < item.askedAt;
     m_slowFrames = 0;
     m_frames = 0;
     m_lastFrame = 0;
-    item.scene.lift(item.origin ? std::optional(*item.origin - centre(item)) : std::nullopt, t);
+    std::optional<QPointF> from;
+    if (item.origin && !item.fromBar) {
+        from = *item.origin - centre(item);
+    } else {
+        from = barPoint(item);
+    }
+    item.scene.lift(from, now(), false, item.askedAt);
     repaint(item);
     changed();
 }
@@ -317,7 +384,7 @@ void OpeningEffect::Open(const QString &id, uint pid)
     item->pid = pid;
     QTimer::singleShot(windowWaitMs, this, [this, id, pid] {
         // The window never came: nothing is left to wait for here.
-        if (Item *late = find(id); late && late->pid == pid && !late->window && late->openAt < 0) {
+        if (Item *late = find(id); late && late->pid == pid && !late->window) {
             Finish(id, QStringLiteral("fade"));
         }
     });
@@ -460,9 +527,46 @@ void OpeningEffect::drop(const QString &id)
             return false;
         }
         repaint(*item);
-        endWindow(*item);
         return true;
     });
+}
+
+// Whether this is the window an app that opens its own was started for. The
+// launch daemon decides the same way (Launcher::Windows).
+bool OpeningEffect::isWindowOf(const Item &item, EffectWindow *w) const
+{
+    const Window *window = w->window();
+    if (!window->isSplash() && (!window->isNormalWindow() || window->isTransient() || window->skipTaskbar())) {
+        return false;
+    }
+    // A minimised file copy goes under its app's name but is plasmashell's.
+    if (window->resourceName() == QLatin1String("plasmashell")) {
+        return false;
+    }
+    if (item.names.contains(window->desktopFileName().toLower()) || item.names.contains(window->resourceClass().toLower())) {
+        return true;
+    }
+    if (item.unit.isEmpty() || w->pid() <= 0) {
+        return false;
+    }
+    QFile file(QStringLiteral("/proc/%1/cgroup").arg(w->pid()));
+    if (!file.open(QIODevice::ReadOnly)) {
+        return false;
+    }
+    const QString unit = QString::fromUtf8(file.readAll()).trimmed().section(QLatin1Char('\n'), -1).section(QLatin1Char('/'), -1);
+    return unit.startsWith(item.unit + QLatin1Char('@')) || (unit.startsWith(item.unit + QLatin1Char('-')) && unit.endsWith(QLatin1String(".scope")));
+}
+
+// Nobody said it was coming, as with another window of an app already
+// open, but it was clicked open a moment ago.
+void OpeningEffect::openFromPress(EffectWindow *w)
+{
+    if (!m_pressPlace || now() - m_pressTime >= placeMs || m_typedTime > m_pressTime || !w->isNormalWindow() || w->window()->isTransient()
+        || w->window()->skipTaskbar()) {
+        return;
+    }
+    m_pressTime = -1e9;
+    w->setData(OpenFromRole, QRectF(m_pressAt - QPointF(pressStart.width() / 2, pressStart.height() / 2), pressStart));
 }
 
 void OpeningEffect::windowAdded(EffectWindow *w)
@@ -472,15 +576,35 @@ void OpeningEffect::windowAdded(EffectWindow *w)
     }
     Item *item = nullptr;
     for (const auto &i : m_items) {
-        if (i->pid && i->pid == uint(w->pid()) && !i->window && i->openAt < 0) {
+        if (i->id.isEmpty() || i->window) {
+            continue;
+        }
+        if (i->own ? isWindowOf(*i, w) : i->pid && i->pid == uint(w->pid())) {
             item = i.get();
             break;
         }
     }
     if (!item) {
+        openFromPress(w);
         return;
     }
     const double t = now();
+    const auto forget = [this, item] {
+        item->id.clear();
+        item->pid = 0;
+        std::erase_if(m_items, [item](const auto &i) {
+            return i.get() == item && !i->scene.visible();
+        });
+        changed();
+    };
+    if (item->own && !item->parked && !item->scene.visible()) {
+        // Ready before its icon was due.
+        if (item->origin && !item->fromBar) {
+            w->setData(OpenFromRole, QRectF(*item->origin - QPointF(pressStart.width() / 2, pressStart.height() / 2), pressStart));
+        }
+        forget();
+        return;
+    }
     Window *front = workspace()->activeWindow();
     if (front == w->window()) {
         front = m_active == front ? m_activeBefore : m_active;
@@ -489,43 +613,24 @@ void OpeningEffect::windowAdded(EffectWindow *w)
     if (m_hoverItem == item->id) {
         hold(nullptr, QString());
     }
-    item->id.clear();
-    if (typing) {
+    if (item->parked) {
+        // Out of its button on the taskbar, as any window.
         item->scene.hide();
-        item->pid = 0;
-        std::erase_if(m_items, [item](const auto &i) {
-            return i.get() == item;
-        });
-        openBehind(w, front);
-        changed();
+        forget();
+        if (typing) {
+            openBehind(w, front);
+        }
+        effects->addRepaintFull();
         return;
     }
-    // KWin's own opening animation, and any other, leaves this one alone.
-    w->setData(WindowAddedGrabRole, QVariant::fromValue(static_cast<void *>(this)));
     item->window = w;
-    item->openAt = t;
-    const QPointF c = centre(*item);
-    if (item->parked || !item->scene.visible()) {
-        const QPointF from = barPoint(*item).value_or(QPointF(0, 0));
-        const double side = openStart * OpeningScene::barScale;
-        item->openFrom = QRectF(c + from - QPointF(side / 2, side / 2), QSizeF(side, side));
-        item->scene.hide();
-    } else {
-        item->scene.advance(t);
-        const QRectF icon = item->scene.iconRect();
-        const double side = openStart * icon.width() / OpeningScene::iconSize;
-        item->openFrom = QRectF(c + icon.center() - QPointF(side / 2, side / 2), QSizeF(side, side));
-        item->scene.open(t);
-    }
-    if (effects->isOpenGLCompositing() && OffscreenEffect::supported() && effects->animationTimeFactor() >= 0.01) {
-        effects->makeOpenGLContextCurrent();
-        if (ensureShaders()) {
-            redirect(w);
-            setShader(w, m_window.get());
-        }
-    }
+    item->scene.advance(t);
+    const QRectF icon = item->scene.iconRect();
+    const double side = openStart * icon.width() / OpeningScene::iconSize;
+    w->setData(OpenFromRole, QRectF(centre(*item) + icon.center() - QPointF(side / 2, side / 2), QSizeF(side, side)));
+    item->scene.open(t);
+    forget();
     effects->addRepaintFull();
-    changed();
 }
 
 // The person is typing in another app: the window goes under that one and
@@ -547,30 +652,20 @@ void OpeningEffect::openBehind(EffectWindow *w, Window *front)
         Qt::QueuedConnection);
 }
 
-void OpeningEffect::endWindow(Item &item)
-{
-    if (EffectWindow *w = std::exchange(item.window, nullptr)) {
-        unredirect(w);
-        w->setData(WindowAddedGrabRole, QVariant());
-        w->addRepaintFull();
-    }
-}
-
 bool OpeningEffect::isActive() const
 {
     if (effects->isScreenLocked()) {
         return false;
     }
     return std::any_of(m_items.cbegin(), m_items.cend(), [](const auto &item) {
-        return item->scene.visible() || item->window;
+        return item->scene.visible();
     });
 }
 
 int OpeningEffect::requestedEffectChainPosition() const
 {
-    // Outside the other effects: it draws over what they made of the
-    // desktop, and the app's window is caught with its rounded corners
-    // and outline.
+    // Outside the other effects, as it draws over what they made of the
+    // desktop.
     return 8;
 }
 
@@ -578,7 +673,7 @@ void OpeningEffect::prePaintScreen(ScreenPrePaintData &data, std::chrono::millis
 {
     const double t = now();
     for (const auto &item : m_items) {
-        if (!item->scene.visible() && !item->window) {
+        if (!item->scene.visible()) {
             continue;
         }
         if (item->screen) {
@@ -590,9 +685,6 @@ void OpeningEffect::prePaintScreen(ScreenPrePaintData &data, std::chrono::millis
             // must never read its own work from the frame before.
             data.paint += reach(*item).toAlignedRect();
         }
-        if (item->window) {
-            data.mask |= PAINT_SCREEN_WITH_TRANSFORMED_WINDOWS;
-        }
     }
     effects->prePaintScreen(data, presentTime);
 }
@@ -601,7 +693,6 @@ void OpeningEffect::prePaintWindow(EffectWindow *w, WindowPrePaintData &data, st
 {
     for (const auto &item : m_items) {
         if (item->window == w) {
-            data.setTransformed();
             data.setTranslucent();
         }
     }
@@ -627,35 +718,6 @@ void OpeningEffect::paintWindow(const RenderTarget &renderTarget, const RenderVi
         drawLayers(renderTarget, viewport, *item, Which::Under);
         m_softDrawn = true;
         m_underDrawn = item;
-    }
-    const double factor = effects->animationTimeFactor();
-    if (factor < 0.01) {
-        data.multiplyOpacity(std::clamp((now() - item->openAt) / openFadeMs, 0.0, 1.0));
-        effects->paintWindow(renderTarget, viewport, w, mask, region, data);
-        return;
-    }
-    const double e = OpeningScene::bezier(0.22, 0.9, 0.24, 1, std::clamp((now() - item->openAt) / (openMs * factor), 0.0, 1.0));
-    const QRectF frame = w->frameGeometry();
-    if (frame.width() > 0 && frame.height() > 0) {
-        const double sx = (item->openFrom.width() + (frame.width() - item->openFrom.width()) * e) / frame.width();
-        const double sy = (item->openFrom.height() + (frame.height() - item->openFrom.height()) * e) / frame.height();
-        const QPointF c = item->openFrom.center() + (frame.center() - item->openFrom.center()) * e;
-        data.setXScale(data.xScale() * sx);
-        data.setYScale(data.yScale() * sy);
-        data += QPointF(c.x() - frame.width() * sx / 2 - frame.x(), c.y() - frame.height() * sy / 2 - frame.y());
-    }
-    data.multiplyOpacity(std::min(1.0, e / 0.14));
-    if (m_window) {
-        const double scale = viewport.scale();
-        const QRectF expanded = w->expandedGeometry();
-        ShaderBinder binder(m_window.get());
-        m_window->setUniform(m_windowOrigin, QVector2D((expanded.topLeft() - frame.topLeft()) * scale));
-        m_window->setUniform(m_windowSize, QVector2D(float(expanded.width() * scale), float(expanded.height() * scale)));
-        m_window->setUniform(m_windowFrame, QVector2D(float(frame.width() * scale), float(frame.height() * scale)));
-        const double most = std::min(frame.width(), frame.height()) / 2;
-        const double end = w->isFullScreen() ? 0 : windowRadius;
-        m_window->setUniform(m_windowRadius, float(std::min(most, openRadius + (end - openRadius) * e) * scale));
-        m_window->setUniform(m_windowShadow, float(e));
     }
     effects->paintWindow(renderTarget, viewport, w, mask, region, data);
 }
@@ -690,19 +752,15 @@ void OpeningEffect::paintScreen(const RenderTarget &renderTarget, const RenderVi
 void OpeningEffect::postPaintScreen()
 {
     const double t = now();
-    const double length = effects->animationTimeFactor() < 0.01 ? openFadeMs : openMs * effects->animationTimeFactor();
     bool any = false;
     for (const auto &item : m_items) {
-        if (item->window && t - item->openAt >= length) {
-            endWindow(*item);
-        }
-        if (item->scene.visible() || item->window) {
+        if (item->scene.visible()) {
             repaint(*item);
             any = true;
         }
     }
     std::erase_if(m_items, [](const auto &item) {
-        return item->id.isEmpty() && !item->scene.visible() && !item->window;
+        return item->id.isEmpty() && !item->scene.visible();
     });
     if (any && !m_plain) {
         // Frames well over their time, while the desktop is softened, mean
@@ -779,6 +837,13 @@ void OpeningEffect::pressed(const QPointF &at)
 {
     m_pressAt = at;
     m_pressTime = now();
+    m_pressBar = false;
+    m_pressPlace = false;
+    if (const Window *on = input()->findToplevel(at)) {
+        const QString name = on->resourceClass().toLower();
+        m_pressBar = on->isDock();
+        m_pressPlace = !m_pressBar && (on->isDesktop() || name.contains(QLatin1String("plasmashell")) || name.contains(QLatin1String("wildos.files")) || name.contains(QLatin1String("wildos-files")));
+    }
     noteElsewhere();
 }
 
@@ -909,15 +974,12 @@ bool OpeningEffect::ensureShaders()
         return shader;
     };
     auto blur = load(QStringLiteral("blur.frag"), ShaderTrait::MapTexture);
-    auto window = load(QStringLiteral("window.frag"),
-                       ShaderTrait::MapTexture | ShaderTrait::Modulate | ShaderTrait::AdjustSaturation | ShaderTrait::TransformColorspace);
     auto soften = load(QStringLiteral("soften.frag"), ShaderTrait::MapTexture);
-    if (!blur || !window || !soften) {
+    if (!blur || !soften) {
         m_shadersFailed = true;
         return false;
     }
     m_blur = std::move(blur);
-    m_window = std::move(window);
     m_soften = std::move(soften);
     m_blurStep = m_blur->uniformLocation("texel");
     m_blurSpread = m_blur->uniformLocation("spread");
@@ -927,11 +989,6 @@ bool OpeningEffect::ensureShaders()
     m_softBlurred = m_soften->uniformLocation("blurred");
     m_softDim = m_soften->uniformLocation("dim");
     m_softSaturation = m_soften->uniformLocation("saturate");
-    m_windowOrigin = m_window->uniformLocation("expandedOrigin");
-    m_windowSize = m_window->uniformLocation("expandedSize");
-    m_windowFrame = m_window->uniformLocation("frameSize");
-    m_windowRadius = m_window->uniformLocation("radius");
-    m_windowShadow = m_window->uniformLocation("shadow");
     return true;
 }
 

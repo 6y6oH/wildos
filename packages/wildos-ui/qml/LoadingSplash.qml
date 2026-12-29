@@ -2,16 +2,16 @@ import QtQuick
 import QtQuick.Shapes
 import QtQuick.Window
 
-// The app loading splash shared by Mail, Write, Tables and Remote (board
-// 12.5, LoSplash.dc and SplashDaily.dc): the app's icon and name, what it
-// is opening, two short notes and a bar gliding in the app's colour.
+// Capture's loading splash (SplashDaily.dc): the app's icon and name, two
+// short notes and a bar gliding in the app's colour. Capture is the only app
+// that still has one, until its new design comes; this file goes with it.
+// Every other app that is slow to start shows its icon in the middle of the
+// screen, which KWin draws (wildos-shell's wildos_opening effect).
 // finish() fades it out into the window that takes over.
 //
-// It waits 400ms before it shows, so an app or document that is ready
-// sooner opens straight into its window with no splash at all, as Windows
-// apps do; only a slow start shows it. Show the main window on leaving(),
-// which comes as the fade starts, so the two overlap instead of one
-// waiting for the other; finished() comes once the splash has gone.
+// Show the main window on leaving(), which comes as the fade starts, so the
+// two overlap instead of one waiting for the other; finished() comes once
+// the splash has gone.
 Window {
     id: splash
 

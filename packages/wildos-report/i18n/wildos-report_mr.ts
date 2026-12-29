@@ -947,15 +947,4 @@
             <translation>कसे ते तुमची निवड</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>तयारी सुरू आहे</translation>
-        </message>
-        <message>
-            <source>Tell us what went wrong</source>
-            <translation>काय चुकले ते आम्हाला सांगा</translation>
-        </message>
-    </context>
 </TS>

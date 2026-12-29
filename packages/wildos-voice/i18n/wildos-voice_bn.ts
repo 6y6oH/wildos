@@ -401,19 +401,4 @@
             <translation>গতকাল, %1</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>প্রস্তুত হচ্ছে</translation>
-        </message>
-        <message>
-            <source>Record, mark and transcribe</source>
-            <translation>রেকর্ড করুন, মার্ক দিন ও ট্রান্সক্রাইব করুন</translation>
-        </message>
-        <message>
-            <source>Transcripts made on this PC</source>
-            <translation>এই পিসিতে বানানো ট্রান্সক্রিপ্ট</translation>
-        </message>
-    </context>
 </TS>

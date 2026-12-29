@@ -1383,19 +1383,4 @@
             <translation>రద్దు చేయి</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>సిద్ధం అవుతోంది</translation>
-        </message>
-        <message>
-            <source>Backs up to your own drive</source>
-            <translation>మీ సొంత డ్రైవ్‌కు బ్యాకప్ చేస్తుంది</translation>
-        </message>
-        <message>
-            <source>Encrypted</source>
-            <translation>ఎన్‌క్రిప్ట్ చేయబడింది</translation>
-        </message>
-    </context>
 </TS>

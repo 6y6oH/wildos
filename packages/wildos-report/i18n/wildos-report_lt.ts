@@ -947,15 +947,4 @@
             <translation>Jūs pasirenkate, kaip</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Ruošiama</translation>
-        </message>
-        <message>
-            <source>Tell us what went wrong</source>
-            <translation>Papasakokite, kas nepavyko</translation>
-        </message>
-    </context>
 </TS>

@@ -1662,13 +1662,5 @@
             <source>Cooler</source>
             <translation>Cooler</translation>
         </message>
-        <message>
-            <source>Getting ready</source>
-            <translation>Előkészítés</translation>
-        </message>
-        <message>
-            <source>Screen, pump and fans</source>
-            <translation>Képernyő, szivattyú és ventilátorok</translation>
-        </message>
     </context>
 </TS>

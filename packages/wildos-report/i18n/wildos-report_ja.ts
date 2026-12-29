@@ -947,15 +947,4 @@
             <translation>送信方法はご自身で選択</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>準備しています</translation>
-        </message>
-        <message>
-            <source>Tell us what went wrong</source>
-            <translation>問題の内容を教えてください</translation>
-        </message>
-    </context>
 </TS>

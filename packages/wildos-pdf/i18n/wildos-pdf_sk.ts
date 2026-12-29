@@ -722,23 +722,4 @@
             <translation>Strana %1</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>Otvára sa %1</translation>
-        </message>
-        <message>
-            <source>Getting ready</source>
-            <translation>Pripravuje sa</translation>
-        </message>
-        <message>
-            <source>Read, fill in and sign</source>
-            <translation>Čítajte, vypĺňajte a podpisujte</translation>
-        </message>
-        <message>
-            <source>The original stays as it is</source>
-            <translation>Originál zostane nezmenený</translation>
-        </message>
-    </context>
 </TS>

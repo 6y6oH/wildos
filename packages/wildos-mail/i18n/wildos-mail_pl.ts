@@ -7584,37 +7584,6 @@ została przeczytana %4.</translation>
         </message>
     </context>
     <context>
-        <name>Splash</name>
-        <message>
-            <source>Calendar</source>
-            <translation>Kalendarz</translation>
-        </message>
-        <message>
-            <source>Opening your calendar</source>
-            <translation>Otwieranie kalendarza</translation>
-        </message>
-        <message>
-            <source>Google, iCloud and CalDAV calendars</source>
-            <translation>Kalendarze Google, iCloud i CalDAV</translation>
-        </message>
-        <message>
-            <source>Reminders from sign-in</source>
-            <translation>Przypomnienia od logowania</translation>
-        </message>
-        <message>
-            <source>Mail</source>
-            <translation>Poczta</translation>
-        </message>
-        <message>
-            <source>Opening your inbox</source>
-            <translation>Otwieranie skrzynki odbiorczej</translation>
-        </message>
-        <message>
-            <source>Gmail, iCloud and other IMAP accounts</source>
-            <translation>Gmail, iCloud i inne konta IMAP</translation>
-        </message>
-    </context>
-    <context>
         <name>SuggestionList</name>
         <message>
             <source>Suggested people</source>

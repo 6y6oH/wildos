@@ -868,23 +868,4 @@
             <translation>The Unarchiver ha elencato questo archivio in ordine errato.</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>Apertura di %1</translation>
-        </message>
-        <message>
-            <source>Getting ready</source>
-            <translation>Preparazione</translation>
-        </message>
-        <message>
-            <source>ZIP, 7z, RAR, TAR and GZ</source>
-            <translation>ZIP, 7z, RAR, TAR e GZ</translation>
-        </message>
-        <message>
-            <source>Read only until you extract</source>
-            <translation>Sola lettura finché non estrai</translation>
-        </message>
-    </context>
 </TS>

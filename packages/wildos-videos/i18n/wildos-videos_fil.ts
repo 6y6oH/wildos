@@ -372,19 +372,4 @@
             <translation>Volume</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Naghahanda</translation>
-        </message>
-        <message>
-            <source>Plays almost any video file</source>
-            <translation>Pinapatugtog ang halos anumang video file</translation>
-        </message>
-        <message>
-            <source>Picks up where you left off</source>
-            <translation>Nagpapatuloy kung saan ka huminto</translation>
-        </message>
-    </context>
 </TS>

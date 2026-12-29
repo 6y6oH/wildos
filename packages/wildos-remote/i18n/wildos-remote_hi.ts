@@ -2098,21 +2098,6 @@
         </message>
     </context>
     <context>
-        <name>Splash</name>
-        <message>
-            <source>Remote</source>
-            <translation>रिमोट एक्सेस</translation>
-        </message>
-        <message>
-            <source>Opening your hosts</source>
-            <translation>आपके होस्ट खोले जा रहे हैं</translation>
-        </message>
-        <message>
-            <source>Terminal and remote desktop in one</source>
-            <translation>टर्मिनल और रिमोट डेस्कटॉप एक साथ</translation>
-        </message>
-    </context>
-    <context>
         <name>SshSignInDialog</name>
         <message>
             <source>Sign in to %1</source>

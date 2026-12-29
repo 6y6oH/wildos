@@ -679,19 +679,4 @@
             <translation>Lejátszás</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Előkészítés</translation>
-        </message>
-        <message>
-            <source>Plays the music on this PC</source>
-            <translation>Lejátssza a számítógépen lévő zenét</translation>
-        </message>
-        <message>
-            <source>Nothing streamed</source>
-            <translation>Semmi nincs streamelve</translation>
-        </message>
-    </context>
 </TS>

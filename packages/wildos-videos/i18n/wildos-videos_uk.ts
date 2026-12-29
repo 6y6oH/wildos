@@ -372,19 +372,4 @@
             <translation>Гучність</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Підготовка</translation>
-        </message>
-        <message>
-            <source>Plays almost any video file</source>
-            <translation>Відтворює майже будь-який відеофайл</translation>
-        </message>
-        <message>
-            <source>Picks up where you left off</source>
-            <translation>Продовжує з місця, де ви зупинилися</translation>
-        </message>
-    </context>
 </TS>

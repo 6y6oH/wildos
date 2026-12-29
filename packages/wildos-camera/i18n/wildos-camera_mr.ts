@@ -146,19 +146,4 @@
             <translation>ती फाइल आता तिथे नाही.</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>तयारी सुरू आहे</translation>
-        </message>
-        <message>
-            <source>Photos and videos from your webcam</source>
-            <translation>तुमच्या वेबकॅममधील फोटो आणि व्हिडिओ</translation>
-        </message>
-        <message>
-            <source>Kept in Pictures and Videos</source>
-            <translation>चित्रे आणि व्हिडिओ फोल्डरमध्ये ठेवले जातात</translation>
-        </message>
-    </context>
 </TS>

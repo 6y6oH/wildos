@@ -868,23 +868,4 @@
             <translation>The Unarchiver a listat această arhivă în altă ordine.</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>Se deschide %1</translation>
-        </message>
-        <message>
-            <source>Getting ready</source>
-            <translation>Se pregătește</translation>
-        </message>
-        <message>
-            <source>ZIP, 7z, RAR, TAR and GZ</source>
-            <translation>ZIP, 7z, RAR, TAR și GZ</translation>
-        </message>
-        <message>
-            <source>Read only until you extract</source>
-            <translation>Doar în citire până la extragere</translation>
-        </message>
-    </context>
 </TS>

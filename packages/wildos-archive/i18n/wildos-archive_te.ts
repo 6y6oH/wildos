@@ -868,23 +868,4 @@
             <translation>The Unarchiver ఈ ఆర్కైవ్‌ను క్రమం తప్పి జాబితా చేసింది.</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>%1 తెరవబడుతోంది</translation>
-        </message>
-        <message>
-            <source>Getting ready</source>
-            <translation>సిద్ధం అవుతోంది</translation>
-        </message>
-        <message>
-            <source>ZIP, 7z, RAR, TAR and GZ</source>
-            <translation>ZIP, 7z, RAR, TAR మరియు GZ</translation>
-        </message>
-        <message>
-            <source>Read only until you extract</source>
-            <translation>సంగ్రహించే వరకు చదవడానికి మాత్రమే</translation>
-        </message>
-    </context>
 </TS>

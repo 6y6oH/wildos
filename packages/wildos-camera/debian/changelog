@@ -1,3 +1,9 @@
+wildos-camera (0.1.2) trixie; urgency=medium
+
+  * No loading splash: the window opens as soon as it is ready.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 13:07:37 +0000
+
 wildos-camera (0.1.0) trixie; urgency=medium
 
   * Camera, a new app for taking a photo or a short video with the webcam,

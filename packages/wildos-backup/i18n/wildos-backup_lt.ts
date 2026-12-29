@@ -1383,19 +1383,4 @@
             <translation>Atšaukti</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Ruošiama</translation>
-        </message>
-        <message>
-            <source>Backs up to your own drive</source>
-            <translation>Kuria atsargines kopijas jūsų diske</translation>
-        </message>
-        <message>
-            <source>Encrypted</source>
-            <translation>Šifruota</translation>
-        </message>
-    </context>
 </TS>

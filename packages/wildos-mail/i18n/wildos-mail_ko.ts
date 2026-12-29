@@ -7568,37 +7568,6 @@ was read on %4.</source>
         </message>
     </context>
     <context>
-        <name>Splash</name>
-        <message>
-            <source>Calendar</source>
-            <translation>일정</translation>
-        </message>
-        <message>
-            <source>Opening your calendar</source>
-            <translation>캘린더 여는 중</translation>
-        </message>
-        <message>
-            <source>Google, iCloud and CalDAV calendars</source>
-            <translation>Google, iCloud, CalDAV 캘린더</translation>
-        </message>
-        <message>
-            <source>Reminders from sign-in</source>
-            <translation>로그인 시 알림</translation>
-        </message>
-        <message>
-            <source>Mail</source>
-            <translation>메일</translation>
-        </message>
-        <message>
-            <source>Opening your inbox</source>
-            <translation>받은 편지함 여는 중</translation>
-        </message>
-        <message>
-            <source>Gmail, iCloud and other IMAP accounts</source>
-            <translation>Gmail, iCloud 및 기타 IMAP 계정</translation>
-        </message>
-    </context>
-    <context>
         <name>SuggestionList</name>
         <message>
             <source>Suggested people</source>

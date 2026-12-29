@@ -722,23 +722,4 @@
             <translation>%1. lapa</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>Notiek %1 atvēršana</translation>
-        </message>
-        <message>
-            <source>Getting ready</source>
-            <translation>Notiek sagatavošana</translation>
-        </message>
-        <message>
-            <source>Read, fill in and sign</source>
-            <translation>Lasiet, aizpildiet un parakstiet</translation>
-        </message>
-        <message>
-            <source>The original stays as it is</source>
-            <translation>Oriģināls paliek nemainīts</translation>
-        </message>
-    </context>
 </TS>

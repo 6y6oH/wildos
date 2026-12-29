@@ -401,19 +401,4 @@
             <translation>I går, %1</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Gør klar</translation>
-        </message>
-        <message>
-            <source>Record, mark and transcribe</source>
-            <translation>Optag, markér og lav udskrift</translation>
-        </message>
-        <message>
-            <source>Transcripts made on this PC</source>
-            <translation>Udskrifter lavet på denne pc</translation>
-        </message>
-    </context>
 </TS>

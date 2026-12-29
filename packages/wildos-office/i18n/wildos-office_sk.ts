@@ -840,39 +840,4 @@
             <translation>Zlúčiť tvary</translation>
         </message>
     </context>
-    <context>
-        <name>Splash</name>
-        <message>
-            <source>Starting up</source>
-            <translation>Spúšťa sa</translation>
-        </message>
-        <message>
-            <source>Opening %1</source>
-            <translation>Otvára sa %1</translation>
-        </message>
-        <message>
-            <source>Opening a new workbook</source>
-            <translation>Otvára sa nový zošit</translation>
-        </message>
-        <message>
-            <source>Opening a new presentation</source>
-            <translation>Otvára sa nová prezentácia</translation>
-        </message>
-        <message>
-            <source>Opening a new document</source>
-            <translation>Otvára sa nový dokument</translation>
-        </message>
-        <message>
-            <source>Opens and saves Excel files</source>
-            <translation>Otvára a ukladá súbory Excel</translation>
-        </message>
-        <message>
-            <source>Opens and saves PowerPoint files</source>
-            <translation>Otvára a ukladá súbory PowerPoint</translation>
-        </message>
-        <message>
-            <source>Opens and saves Word files</source>
-            <translation>Otvára a ukladá súbory Word</translation>
-        </message>
-    </context>
 </TS>

@@ -698,19 +698,4 @@
             <translation>Super+Alt+N, bahkan saat Catatan tertutup</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Bersiap</translation>
-        </message>
-        <message>
-            <source>Notes kept as files on this PC</source>
-            <translation>Catatan yang disimpan sebagai berkas di PC ini</translation>
-        </message>
-        <message>
-            <source>Super+Alt+N for a quick note</source>
-            <translation>Super+Alt+N untuk catatan cepat</translation>
-        </message>
-    </context>
 </TS>

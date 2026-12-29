@@ -700,19 +700,4 @@
             <translation>Super+Alt+N, ook als Notities gesloten is</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Voorbereiden</translation>
-        </message>
-        <message>
-            <source>Notes kept as files on this PC</source>
-            <translation>Notities als bestanden op deze pc</translation>
-        </message>
-        <message>
-            <source>Super+Alt+N for a quick note</source>
-            <translation>Super+Alt+N voor een snelle notitie</translation>
-        </message>
-    </context>
 </TS>

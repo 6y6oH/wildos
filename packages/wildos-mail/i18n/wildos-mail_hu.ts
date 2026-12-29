@@ -7568,37 +7568,6 @@ elolvasva: %4.</translation>
         </message>
     </context>
     <context>
-        <name>Splash</name>
-        <message>
-            <source>Calendar</source>
-            <translation>Naptár</translation>
-        </message>
-        <message>
-            <source>Opening your calendar</source>
-            <translation>A naptár megnyitása</translation>
-        </message>
-        <message>
-            <source>Google, iCloud and CalDAV calendars</source>
-            <translation>Google-, iCloud- és CalDAV-naptárak</translation>
-        </message>
-        <message>
-            <source>Reminders from sign-in</source>
-            <translation>Emlékeztetők bejelentkezéstől</translation>
-        </message>
-        <message>
-            <source>Mail</source>
-            <translation>Levelezés</translation>
-        </message>
-        <message>
-            <source>Opening your inbox</source>
-            <translation>A beérkező levelek megnyitása</translation>
-        </message>
-        <message>
-            <source>Gmail, iCloud and other IMAP accounts</source>
-            <translation>Gmail, iCloud és más IMAP-fiókok</translation>
-        </message>
-    </context>
-    <context>
         <name>SuggestionList</name>
         <message>
             <source>Suggested people</source>

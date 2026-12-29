@@ -15,6 +15,8 @@
 // Slides),
 // the templates, the documents LibreOffice opened lately and the ones the
 // person pinned, and starting LibreOffice on whichever is picked.
+class QProcess;
+
 class Office : public QObject
 {
     Q_OBJECT
@@ -37,6 +39,8 @@ class Office : public QObject
     // The menus' language pack: "getting", "waiting" (offline, or the download
     // failed) or empty when there is nothing to wait for.
     Q_PROPERTY(QString languagePack READ languagePack NOTIFY languagePackChanged)
+    // Something picked waits for the warm-up to end (launch()).
+    Q_PROPERTY(bool queued READ queued NOTIFY queuedChanged)
     Q_PROPERTY(bool searching READ searching NOTIFY resultsChanged)
 
 public:
@@ -48,13 +52,17 @@ public:
     static QString soffice();
     // Whether this account already has LibreOffice running.
     static bool running();
+    // A document handed to a LibreOffice that is only warming up (warmUp())
+    // would open where nobody sees it. It takes a few seconds at most.
+    static void waitForWarmUp();
     // Gives new documents the spelling language chosen in Settings > Typing.
     static void followSpellingLanguage();
     // Moves a Navigator that LibreOffice remembers as floating to the left, once.
     static void attachNavigator();
-    // Notes that LibreOffice has just started once and exited (the launch
-    // splash's warm-up), so its files are in memory for a while.
-    static void warmedUp();
+    // Starts LibreOffice once without a window. It sets up its profile, is
+    // read from disk and exits, so the next one is quick. One kept running
+    // hidden instead would keep the documents it opens hidden.
+    static void warmUp();
 
     explicit Office(QObject *parent = nullptr);
     ~Office() override;
@@ -72,15 +80,12 @@ public:
     QVariantList recent() const { return m_recent; }
     QVariantList pinned() const { return m_pinned; }
     QVariantList results() const { return m_results; }
+    bool queued() const { return m_queued; }
     bool searching() const { return m_searching; }
     QString languagePack() const { return m_languagePack; }
 
     // Each starts LibreOffice and returns whether it did; the window then
     // waits for the document's window to take over before it goes.
-    Q_INVOKABLE bool isLibreOfficeRunning() const;
-    // Whether the warm-up ran in the last minute, so a document opens in a
-    // second or two and needs no splash of its own.
-    Q_INVOKABLE bool warmedRecently() const;
     // How this app's last document window was: maximised, or its width and
     // height in device pixels (0 when not known). LibreOffice keeps it per
     // kind of document and opens the next one the same way.
@@ -104,6 +109,7 @@ public:
 Q_SIGNALS:
     void changed();
     void resultsChanged();
+    void queuedChanged();
     void languagePackChanged();
     void failed(const QString &message);
 
@@ -128,6 +134,7 @@ private:
     QStringList m_pins;
     QHash<QString, qint64> m_hidden;
     bool m_searching = false;
+    bool m_queued = false;
     std::shared_ptr<std::atomic<int>> m_searchGeneration = std::make_shared<std::atomic<int>>(0);
     QString m_query;
     QString m_languagePack;
@@ -135,5 +142,5 @@ private:
     qint64 m_languageAsked = 0;
 
     static App s_app;
-    static qint64 s_warmedAt;
+    static QProcess *s_warming;
 };

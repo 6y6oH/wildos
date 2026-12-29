@@ -25,16 +25,25 @@ namespace WildOS
 
 namespace
 {
-// Every size and time here is the design's ("Opening a Windows app").
-constexpr double liftMs = 720;
-constexpr double parkMs = 420;
-constexpr double cancelMs = 380;
-constexpr double growMs = 300;
+// The sizes are the design's ("Opening a Windows app"), the movement that of
+// "How Wild OS could feel".
+constexpr Feel liftX{0.5, 0.9};
+constexpr Feel liftY{0.5, 0.8};
+constexpr Feel liftSize{0.5, 0.72};
+constexpr Feel liftShow{0.1, 1};
+constexpr Feel parkMove{0.36, 1};
+constexpr Feel cancelMove{0.3, 1};
+constexpr Feel growSize{0.35, 1};
+constexpr Feel growFade{0.24, 1};
+constexpr Feel fadeOnly{0.24, 1};
 constexpr double softMs = 500;
 constexpr double glowMs = 600;
 constexpr double wordsMs = 350;
 constexpr double wordsAfterMs = 750;
 constexpr double wordsSoonMs = 500;
+constexpr double ringAfterMs = 1100;
+constexpr double ringMs = 300;
+constexpr double leaveMs = 600;
 constexpr double floatMs = 3200;
 constexpr double floatBy = 7;
 constexpr double fadeOnlyMs = 200;
@@ -367,13 +376,61 @@ void OpeningScene::setHover(const QString &button)
     }
 }
 
-void OpeningScene::lift(std::optional<QPointF> from, double now, bool wordsSoon)
+void OpeningScene::send(SpringValue &v, double to, Feel feel) const
 {
+    v.to = to;
+    v.feel = paced(feel);
+}
+
+void OpeningScene::moveTo(double now)
+{
+    const double seconds = std::max(0.0, now - m_now) / 1000;
+    for (SpringValue *v : {&m_x, &m_y, &m_size, &m_opacity}) {
+        v->step(seconds);
+    }
+    m_now = now;
+}
+
+// At rest it floats up a little and back.
+double OpeningScene::floating(double now) const
+{
+    return m_still || m_phase != Phase::Resting ? 0 : -floatBy * (0.5 - 0.5 * std::cos(std::numbers::pi * (now - m_phaseAt) / floatMs));
+}
+
+// The springs take over from the floating without a jump.
+void OpeningScene::land(double now)
+{
+    moveTo(now);
+    m_y.value += floating(now);
+}
+
+void OpeningScene::lift(std::optional<QPointF> from, double now, bool wordsSoon, std::optional<double> asked)
+{
+    if (visible()) {
+        land(now);
+    } else {
+        const bool flies = from && !m_still;
+        m_x = SpringValue{flies ? from->x() : 0};
+        m_y = SpringValue{flies ? from->y() : 0};
+        m_size = SpringValue{flies ? barScale : 1};
+        m_opacity = SpringValue{};
+        m_soft = {};
+        m_glow = {};
+        send(m_opacity, 1, flies ? liftShow : fadeOnly);
+    }
+    m_opacity.to = 1;
+    send(m_x, 0, liftX);
+    send(m_y, 0, liftY);
+    send(m_size, 1, liftSize);
+    m_leaveFar = 0;
     m_phase = Phase::Lifting;
+    m_handOver = false;
     m_phaseAt = now;
-    m_from = from;
-    m_wordsAfter = time(wordsSoon ? wordsSoonMs : wordsAfterMs);
+    m_now = now;
+    m_wordsDue = now + time(wordsSoon ? wordsSoonMs : wordsAfterMs);
+    m_ringDue = wordsSoon ? m_wordsDue : asked.value_or(now) + ringAfterMs;
     m_words = {};
+    m_ring = {};
     m_more = {};
     m_oldLineImage = QImage();
     m_lineAt = -1;
@@ -386,14 +443,26 @@ void OpeningScene::leave(std::optional<QPointF> to, double now, bool quick)
     if (!visible()) {
         return;
     }
-    m_leaving = poseAt(now);
+    land(now);
+    m_leaveFar = 0;
+    if (!m_still && to) {
+        const Feel feel = quick ? cancelMove : parkMove;
+        m_leaveFar = std::hypot(to->x() - m_x.value, to->y() - m_y.value);
+        send(m_x, to->x(), feel);
+        send(m_y, to->y(), feel);
+        send(m_size, barScale, feel);
+    }
+    if (m_leaveFar < 1) {
+        m_leaveFar = 0;
+        send(m_opacity, 0, fadeOnly);
+    }
     m_phase = Phase::Leaving;
+    m_handOver = false;
     m_phaseAt = now;
-    m_to = to;
-    m_quick = quick;
     m_soft.go(0, now, time(softMs));
     m_glow.go(0, now, time(glowMs));
     m_words.go(0, now, time(wordsMs));
+    m_ring.go(0, now, time(ringMs));
 }
 
 void OpeningScene::open(double now)
@@ -401,95 +470,69 @@ void OpeningScene::open(double now)
     if (!visible()) {
         return;
     }
-    m_leaving = poseAt(now);
+    land(now);
     m_phase = Phase::Opening;
     m_phaseAt = now;
+    m_handOver = true;
+}
+
+// Begins with the first frame drawn, as the window's own movement does. A
+// new window can hold that frame up, and the icon must not fade without it.
+void OpeningScene::handOver(double now)
+{
+    m_handOver = false;
+    m_now = now;
+    m_phaseAt = now;
+    if (!m_still) {
+        send(m_size, 1.5 * m_size.value, growSize);
+    }
+    send(m_opacity, 0, growFade);
+    m_leaveFar = 0;
     m_soft.go(0, now, time(softMs));
     m_glow.go(0, now, time(glowMs));
     m_words.go(0, now, time(wordsMs));
+    m_ring.go(0, now, time(ringMs / 2));
 }
 
-OpeningScene::Pose OpeningScene::poseAt(double now) const
+OpeningScene::Pose OpeningScene::pose() const
 {
-    const double t = now - m_phaseAt;
-    Pose pose;
-    switch (m_phase) {
-    case Phase::Hidden:
-    case Phase::Gone:
-        break;
-    case Phase::Lifting: {
-        if (m_still || !m_from) {
-            pose.opacity = clamp01(t / time(fadeOnlyMs));
-            break;
-        }
-        // It leaves on a curve and settles with a slight overshoot.
-        const double n = clamp01(t / time(liftMs));
-        const double s = n >= 1 ? 1 : 1 - std::exp(-6.2 * n) * std::cos(5.4 * n);
-        const double y = 1 - std::pow(1 - n, 3.4);
-        pose.offset = QPointF(m_from->x() * (1 - std::min(1.0, s)), m_from->y() * (1 - y));
-        pose.scale = barScale + (1 - barScale) * s;
-        pose.opacity = clamp01(n * 20);
-        break;
-    }
-    case Phase::Resting:
-        pose.opacity = 1;
-        if (!m_still) {
-            pose.offset = QPointF(0, -floatBy * (0.5 - 0.5 * std::cos(std::numbers::pi * t / floatMs)));
-        }
-        break;
-    case Phase::Leaving: {
-        pose = m_leaving;
-        if (m_still || !m_to) {
-            pose.opacity *= 1 - clamp01(t / time(fadeOnlyMs));
-            break;
-        }
-        const double e = bezier(0.5, 0, 0.3, 1, clamp01(t / time(m_quick ? cancelMs : parkMs)));
-        pose.offset += (*m_to - pose.offset) * e;
-        pose.scale += (barScale - pose.scale) * e;
-        pose.opacity *= 1 - clamp01((e - 0.85) / 0.15);
-        break;
-    }
-    case Phase::Opening: {
-        pose = m_leaving;
-        const double e = bezier(0, 0, 0.58, 1, clamp01(t / time(m_still ? fadeOnlyMs : growMs)));
-        if (!m_still) {
-            pose.scale *= 1 + 0.5 * e;
-        }
-        pose.opacity *= 1 - e;
-        break;
-    }
+    Pose pose{QPointF(m_x.value, m_y.value + floating(m_now)), std::max(0.0, m_size.value), clamp01(m_opacity.value)};
+    if (m_phase == Phase::Leaving && m_leaveFar > 0) {
+        // It melts into the button over the last of the way.
+        const double far = std::hypot(m_x.to - m_x.value, m_y.to - m_y.value) / m_leaveFar;
+        pose.opacity *= clamp01(far / 0.15);
     }
     return pose;
 }
 
 void OpeningScene::advance(double now)
 {
-    m_now = now;
-    const double t = now - m_phaseAt;
-    if (m_phase == Phase::Lifting && t >= time(m_still || !m_from ? fadeOnlyMs : liftMs)) {
-        m_phaseAt += time(m_still || !m_from ? fadeOnlyMs : liftMs);
-        // The words count from the click, not from when the icon settled.
-        m_wordsAfter -= m_phaseAt - (now - t);
+    if (m_handOver) {
+        handOver(now);
+    }
+    moveTo(now);
+    if (m_phase == Phase::Lifting && m_x.settled(0.3) && m_y.settled(0.3) && m_size.settled(0.002) && m_opacity.settled(0.004)) {
+        m_phaseAt = now;
         m_phase = Phase::Resting;
     }
     if (m_phase == Phase::Lifting || m_phase == Phase::Resting) {
-        const bool due = m_content.words && !m_content.line.isEmpty() && now - m_phaseAt >= m_wordsAfter;
+        const bool due = m_content.words && !m_content.line.isEmpty() && now >= m_wordsDue;
         if (due && m_words.to == 0) {
             m_oldLineImage = QImage();
             m_lineAt = -1;
         }
         m_words.go(due ? 1 : 0, now, time(wordsMs));
+        m_ring.go(m_content.ring && (due || now >= m_ringDue) ? 1 : 0, now, time(ringMs));
         m_more.go(m_content.detail.isEmpty() && m_content.buttons.isEmpty() ? 0 : 1, now, m_words.value(now) > 0.05 ? time(fadeOnlyMs) : 0);
     }
-    const double over = time(std::max({softMs, glowMs, parkMs}));
-    if ((m_phase == Phase::Leaving || m_phase == Phase::Opening) && now - m_phaseAt >= over) {
+    if ((m_phase == Phase::Leaving || m_phase == Phase::Opening) && now - m_phaseAt >= time(leaveMs)) {
         m_phase = Phase::Gone;
     }
-    m_pose = poseAt(now);
+    m_pose = pose();
     m_softNow = visible() ? m_soft.value(now) : 0;
     if (visible()) {
         draw();
-        if (m_content.ring && m_words.value(now) > 0) {
+        if (m_ring.value(now) > 0) {
             drawRing(now);
         }
     }
@@ -578,13 +621,13 @@ QList<OpeningScene::Layer> OpeningScene::layers() const
         return QRectF(middle - size.width() / 2, top, size.width(), size.height());
     };
     add(Glow, m_glowImage, QRectF(-glowRadius, -glowRadius, 2 * glowRadius, 2 * glowRadius), m_glow.value(m_now));
+    if (const double r = m_ring.value(m_now); r > 0) {
+        add(Ring, m_ringImage, QRectF(-ringSize / 2, ringTop + (m_still ? 0 : 8 * (1 - r)), ringSize, ringSize), r);
+    }
     const double w = m_words.value(m_now);
     if (w > 0) {
         const double rise = m_still ? 0 : 8 * (1 - w);
         const double line = m_content.ring ? ringTop + ringSize + gap : ringTop;
-        if (m_content.ring) {
-            add(Ring, m_ringImage, QRectF(-ringSize / 2, ringTop + rise, ringSize, ringSize), w);
-        }
         const double in = m_lineAt < 0 ? 1 : ease(clamp01((m_now - m_lineAt) / time(wordsMs)));
         const double by = m_still ? 0 : 9;
         // The picture's line box is a little taller than the words' 24.

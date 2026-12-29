@@ -700,19 +700,4 @@
             <translation>Super+Alt+N, mesmo com o Notas fechado</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Preparando</translation>
-        </message>
-        <message>
-            <source>Notes kept as files on this PC</source>
-            <translation>Notas salvas como arquivos neste PC</translation>
-        </message>
-        <message>
-            <source>Super+Alt+N for a quick note</source>
-            <translation>Super+Alt+N para uma nota rápida</translation>
-        </message>
-    </context>
 </TS>

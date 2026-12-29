@@ -868,23 +868,4 @@
             <translation>The Unarchiver je naveo ovu arhivu pogrešnim redoslijedom.</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>Otvaranje %1</translation>
-        </message>
-        <message>
-            <source>Getting ready</source>
-            <translation>Priprema</translation>
-        </message>
-        <message>
-            <source>ZIP, 7z, RAR, TAR and GZ</source>
-            <translation>ZIP, 7z, RAR, TAR i GZ</translation>
-        </message>
-        <message>
-            <source>Read only until you extract</source>
-            <translation>Samo za čitanje dok ne izdvojite</translation>
-        </message>
-    </context>
 </TS>

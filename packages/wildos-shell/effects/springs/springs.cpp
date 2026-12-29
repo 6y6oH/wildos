@@ -6,6 +6,8 @@
 
 #include "springs.h"
 
+#include "../openfrom.h"
+
 #include <core/output.h>
 #include <core/rendertarget.h>
 #include <core/renderviewport.h>
@@ -65,6 +67,10 @@ constexpr double toastGive = 40;
 constexpr double homeWidth = 36;
 constexpr double homeHeight = 32;
 constexpr double homeRadius = 220;
+// Out of something larger than a button, which is the app's icon in the
+// middle of the screen: solid sooner, as the icon is already going.
+constexpr double iconWidth = 60;
+constexpr double iconFade = 6;
 constexpr double windowRadius = 12;
 constexpr double closeScale = 0.94;
 
@@ -107,7 +113,7 @@ SpringsEffect::SpringsEffect()
     connect(effects, &EffectsHandler::windowAdded, this, &SpringsEffect::windowAdded);
     connect(effects, &EffectsHandler::windowClosed, this, &SpringsEffect::windowClosed);
     connect(effects, &EffectsHandler::windowDeleted, this, &SpringsEffect::windowDeleted);
-    connect(effects, &EffectsHandler::windowDataChanged, this, &SpringsEffect::grabbed);
+    connect(effects, &EffectsHandler::windowDataChanged, this, &SpringsEffect::dataChanged);
     connect(effects, &EffectsHandler::screenLockingChanged, this, &SpringsEffect::stopAll);
     connect(effects, &EffectsHandler::desktopChanged, this, &SpringsEffect::stopAll);
     connect(effects, &EffectsHandler::activeFullScreenEffectChanged, this, &SpringsEffect::stopAll);
@@ -188,6 +194,22 @@ QRectF SpringsEffect::homeOf(EffectWindow *w) const
     return QRectF(at - QPointF(homeWidth / 2, homeHeight / 2), QSizeF(homeWidth, homeHeight));
 }
 
+void SpringsEffect::aim(Flight &f, const QRectF &home, bool atOnce)
+{
+    const auto go = [&](SpringValue &v, double to) {
+        v.to = to;
+        v.feel = f.place.feel;
+        if (atOnce) {
+            v.value = to;
+            v.velocity = 0;
+        }
+    };
+    go(f.homeX, home.center().x());
+    go(f.homeY, home.center().y());
+    go(f.homeWidth, home.width());
+    go(f.homeHeight, home.height());
+}
+
 SpringsEffect::Flight &SpringsEffect::flight(EffectWindow *w, double from)
 {
     const auto found = m_flights.find(w);
@@ -197,7 +219,7 @@ SpringsEffect::Flight &SpringsEffect::flight(EffectWindow *w, double from)
     Flight &f = m_flights[w];
     f.place.value = from;
     f.left = SpringValue{1, 0, 1, windowClose};
-    f.home = homeOf(w);
+    aim(f, homeOf(w), true);
     if (effects->isOpenGLCompositing() && OffscreenEffect::supported()) {
         effects->makeOpenGLContextCurrent();
         if (ensureShader()) {
@@ -295,14 +317,33 @@ void SpringsEffect::windowAdded(EffectWindow *w)
     Flight &f = flight(w, 0);
     f.place.to = 1;
     f.place.feel = paced(windowOpen);
+    openFrom(w);
     w->addRepaintFull();
     effects->addRepaintFull();
 }
 
-// Another effect wants this window's opening, such as a Windows app opening
-// out of its icon.
-void SpringsEffect::grabbed(EffectWindow *w, int role)
+// The two effects hear of a new window in either order, so this runs both
+// as it is added and when the place is given.
+void SpringsEffect::openFrom(EffectWindow *w)
 {
+    const auto found = m_flights.find(w);
+    const QRectF from = w->data(OpenFromRole).toRectF();
+    if (found == m_flights.end() || from.isEmpty() || found->second.closing || found->second.place.to < 1) {
+        return;
+    }
+    aim(found->second, from, found->second.last.count() < 0);
+    if (from.width() > iconWidth) {
+        found->second.fade = iconFade;
+    }
+}
+
+void SpringsEffect::dataChanged(EffectWindow *w, int role)
+{
+    if (role == OpenFromRole) {
+        openFrom(w);
+        return;
+    }
+    // Another effect wants this window's opening.
     if (role != WindowAddedGrabRole || !m_flights.contains(w)) {
         return;
     }
@@ -319,10 +360,11 @@ void SpringsEffect::minimisedChanged(EffectWindow *w)
         return;
     }
     const bool down = w->isMinimized();
+    const bool flying = m_flights.contains(w);
     Flight &f = flight(w, down ? 1 : 0);
-    f.home = homeOf(w);
     f.place.to = down ? 0 : 1;
     f.place.feel = paced(down ? windowMinimise : windowOpen);
+    aim(f, homeOf(w), !flying);
     // A minimised window isn't drawn unless someone still needs it.
     f.visible = down ? EffectWindowVisibleRef(w, EffectWindow::PAINT_DISABLED_BY_MINIMIZE) : EffectWindowVisibleRef();
     effects->addRepaintFull();
@@ -497,11 +539,13 @@ void SpringsEffect::prePaintScreen(ScreenPrePaintData &data, std::chrono::millis
 {
     for (auto &[w, f] : m_flights) {
         const double seconds = advance(f.last, presentTime);
-        f.place.step(seconds);
+        for (SpringValue *v : {&f.place, &f.homeX, &f.homeY, &f.homeWidth, &f.homeHeight}) {
+            v->step(seconds);
+        }
         if (f.closing) {
             f.left.step(seconds);
         }
-        qCDebug(WILDOS_SPRINGS) << "window" << w->caption() << f.place.value << f.place.velocity << f.left.value;
+        qCDebug(WILDOS_SPRINGS) << "window" << w->caption() << f.place.value << f.place.velocity << f.left.value << f.homeX.value << f.homeY.value;
     }
     for (auto &[w, p] : m_panels) {
         if (p.moving && !p.held) {
@@ -566,14 +610,15 @@ void SpringsEffect::paintWindow(const RenderTarget &renderTarget, const RenderVi
     const QRectF frame = w->frameGeometry();
     if (frame.width() > 0 && frame.height() > 0) {
         const double shrink = closeScale + (1 - closeScale) * left;
-        const double sx = shrink * std::max(0.01, (f.home.width() + (frame.width() - f.home.width()) * x) / frame.width());
-        const double sy = shrink * std::max(0.01, (f.home.height() + (frame.height() - f.home.height()) * x) / frame.height());
-        const QPointF c = f.home.center() + (frame.center() - f.home.center()) * x;
+        const double sx = shrink * std::max(0.01, (f.homeWidth.value + (frame.width() - f.homeWidth.value) * x) / frame.width());
+        const double sy = shrink * std::max(0.01, (f.homeHeight.value + (frame.height() - f.homeHeight.value) * x) / frame.height());
+        const QPointF home(f.homeX.value, f.homeY.value);
+        const QPointF c = home + (frame.center() - home) * x;
         data.setXScale(data.xScale() * sx);
         data.setYScale(data.yScale() * sy);
         data += QPointF(c.x() - frame.width() * sx / 2 - frame.x(), c.y() - frame.height() * sy / 2 - frame.y());
     }
-    data.multiplyOpacity(std::clamp(x * 3.4, 0.0, 1.0) * left);
+    data.multiplyOpacity(std::clamp(x * f.fade, 0.0, 1.0) * left);
     if (f.redirected) {
         const double scale = viewport.scale();
         const QRectF expanded = w->expandedGeometry();

@@ -401,19 +401,4 @@
             <translation>நேற்று, %1</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>தயாராகிறது</translation>
-        </message>
-        <message>
-            <source>Record, mark and transcribe</source>
-            <translation>பதிவுசெய், குறியிடு, எழுத்துப்படியாக்கு</translation>
-        </message>
-        <message>
-            <source>Transcripts made on this PC</source>
-            <translation>இந்தக் கணினியில் உருவாக்கப்படும் எழுத்துப்படிகள்</translation>
-        </message>
-    </context>
 </TS>

@@ -679,19 +679,4 @@
             <translation>เล่น</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>กำลังเตรียมพร้อม</translation>
-        </message>
-        <message>
-            <source>Plays the music on this PC</source>
-            <translation>เล่นเพลงในพีซีเครื่องนี้</translation>
-        </message>
-        <message>
-            <source>Nothing streamed</source>
-            <translation>ไม่มีการสตรีม</translation>
-        </message>
-    </context>
 </TS>

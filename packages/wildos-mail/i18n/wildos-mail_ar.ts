@@ -7608,37 +7608,6 @@ was read on %4.</source>
         </message>
     </context>
     <context>
-        <name>Splash</name>
-        <message>
-            <source>Calendar</source>
-            <translation>التقويم</translation>
-        </message>
-        <message>
-            <source>Opening your calendar</source>
-            <translation>جارٍ فتح تقويمك</translation>
-        </message>
-        <message>
-            <source>Google, iCloud and CalDAV calendars</source>
-            <translation>تقويمات Google وiCloud وCalDAV</translation>
-        </message>
-        <message>
-            <source>Reminders from sign-in</source>
-            <translation>التذكيرات من تسجيل الدخول</translation>
-        </message>
-        <message>
-            <source>Mail</source>
-            <translation>البريد</translation>
-        </message>
-        <message>
-            <source>Opening your inbox</source>
-            <translation>جارٍ فتح بريدك الوارد</translation>
-        </message>
-        <message>
-            <source>Gmail, iCloud and other IMAP accounts</source>
-            <translation>حسابات Gmail وiCloud وحسابات IMAP الأخرى</translation>
-        </message>
-    </context>
-    <context>
         <name>SuggestionList</name>
         <message>
             <source>Suggested people</source>

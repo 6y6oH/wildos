@@ -868,23 +868,4 @@
             <translation>The Unarchiver がこのアーカイブを順序どおりに一覧表示しませんでした。</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>%1 を開いています</translation>
-        </message>
-        <message>
-            <source>Getting ready</source>
-            <translation>準備しています</translation>
-        </message>
-        <message>
-            <source>ZIP, 7z, RAR, TAR and GZ</source>
-            <translation>ZIP、7z、RAR、TAR、GZ</translation>
-        </message>
-        <message>
-            <source>Read only until you extract</source>
-            <translation>展開するまでは読み取り専用</translation>
-        </message>
-    </context>
 </TS>

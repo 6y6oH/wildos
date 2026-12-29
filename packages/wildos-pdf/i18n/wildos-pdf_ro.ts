@@ -722,23 +722,4 @@
             <translation>Pagina %1</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>Se deschide %1</translation>
-        </message>
-        <message>
-            <source>Getting ready</source>
-            <translation>Se pregătește</translation>
-        </message>
-        <message>
-            <source>Read, fill in and sign</source>
-            <translation>Citiți, completați și semnați</translation>
-        </message>
-        <message>
-            <source>The original stays as it is</source>
-            <translation>Originalul rămâne neschimbat</translation>
-        </message>
-    </context>
 </TS>

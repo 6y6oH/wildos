@@ -54,7 +54,7 @@ install(TARGETS wildos-notes RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR})
 install(FILES data/org.wildos.notes.desktop DESTINATION ${CMAKE_INSTALL_DATADIR}/applications)
 install(FILES data/org.wildos.notes.metainfo.xml DESTINATION ${CMAKE_INSTALL_DATADIR}/metainfo)
 # Also in the WildOS icon theme (wildos-branding); here too so Notes has
-# its icon under any theme, and the splash reads it from here.
+# its icon under any theme.
 install(FILES data/wildos-notes.svg DESTINATION ${CMAKE_INSTALL_DATADIR}/icons/hicolor/scalable/apps)
 
 # Translations: i18n/<package>_<lang>.ts, compiled to .qm and loaded by

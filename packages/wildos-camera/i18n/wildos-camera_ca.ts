@@ -146,19 +146,4 @@
             <translation>Aquest fitxer ja no hi és.</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>S'està preparant</translation>
-        </message>
-        <message>
-            <source>Photos and videos from your webcam</source>
-            <translation>Fotos i vídeos de la teva càmera web</translation>
-        </message>
-        <message>
-            <source>Kept in Pictures and Videos</source>
-            <translation>Es desen a Imatges i Vídeos</translation>
-        </message>
-    </context>
 </TS>

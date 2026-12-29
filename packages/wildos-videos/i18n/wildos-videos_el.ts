@@ -372,19 +372,4 @@
             <translation>Ένταση ήχου</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Προετοιμασία</translation>
-        </message>
-        <message>
-            <source>Plays almost any video file</source>
-            <translation>Αναπαράγει σχεδόν κάθε αρχείο βίντεο</translation>
-        </message>
-        <message>
-            <source>Picks up where you left off</source>
-            <translation>Συνεχίζει από εκεί που σταματήσατε</translation>
-        </message>
-    </context>
 </TS>

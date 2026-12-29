@@ -1383,19 +1383,4 @@
             <translation>Atcelt</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Notiek sagatavošana</translation>
-        </message>
-        <message>
-            <source>Backs up to your own drive</source>
-            <translation>Dublē jūsu diskā</translation>
-        </message>
-        <message>
-            <source>Encrypted</source>
-            <translation>Šifrēts</translation>
-        </message>
-    </context>
 </TS>

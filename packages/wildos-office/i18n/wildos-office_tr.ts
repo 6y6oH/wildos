@@ -840,39 +840,4 @@
             <translation>Şekilleri birleştir</translation>
         </message>
     </context>
-    <context>
-        <name>Splash</name>
-        <message>
-            <source>Starting up</source>
-            <translation>Başlatılıyor</translation>
-        </message>
-        <message>
-            <source>Opening %1</source>
-            <translation>%1 açılıyor</translation>
-        </message>
-        <message>
-            <source>Opening a new workbook</source>
-            <translation>Yeni çalışma kitabı açılıyor</translation>
-        </message>
-        <message>
-            <source>Opening a new presentation</source>
-            <translation>Yeni sunu açılıyor</translation>
-        </message>
-        <message>
-            <source>Opening a new document</source>
-            <translation>Yeni belge açılıyor</translation>
-        </message>
-        <message>
-            <source>Opens and saves Excel files</source>
-            <translation>Excel dosyalarını açar ve kaydeder</translation>
-        </message>
-        <message>
-            <source>Opens and saves PowerPoint files</source>
-            <translation>PowerPoint dosyalarını açar ve kaydeder</translation>
-        </message>
-        <message>
-            <source>Opens and saves Word files</source>
-            <translation>Word dosyalarını açar ve kaydeder</translation>
-        </message>
-    </context>
 </TS>

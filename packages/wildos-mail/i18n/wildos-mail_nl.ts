@@ -7576,37 +7576,6 @@ is gelezen op %4.</translation>
         </message>
     </context>
     <context>
-        <name>Splash</name>
-        <message>
-            <source>Calendar</source>
-            <translation>Agenda</translation>
-        </message>
-        <message>
-            <source>Opening your calendar</source>
-            <translation>Je agenda openen</translation>
-        </message>
-        <message>
-            <source>Google, iCloud and CalDAV calendars</source>
-            <translation>Google-, iCloud- en CalDAV-agenda's</translation>
-        </message>
-        <message>
-            <source>Reminders from sign-in</source>
-            <translation>Herinneringen vanaf aanmelden</translation>
-        </message>
-        <message>
-            <source>Mail</source>
-            <translation>E-mail</translation>
-        </message>
-        <message>
-            <source>Opening your inbox</source>
-            <translation>Je Postvak IN openen</translation>
-        </message>
-        <message>
-            <source>Gmail, iCloud and other IMAP accounts</source>
-            <translation>Gmail, iCloud en andere IMAP-accounts</translation>
-        </message>
-    </context>
-    <context>
         <name>SuggestionList</name>
         <message>
             <source>Suggested people</source>

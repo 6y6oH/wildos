@@ -679,19 +679,4 @@
             <translation>Възпроизвеждане</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Подготовка</translation>
-        </message>
-        <message>
-            <source>Plays the music on this PC</source>
-            <translation>Пуска музиката на този компютър</translation>
-        </message>
-        <message>
-            <source>Nothing streamed</source>
-            <translation>Нищо не се стриймва</translation>
-        </message>
-    </context>
 </TS>

@@ -372,19 +372,4 @@
             <translation>Glasnost</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Priprava</translation>
-        </message>
-        <message>
-            <source>Plays almost any video file</source>
-            <translation>Predvaja skoraj vsako videodatoteko</translation>
-        </message>
-        <message>
-            <source>Picks up where you left off</source>
-            <translation>Nadaljuje, kjer ste končali</translation>
-        </message>
-    </context>
 </TS>

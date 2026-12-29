@@ -1383,19 +1383,4 @@
             <translation>İptal</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Hazırlanıyor</translation>
-        </message>
-        <message>
-            <source>Backs up to your own drive</source>
-            <translation>Kendi sürücünüze yedekler</translation>
-        </message>
-        <message>
-            <source>Encrypted</source>
-            <translation>Şifreli</translation>
-        </message>
-    </context>
 </TS>

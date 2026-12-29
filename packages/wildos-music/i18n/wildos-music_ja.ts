@@ -679,19 +679,4 @@
             <translation>再生</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>準備しています</translation>
-        </message>
-        <message>
-            <source>Plays the music on this PC</source>
-            <translation>この PC の音楽を再生します</translation>
-        </message>
-        <message>
-            <source>Nothing streamed</source>
-            <translation>ストリーミングなし</translation>
-        </message>
-    </context>
 </TS>

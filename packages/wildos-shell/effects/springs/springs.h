@@ -77,7 +77,14 @@ private:
         // How much of a closing window is left.
         SpringValue left;
         bool closing = false;
-        QRectF home;
+        // Where it comes from or goes to. That can change on the way, when a
+        // window still opening out of Start is minimised to the taskbar.
+        SpringValue homeX;
+        SpringValue homeY;
+        SpringValue homeWidth;
+        SpringValue homeHeight;
+        // How soon it is solid on its way out of there.
+        double fade = 3.4;
         bool redirected = false;
         std::chrono::milliseconds last{-1};
         KWin::EffectWindowDeletedRef deleted;
@@ -103,11 +110,13 @@ private:
     void windowClosed(KWin::EffectWindow *w);
     void windowDeleted(KWin::EffectWindow *w);
     void minimisedChanged(KWin::EffectWindow *w);
-    void grabbed(KWin::EffectWindow *w, int role);
+    void dataChanged(KWin::EffectWindow *w, int role);
+    void openFrom(KWin::EffectWindow *w);
     bool still() const;
     bool flies(KWin::EffectWindow *w) const;
     QString panelName(KWin::EffectWindow *w) const;
     QRectF homeOf(KWin::EffectWindow *w) const;
+    static void aim(Flight &f, const QRectF &home, bool atOnce);
     Flight &flight(KWin::EffectWindow *w, double from);
     void land(KWin::EffectWindow *w);
     void stopAll();

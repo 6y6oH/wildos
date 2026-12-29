@@ -7576,37 +7576,6 @@ ay nabasa noong %4.</translation>
         </message>
     </context>
     <context>
-        <name>Splash</name>
-        <message>
-            <source>Calendar</source>
-            <translation>Kalendaryo</translation>
-        </message>
-        <message>
-            <source>Opening your calendar</source>
-            <translation>Binubuksan ang calendar mo</translation>
-        </message>
-        <message>
-            <source>Google, iCloud and CalDAV calendars</source>
-            <translation>Mga calendar ng Google, iCloud at CalDAV</translation>
-        </message>
-        <message>
-            <source>Reminders from sign-in</source>
-            <translation>Mga paalala mula sa pag-sign in</translation>
-        </message>
-        <message>
-            <source>Mail</source>
-            <translation>Mail</translation>
-        </message>
-        <message>
-            <source>Opening your inbox</source>
-            <translation>Binubuksan ang inbox mo</translation>
-        </message>
-        <message>
-            <source>Gmail, iCloud and other IMAP accounts</source>
-            <translation>Gmail, iCloud at iba pang IMAP account</translation>
-        </message>
-    </context>
-    <context>
         <name>SuggestionList</name>
         <message>
             <source>Suggested people</source>

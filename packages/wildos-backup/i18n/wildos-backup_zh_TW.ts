@@ -1383,19 +1383,4 @@
             <translation>取消</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>正在準備</translation>
-        </message>
-        <message>
-            <source>Backs up to your own drive</source>
-            <translation>備份到您自己的磁碟機</translation>
-        </message>
-        <message>
-            <source>Encrypted</source>
-            <translation>已加密</translation>
-        </message>
-    </context>
 </TS>

@@ -401,19 +401,4 @@
             <translation>Hier, %1</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Préparation</translation>
-        </message>
-        <message>
-            <source>Record, mark and transcribe</source>
-            <translation>Enregistrez, placez des repères et transcrivez</translation>
-        </message>
-        <message>
-            <source>Transcripts made on this PC</source>
-            <translation>Transcriptions créées sur ce PC</translation>
-        </message>
-    </context>
 </TS>

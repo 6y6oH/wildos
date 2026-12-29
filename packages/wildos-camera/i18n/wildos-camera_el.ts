@@ -146,19 +146,4 @@
             <translation>Αυτό το αρχείο δεν υπάρχει πλέον.</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Προετοιμασία</translation>
-        </message>
-        <message>
-            <source>Photos and videos from your webcam</source>
-            <translation>Φωτογραφίες και βίντεο από την κάμερα web</translation>
-        </message>
-        <message>
-            <source>Kept in Pictures and Videos</source>
-            <translation>Αποθηκεύονται στις Εικόνες και στα Βίντεο</translation>
-        </message>
-    </context>
 </TS>

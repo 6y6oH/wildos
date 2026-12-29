@@ -840,39 +840,4 @@
             <translation>Scalanie kształtów</translation>
         </message>
     </context>
-    <context>
-        <name>Splash</name>
-        <message>
-            <source>Starting up</source>
-            <translation>Uruchamianie</translation>
-        </message>
-        <message>
-            <source>Opening %1</source>
-            <translation>Otwieranie %1</translation>
-        </message>
-        <message>
-            <source>Opening a new workbook</source>
-            <translation>Otwieranie nowego skoroszytu</translation>
-        </message>
-        <message>
-            <source>Opening a new presentation</source>
-            <translation>Otwieranie nowej prezentacji</translation>
-        </message>
-        <message>
-            <source>Opening a new document</source>
-            <translation>Otwieranie nowego dokumentu</translation>
-        </message>
-        <message>
-            <source>Opens and saves Excel files</source>
-            <translation>Otwiera i zapisuje pliki programu Excel</translation>
-        </message>
-        <message>
-            <source>Opens and saves PowerPoint files</source>
-            <translation>Otwiera i zapisuje pliki programu PowerPoint</translation>
-        </message>
-        <message>
-            <source>Opens and saves Word files</source>
-            <translation>Otwiera i zapisuje pliki programu Word</translation>
-        </message>
-    </context>
 </TS>

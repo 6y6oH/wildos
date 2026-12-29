@@ -720,23 +720,4 @@
             <translation>பக்கம் %1</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>%1 ஐத் திறக்கிறது</translation>
-        </message>
-        <message>
-            <source>Getting ready</source>
-            <translation>தயாராகிறது</translation>
-        </message>
-        <message>
-            <source>Read, fill in and sign</source>
-            <translation>படித்து, நிரப்பி, கையொப்பமிடவும்</translation>
-        </message>
-        <message>
-            <source>The original stays as it is</source>
-            <translation>அசல் அப்படியே இருக்கும்</translation>
-        </message>
-    </context>
 </TS>

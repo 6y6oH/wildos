@@ -7576,37 +7576,6 @@ s'ha llegit el %4.</translation>
         </message>
     </context>
     <context>
-        <name>Splash</name>
-        <message>
-            <source>Calendar</source>
-            <translation>Calendari</translation>
-        </message>
-        <message>
-            <source>Opening your calendar</source>
-            <translation>S'està obrint el teu calendari</translation>
-        </message>
-        <message>
-            <source>Google, iCloud and CalDAV calendars</source>
-            <translation>Calendaris de Google, iCloud i CalDAV</translation>
-        </message>
-        <message>
-            <source>Reminders from sign-in</source>
-            <translation>Recordatoris des de l'inici de sessió</translation>
-        </message>
-        <message>
-            <source>Mail</source>
-            <translation>Correu</translation>
-        </message>
-        <message>
-            <source>Opening your inbox</source>
-            <translation>S'està obrint la teva safata d'entrada</translation>
-        </message>
-        <message>
-            <source>Gmail, iCloud and other IMAP accounts</source>
-            <translation>Gmail, iCloud i altres comptes IMAP</translation>
-        </message>
-    </context>
-    <context>
         <name>SuggestionList</name>
         <message>
             <source>Suggested people</source>

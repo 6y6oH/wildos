@@ -146,19 +146,4 @@
             <translation>該相機已不存在。</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>正在準備</translation>
-        </message>
-        <message>
-            <source>Photos and videos from your webcam</source>
-            <translation>使用網路攝影機拍攝相片和影片</translation>
-        </message>
-        <message>
-            <source>Kept in Pictures and Videos</source>
-            <translation>儲存在「圖片」和「影片」中</translation>
-        </message>
-    </context>
 </TS>

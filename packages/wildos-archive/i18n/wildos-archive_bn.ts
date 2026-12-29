@@ -868,23 +868,4 @@
             <translation>The Unarchiver এই আর্কাইভ ভুল ক্রমে তালিকাভুক্ত করেছে।</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>%1 খোলা হচ্ছে</translation>
-        </message>
-        <message>
-            <source>Getting ready</source>
-            <translation>প্রস্তুত হচ্ছে</translation>
-        </message>
-        <message>
-            <source>ZIP, 7z, RAR, TAR and GZ</source>
-            <translation>ZIP, 7z, RAR, TAR ও GZ</translation>
-        </message>
-        <message>
-            <source>Read only until you extract</source>
-            <translation>এক্সট্র্যাক্ট না করা পর্যন্ত শুধু পড়া যায়</translation>
-        </message>
-    </context>
 </TS>

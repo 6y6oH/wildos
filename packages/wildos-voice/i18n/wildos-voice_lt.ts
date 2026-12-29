@@ -401,19 +401,4 @@
             <translation>Vakar, %1</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Ruošiama</translation>
-        </message>
-        <message>
-            <source>Record, mark and transcribe</source>
-            <translation>Įrašykite, žymėkite ir perrašykite</translation>
-        </message>
-        <message>
-            <source>Transcripts made on this PC</source>
-            <translation>Nuorašai, sukurti šiame kompiuteryje</translation>
-        </message>
-    </context>
 </TS>

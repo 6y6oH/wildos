@@ -947,15 +947,4 @@
             <translation>Nasıl göndereceğinize siz karar verin</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Hazırlanıyor</translation>
-        </message>
-        <message>
-            <source>Tell us what went wrong</source>
-            <translation>Neyin ters gittiğini bize anlatın</translation>
-        </message>
-    </context>
 </TS>

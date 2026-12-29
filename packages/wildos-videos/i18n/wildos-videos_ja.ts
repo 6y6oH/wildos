@@ -372,19 +372,4 @@
             <translation>音量</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>準備しています</translation>
-        </message>
-        <message>
-            <source>Plays almost any video file</source>
-            <translation>ほとんどのビデオ ファイルを再生できます</translation>
-        </message>
-        <message>
-            <source>Picks up where you left off</source>
-            <translation>続きから再生します</translation>
-        </message>
-    </context>
 </TS>

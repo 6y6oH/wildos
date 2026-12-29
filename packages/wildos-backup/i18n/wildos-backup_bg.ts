@@ -1383,19 +1383,4 @@
             <translation>Отказ</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Подготовка</translation>
-        </message>
-        <message>
-            <source>Backs up to your own drive</source>
-            <translation>Архивира на собствено устройство</translation>
-        </message>
-        <message>
-            <source>Encrypted</source>
-            <translation>Шифровано</translation>
-        </message>
-    </context>
 </TS>

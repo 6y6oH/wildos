@@ -700,19 +700,4 @@
             <translation>Super+Alt+N, टिपा ॲप बंद असतानाही</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>तयारी सुरू आहे</translation>
-        </message>
-        <message>
-            <source>Notes kept as files on this PC</source>
-            <translation>या PC वर फाइल्स म्हणून ठेवलेल्या नोंदी</translation>
-        </message>
-        <message>
-            <source>Super+Alt+N for a quick note</source>
-            <translation>झटपट नोंदीसाठी Super+Alt+N</translation>
-        </message>
-    </context>
 </TS>

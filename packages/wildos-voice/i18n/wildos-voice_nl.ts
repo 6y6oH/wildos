@@ -401,19 +401,4 @@
             <translation>Gisteren, %1</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Voorbereiden</translation>
-        </message>
-        <message>
-            <source>Record, mark and transcribe</source>
-            <translation>Opnemen, markeren en uitschrijven</translation>
-        </message>
-        <message>
-            <source>Transcripts made on this PC</source>
-            <translation>Transcripten gemaakt op deze pc</translation>
-        </message>
-    </context>
 </TS>

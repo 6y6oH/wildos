@@ -704,19 +704,4 @@
             <translation>Super+Alt+N, tudi ko so Opombe zaprte</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Priprava</translation>
-        </message>
-        <message>
-            <source>Notes kept as files on this PC</source>
-            <translation>Zapiski, shranjeni kot datoteke v tem računalniku</translation>
-        </message>
-        <message>
-            <source>Super+Alt+N for a quick note</source>
-            <translation>Super+Alt+N za hiter zapisek</translation>
-        </message>
-    </context>
 </TS>

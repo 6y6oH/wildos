@@ -6,6 +6,7 @@
 
 #include "openingscene.h"
 
+#include <QLineF>
 #include <QTest>
 
 using namespace WildOS;
@@ -29,6 +30,7 @@ const OpeningScene::Layer *layer(const QList<OpeningScene::Layer> &all, int slot
     return nullptr;
 }
 
+constexpr int ringSlot = 2;
 constexpr int lineSlot = 4;
 
 OpeningScene::Content waiting()
@@ -55,18 +57,19 @@ private Q_SLOTS:
         QVERIFY(s.iconRect().center().y() < 480 && s.iconRect().center().y() > 0);
         // The settle goes slightly past its size, never far.
         double most = 0;
-        for (int t = 1000; t < 1720; t += 8) {
-            s.advance(t);
+        int rested = 1000;
+        for (; s.phase() != OpeningScene::Phase::Resting && rested < 3000; rested += 8) {
+            s.advance(rested);
             most = std::max(most, s.iconRect().width());
         }
-        QVERIFY(most > 128 && most < 136);
-        s.advance(1721);
-        QCOMPARE(s.phase(), OpeningScene::Phase::Resting);
-        QVERIFY(std::abs(s.iconRect().center().y()) < 0.1);
+        rested -= 8;
+        QVERIFY(most > 128 && most < 140);
+        QVERIFY(rested < 2200);
+        QVERIFY(std::abs(s.iconRect().center().y()) < 0.4);
         // It floats up by 7 and back.
-        s.advance(1720 + 3200);
+        s.advance(rested + 3200);
         QVERIFY(std::abs(s.iconRect().center().y() + 7) < 0.1);
-        s.advance(1720 + 6400);
+        s.advance(rested + 6400);
         QVERIFY(std::abs(s.iconRect().center().y()) < 0.1);
     }
 
@@ -79,11 +82,14 @@ private Q_SLOTS:
         s.advance(5000);
         QVERIFY(!layer(s.layers(), lineSlot));
         s.open(5000);
-        s.advance(5010);
+        // The first frame can be late: a new window takes a moment to draw.
+        s.advance(5120);
+        QCOMPARE(layer(s.layers(), OpeningScene::iconSlot)->opacity, 1.0);
+        s.advance(5130);
         QVERIFY(layer(s.layers(), OpeningScene::iconSlot));
-        s.advance(5000 + 300);
+        s.advance(5120 + 400);
         QVERIFY(!layer(s.layers(), OpeningScene::iconSlot));
-        s.advance(5000 + 601);
+        s.advance(5120 + 601);
         QCOMPARE(s.phase(), OpeningScene::Phase::Gone);
         QCOMPARE(s.softness(), 0.0);
     }
@@ -157,13 +163,57 @@ private Q_SLOTS:
         s.advance(200);
         QCOMPARE(s.iconRect(), was);
         s.advance(619);
-        QVERIFY(QLineF(s.iconRect().center(), QPointF(-100, 480)).length() < 2);
+        QVERIFY(QLineF(s.iconRect().center(), QPointF(-100, 480)).length() < 4);
         s.advance(801);
         QCOMPARE(s.phase(), OpeningScene::Phase::Gone);
         // And comes back.
         s.lift(QPointF(-100, 480), 900, true);
-        s.advance(1700);
+        s.advance(2300);
         QCOMPARE(s.phase(), OpeningScene::Phase::Resting);
+    }
+
+    void theRingComesWithoutWords()
+    {
+        // Asked for at 0, lifted at 400 once it proved slow.
+        OpeningScene s(false, 1);
+        s.setIcon(plain(256, Qt::red));
+        s.lift(QPointF(0, 400), 400, false, 0);
+        s.advance(1090);
+        QVERIFY(!layer(s.layers(), ringSlot));
+        s.advance(1101);
+        s.advance(1450);
+        QCOMPARE(layer(s.layers(), ringSlot)->opacity, 1.0);
+        QVERIFY(!layer(s.layers(), lineSlot));
+        s.open(1450);
+        s.advance(1450);
+        s.advance(1650);
+        QVERIFY(!layer(s.layers(), ringSlot));
+    }
+
+    void turnsRoundWithoutAJump()
+    {
+        OpeningScene s(false, 1);
+        s.setIcon(plain(256, Qt::red));
+        s.lift(QPointF(0, 400), 0);
+        QRectF was;
+        double fastest = 0;
+        for (int t = 0; t <= 1600; t += 4) {
+            if (t == 160) {
+                s.leave(QPointF(-200, 480), t, false);
+            } else if (t == 280) {
+                s.lift(QPointF(-200, 480), t, true);
+            } else if (t == 1400) {
+                s.leave(QPointF(-200, 480), t, true);
+            }
+            s.advance(t);
+            const QRectF is = s.iconRect();
+            if (t > 0) {
+                fastest = std::max(fastest, QLineF(is.center(), was.center()).length());
+            }
+            was = is;
+        }
+        // 480 px in a third of a second is never more than this in 4 ms.
+        QVERIFY2(fastest < 22, qPrintable(QString::number(fastest)));
     }
 
     void reducedMotionOnlyFades()

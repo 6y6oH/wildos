@@ -868,23 +868,4 @@
             <translation>The Unarchiver liệt kê kho lưu trữ này sai thứ tự.</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>Đang mở %1</translation>
-        </message>
-        <message>
-            <source>Getting ready</source>
-            <translation>Đang chuẩn bị</translation>
-        </message>
-        <message>
-            <source>ZIP, 7z, RAR, TAR and GZ</source>
-            <translation>ZIP, 7z, RAR, TAR và GZ</translation>
-        </message>
-        <message>
-            <source>Read only until you extract</source>
-            <translation>Chỉ đọc cho đến khi bạn giải nén</translation>
-        </message>
-    </context>
 </TS>

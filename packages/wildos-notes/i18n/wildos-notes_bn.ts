@@ -700,19 +700,4 @@
             <translation>নোটস বন্ধ থাকলেও Super+Alt+N</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>প্রস্তুত হচ্ছে</translation>
-        </message>
-        <message>
-            <source>Notes kept as files on this PC</source>
-            <translation>এই পিসিতে ফাইল হিসেবে রাখা নোট</translation>
-        </message>
-        <message>
-            <source>Super+Alt+N for a quick note</source>
-            <translation>দ্রুত নোটের জন্য Super+Alt+N</translation>
-        </message>
-    </context>
 </TS>

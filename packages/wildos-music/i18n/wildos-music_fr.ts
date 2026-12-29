@@ -679,19 +679,4 @@
             <translation>Lire</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Préparation</translation>
-        </message>
-        <message>
-            <source>Plays the music on this PC</source>
-            <translation>Lit la musique de ce PC</translation>
-        </message>
-        <message>
-            <source>Nothing streamed</source>
-            <translation>Rien en streaming</translation>
-        </message>
-    </context>
 </TS>

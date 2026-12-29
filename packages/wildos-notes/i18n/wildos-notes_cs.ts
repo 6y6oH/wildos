@@ -702,19 +702,4 @@
             <translation>Super+Alt+N, i když jsou Poznámky zavřené</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Příprava</translation>
-        </message>
-        <message>
-            <source>Notes kept as files on this PC</source>
-            <translation>Poznámky uložené jako soubory v tomto počítači</translation>
-        </message>
-        <message>
-            <source>Super+Alt+N for a quick note</source>
-            <translation>Super+Alt+N pro rychlou poznámku</translation>
-        </message>
-    </context>
 </TS>

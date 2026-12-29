@@ -1664,13 +1664,5 @@
             <source>Cooler</source>
             <translation>कूलर</translation>
         </message>
-        <message>
-            <source>Getting ready</source>
-            <translation>तयारी सुरू आहे</translation>
-        </message>
-        <message>
-            <source>Screen, pump and fans</source>
-            <translation>स्क्रीन, पंप आणि पंखे</translation>
-        </message>
     </context>
 </TS>

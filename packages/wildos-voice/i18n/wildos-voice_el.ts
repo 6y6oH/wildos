@@ -401,19 +401,4 @@
             <translation>Χθες, %1</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Προετοιμασία</translation>
-        </message>
-        <message>
-            <source>Record, mark and transcribe</source>
-            <translation>Ηχογραφήστε, σημειώστε και απομαγνητοφωνήστε</translation>
-        </message>
-        <message>
-            <source>Transcripts made on this PC</source>
-            <translation>Απομαγνητοφωνήσεις που δημιουργούνται σε αυτόν τον υπολογιστή</translation>
-        </message>
-    </context>
 </TS>

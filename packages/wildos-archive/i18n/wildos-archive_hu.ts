@@ -868,23 +868,4 @@
             <translation>A The Unarchiver rossz sorrendben listázta ezt az archívumot.</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>%1 megnyitása</translation>
-        </message>
-        <message>
-            <source>Getting ready</source>
-            <translation>Előkészítés</translation>
-        </message>
-        <message>
-            <source>ZIP, 7z, RAR, TAR and GZ</source>
-            <translation>ZIP, 7z, RAR, TAR és GZ</translation>
-        </message>
-        <message>
-            <source>Read only until you extract</source>
-            <translation>Csak olvasható, amíg ki nem bontja</translation>
-        </message>
-    </context>
 </TS>

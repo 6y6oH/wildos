@@ -1,3 +1,9 @@
+wildos-archive (0.1.22) trixie; urgency=medium
+
+  * No loading splash: the window opens as soon as it is ready.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 13:07:37 +0000
+
 wildos-archive (0.1.20) trixie; urgency=medium
 
   * Buttons and the parts of the path give under a press and spring back, as they

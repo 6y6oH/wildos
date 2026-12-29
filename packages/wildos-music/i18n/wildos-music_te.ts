@@ -679,19 +679,4 @@
             <translation>ప్లే చేయి</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>సిద్ధం అవుతోంది</translation>
-        </message>
-        <message>
-            <source>Plays the music on this PC</source>
-            <translation>ఈ PCలోని సంగీతాన్ని ప్లే చేస్తుంది</translation>
-        </message>
-        <message>
-            <source>Nothing streamed</source>
-            <translation>ఏదీ స్ట్రీమ్ కాదు</translation>
-        </message>
-    </context>
 </TS>

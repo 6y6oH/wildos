@@ -59,7 +59,7 @@ Item {
     Accessible.role: Accessible.Button
     Accessible.onPressAction: tasksRoot.raiseOpening(desktopKey)
     Accessible.name: modelData.name || modelData.desktopId
-    Accessible.description: opening !== null ? opening.line : qsTr("Starting")
+    Accessible.description: opening !== null && opening.line ? opening.line : qsTr("Starting")
 
     HoverHandler {
         id: hover
@@ -99,7 +99,7 @@ Item {
 
     TaskbarTip {
         id: nameTip
-        text: starting.parked ? starting.opening.line : starting.modelData.name || ""
+        text: starting.parked && starting.opening.line ? starting.opening.line : starting.modelData.name || ""
     }
 
     Loader {

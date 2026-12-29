@@ -724,23 +724,4 @@
             <translation>Stran %1</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>Odpiranje %1</translation>
-        </message>
-        <message>
-            <source>Getting ready</source>
-            <translation>Priprava</translation>
-        </message>
-        <message>
-            <source>Read, fill in and sign</source>
-            <translation>Berite, izpolnjujte in podpisujte</translation>
-        </message>
-        <message>
-            <source>The original stays as it is</source>
-            <translation>Izvirnik ostane nespremenjen</translation>
-        </message>
-    </context>
 </TS>

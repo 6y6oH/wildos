@@ -722,23 +722,4 @@
             <translation>%1 puslapis</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>Atidaroma %1</translation>
-        </message>
-        <message>
-            <source>Getting ready</source>
-            <translation>Ruošiama</translation>
-        </message>
-        <message>
-            <source>Read, fill in and sign</source>
-            <translation>Skaitykite, užpildykite ir pasirašykite</translation>
-        </message>
-        <message>
-            <source>The original stays as it is</source>
-            <translation>Originalas lieka nepakeistas</translation>
-        </message>
-    </context>
 </TS>

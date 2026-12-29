@@ -372,19 +372,4 @@
             <translation>Garsumas</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Ruošiama</translation>
-        </message>
-        <message>
-            <source>Plays almost any video file</source>
-            <translation>Paleidžia beveik bet kurį vaizdo įrašo failą</translation>
-        </message>
-        <message>
-            <source>Picks up where you left off</source>
-            <translation>Tęsia ten, kur baigėte</translation>
-        </message>
-    </context>
 </TS>

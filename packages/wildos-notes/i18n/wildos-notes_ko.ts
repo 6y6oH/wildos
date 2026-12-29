@@ -698,19 +698,4 @@
             <translation>Super+Alt+N, 메모가 닫혀 있어도 가능</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>준비 중</translation>
-        </message>
-        <message>
-            <source>Notes kept as files on this PC</source>
-            <translation>이 PC에 파일로 보관되는 메모</translation>
-        </message>
-        <message>
-            <source>Super+Alt+N for a quick note</source>
-            <translation>Super+Alt+N으로 빠른 메모</translation>
-        </message>
-    </context>
 </TS>

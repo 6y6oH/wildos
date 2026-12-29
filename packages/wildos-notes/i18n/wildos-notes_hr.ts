@@ -702,19 +702,4 @@
             <translation>Super+Alt+N, čak i kad su Bilješke zatvorene</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Priprema</translation>
-        </message>
-        <message>
-            <source>Notes kept as files on this PC</source>
-            <translation>Bilješke spremljene kao datoteke na ovom računalu</translation>
-        </message>
-        <message>
-            <source>Super+Alt+N for a quick note</source>
-            <translation>Super+Alt+N za brzu bilješku</translation>
-        </message>
-    </context>
 </TS>

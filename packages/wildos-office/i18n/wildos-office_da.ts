@@ -840,39 +840,4 @@
             <translation>Flet figurer</translation>
         </message>
     </context>
-    <context>
-        <name>Splash</name>
-        <message>
-            <source>Starting up</source>
-            <translation>Starter</translation>
-        </message>
-        <message>
-            <source>Opening %1</source>
-            <translation>Åbner %1</translation>
-        </message>
-        <message>
-            <source>Opening a new workbook</source>
-            <translation>Åbner en ny projektmappe</translation>
-        </message>
-        <message>
-            <source>Opening a new presentation</source>
-            <translation>Åbner en ny præsentation</translation>
-        </message>
-        <message>
-            <source>Opening a new document</source>
-            <translation>Åbner et nyt dokument</translation>
-        </message>
-        <message>
-            <source>Opens and saves Excel files</source>
-            <translation>Åbner og gemmer Excel-filer</translation>
-        </message>
-        <message>
-            <source>Opens and saves PowerPoint files</source>
-            <translation>Åbner og gemmer PowerPoint-filer</translation>
-        </message>
-        <message>
-            <source>Opens and saves Word files</source>
-            <translation>Åbner og gemmer Word-filer</translation>
-        </message>
-    </context>
 </TS>

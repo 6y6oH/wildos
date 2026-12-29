@@ -401,19 +401,4 @@
             <translation>Eilen, %1</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Valmistellaan</translation>
-        </message>
-        <message>
-            <source>Record, mark and transcribe</source>
-            <translation>Tallenna, merkitse ja litteroi</translation>
-        </message>
-        <message>
-            <source>Transcripts made on this PC</source>
-            <translation>Litteraatit tehdään tässä tietokoneessa</translation>
-        </message>
-    </context>
 </TS>

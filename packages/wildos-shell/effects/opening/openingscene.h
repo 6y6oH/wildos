@@ -6,6 +6,8 @@
 
 #pragma once
 
+#include "../springs/springvalue.h"
+
 #include <QColor>
 #include <QImage>
 #include <QList>
@@ -39,8 +41,8 @@ public:
         QString line;
         QString detail;
         QList<Button> buttons;
-        // Whether the words are due; an app that opens quickly shows only
-        // its icon.
+        // Whether the words are due. Until then there is only the icon and,
+        // after about a second, the ring.
         bool words = false;
         bool ring = true;
         bool operator==(const Content &) const = default;
@@ -70,8 +72,10 @@ public:
     const Content &content() const { return m_content; }
     void setHover(const QString &button);
 
-    // The icon comes from there; with nowhere known it fades in.
-    void lift(std::optional<QPointF> from, double now, bool wordsSoon = false);
+    // The icon comes from there; with nowhere known it fades in. One still
+    // on its way somewhere turns round where it is. `asked` is when the
+    // app was asked for, which the ring counts from.
+    void lift(std::optional<QPointF> from, double now, bool wordsSoon = false, std::optional<double> asked = std::nullopt);
     // The icon goes there, or fades where it is. `quick` is the pace for a
     // launch that was cancelled.
     void leave(std::optional<QPointF> to, double now, bool quick);
@@ -118,7 +122,14 @@ private:
     };
 
     double time(double ms) const { return ms * m_pace; }
-    Pose poseAt(double now) const;
+    Feel paced(Feel feel) const { return {feel.response * m_pace, feel.damping}; }
+    // Sends a spring there from where it is, as fast as it is moving.
+    void send(SpringValue &v, double to, Feel feel) const;
+    void moveTo(double now);
+    double floating(double now) const;
+    void land(double now);
+    void handOver(double now);
+    Pose pose() const;
     void draw();
     void drawRing(double now);
     void drawButtons();
@@ -129,11 +140,15 @@ private:
     double m_scale = 1;
     Phase m_phase = Phase::Hidden;
     double m_phaseAt = 0;
-    double m_wordsAfter = 0;
-    std::optional<QPointF> m_from;
-    std::optional<QPointF> m_to;
-    Pose m_leaving;
-    bool m_quick = false;
+    bool m_handOver = false;
+    double m_wordsDue = 0;
+    double m_ringDue = 0;
+    SpringValue m_x;
+    SpringValue m_y;
+    SpringValue m_size;
+    SpringValue m_opacity;
+    // Leaving for the taskbar: how far it had to go. 0 when it only fades.
+    double m_leaveFar = 0;
     double m_now = 0;
 
     Content m_content;
@@ -144,6 +159,7 @@ private:
     Fade m_soft;
     Fade m_glow;
     Fade m_words;
+    Fade m_ring;
     Fade m_more;
     double m_lineAt = -1;
     double m_softNow = 0;

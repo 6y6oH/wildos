@@ -59,7 +59,7 @@ install(FILES data/org.wildos.backup.desktop DESTINATION ${CMAKE_INSTALL_DATADIR
 install(FILES data/org.wildos.backup.metainfo.xml DESTINATION ${CMAKE_INSTALL_DATADIR}/metainfo)
 install(FILES data/wildos-backup.notifyrc DESTINATION ${CMAKE_INSTALL_DATADIR}/knotifications6)
 # Here rather than in the WildOS icon theme, so Backup has its icon under
-# any theme, and the splash reads it from here.
+# any theme.
 install(FILES data/wildos-backup.svg DESTINATION ${CMAKE_INSTALL_DATADIR}/icons/hicolor/scalable/apps)
 # For every account, but switched on per person only once they set a
 # backup up (Schedule::apply), never globally.

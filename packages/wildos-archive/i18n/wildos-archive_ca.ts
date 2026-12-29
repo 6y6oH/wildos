@@ -868,23 +868,4 @@
             <translation>The Unarchiver ha llistat aquest arxiu desordenat.</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>S'està obrint %1</translation>
-        </message>
-        <message>
-            <source>Getting ready</source>
-            <translation>S'està preparant</translation>
-        </message>
-        <message>
-            <source>ZIP, 7z, RAR, TAR and GZ</source>
-            <translation>ZIP, 7z, RAR, TAR i GZ</translation>
-        </message>
-        <message>
-            <source>Read only until you extract</source>
-            <translation>Només lectura fins que l'extreguis</translation>
-        </message>
-    </context>
 </TS>

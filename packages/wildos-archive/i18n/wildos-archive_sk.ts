@@ -868,23 +868,4 @@
             <translation>The Unarchiver vypísal tento archív v nesprávnom poradí.</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>Otvára sa %1</translation>
-        </message>
-        <message>
-            <source>Getting ready</source>
-            <translation>Pripravuje sa</translation>
-        </message>
-        <message>
-            <source>ZIP, 7z, RAR, TAR and GZ</source>
-            <translation>ZIP, 7z, RAR, TAR a GZ</translation>
-        </message>
-        <message>
-            <source>Read only until you extract</source>
-            <translation>Iba na čítanie, kým nerozbalíte</translation>
-        </message>
-    </context>
 </TS>

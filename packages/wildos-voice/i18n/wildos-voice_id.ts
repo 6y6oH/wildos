@@ -401,19 +401,4 @@
             <translation>Kemarin, %1</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Bersiap</translation>
-        </message>
-        <message>
-            <source>Record, mark and transcribe</source>
-            <translation>Rekam, tandai, dan transkripsikan</translation>
-        </message>
-        <message>
-            <source>Transcripts made on this PC</source>
-            <translation>Transkrip dibuat di PC ini</translation>
-        </message>
-    </context>
 </TS>

@@ -679,19 +679,4 @@
             <translation>Spill av</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Gjør klar</translation>
-        </message>
-        <message>
-            <source>Plays the music on this PC</source>
-            <translation>Spiller av musikken på denne PC-en</translation>
-        </message>
-        <message>
-            <source>Nothing streamed</source>
-            <translation>Ingenting strømmes</translation>
-        </message>
-    </context>
 </TS>

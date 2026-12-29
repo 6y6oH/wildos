@@ -7576,37 +7576,6 @@ on luettu %4.</translation>
         </message>
     </context>
     <context>
-        <name>Splash</name>
-        <message>
-            <source>Calendar</source>
-            <translation>Kalenteri</translation>
-        </message>
-        <message>
-            <source>Opening your calendar</source>
-            <translation>Avataan kalenteriasi</translation>
-        </message>
-        <message>
-            <source>Google, iCloud and CalDAV calendars</source>
-            <translation>Google-, iCloud- ja CalDAV-kalenterit</translation>
-        </message>
-        <message>
-            <source>Reminders from sign-in</source>
-            <translation>Muistutukset kirjautumisesta alkaen</translation>
-        </message>
-        <message>
-            <source>Mail</source>
-            <translation>Sähköposti</translation>
-        </message>
-        <message>
-            <source>Opening your inbox</source>
-            <translation>Avataan saapuneita</translation>
-        </message>
-        <message>
-            <source>Gmail, iCloud and other IMAP accounts</source>
-            <translation>Gmail, iCloud ja muut IMAP-tilit</translation>
-        </message>
-    </context>
-    <context>
         <name>SuggestionList</name>
         <message>
             <source>Suggested people</source>

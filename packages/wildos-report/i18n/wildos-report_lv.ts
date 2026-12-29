@@ -947,15 +947,4 @@
             <translation>Jūs izvēlaties, kā</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Notiek sagatavošana</translation>
-        </message>
-        <message>
-            <source>Tell us what went wrong</source>
-            <translation>Pastāstiet, kas noritēja nepareizi</translation>
-        </message>
-    </context>
 </TS>

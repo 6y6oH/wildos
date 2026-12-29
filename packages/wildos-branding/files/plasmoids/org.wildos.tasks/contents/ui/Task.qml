@@ -690,7 +690,7 @@ Item {
         id: nameTip
         z: 1
         text: !task.isWindow && !task.menuOpen && task.tasksRoot.dragSource === null
-            ? task.parked ? task.opening.line : task.model.display || "" : ""
+            ? task.parked && task.opening.line ? task.opening.line : task.model.display || "" : ""
     }
 
     FocusRing {

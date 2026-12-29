@@ -1662,13 +1662,5 @@
             <source>Cooler</source>
             <translation>Penyejuk</translation>
         </message>
-        <message>
-            <source>Getting ready</source>
-            <translation>Bersiap sedia</translation>
-        </message>
-        <message>
-            <source>Screen, pump and fans</source>
-            <translation>Skrin, pam dan kipas</translation>
-        </message>
     </context>
 </TS>

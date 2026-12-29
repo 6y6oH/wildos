@@ -1664,13 +1664,5 @@
             <source>Cooler</source>
             <translation>Cooler</translation>
         </message>
-        <message>
-            <source>Getting ready</source>
-            <translation>Naghahanda</translation>
-        </message>
-        <message>
-            <source>Screen, pump and fans</source>
-            <translation>Screen, pump at mga fan</translation>
-        </message>
     </context>
 </TS>

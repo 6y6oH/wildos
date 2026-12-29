@@ -146,19 +146,4 @@
             <translation>அந்தக் கோப்பு இப்போது அங்கே இல்லை.</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>தயாராகிறது</translation>
-        </message>
-        <message>
-            <source>Photos and videos from your webcam</source>
-            <translation>உங்கள் வெப்கேமிலிருந்து புகைப்படங்களும் வீடியோக்களும்</translation>
-        </message>
-        <message>
-            <source>Kept in Pictures and Videos</source>
-            <translation>படங்கள், வீடியோக்கள் கோப்புறைகளில் சேமிக்கப்படும்</translation>
-        </message>
-    </context>
 </TS>

@@ -1383,19 +1383,4 @@
             <translation>ரத்துசெய்</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>தயாராகிறது</translation>
-        </message>
-        <message>
-            <source>Backs up to your own drive</source>
-            <translation>உங்கள் சொந்த டிரைவில் காப்புப்பிரதி எடுக்கும்</translation>
-        </message>
-        <message>
-            <source>Encrypted</source>
-            <translation>குறியாக்கப்பட்டது</translation>
-        </message>
-    </context>
 </TS>

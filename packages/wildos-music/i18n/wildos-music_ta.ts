@@ -679,19 +679,4 @@
             <translation>இயக்கு</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>தயாராகிறது</translation>
-        </message>
-        <message>
-            <source>Plays the music on this PC</source>
-            <translation>இந்தக் கணினியில் உள்ள இசையை இயக்கும்</translation>
-        </message>
-        <message>
-            <source>Nothing streamed</source>
-            <translation>எதுவும் ஸ்ட்ரீம் செய்யப்படவில்லை</translation>
-        </message>
-    </context>
 </TS>

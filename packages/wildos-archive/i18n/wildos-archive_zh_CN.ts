@@ -868,23 +868,4 @@
             <translation>The Unarchiver 列出此压缩包的顺序有误。</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>正在打开 %1</translation>
-        </message>
-        <message>
-            <source>Getting ready</source>
-            <translation>正在准备</translation>
-        </message>
-        <message>
-            <source>ZIP, 7z, RAR, TAR and GZ</source>
-            <translation>ZIP、7z、RAR、TAR 和 GZ</translation>
-        </message>
-        <message>
-            <source>Read only until you extract</source>
-            <translation>解压前为只读</translation>
-        </message>
-    </context>
 </TS>

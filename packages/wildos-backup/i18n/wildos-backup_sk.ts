@@ -1383,19 +1383,4 @@
             <translation>Zrušiť</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Pripravuje sa</translation>
-        </message>
-        <message>
-            <source>Backs up to your own drive</source>
-            <translation>Zálohuje na vašu vlastnú jednotku</translation>
-        </message>
-        <message>
-            <source>Encrypted</source>
-            <translation>Šifrované</translation>
-        </message>
-    </context>
 </TS>

@@ -1666,13 +1666,5 @@
             <source>Cooler</source>
             <translation>Cooler</translation>
         </message>
-        <message>
-            <source>Getting ready</source>
-            <translation>Se pregătește</translation>
-        </message>
-        <message>
-            <source>Screen, pump and fans</source>
-            <translation>Ecran, pompă și ventilatoare</translation>
-        </message>
     </context>
 </TS>

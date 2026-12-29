@@ -372,19 +372,4 @@
             <translation>Ses</translation>
         </message>
     </context>
-    <context>
-        <name>main</name>
-        <message>
-            <source>Getting ready</source>
-            <translation>Hazırlanıyor</translation>
-        </message>
-        <message>
-            <source>Plays almost any video file</source>
-            <translation>Neredeyse her video dosyasını oynatır</translation>
-        </message>
-        <message>
-            <source>Picks up where you left off</source>
-            <translation>Kaldığınız yerden devam eder</translation>
-        </message>
-    </context>
 </TS>
