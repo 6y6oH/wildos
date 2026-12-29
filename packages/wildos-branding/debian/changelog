@@ -1,3 +1,10 @@
+wildos-branding (0.1.347) trixie; urgency=medium
+
+  * The Welcome screen after signing in shows the picture from the sign-in
+    screen instead of the stock wallpaper.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 16:25:00 +0000
+
 wildos-branding (0.1.346) trixie; urgency=medium
 
   * Notifications pop up at the bottom right, above the taskbar. A corner

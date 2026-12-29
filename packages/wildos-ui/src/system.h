@@ -95,4 +95,9 @@ public:
     // way. Other URLs are returned unchanged, as is a shortcut nobody has
     // allowed to run. Without keep nothing is copied, for looking only.
     Q_INVOKABLE QString taskbarLauncher(const QString &target, bool keep = true) const;
+    // The picture behind the sign-in and session splash screens: the lock
+    // screen's if one was chosen outside the stock Wild OS wallpapers, else
+    // the desktop background, else the stock Wild OS picture. Mirrors
+    // signin-picture so the splash continues on the photo just shown.
+    Q_INVOKABLE QUrl wallpaperPicture() const;
 };
