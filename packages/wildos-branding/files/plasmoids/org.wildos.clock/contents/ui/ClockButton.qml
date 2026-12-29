@@ -141,7 +141,7 @@ MouseArea {
             // How long it is along the bar, as drawn at Standard. The spring
             // runs in the same units, so changing the taskbar's size never
             // sets it off.
-            readonly property real length: moon ? 14 : button.vertical ? 22 : badge.width / button.s
+            readonly property real length: moon ? 14 : button.vertical ? 18 : badge.width / button.s
             readonly property real shown: Math.max(0, Math.min(1, room.value / (space + length)))
             // The number and the moon stay as they were while they leave.
             property string text: ""
@@ -197,8 +197,8 @@ MouseArea {
                 Rectangle {
                     id: badge
                     visible: !mark.showsMoon
-                    height: Math.round(22 * button.s)
-                    width: mark.text.length < 3 ? height : Math.max(height, Math.round(count.implicitWidth + 12 * button.s))
+                    height: Math.round(18 * button.s)
+                    width: mark.text.length < 3 ? height : Math.max(height, Math.round(count.implicitWidth + 10 * button.s))
                     radius: height / 2
                     color: UI.Style.accent
                     Accessible.ignored: true
@@ -211,7 +211,7 @@ MouseArea {
                         x: parent.width / 2 - (drawn.tightBoundingRect.x + drawn.tightBoundingRect.width / 2) / 16
                         y: parent.height / 2 - baselineOffset - (drawn.tightBoundingRect.y + drawn.tightBoundingRect.height / 2) / 16
                         text: mark.text
-                        size: (mark.text.length === 2 ? 12 : 12.5) * button.s
+                        size: (mark.text.length === 2 ? 10.5 : 11) * button.s
                         font.weight: UI.Style.weightSemiBold
                         color: UI.Style.textOnAccent
 
