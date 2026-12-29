@@ -208,7 +208,11 @@ MouseArea {
                         // Centred on the digits as drawn, measured large for the
                         // fractions: a 1 sits to one side of its own width, and anchors
                         // round to whole pixels, which shows in a circle this small.
+                        // A leading 1 is a stem with a thin flag before it, so it looks
+                        // centred with its weight in the middle, not its outline: that
+                        // is 4% of the text's size in Albert Sans, 7% in Ubuntu.
                         x: parent.width / 2 - (drawn.tightBoundingRect.x + drawn.tightBoundingRect.width / 2) / 16
+                            - (mark.text.startsWith("1") ? count.font.pixelSize * 0.055 : 0)
                         y: parent.height / 2 - baselineOffset - (drawn.tightBoundingRect.y + drawn.tightBoundingRect.height / 2) / 16
                         text: mark.text
                         size: (mark.text.length === 1 ? 10 : 9) * button.s
