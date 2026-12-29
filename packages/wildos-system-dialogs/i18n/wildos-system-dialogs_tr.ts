@@ -1248,6 +1248,18 @@
             <source>Your choice couldn't be saved. Try again in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>Seçiminiz kaydedilemedi. Ayarlar &gt; Gizlilik ve güvenlik &gt; Güvenlik duvarı bölümünde yeniden deneyin.</translation>
         </message>
+        <message>
+            <source>Your PC will restart by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>Yükleme biter bitmez bilgisayarınız kendiliğinden yeniden başlayacak. Üzerinde çalıştığınız her şeyi kaydedin.</translation>
+        </message>
+        <message>
+            <source>Your PC will shut down by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>Yükleme biter bitmez bilgisayarınız kendiliğinden kapanacak. Üzerinde çalıştığınız her şeyi kaydedin.</translation>
+        </message>
+        <message>
+            <source>Updates are still installing</source>
+            <translation>Güncellemeler hâlâ yükleniyor</translation>
+        </message>
     </context>
     <context>
         <name>RestartCard</name>

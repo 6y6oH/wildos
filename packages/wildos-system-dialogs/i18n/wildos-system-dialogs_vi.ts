@@ -1248,6 +1248,18 @@
             <source>Your choice couldn't be saved. Try again in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>Không thể lưu lựa chọn của bạn. Hãy thử lại trong Cài đặt &gt; Quyền riêng tư và bảo mật &gt; Tường lửa.</translation>
         </message>
+        <message>
+            <source>Your PC will restart by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>PC của bạn sẽ tự khởi động lại ngay khi cài xong. Hãy lưu mọi thứ bạn đang làm.</translation>
+        </message>
+        <message>
+            <source>Your PC will shut down by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>PC của bạn sẽ tự tắt ngay khi cài xong. Hãy lưu mọi thứ bạn đang làm.</translation>
+        </message>
+        <message>
+            <source>Updates are still installing</source>
+            <translation>Các bản cập nhật vẫn đang được cài đặt</translation>
+        </message>
     </context>
     <context>
         <name>RestartCard</name>

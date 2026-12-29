@@ -1249,6 +1249,18 @@
             <source>Your choice couldn't be saved. Try again in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>Изборът ви не можа да бъде запазен. Опитайте отново в Настройки &gt; Поверителност и защита &gt; Защитна стена.</translation>
         </message>
+        <message>
+            <source>Your PC will restart by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>Компютърът ще се рестартира сам, щом те приключат. Запазете всичко, по което работите.</translation>
+        </message>
+        <message>
+            <source>Your PC will shut down by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>Компютърът ще се изключи сам, щом те приключат. Запазете всичко, по което работите.</translation>
+        </message>
+        <message>
+            <source>Updates are still installing</source>
+            <translation>Актуализациите още се инсталират</translation>
+        </message>
     </context>
     <context>
         <name>RestartCard</name>

@@ -1248,6 +1248,18 @@
             <source>Your choice couldn't be saved. Try again in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>無法儲存您的選擇。請在「設定 &gt; 隱私權與安全性 &gt; 防火牆」中再試一次。</translation>
         </message>
+        <message>
+            <source>Your PC will restart by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>更新安裝完成後，電腦會自動重新啟動。請儲存您正在處理的內容。</translation>
+        </message>
+        <message>
+            <source>Your PC will shut down by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>更新安裝完成後，電腦會自動關機。請儲存您正在處理的內容。</translation>
+        </message>
+        <message>
+            <source>Updates are still installing</source>
+            <translation>更新仍在安裝</translation>
+        </message>
     </context>
     <context>
         <name>RestartCard</name>

@@ -1250,6 +1250,18 @@
             <source>Your choice couldn't be saved. Try again in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>Не удалось сохранить ваш выбор. Попробуйте ещё раз в разделе Параметры &gt; Конфиденциальность и защита &gt; Брандмауэр.</translation>
         </message>
+        <message>
+            <source>Your PC will restart by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>Компьютер сам перезагрузится, как только они установятся. Сохраните всё, над чем работаете.</translation>
+        </message>
+        <message>
+            <source>Your PC will shut down by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>Компьютер сам выключится, как только они установятся. Сохраните всё, над чем работаете.</translation>
+        </message>
+        <message>
+            <source>Updates are still installing</source>
+            <translation>Обновления ещё устанавливаются</translation>
+        </message>
     </context>
     <context>
         <name>RestartCard</name>

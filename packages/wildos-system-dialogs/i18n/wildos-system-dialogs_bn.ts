@@ -1249,6 +1249,18 @@
             <source>Your choice couldn't be saved. Try again in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>আপনার পছন্দ সংরক্ষণ করা যায়নি। সেটিংস &gt; গোপনীয়তা ও নিরাপত্তা &gt; ফায়ারওয়াল-এ আবার চেষ্টা করুন।</translation>
         </message>
+        <message>
+            <source>Your PC will restart by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>ইনস্টল শেষ হলেই আপনার পিসি নিজে থেকে রিস্টার্ট হবে। যা নিয়ে কাজ করছেন তা সংরক্ষণ করুন।</translation>
+        </message>
+        <message>
+            <source>Your PC will shut down by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>ইনস্টল শেষ হলেই আপনার পিসি নিজে থেকে বন্ধ হবে। যা নিয়ে কাজ করছেন তা সংরক্ষণ করুন।</translation>
+        </message>
+        <message>
+            <source>Updates are still installing</source>
+            <translation>আপডেট এখনও ইনস্টল হচ্ছে</translation>
+        </message>
     </context>
     <context>
         <name>RestartCard</name>

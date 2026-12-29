@@ -1248,6 +1248,18 @@
             <source>Your choice couldn't be saved. Try again in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>선택 내용을 저장할 수 없습니다. 설정 &gt; 개인 정보 및 보안 &gt; 방화벽에서 다시 시도하세요.</translation>
         </message>
+        <message>
+            <source>Your PC will restart by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>설치가 끝나면 PC가 자동으로 다시 시작됩니다. 작업 중인 내용을 저장하세요.</translation>
+        </message>
+        <message>
+            <source>Your PC will shut down by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>설치가 끝나면 PC가 자동으로 종료됩니다. 작업 중인 내용을 저장하세요.</translation>
+        </message>
+        <message>
+            <source>Updates are still installing</source>
+            <translation>업데이트를 아직 설치하는 중입니다</translation>
+        </message>
     </context>
     <context>
         <name>RestartCard</name>

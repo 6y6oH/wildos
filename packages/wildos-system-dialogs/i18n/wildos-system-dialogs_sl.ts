@@ -1251,6 +1251,18 @@
             <source>Your choice couldn't be saved. Try again in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>Vaše izbire ni bilo mogoče shraniti. Poskusite znova v Nastavitve &gt; Zasebnost in varnost &gt; Požarni zid.</translation>
         </message>
+        <message>
+            <source>Your PC will restart by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>Računalnik se bo sam znova zagnal, takoj ko bodo nameščene. Shranite vse, na čemer delate.</translation>
+        </message>
+        <message>
+            <source>Your PC will shut down by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>Računalnik se bo sam izklopil, takoj ko bodo nameščene. Shranite vse, na čemer delate.</translation>
+        </message>
+        <message>
+            <source>Updates are still installing</source>
+            <translation>Posodobitve se še nameščajo</translation>
+        </message>
     </context>
     <context>
         <name>RestartCard</name>

@@ -1249,6 +1249,18 @@
             <source>Your choice couldn't be saved. Try again in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>Δεν ήταν δυνατή η αποθήκευση της επιλογής σας. Δοκιμάστε ξανά στις Ρυθμίσεις &gt; Απόρρητο και ασφάλεια &gt; Τείχος προστασίας.</translation>
         </message>
+        <message>
+            <source>Your PC will restart by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>Ο υπολογιστής σας θα επανεκκινηθεί μόνος του μόλις ολοκληρωθούν. Αποθηκεύστε ό,τι έχετε ανοιχτό.</translation>
+        </message>
+        <message>
+            <source>Your PC will shut down by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>Ο υπολογιστής σας θα τερματιστεί μόνος του μόλις ολοκληρωθούν. Αποθηκεύστε ό,τι έχετε ανοιχτό.</translation>
+        </message>
+        <message>
+            <source>Updates are still installing</source>
+            <translation>Οι ενημερώσεις εγκαθίστανται ακόμη</translation>
+        </message>
     </context>
     <context>
         <name>RestartCard</name>

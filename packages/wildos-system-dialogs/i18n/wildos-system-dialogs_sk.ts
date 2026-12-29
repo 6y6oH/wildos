@@ -1250,6 +1250,18 @@
             <source>Your choice couldn't be saved. Try again in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>Váš výber sa nepodarilo uložiť. Skúste to znova v časti Nastavenia &gt; Ochrana osobných údajov a zabezpečenie &gt; Brána firewall.</translation>
         </message>
+        <message>
+            <source>Your PC will restart by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>Len čo sa nainštalujú, počítač sa sám reštartuje. Uložte si všetko, na čom pracujete.</translation>
+        </message>
+        <message>
+            <source>Your PC will shut down by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>Len čo sa nainštalujú, počítač sa sám vypne. Uložte si všetko, na čom pracujete.</translation>
+        </message>
+        <message>
+            <source>Updates are still installing</source>
+            <translation>Aktualizácie sa ešte inštalujú</translation>
+        </message>
     </context>
     <context>
         <name>RestartCard</name>

@@ -642,7 +642,8 @@ with urllib.request.urlopen(sys.argv[1], timeout=120) as r, open(sys.argv[2], "w
 )
 # Plasma's workspace, with the patches from build/patches/plasma-workspace:
 # notification pictures that Flatpak apps save in their own /tmp are found,
-# the taskbar survives a tray app closing, and Restart clicked more than once
+# the taskbar survives a tray app closing, a restart waits for updates that are
+# still installing (#738), and Restart clicked more than once
 # still restarts.
 # All of its packages are republished +wildosN, since they require each
 # other's exact version. Cached like Calamares.

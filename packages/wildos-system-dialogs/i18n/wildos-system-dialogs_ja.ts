@@ -1248,6 +1248,18 @@
             <source>Your choice couldn't be saved. Try again in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>選択を保存できませんでした。設定 &gt; プライバシーとセキュリティ &gt; ファイアウォール でもう一度お試しください。</translation>
         </message>
+        <message>
+            <source>Your PC will restart by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>インストールが終わりしだい、PC は自動的に再起動します。作業中のものを保存してください。</translation>
+        </message>
+        <message>
+            <source>Your PC will shut down by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>インストールが終わりしだい、PC は自動的にシャットダウンします。作業中のものを保存してください。</translation>
+        </message>
+        <message>
+            <source>Updates are still installing</source>
+            <translation>更新プログラムをまだインストールしています</translation>
+        </message>
     </context>
     <context>
         <name>RestartCard</name>

@@ -1249,6 +1249,18 @@
             <source>Your choice couldn't be saved. Try again in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>Hindi na-save ang pinili mo. Subukan ulit sa Mga Setting &gt; Privacy at seguridad &gt; Firewall.</translation>
         </message>
+        <message>
+            <source>Your PC will restart by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>Kusang magre-restart ang iyong PC kapag na-install na ang mga ito. I-save ang anumang ginagawa mo.</translation>
+        </message>
+        <message>
+            <source>Your PC will shut down by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>Kusang magsa-shut down ang iyong PC kapag na-install na ang mga ito. I-save ang anumang ginagawa mo.</translation>
+        </message>
+        <message>
+            <source>Updates are still installing</source>
+            <translation>Nag-i-install pa ang mga update</translation>
+        </message>
     </context>
     <context>
         <name>RestartCard</name>

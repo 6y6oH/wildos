@@ -1249,6 +1249,18 @@
             <source>Your choice couldn't be saved. Try again in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>Sinu valikut ei saanud salvestada. Proovi uuesti: Sätted &gt; Privaatsus ja turvalisus &gt; Tulemüür.</translation>
         </message>
+        <message>
+            <source>Your PC will restart by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>Arvuti taaskäivitub ise kohe, kui need on paigaldatud. Salvesta kõik, millega töötad.</translation>
+        </message>
+        <message>
+            <source>Your PC will shut down by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>Arvuti lülitub ise välja kohe, kui need on paigaldatud. Salvesta kõik, millega töötad.</translation>
+        </message>
+        <message>
+            <source>Updates are still installing</source>
+            <translation>Värskendusi alles paigaldatakse</translation>
+        </message>
     </context>
     <context>
         <name>RestartCard</name>

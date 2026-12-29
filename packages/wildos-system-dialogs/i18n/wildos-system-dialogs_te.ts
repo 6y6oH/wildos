@@ -1249,6 +1249,18 @@
             <source>Your choice couldn't be saved. Try again in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>మీ ఎంపికను సేవ్ చేయడం సాధ్యపడలేదు. సెట్టింగ్‌లు &gt; గోప్యత మరియు భద్రత &gt; ఫైర్‌వాల్లో మళ్లీ ప్రయత్నించండి.</translation>
         </message>
+        <message>
+            <source>Your PC will restart by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>అవి ఇన్‌స్టాల్ అయిన వెంటనే మీ PC దానంతట అదే రీస్టార్ట్ అవుతుంది. మీరు పని చేస్తున్నవన్నీ సేవ్ చేయండి.</translation>
+        </message>
+        <message>
+            <source>Your PC will shut down by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>అవి ఇన్‌స్టాల్ అయిన వెంటనే మీ PC దానంతట అదే షట్ డౌన్ అవుతుంది. మీరు పని చేస్తున్నవన్నీ సేవ్ చేయండి.</translation>
+        </message>
+        <message>
+            <source>Updates are still installing</source>
+            <translation>అప్‌డేట్‌లు ఇంకా ఇన్‌స్టాల్ అవుతున్నాయి</translation>
+        </message>
     </context>
     <context>
         <name>RestartCard</name>

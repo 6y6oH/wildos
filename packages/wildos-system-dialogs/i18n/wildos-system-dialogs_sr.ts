@@ -1250,6 +1250,18 @@
             <source>Your choice couldn't be saved. Try again in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>Ваш избор није могао да се сачува. Покушајте поново у Подешавања &gt; Приватност и безбедност &gt; Заштитни зид.</translation>
         </message>
+        <message>
+            <source>Your PC will restart by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>Рачунар ће се сам поново покренути чим се инсталирају. Сачувајте све на чему радите.</translation>
+        </message>
+        <message>
+            <source>Your PC will shut down by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>Рачунар ће се сам искључити чим се инсталирају. Сачувајте све на чему радите.</translation>
+        </message>
+        <message>
+            <source>Updates are still installing</source>
+            <translation>Ажурирања се још инсталирају</translation>
+        </message>
     </context>
     <context>
         <name>RestartCard</name>

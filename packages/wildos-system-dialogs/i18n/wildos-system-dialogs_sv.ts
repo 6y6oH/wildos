@@ -1249,6 +1249,18 @@
             <source>Your choice couldn't be saved. Try again in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>Ditt val kunde inte sparas. Försök igen i Inställningar &gt; Sekretess och säkerhet &gt; Brandvägg.</translation>
         </message>
+        <message>
+            <source>Your PC will restart by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>Datorn startar om av sig själv så fort de är klara. Spara det du arbetar med.</translation>
+        </message>
+        <message>
+            <source>Your PC will shut down by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>Datorn stängs av av sig själv så fort de är klara. Spara det du arbetar med.</translation>
+        </message>
+        <message>
+            <source>Updates are still installing</source>
+            <translation>Uppdateringar installeras fortfarande</translation>
+        </message>
     </context>
     <context>
         <name>RestartCard</name>

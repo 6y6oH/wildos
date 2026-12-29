@@ -1249,6 +1249,18 @@
             <source>Your choice couldn't be saved. Try again in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>உங்கள் தேர்வைச் சேமிக்க முடியவில்லை. அமைப்புகள் &gt; தனியுரிமை மற்றும் பாதுகாப்பு &gt; ஃபயர்வால் என்பதில் மீண்டும் முயற்சிக்கவும்.</translation>
         </message>
+        <message>
+            <source>Your PC will restart by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>அவை நிறுவப்பட்டவுடன் உங்கள் PC தானாகவே மறுதொடக்கம் ஆகும். நீங்கள் செய்துகொண்டிருக்கும் வேலையைச் சேமியுங்கள்.</translation>
+        </message>
+        <message>
+            <source>Your PC will shut down by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>அவை நிறுவப்பட்டவுடன் உங்கள் PC தானாகவே அணைந்துவிடும். நீங்கள் செய்துகொண்டிருக்கும் வேலையைச் சேமியுங்கள்.</translation>
+        </message>
+        <message>
+            <source>Updates are still installing</source>
+            <translation>புதுப்பிப்புகள் இன்னும் நிறுவப்படுகின்றன</translation>
+        </message>
     </context>
     <context>
         <name>RestartCard</name>

@@ -1250,6 +1250,18 @@
             <source>Your choice couldn't be saved. Try again in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>Alegerea nu a putut fi salvată. Încercați din nou în Setări &gt; Confidențialitate și securitate &gt; Firewall.</translation>
         </message>
+        <message>
+            <source>Your PC will restart by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>PC-ul va reporni singur imediat ce s-au instalat. Salvați tot la ce lucrați.</translation>
+        </message>
+        <message>
+            <source>Your PC will shut down by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>PC-ul se va închide singur imediat ce s-au instalat. Salvați tot la ce lucrați.</translation>
+        </message>
+        <message>
+            <source>Updates are still installing</source>
+            <translation>Actualizările încă se instalează</translation>
+        </message>
     </context>
     <context>
         <name>RestartCard</name>

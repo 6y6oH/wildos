@@ -1249,6 +1249,18 @@
             <source>Your choice couldn't be saved. Try again in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>Je keuze kon niet worden opgeslagen. Probeer het opnieuw in Instellingen &gt; Privacy en beveiliging &gt; Firewall.</translation>
         </message>
+        <message>
+            <source>Your PC will restart by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>Je pc start vanzelf opnieuw op zodra ze klaar zijn. Sla alles op waar je mee bezig bent.</translation>
+        </message>
+        <message>
+            <source>Your PC will shut down by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>Je pc wordt vanzelf uitgeschakeld zodra ze klaar zijn. Sla alles op waar je mee bezig bent.</translation>
+        </message>
+        <message>
+            <source>Updates are still installing</source>
+            <translation>Updates worden nog geïnstalleerd</translation>
+        </message>
     </context>
     <context>
         <name>RestartCard</name>

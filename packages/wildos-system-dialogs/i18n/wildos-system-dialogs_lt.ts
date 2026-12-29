@@ -1250,6 +1250,18 @@
             <source>Your choice couldn't be saved. Try again in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>Jūsų pasirinkimo nepavyko įrašyti. Bandykite dar kartą čia: Nustatymai &gt; Privatumas ir sauga &gt; Užkarda.</translation>
         </message>
+        <message>
+            <source>Your PC will restart by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>Kompiuteris pats pasileis iš naujo, kai tik jie bus įdiegti. Įrašykite viską, su kuo dirbate.</translation>
+        </message>
+        <message>
+            <source>Your PC will shut down by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>Kompiuteris pats išsijungs, kai tik jie bus įdiegti. Įrašykite viską, su kuo dirbate.</translation>
+        </message>
+        <message>
+            <source>Updates are still installing</source>
+            <translation>Atnaujinimai vis dar diegiami</translation>
+        </message>
     </context>
     <context>
         <name>RestartCard</name>

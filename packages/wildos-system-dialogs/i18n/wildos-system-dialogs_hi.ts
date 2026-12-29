@@ -1249,6 +1249,18 @@
             <source>Your choice couldn't be saved. Try again in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>आपका चुनाव सहेजा नहीं जा सका। सेटिंग &gt; गोपनीयता और सुरक्षा &gt; फ़ायरवॉल में फिर से कोशिश करें।</translation>
         </message>
+        <message>
+            <source>Your PC will restart by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>इनके इंस्टॉल होते ही आपका पीसी अपने आप रीस्टार्ट हो जाएगा। आप जिस पर काम कर रहे हैं, उसे सहेज लें।</translation>
+        </message>
+        <message>
+            <source>Your PC will shut down by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>इनके इंस्टॉल होते ही आपका पीसी अपने आप बंद हो जाएगा। आप जिस पर काम कर रहे हैं, उसे सहेज लें।</translation>
+        </message>
+        <message>
+            <source>Updates are still installing</source>
+            <translation>अपडेट अभी भी इंस्टॉल हो रहे हैं</translation>
+        </message>
     </context>
     <context>
         <name>RestartCard</name>

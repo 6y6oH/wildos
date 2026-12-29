@@ -1250,6 +1250,18 @@
             <source>Your choice couldn't be saved. Try again in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>Jūsu izvēli neizdevās saglabāt. Mēģiniet vēlreiz šeit: Iestatījumi &gt; Konfidencialitāte un drošība &gt; Ugunsmūris.</translation>
         </message>
+        <message>
+            <source>Your PC will restart by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>Dators pats restartēsies, tiklīdz tie būs instalēti. Saglabājiet visu, pie kā strādājat.</translation>
+        </message>
+        <message>
+            <source>Your PC will shut down by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>Dators pats izslēgsies, tiklīdz tie būs instalēti. Saglabājiet visu, pie kā strādājat.</translation>
+        </message>
+        <message>
+            <source>Updates are still installing</source>
+            <translation>Atjauninājumi joprojām tiek instalēti</translation>
+        </message>
     </context>
     <context>
         <name>RestartCard</name>

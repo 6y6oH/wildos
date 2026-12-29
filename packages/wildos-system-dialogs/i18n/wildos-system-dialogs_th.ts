@@ -1248,6 +1248,18 @@
             <source>Your choice couldn't be saved. Try again in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>บันทึกตัวเลือกของคุณไม่ได้ ลองอีกครั้งใน การตั้งค่า &gt; ความเป็นส่วนตัวและความปลอดภัย &gt; ไฟร์วอลล์</translation>
         </message>
+        <message>
+            <source>Your PC will restart by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>พีซีจะรีสตาร์ทเองทันทีที่ติดตั้งเสร็จ โปรดบันทึกงานที่คุณกำลังทำอยู่</translation>
+        </message>
+        <message>
+            <source>Your PC will shut down by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>พีซีจะปิดเครื่องเองทันทีที่ติดตั้งเสร็จ โปรดบันทึกงานที่คุณกำลังทำอยู่</translation>
+        </message>
+        <message>
+            <source>Updates are still installing</source>
+            <translation>ยังติดตั้งการอัปเดตอยู่</translation>
+        </message>
     </context>
     <context>
         <name>RestartCard</name>

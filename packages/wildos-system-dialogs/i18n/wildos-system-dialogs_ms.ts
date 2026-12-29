@@ -1248,6 +1248,18 @@
             <source>Your choice couldn't be saved. Try again in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>Pilihan anda tidak dapat disimpan. Cuba lagi dalam Tetapan &gt; Privasi dan keselamatan &gt; Tembok api.</translation>
         </message>
+        <message>
+            <source>Your PC will restart by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>PC anda akan dimulakan semula dengan sendiri sebaik sahaja ia siap dipasang. Simpan apa-apa yang sedang anda kerjakan.</translation>
+        </message>
+        <message>
+            <source>Your PC will shut down by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>PC anda akan dimatikan dengan sendiri sebaik sahaja ia siap dipasang. Simpan apa-apa yang sedang anda kerjakan.</translation>
+        </message>
+        <message>
+            <source>Updates are still installing</source>
+            <translation>Kemas kini masih dipasang</translation>
+        </message>
     </context>
     <context>
         <name>RestartCard</name>

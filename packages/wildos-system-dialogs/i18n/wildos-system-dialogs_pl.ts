@@ -1250,6 +1250,18 @@
             <source>Your choice couldn't be saved. Try again in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>Nie udało się zapisać wyboru. Spróbuj ponownie w Ustawienia &gt; Prywatność i zabezpieczenia &gt; Zapora.</translation>
         </message>
+        <message>
+            <source>Your PC will restart by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>Komputer sam uruchomi się ponownie, gdy tylko się zainstalują. Zapisz wszystko, nad czym pracujesz.</translation>
+        </message>
+        <message>
+            <source>Your PC will shut down by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>Komputer sam się wyłączy, gdy tylko się zainstalują. Zapisz wszystko, nad czym pracujesz.</translation>
+        </message>
+        <message>
+            <source>Updates are still installing</source>
+            <translation>Aktualizacje nadal się instalują</translation>
+        </message>
     </context>
     <context>
         <name>RestartCard</name>

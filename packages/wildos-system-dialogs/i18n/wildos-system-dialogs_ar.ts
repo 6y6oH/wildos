@@ -1253,6 +1253,18 @@
             <source>Your choice couldn't be saved. Try again in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>تعذّر حفظ اختيارك. حاول مرة أخرى في الإعدادات &gt; الخصوصية والأمان &gt; جدار الحماية.</translation>
         </message>
+        <message>
+            <source>Your PC will restart by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>سيُعاد تشغيل الكمبيوتر تلقائيًا فور انتهاء تثبيتها. احفظ أي شيء تعمل عليه.</translation>
+        </message>
+        <message>
+            <source>Your PC will shut down by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>سيتوقف الكمبيوتر عن التشغيل تلقائيًا فور انتهاء تثبيتها. احفظ أي شيء تعمل عليه.</translation>
+        </message>
+        <message>
+            <source>Updates are still installing</source>
+            <translation>لا يزال تثبيت التحديثات جاريًا</translation>
+        </message>
     </context>
     <context>
         <name>RestartCard</name>

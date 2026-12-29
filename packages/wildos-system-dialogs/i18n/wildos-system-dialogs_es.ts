@@ -1249,6 +1249,18 @@
             <source>Your choice couldn't be saved. Try again in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>No se pudo guardar tu elección. Inténtalo de nuevo en Configuración &gt; Privacidad y seguridad &gt; Firewall.</translation>
         </message>
+        <message>
+            <source>Your PC will restart by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>El PC se reiniciará solo en cuanto terminen. Guarda todo en lo que estés trabajando.</translation>
+        </message>
+        <message>
+            <source>Your PC will shut down by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>El PC se apagará solo en cuanto terminen. Guarda todo en lo que estés trabajando.</translation>
+        </message>
+        <message>
+            <source>Updates are still installing</source>
+            <translation>Las actualizaciones aún se están instalando</translation>
+        </message>
     </context>
     <context>
         <name>RestartCard</name>

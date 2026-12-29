@@ -1249,6 +1249,18 @@
             <source>Your choice couldn't be saved. Try again in Settings &gt; Privacy and security &gt; Firewall.</source>
             <translation>Dit valg kunne ikke gemmes. Prøv igen i Indstillinger &gt; Anonymitet og sikkerhed &gt; Firewall.</translation>
         </message>
+        <message>
+            <source>Your PC will restart by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>Din pc genstarter af sig selv, så snart de er installeret. Gem det, du arbejder på.</translation>
+        </message>
+        <message>
+            <source>Your PC will shut down by itself as soon as they're in. Save anything you're working on.</source>
+            <translation>Din pc lukker af sig selv, så snart de er installeret. Gem det, du arbejder på.</translation>
+        </message>
+        <message>
+            <source>Updates are still installing</source>
+            <translation>Opdateringer installeres stadig</translation>
+        </message>
     </context>
     <context>
         <name>RestartCard</name>
