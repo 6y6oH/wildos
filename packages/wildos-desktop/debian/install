@@ -20,6 +20,9 @@ files/konsole/WildOS.profile usr/share/wildos/konsole/
 files/polkit/50-wildos-store.rules usr/share/polkit-1/rules.d/
 files/polkit/50-wildos-flatpak-updates.rules usr/share/polkit-1/rules.d/
 files/update-checks usr/libexec/wildos/
+files/new-apps usr/libexec/wildos/
+files/systemd/wildos-new-apps.service usr/lib/systemd/system/
+files/systemd/wildos-new-apps.timer usr/lib/systemd/system/
 files/brave/brave-gpu usr/libexec/wildos/
 files/brave/brave-gpu-policy usr/libexec/wildos/
 files/systemd/wildos-brave-gpu.service usr/lib/systemd/system/

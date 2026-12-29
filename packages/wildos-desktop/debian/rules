@@ -22,6 +22,9 @@ execute_after_dh_install:
 	# own.
 	install -Dm644 files/brave/initial_preferences debian/wildos-desktop/opt/brave.com/brave/initial_preferences
 	# Started with every boot without needing systemctl enable.
+	install -Dm644 files/new-apps.list debian/wildos-desktop/usr/share/wildos/new-apps
+	mkdir -p debian/wildos-desktop/usr/lib/systemd/system/timers.target.wants
+	ln -sf ../wildos-new-apps.timer debian/wildos-desktop/usr/lib/systemd/system/timers.target.wants/wildos-new-apps.timer
 	mkdir -p debian/wildos-desktop/usr/lib/systemd/system/graphical.target.wants
 	ln -sf ../wildos-brave-gpu.service debian/wildos-desktop/usr/lib/systemd/system/graphical.target.wants/wildos-brave-gpu.service
 
@@ -29,6 +32,7 @@ execute_after_dh_fixperms:
 	chmod 0755 debian/wildos-desktop/usr/libexec/wildos/wildos-app-names \
 		debian/wildos-desktop/usr/libexec/wildos/wildos-strings \
 		debian/wildos-desktop/usr/libexec/wildos/update-checks \
+		debian/wildos-desktop/usr/libexec/wildos/new-apps \
 		debian/wildos-desktop/usr/libexec/wildos/fingerprint-turn \
 		debian/wildos-desktop/usr/libexec/wildos/no-password \
 		debian/wildos-desktop/usr/libexec/wildos/sddm-display \
@@ -46,4 +50,5 @@ ifeq (,$(filter nocheck,$(DEB_BUILD_OPTIONS)))
 	sh tests/app-names-test.sh
 	sh tests/brave-gpu-test.sh
 	sh tests/no-password-test.sh
+	sh tests/new-apps-test.sh
 endif

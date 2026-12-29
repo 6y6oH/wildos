@@ -64,6 +64,14 @@ if [ "$1" = "configure" ]; then
     # Brave's graphics setting for this card now, not only from the next
     # start-up.
     /usr/libexec/wildos/brave-gpu-policy || true
+    # A new installation has every app already. A PC being updated gets the
+    # new ones two minutes after this, once dpkg has finished.
+    if [ -z "${2:-}" ]; then
+        /usr/libexec/wildos/new-apps --mark
+    elif [ -d /run/systemd/system ]; then
+        systemctl daemon-reload || true
+        systemctl restart wildos-new-apps.timer || true
+    fi
     # Bluetooth batteries and the trackpad click for devices already
     # connected, not only from the next time they connect.
     if [ -d /run/udev ]; then

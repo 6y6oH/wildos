@@ -124,7 +124,9 @@ Conflicts:
 # Wild OS's own apps are recommended, not required: each can be uninstalled
 # from Settings or the Store without taking the desktop with it, and put back
 # from the Store. The image installs them all, and apt never
-# brings one back on its own once it has been removed.
+# brings one back on its own once it has been removed. It never brings a new
+# one to a PC that already has Wild OS either: list those in
+# files/new-apps.list too.
 Recommends:
 # The on-screen keyboard and the screen reader, for Settings > Accessibility.
 # Settings recommended them before, but the image left them out (fixed in

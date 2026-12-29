@@ -1,3 +1,11 @@
+wildos-desktop (0.1.89) trixie; urgency=medium
+
+  * An app that joins Wild OS also reaches PCs that already have it, a couple
+    of minutes after an update, starting with Camera (D661). Each comes once,
+    so one that is removed stays removed.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 18:40:00 +0000
+
 wildos-desktop (0.1.88) trixie; urgency=medium
 
   * Comes with Camera, a new app for a photo or a short video from the webcam
