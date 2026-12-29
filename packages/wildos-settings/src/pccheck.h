@@ -12,7 +12,7 @@ class QNetworkAccessManager;
 
 // The checks and fixes behind Settings > System > Fix a problem that no
 // other part of Settings already does. Each one looks at this PC as it is
-// now, needs no password (repairPackages apart) and calls back when it
+// now, needs no password (repairPackages and removeBlocker apart) and calls back when it
 // knows. What the answers mean is decided by the topics in qml/troubleshoot.
 class PcCheck : public QObject
 {
@@ -57,6 +57,12 @@ public:
     // Whether every installed package has what it needs. apt installs nothing
     // until it does, which a package added by hand easily causes.
     Q_INVOKABLE void complete(const QJSValue &done);
+    // The apps only their removal helps then: [{package, name, part, newer,
+    // also, alsoNames, keep}], as settings-update-blockers says.
+    Q_INVOKABLE void blockers(const QJSValue &done);
+    // Removes one of those, with what the person was told goes with it,
+    // behind a password prompt. Calls back as repairPackages does.
+    Q_INVOKABLE void removeBlocker(const QString &package, const QStringList &also, const QJSValue &done);
     // The drives updates need room on and lack it: [{startup, free (bytes)}]
     Q_INVOKABLE QVariantList lowSpace() const;
     // Finishes an install that was cut off and adds what is missing, behind
@@ -68,6 +74,7 @@ private:
     using Finished = std::function<void(int code, const QString &output)>;
     // code -1: could not start, crashed or ran out of time.
     void run(const QString &program, const QStringList &arguments, int timeout, const Finished &finished);
+    void runHelper(const QStringList &command, const QJSValue &done);
     void call(const QJSValue &function, const QVariant &argument);
     void whenWifiSettles(int tries, const QJSValue &done);
     void askSound(const std::function<void(bool)> &answer);

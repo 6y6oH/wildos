@@ -12,6 +12,7 @@
 #include <QDir>
 #include <QFile>
 #include <QHostInfo>
+#include <QJsonDocument>
 #include <QNetworkAccessManager>
 #include <QNetworkProxy>
 #include <QNetworkReply>
@@ -44,6 +45,7 @@ constexpr qint64 systemRoom = 2LL << 30;
 constexpr qint64 startupRoom = 200LL << 20;
 
 const QString repairHelper = QStringLiteral("/usr/libexec/wildos/settings-update-repair");
+const QString blockersHelper = QStringLiteral("/usr/libexec/wildos/settings-update-blockers");
 const QString goBackHold = QStringLiteral("/etc/apt/preferences.d/wildos-hold-back");
 
 QString readAll(const QString &path)
@@ -502,12 +504,29 @@ QVariantList PcCheck::lowSpace() const
     return low;
 }
 
+void PcCheck::blockers(const QJSValue &done)
+{
+    run(blockersHelper, {}, 60000, [this, done](int code, const QString &output) {
+        call(done, code == 0 ? QJsonDocument::fromJson(output.toUtf8()).toVariant().toList() : QVariantList());
+    });
+}
+
+void PcCheck::removeBlocker(const QString &package, const QStringList &also, const QJSValue &done)
+{
+    runHelper(QStringList{blockersHelper, QStringLiteral("remove"), package} + also, done);
+}
+
 void PcCheck::repairPackages(const QJSValue &done)
+{
+    runHelper({repairHelper}, done);
+}
+
+void PcCheck::runHelper(const QStringList &command, const QJSValue &done)
 {
     // No parent: closing Settings would otherwise end pkexec half way, and
     // wait for it as it did.
     auto process = new QProcess;
-    connect(process, &QProcess::finished, this, [this, process, done](int code, QProcess::ExitStatus status) {
+    connect(process, &QProcess::finished, this, [this, process, done, helper = command.constFirst()](int code, QProcess::ExitStatus status) {
         process->deleteLater();
         const bool finished = status == QProcess::NormalExit;
         if (finished && (code == 126 || code == 127)) {
@@ -515,7 +534,7 @@ void PcCheck::repairPackages(const QJSValue &done)
             return;
         }
         if (!finished || code != 0) {
-            qWarning().noquote() << "settings-update-repair:" << process->readAllStandardError().trimmed();
+            qWarning().noquote() << helper << process->readAllStandardError().trimmed();
         }
         call(done, finished && code == 0 ? QStringLiteral("done") : QStringLiteral("failed"));
     });
@@ -525,5 +544,5 @@ void PcCheck::repairPackages(const QJSValue &done)
             call(done, QStringLiteral("failed"));
         }
     });
-    process->start(QStringLiteral("pkexec"), {repairHelper});
+    process->start(QStringLiteral("pkexec"), command);
 }

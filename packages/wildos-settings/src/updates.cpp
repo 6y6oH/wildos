@@ -1390,6 +1390,11 @@ void Updates::startInstall()
     connect(check, &QProcess::finished, this, [this, check](int code, QProcess::ExitStatus status) {
         check->deleteLater();
         const QJsonObject verdict = QJsonDocument::fromJson(check->readAllStandardOutput()).object();
+        if (verdict.value(QStringLiteral("stuck")).toBool()) {
+            // The page leads to Fix a problem, which says which app it is.
+            installFailed(Transaction::ErrorUnfinishedTransaction, QString());
+            return;
+        }
         if (verdict.value(QStringLiteral("broken")).toBool()) {
             repairThenInstall();
             return;

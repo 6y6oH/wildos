@@ -57,6 +57,7 @@ RUN_DIR = "/run/wildos-updates"
 REBOOT_REQUIRED = "/run/reboot-required"
 LAST_INSTALL = "/var/lib/wildos/updates-last-install"
 REPAIR = "/usr/libexec/wildos/settings-update-repair"
+BLOCKERS = "/usr/libexec/wildos/settings-update-blockers"
 UPGRADE_LOG = "/var/log/unattended-upgrades/unattended-upgrades.log"
 AWAY_STAMP = os.path.join(RUN_DIR, "away-checked")
 # Read by update-status and Settings (updates.cpp).
@@ -376,6 +377,14 @@ def upgrade(env):
     return code, said
 
 
+def blocked():
+    try:
+        done = subprocess.run([BLOCKERS], capture_output=True, text=True, timeout=120)
+    except (OSError, subprocess.SubprocessError):
+        return False
+    return done.returncode == 0 and done.stdout.strip() not in ("", "[]")
+
+
 def install():
     if not os.path.exists(AUTO_INSTALL) or paused():
         return 0
@@ -412,7 +421,9 @@ def install():
     result, said = upgrade(env)
     # One app with a part missing, such as a .deb made for another system,
     # and unattended-upgrades leaves every update out. The repair keeps it.
-    if "Cache has broken packages" in said and subprocess.run([REPAIR]).returncode == 0:
+    # An app only its removal helps is the person's choice, and each repair
+    # that fails would leave one more restore point.
+    if "Cache has broken packages" in said and not blocked() and subprocess.run([REPAIR]).returncode == 0:
         result, said = upgrade(env)
     after = versions()
 

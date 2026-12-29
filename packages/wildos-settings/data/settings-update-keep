@@ -24,11 +24,14 @@ Prints one JSON object:
 
 or {"broken": true} when an installed package misses something it needs.
 Every plan would take that package away, so nothing may install until
-settings-update-repair has put it right.
+settings-update-repair has put it right. With "stuck": true the repair
+cannot, and only removing an app helps, which Fix a problem offers
+(settings-update-blockers).
 """
 import json
 import locale
 import os
+import subprocess
 import sys
 
 import apt
@@ -150,7 +153,9 @@ class Trial:
 def main(names):
     trial = Trial()
     if trial.depcache.broken_count:
-        return {"broken": True}
+        done = subprocess.run([os.path.join(os.path.dirname(os.path.abspath(__file__)), "settings-update-blockers")],
+                              capture_output=True, text=True)
+        return {"broken": True, "stuck": done.returncode == 0 and done.stdout.strip() not in ("", "[]")}
     names = trial.wanted(names)
     lost = trial.lost(names)
     if lost == []:

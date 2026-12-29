@@ -90,16 +90,48 @@ Topic {
                 text: qsTr("Another install is still running, such as the automatic security updates. Try again when it has finished.") }] });
             return;
         }
-        if (packages.interrupted) {
+        // First, as the repair can't help while there is one.
+        PcCheck.complete(ok => {
+            if (ok) {
+                unfinished(report, packages.interrupted, true);
+                return;
+            }
+            PcCheck.blockers(list => {
+                if (list.length > 0) {
+                    report({ findings: list.map(blocker) });
+                } else {
+                    unfinished(report, packages.interrupted, false);
+                }
+            });
+        });
+    }
+
+    function unfinished(report, interrupted, complete) {
+        if (interrupted) {
             report({ findings: [{ id: "interrupted", blocks: true, icon: "warning", title: qsTr("An earlier install was cut off"),
                 text: qsTr("Nothing else can install until this is fixed. Fix asks for your password and makes a restore point first. It can take a few minutes."),
                 fix: repair }] });
             return;
         }
-        PcCheck.complete(ok => report(ok ? {} : { findings: [{ id: "incomplete", blocks: true, icon: "warning",
+        report(complete ? {} : { findings: [{ id: "incomplete", blocks: true, icon: "warning",
             title: qsTr("Some software is missing parts it needs"),
             text: qsTr("Nothing else can install until this is fixed. Fix asks for your password and makes a restore point first. It can take a few minutes."),
-            fix: repair }] }));
+            fix: repair }] });
+    }
+
+    // An app only its removal helps, so what it is and what goes with it is
+    // said first, and nothing is removed without the person's click.
+    function blocker(app) {
+        let text = app.newer ? qsTr("%1 needs a newer %2 than Wild OS has, and updates can't install while it is here.").arg(app.name).arg(app.part)
+            : qsTr("%1 needs a version of %2 that Wild OS doesn't have, and updates can't install while it is here.").arg(app.name).arg(app.part);
+        if (app.keep) {
+            text += " " + qsTr("It can't be removed here, because a part of Wild OS needs it.");
+        } else if (app.also.length > 0) {
+            text += " " + qsTr("These need it and would be removed too: %1.").arg(app.alsoNames.join(", "));
+        }
+        return { id: "blocker-" + app.package, blocks: true, icon: "warning", title: qsTr("Some software is missing parts it needs"), text: text,
+            fixText: qsTranslate("NetworkAdvancedPage", "Remove %1").arg(app.name), later: !app.keep,
+            fix: app.keep ? undefined : done => PcCheck.removeBlocker(app.package, app.also, result => done(result === "cancelled" ? "cancelled" : result === "done")) };
     }
 
     function repair(done) {

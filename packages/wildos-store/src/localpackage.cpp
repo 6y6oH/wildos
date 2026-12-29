@@ -194,7 +194,10 @@ QString dependsProblem(const QString &details)
 QString standInFor(const QStringList &depends)
 {
     for (const QString &name : depends) {
-        if (QFile::exists(QStringLiteral("/var/lib/dpkg/info/missing-part-%1.list").arg(name))) {
+        QFile files(QStringLiteral("/var/lib/dpkg/info/missing-part-%1.list").arg(name));
+        // One with files in it came from Wild OS's repository since, and
+        // brings the part (packages/libgdk-pixbuf2.0-0).
+        if (files.open(QIODevice::ReadOnly) && !files.readAll().contains("/usr/")) {
             return name;
         }
     }

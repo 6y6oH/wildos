@@ -140,6 +140,7 @@ class Install(Base):
         self.waits = []
         self.repairs = 0
         self.repair_code = 0
+        self.blockers = '[]\n'
         self.packages = ['a 1\n', 'a 1\n']
         for name, value in (('LAST_INSTALL', self.last_install), ('UPGRADE_LOG', self.log), ('RUN_DIR', os.path.join(self.dir, 'run')),
                             ('REBOOT_REQUIRED', os.path.join(self.dir, 'reboot'))):
@@ -155,6 +156,8 @@ class Install(Base):
         if command == [ub.REPAIR]:
             self.repairs += 1
             return mock.Mock(returncode=self.repair_code)
+        if command == [ub.BLOCKERS]:
+            return mock.Mock(returncode=0, stdout=self.blockers)
         if command[0] == 'dpkg-query':
             return mock.Mock(returncode=0, stdout=self.packages.pop(0))
         if command[0] == 'apt-config':
@@ -198,6 +201,12 @@ class Install(Base):
         self.assertEqual(ub.install(), 0)
         self.assertEqual(self.repairs, 1)
         self.assertEqual(self.result()['Result'], 'installed')
+
+    def test_an_app_that_has_to_go_waits_for_the_person(self):
+        self.blockers = '[{"package": "newerapp"}]\n'
+        self.runs = [('2026-12-29 07:16:55,032 ERROR Cache has broken packages, exiting\n', 1)]
+        self.assertEqual(ub.install(), 1)
+        self.assertEqual(self.repairs, 0)
 
     def test_held(self):
         for answers, result in (({'State': 20}, 'offline'), ({'ac': 1}, 'battery'), ({'Metered': 3}, 'metered')):

@@ -47,6 +47,20 @@
     <annotate key="org.freedesktop.policykit.exec.path">/usr/libexec/wildos/settings-update-repair</annotate>
   </action>
 
+  <!-- System > Fix a problem: takes away an app that keeps updates from
+       installing, once the person has chosen to. -->
+  <action id="org.wildos.settings.update-remove-blocker">
+    <description>Remove an app that stops updates</description>
+    <message>Remove an app that stops updates?</message>
+    <icon_name>preferences-system</icon_name>
+    <defaults>
+      <allow_any>no</allow_any>
+      <allow_inactive>no</allow_inactive>
+      <allow_active>auth_admin</allow_active>
+    </defaults>
+    <annotate key="org.freedesktop.policykit.exec.path">/usr/libexec/wildos/settings-update-blockers</annotate>
+  </action>
+
   <!-- Pausing updates and active hours ask for no password, as on
        Windows: a pause ends by itself within five weeks, and active hours
        only move when a restart may happen. -->

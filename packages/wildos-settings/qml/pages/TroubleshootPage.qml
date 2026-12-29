@@ -189,9 +189,15 @@ PageScroll {
 
             UI.Button {
                 visible: card.modelData.fix !== undefined
-                text: card.stuck ? qsTr("Try again") : qsTr("Fix")
+                text: card.modelData.fixText || (card.stuck ? qsTr("Try again") : qsTr("Fix"))
                 kind: card.stuck ? "secondary" : "primary"
                 onClicked: engine.fix(card.modelData)
+            }
+
+            UI.Button {
+                visible: card.modelData.later === true
+                text: qsTranslate("AntiCheatPage", "Not now")
+                onClicked: page.close()
             }
         }
     }

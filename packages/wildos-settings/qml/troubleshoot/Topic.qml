@@ -15,6 +15,8 @@ import QtQuick
 //   fix     function(done), only where a safe and known fix exists; calls
 //           done(true or false), or done("cancelled") when the person
 //           changed their mind at the password prompt
+//   fixText what the fix's button says, when "Fix" is not enough
+//   later   leaves everything as it is with "Not now" beside the fix
 //   link    { text, page }, { text, url } or { text, topic }
 // Every finding comes from something read off this PC, and nobody is told a
 // fix worked: the checks run again and answer that.

@@ -11,7 +11,8 @@ Only for a package that did not come from Wild OS's, Debian's or
 Kicksecure's own servers (one of theirs is put right by its next update),
 and only for a part no source has in any version. One that can be had is
 left to apt to install. One that is only too old here gets no stand-in: apt
-could then take it for the real libc6, say, and let that go. Each stand-in is
+could then take it for the real libc6, say, and let that go; Fix a problem
+offers to remove such an app (settings-update-blockers). Each stand-in is
 marked as installed automatically, so it goes once the app does.
 
 Runs as root from settings-update-repair, with nothing to say what to do.
@@ -47,6 +48,20 @@ def can_be_had(dep):
     return False
 
 
+def lists_here(cache):
+    """Lists that were never fetched, or were cleared, make everything look
+    as if nobody had it."""
+    return any(from_sources(version) for version in cache["dpkg"].version_list)
+
+
+def stand_in_for(group):
+    """The alternative a stand-in can be made for, or None. Not one that is
+    only too old here, nor "python3:any" and the like, which an empty package
+    cannot stand in for."""
+    return next((dep for dep in group if not dep.target_pkg.version_list and NAME.fullmatch(dep.target_pkg.name)
+                 and dep.target_pkg.architecture in apt_pkg.get_architectures()), None)
+
+
 def provided(name, version, relation):
     """The Provides entry that satisfies `name (relation version)`."""
     if not version:
@@ -68,10 +83,7 @@ def missing(cache):
             for group in installed.depends_list.get(kind, []):
                 if any(can_be_had(dep) for dep in group):
                     continue
-                # Not "python3:any" and the like either, which an empty
-                # package cannot stand in for.
-                dep = next((dep for dep in group if not dep.target_pkg.version_list and NAME.fullmatch(dep.target_pkg.name)
-                            and dep.target_pkg.architecture in apt_pkg.get_architectures()), None)
+                dep = stand_in_for(group)
                 if dep is None:
                     continue
                 arch = dep.target_pkg.architecture or native
@@ -111,9 +123,7 @@ def build(folder, part, arch, native, entries, needed_by):
 def main():
     apt_pkg.init()
     cache = apt_pkg.Cache(None)
-    # Lists that were never fetched, or were cleared, make everything look
-    # as if nobody had it.
-    if not any(from_sources(version) for version in cache["dpkg"].version_list):
+    if not lists_here(cache):
         print("no software lists here, so what is missing cannot be told")
         return 0
     found = missing(cache)
