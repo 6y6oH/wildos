@@ -7,9 +7,9 @@ import QtQuick.Templates as T
 // artboards draw every one of them (MenusShell.dc, MenusApps.dc): radius
 // 12, rgba(23,25,29,0.86), a 0.12 edge and Fluent's pop-up shadow, 6px of
 // padding, 34px rows with 7px corners (icon column at 10, label at 38,
-// shortcuts and submenus on the right). It grows out of the edge nearest
-// what opened it, downwards or upwards, as a drop-down's list does. In a
-// window of its own, which cannot grow, it slides the last few pixels.
+// shortcuts and submenus on the right). Opens as Windows 11's do: a short
+// fade while it slides 8px down from just under what opened it, or up when
+// there was no room below and it opens upwards.
 //
 // Declare MenuItem / MenuSeparator / MenuHeader / Menu children, or hand
 // it `entries`, the array wildos-files already builds:
@@ -317,67 +317,25 @@ T.Menu {
     // Set where a menu is placed above its button while belonging to
     // something larger, whose edges say nothing of where the button is.
     property bool above: false
-    property bool wanted: false
-    property bool upwards: false
-    readonly property bool grows: popupType !== T.Popup.Window
-    readonly property real shown: {
-        const least = Math.min(Style.menuItemHeight, height);
-        return grows ? least + (height - least) * Style.clamp01(growth.value) : height;
-    }
-    readonly property real shownTop: upwards ? height - shown : 0
-    readonly property real shownBottom: upwards ? height : shown
 
-    Spring {
-        id: growth
-        motion: control.wanted ? Style.springOpen : Style.springClose
-        to: control.wanted ? 1 : 0
-    }
-
-    opacity: Style.reducedMotion ? 1 : Style.clamp01(growth.value * 3.2)
-    onClosed: {
-        wanted = false;
-        growth.jump(0);
-    }
-
-    // Clipped to the part shown so far; the rows stay still.
-    contentItem: Item {
-        id: rows
-        implicitHeight: view.contentHeight
+    contentItem: ListView {
+        implicitHeight: contentHeight
+        // The menu moves through its rows itself.
+        keyNavigationEnabled: false
         Keys.onPressed: event => control.runAccessKey(event)
-
-        function forceLayout(): void {
-            view.forceLayout();
-        }
-
-        Item {
-            y: Math.max(0, control.shownTop - control.topPadding)
-            width: parent.width
-            height: Math.max(0, Math.min(parent.height, control.shownBottom - control.topPadding) - y)
-            clip: control.grows && growth.running
-
-            ListView {
-                id: view
-                y: -parent.y
-                width: rows.width
-                height: rows.height
-                // The menu moves through its rows itself.
-                keyNavigationEnabled: false
-                model: control.contentModel
-                interactive: contentHeight + control.topPadding + control.bottomPadding > control.height
-                clip: true
-                currentIndex: control.currentIndex
-                boundsBehavior: Flickable.StopAtBounds
-                T.ScrollBar.vertical: ScrollBar {}
-                header: control.quickActions.length > 0 ? quickRow : null
-                transform: drop
-            }
-        }
+        model: control.contentModel
+        interactive: contentHeight + control.topPadding + control.bottomPadding > control.height
+        clip: true
+        currentIndex: control.currentIndex
+        boundsBehavior: Flickable.StopAtBounds
+        T.ScrollBar.vertical: ScrollBar {}
+        header: control.quickActions.length > 0 ? quickRow : null
+        transform: drop
     }
 
     // Moves the panel and its rows together while it opens.
     Translate {
         id: drop
-        y: Style.reducedMotion ? 0 : (control.upwards ? 1 : -1) * (1 - Style.clamp01(growth.value)) * Style.travelSmall
     }
 
     // Whether it opened upwards: it sits wholly above what opened it (a
@@ -441,12 +399,9 @@ T.Menu {
         implicitWidth: control.minimumWidth
         transform: drop
 
-        // The backdrop is a picture of what is behind, cut to the panel, so
-        // it is the panel that has to be all there first.
         Item {
             anchors.fill: parent
             visible: control.backdrop !== null
-            opacity: growth.running ? 0 : 1
 
             ShaderEffectSource {
                 id: behind
@@ -478,9 +433,7 @@ T.Menu {
         }
 
         Rectangle {
-            y: control.shownTop
-            width: parent.width
-            height: control.shown
+            anchors.fill: parent
             visible: !control.shadowDrawn
             radius: control.panelRadius
             color: control.panelColor
@@ -489,9 +442,7 @@ T.Menu {
         }
 
         BoxShadow {
-            y: control.shownTop
-            width: parent.width
-            height: control.shown
+            anchors.fill: parent
             visible: control.shadowDrawn
             radius: control.panelRadius
             surfaceColor: control.panelColor
@@ -505,18 +456,20 @@ T.Menu {
         }
     }
 
+    // As Dialog: Fluent's 250ms in and 83ms out, all 0 with reduced motion,
+    // as is the slide.
     enter: Transition {
-        ScriptAction {
-            script: {
-                control.upwards = control.openedUpwards();
-                control.wanted = true;
+        SequentialAnimation {
+            ScriptAction {
+                script: drop.y = control.openedUpwards() ? Style.travelSmall : -Style.travelSmall
+            }
+            ParallelAnimation {
+                NumberAnimation { property: "opacity"; from: 0; to: 1; duration: Style.motionNormal; easing: Style.easeDecelerate }
+                NumberAnimation { target: drop; property: "y"; to: 0; duration: Style.motionNormal; easing: Style.easeDecelerate }
             }
         }
     }
     exit: Transition {
-        SequentialAnimation {
-            ScriptAction { script: control.wanted = false }
-            PauseAnimation { duration: Style.settleTime(Style.springClose) }
-        }
+        NumberAnimation { property: "opacity"; from: 1; to: 0; duration: Style.motionFaster; easing: Style.easeAccelerate }
     }
 }

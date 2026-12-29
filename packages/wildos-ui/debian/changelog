@@ -1,3 +1,10 @@
+wildos-ui (0.1.119) trixie; urgency=medium
+
+  * Menus open as they did before: a short fade and a slide of a few pixels,
+    instead of unrolling from one edge (#743).
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 17:50:00 +0000
+
 wildos-ui (0.1.118) trixie; urgency=medium
 
   * The session splash can ask for the picture behind the sign-in screen:
