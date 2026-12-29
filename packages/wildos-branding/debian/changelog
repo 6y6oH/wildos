@@ -1,3 +1,11 @@
+wildos-branding (0.1.335) trixie; urgency=medium
+
+  * Bluetooth in quick settings lists the devices a search finds nearby, and
+    choosing one pairs and connects it. It only ever showed paired ones
+    (D673).
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 09:17:27 +0000
+
 wildos-branding (0.1.334) trixie; urgency=medium
 
   * Start shows a scroll bar when there are more pinned apps below, and

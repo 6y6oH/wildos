@@ -34,6 +34,7 @@
 #include <camel/camel.h>
 
 #include "mailengine.h"
+#include "mailmarkup.h"
 #include "peopleengine.h"
 
 namespace
@@ -197,17 +198,6 @@ const QRegularExpression &remoteImageRe()
     static const QRegularExpression re(QStringLiteral(R"(<img\b[^>]*?\bsrc\s*=\s*["']?(https?://[^"'\s>]+)[^>]*>)"),
                                        QRegularExpression::CaseInsensitiveOption);
     return re;
-}
-
-// What gives a web picture away as a tracker: one or two pixels in size,
-// hidden, or an address shaped like the open-tracking services'.
-bool trackerTag(const QString &tag, const QString &url)
-{
-    static const QRegularExpression tiny(QStringLiteral(R"(\b(width|height)\s*=\s*["']?[0-2](px)?["'\s>/])"), QRegularExpression::CaseInsensitiveOption);
-    static const QRegularExpression tinyStyle(QStringLiteral(R"((width|height)\s*:\s*[0-2]px|display\s*:\s*none|visibility\s*:\s*hidden)"), QRegularExpression::CaseInsensitiveOption);
-    static const QRegularExpression trackUrl(QStringLiteral(R"((/open(\.gif|\.php|\.aspx)?(\?|/|$)|/track(ing)?/|/pixel|/beacon|/wf/open|/e/o/|/o\.gif|mailtrack|list-manage\.com/track|/emimp/|/imp\?))"),
-                                             QRegularExpression::CaseInsensitiveOption);
-    return tiny.match(tag).hasMatch() || tinyStyle.match(tag).hasMatch() || trackUrl.match(url).hasMatch();
 }
 
 QString stripActive(QString html)
@@ -849,8 +839,9 @@ void MessageView::load()
         for (auto it = remoteImageRe().globalMatch(result->html); it.hasNext();) {
             const auto m = it.next();
             ++result->remoteImages;
-            if (trackerTag(m.captured(0), m.captured(1))) {
-                result->trackerUrls.insert(m.captured(1));
+            const QString address = MailMarkup::address(m.captured(1));
+            if (MailMarkup::trackerTag(m.captured(0), address)) {
+                result->trackerUrls.insert(address);
             }
         }
         // Pictures the message carries, decoded now rather than while the
@@ -1375,7 +1366,7 @@ QString MessageView::quotable() const
 {
     QString html = carriedHtml();
     for (auto m = remoteImageRe().match(html); m.hasMatch();) {
-        if (m_trackerUrls.contains(m.captured(1))) {
+        if (m_trackerUrls.contains(MailMarkup::address(m.captured(1)))) {
             html.remove(m.capturedStart(), m.capturedLength());
             m = remoteImageRe().match(html, m.capturedStart());
         } else {

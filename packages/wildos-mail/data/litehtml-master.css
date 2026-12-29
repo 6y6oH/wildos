@@ -44,7 +44,7 @@ p {
 
 b, strong {
 	display:inline; 
-	font-weight: 600;
+	font-weight: bold;
 }
 
 i, em {
@@ -75,41 +75,41 @@ h1, h2, h3, h4, h5, h6, div {
 }
 
 h1 {
-	font-weight: 600; 
+	font-weight: bold; 
 	margin-top:0.67em; 
 	margin-bottom:0.67em; 
 	font-size: 2em;
 }
 
 h2 {
-	font-weight: 600; 
+	font-weight: bold; 
 	margin-top:0.83em; 
 	margin-bottom:0.83em; 
 	font-size: 1.5em;
 }
 
 h3 {
-	font-weight: 600; 
+	font-weight: bold; 
 	margin-top:1em; 
 	margin-bottom:1em; 
 	font-size:1.17em;
 }
 
 h4 {
-	font-weight: 600; 
+	font-weight: bold; 
 	margin-top:1.33em; 
 	margin-bottom:1.33em
 }
 
 h5 {
-	font-weight: 600; 
+	font-weight: bold; 
 	margin-top:1.67em; 
 	margin-bottom:1.67em;
 	font-size:.83em;
 }
 
 h6 {
-	font-weight: 600; 
+	font-weight: bold; 
 	margin-top:2.33em; 
 	margin-bottom:2.33em;
 	font-size:.67em;
@@ -194,7 +194,7 @@ td, th {
 }
 
 th {
-	font-weight: 600;
+	font-weight: bold;
 }
 
 table[border] {

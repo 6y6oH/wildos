@@ -21,6 +21,40 @@ Item {
     readonly property var devices: devicesModel
     readonly property bool discovering: BluezQt.Manager.adapters.some(adapter => adapter.discovering)
 
+    // What a search has found and is not paired yet. devicesModel never has
+    // these: it only lets paired and connected devices through (D673). One
+    // that gives no name goes by its address, which tells nobody anything.
+    readonly property var unpaired: !looked && !discovering ? [] : Array.from(BluezQt.Manager.devices).filter(device =>
+        !device.paired && !device.connected && !device.blocked && !/^([0-9a-f]{2}[-:]){5}[0-9a-f]{2}$/i.test(device.name) && device.name.length > 0)
+    // Changes only when one comes or goes, so that a row is not made anew
+    // under the pointer.
+    readonly property string unpairedKey: unpaired.map(device => device.ubi).join(" ")
+    property var nearby: []
+    onUnpairedKeyChanged: nearby = unpaired
+    property bool looked: false
+    // The nearby device being paired, and the last that could not be.
+    property string pairingUbi
+    property string failedUbi
+
+    function pairNearby(device: var): void {
+        if (pairingUbi.length > 0) {
+            return;
+        }
+        const ubi = device.ubi;
+        pairingUbi = ubi;
+        failedUbi = "";
+        const pairing = device.pair();
+        pairing.finished.connect(() => {
+            pairingUbi = "";
+            if (pairing.error) {
+                failedUbi = ubi;
+                return;
+            }
+            device.trusted = true;
+            PlasmaBt.SharedDevicesStateProxyModel.registerPendingCallForDeviceUbi(device.connectToDevice(), ubi);
+        });
+    }
+
     function isConnected(device: var): bool {
         return audio.connected(device);
     }
@@ -90,6 +124,8 @@ Item {
     // Windows' "Add a device": look for devices in pairing mode for half a
     // minute, listing them with the known ones.
     function addDevice(): void {
+        looked = true;
+        failedUbi = "";
         BluezQt.Manager.adapters.forEach(adapter => {
             if (adapter.powered && !adapter.discovering) {
                 adapter.startDiscovery();

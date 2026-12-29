@@ -60,10 +60,11 @@ FocusScope {
                 bottomMargin: 4
                 clip: true
                 spacing: 4
-                visible: page.bluetooth !== null && page.bluetooth.enabled && count > 0
+                visible: page.bluetooth !== null && page.bluetooth.enabled && (count > 0 || page.bluetooth.nearby.length > 0)
                 model: page.bluetooth ? page.bluetooth.devices : null
                 boundsBehavior: Flickable.StopAtBounds
                 T.ScrollBar.vertical: UI.ScrollBar {}
+                footer: nearbyRows
 
                 delegate: ListRow {
                     id: row
@@ -97,6 +98,39 @@ FocusScope {
                     onClicked: {
                         if (!model.Connecting) {
                             page.bluetooth.toggleDevice(model.Device, model.Ubi, row.connected, model.Paired);
+                        }
+                    }
+                }
+            }
+
+            Component {
+                id: nearbyRows
+
+                Column {
+                    width: list.width - 8
+                    topPadding: list.count > 0 && children.length > 1 ? list.spacing : 0
+                    spacing: list.spacing
+
+                    Repeater {
+                        model: page.bluetooth ? page.bluetooth.nearby : []
+
+                        ListRow {
+                            id: found
+
+                            required property var modelData
+
+                            width: parent.width
+                            title: modelData.name
+                            subtitle: page.bluetooth.pairingUbi === modelData.ubi ? qsTr("Connecting")
+                                : page.bluetooth.failedUbi === modelData.ubi ? qsTr("Could not connect") : qsTr("Not paired, choose to pair")
+                            icon: Component {
+                                UI.Glyph {
+                                    path: page.iconFor(found.modelData.type)
+                                    color: UI.Style.iconInk
+                                    strokeWidth: 1.9
+                                }
+                            }
+                            onClicked: page.bluetooth.pairNearby(modelData)
                         }
                     }
                 }

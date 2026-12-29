@@ -1,4 +1,5 @@
 #include "htmlview.h"
+#include "mailmarkup.h"
 #include "mailnetwork.h"
 #include "workoffline.h"
 #include "printdialog.h"
@@ -440,7 +441,7 @@ void HtmlView::rebuild()
             }
         }
     }
-    const QByteArray bytes = m_html.toUtf8();
+    const QByteArray bytes = MailMarkup::boldWeights(m_html).toUtf8();
     m_document = litehtml::document::createFromUTF8(bytes.constData(), this, m_context.get(), &user);
     m_renderedWidth = -1;
     relayout();

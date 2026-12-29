@@ -1,3 +1,12 @@
+wildos-mail (0.2.75) trixie; urgency=medium
+
+  * Bold text and headings in emails show in bold: the weights 600 and 700,
+    which most senders use, were read as normal (D713).
+  * A logo or photo with a line height of 0 is no longer taken for a tracker
+    and left out, and a tracker with several values in its address is.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 09:05:08 +0000
+
 wildos-mail (0.2.74) trixie; urgency=medium
 
   * The message list keeps its gap on the left in a small window (D362).

@@ -88,9 +88,21 @@ qt_add_qml_module(wildos-mail
         src/mailtray.cpp src/mailtray.h
         src/workoffline.cpp src/workoffline.h
         src/mailnetwork.h
+        src/mailmarkup.h
         src/apps.h
         src/formats.h
 )
+
+option(WILDOS_MAIL_TESTS "Build Mail's unit tests" OFF)
+if(WILDOS_MAIL_TESTS)
+    enable_testing()
+    find_package(Qt6 REQUIRED COMPONENTS Test)
+    add_executable(mailmarkup-test tests/markup/mailmarkup_test.cpp)
+    set_target_properties(mailmarkup-test PROPERTIES AUTOMOC ON)
+    target_include_directories(mailmarkup-test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
+    target_link_libraries(mailmarkup-test PRIVATE Qt6::Core Qt6::Test)
+    add_test(NAME mailmarkup COMMAND mailmarkup-test)
+endif()
 
 target_include_directories(wildos-mail PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
 
