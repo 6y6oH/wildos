@@ -902,7 +902,13 @@ bool animations()
 void setAnimations(bool on)
 {
     KSharedConfigPtr globals = fresh(QStringLiteral("kdeglobals"));
-    globals->group(QStringLiteral("KDE")).writeEntry("AnimationDurationFactor", on ? 1.0 : 0.0, KConfig::Notify);
+    KConfigGroup kde = globals->group(QStringLiteral("KDE"));
+    if (on) {
+        // Back to the pace Wild OS ships, which is not KDE's own 1.0.
+        kde.revertToDefault("AnimationDurationFactor", KConfig::Notify);
+    } else {
+        kde.writeEntry("AnimationDurationFactor", 0.0, KConfig::Notify);
+    }
     globals->sync();
 }
 }
