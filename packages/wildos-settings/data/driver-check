@@ -14,8 +14,9 @@
 #                 - a Mac's sound chip held back by Intel graphics that
 #                   never start (the 2011 Mac mini with AMD graphics) is started now and
 #                   at every start-up after;
-#                 - an AMD graphics card that fails to start with the IOMMU
-#                   forced on gets direct memory access after a restart;
+#                 - an AMD graphics card that fails to start, or hangs
+#                   later, with the IOMMU forced on gets direct memory
+#                   access after a restart;
 #                 - an Intel laptop whose firmware hands its power limits
 #                   to the system gets Intel's thermal daemon;
 #                 - a PC with IIO accelerometer or ambient light sensors
@@ -430,11 +431,28 @@ broken_amd_gpu() {
     return 1
 }
 
-# The same for the last ordinary start-up, read while in safe graphics. When
-# the screen stays blank the PC is switched off, often before this service
-# has run, and the next start is the safe one, so that log is the only place
-# the failure shows.
+# amd_gpu_hung SLOT: whether the log on standard input shows the IOMMU
+# stopping the AMD graphics card at SLOT and the card then hanging. Built-in
+# Radeon graphics are given direct memory access by the kernel itself unless
+# amd_iommu=force_isolation takes it away, so few people run them this way.
+# On a Ryzen 4650G it went wrong an hour into a video: a flood of blocked
+# accesses, a ring that timed out and a reset that failed (#705). A hang
+# without blocked accesses is some other fault and changes nothing here.
+amd_gpu_hung() {
+    log_lines=$(cat)
+    printf '%s\n' "$log_lines" | grep -F IO_PAGE_FAULT | grep -qF "${1#0000:}" || return 1
+    printf '%s\n' "$log_lines" | grep -E "(^| )amdgpu $1: " | grep -qE \
+        -e 'ring [^ ]+ timeout' \
+        -e 'GPU reset begin' \
+        -e 'GPU Recovery Failed'
+}
+
+# The first AMD graphics card that failed FAILED_BY (one of the two above) in
+# the last ordinary start-up: prints its PCI slot. When the screen stays
+# blank or freezes the PC is switched off, often before this service has run
+# again, so that log is the only place the failure shows.
 broken_before() {
+    failed_by=$1
     slots=$(amd_gpus)
     [ -n "$slots" ] || return 1
     for boot in -1 -2 -3; do
@@ -444,7 +462,7 @@ broken_before() {
         # Only a start with the IOMMU forced says anything about it.
         printf '%s\n' "$line" | grep -qE "$IOMMU_OPTIONS" || return 1
         for slot in $slots; do
-            if printf '%s\n' "$kernel" | amd_gpu_failed "$slot"; then
+            if printf '%s\n' "$kernel" | "$failed_by" "$slot"; then
                 echo "$slot"
                 return 0
             fi
@@ -465,17 +483,25 @@ drivers_off() {
     grep -qE "$OFF_OPTIONS" /proc/cmdline
 }
 
+# The log of an earlier start-up doesn't change, and this runs every 15
+# minutes, so it is read once per start-up.
+HUNG_READ=/run/wildos-driver-check-hung
+
 graphics() {
+    hung=
     if drivers_off; then
-        [ ! -e "$GPU_FALLBACK" ] && slot=$(broken_before) || return 0
-    else
-        slot=$(broken_amd_gpu) || return 0
+        [ ! -e "$GPU_FALLBACK" ] && slot=$(broken_before amd_gpu_failed) || return 0
+    elif ! slot=$(broken_amd_gpu); then
+        [ ! -e "$GPU_FALLBACK" ] && iommu_forced && [ ! -e "$HUNG_READ" ] || return 0
+        : > "$HUNG_READ"
+        slot=$(broken_before amd_gpu_hung) || return 0
+        hung=1
     fi
     if [ ! -e "$GPU_FALLBACK" ] && iommu_forced; then
-        log "graphics: $slot failed to start with the IOMMU forced on, letting it reach memory directly from the next start-up"
+        log "graphics: $slot failed ${hung:+(hung) }with the IOMMU forced on, letting it reach memory directly from the next start-up"
         cat > "$GPU_FALLBACK" <<'EOF'
 # Written by Wild OS's driver check: this PC's AMD graphics card failed to
-# start with every device's memory access forced through the IOMMU, so
+# start or hung with every device's memory access forced through the IOMMU, so
 # devices reach memory directly (iommu=pt), as on stock Debian. The IOMMU
 # stays on for devices that are plugged in. Delete this file and run
 # update-grub to go back.
@@ -489,10 +515,15 @@ EOF
             rm -f "$GPU_FALLBACK"
             return 0
         fi
+        if [ -n "$hung" ]; then
+            body="Your graphics card stopped responding the last time this PC was on. Wild OS changed a setting that can cause this. Restart to use the new setting."
+        else
+            body="Your graphics card didn't start properly, so the screen is being drawn by the processor and videos and websites will be slow. Wild OS changed a setting that this PC doesn't get on with. Restart to use the card."
+        fi
         people | while read -r uid user; do
             as_person "$uid" "$user" notify-send --app-name="Wild OS" --hint=string:desktop-entry:org.wildos.settings --icon=system-reboot \
                 "$(say_to "$uid" "$user" "Restart to fix your graphics")" \
-                "$(say_to "$uid" "$user" "Your graphics card didn't start properly, so the screen is being drawn by the processor and videos and websites will be slow. Wild OS changed a setting that this PC doesn't get on with. Restart to use the card.")" || true
+                "$(say_to "$uid" "$user" "$body")" || true
         done
         return 0
     fi

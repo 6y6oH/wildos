@@ -3,8 +3,8 @@
 # the build container's hardware and fail to boot anywhere else.
 #
 # The graphics drivers stay out: with their firmware they are about 120 MB of
-# a 170 MB initramfs. The splash draws on the firmware's framebuffer through
-# simpledrm until the root file system is up, and the drivers then load from
+# a 170 MB initramfs. The splash draws on the firmware's framebuffer (efifb)
+# until the root file system is up, and the drivers then load from
 # it, as they would on an installed system.
 #
 # The ac driver goes in so systemd's battery check, which runs here and
