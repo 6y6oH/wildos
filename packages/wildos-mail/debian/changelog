@@ -8,6 +8,7 @@ wildos-mail (0.2.81) trixie; urgency=medium
     shows the same without a picture.
   * Swipe a message left to archive it. Undo brings it back.
   * The choice of email providers can be made with the keyboard.
+  * Calendar has the same icon everywhere.
   * Mail ends when its window closes. If it was looking up a sender's logo or
     a new account's servers at that moment, it stayed running for good.
   * Invitations and the event editor show the day's other events in the
