@@ -1,3 +1,13 @@
+wildos-branding (0.1.349) trixie; urgency=medium
+
+  * New icons for Notes, Remote, Music, Videos, Camera, Capture, Voice,
+    Archive, Backup, Terminal and Report: one solid object each. The page with
+    a badge stays for the office apps. Music, video and archive files carry
+    the new pictures.
+  * The notification number beside the clock is smaller.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 17:45:00 +0000
+
 wildos-branding (0.1.348) trixie; urgency=medium
 
   * Where a graphics card doesn't offer the screen's own size while the PC

@@ -1,3 +1,10 @@
+wildos-capture (0.1.33) trixie; urgency=medium
+
+  * The app has a new icon, one solid object that reads clearly on the
+    taskbar.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 17:45:00 +0000
+
 wildos-capture (0.1.32) trixie; urgency=medium
 
   * The toolbar's buttons give under a press, and the fill of Screenshot

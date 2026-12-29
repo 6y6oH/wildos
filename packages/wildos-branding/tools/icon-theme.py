@@ -195,8 +195,8 @@ def small_drawings():
 # it, and the icon of the app that opens it as a badge on the bottom left
 # corner, so a Word document shows Write and a spreadsheet Tables. The badge
 # is the app's real icon: its coloured tile where the icon has one (the
-# page and tile icons of Write, Tables, Slides, PDF, Music, Videos and
-# Archive), the whole drawing for Photos and the Text editor.
+# page and tile icons of Write, Tables, Slides and PDF), the whole drawing
+# for the rest.
 FILE_BADGES = {
     "document": "wildos-office/data/org.wildos.write.svg",
     "spreadsheet": "wildos-office/data/org.wildos.tables.svg",
@@ -279,15 +279,23 @@ def small_file_hints():
             "video": bar("#25b3c6"), "archive": bar("#d4a465")}
 
 
+def has_tile(text):
+    """Whether an icon is a page with a tile over it, each its own group."""
+    return 'viewBox="0 0 256 256"' in text and text.count('<g filter="url(#') > 1
+
+
 def badge(source, x, y, size, shadow=True):
     """The app's icon scaled into a size-unit square with its corner at x, y."""
     text = (PACKAGES / source).read_text(encoding="utf-8")
     defs = re.search(r"<defs>.*?</defs>", text, re.S)
     defs = defs.group(0) if defs else ""
     end = text.rindex("</svg>")
-    if 'viewBox="0 0 256 256"' in text:
+    if has_tile(text):
         # The tile is the last group, a 124 unit square at 14, 70.
         body, box, ox, oy = text[text.rindex('<g filter="url(#'):end], 124, 14, 70
+    elif 'viewBox="0 0 256 256"' in text:
+        # One solid object, drawn with a margin of about 24 units.
+        body, box, ox, oy = text[text.index("</defs>") + len("</defs>"):end], 208, 24, 24
     else:
         body, box, ox, oy = text[text.index("</defs>") + len("</defs>"):end], 48, 0, 0
     if not shadow:
@@ -319,8 +327,8 @@ def file_drawings():
     for kind, source in FILE_BADGES.items():
         # Whole-square drawings leave a margin a tile does not, so they are
         # drawn a little larger to look the same size.
-        tile = "viewBox=\"0 0 256 256\"" in (PACKAGES / source).read_text(encoding="utf-8")
-        defs, mark = badge(source, 4, 23, 20) if tile else badge(source, 2, 21, 24)
+        text = (PACKAGES / source).read_text(encoding="utf-8")
+        defs, mark = badge(source, 4, 23, 20) if has_tile(text) else badge(source, 2, 21, 24)
         page = PAGE.replace("<path ", '<path filter="url(#fps)" ', 1)
         full[kind] = drop_shadow(outline_text(PAGE_SHADOW + defs + page + file_hints()[kind] + mark))
         if kind in SMALL_PLAIN:
@@ -957,6 +965,11 @@ PACKAGE_COPIES = {
     "wildos-report.svg": "wildos-report/data/wildos-report.svg",
     "wildos-camera.svg": "wildos-camera/data/wildos-camera.svg",
     "wildos-store.svg": "wildos-store/data/org.wildos.store.svg",
+    "wildos-notes.svg": "wildos-notes/data/wildos-notes.svg",
+    "wildos-videos.svg": "wildos-videos/data/wildos-videos.svg",
+    "wildos-voice.svg": "wildos-voice/data/wildos-voice.svg",
+    "wildos-archive.svg": "wildos-archive/data/wildos-archive.svg",
+    "wildos-backup.svg": "wildos-backup/data/wildos-backup.svg",
 }
 
 # Calendar files show the Calendar app's icon.
@@ -967,7 +980,7 @@ DRAWN_MIMETYPES = {
 # Apps that install their icon into hicolor themselves, with any generic
 # names that should show it too. The theme carries a copy so it holds every
 # Wild OS app icon; run this again after changing one. Board 16.9 draws Mail,
-# Write, Tables and Remote exactly as these files, and 12.17 Slides.
+# Write and Tables exactly as these files, and 12.17 Slides.
 PACKAGE_APPS = {
     "wildos-mail/data/org.wildos.mail.svg": ["internet-mail"],
     "wildos-office/data/org.wildos.write.svg": [],
