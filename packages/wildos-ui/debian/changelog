@@ -1,3 +1,10 @@
+wildos-ui (0.1.112) trixie; urgency=medium
+
+  * A switch's block on the accent fill is a little larger, so both
+    positions look the same size and sit the same distance from the edge.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 12:30:00 +0000
+
 wildos-ui (0.1.111) trixie; urgency=medium
 
   * A fade between a light and a dark see-through colour no longer flashes

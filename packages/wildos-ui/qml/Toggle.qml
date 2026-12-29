@@ -60,6 +60,9 @@ T.Switch {
     // The block, from 0 at the left to 1 at the right. Pulled past either
     // end it gives by a few pixels.
     readonly property real reach: 21
+    // The block on the accent fill reads a little smaller than the block on
+    // the empty track; give it two pixels to match.
+    readonly property real checkedGrow: checked ? 2 : 0
     Spring {
         id: slide
         motion: Style.springSwitch
@@ -69,7 +72,7 @@ T.Switch {
         id: size
         motion: Style.springKnob
         epsilon: 0.02
-        to: control.down || control.lit ? 17 : 15
+        to: (control.down || control.lit ? 17 : 15) + control.checkedGrow
     }
     Spring {
         id: hold
@@ -138,7 +141,7 @@ T.Switch {
             height: size.value
             radius: 4
             y: inset
-            x: inset + slide.value * (track.width - width - 2 * inset)
+            x: inset + slide.value * (track.width - width - 2 * inset + track.border.width - control.checkedGrow / 2)
             color: Style.toggleOffKnob
 
             Rectangle {
