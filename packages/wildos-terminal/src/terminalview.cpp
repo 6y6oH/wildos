@@ -74,6 +74,19 @@ QString bashIntegration()
     return QFileInfo::exists(source) ? source : QString();
 }
 
+// The colour predicted commands are drawn in: the scheme's text colour, faded
+// towards its background. The scheme's own grey will not do, in Solarized
+// Dark it is almost the background.
+QString predictColour()
+{
+    const Scheme &scheme = Config::instance()->currentScheme();
+    auto mix = [](int text, int back) {
+        return QString::number((text * 62 + back * 38) / 100);
+    };
+    const QColor &f = scheme.foreground, &b = scheme.background;
+    return QStringLiteral("38;2;%1;%2;%3").arg(mix(f.red(), b.red()), mix(f.green(), b.green()), mix(f.blue(), b.blue()));
+}
+
 // A private file per terminal in the runtime directory, which only this
 // user can read.
 QString newEditFile()
@@ -159,7 +172,11 @@ TerminalView::TerminalView(const QVariantMap &profile, const QString &directory,
     env.remove(QStringLiteral("DESKTOP_STARTUP_ID"));
     env.remove(QStringLiteral("XDG_ACTIVATION_TOKEN"));
     env.remove(QStringLiteral("WILDOS_TERMINAL_EDIT_FILE"));
+    env.remove(QStringLiteral("WILDOS_TERMINAL_PREDICT"));
     if (!m_editFile.isEmpty()) {
+        if (config->predictCommands()) {
+            env.insert(QStringLiteral("WILDOS_TERMINAL_PREDICT"), predictColour());
+        }
         env.insert(QStringLiteral("WILDOS_TERMINAL_EDIT_FILE"), m_editFile);
     }
     setEnvironment(env.toStringList());

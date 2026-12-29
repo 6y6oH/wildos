@@ -361,6 +361,14 @@
             <source>All of them</source>
             <translation>كلها</translation>
         </message>
+        <message>
+            <source>Suggest commands while typing</source>
+            <translation>اقتراح الأوامر أثناء الكتابة</translation>
+        </message>
+        <message>
+            <source>Shown in grey, mostly from commands used before. Tab or the right arrow takes the suggestion. New tabs follow this setting.</source>
+            <translation>تظهر بالرمادي، ومعظمها من أوامر استُخدمت من قبل. اضغط Tab أو السهم الأيمن لقبول الاقتراح. تتبع علامات التبويب الجديدة هذا الإعداد.</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardPage</name>

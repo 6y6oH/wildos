@@ -1,3 +1,11 @@
+wildos-terminal (0.1.23) trixie; urgency=medium
+
+  * Terminal suggests the rest of a command in grey while it is typed, from
+    the commands used before and a list of common ones. Tab, the right arrow
+    or End takes the suggestion. Settings > Interaction turns it off.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 17:30:00 +0000
+
 wildos-terminal (0.1.22) trixie; urgency=medium
 
   * The window's shadow is even all the way round. It had a visible step

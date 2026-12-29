@@ -351,6 +351,14 @@
             <source>All of them</source>
             <translation>Tất cả</translation>
         </message>
+        <message>
+            <source>Suggest commands while typing</source>
+            <translation>Gợi ý lệnh khi gõ</translation>
+        </message>
+        <message>
+            <source>Shown in grey, mostly from commands used before. Tab or the right arrow takes the suggestion. New tabs follow this setting.</source>
+            <translation>Hiện màu xám, phần lớn từ các lệnh đã dùng trước đó. Nhấn Tab hoặc mũi tên phải để nhận gợi ý. Các tab mới sẽ theo cài đặt này.</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardPage</name>

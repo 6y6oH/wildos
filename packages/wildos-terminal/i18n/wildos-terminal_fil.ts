@@ -353,6 +353,14 @@
             <source>All of them</source>
             <translation>Lahat ng mga ito</translation>
         </message>
+        <message>
+            <source>Suggest commands while typing</source>
+            <translation>Magmungkahi ng mga command habang nagta-type</translation>
+        </message>
+        <message>
+            <source>Shown in grey, mostly from commands used before. Tab or the right arrow takes the suggestion. New tabs follow this setting.</source>
+            <translation>Kulay abo ang mga ito, karamihan ay mula sa mga command na nagamit na. Tab o kanang arrow ang tatanggap sa mungkahi. Sinusunod ng mga bagong tab ang setting na ito.</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardPage</name>

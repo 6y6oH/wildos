@@ -353,6 +353,14 @@
             <source>All of them</source>
             <translation>Todas</translation>
         </message>
+        <message>
+            <source>Suggest commands while typing</source>
+            <translation>Sugerir comandos ao escrever</translation>
+        </message>
+        <message>
+            <source>Shown in grey, mostly from commands used before. Tab or the right arrow takes the suggestion. New tabs follow this setting.</source>
+            <translation>Aparecem a cinzento, sobretudo a partir de comandos já utilizados. Tab ou a seta para a direita aceita a sugestão. Os novos separadores seguem esta definição.</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardPage</name>

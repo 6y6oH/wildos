@@ -355,6 +355,14 @@
             <source>All of them</source>
             <translation>Все</translation>
         </message>
+        <message>
+            <source>Suggest commands while typing</source>
+            <translation>Предлагать команды при вводе</translation>
+        </message>
+        <message>
+            <source>Shown in grey, mostly from commands used before. Tab or the right arrow takes the suggestion. New tabs follow this setting.</source>
+            <translation>Показываются серым, в основном из ранее использованных команд. Tab или стрелка вправо принимает подсказку. Настройка действует для новых вкладок.</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardPage</name>

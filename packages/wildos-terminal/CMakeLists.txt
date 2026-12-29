@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.25)
-project(wildos-terminal VERSION 0.1.0 LANGUAGES CXX)
+project(wildos-terminal VERSION 0.1.0 LANGUAGES C CXX)
 
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -44,11 +44,16 @@ target_link_libraries(wildos-terminal PRIVATE
     KF6::ConfigCore KF6::WindowSystem qtermwidget6
 )
 
+# Loaded by bash itself, which provides the readline functions it calls.
+add_library(predict MODULE src/predict.c)
+set_target_properties(predict PROPERTIES PREFIX "")
+install(TARGETS predict LIBRARY DESTINATION /usr/lib/wildos-terminal)
+
 install(TARGETS wildos-terminal RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR})
 install(FILES data/org.wildos.terminal.desktop DESTINATION ${CMAKE_INSTALL_DATADIR}/applications)
 install(FILES data/org.wildos.terminal.metainfo.xml DESTINATION ${CMAKE_INSTALL_DATADIR}/metainfo)
 install(DIRECTORY data/schemes DESTINATION ${CMAKE_INSTALL_DATADIR}/wildos-terminal)
-install(FILES data/bash-integration.sh DESTINATION ${CMAKE_INSTALL_DATADIR}/wildos-terminal)
+install(FILES data/bash-integration.sh data/common-commands DESTINATION ${CMAKE_INSTALL_DATADIR}/wildos-terminal)
 
 # Translations: i18n/<package>_<lang>.ts, compiled to .qm and loaded by
 # WildOS.UI for the language chosen in Settings.

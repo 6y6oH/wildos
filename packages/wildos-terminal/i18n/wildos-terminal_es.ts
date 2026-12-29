@@ -353,6 +353,14 @@
             <source>All of them</source>
             <translation>Todas</translation>
         </message>
+        <message>
+            <source>Suggest commands while typing</source>
+            <translation>Sugerir comandos al escribir</translation>
+        </message>
+        <message>
+            <source>Shown in grey, mostly from commands used before. Tab or the right arrow takes the suggestion. New tabs follow this setting.</source>
+            <translation>Se muestran en gris, sobre todo a partir de comandos ya usados. Tab o la flecha derecha acepta la sugerencia. Las pestañas nuevas siguen este ajuste.</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardPage</name>

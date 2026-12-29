@@ -351,6 +351,14 @@
             <source>All of them</source>
             <translation>全部</translation>
         </message>
+        <message>
+            <source>Suggest commands while typing</source>
+            <translation>输入时建议命令</translation>
+        </message>
+        <message>
+            <source>Shown in grey, mostly from commands used before. Tab or the right arrow takes the suggestion. New tabs follow this setting.</source>
+            <translation>以灰色显示，大多来自以前用过的命令。按 Tab 或右箭头键采用建议。此设置对新标签页生效。</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardPage</name>

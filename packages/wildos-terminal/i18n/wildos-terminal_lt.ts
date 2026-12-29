@@ -355,6 +355,14 @@
             <source>All of them</source>
             <translation>Visos</translation>
         </message>
+        <message>
+            <source>Suggest commands while typing</source>
+            <translation>Siūlyti komandas rašant</translation>
+        </message>
+        <message>
+            <source>Shown in grey, mostly from commands used before. Tab or the right arrow takes the suggestion. New tabs follow this setting.</source>
+            <translation>Rodomos pilkai, daugiausia iš anksčiau naudotų komandų. Tab arba rodyklė dešinėn priima pasiūlymą. Nustatymas galioja naujiems skirtukams.</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardPage</name>

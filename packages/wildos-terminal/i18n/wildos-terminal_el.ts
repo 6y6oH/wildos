@@ -353,6 +353,14 @@
             <source>All of them</source>
             <translation>Όλες</translation>
         </message>
+        <message>
+            <source>Suggest commands while typing</source>
+            <translation>Πρόταση εντολών κατά την πληκτρολόγηση</translation>
+        </message>
+        <message>
+            <source>Shown in grey, mostly from commands used before. Tab or the right arrow takes the suggestion. New tabs follow this setting.</source>
+            <translation>Εμφανίζονται με γκρι, κυρίως από εντολές που έχουν ήδη χρησιμοποιηθεί. Το Tab ή το δεξί βέλος δέχεται την πρόταση. Η ρύθμιση ισχύει για τις νέες καρτέλες.</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardPage</name>

@@ -353,6 +353,14 @@
             <source>All of them</source>
             <translation>Alle</translation>
         </message>
+        <message>
+            <source>Suggest commands while typing</source>
+            <translation>Befehle beim Tippen vorschlagen</translation>
+        </message>
+        <message>
+            <source>Shown in grey, mostly from commands used before. Tab or the right arrow takes the suggestion. New tabs follow this setting.</source>
+            <translation>Erscheinen in Grau, meist aus bereits verwendeten Befehlen. Tab oder die Pfeiltaste nach rechts übernimmt den Vorschlag. Die Einstellung gilt für neue Registerkarten.</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardPage</name>

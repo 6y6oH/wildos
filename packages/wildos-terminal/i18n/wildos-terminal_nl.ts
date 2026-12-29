@@ -353,6 +353,14 @@
             <source>All of them</source>
             <translation>Alles</translation>
         </message>
+        <message>
+            <source>Suggest commands while typing</source>
+            <translation>Opdrachten voorstellen tijdens het typen</translation>
+        </message>
+        <message>
+            <source>Shown in grey, mostly from commands used before. Tab or the right arrow takes the suggestion. New tabs follow this setting.</source>
+            <translation>Verschijnen in grijs, meestal uit eerder gebruikte opdrachten. Tab of de pijl naar rechts neemt het voorstel over. Nieuwe tabbladen volgen deze instelling.</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardPage</name>

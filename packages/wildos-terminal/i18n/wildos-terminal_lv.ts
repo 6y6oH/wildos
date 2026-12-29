@@ -355,6 +355,14 @@
             <source>All of them</source>
             <translation>Visas</translation>
         </message>
+        <message>
+            <source>Suggest commands while typing</source>
+            <translation>Ieteikt komandas rakstīšanas laikā</translation>
+        </message>
+        <message>
+            <source>Shown in grey, mostly from commands used before. Tab or the right arrow takes the suggestion. New tabs follow this setting.</source>
+            <translation>Tiek rādītas pelēkas, galvenokārt no iepriekš lietotām komandām. Tab vai labā bultiņa pieņem ieteikumu. Iestatījums attiecas uz jaunām cilnēm.</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardPage</name>

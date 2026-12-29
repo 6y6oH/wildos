@@ -9,6 +9,15 @@ if [ -f ~/.bashrc ]; then
     . ~/.bashrc
 fi
 
+# Commands predicted in grey while typing (src/predict.c). It works inside
+# bash's own line editor, so it is only loaded into the bash version it was
+# tested with, and not beside ble.sh, which replaces that editor.
+if [[ $- == *i* && -n ${WILDOS_TERMINAL_PREDICT-} && -z ${BLE_VERSION-} && ${BASH_VERSINFO[0]}.${BASH_VERSINFO[1]} == 5.2 ]]; then
+    enable -f "${WILDOS_TERMINAL_PREDICT_SO:-/usr/lib/wildos-terminal/predict.so}" predict 2>/dev/null &&
+        predict "${WILDOS_TERMINAL_PREDICT_LIST:-/usr/share/wildos-terminal/common-commands}" "$WILDOS_TERMINAL_PREDICT"
+fi
+unset WILDOS_TERMINAL_PREDICT WILDOS_TERMINAL_PREDICT_SO WILDOS_TERMINAL_PREDICT_LIST
+
 if [[ $- == *i* && -n ${WILDOS_TERMINAL_EDIT_FILE-} ]]; then
     # Prints how many columns a piece of the line takes on screen. Plain
     # ASCII is one column a character; anything else asks wc, which knows

@@ -42,6 +42,7 @@ class Config : public QObject
     Q_PROPERTY(bool ctrlCopyPaste READ ctrlCopyPaste WRITE setCtrlCopyPaste NOTIFY changed)
     Q_PROPERTY(bool warnMultilinePaste READ warnMultilinePaste WRITE setWarnMultilinePaste NOTIFY changed)
     Q_PROPERTY(bool confirmCloseTabs READ confirmCloseTabs WRITE setConfirmCloseTabs NOTIFY changed)
+    Q_PROPERTY(bool predictCommands READ predictCommands WRITE setPredictCommands NOTIFY changed)
     Q_PROPERTY(int scrollback READ scrollback WRITE setScrollback NOTIFY changed)
 
     Q_PROPERTY(QVariantList profiles READ profiles NOTIFY profilesChanged)
@@ -77,6 +78,7 @@ public:
     bool ctrlCopyPaste() const { return m_ctrlCopyPaste; }
     bool warnMultilinePaste() const { return m_warnMultilinePaste; }
     bool confirmCloseTabs() const { return m_confirmCloseTabs; }
+    bool predictCommands() const { return m_predictCommands; }
     int scrollback() const { return m_scrollback; }
 
     void setScheme(const QString &v);
@@ -99,6 +101,7 @@ public:
     void setCtrlCopyPaste(bool v);
     void setWarnMultilinePaste(bool v);
     void setConfirmCloseTabs(bool v);
+    void setPredictCommands(bool v);
     void setScrollback(int v);
 
     QVariantList profiles() const { return m_profiles; }
@@ -164,6 +167,7 @@ private:
     bool m_ctrlCopyPaste = true;
     bool m_warnMultilinePaste = true;
     bool m_confirmCloseTabs = true;
+    bool m_predictCommands = true;
     int m_scrollback = 10000;
     QVariantList m_profiles;
     QColor m_accent;

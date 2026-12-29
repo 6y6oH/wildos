@@ -353,6 +353,14 @@
             <source>All of them</source>
             <translation>Kaikki</translation>
         </message>
+        <message>
+            <source>Suggest commands while typing</source>
+            <translation>Ehdota komentoja kirjoitettaessa</translation>
+        </message>
+        <message>
+            <source>Shown in grey, mostly from commands used before. Tab or the right arrow takes the suggestion. New tabs follow this setting.</source>
+            <translation>Näkyvät harmaina, enimmäkseen aiemmin käytetyistä komennoista. Sarkain tai oikea nuoli hyväksyy ehdotuksen. Asetus koskee uusia välilehtiä.</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardPage</name>

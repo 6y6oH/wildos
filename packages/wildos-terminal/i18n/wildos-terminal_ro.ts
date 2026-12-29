@@ -355,6 +355,14 @@
             <source>All of them</source>
             <translation>Toate</translation>
         </message>
+        <message>
+            <source>Suggest commands while typing</source>
+            <translation>Sugerează comenzi în timpul tastării</translation>
+        </message>
+        <message>
+            <source>Shown in grey, mostly from commands used before. Tab or the right arrow takes the suggestion. New tabs follow this setting.</source>
+            <translation>Apar cu gri, mai ales din comenzile folosite anterior. Tab sau săgeata dreapta acceptă sugestia. Filele noi urmează această setare.</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardPage</name>

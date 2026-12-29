@@ -353,6 +353,14 @@
             <source>All of them</source>
             <translation>அனைத்தும்</translation>
         </message>
+        <message>
+            <source>Suggest commands while typing</source>
+            <translation>தட்டச்சு செய்யும்போது கட்டளைகளைப் பரிந்துரை</translation>
+        </message>
+        <message>
+            <source>Shown in grey, mostly from commands used before. Tab or the right arrow takes the suggestion. New tabs follow this setting.</source>
+            <translation>சாம்பல் நிறத்தில், பெரும்பாலும் முன்பு பயன்படுத்திய கட்டளைகளிலிருந்து காட்டப்படும். Tab அல்லது வலது அம்புக்குறி பரிந்துரையை ஏற்கும். புதிய தாவல்கள் இந்த அமைப்பைப் பின்பற்றும்.</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardPage</name>

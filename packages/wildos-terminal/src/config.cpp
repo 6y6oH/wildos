@@ -136,6 +136,7 @@ void Config::read()
     m_ctrlCopyPaste = g.readEntry("CtrlCopyPaste", true);
     m_warnMultilinePaste = g.readEntry("WarnMultilinePaste", true);
     m_confirmCloseTabs = g.readEntry("ConfirmCloseTabs", true);
+    m_predictCommands = g.readEntry("PredictCommands", true);
     m_scrollback = g.readEntry("Scrollback", 10000);
     Q_EMIT changed();
 }
@@ -170,6 +171,7 @@ WILDOS_SETTER(bool, m_pasteOnRightClick, setPasteOnRightClick, "PasteOnRightClic
 WILDOS_SETTER(bool, m_ctrlCopyPaste, setCtrlCopyPaste, "CtrlCopyPaste")
 WILDOS_SETTER(bool, m_warnMultilinePaste, setWarnMultilinePaste, "WarnMultilinePaste")
 WILDOS_SETTER(bool, m_confirmCloseTabs, setConfirmCloseTabs, "ConfirmCloseTabs")
+WILDOS_SETTER(bool, m_predictCommands, setPredictCommands, "PredictCommands")
 WILDOS_SETTER(int, m_scrollback, setScrollback, "Scrollback")
 #undef WILDOS_SETTER
 

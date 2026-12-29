@@ -353,6 +353,14 @@
             <source>All of them</source>
             <translation>সবগুলো</translation>
         </message>
+        <message>
+            <source>Suggest commands while typing</source>
+            <translation>টাইপ করার সময় কমান্ডের পরামর্শ দিন</translation>
+        </message>
+        <message>
+            <source>Shown in grey, mostly from commands used before. Tab or the right arrow takes the suggestion. New tabs follow this setting.</source>
+            <translation>ধূসর রঙে দেখানো হয়, বেশিরভাগই আগে ব্যবহৃত কমান্ড থেকে। Tab বা ডান তীর চাপলে পরামর্শটি নেওয়া হয়। নতুন ট্যাব এই সেটিং মেনে চলে।</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardPage</name>

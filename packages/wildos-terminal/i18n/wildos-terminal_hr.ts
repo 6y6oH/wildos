@@ -355,6 +355,14 @@
             <source>All of them</source>
             <translation>Svi</translation>
         </message>
+        <message>
+            <source>Suggest commands while typing</source>
+            <translation>Predlaži naredbe tijekom tipkanja</translation>
+        </message>
+        <message>
+            <source>Shown in grey, mostly from commands used before. Tab or the right arrow takes the suggestion. New tabs follow this setting.</source>
+            <translation>Prikazuju se sivo, uglavnom iz prije korištenih naredbi. Tab ili strelica udesno prihvaća prijedlog. Postavka vrijedi za nove kartice.</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardPage</name>

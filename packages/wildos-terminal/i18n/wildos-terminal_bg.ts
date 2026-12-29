@@ -353,6 +353,14 @@
             <source>All of them</source>
             <translation>Всички</translation>
         </message>
+        <message>
+            <source>Suggest commands while typing</source>
+            <translation>Предлагане на команди при писане</translation>
+        </message>
+        <message>
+            <source>Shown in grey, mostly from commands used before. Tab or the right arrow takes the suggestion. New tabs follow this setting.</source>
+            <translation>Показват се в сиво, предимно от използвани преди команди. Tab или стрелка надясно приема предложението. Новите раздели следват тази настройка.</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardPage</name>

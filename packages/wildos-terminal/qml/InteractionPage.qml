@@ -68,6 +68,14 @@ PageScroll {
                 width: parent.width
 
                 ToggleRow {
+                    iconName: "keyboard"
+                    title: qsTr("Suggest commands while typing")
+                    description: qsTr("Shown in grey, mostly from commands used before. Tab or the right arrow takes the suggestion. New tabs follow this setting.")
+                    value: Config.predictCommands
+                    onSwitched: v => Config.predictCommands = v
+                }
+
+                ToggleRow {
                     iconName: "close"
                     title: qsTr("Ask before closing a window with several tabs")
                     value: Config.confirmCloseTabs

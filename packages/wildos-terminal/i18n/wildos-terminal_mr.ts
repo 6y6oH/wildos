@@ -353,6 +353,14 @@
             <source>All of them</source>
             <translation>सर्व</translation>
         </message>
+        <message>
+            <source>Suggest commands while typing</source>
+            <translation>टाइप करताना कमांड सुचवा</translation>
+        </message>
+        <message>
+            <source>Shown in grey, mostly from commands used before. Tab or the right arrow takes the suggestion. New tabs follow this setting.</source>
+            <translation>राखाडी रंगात दिसतात, बहुतेक आधी वापरलेल्या कमांडमधून. Tab किंवा उजवा बाण सूचना स्वीकारतो. नवीन टॅब ही सेटिंग पाळतात.</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardPage</name>

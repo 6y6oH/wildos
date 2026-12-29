@@ -351,6 +351,14 @@
             <source>All of them</source>
             <translation>ทั้งหมด</translation>
         </message>
+        <message>
+            <source>Suggest commands while typing</source>
+            <translation>แนะนำคำสั่งขณะพิมพ์</translation>
+        </message>
+        <message>
+            <source>Shown in grey, mostly from commands used before. Tab or the right arrow takes the suggestion. New tabs follow this setting.</source>
+            <translation>แสดงเป็นสีเทา ส่วนใหญ่มาจากคำสั่งที่เคยใช้ กด Tab หรือลูกศรขวาเพื่อรับคำแนะนำ แท็บใหม่จะใช้การตั้งค่านี้</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardPage</name>

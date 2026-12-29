@@ -353,6 +353,14 @@
             <source>All of them</source>
             <translation>Kõik</translation>
         </message>
+        <message>
+            <source>Suggest commands while typing</source>
+            <translation>Soovita tippimise ajal käske</translation>
+        </message>
+        <message>
+            <source>Shown in grey, mostly from commands used before. Tab or the right arrow takes the suggestion. New tabs follow this setting.</source>
+            <translation>Kuvatakse hallilt, enamasti varem kasutatud käskude põhjal. Tab või paremnool võtab soovituse vastu. Seade kehtib uutele vahekaartidele.</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardPage</name>

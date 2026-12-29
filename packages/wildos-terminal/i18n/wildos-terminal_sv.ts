@@ -353,6 +353,14 @@
             <source>All of them</source>
             <translation>Alla</translation>
         </message>
+        <message>
+            <source>Suggest commands while typing</source>
+            <translation>Föreslå kommandon när du skriver</translation>
+        </message>
+        <message>
+            <source>Shown in grey, mostly from commands used before. Tab or the right arrow takes the suggestion. New tabs follow this setting.</source>
+            <translation>Visas i grått, mest från tidigare använda kommandon. Tabb eller högerpil godtar förslaget. Nya flikar följer den här inställningen.</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardPage</name>

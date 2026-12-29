@@ -355,6 +355,14 @@
             <source>All of them</source>
             <translation>Wszystkie</translation>
         </message>
+        <message>
+            <source>Suggest commands while typing</source>
+            <translation>Podpowiadaj polecenia podczas pisania</translation>
+        </message>
+        <message>
+            <source>Shown in grey, mostly from commands used before. Tab or the right arrow takes the suggestion. New tabs follow this setting.</source>
+            <translation>Wyświetlane na szaro, głównie z wcześniej używanych poleceń. Tab lub strzałka w prawo przyjmuje podpowiedź. Ustawienie dotyczy nowych kart.</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardPage</name>

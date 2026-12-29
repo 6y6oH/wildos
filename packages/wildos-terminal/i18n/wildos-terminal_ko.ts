@@ -351,6 +351,14 @@
             <source>All of them</source>
             <translation>모두</translation>
         </message>
+        <message>
+            <source>Suggest commands while typing</source>
+            <translation>입력하는 동안 명령 제안</translation>
+        </message>
+        <message>
+            <source>Shown in grey, mostly from commands used before. Tab or the right arrow takes the suggestion. New tabs follow this setting.</source>
+            <translation>주로 이전에 사용한 명령에서 가져와 회색으로 표시됩니다. Tab 또는 오른쪽 화살표를 누르면 제안이 입력됩니다. 새 탭부터 적용됩니다.</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardPage</name>

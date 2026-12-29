@@ -353,6 +353,14 @@
             <source>All of them</source>
             <translation>Totes</translation>
         </message>
+        <message>
+            <source>Suggest commands while typing</source>
+            <translation>Suggereix ordres mentre s'escriu</translation>
+        </message>
+        <message>
+            <source>Shown in grey, mostly from commands used before. Tab or the right arrow takes the suggestion. New tabs follow this setting.</source>
+            <translation>Es mostren en gris, sobretot a partir d'ordres ja utilitzades. Tab o la fletxa dreta accepta el suggeriment. Les pestanyes noves segueixen aquesta opció.</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardPage</name>

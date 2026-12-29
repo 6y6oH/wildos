@@ -351,6 +351,14 @@
             <source>All of them</source>
             <translation>Semuanya</translation>
         </message>
+        <message>
+            <source>Suggest commands while typing</source>
+            <translation>Cadangkan perintah semasa menaip</translation>
+        </message>
+        <message>
+            <source>Shown in grey, mostly from commands used before. Tab or the right arrow takes the suggestion. New tabs follow this setting.</source>
+            <translation>Ditunjukkan dalam warna kelabu, kebanyakannya daripada perintah yang pernah digunakan. Tab atau anak panah kanan menerima cadangan. Tab baharu mengikut tetapan ini.</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardPage</name>

@@ -355,6 +355,14 @@
             <source>All of them</source>
             <translation>Všechny</translation>
         </message>
+        <message>
+            <source>Suggest commands while typing</source>
+            <translation>Navrhovat příkazy při psaní</translation>
+        </message>
+        <message>
+            <source>Shown in grey, mostly from commands used before. Tab or the right arrow takes the suggestion. New tabs follow this setting.</source>
+            <translation>Zobrazují se šedě, většinou z dříve použitých příkazů. Návrh přijmete klávesou Tab nebo šipkou doprava. Nastavení platí pro nové karty.</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardPage</name>

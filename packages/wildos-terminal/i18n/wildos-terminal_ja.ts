@@ -351,6 +351,14 @@
             <source>All of them</source>
             <translation>すべて</translation>
         </message>
+        <message>
+            <source>Suggest commands while typing</source>
+            <translation>入力中にコマンドの候補を表示する</translation>
+        </message>
+        <message>
+            <source>Shown in grey, mostly from commands used before. Tab or the right arrow takes the suggestion. New tabs follow this setting.</source>
+            <translation>主に以前使ったコマンドから、灰色で表示されます。Tab キーまたは右矢印キーで候補を確定します。新しいタブから適用されます。</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardPage</name>

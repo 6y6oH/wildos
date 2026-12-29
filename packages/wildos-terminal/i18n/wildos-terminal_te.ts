@@ -353,6 +353,14 @@
             <source>All of them</source>
             <translation>అన్నీ</translation>
         </message>
+        <message>
+            <source>Suggest commands while typing</source>
+            <translation>టైప్ చేస్తున్నప్పుడు ఆదేశాలను సూచించు</translation>
+        </message>
+        <message>
+            <source>Shown in grey, mostly from commands used before. Tab or the right arrow takes the suggestion. New tabs follow this setting.</source>
+            <translation>బూడిద రంగులో, ఎక్కువగా ముందు వాడిన ఆదేశాల నుండి కనిపిస్తాయి. Tab లేదా కుడి బాణం సూచనను స్వీకరిస్తుంది. కొత్త ట్యాబ్‌లు ఈ సెట్టింగ్‌ను అనుసరిస్తాయి.</translation>
+        </message>
     </context>
     <context>
         <name>KeyboardPage</name>
