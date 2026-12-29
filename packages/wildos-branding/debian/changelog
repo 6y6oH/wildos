@@ -1,3 +1,11 @@
+wildos-branding (0.1.348) trixie; urgency=medium
+
+  * Where a graphics card doesn't offer the screen's own size while the PC
+    starts, the largest size it does have is asked for, so the start-up and
+    shutdown screens are no longer drawn at 1024x768 and blown up.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 16:45:00 +0000
+
 wildos-branding (0.1.347) trixie; urgency=medium
 
   * Starting up looks the same with an encrypted disk or without: the W

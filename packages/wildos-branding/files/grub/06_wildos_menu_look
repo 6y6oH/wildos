@@ -92,12 +92,24 @@ fi
 # keeping the firmware's when the firmware doesn't offer it. Once asked for,
 # that mode is what efi-framebuffer shows at the next start, so the menu
 # written last time decides too while the screen is the same one.
+#
+# Not every card offers the screen's own mode: that RTX 3090 refuses
+# 3840x1080 but has 1920x1080. Keeping 1024x768 then left the boot and
+# shutdown screens coarse as well as stretched, so the largest usual modes no
+# taller than the screen come next, and the firmware's only after them.
 fw=/sys/bus/platform/devices/efi-framebuffer.0
+payload_modes() {
+    list=$native
+    for m in 2560x1440 1920x1200 1920x1080 1600x900 1280x720; do
+        [ "$m" != "$native" ] && [ "${m%x*}" -le "${native%x*}" ] && [ "${m#*x}" -le "${native#*x}" ] && list="$list,$m"
+    done
+    echo "$list,keep"
+}
 if [ -n "$kept" ]; then
-    grep -m 1 -x 'set wildos_gfxpayload=[0-9]*x[0-9]*,keep' /boot/grub/grub.cfg 2>/dev/null &&
+    grep -m 1 -x 'set wildos_gfxpayload=[0-9][0-9x,]*,keep' /boot/grub/grub.cfg 2>/dev/null &&
         echo "export wildos_gfxpayload"
-elif [ -n "$native" ] && grep -qx "set wildos_gfxpayload=$native,keep" /boot/grub/grub.cfg 2>/dev/null; then
-    echo "set wildos_gfxpayload=$native,keep"
+elif [ -n "$native" ] && grep -q "^set wildos_gfxpayload=$native,.*keep\$" /boot/grub/grub.cfg 2>/dev/null; then
+    echo "set wildos_gfxpayload=$(payload_modes)"
     echo "export wildos_gfxpayload"
 elif [ -n "$native" ] && [ -r "$fw/width" ] && [ -r "$fw/height" ]; then
     fw_w=$(cat "$fw/width")
@@ -107,7 +119,7 @@ elif [ -n "$native" ] && [ -r "$fw/width" ] && [ -r "$fw/height" ]; then
     if [ "$fw_h" -gt 0 ] && [ "$h" -gt 0 ]; then
         off=$(( (fw_w * h * 100) / (w * fw_h) ))
         if [ "$off" -lt 98 ] || [ "$off" -gt 102 ]; then
-            echo "set wildos_gfxpayload=$native,keep"
+            echo "set wildos_gfxpayload=$(payload_modes)"
             echo "export wildos_gfxpayload"
         fi
     fi
