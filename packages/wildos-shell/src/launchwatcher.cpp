@@ -31,9 +31,10 @@ constexpr qint64 longestMs = 65000;
 struct DesktopEntry {
     QString name;
     QString icon;
+    bool quiet = false;
 };
 
-// Name and Icon from the [Desktop Entry] group. Only these two keys are
+// Name, Icon and StartupNotify from the [Desktop Entry] group. Only these are
 // needed, so this does without KConfig.
 DesktopEntry readDesktopEntry(const QString &desktopId)
 {
@@ -71,6 +72,8 @@ DesktopEntry readDesktopEntry(const QString &desktopId)
             localName = value;
         } else if (key == QLatin1String("Icon")) {
             entry.icon = value;
+        } else if (key == QLatin1String("StartupNotify")) {
+            entry.quiet = value == QLatin1String("false");
         }
     }
     if (!localName.isEmpty()) {
@@ -112,7 +115,18 @@ QString LaunchWatcher::iconOf(const QString &desktopId)
     return readDesktopEntry(desktopId).icon;
 }
 
+bool LaunchWatcher::startsQuietly(const QString &key)
+{
+    const QString id = idOf(key);
+    return !id.isEmpty() && readDesktopEntry(id).quiet;
+}
+
 QString LaunchWatcher::normalise(const QString &key)
+{
+    return idOf(key).toLower();
+}
+
+QString LaunchWatcher::idOf(const QString &key)
 {
     QString id = key;
     if (id.contains(QLatin1Char(':'))) {
@@ -123,7 +137,7 @@ QString LaunchWatcher::normalise(const QString &key)
     if (id.endsWith(QLatin1String(".desktop"))) {
         id.chop(8);
     }
-    return id.toLower();
+    return id;
 }
 
 QVariantList LaunchWatcher::launches() const

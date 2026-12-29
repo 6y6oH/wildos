@@ -41,6 +41,11 @@ public:
     // or without ".desktop"), or with this launcher URL.
     Q_INVOKABLE bool isStarting(const QString &key) const;
 
+    // Whether the app says it has no start to show (StartupNotify=false), as
+    // Capture, which would have the starting card in its picture. The same
+    // key, or any launcher URL, in the case the file has.
+    Q_INVOKABLE static bool startsQuietly(const QString &key);
+
     // The icon in an app's desktop entry.
     static QString iconOf(const QString &desktopId);
 
@@ -65,6 +70,7 @@ private:
     void expire();
     void scheduleExpiry();
     void loadState();
+    static QString idOf(const QString &key);
     static QString normalise(const QString &key);
 
     QHash<QString, Entry> m_entries;

@@ -102,6 +102,9 @@ Item {
     readonly property bool starting: isStartup || awaitingWindow || daemonStarting
 
     function startWaiting(): void {
+        if (tasksRoot.startsQuietly(launchKeys)) {
+            return;
+        }
         childCountAtLaunch = childCount;
         awaitingWindow = true;
         awaitingTimer.restart();

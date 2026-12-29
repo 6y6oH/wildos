@@ -157,6 +157,9 @@ PlasmoidItem {
         });
         launches = next;
         launchExpiry.restart();
+        if (startsQuietly(keys)) {
+            return;
+        }
         keys.forEach(key => {
             if (key) {
                 launchBegan(key);
@@ -380,11 +383,17 @@ PlasmoidItem {
     property var lastOpened: ({})
     readonly property int longestLaunch: 65000
 
+    // Capture and others that say they have no start to show get no line,
+    // glow or card for one.
+    function startsQuietly(keys: var): bool {
+        return launchWatcher !== null && keys.some(key => key && launchWatcher.startsQuietly(key));
+    }
+
     // Returns when the launch began, noting it if it is new.
     function launchBegan(key: string): double {
         const id = desktopIdOf(key);
         const now = Date.now();
-        if (id.length === 0) {
+        if (id.length === 0 || startsQuietly([key])) {
             return now;
         }
         if (launchStarts[id] !== undefined && now - launchStarts[id] < longestLaunch) {

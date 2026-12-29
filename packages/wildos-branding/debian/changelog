@@ -1,3 +1,10 @@
+wildos-branding (0.1.351) trixie; urgency=medium
+
+  * No "Starting Capture" by the taskbar, which ended up in screenshots
+    (#743).
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 19:20:00 +0000
+
 wildos-branding (0.1.350) trixie; urgency=medium
 
   * The number of notifications beside the clock is smaller again, close to
