@@ -14,6 +14,7 @@ T.Button {
     implicitWidth: row.implicitWidth + 16
     implicitHeight: 30
     padding: 0
+    transform: UI.Press { pressed: control.pressed }
     hoverEnabled: true
     focusPolicy: Qt.TabFocus
     enabled: Recorder.hasMicrophone
@@ -55,12 +56,22 @@ T.Button {
                 color: UI.Style.inkMuted
             }
             VoiceIcon {
+                id: arrow
                 visible: control.canPick
                 anchors.verticalCenter: parent.verticalCenter
                 name: "chevron-down"
                 size: 10
                 strokeWidth: 2.4
                 color: UI.Style.inkSubtle
+                transform: Scale {
+                    origin.y: arrow.height / 2
+                    yScale: 1 - 2 * flip.value
+                }
+                UI.Spring {
+                    id: flip
+                    motion: UI.Style.springArrow
+                    to: menu.visible ? 1 : 0
+                }
             }
         }
     }

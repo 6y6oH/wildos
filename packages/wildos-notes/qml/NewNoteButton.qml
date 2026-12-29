@@ -10,6 +10,7 @@ T.Button {
     implicitWidth: row.implicitWidth + 32
     implicitHeight: 32
     padding: 0
+    transform: UI.Press { pressed: control.pressed }
     focusPolicy: Qt.StrongFocus
     hoverEnabled: true
     text: qsTr("New note")

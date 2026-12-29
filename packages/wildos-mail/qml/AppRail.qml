@@ -77,14 +77,11 @@ Rectangle {
                     targetRadius: item.radius - 4
                 }
 
-                Rectangle {
-                    visible: item.active
-                    x: 0
+                UI.SelectionPill {
                     y: 10
-                    width: 3
-                    height: 32
-                    radius: 2
-                    color: UI.Style.accent
+                    current: item.active
+                    length: 32
+                    group: "rail"
                 }
                 Column {
                     anchors.centerIn: parent

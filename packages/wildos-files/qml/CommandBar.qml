@@ -248,6 +248,7 @@ Item {
             anchors.verticalCenter: parent.verticalCenter
             width: chipRow.implicitWidth + 22
             height: 30
+            transform: UI.Press { pressed: chip.pressed }
             hoverEnabled: true
             focusPolicy: Qt.StrongFocus
             Accessible.role: Accessible.Button

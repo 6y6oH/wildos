@@ -924,6 +924,7 @@ Rectangle {
                             enabled: pane.fromChoices.length > 1
                             activeFocusOnTab: enabled
                             cursorShape: enabled ? Qt.PointingHandCursor : Qt.ArrowCursor
+                            transform: UI.Press { pressed: fromArea.pressed }
                             Accessible.role: Accessible.ComboBox
                             Accessible.name: qsTr("From, %1").arg(fromLabel.text)
                             onClicked: fromMenu.popup(fromArea, 0, fromArea.height)
@@ -1105,6 +1106,7 @@ Rectangle {
                 property UI.Menu menu: null
                 implicitHeight: 30
                 implicitWidth: Math.max(48, selectRow.implicitWidth + 18)
+                transform: UI.Press { pressed: select.pressed }
                 hoverEnabled: true
                 focusPolicy: Qt.TabFocus
                 Accessible.role: Accessible.ComboBox
@@ -1135,10 +1137,20 @@ Rectangle {
                             elide: Text.ElideRight
                         }
                         MailIcon {
+                            id: arrow
                             anchors.verticalCenter: parent.verticalCenter
                             name: "chevron-down"
                             size: 11
                             color: UI.Style.inkMuted
+                            transform: Scale {
+                                origin.y: arrow.height / 2
+                                yScale: 1 - 2 * flip.value
+                            }
+                            UI.Spring {
+                                id: flip
+                                motion: UI.Style.springArrow
+                                to: select.menu && select.menu.visible ? 1 : 0
+                            }
                         }
                     }
                 }

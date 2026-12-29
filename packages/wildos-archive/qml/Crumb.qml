@@ -15,6 +15,7 @@ Rectangle {
     implicitWidth: row.implicitWidth + 8
     implicitHeight: 26
     radius: 6
+    transform: UI.Press { pressed: mouse.pressed }
     color: mouse.containsMouse && !crumb.current ? ArchiveStyle.rowHover : "transparent"
 
     Row {

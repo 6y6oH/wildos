@@ -370,6 +370,7 @@ Item {
                 visible: !stage.pip
                 Layout.rightMargin: 4
                 implicitWidth: speedLabel.implicitWidth + 18
+                transform: UI.Press { pressed: speedMouse.pressed }
                 implicitHeight: 26
                 radius: UI.Style.radiusXs
                 color: speedMouse.pressed ? VideosStyle.overPicturePressed : speedMouse.containsMouse ? Qt.rgba(1, 1, 1, 0.18) : VideosStyle.overPictureChip
