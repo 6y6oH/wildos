@@ -120,7 +120,7 @@ PlasmoidItem {
     // buttons run down it, so this is their height and the room is the
     // widget's height.
     readonly property int buttonWidth: {
-        const room = Style.vertical ? height : width;
+        const room = (Style.vertical ? height : width) - Style.lead;
         if (buttonCount === 0 || room <= 0 || room >= rowWidth(Style.button) - 2) {
             return Style.button;
         }
@@ -128,16 +128,23 @@ PlasmoidItem {
         return Math.max(Style.buttonNarrow, Math.min(Style.button, fit));
     }
 
+    // For the panel, which ends the pill a set gap from the outer buttons and
+    // says when the only one has the pill to itself.
+    readonly property real barBefore: Style.lead
+    readonly property real barAfter: (Style.vertical ? height - taskRow.height : width - taskRow.width) - Style.lead
+    readonly property int barButtons: buttonCount
+    property bool barAlone: false
+
     // A rail's panel lays widgets out top to bottom, so the column asks for
     // its height the way the row asks for its width, and fills the rail's
     // width as the row fills the bar's height.
     Layout.fillWidth: Style.vertical
     Layout.fillHeight: !Style.vertical
-    Layout.minimumWidth: Style.vertical ? Style.button : shouldShrinkToZero ? 1 : rowWidth(Style.buttonNarrow)
-    Layout.preferredWidth: Style.vertical ? -1 : shouldShrinkToZero ? 1 : rowWidth(Style.button)
+    Layout.minimumWidth: Style.vertical ? Style.across : shouldShrinkToZero ? 1 : Style.lead + rowWidth(Style.buttonNarrow)
+    Layout.preferredWidth: Style.vertical ? -1 : shouldShrinkToZero ? 1 : Style.lead + rowWidth(Style.button)
     Layout.maximumWidth: Style.vertical ? Infinity : Layout.preferredWidth
-    Layout.minimumHeight: Style.vertical ? (shouldShrinkToZero ? 1 : rowWidth(Style.buttonNarrow)) : Style.button
-    Layout.preferredHeight: Style.vertical ? (shouldShrinkToZero ? 1 : rowWidth(Style.button)) : -1
+    Layout.minimumHeight: Style.vertical ? (shouldShrinkToZero ? 1 : Style.lead + rowWidth(Style.buttonNarrow)) : Style.across
+    Layout.preferredHeight: Style.vertical ? (shouldShrinkToZero ? 1 : Style.lead + rowWidth(Style.button)) : -1
     Layout.maximumHeight: Style.vertical ? Layout.preferredHeight : Infinity
 
     function noteLaunch(keys: var): void {
@@ -729,7 +736,7 @@ PlasmoidItem {
             const task = taskRepeater.itemAt(i) as Task;
             if (task && !task.model.IsLauncher && !task.model.IsStartup) {
                 tasksModel.requestPublishDelegateGeometry(tasksModel.makeModelIndex(task.index),
-                    backend.globalRect(task), task);
+                    backend.globalRect(Style.spaced ? task.shape : task), task);
             }
         }
     }
@@ -847,12 +854,12 @@ PlasmoidItem {
     // A row along the bar, or a column down a rail on the left or right.
     Grid {
         id: taskRow
-        x: Style.vertical ? Math.round((parent.width - width) / 2) : 0
-        y: Style.vertical ? 0 : Math.round((parent.height - height) / 2)
+        x: Style.vertical ? Math.round((parent.width - width) / 2) : Style.lead
+        y: Style.vertical ? Style.lead : Math.round((parent.height - height) / 2)
         rows: Style.vertical ? -1 : 1
         columns: Style.vertical ? 1 : -1
-        height: Style.vertical ? implicitHeight : Style.button
-        width: Style.vertical ? Style.button : implicitWidth
+        height: Style.vertical ? implicitHeight : Style.across
+        width: Style.vertical ? Style.across : implicitWidth
         spacing: Style.gap
 
         move: Transition {

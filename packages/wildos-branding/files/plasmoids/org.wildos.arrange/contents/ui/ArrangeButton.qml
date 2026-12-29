@@ -18,12 +18,16 @@ MouseArea {
 
     readonly property real s: WildOS.TaskbarStyle.scale
     readonly property bool vertical: WildOS.TaskbarStyle.vertical
-    readonly property int box: Math.round(32 * s)
+    // Floating, a cell of the tray's, less the room the panel leaves.
+    readonly property int box: WildOS.TaskbarStyle.spaced ? WildOS.TaskbarStyle.trayCell - WildOS.TaskbarStyle.widgetSpacing : Math.round(32 * s)
+    readonly property int tall: WildOS.TaskbarStyle.spaced ? WildOS.TaskbarStyle.highlightHeight : Math.round(44 * s)
+    property alias barHighlight: highlight
+    property bool barAlone: false
 
     Layout.minimumWidth: visible ? (vertical ? 0 : box) : 0
     Layout.preferredWidth: vertical ? -1 : Layout.minimumWidth
     Layout.maximumWidth: vertical ? Number.POSITIVE_INFINITY : Layout.minimumWidth
-    Layout.minimumHeight: visible ? (vertical ? box : Math.round(44 * s)) : 0
+    Layout.minimumHeight: visible ? (vertical ? box : tall) : 0
     Layout.preferredHeight: vertical ? Layout.minimumHeight : -1
     Layout.maximumHeight: vertical ? Layout.minimumHeight : Number.POSITIVE_INFINITY
     visible: arrange.wanted
@@ -37,11 +41,13 @@ MouseArea {
     onPressed: wasExpanded = arrange.expanded
     onClicked: arrange.expanded = !wasExpanded
 
-    Rectangle {
-        anchors.centerIn: parent
-        width: Math.round((button.vertical ? 40 : 32) * button.s)
-        height: Math.round((button.vertical ? 32 : 40) * button.s)
-        radius: 8
+    WildOS.BarHighlight {
+        id: highlight
+        alone: button.barAlone
+        along: WildOS.TaskbarStyle.trayHighlight
+        dockedAlong: Math.round(32 * button.s)
+        dockedAcross: Math.round(40 * button.s)
+        dockedRadius: 8
         Behavior on color {
             enabled: button.containsMouse
             ColorAnimation { duration: UI.Style.hoverDuration }

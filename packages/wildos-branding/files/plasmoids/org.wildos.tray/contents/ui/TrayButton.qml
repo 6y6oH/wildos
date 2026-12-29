@@ -14,6 +14,8 @@ MouseArea {
     property string iconName
     property string glyph
     property bool checked: false
+    // The only button in its pill, which then lights up whole.
+    property bool alone: false
     readonly property bool showFocus: activeFocus && Nav.keyboard
     // The taskbar's size: 1 at Standard, the cell and icon in proportion.
     readonly property real s: WildOS.TaskbarStyle.scale
@@ -36,11 +38,13 @@ MouseArea {
     // On a rail the cell runs along the bar, so the hover shape turns with
     // it: as wide as the app icons' and 2 px short of the cell along the
     // bar, the same gap the icons keep.
-    Rectangle {
-        anchors.centerIn: parent
-        width: Math.round((WildOS.TaskbarStyle.vertical ? 40 : 30) * button.s)
-        height: Math.round((WildOS.TaskbarStyle.vertical ? 30 : 40) * button.s)
-        radius: UI.Style.radiusSm * button.s
+    WildOS.BarHighlight {
+        id: highlight
+        alone: button.alone
+        along: WildOS.TaskbarStyle.trayHighlight
+        dockedAlong: Math.round(30 * button.s)
+        dockedAcross: Math.round(40 * button.s)
+        dockedRadius: UI.Style.radiusSm * button.s
         color: button.pressed ? UI.Style.surfacePressed
             : button.checked ? UI.Style.surfaceSelected
             : button.containsMouse ? UI.Style.surfaceHover : UI.Style.surfaceHoverClear
@@ -50,7 +54,7 @@ MouseArea {
 
         UI.FocusRing {
             visible: button.showFocus
-            targetRadius: UI.Style.radiusSm
+            targetRadius: highlight.spaced ? highlight.radius : UI.Style.radiusSm
         }
     }
 

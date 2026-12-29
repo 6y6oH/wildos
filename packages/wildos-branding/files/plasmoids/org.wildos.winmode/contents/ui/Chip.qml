@@ -6,15 +6,13 @@ import org.wildos.shell as WildOS
 
 // The taskbar item from board 4.13: the window-with-shield mark that
 // Settings uses for Windows apps, its status dot, and two lines, "Windows
-// mode" and the state. A 40 px button with the taskbar's 8 px corners, 10 px in on the
-// left and 12 on the right. It sits at the left end of the bar in both
-// styles and carries its own gap from the screen edge, so the bar needs no
-// spacer before it: 8 px docked; 13 px floating, where its pill starts 5 px
-// in, so with the bar's own 12 px margin the pill sits 17 px from the left
-// edge, as the status pill does from the right, with 8 px inside. It takes no room at all
-// until Windows mode is set up or when it is turned off. On a rail at the
-// left or right the two lines are too wide for the bar, so it is the mark
-// alone in a 40 px square with its gap from the top of the screen, and the
+// mode" and the state. It sits at the left end of the bar in both styles and
+// carries its own gap from the screen edge, so the bar needs no spacer
+// before it. Docked it is a 40 px button with 8 px corners, 8 px in.
+// Floating, its pill is the button and starts 17 px in, as far as the status
+// pill is from the right. It takes no room at all until Windows mode is set
+// up or when it is turned off. On a rail at the left or right the two lines
+// are too wide for the bar, so it is the mark alone in a square, and the
 // state is left to its tooltip.
 MouseArea {
     id: chip
@@ -25,16 +23,30 @@ MouseArea {
     // two lines a little, as the clock's are.
     readonly property real s: WildOS.TaskbarStyle.scale
     readonly property real textScale: (11 + 0.03 * WildOS.TaskbarStyle.height) / (11 + 0.03 * 52)
-    readonly property int edge: Math.round((WildOS.TaskbarStyle.floating ? 13 : 8) * s)
+    readonly property bool spaced: WildOS.TaskbarStyle.spaced
+    // Set by the panel when no other button shares the pill, which is then
+    // the button: it lights up whole, with nothing drawn inside.
+    property alias barHighlight: button
+    property bool barAlone: false
+    readonly property bool whole: spaced && barAlone
+    // A larger floating bar has a wider gap inside its pill, and the pill
+    // stays 17 px from the screen's edge.
+    readonly property int edge: whole ? Math.max(13, 5 + WildOS.TaskbarStyle.pillGap) : spaced ? WildOS.TaskbarStyle.buttonLead
+        : Math.round((WildOS.TaskbarStyle.floating ? 13 : 8) * s)
+    // The words are 16 px from the pill's left end and 18 from its right.
+    readonly property int padLeft: whole ? Math.round(16 * s) - WildOS.TaskbarStyle.pillGap : Math.round(10 * s)
+    readonly property int padBoth: whole ? Math.round(34 * s) - 2 * WildOS.TaskbarStyle.pillGap : Math.round(22 * s)
+    readonly property real boxAlong: vertical ? boxAcross : (spaced ? Math.ceil(row.implicitWidth) : row.implicitWidth) + padBoth
+    readonly property int boxAcross: spaced ? WildOS.TaskbarStyle.highlightHeight : Math.round(40 * s)
     property bool wasExpanded: false
 
     readonly property bool vertical: WildOS.TaskbarStyle.vertical
-    readonly property real fullWidth: edge + button.width
-    readonly property real fullHeight: edge + button.height
-    Layout.minimumWidth: !winmode.shown ? 0 : vertical ? Math.round(40 * s) : fullWidth
+    readonly property real fullWidth: edge + boxAlong
+    readonly property real fullHeight: edge + boxAlong
+    Layout.minimumWidth: !winmode.shown ? 0 : vertical ? boxAcross : fullWidth
     Layout.preferredWidth: Layout.minimumWidth
     Layout.maximumWidth: Layout.minimumWidth
-    Layout.minimumHeight: !winmode.shown ? 0 : vertical ? fullHeight : Math.round(40 * s)
+    Layout.minimumHeight: !winmode.shown ? 0 : vertical ? fullHeight : boxAcross
     Layout.preferredHeight: vertical ? Layout.minimumHeight : -1
     Layout.maximumHeight: vertical ? Layout.minimumHeight : Number.POSITIVE_INFINITY
     // Plasma shows the compact representation itself whatever it says, so
@@ -100,25 +112,35 @@ MouseArea {
         minimumWidth: 220
     }
 
-    Rectangle {
-        id: button
+    Item {
+        id: box
         visible: chip.winmode.shown
         x: chip.vertical ? Math.round((chip.width - width) / 2) : chip.edge
         y: chip.vertical ? chip.edge : Math.round((chip.height - height) / 2)
-        width: chip.vertical ? height : row.implicitWidth + Math.round(22 * chip.s)
-        height: Math.round(40 * chip.s)
-        radius: UI.Style.radiusSm * chip.s
-        color: chip.pressed ? UI.Style.surfacePressed
-            : chip.winmode.expanded || chip.containsMouse ? UI.Style.tone(0.12) : UI.Style.tone(0.07)
-        border.width: 1
-        border.color: chip.winmode.expanded ? UI.Style.tone(0.10) : "transparent"
-        Behavior on color {
-            ColorAnimation { duration: UI.Style.hoverDuration }
+        width: chip.vertical ? chip.boxAcross : chip.boxAlong
+        height: chip.vertical ? chip.boxAlong : chip.boxAcross
+
+        // Docked, the item has a faint box of its own at rest. A floating
+        // pill is box enough.
+        WildOS.BarHighlight {
+            id: button
+            alone: chip.barAlone
+            along: chip.boxAlong
+            dockedAcross: chip.boxAcross
+            dockedRadius: UI.Style.radiusSm * chip.s
+            color: chip.pressed ? UI.Style.surfacePressed
+                : chip.spaced ? (chip.winmode.expanded ? UI.Style.surfaceSelected : chip.containsMouse ? UI.Style.surfaceHover : UI.Style.surfaceHoverClear)
+                : chip.winmode.expanded || chip.containsMouse ? UI.Style.tone(0.12) : UI.Style.tone(0.07)
+            border.width: chip.spaced ? 0 : 1
+            border.color: chip.winmode.expanded ? UI.Style.tone(0.10) : "transparent"
+            Behavior on color {
+                ColorAnimation { duration: UI.Style.hoverDuration }
+            }
         }
 
         RowLayout {
             id: row
-            x: chip.vertical ? Math.round((button.width - implicitWidth) / 2) : Math.round(10 * chip.s)
+            x: chip.vertical ? Math.round((box.width - implicitWidth) / 2) : chip.padLeft
             anchors.verticalCenter: parent.verticalCenter
             spacing: Math.round(10 * chip.s)
 

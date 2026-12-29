@@ -12,6 +12,7 @@ find_package(KF6WindowSystem REQUIRED)
 find_package(KF6KIO REQUIRED)
 qt_standard_project_setup(REQUIRES 6.8)
 
+set_source_files_properties(src/BarHighlight.qml PROPERTIES QT_RESOURCE_ALIAS BarHighlight.qml)
 qt_add_qml_module(wildosshell
     URI org.wildos.shell
     VERSION 1.0
@@ -19,6 +20,8 @@ qt_add_qml_module(wildosshell
     OUTPUT_DIRECTORY ${CMAKE_CURRENT_BINARY_DIR}/org/wildos/shell
     NO_GENERATE_PLUGIN_SOURCE
     CLASS_NAME WildOSShellPlugin
+    RESOURCE_PREFIX /
+    QML_FILES src/BarHighlight.qml
     SOURCES src/pillmask.cpp src/pillmask.h src/plugin.cpp src/launchwatcher.cpp src/launchwatcher.h src/openingwatcher.cpp src/openingwatcher.h src/launchtimes.cpp src/launchtimes.h src/taskbarstyle.cpp src/taskbarstyle.h
             src/underglow.cpp src/underglow.h src/underglowsettings.cpp src/underglowsettings.h
             src/session.cpp src/session.h src/shellrequests.cpp src/shellrequests.h src/keepawake.cpp src/keepawake.h src/donotdisturbrules.cpp src/donotdisturbrules.h
@@ -37,7 +40,7 @@ target_link_libraries(wildosshell PRIVATE Qt6::Core Qt6::Gui Qt6::Qml Qt6::Quick
 
 set(QML_DIR ${QT6_INSTALL_QML}/org/wildos/shell)
 install(TARGETS wildosshell LIBRARY DESTINATION ${QML_DIR})
-install(FILES ${CMAKE_CURRENT_BINARY_DIR}/org/wildos/shell/qmldir DESTINATION ${QML_DIR})
+install(FILES ${CMAKE_CURRENT_BINARY_DIR}/org/wildos/shell/qmldir src/BarHighlight.qml DESTINATION ${QML_DIR})
 
 # The underglow is a KWin script, not an effect: it uses only KWin's QML
 # scripting API, which holds across KWin releases, where a C++ effect has to

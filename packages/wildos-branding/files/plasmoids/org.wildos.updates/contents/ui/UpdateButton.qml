@@ -31,9 +31,12 @@ MouseArea {
     // On a rail at the left or right the 27 px runs down the bar instead
     // and the hover turns on its side, 40 wide by 30 tall.
     readonly property bool vertical: WildOS.TaskbarStyle.vertical
-    readonly property int along: Math.round(32 * s) - 4
+    // Floating, the cells and the hover are the shared 34 and 32 px.
+    readonly property int along: WildOS.TaskbarStyle.spaced ? WildOS.TaskbarStyle.trayCell - WildOS.TaskbarStyle.widgetSpacing : Math.round(32 * s) - 4
+    property alias barHighlight: highlight
+    property bool barAlone: false
     readonly property int hover: Math.round(30 * s)
-    readonly property int across: Math.round(44 * s)
+    readonly property int across: WildOS.TaskbarStyle.spaced ? WildOS.TaskbarStyle.highlightHeight : Math.round(44 * s)
 
     visible: !updates.hiddenByChoice
     Layout.minimumWidth: !visible ? 0 : vertical ? across : along
@@ -91,11 +94,13 @@ MouseArea {
         minimumWidth: 220
     }
 
-    Rectangle {
-        anchors.centerIn: parent
-        width: button.vertical ? Math.round(40 * button.s) : button.hover
-        height: button.vertical ? button.hover : Math.round(40 * button.s)
-        radius: 8 * button.s
+    WildOS.BarHighlight {
+        id: highlight
+        alone: button.barAlone
+        along: WildOS.TaskbarStyle.trayHighlight
+        dockedAlong: button.hover
+        dockedAcross: Math.round(40 * button.s)
+        dockedRadius: 8 * button.s
         // Fades in on hover and clears at once, so moving along a list
         // never lights two items. It comes before the colour so it sees
         // the change in hover first.

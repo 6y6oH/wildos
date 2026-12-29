@@ -31,10 +31,15 @@ MouseArea {
     // Standard, and everything here in proportion.
     readonly property real s: WildOS.TaskbarStyle.scale
 
-    Layout.minimumWidth: Math.round(46 * s)
-    Layout.preferredWidth: Math.round(46 * s)
-    Layout.minimumHeight: Math.round(46 * s)
-    Layout.preferredHeight: Math.round(46 * s)
+    // Floating, the highlight is a square as tall as every other.
+    readonly property int side: WildOS.TaskbarStyle.spaced ? WildOS.TaskbarStyle.highlightHeight + WildOS.TaskbarStyle.buttonLead : Math.round(46 * s)
+    property alias barHighlight: highlight
+    property bool barAlone: false
+
+    Layout.minimumWidth: side
+    Layout.preferredWidth: side
+    Layout.minimumHeight: side
+    Layout.preferredHeight: side
 
     hoverEnabled: true
     acceptedButtons: Qt.LeftButton | Qt.RightButton
@@ -195,17 +200,29 @@ MouseArea {
     // The Taskbar artboard tints the button while Start is open (startBg);
     // hovering gives the same light fill as the app buttons beside it, and
     // holding it down the deeper one the clock and quick settings show.
-    Rectangle {
-        anchors.centerIn: parent
-        width: Math.round(40 * button.s)
-        height: Math.round(40 * button.s)
-        radius: 8 * button.s
-        color: button.pressed ? Style.pressed
-             : button.launcher.expanded ? Style.accentTint
-             : button.containsMouse ? Style.hover
-             : UI.Style.surfaceHoverClear
-        Behavior on color {
-            ColorAnimation { duration: Style.hoverDuration }
+    // The button without the space it keeps in front, so its middle is the
+    // highlight's.
+    Item {
+        id: cell
+        x: WildOS.TaskbarStyle.vertical ? 0 : WildOS.TaskbarStyle.buttonLead
+        y: WildOS.TaskbarStyle.vertical ? WildOS.TaskbarStyle.buttonLead : 0
+        width: parent.width - x
+        height: parent.height - y
+
+        WildOS.BarHighlight {
+            id: highlight
+            alone: button.barAlone
+            along: WildOS.TaskbarStyle.highlightHeight
+            dockedAlong: Math.round(40 * button.s)
+            dockedAcross: dockedAlong
+            dockedRadius: 8 * button.s
+            color: button.pressed ? Style.pressed
+                 : button.launcher.expanded ? Style.accentTint
+                 : button.containsMouse ? Style.hover
+                 : UI.Style.surfaceHoverClear
+            Behavior on color {
+                ColorAnimation { duration: Style.hoverDuration }
+            }
         }
     }
 
@@ -257,7 +274,7 @@ MouseArea {
     readonly property var lightVariants: ["wildos-start", "wildos-start-logo"]
 
     Kirigami.Icon {
-        anchors.centerIn: parent
+        anchors.centerIn: cell
         width: Math.round(30 * button.s)
         height: Math.round(30 * button.s)
         roundToIconSize: false
