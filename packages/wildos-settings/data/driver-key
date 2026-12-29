@@ -29,6 +29,9 @@
 #   enrol-asked     the start-up it was asked in, then the certificate
 #   enrol-result    "missed N" (the blue screen ran), "unseen N" (it did
 #                   not), N being the restarts gone by, or "refused 0"
+#   enrol-first     a driver was built while Wild OS was being installed
+#                   (settings-wifi-driver setup): ask at the first start,
+#                   and say so at the first sign-in
 
 set -u
 export LC_ALL=C.UTF-8
@@ -37,6 +40,7 @@ STATE=/var/lib/wildos/graphics-driver
 CODE_FILE=$STATE/enrol-code
 ASKED=$STATE/enrol-asked
 RESULT=$STATE/enrol-result
+FIRST=$STATE/enrol-first
 LOG=/var/log/wildos/graphics-driver.log
 OWN_CONF=/etc/dkms/framework.conf.d/50-wildos-driver-signing.conf
 OWN_CERT=/var/lib/wildos/driver-signing/cert.der
@@ -118,7 +122,7 @@ save() {
     printf '%s\n' "$2" > "$1.new" && chmod 644 "$1.new" && mv -f "$1.new" "$1"
 }
 
-clear_all() { rm -f "$CODE_FILE" "$ASKED" "$RESULT"; }
+clear_all() { rm -f "$CODE_FILE" "$ASKED" "$RESULT" "$FIRST"; }
 
 new_code() {
     head -c 4096 /dev/urandom | LC_ALL=C tr -dc "$LETTERS" | cut -c1-8
@@ -188,7 +192,7 @@ $cert"
 }
 
 settle() {
-    [ -s "$CODE_FILE" ] || [ -s "$ASKED" ] || [ -s "$RESULT" ] || return 0
+    [ -s "$CODE_FILE" ] || [ -s "$ASKED" ] || [ -s "$RESULT" ] || [ -e "$FIRST" ] || return 0
     [ "$(sed -n 1p "$ASKED" 2>/dev/null)" != "$(boot_id)" ] || return 0
     cert=$(sed -n 2p "$ASKED" 2>/dev/null)
     [ -s "$cert" ] || cert=$(configured_cert) || { clear_all; return 0; }
@@ -202,6 +206,10 @@ settle() {
         # Drivers load without the key, so there is nothing left to approve.
         [ "$state" != pending ] || mokutil --revoke-import >/dev/null 2>&1
         clear_all
+        return 0
+    fi
+    if [ -e "$FIRST" ] && [ ! -s "$CODE_FILE" ] && [ ! -s "$RESULT" ]; then
+        ask "$cert" "" >/dev/null
         return 0
     fi
     # A refused request left nothing to come of it.

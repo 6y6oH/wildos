@@ -359,9 +359,9 @@ def write_app_lists(r, home_root):
     manual = manual_packages(r)
     image = set(out(["dpkg-query", "-W", "-f=${Package}\\n"]).split())
     # The boot loader packages the installer adds from its pool are not the
-    # person's apps.
+    # person's apps, nor is what builds the Wi-Fi driver.
     pool = set()
-    for d in ("efi", "bios"):
+    for d in ("efi", "bios", "wifi"):
         p = os.path.join(reset_dir(), "pool", d)
         if os.path.isdir(p):
             pool.update(n.split("_")[0] for n in os.listdir(p) if n.endswith(".deb"))
@@ -459,6 +459,9 @@ def reset_keep():
         if os.path.isdir("/sys/firmware/efi"):
             c.run(["grub-install", "--target=x86_64-efi", "--efi-directory=/boot/efi", "--bootloader-id=wildos",
                    "--force-extra-removable", "--no-nvram"], check=False)
+        # Broadcom's Wi-Fi driver went with the old system, and without it
+        # some PCs can't get online to fetch it again.
+        c.run(["timeout", "--kill-after=30", "900", "/usr/libexec/wildos/settings-wifi-driver", "setup"], check=False)
         started = c.start_files()
         c.run(["/usr/libexec/wildos/reset-copy", "boot-files"], check=False)
         menu = c.run(["update-grub"], check=False)

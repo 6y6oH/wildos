@@ -5,6 +5,7 @@ Documentation=file:///usr/libexec/wildos/driver-key
 ConditionPathExists=|/var/lib/wildos/graphics-driver/enrol-code
 ConditionPathExists=|/var/lib/wildos/graphics-driver/enrol-asked
 ConditionPathExists=|/var/lib/wildos/graphics-driver/enrol-result
+ConditionPathExists=|/var/lib/wildos/graphics-driver/enrol-first
 Before=wildos-graphics-driver-fallback.service display-manager.service
 
 [Service]

@@ -2,7 +2,7 @@
 """The reset copy: the release's system image kept on the PC.
 
 /var/lib/wildos/reset holds the image (LiveOS/squashfs.img), its kernel and
-live initramfs (live/), the installer's GRUB packages (pool/) and the
+live initramfs (live/), the installer's GRUB and Wi-Fi driver packages (pool/) and the
 release's list of their SHA-256 sums (LiveOS/reset.sha256), signed with the
 Wild OS updates key (LiveOS/reset.sha256.sig). It is what Reset Wild OS
 copies back, and what start-up recovery runs from.

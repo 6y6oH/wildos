@@ -13,7 +13,8 @@
 #   screen asking to trust the driver's key went by (#339). Told at every
 #   start-up it happens, with what became of the last request (driver-key),
 #   the code and what to press. The same for the other drivers built on
-#   this PC that wait for that key.
+#   this PC that wait for that key, and for a Wi-Fi driver that came with
+#   the install, which nobody has been told the code of yet.
 # - settings-32bit repair found Steam and 32-bit apps switched on but the
 #   start-up menu still turning them off, and fixed it or could not (#263).
 
@@ -24,6 +25,7 @@ COMPAT_REPAIR=/var/lib/wildos/32bit-repair
 FALLBACK=/run/wildos/graphics-fallback
 ENROL_CODE=/var/lib/wildos/graphics-driver/enrol-code
 ENROL_RESULT=/var/lib/wildos/graphics-driver/enrol-result
+ENROL_FIRST=/var/lib/wildos/graphics-driver/enrol-first
 
 # In the person's language (wildos-ui), or in English without it.
 say() {
@@ -79,7 +81,7 @@ installed() { [ -e "/var/lib/dpkg/info/$1.list" ]; }
 key_page=
 if [ "$(head -n 1 "$FALLBACK" 2>/dev/null)" = key ]; then
     key_page=graphicsdriver driver=$(say "NVIDIA's driver") when=$(untold graphics-fallback "$FALLBACK") || when=
-elif [ ! -e "$FALLBACK" ] && [ -e "$ENROL_RESULT" ]; then
+elif [ ! -e "$FALLBACK" ] && { [ -e "$ENROL_RESULT" ] || { [ -e "$ENROL_FIRST" ] && [ -s "$ENROL_CODE" ]; }; }; then
     # Settings knows best whether these run; here it is enough that one of
     # them is installed and the key they all share is not trusted.
     if installed broadcom-sta-dkms; then
@@ -89,7 +91,9 @@ elif [ ! -e "$FALLBACK" ] && [ -e "$ENROL_RESULT" ]; then
     elif installed wildos-facetimehd-dkms; then
         key_page=hardware driver=$(say "The camera's driver")
     fi
-    when=$(untold driver-key "$ENROL_RESULT") || when=
+    asked=$ENROL_RESULT
+    [ -e "$asked" ] || asked=$ENROL_FIRST
+    when=$(untold driver-key "$asked") || when=
 fi
 
 if [ -n "$key_page" ] && [ -n "${when:-}" ]; then
