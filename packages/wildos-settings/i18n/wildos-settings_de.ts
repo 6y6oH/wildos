@@ -623,6 +623,14 @@
             <source>Choose a pointer set</source>
             <translation>Zeigersatz auswählen</translation>
         </message>
+        <message>
+            <source>Animations</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Windows, menus and apps move as they open and close</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>AccountsPage</name>

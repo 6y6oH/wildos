@@ -86,6 +86,13 @@ fun measure() {
     # screen (#348).
     global.cx = Math.Int(global.screen_w / 2);
     global.cy = Math.Int(global.screen_h / 2);
+    # The firmware of some graphics cards offers a wide screen nothing above
+    # 1024x768 (an RTX 3090 with a 3840x1080 one), and the screen stretches
+    # it. Small words are unreadable then, so the ones that only keep the W
+    # company are left out. What asks for something or explains a wait stays.
+    global.words = 1;
+    if (global.screen_h <= 768 && global.screen_w * 10 < global.screen_h * 14)
+        global.words = 0;
 }
 measure();
 
@@ -538,7 +545,7 @@ fun draw_intro(t, alpha) {
     }
     e = segment(t, 1.0, 1.5);
     shift(status_u, -100, 95, 6 * (1 - e));
-    status_u.SetOpacity(0.75 * e * alpha);
+    status_u.SetOpacity(0.75 * e * alpha * global.words);
 }
 
 # The shutdown screen. Its pictures are never needed at start-up, so they are
@@ -603,7 +610,10 @@ fun draw_ending(t, alpha) {
         k = 0;
     ring.SetImage(global.ring_images[k]);
     ring.SetOpacity(alpha);
-    ending_line.SetOpacity(alpha);
+    if (global.words || global.reason != "" || global.ending == "firmware" || global.ending == "menu")
+        ending_line.SetOpacity(alpha);
+    else
+        ending_line.SetOpacity(0);
     if (global.reason != "")
         reason_line.SetOpacity(alpha * segment(t - global.reason_at, 0, 0.35));
 }
@@ -890,7 +900,7 @@ fun draw_after_unlock(a) {
     light_u.SetOpacity(segment(a, 2.6, 2.8));
     e = segment(a, 2.6, 3.1);
     shift(status_u, -100, 95, 6 * (1 - e));
-    status_u.SetOpacity(0.75 * e);
+    status_u.SetOpacity(0.75 * e * global.words);
 }
 
 fun refresh_callback() {

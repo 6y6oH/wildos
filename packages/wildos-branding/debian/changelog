@@ -5,6 +5,9 @@ wildos-branding (0.1.347) trixie; urgency=medium
     longer shows under it.
   * The Welcome screen after signing in shows the picture from the sign-in
     screen instead of the stock wallpaper (#744).
+  * Where the graphics card gives a wide screen only 1024x768 while the PC
+    starts and shuts down, the small words under the W are left out, as they
+    were stretched too far to read.
 
  -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 16:20:00 +0000
 
