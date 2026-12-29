@@ -515,15 +515,14 @@ EOF
             rm -f "$GPU_FALLBACK"
             return 0
         fi
-        if [ -n "$hung" ]; then
-            body="Your graphics card stopped responding the last time this PC was on. Wild OS changed a setting that can cause this. Restart to use the new setting."
-        else
-            body="Your graphics card didn't start properly, so the screen is being drawn by the processor and videos and websites will be slow. Wild OS changed a setting that this PC doesn't get on with. Restart to use the card."
-        fi
         people | while read -r uid user; do
+            if [ -n "$hung" ]; then
+                body=$(say_to "$uid" "$user" "Your graphics card stopped responding the last time this PC was on. Wild OS changed a setting that can cause this. Restart to use the new setting.")
+            else
+                body=$(say_to "$uid" "$user" "Your graphics card didn't start properly, so the screen is being drawn by the processor and videos and websites will be slow. Wild OS changed a setting that this PC doesn't get on with. Restart to use the card.")
+            fi
             as_person "$uid" "$user" notify-send --app-name="Wild OS" --hint=string:desktop-entry:org.wildos.settings --icon=system-reboot \
-                "$(say_to "$uid" "$user" "Restart to fix your graphics")" \
-                "$(say_to "$uid" "$user" "$body")" || true
+                "$(say_to "$uid" "$user" "Restart to fix your graphics")" "$body" || true
         done
         return 0
     fi
