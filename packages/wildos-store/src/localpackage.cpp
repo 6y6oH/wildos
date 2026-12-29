@@ -1262,7 +1262,7 @@ void LocalPackage::installSteam()
             finish(ok, ok || !error.isEmpty() ? error : QString::fromLatin1(cancelledMarker));
         });
     }
-    m_steam->install(0);
+    m_steam->install(0, QStringLiteral("steam"));
 }
 
 bool LocalPackage::needsRestart() const
