@@ -49,6 +49,8 @@ T.MenuItem {
     hoverEnabled: true
     opacity: enabled ? 1 : 0.45
     Accessible.name: text
+    // A dialog this row opens grows out of it.
+    onPressed: PressOrigin.note(control)
 
     background: Rectangle {
         radius: Style.radiusMenuRow

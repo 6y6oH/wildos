@@ -8,10 +8,11 @@ import QtQuick.Templates as T
 // choose on the closed control, keyboard focus inside the list, and a list
 // that opens upwards when the window has no room below (it used to be cut
 // off at the window edge). The list uses the Menu glass and rows; the
-// current choice has the Settings accent bar. As on Windows, the list
-// opens with the current choice lying over the box where there is room,
-// and opens out from it: the glass starts as that one row and grows up and
-// down to its full size as it fades in.
+// current choice has the Settings accent bar. It opens just below the box,
+// or above, and never over it. The panel itself grows out of the box's
+// edge, so its corners and shadow are whole the entire way, and can be
+// closed or opened again halfway. With a mouse, pressing the box, sliding
+// to a choice and letting go picks it in one move.
 //
 // Give it `model: [{ value, text }]` (textRole "text", valueRole "value"
 // are the defaults), read `currentValue`, and set the choice from the
@@ -110,21 +111,128 @@ T.ComboBox {
         }
     }
 
-    contentItem: Label {
-        text: control.displayText
-        size: 14
-        color: control.field ? Style.inkField : control.down ? Style.inkPressed : Style.ink
+    // The new choice rolls into the box, up or down as it lies in the list.
+    property int shownIndex: currentIndex
+    onDisplayTextChanged: {
+        const down = currentIndex > shownIndex;
+        shownIndex = currentIndex;
+        if (popup.visible || activeFocus) {
+            words.roll(down ? 1 : -1);
+        } else {
+            words.settle();
+        }
+    }
+    Component.onCompleted: words.settle()
+
+    contentItem: Item {
+        id: words
+        property string leaving
+        property string text
+        property int way: 1
+
+        function settle(): void {
+            text = control.displayText;
+            turn.jump(1);
+        }
+        function roll(direction: int): void {
+            leaving = text;
+            way = direction;
+            text = control.displayText;
+            if (Style.reducedMotion || leaving === text) {
+                turn.jump(1);
+                return;
+            }
+            turn.jump(0);
+            turn.to = 1;
+        }
+
+        implicitWidth: choice.implicitWidth
+        implicitHeight: choice.implicitHeight
+        clip: turn.running
+
+        Spring {
+            id: turn
+            motion: Style.springRoll
+            to: 1
+        }
+
+        Label {
+            visible: turn.running
+            width: parent.width
+            height: parent.height
+            y: -turn.value * 20 * words.way
+            opacity: Style.clamp01(1 - turn.value * 1.6)
+            verticalAlignment: Text.AlignVCenter
+            text: words.leaving
+            size: 14
+            color: choice.color
+            Accessible.ignored: true
+        }
+        Label {
+            id: choice
+            width: parent.width
+            height: parent.height
+            y: (1 - turn.value) * 20 * words.way
+            opacity: turn.running ? Style.clamp01(turn.value * 1.6 - 0.6) : 1
+            verticalAlignment: Text.AlignVCenter
+            text: words.text
+            size: 14
+            color: control.field ? Style.inkField : control.down ? Style.inkPressed : Style.ink
+        }
     }
 
     indicator: Icon {
+        id: arrow
         x: control.width - width - 12
         y: (control.height - height) / 2
         name: "chevron-down"
         size: 12
         strokeWidth: 2.2
-        rotation: control.popup.visible ? 180 : 0
-        Behavior on rotation {
-            NumberAnimation { duration: Style.motionFast; easing: Style.easeOut }
+        transform: Scale {
+            origin.y: arrow.height / 2
+            yScale: 1 - 2 * flip.value
+        }
+        Spring {
+            id: flip
+            motion: Style.springArrow
+            to: list.wanted ? 1 : 0
+        }
+    }
+
+    PointerTrack {
+        id: finger
+        // This press opened the list, and may go on to choose from it.
+        property bool opened: false
+        // Settings' pages scroll under a drag, which would end it.
+        keepMouse: true
+
+        onStarted: (x, y, touch) => {
+            // A touch may be the start of a scroll, so it opens on a tap.
+            opened = !touch && !list.visible;
+            if (opened) {
+                list.open();
+            }
+        }
+        onMoved: (dx, dy, x, y) => {
+            if (opened && dragging) {
+                list.pointed = list.rowAt(x, y);
+            }
+        }
+        onEnded: (vx, vy, cancelled) => {
+            const row = list.pointed;
+            list.pointed = -1;
+            if (!opened) {
+                return;
+            }
+            opened = false;
+            if (cancelled) {
+                return;
+            }
+            // The box would take this as the click that closes the list.
+            keepRelease();
+            if (dragging && row >= 0) {
+                view.itemAtIndex(row)?.click();
+            }
         }
     }
 
@@ -140,7 +248,10 @@ T.ComboBox {
         implicitHeight: Math.max(Style.menuItemHeight, implicitContentHeight + 12) + topInset
         topInset: divider ? 9 : 0
         topPadding: topInset
-        highlighted: control.highlightedIndex === index
+        highlighted: view.currentIndex === index
+        // The rows come in one after another as the panel reaches them.
+        readonly property int place: list.upwards ? view.lastShown - index : index - view.firstShown
+        opacity: list.grown.value >= 1 ? 1 : Style.clamp01(list.grown.value * 2.4 - Math.max(0, place) * Math.min(0.22, 1.4 / Math.max(1, view.lastShown - view.firstShown)))
         hoverEnabled: true
         padding: 0
         text: model[control.textRole] ?? ""
@@ -160,7 +271,7 @@ T.ComboBox {
 
         background: Rectangle {
             radius: Style.radiusSm
-            color: option.down ? Style.surfaceControlPressed : option.highlighted || option.hovered ? Style.surfaceHover : option.current ? Style.surfaceSelected : "transparent"
+            color: option.current && !option.highlighted ? Style.surfaceSelected : "transparent"
 
             Rectangle {
                 visible: option.current
@@ -184,48 +295,61 @@ T.ComboBox {
         id: list
 
         property bool upwards: false
-        // The current choice lies over the box, and where the list goes
-        // for that, when the window has room for it there.
-        property bool overBox: false
-        property real overBoxY: 0
-        // The part of the list shown while it opens, from the current
-        // choice's row out to the whole list.
-        property real shownTop: 0
-        property real shownBottom: height
-        property real rowTop: 0
-        property real rowBottom: 0
+        // Open, or on its way there.
+        property bool wanted: false
+        // The row under a pointer that is still pressing the box.
+        property int pointed: -1
+        // The part of the list shown so far.
+        readonly property alias grown: growth
+        readonly property real shown: {
+            const least = Math.min(control.height, height);
+            return least + (height - least) * Style.clamp01(growth.value);
+        }
+        readonly property real shownTop: upwards ? height - shown : 0
+        readonly property real shownBottom: upwards ? height : shown
+        readonly property real gap: 4
 
-        // Positions are not bindable, so the room below is measured each
-        // time the list opens. Long lists, such as the hours of the day,
-        // open at the choice.
-        onAboutToShow: {
-            const top = control.mapToItem(null, 0, 0).y;
-            const below = control.Window.height - top - control.height;
-            upwards = below < implicitHeight + 10 && top > below;
-            view.positionViewAtIndex(Math.max(0, control.currentIndex), ListView.Center);
-            const row = Style.menuItemHeight + view.spacing;
-            const at = Math.max(0, control.currentIndex) * row - view.contentY + view.originY;
-            rowTop = Math.max(0, Math.min(implicitHeight - Style.menuItemHeight, topPadding + at));
-            rowBottom = rowTop + Style.menuItemHeight;
-            overBoxY = Math.round(control.height / 2 - (rowTop + rowBottom) / 2);
-            overBox = top + overBoxY >= margins && top + overBoxY + implicitHeight <= control.Window.height - margins;
+        function rowAt(x: real, y: real): int {
+            const p = view.mapFromItem(control, x, y);
+            return p.x < 0 || p.x > view.width || p.y < 0 || p.y > view.height ? -1 : view.indexAt(p.x, p.y + view.contentY);
         }
 
-        y: overBox ? overBoxY : upwards ? -implicitHeight - 4 : control.height + 4
+        Spring {
+            id: growth
+            motion: list.wanted ? Style.springOpen : Style.springClose
+            to: list.wanted ? 1 : 0
+        }
+
+        // Positions are not bindable, so the room above and below is
+        // measured each time the list opens. Long lists, such as the hours
+        // of the day, open at the choice, and take only the room there is.
+        property real room: 332
+        onAboutToShow: {
+            const top = control.mapToItem(null, 0, 0).y;
+            const below = control.Window.height - top - control.height - gap - margins;
+            const above = top - gap - margins;
+            const full = Math.min(view.contentHeight + topPadding + bottomPadding, 332);
+            upwards = below < full && above > below;
+            room = Math.max(Style.menuItemHeight + topPadding + bottomPadding, Math.min(332, upwards ? above : below));
+            view.positionViewAtIndex(Math.max(0, control.currentIndex), ListView.Center);
+        }
+
+        y: upwards ? -height - gap : control.height + gap
         x: control.width - width
         width: Math.max(control.width, Math.ceil(control.widest) + 14 + 24 + 12)
-        implicitHeight: Math.min(contentItem.implicitHeight + topPadding + bottomPadding, 332)
+        implicitHeight: Math.min(contentItem.implicitHeight + topPadding + bottomPadding, room)
         padding: 6
         margins: 6
+        opacity: Style.reducedMotion ? 1 : Style.clamp01(growth.value * 3.2)
 
-        onOpened: {
-            view.positionViewAtIndex(Math.max(0, control.currentIndex), ListView.Center);
-            shownTop = 0;
-            shownBottom = Qt.binding(() => list.height);
+        onOpened: view.positionViewAtIndex(Math.max(0, control.currentIndex), ListView.Center)
+        onClosed: {
+            wanted = false;
+            growth.jump(0);
         }
 
         // Clipped to the shown part while the list opens; the rows stay
-        // still and are uncovered around the choice.
+        // still and are uncovered.
         contentItem: Item {
             implicitHeight: view.implicitHeight
             implicitWidth: view.implicitWidth
@@ -238,26 +362,61 @@ T.ComboBox {
 
                 ListView {
                     id: view
+                    readonly property int firstShown: Math.max(0, indexAt(1, contentY + 1))
+                    readonly property int lastShown: {
+                        const last = indexAt(1, contentY + height - 2);
+                        return last < 0 ? count - 1 : last;
+                    }
                     y: -parent.y
                     width: parent.width
                     height: list.availableHeight
                     implicitHeight: contentHeight
                     model: control.delegateModel
-                    currentIndex: control.highlightedIndex
+                    currentIndex: list.pointed >= 0 ? list.pointed : control.highlightedIndex
                     clip: true
                     spacing: 2
                     boundsBehavior: Flickable.StopAtBounds
                     T.ScrollBar.vertical: ScrollBar {}
+
+                    // The highlight slides from row to row.
+                    highlightFollowsCurrentItem: false
+                    highlight: Rectangle {
+                        readonly property Item row: view.currentItem
+                        width: view.width
+                        y: glide.value
+                        height: row ? row.height - row.topInset : 0
+                        radius: Style.radiusSm
+                        color: row && row.down ? Style.surfaceControlPressed : Style.surfaceHover
+                        transform: Scale {
+                            origin.x: view.width / 2
+                            origin.y: Style.menuItemHeight / 2
+                            xScale: 1 - (1 - squash.value) * 0.25
+                            yScale: squash.value
+                        }
+
+                        Spring {
+                            id: glide
+                            motion: Style.springGlide
+                            epsilon: 0.05
+                            animated: list.opened
+                            to: row ? row.y + row.topInset : 0
+                        }
+                        Spring {
+                            id: squash
+                            motion: to < 1 ? Style.springSqueeze : Style.springSqueezeAway
+                            to: row && row.down && !Style.reducedMotion ? 0.93 : 1
+                        }
+                    }
                 }
             }
         }
 
         background: Item {
             BoxShadow {
-                y: list.shownTop
+                y: list.shownTop + (Style.reducedMotion ? 0 : (list.upwards ? 1 : -1) * (1 - Style.clamp01(growth.value)) * 6)
                 width: parent.width
-                height: list.shownBottom - list.shownTop
-                radius: Style.radiusLg
+                height: list.shown
+                radius: Math.min(Style.radiusLg, height / 2)
                 surfaceColor: Style.glassMenu
                 borderWidth: 1
                 borderColor: Style.borderMenu
@@ -269,14 +428,16 @@ T.ComboBox {
             }
         }
 
-        // With reduced motion the durations are 0, so it simply appears.
+        // The spring does the moving; these say when, and keep the list
+        // there until it has gone.
         enter: Transition {
-            NumberAnimation { property: "opacity"; from: 0; to: 1; duration: Style.motionFast; easing: Style.easeDecelerate }
-            NumberAnimation { target: list; property: "shownTop"; from: list.rowTop; to: 0; duration: Style.motionNormal; easing: Style.easeDecelerate }
-            NumberAnimation { target: list; property: "shownBottom"; from: list.rowBottom; to: list.height; duration: Style.motionNormal; easing: Style.easeDecelerate }
+            ScriptAction { script: list.wanted = true }
         }
         exit: Transition {
-            NumberAnimation { property: "opacity"; from: 1; to: 0; duration: Style.motionFaster; easing: Style.easeAccelerate }
+            SequentialAnimation {
+                ScriptAction { script: list.wanted = false }
+                PauseAnimation { duration: Style.settleTime(Style.springClose) }
+            }
         }
     }
 }

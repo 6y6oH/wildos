@@ -506,6 +506,58 @@ QtObject {
     readonly property int motionFast: reducedMotion ? 0 : 167
     readonly property int motionNormal: reducedMotion ? 0 : 250
     readonly property int motionSlow: reducedMotion ? 0 : 333
+
+    // How things move: springs, set by how long they take to answer in
+    // seconds and how much they settle without swinging (1 is no bounce).
+    // A Spring starts from where the thing is and how fast it is going, so
+    // anything can be caught or sent back halfway. These are the only
+    // values there are; the durations above are for fades.
+    readonly property springMotion springPress: ({ response: 0.14, damping: 1 })
+    readonly property springMotion springRelease: ({ response: 0.32, damping: 0.5 })
+    readonly property springMotion springLean: ({ response: 0.30, damping: 0.6 })
+    readonly property springMotion springSwitch: ({ response: 0.30, damping: 0.72 })
+    readonly property springMotion springKnob: ({ response: 0.20, damping: 1 })
+    readonly property springMotion springKnobStretch: ({ response: 0.22, damping: 0.8 })
+    readonly property springMotion springTrack: ({ response: 0.24, damping: 0.8 })
+    readonly property springMotion springTrackRest: ({ response: 0.30, damping: 1 })
+    readonly property springMotion springSnapBack: ({ response: 0.34, damping: 0.42 })
+    readonly property springMotion springHandle: ({ response: 0.20, damping: 0.7 })
+    readonly property springMotion springHandleRest: ({ response: 0.26, damping: 0.6 })
+    readonly property springMotion springJump: ({ response: 0.24, damping: 0.85 })
+    readonly property springMotion springFollow: ({ response: 0.14, damping: 1 })
+    readonly property springMotion springStep: ({ response: 0.22, damping: 1 })
+    readonly property springMotion springBubble: ({ response: 0.24, damping: 0.7 })
+    readonly property springMotion springBubbleAway: ({ response: 0.20, damping: 1 })
+    readonly property springMotion springLead: ({ response: 0.20, damping: 0.82 })
+    readonly property springMotion springTrail: ({ response: 0.36, damping: 0.82 })
+    readonly property springMotion springSqueeze: ({ response: 0.16, damping: 1 })
+    readonly property springMotion springSqueezeAway: ({ response: 0.30, damping: 0.55 })
+    readonly property springMotion springOpen: ({ response: 0.28, damping: 1 })
+    readonly property springMotion springClose: ({ response: 0.20, damping: 1 })
+    readonly property springMotion springArrow: ({ response: 0.30, damping: 0.8 })
+    readonly property springMotion springGlide: ({ response: 0.15, damping: 1 })
+    readonly property springMotion springRoll: ({ response: 0.32, damping: 1 })
+    readonly property springMotion springDialog: ({ response: 0.36, damping: 0.8 })
+    readonly property springMotion springDialogAway: ({ response: 0.26, damping: 1 })
+    readonly property springMotion springPage: ({ response: 0.34, damping: 0.88 })
+    readonly property springMotion springPillLead: ({ response: 0.20, damping: 0.85 })
+    readonly property springMotion springPillTrail: ({ response: 0.34, damping: 0.85 })
+    // How far a page comes from, the way the selection went.
+    readonly property real travelPage: 26
+
+    // How long a spring that does not swing takes to get within 2% of where
+    // it is going, in milliseconds: what a closing pop-up has to stay for,
+    // as Qt Quick only knows how to wait by the clock.
+    function settleTime(motion): int {
+        return reducedMotion ? 0 : Math.round(motion.response * 930);
+    }
+    function clamp01(x: real): real {
+        return Math.max(0, Math.min(1, x));
+    }
+    // Follows a pull past the end less and less, never further than `most`.
+    function stretch(distance: real, most: real): real {
+        return Math.sign(distance) * (1 - 1 / (Math.abs(distance) * 0.55 / most + 1)) * most;
+    }
     // The ease out most of Wild OS was built on, CSS cubic-bezier(.22, 1,
     // .3, 1): quick to start, gentle to land, never past its target. Set it
     // whole with `easing: Style.easeOut`; places that cannot reach this

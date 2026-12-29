@@ -136,6 +136,7 @@ UI.Dialog {
             to: 4
             stepSize: 0
             value: dialog.zoom
+            valueText: Math.round(value * 100) + "%"
             onMoved: dialog.zoom = value
         }
 

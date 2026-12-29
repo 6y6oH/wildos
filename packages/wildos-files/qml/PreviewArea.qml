@@ -236,6 +236,7 @@ Item {
             to: Math.max(1, bar.player.duration)
             stepSize: 0
             value: bar.player.position
+            valueText: area.clock(value)
             onMoved: bar.player.position = value
         }
         UI.Label {

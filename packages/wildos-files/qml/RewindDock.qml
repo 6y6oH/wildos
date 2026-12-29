@@ -93,6 +93,7 @@ Rectangle {
             snapMode: T.Slider.SnapAlways
             enabled: dock.timeline.moments.length > 1
             value: dock.timeline.position
+            valueText: ""
             accessibleName: qsTr("Timeline")
             onMoved: dock.timeline.position = Math.round(value)
         }

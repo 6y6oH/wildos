@@ -1,3 +1,14 @@
+wildos-ui (0.1.109) trixie; urgency=medium
+
+  * Everything moves on one spring instead of for a fixed time, so it starts
+    from where it is and can be turned round halfway: buttons, switches,
+    sliders, segments, drop-downs, menus, dialogs, pages and the sidebar's
+    selection.
+  * Switches can be flicked, sliders show their value while held, and a
+    drop-down opens below its box and picks in one press, slide and let go.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 08:57:26 +0000
+
 wildos-ui (0.1.108) trixie; urgency=medium
 
   * Switches are squared, with a square block, to match Wild OS Mobile.

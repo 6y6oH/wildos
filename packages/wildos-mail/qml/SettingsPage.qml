@@ -264,6 +264,7 @@ Rectangle {
                                     to: 1.3
                                     stepSize: 0.05
                                     value: MailPrefs.textScale
+                                    valueText: qsTr("%1%").arg(Math.round(value * 100))
                                     onMoved: MailPrefs.textScale = Math.round(value * 20) / 20
                                 }
                                 UI.Label {

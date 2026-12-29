@@ -1,7 +1,7 @@
 import QtQuick
 
-// The arrival of a page, a view or a pop-up: it fades in while sliding the
-// last few pixels into place. Set it as the item's transform so the slide
+// The arrival of a page, a view or a pop-up: it fades in while a spring
+// brings it the last few pixels into place. Set it as the item's transform so the slide
 // stays on the GPU and never moves the layout:
 //
 //     Item { id: page; transform: UI.Reveal { item: page; dx: UI.Style.travelSmall } }
@@ -18,46 +18,66 @@ Translate {
     // Where the item starts, relative to where it ends up.
     property real dx: 0
     property real dy: 0
-    property int duration: Style.motionNormal
+    property springMotion motion: Style.springPage
     property var key
     // With a numeric key (a step or a month), going back to a lower key
     // arrives from the opposite side, so back feels like back.
     property bool directional: false
+    // For pages that are not numbered: says where one lies in its list, so
+    // that it arrives from the way the selection moved.
+    property var place: null
     property bool enabled: true
+    // Has no effect: the spring decides. Here for apps that still set it.
+    property int duration: 0
 
     property var _lastKey
+    property real _lastPlace: 0
 
     function play(reverse: bool): void {
         if (!item) {
             return;
         }
-        animation.stop();
         const window = item.Window.window;
-        if (!enabled || duration <= 0 || !item.visible || !window || !window.visible) {
+        if (!enabled || Style.reducedMotion || !item.visible || !window || !window.visible) {
             settle();
             return;
         }
-        x = reverse ? -dx : dx;
-        y = reverse ? -dy : dy;
-        item.opacity = 0;
-        animation.start();
+        side = reverse ? -1 : 1;
+        travel.jump(0);
+        travel.to = 1;
     }
 
     function settle(): void {
-        animation.stop();
-        x = 0;
-        y = 0;
-        if (item) {
-            item.opacity = 1;
+        travel.jump(1);
+    }
+
+    property int side: 1
+    x: dx * side * (1 - travel.value)
+    y: dy * side * (1 - travel.value)
+
+    readonly property Spring travel: Spring {
+        motion: reveal.motion
+        to: 1
+        // Readable before it has finished moving.
+        onValueChanged: {
+            if (reveal.item) {
+                reveal.item.opacity = Style.clamp01(value * 1.4);
+            }
         }
     }
 
     onKeyChanged: {
-        const back = directional && typeof key === "number" && typeof _lastKey === "number" && key < _lastKey;
+        const now = place ? place() : 0;
+        const back = place ? now < _lastPlace
+            : directional && typeof key === "number" && typeof _lastKey === "number" && key < _lastKey;
+        _lastPlace = now;
         _lastKey = key;
         play(back);
     }
-    Component.onCompleted: _lastKey = key
+    Component.onCompleted: {
+        _lastKey = key;
+        _lastPlace = place ? place() : 0;
+    }
 
     readonly property Connections watcher: Connections {
         target: reveal.item
@@ -67,25 +87,6 @@ Translate {
             } else {
                 reveal.settle();
             }
-        }
-    }
-
-    readonly property ParallelAnimation animation: ParallelAnimation {
-        NumberAnimation {
-            target: reveal
-            properties: "x,y"
-            to: 0
-            duration: reveal.duration
-            easing: Style.easeOut
-        }
-        NumberAnimation {
-            target: reveal.item
-            property: "opacity"
-            to: 1
-            // Opacity settles before the slide does, so the page is
-            // readable while it finishes moving.
-            duration: Math.round(reveal.duration * 0.75)
-            easing: Style.easeOut
         }
     }
 }

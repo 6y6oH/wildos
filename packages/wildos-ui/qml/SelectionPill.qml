@@ -5,10 +5,9 @@ import QtQuick.Window
 // navigation list, as WinUI's NavigationView draws it. Each row holds one
 // with `current` bound to whether it is the current row; when the
 // selection moves, the new row's pill sets out from where the old one was,
-// stretching towards its new place and then drawing up into it (250ms on
-// the standard curve), so the selection travels instead of popping. A jump
-// of more than three rows fades across instead, and with reduced motion
-// the pill simply moves.
+// its leading end first and the other catching up, so the selection travels
+// instead of popping. Moved again on the way, it carries on from there at
+// the speed it had. With reduced motion the pill simply moves.
 //
 // Place it where the pill rests (x, and centred down the row); `length` is
 // its height there. Rows of one list find each other within their window
@@ -22,18 +21,21 @@ Item {
     property color color: Style.accent
 
     // The pill's ends in its own coordinates; at rest 0 and length.
-    property real upper: 0
-    property real lower: length
+    readonly property alias upper: top.value
+    readonly property alias lower: foot.value
     property bool claimed: false
 
     implicitWidth: 3
     implicitHeight: length
 
+    Spring { id: top; epsilon: 0.05 }
+    Spring { id: foot; epsilon: 0.05; to: pill.length }
+
     function rest(): void {
-        travel.stop();
-        upper = 0;
-        lower = Qt.binding(() => pill.length);
+        top.jump(0);
+        foot.jump(length);
     }
+    onLengthChanged: if (!top.running && !foot.running) rest()
 
     function hideNow(): void {
         claimed = true;
@@ -66,7 +68,7 @@ Item {
         } else {
             settle.stop();
             claimed = false;
-            SelectionTrail.leave(pill, Window.window, group, mapToItem(null, 0, upper).y, lower - upper);
+            SelectionTrail.leave(pill, Window.window, group, mapToItem(null, 0, upper).y, lower - upper, top.velocity, foot.velocity);
             depart.restart();
         }
     }
@@ -100,27 +102,19 @@ Item {
                 return;
             }
             const start = pill.mapFromItem(null, 0, from.sceneY).y;
-            const row = pill.parent ? Math.max(pill.parent.height, pill.length) : 34;
-            if (Math.abs(start) > 3 * row) {
-                if (source) {
-                    source.fadeAway();
-                }
-                pill.rest();
-                pill.appear();
-                return;
-            }
             if (source) {
                 source.hideNow();
             }
-            pill.upper = start;
-            pill.lower = start + from.length;
-            bar.opacity = 1;
             const down = start < 0;
-            lead.edge = down ? "lower" : "upper";
-            lead.to = down ? pill.length : 0;
-            trail.edge = down ? "upper" : "lower";
-            trail.to = down ? 0 : pill.length;
-            travel.start();
+            top.motion = down ? Style.springPillTrail : Style.springPillLead;
+            foot.motion = down ? Style.springPillLead : Style.springPillTrail;
+            top.jump(start);
+            foot.jump(start + from.length);
+            bar.opacity = 1;
+            top.to = 0;
+            foot.to = pill.length;
+            top.velocity = from.upperSpeed;
+            foot.velocity = from.lowerSpeed;
         }
     }
 
@@ -136,35 +130,6 @@ Item {
         }
     }
 
-    // The leading end reaches the new row first and the trailing end
-    // follows, so the pill stretches and then draws in.
-    ParallelAnimation {
-        id: travel
-
-        NumberAnimation {
-            id: lead
-            property string edge
-            targets: pill
-            properties: lead.edge
-            duration: Math.round(Style.motionNormal * 0.6)
-            easing: Style.easeStandard
-        }
-        SequentialAnimation {
-            PauseAnimation {
-                duration: Math.round(Style.motionNormal * 0.2)
-            }
-            NumberAnimation {
-                id: trail
-                property string edge
-                targets: pill
-                properties: trail.edge
-                duration: Math.round(Style.motionNormal * 0.8)
-                easing: Style.easeStandard
-            }
-        }
-        onFinished: pill.rest()
-    }
-
     NumberAnimation {
         id: fade
         target: bar
@@ -177,7 +142,7 @@ Item {
         id: bar
         y: Math.min(pill.upper, pill.lower)
         width: pill.width
-        height: Math.abs(pill.lower - pill.upper)
+        height: Math.max(6, Math.abs(pill.lower - pill.upper))
         radius: Math.min(width, height) / 2
         color: pill.color
         visible: opacity > 0

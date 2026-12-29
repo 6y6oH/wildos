@@ -65,6 +65,7 @@ T.Button {
     rightPadding: leftPadding
     topPadding: 0
     bottomPadding: 0
+    transform: Press { pressed: control.pressed }
     focusPolicy: Qt.StrongFocus
     hoverEnabled: true
     opacity: enabled ? 1 : Style.disabledOpacity

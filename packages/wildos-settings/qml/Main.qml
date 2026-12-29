@@ -859,11 +859,13 @@ UI.AppWindow {
             y: header.y + header.height + (window.currentIsKcm ? 10 : 18)
             width: parent.width
             height: parent.height - y
-            // Each page rises a little as it fades in, as Windows Settings does.
+            // Each page follows the selection: from below for one further
+            // down the list or further in, from above on the way back.
             transform: UI.Reveal {
                 item: pageLoader
                 key: window.currentId
-                dy: UI.Style.travelMedium
+                dy: UI.Style.travelPage
+                place: () => Pages.navigation.indexOf(window.trail[0] || "") * 100 + window.trail.length
             }
         }
     }

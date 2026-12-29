@@ -331,13 +331,37 @@ T.Dialog {
         }
     }
 
-    // As WinUI's ContentDialog: it fades in while settling from a touch
-    // larger, 250ms on the decelerate curve.
+    // It grows out of the button that asked for it and goes back to it, or
+    // settles in place where no button did. A dialog that fills a window of
+    // its own has nowhere to come from and only fades.
+    property bool wanted: false
+    readonly property bool grows: modal && !Style.reducedMotion
+
+    Spring {
+        id: growth
+        motion: control.wanted ? Style.springDialog : Style.springDialogAway
+        to: control.wanted ? 1 : 0
+    }
+    GrowFrom {
+        id: origin
+        target: control.contentItem.parent
+        progress: control.grows ? growth.value : 1
+    }
+    opacity: Style.reducedMotion ? 1 : Style.clamp01(growth.value * 2.6)
+    onAboutToShow: if (!visible || !wanted) origin.locate()
+    onAboutToHide: origin.relocate()
+    onClosed: {
+        wanted = false;
+        growth.jump(0);
+    }
+
     enter: Transition {
-        NumberAnimation { property: "opacity"; from: 0; to: 1; duration: Style.motionNormal; easing: Style.easeDecelerate }
-        NumberAnimation { property: "scale"; from: Style.scaleEnter; to: 1; duration: Style.motionNormal; easing: Style.easeDecelerate }
+        ScriptAction { script: control.wanted = true }
     }
     exit: Transition {
-        NumberAnimation { property: "opacity"; from: 1; to: 0; duration: Style.motionFast; easing: Style.easeAccelerate }
+        SequentialAnimation {
+            ScriptAction { script: control.wanted = false }
+            PauseAnimation { duration: Style.settleTime(Style.springDialogAway) }
+        }
     }
 }

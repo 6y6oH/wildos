@@ -44,6 +44,7 @@ T.Button {
     implicitWidth: compact ? 34 : 36
     implicitHeight: 34
     padding: 0
+    transform: Press { pressed: control.pressed }
     focusPolicy: Qt.StrongFocus
     hoverEnabled: true
     Accessible.name: tip

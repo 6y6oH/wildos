@@ -1,3 +1,9 @@
+wildos-mail (0.2.76) trixie; urgency=medium
+
+  * The text size slider shows its size while held.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 08:57:26 +0000
+
 wildos-mail (0.2.75) trixie; urgency=medium
 
   * Bold text and headings in emails show in bold: the weights 600 and 700,

@@ -357,6 +357,7 @@ ColumnLayout {
                             to: parent.keepSteps.length - 1
                             stepSize: 1
                             value: parent.keepIndex
+                            valueText: ""
                             onMoved: {
                                 const step = parent.keepSteps[Math.round(value)];
                                 const a = MailEngine.account(row.accountId);

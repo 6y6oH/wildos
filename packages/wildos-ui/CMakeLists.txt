@@ -57,6 +57,9 @@ qt_add_qml_module(wildosui
         src/crashtrace.cpp
         src/smoothwheel.cpp src/itemsunder.h
         src/middleclick.cpp src/middleclick.h
+        src/spring.cpp src/spring.h
+        src/pointertrack.cpp src/pointertrack.h
+        src/pressfeel.cpp src/pressfeel.h
 )
 
 # BoxShadow's shader, built into the plugin beside the QML that loads it.
@@ -179,6 +182,20 @@ if(WILDOS_UI_TESTS)
         Qt6::Gui Qt6::Qml Qt6::Quick Qt6::DBus Qt6::Test
         KF6::ConfigCore KF6::Service KF6::WindowSystem)
     add_test(NAME taskbarlauncher COMMAND taskbarlauncher-test)
+
+    # The springs and the shared controls under a real pointer and keyboard,
+    # with movement and with Reduce motion. Needs qml6-module-qttest.
+    find_program(QMLTESTRUNNER qmltestrunner PATHS /usr/lib/qt6/bin NO_DEFAULT_PATH REQUIRED)
+    foreach(motion 1 0)
+        file(WRITE ${CMAKE_CURRENT_BINARY_DIR}/motion-${motion}/kdeglobals "[KDE]\nAnimationDurationFactor=${motion}\n")
+        add_test(NAME controls-motion-${motion}
+            COMMAND ${QMLTESTRUNNER} -input ${CMAKE_CURRENT_SOURCE_DIR}/tests/motion/tst_controls.qml)
+        set_tests_properties(controls-motion-${motion} PROPERTIES ENVIRONMENT
+            "QT_QPA_PLATFORM=offscreen;QML_IMPORT_PATH=${CMAKE_CURRENT_BINARY_DIR}/qml;XDG_CONFIG_HOME=${CMAKE_CURRENT_BINARY_DIR}/motion-${motion}")
+    endforeach()
+    add_test(NAME spring COMMAND ${QMLTESTRUNNER} -input ${CMAKE_CURRENT_SOURCE_DIR}/tests/motion/tst_spring.qml)
+    set_tests_properties(spring PROPERTIES ENVIRONMENT
+        "QT_QPA_PLATFORM=offscreen;QML_IMPORT_PATH=${CMAKE_CURRENT_BINARY_DIR}/qml;XDG_CONFIG_HOME=${CMAKE_CURRENT_BINARY_DIR}/motion-1")
 endif()
 
 # Translations: i18n/<package>_<lang>.ts, compiled to .qm and loaded by

@@ -1,6 +1,7 @@
 #include "theme.h"
 
 #include "historyswipe.h"
+#include "spring.h"
 
 #include <KConfigGroup>
 #include <algorithm>
@@ -169,6 +170,7 @@ void Theme::read()
 
     const qreal factor = std::clamp(config->group(QStringLiteral("KDE")).readEntry("AnimationDurationFactor", 1.0), 0.0, 4.0);
     const bool reduced = factor <= 0.0;
+    Spring::setReduced(reduced);
     if (reduced != m_reducedMotion || !qFuzzyCompare(1.0 + factor, 1.0 + m_animationFactor)) {
         m_reducedMotion = reduced;
         m_animationFactor = factor;

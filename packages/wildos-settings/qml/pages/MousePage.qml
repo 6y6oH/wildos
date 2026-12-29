@@ -92,6 +92,7 @@ PageScroll {
                     to: 900
                     stepSize: 50
                     value: 1100 - InputDevices.doubleClickInterval
+                    valueText: ""
                     onMoved: InputDevices.setDoubleClickInterval(1100 - value)
                 }
             }

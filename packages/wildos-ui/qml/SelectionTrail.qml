@@ -8,10 +8,10 @@ import QtQuick
 QtObject {
     property var departures: []
 
-    function leave(item, window, group, sceneY, length) {
+    function leave(item, window, group, sceneY, length, upperSpeed, lowerSpeed) {
         const now = Date.now();
         departures = departures.filter(d => now - d.time < 1000 && d.item !== item);
-        departures.push({ item: item, window: window, group: group, sceneY: sceneY, length: length, time: now });
+        departures.push({ item: item, window: window, group: group, sceneY: sceneY, length: length, upperSpeed: upperSpeed || 0, lowerSpeed: lowerSpeed || 0, time: now });
     }
 
     // The pill that left the same list in this window a moment ago, taken

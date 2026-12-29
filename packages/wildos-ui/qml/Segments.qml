@@ -3,9 +3,10 @@ import QtQuick.Templates as T
 
 // A few choices side by side in one outline, the chosen one filled with the
 // accent: Yes and No, taskbar docked or floating (the installer and the
-// first start). Give it `model` as [{ value, text, enabled }] and bind
-// `current`; picking one emits picked(value) and leaves `current` to its
-// binding. In a ListRow it is named by the row's title.
+// first start). The fill slides to the new choice, its leading edge first,
+// and follows a pointer that is pressed and moved along. Give it `model`
+// as [{ value, text, enabled }] and bind `current`; picking one emits
+// picked(value) and leaves `current` to its binding. In a ListRow it is named by the row's title.
 //
 // It is one stop for Tab, as a set of radio buttons is, and the arrow keys
 // move the choice. Where the words need more room than there is, the
@@ -25,6 +26,48 @@ T.Control {
         }
         return -1;
     }
+    // The choice under a press, shown before it is let go.
+    property int under: -1
+    readonly property int at: under >= 0 ? under : chosen
+    readonly property Item spot: at >= 0 && at < repeater.count ? repeater.itemAt(at) : null
+    property int restedAt: -1
+
+    function follow(): void {
+        if (!spot) {
+            restedAt = -1;
+            return;
+        }
+        const ends = [spot.x, spot.x + spot.width, spot.y];
+        // The first time, and when only its size changed, it is just there.
+        if (restedAt < 0 || (restedAt === at && !leftEnd.running && !rightEnd.running)) {
+            leftEnd.jump(ends[0]);
+            rightEnd.jump(ends[1]);
+            line.jump(ends[2]);
+        } else {
+            if (restedAt !== at) {
+                const right = ends[0] > leftEnd.value;
+                leftEnd.motion = right ? Style.springTrail : Style.springLead;
+                rightEnd.motion = right ? Style.springLead : Style.springTrail;
+            }
+            leftEnd.to = ends[0];
+            rightEnd.to = ends[1];
+            line.to = ends[2];
+        }
+        restedAt = at;
+    }
+    // Together, once everything that changed has changed.
+    readonly property var watched: [at, spot, spot?.x, spot?.y, spot?.width]
+    onWatchedChanged: follow()
+
+    Spring { id: leftEnd; epsilon: 0.05 }
+    Spring { id: rightEnd; epsilon: 0.05 }
+    Spring { id: line; epsilon: 0.05; motion: Style.springLead }
+    Spring {
+        id: squeeze
+        motion: to > 0 ? Style.springSqueeze : Style.springSqueezeAway
+        to: control.under >= 0 && !Style.reducedMotion ? 1 : 0
+    }
+
     readonly property real natural: {
         let total = 0;
         for (let i = 0; i < repeater.count; ++i) {
@@ -58,10 +101,31 @@ T.Control {
         color: "transparent"
         border.width: 1
         border.color: Style.borderControl
+
+        Rectangle {
+            visible: control.spot !== null
+            x: control.leftPadding + leftEnd.value + squeeze.value * 2
+            y: control.topPadding + line.value + squeeze.value * 2
+            width: Math.max(8, rightEnd.value - leftEnd.value - squeeze.value * 4)
+            height: control.spot ? control.spot.height - squeeze.value * 4 : 0
+            radius: 7
+            opacity: control.spot && !control.spot.enabled ? 0.38 : 1
+            color: Style.accent
+        }
     }
 
     contentItem: Flow {
         id: flow
+
+        function choiceAt(x: real, y: real): int {
+            for (let i = 0; i < repeater.count; ++i) {
+                const item = repeater.itemAt(i);
+                if (item.enabled && x >= item.x && x < item.x + item.width && y >= item.y - 14 && y < item.y + item.height + 14) {
+                    return i;
+                }
+            }
+            return -1;
+        }
 
         Repeater {
             id: repeater
@@ -73,7 +137,28 @@ T.Control {
                 required property int index
                 readonly property var entry: control.model[index] || ({})
                 readonly property bool selected: index === control.chosen
-                readonly property bool lit: hovered && enabled && !selected
+                readonly property bool filled: index === control.at
+                readonly property bool lit: hovered && enabled && !filled
+
+                PointerTrack {
+                    keepMouse: true
+                    onStarted: control.under = segment.index
+                    onMoved: (dx, dy, x, y) => {
+                        const p = segment.mapToItem(flow, x, y);
+                        const over = flow.choiceAt(p.x, p.y);
+                        if (dragging && over >= 0) {
+                            control.under = over;
+                        }
+                    }
+                    onEnded: (vx, vy, cancelled) => {
+                        const over = control.under;
+                        // Let go over itself is its own click.
+                        if (!cancelled && dragging && over >= 0 && over !== segment.index) {
+                            control.picked(control.model[over].value);
+                        }
+                        Qt.callLater(() => control.under = -1);
+                    }
+                }
 
                 text: entry.text || ""
                 enabled: entry.enabled !== false
@@ -107,8 +192,7 @@ T.Control {
                     Behavior on color {
                         ColorAnimation { duration: Style.hoverDuration }
                     }
-                    color: segment.selected ? Style.accent
-                        : segment.down ? Style.surfaceControlPressed : segment.lit ? Style.surfaceHover : Style.surfaceHoverClear
+                    color: segment.filled ? Style.surfaceHoverClear : segment.lit ? Style.surfaceHover : Style.surfaceHoverClear
 
                     FocusRing {
                         visible: segment.visualFocus
@@ -121,8 +205,11 @@ T.Control {
                     text: segment.text
                     size: 14
                     horizontalAlignment: Text.AlignHCenter
-                    font.weight: segment.selected ? Style.weightMedium : Style.weightRegular
-                    color: segment.selected ? Style.textOnAccent : segment.lit ? Style.ink : Style.inkStatus
+                    font.weight: segment.filled ? Style.weightMedium : Style.weightRegular
+                    color: segment.filled ? Style.textOnAccent : segment.lit ? Style.ink : Style.inkStatus
+                    Behavior on color {
+                        ColorAnimation { duration: Style.motionFast }
+                    }
                 }
             }
         }
