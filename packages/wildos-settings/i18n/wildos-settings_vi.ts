@@ -22876,6 +22876,10 @@
             <source>Hidden while Start is the only button before your apps</source>
             <translation>Ẩn khi Bắt đầu là nút duy nhất trước các ứng dụng</translation>
         </message>
+        <message>
+            <source>A taskbar this small only has room for the time</source>
+            <translation>Thanh tác vụ nhỏ thế này chỉ đủ chỗ cho giờ</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

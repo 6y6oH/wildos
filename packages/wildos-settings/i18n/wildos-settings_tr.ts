@@ -22876,6 +22876,10 @@
             <source>Hidden while Start is the only button before your apps</source>
             <translation>Uygulamalarınızdan önceki tek düğme Başlat olduğunda gizlenir</translation>
         </message>
+        <message>
+            <source>A taskbar this small only has room for the time</source>
+            <translation>Bu kadar küçük bir görev çubuğuna yalnızca saat sığar</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

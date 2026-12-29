@@ -22876,6 +22876,10 @@
             <source>Hidden while Start is the only button before your apps</source>
             <translation>アプリの前にあるボタンがスタートだけのときは非表示になります</translation>
         </message>
+        <message>
+            <source>A taskbar this small only has room for the time</source>
+            <translation>この大きさのタスクバーには時刻しか入りません</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

@@ -22921,6 +22921,10 @@
             <source>Hidden while Start is the only button before your apps</source>
             <translation>Skrita, dokler je Start edini gumb pred aplikacijami</translation>
         </message>
+        <message>
+            <source>A taskbar this small only has room for the time</source>
+            <translation>V tako majhni opravilni vrstici je prostor samo za uro</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

@@ -22891,6 +22891,10 @@
             <source>Hidden while Start is the only button before your apps</source>
             <translation>जब आपके ऐप से पहले केवल स्टार्ट बटन हो तब छिपी रहती है</translation>
         </message>
+        <message>
+            <source>A taskbar this small only has room for the time</source>
+            <translation>इतने छोटे टास्कबार में सिर्फ़ समय के लिए जगह होती है</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

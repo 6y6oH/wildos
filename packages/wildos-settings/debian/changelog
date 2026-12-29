@@ -1,3 +1,9 @@
+wildos-settings (0.1.373) trixie; urgency=medium
+
+  * "Show the full date" says when the taskbar is too small to show a date.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 19:00:00 +0000
+
 wildos-settings (0.1.372) trixie; urgency=medium
 
   * Websites open on a network that answers on encrypted DNS's own port but

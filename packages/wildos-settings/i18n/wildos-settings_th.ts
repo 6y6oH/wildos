@@ -22876,6 +22876,10 @@
             <source>Hidden while Start is the only button before your apps</source>
             <translation>ซ่อนไว้เมื่อปุ่มเริ่มเป็นปุ่มเดียวที่อยู่ก่อนแอปของคุณ</translation>
         </message>
+        <message>
+            <source>A taskbar this small only has room for the time</source>
+            <translation>แถบงานขนาดเล็กเท่านี้มีที่พอสำหรับเวลาเท่านั้น</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

@@ -22876,6 +22876,10 @@
             <source>Hidden while Start is the only button before your apps</source>
             <translation>Rejtve, amíg a Start az egyetlen gomb az alkalmazások előtt</translation>
         </message>
+        <message>
+            <source>A taskbar this small only has room for the time</source>
+            <translation>Egy ilyen kicsi tálcán csak az idő fér el</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

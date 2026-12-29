@@ -22891,6 +22891,10 @@
             <source>Hidden while Start is the only button before your apps</source>
             <translation>Skjult, når Start er den eneste knap før dine apps</translation>
         </message>
+        <message>
+            <source>A taskbar this small only has room for the time</source>
+            <translation>På en så lille proceslinje er der kun plads til klokkeslættet</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

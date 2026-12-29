@@ -22906,6 +22906,10 @@
             <source>Hidden while Start is the only button before your apps</source>
             <translation>Ascunsă cât timp Start este singurul buton înaintea aplicațiilor</translation>
         </message>
+        <message>
+            <source>A taskbar this small only has room for the time</source>
+            <translation>Pe o bară de activități atât de mică încape doar ora</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

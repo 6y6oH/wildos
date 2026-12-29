@@ -22906,6 +22906,10 @@
             <source>Hidden while Start is the only button before your apps</source>
             <translation>Скрыта, пока «Пуск» остаётся единственной кнопкой перед приложениями</translation>
         </message>
+        <message>
+            <source>A taskbar this small only has room for the time</source>
+            <translation>На такой маленькой панели задач помещается только время</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

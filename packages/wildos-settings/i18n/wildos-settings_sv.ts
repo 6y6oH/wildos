@@ -22891,6 +22891,10 @@
             <source>Hidden while Start is the only button before your apps</source>
             <translation>Dold när Start är den enda knappen före apparna</translation>
         </message>
+        <message>
+            <source>A taskbar this small only has room for the time</source>
+            <translation>I ett så litet aktivitetsfält får bara klockslaget plats</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

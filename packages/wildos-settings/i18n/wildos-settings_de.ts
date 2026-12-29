@@ -22891,6 +22891,10 @@
             <source>Hidden while Start is the only button before your apps</source>
             <translation>Ausgeblendet, solange Start die einzige Schaltfläche vor den Apps ist</translation>
         </message>
+        <message>
+            <source>A taskbar this small only has room for the time</source>
+            <translation>In einer so kleinen Taskleiste ist nur Platz für die Uhrzeit</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

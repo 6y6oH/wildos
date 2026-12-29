@@ -69,7 +69,10 @@ PageScroll {
 
     readonly property var clockOptions: [
         { key: "ClockSeconds", title: qsTr("Show seconds in the clock") },
-        { key: "ClockLongDate", title: qsTr("Show the full date"), description: qsTr("The day of the week and the month written out") },
+        { key: "ClockLongDate", title: qsTr("Show the full date"),
+            // Below 46 the taskbar shows the time alone (TaskbarStyle.small).
+            description: System.taskbarSize < 46 ? qsTr("A taskbar this small only has room for the time")
+                                                 : qsTr("The day of the week and the month written out") },
         { key: "BatteryPercent", title: qsTr("Show battery percentage"), description: qsTr("Beside the battery icon, on computers with a battery") },
         // Off unless turned on, and like on Windows 11 only there with more
         // than one keyboard or typing method.

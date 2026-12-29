@@ -22891,6 +22891,10 @@
             <source>Hidden while Start is the only button before your apps</source>
             <translation>Nakatago habang Start lang ang button bago ang iyong mga app</translation>
         </message>
+        <message>
+            <source>A taskbar this small only has room for the time</source>
+            <translation>Oras lang ang kasya sa ganito kaliit na taskbar</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

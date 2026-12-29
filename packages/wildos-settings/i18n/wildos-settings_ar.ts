@@ -22951,6 +22951,10 @@
             <source>Hidden while Start is the only button before your apps</source>
             <translation>مخفي ما دام زر ابدأ هو الزر الوحيد قبل تطبيقاتك</translation>
         </message>
+        <message>
+            <source>A taskbar this small only has room for the time</source>
+            <translation>شريط مهام بهذا الصغر لا يتسع إلا للوقت</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

@@ -22876,6 +22876,10 @@
             <source>Hidden while Start is the only button before your apps</source>
             <translation>Disembunyikan selama Mulai adalah satu-satunya tombol sebelum aplikasi</translation>
         </message>
+        <message>
+            <source>A taskbar this small only has room for the time</source>
+            <translation>Bilah tugas sekecil ini hanya cukup untuk jam</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

@@ -22876,6 +22876,10 @@
             <source>Hidden while Start is the only button before your apps</source>
             <translation>当应用前只有“开始”按钮时隐藏</translation>
         </message>
+        <message>
+            <source>A taskbar this small only has room for the time</source>
+            <translation>任务栏这么小时只能显示时间</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

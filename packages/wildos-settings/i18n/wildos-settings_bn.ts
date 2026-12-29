@@ -22891,6 +22891,10 @@
             <source>Hidden while Start is the only button before your apps</source>
             <translation>আপনার অ্যাপগুলোর আগে শুধু স্টার্ট বোতাম থাকলে লুকানো থাকে</translation>
         </message>
+        <message>
+            <source>A taskbar this small only has room for the time</source>
+            <translation>এত ছোট টাস্কবারে শুধু সময় দেখানোর জায়গা থাকে</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

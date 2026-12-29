@@ -22891,6 +22891,10 @@
             <source>Hidden while Start is the only button before your apps</source>
             <translation>Amagada mentre Inici sigui l'únic botó abans de les aplicacions</translation>
         </message>
+        <message>
+            <source>A taskbar this small only has room for the time</source>
+            <translation>En una barra de tasques tan petita només hi cap l'hora</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

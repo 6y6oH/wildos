@@ -22891,6 +22891,10 @@
             <source>Hidden while Start is the only button before your apps</source>
             <translation>Peidetud, kui Start on ainus nupp enne rakendusi</translation>
         </message>
+        <message>
+            <source>A taskbar this small only has room for the time</source>
+            <translation>Nii väiksele tegumiribale mahub ainult kellaaeg</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

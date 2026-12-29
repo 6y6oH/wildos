@@ -22891,6 +22891,10 @@
             <source>Hidden while Start is the only button before your apps</source>
             <translation>Verborgen zolang Start de enige knop voor je apps is</translation>
         </message>
+        <message>
+            <source>A taskbar this small only has room for the time</source>
+            <translation>Op een taakbalk van dit formaat past alleen de tijd</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

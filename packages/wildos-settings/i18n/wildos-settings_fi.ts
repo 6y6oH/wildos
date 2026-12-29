@@ -22891,6 +22891,10 @@
             <source>Hidden while Start is the only button before your apps</source>
             <translation>Piilotettu, kun Käynnistä on ainoa painike ennen sovelluksia</translation>
         </message>
+        <message>
+            <source>A taskbar this small only has room for the time</source>
+            <translation>Näin pieneen tehtäväpalkkiin mahtuu vain kellonaika</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

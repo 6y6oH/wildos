@@ -22906,6 +22906,10 @@
             <source>Hidden while Start is the only button before your apps</source>
             <translation>Paslēpta, kamēr sākuma poga ir vienīgā pirms lietotnēm</translation>
         </message>
+        <message>
+            <source>A taskbar this small only has room for the time</source>
+            <translation>Tik mazā uzdevumjoslā pietiek vietas tikai laikam</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

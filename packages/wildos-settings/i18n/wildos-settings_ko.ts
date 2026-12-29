@@ -22876,6 +22876,10 @@
             <source>Hidden while Start is the only button before your apps</source>
             <translation>앱 앞에 시작 버튼만 있으면 숨겨집니다</translation>
         </message>
+        <message>
+            <source>A taskbar this small only has room for the time</source>
+            <translation>작업 표시줄이 이렇게 작으면 시간만 표시할 수 있습니다</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>
