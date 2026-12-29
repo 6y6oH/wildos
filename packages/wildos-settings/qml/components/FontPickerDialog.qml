@@ -83,14 +83,12 @@ UI.Dialog {
                     radius: UI.Style.radiusSm
                     color: entry.chosen ? UI.Style.surfaceSelected : entry.hovered ? UI.Style.surfaceHover : "transparent"
 
-                    Rectangle {
-                        visible: entry.chosen
+                    UI.SelectionPill {
                         anchors.left: parent.left
                         anchors.verticalCenter: parent.verticalCenter
-                        width: 3
-                        height: 16
-                        radius: 1.5
-                        color: UI.Style.accent
+                        current: entry.chosen
+                        group: "fonts"
+                        length: 16
                     }
                 }
 

@@ -220,6 +220,7 @@ T.Popup {
                 component DialogButton: T.Button {
                     id: button
                     property bool primary: false
+                    transform: UI.Press { pressed: button.pressed }
                     Layout.fillWidth: true
                     Layout.preferredWidth: 1
                     implicitHeight: Math.max(40, Math.ceil(buttonLabel.implicitHeight) + 16)
@@ -266,11 +267,8 @@ T.Popup {
         }
     }
 
-    enter: Transition {
-        NumberAnimation { property: "opacity"; from: 0; to: 1; duration: UI.Style.motionFast; easing: UI.Style.easeOut }
-        NumberAnimation { property: "scale"; from: UI.Style.scaleEnter; to: 1; duration: UI.Style.motionNormal; easing: UI.Style.easeOut }
-    }
-    exit: Transition {
-        NumberAnimation { property: "opacity"; from: 1; to: 0; duration: UI.Style.motionFast; easing.type: UI.Style.easeExit }
-    }
+    readonly property UI.DialogMotion motion: UI.DialogMotion { popup: dialog }
+    enter: motion.enter
+    exit: motion.exit
+    opacity: motion.opacity
 }

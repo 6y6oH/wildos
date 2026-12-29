@@ -288,7 +288,7 @@ UI.AppWindow {
         id: toolbar
         visible: window.full && window.primary
         anchors.horizontalCenter: parent.horizontalCenter
-        y: window.toolbarShown ? 0 : -height - 2
+        y: (height + 2) * (shown.value - 1)
         width: toolRow.implicitWidth + 24
         height: 48
         bottomLeftRadius: 14
@@ -297,8 +297,10 @@ UI.AppWindow {
         border.width: 1
         border.color: UI.Style.borderOnWallpaper
         z: 10
-        Behavior on y {
-            NumberAnimation { duration: UI.Style.motionNormal; easing: UI.Style.easeOut }
+        UI.Spring {
+            id: shown
+            motion: to > 0 ? UI.Style.springOpen : UI.Style.springClose
+            to: window.toolbarShown ? 1 : 0
         }
         HoverHandler {
             onHoveredChanged: if (hovered) window.hoverTop = true; else if (!window.pinned) leaveTimer.restart()
@@ -522,59 +524,59 @@ UI.AppWindow {
         iconColor: UI.Style.iconMuted
         focusPolicy: Qt.NoFocus
     }
-    component ToolText: Rectangle {
+    component ToolText: T.AbstractButton {
         id: tool
-        property string text
         property string glyph
         property string iconName
         property bool on: false
         property color colour: UI.Style.inkOnWallpaper
-        signal clicked()
         implicitWidth: toolLabelRow.implicitWidth + 20
         implicitHeight: 34
-        radius: 8
-        color: on ? UI.Style.controlOnWallpaperSelected : toolMouse.containsMouse ? UI.Style.controlOnWallpaperHover : "transparent"
+        transform: UI.Press { pressed: tool.pressed }
+        hoverEnabled: true
+        focusPolicy: Qt.NoFocus
         Accessible.role: Accessible.Button
         Accessible.name: text
-        Row {
-            id: toolLabelRow
-            anchors.centerIn: parent
-            spacing: 8
-            UI.Glyph {
-                visible: tool.glyph.length > 0
-                anchors.verticalCenter: parent.verticalCenter
-                width: 15
-                height: 15
-                path: tool.glyph
-                color: tool.colour
-            }
-            UI.Icon {
-                visible: tool.iconName.length > 0
-                anchors.verticalCenter: parent.verticalCenter
-                name: tool.iconName
-                size: 15
-                color: tool.colour
-            }
-            UI.Label {
-                anchors.verticalCenter: parent.verticalCenter
-                text: tool.text
-                size: 14
-                font.weight: UI.Style.weightSemiBold
-                color: tool.colour
-            }
+        background: Rectangle {
+            radius: 8
+            color: tool.on ? UI.Style.controlOnWallpaperSelected : tool.hovered ? UI.Style.controlOnWallpaperHover : "transparent"
         }
-        MouseArea {
-            id: toolMouse
-            anchors.fill: parent
-            hoverEnabled: true
-            onClicked: tool.clicked()
+        contentItem: Item {
+            Row {
+                id: toolLabelRow
+                anchors.centerIn: parent
+                spacing: 8
+                UI.Glyph {
+                    visible: tool.glyph.length > 0
+                    anchors.verticalCenter: parent.verticalCenter
+                    width: 15
+                    height: 15
+                    path: tool.glyph
+                    color: tool.colour
+                }
+                UI.Icon {
+                    visible: tool.iconName.length > 0
+                    anchors.verticalCenter: parent.verticalCenter
+                    name: tool.iconName
+                    size: 15
+                    color: tool.colour
+                }
+                UI.Label {
+                    anchors.verticalCenter: parent.verticalCenter
+                    text: tool.text
+                    size: 14
+                    font.weight: UI.Style.weightSemiBold
+                    color: tool.colour
+                }
+            }
         }
     }
     component ToolMenu: T.Popup {
         id: menu
         default property alias rows: menuColumn.data
         function openAt(item) {
-            const p = item.mapToItem(null, 0, item.height + 6);
+            // From its row: the button itself is still sunk under the press.
+            const p = item.parent.mapToItem(null, item.x, item.y + item.height + 6);
             x = Math.min(p.x, window.width - width - 8);
             y = p.y;
             open();

@@ -83,25 +83,34 @@ Item {
             border.width: 1
             border.color: UI.Style.borderField
 
+            UI.SegmentFill {
+                id: kindFill
+                chosen: CaptureApp.recordMode ? record : screenshot
+                radius: UI.Style.radiusSm
+                color: UI.Style.surfaceSelected
+            }
+
             Row {
                 id: kinds
                 anchors.centerIn: parent
 
-                UI.SegmentButton {
+                ChoiceButton {
+                    id: screenshot
                     height: 26
                     focusPolicy: Qt.NoFocus
-                    checkable: false
                     text: qsTr("Screenshot")
                     checked: !CaptureApp.recordMode
+                    onPressedChanged: kindFill.under = pressed ? screenshot : null
                     onClicked: CaptureApp.recordMode = false
                 }
-                UI.SegmentButton {
+                ChoiceButton {
+                    id: record
                     height: 26
                     focusPolicy: Qt.NoFocus
-                    checkable: false
                     text: qsTr("Record")
                     enabled: CaptureApp.canRecord
                     checked: CaptureApp.recordMode
+                    onPressedChanged: kindFill.under = pressed ? record : null
                     onClicked: CaptureApp.recordMode = true
                 }
                 // Paper rather than the screen: opens the Scan window.

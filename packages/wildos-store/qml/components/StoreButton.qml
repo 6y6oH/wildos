@@ -50,6 +50,7 @@ T.AbstractButton {
 
     implicitWidth: alignRight ? Math.max(slotWidth, pillWidth, statusLabel.visible ? Math.ceil(statusLabel.implicitWidth) : 0) : (ring ? minWidth : pillWidth)
     implicitHeight: buttonHeight + (statusLabel.visible ? statusLabel.implicitHeight + 3 : 0)
+    transform: UI.Press { pressed: control.pressed }
     hoverEnabled: true
     focusPolicy: Qt.TabFocus
     enabled: !!app && ["nospace", "installed", "installing", "removing"].indexOf(shown) < 0
@@ -85,7 +86,8 @@ T.AbstractButton {
         // Cancelling back to Get is not an arrival.
         if (wasRing && ["open", "installed", "update"].indexOf(shown) >= 0) {
             if (!UI.Style.reducedMotion) {
-                spring.restart();
+                arrival.jump(0.72);
+                arrival.to = 1;
             }
             landed();
         }
@@ -152,18 +154,15 @@ T.AbstractButton {
             height: control.buttonHeight
             opacity: control.ring ? 0 : 1
             transformOrigin: Item.Center
+            scale: arrival.value
             Behavior on opacity {
                 NumberAnimation { duration: UI.Style.hoverDuration }
             }
 
-            NumberAnimation {
-                id: spring
-                target: pillLayer
-                property: "scale"
-                from: 0.72
+            UI.Spring {
+                id: arrival
+                motion: UI.Style.springRelease
                 to: 1
-                duration: 300
-                easing: UI.Style.easeOut
             }
 
             Rectangle {

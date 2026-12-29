@@ -1,3 +1,11 @@
+wildos-settings (0.1.367) trixie; urgency=medium
+
+  * Strips of choices, the fingerprint buttons and the page's own dialogs
+    move like the rest of Wild OS: the fill slides to the new choice, and a
+    dialog grows out of the button that opened it.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 10:56:55 +0000
+
 wildos-settings (0.1.366) trixie; urgency=medium
 
   * Updates shows what was installed since the last restart while a restart

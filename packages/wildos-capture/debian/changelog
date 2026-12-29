@@ -1,3 +1,10 @@
+wildos-capture (0.1.32) trixie; urgency=medium
+
+  * The toolbar's buttons give under a press, and the fill of Screenshot
+    and Record slides to the new choice.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 10:56:55 +0000
+
 wildos-capture (0.1.31) trixie; urgency=medium
 
   * No longer wakes the processor 60 times a second while it is open and

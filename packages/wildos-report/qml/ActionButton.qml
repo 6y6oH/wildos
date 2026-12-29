@@ -13,6 +13,7 @@ T.Button {
 
     implicitWidth: row.implicitWidth + 32
     implicitHeight: 32
+    transform: UI.Press { pressed: control.pressed }
     hoverEnabled: true
     focusPolicy: Qt.StrongFocus
     opacity: enabled ? 1 : 0.5

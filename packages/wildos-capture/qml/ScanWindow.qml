@@ -165,20 +165,32 @@ UI.AppWindow {
         border.width: 1
         border.color: UI.Style.borderField
 
+        readonly property int currentIndex: options.findIndex(o => o.value === value)
+
+        UI.SegmentFill {
+            id: choiceFill
+            parts: segmentRepeater
+            index: choices.currentIndex
+            radius: UI.Style.radiusSm
+            color: UI.Style.surfaceSelected
+        }
+
         Row {
             anchors.left: parent.left
             anchors.leftMargin: 3
             anchors.verticalCenter: parent.verticalCenter
 
             Repeater {
+                id: segmentRepeater
                 model: choices.options
-                delegate: UI.SegmentButton {
+                delegate: ChoiceButton {
+                    id: part
                     required property var modelData
                     height: 26
-                    checkable: false
                     text: modelData.text
                     checked: choices.value === modelData.value
                     enabled: choices.available.length === 0 || choices.available.indexOf(modelData.value) >= 0
+                    onPressedChanged: choiceFill.under = pressed ? part : null
                     onClicked: choices.chosen(modelData.value)
                 }
             }

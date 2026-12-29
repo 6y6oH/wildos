@@ -54,6 +54,7 @@ PageFlick {
 
             AppIcon {
                 id: bigIcon
+                scale: bounce.value
                 anchors.fill: parent
                 size: parent.side
                 source: page.app ? page.app.iconSource : ""
@@ -68,10 +69,11 @@ PageFlick {
             }
 
             // A small hop when the app has just arrived.
-            SequentialAnimation {
+            UI.Spring {
                 id: bounce
-                NumberAnimation { target: bigIcon; property: "scale"; to: 1.07; duration: 140; easing: UI.Style.easeOut }
-                NumberAnimation { target: bigIcon; property: "scale"; to: 1; duration: 280; easing: UI.Style.easeOut }
+                motion: to > 1 ? UI.Style.springPress : UI.Style.springRelease
+                to: 1
+                onSettled: to = 1
             }
         }
 
@@ -116,7 +118,7 @@ PageFlick {
                     Layout.alignment: Qt.AlignVCenter
                     big: true
                     app: page.app
-                    onLanded: if (!UI.Style.reducedMotion) bounce.restart()
+                    onLanded: if (!UI.Style.reducedMotion) bounce.to = 1.07
                 }
 
                 // Beside the ring while it works: what is happening, how far

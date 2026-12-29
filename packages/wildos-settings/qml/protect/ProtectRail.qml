@@ -81,14 +81,12 @@ Rectangle {
                 color: here ? UI.Style.surfaceSelected : "transparent"
                 opacity: included || here ? 1 : 0.5
 
-                Rectangle {
-                    visible: item.here
+                UI.SelectionPill {
                     x: -4
                     y: 11
-                    width: 3
-                    height: 16
-                    radius: 2
-                    color: UI.Style.accent
+                    current: item.here
+                    group: "protect"
+                    length: 16
                 }
 
                 RowLayout {
