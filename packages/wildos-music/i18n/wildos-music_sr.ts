@@ -679,4 +679,19 @@
             <translation>Пусти</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Припрема</translation>
+        </message>
+        <message>
+            <source>Plays the music on this PC</source>
+            <translation>Пушта музику са овог рачунара</translation>
+        </message>
+        <message>
+            <source>Nothing streamed</source>
+            <translation>Ништа се не стримује</translation>
+        </message>
+    </context>
 </TS>

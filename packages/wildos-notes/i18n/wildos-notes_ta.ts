@@ -700,4 +700,19 @@
             <translation>Super+Alt+N, குறிப்புகள் மூடியிருந்தாலும்</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>தயாராகிறது</translation>
+        </message>
+        <message>
+            <source>Notes kept as files on this PC</source>
+            <translation>இந்தக் கணினியில் கோப்புகளாக வைக்கப்படும் குறிப்புகள்</translation>
+        </message>
+        <message>
+            <source>Super+Alt+N for a quick note</source>
+            <translation>விரைவுக் குறிப்புக்கு Super+Alt+N</translation>
+        </message>
+    </context>
 </TS>

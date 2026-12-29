@@ -7646,6 +7646,37 @@ byla přečtena %4.</translation>
         </message>
     </context>
     <context>
+        <name>Splash</name>
+        <message>
+            <source>Calendar</source>
+            <translation>Kalendář</translation>
+        </message>
+        <message>
+            <source>Opening your calendar</source>
+            <translation>Otevírání kalendáře</translation>
+        </message>
+        <message>
+            <source>Google, iCloud and CalDAV calendars</source>
+            <translation>Kalendáře Google, iCloud a CalDAV</translation>
+        </message>
+        <message>
+            <source>Reminders from sign-in</source>
+            <translation>Připomenutí od přihlášení</translation>
+        </message>
+        <message>
+            <source>Mail</source>
+            <translation>Pošta</translation>
+        </message>
+        <message>
+            <source>Opening your inbox</source>
+            <translation>Otevírání doručené pošty</translation>
+        </message>
+        <message>
+            <source>Gmail, iCloud and other IMAP accounts</source>
+            <translation>Gmail, iCloud a další účty IMAP</translation>
+        </message>
+    </context>
+    <context>
         <name>SuggestionList</name>
         <message>
             <source>Suggested people</source>

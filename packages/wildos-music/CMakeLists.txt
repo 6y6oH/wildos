@@ -50,7 +50,7 @@ install(TARGETS wildos-music RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR})
 install(FILES data/org.wildos.music.desktop DESTINATION ${CMAKE_INSTALL_DATADIR}/applications)
 install(FILES data/org.wildos.music.metainfo.xml DESTINATION ${CMAKE_INSTALL_DATADIR}/metainfo)
 # Also in the WildOS icon theme (wildos-branding); here too so Music has
-# its icon under any theme.
+# its icon under any theme, and the splash reads it from here.
 install(FILES data/wildos-music.svg DESTINATION ${CMAKE_INSTALL_DATADIR}/icons/hicolor/scalable/apps)
 
 # Translations: i18n/<package>_<lang>.ts, compiled to .qm and loaded by

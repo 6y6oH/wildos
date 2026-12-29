@@ -868,4 +868,23 @@
             <translation>The Unarchiver ने हे आर्काइव्ह क्रमाबाहेर सूचीबद्ध केले.</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Opening %1</source>
+            <translation>%1 उघडत आहे</translation>
+        </message>
+        <message>
+            <source>Getting ready</source>
+            <translation>तयारी सुरू आहे</translation>
+        </message>
+        <message>
+            <source>ZIP, 7z, RAR, TAR and GZ</source>
+            <translation>ZIP, 7z, RAR, TAR आणि GZ</translation>
+        </message>
+        <message>
+            <source>Read only until you extract</source>
+            <translation>एक्स्ट्रॅक्ट करेपर्यंत फक्त वाचनीय</translation>
+        </message>
+    </context>
 </TS>

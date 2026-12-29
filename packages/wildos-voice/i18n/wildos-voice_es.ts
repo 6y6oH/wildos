@@ -401,4 +401,19 @@
             <translation>Ayer, %1</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Preparando</translation>
+        </message>
+        <message>
+            <source>Record, mark and transcribe</source>
+            <translation>Graba, marca y transcribe</translation>
+        </message>
+        <message>
+            <source>Transcripts made on this PC</source>
+            <translation>Transcripciones hechas en este PC</translation>
+        </message>
+    </context>
 </TS>

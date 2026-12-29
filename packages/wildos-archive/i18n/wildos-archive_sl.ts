@@ -868,4 +868,23 @@
             <translation>The Unarchiver je ta arhiv navedel v napačnem vrstnem redu.</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Opening %1</source>
+            <translation>Odpiranje %1</translation>
+        </message>
+        <message>
+            <source>Getting ready</source>
+            <translation>Priprava</translation>
+        </message>
+        <message>
+            <source>ZIP, 7z, RAR, TAR and GZ</source>
+            <translation>ZIP, 7z, RAR, TAR in GZ</translation>
+        </message>
+        <message>
+            <source>Read only until you extract</source>
+            <translation>Samo za branje, dokler ne razširite</translation>
+        </message>
+    </context>
 </TS>

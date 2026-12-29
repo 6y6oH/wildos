@@ -840,4 +840,39 @@
             <translation>Combina formes</translation>
         </message>
     </context>
+    <context>
+        <name>Splash</name>
+        <message>
+            <source>Starting up</source>
+            <translation>S'està iniciant</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>S'està obrint %1</translation>
+        </message>
+        <message>
+            <source>Opening a new workbook</source>
+            <translation>S'està obrint un llibre nou</translation>
+        </message>
+        <message>
+            <source>Opening a new presentation</source>
+            <translation>S'està obrint una presentació nova</translation>
+        </message>
+        <message>
+            <source>Opening a new document</source>
+            <translation>S'està obrint un document nou</translation>
+        </message>
+        <message>
+            <source>Opens and saves Excel files</source>
+            <translation>Obre i desa fitxers d'Excel</translation>
+        </message>
+        <message>
+            <source>Opens and saves PowerPoint files</source>
+            <translation>Obre i desa fitxers de PowerPoint</translation>
+        </message>
+        <message>
+            <source>Opens and saves Word files</source>
+            <translation>Obre i desa fitxers de Word</translation>
+        </message>
+    </context>
 </TS>

@@ -700,4 +700,19 @@
             <translation>Super+Alt+N, ka siis, kui Märkmed on suletud</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Ettevalmistamine</translation>
+        </message>
+        <message>
+            <source>Notes kept as files on this PC</source>
+            <translation>Märkmed failidena selles arvutis</translation>
+        </message>
+        <message>
+            <source>Super+Alt+N for a quick note</source>
+            <translation>Super+Alt+N kiirmärkme jaoks</translation>
+        </message>
+    </context>
 </TS>

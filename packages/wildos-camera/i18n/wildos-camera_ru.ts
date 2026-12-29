@@ -146,4 +146,19 @@
             <translation>Этого файла больше нет.</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Подготовка</translation>
+        </message>
+        <message>
+            <source>Photos and videos from your webcam</source>
+            <translation>Фото и видео с веб-камеры</translation>
+        </message>
+        <message>
+            <source>Kept in Pictures and Videos</source>
+            <translation>Хранятся в папках «Изображения» и «Видео»</translation>
+        </message>
+    </context>
 </TS>

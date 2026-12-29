@@ -372,4 +372,19 @@
             <translation>Јачина звука</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Припрема</translation>
+        </message>
+        <message>
+            <source>Plays almost any video file</source>
+            <translation>Пушта скоро сваку видео датотеку</translation>
+        </message>
+        <message>
+            <source>Picks up where you left off</source>
+            <translation>Наставља где сте стали</translation>
+        </message>
+    </context>
 </TS>

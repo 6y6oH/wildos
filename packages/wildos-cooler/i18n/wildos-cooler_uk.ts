@@ -1666,5 +1666,13 @@
             <source>Cooler</source>
             <translation>Охолоджувач</translation>
         </message>
+        <message>
+            <source>Getting ready</source>
+            <translation>Підготовка</translation>
+        </message>
+        <message>
+            <source>Screen, pump and fans</source>
+            <translation>Екран, помпа й вентилятори</translation>
+        </message>
     </context>
 </TS>

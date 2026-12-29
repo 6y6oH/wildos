@@ -372,4 +372,19 @@
             <translation>Lydstyrke</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Gør klar</translation>
+        </message>
+        <message>
+            <source>Plays almost any video file</source>
+            <translation>Afspiller næsten alle videofiler</translation>
+        </message>
+        <message>
+            <source>Picks up where you left off</source>
+            <translation>Fortsætter, hvor du slap</translation>
+        </message>
+    </context>
 </TS>

@@ -401,4 +401,19 @@
             <translation>昨日 %1</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>準備しています</translation>
+        </message>
+        <message>
+            <source>Record, mark and transcribe</source>
+            <translation>録音、マーク、文字起こし</translation>
+        </message>
+        <message>
+            <source>Transcripts made on this PC</source>
+            <translation>文字起こしはこの PC で作成</translation>
+        </message>
+    </context>
 </TS>

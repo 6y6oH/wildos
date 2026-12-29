@@ -840,4 +840,39 @@
             <translation>Συγχώνευση σχημάτων</translation>
         </message>
     </context>
+    <context>
+        <name>Splash</name>
+        <message>
+            <source>Starting up</source>
+            <translation>Εκκίνηση</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>Άνοιγμα του %1</translation>
+        </message>
+        <message>
+            <source>Opening a new workbook</source>
+            <translation>Άνοιγμα νέου βιβλίου εργασίας</translation>
+        </message>
+        <message>
+            <source>Opening a new presentation</source>
+            <translation>Άνοιγμα νέας παρουσίασης</translation>
+        </message>
+        <message>
+            <source>Opening a new document</source>
+            <translation>Άνοιγμα νέου εγγράφου</translation>
+        </message>
+        <message>
+            <source>Opens and saves Excel files</source>
+            <translation>Ανοίγει και αποθηκεύει αρχεία Excel</translation>
+        </message>
+        <message>
+            <source>Opens and saves PowerPoint files</source>
+            <translation>Ανοίγει και αποθηκεύει αρχεία PowerPoint</translation>
+        </message>
+        <message>
+            <source>Opens and saves Word files</source>
+            <translation>Ανοίγει και αποθηκεύει αρχεία Word</translation>
+        </message>
+    </context>
 </TS>

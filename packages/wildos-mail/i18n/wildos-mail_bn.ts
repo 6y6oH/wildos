@@ -7638,6 +7638,37 @@ was read on %4.</source>
         </message>
     </context>
     <context>
+        <name>Splash</name>
+        <message>
+            <source>Calendar</source>
+            <translation>ক্যালেন্ডার</translation>
+        </message>
+        <message>
+            <source>Opening your calendar</source>
+            <translation>আপনার ক্যালেন্ডার খোলা হচ্ছে</translation>
+        </message>
+        <message>
+            <source>Google, iCloud and CalDAV calendars</source>
+            <translation>Google, iCloud ও CalDAV ক্যালেন্ডার</translation>
+        </message>
+        <message>
+            <source>Reminders from sign-in</source>
+            <translation>সাইন ইন থেকে রিমাইন্ডার</translation>
+        </message>
+        <message>
+            <source>Mail</source>
+            <translation>মেইল</translation>
+        </message>
+        <message>
+            <source>Opening your inbox</source>
+            <translation>আপনার ইনবক্স খোলা হচ্ছে</translation>
+        </message>
+        <message>
+            <source>Gmail, iCloud and other IMAP accounts</source>
+            <translation>Gmail, iCloud ও অন্যান্য IMAP অ্যাকাউন্ট</translation>
+        </message>
+    </context>
+    <context>
         <name>SuggestionList</name>
         <message>
             <source>Suggested people</source>

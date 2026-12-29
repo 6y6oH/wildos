@@ -718,4 +718,23 @@
             <translation>%1 ページ</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Opening %1</source>
+            <translation>%1 を開いています</translation>
+        </message>
+        <message>
+            <source>Getting ready</source>
+            <translation>準備しています</translation>
+        </message>
+        <message>
+            <source>Read, fill in and sign</source>
+            <translation>読む、入力する、署名する</translation>
+        </message>
+        <message>
+            <source>The original stays as it is</source>
+            <translation>元のファイルは変更されません</translation>
+        </message>
+    </context>
 </TS>

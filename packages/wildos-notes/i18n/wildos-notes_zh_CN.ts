@@ -698,4 +698,19 @@
             <translation>Win+Alt+N，即使“笔记”已关闭</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>正在准备</translation>
+        </message>
+        <message>
+            <source>Notes kept as files on this PC</source>
+            <translation>以文件形式保存在这台电脑上的笔记</translation>
+        </message>
+        <message>
+            <source>Super+Alt+N for a quick note</source>
+            <translation>Win+Alt+N 打开快速笔记</translation>
+        </message>
+    </context>
 </TS>

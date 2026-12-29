@@ -947,4 +947,15 @@
             <translation>คุณเป็นผู้เลือกวิธี</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>กำลังเตรียมพร้อม</translation>
+        </message>
+        <message>
+            <source>Tell us what went wrong</source>
+            <translation>บอกเราว่าเกิดอะไรผิดพลาด</translation>
+        </message>
+    </context>
 </TS>

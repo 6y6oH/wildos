@@ -840,4 +840,39 @@
             <translation>合并形状</translation>
         </message>
     </context>
+    <context>
+        <name>Splash</name>
+        <message>
+            <source>Starting up</source>
+            <translation>正在启动</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>正在打开 %1</translation>
+        </message>
+        <message>
+            <source>Opening a new workbook</source>
+            <translation>正在打开新工作簿</translation>
+        </message>
+        <message>
+            <source>Opening a new presentation</source>
+            <translation>正在打开新演示文稿</translation>
+        </message>
+        <message>
+            <source>Opening a new document</source>
+            <translation>正在打开新文档</translation>
+        </message>
+        <message>
+            <source>Opens and saves Excel files</source>
+            <translation>打开并保存 Excel 文件</translation>
+        </message>
+        <message>
+            <source>Opens and saves PowerPoint files</source>
+            <translation>打开并保存 PowerPoint 文件</translation>
+        </message>
+        <message>
+            <source>Opens and saves Word files</source>
+            <translation>打开并保存 Word 文件</translation>
+        </message>
+    </context>
 </TS>

@@ -1666,5 +1666,13 @@
             <source>Cooler</source>
             <translation>Cooler</translation>
         </message>
+        <message>
+            <source>Getting ready</source>
+            <translation>Příprava</translation>
+        </message>
+        <message>
+            <source>Screen, pump and fans</source>
+            <translation>Displej, čerpadlo a ventilátory</translation>
+        </message>
     </context>
 </TS>

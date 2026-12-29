@@ -372,4 +372,19 @@
             <translation>Hlasitosť</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Pripravuje sa</translation>
+        </message>
+        <message>
+            <source>Plays almost any video file</source>
+            <translation>Prehrá takmer akýkoľvek videosúbor</translation>
+        </message>
+        <message>
+            <source>Picks up where you left off</source>
+            <translation>Pokračuje tam, kde ste skončili</translation>
+        </message>
+    </context>
 </TS>

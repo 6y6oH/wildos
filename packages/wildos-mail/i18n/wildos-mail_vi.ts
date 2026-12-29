@@ -7630,6 +7630,37 @@ Chủ đề: %2
         </message>
     </context>
     <context>
+        <name>Splash</name>
+        <message>
+            <source>Calendar</source>
+            <translation>Lịch</translation>
+        </message>
+        <message>
+            <source>Opening your calendar</source>
+            <translation>Đang mở lịch của bạn</translation>
+        </message>
+        <message>
+            <source>Google, iCloud and CalDAV calendars</source>
+            <translation>Lịch Google, iCloud và CalDAV</translation>
+        </message>
+        <message>
+            <source>Reminders from sign-in</source>
+            <translation>Lời nhắc từ khi đăng nhập</translation>
+        </message>
+        <message>
+            <source>Mail</source>
+            <translation>Thư</translation>
+        </message>
+        <message>
+            <source>Opening your inbox</source>
+            <translation>Đang mở hộp thư đến của bạn</translation>
+        </message>
+        <message>
+            <source>Gmail, iCloud and other IMAP accounts</source>
+            <translation>Gmail, iCloud và các tài khoản IMAP khác</translation>
+        </message>
+    </context>
+    <context>
         <name>SuggestionList</name>
         <message>
             <source>Suggested people</source>

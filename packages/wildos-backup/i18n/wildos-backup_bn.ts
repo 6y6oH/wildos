@@ -1383,4 +1383,19 @@
             <translation>বাতিল</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>প্রস্তুত হচ্ছে</translation>
+        </message>
+        <message>
+            <source>Backs up to your own drive</source>
+            <translation>আপনার নিজের ড্রাইভে ব্যাকআপ নেয়</translation>
+        </message>
+        <message>
+            <source>Encrypted</source>
+            <translation>এনক্রিপ্টেড</translation>
+        </message>
+    </context>
 </TS>

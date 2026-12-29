@@ -868,4 +868,23 @@
             <translation>Το The Unarchiver απαρίθμησε αυτό το αρχείο συμπίεσης με λάθος σειρά.</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Opening %1</source>
+            <translation>Άνοιγμα του %1</translation>
+        </message>
+        <message>
+            <source>Getting ready</source>
+            <translation>Προετοιμασία</translation>
+        </message>
+        <message>
+            <source>ZIP, 7z, RAR, TAR and GZ</source>
+            <translation>ZIP, 7z, RAR, TAR και GZ</translation>
+        </message>
+        <message>
+            <source>Read only until you extract</source>
+            <translation>Μόνο για ανάγνωση μέχρι να κάνετε εξαγωγή</translation>
+        </message>
+    </context>
 </TS>

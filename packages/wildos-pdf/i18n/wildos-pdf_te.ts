@@ -720,4 +720,23 @@
             <translation>పేజీ %1</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Opening %1</source>
+            <translation>%1 తెరవబడుతోంది</translation>
+        </message>
+        <message>
+            <source>Getting ready</source>
+            <translation>సిద్ధం అవుతోంది</translation>
+        </message>
+        <message>
+            <source>Read, fill in and sign</source>
+            <translation>చదవండి, నింపండి మరియు సంతకం చేయండి</translation>
+        </message>
+        <message>
+            <source>The original stays as it is</source>
+            <translation>అసలు ఫైల్ అలాగే ఉంటుంది</translation>
+        </message>
+    </context>
 </TS>

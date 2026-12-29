@@ -698,4 +698,19 @@
             <translation>Super+Alt+N, akkor is, ha a Jegyzetek be van zárva</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Előkészítés</translation>
+        </message>
+        <message>
+            <source>Notes kept as files on this PC</source>
+            <translation>Jegyzetek fájlként ezen a számítógépen</translation>
+        </message>
+        <message>
+            <source>Super+Alt+N for a quick note</source>
+            <translation>Super+Alt+N egy gyorsjegyzethez</translation>
+        </message>
+    </context>
 </TS>

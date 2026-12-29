@@ -146,4 +146,19 @@
             <translation>Esse ficheiro já não existe.</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>A preparar</translation>
+        </message>
+        <message>
+            <source>Photos and videos from your webcam</source>
+            <translation>Fotografias e vídeos da sua webcam</translation>
+        </message>
+        <message>
+            <source>Kept in Pictures and Videos</source>
+            <translation>Guardados em Imagens e Vídeos</translation>
+        </message>
+    </context>
 </TS>

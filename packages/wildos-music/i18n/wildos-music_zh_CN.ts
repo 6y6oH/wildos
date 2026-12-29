@@ -679,4 +679,19 @@
             <translation>播放</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>正在准备</translation>
+        </message>
+        <message>
+            <source>Plays the music on this PC</source>
+            <translation>播放这台电脑上的音乐</translation>
+        </message>
+        <message>
+            <source>Nothing streamed</source>
+            <translation>无流媒体</translation>
+        </message>
+    </context>
 </TS>

@@ -700,4 +700,19 @@
             <translation>గమనికలు మూసి ఉన్నప్పుడు కూడా Super+Alt+N</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>సిద్ధం అవుతోంది</translation>
+        </message>
+        <message>
+            <source>Notes kept as files on this PC</source>
+            <translation>ఈ PCలో ఫైళ్లుగా ఉంచబడే గమనికలు</translation>
+        </message>
+        <message>
+            <source>Super+Alt+N for a quick note</source>
+            <translation>త్వరిత నోట్ కోసం Super+Alt+N</translation>
+        </message>
+    </context>
 </TS>

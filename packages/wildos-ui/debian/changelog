@@ -1,3 +1,10 @@
+wildos-ui (0.1.122) trixie; urgency=medium
+
+  * The opening screen Wild OS's own apps share is for all of them again, not
+    only Capture.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 22:30:00 +0000
+
 wildos-ui (0.1.121) trixie; urgency=medium
 
   * The words on a button sit in its middle; they were a pixel or two high

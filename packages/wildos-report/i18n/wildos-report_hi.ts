@@ -947,4 +947,15 @@
             <translation>तरीका आपकी पसंद</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>तैयार हो रहा है</translation>
+        </message>
+        <message>
+            <source>Tell us what went wrong</source>
+            <translation>हमें बताएँ कि क्या गड़बड़ हुई</translation>
+        </message>
+    </context>
 </TS>

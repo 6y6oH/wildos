@@ -146,4 +146,19 @@
             <translation>Šī faila vairs nav.</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Notiek sagatavošana</translation>
+        </message>
+        <message>
+            <source>Photos and videos from your webcam</source>
+            <translation>Fotoattēli un video no tīmekļa kameras</translation>
+        </message>
+        <message>
+            <source>Kept in Pictures and Videos</source>
+            <translation>Glabājas mapēs Attēli un Video</translation>
+        </message>
+    </context>
 </TS>

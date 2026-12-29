@@ -1664,5 +1664,13 @@
             <source>Cooler</source>
             <translation>Cooler</translation>
         </message>
+        <message>
+            <source>Getting ready</source>
+            <translation>Ettevalmistamine</translation>
+        </message>
+        <message>
+            <source>Screen, pump and fans</source>
+            <translation>Ekraan, pump ja ventilaatorid</translation>
+        </message>
     </context>
 </TS>

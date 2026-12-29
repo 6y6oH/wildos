@@ -7638,6 +7638,37 @@ was read on %4.</source>
         </message>
     </context>
     <context>
+        <name>Splash</name>
+        <message>
+            <source>Calendar</source>
+            <translation>Ημερολόγιο</translation>
+        </message>
+        <message>
+            <source>Opening your calendar</source>
+            <translation>Άνοιγμα του ημερολογίου σας</translation>
+        </message>
+        <message>
+            <source>Google, iCloud and CalDAV calendars</source>
+            <translation>Ημερολόγια Google, iCloud και CalDAV</translation>
+        </message>
+        <message>
+            <source>Reminders from sign-in</source>
+            <translation>Υπενθυμίσεις από την είσοδο</translation>
+        </message>
+        <message>
+            <source>Mail</source>
+            <translation>Αλληλογραφία</translation>
+        </message>
+        <message>
+            <source>Opening your inbox</source>
+            <translation>Άνοιγμα των εισερχομένων σας</translation>
+        </message>
+        <message>
+            <source>Gmail, iCloud and other IMAP accounts</source>
+            <translation>Gmail, iCloud και άλλοι λογαριασμοί IMAP</translation>
+        </message>
+    </context>
+    <context>
         <name>SuggestionList</name>
         <message>
             <source>Suggested people</source>

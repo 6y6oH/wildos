@@ -679,4 +679,19 @@
             <translation>Toista</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Valmistellaan</translation>
+        </message>
+        <message>
+            <source>Plays the music on this PC</source>
+            <translation>Toistaa tämän tietokoneen musiikkia</translation>
+        </message>
+        <message>
+            <source>Nothing streamed</source>
+            <translation>Ei suoratoistoa</translation>
+        </message>
+    </context>
 </TS>

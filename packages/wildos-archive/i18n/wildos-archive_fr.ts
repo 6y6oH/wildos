@@ -868,4 +868,23 @@
             <translation>The Unarchiver a listé cette archive dans le désordre.</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Opening %1</source>
+            <translation>Ouverture de %1</translation>
+        </message>
+        <message>
+            <source>Getting ready</source>
+            <translation>Préparation</translation>
+        </message>
+        <message>
+            <source>ZIP, 7z, RAR, TAR and GZ</source>
+            <translation>ZIP, 7z, RAR, TAR et GZ</translation>
+        </message>
+        <message>
+            <source>Read only until you extract</source>
+            <translation>En lecture seule jusqu'à l'extraction</translation>
+        </message>
+    </context>
 </TS>

@@ -947,4 +947,15 @@
             <translation>Sinu valik, kuidas</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Ettevalmistamine</translation>
+        </message>
+        <message>
+            <source>Tell us what went wrong</source>
+            <translation>Ütle meile, mis läks valesti</translation>
+        </message>
+    </context>
 </TS>

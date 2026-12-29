@@ -840,4 +840,39 @@
             <translation>دمج الأشكال</translation>
         </message>
     </context>
+    <context>
+        <name>Splash</name>
+        <message>
+            <source>Starting up</source>
+            <translation>جارٍ البدء</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>جارٍ فتح %1</translation>
+        </message>
+        <message>
+            <source>Opening a new workbook</source>
+            <translation>جارٍ فتح مصنف جديد</translation>
+        </message>
+        <message>
+            <source>Opening a new presentation</source>
+            <translation>جارٍ فتح عرض تقديمي جديد</translation>
+        </message>
+        <message>
+            <source>Opening a new document</source>
+            <translation>جارٍ فتح مستند جديد</translation>
+        </message>
+        <message>
+            <source>Opens and saves Excel files</source>
+            <translation>يفتح ملفات Excel ويحفظها</translation>
+        </message>
+        <message>
+            <source>Opens and saves PowerPoint files</source>
+            <translation>يفتح ملفات PowerPoint ويحفظها</translation>
+        </message>
+        <message>
+            <source>Opens and saves Word files</source>
+            <translation>يفتح ملفات Word ويحفظها</translation>
+        </message>
+    </context>
 </TS>

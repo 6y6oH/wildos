@@ -679,4 +679,19 @@
             <translation>Groti</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Ruošiama</translation>
+        </message>
+        <message>
+            <source>Plays the music on this PC</source>
+            <translation>Groja šiame kompiuteryje esančią muziką</translation>
+        </message>
+        <message>
+            <source>Nothing streamed</source>
+            <translation>Niekas netransliuojama</translation>
+        </message>
+    </context>
 </TS>

@@ -1383,4 +1383,19 @@
             <translation>Άκυρο</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Προετοιμασία</translation>
+        </message>
+        <message>
+            <source>Backs up to your own drive</source>
+            <translation>Δημιουργεί αντίγραφα ασφαλείας στη δική σας μονάδα</translation>
+        </message>
+        <message>
+            <source>Encrypted</source>
+            <translation>Κρυπτογραφημένα</translation>
+        </message>
+    </context>
 </TS>

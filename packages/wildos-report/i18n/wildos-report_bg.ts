@@ -947,4 +947,15 @@
             <translation>Вие избирате как</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Подготовка</translation>
+        </message>
+        <message>
+            <source>Tell us what went wrong</source>
+            <translation>Кажете ни какво се е объркало</translation>
+        </message>
+    </context>
 </TS>

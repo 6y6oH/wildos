@@ -868,4 +868,23 @@
             <translation>عرض The Unarchiver هذا الأرشيف بترتيب غير صحيح.</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Opening %1</source>
+            <translation>جارٍ فتح %1</translation>
+        </message>
+        <message>
+            <source>Getting ready</source>
+            <translation>جارٍ التجهيز</translation>
+        </message>
+        <message>
+            <source>ZIP, 7z, RAR, TAR and GZ</source>
+            <translation>ZIP و7z و RAR و TAR و GZ</translation>
+        </message>
+        <message>
+            <source>Read only until you extract</source>
+            <translation>للقراءة فقط حتى تستخرج الملفات</translation>
+        </message>
+    </context>
 </TS>

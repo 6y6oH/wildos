@@ -372,4 +372,19 @@
             <translation>వాల్యూమ్</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>సిద్ధం అవుతోంది</translation>
+        </message>
+        <message>
+            <source>Plays almost any video file</source>
+            <translation>దాదాపు ఏ వీడియో ఫైల్‌నైనా ప్లే చేస్తుంది</translation>
+        </message>
+        <message>
+            <source>Picks up where you left off</source>
+            <translation>మీరు ఆపిన చోట నుండి కొనసాగుతుంది</translation>
+        </message>
+    </context>
 </TS>

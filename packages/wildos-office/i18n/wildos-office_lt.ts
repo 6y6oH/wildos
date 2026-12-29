@@ -840,4 +840,39 @@
             <translation>Sulieti figūras</translation>
         </message>
     </context>
+    <context>
+        <name>Splash</name>
+        <message>
+            <source>Starting up</source>
+            <translation>Paleidžiama</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>Atidaroma %1</translation>
+        </message>
+        <message>
+            <source>Opening a new workbook</source>
+            <translation>Atidaromas naujas sąsiuvinis</translation>
+        </message>
+        <message>
+            <source>Opening a new presentation</source>
+            <translation>Atidaroma nauja pateiktis</translation>
+        </message>
+        <message>
+            <source>Opening a new document</source>
+            <translation>Atidaromas naujas dokumentas</translation>
+        </message>
+        <message>
+            <source>Opens and saves Excel files</source>
+            <translation>Atidaro ir įrašo Excel failus</translation>
+        </message>
+        <message>
+            <source>Opens and saves PowerPoint files</source>
+            <translation>Atidaro ir įrašo PowerPoint failus</translation>
+        </message>
+        <message>
+            <source>Opens and saves Word files</source>
+            <translation>Atidaro ir įrašo Word failus</translation>
+        </message>
+    </context>
 </TS>

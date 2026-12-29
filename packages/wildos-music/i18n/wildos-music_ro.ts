@@ -679,4 +679,19 @@
             <translation>Redare</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Se pregătește</translation>
+        </message>
+        <message>
+            <source>Plays the music on this PC</source>
+            <translation>Redă muzica de pe acest PC</translation>
+        </message>
+        <message>
+            <source>Nothing streamed</source>
+            <translation>Nimic în flux</translation>
+        </message>
+    </context>
 </TS>

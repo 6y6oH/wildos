@@ -947,4 +947,15 @@
             <translation>ఎలాగో మీ ఎంపిక</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>సిద్ధం అవుతోంది</translation>
+        </message>
+        <message>
+            <source>Tell us what went wrong</source>
+            <translation>ఏం తప్పు జరిగిందో మాకు చెప్పండి</translation>
+        </message>
+    </context>
 </TS>

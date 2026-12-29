@@ -700,4 +700,19 @@
             <translation>Super+Alt+N, selv når Notater er lukket</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Gjør klar</translation>
+        </message>
+        <message>
+            <source>Notes kept as files on this PC</source>
+            <translation>Notater lagret som filer på denne PC-en</translation>
+        </message>
+        <message>
+            <source>Super+Alt+N for a quick note</source>
+            <translation>Super+Alt+N for et hurtignotat</translation>
+        </message>
+    </context>
 </TS>

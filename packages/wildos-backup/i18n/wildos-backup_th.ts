@@ -1383,4 +1383,19 @@
             <translation>ยกเลิก</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>กำลังเตรียมพร้อม</translation>
+        </message>
+        <message>
+            <source>Backs up to your own drive</source>
+            <translation>สำรองข้อมูลไปยังไดรฟ์ของคุณเอง</translation>
+        </message>
+        <message>
+            <source>Encrypted</source>
+            <translation>เข้ารหัสแล้ว</translation>
+        </message>
+    </context>
 </TS>

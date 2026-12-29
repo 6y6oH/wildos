@@ -1383,4 +1383,19 @@
             <translation>Hủy</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Đang chuẩn bị</translation>
+        </message>
+        <message>
+            <source>Backs up to your own drive</source>
+            <translation>Sao lưu vào ổ đĩa của riêng bạn</translation>
+        </message>
+        <message>
+            <source>Encrypted</source>
+            <translation>Được mã hóa</translation>
+        </message>
+    </context>
 </TS>

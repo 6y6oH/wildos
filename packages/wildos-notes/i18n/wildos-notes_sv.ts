@@ -700,4 +700,19 @@
             <translation>Super+Alt+N, även när Anteckningar är stängt</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Gör redo</translation>
+        </message>
+        <message>
+            <source>Notes kept as files on this PC</source>
+            <translation>Anteckningar sparade som filer på den här datorn</translation>
+        </message>
+        <message>
+            <source>Super+Alt+N for a quick note</source>
+            <translation>Super+Alt+N för en snabbanteckning</translation>
+        </message>
+    </context>
 </TS>

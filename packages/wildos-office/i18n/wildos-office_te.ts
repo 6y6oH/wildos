@@ -840,4 +840,39 @@
             <translation>ఆకారాలను విలీనం చేయి</translation>
         </message>
     </context>
+    <context>
+        <name>Splash</name>
+        <message>
+            <source>Starting up</source>
+            <translation>ప్రారంభమవుతోంది</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>%1 తెరవబడుతోంది</translation>
+        </message>
+        <message>
+            <source>Opening a new workbook</source>
+            <translation>కొత్త వర్క్‌బుక్‌ను తెరుస్తోంది</translation>
+        </message>
+        <message>
+            <source>Opening a new presentation</source>
+            <translation>కొత్త ప్రెజెంటేషన్‌ను తెరుస్తోంది</translation>
+        </message>
+        <message>
+            <source>Opening a new document</source>
+            <translation>కొత్త పత్రాన్ని తెరుస్తోంది</translation>
+        </message>
+        <message>
+            <source>Opens and saves Excel files</source>
+            <translation>Excel ఫైళ్లను తెరుస్తుంది మరియు సేవ్ చేస్తుంది</translation>
+        </message>
+        <message>
+            <source>Opens and saves PowerPoint files</source>
+            <translation>PowerPoint ఫైళ్లను తెరుస్తుంది మరియు సేవ్ చేస్తుంది</translation>
+        </message>
+        <message>
+            <source>Opens and saves Word files</source>
+            <translation>Word ఫైళ్లను తెరుస్తుంది మరియు సేవ్ చేస్తుంది</translation>
+        </message>
+    </context>
 </TS>

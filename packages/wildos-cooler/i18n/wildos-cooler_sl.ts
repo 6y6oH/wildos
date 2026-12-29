@@ -1668,5 +1668,13 @@
             <source>Cooler</source>
             <translation>Cooler</translation>
         </message>
+        <message>
+            <source>Getting ready</source>
+            <translation>Priprava</translation>
+        </message>
+        <message>
+            <source>Screen, pump and fans</source>
+            <translation>Zaslon, črpalka in ventilatorji</translation>
+        </message>
     </context>
 </TS>

@@ -1383,4 +1383,19 @@
             <translation>Откажи</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Припрема</translation>
+        </message>
+        <message>
+            <source>Backs up to your own drive</source>
+            <translation>Прави резервне копије на вашем диску</translation>
+        </message>
+        <message>
+            <source>Encrypted</source>
+            <translation>Шифровано</translation>
+        </message>
+    </context>
 </TS>

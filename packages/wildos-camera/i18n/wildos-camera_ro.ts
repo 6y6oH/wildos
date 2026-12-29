@@ -146,4 +146,19 @@
             <translation>Fișierul nu mai există.</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Se pregătește</translation>
+        </message>
+        <message>
+            <source>Photos and videos from your webcam</source>
+            <translation>Fotografii și videoclipuri de la camera web</translation>
+        </message>
+        <message>
+            <source>Kept in Pictures and Videos</source>
+            <translation>Păstrate în Imagini și Videoclipuri</translation>
+        </message>
+    </context>
 </TS>

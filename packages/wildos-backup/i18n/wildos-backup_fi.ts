@@ -1383,4 +1383,19 @@
             <translation>Peruuta</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Valmistellaan</translation>
+        </message>
+        <message>
+            <source>Backs up to your own drive</source>
+            <translation>Varmuuskopioi omalle asemallesi</translation>
+        </message>
+        <message>
+            <source>Encrypted</source>
+            <translation>Salattu</translation>
+        </message>
+    </context>
 </TS>

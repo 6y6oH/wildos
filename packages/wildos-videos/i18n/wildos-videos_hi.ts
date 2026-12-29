@@ -372,4 +372,19 @@
             <translation>वॉल्यूम</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>तैयार हो रहा है</translation>
+        </message>
+        <message>
+            <source>Plays almost any video file</source>
+            <translation>लगभग कोई भी वीडियो फ़ाइल चलाता है</translation>
+        </message>
+        <message>
+            <source>Picks up where you left off</source>
+            <translation>वहीं से जारी रखता है जहाँ आपने छोड़ा था</translation>
+        </message>
+    </context>
 </TS>

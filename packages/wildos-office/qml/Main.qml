@@ -18,6 +18,8 @@ UI.AppWindow {
     property string list: "recent"
     // The name of what is opening, while LibreOffice starts.
     property string opening: ""
+    // Held here so the splash is not collected while it shows.
+    property var splashWindow: null
     readonly property bool searchingNow: search.text.trim().length > 0
 
     width: 1384
@@ -47,14 +49,29 @@ UI.AppWindow {
         show();
     }
 
-    // The start screen says what is opening and stays put until the document
-    // is up, then fades, rather than vanishing first.
-    function started(ok, name) {
+    // With LibreOffice running, or started by the launch splash's warm-up a
+    // moment ago, the document opens in a second or two: the start screen
+    // says so and waits, so the whole journey has one splash. Otherwise the
+    // loading splash (board 12.5) shows over it until the document's window
+    // takes focus. Either way the start screen stays put underneath and
+    // fades once the document is up, rather than vanishing first.
+    function started(ok, name, warm, splashName) {
         if (!ok) {
             return;
         }
         opening = name;
-        giveUp.restart();
+        if (warm || Office.warmedRecently()) {
+            giveUp.restart();
+            return;
+        }
+        const component = Qt.createComponent("WildOS.Office", "Splash");
+        if (component.status === Component.Ready) {
+            splashWindow = component.createObject(null, { fileName: splashName, endsApp: false, finishOnFocusLoss: false });
+            splashWindow.finished.connect(window.leave);
+            splashWindow.activeChanged.connect(() => focusMoved.restart());
+        } else {
+            giveUp.restart();
+        }
     }
     function leave() {
         if (!leaving.running) {
@@ -62,15 +79,21 @@ UI.AppWindow {
         }
     }
     function openDocument(path, name) {
-        started(Office.open(path), name);
+        const warm = Office.isLibreOfficeRunning();
+        started(Office.open(path), name, warm, name);
     }
     function openTemplate(entry) {
-        started(entry.blank ? Office.newBlank() : Office.openTemplate(entry.file), entry.name);
+        const warm = Office.isLibreOfficeRunning();
+        started(entry.blank ? Office.newBlank() : Office.openTemplate(entry.file), entry.name, warm, entry.blank ? "" : entry.name);
     }
 
     // The document's window taking focus is the sign LibreOffice is up.
     onActiveChanged: {
-        if (!active && opening.length > 0 && !Office.queued) {
+        if (splashWindow) {
+            focusMoved.restart();
+            return;
+        }
+        if (!active && opening.length > 0) {
             window.leave();
         } else if (active && opening.length === 0) {
             Office.reload();
@@ -78,6 +101,19 @@ UI.AppWindow {
     }
     // LibreOffice can take half a minute to show its first window on a
     // slow PC; if it never takes focus, the start screen goes anyway.
+    // With the splash up, focus passes between it and the start screen
+    // (a click on the dimmed start screen); only when neither has it has the
+    // document taken over. A document that opens before the splash has
+    // shown ends both at once.
+    Timer {
+        id: focusMoved
+        interval: 100
+        onTriggered: {
+            if (window.splashWindow && !window.active && !window.splashWindow.active) {
+                window.splashWindow.finish();
+            }
+        }
+    }
     Timer {
         id: giveUp
         interval: 60000
@@ -95,15 +131,7 @@ UI.AppWindow {
 
     Connections {
         target: Office
-        // Another app was clicked meanwhile: nothing more to stay for.
-        function onQueuedChanged() {
-            if (!Office.queued && !window.active && window.opening.length > 0) {
-                window.leave();
-            }
-        }
         function onFailed(message) {
-            window.opening = "";
-            giveUp.stop();
             toast.show(message);
         }
     }

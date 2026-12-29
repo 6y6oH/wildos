@@ -868,4 +868,23 @@
             <translation>The Unarchiver uzskaitīja šo arhīvu nepareizā secībā.</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Opening %1</source>
+            <translation>Notiek %1 atvēršana</translation>
+        </message>
+        <message>
+            <source>Getting ready</source>
+            <translation>Notiek sagatavošana</translation>
+        </message>
+        <message>
+            <source>ZIP, 7z, RAR, TAR and GZ</source>
+            <translation>ZIP, 7z, RAR, TAR un GZ</translation>
+        </message>
+        <message>
+            <source>Read only until you extract</source>
+            <translation>Tikai lasāms, līdz izvelkat</translation>
+        </message>
+    </context>
 </TS>

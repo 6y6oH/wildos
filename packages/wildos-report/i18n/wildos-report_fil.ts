@@ -947,4 +947,15 @@
             <translation>Ikaw ang pipili kung paano</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Naghahanda</translation>
+        </message>
+        <message>
+            <source>Tell us what went wrong</source>
+            <translation>Sabihin sa amin ang nagkamali</translation>
+        </message>
+    </context>
 </TS>

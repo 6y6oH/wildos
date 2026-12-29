@@ -840,4 +840,39 @@
             <translation>আকৃতি একত্রীকরণ</translation>
         </message>
     </context>
+    <context>
+        <name>Splash</name>
+        <message>
+            <source>Starting up</source>
+            <translation>চালু হচ্ছে</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>%1 খোলা হচ্ছে</translation>
+        </message>
+        <message>
+            <source>Opening a new workbook</source>
+            <translation>একটি নতুন ওয়ার্কবুক খোলা হচ্ছে</translation>
+        </message>
+        <message>
+            <source>Opening a new presentation</source>
+            <translation>একটি নতুন প্রেজেন্টেশন খোলা হচ্ছে</translation>
+        </message>
+        <message>
+            <source>Opening a new document</source>
+            <translation>একটি নতুন ডকুমেন্ট খোলা হচ্ছে</translation>
+        </message>
+        <message>
+            <source>Opens and saves Excel files</source>
+            <translation>Excel ফাইল খোলে ও সংরক্ষণ করে</translation>
+        </message>
+        <message>
+            <source>Opens and saves PowerPoint files</source>
+            <translation>PowerPoint ফাইল খোলে ও সংরক্ষণ করে</translation>
+        </message>
+        <message>
+            <source>Opens and saves Word files</source>
+            <translation>Word ফাইল খোলে ও সংরক্ষণ করে</translation>
+        </message>
+    </context>
 </TS>

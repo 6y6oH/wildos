@@ -146,4 +146,19 @@
             <translation>Den finns inte längre kvar.</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Förbereder</translation>
+        </message>
+        <message>
+            <source>Photos and videos from your webcam</source>
+            <translation>Foton och videor från din webbkamera</translation>
+        </message>
+        <message>
+            <source>Kept in Pictures and Videos</source>
+            <translation>Sparas i Bilder och Videor</translation>
+        </message>
+    </context>
 </TS>

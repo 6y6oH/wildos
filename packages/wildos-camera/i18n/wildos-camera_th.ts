@@ -146,4 +146,19 @@
             <translation>กล้องนั้นไม่อยู่แล้ว</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>กำลังเตรียมพร้อม</translation>
+        </message>
+        <message>
+            <source>Photos and videos from your webcam</source>
+            <translation>ภาพถ่ายและวิดีโอจากเว็บแคมของคุณ</translation>
+        </message>
+        <message>
+            <source>Kept in Pictures and Videos</source>
+            <translation>เก็บไว้ในรูปภาพและวิดีโอ</translation>
+        </message>
+    </context>
 </TS>

@@ -146,4 +146,19 @@
             <translation>Kamera itu sudah tiada.</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Bersiap sedia</translation>
+        </message>
+        <message>
+            <source>Photos and videos from your webcam</source>
+            <translation>Foto dan video daripada kamera web anda</translation>
+        </message>
+        <message>
+            <source>Kept in Pictures and Videos</source>
+            <translation>Disimpan dalam Gambar dan Video</translation>
+        </message>
+    </context>
 </TS>

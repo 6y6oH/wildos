@@ -146,4 +146,19 @@
             <translation>Ez a fájl már nincs meg.</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Előkészítés</translation>
+        </message>
+        <message>
+            <source>Photos and videos from your webcam</source>
+            <translation>Fényképek és videók a webkameráról</translation>
+        </message>
+        <message>
+            <source>Kept in Pictures and Videos</source>
+            <translation>A Képek és a Videók mappába kerülnek</translation>
+        </message>
+    </context>
 </TS>

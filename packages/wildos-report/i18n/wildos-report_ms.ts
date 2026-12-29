@@ -947,4 +947,15 @@
             <translation>Anda yang memilih caranya</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Bersiap sedia</translation>
+        </message>
+        <message>
+            <source>Tell us what went wrong</source>
+            <translation>Beritahu kami apa yang tidak kena</translation>
+        </message>
+    </context>
 </TS>

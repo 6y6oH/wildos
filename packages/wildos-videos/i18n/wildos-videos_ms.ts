@@ -372,4 +372,19 @@
             <translation>Kelantangan</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Bersiap sedia</translation>
+        </message>
+        <message>
+            <source>Plays almost any video file</source>
+            <translation>Memainkan hampir semua fail video</translation>
+        </message>
+        <message>
+            <source>Picks up where you left off</source>
+            <translation>Disambung semula dari tempat anda berhenti</translation>
+        </message>
+    </context>
 </TS>

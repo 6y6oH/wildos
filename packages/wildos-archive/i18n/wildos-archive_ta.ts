@@ -868,4 +868,23 @@
             <translation>The Unarchiver இந்தக் காப்பகத்தை வரிசை தவறி பட்டியலிட்டது.</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Opening %1</source>
+            <translation>%1 ஐத் திறக்கிறது</translation>
+        </message>
+        <message>
+            <source>Getting ready</source>
+            <translation>தயாராகிறது</translation>
+        </message>
+        <message>
+            <source>ZIP, 7z, RAR, TAR and GZ</source>
+            <translation>ZIP, 7z, RAR, TAR மற்றும் GZ</translation>
+        </message>
+        <message>
+            <source>Read only until you extract</source>
+            <translation>பிரித்தெடுக்கும் வரை படிக்க மட்டும்</translation>
+        </message>
+    </context>
 </TS>

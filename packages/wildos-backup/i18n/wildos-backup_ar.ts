@@ -1383,4 +1383,19 @@
             <translation>إلغاء الأمر</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>جارٍ التجهيز</translation>
+        </message>
+        <message>
+            <source>Backs up to your own drive</source>
+            <translation>ينسخ احتياطيًا إلى محرك الأقراص الخاص بك</translation>
+        </message>
+        <message>
+            <source>Encrypted</source>
+            <translation>مشفّر</translation>
+        </message>
+    </context>
 </TS>

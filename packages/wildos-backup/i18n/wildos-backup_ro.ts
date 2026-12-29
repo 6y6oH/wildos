@@ -1383,4 +1383,19 @@
             <translation>Anulare</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Se pregătește</translation>
+        </message>
+        <message>
+            <source>Backs up to your own drive</source>
+            <translation>Face copii de rezervă pe propria unitate</translation>
+        </message>
+        <message>
+            <source>Encrypted</source>
+            <translation>Criptate</translation>
+        </message>
+    </context>
 </TS>

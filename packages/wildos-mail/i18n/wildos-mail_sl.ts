@@ -7654,6 +7654,37 @@ je bilo prebrano %4.</translation>
         </message>
     </context>
     <context>
+        <name>Splash</name>
+        <message>
+            <source>Calendar</source>
+            <translation>Koledar</translation>
+        </message>
+        <message>
+            <source>Opening your calendar</source>
+            <translation>Odpiranje koledarja</translation>
+        </message>
+        <message>
+            <source>Google, iCloud and CalDAV calendars</source>
+            <translation>Koledarji Google, iCloud in CalDAV</translation>
+        </message>
+        <message>
+            <source>Reminders from sign-in</source>
+            <translation>Opomniki od prijave</translation>
+        </message>
+        <message>
+            <source>Mail</source>
+            <translation>Pošta</translation>
+        </message>
+        <message>
+            <source>Opening your inbox</source>
+            <translation>Odpiranje prejete pošte</translation>
+        </message>
+        <message>
+            <source>Gmail, iCloud and other IMAP accounts</source>
+            <translation>Gmail, iCloud in drugi računi IMAP</translation>
+        </message>
+    </context>
+    <context>
         <name>SuggestionList</name>
         <message>
             <source>Suggested people</source>

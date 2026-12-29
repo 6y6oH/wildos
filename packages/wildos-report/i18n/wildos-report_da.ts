@@ -947,4 +947,15 @@
             <translation>Du vælger hvordan</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Gør klar</translation>
+        </message>
+        <message>
+            <source>Tell us what went wrong</source>
+            <translation>Fortæl os, hvad der gik galt</translation>
+        </message>
+    </context>
 </TS>

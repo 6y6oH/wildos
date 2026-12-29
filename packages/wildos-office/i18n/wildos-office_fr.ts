@@ -840,4 +840,39 @@
             <translation>Fusionner les formes</translation>
         </message>
     </context>
+    <context>
+        <name>Splash</name>
+        <message>
+            <source>Starting up</source>
+            <translation>Démarrage</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>Ouverture de %1</translation>
+        </message>
+        <message>
+            <source>Opening a new workbook</source>
+            <translation>Ouverture d'un nouveau classeur</translation>
+        </message>
+        <message>
+            <source>Opening a new document</source>
+            <translation>Ouverture d'un nouveau document</translation>
+        </message>
+        <message>
+            <source>Opens and saves Excel files</source>
+            <translation>Ouvre et enregistre les fichiers Excel</translation>
+        </message>
+        <message>
+            <source>Opens and saves Word files</source>
+            <translation>Ouvre et enregistre les fichiers Word</translation>
+        </message>
+        <message>
+            <source>Opening a new presentation</source>
+            <translation>Ouverture d’une nouvelle présentation</translation>
+        </message>
+        <message>
+            <source>Opens and saves PowerPoint files</source>
+            <translation>Ouvre et enregistre les fichiers PowerPoint</translation>
+        </message>
+    </context>
 </TS>

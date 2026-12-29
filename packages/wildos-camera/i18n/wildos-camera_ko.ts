@@ -146,4 +146,19 @@
             <translation>해당 카메라가 더 이상 없습니다.</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>준비 중</translation>
+        </message>
+        <message>
+            <source>Photos and videos from your webcam</source>
+            <translation>웹캠으로 찍는 사진과 동영상</translation>
+        </message>
+        <message>
+            <source>Kept in Pictures and Videos</source>
+            <translation>사진 및 비디오 폴더에 저장됨</translation>
+        </message>
+    </context>
 </TS>

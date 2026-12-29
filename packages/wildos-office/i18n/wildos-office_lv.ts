@@ -840,4 +840,39 @@
             <translation>Sapludināt formas</translation>
         </message>
     </context>
+    <context>
+        <name>Splash</name>
+        <message>
+            <source>Starting up</source>
+            <translation>Notiek startēšana</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>Notiek %1 atvēršana</translation>
+        </message>
+        <message>
+            <source>Opening a new workbook</source>
+            <translation>Notiek jaunas darbgrāmatas atvēršana</translation>
+        </message>
+        <message>
+            <source>Opening a new presentation</source>
+            <translation>Notiek jaunas prezentācijas atvēršana</translation>
+        </message>
+        <message>
+            <source>Opening a new document</source>
+            <translation>Notiek jauna dokumenta atvēršana</translation>
+        </message>
+        <message>
+            <source>Opens and saves Excel files</source>
+            <translation>Atver un saglabā Excel failus</translation>
+        </message>
+        <message>
+            <source>Opens and saves PowerPoint files</source>
+            <translation>Atver un saglabā PowerPoint failus</translation>
+        </message>
+        <message>
+            <source>Opens and saves Word files</source>
+            <translation>Atver un saglabā Word failus</translation>
+        </message>
+    </context>
 </TS>

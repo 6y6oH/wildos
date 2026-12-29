@@ -840,4 +840,39 @@
             <translation>Hợp nhất hình</translation>
         </message>
     </context>
+    <context>
+        <name>Splash</name>
+        <message>
+            <source>Starting up</source>
+            <translation>Đang khởi động</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>Đang mở %1</translation>
+        </message>
+        <message>
+            <source>Opening a new workbook</source>
+            <translation>Đang mở sổ làm việc mới</translation>
+        </message>
+        <message>
+            <source>Opening a new presentation</source>
+            <translation>Đang mở bản trình bày mới</translation>
+        </message>
+        <message>
+            <source>Opening a new document</source>
+            <translation>Đang mở tài liệu mới</translation>
+        </message>
+        <message>
+            <source>Opens and saves Excel files</source>
+            <translation>Mở và lưu tệp Excel</translation>
+        </message>
+        <message>
+            <source>Opens and saves PowerPoint files</source>
+            <translation>Mở và lưu tệp PowerPoint</translation>
+        </message>
+        <message>
+            <source>Opens and saves Word files</source>
+            <translation>Mở và lưu tệp Word</translation>
+        </message>
+    </context>
 </TS>

@@ -372,4 +372,19 @@
             <translation>音量</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>正在準備</translation>
+        </message>
+        <message>
+            <source>Plays almost any video file</source>
+            <translation>幾乎能播放任何影片檔案</translation>
+        </message>
+        <message>
+            <source>Picks up where you left off</source>
+            <translation>從您上次停止的地方繼續</translation>
+        </message>
+    </context>
 </TS>

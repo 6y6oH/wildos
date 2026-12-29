@@ -868,4 +868,23 @@
             <translation>The Unarchiver mencantumkan arsip ini dengan urutan yang salah.</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Opening %1</source>
+            <translation>Membuka %1</translation>
+        </message>
+        <message>
+            <source>Getting ready</source>
+            <translation>Bersiap</translation>
+        </message>
+        <message>
+            <source>ZIP, 7z, RAR, TAR and GZ</source>
+            <translation>ZIP, 7z, RAR, TAR, dan GZ</translation>
+        </message>
+        <message>
+            <source>Read only until you extract</source>
+            <translation>Hanya dapat dibaca sampai Anda mengekstrak</translation>
+        </message>
+    </context>
 </TS>

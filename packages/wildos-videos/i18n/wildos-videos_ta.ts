@@ -372,4 +372,19 @@
             <translation>ஒலியளவு</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>தயாராகிறது</translation>
+        </message>
+        <message>
+            <source>Plays almost any video file</source>
+            <translation>ஏறக்குறைய எந்த வீடியோ கோப்பையும் இயக்கும்</translation>
+        </message>
+        <message>
+            <source>Picks up where you left off</source>
+            <translation>நீங்கள் விட்ட இடத்திலிருந்து தொடரும்</translation>
+        </message>
+    </context>
 </TS>

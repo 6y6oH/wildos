@@ -700,4 +700,19 @@
             <translation>Super+Alt+N, vaikka Muistiinpanot olisi suljettu</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Valmistellaan</translation>
+        </message>
+        <message>
+            <source>Notes kept as files on this PC</source>
+            <translation>Muistiinpanot tiedostoina tässä tietokoneessa</translation>
+        </message>
+        <message>
+            <source>Super+Alt+N for a quick note</source>
+            <translation>Super+Alt+N avaa pikamuistiinpanon</translation>
+        </message>
+    </context>
 </TS>

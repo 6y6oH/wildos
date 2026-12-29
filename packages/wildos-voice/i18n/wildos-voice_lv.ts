@@ -401,4 +401,19 @@
             <translation>Vakar, %1</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Notiek sagatavošana</translation>
+        </message>
+        <message>
+            <source>Record, mark and transcribe</source>
+            <translation>Ierakstiet, atzīmējiet un transkribējiet</translation>
+        </message>
+        <message>
+            <source>Transcripts made on this PC</source>
+            <translation>Transkripcijas, kas izveidotas šajā datorā</translation>
+        </message>
+    </context>
 </TS>

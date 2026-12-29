@@ -840,4 +840,39 @@
             <translation>Cantum bentuk</translation>
         </message>
     </context>
+    <context>
+        <name>Splash</name>
+        <message>
+            <source>Starting up</source>
+            <translation>Memulakan</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>Membuka %1</translation>
+        </message>
+        <message>
+            <source>Opening a new workbook</source>
+            <translation>Membuka buku kerja baharu</translation>
+        </message>
+        <message>
+            <source>Opening a new presentation</source>
+            <translation>Membuka pembentangan baharu</translation>
+        </message>
+        <message>
+            <source>Opening a new document</source>
+            <translation>Membuka dokumen baharu</translation>
+        </message>
+        <message>
+            <source>Opens and saves Excel files</source>
+            <translation>Membuka dan menyimpan fail Excel</translation>
+        </message>
+        <message>
+            <source>Opens and saves PowerPoint files</source>
+            <translation>Membuka dan menyimpan fail PowerPoint</translation>
+        </message>
+        <message>
+            <source>Opens and saves Word files</source>
+            <translation>Membuka dan menyimpan fail Word</translation>
+        </message>
+    </context>
 </TS>

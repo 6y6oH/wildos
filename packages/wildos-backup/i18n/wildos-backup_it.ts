@@ -1383,4 +1383,19 @@
             <translation>Annulla</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Preparazione</translation>
+        </message>
+        <message>
+            <source>Backs up to your own drive</source>
+            <translation>Esegue il backup sulla tua unità</translation>
+        </message>
+        <message>
+            <source>Encrypted</source>
+            <translation>Crittografato</translation>
+        </message>
+    </context>
 </TS>

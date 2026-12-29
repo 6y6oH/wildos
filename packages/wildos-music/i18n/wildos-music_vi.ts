@@ -679,4 +679,19 @@
             <translation>Phát</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Đang chuẩn bị</translation>
+        </message>
+        <message>
+            <source>Plays the music on this PC</source>
+            <translation>Phát nhạc trên PC này</translation>
+        </message>
+        <message>
+            <source>Nothing streamed</source>
+            <translation>Không phát trực tuyến</translation>
+        </message>
+    </context>
 </TS>

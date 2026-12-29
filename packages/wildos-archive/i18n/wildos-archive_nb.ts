@@ -868,4 +868,23 @@
             <translation>The Unarchiver listet dette arkivet i feil rekkefølge.</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Opening %1</source>
+            <translation>Åpner %1</translation>
+        </message>
+        <message>
+            <source>Getting ready</source>
+            <translation>Gjør klar</translation>
+        </message>
+        <message>
+            <source>ZIP, 7z, RAR, TAR and GZ</source>
+            <translation>ZIP, 7z, RAR, TAR og GZ</translation>
+        </message>
+        <message>
+            <source>Read only until you extract</source>
+            <translation>Skrivebeskyttet til du pakker ut</translation>
+        </message>
+    </context>
 </TS>

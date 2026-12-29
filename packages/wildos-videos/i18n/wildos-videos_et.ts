@@ -372,4 +372,19 @@
             <translation>Helitugevus</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Ettevalmistamine</translation>
+        </message>
+        <message>
+            <source>Plays almost any video file</source>
+            <translation>Mängib peaaegu iga videofaili</translation>
+        </message>
+        <message>
+            <source>Picks up where you left off</source>
+            <translation>Jätkab sealt, kus pooleli jäid</translation>
+        </message>
+    </context>
 </TS>

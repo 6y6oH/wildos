@@ -718,4 +718,23 @@
             <translation>Trang %1</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Opening %1</source>
+            <translation>Đang mở %1</translation>
+        </message>
+        <message>
+            <source>Getting ready</source>
+            <translation>Đang chuẩn bị</translation>
+        </message>
+        <message>
+            <source>Read, fill in and sign</source>
+            <translation>Đọc, điền và ký</translation>
+        </message>
+        <message>
+            <source>The original stays as it is</source>
+            <translation>Bản gốc được giữ nguyên</translation>
+        </message>
+    </context>
 </TS>

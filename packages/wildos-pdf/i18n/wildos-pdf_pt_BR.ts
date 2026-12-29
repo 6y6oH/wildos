@@ -720,4 +720,23 @@
             <translation>Página %1</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Opening %1</source>
+            <translation>Abrindo %1</translation>
+        </message>
+        <message>
+            <source>Getting ready</source>
+            <translation>Preparando</translation>
+        </message>
+        <message>
+            <source>Read, fill in and sign</source>
+            <translation>Leia, preencha e assine</translation>
+        </message>
+        <message>
+            <source>The original stays as it is</source>
+            <translation>O original permanece como está</translation>
+        </message>
+    </context>
 </TS>

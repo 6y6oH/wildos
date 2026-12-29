@@ -401,4 +401,19 @@
             <translation>Јуче, %1</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Припрема</translation>
+        </message>
+        <message>
+            <source>Record, mark and transcribe</source>
+            <translation>Снимајте, означавајте и транскрибујте</translation>
+        </message>
+        <message>
+            <source>Transcripts made on this PC</source>
+            <translation>Транскрипти направљени на овом рачунару</translation>
+        </message>
+    </context>
 </TS>

@@ -868,4 +868,23 @@
             <translation>The Unarchiver wyświetlił to archiwum w złej kolejności.</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Opening %1</source>
+            <translation>Otwieranie %1</translation>
+        </message>
+        <message>
+            <source>Getting ready</source>
+            <translation>Przygotowywanie</translation>
+        </message>
+        <message>
+            <source>ZIP, 7z, RAR, TAR and GZ</source>
+            <translation>ZIP, 7z, RAR, TAR i GZ</translation>
+        </message>
+        <message>
+            <source>Read only until you extract</source>
+            <translation>Tylko do odczytu, dopóki nie wyodrębnisz</translation>
+        </message>
+    </context>
 </TS>

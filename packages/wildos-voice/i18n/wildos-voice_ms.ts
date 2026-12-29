@@ -401,4 +401,19 @@
             <translation>Semalam, %1</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Bersiap sedia</translation>
+        </message>
+        <message>
+            <source>Record, mark and transcribe</source>
+            <translation>Rakam, tanda dan transkripsi</translation>
+        </message>
+        <message>
+            <source>Transcripts made on this PC</source>
+            <translation>Transkrip dibuat pada PC ini</translation>
+        </message>
+    </context>
 </TS>

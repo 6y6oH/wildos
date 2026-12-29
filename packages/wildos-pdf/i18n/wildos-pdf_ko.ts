@@ -718,4 +718,23 @@
             <translation>%1페이지</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Opening %1</source>
+            <translation>%1 여는 중</translation>
+        </message>
+        <message>
+            <source>Getting ready</source>
+            <translation>준비 중</translation>
+        </message>
+        <message>
+            <source>Read, fill in and sign</source>
+            <translation>읽기, 작성 및 서명</translation>
+        </message>
+        <message>
+            <source>The original stays as it is</source>
+            <translation>원본은 그대로 유지됩니다</translation>
+        </message>
+    </context>
 </TS>

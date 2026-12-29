@@ -840,4 +840,39 @@
             <translation>図形の結合</translation>
         </message>
     </context>
+    <context>
+        <name>Splash</name>
+        <message>
+            <source>Starting up</source>
+            <translation>起動しています</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>%1 を開いています</translation>
+        </message>
+        <message>
+            <source>Opening a new workbook</source>
+            <translation>新しいブックを開いています</translation>
+        </message>
+        <message>
+            <source>Opening a new presentation</source>
+            <translation>新しいプレゼンテーションを開いています</translation>
+        </message>
+        <message>
+            <source>Opening a new document</source>
+            <translation>新しいドキュメントを開いています</translation>
+        </message>
+        <message>
+            <source>Opens and saves Excel files</source>
+            <translation>Excel ファイルを開いて保存できます</translation>
+        </message>
+        <message>
+            <source>Opens and saves PowerPoint files</source>
+            <translation>PowerPoint ファイルを開いて保存できます</translation>
+        </message>
+        <message>
+            <source>Opens and saves Word files</source>
+            <translation>Word ファイルを開いて保存できます</translation>
+        </message>
+    </context>
 </TS>

@@ -401,4 +401,19 @@
             <translation>Eile, %1</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Ettevalmistamine</translation>
+        </message>
+        <message>
+            <source>Record, mark and transcribe</source>
+            <translation>Salvesta, märgi ja transkribeeri</translation>
+        </message>
+        <message>
+            <source>Transcripts made on this PC</source>
+            <translation>Transkriptsioonid tehakse selles arvutis</translation>
+        </message>
+    </context>
 </TS>

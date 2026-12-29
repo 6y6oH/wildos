@@ -146,4 +146,19 @@
             <translation>Wala na roon ang file na iyon.</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Naghahanda</translation>
+        </message>
+        <message>
+            <source>Photos and videos from your webcam</source>
+            <translation>Mga larawan at video mula sa webcam mo</translation>
+        </message>
+        <message>
+            <source>Kept in Pictures and Videos</source>
+            <translation>Naka-save sa Mga Larawan at Mga Video</translation>
+        </message>
+    </context>
 </TS>

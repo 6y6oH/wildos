@@ -1383,4 +1383,19 @@
             <translation>취소</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>준비 중</translation>
+        </message>
+        <message>
+            <source>Backs up to your own drive</source>
+            <translation>내 드라이브에 백업합니다</translation>
+        </message>
+        <message>
+            <source>Encrypted</source>
+            <translation>암호화됨</translation>
+        </message>
+    </context>
 </TS>

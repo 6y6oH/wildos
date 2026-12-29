@@ -146,4 +146,19 @@
             <translation>Този файл вече не е там.</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Подготовка</translation>
+        </message>
+        <message>
+            <source>Photos and videos from your webcam</source>
+            <translation>Снимки и видеоклипове от уеб камерата</translation>
+        </message>
+        <message>
+            <source>Kept in Pictures and Videos</source>
+            <translation>Запазват се в „Картини“ и „Видеоклипове“</translation>
+        </message>
+    </context>
 </TS>

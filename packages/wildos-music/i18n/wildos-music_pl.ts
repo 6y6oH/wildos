@@ -679,4 +679,19 @@
             <translation>Odtwórz</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Przygotowywanie</translation>
+        </message>
+        <message>
+            <source>Plays the music on this PC</source>
+            <translation>Odtwarza muzykę z tego komputera</translation>
+        </message>
+        <message>
+            <source>Nothing streamed</source>
+            <translation>Nic nie jest strumieniowane</translation>
+        </message>
+    </context>
 </TS>

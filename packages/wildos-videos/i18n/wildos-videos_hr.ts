@@ -372,4 +372,19 @@
             <translation>Glasnoća</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Priprema</translation>
+        </message>
+        <message>
+            <source>Plays almost any video file</source>
+            <translation>Reproducira gotovo svaku videodatoteku</translation>
+        </message>
+        <message>
+            <source>Picks up where you left off</source>
+            <translation>Nastavlja gdje ste stali</translation>
+        </message>
+    </context>
 </TS>

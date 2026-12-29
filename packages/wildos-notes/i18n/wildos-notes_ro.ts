@@ -702,4 +702,19 @@
             <translation>Super+Alt+N, chiar și când Note este închis</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Se pregătește</translation>
+        </message>
+        <message>
+            <source>Notes kept as files on this PC</source>
+            <translation>Notițe păstrate ca fișiere pe acest PC</translation>
+        </message>
+        <message>
+            <source>Super+Alt+N for a quick note</source>
+            <translation>Super+Alt+N pentru o notiță rapidă</translation>
+        </message>
+    </context>
 </TS>

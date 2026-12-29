@@ -718,4 +718,23 @@
             <translation>第 %1 页</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Opening %1</source>
+            <translation>正在打开 %1</translation>
+        </message>
+        <message>
+            <source>Getting ready</source>
+            <translation>正在准备</translation>
+        </message>
+        <message>
+            <source>Read, fill in and sign</source>
+            <translation>阅读、填写和签名</translation>
+        </message>
+        <message>
+            <source>The original stays as it is</source>
+            <translation>原文件保持不变</translation>
+        </message>
+    </context>
 </TS>

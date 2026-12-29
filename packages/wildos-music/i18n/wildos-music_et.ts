@@ -679,4 +679,19 @@
             <translation>Esita</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Ettevalmistamine</translation>
+        </message>
+        <message>
+            <source>Plays the music on this PC</source>
+            <translation>Mängib sellel arvutil olevat muusikat</translation>
+        </message>
+        <message>
+            <source>Nothing streamed</source>
+            <translation>Midagi ei voogedastata</translation>
+        </message>
+    </context>
 </TS>

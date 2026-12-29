@@ -840,4 +840,39 @@
             <translation>Alakzatok egyesítése</translation>
         </message>
     </context>
+    <context>
+        <name>Splash</name>
+        <message>
+            <source>Starting up</source>
+            <translation>Indítás</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>%1 megnyitása</translation>
+        </message>
+        <message>
+            <source>Opening a new workbook</source>
+            <translation>Új munkafüzet megnyitása</translation>
+        </message>
+        <message>
+            <source>Opening a new presentation</source>
+            <translation>Új prezentáció megnyitása</translation>
+        </message>
+        <message>
+            <source>Opening a new document</source>
+            <translation>Új dokumentum megnyitása</translation>
+        </message>
+        <message>
+            <source>Opens and saves Excel files</source>
+            <translation>Excel-fájlokat nyit meg és ment</translation>
+        </message>
+        <message>
+            <source>Opens and saves PowerPoint files</source>
+            <translation>PowerPoint-fájlokat nyit meg és ment</translation>
+        </message>
+        <message>
+            <source>Opens and saves Word files</source>
+            <translation>Word-fájlokat nyit meg és ment</translation>
+        </message>
+    </context>
 </TS>

@@ -679,4 +679,19 @@
             <translation>চালান</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>প্রস্তুত হচ্ছে</translation>
+        </message>
+        <message>
+            <source>Plays the music on this PC</source>
+            <translation>এই পিসির গান বাজায়</translation>
+        </message>
+        <message>
+            <source>Nothing streamed</source>
+            <translation>কিছুই স্ট্রিম হয় না</translation>
+        </message>
+    </context>
 </TS>

@@ -698,4 +698,19 @@
             <translation>Super+Alt+N, kể cả khi Ghi chú đã đóng</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Đang chuẩn bị</translation>
+        </message>
+        <message>
+            <source>Notes kept as files on this PC</source>
+            <translation>Ghi chú được lưu dưới dạng tệp trên PC này</translation>
+        </message>
+        <message>
+            <source>Super+Alt+N for a quick note</source>
+            <translation>Super+Alt+N để ghi chú nhanh</translation>
+        </message>
+    </context>
 </TS>

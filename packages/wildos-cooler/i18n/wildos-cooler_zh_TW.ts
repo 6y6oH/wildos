@@ -1662,5 +1662,13 @@
             <source>Cooler</source>
             <translation>Cooler</translation>
         </message>
+        <message>
+            <source>Getting ready</source>
+            <translation>正在準備</translation>
+        </message>
+        <message>
+            <source>Screen, pump and fans</source>
+            <translation>螢幕、幫浦和風扇</translation>
+        </message>
     </context>
 </TS>

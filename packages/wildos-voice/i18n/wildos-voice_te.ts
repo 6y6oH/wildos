@@ -401,4 +401,19 @@
             <translation>నిన్న, %1</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>సిద్ధం అవుతోంది</translation>
+        </message>
+        <message>
+            <source>Record, mark and transcribe</source>
+            <translation>రికార్డ్ చేయండి, మార్క్ చేయండి, ట్రాన్స్‌క్రైబ్ చేయండి</translation>
+        </message>
+        <message>
+            <source>Transcripts made on this PC</source>
+            <translation>ఈ PCలో తయారు చేసే ట్రాన్స్‌క్రిప్ట్‌లు</translation>
+        </message>
+    </context>
 </TS>

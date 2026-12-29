@@ -679,4 +679,19 @@
             <translation>प्ले करा</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>तयारी सुरू आहे</translation>
+        </message>
+        <message>
+            <source>Plays the music on this PC</source>
+            <translation>या PC वरील संगीत वाजवते</translation>
+        </message>
+        <message>
+            <source>Nothing streamed</source>
+            <translation>काहीही स्ट्रीम केलेले नाही</translation>
+        </message>
+    </context>
 </TS>

@@ -1666,5 +1666,13 @@
             <source>Cooler</source>
             <translation>Cooler</translation>
         </message>
+        <message>
+            <source>Getting ready</source>
+            <translation>Priprema</translation>
+        </message>
+        <message>
+            <source>Screen, pump and fans</source>
+            <translation>Zaslon, pumpa i ventilatori</translation>
+        </message>
     </context>
 </TS>

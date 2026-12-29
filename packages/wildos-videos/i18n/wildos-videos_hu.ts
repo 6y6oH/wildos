@@ -372,4 +372,19 @@
             <translation>Hangerő</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Előkészítés</translation>
+        </message>
+        <message>
+            <source>Plays almost any video file</source>
+            <translation>Szinte bármilyen videofájlt lejátszik</translation>
+        </message>
+        <message>
+            <source>Picks up where you left off</source>
+            <translation>Ott folytatja, ahol abbahagyta</translation>
+        </message>
+    </context>
 </TS>

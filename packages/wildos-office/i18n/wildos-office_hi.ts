@@ -840,4 +840,39 @@
             <translation>आकृतियाँ मर्ज करें</translation>
         </message>
     </context>
+    <context>
+        <name>Splash</name>
+        <message>
+            <source>Starting up</source>
+            <translation>शुरू हो रहा है</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>%1 खोला जा रहा है</translation>
+        </message>
+        <message>
+            <source>Opening a new workbook</source>
+            <translation>नई वर्कबुक खोली जा रही है</translation>
+        </message>
+        <message>
+            <source>Opening a new presentation</source>
+            <translation>नई प्रस्तुति खोली जा रही है</translation>
+        </message>
+        <message>
+            <source>Opening a new document</source>
+            <translation>नया दस्तावेज़ खोला जा रहा है</translation>
+        </message>
+        <message>
+            <source>Opens and saves Excel files</source>
+            <translation>Excel फ़ाइलें खोलता और सहेजता है</translation>
+        </message>
+        <message>
+            <source>Opens and saves PowerPoint files</source>
+            <translation>PowerPoint फ़ाइलें खोलता और सहेजता है</translation>
+        </message>
+        <message>
+            <source>Opens and saves Word files</source>
+            <translation>Word फ़ाइलें खोलता और सहेजता है</translation>
+        </message>
+    </context>
 </TS>

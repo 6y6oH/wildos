@@ -7646,6 +7646,37 @@ was read on %4.</source>
         </message>
     </context>
     <context>
+        <name>Splash</name>
+        <message>
+            <source>Calendar</source>
+            <translation>Календар</translation>
+        </message>
+        <message>
+            <source>Opening your calendar</source>
+            <translation>Отварање вашег календара</translation>
+        </message>
+        <message>
+            <source>Google, iCloud and CalDAV calendars</source>
+            <translation>Google, iCloud и CalDAV календари</translation>
+        </message>
+        <message>
+            <source>Reminders from sign-in</source>
+            <translation>Подсетници из пријаве</translation>
+        </message>
+        <message>
+            <source>Mail</source>
+            <translation>Пошта</translation>
+        </message>
+        <message>
+            <source>Opening your inbox</source>
+            <translation>Отварање вашег пријемног сандучета</translation>
+        </message>
+        <message>
+            <source>Gmail, iCloud and other IMAP accounts</source>
+            <translation>Gmail, iCloud и други IMAP налози</translation>
+        </message>
+    </context>
+    <context>
         <name>SuggestionList</name>
         <message>
             <source>Suggested people</source>

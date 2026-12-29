@@ -401,4 +401,19 @@
             <translation>أمس، %1</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>جارٍ التجهيز</translation>
+        </message>
+        <message>
+            <source>Record, mark and transcribe</source>
+            <translation>سجّل وضع علامات وحوّل الكلام إلى نص</translation>
+        </message>
+        <message>
+            <source>Transcripts made on this PC</source>
+            <translation>نصوص مكتوبة تُنشأ على هذا الكمبيوتر</translation>
+        </message>
+    </context>
 </TS>

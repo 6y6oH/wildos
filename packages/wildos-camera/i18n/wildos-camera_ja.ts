@@ -146,4 +146,19 @@
             <translation>そのカメラはもう接続されていません。</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>準備しています</translation>
+        </message>
+        <message>
+            <source>Photos and videos from your webcam</source>
+            <translation>Web カメラで写真や動画を撮影</translation>
+        </message>
+        <message>
+            <source>Kept in Pictures and Videos</source>
+            <translation>ピクチャとビデオに保存されます</translation>
+        </message>
+    </context>
 </TS>

@@ -702,4 +702,19 @@
             <translation>Super+Alt+N, arī tad, kad Piezīmes ir aizvērtas</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Notiek sagatavošana</translation>
+        </message>
+        <message>
+            <source>Notes kept as files on this PC</source>
+            <translation>Piezīmes, kas glabājas kā faili šajā datorā</translation>
+        </message>
+        <message>
+            <source>Super+Alt+N for a quick note</source>
+            <translation>Super+Alt+N ātrajai piezīmei</translation>
+        </message>
+    </context>
 </TS>

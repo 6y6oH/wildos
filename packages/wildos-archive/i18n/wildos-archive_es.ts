@@ -868,4 +868,23 @@
             <translation>The Unarchiver ha enumerado este archivo comprimido fuera de orden.</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Opening %1</source>
+            <translation>Abriendo %1</translation>
+        </message>
+        <message>
+            <source>Getting ready</source>
+            <translation>Preparando</translation>
+        </message>
+        <message>
+            <source>ZIP, 7z, RAR, TAR and GZ</source>
+            <translation>ZIP, 7z, RAR, TAR y GZ</translation>
+        </message>
+        <message>
+            <source>Read only until you extract</source>
+            <translation>Solo lectura hasta que extraigas</translation>
+        </message>
+    </context>
 </TS>

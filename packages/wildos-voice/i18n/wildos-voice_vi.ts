@@ -401,4 +401,19 @@
             <translation>Hôm qua, %1</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Đang chuẩn bị</translation>
+        </message>
+        <message>
+            <source>Record, mark and transcribe</source>
+            <translation>Ghi âm, đánh dấu và chép lời</translation>
+        </message>
+        <message>
+            <source>Transcripts made on this PC</source>
+            <translation>Bản chép lời được tạo trên PC này</translation>
+        </message>
+    </context>
 </TS>

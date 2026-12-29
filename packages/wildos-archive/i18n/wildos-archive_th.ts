@@ -868,4 +868,23 @@
             <translation>The Unarchiver แสดงรายการที่เก็บถาวรนี้ไม่เรียงลำดับ</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Opening %1</source>
+            <translation>กำลังเปิด %1</translation>
+        </message>
+        <message>
+            <source>Getting ready</source>
+            <translation>กำลังเตรียมพร้อม</translation>
+        </message>
+        <message>
+            <source>ZIP, 7z, RAR, TAR and GZ</source>
+            <translation>ZIP, 7z, RAR, TAR และ GZ</translation>
+        </message>
+        <message>
+            <source>Read only until you extract</source>
+            <translation>อ่านอย่างเดียวจนกว่าจะแตกไฟล์</translation>
+        </message>
+    </context>
 </TS>

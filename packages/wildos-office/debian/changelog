@@ -1,3 +1,10 @@
+wildos-office (0.1.35) trixie; urgency=medium
+
+  * Write, Tables and Slides have their own opening screen again for when they
+    take a moment to start, in place of the icon in the middle of the desktop.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 22:30:00 +0000
+
 wildos-office (0.1.34) trixie; urgency=medium
 
   * No loading splash: Write, Tables and Slides open their start screen

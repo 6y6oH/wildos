@@ -401,4 +401,19 @@
             <translation>Учора, %1</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Підготовка</translation>
+        </message>
+        <message>
+            <source>Record, mark and transcribe</source>
+            <translation>Записуйте, ставте позначки й розшифровуйте</translation>
+        </message>
+        <message>
+            <source>Transcripts made on this PC</source>
+            <translation>Розшифровки створюються на цьому ПК</translation>
+        </message>
+    </context>
 </TS>

@@ -401,4 +401,19 @@
             <translation>Jučer, %1</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Priprema</translation>
+        </message>
+        <message>
+            <source>Record, mark and transcribe</source>
+            <translation>Snimajte, označujte i transkribirajte</translation>
+        </message>
+        <message>
+            <source>Transcripts made on this PC</source>
+            <translation>Transkripti napravljeni na ovom računalu</translation>
+        </message>
+    </context>
 </TS>

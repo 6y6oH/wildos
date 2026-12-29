@@ -679,4 +679,19 @@
             <translation>재생</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>준비 중</translation>
+        </message>
+        <message>
+            <source>Plays the music on this PC</source>
+            <translation>이 PC의 음악을 재생합니다</translation>
+        </message>
+        <message>
+            <source>Nothing streamed</source>
+            <translation>스트리밍 없음</translation>
+        </message>
+    </context>
 </TS>

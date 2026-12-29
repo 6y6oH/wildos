@@ -146,4 +146,19 @@
             <translation>Tento súbor tam už nie je.</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Pripravuje sa</translation>
+        </message>
+        <message>
+            <source>Photos and videos from your webcam</source>
+            <translation>Fotky a videá z webkamery</translation>
+        </message>
+        <message>
+            <source>Kept in Pictures and Videos</source>
+            <translation>Ukladá sa do priečinkov Obrázky a Videá</translation>
+        </message>
+    </context>
 </TS>

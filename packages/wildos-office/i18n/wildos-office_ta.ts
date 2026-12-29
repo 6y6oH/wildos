@@ -840,4 +840,39 @@
             <translation>வடிவங்களை ஒன்றிணை</translation>
         </message>
     </context>
+    <context>
+        <name>Splash</name>
+        <message>
+            <source>Starting up</source>
+            <translation>தொடங்குகிறது</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>%1 ஐத் திறக்கிறது</translation>
+        </message>
+        <message>
+            <source>Opening a new workbook</source>
+            <translation>புதிய பணிப்புத்தகத்தைத் திறக்கிறது</translation>
+        </message>
+        <message>
+            <source>Opening a new presentation</source>
+            <translation>புதிய விளக்கக்காட்சியைத் திறக்கிறது</translation>
+        </message>
+        <message>
+            <source>Opening a new document</source>
+            <translation>புதிய ஆவணத்தைத் திறக்கிறது</translation>
+        </message>
+        <message>
+            <source>Opens and saves Excel files</source>
+            <translation>Excel கோப்புகளைத் திறந்து சேமிக்கும்</translation>
+        </message>
+        <message>
+            <source>Opens and saves PowerPoint files</source>
+            <translation>PowerPoint கோப்புகளைத் திறந்து சேமிக்கும்</translation>
+        </message>
+        <message>
+            <source>Opens and saves Word files</source>
+            <translation>Word கோப்புகளைத் திறந்து சேமிக்கும்</translation>
+        </message>
+    </context>
 </TS>

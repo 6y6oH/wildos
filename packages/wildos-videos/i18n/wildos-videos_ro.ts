@@ -372,4 +372,19 @@
             <translation>Volum</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Se pregătește</translation>
+        </message>
+        <message>
+            <source>Plays almost any video file</source>
+            <translation>Redă aproape orice fișier video</translation>
+        </message>
+        <message>
+            <source>Picks up where you left off</source>
+            <translation>Reia de unde ați rămas</translation>
+        </message>
+    </context>
 </TS>

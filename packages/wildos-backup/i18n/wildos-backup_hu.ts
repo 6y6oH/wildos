@@ -1383,4 +1383,19 @@
             <translation>Mégse</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Előkészítés</translation>
+        </message>
+        <message>
+            <source>Backs up to your own drive</source>
+            <translation>A saját meghajtójára készít biztonsági mentést</translation>
+        </message>
+        <message>
+            <source>Encrypted</source>
+            <translation>Titkosítva</translation>
+        </message>
+    </context>
 </TS>

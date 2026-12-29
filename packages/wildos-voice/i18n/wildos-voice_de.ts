@@ -401,4 +401,19 @@
             <translation>Gestern, %1</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Wird vorbereitet</translation>
+        </message>
+        <message>
+            <source>Record, mark and transcribe</source>
+            <translation>Aufnehmen, markieren und transkribieren</translation>
+        </message>
+        <message>
+            <source>Transcripts made on this PC</source>
+            <translation>Transkripte, auf diesem PC erstellt</translation>
+        </message>
+    </context>
 </TS>

@@ -720,4 +720,23 @@
             <translation>पान %1</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Opening %1</source>
+            <translation>%1 उघडत आहे</translation>
+        </message>
+        <message>
+            <source>Getting ready</source>
+            <translation>तयारी सुरू आहे</translation>
+        </message>
+        <message>
+            <source>Read, fill in and sign</source>
+            <translation>वाचा, भरा आणि स्वाक्षरी करा</translation>
+        </message>
+        <message>
+            <source>The original stays as it is</source>
+            <translation>मूळ फाइल जशी आहे तशीच राहते</translation>
+        </message>
+    </context>
 </TS>

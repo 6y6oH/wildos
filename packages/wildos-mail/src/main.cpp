@@ -1,3 +1,4 @@
+#include <QColor>
 #include <QQmlComponent>
 #include <QElapsedTimer>
 #include <QCommandLineParser>
@@ -282,7 +283,8 @@ void waitForBackground(uint pid)
     const QString proc = QStringLiteral("/proc/%1").arg(pid);
     QElapsedTimer waited;
     waited.start();
-    // Events keep flowing while it goes.
+    // Events keep flowing while it goes, so the splash appears if this is
+    // slow.
     while (QFileInfo::exists(proc) && waited.elapsed() < 3000) {
         QCoreApplication::processEvents(QEventLoop::AllEvents, 5);
         QThread::msleep(3);
@@ -485,6 +487,43 @@ int runCalendar(int argc, char *argv[])
 }
 }
 
+// The launch splash, for a background copy that is slow to go. Nothing can
+// be drawn while the window itself is built, so a start with nothing to
+// wait for goes without one. Returns null if it could not be made.
+QObject *showSplash(QQmlApplicationEngine *engine, bool calendar)
+{
+    QQmlComponent component(engine, QStringLiteral("WildOS.UI"), QStringLiteral("LoadingSplash"));
+    const QString icons = QStringLiteral("file:///usr/share/icons/hicolor/scalable/apps/");
+    QVariantMap properties = calendar
+        ? QVariantMap{
+              {QStringLiteral("appName"), QCoreApplication::translate("Splash", "Calendar")},
+              {QStringLiteral("iconSource"), QUrl(icons + QStringLiteral("org.wildos.calendar.svg"))},
+              {QStringLiteral("accent"), QColor(QStringLiteral("#ff8a6e"))},
+              {QStringLiteral("accentDeep"), QColor(QStringLiteral("#d9362b"))},
+              {QStringLiteral("status"), QCoreApplication::translate("Splash", "Opening your calendar")},
+              {QStringLiteral("noteStart"), QCoreApplication::translate("Splash", "Google, iCloud and CalDAV calendars")},
+              {QStringLiteral("noteEnd"), QCoreApplication::translate("Splash", "Reminders from sign-in")},
+          }
+        : QVariantMap{
+              {QStringLiteral("appName"), QCoreApplication::translate("Splash", "Mail")},
+              {QStringLiteral("iconSource"), QUrl(icons + QStringLiteral("org.wildos.mail.svg"))},
+              {QStringLiteral("accent"), QColor(QStringLiteral("#3fb6ff"))},
+              {QStringLiteral("accentDeep"), QColor(QStringLiteral("#0a63d1"))},
+              {QStringLiteral("status"), QCoreApplication::translate("Splash", "Opening your inbox")},
+              {QStringLiteral("noteStart"), QCoreApplication::translate("Splash", "Gmail, iCloud and other IMAP accounts")},
+          };
+    // Only a slow start shows it, and then only as long as it is slow: a
+    // start that is quick opens straight on the window.
+    properties.insert(QStringLiteral("showDelay"), 400);
+    properties.insert(QStringLiteral("minimumTime"), 0);
+    QObject *splash = component.createWithInitialProperties(properties);
+    if (!qobject_cast<QQuickWindow *>(splash)) {
+        delete splash;
+        return nullptr;
+    }
+    return splash;
+}
+
 // Set when Mail, closed for ten minutes, ends and hands notifications to
 // the background copy.
 bool handOverOnQuit = false;
@@ -513,7 +552,7 @@ public:
     QObject *root()
     {
         if (!m_engine) {
-            build(false);
+            build(QSettings().value(QStringLiteral("Window/section")).toString() == QLatin1String("calendar"), false);
         }
         const auto roots = m_engine->rootObjects();
         return roots.isEmpty() ? nullptr : roots.constFirst();
@@ -531,7 +570,9 @@ public:
         }
     }
 
-    void build(bool first)
+    // As Office apps do, a slow start shows Mail's splash (board 12.5): the
+    // window is built hidden behind it and shown as it fades.
+    void build(bool calendarSplash, bool first)
     {
         m_engine = std::make_unique<QQmlApplicationEngine>();
         NoWebLoads::guard(m_engine.get());
@@ -539,14 +580,28 @@ public:
             QCoreApplication::exit(1);
         }, Qt::QueuedConnection);
         const uint background = first ? askBackgroundToQuit() : 0;
+        QObject *splash = nullptr;
         if (background != 0) {
+            splash = showSplash(m_engine.get(), calendarSplash);
             // Reads and compiles the window while the copy goes. Nothing in
             // it is made yet, so no account is opened early.
             const QQmlComponent window(m_engine.get(), QStringLiteral("WildOS.Mail"), QStringLiteral("Main"));
             waitForBackground(background);
         }
+        if (splash) {
+            m_engine->setInitialProperties({{QStringLiteral("visible"), false}});
+        }
         m_engine->loadFromModule("WildOS.Mail", "Main");
+        m_engine->setInitialProperties({});
         auto *window = qobject_cast<QWindow *>(m_engine->rootObjects().value(0));
+        if (splash) {
+            if (window) {
+                QObject::connect(splash, SIGNAL(finished()), window, SLOT(show()));
+                QObject::connect(splash, SIGNAL(finished()), window, SLOT(requestActivate()));
+            }
+            QObject::connect(splash, SIGNAL(finished()), splash, SLOT(deleteLater()));
+            QMetaObject::invokeMethod(splash, "finish");
+        }
         if (window) {
             connect(window, &QWindow::visibleChanged, this, [this](bool visible) {
                 if (visible) {
@@ -565,7 +620,8 @@ public:
     {
         m_tray = tray;
         auto *window = m_engine ? qobject_cast<QWindow *>(m_engine->rootObjects().value(0)) : nullptr;
-        // The window may not be shown yet: it will be, so it counts as shown.
+        // Built behind the splash, the window may not be shown yet: it will
+        // be, so it counts as shown.
         tray->setWindowShown(window != nullptr);
     }
 
@@ -749,10 +805,14 @@ int main(int argc, char *argv[])
         return 0;
     }
 
+    // Mail opens on the tab it was closed on (Main.qml), so when nothing
+    // asks for another the splash is that tab's too.
+    const bool lastWasCalendar = section.isEmpty() && arg.isEmpty()
+        && QSettings().value(QStringLiteral("Window/section")).toString() == QLatin1String("calendar");
     // Opening Mail undoes Quit Mail.
     markQuit(false);
     WindowHost host(nullptr);
-    host.build(true);
+    host.build(calendar || lastWasCalendar, true);
     MailTray tray;
     host.setTray(&tray);
     QObject::connect(&tray, &MailTray::openRequested, &host, [&host, &tray]() {

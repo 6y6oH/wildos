@@ -679,4 +679,19 @@
             <translation>Main</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Bersiap sedia</translation>
+        </message>
+        <message>
+            <source>Plays the music on this PC</source>
+            <translation>Memainkan muzik pada PC ini</translation>
+        </message>
+        <message>
+            <source>Nothing streamed</source>
+            <translation>Tiada penstriman</translation>
+        </message>
+    </context>
 </TS>

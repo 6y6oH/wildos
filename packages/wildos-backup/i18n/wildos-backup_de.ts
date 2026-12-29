@@ -1383,4 +1383,19 @@
             <translation>Abbrechen</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Wird vorbereitet</translation>
+        </message>
+        <message>
+            <source>Backs up to your own drive</source>
+            <translation>Sichert auf Ihr eigenes Laufwerk</translation>
+        </message>
+        <message>
+            <source>Encrypted</source>
+            <translation>Verschlüsselt</translation>
+        </message>
+    </context>
 </TS>

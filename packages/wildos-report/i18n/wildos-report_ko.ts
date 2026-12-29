@@ -947,4 +947,15 @@
             <translation>보내는 방법 선택</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>준비 중</translation>
+        </message>
+        <message>
+            <source>Tell us what went wrong</source>
+            <translation>무엇이 잘못되었는지 알려 주세요</translation>
+        </message>
+    </context>
 </TS>

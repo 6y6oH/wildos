@@ -840,4 +840,39 @@
             <translation>Spajanje oblika</translation>
         </message>
     </context>
+    <context>
+        <name>Splash</name>
+        <message>
+            <source>Starting up</source>
+            <translation>Pokretanje</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>Otvaranje %1</translation>
+        </message>
+        <message>
+            <source>Opening a new workbook</source>
+            <translation>Otvaranje nove radne knjige</translation>
+        </message>
+        <message>
+            <source>Opening a new presentation</source>
+            <translation>Otvaranje nove prezentacije</translation>
+        </message>
+        <message>
+            <source>Opening a new document</source>
+            <translation>Otvaranje novog dokumenta</translation>
+        </message>
+        <message>
+            <source>Opens and saves Excel files</source>
+            <translation>Otvara i sprema Excel datoteke</translation>
+        </message>
+        <message>
+            <source>Opens and saves PowerPoint files</source>
+            <translation>Otvara i sprema PowerPoint datoteke</translation>
+        </message>
+        <message>
+            <source>Opens and saves Word files</source>
+            <translation>Otvara i sprema Word datoteke</translation>
+        </message>
+    </context>
 </TS>

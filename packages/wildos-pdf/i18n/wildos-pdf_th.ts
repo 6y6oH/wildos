@@ -718,4 +718,23 @@
             <translation>หน้า %1</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Opening %1</source>
+            <translation>กำลังเปิด %1</translation>
+        </message>
+        <message>
+            <source>Getting ready</source>
+            <translation>กำลังเตรียมพร้อม</translation>
+        </message>
+        <message>
+            <source>Read, fill in and sign</source>
+            <translation>อ่าน กรอก และเซ็นชื่อ</translation>
+        </message>
+        <message>
+            <source>The original stays as it is</source>
+            <translation>ต้นฉบับจะไม่เปลี่ยนแปลง</translation>
+        </message>
+    </context>
 </TS>

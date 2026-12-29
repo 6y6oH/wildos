@@ -14,14 +14,17 @@
 #include <KDBusService>
 
 #include <QApplication>
+#include <QColor>
 #include <QCommandLineParser>
 #include <QDebug>
 #include <QDir>
+#include <QFileInfo>
 #include <QIcon>
-#include <QPointer>
 #include <QQmlApplicationEngine>
 #include <QQmlComponent>
+#include <QQmlError>
 #include <QQmlIncubationController>
+#include <QQmlIncubator>
 #include <QQuickStyle>
 #include <QQuickWindow>
 #include <QTimer>
@@ -32,8 +35,8 @@
 
 namespace
 {
-// Builds what the windows load in the background a little at a time between
-// turns of the event loop, whichever of them is open.
+// Builds the window a little at a time between turns of the event loop,
+// so the splash can come up and animate while it is made.
 class Incubation : public QQmlIncubationController
 {
 public:
@@ -60,6 +63,34 @@ protected:
 private:
     QTimer m_timer;
 };
+
+// The launch splash (SplashDaily.dc), in the icon's amber. Opening an
+// archive it waits a third of a second first, so a quick open never
+// flashes; started on its own it shows at once and stays long enough to
+// read.
+QObject *makeSplash(QQmlEngine *engine, const QString &fileName)
+{
+    QQmlComponent component(engine, QStringLiteral("WildOS.UI"), QStringLiteral("LoadingSplash"));
+    const bool opening = !fileName.isEmpty();
+    const QVariantMap properties{
+        {QStringLiteral("appName"), QStringLiteral("Archive")},
+        {QStringLiteral("iconSource"), QUrl(QStringLiteral("file:///usr/share/icons/hicolor/scalable/apps/wildos-archive.svg"))},
+        {QStringLiteral("accent"), QColor(QStringLiteral("#e3ac6c"))},
+        {QStringLiteral("accentDeep"), QColor(QStringLiteral("#93592a"))},
+        {QStringLiteral("status"),
+         opening ? QCoreApplication::translate("main", "Opening %1").arg(fileName) : QCoreApplication::translate("main", "Getting ready")},
+        {QStringLiteral("noteStart"), QCoreApplication::translate("main", "ZIP, 7z, RAR, TAR and GZ")},
+        {QStringLiteral("noteEnd"), QCoreApplication::translate("main", "Read only until you extract")},
+        {QStringLiteral("showDelay"), opening ? 333 : 0},
+        {QStringLiteral("minimumTime"), opening ? 0 : 900},
+    };
+    QObject *splash = component.createWithInitialProperties(properties);
+    if (!qobject_cast<QQuickWindow *>(splash)) {
+        delete splash;
+        return nullptr;
+    }
+    return splash;
+}
 }
 
 int main(int argc, char *argv[])
@@ -118,31 +149,72 @@ int main(int argc, char *argv[])
     }
 
     const QVariantMap first = ArchiveApp::firstWindow(arguments, QDir::currentPath());
+    const QString startPath = first.value(QStringLiteral("startPath")).toString();
+    QObject *splash = makeSplash(&engine, startPath.isEmpty() ? QString() : QFileInfo(startPath).fileName());
     QQmlComponent home(&engine);
-    QPointer<QObject> built;
-    // Once the event loop runs, which closing or quitting from here needs.
-    QMetaObject::invokeMethod(&app, [&]() {
-        home.loadFromModule("WildOS.Archive", "Main");
-        QObject *object = home.createWithInitialProperties(first);
-        if (!object) {
+    QQmlIncubator incubator(QQmlIncubator::Asynchronous);
+    QVariantMap initial = first;
+    if (splash) {
+        // Built hidden behind the splash and shown as it fades.
+        initial.insert(QStringLiteral("visible"), false);
+    }
+    incubator.setInitialProperties(initial);
+
+    QTimer poll;
+    poll.setInterval(16);
+    QObject::connect(&poll, &QTimer::timeout, &app, [&]() {
+        if (incubator.isLoading()) {
+            return;
+        }
+        poll.stop();
+        if (incubator.isError()) {
+            for (const QQmlError &e : incubator.errors()) {
+                qWarning().noquote() << e.toString();
+            }
+            QCoreApplication::exit(1);
+            return;
+        }
+        QObject *object = incubator.object();
+        QQmlEngine::setObjectOwnership(object, QQmlEngine::CppOwnership);
+        object->setParent(&engine);
+        auto *window = qobject_cast<QQuickWindow *>(object);
+        archiveApp->adopt(window);
+        if (splash) {
+            if (window) {
+                QObject::connect(splash, SIGNAL(finished()), window, SLOT(show()));
+                QObject::connect(splash, SIGNAL(finished()), window, SLOT(requestActivate()));
+            }
+            QMetaObject::invokeMethod(splash, "finish");
+        }
+        archiveApp->handle(arguments, QDir::currentPath(), true);
+    });
+    bool started = false;
+    auto create = [&]() {
+        if (started) {
+            return;
+        }
+        started = true;
+        if (home.isError()) {
             qWarning().noquote() << home.errorString();
             QCoreApplication::exit(1);
             return;
         }
-        built = object;
-        QQmlEngine::setObjectOwnership(object, QQmlEngine::CppOwnership);
-        object->setParent(&engine);
-        auto *window = qobject_cast<QQuickWindow *>(object);
-        if (window) {
-            window->show();
+        home.create(incubator);
+        poll.start();
+    };
+    QObject::connect(&home, &QQmlComponent::statusChanged, &app, [&](QQmlComponent::Status status) {
+        if (status == QQmlComponent::Ready || status == QQmlComponent::Error) {
+            create();
         }
-        archiveApp->adopt(window);
-        archiveApp->handle(arguments, QDir::currentPath(), true);
-    }, Qt::QueuedConnection);
+    });
+    home.loadFromModule("WildOS.Archive", "Main", QQmlComponent::Asynchronous);
+    if (home.status() == QQmlComponent::Ready || home.status() == QQmlComponent::Error) {
+        create();
+    }
     const int code = app.exec();
     // The window goes while the engine is still whole: as the engine's child
     // it went after the QML state, and a dialog left open crashed the app on
     // its way out.
-    delete built;
+    delete incubator.object();
     return code;
 }

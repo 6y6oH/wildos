@@ -401,4 +401,19 @@
             <translation>昨天 %1</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>正在準備</translation>
+        </message>
+        <message>
+            <source>Record, mark and transcribe</source>
+            <translation>錄音、標記與轉寫逐字稿</translation>
+        </message>
+        <message>
+            <source>Transcripts made on this PC</source>
+            <translation>逐字稿在這部電腦上製作</translation>
+        </message>
+    </context>
 </TS>

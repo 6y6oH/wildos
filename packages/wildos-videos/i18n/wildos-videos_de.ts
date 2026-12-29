@@ -372,4 +372,19 @@
             <translation>Lautstärke</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Wird vorbereitet</translation>
+        </message>
+        <message>
+            <source>Plays almost any video file</source>
+            <translation>Spielt fast jede Videodatei ab</translation>
+        </message>
+        <message>
+            <source>Picks up where you left off</source>
+            <translation>Setzt dort fort, wo Sie aufgehört haben</translation>
+        </message>
+    </context>
 </TS>

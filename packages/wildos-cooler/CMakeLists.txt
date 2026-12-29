@@ -75,7 +75,7 @@ endif()
 install(TARGETS wildos-cooler RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR})
 install(FILES data/org.wildos.cooler.desktop DESTINATION ${CMAKE_INSTALL_DATADIR}/applications)
 install(FILES data/org.wildos.cooler.metainfo.xml DESTINATION ${CMAKE_INSTALL_DATADIR}/metainfo)
-# The window's title bar reads the icon from here.
+# The window's title bar and the splash read the icon from here.
 install(FILES data/wildos-cooler.svg DESTINATION ${CMAKE_INSTALL_DATADIR}/icons/hicolor/scalable/apps)
 
 # Translations: i18n/<package>_<lang>.ts, compiled to .qm and loaded by

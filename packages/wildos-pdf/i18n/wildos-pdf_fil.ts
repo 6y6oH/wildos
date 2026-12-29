@@ -720,4 +720,23 @@
             <translation>Page %1</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Opening %1</source>
+            <translation>Binubuksan ang %1</translation>
+        </message>
+        <message>
+            <source>Getting ready</source>
+            <translation>Naghahanda</translation>
+        </message>
+        <message>
+            <source>Read, fill in and sign</source>
+            <translation>Magbasa, magpuno at lumagda</translation>
+        </message>
+        <message>
+            <source>The original stays as it is</source>
+            <translation>Nananatili ang orihinal kung ano ito</translation>
+        </message>
+    </context>
 </TS>

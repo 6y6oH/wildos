@@ -718,4 +718,23 @@
             <translation>%1. oldal</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Opening %1</source>
+            <translation>%1 megnyitása</translation>
+        </message>
+        <message>
+            <source>Getting ready</source>
+            <translation>Előkészítés</translation>
+        </message>
+        <message>
+            <source>Read, fill in and sign</source>
+            <translation>Olvasás, kitöltés és aláírás</translation>
+        </message>
+        <message>
+            <source>The original stays as it is</source>
+            <translation>Az eredeti változatlan marad</translation>
+        </message>
+    </context>
 </TS>

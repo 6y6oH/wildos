@@ -146,4 +146,19 @@
             <translation>ফাইলটি আর সেখানে নেই।</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>প্রস্তুত হচ্ছে</translation>
+        </message>
+        <message>
+            <source>Photos and videos from your webcam</source>
+            <translation>আপনার ওয়েবক্যাম থেকে ছবি ও ভিডিও</translation>
+        </message>
+        <message>
+            <source>Kept in Pictures and Videos</source>
+            <translation>ছবি ও ভিডিও ফোল্ডারে রাখা হয়</translation>
+        </message>
+    </context>
 </TS>

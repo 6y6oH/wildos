@@ -700,4 +700,19 @@
             <translation>Super+Alt+N, ακόμη και όταν οι Σημειώσεις είναι κλειστές</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Προετοιμασία</translation>
+        </message>
+        <message>
+            <source>Notes kept as files on this PC</source>
+            <translation>Σημειώσεις αποθηκευμένες ως αρχεία σε αυτόν τον υπολογιστή</translation>
+        </message>
+        <message>
+            <source>Super+Alt+N for a quick note</source>
+            <translation>Super+Alt+N για γρήγορη σημείωση</translation>
+        </message>
+    </context>
 </TS>

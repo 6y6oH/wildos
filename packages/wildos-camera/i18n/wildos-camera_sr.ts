@@ -146,4 +146,19 @@
             <translation>Та датотека више није тамо.</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Припрема</translation>
+        </message>
+        <message>
+            <source>Photos and videos from your webcam</source>
+            <translation>Фотографије и видео снимци са веб камере</translation>
+        </message>
+        <message>
+            <source>Kept in Pictures and Videos</source>
+            <translation>Чува се у фасциклама Слике и Видео снимци</translation>
+        </message>
+    </context>
 </TS>

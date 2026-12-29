@@ -401,4 +401,19 @@
             <translation>Вчера, %1</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Подготовка</translation>
+        </message>
+        <message>
+            <source>Record, mark and transcribe</source>
+            <translation>Записвайте, отбелязвайте и преписвайте</translation>
+        </message>
+        <message>
+            <source>Transcripts made on this PC</source>
+            <translation>Преписи, направени на този компютър</translation>
+        </message>
+    </context>
 </TS>

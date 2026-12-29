@@ -1383,4 +1383,19 @@
             <translation>Prekliči</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Priprava</translation>
+        </message>
+        <message>
+            <source>Backs up to your own drive</source>
+            <translation>Varnostno kopira na vaš pogon</translation>
+        </message>
+        <message>
+            <source>Encrypted</source>
+            <translation>Šifrirano</translation>
+        </message>
+    </context>
 </TS>

@@ -27,18 +27,21 @@
 #include <KDBusService>
 
 #include <QApplication>
+#include <QColor>
 #include <QCommandLineParser>
 #include <QDateTime>
 #include <QDebug>
 #include <QGuiApplication>
 #include <QIcon>
-#include <QPointer>
 #include <QQmlApplicationEngine>
 #include <QQmlComponent>
+#include <QQmlError>
 #include <QQmlIncubationController>
+#include <QQmlIncubator>
 #include <QQuickStyle>
 #include <QQuickWindow>
 #include <QTimer>
+#include <QUrl>
 
 #include <cstdio>
 #include <cstring>
@@ -71,6 +74,29 @@ protected:
 private:
     QTimer m_timer;
 };
+
+// The launch splash, in the icon's amber.
+QObject *makeSplash(QQmlEngine *engine)
+{
+    QQmlComponent component(engine, QStringLiteral("WildOS.UI"), QStringLiteral("LoadingSplash"));
+    const QVariantMap properties{
+        {QStringLiteral("appName"), QStringLiteral("Report a problem")},
+        {QStringLiteral("iconSource"), QUrl(QStringLiteral("file:///usr/share/icons/hicolor/scalable/apps/wildos-report.svg"))},
+        {QStringLiteral("accent"), QColor(QStringLiteral("#ffb36b"))},
+        {QStringLiteral("accentDeep"), QColor(QStringLiteral("#e5604f"))},
+        {QStringLiteral("status"), QCoreApplication::translate("main", "Getting ready")},
+        {QStringLiteral("noteStart"), QCoreApplication::translate("main", "Tell us what went wrong")},
+        {QStringLiteral("showDelay"), 400},
+        {QStringLiteral("minimumTime"), 0},
+    };
+    QObject *splash = component.createWithInitialProperties(properties);
+    if (!qobject_cast<QQuickWindow *>(splash)) {
+        delete splash;
+        return nullptr;
+    }
+    return splash;
+}
+
 bool has(int argc, char *argv[], const char *option)
 {
     for (int i = 1; i < argc; ++i) {
@@ -180,34 +206,75 @@ int main(int argc, char *argv[])
     QQmlApplicationEngine engine;
     engine.setIncubationController(&incubation);
     // QQmlApplicationEngine only wires Qt.quit() up when it loads the window
-    // itself; this window comes through a component. Left
+    // itself; this window comes through a component and an incubator. Left
     // unwired, closing the window hid it but the app kept running, holding
     // the D-Bus name, so every later launch went to a window nobody saw.
     QObject::connect(&engine, &QQmlEngine::quit, &app, &QCoreApplication::quit, Qt::QueuedConnection);
 
+    QObject *splash = makeSplash(&engine);
     QQmlComponent home(&engine);
-    QPointer<QObject> built;
-    // Once the event loop runs, which closing or quitting from here needs.
-    QMetaObject::invokeMethod(&app, [&]() {
-        home.loadFromModule("WildOS.Report", "Main");
-        QObject *object = home.create();
-        if (!object) {
+    QQmlIncubator incubator(QQmlIncubator::Asynchronous);
+    if (splash) {
+        incubator.setInitialProperties({{QStringLiteral("visible"), false}});
+    }
+
+    QTimer poll;
+    poll.setInterval(16);
+    QObject::connect(&poll, &QTimer::timeout, &app, [&]() {
+        if (incubator.isLoading()) {
+            return;
+        }
+        poll.stop();
+        if (incubator.isError()) {
+            for (const QQmlError &e : incubator.errors()) {
+                qWarning().noquote() << e.toString();
+            }
+            QCoreApplication::exit(1);
+            return;
+        }
+        QObject *object = incubator.object();
+        QQmlEngine::setObjectOwnership(object, QQmlEngine::CppOwnership);
+        object->setParent(&engine);
+        auto *window = qobject_cast<QQuickWindow *>(object);
+        if (splash) {
+            if (window) {
+                // Shown as the splash starts to fade, so the two overlap. An older
+                // WildOS.UI has no leaving() and says finished() after the fade.
+                const char *cue = splash->metaObject()->indexOfSignal("leaving()") >= 0 ? SIGNAL(leaving()) : SIGNAL(finished());
+                QObject::connect(splash, cue, window, SLOT(show()));
+                QObject::connect(splash, cue, window, SLOT(requestActivate()));
+            }
+            QMetaObject::invokeMethod(splash, "finish");
+        }
+    });
+    bool started = false;
+    auto create = [&]() {
+        if (started) {
+            return;
+        }
+        started = true;
+        if (home.isError()) {
             qWarning().noquote() << home.errorString();
             QCoreApplication::exit(1);
             return;
         }
-        built = object;
-        QQmlEngine::setObjectOwnership(object, QQmlEngine::CppOwnership);
-        object->setParent(&engine);
-        if (auto *window = qobject_cast<QQuickWindow *>(object)) {
-            window->show();
+        home.create(incubator);
+        poll.start();
+    };
+    QObject::connect(&home, &QQmlComponent::statusChanged, &app, [&](QQmlComponent::Status status) {
+        if (status == QQmlComponent::Ready || status == QQmlComponent::Error) {
+            create();
         }
-    }, Qt::QueuedConnection);
+    });
+    home.loadFromModule("WildOS.Report", "Main", QQmlComponent::Asynchronous);
+    if (home.status() == QQmlComponent::Ready || home.status() == QQmlComponent::Error) {
+        create();
+    }
     const int code = app.exec();
     // The window goes while the engine that made it is still whole. Left
     // as the engine's child it went last, after the engine had let go of
     // its QML state, and a dialog still open on it (the one after Open
     // GitHub) crashed the app as it faded out on the way.
-    delete built;
+    delete incubator.object();
     return code;
 }

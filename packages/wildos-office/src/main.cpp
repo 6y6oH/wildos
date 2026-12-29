@@ -1,12 +1,14 @@
 #include <QDBusConnection>
 #include <QDBusConnectionInterface>
 #include <QDBusMessage>
+#include <QDir>
 #include <QFileInfo>
 #include <QApplication>
 #include <QIcon>
+#include <QProcess>
 #include <QQmlApplicationEngine>
 #include <QQuickWindow>
-#include <QTimer>
+#include <QUrl>
 
 #include <cstdlib>
 #include <cstring>
@@ -49,6 +51,44 @@ private:
     QQmlApplicationEngine *m_engine;
 };
 
+// Shows the start screen, at once or after the launch splash, and makes it
+// the window that "Write", "Tables" or "Slides" from Start brings forward
+// next time.
+class Launcher : public QObject
+{
+    Q_OBJECT
+
+public:
+    Launcher(QQmlApplicationEngine *engine, const QString &service, const QString &path)
+        : QObject(engine)
+        , m_engine(engine)
+        , m_service(service)
+        , m_path(path)
+    {
+    }
+
+public Q_SLOTS:
+    void showStart()
+    {
+        if (m_shown) {
+            return;
+        }
+        m_shown = true;
+        m_engine->loadFromModule("WildOS.Office", "Main");
+        QDBusConnection bus = QDBusConnection::sessionBus();
+        if (bus.isConnected()) {
+            bus.registerObject(m_path, new Remote(m_engine), QDBusConnection::ExportScriptableSlots);
+            bus.registerService(m_service);
+        }
+    }
+
+private:
+    QQmlApplicationEngine *m_engine;
+    QString m_service;
+    QString m_path;
+    bool m_shown = false;
+};
+
 int main(int argc, char *argv[])
 {
     // One program under four names: wildos-write, wildos-tables and
@@ -85,26 +125,28 @@ int main(int argc, char *argv[])
     setenv("SAL_USE_VCLPLUGIN", "kf6", 0);
     UiLanguage::follow();
 
-    // A file from Files or "Open with", or the launcher's New document. This
-    // becomes LibreOffice, which starts without a splash of its own; until
-    // its window is there Wild OS shows the app's icon if that takes long.
-    if (!files.empty() || blank) {
-        Office::waitForWarmUp();
-        if (!Office::running()) {
-            // Never draws, so the window's right to come to the front, which
-            // Files passed on, is left for LibreOffice.
-            QCoreApplication core(argc, argv);
-            core.setApplicationName(QStringLiteral("wildos-office"));
-            core.setOrganizationDomain(QStringLiteral("wildos.io"));
-            Office::followSpellingLanguage();
-            Office::attachNavigator();
+    // A file from Files or "Open with", or the launcher's New document.
+    // LibreOffice starts without its own splash; on a cold start Wild OS
+    // shows its splash while it loads, and with LibreOffice already running
+    // the window opens at once, so nothing else needs to start.
+    const bool opening = !files.empty() || blank;
+    std::vector<std::string> sofficeArgs;
+    if (opening) {
+        sofficeArgs.emplace_back(tables ? "--calc" : slides ? "--impress" : "--writer");
+        sofficeArgs.emplace_back("--nologo");
+        for (const auto &file : files) {
+            sofficeArgs.push_back(file);
         }
+    }
+    if (opening) {
+        Office::waitForWarmUp();
+    }
+    if (opening && Office::running()) {
         const std::string soffice = Office::soffice().toStdString();
-        std::vector<std::string> arguments{soffice, tables ? "--calc" : slides ? "--impress" : "--writer", "--nologo"};
-        arguments.insert(arguments.end(), files.begin(), files.end());
         std::vector<char *> args;
-        for (auto &argument : arguments) {
-            args.push_back(argument.data());
+        args.push_back(const_cast<char *>(soffice.c_str()));
+        for (auto &arg : sofficeArgs) {
+            args.push_back(arg.data());
         }
         args.push_back(nullptr);
         execv(soffice.c_str(), args.data());
@@ -125,6 +167,25 @@ int main(int argc, char *argv[])
     Office::followSpellingLanguage();
     Office::attachNavigator();
 
+    if (opening) {
+        QStringList arguments;
+        for (const auto &arg : sofficeArgs) {
+            arguments << QString::fromLocal8Bit(arg.c_str());
+        }
+        if (!QProcess::startDetached(Office::soffice(), arguments)) {
+            return 1;
+        }
+        QQmlApplicationEngine engine;
+        engine.setInitialProperties({
+            {QStringLiteral("fileName"), files.empty() ? QString() : QUrl::fromUserInput(QString::fromLocal8Bit(files.front().c_str()), QDir::currentPath()).fileName()},
+        });
+        QObject::connect(&engine, &QQmlApplicationEngine::objectCreationFailed, &app, []() {
+            QCoreApplication::exit(0);
+        }, Qt::QueuedConnection);
+        engine.loadFromModule("WildOS.Office", "Splash");
+        return app.exec();
+    }
+
     const QString service = tables ? QStringLiteral("org.wildos.Tables") : slides ? QStringLiteral("org.wildos.Slides") : QStringLiteral("org.wildos.Write");
     const QString path = QStringLiteral("/Start");
     QDBusConnection bus = QDBusConnection::sessionBus();
@@ -137,16 +198,34 @@ int main(int argc, char *argv[])
     QObject::connect(&engine, &QQmlApplicationEngine::objectCreationFailed, &app, []() {
         QCoreApplication::exit(1);
     }, Qt::QueuedConnection);
-    engine.loadFromModule("WildOS.Office", "Main");
-    // Opening it from Start again brings this window forward.
-    if (bus.isConnected()) {
-        bus.registerObject(path, new Remote(&engine), QDBusConnection::ExportScriptableSlots);
-        bus.registerService(service);
-    }
-    // With LibreOffice not yet running, it starts once behind the start
-    // screen, so whatever is picked there opens quickly.
-    if (!Office::running()) {
-        QTimer::singleShot(300, &app, &Office::warmUp);
+    auto *launcher = new Launcher(&engine, service, path);
+
+    if (Office::running()) {
+        launcher->showStart();
+    } else {
+        // Opened from Start with LibreOffice not yet running: the splash shows
+        // while LibreOffice starts once without a window and exits, which
+        // sets up its profile and loads it from disk, so whatever is picked on
+        // the start screen that follows opens quickly. A LibreOffice kept
+        // running hidden instead would keep the documents it opens hidden.
+        engine.setInitialProperties({{QStringLiteral("launching"), true}});
+        engine.loadFromModule("WildOS.Office", "Splash");
+        engine.setInitialProperties({});
+        QObject *splash = engine.rootObjects().value(0);
+        if (!splash) {
+            launcher->showStart();
+        } else {
+            QObject::connect(splash, SIGNAL(finished()), launcher, SLOT(showStart()));
+            auto *warm = new QProcess(launcher);
+            QObject::connect(warm, &QProcess::finished, splash, [splash]() {
+                Office::warmedUp();
+                QMetaObject::invokeMethod(splash, "finish");
+            });
+            QObject::connect(warm, &QProcess::errorOccurred, splash, [splash](QProcess::ProcessError) {
+                QMetaObject::invokeMethod(splash, "finish");
+            });
+            warm->start(Office::soffice(), {QStringLiteral("--headless"), QStringLiteral("--nologo"), QStringLiteral("--norestore"), QStringLiteral("--terminate_after_init")});
+        }
     }
     return app.exec();
 }

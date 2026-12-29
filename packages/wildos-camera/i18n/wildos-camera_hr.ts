@@ -146,4 +146,19 @@
             <translation>Ta datoteka više nije tamo.</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Priprema</translation>
+        </message>
+        <message>
+            <source>Photos and videos from your webcam</source>
+            <translation>Fotografije i videozapisi s web kamere</translation>
+        </message>
+        <message>
+            <source>Kept in Pictures and Videos</source>
+            <translation>Sprema se u mape Slike i Videozapisi</translation>
+        </message>
+    </context>
 </TS>

@@ -401,4 +401,19 @@
             <translation>कल, %1</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>तैयार हो रहा है</translation>
+        </message>
+        <message>
+            <source>Record, mark and transcribe</source>
+            <translation>रिकॉर्ड करें, मार्क करें और ट्रांसक्राइब करें</translation>
+        </message>
+        <message>
+            <source>Transcripts made on this PC</source>
+            <translation>इसी PC पर बने ट्रांसक्रिप्ट</translation>
+        </message>
+    </context>
 </TS>

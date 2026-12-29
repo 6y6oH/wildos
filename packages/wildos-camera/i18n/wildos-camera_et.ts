@@ -146,4 +146,19 @@
             <translation>Seda pole enam alles.</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Ettevalmistamine</translation>
+        </message>
+        <message>
+            <source>Photos and videos from your webcam</source>
+            <translation>Fotod ja videod sinu veebikaamerast</translation>
+        </message>
+        <message>
+            <source>Kept in Pictures and Videos</source>
+            <translation>Salvestatakse kaustadesse Pildid ja Videod</translation>
+        </message>
+    </context>
 </TS>

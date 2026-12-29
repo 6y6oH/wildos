@@ -718,4 +718,23 @@
             <translation>Sayfa %1</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Opening %1</source>
+            <translation>%1 açılıyor</translation>
+        </message>
+        <message>
+            <source>Getting ready</source>
+            <translation>Hazırlanıyor</translation>
+        </message>
+        <message>
+            <source>Read, fill in and sign</source>
+            <translation>Oku, doldur ve imzala</translation>
+        </message>
+        <message>
+            <source>The original stays as it is</source>
+            <translation>Özgün dosya olduğu gibi kalır</translation>
+        </message>
+    </context>
 </TS>

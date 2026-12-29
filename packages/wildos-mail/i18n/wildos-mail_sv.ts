@@ -7638,6 +7638,37 @@ lästes %4.</translation>
         </message>
     </context>
     <context>
+        <name>Splash</name>
+        <message>
+            <source>Calendar</source>
+            <translation>Kalender</translation>
+        </message>
+        <message>
+            <source>Opening your calendar</source>
+            <translation>Öppnar din kalender</translation>
+        </message>
+        <message>
+            <source>Google, iCloud and CalDAV calendars</source>
+            <translation>Google-, iCloud- och CalDAV-kalendrar</translation>
+        </message>
+        <message>
+            <source>Reminders from sign-in</source>
+            <translation>Påminnelser från inloggning</translation>
+        </message>
+        <message>
+            <source>Mail</source>
+            <translation>E-post</translation>
+        </message>
+        <message>
+            <source>Opening your inbox</source>
+            <translation>Öppnar din inkorg</translation>
+        </message>
+        <message>
+            <source>Gmail, iCloud and other IMAP accounts</source>
+            <translation>Gmail, iCloud och andra IMAP-konton</translation>
+        </message>
+    </context>
+    <context>
         <name>SuggestionList</name>
         <message>
             <source>Suggested people</source>

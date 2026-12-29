@@ -698,4 +698,19 @@
             <translation>Super+Alt+N、メモを閉じていても使えます</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>準備しています</translation>
+        </message>
+        <message>
+            <source>Notes kept as files on this PC</source>
+            <translation>この PC にファイルとして保存されるメモ</translation>
+        </message>
+        <message>
+            <source>Super+Alt+N for a quick note</source>
+            <translation>Super+Alt+N でクイック メモ</translation>
+        </message>
+    </context>
 </TS>

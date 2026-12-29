@@ -840,4 +840,39 @@
             <translation>合併圖案</translation>
         </message>
     </context>
+    <context>
+        <name>Splash</name>
+        <message>
+            <source>Starting up</source>
+            <translation>正在啟動</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>正在開啟 %1</translation>
+        </message>
+        <message>
+            <source>Opening a new workbook</source>
+            <translation>正在開啟新的活頁簿</translation>
+        </message>
+        <message>
+            <source>Opening a new presentation</source>
+            <translation>正在開啟新的簡報</translation>
+        </message>
+        <message>
+            <source>Opening a new document</source>
+            <translation>正在開啟新的文件</translation>
+        </message>
+        <message>
+            <source>Opens and saves Excel files</source>
+            <translation>開啟並儲存 Excel 檔案</translation>
+        </message>
+        <message>
+            <source>Opens and saves PowerPoint files</source>
+            <translation>開啟並儲存 PowerPoint 檔案</translation>
+        </message>
+        <message>
+            <source>Opens and saves Word files</source>
+            <translation>開啟並儲存 Word 檔案</translation>
+        </message>
+    </context>
 </TS>

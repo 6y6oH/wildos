@@ -146,4 +146,19 @@
             <translation>Šio failo nebėra.</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Ruošiamasi</translation>
+        </message>
+        <message>
+            <source>Photos and videos from your webcam</source>
+            <translation>Nuotraukos ir vaizdo įrašai iš internetinės kameros</translation>
+        </message>
+        <message>
+            <source>Kept in Pictures and Videos</source>
+            <translation>Saugoma aplankuose „Paveikslėliai“ ir „Vaizdo įrašai“</translation>
+        </message>
+    </context>
 </TS>

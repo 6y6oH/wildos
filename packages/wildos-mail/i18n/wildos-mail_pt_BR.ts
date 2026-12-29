@@ -7638,6 +7638,37 @@ foi lida em %4.</translation>
         </message>
     </context>
     <context>
+        <name>Splash</name>
+        <message>
+            <source>Calendar</source>
+            <translation>Calendário</translation>
+        </message>
+        <message>
+            <source>Opening your calendar</source>
+            <translation>Abrindo seu calendário</translation>
+        </message>
+        <message>
+            <source>Google, iCloud and CalDAV calendars</source>
+            <translation>Calendários do Google, iCloud e CalDAV</translation>
+        </message>
+        <message>
+            <source>Reminders from sign-in</source>
+            <translation>Lembretes desde a entrada</translation>
+        </message>
+        <message>
+            <source>Mail</source>
+            <translation>Email</translation>
+        </message>
+        <message>
+            <source>Opening your inbox</source>
+            <translation>Abrindo sua caixa de entrada</translation>
+        </message>
+        <message>
+            <source>Gmail, iCloud and other IMAP accounts</source>
+            <translation>Gmail, iCloud e outras contas IMAP</translation>
+        </message>
+    </context>
+    <context>
         <name>SuggestionList</name>
         <message>
             <source>Suggested people</source>

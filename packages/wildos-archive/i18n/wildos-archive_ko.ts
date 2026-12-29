@@ -868,4 +868,23 @@
             <translation>The Unarchiver에서 이 압축 파일을 순서 없이 나열했습니다.</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Opening %1</source>
+            <translation>%1 여는 중</translation>
+        </message>
+        <message>
+            <source>Getting ready</source>
+            <translation>준비 중</translation>
+        </message>
+        <message>
+            <source>ZIP, 7z, RAR, TAR and GZ</source>
+            <translation>ZIP, 7z, RAR, TAR, GZ</translation>
+        </message>
+        <message>
+            <source>Read only until you extract</source>
+            <translation>압축을 풀기 전까지는 읽기 전용</translation>
+        </message>
+    </context>
 </TS>

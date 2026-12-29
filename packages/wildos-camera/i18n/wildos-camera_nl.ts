@@ -146,4 +146,19 @@
             <translation>Die opname is er niet meer.</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Voorbereiden</translation>
+        </message>
+        <message>
+            <source>Photos and videos from your webcam</source>
+            <translation>Foto's en video's met je webcam</translation>
+        </message>
+        <message>
+            <source>Kept in Pictures and Videos</source>
+            <translation>Opgeslagen in Afbeeldingen en Video's</translation>
+        </message>
+    </context>
 </TS>

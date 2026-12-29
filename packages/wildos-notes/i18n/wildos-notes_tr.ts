@@ -698,4 +698,19 @@
             <translation>Super+Alt+N, Notlar kapalıyken bile</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Hazırlanıyor</translation>
+        </message>
+        <message>
+            <source>Notes kept as files on this PC</source>
+            <translation>Bu bilgisayarda dosya olarak tutulan notlar</translation>
+        </message>
+        <message>
+            <source>Super+Alt+N for a quick note</source>
+            <translation>Hızlı not için Super+Alt+N</translation>
+        </message>
+    </context>
 </TS>

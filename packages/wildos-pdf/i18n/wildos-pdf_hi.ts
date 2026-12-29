@@ -720,4 +720,23 @@
             <translation>पेज %1</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Opening %1</source>
+            <translation>%1 खोला जा रहा है</translation>
+        </message>
+        <message>
+            <source>Getting ready</source>
+            <translation>तैयार हो रहा है</translation>
+        </message>
+        <message>
+            <source>Read, fill in and sign</source>
+            <translation>पढ़ें, भरें और हस्ताक्षर करें</translation>
+        </message>
+        <message>
+            <source>The original stays as it is</source>
+            <translation>मूल फ़ाइल जैसी है वैसी ही रहती है</translation>
+        </message>
+    </context>
 </TS>

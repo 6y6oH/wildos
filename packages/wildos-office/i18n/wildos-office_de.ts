@@ -840,4 +840,39 @@
             <translation>Formen zusammenführen</translation>
         </message>
     </context>
+    <context>
+        <name>Splash</name>
+        <message>
+            <source>Starting up</source>
+            <translation>Wird gestartet</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>%1 wird geöffnet</translation>
+        </message>
+        <message>
+            <source>Opening a new workbook</source>
+            <translation>Neue Arbeitsmappe wird geöffnet</translation>
+        </message>
+        <message>
+            <source>Opening a new presentation</source>
+            <translation>Neue Präsentation wird geöffnet</translation>
+        </message>
+        <message>
+            <source>Opening a new document</source>
+            <translation>Neues Dokument wird geöffnet</translation>
+        </message>
+        <message>
+            <source>Opens and saves Excel files</source>
+            <translation>Öffnet und speichert Excel-Dateien</translation>
+        </message>
+        <message>
+            <source>Opens and saves PowerPoint files</source>
+            <translation>Öffnet und speichert PowerPoint-Dateien</translation>
+        </message>
+        <message>
+            <source>Opens and saves Word files</source>
+            <translation>Öffnet und speichert Word-Dateien</translation>
+        </message>
+    </context>
 </TS>

@@ -401,4 +401,19 @@
             <translation>Dün, %1</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Hazırlanıyor</translation>
+        </message>
+        <message>
+            <source>Record, mark and transcribe</source>
+            <translation>Kaydedin, işaretleyin ve metne dökün</translation>
+        </message>
+        <message>
+            <source>Transcripts made on this PC</source>
+            <translation>Metin dökümleri bu bilgisayarda yapılır</translation>
+        </message>
+    </context>
 </TS>

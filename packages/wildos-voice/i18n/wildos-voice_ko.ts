@@ -401,4 +401,19 @@
             <translation>어제, %1</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>준비 중</translation>
+        </message>
+        <message>
+            <source>Record, mark and transcribe</source>
+            <translation>녹음, 표시, 받아쓰기</translation>
+        </message>
+        <message>
+            <source>Transcripts made on this PC</source>
+            <translation>이 PC에서 만든 대본</translation>
+        </message>
+    </context>
 </TS>

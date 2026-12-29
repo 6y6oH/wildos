@@ -840,4 +840,39 @@
             <translation>Kujundite ühendamine</translation>
         </message>
     </context>
+    <context>
+        <name>Splash</name>
+        <message>
+            <source>Starting up</source>
+            <translation>Käivitamine</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>%1 avamine</translation>
+        </message>
+        <message>
+            <source>Opening a new workbook</source>
+            <translation>Uue tööraamatu avamine</translation>
+        </message>
+        <message>
+            <source>Opening a new presentation</source>
+            <translation>Uue esitluse avamine</translation>
+        </message>
+        <message>
+            <source>Opening a new document</source>
+            <translation>Uue dokumendi avamine</translation>
+        </message>
+        <message>
+            <source>Opens and saves Excel files</source>
+            <translation>Avab ja salvestab Exceli faile</translation>
+        </message>
+        <message>
+            <source>Opens and saves PowerPoint files</source>
+            <translation>Avab ja salvestab PowerPointi faile</translation>
+        </message>
+        <message>
+            <source>Opens and saves Word files</source>
+            <translation>Avab ja salvestab Wordi faile</translation>
+        </message>
+    </context>
 </TS>

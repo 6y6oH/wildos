@@ -146,4 +146,19 @@
             <translation>该摄像头已不存在。</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>正在准备</translation>
+        </message>
+        <message>
+            <source>Photos and videos from your webcam</source>
+            <translation>用网络摄像头拍摄照片和视频</translation>
+        </message>
+        <message>
+            <source>Kept in Pictures and Videos</source>
+            <translation>保存在“图片”和“视频”中</translation>
+        </message>
+    </context>
 </TS>

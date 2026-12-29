@@ -698,4 +698,19 @@
             <translation>Super+Alt+N，即使「筆記」已關閉也可使用</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>正在準備</translation>
+        </message>
+        <message>
+            <source>Notes kept as files on this PC</source>
+            <translation>以檔案形式保存在這部電腦上的筆記</translation>
+        </message>
+        <message>
+            <source>Super+Alt+N for a quick note</source>
+            <translation>Super+Alt+N 開啟快速筆記</translation>
+        </message>
+    </context>
 </TS>

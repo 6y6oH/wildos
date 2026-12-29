@@ -372,4 +372,19 @@
             <translation>आवाज</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>तयारी सुरू आहे</translation>
+        </message>
+        <message>
+            <source>Plays almost any video file</source>
+            <translation>जवळपास कोणतीही व्हिडिओ फाइल चालवते</translation>
+        </message>
+        <message>
+            <source>Picks up where you left off</source>
+            <translation>तुम्ही जिथे थांबला होता तिथून सुरू होते</translation>
+        </message>
+    </context>
 </TS>

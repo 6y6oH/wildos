@@ -51,7 +51,7 @@ install(TARGETS wildos-archive RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR})
 install(FILES data/org.wildos.archive.desktop DESTINATION ${CMAKE_INSTALL_DATADIR}/applications)
 install(FILES data/org.wildos.archive.metainfo.xml DESTINATION ${CMAKE_INSTALL_DATADIR}/metainfo)
 # Also in the WildOS icon theme (wildos-branding); here too so Archive has
-# its icon under any theme.
+# its icon under any theme, and the splash reads it from here.
 install(FILES data/wildos-archive.svg DESTINATION ${CMAKE_INSTALL_DATADIR}/icons/hicolor/scalable/apps)
 
 # Translations: i18n/<package>_<lang>.ts, compiled to .qm and loaded by

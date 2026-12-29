@@ -146,4 +146,19 @@
             <translation>Bu dosya artık yok.</translation>
         </message>
     </context>
+    <context>
+        <name>main</name>
+        <message>
+            <source>Getting ready</source>
+            <translation>Hazırlanıyor</translation>
+        </message>
+        <message>
+            <source>Photos and videos from your webcam</source>
+            <translation>Web kameranızdan fotoğraflar ve videolar</translation>
+        </message>
+        <message>
+            <source>Kept in Pictures and Videos</source>
+            <translation>Resimler ve Videolar klasörlerinde saklanır</translation>
+        </message>
+    </context>
 </TS>
