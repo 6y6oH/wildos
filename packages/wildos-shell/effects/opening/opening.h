@@ -51,7 +51,8 @@ namespace WildOS
 // when the PC is busiest and the compositor still has its frames.
 //
 // It takes only its buttons and Esc. Every other click and key goes where
-// it would have gone.
+// it would have gone, and a click also sends the icon of an app that opens
+// its own window to wait on the taskbar.
 class OpeningEffect : public KWin::Effect, public KWin::InputEventFilter, public QDBusContext
 {
     Q_OBJECT
@@ -156,6 +157,8 @@ private:
     Item *add(const QString &id);
     void lift(Item &item);
     bool isWindowOf(const Item &item, KWin::EffectWindow *w) const;
+    Item *underAnotherName(KWin::EffectWindow *w) const;
+    void clickedAway();
     void openFromPress(KWin::EffectWindow *w);
     void read(Item &item, const QString &state);
     void place(Item &item);

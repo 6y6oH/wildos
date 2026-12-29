@@ -34,6 +34,8 @@
 
 #include <algorithm>
 #include <cmath>
+#include <ctime>
+#include <unistd.h>
 
 Q_LOGGING_CATEGORY(WILDOS_OPENING, "wildos.opening", QtWarningMsg)
 
@@ -70,6 +72,28 @@ constexpr double placeMs = 2000;
 // An app with no window by now may never have one: some only put an icon by
 // the clock. It waits on the taskbar and the desktop is clear again.
 constexpr int ownMostMs = 10000;
+
+// A process can be this much older than its launch: the click is heard of a
+// moment after it, and the kernel counts in hundredths of a second.
+constexpr double startedBeforeMs = 200;
+
+// How long ago a process started, in milliseconds; -1 when it can't be told.
+double processAge(int pid)
+{
+    QFile file(QStringLiteral("/proc/%1/stat").arg(pid));
+    if (pid <= 0 || !file.open(QIODevice::ReadOnly)) {
+        return -1;
+    }
+    // The program's name comes second, in brackets, and can hold anything;
+    // the start is the 20th field after it.
+    const QByteArray stat = file.readAll();
+    const QList<QByteArray> fields = stat.mid(stat.lastIndexOf(')') + 2).split(' ');
+    timespec now{};
+    if (fields.size() < 20 || clock_gettime(CLOCK_BOOTTIME, &now) != 0) {
+        return -1;
+    }
+    return (double(now.tv_sec) + double(now.tv_nsec) / 1e9 - fields.at(19).toDouble() / double(sysconf(_SC_CLK_TCK))) * 1000;
+}
 
 bool modifier(Qt::Key key)
 {
@@ -557,6 +581,41 @@ bool OpeningEffect::isWindowOf(const Item &item, EffectWindow *w) const
     return unit.startsWith(item.unit + QLatin1Char('@')) || (unit.startsWith(item.unit + QLatin1Char('-')) && unit.endsWith(QLatin1String(".scope")));
 }
 
+// The only app on its way, when a window nothing names comes from a process
+// begun since it was clicked: a script or an AppImage that starts something
+// under another name. The launch daemon decides the same way.
+OpeningEffect::Item *OpeningEffect::underAnotherName(EffectWindow *w) const
+{
+    if (!w->isNormalWindow() || w->window()->isTransient() || w->window()->skipTaskbar()) {
+        return nullptr;
+    }
+    Item *only = nullptr;
+    for (const auto &item : m_items) {
+        if (item->id.isEmpty() || item->window) {
+            continue;
+        }
+        if (only || !item->own) {
+            return nullptr;
+        }
+        only = item.get();
+    }
+    if (!only) {
+        return nullptr;
+    }
+    const double age = processAge(int(w->pid()));
+    return age >= 0 && age <= now() - only->askedAt + startedBeforeMs ? only : nullptr;
+}
+
+// A click anywhere else is someone getting on with something: the icon goes
+// to wait on the taskbar, out of the way, and the click goes where it would
+// have gone.
+void OpeningEffect::clickedAway()
+{
+    if (Item *item = middle(); item && item->own) {
+        park(*item);
+    }
+}
+
 // Nobody said it was coming, as with another window of an app already
 // open, but it was clicked open a moment ago.
 void OpeningEffect::openFromPress(EffectWindow *w)
@@ -583,6 +642,9 @@ void OpeningEffect::windowAdded(EffectWindow *w)
             item = i.get();
             break;
         }
+    }
+    if (!item) {
+        item = underAnotherName(w);
     }
     if (!item) {
         openFromPress(w);
@@ -867,6 +929,7 @@ bool OpeningEffect::pointerButton(PointerButtonEvent *event)
     Item *item = nullptr;
     const QString button = buttonAt(event->position, &item);
     if (!item) {
+        clickedAway();
         if (event->button == Qt::LeftButton) {
             pressed(event->position);
         } else {
@@ -886,6 +949,7 @@ bool OpeningEffect::touchDown(qint32 id, const QPointF &pos, std::chrono::micros
     Item *item = nullptr;
     const QString button = buttonAt(pos, &item);
     if (!item) {
+        clickedAway();
         pressed(pos);
         return false;
     }

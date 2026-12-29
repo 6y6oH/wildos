@@ -22,6 +22,9 @@
 #include <QStandardPaths>
 #include <QThreadPool>
 
+#include <ctime>
+#include <unistd.h>
+
 namespace
 {
 // How long to wait for a window before deciding the app is not going to
@@ -43,6 +46,9 @@ constexpr int sampleAfterMs = 20000;
 constexpr int quickMs = 1000;
 // Most apps are up before this, so their icon is never drawn for nothing.
 constexpr int iconAfterMs = 700;
+// A process can be this much older than its launch: the click is heard of a
+// moment after it, and the kernel counts in hundredths of a second.
+constexpr double startedBeforeMs = 200;
 
 void tellOpening(const QString &method, const QVariantList &arguments)
 {
@@ -103,6 +109,24 @@ QString unitOf(int pid)
     }
     const QString line = QString::fromUtf8(file.readAll()).trimmed().section(QLatin1Char('\n'), -1);
     return line.section(QLatin1Char('/'), -1);
+}
+
+// How long ago a process started, in milliseconds; -1 when it can't be told.
+double processAge(int pid)
+{
+    QFile file(QStringLiteral("/proc/%1/stat").arg(pid));
+    if (pid <= 0 || !file.open(QIODevice::ReadOnly)) {
+        return -1;
+    }
+    // The program's name comes second, in brackets, and can hold anything;
+    // the start is the 20th field after it.
+    const QByteArray stat = file.readAll();
+    const QList<QByteArray> fields = stat.mid(stat.lastIndexOf(')') + 2).split(' ');
+    timespec now{};
+    if (fields.size() < 20 || clock_gettime(CLOCK_BOOTTIME, &now) != 0) {
+        return -1;
+    }
+    return (double(now.tv_sec) + double(now.tv_nsec) / 1e9 - fields.at(19).toDouble() / double(sysconf(_SC_CLK_TCK))) * 1000;
 }
 
 bool intersects(const QStringList &a, const QStringList &b)
@@ -191,6 +215,15 @@ void Launcher::activationStarted(Activation *activation, const QString &appId)
 
     m_usage.countLaunch(desktopId);
     Q_EMIT LaunchStarted(desktopId);
+
+    // It says it has no start to show, as Capture, which freezes the screen
+    // and would have the starting card in its picture. Begun and ended, so
+    // the taskbar stops waiting for it as well.
+    if (!group.readEntry("StartupNotify", true)) {
+        Q_EMIT LaunchWaiting(desktopId);
+        Q_EMIT LaunchEnded(desktopId);
+        return;
+    }
 
     // A window of it is open already: a single-instance app raising its
     // window, or opening another from a running process, which is quick.
@@ -310,7 +343,9 @@ void Launcher::Windows(const QString &json)
     // An app can name its window differently from its desktop file; the
     // process it was started in still says which launch it belongs to.
     const QString unit = unitOf(added.value(QStringLiteral("pid")).toInt());
+    const int pid = added.value(QStringLiteral("pid")).toInt();
     const QStringList ids = m_launches.keys();
+    bool found = false;
     for (const QString &id : ids) {
         const Launch &launch = m_launches[id];
         const QString prefix = QStringLiteral("app-") + escapeUnitName(launch.desktopId);
@@ -327,6 +362,18 @@ void Launcher::Windows(const QString &json)
             sampleLater(launch.desktopId, added.value(QStringLiteral("pid")).toInt());
         }
         finish(id, true);
+        found = true;
+    }
+    // A window nothing names, from a process begun since the only app on its
+    // way was clicked: a script or an AppImage that starts something under
+    // another name. The opening screen decides the same way.
+    if (!found && ids.size() == 1 && !m_launches[ids.first()].windowsMode) {
+        const Launch &launch = m_launches[ids.first()];
+        const double age = processAge(pid);
+        if (age >= 0 && age <= double(launch.clock.elapsed()) + startedBeforeMs) {
+            qInfo("wildos-launchd: %s opened under another name in %lld ms", qPrintable(launch.desktopId), launch.clock.elapsed());
+            finish(ids.first(), true);
+        }
     }
 }
 

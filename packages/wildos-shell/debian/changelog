@@ -1,3 +1,11 @@
+wildos-shell (0.1.141) trixie; urgency=medium
+
+  * The icon of an app on its way goes when the app's window opens under
+    another name, instead of staying in front of it, and a click anywhere
+    sends it to the taskbar (#743).
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 19:20:00 +0000
+
 wildos-shell (0.1.140) trixie; urgency=medium
 
   * The touchpad comes back on when the lid opens, on HP laptops that press
