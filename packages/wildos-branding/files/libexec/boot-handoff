@@ -38,12 +38,7 @@ else
     marker=/run/wildos/boot-handoff-greeter.png
 fi
 
-# The disk was unlocked at the boot screen when there is an encrypted one:
-# Wild OS always unlocks with a password, and Plymouth's loop then runs where
-# the W landed after gliding out of the unlock screen.
-unlocked=
-grep -qs "^CRYPT-" /sys/block/dm-*/dm/uuid && unlocked=unlocked
-/usr/libexec/wildos/handoff-markers "$marker" $unlocked || marker=
+/usr/libexec/wildos/handoff-markers "$marker"
 
 # The animation's opening (0.9 s) always plays in full: on a start fast
 # enough to get here sooner, the finish follows it instead of cutting it off.

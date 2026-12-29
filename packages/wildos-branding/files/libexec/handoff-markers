@@ -6,30 +6,18 @@
 # signout-handoff as a session ends, so the sign-in screen plays the same
 # animation after either.
 #
-#   handoff-markers MARKER [unlocked]
-#
-# "unlocked" when the disk was unlocked at the boot screen, which moves the W
-# to where the unlock screen's glide left it; otherwise it sits in its usual
-# place.
+#   handoff-markers MARKER
 
 export LC_ALL=C
 PATH=/usr/sbin:/usr/bin:/sbin:/bin
 
 marker=$1
 icon=/usr/share/icons/hicolor/16x16/apps/wildos.png
-unlocked=/run/wildos/boot-handoff-unlocked.png
 panel=/run/wildos/boot-handoff-panel.svg
 
 # Both screens check for the markers by loading them as images.
 install -d -m 0755 /run/wildos
 install -m 0644 "$icon" "$marker" 2>/dev/null || exit 1
-
-if [ "${2:-}" = unlocked ]; then
-    install -m 0644 "$icon" "$unlocked" 2>/dev/null || unlocked=
-else
-    rm -f "$unlocked"
-    unlocked=
-fi
 
 # The screens' sizes in real pixels, as the boot screen draws on them, for
 # the next screen to lay the W out in the same pixels. Qt there knows only
@@ -95,5 +83,5 @@ fi
 # Each run clears what it left; a timer from an earlier run removing a newer
 # marker does no harm, as the screen has read it by then.
 systemd-run --quiet --no-block --on-active=60 --timer-property=AccuracySec=1s \
-    --unit="wildos-handoff-clear-$(date +%s%N)" rm -f "$marker" $unlocked $written >/dev/null 2>&1
+    --unit="wildos-handoff-clear-$(date +%s%N)" rm -f "$marker" $written >/dev/null 2>&1
 exit 0

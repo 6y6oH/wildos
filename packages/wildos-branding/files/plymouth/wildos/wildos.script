@@ -2,16 +2,18 @@
 # BootPaceTarget.dc.html's), with the disk unlock prompt from Boot.dc.html and
 # the glide out of it from AfterUnlockD.dc.html.
 #
-# Open, always 0.9 s: the spark flashes, and the W draws and fills while
-# "Wild OS" settles. Wait, as long as the system needs: the W dims to glass
-# and a point of light laps its outline once every 1.2 s, with "Starting
-# securely" under the name. The wait can stop at any moment.
+# Open, always 0.9 s: the spark flashes, and the W draws and fills. Wait, as
+# long as the system needs: the W dims to glass where it stands and a point of
+# light laps its outline once every 1.2 s, with "Starting securely" under it.
+# The wait can stop at any moment. The board also has the name "Wild OS" and a
+# larger W; both are left out so that every PC starts up looking the same,
+# with an encrypted disk or without.
 #
 # With an encrypted disk there is no opening before the unlock prompt: the
 # screen stays black for the moment until the disk's password is asked for, so
-# the W only animates once it is in. When the password is entered the prompt fades, the
-# W glides from above it down to the middle of the screen and dims to
-# glass, and the same wait runs there, smaller.
+# the W only animates once it is in. When the password is entered the prompt
+# fades, the W glides from above it down to the middle of the screen and dims
+# to glass, and the same wait runs there.
 #
 # Esc at the prompt opens a list in the field's place: the recovery key,
 # another keyboard layout, restart and shut down. This script can only draw,
@@ -46,7 +48,6 @@ Window.SetBackgroundBottomColor(INTRO_BG_R, INTRO_BG_G, INTRO_BG_B);
 FPS = 50;
 SPARK_FRAMES = 14;
 STROKE_FRAMES = 46;
-WORD_FRAMES = 41;
 BULLET_MAX = 25;
 GLIDE_FRAMES = 50;
 # One lap of the light, and the frames it is drawn in, wherever the W is.
@@ -175,19 +176,6 @@ flash = Sprite();
 flash.SetZ(3);
 flash.SetOpacity(0);
 flash_size = -1;
-
-# The start-up animation's W, in the 240px logo box.
-fill = place("fill.png", -115, -180, 4);
-base_i = place("base-i.png", -135, -200, 5);
-stroke = place("", -115, -180, 6);
-stroke_k = -1;
-light_i = place("", -135, -200, 7);
-light_i_k = -1;
-spark = place("", 35, -195, 8);
-spark_k = -1;
-word = place("", -150, 45, 9);
-word_k = -1;
-status_i = place("status-i.png", -100, 100, 9);
 
 # The unlock prompt.
 mark = place("mark.png", -70, -175, 20);
@@ -367,14 +355,18 @@ fun edges() {
 }
 edges();
 
-# The W after unlocking: the glide from above the prompt, then its own loop.
+# The W, for the opening and the wait: the opening draws it in the same place
+# as the glide from above the unlock prompt leaves it.
 glide = place("", -85, -180, 22);
 glide_k = -1;
 fill_u = place("fill-u.png", -100, -85, 22);
 base_u = place("base-u.png", -100, -85, 23);
+stroke = place("", -100, -85, 23);
+stroke_k = -1;
 light_u = place("", -100, -85, 24);
 light_u_k = -1;
-spark_u = place("spark-u.png", 40, -75, 25);
+spark_u = place("spark-13.png", 40, -75, 25);
+spark_k = -1;
 status_u = place("status-u.png", -100, 95, 25);
 
 # The screen often changes size during boot, when the graphics driver takes
@@ -406,8 +398,6 @@ fun relayout() {
     global.flash_size = -1;
     global.spark_k = -1;
     global.stroke_k = -1;
-    global.word_k = -1;
-    global.light_i_k = -1;
     global.light_u_k = -1;
     global.glide_k = -1;
 }
@@ -477,8 +467,8 @@ fun show_frame(sp, name, k, last) {
     return k;
 }
 
-# A frame from a set drawn per step of eased progress (the W's outline, the
-# name), for progress e from 0 to 1.
+# A frame from a set drawn per step of eased progress (the W's outline), for
+# progress e from 0 to 1.
 fun progress_frame(e, n) {
     return Math.Int(e * (n - 1) + 0.5);
 }
@@ -486,15 +476,15 @@ fun progress_frame(e, n) {
 # The flash behind the spark at grow (its size against the board's circle)
 # and strength glow.
 fun draw_flash(grow, glow) {
-    edge = Math.Int(210 * s * grow / FLASH_GROW + 0.5);
+    edge = Math.Int(150 * s * grow / FLASH_GROW + 0.5);
     if (edge < 2)
         edge = 2;
     if (edge != global.flash_size) {
         flash.SetImage(flash_image.Scale(edge, edge));
         global.flash_size = edge;
     }
-    flash.SetX(cx + px(88.8) - Math.Int(edge / 2));
-    flash.SetY(cy + px(-139.2) - Math.Int(edge / 2));
+    flash.SetX(cx + px(62.83) - Math.Int(edge / 2));
+    flash.SetY(cy + px(-37.81) - Math.Int(edge / 2));
     flash.SetOpacity(glow);
 }
 
@@ -504,8 +494,8 @@ fun draw_intro(t, alpha) {
     k = Math.Int(t * FPS + 0.5);
     if (k >= SPARK_FRAMES)
         k = SPARK_FRAMES - 1;
-    global.spark_k = show_frame(spark, "spark", k, global.spark_k);
-    spark.SetOpacity(alpha);
+    global.spark_k = show_frame(spark_u, "spark", k, global.spark_k);
+    spark_u.SetOpacity(alpha);
 
     if (t < 0.42) {
         if (t < 0.12) {
@@ -530,29 +520,25 @@ fun draw_intro(t, alpha) {
 
     # Filled, then dimmed to glass for the wait.
     if (t < 0.9)
-        fill.SetOpacity(segment(t, 0.4, 0.85) * alpha);
+        fill_u.SetOpacity(segment(t, 0.4, 0.85) * alpha);
     else
-        fill.SetOpacity((1 - 0.86 * segment(t, 0.9, 1.2)) * alpha);
+        fill_u.SetOpacity((1 - 0.86 * segment(t, 0.9, 1.2)) * alpha);
 
-    # "Wild OS" settles in from wide spacing, and stays.
-    global.word_k = show_frame(word, "word", progress_frame(segment(t, 0.45, 0.88), WORD_FRAMES), global.word_k);
-    if (t < 0.45)
-        word.SetOpacity(0);
-    else
-        word.SetOpacity(alpha);
-
-    # The wait: the glass outline, the light lapping it, the status line.
-    base_i.SetOpacity(segment(t, 0.9, 1.2) * alpha);
+    # The wait: the glass outline, the light lapping it, and the status line
+    # rising into place as it does after unlocking.
+    base_u.SetOpacity(segment(t, 0.9, 1.2) * alpha);
     if (t < 0.95) {
-        light_i.SetOpacity(0);
+        light_u.SetOpacity(0);
     } else {
         k = Math.Int(cycle(t, LAP) * LAP_FRAMES);
         if (k >= LAP_FRAMES)
             k = 0;
-        global.light_i_k = show_frame(light_i, "light-i", k, global.light_i_k);
-        light_i.SetOpacity(segment(t, 0.95, 1.15) * alpha);
+        global.light_u_k = show_frame(light_u, "light-u", k, global.light_u_k);
+        light_u.SetOpacity(segment(t, 0.95, 1.15) * alpha);
     }
-    status_i.SetOpacity(0.75 * segment(t, 1.0, 1.3) * alpha);
+    e = segment(t, 1.0, 1.5);
+    shift(status_u, -100, 95, 6 * (1 - e));
+    status_u.SetOpacity(0.75 * e * alpha);
 }
 
 # The shutdown screen. Its pictures are never needed at start-up, so they are

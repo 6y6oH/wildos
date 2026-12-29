@@ -22,10 +22,12 @@ is in the artboards' 1440x900 CSS pixels, measured from the centre of the
 screen, and every canvas edge is a multiple of 5 so it lands on a whole device
 pixel at every scale; wildos.script and BootHandoff.qml use the same canvases.
 
-The W appears in three places: in the start-up animation's 240px logo box
-(BootPace.dc.html), bare above the disk unlock prompt, and, after the disk is
-unlocked, lower down, where it lands after gliding from the prompt
-(AfterUnlockD.dc.html). Assets for the first end in -i, for the last in -u.
+The W appears in two places: bare above the disk unlock prompt, and lower
+down, where it lands after gliding from the prompt (AfterUnlockD.dc.html).
+Assets for the second end in -u. The opening of BootPace.dc.html is drawn in
+that second place too, not in the board's larger 240px box, and without the
+board's name under it, so a PC starts up looking the same with an encrypted
+disk or without.
 
 The unlock screen's sentences each fill a canvas centred on the screen. Its
 labels (the keys along the bottom, the list, the corner) sit beside other
@@ -128,16 +130,8 @@ STOPS = "".join(re.findall(r"<stop [^>]*>(?:</stop>)?", STOPS))
 GRADIENT = ('<linearGradient id="bia" gradientUnits="userSpaceOnUse" x1="0" y1="17" '
             f'x2="0" y2="113">{STOPS}</linearGradient>')
 
-# The 240px logo box (artboard 600,230) and the spark's centre inside the mark
-# (148.5,40 in the mark's 150 unit viewBox).
-BOX_X, BOX_Y = -120, -220
+# The spark's centre inside the mark, in its 150 unit viewBox.
 SPARK_CX, SPARK_CY = 148.5, 40
-
-
-def logo(body):
-    """Place mark-space content in the 240px logo box."""
-    return (f'<svg x="{BOX_X}" y="{BOX_Y}" width="240" height="240" viewBox="18 -10.5 150 150" '
-            f'overflow="visible"><defs>{GRADIENT}</defs>{body}</svg>')
 
 
 def at(pose, body, opacity=1.0):
@@ -171,35 +165,32 @@ def light_path(width, dasharray, offset, filt):
 
 
 # Canvases: (x, y, width, height) from the screen centre.
-W_CANVAS = (-115, -180, 185, 160)
-SPARK_CANVAS = (35, -195, 110, 110)
-FLASH_SIZE = 210
-WORD_CANVAS = (-150, 45, 300, 45)
+FLASH_SIZE = 150
 
-# Where the mark's own units land on screen: x' = scale * x + dx. POSE_I is the
-# 240px logo box at artboard 600,230 (viewBox 18 -10.5 150 150); POSE_U the
-# W after unlocking; POSE_P the W above the unlock prompt, 134px wide for the
-# mark's 146 units, where the glide starts.
-POSE_I = (1.6, -120 - 18 * 1.6, -220 + 10.5 * 1.6)
+# Where the mark's own units land on screen: x' = scale * x + dx. POSE_U is the
+# W in the opening and the wait; POSE_P the W above the unlock prompt, 134px
+# wide for the mark's 146 units, where the glide starts.
 POSE_U = (1.1287, 615.22 - 720, 367.04 - 450)
 POSE_P = (134 / 146, -93 * 134 / 146, -126 - 65 * 134 / 146)
 
-# The glass W, its running light and the final trace, with room for the glow.
-GLASS = {"i": (-135, -200, 225, 200), "u": (-100, -85, 190, 150)}
-SPARK_U_CANVAS = (40, -75, 75, 75)
-# The stroke widths and glows of each artboard, in the mark's units: CSS
-# drop-shadow(0 0 3px) is a Gaussian with a 1.5 unit deviation.
-LIGHT = {"i": (1.3, 1.5, 5.0), "u": (1.8, 1.5, 4.5)}
-BASE_WIDTH = {"i": 0.9, "u": 1.2}
-# One lap of the light takes 1.2 s wherever the W is, at 50 frames a second.
-LAP_FRAMES = {"i": 60, "u": 60}
+# The W and its running light, with room for the glow.
+GLASS_CANVAS = (-100, -85, 190, 150)
+SPARK_CANVAS = (40, -75, 75, 75)
+# The stroke widths and glow, in the mark's units: CSS drop-shadow(0 0 3px) is
+# a Gaussian with a 1.5 unit deviation. wildos-cooler's render-hold.py reads
+# LIGHT and BASE_WIDTH too, by this name.
+LIGHT = {"u": (1.8, 1.5, 4.5)}
+BASE_WIDTH = {"u": 1.2}
+# The line that draws the W: the board's 1 unit is 1.6px in its larger W, and
+# this keeps it as thick on screen.
+OUTLINE_WIDTH = 1.4
+# One lap of the light takes 1.2 s, at 50 frames a second.
+LAP_FRAMES = 60
 DASH = 64
 
-# "Starting securely" under the wordmark (BootPace's column: the 240px box,
-# a 30px gap, the 30px name, another 30px gap less the line's -14px margin);
-# after unlocking it sits at artboard 548.
-STATUS_TOP = {"i": 50 + 30 * LINE + 30 - 14, "u": 548 - 450}
-STATUS_CANVAS = {"i": (-100, 100, 200, 25), "u": (-100, 95, 200, 25)}
+# "Starting securely" under the W, at artboard 548.
+STATUS_TOP = 548 - 450
+STATUS_CANVAS = (-100, 95, 200, 25)
 
 # The glide from the prompt to the glass W: 1 s at 50 frames a second. The
 # canvas spans where the W ends up (78px either side of centre), or its left
@@ -224,11 +215,10 @@ KEY_LETTERS = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789"
 KEY_CELL = (0, 15, 10, 25)
 
 # The spark's arrival (0 to 0.26 s), one frame per 50th of a second. The W's
-# outline and the name are drawn per step of their eased progress instead,
-# so the player picks a frame from its own clock.
+# outline is drawn per step of its eased progress instead, so the player picks
+# a frame from its own clock.
 SPARK_FRAMES = 14
 STROKE_FRAMES = 46
-WORD_FRAMES = 41
 # The flash, drawn at its largest (1.9 times the 34 unit circle).
 FLASH_GROW = 1.9
 STROKE_DASH = 441
@@ -326,7 +316,7 @@ def spark_state(t):
 def spark_svg(opacity, scale_, rotate):
     t = (f"translate({SPARK_CX} {SPARK_CY}) rotate({rotate:.4f}) scale({scale_:.5f}) "
          f"translate({-SPARK_CX} {-SPARK_CY})")
-    return logo(f'<path d="{SPARK_PATH}" fill="url(#bia)" opacity="{opacity:.4f}" transform="{t}"/>')
+    return at(POSE_U, f'<path d="{SPARK_PATH}" fill="url(#bia)" opacity="{opacity:.4f}" transform="{t}"/>')
 
 
 def jobs_for_scale(scale, dest):
@@ -337,57 +327,43 @@ def jobs_for_scale(scale, dest):
     def add(name, canvas, body, defs=""):
         jobs.append((svg_doc(canvas, scale, body, defs), os.path.join(out, name + ".png")))
 
-    add("fill", W_CANVAS, logo(f'<path d="{W_PATH}" fill="url(#bia)"/>'))
-
     # The W's outline traced from its first corner, as the design's
     # stroke-dashoffset animation draws it: frame k shows k/(n-1) of it, so
     # the first frame is empty.
     for k in range(STROKE_FRAMES):
         offset = STROKE_DASH * (1 - k / (STROKE_FRAMES - 1))
-        add(f"stroke-{k:02d}", W_CANVAS, logo(
-            f'<path d="{W_PATH}" fill="none" stroke="#c9d8ff" stroke-width="1" '
+        add(f"stroke-{k:02d}", GLASS_CANVAS, at(POSE_U,
+            f'<path d="{W_PATH}" fill="none" stroke="#c9d8ff" stroke-width="{OUTLINE_WIDTH}" '
             f'stroke-linejoin="round" stroke-dasharray="{STROKE_DASH}" '
             f'stroke-dashoffset="{offset:.3f}"/>'))
 
     for k in range(SPARK_FRAMES):
-        add(f"spark-{k:02d}", SPARK_CANVAS, spark_svg(*spark_state(k / FPS)))
+        add(f"spark-{k:02d}", SPARK_CANVAS, spark_svg(*spark_state(k / FPS)), GRADIENT)
 
     # One flash at its largest, the board's 34 unit circle grown 1.9 times;
     # the players shrink it per frame, which is harmless for a glow with no
     # edges.
     half = FLASH_SIZE / 2
-    r = 34 * POSE_I[0] * FLASH_GROW
+    r = 34 * POSE_U[0] * FLASH_GROW
     add("flash", (-half, -half, FLASH_SIZE, FLASH_SIZE),
         f'<circle cx="0" cy="0" r="{r:.3f}" fill="url(#fl)"/>',
         f'<radialGradient id="fl" cx="0" cy="0" r="{r:.3f}" gradientUnits="userSpaceOnUse">'
         + stops([(0, (255, 255, 255, 0.95)), (0.45, (185, 207, 255, 0.4)), (1, (185, 207, 255, 0))])
         + '</radialGradient>')
 
-    # "Wild OS" settling from wide to its final tracking as it fades in, per
-    # step of its eased progress.
-    for k in range(WORD_FRAMES):
-        e = k / (WORD_FRAMES - 1)
-        tracking = 0.3 + (0.02 - 0.3) * e
-        add(f"word-{k:02d}", WORD_CANVAS,
-            f'<g opacity="{e:.4f}">{text_el("Wild OS", 30, 480, INK, 50, tracking)}</g>')
-
-    # The glass W and its running light, for each place the W appears.
-    for g, pose in (("i", POSE_I), ("u", POSE_U)):
-        canvas = GLASS[g]
-        width, near, far = LIGHT[g]
-        add(f"fill-{g}", canvas, at(pose, f'<path d="{W_PATH}" fill="url(#bia)"/>'), GRADIENT)
-        add(f"base-{g}", canvas, at(pose,
-            f'<path d="{W_PATH}" fill="none" stroke="rgb(201,216,255)" stroke-opacity="0.22" '
-            f'stroke-width="{BASE_WIDTH[g]}" stroke-linejoin="round"/>'))
-        # One lap: the 64 unit dash moves round the whole outline.
-        n = LAP_FRAMES[g]
-        for k in range(n):
-            offset = STROKE_DASH * (1 - k / n)
-            add(f"light-{g}-{k:02d}", canvas,
-                at(pose, light_path(width, f"{DASH} {STROKE_DASH - DASH}", offset, "lg")),
-                LIGHT_DEFS + glow("lg", near, far))
-        add(f"status-{g}", STATUS_CANVAS[g], text_el("Starting securely", 14, 400, LABEL, STATUS_TOP[g]))
-    add("spark-u", SPARK_U_CANVAS, at(POSE_U, f'<path d="{SPARK_PATH}" fill="url(#bia)"/>'), GRADIENT)
+    # The glass W and its running light.
+    width, near, far = LIGHT["u"]
+    add("fill-u", GLASS_CANVAS, at(POSE_U, f'<path d="{W_PATH}" fill="url(#bia)"/>'), GRADIENT)
+    add("base-u", GLASS_CANVAS, at(POSE_U,
+        f'<path d="{W_PATH}" fill="none" stroke="rgb(201,216,255)" stroke-opacity="0.22" '
+        f'stroke-width="{BASE_WIDTH["u"]}" stroke-linejoin="round"/>'))
+    # One lap: the 64 unit dash moves round the whole outline.
+    for k in range(LAP_FRAMES):
+        offset = STROKE_DASH * (1 - k / LAP_FRAMES)
+        add(f"light-u-{k:02d}", GLASS_CANVAS,
+            at(POSE_U, light_path(width, f"{DASH} {STROKE_DASH - DASH}", offset, "lg")),
+            LIGHT_DEFS + glow("lg", near, far))
+    add("status-u", STATUS_CANVAS, text_el("Starting securely", 14, 400, LABEL, STATUS_TOP))
 
     # The glide from above the unlock prompt (AfterUnlockD, 1.6 s to 2.6 s):
     # the W dims to glass as its outline comes up, and the whole mark, spark

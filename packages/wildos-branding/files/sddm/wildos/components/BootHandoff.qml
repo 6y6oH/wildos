@@ -2,8 +2,8 @@ import QtQuick
 import QtQuick.Shapes
 
 // The wait and the finish of the start-up animation (BootPace.dc.html, with
-// BootPaceTarget.dc.html's keyframes; AfterUnlockD.dc.html's place for the W
-// after an encrypted disk was unlocked). Plymouth plays the wait until KWin
+// BootPaceTarget.dc.html's keyframes and AfterUnlockD.dc.html's place for the
+// W, with an encrypted disk or without). Plymouth plays the wait until KWin
 // takes the display over; after a blink of black this
 // carries the same wait on, one lap of light every 1.2 s, with the W drawn
 // from Plymouth's own images at the same scale and in the same real pixels
@@ -19,15 +19,13 @@ import QtQuick.Shapes
 // It plays straight after boot and after signing out. The boot-handoff
 // helper that quits Plymouth leaves a marker in /run for a minute, one for
 // the sign-in screen and one for the session splash when the system signs in
-// automatically, and a second one when a disk was unlocked, which moves the
-// W to where the unlock screen's glide left it. Signing out leaves the
-// sign-in screen's marker (libexec/signout-handoff), so the screen that comes
-// back after the black of the hand-over always carries the W on.
+// automatically. Signing out leaves the sign-in screen's marker
+// (libexec/signout-handoff), so the screen that comes back after the black of
+// the hand-over always carries the W on.
 Item {
     id: handoff
 
     property url marker: "file:///run/wildos/boot-handoff-greeter.png"
-    property url unlockedMarker: "file:///run/wildos/boot-handoff-unlocked.png"
     // The screens' sizes in real pixels, written by handoff-markers as empty
     // SVGs of those sizes: the largest width and height among them, which the
     // boot screen sized the W by, then each screen on its own.
@@ -62,7 +60,6 @@ Item {
     property bool photoLater: false
 
     readonly property bool active: markerImage.status === Image.Ready && !done
-    readonly property bool afterUnlock: unlockedImage.status === Image.Ready
 
     // The finish's keyframes, in seconds from when it starts (BootPaceTarget
     // puts the finish at 53.23% of its 6.2 s loop, 3.3 s in).
@@ -70,7 +67,6 @@ Item {
         lap: 1.2, lapFrames: 60, background: "#000000",
         fillUp: [0, 0.17], fillHold: 0.3, fillOff: [0.3, 0.4],
         baseOff: [0, 0.15], lightOff: [0, 0.12], statusOff: [0, 0.15],
-        wordOff: [0.1, 0.28],
         flash: [0, 0.12, 0.45],
         pulse: [0, 0.1, 0.2], sparkOff: [0.2, 0.32],
         cover: 0.3, zoom: [0.3, 0.8], photo: [0.3, 0.9],
@@ -146,11 +142,9 @@ Item {
     }
 
     // Where the mark's units land, in artboard pixels from the screen centre
-    // (render-boot-assets.py: POSE_I, POSE_U), and the canvases drawn there.
-    readonly property var pose: afterUnlock ? { s: 1.1287, x: 615.22 - 720, y: 367.04 - 450 }
-                                            : { s: 1.6, x: -120 - 18 * 1.6, y: -220 + 10.5 * 1.6 }
-    readonly property string g: afterUnlock ? "u" : "i"
-    readonly property var glass: afterUnlock ? { x: -100, y: -85 } : { x: -135, y: -200 }
+    // (render-boot-assets.py: POSE_U), and the canvas the W is drawn on there.
+    readonly property var pose: ({ s: 1.1287, x: 615.22 - 720, y: 367.04 - 450 })
+    readonly property var glass: ({ x: -100, y: -85 })
 
     // Plymouth's scale choice and rounding, in device pixels.
     // Real pixels per scene unit. Qt's Screen.devicePixelRatio is the
@@ -255,14 +249,6 @@ Item {
         }
     }
 
-    Image {
-        id: unlockedImage
-        visible: false
-        asynchronous: false
-        cache: false
-        source: handoff.unlockedMarker
-    }
-
     Rectangle {
         anchors.fill: parent
         color: handoff.k.background
@@ -308,7 +294,7 @@ Item {
             mipmap: true
             transform: Scale {
                 origin.x: photoLayer.width / 2 - photo.x
-                origin.y: photoLayer.height * (handoff.afterUnlock ? 440 / 900 : 340 / 900) - photo.y
+                origin.y: photoLayer.height * 440 / 900 - photo.y
                 xScale: photo.grow
                 yScale: photo.grow
             }
@@ -369,18 +355,16 @@ Item {
     // Glass during the wait, lit up to full colour as the finish starts,
     // then gone as the cover takes over.
     Placed {
-        // The intro's fill has its own canvas; after unlocking it shares the
-        // glass canvas.
-        source: handoff.active ? handoff.dir + (handoff.afterUnlock ? "fill-u.png" : "fill.png") : ""
-        ax: handoff.afterUnlock ? handoff.glass.x : -115
-        ay: handoff.afterUnlock ? handoff.glass.y : -180
+        source: handoff.active ? handoff.dir + "fill-u.png" : ""
+        ax: handoff.glass.x
+        ay: handoff.glass.y
         opacity: handoff.f < handoff.k.fillHold
             ? handoff.fillWait + (1 - handoff.fillWait) * handoff.fin(handoff.k.fillUp)
             : 1 - handoff.fin(handoff.k.fillOff)
     }
 
     Placed {
-        source: handoff.active ? handoff.dir + "base-" + handoff.g + ".png" : ""
+        source: handoff.active ? handoff.dir + "base-u.png" : ""
         ax: handoff.glass.x
         ay: handoff.glass.y
         opacity: handoff.baseWait * (1 - handoff.fin(handoff.k.baseOff))
@@ -391,31 +375,23 @@ Item {
     Placed {
         readonly property int frame: Math.trunc((handoff.w % handoff.k.lap) / handoff.k.lap * handoff.k.lapFrames) % handoff.k.lapFrames
         source: handoff.active && opacity > 0
-            ? handoff.dir + "light-" + handoff.g + "-" + String(frame).padStart(2, "0") + ".png" : ""
+            ? handoff.dir + "light-u-" + String(frame).padStart(2, "0") + ".png" : ""
         ax: handoff.glass.x
         ay: handoff.glass.y
         opacity: handoff.reducedMotion ? 0 : handoff.lightWait * (1 - handoff.fin(handoff.k.lightOff))
-    }
-
-    // "Wild OS" stays through the wait; after unlocking there is no name.
-    Placed {
-        source: handoff.active && !handoff.afterUnlock ? handoff.dir + "word-40.png" : ""
-        ax: -150
-        ay: 45
-        opacity: 1 - handoff.fin(handoff.k.wordOff)
     }
 
     // In the computer's language when boot-words drew it, as Plymouth had it.
     Placed {
         id: statusWords
         property bool english: false
-        source: handoff.active ? handoff.assets + (english ? "" : "words/") + handoff.folder + "status-" + handoff.g + ".png" : ""
+        source: handoff.active ? handoff.assets + (english ? "" : "words/") + handoff.folder + "status-u.png" : ""
         onStatusChanged: {
             if (status === Image.Error && !english)
                 english = true;
         }
         ax: -100
-        ay: handoff.afterUnlock ? 95 : 100
+        ay: 95
         opacity: 0.75 * handoff.statusWait * (1 - handoff.fin(handoff.k.statusOff))
     }
 
@@ -426,9 +402,8 @@ Item {
         readonly property real t1: handoff.k.flash[2]
         readonly property real grow: handoff.f < peak ? 0.3 + 0.7 * handoff.segment(handoff.f, t0, peak)
                                                        : 1 + 0.9 * handoff.segment(handoff.f, peak, t1)
-        // flash.png is 210 artboard pixels: the glow at 1.9 times its size
-        // in the 240px box.
-        readonly property real size: 210 * handoff.s / 1.9 * handoff.pose.s / 1.6 * grow / handoff.dpr
+        // flash.png is 150 artboard pixels: the glow at 1.9 times its size.
+        readonly property real size: 150 * handoff.s / 1.9 * grow / handoff.dpr
         source: handoff.active ? handoff.dir + "flash.png" : ""
         asynchronous: false
         smooth: true
@@ -450,9 +425,9 @@ Item {
                                      : handoff.f < p[1] ? 1 + 0.3 * handoff.segment(handoff.f, p[0], p[1])
                                      : handoff.f < p[2] ? 1.3 - 0.3 * handoff.segment(handoff.f, p[1], p[2])
                                      : 1 - 0.4 * away
-        source: handoff.active ? handoff.dir + (handoff.afterUnlock ? "spark-u.png" : "spark-13.png") : ""
-        ax: handoff.afterUnlock ? 40 : 35
-        ay: handoff.afterUnlock ? -75 : -195
+        source: handoff.active ? handoff.dir + "spark-13.png" : ""
+        ax: 40
+        ay: -75
         opacity: 1 - away
         transform: [
             Scale {
