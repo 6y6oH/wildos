@@ -319,6 +319,19 @@ FocusScope {
         }
     }
 
+    // The margins beside and below the items are empty space too: with a
+    // folder that fills the window they are the only place left for the
+    // folder's own menu (#710).
+    Background {
+        id: margins
+        view: details.view
+        target: details
+        y: list.y
+        width: parent.width
+        height: parent.height - y
+        rowsIn: rect => background.rowsIn(margins.mapToItem(background, rect))
+    }
+
     ListView {
         id: list
         // Renaming focuses a text box inside the view, which leaves the view

@@ -30,10 +30,11 @@ ColumnLayout {
     // item. Copies from the web count bytes one file at a time (the count
     // starts again with each file); those go by items, with the file being
     // copied filling in its share of one item. Only with no byte total at
-    // all is it items alone, or the job's own percentage.
+    // all, or from a place that never says how many bytes have come over
+    // (#699), is it items alone, or the job's own percentage.
     readonly property real percent: {
         const own = Math.max(0, Math.min(100, n?.percentage ?? 0));
-        const file = totalBytes > 0 && processedBytes <= totalBytes ? processedBytes / totalBytes : -1;
+        const file = totalBytes > 0 && processedBytes <= totalBytes && !bytesSilent ? processedBytes / totalBytes : -1;
         if (file >= 0 && !bytesPerFile) {
             return 100 * file;
         }
@@ -46,12 +47,21 @@ ColumnLayout {
         }
         return file >= 0 ? 100 * file : own;
     }
-    readonly property bool bytesKnown: totalBytes > 0 && processedBytes <= totalBytes && !bytesPerFile
+    readonly property bool bytesKnown: totalBytes > 0 && processedBytes <= totalBytes && !bytesPerFile && !bytesSilent
     // Set once the byte count starts again, which only a copy counted one
     // file at a time does.
     property bool bytesPerFile: false
     property real bytesSeen: 0
+    // Set while items finish and still no byte has been counted. A few
+    // seconds of that are needed, since a copy may start with empty files.
+    property bool bytesSilent: false
+    property int silentFor: 0
     onProcessedBytesChanged: {
+        if (bytesSilent && processedBytes > 0) {
+            // Counted after all, so the line goes to where the bytes are.
+            bytesSilent = false;
+            startOver();
+        }
         if (totalItems > 1 && processedBytes < bytesSeen && !bytesPerFile) {
             // Until now the first file read as the whole copy: the one time
             // the line is allowed back, to where the items say it is.
@@ -62,6 +72,9 @@ ColumnLayout {
         bytesSeen = processedBytes;
     }
     readonly property real speed: details ? details.speed : 0
+    // Items a minute, for a copy with no speed of its own.
+    property real itemSpeed: 0
+    readonly property bool byItems: !bytesKnown && speed <= 0 && totalItems > 1
     readonly property real totalBytes: details ? details.totalBytes : 0
     readonly property real processedBytes: details ? details.processedBytes : 0
     readonly property int totalItems: details ? Math.max(details.totalFiles, details.totalItems) : 0
@@ -91,9 +104,38 @@ ColumnLayout {
 
     onPercentChanged: progress = Math.min(100, Math.max(progress, percent))
 
+    // From here on the share done is counted another way, so nothing
+    // gathered so far fits with what comes next.
+    function startOver() {
+        samples = [];
+        points = [];
+        speedSum = 0;
+        speedCount = 0;
+        progress = Math.min(100, percent);
+    }
+
+    function watchBytes() {
+        if (bytesSilent || totalBytes <= 0 || processedBytes > 0 || processedItems === 0) {
+            silentFor = 0;
+        } else if (++silentFor > 3) {
+            bytesSilent = true;
+            startOver();
+        }
+    }
+
+    // Over the last half a minute: one large video can hold up the count
+    // for longer than the ten seconds the time left looks back.
+    function measureItems() {
+        const recent = samples.slice(-30);
+        const first = recent[0];
+        const last = recent[recent.length - 1];
+        itemSpeed = recent.length > 1 ? Math.max(0, last.n - first.n) * 60 / (recent.length - 1) : 0;
+    }
+
     function sampleGraph() {
-        if (speed > 0) {
-            speedSum += speed;
+        const now = byItems ? itemSpeed : speed;
+        if (now > 0) {
+            speedSum += now;
             speedCount++;
         }
         const last = points.length > 0 ? points[points.length - 1].p : 0;
@@ -112,7 +154,7 @@ ColumnLayout {
     // What the graph and the bar have gathered, for the same copy drawn
     // again in another window.
     function snapshot(): var {
-        return { expanded, fromFolder, samples, progress, points, speedSum, speedCount, bytesPerFile, bytesSeen };
+        return { expanded, fromFolder, samples, progress, points, speedSum, speedCount, bytesPerFile, bytesSeen, bytesSilent, silentFor, itemSpeed };
     }
 
     function restore(was: var): void {
@@ -199,8 +241,8 @@ ColumnLayout {
             seconds = (totalBytes - processedBytes) / speed;
         } else {
             // Otherwise from how fast the percentage moved over the last
-            // ten seconds.
-            const recent = samples.slice(-10);
+            // ten seconds, or longer when only whole items move it.
+            const recent = samples.slice(byItems ? -30 : -10);
             if (recent.length >= 3) {
                 const gained = recent[recent.length - 1].p - recent[0].p;
                 if (gained > 0) {
@@ -269,9 +311,11 @@ ColumnLayout {
         running: !job.suspended
         triggeredOnStart: true
         onTriggered: {
+            job.watchBytes();
             const list = job.samples.slice(-240);
-            list.push({ p: job.percent, s: job.speed });
+            list.push({ p: job.percent, s: job.speed, n: job.processedItems });
             job.samples = list;
+            job.measureItems();
             job.sampleGraph();
         }
     }
@@ -426,8 +470,8 @@ ColumnLayout {
 
         UI.Label {
             id: speedLabel
-            visible: job.speed > 0 && !job.suspended
-            text: qsTr("Speed: %1/s").arg(job.size(job.speed))
+            visible: (job.byItems ? job.itemSpeed >= 1.5 : job.speed > 0) && !job.suspended
+            text: job.byItems ? qsTr("Speed: %Ln items a minute", "", Math.round(job.itemSpeed)) : qsTr("Speed: %1/s").arg(job.size(job.speed))
             size: 12
             color: UI.Style.inkStatus
         }
