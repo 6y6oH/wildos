@@ -24507,10 +24507,6 @@
             <source>Never</source>
             <translation>Никога</translation>
         </message>
-        <message>
-            <source>Installed since the last restart</source>
-            <translation>Инсталирани след последното рестартиране</translation>
-        </message>
     </context>
     <context>
         <name>Updates</name>

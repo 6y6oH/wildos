@@ -120,7 +120,7 @@ PlasmoidItem {
     // buttons run down it, so this is their height and the room is the
     // widget's height.
     readonly property int buttonWidth: {
-        const room = (Style.vertical ? height : width) - Style.lead;
+        const room = Style.vertical ? height : width;
         if (buttonCount === 0 || room <= 0 || room >= rowWidth(Style.button) - 2) {
             return Style.button;
         }
@@ -128,23 +128,16 @@ PlasmoidItem {
         return Math.max(Style.buttonNarrow, Math.min(Style.button, fit));
     }
 
-    // For the panel, which ends the pill a set gap from the outer buttons and
-    // says when the only one has the pill to itself.
-    readonly property real barBefore: Style.lead
-    readonly property real barAfter: (Style.vertical ? height - taskRow.height : width - taskRow.width) - Style.lead
-    readonly property int barButtons: buttonCount
-    property bool barAlone: false
-
     // A rail's panel lays widgets out top to bottom, so the column asks for
     // its height the way the row asks for its width, and fills the rail's
     // width as the row fills the bar's height.
     Layout.fillWidth: Style.vertical
     Layout.fillHeight: !Style.vertical
-    Layout.minimumWidth: Style.vertical ? Style.across : shouldShrinkToZero ? 1 : Style.lead + rowWidth(Style.buttonNarrow)
-    Layout.preferredWidth: Style.vertical ? -1 : shouldShrinkToZero ? 1 : Style.lead + rowWidth(Style.button)
+    Layout.minimumWidth: Style.vertical ? Style.button : shouldShrinkToZero ? 1 : rowWidth(Style.buttonNarrow)
+    Layout.preferredWidth: Style.vertical ? -1 : shouldShrinkToZero ? 1 : rowWidth(Style.button)
     Layout.maximumWidth: Style.vertical ? Infinity : Layout.preferredWidth
-    Layout.minimumHeight: Style.vertical ? (shouldShrinkToZero ? 1 : Style.lead + rowWidth(Style.buttonNarrow)) : Style.across
-    Layout.preferredHeight: Style.vertical ? (shouldShrinkToZero ? 1 : Style.lead + rowWidth(Style.button)) : -1
+    Layout.minimumHeight: Style.vertical ? (shouldShrinkToZero ? 1 : rowWidth(Style.buttonNarrow)) : Style.button
+    Layout.preferredHeight: Style.vertical ? (shouldShrinkToZero ? 1 : rowWidth(Style.button)) : -1
     Layout.maximumHeight: Style.vertical ? Layout.preferredHeight : Infinity
 
     function noteLaunch(keys: var): void {
@@ -729,16 +722,39 @@ PlasmoidItem {
         }
     }
 
-    // Window geometry for KWin's minimise animation, which flies a window
-    // down into its taskbar button.
+    // Window geometry for the wildos_springs effect, which flies a window
+    // into its taskbar button and out of it again.
     function publishIconGeometries(): void {
+        publishButtons();
         for (let i = 0; i < taskRepeater.count; ++i) {
             const task = taskRepeater.itemAt(i) as Task;
             if (task && !task.model.IsLauncher && !task.model.IsStartup) {
                 tasksModel.requestPublishDelegateGeometry(tasksModel.makeModelIndex(task.index),
-                    backend.globalRect(Style.spaced ? task.shape : task), task);
+                    backend.globalRect(task), task);
             }
         }
+    }
+
+    // An app that opens has no window on the taskbar yet, so the effect is
+    // told beforehand where each button is and where a new one would go.
+    function publishButtons(): void {
+        const places = {};
+        let last = null;
+        for (let i = 0; i < taskRepeater.count; ++i) {
+            const task = taskRepeater.itemAt(i) as Task;
+            if (!task || !task.visible) {
+                continue;
+            }
+            last = backend.globalRect(task);
+            if (task.desktopKey && !places[task.desktopKey]) {
+                places[task.desktopKey] = last;
+            }
+        }
+        if (last) {
+            places[""] = Style.vertical ? Qt.rect(last.x, last.y + last.height + Style.gap, last.width, last.height)
+                : Qt.rect(last.x + last.width + Style.gap, last.y, last.width, last.height);
+        }
+        WildOS.Springs.setButtons(Screen.name, places);
     }
 
     Timer {
@@ -854,12 +870,12 @@ PlasmoidItem {
     // A row along the bar, or a column down a rail on the left or right.
     Grid {
         id: taskRow
-        x: Style.vertical ? Math.round((parent.width - width) / 2) : Style.lead
-        y: Style.vertical ? Style.lead : Math.round((parent.height - height) / 2)
+        x: Style.vertical ? Math.round((parent.width - width) / 2) : 0
+        y: Style.vertical ? 0 : Math.round((parent.height - height) / 2)
         rows: Style.vertical ? -1 : 1
         columns: Style.vertical ? 1 : -1
-        height: Style.vertical ? implicitHeight : Style.across
-        width: Style.vertical ? Style.across : implicitWidth
+        height: Style.vertical ? implicitHeight : Style.button
+        width: Style.vertical ? Style.button : implicitWidth
         spacing: Style.gap
 
         move: Transition {

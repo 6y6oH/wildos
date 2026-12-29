@@ -1,17 +1,3 @@
-wildos-remote (0.1.30) trixie; urgency=medium
-
-  * The window's shadow is even all the way round. It had a visible step
-    near each corner (#726).
-
- -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 14:20:00 +0000
-
-wildos-remote (0.1.29) trixie; urgency=medium
-
-  * Strips of choices, dialogs and the full screen toolbar move like the
-    rest of Wild OS, and the toolbar's buttons give under a press.
-
- -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 10:56:55 +0000
-
 wildos-remote (0.1.28) trixie; urgency=medium
 
   * Signing in to a server over SSH takes one connection. Reading the server's

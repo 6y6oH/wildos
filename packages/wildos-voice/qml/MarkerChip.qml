@@ -12,7 +12,6 @@ T.Button {
     implicitWidth: row.implicitWidth + 22
     implicitHeight: 28
     padding: 0
-    transform: UI.Press { pressed: control.pressed }
     hoverEnabled: true
     focusPolicy: Qt.TabFocus
     Accessible.name: text

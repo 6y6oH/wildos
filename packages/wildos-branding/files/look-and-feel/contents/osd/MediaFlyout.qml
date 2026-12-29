@@ -198,7 +198,7 @@ Window {
                     visible: status === Image.Ready
                     asynchronous: true
                     fillMode: Image.PreserveAspectCrop
-                    source: UI.System.coverUrl(player.model.artUrl || "")
+                    source: player.model.artUrl
                     sourceSize: Qt.size(112, 112)
                 }
 

@@ -119,7 +119,6 @@ UI.AppWindow {
             StepNav {
                 Layout.preferredWidth: compact ? 70 : 236
                 compact: window.width < 900
-                maximised: window.maximised
                 Layout.fillHeight: true
                 current: window.step
                 reached: window.reached
@@ -151,7 +150,6 @@ UI.AppWindow {
                     Layout.fillWidth: true
                     Layout.preferredHeight: 60
                     color: Look.footer
-                    bottomRightRadius: window.maximised ? 0 : UI.Style.windowRadius - 1
 
                     Rectangle {
                         width: parent.width

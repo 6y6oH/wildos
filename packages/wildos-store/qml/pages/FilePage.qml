@@ -73,7 +73,6 @@ PageFlick {
 
             AppIcon {
                 id: bigIcon
-                scale: bounce.value
                 anchors.fill: parent
                 size: 128
                 source: pkg.iconSource
@@ -87,11 +86,10 @@ PageFlick {
                 }
             }
 
-            UI.Spring {
+            SequentialAnimation {
                 id: bounce
-                motion: to > 1 ? UI.Style.springPress : UI.Style.springRelease
-                to: 1
-                onSettled: to = 1
+                NumberAnimation { target: bigIcon; property: "scale"; to: 1.07; duration: 140; easing: UI.Style.easeOut }
+                NumberAnimation { target: bigIcon; property: "scale"; to: 1; duration: 280; easing: UI.Style.easeOut }
             }
         }
 
@@ -135,7 +133,7 @@ PageFlick {
                     Layout.alignment: Qt.AlignVCenter
                     big: true
                     app: buttonApp
-                    onLanded: if (!UI.Style.reducedMotion) bounce.to = 1.07
+                    onLanded: if (!UI.Style.reducedMotion) bounce.restart()
                 }
 
                 // Beside the ring while it works, as on an app's page.

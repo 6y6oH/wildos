@@ -24523,10 +24523,6 @@
             <source>Never</source>
             <translation>Nigdy</translation>
         </message>
-        <message>
-            <source>Installed since the last restart</source>
-            <translation>Zainstalowane od ostatniego ponownego uruchomienia</translation>
-        </message>
     </context>
     <context>
         <name>Updates</name>

@@ -223,12 +223,9 @@ Item {
                 height: 15.5
                 radius: width / 2
                 color: UI.Style.ink
-                scale: grip.value
-
-                UI.Spring {
-                    id: grip
-                    motion: handle.held ? UI.Style.springHandle : area.containsMouse ? UI.Style.springKnob : UI.Style.springHandleRest
-                    to: UI.Style.reducedMotion ? 1 : handle.held ? 1.15 : area.containsMouse ? 1.08 : 1
+                scale: handle.held ? 1.15 : area.containsMouse ? 1.08 : 1
+                Behavior on scale {
+                    NumberAnimation { duration: UI.Style.motionFast }
                 }
 
                 Rectangle {

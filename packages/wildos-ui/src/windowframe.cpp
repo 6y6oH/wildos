@@ -363,17 +363,13 @@ void WindowFrame::applyShadow(bool full)
     } else {
         m_shadow->destroy();
     }
-    // The shadow fades along a side as well as away from it near a corner, so
-    // each corner piece runs in to the middle. Cut off at the rounding, the
-    // fade ends in a visible step where the side's piece starts.
-    const int c = side / 2;
-    m_shadow->setTopLeftTile(tile(image, QRect(0, 0, padLeft + c, padTop + c)));
+    m_shadow->setTopLeftTile(tile(image, QRect(0, 0, padLeft + r, padTop + r)));
     m_shadow->setTopTile(tile(image, QRect(midX, 0, 1, padTop)));
-    m_shadow->setTopRightTile(tile(image, QRect(right - c, 0, padRight + c, padTop + c)));
+    m_shadow->setTopRightTile(tile(image, QRect(right - r, 0, padRight + r, padTop + r)));
     m_shadow->setRightTile(tile(image, QRect(right, midY, padRight, 1)));
-    m_shadow->setBottomRightTile(tile(image, QRect(right - c, bottom - c, padRight + c, padBottom + c)));
+    m_shadow->setBottomRightTile(tile(image, QRect(right - r, bottom - r, padRight + r, padBottom + r)));
     m_shadow->setBottomTile(tile(image, QRect(midX, bottom, 1, padBottom)));
-    m_shadow->setBottomLeftTile(tile(image, QRect(0, bottom - c, padLeft + c, padBottom + c)));
+    m_shadow->setBottomLeftTile(tile(image, QRect(0, bottom - r, padLeft + r, padBottom + r)));
     m_shadow->setLeftTile(tile(image, QRect(0, midY, padLeft, 1)));
     m_shadow->setPadding(QMargins(padLeft, padTop, padRight, padBottom));
     m_shadow->setWindow(m_window);

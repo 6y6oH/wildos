@@ -11,9 +11,6 @@ QtObject {
     readonly property int glassBorder: 1
     readonly property int cardGap: 12
     readonly property int itemRadius: 14
-    // Inside a notification in the list: the card less its border and 16 px
-    // padding, and the notification's own 14 px.
-    readonly property int listItemWidth: cardWidth - 2 * (glassBorder + 16) - 2 * 14
     // Plasma's popup frame is drawn with a 22 px corner.
     readonly property int frameRadius: 22
 }

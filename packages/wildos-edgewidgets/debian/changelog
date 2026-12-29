@@ -1,9 +1,3 @@
-wildos-edgewidgets (0.1.33) trixie; urgency=medium
-
-  * The cover of what plays in a browser from the Store shows (D722).
-
- -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 11:00:43 +0000
-
 wildos-edgewidgets (0.1.32) trixie; urgency=medium
 
   * Small and large widgets, chosen from a widget's right-click menu. Two

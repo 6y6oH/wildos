@@ -30,14 +30,6 @@
 // top, left or right (edge). On the left or right (vertical) it is a narrow
 // rail of icons whose width is the size; popupPosition places a menu or
 // flyout beside the bar, or above it, level with what was clicked.
-//
-// The floating bar's measurements are all here, so its pills and every
-// button in them agree: how tall and round a pill is, the one gap kept on
-// all four sides between a pill and what lights up inside it, and so how
-// tall and round a highlight is. They are whole pixels, and the last two
-// follow from the rounded others, so the corners stay concentric at every
-// size. Buttons use them while spaced is true and their own docked sizes
-// otherwise.
 class TaskbarStyle : public QObject
 {
     Q_OBJECT
@@ -67,22 +59,6 @@ class TaskbarStyle : public QObject
     Q_PROPERTY(bool dragging READ dragging NOTIFY draggingChanged)
     Q_PROPERTY(bool edgeResize READ edgeResize NOTIFY sizeChanged)
     Q_PROPERTY(bool shrinkWhenFull READ shrinkWhenFull NOTIFY sizeChanged)
-    Q_PROPERTY(bool spaced READ spaced NOTIFY measuresChanged)
-    Q_PROPERTY(int pillHeight READ pillHeight NOTIFY measuresChanged)
-    Q_PROPERTY(int pillRadius READ pillRadius NOTIFY measuresChanged)
-    Q_PROPERTY(int pillGap READ pillGap NOTIFY measuresChanged)
-    Q_PROPERTY(int highlightHeight READ highlightHeight NOTIFY measuresChanged)
-    Q_PROPERTY(int highlightRadius READ highlightRadius NOTIFY measuresChanged)
-    // Between two highlights side by side, and how much of that a button
-    // adds in front of its own on top of the room the panel leaves.
-    Q_PROPERTY(int buttonGap READ buttonGap NOTIFY measuresChanged)
-    Q_PROPERTY(int buttonLead READ buttonLead NOTIFY measuresChanged)
-    // A tray icon's space, and the narrower highlight centred in it.
-    Q_PROPERTY(int trayCell READ trayCell NOTIFY measuresChanged)
-    Q_PROPERTY(int trayHighlight READ trayHighlight NOTIFY measuresChanged)
-    // What Plasma's panel puts between two widgets, which follows the text
-    // size and not the bar's. The panel sets it.
-    Q_PROPERTY(int widgetSpacing READ widgetSpacing WRITE setWidgetSpacing NOTIFY measuresChanged)
     Q_PROPERTY(QString edge READ edge NOTIFY edgeChanged)
     Q_PROPERTY(bool vertical READ vertical NOTIFY edgeChanged)
     // Settings > Power > Memory is on Save memory. Read once, as the
@@ -126,19 +102,6 @@ public:
     QString edge() const { return m_edge; }
     bool vertical() const { return m_edge == QLatin1String("left") || m_edge == QLatin1String("right"); }
 
-    bool spaced() const { return m_floating; }
-    int pillHeight() const;
-    int pillRadius() const;
-    int pillGap() const;
-    int highlightHeight() const { return pillHeight() - 2 * pillGap(); }
-    int highlightRadius() const { return pillRadius() - pillGap(); }
-    int buttonGap() const;
-    int buttonLead() const { return spaced() ? buttonGap() - m_widgetSpacing : 0; }
-    int trayCell() const;
-    int trayHighlight() const;
-    int widgetSpacing() const { return m_widgetSpacing; }
-    void setWidgetSpacing(int spacing);
-
     // Saves the edge; every taskbar moves to it.
     Q_INVOKABLE void setEdge(const QString &edge);
     // Where a popup width by height should go, in item's coordinates, for
@@ -157,10 +120,6 @@ public:
     Q_INVOKABLE void startDrag();
     Q_INVOKABLE void dragTo(qreal height);
     Q_INVOKABLE void endDrag();
-    // A click on something that lies over the bar and didn't use it, such as
-    // the strip its edge is dragged by: it goes to what is underneath.
-    // The point is in over's coordinates.
-    Q_INVOKABLE void passClick(QQuickItem *over, qreal x, qreal y, int button, int modifiers) const;
     Q_INVOKABLE QString sizeName(int size) const;
     // Each taskbar's apps say how much room they need, as a share of the
     // room they have, drawn at Standard. With ShrinkWhenFull on, the bar
@@ -176,7 +135,6 @@ Q_SIGNALS:
     void heightChanged();
     void draggingChanged();
     void edgeChanged();
-    void measuresChanged();
 
 private:
     void read();
@@ -203,7 +161,6 @@ private:
     int m_size = Standard;
     int m_shown = Standard;
     qreal m_height = Standard;
-    int m_widgetSpacing = 4;
     bool m_dragging = false;
     bool m_loaded = false;
     bool m_edgeResize = true;

@@ -1,16 +1,3 @@
-wildos-report (0.1.42) trixie; urgency=medium
-
-  * The bottom corners follow the window's rounded corners (#726).
-
- -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 14:20:00 +0000
-
-wildos-report (0.1.41) trixie; urgency=medium
-
-  * Buttons give under a press and the fill of a strip of choices slides to
-    the new one, as in the rest of Wild OS.
-
- -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 10:56:55 +0000
-
 wildos-report (0.1.40) trixie; urgency=medium
 
   * About this PC gives each screen's real size and scale when it isn't at a

@@ -22,14 +22,11 @@ MouseArea {
     // The taskbar's size: 1 at Standard, the button in proportion.
     readonly property real s: WildOS.TaskbarStyle.scale
     readonly property bool vertical: WildOS.TaskbarStyle.vertical
-    readonly property int tall: WildOS.TaskbarStyle.spaced ? WildOS.TaskbarStyle.highlightHeight : Math.round(44 * s)
-    property alias barHighlight: highlight
-    property bool barAlone: false
 
     Layout.minimumWidth: vertical ? 0 : row.implicitWidth + Math.round(24 * s)
     Layout.preferredWidth: vertical ? -1 : Layout.minimumWidth
     Layout.maximumWidth: vertical ? Number.POSITIVE_INFINITY : Layout.minimumWidth
-    Layout.minimumHeight: vertical ? row.implicitHeight + Math.round(24 * s) : tall
+    Layout.minimumHeight: vertical ? row.implicitHeight + Math.round(24 * s) : Math.round(44 * s)
     Layout.preferredHeight: vertical ? Layout.minimumHeight : -1
     Layout.maximumHeight: vertical ? Layout.minimumHeight : Number.POSITIVE_INFINITY
 
@@ -216,12 +213,11 @@ MouseArea {
         quick.audio.setPercent(Math.max(0, Math.min(100, Math.round(quick.audio.percent + step))));
     }
 
-    WildOS.BarHighlight {
-        id: highlight
-        alone: button.barAlone
-        along: button.vertical ? parent.height : parent.width
-        dockedAcross: button.vertical ? Math.min(parent.width, Math.round(44 * button.s)) : Math.round(44 * button.s)
-        dockedRadius: 12 * button.s
+    Rectangle {
+        anchors.centerIn: parent
+        width: button.vertical ? Math.min(parent.width, Math.round(44 * button.s)) : parent.width
+        height: button.vertical ? parent.height : Math.round(44 * button.s)
+        radius: 12 * button.s
         // Fades in on hover and clears at once, so moving along a list
         // never lights two items. It comes before the colour so it sees
         // the change in hover first.

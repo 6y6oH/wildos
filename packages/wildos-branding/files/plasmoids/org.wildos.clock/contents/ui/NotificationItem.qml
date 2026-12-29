@@ -15,10 +15,10 @@ import "Formats.js" as Formats
 // the app's name sits over the title; in the list the group's heading names
 // the app. A body longer than its few lines gets a chevron that opens it.
 // The cross that dismisses it sits in the card's top right corner, as on
-// Windows. The app's own buttons are the same in a pop-up as in the list; a
-// pop-up that comes with none, and nothing to reply to, offers Dismiss and
-// Open. A message that can be answered has Reply, which turns the buttons
-// into a text box.
+// Windows. A pop-up offers Dismiss and Open as its buttons, which is what
+// people reach for; the app's own buttons wait in the list, except on
+// critical ones (calls, alarms), whose own buttons are the point. A message
+// that can be answered has Reply, which turns the buttons into a text box.
 CardButton {
     id: item
 
@@ -48,12 +48,8 @@ CardButton {
     property bool replying: false
     // A pop-up names the app on a line of its own above the title.
     readonly property bool nameLine: toast && appName.length > 0 && appName !== title
-    readonly property bool plainButtons: toast && !isJob && !canReply && actionLabels.length === 0
+    readonly property bool plainButtons: toast && !isJob
         && n?.urgency !== NotificationManager.Notifications.CriticalUrgency
-    // A pop-up without a Dismiss button always shows its cross, so there is
-    // a way to put it away that does not have to be found by pointing.
-    readonly property bool crossStays: toast && canClose && !runningJob && !dismissAction.wanted
-    readonly property string category: String(n?.category || "")
     // A finished or failed copy closes like any other notification. One still
     // going can only be hidden from its pop-up, as Plasma's does: the copy
     // carries on in the list, and only Cancel stops it.
@@ -131,14 +127,6 @@ CardButton {
         return list.filter(b => b !== null);
     }
 
-    // Which end of a call one of the app's buttons is, if any.
-    function callAction(name: string): string {
-        if (!category.startsWith("call")) {
-            return "";
-        }
-        return ["answer", "accept"].includes(name) ? "answer" : ["decline", "reject", "hangup"].includes(name) ? "end" : "";
-    }
-
     signal defaultActionInvoked()
     signal actionInvoked(string name)
     signal closeRequested()
@@ -175,7 +163,7 @@ CardButton {
         const copy = {};
         for (const role of ["notificationId", "type", "urgency", "summary", "body", "applicationName", "applicationIconName",
                 "iconName", "image", "urls", "created", "updated", "closable", "resident", "desktopEntry", "hasDefaultAction",
-                "hasReplyAction", "category", "replyActionLabel", "replyPlaceholderText", "replySubmitButtonText"]) {
+                "hasReplyAction", "replyActionLabel", "replyPlaceholderText", "replySubmitButtonText"]) {
             copy[role] = n[role];
         }
         return copy;
@@ -245,7 +233,7 @@ CardButton {
     // bar, always there, beside Minimise.
     CardButton {
         id: closeButton
-        visible: item.canClose && (item.runningJob || item.crossStays || hover.hovered || item.cardHovered || item.keyboardInside)
+        visible: item.canClose && (item.runningJob || hover.hovered || item.cardHovered || item.keyboardInside)
         x: item.width - width - (item.toast ? 0 : 14)
         y: item.toast ? (item.runningJob ? 6 : 0) : 15
         z: 1
@@ -361,7 +349,6 @@ CardButton {
 
                 UI.Label {
                     Layout.fillWidth: true
-                    Layout.rightMargin: item.crossStays ? 28 : 0
                     visible: item.nameLine
                     text: item.appName
                     size: 11
@@ -407,11 +394,9 @@ CardButton {
                     }
 
                     // The cross covers the time while the pointer is on the
-                    // card; the time keeps its room so nothing shifts. Beside
-                    // a cross that is always there, it moves over instead.
+                    // card; the time keeps its room so nothing shifts.
                     UI.Label {
-                        Layout.rightMargin: item.crossStays && !item.nameLine ? 28 : 0
-                        opacity: closeButton.visible && !item.crossStays && !item.nameLine ? 0 : 1
+                        opacity: closeButton.visible && !item.nameLine ? 0 : 1
                         text: item.isJob ? (item.n?.percentage || 0) + "%" : item.ago(item.n?.updated || item.n?.created)
                         size: 11
                         color: UI.Style.inkMuted
@@ -478,95 +463,29 @@ CardButton {
             }
         }
 
-        Item {
+        GridLayout {
             id: actionsGrid
-
-            readonly property int gap: 8
+            Layout.fillWidth: true
+            Layout.leftMargin: item.iconSize + 12
+            Layout.topMargin: -6
+            Layout.bottomMargin: -6
             // Counted from what decides each one: asking whether a button is
             // visible would depend on this row being visible.
             readonly property int buttons: actionRepeater.count + (cancelJob.wanted ? 1 : 0)
                 + (dismissAction.wanted ? 1 : 0) + (openAction.wanted ? 1 : 0) + (item.canReply ? 1 : 0)
-            // The buttons that are shown, in order, the main one last.
-            readonly property var shown: {
-                const list = [];
-                for (let i = 0; i < actionRepeater.count; i++) {
-                    list.push(actionRepeater.itemAt(i));
-                }
-                for (const [button, wanted] of [[dismissAction, dismissAction.wanted], [openAction, openAction.wanted],
-                        [replyAction, item.canReply], [cancelJob, cancelJob.wanted]]) {
-                    if (wanted) {
-                        list.push(button);
-                    }
-                }
-                return list.filter(button => button);
-            }
-            // One row, or two buttons a row. Whether three or four fit is
-            // asked of the list's width in the pop-up too, which is a little
-            // wider, so both always choose the same.
-            readonly property int perRow: {
-                if (shown.length <= 2) {
-                    return 2;
-                }
-                const needed = shown.reduce((sum, button) => sum + button.neededWidth, gap * (shown.length - 1));
-                return shown.length <= 4 && needed <= Metrics.listItemWidth ? shown.length : 2;
-            }
-            // Where each button goes. A row's buttons are the same width if
-            // the longest words fit, and otherwise share it by their length.
-            // With no room for both, only the longer one is cut short.
-            readonly property var places: {
-                const places = [];
-                for (let start = 0; start < shown.length; start += perRow) {
-                    const row = shown.slice(start, start + perRow);
-                    const room = Math.max(0, width - gap * (row.length - 1));
-                    const needs = row.map(button => button.neededWidth);
-                    const total = needs.reduce((sum, need) => sum + need, 0);
-                    const equal = Math.max(...needs) <= room / row.length;
-                    const spare = Math.max(0, room - total) / row.length;
-                    const longest = needs.indexOf(Math.max(...needs));
-                    let x = 0;
-                    for (let i = 0; i < row.length; i++) {
-                        const fair = room / row.length;
-                        const wide = equal ? fair : total <= room ? needs[i] + spare
-                            : i === longest ? Math.max(fair, room - (total - needs[i])) : Math.min(fair, needs[i]);
-                        const left = Math.round(x);
-                        const right = Math.round(x + wide);
-                        places.push({
-                            x: LayoutMirroring.enabled ? width - right : left,
-                            y: start / perRow * (44 - 12 + gap),
-                            width: right - left,
-                        });
-                        x += wide + gap;
-                    }
-                }
-                return places;
-            }
-
-            function place(button: Item): var {
-                return places[shown.indexOf(button)] ?? { x: 0, y: 0, width: 0 };
-            }
-
-            Layout.fillWidth: true
-            // One or two line up with the words above; more take the card's
-            // whole width.
-            Layout.leftMargin: buttons > 2 ? 0 : item.iconSize + 12
-            // Each button is 44 tall to click and 32 to look at.
-            Layout.topMargin: -6
-            Layout.bottomMargin: -6
             visible: buttons > 0 && !item.replying
-            implicitHeight: Math.ceil(shown.length / perRow) * (32 + gap) - gap + 12
+            columns: Math.max(1, Math.min(buttons, 2))
+            columnSpacing: 8
+            rowSpacing: -4
 
             Repeater {
                 id: actionRepeater
                 model: item.plainButtons ? 0 : item.actionLabels.length
 
                 CardAction {
-                    id: ownAction
                     required property int index
-                    readonly property var spot: actionsGrid.place(ownAction)
-                    x: spot.x
-                    y: spot.y
-                    width: spot.width
-                    call: item.callAction(item.actionNames[index])
+                    Layout.fillWidth: true
+                    Layout.preferredWidth: 1
                     text: item.actionLabels[index] || ""
                     primary: !item.canReply && index === item.actionLabels.length - 1 && item.actionLabels.length > 1
                     onClicked: item.actionInvoked(item.actionNames[index])
@@ -577,10 +496,8 @@ CardButton {
                 id: dismissAction
                 readonly property bool wanted: item.plainButtons && item.n?.closable !== false
                 visible: wanted
-                readonly property var spot: actionsGrid.place(dismissAction)
-                x: spot.x
-                y: spot.y
-                width: spot.width
+                Layout.fillWidth: true
+                Layout.preferredWidth: 1
                 text: qsTr("Dismiss")
                 onClicked: item.closeRequested()
             }
@@ -589,10 +506,8 @@ CardButton {
                 id: openAction
                 readonly property bool wanted: item.plainButtons && item.opensSomething && !item.canReply
                 visible: wanted
-                readonly property var spot: actionsGrid.place(openAction)
-                x: spot.x
-                y: spot.y
-                width: spot.width
+                Layout.fillWidth: true
+                Layout.preferredWidth: 1
                 text: qsTr("Open")
                 primary: true
                 onClicked: item.defaultActionInvoked()
@@ -601,10 +516,8 @@ CardButton {
             CardAction {
                 id: replyAction
                 visible: item.canReply
-                readonly property var spot: actionsGrid.place(replyAction)
-                x: spot.x
-                y: spot.y
-                width: spot.width
+                Layout.fillWidth: true
+                Layout.preferredWidth: 1
                 text: item.n?.replyActionLabel || i18ndc("plasma_applet_org.kde.plasma.notifications", "@action:button", "Reply")
                 primary: true
                 onClicked: item.startReply()
@@ -615,10 +528,8 @@ CardButton {
                 readonly property bool wanted: item.isJob && !!item.n?.killable
                     && item.n?.jobState !== NotificationManager.Notifications.JobStateStopped
                 visible: wanted
-                readonly property var spot: actionsGrid.place(cancelJob)
-                x: spot.x
-                y: spot.y
-                width: spot.width
+                Layout.fillWidth: true
+                Layout.preferredWidth: 1
                 text: qsTr("Cancel")
                 onClicked: item.killJobRequested()
             }

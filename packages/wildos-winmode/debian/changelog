@@ -1,9 +1,3 @@
-wildos-winmode (0.3.90) trixie; urgency=medium
-
-  * A problem during setup opens and closes like every other Wild OS dialog.
-
- -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 10:56:55 +0000
-
 wildos-winmode (0.3.89) trixie; urgency=medium
 
   * Save to disk waits until Windows has started. Pressed while it was still

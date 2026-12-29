@@ -25,8 +25,8 @@ Item {
 
     // Down the rail on the left or right, where the button narrows along
     // its height instead.
-    width: Style.vertical ? Style.across : tasksRoot.buttonWidth
-    height: Style.vertical ? tasksRoot.buttonWidth : Style.across
+    width: Style.vertical ? Style.button : tasksRoot.buttonWidth
+    height: Style.vertical ? tasksRoot.buttonWidth : Style.button
 
     readonly property bool reducedMotion: Kirigami.Units.longDuration <= 1
 
@@ -65,8 +65,10 @@ Item {
         id: hover
     }
 
-    Highlight {
-        alone: starting.tasksRoot.barAlone
+    Rectangle {
+        anchors.fill: parent
+        anchors.margins: Style.highlightInset
+        radius: Style.highlightRadius
         // Fades in on hover and clears at once, so moving along a list
         // never lights two items. It comes before the colour so it sees
         // the change in hover first.
@@ -77,9 +79,11 @@ Item {
         color: hover.hovered ? Style.hover : UI.Style.surfaceHoverClear
     }
 
-    Highlight {
+    Rectangle {
         id: glow
-        alone: starting.tasksRoot.barAlone
+        anchors.fill: parent
+        anchors.margins: Style.highlightInset
+        radius: Style.highlightRadius
         color: Style.startingGlow
         opacity: 0
         visible: !starting.reducedMotion

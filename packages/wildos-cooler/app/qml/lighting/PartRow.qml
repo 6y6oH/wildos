@@ -49,11 +49,13 @@ T.AbstractButton {
             }
             color: row.down ? UI.Style.surfacePressed : row.current ? UI.Style.surfaceSelected : row.hovered ? UI.Style.surfaceControl : Qt.alpha(UI.Style.surfaceControl, 0)
 
-            UI.SelectionPill {
+            Rectangle {
+                visible: row.current
                 y: 12
-                current: row.current
-                group: "parts"
-                length: parent.height - 24
+                width: 3
+                height: parent.height - 24
+                radius: 2
+                color: UI.Style.accent
             }
 
             UI.FocusRing {

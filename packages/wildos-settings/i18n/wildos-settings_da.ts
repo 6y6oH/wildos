@@ -24507,10 +24507,6 @@
             <source>Never</source>
             <translation>Aldrig</translation>
         </message>
-        <message>
-            <source>Installed since the last restart</source>
-            <translation>Installeret siden sidste genstart</translation>
-        </message>
     </context>
     <context>
         <name>Updates</name>

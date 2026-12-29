@@ -39,7 +39,7 @@ Depends:
  qml6-module-qtquick-window,
  qml6-module-qtquick-dialogs,
  qml6-module-qtqml-workerscript,
- wildos-ui (>= 0.1.112),
+ wildos-ui (>= 0.1.54),
  packagekit,
  appstream,
  flatpak,

@@ -24523,10 +24523,6 @@
             <source>Never</source>
             <translation>Niekada</translation>
         </message>
-        <message>
-            <source>Installed since the last restart</source>
-            <translation>Įdiegta nuo paskutinio paleidimo iš naujo</translation>
-        </message>
     </context>
     <context>
         <name>Updates</name>

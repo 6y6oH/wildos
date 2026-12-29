@@ -20,16 +20,6 @@ Rectangle {
     border.width: 1
     border.color: Look.fieldEdge
 
-    readonly property int currentIndex: options.findIndex(o => o.value === value)
-
-    UI.SegmentFill {
-        id: fill
-        parts: choices
-        index: strip.currentIndex
-        radius: 5
-        color: Look.selected
-    }
-
     Flow {
         id: row
         x: 2
@@ -38,7 +28,6 @@ Rectangle {
         spacing: 0
 
         Repeater {
-            id: choices
             model: strip.options
 
             delegate: Rectangle {
@@ -49,7 +38,7 @@ Rectangle {
                 width: label.implicitWidth + 24
                 height: 26
                 radius: 5
-                color: fill.spot !== choice && mouse.containsMouse ? UI.Style.tone(0.06) : "transparent"
+                color: current ? Look.selected : mouse.containsMouse ? UI.Style.tone(0.06) : "transparent"
                 Accessible.role: Accessible.RadioButton
                 Accessible.name: modelData.text
                 Accessible.checked: current
@@ -68,7 +57,6 @@ Rectangle {
                     anchors.fill: parent
                     hoverEnabled: true
                     cursorShape: Qt.PointingHandCursor
-                    onContainsPressChanged: fill.under = containsPress ? choice : null
                     onClicked: strip.chosen(choice.modelData.value)
                 }
             }

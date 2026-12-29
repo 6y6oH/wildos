@@ -53,9 +53,19 @@ Item {
         }
     }
 
-    TabUnderline {
-        tab: tabs.count === 2 ? tabs.itemAt(Focused.showingOther ? 1 : 0) : null
+    Rectangle {
+        readonly property Item target: tabs.count === 2 ? tabs.itemAt(Focused.showingOther ? 1 : 0) : null
+        x: target ? target.x : 0
+        width: target ? target.width : 0
         y: pivot.height - height
         height: 3
+        radius: 1.5
+        color: UI.Style.accent
+        Behavior on x {
+            NumberAnimation { duration: UI.Style.motionFast; easing: UI.Style.easeOut }
+        }
+        Behavior on width {
+            NumberAnimation { duration: UI.Style.motionFast; easing: UI.Style.easeOut }
+        }
     }
 }

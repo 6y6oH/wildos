@@ -24507,10 +24507,6 @@
             <source>Never</source>
             <translation>Nooit</translation>
         </message>
-        <message>
-            <source>Installed since the last restart</source>
-            <translation>Geïnstalleerd sinds de laatste keer opnieuw opstarten</translation>
-        </message>
     </context>
     <context>
         <name>Updates</name>

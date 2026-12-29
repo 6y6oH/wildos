@@ -35,11 +35,11 @@ qt_add_qml_module(wildosui
     RESOURCES data/wildos-mark.svg
     SOURCES
         src/theme.cpp src/theme.h
+        src/sharptext.cpp
         src/windowframe.cpp src/windowframe.h
         src/windowmemory.cpp src/windowmemory.h
         src/themeicon.cpp src/themeicon.h
         src/system.cpp src/system.h
-        src/colourfade.cpp src/colourfade.h
         src/accessshortcuts.cpp src/accessshortcuts.h
         src/accesskeys.cpp src/accesskeys.h
         src/messagelog.cpp src/messagelog.h
@@ -183,20 +183,6 @@ if(WILDOS_UI_TESTS)
         Qt6::Gui Qt6::Qml Qt6::Quick Qt6::DBus Qt6::Test
         KF6::ConfigCore KF6::Service KF6::WindowSystem)
     add_test(NAME taskbarlauncher COMMAND taskbarlauncher-test)
-
-    add_executable(coverurl-test tests/coverurl_test.cpp src/system.cpp src/system.h)
-    set_target_properties(coverurl-test PROPERTIES AUTOMOC ON)
-    target_include_directories(coverurl-test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
-    target_link_libraries(coverurl-test PRIVATE
-        Qt6::Gui Qt6::Qml Qt6::Quick Qt6::DBus Qt6::Test
-        KF6::ConfigCore KF6::Service KF6::WindowSystem)
-    add_test(NAME coverurl COMMAND coverurl-test)
-
-    add_executable(colourfade-test tests/colourfade_test.cpp src/colourfade.cpp src/colourfade.h)
-    set_target_properties(colourfade-test PROPERTIES AUTOMOC ON)
-    target_include_directories(colourfade-test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
-    target_link_libraries(colourfade-test PRIVATE Qt6::Gui Qt6::Test)
-    add_test(NAME colourfade COMMAND colourfade-test)
 
     # The springs and the shared controls under a real pointer and keyboard,
     # with movement and with Reduce motion. Needs qml6-module-qttest.

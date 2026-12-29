@@ -412,72 +412,6 @@ Reader::PasswordState passwordState(const QByteArray &password)
 
 // Reads the current entry's data to the end into `out` (when given),
 // counting it in `progress`. False when the data could not be read.
-// A file written beside its final name and renamed into place when
-// complete, so a cancel or a failure leaves no half file. One that replaces
-// a file also waits for the disk, or a power cut could take both. A new one
-// doesn't: that wait, thousands of times over, made a small archive take
-// minutes on a hard disk (#720).
-class NewFile
-{
-public:
-    NewFile(const QString &target, bool replaces)
-        : m_target(QFile::encodeName(target))
-        , m_replaces(replaces)
-        , m_safe(target)
-        , m_fresh(target + QStringLiteral(".XXXXXX"))
-    {
-        m_safe.setDirectWriteFallback(false);
-    }
-
-    QFileDevice &device()
-    {
-        return m_replaces ? static_cast<QFileDevice &>(m_safe) : m_fresh;
-    }
-
-    bool open()
-    {
-        return m_replaces ? m_safe.open(QIODevice::WriteOnly) : m_fresh.open();
-    }
-
-    void drop()
-    {
-        if (m_replaces) {
-            m_safe.cancelWriting();
-            m_safe.commit();
-        }
-    }
-
-    bool keep()
-    {
-        if (m_replaces) {
-            return m_safe.commit();
-        }
-        if (!m_fresh.flush()) {
-            return false;
-        }
-        const QByteArray name = QFile::encodeName(m_fresh.fileName());
-        m_fresh.close();
-        if (::rename(name.constData(), m_target.constData()) != 0) {
-            m_error = QString::fromLocal8Bit(std::strerror(errno));
-            return false;
-        }
-        m_fresh.setAutoRemove(false);
-        return true;
-    }
-
-    QString error()
-    {
-        return m_error.isEmpty() ? device().errorString() : m_error;
-    }
-
-private:
-    QByteArray m_target;
-    bool m_replaces;
-    QSaveFile m_safe;
-    QTemporaryFile m_fresh;
-    QString m_error;
-};
-
 bool readData(archive *a, QIODevice *out, Progress *progress, QString *error, bool *cancelled, bool *writeFailed = nullptr)
 {
     static thread_local QByteArray buffer(blockSize, Qt::Uninitialized);
@@ -1323,11 +1257,12 @@ Result extractWithTool(const ExtractOptions &options, const Listing &listing, co
             // A hard link the tool made: copied, so the new file shares
             // nothing with any other.
             QFile in(source);
-            NewFile out(target, exists);
-            if (in.open(QIODevice::ReadOnly) && out.open()) {
-                placed = out.device().write(in.readAll()) == from.st_size && out.keep();
+            QSaveFile out(target);
+            out.setDirectWriteFallback(false);
+            if (in.open(QIODevice::ReadOnly) && out.open(QIODevice::WriteOnly)) {
+                placed = out.write(in.readAll()) == from.st_size && out.commit();
             }
-            error = out.error();
+            error = out.errorString();
         } else {
             // On the same file system, so a rename: the file appears whole
             // under its name, or not at all.
@@ -1793,9 +1728,11 @@ Result extract(const ExtractOptions &options, const Listing &listing, Progress *
             continue;
         }
 
-        NewFile file(target, exists);
-        QFileDevice &out = file.device();
-        if (!file.open()) {
+        // Written beside its final name and renamed into place when
+        // complete, so a cancel or a failure leaves no half file.
+        QSaveFile out(target);
+        out.setDirectWriteFallback(false);
+        if (!out.open(QIODevice::WriteOnly)) {
             result.ok = false;
             result.error = QCoreApplication::translate("Reader", "Couldn't write in %1: %2").arg(Format::folder(QFileInfo(target).absolutePath()), out.errorString());
             return result;
@@ -1805,7 +1742,8 @@ Result extract(const ExtractOptions &options, const Listing &listing, Progress *
         bool writeFailed = false;
         const qint64 before = progress->done;
         if (!readData(h.a, &out, progress, &error, &cancelled, &writeFailed)) {
-            file.drop();
+            out.cancelWriting();
+            out.commit();
             if (cancelled) {
                 result.cancelled = true;
                 return result;
@@ -1829,14 +1767,15 @@ Result extract(const ExtractOptions &options, const Listing &listing, Progress *
         // stops early only at a hole that lasts to the end of the file.
         const bool hole = (archive_format(h.a) & ARCHIVE_FORMAT_BASE_MASK) == ARCHIVE_FORMAT_TAR;
         if (progress->done - before < entry.size && !(hole && out.resize(entry.size))) {
-            file.drop();
+            out.cancelWriting();
+            out.commit();
             result.failed.append(QCoreApplication::translate("Reader", "%1: it couldn't be unpacked").arg(entry.path));
             progress->done = before + entry.size;
             continue;
         }
-        if (!file.keep()) {
+        if (!out.commit()) {
             result.ok = false;
-            result.error = QCoreApplication::translate("Reader", "Couldn't write %1: %2").arg(entry.name, file.error());
+            result.error = QCoreApplication::translate("Reader", "Couldn't write %1: %2").arg(entry.name, out.errorString());
             return result;
         }
         const mode_t mode = archive_entry_perm(e);

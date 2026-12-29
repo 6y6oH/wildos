@@ -24571,10 +24571,6 @@
             <source>Never</source>
             <translation>أبدًا</translation>
         </message>
-        <message>
-            <source>Installed since the last restart</source>
-            <translation>تم تثبيتها منذ آخر إعادة تشغيل</translation>
-        </message>
     </context>
     <context>
         <name>Updates</name>

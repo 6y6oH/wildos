@@ -31,11 +31,6 @@ T.AbstractButton {
             width: title.x + title.width + 10
             height: parent.height - 10
             radius: UI.Style.radiusXs
-            // Fades in on hover and clears at once, as in the side list.
-            Behavior on color {
-                enabled: header.hovered
-                ColorAnimation { duration: UI.Style.hoverDuration }
-            }
             color: header.hovered ? UI.Style.surfaceHover : "transparent"
         }
 

@@ -480,9 +480,6 @@ PlasmoidItem {
     }
 
     Plasmoid.backgroundHints: PlasmaCore.Types.NoBackground
-    // On the floating bar it fills its pill's height, so a click above or
-    // below the highlight counts too.
-    Plasmoid.constraintHints: WildOS.TaskbarStyle.spaced ? Plasmoid.CanFillArea : Plasmoid.NoHint
     Plasmoid.icon: "security-high"
     Plasmoid.title: qsTr("Security")
     // Never "needs attention": Plasma keeps a hidden taskbar on screen for as

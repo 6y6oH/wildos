@@ -55,10 +55,14 @@ Item {
         readonly property color hoverFill: UI.Style.contrast ? UI.Style.surfaceHover : UI.Style.layer(0.05, false, 0.04)
         color: row.current || row.highlighted ? UI.Style.accentAlpha(0.20, 0.12) : mouse.containsMouse ? hoverFill : Qt.alpha(hoverFill, 0)
 
-        UI.SelectionPill {
+        Rectangle {
+            visible: row.current
+            x: 0
             anchors.verticalCenter: parent.verticalCenter
-            current: row.current
-            group: "lists"
+            width: 3
+            height: 16
+            radius: 1.5
+            color: UI.Style.accent
         }
 
         // Drawn inside the row: the rows touch.

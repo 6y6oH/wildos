@@ -30,27 +30,6 @@ Item {
         current: "a"
         onPicked: value => { root.picks.push(value); segments.current = value; }
     }
-    Loader {
-        id: background
-        x: 20; y: 260
-        active: false
-        asynchronous: true
-        sourceComponent: Segments {
-            model: [{ value: "a", text: "First" }, { value: "b", text: "Second" }]
-            current: "b"
-        }
-    }
-    Button {
-        id: menuButton
-        x: 20; y: 320
-        text: "More"
-        onClicked: menu.open()
-        Menu {
-            id: menu
-            y: menuButton.height + 4
-            entries: [{ text: "Copy" }, { text: "Paste" }]
-        }
-    }
     Dialog { id: dialog; title: "Question"; Item { width: 200; height: 60 } }
 
     TestCase {
@@ -178,30 +157,6 @@ Item {
             for (let i = 0; i <= 10; ++i) mouseMove(segments, third[0] + (20 - third[0]) * i / 10, third[1], 5, Qt.LeftButton);
             mouseRelease(segments, 20, third[1]);
             compare(root.picks, ["a"]);
-        }
-        // Made in the background, as the installer's pages are.
-        function test_segmentsLoadedInBackground() {
-            background.active = true;
-            tryVerify(() => background.item !== null);
-            wait(50);
-            verify(background.item.background.children[0].visible, "the choice is filled");
-            verify(background.item.implicitWidth > 60, "as wide as its choices");
-        }
-        // Its button is still on its way up from the click.
-        function test_menuOpensFromButtonAtRest() {
-            for (let i = 0; i < 2; ++i) {
-                mousePress(menuButton);
-                wait(120);
-                mouseRelease(menuButton);
-                tryCompare(menu, "opened", true);
-                wait(50);
-                compare(menu.background.mapToItem(root, 0, 0).x, menuButton.x);
-                wait(500);
-                compare(menu.background.mapToItem(root, 0, 0).x, menuButton.x);
-                compare(menu.background.mapToItem(root, 0, 0).y, menuButton.y + menuButton.height + 4);
-                menu.close();
-                tryCompare(menu, "visible", false, 1000);
-            }
         }
         function test_dialog() {
             mouseClick(button);

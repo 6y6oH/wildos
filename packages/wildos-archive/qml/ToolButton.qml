@@ -19,7 +19,6 @@ T.Button {
     implicitWidth: text.length > 0 ? row.implicitWidth + leftPadding + rightPadding : side
     leftPadding: text.length > 0 ? (accent ? 16 : 10) : 0
     rightPadding: leftPadding
-    transform: UI.Press { pressed: control.pressed }
     focusPolicy: Qt.TabFocus
     hoverEnabled: true
     opacity: enabled ? 1 : 0.45

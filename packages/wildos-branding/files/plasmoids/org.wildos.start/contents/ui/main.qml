@@ -625,9 +625,6 @@ PlasmoidItem {
     }
 
     Plasmoid.icon: Plasmoid.configuration.icon
-    // On the floating bar it fills its pill's height, so a click above or
-    // below the highlight counts too.
-    Plasmoid.constraintHints: WildOS.TaskbarStyle.spaced ? Plasmoid.CanFillArea : Plasmoid.NoHint
     toolTipMainText: qsTr("Start")
     toolTipSubText: ""
 

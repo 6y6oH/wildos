@@ -529,22 +529,6 @@ bool Updates::available() const
         || bus->activatableServiceNames().value().contains(QStringLiteral("org.freedesktop.PackageKit"));
 }
 
-QDateTime Updates::startedAt() const
-{
-    // The kernel's own time for it, which moves with the clock when that is
-    // set right after start-up.
-    QFile stat(QStringLiteral("/proc/stat"));
-    if (stat.open(QIODevice::ReadOnly)) {
-        const auto lines = stat.readAll().split('\n');
-        for (const QByteArray &line : lines) {
-            if (line.startsWith("btime ")) {
-                return QDateTime::fromSecsSinceEpoch(line.mid(6).trimmed().toLongLong());
-            }
-        }
-    }
-    return {};
-}
-
 QString Updates::clockBehind() const
 {
     return m_clockBehind >= 60 ? SecureTime::durationText(m_clockBehind) : QString();

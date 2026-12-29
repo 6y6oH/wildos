@@ -24507,10 +24507,6 @@
             <source>Never</source>
             <translation>Mai</translation>
         </message>
-        <message>
-            <source>Installed since the last restart</source>
-            <translation>Installati dall'ultimo riavvio</translation>
-        </message>
     </context>
     <context>
         <name>Updates</name>

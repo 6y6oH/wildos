@@ -638,7 +638,6 @@ Rectangle {
                                 required property int index
                                 implicitWidth: chipRow.implicitWidth + 20
                                 implicitHeight: 32
-                                transform: UI.Press { pressed: chipMouse.pressed }
                                 radius: UI.Style.radiusXs
                                 color: chipMouse.pressed ? UI.Style.surfacePressed : chipMouse.containsMouse ? UI.Style.surfaceHover : UI.Style.surfaceControl
                                 border.width: chipMouse.activeFocus ? 2 : 1

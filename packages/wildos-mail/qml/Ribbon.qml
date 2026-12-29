@@ -34,59 +34,53 @@ ColumnLayout {
 
     spacing: 2
 
-    Item {
-        implicitWidth: tabs.implicitWidth
-        implicitHeight: tabs.implicitHeight
+    Row {
+        leftPadding: 4
+        spacing: 22
 
-        Row {
-            id: tabs
-            property Item activeTab: null
-            leftPadding: 4
-            spacing: 22
+        CommandButton {
+            visible: ribbon.narrow
+            anchors.verticalCenter: parent.verticalCenter
+            iconOnly: true
+            iconName: "list"
+            tip: ribbon.paneOpen ? qsTr("Hide the lists") : qsTr("Show the lists")
+            onClicked: ribbon.paneToggled()
+        }
+        Repeater {
+            model: ribbon.tabs
+            delegate: Item {
+                id: tab
+                required property var modelData
+                readonly property bool active: ribbon.current === modelData.id
+                width: tabLabel.implicitWidth + 4
+                height: 36
+                Accessible.role: Accessible.PageTab
+                Accessible.name: modelData.name
 
-            CommandButton {
-                visible: ribbon.narrow
-                anchors.verticalCenter: parent.verticalCenter
-                iconOnly: true
-                iconName: "list"
-                tip: ribbon.paneOpen ? qsTr("Hide the lists") : qsTr("Show the lists")
-                onClicked: ribbon.paneToggled()
-            }
-            Repeater {
-                model: ribbon.tabs
-                delegate: Item {
-                    id: tab
-                    required property var modelData
-                    readonly property bool active: ribbon.current === modelData.id
-                    width: tabLabel.implicitWidth + 4
-                    height: 36
-                    onActiveChanged: if (active) tabs.activeTab = tab
-                    Component.onCompleted: if (active) tabs.activeTab = tab
-                    Accessible.role: Accessible.PageTab
-                    Accessible.name: modelData.name
-
-                    UI.Label {
-                        id: tabLabel
-                        anchors.centerIn: parent
-                        text: tab.modelData.name
-                        size: 13
-                        font.weight: tab.active ? UI.Style.weightSemiBold : UI.Style.weightRegular
-                        color: tab.active ? UI.Style.ink : UI.Style.inkMuted
-                    }
-                    MouseArea {
-                        anchors.fill: parent
-                        cursorShape: Qt.PointingHandCursor
-                        onClicked: ribbon.current = tab.modelData.id
-                    }
+                UI.Label {
+                    id: tabLabel
+                    anchors.centerIn: parent
+                    text: tab.modelData.name
+                    size: 13
+                    font.weight: tab.active ? UI.Style.weightSemiBold : UI.Style.weightRegular
+                    color: tab.active ? UI.Style.ink : UI.Style.inkMuted
+                }
+                Rectangle {
+                    visible: tab.active
+                    anchors.left: parent.left
+                    anchors.right: parent.right
+                    anchors.bottom: parent.bottom
+                    anchors.bottomMargin: 4
+                    height: 2
+                    radius: 1
+                    color: UI.Style.accent
+                }
+                MouseArea {
+                    anchors.fill: parent
+                    cursorShape: Qt.PointingHandCursor
+                    onClicked: ribbon.current = tab.modelData.id
                 }
             }
-        }
-
-        TabUnderline {
-            tab: tabs.activeTab
-            rowX: tabs.x
-            y: tabs.y + 36 - 4 - height
-            height: 2
         }
     }
 

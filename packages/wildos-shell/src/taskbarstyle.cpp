@@ -5,11 +5,8 @@
 #include <KConfigGroup>
 #include <KSharedConfig>
 
-#include <QCoreApplication>
 #include <QEasingCurve>
-#include <QMouseEvent>
 #include <QQuickWindow>
-#include <QTimer>
 
 #include <algorithm>
 #include <cmath>
@@ -50,10 +47,6 @@ TaskbarStyle::TaskbarStyle(QObject *parent)
     connect(&m_motion, &QVariantAnimation::valueChanged, this, [this](const QVariant &value) {
         setHeight(value.toReal());
     });
-
-    connect(this, &TaskbarStyle::heightChanged, this, &TaskbarStyle::measuresChanged);
-    connect(this, &TaskbarStyle::floatingChanged, this, &TaskbarStyle::measuresChanged);
-    connect(this, &TaskbarStyle::edgeChanged, this, &TaskbarStyle::measuresChanged);
 
     connect(m_watcher.data(), &KConfigWatcher::configChanged, this, [this](const KConfigGroup &group) {
         if (group.name() == QLatin1String("Taskbar")) {
@@ -149,44 +142,6 @@ void TaskbarStyle::read()
         setHeight(m_size);
     }
     updateShown();
-}
-
-int TaskbarStyle::pillHeight() const
-{
-    return qRound(m_floating ? 62 * scale() : m_height);
-}
-
-int TaskbarStyle::pillRadius() const
-{
-    return spaced() ? qRound(20 * scale()) : 0;
-}
-
-int TaskbarStyle::pillGap() const
-{
-    return spaced() ? qRound(8 * scale()) : 0;
-}
-
-int TaskbarStyle::buttonGap() const
-{
-    return qRound(5 * scale());
-}
-
-int TaskbarStyle::trayCell() const
-{
-    return qRound(34 * scale());
-}
-
-int TaskbarStyle::trayHighlight() const
-{
-    return qRound(32 * scale());
-}
-
-void TaskbarStyle::setWidgetSpacing(int spacing)
-{
-    if (spacing >= 0 && spacing != m_widgetSpacing) {
-        m_widgetSpacing = spacing;
-        Q_EMIT measuresChanged();
-    }
 }
 
 void TaskbarStyle::setHeight(qreal height)
@@ -326,35 +281,6 @@ QPointF TaskbarStyle::popupPosition(QQuickItem *item, qreal width, qreal height,
         return QPointF(along(localX, width, -scene.x(), windowWidth), windowHeight - scene.y() + gap);
     }
     return QPointF(along(localX, width, -scene.x(), windowWidth), -scene.y() - gap - height);
-}
-
-void TaskbarStyle::passClick(QQuickItem *over, qreal x, qreal y, int button, int modifiers) const
-{
-    if (!over || !over->window()) {
-        return;
-    }
-    const QPointer<QQuickItem> item(over);
-    const QPointer<QQuickWindow> window(over->window());
-    const QPointF at = over->mapToScene(QPointF(x, y));
-    // After the click that brought it here has been dealt with.
-    QTimer::singleShot(0, over, [=] {
-        if (!item || !window) {
-            return;
-        }
-        const auto which = Qt::MouseButton(button);
-        const auto keys = Qt::KeyboardModifiers(modifiers);
-        const QPointF global = window->mapToGlobal(at);
-        item->setEnabled(false);
-        QMouseEvent press(QEvent::MouseButtonPress, at, global, which, which, keys);
-        QCoreApplication::sendEvent(window, &press);
-        if (window) {
-            QMouseEvent release(QEvent::MouseButtonRelease, at, global, which, Qt::NoButton, keys);
-            QCoreApplication::sendEvent(window, &release);
-        }
-        if (item) {
-            item->setEnabled(true);
-        }
-    });
 }
 
 QString TaskbarStyle::sizeName(int size) const

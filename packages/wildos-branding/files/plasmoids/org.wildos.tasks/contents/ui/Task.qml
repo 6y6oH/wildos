@@ -16,7 +16,6 @@
 pragma ComponentBehavior: Bound
 
 import QtQuick
-import QtQuick.Effects
 import WildOS.UI as UI
 
 import org.kde.plasma.plasmoid
@@ -49,8 +48,8 @@ Item {
     property var lastIcon: null
     // Down the rail on the left or right, where the button narrows along
     // its height instead.
-    width: Style.vertical ? Style.across : tasksRoot.buttonWidth
-    height: Style.vertical ? tasksRoot.buttonWidth : Style.across
+    width: Style.vertical ? Style.button : tasksRoot.buttonWidth
+    height: Style.vertical ? tasksRoot.buttonWidth : Style.button
 
     activeFocusOnTab: !orphaned
 
@@ -256,13 +255,10 @@ Item {
         interval: 250
         onTriggered: {
             if (task.isWindow) {
-                task.tasksModel.requestPublishDelegateGeometry(task.modelIndex(), task.backend.globalRect(Style.spaced ? shape : task), task);
+                task.tasksModel.requestPublishDelegateGeometry(task.modelIndex(), task.backend.globalRect(task), task);
             }
         }
     }
-
-    // What windows open out of and minimise into.
-    readonly property Item shape: fill
 
     // The press dip from the LaunchStates keyframes, run on the press itself
     // so it never waits on the app or the model: down to 0.86 and back to
@@ -285,9 +281,11 @@ Item {
         NumberAnimation { target: icon; property: "scale"; to: 1; duration: Style.dipUp; easing: UI.Style.easeOut }
     }
 
-    Highlight {
+    Rectangle {
         id: fill
-        alone: task.tasksRoot.barAlone
+        anchors.fill: parent
+        anchors.margins: Style.highlightInset
+        radius: Style.highlightRadius
         color: task.pressed ? Style.pressed
              : task.hovered || task.menuOpen || task.dropTarget ? (task.isActive ? Style.focusedHover : Style.hover)
              : task.demandsAttention ? Style.attention
@@ -300,9 +298,11 @@ Item {
 
     // The starting glow: a faint fill behind the icon that comes and goes
     // in step with the line's stretch.
-    Highlight {
+    Rectangle {
         id: glow
-        alone: task.tasksRoot.barAlone
+        anchors.fill: parent
+        anchors.margins: Style.highlightInset
+        radius: Style.highlightRadius
         color: Style.startingGlow
         opacity: 0
         visible: task.starting && !task.reducedMotion
@@ -329,106 +329,11 @@ Item {
 
     readonly property bool dropTarget: tasksRoot.dropHovered === task
 
-    // A sheet of its own for the icon, so a badge's gap can be cut out of it
-    // while the icon moves underneath.
-    Item {
-        id: plate
-        anchors.fill: parent
-
-        TaskIcon {
-            id: icon
-            button: task
-            source: task.model.decoration
-            onSourceChanged: if (source) task.lastIcon = source
-        }
-    }
-
-    // Badges hang on the middle of the icon's box, which is the same for
-    // every app whatever shape its artwork is, and land on whole screen
-    // pixels as the icon does. A narrow button on a full bar, and the line
-    // under or beside the icon, push them inwards.
-    component BadgeSpot: QtObject {
-        required property real size
-        required property real dx
-        required property real dy
-        // A longer count grows to the right from where a circle would start.
-        required property real length
-        readonly property real over: 1.5 * Style.s
-        readonly property real right: Style.vertical && !Style.leftEdge
-            ? Math.min(task.width + over, task.width - Style.markBottom - Style.markHeight - 1) : task.width + over
-        readonly property real bottom: Style.vertical
-            ? task.height + over : task.height - Style.markBottom - Style.markHeight - 1
-        readonly property real x: snap(Math.min(icon.x + icon.box / 2 + dx * Style.s - size / 2, right - length), icon.origin.x)
-        readonly property real y: snap(Math.max(-over, Math.min(icon.y + icon.box / 2 + dy * Style.s - size / 2, bottom - size)), icon.origin.y)
-
-        // A half goes down: the box is an odd number of pixels, so its
-        // middle is half a pixel past the button's.
-        function snap(value: real, origin: real): real {
-            return Math.ceil((origin + value) * icon.dpr - 0.51) / icon.dpr - origin;
-        }
-    }
-
-    // The icon with a gap cut out around each badge, so the bar or the
-    // highlight shows through whatever its colour. Taken from exactly the
-    // icon's box, pixel for pixel, so nothing in it is softened. Drawing
-    // without a graphics driver has no effects, and the icon stays whole.
-    readonly property bool notched: (countBadge.visible || audioBadge.visible) && GraphicsInfo.api !== GraphicsInfo.Software
-
-    component Notch: Rectangle {
-        required property Item badge
-        readonly property real gap: 1.5 * Style.s
-        visible: badge.visible
-        x: badge.x - icon.x - gap
-        y: badge.y - icon.y - gap
-        width: badge.width + 2 * gap
-        height: badge.height + 2 * gap
-        radius: height / 2
-        antialiasing: true
-    }
-
-    // Made when a badge turns up: switched on later instead, the cut never
-    // takes.
-    Loader {
-        x: icon.x
-        y: icon.y
-        width: icon.box
-        height: icon.box
-        active: task.notched
-        sourceComponent: Item {
-            readonly property size pixels: Qt.size(Math.round(icon.box * icon.dpr), Math.round(icon.box * icon.dpr))
-
-            ShaderEffectSource {
-                id: iconSheet
-                anchors.fill: parent
-                visible: false
-                sourceItem: plate
-                hideSource: true
-                sourceRect: Qt.rect(icon.x, icon.y, icon.box, icon.box)
-                textureSize: parent.pixels
-            }
-
-            Item {
-                id: notches
-                anchors.fill: parent
-                visible: false
-                layer.enabled: true
-                layer.textureSize: parent.pixels
-
-                Notch { badge: countBadge }
-                Notch { badge: audioBadge }
-            }
-
-            MultiEffect {
-                anchors.fill: parent
-                source: iconSheet
-                autoPaddingEnabled: false
-                maskEnabled: true
-                maskInverted: true
-                maskSource: notches
-                maskThresholdMin: 0.5
-                maskSpreadAtMin: 1.0
-            }
-        }
+    TaskIcon {
+        id: icon
+        button: task
+        source: task.model.decoration
+        onSourceChanged: if (source) task.lastIcon = source
     }
 
     // The line under the icon. Starting: a pale accent, stretching from 6 to
@@ -516,27 +421,18 @@ Item {
         }
     }
 
-    // An app's unread count, at the top right of its icon.
+    // An app's unread count, in a small pill at the top right corner.
     Rectangle {
         id: countBadge
         visible: task.smartLauncher !== null && task.smartLauncher.countVisible && task.smartLauncher.count > 0
-        readonly property int digits: countText.text.length
-        // The sizes grow with the text when Settings makes that larger.
-        readonly property real grow: Math.max(1, Style.textScale) * Style.s
-        x: countSpot.x
-        y: countSpot.y
-        height: Math.round(16 * grow)
-        width: digits > 2 ? Math.round(23 * grow) : digits > 1 ? Math.max(height, Math.round(17 * grow)) : height
+        anchors.right: parent.right
+        anchors.top: parent.top
+        anchors.topMargin: 1
+        anchors.rightMargin: 1
+        height: Math.max(Math.round(16 * Style.s), countText.implicitHeight + 2)
+        width: Math.max(height, countText.implicitWidth + 8)
         radius: height / 2
         color: Style.accent
-
-        BadgeSpot {
-            id: countSpot
-            size: countBadge.height
-            length: countBadge.width
-            dx: 12
-            dy: -11
-        }
 
         Text {
             id: countText
@@ -548,23 +444,21 @@ Item {
             text: !task.smartLauncher ? "" : task.smartLauncher.count > 99 ? "99+" : String(task.smartLauncher.count)
             color: Style.textOnAccent
             font.family: Style.fontFamily
-            // 99+ is drawn at 9.5 px, which only a size in points can say.
-            readonly property real size: (countBadge.digits > 2 ? 9.5 : 10) * Style.s * Style.textScale
-            font.letterSpacing: Style.tracking(size) - (countBadge.digits > 2 ? 0.3 * Style.s : 0)
-            font.pointSize: size * 72 / (Screen.logicalPixelDensity * 25.4)
+            font.letterSpacing: Style.tracking(Style.px(10 * Style.s))
+            font.pixelSize: Style.px(10 * Style.s)
             font.weight: UI.Style.weightSemiBold
 
             TextMetrics {
                 id: countDrawn
                 font.family: countText.font.family
                 font.weight: countText.font.weight
-                font.pointSize: countText.font.pointSize * 16
+                font.pixelSize: countText.font.pixelSize * 16
                 text: countText.text
             }
         }
     }
 
-    // Sound: a speaker at the bottom right of the icon of an app playing sound,
+    // Sound: a speaker at the bottom right corner of an app playing sound,
     // crossed out when it is muted. Clicking it mutes or unmutes the app.
     property var audioStreams: []
     readonly property bool hasAudioStream: audioStreams.length > 0
@@ -637,9 +531,11 @@ Item {
     Rectangle {
         id: audioBadge
         visible: task.playingAudio || task.muted
-        x: audioSpot.x
-        y: audioSpot.y
-        width: Math.round(16 * Style.s)
+        anchors.right: parent.right
+        anchors.bottom: parent.bottom
+        anchors.rightMargin: 1
+        anchors.bottomMargin: 1
+        width: Math.round(18 * Style.s)
         height: width
         radius: width / 2
         color: audioMouse.containsMouse ? Style.badgeHover : Style.badge
@@ -651,19 +547,11 @@ Item {
         Accessible.name: task.muted ? qsTr("Unmute %1").arg(task.model.display || "") : qsTr("Mute %1").arg(task.model.display || "")
         Accessible.onPressAction: task.toggleMuted()
 
-        BadgeSpot {
-            id: audioSpot
-            size: audioBadge.width
-            length: audioBadge.width
-            dx: 12
-            dy: 10
-        }
-
         Glyph {
             anchors.centerIn: parent
-            width: Math.round(11 * Style.s)
+            width: Math.round(12 * Style.s)
             height: width
-            strokeWidth: 2.4
+            strokeWidth: 2.2
             path: task.muted ? "M4 9.5h4l5-4v13l-5-4H4zM16 9.5l5 5M21 9.5l-5 5"
                              : "M4 9.5h4l5-4v13l-5-4H4zM16.5 9a4.5 4.5 0 0 1 0 6"
         }
@@ -671,7 +559,7 @@ Item {
         MouseArea {
             id: audioMouse
             anchors.fill: parent
-            anchors.margins: -Math.ceil(3 * Style.s)
+            anchors.margins: -2
             hoverEnabled: true
             onPressed: audioTip.hideImmediately()
             onClicked: task.toggleMuted()

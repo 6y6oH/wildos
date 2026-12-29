@@ -24491,10 +24491,6 @@
             <source>Never</source>
             <translation>Soha</translation>
         </message>
-        <message>
-            <source>Installed since the last restart</source>
-            <translation>A legutóbbi újraindítás óta telepítve</translation>
-        </message>
     </context>
     <context>
         <name>Updates</name>

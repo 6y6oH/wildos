@@ -48,11 +48,11 @@ Item {
     // The height the bar is drawn at (Settings > Personalisation > Taskbar >
     // Size: 40, 52 or 64 px docked, or 40 to 104 by dragging its edge), live
     // while it moves to a new size or its edge is dragged. Floating pills keep their 62 to 52 proportion and
-    // their 14 px gap; their corners and the space inside them follow the
-    // size too (TaskbarStyle).
-    readonly property int pillHeight: WildOS.TaskbarStyle.pillHeight
+    // their 14 px gap.
+    readonly property real barHeight: WildOS.TaskbarStyle.height
+    readonly property int pillHeight: docked ? Math.round(barHeight) : Math.round(barHeight * 62 / 52)
     readonly property int wantedThickness: docked ? pillHeight : pillHeight + 14
-    readonly property int pillRadius: WildOS.TaskbarStyle.pillRadius
+    readonly property int pillRadius: docked ? 0 : 20
     // The pills' band keeps to the screen edge the taskbar sits on, with
     // the floating 14 px gap between, so for the moment the panel is still
     // catching up with a new size the bar stays put on that edge.
@@ -203,7 +203,6 @@ Item {
         }
     }
     onPillRectsChanged: publishPills()
-    onPillRadiusChanged: publishPills()
     onScreenNameChanged: publishPills()
     onKindKnownChanged: publishPills()
 
@@ -287,65 +286,6 @@ Item {
         }
     }
 
-    // A widget's own button, which knows where its highlight is (barHighlight,
-    // or barBefore and barAfter for a row of them) and how many it has.
-    function barItem(child: var): var {
-        const applet = child.applet;
-        return [applet?.compactRepresentationItem, applet?.fullRepresentationItem, applet]
-            .find(i => i && (i.barHighlight !== undefined || i.barBefore !== undefined)) ?? null;
-    }
-
-    // The room a widget has inside it before its first highlight and after
-    // its last, along the bar. Less than nothing when they reach past it.
-    function barRoom(child: var, v: bool): var {
-        const item = barItem(child);
-        const light = item?.barHighlight ?? null;
-        if (light) {
-            const at = light.mapToItem(child, light.reach, light.reach);
-            const from = v ? at.y : at.x;
-            const length = (v ? light.height : light.width) - 2 * light.reach;
-            return { before: from, after: (v ? child.height : child.width) - from - length };
-        }
-        return { before: item?.barBefore ?? 0, after: item?.barAfter ?? 0 };
-    }
-
-    // Pills reach past their widgets by the gap inside them, so a spacer
-    // between two of them has to be wide enough for both ends and 8 px of
-    // wallpaper, or on a full or large bar the pills run into each other.
-    property var pillSpacers: []
-    Instantiator {
-        model: root.pillSpacers
-        delegate: QtObject {
-            id: room
-            required property var modelData
-            readonly property int least: 2 * WildOS.TaskbarStyle.pillGap + 8 - 2 * WildOS.TaskbarStyle.widgetSpacing
-            readonly property int wide: Math.max(least, modelData?.applet?.plasmoid?.configuration?.length ?? 0)
-            readonly property bool fixed: modelData?.applet?.plasmoid?.configuration?.expanding === false
-            readonly property string side: root.verticalPanel ? "Height" : "Width"
-            readonly property Binding minimum: Binding {
-                delayed: true
-                target: room.modelData
-                property: "Layout.minimum" + room.side
-                value: room.least
-                when: WildOS.TaskbarStyle.spaced
-            }
-            readonly property Binding preferred: Binding {
-                delayed: true
-                target: room.modelData
-                property: "Layout.preferred" + room.side
-                value: room.wide
-                when: WildOS.TaskbarStyle.spaced && room.fixed
-            }
-            readonly property Binding maximum: Binding {
-                delayed: true
-                target: room.modelData
-                property: "Layout.maximum" + room.side
-                value: room.wide
-                when: WildOS.TaskbarStyle.spaced && room.fixed
-            }
-        }
-    }
-
     function updatePills() {
         updateKind();
         const layout = containment?.layoutManager?.layout;
@@ -365,13 +305,6 @@ Item {
                 child.heightChanged.connect(pillTimer.restart);
                 child.visibleChanged.connect(pillTimer.restart);
             }
-            const item = barItem(child);
-            if (item && watched.indexOf(item) < 0) {
-                watched.push(item);
-                item.barBeforeChanged?.connect(pillTimer.restart);
-                item.barAfterChanged?.connect(pillTimer.restart);
-                item.barButtonsChanged?.connect(pillTimer.restart);
-            }
         }
         updateStartCorner(layout);
         if (docked) {
@@ -380,8 +313,6 @@ Item {
         }
         const runs = [];
         let run = null;
-        const spacers = [];
-        let between = null;
         // Along the bar: x when it lies along the bottom or top, y upright.
         const v = verticalPanel;
         const children = Array.from(layout.children).filter(c => c.visible && (v ? c.height : c.width) > 0).sort((a, b) => v ? a.y - b.y : a.x - b.x);
@@ -389,44 +320,27 @@ Item {
             const plugin = child.applet?.plasmoid?.pluginName;
             if (!child.applet || plugin === "org.kde.plasma.panelspacer") {
                 run = null;
-                between = child.applet && runs.length > 0 ? child : null;
                 continue;
-            }
-            if (between) {
-                spacers.push(between);
-                between = null;
             }
             const p = child.mapToItem(root, 0, 0);
             const start = v ? p.y : p.x;
             const end = start + (v ? child.height : child.width);
             if (!run) {
-                run = { left: start, right: end, first: plugin, children: [] };
+                run = { left: start, right: end, first: plugin };
                 runs.push(run);
             } else {
                 run.right = end;
             }
-            run.children.push(child);
         }
-        if (spacers.length !== pillSpacers.length || spacers.some((c, i) => c !== pillSpacers[i])) {
-            pillSpacers = spacers;
-        }
-        // A button with a pill to itself lights the whole pill.
-        for (const r of runs) {
-            const buttons = r.children.map(c => barItem(c)).map(i => i ? i.barButtons ?? 1 : 0);
-            const single = WildOS.TaskbarStyle.spaced && r.children.length === 1 && buttons[0] === 1;
-            for (const c of r.children) {
-                const item = barItem(c);
-                if (item?.barAlone !== undefined) {
-                    item.barAlone = single;
-                }
-            }
-        }
-        // The same gap from each end of a pill to the highlight nearest
-        // it as above and below, whatever space the widget there has.
-        const inside = WildOS.TaskbarStyle.pillGap;
-        pillRects = runs.map(r => {
-            const left = Math.round(r.left + barRoom(r.children[0], v).before - inside);
-            const right = Math.round(r.right - barRoom(r.children[r.children.length - 1], v).after + inside);
+        // The status pill at the right end has 6 px inside its left edge and
+        // 8 px inside its right; the apps pill 9 px each side. Windows mode's
+        // item at the left end mirrors the status pill: it carries its own
+        // 13 px and its pill starts 5 px in, 8 px before its button.
+        pillRects = runs.map((r, i) => {
+            const last = runs.length > 1 && i === runs.length - 1;
+            const winmode = i === 0 && runs.length > 2 && r.first === "org.wildos.winmode";
+            const left = Math.round(r.left - (last ? 6 : winmode ? -5 : 9));
+            const right = Math.round(r.right + (last ? 8 : winmode ? 6 : 9));
             return v ? Qt.rect(pillLeft, left, pillHeight, right - left) : Qt.rect(left, pillTop, right - left, pillHeight);
         });
     }
@@ -498,15 +412,6 @@ Item {
         onTriggered: root.reportCrowding()
     }
     onWidthChanged: pillTimer.restart()
-    Binding {
-        target: WildOS.TaskbarStyle
-        property: "widgetSpacing"
-        value: Kirigami.Units.smallSpacing
-    }
-    Connections {
-        target: WildOS.TaskbarStyle
-        function onMeasuresChanged() { pillTimer.restart(); }
-    }
     // The containment fills in its layout after it is handed to this view,
     // and the layout is reached through a plain script object that sends no
     // change signal, so keep looking until it has widgets to draw around.
@@ -1147,8 +1052,6 @@ Item {
         // Where in the strip it was pressed, so the edge keeps that distance
         // to the pointer rather than jumping to it.
         property real grabOffset: 0
-        property point grabbedAt: Qt.point(0, 0)
-        property bool moved: false
         // From the pointer to the screen edge the bar sits on, in the
         // docked bar's px: the panel is anchored to that edge, so this
         // holds while the panel itself grows and shrinks under the drag.
@@ -1159,27 +1062,15 @@ Item {
             return root.docked ? reach : (reach - 14) * 52 / 62;
         }
         onPressed: mouse => {
-            grabbedAt = Qt.point(mouse.x, mouse.y);
-            moved = false;
             grabOffset = WildOS.TaskbarStyle.height - heightAt(mouse.x, mouse.y);
             WildOS.TaskbarStyle.startDrag();
         }
         onPositionChanged: mouse => {
-            if (Math.abs(mouse.x - grabbedAt.x) + Math.abs(mouse.y - grabbedAt.y) >= 4) {
-                moved = true;
-            }
-            if (pressed && (moved || !WildOS.TaskbarStyle.spaced)) {
+            if (pressed) {
                 WildOS.TaskbarStyle.dragTo(heightAt(mouse.x, mouse.y) + grabOffset);
             }
         }
-        // The strip lies over the top of the floating pills, where a plain
-        // click is meant for the button underneath.
-        onReleased: mouse => {
-            WildOS.TaskbarStyle.endDrag();
-            if (!moved && WildOS.TaskbarStyle.spaced) {
-                WildOS.TaskbarStyle.passClick(edgeDrag, mouse.x, mouse.y, mouse.button, mouse.modifiers);
-            }
-        }
+        onReleased: WildOS.TaskbarStyle.endDrag()
         onCanceled: WildOS.TaskbarStyle.endDrag()
 
         Rectangle {

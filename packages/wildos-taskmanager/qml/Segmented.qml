@@ -28,20 +28,11 @@ Rectangle {
         targetRadius: control.radius
     }
 
-    UI.SegmentFill {
-        id: fill
-        parts: segments
-        index: control.currentIndex
-        radius: height / 2
-        color: UI.Style.tone(0.14)
-    }
-
     Row {
         id: row
         anchors.centerIn: parent
 
         Repeater {
-            id: segments
             model: control.options
 
             T.AbstractButton {
@@ -56,7 +47,6 @@ Rectangle {
                 Accessible.role: Accessible.PageTab
                 Accessible.name: modelData
                 Accessible.selected: chosen
-                onPressedChanged: fill.under = pressed ? option : null
                 onClicked: control.activated(index)
 
                 background: Rectangle {
@@ -68,7 +58,7 @@ Rectangle {
                         enabled: option.hovered
                         ColorAnimation { duration: UI.Style.hoverDuration }
                     }
-                    color: fill.spot !== option && option.hovered ? UI.Style.surfaceRaised : Qt.alpha(UI.Style.surfaceRaised, 0)
+                    color: option.chosen ? UI.Style.tone(0.14) : option.down ? UI.Style.surfacePressed : option.hovered ? UI.Style.surfaceRaised : Qt.alpha(UI.Style.surfaceRaised, 0)
                 }
 
                 contentItem: UI.Label {

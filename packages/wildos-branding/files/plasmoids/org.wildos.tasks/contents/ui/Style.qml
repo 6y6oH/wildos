@@ -38,10 +38,10 @@ QtObject {
     readonly property color startingMark: UI.Style.accentText
     readonly property color startingGlow: UI.Style.tone(0.07)
     readonly property color attention: Qt.rgba(UI.Style.warning.r, UI.Style.warning.g, UI.Style.warning.b, 0.22)
-    // The speaker badge is a solid disc, lighter than the bar in dark mode
-    // so it stands out from it.
-    readonly property color badge: UI.Style.contrast ? UI.Style.windowOpaque : UI.Style.dark ? "#41444f" : "#ffffff"
-    readonly property color badgeHover: Qt.tint(badge, UI.Style.surfacePressed)
+    // The speaker badge is a solid disc, so the icon under it never shows
+    // through.
+    readonly property color badge: UI.Style.windowOpaque
+    readonly property color badgeHover: Qt.tint(UI.Style.windowOpaque, UI.Style.surfacePressed)
     readonly property color badgeBorder: UI.Style.borderControl
     readonly property color progressTrack: UI.Style.tone(0.22)
 
@@ -60,14 +60,7 @@ QtObject {
     readonly property bool vertical: WildOS.TaskbarStyle.vertical
     readonly property bool leftEdge: WildOS.TaskbarStyle.edge === "left"
     readonly property bool topEdge: WildOS.TaskbarStyle.edge === "top"
-    // Floating, a button is as long as its highlight, a square as tall as
-    // every other on the bar, and as deep as the pill, so a click above or
-    // below the highlight counts too (TaskbarStyle has the measurements).
-    readonly property bool spaced: WildOS.TaskbarStyle.spaced
-    readonly property int button: spaced ? WildOS.TaskbarStyle.highlightHeight : Math.round(48 * s)
-    readonly property int across: spaced ? WildOS.TaskbarStyle.pillHeight : button
-    // Kept before the first button, where the panel leaves too little.
-    readonly property int lead: WildOS.TaskbarStyle.buttonLead
+    readonly property int button: Math.round(48 * s)
     // With more apps open than the taskbar has room for, the buttons
     // narrow to this before anything is pushed off the bar: the 21 px icon
     // with a little shading either side.
@@ -76,17 +69,16 @@ QtObject {
     // The shading behind an active, hovered or pressed button sits 4 px in
     // from the button, a 40 px square with 8 px corners, so it keeps clear
     // of the top and bottom of the 52 px bar.
-    readonly property int insetAlong: spaced ? 0 : Math.round(4 * s)
-    readonly property int insetAcross: spaced ? WildOS.TaskbarStyle.pillGap : Math.round(4 * s)
-    readonly property int highlightRadius: spaced ? WildOS.TaskbarStyle.highlightRadius : Math.round(8 * s)
+    readonly property int highlightInset: Math.round(4 * s)
+    readonly property int highlightRadius: Math.round(8 * s)
     readonly property int icon: Math.round(21 * s)
-    readonly property int gap: spaced ? WildOS.TaskbarStyle.buttonGap : Math.round(4 * s)
+    readonly property int gap: Math.round(4 * s)
     readonly property int markWidth: Math.round(6 * s)
     readonly property int markFocusedWidth: Math.round(18 * s)
     readonly property int startingWidth: Math.round(22 * s)
     readonly property int startingCycle: 1600
     readonly property int markHeight: 3
-    readonly property int markBottom: spaced ? WildOS.TaskbarStyle.pillGap + Math.round(3 * s) : Math.round(2 * s)
+    readonly property int markBottom: Math.round(2 * s)
     readonly property color mark: UI.Style.tone(0.7)
 
     // The press dip: down to 0.86 and back to full size.

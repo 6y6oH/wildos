@@ -15,9 +15,6 @@ PlasmoidItem {
     id: root
 
     Plasmoid.backgroundHints: PlasmaCore.Types.NoBackground
-    // On the floating bar it fills its pill's height, so a click above or
-    // below the highlight counts too.
-    Plasmoid.constraintHints: WildOS.TaskbarStyle.spaced ? Plasmoid.CanFillArea : Plasmoid.NoHint
     readonly property string look: WildOS.TaskbarStyle.search ?? "off"
     // The rail at the left or right has no room for the box.
     readonly property bool box: look === "box" && !WildOS.TaskbarStyle.vertical
@@ -30,12 +27,7 @@ PlasmoidItem {
     // The taskbar's size: 1 at Standard, everything here in proportion.
     readonly property real s: WildOS.TaskbarStyle.scale
 
-    // Floating, its highlight is as tall as every other, and square as an
-    // icon.
-    readonly property bool spaced: WildOS.TaskbarStyle.spaced
-    readonly property int highlightWidth: box ? Math.round(194 * s) : WildOS.TaskbarStyle.highlightHeight
-    readonly property int itemWidth: spaced ? highlightWidth + WildOS.TaskbarStyle.buttonLead : Math.round((box ? 200 : 46) * s)
-    readonly property int itemHeight: spaced ? WildOS.TaskbarStyle.highlightHeight + WildOS.TaskbarStyle.buttonLead : Math.round(46 * s)
+    readonly property int itemWidth: Math.round((box ? 200 : 46) * s)
 
     Layout.minimumWidth: itemWidth
     Layout.maximumWidth: itemWidth
@@ -49,11 +41,8 @@ PlasmoidItem {
 
         Layout.minimumWidth: root.itemWidth
         Layout.preferredWidth: root.itemWidth
-        Layout.minimumHeight: root.itemHeight
-        Layout.preferredHeight: root.itemHeight
-
-        property alias barHighlight: highlight
-        property bool barAlone: false
+        Layout.minimumHeight: Math.round(46 * root.s)
+        Layout.preferredHeight: Math.round(46 * root.s)
 
         // Start on the same taskbar answers (StartButton). It is told of
         // the press as well, as that already closes it when it is open.
@@ -141,39 +130,26 @@ PlasmoidItem {
             }
         }
 
-        // The button without the space it keeps in front, so its middle is the
-        // highlight's.
-        Item {
-            id: cell
-            x: WildOS.TaskbarStyle.vertical ? 0 : WildOS.TaskbarStyle.buttonLead
-            y: WildOS.TaskbarStyle.vertical ? WildOS.TaskbarStyle.buttonLead : 0
-            width: parent.width - x
-            height: parent.height - y
+        Rectangle {
+            anchors.centerIn: parent
+            width: root.box ? parent.width - Math.round(6 * root.s) : Math.round(40 * root.s)
+            height: Math.round((root.box ? 36 : 40) * root.s)
+            radius: root.box ? height / 2 : 8 * root.s
+            border.width: root.box ? 1 : 0
+            border.color: UI.Style.borderControl
+            // Fades in on hover and clears at once, so moving along a list
+            // never lights two items. It comes before the colour so it sees
+            // the change in hover first.
+            Behavior on color {
+                enabled: button.containsMouse
+                ColorAnimation { duration: UI.Style.hoverDuration }
+            }
+            color: button.pressed ? UI.Style.surfacePressed : button.containsMouse ? UI.Style.surfaceHover : root.box ? UI.Style.layer(0.05, false, 0.04) : UI.Style.surfaceHoverClear
 
-            WildOS.BarHighlight {
-                id: highlight
-                alone: button.barAlone
-                along: root.highlightWidth
-                dockedAlong: root.box ? cell.width - Math.round(6 * root.s) : Math.round(40 * root.s)
-                dockedAcross: Math.round((root.box ? 36 : 40) * root.s)
-                dockedRadius: root.box ? dockedAcross / 2 : 8 * root.s
-                border.width: root.box ? 1 : 0
-                border.color: UI.Style.borderControl
-                // Fades in on hover and clears at once, so moving along a list
-                // never lights two items. It comes before the colour so it sees
-                // the change in hover first.
-                Behavior on color {
-                    enabled: button.containsMouse
-                    ColorAnimation { duration: UI.Style.hoverDuration }
-                }
-                color: button.pressed ? UI.Style.surfacePressed : button.containsMouse ? UI.Style.surfaceHover : root.box ? UI.Style.layer(0.05, false, 0.04) : UI.Style.surfaceHoverClear
-
-                // Clicking never focuses the button, so this only shows when
-                // the keyboard reached it.
-                UI.FocusRing {
-                    visible: button.activeFocus
-                    targetRadius: highlight.spaced ? highlight.radius : UI.Style.radiusSm
-                }
+            // Clicking never focuses the button, so this only shows when
+            // the keyboard reached it.
+            UI.FocusRing {
+                visible: button.activeFocus
             }
         }
 
@@ -194,7 +170,7 @@ PlasmoidItem {
         UI.Icon {
             id: glyph
             anchors.verticalCenter: parent.verticalCenter
-            x: cell.x + (root.box ? Math.round(16 * root.s) : Math.round((cell.width - width) / 2))
+            x: root.box ? Math.round(16 * root.s) : Math.round((parent.width - width) / 2)
             name: "search"
             size: Math.round((root.box ? 16 : 22) * root.s)
             color: root.box ? UI.Style.inkMuted : UI.Style.ink

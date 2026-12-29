@@ -31,9 +31,14 @@ T.AbstractButton {
         }
         color: item.down ? UI.Style.surfacePressed : item.hovered ? UI.Style.surfaceHover : item.current ? UI.Style.surfaceSelected : UI.Style.surfaceHoverClear
 
-        UI.SelectionPill {
+        Rectangle {
+            visible: item.current
+            x: 0
             anchors.verticalCenter: parent.verticalCenter
-            current: item.current
+            width: 3
+            height: 16
+            radius: 2
+            color: UI.Style.accent
         }
 
         UI.FocusRing {

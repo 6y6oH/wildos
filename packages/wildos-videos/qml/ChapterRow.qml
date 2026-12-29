@@ -31,9 +31,14 @@ Rectangle {
 
     // Windows' list selection mark, so the chapter playing stands out
     // without reading the weight of its title.
-    UI.SelectionPill {
+    Rectangle {
+        visible: row.current
+        anchors.left: parent.left
         anchors.verticalCenter: parent.verticalCenter
-        current: row.current
+        width: 3
+        height: 16
+        radius: 1.5
+        color: UI.Style.accent
     }
 
     UI.FocusRing {

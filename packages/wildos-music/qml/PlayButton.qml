@@ -13,7 +13,6 @@ T.Button {
     implicitWidth: side
     implicitHeight: side
     padding: 0
-    transform: UI.Press { pressed: control.pressed }
     focusPolicy: Qt.TabFocus
     hoverEnabled: true
     opacity: enabled ? 1 : 0.5
@@ -26,11 +25,9 @@ T.Button {
         color: MusicStyle.playDisc
         border.width: UI.Style.dark ? 0 : 1
         border.color: UI.Style.borderSubtle
-        scale: lift.value
-        UI.Spring {
-            id: lift
-            motion: UI.Style.springKnob
-            to: control.hovered && !UI.Style.reducedMotion ? 1.05 : 1
+        scale: control.down ? 0.94 : control.hovered ? 1.05 : 1
+        Behavior on scale {
+            NumberAnimation { duration: UI.Style.motionFast }
         }
 
         UI.FocusRing {

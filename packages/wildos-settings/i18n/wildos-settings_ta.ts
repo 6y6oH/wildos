@@ -24507,10 +24507,6 @@
             <source>Never</source>
             <translation>ஒருபோதும் இல்லை</translation>
         </message>
-        <message>
-            <source>Installed since the last restart</source>
-            <translation>கடைசி மறுதொடக்கத்திற்குப் பிறகு நிறுவப்பட்டவை</translation>
-        </message>
     </context>
     <context>
         <name>Updates</name>

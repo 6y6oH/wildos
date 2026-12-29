@@ -24507,10 +24507,6 @@
             <source>Never</source>
             <translation>কখনও না</translation>
         </message>
-        <message>
-            <source>Installed since the last restart</source>
-            <translation>শেষ রিস্টার্টের পর থেকে ইনস্টল হয়েছে</translation>
-        </message>
     </context>
     <context>
         <name>Updates</name>

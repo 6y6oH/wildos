@@ -21,38 +21,23 @@ Item {
     // hover covered the pill's rounded end whenever both were lit.
     // All of it scales with the taskbar's size, 1 at Standard.
     readonly property real s: WildOS.TaskbarStyle.scale
-    readonly property bool spaced: WildOS.TaskbarStyle.spaced
-    readonly property int cell: spaced ? WildOS.TaskbarStyle.trayCell : Math.round(32 * s)
+    readonly property int cell: Math.round(32 * s)
     // The hover is 2 px shorter than the cell along the bar, so the arrow
     // lit while its popup is open and the icon next to it under the
     // pointer keep a gap between them instead of touching.
-    readonly property int hover: spaced ? WildOS.TaskbarStyle.trayHighlight : Math.round(30 * s)
-    readonly property int across: spaced ? WildOS.TaskbarStyle.highlightHeight : Math.round(40 * s)
-    // Floating, the divider keeps the room before the first icon, and the
-    // last one runs into the space the panel leaves, as the shield's does.
-    readonly property int lead: spaced ? 0 : Math.round((tray.overflowCount > 0 ? 4 : 7) * s)
-    readonly property int tuck: spaced ? Math.round(WildOS.TaskbarStyle.widgetSpacing / 2) : 0
-
-    // For the panel, which ends the pill a set gap from the outer highlights
-    // and lights the whole of it when there is only one.
-    readonly property int barButtons: (tray.overflowCount > 0 ? 1 : 0) + tray.inlineRows.length + (tray.mountedDrives.count > 0 ? 1 : 0) + (WildOS.KeepAwake.active ? 1 : 0)
-    property bool barAlone: false
-    readonly property int inset: Math.ceil(cell / 2) - Math.ceil(hover / 2)
-    readonly property real barBefore: lead + inset
-    readonly property real barAfter: cell - hover - inset - tuck
-    readonly property int reach: spaced && barAlone ? WildOS.TaskbarStyle.pillGap : 0
+    readonly property int hover: Math.round(30 * s)
+    readonly property int lead: Math.round((tray.overflowCount > 0 ? 4 : 7) * s)
     // On a rail down the left or right edge the icons stack in a column.
     // The lead above is for neighbours to the side, so here
     // every icon is simply the design's gap from the next, and half a gap
     // is kept at each end so the widgets above and below sit as far off.
     readonly property bool vertical: WildOS.TaskbarStyle.vertical
-    // Floating, the cells sit edge to edge as they do along the bottom.
-    readonly property int gap: spaced ? 0 : Math.round(0.26 * WildOS.TaskbarStyle.height)
+    readonly property int gap: Math.round(0.26 * WildOS.TaskbarStyle.height)
 
-    Layout.minimumWidth: vertical ? 0 : Math.max(0, row.implicitWidth + lead - tuck)
+    Layout.minimumWidth: vertical ? 0 : Math.max(0, row.implicitWidth + lead)
     Layout.preferredWidth: vertical ? -1 : Layout.minimumWidth
     Layout.maximumWidth: vertical ? Number.POSITIVE_INFINITY : Layout.minimumWidth
-    Layout.minimumHeight: vertical ? row.implicitHeight + gap - tuck : Math.round(44 * s)
+    Layout.minimumHeight: vertical ? row.implicitHeight + gap : Math.round(44 * s)
     Layout.preferredHeight: vertical ? Layout.minimumHeight : -1
     Layout.maximumHeight: vertical ? Layout.minimumHeight : Number.POSITIVE_INFINITY
 
@@ -83,7 +68,6 @@ Item {
         }
 
         TrayButton {
-            alone: slot.barAlone
             visible: row.tray.overflowCount > 0
             Layout.preferredWidth: slot.vertical ? -1 : slot.cell
             Layout.preferredHeight: slot.vertical ? slot.cell : -1
@@ -112,11 +96,8 @@ Item {
                 // and filling the column on a rail keeps it on the rail's.
                 Layout.fillWidth: slot.vertical
                 Layout.fillHeight: !slot.vertical
-                fillWidth: (slot.vertical ? slot.across : slot.hover) + 2 * slot.reach
-                fillHeight: (slot.vertical ? slot.hover : slot.across) + 2 * slot.reach
-                fillRadius: !slot.spaced ? 8 * iconSize / 16 : slot.reach > 0 ? WildOS.TaskbarStyle.pillRadius
-                    : Math.min(WildOS.TaskbarStyle.highlightRadius, slot.hover / 2)
-                ringRadius: slot.spaced ? fillRadius : 8
+                fillWidth: slot.vertical ? Math.round(40 * slot.s) : slot.hover
+                fillHeight: slot.vertical ? slot.hover : Math.round(40 * slot.s)
                 iconSize: Math.round(16 * slot.s)
             }
         }
@@ -124,7 +105,6 @@ Item {
         // A USB plug with a tick, Windows' "safely remove hardware" mark,
         // which the shared icon set does not have.
         TrayButton {
-            alone: slot.barAlone
             visible: row.tray.mountedDrives.count > 0
             Layout.preferredWidth: slot.vertical ? -1 : slot.cell
             Layout.preferredHeight: slot.vertical ? slot.cell : -1
@@ -138,7 +118,6 @@ Item {
 
         // The cup quick settings uses for its own Keep awake.
         TrayButton {
-            alone: slot.barAlone
             visible: WildOS.KeepAwake.active
             Layout.preferredWidth: slot.vertical ? -1 : slot.cell
             Layout.preferredHeight: slot.vertical ? slot.cell : -1

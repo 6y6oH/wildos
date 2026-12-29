@@ -246,7 +246,6 @@ UI.AppWindow {
                     x: sideFrame.width - width
                     width: 220
                     height: parent.height
-                    maximised: window.maximised
                     onNewNotebook: nameDialog.ask("")
                     onNotebookMenu: (name, row, x, y) => {
                         notebookMenu.notebook = name;

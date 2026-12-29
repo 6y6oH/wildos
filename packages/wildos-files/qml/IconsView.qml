@@ -192,11 +192,6 @@ FocusScope {
             Rectangle {
                 anchors.fill: parent
                 radius: tile.corner
-                // Fades in on hover and clears at once, as in the side list.
-                Behavior on color {
-                    enabled: tile.highlighted && !tile.selected
-                    ColorAnimation { duration: UI.Style.hoverDuration }
-                }
                 color: tile.selected ? UI.Style.accentSelected : tile.highlighted ? UI.Style.surfaceHover : "transparent"
                 border.width: tile.selected ? 1 : 0
                 border.color: UI.Style.accentBorderStrong

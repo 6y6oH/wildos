@@ -24507,10 +24507,6 @@
             <source>Never</source>
             <translation>Hindi kailanman</translation>
         </message>
-        <message>
-            <source>Installed since the last restart</source>
-            <translation>Na-install mula noong huling restart</translation>
-        </message>
     </context>
     <context>
         <name>Updates</name>

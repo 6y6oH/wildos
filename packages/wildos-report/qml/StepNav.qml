@@ -20,9 +20,6 @@ Rectangle {
         { title: qsTr("Send"), note: qsTr("Your choice how") }
     ]
 
-    // Its foot is the window's own bottom left corner.
-    property bool maximised: false
-    bottomLeftRadius: maximised ? 0 : UI.Style.windowRadius - 1
     color: Look.nav
 
     Rectangle {

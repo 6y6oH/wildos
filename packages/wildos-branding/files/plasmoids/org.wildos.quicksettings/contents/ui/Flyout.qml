@@ -4,6 +4,8 @@ import QtQuick
 import QtQuick.Layouts
 import QtQuick.Templates as T
 import org.kde.ksvg as KSvg
+import org.kde.plasma.core as PlasmaCore
+import org.kde.plasma.plasmoid
 import WildOS.UI as UI
 import org.wildos.shell as WildOS
 
@@ -87,7 +89,10 @@ FocusScope {
     }
     onContentHeightChanged: fitWindow()
     onContentWidthChanged: fitWindow()
-    Window.onWindowChanged: fitWindow()
+    Window.onWindowChanged: {
+        fitWindow();
+        nameWindow();
+    }
     onVisibleChanged: {
         if (visible) {
             fitWindow();
@@ -95,6 +100,68 @@ FocusScope {
     }
 
     focus: true
+
+    // KWin's wildos_springs effect finds the flyout by this name, moves it
+    // up from the taskbar and lets it be dragged back down. The last word is
+    // the side the taskbar is on. Not shown anywhere. Plasma's own slide
+    // would run as well, so it is off.
+    readonly property string springName: "Wild OS quick settings"
+    readonly property string springSide: {
+        switch (Plasmoid.location) {
+        case PlasmaCore.Types.LeftEdge: return "left";
+        case PlasmaCore.Types.TopEdge: return "top";
+        case PlasmaCore.Types.RightEdge: return "right";
+        default: return "bottom";
+        }
+    }
+    function nameWindow(): void {
+        const popupWindow = flyout.Window.window;
+        if (popupWindow) {
+            popupWindow.title = springName + " " + springSide;
+            if (popupWindow.animated !== undefined) {
+                popupWindow.animated = false;
+            }
+        }
+    }
+    onSpringSideChanged: nameWindow()
+
+    // Pulled towards the taskbar from anywhere that isn't a button or a
+    // slider, it goes with the hand, and far or fast enough it closes.
+    MouseArea {
+        anchors.fill: parent
+        anchors.leftMargin: -flyout.edgeLeft
+        anchors.rightMargin: -flyout.edgeRight
+        anchors.topMargin: -flyout.edgeTop
+        anchors.bottomMargin: -flyout.edgeBottom
+        z: -1
+
+        UI.PointerTrack {
+            readonly property bool sideways: flyout.springSide === "left" || flyout.springSide === "right"
+            readonly property int outward: flyout.springSide === "left" || flyout.springSide === "top" ? -1 : 1
+            property real pulled: 0
+
+            enabled: !flyout.editing
+            keepMouse: true
+            onStarted: pulled = 0
+            onMoved: (dx, dy) => {
+                if (dragging) {
+                    pulled = outward * (sideways ? dx : dy);
+                    WildOS.Springs.hold(flyout.springName, pulled);
+                }
+            }
+            onEnded: (vx, vy, cancelled) => {
+                if (!dragging) {
+                    return;
+                }
+                const speed = outward * (sideways ? vx : vy);
+                const away = !cancelled && pulled + speed * 0.2 > 110;
+                WildOS.Springs.letGo(flyout.springName, speed, away);
+                if (away) {
+                    flyout.quick.expanded = false;
+                }
+            }
+        }
+    }
 
     // A volume or brightness change can take the keyboard from the flyout
     // for a moment (a monitor's brightness goes through the display setup,

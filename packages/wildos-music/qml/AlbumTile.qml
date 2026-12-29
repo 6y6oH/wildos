@@ -98,7 +98,6 @@ Item {
         height: 40
         radius: 20
         color: MusicStyle.playDisc
-        transform: UI.Press { pressed: playMouse.pressed }
         opacity: rowHover.hovered || playMouse.containsMouse ? 1 : 0
         visible: opacity > 0
         Behavior on opacity {

@@ -27,12 +27,9 @@ T.AbstractButton {
             anchors.fill: parent
             visible: !custom.chosen
             preferredRendererType: Shape.CurveRenderer
-            scale: grown.value
-
-            UI.Spring {
-                id: grown
-                motion: UI.Style.springKnob
-                to: custom.hovered && !UI.Style.reducedMotion ? 1.06 : 1
+            scale: custom.hovered ? 1.06 : 1
+            Behavior on scale {
+                NumberAnimation { duration: UI.Style.hoverDuration }
             }
 
             ShapePath {

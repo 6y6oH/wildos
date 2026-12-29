@@ -165,11 +165,6 @@ UI.AppWindow {
 
         background: Rectangle {
             radius: UI.Style.radiusSm
-            // Fades in on hover and clears at once, as in the side list.
-            Behavior on color {
-                enabled: tab.hovered
-                ColorAnimation { duration: UI.Style.hoverDuration }
-            }
             color: tab.checked || tab.down ? UI.Style.surfaceHover : tab.hovered ? Metrics.hoverSoft : "transparent"
 
             UI.FocusRing {

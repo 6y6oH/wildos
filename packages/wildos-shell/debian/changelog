@@ -1,15 +1,12 @@
-wildos-shell (0.1.137) trixie; urgency=medium
+wildos-shell (0.1.136) trixie; urgency=medium
 
-  * The floating taskbar's measurements live in one place (TaskbarStyle): how
-    tall and round its pills are, the one gap inside them, and how tall and
-    round what lights up is. All of them follow the bar's size.
-  * A pill ends the same gap from its outer buttons as it keeps above and
-    below them, and a button with a pill to itself lights the whole of it.
-  * The same measurements, turned round, for a floating taskbar down the side.
-  * A click along the top of a floating pill reaches the button under the
-    strip the bar is resized by.
+  * New wildos_springs effect: windows open out of their taskbar button and
+    minimise back into it, and can be turned round halfway at the speed they
+    have. Quick settings and notifications move on the same springs and follow
+    the hand.
+  * org.wildos.windowmotion only maximises and restores down now.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 12:20:00 +0000
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 10:29:23 +0000
 
 wildos-shell (0.1.135) trixie; urgency=medium
 

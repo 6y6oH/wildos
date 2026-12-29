@@ -265,9 +265,6 @@ PlasmoidItem {
 
     hideOnWindowDeactivate: !menuOpen
     Plasmoid.backgroundHints: PlasmaCore.Types.NoBackground
-    // On the floating bar it fills its pill's height, so a click above or
-    // below the highlight counts too.
-    Plasmoid.constraintHints: WildOS.TaskbarStyle.spaced ? Plasmoid.CanFillArea : Plasmoid.NoHint
     Plasmoid.title: qsTr("App icons")
     // Hidden, not Passive, when there is nothing to show: the panel then
     // leaves the empty tray out, so it adds no gap between the divider and

@@ -13,7 +13,6 @@ T.Button {
 
     implicitWidth: Math.max(big ? 84 : 66, Math.ceil(label.implicitWidth) + (big ? 44 : 32))
     implicitHeight: Math.max(big ? 34 : 28, Math.ceil(label.implicitHeight) + 10)
-    transform: UI.Press { pressed: control.pressed }
     hoverEnabled: true
     focusPolicy: Qt.StrongFocus
     Accessible.name: text

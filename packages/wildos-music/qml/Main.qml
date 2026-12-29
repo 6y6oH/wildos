@@ -450,7 +450,6 @@ UI.AppWindow {
         PlayerBar {
             Layout.fillWidth: true
             Layout.preferredHeight: 84
-            maximised: window.maximised
             panel: window.panel
             onOpenAlbum: key => window.navigate("album", key)
             onOpenArtist: name => window.navigate("artist", name)

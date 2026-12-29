@@ -24491,10 +24491,6 @@
             <source>Never</source>
             <translation>Hiçbir zaman</translation>
         </message>
-        <message>
-            <source>Installed since the last restart</source>
-            <translation>Son yeniden başlatmadan beri yüklenenler</translation>
-        </message>
     </context>
     <context>
         <name>Updates</name>

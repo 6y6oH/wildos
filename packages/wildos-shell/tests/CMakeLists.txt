@@ -60,6 +60,12 @@ target_include_directories(edgeclickstest PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/..
 target_link_libraries(edgeclickstest PRIVATE Qt6::Core Qt6::Test)
 add_test(NAME edgeclicks COMMAND edgeclickstest)
 
+add_executable(springvaluetest springvaluetest.cpp ../effects/springs/springvalue.h)
+set_target_properties(springvaluetest PROPERTIES AUTOMOC ON)
+target_include_directories(springvaluetest PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/../effects/springs)
+target_link_libraries(springvaluetest PRIVATE Qt6::Core Qt6::Test)
+add_test(NAME springvalue COMMAND springvaluetest)
+
 add_executable(livewallpapertest livewallpapertest.cpp ../livewallpaper/rules.cpp ../livewallpaper/crashguard.cpp ../livewallpaper/livepicture.cpp)
 set_target_properties(livewallpapertest PROPERTIES AUTOMOC ON)
 target_include_directories(livewallpapertest PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/../livewallpaper)

@@ -11,7 +11,6 @@ Rectangle {
     id: bar
 
     property string panel
-    property bool maximised: false
 
     signal openAlbum(string key)
     signal openArtist(string name)
@@ -25,9 +24,6 @@ Rectangle {
 
     implicitHeight: 84
     color: MusicStyle.barShade
-    // It lies on the window's own bottom corners.
-    bottomLeftRadius: maximised ? 0 : UI.Style.windowRadius - 1
-    bottomRightRadius: bottomLeftRadius
 
     Rectangle {
         anchors.top: parent.top

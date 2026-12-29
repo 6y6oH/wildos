@@ -135,11 +135,6 @@ T.Popup {
         }
     }
 
-    readonly property UI.DialogMotion motion: UI.DialogMotion { popup: dialog }
-    enter: motion.enter
-    exit: motion.exit
-    opacity: motion.opacity
-
     background: UI.BoxShadow {
         radius: UI.Style.radiusMd
         surfaceColor: dialog.surface
@@ -530,7 +525,6 @@ T.Popup {
 
         implicitWidth: label.implicitWidth + 32
         implicitHeight: 32
-        transform: UI.Press { pressed: button.pressed }
         focusPolicy: Qt.StrongFocus
         Accessible.name: text
         Keys.onReturnPressed: clicked()

@@ -120,7 +120,7 @@ EdgeWidget {
         asynchronous: true
         fillMode: Image.PreserveAspectCrop
         sourceSize: widget.large ? Qt.size(560, 560) : widget.small ? Qt.size(280, 280) : Qt.size(156, 156)
-        source: widget.current ? UI.System.coverUrl(widget.current.artUrl || "") : ""
+        source: widget.current ? widget.current.artUrl : ""
         visible: false
         onStatusChanged: {
             if (status === Image.Ready) {

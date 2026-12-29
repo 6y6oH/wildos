@@ -360,7 +360,6 @@ Item {
                             width: chipLabel.implicitWidth + 18
                             height: 22
                             radius: 11
-                            transform: UI.Press { pressed: chipMouse.pressed }
                             color: chipMouse.containsMouse ? UI.Style.surfaceHover : UI.Style.layer(0.07, false, 0.049)
                             Accessible.role: Accessible.Button
                             Accessible.name: chipLabel.text

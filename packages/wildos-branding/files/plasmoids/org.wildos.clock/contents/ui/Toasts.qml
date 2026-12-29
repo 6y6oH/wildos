@@ -226,7 +226,7 @@ Item {
                 marginRight: toasts.edgeMargin + (toasts.fromScreenEdge ? toasts.rightBar + Math.round(toasts.railLift) : 0)
                 layer: OverlayPlacement.AboveWindows
                 keyboard: OverlayPlacement.OnDemand
-                scope: "wildos-toast"
+                scope: "wildos-toast-answer"
             }
 
             UI.WindowFrame {
@@ -296,16 +296,17 @@ Item {
             property int offset: toasts.edgeMargin
             // When a toast above goes, the ones left glide up to their new
             // place. A toast still arriving is put straight where it belongs.
-            Behavior on offset {
-                enabled: toast.visible
-                NumberAnimation {
-                    duration: UI.Style.motionNormal
-                    easing: UI.Style.easeOut
-                }
+            UI.Spring {
+                id: glide
+                to: toast.offset
+                motion: UI.Style.springStack
+                epsilon: 0.05
+                animated: toast.visible
             }
+            readonly property int stackedAt: Math.round(glide.value)
             // The compositor takes the new margin with the window's next
             // frame, and nothing else in the toast changes while it moves.
-            onOffsetChanged: toast.update()
+            onStackedAtChanged: toast.update()
             readonly property int lift: Math.round(toasts.lift)
             onLiftChanged: toast.update()
             readonly property int railLift: Math.round(toasts.railLift)
@@ -338,32 +339,26 @@ Item {
                 id: placement
                 window: toast
                 edges: (toasts.atBottom ? OverlayPlacement.Bottom : OverlayPlacement.Top) | OverlayPlacement.Right
-                marginTop: toasts.atBottom ? 0 : toast.offset + (toasts.fromScreenEdge ? toasts.topBar : 0)
-                marginBottom: toasts.atBottom ? toast.lift + toast.offset : 0
+                marginTop: toasts.atBottom ? 0 : toast.stackedAt + (toasts.fromScreenEdge ? toasts.topBar : 0)
+                marginBottom: toasts.atBottom ? toast.lift + toast.stackedAt : 0
                 fromScreenEdge: toasts.fromScreenEdge
                 marginRight: toasts.edgeMargin + (toasts.fromScreenEdge ? toasts.rightBar + toast.railLift : 0)
                 // Critical ones stay above full screen apps, as Windows'
                 // alarms and calls do.
                 layer: toast.critical ? OverlayPlacement.Overlay : OverlayPlacement.AboveWindows
                 keyboard: content.replying ? OverlayPlacement.OnDemand : OverlayPlacement.NoKeyboard
-                scope: "wildos-toast"
+                // By this name KWin's wildos_springs effect slides it in from
+                // the side, lets it be thrown back out and slides it away.
+                scope: toast.springName
             }
 
             UI.WindowFrame {
                 window: toast
                 radius: UI.Style.radius2xl
                 shadowColor: UI.Style.shadowWindow
-                // The compositor's shadow and blur stay where the window
-                // is, so they go while the card is pulled away from it.
-                shadow: toast.swipe === 0
-                blur: toast.swipe === 0
             }
 
-            // Toward the right edge, where it came in from.
-            readonly property int outward: 1
-            // How far the card has been pulled toward that edge.
-            property real swipe: 0
-            readonly property bool swiping: swipeDrag.active || swipeBack.running || swipeOut.running
+            readonly property string springName: "wildos-toast-" + notificationId
 
             // As on Windows, a swiped toast goes to the notification list
             // rather than being deleted, the same as when its time is up.
@@ -380,38 +375,10 @@ Item {
                 }
             }
 
-            NumberAnimation {
-                id: swipeBack
-                target: toast
-                property: "swipe"
-                to: 0
-                duration: UI.Style.motionNormal
-                easing: UI.Style.easeOut
-            }
-
-            SequentialAnimation {
-                id: swipeOut
-                NumberAnimation {
-                    target: toast
-                    property: "swipe"
-                    to: toast.width
-                    duration: UI.Style.motionFast
-                    easing: UI.Style.easeOut
-                }
-                // After the animation has let go of the toast, which expiring
-                // it takes away.
-                ScriptAction {
-                    script: Qt.callLater(toast.dismissToList)
-                }
-            }
-
             Item {
                 id: card
                 width: toast.width
                 height: toast.height
-                x: toast.outward * toast.swipe
-                // Fully gone by the time it is most of the way out.
-                opacity: Math.max(0, 1 - toast.swipe / (toast.width * 0.8))
 
                 Rectangle {
                     anchors.fill: parent
@@ -430,31 +397,46 @@ Item {
                     }
                 }
 
-                // Pointer or finger, as Windows' swipe to dismiss: the card
-                // follows sideways and fades; let go past a third of the way,
-                // or with a flick, it slides out, otherwise it springs back.
-                // A press that never moves stays a click for whatever is
-                // under it, and the buttons on the card keep working.
+                // Pointer or finger, as Windows' swipe to dismiss: the whole
+                // toast follows sideways, and thrown to the right it goes;
+                // otherwise it springs back. A press that never moves stays
+                // a click for whatever is under it, and the buttons on the
+                // card keep working.
                 DragHandler {
                     id: swipeDrag
+
+                    // Where it was over the last moment, for the speed it is
+                    // let go at: held still first, it has none.
+                    property var trail: []
+
                     target: null
                     enabled: !content.runningJob && !content.replying
                     yAxis.enabled: false
                     onActiveTranslationChanged: {
-                        if (active) {
-                            toast.swipe = Math.max(0, toast.outward * activeTranslation.x);
+                        if (!active) {
+                            return;
                         }
+                        const now = Date.now();
+                        trail = trail.filter(at => now - at.time <= 80);
+                        trail.push({ time: now, x: activeTranslation.x });
+                        WildOS.Springs.hold(toast.springName, activeTranslation.x);
                     }
                     onActiveChanged: {
                         if (active) {
-                            swipeBack.stop();
+                            trail = [];
                             return;
                         }
-                        const flick = toast.outward * centroid.velocity.x > 600 && toast.swipe > 12;
-                        if (flick || toast.swipe > toast.width / 3) {
-                            swipeOut.start();
-                        } else {
-                            swipeBack.start();
+                        const first = trail[0];
+                        const last = trail[trail.length - 1];
+                        if (!last) {
+                            return;
+                        }
+                        const speed = last.time > first.time && Date.now() - last.time <= 70
+                            ? (last.x - first.x) * 1000 / (last.time - first.time) : 0;
+                        const away = last.x + speed * 0.2 > 140;
+                        WildOS.Springs.letGo(toast.springName, speed, away);
+                        if (away) {
+                            Qt.callLater(toast.dismissToList);
                         }
                     }
                 }
@@ -516,7 +498,7 @@ Item {
             // swipe in progress hold it too.
             Timer {
                 interval: toast.timeout
-                running: toast.timeout > 0 && !hover.hovered && !menu.visible && !toast.swiping
+                running: toast.timeout > 0 && !hover.hovered && !menu.visible && !swipeDrag.active
                     && !toasts.clock.expanded && toast.visible && !content.replying
                 onTriggered: toast.dismissToList()
             }
@@ -533,16 +515,9 @@ Item {
                 popups.stopTimeout(popups.index(index, 0));
                 toasts.place();
                 // The surface is set up by OverlayPlacement before the
-                // window first shows. A new card slides in from the screen
-                // edge into its place, fading in as it comes, the way a swipe
-                // takes it out. It is the card that moves, inside its
-                // window, so it travels the same way on every compositor.
+                // window first shows.
                 Qt.callLater(() => {
-                    if (!UI.Style.reducedMotion) {
-                        toast.swipe = toast.width;
-                    }
                     toast.visible = Qt.binding(() => !toasts.clock.expanded);
-                    swipeBack.start();
                 });
             }
         }

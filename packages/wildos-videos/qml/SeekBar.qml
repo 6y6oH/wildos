@@ -40,74 +40,49 @@ Item {
         return VideosStyle.time(seconds);
     }
 
-    // Held, the track grows and the knob with it, and pulled past an end the
-    // track stretches and springs back, as the shared Slider does.
-    UI.Spring {
-        id: thick
-        motion: mouse.pressed ? UI.Style.springTrack : UI.Style.springTrackRest
-        epsilon: 0.02
-        to: mouse.pressed && !UI.Style.reducedMotion ? 8 : mouse.containsMouse || mouse.pressed ? 6 : 5
-    }
-    UI.Spring {
-        id: past
-        motion: UI.Style.springSnapBack
-        epsilon: 0.05
-    }
-    UI.Spring {
-        id: grip
-        motion: mouse.pressed ? UI.Style.springHandle : mouse.containsMouse ? UI.Style.springKnob : UI.Style.springHandleRest
-        to: UI.Style.reducedMotion ? 1 : mouse.pressed ? 1.3 : mouse.containsMouse ? 1.1 : 1
-    }
-
-    // The chapter ticks stretch with the track, so each stays on its place.
-    Item {
-        anchors.fill: parent
-        transform: Scale {
-            origin.x: past.value > 0 ? 0 : track.width
-            xScale: 1 + Math.abs(past.value) / Math.max(1, track.width) * 0.7
-        }
+    Rectangle {
+        id: track
+        anchors.verticalCenter: parent.verticalCenter
+        width: parent.width
+        height: mouse.containsMouse || mouse.pressed ? 6 : 5
+        radius: height / 2
+        color: VideosStyle.overPictureTrack
 
         Rectangle {
-            id: track
-            anchors.verticalCenter: parent.verticalCenter
-            width: parent.width
-            height: thick.value * (1 - Math.abs(past.value) / 260)
+            width: bar.duration > 0 ? Math.max(0, Math.min(1, bar.shown / bar.duration)) * parent.width : 0
+            height: parent.height
             radius: height / 2
-            color: VideosStyle.overPictureTrack
-
-            Rectangle {
-                width: bar.duration > 0 ? Math.max(0, Math.min(1, bar.shown / bar.duration)) * parent.width : 0
-                height: parent.height
-                radius: height / 2
-                color: VideosStyle.overPictureAccent
-            }
+            color: VideosStyle.overPictureAccent
         }
+    }
 
-        Repeater {
-            model: bar.duration > 0 ? bar.chapters : []
+    Repeater {
+        model: bar.duration > 0 ? bar.chapters : []
 
-            Rectangle {
-                required property var modelData
-                visible: modelData.time > 0.5 && modelData.time < bar.duration - 0.5
-                x: Math.round(modelData.time / bar.duration * track.width) - 1
-                y: 6
-                width: 2
-                height: 6
-                color: VideosStyle.chapterTick
-            }
+        Rectangle {
+            required property var modelData
+            visible: modelData.time > 0.5 && modelData.time < bar.duration - 0.5
+            x: Math.round(modelData.time / bar.duration * track.width) - 1
+            y: 6
+            width: 2
+            height: 6
+            color: VideosStyle.chapterTick
         }
     }
 
     Rectangle {
         id: knob
         visible: bar.duration > 0
-        x: (bar.duration > 0 ? Math.max(0, Math.min(1, bar.shown / bar.duration)) * track.width : 0) + past.value * 0.7 - width / 2
+        x: (bar.duration > 0 ? Math.max(0, Math.min(1, bar.shown / bar.duration)) * track.width : 0) - width / 2
         anchors.verticalCenter: parent.verticalCenter
         width: 12
         height: 12
         radius: 6
         color: "#ffffff"
-        scale: grip.value
+        scale: mouse.pressed ? 1.15 : 1
+        Behavior on scale {
+            NumberAnimation { duration: UI.Style.motionFast }
+        }
     }
 
     MouseArea {
@@ -123,17 +98,9 @@ Item {
         onPositionChanged: event => {
             if (pressed) {
                 bar.dragValue = bar.valueAt(event.x);
-                const over = event.x > track.width ? event.x - track.width : Math.min(0, event.x);
-                if ((over !== 0 || past.held) && !UI.Style.reducedMotion) {
-                    past.drag(UI.Style.stretch(over, 24));
-                }
             }
         }
-        onReleased: event => {
-            past.letGo();
-            bar.seekRequested(bar.valueAt(event.x));
-        }
-        onCanceled: past.letGo()
+        onReleased: event => bar.seekRequested(bar.valueAt(event.x))
     }
 
     Rectangle {

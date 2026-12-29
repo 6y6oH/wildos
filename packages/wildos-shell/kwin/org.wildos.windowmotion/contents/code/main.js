@@ -1,13 +1,7 @@
-// Minimise, restore from the taskbar, maximise and restore down as Windows
-// 11 draws them, in place of KWin's squash and maximise effects.
-//
-// Minimising, the window keeps its shape: it shrinks to under a third of
-// its size towards its taskbar button and fades out on the way, rather
-// than being squeezed to the button's shape as squash does. Restoring runs
-// the same path back, a little slower, slowing as it lands. Maximising and
-// restoring down glide the frame to its new place while the old picture
-// fades into the new. A window with no taskbar button goes towards the
-// middle of the bottom of its screen.
+// Maximise and restore down as Windows 11 draws them, in place of KWin's
+// maximise effect: the frame glides to its new place while the old picture
+// fades into the new. Opening, minimising and restoring are the
+// wildos_springs effect's.
 //
 // Scripted effects take only Qt's named curves; OutQuint is the nearest to
 // Wild OS's one ease out, cubic-bezier(.22, 1, .3, 1), as in snapglide.
@@ -16,45 +10,10 @@
 
 "use strict";
 
-// The size a minimised window shrinks to, as a share of its own.
-const smallest = 0.3;
-
-let minimiseTime = 0;
-let restoreTime = 0;
 let maximiseTime = 0;
 
 function loadConfig() {
-    minimiseTime = animationTime(200);
-    restoreTime = animationTime(250);
     maximiseTime = animationTime(200);
-}
-
-// Where a window goes when minimised: the middle of its taskbar button, or
-// of the bottom of its screen when it has none.
-function target(w) {
-    const icon = w.iconGeometry;
-    if (icon.width > 0 && icon.height > 0) {
-        return { x: icon.x + icon.width / 2, y: icon.y + icon.height / 2 };
-    }
-    const s = w.screen ? w.screen.geometry : effects.virtualScreenGeometry;
-    return { x: s.x + s.width / 2, y: s.y + s.height };
-}
-
-function shrunk(w) {
-    const g = w.geometry;
-    const to = target(w);
-    return {
-        size: { value1: g.width * smallest, value2: g.height * smallest },
-        offset: { value1: to.x - (g.x + g.width / 2), value2: to.y - (g.y + g.height / 2) }
-    };
-}
-
-function full(w) {
-    const g = w.geometry;
-    return {
-        size: { value1: g.width, value2: g.height },
-        offset: { value1: 0, value2: 0 }
-    };
 }
 
 function stop(w, name) {
@@ -68,65 +27,7 @@ function stop(w, name) {
 // keeps when it is due to finish and animationEnded clears the ones whose
 // time is up.
 function due(w, name, duration) {
-    w[name + "Start"] = Date.now();
     w[name + "End"] = Date.now() + duration;
-}
-
-// Played backwards from where it had got, it takes as long again as it had
-// run.
-function reversed(w, name) {
-    const now = Date.now();
-    const ran = Math.max(0, now - (w[name + "Start"] || now));
-    w[name + "Start"] = now - Math.max(0, (w[name + "End"] || now) - now);
-    w[name + "End"] = now + ran;
-}
-
-function minimised(w) {
-    if (minimiseTime <= 0 || effects.hasActiveFullScreenEffect) {
-        return;
-    }
-    if (w.wildosRestore !== undefined && redirect(w.wildosRestore, Effect.Backward)) {
-        reversed(w, "wildosRestore");
-        return;
-    }
-    stop(w, "wildosRestore");
-    stop(w, "wildosMinimise");
-    const from = full(w);
-    const to = shrunk(w);
-    w.wildosMinimise = animate({
-        window: w,
-        duration: minimiseTime,
-        animations: [
-            { type: Effect.Size, from: from.size, to: to.size, curve: QEasingCurve.OutQuint },
-            { type: Effect.Translation, from: from.offset, to: to.offset, curve: QEasingCurve.OutQuint },
-            { type: Effect.Opacity, from: 1.0, to: 0.0, curve: QEasingCurve.OutQuad }
-        ]
-    });
-    due(w, "wildosMinimise", minimiseTime);
-}
-
-function restored(w) {
-    if (restoreTime <= 0 || effects.hasActiveFullScreenEffect) {
-        return;
-    }
-    if (w.wildosMinimise !== undefined && redirect(w.wildosMinimise, Effect.Backward)) {
-        reversed(w, "wildosMinimise");
-        return;
-    }
-    stop(w, "wildosMinimise");
-    stop(w, "wildosRestore");
-    const from = shrunk(w);
-    const to = full(w);
-    w.wildosRestore = animate({
-        window: w,
-        duration: restoreTime,
-        animations: [
-            { type: Effect.Size, from: from.size, to: to.size, curve: QEasingCurve.OutQuint },
-            { type: Effect.Translation, from: from.offset, to: to.offset, curve: QEasingCurve.OutQuint },
-            { type: Effect.Opacity, from: 0.0, to: 1.0, curve: QEasingCurve.OutQuad }
-        ]
-    });
-    due(w, "wildosRestore", restoreTime);
 }
 
 function maximiseAboutToChange(w) {
@@ -193,13 +94,6 @@ function geometryChanged(w, old) {
 }
 
 function manage(w) {
-    w.minimizedChanged.connect(() => {
-        if (w.minimized) {
-            minimised(w);
-        } else {
-            restored(w);
-        }
-    });
     w.windowMaximizedStateAboutToChange.connect(maximiseAboutToChange);
     w.windowMaximizedStateChanged.connect(maximiseChanged);
     w.windowFrameGeometryChanged.connect(geometryChanged);
@@ -212,10 +106,8 @@ effect.animationEnded.connect(w => {
         delete w.wildosMaximise;
         w.setData(Effect.WindowForceBlurRole, null);
     }
-    for (const name of ["wildosFade", "wildosMinimise", "wildosRestore"]) {
-        if (w[name] !== undefined && now >= w[name + "End"]) {
-            delete w[name];
-        }
+    if (w.wildosFade !== undefined && now >= w.wildosFadeEnd) {
+        delete w.wildosFade;
     }
 });
 effect.configChanged.connect(loadConfig);

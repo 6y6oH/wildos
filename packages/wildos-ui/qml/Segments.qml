@@ -29,11 +29,7 @@ T.Control {
     // The choice under a press, shown before it is let go.
     property int under: -1
     readonly property int at: under >= 0 ? under : chosen
-    // Counts the choices as they are made. In a page loaded in the background
-    // they come after the repeater has said how many there are, and nothing
-    // would ask for them again.
-    property int made: 0
-    readonly property Item spot: made >= 0 && at >= 0 && at < repeater.count ? repeater.itemAt(at) : null
+    readonly property Item spot: at >= 0 && at < repeater.count ? repeater.itemAt(at) : null
     property int restedAt: -1
 
     function follow(): void {
@@ -74,7 +70,7 @@ T.Control {
 
     readonly property real natural: {
         let total = 0;
-        for (let i = 0; made >= 0 && i < repeater.count; ++i) {
+        for (let i = 0; i < repeater.count; ++i) {
             const item = repeater.itemAt(i);
             total += item ? item.implicitWidth : 0;
         }
@@ -134,8 +130,6 @@ T.Control {
         Repeater {
             id: repeater
             model: control.model.length
-            onItemAdded: ++control.made
-            onItemRemoved: ++control.made
 
             T.AbstractButton {
                 id: segment

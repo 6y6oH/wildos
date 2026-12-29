@@ -24491,10 +24491,6 @@
             <source>Never</source>
             <translation>Tidak pernah</translation>
         </message>
-        <message>
-            <source>Installed since the last restart</source>
-            <translation>Diinstal sejak mulai ulang terakhir</translation>
-        </message>
     </context>
     <context>
         <name>Updates</name>

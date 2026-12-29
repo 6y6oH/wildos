@@ -362,57 +362,52 @@ Item {
                     Layout.rightMargin: 12
                     spacing: 2
 
-                    Item {
-                        implicitWidth: tabs.implicitWidth
-                        implicitHeight: tabs.implicitHeight
+                    Row {
+                        id: tabs
+                        property string current: "home"
+                        leftPadding: 4
+                        spacing: 22
 
-                        Row {
-                            id: tabs
-                            property string current: "home"
-                            property Item activeTab: null
-                            leftPadding: 4
-                            spacing: 22
-
-                            CommandButton {
-                                visible: window.narrow
-                                anchors.verticalCenter: parent.verticalCenter
-                                iconOnly: true
-                                iconName: "list"
-                                tip: window.sideShown ? qsTr("Hide the calendars") : qsTr("Show the calendars")
-                                onClicked: window.sideShown = !window.sideShown
-                            }
-                            Repeater {
-                                model: [{ id: "home", name: qsTr("Home") }, { id: "sendreceive", name: qsTr("Send / Receive") }, { id: "view", name: qsTr("View") }, { id: "help", name: qsTr("Help") }]
-                                delegate: Item {
-                                    id: tab
-                                    required property var modelData
-                                    readonly property bool active: tabs.current === modelData.id
-                                    width: tabLabel.implicitWidth + 4
-                                    height: 36
-                                    onActiveChanged: if (active) tabs.activeTab = tab
-                                    Component.onCompleted: if (active) tabs.activeTab = tab
-                                    UI.Label {
-                                        id: tabLabel
-                                        anchors.centerIn: parent
-                                        text: tab.modelData.name
-                                        size: 13
-                                        font.weight: tab.active ? UI.Style.weightSemiBold : UI.Style.weightRegular
-                                        color: tab.active ? UI.Style.ink : UI.Style.inkMuted
-                                    }
-                                    MouseArea {
-                                        anchors.fill: parent
-                                        cursorShape: Qt.PointingHandCursor
-                                        onClicked: tabs.current = tab.modelData.id
-                                    }
+                        CommandButton {
+                            visible: window.narrow
+                            anchors.verticalCenter: parent.verticalCenter
+                            iconOnly: true
+                            iconName: "list"
+                            tip: window.sideShown ? qsTr("Hide the calendars") : qsTr("Show the calendars")
+                            onClicked: window.sideShown = !window.sideShown
+                        }
+                        Repeater {
+                            model: [{ id: "home", name: qsTr("Home") }, { id: "sendreceive", name: qsTr("Send / Receive") }, { id: "view", name: qsTr("View") }, { id: "help", name: qsTr("Help") }]
+                            delegate: Item {
+                                id: tab
+                                required property var modelData
+                                readonly property bool active: tabs.current === modelData.id
+                                width: tabLabel.implicitWidth + 4
+                                height: 36
+                                UI.Label {
+                                    id: tabLabel
+                                    anchors.centerIn: parent
+                                    text: tab.modelData.name
+                                    size: 13
+                                    font.weight: tab.active ? UI.Style.weightSemiBold : UI.Style.weightRegular
+                                    color: tab.active ? UI.Style.ink : UI.Style.inkMuted
+                                }
+                                Rectangle {
+                                    visible: tab.active
+                                    anchors.left: parent.left
+                                    anchors.right: parent.right
+                                    anchors.bottom: parent.bottom
+                                    anchors.bottomMargin: 4
+                                    height: 2
+                                    radius: 1
+                                    color: UI.Style.accent
+                                }
+                                MouseArea {
+                                    anchors.fill: parent
+                                    cursorShape: Qt.PointingHandCursor
+                                    onClicked: tabs.current = tab.modelData.id
                                 }
                             }
-                        }
-
-                        TabUnderline {
-                            tab: tabs.activeTab
-                            rowX: tabs.x
-                            y: tabs.y + 36 - 4 - height
-                            height: 2
                         }
                     }
 

@@ -542,6 +542,7 @@ QtObject {
     readonly property springMotion springPage: ({ response: 0.34, damping: 0.88 })
     readonly property springMotion springPillLead: ({ response: 0.20, damping: 0.85 })
     readonly property springMotion springPillTrail: ({ response: 0.34, damping: 0.85 })
+    readonly property springMotion springStack: ({ response: 0.36, damping: 1 })
     // How far a page comes from, the way the selection went.
     readonly property real travelPage: 26
 

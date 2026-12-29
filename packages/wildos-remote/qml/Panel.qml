@@ -23,9 +23,6 @@ T.Popup {
     T.Overlay.modal: Rectangle {
         radius: Window.window && Window.window.visibility !== Window.Maximized && Window.window.visibility !== Window.FullScreen ? UI.Style.windowRadius : 0
         color: UI.Style.scrim
-        Behavior on opacity {
-            NumberAnimation { duration: UI.Style.motionFast }
-        }
     }
 
     background: UI.BoxShadow {
@@ -41,8 +38,11 @@ T.Popup {
         blurMax: 48
     }
 
-    readonly property UI.DialogMotion motion: UI.DialogMotion { popup: control }
-    enter: motion.enter
-    exit: motion.exit
-    opacity: motion.opacity
+    enter: Transition {
+        NumberAnimation { property: "opacity"; from: 0; to: 1; duration: UI.Style.motionFast; easing: UI.Style.easeOut }
+        NumberAnimation { property: "scale"; from: UI.Style.scaleEnter; to: 1; duration: UI.Style.motionNormal; easing: UI.Style.easeOut }
+    }
+    exit: Transition {
+        NumberAnimation { property: "opacity"; from: 1; to: 0; duration: UI.Style.motionFast; easing.type: UI.Style.easeExit }
+    }
 }

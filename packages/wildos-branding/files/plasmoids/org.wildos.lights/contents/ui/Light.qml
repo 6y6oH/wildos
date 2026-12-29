@@ -115,10 +115,9 @@ MouseArea {
             readonly property bool lit: modelData.on
             anchors.verticalCenter: light.vertical ? undefined : parent.verticalCenter
             anchors.horizontalCenter: light.vertical ? parent.horizontalCenter : undefined
-            readonly property bool spaced: WildOS.TaskbarStyle.spaced && !light.vertical
             width: Math.round((lit ? 10 + 17 + 7 + 7 + 10 : light.vertical ? 40 : 32) * light.s)
-            height: spaced ? WildOS.TaskbarStyle.highlightHeight : Math.round((lit ? 36 : light.vertical ? 32 : 40) * light.s)
-            radius: spaced ? WildOS.TaskbarStyle.highlightRadius : (lit ? 10 : UI.Style.radiusSm) * light.s
+            height: Math.round((lit ? 36 : light.vertical ? 32 : 40) * light.s)
+            radius: (lit ? 10 : UI.Style.radiusSm) * light.s
             color: {
                 const c = modelData.color;
                 const base = lit ? Qt.rgba(c.r, c.g, c.b, 0.20) : UI.Style.surfaceHoverClear;

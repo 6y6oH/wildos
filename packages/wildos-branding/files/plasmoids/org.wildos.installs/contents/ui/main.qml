@@ -97,9 +97,6 @@ PlasmoidItem {
     }
 
     Plasmoid.backgroundHints: PlasmaCore.Types.NoBackground
-    // On the floating bar it fills its pill's height, so a click above or
-    // below the highlight counts too.
-    Plasmoid.constraintHints: WildOS.TaskbarStyle.spaced ? Plasmoid.CanFillArea : Plasmoid.NoHint
     Plasmoid.icon: "download"
     Plasmoid.title: qsTr("Installs")
     Plasmoid.status: shown ? PlasmaCore.Types.ActiveStatus : PlasmaCore.Types.HiddenStatus
@@ -116,11 +113,9 @@ PlasmoidItem {
         // to the shield's.
         readonly property real s: WildOS.TaskbarStyle.scale
         readonly property bool vertical: WildOS.TaskbarStyle.vertical
-        readonly property int along: WildOS.TaskbarStyle.spaced ? WildOS.TaskbarStyle.trayCell - WildOS.TaskbarStyle.widgetSpacing : Math.round(32 * s) - 4
-        property alias barHighlight: highlight
-        property bool barAlone: false
+        readonly property int along: Math.round(32 * s) - 4
         readonly property int hover: Math.round(30 * s)
-        readonly property int across: WildOS.TaskbarStyle.spaced ? WildOS.TaskbarStyle.highlightHeight : Math.round(44 * s)
+        readonly property int across: Math.round(44 * s)
 
         Layout.minimumWidth: vertical ? across : along
         Layout.preferredWidth: vertical ? -1 : Layout.minimumWidth
@@ -135,13 +130,11 @@ PlasmoidItem {
         Accessible.description: installs.hint
         onClicked: installs.showCard()
 
-        WildOS.BarHighlight {
-            id: highlight
-            alone: button.barAlone
-            along: WildOS.TaskbarStyle.trayHighlight
-            dockedAlong: button.hover
-            dockedAcross: Math.round(40 * button.s)
-            dockedRadius: 8 * button.s
+        Rectangle {
+            anchors.centerIn: parent
+            width: button.vertical ? Math.round(40 * button.s) : button.hover
+            height: button.vertical ? button.hover : Math.round(40 * button.s)
+            radius: 8 * button.s
             Behavior on color {
                 enabled: button.containsMouse
                 ColorAnimation { duration: UI.Style.hoverDuration }

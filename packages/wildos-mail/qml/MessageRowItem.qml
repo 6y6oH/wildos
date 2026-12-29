@@ -99,10 +99,6 @@ Item {
             "<span style=\"background-color:" + mark + "; color:" + UI.Style.ink + "\">$1</span>") + "</span>";
     }
 
-    // The selected row's delegate may be given to another message while the
-    // list scrolls, where its pill would be seen fading away.
-    ListView.onReused: pill.hideNow()
-
     implicitHeight: content.implicitHeight + row.gap * 2
     Accessible.role: Accessible.ListItem
     Accessible.name: unread ? qsTr("Unread, %1, %2, %3").arg(from).arg(subject).arg(time) : qsTr("%1, %2, %3").arg(from).arg(subject).arg(time)
@@ -140,11 +136,14 @@ Item {
             radius: 2
             color: UI.Style.accent
         }
-        UI.SelectionPill {
-            id: pill
+        Rectangle {
+            visible: row.current && row.listActive
+            x: 0
             anchors.verticalCenter: parent.verticalCenter
-            current: row.current && row.listActive
-            group: "messages"
+            width: 3
+            height: 16
+            radius: 1.5
+            color: UI.Style.accent
         }
         UI.FocusRing {
             visible: row.keyboardFocus && row.listActive && MailEngine.selected === row.key
@@ -288,7 +287,6 @@ Item {
         height: 22
         hoverEnabled: true
         cursorShape: Qt.PointingHandCursor
-        transform: UI.Press { pressed: chevron.pressed }
         Accessible.role: Accessible.Button
         Accessible.name: row.threadOpen ? qsTr("Collapse conversation") : qsTr("Expand conversation")
         onClicked: row.threadToggled(row.key)

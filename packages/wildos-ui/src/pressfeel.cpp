@@ -15,13 +15,10 @@ constexpr int ShortestPress = 70;
 // A dialog may wait on something before it opens. Longer than this and the
 // press was most likely for something else.
 constexpr int AskedRecently = 1500;
-// A button let go is still by then.
-constexpr int ReleaseTime = 600;
 
 PressOrigin::Place s_last;
 QPointer<QQuickWindow> s_lastWindow;
 QElapsedTimer s_lastAt;
-bool s_settled = false;
 
 // Follows the pointer less and less the further it goes, never past `most`.
 qreal pull(qreal distance, qreal most)
@@ -136,7 +133,7 @@ bool PressFeel::eventFilter(QObject *watched, QEvent *event)
 void PressFeel::applyTo(QMatrix4x4 *matrix) const
 {
     QQuickItem *button = item();
-    if (!button || !m_depth || PressOrigin::settled()) {
+    if (!button || !m_depth) {
         return;
     }
     const qreal depth = m_depth->value();
@@ -161,79 +158,6 @@ void PressOrigin::note(QQuickItem *item)
     s_last = {item, centreOf(item), true};
     s_lastWindow = item->window();
     s_lastAt.start();
-}
-
-PressOrigin::PressOrigin(QObject *parent)
-    : QObject(parent)
-{
-    m_watch.setSingleShot(true);
-    m_watch.setInterval(ReleaseTime);
-    connect(&m_watch, &QTimer::timeout, this, &PressOrigin::unwatchWindows);
-}
-
-PressOrigin::~PressOrigin()
-{
-    unwatchWindows();
-}
-
-void PressOrigin::settle()
-{
-    s_settled = true;
-    watchWindows();
-    m_watch.start();
-    // By then a menu with a window of its own has it.
-    QMetaObject::invokeMethod(this, [this] {
-        s_settled = false;
-        if (m_watch.isActive()) {
-            watchWindows();
-        }
-    }, Qt::QueuedConnection);
-}
-
-bool PressOrigin::eventFilter(QObject *watched, QEvent *event)
-{
-    if (event->type() == QEvent::UpdateRequest) {
-        s_settled = true;
-    }
-    return QObject::eventFilter(watched, event);
-}
-
-void PressOrigin::draw()
-{
-    s_settled = false;
-}
-
-void PressOrigin::watchWindows()
-{
-    unwatchWindows();
-    const auto windows = QGuiApplication::allWindows();
-    for (QWindow *window : windows) {
-        if (auto *quick = qobject_cast<QQuickWindow *>(window)) {
-            // Items are laid out between the update request and this signal,
-            // and drawn after it. It comes from the render thread, with this
-            // one waiting for it.
-            connect(quick, &QQuickWindow::beforeSynchronizing, this, &PressOrigin::draw, Qt::DirectConnection);
-            quick->installEventFilter(this);
-            m_watched << quick;
-        }
-    }
-}
-
-void PressOrigin::unwatchWindows()
-{
-    for (const auto &window : std::as_const(m_watched)) {
-        if (window) {
-            disconnect(window, &QQuickWindow::beforeSynchronizing, this, &PressOrigin::draw);
-            window->removeEventFilter(this);
-        }
-    }
-    m_watched.clear();
-    s_settled = false;
-}
-
-bool PressOrigin::settled()
-{
-    return s_settled;
 }
 
 PressOrigin::Place PressOrigin::find(QQuickWindow *window)

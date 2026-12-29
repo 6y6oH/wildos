@@ -24491,10 +24491,6 @@
             <source>Never</source>
             <translation>Không bao giờ</translation>
         </message>
-        <message>
-            <source>Installed since the last restart</source>
-            <translation>Đã cài đặt kể từ lần khởi động lại gần nhất</translation>
-        </message>
     </context>
     <context>
         <name>Updates</name>

@@ -43,9 +43,6 @@ Rectangle {
         }
     }
 
-    // Its foot is the window's own bottom left corner.
-    property bool maximised: false
-    bottomLeftRadius: maximised ? 0 : UI.Style.windowRadius - 1
     color: UI.Style.shade(0.25, 0.05)
 
     onCurrentChanged: list.positionViewAtIndex(current, ListView.Contain)

@@ -27,15 +27,7 @@ T.Dialog {
 
     T.Overlay.modal: Rectangle {
         color: UI.Style.scrim
-        Behavior on opacity {
-            NumberAnimation { duration: UI.Style.motionFast }
-        }
     }
-
-    readonly property UI.DialogMotion motion: UI.DialogMotion { popup: control }
-    enter: motion.enter
-    exit: motion.exit
-    opacity: motion.opacity
 
     background: UI.BoxShadow {
         radius: UI.Style.radiusMd

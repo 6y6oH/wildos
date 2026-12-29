@@ -65,7 +65,6 @@ FocusScope {
         property bool tipDismissed: false
         // Lit while something is dragged over it, like a folder.
         property bool lit: false
-        transform: UI.Press { pressed: crumbButton.pressed }
         hoverEnabled: true
         focusPolicy: Qt.NoFocus
         Accessible.role: Accessible.Button

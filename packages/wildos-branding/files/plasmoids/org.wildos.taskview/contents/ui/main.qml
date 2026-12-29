@@ -15,9 +15,6 @@ PlasmoidItem {
     id: root
 
     Plasmoid.backgroundHints: PlasmaCore.Types.NoBackground
-    // On the floating bar it fills its pill's height, so a click above or
-    // below the highlight counts too.
-    Plasmoid.constraintHints: WildOS.TaskbarStyle.spaced ? Plasmoid.CanFillArea : Plasmoid.NoHint
     // Hidden from Settings > Personalisation > Taskbar. Compared with false
     // so a shell from before the switch existed still shows it.
     Plasmoid.status: WildOS.TaskbarStyle.taskView === false ? PlasmaCore.Types.HiddenStatus : PlasmaCore.Types.ActiveStatus
@@ -29,11 +26,8 @@ PlasmoidItem {
     // The taskbar's size: 1 at Standard, everything here in proportion.
     readonly property real s: WildOS.TaskbarStyle.scale
 
-    // Floating, the highlight is a square as tall as every other.
-    readonly property int side: WildOS.TaskbarStyle.spaced ? WildOS.TaskbarStyle.highlightHeight + WildOS.TaskbarStyle.buttonLead : Math.round(46 * s)
-
-    Layout.minimumWidth: side
-    Layout.maximumWidth: side
+    Layout.minimumWidth: Math.round(46 * s)
+    Layout.maximumWidth: Math.round(46 * s)
 
     // KWin's Overview is a global shortcut; invoking it through the shortcut
     // service toggles it exactly as the keys would.
@@ -55,13 +49,10 @@ PlasmoidItem {
     fullRepresentation: MouseArea {
         id: button
 
-        Layout.minimumWidth: root.side
-        Layout.preferredWidth: root.side
-        Layout.minimumHeight: root.side
-        Layout.preferredHeight: root.side
-
-        property alias barHighlight: highlight
-        property bool barAlone: false
+        Layout.minimumWidth: Math.round(46 * root.s)
+        Layout.preferredWidth: Math.round(46 * root.s)
+        Layout.minimumHeight: Math.round(46 * root.s)
+        Layout.preferredHeight: Math.round(46 * root.s)
 
         hoverEnabled: true
         acceptedButtons: Qt.LeftButton | Qt.RightButton
@@ -137,37 +128,24 @@ PlasmoidItem {
             }
         }
 
-        // The button without the space it keeps in front, so its middle is the
-        // highlight's.
-        Item {
-            id: cell
-            x: WildOS.TaskbarStyle.vertical ? 0 : WildOS.TaskbarStyle.buttonLead
-            y: WildOS.TaskbarStyle.vertical ? WildOS.TaskbarStyle.buttonLead : 0
-            width: parent.width - x
-            height: parent.height - y
+        Rectangle {
+            anchors.centerIn: parent
+            width: Math.round(40 * root.s)
+            height: Math.round(40 * root.s)
+            radius: 8 * root.s
+            // Fades in on hover and clears at once, so moving along a list
+            // never lights two items. It comes before the colour so it sees
+            // the change in hover first.
+            Behavior on color {
+                enabled: button.containsMouse
+                ColorAnimation { duration: UI.Style.hoverDuration }
+            }
+            color: button.pressed ? UI.Style.surfacePressed : button.containsMouse ? UI.Style.surfaceHover : UI.Style.surfaceHoverClear
 
-            WildOS.BarHighlight {
-                id: highlight
-                alone: button.barAlone
-                along: WildOS.TaskbarStyle.highlightHeight
-                dockedAlong: Math.round(40 * root.s)
-                dockedAcross: dockedAlong
-                dockedRadius: 8 * root.s
-                // Fades in on hover and clears at once, so moving along a list
-                // never lights two items. It comes before the colour so it sees
-                // the change in hover first.
-                Behavior on color {
-                    enabled: button.containsMouse
-                    ColorAnimation { duration: UI.Style.hoverDuration }
-                }
-                color: button.pressed ? UI.Style.surfacePressed : button.containsMouse ? UI.Style.surfaceHover : UI.Style.surfaceHoverClear
-
-                // Clicking never focuses the button, so this only shows when
-                // the keyboard reached it.
-                UI.FocusRing {
-                    visible: button.activeFocus
-                    targetRadius: highlight.spaced ? highlight.radius : UI.Style.radiusSm
-                }
+            // Clicking never focuses the button, so this only shows when
+            // the keyboard reached it.
+            UI.FocusRing {
+                visible: button.activeFocus
             }
         }
 
@@ -186,7 +164,7 @@ PlasmoidItem {
         }
 
         Kirigami.Icon {
-            anchors.centerIn: cell
+            anchors.centerIn: parent
             width: Math.round(26 * root.s)
             height: Math.round(26 * root.s)
             roundToIconSize: false

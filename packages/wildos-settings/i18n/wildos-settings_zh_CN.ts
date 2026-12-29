@@ -24491,10 +24491,6 @@
             <source>Never</source>
             <translation>从不</translation>
         </message>
-        <message>
-            <source>Installed since the last restart</source>
-            <translation>自上次重启以来已安装</translation>
-        </message>
     </context>
     <context>
         <name>Updates</name>
