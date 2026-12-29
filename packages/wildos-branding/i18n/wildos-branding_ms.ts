@@ -2584,10 +2584,6 @@
             <translation>Buka Pengurus Tugas</translation>
         </message>
         <message>
-            <source>Right-click for options</source>
-            <translation>Klik kanan untuk pilihan</translation>
-        </message>
-        <message>
             <source>60 seconds ago</source>
             <translation>60 saat lalu</translation>
         </message>

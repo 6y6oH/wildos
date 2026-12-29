@@ -2588,10 +2588,6 @@
             <translation>Atvērt uzdevumu pārvaldnieku</translation>
         </message>
         <message>
-            <source>Right-click for options</source>
-            <translation>Ar peles labo pogu atver opcijas</translation>
-        </message>
-        <message>
             <source>60 seconds ago</source>
             <translation>Pirms 60 sekundēm</translation>
         </message>

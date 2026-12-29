@@ -2586,10 +2586,6 @@
             <translation>టాస్క్ మేనేజర్‌ను తెరువు</translation>
         </message>
         <message>
-            <source>Right-click for options</source>
-            <translation>ఎంపికల కోసం రైట్-క్లిక్ చేయండి</translation>
-        </message>
-        <message>
             <source>60 seconds ago</source>
             <translation>60 సెకన్ల క్రితం</translation>
         </message>

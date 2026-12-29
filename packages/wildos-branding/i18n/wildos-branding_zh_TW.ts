@@ -2584,10 +2584,6 @@
             <translation>開啟工作管理員</translation>
         </message>
         <message>
-            <source>Right-click for options</source>
-            <translation>按一下滑鼠右鍵以查看選項</translation>
-        </message>
-        <message>
             <source>60 seconds ago</source>
             <translation>60 秒前</translation>
         </message>

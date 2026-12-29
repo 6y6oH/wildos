@@ -2586,10 +2586,6 @@
             <translation>Taakbeheer openen</translation>
         </message>
         <message>
-            <source>Right-click for options</source>
-            <translation>Klik met de rechtermuisknop voor opties</translation>
-        </message>
-        <message>
             <source>60 seconds ago</source>
             <translation>60 seconden geleden</translation>
         </message>

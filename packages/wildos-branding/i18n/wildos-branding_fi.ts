@@ -2586,10 +2586,6 @@
             <translation>Avaa Tehtävienhallinta</translation>
         </message>
         <message>
-            <source>Right-click for options</source>
-            <translation>Näytä asetukset napsauttamalla hiiren kakkospainikkeella</translation>
-        </message>
-        <message>
             <source>60 seconds ago</source>
             <translation>60 sekuntia sitten</translation>
         </message>

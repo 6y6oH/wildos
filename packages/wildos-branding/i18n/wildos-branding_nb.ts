@@ -2586,10 +2586,6 @@
             <translation>Åpne Oppgavebehandling</translation>
         </message>
         <message>
-            <source>Right-click for options</source>
-            <translation>Høyreklikk for alternativer</translation>
-        </message>
-        <message>
             <source>60 seconds ago</source>
             <translation>For 60 sekunder siden</translation>
         </message>

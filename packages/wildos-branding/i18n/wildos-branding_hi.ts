@@ -2586,10 +2586,6 @@
             <translation>टास्क मैनेजर खोलें</translation>
         </message>
         <message>
-            <source>Right-click for options</source>
-            <translation>विकल्पों के लिए राइट-क्लिक करें</translation>
-        </message>
-        <message>
             <source>60 seconds ago</source>
             <translation>60 सेकंड पहले</translation>
         </message>

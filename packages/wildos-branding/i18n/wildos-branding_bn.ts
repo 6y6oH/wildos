@@ -2586,10 +2586,6 @@
             <translation>টাস্ক ম্যানেজার খুলুন</translation>
         </message>
         <message>
-            <source>Right-click for options</source>
-            <translation>বিকল্পের জন্য রাইট-ক্লিক করুন</translation>
-        </message>
-        <message>
             <source>60 seconds ago</source>
             <translation>60 সেকেন্ড আগে</translation>
         </message>

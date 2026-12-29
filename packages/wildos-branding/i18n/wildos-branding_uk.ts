@@ -2588,10 +2588,6 @@
             <translation>Відкрити диспетчер завдань</translation>
         </message>
         <message>
-            <source>Right-click for options</source>
-            <translation>Клацніть правою кнопкою для параметрів</translation>
-        </message>
-        <message>
             <source>60 seconds ago</source>
             <translation>60 секунд тому</translation>
         </message>

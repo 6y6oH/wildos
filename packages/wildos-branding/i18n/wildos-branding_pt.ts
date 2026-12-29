@@ -2586,10 +2586,6 @@
             <translation>Abrir o Gestor de Tarefas</translation>
         </message>
         <message>
-            <source>Right-click for options</source>
-            <translation>Clique com o botão direito para ver opções</translation>
-        </message>
-        <message>
             <source>60 seconds ago</source>
             <translation>Há 60 segundos</translation>
         </message>

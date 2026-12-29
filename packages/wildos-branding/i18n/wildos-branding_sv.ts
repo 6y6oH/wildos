@@ -2586,10 +2586,6 @@
             <translation>Öppna Aktivitetshanteraren</translation>
         </message>
         <message>
-            <source>Right-click for options</source>
-            <translation>Högerklicka för alternativ</translation>
-        </message>
-        <message>
             <source>60 seconds ago</source>
             <translation>För 60 sekunder sedan</translation>
         </message>

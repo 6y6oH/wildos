@@ -2586,10 +2586,6 @@
             <translation>Ava Tegumihaldur</translation>
         </message>
         <message>
-            <source>Right-click for options</source>
-            <translation>Valikute nägemiseks tee paremklõps</translation>
-        </message>
-        <message>
             <source>60 seconds ago</source>
             <translation>60 sekundit tagasi</translation>
         </message>

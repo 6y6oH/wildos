@@ -2586,10 +2586,6 @@
             <translation>Άνοιγμα της Διαχείρισης εργασιών</translation>
         </message>
         <message>
-            <source>Right-click for options</source>
-            <translation>Κάντε δεξί κλικ για επιλογές</translation>
-        </message>
-        <message>
             <source>60 seconds ago</source>
             <translation>Πριν από 60 δευτερόλεπτα</translation>
         </message>

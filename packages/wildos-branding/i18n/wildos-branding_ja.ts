@@ -2584,10 +2584,6 @@
             <translation>タスク マネージャーを開く</translation>
         </message>
         <message>
-            <source>Right-click for options</source>
-            <translation>右クリックでオプションを表示</translation>
-        </message>
-        <message>
             <source>60 seconds ago</source>
             <translation>60 秒前</translation>
         </message>

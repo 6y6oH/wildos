@@ -2584,10 +2584,6 @@
             <translation>Buka Pengelola Tugas</translation>
         </message>
         <message>
-            <source>Right-click for options</source>
-            <translation>Klik kanan untuk opsi</translation>
-        </message>
-        <message>
             <source>60 seconds ago</source>
             <translation>60 detik lalu</translation>
         </message>

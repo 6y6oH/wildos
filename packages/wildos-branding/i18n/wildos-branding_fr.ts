@@ -2586,10 +2586,6 @@
             <translation>Ouvrir le Gestionnaire des tâches</translation>
         </message>
         <message>
-            <source>Right-click for options</source>
-            <translation>Clic droit pour les options</translation>
-        </message>
-        <message>
             <source>60 seconds ago</source>
             <translation>Il y a 60 secondes</translation>
         </message>

@@ -2594,10 +2594,6 @@
             <translation>فتح إدارة المهام</translation>
         </message>
         <message>
-            <source>Right-click for options</source>
-            <translation>انقر بزر الماوس الأيمن لعرض الخيارات</translation>
-        </message>
-        <message>
             <source>60 seconds ago</source>
             <translation>قبل 60 ثانية</translation>
         </message>

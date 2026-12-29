@@ -2584,10 +2584,6 @@
             <translation>打开任务管理器</translation>
         </message>
         <message>
-            <source>Right-click for options</source>
-            <translation>右键单击以查看选项</translation>
-        </message>
-        <message>
             <source>60 seconds ago</source>
             <translation>60 秒前</translation>
         </message>

@@ -2588,10 +2588,6 @@
             <translation>Открыть диспетчер задач</translation>
         </message>
         <message>
-            <source>Right-click for options</source>
-            <translation>Щёлкните правой кнопкой мыши для параметров</translation>
-        </message>
-        <message>
             <source>60 seconds ago</source>
             <translation>60 секунд назад</translation>
         </message>

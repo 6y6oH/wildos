@@ -2584,10 +2584,6 @@
             <translation>เปิดตัวจัดการงาน</translation>
         </message>
         <message>
-            <source>Right-click for options</source>
-            <translation>คลิกขวาเพื่อดูตัวเลือก</translation>
-        </message>
-        <message>
             <source>60 seconds ago</source>
             <translation>60 วินาทีที่แล้ว</translation>
         </message>

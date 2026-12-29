@@ -2586,10 +2586,6 @@
             <translation>Obre el Gestor de tasques</translation>
         </message>
         <message>
-            <source>Right-click for options</source>
-            <translation>Clic dret per veure les opcions</translation>
-        </message>
-        <message>
             <source>60 seconds ago</source>
             <translation>Fa 60 segons</translation>
         </message>

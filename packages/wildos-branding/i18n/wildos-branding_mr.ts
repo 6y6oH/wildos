@@ -2586,10 +2586,6 @@
             <translation>टास्क व्यवस्थापक उघडा</translation>
         </message>
         <message>
-            <source>Right-click for options</source>
-            <translation>पर्यायांसाठी उजवे क्लिक करा</translation>
-        </message>
-        <message>
             <source>60 seconds ago</source>
             <translation>60 सेकंदांपूर्वी</translation>
         </message>

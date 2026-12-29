@@ -2588,10 +2588,6 @@
             <translation>Отвори Управљач задацима</translation>
         </message>
         <message>
-            <source>Right-click for options</source>
-            <translation>Кликните десним тастером за опције</translation>
-        </message>
-        <message>
             <source>60 seconds ago</source>
             <translation>Пре 60 секунди</translation>
         </message>
