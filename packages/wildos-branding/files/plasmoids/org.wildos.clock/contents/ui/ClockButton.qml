@@ -137,11 +137,11 @@ MouseArea {
             readonly property bool moon: button.clock.doNotDisturb
             readonly property int unread: button.clock.history.unreadNotificationsCount
             readonly property bool wanted: moon || unread > 0
-            readonly property real space: button.vertical ? 4 : 10
+            readonly property real space: button.vertical ? 4 : 8
             // How long it is along the bar, as drawn at Standard. The spring
             // runs in the same units, so changing the taskbar's size never
             // sets it off.
-            readonly property real length: moon ? 14 : button.vertical ? 18 : badge.width / button.s
+            readonly property real length: moon ? 14 : button.vertical ? 16 : badge.width / button.s
             readonly property real shown: Math.max(0, Math.min(1, room.value / (space + length)))
             // The number and the moon stay as they were while they leave.
             property string text: ""
@@ -197,8 +197,8 @@ MouseArea {
                 Rectangle {
                     id: badge
                     visible: !mark.showsMoon
-                    height: Math.round(18 * button.s)
-                    width: mark.text.length < 3 ? height : Math.max(height, Math.round(count.implicitWidth + 10 * button.s))
+                    height: Math.round(16 * button.s)
+                    width: mark.text.length < 3 ? height : Math.max(height, Math.round(count.implicitWidth + 8 * button.s))
                     radius: height / 2
                     color: UI.Style.accent
                     Accessible.ignored: true
@@ -211,9 +211,12 @@ MouseArea {
                         x: parent.width / 2 - (drawn.tightBoundingRect.x + drawn.tightBoundingRect.width / 2) / 16
                         y: parent.height / 2 - baselineOffset - (drawn.tightBoundingRect.y + drawn.tightBoundingRect.height / 2) / 16
                         text: mark.text
-                        size: (mark.text.length === 2 ? 10.5 : 11) * button.s
+                        size: (mark.text.length === 1 ? 10 : 9) * button.s
                         font.weight: UI.Style.weightSemiBold
                         color: UI.Style.textOnAccent
+                        // The usual text snaps to whole pixels, up to one off
+                        // the middle here.
+                        renderType: Text.CurveRendering
 
                         TextMetrics {
                             id: drawn

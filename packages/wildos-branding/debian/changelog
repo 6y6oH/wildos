@@ -1,3 +1,11 @@
+wildos-branding (0.1.350) trixie; urgency=medium
+
+  * The number of notifications beside the clock is smaller again, close to
+    a third smaller than it started, and sits exactly in the middle of its
+    circle at every taskbar size.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 18:50:00 +0000
+
 wildos-branding (0.1.349) trixie; urgency=medium
 
   * New icons for Notes, Remote, Music, Videos, Camera, Capture, Voice,
