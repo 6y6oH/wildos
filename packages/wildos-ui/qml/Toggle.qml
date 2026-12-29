@@ -63,31 +63,50 @@ T.Switch {
         width: 42
         height: 24
         radius: Style.radiusToggle
+        readonly property real outlineWidth: 1.5
         // Fades both ways in Fluent's 83ms.
         Behavior on color {
             ColorAnimation { duration: Style.hoverDuration }
         }
         color: control.checked ? (control.down ? Style.accentPressed : control.lit ? Style.accentHover : Style.accent)
             : control.down ? Style.surfaceControlPressed : control.lit ? Style.surfaceHover : Style.surfaceHoverClear
-        border.width: control.checked ? 0 : 1.5
+        border.width: control.checked ? 0 : outlineWidth
         border.color: Style.toggleOffBorder
 
         Rectangle {
             id: knob
-            readonly property real size: control.down || control.lit ? 17 : 15
-            readonly property real inset: (track.height - height) / 2
+            readonly property real base: 15
+            // The dark block on the accent fill reads a little smaller than
+            // the light block on the empty track; give it two pixels to match.
+            readonly property real grow: control.checked ? 2 : 0
+            readonly property real size: (control.down || control.lit ? 17 : 15) + grow
+            readonly property real inset: (track.height - base) / 2
+            // Where the middle of the block rests for this position. Keeping
+            // the centre separate from the size lets the block grow around it
+            // without moving, and keeps the travel independent of the
+            // stretch when pressed. The outline is inside the off track, so
+            // the on end takes the same width off the gap to the fill edge.
+            property real restCenter: inset + base / 2 - grow / 2
+                + control.visualPosition * (track.width - base - 2 * inset + track.outlineWidth)
+            // While held, a block at an end stretches towards the middle of
+            // the track, keeping its outer edge in place.
+            property real pressShift: control.down ? (0.5 - control.visualPosition) * 3 : 0
+
             width: size + (control.down ? 3 : 0)
             height: size
             radius: 4
-            y: inset
+            y: (track.height - height) / 2
+            x: restCenter + pressShift - width / 2
+            color: control.checked ? Style.accentDot : Style.toggleOffKnob
             // visualPosition follows a drag, and settles on 0 or 1 when the
             // switch is let go: the knob travels in WinUI's 167ms on the
             // standard curve, and grows and stretches in 83ms.
-            x: inset + control.visualPosition * (track.width - width - 2 * inset)
-            color: control.checked ? Style.accentDot : Style.toggleOffKnob
-            Behavior on x {
+            Behavior on restCenter {
                 enabled: !control.pressed
                 NumberAnimation { duration: Style.motionFast; easing: Style.easeStandard }
+            }
+            Behavior on pressShift {
+                NumberAnimation { duration: Style.motionFaster; easing: Style.easeStandard }
             }
             Behavior on width {
                 NumberAnimation { duration: Style.motionFaster; easing: Style.easeStandard }

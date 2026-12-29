@@ -8,7 +8,7 @@ Forwarded: not-needed
 
 --- a/src/declarativeimports/plasmacomponents3/SwitchIndicator.qml
 +++ b/src/declarativeimports/plasmacomponents3/SwitchIndicator.qml
-@@ -7,102 +7,81 @@
+@@ -7,102 +7,101 @@
  
  import QtQuick
  import QtQuick.Templates as T
@@ -37,31 +37,9 @@ Forwarded: not-needed
 -        imagePath: "widgets/switch"
 -        // FIXME
 -        colorSet: root.control.Kirigami.Theme.colorSet
+-    }
 +    required property T.AbstractButton control
 +    property alias handle: handle
-+
-+    readonly property bool lit: control.hovered && control.enabled
-+    readonly property color accent: Kirigami.Theme.highlightColor
-+    readonly property bool dark: Kirigami.ColorUtils.brightnessForColor(Kirigami.Theme.backgroundColor) === Kirigami.ColorUtils.Dark
-+
-+    Rectangle {
-+        id: track
-+        anchors.fill: parent
-+        radius: 7
-+        color: indicator.control.checked && !indicator.control.enabled ? Qt.alpha(Kirigami.Theme.textColor, 0.3)
-+            : indicator.control.checked
-+            ? (indicator.control.down ? Qt.darker(indicator.accent, indicator.dark ? 1.08 : 1.18)
-+               : indicator.lit ? (indicator.dark ? Qt.lighter(indicator.accent, 1.08) : Qt.darker(indicator.accent, 1.08))
-+               : indicator.accent)
-+            : Qt.alpha(Kirigami.Theme.textColor, indicator.control.down ? 0.12 : indicator.lit ? 0.08 : 0)
-+        border.width: indicator.control.checked ? 0 : 1.5
-+        border.color: Qt.alpha(Kirigami.Theme.textColor, indicator.dark ? 0.55 : 0.42)
-+
-+        Behavior on color {
-+            enabled: Kirigami.Units.shortDuration > 0
-+            ColorAnimation { duration: Kirigami.Units.shortDuration }
-+        }
-     }
  
 -    KSvg.FrameSvgItem {
 -        id: inactive
@@ -87,38 +65,76 @@ Forwarded: not-needed
 -            top: inactive.top
 -            bottom: inactive.bottom
 -            right: button.right
--        }
++    readonly property bool lit: control.hovered && control.enabled
++    readonly property color accent: Kirigami.Theme.highlightColor
++    readonly property bool dark: Kirigami.ColorUtils.brightnessForColor(Kirigami.Theme.backgroundColor) === Kirigami.ColorUtils.Dark
++
++    Rectangle {
++        id: track
++        anchors.fill: parent
++        radius: 7
++        readonly property real outlineWidth: 1.5
++        color: indicator.control.checked && !indicator.control.enabled ? Qt.alpha(Kirigami.Theme.textColor, 0.3)
++            : indicator.control.checked
++            ? (indicator.control.down ? Qt.darker(indicator.accent, indicator.dark ? 1.08 : 1.18)
++               : indicator.lit ? (indicator.dark ? Qt.lighter(indicator.accent, 1.08) : Qt.darker(indicator.accent, 1.08))
++               : indicator.accent)
++            : Qt.alpha(Kirigami.Theme.textColor, indicator.control.down ? 0.12 : indicator.lit ? 0.08 : 0)
++        border.width: indicator.control.checked ? 0 : outlineWidth
++        border.color: Qt.alpha(Kirigami.Theme.textColor, indicator.dark ? 0.55 : 0.42)
++
++        Behavior on color {
++            enabled: Kirigami.Units.shortDuration > 0
++            ColorAnimation { duration: Kirigami.Units.shortDuration }
+         }
 -        imagePath: "widgets/switch"
 -        prefix: "active"
--    }
+     }
 -    KSvg.SvgItem {
 -        id: button
+-
+-        x: Math.max(0, Math.min(parent.width - width, root.control.visualPosition * parent.width - (width / 2)))
+ 
+-        anchors.verticalCenter: parent.verticalCenter
 +    Rectangle {
 +        id: handle
  
--        x: Math.max(0, Math.min(parent.width - width, root.control.visualPosition * parent.width - (width / 2)))
-+        readonly property real size: indicator.control.down || indicator.lit ? 17 : 15
-+        readonly property real inset: (parent.height - height) / 2
- 
--        anchors.verticalCenter: parent.verticalCenter
--
 -        svg: switchSvg
 -        elementId: root.control.down ? "handle-pressed" : (root.control.hovered || root.control.focus ? "handle-hover" : "handle")
--
--        implicitWidth: naturalSize.width
--        implicitHeight: naturalSize.height
++        readonly property real base: 15
++        // The highlightedTextColor block on the accent fill reads a little
++        // smaller than the textColor block on the empty track; give it two
++        // pixels to match.
++        readonly property real grow: indicator.control.checked ? 2 : 0
++        readonly property real size: (indicator.control.down || indicator.lit ? 17 : 15) + grow
++        readonly property real inset: (parent.height - base) / 2
++        // Where the middle of the block rests for this position. Keeping
++        // the centre separate from the size lets the block grow around it
++        // without moving, and keeps the travel independent of the
++        // stretch when pressed. The outline is inside the off track, so
++        // the on end takes the same width off the gap to the fill edge.
++        property real restCenter: inset + base / 2 - grow / 2
++            + indicator.control.visualPosition * (parent.width - base - 2 * inset + track.outlineWidth)
++        // While held, a block at an end stretches towards the middle of
++        // the track, keeping its outer edge in place.
++        property real pressShift: indicator.control.down ? (0.5 - indicator.control.visualPosition) * 3 : 0
++
 +        // x rather than anchors, so the block can be dragged.
-+        x: inset + indicator.control.visualPosition * (parent.width - width - 2 * inset)
-+        y: inset
++        x: restCenter + pressShift - width / 2
++        y: (parent.height - height) / 2
 +        width: size + (indicator.control.down ? 3 : 0)
 +        height: size
 +        radius: 4
 +        color: indicator.control.checked ? Kirigami.Theme.highlightedTextColor : Kirigami.Theme.textColor
  
-         Behavior on x {
+-        implicitWidth: naturalSize.width
+-        implicitHeight: naturalSize.height
+-
+-        Behavior on x {
 -            enabled: !root.control.down && Kirigami.Units.shortDuration > 0
 -            // Can't use XAnimator, since it doesn't update x during the animation, so the active
 -            // background is not animated.
++        Behavior on restCenter {
 +            enabled: !indicator.control.pressed && Kirigami.Units.shortDuration > 0
              NumberAnimation {
                  duration: Kirigami.Units.shortDuration
@@ -134,7 +150,7 @@ Forwarded: not-needed
 -            implicitHeight: naturalSize.height
 -            elementId: "handle-shadow"
 -            visible: enabled && !root.control.down
-+        Behavior on width {
++        Behavior on pressShift {
 +            enabled: Kirigami.Units.shortDuration > 0
 +            NumberAnimation { duration: Kirigami.Units.shortDuration }
          }
@@ -153,11 +169,15 @@ Forwarded: not-needed
 -                    easing.type: Easing.OutCubic
 -                }
 -            }
-+        Behavior on height {
++        Behavior on width {
 +            enabled: Kirigami.Units.shortDuration > 0
 +            NumberAnimation { duration: Kirigami.Units.shortDuration }
          }
-     }
++        Behavior on height {
++            enabled: Kirigami.Units.shortDuration > 0
++            NumberAnimation { duration: Kirigami.Units.shortDuration }
++        }
++    }
 +
 +    Rectangle {
 +        anchors.fill: parent
@@ -167,5 +187,5 @@ Forwarded: not-needed
 +        color: "transparent"
 +        border.width: 2
 +        border.color: Kirigami.Theme.focusColor
-+    }
+     }
  }

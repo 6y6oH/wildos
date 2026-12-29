@@ -1,3 +1,10 @@
+wildos-ui (0.1.109) trixie; urgency=medium
+
+  * Switches no longer shift when the pointer comes over them, turn on as
+    smoothly as they turn off, and look the same size in both positions.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 09:55:00 +0000
+
 wildos-ui (0.1.108) trixie; urgency=medium
 
   * Switches are squared, with a square block, to match Wild OS Mobile.
