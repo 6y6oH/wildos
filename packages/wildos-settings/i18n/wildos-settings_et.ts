@@ -24507,6 +24507,10 @@
             <source>Never</source>
             <translation>Mitte kunagi</translation>
         </message>
+        <message>
+            <source>Installed since the last restart</source>
+            <translation>Paigaldatud pärast viimast taaskäivitust</translation>
+        </message>
     </context>
     <context>
         <name>Updates</name>

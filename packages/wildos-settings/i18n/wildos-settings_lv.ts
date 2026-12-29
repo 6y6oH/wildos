@@ -24523,6 +24523,10 @@
             <source>Never</source>
             <translation>Nekad</translation>
         </message>
+        <message>
+            <source>Installed since the last restart</source>
+            <translation>Instalēts kopš pēdējās restartēšanas</translation>
+        </message>
     </context>
     <context>
         <name>Updates</name>

@@ -24507,6 +24507,10 @@
             <source>Never</source>
             <translation>Aldri</translation>
         </message>
+        <message>
+            <source>Installed since the last restart</source>
+            <translation>Installert siden forrige omstart</translation>
+        </message>
     </context>
     <context>
         <name>Updates</name>

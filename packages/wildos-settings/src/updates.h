@@ -79,6 +79,9 @@ class Updates : public QObject
     // nothing was kept back.
     Q_PROPERTY(QString keptBack READ keptBack NOTIFY stateChanged)
     Q_PROPERTY(bool restartNeeded READ restartNeeded NOTIFY restartNeededChanged)
+    // When this computer started. What was installed since is what a restart
+    // finishes.
+    Q_PROPERTY(QDateTime startedAt READ startedAt CONSTANT)
     Q_PROPERTY(bool available READ available CONSTANT)
     // Wild OS builds: the one installed and the one waiting, 0 when unknown
     // or nothing from Wild OS is waiting. A build is the +rN every Wild OS
@@ -118,6 +121,7 @@ public:
     QString skippedSources() const { return m_skipped; }
     QString keptBack() const { return m_keptBack; }
     bool restartNeeded() const { return m_restartNeeded; }
+    QDateTime startedAt() const;
     bool available() const;
     int installedBuild() const { return m_installedBuild; }
     int pendingBuild() const { return m_pendingBuild; }

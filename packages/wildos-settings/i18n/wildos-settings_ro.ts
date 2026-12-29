@@ -24523,6 +24523,10 @@
             <source>Never</source>
             <translation>Niciodată</translation>
         </message>
+        <message>
+            <source>Installed since the last restart</source>
+            <translation>Instalate de la ultima repornire</translation>
+        </message>
     </context>
     <context>
         <name>Updates</name>

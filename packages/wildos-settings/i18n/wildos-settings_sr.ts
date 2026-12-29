@@ -24523,6 +24523,10 @@
             <source>Never</source>
             <translation>Никада</translation>
         </message>
+        <message>
+            <source>Installed since the last restart</source>
+            <translation>Инсталирано од последњег поновног покретања</translation>
+        </message>
     </context>
     <context>
         <name>Updates</name>

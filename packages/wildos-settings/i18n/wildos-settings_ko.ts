@@ -24491,6 +24491,10 @@
             <source>Never</source>
             <translation>안 함</translation>
         </message>
+        <message>
+            <source>Installed since the last restart</source>
+            <translation>마지막으로 다시 시작한 이후 설치됨</translation>
+        </message>
     </context>
     <context>
         <name>Updates</name>

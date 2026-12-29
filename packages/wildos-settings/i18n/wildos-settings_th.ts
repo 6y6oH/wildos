@@ -24491,6 +24491,10 @@
             <source>Never</source>
             <translation>ไม่เลย</translation>
         </message>
+        <message>
+            <source>Installed since the last restart</source>
+            <translation>ติดตั้งตั้งแต่เริ่มระบบใหม่ครั้งล่าสุด</translation>
+        </message>
     </context>
     <context>
         <name>Updates</name>

@@ -24539,6 +24539,10 @@
             <source>Never</source>
             <translation>Nikoli</translation>
         </message>
+        <message>
+            <source>Installed since the last restart</source>
+            <translation>Nameščeno od zadnjega vnovičnega zagona</translation>
+        </message>
     </context>
     <context>
         <name>Updates</name>

@@ -24523,6 +24523,10 @@
             <source>Never</source>
             <translation>Nikdy</translation>
         </message>
+        <message>
+            <source>Installed since the last restart</source>
+            <translation>Nainštalované od posledného reštartu</translation>
+        </message>
     </context>
     <context>
         <name>Updates</name>
