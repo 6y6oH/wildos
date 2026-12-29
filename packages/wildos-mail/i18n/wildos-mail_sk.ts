@@ -7646,37 +7646,6 @@ bola prečítaná %4.</translation>
         </message>
     </context>
     <context>
-        <name>Splash</name>
-        <message>
-            <source>Calendar</source>
-            <translation>Kalendár</translation>
-        </message>
-        <message>
-            <source>Opening your calendar</source>
-            <translation>Otvára sa váš kalendár</translation>
-        </message>
-        <message>
-            <source>Google, iCloud and CalDAV calendars</source>
-            <translation>Kalendáre Google, iCloud a CalDAV</translation>
-        </message>
-        <message>
-            <source>Reminders from sign-in</source>
-            <translation>Pripomienky od prihlásenia</translation>
-        </message>
-        <message>
-            <source>Mail</source>
-            <translation>Pošta</translation>
-        </message>
-        <message>
-            <source>Opening your inbox</source>
-            <translation>Otvára sa vaša doručená pošta</translation>
-        </message>
-        <message>
-            <source>Gmail, iCloud and other IMAP accounts</source>
-            <translation>Gmail, iCloud a ďalšie účty IMAP</translation>
-        </message>
-    </context>
-    <context>
         <name>SuggestionList</name>
         <message>
             <source>Suggested people</source>

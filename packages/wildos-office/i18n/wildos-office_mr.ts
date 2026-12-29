@@ -840,39 +840,4 @@
             <translation>आकृत्या विलीन करा</translation>
         </message>
     </context>
-    <context>
-        <name>Splash</name>
-        <message>
-            <source>Starting up</source>
-            <translation>सुरू होत आहे</translation>
-        </message>
-        <message>
-            <source>Opening %1</source>
-            <translation>%1 उघडत आहे</translation>
-        </message>
-        <message>
-            <source>Opening a new workbook</source>
-            <translation>नवीन वर्कबुक उघडत आहे</translation>
-        </message>
-        <message>
-            <source>Opening a new presentation</source>
-            <translation>नवीन सादरीकरण उघडत आहे</translation>
-        </message>
-        <message>
-            <source>Opening a new document</source>
-            <translation>नवीन दस्तऐवज उघडत आहे</translation>
-        </message>
-        <message>
-            <source>Opens and saves Excel files</source>
-            <translation>Excel फाइल्स उघडते आणि जतन करते</translation>
-        </message>
-        <message>
-            <source>Opens and saves PowerPoint files</source>
-            <translation>PowerPoint फाइल्स उघडते आणि जतन करते</translation>
-        </message>
-        <message>
-            <source>Opens and saves Word files</source>
-            <translation>Word फाइल्स उघडते आणि जतन करते</translation>
-        </message>
-    </context>
 </TS>

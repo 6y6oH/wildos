@@ -840,39 +840,4 @@
             <translation>Koppla former</translation>
         </message>
     </context>
-    <context>
-        <name>Splash</name>
-        <message>
-            <source>Starting up</source>
-            <translation>Startar</translation>
-        </message>
-        <message>
-            <source>Opening %1</source>
-            <translation>Öppnar %1</translation>
-        </message>
-        <message>
-            <source>Opening a new workbook</source>
-            <translation>Öppnar en ny arbetsbok</translation>
-        </message>
-        <message>
-            <source>Opening a new presentation</source>
-            <translation>Öppnar en ny presentation</translation>
-        </message>
-        <message>
-            <source>Opening a new document</source>
-            <translation>Öppnar ett nytt dokument</translation>
-        </message>
-        <message>
-            <source>Opens and saves Excel files</source>
-            <translation>Öppnar och sparar Excel-filer</translation>
-        </message>
-        <message>
-            <source>Opens and saves PowerPoint files</source>
-            <translation>Öppnar och sparar PowerPoint-filer</translation>
-        </message>
-        <message>
-            <source>Opens and saves Word files</source>
-            <translation>Öppnar och sparar Word-filer</translation>
-        </message>
-    </context>
 </TS>

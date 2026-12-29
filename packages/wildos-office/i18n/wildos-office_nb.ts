@@ -840,39 +840,4 @@
             <translation>Slå sammen figurer</translation>
         </message>
     </context>
-    <context>
-        <name>Splash</name>
-        <message>
-            <source>Starting up</source>
-            <translation>Starter opp</translation>
-        </message>
-        <message>
-            <source>Opening %1</source>
-            <translation>Åpner %1</translation>
-        </message>
-        <message>
-            <source>Opening a new workbook</source>
-            <translation>Åpner en ny arbeidsbok</translation>
-        </message>
-        <message>
-            <source>Opening a new presentation</source>
-            <translation>Åpner en ny presentasjon</translation>
-        </message>
-        <message>
-            <source>Opening a new document</source>
-            <translation>Åpner et nytt dokument</translation>
-        </message>
-        <message>
-            <source>Opens and saves Excel files</source>
-            <translation>Åpner og lagrer Excel-filer</translation>
-        </message>
-        <message>
-            <source>Opens and saves PowerPoint files</source>
-            <translation>Åpner og lagrer PowerPoint-filer</translation>
-        </message>
-        <message>
-            <source>Opens and saves Word files</source>
-            <translation>Åpner og lagrer Word-filer</translation>
-        </message>
-    </context>
 </TS>

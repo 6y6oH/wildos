@@ -5,15 +5,18 @@
 #include <KConfigGroup>
 #include <KDesktopFile>
 
+#include <QBuffer>
 #include <QCoreApplication>
 #include <QDBusConnection>
 #include <QDBusMessage>
 #include <QDBusPendingCall>
 #include <QFile>
 #include <QFileInfo>
+#include <QIcon>
 #include <QJsonArray>
 #include <QJsonDocument>
 #include <QJsonObject>
+#include <QPixmap>
 #include <QPointer>
 #include <QProcess>
 #include <QStandardPaths>
@@ -37,10 +40,33 @@ constexpr int feedbackSettleMs = 300;
 // After a start, wait for the app to settle before noting which files it
 // read, so the list covers what it needs to show its window.
 constexpr int sampleAfterMs = 20000;
-
+// The only apps whose icon comes up in the middle of the screen while they
+// start: Write, Tables, Slides, Mail and Ganger. A Windows app has the same
+// screen, which its own client asks for. No other app has one.
+const QStringList hasOpening{QStringLiteral("libreoffice-writer"), QStringLiteral("libreoffice-calc"), QStringLiteral("libreoffice-impress"),
+                             QStringLiteral("org.wildos.mail"), QStringLiteral("Ganger")};
+// An app with its window up by now opens straight into it; after this its
+// icon shows while it starts. At 400 ms it came up for ordinary openings
+// (Settings takes 400 to 700 on a fast PC), which was tiring to look at.
+constexpr int quickMs = 1000;
+// Most apps are up before this, so their icon is never drawn for nothing.
+constexpr int iconAfterMs = 700;
 // A process can be this much older than its launch: the click is heard of a
 // moment after it, and the kernel counts in hundredths of a second.
 constexpr double startedBeforeMs = 200;
+
+void tellOpening(const QString &method, const QVariantList &arguments)
+{
+    QDBusMessage call = QDBusMessage::createMethodCall(QStringLiteral("org.kde.KWin"), QStringLiteral("/org/wildos/Opening"),
+                                                       QStringLiteral("org.wildos.Opening"), method);
+    call.setArguments(arguments);
+    QDBusConnection::sessionBus().asyncCall(call);
+}
+
+QString openingId(const QString &launch)
+{
+    return QStringLiteral("launch-") + launch;
+}
 
 // Programs that only start the real one, so their names say nothing about
 // the window that will appear.
@@ -223,29 +249,62 @@ void Launcher::activationStarted(Activation *activation, const QString &appId)
     launch.giveUpTimer->setInterval(launch.windowsMode ? giveUpWindowsModeMs : giveUpMs);
     connect(launch.giveUpTimer, &QTimer::timeout, this, [this, id] {
         qInfo("wildos-launchd: %s opened no window", qPrintable(m_launches.value(id).desktopId));
-        finish(id);
+        finish(id, false);
     });
     launch.giveUpTimer->start();
     m_launches.insert(id, launch);
     Q_EMIT LaunchWaiting(desktopId);
+    if (hasOpening.contains(desktopId)) {
+        showOpening(launch, desktop.readName(), desktop.readIcon());
+    }
 
     connect(activation, &Activation::finished, this, [this, id] {
         QTimer::singleShot(feedbackSettleMs, this, [this, id] {
             const auto it = m_launches.constFind(id);
             if (it != m_launches.constEnd() && anyOpen(it->keys)) {
-                finish(id);
+                finish(id, true);
             }
         });
     });
 }
 
-void Launcher::finish(const QString &id)
+void Launcher::showOpening(const Launch &launch, const QString &title, const QString &icon)
+{
+    const QJsonObject state{{QStringLiteral("app"), launch.desktopId},
+                            {QStringLiteral("title"), title},
+                            {QStringLiteral("after"), quickMs},
+                            {QStringLiteral("keys"), QJsonArray::fromStringList(launch.keys)},
+                            {QStringLiteral("unit"), QString(QStringLiteral("app-") + escapeUnitName(launch.desktopId))}};
+    const QString id = launch.id;
+    tellOpening(QStringLiteral("Launch"), {openingId(id), QString::fromUtf8(QJsonDocument(state).toJson(QJsonDocument::Compact))});
+    QTimer::singleShot(iconAfterMs, this, [this, id, icon] {
+        if (!m_launches.contains(id)) {
+            return;
+        }
+        // Twice the size it is drawn at, for a screen at 200%.
+        const QSize size(256, 256);
+        QPixmap picture = (icon.startsWith(QLatin1Char('/')) ? QIcon(icon) : QIcon::fromTheme(icon)).pixmap(size, 1.0);
+        if (picture.isNull()) {
+            picture = QIcon::fromTheme(QStringLiteral("application-x-executable")).pixmap(size, 1.0);
+        }
+        QByteArray png;
+        QBuffer buffer(&png);
+        buffer.open(QIODevice::WriteOnly);
+        picture.save(&buffer, "PNG");
+        tellOpening(QStringLiteral("Icon"), {openingId(id), png});
+    });
+}
+
+void Launcher::finish(const QString &id, bool opened)
 {
     auto it = m_launches.find(id);
     if (it == m_launches.end()) {
         return;
     }
     const QString desktopId = it->desktopId;
+    if (hasOpening.contains(desktopId)) {
+        tellOpening(QStringLiteral("Finish"), {openingId(id), opened ? QStringLiteral("fade") : QStringLiteral("back")});
+    }
     delete it->giveUpTimer;
     m_launches.erase(it);
     Q_EMIT LaunchEnded(desktopId);
@@ -305,7 +364,7 @@ void Launcher::Windows(const QString &json)
         if (!launch.windowsMode) {
             sampleLater(launch.desktopId, added.value(QStringLiteral("pid")).toInt());
         }
-        finish(id);
+        finish(id, true);
         found = true;
     }
     // A window nothing names, from a process begun since the only app on its
@@ -316,7 +375,7 @@ void Launcher::Windows(const QString &json)
         const double age = processAge(pid);
         if (age >= 0 && age <= double(launch.clock.elapsed()) + startedBeforeMs) {
             qInfo("wildos-launchd: %s opened under another name in %lld ms", qPrintable(launch.desktopId), launch.clock.elapsed());
-            finish(ids.first());
+            finish(ids.first(), true);
         }
     }
 }
@@ -371,7 +430,7 @@ void Launcher::unitRemoved(const QString &name, const QDBusObjectPath &)
         QTimer::singleShot(handOverGraceMs, this, [this, id] {
             if (m_launches.contains(id)) {
                 qInfo("wildos-launchd: %s ended without a window", qPrintable(m_launches.value(id).desktopId));
-                finish(id);
+                finish(id, false);
             }
         });
     }

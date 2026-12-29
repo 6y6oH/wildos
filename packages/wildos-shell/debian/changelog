@@ -1,3 +1,10 @@
+wildos-shell (0.1.145) trixie; urgency=medium
+
+  * Write, Tables, Slides, Mail and Ganger can show the opening screen Windows
+    apps have.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 23:50:00 +0000
+
 wildos-shell (0.1.144) trixie; urgency=medium
 
   * Windows apps have their opening screen again. It went with the icons other

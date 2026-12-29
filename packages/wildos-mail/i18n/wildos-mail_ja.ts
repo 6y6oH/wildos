@@ -7630,37 +7630,6 @@ was read on %4.</source>
         </message>
     </context>
     <context>
-        <name>Splash</name>
-        <message>
-            <source>Calendar</source>
-            <translation>カレンダー</translation>
-        </message>
-        <message>
-            <source>Opening your calendar</source>
-            <translation>カレンダーを開いています</translation>
-        </message>
-        <message>
-            <source>Google, iCloud and CalDAV calendars</source>
-            <translation>Google、iCloud、CalDAV のカレンダー</translation>
-        </message>
-        <message>
-            <source>Reminders from sign-in</source>
-            <translation>サインイン時からのリマインダー</translation>
-        </message>
-        <message>
-            <source>Mail</source>
-            <translation>メール</translation>
-        </message>
-        <message>
-            <source>Opening your inbox</source>
-            <translation>受信トレイを開いています</translation>
-        </message>
-        <message>
-            <source>Gmail, iCloud and other IMAP accounts</source>
-            <translation>Gmail、iCloud、その他の IMAP アカウント</translation>
-        </message>
-    </context>
-    <context>
         <name>SuggestionList</name>
         <message>
             <source>Suggested people</source>

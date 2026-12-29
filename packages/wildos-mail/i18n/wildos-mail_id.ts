@@ -7630,37 +7630,6 @@ telah dibaca pada %4.</translation>
         </message>
     </context>
     <context>
-        <name>Splash</name>
-        <message>
-            <source>Calendar</source>
-            <translation>Kalender</translation>
-        </message>
-        <message>
-            <source>Opening your calendar</source>
-            <translation>Membuka kalender Anda</translation>
-        </message>
-        <message>
-            <source>Google, iCloud and CalDAV calendars</source>
-            <translation>Kalender Google, iCloud, dan CalDAV</translation>
-        </message>
-        <message>
-            <source>Reminders from sign-in</source>
-            <translation>Pengingat dari proses masuk</translation>
-        </message>
-        <message>
-            <source>Mail</source>
-            <translation>Surat</translation>
-        </message>
-        <message>
-            <source>Opening your inbox</source>
-            <translation>Membuka kotak masuk Anda</translation>
-        </message>
-        <message>
-            <source>Gmail, iCloud and other IMAP accounts</source>
-            <translation>Gmail, iCloud, dan akun IMAP lainnya</translation>
-        </message>
-    </context>
-    <context>
         <name>SuggestionList</name>
         <message>
             <source>Suggested people</source>

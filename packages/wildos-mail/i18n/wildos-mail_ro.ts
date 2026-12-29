@@ -7646,37 +7646,6 @@ a fost citit la %4.</translation>
         </message>
     </context>
     <context>
-        <name>Splash</name>
-        <message>
-            <source>Calendar</source>
-            <translation>Calendar</translation>
-        </message>
-        <message>
-            <source>Opening your calendar</source>
-            <translation>Se deschide calendarul</translation>
-        </message>
-        <message>
-            <source>Google, iCloud and CalDAV calendars</source>
-            <translation>Calendare Google, iCloud și CalDAV</translation>
-        </message>
-        <message>
-            <source>Reminders from sign-in</source>
-            <translation>Mementouri de la conectare</translation>
-        </message>
-        <message>
-            <source>Mail</source>
-            <translation>Poștă</translation>
-        </message>
-        <message>
-            <source>Opening your inbox</source>
-            <translation>Se deschide inbox-ul</translation>
-        </message>
-        <message>
-            <source>Gmail, iCloud and other IMAP accounts</source>
-            <translation>Gmail, iCloud și alte conturi IMAP</translation>
-        </message>
-    </context>
-    <context>
         <name>SuggestionList</name>
         <message>
             <source>Suggested people</source>

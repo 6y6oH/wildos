@@ -840,39 +840,4 @@
             <translation>Îmbinare forme</translation>
         </message>
     </context>
-    <context>
-        <name>Splash</name>
-        <message>
-            <source>Starting up</source>
-            <translation>Se pornește</translation>
-        </message>
-        <message>
-            <source>Opening %1</source>
-            <translation>Se deschide %1</translation>
-        </message>
-        <message>
-            <source>Opening a new workbook</source>
-            <translation>Se deschide un registru nou</translation>
-        </message>
-        <message>
-            <source>Opening a new presentation</source>
-            <translation>Se deschide o prezentare nouă</translation>
-        </message>
-        <message>
-            <source>Opening a new document</source>
-            <translation>Se deschide un document nou</translation>
-        </message>
-        <message>
-            <source>Opens and saves Excel files</source>
-            <translation>Deschide și salvează fișiere Excel</translation>
-        </message>
-        <message>
-            <source>Opens and saves PowerPoint files</source>
-            <translation>Deschide și salvează fișiere PowerPoint</translation>
-        </message>
-        <message>
-            <source>Opens and saves Word files</source>
-            <translation>Deschide și salvează fișiere Word</translation>
-        </message>
-    </context>
 </TS>

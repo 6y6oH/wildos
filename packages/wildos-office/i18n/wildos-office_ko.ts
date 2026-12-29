@@ -840,39 +840,4 @@
             <translation>도형 병합</translation>
         </message>
     </context>
-    <context>
-        <name>Splash</name>
-        <message>
-            <source>Starting up</source>
-            <translation>시작하는 중</translation>
-        </message>
-        <message>
-            <source>Opening %1</source>
-            <translation>%1 여는 중</translation>
-        </message>
-        <message>
-            <source>Opening a new workbook</source>
-            <translation>새 통합 문서 여는 중</translation>
-        </message>
-        <message>
-            <source>Opening a new presentation</source>
-            <translation>새 프레젠테이션 여는 중</translation>
-        </message>
-        <message>
-            <source>Opening a new document</source>
-            <translation>새 문서 여는 중</translation>
-        </message>
-        <message>
-            <source>Opens and saves Excel files</source>
-            <translation>Excel 파일을 열고 저장합니다</translation>
-        </message>
-        <message>
-            <source>Opens and saves PowerPoint files</source>
-            <translation>PowerPoint 파일을 열고 저장합니다</translation>
-        </message>
-        <message>
-            <source>Opens and saves Word files</source>
-            <translation>Word 파일을 열고 저장합니다</translation>
-        </message>
-    </context>
 </TS>

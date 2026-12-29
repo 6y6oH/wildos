@@ -67,6 +67,10 @@ constexpr QSizeF pressStart(36, 32);
 // A window this soon after a click in Start, Files or the desktop is what
 // the click opened.
 constexpr double placeMs = 2000;
+// An app with no window by now may never have one: some only put an icon by
+// the clock. It waits on the taskbar and the desktop is clear again.
+constexpr int ownMostMs = 10000;
+
 bool modifier(Qt::Key key)
 {
     switch (key) {
@@ -242,11 +246,49 @@ void OpeningEffect::Show(const QString &id, const QString &state, const QByteArr
     }
     Item &item = *add(id);
     read(item, state);
-    QImage picture;
-    picture.loadFromData(icon);
-    item.scene.setIcon(picture);
+    Icon(id, icon);
     takePress(item);
     lift(item);
+}
+
+void OpeningEffect::Icon(const QString &id, const QByteArray &icon)
+{
+    if (Item *item = find(id)) {
+        QImage picture;
+        picture.loadFromData(icon);
+        item->scene.setIcon(picture);
+    }
+}
+
+void OpeningEffect::Launch(const QString &id, const QString &launch)
+{
+    if (id.isEmpty()) {
+        return;
+    }
+    Item &item = *add(id);
+    const QJsonObject o = QJsonDocument::fromJson(launch.toUtf8()).object();
+    item.own = true;
+    item.app = o.value(QLatin1String("app")).toString();
+    item.title = o.value(QLatin1String("title")).toString();
+    item.unit = o.value(QLatin1String("unit")).toString();
+    const QJsonArray keys = o.value(QLatin1String("keys")).toArray();
+    for (const QJsonValue &key : keys) {
+        item.names.append(key.toString());
+    }
+    item.escape = parkAction;
+    takePress(item);
+    const int after = std::max(0, o.value(QLatin1String("after")).toInt());
+    QTimer::singleShot(after, this, [this, id] {
+        if (Item *late = find(id); late && !late->parked && !late->scene.visible()) {
+            lift(*late);
+        }
+    });
+    QTimer::singleShot(after + ownMostMs, this, [this, id] {
+        if (Item *late = find(id)) {
+            park(*late);
+        }
+    });
+    changed();
 }
 
 OpeningEffect::Item *OpeningEffect::add(const QString &id)
@@ -492,6 +534,42 @@ void OpeningEffect::drop(const QString &id)
     });
 }
 
+// Whether this is the window an app that opens its own was started for. The
+// launch daemon decides the same way (Launcher::Windows).
+bool OpeningEffect::isWindowOf(const Item &item, EffectWindow *w) const
+{
+    const Window *window = w->window();
+    if (!window->isSplash() && (!window->isNormalWindow() || window->isTransient() || window->skipTaskbar())) {
+        return false;
+    }
+    // A minimised file copy goes under its app's name but is plasmashell's.
+    if (window->resourceName() == QLatin1String("plasmashell")) {
+        return false;
+    }
+    if (item.names.contains(window->desktopFileName().toLower()) || item.names.contains(window->resourceClass().toLower())) {
+        return true;
+    }
+    if (item.unit.isEmpty() || w->pid() <= 0) {
+        return false;
+    }
+    QFile file(QStringLiteral("/proc/%1/cgroup").arg(w->pid()));
+    if (!file.open(QIODevice::ReadOnly)) {
+        return false;
+    }
+    const QString unit = QString::fromUtf8(file.readAll()).trimmed().section(QLatin1Char('\n'), -1).section(QLatin1Char('/'), -1);
+    return unit.startsWith(item.unit + QLatin1Char('@')) || (unit.startsWith(item.unit + QLatin1Char('-')) && unit.endsWith(QLatin1String(".scope")));
+}
+
+// A click anywhere else is someone getting on with something: the icon goes
+// to wait on the taskbar, out of the way, and the click goes where it would
+// have gone.
+void OpeningEffect::clickedAway()
+{
+    if (Item *item = middle(); item && item->own) {
+        park(*item);
+    }
+}
+
 // Nobody said it was coming, as with another window of an app already
 // open, but it was clicked open a moment ago.
 void OpeningEffect::openFromPress(EffectWindow *w)
@@ -514,7 +592,7 @@ void OpeningEffect::windowAdded(EffectWindow *w)
         if (i->id.isEmpty() || i->window) {
             continue;
         }
-        if (i->pid && i->pid == uint(w->pid())) {
+        if (i->own ? isWindowOf(*i, w) : i->pid && i->pid == uint(w->pid())) {
             item = i.get();
             break;
         }
@@ -532,6 +610,14 @@ void OpeningEffect::windowAdded(EffectWindow *w)
         });
         changed();
     };
+    if (item->own && !item->parked && !item->scene.visible()) {
+        // Ready before its icon was due.
+        if (item->origin && !item->fromBar) {
+            w->setData(OpenFromRole, QRectF(*item->origin - QPointF(pressStart.width() / 2, pressStart.height() / 2), pressStart));
+        }
+        forget();
+        return;
+    }
     Window *front = workspace()->activeWindow();
     if (front == w->window()) {
         front = m_active == front ? m_activeBefore : m_active;
@@ -794,6 +880,7 @@ bool OpeningEffect::pointerButton(PointerButtonEvent *event)
     Item *item = nullptr;
     const QString button = buttonAt(event->position, &item);
     if (!item) {
+        clickedAway();
         if (event->button == Qt::LeftButton) {
             pressed(event->position);
         } else {
@@ -813,6 +900,7 @@ bool OpeningEffect::touchDown(qint32 id, const QPointF &pos, std::chrono::micros
     Item *item = nullptr;
     const QString button = buttonAt(pos, &item);
     if (!item) {
+        clickedAway();
         pressed(pos);
         return false;
     }

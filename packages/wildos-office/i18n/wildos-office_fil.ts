@@ -840,39 +840,4 @@
             <translation>Pagsamahin ang mga hugis</translation>
         </message>
     </context>
-    <context>
-        <name>Splash</name>
-        <message>
-            <source>Starting up</source>
-            <translation>Nagsisimula</translation>
-        </message>
-        <message>
-            <source>Opening %1</source>
-            <translation>Binubuksan ang %1</translation>
-        </message>
-        <message>
-            <source>Opening a new workbook</source>
-            <translation>Binubuksan ang bagong workbook</translation>
-        </message>
-        <message>
-            <source>Opening a new presentation</source>
-            <translation>Binubuksan ang bagong presentasyon</translation>
-        </message>
-        <message>
-            <source>Opening a new document</source>
-            <translation>Binubuksan ang bagong dokumento</translation>
-        </message>
-        <message>
-            <source>Opens and saves Excel files</source>
-            <translation>Nagbubukas at nagse-save ng mga Excel file</translation>
-        </message>
-        <message>
-            <source>Opens and saves PowerPoint files</source>
-            <translation>Nagbubukas at nagse-save ng mga PowerPoint file</translation>
-        </message>
-        <message>
-            <source>Opens and saves Word files</source>
-            <translation>Nagbubukas at nagse-save ng mga Word file</translation>
-        </message>
-    </context>
 </TS>

@@ -840,39 +840,4 @@
             <translation>Sloučit obrazce</translation>
         </message>
     </context>
-    <context>
-        <name>Splash</name>
-        <message>
-            <source>Starting up</source>
-            <translation>Spouštění</translation>
-        </message>
-        <message>
-            <source>Opening %1</source>
-            <translation>Otevírání %1</translation>
-        </message>
-        <message>
-            <source>Opening a new workbook</source>
-            <translation>Otevírání nového sešitu</translation>
-        </message>
-        <message>
-            <source>Opening a new presentation</source>
-            <translation>Otevírání nové prezentace</translation>
-        </message>
-        <message>
-            <source>Opening a new document</source>
-            <translation>Otevírání nového dokumentu</translation>
-        </message>
-        <message>
-            <source>Opens and saves Excel files</source>
-            <translation>Otevírá a ukládá soubory Excelu</translation>
-        </message>
-        <message>
-            <source>Opens and saves PowerPoint files</source>
-            <translation>Otevírá a ukládá soubory PowerPointu</translation>
-        </message>
-        <message>
-            <source>Opens and saves Word files</source>
-            <translation>Otevírá a ukládá soubory Wordu</translation>
-        </message>
-    </context>
 </TS>

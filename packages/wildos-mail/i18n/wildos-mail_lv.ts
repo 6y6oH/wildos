@@ -7646,37 +7646,6 @@ tika izlasīts %4.</translation>
         </message>
     </context>
     <context>
-        <name>Splash</name>
-        <message>
-            <source>Calendar</source>
-            <translation>Kalendārs</translation>
-        </message>
-        <message>
-            <source>Opening your calendar</source>
-            <translation>Notiek kalendāra atvēršana</translation>
-        </message>
-        <message>
-            <source>Google, iCloud and CalDAV calendars</source>
-            <translation>Google, iCloud un CalDAV kalendāri</translation>
-        </message>
-        <message>
-            <source>Reminders from sign-in</source>
-            <translation>Atgādinājumi no pierakstīšanās</translation>
-        </message>
-        <message>
-            <source>Mail</source>
-            <translation>Pasts</translation>
-        </message>
-        <message>
-            <source>Opening your inbox</source>
-            <translation>Notiek iesūtnes atvēršana</translation>
-        </message>
-        <message>
-            <source>Gmail, iCloud and other IMAP accounts</source>
-            <translation>Gmail, iCloud un citi IMAP konti</translation>
-        </message>
-    </context>
-    <context>
         <name>SuggestionList</name>
         <message>
             <source>Suggested people</source>

@@ -33,7 +33,7 @@
 #include <unistd.h>
 
 Office::App Office::s_app = Office::Write;
-qint64 Office::s_warmedAt = 0;
+QProcess *Office::s_warming = nullptr;
 
 namespace
 {
@@ -82,10 +82,10 @@ QString toPath(const QString &pathOrUrl)
     return pathOrUrl;
 }
 
-constexpr char warmOnly[] = "--terminate_after_init";
-
 // LibreOffice keeps its settings in memory and writes them all back when it
 // quits, so its pick list is only edited while it is not running.
+constexpr char warmOnly[] = "--terminate_after_init";
+
 bool libreOfficeRunning(bool warmingUp = false)
 {
     const uint uid = getuid();
@@ -637,6 +637,18 @@ void Office::reload()
 
 bool Office::launch(const QStringList &arguments)
 {
+    if (s_warming && s_warming->state() != QProcess::NotRunning) {
+        // A document given to it now would open where nobody sees it, and it
+        // is nearly done.
+        connect(s_warming, &QProcess::finished, this, [this, arguments] {
+            launch(arguments);
+            m_queued = false;
+            Q_EMIT queuedChanged();
+        }, Qt::SingleShotConnection);
+        m_queued = true;
+        Q_EMIT queuedChanged();
+        return true;
+    }
     // Its locale may have come with the language pack since this started.
     UiLanguage::follow();
     followSpellingLanguage();
@@ -647,19 +659,12 @@ bool Office::launch(const QStringList &arguments)
     return true;
 }
 
-bool Office::isLibreOfficeRunning() const
+void Office::warmUp()
 {
-    return running();
-}
-
-void Office::warmedUp()
-{
-    s_warmedAt = QDateTime::currentMSecsSinceEpoch();
-}
-
-bool Office::warmedRecently() const
-{
-    return s_warmedAt > 0 && QDateTime::currentMSecsSinceEpoch() - s_warmedAt < 60000;
+    // Never deleted: closing the start screen meanwhile must not end it
+    // halfway through setting up its profile.
+    s_warming = new QProcess;
+    s_warming->start(soffice(), {QStringLiteral("--headless"), QStringLiteral("--nologo"), QStringLiteral("--norestore"), QString::fromLatin1(warmOnly)});
 }
 
 // LibreOffice saves each kind of document's last window as

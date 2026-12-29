@@ -7630,37 +7630,6 @@ was read on %4.</source>
         </message>
     </context>
     <context>
-        <name>Splash</name>
-        <message>
-            <source>Calendar</source>
-            <translation>日历</translation>
-        </message>
-        <message>
-            <source>Opening your calendar</source>
-            <translation>正在打开你的日历</translation>
-        </message>
-        <message>
-            <source>Google, iCloud and CalDAV calendars</source>
-            <translation>Google、iCloud 和 CalDAV 日历</translation>
-        </message>
-        <message>
-            <source>Reminders from sign-in</source>
-            <translation>登录后的提醒</translation>
-        </message>
-        <message>
-            <source>Mail</source>
-            <translation>邮件</translation>
-        </message>
-        <message>
-            <source>Opening your inbox</source>
-            <translation>正在打开你的收件箱</translation>
-        </message>
-        <message>
-            <source>Gmail, iCloud and other IMAP accounts</source>
-            <translation>Gmail、iCloud 和其他 IMAP 账户</translation>
-        </message>
-    </context>
-    <context>
         <name>SuggestionList</name>
         <message>
             <source>Suggested people</source>

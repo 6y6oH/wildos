@@ -840,39 +840,4 @@
             <translation>ผสานรูปร่าง</translation>
         </message>
     </context>
-    <context>
-        <name>Splash</name>
-        <message>
-            <source>Starting up</source>
-            <translation>กำลังเริ่มต้น</translation>
-        </message>
-        <message>
-            <source>Opening %1</source>
-            <translation>กำลังเปิด %1</translation>
-        </message>
-        <message>
-            <source>Opening a new workbook</source>
-            <translation>กำลังเปิดเวิร์กบุ๊กใหม่</translation>
-        </message>
-        <message>
-            <source>Opening a new presentation</source>
-            <translation>กำลังเปิดงานนำเสนอใหม่</translation>
-        </message>
-        <message>
-            <source>Opening a new document</source>
-            <translation>กำลังเปิดเอกสารใหม่</translation>
-        </message>
-        <message>
-            <source>Opens and saves Excel files</source>
-            <translation>เปิดและบันทึกไฟล์ Excel</translation>
-        </message>
-        <message>
-            <source>Opens and saves PowerPoint files</source>
-            <translation>เปิดและบันทึกไฟล์ PowerPoint</translation>
-        </message>
-        <message>
-            <source>Opens and saves Word files</source>
-            <translation>เปิดและบันทึกไฟล์ Word</translation>
-        </message>
-    </context>
 </TS>

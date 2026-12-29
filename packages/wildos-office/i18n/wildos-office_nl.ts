@@ -840,39 +840,4 @@
             <translation>Vormen samenvoegen</translation>
         </message>
     </context>
-    <context>
-        <name>Splash</name>
-        <message>
-            <source>Starting up</source>
-            <translation>Starten</translation>
-        </message>
-        <message>
-            <source>Opening %1</source>
-            <translation>%1 openen</translation>
-        </message>
-        <message>
-            <source>Opening a new workbook</source>
-            <translation>Een nieuwe werkmap openen</translation>
-        </message>
-        <message>
-            <source>Opening a new presentation</source>
-            <translation>Een nieuwe presentatie openen</translation>
-        </message>
-        <message>
-            <source>Opening a new document</source>
-            <translation>Een nieuw document openen</translation>
-        </message>
-        <message>
-            <source>Opens and saves Excel files</source>
-            <translation>Opent en slaat Excel-bestanden op</translation>
-        </message>
-        <message>
-            <source>Opens and saves PowerPoint files</source>
-            <translation>Opent en slaat PowerPoint-bestanden op</translation>
-        </message>
-        <message>
-            <source>Opens and saves Word files</source>
-            <translation>Opent en slaat Word-bestanden op</translation>
-        </message>
-    </context>
 </TS>

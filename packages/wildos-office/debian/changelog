@@ -1,3 +1,9 @@
+wildos-office (0.1.36) trixie; urgency=medium
+
+  * No loading card: a slow start shows the opening screen Windows apps have.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 23:50:00 +0000
+
 wildos-office (0.1.35) trixie; urgency=medium
 
   * Write, Tables and Slides have their own opening screen again for when they

@@ -7638,37 +7638,6 @@ was read on %4.</source>
         </message>
     </context>
     <context>
-        <name>Splash</name>
-        <message>
-            <source>Calendar</source>
-            <translation>క్యాలెండర్</translation>
-        </message>
-        <message>
-            <source>Opening your calendar</source>
-            <translation>మీ క్యాలెండర్‌ను తెరుస్తోంది</translation>
-        </message>
-        <message>
-            <source>Google, iCloud and CalDAV calendars</source>
-            <translation>Google, iCloud మరియు CalDAV క్యాలెండర్‌లు</translation>
-        </message>
-        <message>
-            <source>Reminders from sign-in</source>
-            <translation>సైన్-ఇన్ నుండి రిమైండర్‌లు</translation>
-        </message>
-        <message>
-            <source>Mail</source>
-            <translation>మెయిల్</translation>
-        </message>
-        <message>
-            <source>Opening your inbox</source>
-            <translation>మీ ఇన్‌బాక్స్‌ను తెరుస్తోంది</translation>
-        </message>
-        <message>
-            <source>Gmail, iCloud and other IMAP accounts</source>
-            <translation>Gmail, iCloud మరియు ఇతర IMAP ఖాతాలు</translation>
-        </message>
-    </context>
-    <context>
         <name>SuggestionList</name>
         <message>
             <source>Suggested people</source>

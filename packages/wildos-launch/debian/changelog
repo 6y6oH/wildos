@@ -1,3 +1,10 @@
+wildos-launch (0.2.9) trixie; urgency=medium
+
+  * Write, Tables, Slides, Mail and Ganger show the opening screen Windows apps
+    have when they take more than a second to start. No other app does.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 23:50:00 +0000
+
 wildos-launch (0.2.8) trixie; urgency=medium
 
   * No longer has the desktop show an icon for an app that is starting.

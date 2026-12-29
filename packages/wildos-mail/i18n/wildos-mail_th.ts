@@ -7630,37 +7630,6 @@ was read on %4.</source>
         </message>
     </context>
     <context>
-        <name>Splash</name>
-        <message>
-            <source>Calendar</source>
-            <translation>ปฏิทิน</translation>
-        </message>
-        <message>
-            <source>Opening your calendar</source>
-            <translation>กำลังเปิดปฏิทินของคุณ</translation>
-        </message>
-        <message>
-            <source>Google, iCloud and CalDAV calendars</source>
-            <translation>ปฏิทิน Google, iCloud และ CalDAV</translation>
-        </message>
-        <message>
-            <source>Reminders from sign-in</source>
-            <translation>การเตือนจากการลงชื่อเข้าใช้</translation>
-        </message>
-        <message>
-            <source>Mail</source>
-            <translation>จดหมาย</translation>
-        </message>
-        <message>
-            <source>Opening your inbox</source>
-            <translation>กำลังเปิดกล่องจดหมายเข้าของคุณ</translation>
-        </message>
-        <message>
-            <source>Gmail, iCloud and other IMAP accounts</source>
-            <translation>บัญชี Gmail, iCloud และ IMAP อื่นๆ</translation>
-        </message>
-    </context>
-    <context>
         <name>SuggestionList</name>
         <message>
             <source>Suggested people</source>
