@@ -10,11 +10,11 @@ import WildOS.UI as UI
 import org.wildos.overlays
 import org.wildos.shell as WildOS
 
-// New notifications as toasts in the top right corner (Overlays.dc): 380
-// wide, the flyouts' glass and 22px corners, 18px in from the edges, the
-// newest on top and older ones below. Settings > System > Notifications can
-// put them bottom right instead, as on Windows: above the taskbar, the
-// newest at the bottom and older ones above it. Each slides in from the right, stays 6 seconds
+// New notifications as toasts in the bottom right corner, 12px in from the
+// edge and above the taskbar, the newest at the bottom and older ones above
+// it: 380 wide, with the flyouts' glass and 22px corners. Settings > System >
+// Notifications can put them top right instead, 18px in, the newest on top
+// and older ones below. Each slides in from the right, stays 6 seconds
 // (the pointer on it holds it there), then goes to the notification list in
 // the clock flyout. Buttons sit under the text, the main one on the right.
 // As on Windows, one can be swiped away toward the edge, which sends it to
@@ -30,7 +30,7 @@ Item {
     required property var clock
     required property var settings
 
-    readonly property int edgeMargin: 18
+    readonly property int edgeMargin: atBottom ? 12 : 18
     // At the bottom they sit above the taskbar, measured from the screen
     // edge, since floating pills keep no space free for them and they would
     // cover the clock. The bar's own window is the room it takes, the gap
@@ -92,7 +92,10 @@ Item {
         const name = screenInfo ? screenInfo.name : "";
         return bar.positionFor(name) === side ? bar.thicknessFor(name) : 0;
     }
-    readonly property bool atBottom: settings.popupPosition === NotificationManager.Settings.BottomRight
+    // Plasma's own default, beside the notification widget, means nobody chose
+    // a corner.
+    readonly property bool atBottom: settings.popupPosition === NotificationManager.Settings.CloseToWidget
+        || settings.popupPosition === NotificationManager.Settings.BottomRight
         || settings.popupPosition === NotificationManager.Settings.BottomCenter
         || settings.popupPosition === NotificationManager.Settings.BottomLeft
     // Overlays.dc puts the second toast's top 130px below the first's.

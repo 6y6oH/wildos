@@ -280,9 +280,8 @@ PageScroll {
                 }
             }
 
-            // Windows always puts them bottom right; Wild OS's design puts
-            // them top right, clear of the taskbar. Plasma's own default
-            // (beside the notification widget) counts as top right.
+            // Bottom right unless someone chose the top. Plasma's own default
+            // (beside the notification widget) counts as bottom right.
             UI.SettingRow {
                 title: qsTr("Show notification banners")
 
@@ -293,7 +292,8 @@ PageScroll {
                         { value: NotificationManager.Settings.TopRight, text: qsTr("Top right") },
                         { value: NotificationManager.Settings.BottomRight, text: qsTr("Bottom right") }
                     ]
-                    readonly property bool atBottom: settings.popupPosition === NotificationManager.Settings.BottomRight
+                    readonly property bool atBottom: settings.popupPosition === NotificationManager.Settings.CloseToWidget
+                        || settings.popupPosition === NotificationManager.Settings.BottomRight
                         || settings.popupPosition === NotificationManager.Settings.BottomCenter
                         || settings.popupPosition === NotificationManager.Settings.BottomLeft
                     currentIndex: atBottom ? 1 : 0

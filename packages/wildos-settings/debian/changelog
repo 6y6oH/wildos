@@ -1,3 +1,9 @@
+wildos-settings (0.1.369) trixie; urgency=medium
+
+  * Notifications: Bottom right is the corner used until one is chosen.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 15:19:14 +0000
+
 wildos-settings (0.1.368) trixie; urgency=medium
 
   * Restart now on the Updates page only shows once the updates are in. It
