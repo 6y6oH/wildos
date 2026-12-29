@@ -623,6 +623,14 @@
             <source>Choose a pointer set</source>
             <translation>Vali kursorikomplekt</translation>
         </message>
+        <message>
+            <source>Animations</source>
+            <translation>Animatsioonid</translation>
+        </message>
+        <message>
+            <source>Windows, menus and apps move as they open and close</source>
+            <translation>Aknad, menüüd ja rakendused liiguvad avanemisel ja sulgumisel</translation>
+        </message>
     </context>
     <context>
         <name>AccountsPage</name>

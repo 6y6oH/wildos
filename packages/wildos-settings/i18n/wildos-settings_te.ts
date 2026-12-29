@@ -623,6 +623,14 @@
             <source>Choose a pointer set</source>
             <translation>పాయింటర్ సెట్‌ను ఎంచుకోండి</translation>
         </message>
+        <message>
+            <source>Animations</source>
+            <translation>యానిమేషన్‌లు</translation>
+        </message>
+        <message>
+            <source>Windows, menus and apps move as they open and close</source>
+            <translation>విండోలు, మెనూలు, యాప్‌లు తెరుచుకునేటప్పుడు, మూసుకునేటప్పుడు కదులుతాయి</translation>
+        </message>
     </context>
     <context>
         <name>AccountsPage</name>

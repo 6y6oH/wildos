@@ -625,11 +625,11 @@
         </message>
         <message>
             <source>Animations</source>
-            <translation type="unfinished" />
+            <translation>Animationen</translation>
         </message>
         <message>
             <source>Windows, menus and apps move as they open and close</source>
-            <translation type="unfinished" />
+            <translation>Fenster, Menüs und Apps bewegen sich beim Öffnen und Schließen</translation>
         </message>
     </context>
     <context>

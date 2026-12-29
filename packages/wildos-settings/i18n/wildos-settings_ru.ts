@@ -623,6 +623,14 @@
             <source>Choose a pointer set</source>
             <translation>Выберите набор указателей</translation>
         </message>
+        <message>
+            <source>Animations</source>
+            <translation>Анимация</translation>
+        </message>
+        <message>
+            <source>Windows, menus and apps move as they open and close</source>
+            <translation>Окна, меню и приложения движутся при открытии и закрытии</translation>
+        </message>
     </context>
     <context>
         <name>AccountsPage</name>

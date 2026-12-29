@@ -623,6 +623,14 @@
             <source>Choose a pointer set</source>
             <translation>Izvēlieties rādītāju komplektu</translation>
         </message>
+        <message>
+            <source>Animations</source>
+            <translation>Animācijas</translation>
+        </message>
+        <message>
+            <source>Windows, menus and apps move as they open and close</source>
+            <translation>Logi, izvēlnes un lietotnes kustas, kad tās atveras un aizveras</translation>
+        </message>
     </context>
     <context>
         <name>AccountsPage</name>

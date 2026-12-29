@@ -623,6 +623,14 @@
             <source>Choose a pointer set</source>
             <translation>Pasirinkite žymiklių rinkinį</translation>
         </message>
+        <message>
+            <source>Animations</source>
+            <translation>Animacijos</translation>
+        </message>
+        <message>
+            <source>Windows, menus and apps move as they open and close</source>
+            <translation>Langai, meniu ir programos juda atsidarydami ir užsidarydami</translation>
+        </message>
     </context>
     <context>
         <name>AccountsPage</name>

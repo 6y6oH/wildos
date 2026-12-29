@@ -623,6 +623,14 @@
             <source>Choose a pointer set</source>
             <translation>Vyberte sadu ukazovateľov</translation>
         </message>
+        <message>
+            <source>Animations</source>
+            <translation>Animácie</translation>
+        </message>
+        <message>
+            <source>Windows, menus and apps move as they open and close</source>
+            <translation>Okná, ponuky a aplikácie sa pri otváraní a zatváraní pohybujú</translation>
+        </message>
     </context>
     <context>
         <name>AccountsPage</name>

@@ -623,6 +623,14 @@
             <source>Choose a pointer set</source>
             <translation>Επιλέξτε ένα σετ δεικτών</translation>
         </message>
+        <message>
+            <source>Animations</source>
+            <translation>Κινήσεις</translation>
+        </message>
+        <message>
+            <source>Windows, menus and apps move as they open and close</source>
+            <translation>Τα παράθυρα, τα μενού και οι εφαρμογές κινούνται καθώς ανοίγουν και κλείνουν</translation>
+        </message>
     </context>
     <context>
         <name>AccountsPage</name>

@@ -623,6 +623,14 @@
             <source>Choose a pointer set</source>
             <translation>เลือกชุดตัวชี้</translation>
         </message>
+        <message>
+            <source>Animations</source>
+            <translation>ภาพเคลื่อนไหว</translation>
+        </message>
+        <message>
+            <source>Windows, menus and apps move as they open and close</source>
+            <translation>หน้าต่าง เมนู และแอปจะเคลื่อนไหวเมื่อเปิดและปิด</translation>
+        </message>
     </context>
     <context>
         <name>AccountsPage</name>

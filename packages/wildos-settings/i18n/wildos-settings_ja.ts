@@ -623,6 +623,14 @@
             <source>Choose a pointer set</source>
             <translation>ポインター セットの選択</translation>
         </message>
+        <message>
+            <source>Animations</source>
+            <translation>アニメーション</translation>
+        </message>
+        <message>
+            <source>Windows, menus and apps move as they open and close</source>
+            <translation>ウィンドウ、メニュー、アプリが開閉するときに動きます</translation>
+        </message>
     </context>
     <context>
         <name>AccountsPage</name>

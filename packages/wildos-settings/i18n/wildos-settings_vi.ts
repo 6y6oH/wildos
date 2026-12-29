@@ -623,6 +623,14 @@
             <source>Choose a pointer set</source>
             <translation>Chọn bộ con trỏ</translation>
         </message>
+        <message>
+            <source>Animations</source>
+            <translation>Hiệu ứng chuyển động</translation>
+        </message>
+        <message>
+            <source>Windows, menus and apps move as they open and close</source>
+            <translation>Cửa sổ, menu và ứng dụng chuyển động khi mở và đóng</translation>
+        </message>
     </context>
     <context>
         <name>AccountsPage</name>

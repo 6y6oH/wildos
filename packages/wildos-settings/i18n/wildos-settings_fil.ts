@@ -623,6 +623,14 @@
             <source>Choose a pointer set</source>
             <translation>Pumili ng set ng pointer</translation>
         </message>
+        <message>
+            <source>Animations</source>
+            <translation>Mga animation</translation>
+        </message>
+        <message>
+            <source>Windows, menus and apps move as they open and close</source>
+            <translation>Gumagalaw ang mga window, menu, at app kapag bumubukas at nagsasara</translation>
+        </message>
     </context>
     <context>
         <name>AccountsPage</name>

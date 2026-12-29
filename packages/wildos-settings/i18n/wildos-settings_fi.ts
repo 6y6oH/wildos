@@ -623,6 +623,14 @@
             <source>Choose a pointer set</source>
             <translation>Valitse osoitinsarja</translation>
         </message>
+        <message>
+            <source>Animations</source>
+            <translation>Animaatiot</translation>
+        </message>
+        <message>
+            <source>Windows, menus and apps move as they open and close</source>
+            <translation>Ikkunat, valikot ja sovellukset liikkuvat avautuessaan ja sulkeutuessaan</translation>
+        </message>
     </context>
     <context>
         <name>AccountsPage</name>

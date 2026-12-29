@@ -623,6 +623,14 @@
             <source>Choose a pointer set</source>
             <translation>Scegli un set di puntatori</translation>
         </message>
+        <message>
+            <source>Animations</source>
+            <translation>Animazioni</translation>
+        </message>
+        <message>
+            <source>Windows, menus and apps move as they open and close</source>
+            <translation>Finestre, menu e app si muovono quando si aprono e si chiudono</translation>
+        </message>
     </context>
     <context>
         <name>AccountsPage</name>

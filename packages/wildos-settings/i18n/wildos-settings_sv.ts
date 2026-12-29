@@ -623,6 +623,14 @@
             <source>Choose a pointer set</source>
             <translation>Välj en uppsättning pekare</translation>
         </message>
+        <message>
+            <source>Animations</source>
+            <translation>Animeringar</translation>
+        </message>
+        <message>
+            <source>Windows, menus and apps move as they open and close</source>
+            <translation>Fönster, menyer och appar rör sig när de öppnas och stängs</translation>
+        </message>
     </context>
     <context>
         <name>AccountsPage</name>

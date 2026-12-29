@@ -623,6 +623,14 @@
             <source>Choose a pointer set</source>
             <translation>पॉइंटर सेट चुनें</translation>
         </message>
+        <message>
+            <source>Animations</source>
+            <translation>एनिमेशन</translation>
+        </message>
+        <message>
+            <source>Windows, menus and apps move as they open and close</source>
+            <translation>विंडो, मेनू और ऐप खुलते और बंद होते समय हिलते हैं</translation>
+        </message>
     </context>
     <context>
         <name>AccountsPage</name>

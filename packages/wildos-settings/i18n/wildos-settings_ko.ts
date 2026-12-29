@@ -623,6 +623,14 @@
             <source>Choose a pointer set</source>
             <translation>포인터 집합 선택</translation>
         </message>
+        <message>
+            <source>Animations</source>
+            <translation>애니메이션</translation>
+        </message>
+        <message>
+            <source>Windows, menus and apps move as they open and close</source>
+            <translation>창, 메뉴, 앱이 열리고 닫힐 때 움직입니다</translation>
+        </message>
     </context>
     <context>
         <name>AccountsPage</name>

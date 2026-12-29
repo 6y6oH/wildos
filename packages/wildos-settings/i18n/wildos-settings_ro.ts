@@ -623,6 +623,14 @@
             <source>Choose a pointer set</source>
             <translation>Alegeți un set de indicatoare</translation>
         </message>
+        <message>
+            <source>Animations</source>
+            <translation>Animații</translation>
+        </message>
+        <message>
+            <source>Windows, menus and apps move as they open and close</source>
+            <translation>Ferestrele, meniurile și aplicațiile se mișcă la deschidere și închidere</translation>
+        </message>
     </context>
     <context>
         <name>AccountsPage</name>

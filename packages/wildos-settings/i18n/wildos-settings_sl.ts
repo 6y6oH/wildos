@@ -623,6 +623,14 @@
             <source>Choose a pointer set</source>
             <translation>Izberite nabor kazalcev</translation>
         </message>
+        <message>
+            <source>Animations</source>
+            <translation>Animacije</translation>
+        </message>
+        <message>
+            <source>Windows, menus and apps move as they open and close</source>
+            <translation>Okna, meniji in aplikacije se ob odpiranju in zapiranju premikajo</translation>
+        </message>
     </context>
     <context>
         <name>AccountsPage</name>

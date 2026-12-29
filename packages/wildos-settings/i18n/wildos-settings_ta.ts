@@ -623,6 +623,14 @@
             <source>Choose a pointer set</source>
             <translation>சுட்டித் தொகுப்பைத் தேர்வுசெய்யவும்</translation>
         </message>
+        <message>
+            <source>Animations</source>
+            <translation>அனிமேஷன்கள்</translation>
+        </message>
+        <message>
+            <source>Windows, menus and apps move as they open and close</source>
+            <translation>சாளரங்கள், மெனுக்கள், பயன்பாடுகள் திறக்கும்போதும் மூடும்போதும் நகரும்</translation>
+        </message>
     </context>
     <context>
         <name>AccountsPage</name>

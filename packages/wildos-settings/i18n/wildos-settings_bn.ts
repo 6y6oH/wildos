@@ -623,6 +623,14 @@
             <source>Choose a pointer set</source>
             <translation>একটি পয়েন্টার সেট বেছে নিন</translation>
         </message>
+        <message>
+            <source>Animations</source>
+            <translation>অ্যানিমেশন</translation>
+        </message>
+        <message>
+            <source>Windows, menus and apps move as they open and close</source>
+            <translation>উইন্ডো, মেনু ও অ্যাপ খোলা ও বন্ধ হওয়ার সময় নড়ে</translation>
+        </message>
     </context>
     <context>
         <name>AccountsPage</name>

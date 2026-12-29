@@ -623,6 +623,14 @@
             <source>Choose a pointer set</source>
             <translation>Pilih set penunjuk</translation>
         </message>
+        <message>
+            <source>Animations</source>
+            <translation>Animasi</translation>
+        </message>
+        <message>
+            <source>Windows, menus and apps move as they open and close</source>
+            <translation>Jendela, menu, dan aplikasi bergerak saat dibuka dan ditutup</translation>
+        </message>
     </context>
     <context>
         <name>AccountsPage</name>

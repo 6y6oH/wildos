@@ -623,6 +623,14 @@
             <source>Choose a pointer set</source>
             <translation>选择指针方案</translation>
         </message>
+        <message>
+            <source>Animations</source>
+            <translation>动画</translation>
+        </message>
+        <message>
+            <source>Windows, menus and apps move as they open and close</source>
+            <translation>窗口、菜单和应用在打开和关闭时会有动态效果</translation>
+        </message>
     </context>
     <context>
         <name>AccountsPage</name>

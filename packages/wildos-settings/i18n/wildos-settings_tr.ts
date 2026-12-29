@@ -623,6 +623,14 @@
             <source>Choose a pointer set</source>
             <translation>İşaretçi kümesi seçin</translation>
         </message>
+        <message>
+            <source>Animations</source>
+            <translation>Animasyonlar</translation>
+        </message>
+        <message>
+            <source>Windows, menus and apps move as they open and close</source>
+            <translation>Pencereler, menüler ve uygulamalar açılırken ve kapanırken hareket eder</translation>
+        </message>
     </context>
     <context>
         <name>AccountsPage</name>

@@ -623,6 +623,14 @@
             <source>Choose a pointer set</source>
             <translation>Vælg et markørsæt</translation>
         </message>
+        <message>
+            <source>Animations</source>
+            <translation>Animationer</translation>
+        </message>
+        <message>
+            <source>Windows, menus and apps move as they open and close</source>
+            <translation>Vinduer, menuer og apps bevæger sig, når de åbnes og lukkes</translation>
+        </message>
     </context>
     <context>
         <name>AccountsPage</name>

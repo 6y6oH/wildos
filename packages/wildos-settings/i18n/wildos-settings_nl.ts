@@ -623,6 +623,14 @@
             <source>Choose a pointer set</source>
             <translation>Een aanwijzerset kiezen</translation>
         </message>
+        <message>
+            <source>Animations</source>
+            <translation>Animaties</translation>
+        </message>
+        <message>
+            <source>Windows, menus and apps move as they open and close</source>
+            <translation>Vensters, menu's en apps bewegen als ze openen en sluiten</translation>
+        </message>
     </context>
     <context>
         <name>AccountsPage</name>

@@ -623,6 +623,14 @@
             <source>Choose a pointer set</source>
             <translation>اختر مجموعة مؤشرات</translation>
         </message>
+        <message>
+            <source>Animations</source>
+            <translation>الحركات</translation>
+        </message>
+        <message>
+            <source>Windows, menus and apps move as they open and close</source>
+            <translation>تتحرك النوافذ والقوائم والتطبيقات عند فتحها وإغلاقها</translation>
+        </message>
     </context>
     <context>
         <name>AccountsPage</name>
