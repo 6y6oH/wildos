@@ -51,6 +51,7 @@ FocusScope {
 
     signal passwordResult(string password)
     signal switchUserRequested()
+    signal woken()
 
     function startLogin() {
         const password = pill.text;
@@ -113,6 +114,8 @@ FocusScope {
             digits: block.pinMode
             submitLabel: qsTr("Unlock")
             enabled: !authenticator.graceLocked
+            asleep: !block.lockScreenUiVisible && text.length === 0
+            onWoken: block.woken()
             // The field is focused even while the prompt is faded out, so it
             // can wake the screen; only treat Enter as an unlock when visible.
             onSubmitted: if (block.lockScreenUiVisible) block.startLogin()

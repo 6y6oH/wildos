@@ -170,6 +170,10 @@ PlasmoidItem {
     readonly property var pinSwaps: Plasmoid.configuration.pinSwaps
     onPinSwapsChanged: Qt.callLater(applyPinSwaps)
 
+    // The app last pinned from Start's menus, until the pinned grid has
+    // brought its row into view.
+    property string justPinned: ""
+
     // Folders of pinned apps, made by dropping one app on another as on
     // Windows 11. Each is { id, name, apps }; the apps stay pinned, so the
     // rest of Wild OS still sees them as pinned to Start.
@@ -582,7 +586,10 @@ PlasmoidItem {
                     commands.push({ text: qsTr("Move to front"), icon: "menu-front", run: () => favourites.moveRow(place, 0) });
                 }
             } else {
-                commands.push({ text: qsTr("Pin to Start"), icon: "menu-pin", run: () => favourites.addFavorite(favoriteId) });
+                commands.push({ text: qsTr("Pin to Start"), icon: "menu-pin", run: () => {
+                    start.justPinned = Helpers.storageId(favoriteId);
+                    favourites.addFavorite(favoriteId);
+                } });
             }
         }
         if (favoriteId.endsWith(".desktop")) {

@@ -213,6 +213,7 @@ FocusScope {
     function reset(): void {
         powerMenu.close();
         contextMenu.close();
+        home.pinnedGrid.leavePinned();
         launcher.query = "";
         searchBox.clear();
         searchView.reset();

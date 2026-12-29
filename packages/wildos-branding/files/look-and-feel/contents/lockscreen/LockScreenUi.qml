@@ -475,6 +475,7 @@ Item {
 
                 onPasswordResult: password => authenticator.respond(password)
                 onSwitchUserRequested: sessionManagement.switchUser()
+                onWoken: lockScreenRoot.uiVisible = true
 
                 Connections {
                     target: lockRoot

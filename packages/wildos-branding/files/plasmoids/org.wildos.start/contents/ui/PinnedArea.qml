@@ -2,6 +2,7 @@ pragma ComponentBehavior: Bound
 
 import QtQuick
 import QtQuick.Effects
+import QtQuick.Templates as T
 import "code/helpers.js" as Helpers
 import WildOS.UI as UI
 
@@ -62,6 +63,39 @@ FocusScope {
     property int firstRow: 0
     readonly property int lastFirstRow: Math.max(0, rows - maxRows)
     onLastFirstRowChanged: firstRow = Math.min(firstRow, lastFirstRow)
+
+    // A new pin goes at the end, which is a row further down once the grid
+    // is full, so the grid opens there the next time it is seen. After that
+    // it goes back to where it was, unless it has been scrolled since.
+    property var broughtUp: null
+
+    function showPinned(): void {
+        const id = home.launcher.justPinned;
+        if (!visible || id.length === 0) {
+            return;
+        }
+        const same = a => Helpers.storageId(a) === id;
+        const at = entries.findIndex(e => e.kind === "app" ? same(e.id) : e.apps.some(same));
+        if (at < 0) {
+            return;
+        }
+        home.launcher.justPinned = "";
+        const before = firstRow;
+        const row = Math.floor(at / columns);
+        firstRow = Math.max(Math.min(firstRow, row), row - maxRows + 1);
+        if (firstRow !== before) {
+            broughtUp = { row: firstRow, before: before };
+        }
+    }
+
+    function leavePinned(): void {
+        if (broughtUp && firstRow === broughtUp.row) {
+            firstRow = Math.min(broughtUp.before, lastFirstRow);
+        }
+        broughtUp = null;
+    }
+
+    onVisibleChanged: showPinned()
 
     readonly property real miniScale: 16 / 42
     readonly property real miniStep: (16 + 3) / 2
@@ -127,6 +161,7 @@ FocusScope {
         }
         syncItems();
         relayout();
+        showPinned();
     }
 
     // One icon per pinned app and one plate per folder, kept for as long as
@@ -1087,6 +1122,29 @@ FocusScope {
             if (!moved) {
                 scene.menuFor(pressedKey, local(event).x, local(event).y);
             }
+        }
+    }
+
+    // Shown whenever there are rows out of view, not only while scrolling:
+    // nothing else on the grid says that they are there.
+    UI.ScrollBar {
+        id: bar
+        z: 10
+        anchors.left: parent.right
+        anchors.leftMargin: 8
+        anchors.top: parent.top
+        anchors.bottom: parent.bottom
+        orientation: Qt.Vertical
+        policy: T.ScrollBar.AlwaysOn
+        visible: scene.lastFirstRow > 0
+        size: scene.maxRows / scene.rows
+        onPositionChanged: if (pressed) scene.firstRow = Math.max(0, Math.min(scene.lastFirstRow, Math.round(position * scene.rows)))
+
+        Binding {
+            target: bar
+            property: "position"
+            value: scene.firstRow / scene.rows
+            when: !bar.pressed
         }
     }
 

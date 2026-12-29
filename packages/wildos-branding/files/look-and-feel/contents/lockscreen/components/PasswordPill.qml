@@ -24,10 +24,17 @@ FocusScope {
     property bool busy: false
     property string submitLabel: qsTr("Sign in")
 
+    // Faded out with nothing typed yet. Space is what people press to wake a
+    // screen, so then it only wakes it, however long it is held; any other
+    // character is still the first of the password.
+    property bool asleep: false
+    property bool waking: false
+
     // The password is readable only while the eye is held.
     readonly property bool revealing: reveal.visible && reveal.pressed
 
     signal submitted()
+    signal woken()
 
     implicitWidth: 300
     implicitHeight: 46
@@ -116,8 +123,20 @@ FocusScope {
 
         onAccepted: if (!pill.busy) pill.submitted()
 
-        // A password shown as text could otherwise be copied or cut.
+        Keys.onReleased: event => {
+            if (!event.isAutoRepeat) {
+                pill.waking = false;
+            }
+            event.accepted = false;
+        }
         Keys.onPressed: event => {
+            if (event.key === Qt.Key_Space && (event.isAutoRepeat ? pill.waking : pill.asleep)) {
+                pill.waking = true;
+                event.accepted = true;
+                pill.woken();
+                return;
+            }
+            // A password shown as text could otherwise be copied or cut.
             if (pill.revealing && (event.matches(StandardKey.Copy) || event.matches(StandardKey.Cut))) {
                 event.accepted = true;
             }
