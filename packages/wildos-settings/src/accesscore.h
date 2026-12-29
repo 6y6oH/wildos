@@ -125,4 +125,9 @@ void setBlurDesktop(bool on);
 // wildos-auto-theme puts on the solid Plasma style that matches the theme.
 bool strongerText();
 void setStrongerText(bool on);
+
+// KDE's animation speed set to instant or not. KWin, the desktop and every
+// Wild OS app follow the key.
+bool animations();
+void setAnimations(bool on);
 }

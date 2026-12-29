@@ -1,3 +1,10 @@
+wildos-launch (0.2.6) trixie; urgency=medium
+
+  * An app's icon comes up in the middle of the screen only when the app
+    takes longer than a second to start, not 0.4 seconds (#743).
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 16:40:00 +0000
+
 wildos-launch (0.2.5) trixie; urgency=medium
 
   * Tells the desktop which app is starting, so one that is slow shows

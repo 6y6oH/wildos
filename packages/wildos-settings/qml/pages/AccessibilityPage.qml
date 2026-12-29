@@ -330,6 +330,19 @@ PageScroll {
                     }
 
                     UI.SettingRow {
+                        title: qsTr("Animations")
+                        description: qsTr("Windows, menus and apps move as they open and close")
+                        status: page.onOff(Accessibility.animations)
+
+                        UI.Toggle {
+                            anchors.verticalCenter: parent.verticalCenter
+                            checked: Accessibility.animations
+                            Accessible.name: qsTr("Animations")
+                            onToggled: Accessibility.setAnimations(checked)
+                        }
+                    }
+
+                    UI.SettingRow {
                         title: qsTr("Blur windows in the background")
                         description: qsTr("Every window but the one you're using goes soft and a little darker")
                         status: page.onOff(Accessibility.blurBackground)

@@ -893,4 +893,16 @@ void setStrongerText(bool on)
 {
     writeWildos("Accessibility", "StrongerText", on);
 }
+
+bool animations()
+{
+    return fresh(QStringLiteral("kdeglobals"))->group(QStringLiteral("KDE")).readEntry("AnimationDurationFactor", 1.0) > 0.0;
+}
+
+void setAnimations(bool on)
+{
+    KSharedConfigPtr globals = fresh(QStringLiteral("kdeglobals"));
+    globals->group(QStringLiteral("KDE")).writeEntry("AnimationDurationFactor", on ? 1.0 : 0.0, KConfig::Notify);
+    globals->sync();
+}
 }

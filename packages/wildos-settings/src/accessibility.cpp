@@ -85,6 +85,7 @@ void Accessibility::refresh()
     m_blurStrength = AccessCore::blurStrength();
     m_blurDesktop = AccessCore::blurDesktop();
     m_strongerText = AccessCore::strongerText();
+    m_animations = AccessCore::animations();
     Q_EMIT changed();
 }
 
@@ -352,6 +353,13 @@ void Accessibility::setStrongerText(bool on)
 {
     AccessCore::setStrongerText(on);
     m_strongerText = on;
+    Q_EMIT changed();
+}
+
+void Accessibility::setAnimations(bool on)
+{
+    AccessCore::setAnimations(on);
+    m_animations = on;
     Q_EMIT changed();
 }
 

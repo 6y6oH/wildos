@@ -38,10 +38,11 @@ constexpr int feedbackSettleMs = 300;
 // read, so the list covers what it needs to show its window.
 constexpr int sampleAfterMs = 20000;
 // An app with its window up by now opens straight into it; after this its
-// icon shows while it starts.
-constexpr int quickMs = 400;
+// icon shows while it starts. At 400 ms it came up for ordinary openings
+// (Settings takes 400 to 700 on a fast PC), which was tiring to look at.
+constexpr int quickMs = 1000;
 // Most apps are up before this, so their icon is never drawn for nothing.
-constexpr int iconAfterMs = 200;
+constexpr int iconAfterMs = 700;
 
 void tellOpening(const QString &method, const QVariantList &arguments)
 {
