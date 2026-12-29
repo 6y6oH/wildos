@@ -1,11 +1,25 @@
-wildos-branding (0.1.339) trixie; urgency=medium
+wildos-branding (0.1.341) trixie; urgency=medium
 
   * Quick settings rises from the taskbar on a spring and can be dragged back
     down to close it.
   * Notifications slide in from the side as a whole, and can be thrown out to
     the right.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 10:29:23 +0000
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 14:30:00 +0000
+
+wildos-branding (0.1.340) trixie; urgency=medium
+
+  * The unread count sits after the time and date, larger and centred against
+    both lines, and do not disturb takes the same place.
+  * An app's unread count and speaker sit on its icon instead of in the
+    corner of its button, with a small gap cut out of the icon around them.
+  * Every button on the floating taskbar lights up at one height with one
+    corner, taken from the shared measurements in wildos-shell, and takes
+    clicks over its pill's full height. The docked taskbar is as it was.
+  * Windows mode has no box of its own on the floating taskbar, and lights its
+    whole pill.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 12:20:00 +0000
 
 wildos-branding (0.1.338) trixie; urgency=medium
 

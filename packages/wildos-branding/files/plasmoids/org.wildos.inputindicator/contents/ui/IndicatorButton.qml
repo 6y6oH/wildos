@@ -22,12 +22,15 @@ MouseArea {
     readonly property real railSize: (8.5 + 0.05 * WildOS.TaskbarStyle.height) * 0.9
     readonly property real textSize: vertical ? railSize : 12 * textScale
     readonly property var layout: indicator.layout
+    readonly property int tall: WildOS.TaskbarStyle.spaced ? WildOS.TaskbarStyle.highlightHeight : Math.round(44 * s)
+    property alias barHighlight: highlight
+    property bool barAlone: false
     readonly property bool twoLines: !WildOS.TaskbarStyle.small && layout !== null && layout.country.length > 0
 
     Layout.minimumWidth: visible ? (vertical ? 0 : Math.max(Math.round(36 * s), label.implicitWidth + Math.round(20 * s))) : 0
     Layout.preferredWidth: vertical ? -1 : Layout.minimumWidth
     Layout.maximumWidth: vertical ? Number.POSITIVE_INFINITY : Layout.minimumWidth
-    Layout.minimumHeight: visible ? (vertical ? Math.max(Math.round(36 * s), label.implicitHeight + Math.round(16 * s)) : Math.round(44 * s)) : 0
+    Layout.minimumHeight: visible ? (vertical ? Math.max(Math.round(36 * s), label.implicitHeight + Math.round(16 * s)) : tall) : 0
     Layout.preferredHeight: vertical ? Layout.minimumHeight : -1
     Layout.maximumHeight: vertical ? Layout.minimumHeight : Number.POSITIVE_INFINITY
     visible: indicator.wanted
@@ -42,11 +45,12 @@ MouseArea {
     onPressed: wasExpanded = indicator.expanded
     onClicked: indicator.expanded = !wasExpanded
 
-    Rectangle {
-        anchors.centerIn: parent
-        width: button.vertical ? Math.min(parent.width, Math.round(44 * button.s)) : parent.width
-        height: button.vertical ? parent.height : Math.round(44 * button.s)
-        radius: 12 * button.s
+    WildOS.BarHighlight {
+        id: highlight
+        alone: button.barAlone
+        along: button.vertical ? parent.height : parent.width
+        dockedAcross: button.vertical ? Math.min(parent.width, Math.round(44 * button.s)) : Math.round(44 * button.s)
+        dockedRadius: 12 * button.s
         // Fades in on hover and clears at once, so moving along the bar
         // never lights two items.
         Behavior on color {

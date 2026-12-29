@@ -125,6 +125,7 @@ UI.AppWindow {
                     width: window.navOpen ? 210 : parent.width
                     height: parent.height
                     page: window.page
+                    maximised: window.maximised
                     compact: window.navCompact
                     open: window.navOpen
                     onNavigate: name => window.navigate(name)

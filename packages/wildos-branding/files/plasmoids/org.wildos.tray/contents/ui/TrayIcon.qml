@@ -14,6 +14,8 @@ MouseArea {
     required property var model
     property real fillWidth: width
     property real fillHeight: height
+    property real fillRadius: 8 * iconSize / 16
+    property real ringRadius: 8
     // The icon's size: 16 px on a Standard taskbar, in proportion on the
     // others, in the overflow popup as on the bar.
     property int iconSize: 16
@@ -133,7 +135,7 @@ MouseArea {
         anchors.centerIn: parent
         width: icon.fillWidth
         height: icon.fillHeight
-        radius: 8 * icon.iconSize / 16
+        radius: icon.fillRadius
         // Fades in on hover and clears at once, so moving along a list
         // never lights two items. It comes before the colour so it sees
         // the change in hover first.
@@ -145,7 +147,7 @@ MouseArea {
 
         UI.FocusRing {
             visible: icon.showFocus
-            targetRadius: 8
+            targetRadius: icon.ringRadius
         }
     }
 

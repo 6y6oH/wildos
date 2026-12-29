@@ -16,6 +16,9 @@ Rectangle {
     signal picked(string path)
     signal rowMenu(var recording, Item row, real x, real y)
 
+    // Its foot is the window's own bottom left corner.
+    property bool maximised: false
+    bottomLeftRadius: maximised ? 0 : UI.Style.windowRadius - 1
     color: VoiceStyle.sideShade
 
     function startSearch() {

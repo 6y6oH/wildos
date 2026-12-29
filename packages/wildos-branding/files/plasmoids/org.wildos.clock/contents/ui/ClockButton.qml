@@ -6,11 +6,11 @@ import org.wildos.shell as WildOS
 import "Formats.js" as Formats
 
 // The clock button from the design's taskbar: the time over the date, right
-// aligned, in a 44 px tall button with 12 px padding (on a Standard taskbar). A small moon shows when
-// do not disturb is on, so muted notifications are never a surprise. On a
-// rail down the left or right edge the time sits over the day and month,
-// centred, with the moon above them. Unread notifications show as a count
-// in the moon's place.
+// aligned, in a 44 px tall button with 12 px padding (on a Standard taskbar). After
+// them comes one mark, level with the middle of both lines: how many
+// notifications came in unseen, or a moon while do not disturb is on, so
+// muted notifications are never a surprise. On a rail down the left or right
+// edge the time sits over the day and month, centred, with the mark above.
 MouseArea {
     id: button
 
@@ -32,10 +32,18 @@ MouseArea {
     readonly property bool vertical: WildOS.TaskbarStyle.vertical
     readonly property real railTimeSize: 8.5 + 0.05 * WildOS.TaskbarStyle.height
 
-    Layout.minimumWidth: vertical ? 0 : row.implicitWidth + Math.round(24 * s)
+    // Floating, it keeps the shared gap from quick settings before it, and a
+    // larger bar's wider gap at the pill's end stays off the screen's edge.
+    readonly property int lead: WildOS.TaskbarStyle.buttonLead
+    readonly property int trail: WildOS.TaskbarStyle.spaced ? Math.max(0, WildOS.TaskbarStyle.pillGap - 8) : 0
+    property alias barHighlight: highlight
+    property bool barAlone: false
+
+    Layout.minimumWidth: vertical ? 0 : row.implicitWidth + Math.round(24 * s) + lead + trail
     Layout.preferredWidth: vertical ? -1 : Layout.minimumWidth
     Layout.maximumWidth: vertical ? Number.POSITIVE_INFINITY : Layout.minimumWidth
-    Layout.minimumHeight: vertical ? Math.max(Math.round(44 * s), row.implicitHeight + Math.round(12 * s)) : Math.round(44 * s)
+    Layout.minimumHeight: vertical ? Math.max(Math.round(44 * s), row.implicitHeight + Math.round(12 * s)) + lead + trail
+        : WildOS.TaskbarStyle.spaced ? WildOS.TaskbarStyle.highlightHeight : Math.round(44 * s)
     Layout.preferredHeight: vertical ? Layout.minimumHeight : -1
     Layout.maximumHeight: vertical ? Layout.minimumHeight : Number.POSITIVE_INFINITY
 
@@ -91,78 +99,138 @@ MouseArea {
 
     // On a rail the hover shape is about 44 px wide, wider only when the
     // time needs it, and as tall as the button.
-    Rectangle {
-        anchors.centerIn: parent
-        width: button.vertical ? Math.min(parent.width, Math.max(Math.round(44 * button.s), row.implicitWidth + Math.round(8 * button.s))) : parent.width
-        height: button.vertical ? parent.height : Math.round(44 * button.s)
-        radius: 12 * button.s
-        // Fades in on hover and clears at once, so moving along a list
-        // never lights two items. It comes before the colour so it sees
-        // the change in hover first.
-        Behavior on color {
-            enabled: button.containsMouse
-            ColorAnimation { duration: UI.Style.hoverDuration }
+    Item {
+        id: cell
+        x: button.vertical ? 0 : button.lead
+        y: button.vertical ? button.lead : 0
+        width: parent.width - (button.vertical ? 0 : button.lead + button.trail)
+        height: parent.height - (button.vertical ? button.lead + button.trail : 0)
+
+        WildOS.BarHighlight {
+            id: highlight
+            alone: button.barAlone
+            along: button.vertical ? parent.height : parent.width
+            dockedAcross: button.vertical ? Math.min(parent.width, Math.max(Math.round(44 * button.s), row.implicitWidth + Math.round(8 * button.s))) : Math.round(44 * button.s)
+            dockedRadius: 12 * button.s
+            // Fades in on hover and clears at once, so moving along a list
+            // never lights two items. It comes before the colour so it sees
+            // the change in hover first.
+            Behavior on color {
+                enabled: button.containsMouse
+                ColorAnimation { duration: UI.Style.hoverDuration }
+            }
+            color: button.pressed ? UI.Style.surfacePressed : button.clock.expanded ? UI.Style.surfaceSelected : button.containsMouse ? UI.Style.surfaceHover : UI.Style.surfaceHoverClear
         }
-        color: button.pressed ? UI.Style.surfacePressed : button.clock.expanded ? UI.Style.surfaceSelected : button.containsMouse ? UI.Style.surfaceHover : UI.Style.surfaceHoverClear
     }
 
-    // A grid of one row, or of one column on a rail. Left to right with no
-    // column limit it lays out exactly as a row does.
+    // One row, or one column on a rail. The mark brings its own space, so
+    // without one the clock is laid out as if there were no mark at all.
     GridLayout {
         id: row
-        anchors.centerIn: parent
-        flow: button.vertical ? GridLayout.TopToBottom : GridLayout.LeftToRight
-        columnSpacing: Math.round(8 * button.s)
-        rowSpacing: Math.round(4 * button.s)
+        anchors.centerIn: cell
+        columnSpacing: 0
+        rowSpacing: 0
 
-        UI.Glyph {
-            visible: button.clock.doNotDisturb
-            Layout.alignment: button.vertical ? Qt.AlignHCenter : 0
-            Layout.preferredWidth: Math.round(14 * button.s)
-            Layout.preferredHeight: Math.round(14 * button.s)
-            path: "M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z"
-            color: UI.Style.inkStatus
-        }
+        Item {
+            id: mark
 
-        // How many notifications came in unseen, as Windows' badge by the
-        // clock. Do not disturb shows the moon in its place, as Windows
-        // shows its own icon then. It takes the moon's slot, so the clock
-        // only ever grows by one small mark.
-        Rectangle {
+            readonly property bool moon: button.clock.doNotDisturb
             readonly property int unread: button.clock.history.unreadNotificationsCount
-            visible: unread > 0 && !button.clock.doNotDisturb
-            Layout.alignment: button.vertical ? Qt.AlignHCenter : 0
-            Layout.preferredHeight: Math.round(16 * button.s)
-            // A circle for one digit, a short pill for more.
-            Layout.preferredWidth: Math.max(Layout.preferredHeight, count.implicitWidth + Math.round(8 * button.s))
-            radius: height / 2
-            color: UI.Style.accent
-            Accessible.ignored: true
+            readonly property bool wanted: moon || unread > 0
+            readonly property real space: button.vertical ? 4 : 10
+            // How long it is along the bar, as drawn at Standard. The spring
+            // runs in the same units, so changing the taskbar's size never
+            // sets it off.
+            readonly property real length: moon ? 14 : button.vertical ? 22 : badge.width / button.s
+            readonly property real shown: Math.max(0, Math.min(1, room.value / (space + length)))
+            // The number and the moon stay as they were while they leave.
+            property string text: ""
+            property bool showsMoon: false
 
-            UI.Label {
-                id: count
-                // Centred on the digits as drawn, measured large for the
-                // fractions: a 1 sits to one side of its own width, and anchors
-                // round to whole pixels, which shows in a circle this small.
-                x: parent.width / 2 - (drawn.tightBoundingRect.x + drawn.tightBoundingRect.width / 2) / 16
-                y: parent.height / 2 - baselineOffset - (drawn.tightBoundingRect.y + drawn.tightBoundingRect.height / 2) / 16
-                text: parent.unread > 99 ? "99+" : String(parent.unread)
-                size: 10 * button.textScale
-                font.weight: UI.Style.weightSemiBold
-                color: UI.Style.textOnAccent
+            function take(): void {
+                if (moon) {
+                    showsMoon = true;
+                } else if (unread > 0) {
+                    showsMoon = false;
+                    text = unread > 99 ? "99+" : String(unread);
+                }
+            }
+            onMoonChanged: take()
+            onUnreadChanged: take()
+            Component.onCompleted: take()
 
-                TextMetrics {
-                    id: drawn
-                    font.family: count.font.family
-                    font.weight: count.font.weight
-                    font.pixelSize: count.font.pixelSize * 16
-                    text: count.text
+            Layout.row: 0
+            Layout.column: button.vertical ? 0 : 1
+            Layout.alignment: button.vertical ? Qt.AlignHCenter : Qt.AlignVCenter
+            // It takes room along the bar only. Across it the mark hangs over
+            // its middle, so it can never move the time up or down.
+            Layout.preferredWidth: button.vertical ? 0 : Math.round(room.value * button.s)
+            Layout.preferredHeight: button.vertical ? Math.round(room.value * button.s) : 0
+
+            UI.Spring {
+                id: room
+                motion: UI.Style.springRoll
+                epsilon: 0.05
+                to: mark.wanted ? mark.space + mark.length : 0
+            }
+
+            Item {
+                id: holder
+                x: button.vertical ? -width / 2 : Math.round(mark.space * button.s)
+                y: button.vertical ? 0 : -height / 2
+                width: mark.showsMoon ? glyph.width : badge.width
+                height: mark.showsMoon ? glyph.height : badge.height
+                visible: mark.shown > 0
+                opacity: mark.shown
+                scale: 0.6 + 0.4 * mark.shown
+
+                UI.Glyph {
+                    id: glyph
+                    visible: mark.showsMoon
+                    width: Math.round(14 * button.s)
+                    height: width
+                    path: "M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z"
+                    color: UI.Style.inkStatus
+                }
+
+                // A circle for one or two digits, a short pill for 99+.
+                Rectangle {
+                    id: badge
+                    visible: !mark.showsMoon
+                    height: Math.round(22 * button.s)
+                    width: mark.text.length < 3 ? height : Math.max(height, Math.round(count.implicitWidth + 12 * button.s))
+                    radius: height / 2
+                    color: UI.Style.accent
+                    Accessible.ignored: true
+
+                    UI.Label {
+                        id: count
+                        // Centred on the digits as drawn, measured large for the
+                        // fractions: a 1 sits to one side of its own width, and anchors
+                        // round to whole pixels, which shows in a circle this small.
+                        x: parent.width / 2 - (drawn.tightBoundingRect.x + drawn.tightBoundingRect.width / 2) / 16
+                        y: parent.height / 2 - baselineOffset - (drawn.tightBoundingRect.y + drawn.tightBoundingRect.height / 2) / 16
+                        text: mark.text
+                        size: (mark.text.length === 2 ? 12 : 12.5) * button.s
+                        font.weight: UI.Style.weightSemiBold
+                        color: UI.Style.textOnAccent
+
+                        TextMetrics {
+                            id: drawn
+                            font.family: count.font.family
+                            font.weight: count.font.weight
+                            font.pixelSize: count.font.pixelSize * 16
+                            text: count.text
+                        }
+                    }
                 }
             }
         }
 
         ColumnLayout {
-            Layout.alignment: button.vertical ? Qt.AlignHCenter : 0
+            Layout.row: button.vertical ? 1 : 0
+            Layout.column: 0
+            Layout.alignment: button.vertical ? Qt.AlignHCenter : Qt.AlignVCenter
             spacing: 1
 
             UI.Label {

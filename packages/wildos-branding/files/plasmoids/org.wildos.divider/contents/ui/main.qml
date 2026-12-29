@@ -26,10 +26,19 @@ PlasmoidItem {
     readonly property int sideMargin: Math.round(Plasmoid.configuration.sideMargin * s)
     readonly property bool vertical: WildOS.TaskbarStyle.vertical
     readonly property int railMargin: Math.round(0.1 * WildOS.TaskbarStyle.height)
-    Layout.minimumWidth: vertical ? 0 : 1 + sideMargin * 2
-    Layout.maximumWidth: vertical ? Number.POSITIVE_INFINITY : 1 + sideMargin * 2
-    Layout.minimumHeight: vertical ? 1 + railMargin * 2 : 0
-    Layout.maximumHeight: vertical ? 1 + railMargin * 2 : Number.POSITIVE_INFINITY
+    // Floating, the apps line has its margin and the gap between buttons on
+    // each side; the status line is 6 px from the icon's cell before it and
+    // the gap from the highlight after it. The panel's own spacing, and the
+    // room the apps keep in front, are part of that.
+    readonly property bool spaced: WildOS.TaskbarStyle.spaced
+    readonly property bool statusLine: Plasmoid.configuration.lineHeight <= 24
+    readonly property int before: !spaced ? sideMargin
+        : statusLine ? Math.round(6 * s) - Math.round(WildOS.TaskbarStyle.widgetSpacing / 2) : sideMargin + WildOS.TaskbarStyle.buttonLead
+    readonly property int after: !spaced ? sideMargin : statusLine ? Math.max(0, WildOS.TaskbarStyle.buttonLead) : sideMargin
+    Layout.minimumWidth: vertical ? 0 : 1 + before + after
+    Layout.maximumWidth: vertical ? Number.POSITIVE_INFINITY : 1 + before + after
+    Layout.minimumHeight: vertical ? 1 + (spaced ? before + after : railMargin * 2) : 0
+    Layout.maximumHeight: vertical ? 1 + (spaced ? before + after : railMargin * 2) : Number.POSITIVE_INFINITY
 
     fullRepresentation: Item {
         id: line
@@ -44,7 +53,11 @@ PlasmoidItem {
             // Keyed off its 24 px height so taskbars already set up get it.
             // The rail stacks the icons without that pill padding, so there
             // it stays centred.
-            anchors.horizontalCenterOffset: !WildOS.TaskbarStyle.vertical && Plasmoid.configuration.lineHeight <= 24 ? Math.round(5 * line.s) : 0
+            // Floating, the margins above are uneven instead.
+            anchors.horizontalCenterOffset: WildOS.TaskbarStyle.vertical ? 0
+                : WildOS.TaskbarStyle.spaced ? before + 1 - Math.ceil((before + 1 + after) / 2)
+                : Plasmoid.configuration.lineHeight <= 24 ? Math.round(5 * line.s) : 0
+            anchors.verticalCenterOffset: WildOS.TaskbarStyle.vertical && spaced ? before + 1 - Math.ceil((before + 1 + after) / 2) : 0
             width: WildOS.TaskbarStyle.vertical ? Math.round(0.42 * WildOS.TaskbarStyle.height) : 1
             height: WildOS.TaskbarStyle.vertical ? 1 : Math.round(Plasmoid.configuration.lineHeight * line.s)
             color: Plasmoid.configuration.lineHeight > 24 ? UI.Style.borderControl : UI.Style.borderGlass
