@@ -225,7 +225,7 @@ Rectangle {
                                     delegate: UI.SegmentButton {
                                         required property var modelData
                                         text: modelData.text
-                                        checked: page.readingPane === modelData.value
+                                        checked: modelData.value === (["bottom", "off"].includes(page.readingPane) ? page.readingPane : "right")
                                         onClicked: page.readingPane = modelData.value
                                     }
                                 }

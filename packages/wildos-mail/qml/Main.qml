@@ -1373,7 +1373,9 @@ UI.AppWindow {
                             CommandButton {
                                 text: prefs.readingPane === "off" ? qsTr("Reading pane: off") : prefs.readingPane === "bottom" ? qsTr("Reading pane: on the bottom") : qsTr("Reading pane: on the right")
                                 iconName: "layout"
-                                onClicked: prefs.readingPane = prefs.readingPane === "right" ? "bottom" : prefs.readingPane === "bottom" ? "off" : "right"
+                                // Anything else saved counts as the right: up to
+                                // 0.2.81 a choice could be saved as nonsense.
+                                onClicked: prefs.readingPane = prefs.readingPane === "bottom" ? "off" : prefs.readingPane === "off" ? "right" : "bottom"
                             }
                             CommandButton {
                                 text: MailEngine.messages.conversations ? qsTr("Conversations: on") : qsTr("Conversations: off")
@@ -1738,7 +1740,8 @@ UI.AppWindow {
                             NumberAnimation { target: settingsRise; property: "y"; from: UI.Style.travelSmall; to: 0; duration: UI.Style.motionNormal; easing: UI.Style.easeOut }
                         }
                         readingPane: prefs.readingPane
-                        onReadingPaneChanged: prefs.readingPane = readingPane
+                        // By its id: a plain readingPane here is the pane itself.
+                        onReadingPaneChanged: prefs.readingPane = settingsPage.readingPane
                         onCloseRequested: window.showSettings = false
                         onAddAccount: {
                             // Mail's own page asks for the first one.
