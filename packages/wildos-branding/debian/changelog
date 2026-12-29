@@ -1,3 +1,9 @@
+wildos-branding (0.1.337) trixie; urgency=medium
+
+  * The cover of what plays in a browser from the Store shows (D722).
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 11:00:43 +0000
+
 wildos-branding (0.1.336) trixie; urgency=medium
 
   * Quick settings and the top bar no longer show a time of hundreds of

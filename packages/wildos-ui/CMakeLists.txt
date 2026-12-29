@@ -183,6 +183,14 @@ if(WILDOS_UI_TESTS)
         KF6::ConfigCore KF6::Service KF6::WindowSystem)
     add_test(NAME taskbarlauncher COMMAND taskbarlauncher-test)
 
+    add_executable(coverurl-test tests/coverurl_test.cpp src/system.cpp src/system.h)
+    set_target_properties(coverurl-test PROPERTIES AUTOMOC ON)
+    target_include_directories(coverurl-test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
+    target_link_libraries(coverurl-test PRIVATE
+        Qt6::Gui Qt6::Qml Qt6::Quick Qt6::DBus Qt6::Test
+        KF6::ConfigCore KF6::Service KF6::WindowSystem)
+    add_test(NAME coverurl COMMAND coverurl-test)
+
     # The springs and the shared controls under a real pointer and keyboard,
     # with movement and with Reduce motion. Needs qml6-module-qttest.
     find_program(QMLTESTRUNNER qmltestrunner PATHS /usr/lib/qt6/bin NO_DEFAULT_PATH REQUIRED)

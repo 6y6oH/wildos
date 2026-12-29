@@ -51,7 +51,7 @@ Item {
                 visible: status === Image.Ready
                 asynchronous: true
                 fillMode: Image.PreserveAspectCrop
-                source: player.model.artUrl
+                source: UI.System.coverUrl(player.model.artUrl || "")
                 sourceSize: Qt.size(80, 80)
             }
 

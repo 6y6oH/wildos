@@ -39,7 +39,7 @@ Item {
         : active ? qsTr("Untitled") : qsTr("Now playing")
     readonly property string artist: preview ? "North Field"
         : current ? (current.artist || current.identity || "") : ""
-    readonly property string art: preview || !current ? "" : (current.artUrl || "")
+    readonly property url art: preview || !current ? "" : UI.System.coverUrl(current.artUrl || "")
 
     readonly property bool shown: preview || active || editing
     readonly property string accessibleName: artist.length > 0 ? qsTr("Now playing: %1 by %2").arg(title).arg(artist)

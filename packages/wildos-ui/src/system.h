@@ -3,6 +3,7 @@
 #include <QObject>
 #include <QQmlEngine>
 #include <QStringList>
+#include <QUrl>
 
 // The few things a control needs from the system beyond drawing: whether a
 // Wild OS tool is installed and starting it (the text menu's Emoji row
@@ -80,6 +81,9 @@ public:
     // for Windows' "Open file location". Empty for apps that have no file
     // of their own to show, such as Store apps, which Flatpak runs.
     Q_INVOKABLE QString programFile(const QString &target) const;
+    // Where a player's cover can be read. A Flatpak browser gives a path in
+    // its own private /tmp, which Flatpak keeps in the runtime folder.
+    Q_INVOKABLE QUrl coverUrl(const QString &artUrl) const;
     // Opens a Files window on the folder holding the file, with it selected.
     Q_INVOKABLE bool showInFolder(const QString &path) const;
     // The URL the taskbar should keep when an app is pinned: a .desktop

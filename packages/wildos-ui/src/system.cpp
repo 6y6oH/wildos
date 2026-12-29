@@ -525,6 +525,24 @@ QString System::programFile(const QString &target) const
     return QFileInfo(real).isFile() ? real : QString();
 }
 
+QUrl System::coverUrl(const QString &artUrl) const
+{
+    const QUrl url(artUrl);
+    const QString path = QDir::cleanPath(url.toLocalFile());
+    if (!url.isLocalFile() || !path.startsWith(QLatin1String("/tmp/")) || QFileInfo::exists(path)) {
+        return url;
+    }
+    const QDir apps(QStandardPaths::writableLocation(QStandardPaths::RuntimeLocation) + QLatin1String("/.flatpak"));
+    const QStringList ids = apps.entryList(QDir::Dirs | QDir::NoDotAndDotDot);
+    for (const QString &id : ids) {
+        const QString shared = apps.filePath(id) + path;
+        if (QFileInfo(shared).isFile()) {
+            return QUrl::fromLocalFile(shared);
+        }
+    }
+    return url;
+}
+
 bool System::showInFolder(const QString &path) const
 {
     if (!QFileInfo::exists(path)) {
