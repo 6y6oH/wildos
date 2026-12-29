@@ -180,7 +180,7 @@ if [ "$1" = "configure" ]; then
             tpm=missing
         fi
         if [ "$speed" = changed ] || [ -n "$tpm" ] || [ ! -e /var/lib/wildos/initramfs-zstd ]; then
-            if command -v dracut >/dev/null && dracut --force --regenerate-all >/dev/null 2>&1; then
+            if command -v dracut >/dev/null && /usr/libexec/wildos/rebuild-startup all; then
                 mkdir -p /var/lib/wildos
                 : > /var/lib/wildos/initramfs-zstd
                 : > /var/lib/wildos/initramfs-tpm-wait

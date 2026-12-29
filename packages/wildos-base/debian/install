@@ -31,6 +31,7 @@ files/limits/40-wildos-core.conf etc/security/limits.d/
 files/libexec/crypttab-speed usr/libexec/wildos/
 files/libexec/windows-clock usr/libexec/wildos/
 files/libexec/memory-mode usr/libexec/wildos/
+files/libexec/rebuild-startup usr/libexec/wildos/
 files/libexec/wifi-country usr/libexec/wildos/
 files/udev/70-wildos-wifi-country.rules usr/lib/udev/rules.d/
 files/libexec/fstab-cifs usr/libexec/wildos/

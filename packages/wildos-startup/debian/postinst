@@ -7,7 +7,11 @@ if [ "$1" = "configure" ]; then
     if [ -d /run/systemd/system ] && [ ! -e /run/initramfs/live ] \
         && ! systemd-detect-virt --chroot --quiet; then
         /usr/libexec/wildos/startup-ctl sync || true
-        dracut --force >/dev/null 2>&1 || echo "wildos-startup: the start-up files are updated at the next kernel update" >&2
+        if [ -x /usr/libexec/wildos/rebuild-startup ]; then
+            /usr/libexec/wildos/rebuild-startup
+        else
+            dracut --force >/dev/null 2>&1
+        fi || echo "wildos-startup: the start-up files are updated at the next kernel update" >&2
         if [ -e /boot/grub/grub.cfg ] && command -v update-grub >/dev/null; then
             update-grub >/dev/null 2>&1 || true
         fi

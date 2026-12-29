@@ -1,3 +1,10 @@
+wildos-startup (0.1.8) trixie; urgency=medium
+
+  * The start-up files are swapped in only once the new ones are complete, so
+    an update that is cut off or runs out of room leaves a PC that starts.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 15:40:25 +0000
+
 wildos-startup (0.1.7) trixie; urgency=medium
 
   * Start-up is no longer held up for half a minute by a USB keyboard that
