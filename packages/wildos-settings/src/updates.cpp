@@ -552,6 +552,7 @@ void Updates::setState(const QString &state, const QString &error, bool checkFai
     m_checkFailed = checkFailed;
     if (state != QLatin1String("error")) {
         m_cutOff = false;
+        m_partsMissing = false;
     }
     if (!checkFailed) {
         m_errorDetails.clear();
@@ -1178,8 +1179,15 @@ void Updates::readUpdates(bool quiet)
             {QStringLiteral("security"), info == Transaction::InfoSecurity || info == Transaction::InfoImportant},
         });
     });
-    connect(list, &Transaction::errorCode, this, [this, quiet](Transaction::Error error, const QString &) {
-        if (!quiet) {
+    connect(list, &Transaction::errorCode, this, [this, quiet](Transaction::Error error, const QString &details) {
+        if (quiet) {
+            return;
+        }
+        // An app that misses a part and is held at its version stops even
+        // the list, and apt's words name it.
+        if (error == Transaction::ErrorUnfinishedTransaction) {
+            installFailed(error, details);
+        } else {
             setState(QStringLiteral("error"), errorText(error, false));
         }
     });
@@ -1244,6 +1252,7 @@ void Updates::install()
         return;
     }
     m_staleRetried = false;
+    m_repaired = false;
     m_lockWait.invalidate();
     if (m_pending.isEmpty()) {
         installApps();
@@ -1381,6 +1390,10 @@ void Updates::startInstall()
     connect(check, &QProcess::finished, this, [this, check](int code, QProcess::ExitStatus status) {
         check->deleteLater();
         const QJsonObject verdict = QJsonDocument::fromJson(check->readAllStandardOutput()).object();
+        if (verdict.value(QStringLiteral("broken")).toBool()) {
+            repairThenInstall();
+            return;
+        }
         if (status != QProcess::NormalExit || code != 0 || !verdict.contains(QStringLiteral("hold"))) {
             qWarning().noquote() << "settings-update-keep failed:" << check->readAllStandardError().trimmed();
             installPackages(m_pending + m_removals);
@@ -1428,6 +1441,40 @@ void Updates::startInstall()
         installPackages(m_pending + m_removals);
     });
     check->start(QStringLiteral("/usr/libexec/wildos/settings-update-keep"), names);
+}
+
+// An installed app misses something it needs, a .deb made for another system
+// for one. PackageKit would remove the app to install the updates, or refuse
+// them all, so that is put right first, and the app stays.
+void Updates::repairThenInstall()
+{
+    if (m_repaired) {
+        installFailed(Transaction::ErrorDepResolutionFailed, QString());
+        return;
+    }
+    m_repaired = true;
+    // No parent: closing Settings must not end it half way.
+    auto *repair = new QProcess;
+    repair->setStandardOutputFile(QProcess::nullDevice());
+    connect(repair, &QProcess::finished, repair, &QObject::deleteLater);
+    connect(repair, &QProcess::finished, this, [this, repair](int code, QProcess::ExitStatus status) {
+        const QString said = QString::fromUtf8(repair->readAllStandardError());
+        if (status == QProcess::NormalExit && code == 0) {
+            m_installAfterList = true;
+            listUpdates();
+        } else if (status == QProcess::NormalExit && (code == 126 || code == 127)) {
+            installFailed(Transaction::ErrorNotAuthorized, said);
+        } else {
+            installFailed(Transaction::ErrorDepResolutionFailed, said);
+        }
+    });
+    connect(repair, &QProcess::errorOccurred, this, [this, repair](QProcess::ProcessError error) {
+        if (error == QProcess::FailedToStart) {
+            repair->deleteLater();
+            installFailed(Transaction::ErrorDepResolutionFailed, QString());
+        }
+    });
+    repair->start(QStringLiteral("pkexec"), {QStringLiteral("/usr/libexec/wildos/settings-update-repair")});
 }
 
 void Updates::installPackages(const QStringList &ids)
@@ -1792,6 +1839,7 @@ void Updates::installFailed(Transaction::Error error, const QString &details)
     const QString code = QString::fromLatin1(name ? name : "ErrorUnknown");
     setState(QStringLiteral("error"), errorText(error, true));
     m_errorDetails = details.trimmed().isEmpty() ? code : code + QLatin1Char('\n') + details.trimmed();
+    m_partsMissing = error == Transaction::ErrorUnfinishedTransaction;
     Q_EMIT stateChanged();
 }
 
@@ -1818,6 +1866,7 @@ QString Updates::errorText(Transaction::Error error, bool installing)
     case Transaction::ErrorDepResolutionFailed:
     case Transaction::ErrorPackageConflicts:
     case Transaction::ErrorFileConflicts:
+    case Transaction::ErrorUnfinishedTransaction:
         return installing ? tr("Something already installed on this PC is in the way of the updates. The technical details below name it.")
                           : tr("Something went wrong while updating. Try again in a few minutes.");
     default:

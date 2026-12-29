@@ -105,6 +105,8 @@ WAITING = (STATUS_WAIT, STATUS_WAITING_FOR_LOCK, STATUS_WAITING_FOR_AUTH)
 INFO_IMPORTANT = 7
 INFO_SECURITY = 8
 INFO_BLOCKED = 9
+INFO_REMOVE = 28
+INFO_OBSOLETE = 29
 EXIT_SUCCESS = 1
 EXIT_CANCELLED = 3
 FILTER_NONE = 1 << 1
@@ -400,8 +402,9 @@ class PackageKit:
         found = {"all": 0, "security": 0}
 
         def package(info, _package_id):
-            # Blocked updates are held back on purpose and cannot be installed.
-            if info == INFO_BLOCKED:
+            # Blocked updates are held back on purpose and cannot be installed,
+            # and what the updates would remove is not an update.
+            if info in (INFO_BLOCKED, INFO_REMOVE, INFO_OBSOLETE):
                 return
             found["all"] += 1
             if info in (INFO_SECURITY, INFO_IMPORTANT):

@@ -188,6 +188,19 @@ QString dependsProblem(const QString &details)
     return QCoreApplication::translate("LocalPackage", "It needs %1, which Wild OS doesn't have. %2").arg(listText(missing), elsewhereText());
 }
 
+// The first part only an empty stand-in provides, which Settings put there so
+// that updates install beside another app that asks for it
+// (settings-update-parts). It is as missing for this app as it was.
+QString standInFor(const QStringList &depends)
+{
+    for (const QString &name : depends) {
+        if (QFile::exists(QStringLiteral("/var/lib/dpkg/info/missing-part-%1.list").arg(name))) {
+            return name;
+        }
+    }
+    return {};
+}
+
 // PackageKit passes apt's refusal on: "You are trying to remove the
 // following essential packages: foo (due to bar) baz". The package would
 // take the place of a part of Wild OS that other parts need, and no update
@@ -1174,6 +1187,11 @@ void LocalPackage::checkDepends()
             removes->sort();
             m_extras = *extras;
             m_removes = *removes;
+            const QString part = m_state == QLatin1String("get") ? standInFor(m_info->depends) : QString();
+            if (!part.isEmpty()) {
+                m_problem = dependsProblem(QStringLiteral("Depends: ") + part);
+                m_state = QStringLiteral("blocked");
+            }
         } else if (m_state == QLatin1String("get") || m_state == QLatin1String("update")) {
             // Only what the package itself rules out stops it here; a check
             // that could not run (no answer, no network) leaves the install

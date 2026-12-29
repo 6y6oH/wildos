@@ -21,6 +21,10 @@ Prints one JSON object:
   {"hold": [PACKAGE...],               updates to leave out this time
    "keep": [{"package": P, "app": A}]} what holding them saved; app is the
                                        name its launcher shows, or empty
+
+or {"broken": true} when an installed package misses something it needs.
+Every plan would take that package away, so nothing may install until
+settings-update-repair has put it right.
 """
 import json
 import locale
@@ -145,6 +149,8 @@ class Trial:
 
 def main(names):
     trial = Trial()
+    if trial.depcache.broken_count:
+        return {"broken": True}
     names = trial.wanted(names)
     lost = trial.lost(names)
     if lost == []:

@@ -58,6 +58,9 @@ class Updates : public QObject
     // The error is an earlier install that was cut off: nothing installs
     // until Fix a problem has finished it.
     Q_PROPERTY(bool cutOff READ cutOff NOTIFY stateChanged)
+    // An installed app misses something it needs, and apt does nothing until
+    // Fix a problem has put that right.
+    Q_PROPERTY(bool partsMissing READ partsMissing NOTIFY stateChanged)
     // The error is a check that failed rather than an install, so the page
     // says so even while updates from an earlier check are still listed.
     Q_PROPERTY(bool checkFailed READ checkFailed NOTIFY stateChanged)
@@ -108,6 +111,7 @@ public:
     QString clockBehind() const;
     bool clockProblem() const { return m_clockProblem; }
     bool cutOff() const { return m_cutOff; }
+    bool partsMissing() const { return m_partsMissing; }
     QString error() const { return m_error; }
     bool checkFailed() const { return m_checkFailed; }
     QString errorDetails() const { return m_errorDetails; }
@@ -159,6 +163,7 @@ private:
     void readLastChecked();
     void watchProgress(PackageKit::Transaction *transaction);
     void installFailed(PackageKit::Transaction::Error error, const QString &details);
+    void repairThenInstall();
     void installPackages(const QStringList &ids);
     static QString errorText(PackageKit::Transaction::Error error, bool installing);
     void startInstall();
@@ -240,6 +245,7 @@ private:
     qint64 m_clockBehind = 0;
     bool m_clockProblem = false;
     bool m_cutOff = false;
+    bool m_partsMissing = false;
     // The check result Settings shares with the taskbar's Updates icon
     // (update-status), so both always show the same state: this app is
     // running its own check, or showing one the icon is running.
@@ -258,6 +264,7 @@ private:
     // once by itself.
     bool m_staleRetrying = false;
     bool m_staleRetried = false;
+    bool m_repaired = false;
     bool m_installAfterList = false;
     // Set by a transaction that failed only because the lock was held; it
     // runs again once the wait below allows.

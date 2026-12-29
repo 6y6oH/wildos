@@ -1,9 +1,12 @@
 #!/bin/sh
 # Finishes an install that was cut off (the PC lost power or was switched
 # off half way) and adds what installed packages are missing, for Settings >
-# System > Fix a problem. apt refuses every install and update until both
-# are done. Runs as root through pkexec
-# (org.wildos.settings.policy) and takes no request at all.
+# System > Fix a problem, and for Settings > Updates and updates-background
+# when that is in the way of an update. apt refuses every install and update
+# until both are done. A part no source has gets an empty stand-in
+# (settings-update-parts), so the app that asks for it stays. Runs as root,
+# through pkexec (org.wildos.settings.policy) from Settings, and takes no
+# request at all.
 #
 # It keeps a restore point first, as every update does. It only finishes
 # what was started: configuration files stay as they are, and nothing is
@@ -39,6 +42,9 @@ apt() {
 if [ -x "$RP" ]; then
     WILDOS_RESTORE_LABEL="Before finishing an install" "$RP" apt-pre
 fi
+
+# Before anything is set up: an app with a part missing cannot be.
+apt-get check || /usr/libexec/wildos/settings-update-parts
 
 hold dpkg --force-confdef --force-confold --configure -a
 

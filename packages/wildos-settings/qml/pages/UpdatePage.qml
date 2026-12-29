@@ -320,6 +320,9 @@ PageScroll {
                 if (Updates.cutOff) {
                     return qsTranslate("UpdatesTopic", "An earlier install was cut off");
                 }
+                if (Updates.partsMissing) {
+                    return qsTranslate("UpdatesTopic", "Some software is missing parts it needs");
+                }
                 return Updates.count > 0 && !Updates.checkFailed ? qsTr("The updates were not installed") : qsTr("Wild OS could not check for updates");
             default: return Updates.available ? qsTr("Updates") : qsTr("Updates are not available");
             }
@@ -351,7 +354,7 @@ PageScroll {
                     ? (page.restartAt.length > 0 ? qsTr("Wild OS will restart %1, as you chose.").arg(page.restartAt.charAt(0).toLowerCase() + page.restartAt.slice(1)) : qsTr("Some updates only take effect after a restart."))
                     : page.version + " " + page.lastChecked;
             case "error":
-                return Updates.cutOff
+                return Updates.cutOff || Updates.partsMissing
                     ? qsTranslate("UpdatesTopic", "Nothing else can install until this is fixed. Fix asks for your password and makes a restore point first. It can take a few minutes.")
                     : Updates.error;
             default:
@@ -385,7 +388,7 @@ PageScroll {
         }
 
         UI.Button {
-            visible: Updates.state === "error" && Updates.cutOff && !statusBanner.showPaused
+            visible: Updates.state === "error" && (Updates.cutOff || Updates.partsMissing) && !statusBanner.showPaused
             text: qsTranslate("FixRow", "Fix a problem")
             kind: !Updates.restartNeeded ? "primary" : "secondary"
             onClicked: Navigator.open("fix:updates")

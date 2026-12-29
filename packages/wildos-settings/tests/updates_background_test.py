@@ -138,6 +138,8 @@ class Install(Base):
         self.write(self.log, 'old line\n')
         self.runs = []
         self.waits = []
+        self.repairs = 0
+        self.repair_code = 0
         self.packages = ['a 1\n', 'a 1\n']
         for name, value in (('LAST_INSTALL', self.last_install), ('UPGRADE_LOG', self.log), ('RUN_DIR', os.path.join(self.dir, 'run')),
                             ('REBOOT_REQUIRED', os.path.join(self.dir, 'reboot'))):
@@ -150,6 +152,9 @@ class Install(Base):
             with open(self.log, 'a', encoding='utf-8') as f:
                 f.write(said)
             return mock.Mock(returncode=code)
+        if command == [ub.REPAIR]:
+            self.repairs += 1
+            return mock.Mock(returncode=self.repair_code)
         if command[0] == 'dpkg-query':
             return mock.Mock(returncode=0, stdout=self.packages.pop(0))
         if command[0] == 'apt-config':
@@ -180,10 +185,19 @@ class Install(Base):
         self.assertEqual(self.result()['Result'], 'nothing')
 
     def test_failure_says_why_and_is_tried_again(self):
+        self.repair_code = 1
         self.runs = [('2026-12-24 09:00:00,000 ERROR Cache has broken packages, exiting\n', 1)]
         self.assertEqual(ub.install(), 1)
         self.assertEqual((self.result()['Result'], self.result()['Detail']), ('failed', 'Cache has broken packages, exiting'))
         self.assertFalse(os.path.exists(self.stamp))
+
+    def test_an_app_with_a_part_missing_is_put_right_first(self):
+        broken = '2026-12-29 07:16:55,032 ERROR Cache has broken packages, exiting\n'
+        self.packages = ['wildos-demo 1\n', 'wildos-demo 2\n']
+        self.runs = [(broken, 1), ('', 0)]
+        self.assertEqual(ub.install(), 0)
+        self.assertEqual(self.repairs, 1)
+        self.assertEqual(self.result()['Result'], 'installed')
 
     def test_held(self):
         for answers, result in (({'State': 20}, 'offline'), ({'ac': 1}, 'battery'), ({'Metered': 3}, 'metered')):

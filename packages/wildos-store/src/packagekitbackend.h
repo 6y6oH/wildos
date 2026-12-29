@@ -72,6 +72,9 @@ private:
     static qint64 secondsSinceSourcesChanged();
     void resolveThen(const QStringList &packages, PackageKit::Transaction::Filters filters, int job,
                      std::function<void(const QStringList &ids)> next);
+    // Runs next, or fails the job when an installed package is missing
+    // something it needs.
+    void whenComplete(int job, std::function<void()> next);
     // retry runs instead of reporting a failure apt had in working out the
     // plan, to try a smaller install.
     void watch(int job, PackageKit::Transaction *transaction, bool removing, std::function<void()> retry = {});

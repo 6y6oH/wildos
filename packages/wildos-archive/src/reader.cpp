@@ -15,6 +15,7 @@
 #include <QJsonArray>
 #include <QJsonDocument>
 #include <QJsonObject>
+#include <QRegularExpression>
 #include <QSaveFile>
 #include <QSet>
 #include <QStandardPaths>
@@ -24,6 +25,7 @@
 #include <cerrno>
 #include <cstring>
 #include <memory>
+#include <vector>
 #include <fcntl.h>
 #include <sys/stat.h>
 #include <unistd.h>
@@ -75,9 +77,122 @@ archive *newReader(const QByteArray &password, bool raw)
     return a;
 }
 
+// Whether a RAR is one part of several, by the flag in its main header.
+bool inParts(const QByteArray &head)
+{
+    const auto byte = [&head](qsizetype at) {
+        return at < head.size() ? uchar(head[at]) : uchar(0);
+    };
+    if (head.startsWith(QByteArray("Rar!\x1a\x07\x00", 7))) {
+        // Marker, checksum, type, then flags.
+        return byte(9) == 0x73 && (byte(10) & 1);
+    }
+    if (!head.startsWith(QByteArray("Rar!\x1a\x07\x01\x00", 8))) {
+        return false;
+    }
+    qsizetype at = 12;
+    const auto number = [&] {
+        quint64 value = 0;
+        for (int shift = 0; shift < 63; shift += 7) {
+            const uchar b = byte(at++);
+            value |= quint64(b & 0x7f) << shift;
+            if (!(b & 0x80)) {
+                break;
+            }
+        }
+        return value;
+    };
+    number(); // the header's size
+    if (number() != 1) {
+        return false;
+    }
+    if (number() & 1) {
+        number(); // the size of its extra area
+    }
+    return number() & 1;
+}
+
+// Whether a RAR part says, in the block that ends it, that another follows.
+bool goesOn(const QString &path)
+{
+    QFile file(path);
+    if (!file.open(QIODevice::ReadOnly) || !file.seek(qMax<qint64>(0, file.size() - 4096))) {
+        return false;
+    }
+    // A part can be filled up with zeros after its last block.
+    const QByteArray tail = file.readAll();
+    qsizetype end = tail.size();
+    while (end > 0 && tail[end - 1] == 0) {
+        --end;
+    }
+    // RAR 5: checksum, size 3, type 5, flags 4, then its own flags, which
+    // are zero in the last part.
+    if (end >= 8 && tail.sliced(end - 4, 3) == QByteArray("\x03\x05\x04", 3)) {
+        return tail[end - 1] & 1;
+    }
+    // RAR 4: checksum, type, flags, then its size, at most 20.
+    for (qsizetype at = qMax<qsizetype>(0, end - 20); at + 7 <= tail.size(); ++at) {
+        const int size = uchar(tail[at + 5]);
+        if (uchar(tail[at + 2]) == 0x7b && (tail[at + 4] & 0xf0) == 0x40 && tail[at + 6] == 0 && size >= 7 && size <= 20 && at + size >= end) {
+            return tail[at + 3] & 1;
+        }
+    }
+    return false;
+}
+
+// The files a RAR split into parts is made of, in order, whichever of them
+// was opened: name.part1.rar, name.part2.rar, or name.rar, name.r00,
+// name.r01. libarchive reads only what it is given, and at the end of a
+// lone first part it stopped without an error: files came out empty or not
+// at all. `missing` is the name of a part that should be there and is not.
+QStringList partsOf(const QString &path, QString *missing = nullptr)
+{
+    QFile file(path);
+    if (!file.open(QIODevice::ReadOnly) || !inParts(file.read(64))) {
+        return {path};
+    }
+    const QFileInfo info(path);
+    const QDir dir = info.dir();
+    const QString name = info.fileName();
+    static const QRegularExpression numbered(QStringLiteral("^(.*\\.part)(\\d+)(\\.rar)$"), QRegularExpression::CaseInsensitiveOption);
+    static const QRegularExpression lettered(QStringLiteral("^(.*\\.)([r-z])(ar|\\d\\d)$"), QRegularExpression::CaseInsensitiveOption);
+    const QRegularExpressionMatch n = numbered.match(name);
+    const QRegularExpressionMatch l = lettered.match(name);
+    if (!n.hasMatch() && !l.hasMatch()) {
+        return {path};
+    }
+    const bool upper = l.hasMatch() && l.captured(2).at(0).isUpper();
+    const auto part = [&](int index) {
+        if (n.hasMatch()) {
+            return n.captured(1) + QString::number(index + 1).rightJustified(n.capturedLength(2), QLatin1Char('0')) + n.captured(3);
+        }
+        const QString end = index == 0 ? QStringLiteral("rar")
+                                       : QChar(QLatin1Char(char('r' + (index - 1) / 100))) + QStringLiteral("%1").arg((index - 1) % 100, 2, 10, QLatin1Char('0'));
+        return l.captured(1) + (upper ? end.toUpper() : end);
+    };
+    const int most = n.hasMatch() ? 100000 : 901;
+    QStringList parts;
+    while (parts.size() < most && dir.exists(part(int(parts.size())))) {
+        parts.append(dir.filePath(part(int(parts.size()))));
+    }
+    if (missing && (parts.isEmpty() || !parts.contains(dir.filePath(name)) || goesOn(parts.constLast()))) {
+        *missing = part(int(parts.size()));
+    }
+    return parts.isEmpty() ? QStringList{path} : parts;
+}
+
 bool openFile(archive *a, const QString &path)
 {
-    return archive_read_open_filename(a, QFile::encodeName(path).constData(), 64 * 1024) == ARCHIVE_OK;
+    QList<QByteArray> names;
+    for (const QString &part : partsOf(path)) {
+        names.append(QFile::encodeName(part));
+    }
+    std::vector<const char *> list;
+    for (const QByteArray &name : std::as_const(names)) {
+        list.push_back(name.constData());
+    }
+    list.push_back(nullptr);
+    return archive_read_open_filenames(a, list.data(), 64 * 1024) == ARCHIVE_OK;
 }
 
 QString errorOf(archive *a)
@@ -465,13 +580,17 @@ Listing listLibarchive(const QString &path, Progress *progress)
 {
     Listing listing;
     const QFileInfo info(path);
-    listing.packedSize = info.size();
-    progress->total = info.size();
+    qint64 packedSize = 0;
+    for (const QString &part : partsOf(path)) {
+        packedSize += QFileInfo(part).size();
+    }
+    listing.packedSize = packedSize;
+    progress->total = packedSize;
 
     for (int attempt = 0; attempt < 2; ++attempt) {
         const bool raw = attempt == 1;
         listing = Listing();
-        listing.packedSize = info.size();
+        listing.packedSize = packedSize;
         listing.raw = raw;
         Handle h(newReader({}, raw));
         if (!openFile(h.a, path)) {
@@ -915,6 +1034,14 @@ Listing list(const QString &path, const QByteArray &password, Progress *progress
     if (!info.isReadable()) {
         Listing listing;
         listing.error = QCoreApplication::translate("Reader", "You don't have permission to open this file.");
+        return listing;
+    }
+    QString missing;
+    partsOf(path, &missing);
+    if (!missing.isEmpty()) {
+        Listing listing;
+        listing.format = QStringLiteral("RAR");
+        listing.error = QCoreApplication::translate("Reader", "This archive is split into parts, and %1 isn't here. Put all the parts in one folder, then open it again.").arg(missing);
         return listing;
     }
     Listing listing = listLibarchive(path, progress);
@@ -1632,6 +1759,15 @@ Result extract(const ExtractOptions &options, const Listing &listing, Progress *
                 return result;
             }
             result.failed.append(QStringLiteral("%1: %2").arg(entry.path, error));
+            progress->done = before + entry.size;
+            continue;
+        }
+        // Some damage ends a file early without an error; half a file must
+        // not pass for the whole.
+        if (progress->done - before < entry.size) {
+            out.cancelWriting();
+            out.commit();
+            result.failed.append(QCoreApplication::translate("Reader", "%1: it couldn't be unpacked").arg(entry.path));
             progress->done = before + entry.size;
             continue;
         }

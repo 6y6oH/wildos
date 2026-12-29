@@ -56,6 +56,7 @@ RESTART = "/etc/apt/apt.conf.d/52wildos-restart"
 RUN_DIR = "/run/wildos-updates"
 REBOOT_REQUIRED = "/run/reboot-required"
 LAST_INSTALL = "/var/lib/wildos/updates-last-install"
+REPAIR = "/usr/libexec/wildos/settings-update-repair"
 UPGRADE_LOG = "/var/log/unattended-upgrades/unattended-upgrades.log"
 AWAY_STAMP = os.path.join(RUN_DIR, "away-checked")
 # Read by update-status and Settings (updates.cpp).
@@ -409,6 +410,10 @@ def install():
     before = versions()
     env = dict(os.environ, APT_CONFIG=os.path.join(RUN_DIR, "apt.conf"))
     result, said = upgrade(env)
+    # One app with a part missing, such as a .deb made for another system,
+    # and unattended-upgrades leaves every update out. The repair keeps it.
+    if "Cache has broken packages" in said and subprocess.run([REPAIR]).returncode == 0:
+        result, said = upgrade(env)
     after = versions()
 
     changed = sorted(name for name, version in after.items() if before.get(name) != version)

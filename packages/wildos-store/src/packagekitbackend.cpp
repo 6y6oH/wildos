@@ -129,7 +129,9 @@ void PackageKitBackend::listUpdates(std::function<void(bool ok)> done)
     Transaction *t = Daemon::getUpdates();
     connect(t, &Transaction::package, this, [ids](Transaction::Info info, const QString &id, const QString &) {
         // Blocked updates are held back on purpose and cannot be installed.
-        if (info != Transaction::InfoBlocked) {
+        // What the updates would remove is no update either: asked for with
+        // the rest, PackageKit refuses them all (#697).
+        if (info != Transaction::InfoBlocked && info != Transaction::InfoRemove && info != Transaction::InfoObsolete) {
             ids->insert(Transaction::packageName(id), id);
         }
     });
@@ -258,19 +260,49 @@ void PackageKitBackend::seedInstalled(const QSet<QString> &packages)
 void PackageKitBackend::install(int job, const QStringList &packages)
 {
     Q_EMIT progress(job, -1, QStringLiteral("prepare"), {}, -1, -1);
-    resolveThen(packages, Transaction::FilterNotInstalled | Transaction::FilterArch | Transaction::FilterNewest, job, [this, job, packages](const QStringList &ids) {
-        newRecommends(packages, [this, job, ids](const QStringList &extras) {
-            if (extras.isEmpty()) {
-                watch(job, Daemon::installPackages(ids), false);
-                return;
-            }
-            qCInfo(lcStore) << "installing" << ids << "with" << extras.size() << "recommended packages";
-            watch(job, Daemon::installPackages(ids + extras), false, [this, job, ids] {
-                qCWarning(lcStore) << "installing" << ids << "with what it recommends failed, installing it alone";
-                watch(job, Daemon::installPackages(ids), false);
+    whenComplete(job, [this, job, packages] {
+        resolveThen(packages, Transaction::FilterNotInstalled | Transaction::FilterArch | Transaction::FilterNewest, job, [this, job, packages](const QStringList &ids) {
+            newRecommends(packages, [this, job, ids](const QStringList &extras) {
+                if (extras.isEmpty()) {
+                    watch(job, Daemon::installPackages(ids), false);
+                    return;
+                }
+                qCInfo(lcStore) << "installing" << ids << "with" << extras.size() << "recommended packages";
+                watch(job, Daemon::installPackages(ids + extras), false, [this, job, ids] {
+                    qCWarning(lcStore) << "installing" << ids << "with what it recommends failed, installing it alone";
+                    watch(job, Daemon::installPackages(ids), false);
+                });
             });
         });
     });
+}
+
+// While an installed package misses something it needs, PackageKit makes room
+// for any install by removing that package, without a word: an app someone
+// put on by hand was gone after they got another one here. So nothing starts
+// until that is put right, which Settings does without removing anything.
+// Simulating takes no lock, so it works without a password.
+void PackageKitBackend::whenComplete(int job, std::function<void()> next)
+{
+    auto *check = new QProcess(this);
+    check->setStandardOutputFile(QProcess::nullDevice());
+    check->setStandardErrorFile(QProcess::nullDevice());
+    connect(check, &QProcess::finished, this, [this, check, job, next](int code, QProcess::ExitStatus) {
+        check->deleteLater();
+        if (code != 100) {
+            next();
+            return;
+        }
+        m_cancelSoon.remove(job);
+        Q_EMIT finished(job, false, errorText(Transaction::ErrorUnfinishedTransaction, false));
+    });
+    connect(check, &QProcess::errorOccurred, this, [check, next](QProcess::ProcessError error) {
+        if (error == QProcess::FailedToStart) {
+            check->deleteLater();
+            next();
+        }
+    });
+    check->start(QStringLiteral("apt-get"), {QStringLiteral("-s"), QStringLiteral("check")});
 }
 
 // Wild OS turns APT::Install-Recommends off for the whole system to keep the
@@ -368,8 +400,9 @@ void PackageKitBackend::update(int job, const QStringList &packages)
         Q_EMIT finished(job, true, {});
         return;
     }
-    Transaction *t = Daemon::updatePackages(ids);
-    watch(job, t, false);
+    whenComplete(job, [this, job, ids] {
+        watch(job, Daemon::updatePackages(ids), false);
+    });
 }
 
 void PackageKitBackend::fetchDetails(const QString &key, const QStringList &packages)
@@ -548,6 +581,8 @@ QString PackageKitBackend::errorText(Transaction::Error error, bool removing, co
             return tr("An earlier install was cut off. To fix it, open Settings > System > Fix a problem.");
         }
         return tr("Another app is installing software. Try again when it has finished.");
+    case Transaction::ErrorUnfinishedTransaction:
+        return tr("An earlier install was cut off. To fix it, open Settings > System > Fix a problem.");
     case Transaction::ErrorTransactionCancelled:
         return tr("Cancelled.");
     case Transaction::ErrorDepResolutionFailed:
