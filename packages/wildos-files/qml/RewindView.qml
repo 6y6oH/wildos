@@ -50,6 +50,11 @@ FocusScope {
                 anchors.leftMargin: 8
                 anchors.rightMargin: 8
                 radius: 6
+                // Fades in on hover and clears at once, as in the side list.
+                Behavior on color {
+                    enabled: hover.hovered && !row.selected
+                    ColorAnimation { duration: UI.Style.hoverDuration }
+                }
                 color: row.selected ? UI.Style.accentSelected : hover.hovered ? UI.Style.surfaceHover : "transparent"
             }
 

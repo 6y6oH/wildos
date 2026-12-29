@@ -258,14 +258,10 @@ Item {
                     border.width: drop.containsDrag ? 1 : 0
                     border.color: UI.Style.accent
 
-                    Rectangle {
-                        visible: row.current
-                        x: 0
+                    UI.SelectionPill {
                         anchors.verticalCenter: parent.verticalCenter
-                        width: 3
-                        height: 16
-                        radius: 1.5
-                        color: UI.Style.accent
+                        current: row.current
+                        group: "folders"
                     }
                 }
 

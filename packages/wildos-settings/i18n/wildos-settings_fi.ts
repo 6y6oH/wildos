@@ -24507,6 +24507,10 @@
             <source>Never</source>
             <translation>Ei koskaan</translation>
         </message>
+        <message>
+            <source>Installed since the last restart</source>
+            <translation>Asennettu viimeisimmän uudelleenkäynnistyksen jälkeen</translation>
+        </message>
     </context>
     <context>
         <name>Updates</name>

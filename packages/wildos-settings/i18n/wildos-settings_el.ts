@@ -24507,6 +24507,10 @@
             <source>Never</source>
             <translation>Ποτέ</translation>
         </message>
+        <message>
+            <source>Installed since the last restart</source>
+            <translation>Εγκαταστάθηκαν από την τελευταία επανεκκίνηση</translation>
+        </message>
     </context>
     <context>
         <name>Updates</name>

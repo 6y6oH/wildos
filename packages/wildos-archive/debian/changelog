@@ -1,3 +1,10 @@
+wildos-archive (0.1.20) trixie; urgency=medium
+
+  * Buttons and the parts of the path give under a press and spring back, as they
+    do everywhere else.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 10:56:42 +0000
+
 wildos-archive (0.1.19) trixie; urgency=medium
 
   * Archives with many small files extract in seconds instead of minutes on a

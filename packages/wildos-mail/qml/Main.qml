@@ -1132,20 +1132,11 @@ UI.AppWindow {
 
                         // One underline that slides to the tab picked, as
                         // Fluent's tab list does.
-                        Rectangle {
-                            visible: tabs.activeTab !== null
-                            x: tabs.activeTab ? tabs.x + tabs.activeTab.x : 0
-                            width: tabs.activeTab ? tabs.activeTab.width : 0
+                        TabUnderline {
+                            tab: tabs.activeTab
+                            rowX: tabs.x
                             y: tabs.y + 36 - 4 - height
                             height: 2
-                            radius: 1
-                            color: UI.Style.accent
-                            Behavior on x {
-                                NumberAnimation { duration: UI.Style.motionNormal; easing: UI.Style.easeOut }
-                            }
-                            Behavior on width {
-                                NumberAnimation { duration: UI.Style.motionNormal; easing: UI.Style.easeOut }
-                            }
                         }
                     }
 

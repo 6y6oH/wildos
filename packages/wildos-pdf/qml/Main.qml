@@ -512,6 +512,7 @@ UI.AppWindow {
                     id: zoomChip
                     anchors.verticalCenter: parent.verticalCenter
                     width: zoomLabel.implicitWidth + 20
+                    transform: UI.Press { pressed: zoomMouse.pressed }
                     height: 28
                     radius: UI.Style.radiusXs
                     color: zoomMouse.containsMouse ? UI.Style.surfaceHover : UI.Style.surfaceRaised

@@ -18,6 +18,7 @@ T.AbstractButton {
 
     implicitHeight: 30
     implicitWidth: row.implicitWidth + 20
+    transform: UI.Press { pressed: control.pressed }
     hoverEnabled: true
     focusPolicy: Qt.StrongFocus
     Accessible.role: chevron ? Accessible.ButtonMenu : Accessible.CheckBox

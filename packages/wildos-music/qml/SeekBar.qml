@@ -66,37 +66,68 @@ T.Slider {
         }
     }
 
+    // Held, the track grows and the knob with it, and pulled past an end the
+    // track stretches and springs back, as the shared Slider does.
+    UI.Spring {
+        id: thick
+        motion: control.pressed ? UI.Style.springTrack : UI.Style.springTrackRest
+        epsilon: 0.02
+        to: control.pressed && !UI.Style.reducedMotion ? 8 : 4
+    }
+    UI.Spring {
+        id: past
+        motion: UI.Style.springSnapBack
+        epsilon: 0.05
+    }
+    UI.Spring {
+        id: grip
+        motion: control.pressed ? UI.Style.springHandle : control.hovered ? UI.Style.springKnob : UI.Style.springHandleRest
+        to: UI.Style.reducedMotion ? 1 : control.pressed ? 1.3 : control.hovered ? 1.1 : 1
+    }
+    UI.PointerTrack {
+        id: finger
+        onMoved: (dx, dy, x) => {
+            const along = x - control.leftPadding;
+            const over = along > control.availableWidth ? along - control.availableWidth : Math.min(0, along);
+            if (dragging && (over !== 0 || past.held) && !UI.Style.reducedMotion) {
+                past.drag(UI.Style.stretch(over, 24));
+            }
+        }
+        onEnded: past.letGo()
+    }
+
     background: Item {
         x: control.leftPadding
         y: control.topPadding + control.availableHeight / 2 - height / 2
         width: control.availableWidth
-        height: 4
+        height: thick.value * (1 - Math.abs(past.value) / 260)
+        transform: Scale {
+            origin.x: past.value > 0 ? 0 : control.availableWidth
+            xScale: 1 + Math.abs(past.value) / Math.max(1, control.availableWidth) * 0.7
+        }
 
         Rectangle {
             anchors.fill: parent
-            radius: 2
+            radius: height / 2
             color: MusicStyle.barTrack
         }
         Rectangle {
             width: Math.max(0, Math.min(parent.width, control.visualPosition * parent.width))
             height: parent.height
-            radius: 2
+            radius: height / 2
             color: control.enabled ? control.fill : MusicStyle.barTrack
         }
     }
 
     handle: Rectangle {
-        x: control.leftPadding + control.visualPosition * control.availableWidth - width / 2
+        x: control.leftPadding + control.visualPosition * control.availableWidth + past.value * 0.7 - width / 2
         y: control.topPadding + control.availableHeight / 2 - height / 2
         width: 12
         height: 12
         radius: 6
         visible: control.enabled && (control.knob || control.hovered || control.pressed || control.visualFocus)
         color: MusicStyle.barFill
-        scale: control.pressed ? 1.15 : 1
-        Behavior on scale {
-            NumberAnimation { duration: UI.Style.motionFast }
-        }
+        scale: grip.value
 
         UI.FocusRing {
             visible: control.visualFocus

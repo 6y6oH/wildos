@@ -32,6 +32,11 @@ Column {
 
         background: Rectangle {
             radius: UI.Style.radiusXs
+            // Fades in on hover and clears at once, as in the side list.
+            Behavior on color {
+                enabled: heading.hovered
+                ColorAnimation { duration: UI.Style.hoverDuration }
+            }
             color: heading.hovered ? UI.Style.surfaceHover : "transparent"
         }
 

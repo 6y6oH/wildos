@@ -146,6 +146,11 @@ FocusScope {
             Rectangle {
                 anchors.fill: parent
                 radius: 6
+                // Fades in on hover and clears at once, as in the side list.
+                Behavior on color {
+                    enabled: row.highlighted && !row.selected
+                    ColorAnimation { duration: UI.Style.hoverDuration }
+                }
                 color: row.selected ? UI.Style.accentSelected : row.highlighted ? UI.Style.surfaceHover : "transparent"
                 border.width: row.selected ? 1 : 0
                 border.color: UI.Style.accentBorderStrong

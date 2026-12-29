@@ -15,6 +15,7 @@ T.AbstractButton {
     implicitWidth: 1 + 12 + 13 + 7 + label.implicitWidth + 12 + 1
     implicitHeight: 32
     padding: 0
+    transform: UI.Press { pressed: button.pressed }
     hoverEnabled: true
     focusPolicy: Qt.StrongFocus
     Accessible.role: Accessible.Button

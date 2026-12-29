@@ -26,6 +26,7 @@ T.AbstractButton {
 
     implicitHeight: 34
     implicitWidth: iconOnly ? 34 : row.implicitWidth + 20
+    transform: UI.Press { pressed: control.pressed }
     hoverEnabled: true
     focusPolicy: Qt.TabFocus
     opacity: enabled ? 1 : 0.45

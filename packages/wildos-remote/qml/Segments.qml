@@ -44,12 +44,23 @@ Rectangle {
         }
     }
 
+    readonly property int currentIndex: options.findIndex(o => o.value === value)
+
+    UI.SegmentFill {
+        id: fill
+        parts: segmentRepeater
+        index: segments.currentIndex
+        radius: 7
+        color: UI.Style.tone(0.12)
+    }
+
     Row {
         id: row
         anchors.fill: parent
         anchors.margins: 4
         spacing: 2
         Repeater {
+            id: segmentRepeater
             model: segments.options
             Rectangle {
                 id: seg
@@ -58,7 +69,7 @@ Rectangle {
                 width: (row.width - row.spacing * (segments.options.length - 1)) / segments.options.length
                 height: row.height
                 radius: 7
-                color: current ? UI.Style.tone(0.12) : segMouse.containsMouse ? UI.Style.surfaceHover : "transparent"
+                color: fill.spot !== seg && segMouse.containsMouse ? UI.Style.surfaceHover : "transparent"
                 Accessible.role: Accessible.RadioButton
                 Accessible.name: modelData.text
                 Accessible.checked: current
@@ -75,6 +86,7 @@ Rectangle {
                     anchors.fill: parent
                     hoverEnabled: true
                     cursorShape: Qt.PointingHandCursor
+                    onContainsPressChanged: fill.under = containsPress ? seg : null
                     onClicked: segments.chosen(seg.modelData.value)
                 }
             }

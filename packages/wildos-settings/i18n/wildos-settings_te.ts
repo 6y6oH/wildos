@@ -24507,6 +24507,10 @@
             <source>Never</source>
             <translation>ఎప్పుడూ కాదు</translation>
         </message>
+        <message>
+            <source>Installed since the last restart</source>
+            <translation>చివరి పునఃప్రారంభం తర్వాత ఇన్‌స్టాల్ చేసినవి</translation>
+        </message>
     </context>
     <context>
         <name>Updates</name>

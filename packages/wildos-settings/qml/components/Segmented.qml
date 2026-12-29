@@ -22,11 +22,22 @@ Rectangle {
     border.color: UI.Style.tone(0.10)
     opacity: enabled ? 1 : 0.5
 
+    readonly property int currentIndex: options.findIndex(o => o.value === value)
+
+    UI.SegmentFill {
+        id: fill
+        parts: segments
+        index: control.currentIndex
+        radius: 5
+        color: UI.Style.tone(0.12)
+    }
+
     Row {
         id: row
         anchors.centerIn: parent
 
         Repeater {
+            id: segments
             model: control.options
 
             T.AbstractButton {
@@ -41,6 +52,7 @@ Rectangle {
                 Accessible.role: Accessible.RadioButton
                 Accessible.name: modelData.text
                 Accessible.checked: chosen
+                onPressedChanged: fill.under = pressed ? segment : null
                 onClicked: {
                     if (!chosen) {
                         control.picked(modelData.value);
@@ -49,7 +61,7 @@ Rectangle {
 
                 background: Rectangle {
                     radius: 5
-                    color: segment.chosen ? UI.Style.tone(0.12) : segment.hovered && segment.enabled ? UI.Style.tone(0.06) : "transparent"
+                    color: fill.spot !== segment && segment.hovered && segment.enabled ? UI.Style.tone(0.06) : "transparent"
 
                     UI.FocusRing {
                         visible: segment.visualFocus

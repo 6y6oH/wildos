@@ -11,7 +11,6 @@ import WildOS.UI as UI
 PageScroll {
     id: page
 
-    property bool showAll: false
     property string policyError
     // Which of the choices below policyError is about.
     property string policyAsked: ""
@@ -198,6 +197,20 @@ PageScroll {
     readonly property var pending: gather(Updates.updates.map(u => u.name), Updates.updates.map(u => u.security))
         .concat(Updates.apps.map(a => ({ group: "app", app: a.name, count: 1, security: false })))
 
+    // What is installed already and only waits for the restart. Updates that
+    // install by themselves ask for the restart once they are done, so
+    // without this the page asked for one and never said what it was for
+    // (#725).
+    readonly property var installedSinceStart: Updates.restartNeeded
+        ? Updates.history.filter(e => e.kind === "update" && e.succeeded && e.when > Updates.startedAt) : []
+    readonly property var finishing: gather([...new Set([].concat(...installedSinceStart.map(e => e.packages)))])
+    readonly property int finishingBuild: installedSinceStart.reduce((most, e) => Math.max(most, e.build || 0), 0)
+    // The build before them, so the notes cover everything since.
+    readonly property int startedBuild: {
+        const before = Updates.history.find(e => e.kind === "update" && e.succeeded && e.build > 0 && e.when <= Updates.startedAt);
+        return before ? before.build : finishingBuild - 1;
+    }
+
     // A Flatpak app by its name, with its version where the record has it.
     function appText(a) {
         const name = a.name && a.name.length > 0 ? a.name : a.id;
@@ -245,14 +258,8 @@ PageScroll {
         return groups.length > 1 ? qsTr("%1: %2").arg(prefix).arg(listOf(groups.map(label))) : prefix;
     }
 
-    // What the waiting Wild OS build brings, from the update site's notes:
-    // every build since the one installed, or just the waiting one when the
-    // installed build is not known. Empty when the notes could not be
+    // The notes come from the update site. Empty when they could not be
     // fetched, and the page reads as it did before there were notes.
-    readonly property var pendingNotes: Updates.notes.length > 0 && Updates.pendingBuild > 0
-        ? Updates.notesBetween(Updates.installedBuild > 0 ? Updates.installedBuild : Updates.pendingBuild - 1, Updates.pendingBuild) : []
-    readonly property string pendingSummary: Updates.notes.length > 0 && Updates.pendingBuild > 0
-        ? Updates.summary(Updates.installedBuild > 0 ? Updates.installedBuild : Updates.pendingBuild - 1, Updates.pendingBuild) : ""
     readonly property int newestRelease: Updates.history.findIndex(e => e.kind === "update" && e.succeeded && e.packages.some(n => n.startsWith("wildos")))
 
     function sentence(text) {
@@ -488,13 +495,27 @@ PageScroll {
         description: Updates.keptBack
     }
 
-    ColumnLayout {
+    // Groups of updates under a title, with what a Wild OS build brings.
+    component UpdateList: ColumnLayout {
+        id: list
+
+        required property string title
+        required property var groups
+        // The builds they go from and to, 0 when none is named.
+        property int fromBuild: 0
+        property int toBuild: 0
+        property bool showAll: false
+
+        readonly property bool noted: Updates.notes.length > 0 && toBuild > 0
+        readonly property var notes: noted ? Updates.notesBetween(fromBuild, toBuild) : []
+        readonly property string summary: noted ? Updates.summary(fromBuild, toBuild) : ""
+
         Layout.fillWidth: true
-        visible: page.pending.length > 0
+        visible: groups.length > 0
         spacing: 10
 
         SectionTitle {
-            text: qsTr("Ready to install")
+            text: list.title
         }
 
         UI.Card {
@@ -504,36 +525,52 @@ PageScroll {
                 width: parent.width
 
                 Repeater {
-                    model: page.showAll ? page.pending : page.pending.slice(0, 6)
+                    model: list.showAll ? list.groups : list.groups.slice(0, 6)
 
                     UI.SettingRow {
-                        id: pendingRow
+                        id: updateRow
                         required property var modelData
                         readonly property bool wildos: modelData.group === "wildos"
                         // A Wild OS package left over from an older build (one an
                         // update could not install) is not a new build to name.
-                        title: wildos && Updates.pendingBuild > Updates.installedBuild ? qsTr("Wild OS build %1").arg(Updates.pendingBuild)
+                        title: wildos && list.toBuild > list.fromBuild ? qsTr("Wild OS build %1").arg(list.toBuild)
                             : modelData.group === "app" ? modelData.app : page.groupTitle(modelData.group, modelData.security)
-                        description: wildos && page.pendingSummary.length > 0 ? page.sentence(page.pendingSummary)
+                        description: wildos && list.summary.length > 0 ? page.sentence(list.summary)
                             : modelData.group === "app" ? qsTr("App update") : (modelData.count === 1 ? qsTr("1 update") : qsTr("%1 updates").arg(modelData.count))
                         status: modelData.security ? qsTr("Security fix") : ""
                         below: BuildNotes {
                             width: parent ? parent.width : 0
-                            visible: pendingRow.wildos && page.pendingNotes.length > 0
-                            builds: page.pendingNotes
+                            visible: updateRow.wildos && list.notes.length > 0
+                            builds: list.notes
                             limit: 5
                         }
                     }
                 }
 
                 UI.SettingRow {
-                    visible: !page.showAll && page.pending.length > 6
-                    title: qsTr("Show all %1 groups of updates").arg(page.pending.length)
+                    visible: !list.showAll && list.groups.length > 6
+                    title: qsTr("Show all %1 groups of updates").arg(list.groups.length)
                     chevron: true
-                    onClicked: page.showAll = true
+                    onClicked: list.showAll = true
                 }
             }
         }
+    }
+
+    UpdateList {
+        objectName: "finishing"
+        title: qsTr("Installed since the last restart")
+        groups: page.finishing
+        fromBuild: page.startedBuild
+        toBuild: page.finishingBuild
+    }
+
+    UpdateList {
+        objectName: "pending"
+        title: qsTr("Ready to install")
+        groups: page.pending
+        fromBuild: Updates.installedBuild > 0 ? Updates.installedBuild : Updates.pendingBuild - 1
+        toBuild: Updates.pendingBuild
     }
 
     UI.Card {

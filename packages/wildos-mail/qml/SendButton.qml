@@ -15,6 +15,8 @@ Row {
     signal send()
 
     spacing: 1
+    // The two halves are one button to look at, so they sink as one.
+    transform: UI.Press { pressed: sendPart.pressed || arrowPart.pressed }
 
     component Half: T.AbstractButton {
         id: half

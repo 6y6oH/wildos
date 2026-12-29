@@ -24491,6 +24491,10 @@
             <source>Never</source>
             <translation>なし</translation>
         </message>
+        <message>
+            <source>Installed since the last restart</source>
+            <translation>前回の再起動以降にインストール済み</translation>
+        </message>
     </context>
     <context>
         <name>Updates</name>

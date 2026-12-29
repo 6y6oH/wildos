@@ -24523,6 +24523,10 @@
             <source>Never</source>
             <translation>Nikad</translation>
         </message>
+        <message>
+            <source>Installed since the last restart</source>
+            <translation>Instalirano od zadnjeg ponovnog pokretanja</translation>
+        </message>
     </context>
     <context>
         <name>Updates</name>

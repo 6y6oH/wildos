@@ -24507,6 +24507,10 @@
             <source>Never</source>
             <translation>कधीही नाही</translation>
         </message>
+        <message>
+            <source>Installed since the last restart</source>
+            <translation>मागील रीस्टार्टनंतर इंस्टॉल केलेले</translation>
+        </message>
     </context>
     <context>
         <name>Updates</name>

@@ -61,6 +61,7 @@ Rectangle {
         width: 26
         y: 1
         padding: 0
+        transform: UI.Press { pressed: step.pressed }
         hoverEnabled: true
         focusPolicy: Qt.NoFocus
         autoRepeat: true

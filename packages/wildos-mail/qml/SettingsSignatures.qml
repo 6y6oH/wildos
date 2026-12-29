@@ -92,13 +92,11 @@ ColumnLayout {
                             ColorAnimation { duration: UI.Style.hoverDuration }
                         }
                         color: chosen ? UI.Style.surfaceSelected : sigHover.hovered ? MailStyle.paneHover : MailStyle.paneHoverClear
-                        Rectangle {
-                            visible: sigRow.chosen
-                            width: 3
-                            height: 18
-                            radius: 1.5
+                        UI.SelectionPill {
                             anchors.verticalCenter: parent.verticalCenter
-                            color: UI.Style.accent
+                            current: sigRow.chosen
+                            length: 18
+                            group: "signatures"
                         }
                         // A label cut short takes the pointer from the area below for its tooltip.
                         HoverHandler {

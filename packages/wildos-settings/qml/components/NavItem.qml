@@ -28,7 +28,10 @@ T.AbstractButton {
 
     background: Rectangle {
         radius: UI.Style.radiusSm
+        // Fades in on hover and clears at once, so moving along the list
+        // never lights two places.
         Behavior on color {
+            enabled: item.hovered
             ColorAnimation { duration: UI.Style.hoverDuration }
         }
         color: item.down ? UI.Style.surfaceControlPressed : item.hovered ? UI.Style.surfaceHover : item.current ? UI.Style.surfaceSelected : UI.Style.surfaceHoverClear

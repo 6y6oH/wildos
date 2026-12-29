@@ -39,6 +39,8 @@ T.Button {
             width: control.diameter
             height: control.diameter
             radius: width / 2
+            // Only the disc sinks; its name below stays where it is.
+            transform: UI.Press { pressed: control.pressed }
             // Fades in on hover and clears at once, so moving along a list
             // never lights two items. It comes before the colour so it sees
             // the change in hover first.

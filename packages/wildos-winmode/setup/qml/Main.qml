@@ -151,20 +151,41 @@ UI.AppWindow {
         parent: T.Overlay.overlay
         anchors.centerIn: parent
         modal: true
+        // Kept while the card goes away, when there is no problem any more.
+        property string kind
+        readonly property string asked: window.problem
+        onAskedChanged: if (asked.length > 0) kind = asked
+        property bool retried: false
+
         visible: window.problem.length > 0
         padding: 0
         width: 420
         height: contentItem.implicitHeight
         closePolicy: T.Popup.CloseOnEscape
-        onClosed: window.problem = ""
+        // Not once it has gone: a new problem may turn up before then.
+        onAboutToHide: window.problem = ""
+        onClosed: {
+            if (retried) {
+                retried = false;
+                window.startError = "";
+            }
+        }
         T.Overlay.modal: Rectangle {
             radius: UI.Style.windowRadius
             color: UI.Style.scrim
+            Behavior on opacity {
+                NumberAnimation { duration: UI.Style.motionFast }
+            }
         }
+
+        readonly property UI.DialogMotion motion: UI.DialogMotion { popup: problemPopup }
+        enter: motion.enter
+        exit: motion.exit
+        opacity: motion.opacity
         background: null
         contentItem: ProblemCard {
             solid: true
-            kind: window.problem
+            kind: problemPopup.kind
             received: (Setup.status.problem || {}).received || 0
             offline: (Setup.status.problem || {}).offline === true
             failure: ServiceText.tr(window.startError.length > 0 ? window.startError : ((Setup.status.problem || {}).text || ""))
@@ -172,7 +193,7 @@ UI.AppWindow {
             onDismissed: problemPopup.close()
             onRetry: {
                 if (window.startError.length > 0 || Setup.status.state === "failed") {
-                    window.startError = "";
+                    problemPopup.retried = true;
                     window.page = "options";
                 }
             }

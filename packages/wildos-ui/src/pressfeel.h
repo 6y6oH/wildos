@@ -7,6 +7,7 @@
 #include <QPointF>
 #include <QPointer>
 #include <QQuickItem>
+#include <QTimer>
 
 // A button giving under a press: it sinks by the same few pixels whatever
 // its size, leans a little towards the pointer and springs back when let
@@ -76,8 +77,16 @@ class PressOrigin : public QObject
     QML_SINGLETON
 
 public:
-    using QObject::QObject;
+    explicit PressOrigin(QObject *parent = nullptr);
+    ~PressOrigin() override;
     Q_INVOKABLE static void note(QQuickItem *item);
+    // For the next moment every button is measured as if at rest, and still
+    // drawn as it moves. A menu asks for this as it opens: it finds its place
+    // from its button, now and again as each frame is laid out, and that is
+    // still on its way up from the click, which left the menu a pixel or two
+    // off for good.
+    Q_INVOKABLE void settle();
+    static bool settled();
 
     struct Place {
         QPointer<QQuickItem> item;
@@ -85,6 +94,17 @@ public:
         bool valid = false;
     };
     static Place find(QQuickWindow *window);
+
+protected:
+    bool eventFilter(QObject *watched, QEvent *event) override;
+
+private:
+    void draw();
+    void watchWindows();
+    void unwatchWindows();
+
+    QTimer m_watch;
+    QList<QPointer<QQuickWindow>> m_watched;
 };
 
 // Grows an item out of the button that opened it and back into it. It is
