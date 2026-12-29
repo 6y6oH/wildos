@@ -7,6 +7,23 @@ wildos-branding (0.1.339) trixie; urgency=medium
 
  -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 10:29:23 +0000
 
+wildos-branding (0.1.338) trixie; urgency=medium
+
+  * A notification's pop-up has the same buttons as in the list, in the same
+    order. Three or four short ones share a row across the card, and longer
+    or more of them go two to a row.
+  * A pop-up without a Dismiss button always shows its cross.
+  * Answer, Decline and Hang up on a phone call are green and red with a
+    handset.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 11:35:00 +0000
+
+wildos-branding (0.1.337) trixie; urgency=medium
+
+  * The cover of what plays in a browser from the Store shows (D722).
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 11:00:43 +0000
+
 wildos-branding (0.1.336) trixie; urgency=medium
 
   * Quick settings and the top bar no longer show a time of hundreds of
