@@ -22,10 +22,6 @@ class ActivationFeedback;
 // D-Bus), its process ends without one, or it gives up, and says so on
 // D-Bus so the taskbar's starting line lasts exactly as long as the start.
 //
-// An app that takes longer than a moment gets its icon in the middle of the
-// screen until then, which KWin draws (wildos-shell's wildos_opening
-// effect); this says which app and how to know its window.
-//
 // Along the way it counts launches and, once an app has settled, notes the
 // files its process read; the --preload pass reads the most used apps'
 // files into memory after login so they start quickly.
@@ -74,10 +70,7 @@ private:
     };
 
     void activationStarted(Activation *activation, const QString &appId);
-    // `opened`: its window is there. If not, its icon goes back where it came
-    // from.
-    void finish(const QString &id, bool opened);
-    void showOpening(const Launch &launch, const QString &title, const QString &icon);
+    void finish(const QString &id);
     void sampleLater(const QString &desktopId, int pid);
     bool anyOpen(const QStringList &keys) const;
 

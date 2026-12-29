@@ -1,3 +1,12 @@
+wildos-shell (0.1.143) trixie; urgency=medium
+
+  * No app shows its icon in the middle of the screen while it starts. Only Wild
+    OS's own apps with a splash screen have one, which they draw themselves. A
+    Windows app that takes a moment waits on its taskbar button instead, and a
+    click there shows how it is getting on (#638, #743).
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 22:15:00 +0000
+
 wildos-shell (0.1.142) trixie; urgency=medium
 
   * Built against the KWin that redraws a title bar without copying the whole

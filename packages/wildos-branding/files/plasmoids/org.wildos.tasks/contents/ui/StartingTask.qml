@@ -35,19 +35,21 @@ Item {
     readonly property var opening: tasksRoot.openingByKey[desktopKey] ?? null
     readonly property bool parked: opening !== null && opening.parked
 
-    onParkedChanged: if (parked) arrived.restart()
+    // It has something to say: an app that opens quickly doesn't.
+    readonly property bool told: parked && opening.line.length > 0
+    onToldChanged: if (told) arrived.restart()
     Component.onCompleted: {
-        if (parked) {
+        if (told) {
             arrived.restart();
         }
         tasksRoot.reportOpenings();
     }
 
-    // The label shows by itself once the icon has landed.
+    // The label shows by itself once, with how Windows is getting on.
     Timer {
         id: arrived
         interval: 430
-        onTriggered: if (starting.parked) nameTip.present(2200)
+        onTriggered: if (starting.told) nameTip.present(2200)
     }
 
     TapHandler {

@@ -51,8 +51,7 @@ Item {
     // A window of the app ends the start for every button showing it, even
     // one that is still marked as starting a moment longer.
     readonly property bool pending: tasksRoot.launchStarts[desktopId] !== undefined
-    // A Windows app says how it is getting on in the middle of the screen,
-    // or on its button while it waits there.
+    // A Windows app says how it is getting on on its button.
     readonly property bool shown: due && pending && tasksRoot.openingByKey[desktopId] === undefined
 
     readonly property string label: appName.length > 0 ? qsTr("Starting %1").arg(appName) : qsTr("Starting")

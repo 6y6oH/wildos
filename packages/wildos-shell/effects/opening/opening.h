@@ -34,16 +34,16 @@ class Window;
 namespace WildOS
 {
 
-// The opening screen of apps that take a moment to start. For a Windows app
-// Wild OS's RemoteApp client (wildos-rdp) says over D-Bus which is on its
-// way and in what words; for every other app the launch daemon
-// (wildos-launchd) says so, and the icon shows only once the app has taken
-// longer than a quick one does. This draws it (OpeningScene) over a
-// softened desktop, sends the icon back to the taskbar to wait there, and
-// has the app's window open out of it, which wildos_springs does.
+// The opening screen of a Windows app that takes a moment to start. Wild
+// OS's RemoteApp client (wildos-rdp) says over D-Bus which is on its way and
+// in what words. The app waits on its taskbar button, which says how it is
+// getting on; a click there brings the screen up (OpeningScene) over a
+// softened desktop, and the app's window opens out of it, which
+// wildos_springs does. It never comes up by itself, and no other app has it:
+// only Wild OS's own apps with a splash screen show one, and they draw it.
 //
-// It also knows what was clicked last, so an app that is ready at once
-// opens out of the place in Start, Files or the desktop it was clicked in.
+// It also knows what was clicked last, so an app opens out of the place in
+// Start, Files or the desktop it was clicked in.
 //
 // It is drawn here and not by a window of the client's because the desktop
 // behind is softened with no edge, the app's own window grows out of the
@@ -51,8 +51,7 @@ namespace WildOS
 // when the PC is busiest and the compositor still has its frames.
 //
 // It takes only its buttons and Esc. Every other click and key goes where
-// it would have gone, and a click also sends the icon of an app that opens
-// its own window to wait on the taskbar.
+// it would have gone.
 class OpeningEffect : public KWin::Effect, public KWin::InputEventFilter, public QDBusContext
 {
     Q_OBJECT
@@ -79,17 +78,9 @@ public:
 public Q_SLOTS:
     // An app is on its way. `state` is JSON: app (its desktop id), title,
     // line, detail, words, ring, buttons [{id, text}] and escape (what Esc
-    // does); `icon` a PNG. The newest takes the middle; one there already
-    // goes to wait on the taskbar.
+    // does); `icon` a PNG. It waits on the taskbar until it is raised.
     Q_SCRIPTABLE void Show(const QString &id, const QString &state, const QByteArray &icon);
     Q_SCRIPTABLE void Update(const QString &id, const QString &state);
-    // The same for an app that opens its own window. `launch` is JSON: app,
-    // title, after (how many milliseconds a quick app has before its icon
-    // shows), keys (the names its window may go by, in lower case) and unit
-    // (how the name of the systemd unit it runs in begins). The icon can
-    // follow, as a quick app needs none.
-    Q_SCRIPTABLE void Launch(const QString &id, const QString &launch);
-    Q_SCRIPTABLE void Icon(const QString &id, const QByteArray &icon);
     // The app's window is about to appear, from this process: it opens out
     // of the icon. Answered before the window is shown.
     Q_SCRIPTABLE void Open(const QString &id, uint pid);
@@ -124,10 +115,6 @@ private:
         std::optional<QPointF> origin;
         // It was clicked on the taskbar, so `origin` is only near its button.
         bool fromBar = false;
-        // Only for an app that opens its own window.
-        bool own = false;
-        QStringList names;
-        QString unit;
         double askedAt = 0;
         // The app's taskbar button on each screen, as the taskbar said.
         QHash<QString, QRectF> buttons;
@@ -155,10 +142,6 @@ private:
     // What was pressed last, if that is what asked for an app just now.
     bool takePress(Item &item);
     Item *add(const QString &id);
-    void lift(Item &item);
-    bool isWindowOf(const Item &item, KWin::EffectWindow *w) const;
-    Item *underAnotherName(KWin::EffectWindow *w) const;
-    void clickedAway();
     void openFromPress(KWin::EffectWindow *w);
     void read(Item &item, const QString &state);
     void place(Item &item);
