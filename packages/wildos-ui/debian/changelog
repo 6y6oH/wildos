@@ -1,3 +1,10 @@
+wildos-ui (0.1.118) trixie; urgency=medium
+
+  * The session splash can ask for the picture behind the sign-in screen:
+    the lock screen's if one was chosen, otherwise the desktop background.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 16:25:00 +0000
+
 wildos-ui (0.1.117) trixie; urgency=medium
 
   * The loading splash is only Capture's now; every other app that is

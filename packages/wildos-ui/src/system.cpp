@@ -9,6 +9,7 @@
 #include <QDir>
 #include <QFile>
 #include <QFileInfo>
+#include <QImageReader>
 #include <QMimeDatabase>
 #include <QProcess>
 #include <QSaveFile>
@@ -231,6 +232,65 @@ KConfigGroup graphicsChoices()
     // Another app's menu may have changed the list since this one read it.
     config->reparseConfiguration();
     return config->group(QStringLiteral("Graphics"));
+}
+
+QString wallpaperLockPicture()
+{
+    const auto config = KSharedConfig::openConfig(QStringLiteral("kscreenlockerrc"));
+    return localPath(config->group(QStringLiteral("Greeter"))
+                          .group(QStringLiteral("Wallpaper"))
+                          .group(QStringLiteral("org.kde.image"))
+                          .group(QStringLiteral("General"))
+                          .readEntry("Image"));
+}
+
+QString wallpaperDesktopPicture()
+{
+    const auto config = KSharedConfig::openConfig(QStringLiteral("plasma-org.kde.plasma.desktop-appletsrc"), KConfig::SimpleConfig);
+    const KConfigGroup containments = config->group(QStringLiteral("Containments"));
+    QString found;
+    int foundScreen = -1;
+    for (const QString &name : containments.groupList()) {
+        const KConfigGroup desktop = containments.group(name);
+        const QString plugin = desktop.readEntry("wallpaperplugin", QString());
+        const int screen = desktop.readEntry("lastScreen", -1);
+        // Panels can name a wallpaper plugin too; the first screen's desktop wins.
+        if (desktop.readEntry("plugin", QString()) == QLatin1String("org.kde.panel") || plugin.isEmpty() || screen < 0
+            || (foundScreen >= 0 && screen >= foundScreen)) {
+            continue;
+        }
+        const KConfigGroup wallpaper = desktop.group(QStringLiteral("Wallpaper"));
+        QString image = wallpaper.group(plugin).group(QStringLiteral("General")).readEntry("Image", QString());
+        if (image.isEmpty()) {
+            image = wallpaper.group(QStringLiteral("org.kde.image")).group(QStringLiteral("General")).readEntry("Image", QString());
+        }
+        if (!image.isEmpty()) {
+            found = localPath(image);
+            foundScreen = screen;
+        }
+    }
+    return found;
+}
+
+// A wallpaper package holds the same photo in several sizes; the largest is
+// the one to show full screen.
+QString wallpaperFile(const QString &path)
+{
+    if (!QFileInfo(path).isDir()) {
+        return path;
+    }
+    const QFileInfoList sizes = QDir(path + QStringLiteral("/contents/images")).entryInfoList(QDir::Files);
+    QString best;
+    qint64 most = 0;
+    for (const QFileInfo &info : sizes) {
+        const QSize size = QImageReader(info.filePath()).size();
+        const qint64 pixels = qint64(size.width()) * size.height();
+        if (pixels > most) {
+            most = pixels;
+            best = info.filePath();
+        }
+    }
+    return best;
 }
 }
 
@@ -552,6 +612,23 @@ bool System::showInFolder(const QString &path) const
                                                        QStringLiteral("org.freedesktop.FileManager1"), QStringLiteral("ShowItems"));
     call << QStringList{QUrl::fromLocalFile(path).toString()} << QString();
     return QDBusConnection::sessionBus().send(call);
+}
+
+QUrl System::wallpaperPicture() const
+{
+    const QString stock = QStringLiteral("/usr/share/wallpapers/WildOS/");
+    const auto isStock = [&stock](const QString &path) {
+        return path.isEmpty() || (path + QLatin1Char('/')).startsWith(stock);
+    };
+    QString path = wallpaperLockPicture();
+    if (isStock(path) || !QFileInfo::exists(path)) {
+        path = wallpaperDesktopPicture();
+    }
+    if (isStock(path) || !QFileInfo::exists(path)) {
+        path = stock + QStringLiteral("contents/images/3840x2160.jpg");
+    }
+    const QString file = wallpaperFile(path);
+    return QFileInfo(file).isFile() ? QUrl::fromLocalFile(file) : QUrl();
 }
 
 QString System::taskbarLauncher(const QString &target, bool keep) const

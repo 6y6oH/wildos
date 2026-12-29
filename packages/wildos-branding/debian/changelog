@@ -3,6 +3,8 @@ wildos-branding (0.1.347) trixie; urgency=medium
   * Starting up looks the same with an encrypted disk or without: the W
     appears, waits and opens in one place and size, and the name "Wild OS" no
     longer shows under it.
+  * The Welcome screen after signing in shows the picture from the sign-in
+    screen instead of the stock wallpaper (#744).
 
  -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 16:20:00 +0000
 
