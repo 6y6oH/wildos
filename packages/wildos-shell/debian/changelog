@@ -1,3 +1,11 @@
+wildos-shell (0.1.140) trixie; urgency=medium
+
+  * The touchpad comes back on when the lid opens, on HP laptops that press
+    their own touchpad off key as it closes (#685). Turning it off by hand
+    still lasts.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 18:25:00 +0000
+
 wildos-shell (0.1.139) trixie; urgency=medium
 
   * An app that takes longer than a moment to start lifts its icon to
