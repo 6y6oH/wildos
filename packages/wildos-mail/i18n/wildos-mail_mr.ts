@@ -1852,6 +1852,25 @@
         </message>
     </context>
     <context>
+        <name>DayBlock</name>
+        <message>
+            <source>All day</source>
+            <translation>पूर्ण दिवस</translation>
+        </message>
+        <message>
+            <source>Tomorrow</source>
+            <translation>उद्या</translation>
+        </message>
+        <message>
+            <source>Tomorrow, %1</source>
+            <translation>उद्या, %1</translation>
+        </message>
+        <message>
+            <source>Due today</source>
+            <translation>आज देय</translation>
+        </message>
+    </context>
+    <context>
         <name>DueDialog</name>
         <message>
             <source>No time</source>
@@ -2342,6 +2361,65 @@
         <message>
             <source>Close</source>
             <translation>बंद करा</translation>
+        </message>
+    </context>
+    <context>
+        <name>FirstAccount</name>
+        <message>
+            <source>Sign in with Google in your browser</source>
+            <translation>तुमच्या ब्राउझरमध्ये Google ने साइन इन करा</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft in your browser</source>
+            <translation>तुमच्या ब्राउझरमध्ये Microsoft ने साइन इन करा</translation>
+        </message>
+        <message>
+            <source>%1 needs an app password</source>
+            <translation>%1 साठी ॲप पासवर्ड लागतो</translation>
+        </message>
+        <message>
+            <source>And your password?</source>
+            <translation>आणि तुमचा पासवर्ड?</translation>
+        </message>
+        <message>
+            <source>What's your email address?</source>
+            <translation>तुमचा ईमेल पत्ता काय आहे?</translation>
+        </message>
+        <message>
+            <source>Your calendar and contacts come with it.</source>
+            <translation>तुमचे कॅलेंडर आणि संपर्क त्यासोबत येतात.</translation>
+        </message>
+        <message>
+            <source>Email address</source>
+            <translation>ईमेल पत्ता</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>पासवर्ड</translation>
+        </message>
+        <message>
+            <source>App password</source>
+            <translation>ॲप पासवर्ड</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>तपासत आहे</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>साइन इन</translation>
+        </message>
+        <message>
+            <source>Sign in with Google</source>
+            <translation>Google ने साइन इन करा</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft</source>
+            <translation>Microsoft ने साइन इन करा</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>पुढे जा</translation>
         </message>
     </context>
     <context>
@@ -3570,14 +3648,6 @@
         <message>
             <source>Saved in the Outbox. It goes when you're back online.</source>
             <translation>आउटबॉक्समध्ये जतन केले. तुम्ही ऑनलाइन परत आल्यावर ते जाते.</translation>
-        </message>
-        <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>तुमचा मेल Wild OS वर आणा</translation>
-        </message>
-        <message>
-            <source>Add an account</source>
-            <translation>खाते जोडा</translation>
         </message>
         <message>
             <source>Mark as read</source>
@@ -5497,14 +5567,6 @@ was read on %4.</source>
     </context>
     <context>
         <name>ReadingPane</name>
-        <message>
-            <source>Select a message to read</source>
-            <translation>वाचण्यासाठी संदेश निवडा</translation>
-        </message>
-        <message>
-            <source>Nothing is selected</source>
-            <translation>काहीही निवडलेले नाही</translation>
-        </message>
         <message>
             <source>This message couldn't be opened</source>
             <translation>हा संदेश उघडता आला नाही</translation>

@@ -1852,6 +1852,25 @@
         </message>
     </context>
     <context>
+        <name>DayBlock</name>
+        <message>
+            <source>All day</source>
+            <translation>Hele dag</translation>
+        </message>
+        <message>
+            <source>Tomorrow</source>
+            <translation>Morgen</translation>
+        </message>
+        <message>
+            <source>Tomorrow, %1</source>
+            <translation>Morgen, %1</translation>
+        </message>
+        <message>
+            <source>Due today</source>
+            <translation>Vandaag te doen</translation>
+        </message>
+    </context>
+    <context>
         <name>DueDialog</name>
         <message>
             <source>No time</source>
@@ -2342,6 +2361,65 @@
         <message>
             <source>Close</source>
             <translation>Sluiten</translation>
+        </message>
+    </context>
+    <context>
+        <name>FirstAccount</name>
+        <message>
+            <source>Sign in with Google in your browser</source>
+            <translation>Aanmelden met Google in je browser</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft in your browser</source>
+            <translation>Aanmelden met Microsoft in je browser</translation>
+        </message>
+        <message>
+            <source>%1 needs an app password</source>
+            <translation>%1 heeft een app-wachtwoord nodig</translation>
+        </message>
+        <message>
+            <source>And your password?</source>
+            <translation>En je wachtwoord?</translation>
+        </message>
+        <message>
+            <source>What's your email address?</source>
+            <translation>Wat is je e-mailadres?</translation>
+        </message>
+        <message>
+            <source>Your calendar and contacts come with it.</source>
+            <translation>Je agenda en contacten komen mee.</translation>
+        </message>
+        <message>
+            <source>Email address</source>
+            <translation>E-mailadres</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Wachtwoord</translation>
+        </message>
+        <message>
+            <source>App password</source>
+            <translation>App-wachtwoord</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Controleren</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>Aanmelden</translation>
+        </message>
+        <message>
+            <source>Sign in with Google</source>
+            <translation>Aanmelden met Google</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft</source>
+            <translation>Aanmelden met Microsoft</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Doorgaan</translation>
         </message>
     </context>
     <context>
@@ -3570,14 +3648,6 @@
         <message>
             <source>Saved in the Outbox. It goes when you're back online.</source>
             <translation>Opgeslagen in Postvak UIT. Het wordt verzonden zodra je weer online bent.</translation>
-        </message>
-        <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>Breng je e-mail naar Wild OS</translation>
-        </message>
-        <message>
-            <source>Add an account</source>
-            <translation>Een account toevoegen</translation>
         </message>
         <message>
             <source>Mark as read</source>
@@ -5497,14 +5567,6 @@ is gelezen op %4.</translation>
     </context>
     <context>
         <name>ReadingPane</name>
-        <message>
-            <source>Select a message to read</source>
-            <translation>Selecteer een bericht om te lezen</translation>
-        </message>
-        <message>
-            <source>Nothing is selected</source>
-            <translation>Er is niets geselecteerd</translation>
-        </message>
         <message>
             <source>This message couldn't be opened</source>
             <translation>Dit bericht kon niet worden geopend</translation>

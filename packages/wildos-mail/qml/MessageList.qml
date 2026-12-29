@@ -18,6 +18,9 @@ Rectangle {
     // Space in the list pages the open message, as in Outlook.
     signal pageReading(bool forward)
     readonly property bool listFocused: list.activeFocus
+    function takeFocus() {
+        list.forceActiveFocus();
+    }
     // Delete, Shift+Delete, Insert, Backspace, Ctrl+. and Ctrl+, work from
     // anywhere in the window, as in Outlook, unless something is being
     // typed. The window turns them off while it is writing a message.
@@ -81,6 +84,158 @@ Rectangle {
         }
         return qsTr("Date");
     }
+
+    // Swiping a message away archives it at once. What slides out is a
+    // likeness of the row, left behind while the rows under it close up.
+    property bool sweeping: false
+    // Messages swiped away (likeness), which slide back in if put back.
+    property var swept: ({})
+    function sweep(row, from, speed) {
+        const key = row.key;
+        const ghost = UI.Style.reducedMotion ? null : leavingRow.createObject(list.contentItem, {
+            y: row.y, width: row.width, height: row.height, rowIndex: row.index,
+            message: { index: row.index, key: key, from: row.from, fromAddress: row.fromAddress, initials: row.initials, avatar: row.avatar,
+                       subject: row.subject, preview: row.preview, time: row.time, unread: row.unread, flagged: row.flagged, pinned: row.pinned,
+                       attachment: row.attachment, draft: row.draft, folderName: row.folderName, threadCount: row.threadCount,
+                       threadLevel: row.threadLevel, threadOpen: row.threadOpen, otherFolder: row.otherFolder, categories: row.categories,
+                       isSelected: row.isSelected, muted: row.muted, showFolder: row.showFolder }
+        });
+        sweeping = true;
+        MailEngine.archiveKeys([key]);
+        sweeping = false;
+        if (MailEngine.messages.indexOf(key) >= 0) {
+            // It stays: this is the Archive folder already.
+            if (ghost) {
+                ghost.destroy();
+            }
+            row.settle();
+            return;
+        }
+        swept[likeness(row)] = true;
+        if (ghost) {
+            ghost.go(from, speed);
+        }
+    }
+    Component {
+        id: leavingRow
+
+        Item {
+            id: ghost
+            required property int rowIndex
+            required property var message
+            z: -1
+            enabled: false
+
+            function go(from, speed) {
+                slide.drag(from);
+                slide.letGo();
+                slide.velocity = Math.min(-300, speed);
+                slide.to = -width;
+                foldLater.start();
+            }
+            UI.Spring {
+                id: slide
+                epsilon: 0.05
+                motion: UI.Style.springSwipeAway
+            }
+            UI.Spring {
+                id: fold
+                motion: UI.Style.springFold
+                to: 1
+            }
+            Timer {
+                id: foldLater
+                interval: 110
+                onTriggered: {
+                    fold.to = 0;
+                    gone.start();
+                }
+            }
+            Timer {
+                id: gone
+                interval: UI.Style.settleTime(UI.Style.springFold) + 80
+                onTriggered: ghost.destroy()
+            }
+            Item {
+                width: parent.width
+                // Never over the row that is closing the gap.
+                readonly property Item next: slide.to < 0 ? list.itemAtIndex(ghost.rowIndex) : null
+                height: Math.max(0, Math.min(ghost.height * UI.Style.clamp01(fold.value), next && next.y >= ghost.y ? next.y - ghost.y : ghost.height))
+                clip: true
+                SwipeBacking {
+                    width: parent.width
+                    height: parent.height
+                    uncovered: -slide.value
+                    armed: true
+                }
+                Loader {
+                    x: slide.value
+                    width: ghost.width
+                    height: ghost.height
+                    Component.onCompleted: setSource("MessageRowItem.qml", ghost.message)
+                }
+            }
+        }
+    }
+
+    // The first mail of a new account comes in a message at a time, in
+    // time with the panes round it, however it reached this PC.
+    property bool arriving: false
+    property double arrivingFrom: 0
+    property var arrived: ({})
+    function welcomeMail() {
+        arriving = !UI.Style.reducedMotion;
+        arrivingFrom = Date.now() + 620;
+        arrived = {};
+        arrivingEnds.stop();
+    }
+    Timer {
+        id: arrivingEnds
+        interval: 2500
+        onTriggered: pane.arriving = false
+    }
+    property var returning: ({})
+    // When something was last undone.
+    property double putBack: 0
+    Connections {
+        target: MailEngine
+        function onUndoChanged() {
+            if (!pane.sweeping) {
+                pane.putBack = Date.now();
+            }
+        }
+    }
+    // The server may hand a message back under a new number.
+    function likeness(row) {
+        return row.fromAddress + "\n" + row.subject + "\n" + row.time;
+    }
+    function greet(row) {
+        const who = likeness(row);
+        if (swept[who] && Date.now() - putBack < 3000) {
+            delete swept[who];
+            returning = { who: who, at: Date.now() };
+            row.comeBack(0);
+        } else if (returning.who === who && Date.now() - returning.at < 500) {
+            // The server has it back under a new number, so this is another
+            // row for the same message: it carries on from there.
+            row.comeBack((Date.now() - returning.at) / 1000);
+        } else if (arriving && !arrived[row.key]) {
+            arrived[row.key] = true;
+            if (!arrivingEnds.running) {
+                arrivingFrom = Math.max(arrivingFrom, Date.now());
+                arrivingEnds.start();
+            }
+            row.arrive(Math.max(0, arrivingFrom - Date.now()) + Math.min(row.index, 12) * 110);
+        }
+    }
+
+    // Nothing left in the Inbox, and nothing on its way.
+    readonly property bool caughtUp: list.count === 0 && !MailEngine.loading && !MailEngine.rowsPending && MailEngine.hasAccounts
+        && !pane.inSearch && MailEngine.messages.filter === "all" && MailEngine.folderRole === "inbox"
+    // How far the picture beside the list has come in, for the words here
+    // to come in with it; with no picture, 1.
+    property real settled: 1
+    property bool pictured: false
 
     // step rows down (up when negative); extend keeps the anchor and
     // widens the selection to the new row, as Shift+arrows do.
@@ -458,7 +613,11 @@ Rectangle {
             // rows, even an instant one left the removed row painted over
             // the list.
             removeDisplaced: Transition {
-                NumberAnimation { property: "y"; duration: UI.Style.motionNormal; easing: UI.Style.easeOut }
+                SequentialAnimation {
+                    // A swiped row is on its way before the gap closes.
+                    PauseAnimation { duration: pane.sweeping && !UI.Style.reducedMotion ? 110 : 0 }
+                    NumberAnimation { property: "y"; duration: UI.Style.motionNormal; easing: UI.Style.easeOut }
+                }
             }
             add: Transition {
                 id: addTransition
@@ -549,6 +708,10 @@ Rectangle {
                 listActive: list.activeFocus
                 keyboardFocus: pane.keyboardMoved
                 dragged: pane.dragKey.length > 0 && (pane.dragSelection ? isSelected : key === pane.dragKey)
+                onFresh: pane.greet(this)
+                onSwiped: function (key, from, speed) {
+                    pane.sweep(this, from, speed);
+                }
                 onThreadToggled: function (key) {
                     pane.toggleThread(key);
                 }
@@ -645,6 +808,7 @@ Rectangle {
     // Nothing in the folder (MailMsStates.dc). It fades in, so a quick
     // reload never flashes it.
     ColumnLayout {
+        id: emptyWords
         anchors.centerIn: parent
         anchors.verticalCenterOffset: 20
         visible: opacity > 0
@@ -654,10 +818,14 @@ Rectangle {
         }
         width: pane.width - 64
         spacing: 8
+        readonly property real rise: pane.caughtUp && pane.pictured ? pane.settled : 1
+        transform: Translate {
+            y: (1 - emptyWords.rise) * 14
+        }
 
         Image {
             Layout.alignment: Qt.AlignHCenter
-            visible: !pane.inSearch && MailEngine.messages.filter === "all"
+            visible: !pane.inSearch && MailEngine.messages.filter === "all" && !(pane.caughtUp && pane.pictured)
             source: "qrc:/qt/qml/WildOS/Mail/data/caught-up.svg"
             sourceSize: Qt.size(120, 96)
         }
@@ -666,6 +834,7 @@ Rectangle {
             text: pane.inSearch && MailEngine.searchText.length > 0 ? qsTr("Nothing found") : pane.inSearch || MailEngine.messages.filter !== "all" ? qsTr("Nothing here") : MailEngine.folderRole === "inbox" ? qsTr("You're all caught up") : qsTr("This folder is empty")
             size: 15
             font.weight: UI.Style.weightSemiBold
+            opacity: UI.Style.clamp01(emptyWords.rise * 1.6 - 0.6)
         }
         UI.Label {
             Layout.fillWidth: true
@@ -675,6 +844,7 @@ Rectangle {
             visible: text.length > 0
             size: 13
             color: UI.Style.inkMuted
+            opacity: UI.Style.clamp01(emptyWords.rise * 1.6 - 0.6)
         }
     }
 

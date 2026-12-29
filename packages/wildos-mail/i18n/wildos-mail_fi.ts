@@ -1852,6 +1852,25 @@
         </message>
     </context>
     <context>
+        <name>DayBlock</name>
+        <message>
+            <source>All day</source>
+            <translation>Koko päivä</translation>
+        </message>
+        <message>
+            <source>Tomorrow</source>
+            <translation>Huomenna</translation>
+        </message>
+        <message>
+            <source>Tomorrow, %1</source>
+            <translation>Huomenna, %1</translation>
+        </message>
+        <message>
+            <source>Due today</source>
+            <translation>Erääntyy tänään</translation>
+        </message>
+    </context>
+    <context>
         <name>DueDialog</name>
         <message>
             <source>No time</source>
@@ -2342,6 +2361,65 @@
         <message>
             <source>Close</source>
             <translation>Sulje</translation>
+        </message>
+    </context>
+    <context>
+        <name>FirstAccount</name>
+        <message>
+            <source>Sign in with Google in your browser</source>
+            <translation>Kirjaudu Googlella selaimessa</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft in your browser</source>
+            <translation>Kirjaudu Microsoftilla selaimessa</translation>
+        </message>
+        <message>
+            <source>%1 needs an app password</source>
+            <translation>%1 tarvitsee sovellussalasanan</translation>
+        </message>
+        <message>
+            <source>And your password?</source>
+            <translation>Entä salasanasi?</translation>
+        </message>
+        <message>
+            <source>What's your email address?</source>
+            <translation>Mikä on sähköpostiosoitteesi?</translation>
+        </message>
+        <message>
+            <source>Your calendar and contacts come with it.</source>
+            <translation>Kalenteri ja yhteystiedot tulevat samalla.</translation>
+        </message>
+        <message>
+            <source>Email address</source>
+            <translation>Sähköpostiosoite</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Salasana</translation>
+        </message>
+        <message>
+            <source>App password</source>
+            <translation>Sovellussalasana</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Tarkistetaan</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>Kirjaudu sisään</translation>
+        </message>
+        <message>
+            <source>Sign in with Google</source>
+            <translation>Kirjaudu Googlella</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft</source>
+            <translation>Kirjaudu Microsoftilla</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Jatka</translation>
         </message>
     </context>
     <context>
@@ -3570,14 +3648,6 @@
         <message>
             <source>Saved in the Outbox. It goes when you're back online.</source>
             <translation>Tallennettu Lähteviin. Se lähtee, kun olet taas verkossa.</translation>
-        </message>
-        <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>Tuo sähköpostisi Wild OS:ään</translation>
-        </message>
-        <message>
-            <source>Add an account</source>
-            <translation>Lisää tili</translation>
         </message>
         <message>
             <source>Mark as read</source>
@@ -5497,14 +5567,6 @@ on luettu %4.</translation>
     </context>
     <context>
         <name>ReadingPane</name>
-        <message>
-            <source>Select a message to read</source>
-            <translation>Valitse luettava viesti</translation>
-        </message>
-        <message>
-            <source>Nothing is selected</source>
-            <translation>Mitään ei ole valittuna</translation>
-        </message>
         <message>
             <source>This message couldn't be opened</source>
             <translation>Tätä viestiä ei voitu avata</translation>

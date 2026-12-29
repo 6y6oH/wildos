@@ -1852,6 +1852,25 @@
         </message>
     </context>
     <context>
+        <name>DayBlock</name>
+        <message>
+            <source>All day</source>
+            <translation>Цял ден</translation>
+        </message>
+        <message>
+            <source>Tomorrow</source>
+            <translation>Утре</translation>
+        </message>
+        <message>
+            <source>Tomorrow, %1</source>
+            <translation>Утре, %1</translation>
+        </message>
+        <message>
+            <source>Due today</source>
+            <translation>Срок днес</translation>
+        </message>
+    </context>
+    <context>
         <name>DueDialog</name>
         <message>
             <source>No time</source>
@@ -2342,6 +2361,65 @@
         <message>
             <source>Close</source>
             <translation>Затваряне</translation>
+        </message>
+    </context>
+    <context>
+        <name>FirstAccount</name>
+        <message>
+            <source>Sign in with Google in your browser</source>
+            <translation>Влезте с Google в браузъра си</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft in your browser</source>
+            <translation>Влезте с Microsoft в браузъра си</translation>
+        </message>
+        <message>
+            <source>%1 needs an app password</source>
+            <translation>%1 изисква парола за приложение</translation>
+        </message>
+        <message>
+            <source>And your password?</source>
+            <translation>А паролата ви?</translation>
+        </message>
+        <message>
+            <source>What's your email address?</source>
+            <translation>Какъв е имейл адресът ви?</translation>
+        </message>
+        <message>
+            <source>Your calendar and contacts come with it.</source>
+            <translation>Календарът и контактите ви идват с него.</translation>
+        </message>
+        <message>
+            <source>Email address</source>
+            <translation>Имейл адрес</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Парола</translation>
+        </message>
+        <message>
+            <source>App password</source>
+            <translation>Парола за приложение</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Проверка</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>Влизане</translation>
+        </message>
+        <message>
+            <source>Sign in with Google</source>
+            <translation>Влизане с Google</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft</source>
+            <translation>Влизане с Microsoft</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Продължаване</translation>
         </message>
     </context>
     <context>
@@ -3570,14 +3648,6 @@
         <message>
             <source>Saved in the Outbox. It goes when you're back online.</source>
             <translation>Запазено в Изходяща поща. Тръгва, когато сте отново онлайн.</translation>
-        </message>
-        <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>Донесете пощата си във Wild OS</translation>
-        </message>
-        <message>
-            <source>Add an account</source>
-            <translation>Добавяне на акаунт</translation>
         </message>
         <message>
             <source>Mark as read</source>
@@ -5497,14 +5567,6 @@ was read on %4.</source>
     </context>
     <context>
         <name>ReadingPane</name>
-        <message>
-            <source>Select a message to read</source>
-            <translation>Изберете съобщение за четене</translation>
-        </message>
-        <message>
-            <source>Nothing is selected</source>
-            <translation>Нищо не е избрано</translation>
-        </message>
         <message>
             <source>This message couldn't be opened</source>
             <translation>Това съобщение не можа да се отвори</translation>

@@ -58,6 +58,60 @@ Item {
     signal dragStarted(string key)
     signal dragMoved(real x, real y)
     signal dragEnded()
+    // Given a message to show, whether made for it or used again.
+    signal fresh()
+    // Swiped aside far enough to archive, let go at this speed.
+    signal swiped(string key, real from, real speed)
+
+    // A swipe towards the start of the row, where the folders are too: left,
+    // or right in a language that reads that way.
+    readonly property int swipeWay: LayoutMirroring.enabled ? 1 : -1
+    readonly property alias swiping: mouse.swiping
+    // How far the row has been swiped, below 0 for the way that archives.
+    readonly property real aside: swipe.value
+    readonly property real shift: -swipeWay * aside
+    readonly property bool canSwipe: !draft
+    // Archived rows slide out this far, and come back from there on Undo.
+    readonly property real swipeOut: -width
+    // since: how many seconds of it have been seen already.
+    function comeBack(since) {
+        const w = 2 * Math.PI / UI.Style.springReturn.response;
+        const left = Math.exp(-w * since);
+        swipe.jump(swipeOut * left * (1 + w * since));
+        swipe.motion = Qt.binding(() => UI.Style.springReturn);
+        swipe.to = 0;
+        swipe.velocity = -swipeOut * w * w * since * left;
+    }
+    function settle() {
+        swipe.motion = Qt.binding(() => UI.Style.springSwipeBack);
+        swipe.to = 0;
+        swipe.letGo();
+    }
+    UI.Spring {
+        id: swipe
+        epsilon: 0.05
+        motion: UI.Style.springSwipeBack
+    }
+
+    // Coming in as mail arrives for the first time, after the rows above it.
+    function arrive(wait) {
+        if (UI.Style.reducedMotion) {
+            return;
+        }
+        coming.jump(0);
+        comingLater.interval = Math.max(1, wait);
+        comingLater.restart();
+    }
+    UI.Spring {
+        id: coming
+        motion: UI.Style.springItem
+        to: 1
+    }
+    Timer {
+        id: comingLater
+        onTriggered: coming.to = 1
+    }
+    readonly property real drop: (coming.value - 1) * 26
 
     readonly property bool current: isSelected
     readonly property bool hovered: rowHover.hovered || actions.hovered
@@ -101,7 +155,15 @@ Item {
 
     // The selected row's delegate may be given to another message while the
     // list scrolls, where its pill would be seen fading away.
-    ListView.onReused: pill.hideNow()
+    ListView.onReused: {
+        pill.hideNow();
+        mouse.swiping = false;
+        comingLater.stop();
+        coming.jump(1);
+        swipe.jump(0);
+        row.fresh();
+    }
+    Component.onCompleted: row.fresh()
 
     implicitHeight: content.implicitHeight + row.gap * 2
     Accessible.role: Accessible.ListItem
@@ -109,7 +171,21 @@ Item {
     Accessible.description: muted ? qsTr("Muted") : ""
     Accessible.selected: current
 
+    // What a swipe uncovers.
+    Loader {
+        active: row.aside < -0.5
+        anchors.fill: parent
+        sourceComponent: SwipeBacking {
+            uncovered: -row.aside
+            way: row.swipeWay
+        }
+    }
+
     Rectangle {
+        transform: Translate {
+            x: row.shift
+            y: row.drop
+        }
         anchors.fill: parent
         anchors.leftMargin: 6
         anchors.rightMargin: 6
@@ -180,13 +256,53 @@ Item {
         acceptedButtons: Qt.LeftButton | Qt.RightButton
         // Without this the list takes the pointer to scroll, and a message
         // can't be dragged to a folder.
-        preventStealing: true
+        // A finger is left to the list until it has clearly gone sideways.
+        preventStealing: !byTouch || swiping
+        property bool byTouch: false
         property point pressedAt
+        property bool swiping: false
+
+        // A clear, level pull starts a swipe. The folders are that way too,
+        // so it turns into a drag to a folder once the pointer leaves the
+        // row for them.
+        function swipeTo(event) {
+            const along = (event.x - pressedAt.x) * row.swipeWay;
+            const across = Math.abs(event.y - pressedAt.y);
+            if (!swiping && !dragProxy.dragging && along > 6 && along > across * 2) {
+                swiping = row.canSwipe && MailEngine.selection.length < 2;
+            }
+            if (!swiping) {
+                return false;
+            }
+            const past = row.swipeWay < 0 ? -event.x : event.x - row.width;
+            if (!byTouch && (past > 8 || Math.abs(event.y - row.height / 2) > row.height)) {
+                swiping = false;
+                row.settle();
+                return false;
+            }
+            swipe.drag(along >= 0 ? -along : UI.Style.stretch(-along, 40));
+            return true;
+        }
+        function endSwipe(cancelled) {
+            if (!swiping) {
+                return;
+            }
+            swiping = false;
+            const from = swipe.value;
+            swipe.letGo();
+            const speed = swipe.velocity;
+            if (!cancelled && from + speed * 0.2 < -150) {
+                row.swiped(row.key, from, speed);
+            } else {
+                row.settle();
+            }
+        }
         // Outlook selects on the press, not the release. A press on a row
         // already in a multiple selection keeps the selection, so it can
         // be dragged; the click then narrows it to this row.
         onPressed: function (event) {
             pressedAt = Qt.point(event.x, event.y);
+            byTouch = event.source !== Qt.MouseEventNotSynthesized;
             if (event.button === Qt.RightButton) {
                 if (!row.isSelected) {
                     row.selected(row.key);
@@ -205,8 +321,16 @@ Item {
             if (!pressed || !(pressedButtons & Qt.LeftButton)) {
                 return;
             }
+            if (swipeTo(event)) {
+                return;
+            }
+            // A finger going up or down scrolls.
+            if (byTouch && !dragProxy.dragging && Math.abs(event.y - pressedAt.y) >= Math.abs(event.x - pressedAt.x)) {
+                return;
+            }
             dragProxy.x = event.x;
             dragProxy.y = event.y;
+            // Room to tell a level pull from the start of a drag.
             if (!dragProxy.dragging && Math.abs(event.x - pressedAt.x) + Math.abs(event.y - pressedAt.y) > 10) {
                 dragProxy.keys = row.isSelected ? MailEngine.selection : [row.key];
                 dragProxy.dragging = true;
@@ -217,6 +341,7 @@ Item {
             }
         }
         onReleased: {
+            endSwipe(false);
             if (dragProxy.dragging) {
                 dragProxy.Drag.drop();
                 dragProxy.dragging = false;
@@ -224,6 +349,7 @@ Item {
             }
         }
         onCanceled: {
+            endSwipe(true);
             if (dragProxy.dragging) {
                 dragProxy.dragging = false;
                 row.dragEnded();
@@ -251,8 +377,11 @@ Item {
     // them, so the time stays in view.
     Row {
         id: actions
+        transform: Translate {
+            x: row.shift
+        }
         property bool hovered: hoverActions.hovered
-        visible: row.hovered && !row.draft
+        visible: row.hovered && !row.draft && !row.swiping
         z: 2
         anchors.right: content.right
         anchors.rightMargin: -6
@@ -288,7 +417,14 @@ Item {
         height: 22
         hoverEnabled: true
         cursorShape: Qt.PointingHandCursor
-        transform: UI.Press { pressed: chevron.pressed }
+        transform: [
+            UI.Press { pressed: chevron.pressed },
+            Translate {
+                x: row.shift
+                y: row.drop
+            }
+        ]
+        opacity: content.arrived
         Accessible.role: Accessible.Button
         Accessible.name: row.threadOpen ? qsTr("Collapse conversation") : qsTr("Expand conversation")
         onClicked: row.threadToggled(row.key)
@@ -317,7 +453,12 @@ Item {
         id: content
         // Dimmed while it is being dragged. Not the row itself, whose
         // opacity the list's add transition animates.
-        opacity: row.dragged ? 0.5 : 1
+        readonly property real arrived: UI.Style.clamp01(coming.value * 1.4)
+        opacity: (row.dragged ? 0.5 : 1) * arrived
+        transform: Translate {
+            x: row.shift
+            y: row.drop
+        }
         anchors.left: parent.left
         anchors.right: parent.right
         anchors.top: parent.top

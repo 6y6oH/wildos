@@ -7,7 +7,9 @@ import WildOS.UI as UI
 // MailMsSetupSync.dc, MailMsSetupDone.dc): the address, then a password
 // (an app password for Gmail, iCloud, Yahoo and Fastmail), or the server
 // settings for anything Mail can't find by itself, then the name people
-// see. Shown over the window.
+// see. Shown over the window. The first account has no dialog: the same
+// steps fill Mail's empty page over a picture (FirstAccount.qml), and the
+// name people see is taken from the PC, to change later in Settings.
 Item {
     id: dialog
 
@@ -30,8 +32,74 @@ Item {
     property string secret
 
     signal finished()
+    // The first account is in and its picture gone.
+    signal welcomed()
+
+    // Mail has no account yet, so this is its whole page: the part of the
+    // window beside the rail, and where the reading pane is (or will be)
+    // in it, for the picture to draw back to.
+    property bool first: false
+    property Item area: null
+    property bool areaShown: true
+    property var home: () => Qt.rect(0, 0, 0, 0)
+    property real corner: 0
+    property bool opened: false
+    // Signed in, and the picture on its way out.
+    property bool leaving: false
+    readonly property bool faced: first && ["email", "password", "google", "microsoft"].indexOf(step) >= 0
+    readonly property bool looking: autoConfig.busy
+    readonly property string provider: recognised ? autoConfig.providerOf(email.text.trim()) : picked
+
+    // The page is there from the start, without being asked for.
+    function welcome() {
+        first = true;
+        leaving = false;
+        drawBack.jump(1);
+        open();
+    }
+    function leave() {
+        if (!first || leaving) {
+            return;
+        }
+        GoogleSignIn.cancel();
+        MicrosoftSignIn.cancel();
+        leaving = true;
+        drawBack.to = 0;
+    }
+    function gone() {
+        opened = false;
+        leaving = false;
+        first = false;
+        drawBack.jump(1);
+        welcomed();
+    }
+    UI.Spring {
+        id: drawBack
+        motion: UI.Style.springDrawBack
+        to: 1
+        onValueChanged: if (dialog.leaving && value < 0.004) Qt.callLater(dialog.gone)
+    }
+    function focusAddress() {
+        if (first) {
+            face.focusField();
+        } else {
+            email.forceActiveFocus();
+        }
+    }
+    function askPassword() {
+        step = "password";
+        if (first) {
+            face.focusField();
+        } else {
+            password.forceActiveFocus();
+        }
+    }
+    onVisibleChanged: if (visible && first && step === "email") focusAddress()
 
     function open() {
+        if (first && opened && leaving) {
+            return;
+        }
         step = "email";
         settings = {};
         error = "";
@@ -39,13 +107,13 @@ Item {
         email.text = "";
         password.text = "";
         servers.password = "";
-        visible = true;
-        email.forceActiveFocus();
+        opened = true;
+        focusAddress();
     }
     function close() {
         GoogleSignIn.cancel();
         MicrosoftSignIn.cancel();
-        visible = false;
+        opened = false;
         finished();
     }
     function choose(provider) {
@@ -65,8 +133,7 @@ Item {
             startMicrosoft();
             return;
         }
-        step = "password";
-        password.forceActiveFocus();
+        askPassword();
     }
     // Gmail and Google Workspace: Google's own sign-in page in the browser.
     function startGoogle() {
@@ -85,8 +152,7 @@ Item {
     function useAppPassword() {
         GoogleSignIn.cancel();
         settings = Object.assign({}, settings, { auth: "password" });
-        step = "password";
-        password.forceActiveFocus();
+        askPassword();
     }
     function fillManual() {
         servers.fill(Object.assign({ user: email.text.trim() }, settings));
@@ -113,14 +179,55 @@ Item {
         other: { name: "", url: "", how: "" }
     })
 
-    visible: false
-    anchors.fill: parent
+    // Goes on with what is on screen, as its main button does.
+    function proceed() {
+        error = "";
+        if (step === "email") {
+            if (!recognised && picked.length > 0) {
+                choose(picked);
+            } else {
+                autoConfig.lookup(email.text.trim());
+            }
+        } else if (step === "password") {
+            test(password.text);
+        } else if (step === "manual") {
+            testManual();
+        } else if (step === "details") {
+            save();
+        } else {
+            close();
+        }
+    }
+    function save() {
+        const s = Object.assign({}, settings, { fullName: fullName.text.trim(), name: accountName.text.trim() || settings.email, keepAll: keepAll.checked });
+        const pass = secret;
+        secret = "";
+        password.text = "";
+        servers.password = "";
+        if (!first) {
+            step = "done";
+        }
+        MailEngine.saveAccount(s, pass);
+        // Google's and Microsoft's sign-ins allowed calendars and contacts too.
+        if (s.auth === "google") {
+            CalendarEngine.addGoogleAccount(s.email, pass);
+        } else if (s.auth === "microsoft") {
+            CalendarEngine.addMicrosoftAccount(s.email, pass);
+        }
+    }
+
+    visible: opened && (!first || areaShown)
+    readonly property point areaAt: first && area && area.x + area.y + area.parent.x + area.parent.y + area.width >= 0 ? area.mapToItem(parent, 0, 0) : Qt.point(0, 0)
+    x: areaAt.x
+    y: areaAt.y
+    width: parent ? parent.width - x : 0
+    height: parent ? parent.height - y : 0
     z: 50
 
     Connections {
         target: MailEngine
         function onAccountTested(ok, message, details) {
-            if (!dialog.visible || details.test !== dialog.testNumber) {
+            if (!dialog.opened || details.test !== dialog.testNumber) {
                 return;
             }
             dialog.testing = false;
@@ -130,7 +237,13 @@ Item {
                 }
                 fullName.text = dialog.settings.fullName || MailEngine.systemFullName();
                 accountName.text = MailEngine.accounts.length === 0 ? qsTr("Personal") : dialog.settings.email;
-                dialog.step = "details";
+                // The first account goes straight to its mail, unless the PC
+                // doesn't know what the person is called.
+                if (dialog.first && fullName.text.trim().length > 0) {
+                    dialog.save();
+                } else {
+                    dialog.step = "details";
+                }
             } else {
                 dialog.error = message;
                 dialog.imapFound = details.imapHost ? details : null;
@@ -141,12 +254,12 @@ Item {
     Connections {
         target: GoogleSignIn
         function onSignedIn(address, refreshToken) {
-            if (dialog.visible && dialog.step === "google") {
+            if (dialog.opened && dialog.step === "google") {
                 dialog.test(refreshToken);
             }
         }
         function onFailed(message) {
-            if (dialog.visible && dialog.step === "google") {
+            if (dialog.opened && dialog.step === "google") {
                 dialog.error = message;
             }
         }
@@ -155,12 +268,12 @@ Item {
     Connections {
         target: MicrosoftSignIn
         function onSignedIn(address, refreshToken) {
-            if (dialog.visible && dialog.step === "microsoft") {
+            if (dialog.opened && dialog.step === "microsoft") {
                 dialog.test(refreshToken);
             }
         }
         function onFailed(message) {
-            if (dialog.visible && dialog.step === "microsoft") {
+            if (dialog.opened && dialog.step === "microsoft") {
                 dialog.error = message;
             }
         }
@@ -187,8 +300,7 @@ Item {
                 if (found.provider === "other") {
                     dialog.settings.provider = "other";
                 }
-                dialog.step = "password";
-                password.forceActiveFocus();
+                dialog.askPassword();
             } else {
                 dialog.fillManual();
                 dialog.step = "manual";
@@ -198,19 +310,60 @@ Item {
 
     Rectangle {
         anchors.fill: parent
+        visible: !dialog.first
         color: UI.Style.scrim
-        MouseArea {
-            anchors.fill: parent
-        }
+    }
+    MouseArea {
+        anchors.fill: parent
+        enabled: !dialog.leaving
+        hoverEnabled: dialog.first
+        acceptedButtons: Qt.AllButtons
+        onWheel: event => event.accepted = true
+    }
+    DayPicture {
+        id: picture
+        anchors.fill: parent
+        active: dialog.first && dialog.opened && dialog.visible
+        visible: dialog.first
+        shade: 0.42
+        foot: 0.1
+        opacity: UI.Style.clamp01(drawBack.value * 7)
+        // From the whole page to the reading pane, wherever that is now.
+        readonly property real gone: 1 - drawBack.value
+        readonly property rect pane: gone > 0 ? dialog.home() : Qt.rect(0, 0, 0, 0)
+        readonly property bool placed: pane.width > 0 && pane.height > 0
+        opening: placed ? Qt.rect(pane.x * gone, pane.y * gone, width + (pane.width - width) * gone, height + (pane.height - height) * gone) : Qt.rect(0, 0, width, height)
+        radius: dialog.corner + (UI.Style.radiusPanel - dialog.corner) * (placed ? gone : 0)
+    }
+
+    FirstAccount {
+        id: face
+        visible: dialog.faced
+        enabled: !dialog.leaving
+        setup: dialog
+        address: email.text
+        password: password.text
+        onAddressEdited: text => email.text = text
+        onPasswordEdited: text => password.text = text
+        width: Math.min(520, parent.width - 48)
+        x: Math.round((parent.width - width) / 2)
+        // Kept high enough for the card, which comes and goes under it.
+        y: Math.round(Math.max(16, Math.min(parent.height * 0.34 - 40, (parent.height - implicitHeight - 14 - (card.visible ? card.height : 0)) / 2)))
+        opacity: UI.Style.clamp01(drawBack.value * 4 - 3)
     }
 
     Rectangle {
         id: card
-        anchors.centerIn: parent
-        width: Math.min(600, parent.width - 48)
+        x: Math.round((parent.width - width) / 2)
+        y: dialog.faced ? face.y + face.implicitHeight + 14 : Math.round((parent.height - height) / 2)
+        visible: !dialog.faced || dialog.step !== "email" || dialog.error.length > 0 || (dialog.addressComplete && !dialog.recognised)
+        enabled: !dialog.leaving
+        opacity: dialog.first ? face.opacity : 1
+        width: Math.min(dialog.faced ? 520 : 600, parent.width - 48)
         // Always the size of what is in it: every step is laid out to fit
         // Mail's smallest window, so nothing here ever scrolls.
-        height: content.implicitHeight + 48
+        readonly property int inset: dialog.faced ? 18 : 24
+        height: content.implicitHeight + inset * 2
         radius: UI.Style.radiusDialog
         // Solid: the compositor's blur can't reach what is inside this same
         // window, so glass would show the mail underneath.
@@ -220,20 +373,21 @@ Item {
 
         Item {
             anchors.fill: parent
-            anchors.margins: 24
+            anchors.margins: card.inset
 
             ColumnLayout {
                 id: content
-                width: card.width - 48
+                width: card.width - card.inset * 2
                 spacing: 12
 
                 UI.Label {
-                    visible: text.length > 0
+                    visible: text.length > 0 && !dialog.first
                     text: dialog.step === "email" || dialog.step === "done" ? "" : dialog.step === "details" ? qsTr("Step 3 of 3") : qsTr("Step 2 of 3")
                     size: 12
                     color: UI.Style.inkMuted
                 }
                 UI.Label {
+                    visible: !dialog.faced
                     Layout.fillWidth: true
                     text: dialog.step === "email" ? qsTr("Add an account")
                         : dialog.step === "google" ? qsTr("Sign in with Google")
@@ -252,11 +406,12 @@ Item {
                 // goes straight on to signing in; for any other, the
                 // providers appear to choose from.
                 ColumnLayout {
-                    visible: dialog.step === "email"
+                    visible: dialog.step === "email" && (!dialog.faced || (dialog.addressComplete && !dialog.recognised))
                     Layout.fillWidth: true
                     spacing: 12
 
                     UI.Label {
+                        visible: !dialog.faced
                         Layout.fillWidth: true
                         text: qsTr("Mail, calendar and contacts are set up together.")
                         size: 13
@@ -264,21 +419,26 @@ Item {
                         wrapMode: Text.WordWrap
                     }
                     UI.Label {
+                        visible: !dialog.faced
                         text: qsTr("Email address")
                         size: 13
                         font.weight: UI.Style.weightMedium
                     }
                     UI.TextField {
                         id: email
+                        visible: !dialog.faced
                         Layout.fillWidth: true
                         placeholderText: "name@example.com"
                         inputMethodHints: Qt.ImhEmailCharactersOnly | Qt.ImhNoAutoUppercase
-                        onTextChanged: dialog.picked = ""
+                        onTextChanged: {
+                            dialog.picked = "";
+                            dialog.error = "";
+                        }
                         onAccepted: if (continueButton.enabled) continueButton.clicked()
                     }
                     UI.Label {
                         Layout.fillWidth: true
-                        visible: !dialog.addressComplete
+                        visible: !dialog.addressComplete && !dialog.faced
                         text: qsTr("Start with your address. The next step appears as soon as it is complete.")
                         size: 12
                         color: UI.Style.inkMuted
@@ -290,7 +450,7 @@ Item {
                         Layout.fillWidth: true
                         spacing: 8
                         UI.Label {
-                            Layout.topMargin: 4
+                            Layout.topMargin: dialog.faced ? 0 : 4
                             text: qsTr("Who provides this address?")
                             size: 13
                             font.weight: UI.Style.weightMedium
@@ -319,69 +479,12 @@ Item {
                                     { id: "other", name: qsTr("Other account"), note: qsTr("Any IMAP and SMTP mail") }
                                 ]
 
-                                // A compact tile per provider, two to a row,
-                                // chosen with a click and confirmed with
-                                // Continue (or a double-click).
-                                delegate: Rectangle {
-                                    id: tile
-                                    required property var modelData
-                                    readonly property bool chosen: dialog.picked === modelData.id
+                                delegate: ProviderTile {
                                     Layout.fillWidth: true
                                     Layout.preferredWidth: 1
-                                    implicitHeight: 54
-                                    radius: UI.Style.radiusSm
-                                    // Fades in on hover and clears at once, so moving along a list
-                                    // never lights two items. It comes before the colour so it sees
-                                    // the change in hover first.
-                                    Behavior on color {
-                                        enabled: tileHover.hovered
-                                        ColorAnimation { duration: UI.Style.hoverDuration }
-                                    }
-                                    color: chosen ? UI.Style.surfaceSelected : tileHover.hovered ? UI.Style.surfaceHover : UI.Style.surfaceRaised
-                                    border.width: chosen ? 2 : 1
-                                    border.color: chosen ? UI.Style.accent : UI.Style.borderSubtle
-                                    Accessible.role: Accessible.RadioButton
-                                    Accessible.name: modelData.name
-                                    Accessible.checked: chosen
-
-                                    // A label cut short takes the pointer from the area below for its tooltip.
-                                    HoverHandler {
-                                        id: tileHover
-                                        enabled: tileMouse.enabled
-                                    }
-                                    MouseArea {
-                                        id: tileMouse
-                                        anchors.fill: parent
-                                        hoverEnabled: true
-                                        cursorShape: Qt.PointingHandCursor
-                                        onClicked: dialog.picked = tile.modelData.id
-                                        onDoubleClicked: {
-                                            dialog.picked = tile.modelData.id;
-                                            continueButton.clicked();
-                                        }
-                                    }
-                                    ColumnLayout {
-                                        anchors.fill: parent
-                                        anchors.leftMargin: 14
-                                        anchors.rightMargin: 10
-                                        anchors.topMargin: 8
-                                        anchors.bottomMargin: 8
-                                        spacing: 1
-                                        UI.Label {
-                                            Layout.fillWidth: true
-                                            text: tile.modelData.name
-                                            size: 13
-                                            font.weight: UI.Style.weightSemiBold
-                                            elide: Text.ElideRight
-                                        }
-                                        UI.Label {
-                                            Layout.fillWidth: true
-                                            text: tile.modelData.note
-                                            size: 11.5
-                                            color: UI.Style.inkMuted
-                                            elide: Text.ElideRight
-                                        }
-                                    }
+                                    chosen: dialog.picked === modelData.id
+                                    onPicked: dialog.picked = modelData.id
+                                    onConfirmed: if (!autoConfig.busy) dialog.proceed()
                                 }
                             }
                         }
@@ -457,7 +560,9 @@ Item {
                         color: UI.Style.inkMuted
                         wrapMode: Text.WordWrap
                     }
-                    RowLayout {
+                    // One under the other where they don't fit side by side.
+                    Flow {
+                        Layout.fillWidth: true
                         spacing: 18
                         UI.LinkButton {
                             text: qsTr("Open the page again")
@@ -542,6 +647,7 @@ Item {
                     spacing: 12
 
                     UI.Label {
+                        visible: !dialog.faced
                         Layout.fillWidth: true
                         text: email.text.trim()
                         size: 13
@@ -560,12 +666,14 @@ Item {
                         onClicked: Qt.openUrlExternally(dialog.appPasswordHelp[dialog.settings.provider].url)
                     }
                     UI.Label {
+                        visible: !dialog.faced
                         text: dialog.settings.provider === "other" ? qsTr("Password") : qsTr("App password")
                         size: 13
                         font.weight: UI.Style.weightMedium
                     }
                     UI.TextField {
                         id: password
+                        visible: !dialog.faced
                         Layout.fillWidth: true
                         revealable: true
                         onAccepted: if (password.text.length > 0) dialog.test(password.text)
@@ -701,8 +809,9 @@ Item {
                 }
 
                 RowLayout {
+                    visible: !dialog.faced || dialog.step !== "email"
                     Layout.fillWidth: true
-                    Layout.topMargin: 8
+                    Layout.topMargin: dialog.faced ? 0 : 8
                     spacing: 8
 
                     UI.Button {
@@ -719,6 +828,7 @@ Item {
                             MicrosoftSignIn.cancel();
                             dialog.error = "";
                             dialog.step = "email";
+                            dialog.focusAddress();
                         }
                     }
                     Item {
@@ -726,7 +836,7 @@ Item {
                     }
                     UI.Button {
                         id: continueButton
-                        visible: dialog.step !== "google" && dialog.step !== "microsoft"
+                        visible: !dialog.faced && dialog.step !== "google" && dialog.step !== "microsoft"
                         kind: "primary"
                         busy: dialog.testing || autoConfig.busy
                         enabled: !dialog.testing && !autoConfig.busy
@@ -735,38 +845,10 @@ Item {
                             && (dialog.step !== "manual" || (servers.complete && servers.password.length > 0))
                         text: dialog.step === "email" ? qsTr("Continue") : dialog.step === "details" ? qsTr("Finish")
                             : dialog.step === "done" ? qsTr("Go to Inbox") : dialog.testing ? qsTr("Checking") : qsTr("Sign in")
-                        onClicked: {
-                            dialog.error = "";
-                            if (dialog.step === "email") {
-                                if (!dialog.recognised && dialog.picked.length > 0) {
-                                    dialog.choose(dialog.picked);
-                                } else {
-                                    autoConfig.lookup(email.text.trim());
-                                }
-                            } else if (dialog.step === "password") {
-                                dialog.test(password.text);
-                            } else if (dialog.step === "manual") {
-                                dialog.testManual();
-                            } else if (dialog.step === "details") {
-                                const s = Object.assign({}, dialog.settings, { fullName: fullName.text.trim(), name: accountName.text.trim() || dialog.settings.email, keepAll: keepAll.checked });
-                                MailEngine.saveAccount(s, dialog.secret);
-                                // Google's and Microsoft's sign-ins allowed calendars and contacts too.
-                                if (s.auth === "google") {
-                                    CalendarEngine.addGoogleAccount(s.email, dialog.secret);
-                                } else if (s.auth === "microsoft") {
-                                    CalendarEngine.addMicrosoftAccount(s.email, dialog.secret);
-                                }
-                                dialog.secret = "";
-                                password.text = "";
-                                servers.password = "";
-                                dialog.step = "done";
-                            } else {
-                                dialog.close();
-                            }
-                        }
+                        onClicked: dialog.proceed()
                     }
                     UI.Button {
-                        visible: dialog.step !== "done"
+                        visible: dialog.step !== "done" && !dialog.first
                         text: qsTr("Cancel")
                         enabled: !dialog.testing
                         onClicked: dialog.close()

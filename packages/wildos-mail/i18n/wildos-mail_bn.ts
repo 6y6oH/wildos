@@ -1852,6 +1852,25 @@
         </message>
     </context>
     <context>
+        <name>DayBlock</name>
+        <message>
+            <source>All day</source>
+            <translation>সারাদিন</translation>
+        </message>
+        <message>
+            <source>Tomorrow</source>
+            <translation>আগামীকাল</translation>
+        </message>
+        <message>
+            <source>Tomorrow, %1</source>
+            <translation>আগামীকাল, %1</translation>
+        </message>
+        <message>
+            <source>Due today</source>
+            <translation>আজ নির্ধারিত</translation>
+        </message>
+    </context>
+    <context>
         <name>DueDialog</name>
         <message>
             <source>No time</source>
@@ -2342,6 +2361,65 @@
         <message>
             <source>Close</source>
             <translation>বন্ধ করুন</translation>
+        </message>
+    </context>
+    <context>
+        <name>FirstAccount</name>
+        <message>
+            <source>Sign in with Google in your browser</source>
+            <translation>আপনার ব্রাউজারে Google দিয়ে সাইন ইন করুন</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft in your browser</source>
+            <translation>আপনার ব্রাউজারে Microsoft দিয়ে সাইন ইন করুন</translation>
+        </message>
+        <message>
+            <source>%1 needs an app password</source>
+            <translation>%1-এর জন্য একটি অ্যাপ পাসওয়ার্ড লাগবে</translation>
+        </message>
+        <message>
+            <source>And your password?</source>
+            <translation>আর আপনার পাসওয়ার্ড?</translation>
+        </message>
+        <message>
+            <source>What's your email address?</source>
+            <translation>আপনার ইমেল ঠিকানা কী?</translation>
+        </message>
+        <message>
+            <source>Your calendar and contacts come with it.</source>
+            <translation>এর সঙ্গে আপনার ক্যালেন্ডার ও পরিচিতিও আসবে।</translation>
+        </message>
+        <message>
+            <source>Email address</source>
+            <translation>ইমেইল ঠিকানা</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>পাসওয়ার্ড</translation>
+        </message>
+        <message>
+            <source>App password</source>
+            <translation>অ্যাপ পাসওয়ার্ড</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>পরীক্ষা করা হচ্ছে</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>সাইন ইন</translation>
+        </message>
+        <message>
+            <source>Sign in with Google</source>
+            <translation>Google দিয়ে সাইন ইন করুন</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft</source>
+            <translation>Microsoft দিয়ে সাইন ইন করুন</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>চালিয়ে যান</translation>
         </message>
     </context>
     <context>
@@ -3570,14 +3648,6 @@
         <message>
             <source>Saved in the Outbox. It goes when you're back online.</source>
             <translation>আউটবক্সে সংরক্ষিত। অনলাইনে ফিরলে চলে যাবে।</translation>
-        </message>
-        <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>আপনার মেইল Wild OS-এ নিয়ে আসুন</translation>
-        </message>
-        <message>
-            <source>Add an account</source>
-            <translation>একটি অ্যাকাউন্ট যোগ করুন</translation>
         </message>
         <message>
             <source>Mark as read</source>
@@ -5497,14 +5567,6 @@ was read on %4.</source>
     </context>
     <context>
         <name>ReadingPane</name>
-        <message>
-            <source>Select a message to read</source>
-            <translation>পড়ার জন্য একটি বার্তা বেছে নিন</translation>
-        </message>
-        <message>
-            <source>Nothing is selected</source>
-            <translation>কিছু নির্বাচিত নেই</translation>
-        </message>
         <message>
             <source>This message couldn't be opened</source>
             <translation>এই বার্তা খোলা যায়নি</translation>

@@ -1852,6 +1852,25 @@
         </message>
     </context>
     <context>
+        <name>DayBlock</name>
+        <message>
+            <source>All day</source>
+            <translation>Terve päev</translation>
+        </message>
+        <message>
+            <source>Tomorrow</source>
+            <translation>Homme</translation>
+        </message>
+        <message>
+            <source>Tomorrow, %1</source>
+            <translation>Homme, %1</translation>
+        </message>
+        <message>
+            <source>Due today</source>
+            <translation>Tähtaeg täna</translation>
+        </message>
+    </context>
+    <context>
         <name>DueDialog</name>
         <message>
             <source>No time</source>
@@ -2342,6 +2361,65 @@
         <message>
             <source>Close</source>
             <translation>Sule</translation>
+        </message>
+    </context>
+    <context>
+        <name>FirstAccount</name>
+        <message>
+            <source>Sign in with Google in your browser</source>
+            <translation>Logi brauseris sisse Google'iga</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft in your browser</source>
+            <translation>Logi brauseris sisse Microsoftiga</translation>
+        </message>
+        <message>
+            <source>%1 needs an app password</source>
+            <translation>%1 vajab rakenduseparooli</translation>
+        </message>
+        <message>
+            <source>And your password?</source>
+            <translation>Ja sinu parool?</translation>
+        </message>
+        <message>
+            <source>What's your email address?</source>
+            <translation>Mis on sinu e-posti aadress?</translation>
+        </message>
+        <message>
+            <source>Your calendar and contacts come with it.</source>
+            <translation>Kalender ja kontaktid tulevad sellega kaasa.</translation>
+        </message>
+        <message>
+            <source>Email address</source>
+            <translation>E-posti aadress</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Parool</translation>
+        </message>
+        <message>
+            <source>App password</source>
+            <translation>Rakenduseparool</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Kontrollimine</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>Logi sisse</translation>
+        </message>
+        <message>
+            <source>Sign in with Google</source>
+            <translation>Logi sisse Google'iga</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft</source>
+            <translation>Logi sisse Microsoftiga</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Jätka</translation>
         </message>
     </context>
     <context>
@@ -3570,14 +3648,6 @@
         <message>
             <source>Saved in the Outbox. It goes when you're back online.</source>
             <translation>Salvestatud kausta Saatmiseks. See läheb, kui oled uuesti võrgus.</translation>
-        </message>
-        <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>Too oma meil Wild OS-i</translation>
-        </message>
-        <message>
-            <source>Add an account</source>
-            <translation>Lisa konto</translation>
         </message>
         <message>
             <source>Mark as read</source>
@@ -5497,14 +5567,6 @@ on loetud %4.</translation>
     </context>
     <context>
         <name>ReadingPane</name>
-        <message>
-            <source>Select a message to read</source>
-            <translation>Lugemiseks vali sõnum</translation>
-        </message>
-        <message>
-            <source>Nothing is selected</source>
-            <translation>Midagi pole valitud</translation>
-        </message>
         <message>
             <source>This message couldn't be opened</source>
             <translation>Seda sõnumit ei saanud avada</translation>

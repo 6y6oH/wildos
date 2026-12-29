@@ -5,7 +5,7 @@ set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 include(GNUInstallDirs)
 
-find_package(Qt6 6.8 REQUIRED COMPONENTS Core Gui Widgets DBus Network PrintSupport Qml Quick QuickControls2 Svg)
+find_package(Qt6 6.8 REQUIRED COMPONENTS Core Gui Widgets DBus Network PrintSupport Qml Quick QuickControls2 ShaderTools Svg)
 find_package(Qt6Keychain REQUIRED)
 find_package(KF6Sonnet REQUIRED)
 find_package(KF6StatusNotifierItem REQUIRED)
@@ -81,6 +81,7 @@ qt_add_qml_module(wildos-mail
         src/reminders.cpp src/reminders.h
         src/peopleengine.cpp src/peopleengine.h
         src/tasksengine.cpp src/tasksengine.h
+        src/dnsquery.cpp src/dnsquery.h
         src/senderimages.cpp src/senderimages.h
         src/dataservice.cpp src/dataservice.h
         src/searchindex.cpp src/searchindex.h
@@ -91,6 +92,15 @@ qt_add_qml_module(wildos-mail
         src/mailmarkup.h
         src/apps.h
         src/formats.h
+)
+
+qt_add_shaders(wildos-mail "wildos-mail-shaders"
+    PREFIX /qt/qml/WildOS/Mail
+    GLSL "100es,120,150,300es"
+    NOHLSL
+    NOMSL
+    FILES
+        shaders/daypicture.frag
 )
 
 option(WILDOS_MAIL_TESTS "Build Mail's unit tests" OFF)
@@ -107,6 +117,7 @@ endif()
 target_include_directories(wildos-mail PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
 
 target_link_libraries(wildos-mail PRIVATE Qt6::Widgets
+    resolv
     Qt6::Gui Qt6::DBus Qt6::Network Qt6::PrintSupport Qt6::Qml Qt6::Quick Qt6::QuickControls2 Qt6::Svg
     qt6keychain
     KF6::SonnetCore

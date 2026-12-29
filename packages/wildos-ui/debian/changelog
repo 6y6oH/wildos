@@ -1,3 +1,10 @@
+wildos-ui (0.1.120) trixie; urgency=medium
+
+  * The springs for Mail's first screen, its empty inbox and swiping a message
+    away.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 18:45:00 +0000
+
 wildos-ui (0.1.119) trixie; urgency=medium
 
   * Menus open as they did before: a short fade and a slide of a few pixels,

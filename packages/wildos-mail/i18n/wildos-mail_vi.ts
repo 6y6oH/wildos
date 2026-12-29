@@ -1852,6 +1852,25 @@
         </message>
     </context>
     <context>
+        <name>DayBlock</name>
+        <message>
+            <source>All day</source>
+            <translation>Cả ngày</translation>
+        </message>
+        <message>
+            <source>Tomorrow</source>
+            <translation>Ngày mai</translation>
+        </message>
+        <message>
+            <source>Tomorrow, %1</source>
+            <translation>Ngày mai, %1</translation>
+        </message>
+        <message>
+            <source>Due today</source>
+            <translation>Đến hạn hôm nay</translation>
+        </message>
+    </context>
+    <context>
         <name>DueDialog</name>
         <message>
             <source>No time</source>
@@ -2341,6 +2360,65 @@
         <message>
             <source>Close</source>
             <translation>Đóng</translation>
+        </message>
+    </context>
+    <context>
+        <name>FirstAccount</name>
+        <message>
+            <source>Sign in with Google in your browser</source>
+            <translation>Đăng nhập bằng Google trong trình duyệt</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft in your browser</source>
+            <translation>Đăng nhập bằng Microsoft trong trình duyệt</translation>
+        </message>
+        <message>
+            <source>%1 needs an app password</source>
+            <translation>%1 cần mật khẩu ứng dụng</translation>
+        </message>
+        <message>
+            <source>And your password?</source>
+            <translation>Còn mật khẩu của bạn?</translation>
+        </message>
+        <message>
+            <source>What's your email address?</source>
+            <translation>Địa chỉ email của bạn là gì?</translation>
+        </message>
+        <message>
+            <source>Your calendar and contacts come with it.</source>
+            <translation>Lịch và danh bạ của bạn sẽ đi kèm.</translation>
+        </message>
+        <message>
+            <source>Email address</source>
+            <translation>Địa chỉ email</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Mật khẩu</translation>
+        </message>
+        <message>
+            <source>App password</source>
+            <translation>Mật khẩu ứng dụng</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Đang kiểm tra</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>Đăng nhập</translation>
+        </message>
+        <message>
+            <source>Sign in with Google</source>
+            <translation>Đăng nhập bằng Google</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft</source>
+            <translation>Đăng nhập bằng Microsoft</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Tiếp tục</translation>
         </message>
     </context>
     <context>
@@ -3566,14 +3644,6 @@
         <message>
             <source>Saved in the Outbox. It goes when you're back online.</source>
             <translation>Đã lưu trong Hộp thư đi. Thư sẽ được gửi khi bạn trực tuyến trở lại.</translation>
-        </message>
-        <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>Đưa thư của bạn đến Wild OS</translation>
-        </message>
-        <message>
-            <source>Add an account</source>
-            <translation>Thêm tài khoản</translation>
         </message>
         <message>
             <source>Mark as read</source>
@@ -5489,14 +5559,6 @@ Chủ đề: %2
     </context>
     <context>
         <name>ReadingPane</name>
-        <message>
-            <source>Select a message to read</source>
-            <translation>Chọn một thư để đọc</translation>
-        </message>
-        <message>
-            <source>Nothing is selected</source>
-            <translation>Chưa chọn gì</translation>
-        </message>
         <message>
             <source>This message couldn't be opened</source>
             <translation>Không thể mở thư này</translation>

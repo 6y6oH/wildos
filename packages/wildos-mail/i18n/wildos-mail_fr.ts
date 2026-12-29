@@ -1852,6 +1852,25 @@
         </message>
     </context>
     <context>
+        <name>DayBlock</name>
+        <message>
+            <source>All day</source>
+            <translation>Toute la journée</translation>
+        </message>
+        <message>
+            <source>Tomorrow</source>
+            <translation>Demain</translation>
+        </message>
+        <message>
+            <source>Tomorrow, %1</source>
+            <translation>Demain, %1</translation>
+        </message>
+        <message>
+            <source>Due today</source>
+            <translation>À faire aujourd'hui</translation>
+        </message>
+    </context>
+    <context>
         <name>DueDialog</name>
         <message>
             <source>No time</source>
@@ -2342,6 +2361,65 @@
         <message>
             <source>Close</source>
             <translation>Fermer</translation>
+        </message>
+    </context>
+    <context>
+        <name>FirstAccount</name>
+        <message>
+            <source>Sign in with Google in your browser</source>
+            <translation>Connectez-vous avec Google dans votre navigateur</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft in your browser</source>
+            <translation>Connectez-vous avec Microsoft dans votre navigateur</translation>
+        </message>
+        <message>
+            <source>%1 needs an app password</source>
+            <translation>%1 demande un mot de passe d'application</translation>
+        </message>
+        <message>
+            <source>And your password?</source>
+            <translation>Et votre mot de passe ?</translation>
+        </message>
+        <message>
+            <source>What's your email address?</source>
+            <translation>Quelle est votre adresse e-mail ?</translation>
+        </message>
+        <message>
+            <source>Your calendar and contacts come with it.</source>
+            <translation>Votre calendrier et vos contacts suivent.</translation>
+        </message>
+        <message>
+            <source>Email address</source>
+            <translation>Adresse e-mail</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Mot de passe</translation>
+        </message>
+        <message>
+            <source>App password</source>
+            <translation>Mot de passe d'application</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Vérification</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>Se connecter</translation>
+        </message>
+        <message>
+            <source>Sign in with Google</source>
+            <translation>Se connecter avec Google</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft</source>
+            <translation>Se connecter avec Microsoft</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Continuer</translation>
         </message>
     </context>
     <context>
@@ -3566,14 +3644,6 @@
         <message>
             <source>Saved in the Outbox. It goes when you're back online.</source>
             <translation>Enregistré dans la boîte d'envoi. Il partira quand vous serez de nouveau en ligne.</translation>
-        </message>
-        <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>Retrouvez votre courrier dans Wild OS</translation>
-        </message>
-        <message>
-            <source>Add an account</source>
-            <translation>Ajouter un compte</translation>
         </message>
         <message>
             <source>Mark as read</source>
@@ -5497,14 +5567,6 @@ a été lu le %4.</translation>
     </context>
     <context>
         <name>ReadingPane</name>
-        <message>
-            <source>Select a message to read</source>
-            <translation>Sélectionnez un message à lire</translation>
-        </message>
-        <message>
-            <source>Nothing is selected</source>
-            <translation>Aucune sélection</translation>
-        </message>
         <message>
             <source>This message couldn't be opened</source>
             <translation>Impossible d'ouvrir ce message</translation>

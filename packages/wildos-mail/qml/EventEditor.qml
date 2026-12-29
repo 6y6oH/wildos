@@ -147,7 +147,10 @@ Rectangle {
     Connections {
         target: CalendarEngine
         function onDayLoaded(day, events) {
-            if (day.getFullYear() === editor.shownDay.getFullYear() && day.getMonth() === editor.shownDay.getMonth() && day.getDate() === editor.shownDay.getDate()) {
+            // The engine's plain date arrives as midnight UTC, which is still
+            // the day before in the Americas.
+            const shown = editor.shownDay;
+            if (day.getTime() === Date.UTC(shown.getFullYear(), shown.getMonth(), shown.getDate())) {
                 editor.dayEvents = events.filter(e => e.key !== editor.original.key);
             }
         }

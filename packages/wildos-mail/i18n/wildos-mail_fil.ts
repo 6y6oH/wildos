@@ -1852,6 +1852,25 @@
         </message>
     </context>
     <context>
+        <name>DayBlock</name>
+        <message>
+            <source>All day</source>
+            <translation>Buong araw</translation>
+        </message>
+        <message>
+            <source>Tomorrow</source>
+            <translation>Bukas</translation>
+        </message>
+        <message>
+            <source>Tomorrow, %1</source>
+            <translation>Bukas, %1</translation>
+        </message>
+        <message>
+            <source>Due today</source>
+            <translation>Due ngayon</translation>
+        </message>
+    </context>
+    <context>
         <name>DueDialog</name>
         <message>
             <source>No time</source>
@@ -2342,6 +2361,65 @@
         <message>
             <source>Close</source>
             <translation>Isara</translation>
+        </message>
+    </context>
+    <context>
+        <name>FirstAccount</name>
+        <message>
+            <source>Sign in with Google in your browser</source>
+            <translation>Mag-sign in gamit ang Google sa browser mo</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft in your browser</source>
+            <translation>Mag-sign in gamit ang Microsoft sa browser mo</translation>
+        </message>
+        <message>
+            <source>%1 needs an app password</source>
+            <translation>Kailangan ng %1 ng app password</translation>
+        </message>
+        <message>
+            <source>And your password?</source>
+            <translation>At ang password mo?</translation>
+        </message>
+        <message>
+            <source>What's your email address?</source>
+            <translation>Ano ang email address mo?</translation>
+        </message>
+        <message>
+            <source>Your calendar and contacts come with it.</source>
+            <translation>Kasama nito ang kalendaryo at mga contact mo.</translation>
+        </message>
+        <message>
+            <source>Email address</source>
+            <translation>Email address</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Password</translation>
+        </message>
+        <message>
+            <source>App password</source>
+            <translation>App password</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Sinusuri</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>Mag-sign in</translation>
+        </message>
+        <message>
+            <source>Sign in with Google</source>
+            <translation>Mag-sign in gamit ang Google</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft</source>
+            <translation>Mag-sign in gamit ang Microsoft</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Magpatuloy</translation>
         </message>
     </context>
     <context>
@@ -3570,14 +3648,6 @@
         <message>
             <source>Saved in the Outbox. It goes when you're back online.</source>
             <translation>Na-save sa Outbox. Ipapadala ito kapag online ka ulit.</translation>
-        </message>
-        <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>Dalhin ang mail mo sa Wild OS</translation>
-        </message>
-        <message>
-            <source>Add an account</source>
-            <translation>Magdagdag ng account</translation>
         </message>
         <message>
             <source>Mark as read</source>
@@ -5497,14 +5567,6 @@ ay nabasa noong %4.</translation>
     </context>
     <context>
         <name>ReadingPane</name>
-        <message>
-            <source>Select a message to read</source>
-            <translation>Pumili ng mensaheng babasahin</translation>
-        </message>
-        <message>
-            <source>Nothing is selected</source>
-            <translation>Walang napili</translation>
-        </message>
         <message>
             <source>This message couldn't be opened</source>
             <translation>Hindi mabuksan ang mensaheng ito</translation>

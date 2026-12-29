@@ -1852,6 +1852,25 @@
         </message>
     </context>
     <context>
+        <name>DayBlock</name>
+        <message>
+            <source>All day</source>
+            <translation>Celý den</translation>
+        </message>
+        <message>
+            <source>Tomorrow</source>
+            <translation>Zítra</translation>
+        </message>
+        <message>
+            <source>Tomorrow, %1</source>
+            <translation>Zítra, %1</translation>
+        </message>
+        <message>
+            <source>Due today</source>
+            <translation>Termín dnes</translation>
+        </message>
+    </context>
+    <context>
         <name>DueDialog</name>
         <message>
             <source>No time</source>
@@ -2343,6 +2362,65 @@
         <message>
             <source>Close</source>
             <translation>Zavřít</translation>
+        </message>
+    </context>
+    <context>
+        <name>FirstAccount</name>
+        <message>
+            <source>Sign in with Google in your browser</source>
+            <translation>Přihlaste se přes Google v prohlížeči</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft in your browser</source>
+            <translation>Přihlaste se přes Microsoft v prohlížeči</translation>
+        </message>
+        <message>
+            <source>%1 needs an app password</source>
+            <translation>%1 vyžaduje heslo aplikace</translation>
+        </message>
+        <message>
+            <source>And your password?</source>
+            <translation>A vaše heslo?</translation>
+        </message>
+        <message>
+            <source>What's your email address?</source>
+            <translation>Jaká je vaše e-mailová adresa?</translation>
+        </message>
+        <message>
+            <source>Your calendar and contacts come with it.</source>
+            <translation>Kalendář a kontakty se přidají s ní.</translation>
+        </message>
+        <message>
+            <source>Email address</source>
+            <translation>E-mailová adresa</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Heslo</translation>
+        </message>
+        <message>
+            <source>App password</source>
+            <translation>Heslo aplikace</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Kontrola</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>Přihlásit se</translation>
+        </message>
+        <message>
+            <source>Sign in with Google</source>
+            <translation>Přihlásit se přes Google</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft</source>
+            <translation>Přihlásit se přes Microsoft</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Pokračovat</translation>
         </message>
     </context>
     <context>
@@ -3574,14 +3652,6 @@
         <message>
             <source>Saved in the Outbox. It goes when you're back online.</source>
             <translation>Uloženo v poště k odeslání. Odejde, až budete zase online.</translation>
-        </message>
-        <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>Přineste si poštu do Wild OS</translation>
-        </message>
-        <message>
-            <source>Add an account</source>
-            <translation>Přidat účet</translation>
         </message>
         <message>
             <source>Mark as read</source>
@@ -5505,14 +5575,6 @@ byla přečtena %4.</translation>
     </context>
     <context>
         <name>ReadingPane</name>
-        <message>
-            <source>Select a message to read</source>
-            <translation>Vyberte zprávu, kterou chcete přečíst</translation>
-        </message>
-        <message>
-            <source>Nothing is selected</source>
-            <translation>Nic není vybráno</translation>
-        </message>
         <message>
             <source>This message couldn't be opened</source>
             <translation>Tuto zprávu se nepodařilo otevřít</translation>

@@ -1852,6 +1852,25 @@
         </message>
     </context>
     <context>
+        <name>DayBlock</name>
+        <message>
+            <source>All day</source>
+            <translation>Egész nap</translation>
+        </message>
+        <message>
+            <source>Tomorrow</source>
+            <translation>Holnap</translation>
+        </message>
+        <message>
+            <source>Tomorrow, %1</source>
+            <translation>Holnap, %1</translation>
+        </message>
+        <message>
+            <source>Due today</source>
+            <translation>Ma esedékes</translation>
+        </message>
+    </context>
+    <context>
         <name>DueDialog</name>
         <message>
             <source>No time</source>
@@ -2341,6 +2360,65 @@
         <message>
             <source>Close</source>
             <translation>Bezárás</translation>
+        </message>
+    </context>
+    <context>
+        <name>FirstAccount</name>
+        <message>
+            <source>Sign in with Google in your browser</source>
+            <translation>Jelentkezzen be a Google-lal a böngészőben</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft in your browser</source>
+            <translation>Jelentkezzen be a Microsofttal a böngészőben</translation>
+        </message>
+        <message>
+            <source>%1 needs an app password</source>
+            <translation>Alkalmazásjelszó kell ehhez: %1</translation>
+        </message>
+        <message>
+            <source>And your password?</source>
+            <translation>És a jelszava?</translation>
+        </message>
+        <message>
+            <source>What's your email address?</source>
+            <translation>Mi az e-mail-címe?</translation>
+        </message>
+        <message>
+            <source>Your calendar and contacts come with it.</source>
+            <translation>A naptára és a névjegyei is vele jönnek.</translation>
+        </message>
+        <message>
+            <source>Email address</source>
+            <translation>E-mail-cím</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Jelszó</translation>
+        </message>
+        <message>
+            <source>App password</source>
+            <translation>Alkalmazásjelszó</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Ellenőrzés</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>Bejelentkezés</translation>
+        </message>
+        <message>
+            <source>Sign in with Google</source>
+            <translation>Bejelentkezés Google-fiókkal</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft</source>
+            <translation>Bejelentkezés Microsoft-fiókkal</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Folytatás</translation>
         </message>
     </context>
     <context>
@@ -3566,14 +3644,6 @@
         <message>
             <source>Saved in the Outbox. It goes when you're back online.</source>
             <translation>Mentve a Kimenő levelek közé. Újra online állapotban elmegy.</translation>
-        </message>
-        <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>Hozza át a leveleit a Wild OS-be</translation>
-        </message>
-        <message>
-            <source>Add an account</source>
-            <translation>Fiók hozzáadása</translation>
         </message>
         <message>
             <source>Mark as read</source>
@@ -5489,14 +5559,6 @@ elolvasva: %4.</translation>
     </context>
     <context>
         <name>ReadingPane</name>
-        <message>
-            <source>Select a message to read</source>
-            <translation>Válasszon ki egy üzenetet az olvasáshoz</translation>
-        </message>
-        <message>
-            <source>Nothing is selected</source>
-            <translation>Nincs semmi kijelölve</translation>
-        </message>
         <message>
             <source>This message couldn't be opened</source>
             <translation>Ez az üzenet nem nyitható meg</translation>

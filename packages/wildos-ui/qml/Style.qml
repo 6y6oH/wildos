@@ -543,6 +543,26 @@ QtObject {
     readonly property springMotion springPillLead: ({ response: 0.20, damping: 0.85 })
     readonly property springMotion springPillTrail: ({ response: 0.34, damping: 0.85 })
     readonly property springMotion springStack: ({ response: 0.36, damping: 1 })
+    // A picture drawing back into the pane it belongs to, the panes that
+    // come in round it, and what settles inside them.
+    readonly property springMotion springDrawBack: ({ response: 0.62, damping: 0.94 })
+    readonly property springMotion springSettle: ({ response: 1.05, damping: 1 })
+    readonly property springMotion springSettleAway: ({ response: 0.45, damping: 1 })
+    readonly property springMotion springPane: ({ response: 0.50, damping: 0.88 })
+    readonly property springMotion springArrive: ({ response: 0.60, damping: 0.86 })
+    readonly property springMotion springWords: ({ response: 0.42, damping: 0.86 })
+    readonly property springMotion springItem: ({ response: 0.40, damping: 0.8 })
+    // A row swiped aside: back to its place, away, the gap closing behind
+    // it, and in again on Undo. The icon behind it answers with springArmed.
+    readonly property springMotion springSwipeBack: ({ response: 0.34, damping: 0.72 })
+    readonly property springMotion springSwipeAway: ({ response: 0.30, damping: 1 })
+    readonly property springMotion springFold: ({ response: 0.32, damping: 0.95 })
+    readonly property springMotion springReturn: ({ response: 0.42, damping: 0.78 })
+    readonly property springMotion springArmed: ({ response: 0.24, damping: 0.45 })
+    // A bar with an answer in it, rising from the foot of the window.
+    readonly property springMotion springBar: ({ response: 0.36, damping: 0.74 })
+    // A button that makes room for itself inside a box.
+    readonly property springMotion springMakeRoom: ({ response: 0.32, damping: 0.74 })
     // How far a page comes from, the way the selection went.
     readonly property real travelPage: 26
 

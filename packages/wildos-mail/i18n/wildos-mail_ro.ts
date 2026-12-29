@@ -1852,6 +1852,25 @@
         </message>
     </context>
     <context>
+        <name>DayBlock</name>
+        <message>
+            <source>All day</source>
+            <translation>Toată ziua</translation>
+        </message>
+        <message>
+            <source>Tomorrow</source>
+            <translation>Mâine</translation>
+        </message>
+        <message>
+            <source>Tomorrow, %1</source>
+            <translation>Mâine, %1</translation>
+        </message>
+        <message>
+            <source>Due today</source>
+            <translation>Termen azi</translation>
+        </message>
+    </context>
+    <context>
         <name>DueDialog</name>
         <message>
             <source>No time</source>
@@ -2343,6 +2362,65 @@
         <message>
             <source>Close</source>
             <translation>Închidere</translation>
+        </message>
+    </context>
+    <context>
+        <name>FirstAccount</name>
+        <message>
+            <source>Sign in with Google in your browser</source>
+            <translation>Conectați-vă cu Google în browser</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft in your browser</source>
+            <translation>Conectați-vă cu Microsoft în browser</translation>
+        </message>
+        <message>
+            <source>%1 needs an app password</source>
+            <translation>%1 are nevoie de o parolă de aplicație</translation>
+        </message>
+        <message>
+            <source>And your password?</source>
+            <translation>Și parola dvs.?</translation>
+        </message>
+        <message>
+            <source>What's your email address?</source>
+            <translation>Care este adresa dvs. de e-mail?</translation>
+        </message>
+        <message>
+            <source>Your calendar and contacts come with it.</source>
+            <translation>Calendarul și contactele vin împreună cu ea.</translation>
+        </message>
+        <message>
+            <source>Email address</source>
+            <translation>Adresă de e-mail</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Parolă</translation>
+        </message>
+        <message>
+            <source>App password</source>
+            <translation>Parolă de aplicație</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Se verifică</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>Conectare</translation>
+        </message>
+        <message>
+            <source>Sign in with Google</source>
+            <translation>Conectare cu Google</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft</source>
+            <translation>Conectare cu Microsoft</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Continuare</translation>
         </message>
     </context>
     <context>
@@ -3574,14 +3652,6 @@
         <message>
             <source>Saved in the Outbox. It goes when you're back online.</source>
             <translation>Salvat în Outbox. Pleacă când reveniți online.</translation>
-        </message>
-        <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>Aduceți-vă poșta în Wild OS</translation>
-        </message>
-        <message>
-            <source>Add an account</source>
-            <translation>Adăugare cont</translation>
         </message>
         <message>
             <source>Mark as read</source>
@@ -5505,14 +5575,6 @@ a fost citit la %4.</translation>
     </context>
     <context>
         <name>ReadingPane</name>
-        <message>
-            <source>Select a message to read</source>
-            <translation>Selectați un mesaj pentru a-l citi</translation>
-        </message>
-        <message>
-            <source>Nothing is selected</source>
-            <translation>Nimic nu este selectat</translation>
-        </message>
         <message>
             <source>This message couldn't be opened</source>
             <translation>Acest mesaj nu a putut fi deschis</translation>

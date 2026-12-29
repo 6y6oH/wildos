@@ -1852,6 +1852,25 @@
         </message>
     </context>
     <context>
+        <name>DayBlock</name>
+        <message>
+            <source>All day</source>
+            <translation>Dia inteiro</translation>
+        </message>
+        <message>
+            <source>Tomorrow</source>
+            <translation>Amanhã</translation>
+        </message>
+        <message>
+            <source>Tomorrow, %1</source>
+            <translation>Amanhã, %1</translation>
+        </message>
+        <message>
+            <source>Due today</source>
+            <translation>Termina hoje</translation>
+        </message>
+    </context>
+    <context>
         <name>DueDialog</name>
         <message>
             <source>No time</source>
@@ -2342,6 +2361,65 @@
         <message>
             <source>Close</source>
             <translation>Fechar</translation>
+        </message>
+    </context>
+    <context>
+        <name>FirstAccount</name>
+        <message>
+            <source>Sign in with Google in your browser</source>
+            <translation>Inicie sessão com o Google no navegador</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft in your browser</source>
+            <translation>Inicie sessão com a Microsoft no navegador</translation>
+        </message>
+        <message>
+            <source>%1 needs an app password</source>
+            <translation>%1 precisa de uma palavra-passe de aplicação</translation>
+        </message>
+        <message>
+            <source>And your password?</source>
+            <translation>E a sua palavra-passe?</translation>
+        </message>
+        <message>
+            <source>What's your email address?</source>
+            <translation>Qual é o seu endereço de email?</translation>
+        </message>
+        <message>
+            <source>Your calendar and contacts come with it.</source>
+            <translation>O calendário e os contactos vêm com ele.</translation>
+        </message>
+        <message>
+            <source>Email address</source>
+            <translation>Endereço de e-mail</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Palavra-passe</translation>
+        </message>
+        <message>
+            <source>App password</source>
+            <translation>Palavra-passe de aplicação</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>A verificar</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>Iniciar sessão</translation>
+        </message>
+        <message>
+            <source>Sign in with Google</source>
+            <translation>Iniciar sessão com o Google</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft</source>
+            <translation>Iniciar sessão com a Microsoft</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Continuar</translation>
         </message>
     </context>
     <context>
@@ -3570,14 +3648,6 @@
         <message>
             <source>Saved in the Outbox. It goes when you're back online.</source>
             <translation>Guardado na Caixa de saída. Será enviado quando voltar a estar online.</translation>
-        </message>
-        <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>Traga o seu correio para o Wild OS</translation>
-        </message>
-        <message>
-            <source>Add an account</source>
-            <translation>Adicionar uma conta</translation>
         </message>
         <message>
             <source>Mark as read</source>
@@ -5497,14 +5567,6 @@ foi lida em %4.</translation>
     </context>
     <context>
         <name>ReadingPane</name>
-        <message>
-            <source>Select a message to read</source>
-            <translation>Selecione uma mensagem para ler</translation>
-        </message>
-        <message>
-            <source>Nothing is selected</source>
-            <translation>Nada selecionado</translation>
-        </message>
         <message>
             <source>This message couldn't be opened</source>
             <translation>Não foi possível abrir esta mensagem</translation>

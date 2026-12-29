@@ -1852,6 +1852,25 @@
         </message>
     </context>
     <context>
+        <name>DayBlock</name>
+        <message>
+            <source>All day</source>
+            <translation>Tüm gün</translation>
+        </message>
+        <message>
+            <source>Tomorrow</source>
+            <translation>Yarın</translation>
+        </message>
+        <message>
+            <source>Tomorrow, %1</source>
+            <translation>Yarın, %1</translation>
+        </message>
+        <message>
+            <source>Due today</source>
+            <translation>Bugün bitiyor</translation>
+        </message>
+    </context>
+    <context>
         <name>DueDialog</name>
         <message>
             <source>No time</source>
@@ -2341,6 +2360,65 @@
         <message>
             <source>Close</source>
             <translation>Kapat</translation>
+        </message>
+    </context>
+    <context>
+        <name>FirstAccount</name>
+        <message>
+            <source>Sign in with Google in your browser</source>
+            <translation>Tarayıcınızda Google ile oturum açın</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft in your browser</source>
+            <translation>Tarayıcınızda Microsoft ile oturum açın</translation>
+        </message>
+        <message>
+            <source>%1 needs an app password</source>
+            <translation>%1 için uygulama parolası gerekiyor</translation>
+        </message>
+        <message>
+            <source>And your password?</source>
+            <translation>Peki parolanız?</translation>
+        </message>
+        <message>
+            <source>What's your email address?</source>
+            <translation>E-posta adresiniz nedir?</translation>
+        </message>
+        <message>
+            <source>Your calendar and contacts come with it.</source>
+            <translation>Takviminiz ve kişileriniz de onunla gelir.</translation>
+        </message>
+        <message>
+            <source>Email address</source>
+            <translation>E-posta adresi</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Parola</translation>
+        </message>
+        <message>
+            <source>App password</source>
+            <translation>Uygulama parolası</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Denetleniyor</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>Oturum aç</translation>
+        </message>
+        <message>
+            <source>Sign in with Google</source>
+            <translation>Google ile oturum aç</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft</source>
+            <translation>Microsoft ile oturum aç</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Devam</translation>
         </message>
     </context>
     <context>
@@ -3566,14 +3644,6 @@
         <message>
             <source>Saved in the Outbox. It goes when you're back online.</source>
             <translation>Giden Kutusu'na kaydedildi. Yeniden çevrimiçi olduğunuzda gider.</translation>
-        </message>
-        <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>Postanızı Wild OS'a getirin</translation>
-        </message>
-        <message>
-            <source>Add an account</source>
-            <translation>Hesap ekle</translation>
         </message>
         <message>
             <source>Mark as read</source>
@@ -5489,14 +5559,6 @@ Gönderilme: %3
     </context>
     <context>
         <name>ReadingPane</name>
-        <message>
-            <source>Select a message to read</source>
-            <translation>Okumak için bir ileti seçin</translation>
-        </message>
-        <message>
-            <source>Nothing is selected</source>
-            <translation>Hiçbir şey seçili değil</translation>
-        </message>
         <message>
             <source>This message couldn't be opened</source>
             <translation>Bu ileti açılamadı</translation>

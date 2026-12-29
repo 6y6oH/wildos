@@ -1852,6 +1852,25 @@
         </message>
     </context>
     <context>
+        <name>DayBlock</name>
+        <message>
+            <source>All day</source>
+            <translation>Увесь день</translation>
+        </message>
+        <message>
+            <source>Tomorrow</source>
+            <translation>Завтра</translation>
+        </message>
+        <message>
+            <source>Tomorrow, %1</source>
+            <translation>Завтра, %1</translation>
+        </message>
+        <message>
+            <source>Due today</source>
+            <translation>Термін сьогодні</translation>
+        </message>
+    </context>
+    <context>
         <name>DueDialog</name>
         <message>
             <source>No time</source>
@@ -2343,6 +2362,65 @@
         <message>
             <source>Close</source>
             <translation>Закрити</translation>
+        </message>
+    </context>
+    <context>
+        <name>FirstAccount</name>
+        <message>
+            <source>Sign in with Google in your browser</source>
+            <translation>Увійдіть через Google у браузері</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft in your browser</source>
+            <translation>Увійдіть через Microsoft у браузері</translation>
+        </message>
+        <message>
+            <source>%1 needs an app password</source>
+            <translation>Для %1 потрібен пароль програми</translation>
+        </message>
+        <message>
+            <source>And your password?</source>
+            <translation>А ваш пароль?</translation>
+        </message>
+        <message>
+            <source>What's your email address?</source>
+            <translation>Яка ваша адреса електронної пошти?</translation>
+        </message>
+        <message>
+            <source>Your calendar and contacts come with it.</source>
+            <translation>Календар і контакти додадуться разом із нею.</translation>
+        </message>
+        <message>
+            <source>Email address</source>
+            <translation>Адреса електронної пошти</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Пароль</translation>
+        </message>
+        <message>
+            <source>App password</source>
+            <translation>Пароль програми</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Перевірка</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>Увійти</translation>
+        </message>
+        <message>
+            <source>Sign in with Google</source>
+            <translation>Увійти через Google</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft</source>
+            <translation>Увійти через Microsoft</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Продовжити</translation>
         </message>
     </context>
     <context>
@@ -3574,14 +3652,6 @@
         <message>
             <source>Saved in the Outbox. It goes when you're back online.</source>
             <translation>Збережено у вихідних. Воно піде, коли ви знову будете в мережі.</translation>
-        </message>
-        <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>Перенесіть свою пошту до Wild OS</translation>
-        </message>
-        <message>
-            <source>Add an account</source>
-            <translation>Додати обліковий запис</translation>
         </message>
         <message>
             <source>Mark as read</source>
@@ -5505,14 +5575,6 @@ was read on %4.</source>
     </context>
     <context>
         <name>ReadingPane</name>
-        <message>
-            <source>Select a message to read</source>
-            <translation>Виберіть повідомлення для читання</translation>
-        </message>
-        <message>
-            <source>Nothing is selected</source>
-            <translation>Нічого не вибрано</translation>
-        </message>
         <message>
             <source>This message couldn't be opened</source>
             <translation>Не вдалося відкрити це повідомлення</translation>

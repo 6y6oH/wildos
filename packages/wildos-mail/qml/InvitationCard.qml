@@ -74,9 +74,6 @@ Rectangle {
         }
         return qsTr("%1, %2 to %3").arg(day).arg(Formats.time(s)).arg(Formats.time(e));
     }
-    function sameDay(a, b) {
-        return a.getFullYear() === b.getFullYear() && a.getMonth() === b.getMonth() && a.getDate() === b.getDate();
-    }
 
     Settings {
         id: store
@@ -91,7 +88,10 @@ Rectangle {
     Connections {
         target: CalendarEngine
         function onDayLoaded(day, events) {
-            if (card.invite.start && card.sameDay(day, new Date(card.invite.start))) {
+            // The engine's plain date arrives as midnight UTC, which is still
+            // the day before in the Americas.
+            const start = new Date(card.invite.start);
+            if (card.invite.start && day.getTime() === Date.UTC(start.getFullYear(), start.getMonth(), start.getDate())) {
                 card.dayEvents = events.filter(e => !e.allDay && e.title !== card.invite.title);
             }
         }

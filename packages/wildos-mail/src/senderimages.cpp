@@ -1,4 +1,5 @@
 #include "senderimages.h"
+#include "dnsquery.h"
 #include "mailnetwork.h"
 #include "workoffline.h"
 
@@ -7,7 +8,6 @@
 #include <QCryptographicHash>
 #include <QDateTime>
 #include <QDir>
-#include <QDnsLookup>
 #include <QFile>
 #include <QFileInfo>
 #include <QImageReader>
@@ -30,6 +30,7 @@
 #include <algorithm>
 #include <functional>
 #include <memory>
+#include <utility>
 
 #include "peopleengine.h"
 
@@ -323,24 +324,19 @@ public:
 
     void start()
     {
-        m_dns = new QDnsLookup(QDnsLookup::TXT, QStringLiteral("default._bimi.") + m_domain, this);
-        connect(m_dns, &QDnsLookup::finished, this, &LogoFetch::onBimi);
-        // The resolver's own retries can take far longer than a logo is worth.
-        QTimer::singleShot(timeoutMs, this, [this]() {
-            if (m_dns && !m_dns->isFinished()) {
-                m_dns->abort();
-            }
+        DnsQuery::txt(QStringLiteral("default._bimi.") + m_domain, this, [this](DnsQuery::Answer answer, const QStringList &records) {
+            onBimi(answer, records);
         });
-        m_dns->lookup();
+        // With several DNS servers down it is still more than a logo is worth.
+        QTimer::singleShot(timeoutMs, this, [this]() {
+            onBimi(DnsQuery::Answer::None, {});
+        });
     }
 
     // Stops without a word to the owner, for the setting turned off.
     void cancel()
     {
         m_cancelled = true;
-        if (m_dns) {
-            m_dns->abort();
-        }
         if (m_reply) {
             m_reply->abort();
         }
@@ -348,28 +344,26 @@ public:
     }
 
 private:
-    void onBimi()
+    void onBimi(DnsQuery::Answer answer, const QStringList &records)
     {
-        QUrl logo;
-        if (m_dns->error() == QDnsLookup::NoError) {
-            for (const QDnsTextRecord &record : m_dns->textRecords()) {
-                const QString text = QString::fromUtf8(record.values().join()).trimmed();
-                if (!text.startsWith(QLatin1String("v=BIMI1"), Qt::CaseInsensitive)) {
-                    continue;
-                }
-                for (const QString &tag : text.split(QLatin1Char(';'))) {
-                    const QString t = tag.trimmed();
-                    if (t.startsWith(QLatin1String("l="), Qt::CaseInsensitive)) {
-                        logo = QUrl(t.mid(2).trimmed());
-                    }
-                }
-                break;
-            }
-        } else if (m_dns->error() != QDnsLookup::NotFoundError) {
-            m_dnsTransient = true;
+        if (std::exchange(m_answered, true)) {
+            return;
         }
-        m_dns->deleteLater();
-        m_dns = nullptr;
+        QUrl logo;
+        for (const QString &record : records) {
+            const QString text = record.trimmed();
+            if (!text.startsWith(QLatin1String("v=BIMI1"), Qt::CaseInsensitive)) {
+                continue;
+            }
+            for (const QString &tag : text.split(QLatin1Char(';'))) {
+                const QString t = tag.trimmed();
+                if (t.startsWith(QLatin1String("l="), Qt::CaseInsensitive)) {
+                    logo = QUrl(t.mid(2).trimmed());
+                }
+            }
+            break;
+        }
+        m_dnsTransient = answer == DnsQuery::Answer::None;
         if (m_cancelled) {
             return;
         }
@@ -520,10 +514,10 @@ private:
     bool m_subdomain;
     QNetworkAccessManager *m_net;
     Done m_done;
-    QDnsLookup *m_dns = nullptr;
     QPointer<QNetworkReply> m_reply;
     QList<QUrl> m_candidates;
     bool m_anyResponse = false;
+    bool m_answered = false;
     bool m_dnsTransient = false;
     bool m_cancelled = false;
     bool m_finished = false;

@@ -1852,6 +1852,25 @@
         </message>
     </context>
     <context>
+        <name>DayBlock</name>
+        <message>
+            <source>All day</source>
+            <translation>全天</translation>
+        </message>
+        <message>
+            <source>Tomorrow</source>
+            <translation>明天</translation>
+        </message>
+        <message>
+            <source>Tomorrow, %1</source>
+            <translation>明天 %1</translation>
+        </message>
+        <message>
+            <source>Due today</source>
+            <translation>今天到期</translation>
+        </message>
+    </context>
+    <context>
         <name>DueDialog</name>
         <message>
             <source>No time</source>
@@ -2341,6 +2360,65 @@
         <message>
             <source>Close</source>
             <translation>關閉</translation>
+        </message>
+    </context>
+    <context>
+        <name>FirstAccount</name>
+        <message>
+            <source>Sign in with Google in your browser</source>
+            <translation>在瀏覽器中使用 Google 登入</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft in your browser</source>
+            <translation>在瀏覽器中使用 Microsoft 登入</translation>
+        </message>
+        <message>
+            <source>%1 needs an app password</source>
+            <translation>%1 需要應用程式密碼</translation>
+        </message>
+        <message>
+            <source>And your password?</source>
+            <translation>您的密碼是？</translation>
+        </message>
+        <message>
+            <source>What's your email address?</source>
+            <translation>您的電子郵件地址是？</translation>
+        </message>
+        <message>
+            <source>Your calendar and contacts come with it.</source>
+            <translation>行事曆和聯絡人會一併設定。</translation>
+        </message>
+        <message>
+            <source>Email address</source>
+            <translation>電子郵件地址</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>密碼</translation>
+        </message>
+        <message>
+            <source>App password</source>
+            <translation>應用程式密碼</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>正在檢查</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>登入</translation>
+        </message>
+        <message>
+            <source>Sign in with Google</source>
+            <translation>使用 Google 登入</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft</source>
+            <translation>使用 Microsoft 登入</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>繼續</translation>
         </message>
     </context>
     <context>
@@ -3566,14 +3644,6 @@
         <message>
             <source>Saved in the Outbox. It goes when you're back online.</source>
             <translation>已儲存在寄件匣中。重新連線後就會傳送。</translation>
-        </message>
-        <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>將您的郵件帶到 Wild OS</translation>
-        </message>
-        <message>
-            <source>Add an account</source>
-            <translation>新增帳戶</translation>
         </message>
         <message>
             <source>Mark as read</source>
@@ -5489,14 +5559,6 @@ was read on %4.</source>
     </context>
     <context>
         <name>ReadingPane</name>
-        <message>
-            <source>Select a message to read</source>
-            <translation>請選取要閱讀的郵件</translation>
-        </message>
-        <message>
-            <source>Nothing is selected</source>
-            <translation>未選取任何項目</translation>
-        </message>
         <message>
             <source>This message couldn't be opened</source>
             <translation>無法開啟此郵件</translation>

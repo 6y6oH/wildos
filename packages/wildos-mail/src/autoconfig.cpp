@@ -1,7 +1,7 @@
 #include "autoconfig.h"
+#include "dnsquery.h"
 #include "mailnetwork.h"
 
-#include <QDnsLookup>
 #include <QHostAddress>
 #include <QNetworkAccessManager>
 #include <QNetworkReply>
@@ -231,16 +231,11 @@ void AutoConfig::tryUrl(const QStringList &urls, const QString &email, const QSt
 void AutoConfig::tryMx(const QString &email)
 {
     const int generation = m_generation;
-    auto *dns = new QDnsLookup(QDnsLookup::MX, domainOf(email), this);
-    connect(dns, &QDnsLookup::finished, this, [this, dns, email, generation]() {
-        dns->deleteLater();
+    DnsQuery::mx(domainOf(email), this, [this, email, generation](DnsQuery::Answer, const QStringList &servers) {
         if (generation != m_generation) {
             return;
         }
-        QString mx;
-        if (dns->error() == QDnsLookup::NoError && !dns->mailExchangeRecords().isEmpty()) {
-            mx = dns->mailExchangeRecords().first().exchange().toLower();
-        }
+        const QString mx = servers.value(0).toLower();
         if (mx.endsWith(QLatin1String("google.com")) || mx.endsWith(QLatin1String("googlemail.com"))) {
             finish(preset(QStringLiteral("gmail"), email), false);
             return;
@@ -270,7 +265,6 @@ void AutoConfig::tryMx(const QString &email)
             tryUrl(urls, email, mx);
         }
     });
-    dns->lookup();
 }
 
 void AutoConfig::guess(const QString &email)

@@ -1852,6 +1852,25 @@
         </message>
     </context>
     <context>
+        <name>DayBlock</name>
+        <message>
+            <source>All day</source>
+            <translation>Tot el dia</translation>
+        </message>
+        <message>
+            <source>Tomorrow</source>
+            <translation>Demà</translation>
+        </message>
+        <message>
+            <source>Tomorrow, %1</source>
+            <translation>Demà, %1</translation>
+        </message>
+        <message>
+            <source>Due today</source>
+            <translation>Venç avui</translation>
+        </message>
+    </context>
+    <context>
         <name>DueDialog</name>
         <message>
             <source>No time</source>
@@ -2342,6 +2361,65 @@
         <message>
             <source>Close</source>
             <translation>Tanca</translation>
+        </message>
+    </context>
+    <context>
+        <name>FirstAccount</name>
+        <message>
+            <source>Sign in with Google in your browser</source>
+            <translation>Inicia la sessió amb Google al navegador</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft in your browser</source>
+            <translation>Inicia la sessió amb Microsoft al navegador</translation>
+        </message>
+        <message>
+            <source>%1 needs an app password</source>
+            <translation>%1 necessita una contrasenya d'aplicació</translation>
+        </message>
+        <message>
+            <source>And your password?</source>
+            <translation>I la contrasenya?</translation>
+        </message>
+        <message>
+            <source>What's your email address?</source>
+            <translation>Quina és la teva adreça electrònica?</translation>
+        </message>
+        <message>
+            <source>Your calendar and contacts come with it.</source>
+            <translation>El calendari i els contactes hi van inclosos.</translation>
+        </message>
+        <message>
+            <source>Email address</source>
+            <translation>Adreça de correu electrònic</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Contrasenya</translation>
+        </message>
+        <message>
+            <source>App password</source>
+            <translation>Contrasenya d'aplicació</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>S'està comprovant</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>Inicia la sessió</translation>
+        </message>
+        <message>
+            <source>Sign in with Google</source>
+            <translation>Inicia la sessió amb Google</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft</source>
+            <translation>Inicia la sessió amb Microsoft</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Continua</translation>
         </message>
     </context>
     <context>
@@ -3570,14 +3648,6 @@
         <message>
             <source>Saved in the Outbox. It goes when you're back online.</source>
             <translation>Desat a la Safata de sortida. Se n'anirà quan tornis a tenir connexió.</translation>
-        </message>
-        <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>Porta el teu correu a Wild OS</translation>
-        </message>
-        <message>
-            <source>Add an account</source>
-            <translation>Afegeix un compte</translation>
         </message>
         <message>
             <source>Mark as read</source>
@@ -5497,14 +5567,6 @@ s'ha llegit el %4.</translation>
     </context>
     <context>
         <name>ReadingPane</name>
-        <message>
-            <source>Select a message to read</source>
-            <translation>Selecciona un missatge per llegir-lo</translation>
-        </message>
-        <message>
-            <source>Nothing is selected</source>
-            <translation>No hi ha res seleccionat</translation>
-        </message>
         <message>
             <source>This message couldn't be opened</source>
             <translation>No s'ha pogut obrir aquest missatge</translation>

@@ -1852,6 +1852,25 @@
         </message>
     </context>
     <context>
+        <name>DayBlock</name>
+        <message>
+            <source>All day</source>
+            <translation>நாள் முழுவதும்</translation>
+        </message>
+        <message>
+            <source>Tomorrow</source>
+            <translation>நாளை</translation>
+        </message>
+        <message>
+            <source>Tomorrow, %1</source>
+            <translation>நாளை, %1</translation>
+        </message>
+        <message>
+            <source>Due today</source>
+            <translation>இன்று நிறைவடைய வேண்டியது</translation>
+        </message>
+    </context>
+    <context>
         <name>DueDialog</name>
         <message>
             <source>No time</source>
@@ -2342,6 +2361,65 @@
         <message>
             <source>Close</source>
             <translation>மூடு</translation>
+        </message>
+    </context>
+    <context>
+        <name>FirstAccount</name>
+        <message>
+            <source>Sign in with Google in your browser</source>
+            <translation>உங்கள் உலாவியில் Google மூலம் உள்நுழையவும்</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft in your browser</source>
+            <translation>உங்கள் உலாவியில் Microsoft மூலம் உள்நுழையவும்</translation>
+        </message>
+        <message>
+            <source>%1 needs an app password</source>
+            <translation>%1-க்கு பயன்பாட்டுக் கடவுச்சொல் தேவை</translation>
+        </message>
+        <message>
+            <source>And your password?</source>
+            <translation>உங்கள் கடவுச்சொல்?</translation>
+        </message>
+        <message>
+            <source>What's your email address?</source>
+            <translation>உங்கள் மின்னஞ்சல் முகவரி என்ன?</translation>
+        </message>
+        <message>
+            <source>Your calendar and contacts come with it.</source>
+            <translation>உங்கள் நாட்காட்டியும் தொடர்புகளும் அதனுடன் வரும்.</translation>
+        </message>
+        <message>
+            <source>Email address</source>
+            <translation>மின்னஞ்சல் முகவரி</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>கடவுச்சொல்</translation>
+        </message>
+        <message>
+            <source>App password</source>
+            <translation>பயன்பாட்டுக் கடவுச்சொல்</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>சரிபார்க்கிறது</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>உள்நுழை</translation>
+        </message>
+        <message>
+            <source>Sign in with Google</source>
+            <translation>Google மூலம் உள்நுழை</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft</source>
+            <translation>Microsoft மூலம் உள்நுழை</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>தொடர்</translation>
         </message>
     </context>
     <context>
@@ -3570,14 +3648,6 @@
         <message>
             <source>Saved in the Outbox. It goes when you're back online.</source>
             <translation>வெளிச்செல்லும் பெட்டியில் சேமிக்கப்பட்டது. நீங்கள் மீண்டும் ஆன்லைனில் வந்ததும் அது செல்லும்.</translation>
-        </message>
-        <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>உங்கள் அஞ்சலை Wild OS க்குக் கொண்டுவரவும்</translation>
-        </message>
-        <message>
-            <source>Add an account</source>
-            <translation>ஒரு கணக்கைச் சேர்</translation>
         </message>
         <message>
             <source>Mark as read</source>
@@ -5497,14 +5567,6 @@ was read on %4.</source>
     </context>
     <context>
         <name>ReadingPane</name>
-        <message>
-            <source>Select a message to read</source>
-            <translation>படிக்க ஒரு செய்தியைத் தேர்ந்தெடுக்கவும்</translation>
-        </message>
-        <message>
-            <source>Nothing is selected</source>
-            <translation>எதுவும் தேர்ந்தெடுக்கப்படவில்லை</translation>
-        </message>
         <message>
             <source>This message couldn't be opened</source>
             <translation>இந்தச் செய்தியைத் திறக்க முடியவில்லை</translation>

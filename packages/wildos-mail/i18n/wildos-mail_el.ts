@@ -1852,6 +1852,25 @@
         </message>
     </context>
     <context>
+        <name>DayBlock</name>
+        <message>
+            <source>All day</source>
+            <translation>Όλη την ημέρα</translation>
+        </message>
+        <message>
+            <source>Tomorrow</source>
+            <translation>Αύριο</translation>
+        </message>
+        <message>
+            <source>Tomorrow, %1</source>
+            <translation>Αύριο, %1</translation>
+        </message>
+        <message>
+            <source>Due today</source>
+            <translation>Προθεσμία σήμερα</translation>
+        </message>
+    </context>
+    <context>
         <name>DueDialog</name>
         <message>
             <source>No time</source>
@@ -2342,6 +2361,65 @@
         <message>
             <source>Close</source>
             <translation>Κλείσιμο</translation>
+        </message>
+    </context>
+    <context>
+        <name>FirstAccount</name>
+        <message>
+            <source>Sign in with Google in your browser</source>
+            <translation>Συνδεθείτε με Google στο πρόγραμμα περιήγησης</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft in your browser</source>
+            <translation>Συνδεθείτε με Microsoft στο πρόγραμμα περιήγησης</translation>
+        </message>
+        <message>
+            <source>%1 needs an app password</source>
+            <translation>Το %1 χρειάζεται κωδικό πρόσβασης εφαρμογής</translation>
+        </message>
+        <message>
+            <source>And your password?</source>
+            <translation>Και ο κωδικός πρόσβασής σας;</translation>
+        </message>
+        <message>
+            <source>What's your email address?</source>
+            <translation>Ποια είναι η διεύθυνση email σας;</translation>
+        </message>
+        <message>
+            <source>Your calendar and contacts come with it.</source>
+            <translation>Το ημερολόγιο και οι επαφές σας έρχονται μαζί.</translation>
+        </message>
+        <message>
+            <source>Email address</source>
+            <translation>Διεύθυνση email</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Κωδικός πρόσβασης</translation>
+        </message>
+        <message>
+            <source>App password</source>
+            <translation>Κωδικός πρόσβασης εφαρμογής</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Έλεγχος</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>Είσοδος</translation>
+        </message>
+        <message>
+            <source>Sign in with Google</source>
+            <translation>Είσοδος με Google</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft</source>
+            <translation>Είσοδος με Microsoft</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Συνέχεια</translation>
         </message>
     </context>
     <context>
@@ -3570,14 +3648,6 @@
         <message>
             <source>Saved in the Outbox. It goes when you're back online.</source>
             <translation>Αποθηκεύτηκε στα Εξερχόμενα. Θα σταλεί όταν επανασυνδεθείτε.</translation>
-        </message>
-        <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>Φέρτε την αλληλογραφία σας στο Wild OS</translation>
-        </message>
-        <message>
-            <source>Add an account</source>
-            <translation>Προσθήκη λογαριασμού</translation>
         </message>
         <message>
             <source>Mark as read</source>
@@ -5497,14 +5567,6 @@ was read on %4.</source>
     </context>
     <context>
         <name>ReadingPane</name>
-        <message>
-            <source>Select a message to read</source>
-            <translation>Επιλέξτε ένα μήνυμα για ανάγνωση</translation>
-        </message>
-        <message>
-            <source>Nothing is selected</source>
-            <translation>Δεν έχει επιλεγεί τίποτα</translation>
-        </message>
         <message>
             <source>This message couldn't be opened</source>
             <translation>Δεν ήταν δυνατό το άνοιγμα αυτού του μηνύματος</translation>

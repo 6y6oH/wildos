@@ -1852,6 +1852,25 @@
         </message>
     </context>
     <context>
+        <name>DayBlock</name>
+        <message>
+            <source>All day</source>
+            <translation>طوال اليوم</translation>
+        </message>
+        <message>
+            <source>Tomorrow</source>
+            <translation>غدًا</translation>
+        </message>
+        <message>
+            <source>Tomorrow, %1</source>
+            <translation>غدًا، %1</translation>
+        </message>
+        <message>
+            <source>Due today</source>
+            <translation>مستحقة اليوم</translation>
+        </message>
+    </context>
+    <context>
         <name>DueDialog</name>
         <message>
             <source>No time</source>
@@ -2346,6 +2365,65 @@
         <message>
             <source>Close</source>
             <translation>إغلاق</translation>
+        </message>
+    </context>
+    <context>
+        <name>FirstAccount</name>
+        <message>
+            <source>Sign in with Google in your browser</source>
+            <translation>سجّل الدخول باستخدام Google في متصفحك</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft in your browser</source>
+            <translation>سجّل الدخول باستخدام Microsoft في متصفحك</translation>
+        </message>
+        <message>
+            <source>%1 needs an app password</source>
+            <translation>يحتاج %1 إلى كلمة مرور تطبيق</translation>
+        </message>
+        <message>
+            <source>And your password?</source>
+            <translation>وما كلمة مرورك؟</translation>
+        </message>
+        <message>
+            <source>What's your email address?</source>
+            <translation>ما عنوان بريدك الإلكتروني؟</translation>
+        </message>
+        <message>
+            <source>Your calendar and contacts come with it.</source>
+            <translation>يأتي معه التقويم وجهات الاتصال.</translation>
+        </message>
+        <message>
+            <source>Email address</source>
+            <translation>عنوان البريد الإلكتروني</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>كلمة المرور</translation>
+        </message>
+        <message>
+            <source>App password</source>
+            <translation>كلمة مرور التطبيق</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>جارٍ الفحص</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>تسجيل الدخول</translation>
+        </message>
+        <message>
+            <source>Sign in with Google</source>
+            <translation>تسجيل الدخول باستخدام Google</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft</source>
+            <translation>تسجيل الدخول باستخدام Microsoft</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>متابعة</translation>
         </message>
     </context>
     <context>
@@ -3586,14 +3664,6 @@
         <message>
             <source>Saved in the Outbox. It goes when you're back online.</source>
             <translation>تم الحفظ في البريد الصادر. ستُرسل عند عودتك إلى الاتصال.</translation>
-        </message>
-        <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>انقل بريدك إلى Wild OS</translation>
-        </message>
-        <message>
-            <source>Add an account</source>
-            <translation>إضافة حساب</translation>
         </message>
         <message>
             <source>Mark as read</source>
@@ -5529,14 +5599,6 @@ was read on %4.</source>
     </context>
     <context>
         <name>ReadingPane</name>
-        <message>
-            <source>Select a message to read</source>
-            <translation>حدد رسالة لقراءتها</translation>
-        </message>
-        <message>
-            <source>Nothing is selected</source>
-            <translation>لم يتم تحديد شيء</translation>
-        </message>
         <message>
             <source>This message couldn't be opened</source>
             <translation>تعذر فتح هذه الرسالة</translation>

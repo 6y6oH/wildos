@@ -1852,6 +1852,25 @@
         </message>
     </context>
     <context>
+        <name>DayBlock</name>
+        <message>
+            <source>All day</source>
+            <translation>Sepanjang hari</translation>
+        </message>
+        <message>
+            <source>Tomorrow</source>
+            <translation>Esok</translation>
+        </message>
+        <message>
+            <source>Tomorrow, %1</source>
+            <translation>Esok, %1</translation>
+        </message>
+        <message>
+            <source>Due today</source>
+            <translation>Perlu siap hari ini</translation>
+        </message>
+    </context>
+    <context>
         <name>DueDialog</name>
         <message>
             <source>No time</source>
@@ -2341,6 +2360,65 @@
         <message>
             <source>Close</source>
             <translation>Tutup</translation>
+        </message>
+    </context>
+    <context>
+        <name>FirstAccount</name>
+        <message>
+            <source>Sign in with Google in your browser</source>
+            <translation>Daftar masuk dengan Google dalam pelayar anda</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft in your browser</source>
+            <translation>Daftar masuk dengan Microsoft dalam pelayar anda</translation>
+        </message>
+        <message>
+            <source>%1 needs an app password</source>
+            <translation>%1 memerlukan kata laluan apl</translation>
+        </message>
+        <message>
+            <source>And your password?</source>
+            <translation>Dan kata laluan anda?</translation>
+        </message>
+        <message>
+            <source>What's your email address?</source>
+            <translation>Apakah alamat e-mel anda?</translation>
+        </message>
+        <message>
+            <source>Your calendar and contacts come with it.</source>
+            <translation>Kalendar dan kenalan anda disertakan sekali.</translation>
+        </message>
+        <message>
+            <source>Email address</source>
+            <translation>Alamat e-mel</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Kata laluan</translation>
+        </message>
+        <message>
+            <source>App password</source>
+            <translation>Kata laluan apl</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Menyemak</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>Daftar masuk</translation>
+        </message>
+        <message>
+            <source>Sign in with Google</source>
+            <translation>Daftar masuk dengan Google</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft</source>
+            <translation>Daftar masuk dengan Microsoft</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Teruskan</translation>
         </message>
     </context>
     <context>
@@ -3566,14 +3644,6 @@
         <message>
             <source>Saved in the Outbox. It goes when you're back online.</source>
             <translation>Disimpan dalam Peti Keluar. Ia dihantar apabila anda kembali dalam talian.</translation>
-        </message>
-        <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>Bawa mel anda ke Wild OS</translation>
-        </message>
-        <message>
-            <source>Add an account</source>
-            <translation>Tambah akaun</translation>
         </message>
         <message>
             <source>Mark as read</source>
@@ -5489,14 +5559,6 @@ telah dibaca pada %4.</translation>
     </context>
     <context>
         <name>ReadingPane</name>
-        <message>
-            <source>Select a message to read</source>
-            <translation>Pilih mesej untuk dibaca</translation>
-        </message>
-        <message>
-            <source>Nothing is selected</source>
-            <translation>Tiada apa-apa dipilih</translation>
-        </message>
         <message>
             <source>This message couldn't be opened</source>
             <translation>Mesej ini tidak dapat dibuka</translation>

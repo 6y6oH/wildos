@@ -1852,6 +1852,25 @@
         </message>
     </context>
     <context>
+        <name>DayBlock</name>
+        <message>
+            <source>All day</source>
+            <translation>Tutto il giorno</translation>
+        </message>
+        <message>
+            <source>Tomorrow</source>
+            <translation>Domani</translation>
+        </message>
+        <message>
+            <source>Tomorrow, %1</source>
+            <translation>Domani, %1</translation>
+        </message>
+        <message>
+            <source>Due today</source>
+            <translation>Scade oggi</translation>
+        </message>
+    </context>
+    <context>
         <name>DueDialog</name>
         <message>
             <source>No time</source>
@@ -2342,6 +2361,65 @@
         <message>
             <source>Close</source>
             <translation>Chiudi</translation>
+        </message>
+    </context>
+    <context>
+        <name>FirstAccount</name>
+        <message>
+            <source>Sign in with Google in your browser</source>
+            <translation>Accedi con Google nel browser</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft in your browser</source>
+            <translation>Accedi con Microsoft nel browser</translation>
+        </message>
+        <message>
+            <source>%1 needs an app password</source>
+            <translation>%1 richiede una password per l'app</translation>
+        </message>
+        <message>
+            <source>And your password?</source>
+            <translation>E la tua password?</translation>
+        </message>
+        <message>
+            <source>What's your email address?</source>
+            <translation>Qual è il tuo indirizzo email?</translation>
+        </message>
+        <message>
+            <source>Your calendar and contacts come with it.</source>
+            <translation>Calendario e contatti arrivano insieme.</translation>
+        </message>
+        <message>
+            <source>Email address</source>
+            <translation>Indirizzo e-mail</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Password</translation>
+        </message>
+        <message>
+            <source>App password</source>
+            <translation>Password per le app</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Controllo in corso</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>Accedi</translation>
+        </message>
+        <message>
+            <source>Sign in with Google</source>
+            <translation>Accedi con Google</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft</source>
+            <translation>Accedi con Microsoft</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Continua</translation>
         </message>
     </context>
     <context>
@@ -3570,14 +3648,6 @@
         <message>
             <source>Saved in the Outbox. It goes when you're back online.</source>
             <translation>Salvato in Posta in uscita. Verrà inviato quando sarai di nuovo online.</translation>
-        </message>
-        <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>Porta la tua posta in Wild OS</translation>
-        </message>
-        <message>
-            <source>Add an account</source>
-            <translation>Aggiungi un account</translation>
         </message>
         <message>
             <source>Mark as read</source>
@@ -5497,14 +5567,6 @@ Inviato: %3
     </context>
     <context>
         <name>ReadingPane</name>
-        <message>
-            <source>Select a message to read</source>
-            <translation>Seleziona un messaggio da leggere</translation>
-        </message>
-        <message>
-            <source>Nothing is selected</source>
-            <translation>Nessuna selezione</translation>
-        </message>
         <message>
             <source>This message couldn't be opened</source>
             <translation>Impossibile aprire questo messaggio</translation>

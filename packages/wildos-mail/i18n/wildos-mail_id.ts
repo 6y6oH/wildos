@@ -1852,6 +1852,25 @@
         </message>
     </context>
     <context>
+        <name>DayBlock</name>
+        <message>
+            <source>All day</source>
+            <translation>Sepanjang hari</translation>
+        </message>
+        <message>
+            <source>Tomorrow</source>
+            <translation>Besok</translation>
+        </message>
+        <message>
+            <source>Tomorrow, %1</source>
+            <translation>Besok, %1</translation>
+        </message>
+        <message>
+            <source>Due today</source>
+            <translation>Jatuh tempo hari ini</translation>
+        </message>
+    </context>
+    <context>
         <name>DueDialog</name>
         <message>
             <source>No time</source>
@@ -2341,6 +2360,65 @@
         <message>
             <source>Close</source>
             <translation>Tutup</translation>
+        </message>
+    </context>
+    <context>
+        <name>FirstAccount</name>
+        <message>
+            <source>Sign in with Google in your browser</source>
+            <translation>Masuk dengan Google di browser</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft in your browser</source>
+            <translation>Masuk dengan Microsoft di browser</translation>
+        </message>
+        <message>
+            <source>%1 needs an app password</source>
+            <translation>%1 memerlukan kata sandi aplikasi</translation>
+        </message>
+        <message>
+            <source>And your password?</source>
+            <translation>Dan kata sandi Anda?</translation>
+        </message>
+        <message>
+            <source>What's your email address?</source>
+            <translation>Apa alamat email Anda?</translation>
+        </message>
+        <message>
+            <source>Your calendar and contacts come with it.</source>
+            <translation>Kalender dan kontak Anda ikut serta.</translation>
+        </message>
+        <message>
+            <source>Email address</source>
+            <translation>Alamat email</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Kata sandi</translation>
+        </message>
+        <message>
+            <source>App password</source>
+            <translation>Kata sandi aplikasi</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Memeriksa</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>Masuk</translation>
+        </message>
+        <message>
+            <source>Sign in with Google</source>
+            <translation>Masuk dengan Google</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft</source>
+            <translation>Masuk dengan Microsoft</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Lanjutkan</translation>
         </message>
     </context>
     <context>
@@ -3566,14 +3644,6 @@
         <message>
             <source>Saved in the Outbox. It goes when you're back online.</source>
             <translation>Disimpan di Kotak Keluar. Pesan terkirim saat Anda online kembali.</translation>
-        </message>
-        <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>Bawa surat Anda ke Wild OS</translation>
-        </message>
-        <message>
-            <source>Add an account</source>
-            <translation>Tambahkan akun</translation>
         </message>
         <message>
             <source>Mark as read</source>
@@ -5489,14 +5559,6 @@ telah dibaca pada %4.</translation>
     </context>
     <context>
         <name>ReadingPane</name>
-        <message>
-            <source>Select a message to read</source>
-            <translation>Pilih pesan untuk dibaca</translation>
-        </message>
-        <message>
-            <source>Nothing is selected</source>
-            <translation>Tidak ada yang dipilih</translation>
-        </message>
         <message>
             <source>This message couldn't be opened</source>
             <translation>Pesan ini tidak dapat dibuka</translation>

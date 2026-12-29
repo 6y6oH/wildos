@@ -1852,6 +1852,25 @@
         </message>
     </context>
     <context>
+        <name>DayBlock</name>
+        <message>
+            <source>All day</source>
+            <translation>종일</translation>
+        </message>
+        <message>
+            <source>Tomorrow</source>
+            <translation>내일</translation>
+        </message>
+        <message>
+            <source>Tomorrow, %1</source>
+            <translation>내일 %1</translation>
+        </message>
+        <message>
+            <source>Due today</source>
+            <translation>오늘 기한</translation>
+        </message>
+    </context>
+    <context>
         <name>DueDialog</name>
         <message>
             <source>No time</source>
@@ -2341,6 +2360,65 @@
         <message>
             <source>Close</source>
             <translation>닫기</translation>
+        </message>
+    </context>
+    <context>
+        <name>FirstAccount</name>
+        <message>
+            <source>Sign in with Google in your browser</source>
+            <translation>브라우저에서 Google로 로그인</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft in your browser</source>
+            <translation>브라우저에서 Microsoft로 로그인</translation>
+        </message>
+        <message>
+            <source>%1 needs an app password</source>
+            <translation>%1에는 앱 암호가 필요합니다</translation>
+        </message>
+        <message>
+            <source>And your password?</source>
+            <translation>암호를 입력하세요</translation>
+        </message>
+        <message>
+            <source>What's your email address?</source>
+            <translation>이메일 주소가 무엇인가요?</translation>
+        </message>
+        <message>
+            <source>Your calendar and contacts come with it.</source>
+            <translation>캘린더와 연락처도 함께 설정됩니다.</translation>
+        </message>
+        <message>
+            <source>Email address</source>
+            <translation>메일 주소</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>암호</translation>
+        </message>
+        <message>
+            <source>App password</source>
+            <translation>앱 암호</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>확인 중</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>로그인</translation>
+        </message>
+        <message>
+            <source>Sign in with Google</source>
+            <translation>Google로 로그인</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft</source>
+            <translation>Microsoft로 로그인</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>계속</translation>
         </message>
     </context>
     <context>
@@ -3566,14 +3644,6 @@
         <message>
             <source>Saved in the Outbox. It goes when you're back online.</source>
             <translation>보낼 편지함에 저장되었습니다. 다시 온라인이 되면 전송됩니다.</translation>
-        </message>
-        <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>메일을 Wild OS로 가져오세요</translation>
-        </message>
-        <message>
-            <source>Add an account</source>
-            <translation>계정 추가</translation>
         </message>
         <message>
             <source>Mark as read</source>
@@ -5489,14 +5559,6 @@ was read on %4.</source>
     </context>
     <context>
         <name>ReadingPane</name>
-        <message>
-            <source>Select a message to read</source>
-            <translation>읽을 메시지를 선택하세요</translation>
-        </message>
-        <message>
-            <source>Nothing is selected</source>
-            <translation>선택한 항목 없음</translation>
-        </message>
         <message>
             <source>This message couldn't be opened</source>
             <translation>이 메시지를 열 수 없었습니다</translation>

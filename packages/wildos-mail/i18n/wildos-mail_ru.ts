@@ -1852,6 +1852,25 @@
         </message>
     </context>
     <context>
+        <name>DayBlock</name>
+        <message>
+            <source>All day</source>
+            <translation>Весь день</translation>
+        </message>
+        <message>
+            <source>Tomorrow</source>
+            <translation>Завтра</translation>
+        </message>
+        <message>
+            <source>Tomorrow, %1</source>
+            <translation>Завтра, %1</translation>
+        </message>
+        <message>
+            <source>Due today</source>
+            <translation>Срок сегодня</translation>
+        </message>
+    </context>
+    <context>
         <name>DueDialog</name>
         <message>
             <source>No time</source>
@@ -2343,6 +2362,65 @@
         <message>
             <source>Close</source>
             <translation>Закрыть</translation>
+        </message>
+    </context>
+    <context>
+        <name>FirstAccount</name>
+        <message>
+            <source>Sign in with Google in your browser</source>
+            <translation>Войдите через Google в браузере</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft in your browser</source>
+            <translation>Войдите через Microsoft в браузере</translation>
+        </message>
+        <message>
+            <source>%1 needs an app password</source>
+            <translation>Для %1 нужен пароль приложения</translation>
+        </message>
+        <message>
+            <source>And your password?</source>
+            <translation>А ваш пароль?</translation>
+        </message>
+        <message>
+            <source>What's your email address?</source>
+            <translation>Какой у вас адрес электронной почты?</translation>
+        </message>
+        <message>
+            <source>Your calendar and contacts come with it.</source>
+            <translation>Календарь и контакты добавятся вместе с ним.</translation>
+        </message>
+        <message>
+            <source>Email address</source>
+            <translation>Адрес электронной почты</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Пароль</translation>
+        </message>
+        <message>
+            <source>App password</source>
+            <translation>Пароль приложения</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Проверка</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>Вход</translation>
+        </message>
+        <message>
+            <source>Sign in with Google</source>
+            <translation>Войти через Google</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft</source>
+            <translation>Войти через Microsoft</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Продолжить</translation>
         </message>
     </context>
     <context>
@@ -3574,14 +3652,6 @@
         <message>
             <source>Saved in the Outbox. It goes when you're back online.</source>
             <translation>Сохранено в «Исходящих». Оно уйдёт, когда вы снова будете в сети.</translation>
-        </message>
-        <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>Перенесите свою почту в Wild OS</translation>
-        </message>
-        <message>
-            <source>Add an account</source>
-            <translation>Добавить учётную запись</translation>
         </message>
         <message>
             <source>Mark as read</source>
@@ -5505,14 +5575,6 @@ was read on %4.</source>
     </context>
     <context>
         <name>ReadingPane</name>
-        <message>
-            <source>Select a message to read</source>
-            <translation>Выберите сообщение для чтения</translation>
-        </message>
-        <message>
-            <source>Nothing is selected</source>
-            <translation>Ничего не выбрано</translation>
-        </message>
         <message>
             <source>This message couldn't be opened</source>
             <translation>Не удалось открыть это сообщение</translation>

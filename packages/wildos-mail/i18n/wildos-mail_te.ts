@@ -1852,6 +1852,25 @@
         </message>
     </context>
     <context>
+        <name>DayBlock</name>
+        <message>
+            <source>All day</source>
+            <translation>రోజంతా</translation>
+        </message>
+        <message>
+            <source>Tomorrow</source>
+            <translation>రేపు</translation>
+        </message>
+        <message>
+            <source>Tomorrow, %1</source>
+            <translation>రేపు, %1</translation>
+        </message>
+        <message>
+            <source>Due today</source>
+            <translation>ఈ రోజు గడువు</translation>
+        </message>
+    </context>
+    <context>
         <name>DueDialog</name>
         <message>
             <source>No time</source>
@@ -2342,6 +2361,65 @@
         <message>
             <source>Close</source>
             <translation>మూసివేయి</translation>
+        </message>
+    </context>
+    <context>
+        <name>FirstAccount</name>
+        <message>
+            <source>Sign in with Google in your browser</source>
+            <translation>మీ బ్రౌజర్‌లో Googleతో సైన్ ఇన్ చేయండి</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft in your browser</source>
+            <translation>మీ బ్రౌజర్‌లో Microsoftతో సైన్ ఇన్ చేయండి</translation>
+        </message>
+        <message>
+            <source>%1 needs an app password</source>
+            <translation>%1కు యాప్ పాస్‌వర్డ్ కావాలి</translation>
+        </message>
+        <message>
+            <source>And your password?</source>
+            <translation>మరి మీ పాస్‌వర్డ్?</translation>
+        </message>
+        <message>
+            <source>What's your email address?</source>
+            <translation>మీ ఇమెయిల్ చిరునామా ఏమిటి?</translation>
+        </message>
+        <message>
+            <source>Your calendar and contacts come with it.</source>
+            <translation>మీ క్యాలెండర్, పరిచయాలు దానితో పాటు వస్తాయి.</translation>
+        </message>
+        <message>
+            <source>Email address</source>
+            <translation>ఇమెయిల్ చిరునామా</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>పాస్‌వర్డ్</translation>
+        </message>
+        <message>
+            <source>App password</source>
+            <translation>యాప్ పాస్‌వర్డ్</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>తనిఖీ చేస్తోంది</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>సైన్ ఇన్</translation>
+        </message>
+        <message>
+            <source>Sign in with Google</source>
+            <translation>Googleతో సైన్ ఇన్ చేయి</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft</source>
+            <translation>Microsoftతో సైన్ ఇన్ చేయి</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>కొనసాగించు</translation>
         </message>
     </context>
     <context>
@@ -3570,14 +3648,6 @@
         <message>
             <source>Saved in the Outbox. It goes when you're back online.</source>
             <translation>అవుట్‌బాక్స్‌లో సేవ్ చేయబడింది. మీరు తిరిగి ఆన్‌లైన్‌లోకి వచ్చినప్పుడు వెళ్తుంది.</translation>
-        </message>
-        <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>మీ మెయిల్‌ను Wild OSకి తీసుకురండి</translation>
-        </message>
-        <message>
-            <source>Add an account</source>
-            <translation>ఖాతాను జోడించు</translation>
         </message>
         <message>
             <source>Mark as read</source>
@@ -5497,14 +5567,6 @@ was read on %4.</source>
     </context>
     <context>
         <name>ReadingPane</name>
-        <message>
-            <source>Select a message to read</source>
-            <translation>చదవడానికి ఒక సందేశాన్ని ఎంచుకోండి</translation>
-        </message>
-        <message>
-            <source>Nothing is selected</source>
-            <translation>ఏదీ ఎంచుకోలేదు</translation>
-        </message>
         <message>
             <source>This message couldn't be opened</source>
             <translation>ఈ సందేశాన్ని తెరవడం సాధ్యం కాలేదు</translation>

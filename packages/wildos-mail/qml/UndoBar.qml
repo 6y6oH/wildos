@@ -5,8 +5,8 @@ import WildOS.UI as UI
 
 // The bar after deleting, archiving or moving (MailMsDelete.dc): what
 // happened, Undo, and the Ctrl Z that does the same. It rises from the
-// bottom in 160 ms, stays six seconds (longer while the pointer is on it)
-// and fades in 120 ms (MailMsMotion.dc). Deleting never asks first.
+// bottom, stays six seconds (longer while the pointer is on it) and drops
+// away again. Deleting never asks first.
 Rectangle {
     id: bar
 
@@ -26,16 +26,15 @@ Rectangle {
     // Drawn with its shadow below, so it floats over the list as Windows
     // toasts do rather than looking pasted on.
     color: "transparent"
-    opacity: shown ? 1 : 0
+    opacity: UI.Style.clamp01(rise.value * 2)
     visible: opacity > 0
-    Behavior on opacity {
-        NumberAnimation {
-            duration: bar.shown ? UI.Style.motionNormal : UI.Style.motionFast
-            easing: bar.shown ? UI.Style.easeOut : ({ type: UI.Style.easeExit })
-        }
+    UI.Spring {
+        id: rise
+        motion: bar.shown ? UI.Style.springBar : UI.Style.springOpen
+        to: bar.shown ? 1 : 0
     }
     transform: Translate {
-        y: UI.Style.reducedMotion ? 0 : (1 - bar.opacity) * 12
+        y: (1 - rise.value) * 64
     }
     UI.BoxShadow {
         anchors.fill: parent

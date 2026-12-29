@@ -1852,6 +1852,25 @@
         </message>
     </context>
     <context>
+        <name>DayBlock</name>
+        <message>
+            <source>All day</source>
+            <translation>Visu dienu</translation>
+        </message>
+        <message>
+            <source>Tomorrow</source>
+            <translation>Rīt</translation>
+        </message>
+        <message>
+            <source>Tomorrow, %1</source>
+            <translation>Rīt, %1</translation>
+        </message>
+        <message>
+            <source>Due today</source>
+            <translation>Jāizpilda šodien</translation>
+        </message>
+    </context>
+    <context>
         <name>DueDialog</name>
         <message>
             <source>No time</source>
@@ -2343,6 +2362,65 @@
         <message>
             <source>Close</source>
             <translation>Aizvērt</translation>
+        </message>
+    </context>
+    <context>
+        <name>FirstAccount</name>
+        <message>
+            <source>Sign in with Google in your browser</source>
+            <translation>Pierakstieties ar Google pārlūkprogrammā</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft in your browser</source>
+            <translation>Pierakstieties ar Microsoft pārlūkprogrammā</translation>
+        </message>
+        <message>
+            <source>%1 needs an app password</source>
+            <translation>%1 vajadzīga lietotnes parole</translation>
+        </message>
+        <message>
+            <source>And your password?</source>
+            <translation>Un jūsu parole?</translation>
+        </message>
+        <message>
+            <source>What's your email address?</source>
+            <translation>Kāda ir jūsu e-pasta adrese?</translation>
+        </message>
+        <message>
+            <source>Your calendar and contacts come with it.</source>
+            <translation>Kalendārs un kontaktpersonas nāk līdzi.</translation>
+        </message>
+        <message>
+            <source>Email address</source>
+            <translation>E-pasta adrese</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Parole</translation>
+        </message>
+        <message>
+            <source>App password</source>
+            <translation>Lietotnes parole</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Notiek pārbaude</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>Pierakstīties</translation>
+        </message>
+        <message>
+            <source>Sign in with Google</source>
+            <translation>Pierakstīties ar Google</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft</source>
+            <translation>Pierakstīties ar Microsoft</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Turpināt</translation>
         </message>
     </context>
     <context>
@@ -3574,14 +3652,6 @@
         <message>
             <source>Saved in the Outbox. It goes when you're back online.</source>
             <translation>Saglabāts Izsūtnē. Tas tiks nosūtīts, kad atkal būsi tiešsaistē.</translation>
-        </message>
-        <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>Atnes savu pastu uz Wild OS</translation>
-        </message>
-        <message>
-            <source>Add an account</source>
-            <translation>Pievienot kontu</translation>
         </message>
         <message>
             <source>Mark as read</source>
@@ -5505,14 +5575,6 @@ tika izlasīts %4.</translation>
     </context>
     <context>
         <name>ReadingPane</name>
-        <message>
-            <source>Select a message to read</source>
-            <translation>Izvēlieties ziņu, ko lasīt</translation>
-        </message>
-        <message>
-            <source>Nothing is selected</source>
-            <translation>Nekas nav atlasīts</translation>
-        </message>
         <message>
             <source>This message couldn't be opened</source>
             <translation>Šo ziņu nevarēja atvērt</translation>

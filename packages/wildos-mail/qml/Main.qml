@@ -1065,6 +1065,7 @@ UI.AppWindow {
             }
 
             ColumnLayout {
+                id: mailSection
                 visible: window.section === "mail"
                 Layout.fillWidth: true
                 Layout.fillHeight: true
@@ -1078,6 +1079,10 @@ UI.AppWindow {
                     Layout.leftMargin: 16
                     Layout.rightMargin: 12
                     spacing: 2
+                    opacity: UI.Style.clamp01(ribbonIn.value)
+                    transform: Translate {
+                        y: (1 - ribbonIn.value) * -22
+                    }
                     // Nothing on the ribbon works without an account.
                     visible: !window.showSettings && MailEngine.hasAccounts
 
@@ -1465,6 +1470,10 @@ UI.AppWindow {
                         Layout.fillHeight: true
                         visible: MailEngine.hasAccounts && !window.showSettings && (!window.narrow || window.foldersOpen)
                         z: 2
+                        opacity: UI.Style.clamp01(foldersIn.value)
+                        transform: Translate {
+                            x: (1 - foldersIn.value) * -40
+                        }
 
                         // Not at the window's corner, so square at the foot.
                         NavSheet {
@@ -1541,6 +1550,10 @@ UI.AppWindow {
                             // At the bottom the list keeps two fifths of the height.
                             Layout.preferredHeight: mailArea.stacked ? mailArea.height * 0.4 : -1
                             Layout.fillHeight: !mailArea.stacked
+                            opacity: UI.Style.clamp01(listIn.value)
+                            transform: Translate {
+                                x: (1 - listIn.value) * -70
+                            }
                             visible: MailEngine.hasAccounts && !window.showSettings
                                 && (mailArea.single ? !window.readingOpen && !window.composeShown
                                     : !(prefs.readingPane === "off" && MailEngine.selected && !window.composing))
@@ -1549,6 +1562,8 @@ UI.AppWindow {
                                 id: messageList
                                 anchors.fill: parent
                                 keysEnabled: !window.composing
+                                pictured: readingPane.pictured
+                                settled: readingPane.settled
                                 onPageReading: function (forward) {
                                     readingPane.scrollPage(forward);
                                 }
@@ -1581,6 +1596,7 @@ UI.AppWindow {
 
                         ReadingPane {
                             id: readingPane
+                            caughtUp: messageList.caughtUp && !window.composeShown
                             Layout.fillWidth: true
                             Layout.fillHeight: true
                             visible: MailEngine.hasAccounts && !(window.composeShown && !window.inlineReply) && !window.showSettings
@@ -1724,7 +1740,14 @@ UI.AppWindow {
                         readingPane: prefs.readingPane
                         onReadingPaneChanged: prefs.readingPane = readingPane
                         onCloseRequested: window.showSettings = false
-                        onAddAccount: addAccount.open()
+                        onAddAccount: {
+                            // Mail's own page asks for the first one.
+                            if (MailEngine.hasAccounts) {
+                                addAccount.open();
+                            } else {
+                                window.showSettings = false;
+                            }
+                        }
                         onSignIn: function (accountId) {
                             signInDialog.ask(accountId);
                         }
@@ -1733,38 +1756,11 @@ UI.AppWindow {
                         }
                     }
 
-                    // No account yet.
+                    // No account yet: addAccount fills the page, over this.
                     Item {
                         Layout.fillWidth: true
                         Layout.fillHeight: true
                         visible: !MailEngine.hasAccounts && !window.showSettings
-
-                    ColumnLayout {
-                        anchors.centerIn: parent
-                        width: Math.min(460, parent.width - 48)
-                        spacing: 12
-                        MailIcon {
-                            Layout.alignment: Qt.AlignHCenter
-                            name: "mail"
-                            size: 56
-                            strokeWidth: 1.2
-                            color: UI.Style.iconMuted
-                        }
-                        UI.Label {
-                            Layout.alignment: Qt.AlignHCenter
-                            text: qsTr("Bring your mail to Wild OS")
-                            size: 22
-                            font.weight: UI.Style.weightSemiBold
-                        }
-                        UI.Button {
-                            Layout.alignment: Qt.AlignHCenter
-                            Layout.topMargin: 8
-                            kind: "primary"
-                            size: "large"
-                            text: qsTr("Add an account")
-                            onClicked: addAccount.open()
-                        }
-                    }
                     }
                 }
             }
@@ -1773,6 +1769,63 @@ UI.AppWindow {
 
     AddAccount {
         id: addAccount
+        area: mailSection
+        areaShown: window.section === "mail" && !window.showSettings
+        corner: window.maximised ? 0 : UI.Style.windowRadius
+        home: () => {
+            if (!readingPane.visible) {
+                return Qt.rect(0, 0, 0, 0);
+            }
+            const at = readingPane.mapToItem(addAccount, 0, 0);
+            return Qt.rect(at.x, at.y, readingPane.width, readingPane.height);
+        }
+        onWelcomed: messageList.takeFocus()
+    }
+    // The first account: its picture draws back into the reading pane and
+    // the panes come in round it, one after another.
+    UI.Spring {
+        id: foldersIn
+        motion: UI.Style.springPane
+        to: 1
+    }
+    UI.Spring {
+        id: listIn
+        motion: UI.Style.springPane
+        to: 1
+    }
+    UI.Spring {
+        id: ribbonIn
+        motion: UI.Style.springPane
+        to: 1
+    }
+    SequentialAnimation {
+        id: panesIn
+        PauseAnimation { duration: 120 }
+        ScriptAction { script: foldersIn.to = 1 }
+        PauseAnimation { duration: 50 }
+        ScriptAction { script: listIn.to = 1 }
+        PauseAnimation { duration: 50 }
+        ScriptAction { script: ribbonIn.to = 1 }
+    }
+    function welcomeAccount() {
+        addAccount.leave();
+        messageList.welcomeMail();
+        if (UI.Style.reducedMotion) {
+            return;
+        }
+        for (const pane of [foldersIn, listIn, ribbonIn]) {
+            pane.jump(0);
+        }
+        panesIn.restart();
+        readingPane.arrive(260);
+    }
+    readonly property bool hasAccounts: MailEngine.hasAccounts
+    onHasAccountsChanged: {
+        if (hasAccounts && addAccount.first && addAccount.opened) {
+            welcomeAccount();
+        } else if (!hasAccounts) {
+            addAccount.welcome();
+        }
     }
 
     EditAccount {
@@ -2445,6 +2498,8 @@ UI.AppWindow {
         showSection(prefs.section);
         if (MailEngine.hasAccounts) {
             MailEngine.openLastFolder();
+        } else {
+            addAccount.welcome();
         }
     }
 }

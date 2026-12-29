@@ -1852,6 +1852,25 @@
         </message>
     </context>
     <context>
+        <name>DayBlock</name>
+        <message>
+            <source>All day</source>
+            <translation>Visą dieną</translation>
+        </message>
+        <message>
+            <source>Tomorrow</source>
+            <translation>Rytoj</translation>
+        </message>
+        <message>
+            <source>Tomorrow, %1</source>
+            <translation>Rytoj, %1</translation>
+        </message>
+        <message>
+            <source>Due today</source>
+            <translation>Terminas šiandien</translation>
+        </message>
+    </context>
+    <context>
         <name>DueDialog</name>
         <message>
             <source>No time</source>
@@ -2343,6 +2362,65 @@
         <message>
             <source>Close</source>
             <translation>Uždaryti</translation>
+        </message>
+    </context>
+    <context>
+        <name>FirstAccount</name>
+        <message>
+            <source>Sign in with Google in your browser</source>
+            <translation>Prisijunkite su „Google“ naršyklėje</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft in your browser</source>
+            <translation>Prisijunkite su „Microsoft“ naršyklėje</translation>
+        </message>
+        <message>
+            <source>%1 needs an app password</source>
+            <translation>%1 reikia programos slaptažodžio</translation>
+        </message>
+        <message>
+            <source>And your password?</source>
+            <translation>O jūsų slaptažodis?</translation>
+        </message>
+        <message>
+            <source>What's your email address?</source>
+            <translation>Koks jūsų el. pašto adresas?</translation>
+        </message>
+        <message>
+            <source>Your calendar and contacts come with it.</source>
+            <translation>Kartu atkeliauja ir kalendorius bei kontaktai.</translation>
+        </message>
+        <message>
+            <source>Email address</source>
+            <translation>El. pašto adresas</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Slaptažodis</translation>
+        </message>
+        <message>
+            <source>App password</source>
+            <translation>Programos slaptažodis</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Tikrinama</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>Prisijungti</translation>
+        </message>
+        <message>
+            <source>Sign in with Google</source>
+            <translation>Prisijungti per Google</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft</source>
+            <translation>Prisijungti per Microsoft</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Tęsti</translation>
         </message>
     </context>
     <context>
@@ -3574,14 +3652,6 @@
         <message>
             <source>Saved in the Outbox. It goes when you're back online.</source>
             <translation>Įrašyta Siunčiamuosiuose. Bus išsiųsta, kai vėl prisijungsite.</translation>
-        </message>
-        <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>Perkelkite savo paštą į Wild OS</translation>
-        </message>
-        <message>
-            <source>Add an account</source>
-            <translation>Pridėti paskyrą</translation>
         </message>
         <message>
             <source>Mark as read</source>
@@ -5505,14 +5575,6 @@ perskaitytas %4.</translation>
     </context>
     <context>
         <name>ReadingPane</name>
-        <message>
-            <source>Select a message to read</source>
-            <translation>Pasirinkite laišką, kurį norite skaityti</translation>
-        </message>
-        <message>
-            <source>Nothing is selected</source>
-            <translation>Nieko nepasirinkta</translation>
-        </message>
         <message>
             <source>This message couldn't be opened</source>
             <translation>Šio laiško atidaryti nepavyko</translation>

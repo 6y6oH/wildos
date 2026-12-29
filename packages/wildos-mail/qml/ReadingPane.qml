@@ -1,3 +1,4 @@
+import QtCore
 import QtQuick
 import QtQuick.Controls as QQC
 import QtQuick.Layouts
@@ -280,31 +281,62 @@ Rectangle {
         }
     }
 
-    // Nothing selected (MailMsStates.dc).
-    ColumnLayout {
-        anchors.centerIn: parent
-        visible: message.key.length === 0
-        spacing: 6
-
-        MailIcon {
-            Layout.alignment: Qt.AlignHCenter
-            name: "mail"
-            size: 40
-            strokeWidth: 1.4
-            color: UI.Style.inkSubtle
+    // Nothing selected: the day instead, over one of Wild OS's pictures when
+    // that is because the Inbox is empty.
+    property bool caughtUp: false
+    readonly property bool idle: message.key.length === 0
+    readonly property bool pictured: caughtUp && idle && visible
+    // 0 to 1 as the picture comes in. Slowly, with everything on it rising
+    // into place, the first time in a day; after that it is just there.
+    readonly property real settled: pictureIn.value
+    property bool entrance: false
+    onPicturedChanged: showPicture()
+    Component.onCompleted: showPicture()
+    function showPicture() {
+        if (pictured) {
+            const today = new Date().toDateString();
+            entrance = seen.lastEntrance !== today;
+            seen.lastEntrance = today;
+            pictureIn.motion = entrance ? UI.Style.springSettle : UI.Style.springOpen;
+            pictureIn.to = 1;
+            if (entrance) {
+                dayBlock.arrive(160);
+            }
+        } else {
+            pictureIn.motion = UI.Style.springSettleAway;
+            pictureIn.to = 0;
         }
-        UI.Label {
-            Layout.alignment: Qt.AlignHCenter
-            text: qsTr("Select a message to read")
-            size: 15
-            font.weight: UI.Style.weightSemiBold
-        }
-        UI.Label {
-            Layout.alignment: Qt.AlignHCenter
-            text: qsTr("Nothing is selected")
-            size: 13
-            color: UI.Style.inkMuted
-        }
+    }
+    // The day's words come in again, with the panes round them.
+    function arrive(wait) {
+        dayBlock.arrive(wait);
+    }
+    Settings {
+        id: seen
+        category: "Day"
+        property string lastEntrance
+    }
+    UI.Spring {
+        id: pictureIn
+    }
+    DayPicture {
+        anchors.fill: parent
+        anchors.margins: 1
+        visible: pictureIn.value > 0.001
+        radius: UI.Style.radiusPanel - 1
+        opacity: UI.Style.clamp01(pictureIn.value * 1.3)
+        zoom: pane.entrance && !UI.Style.reducedMotion ? 1 + 0.14 * (1 - pictureIn.value) : 1
+    }
+    DayBlock {
+        id: dayBlock
+        readonly property real edge: Math.min(40, pane.width * 0.08)
+        visible: pane.idle && pane.visible
+        onPicture: pane.pictured
+        roomFor: pane.height - edge * 2 - (pane.pictured ? 44 : 0)
+        width: Math.min(440, pane.width - edge * 2, pane.pictured ? 440 : implicitWidth)
+        x: pane.pictured ? edge : Math.round((pane.width - width) / 2)
+        // Above where the bar with Undo comes up.
+        y: pane.pictured ? Math.round(Math.max(edge, pane.height - edge - 44 - implicitHeight)) : Math.round((pane.height - implicitHeight) * 0.45)
     }
 
     ColumnLayout {

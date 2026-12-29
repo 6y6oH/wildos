@@ -1852,6 +1852,25 @@
         </message>
     </context>
     <context>
+        <name>DayBlock</name>
+        <message>
+            <source>All day</source>
+            <translation>ทั้งวัน</translation>
+        </message>
+        <message>
+            <source>Tomorrow</source>
+            <translation>พรุ่งนี้</translation>
+        </message>
+        <message>
+            <source>Tomorrow, %1</source>
+            <translation>พรุ่งนี้ %1</translation>
+        </message>
+        <message>
+            <source>Due today</source>
+            <translation>ครบกำหนดวันนี้</translation>
+        </message>
+    </context>
+    <context>
         <name>DueDialog</name>
         <message>
             <source>No time</source>
@@ -2341,6 +2360,65 @@
         <message>
             <source>Close</source>
             <translation>ปิด</translation>
+        </message>
+    </context>
+    <context>
+        <name>FirstAccount</name>
+        <message>
+            <source>Sign in with Google in your browser</source>
+            <translation>ลงชื่อเข้าใช้ด้วย Google ในเบราว์เซอร์</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft in your browser</source>
+            <translation>ลงชื่อเข้าใช้ด้วย Microsoft ในเบราว์เซอร์</translation>
+        </message>
+        <message>
+            <source>%1 needs an app password</source>
+            <translation>%1 ต้องใช้รหัสผ่านแอป</translation>
+        </message>
+        <message>
+            <source>And your password?</source>
+            <translation>แล้วรหัสผ่านของคุณล่ะ</translation>
+        </message>
+        <message>
+            <source>What's your email address?</source>
+            <translation>อีเมลของคุณคืออะไร</translation>
+        </message>
+        <message>
+            <source>Your calendar and contacts come with it.</source>
+            <translation>ปฏิทินและรายชื่อติดต่อของคุณจะมาพร้อมกัน</translation>
+        </message>
+        <message>
+            <source>Email address</source>
+            <translation>ที่อยู่อีเมล</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>รหัสผ่าน</translation>
+        </message>
+        <message>
+            <source>App password</source>
+            <translation>รหัสผ่านแอป</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>กำลังตรวจสอบ</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>ลงชื่อเข้าใช้</translation>
+        </message>
+        <message>
+            <source>Sign in with Google</source>
+            <translation>ลงชื่อเข้าใช้ด้วย Google</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft</source>
+            <translation>ลงชื่อเข้าใช้ด้วย Microsoft</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>ดำเนินการต่อ</translation>
         </message>
     </context>
     <context>
@@ -3566,14 +3644,6 @@
         <message>
             <source>Saved in the Outbox. It goes when you're back online.</source>
             <translation>บันทึกไว้ในกล่องจดหมายออกแล้ว จะส่งเมื่อคุณกลับมาออนไลน์</translation>
-        </message>
-        <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>นำจดหมายของคุณมาที่ Wild OS</translation>
-        </message>
-        <message>
-            <source>Add an account</source>
-            <translation>เพิ่มบัญชี</translation>
         </message>
         <message>
             <source>Mark as read</source>
@@ -5489,14 +5559,6 @@ was read on %4.</source>
     </context>
     <context>
         <name>ReadingPane</name>
-        <message>
-            <source>Select a message to read</source>
-            <translation>เลือกข้อความเพื่ออ่าน</translation>
-        </message>
-        <message>
-            <source>Nothing is selected</source>
-            <translation>ไม่ได้เลือกสิ่งใด</translation>
-        </message>
         <message>
             <source>This message couldn't be opened</source>
             <translation>ไม่สามารถเปิดข้อความนี้ได้</translation>

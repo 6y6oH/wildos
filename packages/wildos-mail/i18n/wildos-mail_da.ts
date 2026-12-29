@@ -1852,6 +1852,25 @@
         </message>
     </context>
     <context>
+        <name>DayBlock</name>
+        <message>
+            <source>All day</source>
+            <translation>Hele dagen</translation>
+        </message>
+        <message>
+            <source>Tomorrow</source>
+            <translation>I morgen</translation>
+        </message>
+        <message>
+            <source>Tomorrow, %1</source>
+            <translation>I morgen, %1</translation>
+        </message>
+        <message>
+            <source>Due today</source>
+            <translation>Forfalder i dag</translation>
+        </message>
+    </context>
+    <context>
         <name>DueDialog</name>
         <message>
             <source>No time</source>
@@ -2342,6 +2361,65 @@
         <message>
             <source>Close</source>
             <translation>Luk</translation>
+        </message>
+    </context>
+    <context>
+        <name>FirstAccount</name>
+        <message>
+            <source>Sign in with Google in your browser</source>
+            <translation>Log på med Google i din browser</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft in your browser</source>
+            <translation>Log på med Microsoft i din browser</translation>
+        </message>
+        <message>
+            <source>%1 needs an app password</source>
+            <translation>%1 kræver en appadgangskode</translation>
+        </message>
+        <message>
+            <source>And your password?</source>
+            <translation>Og din adgangskode?</translation>
+        </message>
+        <message>
+            <source>What's your email address?</source>
+            <translation>Hvad er din mailadresse?</translation>
+        </message>
+        <message>
+            <source>Your calendar and contacts come with it.</source>
+            <translation>Din kalender og dine kontakter følger med.</translation>
+        </message>
+        <message>
+            <source>Email address</source>
+            <translation>Mailadresse</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Adgangskode</translation>
+        </message>
+        <message>
+            <source>App password</source>
+            <translation>Appadgangskode</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Kontrollerer</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>Log på</translation>
+        </message>
+        <message>
+            <source>Sign in with Google</source>
+            <translation>Log på med Google</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft</source>
+            <translation>Log på med Microsoft</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Fortsæt</translation>
         </message>
     </context>
     <context>
@@ -3570,14 +3648,6 @@
         <message>
             <source>Saved in the Outbox. It goes when you're back online.</source>
             <translation>Gemt i Udbakke. Den sendes, når du er online igen.</translation>
-        </message>
-        <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>Tag din mail med til Wild OS</translation>
-        </message>
-        <message>
-            <source>Add an account</source>
-            <translation>Tilføj en konto</translation>
         </message>
         <message>
             <source>Mark as read</source>
@@ -5497,14 +5567,6 @@ blev læst %4.</translation>
     </context>
     <context>
         <name>ReadingPane</name>
-        <message>
-            <source>Select a message to read</source>
-            <translation>Vælg en besked for at læse den</translation>
-        </message>
-        <message>
-            <source>Nothing is selected</source>
-            <translation>Intet er valgt</translation>
-        </message>
         <message>
             <source>This message couldn't be opened</source>
             <translation>Denne besked kunne ikke åbnes</translation>

@@ -63,6 +63,13 @@ for part in "$@"; do
     smallpages) run smallpages ;;
     settingshover) run settingshover ;;
     signatures) run signatures ;;
+    firstmail)
+        if [ -n "$STILL" ]; then mkdir -p "$HOME/.config"; printf '[KDE]\nAnimationDurationFactor=0\n' >>"$HOME/.config/kdeglobals"; fi
+        if [ -n "$SCHEME" ]; then mkdir -p "$HOME/.config/wildos.io"; printf '[Layout]\ntheme=%s\n' "$SCHEME" >"$HOME/.config/wildos.io/wildos-mail.conf"; fi
+        run firstmail
+        ;;
+    firstday) run firstday ;;
+    dayevents) run dayevents ;;
     sender)
         for f in Bills Bills/2026 Clients; do doveadm -c "$WORK/dovecot.conf" mailbox create -u me@good.test -s "$f"; done
         run sender

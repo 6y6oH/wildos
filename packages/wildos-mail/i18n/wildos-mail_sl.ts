@@ -1852,6 +1852,25 @@
         </message>
     </context>
     <context>
+        <name>DayBlock</name>
+        <message>
+            <source>All day</source>
+            <translation>Ves dan</translation>
+        </message>
+        <message>
+            <source>Tomorrow</source>
+            <translation>Jutri</translation>
+        </message>
+        <message>
+            <source>Tomorrow, %1</source>
+            <translation>Jutri, %1</translation>
+        </message>
+        <message>
+            <source>Due today</source>
+            <translation>Rok je danes</translation>
+        </message>
+    </context>
+    <context>
         <name>DueDialog</name>
         <message>
             <source>No time</source>
@@ -2344,6 +2363,65 @@
         <message>
             <source>Close</source>
             <translation>Zapri</translation>
+        </message>
+    </context>
+    <context>
+        <name>FirstAccount</name>
+        <message>
+            <source>Sign in with Google in your browser</source>
+            <translation>Prijavite se z Googlom v brskalniku</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft in your browser</source>
+            <translation>Prijavite se z Microsoftom v brskalniku</translation>
+        </message>
+        <message>
+            <source>%1 needs an app password</source>
+            <translation>%1 potrebuje geslo za aplikacijo</translation>
+        </message>
+        <message>
+            <source>And your password?</source>
+            <translation>In vaše geslo?</translation>
+        </message>
+        <message>
+            <source>What's your email address?</source>
+            <translation>Kakšen je vaš e-poštni naslov?</translation>
+        </message>
+        <message>
+            <source>Your calendar and contacts come with it.</source>
+            <translation>Koledar in stiki pridejo z njim.</translation>
+        </message>
+        <message>
+            <source>Email address</source>
+            <translation>E-poštni naslov</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Geslo</translation>
+        </message>
+        <message>
+            <source>App password</source>
+            <translation>Geslo za aplikacijo</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>Preverjanje</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>Prijava</translation>
+        </message>
+        <message>
+            <source>Sign in with Google</source>
+            <translation>Prijava z Googlom</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft</source>
+            <translation>Prijava z Microsoftom</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Nadaljuj</translation>
         </message>
     </context>
     <context>
@@ -3578,14 +3656,6 @@
         <message>
             <source>Saved in the Outbox. It goes when you're back online.</source>
             <translation>Shranjeno v Odhodni pošti. Poslano bo, ko boste spet povezani.</translation>
-        </message>
-        <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>Prenesite svojo pošto v Wild OS</translation>
-        </message>
-        <message>
-            <source>Add an account</source>
-            <translation>Dodaj račun</translation>
         </message>
         <message>
             <source>Mark as read</source>
@@ -5513,14 +5583,6 @@ je bilo prebrano %4.</translation>
     </context>
     <context>
         <name>ReadingPane</name>
-        <message>
-            <source>Select a message to read</source>
-            <translation>Izberite sporočilo za branje</translation>
-        </message>
-        <message>
-            <source>Nothing is selected</source>
-            <translation>Nič ni izbrano</translation>
-        </message>
         <message>
             <source>This message couldn't be opened</source>
             <translation>Tega sporočila ni bilo mogoče odpreti</translation>

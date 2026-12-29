@@ -1852,6 +1852,25 @@
         </message>
     </context>
     <context>
+        <name>DayBlock</name>
+        <message>
+            <source>All day</source>
+            <translation>終日</translation>
+        </message>
+        <message>
+            <source>Tomorrow</source>
+            <translation>明日</translation>
+        </message>
+        <message>
+            <source>Tomorrow, %1</source>
+            <translation>明日 %1</translation>
+        </message>
+        <message>
+            <source>Due today</source>
+            <translation>今日が期限</translation>
+        </message>
+    </context>
+    <context>
         <name>DueDialog</name>
         <message>
             <source>No time</source>
@@ -2341,6 +2360,65 @@
         <message>
             <source>Close</source>
             <translation>閉じる</translation>
+        </message>
+    </context>
+    <context>
+        <name>FirstAccount</name>
+        <message>
+            <source>Sign in with Google in your browser</source>
+            <translation>ブラウザーで Google にサインイン</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft in your browser</source>
+            <translation>ブラウザーで Microsoft にサインイン</translation>
+        </message>
+        <message>
+            <source>%1 needs an app password</source>
+            <translation>%1 にはアプリ パスワードが必要です</translation>
+        </message>
+        <message>
+            <source>And your password?</source>
+            <translation>パスワードを入力してください</translation>
+        </message>
+        <message>
+            <source>What's your email address?</source>
+            <translation>メールアドレスを入力してください</translation>
+        </message>
+        <message>
+            <source>Your calendar and contacts come with it.</source>
+            <translation>カレンダーと連絡先も一緒に設定されます。</translation>
+        </message>
+        <message>
+            <source>Email address</source>
+            <translation>メール アドレス</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>パスワード</translation>
+        </message>
+        <message>
+            <source>App password</source>
+            <translation>アプリ パスワード</translation>
+        </message>
+        <message>
+            <source>Checking</source>
+            <translation>確認中</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>サインイン</translation>
+        </message>
+        <message>
+            <source>Sign in with Google</source>
+            <translation>Google でサインイン</translation>
+        </message>
+        <message>
+            <source>Sign in with Microsoft</source>
+            <translation>Microsoft でサインイン</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>続行</translation>
         </message>
     </context>
     <context>
@@ -3566,14 +3644,6 @@
         <message>
             <source>Saved in the Outbox. It goes when you're back online.</source>
             <translation>送信トレイに保存しました。オンラインに戻ると送信されます。</translation>
-        </message>
-        <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>メールを Wild OS に移行</translation>
-        </message>
-        <message>
-            <source>Add an account</source>
-            <translation>アカウントを追加</translation>
         </message>
         <message>
             <source>Mark as read</source>
@@ -5489,14 +5559,6 @@ was read on %4.</source>
     </context>
     <context>
         <name>ReadingPane</name>
-        <message>
-            <source>Select a message to read</source>
-            <translation>読むメッセージを選択してください</translation>
-        </message>
-        <message>
-            <source>Nothing is selected</source>
-            <translation>何も選択されていません</translation>
-        </message>
         <message>
             <source>This message couldn't be opened</source>
             <translation>このメッセージを開けませんでした</translation>
