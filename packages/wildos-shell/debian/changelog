@@ -1,3 +1,15 @@
+wildos-shell (0.1.145) trixie; urgency=medium
+
+  * Switching windows on the scrolling strip slides the columns sideways
+    along the strip instead of having the ones off view rise from and sink
+    below the screen. Where another screen would show a column, it still
+    waits below every screen.
+  * On a desktop arranged by hand, Win+Alt+Left and Win+Alt+Right still
+    switch windows as KWin did before; the layout focus keys only take over
+    while a layout is on.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 23:30:00 +0000
+
 wildos-shell (0.1.144) trixie; urgency=medium
 
   * Windows apps have their opening screen again. It went with the icons other
