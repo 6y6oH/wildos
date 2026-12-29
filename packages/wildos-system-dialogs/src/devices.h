@@ -78,6 +78,7 @@ private:
     void notify(const QString &tag, const QString &icon, const QString &title, const QString &body, const QStringList &actions = {});
     void closeNotice(uint id);
 
+    void offerOnceAllowed(const Media &media, const QString &devnum);
     void offer(const Media &media);
     void autoPlayChosen(int token, const QString &choice, bool always);
     void act(const Media &media, const QString &choice);

@@ -338,7 +338,7 @@ void Devices::usbAdded(udev_device *device)
         }
         media.url = udevProperty(device, "ID_MTP_DEVICE") == QLatin1String("1") ? QStringLiteral("mtp:udi=") + solidUdevPrefix + syspath + QLatin1Char('/')
                                                                               : QStringLiteral("camera:/");
-        offer(media);
+        offerOnceAllowed(media, readFile(syspath + QStringLiteral("/devnum")));
         return;
     }
     // A built-in camera, reader or keyboard can come back as new after
@@ -354,6 +354,23 @@ void Devices::usbAdded(udev_device *device)
     // Its interfaces and their drivers come a moment after the device.
     QTimer::singleShot(1000, this, [this, syspath, key] {
         checkUsb(syspath, key, 0);
+    });
+}
+
+// One USBGuard is holding back has a question of its own to be allowed, and
+// nothing can be done with it before that. The number the kernel gave it tells
+// it from another plugged into the same port meanwhile.
+void Devices::offerOnceAllowed(const Media &media, const QString &devnum)
+{
+    if (readFile(media.syspath + QStringLiteral("/devnum")) != devnum) {
+        return;
+    }
+    if (readFile(media.syspath + QStringLiteral("/authorized")) != QLatin1String("0")) {
+        offer(media);
+        return;
+    }
+    QTimer::singleShot(1000, this, [this, media, devnum] {
+        offerOnceAllowed(media, devnum);
     });
 }
 
