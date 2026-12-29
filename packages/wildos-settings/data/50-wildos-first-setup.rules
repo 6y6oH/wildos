@@ -7,7 +7,7 @@ polkit.addRule(function (action, subject) {
     if (action.id == "org.freedesktop.systemd1.manage-units" && subject.local && subject.active) {
         var unit = action.lookup("unit") || "";
         var verb = action.lookup("verb") || "";
-        if (/^wildos-first-setup-system@(steam|anticheat)\.service$/.test(unit) &&
+        if (/^wildos-first-setup-system@(browser|steam|anticheat)\.service$/.test(unit) &&
                 (verb == "start" || verb == "restart")) {
             return polkit.Result.YES;
         }

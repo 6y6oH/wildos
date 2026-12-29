@@ -11,6 +11,9 @@
 // Steam asks for sudo in a terminal the first time it starts, and its
 // 32-bit client can't run. The helper runs as root through pkexec, which
 // asks for the password, and reports each step on its output.
+//
+// Firefox, Vivaldi, Opera and Chrome come the same way from settings-browser,
+// each from its maker, whose update source is only added with it.
 class SteamInstaller : public QObject
 {
     Q_OBJECT
@@ -28,7 +31,9 @@ public:
     static void restartComputer();
 
     bool isRunning() const;
-    void install(int job);
+    // what is the curated installer: "steam", or a browser by the name
+    // settings-browser knows it by.
+    void install(int job, const QString &what);
 
 Q_SIGNALS:
     // The same shape as the other backends' progress. status is auth,

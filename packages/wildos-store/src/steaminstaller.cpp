@@ -15,10 +15,14 @@
 namespace
 {
 const QString helper = QStringLiteral("/usr/libexec/wildos/settings-steam");
+const QString browserHelper = QStringLiteral("/usr/libexec/wildos/settings-browser");
 
 // settings-steam's exit codes.
-QString failureText(int code)
+QString failureText(int code, bool browser)
 {
+    if (browser) {
+        return PackageKitBackend::errorText(code == 4 ? PackageKit::Transaction::ErrorPackageDownloadFailed : PackageKit::Transaction::ErrorUnknown, false);
+    }
     switch (code) {
     case 3:
         return SteamInstaller::tr("Steam needs 32-bit apps, which Strict and Maximum protection keep off. "
@@ -83,7 +87,7 @@ bool SteamInstaller::isRunning() const
     return m_process && m_process->state() != QProcess::NotRunning;
 }
 
-void SteamInstaller::install(int job)
+void SteamInstaller::install(int job, const QString &what)
 {
     // Failing straight away is still reported from the event loop, as the
     // caller is in the middle of starting the job.
@@ -96,7 +100,8 @@ void SteamInstaller::install(int job)
         failSoon(tr("Steam is already being installed."));
         return;
     }
-    if (!isAvailable()) {
+    const bool browser = what != QLatin1String("steam");
+    if (!browser && !isAvailable()) {
         failSoon(tr("Installing Steam needs a newer Wild OS. Update in Settings > Updates, then try again."));
         return;
     }
@@ -111,14 +116,14 @@ void SteamInstaller::install(int job)
     process->setProcessChannelMode(QProcess::SeparateChannels);
     connect(process, &QProcess::readyReadStandardOutput, this, &SteamInstaller::readLines);
     const auto said = std::make_shared<QByteArray>();
-    connect(process, &QProcess::readyReadStandardError, this, [process, said] {
+    connect(process, &QProcess::readyReadStandardError, this, [process, said, what] {
         const QByteArray text = process->readAllStandardError().trimmed();
         if (!text.isEmpty()) {
             *said += text;
-            qCWarning(lcStore) << "settings-steam:" << text;
+            qCWarning(lcStore) << what << "helper:" << text;
         }
     });
-    connect(process, &QProcess::finished, this, [this, process, job, said](int code, QProcess::ExitStatus status) {
+    connect(process, &QProcess::finished, this, [this, process, job, said, browser](int code, QProcess::ExitStatus status) {
         readLines();
         process->deleteLater();
         if (status == QProcess::NormalExit && code == 0) {
@@ -131,10 +136,10 @@ void SteamInstaller::install(int job)
             // An earlier install was cut off, and trying again won't help.
             Q_EMIT finished(job, false, PackageKitBackend::errorText(PackageKit::Transaction::ErrorCannotGetLock, false, QString::fromUtf8(*said)));
         } else {
-            Q_EMIT finished(job, false, failureText(m_failure ? m_failure : code));
+            Q_EMIT finished(job, false, failureText(m_failure ? m_failure : code, browser));
         }
     });
-    process->start(QStringLiteral("pkexec"), {helper, QStringLiteral("install")});
+    process->start(QStringLiteral("pkexec"), browser ? QStringList{browserHelper, QStringLiteral("install"), what} : QStringList{helper, QStringLiteral("install")});
 }
 
 void SteamInstaller::readLines()

@@ -59,7 +59,8 @@ struct Curated {
     // anti-cheat games. A copy already installed is left alone.
     bool vendorOnly = false;
     // Installed by a Wild OS helper instead of PackageKit ("steam": Valve's
-    // Steam with what it needs to start, see SteamInstaller). Its packages
+    // Steam with what it needs to start; "firefox", "vivaldi", "opera" and
+    // "chrome": from their makers; see SteamInstaller). Its packages
     // are the ones that count as installed, whichever is there.
     QString installer;
     // From its maker's own Flatpak source rather than Flathub (ArtCraft):

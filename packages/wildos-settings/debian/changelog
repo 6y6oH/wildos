@@ -1,3 +1,11 @@
+wildos-settings (0.1.377) trixie; urgency=medium
+
+  * Firefox, Vivaldi, Opera and Chrome chosen in the installer come from their
+    own makers, a tenth of the download Flathub's needed, and update with the
+    rest of the system. Flathub is used if the maker can't be reached.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 23:20:00 +0000
+
 wildos-settings (0.1.376) trixie; urgency=medium
 
   * After installing, the card that finishes the setup shows how far the

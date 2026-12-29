@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Applies the Your setup answers (setup.qml, global storage wildosSetup) to
-the new system, with nothing downloaded: the PC may not be online until its
-first start.
+the new system. Only the browser is downloaded, if the PC is online; the
+rest works without, as it may not be until its first start.
 
 - The Wild OS apps that were not wanted are removed. They are all in the
   image already, so this only takes them out; the packages job that runs
@@ -9,13 +9,16 @@ first start.
   only those apps needed.
 - With games, 32-bit support is turned on through Settings' own helper, so
   the installed system is in exactly the state the Gaming page would leave.
-- Everything that needs the internet is written to
+- A browser other than Brave is installed from its maker, so it is there at
+  the first sign-in. Offline or on a slow line it is left for the card.
+- Everything else that needs the internet is written to
   /etc/wildos/first-setup.json for the card at the first sign-in
   (docs/installer-setup-contract.md).
 """
 
 import json
 import os
+import socket
 import subprocess
 
 import libcalamares
@@ -83,6 +86,65 @@ def turn_on_32bit(root):
     return None
 
 
+BROWSER_HOSTS = {
+    "firefox": "packages.mozilla.org",
+    "vivaldi": "repo.vivaldi.com",
+    "opera": "deb.opera.com",
+    "chrome": "dl.google.com",
+}
+# How long the downloads may hold the install up. What has arrived by then is
+# kept, and the first sign-in carries on from it.
+BROWSER_LIMIT = 240
+
+
+def lend_resolver(root):
+    """The live system's way of looking up names, for the time the new
+    system needs one. Returns what puts it back."""
+    path = os.path.join(root, "etc/resolv.conf")
+    if os.path.islink(path):
+        target = os.readlink(path)
+        path = os.path.join(root, target.lstrip("/")) if target.startswith("/") else \
+            os.path.normpath(os.path.join(root, "etc", target))
+    if os.path.exists(path) and os.path.getsize(path):
+        return lambda: None
+    made = not os.path.exists(path)
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open("/etc/resolv.conf") as live, open(path, "w") as f:
+        f.write(live.read())
+
+    def back():
+        if made:
+            os.unlink(path)
+        else:
+            open(path, "w").close()
+    return back
+
+
+def install_browser(root, name):
+    host = BROWSER_HOSTS.get(name)
+    if not host:
+        return
+    try:
+        socket.create_connection((host, 443), timeout=5).close()
+    except OSError as e:
+        libcalamares.utils.debug("Your setup: %s after the first sign-in (%s)" % (name, e))
+        return
+    back = lend_resolver(root)
+    try:
+        p = subprocess.Popen(["chroot", root, "/usr/libexec/wildos/settings-browser", "install", name,
+                              "--limit", str(BROWSER_LIMIT)],
+                             stdin=subprocess.DEVNULL, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, text=True)
+        for line in p.stdout:
+            words = line.split()
+            if words[:1] == ["progress"]:
+                libcalamares.job.setprogress(int(words[1]) / 100)
+            else:
+                libcalamares.utils.debug("Your setup: %s: %s" % (name, line.strip()))
+        p.wait()
+    finally:
+        back()
+
+
 def run():
     # The page stores its answers as JSON too: a nested map reaches Python
     # jobs empty.
@@ -100,6 +162,11 @@ def run():
 
     first = setup.get("firstSetup")
     if first:
+        try:
+            install_browser(root, first.get("browser"))
+        except (OSError, ValueError) as e:
+            # The card at the first sign-in does it instead.
+            libcalamares.utils.warning("Your setup: the browser: %s" % e)
         path = os.path.join(root, FIRST_SETUP)
         os.makedirs(os.path.dirname(path), exist_ok=True)
         with open(path, "w") as f:

@@ -1,3 +1,10 @@
+wildos-installer (0.1.26) trixie; urgency=medium
+
+  * The browser chosen in Your setup is installed along with Wild OS when the
+    PC is online, so it is ready at the first sign-in.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 23:20:00 +0000
+
 wildos-installer (0.1.25) trixie; urgency=medium
 
   * PCs with a Broadcom Wi-Fi chip that needs Broadcom's own driver get it

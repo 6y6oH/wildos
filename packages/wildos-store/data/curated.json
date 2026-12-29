@@ -246,6 +246,7 @@
         },
         {
             "key": "firefox",
+            "installer": "firefox",
             "name": "Firefox",
             "ids": [
                 "org.mozilla.firefox",
@@ -253,6 +254,7 @@
                 "firefox-esr.desktop"
             ],
             "packages": [
+                "firefox",
                 "firefox-esr"
             ],
             "flatpak": "org.mozilla.firefox",
@@ -266,13 +268,16 @@
         },
         {
             "key": "vivaldi",
+            "installer": "vivaldi",
             "name": "Vivaldi",
             "ids": [
                 "com.vivaldi.Vivaldi",
                 "vivaldi-stable.desktop"
             ],
+            "packages": [
+                "vivaldi-stable"
+            ],
             "flatpak": "com.vivaldi.Vivaldi",
-            "prefer": "flatpak",
             "tagline": "A browser you can set up your way",
             "aliases": [
                 "vivaldi browser"
@@ -282,13 +287,16 @@
         },
         {
             "key": "opera",
+            "installer": "opera",
             "name": "Opera",
             "ids": [
                 "com.opera.Opera",
                 "opera.desktop"
             ],
+            "packages": [
+                "opera-stable"
+            ],
             "flatpak": "com.opera.Opera",
-            "prefer": "flatpak",
             "tagline": "A browser with a built-in VPN",
             "aliases": [
                 "opera browser",
@@ -299,13 +307,16 @@
         },
         {
             "key": "chrome",
+            "installer": "chrome",
             "name": "Google Chrome",
             "ids": [
                 "com.google.Chrome",
                 "google-chrome.desktop"
             ],
+            "packages": [
+                "google-chrome-stable"
+            ],
             "flatpak": "com.google.Chrome",
-            "prefer": "flatpak",
             "tagline": "Google's web browser",
             "aliases": [
                 "chrome",

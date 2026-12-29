@@ -1600,7 +1600,8 @@ void Catalog::onSourceFinished(const QString &op, const QString &name, bool ok, 
 
 bool Catalog::needsRestart(const QString &key) const
 {
-    return usesInstaller(key) && isInstalled(key) && SteamInstaller::restartPending();
+    const Record *r = record(key);
+    return r && r->curated && r->curated->installer == QLatin1String("steam") && usesInstaller(key) && isInstalled(key) && SteamInstaller::restartPending();
 }
 
 bool Catalog::restartPending() const
@@ -2753,7 +2754,7 @@ void Catalog::start(const QList<int> &ids)
                 break;
             }
         } else if (!j->installer.isEmpty()) {
-            m_steam->install(j->id);
+            m_steam->install(j->id, j->installer);
         } else {
             switch (j->kind) {
             case JobKind::Install:

@@ -8,11 +8,12 @@ which a new install only has once Wi-Fi is joined at first start.
   first-setup user            the account's side, from the user unit
                               wildos-first-setup.service at every sign-in
                               until everything is done: waits for the
-                              internet, installs the browser and Heroic
-                              from Flathub for this account (as the Store
-                              does, so the Store lists and updates them),
-                              makes the browser the default and puts it
-                              where Brave was pinned (Brave stays, for any
+                              internet, installs Heroic from Flathub for this
+                              account (as the Store does, so the Store lists
+                              and updates it), and the browser too if its
+                              maker's own package couldn't be, makes the
+                              browser the default and puts it where Brave
+                              was pinned (Brave stays, for any
                               other account on the PC), starts Windows
                               mode's set-up once the installer recorded that
                               Microsoft's licence terms were accepted, and
@@ -21,7 +22,9 @@ which a new install only has once Wi-Fi is joined at first start.
                               ITEM.service, which the account may start
                               without a password (50-wildos-first-setup
                               .rules): it only ever does what the installer
-                              recorded. ITEM is steam (Valve's own Steam and
+                              recorded. ITEM is browser (from its maker,
+                              settings-browser; the installer did it already
+                              if it was online), steam (Valve's own Steam and
                               its 32-bit libraries), anticheat (what
                               Settings > Gaming > Anti-cheat can do without
                               the firmware).
@@ -49,6 +52,7 @@ import subprocess
 import sys
 import tempfile
 import termios
+import threading
 import time
 
 DRY = "--dry-run" in sys.argv or os.environ.get("WILDOS_FIRST_SETUP_DRY_RUN") == "1"
@@ -63,10 +67,10 @@ SYSTEM_LOG = "/var/log/wildos/first-setup.log"
 LIBEXEC = "/usr/libexec/wildos"
 
 BROWSERS = {
-    "firefox": ("Firefox", "org.mozilla.firefox"),
-    "vivaldi": ("Vivaldi", "com.vivaldi.Vivaldi"),
-    "opera": ("Opera", "com.opera.Opera"),
-    "chrome": ("Chrome", "com.google.Chrome"),
+    "firefox": ("Firefox", "org.mozilla.firefox", "firefox", "firefox.desktop"),
+    "vivaldi": ("Vivaldi", "com.vivaldi.Vivaldi", "vivaldi-stable", "vivaldi-stable.desktop"),
+    "opera": ("Opera", "com.opera.Opera", "opera-stable", "opera.desktop"),
+    "chrome": ("Chrome", "com.google.Chrome", "google-chrome-stable", "google-chrome.desktop"),
 }
 HEROIC = "com.heroicgameslauncher.hgl"
 FLATHUB_REPO = "https://dl.flathub.org/repo/flathub.flatpakrepo"
@@ -267,6 +271,26 @@ def system_anticheat():
             "error": next((l for l in lines if l.startswith("failed ")), "") if rc else ""}
 
 
+def system_browser(name):
+    """The maker's own package, with how far it has got where the account's
+    side can read it."""
+    path = os.path.join(SYSTEM_DIR, "browser-progress.json")
+    write_json(path, {"percent": 0})
+    try:
+        p = subprocess.Popen([LIBEXEC + "/settings-browser", "install", name], stdin=subprocess.DEVNULL,
+                             stdout=subprocess.PIPE, text=True)
+    except OSError as e:
+        return {"state": "failed", "error": str(e)}
+    error = ""
+    for line in p.stdout:
+        words = line.split()
+        if words[:1] == ["progress"] and len(words) > 1 and words[1].isdigit():
+            write_json(path, {"percent": min(99, int(words[1]))})
+        elif words[:1] == ["failed"]:
+            error = " ".join(words[1:])
+    return {"state": "done" if p.wait() == 0 else "failed", "error": error}
+
+
 def browser_launcher(home, app_id):
     return os.path.join(home, ".local/share/flatpak/exports/share/applications", app_id + ".desktop")
 
@@ -275,7 +299,9 @@ def main_system(item):
     cfg = load_config()
     if cfg is None:
         return 0
-    if item == "steam" and cfg.get("steam") is True:
+    if item == "browser" and cfg.get("browser") in BROWSERS:
+        result = {"state": "done"} if DRY else system_browser(cfg["browser"])
+    elif item == "steam" and cfg.get("steam") is True:
         result = system_steam()
     elif item == "anticheat" and cfg.get("anticheat") is True:
         result = system_anticheat()
@@ -297,6 +323,15 @@ def install_percent(text):
         if 0 < at <= count and percent <= 100:
             last = min(99, int((at - 1 + percent / 100) * 100 / count))
     return last
+
+
+def progress_words(percent, seconds):
+    """What the card is told: how far, and about how long is left from how it
+    is going, once there is enough to go by."""
+    words = {"percent": percent}
+    if percent >= 5 and seconds >= 10:
+        words["minutes"] = max(1, round(seconds * (100 - percent) / percent / 60))
+    return words
 
 
 def run_heard(cmd, heard, timeout):
@@ -399,14 +434,21 @@ class Runner:
             self.online = True
             self.save()
 
-    def system(self, item):
+    def system(self, item, meanwhile=None):
         """Asks root's side for one item and waits for it. The unit is a
-        oneshot, so systemctl returns when it has finished."""
+        oneshot, so systemctl returns when it has finished; meanwhile is
+        called every second until then."""
         if DRY:
             env = dict(os.environ, WILDOS_FIRST_SETUP_DRY_RUN="1")
             subprocess.run([sys.executable, os.path.abspath(__file__), "system", item], env=env)
         else:
-            run(["systemctl", "start", "wildos-first-setup-system@%s.service" % item], item, timeout=7200)
+            waiting = threading.Thread(target=run, args=(
+                ["systemctl", "start", "wildos-first-setup-system@%s.service" % item], item, 7200))
+            waiting.start()
+            while waiting.is_alive():
+                waiting.join(1)
+                if meanwhile:
+                    meanwhile()
         result = read_json(os.path.join(SYSTEM_DIR, item + ".json"), {}) or {}
         # A result from before this request (a unit that refused to start)
         # says nothing about this one.
@@ -416,15 +458,44 @@ class Runner:
 
     # Items.
 
+    def browser_ready(self):
+        """The browser is in the system already when the PC was online while
+        installing: it only has to become the default, with no card."""
+        item = next((i for i in self.items if i["id"] == "browser" and i["state"] != "done"), None)
+        if item is None or not installed(BROWSERS[self.cfg["browser"]][2]):
+            return
+        self.use_browser(BROWSERS[self.cfg["browser"]][3])
+        self.items.remove(item)
+
+    def use_browser(self, desktop_id):
+        self.make_default(desktop_id)
+        self.move_pins("brave-browser.desktop", desktop_id)
+
     def do_browser(self):
-        name, app_id = BROWSERS[self.cfg["browser"]]
+        _, app_id, package, desktop_id = BROWSERS[self.cfg["browser"]]
+        began = time.monotonic()
+        told = [0]
+
+        def meanwhile():
+            percent = (read_json(os.path.join(SYSTEM_DIR, "browser-progress.json"), {}) or {}).get("percent", 0)
+            if percent > told[0]:
+                told[0] = percent
+                self.set("browser", "working", **progress_words(percent, time.monotonic() - began))
+
+        # Flathub's copy, from an earlier try, stays the one used.
+        flat = not DRY and run(["flatpak", "info", "--user", app_id])[0] == 0
+        if not flat:
+            result = self.system("browser", meanwhile)
+            if result.get("state") == "done" and (DRY or installed(package)):
+                self.use_browser(desktop_id)
+                return self.set("browser", "done")
+            log("browser: not from its maker (%s), trying Flathub" % result.get("error", ""))
         if not self.flatpak(app_id, "browser"):
             return self.set("browser", "failed", error="install")
         launcher = browser_launcher(os.path.expanduser("~"), app_id)
         if not DRY and not os.path.isfile(launcher):
             return self.set("browser", "failed", error="no launcher")
-        self.make_default(app_id + ".desktop")
-        self.move_pins("brave-browser.desktop", app_id + ".desktop")
+        self.use_browser(app_id + ".desktop")
         self.set("browser", "done")
 
     def do_steam(self):
@@ -458,12 +529,7 @@ class Runner:
             if percent <= told[0] or now - told[1] < 1:
                 return
             told[:] = [percent, now]
-            extra = {"percent": percent}
-            if percent >= 5 and now - began >= 10:
-                # From how it is going, as a first app can bring more than a
-                # gigabyte with it.
-                extra["minutes"] = max(1, round((now - began) * (100 - percent) / percent / 60))
-            self.set(item, "working", **extra)
+            self.set(item, "working", **progress_words(percent, now - began))
 
         return run_heard(cmd, heard, timeout=4 * 3600) == 0
 
@@ -618,6 +684,7 @@ class Runner:
 
     def run(self):
         self.windows_later()
+        self.browser_ready()
         if not self.items:
             self.finish()
             return 0
