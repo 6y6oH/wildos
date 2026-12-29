@@ -275,6 +275,7 @@ UI.AppWindow {
                 id: sidebar
                 Layout.preferredWidth: 300
                 Layout.fillHeight: true
+                maximised: window.maximised
                 selectedPath: window.mode === "record" ? Recorder.path : window.selectedPath
                 onPicked: path => window.pick(path === Recorder.path ? "" : path)
                 onRowMenu: (recording, row, x, y) => window.recordingMenu(recording, row, x, y)

@@ -14,6 +14,9 @@ Rectangle {
     signal navigate(string page)
     signal toggle()
 
+    // Its foot is the window's own bottom left corner.
+    property bool maximised: false
+    bottomLeftRadius: maximised ? 0 : UI.Style.windowRadius - 1
     color: BackupStyle.sideShade
 
     Rectangle {

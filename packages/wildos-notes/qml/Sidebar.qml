@@ -14,6 +14,9 @@ Rectangle {
     signal newNotebook()
     signal notebookMenu(string name, Item row, real x, real y)
 
+    // Its foot is the window's own bottom left corner.
+    property bool maximised: false
+    bottomLeftRadius: maximised ? 0 : UI.Style.windowRadius - 1
     color: UI.Style.contrast ? "#000000" : Qt.rgba(0, 0, 0, UI.Style.dark ? 0.12 : 0.06)
 
     function show(kind, key) {

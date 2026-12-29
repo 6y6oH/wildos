@@ -773,6 +773,7 @@ UI.AppWindow {
                     id: thumbs
                     width: contents ? 260 : Math.max(170, tabsWidth)
                     height: parent.height
+                    maximised: window.maximised
                     current: pages.currentPage
                     wantContents: settings.showContents
                     onContentsChosen: shown => settings.showContents = shown
@@ -812,6 +813,10 @@ UI.AppWindow {
 
                 Rectangle {
                     anchors.fill: parent
+                    // The window's own corners, where no pane stands beside.
+                    readonly property real corner: window.maximised ? 0 : UI.Style.windowRadius - 1
+                    bottomLeftRadius: window.thumbsShown && window.ready && !window.narrow ? 0 : corner
+                    bottomRightRadius: window.tool === "sign" && window.ready && !window.narrow ? 0 : corner
                     color: UI.Style.shade(0.55, 0.035)
                 }
 
