@@ -416,9 +416,8 @@ Item {
                 background: Rectangle {
                     radius: UI.Style.radiusXs
                     // Fades in on hover and clears at once, so moving along
-                    // the list never lights two places, and the light theme's
-                    // white hover never fades through grey. It comes before
-                    // the colour so it sees the change in hover first.
+                    // the list never lights two places. It comes before the
+                    // colour so it sees the change in hover first.
                     Behavior on color {
                         enabled: button.hovered || eject.hovered || placeDrop.into
                         ColorAnimation { duration: UI.Style.hoverDuration }
