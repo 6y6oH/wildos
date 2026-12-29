@@ -314,6 +314,9 @@ T.Menu {
         }
     }
 
+    // Set where a menu is placed above its button while belonging to
+    // something larger, whose edges say nothing of where the button is.
+    property bool above: false
     property bool wanted: false
     property bool upwards: false
     readonly property bool grows: popupType !== T.Popup.Window
@@ -381,7 +384,7 @@ T.Menu {
     // taskbar or bottom bar button), or it was pushed up against the foot
     // of the window to fit.
     function openedUpwards(): bool {
-        if (y + height <= 1) {
+        if (above || y + height <= 1) {
             return true;
         }
         const window = parent ? parent.Window.window : null;

@@ -22,6 +22,7 @@ Item {
         currentIndex: root.bound
         onActivated: index => root.bound = index
     }
+    Menu { id: aboveMenu; above: true; x: 20; y: 400 - height; entries: [{ text: "Sleep" }, { text: "Restart" }, { text: "Shut down" }] }
     ComboBox { id: low; x: 380; y: 555; width: 200; model: [{ value: "One", text: "One" }, { value: "Two", text: "Two" }, { value: "Three", text: "Three" }, { value: "Four", text: "Four" }] }
     Segments {
         id: segments
@@ -202,6 +203,19 @@ Item {
                 menu.close();
                 tryCompare(menu, "visible", false, 1000);
             }
+        }
+        // Start's shutdown menu: over its button, but belonging to all of Start.
+        function test_menuAboveRisesFromItsFoot() {
+            aboveMenu.open();
+            wait(40);
+            verify(aboveMenu.upwards);
+            compare(aboveMenu.shownBottom, aboveMenu.height);
+            if (!Style.reducedMotion) {
+                verify(aboveMenu.shownTop > 0);
+            }
+            tryCompare(aboveMenu, "shownTop", 0, 1000);
+            aboveMenu.close();
+            tryCompare(aboveMenu, "visible", false, 1000);
         }
         function test_dialog() {
             mouseClick(button);

@@ -33,6 +33,7 @@ UI.Menu {
         const point = anchorItem.mapToItem(parent, anchorItem.width + rightOverhang - menuWidth, -6);
         x = point.x;
         y = Qt.binding(() => point.y - height);
+        above = true;
         show(anchorItem);
     }
 
@@ -42,6 +43,7 @@ UI.Menu {
         const point = anchorItem.mapToItem(parent, xOffset, -6);
         x = point.x;
         y = Qt.binding(() => point.y - height);
+        above = true;
         show(anchorItem);
     }
 
@@ -50,6 +52,7 @@ UI.Menu {
         const point = anchorItem.mapToItem(parent, px, py);
         x = point.x;
         y = point.y;
+        above = false;
         show(anchorItem);
     }
 
