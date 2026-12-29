@@ -821,6 +821,10 @@
             <source>Couldn't save %1: a file with that name is there now.</source>
             <translation>Nepavyko įrašyti %1: dabar jau yra failas tokiu pavadinimu.</translation>
         </message>
+        <message>
+            <source>This archive is split into parts, and %1 isn't here. Put all the parts in one folder, then open it again.</source>
+            <translation>Šis archyvas padalytas į dalis, o %1 čia nėra. Sudėkite visas dalis į vieną aplanką ir atverkite jį dar kartą.</translation>
+        </message>
     </context>
     <context>
         <name>StartView</name>

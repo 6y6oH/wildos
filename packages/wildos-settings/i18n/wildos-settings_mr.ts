@@ -19904,6 +19904,10 @@
             <source>Save memory compresses memory that hasn't been used for a while, so Wild OS uses less. Apps can open a little slower after the PC has been idle. You can change this any time in Settings &gt; Power.</source>
             <translation>मेमरी वाचवा हे काही काळ न वापरलेली मेमरी कॉम्प्रेस करते, त्यामुळे Wild OS कमी मेमरी वापरते. PC निष्क्रिय राहिल्यानंतर ॲप्स थोडी हळू उघडू शकतात. तुम्ही हे सेटिंग्ज &gt; पॉवर मध्ये कधीही बदलू शकता.</translation>
         </message>
+        <message>
+            <source>Your graphics card stopped responding the last time this PC was on. Wild OS changed a setting that can cause this. Restart to use the new setting.</source>
+            <translation>हा PC मागील वेळी चालू असताना तुमच्या ग्राफिक्स कार्डने प्रतिसाद देणे थांबवले. Wild OS ने याचे कारण असू शकणारे एक सेटिंग बदलले आहे. नवीन सेटिंग वापरण्यासाठी रीस्टार्ट करा.</translation>
+        </message>
     </context>
     <context>
         <name>SearchingFilesPage</name>

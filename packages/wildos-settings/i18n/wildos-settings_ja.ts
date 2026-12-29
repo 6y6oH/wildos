@@ -19889,6 +19889,10 @@
             <source>Save memory compresses memory that hasn't been used for a while, so Wild OS uses less. Apps can open a little slower after the PC has been idle. You can change this any time in Settings &gt; Power.</source>
             <translation>[メモリを節約] は、しばらく使用されていないメモリを圧縮して、Wild OS のメモリ使用量を減らします。PC がアイドル状態になった後は、アプリが開くのが少し遅くなることがあります。これは [設定] &gt; [電源] でいつでも変更できます。</translation>
         </message>
+        <message>
+            <source>Your graphics card stopped responding the last time this PC was on. Wild OS changed a setting that can cause this. Restart to use the new setting.</source>
+            <translation>前回この PC の電源が入っていたときに、グラフィックス カードが応答しなくなりました。Wild OS が原因となる可能性のある設定を変更しました。新しい設定を使用するには再起動してください。</translation>
+        </message>
     </context>
     <context>
         <name>SearchingFilesPage</name>

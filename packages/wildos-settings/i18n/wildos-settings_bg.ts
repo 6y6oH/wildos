@@ -19904,6 +19904,10 @@
             <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
             <translation>Фонът ви остава какъвто беше. Видео във формат MP4 или WebM обикновено работи.</translation>
         </message>
+        <message>
+            <source>Your graphics card stopped responding the last time this PC was on. Wild OS changed a setting that can cause this. Restart to use the new setting.</source>
+            <translation>Графичната ви карта спря да отговаря при последното използване на този компютър. Wild OS промени настройка, която може да е причината. Рестартирайте, за да се използва новата настройка.</translation>
+        </message>
     </context>
     <context>
         <name>SearchingFilesPage</name>

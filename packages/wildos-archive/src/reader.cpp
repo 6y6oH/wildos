@@ -1763,8 +1763,10 @@ Result extract(const ExtractOptions &options, const Listing &listing, Progress *
             continue;
         }
         // Some damage ends a file early without an error; half a file must
-        // not pass for the whole.
-        if (progress->done - before < entry.size) {
+        // not pass for the whole. A tar says so when it is cut short, and
+        // stops early only at a hole that lasts to the end of the file.
+        const bool hole = (archive_format(h.a) & ARCHIVE_FORMAT_BASE_MASK) == ARCHIVE_FORMAT_TAR;
+        if (progress->done - before < entry.size && !(hole && out.resize(entry.size))) {
             out.cancelWriting();
             out.commit();
             result.failed.append(QCoreApplication::translate("Reader", "%1: it couldn't be unpacked").arg(entry.path));

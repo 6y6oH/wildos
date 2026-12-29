@@ -1610,6 +1610,13 @@
                 <numerusform>%1 %Ln objekt</numerusform>
             </translation>
         </message>
+        <message numerus="yes">
+            <source>Speed: %Ln items a minute</source>
+            <translation>
+                <numerusform>Hastighet: %Ln objekt per minut</numerusform>
+                <numerusform>Hastighet: %Ln objekt per minut</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>LayoutGrid</name>

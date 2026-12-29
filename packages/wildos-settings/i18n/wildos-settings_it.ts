@@ -19904,6 +19904,10 @@
             <source>Save memory compresses memory that hasn't been used for a while, so Wild OS uses less. Apps can open a little slower after the PC has been idle. You can change this any time in Settings &gt; Power.</source>
             <translation>Risparmia memoria comprime la memoria non usata da un po', così Wild OS ne occupa meno. Le app possono aprirsi un po' più lentamente dopo un periodo di inattività del PC. Puoi cambiare questa opzione in qualsiasi momento in Impostazioni &gt; Alimentazione.</translation>
         </message>
+        <message>
+            <source>Your graphics card stopped responding the last time this PC was on. Wild OS changed a setting that can cause this. Restart to use the new setting.</source>
+            <translation>La scheda grafica ha smesso di rispondere l'ultima volta che questo PC era acceso. Wild OS ha modificato un'impostazione che può esserne la causa. Riavvia per usare la nuova impostazione.</translation>
+        </message>
     </context>
     <context>
         <name>SearchingFilesPage</name>

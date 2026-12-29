@@ -821,6 +821,10 @@
             <source>Couldn't save %1: a file with that name is there now.</source>
             <translation>无法保存 %1：现在已有同名文件。</translation>
         </message>
+        <message>
+            <source>This archive is split into parts, and %1 isn't here. Put all the parts in one folder, then open it again.</source>
+            <translation>此压缩文件分为多个部分，但这里没有 %1。请将所有部分放在同一个文件夹中，然后重新打开。</translation>
+        </message>
     </context>
     <context>
         <name>StartView</name>

@@ -821,6 +821,10 @@
             <source>Couldn't save %1: a file with that name is there now.</source>
             <translation>A(z) %1 nem menthető: ilyen nevű fájl már van ott.</translation>
         </message>
+        <message>
+            <source>This archive is split into parts, and %1 isn't here. Put all the parts in one folder, then open it again.</source>
+            <translation>Ez az archívum részekre van osztva, és a(z) %1 hiányzik. Tegye az összes részt egy mappába, majd nyissa meg újra.</translation>
+        </message>
     </context>
     <context>
         <name>StartView</name>

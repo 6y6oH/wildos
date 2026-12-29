@@ -821,6 +821,10 @@
             <source>Couldn't save %1: a file with that name is there now.</source>
             <translation>%1 kaydedilemedi: bu adda bir dosya artık orada.</translation>
         </message>
+        <message>
+            <source>This archive is split into parts, and %1 isn't here. Put all the parts in one folder, then open it again.</source>
+            <translation>Bu arşiv parçalara bölünmüş ve %1 burada yok. Tüm parçaları tek bir klasöre koyup yeniden açın.</translation>
+        </message>
     </context>
     <context>
         <name>StartView</name>

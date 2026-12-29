@@ -19919,6 +19919,10 @@
             <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
             <translation>Vaše pozadie zostáva, ako bolo. Video MP4 alebo WebM zvyčajne funguje.</translation>
         </message>
+        <message>
+            <source>Your graphics card stopped responding the last time this PC was on. Wild OS changed a setting that can cause this. Restart to use the new setting.</source>
+            <translation>Keď bol tento počítač naposledy zapnutý, grafická karta prestala reagovať. Wild OS zmenil nastavenie, ktoré to môže spôsobovať. Reštartujte ho, aby sa nové nastavenie začalo používať.</translation>
+        </message>
     </context>
     <context>
         <name>SearchingFilesPage</name>

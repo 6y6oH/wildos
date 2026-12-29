@@ -821,6 +821,10 @@
             <source>Couldn't save %1: a file with that name is there now.</source>
             <translation>Nepodařilo se uložit %1: soubor s tímto názvem tam teď je.</translation>
         </message>
+        <message>
+            <source>This archive is split into parts, and %1 isn't here. Put all the parts in one folder, then open it again.</source>
+            <translation>Tento archiv je rozdělený na části a %1 tu chybí. Dejte všechny části do jedné složky a otevřete ho znovu.</translation>
+        </message>
     </context>
     <context>
         <name>StartView</name>

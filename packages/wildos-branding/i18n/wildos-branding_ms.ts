@@ -1609,6 +1609,12 @@
             <source>Cancel</source>
             <translation>Batal</translation>
         </message>
+        <message numerus="yes">
+            <source>Speed: %Ln items a minute</source>
+            <translation>
+                <numerusform>Kelajuan: %Ln item seminit</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>LayoutGrid</name>

@@ -1611,6 +1611,14 @@
             <source>Cancel</source>
             <translation>Odustani</translation>
         </message>
+        <message numerus="yes">
+            <source>Speed: %Ln items a minute</source>
+            <translation>
+                <numerusform>Brzina: %Ln stavka u minuti</numerusform>
+                <numerusform>Brzina: %Ln stavke u minuti</numerusform>
+                <numerusform>Brzina: %Ln stavki u minuti</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>LayoutGrid</name>

@@ -821,6 +821,10 @@
             <source>Couldn't save %1: a file with that name is there now.</source>
             <translation>Không thể lưu %1: hiện đã có tệp trùng tên.</translation>
         </message>
+        <message>
+            <source>This archive is split into parts, and %1 isn't here. Put all the parts in one folder, then open it again.</source>
+            <translation>Tệp nén này được chia thành nhiều phần và không có %1 ở đây. Hãy đặt tất cả các phần vào cùng một thư mục rồi mở lại.</translation>
+        </message>
     </context>
     <context>
         <name>StartView</name>

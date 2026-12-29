@@ -821,6 +821,10 @@
             <source>Couldn't save %1: a file with that name is there now.</source>
             <translation>Faili %1 ei saanud salvestada: selle nimega fail on nüüd olemas.</translation>
         </message>
+        <message>
+            <source>This archive is split into parts, and %1 isn't here. Put all the parts in one folder, then open it again.</source>
+            <translation>See arhiiv on jagatud osadeks ja %1 puudub siit. Pane kõik osad ühte kausta ja ava see uuesti.</translation>
+        </message>
     </context>
     <context>
         <name>StartView</name>

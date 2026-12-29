@@ -821,6 +821,10 @@
             <source>Couldn't save %1: a file with that name is there now.</source>
             <translation>Kan %1 niet opslaan: er staat nu een bestand met die naam.</translation>
         </message>
+        <message>
+            <source>This archive is split into parts, and %1 isn't here. Put all the parts in one folder, then open it again.</source>
+            <translation>Dit archief is in delen gesplitst en %1 staat hier niet. Zet alle delen in één map en open het opnieuw.</translation>
+        </message>
     </context>
     <context>
         <name>StartView</name>

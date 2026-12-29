@@ -1609,6 +1609,12 @@
                 <numerusform>%1 %Ln öğe</numerusform>
             </translation>
         </message>
+        <message numerus="yes">
+            <source>Speed: %Ln items a minute</source>
+            <translation>
+                <numerusform>Hız: dakikada %Ln öğe</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>LayoutGrid</name>

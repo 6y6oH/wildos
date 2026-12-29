@@ -19904,6 +19904,10 @@
             <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
             <translation>మీ నేపథ్యం ఇంతకు ముందు ఉన్నట్లే ఉంది. MP4 లేదా WebM వీడియో సాధారణంగా పని చేస్తుంది.</translation>
         </message>
+        <message>
+            <source>Your graphics card stopped responding the last time this PC was on. Wild OS changed a setting that can cause this. Restart to use the new setting.</source>
+            <translation>ఈ PC చివరిసారి ఆన్‌లో ఉన్నప్పుడు మీ గ్రాఫిక్స్ కార్డ్ ప్రతిస్పందించడం ఆగిపోయింది. దీనికి కారణం కాగల ఒక సెట్టింగ్‌ను Wild OS మార్చింది. కొత్త సెట్టింగ్‌ను ఉపయోగించడానికి పునఃప్రారంభించండి.</translation>
+        </message>
     </context>
     <context>
         <name>SearchingFilesPage</name>

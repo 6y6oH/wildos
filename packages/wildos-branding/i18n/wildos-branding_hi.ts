@@ -1610,6 +1610,13 @@
                 <numerusform>%1 %Ln आइटम</numerusform>
             </translation>
         </message>
+        <message numerus="yes">
+            <source>Speed: %Ln items a minute</source>
+            <translation>
+                <numerusform>गति: %Ln आइटम प्रति मिनट</numerusform>
+                <numerusform>गति: %Ln आइटम प्रति मिनट</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>LayoutGrid</name>

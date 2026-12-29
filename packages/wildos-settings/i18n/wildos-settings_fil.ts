@@ -19904,6 +19904,10 @@
             <source>Save memory compresses memory that hasn't been used for a while, so Wild OS uses less. Apps can open a little slower after the PC has been idle. You can change this any time in Settings &gt; Power.</source>
             <translation>Kino-compress ng Tipirin ang memory ang memory na matagal-tagal nang hindi nagagamit, para mas kaunti ang gamitin ng Wild OS. Puwedeng bahagyang bumagal ang pagbukas ng mga app pagkatapos maging idle ng PC. Mababago mo ito anumang oras sa Mga Setting &gt; Power.</translation>
         </message>
+        <message>
+            <source>Your graphics card stopped responding the last time this PC was on. Wild OS changed a setting that can cause this. Restart to use the new setting.</source>
+            <translation>Tumigil sa pagtugon ang graphics card mo noong huling naka-on ang PC na ito. Binago ng Wild OS ang isang setting na maaaring maging sanhi nito. Mag-restart para magamit ang bagong setting.</translation>
+        </message>
     </context>
     <context>
         <name>SearchingFilesPage</name>

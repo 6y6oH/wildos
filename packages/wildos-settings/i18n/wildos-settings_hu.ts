@@ -19889,6 +19889,10 @@
             <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
             <translation>A háttér változatlan marad. Az MP4 vagy WebM videók általában működnek.</translation>
         </message>
+        <message>
+            <source>Your graphics card stopped responding the last time this PC was on. Wild OS changed a setting that can cause this. Restart to use the new setting.</source>
+            <translation>A videokártya nem válaszolt, amikor ez a számítógép legutóbb be volt kapcsolva. A Wild OS módosított egy beállítást, amely ezt okozhatja. Az új beállítás használatához indítsa újra a számítógépet.</translation>
+        </message>
     </context>
     <context>
         <name>SearchingFilesPage</name>

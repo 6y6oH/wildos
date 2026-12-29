@@ -1609,6 +1609,12 @@
             <source>Cancel</source>
             <translation>ยกเลิก</translation>
         </message>
+        <message numerus="yes">
+            <source>Speed: %Ln items a minute</source>
+            <translation>
+                <numerusform>ความเร็ว: %Ln รายการต่อนาที</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>LayoutGrid</name>

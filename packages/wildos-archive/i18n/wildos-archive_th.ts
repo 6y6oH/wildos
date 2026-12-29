@@ -821,6 +821,10 @@
             <source>Couldn't save %1: a file with that name is there now.</source>
             <translation>ไม่สามารถบันทึก %1: ขณะนี้มีไฟล์ชื่อนั้นอยู่แล้ว</translation>
         </message>
+        <message>
+            <source>This archive is split into parts, and %1 isn't here. Put all the parts in one folder, then open it again.</source>
+            <translation>ไฟล์บีบอัดนี้ถูกแบ่งเป็นหลายส่วน และไม่มี %1 อยู่ที่นี่ ใส่ทุกส่วนไว้ในโฟลเดอร์เดียวกัน แล้วเปิดอีกครั้ง</translation>
+        </message>
     </context>
     <context>
         <name>StartView</name>

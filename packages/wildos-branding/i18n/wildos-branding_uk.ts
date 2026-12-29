@@ -1611,6 +1611,14 @@
                 <numerusform>%1 %Ln елементів</numerusform>
             </translation>
         </message>
+        <message numerus="yes">
+            <source>Speed: %Ln items a minute</source>
+            <translation>
+                <numerusform>Швидкість: %Ln елемент за хвилину</numerusform>
+                <numerusform>Швидкість: %Ln елементи за хвилину</numerusform>
+                <numerusform>Швидкість: %Ln елементів за хвилину</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>LayoutGrid</name>

@@ -1610,6 +1610,13 @@
             <source>Cancel</source>
             <translation>रद्द करा</translation>
         </message>
+        <message numerus="yes">
+            <source>Speed: %Ln items a minute</source>
+            <translation>
+                <numerusform>गती: मिनिटाला %Ln आयटम</numerusform>
+                <numerusform>गती: मिनिटाला %Ln आयटम</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>LayoutGrid</name>

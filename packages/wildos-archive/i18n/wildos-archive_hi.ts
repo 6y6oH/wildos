@@ -821,6 +821,10 @@
             <source>Couldn't save %1: a file with that name is there now.</source>
             <translation>%1 सहेजा नहीं जा सका: उस नाम की फ़ाइल अब वहाँ है।</translation>
         </message>
+        <message>
+            <source>This archive is split into parts, and %1 isn't here. Put all the parts in one folder, then open it again.</source>
+            <translation>यह आर्काइव कई भागों में बँटा है और %1 यहाँ नहीं है। सभी भागों को एक ही फ़ोल्डर में रखें, फिर इसे दोबारा खोलें।</translation>
+        </message>
     </context>
     <context>
         <name>StartView</name>

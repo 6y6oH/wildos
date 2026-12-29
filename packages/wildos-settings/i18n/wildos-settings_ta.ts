@@ -19904,6 +19904,10 @@
             <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
             <translation>உங்கள் பின்னணி முன்பு இருந்தபடியே உள்ளது. MP4 அல்லது WebM வீடியோ பொதுவாக வேலை செய்யும்.</translation>
         </message>
+        <message>
+            <source>Your graphics card stopped responding the last time this PC was on. Wild OS changed a setting that can cause this. Restart to use the new setting.</source>
+            <translation>இந்தக் கணினி கடைசியாக இயக்கத்தில் இருந்தபோது உங்கள் வரைகலை அட்டை பதிலளிப்பதை நிறுத்தியது. இதற்குக் காரணமாக இருக்கக்கூடிய ஓர் அமைப்பை Wild OS மாற்றியுள்ளது. புதிய அமைப்பைப் பயன்படுத்த மறுதொடக்கம் செய்யவும்.</translation>
+        </message>
     </context>
     <context>
         <name>SearchingFilesPage</name>

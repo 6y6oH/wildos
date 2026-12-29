@@ -19904,6 +19904,10 @@
             <source>Save memory compresses memory that hasn't been used for a while, so Wild OS uses less. Apps can open a little slower after the PC has been idle. You can change this any time in Settings &gt; Power.</source>
             <translation>Säästä muistia -toiminto pakkaa muistia, jota ei ole käytetty vähään aikaan, jotta Wild OS käyttää sitä vähemmän. Sovellukset voivat avautua hieman hitaammin, kun tietokone on ollut käyttämättömänä. Voit muuttaa tätä milloin tahansa kohdassa Asetukset &gt; Virta.</translation>
         </message>
+        <message>
+            <source>Your graphics card stopped responding the last time this PC was on. Wild OS changed a setting that can cause this. Restart to use the new setting.</source>
+            <translation>Näytönohjaimesi lakkasi vastaamasta, kun tämä tietokone oli viimeksi päällä. Wild OS muutti asetusta, joka voi aiheuttaa tämän. Ota uusi asetus käyttöön käynnistämällä uudelleen.</translation>
+        </message>
     </context>
     <context>
         <name>SearchingFilesPage</name>

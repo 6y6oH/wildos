@@ -821,6 +821,10 @@
             <source>Couldn't save %1: a file with that name is there now.</source>
             <translation>%1 సేవ్ చేయడం సాధ్యం కాలేదు: ఆ పేరుతో ఒక ఫైల్ ఇప్పుడు ఉంది.</translation>
         </message>
+        <message>
+            <source>This archive is split into parts, and %1 isn't here. Put all the parts in one folder, then open it again.</source>
+            <translation>ఈ ఆర్కైవ్ భాగాలుగా విభజించబడింది, %1 ఇక్కడ లేదు. అన్ని భాగాలను ఒకే ఫోల్డర్‌లో ఉంచి, మళ్లీ తెరవండి.</translation>
+        </message>
     </context>
     <context>
         <name>StartView</name>

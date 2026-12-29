@@ -1611,6 +1611,14 @@
                 <numerusform>%1 %Ln элементов</numerusform>
             </translation>
         </message>
+        <message numerus="yes">
+            <source>Speed: %Ln items a minute</source>
+            <translation>
+                <numerusform>Скорость: %Ln объект в минуту</numerusform>
+                <numerusform>Скорость: %Ln объекта в минуту</numerusform>
+                <numerusform>Скорость: %Ln объектов в минуту</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>LayoutGrid</name>

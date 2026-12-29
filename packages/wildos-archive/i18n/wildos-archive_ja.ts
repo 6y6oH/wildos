@@ -821,6 +821,10 @@
             <source>Couldn't save %1: a file with that name is there now.</source>
             <translation>%1 を保存できませんでした: 同じ名前のファイルが既にあります。</translation>
         </message>
+        <message>
+            <source>This archive is split into parts, and %1 isn't here. Put all the parts in one folder, then open it again.</source>
+            <translation>このアーカイブは複数のパートに分割されていますが、%1 がここにありません。すべてのパートを 1 つのフォルダーに入れてから、もう一度開いてください。</translation>
+        </message>
     </context>
     <context>
         <name>StartView</name>

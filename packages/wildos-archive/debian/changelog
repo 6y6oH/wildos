@@ -1,3 +1,10 @@
+wildos-archive (0.1.18) trixie; urgency=medium
+
+  * RAR archives split into parts extract whole, and Archive says which part
+    is missing (#701).
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 08:06:05 +0000
+
 wildos-archive (0.1.17) trixie; urgency=medium
 
   * Hovers fade in without passing through grey (#609).

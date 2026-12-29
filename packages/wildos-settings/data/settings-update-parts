@@ -11,8 +11,8 @@ Only for a package that did not come from Wild OS's, Debian's or
 Kicksecure's own servers (one of theirs is put right by its next update),
 and only for a part no source has in any version. One that can be had is
 left to apt to install. One that is only too old here gets no stand-in: apt
-could then take it for the real libc6, say, and let that go. Each stand-in is marked as installed automatically,
-so it goes once the app does.
+could then take it for the real libc6, say, and let that go. Each stand-in is
+marked as installed automatically, so it goes once the app does.
 
 Runs as root from settings-update-repair, with nothing to say what to do.
 Prints what it made. Exit 0 also when there was nothing to do.

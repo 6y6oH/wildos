@@ -821,6 +821,10 @@
             <source>Couldn't save %1: a file with that name is there now.</source>
             <translation>No s'ha pogut desar %1: ara hi ha un fitxer amb aquest nom.</translation>
         </message>
+        <message>
+            <source>This archive is split into parts, and %1 isn't here. Put all the parts in one folder, then open it again.</source>
+            <translation>Aquest arxiu està dividit en parts i falta %1. Posa totes les parts en una mateixa carpeta i torna'l a obrir.</translation>
+        </message>
     </context>
     <context>
         <name>StartView</name>

@@ -19964,6 +19964,10 @@
             <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
             <translation>بقيت خلفيتك كما كانت. عادةً ما يعمل فيديو بتنسيق MP4 أو WebM.</translation>
         </message>
+        <message>
+            <source>Your graphics card stopped responding the last time this PC was on. Wild OS changed a setting that can cause this. Restart to use the new setting.</source>
+            <translation>توقفت بطاقة الرسومات عن الاستجابة في آخر مرة كان فيها هذا الكمبيوتر قيد التشغيل. غيّر Wild OS إعدادًا قد يتسبب في ذلك. أعد التشغيل لاستخدام الإعداد الجديد.</translation>
+        </message>
     </context>
     <context>
         <name>SearchingFilesPage</name>

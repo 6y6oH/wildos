@@ -1609,6 +1609,12 @@
                 <numerusform>%1 항목 %Ln개</numerusform>
             </translation>
         </message>
+        <message numerus="yes">
+            <source>Speed: %Ln items a minute</source>
+            <translation>
+                <numerusform>속도: 분당 %Ln개 항목</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>LayoutGrid</name>

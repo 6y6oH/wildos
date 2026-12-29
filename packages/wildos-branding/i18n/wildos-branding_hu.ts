@@ -1609,6 +1609,12 @@
                 <numerusform>%1 %Ln elem</numerusform>
             </translation>
         </message>
+        <message numerus="yes">
+            <source>Speed: %Ln items a minute</source>
+            <translation>
+                <numerusform>Sebesség: %Ln elem percenként</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>LayoutGrid</name>

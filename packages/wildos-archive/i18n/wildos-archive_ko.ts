@@ -821,6 +821,10 @@
             <source>Couldn't save %1: a file with that name is there now.</source>
             <translation>%1을(를) 저장할 수 없습니다. 같은 이름의 파일이 지금 있습니다.</translation>
         </message>
+        <message>
+            <source>This archive is split into parts, and %1 isn't here. Put all the parts in one folder, then open it again.</source>
+            <translation>이 압축 파일은 여러 부분으로 나뉘어 있는데 %1 파일이 여기에 없습니다. 모든 부분을 한 폴더에 넣은 다음 다시 여세요.</translation>
+        </message>
     </context>
     <context>
         <name>StartView</name>

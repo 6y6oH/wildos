@@ -1610,6 +1610,13 @@
                 <numerusform>%1 %Ln elementi</numerusform>
             </translation>
         </message>
+        <message numerus="yes">
+            <source>Speed: %Ln items a minute</source>
+            <translation>
+                <numerusform>Velocità: %Ln elemento al minuto</numerusform>
+                <numerusform>Velocità: %Ln elementi al minuto</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>LayoutGrid</name>

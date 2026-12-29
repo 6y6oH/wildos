@@ -821,6 +821,10 @@
             <source>Couldn't save %1: a file with that name is there now.</source>
             <translation>%1 ஐச் சேமிக்க முடியவில்லை: அந்தப் பெயரில் ஒரு கோப்பு இப்போது உள்ளது.</translation>
         </message>
+        <message>
+            <source>This archive is split into parts, and %1 isn't here. Put all the parts in one folder, then open it again.</source>
+            <translation>இந்தக் காப்பகம் பகுதிகளாகப் பிரிக்கப்பட்டுள்ளது, %1 இங்கே இல்லை. எல்லாப் பகுதிகளையும் ஒரே கோப்புறையில் வைத்து, மீண்டும் திறக்கவும்.</translation>
+        </message>
     </context>
     <context>
         <name>StartView</name>

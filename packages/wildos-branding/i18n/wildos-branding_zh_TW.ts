@@ -1609,6 +1609,12 @@
                 <numerusform>%1 %Ln 個項目</numerusform>
             </translation>
         </message>
+        <message numerus="yes">
+            <source>Speed: %Ln items a minute</source>
+            <translation>
+                <numerusform>速度：每分鐘 %Ln 個項目</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>LayoutGrid</name>

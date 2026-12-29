@@ -1612,6 +1612,15 @@
             <source>Cancel</source>
             <translation>Prekliči</translation>
         </message>
+        <message numerus="yes">
+            <source>Speed: %Ln items a minute</source>
+            <translation>
+                <numerusform>Hitrost: %Ln element na minuto</numerusform>
+                <numerusform>Hitrost: %Ln elementa na minuto</numerusform>
+                <numerusform>Hitrost: %Ln elementi na minuto</numerusform>
+                <numerusform>Hitrost: %Ln elementov na minuto</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>LayoutGrid</name>

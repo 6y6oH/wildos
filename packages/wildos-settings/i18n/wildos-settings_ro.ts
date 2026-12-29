@@ -19919,6 +19919,10 @@
             <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
             <translation>Fundalul dvs. rămâne așa cum era. Un videoclip MP4 sau WebM funcționează de obicei.</translation>
         </message>
+        <message>
+            <source>Your graphics card stopped responding the last time this PC was on. Wild OS changed a setting that can cause this. Restart to use the new setting.</source>
+            <translation>Placa dvs. grafică nu a mai răspuns ultima dată când acest PC a fost pornit. Wild OS a modificat o setare care poate cauza acest lucru. Reporniți pentru a folosi noua setare.</translation>
+        </message>
     </context>
     <context>
         <name>SearchingFilesPage</name>

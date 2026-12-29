@@ -1611,6 +1611,14 @@
             <source>Cancel</source>
             <translation>Atšaukti</translation>
         </message>
+        <message numerus="yes">
+            <source>Speed: %Ln items a minute</source>
+            <translation>
+                <numerusform>Greitis: %Ln elementas per minutę</numerusform>
+                <numerusform>Greitis: %Ln elementai per minutę</numerusform>
+                <numerusform>Greitis: %Ln elementų per minutę</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>LayoutGrid</name>

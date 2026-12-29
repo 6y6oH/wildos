@@ -19889,6 +19889,10 @@
             <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
             <translation>배경은 그대로 유지됩니다. MP4 또는 WebM 동영상은 대부분 사용할 수 있습니다.</translation>
         </message>
+        <message>
+            <source>Your graphics card stopped responding the last time this PC was on. Wild OS changed a setting that can cause this. Restart to use the new setting.</source>
+            <translation>이 PC가 마지막으로 켜져 있을 때 그래픽 카드가 응답하지 않았습니다. Wild OS에서 원인이 될 수 있는 설정을 변경했습니다. 새 설정을 사용하려면 다시 시작하세요.</translation>
+        </message>
     </context>
     <context>
         <name>SearchingFilesPage</name>

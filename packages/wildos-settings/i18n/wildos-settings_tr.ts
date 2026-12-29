@@ -19889,6 +19889,10 @@
             <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
             <translation>Arka planınız olduğu gibi kalıyor. MP4 veya WebM videolar genellikle çalışır.</translation>
         </message>
+        <message>
+            <source>Your graphics card stopped responding the last time this PC was on. Wild OS changed a setting that can cause this. Restart to use the new setting.</source>
+            <translation>Bu bilgisayar son açık olduğunda grafik kartınız yanıt vermeyi durdurdu. Wild OS, buna neden olabilecek bir ayarı değiştirdi. Yeni ayarı kullanmak için yeniden başlatın.</translation>
+        </message>
     </context>
     <context>
         <name>SearchingFilesPage</name>

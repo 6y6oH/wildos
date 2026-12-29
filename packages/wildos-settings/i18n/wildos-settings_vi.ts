@@ -19889,6 +19889,10 @@
             <source>Save memory compresses memory that hasn't been used for a while, so Wild OS uses less. Apps can open a little slower after the PC has been idle. You can change this any time in Settings &gt; Power.</source>
             <translation>Tiết kiệm bộ nhớ sẽ nén phần bộ nhớ đã lâu không dùng để Wild OS dùng ít hơn. Ứng dụng có thể mở chậm hơn một chút sau khi PC không hoạt động. Bạn có thể thay đổi bất cứ lúc nào trong Cài đặt &gt; Nguồn.</translation>
         </message>
+        <message>
+            <source>Your graphics card stopped responding the last time this PC was on. Wild OS changed a setting that can cause this. Restart to use the new setting.</source>
+            <translation>Card đồ họa của bạn đã ngừng phản hồi trong lần gần nhất PC này được bật. Wild OS đã thay đổi một cài đặt có thể gây ra điều này. Khởi động lại để sử dụng cài đặt mới.</translation>
+        </message>
     </context>
     <context>
         <name>SearchingFilesPage</name>

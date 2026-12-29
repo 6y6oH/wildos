@@ -19904,6 +19904,10 @@
             <source>Save memory compresses memory that hasn't been used for a while, so Wild OS uses less. Apps can open a little slower after the PC has been idle. You can change this any time in Settings &gt; Power.</source>
             <translation>মেমরি বাঁচান কিছুক্ষণ ব্যবহার না হওয়া মেমরি কমপ্রেস করে, যাতে Wild OS কম মেমরি নেয়। পিসি কিছুক্ষণ অলস থাকার পর অ্যাপ খুলতে একটু বেশি সময় লাগতে পারে। সেটিংস &gt; পাওয়ার থেকে যেকোনও সময় এটি বদলাতে পারেন।</translation>
         </message>
+        <message>
+            <source>Your graphics card stopped responding the last time this PC was on. Wild OS changed a setting that can cause this. Restart to use the new setting.</source>
+            <translation>এই পিসি শেষবার চালু থাকার সময় আপনার গ্রাফিক্স কার্ড সাড়া দেওয়া বন্ধ করেছিল। এর কারণ হতে পারে এমন একটি সেটিং Wild OS বদলে দিয়েছে। নতুন সেটিং ব্যবহার করতে রিস্টার্ট করুন।</translation>
+        </message>
     </context>
     <context>
         <name>SearchingFilesPage</name>

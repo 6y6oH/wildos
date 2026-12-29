@@ -19919,6 +19919,10 @@
             <source>Save memory compresses memory that hasn't been used for a while, so Wild OS uses less. Apps can open a little slower after the PC has been idle. You can change this any time in Settings &gt; Power.</source>
             <translation>Štedi memoriju komprimira memoriju koja se neko vrijeme nije koristila, pa Wild OS troši manje. Aplikacije se mogu otvarati malo sporije nakon mirovanja računala. To možete promijeniti u bilo kojem trenutku u Postavke &gt; Napajanje.</translation>
         </message>
+        <message>
+            <source>Your graphics card stopped responding the last time this PC was on. Wild OS changed a setting that can cause this. Restart to use the new setting.</source>
+            <translation>Vaša grafička kartica prestala je reagirati kad je ovo računalo zadnji put bilo uključeno. Wild OS je promijenio postavku koja to može uzrokovati. Ponovno pokrenite računalo da biste koristili novu postavku.</translation>
+        </message>
     </context>
     <context>
         <name>SearchingFilesPage</name>

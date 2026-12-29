@@ -1609,6 +1609,12 @@
                 <numerusform>%1 %Ln mục</numerusform>
             </translation>
         </message>
+        <message numerus="yes">
+            <source>Speed: %Ln items a minute</source>
+            <translation>
+                <numerusform>Tốc độ: %Ln mục mỗi phút</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>LayoutGrid</name>

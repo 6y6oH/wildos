@@ -19904,6 +19904,10 @@
             <source>Your background stays as it was. An MP4 or WebM video usually works.</source>
             <translation>Din bakgrund är som den var. En MP4- eller WebM-video brukar fungera.</translation>
         </message>
+        <message>
+            <source>Your graphics card stopped responding the last time this PC was on. Wild OS changed a setting that can cause this. Restart to use the new setting.</source>
+            <translation>Grafikkortet slutade svara senast den här datorn var på. Wild OS har ändrat en inställning som kan vara orsaken. Starta om för att använda den nya inställningen.</translation>
+        </message>
     </context>
     <context>
         <name>SearchingFilesPage</name>

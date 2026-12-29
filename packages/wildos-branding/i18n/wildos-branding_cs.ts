@@ -1611,6 +1611,14 @@
                 <numerusform>%1 %Ln položek</numerusform>
             </translation>
         </message>
+        <message numerus="yes">
+            <source>Speed: %Ln items a minute</source>
+            <translation>
+                <numerusform>Rychlost: %Ln položka za minutu</numerusform>
+                <numerusform>Rychlost: %Ln položky za minutu</numerusform>
+                <numerusform>Rychlost: %Ln položek za minutu</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>LayoutGrid</name>

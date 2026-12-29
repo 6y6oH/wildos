@@ -19904,6 +19904,10 @@
             <source>Save memory compresses memory that hasn't been used for a while, so Wild OS uses less. Apps can open a little slower after the PC has been idle. You can change this any time in Settings &gt; Power.</source>
             <translation>Estalvia memòria comprimeix la memòria que fa estona que no s'utilitza perquè Wild OS n'ocupi menys. Les aplicacions poden obrir-se una mica més a poc a poc quan el PC ha estat inactiu. Pots canviar-ho quan vulguis a Configuració &gt; Energia.</translation>
         </message>
+        <message>
+            <source>Your graphics card stopped responding the last time this PC was on. Wild OS changed a setting that can cause this. Restart to use the new setting.</source>
+            <translation>La targeta gràfica va deixar de respondre l'última vegada que aquest PC estava engegat. Wild OS ha canviat un paràmetre que ho pot causar. Reinicia per utilitzar el paràmetre nou.</translation>
+        </message>
     </context>
     <context>
         <name>SearchingFilesPage</name>

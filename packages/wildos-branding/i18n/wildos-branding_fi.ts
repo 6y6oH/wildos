@@ -1610,6 +1610,13 @@
             <source>Cancel</source>
             <translation>Peruuta</translation>
         </message>
+        <message numerus="yes">
+            <source>Speed: %Ln items a minute</source>
+            <translation>
+                <numerusform>Nopeus: %Ln kohde minuutissa</numerusform>
+                <numerusform>Nopeus: %Ln kohdetta minuutissa</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>LayoutGrid</name>

@@ -1614,6 +1614,17 @@
                 <numerusform>%1 %Ln عنصر</numerusform>
             </translation>
         </message>
+        <message numerus="yes">
+            <source>Speed: %Ln items a minute</source>
+            <translation>
+                <numerusform>السرعة: %Ln عنصر في الدقيقة</numerusform>
+                <numerusform>السرعة: عنصر واحد (%Ln) في الدقيقة</numerusform>
+                <numerusform>السرعة: عنصران (%Ln) في الدقيقة</numerusform>
+                <numerusform>السرعة: %Ln عناصر في الدقيقة</numerusform>
+                <numerusform>السرعة: %Ln عنصرًا في الدقيقة</numerusform>
+                <numerusform>السرعة: %Ln عنصر في الدقيقة</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>LayoutGrid</name>

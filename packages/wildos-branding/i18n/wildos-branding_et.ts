@@ -1610,6 +1610,13 @@
             <source>Cancel</source>
             <translation>Loobu</translation>
         </message>
+        <message numerus="yes">
+            <source>Speed: %Ln items a minute</source>
+            <translation>
+                <numerusform>Kiirus: %Ln üksus minutis</numerusform>
+                <numerusform>Kiirus: %Ln üksust minutis</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>LayoutGrid</name>

@@ -1610,6 +1610,13 @@
             <source>Cancel</source>
             <translation>Annuller</translation>
         </message>
+        <message numerus="yes">
+            <source>Speed: %Ln items a minute</source>
+            <translation>
+                <numerusform>Hastighed: %Ln element i minuttet</numerusform>
+                <numerusform>Hastighed: %Ln elementer i minuttet</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>LayoutGrid</name>

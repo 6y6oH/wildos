@@ -1611,6 +1611,14 @@
             <source>Cancel</source>
             <translation>Откажи</translation>
         </message>
+        <message numerus="yes">
+            <source>Speed: %Ln items a minute</source>
+            <translation>
+                <numerusform>Брзина: %Ln ставка у минуту</numerusform>
+                <numerusform>Брзина: %Ln ставке у минуту</numerusform>
+                <numerusform>Брзина: %Ln ставки у минуту</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>LayoutGrid</name>

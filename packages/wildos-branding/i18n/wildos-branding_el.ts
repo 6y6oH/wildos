@@ -1610,6 +1610,13 @@
                 <numerusform>%1 %Ln στοιχεία</numerusform>
             </translation>
         </message>
+        <message numerus="yes">
+            <source>Speed: %Ln items a minute</source>
+            <translation>
+                <numerusform>Ταχύτητα: %Ln στοιχείο το λεπτό</numerusform>
+                <numerusform>Ταχύτητα: %Ln στοιχεία το λεπτό</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>LayoutGrid</name>

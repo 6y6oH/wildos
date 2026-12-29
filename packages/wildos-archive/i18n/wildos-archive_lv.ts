@@ -821,6 +821,10 @@
             <source>Couldn't save %1: a file with that name is there now.</source>
             <translation>Neizdevās saglabāt %1: tagad tur ir fails ar tādu nosaukumu.</translation>
         </message>
+        <message>
+            <source>This archive is split into parts, and %1 isn't here. Put all the parts in one folder, then open it again.</source>
+            <translation>Šis arhīvs ir sadalīts daļās, un %1 šeit nav. Ielieciet visas daļas vienā mapē un atveriet to vēlreiz.</translation>
+        </message>
     </context>
     <context>
         <name>StartView</name>

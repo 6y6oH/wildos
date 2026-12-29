@@ -1610,6 +1610,13 @@
             <source>Cancel</source>
             <translation>Kanselahin</translation>
         </message>
+        <message numerus="yes">
+            <source>Speed: %Ln items a minute</source>
+            <translation>
+                <numerusform>Bilis: %Ln item bawat minuto</numerusform>
+                <numerusform>Bilis: %Ln na item bawat minuto</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>LayoutGrid</name>

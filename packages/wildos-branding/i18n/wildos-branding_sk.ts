@@ -1611,6 +1611,14 @@
             <source>Cancel</source>
             <translation>Zrušiť</translation>
         </message>
+        <message numerus="yes">
+            <source>Speed: %Ln items a minute</source>
+            <translation>
+                <numerusform>Rýchlosť: %Ln položka za minútu</numerusform>
+                <numerusform>Rýchlosť: %Ln položky za minútu</numerusform>
+                <numerusform>Rýchlosť: %Ln položiek za minútu</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>LayoutGrid</name>

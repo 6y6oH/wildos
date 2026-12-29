@@ -821,6 +821,10 @@
             <source>Couldn't save %1: a file with that name is there now.</source>
             <translation>Não foi possível guardar %1: existe agora um ficheiro com esse nome.</translation>
         </message>
+        <message>
+            <source>This archive is split into parts, and %1 isn't here. Put all the parts in one folder, then open it again.</source>
+            <translation>Este arquivo está dividido em partes e falta %1. Coloque todas as partes na mesma pasta e abra-o novamente.</translation>
+        </message>
     </context>
     <context>
         <name>StartView</name>

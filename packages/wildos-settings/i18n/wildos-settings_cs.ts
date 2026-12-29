@@ -19919,6 +19919,10 @@
             <source>Save memory compresses memory that hasn't been used for a while, so Wild OS uses less. Apps can open a little slower after the PC has been idle. You can change this any time in Settings &gt; Power.</source>
             <translation>Funkce Šetřit paměť komprimuje paměť, která se nějakou dobu nepoužívala, takže jí Wild OS spotřebuje méně. Po delší nečinnosti počítače se aplikace můžou otevírat o něco pomaleji. Kdykoli to můžete změnit v Nastavení &gt; Napájení.</translation>
         </message>
+        <message>
+            <source>Your graphics card stopped responding the last time this PC was on. Wild OS changed a setting that can cause this. Restart to use the new setting.</source>
+            <translation>Když byl tento počítač naposledy zapnutý, grafická karta přestala reagovat. Wild OS změnil nastavení, které to může způsobovat. Restartujte, aby se nové nastavení začalo používat.</translation>
+        </message>
     </context>
     <context>
         <name>SearchingFilesPage</name>

@@ -821,6 +821,10 @@
             <source>Couldn't save %1: a file with that name is there now.</source>
             <translation>Hindi ma-save ang %1: may file nang may ganoong pangalan ngayon.</translation>
         </message>
+        <message>
+            <source>This archive is split into parts, and %1 isn't here. Put all the parts in one folder, then open it again.</source>
+            <translation>Hinati sa mga bahagi ang archive na ito, at wala rito ang %1. Ilagay ang lahat ng bahagi sa iisang folder, pagkatapos ay buksan itong muli.</translation>
+        </message>
     </context>
     <context>
         <name>StartView</name>

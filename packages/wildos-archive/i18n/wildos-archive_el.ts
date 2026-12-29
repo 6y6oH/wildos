@@ -821,6 +821,10 @@
             <source>Couldn't save %1: a file with that name is there now.</source>
             <translation>Δεν ήταν δυνατή η αποθήκευση του %1: υπάρχει πλέον αρχείο με αυτό το όνομα.</translation>
         </message>
+        <message>
+            <source>This archive is split into parts, and %1 isn't here. Put all the parts in one folder, then open it again.</source>
+            <translation>Αυτό το αρχείο είναι χωρισμένο σε μέρη και το %1 λείπει. Βάλτε όλα τα μέρη σε έναν φάκελο και ανοίξτε το ξανά.</translation>
+        </message>
     </context>
     <context>
         <name>StartView</name>
