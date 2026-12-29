@@ -7,7 +7,7 @@
 #include <QDBusReply>
 #include <QFile>
 #include <QProcess>
-#include <QTcpSocket>
+#include <QSslSocket>
 
 #include <array>
 
@@ -100,7 +100,9 @@ void DnsRoad::look()
     m_network = active;
     m_device = nmValue(devices.constFirst().path(), managerInterface + QStringLiteral(".Device"), QStringLiteral("Interface")).toString();
     m_provider = choice;
-    m_server = NetShared::serverAddress(QString::fromLatin1(provider->ipv4).section(QLatin1Char(','), 0, 0));
+    const QString first = QString::fromLatin1(provider->ipv4).section(QLatin1Char(','), 0, 0);
+    m_server = NetShared::serverAddress(first);
+    m_serverName = first.section(QLatin1Char('#'), 1);
     tryDirect();
 }
 
@@ -110,7 +112,9 @@ void DnsRoad::tryDirect()
         return;
     }
     const int round = m_round;
-    auto socket = new QTcpSocket(this);
+    // As far as a checked certificate: some networks pick up on this port and
+    // then break the encryption, and nothing would ever be looked up.
+    auto socket = new QSslSocket(this);
     auto done = [this, socket, round](bool ok) {
         socket->disconnect(this);
         socket->abort();
@@ -126,10 +130,10 @@ void DnsRoad::tryDirect()
             tryWeb();
         }
     };
-    connect(socket, &QTcpSocket::connected, this, [done] { done(true); });
-    connect(socket, &QTcpSocket::errorOccurred, this, [done] { done(false); });
+    connect(socket, &QSslSocket::encrypted, this, [done] { done(true); });
+    connect(socket, &QSslSocket::errorOccurred, this, [done] { done(false); });
     QTimer::singleShot(directTimeout, socket, [done] { done(false); });
-    socket->connectToHost(m_server, 853);
+    socket->connectToHostEncrypted(m_server, 853, m_serverName);
 }
 
 // Asks for a name every resolver knows, over HTTPS with the certificate

@@ -33,6 +33,7 @@ private:
     QString m_device;
     QString m_provider;
     QString m_server;
+    QString m_serverName;
     bool m_web = false;
     int m_tries = 0;
     int m_round = 0;

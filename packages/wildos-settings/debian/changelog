@@ -1,3 +1,11 @@
+wildos-settings (0.1.372) trixie; urgency=medium
+
+  * Websites open on a network that answers on encrypted DNS's own port but
+    breaks the encryption. Only whether the port answered was checked, so the
+    lookups never moved to HTTPS, which gets through (#740).
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 29 Dec 2026 18:40:00 +0000
+
 wildos-settings (0.1.371) trixie; urgency=medium
 
   * System > History opens at once however many events it holds. Every crash
