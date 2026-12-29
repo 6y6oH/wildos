@@ -22,15 +22,20 @@ PageScroll {
     readonly property string periodWords: period === "today" ? qsTr("today") : period === "week" ? qsTr("this week") : qsTr("in the last 30 days")
     readonly property string periodSpan: period === "today" ? qsTr("today") : period === "week" ? qsTr("in the last 7 days") : qsTr("in the last 30 days")
 
-    // Every event in the period, with its words.
-    readonly property var inPeriod: History.events.filter(e => e.when >= periodStart).map(e => ({ event: e, words: HistoryWords.describe(e, History.events) }))
-    readonly property int problems: inPeriod.filter(x => x.words.problem).length
+    readonly property var events: History.events
+    readonly property var inPeriod: {
+        const from = periodStart;
+        return events.filter(e => e.when >= from);
+    }
+    readonly property int problems: inPeriod.filter(e => HistoryWords.isProblem(e)).length
     // "camera" is the camera and microphone lights' This week link, not one
     // of the filters on the page.
-    readonly property var shown: unreadable ? [] : inPeriod.filter(x => filter === "all" ? true : filter === "problems" ? x.words.problem
-        : filter === "camera" ? x.event.kind === "device-use" : filter === "screen" ? screenKinds.includes(x.event.kind) : x.words.group === filter)
+    readonly property var shown: unreadable ? [] : filter === "all" ? inPeriod
+        : inPeriod.filter(e => filter === "problems" ? HistoryWords.isProblem(e) : filter === "camera" ? e.kind === "device-use"
+            : filter === "screen" ? screenKinds.includes(e.kind) : HistoryWords.group(e) === filter)
     // Sleep and lock: what a person sees as the screen going away.
     readonly property var screenKinds: ["sleep", "lid-on", "saver", "lock", "unlock"]
+    readonly property bool waiting: History.loading && events.length === 0
     readonly property bool unreadable: History.problem === "unreadable"
 
     // [{ label, rows: [{event, words}] }], newest day first.
@@ -38,12 +43,12 @@ PageScroll {
         const out = [];
         const list = shown.slice(0, limit);
         for (let i = 0; i < list.length; ++i) {
-            const day = Format.day(list[i].event.when);
+            const day = Format.day(list[i].when);
             const label = day === "today" ? qsTr("Today") : day === "yesterday" ? qsTr("Yesterday") : day;
             if (out.length === 0 || out[out.length - 1].label !== label) {
                 out.push({ label: label, rows: [] });
             }
-            out[out.length - 1].rows.push(list[i]);
+            out[out.length - 1].rows.push({ event: list[i], words: HistoryWords.describe(list[i]) });
         }
         return out;
     }
@@ -77,7 +82,7 @@ PageScroll {
     function exportText() {
         const head = qsTr("Wild OS history: %1, %2").arg(filterName()).arg(page.periodSpan) + "\n"
             + qsTr("Saved %1 at %2 from Settings > System > History").arg(Format.longDate(new Date())).arg(Format.time(new Date())) + "\n";
-        const body = page.shown.map(x => HistoryWords.fullText(x.event, History.events)).join("\n----------------------------------------\n\n");
+        const body = page.shown.map(e => HistoryWords.fullText(e)).join("\n----------------------------------------\n\n");
         return head + "\n" + (body.length > 0 ? body : emptyText() + "\n");
     }
 
@@ -155,6 +160,7 @@ PageScroll {
                     UI.Label {
                         Layout.fillWidth: true
                         text: page.unreadable ? qsTr("History can't be shown")
+                            : page.waiting ? qsTr("Looking at what happened…")
                             : page.problems === 1 ? qsTr("1 thing worth a look %1").arg(page.periodWords)
                             : page.problems > 0 ? qsTr("%1 things worth a look %2").arg(page.problems).arg(page.periodWords)
                             : qsTr("Nothing needs a look %1").arg(page.periodWords)
@@ -165,6 +171,7 @@ PageScroll {
 
                     UI.Label {
                         Layout.fillWidth: true
+                        visible: !page.waiting
                         text: page.unreadable ? qsTr("%1 Restarting the PC usually fixes this.").arg(History.problemDetail)
                             : page.problems > 0 ? qsTr("Everything else went as it should. Choose Problems to see only those.")
                             : qsTr("Everything went as it should.")
@@ -400,7 +407,7 @@ PageScroll {
                 anchors.leftMargin: 18
                 anchors.rightMargin: 18
                 anchors.verticalCenter: parent.verticalCenter
-                text: History.loading && History.events.length === 0 ? qsTr("Looking at what happened…") : page.emptyText()
+                text: page.waiting ? qsTr("Looking at what happened…") : page.emptyText()
                 size: 13
                 color: UI.Style.inkMuted
             }
