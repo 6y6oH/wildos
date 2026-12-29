@@ -246,10 +246,7 @@ void OpeningEffect::Show(const QString &id, const QString &state, const QByteArr
     picture.loadFromData(icon);
     item.scene.setIcon(picture);
     takePress(item);
-    // It waits on the taskbar from the start and nothing comes up over what
-    // someone is doing. A click on its button there brings it up (Raise).
-    item.parked = true;
-    changed();
+    lift(item);
 }
 
 OpeningEffect::Item *OpeningEffect::add(const QString &id)
@@ -285,6 +282,30 @@ bool OpeningEffect::takePress(Item &item)
     return true;
 }
 
+void OpeningEffect::lift(Item &item)
+{
+    if (Item *before = middle()) {
+        park(*before);
+    }
+    if (!item.screen) {
+        item.screen = effects->activeScreen();
+    }
+    place(item);
+    item.escapeArmed = m_typedTime < item.askedAt && m_pressTime < item.askedAt;
+    m_slowFrames = 0;
+    m_frames = 0;
+    m_lastFrame = 0;
+    std::optional<QPointF> from;
+    if (item.origin && !item.fromBar) {
+        from = *item.origin - centre(item);
+    } else {
+        from = barPoint(item);
+    }
+    item.scene.lift(from, now(), false, item.askedAt);
+    repaint(item);
+    changed();
+}
+
 void OpeningEffect::place(Item &item)
 {
     if (item.screen) {
@@ -299,7 +320,6 @@ void OpeningEffect::Update(const QString &id, const QString &state)
         return;
     }
     const QString line = item->scene.content().line;
-    const bool words = item->scene.content().words;
     read(*item, state);
     if (m_hoverItem == id && !m_hoverButton.isEmpty()) {
         // The buttons may have changed under the pointer.
@@ -308,7 +328,7 @@ void OpeningEffect::Update(const QString &id, const QString &state)
         hold(over, button);
     }
     repaint(*item);
-    if (line != item->scene.content().line || words != item->scene.content().words) {
+    if (line != item->scene.content().line) {
         changed();
     }
 }
@@ -362,7 +382,7 @@ QString OpeningEffect::Waiting() const
         out.append(QJsonObject{{QStringLiteral("id"), item->id},
                                {QStringLiteral("app"), item->app},
                                {QStringLiteral("title"), item->title},
-                               {QStringLiteral("line"), item->scene.content().words ? item->scene.content().line : QString()},
+                               {QStringLiteral("line"), item->scene.content().line},
                                {QStringLiteral("parked"), item->parked}});
     }
     return QString::fromUtf8(QJsonDocument(out).toJson(QJsonDocument::Compact));
@@ -516,8 +536,7 @@ void OpeningEffect::windowAdded(EffectWindow *w)
     if (front == w->window()) {
         front = m_active == front ? m_activeBefore : m_active;
     }
-    // What was typed to open it, in Start's search, doesn't count.
-    const bool typing = item->parked && m_typedTime > item->askedAt && t - m_typedTime < typingMs && front && !front->isDeleted() && front->isNormalWindow() && !front->isMinimized();
+    const bool typing = item->parked && t - m_typedTime < typingMs && front && !front->isDeleted() && front->isNormalWindow() && !front->isMinimized();
     if (m_hoverItem == item->id) {
         hold(nullptr, QString());
     }

@@ -36,11 +36,10 @@ namespace WildOS
 
 // The opening screen of a Windows app that takes a moment to start. Wild
 // OS's RemoteApp client (wildos-rdp) says over D-Bus which is on its way and
-// in what words. The app waits on its taskbar button, which says how it is
-// getting on; a click there brings the screen up (OpeningScene) over a
-// softened desktop, and the app's window opens out of it, which
-// wildos_springs does. It never comes up by itself, and no other app has it:
-// only Wild OS's own apps with a splash screen show one, and they draw it.
+// in what words. This draws it (OpeningScene) over a softened desktop, sends
+// the icon back to the taskbar to wait there, and has the app's window open
+// out of it, which wildos_springs does. Only Windows apps have it: Wild OS's
+// own apps with a splash screen draw theirs, and no other app has one.
 //
 // It also knows what was clicked last, so an app opens out of the place in
 // Start, Files or the desktop it was clicked in.
@@ -78,7 +77,8 @@ public:
 public Q_SLOTS:
     // An app is on its way. `state` is JSON: app (its desktop id), title,
     // line, detail, words, ring, buttons [{id, text}] and escape (what Esc
-    // does); `icon` a PNG. It waits on the taskbar until it is raised.
+    // does); `icon` a PNG. The newest takes the middle; one there already
+    // goes to wait on the taskbar.
     Q_SCRIPTABLE void Show(const QString &id, const QString &state, const QByteArray &icon);
     Q_SCRIPTABLE void Update(const QString &id, const QString &state);
     // The app's window is about to appear, from this process: it opens out
@@ -142,6 +142,7 @@ private:
     // What was pressed last, if that is what asked for an app just now.
     bool takePress(Item &item);
     Item *add(const QString &id);
+    void lift(Item &item);
     void openFromPress(KWin::EffectWindow *w);
     void read(Item &item, const QString &state);
     void place(Item &item);

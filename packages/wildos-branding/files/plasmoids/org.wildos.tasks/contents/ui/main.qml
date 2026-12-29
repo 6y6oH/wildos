@@ -279,8 +279,8 @@ PlasmoidItem {
         return ids;
     }
 
-    // The Windows apps on their way. They wait on the taskbar; a click there
-    // has KWin show one in the middle of the screen.
+    // The Windows apps on their way, which KWin shows in the middle of the
+    // screen or, once sent there, waits with on the taskbar.
     readonly property QtObject openingWatcher: {
         const component = Qt.createComponent("org.wildos.shell", "OpeningWatcher");
         if (component.status !== Component.Ready) {
@@ -359,7 +359,7 @@ PlasmoidItem {
             // One that waits here while the app has another window open gets
             // a button of its own to wait on.
             const button = shown[opening.desktopId];
-            if ((!button || (button === "window" && opening.parked && opening.line)) && !found.some(launch => launch.desktopId === opening.desktopId)) {
+            if ((!button || (button === "window" && opening.parked)) && !found.some(launch => launch.desktopId === opening.desktopId)) {
                 found.push({ desktopId: opening.desktopId, name: opening.name, icon: opening.icon });
             }
         });
