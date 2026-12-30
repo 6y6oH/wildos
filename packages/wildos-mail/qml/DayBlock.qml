@@ -10,11 +10,12 @@ import "Formats.js" as Formats
 Item {
     id: block
 
+    // White words over a picture, or the pane's own ink.
+    property bool onPicture: false
     // The room there is; lines that don't fit are left out.
     property real roomFor: 1000
-    // It is always over a picture, light and dark alike.
-    readonly property color ink: "#ffffff"
-    readonly property color inkMuted: Qt.rgba(1, 1, 1, 0.82)
+    readonly property color ink: onPicture ? "#ffffff" : UI.Style.ink
+    readonly property color inkMuted: onPicture ? Qt.rgba(1, 1, 1, 0.82) : UI.Style.inkMuted
 
     property date now: new Date()
     readonly property int dayNumber: Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86400000)

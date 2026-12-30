@@ -1,3 +1,13 @@
+wildos-settings (0.1.384) trixie; urgency=medium
+
+  * The charge limit also works on Dell laptops that keep it in the BIOS
+    (dell-wmi-sysman). By 6y6oH.
+  * File sharing in Firewall turns on when Samba was already installed
+    without wsdd2 (#813).
+  * Every step of the trail at the top of a page can be clicked (#808).
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 30 Dec 2026 22:55:20 +0000
+
 wildos-settings (0.1.383) trixie; urgency=medium
 
   * Keyboard shortcuts lists Messages, on Win+Shift+T.

@@ -281,25 +281,11 @@ Rectangle {
         }
     }
 
-    // No message open: the day instead, over one of Wild OS's pictures.
+    // Nothing selected: the day instead, over one of Wild OS's pictures when
+    // that is because the Inbox is empty.
+    property bool caughtUp: false
     readonly property bool idle: message.key.length === 0
-    // One message closing as the next opens is no reason to show it, so it
-    // waits a moment.
-    property bool resting: idle
-    onIdleChanged: {
-        if (idle) {
-            restSoon.restart();
-        } else {
-            restSoon.stop();
-            resting = false;
-        }
-    }
-    Timer {
-        id: restSoon
-        interval: 120
-        onTriggered: pane.resting = true
-    }
-    readonly property bool pictured: resting && visible
+    readonly property bool pictured: caughtUp && idle && visible
     // 0 to 1 as the picture comes in. Slowly, with everything on it rising
     // into place, the first time in a day; after that it is just there.
     readonly property real settled: pictureIn.value
@@ -317,9 +303,8 @@ Rectangle {
                 dayBlock.arrive(160);
             }
         } else {
-            // Gone at once, or the message would be read through it.
+            pictureIn.motion = UI.Style.springSettleAway;
             pictureIn.to = 0;
-            pictureIn.jump(0);
         }
     }
     // The day's words come in again, with the panes round them.
@@ -334,21 +319,10 @@ Rectangle {
     UI.Spring {
         id: pictureIn
     }
-    Timer {
-        id: keepPicture
-        interval: 60000
-    }
     DayPicture {
         anchors.fill: parent
         anchors.margins: 1
         visible: pictureIn.value > 0.001
-        // Kept a while, so going in and out of messages doesn't read it anew.
-        active: visible || keepPicture.running
-        onVisibleChanged: {
-            if (!visible) {
-                keepPicture.restart();
-            }
-        }
         radius: UI.Style.radiusPanel - 1
         opacity: UI.Style.clamp01(pictureIn.value * 1.3)
         zoom: pane.entrance && !UI.Style.reducedMotion ? 1 + 0.14 * (1 - pictureIn.value) : 1
@@ -356,14 +330,13 @@ Rectangle {
     DayBlock {
         id: dayBlock
         readonly property real edge: Math.min(40, pane.width * 0.08)
-        visible: pane.pictured
-        // White words, so they come in no sooner than what is behind them.
-        opacity: UI.Style.clamp01(pictureIn.value * 1.3)
-        roomFor: pane.height - edge * 2 - 44
-        width: Math.min(440, pane.width - edge * 2)
-        x: edge
+        visible: pane.idle && pane.visible
+        onPicture: pane.pictured
+        roomFor: pane.height - edge * 2 - (pane.pictured ? 44 : 0)
+        width: Math.min(440, pane.width - edge * 2, pane.pictured ? 440 : implicitWidth)
+        x: pane.pictured ? edge : Math.round((pane.width - width) / 2)
         // Above where the bar with Undo comes up.
-        y: Math.round(Math.max(edge, pane.height - edge - 44 - implicitHeight))
+        y: pane.pictured ? Math.round(Math.max(edge, pane.height - edge - 44 - implicitHeight)) : Math.round((pane.height - implicitHeight) * 0.45)
     }
 
     ColumnLayout {

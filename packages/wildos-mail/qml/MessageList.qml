@@ -825,7 +825,7 @@ Rectangle {
 
         Image {
             Layout.alignment: Qt.AlignHCenter
-            visible: !pane.inSearch && MailEngine.messages.filter === "all" && !pane.pictured
+            visible: !pane.inSearch && MailEngine.messages.filter === "all" && !(pane.caughtUp && pane.pictured)
             source: "qrc:/qt/qml/WildOS/Mail/data/caught-up.svg"
             sourceSize: Qt.size(120, 96)
         }

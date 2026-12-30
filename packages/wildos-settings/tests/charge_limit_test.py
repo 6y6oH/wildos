@@ -21,9 +21,13 @@ class ChargeLimit(unittest.TestCase):
         self.file('AC/type', 'Mains')
         # A mouse's battery has no limit to set.
         self.file('hid-mouse/type', 'Battery')
+        self.file('hid-mouse/scope', 'Device')
         with open(SCRIPT, encoding='utf-8') as f:
             text = f.read()
-        for old, new in (('/sys/class/power_supply', self.dir + '/supply'), ('/var/lib/wildos', self.dir + '/state'), ('sleep 2', 'sleep 0')):
+        for old, new in (('/sys/class/power_supply', self.dir + '/supply'),
+                         ('/sys/class/firmware-attributes/dell-wmi-sysman/attributes', self.dir + '/sysman'),
+                         ('/var/lib/wildos', self.dir + '/state'),
+                         ('sleep 2', 'sleep 0')):
             self.assertIn(old, text)
             text = text.replace(old, new)
         self.script = self.dir + '/script'
@@ -45,6 +49,27 @@ class ChargeLimit(unittest.TestCase):
             self.file(name + '/charge_control_start_threshold', start)
         if types:
             self.file(name + '/charge_types', types)
+
+    def battery_without_threshold(self, name='BAT0'):
+        self.file(name + '/type', 'Battery')
+
+    def write(self, path, value):
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        with open(path, 'w', encoding='utf-8') as f:
+            f.write(str(value) + '\n')
+
+    def dell_path(self, name):
+        return f'{self.dir}/sysman/{name}'
+
+    def dell(self, mode='Adaptive', start='50', stop='90', possible='Adaptive;Standard;Express;PrimAcUse;Custom;'):
+        self.write(self.dell_path('PrimaryBattChargeCfg/current_value'), mode)
+        self.write(self.dell_path('PrimaryBattChargeCfg/possible_values'), possible)
+        self.write(self.dell_path('CustomChargeStart/current_value'), start)
+        self.write(self.dell_path('CustomChargeStop/current_value'), stop)
+
+    def dell_read(self, name):
+        with open(self.dell_path(name), encoding='utf-8') as f:
+            return f.read().strip()
 
     def read(self, name):
         with open(self.path(name), encoding='utf-8') as f:
@@ -104,6 +129,48 @@ class ChargeLimit(unittest.TestCase):
         self.assertEqual(self.read('BAT0/charge_control_start_threshold'), '75')
         self.assertIsNone(self.state())
         self.assertEqual(self.state('charge-limit-refused'), ['60'])
+
+    def test_dell_firmware_attributes(self):
+        self.battery_without_threshold('BAT0')
+        self.dell()
+        self.assertEqual(self.run_script('80'), 0)
+        self.assertEqual(self.dell_read('PrimaryBattChargeCfg/current_value'), 'Custom')
+        self.assertEqual(self.dell_read('CustomChargeStart/current_value'), '70')
+        self.assertEqual(self.dell_read('CustomChargeStop/current_value'), '80')
+        self.assertEqual(self.state(), ['80'])
+        # Moving the limit across the old stop and start values keeps start below stop.
+        self.assertEqual(self.run_script('60'), 0)
+        self.assertEqual(self.dell_read('CustomChargeStart/current_value'), '50')
+        self.assertEqual(self.dell_read('CustomChargeStop/current_value'), '60')
+        self.assertEqual(self.run_script('90'), 0)
+        self.assertEqual(self.dell_read('CustomChargeStart/current_value'), '80')
+        self.assertEqual(self.dell_read('CustomChargeStop/current_value'), '90')
+        self.assertEqual(self.run_script('off'), 0)
+        self.assertEqual(self.dell_read('PrimaryBattChargeCfg/current_value'), 'Standard')
+        self.assertIsNone(self.state())
+        # After a firmware reset the remembered limit is put back.
+        self.assertEqual(self.run_script('70'), 0)
+        self.dell(mode='Adaptive', start='50', stop='90')
+        self.assertEqual(self.run_script('restore'), 0)
+        self.assertEqual(self.dell_read('PrimaryBattChargeCfg/current_value'), 'Custom')
+        self.assertEqual(self.dell_read('CustomChargeStart/current_value'), '60')
+        self.assertEqual(self.dell_read('CustomChargeStop/current_value'), '70')
+        self.assertEqual(self.state(), ['70'])
+
+    def test_dell_firmware_attributes_refused(self):
+        self.battery_without_threshold('BAT0')
+        self.dell()
+        os.chmod(self.dell_path('PrimaryBattChargeCfg/current_value'), 0o444)
+        self.assertEqual(self.run_script('60'), 4)
+        self.assertEqual(self.dell_read('PrimaryBattChargeCfg/current_value'), 'Adaptive')
+        self.assertEqual(self.dell_read('CustomChargeStart/current_value'), '50')
+        self.assertEqual(self.dell_read('CustomChargeStop/current_value'), '90')
+        self.assertIsNone(self.state())
+        self.assertEqual(self.state('charge-limit-refused'), ['60'])
+
+    def test_dell_firmware_without_laptop_battery(self):
+        self.dell()
+        self.assertEqual(self.run_script('80'), 3)
 
     def test_no_support_and_bad_requests(self):
         self.assertEqual(self.run_script('80'), 3)
