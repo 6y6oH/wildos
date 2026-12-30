@@ -1405,6 +1405,10 @@ Item {
             entries.push({ text: qsTr("Open in new window"), icon: "menu-window", run: () => App.openWindow([place.url]) });
         }
         entries.push({ text: qsTr("Open in new tab"), icon: "plus", run: () => sidebar.open(place, true) });
+        if (place.kind === "computer") {
+            entries.push({ separator: true });
+            entries.push({ text: qsTr("Map network drive…"), icon: "server", run: () => mapDriveDialog.show() });
+        }
         const formattable = place.removable && place.udi.length > 0 && DriveFormat.canFormat(place.udi);
         if ((place.removable && hasUrl) || formattable) {
             entries.push({ separator: true });
