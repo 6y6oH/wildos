@@ -328,7 +328,10 @@ T.ComboBox {
             const top = control.mapToItem(null, 0, 0).y;
             const below = control.Window.height - top - control.height - gap - margins;
             const above = top - gap - margins;
-            const full = Math.min(view.contentHeight + topPadding + bottomPadding, 332);
+            // The first time, the rows are not laid out yet and contentHeight
+            // knows only one of them (#821).
+            const rows = Math.max(view.contentHeight, view.count * (Style.menuItemHeight + view.spacing) - view.spacing);
+            const full = Math.min(rows + topPadding + bottomPadding, 332);
             upwards = below < full && above > below;
             room = Math.max(Style.menuItemHeight + topPadding + bottomPadding, Math.min(332, upwards ? above : below));
             view.positionViewAtIndex(Math.max(0, control.currentIndex), ListView.Center);
