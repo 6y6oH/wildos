@@ -1,3 +1,11 @@
+wildos-base (0.1.64) trixie; urgency=medium
+
+  * A fault in a driver no longer restarts the PC. What hit it is stopped,
+    the journal says why and the rest carries on. When the kernel itself
+    can't go on, the PC waits for you instead of restarting (D777).
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 30 Dec 2026 10:10:00 +0000
+
 wildos-base (0.1.63) trixie; urgency=medium
 
   * The start-up files are swapped in only once the new ones are complete, so

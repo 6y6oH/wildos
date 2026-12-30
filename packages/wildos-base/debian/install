@@ -23,6 +23,7 @@ files/grub/10_wildos usr/lib/wildos/grub.d/
 files/grub/31_wildos_firmware usr/lib/wildos/grub.d/
 files/systemd/* usr/lib/systemd/system/
 files/performance/50-wildos.conf usr/lib/systemd/zram-generator.conf.d/
+files/performance/996-wildos-faults.conf usr/lib/sysctl.d/
 files/performance/999-wildos-performance.conf usr/lib/sysctl.d/
 files/performance/wildos-mglru.conf usr/lib/tmpfiles.d/
 files/performance/wildos-damon.conf usr/lib/tmpfiles.d/

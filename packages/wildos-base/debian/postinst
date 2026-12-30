@@ -225,6 +225,7 @@ fi
 # after the next restart. The image build has no running systemd, so there
 # it only enables oomd and the rest starts on first boot.
 if [ "$1" = "configure" ] && [ -d /run/systemd/system ]; then
+    sysctl -q --load=/usr/lib/sysctl.d/996-wildos-faults.conf || true
     sysctl -q --load=/usr/lib/sysctl.d/999-wildos-performance.conf || true
     udevadm trigger --subsystem-match=block --action=change || true
     systemctl daemon-reload || true
