@@ -1241,6 +1241,15 @@
             <source>Could not convert %1.</source>
             <translation>%1 を変換できませんでした。</translation>
         </message>
+        <message>
+            <source>The copied picture could not be read. Copy it again and try once more.</source>
+            <translation>コピーした画像を読み取れませんでした。もう一度コピーしてやり直してください。</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <extracomment>The name of the file made by pasting a copied picture into a folder.</extracomment>
+            <translation>画像</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>

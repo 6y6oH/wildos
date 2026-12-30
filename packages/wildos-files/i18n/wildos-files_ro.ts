@@ -1245,6 +1245,15 @@
             <source>Could not convert %1.</source>
             <translation>Nu s-a putut converti %1.</translation>
         </message>
+        <message>
+            <source>The copied picture could not be read. Copy it again and try once more.</source>
+            <translation>Imaginea copiată nu a putut fi citită. Copiați-o din nou și mai încercați o dată.</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <extracomment>The name of the file made by pasting a copied picture into a folder.</extracomment>
+            <translation>Imagine</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>

@@ -1,4 +1,5 @@
 #include "fileops.h"
+#include "clipboardpicture.h"
 #include "dropmenu.h"
 #include "regionlocale.h"
 #include "desktopexec.h"
@@ -474,26 +475,31 @@ void FileOps::watchJob(KJob *job, const QString &verb)
         tracker->registerJob(job);
     }
     connect(job, &KJob::result, this, [this, job, verb] {
-        if (!job->error() || job->error() == KIO::ERR_USER_CANCELED || job->error() == KJob::KilledJobError) {
-            return;
-        }
-        switch (job->error()) {
-        case KIO::ERR_ACCESS_DENIED:
-        case KIO::ERR_WRITE_ACCESS_DENIED:
-        case KIO::ERR_CANNOT_WRITE:
-            Q_EMIT failed(QCoreApplication::translate("FileOps", "You do not have permission to %1 here.").arg(verb));
-            break;
-        case KIO::ERR_DISK_FULL:
-            Q_EMIT failed(QCoreApplication::translate("FileOps", "There is not enough free space to %1 this.").arg(verb));
-            break;
-        case KIO::ERR_DOES_NOT_EXIST:
-            Q_EMIT failed(QCoreApplication::translate("FileOps", "The item is no longer there. It may have been moved or deleted."));
-            break;
-        default:
-            Q_EMIT failedInDetail(QCoreApplication::translate("FileOps", "Wild OS could not %1.").arg(verb), job->errorString());
-            break;
-        }
+        reportFailure(job, verb);
     });
+}
+
+void FileOps::reportFailure(KJob *job, const QString &verb)
+{
+    if (!job->error() || job->error() == KIO::ERR_USER_CANCELED || job->error() == KJob::KilledJobError) {
+        return;
+    }
+    switch (job->error()) {
+    case KIO::ERR_ACCESS_DENIED:
+    case KIO::ERR_WRITE_ACCESS_DENIED:
+    case KIO::ERR_CANNOT_WRITE:
+        Q_EMIT failed(QCoreApplication::translate("FileOps", "You do not have permission to %1 here.").arg(verb));
+        break;
+    case KIO::ERR_DISK_FULL:
+        Q_EMIT failed(QCoreApplication::translate("FileOps", "There is not enough free space to %1 this.").arg(verb));
+        break;
+    case KIO::ERR_DOES_NOT_EXIST:
+        Q_EMIT failed(QCoreApplication::translate("FileOps", "The item is no longer there. It may have been moved or deleted."));
+        break;
+    default:
+        Q_EMIT failedInDetail(QCoreApplication::translate("FileOps", "Wild OS could not %1.").arg(verb), job->errorString());
+        break;
+    }
 }
 
 void FileOps::open(const QList<QUrl> &urls)
@@ -793,7 +799,7 @@ void FileOps::openTerminal(const QUrl &folder)
 bool FileOps::canPaste() const
 {
     const QMimeData *data = QGuiApplication::clipboard()->mimeData();
-    return data && (data->hasUrls() || hasWebLink());
+    return data && (data->hasUrls() || Clipboard::hasPicture(data) || hasWebLink());
 }
 
 void FileOps::updateCut()
@@ -846,6 +852,10 @@ void FileOps::paste(const QUrl &folder)
         return;
     }
     const QMimeData *data = QGuiApplication::clipboard()->mimeData();
+    if (Clipboard::hasPicture(data)) {
+        pastePicture(folder);
+        return;
+    }
     if (!data || !data->hasUrls()) {
         return;
     }

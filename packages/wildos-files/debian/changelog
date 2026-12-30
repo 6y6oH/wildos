@@ -1,3 +1,9 @@
+wildos-files (0.1.103) trixie; urgency=medium
+
+  * Paste saves a copied picture into the folder as a picture file (#756)
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 30 Dec 2026 11:45:00 +0000
+
 wildos-files (0.1.102) trixie; urgency=medium
 
   * Encrypted partitions inside the PC, such as another Linux, show in Files.

@@ -1,4 +1,5 @@
 #include "fileops.h"
+#include "clipboardpicture.h"
 #include "format.h"
 #include "regionlocale.h"
 #include "settings.h"
@@ -433,6 +434,48 @@ bool FileOps::pasteWeb(const QUrl &folder)
         putShortcuts({{folder, Shortcuts::forWeb(link.url), WebLinks::fileBase(link)}});
     }
     return true;
+}
+
+void FileOps::pastePicture(const QUrl &folder)
+{
+    if (!KProtocolManager::supportsWriting(folder)) {
+        return;
+    }
+    const QByteArray png = Clipboard::picturePng(QGuiApplication::clipboard()->mimeData());
+    if (png.isEmpty()) {
+        Q_EMIT failed(QCoreApplication::translate("FileOps", "The copied picture could not be read. Copy it again and try once more."));
+        return;
+    }
+    putPicture(folder, png, 1);
+}
+
+void FileOps::putPicture(const QUrl &folder, const QByteArray &png, int n)
+{
+    //: The name of the file made by pasting a copied picture into a folder.
+    const QString base = QCoreApplication::translate("FileOps", "Picture");
+    QUrl url;
+    for (;; ++n) {
+        url = childUrl(folder, base + (n == 1 ? QString() : QStringLiteral(" (%1)").arg(n)) + QStringLiteral(".png"));
+        if (!m_writing.contains(url) && !(url.isLocalFile() && QFileInfo::exists(url.toLocalFile()))) {
+            break;
+        }
+    }
+    m_writing.insert(url);
+    auto job = KIO::storedPut(png, url, -1, KIO::HideProgressInfo);
+    connect(job, &KJob::result, this, [this, job, folder, url, png, n] {
+        m_writing.remove(url);
+        // What a network folder holds is only known by trying.
+        if (job->error() == KIO::ERR_FILE_ALREADY_EXIST && n < 1000) {
+            putPicture(folder, png, n + 1);
+            return;
+        }
+        if (!job->error()) {
+            Q_EMIT created(folder, {url}, true);
+            remember(UndoStep::NewFile, {{QUrl(), url}});
+            return;
+        }
+        reportFailure(job, QCoreApplication::translate("FileOps", "make a file"));
+    });
 }
 
 bool FileOps::hasWebLink() const

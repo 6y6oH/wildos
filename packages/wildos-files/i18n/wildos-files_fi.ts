@@ -1243,6 +1243,15 @@
             <source>Could not convert %1.</source>
             <translation>Muuntaminen ei onnistunut: %1.</translation>
         </message>
+        <message>
+            <source>The copied picture could not be read. Copy it again and try once more.</source>
+            <translation>Kopioitua kuvaa ei voitu lukea. Kopioi se uudelleen ja yritä vielä kerran.</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <extracomment>The name of the file made by pasting a copied picture into a folder.</extracomment>
+            <translation>Kuva</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>

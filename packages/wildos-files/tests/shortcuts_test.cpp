@@ -1,3 +1,4 @@
+#include "clipboardpicture.h"
 #include "shortcuts.h"
 #include "desktopexec.h"
 
@@ -303,6 +304,40 @@ private Q_SLOTS:
         text.clear();
         Shortcuts::location(&words, &text);
         QVERIFY(text.isEmpty());
+    }
+
+    // Paste saves a copied picture as a file, but never in place of files
+    // that carry a preview picture beside them.
+    void clipboardPicture()
+    {
+        QImage picture(3, 2, QImage::Format_ARGB32);
+        picture.fill(Qt::red);
+
+        QMimeData image;
+        image.setImageData(picture);
+        QVERIFY(Clipboard::hasPicture(&image));
+        const QImage saved = QImage::fromData(Clipboard::picturePng(&image), "PNG");
+        QCOMPARE(saved.size(), picture.size());
+        QCOMPARE(saved.pixelColor(2, 1), QColor(Qt::red));
+
+        QMimeData files;
+        files.setImageData(picture);
+        files.setUrls({QUrl::fromLocalFile(QStringLiteral("/etc/hosts"))});
+        QVERIFY(!Clipboard::hasPicture(&files));
+
+        QMimeData browser;
+        browser.setImageData(picture);
+        browser.setUrls({QUrl(QStringLiteral("https://example.com/cat.jpg"))});
+        QVERIFY(Clipboard::hasPicture(&browser));
+
+        QMimeData words;
+        words.setText(QStringLiteral("hello"));
+        QVERIFY(!Clipboard::hasPicture(&words));
+        QVERIFY(!Clipboard::hasPicture(nullptr));
+
+        QMimeData broken;
+        broken.setData(QStringLiteral("image/png"), "not a picture");
+        QVERIFY(Clipboard::picturePng(&broken).isEmpty());
     }
 
     // The desktop makes its shortcuts with the same code.

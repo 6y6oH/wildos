@@ -265,6 +265,7 @@ private:
     // A shortcut whose Exec line only GNOME reads (desktopexec.h).
     bool runLenientShortcut(const QUrl &url);
     void watchJob(KJob *job, const QString &verb);
+    void reportFailure(KJob *job, const QString &verb);
     void transfer(const QList<QUrl> &urls, const QUrl &folder, bool move);
     void startTransfer(const QList<QUrl> &urls, const QUrl &folder, bool move);
     // Moves into the folder dest, or with as, the one item to the address
@@ -286,6 +287,10 @@ private:
     // Paste with a lone web address on the clipboard: a shortcut to it.
     bool pasteWeb(const QUrl &folder);
     bool hasWebLink() const;
+    // Paste with a copied picture on the clipboard: a picture file of it.
+    void pastePicture(const QUrl &folder);
+    // Named with the number n, or the next one free.
+    void putPicture(const QUrl &folder, const QByteArray &png, int n);
     void updateCut();
 
     struct UndoStep {

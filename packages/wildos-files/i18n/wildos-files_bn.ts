@@ -1243,6 +1243,15 @@
             <source>Could not convert %1.</source>
             <translation>%1 রূপান্তর করা যায়নি।</translation>
         </message>
+        <message>
+            <source>The copied picture could not be read. Copy it again and try once more.</source>
+            <translation>কপি করা ছবিটি পড়া যায়নি। আবার কপি করে আরেকবার চেষ্টা করুন।</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <extracomment>The name of the file made by pasting a copied picture into a folder.</extracomment>
+            <translation>ছবি</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>

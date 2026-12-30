@@ -1241,6 +1241,15 @@
             <source>Could not convert %1.</source>
             <translation>Không thể chuyển đổi %1.</translation>
         </message>
+        <message>
+            <source>The copied picture could not be read. Copy it again and try once more.</source>
+            <translation>Không thể đọc hình ảnh đã sao chép. Hãy sao chép lại và thử lần nữa.</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <extracomment>The name of the file made by pasting a copied picture into a folder.</extracomment>
+            <translation>Hình ảnh</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>

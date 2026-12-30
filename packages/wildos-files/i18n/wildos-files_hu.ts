@@ -1241,6 +1241,15 @@
             <source>Could not convert %1.</source>
             <translation>Nem sikerült konvertálni: %1.</translation>
         </message>
+        <message>
+            <source>The copied picture could not be read. Copy it again and try once more.</source>
+            <translation>A másolt kép nem olvasható. Másolja újra, és próbálja meg még egyszer.</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <extracomment>The name of the file made by pasting a copied picture into a folder.</extracomment>
+            <translation>Kép</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>

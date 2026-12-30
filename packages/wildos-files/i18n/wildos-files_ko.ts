@@ -1241,6 +1241,15 @@
             <source>Could not convert %1.</source>
             <translation>%1을(를) 변환할 수 없습니다.</translation>
         </message>
+        <message>
+            <source>The copied picture could not be read. Copy it again and try once more.</source>
+            <translation>복사한 그림을 읽을 수 없습니다. 다시 복사한 후 한 번 더 시도하세요.</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <extracomment>The name of the file made by pasting a copied picture into a folder.</extracomment>
+            <translation>그림</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>

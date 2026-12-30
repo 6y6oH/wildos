@@ -1247,6 +1247,15 @@
             <source>Could not convert %1.</source>
             <translation>Ni bilo mogoče pretvoriti: %1.</translation>
         </message>
+        <message>
+            <source>The copied picture could not be read. Copy it again and try once more.</source>
+            <translation>Kopirane slike ni bilo mogoče prebrati. Kopirajte jo znova in poskusite še enkrat.</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <extracomment>The name of the file made by pasting a copied picture into a folder.</extracomment>
+            <translation>Slika</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>

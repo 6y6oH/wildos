@@ -1241,6 +1241,15 @@
             <source>Could not convert %1.</source>
             <translation>%1 dönüştürülemedi.</translation>
         </message>
+        <message>
+            <source>The copied picture could not be read. Copy it again and try once more.</source>
+            <translation>Kopyalanan resim okunamadı. Yeniden kopyalayıp bir kez daha deneyin.</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <extracomment>The name of the file made by pasting a copied picture into a folder.</extracomment>
+            <translation>Resim</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>

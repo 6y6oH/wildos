@@ -1245,6 +1245,15 @@
             <source>Could not convert %1.</source>
             <translation>Neizdevās konvertēt: %1.</translation>
         </message>
+        <message>
+            <source>The copied picture could not be read. Copy it again and try once more.</source>
+            <translation>Nokopēto attēlu nevarēja nolasīt. Nokopējiet to vēlreiz un mēģiniet vēl vienu reizi.</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <extracomment>The name of the file made by pasting a copied picture into a folder.</extracomment>
+            <translation>Attēls</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>

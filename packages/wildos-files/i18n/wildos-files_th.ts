@@ -1241,6 +1241,15 @@
             <source>Could not convert %1.</source>
             <translation>แปลง %1 ไม่ได้</translation>
         </message>
+        <message>
+            <source>The copied picture could not be read. Copy it again and try once more.</source>
+            <translation>อ่านรูปภาพที่คัดลอกไม่ได้ คัดลอกใหม่แล้วลองอีกครั้ง</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <extracomment>The name of the file made by pasting a copied picture into a folder.</extracomment>
+            <translation>รูปภาพ</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>

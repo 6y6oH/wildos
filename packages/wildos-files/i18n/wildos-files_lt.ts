@@ -1245,6 +1245,15 @@
             <source>Could not convert %1.</source>
             <translation>Nepavyko konvertuoti: %1.</translation>
         </message>
+        <message>
+            <source>The copied picture could not be read. Copy it again and try once more.</source>
+            <translation>Nukopijuoto paveikslėlio nepavyko nuskaityti. Nukopijuokite jį iš naujo ir bandykite dar kartą.</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <extracomment>The name of the file made by pasting a copied picture into a folder.</extracomment>
+            <translation>Paveikslėlis</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>

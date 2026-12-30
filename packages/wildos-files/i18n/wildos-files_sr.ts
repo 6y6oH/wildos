@@ -1245,6 +1245,15 @@
             <source>Could not convert %1.</source>
             <translation>Није могуће конвертовати: %1.</translation>
         </message>
+        <message>
+            <source>The copied picture could not be read. Copy it again and try once more.</source>
+            <translation>Копирана слика није могла да се прочита. Копирајте је поново и покушајте још једном.</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <extracomment>The name of the file made by pasting a copied picture into a folder.</extracomment>
+            <translation>Слика</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>

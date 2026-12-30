@@ -1251,6 +1251,15 @@
             <source>Could not convert %1.</source>
             <translation>تعذّر تحويل %1.</translation>
         </message>
+        <message>
+            <source>The copied picture could not be read. Copy it again and try once more.</source>
+            <translation>تعذرت قراءة الصورة المنسوخة. انسخها مرة أخرى ثم أعد المحاولة.</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <extracomment>The name of the file made by pasting a copied picture into a folder.</extracomment>
+            <translation>صورة</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>

@@ -1243,6 +1243,15 @@
             <source>Could not convert %1.</source>
             <translation>Não foi possível converter %1.</translation>
         </message>
+        <message>
+            <source>The copied picture could not be read. Copy it again and try once more.</source>
+            <translation>Não foi possível ler a imagem copiada. Copie-a de novo e tente mais uma vez.</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <extracomment>The name of the file made by pasting a copied picture into a folder.</extracomment>
+            <translation>Imagem</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>

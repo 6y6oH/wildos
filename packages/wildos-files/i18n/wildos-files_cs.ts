@@ -1245,6 +1245,15 @@
             <source>Could not convert %1.</source>
             <translation>%1 se nepodařilo převést.</translation>
         </message>
+        <message>
+            <source>The copied picture could not be read. Copy it again and try once more.</source>
+            <translation>Zkopírovaný obrázek se nepodařilo načíst. Zkopírujte ho znovu a zkuste to ještě jednou.</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <extracomment>The name of the file made by pasting a copied picture into a folder.</extracomment>
+            <translation>Obrázek</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
