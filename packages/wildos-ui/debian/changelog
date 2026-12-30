@@ -1,3 +1,10 @@
+wildos-ui (0.1.124) trixie; urgency=medium
+
+  * A switch's block looks the same size in both positions and sits the same
+    distance from the edge. From 6y6oH (PR 728).
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 30 Dec 2026 10:10:00 +0000
+
 wildos-ui (0.1.123) trixie; urgency=medium
 
   * Numbers that change on screen can keep one width per digit, which the
