@@ -14,8 +14,10 @@
 #include <KConfigWatcher>
 
 #include <QHash>
+#include <QTimer>
 
 #include <chrono>
+#include <memory>
 
 namespace WildOS
 {
@@ -25,7 +27,7 @@ namespace WildOS
 // SlowKeys, SlowKeysDelay and the three beeps), so it follows Settings >
 // Accessibility live, in the session, on the lock screen and on the
 // sign-in screen alike. A press is held back until the key has been down
-// for the delay; KWin's key repeat delivers the moment it is accepted.
+// for the delay, and then sent on to the filters after this one.
 class SlowKeys : public KWin::Plugin, public KWin::InputEventFilter
 {
     Q_OBJECT
@@ -38,18 +40,23 @@ public:
 private:
     struct Key {
         std::chrono::steady_clock::time_point pressed;
-        uint32_t sent = 0;
+        bool accepted = false;
+        std::shared_ptr<QTimer> timer;
     };
 
     void loadConfig(const KConfigGroup &group);
     void ring() const;
+    void accept(KWin::KeyboardKeyEvent press);
 
     KConfigWatcher::Ptr m_configWatcher;
     std::chrono::milliseconds m_delay{500};
     bool m_pressBeep = false;
     bool m_acceptBeep = false;
     bool m_rejectBeep = false;
-    QHash<int, Key> m_keys;
+    bool m_accepting = false;
+    // By the key itself: what it types changes with Shift, so a press and
+    // its release would not always match.
+    QHash<quint32, Key> m_keys;
 };
 
 }

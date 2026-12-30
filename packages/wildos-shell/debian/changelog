@@ -1,3 +1,10 @@
+wildos-shell (0.1.146) trixie; urgency=medium
+
+  * Slow keys take the Windows key, Shift, Ctrl and Alt too, so Start opens
+    from the keyboard again (#766).
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 30 Dec 2026 09:00:00 +0000
+
 wildos-shell (0.1.145) trixie; urgency=medium
 
   * Write, Tables, Slides, Mail and Ganger can show the opening screen Windows

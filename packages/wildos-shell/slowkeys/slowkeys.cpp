@@ -10,6 +10,8 @@
 #include <effect/effect.h>
 #include <effect/effecthandler.h>
 
+#include <functional>
+
 namespace WildOS
 {
 
@@ -54,46 +56,76 @@ void SlowKeys::ring() const
 
 bool SlowKeys::keyboardKey(KWin::KeyboardKeyEvent *event)
 {
-    const auto now = std::chrono::steady_clock::now();
-
-    switch (event->state) {
-    case KWin::KeyboardKeyState::Pressed:
-    case KWin::KeyboardKeyState::Repeated: {
-        const auto it = m_keys.find(event->key);
-        if (it == m_keys.end()) {
-            m_keys.insert(event->key, Key{now, 0});
-            if (m_pressBeep) {
-                ring();
-            }
-            return true;
-        }
-        if (now - it->pressed < m_delay) {
-            if (m_rejectBeep) {
-                ring();
-            }
-            return true;
-        }
-        if (m_acceptBeep && it->sent == 0) {
-            ring();
-        }
-        // Everything before was held back, so the app sees a press first
-        // and only then repeats.
-        event->state = it->sent == 0 ? KWin::KeyboardKeyState::Pressed : KWin::KeyboardKeyState::Repeated;
-        it->pressed = now;
-        ++it->sent;
+    if (m_accepting) {
         return false;
     }
-    case KWin::KeyboardKeyState::Released: {
-        const auto it = m_keys.find(event->key);
+    const auto now = std::chrono::steady_clock::now();
+    const quint32 code = event->nativeScanCode;
+
+    switch (event->state) {
+    case KWin::KeyboardKeyState::Pressed: {
+        Key &key = m_keys[code];
+        key.pressed = now;
+        key.accepted = false;
+        // Taken from the timer and not from key repeat: Super, Shift, Ctrl
+        // and Alt never repeat, so Super alone never opened Start (#766),
+        // and with repeat off no key would be taken at all.
+        key.timer = std::make_shared<QTimer>();
+        key.timer->setSingleShot(true);
+        key.timer->setTimerType(Qt::PreciseTimer);
+        connect(key.timer.get(), &QTimer::timeout, this, [this, press = *event] {
+            accept(press);
+        });
+        key.timer->start(m_delay);
+        if (m_pressBeep) {
+            ring();
+        }
+        return true;
+    }
+    case KWin::KeyboardKeyState::Repeated: {
+        const auto it = m_keys.find(code);
         if (it == m_keys.end()) {
             return false;
         }
-        const bool seen = it->sent != 0;
+        if (!it->accepted || now - it->pressed < m_delay) {
+            return true;
+        }
+        it->pressed = now;
+        return false;
+    }
+    case KWin::KeyboardKeyState::Released: {
+        const auto it = m_keys.find(code);
+        if (it == m_keys.end()) {
+            return false;
+        }
+        const bool accepted = it->accepted;
         m_keys.erase(it);
-        return !seen;
+        if (!accepted && m_rejectBeep) {
+            ring();
+        }
+        return !accepted;
     }
     }
     return false;
+}
+
+void SlowKeys::accept(KWin::KeyboardKeyEvent press)
+{
+    const auto it = m_keys.find(press.nativeScanCode);
+    if (it == m_keys.end()) {
+        return;
+    }
+    it->accepted = true;
+    it->pressed = std::chrono::steady_clock::now();
+    if (m_acceptBeep) {
+        ring();
+    }
+    // The keyboard may have been unplugged while the key was held.
+    press.device = nullptr;
+    press.timestamp = std::chrono::duration_cast<std::chrono::microseconds>(it->pressed.time_since_epoch());
+    m_accepting = true;
+    KWin::input()->processFilters(std::bind(&KWin::InputEventFilter::keyboardKey, std::placeholders::_1, &press));
+    m_accepting = false;
 }
 
 }
