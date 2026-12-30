@@ -1598,7 +1598,6 @@ UI.AppWindow {
 
                         ReadingPane {
                             id: readingPane
-                            caughtUp: messageList.caughtUp && !window.composeShown
                             Layout.fillWidth: true
                             Layout.fillHeight: true
                             visible: MailEngine.hasAccounts && !(window.composeShown && !window.inlineReply) && !window.showSettings
