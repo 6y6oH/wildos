@@ -10,6 +10,11 @@
 // the same lookups over HTTPS, which looks like any website and gets
 // through. systemd-resolved can't ask that way, so there wildos-dns does:
 // it listens on this computer only, and runs only while a network needs it.
+//
+// Quad9 not answering at all, on either road, leaves a computer with no
+// internet. On networks Wild OS looks after, Cloudflare then answers over
+// HTTPS until Quad9 is back. A network whose provider somebody picked stays
+// with that one.
 class DnsRoad : public QObject
 {
     Q_OBJECT
@@ -25,16 +30,20 @@ private Q_SLOTS:
 
 private:
     void tryDirect();
-    void tryWeb();
-    void takeWeb();
+    void tryWeb(const QString &provider);
+    void takeWeb(const QString &provider);
+    void failed();
+    QString backup() const;
     void giveBack();
 
     QString m_network;
     QString m_device;
+    QString m_uuid;
     QString m_provider;
     QString m_server;
     QString m_serverName;
-    bool m_web = false;
+    // Who answers over HTTPS now, empty while the usual road is open.
+    QString m_web;
     int m_tries = 0;
     int m_round = 0;
     QTimer m_soon;

@@ -1,5 +1,5 @@
 [Unit]
-Description=Encrypted DNS over HTTPS (%i), for a network that blocks its own port
+Description=Encrypted DNS over HTTPS (%i), when its usual port does not answer
 
 [Service]
 ExecStart=/usr/libexec/wildos/wildos-dns %i

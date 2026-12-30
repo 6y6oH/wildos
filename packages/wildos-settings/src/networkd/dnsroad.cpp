@@ -24,6 +24,9 @@ constexpr std::array retries{2000, 4000, 8000, 15000, 30000};
 constexpr int later = 60000;
 // How often a network on the web's port gets another go at the real one.
 constexpr int backAfter = 10 * 60 * 1000;
+// How often the usual road is looked at while it is open, as a provider can
+// go away in the middle of the day.
+constexpr int lookAfter = 2 * 60 * 1000;
 
 QVariant nmValue(const QString &path, const QString &interface, const QString &name)
 {
@@ -86,6 +89,7 @@ void DnsRoad::look()
     const auto devices = NetShared::unpack<QList<QDBusObjectPath>>(nmValue(active, activeInterface, QStringLiteral("Devices")));
     const QString path = nmValue(active, activeInterface, QStringLiteral("Connection")).value<QDBusObjectPath>().path();
     const NetShared::Profile p = NetShared::profile(path);
+    m_uuid = p.value(QStringLiteral("connection")).value(QStringLiteral("uuid")).toString();
     if (devices.isEmpty() || p.isEmpty()) {
         return;
     }
@@ -124,10 +128,12 @@ void DnsRoad::tryDirect()
         }
         if (ok) {
             giveBack();
-        } else if (m_web) {
+            m_tries = 0;
+            m_again.start(lookAfter);
+        } else if (m_web == m_provider) {
             m_again.start(backAfter);
         } else {
-            tryWeb();
+            tryWeb(m_provider);
         }
     };
     connect(socket, &QSslSocket::encrypted, this, [done] { done(true); });
@@ -138,50 +144,93 @@ void DnsRoad::tryDirect()
 
 // Asks for a name every resolver knows, over HTTPS with the certificate
 // checked, so a sign-in page or a filter in between doesn't count.
-void DnsRoad::tryWeb()
+void DnsRoad::tryWeb(const QString &provider)
 {
+    const NetShared::DnsProvider *asked = NetShared::provider(provider);
+    if (!asked) {
+        failed();
+        return;
+    }
     const int round = m_round;
     auto process = new QProcess(this);
     process->setStandardErrorFile(QProcess::nullDevice());
-    connect(process, &QProcess::finished, this, [this, process, round](int code) {
+    connect(process, &QProcess::finished, this, [this, process, round, provider](int code) {
         process->deleteLater();
         if (round != m_round) {
             return;
         }
         if (code == 0) {
-            takeWeb();
+            takeWeb(provider);
             m_again.start(backAfter);
-            return;
+        } else if (provider == m_provider && !backup().isEmpty()) {
+            tryWeb(backup());
+        } else {
+            failed();
         }
-        m_again.start(m_tries < int(retries.size()) ? retries[m_tries] : later);
-        ++m_tries;
     });
     // The root servers' names, as RFC 8484 writes a question in an address.
     process->start(QStringLiteral("curl"),
                    {QStringLiteral("-q"), QStringLiteral("--silent"), QStringLiteral("--fail"), QStringLiteral("--noproxy"), QStringLiteral("*"),
                     QStringLiteral("--max-time"), QStringLiteral("8"), QStringLiteral("--output"), QStringLiteral("/dev/null"), QStringLiteral("--header"),
                     QStringLiteral("Accept: application/dns-message"),
-                    QStringLiteral("https://%1/dns-query?dns=AAABAAABAAAAAAAAAAACAAE").arg(m_server)});
+                    QStringLiteral("https://%1/dns-query?dns=AAABAAABAAAAAAAAAAACAAE").arg(NetShared::serverAddress(QString::fromLatin1(asked->ipv4).section(QLatin1Char(','), 0, 0)))});
 }
 
-void DnsRoad::takeWeb()
+// Nobody answers, so the internet itself is away or a sign-in page is in
+// front of it.
+void DnsRoad::failed()
 {
-    run(QStringLiteral("systemctl"), {QStringLiteral("start"), unit(m_provider)});
+    m_again.start(m_tries < int(retries.size()) ? retries[m_tries] : later);
+    ++m_tries;
+}
+
+QString DnsRoad::backup() const
+{
+    if (m_provider != QLatin1String("quad9") || m_uuid.isEmpty()) {
+        return {};
+    }
+    // What wildos-network notes about each network (NetShared::DnsPlan): only
+    // "default" is a provider nobody picked.
+    QFile file(QStringLiteral("/var/lib/wildos/network-dns-held"));
+    if (!file.open(QIODevice::ReadOnly)) {
+        return {};
+    }
+    const QStringList lines = QString::fromUtf8(file.readAll()).split(QLatin1Char('\n'));
+    for (const QString &line : lines) {
+        if (line.section(QLatin1Char(' '), 0, 0) == m_uuid) {
+            return line.section(QLatin1Char(' '), 1).startsWith(QLatin1String("default")) ? QStringLiteral("cloudflare") : QString();
+        }
+    }
+    return {};
+}
+
+void DnsRoad::takeWeb(const QString &provider)
+{
+    if (m_web == provider) {
+        return;
+    }
+    // Both would listen in the same place.
+    if (!m_web.isEmpty()) {
+        run(QStringLiteral("systemctl"), {QStringLiteral("stop"), unit(m_web)});
+    }
+    run(QStringLiteral("systemctl"), {QStringLiteral("start"), unit(provider)});
     run(QStringLiteral("resolvectl"), {QStringLiteral("dns"), m_device, here});
     run(QStringLiteral("resolvectl"), {QStringLiteral("dnsovertls"), m_device, QStringLiteral("no")});
-    if (!m_web) {
+    if (provider == m_provider) {
         qInfo("This network blocks encrypted DNS on its own port, so it goes over HTTPS");
+    } else {
+        qInfo("%s does not answer, so %s does, encrypted, until it is back", qPrintable(m_provider), qPrintable(provider));
     }
-    m_web = true;
+    m_web = provider;
 }
 
 void DnsRoad::giveBack()
 {
-    if (!m_web) {
+    if (m_web.isEmpty()) {
         return;
     }
-    m_web = false;
     run(QStringLiteral("nmcli"), {QStringLiteral("device"), QStringLiteral("reapply"), m_device});
-    run(QStringLiteral("systemctl"), {QStringLiteral("stop"), unit(m_provider)});
+    run(QStringLiteral("systemctl"), {QStringLiteral("stop"), unit(m_web)});
+    m_web.clear();
     qInfo("Encrypted DNS is back on its own port");
 }
