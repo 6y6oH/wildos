@@ -5,11 +5,9 @@
 
 #include <AppStreamQt/developer.h>
 #include <AppStreamQt/icon.h>
-#include <AppStreamQt/image.h>
 #include <AppStreamQt/launchable.h>
 #include <AppStreamQt/release-list.h>
 #include <AppStreamQt/release.h>
-#include <AppStreamQt/screenshot.h>
 
 #include <KIO/ApplicationLauncherJob>
 #include <KService>
@@ -343,66 +341,21 @@ QString StoreApp::iconSource() const
 QVariantList StoreApp::screenshots() const
 {
     const Record *r = m_catalog->record(m_key);
-    // Flathub keeps every screenshot online and its CDN is quick; the Wild
-    // OS catalogue's links can point at media that has since been pruned.
-    // So Flathub's pictures are used whenever the app is there too.
-    auto c = primary(r, source());
-    if (r && r->flat && !r->flat->screenshotsAll().isEmpty()) {
-        c = &*r->flat;
+    if (!r) {
+        return {};
+    }
+    const QVariantList listed = unpackShots(r->shots);
+    if (!listed.isEmpty() || !r->curated) {
+        return listed;
     }
     QVariantList out;
-    if (r && r->curated && (!c || c->screenshotsAll().isEmpty())) {
-        for (const Curated::Shot &shot : r->curated->screenshots) {
-            const QVariantMap image{
-                {QStringLiteral("url"), shot.url},
-                {QStringLiteral("width"), shot.width},
-                {QStringLiteral("height"), shot.height},
-            };
-            out << QVariantMap{
-                {QStringLiteral("images"), QVariantList{image}},
-                {QStringLiteral("width"), shot.width},
-                {QStringLiteral("height"), shot.height},
-                {QStringLiteral("caption"), curatedText(shot.caption)},
-            };
-        }
-    }
-    if (!c) {
-        return out;
-    }
-    for (const AppStream::Screenshot &shot : c->screenshotsAll()) {
-        if (shot.mediaKind() != AppStream::Screenshot::MediaKindImage) {
-            continue;
-        }
-        const QList<AppStream::Image> images = shot.images();
-        if (images.isEmpty()) {
-            continue;
-        }
-        // Every size the catalogue has, so the page can fetch the one
-        // closest to what it shows (Catalog::pickImage). The shape comes
-        // from whichever size says it.
-        QVariantList sizes;
-        uint width = 0;
-        uint height = 0;
-        for (const AppStream::Image &img : images) {
-            sizes << QVariantMap{
-                {QStringLiteral("url"), img.url().toString()},
-                {QStringLiteral("width"), img.width()},
-                {QStringLiteral("height"), img.height()},
-            };
-            if (img.width() > width && img.height() > 0) {
-                width = img.width();
-                height = img.height();
-            }
-        }
+    for (const Curated::Shot &shot : r->curated->screenshots) {
         out << QVariantMap{
-            {QStringLiteral("images"), sizes},
-            {QStringLiteral("width"), width},
-            {QStringLiteral("height"), height},
-            {QStringLiteral("caption"), shot.caption()},
+            {QStringLiteral("images"), pictureSizes(shot.url, shot.width, shot.height)},
+            {QStringLiteral("width"), shot.width},
+            {QStringLiteral("height"), shot.height},
+            {QStringLiteral("caption"), curatedText(shot.caption)},
         };
-        if (out.size() >= 8) {
-            break;
-        }
     }
     return out;
 }

@@ -16,6 +16,7 @@
 #include <AppStreamQt/bundle.h>
 #include <AppStreamQt/developer.h>
 #include <AppStreamQt/icon.h>
+#include <AppStreamQt/image.h>
 #include <AppStreamQt/launchable.h>
 #include <AppStreamQt/pool.h>
 #include <AppStreamQt/screenshot.h>
@@ -38,6 +39,7 @@
 #include <QJsonObject>
 #include <QLocale>
 #include <QLoggingCategory>
+#include <QNetworkInformation>
 #include <QProcess>
 #include <QSaveFile>
 #include <QSettings>
@@ -107,7 +109,7 @@ const QString recentClearedKey = QStringLiteral("updates/recentClearedAt");
 
 // Bump when the snapshot's layout changes; an older file is then ignored.
 constexpr quint32 snapshotMagic = 0x57534331;
-constexpr qint32 snapshotVersion = 3;
+constexpr qint32 snapshotVersion = 4;
 
 QString normalise(const QString &id)
 {
@@ -488,6 +490,9 @@ CatalogData buildCatalog(const BuildInput &in)
     });
     out.sorted = std::move(sorted);
     out.categories = categoriesFor(records, out.sorted);
+    for (Record &r : records) {
+        r.shots = packShots(catalogShots(r));
+    }
     return out;
 }
 
@@ -579,6 +584,93 @@ std::shared_ptr<AppStream::Pool> sharedPool(AppStream::Pool *pool)
         p->deleteLater();
     });
 }
+}
+
+QVariantList pictureSizes(const QString &url, int width, int height)
+{
+    QVariantList sizes;
+    const auto add = [&sizes](const QString &address, int w, int h) {
+        sizes << QVariantMap{{QStringLiteral("url"), address}, {QStringLiteral("width"), w}, {QStringLiteral("height"), h}};
+    };
+    if (url.startsWith(QLatin1String("https://deb.wildos.io/screenshots/")) && url.endsWith(QLatin1String(".png")) && width > 0 && height > 0) {
+        const QString stem = url.chopped(4);
+        for (const int w : {624, 1248}) {
+            if (w < width) {
+                add(QStringLiteral("%1-%2.webp").arg(stem).arg(w), w, qRound(double(height) * w / width));
+            }
+        }
+        add(stem + QStringLiteral("-full.webp"), width, height);
+        return sizes;
+    }
+    add(url, width, height);
+    return sizes;
+}
+
+QVariantList catalogShots(const Record &r)
+{
+    // Flathub keeps every screenshot online and its CDN is quick; the Wild
+    // OS catalogue's links can point at media that has since been pruned.
+    // So Flathub's pictures are used whenever the app is there too.
+    const AppStream::Component *c = r.flat && !r.flat->screenshotsAll().isEmpty() ? &*r.flat : r.apt ? &*r.apt : nullptr;
+    QVariantList out;
+    if (!c) {
+        return out;
+    }
+    for (const AppStream::Screenshot &shot : c->screenshotsAll()) {
+        if (shot.mediaKind() != AppStream::Screenshot::MediaKindImage) {
+            continue;
+        }
+        const QList<AppStream::Image> images = shot.images();
+        if (images.isEmpty()) {
+            continue;
+        }
+        // Every size the catalogue has, so the page can fetch the one
+        // closest to what it shows (Catalog::pickImage). The shape comes
+        // from whichever size says it.
+        QVariantList sizes;
+        uint width = 0;
+        uint height = 0;
+        for (const AppStream::Image &img : images) {
+            sizes << pictureSizes(img.url().toString(), img.width(), img.height());
+            if (img.width() > width && img.height() > 0) {
+                width = img.width();
+                height = img.height();
+            }
+        }
+        out << QVariantMap{
+            {QStringLiteral("images"), sizes},
+            {QStringLiteral("width"), width},
+            {QStringLiteral("height"), height},
+            {QStringLiteral("caption"), shot.caption()},
+        };
+        if (out.size() >= 8) {
+            break;
+        }
+    }
+    return out;
+}
+
+QByteArray packShots(const QVariantList &shots)
+{
+    if (shots.isEmpty()) {
+        return {};
+    }
+    QByteArray bytes;
+    QDataStream out(&bytes, QIODevice::WriteOnly);
+    out.setVersion(QDataStream::Qt_6_8);
+    out << shots;
+    return qCompress(bytes, 1);
+}
+
+QVariantList unpackShots(const QByteArray &packed)
+{
+    QVariantList shots;
+    if (!packed.isEmpty()) {
+        QDataStream in(qUncompress(packed));
+        in.setVersion(QDataStream::Qt_6_8);
+        in >> shots;
+    }
+    return shots;
 }
 
 Catalog::Catalog(QObject *parent)
@@ -1129,7 +1221,7 @@ bool Catalog::loadSnapshot()
         Record r;
         QString curatedKey;
         in >> r.key >> curatedKey >> r.packages >> r.flatpakId >> r.flatpakRef >> r.flatRemotes >> r.flatRefs >> r.categories >> r.quality >> r.hasApt >> r.hasFlat >> r.aptName
-            >> r.flatName >> r.aptSummary >> r.flatSummary >> r.aptIcon >> r.flatIcon >> r.searchName >> r.searchText;
+            >> r.flatName >> r.aptSummary >> r.flatSummary >> r.aptIcon >> r.flatIcon >> r.searchName >> r.searchText >> r.shots;
         r.curated = curated.value(curatedKey);
         records.insert(r.key, r);
     }
@@ -1173,7 +1265,7 @@ void Catalog::saveSnapshot()
         for (const Record &r : saved.records) {
             out << r.key << (r.curated ? r.curated->key : QString()) << r.packages << r.flatpakId << r.flatpakRef << r.flatRemotes << r.flatRefs
                 << r.categories << r.quality << r.hasApt
-                << r.hasFlat << r.aptName << r.flatName << r.aptSummary << r.flatSummary << r.aptIcon << r.flatIcon << r.searchName << r.searchText;
+                << r.hasFlat << r.aptName << r.flatName << r.aptSummary << r.flatSummary << r.aptIcon << r.flatIcon << r.searchName << r.searchText << r.shots;
         }
         const QString path = snapshotPath();
         QDir().mkpath(QFileInfo(path).absolutePath());
@@ -1797,6 +1889,12 @@ QString Catalog::categoryLabel(const QString &id) const
         return tr("Games");
     }
     return tr("All apps");
+}
+
+bool Catalog::metered() const
+{
+    static const bool known = QNetworkInformation::loadDefaultBackend();
+    return known && QNetworkInformation::instance()->isMetered();
 }
 
 QString Catalog::pickImage(const QVariantList &images, int width, int height) const

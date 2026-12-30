@@ -103,4 +103,20 @@ QtObject {
         "globe": "reach-globe",
         "location": "reach-location"
     })
+
+    // An app page's screenshots: the height of the strip, and for one of
+    // them how wide it is there and which of its files to fetch, the size
+    // closest to the card and never the original. PictureKeeper asks the
+    // same way ahead of time.
+    readonly property int shotHeight: 262
+    function shotWidth(shot) {
+        return shot.width > 0 && shot.height > 0 ? Math.round(shotHeight * shot.width / shot.height) : 466;
+    }
+    function shotSize(shot, dpr) {
+        return Qt.size(Math.round(shotWidth(shot) * dpr), Math.round(shotHeight * dpr));
+    }
+    function shotSource(shot, dpr) {
+        const size = shotSize(shot, dpr);
+        return Catalog.pickImage(shot.images, size.width, size.height);
+    }
 }

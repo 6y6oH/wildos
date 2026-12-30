@@ -1,3 +1,16 @@
+wildos-store (0.1.86) trixie; urgency=medium
+
+  * Screenshots start loading as soon as an app's page opens, instead of
+    after the whole of Flathub's catalogue has been read, which could take
+    three seconds.
+  * Resting the pointer on an app fetches its first screenshots, opening it
+    drops any other app's still on their way, and the last five pages keep
+    theirs ready for going back.
+  * Pictures of Wild OS's own apps download at the size they are shown, up
+    to 55 times smaller than before.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 30 Dec 2026 23:20:00 +0000
+
 wildos-store (0.1.85) trixie; urgency=medium
 
   * On the Wild OS page, clicking a card, the banner or one of its icons

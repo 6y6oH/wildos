@@ -24,6 +24,10 @@ T.AbstractButton {
         appKey: card.appKey
     }
 
+    AppHover {
+        appKey: card.appKey
+    }
+
     background: Rectangle {
         radius: Metrics.radiusCard
         // Fades in on hover and clears at once, so moving along a list

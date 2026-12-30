@@ -123,7 +123,19 @@ struct Record {
     // Lower case name, then everything else search looks at.
     QString searchName;
     QString searchText;
+    // Its screenshots (catalogShots), packed. Saved with the rest, so a page
+    // opened before the catalogues have been read shows its pictures too.
+    QByteArray shots;
 };
+
+// The screenshots of a catalogue entry as the pages take them: for each one,
+// every size there is, its shape and its caption. Flathub's when it has any.
+QVariantList catalogShots(const Record &r);
+QByteArray packShots(const QVariantList &shots);
+QVariantList unpackShots(const QByteArray &packed);
+// One picture's sizes: for ours, the smaller copies next to it on the update
+// site as well (tools/shrink-screenshots.py).
+QVariantList pictureSizes(const QString &url, int width, int height);
 
 struct AppState {
     bool busy = false;
@@ -298,6 +310,9 @@ public:
     Q_INVOKABLE QString categoryLabel(const QString &id) const;
     // The image from a screenshot's list of sizes that fills width by height
     // device pixels without being much larger.
+    // The connection is paid for by the megabyte, so nothing is fetched on
+    // the chance that it is wanted.
+    Q_INVOKABLE bool metered() const;
     Q_INVOKABLE QString pickImage(const QVariantList &images, int width, int height) const;
     Q_INVOKABLE void installEssentials();
     // The Wild OS section: the apps we make, in the curated file's order,

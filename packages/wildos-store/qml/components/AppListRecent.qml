@@ -25,6 +25,10 @@ T.AbstractButton {
         appKey: row.appKey
     }
 
+    AppHover {
+        appKey: row.appKey
+    }
+
     background: Item {
         Rectangle {
             anchors.fill: parent

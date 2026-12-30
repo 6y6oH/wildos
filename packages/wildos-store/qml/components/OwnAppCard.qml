@@ -40,6 +40,10 @@ Rectangle {
         appKey: card.appKey
     }
 
+    AppHover {
+        appKey: card.appKey
+    }
+
     ColumnLayout {
         id: column
         anchors.fill: parent

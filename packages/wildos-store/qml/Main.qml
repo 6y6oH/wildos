@@ -94,6 +94,9 @@ UI.AppWindow {
         if (entry.page !== "search") {
             search.text = "";
         }
+        if (entry.page === "app") {
+            pictures.open(entry.arg);
+        }
         const urls = {
             discover: "pages/DiscoverPage.qml",
             wildos: "pages/WildOSPage.qml",
@@ -139,6 +142,11 @@ UI.AppWindow {
 
     function openApp(key) {
         open("app", key);
+    }
+
+    // From AppHover: the app the pointer rests on may be opened next.
+    function pointAt(key) {
+        pictures.pointAt(key);
     }
 
     // Settings, with the confirmation for adding the source a .flatpakrepo
@@ -710,6 +718,10 @@ UI.AppWindow {
                     onClicked: root.open("settings")
                 }
             }
+        }
+
+        PictureKeeper {
+            id: pictures
         }
 
         Loader {

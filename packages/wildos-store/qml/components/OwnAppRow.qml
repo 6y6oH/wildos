@@ -30,6 +30,10 @@ T.AbstractButton {
         appKey: row.appKey
     }
 
+    AppHover {
+        appKey: row.appKey
+    }
+
     background: Rectangle {
         radius: 10
         // Fades in on hover and clears at once, so moving along the list

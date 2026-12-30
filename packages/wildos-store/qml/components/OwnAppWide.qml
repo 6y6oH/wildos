@@ -39,6 +39,10 @@ Rectangle {
         appKey: card.appKey
     }
 
+    AppHover {
+        appKey: card.appKey
+    }
+
     AppIcon {
         id: icon
         x: 22

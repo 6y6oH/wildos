@@ -159,8 +159,8 @@ int prefetch(QGuiApplication &app)
         }
     };
 
-    // The catalogues are read in full first: the quick snapshot has no
-    // screenshots.
+    // The catalogues are read in full first, so new and changed pictures are
+    // the ones fetched.
     auto poll = new QTimer(&app);
     const qint64 began = storeClock();
     QObject::connect(poll, &QTimer::timeout, &app, [&, poll] {

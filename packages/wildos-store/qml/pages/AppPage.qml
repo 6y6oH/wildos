@@ -368,7 +368,7 @@ PageFlick {
             required property var modelData
             required property int index
             height: 262
-            readonly property int naturalWidth: modelData.width > 0 && modelData.height > 0 ? Math.round(262 * modelData.width / modelData.height) : 466
+            readonly property int naturalWidth: Metrics.shotWidth(modelData)
             width: failed ? 0 : naturalWidth
             visible: !failed
             // A picture the server no longer has takes no room at all.
@@ -394,11 +394,8 @@ PageFlick {
                     id: shotImage
                     anchors.fill: parent
                     anchors.margins: 1
-                    // The catalogue's size closest to the card, never the
-                    // original, decoded at the size it is drawn.
-                    source: Catalog.pickImage(shot.modelData.images, Math.round(shot.naturalWidth * Screen.devicePixelRatio), Math.round(262 * Screen.devicePixelRatio))
-                    sourceSize.width: Math.round(shot.naturalWidth * Screen.devicePixelRatio)
-                    sourceSize.height: Math.round(262 * Screen.devicePixelRatio)
+                    source: Metrics.shotSource(shot.modelData, Screen.devicePixelRatio)
+                    sourceSize: Metrics.shotSize(shot.modelData, Screen.devicePixelRatio)
                     fillMode: Image.PreserveAspectCrop
                     asynchronous: true
                     smooth: true
