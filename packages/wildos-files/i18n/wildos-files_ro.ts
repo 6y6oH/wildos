@@ -94,10 +94,6 @@
             <translation>Se așteaptă să vă conectați…</translation>
         </message>
         <message>
-            <source>Opening %1…</source>
-            <translation>Se deschide %1…</translation>
-        </message>
-        <message>
             <source>If your browser didn't open, open this page in it: %1</source>
             <translation>Dacă browserul nu s-a deschis, deschideți în el această pagină: %1</translation>
         </message>
@@ -110,12 +106,20 @@
             <translation>Anulare</translation>
         </message>
         <message>
-            <source>Sign in</source>
-            <translation>Conectare</translation>
-        </message>
-        <message>
             <source>Open sign-in page</source>
             <translation>Deschidere pagină de conectare</translation>
+        </message>
+        <message>
+            <source>Sign in to %1</source>
+            <translation>Conectare la %1</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>Se deschide %1</translation>
+        </message>
+        <message>
+            <source>Your files stay online until you open them.</source>
+            <translation>Fișierele rămân online până când le deschideți.</translation>
         </message>
     </context>
     <context>
@@ -285,6 +289,30 @@
         <message>
             <source>Eject %1</source>
             <translation>Scoatere %1</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>Unități în cloud</translation>
+        </message>
+        <message>
+            <source>Add another</source>
+            <translation>Adăugați încă una</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Ascundere</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>Adăugați o unitate în cloud</translation>
+        </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>Ascundeți unitățile în cloud</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Conectare</translation>
         </message>
     </context>
     <context>
@@ -1985,6 +2013,10 @@
             <source>Convert to</source>
             <translation>Convertește în</translation>
         </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>Ascundeți unitățile în cloud</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2284,14 +2316,6 @@
             <translation>Dispozitiv portabil</translation>
         </message>
         <message>
-            <source>Files stay online until you open them</source>
-            <translation>Fișierele rămân online până când le deschideți</translation>
-        </message>
-        <message>
-            <source>Disconnected, open it to connect</source>
-            <translation>Deconectat, deschideți pentru a conecta</translation>
-        </message>
-        <message>
             <source>Connected by USB</source>
             <translation>Conectat prin USB</translation>
         </message>
@@ -2330,6 +2354,14 @@
         <message>
             <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
             <translation>Acest folder partajat nu mai acceptă conexiuni. Dacă este pe un PC cu Windows, mărește numărul de utilizatori din partajarea complexă a folderului.</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>Conectat</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Neconectat</translation>
         </message>
     </context>
     <context>
@@ -2926,6 +2958,10 @@
         <message>
             <source>Gallery</source>
             <translation>Galerie</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>Unități în cloud</translation>
         </message>
     </context>
     <context>

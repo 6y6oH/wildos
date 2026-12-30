@@ -28,6 +28,8 @@ class Settings : public QObject
     Q_PROPERTY(int sidebarWidth READ sidebarWidth WRITE setSidebarWidth NOTIFY sidebarWidthChanged)
     Q_PROPERTY(bool restoreTabs READ restoreTabs WRITE setRestoreTabs NOTIFY restoreTabsChanged)
     Q_PROPERTY(bool itemCheckBoxes READ itemCheckBoxes WRITE setItemCheckBoxes NOTIFY itemCheckBoxesChanged)
+    // The Cloud drives row and section, offered until one is added.
+    Q_PROPERTY(bool hideCloudDrives READ hideCloudDrives WRITE setHideCloudDrives NOTIFY hideCloudDrivesChanged)
     // Click items as follows, from Windows' Folder Options: one click opens
     // and pointing selects, or a double click opens (the default).
     Q_PROPERTY(bool singleClick READ singleClick WRITE setSingleClick NOTIFY clickModeChanged)
@@ -73,6 +75,8 @@ public:
     // Show > Item check boxes: a box on each item to tick it, as on Windows.
     bool itemCheckBoxes() const { return m_itemCheckBoxes; }
     void setItemCheckBoxes(bool on);
+    bool hideCloudDrives() const { return m_hideCloudDrives; }
+    void setHideCloudDrives(bool on);
     // KDE's own switch (kdeglobals [KDE] SingleClick), so the desktop,
     // file dialogs and KDE apps open items the same way. Settings > Mouse
     // changes it too, so it is reread whenever either file changes.
@@ -156,6 +160,7 @@ Q_SIGNALS:
     void sidebarWidthChanged();
     void restoreTabsChanged();
     void itemCheckBoxesChanged();
+    void hideCloudDrivesChanged();
     void clickModeChanged();
     void viewsChanged();
 
@@ -179,6 +184,7 @@ private:
     int m_sidebarWidth = 196;
     bool m_restoreTabs = false;
     bool m_itemCheckBoxes = false;
+    bool m_hideCloudDrives = false;
     bool m_singleClick = false;
     QString m_underlineTitles = QStringLiteral("hover");
     bool m_tabsTaken = false;

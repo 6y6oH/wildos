@@ -94,10 +94,6 @@
             <translation>In attesa dell'accesso…</translation>
         </message>
         <message>
-            <source>Opening %1…</source>
-            <translation>Apertura di %1…</translation>
-        </message>
-        <message>
             <source>If your browser didn't open, open this page in it: %1</source>
             <translation>Se il browser non si è aperto, apri questa pagina nel browser: %1</translation>
         </message>
@@ -110,12 +106,20 @@
             <translation>Annulla</translation>
         </message>
         <message>
-            <source>Sign in</source>
-            <translation>Accedi</translation>
-        </message>
-        <message>
             <source>Open sign-in page</source>
             <translation>Apri la pagina di accesso</translation>
+        </message>
+        <message>
+            <source>Sign in to %1</source>
+            <translation>Accedi a %1</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>Apertura di %1</translation>
+        </message>
+        <message>
+            <source>Your files stay online until you open them.</source>
+            <translation>I file restano online finché non li apri.</translation>
         </message>
     </context>
     <context>
@@ -285,6 +289,30 @@
         <message>
             <source>Eject %1</source>
             <translation>Espelli %1</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>Unità cloud</translation>
+        </message>
+        <message>
+            <source>Add another</source>
+            <translation>Aggiungi un'altra</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Nascondi</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>Aggiungi un'unità cloud</translation>
+        </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>Nascondi le unità cloud</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Connetti</translation>
         </message>
     </context>
     <context>
@@ -1983,6 +2011,10 @@
             <source>Convert to</source>
             <translation>Converti in</translation>
         </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>Nascondi le unità cloud</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2282,14 +2314,6 @@
             <translation>Dispositivo portatile</translation>
         </message>
         <message>
-            <source>Files stay online until you open them</source>
-            <translation>I file restano online finché non li apri</translation>
-        </message>
-        <message>
-            <source>Disconnected, open it to connect</source>
-            <translation>Disconnessa, aprila per connetterla</translation>
-        </message>
-        <message>
             <source>Connected by USB</source>
             <translation>Connesso tramite USB</translation>
         </message>
@@ -2327,6 +2351,14 @@
         <message>
             <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
             <translation>Questa cartella condivisa non accetta altre connessioni. Se si trova su un PC Windows, aumenta il numero di utenti nella condivisione avanzata della cartella.</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>Connesso</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Non connesso</translation>
         </message>
     </context>
     <context>
@@ -2920,6 +2952,10 @@
         <message>
             <source>Gallery</source>
             <translation>Galleria</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>Unità cloud</translation>
         </message>
     </context>
     <context>

@@ -94,10 +94,6 @@
             <translation>Odotetaan sisäänkirjautumista…</translation>
         </message>
         <message>
-            <source>Opening %1…</source>
-            <translation>Avataan %1…</translation>
-        </message>
-        <message>
             <source>If your browser didn't open, open this page in it: %1</source>
             <translation>Jos selain ei avautunut, avaa tämä sivu siinä: %1</translation>
         </message>
@@ -110,12 +106,20 @@
             <translation>Peruuta</translation>
         </message>
         <message>
-            <source>Sign in</source>
-            <translation>Kirjaudu sisään</translation>
-        </message>
-        <message>
             <source>Open sign-in page</source>
             <translation>Avaa kirjautumissivu</translation>
+        </message>
+        <message>
+            <source>Sign in to %1</source>
+            <translation>Kirjaudu sisään kohteeseen %1</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>Avataan %1</translation>
+        </message>
+        <message>
+            <source>Your files stay online until you open them.</source>
+            <translation>Tiedostot pysyvät verkossa, kunnes avaat ne.</translation>
         </message>
     </context>
     <context>
@@ -285,6 +289,30 @@
         <message>
             <source>Eject %1</source>
             <translation>Poista %1</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>Pilviasemat</translation>
+        </message>
+        <message>
+            <source>Add another</source>
+            <translation>Lisää toinen</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Piilota</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>Lisää pilviasema</translation>
+        </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>Piilota pilviasemat</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Yhdistä</translation>
         </message>
     </context>
     <context>
@@ -1983,6 +2011,10 @@
             <source>Convert to</source>
             <translation>Muunna muotoon</translation>
         </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>Piilota pilviasemat</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2282,14 +2314,6 @@
             <translation>Kannettava laite</translation>
         </message>
         <message>
-            <source>Files stay online until you open them</source>
-            <translation>Tiedostot pysyvät verkossa, kunnes avaat ne</translation>
-        </message>
-        <message>
-            <source>Disconnected, open it to connect</source>
-            <translation>Ei yhdistetty, yhdistä avaamalla</translation>
-        </message>
-        <message>
             <source>Connected by USB</source>
             <translation>Yhdistetty USB:n kautta</translation>
         </message>
@@ -2327,6 +2351,14 @@
         <message>
             <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
             <translation>Tämä jaettu kansio ei hyväksy enempää yhteyksiä. Jos se on Windows-tietokoneella, suurenna käyttäjien määrää kansion jakamisen lisäasetuksissa.</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>Yhdistetty</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Ei yhteyttä</translation>
         </message>
     </context>
     <context>
@@ -2920,6 +2952,10 @@
         <message>
             <source>Gallery</source>
             <translation>Galleria</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>Pilviasemat</translation>
         </message>
     </context>
     <context>

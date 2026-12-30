@@ -94,10 +94,6 @@
             <translation>Αναμονή για είσοδο…</translation>
         </message>
         <message>
-            <source>Opening %1…</source>
-            <translation>Άνοιγμα %1…</translation>
-        </message>
-        <message>
             <source>If your browser didn't open, open this page in it: %1</source>
             <translation>Αν δεν άνοιξε το πρόγραμμα περιήγησης, ανοίξτε σε αυτό την εξής σελίδα: %1</translation>
         </message>
@@ -110,12 +106,20 @@
             <translation>Άκυρο</translation>
         </message>
         <message>
-            <source>Sign in</source>
-            <translation>Είσοδος</translation>
-        </message>
-        <message>
             <source>Open sign-in page</source>
             <translation>Άνοιγμα σελίδας εισόδου</translation>
+        </message>
+        <message>
+            <source>Sign in to %1</source>
+            <translation>Είσοδος στο %1</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>Άνοιγμα %1</translation>
+        </message>
+        <message>
+            <source>Your files stay online until you open them.</source>
+            <translation>Τα αρχεία παραμένουν online μέχρι να τα ανοίξετε.</translation>
         </message>
     </context>
     <context>
@@ -285,6 +289,30 @@
         <message>
             <source>Eject %1</source>
             <translation>Εξαγωγή του %1</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>Μονάδες cloud</translation>
+        </message>
+        <message>
+            <source>Add another</source>
+            <translation>Προσθήκη άλλης</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Απόκρυψη</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>Προσθήκη μονάδας cloud</translation>
+        </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>Απόκρυψη μονάδων cloud</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Σύνδεση</translation>
         </message>
     </context>
     <context>
@@ -1983,6 +2011,10 @@
             <source>Convert to</source>
             <translation>Μετατροπή σε</translation>
         </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>Απόκρυψη μονάδων cloud</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2282,14 +2314,6 @@
             <translation>Φορητή συσκευή</translation>
         </message>
         <message>
-            <source>Files stay online until you open them</source>
-            <translation>Τα αρχεία παραμένουν online μέχρι να τα ανοίξετε</translation>
-        </message>
-        <message>
-            <source>Disconnected, open it to connect</source>
-            <translation>Αποσυνδεδεμένη, ανοίξτε την για σύνδεση</translation>
-        </message>
-        <message>
             <source>Connected by USB</source>
             <translation>Συνδεδεμένη μέσω USB</translation>
         </message>
@@ -2327,6 +2351,14 @@
         <message>
             <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
             <translation>Αυτός ο κοινόχρηστος φάκελος δεν δέχεται άλλες συνδέσεις. Αν βρίσκεται σε υπολογιστή με Windows, αυξήστε τον αριθμό των χρηστών στις ρυθμίσεις κοινής χρήσης για προχωρημένους του φακέλου.</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>Συνδεδεμένο</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Χωρίς σύνδεση</translation>
         </message>
     </context>
     <context>
@@ -2920,6 +2952,10 @@
         <message>
             <source>Gallery</source>
             <translation>Γκαλερί</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>Μονάδες cloud</translation>
         </message>
     </context>
     <context>

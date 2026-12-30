@@ -94,10 +94,6 @@
             <translation>Ожидание входа…</translation>
         </message>
         <message>
-            <source>Opening %1…</source>
-            <translation>Открытие %1…</translation>
-        </message>
-        <message>
             <source>If your browser didn't open, open this page in it: %1</source>
             <translation>Если браузер не открылся, откройте в нём эту страницу: %1</translation>
         </message>
@@ -110,12 +106,20 @@
             <translation>Отмена</translation>
         </message>
         <message>
-            <source>Sign in</source>
-            <translation>Войти</translation>
-        </message>
-        <message>
             <source>Open sign-in page</source>
             <translation>Открыть страницу входа</translation>
+        </message>
+        <message>
+            <source>Sign in to %1</source>
+            <translation>Вход в %1</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>Открытие %1</translation>
+        </message>
+        <message>
+            <source>Your files stay online until you open them.</source>
+            <translation>Файлы остаются в сети, пока вы их не откроете.</translation>
         </message>
     </context>
     <context>
@@ -285,6 +289,30 @@
         <message>
             <source>Eject %1</source>
             <translation>Извлечь %1</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>Облачные диски</translation>
+        </message>
+        <message>
+            <source>Add another</source>
+            <translation>Добавить ещё один</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Скрыть</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>Добавить облачный диск</translation>
+        </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>Скрыть облачные диски</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Подключить</translation>
         </message>
     </context>
     <context>
@@ -1985,6 +2013,10 @@
             <source>Convert to</source>
             <translation>Преобразовать в</translation>
         </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>Скрыть облачные диски</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2284,14 +2316,6 @@
             <translation>Портативное устройство</translation>
         </message>
         <message>
-            <source>Files stay online until you open them</source>
-            <translation>Файлы остаются в сети, пока вы их не откроете</translation>
-        </message>
-        <message>
-            <source>Disconnected, open it to connect</source>
-            <translation>Отключён, откройте, чтобы подключить</translation>
-        </message>
-        <message>
             <source>Connected by USB</source>
             <translation>Подключено по USB</translation>
         </message>
@@ -2330,6 +2354,14 @@
         <message>
             <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
             <translation>Эта общая папка больше не принимает подключения. Если она на компьютере с Windows, увеличьте число пользователей в расширенной настройке общего доступа к папке.</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>Подключено</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Нет подключения</translation>
         </message>
     </context>
     <context>
@@ -2926,6 +2958,10 @@
         <message>
             <source>Gallery</source>
             <translation>Галерея</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>Облачные диски</translation>
         </message>
     </context>
     <context>

@@ -94,10 +94,6 @@
             <translation>Várakozás a bejelentkezésre…</translation>
         </message>
         <message>
-            <source>Opening %1…</source>
-            <translation>Megnyitás: %1…</translation>
-        </message>
-        <message>
             <source>If your browser didn't open, open this page in it: %1</source>
             <translation>Ha a böngésző nem nyílt meg, nyissa meg benne ezt a lapot: %1</translation>
         </message>
@@ -110,12 +106,20 @@
             <translation>Mégse</translation>
         </message>
         <message>
-            <source>Sign in</source>
-            <translation>Bejelentkezés</translation>
-        </message>
-        <message>
             <source>Open sign-in page</source>
             <translation>Bejelentkezési lap megnyitása</translation>
+        </message>
+        <message>
+            <source>Sign in to %1</source>
+            <translation>Bejelentkezés ide: %1</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>Megnyitás: %1</translation>
+        </message>
+        <message>
+            <source>Your files stay online until you open them.</source>
+            <translation>A fájlok online maradnak, amíg meg nem nyitja őket.</translation>
         </message>
     </context>
     <context>
@@ -285,6 +289,30 @@
         <message>
             <source>Eject %1</source>
             <translation>%1 kiadása</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>Felhőmeghajtók</translation>
+        </message>
+        <message>
+            <source>Add another</source>
+            <translation>Másik hozzáadása</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Elrejtés</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>Felhőmeghajtó hozzáadása</translation>
+        </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>Felhőmeghajtók elrejtése</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Csatlakozás</translation>
         </message>
     </context>
     <context>
@@ -1981,6 +2009,10 @@
             <source>Convert to</source>
             <translation>Konvertálás</translation>
         </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>Felhőmeghajtók elrejtése</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2280,14 +2312,6 @@
             <translation>Hordozható eszköz</translation>
         </message>
         <message>
-            <source>Files stay online until you open them</source>
-            <translation>A fájlok online maradnak, amíg meg nem nyitja őket</translation>
-        </message>
-        <message>
-            <source>Disconnected, open it to connect</source>
-            <translation>Leválasztva, a csatlakozáshoz nyissa meg</translation>
-        </message>
-        <message>
             <source>Connected by USB</source>
             <translation>USB-n keresztül csatlakoztatva</translation>
         </message>
@@ -2324,6 +2348,14 @@
         <message>
             <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
             <translation>Ez a megosztott mappa nem fogad több kapcsolatot. Ha Windowsos gépen van, növeld a felhasználók számát a mappa speciális megosztási beállításaiban.</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>Csatlakoztatva</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Nincs csatlakoztatva</translation>
         </message>
     </context>
     <context>
@@ -2914,6 +2946,10 @@
         <message>
             <source>Gallery</source>
             <translation>Galéria</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>Felhőmeghajtók</translation>
         </message>
     </context>
     <context>

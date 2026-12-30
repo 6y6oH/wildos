@@ -94,10 +94,6 @@
             <translation>Oturum açmanız bekleniyor…</translation>
         </message>
         <message>
-            <source>Opening %1…</source>
-            <translation>%1 açılıyor…</translation>
-        </message>
-        <message>
             <source>If your browser didn't open, open this page in it: %1</source>
             <translation>Tarayıcınız açılmadıysa bu sayfayı tarayıcıda açın: %1</translation>
         </message>
@@ -110,12 +106,20 @@
             <translation>İptal</translation>
         </message>
         <message>
-            <source>Sign in</source>
-            <translation>Oturum aç</translation>
-        </message>
-        <message>
             <source>Open sign-in page</source>
             <translation>Oturum açma sayfasını aç</translation>
+        </message>
+        <message>
+            <source>Sign in to %1</source>
+            <translation>%1 hesabında oturum aç</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>%1 açılıyor</translation>
+        </message>
+        <message>
+            <source>Your files stay online until you open them.</source>
+            <translation>Dosyalar siz açana kadar çevrimiçi kalır.</translation>
         </message>
     </context>
     <context>
@@ -285,6 +289,30 @@
         <message>
             <source>Eject %1</source>
             <translation>%1 sürücüsünü çıkar</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>Bulut sürücüleri</translation>
+        </message>
+        <message>
+            <source>Add another</source>
+            <translation>Bir tane daha ekle</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Gizle</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>Bulut sürücüsü ekle</translation>
+        </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>Bulut sürücülerini gizle</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Bağlan</translation>
         </message>
     </context>
     <context>
@@ -1981,6 +2009,10 @@
             <source>Convert to</source>
             <translation>Şuna dönüştür</translation>
         </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>Bulut sürücülerini gizle</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2280,14 +2312,6 @@
             <translation>Taşınabilir cihaz</translation>
         </message>
         <message>
-            <source>Files stay online until you open them</source>
-            <translation>Dosyalar siz açana kadar çevrimiçi kalır</translation>
-        </message>
-        <message>
-            <source>Disconnected, open it to connect</source>
-            <translation>Bağlı değil, bağlanmak için açın</translation>
-        </message>
-        <message>
             <source>Connected by USB</source>
             <translation>USB ile bağlı</translation>
         </message>
@@ -2324,6 +2348,14 @@
         <message>
             <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
             <translation>Bu paylaşılan klasör daha fazla bağlantı kabul etmiyor. Bir Windows bilgisayardaysa klasörün gelişmiş paylaşım ayarlarından kullanıcı sayısını artırın.</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>Bağlı</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Bağlı değil</translation>
         </message>
     </context>
     <context>
@@ -2914,6 +2946,10 @@
         <message>
             <source>Gallery</source>
             <translation>Galeri</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>Bulut sürücüleri</translation>
         </message>
     </context>
     <context>

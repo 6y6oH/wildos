@@ -46,7 +46,7 @@ Item {
                 append({
                     name: row[0], fileName: row[0], iconName: "", url: row[3], isDir: row[1], isDrive: row[2],
                     col2: "", col3: "", sizeText: "", selected: false, preview: false, modified: 0, faded: false, subtitle: "",
-                    usage: -1, group: "", collapsed: false, extra: "", chip: "", removable: false
+                    usage: -1, group: "", collapsed: false, extra: "", chip: "", removable: false, service: ""
                 });
             }
         }

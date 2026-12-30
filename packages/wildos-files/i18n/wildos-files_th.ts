@@ -94,10 +94,6 @@
             <translation>กำลังรอให้คุณลงชื่อเข้าใช้…</translation>
         </message>
         <message>
-            <source>Opening %1…</source>
-            <translation>กำลังเปิด %1…</translation>
-        </message>
-        <message>
             <source>If your browser didn't open, open this page in it: %1</source>
             <translation>ถ้าเบราว์เซอร์ไม่เปิดขึ้นมา ให้เปิดหน้านี้ในเบราว์เซอร์: %1</translation>
         </message>
@@ -110,12 +106,20 @@
             <translation>ยกเลิก</translation>
         </message>
         <message>
-            <source>Sign in</source>
-            <translation>ลงชื่อเข้าใช้</translation>
-        </message>
-        <message>
             <source>Open sign-in page</source>
             <translation>เปิดหน้าลงชื่อเข้าใช้</translation>
+        </message>
+        <message>
+            <source>Sign in to %1</source>
+            <translation>ลงชื่อเข้าใช้ %1</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>กำลังเปิด %1</translation>
+        </message>
+        <message>
+            <source>Your files stay online until you open them.</source>
+            <translation>ไฟล์จะอยู่บนระบบออนไลน์จนกว่าคุณจะเปิด</translation>
         </message>
     </context>
     <context>
@@ -285,6 +289,30 @@
         <message>
             <source>Eject %1</source>
             <translation>นำ %1 ออก</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>ไดรฟ์ระบบคลาวด์</translation>
+        </message>
+        <message>
+            <source>Add another</source>
+            <translation>เพิ่มอีก</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>ซ่อน</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>เพิ่มไดรฟ์ระบบคลาวด์</translation>
+        </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>ซ่อนไดรฟ์ระบบคลาวด์</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>เชื่อมต่อ</translation>
         </message>
     </context>
     <context>
@@ -1981,6 +2009,10 @@
             <source>Convert to</source>
             <translation>แปลงเป็น</translation>
         </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>ซ่อนไดรฟ์ระบบคลาวด์</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2280,14 +2312,6 @@
             <translation>อุปกรณ์พกพา</translation>
         </message>
         <message>
-            <source>Files stay online until you open them</source>
-            <translation>ไฟล์จะอยู่บนระบบออนไลน์จนกว่าคุณจะเปิด</translation>
-        </message>
-        <message>
-            <source>Disconnected, open it to connect</source>
-            <translation>ไม่ได้เชื่อมต่อ เปิดเพื่อเชื่อมต่อ</translation>
-        </message>
-        <message>
             <source>Connected by USB</source>
             <translation>เชื่อมต่อผ่าน USB</translation>
         </message>
@@ -2324,6 +2348,14 @@
         <message>
             <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
             <translation>โฟลเดอร์ที่แชร์นี้ไม่รับการเชื่อมต่อเพิ่มแล้ว หากอยู่บนพีซี Windows ให้เพิ่มจำนวนผู้ใช้ในการตั้งค่าการแชร์ขั้นสูงของโฟลเดอร์</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>เชื่อมต่อแล้ว</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>ไม่ได้เชื่อมต่อ</translation>
         </message>
     </context>
     <context>
@@ -2914,6 +2946,10 @@
         <message>
             <source>Gallery</source>
             <translation>แกลเลอรี</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>ไดรฟ์ระบบคลาวด์</translation>
         </message>
     </context>
     <context>

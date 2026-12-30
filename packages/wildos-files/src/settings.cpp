@@ -60,6 +60,7 @@ Settings::Settings(QObject *parent)
     m_sidebarWidth = std::clamp(group.readEntry("SidebarWidth", 196), 140, 420);
     m_restoreTabs = group.readEntry("RestoreTabs", false);
     m_itemCheckBoxes = group.readEntry("ItemCheckBoxes", false);
+    m_hideCloudDrives = group.readEntry("HideCloudDrives", false);
 
     readClickMode();
     pinStandardFolders();
@@ -182,6 +183,15 @@ void Settings::saveTabs(const QList<QUrl> &urls, int current)
     group.writeEntry("Tabs", addresses);
     group.writeEntry("CurrentTab", current);
     m_config->sync();
+}
+
+void Settings::setHideCloudDrives(bool on)
+{
+    if (on != m_hideCloudDrives) {
+        m_hideCloudDrives = on;
+        write("HideCloudDrives", on);
+        Q_EMIT hideCloudDrivesChanged();
+    }
 }
 
 void Settings::setSidebarWidth(int width)

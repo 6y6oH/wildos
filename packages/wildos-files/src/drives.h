@@ -38,6 +38,8 @@ struct Drive {
     // in it, "audiocd" for a drive with a music CD in it, which opens at url
     // through kio-audiocd. Empty for everything else.
     QString kind;
+    // Which cloud drive it is: "onedrive", "drive" or "dropbox".
+    QString service;
 
     // Where opening the drive goes; empty while it is not mounted.
     QUrl target() const

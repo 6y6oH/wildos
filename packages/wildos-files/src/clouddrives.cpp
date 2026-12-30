@@ -1,5 +1,7 @@
 #include "clouddrives.h"
 
+#include "settings.h"
+
 #include <QCoreApplication>
 #include <QDir>
 #include <QFile>
@@ -72,6 +74,16 @@ QSet<QString> rcloneMounts()
         }
     }
     return points;
+}
+
+// The services' own logos, installed with Files.
+QString logoPath(const QString &kind)
+{
+    const QString file = kind == QLatin1String("onedrive") ? QStringLiteral("onedrive")
+        : kind == QLatin1String("drive") ? QStringLiteral("google-drive")
+        : kind == QLatin1String("dropbox") ? QStringLiteral("dropbox")
+        : QString();
+    return file.isEmpty() ? QString() : QStringLiteral(WILDOS_FILES_LOGOS "/") + file + QStringLiteral(".svg");
 }
 
 // What rclone's VFS cache notes next to each copy it keeps: how much of the
@@ -176,6 +188,53 @@ void CloudDrives::changedOnDisk()
     Q_EMIT changed();
     ++m_revision;
     Q_EMIT revisionChanged();
+}
+
+QStringList CloudDrives::services() const
+{
+    QStringList kinds;
+    for (const CloudDrive &d : m_drives) {
+        if (!kinds.contains(d.kind)) {
+            kinds.append(d.kind);
+        }
+    }
+    return kinds;
+}
+
+QString CloudDrives::serviceName(const QString &kind) const
+{
+    return kind == QLatin1String("onedrive") ? QStringLiteral("OneDrive")
+        : kind == QLatin1String("drive") ? QStringLiteral("Google Drive")
+        : kind == QLatin1String("dropbox") ? QStringLiteral("Dropbox")
+        : QString();
+}
+
+QUrl CloudDrives::logo(const QString &kind) const
+{
+    const QString path = logoPath(kind);
+    return path.isEmpty() ? QUrl() : QUrl::fromLocalFile(path);
+}
+
+QString CloudDrives::serviceOf(const QString &udi) const
+{
+    const CloudDrive *d = byUdi(udi);
+    return d ? d->kind : QString();
+}
+
+QString CloudDrives::icon(const QString &kind)
+{
+    const QString path = logoPath(kind);
+    return path.isEmpty() ? QStringLiteral("folder-cloud") : path + QStringLiteral(",folder-cloud");
+}
+
+QString CloudDrives::iconAt(const QString &path) const
+{
+    for (const CloudDrive &d : m_drives) {
+        if (d.folder == path) {
+            return icon(d.kind);
+        }
+    }
+    return {};
 }
 
 QString CloudDrives::cacheRoot() const
@@ -288,6 +347,10 @@ void CloudDrives::add(const QString &kind)
         changedOnDisk();
         if (cancelled) {
             return;
+        }
+        // Whoever hid cloud drives and then added one wants to see them.
+        if (any()) {
+            Settings::instance()->setHideCloudDrives(false);
         }
         if (status == QProcess::NormalExit && code == 0) {
             Q_EMIT addProgress(QStringLiteral("done"), QUrl(), QString(), QUrl::fromLocalFile(m_addFolder));

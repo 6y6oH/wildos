@@ -837,7 +837,7 @@ Item {
         entries.push({ text: qsTr("Open new window"), icon: "new-window", shortcut: "Ctrl+N", run: () => App.openWindow([root.folder.url]) });
         if (folder.kind === "computer") {
             entries.push({ text: qsTr("Map network drive…"), icon: "server", run: () => mapDriveDialog.show() });
-            entries.push({ text: qsTr("Add a cloud drive…"), icon: "cloud", run: () => cloudDriveDialog.show() });
+            entries.push({ text: qsTr("Add a cloud drive…"), icon: "cloud", run: () => root.addCloudDrive() });
         }
         entries.push({ separator: true });
         entries.push({ text: qsTr("Properties"), icon: "info", shortcut: qsTr("Alt+Enter"), enabled: folder.kind !== "computer" || folder.selectedCount > 0, run: () => root.properties() });
@@ -912,6 +912,24 @@ Item {
     function closeSearch() {
         nav.search.text = "";
         root.focusContent();
+    }
+
+    function addCloudDrive() {
+        cloudDriveDialog.show();
+    }
+
+    // Straight to signing in, from a service's own card.
+    function connectService(service) {
+        cloudDriveDialog.connectTo(service);
+    }
+
+    // Whether Cloud drives is there only to offer them, so it can be hidden.
+    function cloudDrivesOffered() {
+        return !CloudDrives.any && CloudDrives.canAdd() && !Settings.hideCloudDrives;
+    }
+
+    function hideCloudEntry() {
+        return { text: qsTr("Hide cloud drives"), icon: "eye-off", run: () => Settings.hideCloudDrives = true };
     }
 
     // A cloud drive's own commands: Disconnect stops it and keeps the
@@ -1361,7 +1379,10 @@ Item {
         ];
         if (f.kind === "computer") {
             entries.push({ text: qsTr("Map network drive…"), icon: "server", run: () => mapDriveDialog.show() });
-            entries.push({ text: qsTr("Add a cloud drive…"), icon: "cloud", run: () => cloudDriveDialog.show() });
+            entries.push({ text: qsTr("Add a cloud drive…"), icon: "cloud", run: () => root.addCloudDrive() });
+            if (cloudDrivesOffered()) {
+                entries.push(hideCloudEntry());
+            }
         }
         if (f.kind === "home") {
             entries.push({ text: qsTr("Privacy"), icon: "shield", submenu: privacyEntries() });
@@ -1386,6 +1407,10 @@ Item {
     function openPlaceMenu(item, x, y, place) {
         if (place.kind === "folder") {
             openTreeFolderMenu(item, x, y, place);
+            return;
+        }
+        if (place.kind === "cloud") {
+            openMenu([hideCloudEntry()], item, false, x, y, 236);
             return;
         }
         const entries = [];
@@ -1563,10 +1588,10 @@ Item {
             if (alt) {
                 return;
             }
-            move(cur < 0 ? 0 : cur - cols);
+            move(cur < 0 ? 0 : view.rowBeside ? view.rowBeside(cur, -1) : cur - cols);
             break;
         case Qt.Key_Down:
-            move(cur < 0 ? 0 : cur + cols);
+            move(cur < 0 ? 0 : view.rowBeside ? view.rowBeside(cur, 1) : cur + cols);
             break;
         case Qt.Key_Home:
             move(0);

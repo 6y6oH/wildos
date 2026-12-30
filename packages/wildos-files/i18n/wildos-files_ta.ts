@@ -94,10 +94,6 @@
             <translation>நீங்கள் உள்நுழையக் காத்திருக்கிறது…</translation>
         </message>
         <message>
-            <source>Opening %1…</source>
-            <translation>%1 ஐத் திறக்கிறது…</translation>
-        </message>
-        <message>
             <source>If your browser didn't open, open this page in it: %1</source>
             <translation>உங்கள் உலாவி திறக்கவில்லை எனில், இந்தப் பக்கத்தை அதில் திறக்கவும்: %1</translation>
         </message>
@@ -110,12 +106,20 @@
             <translation>ரத்துசெய்</translation>
         </message>
         <message>
-            <source>Sign in</source>
-            <translation>உள்நுழை</translation>
-        </message>
-        <message>
             <source>Open sign-in page</source>
             <translation>உள்நுழைவுப் பக்கத்தைத் திற</translation>
+        </message>
+        <message>
+            <source>Sign in to %1</source>
+            <translation>%1 இல் உள்நுழை</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>%1 ஐத் திறக்கிறது</translation>
+        </message>
+        <message>
+            <source>Your files stay online until you open them.</source>
+            <translation>நீங்கள் திறக்கும் வரை கோப்புகள் ஆன்லைனிலேயே இருக்கும்.</translation>
         </message>
     </context>
     <context>
@@ -285,6 +289,30 @@
         <message>
             <source>Eject %1</source>
             <translation>%1 ஐ வெளியேற்று</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>கிளவுட் டிரைவ்கள்</translation>
+        </message>
+        <message>
+            <source>Add another</source>
+            <translation>மற்றொன்றைச் சேர்</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>மறை</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>கிளவுட் டிரைவைச் சேர்</translation>
+        </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>கிளவுட் டிரைவ்களை மறை</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>இணை</translation>
         </message>
     </context>
     <context>
@@ -1983,6 +2011,10 @@
             <source>Convert to</source>
             <translation>இதற்கு மாற்று</translation>
         </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>கிளவுட் டிரைவ்களை மறை</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2282,14 +2314,6 @@
             <translation>கையடக்கச் சாதனம்</translation>
         </message>
         <message>
-            <source>Files stay online until you open them</source>
-            <translation>நீங்கள் திறக்கும் வரை கோப்புகள் ஆன்லைனிலேயே இருக்கும்</translation>
-        </message>
-        <message>
-            <source>Disconnected, open it to connect</source>
-            <translation>துண்டிக்கப்பட்டது, இணைக்க அதைத் திறக்கவும்</translation>
-        </message>
-        <message>
             <source>Connected by USB</source>
             <translation>USB மூலம் இணைக்கப்பட்டது</translation>
         </message>
@@ -2327,6 +2351,14 @@
         <message>
             <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
             <translation>இந்தப் பகிர்ந்த கோப்புறை மேலும் இணைப்புகளை ஏற்கவில்லை. இது Windows கணினியில் இருந்தால், கோப்புறையின் மேம்பட்ட பகிர்வு அமைப்புகளில் பயனர்களின் எண்ணிக்கையை அதிகரிக்கவும்.</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>இணைக்கப்பட்டது</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>இணைக்கப்படவில்லை</translation>
         </message>
     </context>
     <context>
@@ -2920,6 +2952,10 @@
         <message>
             <source>Gallery</source>
             <translation>கேலரி</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>கிளவுட் டிரைவ்கள்</translation>
         </message>
     </context>
     <context>

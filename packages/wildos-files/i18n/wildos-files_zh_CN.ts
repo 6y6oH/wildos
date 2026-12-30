@@ -94,10 +94,6 @@
             <translation>正在等待你登录…</translation>
         </message>
         <message>
-            <source>Opening %1…</source>
-            <translation>正在打开 %1…</translation>
-        </message>
-        <message>
             <source>If your browser didn't open, open this page in it: %1</source>
             <translation>如果浏览器没有打开，请在浏览器中打开此页面：%1</translation>
         </message>
@@ -110,12 +106,20 @@
             <translation>取消</translation>
         </message>
         <message>
-            <source>Sign in</source>
-            <translation>登录</translation>
-        </message>
-        <message>
             <source>Open sign-in page</source>
             <translation>打开登录页面</translation>
+        </message>
+        <message>
+            <source>Sign in to %1</source>
+            <translation>登录到 %1</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>正在打开 %1</translation>
+        </message>
+        <message>
+            <source>Your files stay online until you open them.</source>
+            <translation>文件在打开前保留在云端。</translation>
         </message>
     </context>
     <context>
@@ -285,6 +289,30 @@
         <message>
             <source>Eject %1</source>
             <translation>弹出 %1</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>云驱动器</translation>
+        </message>
+        <message>
+            <source>Add another</source>
+            <translation>再添加一个</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>隐藏</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>添加云驱动器</translation>
+        </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>隐藏云驱动器</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>连接</translation>
         </message>
     </context>
     <context>
@@ -1981,6 +2009,10 @@
             <source>Convert to</source>
             <translation>转换为</translation>
         </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>隐藏云驱动器</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2280,14 +2312,6 @@
             <translation>便携设备</translation>
         </message>
         <message>
-            <source>Files stay online until you open them</source>
-            <translation>文件在打开前保留在云端</translation>
-        </message>
-        <message>
-            <source>Disconnected, open it to connect</source>
-            <translation>已断开连接，打开即可连接</translation>
-        </message>
-        <message>
             <source>Connected by USB</source>
             <translation>通过 USB 连接</translation>
         </message>
@@ -2324,6 +2348,14 @@
         <message>
             <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
             <translation>此共享文件夹不再接受更多连接。如果它在 Windows 电脑上，请在该文件夹的高级共享设置中增加用户数量。</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>已连接</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>未连接</translation>
         </message>
     </context>
     <context>
@@ -2914,6 +2946,10 @@
         <message>
             <source>Gallery</source>
             <translation>图库</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>云驱动器</translation>
         </message>
     </context>
     <context>

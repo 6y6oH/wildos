@@ -1,5 +1,6 @@
 #include "placesmodel.h"
 
+#include "clouddrives.h"
 #include "drives.h"
 #include "fileops.h"
 #include "gallery.h"
@@ -72,6 +73,7 @@ PlacesModel::PlacesModel(QObject *parent)
 {
     reload();
     connect(Drives::instance(), &Drives::changed, this, &PlacesModel::reload);
+    connect(Settings::instance(), &Settings::hideCloudDrivesChanged, this, &PlacesModel::reload);
     // A phone paired or unpaired while Files is open.
     const QString linkDir = QStandardPaths::writableLocation(QStandardPaths::GenericDataLocation) + QStringLiteral("/wildos-link");
     if (QFileInfo::exists(linkDir)) {
@@ -134,6 +136,11 @@ void PlacesModel::reload()
         if (drive.kind == QLatin1String("cloud")) {
             places.append({drive.name, drive.lineIcon, drive.target(), QStringLiteral("drive"), drive.udi, false});
         }
+    }
+    // Until there is one, a row that offers them.
+    const CloudDrives *cloud = CloudDrives::instance();
+    if (!cloud->any() && cloud->canAdd() && !Settings::instance()->hideCloudDrives()) {
+        places.append({QCoreApplication::translate("PlacesModel", "Cloud drives"), QStringLiteral("cloud"), QUrl(), QStringLiteral("cloud"), QString(), false});
     }
     places.append({QCoreApplication::translate("PlacesModel", "This computer"), QStringLiteral("computer"), FolderModel::computerUrl(), QStringLiteral("computer"), QString(), false});
     // The linked phone's shared folders, read-only, through phone:/.

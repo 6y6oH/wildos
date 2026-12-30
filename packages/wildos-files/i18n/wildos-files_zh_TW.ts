@@ -94,10 +94,6 @@
             <translation>正在等候您登入…</translation>
         </message>
         <message>
-            <source>Opening %1…</source>
-            <translation>正在開啟 %1…</translation>
-        </message>
-        <message>
             <source>If your browser didn't open, open this page in it: %1</source>
             <translation>如果瀏覽器沒有開啟，請在瀏覽器中開啟此頁面：%1</translation>
         </message>
@@ -110,12 +106,20 @@
             <translation>取消</translation>
         </message>
         <message>
-            <source>Sign in</source>
-            <translation>登入</translation>
-        </message>
-        <message>
             <source>Open sign-in page</source>
             <translation>開啟登入頁面</translation>
+        </message>
+        <message>
+            <source>Sign in to %1</source>
+            <translation>登入 %1</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>正在開啟 %1</translation>
+        </message>
+        <message>
+            <source>Your files stay online until you open them.</source>
+            <translation>檔案在開啟之前會保留在線上。</translation>
         </message>
     </context>
     <context>
@@ -285,6 +289,30 @@
         <message>
             <source>Eject %1</source>
             <translation>退出 %1</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>雲端硬碟</translation>
+        </message>
+        <message>
+            <source>Add another</source>
+            <translation>再新增一個</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>隱藏</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>新增雲端硬碟</translation>
+        </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>隱藏雲端硬碟</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>連線</translation>
         </message>
     </context>
     <context>
@@ -1981,6 +2009,10 @@
             <source>Convert to</source>
             <translation>轉換成</translation>
         </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>隱藏雲端硬碟</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2280,14 +2312,6 @@
             <translation>可攜式裝置</translation>
         </message>
         <message>
-            <source>Files stay online until you open them</source>
-            <translation>檔案在開啟之前會保留在線上</translation>
-        </message>
-        <message>
-            <source>Disconnected, open it to connect</source>
-            <translation>已中斷連線，開啟即可連線</translation>
-        </message>
-        <message>
             <source>Connected by USB</source>
             <translation>透過 USB 連線</translation>
         </message>
@@ -2324,6 +2348,14 @@
         <message>
             <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
             <translation>此共用資料夾不再接受更多連線。如果它在 Windows 電腦上，請在該資料夾的進階共用設定中增加使用者人數。</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>已連線</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>未連線</translation>
         </message>
     </context>
     <context>
@@ -2914,6 +2946,10 @@
         <message>
             <source>Gallery</source>
             <translation>圖庫</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>雲端硬碟</translation>
         </message>
     </context>
     <context>

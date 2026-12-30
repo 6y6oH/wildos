@@ -94,10 +94,6 @@
             <translation>Menunggu Anda masuk…</translation>
         </message>
         <message>
-            <source>Opening %1…</source>
-            <translation>Membuka %1…</translation>
-        </message>
-        <message>
             <source>If your browser didn't open, open this page in it: %1</source>
             <translation>Jika browser Anda tidak terbuka, buka halaman ini di browser: %1</translation>
         </message>
@@ -110,12 +106,20 @@
             <translation>Batal</translation>
         </message>
         <message>
-            <source>Sign in</source>
-            <translation>Masuk</translation>
-        </message>
-        <message>
             <source>Open sign-in page</source>
             <translation>Buka halaman masuk</translation>
+        </message>
+        <message>
+            <source>Sign in to %1</source>
+            <translation>Masuk ke %1</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>Membuka %1</translation>
+        </message>
+        <message>
+            <source>Your files stay online until you open them.</source>
+            <translation>Berkas tetap online sampai Anda membukanya.</translation>
         </message>
     </context>
     <context>
@@ -285,6 +289,30 @@
         <message>
             <source>Eject %1</source>
             <translation>Keluarkan %1</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>Drive cloud</translation>
+        </message>
+        <message>
+            <source>Add another</source>
+            <translation>Tambahkan lagi</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Sembunyikan</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>Tambahkan drive cloud</translation>
+        </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>Sembunyikan drive cloud</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Sambungkan</translation>
         </message>
     </context>
     <context>
@@ -1981,6 +2009,10 @@
             <source>Convert to</source>
             <translation>Konversi ke</translation>
         </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>Sembunyikan drive cloud</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2280,14 +2312,6 @@
             <translation>Perangkat portabel</translation>
         </message>
         <message>
-            <source>Files stay online until you open them</source>
-            <translation>Berkas tetap online sampai Anda membukanya</translation>
-        </message>
-        <message>
-            <source>Disconnected, open it to connect</source>
-            <translation>Terputus, buka untuk menyambungkan</translation>
-        </message>
-        <message>
             <source>Connected by USB</source>
             <translation>Tersambung melalui USB</translation>
         </message>
@@ -2324,6 +2348,14 @@
         <message>
             <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
             <translation>Folder berbagi ini tidak menerima koneksi lagi. Jika berada di PC Windows, naikkan jumlah pengguna di pengaturan Berbagi Lanjutan folder tersebut.</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>Tersambung</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Tidak tersambung</translation>
         </message>
     </context>
     <context>
@@ -2914,6 +2946,10 @@
         <message>
             <source>Gallery</source>
             <translation>Galeri</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>Drive cloud</translation>
         </message>
     </context>
     <context>

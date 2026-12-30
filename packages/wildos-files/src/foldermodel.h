@@ -98,6 +98,7 @@ public:
         MimeRole,
         ChipRole,
         RemovableRole,
+        ServiceRole,
         GroupRole,
         CollapsedRole,
         ExtraRole,
@@ -256,6 +257,8 @@ private:
         QString udi;
         QString mime;
         QString chip;
+        // Which cloud drive it is, empty for every other drive.
+        QString service;
         bool removable = false;
         qint64 modified = 0;
         qint64 created = 0;

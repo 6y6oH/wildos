@@ -23,7 +23,7 @@ pkg_check_modules(SECCOMP REQUIRED IMPORTED_TARGET libseccomp)
 qt_standard_project_setup(REQUIRES 6.8)
 
 qt_add_executable(wildos-files src/main.cpp)
-target_compile_definitions(wildos-files PRIVATE WILDOS_FILES_VERSION="${PROJECT_VERSION}")
+target_compile_definitions(wildos-files PRIVATE WILDOS_FILES_VERSION="${PROJECT_VERSION}" WILDOS_FILES_LOGOS="${CMAKE_INSTALL_FULL_DATADIR}/wildos-files/logos")
 
 file(GLOB_RECURSE QML_SOURCES RELATIVE ${CMAKE_CURRENT_SOURCE_DIR} qml/*.qml qml/*.js)
 set_source_files_properties(qml/Metrics.qml PROPERTIES QT_QML_SINGLETON_TYPE TRUE)
@@ -160,6 +160,8 @@ install(PROGRAMS data/advanced-protection/scrub_files data/advanced-protection/s
 install(FILES data/org.wildos.files.desktop DESTINATION ${CMAKE_INSTALL_DATADIR}/applications)
 install(FILES data/org.wildos.Files.service data/org.wildos.files.FileManager1.service DESTINATION ${CMAKE_INSTALL_DATADIR}/dbus-1/services)
 install(FILES data/fm-shim-wildos-files.conf DESTINATION lib/systemd/user/fm-shim.service.d RENAME 50-wildos-files.conf)
+# OneDrive's, Google Drive's and Dropbox's own logos, as they publish them.
+install(FILES logos/onedrive.svg logos/google-drive.svg logos/dropbox.svg DESTINATION ${CMAKE_INSTALL_DATADIR}/wildos-files/logos)
 install(FILES data/kcmcddbrc DESTINATION /etc/xdg)
 
 # Translations: i18n/<package>_<lang>.ts, compiled to .qm and loaded by

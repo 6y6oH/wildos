@@ -94,10 +94,6 @@
             <translation>Oodatakse, kuni sisse logite…</translation>
         </message>
         <message>
-            <source>Opening %1…</source>
-            <translation>Avamine: %1…</translation>
-        </message>
-        <message>
             <source>If your browser didn't open, open this page in it: %1</source>
             <translation>Kui brauser ei avanenud, avage see leht brauseris: %1</translation>
         </message>
@@ -110,12 +106,20 @@
             <translation>Loobu</translation>
         </message>
         <message>
-            <source>Sign in</source>
-            <translation>Logi sisse</translation>
-        </message>
-        <message>
             <source>Open sign-in page</source>
             <translation>Ava sisselogimisleht</translation>
+        </message>
+        <message>
+            <source>Sign in to %1</source>
+            <translation>Logi sisse: %1</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>Avamine: %1</translation>
+        </message>
+        <message>
+            <source>Your files stay online until you open them.</source>
+            <translation>Failid jäävad võrku, kuni need avate.</translation>
         </message>
     </context>
     <context>
@@ -285,6 +289,30 @@
         <message>
             <source>Eject %1</source>
             <translation>Väljuta %1</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>Pilvedraivid</translation>
+        </message>
+        <message>
+            <source>Add another</source>
+            <translation>Lisa veel üks</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Peida</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>Pilvedraivi lisamine</translation>
+        </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>Peida pilvedraivid</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Ühenda</translation>
         </message>
     </context>
     <context>
@@ -1983,6 +2011,10 @@
             <source>Convert to</source>
             <translation>Teisenda vormingusse</translation>
         </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>Peida pilvedraivid</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2282,14 +2314,6 @@
             <translation>Kaasaskantav seade</translation>
         </message>
         <message>
-            <source>Files stay online until you open them</source>
-            <translation>Failid jäävad võrku, kuni need avate</translation>
-        </message>
-        <message>
-            <source>Disconnected, open it to connect</source>
-            <translation>Ühendus katkestatud, ühendamiseks avage see</translation>
-        </message>
-        <message>
             <source>Connected by USB</source>
             <translation>Ühendatud USB kaudu</translation>
         </message>
@@ -2327,6 +2351,14 @@
         <message>
             <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
             <translation>See jagatud kaust ei võta rohkem ühendusi vastu. Kui see on Windowsi arvutis, suurenda kasutajate arvu kausta täpsema ühiskasutuse sätetes.</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>Ühendatud</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Ühendamata</translation>
         </message>
     </context>
     <context>
@@ -2920,6 +2952,10 @@
         <message>
             <source>Gallery</source>
             <translation>Galerii</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>Pilvedraivid</translation>
         </message>
     </context>
     <context>

@@ -94,10 +94,6 @@
             <translation>サインインを待っています…</translation>
         </message>
         <message>
-            <source>Opening %1…</source>
-            <translation>%1 を開いています…</translation>
-        </message>
-        <message>
             <source>If your browser didn't open, open this page in it: %1</source>
             <translation>ブラウザーが開かない場合は、ブラウザーで次のページを開いてください: %1</translation>
         </message>
@@ -110,12 +106,20 @@
             <translation>キャンセル</translation>
         </message>
         <message>
-            <source>Sign in</source>
-            <translation>サインイン</translation>
-        </message>
-        <message>
             <source>Open sign-in page</source>
             <translation>サインイン ページを開く</translation>
+        </message>
+        <message>
+            <source>Sign in to %1</source>
+            <translation>%1 にサインイン</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>%1 を開いています</translation>
+        </message>
+        <message>
+            <source>Your files stay online until you open them.</source>
+            <translation>ファイルは開くまでオンラインのままです。</translation>
         </message>
     </context>
     <context>
@@ -285,6 +289,30 @@
         <message>
             <source>Eject %1</source>
             <translation>%1 を取り出す</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>クラウド ドライブ</translation>
+        </message>
+        <message>
+            <source>Add another</source>
+            <translation>別のドライブを追加</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>非表示</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>クラウド ドライブの追加</translation>
+        </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>クラウド ドライブを非表示</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>接続</translation>
         </message>
     </context>
     <context>
@@ -1981,6 +2009,10 @@
             <source>Convert to</source>
             <translation>変換</translation>
         </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>クラウド ドライブを非表示</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2280,14 +2312,6 @@
             <translation>ポータブル デバイス</translation>
         </message>
         <message>
-            <source>Files stay online until you open them</source>
-            <translation>ファイルは開くまでオンラインのままです</translation>
-        </message>
-        <message>
-            <source>Disconnected, open it to connect</source>
-            <translation>切断されています。開くと接続します</translation>
-        </message>
-        <message>
             <source>Connected by USB</source>
             <translation>USB で接続</translation>
         </message>
@@ -2324,6 +2348,14 @@
         <message>
             <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
             <translation>この共有フォルダーは、これ以上接続を受け付けていません。Windows PC にある場合は、フォルダーの「詳細な共有」でユーザー数を増やしてください。</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>接続済み</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>未接続</translation>
         </message>
     </context>
     <context>
@@ -2914,6 +2946,10 @@
         <message>
             <source>Gallery</source>
             <translation>ギャラリー</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>クラウド ドライブ</translation>
         </message>
     </context>
     <context>

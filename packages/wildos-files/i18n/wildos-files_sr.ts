@@ -94,10 +94,6 @@
             <translation>Чека се да се пријавите…</translation>
         </message>
         <message>
-            <source>Opening %1…</source>
-            <translation>Отварање: %1…</translation>
-        </message>
-        <message>
             <source>If your browser didn't open, open this page in it: %1</source>
             <translation>Ако се прегледач није отворио, отворите у њему ову страницу: %1</translation>
         </message>
@@ -110,12 +106,20 @@
             <translation>Откажи</translation>
         </message>
         <message>
-            <source>Sign in</source>
-            <translation>Пријави се</translation>
-        </message>
-        <message>
             <source>Open sign-in page</source>
             <translation>Отвори страницу за пријављивање</translation>
+        </message>
+        <message>
+            <source>Sign in to %1</source>
+            <translation>Пријава на %1</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>Отварање: %1</translation>
+        </message>
+        <message>
+            <source>Your files stay online until you open them.</source>
+            <translation>Датотеке остају на мрежи док их не отворите.</translation>
         </message>
     </context>
     <context>
@@ -285,6 +289,30 @@
         <message>
             <source>Eject %1</source>
             <translation>Избаци %1</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>Дискови у облаку</translation>
+        </message>
+        <message>
+            <source>Add another</source>
+            <translation>Додај још један</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Сакриј</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>Додај диск у облаку</translation>
+        </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>Сакриј дискове у облаку</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Повежи</translation>
         </message>
     </context>
     <context>
@@ -1985,6 +2013,10 @@
             <source>Convert to</source>
             <translation>Конвертуј у</translation>
         </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>Сакриј дискове у облаку</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2284,14 +2316,6 @@
             <translation>Преносни уређај</translation>
         </message>
         <message>
-            <source>Files stay online until you open them</source>
-            <translation>Датотеке остају на мрежи док их не отворите</translation>
-        </message>
-        <message>
-            <source>Disconnected, open it to connect</source>
-            <translation>Није повезано, отворите га да бисте се повезали</translation>
-        </message>
-        <message>
             <source>Connected by USB</source>
             <translation>Повезано преко USB-а</translation>
         </message>
@@ -2330,6 +2354,14 @@
         <message>
             <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
             <translation>Ова дељена фасцикла не прихвата више веза. Ако је на рачунару са системом Windows, повећајте број корисника у подешавањима напредног дељења фасцикле.</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>Повезано</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Није повезано</translation>
         </message>
     </context>
     <context>
@@ -2926,6 +2958,10 @@
         <message>
             <source>Gallery</source>
             <translation>Галерија</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>Дискови у облаку</translation>
         </message>
     </context>
     <context>

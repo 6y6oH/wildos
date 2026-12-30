@@ -94,10 +94,6 @@
             <translation>Čeká se na vaše přihlášení…</translation>
         </message>
         <message>
-            <source>Opening %1…</source>
-            <translation>Otevírání: %1…</translation>
-        </message>
-        <message>
             <source>If your browser didn't open, open this page in it: %1</source>
             <translation>Pokud se prohlížeč neotevřel, otevřete v něm tuto stránku: %1</translation>
         </message>
@@ -110,12 +106,20 @@
             <translation>Zrušit</translation>
         </message>
         <message>
-            <source>Sign in</source>
-            <translation>Přihlásit se</translation>
-        </message>
-        <message>
             <source>Open sign-in page</source>
             <translation>Otevřít přihlašovací stránku</translation>
+        </message>
+        <message>
+            <source>Sign in to %1</source>
+            <translation>Přihlášení k %1</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>Otevírání: %1</translation>
+        </message>
+        <message>
+            <source>Your files stay online until you open them.</source>
+            <translation>Soubory zůstávají online, dokud je neotevřete.</translation>
         </message>
     </context>
     <context>
@@ -285,6 +289,30 @@
         <message>
             <source>Eject %1</source>
             <translation>Vysunout %1</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>Cloudové jednotky</translation>
+        </message>
+        <message>
+            <source>Add another</source>
+            <translation>Přidat další</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Skrýt</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>Přidat cloudovou jednotku</translation>
+        </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>Skrýt cloudové jednotky</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Připojit</translation>
         </message>
     </context>
     <context>
@@ -1985,6 +2013,10 @@
             <source>Convert to</source>
             <translation>Převést na</translation>
         </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>Skrýt cloudové jednotky</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2284,14 +2316,6 @@
             <translation>Přenosné zařízení</translation>
         </message>
         <message>
-            <source>Files stay online until you open them</source>
-            <translation>Soubory zůstávají online, dokud je neotevřete</translation>
-        </message>
-        <message>
-            <source>Disconnected, open it to connect</source>
-            <translation>Odpojeno, otevřete ji pro připojení</translation>
-        </message>
-        <message>
             <source>Connected by USB</source>
             <translation>Připojeno přes USB</translation>
         </message>
@@ -2330,6 +2354,14 @@
         <message>
             <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
             <translation>Tato sdílená složka už nepřijímá další připojení. Pokud je na počítači s Windows, zvyšte počet uživatelů v nastavení Rozšířené možnosti sdílení dané složky.</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>Připojeno</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Nepřipojeno</translation>
         </message>
     </context>
     <context>
@@ -2926,6 +2958,10 @@
         <message>
             <source>Gallery</source>
             <translation>Galerie</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>Cloudové jednotky</translation>
         </message>
     </context>
     <context>

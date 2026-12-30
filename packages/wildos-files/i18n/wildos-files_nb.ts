@@ -94,10 +94,6 @@
             <translation>Venter på at du logger på…</translation>
         </message>
         <message>
-            <source>Opening %1…</source>
-            <translation>Åpner %1…</translation>
-        </message>
-        <message>
             <source>If your browser didn't open, open this page in it: %1</source>
             <translation>Hvis nettleseren ikke ble åpnet, åpner du denne siden i den: %1</translation>
         </message>
@@ -110,12 +106,20 @@
             <translation>Avbryt</translation>
         </message>
         <message>
-            <source>Sign in</source>
-            <translation>Logg på</translation>
-        </message>
-        <message>
             <source>Open sign-in page</source>
             <translation>Åpne påloggingssiden</translation>
+        </message>
+        <message>
+            <source>Sign in to %1</source>
+            <translation>Logg på %1</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>Åpner %1</translation>
+        </message>
+        <message>
+            <source>Your files stay online until you open them.</source>
+            <translation>Filene blir værende på nettet til du åpner dem.</translation>
         </message>
     </context>
     <context>
@@ -285,6 +289,30 @@
         <message>
             <source>Eject %1</source>
             <translation>Løs ut %1</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>Skystasjoner</translation>
+        </message>
+        <message>
+            <source>Add another</source>
+            <translation>Legg til en til</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Skjul</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>Legg til en skystasjon</translation>
+        </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>Skjul skystasjoner</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Koble til</translation>
         </message>
     </context>
     <context>
@@ -1983,6 +2011,10 @@
             <source>Convert to</source>
             <translation>Konverter til</translation>
         </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>Skjul skystasjoner</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2282,14 +2314,6 @@
             <translation>Bærbar enhet</translation>
         </message>
         <message>
-            <source>Files stay online until you open them</source>
-            <translation>Filene blir værende på nettet til du åpner dem</translation>
-        </message>
-        <message>
-            <source>Disconnected, open it to connect</source>
-            <translation>Frakoblet, åpne den for å koble til</translation>
-        </message>
-        <message>
             <source>Connected by USB</source>
             <translation>Koblet til via USB</translation>
         </message>
@@ -2327,6 +2351,14 @@
         <message>
             <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
             <translation>Denne delte mappen tar ikke imot flere tilkoblinger. Hvis den er på en Windows-PC, kan du øke antall brukere under Avansert deling for mappen.</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>Tilkoblet</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Ikke tilkoblet</translation>
         </message>
     </context>
     <context>
@@ -2920,6 +2952,10 @@
         <message>
             <source>Gallery</source>
             <translation>Galleri</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>Skystasjoner</translation>
         </message>
     </context>
     <context>

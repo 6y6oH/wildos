@@ -94,10 +94,6 @@
             <translation>आपण साइन इन करण्याची प्रतीक्षा करत आहे…</translation>
         </message>
         <message>
-            <source>Opening %1…</source>
-            <translation>%1 उघडत आहे…</translation>
-        </message>
-        <message>
             <source>If your browser didn't open, open this page in it: %1</source>
             <translation>आपला ब्राउझर उघडला नसल्यास, त्यात हे पृष्ठ उघडा: %1</translation>
         </message>
@@ -110,12 +106,20 @@
             <translation>रद्द करा</translation>
         </message>
         <message>
-            <source>Sign in</source>
-            <translation>साइन इन करा</translation>
-        </message>
-        <message>
             <source>Open sign-in page</source>
             <translation>साइन-इन पृष्ठ उघडा</translation>
+        </message>
+        <message>
+            <source>Sign in to %1</source>
+            <translation>%1 वर साइन इन करा</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>%1 उघडत आहे</translation>
+        </message>
+        <message>
+            <source>Your files stay online until you open them.</source>
+            <translation>आपण उघडेपर्यंत फायली ऑनलाइन राहतात।</translation>
         </message>
     </context>
     <context>
@@ -285,6 +289,30 @@
         <message>
             <source>Eject %1</source>
             <translation>%1 बाहेर काढा</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>क्लाउड ड्राइव्ह</translation>
+        </message>
+        <message>
+            <source>Add another</source>
+            <translation>आणखी एक जोडा</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>लपवा</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>क्लाउड ड्राइव्ह जोडा</translation>
+        </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>क्लाउड ड्राइव्ह लपवा</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>कनेक्ट करा</translation>
         </message>
     </context>
     <context>
@@ -1983,6 +2011,10 @@
             <source>Convert to</source>
             <translation>यामध्ये रूपांतरित करा</translation>
         </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>क्लाउड ड्राइव्ह लपवा</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2282,14 +2314,6 @@
             <translation>पोर्टेबल डिव्हाइस</translation>
         </message>
         <message>
-            <source>Files stay online until you open them</source>
-            <translation>आपण उघडेपर्यंत फायली ऑनलाइन राहतात</translation>
-        </message>
-        <message>
-            <source>Disconnected, open it to connect</source>
-            <translation>डिस्कनेक्ट केलेले, कनेक्ट करण्यासाठी ते उघडा</translation>
-        </message>
-        <message>
             <source>Connected by USB</source>
             <translation>USB ने कनेक्ट केलेले</translation>
         </message>
@@ -2327,6 +2351,14 @@
         <message>
             <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
             <translation>हे सामायिक फोल्डर आणखी कनेक्शन स्वीकारत नाही. ते Windows पीसीवर असल्यास, फोल्डरच्या प्रगत शेअरिंग सेटिंग्जमध्ये वापरकर्त्यांची संख्या वाढवा.</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>कनेक्ट केले</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>कनेक्ट केलेले नाही</translation>
         </message>
     </context>
     <context>
@@ -2920,6 +2952,10 @@
         <message>
             <source>Gallery</source>
             <translation>गॅलरी</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>क्लाउड ड्राइव्ह</translation>
         </message>
     </context>
     <context>

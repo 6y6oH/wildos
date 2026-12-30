@@ -1,5 +1,6 @@
 #include "iteminfo.h"
 
+#include "clouddrives.h"
 #include "drives.h"
 #include "fileops.h"
 #include "format.h"
@@ -140,6 +141,9 @@ void ItemInfo::fill(const KFileItem &item)
         }
         if (url.isLocalFile()) {
             const QFileInfo info(url.toLocalFile());
+            if (const QString cloud = CloudDrives::instance()->iconAt(QDir::cleanPath(url.toLocalFile())); !cloud.isEmpty()) {
+                m_icon = cloud;
+            }
             m_location = friendlyFolder(info.absolutePath());
             m_created = Format::longDate(info.birthTime());
             m_modified = Format::longDate(info.lastModified());

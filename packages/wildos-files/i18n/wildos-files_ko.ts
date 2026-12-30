@@ -94,10 +94,6 @@
             <translation>로그인을 기다리는 중…</translation>
         </message>
         <message>
-            <source>Opening %1…</source>
-            <translation>%1 여는 중…</translation>
-        </message>
-        <message>
             <source>If your browser didn't open, open this page in it: %1</source>
             <translation>브라우저가 열리지 않으면 브라우저에서 이 페이지를 여세요: %1</translation>
         </message>
@@ -110,12 +106,20 @@
             <translation>취소</translation>
         </message>
         <message>
-            <source>Sign in</source>
-            <translation>로그인</translation>
-        </message>
-        <message>
             <source>Open sign-in page</source>
             <translation>로그인 페이지 열기</translation>
+        </message>
+        <message>
+            <source>Sign in to %1</source>
+            <translation>%1에 로그인</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>%1 여는 중</translation>
+        </message>
+        <message>
+            <source>Your files stay online until you open them.</source>
+            <translation>파일은 열기 전까지 온라인에 유지됩니다.</translation>
         </message>
     </context>
     <context>
@@ -285,6 +289,30 @@
         <message>
             <source>Eject %1</source>
             <translation>%1 꺼내기</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>클라우드 드라이브</translation>
+        </message>
+        <message>
+            <source>Add another</source>
+            <translation>하나 더 추가</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>숨기기</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>클라우드 드라이브 추가</translation>
+        </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>클라우드 드라이브 숨기기</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>연결</translation>
         </message>
     </context>
     <context>
@@ -1981,6 +2009,10 @@
             <source>Convert to</source>
             <translation>변환</translation>
         </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>클라우드 드라이브 숨기기</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2280,14 +2312,6 @@
             <translation>휴대용 장치</translation>
         </message>
         <message>
-            <source>Files stay online until you open them</source>
-            <translation>파일은 열기 전까지 온라인에 유지됩니다</translation>
-        </message>
-        <message>
-            <source>Disconnected, open it to connect</source>
-            <translation>연결 끊김, 열면 연결됩니다</translation>
-        </message>
-        <message>
             <source>Connected by USB</source>
             <translation>USB로 연결됨</translation>
         </message>
@@ -2324,6 +2348,14 @@
         <message>
             <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
             <translation>이 공유 폴더는 더 이상 연결을 받지 않습니다. Windows PC에 있는 폴더라면 폴더의 고급 공유 설정에서 사용자 수를 늘리세요.</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>연결됨</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>연결되지 않음</translation>
         </message>
     </context>
     <context>
@@ -2914,6 +2946,10 @@
         <message>
             <source>Gallery</source>
             <translation>갤러리</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>클라우드 드라이브</translation>
         </message>
     </context>
     <context>

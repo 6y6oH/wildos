@@ -1,3 +1,13 @@
+wildos-files (0.1.105) trixie; urgency=medium
+
+  * OneDrive, Google Drive and Dropbox are easy to find: a Cloud drives row
+    in the sidebar and a section on This computer, each with its own logo,
+    where one click starts signing in. Hide takes both away.
+  * A cloud drive shows its service's logo in the sidebar, on its tab, in the
+    address bar and in Properties.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 30 Dec 2026 16:00:00 +0000
+
 wildos-files (0.1.104) trixie; urgency=medium
 
   * Right-clicking This computer in the sidebar offers Map network drive.

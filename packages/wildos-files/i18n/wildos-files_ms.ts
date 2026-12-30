@@ -94,10 +94,6 @@
             <translation>Menunggu anda mendaftar masuk…</translation>
         </message>
         <message>
-            <source>Opening %1…</source>
-            <translation>Membuka %1…</translation>
-        </message>
-        <message>
             <source>If your browser didn't open, open this page in it: %1</source>
             <translation>Jika pelayar anda tidak dibuka, buka halaman ini di dalamnya: %1</translation>
         </message>
@@ -110,12 +106,20 @@
             <translation>Batal</translation>
         </message>
         <message>
-            <source>Sign in</source>
-            <translation>Daftar masuk</translation>
-        </message>
-        <message>
             <source>Open sign-in page</source>
             <translation>Buka halaman daftar masuk</translation>
+        </message>
+        <message>
+            <source>Sign in to %1</source>
+            <translation>Daftar masuk ke %1</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>Membuka %1</translation>
+        </message>
+        <message>
+            <source>Your files stay online until you open them.</source>
+            <translation>Fail kekal dalam talian sehingga anda membukanya.</translation>
         </message>
     </context>
     <context>
@@ -285,6 +289,30 @@
         <message>
             <source>Eject %1</source>
             <translation>Keluarkan %1</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>Pemacu awan</translation>
+        </message>
+        <message>
+            <source>Add another</source>
+            <translation>Tambah satu lagi</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Sembunyikan</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>Tambah pemacu awan</translation>
+        </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>Sembunyikan pemacu awan</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Sambung</translation>
         </message>
     </context>
     <context>
@@ -1981,6 +2009,10 @@
             <source>Convert to</source>
             <translation>Tukar kepada</translation>
         </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>Sembunyikan pemacu awan</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2280,14 +2312,6 @@
             <translation>Peranti mudah alih</translation>
         </message>
         <message>
-            <source>Files stay online until you open them</source>
-            <translation>Fail kekal dalam talian sehingga anda membukanya</translation>
-        </message>
-        <message>
-            <source>Disconnected, open it to connect</source>
-            <translation>Diputuskan, buka untuk menyambung</translation>
-        </message>
-        <message>
             <source>Connected by USB</source>
             <translation>Disambungkan melalui USB</translation>
         </message>
@@ -2324,6 +2348,14 @@
         <message>
             <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
             <translation>Folder kongsi ini tidak menerima sambungan lagi. Jika ia berada pada PC Windows, naikkan bilangan pengguna dalam tetapan Perkongsian Lanjutan folder itu.</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>Disambungkan</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Tidak disambungkan</translation>
         </message>
     </context>
     <context>
@@ -2914,6 +2946,10 @@
         <message>
             <source>Gallery</source>
             <translation>Galeri</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>Pemacu awan</translation>
         </message>
     </context>
     <context>

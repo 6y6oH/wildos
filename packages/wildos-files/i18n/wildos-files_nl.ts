@@ -94,10 +94,6 @@
             <translation>Wachten tot je je aanmeldt…</translation>
         </message>
         <message>
-            <source>Opening %1…</source>
-            <translation>%1 openen…</translation>
-        </message>
-        <message>
             <source>If your browser didn't open, open this page in it: %1</source>
             <translation>Is je browser niet geopend? Open dan deze pagina erin: %1</translation>
         </message>
@@ -110,12 +106,20 @@
             <translation>Annuleren</translation>
         </message>
         <message>
-            <source>Sign in</source>
-            <translation>Aanmelden</translation>
-        </message>
-        <message>
             <source>Open sign-in page</source>
             <translation>Aanmeldingspagina openen</translation>
+        </message>
+        <message>
+            <source>Sign in to %1</source>
+            <translation>Aanmelden bij %1</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>%1 openen</translation>
+        </message>
+        <message>
+            <source>Your files stay online until you open them.</source>
+            <translation>Bestanden blijven online tot je ze opent.</translation>
         </message>
     </context>
     <context>
@@ -285,6 +289,30 @@
         <message>
             <source>Eject %1</source>
             <translation>%1 uitwerpen</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>Cloudschijven</translation>
+        </message>
+        <message>
+            <source>Add another</source>
+            <translation>Nog een toevoegen</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Verbergen</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>Een cloudschijf toevoegen</translation>
+        </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>Cloudschijven verbergen</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Verbinden</translation>
         </message>
     </context>
     <context>
@@ -1983,6 +2011,10 @@
             <source>Convert to</source>
             <translation>Converteren naar</translation>
         </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>Cloudschijven verbergen</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2282,14 +2314,6 @@
             <translation>Draagbaar apparaat</translation>
         </message>
         <message>
-            <source>Files stay online until you open them</source>
-            <translation>Bestanden blijven online tot je ze opent</translation>
-        </message>
-        <message>
-            <source>Disconnected, open it to connect</source>
-            <translation>Niet verbonden, open hem om verbinding te maken</translation>
-        </message>
-        <message>
             <source>Connected by USB</source>
             <translation>Verbonden via USB</translation>
         </message>
@@ -2327,6 +2351,14 @@
         <message>
             <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
             <translation>Deze gedeelde map accepteert geen verbindingen meer. Staat de map op een Windows-pc, verhoog dan het aantal gebruikers bij Geavanceerd delen van die map.</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>Verbonden</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Niet verbonden</translation>
         </message>
     </context>
     <context>
@@ -2920,6 +2952,10 @@
         <message>
             <source>Gallery</source>
             <translation>Galerie</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>Cloudschijven</translation>
         </message>
     </context>
     <context>

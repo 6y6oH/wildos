@@ -436,6 +436,7 @@ QHash<int, QByteArray> FolderModel::roleNames() const
         {MimeRole, "mimeType"},
         {ChipRole, "chip"},
         {RemovableRole, "removable"},
+        {ServiceRole, "service"},
         {GroupRole, "group"},
         {CollapsedRole, "collapsed"},
         {ExtraRole, "extra"},
@@ -486,6 +487,8 @@ QVariant FolderModel::data(const QModelIndex &index, int role) const
         return e.chip;
     case RemovableRole:
         return e.removable;
+    case ServiceRole:
+        return e.service;
     case GroupRole:
         return e.group;
     case CollapsedRole:
@@ -1790,8 +1793,8 @@ QList<FolderModel::Entry> FolderModel::driveEntries() const
         e.sizeKey = drive.total;
         e.sizeText = drive.total > 0 ? Format::size(drive.total) : QString();
         if (cloud) {
-            e.subtitle = drive.mounted ? QCoreApplication::translate("FolderModel", "Files stay online until you open them")
-                                       : QCoreApplication::translate("FolderModel", "Disconnected, open it to connect");
+            e.service = drive.service;
+            e.subtitle = drive.mounted ? QCoreApplication::translate("FolderModel", "Connected") : QCoreApplication::translate("FolderModel", "Not connected");
         } else if (phone) {
             e.subtitle = QCoreApplication::translate("FolderModel", "Connected by USB");
         } else if (audioCd) {
@@ -1824,8 +1827,9 @@ bool FolderModel::lessThan(const Entry &a, const Entry &b) const
         return a.isDrive;
     }
     if (a.isDrive) {
-        // The system disk leads, then drives in the order they appeared.
-        return false;
+        // The system disk leads, then drives in the order they appeared,
+        // and the cloud drives, which have a section of their own.
+        return a.service.isEmpty() && !b.service.isEmpty();
     }
     if (m_grouping) {
         // Grouped by size, folders have no size and come first.

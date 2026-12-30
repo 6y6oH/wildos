@@ -94,10 +94,6 @@
             <translation>Gaida, līdz pierakstīsities…</translation>
         </message>
         <message>
-            <source>Opening %1…</source>
-            <translation>Notiek atvēršana: %1…</translation>
-        </message>
-        <message>
             <source>If your browser didn't open, open this page in it: %1</source>
             <translation>Ja pārlūkprogramma netika atvērta, atveriet tajā šo lapu: %1</translation>
         </message>
@@ -110,12 +106,20 @@
             <translation>Atcelt</translation>
         </message>
         <message>
-            <source>Sign in</source>
-            <translation>Pierakstīties</translation>
-        </message>
-        <message>
             <source>Open sign-in page</source>
             <translation>Atvērt pierakstīšanās lapu</translation>
+        </message>
+        <message>
+            <source>Sign in to %1</source>
+            <translation>Pierakstīties %1</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>Notiek atvēršana: %1</translation>
+        </message>
+        <message>
+            <source>Your files stay online until you open them.</source>
+            <translation>Faili paliek tiešsaistē, līdz tos atverat.</translation>
         </message>
     </context>
     <context>
@@ -285,6 +289,30 @@
         <message>
             <source>Eject %1</source>
             <translation>Izgrūst %1</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>Mākoņdiski</translation>
+        </message>
+        <message>
+            <source>Add another</source>
+            <translation>Pievienot vēl vienu</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Paslēpt</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>Pievienot mākoņdisku</translation>
+        </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>Paslēpt mākoņdiskus</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Pievienot</translation>
         </message>
     </context>
     <context>
@@ -1985,6 +2013,10 @@
             <source>Convert to</source>
             <translation>Konvertēt uz</translation>
         </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>Paslēpt mākoņdiskus</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2284,14 +2316,6 @@
             <translation>Portatīvā ierīce</translation>
         </message>
         <message>
-            <source>Files stay online until you open them</source>
-            <translation>Faili paliek tiešsaistē, līdz tos atverat</translation>
-        </message>
-        <message>
-            <source>Disconnected, open it to connect</source>
-            <translation>Atvienots, atveriet, lai pievienotu</translation>
-        </message>
-        <message>
             <source>Connected by USB</source>
             <translation>Pievienots ar USB</translation>
         </message>
@@ -2330,6 +2354,14 @@
         <message>
             <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
             <translation>Šī koplietotā mape vairs nepieņem savienojumus. Ja tā ir Windows datorā, palieliniet lietotāju skaitu mapes papildu koplietošanas iestatījumos.</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>Savienots</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Nav savienots</translation>
         </message>
     </context>
     <context>
@@ -2926,6 +2958,10 @@
         <message>
             <source>Gallery</source>
             <translation>Galerija</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>Mākoņdiski</translation>
         </message>
     </context>
     <context>

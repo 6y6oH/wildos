@@ -94,10 +94,6 @@
             <translation>S'està esperant que iniciïs la sessió…</translation>
         </message>
         <message>
-            <source>Opening %1…</source>
-            <translation>S'està obrint %1…</translation>
-        </message>
-        <message>
             <source>If your browser didn't open, open this page in it: %1</source>
             <translation>Si el navegador no s'ha obert, obre-hi aquesta pàgina: %1</translation>
         </message>
@@ -110,12 +106,20 @@
             <translation>Cancel·la</translation>
         </message>
         <message>
-            <source>Sign in</source>
-            <translation>Inicia la sessió</translation>
-        </message>
-        <message>
             <source>Open sign-in page</source>
             <translation>Obre la pàgina d'inici de sessió</translation>
+        </message>
+        <message>
+            <source>Sign in to %1</source>
+            <translation>Inicia la sessió a %1</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>S'està obrint %1</translation>
+        </message>
+        <message>
+            <source>Your files stay online until you open them.</source>
+            <translation>Els fitxers es queden en línia fins que els obres.</translation>
         </message>
     </context>
     <context>
@@ -285,6 +289,30 @@
         <message>
             <source>Eject %1</source>
             <translation>Expulsa %1</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>Unitats al núvol</translation>
+        </message>
+        <message>
+            <source>Add another</source>
+            <translation>Afegeix-ne una altra</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Amaga</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>Afegeix una unitat al núvol</translation>
+        </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>Amaga les unitats al núvol</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Connecta</translation>
         </message>
     </context>
     <context>
@@ -1983,6 +2011,10 @@
             <source>Convert to</source>
             <translation>Converteix a</translation>
         </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>Amaga les unitats al núvol</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2282,14 +2314,6 @@
             <translation>Dispositiu portàtil</translation>
         </message>
         <message>
-            <source>Files stay online until you open them</source>
-            <translation>Els fitxers es queden en línia fins que els obres</translation>
-        </message>
-        <message>
-            <source>Disconnected, open it to connect</source>
-            <translation>Desconnectada, obre-la per connectar-la</translation>
-        </message>
-        <message>
             <source>Connected by USB</source>
             <translation>Connectat per USB</translation>
         </message>
@@ -2327,6 +2351,14 @@
         <message>
             <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
             <translation>Aquesta carpeta compartida no accepta més connexions. Si és en un PC amb Windows, augmenta el nombre d'usuaris a la configuració d'ús compartit avançat de la carpeta.</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>Connectat</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>No connectat</translation>
         </message>
     </context>
     <context>
@@ -2920,6 +2952,10 @@
         <message>
             <source>Gallery</source>
             <translation>Galeria</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>Unitats al núvol</translation>
         </message>
     </context>
     <context>

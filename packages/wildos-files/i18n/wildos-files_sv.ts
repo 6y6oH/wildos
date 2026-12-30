@@ -94,10 +94,6 @@
             <translation>Väntar på att du ska logga in…</translation>
         </message>
         <message>
-            <source>Opening %1…</source>
-            <translation>Öppnar %1…</translation>
-        </message>
-        <message>
             <source>If your browser didn't open, open this page in it: %1</source>
             <translation>Om webbläsaren inte öppnades öppnar du den här sidan i den: %1</translation>
         </message>
@@ -110,12 +106,20 @@
             <translation>Avbryt</translation>
         </message>
         <message>
-            <source>Sign in</source>
-            <translation>Logga in</translation>
-        </message>
-        <message>
             <source>Open sign-in page</source>
             <translation>Öppna inloggningssidan</translation>
+        </message>
+        <message>
+            <source>Sign in to %1</source>
+            <translation>Logga in på %1</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>Öppnar %1</translation>
+        </message>
+        <message>
+            <source>Your files stay online until you open them.</source>
+            <translation>Filerna stannar online tills du öppnar dem.</translation>
         </message>
     </context>
     <context>
@@ -285,6 +289,30 @@
         <message>
             <source>Eject %1</source>
             <translation>Mata ut %1</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>Molnenheter</translation>
+        </message>
+        <message>
+            <source>Add another</source>
+            <translation>Lägg till en till</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Dölj</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>Lägg till en molnenhet</translation>
+        </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>Dölj molnenheter</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Anslut</translation>
         </message>
     </context>
     <context>
@@ -1983,6 +2011,10 @@
             <source>Convert to</source>
             <translation>Konvertera till</translation>
         </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>Dölj molnenheter</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2282,14 +2314,6 @@
             <translation>Bärbar enhet</translation>
         </message>
         <message>
-            <source>Files stay online until you open them</source>
-            <translation>Filerna stannar online tills du öppnar dem</translation>
-        </message>
-        <message>
-            <source>Disconnected, open it to connect</source>
-            <translation>Frånkopplad, öppna den för att ansluta</translation>
-        </message>
-        <message>
             <source>Connected by USB</source>
             <translation>Ansluten via USB</translation>
         </message>
@@ -2327,6 +2351,14 @@
         <message>
             <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
             <translation>Den här delade mappen tar inte emot fler anslutningar. Om den finns på en Windows-dator kan du höja antalet användare under Avancerad delning för mappen.</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>Ansluten</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Inte ansluten</translation>
         </message>
     </context>
     <context>
@@ -2920,6 +2952,10 @@
         <message>
             <source>Gallery</source>
             <translation>Galleri</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>Molnenheter</translation>
         </message>
     </context>
     <context>

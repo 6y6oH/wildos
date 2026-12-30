@@ -94,10 +94,6 @@
             <translation>Изчакване да влезете…</translation>
         </message>
         <message>
-            <source>Opening %1…</source>
-            <translation>Отваряне на %1…</translation>
-        </message>
-        <message>
             <source>If your browser didn't open, open this page in it: %1</source>
             <translation>Ако браузърът не се е отворил, отворете в него тази страница: %1</translation>
         </message>
@@ -110,12 +106,20 @@
             <translation>Отказ</translation>
         </message>
         <message>
-            <source>Sign in</source>
-            <translation>Влизане</translation>
-        </message>
-        <message>
             <source>Open sign-in page</source>
             <translation>Отваряне на страницата за влизане</translation>
+        </message>
+        <message>
+            <source>Sign in to %1</source>
+            <translation>Влизане в %1</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>Отваряне на %1</translation>
+        </message>
+        <message>
+            <source>Your files stay online until you open them.</source>
+            <translation>Файловете остават онлайн, докато не ги отворите.</translation>
         </message>
     </context>
     <context>
@@ -285,6 +289,30 @@
         <message>
             <source>Eject %1</source>
             <translation>Изваждане на %1</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>Устройства в облака</translation>
+        </message>
+        <message>
+            <source>Add another</source>
+            <translation>Добавяне на още едно</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Скриване</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>Добавяне на устройство в облака</translation>
+        </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>Скриване на устройствата в облака</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Свързване</translation>
         </message>
     </context>
     <context>
@@ -1983,6 +2011,10 @@
             <source>Convert to</source>
             <translation>Преобразуване в</translation>
         </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>Скриване на устройствата в облака</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2282,14 +2314,6 @@
             <translation>Преносимо устройство</translation>
         </message>
         <message>
-            <source>Files stay online until you open them</source>
-            <translation>Файловете остават онлайн, докато не ги отворите</translation>
-        </message>
-        <message>
-            <source>Disconnected, open it to connect</source>
-            <translation>Няма връзка, отворете го, за да се свърже</translation>
-        </message>
-        <message>
             <source>Connected by USB</source>
             <translation>Свързано чрез USB</translation>
         </message>
@@ -2327,6 +2351,14 @@
         <message>
             <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
             <translation>Тази споделена папка не приема повече връзки. Ако е на компютър с Windows, увеличете броя на потребителите в настройките за разширено споделяне на папката.</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>Свързано</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Няма връзка</translation>
         </message>
     </context>
     <context>
@@ -2920,6 +2952,10 @@
         <message>
             <source>Gallery</source>
             <translation>Галерия</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>Устройства в облака</translation>
         </message>
     </context>
     <context>

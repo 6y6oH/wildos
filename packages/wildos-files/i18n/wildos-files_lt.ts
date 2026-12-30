@@ -94,10 +94,6 @@
             <translation>Laukiama, kol prisijungsite…</translation>
         </message>
         <message>
-            <source>Opening %1…</source>
-            <translation>Atidaroma %1…</translation>
-        </message>
-        <message>
             <source>If your browser didn't open, open this page in it: %1</source>
             <translation>Jei naršyklė neatsidarė, atidarykite joje šį puslapį: %1</translation>
         </message>
@@ -110,12 +106,20 @@
             <translation>Atšaukti</translation>
         </message>
         <message>
-            <source>Sign in</source>
-            <translation>Prisijungti</translation>
-        </message>
-        <message>
             <source>Open sign-in page</source>
             <translation>Atidaryti prisijungimo puslapį</translation>
+        </message>
+        <message>
+            <source>Sign in to %1</source>
+            <translation>Prisijungti prie %1</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>Atidaroma %1</translation>
+        </message>
+        <message>
+            <source>Your files stay online until you open them.</source>
+            <translation>Failai lieka internete, kol juos atidarote.</translation>
         </message>
     </context>
     <context>
@@ -285,6 +289,30 @@
         <message>
             <source>Eject %1</source>
             <translation>Išstumti %1</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>Debesies diskai</translation>
+        </message>
+        <message>
+            <source>Add another</source>
+            <translation>Įtraukti dar vieną</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Slėpti</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>Įtraukti debesies diską</translation>
+        </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>Slėpti debesies diskus</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Prijungti</translation>
         </message>
     </context>
     <context>
@@ -1985,6 +2013,10 @@
             <source>Convert to</source>
             <translation>Konvertuoti į</translation>
         </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>Slėpti debesies diskus</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2284,14 +2316,6 @@
             <translation>Nešiojamasis įrenginys</translation>
         </message>
         <message>
-            <source>Files stay online until you open them</source>
-            <translation>Failai lieka internete, kol juos atidarote</translation>
-        </message>
-        <message>
-            <source>Disconnected, open it to connect</source>
-            <translation>Atjungta, atidarykite, kad prijungtumėte</translation>
-        </message>
-        <message>
             <source>Connected by USB</source>
             <translation>Prijungta per USB</translation>
         </message>
@@ -2330,6 +2354,14 @@
         <message>
             <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
             <translation>Šis bendrinamas aplankas nebepriima daugiau ryšių. Jei jis yra „Windows“ kompiuteryje, padidinkite naudotojų skaičių aplanko išplėstinio bendrinimo nustatymuose.</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>Prisijungta</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Neprisijungta</translation>
         </message>
     </context>
     <context>
@@ -2926,6 +2958,10 @@
         <message>
             <source>Gallery</source>
             <translation>Galerija</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>Debesies diskai</translation>
         </message>
     </context>
     <context>

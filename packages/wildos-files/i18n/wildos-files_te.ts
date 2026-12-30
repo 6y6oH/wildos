@@ -94,10 +94,6 @@
             <translation>మీరు సైన్ ఇన్ చేయడం కోసం వేచి ఉంది…</translation>
         </message>
         <message>
-            <source>Opening %1…</source>
-            <translation>%1ని తెరుస్తోంది…</translation>
-        </message>
-        <message>
             <source>If your browser didn't open, open this page in it: %1</source>
             <translation>మీ బ్రౌజర్ తెరుచుకోకపోతే, ఈ పేజీని అందులో తెరవండి: %1</translation>
         </message>
@@ -110,12 +106,20 @@
             <translation>రద్దు చేయి</translation>
         </message>
         <message>
-            <source>Sign in</source>
-            <translation>సైన్ ఇన్ చేయి</translation>
-        </message>
-        <message>
             <source>Open sign-in page</source>
             <translation>సైన్-ఇన్ పేజీని తెరువు</translation>
+        </message>
+        <message>
+            <source>Sign in to %1</source>
+            <translation>%1కి సైన్ ఇన్ చేయండి</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>%1ని తెరుస్తోంది</translation>
+        </message>
+        <message>
+            <source>Your files stay online until you open them.</source>
+            <translation>మీరు తెరిచే వరకు ఫైల్‌లు ఆన్‌లైన్‌లోనే ఉంటాయి.</translation>
         </message>
     </context>
     <context>
@@ -285,6 +289,30 @@
         <message>
             <source>Eject %1</source>
             <translation>%1ను ఎజెక్ట్ చేయి</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>క్లౌడ్ డ్రైవ్‌లు</translation>
+        </message>
+        <message>
+            <source>Add another</source>
+            <translation>మరొకటి జోడించు</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>దాచు</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>క్లౌడ్ డ్రైవ్‌ను జోడించు</translation>
+        </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>క్లౌడ్ డ్రైవ్‌లను దాచు</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>కనెక్ట్ చేయి</translation>
         </message>
     </context>
     <context>
@@ -1983,6 +2011,10 @@
             <source>Convert to</source>
             <translation>దీనికి మార్చండి</translation>
         </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>క్లౌడ్ డ్రైవ్‌లను దాచు</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2282,14 +2314,6 @@
             <translation>పోర్టబుల్ పరికరం</translation>
         </message>
         <message>
-            <source>Files stay online until you open them</source>
-            <translation>మీరు తెరిచే వరకు ఫైల్‌లు ఆన్‌లైన్‌లోనే ఉంటాయి</translation>
-        </message>
-        <message>
-            <source>Disconnected, open it to connect</source>
-            <translation>డిస్‌కనెక్ట్ అయింది, కనెక్ట్ చేయడానికి దాన్ని తెరవండి</translation>
-        </message>
-        <message>
             <source>Connected by USB</source>
             <translation>USB ద్వారా కనెక్ట్ అయింది</translation>
         </message>
@@ -2327,6 +2351,14 @@
         <message>
             <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
             <translation>ఈ షేర్ చేసిన ఫోల్డర్ మరిన్ని కనెక్షన్‌లను అంగీకరించడం లేదు. ఇది Windows PCలో ఉంటే, ఫోల్డర్ అధునాతన షేరింగ్ సెట్టింగ్‌లలో వినియోగదారుల సంఖ్యను పెంచండి.</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>కనెక్ట్ చేయబడింది</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>కనెక్ట్ కాలేదు</translation>
         </message>
     </context>
     <context>
@@ -2920,6 +2952,10 @@
         <message>
             <source>Gallery</source>
             <translation>గ్యాలరీ</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>క్లౌడ్ డ్రైవ్‌లు</translation>
         </message>
     </context>
     <context>

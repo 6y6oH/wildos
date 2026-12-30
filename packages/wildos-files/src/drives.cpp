@@ -575,13 +575,8 @@ QList<Drive> Drives::scan() const
         drive.mounted = cloud->isMounted(account);
         drive.mountPath = drive.mounted ? drive.folder : QString();
         drive.chip = QCoreApplication::translate("Drives", "Cloud");
-        // The theme's own folder for the service when it has one, else a
-        // plain cloud folder.
-        const QString own = account.kind == QLatin1String("onedrive") ? QStringLiteral("folder-onedrive")
-            : account.kind == QLatin1String("dropbox") ? QStringLiteral("folder-dropbox")
-            : account.kind == QLatin1String("drive") ? QStringLiteral("folder-gdrive")
-            : QString();
-        drive.themeIcon = !own.isEmpty() && QIcon::hasThemeIcon(own) ? own : QStringLiteral("folder-cloud");
+        drive.service = account.kind;
+        drive.themeIcon = CloudDrives::icon(account.kind);
         drive.lineIcon = QStringLiteral("cloud");
         drives.append(drive);
     }

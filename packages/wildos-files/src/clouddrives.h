@@ -42,6 +42,8 @@ class CloudDrives : public QObject
     Q_PROPERTY(bool any READ any NOTIFY changed)
     // Goes up when what is on this PC may have changed, so badges ask again.
     Q_PROPERTY(int revision READ revision NOTIFY revisionChanged)
+    // The services signed in to: "onedrive", "drive", "dropbox".
+    Q_PROPERTY(QStringList services READ services NOTIFY changed)
     Q_PROPERTY(bool adding READ adding NOTIFY addingChanged)
 
 public:
@@ -50,10 +52,16 @@ public:
 
     QList<CloudDrive> list() const { return m_drives; }
     bool any() const { return !m_drives.isEmpty(); }
+    QStringList services() const;
     int revision() const { return m_revision; }
     bool adding() const { return m_add != nullptr; }
     bool isMounted(const CloudDrive &drive) const;
     static QString udi(const QString &remote) { return QStringLiteral("cloud:") + remote; }
+    // A service's logo as an icon name, with a plain cloud folder should it
+    // be missing. The same on every theme.
+    static QString icon(const QString &kind);
+    // That icon for a cloud drive's own folder, or empty for any other.
+    QString iconAt(const QString &path) const;
     // A file in a cloud drive that is not all on this PC: opening it, or
     // making a preview of it, would download it.
     bool onlineOnly(const QString &path) const;
@@ -66,6 +74,11 @@ public:
     Q_INVOKABLE bool canAdd() const;
     Q_INVOKABLE void add(const QString &kind);
     Q_INVOKABLE void cancelAdd();
+    // The name of a service, and its logo's address, empty for anything else.
+    Q_INVOKABLE QString serviceName(const QString &kind) const;
+    Q_INVOKABLE QUrl logo(const QString &kind) const;
+    // Which service a drive is, by udi, or empty.
+    Q_INVOKABLE QString serviceOf(const QString &udi) const;
     Q_INVOKABLE bool isCloudDrive(const QString &udi) const;
     Q_INVOKABLE bool isConnected(const QString &udi) const;
     Q_INVOKABLE void disconnectDrive(const QString &udi);

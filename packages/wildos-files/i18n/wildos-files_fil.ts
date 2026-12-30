@@ -94,10 +94,6 @@
             <translation>Hinihintay kang mag-sign in…</translation>
         </message>
         <message>
-            <source>Opening %1…</source>
-            <translation>Binubuksan ang %1…</translation>
-        </message>
-        <message>
             <source>If your browser didn't open, open this page in it: %1</source>
             <translation>Kung hindi nabuksan ang iyong browser, buksan dito ang page na ito: %1</translation>
         </message>
@@ -110,12 +106,20 @@
             <translation>Kanselahin</translation>
         </message>
         <message>
-            <source>Sign in</source>
-            <translation>Mag-sign in</translation>
-        </message>
-        <message>
             <source>Open sign-in page</source>
             <translation>Buksan ang sign-in page</translation>
+        </message>
+        <message>
+            <source>Sign in to %1</source>
+            <translation>Mag-sign in sa %1</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>Binubuksan ang %1</translation>
+        </message>
+        <message>
+            <source>Your files stay online until you open them.</source>
+            <translation>Nananatiling online ang mga file hanggang buksan mo ang mga ito.</translation>
         </message>
     </context>
     <context>
@@ -285,6 +289,30 @@
         <message>
             <source>Eject %1</source>
             <translation>I-eject ang %1</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>Mga cloud drive</translation>
+        </message>
+        <message>
+            <source>Add another</source>
+            <translation>Magdagdag pa ng isa</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Itago</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>Magdagdag ng cloud drive</translation>
+        </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>Itago ang mga cloud drive</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Kumonekta</translation>
         </message>
     </context>
     <context>
@@ -1983,6 +2011,10 @@
             <source>Convert to</source>
             <translation>I-convert sa</translation>
         </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>Itago ang mga cloud drive</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2282,14 +2314,6 @@
             <translation>Portable device</translation>
         </message>
         <message>
-            <source>Files stay online until you open them</source>
-            <translation>Nananatiling online ang mga file hanggang buksan mo ang mga ito</translation>
-        </message>
-        <message>
-            <source>Disconnected, open it to connect</source>
-            <translation>Nakadiskonekta, buksan ito para kumonekta</translation>
-        </message>
-        <message>
             <source>Connected by USB</source>
             <translation>Nakakonekta sa pamamagitan ng USB</translation>
         </message>
@@ -2327,6 +2351,14 @@
         <message>
             <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
             <translation>Hindi na tumatanggap ng iba pang koneksyon ang nakabahaging folder na ito. Kung nasa Windows PC ito, taasan ang bilang ng mga user sa Advanced Sharing ng folder.</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>Nakakonekta</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Hindi nakakonekta</translation>
         </message>
     </context>
     <context>
@@ -2920,6 +2952,10 @@
         <message>
             <source>Gallery</source>
             <translation>Gallery</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>Mga cloud drive</translation>
         </message>
     </context>
     <context>

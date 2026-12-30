@@ -94,10 +94,6 @@
             <translation>আপনার সাইন ইন করার অপেক্ষা করা হচ্ছে…</translation>
         </message>
         <message>
-            <source>Opening %1…</source>
-            <translation>%1 খোলা হচ্ছে…</translation>
-        </message>
-        <message>
             <source>If your browser didn't open, open this page in it: %1</source>
             <translation>আপনার ব্রাউজার না খুললে, এই পৃষ্ঠাটি তাতে খুলুন: %1</translation>
         </message>
@@ -110,12 +106,20 @@
             <translation>বাতিল</translation>
         </message>
         <message>
-            <source>Sign in</source>
-            <translation>সাইন ইন করুন</translation>
-        </message>
-        <message>
             <source>Open sign-in page</source>
             <translation>সাইন-ইন পৃষ্ঠা খুলুন</translation>
+        </message>
+        <message>
+            <source>Sign in to %1</source>
+            <translation>%1-এ সাইন ইন করুন</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>%1 খোলা হচ্ছে</translation>
+        </message>
+        <message>
+            <source>Your files stay online until you open them.</source>
+            <translation>আপনি না খোলা পর্যন্ত ফাইলগুলো অনলাইনে থাকে।</translation>
         </message>
     </context>
     <context>
@@ -285,6 +289,30 @@
         <message>
             <source>Eject %1</source>
             <translation>%1 বের করুন</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>ক্লাউড ড্রাইভ</translation>
+        </message>
+        <message>
+            <source>Add another</source>
+            <translation>আরেকটি যোগ করুন</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>লুকান</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>একটি ক্লাউড ড্রাইভ যোগ করুন</translation>
+        </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>ক্লাউড ড্রাইভ লুকান</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>সংযুক্ত করুন</translation>
         </message>
     </context>
     <context>
@@ -1983,6 +2011,10 @@
             <source>Convert to</source>
             <translation>এতে রূপান্তর করুন</translation>
         </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>ক্লাউড ড্রাইভ লুকান</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2282,14 +2314,6 @@
             <translation>পোর্টেবল ডিভাইস</translation>
         </message>
         <message>
-            <source>Files stay online until you open them</source>
-            <translation>আপনি না খোলা পর্যন্ত ফাইলগুলো অনলাইনে থাকে</translation>
-        </message>
-        <message>
-            <source>Disconnected, open it to connect</source>
-            <translation>সংযোগ বিচ্ছিন্ন, সংযুক্ত করতে এটি খুলুন</translation>
-        </message>
-        <message>
             <source>Connected by USB</source>
             <translation>USB দিয়ে সংযুক্ত</translation>
         </message>
@@ -2327,6 +2351,14 @@
         <message>
             <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
             <translation>এই শেয়ার করা ফোল্ডারটি আর কোনো সংযোগ গ্রহণ করছে না। এটি Windows পিসিতে থাকলে ফোল্ডারের উন্নত শেয়ারিং সেটিংসে ব্যবহারকারীর সংখ্যা বাড়ান।</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>সংযুক্ত</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>সংযুক্ত নেই</translation>
         </message>
     </context>
     <context>
@@ -2920,6 +2952,10 @@
         <message>
             <source>Gallery</source>
             <translation>গ্যালারি</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>ক্লাউড ড্রাইভ</translation>
         </message>
     </context>
     <context>

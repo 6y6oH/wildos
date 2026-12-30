@@ -94,10 +94,6 @@
             <translation>Đang chờ bạn đăng nhập…</translation>
         </message>
         <message>
-            <source>Opening %1…</source>
-            <translation>Đang mở %1…</translation>
-        </message>
-        <message>
             <source>If your browser didn't open, open this page in it: %1</source>
             <translation>Nếu trình duyệt không mở, hãy mở trang này trong trình duyệt: %1</translation>
         </message>
@@ -110,12 +106,20 @@
             <translation>Hủy</translation>
         </message>
         <message>
-            <source>Sign in</source>
-            <translation>Đăng nhập</translation>
-        </message>
-        <message>
             <source>Open sign-in page</source>
             <translation>Mở trang đăng nhập</translation>
+        </message>
+        <message>
+            <source>Sign in to %1</source>
+            <translation>Đăng nhập vào %1</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>Đang mở %1</translation>
+        </message>
+        <message>
+            <source>Your files stay online until you open them.</source>
+            <translation>Tệp vẫn ở trực tuyến cho đến khi bạn mở chúng.</translation>
         </message>
     </context>
     <context>
@@ -285,6 +289,30 @@
         <message>
             <source>Eject %1</source>
             <translation>Đẩy %1 ra</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>Ổ đĩa đám mây</translation>
+        </message>
+        <message>
+            <source>Add another</source>
+            <translation>Thêm ổ khác</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Ẩn</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>Thêm ổ đĩa đám mây</translation>
+        </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>Ẩn ổ đĩa đám mây</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Kết nối</translation>
         </message>
     </context>
     <context>
@@ -1981,6 +2009,10 @@
             <source>Convert to</source>
             <translation>Chuyển đổi sang</translation>
         </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>Ẩn ổ đĩa đám mây</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2280,14 +2312,6 @@
             <translation>Thiết bị di động</translation>
         </message>
         <message>
-            <source>Files stay online until you open them</source>
-            <translation>Tệp vẫn ở trực tuyến cho đến khi bạn mở chúng</translation>
-        </message>
-        <message>
-            <source>Disconnected, open it to connect</source>
-            <translation>Đã ngắt kết nối, hãy mở để kết nối</translation>
-        </message>
-        <message>
             <source>Connected by USB</source>
             <translation>Đã kết nối qua USB</translation>
         </message>
@@ -2324,6 +2348,14 @@
         <message>
             <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
             <translation>Thư mục chia sẻ này không nhận thêm kết nối. Nếu thư mục nằm trên PC Windows, hãy tăng số người dùng trong phần chia sẻ nâng cao của thư mục.</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>Đã kết nối</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Chưa kết nối</translation>
         </message>
     </context>
     <context>
@@ -2914,6 +2946,10 @@
         <message>
             <source>Gallery</source>
             <translation>Bộ sưu tập ảnh</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>Ổ đĩa đám mây</translation>
         </message>
     </context>
     <context>

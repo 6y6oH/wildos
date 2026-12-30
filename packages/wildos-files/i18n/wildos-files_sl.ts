@@ -94,10 +94,6 @@
             <translation>Čakanje na vpis …</translation>
         </message>
         <message>
-            <source>Opening %1…</source>
-            <translation>Odpiranje: %1 …</translation>
-        </message>
-        <message>
             <source>If your browser didn't open, open this page in it: %1</source>
             <translation>Če se brskalnik ni odprl, v njem odprite to stran: %1</translation>
         </message>
@@ -110,12 +106,20 @@
             <translation>Prekliči</translation>
         </message>
         <message>
-            <source>Sign in</source>
-            <translation>Vpis</translation>
-        </message>
-        <message>
             <source>Open sign-in page</source>
             <translation>Odpri stran za vpis</translation>
+        </message>
+        <message>
+            <source>Sign in to %1</source>
+            <translation>Prijava v %1</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>Odpiranje: %1</translation>
+        </message>
+        <message>
+            <source>Your files stay online until you open them.</source>
+            <translation>Datoteke ostanejo v spletu, dokler jih ne odprete.</translation>
         </message>
     </context>
     <context>
@@ -285,6 +289,30 @@
         <message>
             <source>Eject %1</source>
             <translation>Izvrzi %1</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>Pogoni v oblaku</translation>
+        </message>
+        <message>
+            <source>Add another</source>
+            <translation>Dodaj še enega</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Skrij</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>Dodaj pogon v oblaku</translation>
+        </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>Skrij pogone v oblaku</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Poveži</translation>
         </message>
     </context>
     <context>
@@ -1987,6 +2015,10 @@
             <source>Convert to</source>
             <translation>Pretvori v</translation>
         </message>
+        <message>
+            <source>Hide cloud drives</source>
+            <translation>Skrij pogone v oblaku</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2286,14 +2318,6 @@
             <translation>Prenosna naprava</translation>
         </message>
         <message>
-            <source>Files stay online until you open them</source>
-            <translation>Datoteke ostanejo v spletu, dokler jih ne odprete</translation>
-        </message>
-        <message>
-            <source>Disconnected, open it to connect</source>
-            <translation>Brez povezave, odprite ga za povezavo</translation>
-        </message>
-        <message>
             <source>Connected by USB</source>
             <translation>Povezano prek USB-ja</translation>
         </message>
@@ -2333,6 +2357,14 @@
         <message>
             <source>This shared folder isn't accepting any more connections. If it's on a Windows PC, raise the number of users in the folder's Advanced Sharing settings.</source>
             <translation>Ta mapa v skupni rabi ne sprejema več povezav. Če je v računalniku s sistemom Windows, povečajte število uporabnikov v nastavitvah napredne skupne rabe mape.</translation>
+        </message>
+        <message>
+            <source>Connected</source>
+            <translation>Povezano</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Ni povezave</translation>
         </message>
     </context>
     <context>
@@ -2932,6 +2964,10 @@
         <message>
             <source>Gallery</source>
             <translation>Galerija</translation>
+        </message>
+        <message>
+            <source>Cloud drives</source>
+            <translation>Pogoni v oblaku</translation>
         </message>
     </context>
     <context>
