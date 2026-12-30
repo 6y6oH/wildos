@@ -11,6 +11,7 @@
 #include <NetworkManagerQt/WirelessDevice>
 
 #include "netshared.h"
+#include "vpnedit.h"
 
 #include <KConfigGroup>
 #include <KSharedConfig>
@@ -146,6 +147,7 @@ NetworkSettings::NetworkSettings(QObject *parent)
     connect(NetworkManager::settingsNotifier(), &NetworkManager::SettingsNotifier::connectionAdded, this, &NetworkSettings::scheduleRefresh);
     connect(NetworkManager::settingsNotifier(), &NetworkManager::SettingsNotifier::connectionRemoved, this, &NetworkSettings::scheduleRefresh);
 
+    VpnEdit::registerTypes();
     readProxy();
     refresh();
 }
@@ -886,7 +888,8 @@ QString NetworkSettings::checkWireGuard(const QVariantMap &details) const
     if (!isWireGuardKey(details.value(QStringLiteral("publicKey")).toString())) {
         return tr("The server's public key is 44 characters ending in =.");
     }
-    if (!isWireGuardKey(details.value(QStringLiteral("privateKey")).toString())) {
+    // Left out while editing: the saved one stays.
+    if (details.contains(QStringLiteral("privateKey")) && !isWireGuardKey(details.value(QStringLiteral("privateKey")).toString())) {
         return tr("Your private key is 44 characters ending in =.");
     }
     const QStringList addresses = splitServers(details.value(QStringLiteral("address")).toString());
@@ -904,6 +907,153 @@ QString NetworkSettings::checkWireGuard(const QVariantMap &details) const
         }
     }
     return QString();
+}
+
+QString NetworkSettings::checkVpnEdit(const QVariantMap &details) const
+{
+    const QStringList servers = splitServers(details.value(QStringLiteral("dns")).toString());
+    if (details.value(QStringLiteral("kind")) == QLatin1String("openvpn")) {
+        // One or more of "host", "host:port" and "host:port:proto".
+        static const QRegularExpression remotes(QStringLiteral("^[A-Za-z0-9._\\[\\]-][A-Za-z0-9._:\\[\\], -]*$"));
+        if (!remotes.match(details.value(QStringLiteral("endpoint")).toString().trimmed()).hasMatch()) {
+            return tr("Type the server with its port, such as vpn.example.com:1194.");
+        }
+        for (const QString &server : servers) {
+            if (QHostAddress(NetShared::serverAddress(server)).isNull()) {
+                return tr("%1 is not an IP address.").arg(server);
+            }
+        }
+        return QString();
+    }
+
+    QVariantMap typed = details;
+    typed.insert(QStringLiteral("name"), QStringLiteral("-"));
+    // Servers here may bring their name along ("9.9.9.9#dns.quad9.net").
+    QStringList bare;
+    for (const QString &server : servers) {
+        bare << NetShared::serverAddress(server);
+    }
+    typed.insert(QStringLiteral("dns"), bare.join(QLatin1Char(' ')));
+    const QString problem = checkWireGuard(typed);
+    if (!problem.isEmpty()) {
+        return problem;
+    }
+    const QString shared = details.value(QStringLiteral("presharedKey")).toString().trimmed();
+    if (!shared.isEmpty() && !isWireGuardKey(shared)) {
+        return tr("The preshared key is 44 characters ending in =.");
+    }
+    const QStringList allowed = splitServers(details.value(QStringLiteral("allowedIps")).toString());
+    if (allowed.isEmpty()) {
+        return tr("Type which addresses go through the VPN. 0.0.0.0/0, ::/0 is all of them.");
+    }
+    for (const QString &range : allowed) {
+        if (QHostAddress::parseSubnet(range).first.isNull() && QHostAddress(range).isNull()) {
+            return tr("%1 is not an IP address.").arg(range);
+        }
+    }
+    // NetworkManager turns down a server it has no address of the same kind for.
+    const QString addresses = details.value(QStringLiteral("address")).toString();
+    for (const QString &server : std::as_const(bare)) {
+        const bool six = server.contains(QLatin1Char(':'));
+        const QStringList own = splitServers(addresses);
+        if (std::none_of(own.cbegin(), own.cend(), [six](const QString &a) { return a.contains(QLatin1Char(':')) == six; })) {
+            return six ? tr("The DNS server %1 needs an IPv6 address on the VPN as well.").arg(server)
+                       : tr("The DNS server %1 needs an IPv4 address on the VPN as well.").arg(server);
+        }
+    }
+    return QString();
+}
+
+QVariantMap NetworkSettings::vpnDetails(const QString &uuid) const
+{
+    const auto connection = NetworkManager::findConnectionByUuid(uuid);
+    return connection ? VpnEdit::details(NetShared::profile(connection->path())) : QVariantMap();
+}
+
+void NetworkSettings::vpnSecretsOf(const QString &path, const QString &setting,
+                                   const std::function<void(bool ok, const NetShared::Profile &secrets)> &finished)
+{
+    QDBusMessage call = QDBusMessage::createMethodCall(NetShared::nmService, path, QStringLiteral("org.freedesktop.NetworkManager.Settings.Connection"),
+                                                       QStringLiteral("GetSecrets"));
+    call << setting;
+    auto watcher = new QDBusPendingCallWatcher(QDBusConnection::systemBus().asyncCall(call), this);
+    connect(watcher, &QDBusPendingCallWatcher::finished, this, [watcher, finished] {
+        watcher->deleteLater();
+        const QDBusPendingReply<NetShared::Profile> reply = *watcher;
+        // A connection that has none says so with an error.
+        const bool none = reply.isError() && reply.error().name().endsWith(QLatin1String("NoSecrets"));
+        if (reply.isError() && !none) {
+            qWarning() << "GetSecrets" << reply.error().name();
+        }
+        finished(!reply.isError() || none, reply.isError() ? NetShared::Profile() : reply.value());
+    });
+}
+
+void NetworkSettings::revealVpnSecrets(const QString &uuid)
+{
+    const auto connection = NetworkManager::findConnectionByUuid(uuid);
+    if (!connection) {
+        return;
+    }
+    const NetShared::Profile saved = NetShared::profile(connection->path());
+    vpnSecretsOf(connection->path(), str(saved.value(QStringLiteral("connection")), "type"), [this, uuid, saved](bool ok, const NetShared::Profile &secrets) {
+        if (ok) {
+            Q_EMIT vpnSecrets(uuid, VpnEdit::secrets(saved, secrets));
+        } else {
+            Q_EMIT vpnNotEdited(uuid, tr("NetworkManager did not hand over what is saved."));
+        }
+    });
+}
+
+// Over D-Bus rather than with nmcli, whose arguments every program on this
+// PC can read. NetworkManager checks the whole connection before it takes
+// any of it, so one it turns down stays as it was. Nothing of an answer is
+// logged but the error's name, as its text can quote a value.
+void NetworkSettings::editVpn(const QString &uuid, const QVariantMap &details)
+{
+    const auto connection = NetworkManager::findConnectionByUuid(uuid);
+    if (!m_busy.isEmpty() || !connection || !checkVpnEdit(details).isEmpty()) {
+        return;
+    }
+    const QString path = connection->path();
+    const QString name = connection->name();
+    const NetShared::Profile saved = NetShared::profile(path);
+    const auto fail = [this, uuid] {
+        setBusy(QString());
+        Q_EMIT vpnNotEdited(uuid, tr("NetworkManager did not accept this, so the VPN is saved as it was."));
+    };
+    if (VpnEdit::kind(saved).isEmpty()) {
+        fail();
+        return;
+    }
+    setBusy(QStringLiteral("vpn:") + uuid);
+    vpnSecretsOf(path, str(saved.value(QStringLiteral("connection")), "type"), [=, this](bool ok, const NetShared::Profile &secrets) {
+        if (!ok) {
+            fail();
+            return;
+        }
+        QDBusMessage call = QDBusMessage::createMethodCall(NetShared::nmService, path, QStringLiteral("org.freedesktop.NetworkManager.Settings.Connection"),
+                                                           QStringLiteral("Update"));
+        call << QVariant::fromValue(VpnEdit::edited(saved, secrets, details));
+        auto watcher = new QDBusPendingCallWatcher(QDBusConnection::systemBus().asyncCall(call), this);
+        connect(watcher, &QDBusPendingCallWatcher::finished, this, [=, this] {
+            watcher->deleteLater();
+            if (watcher->isError()) {
+                qWarning() << "VPN update" << watcher->error().name();
+                fail();
+                return;
+            }
+            setBusy(QString());
+            m_profiles.remove(path);
+            scheduleRefresh();
+            Q_EMIT vpnEdited(uuid);
+            const auto active = NetworkManager::activeConnections();
+            const bool on = std::any_of(active.cbegin(), active.cend(), [&uuid](const auto &ac) {
+                return ac->uuid() == uuid;
+            });
+            Q_EMIT done(tr("%1 changed").arg(name), on ? tr("Turn it off and on again to use the new details.") : tr("The new details are used the next time it connects."));
+        });
+    });
 }
 
 void NetworkSettings::addWireGuard(const QVariantMap &details)

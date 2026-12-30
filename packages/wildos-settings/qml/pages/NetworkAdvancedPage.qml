@@ -290,7 +290,7 @@ PageScroll {
                                 text: qsTr("Add")
                                 busy: page.busy === "import"
                                 enabled: page.busy.length === 0
-                                onClicked: addVpnDialog.open()
+                                onClicked: addVpnDialog.add()
                             }
                         }
 
@@ -877,7 +877,20 @@ PageScroll {
     Connections {
         target: NetworkSettings
         function onVpnUserNeeded(uuid, name) {
-            vpnOptionsDialog.ask({ uuid: uuid, name: name, user: "", usesUser: true, remembers: true, autoStart: false });
+            vpnOptionsDialog.ask({ uuid: uuid, name: name, kind: "", user: "", usesUser: true, remembers: true, autoStart: false });
+        }
+        function onVpnSecrets(uuid, secrets) {
+            addVpnDialog.reveal(uuid, secrets);
+        }
+        function onVpnEdited(uuid) {
+            if (addVpnDialog.uuid === uuid) {
+                addVpnDialog.close();
+            }
+        }
+        function onVpnNotEdited(uuid, reason) {
+            if (addVpnDialog.uuid === uuid) {
+                addVpnDialog.refusal = reason;
+            }
         }
     }
 
@@ -886,8 +899,10 @@ PageScroll {
 
         property string uuid: ""
         property bool usesUser: false
+        property var vpn: ({})
 
         function ask(vpn: var): void {
+            vpnOptionsDialog.vpn = vpn;
             uuid = vpn.uuid;
             title = vpn.name;
             usesUser = vpn.usesUser;
@@ -980,6 +995,21 @@ PageScroll {
             }
         }
 
+        UI.SettingRow {
+            visible: vpnOptionsDialog.vpn.kind === "WireGuard" || vpnOptionsDialog.vpn.kind === "OpenVPN"
+            Layout.fillWidth: true
+            Layout.leftMargin: -18
+            Layout.rightMargin: -18
+            divider: false
+            title: qsTr("Connection details")
+            description: vpnOptionsDialog.vpn.kind === "WireGuard" ? qsTr("Server, keys, addresses and DNS") : qsTr("Server and DNS")
+            chevron: true
+            onClicked: {
+                vpnOptionsDialog.close();
+                addVpnDialog.edit(vpnOptionsDialog.vpn);
+            }
+        }
+
         buttons: [
             UI.Button {
                 text: qsTr("Save")
@@ -993,117 +1023,261 @@ PageScroll {
         ]
     }
 
+    // Adding a VPN, and changing what is inside one already there: the same
+    // form, with the saved details in it. The saved keys are fetched only when
+    // asked for. A secret left as it was is not in what is sent, and stays.
     UI.Dialog {
         id: addVpnDialog
 
         property bool typing: false
-        readonly property var details: ({
-            name: vpnName.text,
-            endpoint: vpnEndpoint.text,
-            publicKey: vpnPublicKey.text,
-            privateKey: vpnPrivateKey.text,
-            address: vpnAddress.text,
-            dns: vpnDns.text
-        })
-        readonly property string problem: typing ? NetworkSettings.checkWireGuard(details) : ""
-        readonly property bool started: vpnName.text.length > 0 || vpnEndpoint.text.length > 0 || vpnPublicKey.text.length > 0
+        // The VPN being changed, or empty while adding one.
+        property string uuid: ""
+        property string vpnKind: ""
+        property bool usesPassword: false
+        property bool hasPresharedKey: false
+        property bool morePeers: false
+        property bool revealed: false
+        // Why NetworkManager turned the last try down.
+        property string refusal: ""
+        readonly property bool editing: uuid.length > 0
+        readonly property bool openVpn: vpnKind === "openvpn"
+
+        readonly property var details: {
+            const d = {
+                endpoint: vpnEndpoint.text,
+                dns: vpnDns.text
+            };
+            if (editing) {
+                d.kind = vpnKind;
+            } else {
+                d.name = vpnName.text;
+            }
+            if (openVpn) {
+                if (vpnPassword.text.length > 0) {
+                    d.password = vpnPassword.text;
+                }
+                return d;
+            }
+            d.publicKey = vpnPublicKey.text;
+            d.address = vpnAddress.text;
+            if (!editing || revealed || vpnPrivateKey.text.length > 0) {
+                d.privateKey = vpnPrivateKey.text;
+            }
+            if (editing) {
+                d.allowedIps = vpnAllowed.text;
+                if (revealed || vpnPresharedKey.text.length > 0) {
+                    d.presharedKey = vpnPresharedKey.text;
+                }
+            }
+            return d;
+        }
+        readonly property string problem: !typing ? "" : editing ? NetworkSettings.checkVpnEdit(details) : NetworkSettings.checkWireGuard(details)
+        readonly property bool started: editing || vpnName.text.length > 0 || vpnEndpoint.text.length > 0 || vpnPublicKey.text.length > 0
             || vpnPrivateKey.text.length > 0 || vpnAddress.text.length > 0
 
-        title: qsTr("Add a VPN")
-        text: typing ? qsTr("Type the WireGuard details your VPN provider gave you.")
-            : qsTr("Import the file your VPN provider gave you: a WireGuard .conf or an OpenVPN .ovpn file. If you only have the details, type them instead.")
-        onAboutToShow: {
+        function clear(): void {
+            for (const field of [vpnName, vpnEndpoint, vpnPublicKey, vpnPrivateKey, vpnPresharedKey, vpnAddress, vpnDns, vpnAllowed, vpnPassword]) {
+                field.text = "";
+                field.revealed = false;
+            }
+            uuid = "";
+            vpnKind = "";
+            refusal = "";
+            revealed = false;
+        }
+
+        function add(): void {
+            clear();
+            title = qsTr("Add a VPN");
             typing = false;
-            vpnName.text = "";
-            vpnEndpoint.text = "";
-            vpnPublicKey.text = "";
-            vpnPrivateKey.text = "";
-            vpnAddress.text = "";
-            vpnDns.text = "";
+            open();
         }
 
-        FieldLabel {
-            visible: addVpnDialog.typing
-            text: qsTr("Name")
+        function edit(vpn: var): void {
+            const saved = NetworkSettings.vpnDetails(vpn.uuid);
+            if (!saved.kind) {
+                return;
+            }
+            clear();
+            title = vpn.name;
+            vpnKind = saved.kind;
+            usesPassword = vpn.usesUser && vpn.remembers;
+            hasPresharedKey = saved.hasPresharedKey === true;
+            morePeers = saved.morePeers === true;
+            vpnEndpoint.text = saved.endpoint;
+            vpnDns.text = saved.dns;
+            vpnPublicKey.text = saved.publicKey || "";
+            vpnAddress.text = saved.address || "";
+            vpnAllowed.text = saved.allowedIps || "";
+            uuid = vpn.uuid;
+            typing = true;
+            open();
+            vpnEndpoint.forceActiveFocus();
         }
 
-        UI.TextField {
-            id: vpnName
-            Accessible.name: qsTr("Name")
+        // Something typed meanwhile is not written over.
+        function reveal(uuid: string, secrets: var): void {
+            if (uuid !== addVpnDialog.uuid || !opened) {
+                return;
+            }
+            const show = (field, value) => {
+                if (field.text.length === 0) {
+                    field.text = value || "";
+                }
+                field.revealed = true;
+            };
+            if (openVpn) {
+                show(vpnPassword, secrets.password);
+            } else {
+                show(vpnPrivateKey, secrets.privateKey);
+                show(vpnPresharedKey, secrets.presharedKey);
+            }
+            revealed = true;
+            refusal = "";
+        }
+
+        // The keys don't stay in the fields once the dialog has gone.
+        onClosed: clear()
+
+        text: !typing ? qsTr("Import the file your VPN provider gave you: a WireGuard .conf or an OpenVPN .ovpn file. If you only have the details, type them instead.")
+            : !editing ? qsTr("Type the WireGuard details your VPN provider gave you.")
+            : morePeers ? qsTr("This VPN has more than one server. The first is shown, and the others stay as they are.")
+            : openVpn ? qsTr("Everything else from the provider's file stays as it is.") : ""
+
+        // Side by side while editing, which has more of them.
+        GridLayout {
             Layout.fillWidth: true
             visible: addVpnDialog.typing
-            placeholderText: qsTr("For example Home office")
-        }
+            columns: addVpnDialog.editing && !addVpnDialog.openVpn ? 2 : 1
+            columnSpacing: 12
+            rowSpacing: 8
 
-        FieldLabel {
-            visible: addVpnDialog.typing
-            text: qsTr("Server, with its port")
-        }
+            FormField {
+                visible: !addVpnDialog.editing
+                label: qsTr("Name")
 
-        UI.TextField {
-            id: vpnEndpoint
-            Accessible.name: qsTr("Server, with its port")
-            Layout.fillWidth: true
-            visible: addVpnDialog.typing
-            placeholderText: qsTr("For example vpn.example.com:51820")
-        }
+                UI.TextField {
+                    id: vpnName
+                    Accessible.name: qsTr("Name")
+                    Layout.fillWidth: true
+                    placeholderText: qsTr("For example Home office")
+                }
+            }
 
-        FieldLabel {
-            visible: addVpnDialog.typing
-            text: qsTr("Server's public key")
-        }
+            FormField {
+                label: qsTr("Server, with its port")
 
-        UI.TextField {
-            id: vpnPublicKey
-            Accessible.name: qsTr("Server's public key")
-            Layout.fillWidth: true
-            visible: addVpnDialog.typing
-        }
+                UI.TextField {
+                    id: vpnEndpoint
+                    Accessible.name: qsTr("Server, with its port")
+                    Layout.fillWidth: true
+                    placeholderText: addVpnDialog.openVpn ? "" : qsTr("For example vpn.example.com:51820")
+                }
+            }
 
-        FieldLabel {
-            visible: addVpnDialog.typing
-            text: qsTr("Your private key")
-        }
+            FormField {
+                visible: addVpnDialog.editing && !addVpnDialog.openVpn
+                label: qsTr("Allowed addresses")
 
-        UI.TextField {
-            id: vpnPrivateKey
-            Accessible.name: qsTr("Your private key")
-            Layout.fillWidth: true
-            visible: addVpnDialog.typing
-            revealable: true
-            UI.NoPaste {}
-        }
+                UI.TextField {
+                    id: vpnAllowed
+                    Accessible.name: qsTr("Allowed addresses")
+                    Layout.fillWidth: true
+                }
+            }
 
-        FieldLabel {
-            visible: addVpnDialog.typing
-            text: qsTr("Your address on the VPN")
-        }
+            FormField {
+                visible: !addVpnDialog.openVpn
+                Layout.columnSpan: parent.columns
+                label: qsTr("Server's public key")
 
-        UI.TextField {
-            id: vpnAddress
-            Accessible.name: qsTr("Your address on the VPN")
-            Layout.fillWidth: true
-            visible: addVpnDialog.typing
-            placeholderText: qsTr("For example 10.64.0.2/32")
-        }
+                UI.TextField {
+                    id: vpnPublicKey
+                    Accessible.name: qsTr("Server's public key")
+                    Layout.fillWidth: true
+                }
+            }
 
-        FieldLabel {
-            visible: addVpnDialog.typing
-            text: qsTr("DNS server, if your provider gave one")
-        }
+            FormField {
+                visible: !addVpnDialog.openVpn
+                Layout.columnSpan: parent.columns
+                label: qsTr("Your private key")
 
-        UI.TextField {
-            id: vpnDns
-            Accessible.name: qsTr("DNS server, if your provider gave one")
-            Layout.fillWidth: true
-            visible: addVpnDialog.typing
-            onAccepted: vpnAdd.clicked()
+                UI.TextField {
+                    id: vpnPrivateKey
+                    Accessible.name: qsTr("Your private key")
+                    Layout.fillWidth: true
+                    revealable: true
+                    placeholderText: addVpnDialog.editing && !addVpnDialog.revealed ? qsTr("Saved. Leave this empty to keep it") : ""
+                    UI.NoPaste {}
+                }
+            }
+
+            FormField {
+                visible: addVpnDialog.editing && !addVpnDialog.openVpn
+                Layout.columnSpan: parent.columns
+                label: qsTr("Preshared key, if your provider gave one")
+
+                UI.TextField {
+                    id: vpnPresharedKey
+                    Accessible.name: qsTr("Preshared key, if your provider gave one")
+                    Layout.fillWidth: true
+                    revealable: true
+                    placeholderText: addVpnDialog.hasPresharedKey && !addVpnDialog.revealed ? qsTr("Saved. Leave this empty to keep it") : ""
+                    UI.NoPaste {}
+                }
+            }
+
+            FormField {
+                visible: addVpnDialog.openVpn && addVpnDialog.usesPassword
+                label: qsTr("Password")
+
+                UI.TextField {
+                    id: vpnPassword
+                    Accessible.name: qsTr("Password")
+                    Layout.fillWidth: true
+                    revealable: true
+                    placeholderText: addVpnDialog.revealed ? "" : qsTr("Leave this empty to keep the saved one")
+                    UI.NoPaste {}
+                }
+            }
+
+            UI.LinkButton {
+                visible: addVpnDialog.editing && !addVpnDialog.revealed && (!addVpnDialog.openVpn || addVpnDialog.usesPassword)
+                Layout.columnSpan: parent.columns
+                Layout.leftMargin: -4
+                text: addVpnDialog.openVpn ? qsTr("Show the saved password") : qsTr("Show the saved keys")
+                onClicked: NetworkSettings.revealVpnSecrets(addVpnDialog.uuid)
+            }
+
+            FormField {
+                visible: !addVpnDialog.openVpn
+                label: qsTr("Your address on the VPN")
+
+                UI.TextField {
+                    id: vpnAddress
+                    Accessible.name: qsTr("Your address on the VPN")
+                    Layout.fillWidth: true
+                    placeholderText: qsTr("For example 10.64.0.2/32")
+                }
+            }
+
+            FormField {
+                label: addVpnDialog.editing ? qsTr("DNS servers") : qsTr("DNS server, if your provider gave one")
+
+                UI.TextField {
+                    id: vpnDns
+                    Accessible.name: addVpnDialog.editing ? qsTr("DNS servers") : qsTr("DNS server, if your provider gave one")
+                    Layout.fillWidth: true
+                    onAccepted: vpnAdd.clicked()
+                }
+            }
         }
 
         UI.Label {
             Layout.fillWidth: true
             visible: addVpnDialog.started && text.length > 0
-            text: addVpnDialog.problem
+            text: addVpnDialog.problem || addVpnDialog.refusal
             size: 12
             color: UI.Style.danger
             wrapMode: Text.Wrap
@@ -1131,11 +1305,18 @@ PageScroll {
             UI.Button {
                 id: vpnAdd
                 visible: addVpnDialog.typing
-                text: qsTr("Add")
+                text: addVpnDialog.editing ? qsTr("Save") : qsTr("Add")
                 kind: "primary"
                 enabled: addVpnDialog.problem.length === 0 && page.busy.length === 0
                 onClicked: {
                     if (!enabled) {
+                        return;
+                    }
+                    if (addVpnDialog.editing) {
+                        // Stays open until it is saved, so nothing typed is
+                        // lost to a detail that is turned down.
+                        addVpnDialog.refusal = "";
+                        NetworkSettings.editVpn(addVpnDialog.uuid, addVpnDialog.details);
                         return;
                     }
                     NetworkSettings.addWireGuard(addVpnDialog.details);
@@ -1267,6 +1448,19 @@ PageScroll {
                 onClicked: ipDialog.close()
             }
         ]
+    }
+
+    component FormField: ColumnLayout {
+        property alias label: fieldLabel.text
+
+        Layout.fillWidth: true
+        // Two in a row share it equally.
+        Layout.preferredWidth: 1
+        spacing: 8
+
+        FieldLabel {
+            id: fieldLabel
+        }
     }
 
     component FieldLabel: UI.Label {

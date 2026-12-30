@@ -165,7 +165,7 @@ const all = {
     "networkadvanced": { title: QT_TR_NOOP("Advanced network settings"), parent: "network", icon: "globe", component: "NetworkAdvancedPage",
         fallback: "kcm_networkmanagement",
         description: QT_TR_NOOP("VPN, proxy, IP addresses and saved networks"),
-        keywords: "vpn wireguard openvpn kill switch proxy dns encrypted dns over tls quad9 cloudflare mullvad ip address ipv4 ipv6 static ip gateway subnet mask mac address hardware address random private metered advanced connections saved networks saved wifi wi-fi forget adapter" },
+        keywords: "vpn wireguard openvpn edit vpn change vpn vpn keys vpn server endpoint peer allowed ips kill switch proxy dns encrypted dns over tls quad9 cloudflare mullvad ip address ipv4 ipv6 static ip gateway subnet mask mac address hardware address random private metered advanced connections saved networks saved wifi wi-fi forget adapter" },
     // KDE's editor for what Wild OS has no page for: work Wi-Fi that
     // signs in with a username (802.1X), other kinds of VPN, bridges.
     // Search finds it.

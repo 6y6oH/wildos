@@ -1,5 +1,7 @@
 #pragma once
 
+#include "netshared.h"
+
 #include <QDateTime>
 #include <QHash>
 #include <QMap>
@@ -87,6 +89,16 @@ public:
     Q_INVOKABLE void addWireGuard(const QVariantMap &details);
     // A sentence saying what is wrong with typed WireGuard details, or "".
     Q_INVOKABLE QString checkWireGuard(const QVariantMap &details) const;
+    // What the form shows of a saved WireGuard or OpenVPN connection
+    // (VpnEdit::details), or {} for one of another make. Its keys and
+    // password are not in it: revealVpnSecrets asks for those, and
+    // vpnSecrets brings them.
+    Q_INVOKABLE QVariantMap vpnDetails(const QString &uuid) const;
+    Q_INVOKABLE void revealVpnSecrets(const QString &uuid);
+    // Saves the form over the connection, all of it or nothing. A secret
+    // left out of details stays the saved one.
+    Q_INVOKABLE void editVpn(const QString &uuid, const QVariantMap &details);
+    Q_INVOKABLE QString checkVpnEdit(const QVariantMap &details) const;
     Q_INVOKABLE void setKillSwitch(bool on);
     Q_INVOKABLE void setWifiNewAddress(bool on);
     Q_INVOKABLE void setSignInCheck(bool on);
@@ -128,6 +140,11 @@ Q_SIGNALS:
     void done(const QString &title, const QString &message);
     // An imported VPN that signs in with a username, which isn't set yet.
     void vpnUserNeeded(const QString &uuid, const QString &name);
+    // {privateKey, presharedKey} or {password}
+    void vpnSecrets(const QString &uuid, const QVariantMap &secrets);
+    void vpnEdited(const QString &uuid);
+    // The connection is as it was.
+    void vpnNotEdited(const QString &uuid, const QString &reason);
     void failed(const QString &title, const QString &reason);
 
 private Q_SLOTS:
@@ -138,6 +155,8 @@ private:
     using Finished = std::function<void(bool ok, const QString &output)>;
 
     void nmcli(const QStringList &args, const Finished &finished);
+    // The saved keys and passwords of a connection, asked of NetworkManager.
+    void vpnSecretsOf(const QString &path, const QString &setting, const std::function<void(bool ok, const NetShared::Profile &secrets)> &finished);
     void setBusy(const QString &busy);
     // Changes the current connection's profile, then puts the change to
     // work: reapplied in place where NetworkManager can, else by

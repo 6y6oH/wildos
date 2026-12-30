@@ -114,6 +114,7 @@ qt_add_qml_module(wildos-settings
         src/activityhistory.cpp src/activityhistory.h
         src/olderapps.cpp src/olderapps.h
         src/network.cpp src/network.h src/netshared.h
+        src/vpnedit.cpp src/vpnedit.h
         src/soundtheme.cpp src/soundtheme.h
         src/accessibility.cpp src/accessibility.h
         src/osklangs.cpp src/osklangs.h
@@ -222,6 +223,11 @@ if(WILDOS_SETTINGS_TESTS)
     target_include_directories(netshared-test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
     target_link_libraries(netshared-test PRIVATE Qt6::Core Qt6::DBus Qt6::Network Qt6::Test)
     add_test(NAME netshared COMMAND netshared-test)
+
+    qt_add_executable(vpnedit-test tests/vpnedit_test.cpp src/vpnedit.cpp)
+    target_include_directories(vpnedit-test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
+    target_link_libraries(vpnedit-test PRIVATE Qt6::Core Qt6::DBus Qt6::Network Qt6::Test)
+    add_test(NAME vpnedit COMMAND vpnedit-test)
 
     qt_add_executable(hotspotplan-test tests/hotspotplan_test.cpp src/networkd/hotspotplan.cpp)
     target_include_directories(hotspotplan-test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src/networkd)
