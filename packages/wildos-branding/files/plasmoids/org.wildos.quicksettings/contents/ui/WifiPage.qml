@@ -5,7 +5,6 @@ import QtQuick.Layouts
 import QtQuick.Templates as T
 import WildOS.UI as UI
 import org.kde.plasma.networkmanagement as PlasmaNM
-import org.kde.plasma.plasma5support as P5Support
 import org.wildos.shell as WildOS
 
 // Wi-Fi networks, with the cable ports above them, opened from the Wi-Fi
@@ -43,9 +42,8 @@ FocusScope {
         joiner.connectSource("nmcli device wifi connect " + quoted(hiddenName.text) + password + " hidden yes");
     }
 
-    P5Support.DataSource {
+    WildOS.CommandSource {
         id: joiner
-        engine: "executable"
         onNewData: (source, data) => {
             disconnectSource(source);
             page.joinBusy = false;

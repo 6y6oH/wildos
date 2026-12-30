@@ -7,7 +7,6 @@ import org.kde.plasma.core as PlasmaCore
 import org.kde.plasma.private.kicker as Kicker
 import org.kde.plasma.private.sessions as Sessions
 import org.kde.coreaddons as KCoreAddons
-import org.kde.plasma.plasma5support as P5Support
 import org.wildos.shell as WildOS
 import WildOS.UI as UI
 import "code/helpers.js" as Helpers
@@ -308,8 +307,7 @@ PlasmoidItem {
     readonly property bool hasWildSettings: appsRevision >= 0 && appRow("org.wildos.settings.desktop") >= 0
     readonly property bool hasStore: appsRevision >= 0 && (appRow("org.wildos.store.desktop") >= 0 || appRow("org.kde.discover.desktop") >= 0)
 
-    readonly property P5Support.DataSource executable: P5Support.DataSource {
-        engine: "executable"
+    readonly property WildOS.CommandSource executable: WildOS.CommandSource {
         onNewData: sourceName => disconnectSource(sourceName)
     }
 
@@ -320,8 +318,7 @@ PlasmoidItem {
     property bool updateWaiting: false
     readonly property string updatePower: "/usr/libexec/wildos/update-power"
 
-    readonly property P5Support.DataSource updateCheck: P5Support.DataSource {
-        engine: "executable"
+    readonly property WildOS.CommandSource updateCheck: WildOS.CommandSource {
         onNewData: (sourceName, data) => {
             if (data["exit code"] === 0) {
                 start.updateWaiting = String(data.stdout).trim() === "yes";

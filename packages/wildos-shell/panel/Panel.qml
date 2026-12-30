@@ -22,7 +22,6 @@ import Qt5Compat.GraphicalEffects
 import QtQuick.Templates as T
 import Qt.labs.folderlistmodel
 import org.kde.plasma.workspace.dbus as DBus
-import org.kde.plasma.plasma5support as P5Support
 import org.wildos.shell as WildOS
 import WildOS.UI as UI
 
@@ -267,9 +266,8 @@ Item {
             }
         }
     }
-    P5Support.DataSource {
+    WildOS.CommandSource {
         id: screensRunner
-        engine: "executable"
         onNewData: source => disconnectSource(source)
     }
 

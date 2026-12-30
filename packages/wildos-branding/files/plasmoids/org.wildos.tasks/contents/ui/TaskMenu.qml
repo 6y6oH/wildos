@@ -23,7 +23,6 @@ import QtQuick.Templates as T
 
 import org.kde.plasma.core as PlasmaCore
 import org.kde.plasma.plasmoid
-import org.kde.plasma.plasma5support as P5Support
 import org.kde.plasma.private.mpris as Mpris
 import org.wildos.shell as WildOS
 import WildOS.UI as UI
@@ -95,8 +94,7 @@ UI.Menu {
         destroy();
     }
 
-    readonly property P5Support.DataSource runner: P5Support.DataSource {
-        engine: "executable"
+    readonly property WildOS.CommandSource runner: WildOS.CommandSource {
         onNewData: source => disconnectSource(source)
     }
 

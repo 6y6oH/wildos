@@ -3,7 +3,6 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import org.kde.plasma.plasmoid
 import org.kde.plasma.core as PlasmaCore
-import org.kde.plasma.plasma5support as P5Support
 import org.wildos.shell as WildOS
 
 // The phone icon on the taskbar and its flyout (the Tray board): there only
@@ -23,9 +22,8 @@ PlasmoidItem {
         : link.battery >= 0 ? qsTr("%1, %2% battery").arg(link.name).arg(link.battery)
         : qsTr("%1, connected").arg(link.name)
 
-    P5Support.DataSource {
+    WildOS.CommandSource {
         id: shell
-        engine: "executable"
         onNewData: source => disconnectSource(source)
     }
 

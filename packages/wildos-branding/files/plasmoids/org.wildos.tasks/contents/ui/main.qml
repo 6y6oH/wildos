@@ -947,7 +947,7 @@ PlasmoidItem {
                     height: task.height,
                     source: task.lastIcon
                 });
-                copy.left.connect(() => copy.destroy());
+                copy.gone.connect(() => copy.destroy());
             }
         }
 
@@ -967,7 +967,8 @@ PlasmoidItem {
         Item {
             id: leaving
             property var source
-            signal left()
+            // Not "left": every Item has that already, as an anchor.
+            signal gone()
             // Only a picture: the button of the app's window is under it when
             // a pin makes way for that, and gets every click.
             enabled: false
@@ -983,7 +984,7 @@ PlasmoidItem {
                 NumberAnimation { target: leaving; property: "opacity"; to: 0; duration: UI.Style.motionFast; easing.type: UI.Style.easeExit }
                 onFinished: {
                     leaving.visible = false;
-                    leaving.left();
+                    leaving.gone();
                 }
             }
         }

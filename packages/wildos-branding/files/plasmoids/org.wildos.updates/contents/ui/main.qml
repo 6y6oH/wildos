@@ -3,7 +3,6 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import org.kde.plasma.plasmoid
 import org.kde.plasma.core as PlasmaCore
-import org.kde.plasma.plasma5support as P5Support
 import WildOS.UI as UI
 import org.wildos.shell as WildOS
 
@@ -194,9 +193,8 @@ PlasmoidItem {
         }
     }
 
-    P5Support.DataSource {
+    WildOS.CommandSource {
         id: checker
-        engine: "executable"
         readonly property string command: updates.libexec + "update-status"
         // Each read is its own source (a numbered comment): the engine hands
         // a source it already has its last output.
@@ -237,9 +235,8 @@ PlasmoidItem {
     property bool offered: false
     property bool offerChecked: false
 
-    P5Support.DataSource {
+    WildOS.CommandSource {
         id: offer
-        engine: "executable"
         onNewData: (source, data) => {
             disconnectSource(source);
             const out = String(data.stdout);
@@ -327,14 +324,10 @@ PlasmoidItem {
     // it) every few seconds.
     property string sharedStamp: ""
     readonly property bool packageKitUp: / (active|activating)\b/.test(sharedStamp)
-    // The numbers go round: a DataSource keeps every name it was ever given,
-    // and each new one costs more than the last, so counting up for ever made
-    // the taskbar slower the longer somebody stayed signed in.
     property int stampCount: 0
 
-    P5Support.DataSource {
+    WildOS.CommandSource {
         id: stamp
-        engine: "executable"
         onNewData: (source, data) => {
             disconnectSource(source);
             const next = String(data.stdout).trim();
@@ -361,9 +354,8 @@ PlasmoidItem {
     }
 
     // One-off commands; a check answers with the status once it is done.
-    P5Support.DataSource {
+    WildOS.CommandSource {
         id: shell
-        engine: "executable"
         onNewData: (source, data) => {
             disconnectSource(source);
             if (source.indexOf("update-status check") >= 0) {

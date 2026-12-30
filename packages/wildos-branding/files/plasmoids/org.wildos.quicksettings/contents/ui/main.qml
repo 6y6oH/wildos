@@ -3,7 +3,6 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import org.kde.plasma.plasmoid
 import org.kde.plasma.core as PlasmaCore
-import org.kde.plasma.plasma5support as P5Support
 import WildOS.UI as UI
 import org.wildos.shell as WildOS
 
@@ -188,9 +187,8 @@ PlasmoidItem {
     }
 
     // Short-lived shell commands: night light settings and starting Settings.
-    P5Support.DataSource {
+    WildOS.CommandSource {
         id: shell
-        engine: "executable"
         onNewData: source => disconnectSource(source)
     }
 

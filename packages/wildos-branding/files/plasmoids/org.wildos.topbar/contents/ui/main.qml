@@ -3,7 +3,6 @@ import QtQuick.Layouts
 import QtQuick.Templates as T
 import org.kde.plasma.plasmoid
 import org.kde.plasma.core as PlasmaCore
-import org.kde.plasma.plasma5support as P5Support
 import org.kde.taskmanager as TaskManager
 import org.wildos.shell as WildOS
 import WildOS.UI as UI
@@ -185,9 +184,8 @@ PlasmoidItem {
 
     // What the items do (the host in the brief's item contract)
 
-    P5Support.DataSource {
+    WildOS.CommandSource {
         id: shell
-        engine: "executable"
         onNewData: source => disconnectSource(source)
     }
 

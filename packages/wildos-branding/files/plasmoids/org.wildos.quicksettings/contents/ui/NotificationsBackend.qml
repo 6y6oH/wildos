@@ -1,6 +1,6 @@
 import QtQuick
 import org.kde.notificationmanager as NotificationManager
-import org.kde.plasma.plasma5support as P5Support
+import org.wildos.shell as WildOS
 
 // Do not disturb is the notification server's inhibition setting. The clock
 // flyout and Plasma read the same setting, so all of them agree.
@@ -39,9 +39,8 @@ Item {
     // disturb off early is not undone a minute later.
     property real quietApplied: 0
 
-    P5Support.DataSource {
+    WildOS.CommandSource {
         id: quietHours
-        engine: "executable"
         onNewData: (source, data) => {
             disconnectSource(source);
             const lines = String(data.stdout).split("

@@ -1,3 +1,10 @@
+wildos-branding (0.1.363) trixie; urgency=medium
+
+  * The taskbar no longer uses more memory the longer you stay signed in.
+  * The picture of an icon leaving the taskbar goes once it has faded.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 30 Dec 2026 19:00:00 +0000
+
 wildos-branding (0.1.362) trixie; urgency=medium
 
   * The Messages icon.

@@ -4,7 +4,6 @@ import QtQuick
 import QtQuick.Window
 import org.kde.plasma.plasmoid
 import org.kde.plasma.core as PlasmaCore
-import org.kde.plasma.plasma5support as P5Support
 import org.wildos.shell as WildOS
 
 // Arranged windows on the taskbar (ArrangeWindows.dc, board 1): left of
@@ -40,9 +39,8 @@ PlasmoidItem {
         expanded = false;
     }
 
-    P5Support.DataSource {
+    WildOS.CommandSource {
         id: shell
-        engine: "executable"
         onNewData: source => disconnectSource(source)
     }
 

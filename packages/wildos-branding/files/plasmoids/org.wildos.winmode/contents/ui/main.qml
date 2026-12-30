@@ -6,7 +6,6 @@ import org.kde.plasma.plasmoid
 import WildOS.UI as UI
 import org.wildos.shell as WildOS
 import org.kde.plasma.core as PlasmaCore
-import org.kde.plasma.plasma5support as P5Support
 import org.kde.plasma.workspace.dbus as DBus
 
 // Windows mode's status at the left end of the taskbar, where Windows 11
@@ -308,9 +307,8 @@ PlasmoidItem {
             : qsTr("Windows mode couldn't pause Windows, so it's still using memory. Restarting the PC puts it right.");
     }
 
-    P5Support.DataSource {
+    WildOS.CommandSource {
         id: reader
-        engine: "executable"
         // Each read is its own source (a numbered comment): the engine hands
         // a source it already has its last output instead of running it.
         property string current: ""
@@ -479,9 +477,8 @@ PlasmoidItem {
         onTriggered: winmode.checkProgressRequests()
     }
 
-    P5Support.DataSource {
+    WildOS.CommandSource {
         id: shell
-        engine: "executable"
         onNewData: (source, data) => {
             disconnectSource(source);
             winmode.commandFinished(source, String(data.stdout).trim());

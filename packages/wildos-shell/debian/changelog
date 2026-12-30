@@ -1,3 +1,10 @@
+wildos-shell (0.1.149) trixie; urgency=medium
+
+  * CommandSource runs commands for the taskbar without keeping every one it
+    has ever run, as Plasma's DataSource does.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 30 Dec 2026 19:00:00 +0000
+
 wildos-shell (0.1.148) trixie; urgency=medium
 
   * An app can turn a panel it draws itself into its window and back without

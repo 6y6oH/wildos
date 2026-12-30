@@ -3,7 +3,6 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import org.kde.plasma.plasmoid
 import org.kde.plasma.core as PlasmaCore
-import org.kde.plasma.plasma5support as P5Support
 import org.wildos.shell as WildOS
 
 // Windows 11's input indicator, left of Wi-Fi, sound and battery: the
@@ -30,9 +29,8 @@ PlasmoidItem {
         expanded = false;
     }
 
-    P5Support.DataSource {
+    WildOS.CommandSource {
         id: shell
-        engine: "executable"
         onNewData: source => disconnectSource(source)
     }
 

@@ -1,7 +1,7 @@
 import QtQuick
 import org.kde.plasma.private.volume
-import org.kde.plasma.plasma5support as P5Support
 import WildOS.UI as UI
+import org.wildos.shell as WildOS
 
 // Output volume through plasma-pa, on whichever device Plasma treats as the
 // preferred output, exactly as the stock volume applet does.
@@ -34,8 +34,7 @@ QtObject {
     // is back. plasma-pa does nothing when asked to make the current output
     // the default, so picking it again would not keep it (#355); wpctl
     // records it as the one picked.
-    readonly property P5Support.DataSource pinner: P5Support.DataSource {
-        engine: "executable"
+    readonly property WildOS.CommandSource pinner: WildOS.CommandSource {
         onNewData: source => disconnectSource(source)
     }
 
@@ -46,8 +45,7 @@ QtObject {
         }
     }
 
-    readonly property P5Support.DataSource globalMuteCheck: P5Support.DataSource {
-        engine: "executable"
+    readonly property WildOS.CommandSource globalMuteCheck: WildOS.CommandSource {
         onNewData: (source, data) => {
             disconnectSource(source);
             if (String(data.stdout).trim() === "true") {

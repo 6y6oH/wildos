@@ -3,7 +3,6 @@ import QtQuick.Layouts
 import QtQuick.Templates as T
 import org.kde.plasma.plasmoid
 import org.kde.plasma.core as PlasmaCore
-import org.kde.plasma.plasma5support as P5Support
 import org.kde.kirigami as Kirigami
 import WildOS.UI as UI
 import org.wildos.shell as WildOS
@@ -46,9 +45,8 @@ PlasmoidItem {
         WildOS.AppLauncher.start(root, "org.wildos.settings", ["wildos-settings", "--page", "multitasking"]);
     }
 
-    P5Support.DataSource {
+    WildOS.CommandSource {
         id: runner
-        engine: "executable"
         onNewData: source => disconnectSource(source)
     }
 

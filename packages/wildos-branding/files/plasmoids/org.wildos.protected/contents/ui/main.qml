@@ -3,7 +3,6 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import org.kde.plasma.plasmoid
 import org.kde.plasma.core as PlasmaCore
-import org.kde.plasma.plasma5support as P5Support
 import WildOS.UI as UI
 import org.wildos.shell as WildOS
 
@@ -179,9 +178,8 @@ PlasmoidItem {
         return qsTr("Checked at %1").arg(Qt.locale(UI.RegionFormat.time).toString(new Date(lastChecked), UI.TimeFormat.shortFormat));
     }
 
-    P5Support.DataSource {
+    WildOS.CommandSource {
         id: checker
-        engine: "executable"
         readonly property string command: security.libexec + "security-status"
         // Each refresh is its own source (a numbered comment), as with run():
         // the engine hands a source it already has its last output, so the
@@ -224,7 +222,6 @@ PlasmoidItem {
 
     function refreshStatus(): void {
         checker.disconnectSource(checker.current);
-        // Round and round, as a DataSource never forgets a name.
         checkCount = (checkCount + 1) % 20;
         checker.current = checker.command + " #" + checkCount;
         checker.connectSource(checker.current);
@@ -247,9 +244,8 @@ PlasmoidItem {
     // The list once at start and after every change; "watch" sits waiting for
     // udev to report a USB device, so a blocked one shows up within a second
     // or two without polling.
-    P5Support.DataSource {
+    WildOS.CommandSource {
         id: usb
-        engine: "executable"
         readonly property string listCommand: security.libexec + "usb-devices list"
         // Told which blocked ports are known, so a device blocked while no
         // watch was running is reported at once.
@@ -319,9 +315,8 @@ PlasmoidItem {
 
     // One-off commands. Their answers (a notification button, the result of
     // allowing a device) come back here by the command that was run.
-    P5Support.DataSource {
+    WildOS.CommandSource {
         id: shell
-        engine: "executable"
         onNewData: (source, data) => {
             disconnectSource(source);
             security.commandFinished(source, String(data.stdout).trim());

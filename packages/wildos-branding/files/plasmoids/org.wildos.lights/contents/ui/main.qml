@@ -3,7 +3,6 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import org.kde.plasma.plasmoid
 import org.kde.plasma.core as PlasmaCore
-import org.kde.plasma.plasma5support as P5Support
 import WildOS.UI as UI
 import org.wildos.shell as WildOS
 
@@ -99,9 +98,8 @@ PlasmoidItem {
 
     // camera-mic wait answers as soon as the state is newer than the
     // version it is given, so the light comes on as the app starts.
-    P5Support.DataSource {
+    WildOS.CommandSource {
         id: watcher
-        engine: "executable"
         property string version: "0"
         // Each wait is its own source (a numbered comment): the engine hands
         // a source it already has its last output.
@@ -139,9 +137,8 @@ PlasmoidItem {
         }
     }
 
-    P5Support.DataSource {
+    WildOS.CommandSource {
         id: shell
-        engine: "executable"
         onNewData: (source, data) => {
             disconnectSource(source);
             if (source.indexOf("camera-mic-block") >= 0) {

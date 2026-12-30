@@ -94,3 +94,9 @@ add_executable(scrollmatchtest scrollmatchtest.cpp ../scrollmatch/toolkit.cpp ..
 set_target_properties(scrollmatchtest PROPERTIES AUTOMOC ON)
 target_link_libraries(scrollmatchtest PRIVATE Qt6::Core Qt6::Test)
 add_test(NAME scrollmatch COMMAND scrollmatchtest)
+
+add_executable(commandsourcetest commandsourcetest.cpp ../src/commandsource.cpp ../src/commandsource.h)
+set_target_properties(commandsourcetest PROPERTIES AUTOMOC ON)
+target_include_directories(commandsourcetest PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/../src)
+target_link_libraries(commandsourcetest PRIVATE Qt6::Core Qt6::Qml Qt6::Test)
+add_test(NAME commandsource COMMAND commandsourcetest)

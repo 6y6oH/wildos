@@ -1,5 +1,5 @@
 import QtQuick
-import org.kde.plasma.plasma5support as P5Support
+import org.wildos.shell as WildOS
 
 // The accessibility switches Windows puts behind its quick settings tile,
 // as far as Wild OS has them, all KWin effects:
@@ -27,9 +27,8 @@ Item {
     readonly property string effects: "qdbus6 org.kde.KWin /Effects org.kde.kwin.Effects"
     readonly property string shortcut: "qdbus6 org.kde.kglobalaccel /component/kwin org.kde.kglobalaccel.Component.invokeShortcut "
 
-    P5Support.DataSource {
+    WildOS.CommandSource {
         id: shell
-        engine: "executable"
         onNewData: (source, data) => {
             disconnectSource(source);
             if (source.indexOf("isEffectLoaded colorblindnesscorrection") >= 0) {

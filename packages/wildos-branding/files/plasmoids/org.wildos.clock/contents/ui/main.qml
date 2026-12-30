@@ -77,9 +77,8 @@ PlasmoidItem {
         settings.save();
     }
 
-    P5Support.DataSource {
+    WildOS.CommandSource {
         id: shell
-        engine: "executable"
         onNewData: source => disconnectSource(source)
     }
 
