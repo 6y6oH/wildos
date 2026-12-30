@@ -321,7 +321,7 @@ ActiveTextColor={text}
 InactiveTextColor={text_inactive}
 TitleAlignment=Left
 TitleVerticalAlignment=Center
-Animation=150
+Animation=0
 
 [Layout]
 BorderLeft=1

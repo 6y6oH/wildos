@@ -1,3 +1,10 @@
+wildos-branding (0.1.357) trixie; urgency=medium
+
+  * Title bars change at once instead of fading, which cuts the stutter when
+    switching desktops with a large window open (#753).
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 30 Dec 2026 10:20:00 +0000
+
 wildos-branding (0.1.356) trixie; urgency=medium
 
   * The time on the taskbar and the top bar no longer steps sideways as its
