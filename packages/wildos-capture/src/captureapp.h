@@ -174,7 +174,7 @@ private:
     void clearPick();
     void after(std::function<void()> action);
     void finish(const QImage &image);
-    void notifyCaptured(const QImage &image, const QString &path, bool saved, const QString &event);
+    void notifyCaptured(const QImage &image, const QString &path, bool saved);
     void loadInstantEffect();
     void recordingFinished(const QString &path);
     void notifyFailure(const QString &title, const QString &text);

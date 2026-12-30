@@ -51,12 +51,6 @@ Name=Screenshot taken
 Comment=A screenshot was copied and saved
 Action=Popup
 
-[Event/copied]
-Name=Screenshot taken
-Comment=A screenshot was copied and saved
-Action=Sound|Popup
-Sound=screen-capture
-
 [Event/recorded]
 Name=Screen recording saved
 Comment=A screen recording finished and was saved
