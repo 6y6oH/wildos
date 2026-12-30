@@ -256,6 +256,8 @@ Item {
                 y: 14
                 width: answerWindow.width - 32
                 toast: true
+                cardMarginX: x
+                cardMarginY: y
                 clickable: false
                 cardHovered: answerHover.hovered
                 notification: toasts.answered
@@ -450,6 +452,8 @@ Item {
                     y: 14
                     width: toast.width - 32
                     toast: true
+                    cardMarginX: x
+                    cardMarginY: y
                     cardHovered: hover.hovered
                     notification: toast.model
                     onDefaultActionInvoked: toasts.clock.invokeDefault(popups, popups.index(toast.index, 0), !!toast.model.resident)

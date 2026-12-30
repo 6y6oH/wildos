@@ -11,12 +11,17 @@ Item {
     property real radius: 8
     property real fillWidth: width
     property real fillHeight: height
+    // The pointer counts anywhere on the fill, also where it reaches past the
+    // button's own edges.
+    property bool wholeFill: false
     property color baseColor: "transparent"
     property color hoverColor: UI.Style.surfaceHover
     property color pressedColor: UI.Style.surfacePressed
     readonly property bool current: Nav.current === button
     property bool clickable: true
     property alias hovered: mouse.containsMouse
+    // Lit as pointed at. What sits on a card takes the pointer from it.
+    property bool lit: hovered
     property alias pressed: mouse.pressed
     property string accessibleName
     readonly property bool showFocus: current && Nav.keyboard
@@ -41,7 +46,7 @@ Item {
         height: button.fillHeight
         radius: button.radius
         color: button.pressed ? button.pressedColor
-             : button.hovered && button.clickable ? button.hoverColor
+             : button.lit && button.clickable ? button.hoverColor
              : button.baseColor
         Behavior on color {
             ColorAnimation { duration: UI.Style.hoverDuration }
@@ -55,7 +60,9 @@ Item {
 
     MouseArea {
         id: mouse
-        anchors.fill: parent
+        anchors.centerIn: parent
+        width: button.wholeFill ? button.fillWidth : button.width
+        height: button.wholeFill ? button.fillHeight : button.height
         hoverEnabled: true
         onClicked: button.activate()
     }

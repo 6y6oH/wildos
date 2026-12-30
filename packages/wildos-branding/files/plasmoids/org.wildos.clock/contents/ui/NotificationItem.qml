@@ -186,7 +186,14 @@ CardButton {
     }
 
     implicitHeight: (runningJob ? jobProgress.implicitHeight : content.implicitHeight) + (toast ? 0 : 28)
-    radius: Metrics.itemRadius
+    // In a pop-up the highlight fills the whole card, up to its border.
+    property real cardMarginX: 0
+    property real cardMarginY: 0
+    fillWidth: width + Math.max(0, cardMarginX - 1) * 2
+    fillHeight: height + Math.max(0, cardMarginY - 1) * 2
+    wholeFill: toast
+    lit: hovered || (toast && cardHovered)
+    radius: toast ? UI.Style.radius2xl - 1 : Metrics.itemRadius
     // Without an action of its own, a click opens the app that sent it.
     readonly property bool opensSomething: hasDefault || String(n?.desktopEntry || "").length > 0
     clickable: opensSomething && !runningJob

@@ -1,3 +1,10 @@
+wildos-branding (0.1.365) trixie; urgency=medium
+
+  * Pointing at a notification pop-up lights up the whole card, not a box
+    inside it, and the whole card opens the app.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 30 Dec 2026 22:10:00 +0000
+
 wildos-branding (0.1.364) trixie; urgency=medium
 
   * The picture of an icon leaving the taskbar also goes with animations off.
