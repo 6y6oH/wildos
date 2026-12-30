@@ -113,6 +113,24 @@ FocusScope {
     readonly property int dimTime: UI.Style.motionNormal
     readonly property int plateFadeTime: UI.Style.motionNormal
 
+    // While Start opens it is given its size, and the tiles go straight to
+    // their places. Travelling there would show them fanning out from the left
+    // edge as the menu rises.
+    property bool settled: false
+    Timer {
+        interval: 500
+        running: scene.home.launcher.expanded
+        onTriggered: scene.settled = true
+    }
+    Connections {
+        target: scene.home.launcher
+        function onExpandedChanged(): void {
+            if (!scene.home.launcher.expanded) {
+                scene.settled = false;
+            }
+        }
+    }
+
     // The tiles as shown: the pins in order, a folder in place of its apps.
     // While a drag is under way this is the scene's own copy, saved to the
     // pins only when the app is let go.
@@ -774,19 +792,19 @@ FocusScope {
             }
 
             Behavior on x {
-                enabled: plate.moving && !plate.held
+                enabled: scene.settled && plate.moving && !plate.held
                 NumberAnimation { duration: scene.panelTime; easing: UI.Style.easeOut }
             }
             Behavior on y {
-                enabled: plate.moving && !plate.held
+                enabled: scene.settled && plate.moving && !plate.held
                 NumberAnimation { duration: scene.panelTime; easing: UI.Style.easeOut }
             }
             Behavior on width {
-                enabled: plate.moving
+                enabled: scene.settled && plate.moving
                 NumberAnimation { duration: plate.held ? UI.Style.motionNormal : scene.panelTime; easing: UI.Style.easeOut }
             }
             Behavior on height {
-                enabled: plate.moving
+                enabled: scene.settled && plate.moving
                 NumberAnimation { duration: plate.held ? UI.Style.motionNormal : scene.panelTime; easing: UI.Style.easeOut }
             }
             Behavior on opacity {
@@ -909,11 +927,11 @@ FocusScope {
             Component.onCompleted: placed = true
 
             Behavior on x {
-                enabled: node.placed && !node.held
+                enabled: scene.settled && node.placed && !node.held
                 NumberAnimation { duration: scene.moveTime; easing: UI.Style.easeOut }
             }
             Behavior on y {
-                enabled: node.placed && !node.held
+                enabled: scene.settled && node.placed && !node.held
                 NumberAnimation { duration: scene.moveTime; easing: UI.Style.easeOut }
             }
 

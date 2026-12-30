@@ -16,6 +16,8 @@ FocusScope {
     required property var launcher
 
     property string view: "home"
+    // Set while Start opens straight onto All apps, which then does not slide.
+    property bool opening: false
     readonly property bool searching: launcher.query.length > 0
 
     KSvg.FrameSvgItem {
@@ -264,7 +266,9 @@ FocusScope {
         }
         if (launcher.openAtAllApps) {
             launcher.openAtAllApps = false;
+            opening = true;
             showAllApps();
+            opening = false;
         }
     }
 
@@ -597,12 +601,8 @@ FocusScope {
             anchors.right: parent.right
             height: implicitHeight
             visible: !menu.searching && menu.view === "home"
-            // Coming back to the start page it slides in from the left, the
-            // way All apps slid in from the right.
-            transform: UI.Reveal {
-                item: home
-                dx: -UI.Style.travelMedium
-            }
+            // No arrival of its own: the menu rising from the taskbar is the
+            // only movement wanted on this page.
             launcher: menu.launcher
             extraColumns: menu.shownColumns
             extraRows: menu.shownRows
@@ -624,6 +624,7 @@ FocusScope {
             visible: !menu.searching && menu.view === "apps"
             transform: UI.Reveal {
                 item: allApps
+                enabled: !menu.opening
                 dx: UI.Style.travelMedium
             }
             launcher: menu.launcher
