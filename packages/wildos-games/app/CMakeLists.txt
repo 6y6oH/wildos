@@ -8,6 +8,7 @@ add_library(games_interface STATIC
   "${CMAKE_CURRENT_LIST_DIR}/src/gameshelves.cpp" "${CMAKE_CURRENT_LIST_DIR}/src/gameshelves.h"
   "${CMAKE_CURRENT_LIST_DIR}/src/logoart.cpp" "${CMAKE_CURRENT_LIST_DIR}/src/logoart.h"
   "${CMAKE_CURRENT_LIST_DIR}/src/openingplan.cpp" "${CMAKE_CURRENT_LIST_DIR}/src/openingplan.h"
+  "${CMAKE_CURRENT_LIST_DIR}/src/launcherquiet.cpp" "${CMAKE_CURRENT_LIST_DIR}/src/launcherquiet.h"
   "${CMAKE_CURRENT_LIST_DIR}/src/steamwatch.cpp" "${CMAKE_CURRENT_LIST_DIR}/src/steamwatch.h"
   "${CMAKE_CURRENT_LIST_DIR}/src/storetext.cpp" "${CMAKE_CURRENT_LIST_DIR}/src/storetext.h"
 )

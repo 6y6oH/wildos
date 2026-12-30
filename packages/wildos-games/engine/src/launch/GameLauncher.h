@@ -212,6 +212,8 @@ signals:
   // launch started is still running. `game` carries its source, appId and path, and
   // logPath when its output was kept.
   void gameClosedEarly(const QVariantMap& game);
+  // Just before Steam or Battle.net is asked to start a game.
+  void launcherStarting(const QString& source, const QString& id);
 
 private:
   friend class CoreTests;

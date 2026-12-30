@@ -72,6 +72,7 @@
 #include "artcolour.h"
 #include "logoart.h"
 #include "openingplan.h"
+#include "launcherquiet.h"
 #include "gameshelves.h"
 #include "storetext.h"
 #include "sources/steam/SteamScanner.h"
@@ -1505,6 +1506,10 @@ int runOmakade(int argc, char* argv[], AppHarness* harness) {
   if (!isolatedTest)
     QObject::connect(&launcher, &GameLauncher::trackedGamesChanged, &gameWindowTagger,
                      &GameWindowTagger::gamesChanged);
+  LauncherQuiet launcherQuiet;
+  if (!isolatedTest)
+    QObject::connect(&launcher, &GameLauncher::launcherStarting, &launcherQuiet,
+                     &LauncherQuiet::begin);
   // Not when Games starts unseen, or only to start one game: that would play over the game.
   const bool openingWanted = !gameModeRequest && playKey.isEmpty() && !isolatedTest;
   OpeningPlan openingPlan(

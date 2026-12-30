@@ -8,6 +8,7 @@
 #include "sources/steam/SteamLicences.h"
 #include "logoart.h"
 #include "openingplan.h"
+#include "launcherquiet.h"
 #include "steamwatch.h"
 #include "storetext.h"
 
@@ -91,6 +92,36 @@ private:
     }
 
 private Q_SLOTS:
+  void steamComesBackOnlyForAnAnswer() {
+    using Step = LauncherQuiet::Step;
+    // Written with single quotes here, which are double in the log.
+    const auto step = [](QByteArray text) {
+      text.replace('\'', '"');
+      return LauncherQuiet::stepOf(QStringLiteral("[2026-12-26 01:03:27] ") + QString::fromUtf8(text),
+                                QStringLiteral("570"));
+    };
+    const auto action = [&](const QByteArray& text) {
+      return step("GameAction [AppID 570, ActionID 1] : LaunchApp " + text);
+    };
+    QCOMPARE(step("ExecuteSteamURL: 'steam://rungameid/570'"), Step::Working);
+    QCOMPARE(action("changed task to ProcessingShaderCache with ''"), Step::Working);
+    QCOMPARE(action("waiting for user response to ProcessingShaderCache ''"), Step::Working);
+    QCOMPARE(action("waiting for user response to CreatingProcess ''"), Step::Working);
+    QCOMPARE(action("waiting for user response to ShowInterstitials ''"), Step::Passing);
+    QCOMPARE(action("continues with user response 'ShowInterstitials'"), Step::Working);
+    QCOMPARE(action("waiting for user response to SynchronizingCloud 'syncfailed'"),
+             Step::NeedsAnswer);
+    QCOMPARE(action("waiting for user response to ShowEula ''"), Step::NeedsAnswer);
+    QCOMPARE(action("waiting for user response to ShowCDKey ''"), Step::NeedsAnswer);
+    QCOMPARE(action("changed task to Failed with ''"), Step::Failed);
+    QCOMPARE(action("failed with AppError_11 with '/games/one'"), Step::Failed);
+    QCOMPARE(action("changed task to Completed with ''"), Step::Started);
+    // Another game's, and one whose number only starts the same.
+    QCOMPARE(step("GameAction [AppID 5700, ActionID 1] : LaunchApp changed task to Failed with"),
+             Step::Unknown);
+    QCOMPARE(step("ExecuteSteamURL: 'steam://rungameid/5700'"), Step::Unknown);
+  }
+
     void theWholeOpeningPlaysOncePerSignIn()
     {
         QTemporaryDir folder;

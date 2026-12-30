@@ -1406,6 +1406,7 @@ bool GameLauncher::launch(const QString& source, const QString& id, bool flatpak
       setError(QStringLiteral("This game has an invalid Steam App ID."));
       return false;
     }
+    emit launcherStarting(QStringLiteral("Steam"), id);
     if (!SteamLauncher::openUrl(url, true)) {
       setError(QStringLiteral("Steam could not open the game. Check that Steam is installed."));
       return false;
@@ -2432,6 +2433,7 @@ bool GameLauncher::launchBattleNet(const QString& id, const QString& prefix, con
                          QFileInfo(prefix + QStringLiteral("/..")).absoluteFilePath());
     }
   }
+  if (!manageOnly) emit launcherStarting(QStringLiteral("Battle.net"), id);
   if (!startCommand(command, !manageOnly, QFileInfo(exe).absolutePath(), environment)) {
     setError(QStringLiteral("Battle.net could not be started. Open Battle.net and try again."));
     return false;
