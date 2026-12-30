@@ -1,3 +1,10 @@
+wildos-taskmanager (0.1.25) trixie; urgency=medium
+
+  * Takes the keyboard when it opens from the power screen, so Alt+F4 closes
+    it (#801).
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 30 Dec 2026 22:55:20 +0000
+
 wildos-taskmanager (0.1.24) trixie; urgency=medium
 
   * The app has a new icon, one solid object that reads clearly on the

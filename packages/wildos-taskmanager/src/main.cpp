@@ -160,6 +160,19 @@ int main(int argc, char *argv[])
     }, Qt::QueuedConnection);
     engine.loadFromModule("WildOS.TaskManager", "Main");
 
+    // Started from the power screen or Ctrl+Alt+Del it can open without the
+    // keyboard, and Alt+F4 then asked to shut down instead of closing it
+    // (#801).
+    if (KWindowSystem::isPlatformWayland()) {
+        QTimer::singleShot(600, &engine, [&engine] {
+            const auto roots = engine.rootObjects();
+            auto window = roots.isEmpty() ? nullptr : qobject_cast<QQuickWindow *>(roots.constFirst());
+            if (window && window->isVisible() && !window->isActive()) {
+                bringForward();
+            }
+        });
+    }
+
     if (bus.isConnected()) {
         bus.registerObject(objectPath, new Remote(&engine), QDBusConnection::ExportScriptableSlots);
         bus.registerService(serviceName);
