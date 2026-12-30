@@ -1178,6 +1178,14 @@
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>Ihr Konto hat kein Kennwort. Dies schützt daher nur die Konten anderer Personen.</translation>
         </message>
+        <message>
+            <source>Restart at the first fault in the system</source>
+            <translation>Beim ersten Fehler im System neu starten</translation>
+        </message>
+        <message>
+            <source>Makes some attacks harder. Unsaved work is lost, and a faulty driver can set it off.</source>
+            <translation>Erschwert manche Angriffe. Nicht gespeicherte Arbeit geht verloren, und ein fehlerhafter Treiber kann den Neustart auslösen.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -3756,6 +3764,21 @@
         <message>
             <source>All your games from every launcher in one place. Get it from the Store</source>
             <translation>Alle Ihre Spiele aus jedem Launcher an einem Ort. Jetzt im Store holen</translation>
+        </message>
+    </context>
+    <context>
+        <name>ChargeLimit</name>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>Es wurde nichts geändert, da das Kennwort nicht eingegeben wurde.</translation>
+        </message>
+        <message>
+            <source>This laptop doesn't take a limit of %1%, so nothing was changed.</source>
+            <translation>Dieser Laptop unterstützt kein Limit von %1 %, daher wurde nichts geändert.</translation>
+        </message>
+        <message>
+            <source>The setting could not be changed.</source>
+            <translation>Die Einstellung konnte nicht geändert werden.</translation>
         </message>
     </context>
     <context>
@@ -12897,6 +12920,54 @@
             <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a network, and sends nothing about you.</source>
             <translation>Für WLAN in Hotels und Cafés. Fragt bei jeder Verbindung mit einem Netzwerk bei wildos.io nach und sendet nichts über Sie.</translation>
         </message>
+        <message>
+            <source>Connection details</source>
+            <translation>Verbindungsdetails</translation>
+        </message>
+        <message>
+            <source>Server, keys, addresses and DNS</source>
+            <translation>Server, Schlüssel, Adressen und DNS</translation>
+        </message>
+        <message>
+            <source>Server and DNS</source>
+            <translation>Server und DNS</translation>
+        </message>
+        <message>
+            <source>This VPN has more than one server. The first is shown, and the others stay as they are.</source>
+            <translation>Dieses VPN hat mehr als einen Server. Der erste wird angezeigt, die anderen bleiben unverändert.</translation>
+        </message>
+        <message>
+            <source>Everything else from the provider's file stays as it is.</source>
+            <translation>Alles andere aus der Datei des Anbieters bleibt unverändert.</translation>
+        </message>
+        <message>
+            <source>Allowed addresses</source>
+            <translation>Zulässige Adressen</translation>
+        </message>
+        <message>
+            <source>Saved. Leave this empty to keep it</source>
+            <translation>Gespeichert. Leer lassen, um ihn beizubehalten</translation>
+        </message>
+        <message>
+            <source>Preshared key, if your provider gave one</source>
+            <translation>Vorinstallierter Schlüssel, falls Ihr Anbieter einen vergeben hat</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Kennwort</translation>
+        </message>
+        <message>
+            <source>Leave this empty to keep the saved one</source>
+            <translation>Leer lassen, um den gespeicherten Wert beizubehalten</translation>
+        </message>
+        <message>
+            <source>Show the saved password</source>
+            <translation>Gespeichertes Kennwort anzeigen</translation>
+        </message>
+        <message>
+            <source>Show the saved keys</source>
+            <translation>Gespeicherte Schlüssel anzeigen</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -13170,6 +13241,46 @@
         <message>
             <source>The sign-in page choice was not changed</source>
             <translation>Die Auswahl für Anmeldeseiten wurde nicht geändert</translation>
+        </message>
+        <message>
+            <source>Type the server with its port, such as vpn.example.com:1194.</source>
+            <translation>Geben Sie den Server mit Port ein, z. B. vpn.example.com:1194.</translation>
+        </message>
+        <message>
+            <source>The preshared key is 44 characters ending in =.</source>
+            <translation>Der vorinstallierte Schlüssel hat 44 Zeichen und endet auf =.</translation>
+        </message>
+        <message>
+            <source>Type which addresses go through the VPN. 0.0.0.0/0, ::/0 is all of them.</source>
+            <translation>Geben Sie ein, welche Adressen über das VPN laufen. 0.0.0.0/0, ::/0 steht für alle.</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv6 address on the VPN as well.</source>
+            <translation>Der DNS-Server %1 benötigt im VPN auch eine IPv6-Adresse.</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv4 address on the VPN as well.</source>
+            <translation>Der DNS-Server %1 benötigt im VPN auch eine IPv4-Adresse.</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not hand over what is saved.</source>
+            <translation>NetworkManager hat die gespeicherten Daten nicht herausgegeben.</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not accept this, so the VPN is saved as it was.</source>
+            <translation>NetworkManager hat die Änderung nicht angenommen, daher bleibt das VPN wie bisher gespeichert.</translation>
+        </message>
+        <message>
+            <source>%1 changed</source>
+            <translation>%1 geändert</translation>
+        </message>
+        <message>
+            <source>Turn it off and on again to use the new details.</source>
+            <translation>Schalten Sie es aus und wieder ein, um die neuen Details zu verwenden.</translation>
+        </message>
+        <message>
+            <source>The new details are used the next time it connects.</source>
+            <translation>Die neuen Details werden bei der nächsten Verbindung verwendet.</translation>
         </message>
     </context>
     <context>
@@ -14832,6 +14943,18 @@
             <source>Along the bottom of the screen like Windows, or upright on the left or right</source>
             <translation>Am unteren Bildschirmrand wie unter Windows oder senkrecht links oder rechts</translation>
         </message>
+        <message>
+            <source>Custom</source>
+            <translation>Benutzerdefiniert</translation>
+        </message>
+        <message>
+            <source>Taskbar, Start and top bar</source>
+            <translation>Taskleiste, Start und obere Leiste</translation>
+        </message>
+        <message>
+            <source>App windows</source>
+            <translation>App-Fenster</translation>
+        </message>
     </context>
     <context>
         <name>PhoneLink</name>
@@ -15497,6 +15620,22 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>Unter diesem Ladestand wechselt der Energiemodus zu Beste Akkulaufzeit, bis Sie den PC anschließen.</translation>
+        </message>
+        <message>
+            <source>Charge limit</source>
+            <translation>Ladelimit</translation>
+        </message>
+        <message>
+            <source>The battery stops charging at %1%. Turn this off before a day away from a socket.</source>
+            <translation>Der Akku lädt nur bis %1 %. Schalten Sie dies vor einem Tag ohne Steckdose aus.</translation>
+        </message>
+        <message>
+            <source>A battery lasts more years when it isn't kept full. Useful for a laptop that is mostly plugged in.</source>
+            <translation>Ein Akku hält mehr Jahre, wenn er nicht ständig voll geladen ist. Nützlich für einen Laptop, der meist am Netz hängt.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Aus</translation>
         </message>
     </context>
     <context>
@@ -23798,6 +23937,22 @@
             <source>Scrolling speed</source>
             <translation>Scrollgeschwindigkeit</translation>
         </message>
+        <message>
+            <source>Press to right-click</source>
+            <translation>Drücken für Rechtsklick</translation>
+        </message>
+        <message>
+            <source>Tapping with two fingers right-clicks with either choice</source>
+            <translation>Tippen mit zwei Fingern löst bei beiden Optionen einen Rechtsklick aus</translation>
+        </message>
+        <message>
+            <source>Bottom right corner</source>
+            <translation>Untere rechte Ecke</translation>
+        </message>
+        <message>
+            <source>Anywhere with two fingers</source>
+            <translation>Überall mit zwei Fingern</translation>
+        </message>
     </context>
     <context>
         <name>TouchscreenPage</name>
@@ -26775,6 +26930,14 @@
         <message>
             <source>Every week</source>
             <translation>Jede Woche</translation>
+        </message>
+        <message>
+            <source>Open the Windows desktop full screen</source>
+            <translation>Windows-Desktop im Vollbild öffnen</translation>
+        </message>
+        <message>
+            <source>To leave full screen, press Ctrl+Alt+Enter or move the pointer to the top of the screen. The same keys make the window full screen at any time.</source>
+            <translation>Um das Vollbild zu verlassen, drücken Sie Ctrl+Alt+Enter oder bewegen Sie den Zeiger an den oberen Bildschirmrand. Mit denselben Tasten schalten Sie das Fenster jederzeit ins Vollbild.</translation>
         </message>
     </context>
     <context>

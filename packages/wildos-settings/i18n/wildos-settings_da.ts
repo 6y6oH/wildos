@@ -1178,6 +1178,14 @@
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>Din konto har ingen adgangskode, så dette beskytter kun andres konti.</translation>
         </message>
+        <message>
+            <source>Restart at the first fault in the system</source>
+            <translation>Genstart ved den første fejl i systemet</translation>
+        </message>
+        <message>
+            <source>Makes some attacks harder. Unsaved work is lost, and a faulty driver can set it off.</source>
+            <translation>Gør nogle angreb sværere. Arbejde, der ikke er gemt, går tabt, og en defekt driver kan udløse en genstart.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -3756,6 +3764,21 @@
         <message>
             <source>All your games from every launcher in one place. Get it from the Store</source>
             <translation>Alle dine spil fra alle spilstartere på ét sted. Hent appen i Store</translation>
+        </message>
+    </context>
+    <context>
+        <name>ChargeLimit</name>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>Intet blev ændret, fordi adgangskoden ikke blev angivet.</translation>
+        </message>
+        <message>
+            <source>This laptop doesn't take a limit of %1%, so nothing was changed.</source>
+            <translation>Denne bærbare computer accepterer ikke en grænse på %1 %, så intet blev ændret.</translation>
+        </message>
+        <message>
+            <source>The setting could not be changed.</source>
+            <translation>Indstillingen kunne ikke ændres.</translation>
         </message>
     </context>
     <context>
@@ -12897,6 +12920,54 @@
             <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a network, and sends nothing about you.</source>
             <translation>Til Wi-Fi på hoteller og caféer. Spørger wildos.io, hver gang du opretter forbindelse til et netværk, og sender intet om dig.</translation>
         </message>
+        <message>
+            <source>Connection details</source>
+            <translation>Forbindelsesoplysninger</translation>
+        </message>
+        <message>
+            <source>Server, keys, addresses and DNS</source>
+            <translation>Server, nøgler, adresser og DNS</translation>
+        </message>
+        <message>
+            <source>Server and DNS</source>
+            <translation>Server og DNS</translation>
+        </message>
+        <message>
+            <source>This VPN has more than one server. The first is shown, and the others stay as they are.</source>
+            <translation>Denne VPN har mere end én server. Den første vises, og de andre forbliver, som de er.</translation>
+        </message>
+        <message>
+            <source>Everything else from the provider's file stays as it is.</source>
+            <translation>Alt andet fra udbyderens fil forbliver, som det er.</translation>
+        </message>
+        <message>
+            <source>Allowed addresses</source>
+            <translation>Tilladte adresser</translation>
+        </message>
+        <message>
+            <source>Saved. Leave this empty to keep it</source>
+            <translation>Gemt. Lad feltet være tomt for at beholde den</translation>
+        </message>
+        <message>
+            <source>Preshared key, if your provider gave one</source>
+            <translation>Forhåndsdelt nøgle, hvis din udbyder har givet dig en</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Adgangskode</translation>
+        </message>
+        <message>
+            <source>Leave this empty to keep the saved one</source>
+            <translation>Lad feltet være tomt for at beholde den gemte</translation>
+        </message>
+        <message>
+            <source>Show the saved password</source>
+            <translation>Vis den gemte adgangskode</translation>
+        </message>
+        <message>
+            <source>Show the saved keys</source>
+            <translation>Vis de gemte nøgler</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -13170,6 +13241,46 @@
         <message>
             <source>The sign-in page choice was not changed</source>
             <translation>Valget for logonsider blev ikke ændret</translation>
+        </message>
+        <message>
+            <source>Type the server with its port, such as vpn.example.com:1194.</source>
+            <translation>Skriv serveren med dens port, f.eks. vpn.example.com:1194.</translation>
+        </message>
+        <message>
+            <source>The preshared key is 44 characters ending in =.</source>
+            <translation>Den forhåndsdelte nøgle er på 44 tegn og slutter med =.</translation>
+        </message>
+        <message>
+            <source>Type which addresses go through the VPN. 0.0.0.0/0, ::/0 is all of them.</source>
+            <translation>Skriv, hvilke adresser der skal gå gennem VPN. 0.0.0.0/0, ::/0 er dem alle.</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv6 address on the VPN as well.</source>
+            <translation>DNS-serveren %1 kræver også en IPv6-adresse på VPN-forbindelsen.</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv4 address on the VPN as well.</source>
+            <translation>DNS-serveren %1 kræver også en IPv4-adresse på VPN-forbindelsen.</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not hand over what is saved.</source>
+            <translation>NetworkManager udleverede ikke de gemte oplysninger.</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not accept this, so the VPN is saved as it was.</source>
+            <translation>NetworkManager accepterede ikke ændringen, så VPN-forbindelsen er gemt, som den var.</translation>
+        </message>
+        <message>
+            <source>%1 changed</source>
+            <translation>%1 er ændret</translation>
+        </message>
+        <message>
+            <source>Turn it off and on again to use the new details.</source>
+            <translation>Slå den fra og til igen for at bruge de nye oplysninger.</translation>
+        </message>
+        <message>
+            <source>The new details are used the next time it connects.</source>
+            <translation>De nye oplysninger bruges, næste gang der oprettes forbindelse.</translation>
         </message>
     </context>
     <context>
@@ -14832,6 +14943,18 @@
             <source>Along the bottom of the screen like Windows, or upright on the left or right</source>
             <translation>Langs bunden af skærmen som i Windows eller lodret til venstre eller højre</translation>
         </message>
+        <message>
+            <source>Custom</source>
+            <translation>Brugerdefineret</translation>
+        </message>
+        <message>
+            <source>Taskbar, Start and top bar</source>
+            <translation>Proceslinje, Start og topbjælke</translation>
+        </message>
+        <message>
+            <source>App windows</source>
+            <translation>Appvinduer</translation>
+        </message>
     </context>
     <context>
         <name>PhoneLink</name>
@@ -15497,6 +15620,22 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>Under dette opladningsniveau skifter strømtilstanden til Bedste batteritid, indtil du slutter den til strøm.</translation>
+        </message>
+        <message>
+            <source>Charge limit</source>
+            <translation>Opladningsgrænse</translation>
+        </message>
+        <message>
+            <source>The battery stops charging at %1%. Turn this off before a day away from a socket.</source>
+            <translation>Batteriet stopper med at lade op ved %1 %. Slå dette fra før en dag uden adgang til en stikkontakt.</translation>
+        </message>
+        <message>
+            <source>A battery lasts more years when it isn't kept full. Useful for a laptop that is mostly plugged in.</source>
+            <translation>Et batteri holder i flere år, når det ikke hele tiden er fuldt opladet. Nyttigt til en bærbar computer, der for det meste er tilsluttet strøm.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Fra</translation>
         </message>
     </context>
     <context>
@@ -23798,6 +23937,22 @@
             <source>Scrolling speed</source>
             <translation>Rullehastighed</translation>
         </message>
+        <message>
+            <source>Press to right-click</source>
+            <translation>Tryk for at højreklikke</translation>
+        </message>
+        <message>
+            <source>Tapping with two fingers right-clicks with either choice</source>
+            <translation>Et let tryk med to fingre højreklikker ved begge valg</translation>
+        </message>
+        <message>
+            <source>Bottom right corner</source>
+            <translation>Nederste højre hjørne</translation>
+        </message>
+        <message>
+            <source>Anywhere with two fingers</source>
+            <translation>Hvor som helst med to fingre</translation>
+        </message>
     </context>
     <context>
         <name>TouchscreenPage</name>
@@ -26775,6 +26930,14 @@
         <message>
             <source>Every week</source>
             <translation>Hver uge</translation>
+        </message>
+        <message>
+            <source>Open the Windows desktop full screen</source>
+            <translation>Åbn Windows-skrivebordet i fuld skærm</translation>
+        </message>
+        <message>
+            <source>To leave full screen, press Ctrl+Alt+Enter or move the pointer to the top of the screen. The same keys make the window full screen at any time.</source>
+            <translation>Tryk på Ctrl+Alt+Enter, eller flyt markøren til toppen af skærmen for at forlade fuld skærm. De samme taster sætter vinduet i fuld skærm når som helst.</translation>
         </message>
     </context>
     <context>

@@ -1178,6 +1178,14 @@
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>Ditt konto har inget lösenord, så detta skyddar bara andras konton.</translation>
         </message>
+        <message>
+            <source>Restart at the first fault in the system</source>
+            <translation>Starta om vid första felet i systemet</translation>
+        </message>
+        <message>
+            <source>Makes some attacks harder. Unsaved work is lost, and a faulty driver can set it off.</source>
+            <translation>Försvårar vissa attacker. Osparat arbete går förlorat, och en felaktig drivrutin kan utlösa det.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -3756,6 +3764,21 @@
         <message>
             <source>All your games from every launcher in one place. Get it from the Store</source>
             <translation>Alla dina spel från alla spelstartare på ett ställe. Hämta appen i Store</translation>
+        </message>
+    </context>
+    <context>
+        <name>ChargeLimit</name>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>Inget ändrades eftersom lösenordet inte angavs.</translation>
+        </message>
+        <message>
+            <source>This laptop doesn't take a limit of %1%, so nothing was changed.</source>
+            <translation>Den här bärbara datorn stöder inte en gräns på %1 %, så inget ändrades.</translation>
+        </message>
+        <message>
+            <source>The setting could not be changed.</source>
+            <translation>Inställningen kunde inte ändras.</translation>
         </message>
     </context>
     <context>
@@ -12897,6 +12920,54 @@
             <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a network, and sends nothing about you.</source>
             <translation>För Wi-Fi på hotell och kaféer. Frågar wildos.io varje gång du ansluter till ett nätverk och skickar ingenting om dig.</translation>
         </message>
+        <message>
+            <source>Connection details</source>
+            <translation>Anslutningsuppgifter</translation>
+        </message>
+        <message>
+            <source>Server, keys, addresses and DNS</source>
+            <translation>Server, nycklar, adresser och DNS</translation>
+        </message>
+        <message>
+            <source>Server and DNS</source>
+            <translation>Server och DNS</translation>
+        </message>
+        <message>
+            <source>This VPN has more than one server. The first is shown, and the others stay as they are.</source>
+            <translation>Detta VPN har mer än en server. Den första visas, och de andra förblir som de är.</translation>
+        </message>
+        <message>
+            <source>Everything else from the provider's file stays as it is.</source>
+            <translation>Allt annat från leverantörens fil förblir som det är.</translation>
+        </message>
+        <message>
+            <source>Allowed addresses</source>
+            <translation>Tillåtna adresser</translation>
+        </message>
+        <message>
+            <source>Saved. Leave this empty to keep it</source>
+            <translation>Sparad. Lämna tomt för att behålla den</translation>
+        </message>
+        <message>
+            <source>Preshared key, if your provider gave one</source>
+            <translation>I förväg delad nyckel, om leverantören gav dig en</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Lösenord</translation>
+        </message>
+        <message>
+            <source>Leave this empty to keep the saved one</source>
+            <translation>Lämna tomt för att behålla det sparade</translation>
+        </message>
+        <message>
+            <source>Show the saved password</source>
+            <translation>Visa det sparade lösenordet</translation>
+        </message>
+        <message>
+            <source>Show the saved keys</source>
+            <translation>Visa de sparade nycklarna</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -13170,6 +13241,46 @@
         <message>
             <source>The sign-in page choice was not changed</source>
             <translation>Valet för inloggningssidor ändrades inte</translation>
+        </message>
+        <message>
+            <source>Type the server with its port, such as vpn.example.com:1194.</source>
+            <translation>Ange servern med port, till exempel vpn.example.com:1194.</translation>
+        </message>
+        <message>
+            <source>The preshared key is 44 characters ending in =.</source>
+            <translation>Den i förväg delade nyckeln är 44 tecken lång och slutar med =.</translation>
+        </message>
+        <message>
+            <source>Type which addresses go through the VPN. 0.0.0.0/0, ::/0 is all of them.</source>
+            <translation>Ange vilka adresser som ska gå via VPN. 0.0.0.0/0, ::/0 är alla adresser.</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv6 address on the VPN as well.</source>
+            <translation>DNS-servern %1 kräver att VPN även har en IPv6-adress.</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv4 address on the VPN as well.</source>
+            <translation>DNS-servern %1 kräver att VPN även har en IPv4-adress.</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not hand over what is saved.</source>
+            <translation>NetworkManager lämnade inte ut det som är sparat.</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not accept this, so the VPN is saved as it was.</source>
+            <translation>NetworkManager godtog inte detta, så VPN är sparat som det var.</translation>
+        </message>
+        <message>
+            <source>%1 changed</source>
+            <translation>%1 har ändrats</translation>
+        </message>
+        <message>
+            <source>Turn it off and on again to use the new details.</source>
+            <translation>Stäng av och slå på det igen för att använda de nya uppgifterna.</translation>
+        </message>
+        <message>
+            <source>The new details are used the next time it connects.</source>
+            <translation>De nya uppgifterna används nästa gång det ansluter.</translation>
         </message>
     </context>
     <context>
@@ -14832,6 +14943,18 @@
             <source>Along the bottom of the screen like Windows, or upright on the left or right</source>
             <translation>Längs skärmens nederkant som i Windows eller stående till vänster eller höger</translation>
         </message>
+        <message>
+            <source>Custom</source>
+            <translation>Anpassat</translation>
+        </message>
+        <message>
+            <source>Taskbar, Start and top bar</source>
+            <translation>Aktivitetsfält, Start och toppfält</translation>
+        </message>
+        <message>
+            <source>App windows</source>
+            <translation>Appfönster</translation>
+        </message>
     </context>
     <context>
         <name>PhoneLink</name>
@@ -15497,6 +15620,22 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>Under den här laddningsnivån byter energiläget till Bästa batteritid, tills du ansluter laddaren.</translation>
+        </message>
+        <message>
+            <source>Charge limit</source>
+            <translation>Laddningsgräns</translation>
+        </message>
+        <message>
+            <source>The battery stops charging at %1%. Turn this off before a day away from a socket.</source>
+            <translation>Batteriet slutar ladda vid %1 %. Stäng av detta före en dag utan tillgång till eluttag.</translation>
+        </message>
+        <message>
+            <source>A battery lasts more years when it isn't kept full. Useful for a laptop that is mostly plugged in.</source>
+            <translation>Ett batteri håller i fler år om det inte alltid är fulladdat. Användbart för en bärbar dator som oftast är ansluten till ström.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Av</translation>
         </message>
     </context>
     <context>
@@ -23798,6 +23937,22 @@
             <source>Scrolling speed</source>
             <translation>Rullningshastighet</translation>
         </message>
+        <message>
+            <source>Press to right-click</source>
+            <translation>Tryck för att högerklicka</translation>
+        </message>
+        <message>
+            <source>Tapping with two fingers right-clicks with either choice</source>
+            <translation>Att trycka lätt med två fingrar högerklickar med båda alternativen</translation>
+        </message>
+        <message>
+            <source>Bottom right corner</source>
+            <translation>Nedre högra hörnet</translation>
+        </message>
+        <message>
+            <source>Anywhere with two fingers</source>
+            <translation>Var som helst med två fingrar</translation>
+        </message>
     </context>
     <context>
         <name>TouchscreenPage</name>
@@ -26775,6 +26930,14 @@
         <message>
             <source>Every week</source>
             <translation>Varje vecka</translation>
+        </message>
+        <message>
+            <source>Open the Windows desktop full screen</source>
+            <translation>Öppna Windows-skrivbordet i helskärm</translation>
+        </message>
+        <message>
+            <source>To leave full screen, press Ctrl+Alt+Enter or move the pointer to the top of the screen. The same keys make the window full screen at any time.</source>
+            <translation>Tryck på Ctrl+Alt+Enter eller flytta pekaren till skärmens överkant för att lämna helskärm. Samma tangenter växlar fönstret till helskärm när som helst.</translation>
         </message>
     </context>
     <context>

@@ -1178,6 +1178,14 @@
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>Jūsu kontam nav paroles, tāpēc tas aizsargā tikai citu cilvēku kontus.</translation>
         </message>
+        <message>
+            <source>Restart at the first fault in the system</source>
+            <translation>Restartēt pēc pirmās kļūmes sistēmā</translation>
+        </message>
+        <message>
+            <source>Makes some attacks harder. Unsaved work is lost, and a faulty driver can set it off.</source>
+            <translation>Apgrūtina dažus uzbrukumus. Nesaglabātais darbs tiek zaudēts, un restartēšanu var izraisīt arī bojāts draiveris.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -3759,6 +3767,21 @@
         <message>
             <source>All your games from every launcher in one place. Get it from the Store</source>
             <translation>Visas jūsu spēles no visiem palaidējiem vienuviet. Iegūstiet to no Store</translation>
+        </message>
+    </context>
+    <context>
+        <name>ChargeLimit</name>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>Nekas netika mainīts, jo parole netika ievadīta.</translation>
+        </message>
+        <message>
+            <source>This laptop doesn't take a limit of %1%, so nothing was changed.</source>
+            <translation>Šis klēpjdators nepieņem %1% ierobežojumu, tāpēc nekas netika mainīts.</translation>
+        </message>
+        <message>
+            <source>The setting could not be changed.</source>
+            <translation>Iestatījumu nevarēja mainīt.</translation>
         </message>
     </context>
     <context>
@@ -12905,6 +12928,54 @@
             <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a network, and sends nothing about you.</source>
             <translation>Viesnīcu un kafejnīcu Wi-Fi tīkliem. Katru reizi, kad pievienojaties tīklam, tiek nosūtīts vaicājums uz wildos.io, bet nekas par jums netiek sūtīts.</translation>
         </message>
+        <message>
+            <source>Connection details</source>
+            <translation>Savienojuma informācija</translation>
+        </message>
+        <message>
+            <source>Server, keys, addresses and DNS</source>
+            <translation>Serveris, atslēgas, adreses un DNS</translation>
+        </message>
+        <message>
+            <source>Server and DNS</source>
+            <translation>Serveris un DNS</translation>
+        </message>
+        <message>
+            <source>This VPN has more than one server. The first is shown, and the others stay as they are.</source>
+            <translation>Šim VPN ir vairāki serveri. Tiek rādīts pirmais, bet pārējie paliek nemainīti.</translation>
+        </message>
+        <message>
+            <source>Everything else from the provider's file stays as it is.</source>
+            <translation>Viss pārējais no pakalpojumu sniedzēja faila paliek nemainīts.</translation>
+        </message>
+        <message>
+            <source>Allowed addresses</source>
+            <translation>Atļautās adreses</translation>
+        </message>
+        <message>
+            <source>Saved. Leave this empty to keep it</source>
+            <translation>Saglabāta. Lai to paturētu, atstājiet tukšu</translation>
+        </message>
+        <message>
+            <source>Preshared key, if your provider gave one</source>
+            <translation>Iepriekš koplietota atslēga, ja pakalpojumu sniedzējs to iedeva</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Parole</translation>
+        </message>
+        <message>
+            <source>Leave this empty to keep the saved one</source>
+            <translation>Atstājiet tukšu, lai paturētu saglabāto</translation>
+        </message>
+        <message>
+            <source>Show the saved password</source>
+            <translation>Rādīt saglabāto paroli</translation>
+        </message>
+        <message>
+            <source>Show the saved keys</source>
+            <translation>Rādīt saglabātās atslēgas</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -13178,6 +13249,46 @@
         <message>
             <source>The sign-in page choice was not changed</source>
             <translation>Pierakstīšanās lapu izvēle netika mainīta</translation>
+        </message>
+        <message>
+            <source>Type the server with its port, such as vpn.example.com:1194.</source>
+            <translation>Ievadiet serveri ar portu, piemēram, vpn.example.com:1194.</translation>
+        </message>
+        <message>
+            <source>The preshared key is 44 characters ending in =.</source>
+            <translation>Iepriekš koplietotajai atslēgai ir 44 rakstzīmes, un tās beigās ir =.</translation>
+        </message>
+        <message>
+            <source>Type which addresses go through the VPN. 0.0.0.0/0, ::/0 is all of them.</source>
+            <translation>Ievadiet, kuras adreses tiek sasniegtas caur VPN. 0.0.0.0/0, ::/0 nozīmē visas.</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv6 address on the VPN as well.</source>
+            <translation>DNS serverim %1 ir nepieciešama arī IPv6 adrese šajā VPN.</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv4 address on the VPN as well.</source>
+            <translation>DNS serverim %1 ir nepieciešama arī IPv4 adrese šajā VPN.</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not hand over what is saved.</source>
+            <translation>NetworkManager neizsniedza saglabātos datus.</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not accept this, so the VPN is saved as it was.</source>
+            <translation>NetworkManager to nepieņēma, tāpēc VPN ir saglabāts tāds, kāds bija.</translation>
+        </message>
+        <message>
+            <source>%1 changed</source>
+            <translation>Mainīts: %1</translation>
+        </message>
+        <message>
+            <source>Turn it off and on again to use the new details.</source>
+            <translation>Izslēdziet un atkal ieslēdziet to, lai izmantotu jaunos datus.</translation>
+        </message>
+        <message>
+            <source>The new details are used the next time it connects.</source>
+            <translation>Jaunie dati tiks izmantoti nākamajā savienojuma reizē.</translation>
         </message>
     </context>
     <context>
@@ -14840,6 +14951,18 @@
             <source>Along the bottom of the screen like Windows, or upright on the left or right</source>
             <translation>Gar ekrāna apakšu kā Windows vai vertikāli pa kreisi vai pa labi</translation>
         </message>
+        <message>
+            <source>Custom</source>
+            <translation>Pielāgots</translation>
+        </message>
+        <message>
+            <source>Taskbar, Start and top bar</source>
+            <translation>Uzdevumjosla, Sākums un augšējā josla</translation>
+        </message>
+        <message>
+            <source>App windows</source>
+            <translation>Lietotņu logi</translation>
+        </message>
     </context>
     <context>
         <name>PhoneLink</name>
@@ -15509,6 +15632,22 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>Zem šī uzlādes līmeņa barošanas režīms pārslēdzas uz Ilgākais akumulatora darbības laiks, līdz pievienojat strāvai.</translation>
+        </message>
+        <message>
+            <source>Charge limit</source>
+            <translation>Uzlādes ierobežojums</translation>
+        </message>
+        <message>
+            <source>The battery stops charging at %1%. Turn this off before a day away from a socket.</source>
+            <translation>Akumulatora uzlāde apstājas pie %1%. Izslēdziet to pirms dienas, kad nebūs pieejama kontaktligzda.</translation>
+        </message>
+        <message>
+            <source>A battery lasts more years when it isn't kept full. Useful for a laptop that is mostly plugged in.</source>
+            <translation>Akumulators kalpo vairāk gadu, ja tas netiek visu laiku turēts pilns. Noderīgi klēpjdatoram, kas pārsvarā ir pievienots strāvai.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Izslēgts</translation>
         </message>
     </context>
     <context>
@@ -23813,6 +23952,22 @@
             <source>Scrolling speed</source>
             <translation>Ritināšanas ātrums</translation>
         </message>
+        <message>
+            <source>Press to right-click</source>
+            <translation>Nospiediens kā labais klikšķis</translation>
+        </message>
+        <message>
+            <source>Tapping with two fingers right-clicks with either choice</source>
+            <translation>Ar jebkuru izvēli pieskāriens ar diviem pirkstiem ir labais klikšķis</translation>
+        </message>
+        <message>
+            <source>Bottom right corner</source>
+            <translation>Apakšējais labais stūris</translation>
+        </message>
+        <message>
+            <source>Anywhere with two fingers</source>
+            <translation>Jebkur ar diviem pirkstiem</translation>
+        </message>
     </context>
     <context>
         <name>TouchscreenPage</name>
@@ -26793,6 +26948,14 @@
         <message>
             <source>Every week</source>
             <translation>Katru nedēļu</translation>
+        </message>
+        <message>
+            <source>Open the Windows desktop full screen</source>
+            <translation>Atvērt Windows darbvirsmu pilnekrāna režīmā</translation>
+        </message>
+        <message>
+            <source>To leave full screen, press Ctrl+Alt+Enter or move the pointer to the top of the screen. The same keys make the window full screen at any time.</source>
+            <translation>Lai izietu no pilnekrāna režīma, nospiediet Ctrl+Alt+Enter vai pārvietojiet rādītāju uz ekrāna augšmalu. Ar tiem pašiem taustiņiem logu jebkurā laikā var atvērt pilnekrāna režīmā.</translation>
         </message>
     </context>
     <context>

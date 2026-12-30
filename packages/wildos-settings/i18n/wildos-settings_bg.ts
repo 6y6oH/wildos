@@ -1178,6 +1178,14 @@
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>Вашият акаунт няма парола, затова това защитава само акаунтите на други хора.</translation>
         </message>
+        <message>
+            <source>Restart at the first fault in the system</source>
+            <translation>Рестартиране при първата грешка в системата</translation>
+        </message>
+        <message>
+            <source>Makes some attacks harder. Unsaved work is lost, and a faulty driver can set it off.</source>
+            <translation>Затруднява някои атаки. Незапазената работа се губи, а дефектен драйвер може да предизвика рестартиране.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -3756,6 +3764,21 @@
         <message>
             <source>All your games from every launcher in one place. Get it from the Store</source>
             <translation>Всичките ви игри от всички стартери на едно място. Изтеглете го от Store</translation>
+        </message>
+    </context>
+    <context>
+        <name>ChargeLimit</name>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>Нищо не е променено, защото паролата не беше въведена.</translation>
+        </message>
+        <message>
+            <source>This laptop doesn't take a limit of %1%, so nothing was changed.</source>
+            <translation>Този лаптоп не приема ограничение от %1%, затова нищо не е променено.</translation>
+        </message>
+        <message>
+            <source>The setting could not be changed.</source>
+            <translation>Настройката не можа да бъде променена.</translation>
         </message>
     </context>
     <context>
@@ -12897,6 +12920,54 @@
             <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a network, and sends nothing about you.</source>
             <translation>За Wi-Fi в хотели и кафенета. Прави запитване до wildos.io при всяко свързване с мрежа и не изпраща нищо за вас.</translation>
         </message>
+        <message>
+            <source>Connection details</source>
+            <translation>Данни за връзката</translation>
+        </message>
+        <message>
+            <source>Server, keys, addresses and DNS</source>
+            <translation>Сървър, ключове, адреси и DNS</translation>
+        </message>
+        <message>
+            <source>Server and DNS</source>
+            <translation>Сървър и DNS</translation>
+        </message>
+        <message>
+            <source>This VPN has more than one server. The first is shown, and the others stay as they are.</source>
+            <translation>Тази VPN връзка има повече от един сървър. Показан е първият, а останалите не се променят.</translation>
+        </message>
+        <message>
+            <source>Everything else from the provider's file stays as it is.</source>
+            <translation>Всичко останало от файла на доставчика остава както е.</translation>
+        </message>
+        <message>
+            <source>Allowed addresses</source>
+            <translation>Разрешени адреси</translation>
+        </message>
+        <message>
+            <source>Saved. Leave this empty to keep it</source>
+            <translation>Запазен. Оставете празно, за да не се промени</translation>
+        </message>
+        <message>
+            <source>Preshared key, if your provider gave one</source>
+            <translation>Предварително споделен ключ, ако доставчикът ви е дал такъв</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Парола</translation>
+        </message>
+        <message>
+            <source>Leave this empty to keep the saved one</source>
+            <translation>Оставете празно, за да остане запазената</translation>
+        </message>
+        <message>
+            <source>Show the saved password</source>
+            <translation>Показване на запазената парола</translation>
+        </message>
+        <message>
+            <source>Show the saved keys</source>
+            <translation>Показване на запазените ключове</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -13170,6 +13241,46 @@
         <message>
             <source>The sign-in page choice was not changed</source>
             <translation>Настройката за страниците за влизане не беше променена</translation>
+        </message>
+        <message>
+            <source>Type the server with its port, such as vpn.example.com:1194.</source>
+            <translation>Въведете сървъра заедно с порта, например vpn.example.com:1194.</translation>
+        </message>
+        <message>
+            <source>The preshared key is 44 characters ending in =.</source>
+            <translation>Предварително споделеният ключ е от 44 знака и завършва на =.</translation>
+        </message>
+        <message>
+            <source>Type which addresses go through the VPN. 0.0.0.0/0, ::/0 is all of them.</source>
+            <translation>Въведете кои адреси да минават през VPN. 0.0.0.0/0, ::/0 означава всички.</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv6 address on the VPN as well.</source>
+            <translation>DNS сървърът %1 изисква и IPv6 адрес във VPN.</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv4 address on the VPN as well.</source>
+            <translation>DNS сървърът %1 изисква и IPv4 адрес във VPN.</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not hand over what is saved.</source>
+            <translation>NetworkManager не предостави запазените данни.</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not accept this, so the VPN is saved as it was.</source>
+            <translation>NetworkManager не прие промяната, затова VPN връзката е запазена, както беше.</translation>
+        </message>
+        <message>
+            <source>%1 changed</source>
+            <translation>Променено: %1</translation>
+        </message>
+        <message>
+            <source>Turn it off and on again to use the new details.</source>
+            <translation>Изключете я и я включете отново, за да се използват новите данни.</translation>
+        </message>
+        <message>
+            <source>The new details are used the next time it connects.</source>
+            <translation>Новите данни ще се използват при следващото свързване.</translation>
         </message>
     </context>
     <context>
@@ -14832,6 +14943,18 @@
             <source>Along the bottom of the screen like Windows, or upright on the left or right</source>
             <translation>По долния край на екрана като в Windows или изправена вляво или вдясно</translation>
         </message>
+        <message>
+            <source>Custom</source>
+            <translation>Персонализиран</translation>
+        </message>
+        <message>
+            <source>Taskbar, Start and top bar</source>
+            <translation>Лента на задачите, Старт и горна лента</translation>
+        </message>
+        <message>
+            <source>App windows</source>
+            <translation>Прозорци на приложенията</translation>
+        </message>
     </context>
     <context>
         <name>PhoneLink</name>
@@ -15497,6 +15620,22 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>Под този заряд режимът на захранване се превключва на Най-дълго време на батерията, докато не включите в захранването.</translation>
+        </message>
+        <message>
+            <source>Charge limit</source>
+            <translation>Ограничение на зареждането</translation>
+        </message>
+        <message>
+            <source>The battery stops charging at %1%. Turn this off before a day away from a socket.</source>
+            <translation>Батерията спира да се зарежда при %1%. Изключете това преди ден без достъп до контакт.</translation>
+        </message>
+        <message>
+            <source>A battery lasts more years when it isn't kept full. Useful for a laptop that is mostly plugged in.</source>
+            <translation>Батерията издържа повече години, когато не се държи напълно заредена. Полезно за лаптоп, който е включен в контакта през повечето време.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Изключено</translation>
         </message>
     </context>
     <context>
@@ -23798,6 +23937,22 @@
             <source>Scrolling speed</source>
             <translation>Скорост на превъртане</translation>
         </message>
+        <message>
+            <source>Press to right-click</source>
+            <translation>Натискане за десен бутон</translation>
+        </message>
+        <message>
+            <source>Tapping with two fingers right-clicks with either choice</source>
+            <translation>Докосването с два пръста действа като десен бутон и при двата избора</translation>
+        </message>
+        <message>
+            <source>Bottom right corner</source>
+            <translation>Долен десен ъгъл</translation>
+        </message>
+        <message>
+            <source>Anywhere with two fingers</source>
+            <translation>Навсякъде с два пръста</translation>
+        </message>
     </context>
     <context>
         <name>TouchscreenPage</name>
@@ -26775,6 +26930,14 @@
         <message>
             <source>Every week</source>
             <translation>Всяка седмица</translation>
+        </message>
+        <message>
+            <source>Open the Windows desktop full screen</source>
+            <translation>Отваряне на работния плот на Windows на цял екран</translation>
+        </message>
+        <message>
+            <source>To leave full screen, press Ctrl+Alt+Enter or move the pointer to the top of the screen. The same keys make the window full screen at any time.</source>
+            <translation>За изход от цял екран натиснете Ctrl+Alt+Enter или преместете показалеца в горния край на екрана. Със същите клавиши прозорецът минава на цял екран по всяко време.</translation>
         </message>
     </context>
     <context>

@@ -1178,6 +1178,14 @@
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>Jūsų paskyra neturi slaptažodžio, todėl tai apsaugo tik kitų žmonių paskyras.</translation>
         </message>
+        <message>
+            <source>Restart at the first fault in the system</source>
+            <translation>Paleisti iš naujo įvykus pirmai sistemos klaidai</translation>
+        </message>
+        <message>
+            <source>Makes some attacks harder. Unsaved work is lost, and a faulty driver can set it off.</source>
+            <translation>Apsunkina kai kurias atakas. Neįrašytas darbas prarandamas, o paleidimą iš naujo gali sukelti ir netinkamai veikianti tvarkyklė.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -3759,6 +3767,21 @@
         <message>
             <source>All your games from every launcher in one place. Get it from the Store</source>
             <translation>Visi jūsų žaidimai iš visų paleidyklių vienoje vietoje. Gaukite iš „Store“</translation>
+        </message>
+    </context>
+    <context>
+        <name>ChargeLimit</name>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>Niekas nepakeista, nes nebuvo įvestas slaptažodis.</translation>
+        </message>
+        <message>
+            <source>This laptop doesn't take a limit of %1%, so nothing was changed.</source>
+            <translation>Šis nešiojamasis kompiuteris nepriima %1 % ribos, todėl niekas nepakeista.</translation>
+        </message>
+        <message>
+            <source>The setting could not be changed.</source>
+            <translation>Nustatymo pakeisti nepavyko.</translation>
         </message>
     </context>
     <context>
@@ -12905,6 +12928,54 @@
             <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a network, and sends nothing about you.</source>
             <translation>Viešbučių ir kavinių Wi-Fi. Kaskart jungiantis prie tinklo kreipiamasi į wildos.io, bet nieko apie jus nesiunčiama.</translation>
         </message>
+        <message>
+            <source>Connection details</source>
+            <translation>Išsami ryšio informacija</translation>
+        </message>
+        <message>
+            <source>Server, keys, addresses and DNS</source>
+            <translation>Serveris, raktai, adresai ir DNS</translation>
+        </message>
+        <message>
+            <source>Server and DNS</source>
+            <translation>Serveris ir DNS</translation>
+        </message>
+        <message>
+            <source>This VPN has more than one server. The first is shown, and the others stay as they are.</source>
+            <translation>Šis VPN turi daugiau nei vieną serverį. Rodomas pirmasis, o kiti lieka tokie, kokie yra.</translation>
+        </message>
+        <message>
+            <source>Everything else from the provider's file stays as it is.</source>
+            <translation>Visa kita iš teikėjo failo lieka taip, kaip yra.</translation>
+        </message>
+        <message>
+            <source>Allowed addresses</source>
+            <translation>Leidžiami adresai</translation>
+        </message>
+        <message>
+            <source>Saved. Leave this empty to keep it</source>
+            <translation>Įrašyta. Palikite tuščią, jei nekeičiate</translation>
+        </message>
+        <message>
+            <source>Preshared key, if your provider gave one</source>
+            <translation>Iš anksto bendrinamas raktas, jei teikėjas jį davė</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Slaptažodis</translation>
+        </message>
+        <message>
+            <source>Leave this empty to keep the saved one</source>
+            <translation>Palikite tuščią, kad liktų įrašytasis</translation>
+        </message>
+        <message>
+            <source>Show the saved password</source>
+            <translation>Rodyti įrašytą slaptažodį</translation>
+        </message>
+        <message>
+            <source>Show the saved keys</source>
+            <translation>Rodyti įrašytus raktus</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -13178,6 +13249,46 @@
         <message>
             <source>The sign-in page choice was not changed</source>
             <translation>Prisijungimo puslapių parinktis nepakeista</translation>
+        </message>
+        <message>
+            <source>Type the server with its port, such as vpn.example.com:1194.</source>
+            <translation>Įveskite serverį su prievadu, pavyzdžiui, vpn.example.com:1194.</translation>
+        </message>
+        <message>
+            <source>The preshared key is 44 characters ending in =.</source>
+            <translation>Iš anksto bendrinamą raktą sudaro 44 simboliai, o jo pabaigoje yra =.</translation>
+        </message>
+        <message>
+            <source>Type which addresses go through the VPN. 0.0.0.0/0, ::/0 is all of them.</source>
+            <translation>Įveskite, kurie adresai pasiekiami per VPN. 0.0.0.0/0, ::/0 reiškia visus.</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv6 address on the VPN as well.</source>
+            <translation>DNS serveriui %1 reikia, kad VPN turėtų ir IPv6 adresą.</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv4 address on the VPN as well.</source>
+            <translation>DNS serveriui %1 reikia, kad VPN turėtų ir IPv4 adresą.</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not hand over what is saved.</source>
+            <translation>NetworkManager nepateikė įrašytų duomenų.</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not accept this, so the VPN is saved as it was.</source>
+            <translation>NetworkManager to nepriėmė, todėl VPN liko įrašytas toks, koks buvo.</translation>
+        </message>
+        <message>
+            <source>%1 changed</source>
+            <translation>Pakeista: %1</translation>
+        </message>
+        <message>
+            <source>Turn it off and on again to use the new details.</source>
+            <translation>Išjunkite ir vėl įjunkite, kad būtų naudojami nauji duomenys.</translation>
+        </message>
+        <message>
+            <source>The new details are used the next time it connects.</source>
+            <translation>Nauji duomenys bus naudojami kitą kartą prisijungiant.</translation>
         </message>
     </context>
     <context>
@@ -14840,6 +14951,18 @@
             <source>Along the bottom of the screen like Windows, or upright on the left or right</source>
             <translation>Ekrano apačioje kaip „Windows“ arba vertikaliai kairėje ar dešinėje</translation>
         </message>
+        <message>
+            <source>Custom</source>
+            <translation>Pasirinktinis</translation>
+        </message>
+        <message>
+            <source>Taskbar, Start and top bar</source>
+            <translation>Užduočių juosta, Pradžia ir viršutinė juosta</translation>
+        </message>
+        <message>
+            <source>App windows</source>
+            <translation>Programų langai</translation>
+        </message>
     </context>
     <context>
         <name>PhoneLink</name>
@@ -15509,6 +15632,22 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>Kai įkrova nukrenta žemiau šios ribos, energijos režimas persijungia į Ilgiausias akumuliatoriaus veikimas, kol prijungsite maitinimą.</translation>
+        </message>
+        <message>
+            <source>Charge limit</source>
+            <translation>Įkrovimo riba</translation>
+        </message>
+        <message>
+            <source>The battery stops charging at %1%. Turn this off before a day away from a socket.</source>
+            <translation>Akumuliatorius nustoja krautis ties %1 %. Išjunkite tai prieš dieną, kai neturėsite elektros lizdo.</translation>
+        </message>
+        <message>
+            <source>A battery lasts more years when it isn't kept full. Useful for a laptop that is mostly plugged in.</source>
+            <translation>Akumuliatorius tarnauja daugiau metų, kai nėra nuolat visiškai įkrautas. Naudinga, jei nešiojamasis kompiuteris dažniausiai prijungtas prie maitinimo.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Išjungta</translation>
         </message>
     </context>
     <context>
@@ -23813,6 +23952,22 @@
             <source>Scrolling speed</source>
             <translation>Slinkimo greitis</translation>
         </message>
+        <message>
+            <source>Press to right-click</source>
+            <translation>Paspausti, kad spustelėtumėte dešiniuoju mygtuku</translation>
+        </message>
+        <message>
+            <source>Tapping with two fingers right-clicks with either choice</source>
+            <translation>Kad ir ką pasirinktumėte, bakstelėjimas dviem pirštais veikia kaip dešiniojo mygtuko spustelėjimas</translation>
+        </message>
+        <message>
+            <source>Bottom right corner</source>
+            <translation>Apatinis dešinysis kampas</translation>
+        </message>
+        <message>
+            <source>Anywhere with two fingers</source>
+            <translation>Bet kur dviem pirštais</translation>
+        </message>
     </context>
     <context>
         <name>TouchscreenPage</name>
@@ -26793,6 +26948,14 @@
         <message>
             <source>Every week</source>
             <translation>Kas savaitę</translation>
+        </message>
+        <message>
+            <source>Open the Windows desktop full screen</source>
+            <translation>Atidaryti „Windows“ darbalaukį per visą ekraną</translation>
+        </message>
+        <message>
+            <source>To leave full screen, press Ctrl+Alt+Enter or move the pointer to the top of the screen. The same keys make the window full screen at any time.</source>
+            <translation>Norėdami išeiti iš viso ekrano, paspauskite Ctrl+Alt+Enter arba perkelkite žymiklį į ekrano viršų. Tais pačiais klavišais bet kada galite išplėsti langą per visą ekraną.</translation>
         </message>
     </context>
     <context>

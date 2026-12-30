@@ -42,23 +42,30 @@ PageScroll {
                 // Light and Automatic need the light colour scheme installed;
                 // without it they are held back with the reason on hover.
                 // Automatic switches at sunrise and sunset (wildos-auto-theme).
-                RowLayout {
+                // Custom keeps everything as it looks and shows a choice each
+                // for the taskbar and for apps, as Windows 11 does.
+                GridLayout {
                     Layout.fillWidth: true
-                    spacing: 8
+                    // Four beside each other only where long names fit too.
+                    columns: width >= 624 ? 4 : 2
+                    columnSpacing: 8
+                    rowSpacing: 8
 
                     Repeater {
                         model: [
                             // Each theme's page ground, as UI.Style draws it.
                             { name: qsTr("Dark"), scheme: "WildOS", swatch: ["#16181c"] },
                             { name: qsTr("Light"), scheme: "WildOSLight", swatch: ["#eef1f7"] },
-                            { name: qsTr("Automatic"), scheme: "", swatch: ["#eef1f7", "#16181c"] }
+                            { name: qsTr("Automatic"), scheme: "", swatch: ["#eef1f7", "#16181c"] },
+                            { name: qsTr("Custom"), scheme: "", custom: true, swatch: ["#eef1f7", "#16181c"] }
                         ]
 
                         Item {
                             id: theme
                             required property var modelData
-                            readonly property bool automatic: modelData.scheme.length === 0
-                            readonly property bool available: System.hasColourScheme(automatic ? "WildOSLight" : modelData.scheme)
+                            readonly property bool custom: modelData.custom === true
+                            readonly property bool automatic: !custom && modelData.scheme.length === 0
+                            readonly property bool available: System.hasColourScheme(modelData.scheme || "WildOSLight")
                             readonly property string reason: qsTr("The light theme is not installed on this computer")
                             Layout.fillWidth: true
                             Layout.preferredWidth: 1
@@ -79,13 +86,13 @@ PageScroll {
                                 padding: 13
                                 radius: 10
                                 checkable: false
-                                checked: theme.automatic ? System.automaticTheme
-                                    : !System.automaticTheme && (System.colourScheme === theme.modelData.scheme
+                                checked: theme.custom ? System.customTheme : theme.automatic ? System.automaticTheme
+                                    : !System.automaticTheme && !System.customTheme && (System.colourScheme === theme.modelData.scheme
                                         || (theme.modelData.scheme === "WildOS" && System.colourScheme.length === 0))
                                 enabled: theme.available
                                 Accessible.name: theme.modelData.name
                                 Accessible.description: theme.available ? "" : theme.reason
-                                onClicked: theme.automatic ? System.setAutomaticTheme() : System.setColourScheme(theme.modelData.scheme)
+                                onClicked: theme.custom ? System.setCustomTheme() : theme.automatic ? System.setAutomaticTheme() : System.setColourScheme(theme.modelData.scheme)
 
                                 Row {
                                     spacing: 10
@@ -99,11 +106,14 @@ PageScroll {
                                         border.width: 1
                                         border.color: UI.Style.borderControl
 
+                                        // Half and half, or a bar along the foot
+                                        // for Custom.
                                         Rectangle {
                                             visible: theme.modelData.swatch.length > 1
-                                            x: 11
-                                            width: 11
-                                            height: 22
+                                            x: theme.custom ? 0 : 11
+                                            y: theme.custom ? 15 : 0
+                                            width: theme.custom ? 22 : 11
+                                            height: theme.custom ? 7 : 22
                                             color: theme.modelData.swatch[1] || "transparent"
                                         }
                                     }
@@ -115,6 +125,35 @@ PageScroll {
                                     }
                                 }
                             }
+                        }
+                    }
+                }
+
+                Repeater {
+                    model: System.customTheme ? [
+                        { shell: true, text: qsTr("Taskbar, Start and top bar") },
+                        { shell: false, text: qsTr("App windows") }
+                    ] : []
+
+                    RowLayout {
+                        id: half
+                        required property var modelData
+                        required property int index
+                        Layout.fillWidth: true
+                        Layout.topMargin: index === 0 ? 6 : 0
+                        spacing: 12
+
+                        UI.Label {
+                            Layout.fillWidth: true
+                            text: half.modelData.text
+                        }
+
+                        UI.ComboBox {
+                            Accessible.name: half.modelData.text
+                            model: [{ value: "light", text: qsTr("Light") }, { value: "dark", text: qsTr("Dark") }]
+                            readonly property bool lightNow: half.modelData.shell ? System.shellTheme === "light" : System.colourScheme === "WildOSLight"
+                            currentIndex: lightNow ? 0 : 1
+                            onActivated: index => half.modelData.shell ? System.setShellTheme(model[index].value) : System.setAppsTheme(model[index].value)
                         }
                     }
                 }

@@ -1178,6 +1178,14 @@
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>Walang password ang account mo, kaya mga account lang ng ibang tao ang pinoprotektahan nito.</translation>
         </message>
+        <message>
+            <source>Restart at the first fault in the system</source>
+            <translation>Mag-restart sa unang fault sa system</translation>
+        </message>
+        <message>
+            <source>Makes some attacks harder. Unsaved work is lost, and a faulty driver can set it off.</source>
+            <translation>Pinapahirap ang ilang pag-atake. Mawawala ang hindi na-save na gawa, at puwede itong ma-trigger ng sirang driver.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -3756,6 +3764,21 @@
         <message>
             <source>All your games from every launcher in one place. Get it from the Store</source>
             <translation>Lahat ng laro mo mula sa bawat launcher, nasa iisang lugar. Kunin ito sa Store</translation>
+        </message>
+    </context>
+    <context>
+        <name>ChargeLimit</name>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>Walang binago dahil hindi ibinigay ang password.</translation>
+        </message>
+        <message>
+            <source>This laptop doesn't take a limit of %1%, so nothing was changed.</source>
+            <translation>Hindi tumatanggap ang laptop na ito ng limitasyong %1%, kaya walang binago.</translation>
+        </message>
+        <message>
+            <source>The setting could not be changed.</source>
+            <translation>Hindi mabago ang setting.</translation>
         </message>
     </context>
     <context>
@@ -12897,6 +12920,54 @@
             <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a network, and sends nothing about you.</source>
             <translation>Para sa Wi-Fi ng mga hotel at café. Nagtatanong sa wildos.io tuwing sasali ka sa isang network, at walang ipinapadalang tungkol sa iyo.</translation>
         </message>
+        <message>
+            <source>Connection details</source>
+            <translation>Mga detalye ng koneksyon</translation>
+        </message>
+        <message>
+            <source>Server, keys, addresses and DNS</source>
+            <translation>Server, mga key, mga address at DNS</translation>
+        </message>
+        <message>
+            <source>Server and DNS</source>
+            <translation>Server at DNS</translation>
+        </message>
+        <message>
+            <source>This VPN has more than one server. The first is shown, and the others stay as they are.</source>
+            <translation>Higit sa isa ang server ng VPN na ito. Ang una ang ipinapakita, at mananatili ang iba sa dati.</translation>
+        </message>
+        <message>
+            <source>Everything else from the provider's file stays as it is.</source>
+            <translation>Mananatili sa dati ang lahat ng iba pang nasa file ng provider.</translation>
+        </message>
+        <message>
+            <source>Allowed addresses</source>
+            <translation>Mga pinapayagang address</translation>
+        </message>
+        <message>
+            <source>Saved. Leave this empty to keep it</source>
+            <translation>Naka-save. Iwanang walang laman para panatilihin</translation>
+        </message>
+        <message>
+            <source>Preshared key, if your provider gave one</source>
+            <translation>Preshared key, kung nagbigay ang provider mo</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Password</translation>
+        </message>
+        <message>
+            <source>Leave this empty to keep the saved one</source>
+            <translation>Iwanang walang laman para panatilihin ang naka-save</translation>
+        </message>
+        <message>
+            <source>Show the saved password</source>
+            <translation>Ipakita ang naka-save na password</translation>
+        </message>
+        <message>
+            <source>Show the saved keys</source>
+            <translation>Ipakita ang mga naka-save na key</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -13170,6 +13241,46 @@
         <message>
             <source>The sign-in page choice was not changed</source>
             <translation>Hindi nabago ang pagpipilian sa sign-in page</translation>
+        </message>
+        <message>
+            <source>Type the server with its port, such as vpn.example.com:1194.</source>
+            <translation>I-type ang server kasama ang port nito, gaya ng vpn.example.com:1194.</translation>
+        </message>
+        <message>
+            <source>The preshared key is 44 characters ending in =.</source>
+            <translation>Ang preshared key ay may 44 na character at nagtatapos sa =.</translation>
+        </message>
+        <message>
+            <source>Type which addresses go through the VPN. 0.0.0.0/0, ::/0 is all of them.</source>
+            <translation>I-type kung aling mga address ang dadaan sa VPN. Ang 0.0.0.0/0, ::/0 ay lahat ng ito.</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv6 address on the VPN as well.</source>
+            <translation>Kailangan ng DNS server na %1 na may IPv6 address din ang VPN.</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv4 address on the VPN as well.</source>
+            <translation>Kailangan ng DNS server na %1 na may IPv4 address din ang VPN.</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not hand over what is saved.</source>
+            <translation>Hindi ibinigay ng NetworkManager ang naka-save.</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not accept this, so the VPN is saved as it was.</source>
+            <translation>Hindi ito tinanggap ng NetworkManager, kaya nanatiling naka-save ang VPN gaya ng dati.</translation>
+        </message>
+        <message>
+            <source>%1 changed</source>
+            <translation>Nabago ang %1</translation>
+        </message>
+        <message>
+            <source>Turn it off and on again to use the new details.</source>
+            <translation>I-off ito at i-on ulit para magamit ang mga bagong detalye.</translation>
+        </message>
+        <message>
+            <source>The new details are used the next time it connects.</source>
+            <translation>Gagamitin ang mga bagong detalye sa susunod na kumonekta ito.</translation>
         </message>
     </context>
     <context>
@@ -14832,6 +14943,18 @@
             <source>Along the bottom of the screen like Windows, or upright on the left or right</source>
             <translation>Sa ibaba ng screen gaya ng Windows, o patayo sa kaliwa o kanan</translation>
         </message>
+        <message>
+            <source>Custom</source>
+            <translation>Custom</translation>
+        </message>
+        <message>
+            <source>Taskbar, Start and top bar</source>
+            <translation>Taskbar, Start at top bar</translation>
+        </message>
+        <message>
+            <source>App windows</source>
+            <translation>Mga window ng app</translation>
+        </message>
     </context>
     <context>
         <name>PhoneLink</name>
@@ -15497,6 +15620,22 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>Kapag mas mababa sa charge na ito, lilipat ang power mode sa Pinakamahabang baterya, hanggang magsaksak ka.</translation>
+        </message>
+        <message>
+            <source>Charge limit</source>
+            <translation>Limitasyon sa pag-charge</translation>
+        </message>
+        <message>
+            <source>The battery stops charging at %1%. Turn this off before a day away from a socket.</source>
+            <translation>Humihinto sa pag-charge ang baterya sa %1%. I-off ito bago ang isang araw na malayo sa saksakan.</translation>
+        </message>
+        <message>
+            <source>A battery lasts more years when it isn't kept full. Useful for a laptop that is mostly plugged in.</source>
+            <translation>Mas maraming taon ang itatagal ng baterya kapag hindi ito laging puno. Kapaki-pakinabang sa laptop na madalas nakasaksak.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Naka-off</translation>
         </message>
     </context>
     <context>
@@ -23798,6 +23937,22 @@
             <source>Scrolling speed</source>
             <translation>Bilis ng pag-scroll</translation>
         </message>
+        <message>
+            <source>Press to right-click</source>
+            <translation>Pindutin para mag-right-click</translation>
+        </message>
+        <message>
+            <source>Tapping with two fingers right-clicks with either choice</source>
+            <translation>Nagra-right-click ang pag-tap gamit ang dalawang daliri sa alinmang pagpipilian</translation>
+        </message>
+        <message>
+            <source>Bottom right corner</source>
+            <translation>Kanang ibabang sulok</translation>
+        </message>
+        <message>
+            <source>Anywhere with two fingers</source>
+            <translation>Kahit saan gamit ang dalawang daliri</translation>
+        </message>
     </context>
     <context>
         <name>TouchscreenPage</name>
@@ -26775,6 +26930,14 @@
         <message>
             <source>Every week</source>
             <translation>Bawat linggo</translation>
+        </message>
+        <message>
+            <source>Open the Windows desktop full screen</source>
+            <translation>Buksan ang Windows desktop sa buong screen</translation>
+        </message>
+        <message>
+            <source>To leave full screen, press Ctrl+Alt+Enter or move the pointer to the top of the screen. The same keys make the window full screen at any time.</source>
+            <translation>Para umalis sa buong screen, pindutin ang Ctrl+Alt+Enter o ilipat ang pointer sa itaas ng screen. Ginagawa ring buong screen ng mga key na iyon ang window anumang oras.</translation>
         </message>
     </context>
     <context>

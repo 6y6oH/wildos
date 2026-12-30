@@ -1178,6 +1178,14 @@
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>आपके खाते में पासवर्ड नहीं है, इसलिए यह केवल दूसरे लोगों के खातों की सुरक्षा करता है।</translation>
         </message>
+        <message>
+            <source>Restart at the first fault in the system</source>
+            <translation>सिस्टम में पहली गड़बड़ी पर रीस्टार्ट करें</translation>
+        </message>
+        <message>
+            <source>Makes some attacks harder. Unsaved work is lost, and a faulty driver can set it off.</source>
+            <translation>कुछ हमलों को मुश्किल बनाता है। बिना सहेजा काम खो जाता है, और खराब ड्राइवर से भी रीस्टार्ट हो सकता है।</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -3756,6 +3764,21 @@
         <message>
             <source>All your games from every launcher in one place. Get it from the Store</source>
             <translation>हर लॉन्चर के आपके सभी गेम एक ही जगह। इसे Store से पाएँ</translation>
+        </message>
+    </context>
+    <context>
+        <name>ChargeLimit</name>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>कुछ नहीं बदला, क्योंकि पासवर्ड नहीं दिया गया।</translation>
+        </message>
+        <message>
+            <source>This laptop doesn't take a limit of %1%, so nothing was changed.</source>
+            <translation>यह लैपटॉप %1% की सीमा नहीं लेता, इसलिए कुछ नहीं बदला गया।</translation>
+        </message>
+        <message>
+            <source>The setting could not be changed.</source>
+            <translation>सेटिंग बदली नहीं जा सकी।</translation>
         </message>
     </context>
     <context>
@@ -12897,6 +12920,54 @@
             <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a network, and sends nothing about you.</source>
             <translation>होटल और कैफ़े के Wi-Fi के लिए। हर बार किसी नेटवर्क से जुड़ने पर wildos.io से पूछता है, और आपके बारे में कुछ नहीं भेजता।</translation>
         </message>
+        <message>
+            <source>Connection details</source>
+            <translation>कनेक्शन का विवरण</translation>
+        </message>
+        <message>
+            <source>Server, keys, addresses and DNS</source>
+            <translation>सर्वर, कुंजियाँ, पते और DNS</translation>
+        </message>
+        <message>
+            <source>Server and DNS</source>
+            <translation>सर्वर और DNS</translation>
+        </message>
+        <message>
+            <source>This VPN has more than one server. The first is shown, and the others stay as they are.</source>
+            <translation>इस VPN में एक से ज़्यादा सर्वर हैं। पहला दिखाया गया है, और बाकी वैसे ही रहेंगे।</translation>
+        </message>
+        <message>
+            <source>Everything else from the provider's file stays as it is.</source>
+            <translation>प्रदाता की फ़ाइल की बाकी सभी चीज़ें वैसी ही रहेंगी।</translation>
+        </message>
+        <message>
+            <source>Allowed addresses</source>
+            <translation>अनुमत पते</translation>
+        </message>
+        <message>
+            <source>Saved. Leave this empty to keep it</source>
+            <translation>सहेजी गई है। इसे रखने के लिए खाली छोड़ें</translation>
+        </message>
+        <message>
+            <source>Preshared key, if your provider gave one</source>
+            <translation>प्रीशेयर्ड कुंजी, अगर आपके प्रदाता ने दी हो</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>पासवर्ड</translation>
+        </message>
+        <message>
+            <source>Leave this empty to keep the saved one</source>
+            <translation>सहेजा गया पासवर्ड रखने के लिए खाली छोड़ें</translation>
+        </message>
+        <message>
+            <source>Show the saved password</source>
+            <translation>सहेजा गया पासवर्ड दिखाएँ</translation>
+        </message>
+        <message>
+            <source>Show the saved keys</source>
+            <translation>सहेजी गई कुंजियाँ दिखाएँ</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -13170,6 +13241,46 @@
         <message>
             <source>The sign-in page choice was not changed</source>
             <translation>साइन-इन पेज का विकल्प नहीं बदला गया</translation>
+        </message>
+        <message>
+            <source>Type the server with its port, such as vpn.example.com:1194.</source>
+            <translation>सर्वर को उसके पोर्ट के साथ टाइप करें, जैसे vpn.example.com:1194।</translation>
+        </message>
+        <message>
+            <source>The preshared key is 44 characters ending in =.</source>
+            <translation>प्रीशेयर्ड कुंजी 44 वर्णों की होती है और = पर खत्म होती है।</translation>
+        </message>
+        <message>
+            <source>Type which addresses go through the VPN. 0.0.0.0/0, ::/0 is all of them.</source>
+            <translation>टाइप करें कि कौन से पते VPN से होकर जाएँ। 0.0.0.0/0, ::/0 का मतलब सभी पते है।</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv6 address on the VPN as well.</source>
+            <translation>DNS सर्वर %1 के लिए VPN पर IPv6 पता भी होना ज़रूरी है।</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv4 address on the VPN as well.</source>
+            <translation>DNS सर्वर %1 के लिए VPN पर IPv4 पता भी होना ज़रूरी है।</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not hand over what is saved.</source>
+            <translation>NetworkManager ने सहेजी गई जानकारी नहीं दी।</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not accept this, so the VPN is saved as it was.</source>
+            <translation>NetworkManager ने इसे स्वीकार नहीं किया, इसलिए VPN पहले जैसा ही सहेजा हुआ है।</translation>
+        </message>
+        <message>
+            <source>%1 changed</source>
+            <translation>%1 बदला गया</translation>
+        </message>
+        <message>
+            <source>Turn it off and on again to use the new details.</source>
+            <translation>नया विवरण इस्तेमाल करने के लिए इसे बंद करके फिर से चालू करें।</translation>
+        </message>
+        <message>
+            <source>The new details are used the next time it connects.</source>
+            <translation>अगली बार कनेक्ट होने पर नया विवरण इस्तेमाल होगा।</translation>
         </message>
     </context>
     <context>
@@ -14832,6 +14943,18 @@
             <source>Along the bottom of the screen like Windows, or upright on the left or right</source>
             <translation>Windows की तरह स्क्रीन के नीचे, या बाईं या दाईं ओर खड़ा</translation>
         </message>
+        <message>
+            <source>Custom</source>
+            <translation>कस्टम</translation>
+        </message>
+        <message>
+            <source>Taskbar, Start and top bar</source>
+            <translation>टास्कबार, प्रारंभ और शीर्ष बार</translation>
+        </message>
+        <message>
+            <source>App windows</source>
+            <translation>ऐप विंडो</translation>
+        </message>
     </context>
     <context>
         <name>PhoneLink</name>
@@ -15497,6 +15620,22 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>इस चार्ज से नीचे पावर मोड प्लग इन करने तक सबसे अच्छी बैटरी लाइफ़ पर चला जाता है।</translation>
+        </message>
+        <message>
+            <source>Charge limit</source>
+            <translation>चार्ज सीमा</translation>
+        </message>
+        <message>
+            <source>The battery stops charging at %1%. Turn this off before a day away from a socket.</source>
+            <translation>बैटरी %1% पर चार्ज होना बंद कर देती है। जिस दिन सॉकेट पास न हो, उससे पहले इसे बंद कर दें।</translation>
+        </message>
+        <message>
+            <source>A battery lasts more years when it isn't kept full. Useful for a laptop that is mostly plugged in.</source>
+            <translation>बैटरी को हमेशा पूरा चार्ज न रखा जाए तो वह ज़्यादा साल चलती है। ज़्यादातर प्लग इन रहने वाले लैपटॉप के लिए उपयोगी।</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>बंद</translation>
         </message>
     </context>
     <context>
@@ -23798,6 +23937,22 @@
             <source>Scrolling speed</source>
             <translation>स्क्रॉल करने की गति</translation>
         </message>
+        <message>
+            <source>Press to right-click</source>
+            <translation>राइट-क्लिक के लिए दबाएँ</translation>
+        </message>
+        <message>
+            <source>Tapping with two fingers right-clicks with either choice</source>
+            <translation>दोनों विकल्पों में दो उँगलियों से टैप करने पर राइट-क्लिक होता है</translation>
+        </message>
+        <message>
+            <source>Bottom right corner</source>
+            <translation>निचला दायाँ कोना</translation>
+        </message>
+        <message>
+            <source>Anywhere with two fingers</source>
+            <translation>दो उँगलियों से कहीं भी</translation>
+        </message>
     </context>
     <context>
         <name>TouchscreenPage</name>
@@ -26775,6 +26930,14 @@
         <message>
             <source>Every week</source>
             <translation>हर हफ़्ते</translation>
+        </message>
+        <message>
+            <source>Open the Windows desktop full screen</source>
+            <translation>Windows डेस्कटॉप को पूरी स्क्रीन पर खोलें</translation>
+        </message>
+        <message>
+            <source>To leave full screen, press Ctrl+Alt+Enter or move the pointer to the top of the screen. The same keys make the window full screen at any time.</source>
+            <translation>पूरी स्क्रीन से बाहर निकलने के लिए Ctrl+Alt+Enter दबाएँ या पॉइंटर को स्क्रीन के सबसे ऊपर ले जाएँ। यही कुंजियाँ किसी भी समय विंडो को पूरी स्क्रीन पर कर देती हैं।</translation>
         </message>
     </context>
     <context>

@@ -1178,6 +1178,14 @@
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>你的账户没有密码，因此这只能保护其他人的账户。</translation>
         </message>
+        <message>
+            <source>Restart at the first fault in the system</source>
+            <translation>系统首次出现故障时重启</translation>
+        </message>
+        <message>
+            <source>Makes some attacks harder. Unsaved work is lost, and a faulty driver can set it off.</source>
+            <translation>使某些攻击更难得逞。未保存的工作会丢失，有问题的驱动程序也可能触发重启。</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -3753,6 +3761,21 @@
         <message>
             <source>All your games from every launcher in one place. Get it from the Store</source>
             <translation>所有启动器里的游戏，一处尽览。从 Store 获取</translation>
+        </message>
+    </context>
+    <context>
+        <name>ChargeLimit</name>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>未输入密码，因此没有做任何更改。</translation>
+        </message>
+        <message>
+            <source>This laptop doesn't take a limit of %1%, so nothing was changed.</source>
+            <translation>这台笔记本电脑不支持 %1% 的上限，因此未做任何更改。</translation>
+        </message>
+        <message>
+            <source>The setting could not be changed.</source>
+            <translation>无法更改该设置。</translation>
         </message>
     </context>
     <context>
@@ -12889,6 +12912,54 @@
             <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a network, and sends nothing about you.</source>
             <translation>适用于酒店和咖啡馆的 Wi-Fi。每次加入网络时都会询问 wildos.io，不会发送任何关于你的信息。</translation>
         </message>
+        <message>
+            <source>Connection details</source>
+            <translation>连接详细信息</translation>
+        </message>
+        <message>
+            <source>Server, keys, addresses and DNS</source>
+            <translation>服务器、密钥、地址和 DNS</translation>
+        </message>
+        <message>
+            <source>Server and DNS</source>
+            <translation>服务器和 DNS</translation>
+        </message>
+        <message>
+            <source>This VPN has more than one server. The first is shown, and the others stay as they are.</source>
+            <translation>此 VPN 有多个服务器。这里显示第一个，其他服务器保持不变。</translation>
+        </message>
+        <message>
+            <source>Everything else from the provider's file stays as it is.</source>
+            <translation>提供商文件中的其他内容保持不变。</translation>
+        </message>
+        <message>
+            <source>Allowed addresses</source>
+            <translation>允许的地址</translation>
+        </message>
+        <message>
+            <source>Saved. Leave this empty to keep it</source>
+            <translation>已保存。留空则保持不变</translation>
+        </message>
+        <message>
+            <source>Preshared key, if your provider gave one</source>
+            <translation>预共享密钥（如果提供商给了你）</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>密码</translation>
+        </message>
+        <message>
+            <source>Leave this empty to keep the saved one</source>
+            <translation>留空则保留已保存的密码</translation>
+        </message>
+        <message>
+            <source>Show the saved password</source>
+            <translation>显示已保存的密码</translation>
+        </message>
+        <message>
+            <source>Show the saved keys</source>
+            <translation>显示已保存的密钥</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -13162,6 +13233,46 @@
         <message>
             <source>The sign-in page choice was not changed</source>
             <translation>登录页面的选项未更改</translation>
+        </message>
+        <message>
+            <source>Type the server with its port, such as vpn.example.com:1194.</source>
+            <translation>请输入服务器及其端口，例如 vpn.example.com:1194。</translation>
+        </message>
+        <message>
+            <source>The preshared key is 44 characters ending in =.</source>
+            <translation>预共享密钥共 44 个字符，以 = 结尾。</translation>
+        </message>
+        <message>
+            <source>Type which addresses go through the VPN. 0.0.0.0/0, ::/0 is all of them.</source>
+            <translation>请输入哪些地址通过 VPN。0.0.0.0/0, ::/0 表示所有地址。</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv6 address on the VPN as well.</source>
+            <translation>DNS 服务器 %1 还需要 VPN 具有 IPv6 地址。</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv4 address on the VPN as well.</source>
+            <translation>DNS 服务器 %1 还需要 VPN 具有 IPv4 地址。</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not hand over what is saved.</source>
+            <translation>NetworkManager 没有提供已保存的内容。</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not accept this, so the VPN is saved as it was.</source>
+            <translation>NetworkManager 未接受此更改，因此 VPN 仍按原样保存。</translation>
+        </message>
+        <message>
+            <source>%1 changed</source>
+            <translation>已更改 %1</translation>
+        </message>
+        <message>
+            <source>Turn it off and on again to use the new details.</source>
+            <translation>将其关闭再重新打开，即可使用新的详细信息。</translation>
+        </message>
+        <message>
+            <source>The new details are used the next time it connects.</source>
+            <translation>下次连接时将使用新的详细信息。</translation>
         </message>
     </context>
     <context>
@@ -14824,6 +14935,18 @@
             <source>Along the bottom of the screen like Windows, or upright on the left or right</source>
             <translation>像 Windows 一样沿屏幕底部，或竖直放在左侧或右侧</translation>
         </message>
+        <message>
+            <source>Custom</source>
+            <translation>自定义</translation>
+        </message>
+        <message>
+            <source>Taskbar, Start and top bar</source>
+            <translation>任务栏、“开始”和顶栏</translation>
+        </message>
+        <message>
+            <source>App windows</source>
+            <translation>应用窗口</translation>
+        </message>
     </context>
     <context>
         <name>PhoneLink</name>
@@ -15485,6 +15608,22 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>电量低于此值时，电源模式会切换为“最佳电池续航”，直到接通电源。</translation>
+        </message>
+        <message>
+            <source>Charge limit</source>
+            <translation>充电上限</translation>
+        </message>
+        <message>
+            <source>The battery stops charging at %1%. Turn this off before a day away from a socket.</source>
+            <translation>电池充到 %1% 时停止充电。如果要一整天无法使用电源插座，请提前关闭此选项。</translation>
+        </message>
+        <message>
+            <source>A battery lasts more years when it isn't kept full. Useful for a laptop that is mostly plugged in.</source>
+            <translation>不一直保持满电，电池可以多用几年。适合大部分时间接通电源的笔记本电脑。</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>关</translation>
         </message>
     </context>
     <context>
@@ -23783,6 +23922,22 @@
             <source>Scrolling speed</source>
             <translation>滚动速度</translation>
         </message>
+        <message>
+            <source>Press to right-click</source>
+            <translation>按压以右键单击</translation>
+        </message>
+        <message>
+            <source>Tapping with two fingers right-clicks with either choice</source>
+            <translation>无论选择哪一项，双指轻点都是右键单击</translation>
+        </message>
+        <message>
+            <source>Bottom right corner</source>
+            <translation>右下角</translation>
+        </message>
+        <message>
+            <source>Anywhere with two fingers</source>
+            <translation>双指按压任意位置</translation>
+        </message>
     </context>
     <context>
         <name>TouchscreenPage</name>
@@ -26757,6 +26912,14 @@
         <message>
             <source>Every week</source>
             <translation>每周</translation>
+        </message>
+        <message>
+            <source>Open the Windows desktop full screen</source>
+            <translation>全屏打开 Windows 桌面</translation>
+        </message>
+        <message>
+            <source>To leave full screen, press Ctrl+Alt+Enter or move the pointer to the top of the screen. The same keys make the window full screen at any time.</source>
+            <translation>要退出全屏，请按 Ctrl+Alt+Enter 或将指针移到屏幕顶部。随时按相同的键即可让窗口全屏显示。</translation>
         </message>
     </context>
     <context>

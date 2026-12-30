@@ -1178,6 +1178,14 @@
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>Hesabınızın parolası yok, bu yüzden bu yalnızca diğer kişilerin hesaplarını korur.</translation>
         </message>
+        <message>
+            <source>Restart at the first fault in the system</source>
+            <translation>Sistemdeki ilk hatada yeniden başlat</translation>
+        </message>
+        <message>
+            <source>Makes some attacks harder. Unsaved work is lost, and a faulty driver can set it off.</source>
+            <translation>Bazı saldırıları zorlaştırır. Kaydedilmemiş çalışmalar kaybolur ve hatalı bir sürücü bunu tetikleyebilir.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -3753,6 +3761,21 @@
         <message>
             <source>All your games from every launcher in one place. Get it from the Store</source>
             <translation>Tüm başlatıcılardaki oyunlarınız tek bir yerde. Store'dan edinin</translation>
+        </message>
+    </context>
+    <context>
+        <name>ChargeLimit</name>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>Parola girilmediği için hiçbir şey değiştirilmedi.</translation>
+        </message>
+        <message>
+            <source>This laptop doesn't take a limit of %1%, so nothing was changed.</source>
+            <translation>Bu dizüstü bilgisayar %%1 sınırını kabul etmiyor, bu yüzden hiçbir şey değiştirilmedi.</translation>
+        </message>
+        <message>
+            <source>The setting could not be changed.</source>
+            <translation>Ayar değiştirilemedi.</translation>
         </message>
     </context>
     <context>
@@ -12889,6 +12912,54 @@
             <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a network, and sends nothing about you.</source>
             <translation>Otel ve kafe Wi-Fi ağları için. Bir ağa her katıldığınızda wildos.io adresine sorar ve sizinle ilgili hiçbir şey göndermez.</translation>
         </message>
+        <message>
+            <source>Connection details</source>
+            <translation>Bağlantı ayrıntıları</translation>
+        </message>
+        <message>
+            <source>Server, keys, addresses and DNS</source>
+            <translation>Sunucu, anahtarlar, adresler ve DNS</translation>
+        </message>
+        <message>
+            <source>Server and DNS</source>
+            <translation>Sunucu ve DNS</translation>
+        </message>
+        <message>
+            <source>This VPN has more than one server. The first is shown, and the others stay as they are.</source>
+            <translation>Bu VPN'in birden fazla sunucusu var. İlki gösteriliyor, diğerleri olduğu gibi kalır.</translation>
+        </message>
+        <message>
+            <source>Everything else from the provider's file stays as it is.</source>
+            <translation>Sağlayıcının dosyasındaki diğer her şey olduğu gibi kalır.</translation>
+        </message>
+        <message>
+            <source>Allowed addresses</source>
+            <translation>İzin verilen adresler</translation>
+        </message>
+        <message>
+            <source>Saved. Leave this empty to keep it</source>
+            <translation>Kayıtlı. Korumak için burayı boş bırakın</translation>
+        </message>
+        <message>
+            <source>Preshared key, if your provider gave one</source>
+            <translation>Önceden paylaşılan anahtar, sağlayıcınız verdiyse</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Parola</translation>
+        </message>
+        <message>
+            <source>Leave this empty to keep the saved one</source>
+            <translation>Kayıtlı olanı korumak için burayı boş bırakın</translation>
+        </message>
+        <message>
+            <source>Show the saved password</source>
+            <translation>Kayıtlı parolayı göster</translation>
+        </message>
+        <message>
+            <source>Show the saved keys</source>
+            <translation>Kayıtlı anahtarları göster</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -13162,6 +13233,46 @@
         <message>
             <source>The sign-in page choice was not changed</source>
             <translation>Oturum açma sayfası seçimi değiştirilmedi</translation>
+        </message>
+        <message>
+            <source>Type the server with its port, such as vpn.example.com:1194.</source>
+            <translation>Sunucuyu bağlantı noktasıyla birlikte yazın, örneğin vpn.example.com:1194.</translation>
+        </message>
+        <message>
+            <source>The preshared key is 44 characters ending in =.</source>
+            <translation>Önceden paylaşılan anahtar 44 karakterdir ve = ile biter.</translation>
+        </message>
+        <message>
+            <source>Type which addresses go through the VPN. 0.0.0.0/0, ::/0 is all of them.</source>
+            <translation>Hangi adreslerin VPN üzerinden gideceğini yazın. 0.0.0.0/0, ::/0 tüm adresler demektir.</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv6 address on the VPN as well.</source>
+            <translation>%1 DNS sunucusu için VPN'de bir IPv6 adresi de gerekir.</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv4 address on the VPN as well.</source>
+            <translation>%1 DNS sunucusu için VPN'de bir IPv4 adresi de gerekir.</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not hand over what is saved.</source>
+            <translation>NetworkManager kayıtlı bilgileri vermedi.</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not accept this, so the VPN is saved as it was.</source>
+            <translation>NetworkManager bunu kabul etmedi, bu yüzden VPN eski haliyle kayıtlı.</translation>
+        </message>
+        <message>
+            <source>%1 changed</source>
+            <translation>%1 değiştirildi</translation>
+        </message>
+        <message>
+            <source>Turn it off and on again to use the new details.</source>
+            <translation>Yeni ayrıntıları kullanmak için kapatıp yeniden açın.</translation>
+        </message>
+        <message>
+            <source>The new details are used the next time it connects.</source>
+            <translation>Yeni ayrıntılar bir sonraki bağlantıda kullanılır.</translation>
         </message>
     </context>
     <context>
@@ -14824,6 +14935,18 @@
             <source>Along the bottom of the screen like Windows, or upright on the left or right</source>
             <translation>Windows gibi ekranın altında veya solda ya da sağda dikey olarak</translation>
         </message>
+        <message>
+            <source>Custom</source>
+            <translation>Özel</translation>
+        </message>
+        <message>
+            <source>Taskbar, Start and top bar</source>
+            <translation>Görev çubuğu, Başlat ve üst çubuk</translation>
+        </message>
+        <message>
+            <source>App windows</source>
+            <translation>Uygulama pencereleri</translation>
+        </message>
     </context>
     <context>
         <name>PhoneLink</name>
@@ -15485,6 +15608,22 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>Bu şarjın altında güç modu, fişe takana kadar En iyi pil ömrü'ne geçer.</translation>
+        </message>
+        <message>
+            <source>Charge limit</source>
+            <translation>Şarj sınırı</translation>
+        </message>
+        <message>
+            <source>The battery stops charging at %1%. Turn this off before a day away from a socket.</source>
+            <translation>Pil %%1 düzeyinde şarj olmayı durdurur. Prizden uzak geçireceğiniz bir günden önce bunu kapatın.</translation>
+        </message>
+        <message>
+            <source>A battery lasts more years when it isn't kept full. Useful for a laptop that is mostly plugged in.</source>
+            <translation>Sürekli dolu tutulmayan pil daha uzun yıllar dayanır. Çoğunlukla prize takılı duran dizüstü bilgisayarlar için kullanışlıdır.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Kapalı</translation>
         </message>
     </context>
     <context>
@@ -23783,6 +23922,22 @@
             <source>Scrolling speed</source>
             <translation>Kaydırma hızı</translation>
         </message>
+        <message>
+            <source>Press to right-click</source>
+            <translation>Sağ tıklamak için basma</translation>
+        </message>
+        <message>
+            <source>Tapping with two fingers right-clicks with either choice</source>
+            <translation>İki parmakla dokunmak her iki seçenekte de sağ tıklar</translation>
+        </message>
+        <message>
+            <source>Bottom right corner</source>
+            <translation>Sağ alt köşe</translation>
+        </message>
+        <message>
+            <source>Anywhere with two fingers</source>
+            <translation>İki parmakla herhangi bir yer</translation>
+        </message>
     </context>
     <context>
         <name>TouchscreenPage</name>
@@ -26757,6 +26912,14 @@
         <message>
             <source>Every week</source>
             <translation>Her hafta</translation>
+        </message>
+        <message>
+            <source>Open the Windows desktop full screen</source>
+            <translation>Windows masaüstünü tam ekran aç</translation>
+        </message>
+        <message>
+            <source>To leave full screen, press Ctrl+Alt+Enter or move the pointer to the top of the screen. The same keys make the window full screen at any time.</source>
+            <translation>Tam ekrandan çıkmak için Ctrl+Alt+Enter tuşlarına basın veya işaretçiyi ekranın üst kenarına götürün. Aynı tuşlar pencereyi istediğiniz zaman tam ekran yapar.</translation>
         </message>
     </context>
     <context>

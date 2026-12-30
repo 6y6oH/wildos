@@ -1178,6 +1178,14 @@
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>Tililläsi ei ole salasanaa, joten tämä suojaa vain muiden tilejä.</translation>
         </message>
+        <message>
+            <source>Restart at the first fault in the system</source>
+            <translation>Käynnistä uudelleen järjestelmän ensimmäisestä viasta</translation>
+        </message>
+        <message>
+            <source>Makes some attacks harder. Unsaved work is lost, and a faulty driver can set it off.</source>
+            <translation>Vaikeuttaa joitakin hyökkäyksiä. Tallentamaton työ menetetään, ja viallinen ajuri voi laukaista uudelleenkäynnistyksen.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -3756,6 +3764,21 @@
         <message>
             <source>All your games from every launcher in one place. Get it from the Store</source>
             <translation>Kaikkien käynnistimien pelit yhdessä paikassa. Hanki se Storesta</translation>
+        </message>
+    </context>
+    <context>
+        <name>ChargeLimit</name>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>Mitään ei muutettu, koska salasanaa ei annettu.</translation>
+        </message>
+        <message>
+            <source>This laptop doesn't take a limit of %1%, so nothing was changed.</source>
+            <translation>Tämä kannettava ei tue rajaa %1 %, joten mitään ei muutettu.</translation>
+        </message>
+        <message>
+            <source>The setting could not be changed.</source>
+            <translation>Asetusta ei voitu muuttaa.</translation>
         </message>
     </context>
     <context>
@@ -12897,6 +12920,54 @@
             <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a network, and sends nothing about you.</source>
             <translation>Hotellien ja kahviloiden Wi-Fi-verkkoja varten. Kysyy osoitteesta wildos.io aina, kun liityt verkkoon, eikä lähetä mitään tietoja sinusta.</translation>
         </message>
+        <message>
+            <source>Connection details</source>
+            <translation>Yhteyden tiedot</translation>
+        </message>
+        <message>
+            <source>Server, keys, addresses and DNS</source>
+            <translation>Palvelin, avaimet, osoitteet ja DNS</translation>
+        </message>
+        <message>
+            <source>Server and DNS</source>
+            <translation>Palvelin ja DNS</translation>
+        </message>
+        <message>
+            <source>This VPN has more than one server. The first is shown, and the others stay as they are.</source>
+            <translation>Tällä VPN:llä on useampi kuin yksi palvelin. Ensimmäinen näytetään, ja muut pysyvät ennallaan.</translation>
+        </message>
+        <message>
+            <source>Everything else from the provider's file stays as it is.</source>
+            <translation>Kaikki muu palveluntarjoajan tiedostossa pysyy ennallaan.</translation>
+        </message>
+        <message>
+            <source>Allowed addresses</source>
+            <translation>Sallitut osoitteet</translation>
+        </message>
+        <message>
+            <source>Saved. Leave this empty to keep it</source>
+            <translation>Tallennettu. Säilytä jättämällä tyhjäksi</translation>
+        </message>
+        <message>
+            <source>Preshared key, if your provider gave one</source>
+            <translation>Esijaettu avain, jos palveluntarjoaja antoi sellaisen</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Salasana</translation>
+        </message>
+        <message>
+            <source>Leave this empty to keep the saved one</source>
+            <translation>Säilytä tallennettu jättämällä tyhjäksi</translation>
+        </message>
+        <message>
+            <source>Show the saved password</source>
+            <translation>Näytä tallennettu salasana</translation>
+        </message>
+        <message>
+            <source>Show the saved keys</source>
+            <translation>Näytä tallennetut avaimet</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -13170,6 +13241,46 @@
         <message>
             <source>The sign-in page choice was not changed</source>
             <translation>Kirjautumissivujen valintaa ei muutettu</translation>
+        </message>
+        <message>
+            <source>Type the server with its port, such as vpn.example.com:1194.</source>
+            <translation>Kirjoita palvelin ja sen portti, esimerkiksi vpn.example.com:1194.</translation>
+        </message>
+        <message>
+            <source>The preshared key is 44 characters ending in =.</source>
+            <translation>Esijaettu avain on 44 merkkiä pitkä ja päättyy merkkiin =.</translation>
+        </message>
+        <message>
+            <source>Type which addresses go through the VPN. 0.0.0.0/0, ::/0 is all of them.</source>
+            <translation>Kirjoita, mitkä osoitteet kulkevat VPN:n kautta. 0.0.0.0/0, ::/0 tarkoittaa kaikkia.</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv6 address on the VPN as well.</source>
+            <translation>DNS-palvelin %1 edellyttää, että VPN:llä on myös IPv6-osoite.</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv4 address on the VPN as well.</source>
+            <translation>DNS-palvelin %1 edellyttää, että VPN:llä on myös IPv4-osoite.</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not hand over what is saved.</source>
+            <translation>NetworkManager ei antanut tallennettuja tietoja.</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not accept this, so the VPN is saved as it was.</source>
+            <translation>NetworkManager ei hyväksynyt tätä, joten VPN säilyi tallennettuna entisellään.</translation>
+        </message>
+        <message>
+            <source>%1 changed</source>
+            <translation>%1 muutettu</translation>
+        </message>
+        <message>
+            <source>Turn it off and on again to use the new details.</source>
+            <translation>Ota uudet tiedot käyttöön katkaisemalla yhteys ja yhdistämällä uudelleen.</translation>
+        </message>
+        <message>
+            <source>The new details are used the next time it connects.</source>
+            <translation>Uusia tietoja käytetään, kun yhteys muodostetaan seuraavan kerran.</translation>
         </message>
     </context>
     <context>
@@ -14832,6 +14943,18 @@
             <source>Along the bottom of the screen like Windows, or upright on the left or right</source>
             <translation>Näytön alareunassa kuten Windowsissa tai pystysuorana vasemmalla tai oikealla</translation>
         </message>
+        <message>
+            <source>Custom</source>
+            <translation>Mukautettu</translation>
+        </message>
+        <message>
+            <source>Taskbar, Start and top bar</source>
+            <translation>Tehtäväpalkki, Käynnistä ja yläpalkki</translation>
+        </message>
+        <message>
+            <source>App windows</source>
+            <translation>Sovellusikkunat</translation>
+        </message>
     </context>
     <context>
         <name>PhoneLink</name>
@@ -15497,6 +15620,22 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>Tämän varaustason alapuolella virtatilaksi vaihtuu Paras akunkesto, kunnes kytket verkkovirtaan.</translation>
+        </message>
+        <message>
+            <source>Charge limit</source>
+            <translation>Latausraja</translation>
+        </message>
+        <message>
+            <source>The battery stops charging at %1%. Turn this off before a day away from a socket.</source>
+            <translation>Akku lopettaa latautumisen, kun varaus on %1 %. Poista tämä käytöstä ennen päivää ilman pistorasiaa.</translation>
+        </message>
+        <message>
+            <source>A battery lasts more years when it isn't kept full. Useful for a laptop that is mostly plugged in.</source>
+            <translation>Akku kestää useampia vuosia, kun sitä ei pidetä täynnä. Hyödyllinen kannettavalle, joka on enimmäkseen kytkettynä verkkovirtaan.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Pois käytöstä</translation>
         </message>
     </context>
     <context>
@@ -23798,6 +23937,22 @@
             <source>Scrolling speed</source>
             <translation>Vierityksen nopeus</translation>
         </message>
+        <message>
+            <source>Press to right-click</source>
+            <translation>Kakkospainike painamalla</translation>
+        </message>
+        <message>
+            <source>Tapping with two fingers right-clicks with either choice</source>
+            <translation>Kahden sormen napautus toimii kakkospainikkeena kummallakin valinnalla</translation>
+        </message>
+        <message>
+            <source>Bottom right corner</source>
+            <translation>Oikea alakulma</translation>
+        </message>
+        <message>
+            <source>Anywhere with two fingers</source>
+            <translation>Missä tahansa kahdella sormella</translation>
+        </message>
     </context>
     <context>
         <name>TouchscreenPage</name>
@@ -26775,6 +26930,14 @@
         <message>
             <source>Every week</source>
             <translation>Joka viikko</translation>
+        </message>
+        <message>
+            <source>Open the Windows desktop full screen</source>
+            <translation>Avaa Windows-työpöytä koko näytössä</translation>
+        </message>
+        <message>
+            <source>To leave full screen, press Ctrl+Alt+Enter or move the pointer to the top of the screen. The same keys make the window full screen at any time.</source>
+            <translation>Poistu koko näytöstä painamalla Ctrl+Alt+Enter tai siirtämällä osoitin näytön yläreunaan. Samat näppäimet vaihtavat ikkunan koko näyttöön milloin tahansa.</translation>
         </message>
     </context>
     <context>

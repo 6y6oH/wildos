@@ -64,7 +64,9 @@ Rectangle {
         width: 120
         height: 16
         radius: UI.Style.radiusXs
-        color: UI.Style.glassBar
+        // Custom can have a taskbar of the other kind than this window.
+        color: !System.customTheme || (System.shellTheme === "dark") === UI.Style.dark ? UI.Style.glassBar
+            : UI.Style.dark ? Qt.rgba(243 / 255, 243 / 255, 243 / 255, 0.92) : Qt.rgba(24 / 255, 26 / 255, 34 / 255, 0.92)
     }
 
     Rectangle {

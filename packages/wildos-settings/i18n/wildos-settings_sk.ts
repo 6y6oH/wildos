@@ -1178,6 +1178,14 @@
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>Vaše konto nemá heslo, takže táto možnosť chráni len kontá iných ľudí.</translation>
         </message>
+        <message>
+            <source>Restart at the first fault in the system</source>
+            <translation>Reštartovať pri prvej chybe systému</translation>
+        </message>
+        <message>
+            <source>Makes some attacks harder. Unsaved work is lost, and a faulty driver can set it off.</source>
+            <translation>Sťažuje niektoré útoky. Neuložená práca sa stratí a reštart môže vyvolať aj chybný ovládač.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -3759,6 +3767,21 @@
         <message>
             <source>All your games from every launcher in one place. Get it from the Store</source>
             <translation>Všetky vaše hry zo všetkých launcherov na jednom mieste. Na stiahnutie v Store</translation>
+        </message>
+    </context>
+    <context>
+        <name>ChargeLimit</name>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>Nič sa nezmenilo, pretože nebolo zadané heslo.</translation>
+        </message>
+        <message>
+            <source>This laptop doesn't take a limit of %1%, so nothing was changed.</source>
+            <translation>Tento notebook nepodporuje limit %1%, preto sa nič nezmenilo.</translation>
+        </message>
+        <message>
+            <source>The setting could not be changed.</source>
+            <translation>Nastavenie sa nepodarilo zmeniť.</translation>
         </message>
     </context>
     <context>
@@ -12905,6 +12928,54 @@
             <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a network, and sends nothing about you.</source>
             <translation>Pre Wi-Fi v hoteloch a kaviarňach. Pri každom pripojení k sieti sa opýta wildos.io a neposiela o vás žiadne údaje.</translation>
         </message>
+        <message>
+            <source>Connection details</source>
+            <translation>Podrobnosti o pripojení</translation>
+        </message>
+        <message>
+            <source>Server, keys, addresses and DNS</source>
+            <translation>Server, kľúče, adresy a DNS</translation>
+        </message>
+        <message>
+            <source>Server and DNS</source>
+            <translation>Server a DNS</translation>
+        </message>
+        <message>
+            <source>This VPN has more than one server. The first is shown, and the others stay as they are.</source>
+            <translation>Táto sieť VPN má viac serverov. Zobrazený je prvý a ostatné zostanú bez zmeny.</translation>
+        </message>
+        <message>
+            <source>Everything else from the provider's file stays as it is.</source>
+            <translation>Všetko ostatné zo súboru poskytovateľa zostane bez zmeny.</translation>
+        </message>
+        <message>
+            <source>Allowed addresses</source>
+            <translation>Povolené adresy</translation>
+        </message>
+        <message>
+            <source>Saved. Leave this empty to keep it</source>
+            <translation>Uložené. Ak to chcete ponechať, nechajte prázdne</translation>
+        </message>
+        <message>
+            <source>Preshared key, if your provider gave one</source>
+            <translation>Predzdieľaný kľúč, ak vám ho poskytovateľ dal</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Heslo</translation>
+        </message>
+        <message>
+            <source>Leave this empty to keep the saved one</source>
+            <translation>Ak chcete ponechať uložené, nechajte prázdne</translation>
+        </message>
+        <message>
+            <source>Show the saved password</source>
+            <translation>Zobraziť uložené heslo</translation>
+        </message>
+        <message>
+            <source>Show the saved keys</source>
+            <translation>Zobraziť uložené kľúče</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -13178,6 +13249,46 @@
         <message>
             <source>The sign-in page choice was not changed</source>
             <translation>Nastavenie prihlasovacích stránok sa nezmenilo</translation>
+        </message>
+        <message>
+            <source>Type the server with its port, such as vpn.example.com:1194.</source>
+            <translation>Zadajte server aj s portom, napríklad vpn.example.com:1194.</translation>
+        </message>
+        <message>
+            <source>The preshared key is 44 characters ending in =.</source>
+            <translation>Predzdieľaný kľúč má 44 znakov a končí sa znakom =.</translation>
+        </message>
+        <message>
+            <source>Type which addresses go through the VPN. 0.0.0.0/0, ::/0 is all of them.</source>
+            <translation>Zadajte adresy, ktoré pôjdu cez VPN. 0.0.0.0/0, ::/0 znamená všetky.</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv6 address on the VPN as well.</source>
+            <translation>Server DNS %1 vyžaduje, aby VPN mala aj adresu IPv6.</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv4 address on the VPN as well.</source>
+            <translation>Server DNS %1 vyžaduje, aby VPN mala aj adresu IPv4.</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not hand over what is saved.</source>
+            <translation>NetworkManager neposkytol uložené údaje.</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not accept this, so the VPN is saved as it was.</source>
+            <translation>NetworkManager zmeny neprijal, preto VPN zostáva uložená v pôvodnej podobe.</translation>
+        </message>
+        <message>
+            <source>%1 changed</source>
+            <translation>Zmenené: %1</translation>
+        </message>
+        <message>
+            <source>Turn it off and on again to use the new details.</source>
+            <translation>Ak chcete použiť nové údaje, vypnite VPN a znova ju zapnite.</translation>
+        </message>
+        <message>
+            <source>The new details are used the next time it connects.</source>
+            <translation>Nové údaje sa použijú pri ďalšom pripojení.</translation>
         </message>
     </context>
     <context>
@@ -14840,6 +14951,18 @@
             <source>Along the bottom of the screen like Windows, or upright on the left or right</source>
             <translation>Pozdĺž spodného okraja obrazovky ako vo Windows alebo zvislo vľavo či vpravo</translation>
         </message>
+        <message>
+            <source>Custom</source>
+            <translation>Vlastné</translation>
+        </message>
+        <message>
+            <source>Taskbar, Start and top bar</source>
+            <translation>Panel úloh, Štart a horný panel</translation>
+        </message>
+        <message>
+            <source>App windows</source>
+            <translation>Okná aplikácií</translation>
+        </message>
     </context>
     <context>
         <name>PhoneLink</name>
@@ -15509,6 +15632,22 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>Pod týmto nabitím sa režim napájania prepne na Najdlhšiu výdrž batérie, kým počítač nezapojíte.</translation>
+        </message>
+        <message>
+            <source>Charge limit</source>
+            <translation>Limit nabíjania</translation>
+        </message>
+        <message>
+            <source>The battery stops charging at %1%. Turn this off before a day away from a socket.</source>
+            <translation>Batéria sa prestane nabíjať pri %1%. Pred dňom bez prístupu k zásuvke túto možnosť vypnite.</translation>
+        </message>
+        <message>
+            <source>A battery lasts more years when it isn't kept full. Useful for a laptop that is mostly plugged in.</source>
+            <translation>Batéria vydrží viac rokov, keď nie je stále plne nabitá. Užitočné pre notebook, ktorý je väčšinou zapojený do siete.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Vypnuté</translation>
         </message>
     </context>
     <context>
@@ -23813,6 +23952,22 @@
             <source>Scrolling speed</source>
             <translation>Rýchlosť posúvania</translation>
         </message>
+        <message>
+            <source>Press to right-click</source>
+            <translation>Kliknutie pravým tlačidlom stlačením</translation>
+        </message>
+        <message>
+            <source>Tapping with two fingers right-clicks with either choice</source>
+            <translation>Klepnutie dvoma prstami funguje ako kliknutie pravým tlačidlom pri oboch možnostiach</translation>
+        </message>
+        <message>
+            <source>Bottom right corner</source>
+            <translation>Pravý dolný roh</translation>
+        </message>
+        <message>
+            <source>Anywhere with two fingers</source>
+            <translation>Kdekoľvek dvoma prstami</translation>
+        </message>
     </context>
     <context>
         <name>TouchscreenPage</name>
@@ -26793,6 +26948,14 @@
         <message>
             <source>Every week</source>
             <translation>Každý týždeň</translation>
+        </message>
+        <message>
+            <source>Open the Windows desktop full screen</source>
+            <translation>Otvárať pracovnú plochu Windows na celú obrazovku</translation>
+        </message>
+        <message>
+            <source>To leave full screen, press Ctrl+Alt+Enter or move the pointer to the top of the screen. The same keys make the window full screen at any time.</source>
+            <translation>Ak chcete ukončiť režim celej obrazovky, stlačte Ctrl+Alt+Enter alebo presuňte ukazovateľ k hornému okraju obrazovky. Rovnakými klávesmi okno kedykoľvek zobrazíte na celú obrazovku.</translation>
         </message>
     </context>
     <context>

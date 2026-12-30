@@ -1178,6 +1178,14 @@
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>Ваш обліковий запис не має пароля, тому це захищає лише облікові записи інших людей.</translation>
         </message>
+        <message>
+            <source>Restart at the first fault in the system</source>
+            <translation>Перезавантажувати за першого збою в системі</translation>
+        </message>
+        <message>
+            <source>Makes some attacks harder. Unsaved work is lost, and a faulty driver can set it off.</source>
+            <translation>Ускладнює деякі атаки. Незбережену роботу буде втрачено, а спричинити перезавантаження може й несправний драйвер.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -3759,6 +3767,21 @@
         <message>
             <source>All your games from every launcher in one place. Get it from the Store</source>
             <translation>Усі ваші ігри з усіх лаунчерів в одному місці. Завантажте зі Store</translation>
+        </message>
+    </context>
+    <context>
+        <name>ChargeLimit</name>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>Нічого не змінено, бо пароль не було введено.</translation>
+        </message>
+        <message>
+            <source>This laptop doesn't take a limit of %1%, so nothing was changed.</source>
+            <translation>Цей ноутбук не підтримує обмеження %1%, тому нічого не змінено.</translation>
+        </message>
+        <message>
+            <source>The setting could not be changed.</source>
+            <translation>Не вдалося змінити цей параметр.</translation>
         </message>
     </context>
     <context>
@@ -12905,6 +12928,54 @@
             <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a network, and sends nothing about you.</source>
             <translation>Для Wi-Fi у готелях і кафе. Під час кожного підключення до мережі надсилає запит до wildos.io і нічого не повідомляє про вас.</translation>
         </message>
+        <message>
+            <source>Connection details</source>
+            <translation>Відомості про підключення</translation>
+        </message>
+        <message>
+            <source>Server, keys, addresses and DNS</source>
+            <translation>Сервер, ключі, адреси та DNS</translation>
+        </message>
+        <message>
+            <source>Server and DNS</source>
+            <translation>Сервер і DNS</translation>
+        </message>
+        <message>
+            <source>This VPN has more than one server. The first is shown, and the others stay as they are.</source>
+            <translation>Ця VPN має кілька серверів. Показано перший, а решта залишаться без змін.</translation>
+        </message>
+        <message>
+            <source>Everything else from the provider's file stays as it is.</source>
+            <translation>Усе інше з файлу постачальника залишиться без змін.</translation>
+        </message>
+        <message>
+            <source>Allowed addresses</source>
+            <translation>Дозволені адреси</translation>
+        </message>
+        <message>
+            <source>Saved. Leave this empty to keep it</source>
+            <translation>Збережено. Залиште порожнім, щоб не змінювати</translation>
+        </message>
+        <message>
+            <source>Preshared key, if your provider gave one</source>
+            <translation>Спільний ключ, якщо постачальник його надав</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Пароль</translation>
+        </message>
+        <message>
+            <source>Leave this empty to keep the saved one</source>
+            <translation>Залиште порожнім, щоб зберегти наявний</translation>
+        </message>
+        <message>
+            <source>Show the saved password</source>
+            <translation>Показати збережений пароль</translation>
+        </message>
+        <message>
+            <source>Show the saved keys</source>
+            <translation>Показати збережені ключі</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -13178,6 +13249,46 @@
         <message>
             <source>The sign-in page choice was not changed</source>
             <translation>Параметр сторінок входу не змінено</translation>
+        </message>
+        <message>
+            <source>Type the server with its port, such as vpn.example.com:1194.</source>
+            <translation>Введіть сервер із портом, наприклад vpn.example.com:1194.</translation>
+        </message>
+        <message>
+            <source>The preshared key is 44 characters ending in =.</source>
+            <translation>Спільний ключ має 44 символи й закінчується на =.</translation>
+        </message>
+        <message>
+            <source>Type which addresses go through the VPN. 0.0.0.0/0, ::/0 is all of them.</source>
+            <translation>Введіть адреси, які мають іти через VPN. 0.0.0.0/0, ::/0 означає всі адреси.</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv6 address on the VPN as well.</source>
+            <translation>Для DNS-сервера %1 у VPN потрібна також адреса IPv6.</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv4 address on the VPN as well.</source>
+            <translation>Для DNS-сервера %1 у VPN потрібна також адреса IPv4.</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not hand over what is saved.</source>
+            <translation>NetworkManager не передав збережені дані.</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not accept this, so the VPN is saved as it was.</source>
+            <translation>NetworkManager не прийняв ці зміни, тому VPN збережено в попередньому вигляді.</translation>
+        </message>
+        <message>
+            <source>%1 changed</source>
+            <translation>Змінено: %1</translation>
+        </message>
+        <message>
+            <source>Turn it off and on again to use the new details.</source>
+            <translation>Вимкніть і знову ввімкніть її, щоб застосувати нові дані.</translation>
+        </message>
+        <message>
+            <source>The new details are used the next time it connects.</source>
+            <translation>Нові дані буде використано під час наступного підключення.</translation>
         </message>
     </context>
     <context>
@@ -14840,6 +14951,18 @@
             <source>Along the bottom of the screen like Windows, or upright on the left or right</source>
             <translation>Уздовж нижнього краю екрана, як у Windows, або вертикально ліворуч чи праворуч</translation>
         </message>
+        <message>
+            <source>Custom</source>
+            <translation>Власна</translation>
+        </message>
+        <message>
+            <source>Taskbar, Start and top bar</source>
+            <translation>Панель завдань, «Пуск» і верхня панель</translation>
+        </message>
+        <message>
+            <source>App windows</source>
+            <translation>Вікна програм</translation>
+        </message>
     </context>
     <context>
         <name>PhoneLink</name>
@@ -15509,6 +15632,22 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>Нижче цього заряду режим живлення перемикається на «Найдовша робота від акумулятора», доки ви не підключите живлення.</translation>
+        </message>
+        <message>
+            <source>Charge limit</source>
+            <translation>Обмеження заряду</translation>
+        </message>
+        <message>
+            <source>The battery stops charging at %1%. Turn this off before a day away from a socket.</source>
+            <translation>Акумулятор припиняє заряджатися на рівні %1%. Вимкніть це перед днем без доступу до розетки.</translation>
+        </message>
+        <message>
+            <source>A battery lasts more years when it isn't kept full. Useful for a laptop that is mostly plugged in.</source>
+            <translation>Акумулятор служить більше років, якщо не тримати його повністю зарядженим. Корисно для ноутбука, який переважно під'єднано до живлення.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Вимкнено</translation>
         </message>
     </context>
     <context>
@@ -23813,6 +23952,22 @@
             <source>Scrolling speed</source>
             <translation>Швидкість прокручування</translation>
         </message>
+        <message>
+            <source>Press to right-click</source>
+            <translation>Натискання для правого клацання</translation>
+        </message>
+        <message>
+            <source>Tapping with two fingers right-clicks with either choice</source>
+            <translation>Дотик двома пальцями діє як правий клац за будь-якого вибору</translation>
+        </message>
+        <message>
+            <source>Bottom right corner</source>
+            <translation>Правий нижній кут</translation>
+        </message>
+        <message>
+            <source>Anywhere with two fingers</source>
+            <translation>Будь-де двома пальцями</translation>
+        </message>
     </context>
     <context>
         <name>TouchscreenPage</name>
@@ -26793,6 +26948,14 @@
         <message>
             <source>Every week</source>
             <translation>Щотижня</translation>
+        </message>
+        <message>
+            <source>Open the Windows desktop full screen</source>
+            <translation>Відкривати робочий стіл Windows на весь екран</translation>
+        </message>
+        <message>
+            <source>To leave full screen, press Ctrl+Alt+Enter or move the pointer to the top of the screen. The same keys make the window full screen at any time.</source>
+            <translation>Щоб вийти з повноекранного режиму, натисніть Ctrl+Alt+Enter або наведіть вказівник на верхній край екрана. Ті самі клавіші будь-коли розгортають вікно на весь екран.</translation>
         </message>
     </context>
     <context>

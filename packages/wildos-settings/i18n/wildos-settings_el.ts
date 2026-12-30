@@ -1178,6 +1178,14 @@
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>Ο λογαριασμός σας δεν έχει κωδικό πρόσβασης, οπότε αυτό προστατεύει μόνο τους λογαριασμούς άλλων ατόμων.</translation>
         </message>
+        <message>
+            <source>Restart at the first fault in the system</source>
+            <translation>Επανεκκίνηση στο πρώτο σφάλμα του συστήματος</translation>
+        </message>
+        <message>
+            <source>Makes some attacks harder. Unsaved work is lost, and a faulty driver can set it off.</source>
+            <translation>Δυσκολεύει ορισμένες επιθέσεις. Η μη αποθηκευμένη εργασία χάνεται και ένα ελαττωματικό πρόγραμμα οδήγησης μπορεί να προκαλέσει επανεκκίνηση.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -3756,6 +3764,21 @@
         <message>
             <source>All your games from every launcher in one place. Get it from the Store</source>
             <translation>Όλα σας τα παιχνίδια, από κάθε εφαρμογή, σε ένα μέρος. Αποκτήστε το από το Store</translation>
+        </message>
+    </context>
+    <context>
+        <name>ChargeLimit</name>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>Δεν άλλαξε τίποτα επειδή δεν δόθηκε ο κωδικός πρόσβασης.</translation>
+        </message>
+        <message>
+            <source>This laptop doesn't take a limit of %1%, so nothing was changed.</source>
+            <translation>Αυτός ο φορητός υπολογιστής δεν δέχεται όριο %1%, οπότε δεν άλλαξε τίποτα.</translation>
+        </message>
+        <message>
+            <source>The setting could not be changed.</source>
+            <translation>Δεν ήταν δυνατή η αλλαγή της ρύθμισης.</translation>
         </message>
     </context>
     <context>
@@ -12897,6 +12920,54 @@
             <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a network, and sends nothing about you.</source>
             <translation>Για Wi-Fi σε ξενοδοχεία και καφετέριες. Ρωτά το wildos.io κάθε φορά που συνδέεστε σε δίκτυο και δεν στέλνει τίποτα για εσάς.</translation>
         </message>
+        <message>
+            <source>Connection details</source>
+            <translation>Στοιχεία σύνδεσης</translation>
+        </message>
+        <message>
+            <source>Server, keys, addresses and DNS</source>
+            <translation>Διακομιστής, κλειδιά, διευθύνσεις και DNS</translation>
+        </message>
+        <message>
+            <source>Server and DNS</source>
+            <translation>Διακομιστής και DNS</translation>
+        </message>
+        <message>
+            <source>This VPN has more than one server. The first is shown, and the others stay as they are.</source>
+            <translation>Αυτό το VPN έχει περισσότερους από έναν διακομιστές. Εμφανίζεται ο πρώτος και οι άλλοι μένουν όπως είναι.</translation>
+        </message>
+        <message>
+            <source>Everything else from the provider's file stays as it is.</source>
+            <translation>Όλα τα υπόλοιπα από το αρχείο του παρόχου μένουν όπως είναι.</translation>
+        </message>
+        <message>
+            <source>Allowed addresses</source>
+            <translation>Επιτρεπόμενες διευθύνσεις</translation>
+        </message>
+        <message>
+            <source>Saved. Leave this empty to keep it</source>
+            <translation>Αποθηκευμένο. Αφήστε το κενό για να διατηρηθεί</translation>
+        </message>
+        <message>
+            <source>Preshared key, if your provider gave one</source>
+            <translation>Προκοινόχρηστο κλειδί, αν σας έδωσε ο πάροχος</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Κωδικός πρόσβασης</translation>
+        </message>
+        <message>
+            <source>Leave this empty to keep the saved one</source>
+            <translation>Αφήστε το κενό για να διατηρηθεί ο αποθηκευμένος</translation>
+        </message>
+        <message>
+            <source>Show the saved password</source>
+            <translation>Εμφάνιση του αποθηκευμένου κωδικού πρόσβασης</translation>
+        </message>
+        <message>
+            <source>Show the saved keys</source>
+            <translation>Εμφάνιση των αποθηκευμένων κλειδιών</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -13170,6 +13241,46 @@
         <message>
             <source>The sign-in page choice was not changed</source>
             <translation>Η επιλογή για τις σελίδες εισόδου δεν άλλαξε</translation>
+        </message>
+        <message>
+            <source>Type the server with its port, such as vpn.example.com:1194.</source>
+            <translation>Πληκτρολογήστε τον διακομιστή με τη θύρα του, όπως vpn.example.com:1194.</translation>
+        </message>
+        <message>
+            <source>The preshared key is 44 characters ending in =.</source>
+            <translation>Το προκοινόχρηστο κλειδί έχει 44 χαρακτήρες και τελειώνει σε =.</translation>
+        </message>
+        <message>
+            <source>Type which addresses go through the VPN. 0.0.0.0/0, ::/0 is all of them.</source>
+            <translation>Πληκτρολογήστε ποιες διευθύνσεις περνούν από το VPN. Το 0.0.0.0/0, ::/0 σημαίνει όλες.</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv6 address on the VPN as well.</source>
+            <translation>Ο διακομιστής DNS %1 χρειάζεται και μια διεύθυνση IPv6 στο VPN.</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv4 address on the VPN as well.</source>
+            <translation>Ο διακομιστής DNS %1 χρειάζεται και μια διεύθυνση IPv4 στο VPN.</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not hand over what is saved.</source>
+            <translation>Το NetworkManager δεν έδωσε τα αποθηκευμένα στοιχεία.</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not accept this, so the VPN is saved as it was.</source>
+            <translation>Το NetworkManager δεν δέχτηκε την αλλαγή, οπότε το VPN παραμένει αποθηκευμένο όπως ήταν.</translation>
+        </message>
+        <message>
+            <source>%1 changed</source>
+            <translation>Άλλαξε: %1</translation>
+        </message>
+        <message>
+            <source>Turn it off and on again to use the new details.</source>
+            <translation>Απενεργοποιήστε το και ενεργοποιήστε το ξανά για να χρησιμοποιηθούν τα νέα στοιχεία.</translation>
+        </message>
+        <message>
+            <source>The new details are used the next time it connects.</source>
+            <translation>Τα νέα στοιχεία θα χρησιμοποιηθούν την επόμενη φορά που θα συνδεθεί.</translation>
         </message>
     </context>
     <context>
@@ -14832,6 +14943,18 @@
             <source>Along the bottom of the screen like Windows, or upright on the left or right</source>
             <translation>Κατά μήκος του κάτω μέρους της οθόνης όπως στα Windows, ή όρθια αριστερά ή δεξιά</translation>
         </message>
+        <message>
+            <source>Custom</source>
+            <translation>Προσαρμοσμένο</translation>
+        </message>
+        <message>
+            <source>Taskbar, Start and top bar</source>
+            <translation>Γραμμή εργασιών, Έναρξη και επάνω γραμμή</translation>
+        </message>
+        <message>
+            <source>App windows</source>
+            <translation>Παράθυρα εφαρμογών</translation>
+        </message>
     </context>
     <context>
         <name>PhoneLink</name>
@@ -15497,6 +15620,22 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>Κάτω από αυτό το επίπεδο φόρτισης η λειτουργία ενέργειας αλλάζει σε Μέγιστη διάρκεια μπαταρίας, μέχρι να συνδέσετε τον υπολογιστή στο ρεύμα.</translation>
+        </message>
+        <message>
+            <source>Charge limit</source>
+            <translation>Όριο φόρτισης</translation>
+        </message>
+        <message>
+            <source>The battery stops charging at %1%. Turn this off before a day away from a socket.</source>
+            <translation>Η μπαταρία σταματά να φορτίζει στο %1%. Απενεργοποιήστε το πριν από μια μέρα μακριά από πρίζα.</translation>
+        </message>
+        <message>
+            <source>A battery lasts more years when it isn't kept full. Useful for a laptop that is mostly plugged in.</source>
+            <translation>Μια μπαταρία αντέχει περισσότερα χρόνια όταν δεν διατηρείται πλήρης. Χρήσιμο για φορητό υπολογιστή που είναι συνήθως στην πρίζα.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Ανενεργό</translation>
         </message>
     </context>
     <context>
@@ -23798,6 +23937,22 @@
             <source>Scrolling speed</source>
             <translation>Ταχύτητα κύλισης</translation>
         </message>
+        <message>
+            <source>Press to right-click</source>
+            <translation>Πάτημα για δεξί κλικ</translation>
+        </message>
+        <message>
+            <source>Tapping with two fingers right-clicks with either choice</source>
+            <translation>Το άγγιγμα με δύο δάχτυλα κάνει δεξί κλικ και με τις δύο επιλογές</translation>
+        </message>
+        <message>
+            <source>Bottom right corner</source>
+            <translation>Κάτω δεξιά γωνία</translation>
+        </message>
+        <message>
+            <source>Anywhere with two fingers</source>
+            <translation>Οπουδήποτε με δύο δάχτυλα</translation>
+        </message>
     </context>
     <context>
         <name>TouchscreenPage</name>
@@ -26775,6 +26930,14 @@
         <message>
             <source>Every week</source>
             <translation>Κάθε εβδομάδα</translation>
+        </message>
+        <message>
+            <source>Open the Windows desktop full screen</source>
+            <translation>Άνοιγμα της επιφάνειας εργασίας των Windows σε πλήρη οθόνη</translation>
+        </message>
+        <message>
+            <source>To leave full screen, press Ctrl+Alt+Enter or move the pointer to the top of the screen. The same keys make the window full screen at any time.</source>
+            <translation>Για έξοδο από την πλήρη οθόνη, πατήστε Ctrl+Alt+Enter ή μετακινήστε τον δείκτη στο επάνω μέρος της οθόνης. Με τα ίδια πλήκτρα το παράθυρο γίνεται πλήρης οθόνη όποτε θέλετε.</translation>
         </message>
     </context>
     <context>

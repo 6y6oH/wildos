@@ -1178,6 +1178,14 @@
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>మీ ఖాతాకు పాస్‌వర్డ్ లేదు, కాబట్టి ఇది ఇతరుల ఖాతాలను మాత్రమే రక్షిస్తుంది.</translation>
         </message>
+        <message>
+            <source>Restart at the first fault in the system</source>
+            <translation>సిస్టమ్‌లో మొదటి లోపం వద్దే పునఃప్రారంభించు</translation>
+        </message>
+        <message>
+            <source>Makes some attacks harder. Unsaved work is lost, and a faulty driver can set it off.</source>
+            <translation>కొన్ని దాడులను కష్టతరం చేస్తుంది. సేవ్ చేయని పని పోతుంది, లోపం ఉన్న డ్రైవర్ కూడా దీన్ని ప్రేరేపించవచ్చు.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -3756,6 +3764,21 @@
         <message>
             <source>All your games from every launcher in one place. Get it from the Store</source>
             <translation>అన్ని లాంచర్‌లలోని మీ గేమ్‌లన్నీ ఒకే చోట. Store నుండి పొందండి</translation>
+        </message>
+    </context>
+    <context>
+        <name>ChargeLimit</name>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>పాస్‌వర్డ్ ఇవ్వనందున ఏదీ మార్చబడలేదు.</translation>
+        </message>
+        <message>
+            <source>This laptop doesn't take a limit of %1%, so nothing was changed.</source>
+            <translation>ఈ ల్యాప్‌టాప్ %1% పరిమితిని అంగీకరించదు, కాబట్టి ఏదీ మార్చబడలేదు.</translation>
+        </message>
+        <message>
+            <source>The setting could not be changed.</source>
+            <translation>సెట్టింగ్‌ను మార్చలేకపోయాం.</translation>
         </message>
     </context>
     <context>
@@ -12897,6 +12920,54 @@
             <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a network, and sends nothing about you.</source>
             <translation>హోటల్, కేఫ్ Wi-Fi కోసం. మీరు ఏదైనా నెట్‌వర్క్‌లో చేరిన ప్రతిసారీ wildos.ioని అడుగుతుంది, మీ గురించి ఏమీ పంపదు.</translation>
         </message>
+        <message>
+            <source>Connection details</source>
+            <translation>కనెక్షన్ వివరాలు</translation>
+        </message>
+        <message>
+            <source>Server, keys, addresses and DNS</source>
+            <translation>సర్వర్, కీలు, చిరునామాలు మరియు DNS</translation>
+        </message>
+        <message>
+            <source>Server and DNS</source>
+            <translation>సర్వర్ మరియు DNS</translation>
+        </message>
+        <message>
+            <source>This VPN has more than one server. The first is shown, and the others stay as they are.</source>
+            <translation>ఈ VPNకి ఒకటి కంటే ఎక్కువ సర్వర్‌లు ఉన్నాయి. మొదటిది చూపబడుతోంది, మిగతావి అలాగే ఉంటాయి.</translation>
+        </message>
+        <message>
+            <source>Everything else from the provider's file stays as it is.</source>
+            <translation>ప్రొవైడర్ ఫైల్‌లోని మిగతావన్నీ అలాగే ఉంటాయి.</translation>
+        </message>
+        <message>
+            <source>Allowed addresses</source>
+            <translation>అనుమతించిన చిరునామాలు</translation>
+        </message>
+        <message>
+            <source>Saved. Leave this empty to keep it</source>
+            <translation>సేవ్ అయింది. దాన్ని ఉంచడానికి దీన్ని ఖాళీగా వదిలేయండి</translation>
+        </message>
+        <message>
+            <source>Preshared key, if your provider gave one</source>
+            <translation>ప్రీషేర్డ్ కీ, మీ ప్రొవైడర్ ఇచ్చి ఉంటే</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>పాస్‌వర్డ్</translation>
+        </message>
+        <message>
+            <source>Leave this empty to keep the saved one</source>
+            <translation>సేవ్ చేసినదాన్ని ఉంచడానికి దీన్ని ఖాళీగా వదిలేయండి</translation>
+        </message>
+        <message>
+            <source>Show the saved password</source>
+            <translation>సేవ్ చేసిన పాస్‌వర్డ్‌ను చూపించు</translation>
+        </message>
+        <message>
+            <source>Show the saved keys</source>
+            <translation>సేవ్ చేసిన కీలను చూపించు</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -13170,6 +13241,46 @@
         <message>
             <source>The sign-in page choice was not changed</source>
             <translation>సైన్ ఇన్ పేజీ ఎంపిక మార్చబడలేదు</translation>
+        </message>
+        <message>
+            <source>Type the server with its port, such as vpn.example.com:1194.</source>
+            <translation>సర్వర్‌ను దాని పోర్ట్‌తో టైప్ చేయండి, ఉదాహరణకు vpn.example.com:1194.</translation>
+        </message>
+        <message>
+            <source>The preshared key is 44 characters ending in =.</source>
+            <translation>ప్రీషేర్డ్ కీలో 44 అక్షరాలు ఉంటాయి, చివర = ఉంటుంది.</translation>
+        </message>
+        <message>
+            <source>Type which addresses go through the VPN. 0.0.0.0/0, ::/0 is all of them.</source>
+            <translation>ఏ చిరునామాలు VPN ద్వారా వెళ్లాలో టైప్ చేయండి. 0.0.0.0/0, ::/0 అంటే అన్ని చిరునామాలు.</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv6 address on the VPN as well.</source>
+            <translation>DNS సర్వర్ %1కి VPNలో IPv6 చిరునామా కూడా అవసరం.</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv4 address on the VPN as well.</source>
+            <translation>DNS సర్వర్ %1కి VPNలో IPv4 చిరునామా కూడా అవసరం.</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not hand over what is saved.</source>
+            <translation>సేవ్ చేసి ఉన్నదాన్ని NetworkManager ఇవ్వలేదు.</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not accept this, so the VPN is saved as it was.</source>
+            <translation>NetworkManager దీన్ని అంగీకరించలేదు, కాబట్టి VPN మునుపటిలాగే సేవ్ అయి ఉంది.</translation>
+        </message>
+        <message>
+            <source>%1 changed</source>
+            <translation>%1 మార్చబడింది</translation>
+        </message>
+        <message>
+            <source>Turn it off and on again to use the new details.</source>
+            <translation>కొత్త వివరాలను ఉపయోగించడానికి దాన్ని ఆఫ్ చేసి మళ్లీ ఆన్ చేయండి.</translation>
+        </message>
+        <message>
+            <source>The new details are used the next time it connects.</source>
+            <translation>తదుపరిసారి కనెక్ట్ అయినప్పుడు కొత్త వివరాలు ఉపయోగించబడతాయి.</translation>
         </message>
     </context>
     <context>
@@ -14832,6 +14943,18 @@
             <source>Along the bottom of the screen like Windows, or upright on the left or right</source>
             <translation>Windows లాగా స్క్రీన్ దిగువన, లేదా ఎడమ లేదా కుడి వైపున నిలువుగా</translation>
         </message>
+        <message>
+            <source>Custom</source>
+            <translation>అనుకూలం</translation>
+        </message>
+        <message>
+            <source>Taskbar, Start and top bar</source>
+            <translation>టాస్క్‌బార్, ప్రారంభం మరియు టాప్ బార్</translation>
+        </message>
+        <message>
+            <source>App windows</source>
+            <translation>యాప్ విండోలు</translation>
+        </message>
     </context>
     <context>
         <name>PhoneLink</name>
@@ -15497,6 +15620,22 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>ఈ ఛార్జ్ కంటే తక్కువైతే, మీరు ప్లగ్ ఇన్ చేసే వరకు పవర్ మోడ్ ఉత్తమ బ్యాటరీ జీవితానికి మారుతుంది.</translation>
+        </message>
+        <message>
+            <source>Charge limit</source>
+            <translation>ఛార్జ్ పరిమితి</translation>
+        </message>
+        <message>
+            <source>The battery stops charging at %1%. Turn this off before a day away from a socket.</source>
+            <translation>బ్యాటరీ %1% వద్ద ఛార్జ్ అవ్వడం ఆపుతుంది. పవర్ సాకెట్ అందుబాటులో లేని రోజుకు ముందు దీన్ని ఆఫ్ చేయండి.</translation>
+        </message>
+        <message>
+            <source>A battery lasts more years when it isn't kept full. Useful for a laptop that is mostly plugged in.</source>
+            <translation>ఎప్పుడూ పూర్తి ఛార్జ్‌తో ఉంచకపోతే బ్యాటరీ ఎక్కువ సంవత్సరాలు పనిచేస్తుంది. ఎక్కువగా ప్లగ్ ఇన్ చేసి ఉండే ల్యాప్‌టాప్‌కు ఉపయోగకరం.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>ఆఫ్</translation>
         </message>
     </context>
     <context>
@@ -23798,6 +23937,22 @@
             <source>Scrolling speed</source>
             <translation>స్క్రోలింగ్ వేగం</translation>
         </message>
+        <message>
+            <source>Press to right-click</source>
+            <translation>రైట్-క్లిక్ కోసం నొక్కడం</translation>
+        </message>
+        <message>
+            <source>Tapping with two fingers right-clicks with either choice</source>
+            <translation>ఏ ఎంపికలోనైనా రెండు వేళ్లతో తట్టితే రైట్-క్లిక్ అవుతుంది</translation>
+        </message>
+        <message>
+            <source>Bottom right corner</source>
+            <translation>దిగువ కుడి మూల</translation>
+        </message>
+        <message>
+            <source>Anywhere with two fingers</source>
+            <translation>రెండు వేళ్లతో ఎక్కడైనా</translation>
+        </message>
     </context>
     <context>
         <name>TouchscreenPage</name>
@@ -26775,6 +26930,14 @@
         <message>
             <source>Every week</source>
             <translation>ప్రతి వారం</translation>
+        </message>
+        <message>
+            <source>Open the Windows desktop full screen</source>
+            <translation>Windows డెస్క్‌టాప్‌ను పూర్తి స్క్రీన్‌లో తెరువు</translation>
+        </message>
+        <message>
+            <source>To leave full screen, press Ctrl+Alt+Enter or move the pointer to the top of the screen. The same keys make the window full screen at any time.</source>
+            <translation>పూర్తి స్క్రీన్ నుండి నిష్క్రమించడానికి, Ctrl+Alt+Enter నొక్కండి లేదా పాయింటర్‌ను స్క్రీన్ పైభాగానికి తరలించండి. అవే కీలు ఎప్పుడైనా విండోను పూర్తి స్క్రీన్ చేస్తాయి.</translation>
         </message>
     </context>
     <context>

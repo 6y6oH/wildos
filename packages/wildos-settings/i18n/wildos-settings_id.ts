@@ -1178,6 +1178,14 @@
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>Akun Anda tidak memiliki kata sandi, jadi ini hanya melindungi akun orang lain.</translation>
         </message>
+        <message>
+            <source>Restart at the first fault in the system</source>
+            <translation>Mulai ulang saat kesalahan pertama pada sistem</translation>
+        </message>
+        <message>
+            <source>Makes some attacks harder. Unsaved work is lost, and a faulty driver can set it off.</source>
+            <translation>Mempersulit beberapa serangan. Pekerjaan yang belum disimpan akan hilang, dan driver yang bermasalah dapat memicunya.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -3753,6 +3761,21 @@
         <message>
             <source>All your games from every launcher in one place. Get it from the Store</source>
             <translation>Semua game Anda dari setiap peluncur di satu tempat. Dapatkan dari Store</translation>
+        </message>
+    </context>
+    <context>
+        <name>ChargeLimit</name>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>Tidak ada yang diubah karena kata sandi tidak diberikan.</translation>
+        </message>
+        <message>
+            <source>This laptop doesn't take a limit of %1%, so nothing was changed.</source>
+            <translation>Laptop ini tidak menerima batas %1%, jadi tidak ada yang diubah.</translation>
+        </message>
+        <message>
+            <source>The setting could not be changed.</source>
+            <translation>Pengaturan tidak dapat diubah.</translation>
         </message>
     </context>
     <context>
@@ -12889,6 +12912,54 @@
             <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a network, and sends nothing about you.</source>
             <translation>Untuk Wi-Fi hotel dan kafe. Menghubungi wildos.io setiap kali Anda bergabung ke jaringan, dan tidak mengirim apa pun tentang Anda.</translation>
         </message>
+        <message>
+            <source>Connection details</source>
+            <translation>Detail koneksi</translation>
+        </message>
+        <message>
+            <source>Server, keys, addresses and DNS</source>
+            <translation>Server, kunci, alamat, dan DNS</translation>
+        </message>
+        <message>
+            <source>Server and DNS</source>
+            <translation>Server dan DNS</translation>
+        </message>
+        <message>
+            <source>This VPN has more than one server. The first is shown, and the others stay as they are.</source>
+            <translation>VPN ini memiliki lebih dari satu server. Yang pertama ditampilkan, dan yang lain tetap seperti semula.</translation>
+        </message>
+        <message>
+            <source>Everything else from the provider's file stays as it is.</source>
+            <translation>Semua hal lain dari berkas penyedia tetap seperti semula.</translation>
+        </message>
+        <message>
+            <source>Allowed addresses</source>
+            <translation>Alamat yang diizinkan</translation>
+        </message>
+        <message>
+            <source>Saved. Leave this empty to keep it</source>
+            <translation>Tersimpan. Biarkan kosong untuk mempertahankannya</translation>
+        </message>
+        <message>
+            <source>Preshared key, if your provider gave one</source>
+            <translation>Kunci prabagi, jika diberikan penyedia Anda</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Kata sandi</translation>
+        </message>
+        <message>
+            <source>Leave this empty to keep the saved one</source>
+            <translation>Biarkan kosong untuk mempertahankan yang tersimpan</translation>
+        </message>
+        <message>
+            <source>Show the saved password</source>
+            <translation>Tampilkan kata sandi tersimpan</translation>
+        </message>
+        <message>
+            <source>Show the saved keys</source>
+            <translation>Tampilkan kunci tersimpan</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -13162,6 +13233,46 @@
         <message>
             <source>The sign-in page choice was not changed</source>
             <translation>Pilihan halaman masuk tidak diubah</translation>
+        </message>
+        <message>
+            <source>Type the server with its port, such as vpn.example.com:1194.</source>
+            <translation>Ketik server beserta port-nya, misalnya vpn.example.com:1194.</translation>
+        </message>
+        <message>
+            <source>The preshared key is 44 characters ending in =.</source>
+            <translation>Kunci prabagi terdiri dari 44 karakter dan diakhiri dengan =.</translation>
+        </message>
+        <message>
+            <source>Type which addresses go through the VPN. 0.0.0.0/0, ::/0 is all of them.</source>
+            <translation>Ketik alamat mana yang melalui VPN. 0.0.0.0/0, ::/0 berarti semuanya.</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv6 address on the VPN as well.</source>
+            <translation>Server DNS %1 juga memerlukan alamat IPv6 pada VPN.</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv4 address on the VPN as well.</source>
+            <translation>Server DNS %1 juga memerlukan alamat IPv4 pada VPN.</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not hand over what is saved.</source>
+            <translation>NetworkManager tidak memberikan data yang tersimpan.</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not accept this, so the VPN is saved as it was.</source>
+            <translation>NetworkManager tidak menerima ini, jadi VPN tetap tersimpan seperti semula.</translation>
+        </message>
+        <message>
+            <source>%1 changed</source>
+            <translation>%1 diubah</translation>
+        </message>
+        <message>
+            <source>Turn it off and on again to use the new details.</source>
+            <translation>Nonaktifkan lalu aktifkan lagi untuk menggunakan detail baru.</translation>
+        </message>
+        <message>
+            <source>The new details are used the next time it connects.</source>
+            <translation>Detail baru digunakan saat tersambung berikutnya.</translation>
         </message>
     </context>
     <context>
@@ -14824,6 +14935,18 @@
             <source>Along the bottom of the screen like Windows, or upright on the left or right</source>
             <translation>Di sepanjang bagian bawah layar seperti Windows, atau tegak di kiri atau kanan</translation>
         </message>
+        <message>
+            <source>Custom</source>
+            <translation>Kustom</translation>
+        </message>
+        <message>
+            <source>Taskbar, Start and top bar</source>
+            <translation>Bilah tugas, Mulai, dan bilah atas</translation>
+        </message>
+        <message>
+            <source>App windows</source>
+            <translation>Jendela aplikasi</translation>
+        </message>
     </context>
     <context>
         <name>PhoneLink</name>
@@ -15485,6 +15608,22 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>Di bawah daya ini, mode daya beralih ke Masa pakai baterai terbaik, sampai Anda mencolokkan daya.</translation>
+        </message>
+        <message>
+            <source>Charge limit</source>
+            <translation>Batas pengisian daya</translation>
+        </message>
+        <message>
+            <source>The battery stops charging at %1%. Turn this off before a day away from a socket.</source>
+            <translation>Baterai berhenti mengisi daya pada %1%. Nonaktifkan ini sebelum seharian jauh dari stopkontak.</translation>
+        </message>
+        <message>
+            <source>A battery lasts more years when it isn't kept full. Useful for a laptop that is mostly plugged in.</source>
+            <translation>Umur baterai bertahun-tahun lebih panjang jika tidak selalu terisi penuh. Berguna untuk laptop yang lebih sering tersambung ke listrik.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Nonaktif</translation>
         </message>
     </context>
     <context>
@@ -23783,6 +23922,22 @@
             <source>Scrolling speed</source>
             <translation>Kecepatan gulir</translation>
         </message>
+        <message>
+            <source>Press to right-click</source>
+            <translation>Tekan untuk klik kanan</translation>
+        </message>
+        <message>
+            <source>Tapping with two fingers right-clicks with either choice</source>
+            <translation>Ketukan dua jari menghasilkan klik kanan pada kedua pilihan</translation>
+        </message>
+        <message>
+            <source>Bottom right corner</source>
+            <translation>Sudut kanan bawah</translation>
+        </message>
+        <message>
+            <source>Anywhere with two fingers</source>
+            <translation>Di mana saja dengan dua jari</translation>
+        </message>
     </context>
     <context>
         <name>TouchscreenPage</name>
@@ -26757,6 +26912,14 @@
         <message>
             <source>Every week</source>
             <translation>Setiap minggu</translation>
+        </message>
+        <message>
+            <source>Open the Windows desktop full screen</source>
+            <translation>Buka desktop Windows dalam layar penuh</translation>
+        </message>
+        <message>
+            <source>To leave full screen, press Ctrl+Alt+Enter or move the pointer to the top of the screen. The same keys make the window full screen at any time.</source>
+            <translation>Untuk keluar dari layar penuh, tekan Ctrl+Alt+Enter atau gerakkan penunjuk ke bagian atas layar. Tombol yang sama membuat jendela menjadi layar penuh kapan saja.</translation>
         </message>
     </context>
     <context>

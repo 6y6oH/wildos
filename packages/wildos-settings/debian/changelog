@@ -6,6 +6,11 @@ wildos-settings (0.1.379) trixie; urgency=medium
   * Advanced protection: a switch to restart at the first fault in the
     system, off unless turned on.
   * Windows mode: a switch to open the Windows desktop full screen (#577).
+  * Battery charge limit, on laptops that have one (#751).
+  * Touchpad: press anywhere with two fingers to right-click (#632).
+  * The details of a saved VPN can be changed (#711).
+  * Custom theme, with separate choices for the taskbar and the app windows
+    (#758).
 
  -- Wild OS Developers <dev@wildos.io>  Wed, 30 Dec 2026 11:00:00 +0000
 

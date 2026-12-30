@@ -1178,6 +1178,14 @@
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>У вашей учётной записи нет пароля, поэтому это защищает только учётные записи других людей.</translation>
         </message>
+        <message>
+            <source>Restart at the first fault in the system</source>
+            <translation>Перезапуск при первом сбое в системе</translation>
+        </message>
+        <message>
+            <source>Makes some attacks harder. Unsaved work is lost, and a faulty driver can set it off.</source>
+            <translation>Затрудняет некоторые атаки. Несохранённая работа будет потеряна, а перезапуск может вызвать и неисправный драйвер.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -3759,6 +3767,21 @@
         <message>
             <source>All your games from every launcher in one place. Get it from the Store</source>
             <translation>Все ваши игры из всех лаунчеров в одном месте. Скачайте в Store</translation>
+        </message>
+    </context>
+    <context>
+        <name>ChargeLimit</name>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>Ничего не изменено, так как пароль не был введён.</translation>
+        </message>
+        <message>
+            <source>This laptop doesn't take a limit of %1%, so nothing was changed.</source>
+            <translation>Этот ноутбук не поддерживает ограничение %1%, поэтому ничего не изменено.</translation>
+        </message>
+        <message>
+            <source>The setting could not be changed.</source>
+            <translation>Не удалось изменить параметр.</translation>
         </message>
     </context>
     <context>
@@ -12905,6 +12928,54 @@
             <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a network, and sends nothing about you.</source>
             <translation>Для Wi-Fi в отелях и кафе. При каждом подключении к сети отправляет запрос на wildos.io и ничего не сообщает о вас.</translation>
         </message>
+        <message>
+            <source>Connection details</source>
+            <translation>Сведения о подключении</translation>
+        </message>
+        <message>
+            <source>Server, keys, addresses and DNS</source>
+            <translation>Сервер, ключи, адреса и DNS</translation>
+        </message>
+        <message>
+            <source>Server and DNS</source>
+            <translation>Сервер и DNS</translation>
+        </message>
+        <message>
+            <source>This VPN has more than one server. The first is shown, and the others stay as they are.</source>
+            <translation>У этого VPN несколько серверов. Показан первый, остальные не изменятся.</translation>
+        </message>
+        <message>
+            <source>Everything else from the provider's file stays as it is.</source>
+            <translation>Всё остальное из файла поставщика останется без изменений.</translation>
+        </message>
+        <message>
+            <source>Allowed addresses</source>
+            <translation>Разрешённые адреса</translation>
+        </message>
+        <message>
+            <source>Saved. Leave this empty to keep it</source>
+            <translation>Сохранён. Чтобы не менять, оставьте пустым</translation>
+        </message>
+        <message>
+            <source>Preshared key, if your provider gave one</source>
+            <translation>Общий ключ (PSK), если поставщик его предоставил</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Пароль</translation>
+        </message>
+        <message>
+            <source>Leave this empty to keep the saved one</source>
+            <translation>Оставьте пустым, чтобы не менять сохранённый</translation>
+        </message>
+        <message>
+            <source>Show the saved password</source>
+            <translation>Показать сохранённый пароль</translation>
+        </message>
+        <message>
+            <source>Show the saved keys</source>
+            <translation>Показать сохранённые ключи</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -13178,6 +13249,46 @@
         <message>
             <source>The sign-in page choice was not changed</source>
             <translation>Параметр страниц входа не изменён</translation>
+        </message>
+        <message>
+            <source>Type the server with its port, such as vpn.example.com:1194.</source>
+            <translation>Введите сервер вместе с портом, например vpn.example.com:1194.</translation>
+        </message>
+        <message>
+            <source>The preshared key is 44 characters ending in =.</source>
+            <translation>Общий ключ (PSK) состоит из 44 символов и заканчивается на =.</translation>
+        </message>
+        <message>
+            <source>Type which addresses go through the VPN. 0.0.0.0/0, ::/0 is all of them.</source>
+            <translation>Введите адреса, которые идут через VPN. 0.0.0.0/0, ::/0 означает все адреса.</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv6 address on the VPN as well.</source>
+            <translation>Для DNS-сервера %1 у VPN должен быть ещё и адрес IPv6.</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv4 address on the VPN as well.</source>
+            <translation>Для DNS-сервера %1 у VPN должен быть ещё и адрес IPv4.</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not hand over what is saved.</source>
+            <translation>NetworkManager не передал сохранённые данные.</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not accept this, so the VPN is saved as it was.</source>
+            <translation>NetworkManager не принял изменения, поэтому VPN сохранён в прежнем виде.</translation>
+        </message>
+        <message>
+            <source>%1 changed</source>
+            <translation>Изменено: %1</translation>
+        </message>
+        <message>
+            <source>Turn it off and on again to use the new details.</source>
+            <translation>Выключите и снова включите VPN, чтобы использовать новые данные.</translation>
+        </message>
+        <message>
+            <source>The new details are used the next time it connects.</source>
+            <translation>Новые данные будут использованы при следующем подключении.</translation>
         </message>
     </context>
     <context>
@@ -14840,6 +14951,18 @@
             <source>Along the bottom of the screen like Windows, or upright on the left or right</source>
             <translation>Вдоль нижнего края экрана, как в Windows, или вертикально слева или справа</translation>
         </message>
+        <message>
+            <source>Custom</source>
+            <translation>Другой</translation>
+        </message>
+        <message>
+            <source>Taskbar, Start and top bar</source>
+            <translation>Панель задач, «Пуск» и верхняя панель</translation>
+        </message>
+        <message>
+            <source>App windows</source>
+            <translation>Окна приложений</translation>
+        </message>
     </context>
     <context>
         <name>PhoneLink</name>
@@ -15509,6 +15632,22 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>Ниже этого уровня заряда режим питания переключается на «Максимальное время работы от батареи», пока вы не подключите питание.</translation>
+        </message>
+        <message>
+            <source>Charge limit</source>
+            <translation>Ограничение заряда</translation>
+        </message>
+        <message>
+            <source>The battery stops charging at %1%. Turn this off before a day away from a socket.</source>
+            <translation>Зарядка батареи прекращается на %1%. Отключите это перед днём без доступа к розетке.</translation>
+        </message>
+        <message>
+            <source>A battery lasts more years when it isn't kept full. Useful for a laptop that is mostly plugged in.</source>
+            <translation>Батарея прослужит больше лет, если не держать её полностью заряженной. Полезно для ноутбука, который почти всегда подключён к сети.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Выкл.</translation>
         </message>
     </context>
     <context>
@@ -23813,6 +23952,22 @@
             <source>Scrolling speed</source>
             <translation>Скорость прокрутки</translation>
         </message>
+        <message>
+            <source>Press to right-click</source>
+            <translation>Нажатие для щелчка правой кнопкой</translation>
+        </message>
+        <message>
+            <source>Tapping with two fingers right-clicks with either choice</source>
+            <translation>Касание двумя пальцами выполняет щелчок правой кнопкой при любом варианте</translation>
+        </message>
+        <message>
+            <source>Bottom right corner</source>
+            <translation>Правый нижний угол</translation>
+        </message>
+        <message>
+            <source>Anywhere with two fingers</source>
+            <translation>В любом месте двумя пальцами</translation>
+        </message>
     </context>
     <context>
         <name>TouchscreenPage</name>
@@ -26793,6 +26948,14 @@
         <message>
             <source>Every week</source>
             <translation>Каждую неделю</translation>
+        </message>
+        <message>
+            <source>Open the Windows desktop full screen</source>
+            <translation>Открывать рабочий стол Windows на весь экран</translation>
+        </message>
+        <message>
+            <source>To leave full screen, press Ctrl+Alt+Enter or move the pointer to the top of the screen. The same keys make the window full screen at any time.</source>
+            <translation>Чтобы выйти из полноэкранного режима, нажмите Ctrl+Alt+Enter или переместите указатель к верхнему краю экрана. Те же клавиши в любой момент разворачивают окно на весь экран.</translation>
         </message>
     </context>
     <context>

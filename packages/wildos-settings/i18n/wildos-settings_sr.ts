@@ -1178,6 +1178,14 @@
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>Ваш налог нема лозинку, па ово штити само налоге других особа.</translation>
         </message>
+        <message>
+            <source>Restart at the first fault in the system</source>
+            <translation>Поново покрени при првој грешци у систему</translation>
+        </message>
+        <message>
+            <source>Makes some attacks harder. Unsaved work is lost, and a faulty driver can set it off.</source>
+            <translation>Отежава неке нападе. Несачуван рад се губи, а поновно покретање може да изазове и неисправан драјвер.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -3759,6 +3767,21 @@
         <message>
             <source>All your games from every launcher in one place. Get it from the Store</source>
             <translation>Све ваше игре из свих покретача на једном месту. Преузмите из продавнице Store</translation>
+        </message>
+    </context>
+    <context>
+        <name>ChargeLimit</name>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>Ништа није промењено јер лозинка није унета.</translation>
+        </message>
+        <message>
+            <source>This laptop doesn't take a limit of %1%, so nothing was changed.</source>
+            <translation>Овај лаптоп не подржава ограничење од %1%, па ништа није промењено.</translation>
+        </message>
+        <message>
+            <source>The setting could not be changed.</source>
+            <translation>Подешавање није могло да се промени.</translation>
         </message>
     </context>
     <context>
@@ -12905,6 +12928,54 @@
             <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a network, and sends nothing about you.</source>
             <translation>За Wi-Fi у хотелима и кафићима. Шаље упит на wildos.io при сваком повезивању на мрежу и не шаље ништа о вама.</translation>
         </message>
+        <message>
+            <source>Connection details</source>
+            <translation>Детаљи везе</translation>
+        </message>
+        <message>
+            <source>Server, keys, addresses and DNS</source>
+            <translation>Сервер, кључеви, адресе и DNS</translation>
+        </message>
+        <message>
+            <source>Server and DNS</source>
+            <translation>Сервер и DNS</translation>
+        </message>
+        <message>
+            <source>This VPN has more than one server. The first is shown, and the others stay as they are.</source>
+            <translation>Овај VPN има више сервера. Приказан је први, а остали остају какви јесу.</translation>
+        </message>
+        <message>
+            <source>Everything else from the provider's file stays as it is.</source>
+            <translation>Све остало из датотеке добављача остаје како јесте.</translation>
+        </message>
+        <message>
+            <source>Allowed addresses</source>
+            <translation>Дозвољене адресе</translation>
+        </message>
+        <message>
+            <source>Saved. Leave this empty to keep it</source>
+            <translation>Сачувано. Оставите празно да бисте задржали</translation>
+        </message>
+        <message>
+            <source>Preshared key, if your provider gave one</source>
+            <translation>Унапред дељени кључ, ако вам га је добављач дао</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Лозинка</translation>
+        </message>
+        <message>
+            <source>Leave this empty to keep the saved one</source>
+            <translation>Оставите празно да бисте задржали сачувану</translation>
+        </message>
+        <message>
+            <source>Show the saved password</source>
+            <translation>Прикажи сачувану лозинку</translation>
+        </message>
+        <message>
+            <source>Show the saved keys</source>
+            <translation>Прикажи сачуване кључеве</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -13178,6 +13249,46 @@
         <message>
             <source>The sign-in page choice was not changed</source>
             <translation>Подешавање за странице за пријаву није промењено</translation>
+        </message>
+        <message>
+            <source>Type the server with its port, such as vpn.example.com:1194.</source>
+            <translation>Унесите сервер са портом, на пример vpn.example.com:1194.</translation>
+        </message>
+        <message>
+            <source>The preshared key is 44 characters ending in =.</source>
+            <translation>Унапред дељени кључ има 44 знака и завршава се знаком =.</translation>
+        </message>
+        <message>
+            <source>Type which addresses go through the VPN. 0.0.0.0/0, ::/0 is all of them.</source>
+            <translation>Унесите адресе које иду преко VPN-а. 0.0.0.0/0, ::/0 значи све адресе.</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv6 address on the VPN as well.</source>
+            <translation>DNS сервер %1 захтева да VPN има и IPv6 адресу.</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv4 address on the VPN as well.</source>
+            <translation>DNS сервер %1 захтева да VPN има и IPv4 адресу.</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not hand over what is saved.</source>
+            <translation>NetworkManager није доставио сачуване податке.</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not accept this, so the VPN is saved as it was.</source>
+            <translation>NetworkManager није прихватио измене, па VPN остаје сачуван какав је био.</translation>
+        </message>
+        <message>
+            <source>%1 changed</source>
+            <translation>Измењено: %1</translation>
+        </message>
+        <message>
+            <source>Turn it off and on again to use the new details.</source>
+            <translation>Искључите VPN и поново га укључите да бисте користили нове податке.</translation>
+        </message>
+        <message>
+            <source>The new details are used the next time it connects.</source>
+            <translation>Нови подаци ће се користити при следећем повезивању.</translation>
         </message>
     </context>
     <context>
@@ -14840,6 +14951,18 @@
             <source>Along the bottom of the screen like Windows, or upright on the left or right</source>
             <translation>Дуж дна екрана као у систему Windows или усправно лево или десно</translation>
         </message>
+        <message>
+            <source>Custom</source>
+            <translation>Прилагођено</translation>
+        </message>
+        <message>
+            <source>Taskbar, Start and top bar</source>
+            <translation>Трака задатака, Старт и горња трака</translation>
+        </message>
+        <message>
+            <source>App windows</source>
+            <translation>Прозори апликација</translation>
+        </message>
     </context>
     <context>
         <name>PhoneLink</name>
@@ -15509,6 +15632,22 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>Испод овог нивоа пуњења режим напајања прелази на Најдужи век батерије, док не прикључите рачунар.</translation>
+        </message>
+        <message>
+            <source>Charge limit</source>
+            <translation>Ограничење пуњења</translation>
+        </message>
+        <message>
+            <source>The battery stops charging at %1%. Turn this off before a day away from a socket.</source>
+            <translation>Батерија престаје да се пуни на %1%. Искључите ово пре дана без приступа утичници.</translation>
+        </message>
+        <message>
+            <source>A battery lasts more years when it isn't kept full. Useful for a laptop that is mostly plugged in.</source>
+            <translation>Батерија траје више година када није стално пуна. Корисно за лаптоп који је углавном прикључен на струју.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Искључено</translation>
         </message>
     </context>
     <context>
@@ -23813,6 +23952,22 @@
             <source>Scrolling speed</source>
             <translation>Брзина померања</translation>
         </message>
+        <message>
+            <source>Press to right-click</source>
+            <translation>Притисак за десни клик</translation>
+        </message>
+        <message>
+            <source>Tapping with two fingers right-clicks with either choice</source>
+            <translation>Додир са два прста прави десни клик код обе опције</translation>
+        </message>
+        <message>
+            <source>Bottom right corner</source>
+            <translation>Доњи десни угао</translation>
+        </message>
+        <message>
+            <source>Anywhere with two fingers</source>
+            <translation>Било где са два прста</translation>
+        </message>
     </context>
     <context>
         <name>TouchscreenPage</name>
@@ -26793,6 +26948,14 @@
         <message>
             <source>Every week</source>
             <translation>Сваке недеље</translation>
+        </message>
+        <message>
+            <source>Open the Windows desktop full screen</source>
+            <translation>Отвори Windows радну површину преко целог екрана</translation>
+        </message>
+        <message>
+            <source>To leave full screen, press Ctrl+Alt+Enter or move the pointer to the top of the screen. The same keys make the window full screen at any time.</source>
+            <translation>Да бисте изашли из приказа преко целог екрана, притисните Ctrl+Alt+Enter или померите показивач на врх екрана. Исти тастери у сваком тренутку приказују прозор преко целог екрана.</translation>
         </message>
     </context>
     <context>

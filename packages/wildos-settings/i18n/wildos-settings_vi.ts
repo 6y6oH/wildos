@@ -1178,6 +1178,14 @@
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>Tài khoản của bạn không có mật khẩu nên mục này chỉ bảo vệ tài khoản của người khác.</translation>
         </message>
+        <message>
+            <source>Restart at the first fault in the system</source>
+            <translation>Khởi động lại khi hệ thống gặp lỗi đầu tiên</translation>
+        </message>
+        <message>
+            <source>Makes some attacks harder. Unsaved work is lost, and a faulty driver can set it off.</source>
+            <translation>Khiến một số cuộc tấn công khó thực hiện hơn. Công việc chưa lưu sẽ bị mất, và trình điều khiển bị lỗi cũng có thể kích hoạt việc này.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -3753,6 +3761,21 @@
         <message>
             <source>All your games from every launcher in one place. Get it from the Store</source>
             <translation>Mọi trò chơi từ mọi trình khởi chạy, ở cùng một nơi. Tải từ Store</translation>
+        </message>
+    </context>
+    <context>
+        <name>ChargeLimit</name>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>Chưa có gì thay đổi vì chưa nhập mật khẩu.</translation>
+        </message>
+        <message>
+            <source>This laptop doesn't take a limit of %1%, so nothing was changed.</source>
+            <translation>Máy tính xách tay này không hỗ trợ giới hạn %1%, nên không có gì thay đổi.</translation>
+        </message>
+        <message>
+            <source>The setting could not be changed.</source>
+            <translation>Không thể thay đổi cài đặt.</translation>
         </message>
     </context>
     <context>
@@ -12889,6 +12912,54 @@
             <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a network, and sends nothing about you.</source>
             <translation>Dành cho Wi-Fi ở khách sạn và quán cà phê. Hỏi wildos.io mỗi khi bạn kết nối mạng và không gửi thông tin nào về bạn.</translation>
         </message>
+        <message>
+            <source>Connection details</source>
+            <translation>Chi tiết kết nối</translation>
+        </message>
+        <message>
+            <source>Server, keys, addresses and DNS</source>
+            <translation>Máy chủ, khóa, địa chỉ và DNS</translation>
+        </message>
+        <message>
+            <source>Server and DNS</source>
+            <translation>Máy chủ và DNS</translation>
+        </message>
+        <message>
+            <source>This VPN has more than one server. The first is shown, and the others stay as they are.</source>
+            <translation>VPN này có nhiều máy chủ. Máy chủ đầu tiên được hiển thị, các máy chủ khác giữ nguyên.</translation>
+        </message>
+        <message>
+            <source>Everything else from the provider's file stays as it is.</source>
+            <translation>Mọi thứ khác trong tệp của nhà cung cấp được giữ nguyên.</translation>
+        </message>
+        <message>
+            <source>Allowed addresses</source>
+            <translation>Địa chỉ được phép</translation>
+        </message>
+        <message>
+            <source>Saved. Leave this empty to keep it</source>
+            <translation>Đã lưu. Để trống để giữ nguyên</translation>
+        </message>
+        <message>
+            <source>Preshared key, if your provider gave one</source>
+            <translation>Khóa chia sẻ trước, nếu nhà cung cấp có đưa</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Mật khẩu</translation>
+        </message>
+        <message>
+            <source>Leave this empty to keep the saved one</source>
+            <translation>Để trống để giữ mật khẩu đã lưu</translation>
+        </message>
+        <message>
+            <source>Show the saved password</source>
+            <translation>Hiện mật khẩu đã lưu</translation>
+        </message>
+        <message>
+            <source>Show the saved keys</source>
+            <translation>Hiện các khóa đã lưu</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -13162,6 +13233,46 @@
         <message>
             <source>The sign-in page choice was not changed</source>
             <translation>Lựa chọn về trang đăng nhập chưa được thay đổi</translation>
+        </message>
+        <message>
+            <source>Type the server with its port, such as vpn.example.com:1194.</source>
+            <translation>Nhập máy chủ kèm cổng, ví dụ vpn.example.com:1194.</translation>
+        </message>
+        <message>
+            <source>The preshared key is 44 characters ending in =.</source>
+            <translation>Khóa chia sẻ trước dài 44 ký tự và kết thúc bằng =.</translation>
+        </message>
+        <message>
+            <source>Type which addresses go through the VPN. 0.0.0.0/0, ::/0 is all of them.</source>
+            <translation>Nhập những địa chỉ sẽ đi qua VPN. 0.0.0.0/0, ::/0 là tất cả địa chỉ.</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv6 address on the VPN as well.</source>
+            <translation>Máy chủ DNS %1 cần VPN có thêm địa chỉ IPv6.</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv4 address on the VPN as well.</source>
+            <translation>Máy chủ DNS %1 cần VPN có thêm địa chỉ IPv4.</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not hand over what is saved.</source>
+            <translation>NetworkManager không cung cấp thông tin đã lưu.</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not accept this, so the VPN is saved as it was.</source>
+            <translation>NetworkManager không chấp nhận thay đổi này, nên VPN vẫn được lưu như cũ.</translation>
+        </message>
+        <message>
+            <source>%1 changed</source>
+            <translation>Đã thay đổi %1</translation>
+        </message>
+        <message>
+            <source>Turn it off and on again to use the new details.</source>
+            <translation>Tắt rồi bật lại để dùng thông tin mới.</translation>
+        </message>
+        <message>
+            <source>The new details are used the next time it connects.</source>
+            <translation>Thông tin mới sẽ được dùng trong lần kết nối tiếp theo.</translation>
         </message>
     </context>
     <context>
@@ -14824,6 +14935,18 @@
             <source>Along the bottom of the screen like Windows, or upright on the left or right</source>
             <translation>Dọc cạnh dưới màn hình như Windows, hoặc đứng ở bên trái hay bên phải</translation>
         </message>
+        <message>
+            <source>Custom</source>
+            <translation>Tùy chỉnh</translation>
+        </message>
+        <message>
+            <source>Taskbar, Start and top bar</source>
+            <translation>Thanh tác vụ, Bắt đầu và thanh trên cùng</translation>
+        </message>
+        <message>
+            <source>App windows</source>
+            <translation>Cửa sổ ứng dụng</translation>
+        </message>
     </context>
     <context>
         <name>PhoneLink</name>
@@ -15485,6 +15608,22 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>Dưới mức pin này, chế độ nguồn chuyển sang Thời lượng pin tốt nhất, cho đến khi bạn cắm sạc.</translation>
+        </message>
+        <message>
+            <source>Charge limit</source>
+            <translation>Giới hạn sạc</translation>
+        </message>
+        <message>
+            <source>The battery stops charging at %1%. Turn this off before a day away from a socket.</source>
+            <translation>Pin ngừng sạc ở mức %1%. Hãy tắt tùy chọn này trước ngày bạn không có ổ cắm điện để sạc.</translation>
+        </message>
+        <message>
+            <source>A battery lasts more years when it isn't kept full. Useful for a laptop that is mostly plugged in.</source>
+            <translation>Pin dùng được nhiều năm hơn khi không phải lúc nào cũng đầy. Hữu ích cho máy tính xách tay thường xuyên cắm điện.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Tắt</translation>
         </message>
     </context>
     <context>
@@ -23783,6 +23922,22 @@
             <source>Scrolling speed</source>
             <translation>Tốc độ cuộn</translation>
         </message>
+        <message>
+            <source>Press to right-click</source>
+            <translation>Nhấn để nhấp chuột phải</translation>
+        </message>
+        <message>
+            <source>Tapping with two fingers right-clicks with either choice</source>
+            <translation>Chạm bằng hai ngón tay luôn là nhấp chuột phải, dù chọn cách nào</translation>
+        </message>
+        <message>
+            <source>Bottom right corner</source>
+            <translation>Góc dưới bên phải</translation>
+        </message>
+        <message>
+            <source>Anywhere with two fingers</source>
+            <translation>Bất kỳ đâu bằng hai ngón tay</translation>
+        </message>
     </context>
     <context>
         <name>TouchscreenPage</name>
@@ -26757,6 +26912,14 @@
         <message>
             <source>Every week</source>
             <translation>Hằng tuần</translation>
+        </message>
+        <message>
+            <source>Open the Windows desktop full screen</source>
+            <translation>Mở màn hình nền Windows ở chế độ toàn màn hình</translation>
+        </message>
+        <message>
+            <source>To leave full screen, press Ctrl+Alt+Enter or move the pointer to the top of the screen. The same keys make the window full screen at any time.</source>
+            <translation>Để thoát toàn màn hình, nhấn Ctrl+Alt+Enter hoặc di chuyển con trỏ lên cạnh trên của màn hình. Tổ hợp phím này cũng đưa cửa sổ về toàn màn hình bất cứ lúc nào.</translation>
         </message>
     </context>
     <context>

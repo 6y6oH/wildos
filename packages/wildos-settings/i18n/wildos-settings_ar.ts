@@ -1178,6 +1178,14 @@
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>حسابك ليس له كلمة مرور، لذا يحمي هذا حسابات الأشخاص الآخرين فقط.</translation>
         </message>
+        <message>
+            <source>Restart at the first fault in the system</source>
+            <translation>إعادة التشغيل عند أول خلل في النظام</translation>
+        </message>
+        <message>
+            <source>Makes some attacks harder. Unsaved work is lost, and a faulty driver can set it off.</source>
+            <translation>يجعل بعض الهجمات أصعب. يضيع العمل غير المحفوظ، وقد يتسبب برنامج تشغيل معيب في إعادة التشغيل.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -3768,6 +3776,21 @@
         <message>
             <source>All your games from every launcher in one place. Get it from the Store</source>
             <translation>كل ألعابك من جميع المشغّلات في مكان واحد. احصل عليه من Store</translation>
+        </message>
+    </context>
+    <context>
+        <name>ChargeLimit</name>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>لم يتغير شيء لأنه لم يتم إدخال كلمة المرور.</translation>
+        </message>
+        <message>
+            <source>This laptop doesn't take a limit of %1%, so nothing was changed.</source>
+            <translation>لا يقبل هذا الكمبيوتر المحمول حدًا قدره %1%، لذلك لم يتغير شيء.</translation>
+        </message>
+        <message>
+            <source>The setting could not be changed.</source>
+            <translation>تعذر تغيير الإعداد.</translation>
         </message>
     </context>
     <context>
@@ -12929,6 +12952,54 @@
             <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a network, and sends nothing about you.</source>
             <translation>لشبكات Wi-Fi في الفنادق والمقاهي. يسأل wildos.io في كل مرة تنضم فيها إلى شبكة، ولا يرسل أي شيء عنك.</translation>
         </message>
+        <message>
+            <source>Connection details</source>
+            <translation>تفاصيل الاتصال</translation>
+        </message>
+        <message>
+            <source>Server, keys, addresses and DNS</source>
+            <translation>الخادم والمفاتيح والعناوين وDNS</translation>
+        </message>
+        <message>
+            <source>Server and DNS</source>
+            <translation>الخادم وDNS</translation>
+        </message>
+        <message>
+            <source>This VPN has more than one server. The first is shown, and the others stay as they are.</source>
+            <translation>يحتوي اتصال VPN هذا على أكثر من خادم. يظهر الأول فقط، وتبقى الخوادم الأخرى كما هي.</translation>
+        </message>
+        <message>
+            <source>Everything else from the provider's file stays as it is.</source>
+            <translation>يبقى كل ما عدا ذلك في ملف المزوّد كما هو.</translation>
+        </message>
+        <message>
+            <source>Allowed addresses</source>
+            <translation>العناوين المسموح بها</translation>
+        </message>
+        <message>
+            <source>Saved. Leave this empty to keep it</source>
+            <translation>محفوظ. اتركه فارغًا للاحتفاظ به</translation>
+        </message>
+        <message>
+            <source>Preshared key, if your provider gave one</source>
+            <translation>المفتاح المشترك مسبقًا، إذا أعطاك المزوّد واحدًا</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>كلمة المرور</translation>
+        </message>
+        <message>
+            <source>Leave this empty to keep the saved one</source>
+            <translation>اتركه فارغًا للاحتفاظ بالقيمة المحفوظة</translation>
+        </message>
+        <message>
+            <source>Show the saved password</source>
+            <translation>إظهار كلمة المرور المحفوظة</translation>
+        </message>
+        <message>
+            <source>Show the saved keys</source>
+            <translation>إظهار المفاتيح المحفوظة</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -13202,6 +13273,46 @@
         <message>
             <source>The sign-in page choice was not changed</source>
             <translation>لم يتغير خيار صفحة تسجيل الدخول</translation>
+        </message>
+        <message>
+            <source>Type the server with its port, such as vpn.example.com:1194.</source>
+            <translation>اكتب الخادم مع المنفذ، مثل vpn.example.com:1194.</translation>
+        </message>
+        <message>
+            <source>The preshared key is 44 characters ending in =.</source>
+            <translation>يتكون المفتاح المشترك مسبقًا من 44 حرفًا وينتهي بالرمز =.</translation>
+        </message>
+        <message>
+            <source>Type which addresses go through the VPN. 0.0.0.0/0, ::/0 is all of them.</source>
+            <translation>اكتب العناوين التي تمر عبر VPN. ‏0.0.0.0/0, ::/0 تعني جميع العناوين.</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv6 address on the VPN as well.</source>
+            <translation>يحتاج خادم DNS ‏%1 إلى عنوان IPv6 على VPN أيضًا.</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv4 address on the VPN as well.</source>
+            <translation>يحتاج خادم DNS ‏%1 إلى عنوان IPv4 على VPN أيضًا.</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not hand over what is saved.</source>
+            <translation>لم يقدّم NetworkManager البيانات المحفوظة.</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not accept this, so the VPN is saved as it was.</source>
+            <translation>لم يقبل NetworkManager هذا التغيير، لذلك بقي اتصال VPN محفوظًا كما كان.</translation>
+        </message>
+        <message>
+            <source>%1 changed</source>
+            <translation>تم تغيير %1</translation>
+        </message>
+        <message>
+            <source>Turn it off and on again to use the new details.</source>
+            <translation>أوقف تشغيله ثم شغّله مرة أخرى لاستخدام التفاصيل الجديدة.</translation>
+        </message>
+        <message>
+            <source>The new details are used the next time it connects.</source>
+            <translation>ستُستخدم التفاصيل الجديدة عند الاتصال في المرة القادمة.</translation>
         </message>
     </context>
     <context>
@@ -14864,6 +14975,18 @@
             <source>Along the bottom of the screen like Windows, or upright on the left or right</source>
             <translation>على طول أسفل الشاشة كما في Windows، أو عموديًا على اليسار أو اليمين</translation>
         </message>
+        <message>
+            <source>Custom</source>
+            <translation>مخصص</translation>
+        </message>
+        <message>
+            <source>Taskbar, Start and top bar</source>
+            <translation>شريط المهام وقائمة ابدأ والشريط العلوي</translation>
+        </message>
+        <message>
+            <source>App windows</source>
+            <translation>نوافذ التطبيقات</translation>
+        </message>
     </context>
     <context>
         <name>PhoneLink</name>
@@ -15545,6 +15668,22 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>تحت هذا المستوى من الشحن يتحول وضع الطاقة إلى أفضل عمر للبطارية، حتى توصله بالطاقة.</translation>
+        </message>
+        <message>
+            <source>Charge limit</source>
+            <translation>حد الشحن</translation>
+        </message>
+        <message>
+            <source>The battery stops charging at %1%. Turn this off before a day away from a socket.</source>
+            <translation>يتوقف شحن البطارية عند %1%. أوقف هذا الخيار قبل قضاء يوم بعيدًا عن مقبس الكهرباء.</translation>
+        </message>
+        <message>
+            <source>A battery lasts more years when it isn't kept full. Useful for a laptop that is mostly plugged in.</source>
+            <translation>تدوم البطارية سنوات أكثر عندما لا تبقى ممتلئة. مفيد للكمبيوتر المحمول الموصول بالكهرباء معظم الوقت.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>متوقف</translation>
         </message>
     </context>
     <context>
@@ -23858,6 +23997,22 @@
             <source>Scrolling speed</source>
             <translation>سرعة التمرير</translation>
         </message>
+        <message>
+            <source>Press to right-click</source>
+            <translation>الضغط للنقر بالزر الأيمن</translation>
+        </message>
+        <message>
+            <source>Tapping with two fingers right-clicks with either choice</source>
+            <translation>النقر الخفيف بإصبعين ينقر بالزر الأيمن مع كلا الخيارين</translation>
+        </message>
+        <message>
+            <source>Bottom right corner</source>
+            <translation>الزاوية السفلية اليمنى</translation>
+        </message>
+        <message>
+            <source>Anywhere with two fingers</source>
+            <translation>أي مكان بإصبعين</translation>
+        </message>
     </context>
     <context>
         <name>TouchscreenPage</name>
@@ -26847,6 +27002,14 @@
         <message>
             <source>Every week</source>
             <translation>كل أسبوع</translation>
+        </message>
+        <message>
+            <source>Open the Windows desktop full screen</source>
+            <translation>فتح سطح مكتب Windows بملء الشاشة</translation>
+        </message>
+        <message>
+            <source>To leave full screen, press Ctrl+Alt+Enter or move the pointer to the top of the screen. The same keys make the window full screen at any time.</source>
+            <translation>للخروج من ملء الشاشة، اضغط على Ctrl+Alt+Enter أو حرّك المؤشر إلى أعلى الشاشة. المفاتيح نفسها تجعل النافذة بملء الشاشة في أي وقت.</translation>
         </message>
     </context>
     <context>

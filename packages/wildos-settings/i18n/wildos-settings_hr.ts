@@ -1178,6 +1178,14 @@
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>Vaš račun nema zaporku, pa ovo štiti samo račune drugih osoba.</translation>
         </message>
+        <message>
+            <source>Restart at the first fault in the system</source>
+            <translation>Ponovno pokreni pri prvoj pogrešci sustava</translation>
+        </message>
+        <message>
+            <source>Makes some attacks harder. Unsaved work is lost, and a faulty driver can set it off.</source>
+            <translation>Otežava neke napade. Nespremljeni rad se gubi, a neispravan upravljački program može izazvati ponovno pokretanje.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -3759,6 +3767,21 @@
         <message>
             <source>All your games from every launcher in one place. Get it from the Store</source>
             <translation>Sve vaše igre iz svih pokretača na jednom mjestu. Preuzmite iz Storea</translation>
+        </message>
+    </context>
+    <context>
+        <name>ChargeLimit</name>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>Ništa nije promijenjeno jer zaporka nije unesena.</translation>
+        </message>
+        <message>
+            <source>This laptop doesn't take a limit of %1%, so nothing was changed.</source>
+            <translation>Ovo prijenosno računalo ne prihvaća ograničenje od %1 %, pa ništa nije promijenjeno.</translation>
+        </message>
+        <message>
+            <source>The setting could not be changed.</source>
+            <translation>Postavku nije bilo moguće promijeniti.</translation>
         </message>
     </context>
     <context>
@@ -12905,6 +12928,54 @@
             <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a network, and sends nothing about you.</source>
             <translation>Za Wi-Fi u hotelima i kafićima. Šalje upit na wildos.io pri svakom povezivanju s mrežom i ne šalje ništa o vama.</translation>
         </message>
+        <message>
+            <source>Connection details</source>
+            <translation>Pojedinosti veze</translation>
+        </message>
+        <message>
+            <source>Server, keys, addresses and DNS</source>
+            <translation>Poslužitelj, ključevi, adrese i DNS</translation>
+        </message>
+        <message>
+            <source>Server and DNS</source>
+            <translation>Poslužitelj i DNS</translation>
+        </message>
+        <message>
+            <source>This VPN has more than one server. The first is shown, and the others stay as they are.</source>
+            <translation>Ovaj VPN ima više poslužitelja. Prikazan je prvi, a ostali ostaju kakvi jesu.</translation>
+        </message>
+        <message>
+            <source>Everything else from the provider's file stays as it is.</source>
+            <translation>Sve ostalo iz datoteke pružatelja usluge ostaje kako jest.</translation>
+        </message>
+        <message>
+            <source>Allowed addresses</source>
+            <translation>Dopuštene adrese</translation>
+        </message>
+        <message>
+            <source>Saved. Leave this empty to keep it</source>
+            <translation>Spremljeno. Ostavite prazno da se zadrži</translation>
+        </message>
+        <message>
+            <source>Preshared key, if your provider gave one</source>
+            <translation>Unaprijed dijeljeni ključ, ako ga je pružatelj dao</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Zaporka</translation>
+        </message>
+        <message>
+            <source>Leave this empty to keep the saved one</source>
+            <translation>Ostavite prazno da zadržite spremljenu</translation>
+        </message>
+        <message>
+            <source>Show the saved password</source>
+            <translation>Prikaži spremljenu zaporku</translation>
+        </message>
+        <message>
+            <source>Show the saved keys</source>
+            <translation>Prikaži spremljene ključeve</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -13178,6 +13249,46 @@
         <message>
             <source>The sign-in page choice was not changed</source>
             <translation>Postavka za stranice za prijavu nije promijenjena</translation>
+        </message>
+        <message>
+            <source>Type the server with its port, such as vpn.example.com:1194.</source>
+            <translation>Upišite poslužitelj s priključkom, na primjer vpn.example.com:1194.</translation>
+        </message>
+        <message>
+            <source>The preshared key is 44 characters ending in =.</source>
+            <translation>Unaprijed dijeljeni ključ ima 44 znaka i završava znakom =.</translation>
+        </message>
+        <message>
+            <source>Type which addresses go through the VPN. 0.0.0.0/0, ::/0 is all of them.</source>
+            <translation>Upišite koje adrese idu kroz VPN. 0.0.0.0/0, ::/0 znači sve.</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv6 address on the VPN as well.</source>
+            <translation>DNS poslužitelj %1 treba i IPv6 adresu na VPN-u.</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv4 address on the VPN as well.</source>
+            <translation>DNS poslužitelj %1 treba i IPv4 adresu na VPN-u.</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not hand over what is saved.</source>
+            <translation>NetworkManager nije dao spremljene podatke.</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not accept this, so the VPN is saved as it was.</source>
+            <translation>NetworkManager ovo nije prihvatio, pa je VPN ostao spremljen kakav je bio.</translation>
+        </message>
+        <message>
+            <source>%1 changed</source>
+            <translation>Promijenjeno: %1</translation>
+        </message>
+        <message>
+            <source>Turn it off and on again to use the new details.</source>
+            <translation>Isključite ga i ponovno uključite da biste koristili nove podatke.</translation>
+        </message>
+        <message>
+            <source>The new details are used the next time it connects.</source>
+            <translation>Novi podaci koristit će se pri sljedećem povezivanju.</translation>
         </message>
     </context>
     <context>
@@ -14840,6 +14951,18 @@
             <source>Along the bottom of the screen like Windows, or upright on the left or right</source>
             <translation>Uz dno zaslona kao u Windowsu ili uspravno lijevo ili desno</translation>
         </message>
+        <message>
+            <source>Custom</source>
+            <translation>Prilagođeno</translation>
+        </message>
+        <message>
+            <source>Taskbar, Start and top bar</source>
+            <translation>Programska traka, Start i gornja traka</translation>
+        </message>
+        <message>
+            <source>App windows</source>
+            <translation>Prozori aplikacija</translation>
+        </message>
     </context>
     <context>
         <name>PhoneLink</name>
@@ -15509,6 +15632,22 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>Ispod ove napunjenosti način napajanja prelazi na Najdulje trajanje baterije, dok ga ne priključite.</translation>
+        </message>
+        <message>
+            <source>Charge limit</source>
+            <translation>Ograničenje punjenja</translation>
+        </message>
+        <message>
+            <source>The battery stops charging at %1%. Turn this off before a day away from a socket.</source>
+            <translation>Baterija se prestaje puniti na %1 %. Isključite ovo prije dana bez utičnice.</translation>
+        </message>
+        <message>
+            <source>A battery lasts more years when it isn't kept full. Useful for a laptop that is mostly plugged in.</source>
+            <translation>Baterija traje više godina kad se ne drži puna. Korisno za prijenosno računalo koje je uglavnom priključeno na napajanje.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Isključeno</translation>
         </message>
     </context>
     <context>
@@ -23813,6 +23952,22 @@
             <source>Scrolling speed</source>
             <translation>Brzina pomicanja</translation>
         </message>
+        <message>
+            <source>Press to right-click</source>
+            <translation>Pritisak za desni klik</translation>
+        </message>
+        <message>
+            <source>Tapping with two fingers right-clicks with either choice</source>
+            <translation>Dodir s dva prsta radi desni klik uz oba odabira</translation>
+        </message>
+        <message>
+            <source>Bottom right corner</source>
+            <translation>Donji desni kut</translation>
+        </message>
+        <message>
+            <source>Anywhere with two fingers</source>
+            <translation>Bilo gdje s dva prsta</translation>
+        </message>
     </context>
     <context>
         <name>TouchscreenPage</name>
@@ -26793,6 +26948,14 @@
         <message>
             <source>Every week</source>
             <translation>Svaki tjedan</translation>
+        </message>
+        <message>
+            <source>Open the Windows desktop full screen</source>
+            <translation>Otvori Windows radnu površinu preko cijelog zaslona</translation>
+        </message>
+        <message>
+            <source>To leave full screen, press Ctrl+Alt+Enter or move the pointer to the top of the screen. The same keys make the window full screen at any time.</source>
+            <translation>Za izlaz iz cijelog zaslona pritisnite Ctrl+Alt+Enter ili pomaknite pokazivač na vrh zaslona. Iste tipke u svakom trenutku prikazuju prozor preko cijelog zaslona.</translation>
         </message>
     </context>
     <context>

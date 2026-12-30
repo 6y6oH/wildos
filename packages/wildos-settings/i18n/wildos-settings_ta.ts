@@ -1178,6 +1178,14 @@
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>உங்கள் கணக்கிற்குக் கடவுச்சொல் இல்லை, எனவே இது மற்றவர்களின் கணக்குகளை மட்டுமே பாதுகாக்கிறது.</translation>
         </message>
+        <message>
+            <source>Restart at the first fault in the system</source>
+            <translation>கணினியின் முதல் பிழையிலேயே மறுதொடக்கம் செய்</translation>
+        </message>
+        <message>
+            <source>Makes some attacks harder. Unsaved work is lost, and a faulty driver can set it off.</source>
+            <translation>சில தாக்குதல்களைக் கடினமாக்கும். சேமிக்காத வேலை இழக்கப்படும், மேலும் பழுதான இயக்கியும் இதைத் தூண்டக்கூடும்.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -3756,6 +3764,21 @@
         <message>
             <source>All your games from every launcher in one place. Get it from the Store</source>
             <translation>எல்லாத் துவக்கிகளிலும் உள்ள உங்கள் விளையாட்டுகள் அனைத்தும் ஒரே இடத்தில். Store இலிருந்து பெறவும்</translation>
+        </message>
+    </context>
+    <context>
+        <name>ChargeLimit</name>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>கடவுச்சொல் கொடுக்கப்படாததால் எதுவும் மாற்றப்படவில்லை.</translation>
+        </message>
+        <message>
+            <source>This laptop doesn't take a limit of %1%, so nothing was changed.</source>
+            <translation>இந்த லேப்டாப் %1% வரம்பை ஏற்காது, எனவே எதுவும் மாற்றப்படவில்லை.</translation>
+        </message>
+        <message>
+            <source>The setting could not be changed.</source>
+            <translation>அமைப்பை மாற்ற முடியவில்லை.</translation>
         </message>
     </context>
     <context>
@@ -12897,6 +12920,54 @@
             <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a network, and sends nothing about you.</source>
             <translation>ஹோட்டல் மற்றும் கஃபே Wi-Fi க்கு. நீங்கள் ஒரு நெட்வொர்க்கில் இணையும் ஒவ்வொரு முறையும் wildos.io ஐக் கேட்கும், உங்களைப் பற்றி எதையும் அனுப்பாது.</translation>
         </message>
+        <message>
+            <source>Connection details</source>
+            <translation>இணைப்பு விவரங்கள்</translation>
+        </message>
+        <message>
+            <source>Server, keys, addresses and DNS</source>
+            <translation>சேவையகம், விசைகள், முகவரிகள் மற்றும் DNS</translation>
+        </message>
+        <message>
+            <source>Server and DNS</source>
+            <translation>சேவையகம் மற்றும் DNS</translation>
+        </message>
+        <message>
+            <source>This VPN has more than one server. The first is shown, and the others stay as they are.</source>
+            <translation>இந்த VPN இல் ஒன்றுக்கு மேற்பட்ட சேவையகங்கள் உள்ளன. முதலாவது காட்டப்படுகிறது, மற்றவை அப்படியே இருக்கும்.</translation>
+        </message>
+        <message>
+            <source>Everything else from the provider's file stays as it is.</source>
+            <translation>வழங்குநரின் கோப்பிலுள்ள மற்ற அனைத்தும் அப்படியே இருக்கும்.</translation>
+        </message>
+        <message>
+            <source>Allowed addresses</source>
+            <translation>அனுமதிக்கப்பட்ட முகவரிகள்</translation>
+        </message>
+        <message>
+            <source>Saved. Leave this empty to keep it</source>
+            <translation>சேமிக்கப்பட்டது. அதை வைத்திருக்க இதைக் காலியாக விடவும்</translation>
+        </message>
+        <message>
+            <source>Preshared key, if your provider gave one</source>
+            <translation>முன்பகிர்ந்த விசை, உங்கள் வழங்குநர் கொடுத்திருந்தால்</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>கடவுச்சொல்</translation>
+        </message>
+        <message>
+            <source>Leave this empty to keep the saved one</source>
+            <translation>சேமித்ததை வைத்திருக்க இதைக் காலியாக விடவும்</translation>
+        </message>
+        <message>
+            <source>Show the saved password</source>
+            <translation>சேமித்த கடவுச்சொல்லைக் காட்டு</translation>
+        </message>
+        <message>
+            <source>Show the saved keys</source>
+            <translation>சேமித்த விசைகளைக் காட்டு</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -13170,6 +13241,46 @@
         <message>
             <source>The sign-in page choice was not changed</source>
             <translation>உள்நுழைவுப் பக்கத் தேர்வு மாற்றப்படவில்லை</translation>
+        </message>
+        <message>
+            <source>Type the server with its port, such as vpn.example.com:1194.</source>
+            <translation>சேவையகத்தை அதன் போர்ட்டுடன் தட்டச்சு செய்யவும், எ.கா. vpn.example.com:1194.</translation>
+        </message>
+        <message>
+            <source>The preshared key is 44 characters ending in =.</source>
+            <translation>முன்பகிர்ந்த விசை = இல் முடியும் 44 எழுத்துக்குறிகளைக் கொண்டது.</translation>
+        </message>
+        <message>
+            <source>Type which addresses go through the VPN. 0.0.0.0/0, ::/0 is all of them.</source>
+            <translation>எந்த முகவரிகள் VPN வழியாகச் செல்ல வேண்டும் எனத் தட்டச்சு செய்யவும். 0.0.0.0/0, ::/0 என்பது அனைத்து முகவரிகளையும் குறிக்கும்.</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv6 address on the VPN as well.</source>
+            <translation>DNS சேவையகம் %1 க்கு VPN இல் ஒரு IPv6 முகவரியும் தேவை.</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv4 address on the VPN as well.</source>
+            <translation>DNS சேவையகம் %1 க்கு VPN இல் ஒரு IPv4 முகவரியும் தேவை.</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not hand over what is saved.</source>
+            <translation>சேமிக்கப்பட்டுள்ளதை NetworkManager வழங்கவில்லை.</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not accept this, so the VPN is saved as it was.</source>
+            <translation>NetworkManager இதை ஏற்கவில்லை, எனவே VPN முன்பு இருந்தபடியே சேமிக்கப்பட்டுள்ளது.</translation>
+        </message>
+        <message>
+            <source>%1 changed</source>
+            <translation>%1 மாற்றப்பட்டது</translation>
+        </message>
+        <message>
+            <source>Turn it off and on again to use the new details.</source>
+            <translation>புதிய விவரங்களைப் பயன்படுத்த, அதை முடக்கி மீண்டும் இயக்கவும்.</translation>
+        </message>
+        <message>
+            <source>The new details are used the next time it connects.</source>
+            <translation>அடுத்த முறை இணைக்கும்போது புதிய விவரங்கள் பயன்படுத்தப்படும்.</translation>
         </message>
     </context>
     <context>
@@ -14832,6 +14943,18 @@
             <source>Along the bottom of the screen like Windows, or upright on the left or right</source>
             <translation>Windows போல திரையின் கீழே, அல்லது இடது அல்லது வலதுபுறம் செங்குத்தாக</translation>
         </message>
+        <message>
+            <source>Custom</source>
+            <translation>தனிப்பயன்</translation>
+        </message>
+        <message>
+            <source>Taskbar, Start and top bar</source>
+            <translation>பணிப்பட்டி, தொடக்கம் மற்றும் மேல் பட்டி</translation>
+        </message>
+        <message>
+            <source>App windows</source>
+            <translation>பயன்பாட்டுச் சாளரங்கள்</translation>
+        </message>
     </context>
     <context>
         <name>PhoneLink</name>
@@ -15497,6 +15620,22 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>இந்தச் சார்ஜுக்குக் கீழே, நீங்கள் மின்சாரத்தில் செருகும் வரை ஆற்றல் பயன்முறை சிறந்த பேட்டரி ஆயுளுக்கு மாறும்.</translation>
+        </message>
+        <message>
+            <source>Charge limit</source>
+            <translation>சார்ஜ் வரம்பு</translation>
+        </message>
+        <message>
+            <source>The battery stops charging at %1%. Turn this off before a day away from a socket.</source>
+            <translation>பேட்டரி %1% இல் சார்ஜ் ஆவதை நிறுத்தும். மின் இணைப்பு இல்லாமல் ஒரு நாளைக் கழிக்கும் முன் இதை முடக்கவும்.</translation>
+        </message>
+        <message>
+            <source>A battery lasts more years when it isn't kept full. Useful for a laptop that is mostly plugged in.</source>
+            <translation>எப்போதும் முழுமையாக சார்ஜ் செய்து வைக்காவிட்டால் பேட்டரி அதிக ஆண்டுகள் உழைக்கும். பெரும்பாலும் மின் இணைப்பிலேயே இருக்கும் லேப்டாப்பிற்குப் பயனுள்ளது.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>முடக்கத்தில்</translation>
         </message>
     </context>
     <context>
@@ -23798,6 +23937,22 @@
             <source>Scrolling speed</source>
             <translation>உருட்டும் வேகம்</translation>
         </message>
+        <message>
+            <source>Press to right-click</source>
+            <translation>வலது கிளிக் செய்ய அழுத்தும் முறை</translation>
+        </message>
+        <message>
+            <source>Tapping with two fingers right-clicks with either choice</source>
+            <translation>எந்தத் தேர்விலும், இரண்டு விரல்களால் தட்டினால் வலது கிளிக் ஆகும்</translation>
+        </message>
+        <message>
+            <source>Bottom right corner</source>
+            <translation>கீழ் வலது மூலை</translation>
+        </message>
+        <message>
+            <source>Anywhere with two fingers</source>
+            <translation>இரண்டு விரல்களால் எங்கும்</translation>
+        </message>
     </context>
     <context>
         <name>TouchscreenPage</name>
@@ -26775,6 +26930,14 @@
         <message>
             <source>Every week</source>
             <translation>ஒவ்வொரு வாரமும்</translation>
+        </message>
+        <message>
+            <source>Open the Windows desktop full screen</source>
+            <translation>Windows டெஸ்க்டாப்பை முழுத் திரையில் திற</translation>
+        </message>
+        <message>
+            <source>To leave full screen, press Ctrl+Alt+Enter or move the pointer to the top of the screen. The same keys make the window full screen at any time.</source>
+            <translation>முழுத் திரையிலிருந்து வெளியேற, Ctrl+Alt+Enter ஐ அழுத்தவும் அல்லது சுட்டியைத் திரையின் மேற்பகுதிக்கு நகர்த்தவும். அதே விசைகள் எப்போது வேண்டுமானாலும் சாளரத்தை முழுத் திரையாக்கும்.</translation>
         </message>
     </context>
     <context>

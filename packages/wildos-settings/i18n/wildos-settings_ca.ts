@@ -1178,6 +1178,14 @@
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>El vostre compte no té contrasenya, així que això només protegeix els comptes d'altres persones.</translation>
         </message>
+        <message>
+            <source>Restart at the first fault in the system</source>
+            <translation>Reinicia a la primera fallada del sistema</translation>
+        </message>
+        <message>
+            <source>Makes some attacks harder. Unsaved work is lost, and a faulty driver can set it off.</source>
+            <translation>Dificulta alguns atacs. Es perd la feina no desada, i un controlador defectuós pot provocar el reinici.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -3756,6 +3764,21 @@
         <message>
             <source>All your games from every launcher in one place. Get it from the Store</source>
             <translation>Tots els teus jocs, de tots els llançadors, en un sol lloc. Aconsegueix-lo al Store</translation>
+        </message>
+    </context>
+    <context>
+        <name>ChargeLimit</name>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>No s'ha canviat res perquè no s'ha introduït la contrasenya.</translation>
+        </message>
+        <message>
+            <source>This laptop doesn't take a limit of %1%, so nothing was changed.</source>
+            <translation>Aquest portàtil no admet un límit del %1%, així que no s'ha canviat res.</translation>
+        </message>
+        <message>
+            <source>The setting could not be changed.</source>
+            <translation>No s'ha pogut canviar la configuració.</translation>
         </message>
     </context>
     <context>
@@ -12897,6 +12920,54 @@
             <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a network, and sends nothing about you.</source>
             <translation>Per al Wi-Fi d'hotels i cafeteries. Consulta wildos.io cada vegada que et connectes a una xarxa i no envia res sobre tu.</translation>
         </message>
+        <message>
+            <source>Connection details</source>
+            <translation>Detalls de la connexió</translation>
+        </message>
+        <message>
+            <source>Server, keys, addresses and DNS</source>
+            <translation>Servidor, claus, adreces i DNS</translation>
+        </message>
+        <message>
+            <source>Server and DNS</source>
+            <translation>Servidor i DNS</translation>
+        </message>
+        <message>
+            <source>This VPN has more than one server. The first is shown, and the others stay as they are.</source>
+            <translation>Aquesta VPN té més d'un servidor. Es mostra el primer, i els altres es queden com estan.</translation>
+        </message>
+        <message>
+            <source>Everything else from the provider's file stays as it is.</source>
+            <translation>La resta del fitxer del proveïdor es queda com està.</translation>
+        </message>
+        <message>
+            <source>Allowed addresses</source>
+            <translation>Adreces permeses</translation>
+        </message>
+        <message>
+            <source>Saved. Leave this empty to keep it</source>
+            <translation>Desada. Deixa-ho buit per conservar-la</translation>
+        </message>
+        <message>
+            <source>Preshared key, if your provider gave one</source>
+            <translation>Clau precompartida, si el proveïdor te n'ha donat una</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Contrasenya</translation>
+        </message>
+        <message>
+            <source>Leave this empty to keep the saved one</source>
+            <translation>Deixa-ho buit per conservar la que està desada</translation>
+        </message>
+        <message>
+            <source>Show the saved password</source>
+            <translation>Mostra la contrasenya desada</translation>
+        </message>
+        <message>
+            <source>Show the saved keys</source>
+            <translation>Mostra les claus desades</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -13170,6 +13241,46 @@
         <message>
             <source>The sign-in page choice was not changed</source>
             <translation>No s'ha canviat l'opció de les pàgines d'inici de sessió</translation>
+        </message>
+        <message>
+            <source>Type the server with its port, such as vpn.example.com:1194.</source>
+            <translation>Escriu el servidor amb el port, com ara vpn.example.com:1194.</translation>
+        </message>
+        <message>
+            <source>The preshared key is 44 characters ending in =.</source>
+            <translation>La clau precompartida té 44 caràcters i acaba en =.</translation>
+        </message>
+        <message>
+            <source>Type which addresses go through the VPN. 0.0.0.0/0, ::/0 is all of them.</source>
+            <translation>Escriu quines adreces passen per la VPN. 0.0.0.0/0, ::/0 vol dir totes.</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv6 address on the VPN as well.</source>
+            <translation>El servidor DNS %1 també necessita una adreça IPv6 a la VPN.</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv4 address on the VPN as well.</source>
+            <translation>El servidor DNS %1 també necessita una adreça IPv4 a la VPN.</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not hand over what is saved.</source>
+            <translation>NetworkManager no ha facilitat les dades desades.</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not accept this, so the VPN is saved as it was.</source>
+            <translation>NetworkManager no ha acceptat el canvi, així que la VPN continua desada com estava.</translation>
+        </message>
+        <message>
+            <source>%1 changed</source>
+            <translation>S'ha canviat %1</translation>
+        </message>
+        <message>
+            <source>Turn it off and on again to use the new details.</source>
+            <translation>Desactiva-la i torna-la a activar per fer servir els detalls nous.</translation>
+        </message>
+        <message>
+            <source>The new details are used the next time it connects.</source>
+            <translation>Els detalls nous es faran servir la propera vegada que es connecti.</translation>
         </message>
     </context>
     <context>
@@ -14832,6 +14943,18 @@
             <source>Along the bottom of the screen like Windows, or upright on the left or right</source>
             <translation>A la part inferior de la pantalla com al Windows, o vertical a l'esquerra o a la dreta</translation>
         </message>
+        <message>
+            <source>Custom</source>
+            <translation>Personalitzat</translation>
+        </message>
+        <message>
+            <source>Taskbar, Start and top bar</source>
+            <translation>Barra de tasques, Inici i barra superior</translation>
+        </message>
+        <message>
+            <source>App windows</source>
+            <translation>Finestres de les aplicacions</translation>
+        </message>
     </context>
     <context>
         <name>PhoneLink</name>
@@ -15497,6 +15620,22 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>Per sota d'aquesta càrrega, el mode d'energia canvia a Màxima durada de la bateria fins que el connectis.</translation>
+        </message>
+        <message>
+            <source>Charge limit</source>
+            <translation>Límit de càrrega</translation>
+        </message>
+        <message>
+            <source>The battery stops charging at %1%. Turn this off before a day away from a socket.</source>
+            <translation>La bateria deixa de carregar-se al %1%. Desactiva-ho abans de passar un dia lluny d'un endoll.</translation>
+        </message>
+        <message>
+            <source>A battery lasts more years when it isn't kept full. Useful for a laptop that is mostly plugged in.</source>
+            <translation>Una bateria dura més anys si no es manté plena. És útil per a un portàtil que gairebé sempre està endollat.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Desactivat</translation>
         </message>
     </context>
     <context>
@@ -23798,6 +23937,22 @@
             <source>Scrolling speed</source>
             <translation>Velocitat de desplaçament</translation>
         </message>
+        <message>
+            <source>Press to right-click</source>
+            <translation>Prem per fer clic dret</translation>
+        </message>
+        <message>
+            <source>Tapping with two fingers right-clicks with either choice</source>
+            <translation>Tocar amb dos dits fa clic dret amb qualsevol de les dues opcions</translation>
+        </message>
+        <message>
+            <source>Bottom right corner</source>
+            <translation>Cantonada inferior dreta</translation>
+        </message>
+        <message>
+            <source>Anywhere with two fingers</source>
+            <translation>A qualsevol lloc amb dos dits</translation>
+        </message>
     </context>
     <context>
         <name>TouchscreenPage</name>
@@ -26775,6 +26930,14 @@
         <message>
             <source>Every week</source>
             <translation>Cada setmana</translation>
+        </message>
+        <message>
+            <source>Open the Windows desktop full screen</source>
+            <translation>Obre l'escriptori de Windows a pantalla completa</translation>
+        </message>
+        <message>
+            <source>To leave full screen, press Ctrl+Alt+Enter or move the pointer to the top of the screen. The same keys make the window full screen at any time.</source>
+            <translation>Per sortir de la pantalla completa, prem Ctrl+Alt+Enter o mou el punter a la part superior de la pantalla. Les mateixes tecles posen la finestra a pantalla completa en qualsevol moment.</translation>
         </message>
     </context>
     <context>

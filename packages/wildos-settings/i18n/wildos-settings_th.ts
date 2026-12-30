@@ -1178,6 +1178,14 @@
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>บัญชีของคุณไม่มีรหัสผ่าน ตัวเลือกนี้จึงปกป้องเฉพาะบัญชีของผู้อื่น</translation>
         </message>
+        <message>
+            <source>Restart at the first fault in the system</source>
+            <translation>เริ่มระบบใหม่เมื่อระบบเกิดข้อผิดพลาดครั้งแรก</translation>
+        </message>
+        <message>
+            <source>Makes some attacks harder. Unsaved work is lost, and a faulty driver can set it off.</source>
+            <translation>ทำให้การโจมตีบางอย่างยากขึ้น งานที่ยังไม่ได้บันทึกจะหายไป และไดรเวอร์ที่บกพร่องอาจเป็นสาเหตุให้เริ่มระบบใหม่ได้</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -3753,6 +3761,21 @@
         <message>
             <source>All your games from every launcher in one place. Get it from the Store</source>
             <translation>เกมทั้งหมดของคุณจากทุกตัวเปิดเกม รวมไว้ในที่เดียว รับได้จาก Store</translation>
+        </message>
+    </context>
+    <context>
+        <name>ChargeLimit</name>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>ไม่มีการเปลี่ยนแปลงเพราะไม่ได้ป้อนรหัสผ่าน</translation>
+        </message>
+        <message>
+            <source>This laptop doesn't take a limit of %1%, so nothing was changed.</source>
+            <translation>แล็ปท็อปนี้ไม่รองรับขีดจำกัด %1% จึงไม่มีการเปลี่ยนแปลง</translation>
+        </message>
+        <message>
+            <source>The setting could not be changed.</source>
+            <translation>เปลี่ยนการตั้งค่าไม่ได้</translation>
         </message>
     </context>
     <context>
@@ -12889,6 +12912,54 @@
             <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a network, and sends nothing about you.</source>
             <translation>สำหรับ Wi-Fi ของโรงแรมและคาเฟ่ จะสอบถาม wildos.io ทุกครั้งที่คุณเข้าร่วมเครือข่าย และไม่ส่งข้อมูลใดๆ เกี่ยวกับคุณ</translation>
         </message>
+        <message>
+            <source>Connection details</source>
+            <translation>รายละเอียดการเชื่อมต่อ</translation>
+        </message>
+        <message>
+            <source>Server, keys, addresses and DNS</source>
+            <translation>เซิร์ฟเวอร์ คีย์ ที่อยู่ และ DNS</translation>
+        </message>
+        <message>
+            <source>Server and DNS</source>
+            <translation>เซิร์ฟเวอร์และ DNS</translation>
+        </message>
+        <message>
+            <source>This VPN has more than one server. The first is shown, and the others stay as they are.</source>
+            <translation>VPN นี้มีเซิร์ฟเวอร์มากกว่าหนึ่งเครื่อง ระบบแสดงเครื่องแรก ส่วนเครื่องอื่นจะคงไว้ตามเดิม</translation>
+        </message>
+        <message>
+            <source>Everything else from the provider's file stays as it is.</source>
+            <translation>ข้อมูลอื่นทั้งหมดจากไฟล์ของผู้ให้บริการจะคงไว้ตามเดิม</translation>
+        </message>
+        <message>
+            <source>Allowed addresses</source>
+            <translation>ที่อยู่ที่อนุญาต</translation>
+        </message>
+        <message>
+            <source>Saved. Leave this empty to keep it</source>
+            <translation>บันทึกไว้แล้ว เว้นว่างไว้เพื่อใช้ค่าเดิม</translation>
+        </message>
+        <message>
+            <source>Preshared key, if your provider gave one</source>
+            <translation>คีย์ที่แชร์ล่วงหน้า หากผู้ให้บริการให้มา</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>รหัสผ่าน</translation>
+        </message>
+        <message>
+            <source>Leave this empty to keep the saved one</source>
+            <translation>เว้นว่างไว้เพื่อใช้รหัสผ่านที่บันทึกไว้</translation>
+        </message>
+        <message>
+            <source>Show the saved password</source>
+            <translation>แสดงรหัสผ่านที่บันทึกไว้</translation>
+        </message>
+        <message>
+            <source>Show the saved keys</source>
+            <translation>แสดงคีย์ที่บันทึกไว้</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -13162,6 +13233,46 @@
         <message>
             <source>The sign-in page choice was not changed</source>
             <translation>ตัวเลือกหน้าลงชื่อเข้าใช้ไม่ได้ถูกเปลี่ยน</translation>
+        </message>
+        <message>
+            <source>Type the server with its port, such as vpn.example.com:1194.</source>
+            <translation>พิมพ์เซิร์ฟเวอร์พร้อมพอร์ต เช่น vpn.example.com:1194</translation>
+        </message>
+        <message>
+            <source>The preshared key is 44 characters ending in =.</source>
+            <translation>คีย์ที่แชร์ล่วงหน้ามี 44 อักขระและลงท้ายด้วย =</translation>
+        </message>
+        <message>
+            <source>Type which addresses go through the VPN. 0.0.0.0/0, ::/0 is all of them.</source>
+            <translation>พิมพ์ที่อยู่ที่จะให้ผ่าน VPN โดย 0.0.0.0/0, ::/0 หมายถึงที่อยู่ทั้งหมด</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv6 address on the VPN as well.</source>
+            <translation>เซิร์ฟเวอร์ DNS %1 ต้องมีที่อยู่ IPv6 บน VPN ด้วย</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv4 address on the VPN as well.</source>
+            <translation>เซิร์ฟเวอร์ DNS %1 ต้องมีที่อยู่ IPv4 บน VPN ด้วย</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not hand over what is saved.</source>
+            <translation>NetworkManager ไม่ได้ส่งข้อมูลที่บันทึกไว้มาให้</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not accept this, so the VPN is saved as it was.</source>
+            <translation>NetworkManager ไม่ยอมรับข้อมูลนี้ VPN จึงยังบันทึกไว้ตามเดิม</translation>
+        </message>
+        <message>
+            <source>%1 changed</source>
+            <translation>เปลี่ยนแปลง %1 แล้ว</translation>
+        </message>
+        <message>
+            <source>Turn it off and on again to use the new details.</source>
+            <translation>ปิดแล้วเปิดอีกครั้งเพื่อใช้รายละเอียดใหม่</translation>
+        </message>
+        <message>
+            <source>The new details are used the next time it connects.</source>
+            <translation>ระบบจะใช้รายละเอียดใหม่ในการเชื่อมต่อครั้งถัดไป</translation>
         </message>
     </context>
     <context>
@@ -14824,6 +14935,18 @@
             <source>Along the bottom of the screen like Windows, or upright on the left or right</source>
             <translation>ตามแนวด้านล่างของหน้าจอเหมือน Windows หรือตั้งในแนวตั้งทางซ้ายหรือขวา</translation>
         </message>
+        <message>
+            <source>Custom</source>
+            <translation>กำหนดเอง</translation>
+        </message>
+        <message>
+            <source>Taskbar, Start and top bar</source>
+            <translation>แถบงาน เริ่ม และแถบด้านบน</translation>
+        </message>
+        <message>
+            <source>App windows</source>
+            <translation>หน้าต่างแอป</translation>
+        </message>
     </context>
     <context>
         <name>PhoneLink</name>
@@ -15485,6 +15608,22 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>เมื่อแบตเตอรี่ต่ำกว่าระดับนี้ โหมดพลังงานจะเปลี่ยนเป็นแบตเตอรี่อยู่ได้นานที่สุด จนกว่าคุณจะเสียบปลั๊ก</translation>
+        </message>
+        <message>
+            <source>Charge limit</source>
+            <translation>ขีดจำกัดการชาร์จ</translation>
+        </message>
+        <message>
+            <source>The battery stops charging at %1%. Turn this off before a day away from a socket.</source>
+            <translation>แบตเตอรี่จะหยุดชาร์จที่ %1% ปิดตัวเลือกนี้ก่อนวันที่จะไม่มีปลั๊กไฟให้ใช้</translation>
+        </message>
+        <message>
+            <source>A battery lasts more years when it isn't kept full. Useful for a laptop that is mostly plugged in.</source>
+            <translation>แบตเตอรี่จะใช้งานได้นานหลายปีขึ้นหากไม่ชาร์จเต็มไว้ตลอด เหมาะสำหรับแล็ปท็อปที่เสียบปลั๊กเป็นส่วนใหญ่</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>ปิด</translation>
         </message>
     </context>
     <context>
@@ -23783,6 +23922,22 @@
             <source>Scrolling speed</source>
             <translation>ความเร็วในการเลื่อน</translation>
         </message>
+        <message>
+            <source>Press to right-click</source>
+            <translation>กดเพื่อคลิกขวา</translation>
+        </message>
+        <message>
+            <source>Tapping with two fingers right-clicks with either choice</source>
+            <translation>การแตะด้วยสองนิ้วจะคลิกขวาไม่ว่าจะเลือกแบบใด</translation>
+        </message>
+        <message>
+            <source>Bottom right corner</source>
+            <translation>มุมขวาล่าง</translation>
+        </message>
+        <message>
+            <source>Anywhere with two fingers</source>
+            <translation>ที่ใดก็ได้ด้วยสองนิ้ว</translation>
+        </message>
     </context>
     <context>
         <name>TouchscreenPage</name>
@@ -26757,6 +26912,14 @@
         <message>
             <source>Every week</source>
             <translation>ทุกสัปดาห์</translation>
+        </message>
+        <message>
+            <source>Open the Windows desktop full screen</source>
+            <translation>เปิดเดสก์ท็อป Windows แบบเต็มหน้าจอ</translation>
+        </message>
+        <message>
+            <source>To leave full screen, press Ctrl+Alt+Enter or move the pointer to the top of the screen. The same keys make the window full screen at any time.</source>
+            <translation>หากต้องการออกจากโหมดเต็มหน้าจอ ให้กด Ctrl+Alt+Enter หรือเลื่อนตัวชี้ไปที่ด้านบนสุดของหน้าจอ ปุ่มเดียวกันนี้ใช้ทำให้หน้าต่างเต็มหน้าจอได้ทุกเมื่อ</translation>
         </message>
     </context>
     <context>

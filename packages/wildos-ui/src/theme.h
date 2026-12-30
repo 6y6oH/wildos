@@ -130,6 +130,10 @@ Q_SIGNALS:
 
 private:
     void read();
+    // Settings > Personalisation > Custom: "light" or "dark" for the taskbar,
+    // Start and the top bar (wildosrc [Theme] Mode=custom, Shell), and ""
+    // in an app, in high contrast or when they are like the apps.
+    QString shellMode(bool contrast);
     void readTheme();
     void readAccessibility();
     void readTaskbar();
@@ -144,6 +148,7 @@ private:
     QColor m_accent;
     bool m_dark = true;
     QString m_appScheme;
+    QString m_shellMode;
     bool m_reducedMotion = false;
     qreal m_animationFactor = 1.0;
     bool m_strongerText = false;

@@ -1178,6 +1178,14 @@
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>계정에 암호가 없습니다. 따라서 이 설정은 다른 사람의 계정만 보호합니다.</translation>
         </message>
+        <message>
+            <source>Restart at the first fault in the system</source>
+            <translation>시스템에서 첫 오류가 발생하면 다시 시작</translation>
+        </message>
+        <message>
+            <source>Makes some attacks harder. Unsaved work is lost, and a faulty driver can set it off.</source>
+            <translation>일부 공격을 더 어렵게 만듭니다. 저장하지 않은 작업은 손실되며, 결함이 있는 드라이버 때문에 다시 시작될 수도 있습니다.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -3753,6 +3761,21 @@
         <message>
             <source>All your games from every launcher in one place. Get it from the Store</source>
             <translation>모든 런처의 게임을 한곳에서. Store에서 받으세요</translation>
+        </message>
+    </context>
+    <context>
+        <name>ChargeLimit</name>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>암호를 입력하지 않아서 변경된 내용이 없습니다.</translation>
+        </message>
+        <message>
+            <source>This laptop doesn't take a limit of %1%, so nothing was changed.</source>
+            <translation>이 노트북은 %1% 제한을 지원하지 않아 변경된 내용이 없습니다.</translation>
+        </message>
+        <message>
+            <source>The setting could not be changed.</source>
+            <translation>설정을 변경할 수 없습니다.</translation>
         </message>
     </context>
     <context>
@@ -12889,6 +12912,54 @@
             <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a network, and sends nothing about you.</source>
             <translation>호텔 및 카페 Wi-Fi용입니다. 네트워크에 연결할 때마다 wildos.io에 확인하며, 사용자에 대한 정보는 보내지 않습니다.</translation>
         </message>
+        <message>
+            <source>Connection details</source>
+            <translation>연결 세부 정보</translation>
+        </message>
+        <message>
+            <source>Server, keys, addresses and DNS</source>
+            <translation>서버, 키, 주소 및 DNS</translation>
+        </message>
+        <message>
+            <source>Server and DNS</source>
+            <translation>서버 및 DNS</translation>
+        </message>
+        <message>
+            <source>This VPN has more than one server. The first is shown, and the others stay as they are.</source>
+            <translation>이 VPN에는 서버가 두 개 이상 있습니다. 첫 번째 서버가 표시되며 나머지는 그대로 유지됩니다.</translation>
+        </message>
+        <message>
+            <source>Everything else from the provider's file stays as it is.</source>
+            <translation>공급자 파일의 나머지 내용은 모두 그대로 유지됩니다.</translation>
+        </message>
+        <message>
+            <source>Allowed addresses</source>
+            <translation>허용된 주소</translation>
+        </message>
+        <message>
+            <source>Saved. Leave this empty to keep it</source>
+            <translation>저장됨. 그대로 두려면 비워 두세요</translation>
+        </message>
+        <message>
+            <source>Preshared key, if your provider gave one</source>
+            <translation>사전 공유 키(공급자가 제공한 경우)</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>암호</translation>
+        </message>
+        <message>
+            <source>Leave this empty to keep the saved one</source>
+            <translation>저장된 값을 유지하려면 비워 두세요</translation>
+        </message>
+        <message>
+            <source>Show the saved password</source>
+            <translation>저장된 암호 표시</translation>
+        </message>
+        <message>
+            <source>Show the saved keys</source>
+            <translation>저장된 키 표시</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -13162,6 +13233,46 @@
         <message>
             <source>The sign-in page choice was not changed</source>
             <translation>로그인 페이지 설정이 변경되지 않았습니다</translation>
+        </message>
+        <message>
+            <source>Type the server with its port, such as vpn.example.com:1194.</source>
+            <translation>vpn.example.com:1194와 같이 서버를 포트와 함께 입력하세요.</translation>
+        </message>
+        <message>
+            <source>The preshared key is 44 characters ending in =.</source>
+            <translation>사전 공유 키는 =로 끝나는 44자입니다.</translation>
+        </message>
+        <message>
+            <source>Type which addresses go through the VPN. 0.0.0.0/0, ::/0 is all of them.</source>
+            <translation>VPN을 통해 연결할 주소를 입력하세요. 0.0.0.0/0, ::/0은 모든 주소를 뜻합니다.</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv6 address on the VPN as well.</source>
+            <translation>DNS 서버 %1을(를) 사용하려면 VPN에 IPv6 주소도 필요합니다.</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv4 address on the VPN as well.</source>
+            <translation>DNS 서버 %1을(를) 사용하려면 VPN에 IPv4 주소도 필요합니다.</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not hand over what is saved.</source>
+            <translation>NetworkManager에서 저장된 내용을 가져오지 못했습니다.</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not accept this, so the VPN is saved as it was.</source>
+            <translation>NetworkManager가 이 내용을 받아들이지 않아 VPN이 이전 상태 그대로 저장되어 있습니다.</translation>
+        </message>
+        <message>
+            <source>%1 changed</source>
+            <translation>%1 변경됨</translation>
+        </message>
+        <message>
+            <source>Turn it off and on again to use the new details.</source>
+            <translation>새 세부 정보를 사용하려면 껐다가 다시 켜세요.</translation>
+        </message>
+        <message>
+            <source>The new details are used the next time it connects.</source>
+            <translation>새 세부 정보는 다음에 연결할 때 사용됩니다.</translation>
         </message>
     </context>
     <context>
@@ -14824,6 +14935,18 @@
             <source>Along the bottom of the screen like Windows, or upright on the left or right</source>
             <translation>Windows처럼 화면 아래쪽, 또는 왼쪽이나 오른쪽에 세로로</translation>
         </message>
+        <message>
+            <source>Custom</source>
+            <translation>사용자 지정</translation>
+        </message>
+        <message>
+            <source>Taskbar, Start and top bar</source>
+            <translation>작업 표시줄, 시작 및 상단 표시줄</translation>
+        </message>
+        <message>
+            <source>App windows</source>
+            <translation>앱 창</translation>
+        </message>
     </context>
     <context>
         <name>PhoneLink</name>
@@ -15485,6 +15608,22 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>충전량이 이 값보다 낮으면 전원을 연결할 때까지 전원 모드가 최고의 배터리 수명으로 바뀝니다.</translation>
+        </message>
+        <message>
+            <source>Charge limit</source>
+            <translation>충전 제한</translation>
+        </message>
+        <message>
+            <source>The battery stops charging at %1%. Turn this off before a day away from a socket.</source>
+            <translation>배터리 충전이 %1%에서 멈춥니다. 하루 종일 콘센트를 쓸 수 없는 날에는 미리 끄세요.</translation>
+        </message>
+        <message>
+            <source>A battery lasts more years when it isn't kept full. Useful for a laptop that is mostly plugged in.</source>
+            <translation>배터리를 가득 찬 상태로 두지 않으면 수명이 몇 년 더 늘어납니다. 주로 전원에 연결해 쓰는 노트북에 유용합니다.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>끔</translation>
         </message>
     </context>
     <context>
@@ -23783,6 +23922,22 @@
             <source>Scrolling speed</source>
             <translation>스크롤 속도</translation>
         </message>
+        <message>
+            <source>Press to right-click</source>
+            <translation>눌러서 마우스 오른쪽 단추 클릭</translation>
+        </message>
+        <message>
+            <source>Tapping with two fingers right-clicks with either choice</source>
+            <translation>어느 쪽을 선택해도 두 손가락으로 탭하면 마우스 오른쪽 단추 클릭이 됩니다</translation>
+        </message>
+        <message>
+            <source>Bottom right corner</source>
+            <translation>오른쪽 아래 모서리</translation>
+        </message>
+        <message>
+            <source>Anywhere with two fingers</source>
+            <translation>두 손가락으로 아무 곳이나</translation>
+        </message>
     </context>
     <context>
         <name>TouchscreenPage</name>
@@ -26757,6 +26912,14 @@
         <message>
             <source>Every week</source>
             <translation>매주</translation>
+        </message>
+        <message>
+            <source>Open the Windows desktop full screen</source>
+            <translation>Windows 바탕 화면을 전체 화면으로 열기</translation>
+        </message>
+        <message>
+            <source>To leave full screen, press Ctrl+Alt+Enter or move the pointer to the top of the screen. The same keys make the window full screen at any time.</source>
+            <translation>전체 화면을 종료하려면 Ctrl+Alt+Enter를 누르거나 포인터를 화면 맨 위로 옮기세요. 같은 키로 언제든지 창을 전체 화면으로 만들 수 있습니다.</translation>
         </message>
     </context>
     <context>

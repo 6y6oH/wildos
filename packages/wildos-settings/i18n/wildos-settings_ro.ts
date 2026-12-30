@@ -1178,6 +1178,14 @@
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>Contul dvs. nu are parolă, așa că această opțiune protejează doar conturile altor persoane.</translation>
         </message>
+        <message>
+            <source>Restart at the first fault in the system</source>
+            <translation>Repornire la prima eroare a sistemului</translation>
+        </message>
+        <message>
+            <source>Makes some attacks harder. Unsaved work is lost, and a faulty driver can set it off.</source>
+            <translation>Îngreunează unele atacuri. Lucrările nesalvate se pierd, iar un driver defect poate declanșa repornirea.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -3759,6 +3767,21 @@
         <message>
             <source>All your games from every launcher in one place. Get it from the Store</source>
             <translation>Toate jocurile, din orice lansator, într-un singur loc. Descărcați aplicația din Store</translation>
+        </message>
+    </context>
+    <context>
+        <name>ChargeLimit</name>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>Nu s-a modificat nimic, deoarece parola nu a fost introdusă.</translation>
+        </message>
+        <message>
+            <source>This laptop doesn't take a limit of %1%, so nothing was changed.</source>
+            <translation>Acest laptop nu acceptă o limită de %1%, așa că nu s-a modificat nimic.</translation>
+        </message>
+        <message>
+            <source>The setting could not be changed.</source>
+            <translation>Setarea nu a putut fi modificată.</translation>
         </message>
     </context>
     <context>
@@ -12905,6 +12928,54 @@
             <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a network, and sends nothing about you.</source>
             <translation>Pentru rețelele Wi-Fi din hoteluri și cafenele. Întreabă wildos.io de fiecare dată când vă conectați la o rețea și nu trimite nimic despre dvs.</translation>
         </message>
+        <message>
+            <source>Connection details</source>
+            <translation>Detaliile conexiunii</translation>
+        </message>
+        <message>
+            <source>Server, keys, addresses and DNS</source>
+            <translation>Server, chei, adrese și DNS</translation>
+        </message>
+        <message>
+            <source>Server and DNS</source>
+            <translation>Server și DNS</translation>
+        </message>
+        <message>
+            <source>This VPN has more than one server. The first is shown, and the others stay as they are.</source>
+            <translation>Acest VPN are mai multe servere. Este afișat primul, iar celelalte rămân neschimbate.</translation>
+        </message>
+        <message>
+            <source>Everything else from the provider's file stays as it is.</source>
+            <translation>Restul fișierului de la furnizor rămâne neschimbat.</translation>
+        </message>
+        <message>
+            <source>Allowed addresses</source>
+            <translation>Adrese permise</translation>
+        </message>
+        <message>
+            <source>Saved. Leave this empty to keep it</source>
+            <translation>Salvată. Lăsați gol pentru a o păstra</translation>
+        </message>
+        <message>
+            <source>Preshared key, if your provider gave one</source>
+            <translation>Cheie prepartajată, dacă furnizorul v-a dat una</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Parolă</translation>
+        </message>
+        <message>
+            <source>Leave this empty to keep the saved one</source>
+            <translation>Lăsați gol pentru a o păstra pe cea salvată</translation>
+        </message>
+        <message>
+            <source>Show the saved password</source>
+            <translation>Afișare parolă salvată</translation>
+        </message>
+        <message>
+            <source>Show the saved keys</source>
+            <translation>Afișare chei salvate</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -13178,6 +13249,46 @@
         <message>
             <source>The sign-in page choice was not changed</source>
             <translation>Opțiunea pentru paginile de conectare nu a fost modificată</translation>
+        </message>
+        <message>
+            <source>Type the server with its port, such as vpn.example.com:1194.</source>
+            <translation>Introduceți serverul împreună cu portul, de exemplu vpn.example.com:1194.</translation>
+        </message>
+        <message>
+            <source>The preshared key is 44 characters ending in =.</source>
+            <translation>Cheia prepartajată are 44 de caractere și se termină cu =.</translation>
+        </message>
+        <message>
+            <source>Type which addresses go through the VPN. 0.0.0.0/0, ::/0 is all of them.</source>
+            <translation>Introduceți adresele care trec prin VPN. 0.0.0.0/0, ::/0 înseamnă toate.</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv6 address on the VPN as well.</source>
+            <translation>Serverul DNS %1 necesită ca VPN-ul să aibă și o adresă IPv6.</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv4 address on the VPN as well.</source>
+            <translation>Serverul DNS %1 necesită ca VPN-ul să aibă și o adresă IPv4.</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not hand over what is saved.</source>
+            <translation>NetworkManager nu a furnizat datele salvate.</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not accept this, so the VPN is saved as it was.</source>
+            <translation>NetworkManager nu a acceptat modificările, așa că VPN-ul rămâne salvat ca înainte.</translation>
+        </message>
+        <message>
+            <source>%1 changed</source>
+            <translation>%1 modificat</translation>
+        </message>
+        <message>
+            <source>Turn it off and on again to use the new details.</source>
+            <translation>Dezactivați-l și activați-l din nou pentru a folosi noile detalii.</translation>
+        </message>
+        <message>
+            <source>The new details are used the next time it connects.</source>
+            <translation>Noile detalii vor fi folosite la următoarea conectare.</translation>
         </message>
     </context>
     <context>
@@ -14840,6 +14951,18 @@
             <source>Along the bottom of the screen like Windows, or upright on the left or right</source>
             <translation>De-a lungul părții de jos a ecranului ca în Windows sau vertical în stânga ori în dreapta</translation>
         </message>
+        <message>
+            <source>Custom</source>
+            <translation>Personalizat</translation>
+        </message>
+        <message>
+            <source>Taskbar, Start and top bar</source>
+            <translation>Bara de activități, Start și bara de sus</translation>
+        </message>
+        <message>
+            <source>App windows</source>
+            <translation>Ferestrele aplicațiilor</translation>
+        </message>
     </context>
     <context>
         <name>PhoneLink</name>
@@ -15509,6 +15632,22 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>Sub acest nivel de încărcare, modul de alimentare trece la Cea mai bună autonomie a bateriei, până îl conectați la priză.</translation>
+        </message>
+        <message>
+            <source>Charge limit</source>
+            <translation>Limită de încărcare</translation>
+        </message>
+        <message>
+            <source>The battery stops charging at %1%. Turn this off before a day away from a socket.</source>
+            <translation>Bateria se oprește din încărcat la %1%. Dezactivați această opțiune înaintea unei zile departe de priză.</translation>
+        </message>
+        <message>
+            <source>A battery lasts more years when it isn't kept full. Useful for a laptop that is mostly plugged in.</source>
+            <translation>O baterie rezistă mai mulți ani dacă nu este ținută mereu plină. Util pentru un laptop care stă mai mult în priză.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Dezactivat</translation>
         </message>
     </context>
     <context>
@@ -23813,6 +23952,22 @@
             <source>Scrolling speed</source>
             <translation>Viteza de derulare</translation>
         </message>
+        <message>
+            <source>Press to right-click</source>
+            <translation>Apăsare pentru clic dreapta</translation>
+        </message>
+        <message>
+            <source>Tapping with two fingers right-clicks with either choice</source>
+            <translation>Atingerea cu două degete face clic dreapta cu oricare dintre opțiuni</translation>
+        </message>
+        <message>
+            <source>Bottom right corner</source>
+            <translation>Colț dreapta jos</translation>
+        </message>
+        <message>
+            <source>Anywhere with two fingers</source>
+            <translation>Oriunde, cu două degete</translation>
+        </message>
     </context>
     <context>
         <name>TouchscreenPage</name>
@@ -26793,6 +26948,14 @@
         <message>
             <source>Every week</source>
             <translation>În fiecare săptămână</translation>
+        </message>
+        <message>
+            <source>Open the Windows desktop full screen</source>
+            <translation>Deschidere desktop Windows pe ecran complet</translation>
+        </message>
+        <message>
+            <source>To leave full screen, press Ctrl+Alt+Enter or move the pointer to the top of the screen. The same keys make the window full screen at any time.</source>
+            <translation>Pentru a ieși din ecranul complet, apăsați Ctrl+Alt+Enter sau mutați indicatorul în partea de sus a ecranului. Aceleași taste trec fereastra pe ecran complet oricând.</translation>
         </message>
     </context>
     <context>

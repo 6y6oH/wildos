@@ -1178,6 +1178,14 @@
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>アカウントにパスワードがありません。そのため、この設定が保護するのは他のユーザーのアカウントだけです。</translation>
         </message>
+        <message>
+            <source>Restart at the first fault in the system</source>
+            <translation>システムで最初の障害が起きたら再起動する</translation>
+        </message>
+        <message>
+            <source>Makes some attacks harder. Unsaved work is lost, and a faulty driver can set it off.</source>
+            <translation>一部の攻撃が難しくなります。保存していない作業は失われ、不具合のあるドライバーが原因で再起動することもあります。</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -3753,6 +3761,21 @@
         <message>
             <source>All your games from every launcher in one place. Get it from the Store</source>
             <translation>すべてのランチャーのゲームを 1 か所に。Store から入手できます</translation>
+        </message>
+    </context>
+    <context>
+        <name>ChargeLimit</name>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>パスワードが入力されなかったため、何も変更されませんでした。</translation>
+        </message>
+        <message>
+            <source>This laptop doesn't take a limit of %1%, so nothing was changed.</source>
+            <translation>このノート PC は %1% の上限に対応していないため、何も変更されませんでした。</translation>
+        </message>
+        <message>
+            <source>The setting could not be changed.</source>
+            <translation>設定を変更できませんでした。</translation>
         </message>
     </context>
     <context>
@@ -12889,6 +12912,54 @@
             <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a network, and sends nothing about you.</source>
             <translation>ホテルやカフェの Wi-Fi 向けです。ネットワークに接続するたびに wildos.io に問い合わせます。お客様に関する情報は送信しません。</translation>
         </message>
+        <message>
+            <source>Connection details</source>
+            <translation>接続の詳細</translation>
+        </message>
+        <message>
+            <source>Server, keys, addresses and DNS</source>
+            <translation>サーバー、キー、アドレス、DNS</translation>
+        </message>
+        <message>
+            <source>Server and DNS</source>
+            <translation>サーバーと DNS</translation>
+        </message>
+        <message>
+            <source>This VPN has more than one server. The first is shown, and the others stay as they are.</source>
+            <translation>この VPN には複数のサーバーがあります。最初のサーバーを表示しており、他のサーバーはそのまま残ります。</translation>
+        </message>
+        <message>
+            <source>Everything else from the provider's file stays as it is.</source>
+            <translation>プロバイダーのファイルにあるその他の内容は、そのまま残ります。</translation>
+        </message>
+        <message>
+            <source>Allowed addresses</source>
+            <translation>許可するアドレス</translation>
+        </message>
+        <message>
+            <source>Saved. Leave this empty to keep it</source>
+            <translation>保存済み。変更しない場合は空欄のまま</translation>
+        </message>
+        <message>
+            <source>Preshared key, if your provider gave one</source>
+            <translation>事前共有キー (プロバイダーから提供された場合)</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>パスワード</translation>
+        </message>
+        <message>
+            <source>Leave this empty to keep the saved one</source>
+            <translation>保存済みのものを使う場合は空欄のまま</translation>
+        </message>
+        <message>
+            <source>Show the saved password</source>
+            <translation>保存済みのパスワードを表示</translation>
+        </message>
+        <message>
+            <source>Show the saved keys</source>
+            <translation>保存済みのキーを表示</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -13162,6 +13233,46 @@
         <message>
             <source>The sign-in page choice was not changed</source>
             <translation>サインイン ページの設定は変更されませんでした</translation>
+        </message>
+        <message>
+            <source>Type the server with its port, such as vpn.example.com:1194.</source>
+            <translation>vpn.example.com:1194 のように、サーバーをポート付きで入力してください。</translation>
+        </message>
+        <message>
+            <source>The preshared key is 44 characters ending in =.</source>
+            <translation>事前共有キーは、= で終わる 44 文字です。</translation>
+        </message>
+        <message>
+            <source>Type which addresses go through the VPN. 0.0.0.0/0, ::/0 is all of them.</source>
+            <translation>VPN を経由するアドレスを入力してください。0.0.0.0/0, ::/0 ですべてのアドレスになります。</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv6 address on the VPN as well.</source>
+            <translation>DNS サーバー %1 を使うには、VPN に IPv6 アドレスも必要です。</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv4 address on the VPN as well.</source>
+            <translation>DNS サーバー %1 を使うには、VPN に IPv4 アドレスも必要です。</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not hand over what is saved.</source>
+            <translation>NetworkManager から保存済みの内容を取得できませんでした。</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not accept this, so the VPN is saved as it was.</source>
+            <translation>NetworkManager がこの内容を受け付けなかったため、VPN は元のまま保存されています。</translation>
+        </message>
+        <message>
+            <source>%1 changed</source>
+            <translation>%1 が変更されました</translation>
+        </message>
+        <message>
+            <source>Turn it off and on again to use the new details.</source>
+            <translation>新しい内容を使うには、いったんオフにしてからもう一度オンにしてください。</translation>
+        </message>
+        <message>
+            <source>The new details are used the next time it connects.</source>
+            <translation>新しい内容は次回の接続時から使われます。</translation>
         </message>
     </context>
     <context>
@@ -14824,6 +14935,18 @@
             <source>Along the bottom of the screen like Windows, or upright on the left or right</source>
             <translation>Windows のように画面の下端、または左右に縦向きで配置</translation>
         </message>
+        <message>
+            <source>Custom</source>
+            <translation>カスタム</translation>
+        </message>
+        <message>
+            <source>Taskbar, Start and top bar</source>
+            <translation>タスクバー、スタート、トップバー</translation>
+        </message>
+        <message>
+            <source>App windows</source>
+            <translation>アプリのウィンドウ</translation>
+        </message>
     </context>
     <context>
         <name>PhoneLink</name>
@@ -15485,6 +15608,22 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>残量がこれを下回ると、電源に接続するまで電源モードが最長のバッテリー駆動時間に切り替わります。</translation>
+        </message>
+        <message>
+            <source>Charge limit</source>
+            <translation>充電の上限</translation>
+        </message>
+        <message>
+            <source>The battery stops charging at %1%. Turn this off before a day away from a socket.</source>
+            <translation>バッテリーの充電は %1% で止まります。コンセントのない場所で一日過ごす前に、オフにしてください。</translation>
+        </message>
+        <message>
+            <source>A battery lasts more years when it isn't kept full. Useful for a laptop that is mostly plugged in.</source>
+            <translation>満充電のままにしないほうが、バッテリーは何年も長持ちします。ほとんど電源につないで使うノート PC に便利です。</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>オフ</translation>
         </message>
     </context>
     <context>
@@ -23783,6 +23922,22 @@
             <source>Scrolling speed</source>
             <translation>スクロールの速度</translation>
         </message>
+        <message>
+            <source>Press to right-click</source>
+            <translation>押して右クリック</translation>
+        </message>
+        <message>
+            <source>Tapping with two fingers right-clicks with either choice</source>
+            <translation>どちらを選んでも、2 本指でタップすると右クリックになります</translation>
+        </message>
+        <message>
+            <source>Bottom right corner</source>
+            <translation>右下隅</translation>
+        </message>
+        <message>
+            <source>Anywhere with two fingers</source>
+            <translation>2 本指でどこでも</translation>
+        </message>
     </context>
     <context>
         <name>TouchscreenPage</name>
@@ -26757,6 +26912,14 @@
         <message>
             <source>Every week</source>
             <translation>毎週</translation>
+        </message>
+        <message>
+            <source>Open the Windows desktop full screen</source>
+            <translation>Windows デスクトップを全画面で開く</translation>
+        </message>
+        <message>
+            <source>To leave full screen, press Ctrl+Alt+Enter or move the pointer to the top of the screen. The same keys make the window full screen at any time.</source>
+            <translation>全画面表示を終了するには、Ctrl+Alt+Enter を押すか、ポインターを画面の上端に移動します。同じキーで、いつでもウィンドウを全画面表示にできます。</translation>
         </message>
     </context>
     <context>

@@ -1178,6 +1178,14 @@
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>A fióknak nincs jelszava, ezért ez csak mások fiókját védi.</translation>
         </message>
+        <message>
+            <source>Restart at the first fault in the system</source>
+            <translation>Újraindítás az első rendszerhibánál</translation>
+        </message>
+        <message>
+            <source>Makes some attacks harder. Unsaved work is lost, and a faulty driver can set it off.</source>
+            <translation>Megnehezít egyes támadásokat. A nem mentett munka elvész, és egy hibás illesztőprogram is kiválthatja az újraindítást.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -3753,6 +3761,21 @@
         <message>
             <source>All your games from every launcher in one place. Get it from the Store</source>
             <translation>Az összes játék, minden indítóprogramból, egy helyen. Letölthető a Store-ból</translation>
+        </message>
+    </context>
+    <context>
+        <name>ChargeLimit</name>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>Semmi sem változott, mert a jelszó nem lett megadva.</translation>
+        </message>
+        <message>
+            <source>This laptop doesn't take a limit of %1%, so nothing was changed.</source>
+            <translation>Ez a laptop nem fogadja el a(z) %1%-os korlátot, ezért semmi sem változott.</translation>
+        </message>
+        <message>
+            <source>The setting could not be changed.</source>
+            <translation>A beállítás nem módosítható.</translation>
         </message>
     </context>
     <context>
@@ -12889,6 +12912,54 @@
             <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a network, and sends nothing about you.</source>
             <translation>Szállodai és kávézói Wi-Fi-hez. Minden hálózati csatlakozáskor lekérdezi a wildos.io címet, és semmit sem küld Önről.</translation>
         </message>
+        <message>
+            <source>Connection details</source>
+            <translation>Kapcsolat adatai</translation>
+        </message>
+        <message>
+            <source>Server, keys, addresses and DNS</source>
+            <translation>Kiszolgáló, kulcsok, címek és DNS</translation>
+        </message>
+        <message>
+            <source>Server and DNS</source>
+            <translation>Kiszolgáló és DNS</translation>
+        </message>
+        <message>
+            <source>This VPN has more than one server. The first is shown, and the others stay as they are.</source>
+            <translation>Ennek a VPN-nek több kiszolgálója van. Az első látható, a többi változatlan marad.</translation>
+        </message>
+        <message>
+            <source>Everything else from the provider's file stays as it is.</source>
+            <translation>A szolgáltató fájljában minden más változatlan marad.</translation>
+        </message>
+        <message>
+            <source>Allowed addresses</source>
+            <translation>Engedélyezett címek</translation>
+        </message>
+        <message>
+            <source>Saved. Leave this empty to keep it</source>
+            <translation>Mentve. A megtartásához hagyja üresen</translation>
+        </message>
+        <message>
+            <source>Preshared key, if your provider gave one</source>
+            <translation>Előmegosztott kulcs, ha a szolgáltató adott ilyet</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Jelszó</translation>
+        </message>
+        <message>
+            <source>Leave this empty to keep the saved one</source>
+            <translation>A mentett jelszó megtartásához hagyja üresen</translation>
+        </message>
+        <message>
+            <source>Show the saved password</source>
+            <translation>Mentett jelszó megjelenítése</translation>
+        </message>
+        <message>
+            <source>Show the saved keys</source>
+            <translation>Mentett kulcsok megjelenítése</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -13162,6 +13233,46 @@
         <message>
             <source>The sign-in page choice was not changed</source>
             <translation>A bejelentkezési oldalak beállítása nem változott</translation>
+        </message>
+        <message>
+            <source>Type the server with its port, such as vpn.example.com:1194.</source>
+            <translation>Írja be a kiszolgálót a portjával együtt, például vpn.example.com:1194.</translation>
+        </message>
+        <message>
+            <source>The preshared key is 44 characters ending in =.</source>
+            <translation>Az előmegosztott kulcs 44 karakterből áll, és = jelre végződik.</translation>
+        </message>
+        <message>
+            <source>Type which addresses go through the VPN. 0.0.0.0/0, ::/0 is all of them.</source>
+            <translation>Írja be, mely címek menjenek a VPN-en keresztül. A 0.0.0.0/0, ::/0 az összeset jelenti.</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv6 address on the VPN as well.</source>
+            <translation>A(z) %1 DNS-kiszolgálóhoz IPv6-cím is szükséges a VPN-en.</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv4 address on the VPN as well.</source>
+            <translation>A(z) %1 DNS-kiszolgálóhoz IPv4-cím is szükséges a VPN-en.</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not hand over what is saved.</source>
+            <translation>A NetworkManager nem adta át a mentett adatokat.</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not accept this, so the VPN is saved as it was.</source>
+            <translation>A NetworkManager ezt nem fogadta el, ezért a VPN a korábbi állapotában maradt mentve.</translation>
+        </message>
+        <message>
+            <source>%1 changed</source>
+            <translation>%1 módosult</translation>
+        </message>
+        <message>
+            <source>Turn it off and on again to use the new details.</source>
+            <translation>Az új adatok használatához kapcsolja ki, majd újra be.</translation>
+        </message>
+        <message>
+            <source>The new details are used the next time it connects.</source>
+            <translation>Az új adatok a következő csatlakozáskor lépnek életbe.</translation>
         </message>
     </context>
     <context>
@@ -14824,6 +14935,18 @@
             <source>Along the bottom of the screen like Windows, or upright on the left or right</source>
             <translation>A képernyő alján, mint a Windowsban, vagy függőlegesen bal vagy jobb oldalon</translation>
         </message>
+        <message>
+            <source>Custom</source>
+            <translation>Egyéni</translation>
+        </message>
+        <message>
+            <source>Taskbar, Start and top bar</source>
+            <translation>Tálca, Start menü és felső sáv</translation>
+        </message>
+        <message>
+            <source>App windows</source>
+            <translation>Alkalmazásablakok</translation>
+        </message>
     </context>
     <context>
         <name>PhoneLink</name>
@@ -15485,6 +15608,22 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>E töltöttség alatt az energiagazdálkodási mód Leghosszabb akkumulátor-üzemidőre vált, egészen a töltő csatlakoztatásáig.</translation>
+        </message>
+        <message>
+            <source>Charge limit</source>
+            <translation>Töltési korlát</translation>
+        </message>
+        <message>
+            <source>The battery stops charging at %1%. Turn this off before a day away from a socket.</source>
+            <translation>Az akkumulátor töltése %1%-nál leáll. Kapcsolja ki ezt, mielőtt egy napig konnektor nélkül lenne.</translation>
+        </message>
+        <message>
+            <source>A battery lasts more years when it isn't kept full. Useful for a laptop that is mostly plugged in.</source>
+            <translation>Az akkumulátor több évig bírja, ha nincs mindig teljesen feltöltve. Hasznos olyan laptopnál, amely többnyire hálózati áramra van csatlakoztatva.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Ki</translation>
         </message>
     </context>
     <context>
@@ -23783,6 +23922,22 @@
             <source>Scrolling speed</source>
             <translation>Görgetési sebesség</translation>
         </message>
+        <message>
+            <source>Press to right-click</source>
+            <translation>Jobb kattintás lenyomással</translation>
+        </message>
+        <message>
+            <source>Tapping with two fingers right-clicks with either choice</source>
+            <translation>A kétujjas koppintás mindkét választásnál jobb kattintás</translation>
+        </message>
+        <message>
+            <source>Bottom right corner</source>
+            <translation>Jobb alsó sarok</translation>
+        </message>
+        <message>
+            <source>Anywhere with two fingers</source>
+            <translation>Bárhol, két ujjal</translation>
+        </message>
     </context>
     <context>
         <name>TouchscreenPage</name>
@@ -26757,6 +26912,14 @@
         <message>
             <source>Every week</source>
             <translation>Minden héten</translation>
+        </message>
+        <message>
+            <source>Open the Windows desktop full screen</source>
+            <translation>A Windows-asztal megnyitása teljes képernyőn</translation>
+        </message>
+        <message>
+            <source>To leave full screen, press Ctrl+Alt+Enter or move the pointer to the top of the screen. The same keys make the window full screen at any time.</source>
+            <translation>A teljes képernyőből való kilépéshez nyomja meg a Ctrl+Alt+Enter billentyűket, vagy vigye a mutatót a képernyő tetejére. Ugyanezek a billentyűk bármikor teljes képernyőre váltják az ablakot.</translation>
         </message>
     </context>
     <context>

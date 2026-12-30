@@ -62,6 +62,17 @@ bool schemeIsLight(const KSharedConfigPtr &globals)
     return globals->group(QStringLiteral("General")).readEntry("ColorScheme").contains(QLatin1String("Light"));
 }
 
+// Settings > Personalisation > Custom: light or dark for the taskbar, Start
+// and the top bar, or "" while they go by the colour scheme like the apps.
+QString shellMode()
+{
+    KSharedConfigPtr config = KSharedConfig::openConfig(QStringLiteral("wildosrc"));
+    config->reparseConfiguration();
+    const KConfigGroup group = config->group(QStringLiteral("Theme"));
+    const QString mode = group.readEntry("Mode") == QLatin1String("custom") ? group.readEntry("Shell") : QString();
+    return mode == QLatin1String("light") || mode == QLatin1String("dark") ? mode : QString();
+}
+
 bool automatic()
 {
     KSharedConfigPtr config = KSharedConfig::openConfig(QStringLiteral("wildosrc"));
@@ -79,6 +90,7 @@ public:
         m_wildos = KConfigWatcher::create(KSharedConfig::openConfig(QStringLiteral("wildosrc")));
         connect(m_wildos.data(), &KConfigWatcher::configChanged, this, &Switcher::check);
         connect(m_wildos.data(), &KConfigWatcher::configChanged, this, &Switcher::matchStyle);
+        connect(m_wildos.data(), &KConfigWatcher::configChanged, this, &Switcher::matchIcons);
         m_globals = KConfigWatcher::create(KSharedConfig::openConfig(QStringLiteral("kdeglobals")));
         connect(m_globals.data(), &KConfigWatcher::configChanged, this, &Switcher::matchDecoration);
         connect(m_globals.data(), &KConfigWatcher::configChanged, this, &Switcher::matchIcons);
@@ -206,7 +218,9 @@ public:
         }
         KSharedConfigPtr globals = KSharedConfig::openConfig(QStringLiteral("kdeglobals"));
         globals->reparseConfiguration();
-        const bool light = schemeIsLight(globals) && globals->group(QStringLiteral("General")).readEntry("ColorScheme") != contrastScheme;
+        const QString shell = shellMode();
+        const bool light = globals->group(QStringLiteral("General")).readEntry("ColorScheme") != contrastScheme
+            && (shell.isEmpty() ? schemeIsLight(globals) : shell == QLatin1String("light"));
 
         QString wanted = light && hasStyle(lightStyle) ? lightStyle : darkStyle;
         KSharedConfigPtr wildos = KSharedConfig::openConfig(QStringLiteral("wildosrc"));
@@ -279,6 +293,7 @@ public:
         }
         KSharedConfigPtr globals = KSharedConfig::openConfig(QStringLiteral("kdeglobals"));
         globals->reparseConfiguration();
+        matchShellIcons(globals);
         const bool light = schemeIsLight(globals) && globals->group(QStringLiteral("General")).readEntry("ColorScheme") != contrastScheme;
         const QString current = globals->group(QStringLiteral("Icons")).readEntry("Theme", darkIcons);
         QString folders;
@@ -312,8 +327,48 @@ public:
         connect(process, &QProcess::finished, this, [this, process] {
             process->deleteLater();
             m_iconing = false;
+            KSharedConfigPtr changed = KSharedConfig::openConfig(QStringLiteral("kdeglobals"));
+            changed->reparseConfiguration();
+            matchShellIcons(changed);
         });
         process->start(tool, {wanted});
+    }
+
+    // Under Custom the taskbar can be the other kind than the apps, and its
+    // tray glyphs with it. A program's own settings file outranks
+    // kdeglobals for the icon theme too, so Plasma's holds the one it needs
+    // while the two differ, and nothing otherwise.
+    void matchShellIcons(const KSharedConfigPtr &globals)
+    {
+        const QString apps = globals->group(QStringLiteral("Icons")).readEntry("Theme", darkIcons);
+        const bool appsDark = apps.startsWith(darkIcons);
+        const QString folders = apps.mid(appsDark ? darkIcons.size() : lightIcons.size());
+        QString wanted;
+        const QString shell = shellMode();
+        if (!shell.isEmpty() && globals->group(QStringLiteral("General")).readEntry("ColorScheme") != contrastScheme && apps.startsWith(lightIcons)
+            && (folders.isEmpty() || folders.startsWith(QLatin1Char('-')))) {
+            wanted = (shell == QLatin1String("light") ? lightIcons : darkIcons) + folders;
+        }
+        if (wanted == apps) {
+            wanted.clear();
+        }
+        KSharedConfigPtr plasma = KSharedConfig::openConfig(QStringLiteral("plasmashellrc"), KConfig::NoGlobals);
+        plasma->reparseConfiguration();
+        KConfigGroup icons = plasma->group(QStringLiteral("Icons"));
+        const QString current = icons.readEntry("Theme");
+        // One written there by hand stays.
+        if (current == wanted || (!current.isEmpty() && !current.startsWith(lightIcons))) {
+            return;
+        }
+        if (wanted.isEmpty()) {
+            icons.deleteEntry("Theme");
+        } else {
+            icons.writeEntry("Theme", wanted);
+        }
+        plasma->sync();
+        auto message = QDBusMessage::createSignal(QStringLiteral("/KIconLoader"), QStringLiteral("org.kde.KIconLoader"), QStringLiteral("iconChanged"));
+        message << 0;
+        QDBusConnection::sessionBus().send(message);
     }
 
     // The pair chosen in Settings > Personalisation > Background. Only a

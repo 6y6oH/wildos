@@ -928,10 +928,15 @@ void System::readColourScheme()
     const QString scheme = config->group(QStringLiteral("General")).readEntry("ColorScheme", QStringLiteral("WildOS"));
     KSharedConfigPtr wildos = KSharedConfig::openConfig(QStringLiteral("wildosrc"));
     wildos->reparseConfiguration();
-    const bool automatic = wildos->group(QStringLiteral("Theme")).readEntry("Mode") == QLatin1String("automatic");
-    if (scheme != m_colourScheme || automatic != m_automaticTheme) {
+    const QString mode = wildos->group(QStringLiteral("Theme")).readEntry("Mode");
+    const bool automatic = mode == QLatin1String("automatic");
+    const bool custom = mode == QLatin1String("custom");
+    const QString shell = custom ? wildos->group(QStringLiteral("Theme")).readEntry("Shell") : QString();
+    if (scheme != m_colourScheme || automatic != m_automaticTheme || custom != m_customTheme || shell != m_shellTheme) {
         m_colourScheme = scheme;
         m_automaticTheme = automatic;
+        m_customTheme = custom;
+        m_shellTheme = shell;
         Q_EMIT colourSchemeChanged();
     }
 }
@@ -944,7 +949,32 @@ void System::setThemeMode(const QString &mode)
     wildos->group(QStringLiteral("Theme")).writeEntry("Mode", mode, KConfig::Notify);
     wildos->sync();
     m_automaticTheme = mode == QLatin1String("automatic");
+    m_customTheme = mode == QLatin1String("custom");
     Q_EMIT colourSchemeChanged();
+}
+
+void System::setCustomTheme()
+{
+    if (!m_customTheme) {
+        setShellTheme(m_colourScheme == QLatin1String("WildOSLight") ? QStringLiteral("light") : QStringLiteral("dark"));
+    }
+}
+
+// Read by WildOS.UI's Theme in plasmashell and by wildos-auto-theme for the
+// Plasma style. Only while the mode is "custom", so anything that picks
+// light, dark or automatic ends it.
+void System::setShellTheme(const QString &mode)
+{
+    KSharedConfigPtr wildos = KSharedConfig::openConfig(QStringLiteral("wildosrc"));
+    wildos->group(QStringLiteral("Theme")).writeEntry("Shell", mode, KConfig::Notify);
+    m_shellTheme = mode;
+    setThemeMode(QStringLiteral("custom"));
+    Themes::restartStaleAutoTheme();
+}
+
+void System::setAppsTheme(const QString &mode)
+{
+    applyScheme(mode == QLatin1String("light") ? QStringLiteral("WildOSLight") : QStringLiteral("WildOS"), QColor(), QStringLiteral("custom"));
 }
 
 void System::setAutomaticTheme()
@@ -974,7 +1004,17 @@ void System::setColours(const QString &name, const QColor &newAccent)
         return;
     }
     // Choosing a theme by hand ends automatic switching.
-    setThemeMode(name == QLatin1String("WildOSLight") ? QStringLiteral("light") : QStringLiteral("dark"));
+    applyScheme(name, newAccent, name == QLatin1String("WildOSLight") ? QStringLiteral("light") : QStringLiteral("dark"));
+}
+
+void System::applyScheme(const QString &name, const QColor &newAccent, const QString &mode)
+{
+    // On the way out of Custom the taskbar goes by the scheme again, which
+    // is still the old one until the tool below is done.
+    const bool modeLast = m_customTheme && mode != QLatin1String("custom") && name != m_colourScheme;
+    if (!modeLast) {
+        setThemeMode(mode);
+    }
     if (name == m_colourScheme) {
         if (newAccent.isValid() && newAccent != m_accent) {
             setAccent(newAccent);
@@ -994,7 +1034,10 @@ void System::setColours(const QString &name, const QColor &newAccent)
     }
     // Applying a scheme resets the accent key, so the accent goes back on
     // once the tool is done, the way setAccent writes it.
-    const auto finish = [this, accent] {
+    const auto finish = [this, accent, mode, modeLast] {
+        if (modeLast) {
+            setThemeMode(mode);
+        }
         readColourScheme();
         setAccent(accent);
     };

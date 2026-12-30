@@ -87,6 +87,8 @@ Theme::Theme(QObject *parent)
         connect(m_wildosWatcher.data(), &KConfigWatcher::configChanged, this, [this](const KConfigGroup &group) {
             if (group.name() == QLatin1String("Theme")) {
                 readTheme();
+                // Light and dark can differ between the taskbar and apps.
+                m_settle.start();
             } else if (group.name() == QLatin1String("Accessibility")) {
                 readAccessibility();
             } else if (group.name() == QLatin1String("Taskbar")) {
@@ -116,6 +118,33 @@ void Theme::setAppScheme(const QString &scheme)
     Q_EMIT darkChanged();
 }
 
+// The taskbar, Start and the top bar are all in Plasma's own process, so one
+// answer here covers them; every other process is an app.
+QString Theme::shellMode(bool contrast)
+{
+    static const bool shell = QCoreApplication::applicationName() == QLatin1String("plasmashell");
+    if (!shell) {
+        return QString();
+    }
+    KSharedConfigPtr config = KSharedConfig::openConfig(QStringLiteral("wildosrc"));
+    config->reparseConfiguration();
+    const KConfigGroup group = config->group(QStringLiteral("Theme"));
+    QString mode = !contrast && group.readEntry("Mode") == QLatin1String("custom") ? group.readEntry("Shell") : QString();
+    if (mode != QLatin1String("light") && mode != QLatin1String("dark")) {
+        mode.clear();
+    }
+    if (mode != m_shellMode) {
+        m_shellMode = mode;
+        // For what isn't drawn by WildOS.UI there (Plasma's own widgets, ones
+        // people add): KDE's way of giving one process other colours.
+        const QString scheme = mode.isEmpty() ? QString()
+            : QStandardPaths::locate(QStandardPaths::GenericDataLocation,
+                                     mode == QLatin1String("light") ? QStringLiteral("color-schemes/WildOSLight.colors") : QStringLiteral("color-schemes/WildOS.colors"));
+        qApp->setProperty("KDE_COLOR_SCHEME_PATH", scheme.isEmpty() ? QVariant() : QVariant(scheme));
+    }
+    return mode;
+}
+
 void Theme::read()
 {
     KSharedConfigPtr config = KSharedConfig::openConfig(QStringLiteral("kdeglobals"));
@@ -140,12 +169,16 @@ void Theme::read()
     bool dark = true;
     const QByteArray forced = qgetenv("WILDOS_UI_THEME");
     const QColor window = parseColour(config->group(QStringLiteral("Colors:Window")).readEntry("BackgroundNormal"));
-    if (scheme == QLatin1String("WildOSHighContrast")) {
+    const bool contrast = scheme == QLatin1String("WildOSHighContrast");
+    const QString shell = shellMode(contrast);
+    if (contrast) {
         dark = true;
     } else if (forced == "light" || forced == "dark") {
         dark = forced == "dark";
     } else if (!m_appScheme.isEmpty()) {
         dark = m_appScheme == QLatin1String("dark");
+    } else if (!shell.isEmpty()) {
+        dark = shell == QLatin1String("dark");
     } else if (window.isValid()) {
         dark = window.lightnessF() < 0.5;
     } else {

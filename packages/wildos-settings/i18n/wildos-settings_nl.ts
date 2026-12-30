@@ -1178,6 +1178,14 @@
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>Je account heeft geen wachtwoord, dus dit beschermt alleen de accounts van anderen.</translation>
         </message>
+        <message>
+            <source>Restart at the first fault in the system</source>
+            <translation>Opnieuw opstarten bij de eerste fout in het systeem</translation>
+        </message>
+        <message>
+            <source>Makes some attacks harder. Unsaved work is lost, and a faulty driver can set it off.</source>
+            <translation>Maakt sommige aanvallen moeilijker. Niet-opgeslagen werk gaat verloren en ook een defect stuurprogramma kan de herstart veroorzaken.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -3756,6 +3764,21 @@
         <message>
             <source>All your games from every launcher in one place. Get it from the Store</source>
             <translation>Al je games uit elke launcher op één plek. Download het in de Store</translation>
+        </message>
+    </context>
+    <context>
+        <name>ChargeLimit</name>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>Er is niets gewijzigd omdat het wachtwoord niet is opgegeven.</translation>
+        </message>
+        <message>
+            <source>This laptop doesn't take a limit of %1%, so nothing was changed.</source>
+            <translation>Deze laptop accepteert geen limiet van %1%, dus er is niets gewijzigd.</translation>
+        </message>
+        <message>
+            <source>The setting could not be changed.</source>
+            <translation>De instelling kon niet worden gewijzigd.</translation>
         </message>
     </context>
     <context>
@@ -12897,6 +12920,54 @@
             <source>For hotel and café Wi-Fi. Asks wildos.io each time you join a network, and sends nothing about you.</source>
             <translation>Voor Wi-Fi in hotels en cafés. Vraagt het aan wildos.io telkens als je verbinding maakt met een netwerk en verstuurt niets over jou.</translation>
         </message>
+        <message>
+            <source>Connection details</source>
+            <translation>Verbindingsgegevens</translation>
+        </message>
+        <message>
+            <source>Server, keys, addresses and DNS</source>
+            <translation>Server, sleutels, adressen en DNS</translation>
+        </message>
+        <message>
+            <source>Server and DNS</source>
+            <translation>Server en DNS</translation>
+        </message>
+        <message>
+            <source>This VPN has more than one server. The first is shown, and the others stay as they are.</source>
+            <translation>Deze VPN heeft meer dan één server. De eerste wordt getoond en de andere blijven zoals ze zijn.</translation>
+        </message>
+        <message>
+            <source>Everything else from the provider's file stays as it is.</source>
+            <translation>Al het andere uit het bestand van de provider blijft zoals het is.</translation>
+        </message>
+        <message>
+            <source>Allowed addresses</source>
+            <translation>Toegestane adressen</translation>
+        </message>
+        <message>
+            <source>Saved. Leave this empty to keep it</source>
+            <translation>Opgeslagen. Laat dit leeg om de sleutel te behouden</translation>
+        </message>
+        <message>
+            <source>Preshared key, if your provider gave one</source>
+            <translation>Vooraf gedeelde sleutel, als je provider die heeft gegeven</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Wachtwoord</translation>
+        </message>
+        <message>
+            <source>Leave this empty to keep the saved one</source>
+            <translation>Laat dit leeg om de opgeslagen waarde te behouden</translation>
+        </message>
+        <message>
+            <source>Show the saved password</source>
+            <translation>Het opgeslagen wachtwoord tonen</translation>
+        </message>
+        <message>
+            <source>Show the saved keys</source>
+            <translation>De opgeslagen sleutels tonen</translation>
+        </message>
     </context>
     <context>
         <name>NetworkPage</name>
@@ -13170,6 +13241,46 @@
         <message>
             <source>The sign-in page choice was not changed</source>
             <translation>De keuze voor aanmeldpagina's is niet gewijzigd</translation>
+        </message>
+        <message>
+            <source>Type the server with its port, such as vpn.example.com:1194.</source>
+            <translation>Typ de server met de poort, bijvoorbeeld vpn.example.com:1194.</translation>
+        </message>
+        <message>
+            <source>The preshared key is 44 characters ending in =.</source>
+            <translation>De vooraf gedeelde sleutel heeft 44 tekens en eindigt op =.</translation>
+        </message>
+        <message>
+            <source>Type which addresses go through the VPN. 0.0.0.0/0, ::/0 is all of them.</source>
+            <translation>Typ welke adressen via de VPN gaan. 0.0.0.0/0, ::/0 zijn alle adressen.</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv6 address on the VPN as well.</source>
+            <translation>Voor de DNS-server %1 is ook een IPv6-adres op de VPN nodig.</translation>
+        </message>
+        <message>
+            <source>The DNS server %1 needs an IPv4 address on the VPN as well.</source>
+            <translation>Voor de DNS-server %1 is ook een IPv4-adres op de VPN nodig.</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not hand over what is saved.</source>
+            <translation>NetworkManager heeft de opgeslagen gegevens niet doorgegeven.</translation>
+        </message>
+        <message>
+            <source>NetworkManager did not accept this, so the VPN is saved as it was.</source>
+            <translation>NetworkManager heeft dit niet geaccepteerd, dus de VPN is opgeslagen zoals die was.</translation>
+        </message>
+        <message>
+            <source>%1 changed</source>
+            <translation>%1 gewijzigd</translation>
+        </message>
+        <message>
+            <source>Turn it off and on again to use the new details.</source>
+            <translation>Schakel de VPN uit en weer in om de nieuwe gegevens te gebruiken.</translation>
+        </message>
+        <message>
+            <source>The new details are used the next time it connects.</source>
+            <translation>De nieuwe gegevens worden gebruikt zodra er opnieuw verbinding wordt gemaakt.</translation>
         </message>
     </context>
     <context>
@@ -14832,6 +14943,18 @@
             <source>Along the bottom of the screen like Windows, or upright on the left or right</source>
             <translation>Langs de onderkant van het scherm zoals in Windows, of rechtop links of rechts</translation>
         </message>
+        <message>
+            <source>Custom</source>
+            <translation>Aangepast</translation>
+        </message>
+        <message>
+            <source>Taskbar, Start and top bar</source>
+            <translation>Taakbalk, Start en bovenbalk</translation>
+        </message>
+        <message>
+            <source>App windows</source>
+            <translation>App-vensters</translation>
+        </message>
     </context>
     <context>
         <name>PhoneLink</name>
@@ -15497,6 +15620,22 @@
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation>Onder deze lading schakelt de energiemodus naar Langste batterijduur, tot je de lader aansluit.</translation>
+        </message>
+        <message>
+            <source>Charge limit</source>
+            <translation>Oplaadlimiet</translation>
+        </message>
+        <message>
+            <source>The battery stops charging at %1%. Turn this off before a day away from a socket.</source>
+            <translation>De batterij stopt met opladen bij %1%. Schakel dit uit voor een dag zonder stopcontact.</translation>
+        </message>
+        <message>
+            <source>A battery lasts more years when it isn't kept full. Useful for a laptop that is mostly plugged in.</source>
+            <translation>Een batterij gaat meer jaren mee als die niet steeds vol wordt gehouden. Handig voor een laptop die meestal aan de stroom hangt.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Uit</translation>
         </message>
     </context>
     <context>
@@ -23798,6 +23937,22 @@
             <source>Scrolling speed</source>
             <translation>Schuifsnelheid</translation>
         </message>
+        <message>
+            <source>Press to right-click</source>
+            <translation>Drukken om met rechts te klikken</translation>
+        </message>
+        <message>
+            <source>Tapping with two fingers right-clicks with either choice</source>
+            <translation>Tikken met twee vingers is bij beide keuzes een rechtsklik</translation>
+        </message>
+        <message>
+            <source>Bottom right corner</source>
+            <translation>Rechteronderhoek</translation>
+        </message>
+        <message>
+            <source>Anywhere with two fingers</source>
+            <translation>Overal met twee vingers</translation>
+        </message>
     </context>
     <context>
         <name>TouchscreenPage</name>
@@ -26775,6 +26930,14 @@
         <message>
             <source>Every week</source>
             <translation>Elke week</translation>
+        </message>
+        <message>
+            <source>Open the Windows desktop full screen</source>
+            <translation>Het Windows-bureaublad op volledig scherm openen</translation>
+        </message>
+        <message>
+            <source>To leave full screen, press Ctrl+Alt+Enter or move the pointer to the top of the screen. The same keys make the window full screen at any time.</source>
+            <translation>Druk op Ctrl+Alt+Enter of beweeg de aanwijzer naar de bovenkant van het scherm om volledig scherm te sluiten. Met dezelfde toetsen zet je het venster op elk moment op volledig scherm.</translation>
         </message>
     </context>
     <context>

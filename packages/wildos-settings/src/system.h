@@ -60,6 +60,10 @@ class System : public QObject
     Q_PROPERTY(QString colourScheme READ colourScheme NOTIFY colourSchemeChanged)
     // On while wildos-auto-theme picks the theme by time of day.
     Q_PROPERTY(bool automaticTheme READ automaticTheme NOTIFY colourSchemeChanged)
+    // Custom: the taskbar, Start and top bar have a choice of their own
+    // ("light" or "dark"), and the colour scheme is only the apps'.
+    Q_PROPERTY(bool customTheme READ customTheme NOTIFY colourSchemeChanged)
+    Q_PROPERTY(QString shellTheme READ shellTheme NOTIFY colourSchemeChanged)
     Q_PROPERTY(QString wallpaper READ wallpaper NOTIFY wallpaperChanged)
     Q_PROPERTY(QString lockWallpaper READ lockWallpaper NOTIFY lockWallpaperChanged)
     Q_PROPERTY(int taskbarHiding READ taskbarHiding NOTIFY taskbarHidingChanged)
@@ -180,6 +184,8 @@ public:
     QColor folderCustomColour() const;
     QString colourScheme() const { return m_colourScheme; }
     bool automaticTheme() const { return m_automaticTheme; }
+    bool customTheme() const { return m_customTheme; }
+    QString shellTheme() const { return m_shellTheme; }
     QString wallpaper() const { return m_wallpaper; }
     QString lockWallpaper() const { return m_lockWallpaper; }
     int taskbarHiding() const { return m_taskbarHiding; }
@@ -289,6 +295,11 @@ public:
     Q_INVOKABLE void setFolderColour(const QString &colour);
     Q_INVOKABLE void setFolderCustomColour(const QColor &colour);
     Q_INVOKABLE void setAutomaticTheme();
+    // Starts with everything as it looks now.
+    Q_INVOKABLE void setCustomTheme();
+    // One half of Custom each, "light" or "dark".
+    Q_INVOKABLE void setShellTheme(const QString &mode);
+    Q_INVOKABLE void setAppsTheme(const QString &mode);
     Q_INVOKABLE void setTaskbarHiding(int mode);
     Q_INVOKABLE void setTaskbarCentred(bool centred);
     Q_INVOKABLE void setTaskbarFloating(bool floating);
@@ -380,6 +391,7 @@ private:
     void readFolderColour();
     void readColourScheme();
     void setThemeMode(const QString &mode);
+    void applyScheme(const QString &name, const QColor &newAccent, const QString &mode);
     void readWallpaper();
     void readLockWallpaper();
     void readTaskbar();
@@ -405,6 +417,8 @@ private:
     QString m_folderColour;
     QString m_colourScheme;
     bool m_automaticTheme = false;
+    bool m_customTheme = false;
+    QString m_shellTheme;
     QString m_wallpaper;
     QString m_lockWallpaper;
     int m_taskbarHiding = 0;
