@@ -83,7 +83,7 @@ QString logoPath(const QString &kind)
         : kind == QLatin1String("drive") ? QStringLiteral("google-drive")
         : kind == QLatin1String("dropbox") ? QStringLiteral("dropbox")
         : QString();
-    return file.isEmpty() ? QString() : QStringLiteral(WILDOS_FILES_LOGOS "/") + file + QStringLiteral(".svg");
+    return file.isEmpty() ? QString() : QStringLiteral(WILDOS_FILES_LOGOS "/") + file + QStringLiteral(".png");
 }
 
 // What rclone's VFS cache notes next to each copy it keeps: how much of the
@@ -213,12 +213,6 @@ QUrl CloudDrives::logo(const QString &kind) const
 {
     const QString path = logoPath(kind);
     return path.isEmpty() ? QUrl() : QUrl::fromLocalFile(path);
-}
-
-QString CloudDrives::serviceOf(const QString &udi) const
-{
-    const CloudDrive *d = byUdi(udi);
-    return d ? d->kind : QString();
 }
 
 QString CloudDrives::icon(const QString &kind)

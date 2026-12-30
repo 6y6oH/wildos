@@ -344,7 +344,6 @@ Item {
             required property int index
             readonly property bool current: index === sidebar.currentRow
             readonly property bool focusMarked: list.activeFocus && index === list.currentIndex
-            readonly property string service: kind === "drive" ? CloudDrives.serviceOf(udi) : ""
             readonly property bool moving: kind === "pinned" && sidebar.movingPin === placeRow - sidebar.firstPin
 
             width: ListView.view.width
@@ -469,7 +468,6 @@ Item {
 
                 UI.Icon {
                     id: icon
-                    visible: !logo.visible
                     x: 20 + place.depth * 14
                     anchors.verticalCenter: parent.verticalCenter
                     name: place.iconName
@@ -478,47 +476,15 @@ Item {
                     color: place.current ? UI.Style.accent : UI.Style.ink
                 }
 
-                CloudLogo {
-                    id: logo
-                    visible: status === Image.Ready
-                    x: icon.x
-                    anchors.verticalCenter: parent.verticalCenter
-                    width: 17
-                    height: 16
-                    service: place.service
-                }
-
                 UI.Label {
                     id: placeName
                     anchors.left: icon.right
                     anchors.leftMargin: 10
-                    anchors.right: eject.visible ? eject.left : offered.visible ? offered.left : parent.right
-                    anchors.rightMargin: offered.visible ? 4 : 6
+                    anchors.right: eject.visible ? eject.left : parent.right
+                    anchors.rightMargin: 6
                     anchors.verticalCenter: parent.verticalCenter
                     text: place.name
                     font.weight: place.current ? UI.Style.weightMedium : UI.Style.weightRegular
-                }
-
-                // Which services the Cloud drives row is for, where there is
-                // room for them beside its name.
-                Row {
-                    id: offered
-                    readonly property real room: button.width - width - placeName.x - placeName.implicitWidth
-                    visible: place.kind === "cloud" && room >= 8
-                    x: button.width - width - Math.max(4, Math.min(8, room - 6))
-                    anchors.verticalCenter: parent.verticalCenter
-                    spacing: 4
-
-                    Repeater {
-                        model: place.kind === "cloud" ? ["onedrive", "drive", "dropbox"] : []
-
-                        delegate: CloudLogo {
-                            required property string modelData
-                            width: 12
-                            height: 11
-                            service: modelData
-                        }
-                    }
                 }
 
                 UI.IconButton {

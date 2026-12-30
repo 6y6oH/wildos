@@ -77,8 +77,6 @@ public:
     // The name of a service, and its logo's address, empty for anything else.
     Q_INVOKABLE QString serviceName(const QString &kind) const;
     Q_INVOKABLE QUrl logo(const QString &kind) const;
-    // Which service a drive is, by udi, or empty.
-    Q_INVOKABLE QString serviceOf(const QString &udi) const;
     Q_INVOKABLE bool isCloudDrive(const QString &udi) const;
     Q_INVOKABLE bool isConnected(const QString &udi) const;
     Q_INVOKABLE void disconnectDrive(const QString &udi);

@@ -1,3 +1,10 @@
+wildos-files (0.1.106) trixie; urgency=medium
+
+  * New logos for OneDrive, Google Drive and Dropbox, and none in the
+    sidebar, where cloud drives have a plain cloud like the other places.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 30 Dec 2026 18:30:00 +0000
+
 wildos-files (0.1.105) trixie; urgency=medium
 
   * OneDrive, Google Drive and Dropbox are easy to find: a Cloud drives row
