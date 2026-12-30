@@ -32,6 +32,7 @@ qt_add_qml_module(wildosshell
             src/applauncher.cpp src/applauncher.h src/keyboardname.cpp src/keyboardname.h
             src/dockedtrail.cpp src/dockedtrail.h src/pixelratio.cpp src/pixelratio.h
             src/arrangedwindows.cpp src/arrangedwindows.h
+            src/remoteprivacy.cpp src/remoteprivacy.h
             src/existingfiles.cpp src/existingfiles.h
             src/notificationsenders.cpp src/notificationsenders.h
             src/springs.cpp src/springs.h
@@ -77,6 +78,7 @@ add_subdirectory(effects/edges)
 add_subdirectory(effects/opening)
 add_subdirectory(effects/springs)
 add_subdirectory(windowmenu)
+add_subdirectory(remoteprivacy)
 add_subdirectory(slowkeys)
 add_subdirectory(keyboardlight)
 add_subdirectory(numlock)

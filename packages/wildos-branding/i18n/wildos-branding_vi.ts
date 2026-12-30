@@ -998,6 +998,18 @@
             <translation>Đến %1</translation>
         </message>
         <message>
+            <source>Privacy mode</source>
+            <translation>Chế độ riêng tư</translation>
+        </message>
+        <message>
+            <source>The monitors on this PC are black. Holding Esc on its own keyboard brings them back and locks it</source>
+            <translation>Màn hình của PC này đang đen. Giữ phím Esc trên bàn phím của máy để hiện lại hình và khóa máy</translation>
+        </message>
+        <message>
+            <source>Turn this PC's own monitors black while you use it from elsewhere</source>
+            <translation>Làm đen màn hình của PC này khi bạn dùng máy từ nơi khác</translation>
+        </message>
+        <message>
             <source>Keep awake</source>
             <translation>Giữ máy thức</translation>
         </message>

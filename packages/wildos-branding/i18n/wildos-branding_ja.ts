@@ -998,6 +998,18 @@
             <translation>%1 まで</translation>
         </message>
         <message>
+            <source>Privacy mode</source>
+            <translation>プライバシーモード</translation>
+        </message>
+        <message>
+            <source>The monitors on this PC are black. Holding Esc on its own keyboard brings them back and locks it</source>
+            <translation>この PC のモニターは真っ黒になっています。この PC のキーボードで Esc を長押しすると、表示が戻ってロックされます</translation>
+        </message>
+        <message>
+            <source>Turn this PC's own monitors black while you use it from elsewhere</source>
+            <translation>別の場所から使っている間、この PC のモニターを真っ黒にします</translation>
+        </message>
+        <message>
             <source>Keep awake</source>
             <translation>スリープさせない</translation>
         </message>

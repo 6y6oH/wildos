@@ -998,6 +998,18 @@
             <translation>%1 saatine kadar</translation>
         </message>
         <message>
+            <source>Privacy mode</source>
+            <translation>Gizlilik modu</translation>
+        </message>
+        <message>
+            <source>The monitors on this PC are black. Holding Esc on its own keyboard brings them back and locks it</source>
+            <translation>Bu bilgisayarın monitörleri siyah. Kendi klavyesinde Esc tuşunu basılı tutmak görüntüyü geri getirir ve bilgisayarı kilitler</translation>
+        </message>
+        <message>
+            <source>Turn this PC's own monitors black while you use it from elsewhere</source>
+            <translation>Başka bir yerden kullanırken bu bilgisayarın monitörlerini siyah yapar</translation>
+        </message>
+        <message>
             <source>Keep awake</source>
             <translation>Uyanık tut</translation>
         </message>

@@ -998,6 +998,18 @@
             <translation>Līdz %1</translation>
         </message>
         <message>
+            <source>Privacy mode</source>
+            <translation>Privātuma režīms</translation>
+        </message>
+        <message>
+            <source>The monitors on this PC are black. Holding Esc on its own keyboard brings them back and locks it</source>
+            <translation>Šī datora monitori ir melni. Turot nospiestu Esc uz tā tastatūras, attēls atgriežas un dators tiek bloķēts</translation>
+        </message>
+        <message>
+            <source>Turn this PC's own monitors black while you use it from elsewhere</source>
+            <translation>Padara šī datora monitorus melnus, kamēr lietojat to no citurienes</translation>
+        </message>
+        <message>
             <source>Keep awake</source>
             <translation>Neļaut aizmigt</translation>
         </message>

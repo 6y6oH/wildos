@@ -998,6 +998,18 @@
             <translation>Til %1</translation>
         </message>
         <message>
+            <source>Privacy mode</source>
+            <translation>Privattilstand</translation>
+        </message>
+        <message>
+            <source>The monitors on this PC are black. Holding Esc on its own keyboard brings them back and locks it</source>
+            <translation>Skærmene på denne pc er sorte. Hold Esc nede på dens eget tastatur for at få dem tilbage og låse den</translation>
+        </message>
+        <message>
+            <source>Turn this PC's own monitors black while you use it from elsewhere</source>
+            <translation>Gør denne pc's egne skærme sorte, mens du bruger den et andet sted fra</translation>
+        </message>
+        <message>
             <source>Keep awake</source>
             <translation>Hold vågen</translation>
         </message>

@@ -998,6 +998,18 @@
             <translation>До %1</translation>
         </message>
         <message>
+            <source>Privacy mode</source>
+            <translation>Режим приватності</translation>
+        </message>
+        <message>
+            <source>The monitors on this PC are black. Holding Esc on its own keyboard brings them back and locks it</source>
+            <translation>Монітори цього комп'ютера чорні. Утримуйте Esc на його клавіатурі, щоб повернути зображення й заблокувати комп'ютер</translation>
+        </message>
+        <message>
+            <source>Turn this PC's own monitors black while you use it from elsewhere</source>
+            <translation>Робить монітори цього комп'ютера чорними, поки ви працюєте на ньому з іншого місця</translation>
+        </message>
+        <message>
             <source>Keep awake</source>
             <translation>Не вимикати екран</translation>
         </message>

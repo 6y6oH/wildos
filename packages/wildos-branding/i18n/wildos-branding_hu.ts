@@ -998,6 +998,18 @@
             <translation>Eddig: %1</translation>
         </message>
         <message>
+            <source>Privacy mode</source>
+            <translation>Adatvédelmi mód</translation>
+        </message>
+        <message>
+            <source>The monitors on this PC are black. Holding Esc on its own keyboard brings them back and locks it</source>
+            <translation>A számítógép monitorai feketék. Az Esc nyomva tartása a saját billentyűzetén visszahozza a képet és zárolja a gépet</translation>
+        </message>
+        <message>
+            <source>Turn this PC's own monitors black while you use it from elsewhere</source>
+            <translation>Elsötétíti a számítógép saját monitorait, amíg máshonnan használja</translation>
+        </message>
+        <message>
             <source>Keep awake</source>
             <translation>Ébren tartás</translation>
         </message>

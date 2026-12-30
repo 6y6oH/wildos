@@ -20,6 +20,7 @@ PlasmoidItem {
     readonly property var dnd: dndLoader.item
     readonly property var access: accessLoader.item
     readonly property var arrange: arrangeLoader.item
+    readonly property var remotePrivacy: remotePrivacyLoader.item
 
     Loader { id: networkLoader; source: "NetworkBackend.qml" }
     Loader { id: audioLoader; source: "AudioBackend.qml" }
@@ -28,6 +29,7 @@ PlasmoidItem {
     Loader { id: dndLoader; source: "NotificationsBackend.qml" }
     Loader { id: accessLoader; source: "AccessibilityBackend.qml" }
     Loader { id: arrangeLoader; source: "ArrangeBackend.qml" }
+    Loader { id: remotePrivacyLoader; source: "RemotePrivacyBackend.qml" }
 
     // What the tray shows for the network: "flight", "wired", "offline", or
     // "wifi" with a signal level. Read from plasma-nm's own icon choice, so it

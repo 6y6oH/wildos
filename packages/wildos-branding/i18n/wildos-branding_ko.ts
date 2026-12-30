@@ -998,6 +998,18 @@
             <translation>%1까지</translation>
         </message>
         <message>
+            <source>Privacy mode</source>
+            <translation>개인 정보 보호 모드</translation>
+        </message>
+        <message>
+            <source>The monitors on this PC are black. Holding Esc on its own keyboard brings them back and locks it</source>
+            <translation>이 PC의 모니터가 검게 꺼져 있습니다. 이 PC의 키보드에서 Esc를 길게 누르면 화면이 돌아오고 PC가 잠깁니다</translation>
+        </message>
+        <message>
+            <source>Turn this PC's own monitors black while you use it from elsewhere</source>
+            <translation>다른 곳에서 사용하는 동안 이 PC의 모니터를 검게 만듭니다</translation>
+        </message>
+        <message>
             <source>Keep awake</source>
             <translation>화면 켜짐 유지</translation>
         </message>

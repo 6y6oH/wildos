@@ -998,6 +998,18 @@
             <translation>Hanggang %1</translation>
         </message>
         <message>
+            <source>Privacy mode</source>
+            <translation>Privacy mode</translation>
+        </message>
+        <message>
+            <source>The monitors on this PC are black. Holding Esc on its own keyboard brings them back and locks it</source>
+            <translation>Itim ang mga monitor ng PC na ito. Pindutin nang matagal ang Esc sa sarili nitong keyboard para bumalik ang mga ito at ma-lock ang PC</translation>
+        </message>
+        <message>
+            <source>Turn this PC's own monitors black while you use it from elsewhere</source>
+            <translation>Gawing itim ang mga monitor ng PC na ito habang ginagamit mo ito mula sa ibang lugar</translation>
+        </message>
+        <message>
             <source>Keep awake</source>
             <translation>Panatilihing gising</translation>
         </message>

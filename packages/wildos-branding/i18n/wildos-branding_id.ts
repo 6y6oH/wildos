@@ -998,6 +998,18 @@
             <translation>Sampai %1</translation>
         </message>
         <message>
+            <source>Privacy mode</source>
+            <translation>Mode privasi</translation>
+        </message>
+        <message>
+            <source>The monitors on this PC are black. Holding Esc on its own keyboard brings them back and locks it</source>
+            <translation>Monitor PC ini hitam. Menahan Esc di keyboard PC ini akan menampilkannya lagi dan menguncinya</translation>
+        </message>
+        <message>
+            <source>Turn this PC's own monitors black while you use it from elsewhere</source>
+            <translation>Hitamkan monitor PC ini saat Anda memakainya dari tempat lain</translation>
+        </message>
+        <message>
             <source>Keep awake</source>
             <translation>Tetap aktif</translation>
         </message>

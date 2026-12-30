@@ -998,6 +998,18 @@
             <translation>Έως %1</translation>
         </message>
         <message>
+            <source>Privacy mode</source>
+            <translation>Λειτουργία απορρήτου</translation>
+        </message>
+        <message>
+            <source>The monitors on this PC are black. Holding Esc on its own keyboard brings them back and locks it</source>
+            <translation>Οι οθόνες αυτού του υπολογιστή είναι μαύρες. Κρατώντας πατημένο το Esc στο δικό του πληκτρολόγιο επανέρχονται και ο υπολογιστής κλειδώνει</translation>
+        </message>
+        <message>
+            <source>Turn this PC's own monitors black while you use it from elsewhere</source>
+            <translation>Μαυρίζει τις οθόνες αυτού του υπολογιστή όσο τον χρησιμοποιείτε από αλλού</translation>
+        </message>
+        <message>
             <source>Keep awake</source>
             <translation>Διατήρηση ενεργού</translation>
         </message>

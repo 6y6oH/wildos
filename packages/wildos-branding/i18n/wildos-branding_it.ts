@@ -998,6 +998,18 @@
             <translation>Fino alle %1</translation>
         </message>
         <message>
+            <source>Privacy mode</source>
+            <translation>Modalità privacy</translation>
+        </message>
+        <message>
+            <source>The monitors on this PC are black. Holding Esc on its own keyboard brings them back and locks it</source>
+            <translation>I monitor di questo PC sono neri. Tenendo premuto Esc sulla sua tastiera tornano visibili e il PC si blocca</translation>
+        </message>
+        <message>
+            <source>Turn this PC's own monitors black while you use it from elsewhere</source>
+            <translation>Rende neri i monitor di questo PC mentre lo usi da un altro posto</translation>
+        </message>
+        <message>
             <source>Keep awake</source>
             <translation>Mantieni attivo</translation>
         </message>

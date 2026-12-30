@@ -998,6 +998,18 @@
             <translation>حتى %1</translation>
         </message>
         <message>
+            <source>Privacy mode</source>
+            <translation>وضع الخصوصية</translation>
+        </message>
+        <message>
+            <source>The monitors on this PC are black. Holding Esc on its own keyboard brings them back and locks it</source>
+            <translation>شاشات هذا الكمبيوتر سوداء. اضغط مطولًا على Esc في لوحة مفاتيحه لإعادتها وقفله</translation>
+        </message>
+        <message>
+            <source>Turn this PC's own monitors black while you use it from elsewhere</source>
+            <translation>اجعل شاشات هذا الكمبيوتر سوداء أثناء استخدامك له من مكان آخر</translation>
+        </message>
+        <message>
             <source>Keep awake</source>
             <translation>إبقاء الجهاز نشطًا</translation>
         </message>

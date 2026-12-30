@@ -998,6 +998,18 @@
             <translation>%1 வரை</translation>
         </message>
         <message>
+            <source>Privacy mode</source>
+            <translation>தனியுரிமைப் பயன்முறை</translation>
+        </message>
+        <message>
+            <source>The monitors on this PC are black. Holding Esc on its own keyboard brings them back and locks it</source>
+            <translation>இந்தக் கணினியின் திரைகள் கருப்பாக உள்ளன. அதன் விசைப்பலகையில் Esc ஐ அழுத்திப் பிடித்தால் அவை திரும்பும், கணினி பூட்டப்படும்</translation>
+        </message>
+        <message>
+            <source>Turn this PC's own monitors black while you use it from elsewhere</source>
+            <translation>வேறு இடத்திலிருந்து பயன்படுத்தும்போது இந்தக் கணினியின் திரைகளைக் கருப்பாக்கும்</translation>
+        </message>
+        <message>
             <source>Keep awake</source>
             <translation>விழித்திருக்கச் செய்</translation>
         </message>

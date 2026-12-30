@@ -998,6 +998,18 @@
             <translation>%1 వరకు</translation>
         </message>
         <message>
+            <source>Privacy mode</source>
+            <translation>గోప్యతా మోడ్</translation>
+        </message>
+        <message>
+            <source>The monitors on this PC are black. Holding Esc on its own keyboard brings them back and locks it</source>
+            <translation>ఈ PC మానిటర్లు నల్లగా ఉన్నాయి. దాని కీబోర్డ్‌పై Esc నొక్కి పట్టుకుంటే అవి తిరిగి వస్తాయి, PC లాక్ అవుతుంది</translation>
+        </message>
+        <message>
+            <source>Turn this PC's own monitors black while you use it from elsewhere</source>
+            <translation>మరో చోటు నుండి వాడుతున్నప్పుడు ఈ PC మానిటర్లను నల్లగా చేస్తుంది</translation>
+        </message>
+        <message>
             <source>Keep awake</source>
             <translation>మేల్కొని ఉంచు</translation>
         </message>

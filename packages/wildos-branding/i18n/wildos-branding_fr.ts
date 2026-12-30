@@ -998,6 +998,18 @@
             <translation>Jusqu'à %1</translation>
         </message>
         <message>
+            <source>Privacy mode</source>
+            <translation>Mode confidentialité</translation>
+        </message>
+        <message>
+            <source>The monitors on this PC are black. Holding Esc on its own keyboard brings them back and locks it</source>
+            <translation>Les écrans de ce PC sont noirs. Maintenir Échap sur son propre clavier les rallume et le verrouille</translation>
+        </message>
+        <message>
+            <source>Turn this PC's own monitors black while you use it from elsewhere</source>
+            <translation>Rend noirs les écrans de ce PC pendant que vous l'utilisez d'ailleurs</translation>
+        </message>
+        <message>
             <source>Keep awake</source>
             <translation>Garder éveillé</translation>
         </message>

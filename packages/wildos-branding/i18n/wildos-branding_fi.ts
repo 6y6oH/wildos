@@ -998,6 +998,18 @@
             <translation>%1 asti</translation>
         </message>
         <message>
+            <source>Privacy mode</source>
+            <translation>Yksityisyystila</translation>
+        </message>
+        <message>
+            <source>The monitors on this PC are black. Holding Esc on its own keyboard brings them back and locks it</source>
+            <translation>Tämän tietokoneen näytöt ovat mustina. Esc-näppäimen pitäminen painettuna sen omalla näppäimistöllä palauttaa kuvan ja lukitsee koneen</translation>
+        </message>
+        <message>
+            <source>Turn this PC's own monitors black while you use it from elsewhere</source>
+            <translation>Mustaa tämän tietokoneen omat näytöt, kun käytät sitä muualta</translation>
+        </message>
+        <message>
             <source>Keep awake</source>
             <translation>Pidä hereillä</translation>
         </message>

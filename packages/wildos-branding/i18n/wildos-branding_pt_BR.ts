@@ -998,6 +998,18 @@
             <translation>Até %1</translation>
         </message>
         <message>
+            <source>Privacy mode</source>
+            <translation>Modo de privacidade</translation>
+        </message>
+        <message>
+            <source>The monitors on this PC are black. Holding Esc on its own keyboard brings them back and locks it</source>
+            <translation>Os monitores deste PC estão pretos. Manter Esc pressionado no teclado dele traz a imagem de volta e bloqueia o PC</translation>
+        </message>
+        <message>
+            <source>Turn this PC's own monitors black while you use it from elsewhere</source>
+            <translation>Deixa pretos os monitores deste PC enquanto você o usa de outro lugar</translation>
+        </message>
+        <message>
             <source>Keep awake</source>
             <translation>Manter ativo</translation>
         </message>

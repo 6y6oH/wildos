@@ -998,6 +998,18 @@
             <translation>Tot %1</translation>
         </message>
         <message>
+            <source>Privacy mode</source>
+            <translation>Privacymodus</translation>
+        </message>
+        <message>
+            <source>The monitors on this PC are black. Holding Esc on its own keyboard brings them back and locks it</source>
+            <translation>De beeldschermen van deze pc zijn zwart. Houd Esc ingedrukt op het eigen toetsenbord om ze terug te halen en de pc te vergrendelen</translation>
+        </message>
+        <message>
+            <source>Turn this PC's own monitors black while you use it from elsewhere</source>
+            <translation>Maakt de beeldschermen van deze pc zwart terwijl u hem ergens anders vandaan gebruikt</translation>
+        </message>
+        <message>
             <source>Keep awake</source>
             <translation>Wakker houden</translation>
         </message>

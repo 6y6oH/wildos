@@ -998,6 +998,18 @@
             <translation>直到 %1</translation>
         </message>
         <message>
+            <source>Privacy mode</source>
+            <translation>隐私模式</translation>
+        </message>
+        <message>
+            <source>The monitors on this PC are black. Holding Esc on its own keyboard brings them back and locks it</source>
+            <translation>此电脑的显示器已变黑。在其自带键盘上按住 Esc 可恢复显示并锁定电脑</translation>
+        </message>
+        <message>
+            <source>Turn this PC's own monitors black while you use it from elsewhere</source>
+            <translation>当你从别处使用时，让此电脑的显示器变黑</translation>
+        </message>
+        <message>
             <source>Keep awake</source>
             <translation>保持唤醒</translation>
         </message>

@@ -998,6 +998,18 @@
             <translation>Kuni %1</translation>
         </message>
         <message>
+            <source>Privacy mode</source>
+            <translation>Privaatsusrežiim</translation>
+        </message>
+        <message>
+            <source>The monitors on this PC are black. Holding Esc on its own keyboard brings them back and locks it</source>
+            <translation>Selle arvuti monitorid on mustad. Selle enda klaviatuuril Esc-klahvi all hoidmine toob pildi tagasi ja lukustab arvuti</translation>
+        </message>
+        <message>
+            <source>Turn this PC's own monitors black while you use it from elsewhere</source>
+            <translation>Muudab selle arvuti monitorid mustaks, kui kasutate seda mujalt</translation>
+        </message>
+        <message>
             <source>Keep awake</source>
             <translation>Hoia üleval</translation>
         </message>

@@ -998,6 +998,18 @@
             <translation>Până la %1</translation>
         </message>
         <message>
+            <source>Privacy mode</source>
+            <translation>Mod de confidențialitate</translation>
+        </message>
+        <message>
+            <source>The monitors on this PC are black. Holding Esc on its own keyboard brings them back and locks it</source>
+            <translation>Monitoarele acestui PC sunt negre. Ținând apăsat Esc pe tastatura lui, imaginea revine și PC-ul se blochează</translation>
+        </message>
+        <message>
+            <source>Turn this PC's own monitors black while you use it from elsewhere</source>
+            <translation>Face negre monitoarele acestui PC cât timp îl folosești din altă parte</translation>
+        </message>
+        <message>
             <source>Keep awake</source>
             <translation>Menținere activ</translation>
         </message>

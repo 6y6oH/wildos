@@ -1,3 +1,10 @@
+wildos-shell (0.1.150) trixie; urgency=medium
+
+  * Remote privacy keeps the monitors black while someone uses this PC from
+    elsewhere, and locks it when they leave.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 30 Dec 2026 22:10:00 +0000
+
 wildos-shell (0.1.149) trixie; urgency=medium
 
   * CommandSource runs commands for the taskbar without keeping every one it

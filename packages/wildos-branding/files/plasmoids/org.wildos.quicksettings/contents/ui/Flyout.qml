@@ -267,7 +267,7 @@ FocusScope {
     // Ethernet moves up to the first slot. The fillers below take the free
     // slots of a six-tile grid, or stay once someone adds them. There is no
     // Cast tile until Wild OS can show the screen on a wireless display (#513).
-    readonly property var builtInTiles: ["wifi", "ethernet", "bluetooth", "flight", "dnd", "nightlight", "vpn", "dark", "accessibility", "awake", "arrange", "hotspot"]
+    readonly property var builtInTiles: ["wifi", "ethernet", "bluetooth", "flight", "dnd", "nightlight", "vpn", "privacy", "dark", "accessibility", "awake", "arrange", "hotspot"]
     // In the order they were dragged into in edit mode, with any tile that
     // order does not name after them.
     readonly property var allTiles: {
@@ -355,6 +355,9 @@ FocusScope {
             return quick.arrange !== null && quick.arrange.running;
         case "hotspot":
             return network !== null && network.hotspot.available;
+        case "privacy":
+            // Only while someone is watching this screen from elsewhere.
+            return quick.remotePrivacy !== null && (quick.remotePrivacy.watched || quick.remotePrivacy.active);
         }
         return false;
     }
@@ -505,6 +508,19 @@ FocusScope {
                 pageName: "",
                 description: net.hotspot.on || net.hotspot.reason.length === 0 ? net.hotspot.statusText : net.hotspot.reasonText
             };
+        case "privacy":
+            return {
+                label: qsTr("Privacy mode"),
+                status: "",
+                icon: Icons.screenOff,
+                fill: "",
+                checked: quick.remotePrivacy.active,
+                hasPage: false,
+                pageName: "",
+                description: quick.remotePrivacy.active
+                    ? qsTr("The monitors on this PC are black. Holding Esc on its own keyboard brings them back and locks it")
+                    : qsTr("Turn this PC's own monitors black while you use it from elsewhere")
+            };
         case "awake": {
             const until = quick.keepAwakeUntil > 0
                 ? qsTr("Until %1").arg(Qt.locale(UI.RegionFormat.time).toString(new Date(quick.keepAwakeUntil), UI.TimeFormat.shortFormat)) : "";
@@ -570,6 +586,9 @@ FocusScope {
             } else {
                 net.hotspot.start();
             }
+            break;
+        case "privacy":
+            quick.remotePrivacy.setActive(!quick.remotePrivacy.active);
             break;
         case "arrange":
             // On: the layout this desktop had last.

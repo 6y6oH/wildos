@@ -998,6 +998,18 @@
             <translation>%1 পর্যন্ত</translation>
         </message>
         <message>
+            <source>Privacy mode</source>
+            <translation>গোপনীয়তা মোড</translation>
+        </message>
+        <message>
+            <source>The monitors on this PC are black. Holding Esc on its own keyboard brings them back and locks it</source>
+            <translation>এই পিসির মনিটরগুলো কালো আছে। এর নিজের কিবোর্ডে Esc চেপে ধরে রাখলে সেগুলো ফিরে আসে এবং পিসি লক হয়</translation>
+        </message>
+        <message>
+            <source>Turn this PC's own monitors black while you use it from elsewhere</source>
+            <translation>অন্য জায়গা থেকে ব্যবহার করার সময় এই পিসির নিজের মনিটরগুলো কালো করুন</translation>
+        </message>
+        <message>
             <source>Keep awake</source>
             <translation>জাগিয়ে রাখুন</translation>
         </message>
