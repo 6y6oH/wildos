@@ -376,7 +376,7 @@ install(FILES data/org.wildos.sign-in-notices.desktop DESTINATION ${CMAKE_INSTAL
 install(FILES data/wildos-32bit-repair.service DESTINATION ${CMAKE_INSTALL_PREFIX}/lib/systemd/system)
 # NVIDIA's driver rebuilt for a new kernel if dkms left it out: after the
 # kernel installs, and at start-up before the sign-in screen.
-install(FILES data/wildos-nvidia-kernel-check.service DESTINATION ${CMAKE_INSTALL_PREFIX}/lib/systemd/system)
+install(FILES data/wildos-nvidia-kernel-check.service data/wildos-nvidia-uvm.service DESTINATION ${CMAKE_INSTALL_PREFIX}/lib/systemd/system)
 install(PROGRAMS data/zz-wildos-nvidia DESTINATION ${CMAKE_INSTALL_SYSCONFDIR}/kernel/postinst.d)
 # System > Devices: the kernel's firmware complaints and the drives' own
 # health checks, which only root can read (settings-devices).
