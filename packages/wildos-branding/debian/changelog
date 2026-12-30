@@ -1,3 +1,9 @@
+wildos-branding (0.1.364) trixie; urgency=medium
+
+  * The picture of an icon leaving the taskbar also goes with animations off.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 30 Dec 2026 20:00:00 +0000
+
 wildos-branding (0.1.363) trixie; urgency=medium
 
   * The taskbar no longer uses more memory the longer you stay signed in.

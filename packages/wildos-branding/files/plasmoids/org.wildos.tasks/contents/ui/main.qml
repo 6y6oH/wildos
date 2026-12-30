@@ -948,6 +948,7 @@ PlasmoidItem {
                     source: task.lastIcon
                 });
                 copy.gone.connect(() => copy.destroy());
+                copy.leave();
             }
         }
 
@@ -969,6 +970,13 @@ PlasmoidItem {
             property var source
             // Not "left": every Item has that already, as an anchor.
             signal gone()
+
+            // Started by whoever waits for gone: with animations off it is
+            // over at once.
+            function leave(): void {
+                fade.start();
+            }
+
             // Only a picture: the button of the app's window is under it when
             // a pin makes way for that, and gets every click.
             enabled: false
@@ -979,7 +987,7 @@ PlasmoidItem {
             }
 
             ParallelAnimation {
-                running: true
+                id: fade
                 NumberAnimation { target: leaving; property: "scale"; to: 0.5; duration: UI.Style.motionFast; easing.type: UI.Style.easeExit }
                 NumberAnimation { target: leaving; property: "opacity"; to: 0; duration: UI.Style.motionFast; easing.type: UI.Style.easeExit }
                 onFinished: {
