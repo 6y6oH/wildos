@@ -418,7 +418,10 @@ void HtmlView::rebuild()
                             "a:hover { text-decoration: underline; }"
                             "blockquote { margin: 0 0 0 4px; padding-left: 12px; border-left: 2px solid %3; color: %3; }"
                             "img { max-width: 100%; }"
-                            "p { margin: 0 0 15px 0; }")
+                            "p { margin: 0 0 15px 0; }"
+                            // The pane doesn't scroll sideways, so a long
+                            // line has to go on underneath to be read.
+                            "pre { white-space: pre-wrap !important; }")
                             .arg(ink, link, quote)
                             .arg(m_fontSize);
     const QByteArray userCss = css.toUtf8();
@@ -441,7 +444,7 @@ void HtmlView::rebuild()
             }
         }
     }
-    const QByteArray bytes = MailMarkup::boldWeights(m_html).toUtf8();
+    const QByteArray bytes = MailMarkup::breakLongWords(MailMarkup::boldWeights(m_html)).toUtf8();
     m_document = litehtml::document::createFromUTF8(bytes.constData(), this, m_context.get(), &user);
     m_renderedWidth = -1;
     relayout();
@@ -477,6 +480,12 @@ void HtmlView::geometryChange(const QRectF &newGeometry, const QRectF &oldGeomet
     if (newGeometry.width() != oldGeometry.width()) {
         relayout();
     }
+}
+
+bool HtmlView::contains(const QPointF &point) const
+{
+    const qreal right = qMax(width(), parentItem() ? parentItem()->width() - x() : 0);
+    return point.y() >= 0 && point.y() < height() && point.x() >= qMin(0.0, -x()) && point.x() < right;
 }
 
 void HtmlView::paint(QPainter *painter)
@@ -735,10 +744,20 @@ void HtmlView::mousePressEvent(QMouseEvent *event)
             const QRectF r = m_runs.at(i).rect;
             return r.top() < line.bottom() && r.bottom() > line.top();
         };
-        while (first > 0 && sameLine(first - 1)) {
+        // Preformatted text (a command, some code) has lines of its own,
+        // which may take up several here.
+        const auto wrapped = [&](int i) {
+            const Run &before = m_runs.at(i);
+            if (before.leaf < 0 || !m_leaves.at(before.leaf).preformatted) {
+                return false;
+            }
+            const Between gap = between(before, m_runs.at(i + 1));
+            return gap.known && !gap.ended;
+        };
+        while (first > 0 && (sameLine(first - 1) || wrapped(first - 1))) {
             first--;
         }
-        while (last + 1 < m_runs.size() && sameLine(last + 1)) {
+        while (last + 1 < m_runs.size() && (sameLine(last + 1) || wrapped(last))) {
             last++;
         }
         m_lastDoubleClick = 0;
@@ -857,6 +876,82 @@ void HtmlView::collectRuns()
     m_painter = nullptr;
     m_collecting = nullptr;
     m_clips.clear();
+
+    m_leaves.clear();
+    QHash<QPoint, QList<int>> places;
+    collectLeaves(m_document->root(), places);
+    for (Run &run : m_runs) {
+        const auto at = places.find(run.rect.topLeft().toPoint());
+        if (at != places.end() && !at->isEmpty()) {
+            run.leaf = at->takeFirst();
+            m_leaves[run.leaf].drawn = true;
+        }
+    }
+}
+
+void HtmlView::collectLeaves(const litehtml::element::ptr &el, QHash<QPoint, QList<int>> &places)
+{
+    if (el->is_comment() || el->get_display() == litehtml::display_none || el->get_visibility() != litehtml::visibility_visible) {
+        return;
+    }
+    if (el->is_break()) {
+        m_leaves.append(Leaf{Leaf::Break, {}});
+        return;
+    }
+    const litehtml::style_display display = el->get_display();
+    if (display == litehtml::display_inline_text) {
+        litehtml::tstring raw;
+        el->get_text(raw);
+        const litehtml::white_space space = el->get_white_space();
+        const bool preformatted = space == litehtml::white_space_pre || space == litehtml::white_space_pre_wrap;
+        if (!el->skip()) {
+            const litehtml::position at = el->get_placement();
+            // Nothing is drawn for most spaces, and one without a width
+            // would stand where the next word does.
+            if (at.width > 0) {
+                places[QPoint(at.x, at.y)].append(int(m_leaves.size()));
+            }
+        }
+        const Leaf::Kind kind = el->is_space() ? Leaf::Space : Leaf::Text;
+        m_leaves.append({kind, el->is_white_space() ? QStringLiteral(" ") : QString::fromUtf8(raw.c_str()), preformatted});
+        return;
+    }
+    const bool block = display != litehtml::display_inline;
+    if (block) {
+        m_leaves.append(Leaf{Leaf::Block, {}});
+    }
+    const int count = int(el->get_children_count());
+    for (int i = 0; i < count; ++i) {
+        collectLeaves(el->get_child(i), places);
+    }
+    if (block) {
+        m_leaves.append(Leaf{Leaf::Block, {}});
+    }
+}
+
+HtmlView::Between HtmlView::between(const Run &before, const Run &after) const
+{
+    Between gap;
+    if (before.leaf < 0 || after.leaf <= before.leaf) {
+        return gap;
+    }
+    for (int i = before.leaf + 1; i < after.leaf; ++i) {
+        const Leaf &leaf = m_leaves.at(i);
+        if (leaf.kind == Leaf::Block || leaf.drawn) {
+            return {};
+        }
+        if (leaf.kind == Leaf::Break) {
+            if (!gap.ended) {
+                gap.text.clear();
+            }
+            gap.ended = true;
+            gap.text += QLatin1Char('\n');
+        } else if (leaf.kind == Leaf::Space && (leaf.preformatted || (gap.text.isEmpty() && !gap.ended))) {
+            gap.text += leaf.text;
+        }
+    }
+    gap.known = true;
+    return gap;
 }
 
 qreal HtmlView::xOf(const Run &run, int offset) const
@@ -1168,7 +1263,10 @@ QString HtmlView::selectedText()
         const Run &run = m_runs.at(i);
         const int start = i == from.run ? from.offset : 0;
         const int end = i == to.run ? to.offset : int(run.text.size());
-        if (previous) {
+        const Between gap = previous ? between(*previous, run) : Between{};
+        if (gap.known) {
+            text += gap.text;
+        } else if (previous) {
             const bool sameLine = run.rect.top() < previous->rect.bottom() && run.rect.bottom() > previous->rect.top();
             if (!sameLine) {
                 // A gap bigger than a line is a new paragraph.
@@ -1179,7 +1277,9 @@ QString HtmlView::selectedText()
                 text += QLatin1Char(' ');
             }
         }
-        text += run.text.mid(start, end - start);
+        // A tab is drawn as four spaces.
+        const bool tab = run.leaf >= 0 && end > start && m_leaves.at(run.leaf).text == QLatin1String("\t");
+        text += tab ? QStringLiteral("\t") : run.text.mid(start, end - start);
         previous = &run;
     }
     return text;
@@ -1254,6 +1354,18 @@ void HtmlView::delete_font(litehtml::uint_ptr hFont)
 QFont HtmlView::fontFor(litehtml::uint_ptr handle) const
 {
     return m_fonts.value(handle, QFont(QStringLiteral("Albert Sans")));
+}
+
+void HtmlView::split_text(const char *text, const std::function<void(const litehtml::tchar_t *)> &onWord,
+                          const std::function<void(const litehtml::tchar_t *)> &onSpace)
+{
+    static const QByteArray mark = QString(MailMarkup::breakMark).toUtf8();
+    QByteArray rest(text);
+    for (qsizetype at = rest.indexOf(mark); at >= 0; at = rest.indexOf(mark)) {
+        litehtml::document_container::split_text(rest.left(at).constData(), onWord, onSpace);
+        rest.remove(0, at + mark.size());
+    }
+    litehtml::document_container::split_text(rest.constData(), onWord, onSpace);
 }
 
 int HtmlView::text_width(const litehtml::tchar_t *text, litehtml::uint_ptr hFont)

@@ -60,6 +60,10 @@ for part in "$@"; do
     servers) run servers ;;
     hover) run hover ;;
     folders) run folders ;;
+    preformatted)
+        printf 'From: Ann <ann@good.test>\r\nTo: me@good.test\r\nSubject: A command\r\nDate: Tue, 22 Dec 2026 12:00:00 +0000\r\nMessage-ID: <command@good.test>\r\nContent-Type: text/html; charset=utf-8\r\n\r\n<p>Try this.</p><pre><code>gdbus call --session --dest org.freedesktop.Notifications --object-path /org/freedesktop/Notifications --method org.freedesktop.Notifications.CloseNotification 42\r\n</code></pre><p>Then tell me.</p>\r\n' | save
+        run preformatted
+        ;;
     readingpane) run readingpane ;;
     smallpages) run smallpages ;;
     settingshover) run settingshover ;;

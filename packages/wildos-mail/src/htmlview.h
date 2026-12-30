@@ -5,6 +5,7 @@
 #include <QFont>
 #include <QHash>
 #include <QImage>
+#include <QPoint>
 #include <QPointer>
 #include <QQuickPaintedItem>
 #include <QStack>
@@ -14,6 +15,7 @@
 
 #include <litehtml/litehtml.h>
 
+#include <functional>
 #include <memory>
 
 #include "messageview.h"
@@ -177,6 +179,9 @@ public:
     Q_INVOKABLE void clearSelection();
 
     void paint(QPainter *painter) override;
+    // The margins beside the message are its own too, so choosing text can
+    // start there, at the nearest line, as in a browser.
+    bool contains(const QPointF &point) const override;
 
     // Asks which printer, then prints the message on white paper in dark
     // ink whatever the window's colours: who it is from and to, when it was
@@ -220,6 +225,8 @@ private:
     litehtml::uint_ptr create_font(const litehtml::tchar_t *faceName, int size, int weight, litehtml::font_style italic, unsigned int decoration,
                                    litehtml::font_metrics *fm) override;
     void delete_font(litehtml::uint_ptr hFont) override;
+    void split_text(const char *text, const std::function<void(const litehtml::tchar_t *)> &onWord,
+                    const std::function<void(const litehtml::tchar_t *)> &onSpace) override;
     int text_width(const litehtml::tchar_t *text, litehtml::uint_ptr hFont) override;
     void draw_text(litehtml::uint_ptr hdc, const litehtml::tchar_t *text, litehtml::uint_ptr hFont, litehtml::web_color color, const litehtml::position &pos) override;
     int pt_to_px(int pt) const override;
@@ -281,8 +288,28 @@ private:
         QString text;
         QRectF rect;
         QFont font;
+        // Its place in m_leaves, or -1.
+        int leaf = -1;
+    };
+    // The message's words, spaces and line ends in the order it is written.
+    // Runs only say where a word was drawn, which can't tell a line the
+    // sender ended from one that ran out of room.
+    struct Leaf {
+        enum Kind { Text, Space, Break, Block } kind;
+        QString text;
+        bool preformatted = false;
+        bool drawn = false;
+    };
+    // What the message has between two runs. Unknown when they are in
+    // different blocks or were not drawn in the order they are written.
+    struct Between {
+        bool known = false;
+        bool ended = false;
+        QString text;
     };
     void collectRuns();
+    void collectLeaves(const litehtml::element::ptr &el, QHash<QPoint, QList<int>> &places);
+    Between between(const Run &before, const Run &after) const;
     Caret caretAt(QPointF docPoint);
     qreal xOf(const Run &run, int offset) const;
     void setSelection(const Caret &anchor, const Caret &focus);
@@ -341,6 +368,7 @@ private:
     QString m_pressedLink;
     QColor m_selectionColor = QColor(143, 180, 255, 90);
     QList<Run> m_runs;
+    QList<Leaf> m_leaves;
     QList<Run> *m_collecting = nullptr;
     bool m_runsStale = true;
     Caret m_anchor;

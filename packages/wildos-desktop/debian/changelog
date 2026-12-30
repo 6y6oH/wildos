@@ -1,3 +1,9 @@
+wildos-desktop (0.1.90) trixie; urgency=medium
+
+  * The equation editor stays out of Start (#773).
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 30 Dec 2026 09:30:00 +0000
+
 wildos-desktop (0.1.89) trixie; urgency=medium
 
   * An app that joins Wild OS also reaches PCs that already have it, a couple

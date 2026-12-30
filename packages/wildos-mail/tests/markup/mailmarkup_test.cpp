@@ -47,6 +47,31 @@ private Q_SLOTS:
         QVERIFY(MailMarkup::trackerTag(QStringLiteral("<img>"), QStringLiteral("https://a.example/open?x=1")));
         QCOMPARE(MailMarkup::address(QStringLiteral("https://a/o?x=1&amp;y=2")), QStringLiteral("https://a/o?x=1&y=2"));
     }
+
+    void longWords()
+    {
+        const QString mark(MailMarkup::breakMark);
+        const auto marked = [](const QString &html) {
+            return MailMarkup::breakLongWords(html);
+        };
+        const QString path = QStringLiteral("/org/freedesktop/Notifications/Close");
+        // Only words in preformatted text, and only long ones.
+        for (const QString &same : {QStringLiteral("<p>%1</p>").arg(path), QStringLiteral("<pre>a short line</pre>"),
+                                    QStringLiteral("<pre><a href=\"https://example.org%1\">x</a></pre>").arg(path), QStringLiteral("<pre>%1").arg(path)}) {
+            QCOMPARE(marked(same), same);
+        }
+        const QString broken = marked(QStringLiteral("<PRE class=\"a\"><b>%1</b></PRE><p>%1</p>").arg(path));
+        QVERIFY(broken.contains(QStringLiteral("/org/") + mark + QStringLiteral("freedesktop/") + mark));
+        QCOMPARE(broken.count(mark), 3);
+        QVERIFY(broken.endsWith(QStringLiteral("<p>%1</p>").arg(path)));
+        // Never inside an entity or a letter of two halves.
+        const QString entities = marked(QStringLiteral("<pre>%1</pre>").arg(QStringLiteral("&amp;").repeated(40)));
+        QVERIFY(entities.contains(mark));
+        QCOMPARE(entities.count(QStringLiteral("&amp;")), 40);
+        const QString faces = marked(QStringLiteral("<pre>%1</pre>").arg(QString::fromUcs4(U"\U0001F600").repeated(40)));
+        QVERIFY(faces.contains(mark));
+        QCOMPARE(faces.toUcs4().count(0x1F600), 40);
+    }
 };
 
 QTEST_GUILESS_MAIN(MailMarkupTest)
