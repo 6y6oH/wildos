@@ -694,6 +694,11 @@ def apt_install(packages):
         fail(reason)
 
 
+def installed(package):
+    p = run(["dpkg-query", "-W", "-f", "${db:Status-Status}", package])
+    return p is not None and p.returncode == 0 and p.stdout.strip() == "installed"
+
+
 def systemctl(*args):
     p = run(["systemctl"] + list(args))
     return p is not None and p.returncode == 0
@@ -709,7 +714,9 @@ def set_service(name, on, where="services"):
         return
     svc = SERVICES[name]
     if on:
-        if not os.path.exists(svc["binary"]):
+        # Samba can be there without wsdd2, put in by hand or by another app,
+        # and then wsdd2's service has nothing to start (#813).
+        if not os.path.exists(svc["binary"]) or not all(map(installed, svc["packages"])):
             apt_install(svc["packages"])
             if not os.path.exists(svc["binary"]):
                 fail("It was installed but its server is missing. Nothing was changed.")
