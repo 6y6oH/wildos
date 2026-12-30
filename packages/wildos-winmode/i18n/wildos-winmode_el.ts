@@ -112,12 +112,16 @@
             <translation>Μνήμη</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Windows mode only borrows it while you use it</source>
-            <translation>Απαιτούνται 8 GB ή περισσότερα. Η λειτουργία Windows τη δανείζεται μόνο όσο τη χρησιμοποιείτε</translation>
+            <source>6 GB or more needed. Windows mode only borrows it while you use it</source>
+            <translation>Απαιτούνται 6 GB ή περισσότερα. Η λειτουργία Windows τη δανείζεται μόνο όσο τη χρησιμοποιείτε</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Fit more memory to use Windows mode</source>
-            <translation>Απαιτούνται 8 GB ή περισσότερα. Προσθέστε περισσότερη μνήμη για να χρησιμοποιήσετε τη λειτουργία Windows</translation>
+            <source>6 GB or more needed. With less than 8 GB, Windows mode will be slow</source>
+            <translation>Απαιτούνται 6 GB ή περισσότερα. Με λιγότερα από 8 GB, η λειτουργία Windows θα είναι αργή</translation>
+        </message>
+<message>
+            <source>6 GB or more needed. Fit more memory to use Windows mode</source>
+            <translation>Απαιτούνται 6 GB ή περισσότερα. Προσθέστε περισσότερη μνήμη για να χρησιμοποιήσετε τη λειτουργία Windows</translation>
         </message>
         <message>
             <source>Space</source>

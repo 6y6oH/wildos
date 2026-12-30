@@ -112,12 +112,16 @@
             <translation>Hukommelse</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Windows mode only borrows it while you use it</source>
-            <translation>8 GB eller mere kræves. Windows-tilstand låner den kun, mens du bruger den</translation>
+            <source>6 GB or more needed. Windows mode only borrows it while you use it</source>
+            <translation>6 GB eller mere kræves. Windows-tilstand låner den kun, mens du bruger den</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Fit more memory to use Windows mode</source>
-            <translation>8 GB eller mere kræves. Installér mere hukommelse for at bruge Windows-tilstand</translation>
+            <source>6 GB or more needed. With less than 8 GB, Windows mode will be slow</source>
+            <translation>6 GB eller mere kræves. Med mindre end 8 GB bliver Windows-tilstand langsom</translation>
+        </message>
+<message>
+            <source>6 GB or more needed. Fit more memory to use Windows mode</source>
+            <translation>6 GB eller mere kræves. Installér mere hukommelse for at bruge Windows-tilstand</translation>
         </message>
         <message>
             <source>Space</source>

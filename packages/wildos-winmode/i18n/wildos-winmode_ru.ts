@@ -112,12 +112,16 @@
             <translation>Память</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Windows mode only borrows it while you use it</source>
-            <translation>Нужно 8 ГБ или более. Режим Windows занимает её, только пока вы им пользуетесь</translation>
+            <source>6 GB or more needed. Windows mode only borrows it while you use it</source>
+            <translation>Нужно 6 ГБ или более. Режим Windows занимает её, только пока вы им пользуетесь</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Fit more memory to use Windows mode</source>
-            <translation>Нужно 8 ГБ или более. Установите больше памяти, чтобы использовать режим Windows</translation>
+            <source>6 GB or more needed. With less than 8 GB, Windows mode will be slow</source>
+            <translation>Нужно 6 ГБ или более. Если памяти меньше 8 ГБ, режим Windows будет работать медленно</translation>
+        </message>
+<message>
+            <source>6 GB or more needed. Fit more memory to use Windows mode</source>
+            <translation>Нужно 6 ГБ или более. Установите больше памяти, чтобы использовать режим Windows</translation>
         </message>
         <message>
             <source>Space</source>

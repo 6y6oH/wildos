@@ -112,12 +112,16 @@
             <translation>Bộ nhớ</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Windows mode only borrows it while you use it</source>
-            <translation>Cần 8 GB trở lên. Chế độ Windows chỉ mượn khi bạn dùng</translation>
+            <source>6 GB or more needed. Windows mode only borrows it while you use it</source>
+            <translation>Cần 6 GB trở lên. Chế độ Windows chỉ mượn khi bạn dùng</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Fit more memory to use Windows mode</source>
-            <translation>Cần 8 GB trở lên. Hãy lắp thêm bộ nhớ để dùng chế độ Windows</translation>
+            <source>6 GB or more needed. With less than 8 GB, Windows mode will be slow</source>
+            <translation>Cần 6 GB trở lên. Với ít hơn 8 GB, chế độ Windows sẽ chậm</translation>
+        </message>
+<message>
+            <source>6 GB or more needed. Fit more memory to use Windows mode</source>
+            <translation>Cần 6 GB trở lên. Hãy lắp thêm bộ nhớ để dùng chế độ Windows</translation>
         </message>
         <message>
             <source>Space</source>

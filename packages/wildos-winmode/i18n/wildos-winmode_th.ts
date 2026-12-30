@@ -112,12 +112,16 @@
             <translation>หน่วยความจำ</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Windows mode only borrows it while you use it</source>
-            <translation>ต้องใช้ 8 GB ขึ้นไป โหมด Windows ยืมไปใช้เฉพาะตอนที่คุณใช้</translation>
+            <source>6 GB or more needed. Windows mode only borrows it while you use it</source>
+            <translation>ต้องใช้ 6 GB ขึ้นไป โหมด Windows ยืมไปใช้เฉพาะตอนที่คุณใช้</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Fit more memory to use Windows mode</source>
-            <translation>ต้องใช้ 8 GB ขึ้นไป เพิ่มหน่วยความจำเพื่อใช้โหมด Windows</translation>
+            <source>6 GB or more needed. With less than 8 GB, Windows mode will be slow</source>
+            <translation>ต้องใช้ 6 GB ขึ้นไป หากมีน้อยกว่า 8 GB โหมด Windows จะทำงานช้า</translation>
+        </message>
+<message>
+            <source>6 GB or more needed. Fit more memory to use Windows mode</source>
+            <translation>ต้องใช้ 6 GB ขึ้นไป เพิ่มหน่วยความจำเพื่อใช้โหมด Windows</translation>
         </message>
         <message>
             <source>Space</source>

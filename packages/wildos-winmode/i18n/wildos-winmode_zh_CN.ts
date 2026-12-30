@@ -112,12 +112,16 @@
             <translation>内存</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Windows mode only borrows it while you use it</source>
-            <translation>需要 8 GB 或更多。Windows 模式只在你使用时借用它</translation>
+            <source>6 GB or more needed. Windows mode only borrows it while you use it</source>
+            <translation>需要 6 GB 或更多。Windows 模式只在你使用时借用它</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Fit more memory to use Windows mode</source>
-            <translation>需要 8 GB 或更多。请增加内存以使用 Windows 模式</translation>
+            <source>6 GB or more needed. With less than 8 GB, Windows mode will be slow</source>
+            <translation>需要 6 GB 或更多。少于 8 GB 时，Windows 模式会很慢</translation>
+        </message>
+<message>
+            <source>6 GB or more needed. Fit more memory to use Windows mode</source>
+            <translation>需要 6 GB 或更多。请增加内存以使用 Windows 模式</translation>
         </message>
         <message>
             <source>Space</source>

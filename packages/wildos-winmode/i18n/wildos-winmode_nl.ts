@@ -112,12 +112,16 @@
             <translation>Geheugen</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Windows mode only borrows it while you use it</source>
-            <translation>8 GB of meer vereist. Windows-modus leent het alleen terwijl je het gebruikt</translation>
+            <source>6 GB or more needed. Windows mode only borrows it while you use it</source>
+            <translation>6 GB of meer vereist. Windows-modus leent het alleen terwijl je het gebruikt</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Fit more memory to use Windows mode</source>
-            <translation>8 GB of meer vereist. Plaats meer geheugen om Windows-modus te gebruiken</translation>
+            <source>6 GB or more needed. With less than 8 GB, Windows mode will be slow</source>
+            <translation>6 GB of meer vereist. Met minder dan 8 GB is Windows-modus traag</translation>
+        </message>
+<message>
+            <source>6 GB or more needed. Fit more memory to use Windows mode</source>
+            <translation>6 GB of meer vereist. Plaats meer geheugen om Windows-modus te gebruiken</translation>
         </message>
         <message>
             <source>Space</source>

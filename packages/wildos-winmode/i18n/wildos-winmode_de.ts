@@ -112,12 +112,16 @@
             <translation>Arbeitsspeicher</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Windows mode only borrows it while you use it</source>
-            <translation>Mindestens 8 GB erforderlich. Der Windows-Modus leiht sich den Speicher nur, solange Sie ihn verwenden</translation>
+            <source>6 GB or more needed. Windows mode only borrows it while you use it</source>
+            <translation>Mindestens 6 GB erforderlich. Der Windows-Modus leiht sich den Speicher nur, solange Sie ihn verwenden</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Fit more memory to use Windows mode</source>
-            <translation>Mindestens 8 GB erforderlich. Bauen Sie mehr Arbeitsspeicher ein, um den Windows-Modus zu verwenden</translation>
+            <source>6 GB or more needed. With less than 8 GB, Windows mode will be slow</source>
+            <translation>Mindestens 6 GB erforderlich. Mit weniger als 8 GB ist der Windows-Modus langsam</translation>
+        </message>
+<message>
+            <source>6 GB or more needed. Fit more memory to use Windows mode</source>
+            <translation>Mindestens 6 GB erforderlich. Bauen Sie mehr Arbeitsspeicher ein, um den Windows-Modus zu verwenden</translation>
         </message>
         <message>
             <source>Space</source>

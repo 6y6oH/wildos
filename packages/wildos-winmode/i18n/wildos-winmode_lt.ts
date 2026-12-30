@@ -112,12 +112,16 @@
             <translation>Atmintis</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Windows mode only borrows it while you use it</source>
-            <translation>Reikia 8 GB ar daugiau. „Windows“ režimas ją skolinasi tik kol naudojate</translation>
+            <source>6 GB or more needed. Windows mode only borrows it while you use it</source>
+            <translation>Reikia 6 GB ar daugiau. „Windows“ režimas ją skolinasi tik kol naudojate</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Fit more memory to use Windows mode</source>
-            <translation>Reikia 8 GB ar daugiau. Įdėkite daugiau atminties, kad galėtumėte naudoti „Windows“ režimą</translation>
+            <source>6 GB or more needed. With less than 8 GB, Windows mode will be slow</source>
+            <translation>Reikia 6 GB ar daugiau. Turint mažiau nei 8 GB, „Windows“ režimas veiks lėtai</translation>
+        </message>
+<message>
+            <source>6 GB or more needed. Fit more memory to use Windows mode</source>
+            <translation>Reikia 6 GB ar daugiau. Įdėkite daugiau atminties, kad galėtumėte naudoti „Windows“ režimą</translation>
         </message>
         <message>
             <source>Space</source>

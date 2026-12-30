@@ -32,6 +32,9 @@ Virtualisation virtualisation();
 int processorCores();
 // Windows mode runs 64-bit Windows 11, which wants 4 cores at least.
 constexpr int neededCores = 4;
+// The memory the kernel sees on a PC with 6 GB fitted, whose firmware and
+// graphics can keep over 1 GB of it. Windows takes 4 GB, Wild OS the rest.
+constexpr double neededMemoryGb = 4.8;
 
 qint64 memoryBytes();
 // What the PC was sold with, "16 GB", from the slightly smaller total the

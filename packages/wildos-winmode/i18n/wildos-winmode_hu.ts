@@ -112,12 +112,16 @@
             <translation>Memória</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Windows mode only borrows it while you use it</source>
-            <translation>Legalább 8 GB szükséges. A Windows-mód csak használat közben kölcsönzi</translation>
+            <source>6 GB or more needed. Windows mode only borrows it while you use it</source>
+            <translation>Legalább 6 GB szükséges. A Windows-mód csak használat közben kölcsönzi</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Fit more memory to use Windows mode</source>
-            <translation>Legalább 8 GB szükséges. Építsen be több memóriát a Windows-mód használatához</translation>
+            <source>6 GB or more needed. With less than 8 GB, Windows mode will be slow</source>
+            <translation>Legalább 6 GB szükséges. 8 GB-nál kevesebb memóriával a Windows-mód lassú lesz</translation>
+        </message>
+<message>
+            <source>6 GB or more needed. Fit more memory to use Windows mode</source>
+            <translation>Legalább 6 GB szükséges. Építsen be több memóriát a Windows-mód használatához</translation>
         </message>
         <message>
             <source>Space</source>

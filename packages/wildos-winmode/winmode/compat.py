@@ -34,6 +34,8 @@ import xml.etree.ElementTree as ET
 
 DB_DIR = os.environ.get("WILDOS_COMPAT_DIR", "/usr/share/wildos/compat")
 ENGINES = ("windows-mode", "native", "unsupported")
+# As setup's neededMemoryGb: what the kernel sees on a PC with 6 GB fitted.
+NEEDED_MEMORY = 4.8 * 1024 ** 3
 
 # The roots Windows trusts for signing programs, from wildos-ui.
 SIGNING_ROOTS = "/usr/share/wildos-ui/signing-roots.pem"
@@ -245,7 +247,7 @@ def decide(info, entry, host):
     # PCs where it was set up and running.
     if host.get("edition") == "home":
         windows = "home"
-    elif host.get("memory", 0) and host["memory"] < 7.5 * 1024 ** 3:
+    elif host.get("memory", 0) and host["memory"] < NEEDED_MEMORY:
         windows = "cannot"
     elif not host.get("installed") or host.get("state") not in ("ready", "", "unknown"):
         # A state that couldn't be read (Windows mode busy on a slow PC)
@@ -261,5 +263,5 @@ def decide(info, entry, host):
     else:
         out["action"] = windows
     if windows == "cannot" and not out.get("reason"):
-        out["reason"] = "Windows mode needs at least 8 GB of memory, and this PC has less."
+        out["reason"] = "Windows mode needs at least 6 GB of memory, and this PC has less."
     return out

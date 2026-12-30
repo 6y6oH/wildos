@@ -112,12 +112,16 @@
             <translation>मेमोरी</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Windows mode only borrows it while you use it</source>
-            <translation>8 GB या अधिक चाहिए। Windows मोड इसे केवल तब उधार लेता है जब आप इसका उपयोग करते हैं</translation>
+            <source>6 GB or more needed. Windows mode only borrows it while you use it</source>
+            <translation>6 GB या अधिक चाहिए। Windows मोड इसे केवल तब उधार लेता है जब आप इसका उपयोग करते हैं</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Fit more memory to use Windows mode</source>
-            <translation>8 GB या अधिक चाहिए। Windows मोड उपयोग करने के लिए और मेमोरी लगाएँ</translation>
+            <source>6 GB or more needed. With less than 8 GB, Windows mode will be slow</source>
+            <translation>6 GB या अधिक चाहिए। 8 GB से कम होने पर Windows मोड धीमा रहेगा</translation>
+        </message>
+<message>
+            <source>6 GB or more needed. Fit more memory to use Windows mode</source>
+            <translation>6 GB या अधिक चाहिए। Windows मोड उपयोग करने के लिए और मेमोरी लगाएँ</translation>
         </message>
         <message>
             <source>Space</source>

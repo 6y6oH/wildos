@@ -112,12 +112,16 @@
             <translation>Memory</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Windows mode only borrows it while you use it</source>
-            <translation>Kailangan ng 8 GB o higit pa. Hinihiram lang ito ng Windows mode habang ginagamit mo</translation>
+            <source>6 GB or more needed. Windows mode only borrows it while you use it</source>
+            <translation>Kailangan ng 6 GB o higit pa. Hinihiram lang ito ng Windows mode habang ginagamit mo</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Fit more memory to use Windows mode</source>
-            <translation>Kailangan ng 8 GB o higit pa. Maglagay ng mas maraming memory para magamit ang Windows mode</translation>
+            <source>6 GB or more needed. With less than 8 GB, Windows mode will be slow</source>
+            <translation>Kailangan ng 6 GB o higit pa. Kapag mas mababa sa 8 GB, magiging mabagal ang Windows mode</translation>
+        </message>
+<message>
+            <source>6 GB or more needed. Fit more memory to use Windows mode</source>
+            <translation>Kailangan ng 6 GB o higit pa. Maglagay ng mas maraming memory para magamit ang Windows mode</translation>
         </message>
         <message>
             <source>Space</source>

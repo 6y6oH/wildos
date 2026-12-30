@@ -112,12 +112,16 @@
             <translation>Memori</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Windows mode only borrows it while you use it</source>
-            <translation>Memerlukan 8 GB atau lebih. Mode Windows hanya meminjamnya saat Anda menggunakannya</translation>
+            <source>6 GB or more needed. Windows mode only borrows it while you use it</source>
+            <translation>Memerlukan 6 GB atau lebih. Mode Windows hanya meminjamnya saat Anda menggunakannya</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Fit more memory to use Windows mode</source>
-            <translation>Memerlukan 8 GB atau lebih. Pasang lebih banyak memori untuk menggunakan Mode Windows</translation>
+            <source>6 GB or more needed. With less than 8 GB, Windows mode will be slow</source>
+            <translation>Memerlukan 6 GB atau lebih. Dengan kurang dari 8 GB, Mode Windows akan lambat</translation>
+        </message>
+<message>
+            <source>6 GB or more needed. Fit more memory to use Windows mode</source>
+            <translation>Memerlukan 6 GB atau lebih. Pasang lebih banyak memori untuk menggunakan Mode Windows</translation>
         </message>
         <message>
             <source>Space</source>

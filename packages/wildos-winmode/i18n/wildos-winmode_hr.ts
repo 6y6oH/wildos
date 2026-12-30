@@ -112,12 +112,16 @@
             <translation>Memorija</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Windows mode only borrows it while you use it</source>
-            <translation>Potrebno je 8 GB ili više. Windows način rada posuđuje je samo dok ga koristite</translation>
+            <source>6 GB or more needed. Windows mode only borrows it while you use it</source>
+            <translation>Potrebno je 6 GB ili više. Windows način rada posuđuje je samo dok ga koristite</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Fit more memory to use Windows mode</source>
-            <translation>Potrebno je 8 GB ili više. Ugradite više memorije da biste koristili Windows način rada</translation>
+            <source>6 GB or more needed. With less than 8 GB, Windows mode will be slow</source>
+            <translation>Potrebno je 6 GB ili više. S manje od 8 GB Windows način rada bit će spor</translation>
+        </message>
+<message>
+            <source>6 GB or more needed. Fit more memory to use Windows mode</source>
+            <translation>Potrebno je 6 GB ili više. Ugradite više memorije da biste koristili Windows način rada</translation>
         </message>
         <message>
             <source>Space</source>

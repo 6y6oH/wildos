@@ -112,12 +112,16 @@
             <translation>Pamäť</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Windows mode only borrows it while you use it</source>
-            <translation>Vyžaduje sa 8 GB alebo viac. Režim Windows si ju iba požičiava, kým ho používate</translation>
+            <source>6 GB or more needed. Windows mode only borrows it while you use it</source>
+            <translation>Vyžaduje sa 6 GB alebo viac. Režim Windows si ju iba požičiava, kým ho používate</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Fit more memory to use Windows mode</source>
-            <translation>Vyžaduje sa 8 GB alebo viac. Na používanie režimu Windows pridajte pamäť</translation>
+            <source>6 GB or more needed. With less than 8 GB, Windows mode will be slow</source>
+            <translation>Vyžaduje sa 6 GB alebo viac. S menej ako 8 GB bude režim Windows pomalý</translation>
+        </message>
+<message>
+            <source>6 GB or more needed. Fit more memory to use Windows mode</source>
+            <translation>Vyžaduje sa 6 GB alebo viac. Na používanie režimu Windows pridajte pamäť</translation>
         </message>
         <message>
             <source>Space</source>

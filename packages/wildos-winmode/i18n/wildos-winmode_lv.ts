@@ -112,12 +112,16 @@
             <translation>Atmiņa</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Windows mode only borrows it while you use it</source>
-            <translation>Nepieciešami 8 GB vai vairāk. Windows režīms to tikai aizņemas, kamēr to izmantojat</translation>
+            <source>6 GB or more needed. Windows mode only borrows it while you use it</source>
+            <translation>Nepieciešami 6 GB vai vairāk. Windows režīms to tikai aizņemas, kamēr to izmantojat</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Fit more memory to use Windows mode</source>
-            <translation>Nepieciešami 8 GB vai vairāk. Uzstādiet vairāk atmiņas, lai izmantotu Windows režīmu</translation>
+            <source>6 GB or more needed. With less than 8 GB, Windows mode will be slow</source>
+            <translation>Nepieciešami 6 GB vai vairāk. Ja ir mazāk par 8 GB, Windows režīms darbosies lēni</translation>
+        </message>
+<message>
+            <source>6 GB or more needed. Fit more memory to use Windows mode</source>
+            <translation>Nepieciešami 6 GB vai vairāk. Uzstādiet vairāk atmiņas, lai izmantotu Windows režīmu</translation>
         </message>
         <message>
             <source>Space</source>

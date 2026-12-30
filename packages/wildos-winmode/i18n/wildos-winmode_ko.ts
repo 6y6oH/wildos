@@ -112,12 +112,16 @@
             <translation>메모리</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Windows mode only borrows it while you use it</source>
-            <translation>8GB 이상이 필요합니다. Windows 모드는 사용하는 동안에만 메모리를 빌려 씁니다</translation>
+            <source>6 GB or more needed. Windows mode only borrows it while you use it</source>
+            <translation>6GB 이상이 필요합니다. Windows 모드는 사용하는 동안에만 메모리를 빌려 씁니다</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Fit more memory to use Windows mode</source>
-            <translation>8GB 이상이 필요합니다. Windows 모드를 사용하려면 메모리를 늘리세요</translation>
+            <source>6 GB or more needed. With less than 8 GB, Windows mode will be slow</source>
+            <translation>6GB 이상이 필요합니다. 8GB보다 적으면 Windows 모드가 느립니다</translation>
+        </message>
+<message>
+            <source>6 GB or more needed. Fit more memory to use Windows mode</source>
+            <translation>6GB 이상이 필요합니다. Windows 모드를 사용하려면 메모리를 늘리세요</translation>
         </message>
         <message>
             <source>Space</source>

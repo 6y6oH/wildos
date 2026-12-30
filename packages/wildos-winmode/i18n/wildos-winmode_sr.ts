@@ -112,12 +112,16 @@
             <translation>Меморија</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Windows mode only borrows it while you use it</source>
-            <translation>Потребно је 8 GB или више. Windows режим је само позајмљује док га користите</translation>
+            <source>6 GB or more needed. Windows mode only borrows it while you use it</source>
+            <translation>Потребно је 6 GB или више. Windows режим је само позајмљује док га користите</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Fit more memory to use Windows mode</source>
-            <translation>Потребно је 8 GB или више. Уградите још меморије да бисте користили Windows режим</translation>
+            <source>6 GB or more needed. With less than 8 GB, Windows mode will be slow</source>
+            <translation>Потребно је 6 GB или више. Са мање од 8 GB Windows режим ће бити спор</translation>
+        </message>
+<message>
+            <source>6 GB or more needed. Fit more memory to use Windows mode</source>
+            <translation>Потребно је 6 GB или више. Уградите још меморије да бисте користили Windows режим</translation>
         </message>
         <message>
             <source>Space</source>

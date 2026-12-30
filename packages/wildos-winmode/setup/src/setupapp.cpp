@@ -317,7 +317,7 @@ void SetupApp::recheck()
     m_memory = PcCheck::memoryBytes();
     m_memoryLabel = PcCheck::memoryLabel(m_memory);
     const double gb = double(m_memory) / (1024.0 * 1024 * 1024);
-    m_memoryState = gb >= 7.2 ? QStringLiteral("ok") : gb >= 5.4 ? QStringLiteral("low") : QStringLiteral("short");
+    m_memoryState = gb >= 7.2 ? QStringLiteral("ok") : gb >= PcCheck::neededMemoryGb ? QStringLiteral("low") : QStringLiteral("short");
     QDBusInterface login(QStringLiteral("org.freedesktop.login1"), QStringLiteral("/org/freedesktop/login1"), QStringLiteral("org.freedesktop.login1.Manager"),
                          QDBusConnection::systemBus());
     const QDBusReply<QString> can = login.call(QStringLiteral("CanRebootToFirmwareSetup"));
@@ -495,7 +495,7 @@ bool SetupApp::coresOk() const
 // past something else.
 bool SetupApp::canAcceptSlow() const
 {
-    return !checking() && m_cores >= 2 && (!coresOk() || m_nested) && m_virt == QLatin1String("ok") && m_memoryState == QLatin1String("ok") && spaceOk()
+    return !checking() && m_cores >= 2 && (!coresOk() || m_nested) && m_virt == QLatin1String("ok") && m_memoryState != QLatin1String("short") && spaceOk()
         && m_internet != QLatin1String("offline");
 }
 
@@ -512,7 +512,7 @@ bool SetupApp::requirementsMet() const
     if (m_slowAccepted && canAcceptSlow()) {
         return true;
     }
-    return !checking() && m_virt == QLatin1String("ok") && coresOk() && !m_nested && m_memoryState == QLatin1String("ok") && spaceOk()
+    return !checking() && m_virt == QLatin1String("ok") && coresOk() && !m_nested && m_memoryState != QLatin1String("short") && spaceOk()
         && m_internet != QLatin1String("offline");
 }
 

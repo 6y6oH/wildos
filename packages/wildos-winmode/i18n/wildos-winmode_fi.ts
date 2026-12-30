@@ -112,12 +112,16 @@
             <translation>Muisti</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Windows mode only borrows it while you use it</source>
-            <translation>Tarvitaan vähintään 8 Gt. Windows-tila lainaa sitä vain käyttäessäsi sitä</translation>
+            <source>6 GB or more needed. Windows mode only borrows it while you use it</source>
+            <translation>Tarvitaan vähintään 6 Gt. Windows-tila lainaa sitä vain käyttäessäsi sitä</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Fit more memory to use Windows mode</source>
-            <translation>Tarvitaan vähintään 8 Gt. Lisää muistia käyttääksesi Windows-tilaa</translation>
+            <source>6 GB or more needed. With less than 8 GB, Windows mode will be slow</source>
+            <translation>Tarvitaan vähintään 6 Gt. Jos muistia on alle 8 Gt, Windows-tila on hidas</translation>
+        </message>
+<message>
+            <source>6 GB or more needed. Fit more memory to use Windows mode</source>
+            <translation>Tarvitaan vähintään 6 Gt. Lisää muistia käyttääksesi Windows-tilaa</translation>
         </message>
         <message>
             <source>Space</source>

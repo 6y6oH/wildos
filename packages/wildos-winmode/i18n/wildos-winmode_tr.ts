@@ -112,12 +112,16 @@
             <translation>Bellek</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Windows mode only borrows it while you use it</source>
-            <translation>8 GB veya daha fazlası gerekir. Windows modu bunu yalnızca kullandığınız sürece ödünç alır</translation>
+            <source>6 GB or more needed. Windows mode only borrows it while you use it</source>
+            <translation>6 GB veya daha fazlası gerekir. Windows modu bunu yalnızca kullandığınız sürece ödünç alır</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Fit more memory to use Windows mode</source>
-            <translation>8 GB veya daha fazlası gerekir. Windows modunu kullanmak için daha fazla bellek takın</translation>
+            <source>6 GB or more needed. With less than 8 GB, Windows mode will be slow</source>
+            <translation>6 GB veya daha fazlası gerekir. 8 GB'den az bellekle Windows modu yavaş olur</translation>
+        </message>
+<message>
+            <source>6 GB or more needed. Fit more memory to use Windows mode</source>
+            <translation>6 GB veya daha fazlası gerekir. Windows modunu kullanmak için daha fazla bellek takın</translation>
         </message>
         <message>
             <source>Space</source>

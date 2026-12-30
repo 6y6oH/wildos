@@ -111,8 +111,9 @@ ColumnLayout {
             Check {
                 title: qsTr("Memory")
                 state: Setup.memoryLabel.length === 0 ? "checking" : Setup.memoryState === "ok" ? "ok" : "warning"
-                detail: Setup.memoryState === "ok" ? qsTr("8 GB or more needed. Windows mode only borrows it while you use it")
-                    : qsTr("8 GB or more needed. Fit more memory to use Windows mode")
+                detail: Setup.memoryState === "ok" ? qsTr("6 GB or more needed. Windows mode only borrows it while you use it")
+                    : Setup.memoryState === "low" ? qsTr("6 GB or more needed. With less than 8 GB, Windows mode will be slow")
+                    : qsTr("6 GB or more needed. Fit more memory to use Windows mode")
                 value: Setup.memoryLabel
             }
 

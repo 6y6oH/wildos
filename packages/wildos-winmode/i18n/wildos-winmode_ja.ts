@@ -112,12 +112,16 @@
             <translation>メモリ</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Windows mode only borrows it while you use it</source>
-            <translation>8 GB 以上が必要です。Windows モードは、使用中にのみ借りて使います</translation>
+            <source>6 GB or more needed. Windows mode only borrows it while you use it</source>
+            <translation>6 GB 以上が必要です。Windows モードは、使用中にのみ借りて使います</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Fit more memory to use Windows mode</source>
-            <translation>8 GB 以上が必要です。Windows モードを使うには、メモリを増設してください</translation>
+            <source>6 GB or more needed. With less than 8 GB, Windows mode will be slow</source>
+            <translation>6 GB 以上が必要です。8 GB 未満の場合、Windows モードの動作は遅くなります</translation>
+        </message>
+<message>
+            <source>6 GB or more needed. Fit more memory to use Windows mode</source>
+            <translation>6 GB 以上が必要です。Windows モードを使うには、メモリを増設してください</translation>
         </message>
         <message>
             <source>Space</source>

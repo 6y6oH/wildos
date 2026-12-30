@@ -108,12 +108,16 @@
             <translation>Mémoire</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Windows mode only borrows it while you use it</source>
-            <translation>8 Go ou plus requis. Le mode Windows ne l'emprunte que pendant que vous l'utilisez</translation>
+            <source>6 GB or more needed. Windows mode only borrows it while you use it</source>
+            <translation>6 Go ou plus requis. Le mode Windows ne l'emprunte que pendant que vous l'utilisez</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Fit more memory to use Windows mode</source>
-            <translation>8 Go ou plus requis. Ajoutez de la mémoire pour utiliser le mode Windows</translation>
+            <source>6 GB or more needed. With less than 8 GB, Windows mode will be slow</source>
+            <translation>6 Go ou plus requis. Avec moins de 8 Go, le mode Windows sera lent</translation>
+        </message>
+<message>
+            <source>6 GB or more needed. Fit more memory to use Windows mode</source>
+            <translation>6 Go ou plus requis. Ajoutez de la mémoire pour utiliser le mode Windows</translation>
         </message>
         <message>
             <source>Space</source>

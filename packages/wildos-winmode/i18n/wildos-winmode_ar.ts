@@ -112,12 +112,16 @@
             <translation>الذاكرة</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Windows mode only borrows it while you use it</source>
-            <translation>مطلوب 8 GB أو أكثر. يستعير وضع Windows هذه الذاكرة فقط أثناء استخدامك له</translation>
+            <source>6 GB or more needed. Windows mode only borrows it while you use it</source>
+            <translation>مطلوب 6 GB أو أكثر. يستعير وضع Windows هذه الذاكرة فقط أثناء استخدامك له</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Fit more memory to use Windows mode</source>
-            <translation>مطلوب 8 GB أو أكثر. ركّب ذاكرة أكبر لاستخدام وضع Windows</translation>
+            <source>6 GB or more needed. With less than 8 GB, Windows mode will be slow</source>
+            <translation>مطلوب 6 GB أو أكثر. مع أقل من 8 GB سيكون وضع Windows بطيئًا</translation>
+        </message>
+<message>
+            <source>6 GB or more needed. Fit more memory to use Windows mode</source>
+            <translation>مطلوب 6 GB أو أكثر. ركّب ذاكرة أكبر لاستخدام وضع Windows</translation>
         </message>
         <message>
             <source>Space</source>

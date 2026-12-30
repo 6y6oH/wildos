@@ -112,12 +112,16 @@
             <translation>মেমরি</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Windows mode only borrows it while you use it</source>
-            <translation>8 GB বা তার বেশি লাগবে। Windows মোড এটি শুধু ব্যবহারের সময় ধার নেয়</translation>
+            <source>6 GB or more needed. Windows mode only borrows it while you use it</source>
+            <translation>6 GB বা তার বেশি লাগবে। Windows মোড এটি শুধু ব্যবহারের সময় ধার নেয়</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Fit more memory to use Windows mode</source>
-            <translation>8 GB বা তার বেশি লাগবে। Windows মোড ব্যবহার করতে আরও মেমরি লাগান</translation>
+            <source>6 GB or more needed. With less than 8 GB, Windows mode will be slow</source>
+            <translation>6 GB বা তার বেশি লাগবে। 8 GB-এর কম হলে Windows মোড ধীর হবে</translation>
+        </message>
+<message>
+            <source>6 GB or more needed. Fit more memory to use Windows mode</source>
+            <translation>6 GB বা তার বেশি লাগবে। Windows মোড ব্যবহার করতে আরও মেমরি লাগান</translation>
         </message>
         <message>
             <source>Space</source>

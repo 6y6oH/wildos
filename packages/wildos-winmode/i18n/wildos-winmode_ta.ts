@@ -112,12 +112,16 @@
             <translation>நினைவகம்</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Windows mode only borrows it while you use it</source>
-            <translation>8 GB அல்லது அதற்கு மேல் தேவை. Windows பயன்முறை நீங்கள் பயன்படுத்தும்போது மட்டுமே அதை இரவல் வாங்குகிறது</translation>
+            <source>6 GB or more needed. Windows mode only borrows it while you use it</source>
+            <translation>6 GB அல்லது அதற்கு மேல் தேவை. Windows பயன்முறை நீங்கள் பயன்படுத்தும்போது மட்டுமே அதை இரவல் வாங்குகிறது</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Fit more memory to use Windows mode</source>
-            <translation>8 GB அல்லது அதற்கு மேல் தேவை. Windows பயன்முறையைப் பயன்படுத்த கூடுதல் நினைவகத்தைப் பொருத்தவும்</translation>
+            <source>6 GB or more needed. With less than 8 GB, Windows mode will be slow</source>
+            <translation>6 GB அல்லது அதற்கு மேல் தேவை. 8 GB-க்கும் குறைவாக இருந்தால் Windows பயன்முறை மெதுவாக இருக்கும்</translation>
+        </message>
+<message>
+            <source>6 GB or more needed. Fit more memory to use Windows mode</source>
+            <translation>6 GB அல்லது அதற்கு மேல் தேவை. Windows பயன்முறையைப் பயன்படுத்த கூடுதல் நினைவகத்தைப் பொருத்தவும்</translation>
         </message>
         <message>
             <source>Space</source>

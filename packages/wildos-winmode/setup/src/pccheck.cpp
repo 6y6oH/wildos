@@ -107,7 +107,7 @@ QString memoryLabel(qint64 bytes)
     static const int sizes[] = {2, 3, 4, 6, 8, 12, 16, 20, 24, 32, 48, 64, 96, 128, 192, 256};
     int fitted = 0;
     for (int size : sizes) {
-        if (gib >= size * 0.9) {
+        if (gib >= (size == 6 ? neededMemoryGb : size * 0.9)) {
             fitted = size;
         }
     }

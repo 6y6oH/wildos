@@ -112,12 +112,16 @@
             <translation>Mälu</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Windows mode only borrows it while you use it</source>
-            <translation>Vaja on vähemalt 8 GB. Windowsi režiim laenab selle ainult kasutamise ajaks</translation>
+            <source>6 GB or more needed. Windows mode only borrows it while you use it</source>
+            <translation>Vaja on vähemalt 6 GB. Windowsi režiim laenab selle ainult kasutamise ajaks</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Fit more memory to use Windows mode</source>
-            <translation>Vaja on vähemalt 8 GB. Windowsi režiimi kasutamiseks lisa rohkem mälu</translation>
+            <source>6 GB or more needed. With less than 8 GB, Windows mode will be slow</source>
+            <translation>Vaja on vähemalt 6 GB. Vähem kui 8 GB korral on Windowsi režiim aeglane</translation>
+        </message>
+<message>
+            <source>6 GB or more needed. Fit more memory to use Windows mode</source>
+            <translation>Vaja on vähemalt 6 GB. Windowsi režiimi kasutamiseks lisa rohkem mälu</translation>
         </message>
         <message>
             <source>Space</source>

@@ -112,12 +112,16 @@
             <translation>Memorie</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Windows mode only borrows it while you use it</source>
-            <translation>Necesită 8 GB sau mai mult. Modul Windows îi împrumută doar cât îl folosiți</translation>
+            <source>6 GB or more needed. Windows mode only borrows it while you use it</source>
+            <translation>Necesită 6 GB sau mai mult. Modul Windows îi împrumută doar cât îl folosiți</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Fit more memory to use Windows mode</source>
-            <translation>Necesită 8 GB sau mai mult. Montați mai multă memorie pentru a folosi modul Windows</translation>
+            <source>6 GB or more needed. With less than 8 GB, Windows mode will be slow</source>
+            <translation>Necesită 6 GB sau mai mult. Cu mai puțin de 8 GB, modul Windows va fi lent</translation>
+        </message>
+<message>
+            <source>6 GB or more needed. Fit more memory to use Windows mode</source>
+            <translation>Necesită 6 GB sau mai mult. Montați mai multă memorie pentru a folosi modul Windows</translation>
         </message>
         <message>
             <source>Space</source>

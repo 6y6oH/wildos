@@ -112,12 +112,16 @@
             <translation>Pomnilnik</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Windows mode only borrows it while you use it</source>
-            <translation>Potrebnih je 8 GB ali več. Način Windows si ga izposodi samo, ko ga uporabljate</translation>
+            <source>6 GB or more needed. Windows mode only borrows it while you use it</source>
+            <translation>Potrebnih je 6 GB ali več. Način Windows si ga izposodi samo, ko ga uporabljate</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Fit more memory to use Windows mode</source>
-            <translation>Potrebnih je 8 GB ali več. Za uporabo načina Windows vgradite več pomnilnika</translation>
+            <source>6 GB or more needed. With less than 8 GB, Windows mode will be slow</source>
+            <translation>Potrebnih je 6 GB ali več. Z manj kot 8 GB bo način Windows počasen</translation>
+        </message>
+<message>
+            <source>6 GB or more needed. Fit more memory to use Windows mode</source>
+            <translation>Potrebnih je 6 GB ali več. Za uporabo načina Windows vgradite več pomnilnika</translation>
         </message>
         <message>
             <source>Space</source>

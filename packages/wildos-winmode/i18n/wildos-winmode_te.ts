@@ -112,12 +112,16 @@
             <translation>మెమరీ</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Windows mode only borrows it while you use it</source>
-            <translation>8 GB లేదా అంతకంటే ఎక్కువ అవసరం. మీరు ఉపయోగిస్తున్నప్పుడు మాత్రమే Windows మోడ్ దాన్ని అరువు తీసుకుంటుంది</translation>
+            <source>6 GB or more needed. Windows mode only borrows it while you use it</source>
+            <translation>6 GB లేదా అంతకంటే ఎక్కువ అవసరం. మీరు ఉపయోగిస్తున్నప్పుడు మాత్రమే Windows మోడ్ దాన్ని అరువు తీసుకుంటుంది</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Fit more memory to use Windows mode</source>
-            <translation>8 GB లేదా అంతకంటే ఎక్కువ అవసరం. Windows మోడ్‌ను ఉపయోగించడానికి మరింత మెమరీని అమర్చండి</translation>
+            <source>6 GB or more needed. With less than 8 GB, Windows mode will be slow</source>
+            <translation>6 GB లేదా అంతకంటే ఎక్కువ అవసరం. 8 GB కంటే తక్కువ ఉంటే Windows మోడ్ నెమ్మదిగా ఉంటుంది</translation>
+        </message>
+<message>
+            <source>6 GB or more needed. Fit more memory to use Windows mode</source>
+            <translation>6 GB లేదా అంతకంటే ఎక్కువ అవసరం. Windows మోడ్‌ను ఉపయోగించడానికి మరింత మెమరీని అమర్చండి</translation>
         </message>
         <message>
             <source>Space</source>

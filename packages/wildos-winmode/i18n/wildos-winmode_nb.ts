@@ -112,12 +112,16 @@
             <translation>Minne</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Windows mode only borrows it while you use it</source>
-            <translation>8 GB eller mer kreves. Windows-modus låner det bare mens du bruker det</translation>
+            <source>6 GB or more needed. Windows mode only borrows it while you use it</source>
+            <translation>6 GB eller mer kreves. Windows-modus låner det bare mens du bruker det</translation>
         </message>
         <message>
-            <source>8 GB or more needed. Fit more memory to use Windows mode</source>
-            <translation>8 GB eller mer kreves. Sett inn mer minne for å bruke Windows-modus</translation>
+            <source>6 GB or more needed. With less than 8 GB, Windows mode will be slow</source>
+            <translation>6 GB eller mer kreves. Med mindre enn 8 GB blir Windows-modus treg</translation>
+        </message>
+<message>
+            <source>6 GB or more needed. Fit more memory to use Windows mode</source>
+            <translation>6 GB eller mer kreves. Sett inn mer minne for å bruke Windows-modus</translation>
         </message>
         <message>
             <source>Space</source>
