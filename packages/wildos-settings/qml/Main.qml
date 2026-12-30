@@ -86,6 +86,21 @@ UI.AppWindow {
 
     // A step in the title: that page, by the same steps that led to it.
     function openStep(index) {
+        // This page or a step inside it, such as a drive in Storage: the
+        // steps after it are taken back one by one.
+        const keep = index - trail.length + 1;
+        if (keep >= 0) {
+            const page = pageLoader.item;
+            let left = page && page.subTitles ? page.subTitles.length : 0;
+            while (left > keep && page.back && page.back()) {
+                const now = page.subTitles.length;
+                if (now >= left) {
+                    break;
+                }
+                left = now;
+            }
+            return;
+        }
         openPage(trail[index], false, trail.slice(0, index + 1));
     }
 
@@ -800,7 +815,7 @@ UI.AppWindow {
                         width: crumbText.implicitWidth
                         height: header.height
                         padding: 0
-                        enabled: !crumb.last && crumb.modelData.id.length > 0
+                        enabled: !crumb.last
                         hoverEnabled: true
                         focusPolicy: enabled ? Qt.StrongFocus : Qt.NoFocus
                         Accessible.role: crumb.last ? Accessible.Heading : Accessible.Link
