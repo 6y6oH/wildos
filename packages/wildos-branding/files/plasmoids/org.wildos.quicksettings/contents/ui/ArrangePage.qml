@@ -14,6 +14,8 @@ FocusScope {
     required property var quick
     readonly property var arrange: quick.arrange
 
+    readonly property real neededHeight: rows.implicitHeight
+
     signal back()
 
     function focusFirst(): void {
@@ -21,6 +23,7 @@ FocusScope {
     }
 
     ColumnLayout {
+        id: rows
         anchors.fill: parent
         spacing: 8
 

@@ -1,3 +1,12 @@
+wildos-branding (0.1.367) trixie; urgency=medium
+
+  * Play works again in Quick Settings, the lock screen, the media pop-up
+    and the top bar for players that say they cannot be paused while paused
+    (#826).
+  * Quick Settings' arrange page is as tall as it needs (#822).
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 30 Dec 2026 22:55:20 +0000
+
 wildos-branding (0.1.366) trixie; urgency=medium
 
   * Quick settings has a Privacy mode tile while someone uses this PC from

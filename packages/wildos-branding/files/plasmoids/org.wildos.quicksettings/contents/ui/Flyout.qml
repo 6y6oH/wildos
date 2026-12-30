@@ -41,7 +41,8 @@ FocusScope {
     readonly property real edgeBottom: frame.margins.bottom
 
     readonly property real innerWidth: Metrics.flyoutWidth - 2 * (Metrics.glassBorder + Metrics.pad)
-    readonly property real pageHeight: 344
+    // The arrange page is taller than the others and sets its own (#822).
+    readonly property real pageHeight: Math.max(344, pageLoader.item?.neededHeight ?? 0)
     readonly property bool hasVolume: audio !== null && audio.available
     readonly property bool hasBrightness: power !== null && power.brightnessAvailable
     // The room between the taskbar and the far edge of the screen, 14 px off
@@ -1000,6 +1001,8 @@ FocusScope {
     Component {
         id: arrangePage
         Item {
+            readonly property real neededHeight: inner.item?.neededHeight ?? 0
+
             function focusFirst(): void {
                 if (inner.item) {
                     inner.item.focusFirst();
