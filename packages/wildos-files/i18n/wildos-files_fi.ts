@@ -172,6 +172,26 @@
             <source>Some files are still uploading, so they stay on this PC until they're done.</source>
             <translation>Osa tiedostoista latautuu vielä pilveen, joten ne pysyvät tässä tietokoneessa, kunnes lataus on valmis.</translation>
         </message>
+        <message>
+            <source>You’re signed in to %1</source>
+            <translation>Olet kirjautunut palveluun %1</translation>
+        </message>
+        <message>
+            <source>Go back to Files, where your drive is being added. You can close this tab.</source>
+            <translation>Palaa Tiedostot-sovellukseen, jossa asemaasi lisätään. Voit sulkea tämän välilehden.</translation>
+        </message>
+        <message>
+            <source>You’re not signed in to %1</source>
+            <translation>Et ole kirjautunut palveluun %1</translation>
+        </message>
+        <message>
+            <source>Files wasn’t given access to your %1. Close this tab, then try again from Files.</source>
+            <translation>Tiedostot ei saanut käyttöoikeutta palveluusi %1. Sulje tämä välilehti ja yritä uudelleen Tiedostot-sovelluksesta.</translation>
+        </message>
+        <message>
+            <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
+            <translation>Tämä kirjautumissivu on vanhentunut. Sulje tämä välilehti ja yritä uudelleen Tiedostot-sovelluksesta.</translation>
+        </message>
     </context>
     <context>
         <name>CommandBar</name>

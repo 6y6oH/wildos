@@ -172,6 +172,26 @@
             <source>Some files are still uploading, so they stay on this PC until they're done.</source>
             <translation>Alguns ficheiros ainda estão a ser carregados, por isso ficam neste PC até terminarem.</translation>
         </message>
+        <message>
+            <source>You’re signed in to %1</source>
+            <translation>Tem sessão iniciada no %1</translation>
+        </message>
+        <message>
+            <source>Go back to Files, where your drive is being added. You can close this tab.</source>
+            <translation>Volte a Ficheiros, onde a sua unidade está a ser adicionada. Pode fechar este separador.</translation>
+        </message>
+        <message>
+            <source>You’re not signed in to %1</source>
+            <translation>Não tem sessão iniciada no %1</translation>
+        </message>
+        <message>
+            <source>Files wasn’t given access to your %1. Close this tab, then try again from Files.</source>
+            <translation>Não foi dado a Ficheiros acesso ao seu %1. Feche este separador e tente novamente a partir de Ficheiros.</translation>
+        </message>
+        <message>
+            <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
+            <translation>Esta página de início de sessão expirou. Feche este separador e tente novamente a partir de Ficheiros.</translation>
+        </message>
     </context>
     <context>
         <name>CommandBar</name>

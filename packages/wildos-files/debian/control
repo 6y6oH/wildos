@@ -62,7 +62,7 @@ Depends:
  qt6-image-formats-plugins,
  qt6-svg-plugins,
  qpdf,
- rclone,
+ rclone (>= 1.62),
  udisks2,
  wildos-ui (>= 0.1.109),
 Recommends:

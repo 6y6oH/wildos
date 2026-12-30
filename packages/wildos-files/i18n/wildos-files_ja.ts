@@ -172,6 +172,26 @@
             <source>Some files are still uploading, so they stay on this PC until they're done.</source>
             <translation>一部のファイルはまだアップロード中のため、完了するまでこの PC に残ります。</translation>
         </message>
+        <message>
+            <source>You’re signed in to %1</source>
+            <translation>%1 にサインインしました</translation>
+        </message>
+        <message>
+            <source>Go back to Files, where your drive is being added. You can close this tab.</source>
+            <translation>ファイルに戻ってください。ドライブを追加しています。このタブは閉じてかまいません。</translation>
+        </message>
+        <message>
+            <source>You’re not signed in to %1</source>
+            <translation>%1 にサインインしていません</translation>
+        </message>
+        <message>
+            <source>Files wasn’t given access to your %1. Close this tab, then try again from Files.</source>
+            <translation>ファイルに %1 へのアクセスが許可されませんでした。このタブを閉じて、ファイルからもう一度お試しください。</translation>
+        </message>
+        <message>
+            <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
+            <translation>このサインインページは有効期限が切れています。このタブを閉じて、ファイルからもう一度お試しください。</translation>
+        </message>
     </context>
     <context>
         <name>CommandBar</name>

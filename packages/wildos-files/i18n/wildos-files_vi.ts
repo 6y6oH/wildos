@@ -172,6 +172,26 @@
             <source>Some files are still uploading, so they stay on this PC until they're done.</source>
             <translation>Một số tệp vẫn đang tải lên nên sẽ được giữ trên PC này cho đến khi tải lên xong.</translation>
         </message>
+        <message>
+            <source>You’re signed in to %1</source>
+            <translation>Bạn đã đăng nhập vào %1</translation>
+        </message>
+        <message>
+            <source>Go back to Files, where your drive is being added. You can close this tab.</source>
+            <translation>Hãy quay lại ứng dụng Tệp, nơi ổ đĩa của bạn đang được thêm. Bạn có thể đóng thẻ này.</translation>
+        </message>
+        <message>
+            <source>You’re not signed in to %1</source>
+            <translation>Bạn chưa đăng nhập vào %1</translation>
+        </message>
+        <message>
+            <source>Files wasn’t given access to your %1. Close this tab, then try again from Files.</source>
+            <translation>Ứng dụng Tệp chưa được cấp quyền truy cập %1 của bạn. Hãy đóng thẻ này, sau đó thử lại từ ứng dụng Tệp.</translation>
+        </message>
+        <message>
+            <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
+            <translation>Trang đăng nhập này đã hết hạn. Hãy đóng thẻ này, sau đó thử lại từ ứng dụng Tệp.</translation>
+        </message>
     </context>
     <context>
         <name>CommandBar</name>

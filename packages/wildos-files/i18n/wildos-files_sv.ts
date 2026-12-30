@@ -172,6 +172,26 @@
             <source>Some files are still uploading, so they stay on this PC until they're done.</source>
             <translation>Vissa filer laddas fortfarande upp, så de finns kvar på den här datorn tills de är klara.</translation>
         </message>
+        <message>
+            <source>You’re signed in to %1</source>
+            <translation>Du är inloggad på %1</translation>
+        </message>
+        <message>
+            <source>Go back to Files, where your drive is being added. You can close this tab.</source>
+            <translation>Gå tillbaka till Filer, där enheten läggs till. Du kan stänga den här fliken.</translation>
+        </message>
+        <message>
+            <source>You’re not signed in to %1</source>
+            <translation>Du är inte inloggad på %1</translation>
+        </message>
+        <message>
+            <source>Files wasn’t given access to your %1. Close this tab, then try again from Files.</source>
+            <translation>Filer fick inte åtkomst till %1. Stäng den här fliken och försök igen från Filer.</translation>
+        </message>
+        <message>
+            <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
+            <translation>Den här inloggningssidan har gått ut. Stäng den här fliken och försök igen från Filer.</translation>
+        </message>
     </context>
     <context>
         <name>CommandBar</name>

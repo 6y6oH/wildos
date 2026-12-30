@@ -172,6 +172,26 @@
             <source>Some files are still uploading, so they stay on this PC until they're done.</source>
             <translation>Неке датотеке се још отпремају, па остају на овом рачунару док се то не заврши.</translation>
         </message>
+        <message>
+            <source>You’re signed in to %1</source>
+            <translation>Пријављени сте на %1</translation>
+        </message>
+        <message>
+            <source>Go back to Files, where your drive is being added. You can close this tab.</source>
+            <translation>Вратите се у Датотеке, где се ваш диск управо додаје. Можете да затворите ову картицу.</translation>
+        </message>
+        <message>
+            <source>You’re not signed in to %1</source>
+            <translation>Нисте пријављени на %1</translation>
+        </message>
+        <message>
+            <source>Files wasn’t given access to your %1. Close this tab, then try again from Files.</source>
+            <translation>Датотекама није дозвољен приступ вашем %1. Затворите ову картицу, па покушајте поново из Датотека.</translation>
+        </message>
+        <message>
+            <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
+            <translation>Ова страница за пријављивање је истекла. Затворите ову картицу, па покушајте поново из Датотека.</translation>
+        </message>
     </context>
     <context>
         <name>CommandBar</name>

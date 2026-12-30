@@ -172,6 +172,26 @@
             <source>Some files are still uploading, so they stay on this PC until they're done.</source>
             <translation>కొన్ని ఫైల్‌లు ఇంకా అప్‌లోడ్ అవుతున్నాయి, కాబట్టి అవి పూర్తయ్యే వరకు ఈ PCలోనే ఉంటాయి.</translation>
         </message>
+        <message>
+            <source>You’re signed in to %1</source>
+            <translation>మీరు %1లో సైన్ ఇన్ చేశారు</translation>
+        </message>
+        <message>
+            <source>Go back to Files, where your drive is being added. You can close this tab.</source>
+            <translation>ఫైళ్లు యాప్‌కు తిరిగి వెళ్లండి, అక్కడ మీ డ్రైవ్ జోడించబడుతోంది. మీరు ఈ ట్యాబ్‌ను మూసివేయవచ్చు.</translation>
+        </message>
+        <message>
+            <source>You’re not signed in to %1</source>
+            <translation>మీరు %1లో సైన్ ఇన్ చేయలేదు</translation>
+        </message>
+        <message>
+            <source>Files wasn’t given access to your %1. Close this tab, then try again from Files.</source>
+            <translation>ఫైళ్లు యాప్‌కు మీ %1 యాక్సెస్ ఇవ్వబడలేదు. ఈ ట్యాబ్‌ను మూసివేసి, ఫైళ్లు యాప్ నుండి మళ్లీ ప్రయత్నించండి.</translation>
+        </message>
+        <message>
+            <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
+            <translation>ఈ సైన్-ఇన్ పేజీ గడువు ముగిసింది. ఈ ట్యాబ్‌ను మూసివేసి, ఫైళ్లు యాప్ నుండి మళ్లీ ప్రయత్నించండి.</translation>
+        </message>
     </context>
     <context>
         <name>CommandBar</name>

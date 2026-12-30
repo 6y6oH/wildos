@@ -172,6 +172,26 @@
             <source>Some files are still uploading, so they stay on this PC until they're done.</source>
             <translation>কিছু ফাইল এখনও আপলোড হচ্ছে, তাই শেষ না হওয়া পর্যন্ত সেগুলো এই PC-তে থাকবে।</translation>
         </message>
+        <message>
+            <source>You’re signed in to %1</source>
+            <translation>আপনি %1-এ সাইন ইন করেছেন</translation>
+        </message>
+        <message>
+            <source>Go back to Files, where your drive is being added. You can close this tab.</source>
+            <translation>ফাইল অ্যাপে ফিরে যান, সেখানে আপনার ড্রাইভ যোগ করা হচ্ছে। আপনি এই ট্যাবটি বন্ধ করতে পারেন।</translation>
+        </message>
+        <message>
+            <source>You’re not signed in to %1</source>
+            <translation>আপনি %1-এ সাইন ইন করেননি</translation>
+        </message>
+        <message>
+            <source>Files wasn’t given access to your %1. Close this tab, then try again from Files.</source>
+            <translation>ফাইল অ্যাপকে আপনার %1 অ্যাক্সেস করার অনুমতি দেওয়া হয়নি। এই ট্যাবটি বন্ধ করুন, তারপর ফাইল অ্যাপ থেকে আবার চেষ্টা করুন।</translation>
+        </message>
+        <message>
+            <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
+            <translation>এই সাইন-ইন পৃষ্ঠার মেয়াদ শেষ হয়েছে। এই ট্যাবটি বন্ধ করুন, তারপর ফাইল অ্যাপ থেকে আবার চেষ্টা করুন।</translation>
+        </message>
     </context>
     <context>
         <name>CommandBar</name>

@@ -172,6 +172,26 @@
             <source>Some files are still uploading, so they stay on this PC until they're done.</source>
             <translation>Sesetengah fail masih dimuat naik, jadi ia kekal pada PC ini sehingga selesai.</translation>
         </message>
+        <message>
+            <source>You’re signed in to %1</source>
+            <translation>Anda sudah didaftar masuk ke %1</translation>
+        </message>
+        <message>
+            <source>Go back to Files, where your drive is being added. You can close this tab.</source>
+            <translation>Kembali ke Fail, tempat pemacu anda sedang ditambah. Anda boleh menutup tab ini.</translation>
+        </message>
+        <message>
+            <source>You’re not signed in to %1</source>
+            <translation>Anda tidak didaftar masuk ke %1</translation>
+        </message>
+        <message>
+            <source>Files wasn’t given access to your %1. Close this tab, then try again from Files.</source>
+            <translation>Fail tidak diberi akses kepada %1 anda. Tutup tab ini, kemudian cuba lagi dari Fail.</translation>
+        </message>
+        <message>
+            <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
+            <translation>Halaman daftar masuk ini telah tamat tempoh. Tutup tab ini, kemudian cuba lagi dari Fail.</translation>
+        </message>
     </context>
     <context>
         <name>CommandBar</name>

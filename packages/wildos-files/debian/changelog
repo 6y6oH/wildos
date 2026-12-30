@@ -1,3 +1,11 @@
+wildos-files (0.1.107) trixie; urgency=medium
+
+  * The page the browser ends on after signing in to OneDrive, Google Drive or
+    Dropbox says whether it worked and what to do next.
+  * Signing in to Google Drive works with newer versions of rclone.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 30 Dec 2026 22:40:00 +0000
+
 wildos-files (0.1.106) trixie; urgency=medium
 
   * New logos for OneDrive, Google Drive and Dropbox, and none in the

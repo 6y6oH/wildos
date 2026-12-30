@@ -172,6 +172,26 @@
             <source>Some files are still uploading, so they stay on this PC until they're done.</source>
             <translation>Certains fichiers sont encore en cours de chargement. Ils restent donc sur ce PC jusqu'à la fin du chargement.</translation>
         </message>
+        <message>
+            <source>You’re signed in to %1</source>
+            <translation>Vous êtes connecté à %1</translation>
+        </message>
+        <message>
+            <source>Go back to Files, where your drive is being added. You can close this tab.</source>
+            <translation>Retournez dans Fichiers, où votre lecteur est en cours d'ajout. Vous pouvez fermer cet onglet.</translation>
+        </message>
+        <message>
+            <source>You’re not signed in to %1</source>
+            <translation>Vous n'êtes pas connecté à %1</translation>
+        </message>
+        <message>
+            <source>Files wasn’t given access to your %1. Close this tab, then try again from Files.</source>
+            <translation>Fichiers n'a pas été autorisé à accéder à votre %1. Fermez cet onglet, puis réessayez depuis Fichiers.</translation>
+        </message>
+        <message>
+            <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
+            <translation>Cette page de connexion a expiré. Fermez cet onglet, puis réessayez depuis Fichiers.</translation>
+        </message>
     </context>
     <context>
         <name>CommandBar</name>

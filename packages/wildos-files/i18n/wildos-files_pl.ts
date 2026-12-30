@@ -172,6 +172,26 @@
             <source>Some files are still uploading, so they stay on this PC until they're done.</source>
             <translation>Niektóre pliki są nadal przekazywane, więc zostaną na tym komputerze, dopóki się to nie zakończy.</translation>
         </message>
+        <message>
+            <source>You’re signed in to %1</source>
+            <translation>Zalogowano do %1</translation>
+        </message>
+        <message>
+            <source>Go back to Files, where your drive is being added. You can close this tab.</source>
+            <translation>Wróć do aplikacji Pliki, w której trwa dodawanie dysku. Możesz zamknąć tę kartę.</translation>
+        </message>
+        <message>
+            <source>You’re not signed in to %1</source>
+            <translation>Nie zalogowano do %1</translation>
+        </message>
+        <message>
+            <source>Files wasn’t given access to your %1. Close this tab, then try again from Files.</source>
+            <translation>Aplikacja Pliki nie otrzymała dostępu do Twojego konta %1. Zamknij tę kartę i spróbuj ponownie w aplikacji Pliki.</translation>
+        </message>
+        <message>
+            <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
+            <translation>Ta strona logowania wygasła. Zamknij tę kartę i spróbuj ponownie w aplikacji Pliki.</translation>
+        </message>
     </context>
     <context>
         <name>CommandBar</name>

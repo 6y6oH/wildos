@@ -172,6 +172,26 @@
             <source>Some files are still uploading, so they stay on this PC until they're done.</source>
             <translation>لا يزال تحميل بعض الملفات جاريًا، لذلك ستبقى على هذا الكمبيوتر إلى أن يكتمل.</translation>
         </message>
+        <message>
+            <source>You’re signed in to %1</source>
+            <translation>تم تسجيل دخولك إلى %1</translation>
+        </message>
+        <message>
+            <source>Go back to Files, where your drive is being added. You can close this tab.</source>
+            <translation>ارجع إلى الملفات، حيث تتم إضافة محرك الأقراص. يمكنك إغلاق علامة التبويب هذه.</translation>
+        </message>
+        <message>
+            <source>You’re not signed in to %1</source>
+            <translation>لم يتم تسجيل دخولك إلى %1</translation>
+        </message>
+        <message>
+            <source>Files wasn’t given access to your %1. Close this tab, then try again from Files.</source>
+            <translation>لم يُسمح للملفات بالوصول إلى %1 الخاص بك. أغلق علامة التبويب هذه، ثم حاول مرة أخرى من الملفات.</translation>
+        </message>
+        <message>
+            <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
+            <translation>انتهت صلاحية صفحة تسجيل الدخول هذه. أغلق علامة التبويب هذه، ثم حاول مرة أخرى من الملفات.</translation>
+        </message>
     </context>
     <context>
         <name>CommandBar</name>

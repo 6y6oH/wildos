@@ -172,6 +172,26 @@
             <source>Some files are still uploading, so they stay on this PC until they're done.</source>
             <translation>कुछ फ़ाइलें अभी भी अपलोड हो रही हैं, इसलिए वे पूरी होने तक इस PC पर रहेंगी।</translation>
         </message>
+        <message>
+            <source>You’re signed in to %1</source>
+            <translation>आप %1 में साइन इन हैं</translation>
+        </message>
+        <message>
+            <source>Go back to Files, where your drive is being added. You can close this tab.</source>
+            <translation>फ़ाइलें ऐप पर वापस जाएँ, जहाँ आपकी ड्राइव जोड़ी जा रही है। आप यह टैब बंद कर सकते हैं।</translation>
+        </message>
+        <message>
+            <source>You’re not signed in to %1</source>
+            <translation>आप %1 में साइन इन नहीं हैं</translation>
+        </message>
+        <message>
+            <source>Files wasn’t given access to your %1. Close this tab, then try again from Files.</source>
+            <translation>फ़ाइलें ऐप को आपके %1 का एक्सेस नहीं दिया गया। यह टैब बंद करें, फिर फ़ाइलें ऐप से दोबारा प्रयास करें।</translation>
+        </message>
+        <message>
+            <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
+            <translation>इस साइन-इन पेज की समय सीमा समाप्त हो गई है। यह टैब बंद करें, फिर फ़ाइलें ऐप से दोबारा प्रयास करें।</translation>
+        </message>
     </context>
     <context>
         <name>CommandBar</name>

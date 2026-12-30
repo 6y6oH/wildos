@@ -172,6 +172,26 @@
             <source>Some files are still uploading, so they stay on this PC until they're done.</source>
             <translation>일부 파일은 아직 업로드 중이므로 완료될 때까지 이 PC에 남아 있습니다.</translation>
         </message>
+        <message>
+            <source>You’re signed in to %1</source>
+            <translation>%1에 로그인되었습니다</translation>
+        </message>
+        <message>
+            <source>Go back to Files, where your drive is being added. You can close this tab.</source>
+            <translation>파일 앱으로 돌아가세요. 드라이브를 추가하고 있습니다. 이 탭은 닫아도 됩니다.</translation>
+        </message>
+        <message>
+            <source>You’re not signed in to %1</source>
+            <translation>%1에 로그인되지 않았습니다</translation>
+        </message>
+        <message>
+            <source>Files wasn’t given access to your %1. Close this tab, then try again from Files.</source>
+            <translation>파일 앱에 %1 액세스 권한이 부여되지 않았습니다. 이 탭을 닫고 파일 앱에서 다시 시도하세요.</translation>
+        </message>
+        <message>
+            <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
+            <translation>이 로그인 페이지는 만료되었습니다. 이 탭을 닫고 파일 앱에서 다시 시도하세요.</translation>
+        </message>
     </context>
     <context>
         <name>CommandBar</name>

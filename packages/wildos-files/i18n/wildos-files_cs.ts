@@ -172,6 +172,26 @@
             <source>Some files are still uploading, so they stay on this PC until they're done.</source>
             <translation>Některé soubory se ještě nahrávají, takže zůstanou na tomto počítači, dokud se nahrávání nedokončí.</translation>
         </message>
+        <message>
+            <source>You’re signed in to %1</source>
+            <translation>Jste přihlášeni k %1</translation>
+        </message>
+        <message>
+            <source>Go back to Files, where your drive is being added. You can close this tab.</source>
+            <translation>Vraťte se do aplikace Soubory, kde se jednotka právě přidává. Tuto kartu můžete zavřít.</translation>
+        </message>
+        <message>
+            <source>You’re not signed in to %1</source>
+            <translation>Nejste přihlášeni k %1</translation>
+        </message>
+        <message>
+            <source>Files wasn’t given access to your %1. Close this tab, then try again from Files.</source>
+            <translation>Aplikace Soubory nedostala přístup k vašemu %1. Zavřete tuto kartu a zkuste to znovu z aplikace Soubory.</translation>
+        </message>
+        <message>
+            <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
+            <translation>Platnost této přihlašovací stránky vypršela. Zavřete tuto kartu a zkuste to znovu z aplikace Soubory.</translation>
+        </message>
     </context>
     <context>
         <name>CommandBar</name>

@@ -172,6 +172,26 @@
             <source>Some files are still uploading, so they stay on this PC until they're done.</source>
             <translation>சில கோப்புகள் இன்னும் பதிவேற்றப்படுகின்றன, எனவே அவை முடியும் வரை இந்த PC இலேயே இருக்கும்.</translation>
         </message>
+        <message>
+            <source>You’re signed in to %1</source>
+            <translation>நீங்கள் %1-இல் உள்நுழைந்துள்ளீர்கள்</translation>
+        </message>
+        <message>
+            <source>Go back to Files, where your drive is being added. You can close this tab.</source>
+            <translation>கோப்புகள் பயன்பாட்டிற்குத் திரும்பவும், அங்கு உங்கள் டிரைவ் சேர்க்கப்படுகிறது. இந்தத் தாவலை மூடலாம்.</translation>
+        </message>
+        <message>
+            <source>You’re not signed in to %1</source>
+            <translation>நீங்கள் %1-இல் உள்நுழையவில்லை</translation>
+        </message>
+        <message>
+            <source>Files wasn’t given access to your %1. Close this tab, then try again from Files.</source>
+            <translation>உங்கள் %1-ஐ அணுக கோப்புகள் பயன்பாட்டிற்கு அனுமதி வழங்கப்படவில்லை. இந்தத் தாவலை மூடி, கோப்புகள் பயன்பாட்டிலிருந்து மீண்டும் முயலவும்.</translation>
+        </message>
+        <message>
+            <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
+            <translation>இந்த உள்நுழைவுப் பக்கம் காலாவதியாகிவிட்டது. இந்தத் தாவலை மூடி, கோப்புகள் பயன்பாட்டிலிருந்து மீண்டும் முயலவும்.</translation>
+        </message>
     </context>
     <context>
         <name>CommandBar</name>

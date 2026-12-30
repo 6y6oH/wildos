@@ -161,6 +161,8 @@ install(FILES data/org.wildos.files.desktop DESTINATION ${CMAKE_INSTALL_DATADIR}
 install(FILES data/org.wildos.Files.service data/org.wildos.files.FileManager1.service DESTINATION ${CMAKE_INSTALL_DATADIR}/dbus-1/services)
 install(FILES data/fm-shim-wildos-files.conf DESTINATION lib/systemd/user/fm-shim.service.d RENAME 50-wildos-files.conf)
 # OneDrive's, Google Drive's and Dropbox's own logos, as they publish them.
+# The page the browser ends on after signing in to one, filled in by the helper.
+install(FILES data/signed-in.html DESTINATION ${CMAKE_INSTALL_DATADIR}/wildos-files)
 install(FILES logos/onedrive.png logos/google-drive.png logos/dropbox.png DESTINATION ${CMAKE_INSTALL_DATADIR}/wildos-files/logos)
 install(FILES data/kcmcddbrc DESTINATION /etc/xdg)
 

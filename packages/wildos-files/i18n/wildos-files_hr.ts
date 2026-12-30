@@ -172,6 +172,26 @@
             <source>Some files are still uploading, so they stay on this PC until they're done.</source>
             <translation>Neke se datoteke još prenose pa ostaju na ovom računalu dok prijenos ne završi.</translation>
         </message>
+        <message>
+            <source>You’re signed in to %1</source>
+            <translation>Prijavljeni ste na %1</translation>
+        </message>
+        <message>
+            <source>Go back to Files, where your drive is being added. You can close this tab.</source>
+            <translation>Vratite se u Datoteke, gdje se vaš pogon upravo dodaje. Možete zatvoriti ovu karticu.</translation>
+        </message>
+        <message>
+            <source>You’re not signed in to %1</source>
+            <translation>Niste prijavljeni na %1</translation>
+        </message>
+        <message>
+            <source>Files wasn’t given access to your %1. Close this tab, then try again from Files.</source>
+            <translation>Datotekama nije dopušten pristup vašem %1. Zatvorite ovu karticu, a zatim pokušajte ponovno iz Datoteka.</translation>
+        </message>
+        <message>
+            <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
+            <translation>Ova stranica za prijavu je istekla. Zatvorite ovu karticu, a zatim pokušajte ponovno iz Datoteka.</translation>
+        </message>
     </context>
     <context>
         <name>CommandBar</name>

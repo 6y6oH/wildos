@@ -172,6 +172,26 @@
             <source>Some files are still uploading, so they stay on this PC until they're done.</source>
             <translation>Sommige bestanden worden nog geüpload, dus die blijven op deze pc tot ze klaar zijn.</translation>
         </message>
+        <message>
+            <source>You’re signed in to %1</source>
+            <translation>Je bent aangemeld bij %1</translation>
+        </message>
+        <message>
+            <source>Go back to Files, where your drive is being added. You can close this tab.</source>
+            <translation>Ga terug naar Bestanden, waar je schijf wordt toegevoegd. Je kunt dit tabblad sluiten.</translation>
+        </message>
+        <message>
+            <source>You’re not signed in to %1</source>
+            <translation>Je bent niet aangemeld bij %1</translation>
+        </message>
+        <message>
+            <source>Files wasn’t given access to your %1. Close this tab, then try again from Files.</source>
+            <translation>Bestanden heeft geen toegang gekregen tot je %1. Sluit dit tabblad en probeer het opnieuw vanuit Bestanden.</translation>
+        </message>
+        <message>
+            <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
+            <translation>Deze aanmeldpagina is verlopen. Sluit dit tabblad en probeer het opnieuw vanuit Bestanden.</translation>
+        </message>
     </context>
     <context>
         <name>CommandBar</name>

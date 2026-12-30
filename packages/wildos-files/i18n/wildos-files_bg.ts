@@ -172,6 +172,26 @@
             <source>Some files are still uploading, so they stay on this PC until they're done.</source>
             <translation>Някои файлове все още се качват, затова остават на този компютър, докато качването не приключи.</translation>
         </message>
+        <message>
+            <source>You’re signed in to %1</source>
+            <translation>Влязохте в %1</translation>
+        </message>
+        <message>
+            <source>Go back to Files, where your drive is being added. You can close this tab.</source>
+            <translation>Върнете се във Файлове, където устройството ви се добавя. Можете да затворите този раздел.</translation>
+        </message>
+        <message>
+            <source>You’re not signed in to %1</source>
+            <translation>Не сте влезли в %1</translation>
+        </message>
+        <message>
+            <source>Files wasn’t given access to your %1. Close this tab, then try again from Files.</source>
+            <translation>Файлове не получи достъп до вашия %1. Затворете този раздел и опитайте отново от Файлове.</translation>
+        </message>
+        <message>
+            <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
+            <translation>Тази страница за влизане вече не е валидна. Затворете този раздел и опитайте отново от Файлове.</translation>
+        </message>
     </context>
     <context>
         <name>CommandBar</name>

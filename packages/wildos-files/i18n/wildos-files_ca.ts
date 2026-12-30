@@ -172,6 +172,26 @@
             <source>Some files are still uploading, so they stay on this PC until they're done.</source>
             <translation>Alguns fitxers encara s'estan carregant, així que es queden en aquest PC fins que acabin.</translation>
         </message>
+        <message>
+            <source>You’re signed in to %1</source>
+            <translation>Has iniciat la sessió a %1</translation>
+        </message>
+        <message>
+            <source>Go back to Files, where your drive is being added. You can close this tab.</source>
+            <translation>Torna a Fitxers, on s'està afegint la unitat. Pots tancar aquesta pestanya.</translation>
+        </message>
+        <message>
+            <source>You’re not signed in to %1</source>
+            <translation>No has iniciat la sessió a %1</translation>
+        </message>
+        <message>
+            <source>Files wasn’t given access to your %1. Close this tab, then try again from Files.</source>
+            <translation>No s'ha donat accés a Fitxers al teu %1. Tanca aquesta pestanya i torna-ho a provar des de Fitxers.</translation>
+        </message>
+        <message>
+            <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
+            <translation>Aquesta pàgina d'inici de sessió ha caducat. Tanca aquesta pestanya i torna-ho a provar des de Fitxers.</translation>
+        </message>
     </context>
     <context>
         <name>CommandBar</name>

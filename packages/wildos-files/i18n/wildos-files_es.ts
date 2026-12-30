@@ -172,6 +172,26 @@
             <source>Some files are still uploading, so they stay on this PC until they're done.</source>
             <translation>Algunos archivos todavía se están cargando, así que se quedan en este PC hasta que terminen.</translation>
         </message>
+        <message>
+            <source>You’re signed in to %1</source>
+            <translation>Has iniciado sesión en %1</translation>
+        </message>
+        <message>
+            <source>Go back to Files, where your drive is being added. You can close this tab.</source>
+            <translation>Vuelve a Archivos, donde se está añadiendo tu unidad. Puedes cerrar esta pestaña.</translation>
+        </message>
+        <message>
+            <source>You’re not signed in to %1</source>
+            <translation>No has iniciado sesión en %1</translation>
+        </message>
+        <message>
+            <source>Files wasn’t given access to your %1. Close this tab, then try again from Files.</source>
+            <translation>No se dio acceso a Archivos a tu %1. Cierra esta pestaña y vuelve a intentarlo desde Archivos.</translation>
+        </message>
+        <message>
+            <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
+            <translation>Esta página de inicio de sesión ha caducado. Cierra esta pestaña y vuelve a intentarlo desde Archivos.</translation>
+        </message>
     </context>
     <context>
         <name>CommandBar</name>

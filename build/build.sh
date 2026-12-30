@@ -1132,6 +1132,42 @@ with urllib.request.urlopen(sys.argv[1], timeout=120) as r, open(sys.argv[2], "w
     fi
     cp "$cached"/*.deb "$WORK/repo/"
 )
+# rclone, which connects cloud drives in Files, as its makers build it: Debian
+# 13 has 1.60.1, and the page the browser ends on can only be ours from 1.62
+# on. Building it needs a newer Go than Debian 13 has. The program is
+# unchanged; the package leaves out 7 MB of manual the man page has too, and
+# gets the licence theirs lacks. Cached like Lotus.
+(
+    cd "$WORK"
+    read -r tag url sum < <(grep -v '^#' "$SRC/build/patches/rclone/source")
+    version=${tag#v}
+    stamp=$(cat "$SRC"/build/patches/rclone/* | sha256sum | cut -c1-12)
+    cached="$REBUILDS/rclone/$version$(wildos_suffix rclone)-$stamp"
+    if [ ! -d "$cached" ]; then
+        log "Packaging rclone $version"
+        rm -rf rclone-src && mkdir rclone-src && cd rclone-src
+        python3 -I -c 'import sys, urllib.request, shutil
+with urllib.request.urlopen(sys.argv[1], timeout=120) as r, open(sys.argv[2], "wb") as f:
+    shutil.copyfileobj(r, f, 1 << 20)' "$url" upstream.deb
+        echo "$sum  upstream.deb" | sha256sum -c --quiet
+        dpkg-deb -x upstream.deb rclone
+        doc=rclone/usr/share/doc/rclone
+        rm "$doc/README.html" "$doc/README.txt"
+        cp "$SRC/build/patches/rclone/copyright" "$doc/copyright"
+        gzip -9n rclone/usr/share/man/man1/rclone.1
+        install -d rclone/usr/share/bash-completion/completions rclone/DEBIAN
+        rclone/usr/bin/rclone completion bash - > rclone/usr/share/bash-completion/completions/rclone
+        chmod -R u=rwX,go=rX rclone
+        sed -e "s/@VERSION@/$version$(wildos_suffix rclone)/" -e "s/@SIZE@/$(du -sk rclone/usr | cut -f1)/" \
+            "$SRC/build/patches/rclone/control" > rclone/DEBIAN/control
+        fill="$cached.part.$BASHPID"
+        rm -rf "$fill" && mkdir -p "$fill"
+        dpkg-deb --root-owner-group -b rclone "$fill/rclone_$version$(wildos_suffix rclone)_amd64.deb" >/dev/null
+        cd "$WORK" && rm -rf rclone-src
+        mv -T "$fill" "$cached" 2>/dev/null || rm -rf "$fill"
+    fi
+    cp "$cached"/*.deb "$WORK/repo/"
+)
 # The gaming scheduler (scx_lavd) behind Settings > Gaming, from the scx
 # release named in build/patches/wildos-scx-lavd/source, checked against the
 # SHA-256 there. It needs a newer Rust than Debian stable has. The backports

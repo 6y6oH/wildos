@@ -172,6 +172,26 @@
             <source>Some files are still uploading, so they stay on this PC until they're done.</source>
             <translation>Kai kurie failai vis dar įkeliami, todėl jie lieka šiame kompiuteryje, kol bus įkelti.</translation>
         </message>
+        <message>
+            <source>You’re signed in to %1</source>
+            <translation>Prisijungėte prie %1</translation>
+        </message>
+        <message>
+            <source>Go back to Files, where your drive is being added. You can close this tab.</source>
+            <translation>Grįžkite į programą Failai, kurioje pridedamas jūsų diskas. Šį skirtuką galite uždaryti.</translation>
+        </message>
+        <message>
+            <source>You’re not signed in to %1</source>
+            <translation>Neprisijungėte prie %1</translation>
+        </message>
+        <message>
+            <source>Files wasn’t given access to your %1. Close this tab, then try again from Files.</source>
+            <translation>Programai Failai nesuteikta prieiga prie jūsų %1. Uždarykite šį skirtuką ir bandykite dar kartą iš programos Failai.</translation>
+        </message>
+        <message>
+            <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
+            <translation>Šis prisijungimo puslapis nebegalioja. Uždarykite šį skirtuką ir bandykite dar kartą iš programos Failai.</translation>
+        </message>
     </context>
     <context>
         <name>CommandBar</name>

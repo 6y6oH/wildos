@@ -172,6 +172,26 @@
             <source>Some files are still uploading, so they stay on this PC until they're done.</source>
             <translation>Bazı dosyalar hâlâ karşıya yükleniyor, bu yüzden bitene kadar bu bilgisayarda kalacaklar.</translation>
         </message>
+        <message>
+            <source>You’re signed in to %1</source>
+            <translation>%1 oturumunuz açıldı</translation>
+        </message>
+        <message>
+            <source>Go back to Files, where your drive is being added. You can close this tab.</source>
+            <translation>Dosyalar'a dönün, sürücünüz orada ekleniyor. Bu sekmeyi kapatabilirsiniz.</translation>
+        </message>
+        <message>
+            <source>You’re not signed in to %1</source>
+            <translation>%1 oturumunuz açılmadı</translation>
+        </message>
+        <message>
+            <source>Files wasn’t given access to your %1. Close this tab, then try again from Files.</source>
+            <translation>Dosyalar'a %1 erişimi verilmedi. Bu sekmeyi kapatın, ardından Dosyalar'dan tekrar deneyin.</translation>
+        </message>
+        <message>
+            <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
+            <translation>Bu oturum açma sayfasının süresi doldu. Bu sekmeyi kapatın, ardından Dosyalar'dan tekrar deneyin.</translation>
+        </message>
     </context>
     <context>
         <name>CommandBar</name>

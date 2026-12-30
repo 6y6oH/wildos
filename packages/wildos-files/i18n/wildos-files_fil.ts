@@ -172,6 +172,26 @@
             <source>Some files are still uploading, so they stay on this PC until they're done.</source>
             <translation>Nag-a-upload pa ang ilang file, kaya mananatili ang mga ito sa PC na ito hanggang matapos.</translation>
         </message>
+        <message>
+            <source>You’re signed in to %1</source>
+            <translation>Naka-sign in ka na sa %1</translation>
+        </message>
+        <message>
+            <source>Go back to Files, where your drive is being added. You can close this tab.</source>
+            <translation>Bumalik sa Mga File, kung saan idinaragdag ang iyong drive. Puwede mo nang isara ang tab na ito.</translation>
+        </message>
+        <message>
+            <source>You’re not signed in to %1</source>
+            <translation>Hindi ka naka-sign in sa %1</translation>
+        </message>
+        <message>
+            <source>Files wasn’t given access to your %1. Close this tab, then try again from Files.</source>
+            <translation>Hindi nabigyan ng access ang Mga File sa iyong %1. Isara ang tab na ito, pagkatapos ay subukang muli mula sa Mga File.</translation>
+        </message>
+        <message>
+            <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
+            <translation>Nag-expire na ang page sa pag-sign in na ito. Isara ang tab na ito, pagkatapos ay subukang muli mula sa Mga File.</translation>
+        </message>
     </context>
     <context>
         <name>CommandBar</name>

@@ -172,6 +172,26 @@
             <source>Some files are still uploading, so they stay on this PC until they're done.</source>
             <translation>Деякі файли ще передаються, тому вони залишаться на цьому ПК, доки передавання не завершиться.</translation>
         </message>
+        <message>
+            <source>You’re signed in to %1</source>
+            <translation>Ви ввійшли в %1</translation>
+        </message>
+        <message>
+            <source>Go back to Files, where your drive is being added. You can close this tab.</source>
+            <translation>Поверніться до програми «Файли»: там додається ваш диск. Цю вкладку можна закрити.</translation>
+        </message>
+        <message>
+            <source>You’re not signed in to %1</source>
+            <translation>Ви не ввійшли в %1</translation>
+        </message>
+        <message>
+            <source>Files wasn’t given access to your %1. Close this tab, then try again from Files.</source>
+            <translation>Програмі «Файли» не надано доступ до вашого %1. Закрийте цю вкладку й повторіть спробу в програмі «Файли».</translation>
+        </message>
+        <message>
+            <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
+            <translation>Термін дії цієї сторінки входу минув. Закрийте цю вкладку й повторіть спробу в програмі «Файли».</translation>
+        </message>
     </context>
     <context>
         <name>CommandBar</name>

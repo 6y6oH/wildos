@@ -172,6 +172,26 @@
             <source>Some files are still uploading, so they stay on this PC until they're done.</source>
             <translation>Beberapa berkas masih diunggah, jadi berkas itu tetap di PC ini sampai selesai.</translation>
         </message>
+        <message>
+            <source>You’re signed in to %1</source>
+            <translation>Anda sudah masuk ke %1</translation>
+        </message>
+        <message>
+            <source>Go back to Files, where your drive is being added. You can close this tab.</source>
+            <translation>Kembali ke Berkas, tempat drive Anda sedang ditambahkan. Anda dapat menutup tab ini.</translation>
+        </message>
+        <message>
+            <source>You’re not signed in to %1</source>
+            <translation>Anda belum masuk ke %1</translation>
+        </message>
+        <message>
+            <source>Files wasn’t given access to your %1. Close this tab, then try again from Files.</source>
+            <translation>Berkas tidak diberi akses ke %1 Anda. Tutup tab ini, lalu coba lagi dari Berkas.</translation>
+        </message>
+        <message>
+            <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
+            <translation>Halaman masuk ini sudah kedaluwarsa. Tutup tab ini, lalu coba lagi dari Berkas.</translation>
+        </message>
     </context>
     <context>
         <name>CommandBar</name>

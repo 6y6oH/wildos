@@ -172,6 +172,26 @@
             <source>Some files are still uploading, so they stay on this PC until they're done.</source>
             <translation>Mõnda faili laaditakse veel üles, seega jäävad need sellesse arvutisse, kuni üleslaadimine on lõpetatud.</translation>
         </message>
+        <message>
+            <source>You’re signed in to %1</source>
+            <translation>Olete teenusesse %1 sisse logitud</translation>
+        </message>
+        <message>
+            <source>Go back to Files, where your drive is being added. You can close this tab.</source>
+            <translation>Minge tagasi rakendusse Failid, kus teie draivi lisatakse. Võite selle vahekaardi sulgeda.</translation>
+        </message>
+        <message>
+            <source>You’re not signed in to %1</source>
+            <translation>Te ei ole teenusesse %1 sisse logitud</translation>
+        </message>
+        <message>
+            <source>Files wasn’t given access to your %1. Close this tab, then try again from Files.</source>
+            <translation>Rakendusele Failid ei antud juurdepääsu teie teenusele %1. Sulgege see vahekaart ja proovige rakendusest Failid uuesti.</translation>
+        </message>
+        <message>
+            <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
+            <translation>See sisselogimisleht on aegunud. Sulgege see vahekaart ja proovige rakendusest Failid uuesti.</translation>
+        </message>
     </context>
     <context>
         <name>CommandBar</name>

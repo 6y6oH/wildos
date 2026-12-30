@@ -172,6 +172,26 @@
             <source>Some files are still uploading, so they stay on this PC until they're done.</source>
             <translation>有些文件仍在上传，因此在上传完成前会保留在此电脑上。</translation>
         </message>
+        <message>
+            <source>You’re signed in to %1</source>
+            <translation>你已登录 %1</translation>
+        </message>
+        <message>
+            <source>Go back to Files, where your drive is being added. You can close this tab.</source>
+            <translation>请返回“文件”，正在那里添加你的驱动器。你可以关闭此标签页。</translation>
+        </message>
+        <message>
+            <source>You’re not signed in to %1</source>
+            <translation>你未登录 %1</translation>
+        </message>
+        <message>
+            <source>Files wasn’t given access to your %1. Close this tab, then try again from Files.</source>
+            <translation>“文件”未获得访问你的 %1 的权限。请关闭此标签页，然后从“文件”重试。</translation>
+        </message>
+        <message>
+            <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
+            <translation>此登录页面已过期。请关闭此标签页，然后从“文件”重试。</translation>
+        </message>
     </context>
     <context>
         <name>CommandBar</name>

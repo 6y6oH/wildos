@@ -172,6 +172,26 @@
             <source>Some files are still uploading, so they stay on this PC until they're done.</source>
             <translation>Néhány fájl feltöltése még folyamatban van, ezért ezen a számítógépen maradnak, amíg el nem készülnek.</translation>
         </message>
+        <message>
+            <source>You’re signed in to %1</source>
+            <translation>Bejelentkezett ide: %1</translation>
+        </message>
+        <message>
+            <source>Go back to Files, where your drive is being added. You can close this tab.</source>
+            <translation>Térjen vissza a Fájlok alkalmazásba, ahol a meghajtó hozzáadása folyamatban van. Ezt a lapot bezárhatja.</translation>
+        </message>
+        <message>
+            <source>You’re not signed in to %1</source>
+            <translation>Nincs bejelentkezve ide: %1</translation>
+        </message>
+        <message>
+            <source>Files wasn’t given access to your %1. Close this tab, then try again from Files.</source>
+            <translation>A Fájlok nem kapott hozzáférést ehhez: %1. Zárja be ezt a lapot, majd próbálja újra a Fájlok alkalmazásból.</translation>
+        </message>
+        <message>
+            <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
+            <translation>Ez a bejelentkezési oldal lejárt. Zárja be ezt a lapot, majd próbálja újra a Fájlok alkalmazásból.</translation>
+        </message>
     </context>
     <context>
         <name>CommandBar</name>

@@ -172,6 +172,26 @@
             <source>Some files are still uploading, so they stay on this PC until they're done.</source>
             <translation>有些檔案仍在上傳，因此在上傳完成前會保留在這部電腦上。</translation>
         </message>
+        <message>
+            <source>You’re signed in to %1</source>
+            <translation>您已登入 %1</translation>
+        </message>
+        <message>
+            <source>Go back to Files, where your drive is being added. You can close this tab.</source>
+            <translation>請返回「檔案」，正在那裡新增您的雲端硬碟。您可以關閉此分頁。</translation>
+        </message>
+        <message>
+            <source>You’re not signed in to %1</source>
+            <translation>您未登入 %1</translation>
+        </message>
+        <message>
+            <source>Files wasn’t given access to your %1. Close this tab, then try again from Files.</source>
+            <translation>「檔案」未獲得存取您 %1 的權限。請關閉此分頁，然後從「檔案」再試一次。</translation>
+        </message>
+        <message>
+            <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
+            <translation>此登入頁面已過期。請關閉此分頁，然後從「檔案」再試一次。</translation>
+        </message>
     </context>
     <context>
         <name>CommandBar</name>

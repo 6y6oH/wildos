@@ -28,8 +28,10 @@
 # in failed or was cancelled, 11 the drive could not be connected, 12 files
 # are still uploading, 13 a folder is in the way, 16 anything else.
 
+import base64
 import calendar
 import fcntl
+import html
 import json
 import os
 import re
@@ -37,6 +39,7 @@ import shutil
 import signal
 import subprocess
 import sys
+import tempfile
 import threading
 import time
 
@@ -48,15 +51,20 @@ CONFIG = os.environ.get("XDG_CONFIG_HOME") or os.path.join(HOME, ".config")
 CACHE = os.path.join(os.environ.get("XDG_CACHE_HOME") or os.path.join(HOME, ".cache"), "rclone")
 LIST = os.path.join(CONFIG, "wildos-files", "cloud-drives.json")
 
+# The page the browser ends on, and the pictures in it.
+PAGE = "/usr/share/wildos-files/signed-in.html"
+LOGOS = "/usr/share/wildos-files/logos"
+APP_ICON = "/usr/share/icons/WildOS/scalable/apps/org.wildos.files.svg"
+
 # Remote names are also systemd instance names and cache folder names.
 REMOTE = re.compile(r"[a-z][a-z0-9]{0,30}")
 
 KINDS = {
-    "onedrive": {"type": "onedrive", "remote": "onedrive", "params": [], "folder": "OneDrive"},
+    "onedrive": {"type": "onedrive", "remote": "onedrive", "params": [], "folder": "OneDrive", "logo": "onedrive.png"},
     # Full access, as the Google Drive app for Windows has: a narrower scope
     # would hide every file not made through rclone.
-    "drive": {"type": "drive", "remote": "gdrive", "params": ["scope=drive"], "folder": "Google Drive"},
-    "dropbox": {"type": "dropbox", "remote": "dropbox", "params": [], "folder": "Dropbox"},
+    "drive": {"type": "drive", "remote": "gdrive", "params": ["scope=drive"], "folder": "Google Drive", "logo": "google-drive.png"},
+    "dropbox": {"type": "dropbox", "remote": "dropbox", "params": [], "folder": "Dropbox", "logo": "dropbox.png"},
 }
 
 # Opened files stay on this PC for 30 days after they were last used, as
@@ -251,14 +259,74 @@ def choose_folder(base):
 # account's own drive, personal or work or school as Microsoft says it is,
 # which is what rclone picks when asked from a terminal.
 
+def data_uri(path):
+    with open(path, "rb") as f:
+        data = base64.b64encode(f.read()).decode()
+    return "data:%s;base64,%s" % ("image/svg+xml" if path.endswith(".svg") else "image/png", data)
+
+
+def write_page(kind):
+    """The page rclone shows in the browser once somebody has signed in or
+    not, with its words and pictures filled in; None leaves rclone its own.
+    Files gives the words in the person's language as WILDOS_CLOUD_PAGE."""
+    path = None
+    try:
+        service = KINDS[kind]["folder"]
+        words = {
+            "LANG": "en-GB",
+            "DIR": "ltr",
+            "OK_TITLE": "You\u2019re signed in to %s" % service,
+            "OK_TEXT": "Go back to Files, where your drive is being added. You can close this tab.",
+            "NO_TITLE": "You\u2019re not signed in to %s" % service,
+            "NO_ACCESS": "Files wasn\u2019t given access to your %s. Close this tab, then try again from Files." % service,
+            "NO_EXPIRED": "This sign-in page is out of date. Close this tab, then try again from Files.",
+        }
+        try:
+            given = json.loads(os.environ.get("WILDOS_CLOUD_PAGE") or "{}")
+        except ValueError:
+            given = {}
+        if isinstance(given, dict):
+            words.update({k: v for k, v in given.items() if k in words and isinstance(v, str) and v})
+        words["LOGO"] = data_uri(os.path.join(LOGOS, KINDS[kind]["logo"]))
+        words["APP_ICON"] = data_uri(APP_ICON)
+        with open(PAGE, encoding="utf-8") as f:
+            page = f.read()
+        # Braces would be instructions to rclone's template.
+        page = re.sub(r"@([A-Z_]+)@", lambda m: html.escape(words[m.group(1)]).replace("{", "&#123;"), page)
+        fd, path = tempfile.mkstemp(prefix="wildos-cloud-", suffix=".html", dir=os.environ["XDG_RUNTIME_DIR"])
+        with os.fdopen(fd, "w", encoding="utf-8") as f:
+            f.write(page)
+        return path
+    except (OSError, KeyError, ValueError) as e:
+        print("rclone's own sign-in page is shown: %r" % e, file=sys.stderr)
+        drop(path)
+        return None
+
+
+def drop(path):
+    if path:
+        try:
+            os.unlink(path)
+        except OSError:
+            pass
+
+
 class SignIn:
     def __init__(self):
         self.proc = None
         self.remote = None
+        self.page = None
 
     def run(self, cmd):
+        # rclone closes its server the moment it has the answer. With several
+        # threads that is sometimes before the page has gone out, and the
+        # browser then shows nothing at all.
+        env = dict(os.environ, GOMAXPROCS="1")
+        if self.page:
+            # rclone ignores this as a "config create" parameter.
+            env["RCLONE_CONFIG_%s_CONFIG_TEMPLATE_FILE" % self.remote.upper()] = self.page
         self.proc = subprocess.Popen(cmd, stdin=subprocess.DEVNULL, stdout=subprocess.PIPE,
-                                     stderr=subprocess.PIPE, text=True)
+                                     stderr=subprocess.PIPE, text=True, env=env)
         errors = []
 
         def watch():
@@ -288,12 +356,17 @@ class SignIn:
     def cancel(self, *_):
         if self.proc:
             self.proc.terminate()
+        drop(self.page)
         if self.remote:
             subprocess.run([rclone(), "config", "delete", self.remote], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         os._exit(SIGN_IN)
 
 
 def answer_for(option):
+    # rclone warns that its shared Google key goes away and asks whether to go
+    # on without one of our own. Its default, no, would end the sign-in.
+    if option.get("Name") == "config_shared_client_id":
+        return "true"
     default = option.get("Default")
     if isinstance(default, bool):
         return "true" if default else "false"
@@ -325,6 +398,20 @@ def display_name(kind, config):
     return spec["folder"], spec["folder"]
 
 
+def ask(signin, exe, spec):
+    remote = signin.remote
+    answer = signin.run([exe, "config", "create", remote, spec["type"], *spec["params"],
+                         "config_is_local=true", "--non-interactive"])
+    for _ in range(12):
+        if answer.get("Error") or not answer.get("State"):
+            break
+        option = answer.get("Option")
+        result = answer_for(option) if isinstance(option, dict) else ""
+        answer = signin.run([exe, "config", "update", remote, "--continue", "--non-interactive",
+                             "--state", str(answer["State"]), "--result", result])
+    return answer
+
+
 def add(kind):
     if kind not in KINDS:
         raise Failure(BAD, "kind")
@@ -339,16 +426,12 @@ def add(kind):
     signin.remote = remote
     signal.signal(signal.SIGTERM, signin.cancel)
     signal.signal(signal.SIGINT, signin.cancel)
+    signin.page = write_page(kind)
     say(step="signin", remote=remote)
-    answer = signin.run([exe, "config", "create", remote, spec["type"], *spec["params"],
-                         "config_is_local=true", "--non-interactive"])
-    for _ in range(12):
-        if answer.get("Error") or not answer.get("State"):
-            break
-        option = answer.get("Option")
-        result = answer_for(option) if isinstance(option, dict) else ""
-        answer = signin.run([exe, "config", "update", remote, "--continue", "--non-interactive",
-                             "--state", str(answer["State"]), "--result", result])
+    try:
+        answer = ask(signin, exe, spec)
+    finally:
+        drop(signin.page)
     config = remote_config(remote)
     if answer.get("Error") or answer.get("State") or not config.get("token"):
         subprocess.run([exe, "config", "delete", remote], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)

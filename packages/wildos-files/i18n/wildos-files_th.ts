@@ -172,6 +172,26 @@
             <source>Some files are still uploading, so they stay on this PC until they're done.</source>
             <translation>ไฟล์บางไฟล์ยังอัปโหลดอยู่ จึงจะเก็บไว้บนพีซีเครื่องนี้จนกว่าจะอัปโหลดเสร็จ</translation>
         </message>
+        <message>
+            <source>You’re signed in to %1</source>
+            <translation>คุณลงชื่อเข้าใช้ %1 แล้ว</translation>
+        </message>
+        <message>
+            <source>Go back to Files, where your drive is being added. You can close this tab.</source>
+            <translation>กลับไปที่แอปไฟล์ ซึ่งกำลังเพิ่มไดรฟ์ของคุณอยู่ คุณปิดแท็บนี้ได้</translation>
+        </message>
+        <message>
+            <source>You’re not signed in to %1</source>
+            <translation>คุณยังไม่ได้ลงชื่อเข้าใช้ %1</translation>
+        </message>
+        <message>
+            <source>Files wasn’t given access to your %1. Close this tab, then try again from Files.</source>
+            <translation>แอปไฟล์ไม่ได้รับสิทธิ์เข้าถึง %1 ของคุณ ปิดแท็บนี้ แล้วลองอีกครั้งจากแอปไฟล์</translation>
+        </message>
+        <message>
+            <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
+            <translation>หน้าลงชื่อเข้าใช้นี้หมดอายุแล้ว ปิดแท็บนี้ แล้วลองอีกครั้งจากแอปไฟล์</translation>
+        </message>
     </context>
     <context>
         <name>CommandBar</name>

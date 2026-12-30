@@ -172,6 +172,26 @@
             <source>Some files are still uploading, so they stay on this PC until they're done.</source>
             <translation>Daži faili joprojām tiek augšupielādēti, tāpēc tie paliek šajā datorā, līdz augšupielāde ir pabeigta.</translation>
         </message>
+        <message>
+            <source>You’re signed in to %1</source>
+            <translation>Jūs esat pierakstījies pakalpojumā %1</translation>
+        </message>
+        <message>
+            <source>Go back to Files, where your drive is being added. You can close this tab.</source>
+            <translation>Atgriezieties lietotnē Faili, kur tiek pievienots jūsu disks. Šo cilni varat aizvērt.</translation>
+        </message>
+        <message>
+            <source>You’re not signed in to %1</source>
+            <translation>Jūs neesat pierakstījies pakalpojumā %1</translation>
+        </message>
+        <message>
+            <source>Files wasn’t given access to your %1. Close this tab, then try again from Files.</source>
+            <translation>Lietotnei Faili netika piešķirta piekļuve jūsu %1. Aizveriet šo cilni un mēģiniet vēlreiz no lietotnes Faili.</translation>
+        </message>
+        <message>
+            <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
+            <translation>Šīs pierakstīšanās lapas derīgums ir beidzies. Aizveriet šo cilni un mēģiniet vēlreiz no lietotnes Faili.</translation>
+        </message>
     </context>
     <context>
         <name>CommandBar</name>

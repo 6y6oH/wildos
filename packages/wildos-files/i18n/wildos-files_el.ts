@@ -172,6 +172,26 @@
             <source>Some files are still uploading, so they stay on this PC until they're done.</source>
             <translation>Ορισμένα αρχεία αποστέλλονται ακόμα, επομένως παραμένουν σε αυτόν τον υπολογιστή μέχρι να ολοκληρωθούν.</translation>
         </message>
+        <message>
+            <source>You’re signed in to %1</source>
+            <translation>Συνδεθήκατε στο %1</translation>
+        </message>
+        <message>
+            <source>Go back to Files, where your drive is being added. You can close this tab.</source>
+            <translation>Επιστρέψτε στα Αρχεία, όπου προστίθεται η μονάδα σας. Μπορείτε να κλείσετε αυτήν την καρτέλα.</translation>
+        </message>
+        <message>
+            <source>You’re not signed in to %1</source>
+            <translation>Δεν συνδεθήκατε στο %1</translation>
+        </message>
+        <message>
+            <source>Files wasn’t given access to your %1. Close this tab, then try again from Files.</source>
+            <translation>Δεν δόθηκε στα Αρχεία πρόσβαση στο %1 σας. Κλείστε αυτήν την καρτέλα και δοκιμάστε ξανά από τα Αρχεία.</translation>
+        </message>
+        <message>
+            <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
+            <translation>Αυτή η σελίδα εισόδου έχει λήξει. Κλείστε αυτήν την καρτέλα και δοκιμάστε ξανά από τα Αρχεία.</translation>
+        </message>
     </context>
     <context>
         <name>CommandBar</name>

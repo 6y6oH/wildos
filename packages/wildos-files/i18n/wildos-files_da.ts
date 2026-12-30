@@ -172,6 +172,26 @@
             <source>Some files are still uploading, so they stay on this PC until they're done.</source>
             <translation>Nogle filer overføres stadig, så de bliver på denne pc, indtil de er færdige.</translation>
         </message>
+        <message>
+            <source>You’re signed in to %1</source>
+            <translation>Du er logget på %1</translation>
+        </message>
+        <message>
+            <source>Go back to Files, where your drive is being added. You can close this tab.</source>
+            <translation>Gå tilbage til Filer, hvor dit drev bliver tilføjet. Du kan lukke denne fane.</translation>
+        </message>
+        <message>
+            <source>You’re not signed in to %1</source>
+            <translation>Du er ikke logget på %1</translation>
+        </message>
+        <message>
+            <source>Files wasn’t given access to your %1. Close this tab, then try again from Files.</source>
+            <translation>Filer fik ikke adgang til dit %1. Luk denne fane, og prøv igen fra Filer.</translation>
+        </message>
+        <message>
+            <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
+            <translation>Denne logonside er udløbet. Luk denne fane, og prøv igen fra Filer.</translation>
+        </message>
     </context>
     <context>
         <name>CommandBar</name>

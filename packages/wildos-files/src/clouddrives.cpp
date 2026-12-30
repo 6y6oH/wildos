@@ -9,7 +9,9 @@
 #include <QJsonArray>
 #include <QJsonDocument>
 #include <QJsonObject>
+#include <QLocale>
 #include <QProcess>
+#include <QProcessEnvironment>
 #include <QSet>
 #include <QSocketNotifier>
 #include <QStandardPaths>
@@ -22,6 +24,30 @@
 namespace
 {
 const QString helper = QStringLiteral("/usr/libexec/wildos/cloud-drive");
+
+// The words of the page the browser ends on, which the helper fills in.
+QString pageWords(const QString &kind)
+{
+    const auto words = [](const char *text) {
+        return QCoreApplication::translate("CloudDrives", text);
+    };
+    const QString service = kind == QLatin1String("onedrive") ? QStringLiteral("OneDrive")
+        : kind == QLatin1String("drive")                      ? QStringLiteral("Google Drive")
+                                                              : QStringLiteral("Dropbox");
+    // As WildOS.UI picks the display language, which can differ from the
+    // regional format.
+    const QString language = QLocale().uiLanguages().value(0, QStringLiteral("en-GB"));
+    return QString::fromUtf8(QJsonDocument(QJsonObject{
+        {QStringLiteral("LANG"), language},
+        {QStringLiteral("DIR"), QLocale(language).textDirection() == Qt::RightToLeft ? QStringLiteral("rtl") : QStringLiteral("ltr")},
+        {QStringLiteral("OK_TITLE"), words(QT_TRANSLATE_NOOP("CloudDrives", "You’re signed in to %1")).arg(service)},
+        {QStringLiteral("OK_TEXT"), words(QT_TRANSLATE_NOOP("CloudDrives", "Go back to Files, where your drive is being added. You can close this tab."))},
+        {QStringLiteral("NO_TITLE"), words(QT_TRANSLATE_NOOP("CloudDrives", "You’re not signed in to %1")).arg(service)},
+        {QStringLiteral("NO_ACCESS"), words(QT_TRANSLATE_NOOP("CloudDrives", "Files wasn’t given access to your %1. Close this tab, then try again from Files.")).arg(service)},
+        {QStringLiteral("NO_EXPIRED"), words(QT_TRANSLATE_NOOP("CloudDrives", "This sign-in page is out of date. Close this tab, then try again from Files."))},
+    }).toJson(QJsonDocument::Compact));
+}
+
 // A handful of folders at a time is all a window shows.
 constexpr int MaxWatches = 12;
 
@@ -300,6 +326,11 @@ QProcess *CloudDrives::runHelper(const QStringList &args)
             Q_EMIT failed(QCoreApplication::translate("CloudDrives", "Cloud drives can't be used on this PC right now. Restart it and try again."));
         }
     });
+    if (args.value(0) == QLatin1String("add")) {
+        QProcessEnvironment environment = QProcessEnvironment::systemEnvironment();
+        environment.insert(QStringLiteral("WILDOS_CLOUD_PAGE"), pageWords(args.value(1)));
+        p->setProcessEnvironment(environment);
+    }
     p->start(helper, args);
     return p;
 }
