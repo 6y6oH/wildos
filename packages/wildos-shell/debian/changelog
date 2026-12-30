@@ -1,3 +1,11 @@
+wildos-shell (0.1.147) trixie; urgency=medium
+
+  * Two fingers on the touchpad scroll about as far in every app. The
+    distances for each toolkit come from ritesh-777's Touchpad Speed Control
+    (discussion 781).
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 30 Dec 2026 14:00:00 +0000
+
 wildos-shell (0.1.146) trixie; urgency=medium
 
   * Slow keys take the Windows key, Shift, Ctrl and Alt too, so Start opens

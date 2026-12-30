@@ -89,3 +89,8 @@ set_target_properties(openingwatchertest PROPERTIES AUTOMOC ON)
 target_include_directories(openingwatchertest PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/../src)
 target_link_libraries(openingwatchertest PRIVATE Qt6::Core Qt6::Qml Qt6::DBus Qt6::Test)
 add_test(NAME openingwatcher COMMAND openingwatchertest)
+
+add_executable(scrollmatchtest scrollmatchtest.cpp ../scrollmatch/toolkit.cpp ../scrollmatch/toolkit.h)
+set_target_properties(scrollmatchtest PROPERTIES AUTOMOC ON)
+target_link_libraries(scrollmatchtest PRIVATE Qt6::Core Qt6::Test)
+add_test(NAME scrollmatch COMMAND scrollmatchtest)
