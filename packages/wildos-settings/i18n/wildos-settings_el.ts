@@ -1190,6 +1190,62 @@
             <source>Makes some attacks harder. Unsaved work is lost, and a faulty driver can set it off.</source>
             <translation>Δυσκολεύει ορισμένες επιθέσεις. Η μη αποθηκευμένη εργασία χάνεται και ένα ελαττωματικό πρόγραμμα οδήγησης μπορεί να προκαλέσει επανεκκίνηση.</translation>
         </message>
+        <message>
+            <source>When this PC starts</source>
+            <translation>Όταν ξεκινά αυτός ο υπολογιστής</translation>
+        </message>
+        <message>
+            <source>Open the disk without a password</source>
+            <translation>Άνοιγμα του δίσκου χωρίς κωδικό πρόσβασης</translation>
+        </message>
+        <message>
+            <source>This PC's security chip (TPM) opens the disk by itself. Weaker than a password, or a PIN with the chip.</source>
+            <translation>Το τσιπ ασφαλείας (TPM) αυτού του υπολογιστή ανοίγει τον δίσκο από μόνο του. Είναι πιο αδύναμο από έναν κωδικό πρόσβασης ή από ένα PIN με το τσιπ.</translation>
+        </message>
+        <message>
+            <source>Your YubiKey opens this disk, so it can't be used as well.</source>
+            <translation>Το YubiKey σας ανοίγει αυτόν τον δίσκο, οπότε αυτή η επιλογή δεν μπορεί να χρησιμοποιηθεί ταυτόχρονα.</translation>
+        </message>
+        <message>
+            <source>Turn on Secure Boot first.</source>
+            <translation>Ενεργοποιήστε πρώτα την Ασφαλή εκκίνηση.</translation>
+        </message>
+        <message>
+            <source>Open the disk without a password?</source>
+            <translation>Άνοιγμα του δίσκου χωρίς κωδικό πρόσβασης;</translation>
+        </message>
+        <message>
+            <source>This is weaker than a password or PIN. You won't be asked for anything when the PC starts, so anyone who has it gets as far as the sign-in screen with the disk already unlocked. An advanced hacker may be able to get past that.</source>
+            <translation>Αυτό είναι πιο αδύναμο από έναν κωδικό πρόσβασης ή ένα PIN. Δεν θα σας ζητηθεί τίποτα όταν ξεκινά ο υπολογιστής, οπότε όποιος τον έχει φτάνει μέχρι την οθόνη εισόδου με τον δίσκο ήδη ξεκλείδωτο. Ένας προχωρημένος χάκερ ίσως καταφέρει να την παρακάμψει.</translation>
+        </message>
+        <message>
+            <source>If someone takes only the drive out, your files are still protected. Your disk password and recovery key keep working.</source>
+            <translation>Αν κάποιος πάρει μόνο τη μονάδα δίσκου, τα αρχεία σας παραμένουν προστατευμένα. Ο κωδικός του δίσκου και το κλειδί ανάκτησης συνεχίζουν να λειτουργούν.</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it.</source>
+            <translation>Το PIN εκκίνησης παύει να λειτουργεί, επειδή το τσιπ δεν θα το χρειάζεται.</translation>
+        </message>
+        <message>
+            <source>The disk opens by itself from the next start</source>
+            <translation>Από την επόμενη εκκίνηση ο δίσκος ανοίγει από μόνος του</translation>
+        </message>
+        <message>
+            <source>If the chip ever refuses, start-up asks for your disk password as before.</source>
+            <translation>Αν το τσιπ αρνηθεί ποτέ, η εκκίνηση ζητά τον κωδικό του δίσκου όπως πριν.</translation>
+        </message>
+        <message>
+            <source>Setting up the chip. This can take a few minutes.</source>
+            <translation>Γίνεται ρύθμιση του τσιπ. Αυτό μπορεί να διαρκέσει μερικά λεπτά.</translation>
+        </message>
+        <message>
+            <source>Open without a password</source>
+            <translation>Άνοιγμα χωρίς κωδικό πρόσβασης</translation>
+        </message>
+        <message>
+            <source>Keep it as it is</source>
+            <translation>Διατήρηση ως έχει</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -18601,8 +18657,8 @@
             <translation>Το τσιπ ασφαλείας στη μητρική κάρτα κρατά ένα αντίγραφο του κλειδιού του δίσκου. Το παραδίδει μόνο όταν το PIN είναι σωστό και η εκκίνηση συμφωνεί με ό,τι επιτρέπει η Ασφαλής εκκίνηση.</translation>
         </message>
         <message>
-            <source>Never used without a PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
-            <translation>Δεν χρησιμοποιείται ποτέ χωρίς PIN. Ένα τσιπ χωρίς PIN ανοίγει τον δίσκο για όποιον ενεργοποιήσει τον υπολογιστή.</translation>
+            <source>Only as good as the PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
+            <translation>Είναι τόσο καλό όσο το PIN. Ένα τσιπ χωρίς PIN ανοίγει τον δίσκο για όποιον ενεργοποιήσει τον υπολογιστή.</translation>
         </message>
     </context>
     <context>
@@ -18679,10 +18735,6 @@
             <translation>Όχι σε αυτόν τον υπολογιστή: δεν υπάρχει τσιπ TPM</translation>
         </message>
         <message>
-            <source>Not offered: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
-            <translation>Δεν προσφέρεται: το τσιπ ασφαλείας χωρίς PIN (η προεπιλογή των Windows). Ανοίγει τον δίσκο για όποιον ενεργοποιήσει τον υπολογιστή.</translation>
-        </message>
-        <message>
             <source>%1 uses all three, in this order.</source>
             <translation>Η επιλογή %1 χρησιμοποιεί και τα τρία, με αυτήν τη σειρά.</translation>
         </message>
@@ -18713,6 +18765,10 @@
         <message>
             <source>Start-up keeps asking for your disk password, as it does now.</source>
             <translation>Η εκκίνηση συνεχίζει να ζητά τον κωδικό πρόσβασης του δίσκου, όπως τώρα.</translation>
+        </message>
+        <message>
+            <source>Not offered here: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
+            <translation>Δεν προσφέρεται εδώ: το τσιπ ασφαλείας χωρίς PIN (η προεπιλογή των Windows). Ανοίγει τον δίσκο για όποιον ενεργοποιήσει τον υπολογιστή.</translation>
         </message>
     </context>
     <context>

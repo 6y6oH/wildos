@@ -1190,6 +1190,62 @@
             <source>Makes some attacks harder. Unsaved work is lost, and a faulty driver can set it off.</source>
             <translation>Ztěžuje některé útoky. Neuložená práce se ztratí a restart může vyvolat i vadný ovladač.</translation>
         </message>
+        <message>
+            <source>When this PC starts</source>
+            <translation>Při spuštění tohoto počítače</translation>
+        </message>
+        <message>
+            <source>Open the disk without a password</source>
+            <translation>Odemykat disk bez hesla</translation>
+        </message>
+        <message>
+            <source>This PC's security chip (TPM) opens the disk by itself. Weaker than a password, or a PIN with the chip.</source>
+            <translation>Bezpečnostní čip (TPM) tohoto počítače odemkne disk sám. Je to slabší než heslo nebo PIN s čipem.</translation>
+        </message>
+        <message>
+            <source>Your YubiKey opens this disk, so it can't be used as well.</source>
+            <translation>Tento disk odemyká váš YubiKey, takže tuto možnost nelze použít zároveň.</translation>
+        </message>
+        <message>
+            <source>Turn on Secure Boot first.</source>
+            <translation>Nejprve zapněte Zabezpečené spuštění.</translation>
+        </message>
+        <message>
+            <source>Open the disk without a password?</source>
+            <translation>Odemykat disk bez hesla?</translation>
+        </message>
+        <message>
+            <source>This is weaker than a password or PIN. You won't be asked for anything when the PC starts, so anyone who has it gets as far as the sign-in screen with the disk already unlocked. An advanced hacker may be able to get past that.</source>
+            <translation>Je to slabší než heslo nebo PIN. Při spuštění počítače se vás na nic nezeptá, takže kdokoli, kdo počítač má, se dostane až na přihlašovací obrazovku s už odemčeným diskem. Zkušený hacker se možná dokáže dostat i přes ni.</translation>
+        </message>
+        <message>
+            <source>If someone takes only the drive out, your files are still protected. Your disk password and recovery key keep working.</source>
+            <translation>Pokud někdo vyjme jen jednotku, vaše soubory zůstanou chráněné. Heslo k disku a klíč pro obnovení dál fungují.</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it.</source>
+            <translation>Váš PIN pro spuštění přestane fungovat, protože ho čip nebude potřebovat.</translation>
+        </message>
+        <message>
+            <source>The disk opens by itself from the next start</source>
+            <translation>Od příštího spuštění se disk odemkne sám</translation>
+        </message>
+        <message>
+            <source>If the chip ever refuses, start-up asks for your disk password as before.</source>
+            <translation>Pokud čip někdy odmítne, spouštění se zeptá na heslo k disku jako dřív.</translation>
+        </message>
+        <message>
+            <source>Setting up the chip. This can take a few minutes.</source>
+            <translation>Nastavuje se čip. Může to trvat několik minut.</translation>
+        </message>
+        <message>
+            <source>Open without a password</source>
+            <translation>Odemykat bez hesla</translation>
+        </message>
+        <message>
+            <source>Keep it as it is</source>
+            <translation>Nechat, jak to je</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -18616,8 +18672,8 @@
             <translation>Bezpečnostní čip na základní desce uchovává kopii klíče disku. Vydá ji jen tehdy, když je PIN správný a spouštění odpovídá tomu, co Zabezpečené spuštění povoluje.</translation>
         </message>
         <message>
-            <source>Never used without a PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
-            <translation>Nikdy se nepoužívá bez PINu. Čip bez PINu odemkne disk každému, kdo počítač zapne.</translation>
+            <source>Only as good as the PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
+            <translation>Je jen tak dobré jako PIN. Čip bez PINu odemkne disk každému, kdo počítač zapne.</translation>
         </message>
     </context>
     <context>
@@ -18694,10 +18750,6 @@
             <translation>Na tomto počítači ne: chybí čip TPM</translation>
         </message>
         <message>
-            <source>Not offered: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
-            <translation>Nenabízí se: bezpečnostní čip bez PINu (výchozí ve Windows). Odemkne disk každému, kdo počítač zapne.</translation>
-        </message>
-        <message>
             <source>%1 uses all three, in this order.</source>
             <translation>%1 používá všechny tři, v tomto pořadí.</translation>
         </message>
@@ -18728,6 +18780,10 @@
         <message>
             <source>Start-up keeps asking for your disk password, as it does now.</source>
             <translation>Při spuštění se bude dál vyžadovat heslo k disku, stejně jako teď.</translation>
+        </message>
+        <message>
+            <source>Not offered here: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
+            <translation>Zde se nenabízí: bezpečnostní čip bez PINu (výchozí ve Windows). Odemkne disk každému, kdo počítač zapne.</translation>
         </message>
     </context>
     <context>

@@ -1190,6 +1190,62 @@
             <source>Makes some attacks harder. Unsaved work is lost, and a faulty driver can set it off.</source>
             <translation>कुछ हमलों को मुश्किल बनाता है। बिना सहेजा काम खो जाता है, और खराब ड्राइवर से भी रीस्टार्ट हो सकता है।</translation>
         </message>
+        <message>
+            <source>When this PC starts</source>
+            <translation>जब यह PC शुरू होता है</translation>
+        </message>
+        <message>
+            <source>Open the disk without a password</source>
+            <translation>बिना पासवर्ड के डिस्क खोलें</translation>
+        </message>
+        <message>
+            <source>This PC's security chip (TPM) opens the disk by itself. Weaker than a password, or a PIN with the chip.</source>
+            <translation>इस PC की सुरक्षा चिप (TPM) डिस्क को अपने आप खोलती है। यह पासवर्ड, या चिप के साथ PIN से कमज़ोर है।</translation>
+        </message>
+        <message>
+            <source>Your YubiKey opens this disk, so it can't be used as well.</source>
+            <translation>यह डिस्क आपकी YubiKey से खुलती है, इसलिए इसे साथ में उपयोग नहीं किया जा सकता।</translation>
+        </message>
+        <message>
+            <source>Turn on Secure Boot first.</source>
+            <translation>पहले Secure Boot चालू करें।</translation>
+        </message>
+        <message>
+            <source>Open the disk without a password?</source>
+            <translation>बिना पासवर्ड के डिस्क खोलें?</translation>
+        </message>
+        <message>
+            <source>This is weaker than a password or PIN. You won't be asked for anything when the PC starts, so anyone who has it gets as far as the sign-in screen with the disk already unlocked. An advanced hacker may be able to get past that.</source>
+            <translation>यह पासवर्ड या PIN से कमज़ोर है। PC शुरू होने पर आपसे कुछ नहीं पूछा जाएगा, इसलिए जिसके पास भी यह PC हो, वह पहले से अनलॉक डिस्क के साथ साइन इन स्क्रीन तक पहुँच जाता है। कोई माहिर हैकर शायद उसे भी पार कर सके।</translation>
+        </message>
+        <message>
+            <source>If someone takes only the drive out, your files are still protected. Your disk password and recovery key keep working.</source>
+            <translation>अगर कोई सिर्फ़ ड्राइव निकालकर ले जाए, तो भी आपकी फ़ाइलें सुरक्षित रहती हैं। आपका डिस्क पासवर्ड और रिकवरी कुंजी काम करते रहते हैं।</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it.</source>
+            <translation>आपका स्टार्टअप PIN काम करना बंद कर देगा, क्योंकि चिप को इसकी ज़रूरत नहीं होगी।</translation>
+        </message>
+        <message>
+            <source>The disk opens by itself from the next start</source>
+            <translation>अगली बार शुरू होने से डिस्क अपने आप खुलेगी</translation>
+        </message>
+        <message>
+            <source>If the chip ever refuses, start-up asks for your disk password as before.</source>
+            <translation>अगर चिप कभी मना करे, तो स्टार्टअप पहले की तरह आपका डिस्क पासवर्ड माँगता है।</translation>
+        </message>
+        <message>
+            <source>Setting up the chip. This can take a few minutes.</source>
+            <translation>चिप सेट अप हो रही है। इसमें कुछ मिनट लग सकते हैं।</translation>
+        </message>
+        <message>
+            <source>Open without a password</source>
+            <translation>बिना पासवर्ड के खोलें</translation>
+        </message>
+        <message>
+            <source>Keep it as it is</source>
+            <translation>जैसा है वैसा ही रखें</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -18601,8 +18657,8 @@
             <translation>मदरबोर्ड पर लगी सुरक्षा चिप डिस्क कुंजी की एक कॉपी रखती है। यह उसे तभी देती है जब PIN सही हो और स्टार्टअप वैसा ही हो जैसा Secure Boot अनुमति देता है।</translation>
         </message>
         <message>
-            <source>Never used without a PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
-            <translation>PIN के बिना कभी उपयोग नहीं होती। बिना PIN वाली चिप हर उस व्यक्ति के लिए डिस्क खोल देती है जो PC चालू करे।</translation>
+            <source>Only as good as the PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
+            <translation>उतना ही अच्छा जितना PIN। बिना PIN वाली चिप हर उस व्यक्ति के लिए डिस्क खोल देती है जो PC चालू करे।</translation>
         </message>
     </context>
     <context>
@@ -18679,10 +18735,6 @@
             <translation>इस PC पर नहीं: कोई TPM चिप नहीं</translation>
         </message>
         <message>
-            <source>Not offered: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
-            <translation>नहीं दिया जाता: बिना PIN वाली सुरक्षा चिप (Windows का डिफ़ॉल्ट)। यह हर उस व्यक्ति के लिए डिस्क खोल देती है जो PC चालू करे।</translation>
-        </message>
-        <message>
             <source>%1 uses all three, in this order.</source>
             <translation>%1 तीनों का उपयोग करता है, इसी क्रम में।</translation>
         </message>
@@ -18713,6 +18765,10 @@
         <message>
             <source>Start-up keeps asking for your disk password, as it does now.</source>
             <translation>स्टार्टअप पहले की तरह आपका डिस्क पासवर्ड माँगता रहता है।</translation>
+        </message>
+        <message>
+            <source>Not offered here: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
+            <translation>यहाँ नहीं दिया जाता: बिना PIN वाली सुरक्षा चिप (Windows का डिफ़ॉल्ट)। यह हर उस व्यक्ति के लिए डिस्क खोल देती है जो PC चालू करे।</translation>
         </message>
     </context>
     <context>

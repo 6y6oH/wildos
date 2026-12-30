@@ -1,5 +1,6 @@
 import QtQuick
 import QtQuick.Layouts
+import QtQuick.Templates as T
 import org.kde.notificationmanager as NotificationManager
 import WildOS.Settings
 import WildOS.UI as UI
@@ -62,6 +63,11 @@ PageScroll {
         // What goes before the switch: a drop-down, or the panic key.
         property alias extra: extraRow.data
         signal switched(bool on)
+
+        // The switch back to what is really set, after a choice called off.
+        function settle() {
+            toggle.checked = Qt.binding(() => optionRow.on);
+        }
 
         width: parent ? parent.width : implicitWidth
         minHeight: 54
@@ -348,6 +354,143 @@ PageScroll {
                     }
                 }
             }
+        }
+
+        Heading {
+            visible: openRow.offered
+            text: qsTr("When this PC starts")
+        }
+
+        // The TPM hands over the disk's key with nothing typed (tpm-open).
+        // A password, or a PIN with the TPM, stays the usual way: this is
+        // off until somebody asks for it, and says what it costs.
+        UI.Card {
+            visible: openRow.offered
+            Layout.fillWidth: true
+
+            Column {
+                width: parent.width
+
+                OptionRow {
+                    id: openRow
+
+                    readonly property var disk: ProtectPC.state.disk || ({})
+                    readonly property var tokens: disk.tokens || []
+                    readonly property bool secureBoot: (ProtectPC.state.secure_boot || {}).enabled === true
+                    readonly property bool yubikey: tokens.some(t => t.type === "systemd-fido2")
+
+                    readonly property bool offered: ProtectPC.available && disk.encrypted === true && (ProtectPC.state.tpm || {}).present === true
+
+                    glyph: "lock"
+                    title: qsTr("Open the disk without a password")
+                    description: qsTr("This PC's security chip (TPM) opens the disk by itself. Weaker than a password, or a PIN with the chip.")
+                    on: tokens.some(t => t.type === "systemd-tpm2" && !t.pin)
+                    switchEnabled: !ProtectPC.busy
+                    locked: !on && (!secureBoot || yubikey)
+                    lockedReason: yubikey ? qsTr("Your YubiKey opens this disk, so it can't be used as well.") : qsTr("Turn on Secure Boot first.")
+                    onSwitched: on => {
+                        if (on) {
+                            openDialog.open();
+                        } else {
+                            ProtectPC.apply("tpm-open-off", {});
+                        }
+                    }
+                }
+            }
+        }
+
+        UI.Dialog {
+            id: openDialog
+
+            property string error
+            property bool working: false
+            readonly property bool hasPin: openRow.tokens.some(t => t.type === "systemd-tpm2" && t.pin)
+
+            severity: "warning"
+            keepInHistory: false
+            title: qsTr("Open the disk without a password?")
+            text: [qsTr("This is weaker than a password or PIN. You won't be asked for anything when the PC starts, so anyone who has it gets as far as the sign-in screen with the disk already unlocked. An advanced hacker may be able to get past that."),
+                qsTr("If someone takes only the drive out, your files are still protected. Your disk password and recovery key keep working.")]
+                .concat(hasPin ? [qsTr("Your start-up PIN stops working, because the chip won't need it.")] : []).join("\n\n")
+            closePolicy: working ? T.Popup.NoAutoClose : T.Popup.CloseOnEscape
+
+            function start() {
+                error = "";
+                working = true;
+                ProtectPC.apply("tpm-open", { unlock: openField.text });
+            }
+
+            onOpened: {
+                error = "";
+                openField.text = "";
+                openField.takeFocus();
+            }
+            onClosed: {
+                openField.text = "";
+                openRow.settle();
+            }
+
+            Connections {
+                target: ProtectPC
+                function onStepDone(step, result) {
+                    if (step === "tpm-open") {
+                        openDialog.working = false;
+                        openDialog.close();
+                        notice.show(qsTr("The disk opens by itself from the next start"), qsTr("If the chip ever refuses, start-up asks for your disk password as before."), false);
+                    } else if (step === "tpm-open-off") {
+                        openRow.settle();
+                    }
+                }
+                function onStepFailed(step, message) {
+                    if (step === "tpm-open") {
+                        openDialog.working = false;
+                        openDialog.error = message;
+                    } else if (step === "tpm-open-off") {
+                        openRow.settle();
+                        notice.show(qsTr("Nothing was changed"), message, true);
+                    }
+                }
+            }
+
+            ColumnLayout {
+                Layout.fillWidth: true
+                spacing: 10
+
+                ProtectUnlockField {
+                    id: openField
+                    Layout.fillWidth: true
+                    enabled: !openDialog.working
+                    onAccepted: {
+                        if (text.length > 0) {
+                            openDialog.start();
+                        }
+                    }
+                }
+
+                UI.Label {
+                    Layout.fillWidth: true
+                    visible: text.length > 0
+                    text: openDialog.error.length > 0 ? openDialog.error : openDialog.working ? qsTr("Setting up the chip. This can take a few minutes.") : ""
+                    size: 12.5
+                    wrapMode: Text.Wrap
+                    color: openDialog.error.length > 0 ? UI.Style.warning : UI.Style.inkMuted
+                }
+            }
+
+            buttons: [
+                UI.Button {
+                    text: qsTr("Open without a password")
+                    enabled: openField.text.length > 0 && !openDialog.working
+                    busy: openDialog.working
+                    onClicked: openDialog.start()
+                },
+                UI.Button {
+                    kind: "primary"
+                    text: qsTr("Keep it as it is")
+                    enabled: !openDialog.working
+                    onClicked: openDialog.close()
+                }
+            ]
         }
 
         Heading {

@@ -1190,6 +1190,62 @@
             <source>Makes some attacks harder. Unsaved work is lost, and a faulty driver can set it off.</source>
             <translation>일부 공격을 더 어렵게 만듭니다. 저장하지 않은 작업은 손실되며, 결함이 있는 드라이버 때문에 다시 시작될 수도 있습니다.</translation>
         </message>
+        <message>
+            <source>When this PC starts</source>
+            <translation>이 PC를 시작할 때</translation>
+        </message>
+        <message>
+            <source>Open the disk without a password</source>
+            <translation>암호 없이 디스크 열기</translation>
+        </message>
+        <message>
+            <source>This PC's security chip (TPM) opens the disk by itself. Weaker than a password, or a PIN with the chip.</source>
+            <translation>이 PC의 보안 칩(TPM)이 스스로 디스크를 엽니다. 암호나, 칩과 함께 쓰는 PIN보다 약합니다.</translation>
+        </message>
+        <message>
+            <source>Your YubiKey opens this disk, so it can't be used as well.</source>
+            <translation>이 디스크는 YubiKey로 열므로 이 기능은 함께 사용할 수 없습니다.</translation>
+        </message>
+        <message>
+            <source>Turn on Secure Boot first.</source>
+            <translation>먼저 보안 부팅을 켜세요.</translation>
+        </message>
+        <message>
+            <source>Open the disk without a password?</source>
+            <translation>암호 없이 디스크를 열까요?</translation>
+        </message>
+        <message>
+            <source>This is weaker than a password or PIN. You won't be asked for anything when the PC starts, so anyone who has it gets as far as the sign-in screen with the disk already unlocked. An advanced hacker may be able to get past that.</source>
+            <translation>이 방식은 암호나 PIN보다 약합니다. PC를 시작할 때 아무것도 묻지 않으므로, PC를 가진 사람은 누구나 디스크가 이미 잠금 해제된 상태로 로그인 화면까지 갈 수 있습니다. 숙련된 해커라면 그 화면도 뚫을 수 있을지 모릅니다.</translation>
+        </message>
+        <message>
+            <source>If someone takes only the drive out, your files are still protected. Your disk password and recovery key keep working.</source>
+            <translation>누군가 드라이브만 빼 가면 파일은 여전히 보호됩니다. 디스크 암호와 복구 키도 계속 작동합니다.</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it.</source>
+            <translation>칩에 필요하지 않으므로 시작 PIN은 더 이상 작동하지 않습니다.</translation>
+        </message>
+        <message>
+            <source>The disk opens by itself from the next start</source>
+            <translation>다음 시작부터 디스크가 스스로 열립니다</translation>
+        </message>
+        <message>
+            <source>If the chip ever refuses, start-up asks for your disk password as before.</source>
+            <translation>칩이 거부하는 경우에는 전처럼 시작할 때 디스크 암호를 요구합니다.</translation>
+        </message>
+        <message>
+            <source>Setting up the chip. This can take a few minutes.</source>
+            <translation>칩을 설정하는 중입니다. 몇 분 걸릴 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Open without a password</source>
+            <translation>암호 없이 열기</translation>
+        </message>
+        <message>
+            <source>Keep it as it is</source>
+            <translation>그대로 유지</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -18586,8 +18642,8 @@
             <translation>메인보드의 보안 칩이 디스크 키 사본을 보관합니다. PIN이 맞고 시작 과정이 보안 부팅이 허용하는 것과 일치할 때만 키를 내줍니다.</translation>
         </message>
         <message>
-            <source>Never used without a PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
-            <translation>PIN 없이는 사용하지 않습니다. PIN이 없는 칩은 PC를 켜는 누구에게나 디스크를 열어 줍니다.</translation>
+            <source>Only as good as the PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
+            <translation>PIN이 안전한 만큼만 안전합니다. PIN이 없는 칩은 PC를 켜는 누구에게나 디스크를 열어 줍니다.</translation>
         </message>
     </context>
     <context>
@@ -18664,10 +18720,6 @@
             <translation>이 PC에서는 사용 불가: TPM 칩 없음</translation>
         </message>
         <message>
-            <source>Not offered: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
-            <translation>제공하지 않음: PIN 없는 보안 칩(Windows 기본값). PC를 켜는 누구에게나 디스크를 열어 줍니다.</translation>
-        </message>
-        <message>
             <source>%1 uses all three, in this order.</source>
             <translation>%1에서는 세 가지를 모두 이 순서로 사용합니다.</translation>
         </message>
@@ -18698,6 +18750,10 @@
         <message>
             <source>Start-up keeps asking for your disk password, as it does now.</source>
             <translation>지금처럼 시작할 때 계속 디스크 암호를 요구합니다.</translation>
+        </message>
+        <message>
+            <source>Not offered here: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
+            <translation>여기서는 제공하지 않음: PIN 없는 보안 칩(Windows 기본값). PC를 켜는 누구에게나 디스크를 열어 줍니다.</translation>
         </message>
     </context>
     <context>

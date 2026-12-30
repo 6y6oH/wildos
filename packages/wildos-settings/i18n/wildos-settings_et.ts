@@ -1190,6 +1190,62 @@
             <source>Makes some attacks harder. Unsaved work is lost, and a faulty driver can set it off.</source>
             <translation>Muudab mõned ründed raskemaks. Salvestamata töö läheb kaotsi ja vigane draiver võib taaskäivituse esile kutsuda.</translation>
         </message>
+        <message>
+            <source>When this PC starts</source>
+            <translation>Kui see arvuti käivitub</translation>
+        </message>
+        <message>
+            <source>Open the disk without a password</source>
+            <translation>Ava ketas ilma paroolita</translation>
+        </message>
+        <message>
+            <source>This PC's security chip (TPM) opens the disk by itself. Weaker than a password, or a PIN with the chip.</source>
+            <translation>Selle arvuti turvakiip (TPM) avab ketta ise. See on nõrgem kui parool või PIN-kood koos kiibiga.</translation>
+        </message>
+        <message>
+            <source>Your YubiKey opens this disk, so it can't be used as well.</source>
+            <translation>Selle ketta avab sinu YubiKey, seega ei saa seda samal ajal kasutada.</translation>
+        </message>
+        <message>
+            <source>Turn on Secure Boot first.</source>
+            <translation>Lülita kõigepealt sisse Secure Boot.</translation>
+        </message>
+        <message>
+            <source>Open the disk without a password?</source>
+            <translation>Kas avada ketas ilma paroolita?</translation>
+        </message>
+        <message>
+            <source>This is weaker than a password or PIN. You won't be asked for anything when the PC starts, so anyone who has it gets as far as the sign-in screen with the disk already unlocked. An advanced hacker may be able to get past that.</source>
+            <translation>See on nõrgem kui parool või PIN-kood. Arvuti käivitumisel ei küsita sinult midagi, nii et igaüks, kelle käes arvuti on, jõuab sisselogimiskuvani, kusjuures ketas on juba lukust lahti. Osav häkker võib suuta ka sellest mööda pääseda.</translation>
+        </message>
+        <message>
+            <source>If someone takes only the drive out, your files are still protected. Your disk password and recovery key keep working.</source>
+            <translation>Kui keegi võtab ainult ketta välja, on sinu failid endiselt kaitstud. Sinu kettaparool ja taastevõti töötavad edasi.</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it.</source>
+            <translation>Sinu käivitus-PIN lakkab töötamast, sest kiip ei vaja seda.</translation>
+        </message>
+        <message>
+            <source>The disk opens by itself from the next start</source>
+            <translation>Alates järgmisest käivitusest avaneb ketas ise</translation>
+        </message>
+        <message>
+            <source>If the chip ever refuses, start-up asks for your disk password as before.</source>
+            <translation>Kui kiip peaks kunagi keelduma, küsitakse käivitamisel nagu varemgi sinu kettaparooli.</translation>
+        </message>
+        <message>
+            <source>Setting up the chip. This can take a few minutes.</source>
+            <translation>Kiipi seadistatakse. See võib võtta mõne minuti.</translation>
+        </message>
+        <message>
+            <source>Open without a password</source>
+            <translation>Ava ilma paroolita</translation>
+        </message>
+        <message>
+            <source>Keep it as it is</source>
+            <translation>Jäta nii, nagu on</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -18601,8 +18657,8 @@
             <translation>Emaplaadil olev turvakiip hoiab ketta võtme koopiat. See annab selle välja ainult siis, kui PIN-kood on õige ja käivitus vastab sellele, mida Secure Boot lubab.</translation>
         </message>
         <message>
-            <source>Never used without a PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
-            <translation>Ei kasutata kunagi ilma PIN-koodita. PIN-koodita kiip avab ketta igaühele, kes arvuti sisse lülitab.</translation>
+            <source>Only as good as the PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
+            <translation>Ainult nii hea kui PIN-kood. PIN-koodita kiip avab ketta igaühele, kes arvuti sisse lülitab.</translation>
         </message>
     </context>
     <context>
@@ -18679,10 +18735,6 @@
             <translation>Mitte selles arvutis: TPM-kiipi pole</translation>
         </message>
         <message>
-            <source>Not offered: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
-            <translation>Ei pakuta: turvakiip ilma PIN-koodita (Windowsi vaikesäte). See avab ketta igaühele, kes arvuti sisse lülitab.</translation>
-        </message>
-        <message>
             <source>%1 uses all three, in this order.</source>
             <translation>%1 kasutab kõiki kolme, selles järjekorras.</translation>
         </message>
@@ -18713,6 +18765,10 @@
         <message>
             <source>Start-up keeps asking for your disk password, as it does now.</source>
             <translation>Käivitamisel küsitakse endiselt sinu kettaparooli, nagu praegu.</translation>
+        </message>
+        <message>
+            <source>Not offered here: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
+            <translation>Siin ei pakuta: turvakiip ilma PIN-koodita (Windowsi vaikesäte). See avab ketta igaühele, kes arvuti sisse lülitab.</translation>
         </message>
     </context>
     <context>

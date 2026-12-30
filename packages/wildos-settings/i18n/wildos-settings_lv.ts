@@ -1190,6 +1190,62 @@
             <source>Makes some attacks harder. Unsaved work is lost, and a faulty driver can set it off.</source>
             <translation>Apgrūtina dažus uzbrukumus. Nesaglabātais darbs tiek zaudēts, un restartēšanu var izraisīt arī bojāts draiveris.</translation>
         </message>
+        <message>
+            <source>When this PC starts</source>
+            <translation>Kad šis dators startē</translation>
+        </message>
+        <message>
+            <source>Open the disk without a password</source>
+            <translation>Atvērt disku bez paroles</translation>
+        </message>
+        <message>
+            <source>This PC's security chip (TPM) opens the disk by itself. Weaker than a password, or a PIN with the chip.</source>
+            <translation>Šī datora drošības mikroshēma (TPM) atver disku pati. Tas ir vājāk nekā parole vai PIN kopā ar mikroshēmu.</translation>
+        </message>
+        <message>
+            <source>Your YubiKey opens this disk, so it can't be used as well.</source>
+            <translation>Šo disku atver jūsu YubiKey, tāpēc šo iespēju nevar izmantot vienlaikus.</translation>
+        </message>
+        <message>
+            <source>Turn on Secure Boot first.</source>
+            <translation>Vispirms ieslēdziet Secure Boot.</translation>
+        </message>
+        <message>
+            <source>Open the disk without a password?</source>
+            <translation>Vai atvērt disku bez paroles?</translation>
+        </message>
+        <message>
+            <source>This is weaker than a password or PIN. You won't be asked for anything when the PC starts, so anyone who has it gets as far as the sign-in screen with the disk already unlocked. An advanced hacker may be able to get past that.</source>
+            <translation>Tas ir vājāk nekā parole vai PIN. Datoram startējot, jums neko neprasīs, tāpēc ikviens, kura rīcībā ir dators, nokļūst līdz pierakstīšanās ekrānam ar jau atslēgtu disku. Pieredzējis hakeris, iespējams, spēj tikt garām arī tam.</translation>
+        </message>
+        <message>
+            <source>If someone takes only the drive out, your files are still protected. Your disk password and recovery key keep working.</source>
+            <translation>Ja kāds paņem tikai disku, jūsu faili joprojām ir aizsargāti. Diska parole un atkopšanas atslēga joprojām darbojas.</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it.</source>
+            <translation>Jūsu startēšanas PIN vairs nedarbosies, jo mikroshēmai tas nebūs vajadzīgs.</translation>
+        </message>
+        <message>
+            <source>The disk opens by itself from the next start</source>
+            <translation>No nākamās startēšanas disks atvērsies pats</translation>
+        </message>
+        <message>
+            <source>If the chip ever refuses, start-up asks for your disk password as before.</source>
+            <translation>Ja mikroshēma kādreiz atsaka, startēšanas laikā tiek prasīta diska parole, tāpat kā iepriekš.</translation>
+        </message>
+        <message>
+            <source>Setting up the chip. This can take a few minutes.</source>
+            <translation>Notiek mikroshēmas iestatīšana. Tas var aizņemt dažas minūtes.</translation>
+        </message>
+        <message>
+            <source>Open without a password</source>
+            <translation>Atvērt bez paroles</translation>
+        </message>
+        <message>
+            <source>Keep it as it is</source>
+            <translation>Atstāt, kā ir</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -18616,8 +18672,8 @@
             <translation>Drošības mikroshēma uz mātesplates glabā diska atslēgas kopiju. Tā to izsniedz tikai tad, ja PIN ir pareizs un startēšana atbilst tam, ko atļauj Secure Boot.</translation>
         </message>
         <message>
-            <source>Never used without a PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
-            <translation>Nekad netiek izmantota bez PIN. Mikroshēma bez PIN atver disku ikvienam, kas ieslēdz datoru.</translation>
+            <source>Only as good as the PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
+            <translation>Tikai tik drošs, cik drošs ir PIN. Mikroshēma bez PIN atver disku ikvienam, kas ieslēdz datoru.</translation>
         </message>
     </context>
     <context>
@@ -18694,10 +18750,6 @@
             <translation>Nav šajā datorā: nav TPM mikroshēmas</translation>
         </message>
         <message>
-            <source>Not offered: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
-            <translation>Netiek piedāvāts: drošības mikroshēma bez PIN (Windows noklusējums). Tā atver disku ikvienam, kas ieslēdz datoru.</translation>
-        </message>
-        <message>
             <source>%1 uses all three, in this order.</source>
             <translation>%1 izmanto visas trīs šādā secībā.</translation>
         </message>
@@ -18728,6 +18780,10 @@
         <message>
             <source>Start-up keeps asking for your disk password, as it does now.</source>
             <translation>Startēšanas laikā joprojām tiek prasīta jūsu diska parole, tāpat kā tagad.</translation>
+        </message>
+        <message>
+            <source>Not offered here: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
+            <translation>Šeit netiek piedāvāts: drošības mikroshēma bez PIN (Windows noklusējums). Tā atver disku ikvienam, kas ieslēdz datoru.</translation>
         </message>
     </context>
     <context>

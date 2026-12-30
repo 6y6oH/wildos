@@ -1190,6 +1190,62 @@
             <source>Makes some attacks harder. Unsaved work is lost, and a faulty driver can set it off.</source>
             <translation>Pinapahirap ang ilang pag-atake. Mawawala ang hindi na-save na gawa, at puwede itong ma-trigger ng sirang driver.</translation>
         </message>
+        <message>
+            <source>When this PC starts</source>
+            <translation>Kapag nagsimula ang PC na ito</translation>
+        </message>
+        <message>
+            <source>Open the disk without a password</source>
+            <translation>Buksan ang disk nang walang password</translation>
+        </message>
+        <message>
+            <source>This PC's security chip (TPM) opens the disk by itself. Weaker than a password, or a PIN with the chip.</source>
+            <translation>Kusang binubuksan ng security chip (TPM) ng PC na ito ang disk. Mas mahina ito kaysa sa password, o sa PIN kasama ang chip.</translation>
+        </message>
+        <message>
+            <source>Your YubiKey opens this disk, so it can't be used as well.</source>
+            <translation>Ang YubiKey mo ang nagbubukas sa disk na ito, kaya hindi ito puwedeng gamitin nang sabay.</translation>
+        </message>
+        <message>
+            <source>Turn on Secure Boot first.</source>
+            <translation>I-on muna ang Secure Boot.</translation>
+        </message>
+        <message>
+            <source>Open the disk without a password?</source>
+            <translation>Buksan ang disk nang walang password?</translation>
+        </message>
+        <message>
+            <source>This is weaker than a password or PIN. You won't be asked for anything when the PC starts, so anyone who has it gets as far as the sign-in screen with the disk already unlocked. An advanced hacker may be able to get past that.</source>
+            <translation>Mas mahina ito kaysa sa password o PIN. Walang hihingin sa iyo kapag nagsimula ang PC, kaya sinumang may hawak nito ay makakarating sa screen ng sign-in nang naka-unlock na ang disk. Maaaring malusutan iyon ng isang bihasang hacker.</translation>
+        </message>
+        <message>
+            <source>If someone takes only the drive out, your files are still protected. Your disk password and recovery key keep working.</source>
+            <translation>Kung drive lang ang kukunin ng isang tao, protektado pa rin ang mga file mo. Gagana pa rin ang password ng disk mo at recovery key.</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it.</source>
+            <translation>Hindi na gagana ang PIN mo sa start-up, dahil hindi na ito kakailanganin ng chip.</translation>
+        </message>
+        <message>
+            <source>The disk opens by itself from the next start</source>
+            <translation>Kusang magbubukas ang disk simula sa susunod na start</translation>
+        </message>
+        <message>
+            <source>If the chip ever refuses, start-up asks for your disk password as before.</source>
+            <translation>Kung tumanggi man ang chip, hihingin ng start-up ang password ng disk mo gaya ng dati.</translation>
+        </message>
+        <message>
+            <source>Setting up the chip. This can take a few minutes.</source>
+            <translation>Sine-set up ang chip. Maaaring tumagal ito nang ilang minuto.</translation>
+        </message>
+        <message>
+            <source>Open without a password</source>
+            <translation>Buksan nang walang password</translation>
+        </message>
+        <message>
+            <source>Keep it as it is</source>
+            <translation>Panatilihin kung ano ito</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -18601,8 +18657,8 @@
             <translation>May hawak na kopya ng key ng disk ang security chip sa motherboard. Ibinibigay lang nito ito kapag tama ang PIN at tugma ang start-up sa pinapayagan ng Secure Boot.</translation>
         </message>
         <message>
-            <source>Never used without a PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
-            <translation>Hindi kailanman ginagamit nang walang PIN. Binubuksan ng chip na walang PIN ang disk para sa sinumang mag-on sa PC.</translation>
+            <source>Only as good as the PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
+            <translation>Kasinghusay lang ng PIN. Binubuksan ng chip na walang PIN ang disk para sa sinumang mag-on sa PC.</translation>
         </message>
     </context>
     <context>
@@ -18679,10 +18735,6 @@
             <translation>Wala sa PC na ito: walang TPM chip</translation>
         </message>
         <message>
-            <source>Not offered: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
-            <translation>Hindi iniaalok: ang security chip nang walang PIN (default ng Windows). Binubuksan nito ang disk para sa sinumang mag-on sa PC.</translation>
-        </message>
-        <message>
             <source>%1 uses all three, in this order.</source>
             <translation>Ginagamit ng %1 ang tatlo, sa ganitong pagkakasunod.</translation>
         </message>
@@ -18713,6 +18765,10 @@
         <message>
             <source>Start-up keeps asking for your disk password, as it does now.</source>
             <translation>Patuloy na hihingin ng start-up ang password ng disk mo, gaya ngayon.</translation>
+        </message>
+        <message>
+            <source>Not offered here: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
+            <translation>Hindi iniaalok dito: ang security chip nang walang PIN (default ng Windows). Binubuksan nito ang disk para sa sinumang mag-on sa PC.</translation>
         </message>
     </context>
     <context>

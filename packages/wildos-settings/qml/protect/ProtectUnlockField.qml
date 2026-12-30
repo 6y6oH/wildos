@@ -16,6 +16,10 @@ ColumnLayout {
 
     signal accepted()
 
+    function takeFocus() {
+        field.forceActiveFocus();
+    }
+
     spacing: 6
 
     UI.Label {

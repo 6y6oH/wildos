@@ -1190,6 +1190,62 @@
             <source>Makes some attacks harder. Unsaved work is lost, and a faulty driver can set it off.</source>
             <translation>Ускладнює деякі атаки. Незбережену роботу буде втрачено, а спричинити перезавантаження може й несправний драйвер.</translation>
         </message>
+        <message>
+            <source>When this PC starts</source>
+            <translation>Коли цей ПК запускається</translation>
+        </message>
+        <message>
+            <source>Open the disk without a password</source>
+            <translation>Відкривати диск без пароля</translation>
+        </message>
+        <message>
+            <source>This PC's security chip (TPM) opens the disk by itself. Weaker than a password, or a PIN with the chip.</source>
+            <translation>Мікросхема безпеки (TPM) цього ПК сама відкриває диск. Це слабше, ніж пароль або PIN-код разом із мікросхемою.</translation>
+        </message>
+        <message>
+            <source>Your YubiKey opens this disk, so it can't be used as well.</source>
+            <translation>Цей диск відкривається вашим YubiKey, тому використовувати ще й цей спосіб не можна.</translation>
+        </message>
+        <message>
+            <source>Turn on Secure Boot first.</source>
+            <translation>Спочатку ввімкніть безпечне завантаження.</translation>
+        </message>
+        <message>
+            <source>Open the disk without a password?</source>
+            <translation>Відкривати диск без пароля?</translation>
+        </message>
+        <message>
+            <source>This is weaker than a password or PIN. You won't be asked for anything when the PC starts, so anyone who has it gets as far as the sign-in screen with the disk already unlocked. An advanced hacker may be able to get past that.</source>
+            <translation>Це слабше, ніж пароль або PIN-код. Під час запуску ПК у вас нічого не запитають, тому той, у кого опиниться цей ПК, дійде до екрана входу з уже розблокованим диском. Досвідчений хакер, можливо, зуміє пройти й далі.</translation>
+        </message>
+        <message>
+            <source>If someone takes only the drive out, your files are still protected. Your disk password and recovery key keep working.</source>
+            <translation>Якщо хтось вийме лише накопичувач, ваші файли залишаться захищеними. Пароль диска та ключ відновлення й далі працюватимуть.</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it.</source>
+            <translation>Ваш PIN-код запуску перестане діяти, бо мікросхемі він не потрібен.</translation>
+        </message>
+        <message>
+            <source>The disk opens by itself from the next start</source>
+            <translation>З наступного запуску диск відкриватиметься сам</translation>
+        </message>
+        <message>
+            <source>If the chip ever refuses, start-up asks for your disk password as before.</source>
+            <translation>Якщо мікросхема колись відмовить, під час запуску, як і раніше, буде запитано пароль диска.</translation>
+        </message>
+        <message>
+            <source>Setting up the chip. This can take a few minutes.</source>
+            <translation>Налаштування мікросхеми. Це може тривати кілька хвилин.</translation>
+        </message>
+        <message>
+            <source>Open without a password</source>
+            <translation>Відкривати без пароля</translation>
+        </message>
+        <message>
+            <source>Keep it as it is</source>
+            <translation>Залишити як є</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -18616,8 +18672,8 @@
             <translation>Мікросхема безпеки на материнській платі зберігає копію ключа диска. Вона віддає його, лише коли PIN-код правильний і запуск відповідає тому, що дозволяє безпечне завантаження.</translation>
         </message>
         <message>
-            <source>Never used without a PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
-            <translation>Ніколи не використовується без PIN-коду. Мікросхема без PIN-коду відкриває диск будь-кому, хто вмикає ПК.</translation>
+            <source>Only as good as the PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
+            <translation>Надійно лише настільки, наскільки надійний PIN-код. Мікросхема без PIN-коду відкриває диск будь-кому, хто вмикає ПК.</translation>
         </message>
     </context>
     <context>
@@ -18694,10 +18750,6 @@
             <translation>Недоступно на цьому ПК: немає мікросхеми TPM</translation>
         </message>
         <message>
-            <source>Not offered: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
-            <translation>Не пропонується: мікросхема безпеки без PIN-коду (типово у Windows). Вона відкриває диск будь-кому, хто вмикає ПК.</translation>
-        </message>
-        <message>
             <source>%1 uses all three, in this order.</source>
             <translation>%1 використовує всі три в такому порядку.</translation>
         </message>
@@ -18728,6 +18780,10 @@
         <message>
             <source>Start-up keeps asking for your disk password, as it does now.</source>
             <translation>Під час запуску й надалі запитується пароль диска, як і зараз.</translation>
+        </message>
+        <message>
+            <source>Not offered here: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
+            <translation>Тут не пропонується: мікросхема безпеки без PIN-коду (типово у Windows). Вона відкриває диск будь-кому, хто вмикає ПК.</translation>
         </message>
     </context>
     <context>

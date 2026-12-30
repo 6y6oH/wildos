@@ -1190,6 +1190,62 @@
             <source>Makes some attacks harder. Unsaved work is lost, and a faulty driver can set it off.</source>
             <translation>சில தாக்குதல்களைக் கடினமாக்கும். சேமிக்காத வேலை இழக்கப்படும், மேலும் பழுதான இயக்கியும் இதைத் தூண்டக்கூடும்.</translation>
         </message>
+        <message>
+            <source>When this PC starts</source>
+            <translation>இந்தக் கணினி தொடங்கும்போது</translation>
+        </message>
+        <message>
+            <source>Open the disk without a password</source>
+            <translation>கடவுச்சொல் இல்லாமல் வட்டைத் திற</translation>
+        </message>
+        <message>
+            <source>This PC's security chip (TPM) opens the disk by itself. Weaker than a password, or a PIN with the chip.</source>
+            <translation>இந்தக் கணினியின் பாதுகாப்புச் சிப் (TPM) தானாகவே வட்டைத் திறக்கிறது. கடவுச்சொல்லை விடவோ, சிப்புடன் கூடிய PIN ஐ விடவோ பலவீனமானது.</translation>
+        </message>
+        <message>
+            <source>Your YubiKey opens this disk, so it can't be used as well.</source>
+            <translation>உங்கள் YubiKey இந்த வட்டைத் திறக்கிறது, எனவே இதையும் சேர்த்துப் பயன்படுத்த முடியாது.</translation>
+        </message>
+        <message>
+            <source>Turn on Secure Boot first.</source>
+            <translation>முதலில் Secure Boot ஐ இயக்கவும்.</translation>
+        </message>
+        <message>
+            <source>Open the disk without a password?</source>
+            <translation>கடவுச்சொல் இல்லாமல் வட்டைத் திறக்கவா?</translation>
+        </message>
+        <message>
+            <source>This is weaker than a password or PIN. You won't be asked for anything when the PC starts, so anyone who has it gets as far as the sign-in screen with the disk already unlocked. An advanced hacker may be able to get past that.</source>
+            <translation>இது கடவுச்சொல் அல்லது PIN ஐ விடப் பலவீனமானது. கணினி தொடங்கும்போது உங்களிடம் எதுவும் கேட்கப்படாது, எனவே கணினியை வைத்திருக்கும் எவரும், வட்டு ஏற்கனவே திறக்கப்பட்ட நிலையில் உள்நுழைவுத் திரை வரை செல்ல முடியும். திறமையான ஹேக்கர் ஒருவரால் அதையும் தாண்ட முடியலாம்.</translation>
+        </message>
+        <message>
+            <source>If someone takes only the drive out, your files are still protected. Your disk password and recovery key keep working.</source>
+            <translation>யாராவது டிரைவை மட்டும் எடுத்துச் சென்றால், உங்கள் கோப்புகள் இன்னும் பாதுகாப்பாகவே இருக்கும். உங்கள் வட்டுக் கடவுச்சொல்லும் மீட்புச் சாவியும் தொடர்ந்து செயல்படும்.</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it.</source>
+            <translation>சிப்புக்கு அது தேவைப்படாததால், உங்கள் தொடக்க PIN இனி செயல்படாது.</translation>
+        </message>
+        <message>
+            <source>The disk opens by itself from the next start</source>
+            <translation>அடுத்த தொடக்கத்திலிருந்து வட்டு தானாகவே திறக்கும்</translation>
+        </message>
+        <message>
+            <source>If the chip ever refuses, start-up asks for your disk password as before.</source>
+            <translation>சிப் எப்போதாவது மறுத்தால், தொடக்கத்தில் முன்பு போலவே உங்கள் வட்டுக் கடவுச்சொல் கேட்கப்படும்.</translation>
+        </message>
+        <message>
+            <source>Setting up the chip. This can take a few minutes.</source>
+            <translation>சிப் அமைக்கப்படுகிறது. இதற்குச் சில நிமிடங்கள் ஆகலாம்.</translation>
+        </message>
+        <message>
+            <source>Open without a password</source>
+            <translation>கடவுச்சொல் இல்லாமல் திற</translation>
+        </message>
+        <message>
+            <source>Keep it as it is</source>
+            <translation>இப்படியே வைத்திரு</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -18601,8 +18657,8 @@
             <translation>மதர்போர்டில் உள்ள பாதுகாப்புச் சிப் வட்டுச் சாவியின் நகலை வைத்திருக்கிறது. PIN சரியாக இருந்து, தொடக்கம் Secure Boot அனுமதிப்பதுடன் பொருந்தும்போது மட்டுமே அதைக் கொடுக்கும்.</translation>
         </message>
         <message>
-            <source>Never used without a PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
-            <translation>PIN இல்லாமல் ஒருபோதும் பயன்படுத்தப்படாது. PIN இல்லாத சிப், கணினியை இயக்கும் எவருக்கும் வட்டைத் திறந்துவிடும்.</translation>
+            <source>Only as good as the PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
+            <translation>PIN எவ்வளவு நல்லதோ அவ்வளவுதான் இதுவும். PIN இல்லாத சிப், கணினியை இயக்கும் எவருக்கும் வட்டைத் திறந்துவிடும்.</translation>
         </message>
     </context>
     <context>
@@ -18679,10 +18735,6 @@
             <translation>இந்தக் கணினியில் இல்லை: TPM சிப் இல்லை</translation>
         </message>
         <message>
-            <source>Not offered: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
-            <translation>வழங்கப்படவில்லை: PIN இல்லாத பாதுகாப்புச் சிப் (Windows இன் இயல்புநிலை). கணினியை இயக்கும் எவருக்கும் அது வட்டைத் திறந்துவிடும்.</translation>
-        </message>
-        <message>
             <source>%1 uses all three, in this order.</source>
             <translation>%1 மூன்றையும் இந்த வரிசையில் பயன்படுத்துகிறது.</translation>
         </message>
@@ -18713,6 +18765,10 @@
         <message>
             <source>Start-up keeps asking for your disk password, as it does now.</source>
             <translation>இப்போது போலவே, தொடக்கத்தில் உங்கள் வட்டுக் கடவுச்சொல் தொடர்ந்து கேட்கப்படும்.</translation>
+        </message>
+        <message>
+            <source>Not offered here: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
+            <translation>இங்கே வழங்கப்படவில்லை: PIN இல்லாத பாதுகாப்புச் சிப் (Windows இன் இயல்புநிலை). கணினியை இயக்கும் எவருக்கும் அது வட்டைத் திறந்துவிடும்.</translation>
         </message>
     </context>
     <context>

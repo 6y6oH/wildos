@@ -1190,6 +1190,62 @@
             <source>Makes some attacks harder. Unsaved work is lost, and a faulty driver can set it off.</source>
             <translation>Îngreunează unele atacuri. Lucrările nesalvate se pierd, iar un driver defect poate declanșa repornirea.</translation>
         </message>
+        <message>
+            <source>When this PC starts</source>
+            <translation>Când pornește acest PC</translation>
+        </message>
+        <message>
+            <source>Open the disk without a password</source>
+            <translation>Deschidere disc fără parolă</translation>
+        </message>
+        <message>
+            <source>This PC's security chip (TPM) opens the disk by itself. Weaker than a password, or a PIN with the chip.</source>
+            <translation>Cipul de securitate (TPM) al acestui PC deschide singur discul. Mai slab decât o parolă sau decât un PIN împreună cu cipul.</translation>
+        </message>
+        <message>
+            <source>Your YubiKey opens this disk, so it can't be used as well.</source>
+            <translation>YubiKey-ul dvs. deschide acest disc, deci această opțiune nu poate fi folosită în același timp.</translation>
+        </message>
+        <message>
+            <source>Turn on Secure Boot first.</source>
+            <translation>Activați mai întâi Boot securizat.</translation>
+        </message>
+        <message>
+            <source>Open the disk without a password?</source>
+            <translation>Deschideți discul fără parolă?</translation>
+        </message>
+        <message>
+            <source>This is weaker than a password or PIN. You won't be asked for anything when the PC starts, so anyone who has it gets as far as the sign-in screen with the disk already unlocked. An advanced hacker may be able to get past that.</source>
+            <translation>Este mai slab decât o parolă sau un PIN. Nu vi se va cere nimic la pornirea PC-ului, așa că oricine îl are ajunge până la ecranul de conectare cu discul deja deblocat. Un hacker avansat ar putea trece de el.</translation>
+        </message>
+        <message>
+            <source>If someone takes only the drive out, your files are still protected. Your disk password and recovery key keep working.</source>
+            <translation>Dacă cineva scoate doar unitatea, fișierele dvs. sunt în continuare protejate. Parola discului și cheia de recuperare funcționează în continuare.</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it.</source>
+            <translation>PIN-ul de pornire nu va mai funcționa, deoarece cipul nu va avea nevoie de el.</translation>
+        </message>
+        <message>
+            <source>The disk opens by itself from the next start</source>
+            <translation>Discul se deschide singur începând de la următoarea pornire</translation>
+        </message>
+        <message>
+            <source>If the chip ever refuses, start-up asks for your disk password as before.</source>
+            <translation>Dacă cipul refuză vreodată, la pornire se cere parola discului, ca înainte.</translation>
+        </message>
+        <message>
+            <source>Setting up the chip. This can take a few minutes.</source>
+            <translation>Se configurează cipul. Poate dura câteva minute.</translation>
+        </message>
+        <message>
+            <source>Open without a password</source>
+            <translation>Deschidere fără parolă</translation>
+        </message>
+        <message>
+            <source>Keep it as it is</source>
+            <translation>Păstrați așa cum este</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -18616,8 +18672,8 @@
             <translation>Cipul de securitate de pe placa de bază păstrează o copie a cheii discului. O predă doar când PIN-ul este corect și pornirea se potrivește cu ce permite Boot securizat.</translation>
         </message>
         <message>
-            <source>Never used without a PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
-            <translation>Niciodată folosit fără PIN. Un cip fără PIN deschide discul pentru oricine pornește PC-ul.</translation>
+            <source>Only as good as the PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
+            <translation>Este doar la fel de bun ca PIN-ul. Un cip fără PIN deschide discul pentru oricine pornește PC-ul.</translation>
         </message>
     </context>
     <context>
@@ -18694,10 +18750,6 @@
             <translation>Nu pe acest PC: fără cip TPM</translation>
         </message>
         <message>
-            <source>Not offered: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
-            <translation>Neoferit: cipul de securitate fără PIN (implicit în Windows). Deschide discul pentru oricine pornește PC-ul.</translation>
-        </message>
-        <message>
             <source>%1 uses all three, in this order.</source>
             <translation>%1 le folosește pe toate trei, în această ordine.</translation>
         </message>
@@ -18728,6 +18780,10 @@
         <message>
             <source>Start-up keeps asking for your disk password, as it does now.</source>
             <translation>La pornire se cere în continuare parola discului, ca acum.</translation>
+        </message>
+        <message>
+            <source>Not offered here: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
+            <translation>Neoferit aici: cipul de securitate fără PIN (implicit în Windows). Deschide discul pentru oricine pornește PC-ul.</translation>
         </message>
     </context>
     <context>

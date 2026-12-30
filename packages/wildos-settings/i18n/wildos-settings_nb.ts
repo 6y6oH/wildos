@@ -1190,6 +1190,62 @@
             <source>Makes some attacks harder. Unsaved work is lost, and a faulty driver can set it off.</source>
             <translation>Gjør noen angrep vanskeligere. Arbeid som ikke er lagret, går tapt, og en driver med feil kan utløse det.</translation>
         </message>
+        <message>
+            <source>When this PC starts</source>
+            <translation>Når denne PC-en starter</translation>
+        </message>
+        <message>
+            <source>Open the disk without a password</source>
+            <translation>Åpne disken uten passord</translation>
+        </message>
+        <message>
+            <source>This PC's security chip (TPM) opens the disk by itself. Weaker than a password, or a PIN with the chip.</source>
+            <translation>Sikkerhetsbrikken (TPM) i denne PC-en åpner disken av seg selv. Svakere enn et passord, eller en PIN-kode sammen med brikken.</translation>
+        </message>
+        <message>
+            <source>Your YubiKey opens this disk, so it can't be used as well.</source>
+            <translation>YubiKey-en din åpner denne disken, så dette kan ikke brukes i tillegg.</translation>
+        </message>
+        <message>
+            <source>Turn on Secure Boot first.</source>
+            <translation>Slå på Sikker oppstart først.</translation>
+        </message>
+        <message>
+            <source>Open the disk without a password?</source>
+            <translation>Vil du åpne disken uten passord?</translation>
+        </message>
+        <message>
+            <source>This is weaker than a password or PIN. You won't be asked for anything when the PC starts, so anyone who has it gets as far as the sign-in screen with the disk already unlocked. An advanced hacker may be able to get past that.</source>
+            <translation>Dette er svakere enn et passord eller en PIN-kode. Du blir ikke spurt om noe når PC-en starter, så den som har PC-en, kommer helt til påloggingsskjermen med disken allerede låst opp. En avansert hacker kan kanskje komme seg forbi den.</translation>
+        </message>
+        <message>
+            <source>If someone takes only the drive out, your files are still protected. Your disk password and recovery key keep working.</source>
+            <translation>Hvis noen bare tar ut disken, er filene dine fortsatt beskyttet. Diskpassordet og gjenopprettingsnøkkelen virker som før.</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it.</source>
+            <translation>PIN-koden for oppstart slutter å virke, fordi brikken ikke trenger den.</translation>
+        </message>
+        <message>
+            <source>The disk opens by itself from the next start</source>
+            <translation>Disken åpnes av seg selv fra neste oppstart</translation>
+        </message>
+        <message>
+            <source>If the chip ever refuses, start-up asks for your disk password as before.</source>
+            <translation>Hvis brikken noen gang nekter, ber oppstarten om diskpassordet ditt som før.</translation>
+        </message>
+        <message>
+            <source>Setting up the chip. This can take a few minutes.</source>
+            <translation>Setter opp brikken. Dette kan ta noen minutter.</translation>
+        </message>
+        <message>
+            <source>Open without a password</source>
+            <translation>Åpne uten passord</translation>
+        </message>
+        <message>
+            <source>Keep it as it is</source>
+            <translation>Behold som det er</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -18601,8 +18657,8 @@
             <translation>Sikkerhetsbrikken på hovedkortet har en kopi av disknøkkelen. Den gir den bare fra seg når PIN-koden er riktig og oppstarten stemmer med det Sikker oppstart tillater.</translation>
         </message>
         <message>
-            <source>Never used without a PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
-            <translation>Brukes aldri uten PIN-kode. En brikke uten PIN-kode åpner disken for hvem som helst som slår på PC-en.</translation>
+            <source>Only as good as the PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
+            <translation>Bare så god som PIN-koden. En brikke uten PIN-kode åpner disken for hvem som helst som slår på PC-en.</translation>
         </message>
     </context>
     <context>
@@ -18679,10 +18735,6 @@
             <translation>Ikke på denne PC-en: ingen TPM-brikke</translation>
         </message>
         <message>
-            <source>Not offered: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
-            <translation>Tilbys ikke: sikkerhetsbrikken uten PIN-kode (standard i Windows). Den åpner disken for alle som slår på PC-en.</translation>
-        </message>
-        <message>
             <source>%1 uses all three, in this order.</source>
             <translation>%1 bruker alle tre, i denne rekkefølgen.</translation>
         </message>
@@ -18713,6 +18765,10 @@
         <message>
             <source>Start-up keeps asking for your disk password, as it does now.</source>
             <translation>Oppstarten fortsetter å be om diskpassordet, slik den gjør nå.</translation>
+        </message>
+        <message>
+            <source>Not offered here: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
+            <translation>Tilbys ikke her: sikkerhetsbrikken uten PIN-kode (standard i Windows). Den åpner disken for alle som slår på PC-en.</translation>
         </message>
     </context>
     <context>

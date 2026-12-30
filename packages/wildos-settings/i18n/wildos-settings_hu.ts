@@ -1190,6 +1190,62 @@
             <source>Makes some attacks harder. Unsaved work is lost, and a faulty driver can set it off.</source>
             <translation>Megnehezít egyes támadásokat. A nem mentett munka elvész, és egy hibás illesztőprogram is kiválthatja az újraindítást.</translation>
         </message>
+        <message>
+            <source>When this PC starts</source>
+            <translation>A számítógép indításakor</translation>
+        </message>
+        <message>
+            <source>Open the disk without a password</source>
+            <translation>A lemez megnyitása jelszó nélkül</translation>
+        </message>
+        <message>
+            <source>This PC's security chip (TPM) opens the disk by itself. Weaker than a password, or a PIN with the chip.</source>
+            <translation>A számítógép biztonsági chipje (TPM) magától megnyitja a lemezt. Ez gyengébb, mint egy jelszó, vagy egy PIN-kód a chippel.</translation>
+        </message>
+        <message>
+            <source>Your YubiKey opens this disk, so it can't be used as well.</source>
+            <translation>Ezt a lemezt a YubiKey nyitja meg, ezért ez nem használható mellette.</translation>
+        </message>
+        <message>
+            <source>Turn on Secure Boot first.</source>
+            <translation>Először kapcsolja be a biztonságos rendszerindítást.</translation>
+        </message>
+        <message>
+            <source>Open the disk without a password?</source>
+            <translation>Megnyíljon a lemez jelszó nélkül?</translation>
+        </message>
+        <message>
+            <source>This is weaker than a password or PIN. You won't be asked for anything when the PC starts, so anyone who has it gets as far as the sign-in screen with the disk already unlocked. An advanced hacker may be able to get past that.</source>
+            <translation>Ez gyengébb, mint a jelszó vagy a PIN-kód. A számítógép indításakor semmit sem kér, így bárki, akinél a gép van, eljut a bejelentkezési képernyőig, miközben a lemez már fel van oldva. Egy haladó hacker esetleg azon is túljuthat.</translation>
+        </message>
+        <message>
+            <source>If someone takes only the drive out, your files are still protected. Your disk password and recovery key keep working.</source>
+            <translation>Ha valaki csak a meghajtót veszi ki, a fájljai továbbra is védettek. A lemezjelszó és a helyreállítási kulcs továbbra is működik.</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it.</source>
+            <translation>Az indítási PIN-kódja nem fog többé működni, mert a chipnek nem lesz rá szüksége.</translation>
+        </message>
+        <message>
+            <source>The disk opens by itself from the next start</source>
+            <translation>A következő indítástól a lemez magától megnyílik</translation>
+        </message>
+        <message>
+            <source>If the chip ever refuses, start-up asks for your disk password as before.</source>
+            <translation>Ha a chip valaha megtagadja, indításkor a lemezjelszót kéri, ahogy eddig.</translation>
+        </message>
+        <message>
+            <source>Setting up the chip. This can take a few minutes.</source>
+            <translation>A chip beállítása folyamatban. Ez néhány percig tarthat.</translation>
+        </message>
+        <message>
+            <source>Open without a password</source>
+            <translation>Megnyitás jelszó nélkül</translation>
+        </message>
+        <message>
+            <source>Keep it as it is</source>
+            <translation>Maradjon így</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -18586,8 +18642,8 @@
             <translation>Az alaplapon lévő biztonsági chip a lemezkulcs egy példányát őrzi. Csak akkor adja ki, ha a PIN-kód helyes, és az indítás megfelel annak, amit a Biztonságos rendszerindítás enged.</translation>
         </message>
         <message>
-            <source>Never used without a PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
-            <translation>Soha nem használjuk PIN-kód nélkül. Egy PIN-kód nélküli chip bárkinek megnyitja a lemezt, aki bekapcsolja a számítógépet.</translation>
+            <source>Only as good as the PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
+            <translation>Csak annyira jó, amennyire a PIN-kód. Egy PIN-kód nélküli chip bárkinek megnyitja a lemezt, aki bekapcsolja a számítógépet.</translation>
         </message>
     </context>
     <context>
@@ -18664,10 +18720,6 @@
             <translation>Ezen a számítógépen nem: nincs TPM-chip</translation>
         </message>
         <message>
-            <source>Not offered: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
-            <translation>Nem választható: a PIN-kód nélküli biztonsági chip (a Windows alapértelmezése). Bárkinek megnyitja a lemezt, aki bekapcsolja a számítógépet.</translation>
-        </message>
-        <message>
             <source>%1 uses all three, in this order.</source>
             <translation>A(z) %1 mindhármat használja, ebben a sorrendben.</translation>
         </message>
@@ -18698,6 +18750,10 @@
         <message>
             <source>Start-up keeps asking for your disk password, as it does now.</source>
             <translation>Indításkor továbbra is a lemezjelszavát kéri, ahogy most.</translation>
+        </message>
+        <message>
+            <source>Not offered here: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
+            <translation>Itt nem választható: a PIN-kód nélküli biztonsági chip (a Windows alapértelmezése). Bárkinek megnyitja a lemezt, aki bekapcsolja a számítógépet.</translation>
         </message>
     </context>
     <context>

@@ -1190,6 +1190,62 @@
             <source>Makes some attacks harder. Unsaved work is lost, and a faulty driver can set it off.</source>
             <translation>Vaikeuttaa joitakin hyökkäyksiä. Tallentamaton työ menetetään, ja viallinen ajuri voi laukaista uudelleenkäynnistyksen.</translation>
         </message>
+        <message>
+            <source>When this PC starts</source>
+            <translation>Kun tämä tietokone käynnistyy</translation>
+        </message>
+        <message>
+            <source>Open the disk without a password</source>
+            <translation>Avaa levy ilman salasanaa</translation>
+        </message>
+        <message>
+            <source>This PC's security chip (TPM) opens the disk by itself. Weaker than a password, or a PIN with the chip.</source>
+            <translation>Tämän tietokoneen turvasiru (TPM) avaa levyn itsestään. Se on heikompi kuin salasana tai PIN-koodi sirun kanssa.</translation>
+        </message>
+        <message>
+            <source>Your YubiKey opens this disk, so it can't be used as well.</source>
+            <translation>YubiKeysi avaa tämän levyn, joten tätä ei voi käyttää samanaikaisesti.</translation>
+        </message>
+        <message>
+            <source>Turn on Secure Boot first.</source>
+            <translation>Ota ensin käyttöön Suojattu käynnistys.</translation>
+        </message>
+        <message>
+            <source>Open the disk without a password?</source>
+            <translation>Avataanko levy ilman salasanaa?</translation>
+        </message>
+        <message>
+            <source>This is weaker than a password or PIN. You won't be asked for anything when the PC starts, so anyone who has it gets as far as the sign-in screen with the disk already unlocked. An advanced hacker may be able to get past that.</source>
+            <translation>Tämä on heikompi kuin salasana tai PIN-koodi. Sinulta ei kysytä mitään tietokoneen käynnistyessä, joten kuka tahansa, jolla kone on, pääsee kirjautumisnäyttöön asti levy valmiiksi avattuna. Taitava hakkeri saattaa päästä senkin ohi.</translation>
+        </message>
+        <message>
+            <source>If someone takes only the drive out, your files are still protected. Your disk password and recovery key keep working.</source>
+            <translation>Jos joku ottaa vain aseman, tiedostosi ovat yhä suojassa. Levyn salasana ja palautusavain toimivat edelleen.</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it.</source>
+            <translation>Käynnistyksen PIN-koodisi lakkaa toimimasta, koska siru ei tarvitse sitä.</translation>
+        </message>
+        <message>
+            <source>The disk opens by itself from the next start</source>
+            <translation>Levy avautuu itsestään seuraavasta käynnistyksestä alkaen</translation>
+        </message>
+        <message>
+            <source>If the chip ever refuses, start-up asks for your disk password as before.</source>
+            <translation>Jos siru joskus kieltäytyy, käynnistys pyytää levyn salasanaa kuten ennenkin.</translation>
+        </message>
+        <message>
+            <source>Setting up the chip. This can take a few minutes.</source>
+            <translation>Sirua määritetään. Tämä voi kestää muutaman minuutin.</translation>
+        </message>
+        <message>
+            <source>Open without a password</source>
+            <translation>Avaa ilman salasanaa</translation>
+        </message>
+        <message>
+            <source>Keep it as it is</source>
+            <translation>Pidä ennallaan</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -18601,8 +18657,8 @@
             <translation>Emolevyn turvasiru säilyttää kopiota levyn avaimesta. Se luovuttaa sen vain, kun PIN-koodi on oikein ja käynnistys vastaa sitä, mitä suojattu käynnistys sallii.</translation>
         </message>
         <message>
-            <source>Never used without a PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
-            <translation>Ei koskaan käytetä ilman PIN-koodia. Siru ilman PIN-koodia avaa levyn kenelle tahansa, joka käynnistää tietokoneen.</translation>
+            <source>Only as good as the PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
+            <translation>Vain niin hyvä kuin PIN-koodi. Siru ilman PIN-koodia avaa levyn kenelle tahansa, joka käynnistää tietokoneen.</translation>
         </message>
     </context>
     <context>
@@ -18679,10 +18735,6 @@
             <translation>Ei tässä tietokoneessa: ei TPM-sirua</translation>
         </message>
         <message>
-            <source>Not offered: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
-            <translation>Ei tarjota: turvasiru ilman PIN-koodia (Windowsin oletus). Se avaa levyn kenelle tahansa, joka käynnistää tietokoneen.</translation>
-        </message>
-        <message>
             <source>%1 uses all three, in this order.</source>
             <translation>%1 käyttää kaikkia kolmea tässä järjestyksessä.</translation>
         </message>
@@ -18713,6 +18765,10 @@
         <message>
             <source>Start-up keeps asking for your disk password, as it does now.</source>
             <translation>Käynnistys pyytää edelleen levysi salasanaa, kuten nytkin.</translation>
+        </message>
+        <message>
+            <source>Not offered here: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
+            <translation>Ei tarjota tässä: turvasiru ilman PIN-koodia (Windowsin oletus). Se avaa levyn kenelle tahansa, joka käynnistää tietokoneen.</translation>
         </message>
     </context>
     <context>

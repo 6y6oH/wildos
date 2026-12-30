@@ -1190,6 +1190,62 @@
             <source>Makes some attacks harder. Unsaved work is lost, and a faulty driver can set it off.</source>
             <translation>Maakt sommige aanvallen moeilijker. Niet-opgeslagen werk gaat verloren en ook een defect stuurprogramma kan de herstart veroorzaken.</translation>
         </message>
+        <message>
+            <source>When this PC starts</source>
+            <translation>Wanneer deze pc opstart</translation>
+        </message>
+        <message>
+            <source>Open the disk without a password</source>
+            <translation>De schijf openen zonder wachtwoord</translation>
+        </message>
+        <message>
+            <source>This PC's security chip (TPM) opens the disk by itself. Weaker than a password, or a PIN with the chip.</source>
+            <translation>De beveiligingschip (TPM) van deze pc opent de schijf vanzelf. Zwakker dan een wachtwoord, of een pincode met de chip.</translation>
+        </message>
+        <message>
+            <source>Your YubiKey opens this disk, so it can't be used as well.</source>
+            <translation>Je YubiKey opent deze schijf, dus dit kan niet ook worden gebruikt.</translation>
+        </message>
+        <message>
+            <source>Turn on Secure Boot first.</source>
+            <translation>Zet eerst Secure Boot aan.</translation>
+        </message>
+        <message>
+            <source>Open the disk without a password?</source>
+            <translation>De schijf openen zonder wachtwoord?</translation>
+        </message>
+        <message>
+            <source>This is weaker than a password or PIN. You won't be asked for anything when the PC starts, so anyone who has it gets as far as the sign-in screen with the disk already unlocked. An advanced hacker may be able to get past that.</source>
+            <translation>Dit is zwakker dan een wachtwoord of pincode. Er wordt niets gevraagd wanneer de pc opstart, dus iedereen die de pc heeft, komt tot aan het aanmeldscherm met de schijf al ontgrendeld. Een geavanceerde hacker kan daar mogelijk voorbij komen.</translation>
+        </message>
+        <message>
+            <source>If someone takes only the drive out, your files are still protected. Your disk password and recovery key keep working.</source>
+            <translation>Als iemand alleen de schijf eruit haalt, zijn je bestanden nog steeds beschermd. Je schijfwachtwoord en herstelsleutel blijven werken.</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it.</source>
+            <translation>Je opstartpincode werkt niet meer, omdat de chip die niet nodig heeft.</translation>
+        </message>
+        <message>
+            <source>The disk opens by itself from the next start</source>
+            <translation>De schijf opent vanzelf vanaf de volgende start</translation>
+        </message>
+        <message>
+            <source>If the chip ever refuses, start-up asks for your disk password as before.</source>
+            <translation>Als de chip ooit weigert, wordt bij het opstarten om je schijfwachtwoord gevraagd, zoals voorheen.</translation>
+        </message>
+        <message>
+            <source>Setting up the chip. This can take a few minutes.</source>
+            <translation>De chip instellen. Dit kan een paar minuten duren.</translation>
+        </message>
+        <message>
+            <source>Open without a password</source>
+            <translation>Openen zonder wachtwoord</translation>
+        </message>
+        <message>
+            <source>Keep it as it is</source>
+            <translation>Zo laten</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -18601,8 +18657,8 @@
             <translation>De beveiligingschip op het moederbord bewaart een kopie van de schijfsleutel. Hij geeft die alleen af als de pincode klopt en het opstarten overeenkomt met wat Secure Boot toestaat.</translation>
         </message>
         <message>
-            <source>Never used without a PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
-            <translation>Nooit gebruikt zonder pincode. Een chip zonder pincode opent de schijf voor iedereen die de pc aanzet.</translation>
+            <source>Only as good as the PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
+            <translation>Slechts zo goed als de pincode. Een chip zonder pincode opent de schijf voor iedereen die de pc aanzet.</translation>
         </message>
     </context>
     <context>
@@ -18679,10 +18735,6 @@
             <translation>Niet op deze pc: geen TPM-chip</translation>
         </message>
         <message>
-            <source>Not offered: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
-            <translation>Niet aangeboden: de beveiligingschip zonder pincode (de standaard van Windows). Die opent de schijf voor iedereen die de pc aanzet.</translation>
-        </message>
-        <message>
             <source>%1 uses all three, in this order.</source>
             <translation>%1 gebruikt ze alle drie, in deze volgorde.</translation>
         </message>
@@ -18713,6 +18765,10 @@
         <message>
             <source>Start-up keeps asking for your disk password, as it does now.</source>
             <translation>Bij het opstarten wordt nog steeds om je schijfwachtwoord gevraagd, zoals nu.</translation>
+        </message>
+        <message>
+            <source>Not offered here: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
+            <translation>Hier niet aangeboden: de beveiligingschip zonder pincode (de standaard van Windows). Die opent de schijf voor iedereen die de pc aanzet.</translation>
         </message>
     </context>
     <context>

@@ -1190,6 +1190,62 @@
             <source>Makes some attacks harder. Unsaved work is lost, and a faulty driver can set it off.</source>
             <translation>Försvårar vissa attacker. Osparat arbete går förlorat, och en felaktig drivrutin kan utlösa det.</translation>
         </message>
+        <message>
+            <source>When this PC starts</source>
+            <translation>När den här datorn startar</translation>
+        </message>
+        <message>
+            <source>Open the disk without a password</source>
+            <translation>Öppna disken utan lösenord</translation>
+        </message>
+        <message>
+            <source>This PC's security chip (TPM) opens the disk by itself. Weaker than a password, or a PIN with the chip.</source>
+            <translation>Datorns säkerhetschip (TPM) öppnar disken av sig själv. Svagare än ett lösenord, eller en PIN-kod tillsammans med chippet.</translation>
+        </message>
+        <message>
+            <source>Your YubiKey opens this disk, so it can't be used as well.</source>
+            <translation>Din YubiKey öppnar den här disken, så det här kan inte användas samtidigt.</translation>
+        </message>
+        <message>
+            <source>Turn on Secure Boot first.</source>
+            <translation>Slå på Säker start först.</translation>
+        </message>
+        <message>
+            <source>Open the disk without a password?</source>
+            <translation>Öppna disken utan lösenord?</translation>
+        </message>
+        <message>
+            <source>This is weaker than a password or PIN. You won't be asked for anything when the PC starts, so anyone who has it gets as far as the sign-in screen with the disk already unlocked. An advanced hacker may be able to get past that.</source>
+            <translation>Det här är svagare än ett lösenord eller en PIN-kod. Du tillfrågas inte om något när datorn startar, så den som har datorn kommer ända till inloggningsskärmen med disken redan upplåst. En avancerad hackare kan kanske ta sig förbi den.</translation>
+        </message>
+        <message>
+            <source>If someone takes only the drive out, your files are still protected. Your disk password and recovery key keep working.</source>
+            <translation>Om någon bara tar ut enheten är dina filer fortfarande skyddade. Ditt disklösenord och din återställningsnyckel fortsätter att fungera.</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it.</source>
+            <translation>Din PIN-kod vid start slutar att fungera, eftersom chippet inte behöver den.</translation>
+        </message>
+        <message>
+            <source>The disk opens by itself from the next start</source>
+            <translation>Disken öppnas av sig själv från och med nästa start</translation>
+        </message>
+        <message>
+            <source>If the chip ever refuses, start-up asks for your disk password as before.</source>
+            <translation>Om chippet någon gång vägrar frågar datorn vid start efter ditt disklösenord, precis som förut.</translation>
+        </message>
+        <message>
+            <source>Setting up the chip. This can take a few minutes.</source>
+            <translation>Konfigurerar chippet. Det kan ta några minuter.</translation>
+        </message>
+        <message>
+            <source>Open without a password</source>
+            <translation>Öppna utan lösenord</translation>
+        </message>
+        <message>
+            <source>Keep it as it is</source>
+            <translation>Behåll som det är</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -18601,8 +18657,8 @@
             <translation>Säkerhetschippet på moderkortet har en kopia av disknyckeln. Det lämnar bara ut den när PIN-koden är rätt och starten stämmer med vad säker start tillåter.</translation>
         </message>
         <message>
-            <source>Never used without a PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
-            <translation>Används aldrig utan PIN-kod. Ett chip utan PIN-kod öppnar disken för den som slår på datorn.</translation>
+            <source>Only as good as the PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
+            <translation>Bara så bra som PIN-koden. Ett chip utan PIN-kod öppnar disken för den som slår på datorn.</translation>
         </message>
     </context>
     <context>
@@ -18679,10 +18735,6 @@
             <translation>Inte på den här datorn: inget TPM-chip</translation>
         </message>
         <message>
-            <source>Not offered: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
-            <translation>Erbjuds inte: säkerhetschippet utan PIN-kod (standard i Windows). Det öppnar disken för vem som helst som slår på datorn.</translation>
-        </message>
-        <message>
             <source>%1 uses all three, in this order.</source>
             <translation>%1 använder alla tre, i den här ordningen.</translation>
         </message>
@@ -18713,6 +18765,10 @@
         <message>
             <source>Start-up keeps asking for your disk password, as it does now.</source>
             <translation>Vid start efterfrågas fortfarande ditt disklösenord, som nu.</translation>
+        </message>
+        <message>
+            <source>Not offered here: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
+            <translation>Erbjuds inte här: säkerhetschippet utan PIN-kod (standard i Windows). Det öppnar disken för vem som helst som slår på datorn.</translation>
         </message>
     </context>
     <context>

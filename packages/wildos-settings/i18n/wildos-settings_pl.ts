@@ -1190,6 +1190,62 @@
             <source>Makes some attacks harder. Unsaved work is lost, and a faulty driver can set it off.</source>
             <translation>Utrudnia niektóre ataki. Niezapisana praca zostanie utracona, a ponowne uruchomienie może wywołać także wadliwy sterownik.</translation>
         </message>
+        <message>
+            <source>When this PC starts</source>
+            <translation>Gdy ten komputer się uruchamia</translation>
+        </message>
+        <message>
+            <source>Open the disk without a password</source>
+            <translation>Otwieraj dysk bez hasła</translation>
+        </message>
+        <message>
+            <source>This PC's security chip (TPM) opens the disk by itself. Weaker than a password, or a PIN with the chip.</source>
+            <translation>Układ zabezpieczeń (TPM) tego komputera sam otwiera dysk. Słabsze niż hasło albo PIN razem z układem.</translation>
+        </message>
+        <message>
+            <source>Your YubiKey opens this disk, so it can't be used as well.</source>
+            <translation>Ten dysk otwiera Twój klucz YubiKey, więc nie można jednocześnie użyć tej opcji.</translation>
+        </message>
+        <message>
+            <source>Turn on Secure Boot first.</source>
+            <translation>Najpierw włącz bezpieczny rozruch.</translation>
+        </message>
+        <message>
+            <source>Open the disk without a password?</source>
+            <translation>Otwierać dysk bez hasła?</translation>
+        </message>
+        <message>
+            <source>This is weaker than a password or PIN. You won't be asked for anything when the PC starts, so anyone who has it gets as far as the sign-in screen with the disk already unlocked. An advanced hacker may be able to get past that.</source>
+            <translation>To jest słabsze niż hasło lub PIN. Przy uruchamianiu komputer nie zapyta o nic, więc każdy, kto go ma, dojdzie do ekranu logowania z już odblokowanym dyskiem. Zaawansowany haker może być w stanie go obejść.</translation>
+        </message>
+        <message>
+            <source>If someone takes only the drive out, your files are still protected. Your disk password and recovery key keep working.</source>
+            <translation>Jeśli ktoś wyjmie sam dysk, Twoje pliki nadal są chronione. Hasło do dysku i klucz odzyskiwania nadal działają.</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it.</source>
+            <translation>Twój PIN przy uruchamianiu przestanie działać, bo układ nie będzie go potrzebował.</translation>
+        </message>
+        <message>
+            <source>The disk opens by itself from the next start</source>
+            <translation>Od następnego uruchomienia dysk otworzy się sam</translation>
+        </message>
+        <message>
+            <source>If the chip ever refuses, start-up asks for your disk password as before.</source>
+            <translation>Jeśli układ kiedyś odmówi, przy uruchamianiu pojawi się jak dawniej prośba o hasło do dysku.</translation>
+        </message>
+        <message>
+            <source>Setting up the chip. This can take a few minutes.</source>
+            <translation>Konfigurowanie układu. To może potrwać kilka minut.</translation>
+        </message>
+        <message>
+            <source>Open without a password</source>
+            <translation>Otwieraj bez hasła</translation>
+        </message>
+        <message>
+            <source>Keep it as it is</source>
+            <translation>Pozostaw bez zmian</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -18616,8 +18672,8 @@
             <translation>Układ zabezpieczeń na płycie głównej przechowuje kopię klucza dysku. Przekazuje ją tylko wtedy, gdy PIN jest poprawny, a uruchamianie zgadza się z tym, na co pozwala bezpieczny rozruch.</translation>
         </message>
         <message>
-            <source>Never used without a PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
-            <translation>Nigdy nie jest używany bez kodu PIN. Układ bez kodu PIN otwiera dysk każdemu, kto włączy komputer.</translation>
+            <source>Only as good as the PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
+            <translation>Tylko tak dobre jak PIN. Układ bez kodu PIN otwiera dysk każdemu, kto włączy komputer.</translation>
         </message>
     </context>
     <context>
@@ -18694,10 +18750,6 @@
             <translation>Niedostępne na tym komputerze: brak układu TPM</translation>
         </message>
         <message>
-            <source>Not offered: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
-            <translation>Niedostępne: układ zabezpieczeń bez kodu PIN (domyślne ustawienie Windows). Otwiera dysk każdemu, kto włączy komputer.</translation>
-        </message>
-        <message>
             <source>%1 uses all three, in this order.</source>
             <translation>%1 używa wszystkich trzech, w tej kolejności.</translation>
         </message>
@@ -18728,6 +18780,10 @@
         <message>
             <source>Start-up keeps asking for your disk password, as it does now.</source>
             <translation>Przy uruchamianiu nadal pojawia się prośba o hasło do dysku, tak jak teraz.</translation>
+        </message>
+        <message>
+            <source>Not offered here: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
+            <translation>Tutaj niedostępne: układ zabezpieczeń bez kodu PIN (domyślne ustawienie Windows). Otwiera dysk każdemu, kto włączy komputer.</translation>
         </message>
     </context>
     <context>

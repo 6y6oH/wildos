@@ -236,7 +236,7 @@ ProtectPage {
                 qsTr("Start-up files changed while you were away: the chip spots it and keeps the key")
             ]
             how: qsTr("The security chip on the motherboard holds a copy of the disk key. It hands it over only when the PIN is right and start-up matches what Secure Boot allows.")
-            limit: qsTr("Never used without a PIN. A chip with no PIN opens the disk for whoever switches the PC on.")
+            limit: qsTr("Only as good as the PIN. A chip with no PIN opens the disk for whoever switches the PC on.")
         }
     }
 }

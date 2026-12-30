@@ -1190,6 +1190,62 @@
             <source>Makes some attacks harder. Unsaved work is lost, and a faulty driver can set it off.</source>
             <translation>Bazı saldırıları zorlaştırır. Kaydedilmemiş çalışmalar kaybolur ve hatalı bir sürücü bunu tetikleyebilir.</translation>
         </message>
+        <message>
+            <source>When this PC starts</source>
+            <translation>Bu bilgisayar başlarken</translation>
+        </message>
+        <message>
+            <source>Open the disk without a password</source>
+            <translation>Diski parolasız aç</translation>
+        </message>
+        <message>
+            <source>This PC's security chip (TPM) opens the disk by itself. Weaker than a password, or a PIN with the chip.</source>
+            <translation>Bu bilgisayarın güvenlik yongası (TPM) diski kendi kendine açar. Bir paroladan ya da yongayla birlikte kullanılan PIN'den daha zayıftır.</translation>
+        </message>
+        <message>
+            <source>Your YubiKey opens this disk, so it can't be used as well.</source>
+            <translation>Bu diski YubiKey'iniz açıyor, bu yüzden bu seçenek aynı anda kullanılamaz.</translation>
+        </message>
+        <message>
+            <source>Turn on Secure Boot first.</source>
+            <translation>Önce Güvenli Önyükleme'yi açın.</translation>
+        </message>
+        <message>
+            <source>Open the disk without a password?</source>
+            <translation>Disk parolasız açılsın mı?</translation>
+        </message>
+        <message>
+            <source>This is weaker than a password or PIN. You won't be asked for anything when the PC starts, so anyone who has it gets as far as the sign-in screen with the disk already unlocked. An advanced hacker may be able to get past that.</source>
+            <translation>Bu, parola veya PIN kullanmaktan daha zayıftır. Bilgisayar başlarken sizden hiçbir şey istenmez, bu yüzden bilgisayarı ele geçiren herkes, disk kilidi açılmış halde oturum açma ekranına kadar gelir. İleri düzey bir bilgisayar korsanı bunu da aşabilir.</translation>
+        </message>
+        <message>
+            <source>If someone takes only the drive out, your files are still protected. Your disk password and recovery key keep working.</source>
+            <translation>Birisi yalnızca sürücüyü çıkarıp alırsa dosyalarınız yine korunur. Disk parolanız ve kurtarma anahtarınız çalışmaya devam eder.</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it.</source>
+            <translation>Yonga ona ihtiyaç duymayacağı için başlangıç PIN'iniz artık çalışmaz.</translation>
+        </message>
+        <message>
+            <source>The disk opens by itself from the next start</source>
+            <translation>Disk bir sonraki başlatmadan itibaren kendi kendine açılır</translation>
+        </message>
+        <message>
+            <source>If the chip ever refuses, start-up asks for your disk password as before.</source>
+            <translation>Yonga herhangi bir zamanda reddederse başlangıçta eskisi gibi disk parolanız istenir.</translation>
+        </message>
+        <message>
+            <source>Setting up the chip. This can take a few minutes.</source>
+            <translation>Yonga kuruluyor. Bu birkaç dakika sürebilir.</translation>
+        </message>
+        <message>
+            <source>Open without a password</source>
+            <translation>Parolasız aç</translation>
+        </message>
+        <message>
+            <source>Keep it as it is</source>
+            <translation>Olduğu gibi bırak</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -18586,8 +18642,8 @@
             <translation>Anakarttaki güvenlik yongası disk anahtarının bir kopyasını tutar. Onu yalnızca PIN doğru olduğunda ve başlangıç Güvenli Önyükleme'nin izin verdiğiyle eşleştiğinde teslim eder.</translation>
         </message>
         <message>
-            <source>Never used without a PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
-            <translation>PIN olmadan asla kullanılmaz. PIN'siz bir yonga, bilgisayarı açan herkes için diski açar.</translation>
+            <source>Only as good as the PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
+            <translation>Ancak PIN kadar iyidir. PIN'siz bir yonga, bilgisayarı açan herkes için diski açar.</translation>
         </message>
     </context>
     <context>
@@ -18664,10 +18720,6 @@
             <translation>Bu bilgisayarda yok: TPM yongası yok</translation>
         </message>
         <message>
-            <source>Not offered: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
-            <translation>Sunulmayan: PIN'siz güvenlik yongası (Windows'un varsayılanı). Bilgisayarı açan herkes için diski açar.</translation>
-        </message>
-        <message>
             <source>%1 uses all three, in this order.</source>
             <translation>%1 üçünü de bu sırayla kullanır.</translation>
         </message>
@@ -18698,6 +18750,10 @@
         <message>
             <source>Start-up keeps asking for your disk password, as it does now.</source>
             <translation>Başlangıç, şu anda olduğu gibi disk parolanızı istemeye devam eder.</translation>
+        </message>
+        <message>
+            <source>Not offered here: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
+            <translation>Burada sunulmayan: PIN'siz güvenlik yongası (Windows'un varsayılanı). Bilgisayarı açan herkes için diski açar.</translation>
         </message>
     </context>
     <context>

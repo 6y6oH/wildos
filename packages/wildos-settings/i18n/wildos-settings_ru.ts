@@ -1190,6 +1190,62 @@
             <source>Makes some attacks harder. Unsaved work is lost, and a faulty driver can set it off.</source>
             <translation>Затрудняет некоторые атаки. Несохранённая работа будет потеряна, а перезапуск может вызвать и неисправный драйвер.</translation>
         </message>
+        <message>
+            <source>When this PC starts</source>
+            <translation>При запуске компьютера</translation>
+        </message>
+        <message>
+            <source>Open the disk without a password</source>
+            <translation>Открывать диск без пароля</translation>
+        </message>
+        <message>
+            <source>This PC's security chip (TPM) opens the disk by itself. Weaker than a password, or a PIN with the chip.</source>
+            <translation>Чип безопасности (TPM) этого компьютера сам открывает диск. Это слабее, чем пароль или ПИН-код вместе с чипом.</translation>
+        </message>
+        <message>
+            <source>Your YubiKey opens this disk, so it can't be used as well.</source>
+            <translation>Этот диск открывается вашим YubiKey, поэтому использовать ещё и этот способ нельзя.</translation>
+        </message>
+        <message>
+            <source>Turn on Secure Boot first.</source>
+            <translation>Сначала включите безопасную загрузку.</translation>
+        </message>
+        <message>
+            <source>Open the disk without a password?</source>
+            <translation>Открывать диск без пароля?</translation>
+        </message>
+        <message>
+            <source>This is weaker than a password or PIN. You won't be asked for anything when the PC starts, so anyone who has it gets as far as the sign-in screen with the disk already unlocked. An advanced hacker may be able to get past that.</source>
+            <translation>Это слабее, чем пароль или ПИН-код. При запуске компьютера у вас ничего не спросят, поэтому тот, у кого окажется компьютер, дойдёт до экрана входа с уже разблокированным диском. Опытный хакер, возможно, сумеет пройти и дальше.</translation>
+        </message>
+        <message>
+            <source>If someone takes only the drive out, your files are still protected. Your disk password and recovery key keep working.</source>
+            <translation>Если кто-то вынет только накопитель, ваши файлы останутся под защитой. Пароль диска и ключ восстановления продолжат работать.</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it.</source>
+            <translation>Ваш ПИН-код запуска перестанет действовать, потому что чипу он не понадобится.</translation>
+        </message>
+        <message>
+            <source>The disk opens by itself from the next start</source>
+            <translation>Со следующего запуска диск будет открываться сам</translation>
+        </message>
+        <message>
+            <source>If the chip ever refuses, start-up asks for your disk password as before.</source>
+            <translation>Если чип когда-нибудь откажет, при запуске, как и раньше, будет запрошен пароль диска.</translation>
+        </message>
+        <message>
+            <source>Setting up the chip. This can take a few minutes.</source>
+            <translation>Настройка чипа. Это может занять несколько минут.</translation>
+        </message>
+        <message>
+            <source>Open without a password</source>
+            <translation>Открывать без пароля</translation>
+        </message>
+        <message>
+            <source>Keep it as it is</source>
+            <translation>Оставить как есть</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -18616,8 +18672,8 @@
             <translation>Чип безопасности на материнской плате хранит копию ключа диска. Он выдаёт её, только если ПИН-код верен, а запуск соответствует тому, что разрешает безопасная загрузка.</translation>
         </message>
         <message>
-            <source>Never used without a PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
-            <translation>Никогда не используется без ПИН-кода. Чип без ПИН-кода открывает диск любому, кто включит компьютер.</translation>
+            <source>Only as good as the PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
+            <translation>Надёжно лишь настолько, насколько надёжен ПИН-код. Чип без ПИН-кода открывает диск любому, кто включит компьютер.</translation>
         </message>
     </context>
     <context>
@@ -18694,10 +18750,6 @@
             <translation>Недоступно на этом компьютере: нет чипа TPM</translation>
         </message>
         <message>
-            <source>Not offered: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
-            <translation>Не предлагается: чип безопасности без ПИН-кода (по умолчанию в Windows). Он открывает диск любому, кто включит компьютер.</translation>
-        </message>
-        <message>
             <source>%1 uses all three, in this order.</source>
             <translation>Уровень «%1» использует все три способа в таком порядке.</translation>
         </message>
@@ -18728,6 +18780,10 @@
         <message>
             <source>Start-up keeps asking for your disk password, as it does now.</source>
             <translation>При запуске по-прежнему запрашивается пароль диска, как сейчас.</translation>
+        </message>
+        <message>
+            <source>Not offered here: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
+            <translation>Здесь не предлагается: чип безопасности без ПИН-кода (по умолчанию в Windows). Он открывает диск любому, кто включит компьютер.</translation>
         </message>
     </context>
     <context>

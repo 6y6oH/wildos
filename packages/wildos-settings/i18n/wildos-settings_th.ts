@@ -1190,6 +1190,62 @@
             <source>Makes some attacks harder. Unsaved work is lost, and a faulty driver can set it off.</source>
             <translation>ทำให้การโจมตีบางอย่างยากขึ้น งานที่ยังไม่ได้บันทึกจะหายไป และไดรเวอร์ที่บกพร่องอาจเป็นสาเหตุให้เริ่มระบบใหม่ได้</translation>
         </message>
+        <message>
+            <source>When this PC starts</source>
+            <translation>เมื่อพีซีเครื่องนี้เริ่มทำงาน</translation>
+        </message>
+        <message>
+            <source>Open the disk without a password</source>
+            <translation>เปิดดิสก์โดยไม่ต้องใช้รหัสผ่าน</translation>
+        </message>
+        <message>
+            <source>This PC's security chip (TPM) opens the disk by itself. Weaker than a password, or a PIN with the chip.</source>
+            <translation>ชิปความปลอดภัย (TPM) ของพีซีเครื่องนี้จะเปิดดิสก์เอง ซึ่งปลอดภัยน้อยกว่าการใช้รหัสผ่าน หรือการใช้ PIN ร่วมกับชิป</translation>
+        </message>
+        <message>
+            <source>Your YubiKey opens this disk, so it can't be used as well.</source>
+            <translation>YubiKey ของคุณเปิดดิสก์นี้อยู่ จึงใช้ตัวเลือกนี้ร่วมด้วยไม่ได้</translation>
+        </message>
+        <message>
+            <source>Turn on Secure Boot first.</source>
+            <translation>เปิด Secure Boot ก่อน</translation>
+        </message>
+        <message>
+            <source>Open the disk without a password?</source>
+            <translation>เปิดดิสก์โดยไม่ต้องใช้รหัสผ่านหรือไม่</translation>
+        </message>
+        <message>
+            <source>This is weaker than a password or PIN. You won't be asked for anything when the PC starts, so anyone who has it gets as far as the sign-in screen with the disk already unlocked. An advanced hacker may be able to get past that.</source>
+            <translation>วิธีนี้ปลอดภัยน้อยกว่ารหัสผ่านหรือ PIN เมื่อพีซีเริ่มทำงานจะไม่มีการถามอะไรจากคุณ ดังนั้นใครก็ตามที่ได้พีซีเครื่องนี้ไปจะเข้าถึงหน้าจอลงชื่อเข้าใช้ได้โดยที่ดิสก์ปลดล็อกแล้ว แฮกเกอร์ระดับสูงอาจผ่านหน้าจอนั้นไปได้</translation>
+        </message>
+        <message>
+            <source>If someone takes only the drive out, your files are still protected. Your disk password and recovery key keep working.</source>
+            <translation>หากมีคนถอดเอาไปเฉพาะไดรฟ์ ไฟล์ของคุณจะยังได้รับการปกป้อง รหัสผ่านดิสก์และคีย์การกู้คืนของคุณยังใช้ได้ตามเดิม</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it.</source>
+            <translation>PIN เริ่มเครื่องของคุณจะใช้ไม่ได้อีก เพราะชิปไม่จำเป็นต้องใช้</translation>
+        </message>
+        <message>
+            <source>The disk opens by itself from the next start</source>
+            <translation>ดิสก์จะเปิดเองตั้งแต่การเริ่มระบบครั้งถัดไป</translation>
+        </message>
+        <message>
+            <source>If the chip ever refuses, start-up asks for your disk password as before.</source>
+            <translation>หากชิปปฏิเสธเมื่อใด ระบบจะถามรหัสผ่านดิสก์ตอนเริ่มเครื่องเหมือนเดิม</translation>
+        </message>
+        <message>
+            <source>Setting up the chip. This can take a few minutes.</source>
+            <translation>กำลังตั้งค่าชิป อาจใช้เวลาสองสามนาที</translation>
+        </message>
+        <message>
+            <source>Open without a password</source>
+            <translation>เปิดโดยไม่ต้องใช้รหัสผ่าน</translation>
+        </message>
+        <message>
+            <source>Keep it as it is</source>
+            <translation>ใช้แบบเดิมต่อไป</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -18586,8 +18642,8 @@
             <translation>ชิปความปลอดภัยบนเมนบอร์ดเก็บสำเนาคีย์ดิสก์ไว้ และจะส่งให้เฉพาะเมื่อ PIN ถูกต้องและการเริ่มต้นระบบตรงกับที่ Secure Boot อนุญาต</translation>
         </message>
         <message>
-            <source>Never used without a PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
-            <translation>ไม่เคยใช้โดยไม่มี PIN ชิปที่ไม่มี PIN จะเปิดดิสก์ให้ใครก็ตามที่เปิดพีซี</translation>
+            <source>Only as good as the PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
+            <translation>ดีได้เท่ากับ PIN เท่านั้น ชิปที่ไม่มี PIN จะเปิดดิสก์ให้ใครก็ตามที่เปิดพีซี</translation>
         </message>
     </context>
     <context>
@@ -18664,10 +18720,6 @@
             <translation>ไม่มีในพีซีเครื่องนี้: ไม่มีชิป TPM</translation>
         </message>
         <message>
-            <source>Not offered: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
-            <translation>ไม่มีให้เลือก: ชิปความปลอดภัยโดยไม่มี PIN (ค่าเริ่มต้นของ Windows) ซึ่งเปิดดิสก์ให้ใครก็ตามที่เปิดพีซี</translation>
-        </message>
-        <message>
             <source>%1 uses all three, in this order.</source>
             <translation>%1 ใช้ทั้งสามอย่างตามลำดับนี้</translation>
         </message>
@@ -18698,6 +18750,10 @@
         <message>
             <source>Start-up keeps asking for your disk password, as it does now.</source>
             <translation>การเริ่มเครื่องยังขอรหัสผ่านดิสก์ของคุณเหมือนตอนนี้</translation>
+        </message>
+        <message>
+            <source>Not offered here: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
+            <translation>ไม่มีให้เลือกที่นี่: ชิปความปลอดภัยโดยไม่มี PIN (ค่าเริ่มต้นของ Windows) ซึ่งเปิดดิสก์ให้ใครก็ตามที่เปิดพีซี</translation>
         </message>
     </context>
     <context>

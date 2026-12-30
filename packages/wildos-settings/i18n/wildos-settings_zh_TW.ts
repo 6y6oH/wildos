@@ -1190,6 +1190,62 @@
             <source>Makes some attacks harder. Unsaved work is lost, and a faulty driver can set it off.</source>
             <translation>讓某些攻擊更難得逞。未儲存的工作會遺失，有問題的驅動程式也可能觸發重新啟動。</translation>
         </message>
+        <message>
+            <source>When this PC starts</source>
+            <translation>這部電腦啟動時</translation>
+        </message>
+        <message>
+            <source>Open the disk without a password</source>
+            <translation>不用密碼解鎖磁碟</translation>
+        </message>
+        <message>
+            <source>This PC's security chip (TPM) opens the disk by itself. Weaker than a password, or a PIN with the chip.</source>
+            <translation>這部電腦的安全性晶片 (TPM) 會自行解鎖磁碟。安全性低於密碼，也低於 PIN 搭配晶片。</translation>
+        </message>
+        <message>
+            <source>Your YubiKey opens this disk, so it can't be used as well.</source>
+            <translation>您的 YubiKey 用於解鎖這個磁碟，因此無法同時使用此方式。</translation>
+        </message>
+        <message>
+            <source>Turn on Secure Boot first.</source>
+            <translation>請先開啟安全開機。</translation>
+        </message>
+        <message>
+            <source>Open the disk without a password?</source>
+            <translation>要不用密碼解鎖磁碟嗎？</translation>
+        </message>
+        <message>
+            <source>This is weaker than a password or PIN. You won't be asked for anything when the PC starts, so anyone who has it gets as far as the sign-in screen with the disk already unlocked. An advanced hacker may be able to get past that.</source>
+            <translation>這比密碼或 PIN 的安全性低。電腦啟動時不會要求您輸入任何內容，因此任何拿到這部電腦的人，都能在磁碟已經解鎖的情況下進到登入畫面。高階駭客也許能夠突破它。</translation>
+        </message>
+        <message>
+            <source>If someone takes only the drive out, your files are still protected. Your disk password and recovery key keep working.</source>
+            <translation>如果有人只把硬碟拆走，您的檔案仍然受到保護。您的磁碟密碼和復原金鑰仍然有效。</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it.</source>
+            <translation>您的開機 PIN 將失效，因為晶片不再需要它。</translation>
+        </message>
+        <message>
+            <source>The disk opens by itself from the next start</source>
+            <translation>從下次啟動起，磁碟會自行解鎖</translation>
+        </message>
+        <message>
+            <source>If the chip ever refuses, start-up asks for your disk password as before.</source>
+            <translation>如果晶片某次拒絕解鎖，開機時會像以前一樣要求輸入磁碟密碼。</translation>
+        </message>
+        <message>
+            <source>Setting up the chip. This can take a few minutes.</source>
+            <translation>正在設定晶片。這可能需要幾分鐘。</translation>
+        </message>
+        <message>
+            <source>Open without a password</source>
+            <translation>不用密碼解鎖</translation>
+        </message>
+        <message>
+            <source>Keep it as it is</source>
+            <translation>維持現狀</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -18586,8 +18642,8 @@
             <translation>主機板上的安全性晶片保存著磁碟金鑰的副本。只有在 PIN 正確且開機內容符合安全開機允許的狀態時，它才會交出金鑰。</translation>
         </message>
         <message>
-            <source>Never used without a PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
-            <translation>從不在沒有 PIN 的情況下使用。沒有 PIN 的晶片會為任何開機的人解鎖磁碟。</translation>
+            <source>Only as good as the PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
+            <translation>安全性完全取決於 PIN。沒有 PIN 的晶片會為任何開機的人解鎖磁碟。</translation>
         </message>
     </context>
     <context>
@@ -18664,10 +18720,6 @@
             <translation>這部電腦無法使用：沒有 TPM 晶片</translation>
         </message>
         <message>
-            <source>Not offered: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
-            <translation>不提供：沒有 PIN 的安全性晶片 (Windows 的預設)。它會為任何開機的人解鎖磁碟。</translation>
-        </message>
-        <message>
             <source>%1 uses all three, in this order.</source>
             <translation>「%1」會依此順序使用全部三種。</translation>
         </message>
@@ -18698,6 +18750,10 @@
         <message>
             <source>Start-up keeps asking for your disk password, as it does now.</source>
             <translation>開機時會和現在一樣，繼續要求輸入您的磁碟密碼。</translation>
+        </message>
+        <message>
+            <source>Not offered here: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
+            <translation>此處不提供：沒有 PIN 的安全性晶片 (Windows 的預設)。它會為任何開機的人解鎖磁碟。</translation>
         </message>
     </context>
     <context>

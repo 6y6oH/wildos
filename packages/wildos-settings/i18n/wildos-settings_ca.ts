@@ -1190,6 +1190,62 @@
             <source>Makes some attacks harder. Unsaved work is lost, and a faulty driver can set it off.</source>
             <translation>Dificulta alguns atacs. Es perd la feina no desada, i un controlador defectuós pot provocar el reinici.</translation>
         </message>
+        <message>
+            <source>When this PC starts</source>
+            <translation>Quan s'inicia aquest PC</translation>
+        </message>
+        <message>
+            <source>Open the disk without a password</source>
+            <translation>Obre el disc sense contrasenya</translation>
+        </message>
+        <message>
+            <source>This PC's security chip (TPM) opens the disk by itself. Weaker than a password, or a PIN with the chip.</source>
+            <translation>El xip de seguretat (TPM) d'aquest PC obre el disc tot sol. És més feble que una contrasenya, o que un PIN amb el xip.</translation>
+        </message>
+        <message>
+            <source>Your YubiKey opens this disk, so it can't be used as well.</source>
+            <translation>La teva YubiKey obre aquest disc, així que això no es pot fer servir alhora.</translation>
+        </message>
+        <message>
+            <source>Turn on Secure Boot first.</source>
+            <translation>Activa primer l'arrencada segura.</translation>
+        </message>
+        <message>
+            <source>Open the disk without a password?</source>
+            <translation>Vols obrir el disc sense contrasenya?</translation>
+        </message>
+        <message>
+            <source>This is weaker than a password or PIN. You won't be asked for anything when the PC starts, so anyone who has it gets as far as the sign-in screen with the disk already unlocked. An advanced hacker may be able to get past that.</source>
+            <translation>Això és més feble que una contrasenya o un PIN. No se't demanarà res quan s'iniciï el PC, de manera que qualsevol que el tingui arriba fins a la pantalla d'inici de sessió amb el disc ja desblocat. Un pirata informàtic expert podria arribar a superar-la.</translation>
+        </message>
+        <message>
+            <source>If someone takes only the drive out, your files are still protected. Your disk password and recovery key keep working.</source>
+            <translation>Si algú s'emporta només la unitat, els teus fitxers continuen protegits. La contrasenya del disc i la clau de recuperació continuen funcionant.</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it.</source>
+            <translation>El PIN d'inici deixa de funcionar, perquè el xip no el necessitarà.</translation>
+        </message>
+        <message>
+            <source>The disk opens by itself from the next start</source>
+            <translation>El disc s'obrirà tot sol a partir del pròxim inici</translation>
+        </message>
+        <message>
+            <source>If the chip ever refuses, start-up asks for your disk password as before.</source>
+            <translation>Si el xip s'hi nega mai, l'inici demana la contrasenya del disc com abans.</translation>
+        </message>
+        <message>
+            <source>Setting up the chip. This can take a few minutes.</source>
+            <translation>S'està configurant el xip. Això pot trigar uns quants minuts.</translation>
+        </message>
+        <message>
+            <source>Open without a password</source>
+            <translation>Obre sense contrasenya</translation>
+        </message>
+        <message>
+            <source>Keep it as it is</source>
+            <translation>Deixa-ho com està</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -18601,8 +18657,8 @@
             <translation>El xip de seguretat de la placa base guarda una còpia de la clau del disc. Només la lliura quan el PIN és correcte i l'inici coincideix amb el que permet l'arrencada segura.</translation>
         </message>
         <message>
-            <source>Never used without a PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
-            <translation>Mai sense PIN. Un xip sense PIN obre el disc a qualsevol que encengui el PC.</translation>
+            <source>Only as good as the PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
+            <translation>Només és tan bo com el PIN. Un xip sense PIN obre el disc a qualsevol que encengui el PC.</translation>
         </message>
     </context>
     <context>
@@ -18679,10 +18735,6 @@
             <translation>No en aquest PC: no hi ha xip TPM</translation>
         </message>
         <message>
-            <source>Not offered: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
-            <translation>No s'ofereix: el xip de seguretat sense PIN (el valor per defecte de Windows). Obre el disc a qualsevol que encengui el PC.</translation>
-        </message>
-        <message>
             <source>%1 uses all three, in this order.</source>
             <translation>%1 utilitza les tres, en aquest ordre.</translation>
         </message>
@@ -18713,6 +18765,10 @@
         <message>
             <source>Start-up keeps asking for your disk password, as it does now.</source>
             <translation>L'inici continua demanant la contrasenya del disc, com ara.</translation>
+        </message>
+        <message>
+            <source>Not offered here: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
+            <translation>No s'ofereix aquí: el xip de seguretat sense PIN (el valor per defecte de Windows). Obre el disc a qualsevol que encengui el PC.</translation>
         </message>
     </context>
     <context>

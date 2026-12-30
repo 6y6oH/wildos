@@ -150,7 +150,7 @@ ProtectPage {
 
         UI.Label {
             Layout.fillWidth: true
-            text: qsTr("Not offered: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.")
+            text: qsTr("Not offered here: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.")
             size: 13
             wrapMode: Text.Wrap
             color: UI.Style.inkMuted

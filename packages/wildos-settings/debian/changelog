@@ -1,3 +1,11 @@
+wildos-settings (0.1.382) trixie; urgency=medium
+
+  * Advanced protection: the disk can open without a password on a PC with a
+    TPM chip, off unless asked for, with what it costs said first
+    (discussion 708).
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 30 Dec 2026 12:45:00 +0000
+
 wildos-settings (0.1.381) trixie; urgency=medium
 
   * What's new is shown in the language Wild OS is in, with the English a
