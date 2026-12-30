@@ -236,7 +236,7 @@ ICONS = {
 # The labels: file, words, size and colour. boot-words (wildos-ui) draws the
 # same ones in other languages.
 LABELS = (
-    ("label-caps", "Caps Lock", SMALL, MUTED),
+    ("label-caps", "Caps Lock is on", SMALL, INK),
     ("label-show", "Show what you typed", SMALL, MUTED),
     ("label-hide", "Hide what you typed", SMALL, MUTED),
     ("label-other", "Other ways to start", SMALL, MUTED),

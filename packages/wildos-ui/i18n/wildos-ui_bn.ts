@@ -84,8 +84,8 @@
             <translation>ভুলে গেছেন? রিকভারি কী ব্যবহার করতে Esc চাপুন</translation>
         </message>
         <message>
-            <source>Caps Lock</source>
-            <translation>Caps Lock</translation>
+            <source>Caps Lock is on</source>
+            <translation>Caps Lock চালু আছে</translation>
         </message>
         <message>
             <source>Back</source>

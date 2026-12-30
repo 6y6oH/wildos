@@ -84,8 +84,8 @@
             <translation>L'hai dimenticata? Premi Esc per usare la chiave di ripristino</translation>
         </message>
         <message>
-            <source>Caps Lock</source>
-            <translation>Bloc Maiusc</translation>
+            <source>Caps Lock is on</source>
+            <translation>Bloc Maiusc è attivo</translation>
         </message>
         <message>
             <source>Back</source>

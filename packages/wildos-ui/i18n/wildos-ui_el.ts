@@ -84,8 +84,8 @@
             <translation>Τον ξεχάσατε; Πατήστε Esc για χρήση του κλειδιού ανάκτησης</translation>
         </message>
         <message>
-            <source>Caps Lock</source>
-            <translation>Caps Lock</translation>
+            <source>Caps Lock is on</source>
+            <translation>Το Caps Lock είναι ενεργό</translation>
         </message>
         <message>
             <source>Back</source>

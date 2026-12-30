@@ -84,8 +84,8 @@
             <translation>Lupa? Tekan Esc untuk menggunakan kunci pemulihan Anda</translation>
         </message>
         <message>
-            <source>Caps Lock</source>
-            <translation>Caps Lock</translation>
+            <source>Caps Lock is on</source>
+            <translation>Caps Lock aktif</translation>
         </message>
         <message>
             <source>Back</source>

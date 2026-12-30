@@ -84,8 +84,8 @@
             <translation>Ste ga pozabili? Pritisnite Esc za uporabo obnovitvenega ključa</translation>
         </message>
         <message>
-            <source>Caps Lock</source>
-            <translation>Caps Lock</translation>
+            <source>Caps Lock is on</source>
+            <translation>Caps Lock je vklopljen</translation>
         </message>
         <message>
             <source>Back</source>

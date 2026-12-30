@@ -84,8 +84,8 @@
             <translation>Terlupa? Tekan Esc untuk menggunakan kunci pemulihan anda</translation>
         </message>
         <message>
-            <source>Caps Lock</source>
-            <translation>Caps Lock</translation>
+            <source>Caps Lock is on</source>
+            <translation>Caps Lock dihidupkan</translation>
         </message>
         <message>
             <source>Back</source>

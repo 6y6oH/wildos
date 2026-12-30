@@ -84,8 +84,8 @@
             <translation>Nakalimutan mo? Pindutin ang Esc para gamitin ang recovery key mo</translation>
         </message>
         <message>
-            <source>Caps Lock</source>
-            <translation>Caps Lock</translation>
+            <source>Caps Lock is on</source>
+            <translation>Naka-on ang Caps Lock</translation>
         </message>
         <message>
             <source>Back</source>

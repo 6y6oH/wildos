@@ -84,8 +84,8 @@
             <translation>Zapomněli jste ho? Stisknutím Esc použijete klíč pro obnovení</translation>
         </message>
         <message>
-            <source>Caps Lock</source>
-            <translation>Caps Lock</translation>
+            <source>Caps Lock is on</source>
+            <translation>Caps Lock je zapnutý</translation>
         </message>
         <message>
             <source>Back</source>

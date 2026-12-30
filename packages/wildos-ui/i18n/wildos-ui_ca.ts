@@ -84,8 +84,8 @@
             <translation>L'has oblidada? Prem Esc per utilitzar la clau de recuperació</translation>
         </message>
         <message>
-            <source>Caps Lock</source>
-            <translation>Bloq Maj</translation>
+            <source>Caps Lock is on</source>
+            <translation>Bloq Maj està activat</translation>
         </message>
         <message>
             <source>Back</source>

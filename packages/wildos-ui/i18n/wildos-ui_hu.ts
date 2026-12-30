@@ -84,8 +84,8 @@
             <translation>Elfelejtette? Az Esc lenyomásával használhatja a helyreállítási kulcsot</translation>
         </message>
         <message>
-            <source>Caps Lock</source>
-            <translation>Caps Lock</translation>
+            <source>Caps Lock is on</source>
+            <translation>A Caps Lock be van kapcsolva</translation>
         </message>
         <message>
             <source>Back</source>

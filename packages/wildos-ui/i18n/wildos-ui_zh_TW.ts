@@ -84,8 +84,8 @@
             <translation>忘記了嗎？按 Esc 使用復原金鑰</translation>
         </message>
         <message>
-            <source>Caps Lock</source>
-            <translation>Caps Lock</translation>
+            <source>Caps Lock is on</source>
+            <translation>Caps Lock 已開啟</translation>
         </message>
         <message>
             <source>Back</source>

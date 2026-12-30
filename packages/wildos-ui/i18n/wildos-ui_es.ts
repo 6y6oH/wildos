@@ -84,8 +84,8 @@
             <translation>¿La has olvidado? Presiona Esc para usar tu clave de recuperación</translation>
         </message>
         <message>
-            <source>Caps Lock</source>
-            <translation>Bloq Mayús</translation>
+            <source>Caps Lock is on</source>
+            <translation>Bloq Mayús está activado</translation>
         </message>
         <message>
             <source>Back</source>

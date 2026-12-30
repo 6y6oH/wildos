@@ -84,8 +84,8 @@
             <translation>विसरलात? रिकव्हरी की वापरण्यासाठी Esc दाबा</translation>
         </message>
         <message>
-            <source>Caps Lock</source>
-            <translation>Caps Lock</translation>
+            <source>Caps Lock is on</source>
+            <translation>Caps Lock चालू आहे</translation>
         </message>
         <message>
             <source>Back</source>

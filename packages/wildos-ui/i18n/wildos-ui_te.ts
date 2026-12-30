@@ -84,8 +84,8 @@
             <translation>మర్చిపోయారా? రికవరీ కీని ఉపయోగించడానికి Esc నొక్కండి</translation>
         </message>
         <message>
-            <source>Caps Lock</source>
-            <translation>Caps Lock</translation>
+            <source>Caps Lock is on</source>
+            <translation>Caps Lock ఆన్‌లో ఉంది</translation>
         </message>
         <message>
             <source>Back</source>

@@ -84,8 +84,8 @@
             <translation>Aizmirsāt? Nospiediet Esc, lai izmantotu atkopšanas atslēgu</translation>
         </message>
         <message>
-            <source>Caps Lock</source>
-            <translation>Caps Lock</translation>
+            <source>Caps Lock is on</source>
+            <translation>Caps Lock ir ieslēgts</translation>
         </message>
         <message>
             <source>Back</source>

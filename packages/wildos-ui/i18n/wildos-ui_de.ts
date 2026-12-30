@@ -84,8 +84,8 @@
             <translation>Vergessen? Drücken Sie Esc, um den Wiederherstellungsschlüssel zu verwenden</translation>
         </message>
         <message>
-            <source>Caps Lock</source>
-            <translation>Feststelltaste</translation>
+            <source>Caps Lock is on</source>
+            <translation>Die Feststelltaste ist aktiviert</translation>
         </message>
         <message>
             <source>Back</source>

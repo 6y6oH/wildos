@@ -84,8 +84,8 @@
             <translation>மறந்துவிட்டதா? மீட்புச் சாவியைப் பயன்படுத்த Esc ஐ அழுத்தவும்</translation>
         </message>
         <message>
-            <source>Caps Lock</source>
-            <translation>Caps Lock</translation>
+            <source>Caps Lock is on</source>
+            <translation>Caps Lock இயக்கத்தில் உள்ளது</translation>
         </message>
         <message>
             <source>Back</source>

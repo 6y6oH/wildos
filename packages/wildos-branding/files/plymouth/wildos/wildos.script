@@ -244,11 +244,13 @@ fun label_hide(l) {
     l.sprite.SetOpacity(0);
 }
 
-# The corner: Caps Lock, the keyboard layout, the battery.
-# The helper sees Caps Lock on the keymaps it sets; Plymouth on any other.
+# Caps Lock, under the field.
+# The helper sees it on the keymaps it sets; Plymouth on any other.
 global.capitals = 0;
 caps_icon = label("icon-caps.png", 21);
 caps_text = label("label-caps.png", 21);
+
+# The corner: the keyboard layout, the battery.
 layout_icon = label("icon-keyboard.png", 21);
 battery_icon = label("icon-battery.png", 21);
 battery_text = label("", 21);
@@ -644,7 +646,7 @@ fun shake_dx() {
     return 14 * Math.Sin(a * 2 * Math.Pi * 6) * (1 - a / 0.45);
 }
 
-# The corner, from its right end: battery, layout, Caps Lock, 27px apart.
+# The corner, from its right end: battery, layout, 27px apart.
 fun draw_corner(alpha) {
     x = cx + half_w - px(40);
     y = cy - half_h + px(35);
@@ -668,11 +670,16 @@ fun draw_corner(alpha) {
         label_hide(layout_small);
         label_hide(layout_icon);
     }
-    if (global.capitals || Plymouth.GetCapslockState()) {
-        x -= caps_text.width;
-        label_at(caps_text, x, y, alpha);
-        x -= caps_icon.width + px(5);
+}
+
+# Under the field and its hint, where someone typing a password looks. The
+# recovery key reads the same in capitals, and a touch has nothing to type.
+fun draw_caps(alpha) {
+    if (global.view == "" && !global.touching && (global.capitals || Plymouth.GetCapslockState())) {
+        x = cx - Math.Int((caps_icon.width + px(5) + caps_text.width) / 2);
+        y = cy + px(98);
         label_at(caps_icon, x, y, alpha);
+        label_at(caps_text, x + caps_icon.width + px(5), y, alpha);
     } else {
         label_hide(caps_text);
         label_hide(caps_icon);
@@ -835,6 +842,7 @@ fun draw_unlock(alpha) {
     shift(prompt, -200 + dx, -35, 0);
     prompt.SetOpacity(alpha);
     draw_field(alpha, dx);
+    draw_caps(alpha);
     draw_corner(alpha);
     draw_keys(alpha);
     draw_list(alpha);

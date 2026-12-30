@@ -84,8 +84,8 @@
             <translation>هل نسيتها؟ اضغط على Esc لاستخدام مفتاح الاسترداد</translation>
         </message>
         <message>
-            <source>Caps Lock</source>
-            <translation>Caps Lock</translation>
+            <source>Caps Lock is on</source>
+            <translation>Caps Lock قيد التشغيل</translation>
         </message>
         <message>
             <source>Back</source>

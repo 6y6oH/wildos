@@ -84,8 +84,8 @@
             <translation>Nie pamiętasz? Naciśnij Esc, aby użyć klucza odzyskiwania</translation>
         </message>
         <message>
-            <source>Caps Lock</source>
-            <translation>Caps Lock</translation>
+            <source>Caps Lock is on</source>
+            <translation>Caps Lock jest włączony</translation>
         </message>
         <message>
             <source>Back</source>

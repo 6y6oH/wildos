@@ -84,8 +84,8 @@
             <translation>Esqueceu? Pressione Esc para usar sua chave de recuperação</translation>
         </message>
         <message>
-            <source>Caps Lock</source>
-            <translation>Caps Lock</translation>
+            <source>Caps Lock is on</source>
+            <translation>Caps Lock está ativado</translation>
         </message>
         <message>
             <source>Back</source>

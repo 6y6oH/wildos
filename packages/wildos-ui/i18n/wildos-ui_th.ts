@@ -84,8 +84,8 @@
             <translation>ลืมใช่ไหม กด Esc เพื่อใช้คีย์การกู้คืนของคุณ</translation>
         </message>
         <message>
-            <source>Caps Lock</source>
-            <translation>Caps Lock</translation>
+            <source>Caps Lock is on</source>
+            <translation>Caps Lock เปิดอยู่</translation>
         </message>
         <message>
             <source>Back</source>

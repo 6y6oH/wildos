@@ -84,8 +84,8 @@
             <translation>잊으셨나요? Esc 키를 누르면 복구 키를 사용할 수 있습니다</translation>
         </message>
         <message>
-            <source>Caps Lock</source>
-            <translation>Caps Lock</translation>
+            <source>Caps Lock is on</source>
+            <translation>Caps Lock이 켜져 있습니다</translation>
         </message>
         <message>
             <source>Back</source>

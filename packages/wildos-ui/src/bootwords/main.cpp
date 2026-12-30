@@ -93,7 +93,7 @@ constexpr qreal row = 14;
 constexpr qreal muted = 0.786;
 
 const Label labels[] = {
-    {"label-caps", QT_TRANSLATE_NOOP("BootScreen", "Caps Lock"), small, muted, 160},
+    {"label-caps", QT_TRANSLATE_NOOP("BootScreen", "Caps Lock is on"), small, 1, 330},
     {"label-show", QT_TRANSLATE_NOOP("BootScreen", "Show what you typed"), small, muted, 330},
     {"label-hide", QT_TRANSLATE_NOOP("BootScreen", "Hide what you typed"), small, muted, 330},
     {"label-other", QT_TRANSLATE_NOOP("BootScreen", "Other ways to start"), small, muted, 330},

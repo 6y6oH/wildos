@@ -84,8 +84,8 @@
             <translation>Oublié ? Appuyez sur Esc pour utiliser votre clé de récupération</translation>
         </message>
         <message>
-            <source>Caps Lock</source>
-            <translation>Verr. Maj</translation>
+            <source>Caps Lock is on</source>
+            <translation>Verr. Maj est activé</translation>
         </message>
         <message>
             <source>Back</source>

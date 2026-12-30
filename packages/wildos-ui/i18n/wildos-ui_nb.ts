@@ -84,8 +84,8 @@
             <translation>Glemt det? Trykk Esc for å bruke gjenopprettingsnøkkelen</translation>
         </message>
         <message>
-            <source>Caps Lock</source>
-            <translation>Caps Lock</translation>
+            <source>Caps Lock is on</source>
+            <translation>Caps Lock er på</translation>
         </message>
         <message>
             <source>Back</source>

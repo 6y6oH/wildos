@@ -84,8 +84,8 @@
             <translation>Pamiršote? Paspauskite Esc, kad naudotumėte atkūrimo raktą</translation>
         </message>
         <message>
-            <source>Caps Lock</source>
-            <translation>Caps Lock</translation>
+            <source>Caps Lock is on</source>
+            <translation>Caps Lock įjungtas</translation>
         </message>
         <message>
             <source>Back</source>

@@ -84,8 +84,8 @@
             <translation>Unustasid? Taastevõtme kasutamiseks vajuta Esc</translation>
         </message>
         <message>
-            <source>Caps Lock</source>
-            <translation>Caps Lock</translation>
+            <source>Caps Lock is on</source>
+            <translation>Caps Lock on sees</translation>
         </message>
         <message>
             <source>Back</source>

@@ -84,8 +84,8 @@
             <translation>お忘れですか? Esc キーを押すと回復キーを使用できます</translation>
         </message>
         <message>
-            <source>Caps Lock</source>
-            <translation>Caps Lock</translation>
+            <source>Caps Lock is on</source>
+            <translation>Caps Lock がオンです</translation>
         </message>
         <message>
             <source>Back</source>

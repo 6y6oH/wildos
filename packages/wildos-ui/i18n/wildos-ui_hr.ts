@@ -84,8 +84,8 @@
             <translation>Zaboravili ste je? Pritisnite Esc za upotrebu ključa za oporavak</translation>
         </message>
         <message>
-            <source>Caps Lock</source>
-            <translation>Caps Lock</translation>
+            <source>Caps Lock is on</source>
+            <translation>Caps Lock je uključen</translation>
         </message>
         <message>
             <source>Back</source>

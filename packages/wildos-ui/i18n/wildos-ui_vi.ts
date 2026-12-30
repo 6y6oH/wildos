@@ -84,8 +84,8 @@
             <translation>Bạn quên mật khẩu? Nhấn Esc để dùng khóa khôi phục</translation>
         </message>
         <message>
-            <source>Caps Lock</source>
-            <translation>Caps Lock</translation>
+            <source>Caps Lock is on</source>
+            <translation>Caps Lock đang bật</translation>
         </message>
         <message>
             <source>Back</source>
