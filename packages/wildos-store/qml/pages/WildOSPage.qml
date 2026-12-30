@@ -6,7 +6,7 @@ import WildOS.UI as UI
 // Wild OS (board 13.11): the apps we make, from the curated file's "wildos"
 // list. Four of them take turns in the banner, the everyday ones and the
 // two for downtime have cards, and every one of them is in the list at the
-// bottom, which leads to its page to remove it or put it back.
+// bottom. All of them lead to the app's page, to remove it or put it back.
 PageFlick {
     id: page
 
@@ -88,6 +88,7 @@ PageFlick {
         Layout.fillWidth: true
         visible: page.features.length > 0
         features: page.features
+        onActivated: key => page.store.openApp(key)
     }
 
     Flow {
@@ -133,6 +134,7 @@ PageFlick {
                 Layout.fillWidth: true
                 Layout.fillHeight: true
                 appKey: modelData
+                onActivated: key => page.store.openApp(key)
             }
         }
     }
@@ -161,6 +163,7 @@ PageFlick {
                 appKey: modelData.key
                 body: modelData.body
                 color: modelData.colour
+                onActivated: key => page.store.openApp(key)
             }
         }
     }

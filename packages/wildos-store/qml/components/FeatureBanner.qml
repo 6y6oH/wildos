@@ -6,12 +6,16 @@ import WildOS.UI as UI
 // The Wild OS page's banner (board 13.11): one of our apps at a time on a
 // flat colour that stays dark in either scheme, with its words and button
 // at the left and a picture of it running off the right and bottom edges.
+// Clicking it opens the page of the app pictured, and each icon its own.
 Item {
     id: banner
 
     // Each { keys, colour, title, body, shot }.
     property var features: []
     property int current: 0
+
+    signal activated(string key)
+
     // Nothing to show until the catalogue is read.
     readonly property var feature: features[current] ?? { keys: [], colour: "transparent", title: "", body: "" }
     readonly property var keys: feature.keys
@@ -125,6 +129,12 @@ Item {
         radius: 18
     }
 
+    AppPageArea {
+        anchors.fill: parent
+        appKey: banner.apps.length > 0 ? banner.apps[0].key : ""
+        onActivated: key => banner.activated(key)
+    }
+
     Column {
         id: words
         x: Math.min(40, Math.max(24, banner.width * 0.06))
@@ -143,6 +153,12 @@ Item {
                     required property var modelData
                     size: 56
                     source: modelData.iconSource
+
+                    AppPageArea {
+                        anchors.fill: parent
+                        appKey: parent.modelData.key
+                        onActivated: key => banner.activated(key)
+                    }
                 }
             }
         }

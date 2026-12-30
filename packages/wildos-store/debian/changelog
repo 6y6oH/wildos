@@ -1,3 +1,10 @@
+wildos-store (0.1.85) trixie; urgency=medium
+
+  * On the Wild OS page, clicking a card, the banner or one of its icons
+    opens that app's page, as the list at the bottom does.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 30 Dec 2026 19:00:00 +0000
+
 wildos-store (0.1.84) trixie; urgency=medium
 
   * The Wild OS page shows our apps off properly: pictures of Office, Remote,

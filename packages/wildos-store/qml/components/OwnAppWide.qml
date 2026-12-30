@@ -3,19 +3,36 @@ import WildOS.Store
 import WildOS.UI as UI
 
 // A wide card under "For downtime" on the Wild OS page, on a colour of its
-// own that stays dark in either scheme.
+// own that stays dark in either scheme. Clicking it opens the app's page.
 Rectangle {
     id: card
 
     property string appKey
     property string body
 
+    signal activated(string key)
+
     implicitHeight: Math.max(72, words.implicitHeight, button.implicitHeight) + 44
     radius: Metrics.radiusCard
+
+    // Lightens under the pointer, as the list's rows do.
+    Rectangle {
+        anchors.fill: parent
+        radius: card.radius
+        color: Metrics.onPhotoAlpha(0.08)
+        opacity: area.pressed ? 1 : area.containsMouse ? 0.6 : 0
+    }
 
     OwnAppState {
         id: own
         appKey: card.appKey
+    }
+
+    AppPageArea {
+        id: area
+        anchors.fill: parent
+        appKey: card.appKey
+        onActivated: key => card.activated(key)
     }
 
     AppMenuArea {

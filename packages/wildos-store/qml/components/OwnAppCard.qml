@@ -4,19 +4,36 @@ import WildOS.Store
 import WildOS.UI as UI
 
 // One app under "Everyday" on the Wild OS page: its icon, name and line,
-// then its button and what it takes up.
+// then its button and what it takes up. Clicking the card opens the app's page.
 Rectangle {
     id: card
 
     property string appKey
 
+    signal activated(string key)
+
     implicitHeight: column.implicitHeight + 36
     radius: Metrics.radiusCard
     color: Metrics.card
 
+    // Lightens under the pointer, as the list's rows do.
+    Rectangle {
+        anchors.fill: parent
+        radius: card.radius
+        color: Metrics.pill
+        opacity: area.pressed ? 1 : area.containsMouse ? 0.6 : 0
+    }
+
     OwnAppState {
         id: own
         appKey: card.appKey
+    }
+
+    AppPageArea {
+        id: area
+        anchors.fill: parent
+        appKey: card.appKey
+        onActivated: key => card.activated(key)
     }
 
     AppMenuArea {
