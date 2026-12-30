@@ -282,6 +282,10 @@
             <source>Print selection</source>
             <translation>Друк виділеного</translation>
         </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Відкрити у «Файлах»</translation>
+        </message>
     </context>
     <context>
         <name>ColourRow</name>

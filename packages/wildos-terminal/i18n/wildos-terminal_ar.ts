@@ -288,6 +288,10 @@
             <source>Print selection</source>
             <translation>طباعة التحديد</translation>
         </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>فتح في الملفات</translation>
+        </message>
     </context>
     <context>
         <name>ColourRow</name>

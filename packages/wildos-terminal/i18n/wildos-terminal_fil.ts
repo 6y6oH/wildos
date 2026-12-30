@@ -280,6 +280,10 @@
             <source>Print selection</source>
             <translation>I-print ang napili</translation>
         </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Buksan sa Mga File</translation>
+        </message>
     </context>
     <context>
         <name>ColourRow</name>

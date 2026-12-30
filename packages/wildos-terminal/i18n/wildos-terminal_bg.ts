@@ -280,6 +280,10 @@
             <source>Print selection</source>
             <translation>Отпечатване на избраното</translation>
         </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Отваряне във Файлове</translation>
+        </message>
     </context>
     <context>
         <name>ColourRow</name>

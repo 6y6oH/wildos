@@ -280,6 +280,10 @@
             <source>Print selection</source>
             <translation>Prindi valik</translation>
         </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Ava Failides</translation>
+        </message>
     </context>
     <context>
         <name>ColourRow</name>

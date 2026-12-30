@@ -278,6 +278,10 @@
             <source>Print selection</source>
             <translation>In vùng chọn</translation>
         </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Mở trong Tệp</translation>
+        </message>
     </context>
     <context>
         <name>ColourRow</name>

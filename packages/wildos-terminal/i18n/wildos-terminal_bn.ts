@@ -280,6 +280,10 @@
             <source>Print selection</source>
             <translation>নির্বাচিত অংশ প্রিন্ট করুন</translation>
         </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>ফাইলে খুলুন</translation>
+        </message>
     </context>
     <context>
         <name>ColourRow</name>

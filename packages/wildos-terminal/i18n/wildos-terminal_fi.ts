@@ -280,6 +280,10 @@
             <source>Print selection</source>
             <translation>Tulosta valinta</translation>
         </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Avaa Tiedostoissa</translation>
+        </message>
     </context>
     <context>
         <name>ColourRow</name>

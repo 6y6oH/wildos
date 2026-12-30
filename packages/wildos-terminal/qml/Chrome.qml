@@ -111,7 +111,7 @@ Item {
     Connections {
         target: host
 
-        function onContextMenuRequested(x, y, hasSelection, hasLink, split) {
+        function onContextMenuRequested(x, y, hasSelection, hasLink, split, hasFolder) {
             const entries = [];
             if (hasLink) {
                 entries.push({ text: qsTr("Open link"), icon: "external", run: () => host.openLink() });
@@ -128,6 +128,7 @@ Item {
             }
             entries.push({ separator: true });
             entries.push({ text: qsTr("New tab"), icon: "plus", shortcut: qsTr("Ctrl+Shift+T"), run: () => host.newTab("") });
+            entries.push({ text: qsTr("Open in Files"), icon: "folder", enabled: hasFolder, run: () => host.openInFiles() });
             // Well away from Paste, so a slip there does not open the Print
             // dialog.
             entries.push({ separator: true });

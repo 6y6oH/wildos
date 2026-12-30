@@ -280,6 +280,10 @@
             <source>Print selection</source>
             <translation>Skriv ut merket område</translation>
         </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Åpne i Filer</translation>
+        </message>
     </context>
     <context>
         <name>ColourRow</name>

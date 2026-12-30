@@ -282,6 +282,10 @@
             <source>Print selection</source>
             <translation>Штампај избор</translation>
         </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Отвори у Датотекама</translation>
+        </message>
     </context>
     <context>
         <name>ColourRow</name>

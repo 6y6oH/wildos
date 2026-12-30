@@ -280,6 +280,10 @@
             <source>Print selection</source>
             <translation>Imprimeix la selecció</translation>
         </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Obre a Fitxers</translation>
+        </message>
     </context>
     <context>
         <name>ColourRow</name>

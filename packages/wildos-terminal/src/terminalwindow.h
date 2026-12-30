@@ -66,6 +66,7 @@ public:
     Q_INVOKABLE void paste();
     Q_INVOKABLE void openLink();
     Q_INVOKABLE void copyLink();
+    Q_INVOKABLE void openInFiles();
     Q_INVOKABLE void print();
     Q_INVOKABLE void answerPaste(bool paste);
     Q_INVOKABLE void zoom(int step);
@@ -92,7 +93,7 @@ Q_SIGNALS:
     void stateChanged();
     void chromeFullChanged();
     void blurAvailableChanged();
-    void contextMenuRequested(qreal x, qreal y, bool hasSelection, bool hasLink, bool split);
+    void contextMenuRequested(qreal x, qreal y, bool hasSelection, bool hasLink, bool split, bool hasFolder);
     void closeConfirmationNeeded(int count);
     void pasteConfirmationNeeded(int lines);
     void profileMenuRequested();
@@ -129,6 +130,7 @@ private:
     bool m_closing = false;
     QPointer<TerminalView> m_menuView;
     QUrl m_menuLink;
+    QString m_menuFolder;
     QPointer<TerminalView> m_pasteView;
     QString m_pasteText;
 };

@@ -282,6 +282,10 @@
             <source>Print selection</source>
             <translation>Imprimare selecție</translation>
         </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Deschidere în Fișiere</translation>
+        </message>
     </context>
     <context>
         <name>ColourRow</name>

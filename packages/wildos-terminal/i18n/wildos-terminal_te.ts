@@ -280,6 +280,10 @@
             <source>Print selection</source>
             <translation>ఎంపికను ప్రింట్ చేయి</translation>
         </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>ఫైళ్లలో తెరువు</translation>
+        </message>
     </context>
     <context>
         <name>ColourRow</name>

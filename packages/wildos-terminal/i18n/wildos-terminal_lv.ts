@@ -282,6 +282,10 @@
             <source>Print selection</source>
             <translation>Drukāt atlasi</translation>
         </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Atvērt lietotnē Faili</translation>
+        </message>
     </context>
     <context>
         <name>ColourRow</name>

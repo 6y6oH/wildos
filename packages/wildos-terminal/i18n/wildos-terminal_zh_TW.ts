@@ -278,6 +278,10 @@
             <source>Print selection</source>
             <translation>列印選取範圍</translation>
         </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>在檔案中開啟</translation>
+        </message>
     </context>
     <context>
         <name>ColourRow</name>

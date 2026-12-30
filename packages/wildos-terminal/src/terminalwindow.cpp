@@ -224,9 +224,10 @@ void TerminalWindow::watchView(Tab *tab, TerminalView *view)
     connect(view, &TerminalView::contextMenuWanted, this, [this, view](const QPoint &pos) {
         m_menuView = view;
         m_menuLink = view->linkAt(pos);
+        m_menuFolder = view->shellFolder();
         const QPoint p = view->mapTo(this, pos);
         Tab *owner = tabAt(m_current);
-        Q_EMIT contextMenuRequested(p.x(), p.y(), view->hasSelection(), m_menuLink.isValid(), owner && owner->paneCount() > 1);
+        Q_EMIT contextMenuRequested(p.x(), p.y(), view->hasSelection(), m_menuLink.isValid(), owner && owner->paneCount() > 1, !m_menuFolder.isEmpty());
     });
     connect(view, &TerminalView::pasteNeedsConfirming, this, [this, view](const QString &text) {
         m_pasteView = view;
@@ -447,6 +448,14 @@ void TerminalWindow::copyLink()
         // As written in the terminal: the default form decodes parts of an
         // address, and a sign-in link has to arrive as it was sent.
         QApplication::clipboard()->setText(m_menuLink.toString(QUrl::FullyEncoded));
+    }
+    m_menuView = nullptr;
+}
+
+void TerminalWindow::openInFiles()
+{
+    if (!m_menuFolder.isEmpty()) {
+        QDesktopServices::openUrl(QUrl::fromLocalFile(m_menuFolder));
     }
     m_menuView = nullptr;
 }

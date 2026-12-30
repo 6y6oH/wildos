@@ -1,3 +1,10 @@
+wildos-terminal (0.1.24) trixie; urgency=medium
+
+  * Open in Files in the right-click menu opens the folder you are in
+    (#704)
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 30 Dec 2026 11:45:00 +0000
+
 wildos-terminal (0.1.23) trixie; urgency=medium
 
   * Terminal suggests the rest of a command in grey while it is typed, from

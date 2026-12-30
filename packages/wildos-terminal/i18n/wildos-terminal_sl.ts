@@ -284,6 +284,10 @@
             <source>Print selection</source>
             <translation>Natisni izbor</translation>
         </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Odpri v Datotekah</translation>
+        </message>
     </context>
     <context>
         <name>ColourRow</name>

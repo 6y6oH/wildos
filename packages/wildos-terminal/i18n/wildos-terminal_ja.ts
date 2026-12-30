@@ -278,6 +278,10 @@
             <source>Print selection</source>
             <translation>選択範囲を印刷</translation>
         </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>ファイルで開く</translation>
+        </message>
     </context>
     <context>
         <name>ColourRow</name>

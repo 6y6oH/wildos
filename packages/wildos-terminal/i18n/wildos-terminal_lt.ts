@@ -282,6 +282,10 @@
             <source>Print selection</source>
             <translation>Spausdinti pažymėtą</translation>
         </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Atidaryti Failuose</translation>
+        </message>
     </context>
     <context>
         <name>ColourRow</name>

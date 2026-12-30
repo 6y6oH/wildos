@@ -278,6 +278,10 @@
             <source>Print selection</source>
             <translation>선택 영역 인쇄</translation>
         </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>파일에서 열기</translation>
+        </message>
     </context>
     <context>
         <name>ColourRow</name>

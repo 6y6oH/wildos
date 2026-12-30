@@ -278,6 +278,10 @@
             <source>Print selection</source>
             <translation>Seçimi yazdır</translation>
         </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Dosyalar'da aç</translation>
+        </message>
     </context>
     <context>
         <name>ColourRow</name>

@@ -280,6 +280,10 @@
             <source>Print selection</source>
             <translation>தேர்வை அச்சிடு</translation>
         </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>கோப்புகளில் திற</translation>
+        </message>
     </context>
     <context>
         <name>ColourRow</name>

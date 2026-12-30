@@ -282,6 +282,10 @@
             <source>Print selection</source>
             <translation>Tlačiť výber</translation>
         </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Otvoriť v aplikácii Súbory</translation>
+        </message>
     </context>
     <context>
         <name>ColourRow</name>

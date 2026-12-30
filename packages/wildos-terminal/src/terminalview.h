@@ -23,6 +23,10 @@ public:
     QString iconName() const { return m_icon; }
     QString displayTitle() const;
     QString currentDirectory();
+    // The folder the shell being typed in is in now, for Open in Files.
+    // Empty when it cannot be known: signed in to another PC, inside a
+    // container or tmux, or as another user.
+    QString shellFolder();
 
     void applyConfig();
     void copy();

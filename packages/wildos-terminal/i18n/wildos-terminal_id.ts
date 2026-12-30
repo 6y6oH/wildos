@@ -278,6 +278,10 @@
             <source>Print selection</source>
             <translation>Cetak pilihan</translation>
         </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Buka di Berkas</translation>
+        </message>
     </context>
     <context>
         <name>ColourRow</name>

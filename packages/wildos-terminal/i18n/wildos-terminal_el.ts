@@ -280,6 +280,10 @@
             <source>Print selection</source>
             <translation>Εκτύπωση επιλογής</translation>
         </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Άνοιγμα στα Αρχεία</translation>
+        </message>
     </context>
     <context>
         <name>ColourRow</name>

@@ -386,6 +386,38 @@ QString TerminalView::currentDirectory()
     return QFileInfo(dir).isDir() ? dir : QString();
 }
 
+QString TerminalView::shellFolder()
+{
+    const int shell = getShellPID();
+    const int front = getForegroundProcessId();
+    const auto name = [](int pid) {
+        QFile comm(QStringLiteral("/proc/%1/comm").arg(pid));
+        return comm.open(QIODevice::ReadOnly) ? QString::fromUtf8(comm.readAll()).trimmed() : QString();
+    };
+    const QString running = front > 0 ? name(front) : name(shell);
+    // What these show is somewhere else, and the folder ssh was started in
+    // would be a wrong answer rather than none.
+    static const QStringList elsewhere = {
+        QStringLiteral("ssh"), QStringLiteral("autossh"), QStringLiteral("sshpass"), QStringLiteral("mosh"), QStringLiteral("mosh-client"),
+        QStringLiteral("telnet"), QStringLiteral("sftp"), QStringLiteral("docker"), QStringLiteral("podman"), QStringLiteral("kubectl"),
+        QStringLiteral("distrobox"), QStringLiteral("toolbox"), QStringLiteral("lxc"), QStringLiteral("incus"), QStringLiteral("machinectl"),
+        QStringLiteral("nsenter"), QStringLiteral("chroot"), QStringLiteral("virsh"), QStringLiteral("tmux: client"), QStringLiteral("screen"),
+        QStringLiteral("zellij"), QStringLiteral("sudo"), QStringLiteral("su"), QStringLiteral("doas"), QStringLiteral("run0"),
+    };
+    if (elsewhere.contains(running)) {
+        return QString();
+    }
+    // A shell started inside the shell has a folder of its own. Any other
+    // program leaves the shell where it was.
+    static const QStringList shells = {
+        QStringLiteral("bash"), QStringLiteral("sh"), QStringLiteral("dash"), QStringLiteral("zsh"), QStringLiteral("fish"),
+        QStringLiteral("ksh"), QStringLiteral("tcsh"), QStringLiteral("nu"), QStringLiteral("pwsh"),
+    };
+    const int pid = front > 0 && shells.contains(running) ? front : shell;
+    const QFileInfo folder(QFile::symLinkTarget(QStringLiteral("/proc/%1/cwd").arg(pid)));
+    return folder.isDir() ? folder.absoluteFilePath() : QString();
+}
+
 bool TerminalView::hasSelection()
 {
     return !selectedText(true).isEmpty();

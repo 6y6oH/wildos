@@ -278,6 +278,10 @@
             <source>Print selection</source>
             <translation>พิมพ์ส่วนที่เลือก</translation>
         </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>เปิดในไฟล์</translation>
+        </message>
     </context>
     <context>
         <name>ColourRow</name>

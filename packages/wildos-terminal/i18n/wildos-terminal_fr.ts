@@ -280,6 +280,10 @@
             <source>Print selection</source>
             <translation>Imprimer la sélection</translation>
         </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Ouvrir dans Fichiers</translation>
+        </message>
     </context>
     <context>
         <name>ColourRow</name>

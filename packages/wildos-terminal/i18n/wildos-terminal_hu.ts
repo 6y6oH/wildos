@@ -278,6 +278,10 @@
             <source>Print selection</source>
             <translation>Kijelölés nyomtatása</translation>
         </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Megnyitás a Fájlokban</translation>
+        </message>
     </context>
     <context>
         <name>ColourRow</name>

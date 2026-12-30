@@ -282,6 +282,10 @@
             <source>Print selection</source>
             <translation>Drukuj zaznaczenie</translation>
         </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Otwórz w Plikach</translation>
+        </message>
     </context>
     <context>
         <name>ColourRow</name>
