@@ -9,16 +9,21 @@ service starts, never left half done.
 
 from __future__ import annotations
 
+import contextlib
 import ctypes
+import fcntl
+import glob
+import grp
 import hmac
 import json
 import os
+import pwd
 import re
 import secrets
 import subprocess
 import threading
 
-from . import check, strength
+from . import check, startup, strength
 
 STATE_DIR = os.environ.get("STATE_DIRECTORY", "/var/lib/wildos-protect")
 JOURNAL = os.path.join(STATE_DIR, "journal.json")
@@ -31,9 +36,15 @@ RECOVERY_SHAPE = re.compile(r"^[A-HJ-NP-Z2-9]{5}(-?[A-HJ-NP-Z2-9]{5}){5}$")
 RECOVERY_TOKEN = "wildos-recovery"
 LOCKDOWN_TOKEN = "wildos-lockdown"
 PASSWORD_TOKEN = "wildos-password"
+# The key that seals the disk's key to the next start after an update.
+RESEAL_TOKEN = "wildos-reseal"
+RESEAL_KEY = os.path.join(STATE_DIR, "reseal.cred")
+OPEN_STATE = os.path.join(STATE_DIR, "tpm-open.json")
+SDDM_CONF = ("/usr/lib/sddm/sddm.conf.d/*.conf", "/etc/sddm.conf.d/*.conf", "/etc/sddm.conf")
 # A PIN or security key token set aside by a lockdown keeps its sealed key
 # under this prefix, where the start-up's unlock doesn't look for it.
 PARKED = "wildos-parked:"
+SHUT_UNIT = "/usr/lib/systemd/system/wildos-protect-shut.service"
 UNLOCK_TOKENS = ("systemd-tpm2", "systemd-fido2")
 
 _lock = threading.Lock()
@@ -57,6 +68,19 @@ def forget_fingerprint_unlocks():
     os.makedirs("/run/wildos", mode=0o755, exist_ok=True)
     with open("/run/wildos/lockdown", "w", encoding="ascii") as f:
         f.write("1\n")
+
+
+@contextlib.contextmanager
+def _alone(wait: bool):
+    """One change to the disk's keys at a time. Sealing again after an update
+    runs in a process of its own, where _lock doesn't reach."""
+    os.makedirs(STATE_DIR, mode=0o700, exist_ok=True)
+    with open(os.path.join(STATE_DIR, "lock"), "w", encoding="ascii") as f:
+        try:
+            fcntl.flock(f, fcntl.LOCK_EX | (0 if wait else fcntl.LOCK_NB))
+        except BlockingIOError:
+            raise StepError("Another step is still running.") from None
+        yield
 
 
 def _run(cmd: list[str], secret: str | None = None, check_ok: bool = True) -> str:
@@ -303,11 +327,12 @@ def relock(keep_previous: bool) -> bool:
         has_tpm = any(t.get("type") == "systemd-tpm2" for t in _tokens(device).values())
     except StepError:
         return True
-    if has_tpm:
+    # One that needs no PIN is sealed again by itself (reseal).
+    if has_tpm and not _open_state():
         os.makedirs(STATE_DIR, mode=0o700, exist_ok=True)
         with open(RELOCK_WARNING, "w", encoding="ascii") as f:
             f.write("secureboot\n")
-    return not has_tpm
+    return not has_tpm or bool(_open_state())
 
 
 def _tpm_binding() -> list[str]:
@@ -371,9 +396,196 @@ def step_tpm_pin(args: dict, progress) -> dict:
     # after three wrong answers and powering off (rd.emergency=halt). Each
     # answer still costs the disk's argon2id work to check.
     _crypttab_options(["tpm2-device=auto", "token-timeout=10", "tries=0"])
+    if _open_state():
+        step_tpm_open_off({}, progress)
     _rebuild_initramfs(progress, "tpm-pin")
     _journal(None)
     return {"ok": True}
+
+
+def _signs_in_by_itself() -> bool:
+    """Whether the PC goes straight to somebody's desktop."""
+    user = ""
+    for pattern in SDDM_CONF:
+        for path in sorted(glob.glob(pattern)):
+            section = ""
+            with open(path, encoding="utf-8", errors="replace") as f:
+                for line in f:
+                    if line.startswith("["):
+                        section = line.strip()
+                    elif section == "[Autologin]" and line.startswith("User="):
+                        user = line[5:].strip()
+    return bool(user)
+
+
+def _without_password() -> bool:
+    """Whether any account can be signed in to with nothing typed."""
+    shells = {u.pw_name for u in pwd.getpwall() if u.pw_uid == 0 or 1000 <= u.pw_uid < 60000}
+    with open("/etc/shadow", encoding="utf-8") as f:
+        for line in f:
+            name, secret = line.split(":")[:2]
+            if name in shells and secret == "":
+                return True
+    try:
+        return bool(set(grp.getgrnam("nopasswdlogin").gr_mem) & shells)
+    except KeyError:
+        return False
+
+
+def _open_state() -> dict:
+    try:
+        with open(OPEN_STATE, encoding="utf-8") as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return {}
+
+
+def _write_private(path: str, text: str):
+    os.makedirs(STATE_DIR, mode=0o700, exist_ok=True)
+    fd = os.open(path + ".new", os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o600)
+    with os.fdopen(fd, "w", encoding="utf-8") as f:
+        f.write(text)
+        f.flush()
+        os.fsync(f.fileno())
+    os.replace(path + ".new", path)
+
+
+def _seal_for_next_start(device: str, key: str, values: dict[str, str]):
+    """Seals the disk's key to the start just worked out, replacing any TPM
+    key there was.
+
+    PCR 15 has to be still empty: the start-up image writes to it as soon as
+    the disk is open (wildos-protect-shut.service), so nothing that runs
+    later can ask the chip for the key, not even a system swapped in on the
+    disk's own partition.
+    """
+    pcrs = "+".join(["7", *(f"{p}:sha256={v}" for p, v in sorted(values.items(), key=lambda i: int(i[0]))),
+                     "15:sha256=" + "0" * 64])
+    fd_r, fd_w = os.pipe()
+    os.write(fd_w, key.encode())
+    os.close(fd_w)
+    try:
+        p = subprocess.run(["systemd-cryptenroll", f"--unlock-key-file=/proc/self/fd/{fd_r}", "--tpm2-device=auto",
+                            "--tpm2-with-pin=no", f"--tpm2-pcrs={pcrs}", "--wipe-slot=tpm2", device],
+                           capture_output=True, text=True, timeout=300, pass_fds=(fd_r,))
+    finally:
+        os.close(fd_r)
+    if p.returncode != 0:
+        raise StepError("The TPM couldn't take the key.")
+    _drop_orphan_tokens(device)
+
+
+def step_tpm_open(args: dict, progress) -> dict:
+    """The TPM opens the disk with nothing typed. Off unless asked for."""
+    state = check.check()
+    if not state["secure_boot"]["enabled"]:
+        raise StepError("Turn on Secure Boot first.")
+    if not state["tpm"]["present"]:
+        raise StepError("This PC has no TPM chip.")
+    if any(t["type"] == "systemd-fido2" for t in state["disk"]["tokens"]):
+        raise StepError("Your YubiKey opens this disk, so it can't be used as well.")
+    if _without_password() or _signs_in_by_itself():
+        raise StepError("Every account needs a password that is asked for at sign-in first.")
+    device = state["disk"]["device"]
+    unlock = args.get("unlock", "")
+    try:
+        recipe = startup.recipe()
+    except (startup.Unknown, OSError):
+        raise StepError("This PC's start can't be checked yet. Restart it, then try again.") from None
+    if not os.path.exists(SHUT_UNIT):
+        raise StepError("Something went wrong, so nothing was changed.")
+    # Its own key, so the disk password is never kept. Only this PC's chip
+    # and this disk together can read it back.
+    key = secrets.token_hex(32)
+    _journal({"step": "tpm-open", "device": device})
+    progress("tpm-open", 0.2, "Sealing the key to the TPM")
+    slot = _add_key(device, unlock, key)
+    _journal({"step": "tpm-open", "device": device, "added_slot": slot})
+    if not _test(device, key, slot):
+        raise StepError("The new key didn't open the disk.")
+    _, old = _token_slot(device, RESEAL_TOKEN)
+    _tag_slot(device, RESEAL_TOKEN, slot)
+    if old is not None:
+        _run(["cryptsetup", "luksKillSlot", "-q", device, str(old)])
+    sealed = _run(["systemd-creds", "encrypt", "--with-key=host+tpm2", "--tpm2-pcrs=", "--name=reseal", "-", "-"], secret=key)
+    _write_private(RESEAL_KEY, sealed)
+    _journal(None)
+    # The start-up image only shuts the chip on a PC with this file, so it
+    # comes before the image is made.
+    _write_private(OPEN_STATE, json.dumps({"recipe": recipe, "sealed": {}}))
+    try:
+        _crypttab_options(["tpm2-device=auto", "token-timeout=10", "tries=0"])
+        _rebuild_initramfs(progress, "tpm-open")
+        if not _shuts_the_chip():
+            raise StepError("Something went wrong, so nothing was changed.")
+        values = startup.predict(recipe)
+        _seal_for_next_start(device, key, values)
+        _write_private(OPEN_STATE, json.dumps({"recipe": recipe, "sealed": values, "secure_boot": startup.current(7)}))
+    except (StepError, startup.Unknown, OSError, subprocess.SubprocessError):
+        step_tpm_open_off({}, progress)
+        raise StepError("Something went wrong, so nothing was changed.") from None
+    # Its stop, at the next shutdown, is the last look at the start-up files.
+    subprocess.run(["systemctl", "start", "--no-block", "wildos-protect-started.service"], capture_output=True)
+    return {"ok": True}
+
+
+def _shuts_the_chip() -> bool:
+    """Whether the next start's image writes to PCR 15 once the disk is
+    open. Without that the key must not be sealed."""
+    _, _, images = startup.next_start()
+    return any("wildos-protect-shut.service" in _run(["lsinitrd", image]) for image in images)
+
+
+def step_tpm_open_off(args: dict, progress) -> dict:
+    """Back to typing the disk password at start-up."""
+    device = _device()
+    for path in (OPEN_STATE, RESEAL_KEY):
+        with contextlib.suppress(FileNotFoundError):
+            os.unlink(path)
+    for token in _tokens(device).values():
+        if token.get("type") == RESEAL_TOKEN or (token.get("type") == "systemd-tpm2" and not token.get("tpm2-pin")):
+            for slot in token.get("keyslots", []):
+                _run(["cryptsetup", "luksKillSlot", "-q", device, str(slot)])
+    _drop_orphan_tokens(device)
+    return {"ok": True}
+
+
+def reseal(started: bool = False) -> bool:
+    """After a change to the start-up files, seals to what the next start
+    will be. At the end of each start, also takes that start's own recipe,
+    which a loader that works differently may have changed."""
+    if not _open_state():
+        return True
+    with _alone(wait=True):
+        state = _open_state()
+        if not state:
+            return True
+        # Without a sign-in password nothing at all would stand between the
+        # power button and the files, so the disk password comes back.
+        if _without_password() or _signs_in_by_itself():
+            step_tpm_open_off({}, lambda *a: None)
+            return True
+        try:
+            recipe = state["recipe"]
+            if started:
+                try:
+                    recipe = startup.recipe()
+                except startup.Unknown:
+                    pass
+            values = startup.predict(recipe)
+            device = _device()
+            here = any(t.get("type") == "systemd-tpm2" and not t.get("tpm2-pin") for t in _tokens(device).values())
+            if values != state.get("sealed") or not here or state.get("secure_boot") != startup.current(7):
+                if not _shuts_the_chip():
+                    return False
+                key = _run(["systemd-creds", "decrypt", "--name=reseal", RESEAL_KEY, "-"])
+                _seal_for_next_start(device, key, values)
+            _write_private(OPEN_STATE, json.dumps({"recipe": recipe, "sealed": values,
+                                                   "secure_boot": startup.current(7)}))
+            return True
+        except (StepError, startup.Unknown, OSError, ValueError, KeyError, subprocess.SubprocessError):
+            # The next start asks for the password, which always works.
+            return False
 
 
 def _fido_has_pin(path: str) -> bool:
@@ -694,6 +906,8 @@ STEPS = {
     "check-recovery": step_check_recovery,
     "new-recovery": step_new_recovery,
     "tpm-pin": step_tpm_pin,
+    "tpm-open": step_tpm_open,
+    "tpm-open-off": step_tpm_open_off,
     "yubikey": step_yubikey,
     "lockdown-password": step_lockdown_password,
     "lockdown": step_lockdown,
@@ -710,7 +924,8 @@ def apply(step: str, args: dict, progress) -> dict:
         raise StepError("Another step is still running.")
     try:
         try:
-            return fn(args, progress)
+            with _alone(wait=False):
+                return fn(args, progress)
         except StepError:
             resume_journal()
             raise

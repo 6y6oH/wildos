@@ -69,6 +69,16 @@ esp_tail() {
     }
 }
 
+# GRUB stops noting down what it does in the security chip here, before it
+# opens anything on /boot. The kernel, its options and the start-up image are
+# still recorded, by the firmware and the kernel itself. The menu's counts of
+# starts are not, and they change each time, which a disk key tied to the
+# start (Protect this PC) could never follow. 01_wildos_tpm_log does the same
+# on a PC whose file here isn't Wild OS's, for the chip's log (#540).
+esp_quiet='rmmod tpm
+set wildos_tpm=off
+export wildos_tpm'
+
 esp_fallback() {
     uuid=$(grub-probe --target=fs_uuid "$dir" 2>/dev/null) || return 0
     [ -n "$uuid" ] || return 0
@@ -81,7 +91,8 @@ esp_fallback() {
         # grub-install's own lines, up to opening the menu, then this
         # tail in place of whatever an earlier run added.
         # shellcheck disable=SC2016
-        head=$(sed '/^configfile \$prefix\/grub\.cfg$/q' "$stub")
+        head=$(printf '%s\n' "$esp_quiet"; sed -e '/^rmmod tpm$/d' -e '/^set wildos_tpm=off$/d' -e '/^export wildos_tpm$/d' \
+            -e '/^configfile \$prefix\/grub\.cfg$/q' "$stub")
         if [ "$(cat "$stub")" = "$(printf '%s\n%s' "$head" "$tail")" ]; then
             continue
         fi

@@ -50,7 +50,8 @@ def order(mode: str, device: str) -> tuple[str, str]:
     """The ways back, in the order set in Protect this PC."""
     conf = strength.settings()
     tokens = json.loads(sh("cryptsetup", "luksDump", "--dump-json-metadata", device).stdout).get("tokens", {})
-    types = {t.get("type") for t in tokens.values()}
+    # A TPM key without a PIN opens the disk at start-up only.
+    types = {t.get("type") for t in tokens.values() if t.get("type") != "systemd-tpm2" or t.get("tpm2-pin")}
     if mode == "lockdown" and conf.get("lockdown_password") == "on":
         _, slot = steps._token_slot(device, steps.LOCKDOWN_TOKEN)
         if slot is not None:

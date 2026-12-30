@@ -12,3 +12,8 @@ data/50-wildos-protect.conf usr/lib/dracut/dracut.conf.d
 data/wildos-protect-relock.path usr/lib/systemd/system
 data/wildos-protect-relock.service usr/lib/systemd/system
 data/wildos-protect-release.service usr/lib/systemd/system
+data/wildos-protect-reseal.path usr/lib/systemd/system
+data/wildos-protect-reseal.service usr/lib/systemd/system
+data/wildos-protect-started.service usr/lib/systemd/system
+data/wildos-protect-shut.service usr/lib/systemd/system
+data/dracut/95wildos-protect usr/lib/dracut/modules.d

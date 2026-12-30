@@ -1,3 +1,10 @@
+wildos-base (0.1.66) trixie; urgency=medium
+
+  * GRUB stops writing to the security chip before it opens the menu, so the
+    chip's record of a start is the same each time.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 30 Dec 2026 12:40:00 +0000
+
 wildos-base (0.1.65) trixie; urgency=medium
 
   * Keeps "Restart at the first fault in the system" after a restart, for

@@ -139,6 +139,9 @@ def main():
     if "--release-lockdown" in sys.argv:
         steps.lockdown_release()
         sys.exit(0)
+    # A TPM key that needs nothing typed, kept in step with the start-up files.
+    if "--reseal" in sys.argv:
+        sys.exit(0 if steps.reseal(started="--started" in sys.argv) else 1)
     if "--relock" in sys.argv:
         sys.exit(0 if steps.relock(keep_previous=True) else 1)
     dbus.mainloop.glib.DBusGMainLoop(set_as_default=True)

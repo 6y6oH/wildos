@@ -13,3 +13,4 @@ execute_after_dh_fixperms:
 	chmod 0755 debian/wildos-protect/usr/libexec/wildos/wildos-cold
 	chmod 0755 debian/wildos-protect/usr/lib/wildos-protect/cold-resume.sh
 	chmod 0755 debian/wildos-protect/usr/lib/systemd/system-sleep/wildos-sleep-cold
+	chmod 0755 debian/wildos-protect/usr/lib/dracut/modules.d/95wildos-protect/module-setup.sh
