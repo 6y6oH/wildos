@@ -487,6 +487,7 @@ UI.AppWindow {
 
     onActiveChanged: if (active) focusCurrentSurface()
     Component.onCompleted: {
+        opened = openingUnwanted;
         Library.consolePortalsEnabled = false;
         Library.sortMode = 1;
         library.apply("all");
@@ -523,6 +524,40 @@ UI.AppWindow {
     }
     function endGameMode() { visibility = visibilityBeforeGameMode }
     function playFromRequest(copy) { return false }
+
+    // Once the opening is over, or was never wanted, it does not play until Games is opened
+    // again, whatever changes in the meantime.
+    property bool opened: openingUnwanted
+    readonly property bool openingUnwanted: !OpeningWanted || OpeningPlan.softwareDrawing
+        || UI.Style.reducedMotion || Preferences.reducedMotion || startingKey.length > 0
+    onOpeningUnwantedChanged: if (openingUnwanted) opened = true
+
+    function homeDrawn(): bool {
+        return home.rows.length === 0 || (backdrop.drawn && homeHero.settled && home.drawn());
+    }
+
+    Binding {
+        target: OpeningPlan
+        property: "playing"
+        value: opening.active
+    }
+
+    Loader {
+        id: opening
+        z: 1
+        anchors.fill: parent
+        active: !window.opened
+
+        sourceComponent: Opening {
+            scene: stage
+            ready: window.homeDrawn
+            frame: window.frame
+            full: OpeningPlan.first || CouchModeRequested
+            corner: window.maximised ? 0 : UI.Style.windowRadius
+            showButtons: !window.couchMode
+            onFinished: window.opened = true
+        }
+    }
 
     FocusScope {
         id: stage
@@ -584,7 +619,9 @@ UI.AppWindow {
             }
 
             Backdrop {
+                id: backdrop
                 anchors.fill: parent
+                instant: opening.active
                 game: window.game
                 tint: window.gameColour
                 drifting: window.active && window.startingKey.length === 0 && window.view !== "library"
@@ -643,6 +680,8 @@ UI.AppWindow {
             tall: true
             frame: window.frame
             buttons.visible: !window.couchMode
+            // The opening has its own, which stay put while the cells bend these.
+            buttons.opacity: opening.active ? 0 : 1
         }
 
         component Page: Item {
@@ -658,6 +697,7 @@ UI.AppWindow {
             shown: window.view === "home"
 
             Hero {
+                id: homeHero
                 x: 5 * window.em
                 y: 13.5 * window.em
                 width: 66 * window.em

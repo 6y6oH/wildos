@@ -9,6 +9,9 @@ Item {
     property var game: ({})
     property color tint: "#8fb5ff"
     property bool drifting: true
+    // Set while something covers it, when there is no one to fade for.
+    property bool instant: false
+    readonly property bool drawn: chosen.length > 0 && !changing
     property int front: 0
     // What is on screen or loading behind it, as the game's key and its picture.
     property string chosen
@@ -89,7 +92,7 @@ Item {
         property: "opacity"
         from: 0.004
         to: 1
-        duration: UI.Style.reducedMotion ? 0 : 700
+        duration: UI.Style.reducedMotion || backdrop.instant ? 0 : 700
         easing.type: Easing.InOutQuad
         onFinished: {
             const old = layers.itemAt(backdrop.front);

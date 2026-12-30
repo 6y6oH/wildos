@@ -7,11 +7,14 @@ add_library(games_interface STATIC
   "${CMAKE_CURRENT_LIST_DIR}/src/enginewords.h"
   "${CMAKE_CURRENT_LIST_DIR}/src/gameshelves.cpp" "${CMAKE_CURRENT_LIST_DIR}/src/gameshelves.h"
   "${CMAKE_CURRENT_LIST_DIR}/src/logoart.cpp" "${CMAKE_CURRENT_LIST_DIR}/src/logoart.h"
+  "${CMAKE_CURRENT_LIST_DIR}/src/openingplan.cpp" "${CMAKE_CURRENT_LIST_DIR}/src/openingplan.h"
   "${CMAKE_CURRENT_LIST_DIR}/src/steamwatch.cpp" "${CMAKE_CURRENT_LIST_DIR}/src/steamwatch.h"
   "${CMAKE_CURRENT_LIST_DIR}/src/storetext.cpp" "${CMAKE_CURRENT_LIST_DIR}/src/storetext.h"
 )
 target_include_directories(games_interface PUBLIC "${CMAKE_CURRENT_LIST_DIR}/src")
 target_link_libraries(games_interface PUBLIC omakade_core)
+# Asks which graphics card draws the window.
+target_link_libraries(games_interface PRIVATE Qt6::GuiPrivate Qt6::Quick)
 target_compile_options(games_interface PRIVATE -Wall -Wextra -Wpedantic)
 target_link_libraries(omakade_app PUBLIC games_interface)
 
@@ -27,6 +30,18 @@ qt_add_qml_module(omakade_app
   VERSION 1.0
   OUTPUT_DIRECTORY "${PROJECT_BINARY_DIR}/WildOS/Games"
   QML_FILES ${games_qml}
+)
+
+# NVIDIA's compatibility contexts ask for GLSL 130 or 140 and draw nothing without them.
+set_source_files_properties("${CMAKE_CURRENT_LIST_DIR}/shaders/opening.frag" PROPERTIES
+  QT_RESOURCE_ALIAS "shaders/opening.frag.qsb")
+qt_add_shaders(omakade_app "games_shaders"
+  PREFIX /qt/qml/WildOS/Games
+  BASE "${CMAKE_CURRENT_LIST_DIR}"
+  GLSL "130,140,150,300es,330"
+  NOHLSL
+  NOMSL
+  FILES "${CMAKE_CURRENT_LIST_DIR}/shaders/opening.frag"
 )
 
 # Sunshine lists Games with a picture drawn from the app's own icon.

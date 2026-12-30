@@ -160,6 +160,15 @@ void ControllerInput::setInputEnabled(bool enabled) {
   }
 }
 
+void ControllerInput::setHeldBack(bool heldBack) {
+  if (m_heldBack == heldBack) return;
+  m_heldBack = heldBack;
+  if (heldBack || !m_sdlReady) return;
+  // Pressed before now and not read yet.
+  SDL_PumpEvents();
+  SDL_FlushEvent(SDL_EVENT_GAMEPAD_BUTTON_DOWN);
+}
+
 void ControllerInput::pollNow() {
   if (m_sdlReady) pollEvents();
 }
@@ -181,6 +190,10 @@ void ControllerInput::pollEvents() {
         if (m_activeController != event.gbutton.which) {
           m_activeController = event.gbutton.which;
           emit controllerChanged();
+        }
+        if (m_heldBack) {
+          emit heldBackPress();
+          break;
         }
         handleButtonPressed(event.gbutton.button);
       } else if (pointerActive() && !mirrorsAnotherController(event.gbutton.which)) {
@@ -206,7 +219,7 @@ void ControllerInput::pollEvents() {
         else if (event.gaxis.axis == SDL_GAMEPAD_AXIS_RIGHTY) m_scrollAxis = event.gaxis.value;
         break;
       }
-      if (!m_inputEnabled || mirrorsAnotherController(event.gaxis.which)) {
+      if (!m_inputEnabled || m_heldBack || mirrorsAnotherController(event.gaxis.which)) {
         break;
       }
       if (event.gaxis.axis == SDL_GAMEPAD_AXIS_LEFTX) {

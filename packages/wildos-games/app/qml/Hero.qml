@@ -18,6 +18,7 @@ Column {
     signal favouriteClicked()
     signal moreClicked(var button)
     readonly property alias moreButton: more
+    readonly property bool settled: logo.status !== Image.Loading
 
     spacing: 1.5 * em
 

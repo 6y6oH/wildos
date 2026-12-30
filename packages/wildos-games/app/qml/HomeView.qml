@@ -59,6 +59,23 @@ FocusScope {
         return true;
     }
 
+    // Whether every card on screen has its pictures.
+    function drawn(): bool {
+        for (let at = row; at < Math.min(rows.length, row + 2); ++at) {
+            const list = shelves.itemAt(at)?.list;
+            if (!list) {
+                return false;
+            }
+            const shown = list.contentItem.children;
+            for (let i = 0; i < shown.length; ++i) {
+                if (shown[i].settled === false && shown[i].x < list.contentX + list.width) {
+                    return false;
+                }
+            }
+        }
+        return true;
+    }
+
     onRowsChanged: {
         const kept = rows.findIndex(r => r.key === heldRow);
         const next = {};
@@ -88,6 +105,7 @@ FocusScope {
             Behavior on y { Glide {} }
 
             Repeater {
+                id: shelves
                 model: home.rows.length
 
                 Item {
@@ -95,6 +113,7 @@ FocusScope {
                     required property int index
                     readonly property var entry: home.rows[index] ?? ({ key: "", title: "", games: [] })
                     readonly property bool current: index === home.row
+                    readonly property Item list: pictures.item
                     readonly property int focusColumn: home.columnOf(entry, home.columns)
                     y: index * shelfArea.rowHeight
                     width: home.width
@@ -113,6 +132,7 @@ FocusScope {
                     }
 
                     Loader {
+                        id: pictures
                         // Only the rows that can be seen, and the next to come, hold pictures.
                         active: Math.abs(shelf.index - home.row) <= 2
                         y: 2.25 * 1.75 * home.em

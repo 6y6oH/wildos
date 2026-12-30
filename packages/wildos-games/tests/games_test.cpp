@@ -7,6 +7,7 @@
 #include "library/UnifiedGameModel.h"
 #include "sources/steam/SteamLicences.h"
 #include "logoart.h"
+#include "openingplan.h"
 #include "steamwatch.h"
 #include "storetext.h"
 
@@ -90,6 +91,44 @@ private:
     }
 
 private Q_SLOTS:
+    void theWholeOpeningPlaysOncePerSignIn()
+    {
+        QTemporaryDir folder;
+        QVERIFY(OpeningPlan(folder.filePath("games"), "2").first());
+        QVERIFY(!OpeningPlan(folder.filePath("games"), "2").first());
+        QVERIFY(OpeningPlan(folder.filePath("games"), "3").first());
+        QVERIFY(!OpeningPlan(QString(), "4").first());
+    }
+
+    void theOpeningIsNotDrawnByTheProcessor()
+    {
+        QVERIFY(OpeningPlan::isSoftware("llvmpipe (LLVM 19.1.7, 256 bits)"));
+        QVERIFY(!OpeningPlan::isSoftware("NVIDIA GeForce RTX 3090/PCIe/SSE2"));
+        QVERIFY(!OpeningPlan::isSoftware("Mesa Intel(R) UHD Graphics 620 (KBL GT2)"));
+    }
+
+    void aKeyPressedDuringTheOpeningGoesNoFurther()
+    {
+        OpeningPlan plan({}, {});
+        QObject window;
+        QSignalSpy pressed(&plan, &OpeningPlan::pressed);
+        const auto kept = [&](QEvent::Type type, bool repeat = false) {
+            QKeyEvent event(type, Qt::Key_Return, Qt::NoModifier, QString(), repeat);
+            return plan.eventFilter(&window, &event);
+        };
+        QVERIFY(!kept(QEvent::KeyPress));
+        QVERIFY(!kept(QEvent::KeyRelease));
+        plan.setPlaying(true);
+        QVERIFY(kept(QEvent::ShortcutOverride));
+        QVERIFY(kept(QEvent::KeyPress));
+        QCOMPARE(pressed.count(), 1);
+        plan.setPlaying(false);
+        // Still held when the opening ends, and then let go.
+        QVERIFY(kept(QEvent::KeyPress, true));
+        QVERIFY(kept(QEvent::KeyRelease));
+        QVERIFY(!kept(QEvent::KeyPress));
+    }
+
     void theStrongestColourWins()
     {
         QImage picture(320, 180, QImage::Format_RGB32);

@@ -55,6 +55,8 @@ public:
   void setInputEnabled(bool enabled);
   bool inputEnabled() const { return m_inputEnabled; }
   void setWindowFocused(bool focused);
+  // While set, a button press is only reported, through heldBackPress, and does nothing else.
+  void setHeldBack(bool heldBack);
   void start();
   // Process pending SDL input on this object's thread after initialization.
   void pollNow();
@@ -80,6 +82,7 @@ signals:
   void acceptRequested();
   void backRequested();
   void pointerBackRequested();
+  void heldBackPress();
 
 private:
   struct InitResult {
@@ -121,6 +124,7 @@ private:
   bool m_driving = false;
   void setDriving(bool driving);
   bool m_inputEnabled = true;
+  bool m_heldBack = false;
   VirtualPointer m_pointer;
   bool m_pointerMode = false;
   bool m_pointerFailed = false;

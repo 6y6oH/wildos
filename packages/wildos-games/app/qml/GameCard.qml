@@ -10,6 +10,7 @@ Item {
     property color tint: "#8fb5ff"
     property bool focused: false
     property bool showProgress: false
+    readonly property bool settled: art.settled && logo.status !== Image.Loading
     readonly property int progress: game?.achievementsTotal > 0
         ? Math.round(100 * game.achievementsUnlocked / game.achievementsTotal) : 0
 

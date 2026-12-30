@@ -9,7 +9,8 @@ Games is built on [Omakade](https://github.com/btsouth/omakade) by Tyler South. 
 | Path | What is in it |
 | --- | --- |
 | `app/qml/` | The interface, drawn with WildOS.UI |
-| `app/src/` | What the interface needs beyond Omakade: Home's rows, the colour taken from each game's artwork, light copies of black logos, and the Steam store's short descriptions |
+| `app/src/` | What the interface needs beyond Omakade: Home's rows, the colour taken from each game's artwork, light copies of black logos, the Steam store's short descriptions, and which opening plays |
+| `app/shaders/` | The opening's honeycomb |
 | `engine/` | Omakade 2.0.1, commit 899f87e, with the changes below |
 | `engine/tests/`, `tests/` | Omakade's tests of its engine, and ours |
 | `data/` | Icon, Start menu entry and Store details |
@@ -27,6 +28,7 @@ Names inside `engine/`, such as `OmakadeApp` and the `omakade_core` target, are 
 - It builds with Qt 6.8 and LayerShellQt 6.3, which Debian 13 has.
 - Steam games that are not installed are listed without a Web API key. `SteamLicences` reads the licences, packages and app details the Steam client keeps on the PC.
 - `SteamArtwork` fetches the store's full size backgrounds and covers, and picks a screenshot for the background, as games come into view, and keeps them in `~/.cache/wildos-games/steam-art`. Only the numbers of games are sent.
+- `ControllerInput::setHeldBack` keeps a controller's buttons from the window while the opening plays.
 
 ## In the engine, not in the interface
 

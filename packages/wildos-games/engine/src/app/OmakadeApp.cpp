@@ -71,6 +71,7 @@
 #include "metadata/ProtonDbService.h"
 #include "artcolour.h"
 #include "logoart.h"
+#include "openingplan.h"
 #include "gameshelves.h"
 #include "storetext.h"
 #include "sources/steam/SteamScanner.h"
@@ -1504,6 +1505,13 @@ int runOmakade(int argc, char* argv[], AppHarness* harness) {
   if (!isolatedTest)
     QObject::connect(&launcher, &GameLauncher::trackedGamesChanged, &gameWindowTagger,
                      &GameWindowTagger::gamesChanged);
+  // Not when Games starts unseen, or only to start one game: that would play over the game.
+  const bool openingWanted = !gameModeRequest && playKey.isEmpty() && !isolatedTest;
+  OpeningPlan openingPlan(
+      openingWanted ? QStandardPaths::writableLocation(QStandardPaths::RuntimeLocation) +
+                          QStringLiteral("/wildos-games")
+                    : QString{},
+      qEnvironmentVariable("XDG_SESSION_ID"));
   QQmlApplicationEngine engine;
   app.engine = &engine;
   engine.rootContext()->setContextProperty("Home", &home);
@@ -1665,6 +1673,8 @@ int runOmakade(int argc, char* argv[], AppHarness* harness) {
                                            startInCouchMode);
   engine.rootContext()->setContextProperty(QStringLiteral("ColdGameModeRequested"),
                                            gameModeRequest);
+  engine.rootContext()->setContextProperty(QStringLiteral("OpeningPlan"), &openingPlan);
+  engine.rootContext()->setContextProperty(QStringLiteral("OpeningWanted"), openingWanted);
   // Fullscreen starts an in-place Game Mode session. Test runs other than the Game Mode
   // fixture have no desktop to manage and keep the plain fullscreen layout.
   engine.rootContext()->setContextProperty(QStringLiteral("FullscreenStartsGameMode"),
@@ -1750,6 +1760,7 @@ int runOmakade(int argc, char* argv[], AppHarness* harness) {
   }
   if (auto* quickWindow = qobject_cast<QQuickWindow*>(rootWindow)) {
     app.quickWindow = quickWindow;
+    if (openingWanted) openingPlan.watch(quickWindow, &controller);
     if (harness) {
       if (auto exit = harness->windowReady(app)) return *exit;
     }
