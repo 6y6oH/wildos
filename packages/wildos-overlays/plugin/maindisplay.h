@@ -27,6 +27,9 @@ public:
     // or under X11, where Qt's primary is the one chosen.
     QScreen *screen() const;
 
+Q_SIGNALS:
+    void changed();
+
 private:
     MainDisplay();
     friend class OutputOrder;

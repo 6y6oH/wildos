@@ -1,3 +1,10 @@
+wildos-overlays (0.1.32) trixie; urgency=medium
+
+  * Says which display holds the password box, for the sign-in and lock
+    screens (#767).
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 30 Dec 2026 09:00:00 +0000
+
 wildos-overlays (0.1.31) trixie; urgency=medium
 
   * Run takes paths as Windows writes them, such as Documents\Work and

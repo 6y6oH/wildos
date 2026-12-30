@@ -75,9 +75,80 @@ Item {
     property bool currentIsGuest: false
     property string currentSessionName: ""
 
+    // SDDM opens this screen on every display. One of them has the sign-in
+    // box, the main one until someone clicks or types on another; the rest
+    // show the picture and the clock (#767).
+    readonly property bool boxHere: boxPlace.item === null || boxPlace.item.here
+    readonly property bool wantsKeyboard: boxPlace.item !== null && boxPlace.item.keyboard
+    // Its fade as the box comes and goes.
+    property real boxShown: boxHere ? 1 : 0
+    Behavior on boxShown { NumberAnimation { duration: UI.Style.motionNormal; easing: UI.Style.easeOut } }
+
+    Loader {
+        id: boxPlace
+        source: "components/BoxPlace.qml"
+    }
+
+    function takeBox() {
+        if (boxPlace.item !== null)
+            boxPlace.item.take();
+    }
+
+    // The keyboard goes where the box is. KWin gives it to whichever display
+    // came up last, and SDDM asks for the one the graphics card lists first.
+    function claimKeyboard() {
+        if (wantsKeyboard && !root.Window.active)
+            boxPlace.item.claimKeyboard();
+    }
+
+    function showOnScreenKeyboard() {
+        if (keyboardLoader.item) {
+            keyboardLoader.item.wanted = true;
+            Qt.inputMethod.show();
+        }
+    }
+
+    onBoxHereChanged: {
+        if (boxHere) {
+            if (boxPlace.item !== null && boxPlace.item.account >= 0 && boxPlace.item.account < userModel.count)
+                userIndex = boxPlace.item.account;
+            claimKeyboard();
+            focusPassword();
+            if (access.keyboardOn)
+                showOnScreenKeyboard();
+        } else {
+            optionsOpen = false;
+            powerMenu.close();
+            passwordPill.text = "";
+            if (keyboardLoader.item)
+                keyboardLoader.item.wanted = false;
+        }
+    }
+    onWantsKeyboardChanged: claimKeyboard()
+    onUserIndexChanged: if (boxHere && boxPlace.item !== null) boxPlace.item.account = userIndex
+
+    // Asked again until it is so: the first time can come before the window
+    // is on screen, or before KWin gives the keyboard to another display.
+    Timer {
+        property int tries: 0
+        interval: 250
+        repeat: true
+        running: root.wantsKeyboard && !root.Window.active && tries < 20
+        onRunningChanged: if (!running && root.Window.active) tries = 0
+        onTriggered: {
+            tries += 1;
+            root.claimKeyboard();
+        }
+    }
+
     function signIn() {
         if (busy)
             return;
+        // Enter on a display that shows no box brings the box here first.
+        if (!boxHere) {
+            takeBox();
+            return;
+        }
         const user = hasUserList ? currentUserName : usernamePill.text.trim();
         if (user.length === 0) {
             usernamePill.field.forceActiveFocus();
@@ -315,7 +386,9 @@ Item {
             y: Math.max(clock.y + clock.height + 48, Math.round(root.height * 500 / 900))
             width: 400
             spacing: 14
-            opacity: handoff.uiOpacity
+            // Never hidden outright, which would take the keyboard from the
+            // password field.
+            opacity: handoff.uiOpacity * root.boxShown
             transform: Translate {
                 y: signInBlock.keyboardShift
                 Behavior on y { NumberAnimation { duration: UI.Style.motionNormal; easing: UI.Style.easeOut } }
@@ -368,6 +441,7 @@ Item {
                 secret: false
                 showSubmit: false
                 KeyNavigation.tab: passwordPill.field
+                onTextChanged: if (text.length > 0) root.takeBox()
                 onSubmitted: passwordPill.field.forceActiveFocus()
             }
 
@@ -384,8 +458,13 @@ Item {
                 busy: root.busy
                 onSubmitted: root.signIn()
                 onTextChanged: {
-                    if (text.length > 0)
+                    if (text.length > 0) {
                         root.failureMessage = "";
+                        // Typing always shows, even should the keyboard be
+                        // with another display than the box. It also keeps
+                        // the box here when the main display wakes up late.
+                        root.takeBox();
+                    }
                     if (root.pinLength > 0 && text.length === root.pinLength && !root.busy)
                         root.signIn();
                 }
@@ -554,6 +633,8 @@ Item {
         }
 
         Row {
+            opacity: root.boxShown
+            visible: opacity > 0
             anchors.right: parent.right
             anchors.rightMargin: 28
             anchors.bottom: parent.bottom
@@ -626,6 +707,13 @@ Item {
         }
     }
 
+    // A display without the box: clicking anywhere on it brings the box here.
+    MouseArea {
+        anchors.fill: parent
+        visible: !root.boxHere
+        onPressed: root.takeBox()
+    }
+
     Loader {
         id: keyboardLoader
         anchors.left: parent.left
@@ -654,6 +742,7 @@ Item {
         id: access
         magnifier: true
         onKeyboardRequested: {
+            root.takeBox();
             if (keyboardLoader.item)
                 keyboardButton.clicked();
         }
@@ -665,9 +754,7 @@ Item {
         // Asking fprintd starts it, which can take a moment; the screen is
         // up first.
         Qt.callLater(() => root.fingerprintReader = UI.System.fingerprintReader !== undefined && UI.System.fingerprintReader());
-        if (access.keyboardOn && keyboardLoader.item) {
-            keyboardLoader.item.wanted = true;
-            Qt.inputMethod.show();
-        }
+        if (boxHere && access.keyboardOn)
+            showOnScreenKeyboard();
     }
 }

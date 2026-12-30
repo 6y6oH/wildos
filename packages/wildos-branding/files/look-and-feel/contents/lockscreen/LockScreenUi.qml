@@ -43,6 +43,67 @@ Item {
         }
     }
 
+    // Every display has a lock screen of its own. The sign-in box shows on one
+    // of them: the main display, until someone clicks on another (#767).
+    readonly property bool boxHere: boxPlace.item === null || boxPlace.item.here
+    readonly property bool severalDisplays: boxPlace.item !== null && boxPlace.item.several
+    readonly property bool wantsKeyboard: boxPlace.item !== null && boxPlace.item.keyboard
+    readonly property string displayName: Screen.name
+
+    Loader {
+        id: boxPlace
+        source: "components/BoxPlace.qml"
+    }
+
+    // Shows the box where it belongs, or here when no display takes it.
+    function wake() {
+        PasswordSync.wake();
+        if (PasswordSync.shownOn === "") {
+            lockScreenRoot.uiVisible = true;
+        }
+    }
+
+    // What is typed reaches the box from any display, but only the one with
+    // the keyboard draws the cursor in it.
+    function claimKeyboard() {
+        const window = lockScreenUi.Window.window;
+        if (wantsKeyboard && window !== null && window.visible && !window.active) {
+            window.requestActivate();
+        }
+    }
+
+    onBoxHereChanged: {
+        if (!boxHere) {
+            lockScreenRoot.uiVisible = false;
+            mainBlock.optionsOpen = false;
+            powerMenu.close();
+        } else if (PasswordSync.shownOn !== "") {
+            // The display it was showing on went away.
+            lockScreenRoot.uiVisible = true;
+        }
+    }
+    onWantsKeyboardChanged: claimKeyboard()
+
+    Connections {
+        target: PasswordSync
+        function onWake() {
+            if (lockScreenUi.boxHere) {
+                lockScreenRoot.uiVisible = true;
+            }
+        }
+        function onRest() {
+            lockScreenRoot.uiVisible = false;
+        }
+    }
+
+    // kscreenlocker gives the keyboard to the display under the pointer, or
+    // the first one, as each lock screen appears.
+    Timer {
+        interval: 400
+        running: lockRoot.viewVisible
+        onTriggered: lockScreenUi.claimKeyboard()
+    }
+
     // Set when PAM explains that signing in is blocked for now, so the
     // failure that follows does not claim the password was wrong.
     property bool blocked: false
@@ -280,7 +341,9 @@ Item {
 
         property bool uiVisible: false
         property bool seenPositionChange: false
-        property bool blockUI: inputPanel.keyboardActive || (containsMouse && (mainStack.depth > 1 || mainBlock.mainPasswordBox.text.length > 0))
+        // With several displays the pointer can be on another one than the box.
+        property bool blockUI: lockScreenUi.boxHere && (inputPanel.keyboardActive
+            || ((containsMouse || lockScreenUi.severalDisplays) && (mainStack.depth > 1 || mainBlock.mainPasswordBox.text.length > 0)))
         // Breeze's loader lifts the sign-in block by the keyboard's height,
         // which Qt only knows over the older text input protocol. When it
         // doesn't, the password box rises above the top half of the screen,
@@ -294,14 +357,36 @@ Item {
         width: parent.width
         height: parent.height
         hoverEnabled: true
-        cursorShape: uiVisible ? Qt.ArrowCursor : Qt.BlankCursor
+        cursorShape: uiVisible || PasswordSync.shownOn !== "" ? Qt.ArrowCursor : Qt.BlankCursor
         drag.filterChildren: true
-        onPressed: uiVisible = true
+        onPressed: {
+            if (boxPlace.item !== null) {
+                boxPlace.item.take();
+            }
+            uiVisible = true;
+        }
+        // Only a click brings the box to this display. The pointer moving
+        // wakes it where it is.
         onPositionChanged: {
-            uiVisible = seenPositionChange;
+            if (seenPositionChange) {
+                lockScreenUi.wake();
+            } else if (!lockScreenUi.severalDisplays) {
+                uiVisible = false;
+            }
             seenPositionChange = true;
         }
+        Component.onDestruction: {
+            if (PasswordSync.shownOn === lockScreenUi.displayName) {
+                PasswordSync.shownOn = "";
+            }
+        }
         onUiVisibleChanged: {
+            if (uiVisible) {
+                PasswordSync.shownOn = lockScreenUi.displayName;
+                lockScreenUi.claimKeyboard();
+            } else if (PasswordSync.shownOn === lockScreenUi.displayName) {
+                PasswordSync.shownOn = "";
+            }
             if (blockUI) {
                 fadeoutTimer.running = false;
             } else if (uiVisible) {
@@ -326,7 +411,8 @@ Item {
             id: exitCheck
             interval: 300
             onTriggered: {
-                if (!lockScreenRoot.containsMouse && !inputPanel.keyboardActive) {
+                // Not when it only went to another display.
+                if (!lockScreenRoot.containsMouse && !inputPanel.keyboardActive && !lockScreenUi.severalDisplays) {
                     lockScreenRoot.uiVisible = false;
                 }
             }
@@ -334,8 +420,9 @@ Item {
         Keys.onEscapePressed: {
             // Back to the clock, as on Windows. Anything else would wake the
             // sign-in block again.
-            if (uiVisible) {
+            if (uiVisible || PasswordSync.shownOn !== "") {
                 uiVisible = false;
+                PasswordSync.rest();
                 if (inputPanel.keyboardActive) {
                     inputPanel.showHide();
                 }
@@ -343,7 +430,7 @@ Item {
             }
         }
         Keys.onPressed: event => {
-            uiVisible = true;
+            lockScreenUi.wake();
             event.accepted = false;
         }
 
@@ -450,7 +537,8 @@ Item {
                 backdrop: lockScreenUi.backdrop
                 screenHeight: lockScreenRoot.height
                 topEdge: Math.round(lockScreenRoot.height * 96 / 900) + clock.height + 48
-                lockScreenUiVisible: lockScreenRoot.uiVisible
+                // On any display: a key pressed here goes to the box there.
+                lockScreenUiVisible: lockScreenRoot.uiVisible || PasswordSync.shownOn !== ""
                 enabled: !graceLockTimer.running
 
                 userName: kscreenlocker_userName
@@ -475,7 +563,7 @@ Item {
 
                 onPasswordResult: password => authenticator.respond(password)
                 onSwitchUserRequested: sessionManagement.switchUser()
-                onWoken: lockScreenRoot.uiVisible = true
+                onWoken: lockScreenUi.wake()
 
                 Connections {
                     target: lockRoot
@@ -643,6 +731,7 @@ Item {
         onKeyboardRequested: {
             if (inputPanel.status !== Loader.Ready)
                 return;
+            lockScreenUi.wake();
             lockScreenUi.showHideKeyboard();
         }
     }
@@ -652,7 +741,7 @@ Item {
         running: access.keyboardOn
         interval: 300
         onTriggered: {
-            if (inputPanel.status === Loader.Ready) {
+            if (lockScreenUi.boxHere && inputPanel.status === Loader.Ready) {
                 lockScreenUi.showKeyboard();
             }
         }

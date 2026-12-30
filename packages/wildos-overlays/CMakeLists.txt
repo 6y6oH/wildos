@@ -36,6 +36,7 @@ qt_add_qml_module(wildosoverlays
     SOURCES
         plugin/overlayplacement.cpp plugin/overlayplacement.h
         plugin/maindisplay.cpp plugin/maindisplay.h
+        plugin/passworddisplay.cpp plugin/passworddisplay.h
         plugin/keystate.cpp plugin/keystate.h
         plugin/mediakeys.cpp plugin/mediakeys.h
         plugin/shellwindow.cpp plugin/shellwindow.h

@@ -64,7 +64,10 @@ MainDisplay::~MainDisplay() = default;
 
 void MainDisplay::setOrder(const QStringList &order)
 {
-    m_order = order;
+    if (m_order != order) {
+        m_order = order;
+        Q_EMIT changed();
+    }
 }
 
 // The first name in KWin's order that is a screen Qt knows: a display just
