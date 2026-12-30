@@ -119,6 +119,9 @@ public:
     Q_INVOKABLE void pickArea(const QString &screen, const QRectF &area);
     Q_INVOKABLE void pickWindow(const QVariantMap &window);
     Q_INVOKABLE void capture(const QString &screen);
+    // Ctrl+C on the overlay: takes what is picked onto the clipboard and
+    // never opens the editor.
+    Q_INVOKABLE void copyPicked(const QString &screen);
     Q_INVOKABLE void takeArea(const QString &screen, const QRectF &area);
     Q_INVOKABLE void takeFreehand(const QString &screen, const QVariantList &points);
     Q_INVOKABLE void takeWindow(const QString &id, const QRectF &globalArea);
@@ -171,7 +174,7 @@ private:
     void clearPick();
     void after(std::function<void()> action);
     void finish(const QImage &image);
-    void notifyCaptured(const QImage &image, const QString &path, bool saved);
+    void notifyCaptured(const QImage &image, const QString &path, bool saved, const QString &event);
     void loadInstantEffect();
     void recordingFinished(const QString &path);
     void notifyFailure(const QString &title, const QString &text);
@@ -201,6 +204,7 @@ private:
     int m_serial = 0;
     int m_openWindows = 0;
     bool m_openEditor = false;
+    bool m_skipEditor = false;
     bool m_autoSave = true;
     bool m_includePointer = false;
     bool m_systemAudio = true;

@@ -260,6 +260,12 @@ Window {
             if (event.key === Qt.Key_Return || event.key === Qt.Key_Enter) {
                 CaptureApp.capture(overlay.screenName);
                 event.accepted = true;
+            } else if (event.matches(StandardKey.Copy)) {
+                // A recording has nothing to copy.
+                if (!CaptureApp.recordMode) {
+                    CaptureApp.copyPicked(overlay.screenName);
+                }
+                event.accepted = true;
             } else if (event.key === Qt.Key_Space) {
                 overlay.spaceHeld = true;
                 event.accepted = true;

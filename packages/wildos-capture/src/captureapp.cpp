@@ -548,8 +548,22 @@ void CaptureApp::capture(const QString &screen)
     }
 }
 
+void CaptureApp::copyPicked(const QString &screen)
+{
+    // The same as Enter, except that it ends at the clipboard: the editor
+    // stays shut even when it is set to open after each screenshot, and the
+    // notification with its sound says it was taken.
+    m_skipEditor = true;
+    capture(screen);
+    if (m_selecting) {
+        // Nothing was picked yet.
+        m_skipEditor = false;
+    }
+}
+
 void CaptureApp::cancel()
 {
+    m_skipEditor = false;
     if (!m_returnPath.isEmpty()) {
         // Tells the app that asked that nothing is coming.
         QFile cancelled(m_returnPath + QStringLiteral(".cancelled"));
@@ -758,6 +772,11 @@ QString CaptureApp::nextPath() const
 
 void CaptureApp::finish(const QImage &image)
 {
+    const bool openEditor = m_openEditor && !m_skipEditor;
+    // Ctrl+C is answered with the camera sound, so it is heard to have
+    // worked.
+    const QString event = m_skipEditor ? QStringLiteral("copied") : QStringLiteral("captured");
+    m_skipEditor = false;
     if (image.isNull()) {
         notifyFailure(tr("Nothing captured"), tr("The screen could not be read. Try again."));
         quitWhenIdle();
@@ -787,19 +806,19 @@ void CaptureApp::finish(const QImage &image)
         saved = image.save(path, "PNG");
     }
 
-    if (m_openEditor) {
+    if (openEditor) {
         const QString key = m_frozen->keep(image);
         ++m_openWindows;
         Q_EMIT editRequested(QUrl(QStringLiteral("image://frozen/") + key), key, path, saved);
         return;
     }
 
-    notifyCaptured(image, path, saved);
+    notifyCaptured(image, path, saved, event);
 }
 
 // As Snipping Tool does on Windows 11: a notification with the picture in
 // it, and selecting it opens the editor.
-void CaptureApp::notifyCaptured(const QImage &image, const QString &path, bool saved)
+void CaptureApp::notifyCaptured(const QImage &image, const QString &path, bool saved, const QString &event)
 {
     const QUrl file = QUrl::fromLocalFile(path);
     // The notification's thumbnail is drawn from a file, so a screenshot
@@ -818,7 +837,7 @@ void CaptureApp::notifyCaptured(const QImage &image, const QString &path, bool s
         }
     }
 
-    auto *notification = new KNotification(QStringLiteral("captured"));
+    auto *notification = new KNotification(event);
     notification->setComponentName(QStringLiteral("wildos-screenshot"));
     notification->setTitle(saved ? tr("Screenshot copied to clipboard and saved") : tr("Screenshot copied to clipboard"));
     notification->setText(saved || !m_autoSave ? tr("Select here to mark up and share the picture.")
