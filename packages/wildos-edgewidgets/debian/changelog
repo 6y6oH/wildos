@@ -1,3 +1,9 @@
+wildos-edgewidgets (0.1.35) trixie; urgency=medium
+
+  * Now playing's progress bar keeps moving with animations off (#786).
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 30 Dec 2026 13:40:00 +0000
+
 wildos-edgewidgets (0.1.34) trixie; urgency=medium
 
   * The large clock shows its seconds in full instead of running off the card

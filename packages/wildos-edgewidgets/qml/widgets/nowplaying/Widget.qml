@@ -145,9 +145,10 @@ EdgeWidget {
     }
 
     // MPRIS players report the position only when asked; once a second
-    // while the bar can be seen moving.
+    // while the bar can be seen. How far the song has got is information, not
+    // decoration, so it keeps going with animations off.
     Timer {
-        running: widget.playing && widget.animate && widget.length > 0
+        running: widget.playing && widget.showing && widget.length > 0
         repeat: true
         interval: 1000
         onTriggered: {
