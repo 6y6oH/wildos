@@ -567,8 +567,8 @@ void Tiling::sync()
                 want.clear();
             }
         }
-        // A window parked below the screens can report another screen as
-        // its own; it still belongs to its strip.
+        // A window parked off the view can report another screen as its
+        // own; it still belongs to its strip.
         if (it->parked && !it->area.isEmpty() && area(it->area).kind == Kind::Emerge && window->desktops().size() == 1
             && window->desktops().first() == desktopOf(it->area)) {
             continue;
@@ -761,11 +761,12 @@ void Tiling::showInStrip(Area &a, KWin::Window *window, bool centre)
     a.strip.offset = centre ? Arrange::stripCentre(shown, shown.columns[i]) : Arrange::stripShow(shown, shown.columns[i]);
 }
 
-// Places a strip's windows. A column wholly off the view parks below every
-// screen, where no screen can show it (a window just past the edge would be
-// on the neighbouring screen). A column part in view runs off the edge at
-// its full width, unless there is a screen on that side, where it stops at
-// the edge instead.
+// Places a strip's windows. A column wholly off the view stays at its place
+// on the strip when no screen is there, so it slides in and out along the
+// strip (snap glide). Where a neighbouring screen would show it, it parks
+// below every screen instead, where no screen can show it. A column part in
+// view runs off the edge at its full width, unless there is a screen on that
+// side, where it stops at the edge instead.
 void Tiling::placeStrip(Area &a, const QRectF &room)
 {
     QList<KWin::Window *> windows;
@@ -809,7 +810,19 @@ void Tiling::placeStrip(Area &a, const QRectF &room)
         const bool off = shown.vertical ? (r.bottom() <= room.top() + gap || r.top() >= room.bottom() - gap)
                                         : (r.right() <= room.left() + gap || r.left() >= room.right() - gap);
         if (off) {
-            r.moveTopLeft(QPointF(room.left(), std::round(bottom) + 16));
+            // Keep the horizontal (or vertical) slide when no screen would
+            // show this column; only park it below every screen otherwise.
+            bool seen = false;
+            for (KWin::Output *output : KWin::workspace()->outputs()) {
+                const QRectF overlap = r.intersected(output->geometryF());
+                if (overlap.width() >= 1 && overlap.height() >= 1) {
+                    seen = true;
+                    break;
+                }
+            }
+            if (seen) {
+                r.moveTopLeft(QPointF(room.left(), std::round(bottom) + 16));
+            }
         } else if (shown.vertical) {
             if (screenBefore && r.top() < room.top()) {
                 r.setTop(room.top());
@@ -1261,10 +1274,20 @@ void Tiling::swapWith(KWin::Window *window, int direction)
 void Tiling::focusNeighbour(int direction)
 {
     KWin::Window *active = KWin::workspace()->activeWindow();
-    if (!active || !takesPart(active)) {
+    if (!active) {
         return;
     }
-    Area &a = area(m_tracked[active].area);
+    const auto tracked = m_tracked.constFind(active);
+    if (tracked == m_tracked.constEnd() || tracked->area.isEmpty() || area(tracked->area).kind == Kind::Off) {
+        // Arranging by hand: Win+Alt+Left and Right switch windows as KWin's
+        // own directional focus does.
+        KWin::workspace()->switchWindow(direction < 0 ? KWin::Workspace::DirectionWest : KWin::Workspace::DirectionEast);
+        return;
+    }
+    if (!takesPart(active)) {
+        return;
+    }
+    Area &a = area(tracked->area);
     const QList<KWin::Window *> windows = partakers(a);
     if (windows.size() < 2) {
         return;

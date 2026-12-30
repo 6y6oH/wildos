@@ -104,7 +104,8 @@ private:
         // Its place in the layout, kept while something else moves it.
         QRectF slot;
         bool moving = false;
-        // Off the view of a scrolling strip, parked below every screen.
+        // Off the view of a scrolling strip: past its screen's edge, or
+        // parked below every screen where another screen would show it.
         bool parked = false;
         QList<QMetaObject::Connection> connections;
     };
