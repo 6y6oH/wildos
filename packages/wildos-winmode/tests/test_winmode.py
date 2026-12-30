@@ -595,6 +595,7 @@ class Desktop(unittest.TestCase):
         a.removing, a.preparing, a.queue, a.activation = False, None, [], None
         a.host = {"guest_address": "192.168.207.10", "rdp_port": 3389, "account": "wild"}
         a.conn, a.desktop = Client(), Client(desktop_running)
+        a.options = {}
         a.call_json = lambda method, args=None, signature=None, done=None, timeout=600: done({"ok": True})
         a.credentials = lambda done: done({"account": "wild", "password": "pw", "domain": ""})
         a.drive_folder = lambda: None
@@ -607,6 +608,15 @@ class Desktop(unittest.TestCase):
         a.m_open_desktop(None, d)
         self.assertEqual(d.out, [""])
         self.assertEqual(len(a.desktop.started), 1)
+
+    def test_the_desktop_opens_full_screen_only_when_chosen(self):
+        for options, host, full in (({}, {}, False), ({"desktop_full_screen": True}, {}, True),
+                                    ({"desktop_full_screen": True}, {"existing": True}, False)):
+            a, d = self.agent(), Defer()
+            a.options = options
+            a.host.update(host)
+            a.m_open_desktop(None, d)
+            self.assertEqual("/f" in a.desktop.started[0], full)
 
     def test_a_desktop_left_running_after_its_window_closed_opens_again(self):
         # FreeRDP was seen to stay running after its window closed, and the
@@ -791,6 +801,15 @@ class SharedFolders(unittest.TestCase):
             self.assertEqual(a.m_set_option(None, "folders", "", None), "")
             self.assertEqual(a.shared_folders(), [])
             self.assertEqual(os.listdir(drive), [])
+
+    def test_the_desktops_full_screen_choice(self):
+        with tempfile.TemporaryDirectory() as home:
+            a, _ = self.agent(home)
+            self.assertEqual(a.m_set_option(None, "desktopFullScreen", "on", None), "")
+            self.assertIs(json.loads(read(self.cfg))["desktop_full_screen"], True)
+            self.assertEqual(a.m_set_option(None, "desktopFullScreen", "off", None), "")
+            self.assertIs(json.loads(read(self.cfg))["desktop_full_screen"], False)
+            self.assertNotEqual(a.m_set_option(None, "desktopFullScreen", "maybe", None), "")
 
     def test_only_the_offered_folders(self):
         with tempfile.TemporaryDirectory() as home:
@@ -2261,5 +2280,7 @@ class AccountActivationService(unittest.TestCase):
         self.assertEqual(ended, [True])
 
     def test_the_title_stays_one_argument(self):
+        self.assertNotIn("/f", rdp.desktop_arguments("h", 3389, "wild", ""))
+        self.assertIn("/f", rdp.desktop_arguments("h", 3389, "wild", "", full_screen=True))
         args = rdp.desktop_arguments("h", 3389, "activate", "", title="Activate, Windows")
         self.assertIn("/title:Activate  Windows", args)

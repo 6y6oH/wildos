@@ -11,6 +11,10 @@
             <source>Windows desktop</source>
             <translation>Windows desktop</translation>
         </message>
+        <message>
+            <source>Full screen</source>
+            <translation>Buong screen</translation>
+        </message>
     </context>
     <context>
         <name>Rail</name>

@@ -11,6 +11,10 @@
             <source>Windows desktop</source>
             <translation>Работен плот на Windows</translation>
         </message>
+        <message>
+            <source>Full screen</source>
+            <translation>Цял екран</translation>
+        </message>
     </context>
     <context>
         <name>Rail</name>

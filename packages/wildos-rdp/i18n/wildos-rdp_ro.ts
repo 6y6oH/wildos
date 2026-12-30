@@ -11,6 +11,10 @@
             <source>Windows desktop</source>
             <translation>Desktop Windows</translation>
         </message>
+        <message>
+            <source>Full screen</source>
+            <translation>Ecran complet</translation>
+        </message>
     </context>
     <context>
         <name>Rail</name>

@@ -11,6 +11,10 @@
             <source>Windows desktop</source>
             <translation>Windows டெஸ்க்டாப்</translation>
         </message>
+        <message>
+            <source>Full screen</source>
+            <translation>முழுத் திரை</translation>
+        </message>
     </context>
     <context>
         <name>Rail</name>

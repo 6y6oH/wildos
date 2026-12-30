@@ -161,10 +161,11 @@ def drive_arguments(drive):
     return [f"/drive:wildos,{drive}"] if drive else []
 
 
-def desktop_arguments(host, port, account, domain, drive=None, title="Windows desktop"):
+def desktop_arguments(host, port, account, domain, drive=None, title="Windows desktop", full_screen=False):
     """The whole Windows desktop in a window of its own, for Settings'
     Windows desktop button. It takes the one session over, so the app
-    windows go into it until it closes."""
+    windows go into it until it closes. With full_screen it fills the
+    screen from the start; wildos-rdp shows how to leave."""
     out = [f"/v:{host}:{port}", f"/u:{plain(account)}"]
     if domain:
         out.append(f"/d:{plain(domain)}")
@@ -174,6 +175,7 @@ def desktop_arguments(host, port, account, domain, drive=None, title="Windows de
         "/auth-pkg-list:!kerberos",
         f"/title:{plain(title)}",
         "/dynamic-resolution",
+        *(["/f"] if full_screen else []),
         *drive_arguments(drive),
         "+clipboard",
         "/sound:sys:pulse",

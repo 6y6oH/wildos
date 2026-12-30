@@ -11,6 +11,10 @@
             <source>Windows desktop</source>
             <translation>Windows-asztal</translation>
         </message>
+        <message>
+            <source>Full screen</source>
+            <translation>Teljes képernyő</translation>
+        </message>
     </context>
     <context>
         <name>Rail</name>

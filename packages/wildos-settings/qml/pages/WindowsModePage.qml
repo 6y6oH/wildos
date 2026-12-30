@@ -853,6 +853,20 @@ PageScroll {
 
             UI.ListRow {
                 minHeight: 54
+                visible: page.options.desktopFullScreen !== undefined && page.options.updates !== "own"
+                title: qsTr("Open the Windows desktop full screen")
+                description: qsTr("To leave full screen, press Ctrl+Alt+Enter or move the pointer to the top of the screen. The same keys make the window full screen at any time.")
+
+                UI.Toggle {
+                    anchors.verticalCenter: parent.verticalCenter
+                    Accessible.name: qsTr("Open the Windows desktop full screen")
+                    checked: page.options.desktopFullScreen === true
+                    onToggled: page.show(WindowsMode.setOption("desktopFullScreen", checked ? "on" : "off"))
+                }
+            }
+
+            UI.ListRow {
+                minHeight: 54
                 title: qsTr("Windows password")
                 description: qsTr("Windows mode signs in for you with a password of its own. Windows asks for it now and then, for activation or an installer that needs an administrator.")
 

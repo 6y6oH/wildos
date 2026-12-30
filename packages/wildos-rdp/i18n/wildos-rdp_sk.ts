@@ -11,6 +11,10 @@
             <source>Windows desktop</source>
             <translation>Plocha Windows</translation>
         </message>
+        <message>
+            <source>Full screen</source>
+            <translation>Celá obrazovka</translation>
+        </message>
     </context>
     <context>
         <name>Rail</name>

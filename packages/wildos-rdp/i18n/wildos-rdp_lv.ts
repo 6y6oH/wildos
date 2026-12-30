@@ -11,6 +11,10 @@
             <source>Windows desktop</source>
             <translation>Windows darbvirsma</translation>
         </message>
+        <message>
+            <source>Full screen</source>
+            <translation>Pilnekrāna režīms</translation>
+        </message>
     </context>
     <context>
         <name>Rail</name>

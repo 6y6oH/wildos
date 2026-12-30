@@ -11,6 +11,10 @@
             <source>Windows desktop</source>
             <translation>Windows radna površina</translation>
         </message>
+        <message>
+            <source>Full screen</source>
+            <translation>Cijeli zaslon</translation>
+        </message>
     </context>
     <context>
         <name>Rail</name>

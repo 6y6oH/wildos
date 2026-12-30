@@ -11,6 +11,10 @@
             <source>Windows desktop</source>
             <translation>Επιφάνεια εργασίας Windows</translation>
         </message>
+        <message>
+            <source>Full screen</source>
+            <translation>Πλήρης οθόνη</translation>
+        </message>
     </context>
     <context>
         <name>Rail</name>

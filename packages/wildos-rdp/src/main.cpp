@@ -160,6 +160,7 @@ int runDesktop(QGuiApplication &app, const Options &options)
 {
     QList<QByteArray> args = options.freerdp;
     QString title = QCoreApplication::translate("DesktopWindow", "Windows desktop");
+    bool fullScreen = false;
     QFile in;
     if (options.fromStdin && in.open(stdin, QIODevice::ReadOnly)) {
         while (!in.atEnd()) {
@@ -169,6 +170,8 @@ int runDesktop(QGuiApplication &app, const Options &options)
             }
             if (line.startsWith("/title:")) {
                 title = QString::fromUtf8(line.mid(7));
+            } else if (line == "/f") {
+                fullScreen = true;
             } else if (!line.isEmpty()) {
                 args.append(line);
             }
@@ -189,7 +192,7 @@ int runDesktop(QGuiApplication &app, const Options &options)
             }
             QCoreApplication::quit();
         });
-        const bool started = window.start(args, &error);
+        const bool started = window.start(args, fullScreen, &error);
         for (QByteArray &a : args) {
             a.fill('\0');
         }

@@ -11,6 +11,10 @@
             <source>Windows desktop</source>
             <translation>Màn hình nền Windows</translation>
         </message>
+        <message>
+            <source>Full screen</source>
+            <translation>Toàn màn hình</translation>
+        </message>
     </context>
     <context>
         <name>Rail</name>

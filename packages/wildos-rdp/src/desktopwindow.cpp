@@ -42,6 +42,16 @@ DesktopWindow::DesktopWindow(const QString &title)
         requestUpdate();
     });
 
+    // In a window the pointer crosses the top edge on its way to the title
+    // bar, so there it has to rest at the edge for a moment.
+    m_barDwell.setSingleShot(true);
+    m_barDwell.setInterval(250);
+    connect(&m_barDwell, &QTimer::timeout, this, [this] {
+        m_barHide.stop();
+        m_bar = true;
+        requestUpdate();
+    });
+
     connect(m_session, &DesktopSession::certificateNeeded, this, [this](const QVariantMap &, bool changed) {
         m_session->answerCertificate(!changed, true);
     });
@@ -53,6 +63,8 @@ DesktopWindow::DesktopWindow(const QString &title)
     connect(m_session, &DesktopSession::connected, this, [this] {
         m_connected = true;
         m_session->resize(physicalSize(), devicePixelRatio());
+        // Long enough to be read once Windows' desktop has drawn itself.
+        showBar(8000);
     });
     connect(m_session, &DesktopSession::frameChanged, this, &DesktopWindow::damaged);
     connect(m_session, &DesktopSession::pointerImage, this, [this](const QImage &image, const QPoint &hotspot) {
@@ -79,7 +91,7 @@ DesktopWindow::~DesktopWindow()
     m_session->stop();
 }
 
-bool DesktopWindow::start(const QList<QByteArray> &args, QString *error)
+bool DesktopWindow::start(const QList<QByteArray> &args, bool fullScreen, QString *error)
 {
     if (!m_session->configure(args, error)) {
         return false;
@@ -89,8 +101,13 @@ bool DesktopWindow::start(const QList<QByteArray> &args, QString *error)
     const QSize logical = screen ? screen->availableSize() * 0.8 : QSize(1280, 800);
     resize(logical);
     const double dpr = screen ? screen->devicePixelRatio() : 1.0;
-    m_session->setDisplay(logical * dpr, dpr);
-    show();
+    m_session->setDisplay((fullScreen && screen ? screen->size() : logical) * dpr, dpr);
+    if (fullScreen) {
+        // Over the size above, which it goes back to.
+        showFullScreen();
+    } else {
+        show();
+    }
     m_session->start();
     return true;
 }
@@ -154,7 +171,7 @@ void DesktopWindow::render()
             p.setRenderHint(QPainter::SmoothPixmapTransform);
             p.drawImage(pictureRect(), m_image);
         }
-        if (m_bar && fullScreen()) {
+        if (m_bar) {
             drawBar(p);
         }
     }
@@ -167,6 +184,9 @@ bool DesktopWindow::event(QEvent *event)
     if (event->type() == QEvent::UpdateRequest) {
         render();
         return true;
+    }
+    if (event->type() == QEvent::Leave) {
+        m_barDwell.stop();
     }
     if (event->type() == QEvent::Leave && m_bar && !m_barHide.isActive()) {
         m_barHide.start(600);
@@ -188,7 +208,7 @@ void DesktopWindow::resizeEvent(QResizeEvent *event)
 
 void DesktopWindow::mousePressEvent(QMouseEvent *event)
 {
-    if (m_bar && fullScreen() && barRect().contains(event->position())) {
+    if (m_bar && barRect().contains(event->position())) {
         m_barPressed = true;
         return;
     }
@@ -209,22 +229,27 @@ void DesktopWindow::mouseReleaseEvent(QMouseEvent *event)
 
 void DesktopWindow::mouseMoveEvent(QMouseEvent *event)
 {
-    if (fullScreen()) {
-        // The very top row brings the bar down, as Remote Desktop's
-        // connection bar does; it goes again once the pointer has left it.
-        const bool overBar = m_bar && barRect().adjusted(-24, 0, 24, 24).contains(event->position());
-        if (event->position().y() < 2 || overBar) {
-            if (!m_bar) {
-                m_bar = true;
-                requestUpdate();
-            }
-            m_barHide.stop();
-        } else if (m_bar && !m_barHide.isActive()) {
-            m_barHide.start(600);
+    // The very top row brings the bar down, as Remote Desktop's connection
+    // bar does; it goes again once the pointer has left it. A window has no
+    // screen edge to stop the pointer, so its top is a little deeper.
+    const bool atTop = event->position().y() < (fullScreen() ? 2 : 6);
+    const bool overBar = m_bar && barRect().adjusted(-24, 0, 24, 24).contains(event->position());
+    if (overBar || (atTop && fullScreen())) {
+        if (!m_bar) {
+            m_bar = true;
+            requestUpdate();
         }
-        if (m_barPressed || (m_bar && barRect().contains(event->position()))) {
-            return;
-        }
+        m_barHide.stop();
+    } else if (m_bar && !m_barHide.isActive()) {
+        m_barHide.start(600);
+    }
+    if (!atTop || m_bar) {
+        m_barDwell.stop();
+    } else if (!m_barDwell.isActive() && event->buttons() == Qt::NoButton) {
+        m_barDwell.start();
+    }
+    if (m_barPressed || (m_bar && barRect().contains(event->position()))) {
+        return;
     }
     rdpinput::move(m_session->client(), toRemote(event->position()));
 }
@@ -243,6 +268,7 @@ void DesktopWindow::toggleFullScreen()
     if (fullScreen()) {
         m_bar = false;
         m_barHide.stop();
+        m_barDwell.stop();
         showNormal();
     } else {
         showFullScreen();
@@ -265,9 +291,9 @@ static QFont barFont()
     return f;
 }
 
-static QString barTitle()
+QString DesktopWindow::barTitle() const
 {
-    return QCoreApplication::translate("DesktopWindow", "Leave full screen");
+    return fullScreen() ? QCoreApplication::translate("DesktopWindow", "Leave full screen") : QCoreApplication::translate("DesktopWindow", "Full screen");
 }
 // Ctrl+Alt+Break works too, but many laptops have no Break key.
 static const QString barKeys = QStringLiteral("Ctrl+Alt+Enter");

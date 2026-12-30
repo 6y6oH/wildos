@@ -2184,7 +2184,8 @@ class Agent:
                     log("the Windows desktop's last connection was still running; starting a new one")
                     self.desktop.stop_now()
                 args = rdp.desktop_arguments(self.host.get("guest_address"), self.host.get("rdp_port", 3389),
-                                             creds["account"], creds.get("domain", ""), drive=self.drive_folder())
+                                             creds["account"], creds.get("domain", ""), drive=self.drive_folder(),
+                                             full_screen=self.options.get("desktop_full_screen") is True and not self.host.get("existing"))
                 try:
                     self.desktop.start(args, creds["password"])
                 except OSError as e:
@@ -2509,6 +2510,7 @@ class Agent:
         options["folders"] = self.shared_folders()
         options["devices"] = self.options.get("devices") if self.options.get("devices") in CAMERA_MIC else "ask"
         options["printers"] = self.devices()["printers"]
+        options["desktopFullScreen"] = self.options.get("desktop_full_screen") is True
         return {
             "state": state,
             # Board 9.5's progress while setting up (setup.py).
@@ -3159,6 +3161,16 @@ class Agent:
                 return "That setting isn't available."
             self.options[key] = value if key == "devices" else value == "on"
             rdp.DEVICES.update(self.devices())
+            try:
+                config.write_json(config.user_config_file(), self.options)
+            except OSError:
+                return "Windows mode couldn't save that. Try again."
+            self.changed()
+            return ""
+        if key == "desktopFullScreen":
+            if value not in ("on", "off"):
+                return "That setting isn't available."
+            self.options["desktop_full_screen"] = value == "on"
             try:
                 config.write_json(config.user_config_file(), self.options)
             except OSError:

@@ -20,8 +20,10 @@ class DesktopSession;
 // (Windows mode forgets the old one itself when Windows is set up again).
 //
 // Ctrl+Alt+Break, as in Windows' own Remote Desktop, or Ctrl+Alt+Enter on
-// keyboards without Break, switches it to full screen and back. In full
-// screen a bar drops down from the top edge to leave it.
+// keyboards without Break, switches it to full screen and back. A bar at
+// the top edge does the same with the pointer and names the keys: it shows
+// for a while when the desktop opens, and drops down again when the pointer
+// goes to the top edge.
 class DesktopWindow : public QWindow
 {
     Q_OBJECT
@@ -31,7 +33,7 @@ public:
     ~DesktopWindow() override;
 
     // FreeRDP's arguments as xfreerdp3 takes them, the password among them.
-    bool start(const QList<QByteArray> &args, QString *error);
+    bool start(const QList<QByteArray> &args, bool fullScreen, QString *error);
 
 Q_SIGNALS:
     // The session ended; `code` is FreeRDP's reason, empty when it ended
@@ -59,6 +61,7 @@ private:
     bool fullScreen() const;
     void toggleFullScreen();
     void showBar(int ms);
+    QString barTitle() const;
     QRectF barRect() const;
     void drawBar(QPainter &p) const;
 
@@ -71,6 +74,7 @@ private:
     int m_wheelY = 0;
     bool m_connected = false;
     QTimer m_barHide;
+    QTimer m_barDwell;
     bool m_bar = false;
     bool m_barPressed = false;
 };

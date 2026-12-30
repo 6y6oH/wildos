@@ -11,6 +11,10 @@
             <source>Windows desktop</source>
             <translation>Windows masaüstü</translation>
         </message>
+        <message>
+            <source>Full screen</source>
+            <translation>Tam ekran</translation>
+        </message>
     </context>
     <context>
         <name>Rail</name>

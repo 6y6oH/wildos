@@ -11,6 +11,10 @@
             <source>Windows desktop</source>
             <translation>Namizje Windows</translation>
         </message>
+        <message>
+            <source>Full screen</source>
+            <translation>Celoten zaslon</translation>
+        </message>
     </context>
     <context>
         <name>Rail</name>

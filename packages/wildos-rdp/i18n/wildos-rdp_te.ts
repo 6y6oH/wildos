@@ -11,6 +11,10 @@
             <source>Windows desktop</source>
             <translation>Windows డెస్క్‌టాప్</translation>
         </message>
+        <message>
+            <source>Full screen</source>
+            <translation>పూర్తి స్క్రీన్</translation>
+        </message>
     </context>
     <context>
         <name>Rail</name>

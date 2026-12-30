@@ -11,6 +11,10 @@
             <source>Windows desktop</source>
             <translation>„Windows“ darbalaukis</translation>
         </message>
+        <message>
+            <source>Full screen</source>
+            <translation>Visas ekranas</translation>
+        </message>
     </context>
     <context>
         <name>Rail</name>

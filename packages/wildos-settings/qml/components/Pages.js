@@ -232,7 +232,7 @@ const all = {
     "windowsapp": { title: QT_TR_NOOP("What it can reach"), parent: "windowsapps", icon: "windowsapps", component: "WindowsAppPage" },
     "windowsmode": { title: QT_TR_NOOP("Windows mode"), parent: "windowsapps", icon: "windowsapps", component: "WindowsModePage",
         description: QT_TR_NOOP("Real Windows in the background, for Office and other programs"),
-        keywords: "windows mode virtual machine vm office word excel licence product key activation remoteapp memory repair border frame colour color edge qubes" },
+        keywords: "windows mode virtual machine vm office word excel licence product key activation remoteapp memory repair border frame colour color edge qubes windows desktop full screen fullscreen" },
 
     "accounts": { title: QT_TR_NOOP("Accounts"), icon: "account", component: "AccountsPage",
         keywords: "account accounts user users profile" },
