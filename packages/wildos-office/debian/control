@@ -20,6 +20,8 @@ Depends:
  ${misc:Depends},
  libreoffice-core,
  libreoffice-kf6,
+# The equation editor behind Insert > Equation in all three.
+ libreoffice-math,
  libreoffice-l10n-en-gb,
  fonts-crosextra-carlito,
  fonts-crosextra-caladea,

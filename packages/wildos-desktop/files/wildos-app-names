@@ -131,7 +131,7 @@ for f in /usr/share/wildos/launchers/*.desktop; do
     mv "$DST/$id.desktop.new" "$DST/$id.desktop"
 done
 # With Write, Tables or Slides in place, LibreOffice's own start centre stays
-# out of menus. Math and Base show up as themselves if installed.
+# out of menus. Base shows up as itself if installed.
 if [ -f /usr/share/wildos/launchers/libreoffice-writer.desktop ] || [ -f /usr/share/wildos/launchers/libreoffice-calc.desktop ] ||
    [ -f /usr/share/wildos/launchers/libreoffice-impress.desktop ]; then
     hide libreoffice-startcenter
@@ -146,6 +146,12 @@ if [ -f /usr/share/wildos/launchers/libreoffice-impress.desktop ]; then
     if [ -f "$DST/libreoffice-draw.desktop" ]; then
         sed -i -E '/^MimeType=/s#(application/pdf|image/[^;]*);##g' "$DST/libreoffice-draw.desktop"
     fi
+fi
+# LibreOffice Math is there for Insert > Equation in Write, Tables and Slides,
+# not as an app of its own. It keeps its file types, so a formula someone
+# already has still opens.
+if [ -d /usr/lib/libreoffice/share/extensions/wildos-office ]; then
+    hide libreoffice-math
 fi
 # Write, Tables and Slides are removed one at a time. Until apt takes away the
 # LibreOffice part a removed one used, its stock launcher would show up in
