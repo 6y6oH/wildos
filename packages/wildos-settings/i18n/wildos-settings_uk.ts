@@ -3730,6 +3730,14 @@
             <source>Open %1 in Settings</source>
             <translation>Відкрити %1 у параметрах</translation>
         </message>
+        <message>
+            <source>Show translation</source>
+            <translation>Показати переклад</translation>
+        </message>
+        <message>
+            <source>Show in English</source>
+            <translation>Показати англійською</translation>
+        </message>
     </context>
     <context>
         <name>CardRow</name>
@@ -23971,6 +23979,10 @@
         <message>
             <source>Anywhere with two fingers</source>
             <translation>Будь-де двома пальцями</translation>
+        </message>
+        <message>
+            <source>Same scrolling speed in every app</source>
+            <translation>Однакова швидкість прокручування в усіх програмах</translation>
         </message>
     </context>
     <context>

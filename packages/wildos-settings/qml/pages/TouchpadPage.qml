@@ -160,6 +160,25 @@ PageScroll {
                     }
                 }
 
+                // Apps turn the same movement of the fingers into very
+                // different distances. wildos-shell's scrollmatch evens them out.
+                UI.SettingRow {
+                    id: matchRow
+                    title: qsTr("Same scrolling speed in every app")
+                    property bool on: String(System.config("kwinrc", "Wildos-ScrollMatch", "Enabled", true)) !== "false"
+                    status: on ? qsTr("On") : qsTr("Off")
+
+                    UI.Toggle {
+                        anchors.verticalCenter: parent.verticalCenter
+                        checked: matchRow.on
+                        Accessible.name: qsTr("Same scrolling speed in every app")
+                        onToggled: {
+                            matchRow.on = checked;
+                            System.setConfig("kwinrc", "Wildos-ScrollMatch", "Enabled", checked);
+                        }
+                    }
+                }
+
                 UI.SettingRow {
                     visible: page.has("supportsNaturalScroll")
                     title: qsTr("Reverse scrolling direction")

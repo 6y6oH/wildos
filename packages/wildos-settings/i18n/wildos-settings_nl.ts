@@ -3728,6 +3728,14 @@
             <source>Open %1 in Settings</source>
             <translation>%1 openen in Instellingen</translation>
         </message>
+        <message>
+            <source>Show translation</source>
+            <translation>Vertaling tonen</translation>
+        </message>
+        <message>
+            <source>Show in English</source>
+            <translation>In het Engels tonen</translation>
+        </message>
     </context>
     <context>
         <name>CardRow</name>
@@ -23956,6 +23964,10 @@
         <message>
             <source>Anywhere with two fingers</source>
             <translation>Overal met twee vingers</translation>
+        </message>
+        <message>
+            <source>Same scrolling speed in every app</source>
+            <translation>Dezelfde scrollsnelheid in elke app</translation>
         </message>
     </context>
     <context>

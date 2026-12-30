@@ -97,6 +97,8 @@ PageScroll {
                         Layout.fillWidth: true
                         visible: build.modelData.items.length > 0
                         builds: [build.modelData]
+                        // Once on the page, at the newest translated build.
+                        original: WhatsNew.builds.findIndex(b => b.items.some(i => i.local)) === build.index
                         // The newest build is the one most people came for.
                         limit: build.index === 0 ? 12 : 4
                     }

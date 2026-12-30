@@ -3726,6 +3726,14 @@
             <source>Open %1 in Settings</source>
             <translation>設定で %1 を開く</translation>
         </message>
+        <message>
+            <source>Show translation</source>
+            <translation>翻訳を表示</translation>
+        </message>
+        <message>
+            <source>Show in English</source>
+            <translation>英語で表示</translation>
+        </message>
     </context>
     <context>
         <name>CardRow</name>
@@ -23941,6 +23949,10 @@
         <message>
             <source>Anywhere with two fingers</source>
             <translation>2 本指でどこでも</translation>
+        </message>
+        <message>
+            <source>Same scrolling speed in every app</source>
+            <translation>すべてのアプリで同じスクロール速度</translation>
         </message>
     </context>
     <context>

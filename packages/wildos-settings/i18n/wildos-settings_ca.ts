@@ -3728,6 +3728,14 @@
             <source>Open %1 in Settings</source>
             <translation>Obre %1 a Configuració</translation>
         </message>
+        <message>
+            <source>Show translation</source>
+            <translation>Mostra la traducció</translation>
+        </message>
+        <message>
+            <source>Show in English</source>
+            <translation>Mostra en anglès</translation>
+        </message>
     </context>
     <context>
         <name>CardRow</name>
@@ -23956,6 +23964,10 @@
         <message>
             <source>Anywhere with two fingers</source>
             <translation>A qualsevol lloc amb dos dits</translation>
+        </message>
+        <message>
+            <source>Same scrolling speed in every app</source>
+            <translation>La mateixa velocitat de desplaçament a totes les aplicacions</translation>
         </message>
     </context>
     <context>

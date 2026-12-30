@@ -3728,6 +3728,14 @@
             <source>Open %1 in Settings</source>
             <translation>सेटिंग में %1 खोलें</translation>
         </message>
+        <message>
+            <source>Show translation</source>
+            <translation>अनुवाद दिखाएँ</translation>
+        </message>
+        <message>
+            <source>Show in English</source>
+            <translation>अंग्रेज़ी में दिखाएँ</translation>
+        </message>
     </context>
     <context>
         <name>CardRow</name>
@@ -23956,6 +23964,10 @@
         <message>
             <source>Anywhere with two fingers</source>
             <translation>दो उँगलियों से कहीं भी</translation>
+        </message>
+        <message>
+            <source>Same scrolling speed in every app</source>
+            <translation>हर ऐप में स्क्रॉल करने की एक जैसी गति</translation>
         </message>
     </context>
     <context>

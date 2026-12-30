@@ -3728,6 +3728,14 @@
             <source>Open %1 in Settings</source>
             <translation>Åpne %1 i Innstillinger</translation>
         </message>
+        <message>
+            <source>Show translation</source>
+            <translation>Vis oversettelsen</translation>
+        </message>
+        <message>
+            <source>Show in English</source>
+            <translation>Vis på engelsk</translation>
+        </message>
     </context>
     <context>
         <name>CardRow</name>
@@ -23956,6 +23964,10 @@
         <message>
             <source>Anywhere with two fingers</source>
             <translation>Hvor som helst med to fingre</translation>
+        </message>
+        <message>
+            <source>Same scrolling speed in every app</source>
+            <translation>Samme rullehastighet i alle apper</translation>
         </message>
     </context>
     <context>

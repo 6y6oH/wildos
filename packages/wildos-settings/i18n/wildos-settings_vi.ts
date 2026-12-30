@@ -3726,6 +3726,14 @@
             <source>Open %1 in Settings</source>
             <translation>Mở %1 trong Cài đặt</translation>
         </message>
+        <message>
+            <source>Show translation</source>
+            <translation>Hiện bản dịch</translation>
+        </message>
+        <message>
+            <source>Show in English</source>
+            <translation>Hiện bằng tiếng Anh</translation>
+        </message>
     </context>
     <context>
         <name>CardRow</name>
@@ -23941,6 +23949,10 @@
         <message>
             <source>Anywhere with two fingers</source>
             <translation>Bất kỳ đâu bằng hai ngón tay</translation>
+        </message>
+        <message>
+            <source>Same scrolling speed in every app</source>
+            <translation>Cùng tốc độ cuộn trong mọi ứng dụng</translation>
         </message>
     </context>
     <context>

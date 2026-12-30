@@ -3726,6 +3726,14 @@
             <source>Open %1 in Settings</source>
             <translation>%1 megnyitása a Beállításokban</translation>
         </message>
+        <message>
+            <source>Show translation</source>
+            <translation>Fordítás megjelenítése</translation>
+        </message>
+        <message>
+            <source>Show in English</source>
+            <translation>Megjelenítés angolul</translation>
+        </message>
     </context>
     <context>
         <name>CardRow</name>
@@ -23941,6 +23949,10 @@
         <message>
             <source>Anywhere with two fingers</source>
             <translation>Bárhol, két ujjal</translation>
+        </message>
+        <message>
+            <source>Same scrolling speed in every app</source>
+            <translation>Minden alkalmazásban azonos görgetési sebesség</translation>
         </message>
     </context>
     <context>

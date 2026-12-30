@@ -3728,6 +3728,14 @@
             <source>Open %1 in Settings</source>
             <translation>Ava %1 sätetes</translation>
         </message>
+        <message>
+            <source>Show translation</source>
+            <translation>Kuva tõlge</translation>
+        </message>
+        <message>
+            <source>Show in English</source>
+            <translation>Kuva inglise keeles</translation>
+        </message>
     </context>
     <context>
         <name>CardRow</name>
@@ -23956,6 +23964,10 @@
         <message>
             <source>Anywhere with two fingers</source>
             <translation>Kahe sõrmega ükskõik kus</translation>
+        </message>
+        <message>
+            <source>Same scrolling speed in every app</source>
+            <translation>Sama kerimiskiirus igas rakenduses</translation>
         </message>
     </context>
     <context>

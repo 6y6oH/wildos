@@ -3730,6 +3730,14 @@
             <source>Open %1 in Settings</source>
             <translation>Otvoriť %1 v Nastaveniach</translation>
         </message>
+        <message>
+            <source>Show translation</source>
+            <translation>Zobraziť preklad</translation>
+        </message>
+        <message>
+            <source>Show in English</source>
+            <translation>Zobraziť po anglicky</translation>
+        </message>
     </context>
     <context>
         <name>CardRow</name>
@@ -23971,6 +23979,10 @@
         <message>
             <source>Anywhere with two fingers</source>
             <translation>Kdekoľvek dvoma prstami</translation>
+        </message>
+        <message>
+            <source>Same scrolling speed in every app</source>
+            <translation>Rovnaká rýchlosť posúvania v každej aplikácii</translation>
         </message>
     </context>
     <context>

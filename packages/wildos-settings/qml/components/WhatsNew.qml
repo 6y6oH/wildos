@@ -19,6 +19,8 @@ QtObject {
         return said ? said.build : 0;
     }
     property int seen: Number(System.config("wildosrc", "Updates", "WhatsNewSeen", 0)) || 0
+    // Whether translated notes are shown as they were written instead.
+    property bool english: false
     readonly property bool unseen: latest > 0 && latest > seen
 
     function markSeen() {

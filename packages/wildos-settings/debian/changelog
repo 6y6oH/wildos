@@ -1,3 +1,12 @@
+wildos-settings (0.1.381) trixie; urgency=medium
+
+  * What's new is shown in the language Wild OS is in, with the English a
+    click away (discussion 783).
+  * Touchpad: a switch for the same scrolling speed in every app
+    (discussion 781).
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 30 Dec 2026 14:15:00 +0000
+
 wildos-settings (0.1.380) trixie; urgency=medium
 
   * Accessibility: Animation speed, from half to three times the usual pace

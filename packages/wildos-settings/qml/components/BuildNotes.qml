@@ -17,6 +17,9 @@ ColumnLayout {
     // Whether a line about a new setting gets a link to it.
     property bool links: true
 
+    // Whether translated lines come with a way to read the English.
+    property bool original: true
+
     // A link was followed, for a dialog around the notes to close.
     signal opened()
 
@@ -104,7 +107,7 @@ ColumnLayout {
 
                         UI.Label {
                             Layout.fillWidth: true
-                            text: line.modelData.text
+                            text: !WhatsNew.english && line.modelData.local ? line.modelData.local : line.modelData.text
                             size: 13
                             color: UI.Style.inkStatus
                             lineHeight: 1.35
@@ -136,5 +139,13 @@ ColumnLayout {
         visible: notes.lines.length > notes.limit
         text: notes.expanded ? qsTr("Show fewer") : qsTr("Show all %1 changes").arg(notes.lines.length)
         onClicked: notes.expanded = !notes.expanded
+    }
+
+    // The translations are made by machine, so the English is a click away.
+    UI.LinkButton {
+        Layout.leftMargin: -4
+        visible: notes.original && notes.lines.some(i => i.local)
+        text: WhatsNew.english ? qsTr("Show translation") : qsTr("Show in English")
+        onClicked: WhatsNew.english = !WhatsNew.english
     }
 }

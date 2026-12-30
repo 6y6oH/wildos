@@ -3728,6 +3728,14 @@
             <source>Open %1 in Settings</source>
             <translation>సెట్టింగ్‌లలో %1ను తెరువు</translation>
         </message>
+        <message>
+            <source>Show translation</source>
+            <translation>అనువాదాన్ని చూపు</translation>
+        </message>
+        <message>
+            <source>Show in English</source>
+            <translation>ఇంగ్లీష్‌లో చూపు</translation>
+        </message>
     </context>
     <context>
         <name>CardRow</name>
@@ -23956,6 +23964,10 @@
         <message>
             <source>Anywhere with two fingers</source>
             <translation>రెండు వేళ్లతో ఎక్కడైనా</translation>
+        </message>
+        <message>
+            <source>Same scrolling speed in every app</source>
+            <translation>ప్రతి యాప్‌లో ఒకే స్క్రోలింగ్ వేగం</translation>
         </message>
     </context>
     <context>

@@ -3736,6 +3736,14 @@
             <source>Open %1 in Settings</source>
             <translation>فتح %1 في الإعدادات</translation>
         </message>
+        <message>
+            <source>Show translation</source>
+            <translation>عرض الترجمة</translation>
+        </message>
+        <message>
+            <source>Show in English</source>
+            <translation>عرض بالإنجليزية</translation>
+        </message>
     </context>
     <context>
         <name>CardRow</name>
@@ -24016,6 +24024,10 @@
         <message>
             <source>Anywhere with two fingers</source>
             <translation>أي مكان بإصبعين</translation>
+        </message>
+        <message>
+            <source>Same scrolling speed in every app</source>
+            <translation>سرعة التمرير نفسها في كل تطبيق</translation>
         </message>
     </context>
     <context>

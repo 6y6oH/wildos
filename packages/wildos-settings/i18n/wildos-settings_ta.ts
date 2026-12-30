@@ -3728,6 +3728,14 @@
             <source>Open %1 in Settings</source>
             <translation>அமைப்புகளில் %1 ஐத் திற</translation>
         </message>
+        <message>
+            <source>Show translation</source>
+            <translation>மொழிபெயர்ப்பைக் காட்டு</translation>
+        </message>
+        <message>
+            <source>Show in English</source>
+            <translation>ஆங்கிலத்தில் காட்டு</translation>
+        </message>
     </context>
     <context>
         <name>CardRow</name>
@@ -23956,6 +23964,10 @@
         <message>
             <source>Anywhere with two fingers</source>
             <translation>இரண்டு விரல்களால் எங்கும்</translation>
+        </message>
+        <message>
+            <source>Same scrolling speed in every app</source>
+            <translation>எல்லாச் செயலிகளிலும் ஒரே உருட்டும் வேகம்</translation>
         </message>
     </context>
     <context>

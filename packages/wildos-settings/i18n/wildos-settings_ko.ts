@@ -3726,6 +3726,14 @@
             <source>Open %1 in Settings</source>
             <translation>설정에서 %1 열기</translation>
         </message>
+        <message>
+            <source>Show translation</source>
+            <translation>번역 보기</translation>
+        </message>
+        <message>
+            <source>Show in English</source>
+            <translation>영어로 보기</translation>
+        </message>
     </context>
     <context>
         <name>CardRow</name>
@@ -23941,6 +23949,10 @@
         <message>
             <source>Anywhere with two fingers</source>
             <translation>두 손가락으로 아무 곳이나</translation>
+        </message>
+        <message>
+            <source>Same scrolling speed in every app</source>
+            <translation>모든 앱에서 같은 스크롤 속도</translation>
         </message>
     </context>
     <context>

@@ -3726,6 +3726,14 @@
             <source>Open %1 in Settings</source>
             <translation>Buka %1 dalam Tetapan</translation>
         </message>
+        <message>
+            <source>Show translation</source>
+            <translation>Tunjukkan terjemahan</translation>
+        </message>
+        <message>
+            <source>Show in English</source>
+            <translation>Tunjukkan dalam bahasa Inggeris</translation>
+        </message>
     </context>
     <context>
         <name>CardRow</name>
@@ -23941,6 +23949,10 @@
         <message>
             <source>Anywhere with two fingers</source>
             <translation>Di mana-mana dengan dua jari</translation>
+        </message>
+        <message>
+            <source>Same scrolling speed in every app</source>
+            <translation>Kelajuan tatal yang sama dalam setiap aplikasi</translation>
         </message>
     </context>
     <context>

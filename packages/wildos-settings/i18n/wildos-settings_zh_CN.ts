@@ -3726,6 +3726,14 @@
             <source>Open %1 in Settings</source>
             <translation>在“设置”中打开%1</translation>
         </message>
+        <message>
+            <source>Show translation</source>
+            <translation>显示译文</translation>
+        </message>
+        <message>
+            <source>Show in English</source>
+            <translation>显示英文原文</translation>
+        </message>
     </context>
     <context>
         <name>CardRow</name>
@@ -23941,6 +23949,10 @@
         <message>
             <source>Anywhere with two fingers</source>
             <translation>双指按压任意位置</translation>
+        </message>
+        <message>
+            <source>Same scrolling speed in every app</source>
+            <translation>每个应用中的滚动速度都一样</translation>
         </message>
     </context>
     <context>

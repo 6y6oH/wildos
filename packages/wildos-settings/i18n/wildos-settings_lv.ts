@@ -3730,6 +3730,14 @@
             <source>Open %1 in Settings</source>
             <translation>Atvērt %1 iestatījumos</translation>
         </message>
+        <message>
+            <source>Show translation</source>
+            <translation>Rādīt tulkojumu</translation>
+        </message>
+        <message>
+            <source>Show in English</source>
+            <translation>Rādīt angliski</translation>
+        </message>
     </context>
     <context>
         <name>CardRow</name>
@@ -23971,6 +23979,10 @@
         <message>
             <source>Anywhere with two fingers</source>
             <translation>Jebkur ar diviem pirkstiem</translation>
+        </message>
+        <message>
+            <source>Same scrolling speed in every app</source>
+            <translation>Vienāds ritināšanas ātrums visās lietotnēs</translation>
         </message>
     </context>
     <context>

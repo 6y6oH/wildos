@@ -1,5 +1,6 @@
 #pragma once
 
+#include <QHash>
 #include <QDBusObjectPath>
 #include <QDateTime>
 #include <QElapsedTimer>
@@ -92,7 +93,8 @@ class Updates : public QObject
     // update site: {build, date, items: [{category, text}]}, category new,
     // improved or fixed, and for a line about a new setting the Settings
     // page it is on (settings) and its row there (setting). Empty when it
-    // could never be fetched.
+    // could never be fetched. A line translated into the language Wild OS is
+    // shown in has that too (local).
     Q_PROPERTY(QVariantList notes READ notes NOTIFY notesChanged)
 
 public:
@@ -146,6 +148,8 @@ public:
     // Those builds' changes in a few words: "3 fixes and 2 improvements".
     Q_INVOKABLE QString summary(int after, int upTo) const;
     Q_INVOKABLE void fetchNotes();
+    void fetchNoteTranslations();
+    bool readNoteTranslations(const QByteArray &json);
 
 Q_SIGNALS:
     void stateChanged();
@@ -278,6 +282,8 @@ private:
     int m_installedBuild = 0;
     int m_pendingBuild = 0;
     QVariantList m_notes;
+    // The English lines and their translations.
+    QHash<QString, QString> m_noteLines;
     // The waiting build the notes were last fetched for, and how often.
     int m_notesFor = 0;
     int m_notesTries = 0;

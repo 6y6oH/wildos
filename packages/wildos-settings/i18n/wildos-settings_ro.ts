@@ -3730,6 +3730,14 @@
             <source>Open %1 in Settings</source>
             <translation>Deschidere %1 în Setări</translation>
         </message>
+        <message>
+            <source>Show translation</source>
+            <translation>Afișează traducerea</translation>
+        </message>
+        <message>
+            <source>Show in English</source>
+            <translation>Afișează în engleză</translation>
+        </message>
     </context>
     <context>
         <name>CardRow</name>
@@ -23971,6 +23979,10 @@
         <message>
             <source>Anywhere with two fingers</source>
             <translation>Oriunde, cu două degete</translation>
+        </message>
+        <message>
+            <source>Same scrolling speed in every app</source>
+            <translation>Aceeași viteză de derulare în orice aplicație</translation>
         </message>
     </context>
     <context>

@@ -3728,6 +3728,14 @@
             <source>Open %1 in Settings</source>
             <translation>Άνοιγμα της σελίδας %1 στις Ρυθμίσεις</translation>
         </message>
+        <message>
+            <source>Show translation</source>
+            <translation>Εμφάνιση μετάφρασης</translation>
+        </message>
+        <message>
+            <source>Show in English</source>
+            <translation>Εμφάνιση στα αγγλικά</translation>
+        </message>
     </context>
     <context>
         <name>CardRow</name>
@@ -23956,6 +23964,10 @@
         <message>
             <source>Anywhere with two fingers</source>
             <translation>Οπουδήποτε με δύο δάχτυλα</translation>
+        </message>
+        <message>
+            <source>Same scrolling speed in every app</source>
+            <translation>Ίδια ταχύτητα κύλισης σε κάθε εφαρμογή</translation>
         </message>
     </context>
     <context>

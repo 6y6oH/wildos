@@ -90,6 +90,30 @@ QString notesCache()
     return QStandardPaths::writableLocation(QStandardPaths::GenericCacheLocation) + QStringLiteral("/wildos/update-notes.json");
 }
 
+// The language Wild OS's own texts are shown in, as their files are named
+// (pl, pt_BR), or nothing for English. Found as wildos-ui finds them.
+QString notesLanguage()
+{
+    const QStringList languages = QLocale().uiLanguages();
+    for (QString code : languages) {
+        code.replace(QLatin1Char('-'), QLatin1Char('_'));
+        if (code.startsWith(QLatin1String("en"))) {
+            return {};
+        }
+        for (; !code.isEmpty(); code.truncate(std::max<qsizetype>(0, code.lastIndexOf(QLatin1Char('_'))))) {
+            if (QFile::exists(QStringLiteral("/usr/share/wildos/translations/wildos-settings_%1.qm").arg(code))) {
+                return code;
+            }
+        }
+    }
+    return {};
+}
+
+QString noteTranslationsCache(const QString &language)
+{
+    return QStandardPaths::writableLocation(QStandardPaths::GenericCacheLocation) + QStringLiteral("/wildos/update-notes-%1.json").arg(language);
+}
+
 // The notes come from the update site, so they go the way apt goes there:
 // through Tor when Wild OS's source is a tor+https one, through apt's proxy
 // when it has one, and straight there otherwise.
@@ -484,6 +508,10 @@ Updates::Updates(QObject *parent)
     m_restartNeeded = QFileInfo::exists(QStringLiteral("/run/reboot-required")) || QFileInfo::exists(restartMarker());
     m_network = new QNetworkAccessManager(this);
     readInstalledBuild();
+    QFile translations(noteTranslationsCache(notesLanguage()));
+    if (translations.open(QIODevice::ReadOnly)) {
+        readNoteTranslations(translations.readAll());
+    }
     QFile cache(notesCache());
     if (cache.open(QIODevice::ReadOnly)) {
         readNotes(cache.readAll());
@@ -1997,8 +2025,58 @@ void Updates::fetchNotes()
                 cache.write(json);
                 cache.commit();
             }
+            fetchNoteTranslations();
         }
     });
+}
+
+// The same lines in the language Wild OS is shown in, from a file of its
+// own. Without it, or for a line it lacks, the English stands.
+void Updates::fetchNoteTranslations()
+{
+    const QString language = notesLanguage();
+    if (language.isEmpty()) {
+        return;
+    }
+    QNetworkRequest request{QUrl(QStringLiteral("https://deb.wildos.io/notes/%1.json").arg(language))};
+    request.setTransferTimeout(20000);
+    request.setAttribute(QNetworkRequest::CacheLoadControlAttribute, QNetworkRequest::AlwaysNetwork);
+    QNetworkReply *reply = m_network->get(request);
+    connect(reply, &QNetworkReply::finished, this, [this, reply, language] {
+        reply->deleteLater();
+        if (reply->error() != QNetworkReply::NoError) {
+            return;
+        }
+        const QByteArray json = reply->readAll();
+        if (!readNoteTranslations(json)) {
+            return;
+        }
+        QSaveFile cache(noteTranslationsCache(language));
+        if (cache.open(QIODevice::WriteOnly)) {
+            cache.write(json);
+            cache.commit();
+        }
+        QFile notes(notesCache());
+        if (notes.open(QIODevice::ReadOnly)) {
+            readNotes(notes.readAll());
+        }
+    });
+}
+
+bool Updates::readNoteTranslations(const QByteArray &json)
+{
+    const QJsonObject lines = QJsonDocument::fromJson(json).object().value(QStringLiteral("lines")).toObject();
+    if (lines.isEmpty()) {
+        return false;
+    }
+    m_noteLines.clear();
+    for (auto it = lines.begin(); it != lines.end(); ++it) {
+        const QString text = it.value().toString().trimmed();
+        if (!text.isEmpty()) {
+            m_noteLines.insert(it.key(), text);
+        }
+    }
+    return true;
 }
 
 // A build found by the taskbar's Updates icon or in the background while
@@ -2060,6 +2138,9 @@ bool Updates::readNotes(const QByteArray &json)
                 continue;
             }
             QVariantMap line{{QStringLiteral("category"), category}, {QStringLiteral("text"), text}};
+            if (const QString local = m_noteLines.value(text); !local.isEmpty()) {
+                line.insert(QStringLiteral("local"), local);
+            }
             // A line about a new setting names the Settings page it is on
             // and, if it helps, the row there, so What's new can open it.
             // Only a plain page id is taken: the file comes off the network.

@@ -3726,6 +3726,14 @@
             <source>Open %1 in Settings</source>
             <translation>เปิด %1 ในการตั้งค่า</translation>
         </message>
+        <message>
+            <source>Show translation</source>
+            <translation>แสดงคำแปล</translation>
+        </message>
+        <message>
+            <source>Show in English</source>
+            <translation>แสดงภาษาอังกฤษ</translation>
+        </message>
     </context>
     <context>
         <name>CardRow</name>
@@ -23941,6 +23949,10 @@
         <message>
             <source>Anywhere with two fingers</source>
             <translation>ที่ใดก็ได้ด้วยสองนิ้ว</translation>
+        </message>
+        <message>
+            <source>Same scrolling speed in every app</source>
+            <translation>ความเร็วการเลื่อนเท่ากันในทุกแอป</translation>
         </message>
     </context>
     <context>

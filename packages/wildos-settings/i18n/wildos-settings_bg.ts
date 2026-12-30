@@ -3728,6 +3728,14 @@
             <source>Open %1 in Settings</source>
             <translation>Отваряне на %1 в Настройки</translation>
         </message>
+        <message>
+            <source>Show translation</source>
+            <translation>Показване на превода</translation>
+        </message>
+        <message>
+            <source>Show in English</source>
+            <translation>Показване на английски</translation>
+        </message>
     </context>
     <context>
         <name>CardRow</name>
@@ -23956,6 +23964,10 @@
         <message>
             <source>Anywhere with two fingers</source>
             <translation>Навсякъде с два пръста</translation>
+        </message>
+        <message>
+            <source>Same scrolling speed in every app</source>
+            <translation>Еднаква скорост на превъртане във всяко приложение</translation>
         </message>
     </context>
     <context>

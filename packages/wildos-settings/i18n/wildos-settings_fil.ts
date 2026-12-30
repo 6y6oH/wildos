@@ -3728,6 +3728,14 @@
             <source>Open %1 in Settings</source>
             <translation>Buksan ang %1 sa Mga Setting</translation>
         </message>
+        <message>
+            <source>Show translation</source>
+            <translation>Ipakita ang salin</translation>
+        </message>
+        <message>
+            <source>Show in English</source>
+            <translation>Ipakita sa English</translation>
+        </message>
     </context>
     <context>
         <name>CardRow</name>
@@ -23956,6 +23964,10 @@
         <message>
             <source>Anywhere with two fingers</source>
             <translation>Kahit saan gamit ang dalawang daliri</translation>
+        </message>
+        <message>
+            <source>Same scrolling speed in every app</source>
+            <translation>Parehong bilis ng pag-scroll sa bawat app</translation>
         </message>
     </context>
     <context>
