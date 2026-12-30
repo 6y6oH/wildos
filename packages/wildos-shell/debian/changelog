@@ -1,3 +1,10 @@
+wildos-shell (0.1.151) trixie; urgency=medium
+
+  * Hover labels of the clock, network and other taskbar items draw again
+    after they change size (#803).
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 30 Dec 2026 22:55:20 +0000
+
 wildos-shell (0.1.150) trixie; urgency=medium
 
   * Remote privacy keeps the monitors black while someone uses this PC from

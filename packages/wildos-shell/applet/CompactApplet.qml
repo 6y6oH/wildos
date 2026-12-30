@@ -31,6 +31,37 @@ PlasmaCore.ToolTipArea {
     mainItem: plasmoidItem && plasmoidItem.toolTipItem ? plasmoidItem.toolTipItem
         : mainText.length > 0 || subText.length > 0 ? tipItem : null
 
+    // As in the taskbar apps' TaskbarTip.qml: every tip shares one window, and
+    // NVIDIA's driver can draw the first frame after it is resized at the size
+    // before, stretched and cut off. Two more frames are asked for (#652,
+    // #803).
+    readonly property var tipWindow: mainItem ? mainItem.Window.window : null
+
+    Connections {
+        target: root.tipWindow
+        function onWidthChanged() { redraw.again(); }
+        function onHeightChanged() { redraw.again(); }
+        function onVisibleChanged() { redraw.again(); }
+    }
+
+    Timer {
+        id: redraw
+
+        property int left: 0
+
+        function again() {
+            left = 2;
+            restart();
+        }
+
+        interval: 40
+        onTriggered: {
+            if (!root.tipWindow || !root.tipWindow.visible) return;
+            root.tipWindow.update();
+            if (--left > 0) restart();
+        }
+    }
+
     property Item tipItem: Item {
         implicitWidth: tipLabel.width
         implicitHeight: tipLabel.height
