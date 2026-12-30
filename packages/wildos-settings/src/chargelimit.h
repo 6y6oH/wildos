@@ -8,7 +8,9 @@
 // on laptops whose driver lets it be set. Read from the kernel's own files,
 // so a limit set in the laptop's firmware or by KDE shows as it is; changed
 // by the root helper settings-charge-limit, which also remembers it for the
-// next start-up.
+// next start-up. Dell laptops that keep the settings only in the BIOS
+// (dell-wmi-sysman) are read through that remembered limit, as their current
+// value files are root-only.
 class ChargeLimit : public QObject
 {
     Q_OBJECT

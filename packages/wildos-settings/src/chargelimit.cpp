@@ -9,12 +9,22 @@ namespace
 {
 const QString supplies = QStringLiteral("/sys/class/power_supply");
 const QString helper = QStringLiteral("/usr/libexec/wildos/settings-charge-limit");
+const QString savedFile = QStringLiteral("/var/lib/wildos/charge-limit");
 const QString refusedFile = QStringLiteral("/var/lib/wildos/charge-limit-refused");
+const QString dellAttributes = QStringLiteral("/sys/class/firmware-attributes/dell-wmi-sysman/attributes");
 
 QByteArray readFile(const QString &path)
 {
     QFile file(path);
     return file.open(QIODevice::ReadOnly) ? file.readAll().trimmed() : QByteArray();
+}
+
+bool dellSupported()
+{
+    return readFile(dellAttributes + QStringLiteral("/PrimaryBattChargeCfg/possible_values")).split(';').contains(QByteArrayLiteral("Custom"))
+        && QFile::exists(dellAttributes + QStringLiteral("/PrimaryBattChargeCfg/current_value"))
+        && QFile::exists(dellAttributes + QStringLiteral("/CustomChargeStart/current_value"))
+        && QFile::exists(dellAttributes + QStringLiteral("/CustomChargeStop/current_value"));
 }
 }
 
@@ -28,18 +38,33 @@ void ChargeLimit::refresh()
 {
     m_available = false;
     m_limit = 0;
+    bool hasBattery = false;
     const QStringList names = QDir(supplies).entryList(QDir::Dirs | QDir::NoDotAndDotDot);
     for (const QString &name : names) {
         const QString dir = supplies + QLatin1Char('/') + name;
+        if (readFile(dir + QStringLiteral("/type")) != "Battery" || readFile(dir + QStringLiteral("/scope")) == "Device") {
+            continue;
+        }
+        hasBattery = true;
         const QFileInfo end(dir + QStringLiteral("/charge_control_end_threshold"));
         // A value nobody may write is the firmware's to decide.
-        if (readFile(dir + QStringLiteral("/type")) != "Battery" || !end.exists() || !(end.permissions() & QFile::WriteOwner)) {
+        if (!end.exists() || !(end.permissions() & QFile::WriteOwner)) {
             continue;
         }
         m_available = QFile::exists(helper);
         const int percent = readFile(end.filePath()).toInt();
         if (percent > 0 && percent < 100 && (m_limit == 0 || percent < m_limit)) {
             m_limit = percent;
+        }
+    }
+    // Some Dell laptops keep the charge settings in the BIOS instead. Its
+    // current values are root-only, so the helper's remembered limit is the
+    // one Settings can show.
+    if (!m_available && hasBattery && dellSupported()) {
+        m_available = QFile::exists(helper);
+        const int saved = readFile(savedFile).toInt();
+        if (saved > 0 && saved < 100) {
+            m_limit = saved;
         }
     }
 
